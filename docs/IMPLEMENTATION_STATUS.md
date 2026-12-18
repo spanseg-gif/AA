@@ -154,3 +154,13 @@ Build and deployment status for these commits must be verified from GitHub Actio
 - Important cautions: *Betta mulyadii* has a highly restricted, degraded known habitat and the describing authors proposed Critically Endangered status (not represented here as a confirmed official IUCN assessment); *Boraras merah* is IUCN Data Deficient with a reported decreasing trend; *Syncrossus hymenophysa* is a large, group-living loach requiring a very large footprint; *Ctenopoma acutirostre* is a predator; *Danio erythromicron* has distinct neutral/alkaline water needs from blackwater nano fish.
 - These records are discovery candidates only. None is enabled for stocking advice or compatibility verdicts. No supplier commercial data or unlicensed imagery is included.
 - GitHub Actions build/type-check and Pages deployment must pass before the live preview is considered updated. Browser/mobile review and all full profile, legality, conservation and image-rights checks remain outstanding.
+
+
+## 18 December 2026 — Supplier research Batch 08 connected
+
+- Added `research/catalogue/supplier/verified-lookup-batch-08.md` with seven candidates: Peacock eel, giant kuhli loach, tiger barb, lambchop rasbora, green spotted puffer and two large cross-salinity fish (African moony and spotted scat).
+- Added all seven to `src/data/catalogue-research.ts` as research-only records and extended the batch type through Batch 08. Running total: **55 supplier-derived lookup candidates across eight batches**.
+- The app-connected candidate data now contains **35 records** from Batches 04–08. Batches 01–03 remain in research documents and are not yet app-connected.
+- Important cautions: *Macrognathus siamensis* adult-size sources disagree; tiger-barb trade identity is not always reliable; *Dichotomyctere nigroviridis* has variable salinity guidance and predatory behaviour; *Monodactylus sebae* and *Scatophagus argus* are large fish with cross-salinity life histories, not casual beginner brackish choices.
+- These are discovery candidates only, not completed care profiles, compatibility evidence or stocking advice. South African legality/invasive-risk, provenance, full care dossiers and image rights remain outstanding.
+- Batch 07 build/type-check and Pages deployment both completed successfully (workflow runs `50307075796` and `50307075841`). Batch 08 verification is pending; do not claim the live preview has updated until its own Actions workflows pass.
