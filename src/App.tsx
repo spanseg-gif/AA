@@ -5,7 +5,7 @@ import {
   Utensils, BookOpen, Layers3,
 } from 'lucide-react';
 import {
-  CHEMISTRY_TOPICS, WATER_TYPE_LABELS,
+  CHEMISTRY_TOPICS, CHEMISTRY_DIRECTORY, WATER_TYPE_LABELS,
   WATER_TYPE_CATEGORIES, type WaterType,
 } from './domain/taxonomy';
 import { FISH_PREVIEW_RECORDS } from './data/fish-preview';
