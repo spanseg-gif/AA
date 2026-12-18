@@ -2,7 +2,7 @@ import { useMemo, useState } from 'react';
 import {
   Fish, Leaf, Search, Shell, Waves, Plus, ChevronRight, Droplets,
   Menu, X, Sparkles, FlaskConical, AlertCircle, ArrowLeft, HeartPulse,
-  Utensils, Shrimp as ShrimpIcon, BookOpen, Layers3,
+  Utensils, BookOpen, Layers3,
 } from 'lucide-react';
 import {
   CHEMISTRY_TOPICS, WATER_TYPE_LABELS, WATER_TYPES,
@@ -17,11 +17,6 @@ const primaryPages: { name: Page; icon: typeof Fish; description: string }[] = [
   { name: 'Chemistry', icon: FlaskConical, description: 'Understand water parameters, testing and aquarium chemistry.' },
   { name: 'Food', icon: Utensils, description: 'Explore food types and species-specific feeding guidance.' },
 ];
-const waterPage: Record<WaterType, Page> = {
-  Freshwater: 'Fresh Water',
-  Marine: 'Marine Water',
-  Brackish: 'Brackish Water',
-};
 const pageWater: Partial<Record<Page, WaterType>> = {
   'Fresh Water': 'Freshwater',
   'Marine Water': 'Marine',
