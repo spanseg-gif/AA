@@ -51,3 +51,11 @@ The repository starts as a React + TypeScript + Vite client application. This is
 
 ## Decisions still open
 Backend, authentication, image storage, offline model, analytics, notifications, native packaging and deployment. These are recorded in [DECISIONS.md](DECISIONS.md).
+
+
+## Implemented domain foundation (18 December 2026)
+- `src/domain/taxonomy.ts` contains shared water-type and directory group constants, including the cross-category organism group matrix.
+- `src/domain/catalogue.ts` defines vendor-neutral types for canonical organisms, aliases/evidence, lifecycle state, water suitability, difficulty assessments and image rights.
+- `src/App.tsx` uses the shared taxonomy for its first navigation shell.
+- These are application-layer foundations only. No production database, persistence, import pipeline, authentication or backend authorisation is connected yet.
+- See `docs/IMPLEMENTATION_STATUS.md` for the verified/not-yet-verified boundary.
