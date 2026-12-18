@@ -81,3 +81,12 @@ A checkbox moves to verified only after implementation, execution of its accepta
 - Fish and plant medicine/product examples are not yet named or recommended; they remain pending ingredient, label, evidence and South African availability checks.
 - Increased Chemistry typography for mobile readability; target body copy is at least 14px with larger headings and controls.
 - Status: implemented in the GitHub source; build and browser/mobile verification still required.
+
+
+## 18 December 2026 — My Tank information architecture
+- Grouped My Aquarium, Beginner Tank, Fault Finding and Compatibility Checker under one sidebar heading: My Tank.
+- Removed the standalone Compatibility Checker item from Explore.
+- Added My Tank dashboard shortcuts to Beginner Tank, Fault Finding and Compatibility Checker.
+- Added a beginner setup journey covering planning, inhabitants, equipment and water preparation, fishless cycling, testing, gradual stocking and maintenance.
+- Each setup step explains why it matters and the risk it prevents.
+- Status: UI and beginner guidance implemented in GitHub source. Fault-finding diagnosis and compatibility verdicts remain shells until evidence-backed engines and species/tank data are connected.
