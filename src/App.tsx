@@ -69,7 +69,7 @@ function App() {
           <span className="brand-mark"><Waves size={23} /></span>
           <span><strong>Aquarium</strong><small>ADVENTURES</small></span>
         </button>
-        <span className="topbar-note">Your aquarium companion</span>
+        <span className="topbar-note">DEVELOPMENT PREVIEW · Work in progress</span>
         <button className="topbar-search" onClick={() => navigate('AI Search')}><Search size={16} /> AI Search</button>
       </header>
 
