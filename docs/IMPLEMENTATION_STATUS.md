@@ -226,3 +226,23 @@ Build and deployment status for these commits must be verified from GitHub Actio
 - *Gymnothorax polyuranodon* has a freshwater and mildly brackish adult habitat record plus evidence of life-cycle migration; do not classify as a simple freshwater-only community fish.
 - None of these candidates is approved for stocking advice, compatibility verdicts or completed public profiles. Full care, health, breeding, provenance, South African legal/invasive checks and image rights remain outstanding.
 - Build/type-check and Pages deployment are pending verification.
+
+
+## 18 December 2026 — Core live-preview defect repair pass
+
+Implemented in the GitHub preview source:
+- My Aquarium now opens an expandable workspace per tank and supports up to 20 locally stored tanks. Added length/width/height inputs with a gross-volume estimate that does not overwrite manually entered volume.
+- Added per-tank inhabitant entries with quantity and organism group, plus separate text records for plants, equipment/environment, water readings, chemical additions/treatments, and maintenance/observations. Existing local tank records remain readable; new optional fields are backward-compatible.
+- Added a tank-context handoff to Compatibility Checker. The selected tank's recorded inhabitants, quantities, water type and dimensions are displayed. Empty tanks explicitly state that no compatibility assessment can be attempted.
+- Replaced the missing Fault Finding page with an observation intake for symptoms, affected livestock/plants, start time, progression, recent changes/equipment and optional readings. Reports are saved in browser-local storage and listed on the page. Safety checks are displayed.
+- Added core water-chemistry reference cards and more useful explanations for ammonia, nitrite, nitrate, pH, GH, KH/alkalinity and salinity; adjusted mobile card/form layouts to keep labels and explanatory text visible.
+- Separated chemical additions/treatments from measured water readings in each tank workspace.
+
+Important limitations (not to be represented as completed):
+- This remains a browser-local prototype. No account login, secure cloud database, cross-device sync, server-side isolation, or backup is implemented.
+- The species catalogue is not yet a complete verified profile system. Compatibility Checker displays selected tank context but does not calculate or issue evidence-backed compatibility verdicts.
+- Fault Finding saves observations and provides general safety checks; it does not infer likely causes or diagnose disease.
+- Tank records use flexible text fields for plants, equipment, readings, treatments and maintenance; structured timestamped measurement/treatment histories and editing of individual historical records remain future work.
+- The visual changes have not yet been manually tested on the user's phone. GitHub build/type-check and Pages deployment must pass before claiming the new preview is live.
+- The broader logo/brand treatment has not been redesigned or approved. Existing emblem-only header correction remains; hero artwork still needs a separate design review.
+- Livebearers remain a partial directory: Molly is independently listed as research-pending, not a completed species profile.
