@@ -1,0 +1,84 @@
+# Aquarium Adventures — Original Register Reconciliation
+
+**Purpose:** Preserve the original Master Change Register v1.20 and reconcile it with the rebuilt controlling register v2.0 and subsequent user-approved clarifications.
+
+## Source documents and authority
+
+1. `docs/archive/MASTER_CHANGE_REGISTER_v1.20.md` is the preserved original source register, dated 17 December 2026. It is archived verbatim and must not be overwritten.
+2. `docs/MASTER_REGISTER.md` version 2.0 is the current controlling requirements register, dated 18 December 2026.
+3. Supporting registers (pages, defects, roadmap, tests, data dictionary, research standards and Base44 audit) operationalise the controlling requirements.
+4. Later explicit user instructions supersede earlier conflicting details. Historical requirements remain recorded here so that changes are traceable.
+5. Assistant suggestions do not become confirmed requirements unless the user approves them.
+
+## Reconciliation decisions
+
+| Topic | Original v1.20 | Later/current direction | Reconciliation |
+|---|---|---|---|
+| Homepage primary selections | Exact final four main buttons and order were unresolved. | Exactly five: Fish, Shrimp, Plants, Snails, Chemistry. | Five selections are current and controlling. The old unresolved four-button note is historical only. |
+| Crustaceans vs Shrimp | Main directory should be Crustaceans, with Shrimp, Crayfish, Crabs and Other Crustaceans. | Homepage has a Shrimp primary selection. | Preserve the five homepage labels. The Shrimp entry opens the broader Crustaceans directory and must expose all four subcategories. |
+| Fish hierarchy | Fish → Freshwater, Saltwater, Brackish. | Still required. | Retain exactly these three primary fish water-type divisions. |
+| Plants and Snails | Dedicated directories; research freshwater, marine and brackish distinctions. | Must also appear under each applicable water type. | Keep their own homepage directories and cross-list the same canonical records under relevant water-type views. No duplicate species records. |
+| Marine corals | Not fully specified in v1.20. | Marine must include corals. | Add Coral groups under Marine: Soft, LPS, SPS and other validated groups. Keep anemones separate. |
+| Chemistry | Chemistry/water type and parameter education. | Chemistry is one of five homepage selections. | Retain as a first-class primary selection and water-type knowledge hub. |
+| Research and release | Research and publication should continue in parallel; publish sufficiently verified profiles progressively. | Catalogue can be release-ready while research continues indefinitely. | Track finite release readiness separately from ongoing research. Do not wait for all possible research before release. |
+| My Aquarium | Multiple tank information and inhabitant management; user had confirmed existing functionality worked. | Each tank has its own detailed workspace and records. | Preserve the existing Base44 behaviour during audit/migration. Build isolated tank workspaces in GitHub; do not claim data persistence until implemented and tested. |
+| Beginner Setups | Accepted guided startup sequence. | Must live under My Aquarium, not as a sixth homepage tile. | Keep it nested under My Aquarium. |
+| Marketplace | Private development, complete public invisibility while inactive; monthly subscription/no commission current direction, but several prices and scope decisions remain open. | Must remain entirely hidden/inaccessible until deliberate approval. | Keep server-side feature gating. Preserve proposed prices as proposals, not active approved pricing. |
+| Fault Finding | Detailed observation-led, timeline-aware, optional-readings diagnostic workflow. | Whole-app Fault Finding / Problem Solver remains required. | Retain the detailed v1.20 workflow; do not reduce it to a static symptom list. |
+| Additional requested page | v1.20 does not identify the separately mentioned new page. | P-037 remains open pending the original page description. | Keep P-037 unresolved. Do not invent a page or close the item based on this register. |
+
+## Historical Base44 facts — not current totals
+
+The v1.20 source register contains observations from different audit dates:
+- 114 FishProfile records, all drafts and none published at the 16 December 2026 audit.
+- 12 shrimp CatalogueEntry research candidates.
+- A later update reported 17 published freshwater profiles and 3 Chemistry entries.
+- 29 fish groups were previously reported.
+- Seven profile photos were reported missing.
+- Five catalogue batches were previously supplied and need reconciliation.
+- Aqua Marindo parts 1, 2, 4 and 5 were available in earlier working context; part 3 was unverified.
+- Base44 app version `0f2daed410a35ebd989fc32aecd8d36030b6ff33` was the last version recorded in v1.20 and may be stale.
+- Base44 integration credits were recorded as exhausted on 17 December 2026.
+
+These are historical checkpoints, not a current verified state. Recount and inspect the live Base44 app before using them as current facts. Do not combine counts from different audit dates.
+
+## Original requirements retained in the supporting documentation
+
+The following detailed requirements from v1.20 must remain represented, even where the newer master register summarises them:
+- Fish-first water-type hierarchy and Catfish/Cichlid subcategory decisions.
+- Crustaceans parent directory and supplier-name identification safeguards.
+- Detailed aquarium dimensions, footprint and adult-size suitability.
+- Beginner setup sequence, fish-first planning and cycling.
+- Species profile structure and image rights.
+- AI catalogue-first search, external research separation and uncertainty.
+- Research provenance, source conflict handling, publication workflow and batch reconciliation.
+- Public and tank-specific compatibility reasoning.
+- My Aquarium inhabitants including live plants; tank calculator and water/additive history.
+- Observation-led Fault Finding with timelines, optional readings, ranked causes and safe immediate actions.
+- Food and nutrition coverage.
+- Marketplace seller types, listing types, WhatsApp, AA Inbox, supplier document processing and private-address protections.
+- Current monthly/no-commission direction while preserving undecided prices and historical proposals.
+- User recovery, admin roles, audit trails, exceptional account deletion and privacy.
+- Base44 change procedure, rollback and testing controls.
+
+## Current GitHub implementation checkpoint
+
+As of this reconciliation commit:
+- Original v1.20 has been archived.
+- The homepage now renders the five agreed primary selections.
+- Global navigation includes My Aquarium and Fault Finding outside the five homepage selections.
+- Fish, Plants and Snails directory views begin with water-type selection.
+- The Shrimp entry exposes the wider Crustaceans grouping.
+- Chemistry has water-environment and parameter-topic navigation, including a marine organism list with coral groups and separate anemones.
+- These are navigation and information-architecture foundations only. There are no connected species records, no persistent My Aquarium data, no live AI search, no diagnostic engine and no verified production backend yet.
+- No Base44 migration or production cutover has occurred.
+
+## Reconciliation workflow
+
+For each new original register or historical discussion:
+1. Preserve the source unchanged with date/version.
+2. Compare each requirement against the current master and supporting registers.
+3. Classify it as retained, superseded by a later user decision, unresolved, or newly added.
+4. Update the correct supporting documents and tests.
+5. Record the change and evidence.
+6. Never mark implementation complete solely because the documentation was updated.
