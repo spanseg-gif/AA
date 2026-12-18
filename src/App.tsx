@@ -14,7 +14,7 @@ import { FOOD_PRODUCT_PREVIEW, CHEMISTRY_PRODUCT_PREVIEW, type AquariumProductPr
 type TankFish = { id: string; name: string; quantity: number };
 type Tank = { id: string; name: string; waterType: string; volume: string; fish: TankFish[] };
 const DEMO_FISH = FISH_PREVIEW_RECORDS.map(fish => fish.commonName);
-type Page = 'Home' | 'Fresh Water' | 'Marine Water' | 'Brackish Water' | 'Chemistry' | 'Food' | 'AI Search' | 'My Aquarium' | 'Fault Finding' | 'Compatibility Checker';
+type Page = 'Home' | 'Fresh Water' | 'Marine Water' | 'Brackish Water' | 'Chemistry' | 'Food' | 'AI Search' | 'My Aquarium' | 'Beginner Tank' | 'Fault Finding' | 'Compatibility Checker';
 const primaryPages: { name: Page; icon: typeof Fish; description: string }[] = [
   { name: 'Fresh Water', icon: Waves, description: 'Explore freshwater fish, crustaceans, snails, plants and other life.' },
   { name: 'Marine Water', icon: Fish, description: 'Explore marine fish, reef life, corals, anemones and invertebrates.' },
@@ -137,6 +137,7 @@ function App() {
     Food: 'Learn how to choose suitable food for your aquarium animals, understand feeding habits and explore food brands and products listed by South African retailers.',
     'AI Search': 'Search by common name, scientific name, synonym, trade name or natural-language question.',
     'My Aquarium': 'Create tanks and test adding demo inhabitants. Preview data is stored locally in this browser only.',
+    'Beginner Tank': 'A guided, step-by-step route from choosing a tank and preparing water to cycling, testing and safely introducing the first inhabitants.',
     'Fault Finding': 'Describe symptoms and a timeline. Diagnostic guidance should explain possible causes and uncertainty.',
     'Compatibility Checker': 'Compare two or more organisms and understand the reasons behind compatibility risks. The live evidence engine is not connected yet.',
   };
@@ -164,12 +165,13 @@ function App() {
               <Icon size={18} /><span>{name}</span>
             </button>
           ))}
-          <button className={`nav-item ${active === 'Compatibility Checker' ? 'selected' : ''}`} onClick={() => navigate('Compatibility Checker')}><HeartPulse size={18} /><span>Compatibility Checker</span></button>
           <button className={`nav-item ${active === 'AI Search' ? 'selected' : ''}`} onClick={() => navigate('AI Search')}><Search size={18} /><span>AI Search</span></button>
           <div className="nav-divider" />
-          <div className="nav-label">YOUR AQUARIUM</div>
+          <div className="nav-label">MY TANK</div>
           <button className={`nav-item ${active === 'My Aquarium' ? 'selected' : ''}`} onClick={() => navigate('My Aquarium')}><Waves size={18} /><span>My Aquarium</span></button>
+          <button className={`nav-item ${active === 'Beginner Tank' ? 'selected' : ''}`} onClick={() => navigate('Beginner Tank')}><BookOpen size={18} /><span>Beginner Tank</span></button>
           <button className={`nav-item ${active === 'Fault Finding' ? 'selected' : ''}`} onClick={() => navigate('Fault Finding')}><AlertCircle size={18} /><span>Fault Finding</span></button>
+          <button className={`nav-item ${active === 'Compatibility Checker' ? 'selected' : ''}`} onClick={() => navigate('Compatibility Checker')}><HeartPulse size={18} /><span>Compatibility Checker</span></button>
           <div className="sidebar-foot"><span className="status-dot" /> GitHub development preview</div>
         </aside>
 
@@ -457,9 +459,38 @@ function App() {
                     <div className="selection-title"><div><h2>My tanks</h2><p>{tanks.length} {tanks.length === 1 ? 'tank' : 'tanks'} created in this browser</p></div></div>
                     {tanks.length === 0 ? <div className="tank-empty"><Waves size={24} /><strong>No tanks added yet</strong><span>Your new tanks will appear here.</span></div> : <div className="tank-card-list">{tanks.map(tank => <article className="tank-card tank-card-expanded" key={tank.id}><span className="tank-card-icon"><Waves size={21} /></span><div className="tank-card-main"><strong>{tank.name}</strong><span>{tank.waterType}{tank.volume ? ' · ' + tank.volume : ''}</span><small>{(tank.fish || []).reduce((sum, fish) => sum + fish.quantity, 0)} demo fish · {(tank.fish || []).length} entries</small><button className="text-button" onClick={() => setSelectedTankId(selectedTankId === tank.id ? '' : tank.id)}>{selectedTankId === tank.id ? 'Close tank' : 'Manage tank'}</button>{selectedTankId === tank.id && <div className="tank-manage"><label>Add demo fish<select value={demoFishName} onChange={event => setDemoFishName(event.target.value)}>{DEMO_FISH.map(fish => <option key={fish}>{fish}</option>)}</select></label><label>Quantity<input type="number" min="1" max="99" value={demoFishQuantity} onChange={event => setDemoFishQuantity(event.target.value)}/></label><button className="primary-button" onClick={() => addDemoFish(tank.id)}><Plus size={15}/> Add fish</button>{(tank.fish || []).length > 0 && <div className="tank-inhabitants">{tank.fish.map(fish => <div key={fish.id}><span>{fish.quantity} × {fish.name} <small>DEMO</small></span><button className="text-button" onClick={() => removeTankFish(tank.id, fish.id)}>Remove</button></div>)}</div>}</div>}</div></article>)}</div>}
                   </div>
-                  <div className="setup-link"><BookOpen size={16} /> Beginner Setups will be added as a guided setup journey inside My Aquarium.</div>
+                  <div className="tank-tools-grid">
+                    <button className="tank-tool-card" onClick={() => navigate('Beginner Tank')}><BookOpen size={21}/><strong>Beginner Tank</strong><span>Start from zero and follow the setup, cycling and stocking steps.</span><b>Open guide <ChevronRight size={15}/></b></button>
+                    <button className="tank-tool-card" onClick={() => navigate('Fault Finding')}><AlertCircle size={21}/><strong>Fault Finding</strong><span>Work through symptoms, water tests and possible causes.</span><b>Find a problem <ChevronRight size={15}/></b></button>
+                    <button className="tank-tool-card" onClick={() => navigate('Compatibility Checker')}><HeartPulse size={21}/><strong>Compatibility Checker</strong><span>Understand why tankmates may or may not work together.</span><b>Check compatibility <ChevronRight size={15}/></b></button>
+                  </div>
                 </div>
               )}
+              {active === 'Beginner Tank' && (
+                <div className="beginner-tank-page">
+                  <div className="selection-block">
+                    <span className="eyebrow">MY TANK / START HERE</span>
+                    <h2>Build a healthy aquarium step by step</h2>
+                    <p className="chemistry-readable">This guide is for someone starting with no aquarium experience. Follow the order: plan first, prepare the water, cycle the filter, test, then add suitable inhabitants slowly. You do not need to buy fish or chemicals before understanding what your tank needs.</p>
+                    <div className="beginner-step-list">
+                      <article><b>01</b><div><h3>Choose the right tank and location</h3><p>Decide whether you want freshwater, marine or brackish water. Choose a stable, level location away from direct sunlight and heat sources. Tank size and footprint affect which species can live comfortably.</p><strong>Why it matters:</strong><span>A larger, appropriately stocked volume is generally more stable and gives animals room; a small tank is not automatically easier.</span></div></article>
+                      <article><b>02</b><div><h3>Plan the inhabitants before buying</h3><p>Research adult size, group needs, temperament, water conditions, swimming space and whether the species can live with plants, shrimp or snails.</p><strong>Why it matters:</strong><span>Fish sold as small juveniles may grow much larger, eat tankmates or need groups. Compatibility depends on the actual combination and tank, not just species names.</span></div></article>
+                      <article><b>03</b><div><h3>Set up equipment and prepare water</h3><p>Install suitable filtration and heating where required. Treat tap water for chlorine or chloramine using a conditioner whose label covers your water supply. Start the filter and provide good oxygenation.</p><strong>Why it matters:</strong><span>Chlorine/chloramine can harm aquatic animals and beneficial bacteria. A water conditioner does not cycle a tank or remove the need for testing.</span></div></article>
+                      <article><b>04</b><div><h3>Cycle the aquarium before adding animals</h3><p>Grow beneficial bacteria in the filter using a controlled fishless ammonia source. The bacteria process ammonia into nitrite, then another group processes nitrite into nitrate.</p><strong>Why it matters:</strong><span>Ammonia and nitrite are toxic to fish and invertebrates. Adding fish to produce waste exposes them to the cycling process and is not recommended.</span></div></article>
+                      <article><b>05</b><div><h3>Test and confirm the cycle</h3><p>Use appropriate tests for ammonia and nitrite during cycling; also monitor nitrate and the water parameters needed by your chosen species. Follow a reliable fishless-cycle method rather than relying on a fixed number of days.</p><strong>Why it matters:</strong><span>Clear water, bubbles, or a bottle claiming to start bacteria cannot prove the filter is ready. Test results are the evidence.</span></div></article>
+                      <article><b>06</b><div><h3>Add inhabitants gradually</h3><p>Only after the cycle is confirmed, acclimate a small, suitable first group. Avoid adding many animals at once. Monitor water quality after each addition and ensure group sizes and tankmates are appropriate.</p><strong>Why it matters:</strong><span>Every new animal adds waste and changes the biological load. Gradual stocking gives the filter time to adjust and makes problems easier to identify.</span></div></article>
+                      <article><b>07</b><div><h3>Maintain the aquarium</h3><p>Keep the filter running, perform appropriate partial water changes, remove excess waste, feed carefully and monitor the animals. Clean filter media gently in removed aquarium water when needed; do not replace all biological media at once.</p><strong>Why it matters:</strong><span>Over-cleaning or replacing the filter media can remove beneficial bacteria and cause ammonia or nitrite spikes.</span></div></article>
+                    </div>
+                    <div className="chemistry-caution"><AlertCircle size={18}/><span><strong>Beginner rule:</strong> Do not add medicine, salt, pH adjusters or algae treatment “just in case”. Identify the problem, test the water and check whether the product is safe for every fish, plant, shrimp and snail in the aquarium.</span></div>
+                    <div className="tank-tools-grid">
+                      <button className="tank-tool-card" onClick={() => navigate('Chemistry')}><FlaskConical size={21}/><strong>Learn water chemistry</strong><span>Understand cycling, tests and treatments.</span><b>Open Chemistry <ChevronRight size={15}/></b></button>
+                      <button className="tank-tool-card" onClick={() => navigate('Compatibility Checker')}><HeartPulse size={21}/><strong>Check tankmates</strong><span>Understand the risks before buying new animals.</span><b>Check compatibility <ChevronRight size={15}/></b></button>
+                      <button className="tank-tool-card" onClick={() => navigate('My Aquarium')}><Waves size={21}/><strong>Set up My Aquarium</strong><span>Create your tank and add its details.</span><b>Open My Aquarium <ChevronRight size={15}/></b></button>
+                    </div>
+                  </div>
+                </div>
+              )}
+
               {active === 'Fault Finding' && (
                 <div className="empty-state"><span className="empty-icon"><AlertCircle size={27} /></span><h2>Describe the problem</h2><p>Fault Finding will accept ordinary-language observations, a timeline and optional water readings. It will explain possible causes and uncertainty rather than claim an unverified diagnosis.</p><label className="search-box"><Search size={18} /><input placeholder="Describe what is happening in your aquarium…" /></label></div>
               )}
