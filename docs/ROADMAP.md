@@ -19,6 +19,7 @@ This roadmap governs the independent GitHub implementation. Base44 remains the e
 - [x] Preserve Crustaceans as the wider directory behind the Shrimp homepage entry.
 - [x] Include marine coral groups and separate anemones in Marine navigation.
 - [ ] Add proper route handling and browser history.
+- [ ] Publish a public development preview on GitHub Pages; preview must be clearly labelled as work in progress.
 - [ ] Add responsive/accessibility checks and automated UI tests.
 - [ ] Replace remaining decorative/illustrative art with approved licensed assets when assets are available.
 
@@ -55,6 +56,7 @@ This roadmap governs the independent GitHub implementation. Base44 remains the e
 ## Phase 5 — Administration, security and data operations
 - [ ] Admin catalogue and review queue.
 - [ ] Role-based server-side access control.
+- [ ] User account registration, login/logout and secure session handling.
 - [ ] User account recovery and privacy controls.
 - [ ] Audit events for admin actions.
 - [ ] Data export, backup and restore.
@@ -62,6 +64,7 @@ This roadmap governs the independent GitHub implementation. Base44 remains the e
 - [ ] Marketplace remains disabled and denied server-side.
 
 ## Phase 6 — Marketplace (private development only)
+- [ ] Build Marketplace privately as a separate, feature-gated area while keeping all public navigation, pages, search results and API actions hidden/denied.
 - [ ] Build seller and listing workflows behind server-side feature gates.
 - [ ] Build supplier document intake and human confirmation workflow.
 - [ ] Implement seller contact preferences and WhatsApp link generation.
