@@ -74,3 +74,20 @@ A test is complete only when its actual result and evidence are recorded. A UI m
 ## Test evidence format
 
 For each execution record: date, commit SHA, environment/browser/device, steps, expected result, actual result, pass/fail/blocked, screenshot/log/reference, regression checks and tester.
+
+
+## Fish and product image preview tests — 18 December 2026
+
+- [ ] Fresh Water → Fish → Livebearers displays Guppy and Platy preview cards.
+- [ ] Fresh Water → Fish → Tetras displays Neon tetra.
+- [ ] Fresh Water → Fish → Bettas displays Betta with Moderate difficulty and individual-housing caution.
+- [ ] Fresh Water → Fish → Danios displays Zebra danio.
+- [ ] Fresh Water → Fish → Catfish displays Bronze cory with its former-name note.
+- [ ] Fresh Water → Fish → Barbs displays Cherry barb.
+- [ ] Every fish card displays common name first and scientific name second, source link, research-preview status and source-reported values.
+- [ ] “Use in tank test” routes to My Aquarium and selects the fish name in the demo selector.
+- [ ] Food displays Hikari package image; Chemistry displays API Stress Coat and Tetra AquaSafe bottle images.
+- [ ] Product image failure/absence falls back to brand/product text without a broken or unrelated image.
+- [ ] Product cards link to the exact retailer listing and show image-rights review notice.
+- [ ] No product price, live stock guarantee, universal dosing advice or product endorsement is invented.
+- [ ] Verify mobile layout, image loading, broken-image fallback, keyboard navigation and external links in browser/device QA.
