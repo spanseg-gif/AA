@@ -72,3 +72,23 @@ export const CHEMISTRY_TOPICS = [
   'Salinity / specific gravity', 'TDS / conductivity', 'Phosphate',
   'Calcium and magnesium', 'CO₂',
 ];
+
+export const WATER_TYPE_ORGANISM_GROUPS: Record<WaterType, string[]> = {
+  Freshwater: [
+    'Freshwater fish',
+    'Freshwater shrimp',
+    'Crayfish and other freshwater crustaceans',
+    'Freshwater crabs where validated',
+    'Freshwater snails and molluscs',
+    'Freshwater aquatic plants',
+    'Other freshwater invertebrates',
+  ],
+  Brackish: [
+    'Brackish fish',
+    'Brackish-tolerant shrimp and crustaceans',
+    'Brackish-tolerant snails and molluscs',
+    'Species-specific brackish-tolerant plants',
+    'Other verified brackish organisms',
+  ],
+  Marine: MARINE_ORGANISMS,
+};
