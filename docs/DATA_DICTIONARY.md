@@ -126,3 +126,40 @@ Can share the inhabitant framework where appropriate, but must preserve plant-sp
 - AuditEvent records actual actor, affected user/record, action, timestamp and before/after values.
 - FeatureFlag controls release gates. Marketplace disabled must be enforced server-side.
 - Never store plaintext passwords or secrets in application records or repository files.
+
+
+## Canonical product knowledge
+
+### Product (canonical)
+- id, brand/manufacturer, exactName, variant/formula, packSize, productType, primaryFunction, secondaryFunctions, aliases/searchTerms
+- activeIngredients/composition/guaranteedAnalysis, intendedUse, limitations, exclusions, targetWaterTypes, targetOrganisms, targetProblems/conditions
+- labelDose, doseUnits, applicationMethod, frequency, duration, filtrationInstructions, monitoringInstructions, contraindications, interactions, livestockSensitivity, overdoseRisks
+- manufacturerSources, independentEvidence, evidenceQuality, uncertainty, reviewer, reviewedAt, reviewDueAt, publicationStatus
+- South African retailer listings (retailer, exact product URL, pack variant, price/dateChecked, stock/dateChecked)
+- image source, owner, licence/permission, attribution, permittedUse, altText
+
+### ProductContextLink (many-to-many)
+- id, productId, appContext (Plants, Food/Fish Nutrition, Fish Health, Invertebrate Health, Water Preparation, Water Clarity, Algae Control, Chemistry, Fault Finding, My Aquarium), contextTopic, displaySummary, relevanceEvidence
+- A product has one canonical Product identity and zero or more context links. Context links never create duplicate product records.
+
+### ProductVariant (only where needed)
+- id, productId, exactVariantName, formula/strength, packSize, regionalLabel, labelSource, variantStatus
+- Use a separate variant when formula, strength, directions or regional label differ materially; do not merge variant-specific dosing/safety.
+
+### ProductRetailerListing
+- id, productId, variantId, retailer, exactListingUrl, packSize, observedPriceZAR, priceCheckedAt, stockStatus, stockCheckedAt
+- Retailer listing and availability are dated observations, not permanent product facts.
+
+### ProductEvidence
+- id, productId, sourceType (manufacturer label, manufacturer page, SDS, independent study, veterinary reference, retailer listing), sourceUrl, publicationDate, accessedAt, evidenceStrength, claimSupported, limitations
+- Separate manufacturer marketing claims from independent evidence and AA interpretation.
+
+### ProductImageRights
+- id, productId, imageUrl, sourceOwner, licenceOrPermission, permissionEvidence, attribution, allowedUse, checkedAt
+- Do not embed retailer/manufacturer product images without verified permission/licence; use exact listing links and neutral placeholders until cleared.
+
+### ProductSafetyReview
+- id, productId, variantId, targetWaterType, targetOrganism, risk, contraindication, biofilterImpact, plantImpact, invertebrateImpact, evidence, reviewer, reviewedAt
+- Medicine dosing and safety must be variant/label-specific. Freshwater Ich and marine Cryptocaryon remain distinct treatment contexts.
+
+Product identity, variants, context links, retailer listings, evidence, image rights and safety review must remain separate so changes can be audited without duplicating the product.
