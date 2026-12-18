@@ -66,6 +66,7 @@ function App() {
   const [tanks, setTanks] = useState<Tank[]>([]);
   const [, setDemoFishName] = useState(DEMO_FISH[0]);
   const [selectedTankId, setSelectedTankId] = useState('');
+  const [relocationSourceTankId, setRelocationSourceTankId] = useState('');
   const [chemistryTopic, setChemistryTopic] = useState('start');
   const [chemistryTreatmentTab, setChemistryTreatmentTab] = useState('Water');
   const [treatmentTopic, setTreatmentTopic] = useState('white-spots');
@@ -457,13 +458,14 @@ function App() {
               {active === 'Compatibility Checker' && (
                 <div className="selection-block compatibility-panel">
                   <h2>Compatibility Checker</h2>
-                  {tanks.find(t=>t.id===selectedTankId) ? <div className="tank-compatibility-context">
-                    <h3>{tanks.find(t=>t.id===selectedTankId)?.name}</h3>
-                    <p>Tank-specific context selected. Recorded inhabitants and quantities:</p>
-                    {(tanks.find(t=>t.id===selectedTankId)?.fish||[]).length===0 ? <p className="tank-empty-inline">This tank has no inhabitants recorded. Add them in My Aquarium before a compatibility assessment can be attempted.</p> :
-                      <ul>{(tanks.find(t=>t.id===selectedTankId)?.fish||[]).map(f=><li key={f.id}>{f.quantity} × {f.name} ({f.group||'Fish'})</li>)}</ul>}
-                    <p>Tank type: {tanks.find(t=>t.id===selectedTankId)?.waterType}. Dimensions: {tanks.find(t=>t.id===selectedTankId)?.length||'not entered'} × {tanks.find(t=>t.id===selectedTankId)?.width||'not entered'} × {tanks.find(t=>t.id===selectedTankId)?.height||'not entered'} cm.</p>
-                  </div> : <p>Enter two or more species to prepare a general comparison.</p>}
+                  <div className="tank-compatibility-context">
+                    <h3>Tank-to-tank / emergency transfer check</h3>
+                    <p>Select the tank the inhabitants are coming from, then choose the destination tank you may need to move them into.</p>
+                    <label className="species-entry"><span>Moving inhabitants from</span><select value={relocationSourceTankId} onChange={e=>setRelocationSourceTankId(e.target.value)}><option value="">Choose source tank</option>{tanks.map(t=><option key={t.id} value={t.id}>{t.name}</option>)}</select></label>
+                    <label className="species-entry"><span>Destination tank to assess</span><select value={selectedTankId} onChange={e=>setSelectedTankId(e.target.value)}><option value="">Choose destination tank</option>{tanks.filter(t=>t.id!==relocationSourceTankId).map(t=><option key={t.id} value={t.id}>{t.name}</option>)}</select></label>
+                    {tanks.find(t=>t.id===relocationSourceTankId)&&<div><h4>Inhabitants to relocate · {tanks.find(t=>t.id===relocationSourceTankId)?.name}</h4>{(tanks.find(t=>t.id===relocationSourceTankId)?.fish||[]).length?<ul>{(tanks.find(t=>t.id===relocationSourceTankId)?.fish||[]).map(f=><li key={f.id}>{f.quantity} × {f.name} ({f.group||'Fish'})</li>)}</ul>:<p>No inhabitants recorded in the source tank.</p>}<p>Plants: {(tanks.find(t=>t.id===relocationSourceTankId)?.plantEntries||[]).map(p=>p.name).join(', ')||'No structured plants recorded'}</p></div>}
+                    {tanks.find(t=>t.id===selectedTankId)&&<div><h4>Existing destination occupants · {tanks.find(t=>t.id===selectedTankId)?.name}</h4>{(tanks.find(t=>t.id===selectedTankId)?.fish||[]).length?<ul>{(tanks.find(t=>t.id===selectedTankId)?.fish||[]).map(f=><li key={f.id}>{f.quantity} × {f.name} ({f.group||'Fish'})</li>)}</ul>:<p>Destination has no recorded inhabitants.</p>}<p>Water type: {tanks.find(t=>t.id===selectedTankId)?.waterType||'not entered'} · Volume: {tanks.find(t=>t.id===selectedTankId)?.volume||'not entered'} L · Dimensions: {tanks.find(t=>t.id===selectedTankId)?.length||'not entered'} × {tanks.find(t=>t.id===selectedTankId)?.width||'not entered'} × {tanks.find(t=>t.id===selectedTankId)?.height||'not entered'} cm.</p></div>}
+                  </div>
                   <div className="species-compare-grid">{compatibilitySpecies.map((species,index)=><label className="species-entry" key={index}><span>{'Species '+(index+1)}</span><input value={species} onChange={event=>{const next=[...compatibilitySpecies];next[index]=event.target.value;setCompatibilitySpecies(next);setCompatibilityMessage('');}} placeholder="Common or scientific name"/></label>)}</div>
                   <div className="compare-actions">
                     {compatibilitySpecies.length<4&&<button className="secondary-button" onClick={()=>setCompatibilitySpecies([...compatibilitySpecies,''])}><Plus size={15}/> Add another species</button>}
@@ -484,7 +486,7 @@ function App() {
                 </div>
               )}
 
-              {active === 'My Aquarium' && <MyAquarium onTanksChange={next => setTanks(next as unknown as Tank[])} onSelectTank={setSelectedTankId} />}
+              {active === 'My Aquarium' && <MyAquarium onTanksChange={next => setTanks(next as unknown as Tank[])} onSelectTank={setSelectedTankId} onOpenCompatibility={id=>{setRelocationSourceTankId(id);setSelectedTankId('');setCompatibilitySpecies(['','']);setCompatibilityMessage('');navigate('Compatibility Checker');}} />}
               {active === 'Beginner Tank' && (
                 <div className="beginner-tank-page">
                   <div className="selection-block">
