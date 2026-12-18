@@ -13,7 +13,8 @@ import { CATALOGUE_RESEARCH_CANDIDATES } from './data/catalogue-research';
 import { FOOD_PRODUCT_PREVIEW, CHEMISTRY_PRODUCT_PREVIEW, type AquariumProductPreview } from './data/aquarium-products';
 
 type TankFish = { id: string; name: string; quantity: number; group?: string };
-type Tank = { id: string; name: string; waterType: string; volume: string; length?: string; width?: string; height?: string; fish: TankFish[]; plants?: string; equipment?: string; readings?: string; history?: string };
+type Tank = { id: string; name: string; waterType: string; volume: string; length?: string; width?: string; height?: string; fish: TankFish[]; plants?: string; equipment?: string; readings?: string; treatments?: string; history?: string };
+type FaultReport = { id:string; tankName:string; symptom:string; affected:string; started:string; progress:string; changes:string; readings:string; createdAt:string };
 const DEMO_FISH = FISH_PREVIEW_RECORDS.map(fish => fish.commonName);
 type Page = 'Home' | 'Fresh Water' | 'Marine Water' | 'Brackish Water' | 'Chemistry' | 'Food' | 'AI Search' | 'My Aquarium' | 'Beginner Tank' | 'Fault Finding' | 'Compatibility Checker';
 const primaryPages: { name: Page; icon: typeof Fish; description: string }[] = [
@@ -71,12 +72,13 @@ function App() {
   const [chemistryTopic, setChemistryTopic] = useState('start');
   const [chemistryTreatmentTab, setChemistryTreatmentTab] = useState('Water');
   const [foodTopic, setFoodTopic] = useState('start');
-  const [faultSymptom,setFaultSymptom]=useState(''); const [faultAffected,setFaultAffected]=useState(''); const [faultStarted,setFaultStarted]=useState(''); const [faultProgress,setFaultProgress]=useState(''); const [faultChanges,setFaultChanges]=useState(''); const [faultReadings,setFaultReadings]=useState(''); const [faultResult,setFaultResult]=useState('');
+  const [faultSymptom,setFaultSymptom]=useState(''); const [faultAffected,setFaultAffected]=useState(''); const [faultStarted,setFaultStarted]=useState(''); const [faultProgress,setFaultProgress]=useState(''); const [faultChanges,setFaultChanges]=useState(''); const [faultReadings,setFaultReadings]=useState(''); const [faultResult,setFaultResult]=useState(''); const [faultReports,setFaultReports]=useState<FaultReport[]>([]);
 
   useEffect(() => {
     try {
       const saved = window.localStorage.getItem('aa-preview-tanks-v1');
       if (saved) setTanks(JSON.parse(saved) as Tank[]);
+      const savedReports=window.localStorage.getItem('aa-preview-fault-reports-v1'); if(savedReports) setFaultReports(JSON.parse(savedReports) as FaultReport[]);
     } catch {
       setTankMessage('Saved preview tanks could not be loaded from this browser.');
     }
@@ -94,6 +96,7 @@ function App() {
 
   const addPreviewTank = (event: React.FormEvent<HTMLFormElement>) => {
     event.preventDefault();
+    if (tanks.length >= 20) { setTankMessage('The preview supports up to 20 tank workspaces.'); return; }
     if (!tankName.trim()) {
       setTankMessage('Please enter a name for your tank.');
       return;
@@ -106,7 +109,7 @@ function App() {
 
   const updateTank = (tankId: string, patch: Partial<Tank>) => savePreviewTanks(tanks.map(tank => tank.id === tankId ? { ...tank, ...patch } : tank));
 
-  const submitFaultFinding = (event: React.FormEvent<HTMLFormElement>) => { event.preventDefault(); const selected=tanks.find(tank=>tank.id===selectedTankId); setFaultResult('Observation report captured'+(selected?' for '+selected.name:'')+'. This preview does not yet have a validated diagnostic engine, so it will not invent a cause or diagnosis.'); };
+  const submitFaultFinding = (event: React.FormEvent<HTMLFormElement>) => { event.preventDefault(); const selected=tanks.find(tank=>tank.id===selectedTankId); const report:FaultReport={id:String(Date.now()),tankName:selected?.name||'No tank selected',symptom:faultSymptom,affected:faultAffected,started:faultStarted,progress:faultProgress,changes:faultChanges,readings:faultReadings,createdAt:new Date().toLocaleString()}; const next=[report,...faultReports]; setFaultReports(next); try{window.localStorage.setItem('aa-preview-fault-reports-v1',JSON.stringify(next));setFaultResult('Observation report saved on this device for '+report.tankName+'.');}catch{setFaultResult('Report captured for this session, but this browser could not save it.');} };
 
   const addDemoFish = (tankId: string) => {
     const quantity = Math.max(1, Math.min(99, Number(demoFishQuantity) || 1));
@@ -425,7 +428,7 @@ function App() {
                     <label>Optional water readings<textarea value={faultReadings} onChange={e=>setFaultReadings(e.target.value)} placeholder="Values with units/test method, or unknown/not tested"/></label>
                     <button className="primary-button" type="submit">Save observation report <ChevronRight size={16}/></button>
                   </form>
-                  {faultResult&&<div className="cross-note"><AlertCircle size={17}/>{faultResult}</div>}
+                  {faultResult&&<div className="cross-note"><AlertCircle size={17}/>{faultResult}</div>}{faultReports.length>0&&<div className="fault-report-list"><h3>Saved observation reports</h3>{faultReports.slice(0,5).map(report=><article key={report.id}><strong>{report.tankName} · {report.createdAt}</strong><p>{report.symptom}</p><small>Started: {report.started||'Not stated'} · Affected: {report.affected||'Not stated'}</small></article>)}</div>}
                   <div className="compatibility-checklist"><h3>Immediate safety checks</h3><ul><li>Check filter flow, circulation, heater/chiller and aeration.</li><li>If animals are gasping, increase surface agitation and promptly check temperature, ammonia and nitrite.</li><li>Do not medicate based on symptoms alone, especially with shrimp, snails, corals or plants present.</li><li>For rapid deterioration or severe distress, seek an aquatic veterinarian or experienced specialist promptly.</li></ul></div>
                   <p className="topic-help">This is a working observation and triage intake. It does not yet calculate likely causes or diagnose disease.</p>
                 </div>
@@ -493,7 +496,7 @@ function App() {
                         <h3>Plants and aquascape</h3><textarea className="tank-notes" value={tank.plants||''} onChange={e=>updateTank(tank.id,{plants:e.target.value})} placeholder="Plant species, quantities, placement and notes"/>
                         <h3>Equipment and environment</h3><textarea className="tank-notes" value={tank.equipment||''} onChange={e=>updateTank(tank.id,{equipment:e.target.value})} placeholder="Filter, heater/chiller, lighting, substrate, aeration and flow"/>
                         <h3>Water readings and test history</h3><textarea className="tank-notes" value={tank.readings||''} onChange={e=>updateTank(tank.id,{readings:e.target.value})} placeholder="Date/time, temperature, pH, ammonia, nitrite, nitrate, GH, KH, salinity, units and test method"/>
-                        <h3>Treatments, maintenance and observations</h3><textarea className="tank-notes" value={tank.history||''} onChange={e=>updateTank(tank.id,{history:e.target.value})} placeholder="Record product/dose/date separately from measured readings; add water changes, cleaning and livestock observations."/>
+                        <h3>Chemical additions and treatments</h3><textarea className="tank-notes" value={tank.treatments||''} onChange={e=>updateTank(tank.id,{treatments:e.target.value})} placeholder="Product/substance, purpose, dose, date/time, label instructions and warnings. Keep separate from test results."/><h3>Maintenance and observations</h3><textarea className="tank-notes" value={tank.history||''} onChange={e=>updateTank(tank.id,{history:e.target.value})} placeholder="Water changes, filter maintenance, cleaning, livestock observations, health events and notes."/>
                         <div className="tank-workspace-actions"><button className="secondary-button" onClick={()=>navigate('Fault Finding')}>Report a problem</button><button className="primary-button" onClick={()=>navigate('Compatibility Checker')}>Check compatibility</button></div>
                       </div>}</div></article>)}</div>}
                   </div>
