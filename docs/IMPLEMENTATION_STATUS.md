@@ -348,6 +348,6 @@ Limitations and verification still required:
 - The older treatment finder/tabs remain in the page and still need consolidation into the new directory so users do not encounter duplicate navigation. Individual detail pages and a central canonical product library are not complete.
 - Added research/catalogue/fish/catfish-master-register.md with all 13 catfish directory groups, current app-connected candidate counts, research sequence and profile evidence requirements.
 - Catfish navigation retains Corydoras & Aspidoras as one user-facing directory and keeps Whiptails & twig catfish separate from Plecos. The 19 connected research candidates currently span four catfish groups; the other groups intentionally show research-queue states rather than invented species.
-- The Bronze cory preview record still needs its generic Catfish grouping reconciled to Corydoras & Aspidoras.
+- Reconciled the Bronze cory preview record to the Corydoras & Aspidoras directory group.
 - Chemistry and Catfish source changes are committed. Build, deployment, mobile visual QA, accessibility and full content review remain unverified until their checks pass.
 
