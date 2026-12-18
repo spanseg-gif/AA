@@ -44,6 +44,7 @@ function App() {
   const [demoFishName, setDemoFishName] = useState(DEMO_FISH[0]);
   const [demoFishQuantity, setDemoFishQuantity] = useState('1');
   const [chemistryTopic, setChemistryTopic] = useState('start');
+  const [foodTopic, setFoodTopic] = useState('start');
 
   useEffect(() => {
     try {
@@ -109,7 +110,7 @@ function App() {
     'Marine Water': 'Explore marine life by organism group. Corals and anemones are separate groups; species-level care and suitability require evidence review.',
     'Brackish Water': 'Choose an organism group, then explore organisms with evidence-supported brackish tolerance. Salinity and life-stage needs matter.',
     Chemistry: 'Learn how water chemistry works across freshwater, brackish and marine systems. Interpret readings in context.',
-    Food: 'Explore food categories and feeding guidance linked to the needs of individual species. Product and retailer listings are not connected yet.',
+    Food: 'Learn how to choose suitable food for your aquarium animals, understand feeding habits and explore food brands and products listed by South African retailers.',
     'AI Search': 'Search by common name, scientific name, synonym, trade name or natural-language question.',
     'My Aquarium': 'Create tanks and test adding demo inhabitants. Preview data is stored locally in this browser only.',
     'Fault Finding': 'Describe symptoms and a timeline. Diagnostic guidance should explain possible causes and uncertainty.',
@@ -262,11 +263,36 @@ function App() {
               )}
 
               {active === 'Food' && (
-                <div className="selection-block">
-                  <h2>Food categories</h2>
-                  <p>Feeding guidance will be linked to species profiles and life stages. These are planned navigation groups, not product recommendations.</p>
-                  <div className="group-grid">{['Flakes and micro-granules','Sinking pellets and wafers','Frozen foods','Live foods','Freeze-dried foods','Gel foods','Algae and vegetable foods','Specialist and species-specific diets'].map(item => <button className={`group-chip ${selectedSubcategory === item ? 'active' : ''}`} key={item} onClick={() => setSelectedSubcategory(item)}>{item}<ChevronRight size={15} /></button>)}</div>
-                  {selectedSubcategory && <div className="empty-state compact-empty"><h2>{selectedSubcategory}</h2><p>Food information and species-specific feeding records are not connected yet.</p></div>}
+                <div className="food-layout">
+                  <div className="selection-block food-start">
+                    <span className="eyebrow">BEGINNER FEEDING GUIDE</span>
+                    <h2>What should I feed my aquarium animals?</h2>
+                    <p className="food-lead">There is no single food that suits every aquarium animal. Start with the species, its natural diet, mouth size, feeding zone and life stage. Then choose a suitable complete food and add variety where it is appropriate.</p>
+                    <div className="food-step-grid">
+                      <article><b>1</b><strong>Identify the animal</strong><span>Check the species profile first. Fish, shrimp, snails, crabs, corals and other invertebrates can have very different nutritional needs.</span></article>
+                      <article><b>2</b><strong>Match the food to its diet</strong><span>Find out whether it is herbivorous, omnivorous, carnivorous, filter-feeding or has a specialised diet. Do not assume an algae wafer suits every bottom-dweller.</span></article>
+                      <article><b>3</b><strong>Choose the right size and format</strong><span>Consider mouth size and feeding zone: flakes, micro pellets, floating or sinking pellets, wafers, frozen, live or prepared specialist foods.</span></article>
+                      <article><b>4</b><strong>Feed small amounts and observe</strong><span>Follow the product label and species guidance. Watch whether all animals can eat, remove uneaten food and adjust to avoid waste and water-quality problems.</span></article>
+                    </div>
+                    <div className="chemistry-caution"><AlertCircle size={17}/><span><strong>Important:</strong> Overfeeding can pollute aquarium water. Do not use a generic feeding quantity for every species or tank. Fry, juveniles, adults, breeding animals and sick animals may need different feeding plans.</span></div>
+                  </div>
+                  <div className="selection-block food-topics-panel">
+                    <h2>Learn about food types</h2>
+                    <p>Choose a food type to understand what it is, where it may be useful and what to check before buying.</p>
+                    <div className="topic-grid">{['Flakes','Micro pellets and granules','Floating and sinking pellets','Wafers and tablets','Frozen foods','Live foods','Freeze-dried foods','Gel foods','Algae and vegetable foods','Fry and juvenile foods','Shrimp and invertebrate foods','Marine specialist foods'].map(topic => <button className={foodTopic === topic ? 'topic-chip active' : 'topic-chip'} key={topic} onClick={() => setFoodTopic(topic)}>{topic}</button>)}</div>
+                    {foodTopic === 'start' ? <p className="topic-help">Start by selecting the animal's species profile, then use these guides to understand the different food formats.</p> : <div className="topic-explainer"><h3>{foodTopic}</h3><p>{foodTopic === 'Flakes' ? 'Flakes are commonly used for many surface and mid-water fish, but size, ingredients and the fish’s natural diet still matter. Crush flakes for small mouths only when appropriate.' : foodTopic === 'Micro pellets and granules' ? 'Small pellets can suit fish that struggle with larger food. Check pellet size, whether they float or sink, and whether the formulation matches the species diet.' : foodTopic === 'Floating and sinking pellets' ? 'Floating foods suit animals that feed near the surface; sinking foods reach mid-water or bottom-feeding animals. Sinking does not automatically mean a food is suitable for every bottom-dweller.' : foodTopic === 'Wafers and tablets' ? 'Wafers and tablets are made for particular feeding behaviours and diets. Check whether the food is intended for herbivores, omnivores, shrimp or another group.' : foodTopic === 'Frozen foods' ? 'Frozen foods can provide variety and are useful for many carnivorous and omnivorous species. Use reputable aquarium-grade foods, thaw and portion appropriately, and avoid contamination.' : foodTopic === 'Live foods' ? 'Live foods can encourage natural hunting and feeding behaviour, but source them carefully. Wild-collected live food may introduce parasites, pathogens or pollutants.' : foodTopic === 'Freeze-dried foods' ? 'Freeze-dried foods are convenient, but they are not automatically a complete diet. Use them according to the label and species needs; some foods benefit from soaking first.' : foodTopic === 'Gel foods' ? 'Gel foods can be useful for certain fish and invertebrates and may allow custom portions. Check the target species and remove leftovers before they decay.' : foodTopic === 'Algae and vegetable foods' ? 'Vegetable-based foods can suit herbivorous and some omnivorous animals. Confirm the species actually eats plant matter; algae wafers are not a universal food.' : foodTopic === 'Fry and juvenile foods' ? 'Young animals often need smaller particles and more frequent feeding than adults. Exact frequency and food type depend on species and developmental stage.' : foodTopic === 'Shrimp and invertebrate foods' ? 'Shrimp and other invertebrates may graze biofilm, algae and detritus, but many need supplementary foods. Avoid overfeeding because leftovers can quickly affect water quality.' : 'Marine fish and invertebrates have varied diets. Select foods for the actual species and feeding method; corals and filter feeders may need specialised products and careful water-quality management.'}</p><p className="topic-help">This is introductory guidance only. Species-specific recommendations, feeding frequency and portion sizes must be supported by researched profiles and product labels.</p></div>}
+                  </div>
+                  <div className="selection-block food-brands">
+                    <h2>Food brands found through South African retailers</h2>
+                    <p>Examples with South African retailer listings or product pages. This is evidence of local listings, not a guarantee that every product is in stock at every shop.</p>
+                    <div className="brand-evidence-grid">
+                      <article><strong>Tetra</strong><span>Tropical flakes, crisps, granules, goldfish foods, wafers and specialist diets appear in South African retailer listings.</span><a href="https://petandpool.co.za/brand/tetra/" target="_blank" rel="noreferrer">View South African range ↗</a></article>
+                      <article><strong>Hikari</strong><span>Fish, betta, cichlid, marine, fry, bottom-feeder and shrimp foods are listed by South African aquarium shops.</span><a href="https://jungleaquatics.com/collections/hikari" target="_blank" rel="noreferrer">View local listings ↗</a></article>
+                      <article><strong>Dennerle and Dymax</strong><span>Fish foods and shrimp foods are listed by South African aquarium retailers. Check the exact formulation and target animal.</span><a href="https://aquaatlantis.co.za/collection/food/fish-food/" target="_blank" rel="noreferrer">View local listings ↗</a></article>
+                      <article><strong>Sera and Ocean Nutrition</strong><span>These brands appear in South African aquarium retail ranges; exact food products and current stock need product-level verification.</span><a href="https://www.petworld.co.za/collections/fish" target="_blank" rel="noreferrer">Retailer food range ↗</a></article>
+                    </div>
+                    <div className="cross-note"><BookOpen size={16}/> Each product record should include target species or animal group, freshwater/marine/brackish suitability, diet type, food format, particle size, life stage, ingredients, feeding directions, warnings, retailer, source and last-checked date. Never rank a product as “best” from brand recognition alone.</div>
+                  </div>
                 </div>
               )}
 
