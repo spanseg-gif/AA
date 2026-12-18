@@ -11,6 +11,7 @@ import {
 import { FISH_PREVIEW_RECORDS } from './data/fish-preview';
 import { CATALOGUE_RESEARCH_CANDIDATES } from './data/catalogue-research';
 import { FOOD_PRODUCT_PREVIEW, CHEMISTRY_PRODUCT_PREVIEW, type AquariumProductPreview } from './data/aquarium-products';
+import { TREATMENT_GUIDES, FOOD_GUIDES, FEEDING_GUILDS, LEARNING_SOURCES } from './data/learning-guides';
 
 type TankFish = { id: string; name: string; quantity: number; group?: string };
 type Tank = { id: string; name: string; waterType: string; volume: string; length?: string; width?: string; height?: string; fish: TankFish[]; plants?: string; equipment?: string; readings?: string; treatments?: string; history?: string };
@@ -72,7 +73,8 @@ function App() {
   const [demoFishQuantity, setDemoFishQuantity] = useState('1');
   const [chemistryTopic, setChemistryTopic] = useState('start');
   const [chemistryTreatmentTab, setChemistryTreatmentTab] = useState('Water');
-  const [foodTopic, setFoodTopic] = useState('start');
+  const [treatmentTopic, setTreatmentTopic] = useState('white-spots');
+  const [foodTopic, setFoodTopic] = useState('spirulina');
   const [faultSymptom,setFaultSymptom]=useState(''); const [faultAffected,setFaultAffected]=useState(''); const [faultStarted,setFaultStarted]=useState(''); const [faultProgress,setFaultProgress]=useState(''); const [faultChanges,setFaultChanges]=useState(''); const [faultReadings,setFaultReadings]=useState(''); const [faultResult,setFaultResult]=useState(''); const [faultReports,setFaultReports]=useState<FaultReport[]>([]);
 
   useEffect(() => {
@@ -141,6 +143,8 @@ function App() {
     [categories, search],
   );
   const filteredSubcategories = useMemo(() => currentCategory?.subcategories.filter(item => item.toLowerCase().includes(directorySearch.toLowerCase())) ?? [], [currentCategory, directorySearch]);
+  const selectedTreatmentGuide = TREATMENT_GUIDES.find(item => item.id === treatmentTopic) ?? TREATMENT_GUIDES[0];
+  const selectedFoodGuide = FOOD_GUIDES.find(item => item.id === foodTopic) ?? FOOD_GUIDES[0];
 
   const descriptions: Partial<Record<Page, string>> = {
     'Fresh Water': 'Choose an organism group, then explore its subcategories. Species appear here only when freshwater suitability has been researched and verified.',
@@ -338,6 +342,25 @@ function App() {
                     <span className="eyebrow">TREATMENTS AND PRODUCTS</span>
                     <h2>Choose what you are treating</h2>
                     <p className="chemistry-readable">A product that helps one aquarium problem can harm something else in the same tank. Always check the exact label, active ingredients and every inhabitant before using a treatment.</p>
+                    <div className="treatment-finder">
+                      <h3>What are you trying to solve?</h3>
+                      <p>Choose the symptom or test result. The guide explains what to check first and whether a product is actually needed.</p>
+                      <div className="treatment-topic-grid">{TREATMENT_GUIDES.map(guide => <button key={guide.id} className={treatmentTopic === guide.id ? 'treatment-topic active' : 'treatment-topic'} onClick={() => setTreatmentTopic(guide.id)}>{guide.title}</button>)}</div>
+                      <article className="treatment-guide-card">
+                        <span className="eyebrow">BEGINNER ACTION GUIDE</span>
+                        <h3>{selectedTreatmentGuide.title}</h3>
+                        <p>{selectedTreatmentGuide.whatItMeans}</p>
+                        <h4>What to do first</h4>
+                        <ol>{selectedTreatmentGuide.firstSteps.map(step => <li key={step}>{step}</li>)}</ol>
+                        <h4>What product type should I look for?</h4>
+                        <p>{selectedTreatmentGuide.productType}</p>
+                        <h4>South African product examples</h4>
+                        <div className="treatment-product-examples">{selectedTreatmentGuide.examples.map(example => <article key={example.brand + example.name}><strong>{example.brand} — {example.name}</strong><p>{example.note}</p><a href={example.url} target="_blank" rel="noreferrer">Manufacturer / South African product information ↗</a></article>)}</div>
+                        <h4>Important safety checks</h4>
+                        <ul className="treatment-safety-list">{selectedTreatmentGuide.cautions.map(item => <li key={item}>{item}</li>)}</ul>
+                        <div className="guide-sources"><strong>Sources and label references</strong>{selectedTreatmentGuide.sources.map(source => <a key={source.url} href={source.url} target="_blank" rel="noreferrer">{source.label} ↗</a>)}</div>
+                      </article>
+                    </div>
                     <div className="treatment-tabs" role="tablist" aria-label="Treatment categories">
                       {['Water','Fish','Plants','Shrimp and other invertebrates'].map(tab => <button role="tab" aria-selected={chemistryTreatmentTab === tab} className={chemistryTreatmentTab === tab ? 'treatment-tab active' : 'treatment-tab'} key={tab} onClick={() => setChemistryTreatmentTab(tab)}>{tab}</button>)}
                     </div>
@@ -414,8 +437,20 @@ function App() {
                   <div className="selection-block food-topics-panel">
                     <h2>Learn about food types</h2>
                     <p>Choose a food type to understand what it is, where it may be useful and what to check before buying.</p>
-                    <div className="topic-grid">{['Flakes','Micro pellets and granules','Floating and sinking pellets','Wafers and tablets','Frozen foods','Live foods','Freeze-dried foods','Gel foods','Algae and vegetable foods','Fry and juvenile foods','Shrimp and invertebrate foods','Marine specialist foods'].map(topic => <button className={foodTopic === topic ? 'topic-chip active' : 'topic-chip'} key={topic} onClick={() => setFoodTopic(topic)}>{topic}</button>)}</div>
-                    {foodTopic === 'start' ? <p className="topic-help">Start by selecting the animal's species profile, then use these guides to understand the different food formats.</p> : <div className="topic-explainer"><h3>{foodTopic}</h3><p>{foodTopic === 'Flakes' ? 'Flakes are commonly used for many surface and mid-water fish, but size, ingredients and the fish’s natural diet still matter. Crush flakes for small mouths only when appropriate.' : foodTopic === 'Micro pellets and granules' ? 'Small pellets can suit fish that struggle with larger food. Check pellet size, whether they float or sink, and whether the formulation matches the species diet.' : foodTopic === 'Floating and sinking pellets' ? 'Floating foods suit animals that feed near the surface; sinking foods reach mid-water or bottom-feeding animals. Sinking does not automatically mean a food is suitable for every bottom-dweller.' : foodTopic === 'Wafers and tablets' ? 'Wafers and tablets are made for particular feeding behaviours and diets. Check whether the food is intended for herbivores, omnivores, shrimp or another group.' : foodTopic === 'Frozen foods' ? 'Frozen foods can provide variety and are useful for many carnivorous and omnivorous species. Use reputable aquarium-grade foods, thaw and portion appropriately, and avoid contamination.' : foodTopic === 'Live foods' ? 'Live foods can encourage natural hunting and feeding behaviour, but source them carefully. Wild-collected live food may introduce parasites, pathogens or pollutants.' : foodTopic === 'Freeze-dried foods' ? 'Freeze-dried foods are convenient, but they are not automatically a complete diet. Use them according to the label and species needs; some foods benefit from soaking first.' : foodTopic === 'Gel foods' ? 'Gel foods can be useful for certain fish and invertebrates and may allow custom portions. Check the target species and remove leftovers before they decay.' : foodTopic === 'Algae and vegetable foods' ? 'Vegetable-based foods can suit herbivorous and some omnivorous animals. Confirm the species actually eats plant matter; algae wafers are not a universal food.' : foodTopic === 'Fry and juvenile foods' ? 'Young animals often need smaller particles and more frequent feeding than adults. Exact frequency and food type depend on species and developmental stage.' : foodTopic === 'Shrimp and invertebrate foods' ? 'Shrimp and other invertebrates may graze biofilm, algae and detritus, but many need supplementary foods. Avoid overfeeding because leftovers can quickly affect water quality.' : 'Marine fish and invertebrates have varied diets. Select foods for the actual species and feeding method; corals and filter feeders may need specialised products and careful water-quality management.'}</p><p className="topic-help">This is introductory guidance only. Species-specific recommendations, feeding frequency and portion sizes must be supported by researched profiles and product labels.</p></div>}
+                    <div className="food-guide-grid">{FOOD_GUIDES.map(guide => <button key={guide.id} className={foodTopic === guide.id ? 'food-guide-tile active' : 'food-guide-tile'} onClick={() => setFoodTopic(guide.id)}><span className="food-guide-symbol">{guide.id === 'spirulina' ? '🌿' : guide.id === 'wafers-tablets' ? '◉' : guide.id === 'frozen-live' ? '❄️' : guide.id === 'flakes' ? '▱' : guide.id === 'marine-foods' ? '🌊' : guide.id === 'shrimp-invert' ? '🦐' : '◈'}</span><strong>{guide.title}</strong><small>{guide.format}</small></button>)}</div>
+                    <article className="food-guide-detail">
+                      <span className="eyebrow">FOOD TYPE EXPLAINED</span><h3>{selectedFoodGuide.title}</h3><p>{selectedFoodGuide.description}</p>
+                      <h4>What does it contain?</h4><p>{selectedFoodGuide.nutrients}</p>
+                      <h4>Which fish or animals is it suitable for?</h4><p>{selectedFoodGuide.bestFor}</p>
+                      <h4>Examples available through South African retailers</h4><ul>{selectedFoodGuide.examples.map(item => <li key={item}>{item}</li>)}</ul>
+                      <div className="treatment-warning"><AlertCircle size={17}/><span><strong>What to watch for:</strong> {selectedFoodGuide.watchFor}</span></div>
+                    </article>
+
+                  </div>
+                  <div className="selection-block feeding-guilds">
+                    <h2>What do different fish actually eat?</h2>
+                    <p>Start with the feeding guild, then confirm the exact species. A fish that swims at the bottom is not automatically an algae eater.</p>
+                    <div className="feeding-guild-grid">{FEEDING_GUILDS.map(guild => <article key={guild.name}><h3>{guild.name}</h3><p>{guild.description}</p><small><b>Examples:</b> {guild.examples}</small><small><b>Food direction:</b> {guild.food}</small></article>)}</div>
                   </div>
                   <div className="selection-block food-brands">
                     <h2>Food brands found through South African retailers</h2>
@@ -427,6 +462,7 @@ function App() {
                       <article><strong>Sera and Ocean Nutrition</strong><span>These brands appear in South African aquarium retail ranges; exact food products and current stock need product-level verification.</span><a href="https://www.petworld.co.za/collections/fish" target="_blank" rel="noreferrer">Retailer food range ↗</a></article>
                     </div>
                     <h3 className="product-preview-title">Example food products with container images</h3><div className="product-preview-grid">{FOOD_PRODUCT_PREVIEW.map(product => <ProductPreviewCard key={product.id} product={product} />)}</div><div className="cross-note"><BookOpen size={16}/> Each product record should include target species or animal group, freshwater/marine/brackish suitability, diet type, food format, particle size, life stage, ingredients, feeding directions, warnings, retailer, source and last-checked date. Never rank a product as “best” from brand recognition alone. Product images are linked from their source listings; production reuse rights still need approval.</div>
+                    <div className="guide-sources"><strong>Nutrition research and South African listings</strong>{LEARNING_SOURCES.map(source => <a key={source.url} href={source.url} target="_blank" rel="noreferrer">{source.label} ↗</a>)}</div>
                   </div>
                 </div>
               )}
