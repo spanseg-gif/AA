@@ -52,3 +52,73 @@ export const CHEMISTRY_TOPICS = [
   'Salinity / specific gravity', 'TDS / conductivity', 'Phosphate',
   'Calcium and magnesium', 'CO₂',
 ];
+
+export interface ChemistryDirectoryCategory {
+  id: string;
+  label: string;
+  description: string;
+  subcategories: { id: string; label: string; description: string }[];
+}
+
+export const CHEMISTRY_DIRECTORY: ChemistryDirectoryCategory[] = [
+  {
+    id: 'water-parameters',
+    label: 'Water Parameters and Testing',
+    description: 'Understand readings, test methods and how water conditions affect aquatic life.',
+    subcategories: [
+      { id: 'nitrogen', label: 'Nitrogen compounds', description: 'Ammonia, nitrite and nitrate; how to interpret results and investigate unexpected readings.' },
+      { id: 'ph-buffering', label: 'pH and buffering', description: 'pH, KH, alkalinity, stability and the relationship between them.' },
+      { id: 'hardness-minerals', label: 'Hardness and minerals', description: 'GH, calcium, magnesium and species-specific mineral requirements.' },
+      { id: 'oxygen-gases', label: 'Oxygen and dissolved gases', description: 'Dissolved oxygen, carbon dioxide and gas exchange.' },
+      { id: 'other-readings', label: 'Other water readings', description: 'Temperature, TDS, conductivity and phosphate.' },
+      { id: 'salinity', label: 'Salinity and specific gravity', description: 'Marine and brackish salinity measurement and interpretation.' },
+      { id: 'disinfectants', label: 'Chlorine and chloramine', description: 'Understand disinfectants in tap water and why preparation is needed.' },
+    ],
+  },
+  {
+    id: 'water-preparation',
+    label: 'Water Preparation and Treatment',
+    description: 'Prepare source water and choose products according to the actual problem and label.',
+    subcategories: [
+      { id: 'conditioners', label: 'Water conditioners', description: 'Chlorine, chloramine, verified metal-treatment claims and protective additives.' },
+      { id: 'bacteria-starters', label: 'Biological bacteria starters', description: 'Products marketed to seed or support biological filtration; not proof that a tank is cycled.' },
+      { id: 'remineralisers', label: 'Remineralising products', description: 'GH/KH and mineral blends, including preparation of RO/DI water.' },
+      { id: 'buffers', label: 'pH and KH buffers', description: 'Products that change acidity or alkalinity; use only with testing and a clear reason.' },
+      { id: 'marine-salts', label: 'Marine and brackish salt mixes', description: 'Salt mixes for the intended water type; not interchangeable with table salt or each other.' },
+      { id: 'clarifiers', label: 'Water clarifiers', description: 'Products for suspended particles; distinguish cloudiness from ammonia, bacterial blooms or dissolved substances.' },
+    ],
+  },
+  {
+    id: 'fish-health',
+    label: 'Fish Health Treatments',
+    description: 'Identify likely causes before selecting medication; water quality problems can mimic disease.',
+    subcategories: [
+      { id: 'parasites', label: 'Parasite treatments', description: 'Treatments labelled for specific external or internal parasites.' },
+      { id: 'bacterial', label: 'Bacterial-condition treatments', description: 'Products labelled for particular bacterial conditions and their limitations.' },
+      { id: 'fungal', label: 'Fungal-condition treatments', description: 'Treatments for confirmed or strongly suspected fungal conditions.' },
+      { id: 'supportive', label: 'Supportive care', description: 'Quarantine, oxygenation, stable water and supportive husbandry.' },
+    ],
+  },
+  {
+    id: 'plant-care',
+    label: 'Plant Nutrition and Treatments',
+    description: 'Plant fertilisers and treatments, with attention to dose and animal safety.',
+    subcategories: [
+      { id: 'liquid-fertilisers', label: 'Liquid fertilisers', description: 'Macro- and micronutrients for water-column feeding plants.' },
+      { id: 'root-tabs', label: 'Root tabs and substrate nutrition', description: 'Root-zone nutrition for rooted aquatic plants.' },
+      { id: 'deficiencies', label: 'Nutrient deficiencies', description: 'Recognising possible deficiencies without guessing from one symptom.' },
+      { id: 'algae-control', label: 'Algae management', description: 'Identify algae and correct contributing conditions before considering algaecides.' },
+    ],
+  },
+  {
+    id: 'invertebrate-safety',
+    label: 'Shrimp, Snail and Invertebrate Safety',
+    description: 'Check exact species and active ingredients before using any additive or treatment.',
+    subcategories: [
+      { id: 'medication-safety', label: 'Medication compatibility', description: 'Risks from fish medicines and other treatments in mixed tanks.' },
+      { id: 'copper-pesticides', label: 'Copper and pesticide risks', description: 'Ingredient-specific risks to shrimp, snails and other invertebrates.' },
+      { id: 'invertebrate-minerals', label: 'Minerals and moulting support', description: 'GH, KH, TDS and mineral needs; avoid unnecessary supplementation.' },
+    ],
+  },
+];
+
