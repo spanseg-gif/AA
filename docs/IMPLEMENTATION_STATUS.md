@@ -174,3 +174,17 @@ Build and deployment status for these commits must be verified from GitHub Actio
 - Key research cautions: horseface-loach trade names are affected by historic species misidentification; *Acanthicus adonis* adult-size reports conflict substantially; *Amphilophus lyonsi* remains listed as Endangered in its 2019 IUCN assessment despite a 2022 rediscovery paper; captive blue acara lines may have uncertain provenance.
 - These are discovery candidates only, not completed care profiles, compatibility evidence or stocking advice. South African legality/invasive-risk, provenance, full care dossiers and image rights remain outstanding.
 - Batch 08 build/type-check and GitHub Pages deployment both completed successfully (workflow runs `50334718081` and `50334717999`). Batch 09 verification is pending; do not claim the live preview has updated until its own Actions workflows pass.
+
+
+
+## 18 December 2026 — Supplier research Batch 10 connected
+
+- Increased supplier lookup batch size from seven to twenty candidates, beginning with Batch 10.
+- Added `research/catalogue/supplier/verified-lookup-batch-10.md` with twenty new supplier-derived candidates and source-backed initial identity/ecology/conservation notes.
+- Added all twenty to `src/data/catalogue-research.ts` as research-only candidates, extending the batch union through Batch 10. Running total: **82 supplier-derived lookup candidates across ten batches**.
+- The app-connected candidate data now contains **62 records** from Batches 04–10. Batches 01–03 remain in research documents and are not yet app-connected.
+- Important identity decisions: supplier *Aphyocharax paraguayensis* is treated as a synonym of *A. nattereri*; supplier *Apistogramma pandurini* is retained as trade-name provenance for *A. panduro*; *Archocentrus octofasciatus* is mapped to *Rocio octofasciata*; *Astyanax fasciatus* remains taxonomically unresolved at supplier-record level.
+- Conservation flags include published IUCN assessments of Endangered or Critically Endangered for several Betta candidates. These are dated assessments, not necessarily current reassessments; captive-bred provenance and South African legal review remain mandatory.
+- Added an internal pleco L-number reference at `research/catalogue/references/pleco-l-number-reference.md`, based on the PlanetCatfish link supplied by the user. L-numbers remain separate searchable identifiers; they do not replace scientific identity, and LDA numbers remain separate.
+- None of these candidates is approved for stocking advice, compatibility verdicts or completed public profiles. Full care dossiers, South African legal/invasive review, sourcing, image rights and browser/device testing remain outstanding.
+- Batch 10 build/type-check and Pages deployment are triggered by the commits in this batch. Do not claim the live preview is updated until both workflows pass.
