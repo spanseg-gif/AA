@@ -3,6 +3,7 @@
 This is the research home for freshwater, brackish and marine fish. Common names are primary display labels; accepted scientific names, former combinations, synonyms and trade names support identity resolution.
 
 ## Files
+- `../supplier-candidate-quick-lookup.md`: recovered supplier fish/invertebrate candidate names, quick research, trade-morph handling and unresolved source gaps.
 - `freshwater-preview-research.md`: first sourced freshwater preview batch.
 - `brackish-research-queue.md`: brackish fish scope and evidence gaps.
 - `marine-research-queue.md`: marine fish scope and evidence gaps.
