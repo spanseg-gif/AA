@@ -33,7 +33,7 @@ function ProductPreviewCard({ product }: { product: AquariumProductPreview }) {
   return (
     <article className="product-preview-card">
       <a className="product-preview-image" href={product.imageSourceUrl || product.retailerUrl} target="_blank" rel="noreferrer" aria-label={`View ${product.name} image source`}>
-        {product.imageUrl ? <img src={product.imageUrl} alt={`${product.brand} ${product.name} product packaging`} loading="lazy" /> : <span className="product-brand-fallback">{product.brand}</span>}
+        {product.imageUrl && <img src={product.imageUrl} alt={`${product.brand} ${product.name} product packaging`} loading="lazy" onError={event => { event.currentTarget.style.display = 'none'; const fallback = event.currentTarget.parentElement?.querySelector('.product-brand-fallback') as HTMLElement | null; if (fallback) fallback.style.display = 'block'; }} />}<span className="product-brand-fallback" style={{ display: product.imageUrl ? 'none' : 'block' }}>{product.brand}</span>
       </a>
       <div className="product-preview-copy">
         <span className="product-brand-label">{product.brand} · {product.category}</span>
