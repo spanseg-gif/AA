@@ -66,3 +66,12 @@ Default view is simple and jargon-light. Advanced users can expand technical det
 The GitHub preview source now contains the initial implementation described in the implementation status register: name-only tank creation, optional technical fields, field learning panels, no fixed tank-count cap, gross-versus-usable volume separation, and a per-tank editable/deletable timestamped journal. Existing browser-local tank storage is reused.
 
 This does not waive any acceptance test above. All test checkboxes remain unchecked until they are actually executed and evidence is retained. In particular, strict network privacy, persistence after close/reopen on the user's phone, browser storage-loss behaviour, mobile usability, and the full field-by-field learning experience still require testing. Photo attachment and user-controlled local export/import are not yet implemented. LocalStorage is browser-local but is not encrypted or a backup.
+
+
+## Tank contents, removal and emergency relocation requirement — 18 December 2026
+
+Each tank must have its own separately managed inhabitants and plants, not merely text space. Users can add multiple inhabitants and plants, record quantities, and remove an individual entry when it is no longer present. Users can delete an entire tank, with clear confirmation that its records and journal will be removed.
+
+If a tank fails (for example, cracks or leaks), the user must be able to carry its recorded inhabitants into the Compatibility Checker, select a possible destination tank, and assess them against the destination's existing inhabitants and conditions. The checker must explain what may fit, what may not, and why, with uncertainty and context. Temporary emergency holding must be distinguished from long-term stocking.
+
+Initial UI handoff and structured removable plant records were committed on 18 December 2026. The evidence-backed compatibility engine is not implemented; therefore the current preview only displays source and destination context and must not claim that it can determine safe compatibility. This requirement remains open until the actual species/tank evidence engine and acceptance tests are complete.
