@@ -145,3 +145,11 @@ The original register is historical evidence. The current Master Register contro
 ## Master catalogue intake register
 
 - `research/catalogue/MASTER_CATALOGUE_INTAKE_REGISTER.md` — central intake index for all aquatic organism candidates discovered through supplier lists and prior research. Supplier lists are discovery sources, not the limits of AA's catalogue; entries remain research candidates until fully investigated and approved. The register links the detailed supplier and group registers, defines canonical identity/duplicate rules, and tracks reconciliation.
+
+
+## Central product register
+
+- `research/chemistry/product-register.md` — canonical product intake and research register for water conditioners, water chemistry products, plant nutrients/fertilisers, clarifiers, fish nutrition supplements/tonics, fish medications, invertebrate products and test kits. It defines one canonical product identity with multiple app-context links, evidence, label/safety requirements, South African retailer observations and image-rights review.
+- Product-specific research dossiers should be stored under `research/chemistry/products/<brand-or-product-slug>/` (create folders/files as dossiers are researched); include manufacturer label, source log, safety matrix and dated South African listings.
+- Product/food image-rights research belongs alongside the relevant product dossier and is summarised in the register; do not treat a retailer image URL as permission to reuse it.
+- `src/data/aquarium-products.ts` remains prototype display data, not the authoritative product research register or a production database.
