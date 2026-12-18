@@ -846,3 +846,28 @@ Acceptance testing must verify both directions: selecting a water type shows the
 ### 26.6 Register integration and change control
 
 The Master Register controls scope. Page Register controls pages/routes. Catalogue and taxonomy registers control identity and classification. Research standards control evidence. Defect register controls faults. Acceptance tests prove behaviour. File Directory defines storage. If any supporting document conflicts with this section, update that document; do not silently choose one interpretation. Keep status labels and Base44 versus GitHub implementation state separate.
+
+
+## 27. Original register preservation and reconciliation
+
+The original **Master Change Register v1.20 (17 December 2026)** is preserved verbatim at `docs/archive/MASTER_CHANGE_REGISTER_v1.20.md`. It is a historical source document and must not be overwritten. The current version 2.0 remains the controlling register, with later explicit user decisions taking precedence over conflicting older notes. See `docs/RECONCILIATION.md` for the topic-by-topic reconciliation.
+
+Detailed requirements from v1.20 remain in force unless explicitly superseded, including the Fish → Freshwater/Saltwater/Brackish hierarchy; Crustaceans → Shrimp/Crayfish/Crabs/Other Crustaceans; tank footprint and adult-size suitability; the full beginner setup sequence; species profile and image-rights standards; catalogue-first AI search; source provenance and five-batch reconciliation; public and tank-specific compatibility; My Aquarium plants, water/additive history and tank calculator; observation-led Fault Finding; food/nutrition; Marketplace seller/listing/WhatsApp/AA Inbox and supplier-upload safeguards; subscriptions/no-commission direction; account recovery, admin audit and privacy; and Base44 migration/testing controls.
+
+### 27.1 Reconciled category decision
+
+The five current homepage primary selections remain exactly **Fish, Shrimp, Plants, Snails and Chemistry**. The original Crustaceans requirement is retained as the broader catalogue structure behind the Shrimp entry: **Crustaceans → Shrimp, Crayfish, Crabs, Other Crustaceans**. Do not add Crustaceans as a sixth homepage selection.
+
+### 27.2 Water-type and marine coverage
+
+Fish must be divided first into Freshwater, Saltwater/Marine and Brackish. Plants and Snails remain dedicated homepage directories and are cross-discoverable under every evidenced applicable water type. Marine content must include corals (Soft, LPS, SPS and other validated groups), separate anemones, marine fish, crustaceans, molluscs, marine algae/plants and other invertebrates. Use one canonical record across multiple directory views.
+
+### 27.3 Release readiness and continuous research
+
+Release catalogue readiness is a finite, testable gate for the agreed release scope. Research is continuous and remains open after release. Publish sufficiently verified profiles progressively; do not wait for every possible research detail. Do not publish unresolved identity, legal or safety-critical information as fact.
+
+### 27.4 GitHub build checkpoint — 18 December 2026
+
+The GitHub implementation now has a first navigation foundation: five homepage selections, global My Aquarium and Fault Finding entries, water-type-first Fish navigation, water-type navigation for Plants and Snails, the wider Crustaceans grouping behind Shrimp, Chemistry topic navigation and Marine coral/anemone group coverage. AI Search has a dedicated entry point but is not connected to catalogue or external research services.
+
+This checkpoint is **not** a claim of completed product functionality. Species records, persistent aquarium data, chemistry explanations, live AI search, compatibility logic, Fault Finding engine, authentication, backend access control and production security remain outstanding and must be implemented and tested.
