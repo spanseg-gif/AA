@@ -598,7 +598,7 @@ function App() {
               )}
             </section>
           )}
-          <footer>© Aquarium Adventures <span>•</span> GitHub development preview — catalogue records and personal data are not connected yet.</footer>
+          <footer><strong className="footer-brand">Aquarium Adventure</strong><span className="footer-slogan">Your Addiction, Our Solution</span><span className="footer-meta">© Aquarium Adventure <span>•</span> GitHub development preview — catalogue records and personal data are not connected yet.</span></footer>
         </main>
       </div>
       {menuOpen && <button className="scrim" aria-label="Close navigation" onClick={() => setMenuOpen(false)} />}
