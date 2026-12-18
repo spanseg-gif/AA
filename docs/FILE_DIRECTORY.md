@@ -107,3 +107,12 @@ AA/
 ## Implementation rule
 
 This is the target directory map, not a claim that every folder already exists. Create folders/files as real work begins. Do not create empty placeholder folders or files and count the feature as implemented. Update this guide when the architecture changes, and keep it aligned with the master register.
+
+
+## Cross-classification data storage
+
+Add/maintain a canonical taxonomy and classification register under `research/taxonomy/` (for example `WATER_TYPE_ORGANISM_MATRIX.md`). It must map each canonical organism record to one or more applicable water environments and directory groups. Keep the same record ID across all views; do not duplicate records to make an item appear under Freshwater, Brackish, Marine or Pond.
+
+Ensure dedicated research folders exist in the target structure for `research/catalogue/corals/` and `research/catalogue/anemones/`, plus appropriate marine plants/algae and marine molluscs/invertebrates. These are target locations until verified in the actual repository tree. Update this guide when created.
+
+Research intake remains ongoing after release. Keep raw source batches, dated evidence and candidate records separate from approved public profiles. Release-readiness checks are finite and testable; research completion is not.
