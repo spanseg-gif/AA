@@ -91,3 +91,15 @@ For each execution record: date, commit SHA, environment/browser/device, steps, 
 - [ ] Product cards link to the exact retailer listing and show image-rights review notice.
 - [ ] No product price, live stock guarantee, universal dosing advice or product endorsement is invented.
 - [ ] Verify mobile layout, image loading, broken-image fallback, keyboard navigation and external links in browser/device QA.
+
+
+## Live fish identification image tests — 18 December 2026
+
+- [ ] Every fish preview card shows a photograph of the live fish, not a drawing or food/container image.
+- [ ] Photo alt text includes the common and scientific names.
+- [ ] Each image has a visible creator, licence and clickable source attribution.
+- [ ] If a photo fails, the card shows a clean placeholder and remains readable.
+- [ ] Zebra danio photo is explicitly labelled as a long-fin/fantail form, not a standard short-fin reference.
+- [ ] Guppy and cherry barb photo notes identify that the shown examples are female; users are told that males can differ in colour.
+- [ ] Check all images load on mobile and desktop; check crop does not hide diagnostic body shape, fins or markings.
+- [ ] Add further image views for sex, age, colour morphs and lookalike species before publishing full identification guides.
