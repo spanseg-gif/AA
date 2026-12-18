@@ -357,8 +357,8 @@ function App() {
                     </div>}
                   </section>
 
-                  <section className="selection-block chemistry-brands">
-                    <h2>Brands and South African product availability</h2>
+                  <details className="selection-block chemistry-brands">
+                    <summary><h2>Brands and South African product availability</h2><span>Expand product-source references</span></summary>
                     <p className="chemistry-readable">These are research examples, not endorsements. Availability varies by retailer and must be checked for each exact product.</p>
                     <div className="brand-evidence-grid">
                       <article><strong>API</strong><span>Conditioners, bacteria starters, test kits, pH products and medications. A South African API range is listed through the manufacturer and local retailers.</span><a href="https://apifishcare.co.za/products/" target="_blank" rel="noreferrer">South African product range ↗</a></article>
@@ -366,7 +366,7 @@ function App() {
                       <article><strong>Tetra, Sera and JBL</strong><span>Brands reported by South African aquarium retailers. Verify the exact product and current stock before listing it as locally available.</span><a href="https://www.wazeersaquariums.co.za/index.php/about-us" target="_blank" rel="noreferrer">South African retailer brand list ↗</a></article>
                     </div>
                     <div className="cross-note"><BookOpen size={17}/> Every future product entry must state what it treats, what it must not be used with, active ingredients where available, aquarium type, target species, label dose, warnings, South African source and last-checked date. Product images need reuse permission or a suitable licence.</div>
-                  </section>
+                  </details>
                 </div>
               )}
               {active === 'Food' && (
