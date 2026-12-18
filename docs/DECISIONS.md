@@ -13,6 +13,7 @@
 - Account registration/login is a required future feature, but no authentication UI or public account flow should be exposed until a secure backend and access controls are implemented.
 
 - The project creator is the sole Main Admin initially. The Main Admin appoints and removes Sub-admins and assigns their permissions/instructions. Sub-admin authority is limited to explicitly granted permissions; it cannot include changing the Main Admin, self-promoting, appointing other admins, overriding the Main Admin, or activating Marketplace unless the Main Admin explicitly changes the policy later. The permission model must support granting broader or narrower responsibilities to individual Sub-admins in future, without requiring a redesign.
+- Normal-user account types include **Fish Fanatic / Buyer** and **Seller**. These are distinct user roles within the normal-user level, not administrator roles. Seller functionality and Marketplace access must remain unavailable while Marketplace is disabled; defining a Seller role does not make Marketplace visible or active. The account/permission design should allow a person to be authorised for buyer and seller capabilities without granting administrative privileges.
 - Plants and snails tabs were reported empty and are known work items.
 - Mobile-first compact navigation is preferred.
 - The homepage has exactly five primary selections: Fresh Water, Marine Water, Brackish Water, Chemistry and Food.
