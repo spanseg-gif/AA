@@ -28,6 +28,14 @@ npm run build
 - [Master Register](docs/MASTER_REGISTER.md) — scope, requirements, statuses and acceptance criteria.
 - [Architecture](docs/ARCHITECTURE.md) — proposed system design and migration principles.
 - [Decisions & Open Questions](docs/DECISIONS.md) — confirmed decisions and items needing validation.
+- [Implementation Status](docs/IMPLEMENTATION_STATUS.md) — what is built, what is not, and what still needs verification.
+- [Reconciliation](docs/RECONCILIATION.md) — original v1.20 requirements reconciled with the current register.
+- [Acceptance Tests](docs/ACCEPTANCE_TESTS.md) — test scenarios and evidence status.
+- [Base44 Audit](docs/BASE44_AUDIT.md) — historical baseline and required audit checklist.
+- [Migration Plan](docs/MIGRATION_PLAN.md) — safe migration and cutover gates.
+- [Data Dictionary](docs/DATA_DICTIONARY.md) — vendor-neutral domain model.
+- [Research Standards](docs/RESEARCH_STANDARDS.md) — evidence, identity and publication rules.
+- [Roadmap](docs/ROADMAP.md) — phased GitHub build plan.
 
 ## Data integrity
 The known Base44 baseline is 114 FishProfile records (all drafts; none published) and 12 admin-only shrimp CatalogueEntry research records, based on the last reported verification on 16 December 2026. These are different record types and must not be added together as published species profiles. The GitHub project currently contains no imported species data.
