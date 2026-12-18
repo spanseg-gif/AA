@@ -231,7 +231,7 @@ Build and deployment status for these commits must be verified from GitHub Actio
 ## 18 December 2026 — Core live-preview defect repair pass
 
 Implemented in the GitHub preview source:
-- My Aquarium now opens an expandable workspace per tank and supports up to 20 locally stored tanks. Added length/width/height inputs with a gross-volume estimate that does not overwrite manually entered volume.
+- My Aquarium now opens an expandable workspace per tank. The earlier 20-tank cap has been removed; actual capacity remains limited by browser storage. Added length/width/height inputs with a gross-volume estimate that does not overwrite manually entered volume.
 - Added per-tank inhabitant entries with quantity and organism group, plus separate text records for plants, equipment/environment, water readings, chemical additions/treatments, and maintenance/observations. Existing local tank records remain readable; new optional fields are backward-compatible.
 - Added a tank-context handoff to Compatibility Checker. The selected tank's recorded inhabitants, quantities, water type and dimensions are displayed. Empty tanks explicitly state that no compatibility assessment can be attempted.
 - Replaced the missing Fault Finding page with an observation intake for symptoms, affected livestock/plants, start time, progression, recent changes/equipment and optional readings. Reports are saved in browser-local storage and listed on the page. Safety checks are displayed.
@@ -289,3 +289,24 @@ Important limitations (not to be represented as completed):
 - Recorded strict local-only privacy: tank data, readings, notes, photos, treatments and maintenance stay on the user's phone/device; no cloud database, analytics, AI or public/admin access. Any future backup/export must be user-initiated and local.
 - Current prototype uses browser local storage. This is not cloud sync or backup; browser/app data clearing or device loss may remove records. The privacy and no-network-transmission requirements still need implementation verification.
 - This commit records requirements and acceptance tests; it does not by itself change app storage behaviour or prove the existing UI meets the new requirements.
+
+
+## 18 December 2026 — My Aquarium optional setup and journal implementation
+
+Implemented in GitHub source:
+- Replaced the earlier 20-tank-limited workspace with a tank list that has no application-imposed tank-count cap. Browser storage capacity remains a practical limit.
+- Tank creation requires only a tank name. Water type, dimensions, usable volume, water parameters, equipment, plants, inhabitants and other details may be left blank and added later.
+- Added optional fields for freshwater/marine/brackish type; length, width and height; manually entered usable volume; temperature; pH; GH; KH/alkalinity; TDS/conductivity; salinity; ammonia; nitrite; nitrate; substrate/hardscape; lighting; filtration; heating/cooling; aeration/flow; CO2 and setup date.
+- Gross volume is calculated only when all three dimensions are present and remains separate from the manually entered usable volume.
+- Added beginner explanations for the technical fields: meaning, why they matter and how to measure/find them, with expandable advanced context. Added practical beginner guidance for inhabitants, plants, equipment, extra tests, treatments and maintenance.
+- Added a per-tank personal journal with categories for water tests, treatments/additives, feeding, livestock/behaviour, plants, equipment, maintenance/water changes, health/incidents, cycling and general notes. Entries receive timestamps and can be edited or deleted without completing setup fields.
+- Reused the existing browser-local storage key so prior local tank records remain readable; tank state is also passed back to the existing My Tank tools.
+
+Limitations and verification still required:
+- GitHub Actions type-check/build and Pages deployment must pass for the latest commit before the live preview is considered updated.
+- No manual browser or Redmi device acceptance testing has been performed yet.
+- No network-traffic inspection has been completed. The new My Aquarium component uses browser localStorage and contains no network/analytics/AI submission code, but strict no-transmission privacy must still be verified across the whole app and deployed runtime.
+- Browser localStorage is not encrypted or a backup. Browser data clearing, app/browser removal or device loss may permanently erase records.
+- No local photo attachment, user-controlled export/import, or backup workflow has been implemented.
+- Water test and treatment text areas remain flexible notes; a fully structured timestamped test/treatment history is future work.
+- Do not mark the My Aquarium acceptance tests complete until runtime, mobile, persistence and network privacy checks have been executed and evidence retained.
