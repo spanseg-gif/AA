@@ -30,12 +30,16 @@ function App() {
   const [waterType, setWaterType] = useState<WaterType | null>(null);
   const [selectedCategory, setSelectedCategory] = useState<string | null>(null);
   const [selectedSubcategory, setSelectedSubcategory] = useState<string | null>(null);
+  const [compatibilitySpecies, setCompatibilitySpecies] = useState(['', '']);
+  const [compatibilityMessage, setCompatibilityMessage] = useState('');
 
   const navigate = (page: Page) => {
     setActive(page);
     setWaterType(pageWater[page] ?? null);
     setSelectedCategory(null);
     setSelectedSubcategory(null);
+    setCompatibilitySpecies(['', '']);
+    setCompatibilityMessage('');
     setSearch('');
     setMenuOpen(false);
   };
@@ -133,24 +137,41 @@ function App() {
 
               {currentWaterType && (
                 <div className="selection-block">
-                  <div className="selection-title">
-                    <div><h2>{WATER_TYPE_LABELS[currentWaterType]}</h2><p>Choose an organism category</p></div>
-                    <button className="text-button" onClick={() => { setSelectedCategory(null); setSelectedSubcategory(null); }}>Reset selection</button>
-                  </div>
-                  <div className="category-grid">
-                    {filteredCategories.map((category, index) => (
-                      <button className="category-card" key={category.id} onClick={() => { setSelectedCategory(category.label); setSelectedSubcategory(null); }}>
-                        <span className={`category-icon tone-${index % 5}`}>{category.id.includes('plant') ? <Leaf size={21} /> : category.id.includes('snail') || category.id.includes('mollusc') ? <Shell size={21} /> : category.id.includes('crust') || category.id.includes('shrimp') ? <Droplets size={21} /> : <Fish size={21} />}</span>
-                        <strong>{category.label}</strong><span>{category.description}</span><ChevronRight className="card-arrow" size={17} />
-                      </button>
-                    ))}
-                  </div>
-                  {currentCategory && (
-                    <div className="selection-block nested-selection">
-                      <div className="selection-title"><div><h2>{currentCategory.label}</h2><p>Choose a subcategory</p></div><button className="text-button" onClick={() => { setSelectedCategory(null); setSelectedSubcategory(null); }}>All categories</button></div>
-                      <div className="group-grid">{currentCategory.subcategories.map(item => <button className={`group-chip ${selectedSubcategory === item ? 'active' : ''}`} key={item} onClick={() => setSelectedSubcategory(item)}>{item}<ChevronRight size={15} /></button>)}</div>
-                      {selectedSubcategory && <div className="empty-state compact-empty"><span className="empty-icon"><BookOpen size={24} /></span><h2>{selectedSubcategory}</h2><p>This is a navigation category only. Verified species records, profiles and evidence are not connected to the interface yet. No species suitability is implied by this category label.</p></div>}
-                    </div>
+                  {!currentCategory ? (
+                    <>
+                      <div className="selection-title"><div><h2>{WATER_TYPE_LABELS[currentWaterType]}</h2><p>Choose an organism category</p></div></div>
+                      <div className="category-grid">
+                        {filteredCategories.map((category, index) => (
+                          <button className="category-card" key={category.id} onClick={() => { setSelectedCategory(category.label); setSelectedSubcategory(null); }}>
+                            <span className={`category-icon tone-${index % 5}`}>{category.id.includes('plant') ? <Leaf size={21} /> : category.id.includes('snail') || category.id.includes('mollusc') ? <Shell size={21} /> : category.id.includes('crust') || category.id.includes('shrimp') ? <Droplets size={21} /> : <Fish size={21} />}</span>
+                            <strong>{category.label}</strong><span>{category.description}</span><ChevronRight className="card-arrow" size={17} />
+                          </button>
+                        ))}
+                      </div>
+                    </>
+                  ) : !selectedSubcategory ? (
+                    <>
+                      <button className="back-button" onClick={() => setSelectedCategory(null)}><ArrowLeft size={15} /> All {WATER_TYPE_LABELS[currentWaterType]} categories</button>
+                      <div className="selection-title"><div><h2>{currentCategory.label}</h2><p>Choose a group to explore</p></div></div>
+                      <div className="group-dashboard">
+                        {currentCategory.subcategories.map((item, index) => (
+                          <button className="dashboard-tile" key={item} onClick={() => setSelectedSubcategory(item)}>
+                            <span className="dashboard-number">{String(index + 1).padStart(2, '0')}</span><span><strong>{item}</strong><small>Open this group</small></span><ChevronRight size={17} />
+                          </button>
+                        ))}
+                      </div>
+                    </>
+                  ) : (
+                    <>
+                      <button className="back-button" onClick={() => setSelectedSubcategory(null)}><ArrowLeft size={15} /> Back to {currentCategory.label}</button>
+                      <div className="selection-title"><div><h2>{selectedSubcategory}</h2><p>{currentCategory.label} · {WATER_TYPE_LABELS[currentWaterType]}</p></div></div>
+                      <div className="directory-next-level">
+                        <span className="empty-icon"><BookOpen size={24} /></span>
+                        <h3>Explore {selectedSubcategory}</h3>
+                        <p>This has its own directory page. Further subgroups can appear as another dashboard once their structure has been researched and approved. Verified species profiles will appear here when connected.</p>
+                        <span className="directory-note">No species records or suitability claims are being invented for this preview.</span>
+                      </div>
+                    </>
                   )}
                   <div className="cross-note"><Layers3 size={17} /> The same canonical species record will be discoverable through every verified applicable water type; categories do not create duplicate species records.</div>
                 </div>
@@ -174,12 +195,27 @@ function App() {
               )}
 
               {active === 'Compatibility Checker' && (
-                <div className="selection-block">
-                  <h2>General compatibility checker</h2>
-                  <p>This public tool is intended for anyone, even without a My Aquarium setup. It will compare two or more species and explain the likely mechanisms behind risks—not just show a yes/no result.</p>
-                  <div className="group-grid">{['Aggression and territorial behaviour','Fin-nipping and harassment','Predation and prey size','Competition for food and space','Adult size and tank footprint','Water parameters and habitat','Group size, age and sex','Breeding behaviour and individual variation'].map(item => <span className="group-chip static-chip" key={item}>{item}</span>)}</div>
-                  <div className="cross-note"><AlertCircle size={17} /> Interface and requirement only. Species selection, evidence-backed compatibility calculations and result explanations are not implemented yet.</div>
-                  <div className="setup-link"><HeartPulse size={16} /> A separate personalised compatibility checker belongs inside each My Aquarium tank and must use that tank's actual inhabitants, quantities, dimensions and water conditions.</div>
+                <div className="selection-block compatibility-panel">
+                  <h2>Compare aquarium species</h2>
+                  <p>Enter at least two fish or other aquatic species to compare. The finished checker will explain compatibility risks and the conditions that affect them.</p>
+                  <div className="species-compare-grid">
+                    {compatibilitySpecies.map((species, index) => (
+                      <label className="species-entry" key={index}>
+                        <span>{index === 0 ? 'Species 1' : index === 1 ? 'Species 2' : `Species ${index + 1}`}</span>
+                        <input value={species} onChange={event => { const next = [...compatibilitySpecies]; next[index] = event.target.value; setCompatibilitySpecies(next); setCompatibilityMessage(''); }} placeholder="Enter a fish or species name" />
+                      </label>
+                    ))}
+                  </div>
+                  <div className="compare-actions">
+                    {compatibilitySpecies.length < 4 && <button className="secondary-button" onClick={() => setCompatibilitySpecies([...compatibilitySpecies, ''])}><Plus size={15} /> Add another species</button>}
+                    <button className="primary-button" disabled={compatibilitySpecies.filter(x => x.trim()).length < 2} onClick={() => setCompatibilityMessage('Your species have been entered, but the evidence-backed comparison engine and species catalogue are not connected in this preview yet. No compatibility verdict can be calculated reliably at this stage.')}>Compare species <ChevronRight size={16} /></button>
+                  </div>
+                  {compatibilityMessage && <div className="cross-note"><AlertCircle size={17} /> {compatibilityMessage}</div>}
+                  <div className="compatibility-checklist">
+                    <h3>What the comparison will assess</h3>
+                    <div className="group-grid">{['Aggression and territorial behaviour','Fin-nipping and harassment','Predation and prey size','Competition for food and space','Adult size and tank footprint','Water parameters and habitat','Group size, age and sex','Breeding behaviour and individual variation'].map(item => <span className="group-chip static-chip" key={item}>{item}</span>)}</div>
+                  </div>
+                  <div className="setup-link"><HeartPulse size={16} /> The separate My Aquarium checker will also use each tank's actual inhabitants, quantities, dimensions and water conditions.</div>
                 </div>
               )}
 
