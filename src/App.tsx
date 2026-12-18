@@ -215,7 +215,7 @@ function App() {
                 <div><span className="eyebrow">YOUR AQUARIUM</span><h3>Bring your tanks together</h3><p>Manage inhabitants, water readings and maintenance for each tank.</p></div>
                 <button className="secondary-button" onClick={() => navigate('My Aquarium')}>Open My Aquarium <ChevronRight size={16} /></button>
               </section>
-              <p className="home-photo-credit">Aquarium photography: Unsplash contributors Huy Phan, David Clode and David Clode. Images are used under the Unsplash License.</p>
+              <p className="home-photo-credit">Aquarium photography: Unsplash contributors Huy Phan and David Clode. Images are used under the Unsplash License.</p>
             </>
           ) : (
             <section className="section-page">
