@@ -383,3 +383,14 @@ Limitations and verification still required:
 - **Not yet verified end-to-end:** secret availability, OpenAI model/tool compatibility, API quota, citation extraction, endpoint response, rate limiting and task-specific acceptance tests. AI remains unavailable in the public app until authentication and abuse controls are designed and tested.
 - My Aquarium privacy requirement remains strict: tank information must only be sent after explicit per-action consent. No cloud tank storage or automatic background transmission is authorised.
 - No AI findings may automatically publish or overwrite catalogue/profile data. Research results remain proposed, sourced candidates pending human review.
+
+
+## 19 December 2026 — Supabase authentication and AI search UI foundation
+
+- Added the Supabase JavaScript client using the project's public publishable key. The OpenAI API key remains exclusively server-side in Supabase Secrets.
+- Added a persistent browser authentication context with Google OAuth and passwordless email sign-in link actions, plus sign-out and a mobile-friendly sign-in panel. Public catalogue browsing is not gated by account sign-in.
+- Added an authenticated AI Search request from the AI Search page to the existing `aa-ai` Edge Function. Results display the returned answer and source links and are labelled as AI-assisted research requiring verification.
+- The AI Search request uses the signed-in Supabase session; the Edge Function continues to require a verified authenticated JWT.
+- **Configuration still required:** add `https://spanseg-gif.github.io/AA/` as the Supabase Auth Site URL / allowed redirect URL. Google OAuth is not active until a Google Cloud OAuth web client ID and secret are configured in Supabase Auth > Providers > Google. Email-link delivery may require custom SMTP for reliable public use.
+- **Not yet verified:** GitHub Actions build, live Google OAuth, email delivery, session callback, and an authenticated end-to-end OpenAI AI Search request. Do not describe AI search as production-ready until those checks pass.
+- **Remaining AI integration scope:** directory synonym/scientific-name resolution in category lists; research candidate generation and controlled review workflow; AI compatibility review and per-action My Aquarium consent; Fault Finding diagnostics; image discovery with licence/source checks; rate limiting and usage controls. Images must not be copied into the catalogue unless reuse rights are established.
