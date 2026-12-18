@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import {
   Fish, Leaf, Search, Shell, Waves, Plus, ChevronRight, Droplets,
   Menu, X, Sparkles, FlaskConical, AlertCircle, ArrowLeft, HeartPulse,
@@ -9,6 +9,7 @@ import {
   WATER_TYPE_CATEGORIES, type WaterType,
 } from './domain/taxonomy';
 
+type Tank = { id: string; name: string; waterType: string; volume: string };
 type Page = 'Home' | 'Fresh Water' | 'Marine Water' | 'Brackish Water' | 'Chemistry' | 'Food' | 'AI Search' | 'My Aquarium' | 'Fault Finding' | 'Compatibility Checker';
 const primaryPages: { name: Page; icon: typeof Fish; description: string }[] = [
   { name: 'Fresh Water', icon: Waves, description: 'Explore freshwater fish, crustaceans, snails, plants and other life.' },
@@ -32,6 +33,42 @@ function App() {
   const [selectedSubcategory, setSelectedSubcategory] = useState<string | null>(null);
   const [compatibilitySpecies, setCompatibilitySpecies] = useState(['', '']);
   const [compatibilityMessage, setCompatibilityMessage] = useState('');
+  const [tanks, setTanks] = useState<Tank[]>([]);
+  const [tankName, setTankName] = useState('');
+  const [tankWaterType, setTankWaterType] = useState('Freshwater');
+  const [tankVolume, setTankVolume] = useState('');
+  const [tankMessage, setTankMessage] = useState('');
+
+  useEffect(() => {
+    try {
+      const saved = window.localStorage.getItem('aa-preview-tanks-v1');
+      if (saved) setTanks(JSON.parse(saved) as Tank[]);
+    } catch {
+      setTankMessage('Saved preview tanks could not be loaded from this browser.');
+    }
+  }, []);
+
+  const savePreviewTanks = (next: Tank[]) => {
+    setTanks(next);
+    try {
+      window.localStorage.setItem('aa-preview-tanks-v1', JSON.stringify(next));
+      setTankMessage('Tank saved on this device for preview testing.');
+    } catch {
+      setTankMessage('Tank added for this session, but this browser could not save it locally.');
+    }
+  };
+
+  const addPreviewTank = (event: React.FormEvent<HTMLFormElement>) => {
+    event.preventDefault();
+    if (!tankName.trim()) {
+      setTankMessage('Please enter a name for your tank.');
+      return;
+    }
+    const next = [...tanks, { id: String(Date.now()) + '-' + Math.random().toString(36).slice(2, 8), name: tankName.trim(), waterType: tankWaterType, volume: tankVolume.trim() }];
+    savePreviewTanks(next);
+    setTankName('');
+    setTankVolume('');
+  };
 
   const navigate = (page: Page) => {
     setActive(page);
@@ -229,7 +266,25 @@ function App() {
               )}
 
               {active === 'My Aquarium' && (
-                <div className="empty-state"><span className="empty-icon"><Waves size={27} /></span><h2>Your aquarium space</h2><p>Each tank will have its own workspace, records and personalised compatibility checker. This GitHub preview does not yet save aquarium data.</p><button className="primary-button" disabled><Plus size={17} /> Add an aquarium</button><div className="setup-link"><BookOpen size={16} /> Beginner Setups belongs inside My Aquarium and will be added as a guided setup journey.</div></div>
+                <div className="my-aquarium-panel">
+                  <div className="tank-preview-notice"><AlertCircle size={17} /><span><strong>Development preview:</strong> tanks are saved only in this browser on this device. They are not linked to an account or cloud backup yet. You can create tanks before adding any fish.</span></div>
+                  <div className="selection-block tank-create-panel">
+                    <h2>Add your aquarium</h2>
+                    <p>Create the tank first. Fish, plants, snails, readings and maintenance can be added to each tank in later build stages.</p>
+                    <form className="tank-form" onSubmit={addPreviewTank}>
+                      <label>Tank name<input value={tankName} onChange={event => setTankName(event.target.value)} placeholder="e.g. Living room tank" required /></label>
+                      <label>Water type<select value={tankWaterType} onChange={event => setTankWaterType(event.target.value)}><option>Freshwater</option><option>Marine</option><option>Brackish</option></select></label>
+                      <label>Tank volume (optional)<input value={tankVolume} onChange={event => setTankVolume(event.target.value)} placeholder="e.g. 120 litres" /></label>
+                      <button className="primary-button" type="submit"><Plus size={17} /> Create tank</button>
+                    </form>
+                    {tankMessage && <div className="cross-note"><AlertCircle size={16} /> {tankMessage}</div>}
+                  </div>
+                  <div className="tank-list-panel">
+                    <div className="selection-title"><div><h2>My tanks</h2><p>{tanks.length} {tanks.length === 1 ? 'tank' : 'tanks'} created in this browser</p></div></div>
+                    {tanks.length === 0 ? <div className="tank-empty"><Waves size={24} /><strong>No tanks added yet</strong><span>Your new tanks will appear here.</span></div> : <div className="tank-card-list">{tanks.map(tank => <article className="tank-card" key={tank.id}><span className="tank-card-icon"><Waves size={21} /></span><div><strong>{tank.name}</strong><span>{tank.waterType}{tank.volume ? ' · ' + tank.volume : ''}</span><small>No inhabitants added yet</small></div></article>)}</div>}
+                  </div>
+                  <div className="setup-link"><BookOpen size={16} /> Beginner Setups will be added as a guided setup journey inside My Aquarium.</div>
+                </div>
               )}
               {active === 'Fault Finding' && (
                 <div className="empty-state"><span className="empty-icon"><AlertCircle size={27} /></span><h2>Describe the problem</h2><p>Fault Finding will accept ordinary-language observations, a timeline and optional water readings. It will explain possible causes and uncertainty rather than claim an unverified diagnosis.</p><label className="search-box"><Search size={18} /><input placeholder="Describe what is happening in your aquarium…" /></label></div>
