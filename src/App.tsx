@@ -137,7 +137,7 @@ function App() {
           {menuOpen ? <X size={21} /> : <Menu size={21} />}
         </button>
         <button className="brand" onClick={() => navigate('Home')} aria-label="Aquarium Adventures home">
-          <span className="brand-mark"><img src="/AA/brand/aquarium-adventure-logo.svg" alt="" /></span>
+          <span className="brand-mark"><img src="/AA/brand/aquarium-adventure-icon.svg" alt="" /></span>
           <span className="brand-copy"><strong>Aquarium Adventure</strong><small>Your Addiction, Our Solution</small></span>
         </button>
         <span className="topbar-note">DEVELOPMENT PREVIEW · Work in progress</span>
