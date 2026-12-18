@@ -7,14 +7,13 @@
 ## Implemented in the repository
 
 ### Product/navigation foundation
-- [x] Five homepage primary selections: Fish, Shrimp, Plants, Snails, Chemistry.
-- [x] My Aquarium and Fault Finding are global navigation destinations, not extra homepage category tiles.
-- [x] AI Search entry point and input shell.
-- [x] Fish water-type-first directory navigation: Freshwater, Brackish, Marine/Saltwater.
-- [x] Plants and Snails water-type directory navigation.
-- [x] Shrimp homepage entry opens the wider Crustaceans grouping: Shrimp, Crayfish, Crabs, Other Crustaceans.
-- [x] Chemistry navigation for water environments and parameter topics.
-- [x] Water-type organism matrix includes freshwater, brackish and marine groups; Marine includes Soft, LPS, SPS and other validated coral groups, with anemones separate.
+- [x] Five homepage primary selections: Fresh Water, Marine Water, Brackish Water, Chemistry and Food.
+- [x] Water-first navigation: each water type opens organism categories and then subcategories.
+- [x] Freshwater, brackish and marine organism groups are represented in the shared taxonomy, including coral groups and separate anemones.
+- [x] Global navigation includes My Aquarium, Fault Finding, AI Search and the public Compatibility Checker.
+- [x] Food directory navigation shell.
+- [x] Public Compatibility Checker requirement/interface shell with explanatory risk dimensions; no species selection or live compatibility engine yet.
+- [x] Separate personalised compatibility checker requirement recorded for each individual tank; not implemented.
 - [x] Shared taxonomy constants in `src/domain/taxonomy.ts`.
 - [x] Vendor-neutral catalogue types in `src/domain/catalogue.ts`.
 
@@ -42,7 +41,7 @@ GitHub Actions run #8 completed successfully: dependency installation and `npm r
 - Persistent My Aquarium data and tank isolation.
 - Chemistry explanations and test interpretation.
 - Live AI Search and external research integration.
-- Public and tank-specific compatibility logic.
+- Public and tank-specific compatibility logic (the public navigation/scope shell exists; no live compatibility calculations or evidence explanations are connected).
 - Fault Finding diagnostic engine.
 - Food/product directory and South African availability research.
 - Admin review/publishing workflows.
