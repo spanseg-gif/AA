@@ -12,6 +12,7 @@ import { FISH_PREVIEW_RECORDS } from './data/fish-preview';
 import { CATALOGUE_RESEARCH_CANDIDATES } from './data/catalogue-research';
 import { FOOD_PRODUCT_PREVIEW, CHEMISTRY_PRODUCT_PREVIEW, type AquariumProductPreview } from './data/aquarium-products';
 import { TREATMENT_GUIDES, FOOD_GUIDES, FEEDING_GUILDS, LEARNING_SOURCES } from './data/learning-guides';
+import MyAquarium from './components/MyAquarium';
 
 type TankFish = { id: string; name: string; quantity: number; group?: string };
 type Tank = { id: string; name: string; waterType: string; volume: string; length?: string; width?: string; height?: string; fish: TankFish[]; plants?: string; equipment?: string; readings?: string; treatments?: string; history?: string };
@@ -524,44 +525,7 @@ function App() {
                 </div>
               )}
 
-              {active === 'My Aquarium' && (
-                <div className="my-aquarium-panel">
-                  <div className="tank-preview-notice"><AlertCircle size={17}/><span><strong>Device-only preview:</strong> tank data is saved in this browser only, not an account or cloud backup. This is a local prototype, not secure multi-device storage.</span></div>
-                  <div className="selection-block tank-create-panel"><h2>Add your aquarium</h2><p>Create up to 20 independent tank workspaces.</p>
-                    <form className="tank-form" onSubmit={addPreviewTank}>
-                      <label>Tank name<input value={tankName} onChange={e=>setTankName(e.target.value)} placeholder="e.g. Living room tank" required/></label>
-                      <label>Water type<select value={tankWaterType} onChange={e=>setTankWaterType(e.target.value)}><option>Freshwater</option><option>Marine</option><option>Brackish</option></select></label>
-                      <label>Manual volume<input value={tankVolume} onChange={e=>setTankVolume(e.target.value)} placeholder="e.g. 120 litres (optional)"/></label>
-                      <button className="primary-button" type="submit" disabled={tanks.length>=20}><Plus size={17}/> Create tank</button>
-                    </form>
-                    {tankMessage && <div className="cross-note"><AlertCircle size={16}/>{tankMessage}</div>}
-                  </div>
-                  <div className="tank-list-panel"><div className="selection-title"><div><h2>My tanks</h2><p>{tanks.length} of 20 workspaces</p></div></div>
-                    {tanks.length===0 ? <div className="tank-empty"><Waves size={24}/><strong>No tanks added yet</strong><span>Create a tank to open its workspace.</span></div> :
-                    <div className="tank-card-list">{tanks.map(tank=><article className="tank-card tank-card-expanded" key={tank.id}><span className="tank-card-icon"><Waves size={21}/></span><div className="tank-card-main"><strong>{tank.name}</strong><span>{tank.waterType} · {tank.length||'—'} × {tank.width||'—'} × {tank.height||'—'} cm {tank.volume ? '· Manual volume: '+tank.volume : ''}</span><small>{(tank.fish||[]).length} inhabitant entries · {(tank.fish||[]).reduce((sum,fish)=>sum+fish.quantity,0)} animals</small>
-                      <button className="text-button" onClick={()=>setSelectedTankId(selectedTankId===tank.id?'':tank.id)}>{selectedTankId===tank.id?'Close workspace':'Open tank workspace'} <ChevronRight size={14}/></button>
-                      {selectedTankId===tank.id && <div className="tank-workspace">
-                        <h3>Tank dimensions</h3><div className="tank-form tank-dimensions">
-                          <label>Length (cm)<input type="number" min="1" value={tank.length||''} onChange={e=>updateTank(tank.id,{length:e.target.value})}/></label>
-                          <label>Width (cm)<input type="number" min="1" value={tank.width||''} onChange={e=>updateTank(tank.id,{width:e.target.value})}/></label>
-                          <label>Height (cm)<input type="number" min="1" value={tank.height||''} onChange={e=>updateTank(tank.id,{height:e.target.value})}/></label>
-                        </div>
-                        <p className="tank-volume-estimate">{tank.length&&tank.width&&tank.height?'Gross volume estimate: '+(Number(tank.length)*Number(tank.width)*Number(tank.height)/1000).toFixed(1)+' L. Actual water volume is lower after substrate, décor and headspace.':'Enter all three dimensions to estimate gross volume. Manual volume is kept separately.'}</p>
-                        <h3>Inhabitants</h3><div className="tank-form">
-                          <label>Common name / species<input value={demoFishName} onChange={e=>setDemoFishName(e.target.value)} list="aa-fish-options" placeholder="Common or scientific name"/></label>
-                          <label>Group<select value={demoFishGroup} onChange={e=>setDemoFishGroup(e.target.value)}><option>Fish</option><option>Shrimp / crustacean</option><option>Snail / mollusc</option><option>Other invertebrate</option></select></label><label>Quantity<input type="number" min="1" max="999" value={demoFishQuantity} onChange={e=>setDemoFishQuantity(e.target.value)}/></label>
-                          <button className="primary-button" onClick={()=>addDemoFish(tank.id)}><Plus size={15}/> Add inhabitant</button>
-                        </div><datalist id="aa-fish-options">{DEMO_FISH.map(f=><option key={f} value={f}/>)}</datalist>
-                        {(tank.fish||[]).length===0?<p className="tank-empty-inline">No inhabitants recorded. Compatibility cannot be assessed until inhabitants are added.</p>:<div className="tank-inhabitants">{tank.fish.map(f=><div key={f.id}><span>{f.quantity} × {f.name} <small>{f.group||'Fish'}</small></span><button className="text-button" onClick={()=>removeTankFish(tank.id,f.id)}>Remove</button></div>)}</div>}
-                        <h3>Plants and aquascape</h3><textarea className="tank-notes" value={tank.plants||''} onChange={e=>updateTank(tank.id,{plants:e.target.value})} placeholder="Plant species, quantities, placement and notes"/>
-                        <h3>Equipment and environment</h3><textarea className="tank-notes" value={tank.equipment||''} onChange={e=>updateTank(tank.id,{equipment:e.target.value})} placeholder="Filter, heater/chiller, lighting, substrate, aeration and flow"/>
-                        <h3>Water readings and test history</h3><textarea className="tank-notes" value={tank.readings||''} onChange={e=>updateTank(tank.id,{readings:e.target.value})} placeholder="Date/time, temperature, pH, ammonia, nitrite, nitrate, GH, KH, salinity, units and test method"/>
-                        <h3>Chemical additions and treatments</h3><textarea className="tank-notes" value={tank.treatments||''} onChange={e=>updateTank(tank.id,{treatments:e.target.value})} placeholder="Product/substance, purpose, dose, date/time, label instructions and warnings. Keep separate from test results."/><h3>Maintenance and observations</h3><textarea className="tank-notes" value={tank.history||''} onChange={e=>updateTank(tank.id,{history:e.target.value})} placeholder="Water changes, filter maintenance, cleaning, livestock observations, health events and notes."/>
-                        <div className="tank-workspace-actions"><button className="secondary-button" onClick={()=>navigate('Fault Finding')}>Report a problem</button><button className="primary-button" onClick={()=>navigate('Compatibility Checker')}>Check compatibility</button></div>
-                      </div>}</div></article>)}</div>}
-                  </div>
-                </div>
-              )}
+              {active === 'My Aquarium' && <MyAquarium onTanksChange={next => setTanks(next as unknown as Tank[])} onSelectTank={setSelectedTankId} />}
               {active === 'Beginner Tank' && (
                 <div className="beginner-tank-page">
                   <div className="selection-block">
