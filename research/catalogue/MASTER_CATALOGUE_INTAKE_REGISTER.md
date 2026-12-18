@@ -1,0 +1,135 @@
+# Aquarium Adventures — Master Catalogue Intake Register
+
+**Project:** Aquarium Adventures  
+**Created:** 18 December 2026  
+**Purpose:** Central discovery index for every aquatic organism, plant, supplier trade name, morph, locality form and unresolved identification collected for future Aquarium Adventures research.
+
+## What this register means
+
+Supplier lists are discovery sources only. They help us find names and trade forms that should enter the research queue. They do not define the full scope of Aquarium Adventures, establish that an organism is suitable for sale or keeping, or limit which organisms deserve research.
+
+Every identifiable candidate from the source registers below belongs in the AA catalogue intake system. Inclusion means **research candidate / lookup required**, unless a more specific status is recorded. It does not mean that a full care dossier exists, that taxonomy is settled, that the organism is legal to import or trade in South Africa, or that a public app profile is approved.
+
+The catalogue must continue expanding beyond supplier lists through taxonomy references, scientific literature, conservation and regulatory sources, specialist husbandry references, and other reliable discovery sources.
+
+## Central source inventory
+
+| Source register | Material represented | Intake treatment |
+|---|---|---|
+| `research/catalogue/supplier/aqua-marindo-vs-qps-thailand-difference-register.md` | Aqua Marindo March and QPS Thailand February lists; 1,333 and 1,292 extracted stock rows respectively | All listed scientific-name labels are candidate intake records; normalize synonyms and spelling variants; preserve supplier rows and variants |
+| `research/catalogue/supplier/azoo-taiwan-december-shipping-quick-lookup.md` | AZOO December shipping sheet; approximately 49 supplier lines including freshwater fish, marine clownfish, shrimp morphs and aquatic plants | Add every distinct organism and meaningful trade variant; do not count colour morphs as separate species |
+| `research/catalogue/supplier-candidate-quick-lookup.md` | Recovered earlier supplier names, L-number plecos, guppy code group, Neocaridina colour forms and shrimp/invertebrate research candidates | Retain unresolved identities and source labels; link duplicate species to canonical records |
+| `research/catalogue/fish/freshwater-master-register.md` | Freshwater fish preview records, priority batch and broad group-based research queue | Every named candidate remains in the research queue; existing preview records are not completed profiles |
+| Prior AA shrimp and invertebrate research | Amano, Bamboo, Vampire, Babaulti, Tiger, Ghost/Glass, Whisker/Long-arm, African shrimp candidates and related taxa | Retain as candidates; resolve exact identities, range, life cycle and South African regulatory status |
+
+## Supplier-derived candidate coverage
+
+### Aqua Marindo and QPS Thailand
+
+The first-pass PDF comparison detected:
+- Aqua Marindo: 351 distinct exact scientific-name strings.
+- QPS Thailand: 163 distinct exact scientific-name strings.
+- Exact printed-name overlap: 48.
+- Aqua-only exact printed-name strings: 303.
+- QPS-only exact printed-name strings: 115.
+- Combined exact printed-name labels: 466.
+
+These are **text-label counts, not confirmed unique species counts**. Synonyms, historic combinations, OCR errors, spelling variants, genus-only labels, hybrids and trade names must be reconciled before final taxon totals are reported. The comparison file retains the complete extracted overlap/Aqua-only/QPS-only label lists.
+
+### AZOO Taiwan
+
+The AZOO source register preserves the identifiable line items and trade variants for:
+- Freshwater fish, including L-number and CW-number catfish, Malawi/Tanganyika cichlids and unresolved trade forms.
+- Freshwater shrimp, including Neocaridina colour forms.
+- Marine clownfish, including Ocellaris, Percula and Maroon clownfish forms.
+- Aquatic plants, including Anubias cultivars and Ludwigia.
+
+The approximate 49 line items are not 49 species. Morphs, cultivars, localities and trade names must be linked to canonical organisms where justified.
+
+### Earlier recovered supplier and research candidates
+
+The recovered source register includes:
+- King Tiger Pleco L380 — *Hypancistrus* sp., unresolved at species level.
+- Rio Itene L519 — *Ancistrus* sp., unresolved at species level.
+- Guppy codes GUPPY01–GUPPY59/60 — *Poecilia reticulata* variants, not separate species.
+- Neocaridina colour/trade forms: Black Rili, Aura Blue, Sushi, Red Cherry, Orange, Dark Blue, Dream Blue, Chocolate, Yellow Golden Back, Blue Sushi, Pumpkin, Red Rili and Yellow.
+- Shrimp candidates: Amano, Vampire/African Fan, Bamboo/Rock, *Atyopsis spinipes*, Babaulti complex, Tiger shrimp, Ghost/Glass shrimp, Whisker/Long-arm shrimp, and African freshwater candidates *Caridina nilotica*, *C. africana*, *C. typus*, *C. indistincta*, *Atyoida serrata* and *Palaemon capensis*.
+- Sulawesi Rabbit Snails — *Tylomelania* spp., with supplier/trade labels requiring taxonomic review.
+
+These are discovery entries and research candidates. Some already have quick-lookups; that must not be mistaken for complete app-ready research.
+
+## Candidate status model
+
+Use one of these statuses for each canonical organism or unresolved trade identity:
+
+1. **Candidate** — name captured; full research not yet started.
+2. **Researching** — evidence gathering underway.
+3. **Identity review** — scientific identity, synonym, hybrid, locality or trade label unresolved.
+4. **Conflict review** — important sources disagree or husbandry is context-dependent.
+5. **Research complete** — required evidence checklist reviewed; editorial review may remain.
+6. **Image/licensing outstanding** — identity and research may be ready, but suitable licensed imagery is missing.
+7. **Profile ready** — approved to become an app profile draft.
+8. **Published** — reviewed public app profile.
+9. **Restricted / excluded** — retained for reference but not recommended for ordinary acquisition, with reason and evidence recorded.
+
+A quick lookup is an initial research note, not a Research complete status.
+
+## Canonical identity and duplicate rules
+
+- Common name is the primary user-facing label; scientific name is supporting identity information.
+- Preserve supplier wording, scientific spelling, code, size/grade, colour, locality and source provenance verbatim in the source layer.
+- Maintain one canonical record per verified species or distinct taxon.
+- Link synonyms, old combinations, spelling variants, common-name variants and supplier labels to the canonical record.
+- Record colour morphs, fin forms, cultivars, locality forms, hybrids and trade strains as linked variants where appropriate; do not create duplicate species profiles.
+- Do not merge genus-level or ambiguous trade names into a guessed species.
+- Keep separate taxa separate even if common names overlap.
+- Preserve uncertain identities with an explicit unresolved status rather than inventing a resolution.
+- Keep stock availability, quantities and prices in a dated supplier-listing layer, not in permanent care profiles.
+
+## Research required for each organism
+
+The eventual app research dossier should cover, where relevant and evidence exists:
+
+- Accepted taxonomy, synonyms, common/trade names, identification, lookalikes, sexing, life stages and varieties.
+- Native range, distribution, habitat, ecology, wild water conditions and environmental role.
+- Freshwater, brackish, marine or other environmental suitability, including life-stage salinity needs.
+- Adult size, growth, lifespan, behaviour, social structure, group size, territory and activity zone.
+- Tank dimensions/footprint, aquascape, substrate, flow, oxygenation, lighting, cover and environmental enrichment.
+- Water parameter ranges, stability/tolerance, acclimation and sensitivity.
+- Diet, feeding behaviour, food size/type, nutritional needs and feeding competition.
+- Compatibility evidence and mechanisms, including predation, aggression, fin-nipping, territoriality, stress, size mismatch, group structure and environmental mismatch.
+- Breeding, reproduction, egg/larval development, parental care and practical breeding conditions.
+- Health, common diseases, injury risks, welfare concerns, warning signs and treatment cautions.
+- Conservation status, collection pressure, captive-bred/wild-caught distinction, ethical sourcing and South African legal/import/trade/invasive-risk review.
+- Correctly identified imagery, life-stage/sex/morph coverage and reuse/licensing rights.
+- Source list, publication/access dates, evidence quality, confidence, contradictions and unresolved gaps.
+
+Do not fill gaps with invented precision. Distinguish scientific/primary evidence, reputable specialist sources, trade information and inference.
+
+## Coverage beyond supplier lists
+
+Supplier lists are not the complete AA scope. Continue discovery and research across all required categories:
+- Freshwater fish, shrimp, crayfish and other crustaceans, snails/molluscs, aquatic plants and other invertebrates.
+- Marine fish, shrimp/crustaceans, snails/molluscs, soft/LPS/SPS corals, anemones as a separate group, marine plants/algae and other marine invertebrates.
+- Brackish fish, shrimp/crustaceans, snails/molluscs, suitable plants and other verified organisms.
+- Pond and other aquatic organisms where relevant to the app's agreed scope.
+
+Classify each organism into environmental views only when suitability is supported. Reuse one canonical record across applicable views rather than creating duplicates.
+
+## Reconciliation checklist
+
+- [ ] Import every distinct candidate label from Aqua Marindo and QPS source comparison.
+- [ ] Preserve every original supplier row/code/variant in the source-stock register.
+- [ ] Import all AZOO animal and plant candidates, including morphs and cultivar labels.
+- [ ] Reconcile all recovered historic supplier names and codes.
+- [ ] Retain all earlier shrimp and invertebrate candidates.
+- [ ] Reconcile the historical 114 FishProfile names against an actual export/source list; do not infer missing names.
+- [ ] Compare all intake candidates against existing Base44 FishProfile and CatalogueEntry records when Base44 access is restored.
+- [ ] Link duplicates and synonyms; do not create duplicate canonical profiles.
+- [ ] Assign each candidate a water type and organism group only after verification.
+- [ ] Research, review and publish only through the separate evidence and editorial workflow.
+
+## Current limitation
+
+The source registers contain candidate names and some first-pass lookups, but this does not prove that every candidate has been imported as an individual Base44 CatalogueEntry. Base44 integration access was previously paused because the workspace had exhausted its integration credits. Once access is restored, compare this master intake register with Base44 records and import the missing candidates without duplicating existing entries.
+
