@@ -1,0 +1,73 @@
+# Aquarium Adventures — Research and Publication Standards
+
+## Research principles
+- Research covers the whole aquarium project: freshwater, brackish and marine fish, crustaceans, snails, plants, corals, anemones, other invertebrates, chemistry, setups, equipment, food, health, breeding, compatibility, Fault Finding, South African legality/sourcing and media rights.
+- Common names are primary display labels; scientific names and synonyms support identity.
+- Search the existing canonical catalogue before creating a candidate.
+- Preserve original supplier wording separately from a resolved scientific identity.
+- Never turn an uncertain trade name into a confirmed species without evidence.
+- Research is ongoing indefinitely; release catalogue readiness is a separate finite gate.
+
+## Evidence record minimum
+Every material claim should retain:
+- Source title and author/publisher.
+- URL, DOI or stable identifier.
+- Publication date where available.
+- Date accessed/reviewed.
+- Claim or field supported.
+- Evidence quality and limitations.
+- Geographic applicability.
+- Conflict or disagreement notes.
+- Reviewer and review status.
+
+## Evidence quality labels
+- **High:** authoritative primary research, recognised taxonomic authority, official legislation, or strong convergent evidence.
+- **Moderate:** reputable specialist reference or multiple credible sources with consistent findings.
+- **Limited:** single/secondary source, incomplete methods, anecdotal husbandry report or uncertain taxonomic match.
+- **Conflicting:** credible sources materially disagree; explain the disagreement rather than averaging away context.
+- **Unknown:** evidence is not sufficient to support a statement.
+
+These labels are internal guidance; user-facing explanations should use plain language.
+
+## Publication lifecycle
+1. Candidate identified.
+2. Existing canonical records and aliases checked.
+3. Taxonomic identity assessed.
+4. Relevant sources collected.
+5. Conflicts and uncertainty reviewed.
+6. Safety, legality and conservation risks checked where relevant.
+7. Profile fields populated with species-specific evidence.
+8. Images and rights checked.
+9. Reviewer approves the release-critical information.
+10. Publish progressively.
+11. Continue to update and version the profile as new research arrives.
+
+A profile does not need every conceivable detail before publication. Identity, critical care, legal and safety risks must be sufficiently resolved or clearly qualified.
+
+## Compatibility research
+Record pairing context and mechanisms, not just an outcome:
+- adult size and mouth/gape
+- predation and aggression
+- fin-nipping and territoriality
+- group size, age and sex
+- breeding behaviour
+- habitat complexity and hiding spaces
+- water conditions and salinity
+- diet, feeding zone and competition
+- plants/invertebrate vulnerability
+- individual variation and tank dimensions
+
+Explain why credible sources may disagree and never promise a pairing is guaranteed safe.
+
+## Coral and marine research
+Marine coral coverage includes Soft, LPS, SPS and other validated groups. Research species/group-specific lighting, flow, placement, stability, salinity, temperature, alkalinity, calcium, magnesium, feeding, photosynthesis, aggression/spacing, propagation, health and compatibility. Keep anemones separate. Do not present generic reef parameter values as universal.
+
+## South African context
+- Verify legal claims against the applicable current official source and exact species identity.
+- Distinguish legal status, invasive risk, conservation concern, import restrictions and supplier availability.
+- Record province/region where relevant.
+- Supplier stock and prices are dated observations, not permanent catalogue facts.
+- Do not publish a blanket legal conclusion from a genus-level match where species identity matters.
+
+## Research batch integrity
+For every supplied batch, retain original source, upload date, file identifier, item count, processed count, imported count, unresolved count, duplicate matches and reviewer. Uploading a batch does not mean it has been processed.
