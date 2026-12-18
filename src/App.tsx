@@ -66,6 +66,7 @@ function App() {
   const [tankMessage, setTankMessage] = useState('');
   const [selectedTankId, setSelectedTankId] = useState('');
   const [demoFishName, setDemoFishName] = useState(DEMO_FISH[0]);
+  const [demoFishGroup, setDemoFishGroup] = useState('Fish');
   const [demoFishQuantity, setDemoFishQuantity] = useState('1');
   const [chemistryTopic, setChemistryTopic] = useState('start');
   const [chemistryTreatmentTab, setChemistryTreatmentTab] = useState('Water');
@@ -109,7 +110,7 @@ function App() {
 
   const addDemoFish = (tankId: string) => {
     const quantity = Math.max(1, Math.min(99, Number(demoFishQuantity) || 1));
-    const next = tanks.map(tank => tank.id !== tankId ? tank : { ...tank, fish: [...(tank.fish || []), { id: String(Date.now()) + '-' + Math.random().toString(36).slice(2, 6), name: demoFishName, quantity }] });
+    const next = tanks.map(tank => tank.id !== tankId ? tank : { ...tank, fish: [...(tank.fish || []), { id: String(Date.now()) + '-' + Math.random().toString(36).slice(2, 6), name: demoFishName, quantity, group: demoFishGroup }] });
     savePreviewTanks(next);
   };
 
@@ -432,26 +433,22 @@ function App() {
 
               {active === 'Compatibility Checker' && (
                 <div className="selection-block compatibility-panel">
-                  <h2>Compare aquarium species</h2>
-                  <p>Enter at least two fish or other aquatic species to compare. The finished checker will explain compatibility risks and the conditions that affect them.</p>
-                  <div className="species-compare-grid">
-                    {compatibilitySpecies.map((species, index) => (
-                      <label className="species-entry" key={index}>
-                        <span>{index === 0 ? 'Species 1' : index === 1 ? 'Species 2' : `Species ${index + 1}`}</span>
-                        <input value={species} onChange={event => { const next = [...compatibilitySpecies]; next[index] = event.target.value; setCompatibilitySpecies(next); setCompatibilityMessage(''); }} placeholder="Enter a fish or species name" />
-                      </label>
-                    ))}
-                  </div>
+                  <h2>Compatibility Checker</h2>
+                  {tanks.find(t=>t.id===selectedTankId) ? <div className="tank-compatibility-context">
+                    <h3>{tanks.find(t=>t.id===selectedTankId)?.name}</h3>
+                    <p>Tank-specific context selected. Recorded inhabitants and quantities:</p>
+                    {(tanks.find(t=>t.id===selectedTankId)?.fish||[]).length===0 ? <p className="tank-empty-inline">This tank has no inhabitants recorded. Add them in My Aquarium before a compatibility assessment can be attempted.</p> :
+                      <ul>{(tanks.find(t=>t.id===selectedTankId)?.fish||[]).map(f=><li key={f.id}>{f.quantity} × {f.name} ({f.group||'Fish'})</li>)}</ul>}
+                    <p>Tank type: {tanks.find(t=>t.id===selectedTankId)?.waterType}. Dimensions: {tanks.find(t=>t.id===selectedTankId)?.length||'not entered'} × {tanks.find(t=>t.id===selectedTankId)?.width||'not entered'} × {tanks.find(t=>t.id===selectedTankId)?.height||'not entered'} cm.</p>
+                  </div> : <p>Enter two or more species to prepare a general comparison.</p>}
+                  <div className="species-compare-grid">{compatibilitySpecies.map((species,index)=><label className="species-entry" key={index}><span>{'Species '+(index+1)}</span><input value={species} onChange={event=>{const next=[...compatibilitySpecies];next[index]=event.target.value;setCompatibilitySpecies(next);setCompatibilityMessage('');}} placeholder="Common or scientific name"/></label>)}</div>
                   <div className="compare-actions">
-                    {compatibilitySpecies.length < 4 && <button className="secondary-button" onClick={() => setCompatibilitySpecies([...compatibilitySpecies, ''])}><Plus size={15} /> Add another species</button>}
-                    <button className="primary-button" disabled={compatibilitySpecies.filter(x => x.trim()).length < 2} onClick={() => setCompatibilityMessage('Your species have been entered, but the evidence-backed comparison engine and species catalogue are not connected in this preview yet. No compatibility verdict can be calculated reliably at this stage.')}>Compare species <ChevronRight size={16} /></button>
+                    {compatibilitySpecies.length<4&&<button className="secondary-button" onClick={()=>setCompatibilitySpecies([...compatibilitySpecies,''])}><Plus size={15}/> Add another species</button>}
+                    <button className="primary-button" disabled={compatibilitySpecies.filter(x=>x.trim()).length<2} onClick={()=>setCompatibilityMessage('Comparison inputs captured. A verified species evidence and compatibility engine is not connected yet, so no safe/unsafe verdict can be produced.')}>Prepare comparison <ChevronRight size={16}/></button>
                   </div>
-                  {compatibilityMessage && <div className="cross-note"><AlertCircle size={17} /> {compatibilityMessage}</div>}
-                  <div className="compatibility-checklist">
-                    <h3>What the comparison will assess</h3>
-                    <div className="group-grid">{['Aggression and territorial behaviour','Fin-nipping and harassment','Predation and prey size','Competition for food and space','Adult size and tank footprint','Water parameters and habitat','Group size, age and sex','Breeding behaviour and individual variation'].map(item => <span className="group-chip static-chip" key={item}>{item}</span>)}</div>
-                  </div>
-                  <div className="setup-link"><HeartPulse size={16} /> The separate My Aquarium checker will also use each tank's actual inhabitants, quantities, dimensions and water conditions.</div>
+                  {compatibilityMessage&&<div className="cross-note"><AlertCircle size={17}/>{compatibilityMessage}</div>}
+                  <div className="compatibility-checklist"><h3>Factors the completed checker must assess</h3><div className="group-grid">{['Aggression and territory','Fin-nipping and harassment','Predation and prey size','Adult size and tank footprint','Water parameters and salinity','Group size, age and sex','Breeding behaviour','Food and habitat-zone competition','Life stage and individual variation'].map(item=><span className="group-chip static-chip" key={item}>{item}</span>)}</div></div>
+                  <p className="topic-help">Important: this preview now carries the selected tank context into the checker, but it does not yet calculate compatibility. Do not use it to decide stocking or mixing species.</p>
                 </div>
               )}
 
@@ -489,7 +486,7 @@ function App() {
                         <p className="tank-volume-estimate">{tank.length&&tank.width&&tank.height?'Gross volume estimate: '+(Number(tank.length)*Number(tank.width)*Number(tank.height)/1000).toFixed(1)+' L. Actual water volume is lower after substrate, décor and headspace.':'Enter all three dimensions to estimate gross volume. Manual volume is kept separately.'}</p>
                         <h3>Inhabitants</h3><div className="tank-form">
                           <label>Common name / species<input value={demoFishName} onChange={e=>setDemoFishName(e.target.value)} list="aa-fish-options" placeholder="Common or scientific name"/></label>
-                          <label>Quantity<input type="number" min="1" max="999" value={demoFishQuantity} onChange={e=>setDemoFishQuantity(e.target.value)}/></label>
+                          <label>Group<select value={demoFishGroup} onChange={e=>setDemoFishGroup(e.target.value)}><option>Fish</option><option>Shrimp / crustacean</option><option>Snail / mollusc</option><option>Other invertebrate</option></select></label><label>Quantity<input type="number" min="1" max="999" value={demoFishQuantity} onChange={e=>setDemoFishQuantity(e.target.value)}/></label>
                           <button className="primary-button" onClick={()=>addDemoFish(tank.id)}><Plus size={15}/> Add inhabitant</button>
                         </div><datalist id="aa-fish-options">{DEMO_FISH.map(f=><option key={f} value={f}/>)}</datalist>
                         {(tank.fish||[]).length===0?<p className="tank-empty-inline">No inhabitants recorded. Compatibility cannot be assessed until inhabitants are added.</p>:<div className="tank-inhabitants">{tank.fish.map(f=><div key={f.id}><span>{f.quantity} × {f.name} <small>{f.group||'Fish'}</small></span><button className="text-button" onClick={()=>removeTankFish(tank.id,f.id)}>Remove</button></div>)}</div>}
