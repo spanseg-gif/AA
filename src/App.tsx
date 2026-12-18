@@ -64,14 +64,7 @@ function App() {
   const [compatibilitySpecies, setCompatibilitySpecies] = useState(['', '']);
   const [compatibilityMessage, setCompatibilityMessage] = useState('');
   const [tanks, setTanks] = useState<Tank[]>([]);
-  const [tankName, setTankName] = useState('');
-  const [tankWaterType, setTankWaterType] = useState('Freshwater');
-  const [tankVolume, setTankVolume] = useState('');
-  const [tankMessage, setTankMessage] = useState('');
   const [selectedTankId, setSelectedTankId] = useState('');
-  const [demoFishName, setDemoFishName] = useState(DEMO_FISH[0]);
-  const [demoFishGroup, setDemoFishGroup] = useState('Fish');
-  const [demoFishQuantity, setDemoFishQuantity] = useState('1');
   const [chemistryTopic, setChemistryTopic] = useState('start');
   const [chemistryTreatmentTab, setChemistryTreatmentTab] = useState('Water');
   const [treatmentTopic, setTreatmentTopic] = useState('white-spots');
@@ -89,42 +82,7 @@ function App() {
     }
   }, []);
 
-  const savePreviewTanks = (next: Tank[]) => {
-    setTanks(next);
-    try {
-      window.localStorage.setItem('aa-preview-tanks-v1', JSON.stringify(next));
-      setTankMessage('Tank saved on this device for preview testing.');
-    } catch {
-      setTankMessage('Tank added for this session, but this browser could not save it locally.');
-    }
-  };
-
-  const addPreviewTank = (event: React.FormEvent<HTMLFormElement>) => {
-    event.preventDefault();
-    if (tanks.length >= 20) { setTankMessage('The preview supports up to 20 tank workspaces.'); return; }
-    if (!tankName.trim()) {
-      setTankMessage('Please enter a name for your tank.');
-      return;
-    }
-    const next = [...tanks, { id: String(Date.now()) + '-' + Math.random().toString(36).slice(2, 8), name: tankName.trim(), waterType: tankWaterType, volume: tankVolume.trim(), fish: [] }];
-    savePreviewTanks(next);
-    setTankName('');
-    setTankVolume('');
-  };
-
-  const updateTank = (tankId: string, patch: Partial<Tank>) => savePreviewTanks(tanks.map(tank => tank.id === tankId ? { ...tank, ...patch } : tank));
-
   const submitFaultFinding = (event: React.FormEvent<HTMLFormElement>) => { event.preventDefault(); const selected=tanks.find(tank=>tank.id===selectedTankId); const report:FaultReport={id:String(Date.now()),tankName:selected?.name||'No tank selected',symptom:faultSymptom,affected:faultAffected,started:faultStarted,progress:faultProgress,changes:faultChanges,readings:faultReadings,createdAt:new Date().toLocaleString()}; const next=[report,...faultReports]; setFaultReports(next); try{window.localStorage.setItem('aa-preview-fault-reports-v1',JSON.stringify(next));setFaultResult('Observation report saved on this device for '+report.tankName+'.');}catch{setFaultResult('Report captured for this session, but this browser could not save it.');} };
-
-  const addDemoFish = (tankId: string) => {
-    const quantity = Math.max(1, Math.min(99, Number(demoFishQuantity) || 1));
-    const next = tanks.map(tank => tank.id !== tankId ? tank : { ...tank, fish: [...(tank.fish || []), { id: String(Date.now()) + '-' + Math.random().toString(36).slice(2, 6), name: demoFishName, quantity, group: demoFishGroup }] });
-    savePreviewTanks(next);
-  };
-
-  const removeTankFish = (tankId: string, fishId: string) => {
-    savePreviewTanks(tanks.map(tank => tank.id !== tankId ? tank : { ...tank, fish: (tank.fish || []).filter(fish => fish.id !== fishId) }));
-  };
 
   const navigate = (page: Page) => {
     setActive(page);
