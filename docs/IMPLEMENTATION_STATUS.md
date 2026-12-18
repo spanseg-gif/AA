@@ -361,3 +361,14 @@ Limitations and verification still required:
 - Current retailer price examples vary by seller and size; no permanent price or “cheapest” claim is made. Stock and price require live retailer checks.
 - Sources recorded in the product record: HeldeReef, The Fish Guy, Agrimark, Animal Kingdom and Proplants. Image rights remain unapproved; no product image has been added.
 
+
+
+## 18 December 2026 — Compatibility assessment foundation and AI integration path
+
+- Added a transparent on-device compatibility rules module using connected freshwater fish research-preview records. It compares published temperature, pH and GH ranges, checks selected documented behaviour conflicts, and compares entered tank water type/readings with profile values.
+- Added a dedicated assessment panel to the public Compatibility Checker. It reports potential concerns, information needs and unknown organisms; absence of a detected conflict is explicitly not a safety guarantee.
+- Added per-inhabitant compatibility actions beside each animal and plant in My Aquarium. Individual checks include the rest of that tank's recorded community; a whole-community check is also supported. Proposed additions and the separate emergency source/destination transfer workflow remain available.
+- Added an opt-in AI review adapter and documented request/response contract in `docs/COMPATIBILITY_AI_INTEGRATION.md`. Tank details are sent only after an explicit user action. AI provider credentials must remain server-side and must never be shipped in the public browser bundle.
+- **AI is not live yet:** the GitHub Pages preview is static and has no secure backend endpoint. The AI button currently explains this limitation and confirms that no tank data was sent. A secure serverless/backend endpoint and private provider credential must be provisioned before a model can be called.
+- Important coverage limitation: only the small connected freshwater fish preview records are checked. Most fish, all marine/brackish organisms, plants, shrimp, snails, corals and other invertebrates still return unknown until their evidence dossiers are connected. The rule set is preliminary and not a stocking approval.
+- Build, browser interaction, mobile layout and compatibility accuracy tests must pass before this work can be marked verified. No live AI result is claimed.
