@@ -9,6 +9,7 @@ import {
   WATER_TYPE_CATEGORIES, type WaterType,
 } from './domain/taxonomy';
 import { FISH_PREVIEW_RECORDS } from './data/fish-preview';
+import { CATALOGUE_RESEARCH_CANDIDATES } from './data/catalogue-research';
 import { FOOD_PRODUCT_PREVIEW, CHEMISTRY_PRODUCT_PREVIEW, type AquariumProductPreview } from './data/aquarium-products';
 
 type TankFish = { id: string; name: string; quantity: number };
@@ -259,6 +260,8 @@ function App() {
                             </article>
                           </div>
                         </div>
+                      ) : (currentCategory.id === 'snails-molluscs' || currentCategory.id === 'molluscs') ? (
+                        <div className="candidate-research-section"><div className="fish-directory-heading"><div><h3>{selectedSubcategory}</h3><p>Research candidates connected to this catalogue group. Suitability and full care requirements are not yet approved.</p></div><span>{CATALOGUE_RESEARCH_CANDIDATES.filter(candidate => candidate.category === 'Snails and molluscs' && candidate.subcategory === selectedSubcategory).length} candidates</span></div><div className="candidate-research-grid">{CATALOGUE_RESEARCH_CANDIDATES.filter(candidate => candidate.category === 'Snails and molluscs' && candidate.subcategory === selectedSubcategory).map(candidate => <article className="candidate-research-card" key={candidate.id}><span className="candidate-status">RESEARCH CANDIDATE · NOT VERIFIED</span><h3>{candidate.commonName}</h3><em>{candidate.scientificName}</em><p>{candidate.summary}</p><small><b>Important:</b> {candidate.caution}</small><a href={candidate.sourceUrl} target="_blank" rel="noreferrer">Open research source ↗</a></article>)}</div>{CATALOGUE_RESEARCH_CANDIDATES.filter(candidate => candidate.category === 'Snails and molluscs' && candidate.subcategory === selectedSubcategory).length === 0 && <div className="directory-next-level"><h3>Research queue: {selectedSubcategory}</h3><p>No candidate has been linked to this group yet.</p></div>}</div>
                       ) : currentCategory.id === 'fish' ? (
                         <div className="fish-preview-directory">
                           <div className="fish-directory-heading"><div><h3>{selectedSubcategory}</h3><p>Research-backed sample profiles for preview testing. These are not yet published species profiles.</p></div><span>{FISH_PREVIEW_RECORDS.filter(fish => fish.subcategory === selectedSubcategory).length} sample records</span></div>
@@ -280,7 +283,8 @@ function App() {
                               </article>
                             ))}
                           </div>
-                          {FISH_PREVIEW_RECORDS.filter(fish => fish.subcategory === selectedSubcategory).length === 0 && <div className="directory-next-level"><span className="empty-icon"><BookOpen size={24} /></span><h3>Research queue: {selectedSubcategory}</h3><p>This fish group has a taxonomy entry but no sample profile has been added to this preview yet. No species are being invented to fill the gap.</p></div>}
+                          {CATALOGUE_RESEARCH_CANDIDATES.filter(candidate => candidate.category === 'Fish' && candidate.subcategory === selectedSubcategory).length > 0 && <section className="candidate-research-section"><div className="fish-directory-heading"><div><h3>Additional catalogue research</h3><p>These candidates are now connected to the app for discovery and testing. They are not complete care profiles and must not be used as stocking recommendations.</p></div><span>{CATALOGUE_RESEARCH_CANDIDATES.filter(candidate => candidate.category === 'Fish' && candidate.subcategory === selectedSubcategory).length} candidates</span></div><div className="candidate-research-grid">{CATALOGUE_RESEARCH_CANDIDATES.filter(candidate => candidate.category === 'Fish' && candidate.subcategory === selectedSubcategory).map(candidate => <article className="candidate-research-card" key={candidate.id}><span className="candidate-status">RESEARCH CANDIDATE · NOT VERIFIED</span><h3>{candidate.commonName}</h3><em>{candidate.scientificName}</em><p>{candidate.summary}</p><small><b>Important:</b> {candidate.caution}</small><a href={candidate.sourceUrl} target="_blank" rel="noreferrer">Open research source ↗</a></article>)}</div></section>}
+                          {FISH_PREVIEW_RECORDS.filter(fish => fish.subcategory === selectedSubcategory).length === 0 && CATALOGUE_RESEARCH_CANDIDATES.filter(candidate => candidate.category === 'Fish' && candidate.subcategory === selectedSubcategory).length === 0 && <div className="directory-next-level"><span className="empty-icon"><BookOpen size={24} /></span><h3>Research queue: {selectedSubcategory}</h3><p>This fish group has a taxonomy entry but no sample profile has been added to this preview yet. No species are being invented to fill the gap.</p></div>}
                           <div className="cross-note"><AlertCircle size={16}/> Temperature and water ranges are source-reported reference values, not automatic tank targets. Confirm the exact fish identity, stock origin, life stage and local conditions before stocking.</div>
                         </div>
                       ) : (
