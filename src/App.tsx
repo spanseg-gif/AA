@@ -75,6 +75,7 @@ function App() {
   const [chemistryTreatmentTab, setChemistryTreatmentTab] = useState('Water');
   const [treatmentTopic, setTreatmentTopic] = useState('white-spots');
   const [foodTopic, setFoodTopic] = useState('spirulina');
+  const [foodSpeciesId, setFoodSpeciesId] = useState('poecilia-reticulata');
   const [faultSymptom,setFaultSymptom]=useState(''); const [faultAffected,setFaultAffected]=useState(''); const [faultStarted,setFaultStarted]=useState(''); const [faultProgress,setFaultProgress]=useState(''); const [faultChanges,setFaultChanges]=useState(''); const [faultReadings,setFaultReadings]=useState(''); const [faultResult,setFaultResult]=useState(''); const [faultReports,setFaultReports]=useState<FaultReport[]>([]);
 
   useEffect(() => {
@@ -145,6 +146,7 @@ function App() {
   const filteredSubcategories = useMemo(() => currentCategory?.subcategories.filter(item => item.toLowerCase().includes(directorySearch.toLowerCase())) ?? [], [currentCategory, directorySearch]);
   const selectedTreatmentGuide = TREATMENT_GUIDES.find(item => item.id === treatmentTopic) ?? TREATMENT_GUIDES[0];
   const selectedFoodGuide = FOOD_GUIDES.find(item => item.id === foodTopic) ?? FOOD_GUIDES[0];
+  const selectedFoodFish = FISH_PREVIEW_RECORDS.find(item => item.id === foodSpeciesId) ?? FISH_PREVIEW_RECORDS[0];
 
   const descriptions: Partial<Record<Page, string>> = {
     'Fresh Water': 'Choose an organism group, then explore its subcategories. Species appear here only when freshwater suitability has been researched and verified.',
@@ -372,8 +374,8 @@ function App() {
                         <article><strong>Biological bacteria starter</strong><p>May introduce or support beneficial bacteria in a new or disrupted filter. It does not instantly prove the tank is cycled; keep testing ammonia and nitrite.</p><span className="treatment-tag">Example category · biological support</span></article>
                         <article><strong>pH / KH buffers and mineral products</strong><p>Used only when water testing and livestock requirements show a genuine need. Incorrect or sudden changes can stress animals. Do not chase a number without understanding the source water.</p><span className="treatment-tag">Example category · water chemistry adjustment</span></article>
                       </div>
-                      <h3 className="product-preview-title">Water product examples with container images</h3>
-                      <div className="product-preview-grid">{CHEMISTRY_PRODUCT_PREVIEW.map(product => <ProductPreviewCard key={product.id} product={product} />)}</div>
+                      <h3 className="product-preview-title">Water care products — what each one is for</h3>
+                      <div className="product-preview-grid">{CHEMISTRY_PRODUCT_PREVIEW.filter(product => ['api-stress-coat','tetra-aquasafe','seachem-acid-buffer','seachem-clarity'].includes(product.id)).map(product => <ProductPreviewCard key={product.id} product={product} />)}</div>
                     </div>}
                     {chemistryTreatmentTab === 'Fish' && <div className="treatment-content">
                       <h3>Fish treatments</h3>
@@ -384,7 +386,9 @@ function App() {
                         <article><strong>Supportive care</strong><p>Clean, stable, well-oxygenated water and an appropriate quarantine setup can be important. Salt is not a universal fish remedy and is unsuitable for some tankmates and plants.</p><span className="treatment-tag">Example category · supportive care</span></article>
                       </div>
                       <div className="treatment-warning"><AlertCircle size={18}/><span><strong>Cross-species warning:</strong> Some fish medicines, especially products containing copper or other invertebrate-toxic ingredients, can kill shrimp, snails and other invertebrates. Some treatments can also affect the biological filter. Check the active ingredient and label before treating a mixed tank; a separate hospital tank may be necessary.</span></div>
-                      <p className="topic-help">Specific medicine brands and product examples will be added only after their ingredients, target conditions, label directions and South African availability have been checked.</p>
+                      <h3 className="product-preview-title">Examples of fish medicines listed in South Africa</h3>
+                      <div className="product-preview-grid">{CHEMISTRY_PRODUCT_PREVIEW.filter(product => ['sera-costapur','tetra-contraick'].includes(product.id)).map(product => <ProductPreviewCard key={product.id} product={product} />)}</div>
+                      <p className="topic-help">These are examples, not a recommendation to medicate without confirming the disease. Read the exact bottle label, check all inhabitants and use the full labelled course.</p>
                     </div>}
                     {chemistryTreatmentTab === 'Plants' && <div className="treatment-content">
                       <h3>Plant treatments and supplements</h3>
@@ -426,6 +430,11 @@ function App() {
                     <span className="eyebrow">BEGINNER FEEDING GUIDE</span>
                     <h2>What should I feed my aquarium animals?</h2>
                     <p className="food-lead">There is no single food that suits every aquarium animal. Start with the species, its natural diet, mouth size, feeding zone and life stage. Then choose a suitable complete food and add variety where it is appropriate.</p>
+                    <div className="food-species-picker">
+                      <label htmlFor="food-species-select">Choose a fish to see its feeding guidance</label>
+                      <select id="food-species-select" value={foodSpeciesId} onChange={event => setFoodSpeciesId(event.target.value)}>{FISH_PREVIEW_RECORDS.map(fish => <option key={fish.id} value={fish.id}>{fish.commonName} — {fish.scientificName}</option>)}</select>
+                      {selectedFoodFish && <div className="food-species-result"><strong>{selectedFoodFish.commonName}</strong><em>{selectedFoodFish.scientificName}</em><p><b>Diet:</b> {selectedFoodFish.diet}</p><p><b>Feeding guidance:</b> {selectedFoodFish.feedingNote}</p><small>Species record: {selectedFoodFish.status}. This guidance is only as complete as the current researched profile; other fish require their own evidence-backed feeding profile.</small></div>}
+                    </div>
                     <div className="food-step-grid">
                       <article><b>1</b><strong>Identify the animal</strong><span>Check the species profile first. Fish, shrimp, snails, crabs, corals and other invertebrates can have very different nutritional needs.</span></article>
                       <article><b>2</b><strong>Match the food to its diet</strong><span>Find out whether it is herbivorous, omnivorous, carnivorous, filter-feeding or has a specialised diet. Do not assume an algae wafer suits every bottom-dweller.</span></article>
@@ -461,7 +470,7 @@ function App() {
                       <article><strong>Dennerle and Dymax</strong><span>Fish foods and shrimp foods are listed by South African aquarium retailers. Check the exact formulation and target animal.</span><a href="https://aquaatlantis.co.za/collection/food/fish-food/" target="_blank" rel="noreferrer">View local listings ↗</a></article>
                       <article><strong>Sera and Ocean Nutrition</strong><span>These brands appear in South African aquarium retail ranges; exact food products and current stock need product-level verification.</span><a href="https://www.petworld.co.za/collections/fish" target="_blank" rel="noreferrer">Retailer food range ↗</a></article>
                     </div>
-                    <h3 className="product-preview-title">Example food products with container images</h3><div className="product-preview-grid">{FOOD_PRODUCT_PREVIEW.map(product => <ProductPreviewCard key={product.id} product={product} />)}</div><div className="cross-note"><BookOpen size={16}/> Each product record should include target species or animal group, freshwater/marine/brackish suitability, diet type, food format, particle size, life stage, ingredients, feeding directions, warnings, retailer, source and last-checked date. Never rank a product as “best” from brand recognition alone. Product images are linked from their source listings; production reuse rights still need approval.</div>
+                    <h3 className="product-preview-title">Different food products listed by South African retailers</h3><div className="product-preview-grid">{FOOD_PRODUCT_PREVIEW.map(product => <ProductPreviewCard key={product.id} product={product} />)}</div><div className="cross-note"><BookOpen size={16}/> Each product record should include target species or animal group, freshwater/marine/brackish suitability, diet type, food format, particle size, life stage, ingredients, feeding directions, warnings, retailer, source and last-checked date. Never rank a product as “best” from brand recognition alone. Product images are linked from their source listings; production reuse rights still need approval.</div>
                     <div className="guide-sources"><strong>Nutrition research and South African listings</strong>{LEARNING_SOURCES.map(source => <a key={source.url} href={source.url} target="_blank" rel="noreferrer">{source.label} ↗</a>)}</div>
                   </div>
                 </div>
