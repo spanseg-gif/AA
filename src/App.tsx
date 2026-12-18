@@ -147,7 +147,7 @@ function App() {
           {menuOpen ? <X size={21} /> : <Menu size={21} />}
         </button>
         <button className="brand" onClick={() => navigate('Home')} aria-label="Aquarium Adventures home">
-          <span className="brand-mark"><img src={`${import.meta.env.BASE_URL}brand/aquarium-adventure-logo.svg`} alt="" /></span>
+          <span className="brand-mark"><img src={/AA/brand/aquarium-adventure-logo.svg} alt="" /></span>
           <span><strong>Aquarium</strong><small>ADVENTURE</small></span>
         </button>
         <span className="topbar-note">DEVELOPMENT PREVIEW · Work in progress</span>
@@ -182,7 +182,7 @@ function App() {
                   <p>Explore aquatic life, understand its needs, and make more confident choices for your aquarium.</p>
                   <button className="primary-button" onClick={() => navigate('Fresh Water')}>Explore the catalogue <ChevronRight size={17} /></button>
                 </div>
-                <div className="welcome-art"><img src={`${import.meta.env.BASE_URL}brand/aquarium-adventure-logo.svg`} alt="Aquarium Adventure — Your Addiction, Our Solution" /></div>
+                <div className="welcome-art"><img src={/AA/brand/aquarium-adventure-logo.svg} alt="Aquarium Adventure — Your Addiction, Our Solution" /></div>
               </section>
               <section className="section-block">
                 <div className="section-heading"><div><span className="eyebrow">DISCOVER</span><h2>Explore Aquarium Adventures</h2></div><span className="subtle">Five primary selections</span></div>
