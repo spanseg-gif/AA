@@ -19,6 +19,7 @@ The catalogue must continue expanding beyond supplier lists through taxonomy ref
 | `research/catalogue/supplier/aqua-marindo-vs-qps-thailand-difference-register.md` | Aqua Marindo March and QPS Thailand February lists; 1,333 and 1,292 extracted stock rows respectively | All listed scientific-name labels are candidate intake records; normalize synonyms and spelling variants; preserve supplier rows and variants |
 | `research/catalogue/supplier/verified-lookup-batch-01.md` | First six researched or partially researched candidates from the 466 exact-label comparison | Use as the first source-backed lookup batch; partial entries remain explicitly incomplete |
 | `research/catalogue/supplier/verified-lookup-batch-02.md` | Seven further supplier candidates: killifish, dwarf cichlid, panda cory, scarlet badis, celestial pearl danio, bamboo shrimp and assassin-snail trade identity | Continue evidence review; retain taxonomy and trade-identity caveats; not app-ready profiles |
+| `research/catalogue/supplier/verified-lookup-batch-03.md` | Seven further candidates: Norman's lampeye, chili rasbora, honey gourami, pygmy cory, Mexican dwarf crayfish, South African spotted nerite and *Clithon diadema* | Continue taxonomy, life-cycle and legal review; *Clithon diadema* remains unresolved; not app-ready profiles |
 | `research/catalogue/supplier/azoo-taiwan-december-shipping-quick-lookup.md` | AZOO December shipping sheet; approximately 49 supplier lines including freshwater fish, marine clownfish, shrimp morphs and aquatic plants | Add every distinct organism and meaningful trade variant; do not count colour morphs as separate species |
 | `research/catalogue/supplier-candidate-quick-lookup.md` | Recovered earlier supplier names, L-number plecos, guppy code group, Neocaridina colour forms and shrimp/invertebrate research candidates | Retain unresolved identities and source labels; link duplicate species to canonical records |
 | `research/catalogue/fish/freshwater-master-register.md` | Freshwater fish preview records, priority batch and broad group-based research queue | Every named candidate remains in the research queue; existing preview records are not completed profiles |
@@ -123,7 +124,7 @@ Classify each organism into environmental views only when suitability is support
 ## Reconciliation checklist
 
 - [x] Extract and count 466 distinct printed scientific-name labels from Aqua Marindo and QPS source comparison (48 overlap, 303 Aqua-only, 115 QPS-only); this is label extraction, not canonical species reconciliation.
-- [ ] Research and reconcile every candidate label in source order; first six researched/partial lookups are in `supplier/verified-lookup-batch-01.md`, with seven additional candidates in `supplier/verified-lookup-batch-02.md`.
+- [ ] Research and reconcile every candidate label in source order; first six researched/partial lookups are in `supplier/verified-lookup-batch-01.md`, with seven additional candidates in `supplier/verified-lookup-batch-02.md` and seven in `supplier/verified-lookup-batch-03.md`.
 - [ ] Import every distinct candidate label from Aqua Marindo and QPS source comparison.
 - [ ] Preserve every original supplier row/code/variant in the source-stock register.
 - [ ] Import all AZOO animal and plant candidates, including morphs and cultivar labels.
