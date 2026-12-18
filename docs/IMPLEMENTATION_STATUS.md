@@ -256,3 +256,5 @@ Important limitations (not to be represented as completed):
 - Redesigned the header emblem and homepage hero wordmark as a simpler, consistent fish-and-water identity. This is a new design pass, not a claim that the user has approved it.
 - Changes committed in `src/App.tsx`, `src/styles.css`, `public/brand/aquarium-adventure-icon.svg` and `public/brand/aquarium-adventure-logo.svg`.
 - The preview is still a development build. GitHub Actions build/type-check and Pages deployment must pass; phone-size visual review and user approval remain outstanding.
+
+- Verification correction: build/type-check succeeded on run [50342408164](https://github.com/spanseg-gif/AA/actions/runs/50342408164); Pages deployment succeeded on run [50342408204](https://github.com/spanseg-gif/AA/actions/runs/50342408204). The deployed preview is available at https://spanseg-gif.github.io/AA/. No manual Redmi device inspection has yet been completed.
