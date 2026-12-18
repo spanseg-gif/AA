@@ -61,6 +61,7 @@ function App() {
   const [waterType, setWaterType] = useState<WaterType | null>(null);
   const [selectedCategory, setSelectedCategory] = useState<string | null>(null);
   const [selectedSubcategory, setSelectedSubcategory] = useState<string | null>(null);
+  const [selectedGroup, setSelectedGroup] = useState<string | null>(null);
   const [compatibilitySpecies, setCompatibilitySpecies] = useState(['', '']);
   const [compatibilityMessage, setCompatibilityMessage] = useState('');
   const [tanks, setTanks] = useState<Tank[]>([]);
@@ -91,6 +92,7 @@ function App() {
     setWaterType(pageWater[page] ?? null);
     setSelectedCategory(null);
     setSelectedSubcategory(null);
+    setSelectedGroup(null);
     setCompatibilitySpecies(['', '']);
     setCompatibilityMessage('');
     setSearch('');
@@ -105,6 +107,9 @@ function App() {
     [categories, search],
   );
   const filteredSubcategories = useMemo(() => currentCategory?.subcategories.filter(item => item.toLowerCase().includes(directorySearch.toLowerCase())) ?? [], [currentCategory, directorySearch]);
+  const nestedGroups = selectedSubcategory ? currentCategory?.nestedSubcategories?.[selectedSubcategory] ?? [] : [];
+  const filteredNestedGroups = useMemo(() => nestedGroups.filter(item => item.toLowerCase().includes(directorySearch.toLowerCase())), [nestedGroups, directorySearch]);
+  const activeDirectoryGroup = selectedGroup ?? selectedSubcategory ?? '';
   const selectedTreatmentGuide = TREATMENT_GUIDES.find(item => item.id === treatmentTopic) ?? TREATMENT_GUIDES[0];
   const selectedFoodGuide = FOOD_GUIDES.find(item => item.id === foodTopic) ?? FOOD_GUIDES[0];
   const selectedFoodFish = FISH_PREVIEW_RECORDS.find(item => item.id === foodSpeciesId) ?? FISH_PREVIEW_RECORDS[0];
@@ -198,7 +203,7 @@ function App() {
                       <div className="selection-title"><div><h2>{WATER_TYPE_LABELS[currentWaterType]}</h2><p>Choose an organism category</p></div></div>
                       <div className="category-grid">
                         {filteredCategories.map((category, index) => (
-                          <button className="category-card" key={category.id} onClick={() => { setSelectedCategory(category.label); setSelectedSubcategory(null); setDirectorySearch(''); }}>
+                          <button className="category-card" key={category.id} onClick={() => { setSelectedCategory(category.label); setSelectedSubcategory(null); setSelectedGroup(null); setDirectorySearch(''); }}>
                             <span className={`category-icon tone-${index % 5}`}>{category.id.includes('plant') ? <Leaf size={21} /> : category.id.includes('snail') || category.id.includes('mollusc') ? <Shell size={21} /> : category.id.includes('crust') || category.id.includes('shrimp') ? <Droplets size={21} /> : <Fish size={21} />}</span>
                             <strong>{category.label}</strong><span>{category.description}</span><ChevronRight className="card-arrow" size={17} />
                           </button>
@@ -212,7 +217,7 @@ function App() {
                       <label className="directory-search" aria-label="Search organism groups"><Search size={17}/><input value={directorySearch} onChange={event => setDirectorySearch(event.target.value)} placeholder={`Search ${currentCategory.label.toLowerCase()} groups…`} /></label>
                       <div className="group-dashboard">
                         {filteredSubcategories.map((item, index) => (
-                          <button className="dashboard-tile" key={item} onClick={() => { setSelectedSubcategory(item); setDirectorySearch(''); }}>
+                          <button className="dashboard-tile" key={item} onClick={() => { setSelectedSubcategory(item); setSelectedGroup(null); setDirectorySearch(''); }}>
                             <span className="dashboard-number">{String(index + 1).padStart(2, '0')}</span><span><strong>{item}</strong><small>Open this group</small></span><ChevronRight size={17} />
                           </button>
                         ))}
@@ -221,10 +226,21 @@ function App() {
                     </>
                   ) : (
                     <>
-                      <button className="back-button" onClick={() => { setSelectedSubcategory(null); setDirectorySearch(''); }}><ArrowLeft size={15} /> Back to {currentCategory.label}</button>
+                      <button className="back-button" onClick={() => { if (selectedGroup) setSelectedGroup(null); else setSelectedSubcategory(null); setDirectorySearch(''); }}><ArrowLeft size={15} /> {selectedGroup ? 'Back to Catfish groups' : `Back to ${currentCategory.label}`}</button>
                       <div className="selection-title"><div><h2>{selectedSubcategory}</h2><p>{currentCategory.label} · {WATER_TYPE_LABELS[currentWaterType]}</p></div></div>
                       <label className="directory-search" aria-label="Search species in this group"><Search size={17}/><input value={directorySearch} onChange={event => setDirectorySearch(event.target.value)} placeholder={`Search ${selectedSubcategory.toLowerCase()} by common or scientific name…`} /></label>
-                      {currentCategory.id === 'fish' && selectedSubcategory === 'Livebearers' ? (
+                      {currentCategory.id === 'fish' && nestedGroups.length > 0 && !selectedGroup ? (
+                        <div className="group-dashboard">
+                          <div className="fish-directory-heading"><div><h3>Catfish groups</h3><p>Choose a separate catfish family or body-type directory. Each opens its own species list.</p></div><span>Catfish directory</span></div>
+                          <label className="directory-search" aria-label="Search catfish groups"><Search size={17}/><input value={directorySearch} onChange={event => setDirectorySearch(event.target.value)} placeholder="Find a catfish group…" /></label>
+                          {filteredNestedGroups.map((item, index) => (
+                            <button className="dashboard-tile" key={item} onClick={() => { setSelectedGroup(item); setDirectorySearch(''); }}>
+                              <span className="dashboard-number">{String(index + 1).padStart(2, '0')}</span><span><strong>{item}</strong><small>Open species list</small></span><ChevronRight size={17} />
+                            </button>
+                          ))}
+                          {filteredNestedGroups.length === 0 && <div className="directory-next-level"><h3>No matching catfish group</h3><p>Try another group name.</p></div>}
+                        </div>
+                      ) : {currentCategory.id === 'fish' && selectedSubcategory === 'Livebearers' ? (
                         <div className="livebearer-directory">
                           <div className="fish-directory-heading"><div><h3>Livebearers</h3><p>Each livebearer is listed separately so species and trade groups are easy to find.</p></div><span>Group directory</span></div>
                           <div className="species-card-grid">
@@ -244,12 +260,12 @@ function App() {
                           {directorySearch && !FISH_PREVIEW_RECORDS.some(fish => fish.group === 'Livebearers' && (fish.commonName + ' ' + fish.scientificName + ' ' + (fish.formerNames || []).join(' ')).toLowerCase().includes(directorySearch.toLowerCase())) && !'common molly poecilia sphenops molly'.includes(directorySearch.toLowerCase()) && <div className="directory-next-level"><h3>No matching livebearer in this preview</h3><p>Try a common name or scientific name.</p></div>}
                         </div>
                       ) : (currentCategory.id === 'snails-molluscs' || currentCategory.id === 'molluscs') ? (
-                        <div className="candidate-research-section"><div className="fish-directory-heading"><div><h3>{selectedSubcategory}</h3><p>Research candidates connected to this catalogue group. Suitability and full care requirements are not yet approved.</p></div><span>{CATALOGUE_RESEARCH_CANDIDATES.filter(candidate => candidate.category === 'Snails and molluscs' && candidate.subcategory === selectedSubcategory).length} candidates</span></div><div className="candidate-research-grid">{CATALOGUE_RESEARCH_CANDIDATES.filter(candidate => candidate.category === 'Snails and molluscs' && candidate.subcategory === selectedSubcategory && (candidate.commonName + ' ' + candidate.scientificName).toLowerCase().includes(directorySearch.toLowerCase())).map(candidate => <article className="candidate-research-card" key={candidate.id}><span className="candidate-status">RESEARCH CANDIDATE · NOT VERIFIED</span><h3>{candidate.commonName}</h3><em>{candidate.scientificName}</em><p>{candidate.summary}</p><small><b>Important:</b> {candidate.caution}</small><a href={candidate.sourceUrl} target="_blank" rel="noreferrer">Open research source ↗</a></article>)}</div>{CATALOGUE_RESEARCH_CANDIDATES.filter(candidate => candidate.category === 'Snails and molluscs' && candidate.subcategory === selectedSubcategory).length === 0 && <div className="directory-next-level"><h3>Research queue: {selectedSubcategory}</h3><p>No candidate has been linked to this group yet.</p></div>}</div>
+                        <div className="candidate-research-section"><div className="fish-directory-heading"><div><h3>{activeDirectoryGroup}</h3><p>Research candidates connected to this catalogue group. Suitability and full care requirements are not yet approved.</p></div><span>{CATALOGUE_RESEARCH_CANDIDATES.filter(candidate => candidate.category === 'Snails and molluscs' && candidate.subcategory === activeDirectoryGroup).length} candidates</span></div><div className="candidate-research-grid">{CATALOGUE_RESEARCH_CANDIDATES.filter(candidate => candidate.category === 'Snails and molluscs' && candidate.subcategory === activeDirectoryGroup && (candidate.commonName + ' ' + candidate.scientificName).toLowerCase().includes(directorySearch.toLowerCase())).map(candidate => <article className="candidate-research-card" key={candidate.id}><span className="candidate-status">RESEARCH CANDIDATE · NOT VERIFIED</span><h3>{candidate.commonName}</h3><em>{candidate.scientificName}</em><p>{candidate.summary}</p><small><b>Important:</b> {candidate.caution}</small><a href={candidate.sourceUrl} target="_blank" rel="noreferrer">Open research source ↗</a></article>)}</div>{CATALOGUE_RESEARCH_CANDIDATES.filter(candidate => candidate.category === 'Snails and molluscs' && candidate.subcategory === activeDirectoryGroup).length === 0 && <div className="directory-next-level"><h3>Research queue: {activeDirectoryGroup}</h3><p>No candidate has been linked to this group yet.</p></div>}</div>
                       ) : currentCategory.id === 'fish' ? (
                         <div className="fish-preview-directory">
-                          <div className="fish-directory-heading"><div><h3>{selectedSubcategory}</h3><p>Research-backed sample profiles for preview testing. These are not yet published species profiles.</p></div><span>{FISH_PREVIEW_RECORDS.filter(fish => fish.subcategory === selectedSubcategory).length} sample records</span></div>
+                          <div className="fish-directory-heading"><div><h3>{activeDirectoryGroup}</h3><p>Research-backed sample profiles for preview testing. These are not yet published species profiles.</p></div><span>{FISH_PREVIEW_RECORDS.filter(fish => fish.subcategory === activeDirectoryGroup).length} sample records</span></div>
                           <div className="fish-preview-grid">
-                            {FISH_PREVIEW_RECORDS.filter(fish => fish.subcategory === selectedSubcategory && (fish.commonName + ' ' + fish.scientificName + ' ' + (fish.formerNames || []).join(' ')).toLowerCase().includes(directorySearch.toLowerCase())).map(fish => (
+                            {FISH_PREVIEW_RECORDS.filter(fish => fish.subcategory === activeDirectoryGroup && (fish.commonName + ' ' + fish.scientificName + ' ' + (fish.formerNames || []).join(' ')).toLowerCase().includes(directorySearch.toLowerCase())).map(fish => (
                               <article className="fish-preview-card" key={fish.id}>
                                 <div className="fish-preview-photo">
                                   <img src={fish.imageUrl} alt={`Live ${fish.commonName} (${fish.scientificName}) identification photograph`} loading="lazy" onError={event => { event.currentTarget.style.display = 'none'; const fallback = event.currentTarget.parentElement?.querySelector('.fish-photo-fallback') as HTMLElement | null; if (fallback) fallback.style.display = 'flex'; }} />
@@ -266,8 +282,8 @@ function App() {
                               </article>
                             ))}
                           </div>
-                          {CATALOGUE_RESEARCH_CANDIDATES.filter(candidate => candidate.category === 'Fish' && candidate.subcategory === selectedSubcategory).length > 0 && <section className="candidate-research-section"><div className="fish-directory-heading"><div><h3>Additional catalogue research</h3><p>These candidates are now connected to the app for discovery and testing. They are not complete care profiles and must not be used as stocking recommendations.</p></div><span>{CATALOGUE_RESEARCH_CANDIDATES.filter(candidate => candidate.category === 'Fish' && candidate.subcategory === selectedSubcategory).length} candidates</span></div><div className="candidate-research-grid">{CATALOGUE_RESEARCH_CANDIDATES.filter(candidate => candidate.category === 'Fish' && candidate.subcategory === selectedSubcategory && (candidate.commonName + ' ' + candidate.scientificName).toLowerCase().includes(directorySearch.toLowerCase())).map(candidate => <article className="candidate-research-card" key={candidate.id}><span className="candidate-status">RESEARCH CANDIDATE · NOT VERIFIED</span><h3>{candidate.commonName}</h3><em>{candidate.scientificName}</em><p>{candidate.summary}</p><small><b>Important:</b> {candidate.caution}</small><a href={candidate.sourceUrl} target="_blank" rel="noreferrer">Open research source ↗</a></article>)}</div></section>}
-                          {FISH_PREVIEW_RECORDS.filter(fish => fish.subcategory === selectedSubcategory).length === 0 && CATALOGUE_RESEARCH_CANDIDATES.filter(candidate => candidate.category === 'Fish' && candidate.subcategory === selectedSubcategory).length === 0 && <div className="directory-next-level"><span className="empty-icon"><BookOpen size={24} /></span><h3>Research queue: {selectedSubcategory}</h3><p>This fish group has a taxonomy entry but no sample profile has been added to this preview yet. No species are being invented to fill the gap.</p></div>}
+                          {CATALOGUE_RESEARCH_CANDIDATES.filter(candidate => candidate.category === 'Fish' && candidate.subcategory === activeDirectoryGroup).length > 0 && <section className="candidate-research-section"><div className="fish-directory-heading"><div><h3>Additional catalogue research</h3><p>These candidates are now connected to the app for discovery and testing. They are not complete care profiles and must not be used as stocking recommendations.</p></div><span>{CATALOGUE_RESEARCH_CANDIDATES.filter(candidate => candidate.category === 'Fish' && candidate.subcategory === activeDirectoryGroup).length} candidates</span></div><div className="candidate-research-grid">{CATALOGUE_RESEARCH_CANDIDATES.filter(candidate => candidate.category === 'Fish' && candidate.subcategory === activeDirectoryGroup && (candidate.commonName + ' ' + candidate.scientificName).toLowerCase().includes(directorySearch.toLowerCase())).map(candidate => <article className="candidate-research-card" key={candidate.id}><span className="candidate-status">RESEARCH CANDIDATE · NOT VERIFIED</span><h3>{candidate.commonName}</h3><em>{candidate.scientificName}</em><p>{candidate.summary}</p><small><b>Important:</b> {candidate.caution}</small><a href={candidate.sourceUrl} target="_blank" rel="noreferrer">Open research source ↗</a></article>)}</div></section>}
+                          {FISH_PREVIEW_RECORDS.filter(fish => fish.subcategory === activeDirectoryGroup).length === 0 && CATALOGUE_RESEARCH_CANDIDATES.filter(candidate => candidate.category === 'Fish' && candidate.subcategory === activeDirectoryGroup).length === 0 && <div className="directory-next-level"><span className="empty-icon"><BookOpen size={24} /></span><h3>Research queue: {activeDirectoryGroup}</h3><p>This fish group has a taxonomy entry but no sample profile has been added to this preview yet. No species are being invented to fill the gap.</p></div>}
                           <div className="cross-note"><AlertCircle size={16}/> Temperature and water ranges are source-reported reference values, not automatic tank targets. Confirm the exact fish identity, stock origin, life stage and local conditions before stocking.</div>
                         </div>
                       ) : (
