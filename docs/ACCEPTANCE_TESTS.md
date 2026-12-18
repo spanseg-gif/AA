@@ -117,3 +117,16 @@ For each execution record: date, commit SHA, environment/browser/device, steps, 
 - [ ] Each future product record identifies target problem/species, active ingredients, dose from exact label, exclusions/risks, water type, South African source and last-checked date.
 - [ ] Chemistry body text is comfortably readable on mobile (minimum 14px target for explanatory copy); tabs and controls are easy to tap.
 - [ ] Check all tab switching, responsive layouts, text wrapping, image loading and keyboard accessibility.
+
+
+## My Tank navigation and Beginner Tank — 18 December 2026
+- [ ] Sidebar groups My Aquarium, Beginner Tank, Fault Finding and Compatibility Checker under MY TANK.
+- [ ] Compatibility Checker no longer appears as a separate Explore item.
+- [ ] My Aquarium dashboard exposes shortcuts to all three tools.
+- [ ] Beginner Tank explains planning, tank location/size, equipment, water conditioning, fishless cycling, testing, gradual stocking and maintenance.
+- [ ] Each beginner step explains why it matters and what risk it prevents.
+- [ ] Beginner guidance warns against cycling with fish and against adding treatments without diagnosis.
+- [ ] Navigation works on desktop and mobile and all cards are keyboard accessible.
+- [ ] Compatibility Checker distinguishes general species-pair research from tank-specific compatibility based on actual inhabitants and tank conditions.
+- [ ] Compatibility results explain both positive and negative factors, context and uncertainty; no unsupported yes/no verdicts.
+- [ ] Fault Finding explains likely causes, supporting evidence, contradictory clues, urgency and what to test next; no definitive diagnosis without evidence.
