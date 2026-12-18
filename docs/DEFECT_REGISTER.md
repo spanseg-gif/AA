@@ -25,3 +25,8 @@ Record every defect with evidence, severity, affected route/data, owner, fix ref
 
 ## Retest record
 For every defect add: date, environment, test steps, expected result, actual result, evidence/reference, regression check and final status.
+
+
+| DEF-013 | Water-type pages/directories do not consistently cross-list Plants and Snails by their applicable water environment. | Implement and test many-to-many water-type ↔ organism classification; avoid duplicate canonical records. | OPEN — HIGH |
+| DEF-014 | Marine catalogue scope does not explicitly provide a dedicated Coral group. | Add Coral directory and Marine classification for Soft, LPS, SPS and other validated coral groups; keep anemones separate. | OPEN — HIGH |
+| DEF-015 | Catalogue “complete” status could be confused with research being finished. | Track release catalogue readiness separately from ongoing research; keep research intake open indefinitely. | OPEN — PROCESS |
