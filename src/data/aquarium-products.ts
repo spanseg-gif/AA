@@ -75,6 +75,20 @@ export const FOOD_PRODUCT_PREVIEW: AquariumProductPreview[] = [
 
 export const CHEMISTRY_PRODUCT_PREVIEW: AquariumProductPreview[] = [
   {
+    id:'daro-aqua-chlor',brand:'Daro',name:'Aqua Chlor',
+    category:'Chemistry',
+    purpose:'Budget-friendly South African tap-water conditioner. Retailer listings describe it as a dechlorinator for chlorine; some listings also explicitly claim chloramine treatment.',
+    suitableFor:'Freshwater aquarium tap-water preparation as described by South African retailer listings. Do not assume it is a complete marine conditioner or that it removes ammonia released when chloramine is treated.',
+    format:'Liquid conditioner; 30ml and 100ml sizes listed',
+    imageSourceUrl:'https://www.heldereef.co.za/treatment-products/freshwater-treatment/water-conditioners/daro-aqua-chlor/',
+    imageRights:'Retailer/manufacturer image — permission review required before production reuse',
+    retailer:'HeldeReef Aquatics',retailerUrl:'https://www.heldereef.co.za/treatment-products/freshwater-treatment/water-conditioners/daro-aqua-chlor/',
+    evidenceUrl:'https://www.heldereef.co.za/treatment-products/freshwater-treatment/water-conditioners/daro-aqua-chlor/',
+    evidenceNote:'South African retailer listings from HeldeReef, The Fish Guy and Agrimark describe Daro Aqua Chlor as a fast-acting tap-water dechlorinator; all three describe chlorine/chloramine treatment. The Fish Guy and HeldeReef list 3 drops per 4 litres. HeldeReef notes that it may not neutralise ammonia associated with chloramine-treated tap water. These are retailer claims, not a verified manufacturer label or independent efficacy test. Confirm the exact bottle directions and formulation before use.',
+    lastChecked:'2026-12-18',stockStatus:'Listing found; live stock must be checked at retailer',
+    dosingNote:'Retailer-listed guidance: 3 drops per 4 litres of tap water. Confirm dosage on the exact bottle before dosing; do not treat this retailer transcription as a substitute for the label.'
+  },
+  {
     id:'api-stress-coat',brand:'API',name:'Stress Coat',
     category:'Chemistry',purpose:'Tap-water conditioner labelled to neutralise chlorine/chloramine and detoxify heavy metals.',
     suitableFor:'Freshwater and marine aquariums, as stated by the product source.',
