@@ -1,220 +1,795 @@
-# Aquarium Adventures — Master Product & Delivery Register
+# Aquarium Adventures — Master Product, Research, File and Delivery Register
 
-Last consolidated: 18 December 2026  
-Purpose: single working register for the parallel GitHub implementation and later Base44 update.
+**Register version:** 2.0 — rebuilt from the beginning  
+**Date:** 18 December 2026  
+**Repository:** spanseg-gif/AA  
+**Purpose:** This is the controlling register for the complete Aquarium Adventures product across the existing Base44 app and the independent GitHub build. It defines what the product must contain, how it is organised, what research is required, where project files belong, and how completion is verified.
 
-## Status definitions
-- **Existing in Base44 (reported):** previously verified or reported in the current Base44 app; must still be re-audited before migration.
-- **Prototype in GitHub:** implemented only in this repository; not production-ready until tested.
-- **Planned:** required but not yet implemented.
-- **In progress:** active work.
-- **Blocked / decision needed:** cannot responsibly complete until the missing evidence or decision is available.
-- **Verified:** implemented and passed defined acceptance checks. A written requirement alone is never Verified.
+> **Important:** This is a requirements register, not a claim that all features exist. A feature is complete only after implementation and acceptance testing. Base44 and GitHub status must be tracked separately.
 
-## A. Platform, ownership and delivery
+## 1. Status and evidence rules
 
-| ID | Requirement | Status | Acceptance / notes |
-|---|---|---|---|
-| PLAT-01 | Maintain Base44 and GitHub tracks in parallel | In progress | Base44 remains intact; GitHub is an independent build track. |
-| PLAT-02 | Android app, Google Play first | Planned | Install, navigation, offline/error handling, permissions, privacy and store-readiness tested on Android devices. |
-| PLAT-03 | iPhone support later | Planned | Architecture must not prevent later iOS packaging. |
-| PLAT-04 | Mobile-first responsive experience | Prototype in GitHub | Core screens fit common phone widths; compact layout and accessible touch targets. |
-| PLAT-05 | PWA / native packaging strategy | Decision needed | Validate PWA and Capacitor/native requirements before committing to release architecture. |
-| PLAT-06 | Preserve and reconcile Base44 data | Planned | Inventory/export, field mapping, IDs, deduplication, validation and rollback plan required. No import has occurred. |
-| PLAT-07 | Keep a traceable project register | In progress | This file is the master register; update statuses as work is actually completed. |
-| PLAT-08 | Secure configuration and secrets | Planned | No secrets in source control; environment variables and least-privilege access. |
-| PLAT-09 | Accessibility and usability | Planned | Keyboard support, labels, contrast, readable text and screen-reader semantics. |
-| PLAT-10 | Quality gates | Planned | Build, tests, lint, security checks and documented release checklist. |
+- **Confirmed requirement:** explicitly requested or accepted by the user.
+- **Existing in Base44 (reported/verified):** exists in the current Base44 project to the stated level; re-audit before migration.
+- **GitHub prototype:** present in the GitHub codebase but not necessarily connected to real data or production services.
+- **Planned:** required but not implemented.
+- **In progress:** implementation or research has started.
+- **Blocked / decision needed:** evidence, access or a product decision is missing.
+- **Verified:** implementation passed its documented acceptance checks on the target environment.
+- Keep separate counts for research candidates, draft profiles, reviewed profiles and published profiles.
+- Never count a CatalogueEntry research candidate as a FishProfile or published species.
+- Never mark a requirement verified because it appears in this document or a design.
+- For every research-based fact, preserve source, date, evidence strength, uncertainty and relevant regional context.
+- Common names are the primary user-facing labels; scientific names and synonyms support accurate identification and search.
 
-## B. Brand, homepage and navigation
+## 2. Product vision and delivery principles
 
-| ID | Requirement | Status | Acceptance / notes |
-|---|---|---|---|
-| UX-01 | Aquarium Adventures identity and consistent visual system | Existing in Base44 (reported); GitHub prototype | Preserve recognisable brand while creating consistent typography, spacing, colour and components. |
-| UX-02 | Compact mobile-first homepage | Prototype in GitHub | Key actions and useful information above the fold; avoid unnecessary scrolling. |
-| UX-03 | Clear primary navigation | Prototype in GitHub | Direct routes/sections for core aquarium features; no dead links presented as finished. |
-| UX-04 | Expandable sections where useful | Planned | Use progressive disclosure instead of long stacked pages. |
-| UX-05 | Common names as default labels | Planned | Common name prominent in lists, dropdowns and My Aquarium. |
-| UX-06 | Scientific names as supporting information | Planned | Display scientific name where useful without displacing common name. |
+Aquarium Adventures is a practical aquarium companion for beginners through experienced fishkeepers. It must help people choose suitable livestock, understand aquarium water and chemistry, plan and manage each tank, feed and care for livestock, identify and solve problems, and find relevant products and services in South Africa.
 
-## C. Species catalogue and content
+Core principles:
+1. Mobile-first, simple for beginners but sufficiently detailed for experienced users.
+2. Evidence-led information; distinguish fact, recommendation, context-dependent guidance and uncertainty.
+3. The app must help users make safer decisions before buying fish or starting a tank.
+4. A species' difficulty/suitability must be visible at a glance and explained.
+5. Each user's aquariums are separate, organised workspaces with their own details and records.
+6. South African products, availability, terminology, currency and legal context matter.
+7. Do not fabricate species, product availability, water readings, diagnoses, prices, sources or compatibility outcomes.
+8. Marketplace remains completely invisible and inaccessible to ordinary users until deliberately launched.
 
-| ID | Requirement | Status | Acceptance / notes |
-|---|---|---|---|
-| CAT-01 | Fish catalogue | Existing in Base44 (reported) | Last reported Base44 baseline: 114 FishProfile records, all drafts, none published. Re-audit before migration. |
-| CAT-02 | Distinguish profiles from research candidates | Existing in Base44 (reported) | FishProfile, CatalogueEntry candidates and published profiles remain separate counts and states. |
-| CAT-03 | Maintain an explicit research catalogue inventory | In progress | Candidate discoveries must be recorded and traceable; never imply they are already profile records. |
-| CAT-04 | Shrimp / freshwater crustacean catalogue | Existing in Base44 (reported) | 12 admin-only shrimp CatalogueEntry research records reportedly seeded; candidates are not published profiles. |
-| CAT-05 | Other crustaceans | Planned | Build a properly organised crustacean catalogue with meaningful subcategories; the current Base44 Crustaceans tab has no subcategories. |
-| CAT-06 | Snail catalogue | Planned; Base44 issue reported | Snails tab was observed empty. Populate only with researched and validated species entries. |
-| CAT-07 | Aquatic plant catalogue | Planned; Base44 issue reported | Plants tab was observed empty. Include suitable plant profiles and care information. |
-| CAT-08 | Broader aquatic species scope | Planned | Whole aquarium scope, not shrimp-only: fish, invertebrates, plants and relevant aquatic organisms. |
-| CAT-09 | Taxonomy and identification | Planned | Accepted names, synonyms, spelling variants, identification cautions and source traceability. |
-| CAT-10 | No duplicate species from synonyms | Planned | Canonical species identity with aliases/synonyms and reviewed merges. |
-| CAT-11 | Species images and licensing | Planned | Record image source, creator, licence, attribution and usage rights; do not assume images are reusable. |
-| CAT-12 | South African legality and sourcing | Planned | Research legal restrictions, invasive status, conservation status and responsible sourcing; distinguish legal facts from advice and uncertainty. |
-| CAT-13 | Main categories and subcategories across the whole catalogue | Planned | Organise every relevant catalogue area—not only fish—into clear main categories with useful subcategories grouped inside. Cover fish (e.g. Catfish → Corydoras, Aspidoras, Plecos, Bristlenose, Whiptails; Cichlids → African, South American, Central American, Dwarf, Hybrid & Ornamental), crustaceans, snails and aquatic plants. Subcategory lists must be researched, expandable and maintainable; do not leave category tabs as flat lists or empty placeholders. |
+## 3. Homepage, navigation and core sections
 
-### Category and subcategory navigation requirements
-- The catalogue must have a deliberate hierarchy: main category → subcategory → species/profile.
-- Fish must be organised into recognisable groups and subgroups, including the user-requested Catfish and Cichlid examples, plus other appropriate groups such as Tetras, Livebearers and Marine Fish.
-- Crustaceans, snails and aquatic plants must also have meaningful subcategories appropriate to each group; they must not be left as one undifferentiated list.
-- Subcategory selection should filter/show the relevant species, display useful counts or clear empty states, and support search across the hierarchy.
-- Do not invent a complete taxonomy prematurely. Research and validate the subcategory structure, allow it to grow, and avoid duplicate or misleading groupings.
-- This hierarchy is a required product feature. It is not implemented by the current GitHub prototype, whose category pages are still empty-state placeholders.
+### 3.1 Homepage — exact five primary selections
 
-## D. Species information profiles
+The homepage's five primary selections are:
 
-| ID | Requirement | Status | Acceptance / notes |
-|---|---|---|---|
-| PROF-01 | Species profile pages | Existing in Base44 (reported); GitHub planned | Structured, readable profile with common and scientific names. |
-| PROF-02 | Identification and taxonomy | Planned | Include distinguishing features, lookalikes and confidence/caveats. |
-| PROF-03 | Care and husbandry | Planned | Tank size/footprint, water parameters, temperature, filtration, flow, diet, habitat and maintenance. |
-| PROF-04 | Behaviour and adult size | Planned | Include activity, temperament, social structure and adult—not just juvenile—size. |
-| PROF-05 | Habitat and environment | Planned | Natural habitat, water conditions, substrate, planting, cover and swimming zones. |
-| PROF-06 | Grouping and sexing | Planned | Minimum group guidance, sex differences and limitations where uncertain. |
-| PROF-07 | Breeding and life cycle | Planned | Reproduction, breeding conditions, offspring care and difficulty. |
-| PROF-08 | Health and disease | Planned | Symptoms, prevention, welfare-first guidance and escalation cautions. |
-| PROF-09 | Conservation and responsible ownership | Planned | Conservation status, wild collection concerns and ethical sourcing. |
-| PROF-10 | Evidence and source references | Planned | Show reliable references, source dates and conflicting evidence where relevant. |
+1. **Fish**
+2. **Shrimp**
+3. **Plants**
+4. **Snails**
+5. **Chemistry**
 
-## E. Search and discovery
+Do not add Marketplace/Shop to the homepage while it is inactive. **Beginner Setups belongs under My Aquarium**, not as a sixth homepage selection.
 
-| ID | Requirement | Status | Acceptance / notes |
-|---|---|---|---|
-| SEARCH-01 | Search by common name | Planned | Primary user-facing search. |
-| SEARCH-02 | Search by scientific name | Planned | Scientific name resolves to the same canonical species. |
-| SEARCH-03 | Search by synonyms and spelling variants | Planned | Alias matching without duplicate records. |
-| SEARCH-04 | AI-assisted species search | Planned | AI may interpret queries but must resolve to reviewed catalogue records; no fabricated profile facts. |
-| SEARCH-05 | Search result identity display | Planned | Common name prominent; scientific name supporting. |
-| SEARCH-06 | Search across fish, crustaceans, snails and plants | Planned | Type-aware filters and useful empty states. |
+Homepage design direction previously accepted: visual, photography-led, organised category entry points and useful search/knowledge tools. Keep it compact and mobile-first, with important actions visible without excessive scrolling.
 
-## F. My Aquarium
+### 3.2 Global navigation and secondary areas
 
-| ID | Requirement | Status | Acceptance / notes |
-|---|---|---|---|
-| AQUA-01 | User can create and manage aquarium/tank records | Planned | Multiple tanks supported unless product decision changes. |
-| AQUA-02 | Record tank dimensions and volume | Planned | Store units and distinguish nominal volume from usable volume. |
-| AQUA-03 | Add species to a tank | Planned | Select canonical species; prevent alias duplicates. |
-| AQUA-04 | Record quantities and relevant details | Planned | Counts, groups, age/sex where known, notes and acquisition details. |
-| AQUA-05 | Personalised compatibility assessment | Planned | Uses actual tank and livestock context; explain warnings and uncertainty. |
-| AQUA-06 | Care and maintenance tracking | Planned | Scope and reminder model to be defined. |
-| AQUA-07 | User privacy and access controls | Planned | Users can only access their own tanks unless explicitly shared. |
+- My Aquarium must be readily accessible as a core app area, but it is not one of the five homepage category tiles.
+- Beginner Setups is a section within My Aquarium.
+- AI Search must be accessible and discoverable without cluttering the five primary homepage selections.
+- Chemistry opens the water education, water-type and water-parameter tools.
+- Fault Finding / Problem Solver must be reachable from relevant areas (Chemistry, species profiles, plants, livestock and My Aquarium) and through a clear help/problem-solving entry point.
+- Account, settings, help, privacy and admin functions must be permission-aware.
+- No dead buttons, empty tabs presented as finished, or public Marketplace placeholders.
 
-## G. Compatibility tools — high-priority domain logic
+### 3.3 Homepage and navigation acceptance
 
-| ID | Requirement | Status | Acceptance / notes |
-|---|---|---|---|
-| COMP-01 | Public/general compatibility checker on species information pages | Planned | Usable without sign-in or My Aquarium setup. |
-| COMP-02 | Personalised My Aquarium compatibility checker | Planned | Evaluates species against tank conditions, existing inhabitants and group sizes. |
-| COMP-03 | Explain reasons, not just yes/no | Planned | Each result includes mechanisms, evidence, severity and caveats. |
-| COMP-04 | Evaluate predation and size differences | Planned | Include adult/juvenile size, mouth gape and vulnerable life stages where evidence exists. |
-| COMP-05 | Evaluate aggression, territoriality and fin-nipping | Planned | Species-specific behaviour and individual variation. |
-| COMP-06 | Evaluate food and habitat-zone competition | Planned | Include feeding mode, swimming zone and resource overlap. |
-| COMP-07 | Evaluate tank size, footprint and layout | Planned | Volume alone is insufficient; consider territory, structure and swimming space. |
-| COMP-08 | Evaluate group size, age and sex | Planned | Include shoaling needs, sex ratios, breeding and social dynamics. |
-| COMP-09 | Evaluate water parameter overlap | Planned | Temperature, pH, hardness, flow and other material needs. |
-| COMP-10 | Explain context-dependent or conflicting evidence | Planned | State why sources/outcomes differ; avoid false certainty. |
-| COMP-11 | Include likely mechanisms behind injuries/losses | Planned | Explain plausible mechanisms only when supported; do not diagnose a specific incident without evidence. |
-| COMP-12 | Distinguish evidence strength | Planned | Label established evidence, limited reports and inference. |
+- The five primary selections are exactly Fish, Shrimp, Plants, Snails and Chemistry.
+- Beginner Setups is located within My Aquarium.
+- Marketplace has no public trace when inactive.
+- Navigation works on common mobile screen sizes and desktop.
+- Empty categories explain what is available or that research/content is still being prepared; never pretend they are populated.
+- Images have recorded rights/licensing and appropriate alternative text.
 
-## H. Breeding, health and learning
+## 4. Catalogue architecture: types, categories and subcategories
 
-| ID | Requirement | Status | Acceptance / notes |
-|---|---|---|---|
-| CARE-01 | Breeding guides | Planned | Species-specific, evidence-backed and welfare-aware. |
-| CARE-02 | Fry/juvenile/offspring care | Planned | Feeding, housing, water quality and growth. |
-| CARE-03 | Health and disease library | Planned | Prevention, signs, likely causes and safe next steps. |
-| CARE-04 | Emergency and veterinary escalation guidance | Planned | Avoid unsafe medication/dosing claims; prompt qualified aquatic veterinary help when needed. |
-| CARE-05 | Educational content | Planned | Clear beginner-to-advanced learning resources. |
+Required hierarchy: **catalogue type → category → subcategory → species/item profile**. Each category must be expandable, searchable and maintainable. The final taxonomy is researched and validated, not guessed. Avoid duplicate records and misleading groupings.
 
-## I. Administration and publishing
+### 4.1 Fish
 
-| ID | Requirement | Status | Acceptance / notes |
-|---|---|---|---|
-| ADMIN-01 | Admin-only research catalogue | Existing in Base44 (reported) | CatalogueEntry research candidates remain private to authorised admins. |
-| ADMIN-02 | Manage profile review and publication | Planned | Draft → reviewed → published workflow with audit history. |
-| ADMIN-03 | Source and licence review | Planned | Publication checks for factual sources and image rights. |
-| ADMIN-04 | Role-based admin permissions | Planned | Server-side enforcement, not UI-only hiding. |
-| ADMIN-05 | Catalogue completeness monitoring | Planned | Show counts by entity type and status; avoid misleading aggregate totals. |
+Build a broad freshwater and, where included in scope, marine fish catalogue. Fish directory groups already reported in Base44: 29 groups, but their cover images were empty; the last reported baseline was 114 FishProfile records, including 15 Pleco profiles, all drafts and none published. Re-audit these records; do not assume all are complete or visible.
 
-## J. Marketplace — explicitly gated
+Illustrative category/subcategory structure to research and validate:
+- Catfish
+  - Corydoras
+  - Aspidoras
+  - Plecos
+  - Bristlenose Plecos
+  - Whiptail Catfish
+  - Other validated catfish groups
+- Cichlids
+  - African Cichlids
+  - South American Cichlids
+  - Central American Cichlids
+  - Dwarf Cichlids
+  - Hybrid and Ornamental Cichlids (clearly identify hybrids and avoid treating them as wild species)
+- Tetras and other characins
+- Rasboras
+- Danios
+- Barbs
+- Livebearers
+- Gouramis and labyrinth fish
+- Bettas
+- Rainbowfish
+- Loaches
+- Killifish
+- Goldfish
+- Koi and pond fish, if included
+- Other freshwater groups supported by research
+- Marine fish and reef-associated groups, if included in the release scope
 
-| ID | Requirement | Status | Acceptance / notes |
-|---|---|---|---|
-| MKT-01 | Marketplace may be developed internally for future release | Planned | Admin-only/internal development permitted. |
-| MKT-02 | Marketplace inactive by default | Planned | Feature flag defaults OFF. |
-| MKT-03 | No public trace while inactive | Planned | No public navigation, homepage section, placeholder, search result, seller link or public page. |
-| MKT-04 | Direct routes and backend/API inaccessible to ordinary users | Planned | Enforce on server/API and route access; UI hiding alone is insufficient. |
-| MKT-05 | Deliberate activation process | Planned | Explicit authorised release decision and security review required. |
+The above is a starting taxonomy, not a claim that every subgroup is complete. Preserve the existing directory's valid groupings after audit and map them into the improved hierarchy.
 
-## K. Quality, privacy and operations
+### 4.2 Shrimp
 
-| ID | Requirement | Status | Acceptance / notes |
-|---|---|---|---|
-| OPS-01 | Authentication and account lifecycle | Planned | Secure sign-up, sign-in, recovery and deletion. |
-| OPS-02 | Data backup and recovery | Planned | Document retention, export and restore tests. |
-| OPS-03 | Privacy and POPIA review | Planned | South African privacy obligations assessed before release. |
-| OPS-04 | Error logging and monitoring | Planned | Avoid logging passwords, tokens or unnecessary personal data. |
-| OPS-05 | Performance | Planned | Fast mobile loading, pagination and optimised images. |
-| OPS-06 | Offline/poor-network behaviour | Planned | Decide which reference content can be cached safely. |
-| OPS-07 | Automated tests | Planned | Unit, integration and end-to-end coverage for critical workflows. |
-| OPS-08 | Release checklist | Planned | Android store assets, privacy policy, permissions, support contact and QA sign-off. |
+Create shrimp categories and useful subcategories, including (subject to taxonomic review):
+- Dwarf freshwater shrimp
+  - Neocaridina varieties/colour lines
+  - Caridina varieties/complexes
+  - Other dwarf shrimp
+- Amano shrimp
+- Filter-feeding shrimp
+- Larger freshwater shrimp
+- Brackish/marine shrimp where in scope
 
+Variety/colour morphs must not be mistaken for separate species where they are not. Record accepted scientific identity, trade name and synonyms separately.
 
-## L. Aquarium troubleshooting and fault-finding system
+### 4.3 Other crustaceans
 
-This is a distinct core feature area. It is not limited to the health/disease library: users must be able to investigate problems with the aquarium system, water, equipment, plants and livestock. The app must guide users through evidence gathering and safe checks rather than guess at a cause.
+Include relevant freshwater and other in-scope crustaceans with meaningful subcategories, such as crayfish, dwarf crayfish, fan/filter shrimp and other validated groups. Assess legal restrictions and invasive-species concerns, particularly for South Africa. Do not expose restricted or unsuitable species as casual beginner recommendations.
 
-| ID | Requirement | Status | Acceptance / notes |
-|---|---|---|---|
-| TROUBLE-01 | Guided aquarium problem finder | Planned | User selects or describes a problem and is guided through relevant questions and observations. |
-| TROUBLE-02 | Fish behaviour and appearance troubleshooting | Planned | Cover symptoms such as gasping, hiding, clamped fins, flashing, abnormal swimming, loss of appetite, spots, lesions and unexplained deaths; distinguish signs from diagnoses. |
-| TROUBLE-03 | Water-quality fault finding | Planned | Guide testing and interpretation of ammonia, nitrite, nitrate, pH, temperature, hardness and other relevant parameters; account for test units and kit limitations. |
-| TROUBLE-04 | Equipment and system fault finding | Planned | Troubleshoot filters, pumps, heaters, lighting, air pumps, leaks and flow; include safe power isolation and electrical safety. |
-| TROUBLE-05 | Aquarium-cycle and biological filtration problems | Planned | Investigate new-tank syndrome, cycle disruption, filter cleaning mistakes, overstocking and sudden parameter changes. |
-| TROUBLE-06 | Plant health troubleshooting | Planned | Investigate melting, yellowing, holes, algae, poor growth and nutrient/light/CO2 balance without assuming a single cause. |
-| TROUBLE-07 | Algae identification and control | Planned | Help distinguish common algae types and investigate contributing conditions; avoid one-size-fits-all chemical fixes. |
-| TROUBLE-08 | Invertebrate and snail problems | Planned | Include shrimp/snail deaths, failed moults, shell erosion, inactivity and water-parameter sensitivity. |
-| TROUBLE-09 | Diagnostic decision paths | Planned | Ask targeted follow-up questions, explain why each observation/test matters, and narrow possible causes transparently. |
-| TROUBLE-10 | Prioritised possible causes | Planned | Rank possibilities only when evidence supports it; separate confirmed observations, plausible causes and unknowns. |
-| TROUBLE-11 | Immediate risk and emergency guidance | Planned | Flag urgent actions for suspected toxins, oxygen shortage, heater malfunction, electrical hazards or rapid livestock distress. |
-| TROUBLE-12 | Safe step-by-step corrective actions | Planned | Recommend measured, reversible actions first; warn against abrupt parameter changes and unsafe chemical/medication combinations. |
-| TROUBLE-13 | Retesting and follow-up | Planned | Tell users what to recheck, when to recheck and what result would change the next step. |
-| TROUBLE-14 | Incident history and trend tracking | Planned | Allow users to record test results, symptoms, equipment changes, treatments and outcomes over time. |
-| TROUBLE-15 | Photo/video-assisted assessment | Planned | Where supported, use media to help identify visible signs while clearly stating limits; never treat an image alone as a definitive diagnosis. |
-| TROUBLE-16 | Species- and tank-aware troubleshooting | Planned | Use livestock species, tank age, volume/footprint, setup, equipment and recorded water tests to tailor questions and risk warnings. |
-| TROUBLE-17 | Evidence, uncertainty and escalation | Planned | Show sources and confidence limits; recommend an aquatic veterinarian or qualified specialist when warranted. |
-| TROUBLE-18 | Prevention and root-cause learning | Planned | Explain how to reduce recurrence after the immediate issue is stabilised. |
+### 4.4 Snails
 
-### Troubleshooting design principles
-- Do not jump directly from a symptom to a definitive diagnosis.
-- Start with urgent safety and livestock-welfare checks, then gather the minimum useful observations and test results.
-- Ask for actual measurements, units, test method and timing where relevant; do not invent missing values.
-- Distinguish symptoms, observations, test results, likely causes and confirmed causes.
-- Explain competing explanations and what evidence would distinguish them.
-- Avoid recommending medication, algaecides or chemical treatments without checking species/invertebrate sensitivity, diagnosis uncertainty and product directions.
-- Include electrical safety for aquarium equipment and advise disconnecting power safely before handling wet electrical equipment.
-- Keep a record of actions and subsequent results so the user can see whether the intervention helped.
+Build snail groups and subcategories based on verified taxonomy and aquarium relevance, potentially including nerites, mystery/apple snails, rabbit snails, ramshorn, bladder/pond snails, Malaysian trumpet snails and other researched groups. Clearly flag reproduction, plant-eating risk, size, water-hardness needs, invasive/legal concerns and whether a species is suitable for a particular setup.
 
+### 4.5 Aquatic plants
 
-## Current verified baseline and cautions
-1. Last reported Base44 verification (16 Dec 2026): 114 FishProfile records; all were drafts; none published.
-2. Separately, 12 shrimp research candidates were seeded into admin-only CatalogueEntry.
-3. These counts must not be combined as if they represent 126 completed/published species profiles.
-4. Base44 Plants and Snails tabs were reported empty by the user and need correction/audit.
-5. This GitHub repository was empty at project start. No Base44 source code, database export or species dataset has yet been imported.
-6. The current GitHub scaffold is only a starting point; features remain planned until implemented and tested.
+Build plant categories and subcategories, potentially including:
+- Rhizome plants
+- Rosette plants
+- Stem plants
+- Floating plants
+- Mosses
+- Carpeting plants
+- Bulb/tuber plants
+- Ferns
+- Other aquatic and marginal plants, clearly distinguished
 
-## Next delivery milestones
-1. Repository scaffold and register.
-2. Core mobile-first shell and navigation.
-3. Data model and catalogue ingestion workflow.
-4. Species search, identity resolution and profile pages.
-5. My Aquarium data and privacy.
-6. Evidence-backed general and personalised compatibility engines.
-7. Snails, plants and crustacean catalogue completeness.
-8. Admin review/publishing workflow.
-9. Marketplace security gate (inactive by default).
-10. Android packaging, device QA and release preparation.
-11. Base44 audit, data reconciliation and coordinated update.
+Record light, CO2, nutrients, growth speed, placement, substrate, propagation, difficulty and livestock compatibility. Distinguish fully aquatic plants from marginal plants and plants commonly mis-sold as aquatic.
+
+### 4.6 Category usability
+
+- Category cards and subcategories need relevant, licensed cover imagery.
+- Show item counts only when counts are accurate and explain draft/research/publication status to admins.
+- Search and filters must work across all hierarchy levels.
+- A category with no published profiles must not appear as if it contains complete advice.
+- Admins must be able to add, rename, reorder, merge and retire categories without breaking species links.
+- Store taxonomy separately from display labels so names can be updated without losing identity.
+
+## 5. Fish difficulty and beginner suitability labels
+
+Fish listings and profiles must display a highly visible, consistent suitability label so a person starting an aquarium can quickly recognise whether a fish is appropriate.
+
+Required user-facing levels:
+- **Beginner**
+- **Moderate**
+- **Advanced**
+
+The label must be visible on fish cards, search results, category lists and the species profile—not hidden deep in the text.
+
+### 5.1 Rating meaning
+
+- **Beginner:** generally suitable for a correctly prepared, stable beginner aquarium when the stated minimum tank, group, water and care requirements are met.
+- **Moderate:** needs more planning, stable conditions, particular diet/social setup, or experience managing a known challenge.
+- **Advanced:** specialist requirements, narrow tolerances, complex behaviour/breeding, demanding feeding, large/complex housing or other substantial risks make it unsuitable as a first-tank default.
+
+### 5.2 Rating rules
+
+- This is a care-difficulty/suitability label, not a measure of quality, beauty, price or desirability.
+- Never label a fish Beginner merely because it is commonly sold or inexpensive.
+- Evaluate tank size and footprint, water stability, temperature, pH/hardness needs, group size, aggression, compatibility, adult size, feeding, sensitivity, disease susceptibility and breeding/behavioural needs.
+- Show a short reason beside the label, plus detailed explanation in the profile.
+- If difficulty varies by species, strain, source, age or setup, explain the conditions and avoid false certainty.
+- Distinguish beginner-friendly fish from beginner-friendly tank conditions; a fish may be easy to care for but unsuitable for a small or uncycled aquarium.
+- Do not encourage stocking an uncycled aquarium. Beginner guidance must explain cycling and safe stocking.
+- Provide an admin review process and evidence source for every rating.
+
+## 6. Species profiles — common structure
+
+Every published species profile should include, where relevant:
+- Common name (primary), scientific name, synonyms, trade names and taxonomy.
+- Identification, distinguishing features, lookalikes, sex differences and identification confidence.
+- Adult size, lifespan (with source/variation), behaviour, temperament and activity.
+- Natural habitat and environmental conditions.
+- Recommended aquarium size and footprint, group size and social needs.
+- Temperature, pH, GH, KH, TDS/conductivity and other relevant water ranges; explain that ranges are not targets to chase abruptly.
+- Filtration, flow, oxygenation, substrate, plants, cover and swimming zones.
+- Diet, feeding frequency, feeding behaviour and suitable food types.
+- Difficulty label: Beginner / Moderate / Advanced, with reason.
+- Compatibility risks and contextual requirements.
+- Breeding, eggs/fry/juvenile care and sex ratio where known.
+- Common health concerns, symptoms and prevention; no unsupported diagnosis.
+- Conservation status, responsible sourcing, invasive/legal considerations and South African context.
+- Source citations, date reviewed, evidence quality, unresolved conflicts and image licences.
+
+## 7. AI Search and species discovery
+
+AI Search is a core app capability, not a decorative search box.
+
+It must:
+- Understand ordinary language questions and misspellings.
+- Search common names, scientific names, synonyms, historical names, trade names and recognised varieties.
+- Resolve different names to one canonical species identity and prevent duplicates.
+- Show the common name prominently and scientific name as supporting information.
+- Search Fish, Shrimp, Plants, Snails and relevant Chemistry/knowledge content.
+- Support queries such as “small peaceful fish for a 60 litre tank”, “fish that eat algae”, “what is this scientific name?”, “beginner fish” and “what can live with my current fish?”.
+- Use a user's My Aquarium data only with permission and only for that user's own records.
+- Return actual catalogue records and distinguish published profiles from research candidates and missing content.
+- Never invent a species, profile, care parameter, product, local stockist, price or citation.
+- Explain when it cannot confidently identify a species or when more information/photo is required.
+- Offer filters for water type, category, adult size, difficulty, tank size, temperature and compatibility.
+- Keep AI-generated interpretation separate from verified profile content.
+- Provide evidence/source references for factual answers and flag uncertainty/conflicting sources.
+- Support image-assisted identification as a suggestion only, with confidence limits and lookalike warnings.
+
+## 8. Chemistry — homepage primary section
+
+Chemistry is one of the five exact homepage selections. It must be a complete learning and practical reference area, not merely a list of numbers.
+
+### 8.1 Water types and subcategories
+
+Provide a water-type landing page with expandable subcategories and tailored parameter guidance. At minimum research and organise:
+- Freshwater
+  - Tropical freshwater
+  - Temperate/coldwater freshwater
+  - Soft-water setups
+  - Hard-water setups
+  - Planted freshwater
+  - Community freshwater
+- Brackish water
+  - Low/intermediate/high brackish ranges where meaningful
+  - Estuary/mangrove-style environments where relevant
+- Marine/saltwater
+  - Fish-only marine
+  - Fish-only with live rock (FOWLR)
+  - Reef aquariums
+  - Other validated marine subtypes
+- Pond water, where supported, with appropriate distinction from indoor aquariums.
+- Specialised water environments only where the app has enough reliable content to support them.
+
+Do not imply that all water types are interchangeable. Each type/subcategory must explain livestock scope, salinity, equipment, filtration, cycling and key chemistry differences.
+
+### 8.2 Chemistry topics
+
+Include structured pages/guides for:
+- pH
+- Ammonia (NH3/NH4+), including toxicity relationship to pH and temperature
+- Nitrite
+- Nitrate
+- GH (general hardness)
+- KH (carbonate hardness/alkalinity)
+- Chlorine and chloramine
+- Temperature
+- Dissolved oxygen
+- Salinity / specific gravity for brackish and marine systems
+- TDS/conductivity and their limitations
+- Phosphate and other relevant nutrients
+- Calcium, magnesium and trace elements where relevant
+- CO2 and planted aquarium context
+- Source water, tap water and conditioning
+- Aquarium cycling and biological filtration
+
+### 8.3 Each chemistry topic must explain
+
+- What it measures and why it matters.
+- Which livestock/plants or water types it affects.
+- Units and how to read a test kit.
+- Typical ranges and species-specific caveats, not one universal target.
+- What high, low or changing readings may indicate.
+- Common causes and how to investigate them.
+- Safe next steps and what not to do.
+- When to retest and how to record trends.
+- How parameters interact; avoid treating each value in isolation.
+- Source quality and uncertainty.
+
+### 8.4 Tests, tools and beginner learning
+
+- Explain liquid test kits, strips, meters and calibration/expiry limitations.
+- Include a water-test log usable per tank in My Aquarium.
+- Beginner-friendly explanations first, expandable advanced detail second.
+- Explain aquarium cycling clearly; ammonia and nitrite must not be skipped or waved away.
+- Do not recommend chasing pH or making sudden chemistry changes without understanding the cause and livestock risk.
+
+## 9. Beginner Setups and learning pathways
+
+Beginner Setups lives under **My Aquarium**.
+
+It must guide a new keeper from planning to a stable, stocked tank:
+1. Choose freshwater/brackish/marine/pond context and explain complexity/cost implications.
+2. Choose a realistic tank size and footprint before choosing fish.
+3. Select equipment: tank, stand, filter, heater where required, light, substrate, water conditioner and test kit.
+4. Explain filter media and biological filtration.
+5. Set up substrate, hardscape, plants and equipment.
+6. Explain dechlorination and source water.
+7. Cycle the aquarium and verify the cycle with tests before stocking.
+8. Choose beginner-appropriate livestock using visible Beginner/Moderate/Advanced labels.
+9. Plan stocking gradually and check adult size, group needs and compatibility.
+10. Establish feeding, maintenance and water testing routines.
+11. Troubleshoot common first-month problems.
+
+Include staged setup checklists, progress tracking, plain-language explanations, optional deeper learning and warnings against shortcuts that risk livestock. Do not promote unnecessary products or imply bottled products replace a properly verified cycle.
+
+## 10. Food and feeding knowledge — South African availability
+
+Build a complete food knowledge section and connect relevant feeding advice to each species profile and My Aquarium stock list.
+
+### 10.1 Food kinds to cover
+
+- Dry foods: flakes, micro-granules, pellets, sinking wafers, tablets, sticks and specialty diets.
+- Frozen foods: commonly used aquatic frozen foods and blends.
+- Freeze-dried foods.
+- Live foods: appropriate cultured/live options and hygiene/biosecurity cautions.
+- Vegetable and plant-based foods.
+- Algae-based foods and wafers.
+- Bottom-feeder foods.
+- Herbivore, omnivore, carnivore and specialist diets.
+- Fry/larval foods and growth-stage diets.
+- Shrimp/crustacean foods and mineral/nutrition-specific products.
+- Snail diets and calcium-related husbandry where relevant.
+- Marine foods and coral/invertebrate foods if marine scope is supported.
+
+### 10.2 Feeding guidance
+
+- Explain what the species actually eats and how it feeds in the aquarium.
+- Distinguish staple diet from occasional treats/supplements.
+- Include particle/pellet size, sinking/floating behaviour and feeding zone.
+- Include feeding frequency and portion principles, with life-stage and temperature caveats.
+- Explain overfeeding, uneaten food, water pollution and competition.
+- Warn that “clean-up crew” animals still need suitable food.
+- Avoid assuming all bottom-dwelling fish eat algae or leftovers.
+- Include safe food storage, thawing, hygiene and live-food sourcing cautions.
+
+### 10.3 South African product and availability directory
+
+- Research fish foods and brands actually sold in South Africa, including local aquarium retailers, online shops and distributors.
+- Record brand, exact product name, food type, target animals, pack size, ingredients/analysis where available, local seller, observed price, date checked and source.
+- Distinguish locally available products from imported products that are not reliably stocked.
+- Availability and prices must be dated and rechecked; do not present an old listing as current stock.
+- Support South African rand (ZAR), local retailer links and regional delivery/collection details where confirmed.
+- Do not claim a product is available in South Africa without a current supporting seller/source.
+- Do not make paid placement or seller relationships influence husbandry recommendations.
+- Compare products by suitability and nutrition, not just brand popularity or price.
+- Admin workflow to add/update/archive products and retailers, with evidence and last-checked date.
+
+## 11. My Aquarium — full tank workspace
+
+My Aquarium must be properly designed and useful, not a simple list of tank names. Users can create multiple tanks. **Each tank must have its own selectable tab.** Selecting a tank opens that tank's own workspace, with its relevant details and tools organised underneath it. Information must never become mixed between tanks.
+
+### 11.1 My Aquarium landing page
+
+- Show all the user's tanks as clear individual cards/tabs.
+- Each tank has a name, optional cover photo, water type, size/volume and useful status summary.
+- Add Tank action with manual setup as the normal reliable path.
+- Optional AI assistance can help interpret details or setup choices, but must not be compulsory.
+- Beginner Setups is available here.
+- Provide a clear empty state for a user who has not created a tank.
+- Each user's data is private and access-controlled.
+
+### 11.2 Individual tank tabs and detail sections
+
+When a user opens a tank, show that tank's information in organised sub-tabs/sections, such as:
+
+1. **Overview** — tank name, photo, water type, setup status, age, volume, dimensions, key alerts and summary.
+2. **Tank Details** — length, width, height, units, calculated volume, usable/estimated water volume, substrate/hardscape displacement, tank location and notes.
+3. **Water & Chemistry** — source water, salinity where relevant, current and historical readings, test method, date/time, parameter trends and alerts.
+4. **Livestock / Fish** — all fish and other animals in this tank, exact species/variety, quantity, date added, adult size, group/sex/age where known, notes and status.
+5. **Plants** — plants in this tank, quantity/area, placement, growth notes and care.
+6. **Equipment** — filter, media, heater, lighting, air pump, CO2, UV and other equipment; make/model, capacity/specifications, installation/maintenance dates and notes.
+7. **Food & Feeding** — foods used for this tank's inhabitants, feeding schedule, amount/observations and feeding notes.
+8. **Compatibility** — personalised assessment based on this tank's actual water type, dimensions, livestock, quantities, group sizes and conditions.
+9. **Maintenance** — water changes, filter care, substrate cleaning, plant trimming, equipment checks and recurring tasks.
+10. **Health & Treatment** — symptoms, incidents, quarantine/isolation, treatments and outcomes, with careful safety guidance.
+11. **Breeding** — spawning, eggs, fry, offspring and breeding observations where relevant.
+12. **Photos & Journal** — dated photos, progress, observations, changes and notes.
+13. **History / Activity** — chronological log of additions, removals, tests, maintenance, equipment changes, incidents and actions.
+
+The final tab layout can be refined for mobile usability, but all these information groups must be available and clearly tied to the selected tank.
+
+### 11.3 Tank creation and editing
+
+- Allow manual creation and editing of every tank detail.
+- Support multiple units and clear conversions.
+- Calculate volume from dimensions but let the user record actual/estimated usable water volume separately.
+- Allow the user to edit tank details, livestock and exact varieties (example: **Albino Bristlenose Pleco**, not only generic “Pleco”).
+- AI assistance is optional; user can review and correct all AI-suggested values.
+- Add/remove livestock with quantity, dates and notes; preserve history of changes.
+- Deleting a tank requires explicit confirmation and clearly explains that the tank and all associated inhabitants, equipment, records, history, notes and activities will be permanently deleted. Do not silently delete or leave orphan records.
+- Ensure all records are scoped to the correct tank and user.
+
+### 11.4 My Aquarium tools
+
+- Tank-specific compatibility checker.
+- Tank-specific chemistry log and trends.
+- Tank-specific maintenance and reminders.
+- Tank-specific feeding notes.
+- Tank-specific livestock health/incident log.
+- Tank-specific fault finding using the tank's known information.
+- Export/backup of the user's tank records, subject to privacy design.
+- Optional sharing only through explicit user action and permissions.
+
+## 12. Compatibility tools
+
+Two separate experiences are required:
+
+1. **General/public compatibility checker** on species information pages. Works without an account or My Aquarium.
+2. **Personalised My Aquarium checker** using the selected tank's actual dimensions, water type, chemistry, livestock and group sizes.
+
+Both must explain why a pairing is suitable, conditional or risky. Evaluate:
+- Predation and adult/juvenile size differences.
+- Aggression, territoriality and fin-nipping.
+- Group size, shoaling, sex ratios and breeding behaviour.
+- Tank size, footprint, swimming space, layout and hiding places.
+- Temperature, pH, GH/KH, salinity, flow and other water requirements.
+- Feeding method, food competition and habitat-zone overlap.
+- Shrimp/snail/plant vulnerability.
+- Individual temperament, age, life stage and context.
+- Disease/quarantine and biosecurity considerations where relevant.
+
+Show severity, evidence strength, likely mechanisms, context that changes the result and uncertainty. Never return only a yes/no answer. Do not imply compatibility is guaranteed.
+
+## 13. Fault Finding / Aquarium Problem Solver
+
+This is a major standalone feature and must cover the entire aquarium, not only fish disease.
+
+### 13.1 Areas
+
+- Fish behaviour and appearance.
+- Shrimp, crustacean and snail problems.
+- Plant health and plant melt.
+- Algae identification and control.
+- Water chemistry and test interpretation.
+- Aquarium cycling and biological filtration.
+- Filter, pump, heater, light, air pump, CO2 and other equipment faults.
+- Leaks, flow, oxygenation and temperature problems.
+- Substrate, hardscape and water-change problems.
+- Feeding, overfeeding and waste accumulation.
+- Sudden livestock deaths and multi-animal distress.
+- Tank-specific and general problem investigation.
+
+### 13.2 Guided workflow
+
+1. Identify immediate danger to people, electrical safety and livestock.
+2. Ask what changed and when.
+3. Gather observations, photos/videos if useful, tank age and affected species.
+4. Ask for measured water-test values, units, test kit/method and timestamp.
+5. Check equipment and recent maintenance safely.
+6. List possible causes with reasons and evidence strength.
+7. Explain what test or observation would distinguish the possibilities.
+8. Give safe, prioritised next steps and what not to do.
+9. State when urgent specialist/veterinary help is needed.
+10. Schedule/recommend retesting and record results.
+11. Capture intervention history and whether the problem improved.
+12. Explain prevention/root cause after stabilisation.
+
+### 13.3 Safety and trust rules
+
+- Never jump from a symptom or photo to a definitive diagnosis.
+- Separate observed symptoms, measured facts, possible causes, confirmed causes and inference.
+- Do not invent missing test results.
+- Avoid blanket medication, chemical or algaecide recommendations.
+- Check species/invertebrate sensitivity and product directions before discussing treatments.
+- Do not recommend abrupt water chemistry changes without considering livestock risk.
+- Include electrical safety; users should not handle wet electrical equipment while powered.
+- Give emergency priority to oxygen shortage, suspected toxins, extreme temperature, electrical danger and rapid livestock distress.
+- Preserve source references, uncertainty and follow-up outcomes.
+
+## 14. Health, quarantine, breeding and education
+
+- Species-specific health information and prevention.
+- Symptom reference with differential possibilities, not unsupported diagnosis.
+- Quarantine and acclimation guidance.
+- Disease transmission and biosecurity.
+- Safe treatment principles, sensitivity cautions and escalation to aquatic veterinary professionals.
+- Breeding guides, conditioning, spawning, eggs, fry and juvenile care.
+- Beginner-to-advanced educational guides and glossary.
+- Responsible ownership, welfare and conservation education.
+
+## 15. Marketplace — internal preparation, launch and operating model
+
+Marketplace is a planned future business feature. Its preparation can proceed internally, but it must remain **OFF and completely hidden from ordinary users** until the user explicitly authorises launch.
+
+### 15.1 Pre-launch development (admin/internal only)
+
+- Define marketplace business model, scope, fees/commissions and seller responsibilities.
+- Research South African legal, tax, consumer-protection, privacy and payment obligations.
+- Decide permitted listing categories and prohibited/restricted live animals/products.
+- Seller onboarding, identity/business verification and approval.
+- Retailer/seller profiles and contact/business information.
+- Product/service listing structure, images, descriptions, prices in ZAR, stock/availability and location.
+- Search, categories, filters and location/delivery/collection options.
+- Seller inventory and listing management.
+- Buyer enquiry/order workflow.
+- Payment provider and settlement model decision; never store raw card details.
+- Delivery, collection, returns, refunds, cancellations and dispute handling.
+- Reviews, reporting, moderation and fraud prevention.
+- Animal welfare, lawful sourcing, invasive-species and transport safeguards.
+- Admin dashboard, audit trail, seller suspension and listing removal.
+- Clear separation between editorial care advice and paid/sponsored listings.
+
+### 15.2 Launch readiness
+
+Before launch, require:
+- Explicit user approval to activate.
+- Legal/compliance review for South Africa.
+- Verified sellers and listing rules.
+- Tested payment/order/refund workflows if transactions are enabled.
+- Moderation, support and dispute processes.
+- Privacy/security review.
+- Clear terms, fees, returns and seller/buyer responsibilities.
+- Controlled rollout and rollback switch.
+
+### 15.3 Visibility and security gate
+
+- Feature flag defaults OFF.
+- While OFF, no Marketplace/Shop navigation, homepage tile, placeholder, “coming soon” text, seller link, product search result, public route or public API access.
+- Direct URLs and backend actions must deny ordinary users.
+- Admin-only internal tools may exist behind server-side authorisation.
+- Tests must prove both public invisibility and backend denial.
+- Marketplace must not be activated merely because development is complete.
+
+## 16. Administration, research and publishing
+
+- Admin-only research catalogue and explicit research inventory.
+- Separate entities/states for candidate, draft profile, reviewed profile and published profile.
+- Source/evidence register, source dates and evidence strength.
+- Taxonomy/alias management and duplicate review.
+- Species profile editor and review workflow.
+- Image licensing/attribution register.
+- South African legal/sourcing review.
+- Category/subcategory management.
+- Difficulty label review and approval.
+- Food/retailer product availability review with last-checked date.
+- Marketplace seller/listing moderation tools (internal until launch).
+- User reports and content corrections.
+- Audit history for important admin actions.
+- Dashboard counts by entity type, category and publication state.
+
+## 17. South African context
+
+- South African rand (ZAR) for product prices and marketplace.
+- Local food, equipment and retailer availability must be researched and dated.
+- Consider regional stock and delivery differences; do not assume every product reaches every province.
+- Research South African legislation, permits, invasive species, conservation and responsible sourcing.
+- Use locally understandable units and terminology, with unit conversion where useful.
+- Do not state legal conclusions without a current authoritative source and date.
+- Do not imply a species is legal to own, sell, import or release without verifying applicable rules.
+
+## 18. Accounts, privacy, security and operations
+
+- Authentication, recovery, account deletion and user consent.
+- Server-side access controls for private tank data and admin functions.
+- POPIA assessment and privacy policy before public release.
+- Minimise personal data and secure stored records.
+- Secure secrets/configuration; no credentials in GitHub.
+- Backups, export and restore tests.
+- Logging/monitoring without exposing passwords, tokens or unnecessary personal data.
+- Accessibility, readable contrast, touch targets and screen-reader support.
+- Performance, pagination, image optimisation and poor-network handling.
+- Offline strategy decision and safe cached reference content.
+- Automated tests and release checklist.
+- Android / Google Play first; iPhone support later without blocking architecture.
+
+## 19. Data model — conceptual entities
+
+The implementation must define and document entities and relationships for at least:
+- Species (canonical identity)
+- SpeciesAlias / Variety / TradeName
+- TaxonomyGroup / Category / Subcategory
+- SpeciesProfile
+- DifficultyAssessment
+- EvidenceSource / ProfileCitation
+- MediaAsset / ImageLicence
+- WaterType / WaterParameter / ChemistryGuide
+- FoodType / FoodProduct / Retailer / AvailabilityObservation
+- Aquarium / AquariumLivestock / AquariumPlant
+- AquariumEquipment / EquipmentMaintenance
+- WaterTest / WaterTestResult
+- FeedingRecord / MaintenanceRecord
+- HealthIncident / TreatmentRecord / QuarantineRecord
+- BreedingRecord / AquariumJournal / ActivityEvent
+- CompatibilityRule / CompatibilityAssessment
+- TroubleshootingCase / Symptom / Observation / PossibleCause / Action / FollowUp
+- User / Role / Permission / AuditEvent
+- MarketplaceSeller / Listing / Order / PaymentReference / Dispute / Review (internal until launch)
+- FeatureFlag
+
+Exact schema and backend remain subject to Base44 audit and architecture decisions. Enforce user ownership and server-side permissions.
+
+## 20. Project file and directory register
+
+Keep source code, documentation, research, tests and operational material in predictable locations. Add files in the correct folder rather than creating a flat, unstructured repository.
+
+```text
+AA/
+├── README.md                         # Project overview, setup and current status
+├── package.json                      # Dependencies and scripts
+├── index.html
+├── vite.config.ts
+├── tsconfig.json
+├── tsconfig.app.json
+├── tsconfig.node.json
+├── .gitignore
+├── .env.example                      # Names/placeholders only; never secrets
+├── docs/
+│   ├── MASTER_REGISTER.md            # This controlling product/delivery register
+│   ├── FILE_DIRECTORY.md             # Directory map and file ownership
+│   ├── ARCHITECTURE.md               # System architecture and integration decisions
+│   ├── DECISIONS.md                  # Confirmed decisions and open questions
+│   ├── ROADMAP.md                    # Phased delivery plan
+│   ├── ACCEPTANCE_TESTS.md            # Feature acceptance criteria and test cases
+│   ├── DATA_DICTIONARY.md            # Entities, fields, relationships and definitions
+│   ├── BASE44_AUDIT.md               # Base44 schema, pages, functions and data audit
+│   ├── MIGRATION_PLAN.md             # Reconciliation, migration, validation and rollback
+│   ├── RESEARCH_STANDARDS.md         # Evidence, citation and uncertainty rules
+│   ├── SOUTH_AFRICA.md               # Local legality, sourcing and market research
+│   ├── MARKETPLACE_PLAN.md           # Internal marketplace and launch requirements
+│   └── decisions/                    # Dated decision records
+├── research/
+│   ├── catalogue/
+│   │   ├── fish/
+│   │   ├── shrimp/
+│   │   ├── crustaceans/
+│   │   ├── snails/
+│   │   └── plants/
+│   ├── taxonomy/                     # Accepted names, aliases and hierarchy
+│   ├── compatibility/                # Pairing evidence and contextual conflicts
+│   ├── chemistry/                    # Water types, parameters and test evidence
+│   ├── food/                         # Food types, nutrition and SA products
+│   ├── troubleshooting/              # Symptoms, decision paths and safe actions
+│   ├── health-breeding/              # Health, quarantine and breeding
+│   ├── south-africa/                 # Legal, conservation and sourcing evidence
+│   └── sources/                      # Source register and research notes
+├── public/
+│   ├── images/
+│   │   ├── brand/
+│   │   ├── categories/
+│   │   └── educational/
+│   └── icons/
+├── src/
+│   ├── main.tsx
+│   ├── App.tsx
+│   ├── styles/
+│   ├── components/
+│   │   ├── navigation/
+│   │   ├── cards/
+│   │   ├── search/
+│   │   ├── forms/
+│   │   ├── badges/
+│   │   └── shared/
+│   ├── pages/
+│   │   ├── Home/
+│   │   ├── Fish/
+│   │   ├── Shrimp/
+│   │   ├── Plants/
+│   │   ├── Snails/
+│   │   ├── Chemistry/
+│   │   ├── MyAquarium/
+│   │   ├── Search/
+│   │   ├── FaultFinding/
+│   │   ├── Learning/
+│   │   ├── Account/
+│   │   └── Admin/
+│   ├── features/
+│   │   ├── catalogue/
+│   │   ├── ai-search/
+│   │   ├── species-profiles/
+│   │   ├── difficulty-labels/
+│   │   ├── chemistry/
+│   │   ├── beginner-setups/
+│   │   ├── my-aquarium/
+│   │   ├── compatibility/
+│   │   ├── food/
+│   │   ├── troubleshooting/
+│   │   ├── health/
+│   │   ├── breeding/
+│   │   ├── marketplace/              # Must be gated and non-public until launch
+│   │   └── administration/
+│   ├── domain/
+│   │   ├── models/
+│   │   ├── rules/
+│   │   ├── validation/
+│   │   └── services/
+│   ├── data/
+│   │   ├── repositories/
+│   │   ├── adapters/
+│   │   └── fixtures/                 # Clearly marked development/test data
+│   ├── integrations/
+│   │   ├── base44/
+│   │   ├── ai/
+│   │   └── payments/                 # Disabled until approved and configured
+│   ├── hooks/
+│   ├── utils/
+│   └── types/
+├── tests/
+│   ├── unit/
+│   ├── integration/
+│   ├── e2e/
+│   ├── accessibility/
+│   ├── security/
+│   └── fixtures/
+└── scripts/
+    ├── data-validation/
+    ├── migration/
+    └── catalogue-import/
+```
+
+This is the target directory map. Create folders/files as implementation reaches them; do not create empty placeholder features and call them complete. The current repository may contain only a subset.
+
+## 21. Architecture and Base44/GitHub coordination
+
+- Keep Base44 and GitHub as parallel tracks until a verified integration/migration decision is made.
+- Audit Base44 pages, entities, functions, authentication, permissions, storage, API and export capabilities before choosing a new backend.
+- Do not assume Supabase or any other backend has been selected.
+- Preserve Base44 records and identifiers where possible; map, deduplicate and validate before migration.
+- The React/TypeScript/Vite GitHub scaffold is a prototype, not proof of production architecture.
+- Keep business/domain rules separate from presentation components.
+- Use repositories/adapters so the data source can be changed without rewriting all features.
+- Document environment configuration and test integrations without exposing secrets.
+
+## 22. Existing baseline and known gaps — not a completion claim
+
+Last reported Base44 checks from 16 December 2026:
+- 114 FishProfile records, all drafts, none published.
+- 12 admin-only shrimp CatalogueEntry research candidates seeded separately.
+- 29 fish directory groups were reported; cover images were empty.
+- 15 Pleco FishProfile records were reported within the 114.
+- Plants and Snails tabs were observed empty by the user.
+- Crustaceans tab lacked subcategories.
+- User previously supplied five batches of catalogue/research material; the completeness and import status of all batches still require an audit. Do not assume all five were imported.
+- Base44 and GitHub must be compared before any migration or duplicate seeding.
+
+GitHub initial scaffold:
+- React + TypeScript + Vite shell and basic navigation/category empty states exist.
+- Search is not yet connected to catalogue data.
+- My Aquarium is not yet functional.
+- No full species catalogue/backend integration has been completed.
+- No production Marketplace, Chemistry, AI Search or fault-finding system is implemented.
+- Build/test status must be checked before claiming compilation or release readiness.
+
+## 23. Delivery sequence and dependencies
+
+1. **Register and file structure:** keep this register authoritative; create FILE_DIRECTORY, architecture, decisions, roadmap and acceptance-test documents.
+2. **Base44 audit and data inventory:** inspect all five user-supplied batches, all 29 groups, all 114 profiles, 12 shrimp candidates, pages, entities and functions. Reconcile counts.
+3. **Domain/data architecture:** canonical species identity, aliases, category hierarchy, profile states, evidence and user/tank ownership.
+4. **Core mobile shell:** exact five homepage selections, navigation, brand and responsive layout.
+5. **Catalogue hierarchy and content:** fish, shrimp, plants, snails, crustaceans, subcategories, images and profiles.
+6. **Difficulty labels:** Beginner / Moderate / Advanced, reviewed and visible throughout fish discovery.
+7. **AI Search:** name resolution, aliases, natural-language discovery, tank-aware answers and evidence controls.
+8. **Chemistry:** water types/subcategories, parameter library, testing education and tank-specific logs.
+9. **Beginner Setups:** step-by-step setup under My Aquarium, including cycling and safe stocking.
+10. **Food directory:** food kinds, species feeding guidance and verified South African product/retailer availability.
+11. **My Aquarium:** multi-tank landing page, one workspace/tab per tank, all detail sections, editing, history and safe deletion.
+12. **Compatibility:** general public checker and personalised tank checker, both explanatory and evidence-led.
+13. **Fault Finding:** guided diagnostic workflows across water, equipment, livestock, plants, algae and invertebrates.
+14. **Health, quarantine, breeding and learning:** integrated with species profiles and tank records.
+15. **Admin and publishing:** research inventory, review, image licensing, category management and publishing controls.
+16. **Marketplace internal build:** seller/listing/order/compliance tools behind strict OFF gate.
+17. **Quality, privacy and security:** automated tests, POPIA, access controls, backups, accessibility and performance.
+18. **Android release:** device QA, Google Play preparation and controlled release; iPhone later.
+19. **Base44 coordinated update/migration:** only after audit, mapping, backup, validation and explicit approval.
+
+## 24. Decisions still requiring evidence or approval
+
+- Which water types (freshwater, brackish, marine, pond) belong in the first public release versus later expansion.
+- Whether marine content is a first-release catalogue scope or a later phase.
+- Backend and account/authentication strategy after Base44 audit.
+- PWA versus Capacitor/native Android delivery.
+- Offline scope.
+- AI provider, cost controls, privacy and image-identification approach.
+- South African retailer/product data sources and update frequency.
+- Marketplace commercial model, payment provider, seller eligibility and launch date.
+- Exact tank tab arrangement after mobile usability testing; all listed tank information groups remain required.
+- Any change to the five homepage primary selections requires explicit user approval.
+
+## 25. Definition of done
+
+A feature is done only when:
+- It is implemented in the intended application (Base44 and/or GitHub clearly identified).
+- It uses real validated data or is explicitly labelled as a prototype.
+- Required permissions and privacy controls are enforced.
+- Empty/error/loading states work.
+- Mobile and desktop layouts are checked.
+- Relevant unit, integration and end-to-end tests pass.
+- Content has sources, licensing and uncertainty labels where applicable.
+- Acceptance criteria are recorded with test evidence.
+- The register status and commit/file references are updated.
