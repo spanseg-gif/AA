@@ -365,7 +365,7 @@ function App() {
                                     <article><strong>Multi-purpose conditioners</strong><p>List every stated function separately and distinguish label claims from independent evidence.</p></article>
                                   </div>
                                   <h4>Product examples to verify</h4>
-                                  <div className="product-preview-grid">{CHEMISTRY_PRODUCT_PREVIEW.filter(product => ['api-stress-coat','tetra-aquasafe'].includes(product.id)).map(product => <ProductPreviewCard key={product.id} product={product}/>)}</div>
+                                  <div className="product-preview-grid">{CHEMISTRY_PRODUCT_PREVIEW.filter(product => ['daro-aqua-chlor','api-stress-coat','tetra-aquasafe'].includes(product.id)).map(product => <ProductPreviewCard key={product.id} product={product}/>)}</div>
                                   <div className="chemistry-detail-card"><strong>Aqua Chlor — user-suggested product</strong><p>Keep this in the affordable-product research queue. The exact manufacturer, formulation and bottle label still need confirmation before recording what it treats, its dose or whether it handles chloramine as well as chlorine.</p></div>
                                 </>
                               ) : chemistryDirectoryCategory === 'water-preparation' ? (
