@@ -137,3 +137,4 @@ The original register is historical evidence. The current Master Register contro
 ## Freshwater fish research register
 - `research/catalogue/fish/freshwater-master-register.md` — master candidate inventory, existing preview distinction, first priority batch, group queues, research dossier checklist and source register.
 - `research/catalogue/supplier-candidate-quick-lookup.md` — recovered supplier candidate names, first-pass fish/invertebrate research, morph handling and unresolved source gaps.
+- `research/catalogue/supplier/azoo-taiwan-december-shipping-quick-lookup.md` — AZOO Taiwan December shipping sheet transcription and first-pass research for fish, shrimp, clownfish variants and plants.
