@@ -71,3 +71,23 @@ Do not close P-037 until the exact requested page is identified and reflected in
 - All links, filters, tabs and actions work.
 - No leakage of draft profiles, private tank data or Marketplace features.
 - Acceptance tests pass and evidence is recorded.
+
+
+## Cross-classification requirements — mandatory on water-type pages
+
+Water type pages are not fish-only directories. Each water-type page must expose the organism groups relevant to that environment, including **Fish, Shrimp/Crustaceans, Plants, Snails/Molluscs, Corals and Anemones where applicable, and Other Invertebrates**. Show only organisms with evidenced suitability for that environment.
+
+- Freshwater: include freshwater fish, shrimp, crayfish/other crustaceans, snails, aquatic plants and other supported freshwater life.
+- Brackish: include only species/plants with evidenced brackish tolerance; show salinity range and life-stage caveats.
+- Marine/Saltwater: include marine fish, shrimp/crustaceans, snails/molluscs, **Corals (Soft, LPS, SPS and other validated groups)**, anemones, macroalgae/marine plants where appropriate and other marine invertebrates. Anemones are not corals and must remain separately classified.
+- Pond/specialist: include relevant organisms only when researched, with pond-specific care distinctions.
+
+The organism directory and water-type pages are cross-linked views of the same canonical records. Do not duplicate species records. Plants and Snails remain two of the five homepage primary selections and must also be discoverable under applicable water types.
+
+## Research and catalogue readiness rule
+
+Research is continuous and must never be marked finally complete. Track release-scope catalogue readiness separately from ongoing research. Verified profiles may be published progressively; new candidates, corrections and evidence continue to enter the research queue. Testing must cover incomplete/research states without misrepresenting them as approved public content.
+
+## Additional page request
+
+P-037 remains open until the user's longer original page description is supplied and translated into an exact page specification. Do not close it or assume the description is covered by another page.
