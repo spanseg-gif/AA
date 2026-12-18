@@ -6,8 +6,11 @@ A test is complete only when its actual result and evidence are recorded. A UI m
 
 | Test ID | Scenario | Expected result | Status |
 |---|---|---|---|
-| NAV-001 | Open homepage on mobile and desktop | Exactly five primary selections: Fish, Shrimp, Plants, Snails, Chemistry. | Implemented — needs browser test |
-| NAV-002 | Inspect global navigation | My Aquarium and Fault Finding are accessible without becoming extra homepage category tiles. | Implemented — needs browser test |
+| NAV-001 | Open homepage on mobile and desktop | Exactly five primary selections: Fresh Water, Marine Water, Brackish Water, Chemistry, Food. | Navigation implemented — needs browser test |
+| NAV-002 | Inspect global navigation | My Aquarium, Fault Finding, AI Search and Compatibility Checker are accessible without becoming extra homepage category tiles. | Navigation implemented — needs browser test |
+| NAV-006 | Select each water type | The selected water type shows its applicable organism categories, then subcategories. | Navigation implemented — needs browser test |
+| NAV-007 | Check species placement | Only species with evidence-verified suitability appear under that water type; taxonomy alone is not proof. | Not implemented — catalogue data pending |
+| NAV-008 | Select Food | Food is a separate homepage selection, not an organism category. | Navigation shell implemented — needs browser test |
 | NAV-003 | Open Beginner Setups | It is nested under My Aquarium, not a sixth homepage selection. | Planned |
 | NAV-004 | Navigate between pages | No dead links; browser back/forward and direct routes work. | Not tested |
 | NAV-005 | Inspect inactive Marketplace | No public navigation, tile, route, search result or backend action is available. | Not tested |
@@ -16,10 +19,10 @@ A test is complete only when its actual result and evidence are recorded. A UI m
 
 | Test ID | Scenario | Expected result | Status |
 |---|---|---|---|
-| CAT-001 | Open Fish | First-level divisions are Freshwater, Saltwater/Marine and Brackish. | Implemented — needs browser test |
-| CAT-002 | Open Shrimp | Wider Crustaceans directory includes Shrimp, Crayfish, Crabs and Other Crustaceans. | Implemented — needs browser test |
-| CAT-003 | Open Plants | User can navigate to Freshwater, Brackish and Marine; only evidence-supported organisms are shown. | Navigation implemented — content pending |
-| CAT-004 | Open Snails | User can navigate to Freshwater, Brackish and Marine; only evidence-supported organisms are shown. | Navigation implemented — content pending |
+| CAT-001 | Open Fresh Water | Relevant fish, shrimp, crayfish/other crustaceans, snails/molluscs, aquatic plants and other freshwater invertebrate categories appear. | Taxonomy/navigation shell implemented — needs browser test |
+| CAT-002 | Open Brackish Water | Fish, shrimp/crustaceans, snails/molluscs, suitable plants and other verified brackish organism categories appear. | Taxonomy/navigation shell implemented — needs browser test |
+| CAT-003 | Open Marine Water | Marine fish, crustaceans, molluscs, corals, separate anemones, marine algae/plants and other invertebrates appear. | Taxonomy/navigation shell implemented — needs browser test |
+| CAT-004 | Open category within a water type | User can select a category and then a relevant subcategory. | Navigation implemented — needs browser test |
 | CAT-005 | Open Marine organism groups | Includes marine fish, crustaceans, molluscs/snails, Soft/LPS/SPS/other validated corals, separate anemones, marine algae/plants and other invertebrates. | Navigation structure implemented — needs browser test |
 | CAT-006 | Open one species through multiple directories | Same canonical species ID is used; no duplicate profile is created. | Not implemented |
 | CAT-007 | Search by common, scientific, synonym and spelling variant | Correct canonical species resolves, common name is primary, scientific name is supporting. | Not implemented |
@@ -48,9 +51,11 @@ A test is complete only when its actual result and evidence are recorded. A UI m
 
 | Test ID | Scenario | Expected result | Status |
 |---|---|---|---|
-| COMP-001 | Run public species pairing without an account | Returns an explainable result and context-dependent risks. | Not implemented |
-| COMP-002 | Run tank-specific pairing | Uses actual tank dimensions, inhabitants, group sizes, plants and water parameters. | Not implemented |
-| COMP-003 | Conflicting compatibility sources | Disagreement and likely reasons are explained; no guaranteed-safe claim. | Not implemented |
+| COMP-001 | Open public Compatibility Checker without an account | Public checker is discoverable in global navigation and does not require My Aquarium. | Navigation/scope shell implemented — needs browser test |
+| COMP-002 | Select two or more species in public checker | Returns an evidence-backed explanation covering aggression, fin-nipping, predation, competition, territory, adult size/footprint, water needs, group size, age/sex and individual variation. | Not implemented |
+| COMP-003 | Run tank-specific pairing | Uses actual tank dimensions, inhabitants, quantities, plants and water parameters. | Not implemented |
+| COMP-004 | Conflicting compatibility sources | Disagreement and likely reasons are explained; no guaranteed-safe claim. | Not implemented |
+| COMP-005 | Explain context-dependent result | Explains how tank size/footprint, habitat, breeding, life stage and individual behaviour may change the outcome. | Not implemented |
 | FAULT-001 | Submit plain-language symptom with no readings | User can proceed; no forced technical test fields. | Not implemented |
 | FAULT-002 | Add timeline and several symptoms | Combined symptoms and recent events influence ranked possible causes. | Not implemented |
 | FAULT-003 | Submit urgent water/oxygen risk | Safe immediate actions and urgent warning are surfaced. | Not implemented |
