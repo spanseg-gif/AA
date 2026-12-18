@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react';
 import {
-  BookOpen, Fish, Leaf, Search, Shell, Shrimp, Waves, Plus,
+  BookOpen, Fish, Leaf, Search, Shell, Waves, Plus,
   ChevronRight, Droplets, Menu, X, Sparkles, FlaskConical,
   AlertCircle, ArrowLeft, Sprout, Layers3,
 } from 'lucide-react';
@@ -13,7 +13,7 @@ import {
 type Page = 'Home' | 'Fish' | 'Shrimp' | 'Plants' | 'Snails' | 'Chemistry' | 'AI Search' | 'My Aquarium' | 'Fault Finding';
 const primaryPages: { name: Page; icon: typeof Fish; description: string }[] = [
   { name: 'Fish', icon: Fish, description: 'Explore freshwater, brackish and marine fish.' },
-  { name: 'Shrimp', icon: Shrimp, description: 'Explore shrimp and the wider crustacean directory.' },
+  { name: 'Shrimp', icon: Droplets, description: 'Explore shrimp and the wider crustacean directory.' },
   { name: 'Plants', icon: Leaf, description: 'Find aquatic plants for their suitable water types.' },
   { name: 'Snails', icon: Shell, description: 'Explore freshwater, brackish and marine snails.' },
   { name: 'Chemistry', icon: FlaskConical, description: 'Understand water types, tests and aquarium chemistry.' },
