@@ -15,7 +15,7 @@ import { TREATMENT_GUIDES, FOOD_GUIDES, FEEDING_GUILDS, LEARNING_SOURCES } from 
 import MyAquarium from './components/MyAquarium';
 
 type TankFish = { id: string; name: string; quantity: number; group?: string };
-type Tank = { id: string; name: string; waterType: string; volume: string; length?: string; width?: string; height?: string; fish: TankFish[]; plants?: string; equipment?: string; readings?: string; treatments?: string; history?: string };
+type Tank = { id: string; name: string; waterType: string; volume: string; length?: string; width?: string; height?: string; fish: TankFish[]; plants?: string; plantEntries?: {id:string;name:string;quantity?:number;notes?:string}[]; equipment?: string; readings?: string; treatments?: string; history?: string };
 type FaultReport = { id:string; tankName:string; symptom:string; affected:string; started:string; progress:string; changes:string; readings:string; createdAt:string };
 const DEMO_FISH = FISH_PREVIEW_RECORDS.map(fish => fish.commonName);
 type Page = 'Home' | 'Fresh Water' | 'Marine Water' | 'Brackish Water' | 'Chemistry' | 'Food' | 'AI Search' | 'My Aquarium' | 'Beginner Tank' | 'Fault Finding' | 'Compatibility Checker';
