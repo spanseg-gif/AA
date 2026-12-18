@@ -149,7 +149,7 @@ function App() {
           {menuOpen ? <X size={21} /> : <Menu size={21} />}
         </button>
         <button className="brand" onClick={() => navigate('Home')} aria-label="Aquarium Adventures home">
-          <span className="brand-mark"><img src="/AA/brand/aquarium-adventure-logo.svg" alt="" /></span>
+          <span className="brand-mark"><img src="/AA/brand/aquarium-adventure-icon.svg" alt="" /></span>
           <span><strong>Aquarium</strong><small>ADVENTURE</small></span>
         </button>
         <span className="topbar-note">DEVELOPMENT PREVIEW · Work in progress</span>
@@ -281,29 +281,7 @@ function App() {
 
               {active === 'Chemistry' && (
                 <div className="chemistry-layout">
-                  <section className="selection-block chemistry-start">
-                    <span className="eyebrow">START HERE · BEGINNER AQUARIUM GUIDE</span>
-                    <h2>Before adding fish, learn how to prepare the water</h2>
-                    <p className="chemistry-lead">A new aquarium is not ready just because the water looks clear. The filter needs time to grow beneficial bacteria that process toxic fish waste. This is called the nitrogen cycle.</p>
-                    <div className="cycle-flow" aria-label="Nitrogen cycle: ammonia to nitrite to nitrate">
-                      <div><strong>Ammonia</strong><span>Fish waste, food and decay</span><b>TOXIC</b></div>
-                      <span className="cycle-arrow">→</span>
-                      <div><strong>Nitrite</strong><span>First group of bacteria converts ammonia</span><b>TOXIC</b></div>
-                      <span className="cycle-arrow">→</span>
-                      <div><strong>Nitrate</strong><span>Second group of bacteria converts nitrite</span><b>MANAGE IT</b></div>
-                    </div>
-                    <div className="chemistry-step-grid">
-                      <article><b>1</b><strong>Set up the aquarium</strong><span>Add substrate, filter and heater if needed. Dechlorinate tap water. Keep the filter running continuously so bacteria have oxygen and a surface to grow on.</span></article>
-                      <article><b>2</b><strong>Start a fishless cycle</strong><span>Provide a controlled ammonia source for the bacteria without exposing fish or shrimp to toxic ammonia. A suitable aquarium ammonia source or carefully managed fish food method may be used; do not guess doses.</span></article>
-                      <article><b>3</b><strong>Test the water</strong><span>Use reliable tests for ammonia and nitrite throughout cycling. Nitrate often rises as the cycle develops. Record results and follow the test kit instructions.</span></article>
-                      <article><b>4</b><strong>Wait for proof, not a calendar date</strong><span>The cycle is not complete after a fixed number of days. Confirm that the system can process its ammonia source with ammonia and nitrite returning to zero as required by a fishless-cycle method.</span></article>
-                      <article><b>5</b><strong>Prepare for livestock</strong><span>Check nitrate and the species' water needs, make an appropriate conditioned water change if needed, and introduce a small, suitable first group gradually. Keep testing afterwards.</span></article>
-                      <article><b>6</b><strong>Maintain the cycle</strong><span>Keep the filter running, avoid replacing all filter media at once, avoid washing biological media under untreated tap water, and monitor ammonia and nitrite after changes or problems.</span></article>
-                    </div>
-                    <div className="chemistry-caution"><AlertCircle size={19}/><span><strong>Beginner safety rule:</strong> Never add fish to “make the tank cycle”. Ammonia and nitrite can injure or kill aquatic animals. Clear-looking water does not prove that cycling is complete. Bacteria starter products may help in some situations, but testing is still essential.</span></div>
-                  </section>
-
-                  <section className="selection-block chemistry-topics-panel">
+                                    <section className="selection-block chemistry-topics-panel">
                     <h2>Understand your water tests</h2>
                     <p className="chemistry-readable">Choose a reading to learn what it means, what can affect it and when action may be needed. Suitable values depend on the species and water type.</p>
                     <div className="topic-grid">{CHEMISTRY_TOPICS.map(topic => <button className={chemistryTopic === topic ? 'topic-chip active' : 'topic-chip'} key={topic} onClick={() => { setChemistryTopic(topic); setSelectedSubcategory(topic); }}>{topic}</button>)}</div>
