@@ -888,3 +888,16 @@ GitHub Actions workflow `Build and type-check` run #8 completed successfully for
 - Added explicit separation of nutritional supplements from medicines; “general tonic” is not a sufficient classification. Freshwater Ich and marine Cryptocaryon must have separate disease/treatment paths. No generic dose or safety assumption across products.
 - Created `research/chemistry/product-register.md` with eight initial intake rows: Flourish Advance, Flourish Potassium, Prime, Daro Aqua Chlor, Neutral Regulator, Dolphin Cloudiness Remover Special, product-specific general tonics, and product-specific Ich treatments. All are research-pending; exact labels, safety and local availability require verification.
 - This register is a requirements/research artifact only. It does not mean the product library, full product pages or cross-links have been implemented in the app.
+
+
+## My Aquarium — optional learning fields, personal notes and on-device privacy (18 December 2026)
+
+- Tank setup must never require users to know or enter dimensions, volume, pH, temperature, GH, KH, TDS, salinity, ammonia, nitrite, nitrate, lighting, filtration or any other technical value. Every field is optional; users can save a tank with only a name or create a blank workspace.
+- Invite users to add details progressively, with beginner-friendly explanations of what each field means, why it is useful, how it is measured and when it matters. Do not imply a value is known if the user has not entered/measured it.
+- Support optional tank dimensions (length × width × height, units), calculated gross volume clearly labelled as an estimate, and optional user-entered actual/usable volume.
+- Support optional water type, temperature, pH, GH, KH, TDS/conductivity, salinity, ammonia, nitrite, nitrate and other relevant readings. Readings should be dated/time-stamped where possible and distinguish measured values from estimates/imports.
+- Provide personal notes for each tank and optional notes attached to readings, livestock, plants, equipment, treatments, maintenance and observations. Notes are free-form, private and editable/deletable by their owner.
+- All My Aquarium data—including tank details, livestock, readings, treatments, maintenance history, photos and personal notes—must remain on the user's own phone/device. Do not upload or sync this content to a server, shared database, analytics pipeline, AI service or public profile.
+- Any future export/backup must be user-initiated, clearly explained and under the user's control. No silent transmission. Explain that clearing app/browser data, resetting/uninstalling or losing the device may permanently remove locally stored information; do not claim cloud recovery or cross-device sync.
+- Tank names and notes may contain personal information; treat them as private local content and do not expose them to other users or admins.
+- Beginner and advanced detail must coexist: simple explanation first, expandable technical detail for enthusiasts. Users choose how much to enter and how deeply to read.
