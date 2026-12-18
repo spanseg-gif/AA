@@ -40,13 +40,15 @@ Core principles:
 
 ### 3.1 Homepage — exact five primary selections
 
-The homepage's five primary selections are:
+The homepage's five primary selections are exactly:
 
-1. **Fish**
-2. **Shrimp**
-3. **Plants**
-4. **Snails**
-5. **Chemistry**
+1. **Fresh Water**
+2. **Marine Water**
+3. **Brackish Water**
+4. **Chemistry**
+5. **Food**
+
+Selecting a water environment opens its applicable organism categories, followed by subcategories. Organism categories are not additional homepage selections. Show species only under environments for which suitability has been researched and verified. One canonical organism record may appear in multiple verified views without duplication.
 
 Do not add Marketplace/Shop to the homepage while it is inactive. **Beginner Setups belongs under My Aquarium**, not as a sixth homepage selection.
 
@@ -64,7 +66,7 @@ Homepage design direction previously accepted: visual, photography-led, organise
 
 ### 3.3 Homepage and navigation acceptance
 
-- The five primary selections are exactly Fish, Shrimp, Plants, Snails and Chemistry.
+- The five primary selections are exactly Fresh Water, Marine Water, Brackish Water, Chemistry and Food.
 - Beginner Setups is located within My Aquarium.
 - Marketplace has no public trace when inactive.
 - Navigation works on common mobile screen sizes and desktop.
@@ -854,9 +856,9 @@ The original **Master Change Register v1.20 (17 December 2026)** is preserved ve
 
 Detailed requirements from v1.20 remain in force unless explicitly superseded, including the Fish → Freshwater/Saltwater/Brackish hierarchy; Crustaceans → Shrimp/Crayfish/Crabs/Other Crustaceans; tank footprint and adult-size suitability; the full beginner setup sequence; species profile and image-rights standards; catalogue-first AI search; source provenance and five-batch reconciliation; public and tank-specific compatibility; My Aquarium plants, water/additive history and tank calculator; observation-led Fault Finding; food/nutrition; Marketplace seller/listing/WhatsApp/AA Inbox and supplier-upload safeguards; subscriptions/no-commission direction; account recovery, admin audit and privacy; and Base44 migration/testing controls.
 
-### 27.1 Reconciled category decision
+### 27.1 Reconciled category decision — superseded by latest user instruction
 
-The five current homepage primary selections remain exactly **Fish, Shrimp, Plants, Snails and Chemistry**. The original Crustaceans requirement is retained as the broader catalogue structure behind the Shrimp entry: **Crustaceans → Shrimp, Crayfish, Crabs, Other Crustaceans**. Do not add Crustaceans as a sixth homepage selection.
+The current homepage primary selections are exactly **Fresh Water, Marine Water, Brackish Water, Chemistry and Food**. This explicitly supersedes the older five-selection arrangement recorded earlier in this register and in historical register v1.20. The historical source remains archived unchanged. Each water type opens organism categories and then subcategories; Chemistry and Food are separate selections. My Aquarium, Fault Finding, AI Search and Compatibility Checker remain global/navigation tools rather than homepage category tiles.
 
 ### 27.2 Water-type and marine coverage
 
@@ -868,7 +870,7 @@ Release catalogue readiness is a finite, testable gate for the agreed release sc
 
 ### 27.4 GitHub build checkpoint — 18 December 2026
 
-The GitHub implementation now has a first navigation foundation: five homepage selections, global My Aquarium and Fault Finding entries, water-type-first Fish navigation, water-type navigation for Plants and Snails, the wider Crustaceans grouping behind Shrimp, Chemistry topic navigation and Marine coral/anemone group coverage. AI Search has a dedicated entry point but is not connected to catalogue or external research services.
+The GitHub implementation now has a first water-type-first navigation foundation: five homepage selections (Fresh Water, Marine Water, Brackish Water, Chemistry and Food), organism categories and subcategories within each water environment, global My Aquarium, Fault Finding, AI Search and Compatibility Checker entry points. The public Compatibility Checker is a requirement/interface shell only; no compatibility engine is connected. The personalised checker remains required inside each individual tank.
 
 This checkpoint is **not** a claim of completed product functionality. Species records, persistent aquarium data, chemistry explanations, live AI search, compatibility logic, Fault Finding engine, authentication, backend access control and production security remain outstanding and must be implemented and tested.
 
