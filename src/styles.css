@@ -250,3 +250,23 @@
   .treatment-tab{padding:10px 8px;font-size:13px}
   .treatment-example-grid{grid-template-columns:1fr}
 }
+
+
+/* My Tank navigation tools and beginner setup guide */
+.tank-tools-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:18px 0}
+.tank-tool-card{display:flex;flex-direction:column;align-items:flex-start;gap:9px;text-align:left;padding:17px;border:1px solid #d7e4ee;border-radius:13px;background:#f7fafc;color:#173b5e;cursor:pointer;min-width:0}
+.tank-tool-card>svg{color:#078b9a}
+.tank-tool-card strong{font-size:16px;line-height:1.35}
+.tank-tool-card span{font-size:14px;line-height:1.6;color:#526b80;flex:1}
+.tank-tool-card b{display:flex;align-items:center;gap:4px;color:#087d91;font-size:13px}
+.tank-tool-card:hover{border-color:#078b9a;background:#f0fafb}
+.beginner-tank-page .selection-block{padding:clamp(16px,3vw,26px)}
+.beginner-tank-page h2{font-size:clamp(22px,2.5vw,29px);line-height:1.25;color:#173b5e}
+.beginner-tank-page .chemistry-readable{font-size:15px;line-height:1.75;color:#425b70}
+.beginner-step-list{display:flex;flex-direction:column;gap:12px;margin:20px 0}
+.beginner-step-list article{display:grid;grid-template-columns:48px minmax(0,1fr);gap:14px;padding:17px;border:1px solid #d9e5ed;border-radius:13px;background:#fbfcfe}
+.beginner-step-list article>b{display:flex;align-items:center;justify-content:center;width:42px;height:42px;border-radius:12px;background:#e5f4f5;color:#087d91;font-size:14px;font-weight:800}
+.beginner-step-list article h3{font-size:17px;line-height:1.35;color:#173b5e;margin:0 0 7px}
+.beginner-step-list article p,.beginner-step-list article span{font-size:14px;line-height:1.7;color:#4a6276;margin:0 0 7px}
+.beginner-step-list article strong{display:block;font-size:13px;color:#087d91;margin:7px 0 3px}
+@media(max-width:760px){.tank-tools-grid{grid-template-columns:1fr}.beginner-step-list article{grid-template-columns:38px minmax(0,1fr);gap:10px;padding:13px}.beginner-step-list article>b{width:36px;height:36px}}
