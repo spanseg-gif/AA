@@ -348,3 +348,17 @@
  .topic-explainer{padding:13px}
  .topic-explainer p{font-size:12px;line-height:1.7}
 }
+
+
+.chemistry-reference-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:16px}
+.chemistry-reference-grid article{min-width:0;padding:14px;border:1px solid #e1ebe4;border-radius:10px;background:#fbfdfb}
+.chemistry-reference-grid strong{display:block;color:#285247;font:750 12px Manrope;line-height:1.4;margin-bottom:6px}
+.chemistry-reference-grid p{font-size:11px;line-height:1.65;color:#71877d;margin:0;overflow-wrap:anywhere}
+.fault-report-list{margin-top:18px;padding:15px;border:1px solid #e1ebe4;border-radius:10px;background:#f8fbf9}
+.fault-report-list h3{font:750 14px Manrope;color:#285247;margin:0 0 10px}
+.fault-report-list article{padding:10px 0;border-top:1px solid #e6eee8}
+.fault-report-list article strong{font-size:11px;color:#355e50}
+.fault-report-list article p{font-size:12px;color:#58776a;margin:5px 0}
+.fault-report-list article small{font-size:10px;color:#82978d}
+@media(max-width:760px){.chemistry-reference-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.chemistry-reference-grid{grid-template-columns:1fr}.chemistry-reference-grid article{padding:12px}}
