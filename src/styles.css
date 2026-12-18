@@ -521,3 +521,65 @@
 .add-inhabitant-check input{width:100%;min-height:42px;padding:9px 10px;border:1px solid #dce8e1;border-radius:8px;background:#fbfdfb;color:#234840}
 .add-inhabitant-check button{min-height:42px}
 @media(max-width:640px){.tank-detail-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.add-inhabitant-check{grid-template-columns:1fr}.add-inhabitant-check button{width:100%}}
+
+
+/* Home refresh: real aquarium photography, with a left-to-right readability fade. */
+.welcome{
+  min-height:350px;
+  background-image:linear-gradient(90deg,rgba(7,39,43,.98) 0%,rgba(7,39,43,.91) 35%,rgba(7,39,43,.55) 61%,rgba(7,39,43,.08) 100%),url("https://images.unsplash.com/photo-1781695125669-b21426a2bdf3?auto=format&fit=crop&w=1800&q=85");
+  background-size:cover;
+  background-position:center 55%;
+}
+.welcome-copy{max-width:510px}
+.welcome-slogan{display:block;color:#b9e4d0;font-size:12px;letter-spacing:1.2px;font-weight:700;margin:0 0 20px}
+.home-water-section{margin-top:30px}
+.home-world-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
+.home-world-card{
+  position:relative;isolation:isolate;display:block;min-height:230px;padding:0;overflow:hidden;
+  border:0;border-radius:15px;background:#123d43;text-align:left;color:#fff;cursor:pointer;
+  box-shadow:0 8px 24px rgba(15,47,44,.10);transition:transform .2s,box-shadow .2s;
+}
+.home-world-card:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(15,47,44,.18)}
+.home-world-card>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .35s}
+.home-world-card:hover>img{transform:scale(1.045)}
+.home-world-shade{position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(5,31,37,.88) 0%,rgba(5,31,37,.55) 54%,rgba(5,31,37,.10) 100%),linear-gradient(0deg,rgba(4,24,30,.48),transparent 70%)}
+.home-world-copy{position:absolute;left:18px;right:34px;bottom:19px;display:flex;flex-direction:column;gap:6px}
+.home-world-copy small{font-size:8px;letter-spacing:1.1px;font-weight:800;color:#c4e9d8}
+.home-world-copy strong{font:800 22px Manrope,sans-serif;letter-spacing:-.5px}
+.home-world-copy>span{font-size:11px;line-height:1.45;color:#e2f0ea;max-width:230px}
+.home-world-arrow{position:absolute;right:15px;bottom:19px;color:#d6f2e4}
+.home-tools-section{margin-top:29px}
+.home-tools-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.home-tool-card{display:flex;align-items:center;gap:14px;min-height:82px;padding:15px 17px;border:1px solid #e0ebe5;border-radius:13px;background:linear-gradient(110deg,#edf5ef,#fff);color:#214341;text-align:left;cursor:pointer}
+.home-tool-card>span:nth-child(2){display:flex;flex-direction:column;gap:4px;flex:1}
+.home-tool-card strong{font:750 14px Manrope,sans-serif}
+.home-tool-card small{font-size:10px;line-height:1.5;color:#728984}
+.home-tool-icon{height:43px;width:43px;flex:0 0 43px;border-radius:12px;display:grid;place-items:center;background:#d9ece1;color:#287b68}
+.food-tool .home-tool-icon{background:#f4e9d8;color:#a56f36}
+.home-tool-card>svg{color:#8aa69a}
+.home-aquarium-promo{margin-top:15px}
+.home-photo-credit{margin:12px 2px 0;color:#9aaba5;font-size:9px;line-height:1.5}
+@media(max-width:900px){
+  .home-world-grid{gap:11px}
+  .home-world-card{min-height:205px}
+  .home-world-copy{left:14px;bottom:15px}
+  .home-world-copy strong{font-size:19px}
+}
+@media(max-width:640px){
+  .welcome{min-height:330px;padding:27px 22px;justify-content:flex-start;background-image:linear-gradient(90deg,rgba(5,34,39,.96) 0%,rgba(5,34,39,.84) 48%,rgba(5,34,39,.25) 100%),url("https://images.unsplash.com/photo-1781695125669-b21426a2bdf3?auto=format&fit=crop&w=1100&q=80");background-position:58% center}
+  .welcome-copy{max-width:88%}
+  .welcome h1{font-size:34px;line-height:1.1}
+  .welcome p{max-width:265px}
+  .welcome-slogan{margin:0 0 18px;font-size:10px}
+  .home-water-section{margin-top:24px}
+  .home-world-grid{grid-template-columns:1fr;gap:10px}
+  .home-world-card{min-height:175px}
+  .home-world-copy{left:17px;bottom:15px}
+  .home-world-copy strong{font-size:21px}
+  .home-world-copy>span{max-width:245px}
+  .home-tools-section{margin-top:24px}
+  .home-tools-grid{grid-template-columns:1fr;gap:9px}
+  .home-tool-card{min-height:72px;padding:12px}
+  .home-aquarium-promo{margin-top:12px}
+  .home-photo-credit{font-size:8px}
+}
