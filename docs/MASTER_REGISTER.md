@@ -871,3 +871,8 @@ Release catalogue readiness is a finite, testable gate for the agreed release sc
 The GitHub implementation now has a first navigation foundation: five homepage selections, global My Aquarium and Fault Finding entries, water-type-first Fish navigation, water-type navigation for Plants and Snails, the wider Crustaceans grouping behind Shrimp, Chemistry topic navigation and Marine coral/anemone group coverage. AI Search has a dedicated entry point but is not connected to catalogue or external research services.
 
 This checkpoint is **not** a claim of completed product functionality. Species records, persistent aquarium data, chemistry explanations, live AI search, compatibility logic, Fault Finding engine, authentication, backend access control and production security remain outstanding and must be implemented and tested.
+
+
+### 27.5 Build verification evidence — 18 December 2026
+
+GitHub Actions workflow `Build and type-check` run #8 completed successfully for commit `f175d94e47deb67b31a18c765dfbd61c762205a1`. Dependency installation and `npm run build` (TypeScript build plus Vite production build) passed. This verifies compilation and bundling only; it does not prove browser interaction, content accuracy, data persistence, security or accessibility.
