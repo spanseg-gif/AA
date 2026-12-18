@@ -98,3 +98,22 @@ A checkbox moves to verified only after implementation, execution of its accepta
 - Added grouped candidate queues covering livebearers, characins, rasboras, danios/barbs, labyrinth fish, South American and African cichlids, catfish/loaches, rainbowfish/killifish, specialist fish and temperate fish.
 - Added a standard evidence dossier checklist and source log requirements for taxonomy, identification images/licensing, husbandry, compatibility, health, breeding, conservation, South African legality, invasive risk and sourcing.
 - Status: register created; candidate names are not yet all taxonomically verified or researched. Priority batch 01 is the next research task.
+
+
+## 18 December 2026 — User review of live preview
+
+The user reviewed six Library images of the live GitHub preview and identified blocking gaps. Full requirements and acceptance checks are recorded in `docs/PREVIEW_REVIEW_2026-12-18.md`.
+
+Quick corrections committed:
+- Added a compact emblem-only SVG asset and changed the small header mark to use it rather than shrinking the complete wordmark into a tiny square.
+- Removed the nitrogen-cycle/fishless-cycling section from the Chemistry page. The setup/cycling journey remains under My Tank → Beginner Tank.
+- Added a dedicated Livebearers list. Guppy and Platy appear as separate entries; Molly appears as its own research-pending entry and is explicitly not treated as a guppy variety. Brackish suitability is not implied by the freshwater preview records.
+
+Still outstanding and not claimed as fixed:
+- My Aquarium requires a complete multi-tank workspace with independent tank tabs/details, dimensions (L × W × H), all inhabitant groups, plants, equipment, readings, additives, history and tank-specific compatibility.
+- Fault Finding still needs a guided observation/timeline workflow and evidence-backed diagnostic logic.
+- Chemistry layout/card-label clipping needs visual/device QA and correction.
+- The wider logo/brand treatment needs user review; the compact header emblem is only a first correction.
+- No production backend, account sync or secure cloud persistence is implemented. Existing tank preview data remains local to the browser.
+
+Build and deployment status for these commits must be verified from GitHub Actions before claiming the updated live preview is ready.
