@@ -3,10 +3,12 @@
 This register lists every required user-facing and admin page. A page is not complete until its route, permissions, content, responsive behaviour and acceptance tests pass.
 
 ## Global navigation rules
-- Homepage primary selections must be exactly: **Fish, Shrimp, Plants, Snails, Chemistry**.
+- Homepage primary selections must be exactly: **Fresh Water, Marine Water, Brackish Water, Chemistry, Food**.
+- Selecting a water environment opens its applicable organism categories, then subcategories; show only evidence-verified species under each environment.
 - My Aquarium is a core area accessible from global navigation, but is not a sixth homepage category tile.
 - Beginner Setups is located under My Aquarium.
-- AI Search is accessible without adding clutter to the five homepage selections.
+- AI Search and the public Compatibility Checker are accessible from global navigation without changing the five homepage selections.
+- The general Compatibility Checker is usable without My Aquarium; each individual tank also has its own personalised compatibility checker.
 - Fault Finding / Problem Solver is reachable from relevant species, plant, chemistry and tank areas.
 - Marketplace is entirely hidden and inaccessible to ordinary users while its feature flag is OFF.
 - No dead buttons, misleading empty tabs, placeholder Marketplace content or public draft profiles.
@@ -44,6 +46,7 @@ This register lists every required user-facing and admin page. A page is not com
 | P-027 | Beginner Setups | Step-by-step planning, equipment, cycling, stocking and maintenance guide, under My Aquarium. | REQUIRED |
 | P-028 | Food directory | Food kinds, species diet links, feeding guidance and South African product directory. | REQUIRED |
 | P-029 | Compatibility (public) | General species-pair checker with explanatory mechanisms; usable without an account. | REQUIRED |
+| P-038 | Compatibility Checker (global entry) | Select two or more organisms and explain risks from aggression, fin-nipping, predation, competition, territory, tank footprint, water requirements, group size, age/sex, breeding and individual variation. | REQUIRED — SHELL ONLY IN GITHUB |
 | P-030 | Learning / glossary | Beginner-first learning with expandable moderate/advanced detail. | REQUIRED |
 | P-031 | Account / settings | Profile, privacy, recovery and account controls. | REQUIRED |
 | P-032 | Admin catalogue | Candidate/profile distinction, taxonomy, aliases, research and publication workflow. | REQUIRED |
@@ -95,12 +98,13 @@ P-037 remains open until the user's longer original page description is supplied
 
 ## GitHub navigation foundation — current implementation checkpoint
 
-The first GitHub app shell now exposes the five agreed homepage selections and keeps My Aquarium and Fault Finding in global navigation. The following remain requirements, not completed content:
-- Fish begins with Freshwater, Saltwater/Marine and Brackish.
-- Shrimp opens the broader Crustaceans grouping: Shrimp, Crayfish, Crabs and Other Crustaceans.
-- Plants and Snails begin with water-type selection and must show only evidenced suitable records.
-- Marine water content includes Soft, LPS, SPS and other validated corals, with anemones as a separate organism group.
-- Chemistry exposes water environments and parameter topics.
+The GitHub app shell now exposes exactly five homepage selections: Fresh Water, Marine Water, Brackish Water, Chemistry and Food. Each water environment opens its relevant organism categories and then subcategories. This is a navigation foundation only; the following remain requirements, not completed content:
+- Freshwater includes relevant fish, shrimp, crayfish/other crustaceans, snails, aquatic plants and other freshwater invertebrates.
+- Brackish includes only species and plants with evidenced tolerance, including salinity and life-stage caveats.
+- Marine includes fish, crustaceans, molluscs, Soft/LPS/SPS/other corals, separate anemones, marine algae/plants and other invertebrates.
+- Chemistry and Food are separate homepage selections.
+- General compatibility is accessible publicly without My Aquarium; a separate personalised checker belongs inside each tank.
+- Species suitability must be researched and verified; taxonomy labels do not prove suitability.
 - AI Search is reachable from the header, but live catalogue and external research connections are not implemented.
 - My Aquarium is not a sixth homepage tile; Beginner Setups belongs inside it.
 
