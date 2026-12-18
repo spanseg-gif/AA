@@ -11,6 +11,9 @@
 - Marketplace must be completely hidden and inaccessible to ordinary users until deliberately activated.
 - Plants and snails tabs were reported empty and are known work items.
 - Mobile-first compact navigation is preferred.
+- The homepage has exactly five primary selections: Fresh Water, Marine Water, Brackish Water, Chemistry and Food.
+- Water type is the first level of organism discovery; selecting it reveals organism categories, then subcategories.
+- The public Compatibility Checker is globally accessible and usable without My Aquarium; a separate personalised checker belongs inside each tank.
 
 ## Current technical choices
 - React + TypeScript + Vite for the first GitHub client scaffold.
