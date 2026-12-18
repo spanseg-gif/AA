@@ -29,11 +29,11 @@
 
 ## Implemented but not yet verified
 - [ ] Browser test of all navigation paths and mobile layouts.
-- [ ] TypeScript/Vite build result from GitHub Actions.
+- [x] TypeScript/Vite build passed in GitHub Actions on commit `f175d94e47deb67b31a18c765dfbd61c762205a1` (run #8; 18 December 2026).
 - [ ] Accessibility and keyboard navigation checks.
 - [ ] Direct-route and browser-history behaviour.
 
-The GitHub Actions workflow file exists, but no workflow run result was returned at this checkpoint. Do not report the build as passing until a run is inspected.
+GitHub Actions run #8 completed successfully: dependency installation and `npm run build` (TypeScript project build + Vite production build) both passed. Browser interaction, responsive layout and accessibility still require separate testing.
 
 ## Not yet implemented
 - Species/coral/anemone/plant/snail catalogue records connected to the UI.
