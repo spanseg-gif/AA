@@ -583,3 +583,18 @@
   .home-aquarium-promo{margin-top:12px}
   .home-photo-credit{font-size:8px}
 }
+
+
+/* Keep the approved emblem clearly visible in the header, not as a second logo panel below it. */
+.topbar{min-height:76px}
+.brand{gap:12px}
+.brand-mark{width:50px;height:50px;flex:0 0 50px;border-radius:13px;background:#fff;border:1px solid #d8e6eb;box-shadow:0 3px 10px rgba(16,43,78,.08);padding:2px}
+.brand-mark img{width:100%;height:100%;object-fit:contain;object-position:center}
+.brand strong{font-size:18px;letter-spacing:-.45px;color:#102b4e}
+.brand small{font-size:9px;letter-spacing:1.15px;color:#087f91;margin-top:3px}
+@media(max-width:640px){
+  .topbar{height:62px;min-height:62px}
+  .brand-mark{width:42px;height:42px;flex-basis:42px}
+  .brand strong{font-size:14px}
+  .brand small{font-size:7.5px;letter-spacing:.55px}
+}
