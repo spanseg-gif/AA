@@ -1,0 +1,31 @@
+# Decisions and Open Questions
+
+## Confirmed product decisions
+- Aquarium Adventures is a whole-aquarium project, not a shrimp-only product.
+- Android / Google Play is first; iPhone follows later.
+- Base44 remains the existing application and must not be discarded while the GitHub track is built.
+- Common names are the primary labels; scientific names, synonyms and spelling variants must still resolve correctly.
+- Research candidates, FishProfile records and completed/published profiles must be counted separately.
+- The general compatibility checker must work without a My Aquarium account and explain its reasoning.
+- The personalised checker must consider the user's actual aquarium context.
+- Marketplace must be completely hidden and inaccessible to ordinary users until deliberately activated.
+- Plants and snails tabs were reported empty and are known work items.
+- Mobile-first compact navigation is preferred.
+
+## Current technical choices
+- React + TypeScript + Vite for the first GitHub client scaffold.
+- These choices do not settle the final backend, database or native packaging.
+
+## Open decisions requiring evidence or user approval
+1. **Backend:** Can Base44 remain the backend/API for the GitHub client, or should a separate backend be introduced? Inspect Base44 export/API/auth options first.
+2. **Database:** Evaluate existing Base44 schema and migration needs before selecting a replacement. Supabase is only a candidate.
+3. **Authentication:** Determine whether existing Base44 accounts can be retained and securely shared across clients.
+4. **Mobile packaging:** Compare PWA and Capacitor/native Android requirements, push notifications, camera/photo workflows and offline needs.
+5. **Offline access:** Decide what species content and aquarium data should be available without a network.
+6. **Species data licence:** Confirm rights and attribution requirements for each data and image source.
+7. **Catalogue scope:** Define initial launch coverage and content review standards without losing the larger research backlog.
+8. **Compatibility evidence model:** Agree risk categories and how uncertainty/conflicting studies are displayed.
+9. **Marketplace activation:** Define authorised roles, backend enforcement and release approval.
+10. **Brand assets:** Confirm which existing Base44 assets can be reused and their source files/licences.
+
+No irreversible migration or production cutover should occur until the relevant decisions are documented and approved.
