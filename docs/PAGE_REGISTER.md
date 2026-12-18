@@ -91,3 +91,17 @@ Research is continuous and must never be marked finally complete. Track release-
 ## Additional page request
 
 P-037 remains open until the user's longer original page description is supplied and translated into an exact page specification. Do not close it or assume the description is covered by another page.
+
+
+## GitHub navigation foundation — current implementation checkpoint
+
+The first GitHub app shell now exposes the five agreed homepage selections and keeps My Aquarium and Fault Finding in global navigation. The following remain requirements, not completed content:
+- Fish begins with Freshwater, Saltwater/Marine and Brackish.
+- Shrimp opens the broader Crustaceans grouping: Shrimp, Crayfish, Crabs and Other Crustaceans.
+- Plants and Snails begin with water-type selection and must show only evidenced suitable records.
+- Marine water content includes Soft, LPS, SPS and other validated corals, with anemones as a separate organism group.
+- Chemistry exposes water environments and parameter topics.
+- AI Search is reachable from the header, but live catalogue and external research connections are not implemented.
+- My Aquarium is not a sixth homepage tile; Beginner Setups belongs inside it.
+
+P-037 remains OPEN until the separately requested page's exact original description is recovered. Do not infer its content from the original v1.20 register.
