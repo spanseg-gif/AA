@@ -4,9 +4,13 @@ import {
   ChevronRight, Droplets, Menu, X, Sparkles, FlaskConical,
   AlertCircle, ArrowLeft, Sprout, Layers3,
 } from 'lucide-react';
+import {
+  CHEMISTRY_TOPICS, CRUSTACEAN_GROUPS, FISH_GROUPS, MARINE_ORGANISMS,
+  PLANT_GROUPS_BY_WATER, SNAIL_GROUPS_BY_WATER, WATER_TYPE_LABELS,
+  WATER_TYPES, type WaterType,
+} from './domain/taxonomy';
 
 type Page = 'Home' | 'Fish' | 'Shrimp' | 'Plants' | 'Snails' | 'Chemistry' | 'AI Search' | 'My Aquarium' | 'Fault Finding';
-type WaterType = 'Freshwater' | 'Brackish' | 'Marine';
 const primaryPages: { name: Page; icon: typeof Fish; description: string }[] = [
   { name: 'Fish', icon: Fish, description: 'Explore freshwater, brackish and marine fish.' },
   { name: 'Shrimp', icon: Shrimp, description: 'Explore shrimp and the wider crustacean directory.' },
@@ -14,15 +18,7 @@ const primaryPages: { name: Page; icon: typeof Fish; description: string }[] = [
   { name: 'Snails', icon: Shell, description: 'Explore freshwater, brackish and marine snails.' },
   { name: 'Chemistry', icon: FlaskConical, description: 'Understand water types, tests and aquarium chemistry.' },
 ];
-const waterTypes: WaterType[] = ['Freshwater', 'Brackish', 'Marine'];
-const fishGroups: Record<WaterType, string[]> = {
-  Freshwater: ['Catfish', 'Cichlids', 'Livebearers', 'Tetras', 'Barbs', 'Gouramis', 'Bettas', 'Rasboras', 'Loaches', 'Puffers', 'Goldfish', 'Other freshwater fish'],
-  Brackish: ['Livebearers', 'Gobies', 'Puffers', 'Archerfish', 'Other brackish fish'],
-  Marine: ['Reef fish', 'Damselfish', 'Clownfish', 'Tangs and surgeonfish', 'Wrasses', 'Gobies', 'Other marine fish'],
-};
-const crustaceanGroups = ['Shrimp', 'Crayfish', 'Crabs', 'Other crustaceans'];
-const marineOrganisms = ['Marine fish', 'Shrimp and other crustaceans', 'Snails and other molluscs', 'Soft corals', 'LPS corals', 'SPS corals', 'Other validated coral groups', 'Anemones (separate from corals)', 'Marine algae and plants', 'Other marine invertebrates'];
-const chemistryTopics = ['pH', 'Ammonia', 'Nitrite', 'Nitrate', 'GH', 'KH / Alkalinity', 'Chlorine and chloramine', 'Temperature', 'Dissolved oxygen', 'Salinity / specific gravity', 'TDS / conductivity', 'Phosphate', 'Calcium and magnesium', 'CO₂'];
+const waterTypes = WATER_TYPES;
 
 function App() {
   const [active, setActive] = useState<Page>('Home');
@@ -43,9 +39,9 @@ function App() {
     setSelectedGroup(null);
   };
   const currentGroups = useMemo(() => {
-    if (active === 'Fish' && waterType) return fishGroups[waterType];
-    if (active === 'Plants' && waterType) return waterType === 'Marine' ? ['Macroalgae', 'Seagrasses and other validated marine plants'] : ['Rhizome plants', 'Rosette plants', 'Stem plants', 'Floating plants', 'Mosses', 'Carpeting plants', 'Bulb and tuber plants', 'Other validated aquatic plants'];
-    if (active === 'Snails' && waterType) return waterType === 'Marine' ? ['Nerites and other marine gastropods', 'Other marine snails and molluscs'] : ['Nerite-type snails', 'Mystery / apple snails', 'Rabbit snails', 'Ramshorn snails', 'Bladder and pond snails', 'Malaysian trumpet snails', 'Other validated snails'];
+    if (active === 'Fish' && waterType) return FISH_GROUPS[waterType];
+    if (active === 'Plants' && waterType) return PLANT_GROUPS_BY_WATER[waterType];
+    if (active === 'Snails' && waterType) return SNAIL_GROUPS_BY_WATER[waterType];
     return [];
   }, [active, waterType]);
 
@@ -137,7 +133,7 @@ function App() {
                   <h2>Choose water type</h2>
                   <p>Only organisms with researched suitability should appear in each water-type view.</p>
                   <div className="water-grid">
-                    {waterTypes.map(type => <button className="water-card" key={type} onClick={() => chooseWaterType(type)}><span><Droplets size={19} /></span><strong>{type === 'Marine' ? 'Marine / Saltwater' : type}</strong><ChevronRight size={17} /></button>)}
+                    {waterTypes.map(type => <button className="water-card" key={type} onClick={() => chooseWaterType(type)}><span><Droplets size={19} /></span><strong>{WATER_TYPE_LABELS[type]}</strong><ChevronRight size={17} /></button>)}
                   </div>
                 </div>
               )}
@@ -146,7 +142,7 @@ function App() {
                 <div className="selection-block">
                   <h2>Crustacean groups</h2>
                   <p>The homepage entry is Shrimp; the catalogue structure retains the broader Crustaceans scope.</p>
-                  <div className="group-grid">{crustaceanGroups.map(group => <button className={`group-chip ${selectedGroup === group ? 'active' : ''}`} key={group} onClick={() => setSelectedGroup(group)}>{group}<ChevronRight size={15} /></button>)}</div>
+                  <div className="group-grid">{CRUSTACEAN_GROUPS.map(group => <button className={`group-chip ${selectedGroup === group ? 'active' : ''}`} key={group} onClick={() => setSelectedGroup(group)}>{group}<ChevronRight size={15} /></button>)}</div>
                   <div className="cross-note"><Layers3 size={17} /> Each record will also carry its verified water-type classification.</div>
                   {selectedGroup && <div className="empty-state compact-empty"><span className="empty-icon"><BookOpen size={24} /></span><h2>{selectedGroup}</h2><p>Category structure only. Verified records and research status will be connected after the catalogue data layer is built.</p></div>}
                 </div>
@@ -154,7 +150,7 @@ function App() {
 
               {isWaterDirectory && waterType && (
                 <div className="selection-block">
-                  <div className="selection-title"><div><h2>{waterType === 'Marine' ? 'Marine / Saltwater' : waterType}</h2><p>Directory groups for this environment</p></div><button className="text-button" onClick={() => setWaterType(null)}>Change water type</button></div>
+                  <div className="selection-title"><div><h2>{WATER_TYPE_LABELS[waterType]}</h2><p>Directory groups for this environment</p></div><button className="text-button" onClick={() => setWaterType(null)}>Change water type</button></div>
                   <div className="group-grid">{filteredGroups.map(group => <button className={`group-chip ${selectedGroup === group ? 'active' : ''}`} key={group} onClick={() => setSelectedGroup(group)}>{group}<ChevronRight size={15} /></button>)}</div>
                   {waterType === 'Marine' && active === 'Plants' && <p className="cross-note"><Sprout size={17} /> Marine algae and seagrasses are distinguished from freshwater aquatic plants.</p>}
                   {selectedGroup && <div className="empty-state compact-empty"><span className="empty-icon"><BookOpen size={24} /></span><h2>{selectedGroup}</h2><p>This group is part of the directory structure. Verified profiles and research status will be connected after the catalogue data layer is built.</p></div>}
@@ -166,12 +162,12 @@ function App() {
                   <div className="selection-block">
                     <h2>Water environments</h2>
                     <div className="water-grid">{waterTypes.map(type => <button className="water-card" key={type} onClick={() => chooseWaterType(type)}><span><Droplets size={19} /></span><strong>{type === 'Marine' ? 'Marine / Saltwater' : type}</strong><ChevronRight size={17} /></button>)}</div>
-                    {waterType === 'Marine' && <div className="marine-list"><h3>Marine organism directory</h3><p>Marine content includes these groups. Anemones are not classified as corals.</p><div className="group-grid">{marineOrganisms.map(item => <span className="group-chip static-chip" key={item}>{item}</span>)}</div></div>}
+                    {waterType === 'Marine' && <div className="marine-list"><h3>Marine organism directory</h3><p>Marine content includes these groups. Anemones are not classified as corals.</p><div className="group-grid">{MARINE_ORGANISMS.map(item => <span className="group-chip static-chip" key={item}>{item}</span>)}</div></div>}
                   </div>
                   <div className="selection-block">
                     <h2>Water chemistry topics</h2>
-                    <div className="topic-grid">{chemistryTopics.map(topic => <button className="topic-chip" key={topic} onClick={() => setSelectedGroup(topic)}>{topic}</button>)}</div>
-                    {selectedGroup && chemistryTopics.includes(selectedGroup) && <div className="empty-state compact-empty"><span className="empty-icon"><FlaskConical size={24} /></span><h2>{selectedGroup}</h2><p>Topic structure reserved for evidence-based explanations, test interpretation, interactions, safe actions and source references.</p></div>}
+                    <div className="topic-grid">{CHEMISTRY_TOPICS.map(topic => <button className="topic-chip" key={topic} onClick={() => setSelectedGroup(topic)}>{topic}</button>)}</div>
+                    {selectedGroup && CHEMISTRY_TOPICS.includes(selectedGroup) && <div className="empty-state compact-empty"><span className="empty-icon"><FlaskConical size={24} /></span><h2>{selectedGroup}</h2><p>Topic structure reserved for evidence-based explanations, test interpretation, interactions, safe actions and source references.</p></div>}
                   </div>
                 </>
               )}
