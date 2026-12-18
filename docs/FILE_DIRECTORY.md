@@ -14,7 +14,7 @@ AA/
 ├── .gitignore
 ├── .env.example
 ├── docs/
-│   ├── MASTER_REGISTER.md
+│   ├── archive/MASTER_CHANGE_REGISTER_v1.20.md\n│   ├── MASTER_REGISTER.md
 │   ├── FILE_DIRECTORY.md
 │   ├── ARCHITECTURE.md
 │   ├── DECISIONS.md
@@ -22,13 +22,13 @@ AA/
 │   ├── ACCEPTANCE_TESTS.md
 │   ├── DATA_DICTIONARY.md
 │   ├── BASE44_AUDIT.md
-│   ├── MIGRATION_PLAN.md
+│   ├── MIGRATION_PLAN.md\n│   ├── IMPLEMENTATION_STATUS.md\n│   ├── RECONCILIATION.md
 │   ├── RESEARCH_STANDARDS.md
 │   ├── SOUTH_AFRICA.md
 │   ├── MARKETPLACE_PLAN.md
 │   └── decisions/
 ├── research/
-│   ├── catalogue/{fish,shrimp,crustaceans,snails,plants}/
+│   ├── catalogue/{fish,shrimp,crustaceans,snails,plants,corals,anemones}/
 │   ├── taxonomy/
 │   ├── compatibility/
 │   ├── chemistry/
