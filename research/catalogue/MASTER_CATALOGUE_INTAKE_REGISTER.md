@@ -124,7 +124,7 @@ Classify each organism into environmental views only when suitability is support
 ## Reconciliation checklist
 
 - [x] Extract and count 466 distinct printed scientific-name labels from Aqua Marindo and QPS source comparison (48 overlap, 303 Aqua-only, 115 QPS-only); this is label extraction, not canonical species reconciliation.
-- [ ] Research and reconcile every candidate label in source order; first six researched/partial lookups are in `supplier/verified-lookup-batch-01.md`, with seven additional candidates in `supplier/verified-lookup-batch-02.md` and seven in `supplier/verified-lookup-batch-03.md`.
+- [ ] Research and reconcile every candidate label in source order; first six researched/partial lookups are in `supplier/verified-lookup-batch-01.md`, with seven additional candidates in `supplier/verified-lookup-batch-02.md` and seven in `supplier/verified-lookup-batch-03.md` and seven in `supplier/verified-lookup-batch-04.md`.
 - [ ] Import every distinct candidate label from Aqua Marindo and QPS source comparison.
 - [ ] Preserve every original supplier row/code/variant in the source-stock register.
 - [ ] Import all AZOO animal and plant candidates, including morphs and cultivar labels.
