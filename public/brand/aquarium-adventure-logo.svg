@@ -1,41 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" role="img" aria-labelledby="title desc">
-<title id="title">Aquarium Adventure — Your Addiction, Our Solution</title>
-<desc id="desc">A navy, blue and teal circular underwater emblem with an AA monogram, a flowing betta fish, bubbles, aquatic plants and waves, above the Aquarium Adventure name and slogan.</desc>
-<defs>
-  <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#102B4E"/><stop offset=".48" stop-color="#087BC2"/><stop offset="1" stop-color="#12B8AC"/></linearGradient>
-  <linearGradient id="water" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#DDFBFF"/><stop offset=".45" stop-color="#55BBD8"/><stop offset="1" stop-color="#073A70"/></linearGradient>
-  <linearGradient id="fish" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#36D8D1"/><stop offset=".5" stop-color="#087BC2"/><stop offset="1" stop-color="#102B4E"/></linearGradient>
-  <linearGradient id="tail" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#13C7BD"/><stop offset=".6" stop-color="#087BC2"/><stop offset="1" stop-color="#FF8756"/></linearGradient>
-  <clipPath id="circle"><circle cx="600" cy="440" r="385"/></clipPath>
-</defs>
-<circle cx="600" cy="440" r="402" fill="url(#rim)"/>
-<circle cx="600" cy="440" r="386" fill="url(#water)" stroke="#D8FAFF" stroke-width="8"/>
-<g clip-path="url(#circle)">
-  <path d="M200 210 Q400 80 600 170 T1000 180 V800 H200Z" fill="#BDF6F6" opacity=".28"/>
-  <path d="M340 80 L470 80 585 355 520 355Z" fill="#102B4E"/>
-  <path d="M545 75 L655 75 500 390 425 390Z" fill="#087BC2"/>
-  <path d="M700 75 L810 75 950 355 865 355Z" fill="#12B8AC"/>
-  <path d="M235 390 Q430 235 590 365 Q760 205 960 385 Q790 320 640 440 Q430 330 235 390Z" fill="#102B4E" opacity=".95"/>
-  <g fill="none" stroke="#DDFBFF" stroke-width="5" opacity=".8"><circle cx="300" cy="330" r="13"/><circle cx="335" cy="285" r="8"/><circle cx="875" cy="300" r="16"/><circle cx="920" cy="360" r="9"/><circle cx="845" cy="245" r="7"/><circle cx="265" cy="420" r="7"/></g>
-  <g fill="#087A68"><path d="M220 750 Q250 620 205 535 Q310 600 275 760Z"/><path d="M265 770 Q290 635 370 590 Q340 700 310 780Z"/><path d="M925 770 Q880 640 940 535 Q990 640 955 780Z"/><path d="M870 780 Q850 665 790 610 Q805 710 835 790Z"/></g>
-  <path d="M250 780 Q420 720 600 790 T960 770" fill="none" stroke="#40D8D0" stroke-width="34" stroke-linecap="round"/>
-  <path d="M210 820 Q430 755 600 830 T990 810" fill="none" stroke="#102B4E" stroke-width="26" stroke-linecap="round"/>
-  <g transform="translate(0 8)">
-    <path d="M650 500 Q820 365 900 440 Q835 485 760 515 Q860 555 900 640 Q795 605 700 565Z" fill="url(#tail)" stroke="#DDFBFF" stroke-width="5"/>
-    <path d="M610 465 Q700 330 780 375 Q730 445 680 480Z" fill="#087BC2"/>
-    <path d="M605 565 Q710 700 800 690 Q740 620 675 550Z" fill="url(#tail)"/>
-    <path d="M380 495 Q455 420 595 445 Q690 465 710 520 Q670 590 560 605 Q440 620 365 555 Q335 530 380 495Z" fill="url(#fish)" stroke="#DDFBFF" stroke-width="5"/>
-    <path d="M370 500 L300 465 Q320 540 370 555Z" fill="#087BC2" stroke="#DDFBFF" stroke-width="4"/>
-    <path d="M445 590 Q490 675 560 685 Q540 620 520 585Z" fill="#12B8AC"/>
-    <path d="M470 445 Q520 390 590 405 Q550 445 505 465Z" fill="#12B8AC"/>
-    <path d="M420 470 Q450 510 430 565" fill="none" stroke="#FF8756" stroke-width="13"/>
-    <circle cx="390" cy="505" r="15" fill="#071D3A" stroke="#DDFBFF" stroke-width="5"/>
-    <g fill="none" stroke="#A5F4EF" stroke-width="4" opacity=".8"><path d="M465 462 Q500 495 470 540"/><path d="M510 452 Q545 490 515 560"/><path d="M555 455 Q585 495 555 565"/></g>
-    <path d="M680 495 Q770 450 845 465 M680 535 Q785 550 865 595" fill="none" stroke="#FF8756" stroke-width="9" stroke-linecap="round"/>
-  </g>
-  <g fill="#E7FFFF" opacity=".8"><circle cx="325" cy="585" r="9"/><circle cx="350" cy="630" r="6"/><circle cx="880" cy="610" r="8"/><circle cx="905" cy="655" r="5"/></g>
-</g>
-<text x="600" y="955" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="76" font-weight="800" letter-spacing="1.5" fill="#102B4E">AQUARIUM <tspan fill="#0FA6A6">ADVENTURE</tspan></text>
-<text x="600" y="1030" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="43" font-style="italic" font-weight="600" fill="#173A60">Your Addiction, Our Solution</text>
-<path d="M255 1080 Q440 1120 600 1080 T945 1080" fill="none" stroke="url(#rim)" stroke-width="12" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 300" role="img" aria-labelledby="t d">
+<title id="t">Aquarium Adventures</title><desc id="d">Aquarium Adventures wordmark with a simple flowing fish emblem and the tagline Explore. Understand. Thrive.</desc>
+<defs><linearGradient id="o" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#23c9b1"/><stop offset="1" stop-color="#087e91"/></linearGradient><linearGradient id="f" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f4d18a"/><stop offset="1" stop-color="#f39a67"/></linearGradient></defs>
+<circle cx="150" cy="150" r="128" fill="#102e43"/><circle cx="150" cy="150" r="113" fill="none" stroke="url(#o)" stroke-width="9"/>
+<path d="M44 173c28 30 65 43 107 37 38-6 70-28 96-59" fill="none" stroke="#39cbb7" stroke-width="9" stroke-linecap="round"/>
+<path d="M65 124c34-36 84-46 127-22 17 10 30 23 42 42-21 3-38 13-51 28-38 37-88 37-127 1 14-9 24-18 33-27-9-9-16-16-24-22z" fill="url(#f)"/><path d="M191 121l47-34-11 57 11 55-47-34" fill="#23bcae"/><circle cx="99" cy="137" r="6" fill="#102e43"/>
+<text x="330" y="139" fill="#102e43" font-family="Manrope,Arial,sans-serif" font-size="83" font-weight="800" letter-spacing="-3">AQUARIUM</text>
+<text x="330" y="224" fill="#0b8e82" font-family="Manrope,Arial,sans-serif" font-size="83" font-weight="800" letter-spacing="-3">ADVENTURES</text>
+<text x="336" y="270" fill="#58766f" font-family="Arial,sans-serif" font-size="22" font-weight="600" letter-spacing="5">EXPLORE. UNDERSTAND. THRIVE.</text>
 </svg>
