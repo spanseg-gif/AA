@@ -24,12 +24,12 @@ export const FOOD_PRODUCT_PREVIEW: AquariumProductPreview[] = [
     category:'Food',purpose:'Sinking algae/vegetable-based wafer with spirulina and chlorella ingredients.',
     suitableFor:'Species-specific herbivorous grazers and suitable omnivores; not a universal bottom-feeder diet.',
     format:'Sinking wafer',
-    imageUrl:'https://aquaatlantis.co.za/wp-content/uploads/2025/10/Hikari-Tropical-Sinking-Wafers-25g.webp',
-    imageSourceUrl:'https://aquaatlantis.co.za/hikari-tropical-algae-wafers-82g/',
+    imageUrl:'https://www.glassandgill.co.za/cdn/shop/files/glass-gill-hikari-mini-algae-wafers-22g.png?v=1793167311&width=370',
+    imageSourceUrl:'https://www.glassandgill.co.za/products/hikari-tropical-mini-algae-wafers-22g',
     imageRights:'Retailer/manufacturer image — permission review required before production reuse',
-    retailer:'Aqua Atlantis',retailerUrl:'https://aquaatlantis.co.za/hikari-tropical-algae-wafers-82g/',
-    evidenceUrl:'https://aquaatlantis.co.za/hikari-tropical-algae-wafers-82g/',
-    evidenceNote:'South African retailer lists the food, ingredients, crude protein/fat/fibre and feeding guidance.',
+    retailer:'Glass & Gill',retailerUrl:'https://www.glassandgill.co.za/products/hikari-tropical-mini-algae-wafers-22g',
+    evidenceUrl:'https://www.glassandgill.co.za/products/hikari-tropical-mini-algae-wafers-22g',
+    evidenceNote:'Product image and listing sourced directly from the South African retailer product page; pack size and Hikari item code are shown there.',
     lastChecked:'2026-12-18',stockStatus:'Listing found; live stock must be checked at retailer'
   },
   {
