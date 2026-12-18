@@ -126,3 +126,12 @@ Build and deployment status for these commits must be verified from GitHub Actio
 - Added responsive candidate-card styling in `src/styles.css`.
 - The seven candidate records are an app-connected discovery layer only. They do not yet have verified image rights, complete care parameters, life-stage data, legal/invasive review or approval for the live species profile system.
 - GitHub Actions build and Pages deployment were triggered by commit `f3c6da97b77d17d480282fa29e25f8b2dd1dcb78`; at the time of this status update both workflows were still queued/pending. Do not claim the live preview has updated until the workflows complete successfully and the deployed page is checked.
+
+
+## 18 December 2026 — Supplier research Batch 05 connected
+- Added `research/catalogue/supplier/verified-lookup-batch-05.md` with seven AZOO-derived fish candidates: Leopard frog pleco (L134), Flash pleco (L204), Gold laser cory (CW010), Mdoka white lips cichlid, Kitumba herring cichlid, Blue neon cichlid and Dewindti cichlid.
+- Added all seven to `src/data/catalogue-research.ts` as research-only candidate records and connected them to the existing Catfish/Cichlids browsing groups.
+- Updated the master catalogue intake register to index Batch 05. Running supplier lookup count: 34 candidates across five batches (Batch 01 contains six; Batches 02–05 contain seven each).
+- Important identity holds: CW010 remains species-unresolved; “Kitumba” may refer to a distinct brilliant-jumbo trade taxon rather than ordinary *Cyprichromis leptosoma*; supplier OCR “Aulonocara dewindti” is only provisionally resolved as *Aulonocranus dewindti* and must be checked against the original image.
+- These are not completed care profiles and are not enabled for compatibility verdicts or stocking advice. No supplier stock, prices, quantities, ordering details or images are exposed.
+- Build and browser verification are pending for the commits that add Batch 05. Do not claim the live preview is updated until GitHub Actions passes and the deployed directory is checked.
