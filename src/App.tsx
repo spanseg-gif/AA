@@ -9,7 +9,9 @@ import {
   WATER_TYPE_CATEGORIES, type WaterType,
 } from './domain/taxonomy';
 
-type Tank = { id: string; name: string; waterType: string; volume: string };
+type TankFish = { id: string; name: string; quantity: number };
+type Tank = { id: string; name: string; waterType: string; volume: string; fish: TankFish[] };
+const DEMO_FISH = ['Guppy','Neon tetra','Betta (Siamese fighting fish)','Platy','Zebra danio','Bronze corydoras'];
 type Page = 'Home' | 'Fresh Water' | 'Marine Water' | 'Brackish Water' | 'Chemistry' | 'Food' | 'AI Search' | 'My Aquarium' | 'Fault Finding' | 'Compatibility Checker';
 const primaryPages: { name: Page; icon: typeof Fish; description: string }[] = [
   { name: 'Fresh Water', icon: Waves, description: 'Explore freshwater fish, crustaceans, snails, plants and other life.' },
@@ -38,6 +40,10 @@ function App() {
   const [tankWaterType, setTankWaterType] = useState('Freshwater');
   const [tankVolume, setTankVolume] = useState('');
   const [tankMessage, setTankMessage] = useState('');
+  const [selectedTankId, setSelectedTankId] = useState('');
+  const [demoFishName, setDemoFishName] = useState(DEMO_FISH[0]);
+  const [demoFishQuantity, setDemoFishQuantity] = useState('1');
+  const [chemistryTopic, setChemistryTopic] = useState('start');
 
   useEffect(() => {
     try {
@@ -64,10 +70,20 @@ function App() {
       setTankMessage('Please enter a name for your tank.');
       return;
     }
-    const next = [...tanks, { id: String(Date.now()) + '-' + Math.random().toString(36).slice(2, 8), name: tankName.trim(), waterType: tankWaterType, volume: tankVolume.trim() }];
+    const next = [...tanks, { id: String(Date.now()) + '-' + Math.random().toString(36).slice(2, 8), name: tankName.trim(), waterType: tankWaterType, volume: tankVolume.trim(), fish: [] }];
     savePreviewTanks(next);
     setTankName('');
     setTankVolume('');
+  };
+
+  const addDemoFish = (tankId: string) => {
+    const quantity = Math.max(1, Math.min(99, Number(demoFishQuantity) || 1));
+    const next = tanks.map(tank => tank.id !== tankId ? tank : { ...tank, fish: [...(tank.fish || []), { id: String(Date.now()) + '-' + Math.random().toString(36).slice(2, 6), name: demoFishName, quantity }] });
+    savePreviewTanks(next);
+  };
+
+  const removeTankFish = (tankId: string, fishId: string) => {
+    savePreviewTanks(tanks.map(tank => tank.id !== tankId ? tank : { ...tank, fish: (tank.fish || []).filter(fish => fish.id !== fishId) }));
   };
 
   const navigate = (page: Page) => {
@@ -95,7 +111,7 @@ function App() {
     Chemistry: 'Learn how water chemistry works across freshwater, brackish and marine systems. Interpret readings in context.',
     Food: 'Explore food categories and feeding guidance linked to the needs of individual species. Product and retailer listings are not connected yet.',
     'AI Search': 'Search by common name, scientific name, synonym, trade name or natural-language question.',
-    'My Aquarium': 'Manage separate aquarium workspaces, inhabitants, water readings and maintenance. Saving data is not connected in this preview.',
+    'My Aquarium': 'Create tanks and test adding demo inhabitants. Preview data is stored locally in this browser only.',
     'Fault Finding': 'Describe symptoms and a timeline. Diagnostic guidance should explain possible causes and uncertainty.',
     'Compatibility Checker': 'Compare two or more organisms and understand the reasons behind compatibility risks. The live evidence engine is not connected yet.',
   };
@@ -215,10 +231,33 @@ function App() {
               )}
 
               {active === 'Chemistry' && (
-                <div className="selection-block">
-                  <h2>Water chemistry topics</h2>
-                  <div className="topic-grid">{CHEMISTRY_TOPICS.map(topic => <button className="topic-chip" key={topic} onClick={() => setSelectedSubcategory(topic)}>{topic}</button>)}</div>
-                  {selectedSubcategory && CHEMISTRY_TOPICS.includes(selectedSubcategory) && <div className="empty-state compact-empty"><span className="empty-icon"><FlaskConical size={24} /></span><h2>{selectedSubcategory}</h2><p>Topic structure reserved for evidence-based explanations, test interpretation, interactions, safe actions and source references.</p></div>}
+                <div className="chemistry-layout">
+                  <div className="selection-block chemistry-start">
+                    <span className="eyebrow">BEGINNER GUIDE</span><h2>Not sure which water treatment to use?</h2>
+                    <p className="chemistry-lead">Start with your water source and test results. Most aquariums do not need a bottle of every chemical. Add products for a clear reason, not just because they are available.</p>
+                    <div className="chemistry-step-grid">
+                      <article><b>1</b><strong>Condition new tap water</strong><span>If your municipal water contains chlorine or chloramine, use an aquarium conditioner labelled for that purpose. Follow its label dose for the volume of new water.</span></article>
+                      <article><b>2</b><strong>Test before treating</strong><span>For a new freshwater tank, prioritise ammonia, nitrite, nitrate and pH tests. Test GH/KH when the species or water source makes hardness important.</span></article>
+                      <article><b>3</b><strong>Cycle the filter</strong><span>A new aquarium needs an established biological filter. Bacteria starters may help, but they do not replace testing or prove that a tank is cycled.</span></article>
+                      <article><b>4</b><strong>Only adjust when needed</strong><span>Do not routinely chase a target pH with pH Up or pH Down. Stability and the species' actual requirements matter; sudden changes can harm fish.</span></article>
+                    </div>
+                    <div className="chemistry-caution"><AlertCircle size={17}/><span><strong>Important:</strong> Never add medication, salt, pH adjusters, ammonia detoxifiers or mineral supplements just as a routine. Identify the problem or measured deficiency first, and check species compatibility.</span></div>
+                  </div>
+                  <div className="selection-block chemistry-topics-panel">
+                    <h2>Learn about a topic</h2>
+                    <div className="topic-grid">{CHEMISTRY_TOPICS.map(topic => <button className={chemistryTopic === topic ? 'topic-chip active' : 'topic-chip'} key={topic} onClick={() => { setChemistryTopic(topic); setSelectedSubcategory(topic); }}>{topic}</button>)}</div>
+                    {chemistryTopic === 'start' ? <p className="topic-help">Choose a topic above for beginner explanations, what to test, what the result means and when a product may be appropriate.</p> : <div className="topic-explainer"><h3>{chemistryTopic}</h3><p>We will build this topic into a step-by-step guide with safe ranges by species and aquarium type, how to test it, common causes of abnormal readings, and when a treatment is actually appropriate. Exact dosing must always follow the selected product's label.</p></div>}
+                  </div>
+                  <div className="selection-block chemistry-brands">
+                    <h2>Brands with South African availability evidence</h2>
+                    <p>These are examples to research into the product directory, not endorsements or a recommendation to buy everything.</p>
+                    <div className="brand-evidence-grid">
+                      <article><strong>API</strong><span>Conditioners, bacteria starters, test kits, pH products and medications. A South African API range is listed through Jungle Aquatics.</span><a href="https://apifishcare.co.za/products/" target="_blank" rel="noreferrer">South African product range ↗</a></article>
+                      <article><strong>Seachem</strong><span>Conditioners, biological filtration products, test alerts, buffers and specialist planted/reef products. South African dealers are listed by Seachem.</span><a href="https://www.seachem.com/where-to-buy.php" target="_blank" rel="noreferrer">Dealer locator ↗</a></article>
+                      <article><strong>Tetra, Sera and JBL</strong><span>Brands reported by South African aquarium retailers. Availability varies by product and shop; verify each exact product before listing it as locally stocked.</span><a href="https://www.wazeersaquariums.co.za/index.php/about-us" target="_blank" rel="noreferrer">South African retailer brand list ↗</a></article>
+                    </div>
+                    <div className="cross-note"><BookOpen size={16}/> Product listings must show aquarium type, intended use, active ingredients where available, label dose, warnings, source and last-checked date. A brand name alone is not enough to recommend a chemical.</div>
+                  </div>
                 </div>
               )}
 
@@ -270,7 +309,7 @@ function App() {
                   <div className="tank-preview-notice"><AlertCircle size={17} /><span><strong>Development preview:</strong> tanks are saved only in this browser on this device. They are not linked to an account or cloud backup yet. You can create tanks before adding any fish.</span></div>
                   <div className="selection-block tank-create-panel">
                     <h2>Add your aquarium</h2>
-                    <p>Create the tank first. Fish, plants, snails, readings and maintenance can be added to each tank in later build stages.</p>
+                    <p>Create the tank first, then add demo fish to test the tank workflow. Demo fish are test entries, not published care profiles.</p>
                     <form className="tank-form" onSubmit={addPreviewTank}>
                       <label>Tank name<input value={tankName} onChange={event => setTankName(event.target.value)} placeholder="e.g. Living room tank" required /></label>
                       <label>Water type<select value={tankWaterType} onChange={event => setTankWaterType(event.target.value)}><option>Freshwater</option><option>Marine</option><option>Brackish</option></select></label>
@@ -281,7 +320,7 @@ function App() {
                   </div>
                   <div className="tank-list-panel">
                     <div className="selection-title"><div><h2>My tanks</h2><p>{tanks.length} {tanks.length === 1 ? 'tank' : 'tanks'} created in this browser</p></div></div>
-                    {tanks.length === 0 ? <div className="tank-empty"><Waves size={24} /><strong>No tanks added yet</strong><span>Your new tanks will appear here.</span></div> : <div className="tank-card-list">{tanks.map(tank => <article className="tank-card" key={tank.id}><span className="tank-card-icon"><Waves size={21} /></span><div><strong>{tank.name}</strong><span>{tank.waterType}{tank.volume ? ' · ' + tank.volume : ''}</span><small>No inhabitants added yet</small></div></article>)}</div>}
+                    {tanks.length === 0 ? <div className="tank-empty"><Waves size={24} /><strong>No tanks added yet</strong><span>Your new tanks will appear here.</span></div> : <div className="tank-card-list">{tanks.map(tank => <article className="tank-card tank-card-expanded" key={tank.id}><span className="tank-card-icon"><Waves size={21} /></span><div className="tank-card-main"><strong>{tank.name}</strong><span>{tank.waterType}{tank.volume ? ' · ' + tank.volume : ''}</span><small>{(tank.fish || []).reduce((sum, fish) => sum + fish.quantity, 0)} demo fish · {(tank.fish || []).length} entries</small><button className="text-button" onClick={() => setSelectedTankId(selectedTankId === tank.id ? '' : tank.id)}>{selectedTankId === tank.id ? 'Close tank' : 'Manage tank'}</button>{selectedTankId === tank.id && <div className="tank-manage"><label>Add demo fish<select value={demoFishName} onChange={event => setDemoFishName(event.target.value)}>{DEMO_FISH.map(fish => <option key={fish}>{fish}</option>)}</select></label><label>Quantity<input type="number" min="1" max="99" value={demoFishQuantity} onChange={event => setDemoFishQuantity(event.target.value)}/></label><button className="primary-button" onClick={() => addDemoFish(tank.id)}><Plus size={15}/> Add fish</button>{(tank.fish || []).length > 0 && <div className="tank-inhabitants">{tank.fish.map(fish => <div key={fish.id}><span>{fish.quantity} × {fish.name} <small>DEMO</small></span><button className="text-button" onClick={() => removeTankFish(tank.id, fish.id)}>Remove</button></div>)}</div>}</div>}</div></article>)}</div>}
                   </div>
                   <div className="setup-link"><BookOpen size={16} /> Beginner Setups will be added as a guided setup journey inside My Aquarium.</div>
                 </div>
