@@ -310,3 +310,14 @@ Limitations and verification still required:
 - No local photo attachment, user-controlled export/import, or backup workflow has been implemented.
 - Water test and treatment text areas remain flexible notes; a fully structured timestamped test/treatment history is future work.
 - Do not mark the My Aquarium acceptance tests complete until runtime, mobile, persistence and network privacy checks have been executed and evidence retained.
+
+
+## 18 December 2026 — Tank contents management and relocation handoff
+
+- Added structured plant entries per tank (common name, quantity and optional notes), with individual removal confirmation. Existing free-text aquascape notes are retained.
+- Confirmed inhabitants are stored per tank and can be individually removed with confirmation. Whole-tank deletion remains available with confirmation and removes that tank's saved records and journal.
+- Added a My Aquarium action to open Compatibility Checker with the selected tank identified as the source tank for a possible emergency relocation (for example, a leaking or broken aquarium).
+- Compatibility Checker now lets the user select a destination tank and displays the source inhabitants to relocate alongside the destination's existing inhabitants, plants and recorded water/tank context.
+- Important limitation: this is a data handoff and comparison-preparation UI only. The evidence-backed compatibility engine is still not implemented, so the preview cannot yet reliably tell the user which organisms will fit or explain a species-specific incompatibility. Do not present this handoff as a safety verdict.
+- Tank-specific compatibility must ultimately explain the reason for each result, including species evidence, tank footprint/volume, water type and chemistry, group needs, adult size, predation, aggression, plant suitability and uncertainty. Emergency transfer mode must prioritise animal welfare and distinguish temporary holding from permanent stocking.
+- Build, device interaction and all compatibility acceptance tests remain pending until verified.
