@@ -80,7 +80,7 @@ export const FISH_PREVIEW_RECORDS: FishPreviewRecord[] = [
   {
     id: 'danio-rerio', commonName: 'Zebra danio', scientificName: 'Danio rerio',
     formerNames: ['Brachydanio rerio'],
-    group: 'Danios', subcategory: 'Barbs', diet: 'Omnivore; small prepared foods and appropriately sized frozen/live foods',
+    group: 'Danios', subcategory: 'Danios', diet: 'Omnivore; small prepared foods and appropriately sized frozen/live foods',
     temperament: 'Active and generally peaceful; its speed and activity can stress slower fish',
     socialNeeds: 'Shoaling fish; provide a group and ample horizontal swimming space',
     difficulty: 'Beginner', temperature: '18–25 °C', pH: '6.0–8.0', hardness: '5–20 dGH',
