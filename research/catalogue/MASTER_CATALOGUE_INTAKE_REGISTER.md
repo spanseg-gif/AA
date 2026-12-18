@@ -6,7 +6,7 @@
 
 ## What this register means
 
-Supplier lists are discovery sources only. They help us find names and trade forms that should enter the research queue. They do not define the full scope of Aquarium Adventures, establish that an organism is suitable for sale or keeping, or limit which organisms deserve research.
+Supplier lists are internal discovery references only. They help us find organism names and trade forms that should enter the research queue. Supplier prices, stock levels, quantities, availability, ordering details and supplier links must never appear in the public app or public Marketplace. Do not create public supplier listings or expose supplier commercial data. These sources do not define the full scope of Aquarium Adventures, establish that an organism is suitable for sale or keeping, or limit which organisms deserve research.
 
 Every identifiable candidate from the source registers below belongs in the AA catalogue intake system. Inclusion means **research candidate / lookup required**, unless a more specific status is recorded. It does not mean that a full care dossier exists, that taxonomy is settled, that the organism is legal to import or trade in South Africa, or that a public app profile is approved.
 
@@ -17,12 +17,15 @@ The catalogue must continue expanding beyond supplier lists through taxonomy ref
 | Source register | Material represented | Intake treatment |
 |---|---|---|
 | `research/catalogue/supplier/aqua-marindo-vs-qps-thailand-difference-register.md` | Aqua Marindo March and QPS Thailand February lists; 1,333 and 1,292 extracted stock rows respectively | All listed scientific-name labels are candidate intake records; normalize synonyms and spelling variants; preserve supplier rows and variants |
+| `research/catalogue/supplier/verified-lookup-batch-01.md` | First six researched or partially researched candidates from the 466 exact-label comparison | Use as the first source-backed lookup batch; partial entries remain explicitly incomplete |
 | `research/catalogue/supplier/azoo-taiwan-december-shipping-quick-lookup.md` | AZOO December shipping sheet; approximately 49 supplier lines including freshwater fish, marine clownfish, shrimp morphs and aquatic plants | Add every distinct organism and meaningful trade variant; do not count colour morphs as separate species |
 | `research/catalogue/supplier-candidate-quick-lookup.md` | Recovered earlier supplier names, L-number plecos, guppy code group, Neocaridina colour forms and shrimp/invertebrate research candidates | Retain unresolved identities and source labels; link duplicate species to canonical records |
 | `research/catalogue/fish/freshwater-master-register.md` | Freshwater fish preview records, priority batch and broad group-based research queue | Every named candidate remains in the research queue; existing preview records are not completed profiles |
 | Prior AA shrimp and invertebrate research | Amano, Bamboo, Vampire, Babaulti, Tiger, Ghost/Glass, Whisker/Long-arm, African shrimp candidates and related taxa | Retain as candidates; resolve exact identities, range, life cycle and South African regulatory status |
 
 ## Supplier-derived candidate coverage
+
+**Public-data restriction:** Supplier lists are not a public catalogue, supplier directory or Marketplace feed. Only independently researched organism identities and suitable public care information may later be used in AA. Never publish supplier prices, stock, quantities, availability, order codes for commercial use, ordering details or supplier links. Marketplace remains hidden and inaccessible until explicitly authorised by the Main Admin.
 
 ### Aqua Marindo and QPS Thailand
 
@@ -118,6 +121,8 @@ Classify each organism into environmental views only when suitability is support
 
 ## Reconciliation checklist
 
+- [x] Extract and count 466 distinct printed scientific-name labels from Aqua Marindo and QPS source comparison (48 overlap, 303 Aqua-only, 115 QPS-only); this is label extraction, not canonical species reconciliation.
+- [ ] Research and reconcile every candidate label in source order; first six researched/partial lookups are in `supplier/verified-lookup-batch-01.md`.
 - [ ] Import every distinct candidate label from Aqua Marindo and QPS source comparison.
 - [ ] Preserve every original supplier row/code/variant in the source-stock register.
 - [ ] Import all AZOO animal and plant candidates, including morphs and cultivar labels.
