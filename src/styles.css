@@ -461,3 +461,24 @@
 .inhabitant-row{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 10px;background:#f2f7f3;border-radius:8px;color:#4e6e61;font-size:10px}
 .inhabitant-row .text-button{margin:0}
 @media(max-width:640px){.tank-detail-grid,.journal-compose{grid-template-columns:1fr}.journal-compose label:last-of-type{grid-column:auto}.journal-compose>.primary-button{width:100%;justify-content:center}.tank-card-actions{gap:5px}.journal-entry-head{align-items:flex-start;flex-direction:column}}
+
+
+/* Chemistry directory: compact category → subcategory → detail navigation */
+.chemistry-directory-panel{min-width:0}
+.chemistry-directory-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:16px}
+.chemistry-directory-tile{display:grid;grid-template-columns:30px minmax(0,1fr) 18px;align-items:start;gap:10px;text-align:left;padding:15px 13px;border:1px solid #e1ebe5;border-radius:12px;background:#fbfdfb;color:#244b42;cursor:pointer;min-width:0}
+.chemistry-directory-tile>span:nth-child(2){min-width:0;display:flex;flex-direction:column;gap:5px}
+.chemistry-directory-tile strong{font:700 14px Manrope;line-height:1.35;overflow-wrap:anywhere}
+.chemistry-directory-tile small{font-size:12px;line-height:1.55;color:#647d73;overflow-wrap:anywhere}
+.chemistry-directory-tile>svg{margin-top:3px}
+.chemistry-directory-tile:hover{border-color:#9fc5ad;background:#f4faf5}
+.chemistry-directory-level,.chemistry-subcategory-page{min-width:0}
+.chemistry-directory-level>h3,.chemistry-subcategory-page>h3{font-size:19px;line-height:1.35;color:#173b5e;margin:14px 0 7px}
+.chemistry-directory-level>p,.chemistry-subcategory-page>p{font-size:14px;line-height:1.65;color:#526b80}
+.chemistry-subcategory-page h4{font-size:15px;color:#173b5e;margin:18px 0 10px}
+.chemistry-detail-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:14px 0}
+.chemistry-detail-grid article,.chemistry-detail-card{min-width:0;padding:14px;border:1px solid #e1ebe5;border-radius:10px;background:#fbfdfb}
+.chemistry-detail-grid strong,.chemistry-detail-card strong{display:block;font-size:14px;line-height:1.4;color:#285247;margin-bottom:6px}
+.chemistry-detail-grid p,.chemistry-detail-card p{font-size:13px;line-height:1.65;color:#526b80;margin:0;overflow-wrap:anywhere}
+.chemistry-detail-card{margin-top:12px}
+@media(max-width:640px){.chemistry-directory-grid,.chemistry-detail-grid{grid-template-columns:1fr}.chemistry-directory-tile{padding:14px 12px}.chemistry-directory-tile strong{font-size:14px}.chemistry-directory-tile small{font-size:13px}}
