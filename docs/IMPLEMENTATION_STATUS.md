@@ -135,3 +135,12 @@ Build and deployment status for these commits must be verified from GitHub Actio
 - Important identity holds: CW010 remains species-unresolved; “Kitumba” may refer to a distinct brilliant-jumbo trade taxon rather than ordinary *Cyprichromis leptosoma*; supplier OCR “Aulonocara dewindti” is only provisionally resolved as *Aulonocranus dewindti* and must be checked against the original image.
 - These are not completed care profiles and are not enabled for compatibility verdicts or stocking advice. No supplier stock, prices, quantities, ordering details or images are exposed.
 - Build and browser verification are pending for the commits that add Batch 05. Do not claim the live preview is updated until GitHub Actions passes and the deployed directory is checked.
+
+
+## 18 December 2026 — Supplier research Batch 06 connected
+- Added `research/catalogue/supplier/verified-lookup-batch-06.md` with seven freshwater fish candidates: Agassiz's dwarf cichlid, spotted blue-eye, threadfin rainbowfish, dwarf pea puffer, Boeseman's rainbowfish, dwarf rasbora and Beckford's pencilfish.
+- Added the seven candidates to `src/data/catalogue-research.ts` so they appear in existing Cichlids, Puffers, Rasboras and Other freshwater fish browsing groups. These remain separate from completed species profiles.
+- Updated the master intake register. Running count: 41 supplier lookup candidates across six batches (Batch 01 contains six; Batches 02–06 contain seven each).
+- Key evidence cautions: locality-dependent wild *Apistogramma* parameters; delicate feeding and tankmate sensitivity for *Iriatherina werneri*; predatory/fin-nipping behaviour in dwarf pea puffers; restricted natural range and sourcing concerns for *Melanotaenia boesemani*; and local conservation warnings for *Boraras maculatus*.
+- No candidate is enabled for compatibility verdicts or stocking advice. No supplier commercial data or unlicensed images are included.
+- Build and deployment verification pending for the latest commits; confirm GitHub Actions and deployed preview before treating the live site as updated.
