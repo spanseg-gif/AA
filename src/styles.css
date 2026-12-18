@@ -37,3 +37,29 @@
 .setup-link{display:flex;justify-content:center;align-items:center;gap:8px;color:#65877b;font-size:10px;margin-top:17px}
 @media(max-width:1100px){.category-grid-five{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:640px){.topbar-search{font-size:0;padding:9px}.topbar-search svg{width:17px;height:17px}.category-grid-five{grid-template-columns:repeat(2,minmax(0,1fr))}.water-grid{grid-template-columns:1fr}.selection-block{padding:17px 14px;margin-top:19px}.group-grid{grid-template-columns:1fr}.selection-title{align-items:flex-start}.text-button{font-size:10px}.back-button{margin-bottom:13px}}
+
+
+/* Directory drill-down and compatibility comparison controls */
+.group-dashboard{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.dashboard-tile{display:flex;align-items:center;gap:12px;padding:14px;border:1px solid #e2ece6;background:#fbfdfb;border-radius:11px;text-align:left;color:#31564d;cursor:pointer;min-width:0}
+.dashboard-tile:hover{border-color:#9fcbb4;background:#f0f7f2}
+.dashboard-number{height:34px;width:34px;flex:0 0 34px;border-radius:10px;background:#e6f1eb;color:#47816b;display:grid;place-items:center;font:700 11px Manrope}
+.dashboard-tile>span:nth-child(2){display:flex;flex-direction:column;gap:4px;min-width:0;flex:1}
+.dashboard-tile strong{font:700 12px Manrope}
+.dashboard-tile small{font-size:10px;color:#8ba097}
+.dashboard-tile>svg{color:#91a99f;flex:0 0 auto}
+.directory-next-level{margin-top:10px;min-height:210px;padding:27px 20px;background:#f8fbf9;border:1px dashed #d8e7de;border-radius:12px;text-align:center}
+.directory-next-level .empty-icon{margin:0 auto 12px}
+.directory-next-level h3,.compatibility-checklist h3{font:750 16px Manrope;color:#214840;margin:0 0 8px}
+.directory-next-level p{max-width:520px;margin:0 auto 12px;color:#81958d;font-size:11px;line-height:1.65}
+.directory-note{font-size:10px;color:#9aaba3}
+.species-compare-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:20px 0 14px}
+.species-entry{display:flex;flex-direction:column;gap:7px;color:#55766a;font:700 11px 'DM Sans'}
+.species-entry input{height:45px;width:100%;border:1px solid #dce8e1;border-radius:9px;padding:0 12px;background:#fbfdfb;color:#234840;font:13px 'DM Sans';outline:none}
+.species-entry input:focus{border-color:#86b99d;box-shadow:0 0 0 3px #e5f2e9}
+.compare-actions{display:flex;align-items:center;justify-content:flex-end;gap:10px;flex-wrap:wrap}
+.compare-actions .secondary-button{margin:0}
+.compare-actions .primary-button:disabled{opacity:.45;cursor:not-allowed}
+.compatibility-checklist{margin-top:24px;padding-top:20px;border-top:1px solid #e8efeb}
+.compatibility-checklist h3{margin-bottom:13px}
+@media(max-width:640px){.group-dashboard{grid-template-columns:1fr}.species-compare-grid{grid-template-columns:1fr}.compare-actions{align-items:stretch;flex-direction:column}.compare-actions button{justify-content:center;width:100%}}
