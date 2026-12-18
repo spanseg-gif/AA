@@ -227,7 +227,7 @@ function App() {
                   ) : (
                     <>
                       <button className="back-button" onClick={() => { if (selectedGroup) setSelectedGroup(null); else setSelectedSubcategory(null); setDirectorySearch(''); }}><ArrowLeft size={15} /> {selectedGroup ? 'Back to Catfish groups' : `Back to ${currentCategory.label}`}</button>
-                      <div className="selection-title"><div><h2>{selectedSubcategory}</h2><p>{currentCategory.label} · {WATER_TYPE_LABELS[currentWaterType]}</p></div></div>
+                      <div className="selection-title"><div><h2>{activeDirectoryGroup}</h2><p>{currentCategory.label} · {WATER_TYPE_LABELS[currentWaterType]}</p></div></div>
                       <label className="directory-search" aria-label="Search species in this group"><Search size={17}/><input value={directorySearch} onChange={event => setDirectorySearch(event.target.value)} placeholder={`Search ${selectedSubcategory.toLowerCase()} by common or scientific name…`} /></label>
                       {currentCategory.id === 'fish' && nestedGroups.length > 0 && !selectedGroup ? (
                         <div className="group-dashboard">
