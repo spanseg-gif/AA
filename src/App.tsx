@@ -5,7 +5,7 @@ import {
   AlertCircle, ArrowLeft, Sprout, Layers3,
 } from 'lucide-react';
 
-type Page = 'Home' | 'Fish' | 'Shrimp' | 'Plants' | 'Snails' | 'Chemistry' | 'My Aquarium' | 'Fault Finding';
+type Page = 'Home' | 'Fish' | 'Shrimp' | 'Plants' | 'Snails' | 'Chemistry' | 'AI Search' | 'My Aquarium' | 'Fault Finding';
 type WaterType = 'Freshwater' | 'Brackish' | 'Marine';
 const primaryPages: { name: Page; icon: typeof Fish; description: string }[] = [
   { name: 'Fish', icon: Fish, description: 'Explore freshwater, brackish and marine fish.' },
@@ -49,7 +49,7 @@ function App() {
     return [];
   }, [active, waterType]);
 
-  const isWaterDirectory = ['Fish', 'Plants', 'Snails'].includes(active);
+  const isWaterDirectory = active === 'Fish' || active === 'Plants' || active === 'Snails';
   const filteredGroups = currentGroups.filter(group => group.toLowerCase().includes(search.toLowerCase()));
   const pageDescription: Partial<Record<Page, string>> = {
     Fish: 'Fish are organised by water type first. Choose an environment to explore its groups.',
@@ -57,6 +57,7 @@ function App() {
     Plants: 'Plants remain a dedicated directory and are also discoverable under every water type they are verified to tolerate.',
     Snails: 'Snails remain a dedicated directory and are also discoverable under every water type they are verified to tolerate.',
     Chemistry: 'Learn how water chemistry works in freshwater, brackish and marine systems. Values must be interpreted in context.',
+    'AI Search': 'Search the AA catalogue by common name, scientific name, synonym or natural-language question. Live catalogue search is not connected yet.',
     'My Aquarium': 'Your tanks will have separate workspaces and records. This preview does not yet save aquarium data.',
     'Fault Finding': 'Describe what is happening in your aquarium. Diagnostic guidance must consider the full context and uncertainty.',
   };
@@ -72,7 +73,7 @@ function App() {
           <span><strong>Aquarium</strong><small>ADVENTURES</small></span>
         </button>
         <span className="topbar-note">Your aquarium companion</span>
-        <button className="topbar-search" onClick={() => navigate('Fish')}><Search size={16} /> Search catalogue</button>
+        <button className="topbar-search" onClick={() => navigate('AI Search')}><Search size={16} /> AI Search</button>
       </header>
 
       <div className="layout">
@@ -173,6 +174,15 @@ function App() {
                     {selectedGroup && chemistryTopics.includes(selectedGroup) && <div className="empty-state compact-empty"><span className="empty-icon"><FlaskConical size={24} /></span><h2>{selectedGroup}</h2><p>Topic structure reserved for evidence-based explanations, test interpretation, interactions, safe actions and source references.</p></div>}
                   </div>
                 </>
+              )}
+
+              {active === 'AI Search' && (
+                <div className="selection-block">
+                  <h2>Search Aquarium Adventures</h2>
+                  <p>Search will recognise common names, scientific names, synonyms, trade names and spelling variations. Results will distinguish published profiles from research candidates.</p>
+                  <label className="search-box"><Search size={18} /><input value={search} onChange={event => setSearch(event.target.value)} placeholder="Try a common name, scientific name or aquarium question…" /></label>
+                  <div className="cross-note"><AlertCircle size={17} /> Search interface foundation only. It is not connected to a live catalogue or external research service yet.</div>
+                </div>
               )}
 
               {active === 'My Aquarium' && (
