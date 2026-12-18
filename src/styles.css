@@ -380,3 +380,41 @@
 .species-visual-copy .candidate-status{font-size:8px}
 @media(max-width:760px){.species-card-grid{grid-template-columns:1fr}.species-visual-card{grid-template-columns:40% minmax(0,1fr);min-height:150px}.species-visual-photo,.species-visual-photo img{min-height:150px}}
 @media(max-width:390px){.species-visual-card{grid-template-columns:36% minmax(0,1fr)}.species-visual-copy{padding:10px}.species-visual-copy h3{font-size:14px}}
+
+
+/* Actionable chemistry/treatment finder and practical food-learning library */
+.treatment-finder{margin:18px 0;padding:16px;border:1px solid #dce9e3;border-radius:16px;background:#f8fbf9}
+.treatment-finder>h3{margin:0;color:#214b40;font:800 18px Manrope,sans-serif}
+.treatment-finder>p{margin:6px 0 12px;color:#71867c;font-size:12px;line-height:1.55}
+.treatment-topic-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-bottom:14px}
+.treatment-topic{min-height:48px;padding:10px 12px;border:1px solid #d9e6df;border-radius:11px;background:#fff;color:#355d50;text-align:left;font:700 11px/1.4 'DM Sans',sans-serif;cursor:pointer}
+.treatment-topic.active{border-color:#249c83;background:#e8f6f0;color:#116b5a;box-shadow:inset 0 0 0 1px #249c8330}
+.treatment-guide-card{padding:16px;border:1px solid #dce8e1;border-radius:14px;background:#fff}
+.treatment-guide-card h3,.food-guide-detail h3{margin:5px 0 9px;color:#19493e;font:800 20px/1.25 Manrope,sans-serif}
+.treatment-guide-card h4,.food-guide-detail h4{margin:16px 0 6px;color:#28594b;font:800 13px Manrope,sans-serif}
+.treatment-guide-card p,.food-guide-detail p{color:#526e63;font-size:12px;line-height:1.65}
+.treatment-guide-card ol,.treatment-safety-list,.food-guide-detail ul{padding-left:20px;color:#526e63;font-size:12px;line-height:1.65}
+.treatment-guide-card li,.treatment-safety-list li{padding:3px 0}
+.treatment-product-examples{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin-top:8px}
+.treatment-product-examples article{padding:12px;border:1px solid #e1ebe5;border-radius:12px;background:#fbfdfc}
+.treatment-product-examples strong{color:#244d42;font-size:12px}
+.treatment-product-examples p{margin:6px 0;font-size:11px}
+.treatment-product-examples a,.guide-sources a{color:#187b68;font-size:10px;font-weight:700;text-decoration:none}
+.guide-sources{display:flex;flex-direction:column;gap:6px;margin-top:15px;padding-top:12px;border-top:1px solid #e5eee9}
+.guide-sources strong{color:#3b6255;font-size:11px}
+.treatment-safety-list{padding:12px 14px 12px 30px;border-radius:10px;background:#fff8eb}
+.food-guide-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin:14px 0}
+.food-guide-tile{display:flex;min-height:112px;flex-direction:column;align-items:flex-start;gap:6px;padding:12px;border:1px solid #e0eae4;border-radius:13px;background:#fff;text-align:left;cursor:pointer}
+.food-guide-tile.active{border-color:#249c83;background:#eff9f4;box-shadow:inset 0 0 0 1px #249c8330}
+.food-guide-symbol{display:grid;width:32px;height:32px;place-items:center;border-radius:10px;background:#e5f3ed;color:#197966;font-size:19px}
+.food-guide-tile strong{color:#234c41;font-size:11px;line-height:1.35}
+.food-guide-tile small{color:#82958b;font-size:9px;line-height:1.35}
+.food-guide-detail{margin-top:14px;padding:16px;border:1px solid #dce8e1;border-radius:14px;background:#fbfdfc}
+.food-guide-detail .treatment-warning{margin-top:14px}
+.feeding-guild-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:12px}
+.feeding-guild-grid article{display:flex;flex-direction:column;gap:7px;padding:13px;border:1px solid #e1ebe5;border-radius:13px;background:#fff}
+.feeding-guild-grid h3{margin:0;color:#245044;font:800 13px Manrope,sans-serif}
+.feeding-guild-grid p,.feeding-guild-grid small{margin:0;color:#60796e;font-size:10px;line-height:1.55}
+.food-brands .product-preview-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:700px){.treatment-product-examples{grid-template-columns:1fr}.food-guide-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.feeding-guild-grid{grid-template-columns:1fr}.food-brands .product-preview-grid{grid-template-columns:1fr}}
+@media(max-width:390px){.treatment-topic-grid{grid-template-columns:1fr}.treatment-guide-card,.food-guide-detail{padding:12px}.food-guide-tile{min-height:104px;padding:10px}}
