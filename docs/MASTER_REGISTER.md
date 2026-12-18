@@ -152,6 +152,43 @@ Purpose: single working register for the parallel GitHub implementation and late
 | OPS-07 | Automated tests | Planned | Unit, integration and end-to-end coverage for critical workflows. |
 | OPS-08 | Release checklist | Planned | Android store assets, privacy policy, permissions, support contact and QA sign-off. |
 
+
+## L. Aquarium troubleshooting and fault-finding system
+
+This is a distinct core feature area. It is not limited to the health/disease library: users must be able to investigate problems with the aquarium system, water, equipment, plants and livestock. The app must guide users through evidence gathering and safe checks rather than guess at a cause.
+
+| ID | Requirement | Status | Acceptance / notes |
+|---|---|---|---|
+| TROUBLE-01 | Guided aquarium problem finder | Planned | User selects or describes a problem and is guided through relevant questions and observations. |
+| TROUBLE-02 | Fish behaviour and appearance troubleshooting | Planned | Cover symptoms such as gasping, hiding, clamped fins, flashing, abnormal swimming, loss of appetite, spots, lesions and unexplained deaths; distinguish signs from diagnoses. |
+| TROUBLE-03 | Water-quality fault finding | Planned | Guide testing and interpretation of ammonia, nitrite, nitrate, pH, temperature, hardness and other relevant parameters; account for test units and kit limitations. |
+| TROUBLE-04 | Equipment and system fault finding | Planned | Troubleshoot filters, pumps, heaters, lighting, air pumps, leaks and flow; include safe power isolation and electrical safety. |
+| TROUBLE-05 | Aquarium-cycle and biological filtration problems | Planned | Investigate new-tank syndrome, cycle disruption, filter cleaning mistakes, overstocking and sudden parameter changes. |
+| TROUBLE-06 | Plant health troubleshooting | Planned | Investigate melting, yellowing, holes, algae, poor growth and nutrient/light/CO2 balance without assuming a single cause. |
+| TROUBLE-07 | Algae identification and control | Planned | Help distinguish common algae types and investigate contributing conditions; avoid one-size-fits-all chemical fixes. |
+| TROUBLE-08 | Invertebrate and snail problems | Planned | Include shrimp/snail deaths, failed moults, shell erosion, inactivity and water-parameter sensitivity. |
+| TROUBLE-09 | Diagnostic decision paths | Planned | Ask targeted follow-up questions, explain why each observation/test matters, and narrow possible causes transparently. |
+| TROUBLE-10 | Prioritised possible causes | Planned | Rank possibilities only when evidence supports it; separate confirmed observations, plausible causes and unknowns. |
+| TROUBLE-11 | Immediate risk and emergency guidance | Planned | Flag urgent actions for suspected toxins, oxygen shortage, heater malfunction, electrical hazards or rapid livestock distress. |
+| TROUBLE-12 | Safe step-by-step corrective actions | Planned | Recommend measured, reversible actions first; warn against abrupt parameter changes and unsafe chemical/medication combinations. |
+| TROUBLE-13 | Retesting and follow-up | Planned | Tell users what to recheck, when to recheck and what result would change the next step. |
+| TROUBLE-14 | Incident history and trend tracking | Planned | Allow users to record test results, symptoms, equipment changes, treatments and outcomes over time. |
+| TROUBLE-15 | Photo/video-assisted assessment | Planned | Where supported, use media to help identify visible signs while clearly stating limits; never treat an image alone as a definitive diagnosis. |
+| TROUBLE-16 | Species- and tank-aware troubleshooting | Planned | Use livestock species, tank age, volume/footprint, setup, equipment and recorded water tests to tailor questions and risk warnings. |
+| TROUBLE-17 | Evidence, uncertainty and escalation | Planned | Show sources and confidence limits; recommend an aquatic veterinarian or qualified specialist when warranted. |
+| TROUBLE-18 | Prevention and root-cause learning | Planned | Explain how to reduce recurrence after the immediate issue is stabilised. |
+
+### Troubleshooting design principles
+- Do not jump directly from a symptom to a definitive diagnosis.
+- Start with urgent safety and livestock-welfare checks, then gather the minimum useful observations and test results.
+- Ask for actual measurements, units, test method and timing where relevant; do not invent missing values.
+- Distinguish symptoms, observations, test results, likely causes and confirmed causes.
+- Explain competing explanations and what evidence would distinguish them.
+- Avoid recommending medication, algaecides or chemical treatments without checking species/invertebrate sensitivity, diagnosis uncertainty and product directions.
+- Include electrical safety for aquarium equipment and advise disconnecting power safely before handling wet electrical equipment.
+- Keep a record of actions and subsequent results so the user can see whether the intervention helped.
+
+
 ## Current verified baseline and cautions
 1. Last reported Base44 verification (16 Dec 2026): 114 FishProfile records; all were drafts; none published.
 2. Separately, 12 shrimp research candidates were seeded into admin-only CatalogueEntry.
