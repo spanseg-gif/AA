@@ -34,3 +34,17 @@ The known Base44 baseline is 114 FishProfile records (all drafts; none published
 
 ## Working rule
 A feature is only marked verified when implemented and tested. Documentation, placeholders, research candidates, and UI mock-ups do not count as completed functionality.
+
+## Current GitHub build checkpoint
+The first navigation foundation has been started:
+- Five homepage selections: Fish, Shrimp, Plants, Snails and Chemistry.
+- My Aquarium and Fault Finding in global navigation, outside the five primary tiles.
+- Fish water-type-first navigation; Plants and Snails water-type navigation.
+- Crustaceans directory structure behind the Shrimp entry.
+- Chemistry topic navigation and Marine organism coverage including Soft/LPS/SPS corals and separate anemones.
+- AI Search entry point (not yet connected to live search).
+
+These screens are structural foundations. Catalogue data, user accounts, saved tanks, AI search, compatibility calculations, Fault Finding logic, backend security and production integrations are not yet implemented or verified.
+
+## Original requirements history
+The original Master Change Register v1.20 is preserved at [docs/archive/MASTER_CHANGE_REGISTER_v1.20.md](docs/archive/MASTER_CHANGE_REGISTER_v1.20.md). The reconciliation between it and the current controlling register is documented in [docs/RECONCILIATION.md](docs/RECONCILIATION.md).
