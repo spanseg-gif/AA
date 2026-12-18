@@ -70,6 +70,9 @@ function App() {
   const [relocationSourceTankId, setRelocationSourceTankId] = useState('');
   const [chemistryTopic, setChemistryTopic] = useState('start');
   const [chemistryTreatmentTab, setChemistryTreatmentTab] = useState('Water');
+  const [chemistryDirectoryCategory, setChemistryDirectoryCategory] = useState('');
+  const [chemistryDirectorySubcategory, setChemistryDirectorySubcategory] = useState('');
+  const [chemistryDirectorySearch, setChemistryDirectorySearch] = useState('');
   const [treatmentTopic, setTreatmentTopic] = useState('white-spots');
   const [foodTopic, setFoodTopic] = useState('spirulina');
   const [foodSpeciesId, setFoodSpeciesId] = useState('poecilia-reticulata');
@@ -315,6 +318,66 @@ function App() {
                       <article><strong>pH and KH</strong><p>pH is acidity/alkalinity; KH describes buffering capacity. They are related but not interchangeable.</p></article>
                       <article><strong>GH and salinity</strong><p>GH reflects mineral hardness. Salinity/specific gravity is essential for marine and brackish systems.</p></article>
                     </div>
+                  </section>
+
+                  <section className="selection-block chemistry-directory-panel">
+                    <span className="eyebrow">CHEMISTRY DIRECTORY</span>
+                    <h2>Browse water care and treatments</h2>
+                    <p className="chemistry-readable">Choose a subject, then a focused subcategory. Each section is designed to open into its own topic or product information page as verified content is added.</p>
+                    {!chemistryDirectoryCategory ? (
+                      <div className="chemistry-directory-grid">
+                        {CHEMISTRY_DIRECTORY.map((category, index) => (
+                          <button className="chemistry-directory-tile" key={category.id} onClick={() => { setChemistryDirectoryCategory(category.id); setChemistryDirectorySubcategory(''); setChemistryDirectorySearch(''); }}>
+                            <span className="dashboard-number">{String(index + 1).padStart(2, '0')}</span><span><strong>{category.label}</strong><small>{category.description}</small></span><ChevronRight size={18}/>
+                          </button>
+                        ))}
+                      </div>
+                    ) : (() => {
+                      const category = CHEMISTRY_DIRECTORY.find(item => item.id === chemistryDirectoryCategory)!;
+                      const subcategory = category.subcategories.find(item => item.id === chemistryDirectorySubcategory);
+                      const matchingSubcategories = category.subcategories.filter(item => (item.label + ' ' + item.description).toLowerCase().includes(chemistryDirectorySearch.toLowerCase()));
+                      return (
+                        <div className="chemistry-directory-level">
+                          <button className="back-button" onClick={() => { if (chemistryDirectorySubcategory) setChemistryDirectorySubcategory(''); else setChemistryDirectoryCategory(''); setChemistryDirectorySearch(''); }}><ArrowLeft size={15}/> {chemistryDirectorySubcategory ? category.label : 'All Chemistry categories'}</button>
+                          {!subcategory ? (
+                            <>
+                              <h3>{category.label}</h3>
+                              <p>{category.description}</p>
+                              <label className="directory-search"><Search size={17}/><input value={chemistryDirectorySearch} onChange={event => setChemistryDirectorySearch(event.target.value)} placeholder={`Search ${category.label.toLowerCase()}…`}/></label>
+                              <div className="chemistry-directory-grid">
+                                {matchingSubcategories.map((item, index) => <button className="chemistry-directory-tile" key={item.id} onClick={() => { setChemistryDirectorySubcategory(item.id); setChemistryDirectorySearch(''); }}><span className="dashboard-number">{String(index + 1).padStart(2, '0')}</span><span><strong>{item.label}</strong><small>{item.description}</small></span><ChevronRight size={18}/></button>)}
+                              </div>
+                              {!matchingSubcategories.length && <p className="topic-help">No matching subcategory. Try another search.</p>}
+                            </>
+                          ) : (
+                            <div className="chemistry-subcategory-page">
+                              <h3>{subcategory.label}</h3>
+                              <p>{subcategory.description}</p>
+                              {chemistryDirectoryCategory === 'water-preparation' && chemistryDirectorySubcategory === 'conditioners' ? (
+                                <>
+                                  <div className="chemistry-detail-card"><strong>What belongs here?</strong><p>Products labelled to remove chlorine, treat chloramine, address specified dissolved metals, or provide additional protective additives. These are different claims and must be checked separately on the exact product label.</p></div>
+                                  <div className="chemistry-detail-grid">
+                                    <article><strong>Chlorine removers</strong><p>Products whose label confirms chlorine neutralisation/removal.</p></article>
+                                    <article><strong>Chloramine treatment</strong><p>Include only when the label explicitly states chloramine treatment.</p></article>
+                                    <article><strong>Combined conditioners</strong><p>Products labelled for both chlorine and chloramine, with dosage and limitations recorded.</p></article>
+                                    <article><strong>Metal-treatment claims</strong><p>Record the exact metals named by the manufacturer; do not generalise to all metals.</p></article>
+                                    <article><strong>Protective additives</strong><p>Record slime-coat or protective claims as manufacturer claims, not automatically proven health benefits.</p></article>
+                                    <article><strong>Multi-purpose conditioners</strong><p>List every stated function separately and distinguish label claims from independent evidence.</p></article>
+                                  </div>
+                                  <h4>Product examples to verify</h4>
+                                  <div className="product-preview-grid">{CHEMISTRY_PRODUCT_PREVIEW.filter(product => ['api-stress-coat','tetra-aquasafe'].includes(product.id)).map(product => <ProductPreviewCard key={product.id} product={product}/>)}</div>
+                                  <div className="chemistry-detail-card"><strong>Aqua Chlor — user-suggested product</strong><p>Keep this in the affordable-product research queue. The exact manufacturer, formulation and bottle label still need confirmation before recording what it treats, its dose or whether it handles chloramine as well as chlorine.</p></div>
+                                </>
+                              ) : chemistryDirectoryCategory === 'water-preparation' ? (
+                                <div className="chemistry-detail-card"><strong>Keep this separate from water conditioners</strong><p>This is a related water-preparation category, not a chlorine-removal product. Product records will be added only after label, ingredient, water-type and livestock-safety checks.</p></div>
+                              ) : (
+                                <div className="chemistry-detail-card"><strong>Evidence-led information page</strong><p>This section is reserved for focused explanations, testing guidance, product information where relevant, and clear safety limitations. Content will be added only when the species or water-type context is supported.</p></div>
+                              )}
+                            </div>
+                          )}
+                        </div>
+                      );
+                    })()}
                   </section>
 
                   <section className="selection-block chemistry-treatment-panel">
