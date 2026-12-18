@@ -5,7 +5,7 @@ import {
   AlertCircle, ArrowLeft, Sprout, Layers3,
 } from 'lucide-react';
 import {
-  CHEMISTRY_TOPICS, CRUSTACEAN_GROUPS, FISH_GROUPS, MARINE_ORGANISMS,
+  CHEMISTRY_TOPICS, CRUSTACEAN_GROUPS, FISH_GROUPS, WATER_TYPE_ORGANISM_GROUPS,
   PLANT_GROUPS_BY_WATER, SNAIL_GROUPS_BY_WATER, WATER_TYPE_LABELS,
   WATER_TYPES, type WaterType,
 } from './domain/taxonomy';
@@ -162,7 +162,7 @@ function App() {
                   <div className="selection-block">
                     <h2>Water environments</h2>
                     <div className="water-grid">{waterTypes.map(type => <button className="water-card" key={type} onClick={() => chooseWaterType(type)}><span><Droplets size={19} /></span><strong>{type === 'Marine' ? 'Marine / Saltwater' : type}</strong><ChevronRight size={17} /></button>)}</div>
-                    {waterType === 'Marine' && <div className="marine-list"><h3>Marine organism directory</h3><p>Marine content includes these groups. Anemones are not classified as corals.</p><div className="group-grid">{MARINE_ORGANISMS.map(item => <span className="group-chip static-chip" key={item}>{item}</span>)}</div></div>}
+                    {waterType && <div className="marine-list"><h3>{WATER_TYPE_LABELS[waterType]} organism directory</h3><p>Only organisms with evidence-supported suitability belong in this view. Species-level classifications and salinity requirements must be reviewed before publication.</p><div className="group-grid">{WATER_TYPE_ORGANISM_GROUPS[waterType].map(item => <span className="group-chip static-chip" key={item}>{item}</span>)}</div></div>}
                   </div>
                   <div className="selection-block">
                     <h2>Water chemistry topics</h2>
