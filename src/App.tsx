@@ -241,7 +241,25 @@ function App() {
                     <>
                       <button className="back-button" onClick={() => setSelectedSubcategory(null)}><ArrowLeft size={15} /> Back to {currentCategory.label}</button>
                       <div className="selection-title"><div><h2>{selectedSubcategory}</h2><p>{currentCategory.label} · {WATER_TYPE_LABELS[currentWaterType]}</p></div></div>
-                      {currentCategory.id === 'fish' ? (
+                      {currentCategory.id === 'fish' && selectedSubcategory === 'Livebearers' ? (
+                        <div className="livebearer-directory">
+                          <div className="fish-directory-heading"><div><h3>Livebearers</h3><p>Each livebearer is listed separately so species and trade groups are easy to find.</p></div><span>Group directory</span></div>
+                          <div className="livebearer-list">
+                            {FISH_PREVIEW_RECORDS.filter(fish => fish.group === 'Livebearers').map(fish => (
+                              <article className="livebearer-row" key={fish.id}>
+                                <div><strong>{fish.commonName}</strong><em>{fish.scientificName}</em></div>
+                                <span className="livebearer-status">Research preview available</span>
+                                {currentWaterType !== 'Freshwater' && <small>Freshwater preview only — suitability for this water type has not yet been verified.</small>}
+                              </article>
+                            ))}
+                            <article className="livebearer-row livebearer-pending">
+                              <div><strong>Molly</strong><em>Poecilia spp. / trade-group identity to be resolved</em></div>
+                              <span className="livebearer-status pending">Separate profile · research pending</span>
+                              <small>Molly is its own livebearer entry, not a guppy variety. Exact species/strain and brackish suitability must be checked before making care or stocking claims.</small>
+                            </article>
+                          </div>
+                        </div>
+                      ) : currentCategory.id === 'fish' ? (
                         <div className="fish-preview-directory">
                           <div className="fish-directory-heading"><div><h3>{selectedSubcategory}</h3><p>Research-backed sample profiles for preview testing. These are not yet published species profiles.</p></div><span>{FISH_PREVIEW_RECORDS.filter(fish => fish.subcategory === selectedSubcategory).length} sample records</span></div>
                           <div className="fish-preview-grid">
