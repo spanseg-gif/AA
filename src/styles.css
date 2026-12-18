@@ -418,3 +418,12 @@
 .food-brands .product-preview-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 @media(max-width:700px){.treatment-product-examples{grid-template-columns:1fr}.food-guide-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.feeding-guild-grid{grid-template-columns:1fr}.food-brands .product-preview-grid{grid-template-columns:1fr}}
 @media(max-width:390px){.treatment-topic-grid{grid-template-columns:1fr}.treatment-guide-card,.food-guide-detail{padding:12px}.food-guide-tile{min-height:104px;padding:10px}}
+
+.food-species-picker{margin:14px 0 18px;padding:14px;border:1px solid #dce9e3;border-radius:14px;background:#f8fbf9}
+.food-species-picker label{display:block;margin-bottom:7px;color:#285448;font-size:12px;font-weight:800}
+.food-species-picker select{width:100%;min-height:44px;padding:9px 12px;border:1px solid #d7e6dd;border-radius:10px;background:#fff;color:#294d42;font:600 12px 'DM Sans',sans-serif}
+.food-species-result{margin-top:12px;padding:13px;border-radius:11px;background:#fff}
+.food-species-result strong{display:block;color:#204c40;font:800 16px Manrope,sans-serif}
+.food-species-result em{display:block;margin-top:3px;color:#7b9186;font-size:11px}
+.food-species-result p{margin:8px 0;color:#536f64;font-size:11px;line-height:1.55}
+.food-species-result small{display:block;margin-top:10px;color:#87988f;font-size:9px;line-height:1.5}
