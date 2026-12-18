@@ -284,3 +284,12 @@
 .livebearer-status.pending{color:#8b6a35;background:#f8f1e4}
 .livebearer-pending{border-style:dashed}
 @media(max-width:640px){.livebearer-row{grid-template-columns:1fr;gap:8px}.livebearer-status{justify-self:start}.livebearer-row>small{grid-column:1}}
+
+
+/* Keep brand/source references secondary to actual water-chemistry learning */
+.chemistry-brands>summary{display:flex;align-items:center;justify-content:space-between;gap:12px;cursor:pointer;list-style:none}
+.chemistry-brands>summary::-webkit-details-marker{display:none}
+.chemistry-brands>summary h2{margin:0}
+.chemistry-brands>summary>span{font-size:11px;color:#648276;white-space:nowrap}
+.chemistry-brands[open]>summary{margin-bottom:16px;padding-bottom:13px;border-bottom:1px solid #e7eee9}
+@media(max-width:640px){.chemistry-brands>summary{align-items:flex-start;flex-direction:column;gap:6px}.chemistry-brands>summary>span{white-space:normal}}
