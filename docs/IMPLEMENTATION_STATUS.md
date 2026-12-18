@@ -90,3 +90,11 @@ A checkbox moves to verified only after implementation, execution of its accepta
 - Added a beginner setup journey covering planning, inhabitants, equipment and water preparation, fishless cycling, testing, gradual stocking and maintenance.
 - Each setup step explains why it matters and the risk it prevents.
 - Status: UI and beginner guidance implemented in GitHub source. Fault-finding diagnosis and compatibility verdicts remain shells until evidence-backed engines and species/tank data are connected.
+
+
+## 18 December 2026 — Freshwater fish master register started
+- Created `research/catalogue/fish/freshwater-master-register.md`.
+- Added a first priority batch of ten fish, explicitly distinguishing seven existing preview records from new research candidates.
+- Added grouped candidate queues covering livebearers, characins, rasboras, danios/barbs, labyrinth fish, South American and African cichlids, catfish/loaches, rainbowfish/killifish, specialist fish and temperate fish.
+- Added a standard evidence dossier checklist and source log requirements for taxonomy, identification images/licensing, husbandry, compatibility, health, breeding, conservation, South African legality, invasive risk and sourcing.
+- Status: register created; candidate names are not yet all taxonomically verified or researched. Priority batch 01 is the next research task.
