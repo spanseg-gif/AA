@@ -280,3 +280,12 @@ Important limitations (not to be represented as completed):
 - Added eight initial intake entries covering Flourish Advance, Flourish Potassium, Prime, Daro Aqua Chlor, Neutral Regulator, Dolphin Cloudiness Remover Special, product-specific general tonics and product-specific Ich treatments. All remain research-pending or require exact identity/formula verification.
 - Updated Master Register, Data Dictionary, File Directory and Acceptance Tests to require canonical product records, variant-specific label/dose/safety evidence, separate freshwater Ich and marine Cryptocaryon pathways, dated South African retailer checks and image-rights clearance.
 - **Not implemented by this documentation change:** no new app product library UI, product detail pages, cross-section links, searchable chemistry product database or verified product dossiers have been created. Existing preview product cards remain prototype data. No build/deployment verification was performed for this documentation-only commit.
+
+
+## 18 December 2026 — My Aquarium optional learning fields and local privacy requirement
+- Added `research/my-aquarium/optional-fields-local-privacy.md`.
+- Requirement: all tank setup details are optional; users may create a tank with only a name and add dimensions, water type, pH, temperature, GH/KH, TDS, salinity, nitrogen-cycle readings, equipment, livestock and other details gradually.
+- Added requirement for beginner-friendly explanations on each field, expandable advanced detail, optional prompts and free-form private notes per tank and relevant journal records.
+- Recorded strict local-only privacy: tank data, readings, notes, photos, treatments and maintenance stay on the user's phone/device; no cloud database, analytics, AI or public/admin access. Any future backup/export must be user-initiated and local.
+- Current prototype uses browser local storage. This is not cloud sync or backup; browser/app data clearing or device loss may remove records. The privacy and no-network-transmission requirements still need implementation verification.
+- This commit records requirements and acceptance tests; it does not by itself change app storage behaviour or prove the existing UI meets the new requirements.
