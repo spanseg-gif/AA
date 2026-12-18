@@ -11,7 +11,6 @@
 - Marketplace must be completely hidden and inaccessible to ordinary users until deliberately activated; private development may proceed behind server-side feature gates.
 - A public GitHub Pages development preview is approved so the user can inspect and test the current build; it is not a production launch.
 - Account registration/login is a required future feature, but no authentication UI or public account flow should be exposed until a secure backend and access controls are implemented.
-
 - The project creator is the sole Main Admin initially. The Main Admin appoints and removes Sub-admins and assigns their permissions/instructions. Sub-admin authority is limited to explicitly granted permissions; it cannot include changing the Main Admin, self-promoting, appointing other admins, overriding the Main Admin, or activating Marketplace unless the Main Admin explicitly changes the policy later. The permission model must support granting broader or narrower responsibilities to individual Sub-admins in future, without requiring a redesign.
 - Normal-user account types include **Fish Fanatic / Buyer** and **Seller**. These are distinct user roles within the normal-user level, not administrator roles. Seller functionality and Marketplace access must remain unavailable while Marketplace is disabled; defining a Seller role does not make Marketplace visible or active. The account/permission design should allow a person to be authorised for buyer and seller capabilities without granting administrative privileges.
 - Plants and snails tabs were reported empty and are known work items.
@@ -35,15 +34,34 @@
 8. **Compatibility evidence model:** Agree risk categories and how uncertainty/conflicting studies are displayed.
 9. **Marketplace activation:** Define authorised roles, backend enforcement and release approval.
 10. **Brand assets:** Confirm which existing Base44 assets can be reused and their source files/licences.
+11. **Commercial pricing model:** The Main Admin has not yet selected the charging model or the buyer/seller pricing arrangement. Preserve the alternatives below until the Main Admin makes a final decision.
 
 No irreversible migration or production cutover should occur until the relevant decisions are documented and approved.
 
-- The sole Main Admin must control the platform's subscription pricing and access entitlements. This includes setting and changing monthly and yearly subscription rates; creating time-limited promotional offers, including a free month for a defined period; and granting or removing a free-access entitlement for an individual selected user. These controls must be enforced by the backend, not merely hidden or changed in the interface. Pricing and entitlement changes should be recorded in an audit history (who changed what, when, and the effective period). No Sub-admin or normal user may change platform pricing or grant free access unless the Main Admin later explicitly delegates a narrowly scoped permission. A promotion must have clear start/end dates and must not silently become a permanent price change.
+## Main Admin pricing and access controls
+- The sole Main Admin must control the platform's subscription pricing and access entitlements. This includes setting and changing monthly and yearly subscription rates; creating time-limited promotional offers, including a free month for a defined period; and granting or removing a free-access entitlement for an individual selected user. These controls must be enforced by the backend, not merely hidden or changed in the interface.
+- Pricing and entitlement changes should be recorded in an audit history (who changed what, when, and the effective period).
+- No Sub-admin or normal user may change platform pricing or grant free access unless the Main Admin later explicitly delegates a narrowly scoped permission.
+- A promotion must have clear start/end dates and must not silently become a permanent price change.
+- Main Admin pricing controls should be flexible enough to support monthly subscriptions, yearly subscriptions, one-time purchases, temporary promotions and individually granted free access, where applicable to the final approved model. This flexibility is a design requirement, not approval to activate every option.
 
-- The Main Admin pricing controls must include a clear switch/selector for the platform's charging model: recurring monthly subscription pricing versus a one-time purchase price. The user has not yet decided which model Aquarium Adventures will use. This is an open commercial decision, not a selected or active billing model. The system design should support configuring either model without committing to one now; do not activate billing, display a chosen price, or assume yearly billing remains part of the final offer until the Main Admin confirms the pricing model and options.
+## Buyer and Seller pricing — explicitly undecided
+The Main Admin is still considering these two alternatives:
 
-- **Proposed role-based pricing model (not yet approved):** Fish Fanatic / Buyer access may be offered as a one-time app purchase for everyday personal use, while Seller access may use a recurring monthly subscription. This is a possible commercial model to design for, not a final pricing decision. Keep buyer and seller entitlements separately configurable so the Main Admin can later choose one-time, monthly, yearly, promotional or free access per role/capability as appropriate. Do not assume a buyer purchase grants seller tools, or that a seller subscription is required for ordinary aquarium use. Final prices, exact entitlements, and how billing works for a person who has both Buyer and Seller capabilities remain undecided and require Main Admin approval.
+**Option A — subscription for both roles**
+- Fish Fanatic / Buyer access is charged as a monthly subscription.
+- Seller access is also charged as a monthly subscription.
+- The final price and exact entitlements for each role are not yet decided.
 
-- **Buyer + Seller pricing clarification:** If one person has both Fish Fanatic / Buyer and Seller capabilities, the Buyer once-off purchase does not replace or waive the Seller monthly subscription. They must pay the applicable Seller monthly subscription to use Seller/Marketplace functionality, even if they have already purchased Buyer access. Keep Buyer and Seller entitlements distinct and enforce Seller subscription status for Seller features. The Main Admin may still grant an explicit free entitlement or promotion under the pricing controls already specified. This clarifies the proposed pricing model; exact prices and final billing details remain undecided.
+**Option B — one-time Buyer purchase plus monthly Seller subscription**
+- Fish Fanatic / Buyer-only access is charged as a once-off purchase.
+- Seller access is charged as a monthly subscription.
+- If a person has both Buyer and Seller capabilities, the Seller monthly subscription is the applicable billing category; the person should not also be charged the Buyer once-off purchase fee under this proposed option.
+- Seller access would include ordinary Fish Fanatic / Buyer features, because the person is using the platform to sell as well as to use its aquarium features.
 
-- **Seller pricing takes precedence when roles overlap:** If an account has Seller capability, its pricing classification is Seller, even when the person also uses Fish Fanatic / Buyer features. The account pays the Seller subscription and is not additionally charged the Buyer once-off purchase price. Seller access includes the ability to use ordinary Fish Fanatic / Buyer features; the person is treated as a Seller for billing because they use the platform to sell. A person with Buyer capability only remains on the Buyer once-off purchase model. The Main Admin's explicit free-access and promotional controls still apply. Exact prices and final billing implementation remain undecided.
+**Decision status and implementation safeguards**
+- Neither Option A nor Option B is approved or selected. Do not describe either as the confirmed pricing rule.
+- Do not build or activate billing flows, show selected prices, or classify overlapping Buyer/Seller accounts for charging until the Main Admin confirms the model.
+- Keep role capabilities and billing entitlements configurable so the chosen model can be implemented without redesign.
+- The Main Admin's free-access and promotion controls must be able to apply according to the final approved policy.
+- A Buyer + Seller account must be supported as a possible role combination, but its final billing treatment remains conditional on which option the Main Admin selects.
