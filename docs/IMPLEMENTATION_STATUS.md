@@ -144,3 +144,13 @@ Build and deployment status for these commits must be verified from GitHub Actio
 - Key evidence cautions: locality-dependent wild *Apistogramma* parameters; delicate feeding and tankmate sensitivity for *Iriatherina werneri*; predatory/fin-nipping behaviour in dwarf pea puffers; restricted natural range and sourcing concerns for *Melanotaenia boesemani*; and local conservation warnings for *Boraras maculatus*.
 - No candidate is enabled for compatibility verdicts or stocking advice. No supplier commercial data or unlicensed images are included.
 - Build and deployment verification pending for the latest commits; confirm GitHub Actions and deployed preview before treating the live site as updated.
+
+## 18 December 2026 — Supplier research Batch 07 connected
+
+- Added `research/catalogue/supplier/verified-lookup-batch-07.md` with seven further supplier-derived candidates: api-api betta, phoenix rasbora, green tiger loach, Adolfo's cory, leopard bushfish, emerald dwarf danio and orange chromide.
+- Added all seven to `src/data/catalogue-research.ts` as research-only records, extending the batch union through Batch 07.
+- Updated the master catalogue intake register. Running supplier lookup count: **48 candidates across seven batches** (Batch 01 contains six; Batches 02–07 contain seven each).
+- Taxonomy handling: supplier “Betta api” is mapped provisionally to *Betta mulyadii* based on its 2025 original description, with source-label provenance retained; supplier *Botia hymenophysa* is recorded under *Syncrossus hymenophysa*; *Etroplus maculatus* is recorded under *Pseudetroplus maculatus* and may be researched in both freshwater and brackish views.
+- Important cautions: *Betta mulyadii* has a highly restricted, degraded known habitat and the describing authors proposed Critically Endangered status (not represented here as a confirmed official IUCN assessment); *Boraras merah* is IUCN Data Deficient with a reported decreasing trend; *Syncrossus hymenophysa* is a large, group-living loach requiring a very large footprint; *Ctenopoma acutirostre* is a predator; *Danio erythromicron* has distinct neutral/alkaline water needs from blackwater nano fish.
+- These records are discovery candidates only. None is enabled for stocking advice or compatibility verdicts. No supplier commercial data or unlicensed imagery is included.
+- GitHub Actions build/type-check and Pages deployment must pass before the live preview is considered updated. Browser/mobile review and all full profile, legality, conservation and image-rights checks remain outstanding.
