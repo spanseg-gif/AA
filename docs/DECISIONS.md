@@ -8,7 +8,9 @@
 - Research candidates, FishProfile records and completed/published profiles must be counted separately.
 - The general compatibility checker must work without a My Aquarium account and explain its reasoning.
 - The personalised checker must consider the user's actual aquarium context.
-- Marketplace must be completely hidden and inaccessible to ordinary users until deliberately activated.
+- Marketplace must be completely hidden and inaccessible to ordinary users until deliberately activated; private development may proceed behind server-side feature gates.
+- A public GitHub Pages development preview is approved so the user can inspect and test the current build; it is not a production launch.
+- Account registration/login is a required future feature, but no authentication UI or public account flow should be exposed until a secure backend and access controls are implemented.
 - Plants and snails tabs were reported empty and are known work items.
 - Mobile-first compact navigation is preferred.
 - The homepage has exactly five primary selections: Fresh Water, Marine Water, Brackish Water, Chemistry and Food.
