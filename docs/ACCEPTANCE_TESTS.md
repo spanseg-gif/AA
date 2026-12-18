@@ -130,3 +130,20 @@ For each execution record: date, commit SHA, environment/browser/device, steps, 
 - [ ] Compatibility Checker distinguishes general species-pair research from tank-specific compatibility based on actual inhabitants and tank conditions.
 - [ ] Compatibility results explain both positive and negative factors, context and uncertainty; no unsupported yes/no verdicts.
 - [ ] Fault Finding explains likely causes, supporting evidence, contradictory clues, urgency and what to test next; no definitive diagnosis without evidence.
+
+
+## Central product library and cross-section links — 18 December 2026
+- [ ] Each product has one canonical product identity; links from multiple app sections do not create duplicates.
+- [ ] Plants can surface relevant plant fertilisers/nutrients and open the same canonical full record under Chemistry → Products.
+- [ ] Food → Fish Nutrition can surface food supplements, vitamins, enrichers and tonics, with clear separation from medicines.
+- [ ] Fish Health can surface relevant medication records; full technical product information is centrally available under Chemistry → Products.
+- [ ] Chemistry product library filters by product type/function, water type, target organism, problem/condition, brand and active ingredient.
+- [ ] Product records explain purpose, what they do not do, suitable use, exclusions, exact variant, label-backed dosage, method, duration, monitoring and risks.
+- [ ] “General tonic” is not treated as a uniform product class; classify each exact product from its label/ingredients and distinguish supplements from medicines.
+- [ ] Freshwater Ich (*Ichthyophthirius multifiliis*) and marine white spot (*Cryptocaryon irritans*) are distinct disease/treatment contexts.
+- [ ] No generic dose is copied across brands, strengths, variants or water types; pending products display no invented dosage.
+- [ ] Shrimp, snails, corals, plants, fry and biofilter sensitivity is checked per product/variant before safety claims.
+- [ ] South African retailer listing, exact pack variant, price/stock check date and source are recorded; no undated availability claims.
+- [ ] Product image reuse permission/licence is recorded; uncleared images are not embedded and exact retailer links remain available.
+- [ ] Editing a canonical product updates all linked contextual cards without creating duplicate entries.
+- [ ] Search handles brand, product name, aliases, function and known misspellings; mobile product lists are searchable/filterable rather than long unfiltered lists.
