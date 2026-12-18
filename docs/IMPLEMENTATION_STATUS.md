@@ -321,3 +321,11 @@ Limitations and verification still required:
 - Important limitation: this is a data handoff and comparison-preparation UI only. The evidence-backed compatibility engine is still not implemented, so the preview cannot yet reliably tell the user which organisms will fit or explain a species-specific incompatibility. Do not present this handoff as a safety verdict.
 - Tank-specific compatibility must ultimately explain the reason for each result, including species evidence, tank footprint/volume, water type and chemistry, group needs, adult size, predation, aggression, plant suitability and uncertainty. Emergency transfer mode must prioritise animal welfare and distinguish temporary holding from permanent stocking.
 - Build, device interaction and all compatibility acceptance tests remain pending until verified.
+
+## 18 December 2026 — Catalogue navigation correction: catfish subcategories
+
+- Replaced the single mixed freshwater Catfish destination with separate directory pages for Corydoras and cory catfish, Plecos, Whiptails, Synodontis, Raphael/talking catfish, Banjo catfish, Glass catfish, upside-down catfish and other catfish.
+- Reclassified existing Corydoras, pleco and Raphael research records into their corresponding subcategory pages. The bronze cory preview is now under Corydoras and cory catfish.
+- Added a first whiptail research-candidate roster covering Rineloricaria, the L010A trade form, Farlowella, Sturisoma, Pseudohemiodon and Lamontichthys. These entries are explicitly research candidates, not verified profiles or stocking advice. Trade identities and taxonomy remain to be checked individually.
+- Navigation requirement: every catalogue domain (fish, plants, snails, shrimp/crustaceans, food, water-care products, fish medicines, plant treatments and other products) must use category → subcategory → item pages with direct category search and no single mixed catch-all list. Do not treat an empty tab or placeholder as a completed catalogue.
+- This is a first structural correction, not proof that every catalogue item has already been researched or populated. Continue filling and validating each subcategory without inventing species or product identities.
