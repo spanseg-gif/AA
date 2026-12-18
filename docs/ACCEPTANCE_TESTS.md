@@ -147,3 +147,19 @@ For each execution record: date, commit SHA, environment/browser/device, steps, 
 - [ ] Product image reuse permission/licence is recorded; uncleared images are not embedded and exact retailer links remain available.
 - [ ] Editing a canonical product updates all linked contextual cards without creating duplicate entries.
 - [ ] Search handles brand, product name, aliases, function and known misspellings; mobile product lists are searchable/filterable rather than long unfiltered lists.
+
+
+## My Aquarium optional setup fields, personal journal and local-only privacy — 18 December 2026
+- [ ] User can create and save a tank with only a name.
+- [ ] Dimensions, water type, pH, temperature, GH, KH, TDS, salinity, ammonia, nitrite, nitrate, equipment, inhabitants and all other setup details are optional.
+- [ ] Blank/unknown values never block save and are never silently treated as zero or a default measurement.
+- [ ] Beginner-friendly explanation accompanies optional fields; advanced technical detail is expandable.
+- [ ] Missing-field prompts are optional, dismissible and never block tank creation or use.
+- [ ] Dimension-based gross volume is labelled as an estimate and never overwrites manually entered usable volume.
+- [ ] Free-form private notes can be created, edited and deleted without completing structured fields.
+- [ ] Notes, readings, treatments and maintenance history remain associated with the correct tank.
+- [ ] My Aquarium personal content remains stored only on the user's phone/device; no server, analytics, AI or third-party transmission.
+- [ ] No cloud sync, account recovery or administrator access to private tank notes is claimed or implemented.
+- [ ] UI explains that clearing browser/app data, uninstalling/resetting or losing the phone may remove local records.
+- [ ] Any future backup/export is explicit, user-initiated and local.
+- [ ] Verify network traffic and storage behaviour on supported mobile devices before marking privacy acceptance tests complete.
