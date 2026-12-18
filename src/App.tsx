@@ -64,6 +64,7 @@ function App() {
   const [selectedGroup, setSelectedGroup] = useState<string | null>(null);
   const [compatibilitySpecies, setCompatibilitySpecies] = useState(['', '']);
   const [compatibilityMessage, setCompatibilityMessage] = useState('');
+  const [compatibilityCandidate, setCompatibilityCandidate] = useState('');
   const [tanks, setTanks] = useState<Tank[]>([]);
   const [, setDemoFishName] = useState(DEMO_FISH[0]);
   const [selectedTankId, setSelectedTankId] = useState('');
@@ -539,6 +540,7 @@ function App() {
               {active === 'Compatibility Checker' && (
                 <div className="selection-block compatibility-panel">
                   <h2>Compatibility Checker</h2>
+                  {compatibilityCandidate&&<div className="tank-compatibility-context"><h3>Can I add {compatibilityCandidate} to this tank?</h3><p>The selected tank's current recorded occupants are the comparison group. The intended check must compare the proposed addition with every fish, plant, shrimp, snail and other recorded organism, including quantities and tank conditions.</p>{(()=>{const t=tanks.find(x=>x.id===selectedTankId);return t?<><h4>Existing tank community · {t.name}</h4>{(t.fish||[]).map(f=><p key={f.id}>{f.quantity} × {f.name} ({f.group||'Fish'})</p>)}{(t.plantEntries||[]).map(p=><p key={p.id}>{p.quantity||1} × {p.name} (Plant)</p>)}{!(t.fish||[]).length&&!(t.plantEntries||[]).length&&<p>No inhabitants are recorded yet. Add the current occupants to My Aquarium for a meaningful whole-tank check.</p>}<p>Water type: {t.waterType||'not entered'} · Volume: {t.volume||'not entered'} L · Temperature: {t.parameters?.temperature||'not entered'} · pH: {t.parameters?.ph||'not entered'}</p></>:<p>Tank not found. Return to My Aquarium and select it again.</p>})()}<div className="cross-note"><AlertCircle size={17}/> This is the proposed-addition workflow, but the evidence-backed compatibility engine is not yet connected. No safe/unsafe verdict can currently be calculated.</div><button className="text-button" onClick={()=>{setCompatibilityCandidate('');setSelectedTankId('');}}>Exit proposed-addition check</button></div>}
                   <div className="tank-compatibility-context">
                     <h3>Tank-to-tank / emergency transfer check</h3>
                     <p>Select the tank the inhabitants are coming from, then choose the destination tank you may need to move them into.</p>
@@ -567,7 +569,7 @@ function App() {
                 </div>
               )}
 
-              {active === 'My Aquarium' && <MyAquarium onTanksChange={next => setTanks(next as unknown as Tank[])} onSelectTank={setSelectedTankId} onOpenCompatibility={id=>{setRelocationSourceTankId(id);setSelectedTankId('');setCompatibilitySpecies(['','']);setCompatibilityMessage('');navigate('Compatibility Checker');}} />}
+              {active === 'My Aquarium' && <MyAquarium onTanksChange={next => setTanks(next as unknown as Tank[])} onSelectTank={setSelectedTankId} onOpenCompatibility={id=>{setRelocationSourceTankId(id);setSelectedTankId('');setCompatibilityCandidate('');setCompatibilitySpecies(['','']);setCompatibilityMessage('');navigate('Compatibility Checker');}} onCheckAddition={(id,candidate)=>{setSelectedTankId(id);setRelocationSourceTankId('');setCompatibilityCandidate(candidate);setCompatibilitySpecies([candidate,'']);setCompatibilityMessage('');navigate('Compatibility Checker');}} />}
               {active === 'Beginner Tank' && (
                 <div className="beginner-tank-page">
                   <div className="selection-block">
