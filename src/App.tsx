@@ -1,61 +1,67 @@
 import { useMemo, useState } from 'react';
 import {
-  BookOpen, Fish, Leaf, Search, Shell, Waves, Plus,
-  ChevronRight, Droplets, Menu, X, Sparkles, FlaskConical,
-  AlertCircle, ArrowLeft, Sprout, Layers3,
+  Fish, Leaf, Search, Shell, Waves, Plus, ChevronRight, Droplets,
+  Menu, X, Sparkles, FlaskConical, AlertCircle, ArrowLeft, HeartPulse,
+  Utensils, Shrimp as ShrimpIcon, BookOpen, Layers3,
 } from 'lucide-react';
 import {
-  CHEMISTRY_TOPICS, CRUSTACEAN_GROUPS, FISH_GROUPS, WATER_TYPE_ORGANISM_GROUPS,
-  PLANT_GROUPS_BY_WATER, SNAIL_GROUPS_BY_WATER, WATER_TYPE_LABELS,
-  WATER_TYPES, type WaterType,
+  CHEMISTRY_TOPICS, WATER_TYPE_LABELS, WATER_TYPES,
+  WATER_TYPE_CATEGORIES, type WaterType,
 } from './domain/taxonomy';
 
-type Page = 'Home' | 'Fish' | 'Shrimp' | 'Plants' | 'Snails' | 'Chemistry' | 'AI Search' | 'My Aquarium' | 'Fault Finding';
+type Page = 'Home' | 'Fresh Water' | 'Marine Water' | 'Brackish Water' | 'Chemistry' | 'Food' | 'AI Search' | 'My Aquarium' | 'Fault Finding' | 'Compatibility Checker';
 const primaryPages: { name: Page; icon: typeof Fish; description: string }[] = [
-  { name: 'Fish', icon: Fish, description: 'Explore freshwater, brackish and marine fish.' },
-  { name: 'Shrimp', icon: Droplets, description: 'Explore shrimp and the wider crustacean directory.' },
-  { name: 'Plants', icon: Leaf, description: 'Find aquatic plants for their suitable water types.' },
-  { name: 'Snails', icon: Shell, description: 'Explore freshwater, brackish and marine snails.' },
-  { name: 'Chemistry', icon: FlaskConical, description: 'Understand water types, tests and aquarium chemistry.' },
+  { name: 'Fresh Water', icon: Waves, description: 'Explore freshwater fish, crustaceans, snails, plants and other life.' },
+  { name: 'Marine Water', icon: Fish, description: 'Explore marine fish, reef life, corals, anemones and invertebrates.' },
+  { name: 'Brackish Water', icon: Droplets, description: 'Explore organisms verified for brackish environments.' },
+  { name: 'Chemistry', icon: FlaskConical, description: 'Understand water parameters, testing and aquarium chemistry.' },
+  { name: 'Food', icon: Utensils, description: 'Explore food types and species-specific feeding guidance.' },
 ];
-const waterTypes = WATER_TYPES;
+const waterPage: Record<WaterType, Page> = {
+  Freshwater: 'Fresh Water',
+  Marine: 'Marine Water',
+  Brackish: 'Brackish Water',
+};
+const pageWater: Partial<Record<Page, WaterType>> = {
+  'Fresh Water': 'Freshwater',
+  'Marine Water': 'Marine',
+  'Brackish Water': 'Brackish',
+};
 
 function App() {
   const [active, setActive] = useState<Page>('Home');
   const [menuOpen, setMenuOpen] = useState(false);
   const [search, setSearch] = useState('');
   const [waterType, setWaterType] = useState<WaterType | null>(null);
-  const [selectedGroup, setSelectedGroup] = useState<string | null>(null);
+  const [selectedCategory, setSelectedCategory] = useState<string | null>(null);
+  const [selectedSubcategory, setSelectedSubcategory] = useState<string | null>(null);
 
   const navigate = (page: Page) => {
     setActive(page);
-    setWaterType(null);
-    setSelectedGroup(null);
+    setWaterType(pageWater[page] ?? null);
+    setSelectedCategory(null);
+    setSelectedSubcategory(null);
     setSearch('');
     setMenuOpen(false);
   };
-  const chooseWaterType = (type: WaterType) => {
-    setWaterType(type);
-    setSelectedGroup(null);
-  };
-  const currentGroups = useMemo(() => {
-    if (active === 'Fish' && waterType) return FISH_GROUPS[waterType];
-    if (active === 'Plants' && waterType) return PLANT_GROUPS_BY_WATER[waterType];
-    if (active === 'Snails' && waterType) return SNAIL_GROUPS_BY_WATER[waterType];
-    return [];
-  }, [active, waterType]);
+  const currentWaterType = pageWater[active] ?? waterType;
+  const categories = currentWaterType ? WATER_TYPE_CATEGORIES[currentWaterType] : [];
+  const currentCategory = categories.find(item => item.label === selectedCategory);
+  const filteredCategories = useMemo(
+    () => categories.filter(item => item.label.toLowerCase().includes(search.toLowerCase())),
+    [categories, search],
+  );
 
-  const isWaterDirectory = active === 'Fish' || active === 'Plants' || active === 'Snails';
-  const filteredGroups = currentGroups.filter(group => group.toLowerCase().includes(search.toLowerCase()));
-  const pageDescription: Partial<Record<Page, string>> = {
-    Fish: 'Fish are organised by water type first. Choose an environment to explore its groups.',
-    Shrimp: 'The wider Crustaceans directory includes shrimp, crayfish, crabs and other crustaceans.',
-    Plants: 'Plants remain a dedicated directory and are also discoverable under every water type they are verified to tolerate.',
-    Snails: 'Snails remain a dedicated directory and are also discoverable under every water type they are verified to tolerate.',
-    Chemistry: 'Learn how water chemistry works in freshwater, brackish and marine systems. Values must be interpreted in context.',
-    'AI Search': 'Search the AA catalogue by common name, scientific name, synonym or natural-language question. Live catalogue search is not connected yet.',
-    'My Aquarium': 'Your tanks will have separate workspaces and records. This preview does not yet save aquarium data.',
-    'Fault Finding': 'Describe what is happening in your aquarium. Diagnostic guidance must consider the full context and uncertainty.',
+  const descriptions: Partial<Record<Page, string>> = {
+    'Fresh Water': 'Choose an organism group, then explore its subcategories. Species appear here only when freshwater suitability has been researched and verified.',
+    'Marine Water': 'Explore marine life by organism group. Corals and anemones are separate groups; species-level care and suitability require evidence review.',
+    'Brackish Water': 'Choose an organism group, then explore organisms with evidence-supported brackish tolerance. Salinity and life-stage needs matter.',
+    Chemistry: 'Learn how water chemistry works across freshwater, brackish and marine systems. Interpret readings in context.',
+    Food: 'Explore food categories and feeding guidance linked to the needs of individual species. Product and retailer listings are not connected yet.',
+    'AI Search': 'Search by common name, scientific name, synonym, trade name or natural-language question.',
+    'My Aquarium': 'Manage separate aquarium workspaces, inhabitants, water readings and maintenance. Saving data is not connected in this preview.',
+    'Fault Finding': 'Describe symptoms and a timeline. Diagnostic guidance should explain possible causes and uncertainty.',
+    'Compatibility Checker': 'Compare two or more organisms and understand the reasons behind compatibility risks. The live evidence engine is not connected yet.',
   };
 
   return (
@@ -81,6 +87,8 @@ function App() {
               <Icon size={18} /><span>{name}</span>
             </button>
           ))}
+          <button className={`nav-item ${active === 'Compatibility Checker' ? 'selected' : ''}`} onClick={() => navigate('Compatibility Checker')}><HeartPulse size={18} /><span>Compatibility Checker</span></button>
+          <button className={`nav-item ${active === 'AI Search' ? 'selected' : ''}`} onClick={() => navigate('AI Search')}><Search size={18} /><span>AI Search</span></button>
           <div className="nav-divider" />
           <div className="nav-label">YOUR AQUARIUM</div>
           <button className={`nav-item ${active === 'My Aquarium' ? 'selected' : ''}`} onClick={() => navigate('My Aquarium')}><Waves size={18} /><span>My Aquarium</span></button>
@@ -96,7 +104,7 @@ function App() {
                   <span className="eyebrow"><Sparkles size={14} /> A HEALTHIER AQUARIUM STARTS HERE</span>
                   <h1>Make every tank<br /><em>a thriving world.</em></h1>
                   <p>Explore aquatic life, understand its needs, and make more confident choices for your aquarium.</p>
-                  <button className="primary-button" onClick={() => navigate('Fish')}>Explore the catalogue <ChevronRight size={17} /></button>
+                  <button className="primary-button" onClick={() => navigate('Fresh Water')}>Explore the catalogue <ChevronRight size={17} /></button>
                 </div>
                 <div className="welcome-art" aria-hidden="true">
                   <div className="sun-glow" /><div className="plant plant-one" /><div className="plant plant-two" />
@@ -105,7 +113,7 @@ function App() {
                 </div>
               </section>
               <section className="section-block">
-                <div className="section-heading"><div><span className="eyebrow">DISCOVER</span><h2>Explore the aquarium</h2></div><span className="subtle">Five primary directories</span></div>
+                <div className="section-heading"><div><span className="eyebrow">DISCOVER</span><h2>Explore Aquarium Adventures</h2></div><span className="subtle">Five primary selections</span></div>
                 <div className="category-grid category-grid-five">
                   {primaryPages.map(({ name, icon: Icon, description }, index) => (
                     <button className="category-card" key={name} onClick={() => navigate(name)}>
@@ -125,64 +133,72 @@ function App() {
             <section className="section-page">
               <button className="back-button" onClick={() => navigate('Home')}><ArrowLeft size={15} /> Home</button>
               <span className="eyebrow">AQUARIUM ADVENTURES / {active.toUpperCase()}</span>
-              <h1>{active === 'Shrimp' ? 'Crustaceans' : active}</h1>
-              <p className="page-intro">{pageDescription[active]}</p>
+              <h1>{active}</h1>
+              <p className="page-intro">{descriptions[active]}</p>
 
-              {isWaterDirectory && !waterType && (
+              {currentWaterType && (
                 <div className="selection-block">
-                  <h2>Choose water type</h2>
-                  <p>Only organisms with researched suitability should appear in each water-type view.</p>
-                  <div className="water-grid">
-                    {waterTypes.map(type => <button className="water-card" key={type} onClick={() => chooseWaterType(type)}><span><Droplets size={19} /></span><strong>{WATER_TYPE_LABELS[type]}</strong><ChevronRight size={17} /></button>)}
+                  <div className="selection-title">
+                    <div><h2>{WATER_TYPE_LABELS[currentWaterType]}</h2><p>Choose an organism category</p></div>
+                    <button className="text-button" onClick={() => { setSelectedCategory(null); setSelectedSubcategory(null); }}>Reset selection</button>
                   </div>
-                </div>
-              )}
-
-              {active === 'Shrimp' && (
-                <div className="selection-block">
-                  <h2>Crustacean groups</h2>
-                  <p>The homepage entry is Shrimp; the catalogue structure retains the broader Crustaceans scope.</p>
-                  <div className="group-grid">{CRUSTACEAN_GROUPS.map(group => <button className={`group-chip ${selectedGroup === group ? 'active' : ''}`} key={group} onClick={() => setSelectedGroup(group)}>{group}<ChevronRight size={15} /></button>)}</div>
-                  <div className="cross-note"><Layers3 size={17} /> Each record will also carry its verified water-type classification.</div>
-                  {selectedGroup && <div className="empty-state compact-empty"><span className="empty-icon"><BookOpen size={24} /></span><h2>{selectedGroup}</h2><p>Category structure only. Verified records and research status will be connected after the catalogue data layer is built.</p></div>}
-                </div>
-              )}
-
-              {isWaterDirectory && waterType && (
-                <div className="selection-block">
-                  <div className="selection-title"><div><h2>{WATER_TYPE_LABELS[waterType]}</h2><p>Directory groups for this environment</p></div><button className="text-button" onClick={() => setWaterType(null)}>Change water type</button></div>
-                  <div className="group-grid">{filteredGroups.map(group => <button className={`group-chip ${selectedGroup === group ? 'active' : ''}`} key={group} onClick={() => setSelectedGroup(group)}>{group}<ChevronRight size={15} /></button>)}</div>
-                  {waterType === 'Marine' && active === 'Plants' && <p className="cross-note"><Sprout size={17} /> Marine algae and seagrasses are distinguished from freshwater aquatic plants.</p>}
-                  {selectedGroup && <div className="empty-state compact-empty"><span className="empty-icon"><BookOpen size={24} /></span><h2>{selectedGroup}</h2><p>This group is part of the directory structure. Verified profiles and research status will be connected after the catalogue data layer is built.</p></div>}
+                  <div className="category-grid">
+                    {filteredCategories.map((category, index) => (
+                      <button className="category-card" key={category.id} onClick={() => { setSelectedCategory(category.label); setSelectedSubcategory(null); }}>
+                        <span className={`category-icon tone-${index % 5}`}>{category.id.includes('plant') ? <Leaf size={21} /> : category.id.includes('snail') || category.id.includes('mollusc') ? <Shell size={21} /> : category.id.includes('crust') || category.id.includes('shrimp') ? <Droplets size={21} /> : <Fish size={21} />}</span>
+                        <strong>{category.label}</strong><span>{category.description}</span><ChevronRight className="card-arrow" size={17} />
+                      </button>
+                    ))}
+                  </div>
+                  {currentCategory && (
+                    <div className="selection-block nested-selection">
+                      <div className="selection-title"><div><h2>{currentCategory.label}</h2><p>Choose a subcategory</p></div><button className="text-button" onClick={() => { setSelectedCategory(null); setSelectedSubcategory(null); }}>All categories</button></div>
+                      <div className="group-grid">{currentCategory.subcategories.map(item => <button className={`group-chip ${selectedSubcategory === item ? 'active' : ''}`} key={item} onClick={() => setSelectedSubcategory(item)}>{item}<ChevronRight size={15} /></button>)}</div>
+                      {selectedSubcategory && <div className="empty-state compact-empty"><span className="empty-icon"><BookOpen size={24} /></span><h2>{selectedSubcategory}</h2><p>This is a navigation category only. Verified species records, profiles and evidence are not connected to the interface yet. No species suitability is implied by this category label.</p></div>}
+                    </div>
+                  )}
+                  <div className="cross-note"><Layers3 size={17} /> The same canonical species record will be discoverable through every verified applicable water type; categories do not create duplicate species records.</div>
                 </div>
               )}
 
               {active === 'Chemistry' && (
-                <>
-                  <div className="selection-block">
-                    <h2>Water environments</h2>
-                    <div className="water-grid">{waterTypes.map(type => <button className="water-card" key={type} onClick={() => chooseWaterType(type)}><span><Droplets size={19} /></span><strong>{type === 'Marine' ? 'Marine / Saltwater' : type}</strong><ChevronRight size={17} /></button>)}</div>
-                    {waterType && <div className="marine-list"><h3>{WATER_TYPE_LABELS[waterType]} organism directory</h3><p>Only organisms with evidence-supported suitability belong in this view. Species-level classifications and salinity requirements must be reviewed before publication.</p><div className="group-grid">{WATER_TYPE_ORGANISM_GROUPS[waterType].map(item => <span className="group-chip static-chip" key={item}>{item}</span>)}</div></div>}
-                  </div>
-                  <div className="selection-block">
-                    <h2>Water chemistry topics</h2>
-                    <div className="topic-grid">{CHEMISTRY_TOPICS.map(topic => <button className="topic-chip" key={topic} onClick={() => setSelectedGroup(topic)}>{topic}</button>)}</div>
-                    {selectedGroup && CHEMISTRY_TOPICS.includes(selectedGroup) && <div className="empty-state compact-empty"><span className="empty-icon"><FlaskConical size={24} /></span><h2>{selectedGroup}</h2><p>Topic structure reserved for evidence-based explanations, test interpretation, interactions, safe actions and source references.</p></div>}
-                  </div>
-                </>
+                <div className="selection-block">
+                  <h2>Water chemistry topics</h2>
+                  <div className="topic-grid">{CHEMISTRY_TOPICS.map(topic => <button className="topic-chip" key={topic} onClick={() => setSelectedSubcategory(topic)}>{topic}</button>)}</div>
+                  {selectedSubcategory && CHEMISTRY_TOPICS.includes(selectedSubcategory) && <div className="empty-state compact-empty"><span className="empty-icon"><FlaskConical size={24} /></span><h2>{selectedSubcategory}</h2><p>Topic structure reserved for evidence-based explanations, test interpretation, interactions, safe actions and source references.</p></div>}
+                </div>
+              )}
+
+              {active === 'Food' && (
+                <div className="selection-block">
+                  <h2>Food categories</h2>
+                  <p>Feeding guidance will be linked to species profiles and life stages. These are planned navigation groups, not product recommendations.</p>
+                  <div className="group-grid">{['Flakes and micro-granules','Sinking pellets and wafers','Frozen foods','Live foods','Freeze-dried foods','Gel foods','Algae and vegetable foods','Specialist and species-specific diets'].map(item => <button className={`group-chip ${selectedSubcategory === item ? 'active' : ''}`} key={item} onClick={() => setSelectedSubcategory(item)}>{item}<ChevronRight size={15} /></button>)}</div>
+                  {selectedSubcategory && <div className="empty-state compact-empty"><h2>{selectedSubcategory}</h2><p>Food information and species-specific feeding records are not connected yet.</p></div>}
+                </div>
+              )}
+
+              {active === 'Compatibility Checker' && (
+                <div className="selection-block">
+                  <h2>General compatibility checker</h2>
+                  <p>This public tool is intended for anyone, even without a My Aquarium setup. It will compare two or more species and explain the likely mechanisms behind risks—not just show a yes/no result.</p>
+                  <div className="group-grid">{['Aggression and territorial behaviour','Fin-nipping and harassment','Predation and prey size','Competition for food and space','Adult size and tank footprint','Water parameters and habitat','Group size, age and sex','Breeding behaviour and individual variation'].map(item => <span className="group-chip static-chip" key={item}>{item}</span>)}</div>
+                  <div className="cross-note"><AlertCircle size={17} /> Interface and requirement only. Species selection, evidence-backed compatibility calculations and result explanations are not implemented yet.</div>
+                  <div className="setup-link"><HeartPulse size={16} /> A separate personalised compatibility checker belongs inside each My Aquarium tank and must use that tank's actual inhabitants, quantities, dimensions and water conditions.</div>
+                </div>
               )}
 
               {active === 'AI Search' && (
                 <div className="selection-block">
                   <h2>Search Aquarium Adventures</h2>
-                  <p>Search will recognise common names, scientific names, synonyms, trade names and spelling variations. Results will distinguish published profiles from research candidates.</p>
+                  <p>Common names are primary. Search must also recognise scientific names, synonyms, trade names and spelling variations without creating duplicate species records.</p>
                   <label className="search-box"><Search size={18} /><input value={search} onChange={event => setSearch(event.target.value)} placeholder="Try a common name, scientific name or aquarium question…" /></label>
                   <div className="cross-note"><AlertCircle size={17} /> Search interface foundation only. It is not connected to a live catalogue or external research service yet.</div>
                 </div>
               )}
 
               {active === 'My Aquarium' && (
-                <div className="empty-state"><span className="empty-icon"><Waves size={27} /></span><h2>Your aquarium space</h2><p>Multiple tank workspaces, tank-specific information and inhabitant tracking are planned. This GitHub preview does not yet save personal aquarium data.</p><button className="primary-button" disabled><Plus size={17} /> Add an aquarium</button><div className="setup-link"><BookOpen size={16} /> Beginner Setups belongs inside My Aquarium and will be added as a guided setup journey.</div></div>
+                <div className="empty-state"><span className="empty-icon"><Waves size={27} /></span><h2>Your aquarium space</h2><p>Each tank will have its own workspace, records and personalised compatibility checker. This GitHub preview does not yet save aquarium data.</p><button className="primary-button" disabled><Plus size={17} /> Add an aquarium</button><div className="setup-link"><BookOpen size={16} /> Beginner Setups belongs inside My Aquarium and will be added as a guided setup journey.</div></div>
               )}
               {active === 'Fault Finding' && (
                 <div className="empty-state"><span className="empty-icon"><AlertCircle size={27} /></span><h2>Describe the problem</h2><p>Fault Finding will accept ordinary-language observations, a timeline and optional water readings. It will explain possible causes and uncertainty rather than claim an unverified diagnosis.</p><label className="search-box"><Search size={18} /><input placeholder="Describe what is happening in your aquarium…" /></label></div>
