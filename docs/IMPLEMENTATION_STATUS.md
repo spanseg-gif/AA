@@ -272,3 +272,11 @@ Important limitations (not to be represented as completed):
 - Research basis includes University of Florida IFAS Ich guidance, Merck Veterinary Manual, manufacturer product labels, FAO fish nutrition reviews, a 2023 microalgae meta-analysis, and South African retailer catalogues. Conflicting product claims and unverified ingredients are flagged rather than assumed.
 - Files changed: `src/App.tsx`, `src/styles.css`, `src/data/aquarium-products.ts`, new `src/data/learning-guides.ts`.
 - Build/type-check and Pages deployment must pass before claiming the new version is live. No manual phone testing has yet been completed.
+
+
+## 18 December 2026 — Central product register established
+- Created `research/chemistry/product-register.md` as the canonical product intake/research register.
+- Defined a single canonical product identity with many-to-many contextual links: Plants, Food/Fish Nutrition, Fish Health, invertebrate health, Water Preparation, Water Clarity, Algae Control, Chemistry, Fault Finding and My Aquarium.
+- Added eight initial intake entries covering Flourish Advance, Flourish Potassium, Prime, Daro Aqua Chlor, Neutral Regulator, Dolphin Cloudiness Remover Special, product-specific general tonics and product-specific Ich treatments. All remain research-pending or require exact identity/formula verification.
+- Updated Master Register, Data Dictionary, File Directory and Acceptance Tests to require canonical product records, variant-specific label/dose/safety evidence, separate freshwater Ich and marine Cryptocaryon pathways, dated South African retailer checks and image-rights clearance.
+- **Not implemented by this documentation change:** no new app product library UI, product detail pages, cross-section links, searchable chemistry product database or verified product dossiers have been created. Existing preview product cards remain prototype data. No build/deployment verification was performed for this documentation-only commit.
