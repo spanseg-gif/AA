@@ -372,3 +372,14 @@ Limitations and verification still required:
 - **AI is not live yet:** the GitHub Pages preview is static and has no secure backend endpoint. The AI button currently explains this limitation and confirms that no tank data was sent. A secure serverless/backend endpoint and private provider credential must be provisioned before a model can be called.
 - Important coverage limitation: only the small connected freshwater fish preview records are checked. Most fish, all marine/brackish organisms, plants, shrimp, snails, corals and other invertebrates still return unknown until their evidence dossiers are connected. The rule set is preliminary and not a stocking approval.
 - Build, browser interaction, mobile layout and compatibility accuracy tests must pass before this work can be marked verified. No live AI result is claimed.
+
+
+## 19 December 2026 — Supabase AI backend provisioned (not yet user-facing)
+
+- Created the separate Supabase project `Aquarium Adventures` in `eu-central-1` (Frankfurt), project ref `xistpaxjseojbbnhxrui`. Supabase reports `ACTIVE_HEALTHY`.
+- User reports that the OpenAI API credential was saved in Supabase Edge Function Secrets as `OPENAI_API_KEY`. The credential was not shared again in chat or committed to GitHub.
+- Deployed Supabase Edge Function `aa-ai` (version 1) with JWT verification enabled. It defines task routes for AI Search, research assistance, compatibility review, Fault Finding and data-quality review; applies request size/task checks, tank-data consent checks, CORS restrictions and server-side credential access; requests web search and does not store Responses API output.
+- **Not connected to the public frontend yet.** Current GitHub Pages app has no sign-in/authentication flow. The endpoint requires an authenticated Supabase user JWT and rejects anonymous/public-key-only requests. Do not bypass this protection or expose an unrestricted paid AI endpoint.
+- **Not yet verified end-to-end:** secret availability, OpenAI model/tool compatibility, API quota, citation extraction, endpoint response, rate limiting and task-specific acceptance tests. AI remains unavailable in the public app until authentication and abuse controls are designed and tested.
+- My Aquarium privacy requirement remains strict: tank information must only be sent after explicit per-action consent. No cloud tank storage or automatic background transmission is authorised.
+- No AI findings may automatically publish or overwrite catalogue/profile data. Research results remain proposed, sourced candidates pending human review.
