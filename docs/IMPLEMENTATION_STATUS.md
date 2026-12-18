@@ -246,3 +246,13 @@ Important limitations (not to be represented as completed):
 - The visual changes have not yet been manually tested on the user's phone. GitHub build/type-check and Pages deployment must pass before claiming the new preview is live.
 - The broader logo/brand treatment has not been redesigned or approved. Existing emblem-only header correction remains; hero artwork still needs a separate design review.
 - Livebearers remain a partial directory: Molly is independently listed as research-pending, not a completed species profile.
+
+
+## 18 December 2026 — Searchable, visual directory and brand refresh
+
+- Added a consistent search field at organism-group and species-group levels across freshwater, brackish and marine navigation. Users can jump to a group and filter matching fish records by common name, scientific name and recorded former names without repeatedly scrolling long lists.
+- Replaced the text-only livebearer rows with responsive image-first species cards. Added a distinct Common Molly (*Poecilia sphenops*) card with a Commons CC0 image and source attribution; it is not used to claim that every trade fish sold as “Molly” is this species.
+- Added a responsive visual-card treatment for the livebearer directory and reused the common search control throughout all organism directories. Where a category has no connected researched records, the page must say so rather than inventing species or images.
+- Redesigned the header emblem and homepage hero wordmark as a simpler, consistent fish-and-water identity. This is a new design pass, not a claim that the user has approved it.
+- Changes committed in `src/App.tsx`, `src/styles.css`, `public/brand/aquarium-adventure-icon.svg` and `public/brand/aquarium-adventure-logo.svg`.
+- The preview is still a development build. GitHub Actions build/type-check and Pages deployment must pass; phone-size visual review and user approval remain outstanding.
