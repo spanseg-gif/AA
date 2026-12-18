@@ -164,3 +164,13 @@ Build and deployment status for these commits must be verified from GitHub Actio
 - Important cautions: *Macrognathus siamensis* adult-size sources disagree; tiger-barb trade identity is not always reliable; *Dichotomyctere nigroviridis* has variable salinity guidance and predatory behaviour; *Monodactylus sebae* and *Scatophagus argus* are large fish with cross-salinity life histories, not casual beginner brackish choices.
 - These are discovery candidates only, not completed care profiles, compatibility evidence or stocking advice. South African legality/invasive-risk, provenance, full care dossiers and image rights remain outstanding.
 - Batch 07 build/type-check and Pages deployment both completed successfully (workflow runs `50307075796` and `50307075841`). Batch 08 verification is pending; do not claim the live preview has updated until its own Actions workflows pass.
+
+
+## 18 December 2026 — Supplier research Batch 09 connected
+
+- Added `research/catalogue/supplier/verified-lookup-batch-09.md` with seven new fish candidates: Adonis pleco, horseface loach (supplier identity unresolved), spotted Raphael catfish, yellowtail tetra, Lyons' cichlid, Temminck's bristlenose and blue acara.
+- Added all seven as research-only records in `src/data/catalogue-research.ts` and extended the batch type through Batch 09. Running total: **62 supplier-derived lookup candidates across nine batches**.
+- The app-connected candidate data now contains **42 records** from Batches 04–09. Batches 01–03 remain in research documents and are not yet app-connected.
+- Key research cautions: horseface-loach trade names are affected by historic species misidentification; *Acanthicus adonis* adult-size reports conflict substantially; *Amphilophus lyonsi* remains listed as Endangered in its 2019 IUCN assessment despite a 2022 rediscovery paper; captive blue acara lines may have uncertain provenance.
+- These are discovery candidates only, not completed care profiles, compatibility evidence or stocking advice. South African legality/invasive-risk, provenance, full care dossiers and image rights remain outstanding.
+- Batch 08 build/type-check and GitHub Pages deployment both completed successfully (workflow runs `50334718081` and `50334717999`). Batch 09 verification is pending; do not claim the live preview has updated until its own Actions workflows pass.
