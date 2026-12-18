@@ -270,3 +270,17 @@
 .beginner-step-list article p,.beginner-step-list article span{font-size:14px;line-height:1.7;color:#4a6276;margin:0 0 7px}
 .beginner-step-list article strong{display:block;font-size:13px;color:#087d91;margin:7px 0 3px}
 @media(max-width:760px){.tank-tools-grid{grid-template-columns:1fr}.beginner-step-list article{grid-template-columns:38px minmax(0,1fr);gap:10px;padding:13px}.beginner-step-list article>b{width:36px;height:36px}}
+
+
+/* Preview review: readable livebearer directory rows */
+.livebearer-directory{margin-top:18px}
+.livebearer-list{display:grid;gap:9px}
+.livebearer-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 14px;align-items:center;padding:14px 15px;border:1px solid #e2ece6;background:#fbfdfb;border-radius:11px}
+.livebearer-row>div{display:flex;flex-direction:column;gap:4px;min-width:0}
+.livebearer-row strong{font:700 13px Manrope,sans-serif;color:#244b42}
+.livebearer-row em{font-size:11px;color:#82958f}
+.livebearer-row>small{grid-column:1/-1;color:#82958f;font-size:10px;line-height:1.55}
+.livebearer-status{font-size:10px;font-weight:700;color:#36775d;background:#eaf4ed;border-radius:20px;padding:6px 9px;text-align:center}
+.livebearer-status.pending{color:#8b6a35;background:#f8f1e4}
+.livebearer-pending{border-style:dashed}
+@media(max-width:640px){.livebearer-row{grid-template-columns:1fr;gap:8px}.livebearer-status{justify-self:start}.livebearer-row>small{grid-column:1}}
