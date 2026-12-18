@@ -137,8 +137,8 @@ function App() {
           {menuOpen ? <X size={21} /> : <Menu size={21} />}
         </button>
         <button className="brand" onClick={() => navigate('Home')} aria-label="Aquarium Adventures home">
-          <span className="brand-mark"><img src="/AA/brand/aquarium-adventure-icon.svg" alt="" /></span>
-          <span><strong>Aquarium</strong><small>ADVENTURE</small></span>
+          <span className="brand-mark"><img src="/AA/brand/aquarium-adventure-logo.svg" alt="" /></span>
+          <span className="brand-copy"><strong>Aquarium Adventure</strong><small>Your Addiction, Our Solution</small></span>
         </button>
         <span className="topbar-note">DEVELOPMENT PREVIEW · Work in progress</span>
         <button className="topbar-search" onClick={() => navigate('AI Search')}><Search size={16} /> AI Search</button>
@@ -171,6 +171,7 @@ function App() {
                   <span className="eyebrow"><Sparkles size={14} /> A HEALTHIER AQUARIUM STARTS HERE</span>
                   <h1>Make every tank<br /><em>a thriving world.</em></h1>
                   <p>Explore aquatic life, understand its needs, and make more confident choices for your aquarium.</p>
+                  <span className="welcome-slogan">Your Addiction, Our Solution</span>
                   <button className="primary-button" onClick={() => navigate('Fresh Water')}>Explore the catalogue <ChevronRight size={17} /></button>
                 </div>
                 <div className="welcome-art"><img src="/AA/brand/aquarium-adventure-logo.svg" alt="Aquarium Adventure — Your Addiction, Our Solution" /></div>
