@@ -71,3 +71,13 @@ A checkbox moves to verified only after implementation, execution of its accepta
 - Product image reuse rights are not yet cleared; images are shown as linked preview assets only. Replace with licensed/permission-cleared images before production.
 - No marine or brackish fish species are populated yet. The research queue files explicitly record this gap.
 - This update is committed but still requires GitHub Actions build verification and browser/device testing.
+
+
+## 18 December 2026 — Chemistry beginner guide and treatment categories
+- Reworked the Chemistry preview around a beginner-first nitrogen-cycle and fishless-cycling guide, including ammonia → nitrite → nitrate, testing, readiness, gradual stocking and filter maintenance.
+- Added separate treatment tabs for Water, Fish, Plants, and Shrimp/other invertebrates.
+- Added category-level treatment examples and explicit cross-species risk warnings: some fish medicines can harm shrimp/snails or biological filtration; some plant fertilisers and algae treatments may harm sensitive invertebrates or plants depending on active ingredients and dose.
+- Existing API Stress Coat and Tetra AquaSafe container-image cards are now placed under Water treatments rather than presented as generic chemistry examples.
+- Fish and plant medicine/product examples are not yet named or recommended; they remain pending ingredient, label, evidence and South African availability checks.
+- Increased Chemistry typography for mobile readability; target body copy is at least 14px with larger headings and controls.
+- Status: implemented in the GitHub source; build and browser/mobile verification still required.
