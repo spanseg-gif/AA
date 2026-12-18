@@ -878,3 +878,13 @@ This checkpoint is **not** a claim of completed product functionality. Species r
 ### 27.5 Build verification evidence — 18 December 2026
 
 GitHub Actions workflow `Build and type-check` run #8 completed successfully for commit `f175d94e47deb67b31a18c765dfbd61c762205a1`. Dependency installation and `npm run build` (TypeScript build plus Vite production build) passed. This verifies compilation and bundling only; it does not prove browser interaction, content accuracy, data persistence, security or accessibility.
+
+
+## 18 December 2026 — Central product, chemistry and treatment library requirement
+
+- Added the confirmed cross-section rule: one canonical product record is maintained centrally and linked from every relevant context (Plants, Food/Fish Nutrition, Fish Health, invertebrate health, Water Preparation, Water Clarity and other applicable areas). Full technical product detail is discoverable through Chemistry → Products; contextual sections show concise explanations and links, not duplicate records.
+- Required a structured central product register covering plant fertilisers/nutrients, water conditioners, chemistry regulators, clarifiers, algae-control products, fish nutrition supplements/tonics, fish medicines, invertebrate products and test/measurement products.
+- Every product record must include exact identity/formula/variant, intended and excluded uses, label-backed directions, active ingredients/composition where available, livestock and biofilter risks, evidence quality, South African retailer links/date checked and image rights.
+- Added explicit separation of nutritional supplements from medicines; “general tonic” is not a sufficient classification. Freshwater Ich and marine Cryptocaryon must have separate disease/treatment paths. No generic dose or safety assumption across products.
+- Created `research/chemistry/product-register.md` with eight initial intake rows: Flourish Advance, Flourish Potassium, Prime, Daro Aqua Chlor, Neutral Regulator, Dolphin Cloudiness Remover Special, product-specific general tonics, and product-specific Ich treatments. All are research-pending; exact labels, safety and local availability require verification.
+- This register is a requirements/research artifact only. It does not mean the product library, full product pages or cross-links have been implemented in the app.
