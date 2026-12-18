@@ -173,3 +173,13 @@
 .product-preview-copy .product-dose-note{padding:7px;background:#fbf7e9;border-radius:6px;color:#7c6c43}
 .product-preview-copy .product-evidence-note,.product-preview-copy .product-image-rights{font-size:8px;color:#9aa79f}
 @media(max-width:700px){.fish-preview-grid,.product-preview-grid{grid-template-columns:1fr}.product-preview-card{grid-template-columns:94px minmax(0,1fr)}.product-preview-image{height:126px}}
+
+
+/* Live fish identification photographs */
+.fish-preview-photo{height:176px;width:100%;border-radius:10px;overflow:hidden;background:#edf3ef;display:flex;align-items:center;justify-content:center;margin-bottom:3px}
+.fish-preview-photo img{width:100%;height:100%;object-fit:cover;display:block}
+.fish-photo-fallback{height:100%;width:100%;align-items:center;justify-content:center;color:#72877d;font-size:11px;background:linear-gradient(135deg,#edf3ef,#f8faf8)}
+.fish-image-credit{font-size:8px;line-height:1.4;color:#95a39b}
+.fish-image-credit a{color:#527b67;text-decoration:underline}
+.fish-image-note{padding:7px 8px;border-radius:6px;background:#f6f3e9;color:#7d704d!important;font-size:9px!important}
+@media(max-width:700px){.fish-preview-photo{height:190px}}
