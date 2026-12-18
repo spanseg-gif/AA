@@ -195,7 +195,7 @@ Build and deployment status for these commits must be verified from GitHub Actio
 - Added `research/catalogue/supplier/verified-lookup-batch-11.md` with 20 further supplier-derived lookup candidates, continuing Aqua Marindo source order and skipping already-researched synonyms/duplicates.
 - Added all 20 as research-only records in `src/data/catalogue-research.ts`, extending the batch type through Batch 11 and adding a Crustaceans category for the provisional Cambarellus crayfish candidate.
 - Running supplier lookup total: **102 candidates across eleven batches**. Batch 01 contains six; Batches 02–09 contain seven each; Batches 10–11 contain twenty each.
-- App-connected candidate data now contains **82 records** from Batches 04–11. Batches 01–03 remain research-document-only, not app-connected.
+- App-connected candidate data now contains **103 records** from Batches 04–12 (Batch 04 currently has eight records; Batches 05–09 have seven each; Batches 10–12 have twenty each). Batches 01–03 remain research-document-only, not app-connected.
 - Key taxonomy decisions: supplier *Brachydanio rerio* is retained as an alias for *Danio rerio*; *Colisa labiosa/lalia* are mapped to *Trichogaster labiosa/lalius*; *Cichlasoma festae* is mapped to *Mesoheros festae*; several Corydoradinae have species-specific 2024 genus changes, including *Hoplisoma* and *Scleromystax*.
 - Important unresolved issues: *Brachygobius* sp. remains genus-only; supplier *Cambarellus diminitus* is only provisionally corrected to *C. diminutus*; sources disagree on generic placement of *Cincelichthys bocourti*.
 - None of these candidates is approved for stocking advice, compatibility verdicts or completed public profiles. South African legal/invasive-risk review, full care dossiers, provenance, health, compatibility and image rights remain outstanding.
@@ -207,7 +207,7 @@ Build and deployment status for these commits must be verified from GitHub Actio
 - Added `research/catalogue/supplier/verified-lookup-batch-12.md` with 20 further Aqua Marindo-derived candidates after duplicate/synonym reconciliation.
 - Added all 20 as research-only records in `src/data/catalogue-research.ts`, extending the batch type through Batch 12.
 - Running supplier lookup total: **122 candidates across twelve batches**. Batch 01 contains six; Batches 02–09 contain seven each; Batches 10–12 contain twenty each.
-- App-connected candidate data now contains **102 records** from Batches 04–12. Batches 01–03 remain research-document-only, not app-connected.
+- App-connected candidate data now contains **103 records** from Batches 04–12. Batches 01–03 remain research-document-only, not app-connected.
 - Key taxonomy handling: *Corydoras paleatus* → *Hoplisoma paleatum*; *C. rabauti* → *Osteogaster rabauti*; *C. similis* → *Hoplisoma simile*; *C. septentrionalis* remains in Corydoras under the 2024 revision. Supplier *C. venezuelanus* is a synonym of *Osteogaster aenea* in Catalog of Fishes, but specialist hobby sources question the practical trade identity.
 - Other corrections: *Epalzeorhynchos kalopterus* → *E. kalopterum*; supplier *Epalzeorhynchus siamensis* → synonym *Crossocheilus oblongus*; supplier *Epalzeorhynchus frenatus* → *Epalzeorhynchos frenatum*.
 - Conservation/legal flags: *Dawkinsia assimilis* is IUCN Endangered; *Cyphotilapia frontosa* is Near Threatened in its 2025 assessment; *Cyprinus carpio* requires South African invasive-species/legal screening.
