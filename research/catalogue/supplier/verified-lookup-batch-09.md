@@ -56,7 +56,7 @@ Seven additional supplier-listed fish are included. These remain research candid
 - **Habitat/ecology:** Freshwater rivers with moderate current, rocky and sandy substrates, around 26–29°C in the IUCN account. Diet includes aquatic insects and seeds. Maximum reported 15 cm standard length; captive fish may reach around 20 cm according to assessment-source commentary.
 - **Breeding/behaviour:** Substrate spawner; both parents guard eggs and young, move larvae to excavated pits and defend broods. Breeding pairs may become strongly territorial.
 - **Sourcing caution:** Although encountered in the ornamental trade and captive-bred specimens are reported in some markets, do not imply all offered fish are captive-bred or sustainably sourced. Require provenance and legal review.
-- **Sources:** IUCN Red List: https://www.iucnredlist.org/species/164512501/164512505/pdf (see species assessment source record for this taxon); FishBase: https://www.fishbase.se/summary/Amphilophus-lyonsi ; Angulo et al. (2022), rediscovery and updated ecology: https://www.biotaxa.org/Zootaxa/article/view/zootaxa.5182.6.2
+- **Sources:** IUCN Red List (assessed 2019, published 2020): https://www.iucnredlist.org/species/150122865/150123332/pdf; FishBase: https://www.fishbase.se/summary/Amphilophus-lyonsi ; Angulo et al. (2022), rediscovery and updated ecology: https://www.biotaxa.org/Zootaxa/article/view/zootaxa.5182.6.2
 
 ### 6. Temminck's bristlenose — *Ancistrus temminckii*
 
