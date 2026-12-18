@@ -67,6 +67,7 @@ function App() {
   const [demoFishName, setDemoFishName] = useState(DEMO_FISH[0]);
   const [demoFishQuantity, setDemoFishQuantity] = useState('1');
   const [chemistryTopic, setChemistryTopic] = useState('start');
+  const [chemistryTreatmentTab, setChemistryTreatmentTab] = useState('Water');
   const [foodTopic, setFoodTopic] = useState('start');
 
   useEffect(() => {
@@ -278,35 +279,98 @@ function App() {
 
               {active === 'Chemistry' && (
                 <div className="chemistry-layout">
-                  <div className="selection-block chemistry-start">
-                    <span className="eyebrow">BEGINNER GUIDE</span><h2>Not sure which water treatment to use?</h2>
-                    <p className="chemistry-lead">Start with your water source and test results. Most aquariums do not need a bottle of every chemical. Add products for a clear reason, not just because they are available.</p>
+                  <section className="selection-block chemistry-start">
+                    <span className="eyebrow">START HERE · BEGINNER AQUARIUM GUIDE</span>
+                    <h2>Before adding fish, learn how to prepare the water</h2>
+                    <p className="chemistry-lead">A new aquarium is not ready just because the water looks clear. The filter needs time to grow beneficial bacteria that process toxic fish waste. This is called the nitrogen cycle.</p>
+                    <div className="cycle-flow" aria-label="Nitrogen cycle: ammonia to nitrite to nitrate">
+                      <div><strong>Ammonia</strong><span>Fish waste, food and decay</span><b>TOXIC</b></div>
+                      <span className="cycle-arrow">→</span>
+                      <div><strong>Nitrite</strong><span>First group of bacteria converts ammonia</span><b>TOXIC</b></div>
+                      <span className="cycle-arrow">→</span>
+                      <div><strong>Nitrate</strong><span>Second group of bacteria converts nitrite</span><b>MANAGE IT</b></div>
+                    </div>
                     <div className="chemistry-step-grid">
-                      <article><b>1</b><strong>Condition new tap water</strong><span>If your municipal water contains chlorine or chloramine, use an aquarium conditioner labelled for that purpose. Follow its label dose for the volume of new water.</span></article>
-                      <article><b>2</b><strong>Test before treating</strong><span>For a new freshwater tank, prioritise ammonia, nitrite, nitrate and pH tests. Test GH/KH when the species or water source makes hardness important.</span></article>
-                      <article><b>3</b><strong>Cycle the filter</strong><span>A new aquarium needs an established biological filter. Bacteria starters may help, but they do not replace testing or prove that a tank is cycled.</span></article>
-                      <article><b>4</b><strong>Only adjust when needed</strong><span>Do not routinely chase a target pH with pH Up or pH Down. Stability and the species' actual requirements matter; sudden changes can harm fish.</span></article>
+                      <article><b>1</b><strong>Set up the aquarium</strong><span>Add substrate, filter and heater if needed. Dechlorinate tap water. Keep the filter running continuously so bacteria have oxygen and a surface to grow on.</span></article>
+                      <article><b>2</b><strong>Start a fishless cycle</strong><span>Provide a controlled ammonia source for the bacteria without exposing fish or shrimp to toxic ammonia. A suitable aquarium ammonia source or carefully managed fish food method may be used; do not guess doses.</span></article>
+                      <article><b>3</b><strong>Test the water</strong><span>Use reliable tests for ammonia and nitrite throughout cycling. Nitrate often rises as the cycle develops. Record results and follow the test kit instructions.</span></article>
+                      <article><b>4</b><strong>Wait for proof, not a calendar date</strong><span>The cycle is not complete after a fixed number of days. Confirm that the system can process its ammonia source with ammonia and nitrite returning to zero as required by a fishless-cycle method.</span></article>
+                      <article><b>5</b><strong>Prepare for livestock</strong><span>Check nitrate and the species' water needs, make an appropriate conditioned water change if needed, and introduce a small, suitable first group gradually. Keep testing afterwards.</span></article>
+                      <article><b>6</b><strong>Maintain the cycle</strong><span>Keep the filter running, avoid replacing all filter media at once, avoid washing biological media under untreated tap water, and monitor ammonia and nitrite after changes or problems.</span></article>
                     </div>
-                    <div className="chemistry-caution"><AlertCircle size={17}/><span><strong>Important:</strong> Never add medication, salt, pH adjusters, ammonia detoxifiers or mineral supplements just as a routine. Identify the problem or measured deficiency first, and check species compatibility.</span></div>
-                  </div>
-                  <div className="selection-block chemistry-topics-panel">
-                    <h2>Learn about a topic</h2>
+                    <div className="chemistry-caution"><AlertCircle size={19}/><span><strong>Beginner safety rule:</strong> Never add fish to “make the tank cycle”. Ammonia and nitrite can injure or kill aquatic animals. Clear-looking water does not prove that cycling is complete. Bacteria starter products may help in some situations, but testing is still essential.</span></div>
+                  </section>
+
+                  <section className="selection-block chemistry-topics-panel">
+                    <h2>Understand your water tests</h2>
+                    <p className="chemistry-readable">Choose a reading to learn what it means, what can affect it and when action may be needed. Suitable values depend on the species and water type.</p>
                     <div className="topic-grid">{CHEMISTRY_TOPICS.map(topic => <button className={chemistryTopic === topic ? 'topic-chip active' : 'topic-chip'} key={topic} onClick={() => { setChemistryTopic(topic); setSelectedSubcategory(topic); }}>{topic}</button>)}</div>
-                    {chemistryTopic === 'start' ? <p className="topic-help">Choose a topic above for beginner explanations, what to test, what the result means and when a product may be appropriate.</p> : <div className="topic-explainer"><h3>{chemistryTopic}</h3><p>We will build this topic into a step-by-step guide with safe ranges by species and aquarium type, how to test it, common causes of abnormal readings, and when a treatment is actually appropriate. Exact dosing must always follow the selected product's label.</p></div>}
-                  </div>
-                  <div className="selection-block chemistry-brands">
-                    <h2>Brands with South African availability evidence</h2>
-                    <p>These are examples to research into the product directory, not endorsements or a recommendation to buy everything.</p>
-                    <div className="brand-evidence-grid">
-                      <article><strong>API</strong><span>Conditioners, bacteria starters, test kits, pH products and medications. A South African API range is listed through Jungle Aquatics.</span><a href="https://apifishcare.co.za/products/" target="_blank" rel="noreferrer">South African product range ↗</a></article>
-                      <article><strong>Seachem</strong><span>Conditioners, biological filtration products, test alerts, buffers and specialist planted/reef products. South African dealers are listed by Seachem.</span><a href="https://www.seachem.com/where-to-buy.php" target="_blank" rel="noreferrer">Dealer locator ↗</a></article>
-                      <article><strong>Tetra, Sera and JBL</strong><span>Brands reported by South African aquarium retailers. Availability varies by product and shop; verify each exact product before listing it as locally stocked.</span><a href="https://www.wazeersaquariums.co.za/index.php/about-us" target="_blank" rel="noreferrer">South African retailer brand list ↗</a></article>
+                    {chemistryTopic === 'start' ? <p className="topic-help">Start with ammonia, nitrite and nitrate when cycling a new aquarium. Then learn the other readings relevant to your fish, plants, invertebrates and water type.</p> : <div className="topic-explainer"><h3>{chemistryTopic}</h3><p>Learn how to test this parameter, what the result means, common causes of unusual readings and which aquarium inhabitants are affected. Do not add a treatment based on a number alone: interpret it with the species, water type, test method and recent history.</p></div>}
+                  </section>
+
+                  <section className="selection-block chemistry-treatment-panel">
+                    <span className="eyebrow">TREATMENTS AND PRODUCTS</span>
+                    <h2>Choose what you are treating</h2>
+                    <p className="chemistry-readable">A product that helps one aquarium problem can harm something else in the same tank. Always check the exact label, active ingredients and every inhabitant before using a treatment.</p>
+                    <div className="treatment-tabs" role="tablist" aria-label="Treatment categories">
+                      {['Water','Fish','Plants','Shrimp and other invertebrates'].map(tab => <button role="tab" aria-selected={chemistryTreatmentTab === tab} className={chemistryTreatmentTab === tab ? 'treatment-tab active' : 'treatment-tab'} key={tab} onClick={() => setChemistryTreatmentTab(tab)}>{tab}</button>)}
                     </div>
-                    <h3 className="product-preview-title">Example products with container images</h3><div className="product-preview-grid">{CHEMISTRY_PRODUCT_PREVIEW.map(product => <ProductPreviewCard key={product.id} product={product} />)}</div><div className="cross-note"><BookOpen size={16}/> Product listings must show aquarium type, intended use, active ingredients where available, label dose, warnings, source and last-checked date. A brand name alone is not enough to recommend a chemical. Product images are linked from their source listings; production reuse rights still need approval.</div>
-                  </div>
+                    {chemistryTreatmentTab === 'Water' && <div className="treatment-content">
+                      <h3>Water treatments</h3>
+                      <p>These products are intended to prepare or adjust aquarium water. They do not replace cycling, filtration or testing.</p>
+                      <div className="treatment-example-grid">
+                        <article><strong>Tap-water conditioner</strong><p>Used when source water contains chlorine or chloramine. Example products shown below: API Stress Coat and Tetra AquaSafe. Dose only according to the exact bottle label and the volume being treated.</p><span className="treatment-tag">Example category · water preparation</span></article>
+                        <article><strong>Biological bacteria starter</strong><p>May introduce or support beneficial bacteria in a new or disrupted filter. It does not instantly prove the tank is cycled; keep testing ammonia and nitrite.</p><span className="treatment-tag">Example category · biological support</span></article>
+                        <article><strong>pH / KH buffers and mineral products</strong><p>Used only when water testing and livestock requirements show a genuine need. Incorrect or sudden changes can stress animals. Do not chase a number without understanding the source water.</p><span className="treatment-tag">Example category · water chemistry adjustment</span></article>
+                      </div>
+                      <h3 className="product-preview-title">Water product examples with container images</h3>
+                      <div className="product-preview-grid">{CHEMISTRY_PRODUCT_PREVIEW.map(product => <ProductPreviewCard key={product.id} product={product} />)}</div>
+                    </div>}
+                    {chemistryTreatmentTab === 'Fish' && <div className="treatment-content">
+                      <h3>Fish treatments</h3>
+                      <p>Choose treatment only after checking symptoms, water quality and likely cause. Poor water quality can look like disease, and medication will not correct an uncycled tank or faulty filter.</p>
+                      <div className="treatment-example-grid">
+                        <article><strong>External parasite treatments</strong><p>Examples include products labelled for specific external parasites such as white-spot/ich. Confirm the diagnosis and the product's species and temperature instructions first.</p><span className="treatment-tag">Example category · parasite treatment</span></article>
+                        <article><strong>Antibacterial treatments</strong><p>Some products are labelled for particular bacterial infections or external lesions. Similar symptoms can have different causes; avoid preventive or guess-based medication.</p><span className="treatment-tag">Example category · bacterial conditions</span></article>
+                        <article><strong>Supportive care</strong><p>Clean, stable, well-oxygenated water and an appropriate quarantine setup can be important. Salt is not a universal fish remedy and is unsuitable for some tankmates and plants.</p><span className="treatment-tag">Example category · supportive care</span></article>
+                      </div>
+                      <div className="treatment-warning"><AlertCircle size={18}/><span><strong>Cross-species warning:</strong> Some fish medicines, especially products containing copper or other invertebrate-toxic ingredients, can kill shrimp, snails and other invertebrates. Some treatments can also affect the biological filter. Check the active ingredient and label before treating a mixed tank; a separate hospital tank may be necessary.</span></div>
+                      <p className="topic-help">Specific medicine brands and product examples will be added only after their ingredients, target conditions, label directions and South African availability have been checked.</p>
+                    </div>}
+                    {chemistryTreatmentTab === 'Plants' && <div className="treatment-content">
+                      <h3>Plant treatments and supplements</h3>
+                      <p>Plant products are not all medicines. First identify whether the problem is lighting, nutrients, carbon availability, planting position, water conditions or damage.</p>
+                      <div className="treatment-example-grid">
+                        <article><strong>Plant fertilisers</strong><p>Examples include all-in-one fertilisers and separate macro- or micronutrient supplements. Choose according to plant load, growth, water changes and measured or observed deficiency; more is not automatically better.</p><span className="treatment-tag">Example category · plant nutrition</span></article>
+                        <article><strong>Root tabs</strong><p>Examples include substrate fertiliser tablets for rooted plants such as swords and crypts. They are placed in the substrate as directed and are not a substitute for every water-column nutrient.</p><span className="treatment-tag">Example category · root nutrition</span></article>
+                        <article><strong>Algae control</strong><p>Identify the algae and correct contributing light, nutrient and maintenance conditions first. Chemical algae treatments can damage plants or non-target animals.</p><span className="treatment-tag">Example category · algae management</span></article>
+                      </div>
+                      <div className="treatment-warning"><AlertCircle size={18}/><span><strong>Cross-species warning:</strong> Some plant fertilisers contain copper or other trace elements. Correctly dosed products may be safe for their labelled use, but overdosing or unsuitable formulations can harm sensitive shrimp and other invertebrates. Algaecides may harm plants, shrimp, snails or beneficial organisms. Check exact ingredients and dose.</span></div>
+                      <p className="topic-help">Named plant-product examples and package images will be added after checking the exact formula, label and South African availability.</p>
+                    </div>}
+                    {chemistryTreatmentTab === 'Shrimp and other invertebrates' && <div className="treatment-content">
+                      <h3>Shrimp, snails and other invertebrates</h3>
+                      <p>These animals can be more sensitive to certain treatments than fish. A product marked “aquarium safe” is not automatically safe for every species in every dose.</p>
+                      <div className="treatment-example-grid">
+                        <article><strong>Invertebrate-safe treatment checks</strong><p>Look for explicit suitability for the exact shrimp, snail or other invertebrate species. Check copper, pesticides, algaecides, salt and other active ingredients carefully.</p><span className="treatment-tag">Check the exact species and label</span></article>
+                        <article><strong>Mineral and moulting support</strong><p>Do not add minerals simply because shrimp are present. Check GH, KH, TDS and the species' natural requirements before considering a product.</p><span className="treatment-tag">Example category · measured mineral support</span></article>
+                      </div>
+                      <div className="treatment-warning"><AlertCircle size={18}/><span><strong>Important:</strong> Never assume a fish medication, plant treatment or algae remover is shrimp-safe. If safety cannot be verified, do not use it in an occupied shrimp tank.</span></div>
+                    </div>}
+                  </section>
+
+                  <section className="selection-block chemistry-brands">
+                    <h2>Brands and South African product availability</h2>
+                    <p className="chemistry-readable">These are research examples, not endorsements. Availability varies by retailer and must be checked for each exact product.</p>
+                    <div className="brand-evidence-grid">
+                      <article><strong>API</strong><span>Conditioners, bacteria starters, test kits, pH products and medications. A South African API range is listed through the manufacturer and local retailers.</span><a href="https://apifishcare.co.za/products/" target="_blank" rel="noreferrer">South African product range ↗</a></article>
+                      <article><strong>Seachem</strong><span>Conditioners, biological filtration products, test alerts, buffers and specialist planted/reef products. South African dealers are listed by Seachem.</span><a href="https://www.seachem.com/where-to-buy.php" target="_blank" rel="noreferrer">Dealer locator ↗</a></article>
+                      <article><strong>Tetra, Sera and JBL</strong><span>Brands reported by South African aquarium retailers. Verify the exact product and current stock before listing it as locally available.</span><a href="https://www.wazeersaquariums.co.za/index.php/about-us" target="_blank" rel="noreferrer">South African retailer brand list ↗</a></article>
+                    </div>
+                    <div className="cross-note"><BookOpen size={17}/> Every future product entry must state what it treats, what it must not be used with, active ingredients where available, aquarium type, target species, label dose, warnings, South African source and last-checked date. Product images need reuse permission or a suitable licence.</div>
+                  </section>
                 </div>
               )}
-
               {active === 'Food' && (
                 <div className="food-layout">
                   <div className="selection-block food-start">
