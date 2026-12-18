@@ -117,3 +117,12 @@ Still outstanding and not claimed as fixed:
 - No production backend, account sync or secure cloud persistence is implemented. Existing tank preview data remains local to the browser.
 
 Build and deployment status for these commits must be verified from GitHub Actions before claiming the updated live preview is ready.
+
+
+## 18 December 2026 — Supplier research connected to catalogue preview
+- Added `src/data/catalogue-research.ts` with seven Batch 04 candidate records: Black ghost knifefish, Oscar, Grant's peacock, reticulated hillstream loach, red-tail black shark, crown nerite and black devil/lava snail.
+- Connected the candidate data to the freshwater fish and mollusc directory views in `src/App.tsx`; candidates now appear under their relevant catalogue groups instead of remaining only in research Markdown.
+- Added clear “Research candidate — not verified” labels, short summaries, cautions and source links. These entries are not full care profiles, are not compatibility evidence, and must not be used as stocking advice.
+- Added responsive candidate-card styling in `src/styles.css`.
+- The seven candidate records are an app-connected discovery layer only. They do not yet have verified image rights, complete care parameters, life-stage data, legal/invasive review or approval for the live species profile system.
+- GitHub Actions build and Pages deployment were triggered by commit `f3c6da97b77d17d480282fa29e25f8b2dd1dcb78`; at the time of this status update both workflows were still queued/pending. Do not claim the live preview has updated until the workflows complete successfully and the deployed page is checked.
