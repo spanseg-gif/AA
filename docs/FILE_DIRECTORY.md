@@ -1,0 +1,109 @@
+# Aquarium Adventures — File Directory Guide
+
+This document explains where project material belongs. The authoritative full requirements are in `docs/MASTER_REGISTER.md`.
+
+## Repository map
+
+```text
+AA/
+├── README.md
+├── package.json
+├── index.html
+├── vite.config.ts
+├── tsconfig*.json
+├── .gitignore
+├── .env.example
+├── docs/
+│   ├── MASTER_REGISTER.md
+│   ├── FILE_DIRECTORY.md
+│   ├── ARCHITECTURE.md
+│   ├── DECISIONS.md
+│   ├── ROADMAP.md
+│   ├── ACCEPTANCE_TESTS.md
+│   ├── DATA_DICTIONARY.md
+│   ├── BASE44_AUDIT.md
+│   ├── MIGRATION_PLAN.md
+│   ├── RESEARCH_STANDARDS.md
+│   ├── SOUTH_AFRICA.md
+│   ├── MARKETPLACE_PLAN.md
+│   └── decisions/
+├── research/
+│   ├── catalogue/{fish,shrimp,crustaceans,snails,plants}/
+│   ├── taxonomy/
+│   ├── compatibility/
+│   ├── chemistry/
+│   ├── food/
+│   ├── troubleshooting/
+│   ├── health-breeding/
+│   ├── south-africa/
+│   └── sources/
+├── public/
+│   ├── images/{brand,categories,educational}/
+│   └── icons/
+├── src/
+│   ├── main.tsx
+│   ├── App.tsx
+│   ├── styles/
+│   ├── components/{navigation,cards,search,forms,badges,shared}/
+│   ├── pages/{Home,Fish,Shrimp,Plants,Snails,Chemistry,MyAquarium,Search,FaultFinding,Learning,Account,Admin}/
+│   ├── features/
+│   │   ├── catalogue/
+│   │   ├── ai-search/
+│   │   ├── species-profiles/
+│   │   ├── difficulty-labels/
+│   │   ├── chemistry/
+│   │   ├── beginner-setups/
+│   │   ├── my-aquarium/
+│   │   ├── compatibility/
+│   │   ├── food/
+│   │   ├── troubleshooting/
+│   │   ├── health/
+│   │   ├── breeding/
+│   │   ├── marketplace/
+│   │   └── administration/
+│   ├── domain/{models,rules,validation,services}/
+│   ├── data/{repositories,adapters,fixtures}/
+│   ├── integrations/{base44,ai,payments}/
+│   ├── hooks/
+│   ├── utils/
+│   └── types/
+├── tests/{unit,integration,e2e,accessibility,security,fixtures}/
+└── scripts/{data-validation,migration,catalogue-import}/
+```
+
+## File ownership rules
+
+| Location | Put this here | Do not put here |
+|---|---|---|
+| `docs/` | Product requirements, architecture, decisions, delivery plans, audits, acceptance tests | Raw species research or application source code |
+| `research/catalogue/<group>/` | Species research records and profile evidence for that group | Unverified facts presented as approved profile content |
+| `research/taxonomy/` | Accepted names, synonyms, aliases, category/subcategory hierarchy | UI components |
+| `research/compatibility/` | Pairing evidence, context and conflicting findings | Unsupported universal yes/no rules |
+| `research/chemistry/` | Water-type and parameter research, test interpretation | User-specific tank test logs |
+| `research/food/` | Food-type research and South African product/retailer observations | Undated claims of current availability |
+| `research/troubleshooting/` | Symptoms, diagnostic questions, possible causes, safe actions and follow-ups | Definitive diagnoses based only on a symptom |
+| `research/south-africa/` | South African legal, sourcing, conservation and market evidence | Unverified legal claims |
+| `public/images/` | Approved visual assets with recorded licence/attribution | Images copied without usage rights |
+| `src/components/` | Reusable presentation components | Feature-specific business rules |
+| `src/pages/` | Page-level composition and route screens | Direct database access scattered through UI |
+| `src/features/` | Feature workflows: AI search, Chemistry, My Aquarium, Marketplace, etc. | Shared domain definitions duplicated in many features |
+| `src/domain/` | Canonical models, validation and business rules | React-only presentation code |
+| `src/data/` | Repositories, data adapters and development fixtures | Production secrets |
+| `src/integrations/` | Base44, AI and approved external service adapters | Hard-coded credentials |
+| `tests/` | Automated checks and controlled test fixtures | Live user data |
+| `scripts/` | Repeatable validation, import and migration utilities | One-off undocumented destructive scripts |
+
+## Naming and evidence conventions
+
+- Use descriptive kebab-case names for folders and files where practical.
+- Keep species research separate by major group and use canonical scientific identity in filenames or metadata to avoid duplicate common-name records.
+- Store common name, scientific name, accepted name status, synonyms and trade/variety labels as structured fields—not only in filenames.
+- Every research record should identify its source(s), access/review date, evidence quality, unresolved uncertainty and reviewer/status.
+- Record image creator/source, licence, attribution and permitted use.
+- South African product availability observations must include seller, exact product, observed date, price in ZAR if captured, and source.
+- Never commit passwords, API keys, payment secrets, private user exports or personally identifying data.
+- Keep example data synthetic and clearly labelled as fixtures.
+
+## Implementation rule
+
+This is the target directory map, not a claim that every folder already exists. Create folders/files as real work begins. Do not create empty placeholder folders or files and count the feature as implemented. Update this guide when the architecture changes, and keep it aligned with the master register.
