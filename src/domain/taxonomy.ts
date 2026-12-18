@@ -20,7 +20,7 @@ export interface OrganismCategory {
 
 export const WATER_TYPE_CATEGORIES: Record<WaterType, OrganismCategory[]> = {
   Freshwater: [
-    { id: 'fish', label: 'Fish', description: 'Freshwater fish groups', subcategories: ['Catfish', 'Cichlids', 'Livebearers', 'Tetras', 'Danios', 'Barbs', 'Gouramis', 'Bettas', 'Rasboras', 'Loaches', 'Puffers', 'Goldfish', 'Other freshwater fish'] },
+    { id: 'fish', label: 'Fish', description: 'Freshwater fish groups', subcategories: ['Corydoras and cory catfish', 'Plecos', 'Whiptails', 'Synodontis catfish', 'Raphael and talking catfish', 'Banjo catfish', 'Glass catfish', 'Upside-down catfish', 'Other freshwater catfish', 'Cichlids', 'Livebearers', 'Tetras', 'Danios', 'Barbs', 'Gouramis', 'Bettas', 'Rasboras', 'Loaches', 'Puffers', 'Goldfish', 'Other freshwater fish'] },
     { id: 'shrimp', label: 'Shrimp', description: 'Freshwater shrimp groups', subcategories: ['Neocaridina shrimp', 'Caridina shrimp', 'Amano shrimp', 'Ghost and glass shrimp', 'Other freshwater shrimp'] },
     { id: 'crustaceans', label: 'Crayfish and other crustaceans', description: 'Freshwater crustaceans beyond shrimp', subcategories: ['Crayfish', 'Freshwater crabs', 'Other freshwater crustaceans'] },
     { id: 'snails-molluscs', label: 'Snails and molluscs', description: 'Freshwater snails and other molluscs', subcategories: ['Nerite-type snails', 'Mystery and apple snails', 'Rabbit snails', 'Ramshorn snails', 'Bladder and pond snails', 'Malaysian trumpet snails', 'Other freshwater molluscs'] },
