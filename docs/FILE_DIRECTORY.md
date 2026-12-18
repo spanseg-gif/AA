@@ -132,3 +132,7 @@ Research intake remains ongoing after release. Keep raw source batches, dated ev
 - `research/taxonomy/WATER_TYPE_ORGANISM_MATRIX.md`: canonical water-type ↔ organism planning matrix, including marine corals and anemones.
 
 The original register is historical evidence. The current Master Register controls active requirements, with later explicit user instructions superseding earlier conflicts. Supporting documents must remain aligned.
+
+
+## Freshwater fish research register
+- `research/catalogue/fish/freshwater-master-register.md` — master candidate inventory, existing preview distinction, first priority batch, group queues, research dossier checklist and source register.
