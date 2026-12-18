@@ -1,0 +1,227 @@
+# Freshwater Fish Master Species Register
+
+**Project:** Aquarium Adventures  
+**Started:** 18 December 2026  
+**Scope:** Freshwater aquarium fish candidates for research, identification, care profiles and compatibility evidence.  
+**Important:** This is a research register, not a list of approved stocking recommendations. Inclusion does not mean a species is beginner-safe, legally unrestricted, available in South Africa, or suitable for a community aquarium.
+
+## Register rules
+
+- Common name is the primary display name; scientific name is the canonical identity.
+- Verify accepted scientific names and synonyms before creating a species record. Never create duplicate records for colour morphs, fin varieties, trade names or spelling variants.
+- One row represents a species unless a genuinely distinct taxon is established. Cultivars and morphs belong as variants under the species.
+- Do not publish care values from a single hobby source. Record evidence, source date, confidence and disagreements.
+- Assess freshwater, brackish tolerance and any life-stage differences separately. Do not place a species in multiple water-type sections without evidence.
+- Check South African legality, invasive risk, trade presence and responsible sourcing before recommending acquisition.
+- Image requirement: at least one correctly identified live-fish image with reuse rights; add sex, life-stage, morph and lookalike images where relevant.
+- Compatibility needs its own pairing evidence, including reasons, conditions, mechanisms and confidence.
+
+## Status definitions
+
+| Status | Meaning |
+|---|---|
+| Candidate | Name added to the research queue only |
+| Researching | Evidence collection in progress |
+| Research complete | Required evidence checklist reviewed; may still need editorial review |
+| Conflict review | Important sources disagree or husbandry is context-dependent |
+| Image outstanding | Research may be complete but identification imagery is not |
+| Profile ready | Approved for conversion into a profile draft |
+| Published | Reviewed profile is live |
+| Excluded / restricted | Do not recommend or list for ordinary acquisition; document reason and legal/evidence basis |
+
+## Existing preview records — not completed profiles
+
+The following seven species are currently in the GitHub freshwater preview data. Their presence is for app testing and must not be counted as fully researched or published profiles:
+
+| Common name | Scientific name | Preview status |
+|---|---|---|
+| Guppy | *Poecilia reticulata* | Existing preview; research upgrade required |
+| Neon tetra | *Paracheirodon innesi* | Existing preview; research upgrade required |
+| Betta / Siamese fighting fish | *Betta splendens* | Existing preview; research upgrade required |
+| Platy | *Xiphophorus maculatus* | Existing preview; research upgrade required |
+| Zebra danio | *Danio rerio* | Existing preview; research upgrade required |
+| Bronze cory | *Corydoras aeneus* | Existing preview; research upgrade required |
+| Cherry barb | *Puntius titteya* | Existing preview; verify current accepted combination and research upgrade required |
+
+## Priority batch 01 — first ten species
+
+Selected to cover common South African aquarium-trade groups and to exercise different husbandry and compatibility cases. Selection is a research priority, not a beginner endorsement.
+
+| # | Common name | Scientific name to verify | Group | Register status |
+|---:|---|---|---|---|
+| 1 | Guppy | *Poecilia reticulata* | Livebearer | Existing preview; research upgrade required |
+| 2 | Molly (shortfin / common molly complex) | *Poecilia* species; identify exact trade species | Livebearer | Candidate; taxon resolution required |
+| 3 | Swordtail | *Xiphophorus hellerii* | Livebearer | Candidate |
+| 4 | Neon tetra | *Paracheirodon innesi* | Tetra / characin | Existing preview; research upgrade required |
+| 5 | Harlequin rasbora | *Trigonostigma heteromorpha* | Rasbora | Candidate |
+| 6 | Zebra danio | *Danio rerio* | Danio | Existing preview; research upgrade required |
+| 7 | Betta / Siamese fighting fish | *Betta splendens* | Labyrinth fish | Existing preview; research upgrade required |
+| 8 | Angelfish | *Pterophyllum scalare* | South American cichlid | Candidate |
+| 9 | Bronze cory | *Corydoras aeneus* | Corydoradine catfish | Existing preview; research upgrade required |
+| 10 | Bristlenose pleco | *Ancistrus* species / trade complex | Loricariid catfish | Candidate; identify exact species |
+
+**Batch 01 caution:** “Molly” and “bristlenose pleco” are often used broadly in trade. Resolve the actual species or clearly label an unresolved trade complex; do not attach one species' care values to every fish sold under that common name.
+
+## Freshwater research queue by group
+
+These are candidate names to investigate. Scientific names are provisional identifiers until taxonomic verification. Some entries represent complexes or trade names and must be resolved before profile creation.
+
+### Livebearers and related poeciliids
+- Guppy — *Poecilia reticulata* (existing preview)
+- Endler's livebearer — *Poecilia wingei*
+- Common / shortfin molly — *Poecilia* species (resolve trade identity)
+- Sailfin molly — *Poecilia latipinna*
+- Yucatan molly — *Poecilia velifera*
+- Southern platyfish — *Xiphophorus maculatus* (existing preview)
+- Variable platyfish — *Xiphophorus variatus*
+- Green swordtail — *Xiphophorus hellerii*
+- Least killifish — *Heterandria formosa*
+- Mosquitofish — *Gambusia affinis* (restricted/invasive-risk review before any recommendation)
+
+### Tetras and other characins
+- Neon tetra — *Paracheirodon innesi* (existing preview)
+- Cardinal tetra — *Paracheirodon axelrodi*
+- Green neon tetra — *Paracheirodon simulans*
+- Black neon tetra — *Hyphessobrycon herbertaxelrodi*
+- Glowlight tetra — *Hemigrammus erythrozonus*
+- Ember tetra — *Hyphessobrycon amandae*
+- Rummy-nose tetra — *Hemigrammus bleheri* / trade-identification review
+- Black skirt tetra — *Gymnocorymbus ternetzi*
+- Serpae tetra — *Hyphessobrycon eques*
+- Buenos Aires tetra — *Psalidodon anisitsi* (verify synonym history)
+- Congo tetra — *Phenacogrammus interruptus*
+- Silver dollar — *Metynnis* species (resolve species)
+
+### Rasboras
+- Harlequin rasbora — *Trigonostigma heteromorpha*
+- Lambchop rasbora — *Trigonostigma espei*
+- Chili rasbora — *Boraras brigittae*
+- Phoenix rasbora — *Boraras merah*
+- Kubotai / neon green rasbora — *Microdevario kubotai*
+- Scissortail rasbora — *Rasbora trilineata*
+- Galaxy rasbora / celestial pearl danio — *Danio margaritatus*
+
+### Danios and barbs
+- Zebra danio — *Danio rerio* (existing preview)
+- Leopard danio — *Danio rerio* colour/pattern form; not a separate species without evidence
+- Pearl danio — *Danio albolineatus*
+- Gold / long-fin danio — *Danio rerio* morph; record as variant
+- Cherry barb — *Puntius titteya* (existing preview; verify current taxonomy)
+- Tiger barb — *Puntigrus tetrazona*
+- Odessa barb — *Pethia padamya*
+- Gold barb — *Barbodes semifasciolatus*
+- Rosy barb — *Pethia conchonius*
+- Denison barb — *Sahyadria denisonii*
+- Checker barb — *Oliotius oligolepis*
+
+### Gouramis and other labyrinth fish
+- Betta / Siamese fighting fish — *Betta splendens* (existing preview)
+- Honey gourami — *Trichogaster chuna*
+- Dwarf gourami — *Trichogaster lalius*
+- Pearl gourami — *Trichopodus leerii*
+- Three-spot / blue gourami — *Trichopodus trichopterus*
+- Sparkling gourami — *Trichopsis pumila*
+- Croaking gourami — *Trichopsis vittata*
+- Paradise fish — *Macropodus opercularis*
+
+### South American cichlids
+- Angelfish — *Pterophyllum scalare*
+- Discus — *Symphysodon* species (resolve species and hybrids)
+- German blue ram — *Mikrogeophagus ramirezi*
+- Bolivian ram — *Mikrogeophagus altispinosus*
+- Cockatoo dwarf cichlid — *Apistogramma cacatuoides*
+- Kribensis — *Pelvicachromis pulcher* (African; cross-reference under African cichlids, not South American)
+- Oscar — *Astronotus ocellatus*
+- Severum — *Heros* species (resolve species)
+- Geophagus — *Geophagus* species (resolve species)
+- Keyhole cichlid — *Cleithracara maronii*
+
+### African cichlids
+- Yellow lab — *Labidochromis caeruleus*
+- Electric blue hap — *Sciaenochromis fryeri*
+- Peacock cichlids — *Aulonocara* species (resolve species)
+- Demasoni — *Chindongo demasoni*
+- Red zebra — *Maylandia estherae*
+- Frontosa — *Cyphotilapia frontosa*
+- Julidochromis — *Julidochromis* species (resolve species)
+- Shell-dwelling cichlids — *Neolamprologus* species (resolve species)
+- Kribensis — *Pelvicachromis pulcher*
+
+### Corydoradine catfish, other catfish and loaches
+- Bronze cory — *Corydoras aeneus* (existing preview; taxonomic combination review)
+- Peppered cory — *Corydoras paleatus*
+- Panda cory — *Corydoras panda*
+- Sterbai cory — *Corydoras sterbai*
+- Pygmy cory — *Corydoras pygmaeus*
+- Otocinclus — *Otocinclus* species (resolve species)
+- Bristlenose pleco — *Ancistrus* species (resolve trade identity)
+- Common pleco — *Pterygoplichthys* / *Hypostomus* trade identity; high-risk size and invasive review
+- Clown pleco — *Panaqolus maccus*
+- Kuhli loach — *Pangio kuhlii* species complex
+- Yoyo loach — *Botia almorhae*
+- Hillstream loach — *Sewellia* species (resolve species)
+- Upside-down catfish — *Synodontis nigriventris*
+
+### Rainbowfish and killifish
+- Boesemani rainbowfish — *Melanotaenia boesemani*
+- Turquoise rainbowfish — *Melanotaenia lacustris*
+- Threadfin rainbowfish — *Iriatherina werneri*
+- Celebes rainbowfish — *Marosatherina ladigesi*
+- Clown killifish — *Epiplatys annulatus*
+- Gardner's killifish — *Fundulopanchax gardneri*
+- Golden wonder killifish — *Aplocheilus lineatus*
+
+### Pufferfish, gobies and specialist freshwater fish
+- Pea puffer — *Carinotetraodon travancoricus*
+- Figure-eight puffer — *Dichotomyctere ocellatus* (brackish suitability review)
+- African butterflyfish — *Pantodon buchholzi*
+- Elephantnose fish — *Gnathonemus petersii*
+- Rope fish — *Erpetoichthys calabaricus*
+- Bichir — *Polypterus* species (resolve species)
+- Freshwater stingrays — *Potamotrygon* species (specialist, legal and welfare review)
+- Freshwater gobies — species-level identity required; many trade names are ambiguous
+
+### Goldfish, koi and temperate fish
+- Common goldfish — *Carassius auratus*
+- Fancy goldfish varieties — *Carassius auratus* (varieties, not separate species)
+- Koi — *Cyprinus carpio* (pond-focused; legal and environmental review)
+- White cloud mountain minnow — *Tanichthys albonubes*
+- Medaka / Japanese rice fish — *Oryzias latipes*
+- Hillstream / temperate stream fish — species-level review required
+
+## Required research record for every species
+
+Each completed species dossier must contain:
+1. Accepted scientific name, authority where available, synonyms and common-name variants.
+2. Identification: diagnostic features, sex differences, juvenile/adult differences, morphs and lookalikes.
+3. Native range, habitat, water type and ecological conditions.
+4. Adult size (including typical and maximum credible sizes), lifespan and growth.
+5. Tank dimensions/footprint, group size and environmental enrichment.
+6. Temperature, pH, GH, KH and other relevant parameters, with source ranges and interpretation rather than false precision.
+7. Behaviour, social structure, aggression, predation and feeding niche.
+8. Diet and practical feeding guidance.
+9. Breeding, sexing, parental care and fry needs.
+10. Health risks, welfare concerns and quarantine considerations.
+11. Compatibility evidence by mechanism and context; include fish, shrimp, snails, plants and other relevant organisms.
+12. South African trade presence, legal status, invasive risk, sourcing and conservation considerations.
+13. Identification photographs with exact subject, author, licence, source page and usage conditions.
+14. Source log: publisher/author, title, URL/DOI, publication/update date, access date, claim supported, evidence type and confidence.
+15. Unresolved questions, conflicting evidence and reviewer decision.
+
+## Initial evidence sources
+
+- South African ornamental fish trade study (peer-reviewed): https://link.springer.com/article/10.1007/s10530-024-03349-8
+- South African government ornamental fish feasibility report (2018): https://www.dffe.gov.za/sites/default/files/reports/research/fisheries/feasibilitystudy_marineornamentalfish2018.pdf
+- Merck Veterinary Manual — fish taxonomy and veterinary context: https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish/fish-taxonomy
+- FishBase: https://www.fishbase.se/
+- Catalog of Fishes: https://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatmain.asp
+- IUCN Red List: https://www.iucnredlist.org/
+- South African species-care index (discovery aid only; not a primary authority): https://www.ecaac.co.za/species-care-guides
+
+## South African risk flag
+
+A 2024 peer-reviewed study recorded 312 ornamental fish species across 77 families and 182 genera in South African pet shops; it also identified species with invasive potential and highlighted uncertainty around import regulation implementation. This makes local legal and ecological screening a mandatory part of research, not an optional note. See the study above.
+
+## Next action
+
+Research Priority Batch 01 in depth. Existing preview species must be upgraded from test data using the full dossier; new candidates must not be treated as published profiles. Expand the register by family and trade relevance after the first batch, retaining a visible candidate inventory and never interpreting this initial queue as exhaustive.
