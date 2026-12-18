@@ -25,3 +25,17 @@ Seven research-preview freshwater records are implemented: Guppy, Neon tetra, Be
 - Shared navigation taxonomy: `src/domain/taxonomy.ts`
 - Product preview data: `src/data/aquarium-products.ts`
 - Research notes remain here; do not duplicate them inside React components.
+
+
+## Live identification photographs — 18 December 2026
+
+The seven current freshwater preview cards now include live-fish photographs, with image-source links and creator/licence labels:
+- Guppy: Holger Krisp, CC BY 3.0 — [Commons file](https://commons.wikimedia.org/wiki/File:Guppy_Poecilia_reticulata.jpg); female example.
+- Neon tetra: Holger Krisp, CC BY 3.0 — [Commons file](https://commons.wikimedia.org/wiki/File:Neonsalmler_Paracheirodon_innesi.jpg).
+- Betta: Funfood, CC BY-SA 3.0 — [Commons file](https://commons.wikimedia.org/wiki/File:Bettasplendens.jpg).
+- Platy: Carlosar, CC BY-SA 3.0 — [Commons file](https://commons.wikimedia.org/wiki/File:Two_Xiphophorus_maculatus_in_aquarium.jpg).
+- Zebra danio: Azul, Commons marks this file as copyrighted free use — [Commons file](https://commons.wikimedia.org/wiki/File:Zebrafisch.jpg). The image depicts a long-fin/fantail breeding form, not the standard short-fin form; the UI warns users.
+- Bronze cory: Andrew Keller, CC0 1.0 — [Commons file](https://commons.wikimedia.org/wiki/File:Female_Bronze_Corydoras_(Corydoras_aeneus).jpg).
+- Cherry barb: Jakub Friedl, CC BY-SA 3.0 — [Commons file](https://commons.wikimedia.org/wiki/File:Puntius_titteya.JPG); female example.
+
+Images are served from Wikimedia Commons Special:FilePath and link back to their source pages. The app should retain attribution, licence, modification status and source URL if images are downloaded/optimised locally later. A species photo is a visual aid, not definitive identification: colour morphs, sex, age, lighting and hybrids can differ substantially. Where possible, future profiles should add multiple photos showing male/female, juvenile/adult, natural/ornamental morphs and distinguishing features.
