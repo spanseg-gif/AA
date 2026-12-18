@@ -103,3 +103,17 @@ For each execution record: date, commit SHA, environment/browser/device, steps, 
 - [ ] Guppy and cherry barb photo notes identify that the shown examples are female; users are told that males can differ in colour.
 - [ ] Check all images load on mobile and desktop; check crop does not hide diagnostic body shape, fins or markings.
 - [ ] Add further image views for sex, age, colour morphs and lookalike species before publishing full identification guides.
+
+
+## Chemistry beginner guide and treatment tabs — 18 December 2026
+- [ ] Beginner guide explains beneficial bacteria and the nitrogen cycle: ammonia → nitrite → nitrate.
+- [ ] Fishless cycling steps explain setup, ammonia source, testing, proof of cycle completion, gradual stocking and filter maintenance.
+- [ ] Clearly states that clear water and a fixed number of days do not prove cycling is complete.
+- [ ] Clearly warns against using fish to cycle a tank.
+- [ ] Chemistry offers separate Water, Fish, Plants and Shrimp/other invertebrate treatment tabs.
+- [ ] Water tab contains the current conditioner examples and their container images.
+- [ ] Fish and plant tabs show treatment categories/examples without inventing unsupported product endorsements or dosing.
+- [ ] Warnings explain that some fish medicines can harm shrimp/snails and may affect biological filtration; some plant products/algaecides can harm sensitive invertebrates or plants.
+- [ ] Each future product record identifies target problem/species, active ingredients, dose from exact label, exclusions/risks, water type, South African source and last-checked date.
+- [ ] Chemistry body text is comfortably readable on mobile (minimum 14px target for explanatory copy); tabs and controls are easy to tap.
+- [ ] Check all tab switching, responsive layouts, text wrapping, image loading and keyboard accessibility.
