@@ -1,0 +1,73 @@
+# Aquarium Adventures — Page Register
+
+This register lists every required user-facing and admin page. A page is not complete until its route, permissions, content, responsive behaviour and acceptance tests pass.
+
+## Global navigation rules
+- Homepage primary selections must be exactly: **Fish, Shrimp, Plants, Snails, Chemistry**.
+- My Aquarium is a core area accessible from global navigation, but is not a sixth homepage category tile.
+- Beginner Setups is located under My Aquarium.
+- AI Search is accessible without adding clutter to the five homepage selections.
+- Fault Finding / Problem Solver is reachable from relevant species, plant, chemistry and tank areas.
+- Marketplace is entirely hidden and inaccessible to ordinary users while its feature flag is OFF.
+- No dead buttons, misleading empty tabs, placeholder Marketplace content or public draft profiles.
+
+## Page inventory
+
+| Page ID | Page / route concept | Required content | Status |
+|---|---|---|---|
+| P-001 | Home | AA branding, prominent search access, exactly five primary selections, mobile-first design. | REQUIRED |
+| P-002 | Fish directory | Parent categories, subcategories, searchable cards, difficulty labels and published profiles. | REQUIRED |
+| P-003 | Shrimp directory | Shrimp types, varieties, identity distinctions and care profiles. | REQUIRED |
+| P-004 | Plants directory | Plant types/subcategories, real licensed imagery, plant profiles and plant care. | REQUIRED |
+| P-005 | Snails directory | Verified snail categories and profiles; do not mix unrelated marine molluscs/invertebrates into freshwater snails. | REQUIRED |
+| P-006 | Chemistry landing page | Homepage Chemistry selection; water types, chemistry topics, testing and learning. | REQUIRED |
+| P-007 | Water type detail pages | Freshwater, brackish, marine and supported pond/specialist subcategories. | REQUIRED |
+| P-008 | Chemistry topic pages | pH, ammonia, nitrite, nitrate, GH, KH, TDS, salinity, oxygen, chlorine/chloramine, CO2 and other relevant topics. | REQUIRED |
+| P-009 | Species profile | Identity, care, adult size, tank footprint, water, diet, difficulty, compatibility, health, breeding, sources. | REQUIRED |
+| P-010 | AI Search | Natural-language search, alias matching, spelling tolerance, ambiguity and source-aware responses. | REQUIRED |
+| P-011 | Fault Finding / Problem Solver | Guided fault investigation for livestock, plants, water, equipment, algae and maintenance. | REQUIRED |
+| P-012 | My Aquarium landing | Multiple user-owned tank cards/tabs, tank status, add/edit tank and empty state. | REQUIRED |
+| P-013 | Individual tank workspace | Each tank has its own tab/workspace; all records remain scoped to that tank. | REQUIRED |
+| P-014 | Tank Overview | Tank identity, photo, dimensions, volume, water type, status and alerts. | REQUIRED |
+| P-015 | Tank Details | Dimensions, usable water volume, location, substrate/hardscape and notes. | REQUIRED |
+| P-016 | Tank Water & Chemistry | Tank-specific readings, methods, timestamps, history, trends and alerts. | REQUIRED |
+| P-017 | Tank Livestock | Fish, shrimp, crayfish, crabs, snails and other inhabitants; identity status and quantity. | REQUIRED |
+| P-018 | Tank Plants | Live plants, quantities, placement, growth and care. | REQUIRED |
+| P-019 | Tank Equipment | Filters, media, heater, lighting, pumps, CO2, UV and maintenance. | REQUIRED |
+| P-020 | Tank Food & Feeding | Foods, schedules, quantities and observations for that tank. | REQUIRED |
+| P-021 | Tank Compatibility | Personalised compatibility based on that tank's inhabitants, conditions and dimensions. | REQUIRED |
+| P-022 | Tank Maintenance | Water changes, filter/substrate care, trimming and recurring tasks. | REQUIRED |
+| P-023 | Tank Health & Treatment | Symptoms, incidents, quarantine, treatment history and outcomes. | REQUIRED |
+| P-024 | Tank Breeding | Spawning, eggs, fry, offspring and notes. | REQUIRED |
+| P-025 | Tank Photos & Journal | Dated photos, observations and changes. | REQUIRED |
+| P-026 | Tank History / Activity | Chronological record of additions, removals, readings, maintenance and incidents. | REQUIRED |
+| P-027 | Beginner Setups | Step-by-step planning, equipment, cycling, stocking and maintenance guide, under My Aquarium. | REQUIRED |
+| P-028 | Food directory | Food kinds, species diet links, feeding guidance and South African product directory. | REQUIRED |
+| P-029 | Compatibility (public) | General species-pair checker with explanatory mechanisms; usable without an account. | REQUIRED |
+| P-030 | Learning / glossary | Beginner-first learning with expandable moderate/advanced detail. | REQUIRED |
+| P-031 | Account / settings | Profile, privacy, recovery and account controls. | REQUIRED |
+| P-032 | Admin catalogue | Candidate/profile distinction, taxonomy, aliases, research and publication workflow. | REQUIRED |
+| P-033 | Admin content/research | Sources, conflicts, confidence, images/licences, legal review and review queue. | REQUIRED |
+| P-034 | Admin food/product directory | South African product and retailer evidence, availability dates and maintenance. | REQUIRED |
+| P-035 | Marketplace admin (private) | Seller/listing/order/moderation development tools; server-side admin access only. | REQUIRED — PRIVATE |
+| P-036 | Marketplace public | Must not exist publicly while Marketplace feature flag is OFF. | HIDDEN / BLOCKED |
+
+## Explicitly remembered additional page request
+
+The user has explicitly corrected the project handover: **a new page had already been requested and must not be omitted**. The exact page name, original wording and intended content could not be recovered from the currently available project history with sufficient certainty.
+
+| Page ID | Requirement | Status |
+|---|---|---|
+| P-037 | Recover the separately requested new page from the original request/conversation. Add its exact title, purpose, navigation placement, content, behaviour and acceptance tests here. Do not assume it is covered by another page. | OPEN QUESTION — MUST RESOLVE |
+
+Do not close P-037 until the exact requested page is identified and reflected in the app navigation, page implementation plan and tests.
+
+## Page completion checklist
+- Correct page title, route and navigation placement.
+- Correct user role and access permissions.
+- Correct data source and no invented/demo content presented as real.
+- Loading, empty, error and success states.
+- Mobile-first responsive layout and accessible controls.
+- All links, filters, tabs and actions work.
+- No leakage of draft profiles, private tank data or Marketplace features.
+- Acceptance tests pass and evidence is recorded.
