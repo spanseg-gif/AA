@@ -37,7 +37,7 @@ GitHub Actions run #8 completed successfully: dependency installation and `npm r
 ## Not yet implemented
 - Species/coral/anemone/plant/snail catalogue records connected to the UI.
 - Catalogue import, alias resolution and duplicate detection.
-- Database/backend, authentication and account recovery.
+- Database/backend, authentication, account registration/login and account recovery.
 - Persistent My Aquarium data and tank isolation.
 - Chemistry explanations and test interpretation.
 - Live AI Search and external research integration.
@@ -46,7 +46,7 @@ GitHub Actions run #8 completed successfully: dependency installation and `npm r
 - Food/product directory and South African availability research.
 - Admin review/publishing workflows.
 - Server-side permissions and security tests.
-- Marketplace implementation. It must remain hidden and inaccessible to ordinary users.
+- Marketplace implementation. Private development is planned, but it must remain hidden and inaccessible to ordinary users until explicitly activated.
 - Production deployment and Android packaging.
 
 ## Open requirements and dependencies
