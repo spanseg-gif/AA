@@ -140,3 +140,8 @@ The original register is historical evidence. The current Master Register contro
 - `research/catalogue/supplier/azoo-taiwan-december-shipping-quick-lookup.md` — AZOO Taiwan December shipping sheet transcription and first-pass research for fish, shrimp, clownfish variants and plants.
 
 | `research/catalogue/supplier/aqua-marindo-vs-qps-thailand-difference-register.md` | First-pass scientific-name comparison of Aqua Marindo March and QPS Thailand February supplier lists; shared and list-specific candidate taxa. |
+
+
+## Master catalogue intake register
+
+- `research/catalogue/MASTER_CATALOGUE_INTAKE_REGISTER.md` — central intake index for all aquatic organism candidates discovered through supplier lists and prior research. Supplier lists are discovery sources, not the limits of AA's catalogue; entries remain research candidates until fully investigated and approved. The register links the detailed supplier and group registers, defines canonical identity/duplicate rules, and tracks reconciliation.
