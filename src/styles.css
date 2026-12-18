@@ -122,3 +122,17 @@
 .tank-inhabitants small{font-size:8px;font-weight:800;color:#9b8b5d;margin-left:5px}
 .tank-inhabitants .text-button{font-size:9px;margin:0}
 @media(max-width:640px){.chemistry-step-grid,.brand-evidence-grid{grid-template-columns:1fr}.tank-manage{grid-template-columns:1fr 80px}}
+
+
+/* Beginner food and feeding guide */
+.food-layout{max-width:900px;display:flex;flex-direction:column;gap:16px}
+.food-layout .selection-block{margin-top:0;max-width:none}
+.food-lead{font-size:12px;line-height:1.7;color:#789087;max-width:720px}
+.food-step-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px;margin-top:18px}
+.food-step-grid article{position:relative;display:flex;flex-direction:column;gap:7px;padding:15px 14px 14px 48px;border:1px solid #e5eee8;border-radius:11px;background:#fbfdfb}
+.food-step-grid article>b{position:absolute;left:13px;top:14px;width:25px;height:25px;border-radius:8px;background:#e5f1e9;color:#43816a;display:grid;place-items:center;font:700 12px Manrope}
+.food-step-grid strong{font:700 12px Manrope;color:#31564d}
+.food-step-grid span{font-size:10px;line-height:1.65;color:#80948b}
+.food-topics-panel .topic-chip.active{background:#e8f3ec;border-color:#a6cbb4;color:#28674f}
+.food-brands .brand-evidence-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:640px){.food-step-grid,.food-brands .brand-evidence-grid{grid-template-columns:1fr}}
