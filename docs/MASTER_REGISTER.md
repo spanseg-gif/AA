@@ -793,3 +793,56 @@ A feature is done only when:
 - Content has sources, licensing and uncertainty labels where applicable.
 - Acceptance criteria are recorded with test evidence.
 - The register status and commit/file references are updated.
+
+
+## 26. Integrated register clarification — catalogue scope, water classification and continuing research
+
+This section is a controlling clarification and must be applied to all supporting registers, the data model, navigation, search, admin tools and acceptance tests.
+
+### 26.1 Catalogue readiness is not research completion
+
+The catalogue must be sufficiently complete, accurate and usable for the agreed release scope; research itself is ongoing and has no final completion date. Do not describe the catalogue as “complete” in the sense that no further research or additions are expected.
+
+Maintain two distinct measures:
+- **Release catalogue readiness:** required release-scope categories are represented, core identities and safety-critical information are reviewed, profiles meet publication standards, and no known critical omissions remain.
+- **Ongoing research completeness:** continuously expanding and improving; always open to new species, varieties, synonyms, evidence, corrections, regional information and discoveries.
+
+Research may continue after release. New findings must be added through controlled versioning/review without destabilising published profiles. Publish verified profiles progressively. Unreviewed candidates remain clearly marked and must not be presented as approved advice. Preserve source batches and unresolved identities. This distinction is required for realistic testing and release planning.
+
+### 26.2 Cross-classification by water type AND organism type
+
+The catalogue has two independent classification dimensions:
+1. **Organism/type directory:** Fish, Shrimp, Plants, Snails, Crustaceans, Corals, Anemones, Other Invertebrates, and other approved groups.
+2. **Water environment:** Freshwater, Brackish, Marine/Saltwater, and Pond/Specialist where supported.
+
+A species/item may be discoverable through its organism directory and through every applicable water-environment directory. These are linked views of the same canonical record, not duplicate records. Use many-to-many mapping where needed. Do not force plants or snails into fish-only taxonomy or assume every plant/snail belongs to freshwater.
+
+**Freshwater** must support relevant fish, shrimp, crayfish/other crustaceans, snails, aquatic plants, and other freshwater organisms.
+
+**Brackish** must support relevant fish, shrimp/crustaceans, snails/molluscs, plants and other organisms only where their brackish tolerance is evidenced. Clearly record salinity range and life-stage requirements; do not infer suitability from a broad common name.
+
+**Marine/Saltwater** must support marine fish, shrimp/crustaceans, snails and other molluscs, corals, anemones, macroalgae/marine plants where appropriate, and other marine invertebrates. Marine corals are a required catalogue group, not an optional future footnote.
+
+**Pond/Specialist** may include suitable fish, plants, snails and other organisms where the app has researched and validated content. Keep pond and aquarium care distinctions clear.
+
+### 26.3 Marine coral and reef taxonomy
+
+Create a dedicated Coral directory and include it in the Marine water environment. At minimum research and structure:
+- Soft corals.
+- Large Polyp Stony (LPS) corals.
+- Small Polyp Stony (SPS) corals.
+- Other recognised coral groups where relevant and supported.
+
+Also include related marine reef organisms in their correct groups, including anemones and other invertebrates. Do not classify anemones as corals. Coral profiles must cover identification, lighting intensity/spectrum context, flow, placement, water stability, salinity, temperature, alkalinity, calcium, magnesium and other relevant parameters, feeding where applicable, photosynthetic needs, aggression/sweepers, spacing, propagation, health risks and compatibility. Clearly distinguish beginner/moderate/advanced care where the evidence supports a rating. Do not publish generic coral settings as universal targets; requirements vary by species and system.
+
+### 26.4 Category and subcategory consistency
+
+All supporting registers must use the same canonical category IDs/labels and water-environment mappings. Plants and Snails must be visible under their own homepage directory and also discoverable under relevant water types. Corals must be discoverable under the Marine water type and through the Coral directory/search. Filters, counts, search and My Aquarium Add Inhabitant must use the same taxonomy mappings.
+
+### 26.5 Testing implications
+
+Acceptance testing must verify both directions: selecting a water type shows the correct plants/snails/corals and other applicable organisms; selecting an organism directory shows its correct water-type badges and filters. Verify that one canonical record appears in multiple views without duplicate species records. Test freshwater, brackish and marine edge cases, including organisms with life-stage or salinity-dependent requirements.
+
+### 26.6 Register integration and change control
+
+The Master Register controls scope. Page Register controls pages/routes. Catalogue and taxonomy registers control identity and classification. Research standards control evidence. Defect register controls faults. Acceptance tests prove behaviour. File Directory defines storage. If any supporting document conflicts with this section, update that document; do not silently choose one interpretation. Keep status labels and Base44 versus GitHub implementation state separate.
