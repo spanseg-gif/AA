@@ -136,3 +136,40 @@
 .food-topics-panel .topic-chip.active{background:#e8f3ec;border-color:#a6cbb4;color:#28674f}
 .food-brands .brand-evidence-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 @media(max-width:640px){.food-step-grid,.food-brands .brand-evidence-grid{grid-template-columns:1fr}}
+
+
+/* Research preview fish directory */
+.fish-preview-directory{display:flex;flex-direction:column;gap:14px}
+.fish-directory-heading{display:flex;justify-content:space-between;align-items:flex-end;gap:12px}
+.fish-directory-heading h3{margin:0 0 5px;font:700 16px Manrope;color:#31564d}
+.fish-directory-heading p{margin:0;color:#82968c;font-size:11px;line-height:1.5}
+.fish-directory-heading>span,.fish-preview-status{font-size:8px;letter-spacing:.08em;font-weight:800;color:#8a7950;background:#f5f0df;padding:6px 8px;border-radius:20px;white-space:nowrap}
+.fish-preview-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.fish-preview-card{border:1px solid #e3ece6;border-radius:13px;background:#fff;padding:14px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.fish-preview-card-top{display:flex;justify-content:space-between;gap:8px;align-items:center}
+.difficulty-label{font-size:9px;color:#47745f;background:#edf5ef;padding:5px 8px;border-radius:20px;font-weight:700}
+.fish-preview-card h3{font:700 16px Manrope;color:#31564d;margin:2px 0 0}
+.fish-preview-card>em{font-size:11px;color:#7e9288}
+.fish-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.fish-facts span{font-size:10px;line-height:1.45;color:#61776d;overflow-wrap:anywhere}
+.fish-facts b{display:block;color:#31564d;font-size:9px;text-transform:uppercase;letter-spacing:.04em;margin-bottom:2px}
+.fish-preview-card p{font-size:10px;line-height:1.55;color:#71877d;margin:0}
+.fish-preview-card p b{color:#42675a}
+.fish-preview-actions{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-top:auto}
+.fish-preview-actions a,.product-preview-copy>a{font-size:10px;font-weight:700;color:#477b65;text-decoration:none}
+.fish-preview-actions a:hover,.product-preview-copy>a:hover{text-decoration:underline}
+.fish-preview-card>small{font-size:8px;color:#9aa89f;line-height:1.4}
+.product-preview-title{font:700 14px Manrope;color:#31564d;margin:18px 0 0}
+.product-preview-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:12px}
+.product-preview-card{display:grid;grid-template-columns:112px minmax(0,1fr);gap:12px;padding:12px;border:1px solid #e3ece6;border-radius:12px;background:#fff;min-width:0}
+.product-preview-image{height:138px;border-radius:9px;background:#f8faf8;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.product-preview-image img{width:100%;height:100%;object-fit:contain}
+.product-brand-fallback{font:800 16px Manrope;color:#527565}
+.product-preview-copy{display:flex;flex-direction:column;gap:5px;min-width:0}
+.product-brand-label{font-size:8px;text-transform:uppercase;letter-spacing:.08em;color:#8a9b91;font-weight:800}
+.product-preview-copy>strong{font:700 12px Manrope;color:#31564d}
+.product-preview-copy p,.product-preview-copy small{font-size:9px;line-height:1.5;color:#72877d;margin:0;overflow-wrap:anywhere}
+.product-preview-copy small b{color:#496b5d}
+.product-preview-copy .product-dose-note{padding:7px;background:#fbf7e9;border-radius:6px;color:#7c6c43}
+.product-preview-copy .product-evidence-note,.product-preview-copy .product-image-rights{font-size:8px;color:#9aa79f}
+@media(max-width:700px){.fish-preview-grid,.product-preview-grid{grid-template-columns:1fr}.product-preview-card{grid-template-columns:94px minmax(0,1fr)}.product-preview-image{height:126px}}
