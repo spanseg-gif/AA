@@ -37,3 +37,5 @@
 10. **Brand assets:** Confirm which existing Base44 assets can be reused and their source files/licences.
 
 No irreversible migration or production cutover should occur until the relevant decisions are documented and approved.
+
+- The sole Main Admin must control the platform's subscription pricing and access entitlements. This includes setting and changing monthly and yearly subscription rates; creating time-limited promotional offers, including a free month for a defined period; and granting or removing a free-access entitlement for an individual selected user. These controls must be enforced by the backend, not merely hidden or changed in the interface. Pricing and entitlement changes should be recorded in an audit history (who changed what, when, and the effective period). No Sub-admin or normal user may change platform pricing or grant free access unless the Main Admin later explicitly delegates a narrowly scoped permission. A promotion must have clear start/end dates and must not silently become a permanent price change.
