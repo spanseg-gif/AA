@@ -14,6 +14,9 @@ import { FOOD_PRODUCT_PREVIEW, CHEMISTRY_PRODUCT_PREVIEW, type AquariumProductPr
 import { TREATMENT_GUIDES, FOOD_GUIDES, FEEDING_GUILDS, LEARNING_SOURCES } from './data/learning-guides';
 import MyAquarium from './components/MyAquarium';
 import CompatibilityAssessment from './components/CompatibilityAssessment';
+import { useAuth } from './auth/AuthContext';
+import AuthPanel from './components/AuthPanel';
+import { supabase } from './auth/supabase';
 
 type TankFish = { id: string; name: string; quantity: number; group?: string };
 type Tank = { id: string; name: string; waterType: string; volume: string; length?: string; width?: string; height?: string; fish: TankFish[]; plants?: string; plantEntries?: {id:string;name:string;quantity?:number;notes?:string}[]; equipment?: string; readings?: string; treatments?: string; history?: string; parameters?:Record<string,string> };
@@ -55,6 +58,22 @@ function ProductPreviewCard({ product }: { product: AquariumProductPreview }) {
 }
 
 function App() {
+  const { user, signOut } = useAuth();
+  const [authOpen, setAuthOpen] = useState(false);
+  const [aiAnswer, setAiAnswer] = useState('');
+  const [aiSources, setAiSources] = useState<{label:string;url:string}[]>([]);
+  const [aiLoading, setAiLoading] = useState(false);
+  const [aiError, setAiError] = useState('');
+  const runAiSearch = async () => {
+    if (!user) { setAuthOpen(true); return; }
+    if (!search.trim() || aiLoading) return;
+    setAiLoading(true); setAiError(''); setAiAnswer(''); setAiSources([]);
+    const { data, error } = await supabase.functions.invoke('aa-ai', { body: { task: 'aquarium_ai_search', query: search.trim() } });
+    setAiLoading(false);
+    if (error || data?.error) { setAiError(data?.error || error?.message || 'AI search could not be completed.'); return; }
+    setAiAnswer(data?.answer || 'No answer was returned.');
+    setAiSources(Array.isArray(data?.sources) ? data.sources : []);
+  };
   const [active, setActive] = useState<Page>('Home');
   const [menuOpen, setMenuOpen] = useState(false);
   const [search, setSearch] = useState('');
@@ -158,6 +177,7 @@ function App() {
         </button>
         <span className="topbar-note">DEVELOPMENT PREVIEW · Work in progress</span>
         <button className="topbar-search" onClick={() => navigate('AI Search')}><Search size={16} /> AI Search</button>
+        {user ? <button className="auth-topbar-button" onClick={() => void signOut()} title={user.email || 'Signed in'}>Sign out</button> : <button className="auth-topbar-button" onClick={() => setAuthOpen(true)}>Sign in</button>}
       </header>
 
       <div className="layout">
@@ -603,7 +623,10 @@ function App() {
                   <h2>Search Aquarium Adventures</h2>
                   <p>Common names are primary. Search must also recognise scientific names, synonyms, trade names and spelling variations without creating duplicate species records.</p>
                   <label className="search-box"><Search size={18} /><input value={search} onChange={event => setSearch(event.target.value)} placeholder="Try a common name, scientific name or aquarium question…" /></label>
-                  <div className="cross-note"><AlertCircle size={17} /> Search interface foundation only. It is not connected to a live catalogue or external research service yet.</div>
+                  <div className="ai-search-actions"><button className="primary-button" onClick={() => void runAiSearch()} disabled={aiLoading || !search.trim()}>{aiLoading ? 'Searching…' : 'Search with AI'} <Sparkles size={16}/></button><span>{user ? `Signed in as ${user.email || 'Aquarium Adventures user'}` : 'Sign in to use AI search.'}</span></div>
+                  {aiError && <div className="auth-error" role="alert">{aiError}</div>}
+                  {aiAnswer && <article className="ai-search-result"><span className="eyebrow">AI-ASSISTED SEARCH · VERIFY BEFORE RELYING</span><p>{aiAnswer}</p>{aiSources.length>0 && <div className="ai-search-sources"><strong>Sources returned by web search</strong>{aiSources.map(source=><a key={source.url} href={source.url} target="_blank" rel="noreferrer">{source.label} ↗</a>)}</div>}</article>}
+                  <div className="cross-note"><AlertCircle size={17} /> AI search recognises common and scientific names, synonyms and spelling variants. Results are research assistance, not verified catalogue profiles.</div>
                 </div>
               )}
 
@@ -641,6 +664,7 @@ function App() {
           <footer><strong className="footer-brand">Aquarium Adventure</strong><span className="footer-slogan">Your Addiction, Our Solution</span><span className="footer-meta">© Aquarium Adventure <span>•</span> GitHub development preview — catalogue records and personal data are not connected yet.</span></footer>
         </main>
       </div>
+      {authOpen && <div className="auth-modal-backdrop" role="presentation" onClick={() => setAuthOpen(false)}><div className="auth-modal" role="dialog" aria-modal="true" aria-label="Sign in to Aquarium Adventures" onClick={event => event.stopPropagation()}><AuthPanel onClose={() => setAuthOpen(false)} /></div></div>}
       {menuOpen && <button className="scrim" aria-label="Close navigation" onClick={() => setMenuOpen(false)} />}
     </div>
   );
