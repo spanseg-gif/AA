@@ -427,3 +427,37 @@
 .food-species-result em{display:block;margin-top:3px;color:#7b9186;font-size:11px}
 .food-species-result p{margin:8px 0;color:#536f64;font-size:11px;line-height:1.55}
 .food-species-result small{display:block;margin-top:10px;color:#87988f;font-size:9px;line-height:1.5}
+
+
+/* My Aquarium optional fields, learning panels and private tank journal */
+.tank-detail-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:16px 0}
+.tank-detail-field{min-width:0;padding:12px;border:1px solid #e4ece7;border-radius:10px;background:#fbfdfb}
+.tank-detail-field>label,.journal-compose label{display:flex;flex-direction:column;gap:7px;color:#55766a;font:700 11px 'DM Sans'}
+.tank-detail-field input,.tank-detail-field select,.journal-compose input,.journal-compose select,.journal-compose textarea{width:100%;min-width:0;min-height:40px;border:1px solid #dce8e1;border-radius:8px;padding:9px 10px;background:#fff;color:#234840;font:12px 'DM Sans'}
+.tank-detail-field input:focus,.tank-detail-field select:focus,.journal-compose input:focus,.journal-compose select:focus,.journal-compose textarea:focus{outline:2px solid #b7d8c4;outline-offset:1px}
+.field-unit{color:#91a49a;font-weight:500;margin-left:4px}
+.learn-toggle,.advanced-toggle{display:inline-flex;align-items:center;gap:6px;border:0;background:transparent;color:#47816b;font:600 10px 'DM Sans';padding:8px 0 0;cursor:pointer}
+.field-learning{margin-top:9px;padding:10px;background:#f0f6f2;border-radius:8px;color:#6f887d}
+.field-learning p{margin:0 0 7px;font-size:10px;line-height:1.6}
+.field-learning p:last-child{margin-bottom:0}
+.field-learning strong,.field-learning b{color:#355d4d}
+.advanced-toggle{padding-top:2px}
+.gross-volume-note{margin:8px 0 20px;padding:11px 12px;background:#f4f7ed;border:1px solid #e5ead6;border-radius:9px;color:#71805c;font-size:10px;line-height:1.6}
+.tank-learning-intro{font-size:11px;line-height:1.65;color:#82968c;margin:0 0 12px}
+.tank-card-actions,.journal-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.danger-text{color:#a46c62!important}
+.journal-compose{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:14px;border:1px solid #e3ece6;background:#f8fbf9;border-radius:10px;margin:12px 0}
+.journal-compose label:last-of-type{grid-column:1/-1}
+.journal-compose textarea{min-height:90px;resize:vertical}
+.journal-compose>.primary-button{justify-self:start}
+.journal-list{display:flex;flex-direction:column;gap:10px;margin-top:14px}
+.journal-entry{padding:13px;border:1px solid #e5ece7;border-radius:10px;background:#fff}
+.journal-entry-head{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:7px}
+.journal-entry-head span{font-size:9px;font-weight:800;color:#47816b;background:#edf5ef;border-radius:20px;padding:5px 8px}
+.journal-entry-head time,.journal-entry>small{font-size:9px;color:#98a89f}
+.journal-entry>strong{display:block;font:700 12px Manrope;color:#31564d;margin-bottom:5px}
+.journal-entry>p{white-space:pre-wrap;font-size:11px;line-height:1.65;color:#71877d;margin:0 0 8px}
+.inhabitant-editor{display:flex;flex-direction:column;gap:8px}
+.inhabitant-row{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 10px;background:#f2f7f3;border-radius:8px;color:#4e6e61;font-size:10px}
+.inhabitant-row .text-button{margin:0}
+@media(max-width:640px){.tank-detail-grid,.journal-compose{grid-template-columns:1fr}.journal-compose label:last-of-type{grid-column:auto}.journal-compose>.primary-button{width:100%;justify-content:center}.tank-card-actions{gap:5px}.journal-entry-head{align-items:flex-start;flex-direction:column}}
