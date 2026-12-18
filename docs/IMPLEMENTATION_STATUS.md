@@ -351,3 +351,13 @@ Limitations and verification still required:
 - Reconciled the Bronze cory preview record to the Corydoras & Aspidoras directory group.
 - Chemistry and Catfish source changes are committed. Build, deployment, mobile visual QA, accessibility and full content review remain unverified until their checks pass.
 
+## 18 December 2026 — Daro Aqua Chlor product evidence added
+
+- Added **Daro Aqua Chlor** as a named Chemistry product and included it in the Water Conditioners example cards.
+- Cross-checked South African retailer listings: HeldeReef, The Fish Guy, Agrimark, Animal Kingdom and Proplants advertise chlorine/chloramine treatment; The Queen Pet Shop's short listing only explicitly mentions chlorine. This is retailer evidence, not manufacturer confirmation.
+- Multiple retailer pages list 3 drops per 4 litres; product record labels this as retailer-listed guidance and instructs users to follow the exact bottle label.
+- HeldeReef explicitly cautions that the product may not neutralise ammonia associated with chloramine-treated tap water. The app record preserves this limitation; it does not claim that dechlorination removes ammonia.
+- No reliable manufacturer ingredient disclosure was located. Ingredient/active-compound claims remain unverified and must not be inferred from third-party reseller copy.
+- Current retailer price examples vary by seller and size; no permanent price or “cheapest” claim is made. Stock and price require live retailer checks.
+- Sources recorded in the product record: HeldeReef, The Fish Guy, Agrimark, Animal Kingdom and Proplants. Image rights remain unapproved; no product image has been added.
+
