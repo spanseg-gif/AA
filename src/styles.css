@@ -598,3 +598,29 @@
   .brand strong{font-size:14px}
   .brand small{font-size:7.5px;letter-spacing:.55px}
 }
+
+
+/* My Aquarium: compact per-tank dashboard panels instead of one long form. */
+.tank-dashboard-block{border:1px solid #dce9e1;border-radius:11px;background:#fff;overflow:hidden}
+.tank-dashboard-block+.tank-dashboard-block{margin-top:9px}
+.tank-dashboard-toggle{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:66px;padding:12px 14px;border:0;background:linear-gradient(105deg,#f0f7f2,#fff);color:#244b40;text-align:left;cursor:pointer}
+.tank-dashboard-toggle>span{display:flex;flex-direction:column;gap:4px;min-width:0}
+.tank-dashboard-toggle strong{font:750 13px Manrope,sans-serif}
+.tank-dashboard-toggle small{font:10px/1.45 'DM Sans',sans-serif;color:#789087;white-space:normal}
+.tank-dashboard-toggle>b{display:grid;place-items:center;width:27px;height:27px;flex:0 0 27px;border-radius:50%;background:#dceee3;color:#28735d;font-size:19px;font-weight:500}
+.tank-dashboard-content{padding:13px 14px 15px;border-top:1px solid #e7eee9;display:flex;flex-direction:column;gap:10px;min-width:0}
+.tank-dashboard-content h3{margin:5px 0 0;font:750 13px Manrope,sans-serif;color:#285247}
+.tank-dashboard-content .tank-detail-grid{margin:4px 0}
+.tank-dashboard-content .tank-learning-intro{margin:0}
+.tank-notes-label{display:flex;flex-direction:column;gap:6px;color:#55766a;font:700 11px 'DM Sans',sans-serif}
+.tank-notes-label .tank-notes{min-height:70px;resize:vertical}
+.tank-dashboard-content .journal-list{margin-top:3px}
+@media(max-width:640px){
+ .tank-dashboard-toggle{min-height:61px;padding:10px 11px}
+ .tank-dashboard-toggle strong{font-size:12px}
+ .tank-dashboard-toggle small{font-size:9px}
+ .tank-dashboard-content{padding:10px;gap:9px}
+ .tank-dashboard-content .tank-detail-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+ .tank-dashboard-content .tank-detail-field{min-width:0}
+ .tank-dashboard-content .tank-detail-field input,.tank-dashboard-content .tank-detail-field select{font-size:11px;padding:8px}
+}
