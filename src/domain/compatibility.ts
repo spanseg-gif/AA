@@ -1,0 +1,89 @@
+import { FISH_PREVIEW_RECORDS, type FishPreviewRecord } from '../data/fish-preview';
+
+export type CompatibilitySubject = { name: string; group?: string; quantity?: number };
+export type CompatibilityTank = {
+  name?: string; waterType?: string; volume?: string; length?: string; width?: string; height?: string;
+  parameters?: Record<string, string>;
+};
+export type CompatibilityFinding = {
+  severity: 'high concern' | 'caution' | 'information' | 'unknown';
+  topic: string;
+  organisms: string[];
+  explanation: string;
+  evidence: string;
+};
+export type CompatibilityAssessment = {
+  headline: string;
+  findings: CompatibilityFinding[];
+  unknownOrganisms: string[];
+  limitations: string[];
+  sources: { label: string; url: string }[];
+};
+
+const normalise = (value: string) => value.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
+export function findPreviewSpecies(name: string): FishPreviewRecord | undefined {
+  const query = normalise(name);
+  if (!query) return undefined;
+  return FISH_PREVIEW_RECORDS.find(record =>
+    [record.commonName, record.scientificName, ...(record.formerNames || [])].some(alias => normalise(alias) === query)
+  );
+}
+function range(value: string): [number, number] | null {
+  const numbers = (value.match(/-?\d+(?:\.\d+)?/g) || []).map(Number);
+  if (!numbers.length) return null;
+  return numbers.length === 1 ? [numbers[0], numbers[0]] : [Math.min(numbers[0], numbers[1]), Math.max(numbers[0], numbers[1])];
+}
+function overlap(a: [number,number], b: [number,number]) { return Math.max(a[0],b[0]) <= Math.min(a[1],b[1]); }
+
+export function assessCompatibility(subjects: CompatibilitySubject[], tank?: CompatibilityTank): CompatibilityAssessment {
+  const unique = subjects.filter(s => s.name.trim()).filter((s,i,all) => all.findIndex(x=>normalise(x.name)===normalise(s.name))===i);
+  const records = unique.map(subject => ({ subject, record: findPreviewSpecies(subject.name) }));
+  const findings: CompatibilityFinding[] = [];
+  const unknownOrganisms = records.filter(x=>!x.record).map(x=>x.subject.name);
+  const add = (finding: CompatibilityFinding) => findings.push(finding);
+
+  for (let i=0;i<records.length;i++) for(let j=i+1;j<records.length;j++) {
+    const a=records[i], b=records[j];
+    if(!a.record || !b.record) continue;
+    const left=a.record, right=b.record;
+    const tempA=range(left.temperature), tempB=range(right.temperature);
+    const phA=range(left.pH), phB=range(right.pH);
+    const ghA=range(left.hardness), ghB=range(right.hardness);
+    if(tempA && tempB && !overlap(tempA,tempB)) add({severity:'high concern',topic:'Temperature requirements',organisms:[left.commonName,right.commonName],explanation:`The published temperature ranges in these preview profiles do not overlap (${left.temperature} vs ${right.temperature}). Do not assume one stable temperature suits both.`,evidence:`${left.evidenceLabel}; ${right.evidenceLabel}`});
+    else if(tempA && tempB && overlap(tempA,tempB) && Math.min(tempA[1],tempB[1])-Math.max(tempA[0],tempB[0])<2) add({severity:'caution',topic:'Narrow temperature overlap',organisms:[left.commonName,right.commonName],explanation:'The listed temperature ranges overlap only narrowly. Actual locality, stock history and acclimation may change the appropriate target.',evidence:`${left.evidenceLabel}; ${right.evidenceLabel}`});
+    if(phA && phB && !overlap(phA,phB)) add({severity:'high concern',topic:'pH requirements',organisms:[left.commonName,right.commonName],explanation:`The published pH ranges do not overlap (${left.pH} vs ${right.pH}). A compromise value is not supported by these records.`,evidence:`${left.evidenceLabel}; ${right.evidenceLabel}`});
+    if(ghA && ghB && !overlap(ghA,ghB)) add({severity:'caution',topic:'Hardness requirements',organisms:[left.commonName,right.commonName],explanation:`The listed general-hardness ranges do not overlap (${left.hardness} vs ${right.hardness}). Confirm the actual source populations and mineral requirements before mixing.`,evidence:`${left.evidenceLabel}; ${right.evidenceLabel}`});
+    const combined=(left.temperament+' '+right.temperament+' '+left.beginnerNote+' '+right.beginnerNote).toLowerCase();
+    if((/territorial|aggressive|fighting/.test(left.temperament.toLowerCase()) && /fin|flowing fins/.test(right.temperament.toLowerCase()+' '+right.beginnerNote.toLowerCase())) ||
+       (/territorial|aggressive|fighting/.test(right.temperament.toLowerCase()) && /fin|flowing fins/.test(left.temperament.toLowerCase()+' '+left.beginnerNote.toLowerCase()))) {
+      add({severity:'caution',topic:'Territorial behaviour and fin vulnerability',organisms:[left.commonName,right.commonName],explanation:'One profile describes territorial behaviour and the other describes fin vulnerability or flowing fins. This combination can create chasing, harassment or fin damage; individual behaviour and tank layout matter.',evidence:`${left.evidenceLabel}; ${right.evidenceLabel}`});
+    } else if(/fin.nip|fin nipp|harass/.test(combined)) {
+      add({severity:'caution',topic:'Fin-nipping or harassment',organisms:[left.commonName,right.commonName],explanation:'At least one profile flags fin-nipping or harassment as a relevant behaviour. Monitor for repeated chasing, torn fins and exclusion from food.',evidence:`${left.evidenceLabel}; ${right.evidenceLabel}`});
+    }
+    if(/shoaling|schooling|group/.test(left.socialNeeds.toLowerCase()) || /shoaling|schooling|group/.test(right.socialNeeds.toLowerCase())) {
+      add({severity:'information',topic:'Social and group needs',organisms:[left.commonName,right.commonName],explanation:`Group requirements still need checking for each species. ${left.commonName}: ${left.socialNeeds}. ${right.commonName}: ${right.socialNeeds}. Quantity in the tank record is not automatically proof of an adequate group.`,evidence:`${left.evidenceLabel}; ${right.evidenceLabel}`});
+    }
+  }
+
+  for(const {subject,record} of records) {
+    if(!record) continue;
+    if(tank?.waterType && /marine|salt/i.test(tank.waterType)) add({severity:'high concern',topic:'Water-type mismatch',organisms:[record.commonName],explanation:`This available profile is a freshwater fish preview, but the selected tank is marked ${tank.waterType}. This is a major mismatch unless the tank record or species identity is wrong.`,evidence:record.evidenceLabel});
+    for(const [key,label,profileValue] of [['temperature','Temperature',record.temperature],['ph','pH',record.pH],['gh','GH / hardness',record.hardness]] as const) {
+      const measured=tank?.parameters?.[key];
+      const expected=range(profileValue), actual=measured ? range(measured) : null;
+      if(expected && actual && (actual[0]<expected[0] || actual[1]>expected[1])) add({severity:'caution',topic:`Tank ${label} reading`,organisms:[record.commonName],explanation:`The recorded tank ${label} (${measured}) is outside this preview profile's stated range (${profileValue}). Check units, test accuracy, stability and species/locality details.`,evidence:record.evidenceLabel});
+    }
+  }
+
+  for(const {subject,record} of records) if(record) {
+    add({severity:'information',topic:`Profile limitations — ${record.commonName}`,organisms:[record.commonName],explanation:`This is a research preview, not a completed or published care profile. Adult size: ${record.adultSize}. Social needs: ${record.socialNeeds}. Behaviour: ${record.temperament}. These notes alone cannot establish whole-tank suitability.`,evidence:`${record.evidenceLabel} · evidence level: ${record.evidenceLevel}`});
+  }
+  if(unknownOrganisms.length) add({severity:'unknown',topic:'Organisms without a connected evidence profile',organisms:unknownOrganisms,explanation:'No matching reviewed preview profile was found for these names. This does not mean they are compatible or incompatible. Identity, taxonomy, adult size, care and behaviour evidence must be researched before any conclusion.',evidence:'No connected species evidence record'});
+  if(unique.length<2) add({severity:'unknown',topic:'Not enough organisms to compare',organisms:unique.map(x=>x.name),explanation:'Add at least two organisms, or select a tank containing recorded inhabitants, for a comparison.',evidence:'Input validation'});
+  if(!tank) add({severity:'information',topic:'Tank context not supplied',organisms:[],explanation:'This is a species-only comparison. Tank footprint, usable volume, water type, measured water values, habitat and group sizes can materially change the assessment.',evidence:'Tank context not supplied'});
+  if(!findings.length) add({severity:'unknown',topic:'No evidence-backed pairwise conclusion',organisms:unique.map(x=>x.name),explanation:'The connected preview dataset does not contain enough matched species evidence to assess these organisms. No conflict detected is not the same as confirmed compatible.',evidence:'Limited preview dataset'});
+  const concernCount=findings.filter(f=>f.severity==='high concern'||f.severity==='caution').length;
+  const headline=concernCount?'Potential compatibility concerns identified':unknownOrganisms.length?'Insufficient species evidence for a reliable conclusion':'No specific conflict identified in the connected preview data — this is not confirmation of safety';
+  const limitations=['Only connected research-preview fish records are checked; most catalogue groups, plants, shrimp, snails, corals and invertebrates are not yet covered.','The rules compare selected profile fields and cannot observe individual behaviour, actual adult size, sex, life stage, disease, territoriality or hidden tank conditions.','Research previews are not completed care profiles and must not be treated as stocking approval.'];
+  return {headline,findings,unknownOrganisms,limitations,sources:records.flatMap(x=>x.record?[{label:x.record.evidenceLabel,url:x.record.evidenceUrl}]:[]).filter((x,i,a)=>a.findIndex(y=>y.url===x.url)===i)};
+}
