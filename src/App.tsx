@@ -248,8 +248,14 @@ function App() {
                           <div className="fish-preview-grid">
                             {FISH_PREVIEW_RECORDS.filter(fish => fish.subcategory === selectedSubcategory).map(fish => (
                               <article className="fish-preview-card" key={fish.id}>
+                                <div className="fish-preview-photo">
+                                  <img src={fish.imageUrl} alt={`Live ${fish.commonName} (${fish.scientificName}) identification photograph`} loading="lazy" onError={event => { event.currentTarget.style.display = 'none'; const fallback = event.currentTarget.parentElement?.querySelector('.fish-photo-fallback') as HTMLElement | null; if (fallback) fallback.style.display = 'flex'; }} />
+                                  <span className="fish-photo-fallback" style={{display:'none'}}>Photo unavailable</span>
+                                </div>
                                 <div className="fish-preview-card-top"><span className="fish-preview-status">RESEARCH PREVIEW</span><span className="difficulty-label">{fish.difficulty}</span></div>
                                 <h3>{fish.commonName}</h3><em>{fish.scientificName}</em>
+                                <div className="fish-image-credit">Photo: {fish.imageCredit} · {fish.imageLicense} · <a href={fish.imageSourceUrl} target="_blank" rel="noreferrer">Image source</a></div>
+                                {fish.imageNote && <p className="fish-image-note">{fish.imageNote}</p>}
                                 <div className="fish-facts"><span><b>Diet</b>{fish.diet}</span><span><b>Adult size</b>{fish.adultSize}</span><span><b>Temperature</b>{fish.temperature}</span><span><b>pH</b>{fish.pH}</span><span><b>Hardness</b>{fish.hardness}</span><span><b>Social needs</b>{fish.socialNeeds}</span></div>
                                 <p>{fish.beginnerNote}</p><p><b>Feeding:</b> {fish.feedingNote}</p>
                                 <div className="fish-preview-actions"><a href={fish.evidenceUrl} target="_blank" rel="noreferrer">{fish.evidenceLabel} ↗</a><button className="text-button" onClick={() => { setDemoFishName(fish.commonName); navigate('My Aquarium'); }}>Use in tank test</button></div>
