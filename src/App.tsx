@@ -172,6 +172,7 @@ function App() {
                   <h1>Make every tank<br /><em>a thriving world.</em></h1>
                   <p>Explore aquatic life, understand its needs, and make more confident choices for your aquarium.</p>
                   <span className="welcome-slogan">Your Addiction, Our Solution</span>
+                  <span className="welcome-slogan">Your Addiction, Our Solution</span>
                   <button className="primary-button" onClick={() => navigate('Fresh Water')}>Explore the catalogue <ChevronRight size={17} /></button>
                 </div>
                 <div className="welcome-art"><img src="/AA/brand/aquarium-adventure-logo.svg" alt="Aquarium Adventure — Your Addiction, Our Solution" /></div>
