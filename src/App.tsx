@@ -231,7 +231,7 @@ function App() {
                       <div className="selection-title"><div><h2>{WATER_TYPE_LABELS[currentWaterType]}</h2><p>Choose an organism category</p></div></div>
                       <div className="category-grid">
                         {filteredCategories.map((category, index) => (
-                          <button className="category-card" key={category.id} onClick={() => { setSelectedCategory(category.label); setSelectedSubcategory(null); }}>
+                          <button className="category-card" key={category.id} onClick={() => { setSelectedCategory(category.label); setSelectedSubcategory(null); setDirectorySearch(''); }}>
                             <span className={`category-icon tone-${index % 5}`}>{category.id.includes('plant') ? <Leaf size={21} /> : category.id.includes('snail') || category.id.includes('mollusc') ? <Shell size={21} /> : category.id.includes('crust') || category.id.includes('shrimp') ? <Droplets size={21} /> : <Fish size={21} />}</span>
                             <strong>{category.label}</strong><span>{category.description}</span><ChevronRight className="card-arrow" size={17} />
                           </button>
@@ -240,20 +240,21 @@ function App() {
                     </>
                   ) : !selectedSubcategory ? (
                     <>
-                      <button className="back-button" onClick={() => setSelectedCategory(null)}><ArrowLeft size={15} /> All {WATER_TYPE_LABELS[currentWaterType]} categories</button>
+                      <button className="back-button" onClick={() => { setSelectedCategory(null); setSelectedSubcategory(null); setDirectorySearch(''); }}><ArrowLeft size={15} /> All {WATER_TYPE_LABELS[currentWaterType]} categories</button>
                       <div className="selection-title"><div><h2>{currentCategory.label}</h2><p>Find a group directly — no long scrolling list.</p></div></div>
                       <label className="directory-search" aria-label="Search organism groups"><Search size={17}/><input value={directorySearch} onChange={event => setDirectorySearch(event.target.value)} placeholder={`Search ${currentCategory.label.toLowerCase()} groups…`} /></label>
                       <div className="group-dashboard">
                         {filteredSubcategories.map((item, index) => (
-                          <button className="dashboard-tile" key={item} onClick={() => setSelectedSubcategory(item)}>
+                          <button className="dashboard-tile" key={item} onClick={() => { setSelectedSubcategory(item); setDirectorySearch(''); }}>
                             <span className="dashboard-number">{String(index + 1).padStart(2, '0')}</span><span><strong>{item}</strong><small>Open this group</small></span><ChevronRight size={17} />
                           </button>
                         ))}
                       </div>
+                      {filteredSubcategories.length === 0 && <div className="directory-next-level"><h3>No matching group</h3><p>Try another common group name.</p></div>}
                     </>
                   ) : (
                     <>
-                      <button className="back-button" onClick={() => setSelectedSubcategory(null)}><ArrowLeft size={15} /> Back to {currentCategory.label}</button>
+                      <button className="back-button" onClick={() => { setSelectedSubcategory(null); setDirectorySearch(''); }}><ArrowLeft size={15} /> Back to {currentCategory.label}</button>
                       <div className="selection-title"><div><h2>{selectedSubcategory}</h2><p>{currentCategory.label} · {WATER_TYPE_LABELS[currentWaterType]}</p></div></div>
                       <label className="directory-search" aria-label="Search species in this group"><Search size={17}/><input value={directorySearch} onChange={event => setDirectorySearch(event.target.value)} placeholder={`Search ${selectedSubcategory.toLowerCase()} by common or scientific name…`} /></label>
                       {currentCategory.id === 'fish' && selectedSubcategory === 'Livebearers' ? (
