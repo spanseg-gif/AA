@@ -13,6 +13,7 @@ import { CATALOGUE_RESEARCH_CANDIDATES } from './data/catalogue-research';
 import { FOOD_PRODUCT_PREVIEW, CHEMISTRY_PRODUCT_PREVIEW, type AquariumProductPreview } from './data/aquarium-products';
 import { TREATMENT_GUIDES, FOOD_GUIDES, FEEDING_GUILDS, LEARNING_SOURCES } from './data/learning-guides';
 import MyAquarium from './components/MyAquarium';
+import CompatibilityAssessment from './components/CompatibilityAssessment';
 
 type TankFish = { id: string; name: string; quantity: number; group?: string };
 type Tank = { id: string; name: string; waterType: string; volume: string; length?: string; width?: string; height?: string; fish: TankFish[]; plants?: string; plantEntries?: {id:string;name:string;quantity?:number;notes?:string}[]; equipment?: string; readings?: string; treatments?: string; history?: string; parameters?:Record<string,string> };
@@ -117,6 +118,20 @@ function App() {
   const selectedTreatmentGuide = TREATMENT_GUIDES.find(item => item.id === treatmentTopic) ?? TREATMENT_GUIDES[0];
   const selectedFoodGuide = FOOD_GUIDES.find(item => item.id === foodTopic) ?? FOOD_GUIDES[0];
   const selectedFoodFish = FISH_PREVIEW_RECORDS.find(item => item.id === foodSpeciesId) ?? FISH_PREVIEW_RECORDS[0];
+  const selectedCompatibilityTank = tanks.find(t => t.id === selectedTankId);
+  const sourceCompatibilityTank = tanks.find(t => t.id === relocationSourceTankId);
+  const compatibilitySubjects = compatibilityCandidate === '__whole_tank__'
+    ? [...(selectedCompatibilityTank?.fish || []).map(f => ({name:f.name,group:f.group,quantity:f.quantity})), ...(selectedCompatibilityTank?.plantEntries || []).map(p => ({name:p.name,group:'Plant',quantity:p.quantity || 1}))]
+    : compatibilityCandidate
+      ? [{name:compatibilityCandidate,group:'Proposed addition',quantity:1}, ...(selectedCompatibilityTank?.fish || []).map(f => ({name:f.name,group:f.group,quantity:f.quantity})), ...(selectedCompatibilityTank?.plantEntries || []).map(p => ({name:p.name,group:'Plant',quantity:p.quantity || 1}))]
+      : relocationSourceTankId
+        ? [...(sourceCompatibilityTank?.fish || []).map(f => ({name:f.name,group:f.group,quantity:f.quantity})), ...(sourceCompatibilityTank?.plantEntries || []).map(p => ({name:p.name,group:'Source plant',quantity:p.quantity || 1})), ...(selectedCompatibilityTank?.fish || []).map(f => ({name:f.name,group:f.group,quantity:f.quantity})), ...(selectedCompatibilityTank?.plantEntries || []).map(p => ({name:p.name,group:'Destination plant',quantity:p.quantity || 1}))]
+        : compatibilitySpecies.filter(name=>name.trim()).map(name=>({name,quantity:1}));
+  const compatibilityTankContext = selectedCompatibilityTank ? {
+    name:selectedCompatibilityTank.name,waterType:selectedCompatibilityTank.waterType,volume:selectedCompatibilityTank.volume,
+    length:selectedCompatibilityTank.length,width:selectedCompatibilityTank.width,height:selectedCompatibilityTank.height,
+    parameters:selectedCompatibilityTank.parameters
+  } : undefined;
 
   const descriptions: Partial<Record<Page, string>> = {
     'Fresh Water': 'Choose an organism group, then explore its subcategories. Species appear here only when freshwater suitability has been researched and verified.',
@@ -562,7 +577,7 @@ function App() {
               {active === 'Compatibility Checker' && (
                 <div className="selection-block compatibility-panel">
                   <h2>Compatibility Checker</h2>
-                  {compatibilityCandidate&&<div className="tank-compatibility-context"><h3>Can I add {compatibilityCandidate} to this tank?</h3><p>The selected tank's current recorded occupants are the comparison group. The intended check must compare the proposed addition with every fish, plant, shrimp, snail and other recorded organism, including quantities and tank conditions.</p>{(()=>{const t=tanks.find(x=>x.id===selectedTankId);return t?<><h4>Existing tank community · {t.name}</h4>{(t.fish||[]).map(f=><p key={f.id}>{f.quantity} × {f.name} ({f.group||'Fish'})</p>)}{(t.plantEntries||[]).map(p=><p key={p.id}>{p.quantity||1} × {p.name} (Plant)</p>)}{!(t.fish||[]).length&&!(t.plantEntries||[]).length&&<p>No inhabitants are recorded yet. Add the current occupants to My Aquarium for a meaningful whole-tank check.</p>}<p>Water type: {t.waterType||'not entered'} · Volume: {t.volume||'not entered'} L · Temperature: {t.parameters?.temperature||'not entered'} · pH: {t.parameters?.ph||'not entered'}</p></>:<p>Tank not found. Return to My Aquarium and select it again.</p>})()}<div className="cross-note"><AlertCircle size={17}/> This is the proposed-addition workflow, but the evidence-backed compatibility engine is not yet connected. No safe/unsafe verdict can currently be calculated.</div><button className="text-button" onClick={()=>{setCompatibilityCandidate('');setSelectedTankId('');}}>Exit proposed-addition check</button></div>}
+                  {compatibilityCandidate&&<div className="tank-compatibility-context"><h3>Can I add {compatibilityCandidate} to this tank?</h3><p>The selected tank's current recorded occupants are the comparison group. The intended check must compare the proposed addition with every fish, plant, shrimp, snail and other recorded organism, including quantities and tank conditions.</p>{(()=>{const t=tanks.find(x=>x.id===selectedTankId);return t?<><h4>Existing tank community · {t.name}</h4>{(t.fish||[]).map(f=><p key={f.id}>{f.quantity} × {f.name} ({f.group||'Fish'})</p>)}{(t.plantEntries||[]).map(p=><p key={p.id}>{p.quantity||1} × {p.name} (Plant)</p>)}{!(t.fish||[]).length&&!(t.plantEntries||[]).length&&<p>No inhabitants are recorded yet. Add the current occupants to My Aquarium for a meaningful whole-tank check.</p>}<p>Water type: {t.waterType||'not entered'} · Volume: {t.volume||'not entered'} L · Temperature: {t.parameters?.temperature||'not entered'} · pH: {t.parameters?.ph||'not entered'}</p></>:<p>Tank not found. Return to My Aquarium and select it again.</p>})()}<div className="cross-note"><AlertCircle size={17}/> The evidence check below compares the proposed organism with the recorded community and tank readings. Missing species records remain unresolved; no safety guarantee is given.</div><button className="text-button" onClick={()=>{setCompatibilityCandidate('');setSelectedTankId('');}}>Exit proposed-addition check</button></div>}
                   <div className="tank-compatibility-context">
                     <h3>Tank-to-tank / emergency transfer check</h3>
                     <p>Select the tank the inhabitants are coming from, then choose the destination tank you may need to move them into.</p>
@@ -574,11 +589,12 @@ function App() {
                   <div className="species-compare-grid">{compatibilitySpecies.map((species,index)=><label className="species-entry" key={index}><span>{'Species '+(index+1)}</span><input value={species} onChange={event=>{const next=[...compatibilitySpecies];next[index]=event.target.value;setCompatibilitySpecies(next);setCompatibilityMessage('');}} placeholder="Common or scientific name"/></label>)}</div>
                   <div className="compare-actions">
                     {compatibilitySpecies.length<4&&<button className="secondary-button" onClick={()=>setCompatibilitySpecies([...compatibilitySpecies,''])}><Plus size={15}/> Add another species</button>}
-                    <button className="primary-button" disabled={compatibilitySpecies.filter(x=>x.trim()).length<2} onClick={()=>setCompatibilityMessage('Comparison inputs captured. A verified species evidence and compatibility engine is not connected yet, so no safe/unsafe verdict can be produced.')}>Prepare comparison <ChevronRight size={16}/></button>
+                    <button className="primary-button" disabled={compatibilitySpecies.filter(x=>x.trim()).length<2} onClick={()=>setCompatibilityMessage('Comparison inputs are ready. Run the on-device evidence check below; AI review is available once a secure server endpoint is configured.')}>Prepare comparison <ChevronRight size={16}/></button>
                   </div>
                   {compatibilityMessage&&<div className="cross-note"><AlertCircle size={17}/>{compatibilityMessage}</div>}
+                  <CompatibilityAssessment subjects={compatibilitySubjects} tank={compatibilityTankContext} title={compatibilityCandidate==='__whole_tank__'?'Whole-tank community assessment':compatibilityCandidate?'Proposed addition and current community':'Species and tankmate comparison'}/>
                   <div className="compatibility-checklist"><h3>Factors the completed checker must assess</h3><div className="group-grid">{['Aggression and territory','Fin-nipping and harassment','Predation and prey size','Adult size and tank footprint','Water parameters and salinity','Group size, age and sex','Breeding behaviour','Food and habitat-zone competition','Life stage and individual variation'].map(item=><span className="group-chip static-chip" key={item}>{item}</span>)}</div></div>
-                  <p className="topic-help">Important: this preview now carries the selected tank context into the checker, but it does not yet calculate compatibility. Do not use it to decide stocking or mixing species.</p>
+                  <p className="topic-help">A preliminary local evidence check is available below. The research-preview catalogue is incomplete, so unresolved results must be treated as unknown rather than compatible.</p>
                 </div>
               )}
 
@@ -591,7 +607,7 @@ function App() {
                 </div>
               )}
 
-              {active === 'My Aquarium' && <MyAquarium onTanksChange={next => setTanks(next as unknown as Tank[])} onSelectTank={setSelectedTankId} onOpenCompatibility={id=>{setRelocationSourceTankId(id);setSelectedTankId('');setCompatibilityCandidate('');setCompatibilitySpecies(['','']);setCompatibilityMessage('');navigate('Compatibility Checker');}} onCheckAddition={(id,candidate)=>{setSelectedTankId(id);setRelocationSourceTankId('');setCompatibilityCandidate(candidate);setCompatibilitySpecies([candidate,'']);setCompatibilityMessage('');navigate('Compatibility Checker');}} />}
+              {active === 'My Aquarium' && <MyAquarium onTanksChange={next => setTanks(next as unknown as Tank[])} onSelectTank={setSelectedTankId} onOpenCompatibility={id=>{setRelocationSourceTankId(id);setSelectedTankId('');setCompatibilityCandidate('');setCompatibilitySpecies(['','']);setCompatibilityMessage('');navigate('Compatibility Checker');}} onCheckAddition={(id,candidate)=>{setSelectedTankId(id);setRelocationSourceTankId('');setCompatibilityCandidate(candidate);setCompatibilitySpecies([candidate,'']);setCompatibilityMessage('');navigate('Compatibility Checker');}} onCheckInhabitant={(id,name)=>{setSelectedTankId(id);setRelocationSourceTankId('');setCompatibilityCandidate(name==='All tank inhabitants'?'__whole_tank__':name);setCompatibilitySpecies([name]);setCompatibilityMessage('');navigate('Compatibility Checker');}} />}
               {active === 'Beginner Tank' && (
                 <div className="beginner-tank-page">
                   <div className="selection-block">
