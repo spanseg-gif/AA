@@ -29,7 +29,7 @@ Counts below refer to records in the GitHub preview data at this checkpoint, not
 
 | Directory group | App-connected research candidates | Existing preview fish records |
 |---|---:|---:|
-| Corydoras & Aspidoras | 2 | 0 |
+| Corydoras & Aspidoras | 2 | 1 |
 | Plecos & suckermouth catfish | 4 | 0 |
 | Whiptails & twig catfish | 12 | 0 |
 | Raphael & talking catfish | 1 | 0 |
@@ -43,7 +43,7 @@ Counts below refer to records in the GitHub preview data at this checkpoint, not
 | Shovelnose & large river catfish | 0 | 0 |
 | Other freshwater catfish | 0 | 0 |
 
-The current app-connected candidate set contains 19 catfish research records across four groups. The separate Bronze cory preview record is not counted above because it currently uses a generic Catfish group label and needs to be reconciled to the Corydoras & Aspidoras directory group. Candidates are not complete care profiles, stocking recommendations or compatibility evidence.
+The current app-connected candidate set contains 19 catfish research records across four groups. The Bronze cory preview record is now mapped to the Corydoras & Aspidoras directory group. Candidates are not complete care profiles, stocking recommendations or compatibility evidence.
 
 ## Research sequence
 
