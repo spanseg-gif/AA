@@ -624,3 +624,39 @@
  .tank-dashboard-content .tank-detail-field{min-width:0}
  .tank-dashboard-content .tank-detail-field input,.tank-dashboard-content .tank-detail-field select{font-size:11px;padding:8px}
 }
+
+
+/* Compatibility assessment: clear evidence, uncertainty and opt-in AI review */
+.compatibility-assessment{margin:18px 0 8px;padding:16px;border:1px solid #dce9e1;border-radius:13px;background:#fbfdfb;display:flex;flex-direction:column;gap:12px}
+.compatibility-assessment-heading{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.compatibility-assessment-heading h3{margin:3px 0 0;font:750 17px Manrope,sans-serif;color:#244b40}
+.assessment-count{padding:5px 9px;border-radius:20px;background:#e9f2ec;color:#55766a;font-size:10px;font-weight:800;white-space:nowrap}
+.assessment-privacy,.assessment-ai-note{margin:0;color:#688178;font-size:12px;line-height:1.55}
+.assessment-actions{display:flex;flex-wrap:wrap;gap:8px}
+.assessment-actions button{min-height:40px}
+.assessment-ai-note{display:flex;align-items:flex-start;gap:8px;padding:10px;border-radius:8px;background:#f0f5f1}
+.assessment-ai-note svg{flex:0 0 auto}
+.assessment-results{display:flex;flex-direction:column;gap:9px;padding-top:12px;border-top:1px solid #e3ece6}
+.assessment-results h4{margin:4px 0;color:#285247;font:750 14px Manrope,sans-serif}
+.assessment-finding{padding:11px;border:1px solid #e1eae4;border-left:4px solid #9ab7a4;border-radius:8px;background:#fff}
+.assessment-finding.high-concern{border-left-color:#bd625a}
+.assessment-finding.caution{border-left-color:#c69b4c}
+.assessment-finding.unknown{border-left-color:#8a9caa}
+.assessment-finding.information{border-left-color:#78a18c}
+.assessment-finding>div{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.assessment-finding strong{font-size:12px;color:#2c5045}
+.assessment-finding>div span{font-size:9px;text-transform:uppercase;font-weight:800;color:#71887e}
+.assessment-finding p,.assessment-results>p{margin:6px 0;color:#5e766c;font-size:12px;line-height:1.6}
+.assessment-finding small{display:block;color:#81958c;font-size:10px;line-height:1.5}
+.assessment-results ul{margin:0;padding-left:19px;color:#647d72;font-size:11px;line-height:1.6}
+.assessment-sources{display:flex;flex-direction:column;gap:5px}
+.assessment-sources strong{font-size:11px;color:#426456}
+.assessment-sources a,.ai-results>a{display:flex;align-items:center;gap:5px;color:#38745d;font-size:11px;text-decoration:underline}
+.assessment-disclaimer{display:flex;align-items:flex-start;gap:7px;padding:10px;border-radius:8px;background:#fff8eb;color:#796342!important;font-size:11px!important}
+.assessment-disclaimer svg{flex:0 0 auto;margin-top:2px}
+.ai-results{border-top:2px solid #dbe9e0}
+.ai-results h4{display:flex;align-items:center;gap:7px}
+.inhabitant-row{flex-wrap:wrap}
+.inhabitant-row>span{flex:1 1 100%}
+.inhabitant-row .text-button{font-size:10px}
+@media(max-width:640px){.compatibility-assessment{padding:12px;margin:14px 0}.assessment-actions{display:grid;grid-template-columns:1fr}.assessment-actions button{width:100%}.assessment-finding>div{align-items:flex-start;flex-direction:column;gap:3px}.inhabitant-row{align-items:flex-start}.inhabitant-row .text-button{padding:4px 0}}
