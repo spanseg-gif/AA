@@ -12,8 +12,8 @@ import { FISH_PREVIEW_RECORDS } from './data/fish-preview';
 import { CATALOGUE_RESEARCH_CANDIDATES } from './data/catalogue-research';
 import { FOOD_PRODUCT_PREVIEW, CHEMISTRY_PRODUCT_PREVIEW, type AquariumProductPreview } from './data/aquarium-products';
 
-type TankFish = { id: string; name: string; quantity: number };
-type Tank = { id: string; name: string; waterType: string; volume: string; fish: TankFish[] };
+type TankFish = { id: string; name: string; quantity: number; group?: string };
+type Tank = { id: string; name: string; waterType: string; volume: string; length?: string; width?: string; height?: string; fish: TankFish[]; plants?: string; equipment?: string; readings?: string; history?: string };
 const DEMO_FISH = FISH_PREVIEW_RECORDS.map(fish => fish.commonName);
 type Page = 'Home' | 'Fresh Water' | 'Marine Water' | 'Brackish Water' | 'Chemistry' | 'Food' | 'AI Search' | 'My Aquarium' | 'Beginner Tank' | 'Fault Finding' | 'Compatibility Checker';
 const primaryPages: { name: Page; icon: typeof Fish; description: string }[] = [
@@ -70,6 +70,7 @@ function App() {
   const [chemistryTopic, setChemistryTopic] = useState('start');
   const [chemistryTreatmentTab, setChemistryTreatmentTab] = useState('Water');
   const [foodTopic, setFoodTopic] = useState('start');
+  const [faultSymptom,setFaultSymptom]=useState(''); const [faultAffected,setFaultAffected]=useState(''); const [faultStarted,setFaultStarted]=useState(''); const [faultProgress,setFaultProgress]=useState(''); const [faultChanges,setFaultChanges]=useState(''); const [faultReadings,setFaultReadings]=useState(''); const [faultResult,setFaultResult]=useState('');
 
   useEffect(() => {
     try {
@@ -101,6 +102,10 @@ function App() {
     setTankName('');
     setTankVolume('');
   };
+
+  const updateTank = (tankId: string, patch: Partial<Tank>) => savePreviewTanks(tanks.map(tank => tank.id === tankId ? { ...tank, ...patch } : tank));
+
+  const submitFaultFinding = (event: React.FormEvent<HTMLFormElement>) => { event.preventDefault(); const selected=tanks.find(tank=>tank.id===selectedTankId); setFaultResult('Observation report captured'+(selected?' for '+selected.name:'')+'. This preview does not yet have a validated diagnostic engine, so it will not invent a cause or diagnosis.'); };
 
   const addDemoFish = (tankId: string) => {
     const quantity = Math.max(1, Math.min(99, Number(demoFishQuantity) || 1));
@@ -407,6 +412,24 @@ function App() {
                 </div>
               )}
 
+              {active === 'Fault Finding' && (
+                <div className="selection-block fault-finding-panel"><h2>Describe what is happening</h2><p>Record observations first. Water readings are optional. Use “unknown” or “not tested” rather than entering zero when you do not know a value.</p>
+                  {tanks.length>0 && <label className="species-entry">Tank context<select value={selectedTankId} onChange={e=>setSelectedTankId(e.target.value)}><option value="">No tank selected</option>{tanks.map(t=><option key={t.id} value={t.id}>{t.name}</option>)}</select></label>}
+                  <form className="fault-form" onSubmit={submitFaultFinding}>
+                    <label>What are you seeing?<textarea required value={faultSymptom} onChange={e=>setFaultSymptom(e.target.value)} placeholder="Fish gasping, spots, clamped fins, cloudy water, plants melting…"/></label>
+                    <label>Which inhabitants or plants are affected?<textarea value={faultAffected} onChange={e=>setFaultAffected(e.target.value)} placeholder="Species, number affected, life stage if known"/></label>
+                    <label>When did it start?<input value={faultStarted} onChange={e=>setFaultStarted(e.target.value)} placeholder="Date or approximate duration"/></label>
+                    <label>How has it changed?<textarea value={faultProgress} onChange={e=>setFaultProgress(e.target.value)} placeholder="Improving, worsening, spreading or intermittent…"/></label>
+                    <label>Recent changes, equipment and maintenance<textarea value={faultChanges} onChange={e=>setFaultChanges(e.target.value)} placeholder="New livestock, water change, filter cleaning, medication, power outage…"/></label>
+                    <label>Optional water readings<textarea value={faultReadings} onChange={e=>setFaultReadings(e.target.value)} placeholder="Values with units/test method, or unknown/not tested"/></label>
+                    <button className="primary-button" type="submit">Save observation report <ChevronRight size={16}/></button>
+                  </form>
+                  {faultResult&&<div className="cross-note"><AlertCircle size={17}/>{faultResult}</div>}
+                  <div className="compatibility-checklist"><h3>Immediate safety checks</h3><ul><li>Check filter flow, circulation, heater/chiller and aeration.</li><li>If animals are gasping, increase surface agitation and promptly check temperature, ammonia and nitrite.</li><li>Do not medicate based on symptoms alone, especially with shrimp, snails, corals or plants present.</li><li>For rapid deterioration or severe distress, seek an aquatic veterinarian or experienced specialist promptly.</li></ul></div>
+                  <p className="topic-help">This is a working observation and triage intake. It does not yet calculate likely causes or diagnose disease.</p>
+                </div>
+              )}
+
               {active === 'Compatibility Checker' && (
                 <div className="selection-block compatibility-panel">
                   <h2>Compare aquarium species</h2>
@@ -443,26 +466,39 @@ function App() {
 
               {active === 'My Aquarium' && (
                 <div className="my-aquarium-panel">
-                  <div className="tank-preview-notice"><AlertCircle size={17} /><span><strong>Development preview:</strong> tanks are saved only in this browser on this device. They are not linked to an account or cloud backup yet. You can create tanks before adding any fish.</span></div>
-                  <div className="selection-block tank-create-panel">
-                    <h2>Add your aquarium</h2>
-                    <p>Create the tank first, then add demo fish to test the tank workflow. Demo fish are test entries, not published care profiles.</p>
+                  <div className="tank-preview-notice"><AlertCircle size={17}/><span><strong>Device-only preview:</strong> tank data is saved in this browser only, not an account or cloud backup. This is a local prototype, not secure multi-device storage.</span></div>
+                  <div className="selection-block tank-create-panel"><h2>Add your aquarium</h2><p>Create up to 20 independent tank workspaces.</p>
                     <form className="tank-form" onSubmit={addPreviewTank}>
-                      <label>Tank name<input value={tankName} onChange={event => setTankName(event.target.value)} placeholder="e.g. Living room tank" required /></label>
-                      <label>Water type<select value={tankWaterType} onChange={event => setTankWaterType(event.target.value)}><option>Freshwater</option><option>Marine</option><option>Brackish</option></select></label>
-                      <label>Tank volume (optional)<input value={tankVolume} onChange={event => setTankVolume(event.target.value)} placeholder="e.g. 120 litres" /></label>
-                      <button className="primary-button" type="submit"><Plus size={17} /> Create tank</button>
+                      <label>Tank name<input value={tankName} onChange={e=>setTankName(e.target.value)} placeholder="e.g. Living room tank" required/></label>
+                      <label>Water type<select value={tankWaterType} onChange={e=>setTankWaterType(e.target.value)}><option>Freshwater</option><option>Marine</option><option>Brackish</option></select></label>
+                      <label>Manual volume<input value={tankVolume} onChange={e=>setTankVolume(e.target.value)} placeholder="e.g. 120 litres (optional)"/></label>
+                      <button className="primary-button" type="submit" disabled={tanks.length>=20}><Plus size={17}/> Create tank</button>
                     </form>
-                    {tankMessage && <div className="cross-note"><AlertCircle size={16} /> {tankMessage}</div>}
+                    {tankMessage && <div className="cross-note"><AlertCircle size={16}/>{tankMessage}</div>}
                   </div>
-                  <div className="tank-list-panel">
-                    <div className="selection-title"><div><h2>My tanks</h2><p>{tanks.length} {tanks.length === 1 ? 'tank' : 'tanks'} created in this browser</p></div></div>
-                    {tanks.length === 0 ? <div className="tank-empty"><Waves size={24} /><strong>No tanks added yet</strong><span>Your new tanks will appear here.</span></div> : <div className="tank-card-list">{tanks.map(tank => <article className="tank-card tank-card-expanded" key={tank.id}><span className="tank-card-icon"><Waves size={21} /></span><div className="tank-card-main"><strong>{tank.name}</strong><span>{tank.waterType}{tank.volume ? ' · ' + tank.volume : ''}</span><small>{(tank.fish || []).reduce((sum, fish) => sum + fish.quantity, 0)} demo fish · {(tank.fish || []).length} entries</small><button className="text-button" onClick={() => setSelectedTankId(selectedTankId === tank.id ? '' : tank.id)}>{selectedTankId === tank.id ? 'Close tank' : 'Manage tank'}</button>{selectedTankId === tank.id && <div className="tank-manage"><label>Add demo fish<select value={demoFishName} onChange={event => setDemoFishName(event.target.value)}>{DEMO_FISH.map(fish => <option key={fish}>{fish}</option>)}</select></label><label>Quantity<input type="number" min="1" max="99" value={demoFishQuantity} onChange={event => setDemoFishQuantity(event.target.value)}/></label><button className="primary-button" onClick={() => addDemoFish(tank.id)}><Plus size={15}/> Add fish</button>{(tank.fish || []).length > 0 && <div className="tank-inhabitants">{tank.fish.map(fish => <div key={fish.id}><span>{fish.quantity} × {fish.name} <small>DEMO</small></span><button className="text-button" onClick={() => removeTankFish(tank.id, fish.id)}>Remove</button></div>)}</div>}</div>}</div></article>)}</div>}
-                  </div>
-                  <div className="tank-tools-grid">
-                    <button className="tank-tool-card" onClick={() => navigate('Beginner Tank')}><BookOpen size={21}/><strong>Beginner Tank</strong><span>Start from zero and follow the setup, cycling and stocking steps.</span><b>Open guide <ChevronRight size={15}/></b></button>
-                    <button className="tank-tool-card" onClick={() => navigate('Fault Finding')}><AlertCircle size={21}/><strong>Fault Finding</strong><span>Work through symptoms, water tests and possible causes.</span><b>Find a problem <ChevronRight size={15}/></b></button>
-                    <button className="tank-tool-card" onClick={() => navigate('Compatibility Checker')}><HeartPulse size={21}/><strong>Compatibility Checker</strong><span>Understand why tankmates may or may not work together.</span><b>Check compatibility <ChevronRight size={15}/></b></button>
+                  <div className="tank-list-panel"><div className="selection-title"><div><h2>My tanks</h2><p>{tanks.length} of 20 workspaces</p></div></div>
+                    {tanks.length===0 ? <div className="tank-empty"><Waves size={24}/><strong>No tanks added yet</strong><span>Create a tank to open its workspace.</span></div> :
+                    <div className="tank-card-list">{tanks.map(tank=><article className="tank-card tank-card-expanded" key={tank.id}><span className="tank-card-icon"><Waves size={21}/></span><div className="tank-card-main"><strong>{tank.name}</strong><span>{tank.waterType} · {tank.length||'—'} × {tank.width||'—'} × {tank.height||'—'} cm {tank.volume ? '· Manual volume: '+tank.volume : ''}</span><small>{(tank.fish||[]).length} inhabitant entries · {(tank.fish||[]).reduce((sum,fish)=>sum+fish.quantity,0)} animals</small>
+                      <button className="text-button" onClick={()=>setSelectedTankId(selectedTankId===tank.id?'':tank.id)}>{selectedTankId===tank.id?'Close workspace':'Open tank workspace'} <ChevronRight size={14}/></button>
+                      {selectedTankId===tank.id && <div className="tank-workspace">
+                        <h3>Tank dimensions</h3><div className="tank-form tank-dimensions">
+                          <label>Length (cm)<input type="number" min="1" value={tank.length||''} onChange={e=>updateTank(tank.id,{length:e.target.value})}/></label>
+                          <label>Width (cm)<input type="number" min="1" value={tank.width||''} onChange={e=>updateTank(tank.id,{width:e.target.value})}/></label>
+                          <label>Height (cm)<input type="number" min="1" value={tank.height||''} onChange={e=>updateTank(tank.id,{height:e.target.value})}/></label>
+                        </div>
+                        <p className="tank-volume-estimate">{tank.length&&tank.width&&tank.height?'Gross volume estimate: '+(Number(tank.length)*Number(tank.width)*Number(tank.height)/1000).toFixed(1)+' L. Actual water volume is lower after substrate, décor and headspace.':'Enter all three dimensions to estimate gross volume. Manual volume is kept separately.'}</p>
+                        <h3>Inhabitants</h3><div className="tank-form">
+                          <label>Common name / species<input value={demoFishName} onChange={e=>setDemoFishName(e.target.value)} list="aa-fish-options" placeholder="Common or scientific name"/></label>
+                          <label>Quantity<input type="number" min="1" max="999" value={demoFishQuantity} onChange={e=>setDemoFishQuantity(e.target.value)}/></label>
+                          <button className="primary-button" onClick={()=>addDemoFish(tank.id)}><Plus size={15}/> Add inhabitant</button>
+                        </div><datalist id="aa-fish-options">{DEMO_FISH.map(f=><option key={f} value={f}/>)}</datalist>
+                        {(tank.fish||[]).length===0?<p className="tank-empty-inline">No inhabitants recorded. Compatibility cannot be assessed until inhabitants are added.</p>:<div className="tank-inhabitants">{tank.fish.map(f=><div key={f.id}><span>{f.quantity} × {f.name} <small>{f.group||'Fish'}</small></span><button className="text-button" onClick={()=>removeTankFish(tank.id,f.id)}>Remove</button></div>)}</div>}
+                        <h3>Plants and aquascape</h3><textarea className="tank-notes" value={tank.plants||''} onChange={e=>updateTank(tank.id,{plants:e.target.value})} placeholder="Plant species, quantities, placement and notes"/>
+                        <h3>Equipment and environment</h3><textarea className="tank-notes" value={tank.equipment||''} onChange={e=>updateTank(tank.id,{equipment:e.target.value})} placeholder="Filter, heater/chiller, lighting, substrate, aeration and flow"/>
+                        <h3>Water readings and test history</h3><textarea className="tank-notes" value={tank.readings||''} onChange={e=>updateTank(tank.id,{readings:e.target.value})} placeholder="Date/time, temperature, pH, ammonia, nitrite, nitrate, GH, KH, salinity, units and test method"/>
+                        <h3>Treatments, maintenance and observations</h3><textarea className="tank-notes" value={tank.history||''} onChange={e=>updateTank(tank.id,{history:e.target.value})} placeholder="Record product/dose/date separately from measured readings; add water changes, cleaning and livestock observations."/>
+                        <div className="tank-workspace-actions"><button className="secondary-button" onClick={()=>navigate('Fault Finding')}>Report a problem</button><button className="primary-button" onClick={()=>navigate('Compatibility Checker')}>Check compatibility</button></div>
+                      </div>}</div></article>)}</div>}
                   </div>
                 </div>
               )}
