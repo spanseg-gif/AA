@@ -3,7 +3,7 @@
 **Requirement ID:** AA-MYA-002  
 **Version:** 1.0  
 **Date:** 18 December 2026  
-**Status:** Product requirement; current prototype is only partially aligned.
+**Status:** Controlling requirement; initial UI/storage implementation committed 18 December 2026. Runtime, mobile and privacy acceptance tests remain unverified.
 
 ## 1. Core promise
 
@@ -60,3 +60,9 @@ Default view is simple and jargon-light. Advanced users can expand technical det
 - [ ] No cloud sync or cloud recovery is claimed or implemented.
 - [ ] Any future export/backup is user-triggered and local, with a clear explanation.
 - [ ] Mobile layout supports adding and reviewing notes and readings comfortably.
+
+## Implementation checkpoint — 18 December 2026
+
+The GitHub preview source now contains the initial implementation described in the implementation status register: name-only tank creation, optional technical fields, field learning panels, no fixed tank-count cap, gross-versus-usable volume separation, and a per-tank editable/deletable timestamped journal. Existing browser-local tank storage is reused.
+
+This does not waive any acceptance test above. All test checkboxes remain unchecked until they are actually executed and evidence is retained. In particular, strict network privacy, persistence after close/reopen on the user's phone, browser storage-loss behaviour, mobile usability, and the full field-by-field learning experience still require testing. Photo attachment and user-controlled local export/import are not yet implemented. LocalStorage is browser-local but is not encrypted or a backup.
