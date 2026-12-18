@@ -58,3 +58,8 @@ The current app is deployed as a static GitHub Pages site. GitHub Pages cannot s
 3. Implement the request/response contract above, strict JSON validation, abuse protection, source verification and privacy controls.
 4. Test against known compatible, incompatible and ambiguous examples, including plants, shrimp, snails, corals and mixed-water requirements.
 5. Keep all verdicts cautious: distinguish high concern, caution, no conflict detected and insufficient evidence. Never present a compatibility guarantee.
+
+
+## 19 December 2026 — Secure AI backend deployment checkpoint
+
+A Supabase Edge Function named `aa-ai` has been deployed with JWT verification enabled. It accepts task identifiers for AI search, research assistance, compatibility review, Fault Finding and data-quality review. It is deliberately not wired into the public static frontend yet because the current app has no authenticated-user flow. Do not disable JWT verification or expose an unrestricted endpoint to GitHub Pages. Before enabling any browser call, implement and test user authentication, abuse/rate limits, per-action consent for tank data, response validation and end-to-end API checks. The OpenAI key is intended to be read only from Supabase server-side secrets. AI output remains an unverified interpretation with sources, never an automatic profile publication.
