@@ -65,7 +65,7 @@ export function assessCompatibility(subjects: CompatibilitySubject[], tank?: Com
     }
   }
 
-  for(const {subject,record} of records) {
+  for(const {record} of records) {
     if(!record) continue;
     if(tank?.waterType && /marine|salt/i.test(tank.waterType)) add({severity:'high concern',topic:'Water-type mismatch',organisms:[record.commonName],explanation:`This available profile is a freshwater fish preview, but the selected tank is marked ${tank.waterType}. This is a major mismatch unless the tank record or species identity is wrong.`,evidence:record.evidenceLabel});
     for(const [key,label,profileValue] of [['temperature','Temperature',record.temperature],['ph','pH',record.pH],['gh','GH / hardness',record.hardness]] as const) {
@@ -75,7 +75,7 @@ export function assessCompatibility(subjects: CompatibilitySubject[], tank?: Com
     }
   }
 
-  for(const {subject,record} of records) if(record) {
+  for(const {record} of records) if(record) {
     add({severity:'information',topic:`Profile limitations — ${record.commonName}`,organisms:[record.commonName],explanation:`This is a research preview, not a completed or published care profile. Adult size: ${record.adultSize}. Social needs: ${record.socialNeeds}. Behaviour: ${record.temperament}. These notes alone cannot establish whole-tank suitability.`,evidence:`${record.evidenceLabel} · evidence level: ${record.evidenceLevel}`});
   }
   if(unknownOrganisms.length) add({severity:'unknown',topic:'Organisms without a connected evidence profile',organisms:unknownOrganisms,explanation:'No matching reviewed preview profile was found for these names. This does not mean they are compatible or incompatible. Identity, taxonomy, adult size, care and behaviour evidence must be researched before any conclusion.',evidence:'No connected species evidence record'});
