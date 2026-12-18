@@ -45,7 +45,7 @@ Purpose: single working register for the parallel GitHub implementation and late
 | CAT-02 | Distinguish profiles from research candidates | Existing in Base44 (reported) | FishProfile, CatalogueEntry candidates and published profiles remain separate counts and states. |
 | CAT-03 | Maintain an explicit research catalogue inventory | In progress | Candidate discoveries must be recorded and traceable; never imply they are already profile records. |
 | CAT-04 | Shrimp / freshwater crustacean catalogue | Existing in Base44 (reported) | 12 admin-only shrimp CatalogueEntry research records reportedly seeded; candidates are not published profiles. |
-| CAT-05 | Other crustaceans | Planned | Crustacean tab has no subcategories. |
+| CAT-05 | Other crustaceans | Planned | Build a properly organised crustacean catalogue with meaningful subcategories; the current Base44 Crustaceans tab has no subcategories. |
 | CAT-06 | Snail catalogue | Planned; Base44 issue reported | Snails tab was observed empty. Populate only with researched and validated species entries. |
 | CAT-07 | Aquatic plant catalogue | Planned; Base44 issue reported | Plants tab was observed empty. Include suitable plant profiles and care information. |
 | CAT-08 | Broader aquatic species scope | Planned | Whole aquarium scope, not shrimp-only: fish, invertebrates, plants and relevant aquatic organisms. |
@@ -53,6 +53,15 @@ Purpose: single working register for the parallel GitHub implementation and late
 | CAT-10 | No duplicate species from synonyms | Planned | Canonical species identity with aliases/synonyms and reviewed merges. |
 | CAT-11 | Species images and licensing | Planned | Record image source, creator, licence, attribution and usage rights; do not assume images are reusable. |
 | CAT-12 | South African legality and sourcing | Planned | Research legal restrictions, invasive status, conservation status and responsible sourcing; distinguish legal facts from advice and uncertainty. |
+| CAT-13 | Main categories and subcategories across the whole catalogue | Planned | Organise every relevant catalogue area—not only fish—into clear main categories with useful subcategories grouped inside. Cover fish (e.g. Catfish → Corydoras, Aspidoras, Plecos, Bristlenose, Whiptails; Cichlids → African, South American, Central American, Dwarf, Hybrid & Ornamental), crustaceans, snails and aquatic plants. Subcategory lists must be researched, expandable and maintainable; do not leave category tabs as flat lists or empty placeholders. |
+
+### Category and subcategory navigation requirements
+- The catalogue must have a deliberate hierarchy: main category → subcategory → species/profile.
+- Fish must be organised into recognisable groups and subgroups, including the user-requested Catfish and Cichlid examples, plus other appropriate groups such as Tetras, Livebearers and Marine Fish.
+- Crustaceans, snails and aquatic plants must also have meaningful subcategories appropriate to each group; they must not be left as one undifferentiated list.
+- Subcategory selection should filter/show the relevant species, display useful counts or clear empty states, and support search across the hierarchy.
+- Do not invent a complete taxonomy prematurely. Research and validate the subcategory structure, allow it to grow, and avoid duplicate or misleading groupings.
+- This hierarchy is a required product feature. It is not implemented by the current GitHub prototype, whose category pages are still empty-state placeholders.
 
 ## D. Species information profiles
 
