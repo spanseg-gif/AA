@@ -1,70 +1,49 @@
-/** Canonical directory taxonomy constants for the first AA release.
- * Group membership is navigation metadata, not proof that every species in a
- * group is suitable for every water environment. Species suitability is stored
- * and reviewed at canonical-record level.
+/** Canonical navigation taxonomy for Aquarium Adventures.
+ * Categories are navigation metadata only. They do not prove species suitability.
+ * Species are canonical records cross-linked to each evidenced applicable water type.
  */
 export type WaterType = 'Freshwater' | 'Brackish' | 'Marine';
 
-export const WATER_TYPES: WaterType[] = ['Freshwater', 'Brackish', 'Marine'];
+export const WATER_TYPES: WaterType[] = ['Freshwater', 'Marine', 'Brackish'];
 export const WATER_TYPE_LABELS: Record<WaterType, string> = {
-  Freshwater: 'Freshwater',
-  Brackish: 'Brackish',
-  Marine: 'Marine / Saltwater',
+  Freshwater: 'Fresh Water',
+  Brackish: 'Brackish Water',
+  Marine: 'Marine Water / Saltwater',
 };
 
-export const PRIMARY_DIRECTORIES = [
-  { id: 'fish', label: 'Fish' },
-  { id: 'shrimp', label: 'Shrimp' },
-  { id: 'plants', label: 'Plants' },
-  { id: 'snails', label: 'Snails' },
-  { id: 'chemistry', label: 'Chemistry' },
-] as const;
+export interface OrganismCategory {
+  id: string;
+  label: string;
+  description: string;
+  subcategories: string[];
+}
 
-export const FISH_GROUPS: Record<WaterType, string[]> = {
+export const WATER_TYPE_CATEGORIES: Record<WaterType, OrganismCategory[]> = {
   Freshwater: [
-    'Catfish', 'Cichlids', 'Livebearers', 'Tetras', 'Barbs', 'Gouramis',
-    'Bettas', 'Rasboras', 'Loaches', 'Puffers', 'Goldfish', 'Other freshwater fish',
+    { id: 'fish', label: 'Fish', description: 'Freshwater fish groups', subcategories: ['Catfish', 'Cichlids', 'Livebearers', 'Tetras', 'Barbs', 'Gouramis', 'Bettas', 'Rasboras', 'Loaches', 'Puffers', 'Goldfish', 'Other freshwater fish'] },
+    { id: 'shrimp', label: 'Shrimp', description: 'Freshwater shrimp groups', subcategories: ['Neocaridina shrimp', 'Caridina shrimp', 'Amano shrimp', 'Ghost and glass shrimp', 'Other freshwater shrimp'] },
+    { id: 'crustaceans', label: 'Crayfish and other crustaceans', description: 'Freshwater crustaceans beyond shrimp', subcategories: ['Crayfish', 'Freshwater crabs', 'Other freshwater crustaceans'] },
+    { id: 'snails-molluscs', label: 'Snails and molluscs', description: 'Freshwater snails and other molluscs', subcategories: ['Nerite-type snails', 'Mystery and apple snails', 'Rabbit snails', 'Ramshorn snails', 'Bladder and pond snails', 'Malaysian trumpet snails', 'Other freshwater molluscs'] },
+    { id: 'plants', label: 'Aquatic plants', description: 'Freshwater aquatic plants', subcategories: ['Rhizome plants', 'Rosette plants', 'Stem plants', 'Floating plants', 'Mosses', 'Carpeting plants', 'Bulb and tuber plants', 'Other freshwater plants'] },
+    { id: 'invertebrates', label: 'Other freshwater invertebrates', description: 'Other verified freshwater invertebrates', subcategories: ['Freshwater clams', 'Freshwater mussels', 'Other freshwater invertebrates'] },
   ],
-  Brackish: ['Livebearers', 'Gobies', 'Puffers', 'Archerfish', 'Other brackish fish'],
+  Brackish: [
+    { id: 'fish', label: 'Fish', description: 'Fish with verified brackish suitability', subcategories: ['Livebearers', 'Gobies', 'Puffers', 'Archerfish', 'Other brackish fish'] },
+    { id: 'shrimp-crustaceans', label: 'Shrimp and other crustaceans', description: 'Crustaceans with verified brackish tolerance', subcategories: ['Brackish shrimp', 'Crabs', 'Other brackish crustaceans'] },
+    { id: 'snails-molluscs', label: 'Snails and molluscs', description: 'Molluscs with verified brackish tolerance', subcategories: ['Brackish nerites', 'Other brackish gastropods', 'Other brackish molluscs'] },
+    { id: 'plants', label: 'Suitable plants', description: 'Plants verified for specific brackish conditions', subcategories: ['Brackish-tolerant plants', 'Mangroves and marginal plants', 'Other verified brackish plants'] },
+    { id: 'invertebrates', label: 'Other verified brackish organisms', description: 'Other organisms with evidence-supported brackish suitability', subcategories: ['Brackish invertebrates', 'Other verified brackish organisms'] },
+  ],
   Marine: [
-    'Reef fish', 'Damselfish', 'Clownfish', 'Tangs and surgeonfish',
-    'Wrasses', 'Gobies', 'Other marine fish',
+    { id: 'fish', label: 'Fish', description: 'Marine fish groups', subcategories: ['Reef fish', 'Damselfish', 'Clownfish', 'Tangs and surgeonfish', 'Wrasses', 'Gobies', 'Other marine fish'] },
+    { id: 'crustaceans', label: 'Shrimp and other crustaceans', description: 'Marine shrimp, crabs and other crustaceans', subcategories: ['Cleaner shrimp', 'Peppermint shrimp', 'Other marine shrimp', 'Marine crabs', 'Hermit crabs', 'Other marine crustaceans'] },
+    { id: 'molluscs', label: 'Snails and molluscs', description: 'Marine gastropods and other molluscs', subcategories: ['Reef-associated snails', 'Other marine gastropods', 'Bivalves', 'Other marine molluscs'] },
+    { id: 'corals', label: 'Corals', description: 'Coral groups; care varies by species', subcategories: ['Soft corals', 'Large Polyp Stony (LPS) corals', 'Small Polyp Stony (SPS) corals', 'Other recognised coral groups'] },
+    { id: 'anemones', label: 'Anemones', description: 'Anemones are separate from corals', subcategories: ['Clownfish-hosting anemones', 'Other sea anemones'] },
+    { id: 'plants-algae', label: 'Marine plants and algae', description: 'Marine macroalgae and seagrasses', subcategories: ['Macroalgae', 'Seagrasses', 'Other marine photosynthetic organisms'] },
+    { id: 'invertebrates', label: 'Other marine invertebrates', description: 'Other verified marine invertebrates', subcategories: ['Echinoderms', 'Marine worms', 'Sponges', 'Tunicates', 'Other marine invertebrates'] },
   ],
 };
-
-export const CRUSTACEAN_GROUPS = ['Shrimp', 'Crayfish', 'Crabs', 'Other crustaceans'];
-
-export const PLANT_GROUPS_BY_WATER: Record<WaterType, string[]> = {
-  Freshwater: [
-    'Rhizome plants', 'Rosette plants', 'Stem plants', 'Floating plants',
-    'Mosses', 'Carpeting plants', 'Bulb and tuber plants', 'Other validated freshwater plants',
-  ],
-  Brackish: ['Species-specific brackish-tolerant plants and marginal plants (verify individually)'],
-  Marine: ['Macroalgae', 'Seagrasses', 'Other validated marine photosynthetic organisms'],
-};
-
-export const SNAIL_GROUPS_BY_WATER: Record<WaterType, string[]> = {
-  Freshwater: [
-    'Nerite-type snails', 'Mystery / apple snails', 'Rabbit snails',
-    'Ramshorn snails', 'Bladder and pond snails', 'Malaysian trumpet snails',
-    'Other validated freshwater snails',
-  ],
-  Brackish: ['Brackish-tolerant nerites and other verified brackish gastropods'],
-  Marine: ['Marine gastropods', 'Reef-associated snails', 'Other validated marine snails and molluscs'],
-};
-
-export const MARINE_ORGANISMS = [
-  'Marine fish',
-  'Shrimp and other crustaceans',
-  'Snails and other molluscs',
-  'Soft corals',
-  'LPS corals',
-  'SPS corals',
-  'Other validated coral groups',
-  'Anemones (separate from corals)',
-  'Marine algae and plants',
-  'Other marine invertebrates',
-];
 
 export const CHEMISTRY_TOPICS = [
   'pH', 'Ammonia', 'Nitrite', 'Nitrate', 'GH', 'KH / Alkalinity',
@@ -72,23 +51,3 @@ export const CHEMISTRY_TOPICS = [
   'Salinity / specific gravity', 'TDS / conductivity', 'Phosphate',
   'Calcium and magnesium', 'CO₂',
 ];
-
-export const WATER_TYPE_ORGANISM_GROUPS: Record<WaterType, string[]> = {
-  Freshwater: [
-    'Freshwater fish',
-    'Freshwater shrimp',
-    'Crayfish and other freshwater crustaceans',
-    'Freshwater crabs where validated',
-    'Freshwater snails and molluscs',
-    'Freshwater aquatic plants',
-    'Other freshwater invertebrates',
-  ],
-  Brackish: [
-    'Brackish fish',
-    'Brackish-tolerant shrimp and crustaceans',
-    'Brackish-tolerant snails and molluscs',
-    'Species-specific brackish-tolerant plants',
-    'Other verified brackish organisms',
-  ],
-  Marine: MARINE_ORGANISMS,
-};
