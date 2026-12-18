@@ -338,3 +338,16 @@ Limitations and verification still required:
 - Used the Guppies.za.net Catfish & plecos directory as an inventory/discovery reference, not as a taxonomic authority or blanket recommendation. Its 187-entry directory includes very different sizes, families and specialist species; every entry still needs identity, water-type, adult-size, husbandry and South African suitability review before publication.
 - The category tree is a navigation aid, not a substitute for canonical taxonomy. Retain genus/family/scientific name on every record and allow one canonical species to be discoverable by relevant aliases without duplicate records.
 - Remaining: systematically inventory and classify all catfish from the source and other sources; do not imply that the current research-candidate list is complete.
+
+## 18 December 2026 — Chemistry directory and catfish register continuation
+
+- Added a hierarchical Chemistry directory taxonomy: Water Parameters and Testing; Water Preparation and Treatment; Fish Health Treatments; Plant Nutrition and Treatments; Shrimp, Snail and Invertebrate Safety.
+- Water Preparation and Treatment now separates true water conditioners from bacteria starters, remineralisers, pH/KH buffers, marine/brackish salt mixes and clarifiers.
+- Added a browsable Chemistry UI with category → subcategory → focused detail navigation and subcategory search. The Water Conditioners page distinguishes chlorine removal, chloramine treatment, combined products, specific metal-treatment claims, protective additives and multi-purpose conditioners.
+- Added API Stress Coat and Tetra AquaSafe as existing conditioner examples. Added Aqua Chlor to the affordable-product research queue at the user's suggestion, but did not assign ingredients, dosage or chloramine claims because the exact manufacturer/formulation/label has not yet been confirmed.
+- The older treatment finder/tabs remain in the page and still need consolidation into the new directory so users do not encounter duplicate navigation. Individual detail pages and a central canonical product library are not complete.
+- Added research/catalogue/fish/catfish-master-register.md with all 13 catfish directory groups, current app-connected candidate counts, research sequence and profile evidence requirements.
+- Catfish navigation retains Corydoras & Aspidoras as one user-facing directory and keeps Whiptails & twig catfish separate from Plecos. The 19 connected research candidates currently span four catfish groups; the other groups intentionally show research-queue states rather than invented species.
+- The Bronze cory preview record still needs its generic Catfish grouping reconciled to Corydoras & Aspidoras.
+- Chemistry and Catfish source changes are committed. Build, deployment, mobile visual QA, accessibility and full content review remain unverified until their checks pass.
+
