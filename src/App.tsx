@@ -8,10 +8,12 @@ import {
   CHEMISTRY_TOPICS, WATER_TYPE_LABELS,
   WATER_TYPE_CATEGORIES, type WaterType,
 } from './domain/taxonomy';
+import { FISH_PREVIEW_RECORDS } from './data/fish-preview';
+import { FOOD_PRODUCT_PREVIEW, CHEMISTRY_PRODUCT_PREVIEW, type AquariumProductPreview } from './data/aquarium-products';
 
 type TankFish = { id: string; name: string; quantity: number };
 type Tank = { id: string; name: string; waterType: string; volume: string; fish: TankFish[] };
-const DEMO_FISH = ['Guppy','Neon tetra','Betta (Siamese fighting fish)','Platy','Zebra danio','Bronze corydoras'];
+const DEMO_FISH = FISH_PREVIEW_RECORDS.map(fish => fish.commonName);
 type Page = 'Home' | 'Fresh Water' | 'Marine Water' | 'Brackish Water' | 'Chemistry' | 'Food' | 'AI Search' | 'My Aquarium' | 'Fault Finding' | 'Compatibility Checker';
 const primaryPages: { name: Page; icon: typeof Fish; description: string }[] = [
   { name: 'Fresh Water', icon: Waves, description: 'Explore freshwater fish, crustaceans, snails, plants and other life.' },
@@ -25,6 +27,27 @@ const pageWater: Partial<Record<Page, WaterType>> = {
   'Marine Water': 'Marine',
   'Brackish Water': 'Brackish',
 };
+
+
+function ProductPreviewCard({ product }: { product: AquariumProductPreview }) {
+  return (
+    <article className="product-preview-card">
+      <a className="product-preview-image" href={product.imageSourceUrl || product.retailerUrl} target="_blank" rel="noreferrer" aria-label={`View ${product.name} image source`}>
+        {product.imageUrl ? <img src={product.imageUrl} alt={`${product.brand} ${product.name} product packaging`} loading="lazy" /> : <span className="product-brand-fallback">{product.brand}</span>}
+      </a>
+      <div className="product-preview-copy">
+        <span className="product-brand-label">{product.brand} · {product.category}</span>
+        <strong>{product.name}</strong>
+        <p>{product.purpose}</p>
+        <small><b>For:</b> {product.suitableFor}</small>
+        {product.dosingNote && <small className="product-dose-note"><b>Label guidance:</b> {product.dosingNote}</small>}
+        <a href={product.retailerUrl} target="_blank" rel="noreferrer">View South African retailer listing ↗</a>
+        <small className="product-evidence-note">{product.stockStatus} · Checked {product.lastChecked}</small>
+        <small className="product-image-rights">{product.imageRights}</small>
+      </div>
+    </article>
+  );
+}
 
 function App() {
   const [active, setActive] = useState<Page>('Home');
@@ -219,12 +242,32 @@ function App() {
                     <>
                       <button className="back-button" onClick={() => setSelectedSubcategory(null)}><ArrowLeft size={15} /> Back to {currentCategory.label}</button>
                       <div className="selection-title"><div><h2>{selectedSubcategory}</h2><p>{currentCategory.label} · {WATER_TYPE_LABELS[currentWaterType]}</p></div></div>
-                      <div className="directory-next-level">
-                        <span className="empty-icon"><BookOpen size={24} /></span>
-                        <h3>Explore {selectedSubcategory}</h3>
-                        <p>This has its own directory page. Further subgroups can appear as another dashboard once their structure has been researched and approved. Verified species profiles will appear here when connected.</p>
-                        <span className="directory-note">No species records or suitability claims are being invented for this preview.</span>
-                      </div>
+                      {currentCategory.id === 'fish' ? (
+                        <div className="fish-preview-directory">
+                          <div className="fish-directory-heading"><div><h3>{selectedSubcategory}</h3><p>Research-backed sample profiles for preview testing. These are not yet published species profiles.</p></div><span>{FISH_PREVIEW_RECORDS.filter(fish => fish.subcategory === selectedSubcategory).length} sample records</span></div>
+                          <div className="fish-preview-grid">
+                            {FISH_PREVIEW_RECORDS.filter(fish => fish.subcategory === selectedSubcategory).map(fish => (
+                              <article className="fish-preview-card" key={fish.id}>
+                                <div className="fish-preview-card-top"><span className="fish-preview-status">RESEARCH PREVIEW</span><span className="difficulty-label">{fish.difficulty}</span></div>
+                                <h3>{fish.commonName}</h3><em>{fish.scientificName}</em>
+                                <div className="fish-facts"><span><b>Diet</b>{fish.diet}</span><span><b>Adult size</b>{fish.adultSize}</span><span><b>Temperature</b>{fish.temperature}</span><span><b>pH</b>{fish.pH}</span><span><b>Hardness</b>{fish.hardness}</span><span><b>Social needs</b>{fish.socialNeeds}</span></div>
+                                <p>{fish.beginnerNote}</p><p><b>Feeding:</b> {fish.feedingNote}</p>
+                                <div className="fish-preview-actions"><a href={fish.evidenceUrl} target="_blank" rel="noreferrer">{fish.evidenceLabel} ↗</a><button className="text-button" onClick={() => { setDemoFishName(fish.commonName); navigate('My Aquarium'); }}>Use in tank test</button></div>
+                                <small>Evidence: {fish.evidenceLevel} · {fish.status}</small>
+                              </article>
+                            ))}
+                          </div>
+                          {FISH_PREVIEW_RECORDS.filter(fish => fish.subcategory === selectedSubcategory).length === 0 && <div className="directory-next-level"><span className="empty-icon"><BookOpen size={24} /></span><h3>Research queue: {selectedSubcategory}</h3><p>This fish group has a taxonomy entry but no sample profile has been added to this preview yet. No species are being invented to fill the gap.</p></div>}
+                          <div className="cross-note"><AlertCircle size={16}/> Temperature and water ranges are source-reported reference values, not automatic tank targets. Confirm the exact fish identity, stock origin, life stage and local conditions before stocking.</div>
+                        </div>
+                      ) : (
+                        <div className="directory-next-level">
+                          <span className="empty-icon"><BookOpen size={24} /></span>
+                          <h3>Explore {selectedSubcategory}</h3>
+                          <p>This directory page is still awaiting researched records. Verified profiles will appear here when connected.</p>
+                          <span className="directory-note">No species records or suitability claims are being invented for this preview.</span>
+                        </div>
+                      )}
                     </>
                   )}
                   <div className="cross-note"><Layers3 size={17} /> The same canonical species record will be discoverable through every verified applicable water type; categories do not create duplicate species records.</div>
@@ -257,7 +300,7 @@ function App() {
                       <article><strong>Seachem</strong><span>Conditioners, biological filtration products, test alerts, buffers and specialist planted/reef products. South African dealers are listed by Seachem.</span><a href="https://www.seachem.com/where-to-buy.php" target="_blank" rel="noreferrer">Dealer locator ↗</a></article>
                       <article><strong>Tetra, Sera and JBL</strong><span>Brands reported by South African aquarium retailers. Availability varies by product and shop; verify each exact product before listing it as locally stocked.</span><a href="https://www.wazeersaquariums.co.za/index.php/about-us" target="_blank" rel="noreferrer">South African retailer brand list ↗</a></article>
                     </div>
-                    <div className="cross-note"><BookOpen size={16}/> Product listings must show aquarium type, intended use, active ingredients where available, label dose, warnings, source and last-checked date. A brand name alone is not enough to recommend a chemical.</div>
+                    <h3 className="product-preview-title">Example products with container images</h3><div className="product-preview-grid">{CHEMISTRY_PRODUCT_PREVIEW.map(product => <ProductPreviewCard key={product.id} product={product} />)}</div><div className="cross-note"><BookOpen size={16}/> Product listings must show aquarium type, intended use, active ingredients where available, label dose, warnings, source and last-checked date. A brand name alone is not enough to recommend a chemical. Product images are linked from their source listings; production reuse rights still need approval.</div>
                   </div>
                 </div>
               )}
@@ -291,7 +334,7 @@ function App() {
                       <article><strong>Dennerle and Dymax</strong><span>Fish foods and shrimp foods are listed by South African aquarium retailers. Check the exact formulation and target animal.</span><a href="https://aquaatlantis.co.za/collection/food/fish-food/" target="_blank" rel="noreferrer">View local listings ↗</a></article>
                       <article><strong>Sera and Ocean Nutrition</strong><span>These brands appear in South African aquarium retail ranges; exact food products and current stock need product-level verification.</span><a href="https://www.petworld.co.za/collections/fish" target="_blank" rel="noreferrer">Retailer food range ↗</a></article>
                     </div>
-                    <div className="cross-note"><BookOpen size={16}/> Each product record should include target species or animal group, freshwater/marine/brackish suitability, diet type, food format, particle size, life stage, ingredients, feeding directions, warnings, retailer, source and last-checked date. Never rank a product as “best” from brand recognition alone.</div>
+                    <h3 className="product-preview-title">Example food products with container images</h3><div className="product-preview-grid">{FOOD_PRODUCT_PREVIEW.map(product => <ProductPreviewCard key={product.id} product={product} />)}</div><div className="cross-note"><BookOpen size={16}/> Each product record should include target species or animal group, freshwater/marine/brackish suitability, diet type, food format, particle size, life stage, ingredients, feeding directions, warnings, retailer, source and last-checked date. Never rank a product as “best” from brand recognition alone. Product images are linked from their source listings; production reuse rights still need approval.</div>
                   </div>
                 </div>
               )}
