@@ -240,7 +240,7 @@ function App() {
                           ))}
                           {filteredNestedGroups.length === 0 && <div className="directory-next-level"><h3>No matching catfish group</h3><p>Try another group name.</p></div>}
                         </div>
-                      ) : {currentCategory.id === 'fish' && selectedSubcategory === 'Livebearers' ? (
+                      ) : currentCategory.id === 'fish' && selectedSubcategory === 'Livebearers' ? (
                         <div className="livebearer-directory">
                           <div className="fish-directory-heading"><div><h3>Livebearers</h3><p>Each livebearer is listed separately so species and trade groups are easy to find.</p></div><span>Group directory</span></div>
                           <div className="species-card-grid">
