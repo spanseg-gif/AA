@@ -1,0 +1,128 @@
+# Aquarium Adventures — Initial Data Dictionary
+
+This is a vendor-neutral conceptual dictionary for the GitHub build. It is not yet a production database schema. Field types, constraints and relationships must be validated against the chosen backend and the Base44 audit.
+
+## Catalogue identity
+
+### CanonicalOrganism
+| Field | Meaning |
+|---|---|
+| id | Stable canonical identity; never derive from a mutable common name |
+| commonName | Primary display name |
+| scientificName | Accepted scientific name where known |
+| acceptedNameStatus | accepted / synonym / unresolved / trade_name_only |
+| synonyms | Alternate scientific/common names |
+| tradeNames | Supplier or commercial labels, retained separately |
+| directoryGroups | Linked organism directory groups |
+| waterSuitability | Per-water-type suitability records with evidence |
+| lifecycle | candidate / draft / in_review / reviewed / published / retired |
+| evidence | Research source references |
+| createdAt / updatedAt | Audit timestamps |
+
+### SpeciesAlias
+- id
+- canonicalOrganismId
+- aliasText
+- aliasType (common, scientific synonym, trade, spelling variant, historical)
+- language/region where relevant
+- confidence and review status
+- evidence references
+
+Aliases resolve to canonical identity. They do not create new species records.
+
+### WaterSuitability
+- canonicalOrganismId
+- waterType (freshwater, brackish, marine, pond/specialist)
+- suitabilityStatus (confirmed, conditional, unsupported, unknown)
+- salinity range and units where relevant
+- life-stage notes
+- acclimation/context notes
+- evidence references
+- reviewer and review date
+
+### SpeciesProfile
+- canonicalOrganismId
+- adult size, lifespan, tank footprint and minimum conditions
+- temperature, pH, GH, KH and other relevant ranges
+- habitat, behaviour, social/group needs and activity zone
+- filtration, oxygenation, substrate, plants and cover
+- diet and feeding
+- breeding and juvenile care
+- health and prevention
+- compatibility notes
+- conservation, legal and sourcing context
+- difficulty assessment
+- review state and date
+
+Do not force irrelevant fields to contain generic text. Use explicit unknown/not-applicable states where suitable.
+
+## Evidence and media
+
+### EvidenceReference
+- id, title, publisher/author, URL/DOI or stable identifier
+- publication date and access date
+- evidence type and quality
+- relevant quotation/notes or claim mapping
+- conflict notes and confidence
+- regional applicability
+
+### ImageRightsRecord
+- asset ID and file path
+- species/organism association
+- source URL and creator
+- licence name and licence URL
+- attribution text
+- commercial-use and modification permissions
+- review date and reviewer
+
+## My Aquarium
+
+### Aquarium
+- id, ownerUserId, name, waterType
+- dimensions, units, declared volume and estimated usable volume
+- location label (private to owner)
+- substrate, hardscape, setup date and notes
+- status and timestamps
+
+### AquariumInhabitant
+- id, aquariumId, canonicalOrganismId
+- quantity, life stage, sex/ratio where known
+- date added, source/identity confidence, notes
+- status (present, removed, deceased, rehomed)
+
+### AquariumPlant
+Can share the inhabitant framework where appropriate, but must preserve plant-specific fields:
+- variety/cultivar, quantity, planting location, planting date
+- growth/health observations, propagation and notes
+
+### WaterTestReading
+- id, aquariumId, parameter, value, unit
+- method/test kit, testedAt, notes
+- source/enteredBy and validation metadata
+
+### ChemicalAddition
+- id, aquariumId, product/substance, amount, unit
+- addedAt, reason, related event, notes
+- Must remain distinct from a water-test reading.
+
+### AquariumActivity
+- id, aquariumId, eventType, occurredAt
+- related entity ID, before/after details where appropriate
+- notes and actor
+
+## Compatibility
+
+### CompatibilityAssessment
+- species/organism pair or multi-species context
+- water type and aquarium context
+- outcome (suitable, precautions, not recommended, insufficient evidence)
+- risk mechanisms and rationale
+- size/age/sex/group/behaviour/food/zone/habitat considerations
+- evidence references, uncertainty and review date
+- distinguish general pairing assessment from user-specific tank assessment
+
+## Administration and governance
+- User, Role, Permission and AuditEvent.
+- AuditEvent records actual actor, affected user/record, action, timestamp and before/after values.
+- FeatureFlag controls release gates. Marketplace disabled must be enforced server-side.
+- Never store plaintext passwords or secrets in application records or repository files.
