@@ -213,3 +213,16 @@ Build and deployment status for these commits must be verified from GitHub Actio
 - Conservation/legal flags: *Dawkinsia assimilis* is IUCN Endangered; *Cyphotilapia frontosa* is Near Threatened in its 2025 assessment; *Cyprinus carpio* requires South African invasive-species/legal screening.
 - None of these candidates is approved for stocking advice, compatibility verdicts or completed public profiles. Full care, health, breeding, compatibility, provenance, South African legal checks and image rights remain outstanding.
 - Build/type-check and Pages deployment are pending verification.
+
+
+## 18 December 2026 — Supplier research Batch 13 connected
+
+- Added `research/catalogue/supplier/verified-lookup-batch-13.md` with 20 further Aqua Marindo-derived candidates, continuing after Batch 12 and preserving supplier labels.
+- Added all 20 as research-only records in `src/data/catalogue-research.ts`, extending the batch type through Batch 13.
+- Running supplier lookup total: **142 candidates across thirteen batches**. Batch 01 contains six; Batches 02–09 contain seven each; Batches 10–13 contain twenty each.
+- App-connected candidate data now contains **123 records** from Batches 04–13 (Batch 04 has eight; Batches 05–09 have seven each; Batches 10–13 have twenty each). Batches 01–03 remain research-document-only, not app-connected.
+- Taxonomy: supplier *Etroplus maculatus* maps to *Pseudetroplus maculatus*; *G. flavatra* is retained with a conflict-review flag because the IUCN page category field and narrative disagree; *Garra rufa* has a 2026 IUCN Least Concern assessment.
+- Conservation/welfare flags: *Glossolepis incisus* and *Gymnogeophagus caaguazuensis* are Endangered; *Gastromyzon ocellatus* is Near Threatened. *Gastromyzon* species are specialised fast-flow stream fishes and can be misidentified in trade.
+- *Gymnothorax polyuranodon* has a freshwater and mildly brackish adult habitat record plus evidence of life-cycle migration; do not classify as a simple freshwater-only community fish.
+- None of these candidates is approved for stocking advice, compatibility verdicts or completed public profiles. Full care, health, breeding, provenance, South African legal/invasive checks and image rights remain outstanding.
+- Build/type-check and Pages deployment are pending verification.
