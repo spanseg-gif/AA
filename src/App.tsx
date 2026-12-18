@@ -64,6 +64,7 @@ function App() {
   const [compatibilitySpecies, setCompatibilitySpecies] = useState(['', '']);
   const [compatibilityMessage, setCompatibilityMessage] = useState('');
   const [tanks, setTanks] = useState<Tank[]>([]);
+  const [, setDemoFishName] = useState(DEMO_FISH[0]);
   const [selectedTankId, setSelectedTankId] = useState('');
   const [chemistryTopic, setChemistryTopic] = useState('start');
   const [chemistryTreatmentTab, setChemistryTreatmentTab] = useState('Water');
@@ -78,7 +79,7 @@ function App() {
       if (saved) setTanks(JSON.parse(saved) as Tank[]);
       const savedReports=window.localStorage.getItem('aa-preview-fault-reports-v1'); if(savedReports) setFaultReports(JSON.parse(savedReports) as FaultReport[]);
     } catch {
-      setTankMessage('Saved preview tanks could not be loaded from this browser.');
+      // Preserve the existing saved records if local data cannot be parsed.
     }
   }, []);
 
