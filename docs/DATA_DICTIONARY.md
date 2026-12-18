@@ -163,3 +163,29 @@ Can share the inhabitant framework where appropriate, but must preserve plant-sp
 - Medicine dosing and safety must be variant/label-specific. Freshwater Ich and marine Cryptocaryon remain distinct treatment contexts.
 
 Product identity, variants, context links, retailer listings, evidence, image rights and safety review must remain separate so changes can be audited without duplicating the product.
+
+
+## My Aquarium — optional fields and local-only personal data (18 December 2026)
+
+### TankRecord
+- id, user-local tank name, optional photo, optional waterType, optional setupDate
+- optional dimensionsLength, dimensionsWidth, dimensionsHeight, dimensionUnit
+- optional grossVolumeEstimate (derived only from complete dimensions; labelled estimate), optional userEnteredUsableVolume
+- optional temperature, pH, GH, KH, TDS/conductivity, salinity and other water readings
+- optional equipment, substrate, hardscape, lighting, filtration, plants, inhabitants and quantities
+- optional setup/cycling details and maintenance history
+- All fields nullable/optional; missing is not zero and must not be replaced by a guessed default.
+
+### TankReading
+- id, tankId, parameter, value, unit, measuredAt, optional method/testKit, optional userNote
+- Distinguish measured readings from estimates/imported values. Readings and notes remain local to the device.
+
+### TankJournalNote
+- id, tankId, optional relatedRecordType/relatedRecordId, noteText, createdAt, updatedAt
+- Free-form private note; no mandatory structured fields. Owner can edit/delete.
+
+### Local storage/privacy constraint
+- TankRecord, TankReading, TankJournalNote, livestock/plant/equipment/treatment/maintenance records and related personal photos are local-device data only.
+- No server persistence, cloud sync, analytics transmission, AI transmission or public/admin visibility.
+- Any future export/import must be user-initiated and local unless a new explicit privacy requirement is approved.
+- Clearing browser/app data or losing the device can lose data; do not represent local browser storage as backup or cross-device sync.
