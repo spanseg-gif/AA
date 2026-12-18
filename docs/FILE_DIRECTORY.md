@@ -116,3 +116,14 @@ Add/maintain a canonical taxonomy and classification register under `research/ta
 Ensure dedicated research folders exist in the target structure for `research/catalogue/corals/` and `research/catalogue/anemones/`, plus appropriate marine plants/algae and marine molluscs/invertebrates. These are target locations until verified in the actual repository tree. Update this guide when created.
 
 Research intake remains ongoing after release. Keep raw source batches, dated evidence and candidate records separate from approved public profiles. Release-readiness checks are finite and testable; research completion is not.
+
+
+## Historical and reconciliation documents
+
+- `docs/archive/MASTER_CHANGE_REGISTER_v1.20.md`: verbatim archived original requirements register; never overwrite.
+- `docs/RECONCILIATION.md`: records retained, superseded, unresolved and newly added requirements across register versions.
+- `docs/ROADMAP.md`: phased GitHub implementation plan.
+- `docs/ACCEPTANCE_TESTS.md`: test scenarios and evidence/status register.
+- `research/taxonomy/WATER_TYPE_ORGANISM_MATRIX.md`: canonical water-type ↔ organism planning matrix, including marine corals and anemones.
+
+The original register is historical evidence. The current Master Register controls active requirements, with later explicit user instructions superseding earlier conflicts. Supporting documents must remain aligned.
