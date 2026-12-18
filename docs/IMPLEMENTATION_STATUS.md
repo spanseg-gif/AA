@@ -58,3 +58,16 @@ GitHub Actions run #8 completed successfully: dependency installation and `npm r
 
 ## Completion rule
 A checkbox moves to verified only after implementation, execution of its acceptance tests, and retained evidence. Documentation and navigation shells are not proof of full feature completion.
+
+
+## 18 December 2026 — Fish directory and product-image preview update
+
+- Added a fish research directory index plus freshwater preview research notes, and separate brackish/marine research queues.
+- Added seven sourced freshwater fish preview records (Guppy, Neon tetra, Betta, Platy, Zebra danio, Bronze cory and Cherry barb) to `src/data/fish-preview.ts`. All are explicitly unpublished research previews.
+- Added a dedicated Danios navigation subgroup and fish profile cards to the freshwater fish directory. Each card shows common name first, scientific name, beginner difficulty, source-reported care values, feeding note and source link.
+- Added a direct “Use in tank test” action from fish cards to My Aquarium's demo-fish selector.
+- Added South African product preview records for Hikari Tropical Sinking Wafers, API Stress Coat and Tetra AquaSafe, with product-container images linked from retailer/manufacturer pages.
+- Added image/source/rights registers for food and chemistry.
+- Product image reuse rights are not yet cleared; images are shown as linked preview assets only. Replace with licensed/permission-cleared images before production.
+- No marine or brackish fish species are populated yet. The research queue files explicitly record this gap.
+- This update is committed but still requires GitHub Actions build verification and browser/device testing.
