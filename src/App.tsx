@@ -173,27 +173,49 @@ function App() {
                   <h1>Make every tank<br /><em>a thriving world.</em></h1>
                   <p>Explore aquatic life, understand its needs, and make more confident choices for your aquarium.</p>
                   <span className="welcome-slogan">Your Addiction, Our Solution</span>
-                  <span className="welcome-slogan">Your Addiction, Our Solution</span>
                   <button className="primary-button" onClick={() => navigate('Fresh Water')}>Explore the catalogue <ChevronRight size={17} /></button>
                 </div>
-                <div className="welcome-art"><img src="/AA/brand/aquarium-adventure-logo.svg" alt="Aquarium Adventure — Your Addiction, Our Solution" /></div>
               </section>
-              <section className="section-block">
-                <div className="section-heading"><div><span className="eyebrow">DISCOVER</span><h2>Explore Aquarium Adventures</h2></div><span className="subtle">Five primary selections</span></div>
-                <div className="category-grid category-grid-five">
-                  {primaryPages.map(({ name, icon: Icon, description }, index) => (
-                    <button className="category-card" key={name} onClick={() => navigate(name)}>
-                      <span className={`category-icon tone-${index}`}><Icon size={22} /></span>
-                      <strong>{name}</strong><span>{description}</span><ChevronRight className="card-arrow" size={17} />
-                    </button>
-                  ))}
+              <section className="section-block home-water-section">
+                <div className="section-heading"><div><span className="eyebrow">DIVE IN</span><h2>Explore aquatic worlds</h2></div><span className="subtle">Choose your aquarium environment</span></div>
+                <div className="home-world-grid">
+                  <button className="home-world-card freshwater-world" onClick={() => navigate('Fresh Water')}>
+                    <img src="https://images.unsplash.com/photo-1781695125669-b21426a2bdf3?auto=format&fit=crop&w=1100&q=80" alt="A planted freshwater aquascape" loading="lazy" />
+                    <span className="home-world-shade" />
+                    <span className="home-world-copy"><small>PLANTED TANKS · FISH · INVERTEBRATES</small><strong>Fresh Water</strong><span>Explore planted aquariums and freshwater life.</span></span>
+                    <ChevronRight className="home-world-arrow" size={20} />
+                  </button>
+                  <button className="home-world-card marine-world" onClick={() => navigate('Marine Water')}>
+                    <img src="https://images.unsplash.com/photo-1687230586055-328a7beb2f23?auto=format&fit=crop&w=1100&q=80" alt="Colourful corals and sea anemones in a marine aquarium" loading="lazy" />
+                    <span className="home-world-shade" />
+                    <span className="home-world-copy"><small>REEFS · CORALS · MARINE LIFE</small><strong>Marine Water</strong><span>Discover the colour and variety of marine life.</span></span>
+                    <ChevronRight className="home-world-arrow" size={20} />
+                  </button>
+                  <button className="home-world-card brackish-world" onClick={() => navigate('Brackish Water')}>
+                    <img src="https://images.unsplash.com/photo-1713754364889-cfefe05aaf28?auto=format&fit=crop&w=1100&q=80" alt="A close-up of a pufferfish in an aquarium" loading="lazy" />
+                    <span className="home-world-shade" />
+                    <span className="home-world-copy"><small>ESTUARIES · MANGROVES · MIXED SALINITY</small><strong>Brackish Water</strong><span>Explore life adapted to changing salinity.</span></span>
+                    <ChevronRight className="home-world-arrow" size={20} />
+                  </button>
                 </div>
               </section>
-              <section className="aquarium-promo">
+              <section className="section-block home-tools-section">
+                <div className="section-heading"><div><span className="eyebrow">LEARN & CARE</span><h2>Keep your aquarium thriving</h2></div></div>
+                <div className="home-tools-grid">
+                  <button className="home-tool-card chemistry-tool" onClick={() => navigate('Chemistry')}>
+                    <span className="home-tool-icon"><FlaskConical size={23}/></span><span><strong>Water chemistry</strong><small>Understand water quality, testing and treatment.</small></span><ChevronRight size={18}/>
+                  </button>
+                  <button className="home-tool-card food-tool" onClick={() => navigate('Food')}>
+                    <span className="home-tool-icon"><Utensils size={23}/></span><span><strong>Food & nutrition</strong><small>Explore feeding habits, food types and products.</small></span><ChevronRight size={18}/>
+                  </button>
+                </div>
+              </section>
+              <section className="aquarium-promo home-aquarium-promo">
                 <div className="promo-icon"><Droplets size={23} /></div>
-                <div><span className="eyebrow">YOUR AQUARIUM</span><h3>Bring your tank details together</h3><p>Manage multiple tanks, inhabitants, water readings and maintenance in one place.</p></div>
+                <div><span className="eyebrow">YOUR AQUARIUM</span><h3>Bring your tanks together</h3><p>Manage inhabitants, water readings and maintenance for each tank.</p></div>
                 <button className="secondary-button" onClick={() => navigate('My Aquarium')}>Open My Aquarium <ChevronRight size={16} /></button>
               </section>
+              <p className="home-photo-credit">Aquarium photography: Unsplash contributors Huy Phan, David Clode and David Clode. Images are used under the Unsplash License.</p>
             </>
           ) : (
             <section className="section-page">
