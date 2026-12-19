@@ -552,6 +552,17 @@ Base44 integration access is now active. A live query on 19 December 2026 return
 - Batch record: `research/catalogue/master-intake/verified-batch-09.md`.
 
 
+
+## Master intake sequence Batch 10 — 19 December 2026
+
+- Source labels 181–200 in the Aqua-only section reviewed.
+- One new canonical CatalogueEntry created: *Neripteron auriculatum* (Auriculate Nerite), needs_review because aquarium husbandry is not established.
+- Fifteen existing canonical records reused/enriched: *Vittina natalensis*, *Nemacheilus fasciatus*, *Nematobrycon palmeri*, *Neritina pulligera*, *Neocaridina davidi*, *N. zhangjiajiensis*, *Neolamprologus brichardi*, *N. cylindricus*, *N. leleupi*, *N. multifasciatus*, *N. tretocephalus*, *Nothobranchius guentheri*, *Notropis chrosomus*, *Oryzias woworae* and *Osphronemus septemfasciatus*.
+- *Neritona juttingae* (Near Threatened), genus-only *Panaqolus* sp and oversized *Pangasianodon hypophthalmus* held out. Existing *Nothobranchius guentheri* and *Oryzias woworae* records remain excluded (Endangered).
+- Supplier names mapped: *Neritina auriculata* → *Neripteron auriculatum*; *Neritina natalensis/Naritina natalensis* → *Vittina natalensis*; *Nemachilus fasciatus* → *Nemacheilus fasciatus*; *Nentina pulligera* → *Neritina pulligera*; *Neocaridina heteropoda* → *Neocaridina davidi*.
+- Batch record: `research/catalogue/master-intake/verified-batch-10.md`.
+
+
 ## QPS Thailand supplier lookup Batch 23 — 19 December 2026
 
 - First 20 QPS-only labels after the Aqua-only source list reviewed.
