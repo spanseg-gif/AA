@@ -130,7 +130,15 @@ function App() {
     () => categories.filter(item => item.label.toLowerCase().includes(search.toLowerCase())),
     [categories, search],
   );
-  const filteredSubcategories = useMemo(() => { if (!currentCategory) return []; const labels = currentCategory.id === 'plants' ? [...new Set([...currentCategory.subcategories, ...PLANT_PREVIEW_RECORDS.map(record => record.subcategory)])] : currentCategory.subcategories; return labels.filter(item => item.toLowerCase().includes(directorySearch.toLowerCase())); }, [currentCategory, directorySearch]);
+  const visiblePlantPreviewRecords = useMemo(() => PLANT_PREVIEW_RECORDS.filter(record => record.waterTypes.includes(currentWaterType || 'Freshwater')), [currentWaterType]);
+  const visiblePlantLegalReviewRecords = useMemo(() => PLANT_LEGAL_REVIEW_RECORDS.filter(record => record.waterTypes.includes(currentWaterType || 'Freshwater')), [currentWaterType]);
+  const filteredSubcategories = useMemo(() => {
+    if (!currentCategory) return [];
+    const labels = currentCategory.id === 'plants'
+      ? [...new Set([...currentCategory.subcategories, ...visiblePlantPreviewRecords.map(record => record.subcategory), ...visiblePlantLegalReviewRecords.map(record => record.subcategory)])]
+      : currentCategory.subcategories;
+    return labels.filter(item => item.toLowerCase().includes(directorySearch.toLowerCase()));
+  }, [currentCategory, directorySearch, visiblePlantPreviewRecords, visiblePlantLegalReviewRecords]);
   const nestedGroups = selectedSubcategory ? currentCategory?.nestedSubcategories?.[selectedSubcategory] ?? [] : [];
   const filteredNestedGroups = useMemo(() => nestedGroups.filter(item => item.toLowerCase().includes(directorySearch.toLowerCase())), [nestedGroups, directorySearch]);
   const activeDirectoryGroup = selectedGroup ?? selectedSubcategory ?? '';
@@ -281,7 +289,7 @@ function App() {
                       <div className="group-dashboard">
                         {filteredSubcategories.map((item, index) => (
                           <button className="dashboard-tile" key={item} onClick={() => { setSelectedSubcategory(item); setSelectedGroup(null); setDirectorySearch(''); }}>
-                            <span className="dashboard-number">{String(index + 1).padStart(2, '0')}</span><span><strong>{item}</strong><small>{currentCategory.id === 'plants' ? `${PLANT_PREVIEW_RECORDS.filter(record => record.subcategory === item).length} research previews` : (currentCategory.id === 'snails-molluscs' || currentCategory.id === 'molluscs') ? `${CATALOGUE_RESEARCH_CANDIDATES.filter(record => record.category === 'Snails and molluscs' && record.subcategory === item).length} research candidates` : 'Open this group'}</small></span><ChevronRight size={17} />
+                            <span className="dashboard-number">{String(index + 1).padStart(2, '0')}</span><span><strong>{item}</strong><small>{currentCategory.id === 'plants' ? `${visiblePlantPreviewRecords.filter(record => record.subcategory === item).length} previews · ${visiblePlantLegalReviewRecords.filter(record => record.subcategory === item).length} on review` : (currentCategory.id === 'snails-molluscs' || currentCategory.id === 'molluscs') ? `${CATALOGUE_RESEARCH_CANDIDATES.filter(record => record.category === 'Snails and molluscs' && record.subcategory === item).length} research candidates` : 'Open this group'}</small></span><ChevronRight size={17} />
                           </button>
                         ))}
                       </div>
@@ -326,7 +334,7 @@ function App() {
                         <div className="candidate-research-section"><div className="fish-directory-heading"><div><h3>{activeDirectoryGroup}</h3><p>Research candidates connected to this catalogue group. Suitability and full care requirements are not yet approved.</p></div><span>{CATALOGUE_RESEARCH_CANDIDATES.filter(candidate => candidate.category === 'Snails and molluscs' && candidate.subcategory === activeDirectoryGroup).length} candidates</span></div><div className="candidate-research-grid">{CATALOGUE_RESEARCH_CANDIDATES.filter(candidate => candidate.category === 'Snails and molluscs' && candidate.subcategory === activeDirectoryGroup && (candidate.commonName + ' ' + candidate.scientificName).toLowerCase().includes(directorySearch.toLowerCase())).map(candidate => <article className="candidate-research-card" key={candidate.id}><span className="candidate-status">RESEARCH CANDIDATE · NOT VERIFIED</span><h3>{candidate.commonName}</h3><em>{candidate.scientificName}</em><p>{candidate.summary}</p><small><b>Important:</b> {candidate.caution}</small><a href={candidate.sourceUrl} target="_blank" rel="noreferrer">Open research source ↗</a></article>)}</div>{CATALOGUE_RESEARCH_CANDIDATES.filter(candidate => candidate.category === 'Snails and molluscs' && candidate.subcategory === activeDirectoryGroup).length === 0 && <div className="directory-next-level"><h3>Research queue: {activeDirectoryGroup}</h3><p>No candidate has been linked to this group yet.</p></div>}</div>
                       ) : currentCategory.id === 'plants' ? (
                          <div className="candidate-research-section">
-                           <div className="fish-directory-heading"><div><h3>{activeDirectoryGroup}</h3><p>Plant research previews are discoverable here, but they are not completed care profiles or planting recommendations.</p></div><span>{PLANT_PREVIEW_RECORDS.filter(plant => plant.subcategory === activeDirectoryGroup).length} previews</span></div>
+                           <div className="fish-directory-heading"><div><h3>{activeDirectoryGroup}</h3><p>Plant research previews are discoverable here, but they are not completed care profiles or planting recommendations.</p></div><span>{visiblePlantPreviewRecords.filter(plant => plant.subcategory === activeDirectoryGroup).length} previews</span></div>
                            <div className="candidate-research-grid">
                              {PLANT_PREVIEW_RECORDS.filter(plant => plant.subcategory === activeDirectoryGroup && (plant.commonName + ' ' + plant.scientificName + ' ' + plant.aliases.join(' ')).toLowerCase().includes(directorySearch.toLowerCase())).map(plant => (
                                <article className="candidate-research-card" key={plant.id}>
@@ -339,9 +347,14 @@ function App() {
                                </article>
                              ))}
                            </div>
-                           {PLANT_PREVIEW_RECORDS.filter(plant => plant.subcategory === activeDirectoryGroup).length === 0 && <div className="directory-next-level"><h3>Research queue: {activeDirectoryGroup}</h3><p>No public plant research preview is currently linked to this group. Records under legal or biosecurity review are withheld from this directory.</p></div>}
-                           {PLANT_LEGAL_REVIEW_RECORDS.filter(plant => plant.subcategory === activeDirectoryGroup).length > 0 && <div className="cross-note"><AlertCircle size={16}/> {PLANT_LEGAL_REVIEW_RECORDS.filter(plant => plant.subcategory === activeDirectoryGroup).length} record(s) in this group are withheld pending legal and biosecurity review.</div>}
+                           {visiblePlantPreviewRecords.filter(plant => plant.subcategory === activeDirectoryGroup).length === 0 && <div className="directory-next-level"><h3>Research queue: {activeDirectoryGroup}</h3><p>No public plant research preview is currently linked to this group. Records under legal or biosecurity review are withheld from this directory.</p></div>}
+                           {visiblePlantLegalReviewRecords.filter(plant => plant.subcategory === activeDirectoryGroup).length > 0 && <div className="cross-note"><AlertCircle size={16}/> {visiblePlantLegalReviewRecords.filter(plant => plant.subcategory === activeDirectoryGroup).length} record(s) in this group are withheld pending legal and biosecurity review.</div>}
                            <div className="cross-note"><AlertCircle size={16}/> Plant names and growth-form notes are research leads only. Confirm accepted taxonomy, fully aquatic growth, aquarium husbandry, provenance and South African legal status before publication or use.</div>
+                         </div>
+                       ) : currentCategory.id === 'plants-algae' ? (
+                         <div className="candidate-research-section">
+                           <div className="fish-directory-heading"><div><h3>{activeDirectoryGroup}</h3><p>Marine macroalgae and seagrasses need their own species-level research; freshwater plant records are not reused here.</p></div><span>Research queue</span></div>
+                           <div className="directory-next-level"><h3>Marine plant catalogue not populated yet</h3><p>This section is intentionally not filled with freshwater plants. Marine macroalgae and seagrasses will be added only after taxonomy, salinity range, habitat, aquarium husbandry, conservation and South African collection or trade status have been checked.</p></div>
                          </div>
                        ) : currentCategory.id === 'fish' ? (
                         <div className="fish-preview-directory">
