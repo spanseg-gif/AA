@@ -131,7 +131,7 @@ function App() {
     [categories, search],
   );
   const plantWaterType = currentWaterType === 'Brackish' ? 'Brackish' : 'Freshwater';
-  const visiblePlantPreviewRecords = useMemo(() => PLANT_PREVIEW_RECORDS.filter(record => record.status !== 'legal-review' && record.waterTypes.includes(plantWaterType)), [plantWaterType]);
+  const visiblePlantPreviewRecords = useMemo(() => PLANT_PREVIEW_RECORDS.filter(record => !PLANT_LEGAL_REVIEW_RECORDS.some(flagged => flagged.id === record.id) && record.waterTypes.includes(plantWaterType)), [plantWaterType]);
   const visiblePlantLegalReviewRecords = useMemo(() => PLANT_LEGAL_REVIEW_RECORDS.filter(record => record.waterTypes.includes(plantWaterType)), [plantWaterType]);
   const filteredSubcategories = useMemo(() => {
     if (!currentCategory) return [];
