@@ -466,3 +466,11 @@ Base44 integration access is now active. A live query on 19 December 2026 return
 - Five other labels held out: Synodontis ‘Alberon’, ‘Irregularis’ hybrid and ‘Valentiana’ trade labels; *Tanichthys albonubes* wild-conservation concern; and Vulnerable *Marosatherina ladigesi*.
 - Duplicate *Trigonopoma pauciperforatum* row merged into the canonical record.
 - Batch details and evidence references: `research/catalogue/supplier/verified-lookup-batch-22.md`.
+
+## Master intake sequence Batch 01 — 19 December 2026
+
+- First 20 labels in the exact-name overlap section reviewed.
+- Nine new canonical CatalogueEntry candidates created: *Apteronotus albifrons*, *Astronotus ocellatus*, *Aulonocara baenschi*, *Aulonocara stuartgranti*, *Carassius auratus*, *Hoplisoma splendens*, *Danio erythromicron*, *Devario aequipinnatus* and *Faunus ater*.
+- Seven existing canonical records reused/enriched: *Atyopsis moluccensis*, *Betta splendens*, *Anentome helena*, *Osteogaster aenea*, *Hoplisoma sterbai*, *Danio margaritatus* and *Geophagus pyrocephalus*.
+- Four labels held out: genus-only *Aulonocara sp* and *Corydoras sp*, taxonomically unresolved *Botia lohachata* trade label, and Critically Endangered *Epalzeorhynchos bicolor*.
+- Batch record: `research/catalogue/master-intake/verified-batch-01.md`.
