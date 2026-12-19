@@ -316,6 +316,7 @@ const learningSourceRecords: CanonicalCatalogueRecord[] = publicLearningSources.
 export const AQUARIUM_CATALOG: CanonicalCatalogueRecord[] = [
   ...speciesRecords,
   ...researchRecords,
+  ...plantRecords,
   ...foodRecords,
   ...chemistryRecords,
   ...foodGuideRecords,
@@ -341,6 +342,8 @@ export const CATALOGUE_COUNTS = {
   speciesPreviews: speciesRecords.length,
   completedProfiles: 0,
   researchCandidates: researchRecords.length,
+  plantPreviews: plantRecords.length,
+  completedPlantProfiles: 0,
   foodProducts: foodRecords.length,
   chemistryProducts: chemistryRecords.length,
   foodGuides: foodGuideRecords.length,
