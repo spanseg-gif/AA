@@ -148,7 +148,7 @@ Classify each organism into environmental views only when suitability is support
 
 ## Current limitation
 
-Base44 integration access is now active. A live query on 19 December 2026 returned 114 FishProfile records, all drafts. The first 60 rows have been reconciled in `research/catalogue/fish/verified-fishprofile-inventory-batch-01.md`, `research/catalogue/fish/verified-fishprofile-inventory-batch-02.md` and `research/catalogue/fish/verified-fishprofile-inventory-batch-03.md`; 54 rows remain. This is a separate reconciliation stream from the 466 Aqua Marindo/QPS printed-name labels, AZOO supplier intake and recovered supplier candidates. Do not combine counts as unique species until duplicates, synonyms, morphs and unresolved trade labels are reconciled.
+Base44 integration access is now active. A live query on 19 December 2026 returned 114 FishProfile records, all drafts. The first 80 rows have been reconciled in `research/catalogue/fish/verified-fishprofile-inventory-batch-01.md`, `research/catalogue/fish/verified-fishprofile-inventory-batch-02.md`, `research/catalogue/fish/verified-fishprofile-inventory-batch-03.md` and `research/catalogue/fish/verified-fishprofile-inventory-batch-04.md`; 34 rows remain. This is a separate reconciliation stream from the 466 Aqua Marindo/QPS printed-name labels, AZOO supplier intake and recovered supplier candidates. Do not combine counts as unique species until duplicates, synonyms, morphs and unresolved trade labels are reconciled.
 
 
 
@@ -386,3 +386,12 @@ Base44 integration access is now active. A live query on 19 December 2026 return
 - Four unresolved labels held out of confirmed species creation: *Neolamprologus hecqui*, generic Silver Dollar, Electric Blue Acara and generic Freshwater Angelfish.
 - Batch details and evidence references: `research/catalogue/fish/verified-fishprofile-inventory-batch-03.md`.
 - First 60 of 114 existing FishProfiles reconciled; 54 remain. All remain drafts.
+
+## Existing FishProfile inventory Batch 4 — 19 December 2026
+
+- Rows 61–80 reviewed.
+- Nine new CatalogueEntry candidates created: *Melanotaenia australis*, *Puntius titteya*, *Pethia conchonius*, *Chela dadiburjori*, *Danio margaritatus*, *Rasbora trilineata*, *Phenacogrammus interruptus*, *Hyphessobrycon amandae* and *Pangio muraeniformis*.
+- Six existing canonical records reused/linked: *Iriatherina werneri*, *Melanotaenia lacustris* (marked excluded due Endangered status), *Prionobrama filigera*, *Pristella maxillaris*, *Acantopsis dialuzona* and *Yasuhikotakia modesta*.
+- Five ambiguous/conservation-flagged labels held out: Paskai Rainbowfish, Denison Barb, Emerald Rasbora, Red Pencilfish and Rummy-nose Tetra.
+- Batch details and evidence references: `research/catalogue/fish/verified-fishprofile-inventory-batch-04.md`.
+- First 80 of 114 existing FishProfiles reconciled; 34 remain. All remain drafts.
