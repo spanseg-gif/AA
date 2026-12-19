@@ -134,7 +134,7 @@ Classify each organism into environmental views only when suitability is support
 ## Reconciliation checklist
 
 - [x] Extract and count 466 distinct printed scientific-name labels from Aqua Marindo and QPS source comparison (48 overlap, 303 Aqua-only, 115 QPS-only); this is label extraction, not canonical species reconciliation.
-- [ ] Research and reconcile every candidate label in source order; 142 supplier-derived lookup candidates have been processed across thirteen batches (Batch 01 contains six; Batches 02–09 contain seven each; Batches 10–13 contain twenty each), indexed in `supplier/verified-lookup-batch-01.md` through `supplier/verified-lookup-batch-13.md`.
+- [ ] Research and reconcile every candidate label in source order; 159 supplier-derived lookup candidates have been added across fourteen lookup batches (Batch 01 contains six; Batches 02–09 contain seven each; Batches 10–13 contain twenty each; Batch 14 reviewed twenty labels, added seventeen and held three flagged labels), indexed in `supplier/verified-lookup-batch-01.md` through `supplier/verified-lookup-batch-14.md`.
 - [ ] Import every distinct candidate label from Aqua Marindo and QPS source comparison.
 - [ ] Preserve every original supplier row/code/variant in the source-stock register.
 - [ ] Import all AZOO animal and plant candidates, including morphs and cultivar labels.
@@ -150,3 +150,12 @@ Classify each organism into environmental views only when suitability is support
 
 The source registers contain candidate names and some first-pass lookups, but this does not prove that every candidate has been imported as an individual Base44 CatalogueEntry. Base44 integration access was previously paused because the workspace had exhausted its integration credits. Once access is restored, compare this master intake register with Base44 records and import the missing candidates without duplicating existing entries.
 
+
+
+## Supplier lookup Batch 14 — 19 December 2026
+
+- Source order continues after *Haludaria fasciata* in the Aqua Marindo exact-label register.
+- Twenty supplier labels reviewed individually; seventeen unflagged research candidates added to `src/data/catalogue-research.ts` as internal code batch 52 and therefore flow into the canonical catalogue read model.
+- Three flagged labels were not added: `Haplochromis red` (unresolved trade label), `Hypergastromyzon humilis` (narrow endemic/bycatch and specialist welfare/provenance concerns), and `Hyphessobrycon sarpae` (supplier spelling/identity unresolved).
+- Full evidence notes and decisions: `supplier/verified-lookup-batch-14.md`.
+- All seventeen remain research candidates, not complete profiles, stocking recommendations, compatibility verdicts or sourcing guidance. South African legal/invasive checks, full husbandry research and image licensing remain outstanding.
