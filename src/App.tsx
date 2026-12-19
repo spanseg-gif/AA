@@ -460,7 +460,7 @@ function App() {
                         <h4>What product type should I look for?</h4>
                         <p>{selectedTreatmentGuide.productType}</p>
                         <h4>South African product examples</h4>
-                        <div className="treatment-product-examples">{selectedTreatmentGuide.examples.map(example => <article key={example.brand + example.name}><strong>{example.brand} — {example.name}</strong><p>{example.note}</p><a href={example.url} target="_blank" rel="noreferrer">Manufacturer / South African product information ↗</a></article>)}</div>
+                        <div className="treatment-product-examples">{selectedTreatmentGuide.examples.map(example => <article key={example.brand + example.name}><strong>{example.brand} — {example.name}</strong><p>{example.note}</p></article>)}</div>
                         <h4>Important safety checks</h4>
                         <ul className="treatment-safety-list">{selectedTreatmentGuide.cautions.map(item => <li key={item}>{item}</li>)}</ul>
                         <div className="guide-sources"><strong>Sources and label references</strong>{selectedTreatmentGuide.sources.map(source => <a key={source.url} href={source.url} target="_blank" rel="noreferrer">{source.label} ↗</a>)}</div>
