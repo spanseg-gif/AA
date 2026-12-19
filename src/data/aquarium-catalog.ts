@@ -57,6 +57,10 @@ const chemistrySubcategoryById: Record<string, { label: string; id: string; pare
   'daro-aqua-chlor': { label: 'Water conditioners', id: 'conditioners', parent: 'water-preparation', parentLabel: 'Water Preparation and Treatment' },
   'api-stress-coat': { label: 'Water conditioners', id: 'conditioners', parent: 'water-preparation', parentLabel: 'Water Preparation and Treatment' },
   'tetra-aquasafe': { label: 'Water conditioners', id: 'conditioners', parent: 'water-preparation', parentLabel: 'Water Preparation and Treatment' },
+  'seachem-acid-buffer': { label: 'pH and KH buffers', id: 'buffers', parent: 'water-preparation', parentLabel: 'Water Preparation and Treatment' },
+  'seachem-clarity': { label: 'Water clarifiers', id: 'clarifiers', parent: 'water-preparation', parentLabel: 'Water Preparation and Treatment' },
+  'sera-costapur': { label: 'Parasite treatments', id: 'parasites', parent: 'fish-health', parentLabel: 'Fish Health Treatments' },
+  'tetra-contraick': { label: 'Parasite treatments', id: 'parasites', parent: 'fish-health', parentLabel: 'Fish Health Treatments' },
 };
 
 const speciesRecords: CanonicalCatalogueRecord[] = FISH_PREVIEW_RECORDS.map(record => ({
