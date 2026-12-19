@@ -235,3 +235,15 @@ The source registers contain candidate names and some first-pass lookups, but th
 - Supplier *Sicyopus exallisquamulus* linked to accepted *Sicyopus auxilimentus* rather than duplicated; *Stipodon elegans* corrected to *Stiphodon elegans*.
 - Batch details and evidence references: `research/catalogue/supplier/verified-lookup-batch-21.md`.
 - New records remain CatalogueEntry research candidates; none are automatically completed or published FishProfiles.
+
+
+## Supplier lookup Batch 22 — 19 December 2026
+
+- Source order continues immediately after *Stipodon elegans* in the Aqua Marindo/QPS exact-label comparison.
+- Twenty consecutive labels reviewed; fifteen new CatalogueEntry research candidates created immediately in Base44.
+- Existing *Tateurndina ocellicauda* record reused.
+- *Synodontis alberon* retained as an unresolved trade identity only; no formal species name inferred.
+- Unverified *Synodontis irregualaris*, suspected hybrid trade name *Synodontis valentiana*, protected *Tanichthys albonubes* pending sourcing/legal review, and Vulnerable *Marosatherina ladigesi* were held out of new app creation.
+- Supplier spellings/older combinations *Toxotes jaculator*, *Trichogaster leeri* and *Trichogaster trichopterus* were linked to accepted names rather than duplicated.
+- Batch details and evidence references: `research/catalogue/supplier/verified-lookup-batch-22.md`.
+- New records remain CatalogueEntry research candidates; none are automatically completed or published FishProfiles.
