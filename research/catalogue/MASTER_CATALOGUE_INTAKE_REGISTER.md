@@ -571,3 +571,11 @@ Base44 integration access is now active. A live query on 19 December 2026 return
 - Ocellaris and *Cyprichromis leptosoma* morph/locality labels recorded as variants, not separate species.
 - Neocaridina supplier label conflict preserved: plain *N. denticulata* is not automatically mapped to *N. davidi*.
 - Batch details and evidence references: `research/catalogue/supplier/verified-lookup-batch-29.md`.
+
+## AZOO Taiwan supplier lookup Batch 30 — 19 December 2026
+
+- Next 20 animal rows reviewed: 12 remaining Ocellaris SKU lines, 6 Percula variants and 2 Maroon variants.
+- No new canonical species records required; three existing records enriched: *Amphiprion ocellaris*, *Amphiprion percula* and *Premnas biaculeatus*.
+- Captive-bred morphs/strains retained as trade variants under the correct species; no duplicate species profiles.
+- Ocellaris supplier SKU codes retained in source register; exact code-to-morph mapping not asserted where OCR row alignment is unclear.
+- Batch details and evidence references: `research/catalogue/supplier/verified-lookup-batch-30.md`.
