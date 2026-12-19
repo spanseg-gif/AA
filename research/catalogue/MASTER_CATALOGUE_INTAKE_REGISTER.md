@@ -430,3 +430,12 @@ Base44 integration access is now active. A live query on 19 December 2026 return
 - Three existing records marked excluded: *Nothobranchius guentheri* (Endangered), *Oryzias woworae* (Endangered) and *Osphronemus septemfasciatus* (oversized).
 - Eleven other labels held out due conservation status, excessive adult size, genus-only identity or unresolved trade identity, including all six named *Parosphromenus* species.
 - Batch details and evidence references: `research/catalogue/supplier/verified-lookup-batch-18.md`.
+
+## Aqua Marindo/QPS supplier lookup Batch 19 — 19 December 2026
+
+- Twenty consecutive labels after *Parosphromenus sp* reviewed.
+- Eleven existing CatalogueEntry candidates enriched/retained; three existing canonical records reused: *Poecilia wingei*, *Prionobrama filigera* and *Pristella maxillaris*.
+- Three existing Polypterus records marked excluded (*P. ansorgii*, *P. bichir*, *P. lapradei*) due size/identity concerns.
+- Two genus-only labels held out (*Periophthalmus sp*, *Protomelas sp*); supplier typo *Pseudogastromson myersi* linked to *Pseudogastromyzon myersi*.
+- Corrected erroneous display name “Blue Dolphin Cichlid” on *Protomelas spilonotus* to “Spilonotus Cichlid”.
+- Batch details and evidence references: `research/catalogue/supplier/verified-lookup-batch-19.md`.
