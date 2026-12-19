@@ -330,7 +330,7 @@ export const AQUARIUM_CATALOG: CanonicalCatalogueRecord[] = [
 /** Public read collections are derived from the canonical catalogue, never read independently from seed modules. */
 export const FISH_PREVIEW_RECORDS = AQUARIUM_CATALOG.filter(record => record.kind === 'species').map(record => record.sourceRecord as FishPreviewRecord);
 export const CATALOGUE_RESEARCH_CANDIDATES = AQUARIUM_CATALOG.filter(record => record.kind === 'research-candidate').map(record => record.sourceRecord as CatalogueResearchCandidate);
-export const PLANT_PREVIEW_RECORDS = AQUARIUM_CATALOG.filter(record => record.kind === 'plant' && record.status === 'research-preview').map(record => record.sourceRecord as PlantCatalogueRecord);
+export const PLANT_PREVIEW_RECORDS = AQUARIUM_CATALOG.filter(record => record.kind === 'plant').map(record => record.sourceRecord as PlantCatalogueRecord);
 export const PLANT_LEGAL_REVIEW_RECORDS = AQUARIUM_CATALOG.filter(record => record.kind === 'plant' && record.status === 'legal-review').map(record => record.sourceRecord as PlantCatalogueRecord);
 export const FOOD_PRODUCT_PREVIEW = AQUARIUM_CATALOG.filter(record => record.kind === 'food-product').map(record => record.sourceRecord as AquariumProductPreview);
 export const CHEMISTRY_PRODUCT_PREVIEW = AQUARIUM_CATALOG.filter(record => record.kind === 'chemistry-product').map(record => record.sourceRecord as AquariumProductPreview);
