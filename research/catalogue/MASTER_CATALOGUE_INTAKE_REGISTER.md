@@ -552,3 +552,13 @@ Base44 integration access is now active. A live query on 19 December 2026 return
 - Eight labels held out: *Osphronemus goramy*, *Osteoglossum bicirrhosum*, *O. ferreirai*, *Oxyeleotris marmorata*, *Pangasius larnaudii*, *P. sanitwongsei*, genus-only *Phractocephalus sp* and *Pterodoras granulosus*.
 - Supplier spelling and older combinations linked to canonical records; no duplicate species entries retained.
 - Batch details and evidence references: `research/catalogue/supplier/verified-lookup-batch-27.md`.
+
+## QPS Thailand supplier lookup Batch 28 — 19 December 2026 (final QPS-only batch)
+
+- Remaining 15 QPS-only labels reviewed; the final batch is shorter than 20 because only 15 labels remained.
+- No new canonical records required; all eligible identified species already had CatalogueEntry records.
+- Twelve existing records enriched: *Trigonostigma hengeli*, *Boraras maculatus*, *Scatophagus argus*, *Dichotomyctere ocellatus*, *Pao leiurus*, *Dichotomyctere nigroviridis*, *Trichogaster chuna*, *Trichogaster lalius*, *Trichopodus leerii*, *Physoschistura mango*, *Xiphophorus hellerii* and *Yasuhikotakia morleti*.
+- Three labels held out: genus-only *Rasbora sp*, non-taxonomic *Red big* and oversized predatory *Wallago leeli*.
+- Synonyms, historical trade names and spelling variants linked to canonical records; no duplicate species records retained.
+- The Aqua Marindo/QPS exact-name comparison is now fully reviewed through all 466 printed labels (303 Aqua-only, 115 QPS-only and 48 exact overlaps).
+- Batch details and evidence references: `research/catalogue/supplier/verified-lookup-batch-28.md`.
