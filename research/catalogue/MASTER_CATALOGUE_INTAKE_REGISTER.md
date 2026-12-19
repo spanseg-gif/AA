@@ -520,6 +520,17 @@ Base44 integration access is now active. A live query on 19 December 2026 return
 - Batch record: `research/catalogue/master-intake/verified-batch-06.md`.
 
 
+
+## Master intake sequence Batch 07 — 19 December 2026
+
+- Source labels 121–140 in the Aqua-only section reviewed.
+- Three new canonical CatalogueEntry records created: *Hypergastromyzon humilis*, *Hyphessobrycon pulchripinnis* and *Megalamphodus eques*.
+- Sixteen existing canonical records reused/enriched: *Hemirhamphodon tengah*, *Herotilapia multispinosa*, *Homaloptera orthogoniata*, *Megalechis thoracata*, *Hyphessobrycon columbianus*, *H. elachys*, *Megalamphodus rosaceus*, *Hypseleotris compressa*, *Inpaichthys kerri*, *Iriatherina werneri*, *Julidochromis dickfeldi*, *J. marlieri*, *J. regani*, *J. transcriptus*, *Kryptopterus macrocephalus* and *Labidochromis caeruleus*.
+- One label held out: genus-only *Krobia* sp.
+- Supplier names mapped to current combinations: *Hoplosternum thoracatum* → *Megalechis thoracata*; *Hyphessobrycon rosaceus* → *Megalamphodus rosaceus*; *H. sarpae* → *Megalamphodus eques*; *Hypselotris compressa* → *Hypseleotris compressa*; *Julidochromis deckfeldi* → *J. dickfeldi*.
+- Batch record: `research/catalogue/master-intake/verified-batch-07.md`.
+
+
 ## QPS Thailand supplier lookup Batch 23 — 19 December 2026
 
 - First 20 QPS-only labels after the Aqua-only source list reviewed.
