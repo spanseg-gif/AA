@@ -28,11 +28,11 @@ export interface CanonicalCatalogueRecord {
   kind: CatalogueRecordKind;
   domain: 'Organisms' | 'Food' | 'Chemistry' | 'Reference';
   categoryId: string;
-  parentCategoryId?: string;
+  parentSubcategoryId?: string;
+  parentSubcategory?: string;
   mainCategory: string;
   subcategory: string;
   subcategoryId: string;
-  nestedSubcategory?: string;
   commonName: string;
   scientificName?: string;
   aliases: string[];
@@ -45,6 +45,20 @@ export interface CanonicalCatalogueRecord {
   evidenceUrl?: string;
   status: CatalogueReviewStatus;
   sourceRecord: unknown;
+}
+
+const slug = (value: string) => value.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
+const sameLabel = (left: string, right: string) => slug(left) === slug(right);
+function resolveOrganismPath(category: string, rawSubcategory: string) {
+  const categoryId = category === 'Fish' ? 'fish' : category === 'Crustaceans' ? 'crustaceans' : category === 'Snails and molluscs' ? 'snails-molluscs' : slug(category);
+  const taxonomy = WATER_TYPE_CATEGORIES.Freshwater.find(item => item.id === categoryId);
+  if (taxonomy) {
+    const nested = Object.entries(taxonomy.nestedSubcategories || {}).find(([, children]) => children.some(child => sameLabel(child, rawSubcategory)));
+    if (nested) return { categoryId, parentSubcategoryId: slug(nested[0]), parentSubcategory: nested[0], subcategory: rawSubcategory, subcategoryId: slug(rawSubcategory) };
+    const direct = taxonomy.subcategories.find(item => sameLabel(item, rawSubcategory));
+    if (direct) return { categoryId, subcategory: direct, subcategoryId: slug(direct) };
+  }
+  return { categoryId, subcategory: rawSubcategory, subcategoryId: slug(rawSubcategory) };
 }
 
 const foodSubcategoryById: Record<string, { label: string; id: string }> = {
@@ -64,48 +78,58 @@ const chemistrySubcategoryById: Record<string, { label: string; id: string; pare
   'tetra-contraick': { label: 'Parasite treatments', id: 'parasites', parent: 'fish-health', parentLabel: 'Fish Health Treatments' },
 };
 
-const speciesRecords: CanonicalCatalogueRecord[] = SOURCE_FISH_PREVIEW_RECORDS.map(record => ({
-  id: record.id,
-  kind: 'species',
-  domain: 'Organisms',
-  categoryId: 'fish',
-  mainCategory: 'Fish',
-  subcategory: record.group || record.subcategory,
-  subcategoryId: (record.group || record.subcategory).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, ''),
-  commonName: record.commonName,
-  scientificName: record.scientificName,
-  aliases: record.formerNames || [],
-  waterTypes: [],
-  summary: record.beginnerNote,
-  imageUrl: record.imageUrl,
-  imageSourceUrl: record.imageSourceUrl,
-  imageCredit: record.imageCredit,
-  imageLicense: record.imageLicense,
-  evidenceUrl: record.evidenceUrl,
-  status: 'research-preview',
-  sourceRecord: record,
-}));
+const speciesRecords: CanonicalCatalogueRecord[] = SOURCE_FISH_PREVIEW_RECORDS.map(record => {
+  const placement = resolveOrganismPath('Fish', record.group || record.subcategory);
+  return {
+    id: record.id,
+    kind: 'species',
+    domain: 'Organisms',
+    categoryId: placement.categoryId,
+    parentSubcategoryId: placement.parentSubcategoryId,
+    parentSubcategory: placement.parentSubcategory,
+    mainCategory: 'Fish',
+    subcategory: placement.subcategory,
+    subcategoryId: placement.subcategoryId,
+    commonName: record.commonName,
+    scientificName: record.scientificName,
+    aliases: record.formerNames || [],
+    waterTypes: [],
+    summary: record.beginnerNote,
+    imageUrl: record.imageUrl,
+    imageSourceUrl: record.imageSourceUrl,
+    imageCredit: record.imageCredit,
+    imageLicense: record.imageLicense,
+    evidenceUrl: record.evidenceUrl,
+    status: 'research-preview',
+    sourceRecord: record,
+  };
+});
 
 const existingSpeciesIds = new Set(speciesRecords.map(record => record.id));
 const researchRecords: CanonicalCatalogueRecord[] = SOURCE_RESEARCH_CANDIDATES
   .filter(record => !existingSpeciesIds.has(record.id))
-  .map(record => ({
-    id: record.id,
-    kind: 'research-candidate',
-    domain: 'Organisms',
-    categoryId: record.category === 'Fish' ? 'fish' : record.category === 'Crustaceans' ? 'crustaceans' : 'snails-molluscs',
-    mainCategory: record.category,
-    subcategory: record.subcategory,
-    subcategoryId: record.subcategory.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, ''),
-    commonName: record.commonName,
-    scientificName: record.scientificName,
-    aliases: [],
-    waterTypes: [],
-    summary: record.summary,
-    evidenceUrl: record.sourceUrl,
-    status: 'research-candidate',
-    sourceRecord: record,
-  }));
+  .map(record => {
+    const placement = resolveOrganismPath(record.category, record.subcategory);
+    return {
+      id: record.id,
+      kind: 'research-candidate',
+      domain: 'Organisms',
+      categoryId: placement.categoryId,
+      parentSubcategoryId: placement.parentSubcategoryId,
+      parentSubcategory: placement.parentSubcategory,
+      mainCategory: record.category,
+      subcategory: placement.subcategory,
+      subcategoryId: placement.subcategoryId,
+      commonName: record.commonName,
+      scientificName: record.scientificName,
+      aliases: [],
+      waterTypes: [],
+      summary: record.summary,
+      evidenceUrl: record.sourceUrl,
+      status: 'research-candidate',
+      sourceRecord: record,
+    };
+  });
 
 const foodRecords: CanonicalCatalogueRecord[] = SOURCE_FOOD_PRODUCTS.map(record => {
   const placement = foodSubcategoryById[record.id];
@@ -136,11 +160,11 @@ const chemistryRecords: CanonicalCatalogueRecord[] = SOURCE_CHEMISTRY_PRODUCTS.m
     kind: 'chemistry-product',
     domain: 'Chemistry',
     categoryId: 'chemistry',
-    parentCategoryId: placement?.parent || 'unclassified',
+    parentSubcategoryId: placement?.parent || 'unclassified',
+    parentSubcategory: placement?.parentLabel,
     mainCategory: 'Chemistry',
     subcategory: placement?.label || 'Unclassified chemistry item — review required',
     subcategoryId: placement?.id || 'unclassified',
-    nestedSubcategory: placement?.parent,
     commonName: record.name,
     aliases: [record.brand],
     waterTypes: [],
@@ -184,7 +208,8 @@ const treatmentGuideRecords: CanonicalCatalogueRecord[] = SOURCE_TREATMENT_GUIDE
     kind: 'treatment-guide',
     domain: 'Chemistry',
     categoryId: 'chemistry',
-    parentCategoryId: placement?.parent || 'unclassified',
+    parentSubcategoryId: placement?.parent || 'unclassified',
+    parentSubcategory: placement?.parentLabel,
     mainCategory: 'Chemistry',
     subcategory: placement?.subcategory || record.title,
     subcategoryId: placement?.subcategoryId || 'unclassified',
