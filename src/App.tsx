@@ -142,7 +142,7 @@ function App() {
         : null;
     const discoveredGroups = dynamicMainCategory
       ? AQUARIUM_CATALOG
-          .filter(record => record.domain === 'Organisms' && record.mainCategory === dynamicMainCategory && record.status !== 'legal-review' && (record.waterTypes.length === 0 || record.waterTypes.includes(currentWaterType)))
+          .filter(record => record.domain === 'Organisms' && record.mainCategory === dynamicMainCategory && record.status !== 'legal-review' && (record.waterTypes.length === 0 || (currentWaterType !== null && record.waterTypes.includes(currentWaterType))))
           .map(record => record.subcategory)
       : [];
     const labels = currentCategory.id === 'plants'
