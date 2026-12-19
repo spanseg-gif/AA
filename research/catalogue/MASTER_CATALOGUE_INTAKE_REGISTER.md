@@ -596,3 +596,11 @@ Base44 integration access is now active. A live query on 19 December 2026 return
 - *Cambarellus patzcuarensis* remains flagged because the wild species is Endangered; no new species candidate or acquisition recommendation was created.
 - All 20 FishProfile records remain drafts; none published.
 - Batch details and evidence references: `research/catalogue/supplier/verified-lookup-batch-32.md`.
+
+## Recovered FishProfile research Batch 33 — 19 December 2026
+
+- Next 20 existing FishProfile drafts after *Ptereleotris evides* reviewed and updated.
+- Seventeen established taxa had FishProfile drafts and matching CatalogueEntry records enriched: *Premnas biaculeatus*, *Amphiprion percula*, *Amphiprion ocellaris*, *Microphis fluviatilis*, *Brachirus villosus*, *Carinotetraodon travancoricus*, *Fundulopanchax gardneri*, *Epiplatys annulatus*, *Aplocheilus lineatus*, *Trichopsis pumila*, *Xiphophorus hellerii*, *Poecilia wingei*, *Poecilia reticulata* and *Vieja melanurus*. Ocellaris morph drafts reuse one canonical species record.
+- Three ambiguous labels held out: Marble Eel, Archerfish and Lagos Red Killifish.
+- All 20 FishProfile records remain drafts; none published.
+- Batch details and evidence references: `research/catalogue/supplier/verified-lookup-batch-33.md`.
