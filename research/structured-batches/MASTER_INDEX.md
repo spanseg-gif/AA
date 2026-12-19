@@ -843,4 +843,5 @@ The app generates profile shells from organism records in `AQUARIUM_CATALOG` via
 
 ## Detailed research dossiers
 
-- [Transformation batch 002 — researched profile content](profiles/batch-002.md): 20 entries reviewed; evidence-backed facts recorded and remaining uncertainties listed per organism. Research register is a staging source; structured in-app field mapping and review remain required.
+- [Transformation batch 002 — researched profile content](profiles/batch-002.md): 20 entries researched; structured in-app field mapping remains follow-up.
+- [Transformation batch 003 — researched profile content](profiles/batch-003.md): 20 entries researched; researched notes and source records are connected to the corresponding in-app profiles. Structured field values remain research-in-progress unless explicitly supported.
