@@ -1,7 +1,7 @@
 # Structured profile transformation — Batch 001
 
 **Batch target:** 20 canonical catalogue candidates  
-**Status:** In progress — not publishable yet  
+**Status:** In-app research summaries connected for all 20 records; full structured profiles and review gates remain in progress — not publishable yet  
 **Working branch:** `feat/structured-profile-foundation`  
 **Rule:** This is a transformation batch, not a new supplier batch. Existing candidate records remain intact; canonical identities and aliases must be reconciled before any profile is added.
 
@@ -98,12 +98,19 @@ The remaining records do not yet have enough verified, species-specific reproduc
 - Connect each completed dossier to the app's species detail route and searchable catalogue record.
 - Keep all twenty hidden from definitive stocking/compatibility advice until release-critical review passes.
 
+## In-app integration update — 2026-12-19
+
+All 20 canonical IDs in this batch now have research summaries and supporting source records attached to their existing in-app profiles through `RESEARCHED_ORGANISM_NOTES`. The in-app directory remains the destination; websites are evidence only. This does **not** mean the structured care, breeding, compatibility, legal, image/licensing and review gates are complete. Public stocking/compatibility advice remains on hold until those gates pass.
+
+Key reproduction findings from this dossier have been carried into the in-app notes where evidence was sufficiently specific, including Oscar biparental substrate spawning, Aulonocara and Tanganyika cichlid maternal mouthbrooding, and the lack of established private-aquarium breeding for the red-tail black shark. The snail larval/salinity unknowns remain explicit.
+
 ## Completion ledger
 
 | Measure | Count |
 |---|---:|
 | Items assigned | 20 |
 | Items with initial breeding evidence captured | 6 |
+| Items with in-app research summaries attached | 20 |
 | Items with complete structured dossiers | 0 |
 | Items approved for public stocking advice | 0 |
 | Items awaiting full care, legal, image and review gates | 20 |
