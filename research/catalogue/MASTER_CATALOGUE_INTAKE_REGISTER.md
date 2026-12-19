@@ -531,6 +531,16 @@ Base44 integration access is now active. A live query on 19 December 2026 return
 - Batch record: `research/catalogue/master-intake/verified-batch-07.md`.
 
 
+
+## Master intake sequence Batch 08 — 19 December 2026
+
+- Source labels 141–160 in the Aqua-only section reviewed.
+- No new species records needed; 15 existing canonical CatalogueEntry records enriched/reused: *Lentipes argenteus*, *L. ikeae*, *Leporinus affinis*, *L. granti*, *L. steyermarki*, *L. striatus*, *Leptobotia guilinensis*, *Macrognathus aculeatus*, *M. circumcinctus*, *Macropodus opercularis*, *Megalamphodus megalopterus*, *M. rosaceus*, *M. sweglesi*, *Melanochromis auratus* and *Pseudotropheus johannii*.
+- Five labels held out: genus-only *Labidochromis* sp; *Megalops cyprinoides*; Critically Endangered *Melanotaenia ajamaruensis*; Endangered *M. boesemani*; Endangered *M. lacustris*.
+- Supplier combinations mapped: *Megalamphodus roseus* → *M. rosaceus*; *Melanochromis johanni* → *Pseudotropheus johannii*.
+- Batch record: `research/catalogue/master-intake/verified-batch-08.md`.
+
+
 ## QPS Thailand supplier lookup Batch 23 — 19 December 2026
 
 - First 20 QPS-only labels after the Aqua-only source list reviewed.
