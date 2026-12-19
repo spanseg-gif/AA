@@ -839,3 +839,8 @@ The app generates profile shells from organism records in `AQUARIUM_CATALOG` via
 8. Verify actual species imagery, creator, licence and attribution.
 
 **Completion definition:** A batch is transformed when all entries are in the app with profile shells and explicit unknown fields. It is researched/reviewed only when follow-up fields are evidence-backed and review gates pass.
+
+
+## Detailed research dossiers
+
+- [Transformation batch 002 — researched profile content](profiles/batch-002.md): 20 entries reviewed; evidence-backed facts recorded and remaining uncertainties listed per organism. Research register is a staging source; structured in-app field mapping and review remain required.
