@@ -411,6 +411,7 @@ function App() {
                                </article>
                              ))}
                            </div>
+                           {selectedCatalogueProfile && <SpeciesProfileDetail profile={selectedCatalogueProfile} onBack={() => setSelectedCatalogueProfileId(null)} />}
                            {visiblePlantPreviewRecords.filter(plant => plant.subcategory === activeDirectoryGroup).length === 0 && <div className="directory-next-level"><h3>No entries yet: {activeDirectoryGroup}</h3><p>No plant catalogue entries are currently assigned to this group.</p></div>}
                            
                            <div className="cross-note"><AlertCircle size={16}/> Plant names and growth-form notes are research leads only. Confirm accepted taxonomy, fully aquatic growth, aquarium husbandry, provenance and South African legal status before publication or use.</div>
