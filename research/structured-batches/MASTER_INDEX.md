@@ -843,6 +843,6 @@ The app generates profile shells from organism records in `AQUARIUM_CATALOG` via
 
 ## Detailed research dossiers
 
-- [Transformation batch 002 — researched profile content](profiles/batch-002.md): 20 entries researched; structured in-app field mapping remains follow-up.
+- [Transformation batch 002 — researched profile content](profiles/batch-002.md): 20 entries researched; researched notes and source records are connected to the corresponding in-app profiles. Remaining structured field gaps stay marked unknown.
 - [Transformation batch 003 — researched profile content](profiles/batch-003.md): 20 entries researched; researched notes and source records are connected to the corresponding in-app profiles. Structured field values remain research-in-progress unless explicitly supported.
 - [Transformation batch 004 — researched profile content](profiles/batch-004.md): 20 pleco entries researched; researched notes and source records are connected to the corresponding in-app profiles. Trade-code identities and remaining field gaps are explicitly retained.
