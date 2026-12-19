@@ -527,3 +527,12 @@ Limitations and verification still required:
 - Passed catalogue IDs for selected plants into tank compatibility context where available.
 - Snail audit found only two freshwater snail/mollusc research candidates currently linked: Clithon corona and Faunus ater. Other groups are empty because no candidates have yet been added; per-group counts are now shown to make that distinction visible.
 - Browser/device testing remains required. A successful TypeScript build alone does not prove that the directory renders correctly at runtime.
+
+
+## 19 December 2026 — Fish catalogue visibility gate
+
+- The fish research intake in `src/data/catalogue-research.ts` contains candidate records, not completed/published species profiles. The canonical catalogue currently reports `completedProfiles: 0`.
+- Updated `src/App.tsx` so fish research candidates are hidden from public fish directory listings and from My Aquarium's selectable organism list. Existing seven fish preview records remain visible with their explicit “research preview — not yet published” status; they are not represented as completed profiles.
+- Other organism categories retain their existing preview visibility rules; this change is limited to Fish.
+- A fish candidate must be promoted only after the research and publication gates in `docs/RESEARCH_STANDARDS.md` are met. Completed species should be made visible progressively, batch by batch; unresolved entries remain hidden.
+- This is a source-code change only. GitHub Actions, deployed preview, browser/device behaviour and end-to-end My Aquarium selection still require verification. Do not claim live deployment until those checks pass.
