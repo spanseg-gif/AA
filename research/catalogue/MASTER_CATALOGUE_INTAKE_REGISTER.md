@@ -596,6 +596,17 @@ Base44 integration access is now active. A live query on 19 December 2026 return
 - Batch record: `research/catalogue/master-intake/verified-batch-13.md`.
 
 
+
+## Master intake sequence Batch 14 — 19 December 2026
+
+- Source labels 261–280 in the Aqua-only section reviewed.
+- No new CatalogueEntry records needed; 13 existing canonical records enriched/reused, including Chocolate Gourami, Stiphodon gobies, Discus and four Synodontis.
+- Existing excluded records retained: *Sphaerichthys selatanensis* (Near Threatened), *S. vaillanti* (Endangered), *Stiphodon semoni* (Australian EPBC Critically Endangered) and *Sundadanio axelrodi* (Vulnerable).
+- Four labels held out from new creation: Synodontis ‘Alberon’, ‘Irregualaris’ and ‘Valentiana’ trade labels, plus *Tanichthys albonubes* conservation concern.
+- *Symphysodon aequifasciata* corrected to *S. aequifasciatus*. *Stiphodon annieae* confirmed as a formally described species and retained needs_review.
+- Batch record: `research/catalogue/master-intake/verified-batch-14.md`.
+
+
 ## QPS Thailand supplier lookup Batch 23 — 19 December 2026
 
 - First 20 QPS-only labels after the Aqua-only source list reviewed.
