@@ -27,6 +27,11 @@ Last updated: 2026-12-19
 |---|---|---:|---|---:|---:|---|
 | 1 | Freshwater aquatic plants | 20 | Added to canonical read model as research previews | 0 | 0 | 0 |
 | 2 | Freshwater aquatic and wetland-edge plants | 20 | Added to canonical read model as research previews; one high-risk legal hold | 0 | 0 | 0 |
+| 3 | South African aquatic and wetland-edge plants | 20 | Added to canonical read model as research previews; emergent/marginal forms and legal/ecological cautions noted | 0 | 0 | 0 |
+| 4 | Mosses, liverworts, epiphytes and compact plants | 20 | Added as research previews; taxonomic and trade-name checks pending | 0 | 0 | 0 |
+| 5 | Foreground, carpet and rosette plants | 20 | Added as research previews; species identity and cultivation checks pending | 0 | 0 | 0 |
+| 6 | Floating and submerged plants | 20 | Added as research previews; several biosecurity/legal holds | 0 | 0 | 0 |
+| 7 | Pond, submerged and biosecurity-sensitive plants | 20 | Added as research previews; several high-priority legal holds | 0 | 0 | 0 |
 
 ### Batch 1 — Freshwater aquatic plants
 
