@@ -624,3 +624,14 @@ Base44 integration access is now active. A live query on 19 December 2026 return
 - Duplicate *Acantopsis dialuzona* and *Yasuhikotakia modesta* records merged into canonical entries; duplicates marked excluded.
 - No new species CatalogueEntry records created; all 20 FishProfile records remain drafts.
 - Batch details and evidence references: `research/catalogue/supplier/verified-lookup-batch-35.md`.
+
+## Aqua Marindo/QPS supplier lookup Batch 23 — 19 December 2026
+
+- Twenty consecutive labels after *Trigonostigma hengeli* reviewed.
+- One new CatalogueEntry created: *Balantiocheilos melanopterus* (Bala/Silver Shark), needs_review due to Vulnerable conservation status, very large adult size and conflicting older conservation text.
+- Existing records reused/enriched: *Uaru amphiacanthoides*, *Vieja regani*, *Xiphophorus hellerii*, *X. variatus*, *Acantopsis dialuzona*, *Andinoacara rivulatus*, *Rocio octofasciata*, *Aulonocara jacobfreibergi*, *A. maylandi* and *A. stuartgranti* (the “Rubescens” trade form).
+- *Tropheus moorii* (Near Threatened) and *Xenotoca eiseni* (Endangered) marked excluded.
+- Genus-only/uncertain labels held out: *Tropheus* sp, *Tylomelania marwoto*, *Tylomelania* sp, *Tylomelania ziemais*, *Ancistrus* sp and *Aulonocara mamelela*.
+- *Aulonocara rubencens* mapped to the “Rubescens” trade strain of *A. stuartgranti*, not treated as a species.
+- Duplicate retry rows for *Acantopsis dialuzona*, *Andinoacara rivulatus* and *Rocio octofasciata* consolidated into canonical entries and marked excluded as duplicates.
+- Batch details and sources: `research/catalogue/supplier/verified-lookup-batch-23.md`.
