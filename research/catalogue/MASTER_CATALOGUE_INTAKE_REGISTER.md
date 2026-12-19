@@ -516,3 +516,12 @@ Base44 integration access is now active. A live query on 19 December 2026 return
 - Six existing entries enriched: *Aulonocara jacobfreibergi*, *Boraras naevus*, *B. urophthalmoides*, *Botia striata*, *Brachygobius doriae* and *Carinotetraodon travancoricus*.
 - Seven labels held out and not added: *Ancistrus sp*, unverified *Aulonocara mamelela* and *A. rubencens*, Endangered *Balantiocheilos melanopterus*, and oversized river fishes *Belodontichthys truncatus*, *Boesemania microlepis* and *Catlocarpio siamensis*.
 - Batch details and evidence references: `research/catalogue/supplier/verified-lookup-batch-23.md`.
+
+## QPS Thailand supplier lookup Batch 24 — 19 December 2026
+
+- Twenty labels after *Catlocarpio siamensis* reviewed.
+- Nine new canonical CatalogueEntry records created: *Auriglobus modestus*, *Heros severus*, *Amphilophus trimaculatus*, *Datnioides polota*, *Copadichromis chrysonotus*, *Gastrodermus hastatus*, *Hoplisoma panda*, *Dermogenys pusilla* and *Epalzeorhynchos frenatum*.
+- Six existing records enriched: *Chromobotia macracanthus*, *Clithon corona*, *Crossocheilus reticulatus*, *Danio kyathit*, *Devario regina* and *Discherodontus ashmeadi*.
+- Four labels held out: *Cichlasoma sp*, *Crossocheilus siamensis*, Vulnerable *Datnioides undecimradiatus* and *Dimidiochromis sp*.
+- *Cichlasoma trimaculatum* and *C. trimaculatus* merged into one *Amphilophus trimaculatus* canonical record.
+- Batch details and evidence references: `research/catalogue/supplier/verified-lookup-batch-24.md`.
