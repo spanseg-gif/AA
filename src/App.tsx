@@ -376,7 +376,7 @@ function App() {
                                 {record.scientificName && <em>{record.scientificName}</em>}
                                 <p>{record.summary}</p>
                                 {record.waterTypes.length === 0 && <small><b>Water type:</b> Not yet recorded. This entry is displayed for catalogue discovery only; suitability for this aquarium type is unverified.</small>}
-                                {record.evidenceUrl && <a href={record.evidenceUrl} target="_blank" rel="noreferrer">Open research source ↗</a>}
+                                <small className="in-app-profile-note">Research references are retained internally. Full care and breeding details are being added to this in-app profile.</small>
                               </article>
                             ))}
                           </div>
@@ -401,7 +401,7 @@ function App() {
                                  <p>{plant.summary}</p>
                                  <small><b>Growth form:</b> {plant.care.growthForm} · <b>Placement:</b> {plant.care.placement}</small>
                                  <small><b>Evidence:</b> {plant.evidenceLevel}. {plant.southAfricaRegulatoryReview}</small>
-                                 <a href={plant.evidenceUrl} target="_blank" rel="noreferrer">Open research source ↗</a>
+                                 <small className="in-app-profile-note">Research references are retained internally; full propagation and care details belong in this in-app profile.</small>
                                </article>
                              ))}
                            </div>
@@ -426,11 +426,11 @@ function App() {
                                 </div>
                                 <div className="fish-preview-card-top"><span className="fish-preview-status">RESEARCH PREVIEW</span><span className="difficulty-label">{fish.difficulty}</span></div>
                                 <h3>{fish.commonName}</h3><em>{fish.scientificName}</em>
-                                <div className="fish-image-credit">Photo: {fish.imageCredit} · {fish.imageLicense} · <a href={fish.imageSourceUrl} target="_blank" rel="noreferrer">Image source</a></div>
+                                <div className="fish-image-credit">Photo: {fish.imageCredit} · {fish.imageLicense} · source attribution retained in catalogue records</div>
                                 {fish.imageNote && <p className="fish-image-note">{fish.imageNote}</p>}
                                 <div className="fish-facts"><span><b>Diet</b>{fish.diet}</span><span><b>Adult size</b>{fish.adultSize}</span><span><b>Temperature</b>{fish.temperature}</span><span><b>pH</b>{fish.pH}</span><span><b>Hardness</b>{fish.hardness}</span><span><b>Social needs</b>{fish.socialNeeds}</span></div>
                                 <p>{fish.beginnerNote}</p><p><b>Feeding:</b> {fish.feedingNote}</p>
-                                <div className="fish-preview-actions"><a href={fish.evidenceUrl} target="_blank" rel="noreferrer">{fish.evidenceLabel} ↗</a><button className="text-button" onClick={() => { setDemoFishName(fish.commonName); navigate('My Aquarium'); }}>Use in tank test</button></div>
+                                <div className="fish-preview-actions"><span className="in-app-profile-note">Evidence: {fish.evidenceLabel}. Source references are stored internally.</span><button className="text-button" onClick={() => { setDemoFishName(fish.commonName); navigate('My Aquarium'); }}>Use in tank test</button></div>
                                 <small>Evidence: {fish.evidenceLevel} · {fish.status}</small>
                               </article>
                             ))}
