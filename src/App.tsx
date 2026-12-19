@@ -13,6 +13,9 @@ import {
 } from './data/aquarium-catalog';
 import MyAquarium from './components/MyAquarium';
 import CompatibilityAssessment from './components/CompatibilityAssessment';
+import SpeciesProfileDetail from './components/SpeciesProfileDetail';
+import { GUPPY_PROFILE_PILOT } from './data/species-profile-pilots/poecilia-reticulata';
+import { buildUnknownOrganismProfile } from './data/unknown-organism-profiles';
 import { useAuth } from './auth/AuthContext';
 import AuthPanel from './components/AuthPanel';
 import { supabase } from './auth/supabase';
@@ -81,6 +84,8 @@ function App() {
   const [selectedCategory, setSelectedCategory] = useState<string | null>(null);
   const [selectedSubcategory, setSelectedSubcategory] = useState<string | null>(null);
   const [selectedGroup, setSelectedGroup] = useState<string | null>(null);
+  const [showGuppyStructuredProfile, setShowGuppyStructuredProfile] = useState(false);
+  const [selectedCatalogueProfileId, setSelectedCatalogueProfileId] = useState<string | null>(null);
   const [compatibilitySpecies, setCompatibilitySpecies] = useState(['', '']);
   const [compatibilityMessage, setCompatibilityMessage] = useState('');
   const [compatibilityCandidate, setCompatibilityCandidate] = useState('');
@@ -130,18 +135,18 @@ function App() {
     [categories, search],
   );
   const plantWaterType = currentWaterType === 'Brackish' ? 'Brackish' : 'Freshwater';
-  const visiblePlantPreviewRecords = useMemo(() => PLANT_PREVIEW_RECORDS.filter(record => !PLANT_LEGAL_REVIEW_RECORDS.some(flagged => flagged.id === record.id) && record.waterTypes.includes(plantWaterType)), [plantWaterType]);
-  const visiblePlantLegalReviewRecords = useMemo(() => PLANT_LEGAL_REVIEW_RECORDS.filter(record => record.waterTypes.includes(plantWaterType)), [plantWaterType]);
+  const visiblePlantPreviewRecords = useMemo(() => PLANT_PREVIEW_RECORDS.filter(record => record.waterTypes.length === 0 || record.waterTypes.includes(plantWaterType)), [plantWaterType]);
+  const visiblePlantLegalReviewRecords = useMemo(() => PLANT_LEGAL_REVIEW_RECORDS.filter(record => record.waterTypes.length === 0 || record.waterTypes.includes(plantWaterType)), [plantWaterType]);
   const filteredSubcategories = useMemo(() => {
     if (!currentCategory) return [];
     const dynamicMainCategory = currentCategory.id === 'fish'
       ? 'Fish'
       : currentCategory.id === 'snails-molluscs' || currentCategory.id === 'molluscs'
         ? 'Snails and molluscs'
-        : null;
+        : currentCategory.id === 'crustaceans' ? 'Crustaceans' : null;
     const discoveredGroups = dynamicMainCategory
       ? AQUARIUM_CATALOG
-          .filter(record => record.domain === 'Organisms' && record.mainCategory === dynamicMainCategory && record.status !== 'legal-review' && (record.waterTypes.length === 0 || (currentWaterType !== null && record.waterTypes.includes(currentWaterType))))
+          .filter(record => record.domain === 'Organisms' && record.mainCategory === dynamicMainCategory && (record.waterTypes.length === 0 || (currentWaterType !== null && record.waterTypes.includes(currentWaterType))))
           .map(record => record.subcategory)
       : [];
     const labels = currentCategory.id === 'plants'
@@ -152,6 +157,8 @@ function App() {
   const nestedGroups = selectedSubcategory ? currentCategory?.nestedSubcategories?.[selectedSubcategory] ?? [] : [];
   const filteredNestedGroups = useMemo(() => nestedGroups.filter(item => item.toLowerCase().includes(directorySearch.toLowerCase())), [nestedGroups, directorySearch]);
   const activeDirectoryGroup = selectedGroup ?? selectedSubcategory ?? '';
+  const selectedCatalogueRecord = selectedCatalogueProfileId ? AQUARIUM_CATALOG.find(record => record.id === selectedCatalogueProfileId && record.domain === 'Organisms') : undefined;
+  const selectedCatalogueProfile = selectedCatalogueRecord?.id === 'poecilia-reticulata' ? GUPPY_PROFILE_PILOT : selectedCatalogueRecord ? buildUnknownOrganismProfile(selectedCatalogueRecord) : undefined;
   const selectedTreatmentGuide = TREATMENT_GUIDES.find(item => item.id === treatmentTopic) ?? TREATMENT_GUIDES[0];
   const selectedFoodGuide = FOOD_GUIDES.find(item => item.id === foodTopic) ?? FOOD_GUIDES[0];
   const selectedFoodFish = FISH_PREVIEW_RECORDS.find(item => item.id === foodSpeciesId) ?? FISH_PREVIEW_RECORDS[0];
@@ -321,11 +328,20 @@ function App() {
                       ) : currentCategory.id === 'fish' && selectedSubcategory === 'Livebearers' ? (
                         <div className="livebearer-directory">
                           <div className="fish-directory-heading"><div><h3>Livebearers</h3><p>Each livebearer is listed separately so species and trade groups are easy to find.</p></div><span>Group directory</span></div>
+                          <article className="candidate-research-card structured-profile-pilot-card">
+                            <span className="candidate-status">STRUCTURED PROFILE PILOT · RESEARCH IN PROGRESS</span>
+                            <h3>Guppy</h3><em>Poecilia reticulata</em>
+                            <p>Open the first structured species dossier, including water requirements, feeding, behaviour and detailed livebearing behaviour.</p>
+                            <button className="back-button" onClick={() => setShowGuppyStructuredProfile(value => !value)}>{showGuppyStructuredProfile ? 'Hide structured profile' : 'Open structured species profile'}</button>
+                          </article>
+                          {showGuppyStructuredProfile && <SpeciesProfileDetail profile={GUPPY_PROFILE_PILOT} onBack={() => setShowGuppyStructuredProfile(false)} />}
+                          {selectedCatalogueProfile && selectedCatalogueProfile.identity.canonicalId !== 'poecilia-reticulata' && <SpeciesProfileDetail profile={selectedCatalogueProfile} onBack={() => setSelectedCatalogueProfileId(null)} />}
+
                           <div className="species-card-grid">
                             {FISH_PREVIEW_RECORDS.filter(fish => fish.group === 'Livebearers' && (fish.commonName + ' ' + fish.scientificName + ' ' + (fish.formerNames || []).join(' ')).toLowerCase().includes(directorySearch.toLowerCase())).map(fish => (
                               <article className="species-visual-card" key={fish.id}>
                                 <div className="species-visual-photo"><img src={fish.imageUrl} alt={fish.commonName} loading="lazy" onError={event => { event.currentTarget.style.display='none'; }}/></div>
-                                <div className="species-visual-copy"><span className="candidate-status">RESEARCH PREVIEW</span><h3>{fish.commonName}</h3><em>{fish.scientificName}</em><p>{fish.adultSize} · {fish.difficulty}</p><a href={fish.imageSourceUrl} target="_blank" rel="noreferrer">Photo credit and licence ↗</a></div>
+                                <div className="species-visual-copy"><span className="candidate-status">RESEARCH PREVIEW</span><h3>{fish.commonName}</h3><em>{fish.scientificName}</em><p>{fish.adultSize} · {fish.difficulty}</p><small>Image attribution retained in catalogue data.</small><button className="back-button" onClick={() => setSelectedCatalogueProfileId(fish.id)}>Open in-app profile</button></div>
                               </article>
                             ))}
                             {('common molly poecilia sphenops molly'.includes(directorySearch.toLowerCase()) || !directorySearch) && (
@@ -346,10 +362,11 @@ function App() {
                                 ? record.mainCategory === 'Snails and molluscs'
                                 : record.mainCategory === 'Crustaceans';
                             const waterMatch = record.waterTypes.length === 0 || record.waterTypes.includes(currentWaterType);
-                            return record.domain === 'Organisms' && record.status !== 'legal-review' && categoryMatch && record.subcategory === activeDirectoryGroup && waterMatch;
+                            return record.domain === 'Organisms' && categoryMatch && record.subcategory === activeDirectoryGroup && waterMatch;
                           }).length} catalogue entries</span></div>
                           <div className="candidate-research-grid">
-                            {AQUARIUM_CATALOG.filter(record => {
+                            {selectedCatalogueProfile && <SpeciesProfileDetail profile={selectedCatalogueProfile} onBack={() => setSelectedCatalogueProfileId(null)} />}
+                          {AQUARIUM_CATALOG.filter(record => {
                               const categoryMatch = currentCategory.id === 'fish'
                                 ? record.mainCategory === 'Fish'
                                 : currentCategory.id === 'snails-molluscs' || currentCategory.id === 'molluscs'
@@ -357,7 +374,7 @@ function App() {
                                   : record.mainCategory === 'Crustaceans';
                               const waterMatch = record.waterTypes.length === 0 || record.waterTypes.includes(currentWaterType);
                               const searchText = [record.commonName, record.scientificName || '', ...record.aliases].join(' ').toLowerCase();
-                              return record.domain === 'Organisms' && record.status !== 'legal-review' && categoryMatch && record.subcategory === activeDirectoryGroup && waterMatch && searchText.includes(directorySearch.toLowerCase());
+                              return record.domain === 'Organisms' && categoryMatch && record.subcategory === activeDirectoryGroup && waterMatch && searchText.includes(directorySearch.toLowerCase());
                             }).map(record => (
                               <article className="candidate-research-card" key={record.id}>
                                 <span className="candidate-status">{record.status === 'research-candidate' ? 'RESEARCH CANDIDATE · NOT VERIFIED' : record.status === 'research-preview' ? 'RESEARCH PREVIEW · NOT A COMPLETED PROFILE' : record.status === 'legal-review' ? 'LEGAL / BIOSECURITY REVIEW' : record.status.toUpperCase()}</span>
@@ -365,7 +382,8 @@ function App() {
                                 {record.scientificName && <em>{record.scientificName}</em>}
                                 <p>{record.summary}</p>
                                 {record.waterTypes.length === 0 && <small><b>Water type:</b> Not yet recorded. This entry is displayed for catalogue discovery only; suitability for this aquarium type is unverified.</small>}
-                                {record.evidenceUrl && <a href={record.evidenceUrl} target="_blank" rel="noreferrer">Open research source ↗</a>}
+                                <small className="in-app-profile-note">Research references are retained internally. Unknown fields are shown in this in-app profile and can be researched later.</small>
+                                <button className="back-button" onClick={() => setSelectedCatalogueProfileId(record.id)}>Open in-app profile</button>
                               </article>
                             ))}
                           </div>
@@ -376,7 +394,7 @@ function App() {
                                 ? record.mainCategory === 'Snails and molluscs'
                                 : record.mainCategory === 'Crustaceans';
                             const waterMatch = record.waterTypes.length === 0 || record.waterTypes.includes(currentWaterType);
-                            return record.domain === 'Organisms' && record.status !== 'legal-review' && categoryMatch && record.subcategory === activeDirectoryGroup && waterMatch;
+                            return record.domain === 'Organisms' && categoryMatch && record.subcategory === activeDirectoryGroup && waterMatch;
                           }).length === 0 && <div className="directory-next-level"><h3>No entries in this group yet</h3><p>This group is ready for catalogue population. No matching records are currently assigned to it.</p></div>}
                         </div>
                       ) : currentCategory.id === 'plants' ? (
@@ -385,15 +403,17 @@ function App() {
                            <div className="candidate-research-grid">
                              {visiblePlantPreviewRecords.filter(plant => plant.subcategory === activeDirectoryGroup && (plant.commonName + ' ' + plant.scientificName + ' ' + plant.aliases.join(' ')).toLowerCase().includes(directorySearch.toLowerCase())).map(plant => (
                                <article className="candidate-research-card" key={plant.id}>
-                                 <span className="candidate-status">RESEARCH PREVIEW · NOT A COMPLETED PROFILE</span>
+                                 <span className="candidate-status">{plant.regulatoryFlag || /HIGH-PRIORITY|PRECAUTIONARY|CONSERVATION HOLD/i.test(plant.southAfricaRegulatoryReview) ? "LEGAL / BIOSECURITY REVIEW — HOLD" : "RESEARCH PREVIEW · NOT A COMPLETED PROFILE"}</span>
                                  <h3>{plant.commonName}</h3><em>{plant.scientificName}</em>
                                  <p>{plant.summary}</p>
                                  <small><b>Growth form:</b> {plant.care.growthForm} · <b>Placement:</b> {plant.care.placement}</small>
                                  <small><b>Evidence:</b> {plant.evidenceLevel}. {plant.southAfricaRegulatoryReview}</small>
-                                 <a href={plant.evidenceUrl} target="_blank" rel="noreferrer">Open research source ↗</a>
+                                 <small className="in-app-profile-note">Research references are retained internally; full propagation and care details belong in this in-app profile.</small>
+                                 <button className="back-button" onClick={() => setSelectedCatalogueProfileId(plant.id)}>Open in-app profile</button>
                                </article>
                              ))}
                            </div>
+                           {selectedCatalogueProfile && <SpeciesProfileDetail profile={selectedCatalogueProfile} onBack={() => setSelectedCatalogueProfileId(null)} />}
                            {visiblePlantPreviewRecords.filter(plant => plant.subcategory === activeDirectoryGroup).length === 0 && <div className="directory-next-level"><h3>No entries yet: {activeDirectoryGroup}</h3><p>No plant catalogue entries are currently assigned to this group.</p></div>}
                            
                            <div className="cross-note"><AlertCircle size={16}/> Plant names and growth-form notes are research leads only. Confirm accepted taxonomy, fully aquatic growth, aquarium husbandry, provenance and South African legal status before publication or use.</div>
@@ -415,16 +435,17 @@ function App() {
                                 </div>
                                 <div className="fish-preview-card-top"><span className="fish-preview-status">RESEARCH PREVIEW</span><span className="difficulty-label">{fish.difficulty}</span></div>
                                 <h3>{fish.commonName}</h3><em>{fish.scientificName}</em>
-                                <div className="fish-image-credit">Photo: {fish.imageCredit} · {fish.imageLicense} · <a href={fish.imageSourceUrl} target="_blank" rel="noreferrer">Image source</a></div>
+                                <div className="fish-image-credit">Photo: {fish.imageCredit} · {fish.imageLicense} · source attribution retained in catalogue records</div>
                                 {fish.imageNote && <p className="fish-image-note">{fish.imageNote}</p>}
                                 <div className="fish-facts"><span><b>Diet</b>{fish.diet}</span><span><b>Adult size</b>{fish.adultSize}</span><span><b>Temperature</b>{fish.temperature}</span><span><b>pH</b>{fish.pH}</span><span><b>Hardness</b>{fish.hardness}</span><span><b>Social needs</b>{fish.socialNeeds}</span></div>
                                 <p>{fish.beginnerNote}</p><p><b>Feeding:</b> {fish.feedingNote}</p>
-                                <div className="fish-preview-actions"><a href={fish.evidenceUrl} target="_blank" rel="noreferrer">{fish.evidenceLabel} ↗</a><button className="text-button" onClick={() => { setDemoFishName(fish.commonName); navigate('My Aquarium'); }}>Use in tank test</button></div>
+                                <div className="fish-preview-actions"><span className="in-app-profile-note">Evidence: {fish.evidenceLabel}. Source references are stored internally.</span><button className="text-button" onClick={() => { setDemoFishName(fish.commonName); navigate('My Aquarium'); }}>Use in tank test</button><button className="text-button" onClick={() => setSelectedCatalogueProfileId(fish.id)}>Open in-app profile</button></div>
                                 <small>Evidence: {fish.evidenceLevel} · {fish.status}</small>
                               </article>
                             ))}
                           </div>
-                          {CATALOGUE_RESEARCH_CANDIDATES.filter(candidate => candidate.category === 'Fish' && candidate.subcategory === activeDirectoryGroup).length > 0 && <section className="candidate-research-section"><div className="fish-directory-heading"><div><h3>Additional catalogue research</h3><p>These candidates are now connected to the app for discovery and testing. They are not complete care profiles and must not be used as stocking recommendations.</p></div><span>{CATALOGUE_RESEARCH_CANDIDATES.filter(candidate => candidate.category === 'Fish' && candidate.subcategory === activeDirectoryGroup).length} candidates</span></div><div className="candidate-research-grid">{CATALOGUE_RESEARCH_CANDIDATES.filter(candidate => candidate.category === 'Fish' && candidate.subcategory === activeDirectoryGroup && (candidate.commonName + ' ' + candidate.scientificName).toLowerCase().includes(directorySearch.toLowerCase())).map(candidate => <article className="candidate-research-card" key={candidate.id}><span className="candidate-status">RESEARCH CANDIDATE · NOT VERIFIED</span><h3>{candidate.commonName}</h3><em>{candidate.scientificName}</em><p>{candidate.summary}</p><small><b>Important:</b> {candidate.caution}</small><a href={candidate.sourceUrl} target="_blank" rel="noreferrer">Open research source ↗</a></article>)}</div></section>}
+                          {selectedCatalogueProfile && <SpeciesProfileDetail profile={selectedCatalogueProfile} onBack={() => setSelectedCatalogueProfileId(null)} />}
+                          {CATALOGUE_RESEARCH_CANDIDATES.filter(candidate => candidate.category === 'Fish' && candidate.subcategory === activeDirectoryGroup).length > 0 && <section className="candidate-research-section"><div className="fish-directory-heading"><div><h3>Additional catalogue research</h3><p>These candidates are now connected to the app for discovery and testing. They are not complete care profiles and must not be used as stocking recommendations.</p></div><span>{CATALOGUE_RESEARCH_CANDIDATES.filter(candidate => candidate.category === 'Fish' && candidate.subcategory === activeDirectoryGroup).length} candidates</span></div><div className="candidate-research-grid">{CATALOGUE_RESEARCH_CANDIDATES.filter(candidate => candidate.category === 'Fish' && candidate.subcategory === activeDirectoryGroup && (candidate.commonName + ' ' + candidate.scientificName).toLowerCase().includes(directorySearch.toLowerCase())).map(candidate => <article className="candidate-research-card" key={candidate.id}><span className="candidate-status">RESEARCH CANDIDATE · NOT VERIFIED</span><h3>{candidate.commonName}</h3><em>{candidate.scientificName}</em><p>{candidate.summary}</p><small><b>Important:</b> {candidate.caution}</small><small className="in-app-profile-note">Research reference stored internally. Open the in-app profile for recorded details and unknown follow-up fields.</small><button className="back-button" onClick={() => setSelectedCatalogueProfileId(candidate.id)}>Open in-app profile</button></article>)}</div></section>}
                           {FISH_PREVIEW_RECORDS.filter(fish => fish.subcategory === activeDirectoryGroup).length === 0 && CATALOGUE_RESEARCH_CANDIDATES.filter(candidate => candidate.category === 'Fish' && candidate.subcategory === activeDirectoryGroup).length === 0 && <div className="directory-next-level"><span className="empty-icon"><BookOpen size={24} /></span><h3>Research queue: {activeDirectoryGroup}</h3><p>This fish group has a taxonomy entry but no sample profile has been added to this preview yet. No species are being invented to fill the gap.</p></div>}
                           <div className="cross-note"><AlertCircle size={16}/> Temperature and water ranges are source-reported reference values, not automatic tank targets. Confirm the exact fish identity, stock origin, life stage and local conditions before stocking.</div>
                         </div>

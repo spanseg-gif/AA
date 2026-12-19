@@ -716,3 +716,38 @@
 }
 
 .inhabitant-search-form button{grid-column:1/-1;width:100%;justify-content:center}
+
+/* Evidence-first structured species profiles */
+.structured-species-profile{display:grid;gap:12px;margin:14px 0;min-width:0}
+.structured-profile-header,.structured-profile-section{background:#fff;border:1px solid #dce9e1;border-radius:12px;padding:14px;min-width:0}
+.structured-profile-header h2{margin:7px 0 3px;color:#244c40}
+.structured-profile-header>em{color:#668277}
+.profile-coverage-summary{font-size:12px;line-height:1.55;color:#587268;background:#f1f7f3;padding:9px;border-radius:8px}
+.structured-profile-section>summary{display:flex;align-items:center;justify-content:space-between;gap:10px;cursor:pointer;color:#31564d;font-weight:700;list-style-position:inside}
+.structured-profile-section>summary span{font-size:11px;color:#71877d;font-weight:500;text-align:right}
+.structured-profile-fields{display:grid;gap:9px;margin-top:12px}
+.structured-profile-field{padding:10px;border:1px solid #e6eee9;border-radius:9px;min-width:0;overflow-wrap:anywhere}
+.structured-profile-field-heading{display:flex;justify-content:space-between;align-items:flex-start;gap:8px;flex-wrap:wrap}
+.structured-profile-field-heading strong,.structured-profile-field>strong{font-size:13px;color:#31564d}
+.profile-field-status{font-size:10px;text-transform:uppercase;letter-spacing:.04em;border-radius:20px;padding:3px 7px;background:#eef2ef;color:#61736a}
+.status-supported{background:#e8f4eb;color:#2d7044}
+.status-provisional{background:#fff4dc;color:#8a6421}
+.status-conflicting{background:#fff0e8;color:#a0522b}
+.status-not-researched{background:#f0f1f2;color:#69747b}
+.status-not-applicable{background:#f0f1f2;color:#69747b}
+.structured-profile-value,.structured-profile-field p,.structured-profile-field li{font-size:12px;line-height:1.55;color:#526a60}
+.structured-profile-field small{display:block;margin-top:6px;font-size:10px;line-height:1.45;color:#82958b;overflow-wrap:anywhere}
+.structured-profile-field a{display:inline-block;margin-top:6px;font-size:11px;color:#28744e}
+.profile-value-list{display:grid;gap:5px;margin:7px 0}
+.profile-value-list>div{display:grid;grid-template-columns:minmax(90px,32%) minmax(0,1fr);gap:8px}
+.profile-value-list dt{font-size:11px;color:#7b8d84}
+.profile-value-list dd{margin:0;font-size:12px;color:#526a60}
+.structured-profile-conflicts{display:grid;gap:8px;margin-top:8px}
+.structured-profile-conflicts>div{padding:8px;background:#fff8f3;border-radius:7px}
+.structured-profile-pilot-card{margin:12px 0}
+.structured-profile-pilot-card button{margin-top:8px}
+@media(max-width:640px){
+ .structured-profile-header,.structured-profile-section{padding:11px}
+ .structured-profile-field-heading{align-items:flex-start}
+ .profile-value-list>div{grid-template-columns:1fr;gap:2px}
+}
