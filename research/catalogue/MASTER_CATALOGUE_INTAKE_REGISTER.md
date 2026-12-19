@@ -300,3 +300,14 @@ The source registers contain candidate names and some first-pass lookups, but th
 - Supplier *Paraneetroplus synspilus* mapped to canonical *Vieja melanurus*; no duplicate created.
 - Batch details and evidence references: `research/catalogue/supplier/verified-lookup-batch-27.md`.
 - New records remain CatalogueEntry research candidates; none are automatically completed or published FishProfiles.
+
+
+## Supplier lookup Batch 28 — 19 December 2026
+
+- Source order continues in the QPS-only list immediately after *Phractocephalus sp*.
+- Twenty labels reviewed; fourteen new CatalogueEntry research candidates created immediately in Base44.
+- Existing *Polypterus lapradei* record reused with supplier misspelling *P. lapradi* linked as an alias; existing *Puntigrus tetrazona* record reused.
+- Four labels held out of new app creation: oversized *Pterodoras granulosus*; unverified *Rasbora hengari*; genus-only *Rasbora sp*; generic *Red big* trade label.
+- Historical combinations normalized: *Rasbora espei* → *Trigonostigma espei*; *Rasbora maculata* → *Boraras maculatus*; *Tetraodon biocellatus* → *Dichotomyctere ocellatus*; *Tetraodon leiurus* → *Pao leiurus*; *Tetraodon nigroviridis* → *Dichotomyctere nigroviridis*.
+- Batch details and evidence references: `research/catalogue/supplier/verified-lookup-batch-28.md`.
+- New records remain CatalogueEntry research candidates; none are automatically completed or published FishProfiles.
