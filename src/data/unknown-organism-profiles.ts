@@ -10,7 +10,6 @@ const FEEDING = ['dietaryGuild','naturalDiet','preparedFoods','frozenFoods','liv
 const BEHAVIOUR = ['temperament','activity','socialSystem','minimumGroupOrSexRatio','territoriality','aggressionAndFinNipping','predationAndTankmateRisks','breedingRelatedBehaviour'];
 const BREEDING = ['reproductiveMode','sexualDifferences','maturity','courtship','matingOrSpawningSequence','triggersAndConditions','eggsOrEmbryos','gestationOrIncubation','hatchingOrBirth','larvalOrFryDevelopment','parentalCare','offspringDietAndRearing','broodSizeAndFrequency','hybridisationRisk','breedingDifficulty','commonBreedingFailures'];
 const STEWARDSHIP = ['healthSensitivities','conservationStatus','southAfricanLegalStatus','invasiveAndBiosecurityRisk','sourcingAndCaptiveBreeding'];
-const PLANT = ['growthForm','placement','lightDemand','co2Demand','nutrientDemand','growthRate','propagation','emersedAndSubmersedForms'];
 const CRUSTACEAN = ['moultingAndMinerals','larvalStagesAndSalinity','aggressionAndPredation','groupAndSexStructure'];
 const MOLLUSC = ['shellAndCalciumNeeds','eggOrLarvalDevelopment','freshwaterOrMarineBreedingLimitations','captiveBreedingPracticality'];
 const CNIDARIAN = ['photosyntheticStatus','parAndLighting','flowAndPlacement','feeding','aggressionAndStinging','symbiosis','propagation','acclimationAndReefRisks'];
