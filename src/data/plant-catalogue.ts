@@ -28,7 +28,7 @@ export type PlantCatalogueRecord = {
   evidenceLevel: 'Moderate' | 'Limited';
   imageStatus: 'Not cleared — no image displayed';
   regulatoryFlag?: string;
-  southAfricaRegulatoryReview: 'Pending — check current DFFE / SANBI requirements before any import, trade, possession or release guidance';
+  southAfricaRegulatoryReview: string;
   batch: 1 | 2;
   status: 'Research preview — not yet a completed care profile';
 };
