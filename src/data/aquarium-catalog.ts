@@ -30,6 +30,9 @@ export type CatalogueReviewStatus = 'research-preview' | 'research-candidate' | 
 export interface CanonicalCatalogueRecord {
   id: string;
   kind: CatalogueRecordKind;
+  domain: 'Organisms' | 'Food' | 'Chemistry';
+  categoryId: string;
+  parentCategoryId?: string;
   mainCategory: string;
   subcategory: string;
   subcategoryId: string;
@@ -68,6 +71,8 @@ const chemistrySubcategoryById: Record<string, { label: string; id: string; pare
 const speciesRecords: CanonicalCatalogueRecord[] = FISH_PREVIEW_RECORDS.map(record => ({
   id: record.id,
   kind: 'species',
+  domain: 'Organisms',
+  categoryId: 'fish',
   mainCategory: 'Fish',
   subcategory: record.group || record.subcategory,
   subcategoryId: (record.group || record.subcategory).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, ''),
@@ -91,6 +96,8 @@ const researchRecords: CanonicalCatalogueRecord[] = CATALOGUE_RESEARCH_CANDIDATE
   .map(record => ({
     id: record.id,
     kind: 'research-candidate',
+    domain: 'Organisms',
+    categoryId: record.category === 'Fish' ? 'fish' : record.category === 'Crustaceans' ? 'crustaceans' : 'snails-molluscs',
     mainCategory: record.category,
     subcategory: record.subcategory,
     subcategoryId: record.subcategory.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, ''),
@@ -109,6 +116,8 @@ const foodRecords: CanonicalCatalogueRecord[] = FOOD_PRODUCT_PREVIEW.map(record 
   return {
     id: record.id,
     kind: 'food-product',
+    domain: 'Food',
+    categoryId: 'food',
     mainCategory: 'Food',
     subcategory: placement?.label || 'Unclassified food — review required',
     subcategoryId: placement?.id || 'unclassified',
@@ -129,7 +138,10 @@ const chemistryRecords: CanonicalCatalogueRecord[] = CHEMISTRY_PRODUCT_PREVIEW.m
   return {
     id: record.id,
     kind: 'chemistry-product',
-    mainCategory: placement?.parentLabel || 'Chemistry — placement review required',
+    domain: 'Chemistry',
+    categoryId: 'chemistry',
+    parentCategoryId: placement?.parent || 'unclassified',
+    mainCategory: 'Chemistry',
     subcategory: placement?.label || 'Unclassified chemistry item — review required',
     subcategoryId: placement?.id || 'unclassified',
     nestedSubcategory: placement?.parent,
@@ -148,6 +160,8 @@ const chemistryRecords: CanonicalCatalogueRecord[] = CHEMISTRY_PRODUCT_PREVIEW.m
 const foodGuideRecords: CanonicalCatalogueRecord[] = FOOD_GUIDES.map(record => ({
   id: record.id,
   kind: 'food-guide',
+  domain: 'Food',
+  categoryId: 'food',
   mainCategory: 'Food',
   subcategory: record.title,
   subcategoryId: record.id,
@@ -172,7 +186,10 @@ const treatmentGuideRecords: CanonicalCatalogueRecord[] = TREATMENT_GUIDES.map(r
   return {
     id: record.id,
     kind: 'treatment-guide',
-    mainCategory: placement?.parentLabel || 'Chemistry — placement review required',
+    domain: 'Chemistry',
+    categoryId: 'chemistry',
+    parentCategoryId: placement?.parent || 'unclassified',
+    mainCategory: 'Chemistry',
     subcategory: placement?.subcategory || record.title,
     subcategoryId: placement?.subcategoryId || 'unclassified',
     nestedSubcategory: placement?.parent,
@@ -205,7 +222,10 @@ const chemistryTopicRecords: CanonicalCatalogueRecord[] = CHEMISTRY_TOPICS.map(t
   return {
     id: topic.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, ''),
     kind: 'chemistry-topic',
-    mainCategory: 'Water Parameters and Testing',
+    domain: 'Chemistry',
+    categoryId: 'chemistry',
+    parentCategoryId: 'water-parameters',
+    mainCategory: 'Chemistry',
     subcategory: placement.label,
     subcategoryId: placement.id,
     commonName: topic,
