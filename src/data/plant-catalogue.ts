@@ -9,7 +9,7 @@ export type PlantCatalogueRecord = {
   commonName: string;
   scientificName: string;
   aliases: string[];
-  subcategory: 'Rhizome plants' | 'Rosette plants' | 'Stem plants' | 'Floating plants' | 'Mosses' | 'Carpeting plants' | 'Bulb and tuber plants' | 'Other freshwater plants' | 'Aquatic ferns and fern allies' | 'Other submerged and marginal plants';
+  subcategory: 'Rhizome plants' | 'Rosette plants' | 'Stem plants' | 'Floating plants' | 'Mosses' | 'Carpeting plants' | 'Bulb and tuber plants' | 'Other freshwater plants' | 'Sword and rosette plants' | 'Aquatic grasses and quillworts' | 'Additional stem plants' | 'Aquatic ferns and fern allies' | 'Other submerged and marginal plants';
   summary: string;
   care: {
     growthForm: string;
