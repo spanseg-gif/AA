@@ -439,3 +439,11 @@ Base44 integration access is now active. A live query on 19 December 2026 return
 - Two genus-only labels held out (*Periophthalmus sp*, *Protomelas sp*); supplier typo *Pseudogastromson myersi* linked to *Pseudogastromyzon myersi*.
 - Corrected erroneous display name “Blue Dolphin Cichlid” on *Protomelas spilonotus* to “Spilonotus Cichlid”.
 - Batch details and evidence references: `research/catalogue/supplier/verified-lookup-batch-19.md`.
+
+## Aqua Marindo/QPS supplier lookup Batch 20 — 19 December 2026
+
+- Twenty consecutive labels after *Pseudomugil gertrudae* reviewed.
+- Thirteen existing canonical CatalogueEntry records reused/enriched; no new species records were needed.
+- Seven labels held out: *Pseudomugil paskai* (CR), *Pseudotropheus acei* (undescribed trade taxon), *Dawkinsia arulius* (EN), *Pethia nigrofasciata* (VU/protected), *Barbonymus schwanenfeldii* (oversized), *Rineloricaria sp* (genus-only) and *Sawbwa resplendens* (EN).
+- *Puntius sachsi* mapped to the canonical *Barbodes semifasciolatus* record.
+- Batch details and evidence references: `research/catalogue/supplier/verified-lookup-batch-20.md`.
