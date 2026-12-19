@@ -117,13 +117,10 @@
 - Large territorial cactus pleco; exact species identity, breeding and conservation remain unresolved.
 - Source: Welsfans (https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=867).
 
-## 20. Unassigned catalogue record — L428, *Hypostomus* sp. (if included in canonical list)
-- Verify whether L428 is part of this batch's canonical inventory; current master-index count must remain authoritative.
-- If present, keep as Hypostomus sp. until original L-number description/locality is found. Do not invent a species or care data.
 
 ---
 
 ## Batch 022 unresolved research
-- Verify L408/L409 identity/localities, L412 and L414/L415 original trade records, L413 current name, L417 species, L420 exact taxon, L421 locality and L428 inclusion.
+- Verify L408/L409 identity/localities, L412 and L414/L415 original trade records, L413 current name, L417 species, L420 exact taxon and L421 locality.
 - Confirm L418 cf. titan vs *P. titan* and keep Huallaga Shampupa population distinct from Ecuador type-locality population pending taxonomy.
 - Complete adult size, habitat, diet, water, aquarium footprint, breeding, conservation and South African import/keeping checks for provisional entries.
