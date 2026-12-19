@@ -331,6 +331,22 @@ function App() {
                           </div>
                           {directorySearch && !FISH_PREVIEW_RECORDS.some(fish => fish.group === 'Livebearers' && (fish.commonName + ' ' + fish.scientificName + ' ' + (fish.formerNames || []).join(' ')).toLowerCase().includes(directorySearch.toLowerCase())) && !'common molly poecilia sphenops molly'.includes(directorySearch.toLowerCase()) && <div className="directory-next-level"><h3>No matching livebearer in this preview</h3><p>Try a common name or scientific name.</p></div>}
                         </div>
+                      ) : (currentCategory.id === 'shrimp' || currentCategory.id === 'crustaceans' || currentCategory.id === 'shrimp-crustaceans') ? (
+                        <div className="candidate-research-section">
+                          <div className="fish-directory-heading"><div><h3>{activeDirectoryGroup}</h3><p>Crustacean research candidates connected to this group. These entries are for catalogue discovery and app testing, not stocking recommendations.</p></div><span>{CATALOGUE_RESEARCH_CANDIDATES.filter(candidate => candidate.category === 'Crustaceans' && candidate.subcategory === activeDirectoryGroup && (candidate.waterTypes || []).includes(currentWaterType)).length} candidates</span></div>
+                          <div className="candidate-research-grid">
+                            {CATALOGUE_RESEARCH_CANDIDATES.filter(candidate => candidate.category === 'Crustaceans' && candidate.subcategory === activeDirectoryGroup && (candidate.waterTypes || []).includes(currentWaterType) && (candidate.commonName + ' ' + candidate.scientificName + ' ' + (candidate.aliases || []).join(' ')).toLowerCase().includes(directorySearch.toLowerCase())).map(candidate => (
+                              <article className="candidate-research-card" key={candidate.id}>
+                                <span className="candidate-status">RESEARCH CANDIDATE · NOT VERIFIED</span>
+                                <h3>{candidate.commonName}</h3><em>{candidate.scientificName}</em>
+                                <p>{candidate.summary}</p>
+                                <small><b>Important:</b> {candidate.caution}</small>
+                                <a href={candidate.sourceUrl} target="_blank" rel="noreferrer">Open research source ↗</a>
+                              </article>
+                            ))}
+                          </div>
+                          {CATALOGUE_RESEARCH_CANDIDATES.filter(candidate => candidate.category === 'Crustaceans' && candidate.subcategory === activeDirectoryGroup && (candidate.waterTypes || []).includes(currentWaterType)).length === 0 && <div className="directory-next-level"><h3>Research queue: {activeDirectoryGroup}</h3><p>No crustacean candidate has been linked to this water type and group yet.</p></div>}
+                        </div>
                       ) : (currentCategory.id === 'snails-molluscs' || currentCategory.id === 'molluscs') ? (
                         <div className="candidate-research-section"><div className="fish-directory-heading"><div><h3>{activeDirectoryGroup}</h3><p>Research candidates connected to this catalogue group. Suitability and full care requirements are not yet approved.</p></div><span>{CATALOGUE_RESEARCH_CANDIDATES.filter(candidate => candidate.category === 'Snails and molluscs' && candidate.subcategory === activeDirectoryGroup).length} candidates</span></div><div className="candidate-research-grid">{CATALOGUE_RESEARCH_CANDIDATES.filter(candidate => candidate.category === 'Snails and molluscs' && candidate.subcategory === activeDirectoryGroup && (candidate.commonName + ' ' + candidate.scientificName).toLowerCase().includes(directorySearch.toLowerCase())).map(candidate => <article className="candidate-research-card" key={candidate.id}><span className="candidate-status">RESEARCH CANDIDATE · NOT VERIFIED</span><h3>{candidate.commonName}</h3><em>{candidate.scientificName}</em><p>{candidate.summary}</p><small><b>Important:</b> {candidate.caution}</small><a href={candidate.sourceUrl} target="_blank" rel="noreferrer">Open research source ↗</a></article>)}</div>{CATALOGUE_RESEARCH_CANDIDATES.filter(candidate => candidate.category === 'Snails and molluscs' && candidate.subcategory === activeDirectoryGroup).length === 0 && <div className="directory-next-level"><h3>Research queue: {activeDirectoryGroup}</h3><p>No candidate has been linked to this group yet.</p></div>}</div>
                       ) : currentCategory.id === 'plants' ? (
