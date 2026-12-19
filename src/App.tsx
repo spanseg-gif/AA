@@ -7,7 +7,7 @@ import {
 import {
   CHEMISTRY_TOPICS, CHEMISTRY_DIRECTORY, WATER_TYPE_LABELS,
   WATER_TYPE_CATEGORIES, type WaterType, FISH_PREVIEW_RECORDS,
-  CATALOGUE_RESEARCH_CANDIDATES, FOOD_PRODUCT_PREVIEW, CHEMISTRY_PRODUCT_PREVIEW,
+  CATALOGUE_RESEARCH_CANDIDATES, CHEMISTRY_PRODUCT_PREVIEW,
   type AquariumProductPreview, TREATMENT_GUIDES, FOOD_GUIDES, FEEDING_GUILDS,
   LEARNING_SOURCES, getCatalogueRecords, AQUARIUM_CATALOG,
 } from './data/aquarium-catalog';
@@ -21,6 +21,7 @@ type TankFish = { id: string; name: string; quantity: number; group?: string };
 type Tank = { id: string; name: string; waterType: string; volume: string; length?: string; width?: string; height?: string; fish: TankFish[]; plants?: string; plantEntries?: {id:string;name:string;quantity?:number;notes?:string}[]; equipment?: string; readings?: string; treatments?: string; history?: string; parameters?:Record<string,string> };
 type FaultReport = { id:string; tankName:string; symptom:string; affected:string; started:string; progress:string; changes:string; readings:string; createdAt:string };
 const DEMO_FISH = AQUARIUM_CATALOG.filter(record => record.kind === 'species').map(record => record.commonName);
+const SELECTABLE_CATALOGUE_ORGANISMS = AQUARIUM_CATALOG.filter(record => record.kind === 'species' || record.kind === 'research-candidate').sort((a,b) => a.commonName.localeCompare(b.commonName));
 type Page = 'Home' | 'Fresh Water' | 'Marine Water' | 'Brackish Water' | 'Chemistry' | 'Food' | 'AI Search' | 'My Aquarium' | 'Beginner Tank' | 'Fault Finding' | 'Compatibility Checker';
 const primaryPages: { name: Page; icon: typeof Fish; description: string }[] = [
   { name: 'Fresh Water', icon: Waves, description: 'Explore freshwater fish, crustaceans, snails, plants and other life.' },
@@ -601,7 +602,7 @@ function App() {
                     {tanks.find(t=>t.id===relocationSourceTankId)&&<div><h4>Inhabitants to relocate · {tanks.find(t=>t.id===relocationSourceTankId)?.name}</h4>{(tanks.find(t=>t.id===relocationSourceTankId)?.fish||[]).length?<ul>{(tanks.find(t=>t.id===relocationSourceTankId)?.fish||[]).map(f=><li key={f.id}>{f.quantity} × {f.name} ({f.group||'Fish'})</li>)}</ul>:<p>No inhabitants recorded in the source tank.</p>}<p>Plants: {(tanks.find(t=>t.id===relocationSourceTankId)?.plantEntries||[]).map(p=>p.name).join(', ')||'No structured plants recorded'}</p></div>}
                     {tanks.find(t=>t.id===selectedTankId)&&<div><h4>Existing destination occupants · {tanks.find(t=>t.id===selectedTankId)?.name}</h4>{(tanks.find(t=>t.id===selectedTankId)?.fish||[]).length?<ul>{(tanks.find(t=>t.id===selectedTankId)?.fish||[]).map(f=><li key={f.id}>{f.quantity} × {f.name} ({f.group||'Fish'})</li>)}</ul>:<p>Destination has no recorded inhabitants.</p>}<p>Water type: {tanks.find(t=>t.id===selectedTankId)?.waterType||'not entered'} · Volume: {tanks.find(t=>t.id===selectedTankId)?.volume||'not entered'} L · Dimensions: {tanks.find(t=>t.id===selectedTankId)?.length||'not entered'} × {tanks.find(t=>t.id===selectedTankId)?.width||'not entered'} × {tanks.find(t=>t.id===selectedTankId)?.height||'not entered'} cm.</p></div>}
                   </div>
-                  <div className="species-compare-grid">{compatibilitySpecies.map((species,index)=><label className="species-entry" key={index}><span>{'Species '+(index+1)}</span><input value={species} onChange={event=>{const next=[...compatibilitySpecies];next[index]=event.target.value;setCompatibilitySpecies(next);setCompatibilityMessage('');}} placeholder="Common or scientific name"/></label>)}</div>
+                  <div className="species-compare-grid">{compatibilitySpecies.map((species,index)=><label className="species-entry" key={index}><span>{'Species '+(index+1)}</span><select value={species} onChange={event=>{const next=[...compatibilitySpecies];next[index]=event.target.value;setCompatibilitySpecies(next);setCompatibilityMessage('');}}><option value="">Choose a catalogue organism…</option>{SELECTABLE_CATALOGUE_ORGANISMS.map(record=><option key={record.id} value={record.commonName}>{record.commonName}{record.scientificName?' — '+record.scientificName:''}{record.status==='research-candidate'?' (research candidate)':''}</option>)}</select></label>)}</div>
                   <div className="compare-actions">
                     {compatibilitySpecies.length<4&&<button className="secondary-button" onClick={()=>setCompatibilitySpecies([...compatibilitySpecies,''])}><Plus size={15}/> Add another species</button>}
                     <button className="primary-button" disabled={compatibilitySpecies.filter(x=>x.trim()).length<2} onClick={()=>setCompatibilityMessage('Comparison inputs are ready. Run the on-device evidence check below; AI review is available once a secure server endpoint is configured.')}>Prepare comparison <ChevronRight size={16}/></button>
@@ -609,7 +610,7 @@ function App() {
                   {compatibilityMessage&&<div className="cross-note"><AlertCircle size={17}/>{compatibilityMessage}</div>}
                   <CompatibilityAssessment subjects={compatibilitySubjects} tank={compatibilityTankContext} title={compatibilityCandidate==='__whole_tank__'?'Whole-tank community assessment':compatibilityCandidate?'Proposed addition and current community':'Species and tankmate comparison'}/>
                   <div className="compatibility-checklist"><h3>Factors the completed checker must assess</h3><div className="group-grid">{['Aggression and territory','Fin-nipping and harassment','Predation and prey size','Adult size and tank footprint','Water parameters and salinity','Group size, age and sex','Breeding behaviour','Food and habitat-zone competition','Life stage and individual variation'].map(item=><span className="group-chip static-chip" key={item}>{item}</span>)}</div></div>
-                  <p className="topic-help">A preliminary local evidence check is available below. The research-preview catalogue is incomplete, so unresolved results must be treated as unknown rather than compatible.</p>
+                  <p className="topic-help">A preliminary local evidence check is available below. The central catalogue includes research previews and unverified candidates as well as gaps. Only a confirmed species record with sufficient evidence can support a compatibility conclusion; unresolved results must remain unknown.</p>
                 </div>
               )}
 
