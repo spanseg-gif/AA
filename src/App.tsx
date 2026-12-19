@@ -335,6 +335,7 @@ function App() {
                             <button className="back-button" onClick={() => setShowGuppyStructuredProfile(value => !value)}>{showGuppyStructuredProfile ? 'Hide structured profile' : 'Open structured species profile'}</button>
                           </article>
                           {showGuppyStructuredProfile && <SpeciesProfileDetail profile={GUPPY_PROFILE_PILOT} onBack={() => setShowGuppyStructuredProfile(false)} />}
+                          {selectedCatalogueProfile && selectedCatalogueProfile.identity.canonicalId !== 'poecilia-reticulata' && <SpeciesProfileDetail profile={selectedCatalogueProfile} onBack={() => setSelectedCatalogueProfileId(null)} />}
 
                           <div className="species-card-grid">
                             {FISH_PREVIEW_RECORDS.filter(fish => fish.group === 'Livebearers' && (fish.commonName + ' ' + fish.scientificName + ' ' + (fish.formerNames || []).join(' ')).toLowerCase().includes(directorySearch.toLowerCase())).map(fish => (
