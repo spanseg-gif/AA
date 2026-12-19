@@ -30,7 +30,7 @@ function valueText(value: unknown): ReactNode {
 function FieldView({ label, field }: { label: string; field: FieldRecord }) {
   return <div className={`structured-profile-field field-${field.status}`}>
     <div className="structured-profile-field-heading">
-      <strong>{label}</strong><span className={`profile-field-status status-${field.status}`}>{field.status.replaceAll('-', ' ')}</span>
+      <strong>{label}</strong><span className={`profile-field-status status-${field.status}`}>{field.status.replace(/-/g, ' ')}</span>
     </div>
     {field.status === 'supported' || field.status === 'provisional' ? <>
       <div className="structured-profile-value">{valueText(field.value)}</div>
@@ -43,7 +43,7 @@ function FieldView({ label, field }: { label: string; field: FieldRecord }) {
           {alternative.note && <p>{alternative.note}</p>}
         </div>)}</div>
       {field.resolutionNote && <p>{field.resolutionNote}</p>}
-    </> : <p>{field.status === 'not-applicable' ? field.reason : field.reason || 'Research still required.'}</p>}
+    </> : <p>{'reason' in field ? field.reason || 'Research still required.' : 'Research still required.'}</p>}
   </div>;
 }
 
@@ -73,14 +73,14 @@ export default function SpeciesProfileDetail({ profile, onBack }: { profile: Str
     ['Coral and anemone care', profile.coralOrAnemone],
   ];
   optionalSections.forEach(([title, value]) => {
-    if (value) sections.push([title, value as Record<string, unknown>]);
+    if (value) sections.push([title, value as Record<string, unknown>] as [string, Record<string, unknown>]);
   });
   const allFields = sections.flatMap(([, data]) => Object.values(data).filter(isResearchField));
   const coverage = getProfileCoverage(allFields);
   return <section className="structured-species-profile">
     {onBack && <button className="back-button" onClick={onBack}>← Back to species</button>}
     <header className="structured-profile-header">
-      <span className="candidate-status">{profile.lifecycle.replaceAll('-', ' ').toUpperCase()}</span>
+      <span className="candidate-status">{profile.lifecycle.replace(/-/g, ' ').toUpperCase()}</span>
       <h2>{profile.identity.commonName}</h2>
       {profile.identity.acceptedScientificName && <em>{profile.identity.acceptedScientificName}</em>}
       {profile.identity.identificationNotes && <p>{profile.identity.identificationNotes}</p>}
@@ -90,7 +90,7 @@ export default function SpeciesProfileDetail({ profile, onBack }: { profile: Str
     <details className="structured-profile-section">
       <summary>Images and image rights <span>{profile.images.length} records</span></summary>
       {profile.images.map((image, index) => <div className="structured-profile-field" key={index}>
-        <strong>{image.status.replaceAll('-', ' ')}</strong>
+        <strong>{image.status.replace(/-/g, ' ')}</strong>
         <p>{image.placeholderLabel || 'Image record'}</p>
         {image.url && <a href={image.url} target="_blank" rel="noreferrer">View image</a>}
         {image.licenceName && <p>Licence: {image.licenceName}</p>}
