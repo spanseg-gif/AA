@@ -862,6 +862,7 @@ A final source-code audit found 12 canonical records already present in `src/dat
 | 12 | `za-marine-strombus-mutabilis` | Forum-listed Strombus mutabilis | Maculastrombus mutabilis | 13 |
 
 ## Detailed research dossiers
+- [Transformation batch 001 — original breeding and research dossier](batch-001.md): all 20 records now have in-app research summaries; full care, breeding, legal, image and review gates remain incomplete.
 - [Cross-batch backfill — 32 previously unmapped catalogue records](profiles/cross-batch-backfill-32.md): research summaries and source records now connected to existing in-app profiles.
 
 - [Transformation batch 002 — researched profile content](profiles/batch-002.md): 20 entries researched; researched notes and source records are connected to the corresponding in-app profiles. Remaining structured field gaps stay marked unknown.
