@@ -1,3 +1,4 @@
+import { RESEARCHED_ORGANISM_NOTES } from './researched-organism-notes';
 import type { CanonicalCatalogueRecord } from './aquarium-catalog';
 import type { StructuredSpeciesProfile, ResearchField } from '../domain/species-profile';
 
@@ -19,6 +20,7 @@ export function buildUnknownOrganismProfile(record: CanonicalCatalogueRecord): S
   const organismGroup = group.includes('plant') ? 'plant' : group.includes('snail') ? 'snail' : group.includes('crustacean') ? 'crustacean' : group.includes('coral') ? 'coral' : group.includes('anemone') ? 'anemone' : 'fish';
   const source = record.sourceRecord as {sourceUrl?:string; evidenceUrl?:string; references?:string[]; reviewedOn?:string};
   const urls = [...new Set([source.sourceUrl,source.evidenceUrl,...(source.references||[]),record.evidenceUrl].filter((url):url is string=>Boolean(url)))];
+  const researched = RESEARCHED_ORGANISM_NOTES[record.id];
   return {
     identity: { canonicalId:record.id, commonName:record.commonName, acceptedScientificName:record.scientificName, synonyms:[...record.aliases], organismGroup, identificationNotes:'Accepted taxonomy, synonymy, locality/morph identity and diagnostic features require follow-up review.' },
     lifecycle:'research-in-progress',
@@ -33,7 +35,6 @@ export function buildUnknownOrganismProfile(record: CanonicalCatalogueRecord): S
     ...(organismGroup==='snail'?{snailOrMollusc:fields(MOLLUSC) as StructuredSpeciesProfile['snailOrMollusc']}:{}),
     ...(['coral','anemone'].includes(organismGroup)?{coralOrAnemone:fields(CNIDARIAN) as StructuredSpeciesProfile['coralOrAnemone']}:{}),
     images:[{identityConfidence:'unverified',status:'placeholder',placeholderLabel:'Species-verified image and reuse licence unknown — follow-up required.'}],
-    evidence:urls.map((url,index)=>({id:`${record.id}-source-${index+1}`,title:`${record.commonName} — catalogue research lead`,publisher:'Catalogue research record',url,accessedAt:source.reviewedOn||'2026-12-19',sourceType:'other',supports:['Discovery and follow-up research only; not mapped to individual profile fields.'],limitations:'Do not treat this source list as evidence for every care, compatibility, breeding, legal or conservation field.'})),
     unresolvedQuestions:[
       'Confirm accepted taxonomy, synonyms, trade names, locality forms and identification.',
       'Research natural range, habitat and ecology.',
