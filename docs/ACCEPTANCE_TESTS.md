@@ -184,3 +184,17 @@ For each execution record: date, commit SHA, environment/browser/device, steps, 
 - [ ] Existing plant entries saved before this update remain visible and editable/removable.
 - [ ] Plant compatibility actions pass the catalogue ID when one exists; free-text entries remain explicitly unmatched.
 - [ ] Plant entries remain local to the device/browser and are not sent to AI without explicit consent.
+
+
+## My Aquarium and compatibility follow-up — 19 December 2026
+
+- [ ] Open My Aquarium on a narrow mobile viewport and confirm the “Check whole community” action is fully visible, wraps cleanly and does not create horizontal overflow.
+- [ ] Search inhabitants for “corydoras”; every catalogue entry matching common name, scientific name or alias is shown, with common name primary and scientific name smaller.
+- [ ] Search by a scientific name and a known alias; verify the same canonical catalogue record is selected, not a duplicate.
+- [ ] Select a research candidate; it remains clearly labelled and is not presented as verified stocking advice.
+- [ ] Add an inhabitant already present; quantity increases instead of creating a duplicate row.
+- [ ] Open whole-community compatibility from a tank; verify the selected tank name, all recorded inhabitants, plants and entered readings are included.
+- [ ] Confirm the Compatibility Checker no longer displays the tank-to-tank/emergency transfer panel.
+- [ ] Confirm local evidence results appear automatically and unmatched organisms are explicitly reported as unresolved.
+- [ ] Verify that no compatibility result claims safety when species evidence is missing.
+- [ ] Mobile and desktop browser/device QA remains required after the PR is merged and deployed.
