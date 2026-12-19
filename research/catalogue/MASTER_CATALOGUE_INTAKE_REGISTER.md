@@ -213,3 +213,14 @@ The source registers contain candidate names and some first-pass lookups, but th
 - Genus-only *Periophthalmus sp* and *Protomelas sp* were flagged and not added.
 - Batch details and evidence references: `research/catalogue/supplier/verified-lookup-batch-19.md`.
 - New records remain CatalogueEntry research candidates; none are automatically completed or published FishProfiles.
+
+
+## Supplier lookup Batch 20 — 19 December 2026
+
+- Source order continues immediately after *Pseudomugil gertrudae* in the Aqua Marindo/QPS exact-label comparison.
+- Twenty consecutive labels reviewed; fifteen new CatalogueEntry research candidates created immediately in Base44.
+- Existing *Pseudomugil gertrudae* record reused.
+- Conservation-flagged *Pseudomugil paskai* (Critically Endangered), *Dawkinsia arulius* (Endangered) and *Pethia nigrofasciata* (Vulnerable) held out of new app creation; genus-only *Rineloricaria sp* also held out.
+- *Pseudotropheus acei* recorded as an unresolved trade identity, not a formally described species.
+- Batch details and evidence references: `research/catalogue/supplier/verified-lookup-batch-20.md`.
+- New records remain CatalogueEntry research candidates; none are automatically completed or published FishProfiles.
