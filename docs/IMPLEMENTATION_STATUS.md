@@ -532,7 +532,7 @@ Limitations and verification still required:
 ## 19 December 2026 — Fish catalogue visibility gate
 
 - The fish research intake in `src/data/catalogue-research.ts` contains candidate records, not completed/published species profiles. The canonical catalogue currently reports `completedProfiles: 0`.
-- Updated `src/App.tsx` so fish research candidates are hidden from public fish directory listings and from My Aquarium's selectable organism list. Existing seven fish preview records remain visible with their explicit “research preview — not yet published” status; they are not represented as completed profiles.
+- Updated `src/App.tsx` so all unpublished fish records—including the seven research previews and all research candidates—are hidden from public fish directory listings and My Aquarium's selectable organism list. Other organism categories retain their existing preview visibility rules. The catalogue status type now includes an explicit `published` state; only fish records promoted to that state can appear publicly or be selected for a tank.
 - Other organism categories retain their existing preview visibility rules; this change is limited to Fish.
 - A fish candidate must be promoted only after the research and publication gates in `docs/RESEARCH_STANDARDS.md` are met. Completed species should be made visible progressively, batch by batch; unresolved entries remain hidden.
 - This is a source-code change only. GitHub Actions, deployed preview, browser/device behaviour and end-to-end My Aquarium selection still require verification. Do not claim live deployment until those checks pass.
