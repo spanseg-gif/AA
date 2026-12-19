@@ -493,3 +493,20 @@ Limitations and verification still required:
 
 
 - **Batch 8–12 type-check correction (2026-12-19):** the first build exposed a narrow batch-number union in the `makePlant` factory. Both the record type and factory parameter now include batches 1–12. A fresh build after this correction is still required; do not treat the earlier failed run as a successful validation.
+
+
+### Plant batches 13–17 — 2026-12-19
+
+- Batch 13: 20 sword and rosette plant research candidates.
+- Batch 14: 20 aquatic grass-like plants and quillwort research candidates.
+- Batch 15: 20 additional stem-plant research candidates.
+- Batch 16: 20 aquatic ferns and fern-ally research candidates.
+- Batch 17: 20 other submerged, floating and marginal plant research candidates.
+- Each batch is maintained as its own array (`FRESHWATER_PLANT_BATCH_13` through `_17`) and integrated into the canonical plant catalogue.
+- 100 new IDs were checked against the existing 240 records and against one another: no collisions or duplicates.
+- Total plant catalogue inventory: 17 batches × 20 = 340 research records. These are not completed care profiles and must not be treated as proof of aquarium suitability.
+- Precautionary legal/biosecurity holds are assigned to candidates needing South African NEMBA, invasive-risk, provenance or trade checks. The holds are not legal determinations or availability recommendations.
+- New entries use Kew Plants of the World Online as a taxonomic starting point only. Species-level accepted-name, aquatic growth-form, care, image and South African legal research remains outstanding.
+- New image status: not cleared; no new image is approved for display.
+
+- Canonical catalogue now imports batches 1–17. A fresh build and preview/deployment validation are required for these additions.
