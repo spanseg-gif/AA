@@ -343,6 +343,7 @@ export const CHEMISTRY_TOPICS = AQUARIUM_CATALOG.filter(record => record.kind ==
 export const CATALOGUE_COUNTS = {
   speciesPreviews: speciesRecords.length,
   completedProfiles: 0,
+  organismProfileShells: speciesRecords.length + researchRecords.length + plantRecords.length,
   researchCandidates: researchRecords.length,
   plantPreviews: plantRecords.filter(record => record.status === 'research-preview').length,
   plantLegalReview: plantRecords.filter(record => record.status === 'legal-review').length,
