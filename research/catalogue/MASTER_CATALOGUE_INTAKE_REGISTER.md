@@ -412,3 +412,12 @@ Base44 integration access is now active. A live query on 19 December 2026 return
 - Thirteen L-number, trade-strain or conservation-flagged pleco labels held out of confirmed species creation, including Near Threatened L034 and L201.
 - Batch details and evidence references: `research/catalogue/fish/verified-fishprofile-inventory-batch-06.md`.
 - The live Base44 FishProfile inventory stream is now 114/114 reviewed. This does not complete the wider ~520-entry master intake or 466-name Aqua Marindo/QPS source list.
+
+## Aqua Marindo/QPS supplier lookup Batch 17 — 19 December 2026
+
+- Twenty consecutive labels after *Moenkhausia costae* reviewed.
+- One new CatalogueEntry created: *Neripteron auriculatum* (Batman/Winged Nerite), retaining *Neritina auriculata* as a prior combination.
+- Sixteen existing canonical records reused/enriched, including *Moenkhausia pittieri*, *Bario sanctaefilomenae*, the Nandopsis and Neolamprologus candidates, nerites, pencilfish and *Neocaridina davidi*.
+- Three labels held out: *Mormyrus longirostris* (large specialist species), *Mugilogobius rexi* (Near Threatened) and Myleus Blackberry (unresolved trade form).
+- *Neocaridina heteropoda* linked to *N. davidi* as a synonym; *Nentina pulligera* corrected to *Neritina pulligera*.
+- Batch details and evidence references: `research/catalogue/supplier/verified-lookup-batch-17.md`.
