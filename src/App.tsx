@@ -135,7 +135,7 @@ function App() {
     [categories, search],
   );
   const plantWaterType = currentWaterType === 'Brackish' ? 'Brackish' : 'Freshwater';
-  const visiblePlantPreviewRecords = useMemo(() => PLANT_PREVIEW_RECORDS.filter(record => !PLANT_LEGAL_REVIEW_RECORDS.some(flagged => flagged.id === record.id) && record.waterTypes.includes(plantWaterType)), [plantWaterType]);
+  const visiblePlantPreviewRecords = useMemo(() => PLANT_PREVIEW_RECORDS.filter(record => record.waterTypes.includes(plantWaterType)), [plantWaterType]);
   const visiblePlantLegalReviewRecords = useMemo(() => PLANT_LEGAL_REVIEW_RECORDS.filter(record => record.waterTypes.includes(plantWaterType)), [plantWaterType]);
   const filteredSubcategories = useMemo(() => {
     if (!currentCategory) return [];
@@ -403,7 +403,7 @@ function App() {
                            <div className="candidate-research-grid">
                              {visiblePlantPreviewRecords.filter(plant => plant.subcategory === activeDirectoryGroup && (plant.commonName + ' ' + plant.scientificName + ' ' + plant.aliases.join(' ')).toLowerCase().includes(directorySearch.toLowerCase())).map(plant => (
                                <article className="candidate-research-card" key={plant.id}>
-                                 <span className="candidate-status">RESEARCH PREVIEW · NOT A COMPLETED PROFILE</span>
+                                 <span className="candidate-status">{plant.regulatoryFlag || /HIGH-PRIORITY|PRECAUTIONARY|CONSERVATION HOLD/i.test(plant.southAfricaRegulatoryReview) ? "LEGAL / BIOSECURITY REVIEW — HOLD" : "RESEARCH PREVIEW · NOT A COMPLETED PROFILE"}</span>
                                  <h3>{plant.commonName}</h3><em>{plant.scientificName}</em>
                                  <p>{plant.summary}</p>
                                  <small><b>Growth form:</b> {plant.care.growthForm} · <b>Placement:</b> {plant.care.placement}</small>
