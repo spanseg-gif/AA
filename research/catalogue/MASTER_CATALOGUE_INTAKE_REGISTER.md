@@ -148,7 +148,7 @@ Classify each organism into environmental views only when suitability is support
 
 ## Current limitation
 
-Base44 integration access is now active. A live query on 19 December 2026 returned 114 FishProfile records, all drafts. The first 80 rows have been reconciled in `research/catalogue/fish/verified-fishprofile-inventory-batch-01.md`, `research/catalogue/fish/verified-fishprofile-inventory-batch-02.md`, `research/catalogue/fish/verified-fishprofile-inventory-batch-03.md` and `research/catalogue/fish/verified-fishprofile-inventory-batch-04.md`; 34 rows remain. This is a separate reconciliation stream from the 466 Aqua Marindo/QPS printed-name labels, AZOO supplier intake and recovered supplier candidates. Do not combine counts as unique species until duplicates, synonyms, morphs and unresolved trade labels are reconciled.
+Base44 integration access is now active. A live query on 19 December 2026 returned 114 FishProfile records, all drafts. The first 100 rows have been reconciled in `research/catalogue/fish/verified-fishprofile-inventory-batch-01.md` through `research/catalogue/fish/verified-fishprofile-inventory-batch-05.md`; 14 rows remain. This is a separate reconciliation stream from the 466 Aqua Marindo/QPS printed-name labels, AZOO supplier intake and recovered supplier candidates. Do not combine counts as unique species until duplicates, synonyms, morphs and unresolved trade labels are reconciled.
 
 
 
@@ -395,3 +395,12 @@ Base44 integration access is now active. A live query on 19 December 2026 return
 - Five ambiguous/conservation-flagged labels held out: Paskai Rainbowfish, Denison Barb, Emerald Rasbora, Red Pencilfish and Rummy-nose Tetra.
 - Batch details and evidence references: `research/catalogue/fish/verified-fishprofile-inventory-batch-04.md`.
 - First 80 of 114 existing FishProfiles reconciled; 34 remain. All remain drafts.
+
+## Existing FishProfile inventory Batch 5 — 19 December 2026
+
+- Rows 81–100 reviewed.
+- Twelve new CatalogueEntry candidates created: *Annamia normani*, *Sturisoma panamense*, *Rineloricaria parva*, *Hemiodontichthys acipenserinus*, *Kryptopterus vitreolus*, *Chaca chaca*, *Akysis prashadi*, *Osteogaster aenea*, *Hoplisoma sterbai*, *Hoplisoma adolfoi*, *Aspidoras raimundi* and *Gastrodermus pygmaeus*.
+- Three existing canonical records reused/linked: *Chromobotia macracanthus*, *Megalechis thoracata* and *Hoplisoma panda*.
+- Five unresolved labels/codes held out: generic Hillstream Loach, Gold Laser CW010, Three-line/Julii Corydoras, Aspidoras C052 and Common Bristlenose.
+- Batch details and evidence references: `research/catalogue/fish/verified-fishprofile-inventory-batch-05.md`.
+- First 100 of 114 existing FishProfiles reconciled; 14 remain. All remain drafts.
