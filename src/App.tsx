@@ -13,6 +13,8 @@ import {
 } from './data/aquarium-catalog';
 import MyAquarium from './components/MyAquarium';
 import CompatibilityAssessment from './components/CompatibilityAssessment';
+import SpeciesProfileDetail from './components/SpeciesProfileDetail';
+import { GUPPY_PROFILE_PILOT } from './data/species-profile-pilots/poecilia-reticulata';
 import { useAuth } from './auth/AuthContext';
 import AuthPanel from './components/AuthPanel';
 import { supabase } from './auth/supabase';
@@ -81,6 +83,7 @@ function App() {
   const [selectedCategory, setSelectedCategory] = useState<string | null>(null);
   const [selectedSubcategory, setSelectedSubcategory] = useState<string | null>(null);
   const [selectedGroup, setSelectedGroup] = useState<string | null>(null);
+  const [showGuppyStructuredProfile, setShowGuppyStructuredProfile] = useState(false);
   const [compatibilitySpecies, setCompatibilitySpecies] = useState(['', '']);
   const [compatibilityMessage, setCompatibilityMessage] = useState('');
   const [compatibilityCandidate, setCompatibilityCandidate] = useState('');
@@ -321,6 +324,14 @@ function App() {
                       ) : currentCategory.id === 'fish' && selectedSubcategory === 'Livebearers' ? (
                         <div className="livebearer-directory">
                           <div className="fish-directory-heading"><div><h3>Livebearers</h3><p>Each livebearer is listed separately so species and trade groups are easy to find.</p></div><span>Group directory</span></div>
+                          <article className="candidate-research-card structured-profile-pilot-card">
+                            <span className="candidate-status">STRUCTURED PROFILE PILOT · RESEARCH IN PROGRESS</span>
+                            <h3>Guppy</h3><em>Poecilia reticulata</em>
+                            <p>Open the first structured species dossier, including water requirements, feeding, behaviour and detailed livebearing behaviour.</p>
+                            <button className="back-button" onClick={() => setShowGuppyStructuredProfile(value => !value)}>{showGuppyStructuredProfile ? 'Hide structured profile' : 'Open structured species profile'}</button>
+                          </article>
+                          {showGuppyStructuredProfile && <SpeciesProfileDetail profile={GUPPY_PROFILE_PILOT} onBack={() => setShowGuppyStructuredProfile(false)} />}
+
                           <div className="species-card-grid">
                             {FISH_PREVIEW_RECORDS.filter(fish => fish.group === 'Livebearers' && (fish.commonName + ' ' + fish.scientificName + ' ' + (fish.formerNames || []).join(' ')).toLowerCase().includes(directorySearch.toLowerCase())).map(fish => (
                               <article className="species-visual-card" key={fish.id}>
