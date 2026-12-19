@@ -192,3 +192,13 @@ The source registers contain candidate names and some first-pass lookups, but th
 - *Myleus blackberry* retained as an unresolved trade-name record, not asserted as a verified species or pedigree.
 - Batch details and evidence references: `research/catalogue/supplier/verified-lookup-batch-17.md`.
 - New records remain CatalogueEntry research candidates; none are automatically completed or published FishProfiles.
+
+
+## Supplier lookup Batch 18 — 19 December 2026
+
+- Source order continues immediately after *Neritina auriculata* in the Aqua Marindo/QPS exact-label comparison.
+- Twenty consecutive labels reviewed; seven new CatalogueEntry research candidates created immediately in Base44.
+- Two existing records reused: *Neritina natalensis* and *Osphronemus septemfasciatus* (the latter flagged for its 50 cm SL adult size; no duplicate created).
+- Held out from new app creation: unresolved *Neritina juttingae*, genus-only *Panaqolus sp* and *Parosphromenus sp*, giant *Pangasianodon hypophthalmus* under supplier synonym *Pangasius sutchi*, and threatened/critically threatened *Paretroplus menarambo* and six *Parosphromenus* species.
+- Batch details and evidence references: `research/catalogue/supplier/verified-lookup-batch-18.md`.
+- New records remain CatalogueEntry research candidates; none are automatically completed or published FishProfiles.
