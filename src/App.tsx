@@ -290,7 +290,7 @@ function App() {
                       <div className="group-dashboard">
                         {filteredSubcategories.map((item, index) => (
                           <button className="dashboard-tile" key={item} onClick={() => { setSelectedSubcategory(item); setSelectedGroup(null); setDirectorySearch(''); }}>
-                            <span className="dashboard-number">{String(index + 1).padStart(2, '0')}</span><span><strong>{item}</strong><small>{currentCategory.id === 'plants' ? `${visiblePlantPreviewRecords.filter(record => record.subcategory === item).length} previews · ${visiblePlantLegalReviewRecords.filter(record => record.subcategory === item).length} on review` : (currentCategory.id === 'snails-molluscs' || currentCategory.id === 'molluscs') ? `${CATALOGUE_RESEARCH_CANDIDATES.filter(record => record.category === 'Snails and molluscs' && record.subcategory === item).length} research candidates` : 'Open this group'}</small></span><ChevronRight size={17} />
+                            <span className="dashboard-number">{String(index + 1).padStart(2, '0')}</span><span><strong>{item}</strong><small>{currentCategory.id === 'plants' ? `${visiblePlantPreviewRecords.filter(record => record.subcategory === item).length} entries · ${visiblePlantLegalReviewRecords.filter(record => record.subcategory === item).length} on legal/biosecurity review` : (currentCategory.id === 'snails-molluscs' || currentCategory.id === 'molluscs') ? `${CATALOGUE_RESEARCH_CANDIDATES.filter(record => record.category === 'Snails and molluscs' && record.subcategory === item).length} research candidates` : 'Open this group'}</small></span><ChevronRight size={17} />
                           </button>
                         ))}
                       </div>
@@ -375,11 +375,11 @@ function App() {
                         </div>
                       ) : currentCategory.id === 'plants' ? (
                          <div className="candidate-research-section">
-                           <div className="fish-directory-heading"><div><h3>{activeDirectoryGroup}</h3><p>Plant research previews are discoverable here, but they are not completed care profiles or planting recommendations.</p></div><span>{visiblePlantPreviewRecords.filter(plant => plant.subcategory === activeDirectoryGroup).length} previews</span></div>
+                           <div className="fish-directory-heading"><div><h3>{activeDirectoryGroup}</h3><p>All catalogue entries are shown here, including incomplete research records and entries awaiting legal or biosecurity review. They are not automatically care recommendations.</p></div><span>{visiblePlantPreviewRecords.filter(plant => plant.subcategory === activeDirectoryGroup).length} entries</span></div>
                            <div className="candidate-research-grid">
                              {PLANT_PREVIEW_RECORDS.filter(plant => plant.subcategory === activeDirectoryGroup && (plant.commonName + ' ' + plant.scientificName + ' ' + plant.aliases.join(' ')).toLowerCase().includes(directorySearch.toLowerCase())).map(plant => (
                                <article className="candidate-research-card" key={plant.id}>
-                                 <span className="candidate-status">RESEARCH PREVIEW · NOT A COMPLETED PROFILE</span>
+                                 <span className="candidate-status">{PLANT_LEGAL_REVIEW_RECORDS.some(record => record.id === plant.id) ? 'LEGAL / BIOSECURITY REVIEW · NOT CLEARED' : 'RESEARCH PREVIEW · NOT A COMPLETED PROFILE'}</span>
                                  <h3>{plant.commonName}</h3><em>{plant.scientificName}</em>
                                  <p>{plant.summary}</p>
                                  <small><b>Growth form:</b> {plant.care.growthForm} · <b>Placement:</b> {plant.care.placement}</small>
@@ -388,8 +388,8 @@ function App() {
                                </article>
                              ))}
                            </div>
-                           {visiblePlantPreviewRecords.filter(plant => plant.subcategory === activeDirectoryGroup).length === 0 && <div className="directory-next-level"><h3>Research queue: {activeDirectoryGroup}</h3><p>No public plant research preview is currently linked to this group. Records under legal or biosecurity review are withheld from this directory.</p></div>}
-                           {visiblePlantLegalReviewRecords.filter(plant => plant.subcategory === activeDirectoryGroup).length > 0 && <div className="cross-note"><AlertCircle size={16}/> {visiblePlantLegalReviewRecords.filter(plant => plant.subcategory === activeDirectoryGroup).length} record(s) in this group are withheld pending legal and biosecurity review.</div>}
+                           {visiblePlantPreviewRecords.filter(plant => plant.subcategory === activeDirectoryGroup).length === 0 && <div className="directory-next-level"><h3>No entries yet: {activeDirectoryGroup}</h3><p>No plant catalogue entries are currently assigned to this group.</p></div>}
+                           {visiblePlantLegalReviewRecords.filter(plant => plant.subcategory === activeDirectoryGroup).length > 0 && <div className="cross-note"><AlertCircle size={16}/> {visiblePlantLegalReviewRecords.filter(plant => plant.subcategory === activeDirectoryGroup).length} record(s) in this group are visible but flagged for legal and biosecurity review. Do not treat them as cleared for trade, import, possession or release.</div>}
                            <div className="cross-note"><AlertCircle size={16}/> Plant names and growth-form notes are research leads only. Confirm accepted taxonomy, fully aquatic growth, aquarium husbandry, provenance and South African legal status before publication or use.</div>
                          </div>
                        ) : currentCategory.id === 'plants-algae' ? (
