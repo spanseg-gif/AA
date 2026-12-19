@@ -26,6 +26,8 @@ export type PlantCatalogueRecord = {
   evidenceUrl: string;
   evidenceLabel: string;
   evidenceLevel: 'Moderate' | 'Limited';
+  researchSummary?: string[];
+  researchReferences?: { title: string; publisher: string; url: string; supports: string[]; limitations?: string }[];
   imageStatus: 'Not cleared — no image displayed';
   regulatoryFlag?: string;
   southAfricaRegulatoryReview: string;
