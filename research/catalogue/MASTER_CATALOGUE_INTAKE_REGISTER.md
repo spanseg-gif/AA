@@ -614,3 +614,13 @@ Base44 integration access is now active. A live query on 19 December 2026 return
 - Electric Blue Acara linked to *Andinoacara pulcher* as a needs-review captive-bred trade strain; Electric Blue and German Blue Ram drafts linked to *Mikrogeophagus ramirezi*.
 - All 20 FishProfile records remain drafts; none published.
 - Batch details and evidence references: `research/catalogue/supplier/verified-lookup-batch-34.md`.
+
+## Recovered FishProfile research Batch 35 — 19 December 2026
+
+- Next 20 existing FishProfile drafts after Freshwater Angelfish reviewed and updated.
+- Fifteen existing CatalogueEntry records enriched, including Threadfin and Red-tailed Rainbowfish, Cherry/Rosy Barbs, Chela dadiburjori, Celestial Pearl Danio, Scissortail Rasbora, Glass Bloodfin/Congo/X-ray/Ember Tetras, Spotted Eel-Loach, Horseface Loach and Redtail Loach.
+- Five labels held out: undescribed Paskai Rainbowfish, Endangered Denison Barb, ambiguous Emerald Rasbora, Red Pencilfish and Rummy-nose Tetra.
+- *Melanotaenia lacustris* confirmed Endangered and retained as an internal exclusion only.
+- Duplicate *Acantopsis dialuzona* and *Yasuhikotakia modesta* records merged into canonical entries; duplicates marked excluded.
+- No new species CatalogueEntry records created; all 20 FishProfile records remain drafts.
+- Batch details and evidence references: `research/catalogue/supplier/verified-lookup-batch-35.md`.
