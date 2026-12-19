@@ -10,27 +10,23 @@
  * Preserve each record's evidence/research status and never infer compatibility
  * or water-type suitability from its category alone.
  */
-import { WATER_TYPE_CATEGORIES, WATER_TYPES, WATER_TYPE_LABELS, CHEMISTRY_TOPICS, CHEMISTRY_DIRECTORY } from '../domain/taxonomy';
-import { FISH_PREVIEW_RECORDS } from './fish-preview';
-import { CATALOGUE_RESEARCH_CANDIDATES } from './catalogue-research';
-import { FOOD_PRODUCT_PREVIEW, CHEMISTRY_PRODUCT_PREVIEW } from './aquarium-products';
-import { TREATMENT_GUIDES, FOOD_GUIDES, FEEDING_GUILDS, LEARNING_SOURCES as SOURCE_LEARNING_SOURCES } from './learning-guides';
+import { WATER_TYPE_CATEGORIES, WATER_TYPES, WATER_TYPE_LABELS, CHEMISTRY_TOPICS as SOURCE_CHEMISTRY_TOPICS, CHEMISTRY_DIRECTORY } from '../domain/taxonomy';
+import { FISH_PREVIEW_RECORDS as SOURCE_FISH_PREVIEW_RECORDS, type FishPreviewRecord } from './fish-preview';
+import { CATALOGUE_RESEARCH_CANDIDATES as SOURCE_RESEARCH_CANDIDATES, type CatalogueResearchCandidate } from './catalogue-research';
+import { FOOD_PRODUCT_PREVIEW as SOURCE_FOOD_PRODUCTS, CHEMISTRY_PRODUCT_PREVIEW as SOURCE_CHEMISTRY_PRODUCTS, type AquariumProductPreview } from './aquarium-products';
+import { TREATMENT_GUIDES as SOURCE_TREATMENT_GUIDES, FOOD_GUIDES as SOURCE_FOOD_GUIDES, FEEDING_GUILDS as SOURCE_FEEDING_GUILDS, LEARNING_SOURCES as SOURCE_LEARNING_SOURCES, type TreatmentGuide, type FoodGuide } from './learning-guides';
 
 export { WATER_TYPE_CATEGORIES, WATER_TYPES, WATER_TYPE_LABELS, CHEMISTRY_TOPICS, CHEMISTRY_DIRECTORY };
-export { FISH_PREVIEW_RECORDS, CATALOGUE_RESEARCH_CANDIDATES, FOOD_PRODUCT_PREVIEW, CHEMISTRY_PRODUCT_PREVIEW, TREATMENT_GUIDES, FOOD_GUIDES, FEEDING_GUILDS };
-export const LEARNING_SOURCES = SOURCE_LEARNING_SOURCES.filter(source => !/birdshaven\.co\.za|brackenfellpets\.co\.za/i.test(source.url));
 export type { WaterType } from '../domain/taxonomy';
-export type { FishPreviewRecord } from './fish-preview';
-export type { CatalogueResearchCandidate } from './catalogue-research';
-export type { AquariumProductPreview } from './aquarium-products';
+export type { FishPreviewRecord, CatalogueResearchCandidate, AquariumProductPreview, TreatmentGuide, FoodGuide };
 
-export type CatalogueRecordKind = 'species' | 'research-candidate' | 'food-product' | 'chemistry-product' | 'food-guide' | 'treatment-guide' | 'chemistry-topic';
+export type CatalogueRecordKind = 'species' | 'research-candidate' | 'food-product' | 'chemistry-product' | 'food-guide' | 'treatment-guide' | 'chemistry-topic' | 'feeding-guild' | 'educational-source';
 export type CatalogueReviewStatus = 'research-preview' | 'research-candidate' | 'educational-guide' | 'product-reference';
 
 export interface CanonicalCatalogueRecord {
   id: string;
   kind: CatalogueRecordKind;
-  domain: 'Organisms' | 'Food' | 'Chemistry';
+  domain: 'Organisms' | 'Food' | 'Chemistry' | 'Reference';
   categoryId: string;
   parentCategoryId?: string;
   mainCategory: string;
@@ -68,7 +64,7 @@ const chemistrySubcategoryById: Record<string, { label: string; id: string; pare
   'tetra-contraick': { label: 'Parasite treatments', id: 'parasites', parent: 'fish-health', parentLabel: 'Fish Health Treatments' },
 };
 
-const speciesRecords: CanonicalCatalogueRecord[] = FISH_PREVIEW_RECORDS.map(record => ({
+const speciesRecords: CanonicalCatalogueRecord[] = SOURCE_FISH_PREVIEW_RECORDS.map(record => ({
   id: record.id,
   kind: 'species',
   domain: 'Organisms',
@@ -91,7 +87,7 @@ const speciesRecords: CanonicalCatalogueRecord[] = FISH_PREVIEW_RECORDS.map(reco
 }));
 
 const existingSpeciesIds = new Set(speciesRecords.map(record => record.id));
-const researchRecords: CanonicalCatalogueRecord[] = CATALOGUE_RESEARCH_CANDIDATES
+const researchRecords: CanonicalCatalogueRecord[] = SOURCE_RESEARCH_CANDIDATES
   .filter(record => !existingSpeciesIds.has(record.id))
   .map(record => ({
     id: record.id,
@@ -111,7 +107,7 @@ const researchRecords: CanonicalCatalogueRecord[] = CATALOGUE_RESEARCH_CANDIDATE
     sourceRecord: record,
   }));
 
-const foodRecords: CanonicalCatalogueRecord[] = FOOD_PRODUCT_PREVIEW.map(record => {
+const foodRecords: CanonicalCatalogueRecord[] = SOURCE_FOOD_PRODUCTS.map(record => {
   const placement = foodSubcategoryById[record.id];
   return {
     id: record.id,
@@ -133,7 +129,7 @@ const foodRecords: CanonicalCatalogueRecord[] = FOOD_PRODUCT_PREVIEW.map(record 
   };
 });
 
-const chemistryRecords: CanonicalCatalogueRecord[] = CHEMISTRY_PRODUCT_PREVIEW.map(record => {
+const chemistryRecords: CanonicalCatalogueRecord[] = SOURCE_CHEMISTRY_PRODUCTS.map(record => {
   const placement = chemistrySubcategoryById[record.id];
   return {
     id: record.id,
@@ -157,7 +153,7 @@ const chemistryRecords: CanonicalCatalogueRecord[] = CHEMISTRY_PRODUCT_PREVIEW.m
   };
 });
 
-const foodGuideRecords: CanonicalCatalogueRecord[] = FOOD_GUIDES.map(record => ({
+const foodGuideRecords: CanonicalCatalogueRecord[] = SOURCE_FOOD_GUIDES.map(record => ({
   id: record.id,
   kind: 'food-guide',
   domain: 'Food',
@@ -181,7 +177,7 @@ const treatmentPlacementById: Record<string, { parent: string; parentLabel: stri
   'ammonia': { parent: 'water-parameters', parentLabel: 'Water Parameters and Testing', subcategory: 'Nitrogen compounds', subcategoryId: 'nitrogen' },
 };
 
-const treatmentGuideRecords: CanonicalCatalogueRecord[] = TREATMENT_GUIDES.map(record => {
+const treatmentGuideRecords: CanonicalCatalogueRecord[] = SOURCE_TREATMENT_GUIDES.map(record => {
   const placement = treatmentPlacementById[record.id];
   return {
     id: record.id,
@@ -217,7 +213,7 @@ const chemistryTopicPlacement: Record<string, { label: string; id: string }> = {
   'Calcium and magnesium': { label: 'Hardness and minerals', id: 'hardness-minerals' },
   'CO₂': { label: 'Oxygen and dissolved gases', id: 'oxygen-gases' },
 };
-const chemistryTopicRecords: CanonicalCatalogueRecord[] = CHEMISTRY_TOPICS.map(topic => {
+const chemistryTopicRecords: CanonicalCatalogueRecord[] = SOURCE_CHEMISTRY_TOPICS.map(topic => {
   const placement = chemistryTopicPlacement[topic] || { label: 'Other water readings', id: 'other-readings' };
   return {
     id: topic.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, ''),
@@ -237,6 +233,40 @@ const chemistryTopicRecords: CanonicalCatalogueRecord[] = CHEMISTRY_TOPICS.map(t
   };
 });
 
+const publicLearningSources = SOURCE_LEARNING_SOURCES.filter(source => !/birdshaven\.co\.za|brackenfellpets\.co\.za/i.test(source.url));
+const feedingGuildRecords: CanonicalCatalogueRecord[] = SOURCE_FEEDING_GUILDS.map(guild => ({
+  id: guild.name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, ''),
+  kind: 'feeding-guild',
+  domain: 'Food',
+  categoryId: 'food',
+  mainCategory: 'Food',
+  subcategory: 'Feeding guilds',
+  subcategoryId: 'feeding-guilds',
+  commonName: guild.name,
+  aliases: [],
+  waterTypes: [],
+  summary: guild.description,
+  status: 'educational-guide',
+  sourceRecord: guild,
+}));
+
+const learningSourceRecords: CanonicalCatalogueRecord[] = publicLearningSources.map(source => ({
+  id: source.label.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, ''),
+  kind: 'educational-source',
+  domain: 'Reference',
+  categoryId: 'learning-sources',
+  mainCategory: 'Learning resources',
+  subcategory: 'Educational sources',
+  subcategoryId: 'educational-sources',
+  commonName: source.label,
+  aliases: [],
+  waterTypes: [],
+  summary: source.label,
+  evidenceUrl: source.url,
+  status: 'educational-guide',
+  sourceRecord: source,
+}));
+
 /** Unified, deduplicated read model used by the app. */
 export const AQUARIUM_CATALOG: CanonicalCatalogueRecord[] = [
   ...speciesRecords,
@@ -246,7 +276,21 @@ export const AQUARIUM_CATALOG: CanonicalCatalogueRecord[] = [
   ...foodGuideRecords,
   ...treatmentGuideRecords,
   ...chemistryTopicRecords,
+  ...feedingGuildRecords,
+  ...learningSourceRecords,
 ];
+
+
+/** Public read collections are derived from the canonical catalogue, never read independently from seed modules. */
+export const FISH_PREVIEW_RECORDS = AQUARIUM_CATALOG.filter(record => record.kind === 'species').map(record => record.sourceRecord as FishPreviewRecord);
+export const CATALOGUE_RESEARCH_CANDIDATES = AQUARIUM_CATALOG.filter(record => record.kind === 'research-candidate').map(record => record.sourceRecord as CatalogueResearchCandidate);
+export const FOOD_PRODUCT_PREVIEW = AQUARIUM_CATALOG.filter(record => record.kind === 'food-product').map(record => record.sourceRecord as AquariumProductPreview);
+export const CHEMISTRY_PRODUCT_PREVIEW = AQUARIUM_CATALOG.filter(record => record.kind === 'chemistry-product').map(record => record.sourceRecord as AquariumProductPreview);
+export const FOOD_GUIDES = AQUARIUM_CATALOG.filter(record => record.kind === 'food-guide').map(record => record.sourceRecord as FoodGuide);
+export const TREATMENT_GUIDES = AQUARIUM_CATALOG.filter(record => record.kind === 'treatment-guide').map(record => record.sourceRecord as TreatmentGuide);
+export const FEEDING_GUILDS = AQUARIUM_CATALOG.filter(record => record.kind === 'feeding-guild').map(record => record.sourceRecord as typeof SOURCE_FEEDING_GUILDS[number]);
+export const LEARNING_SOURCES = AQUARIUM_CATALOG.filter(record => record.kind === 'educational-source').map(record => record.sourceRecord as typeof publicLearningSources[number]);
+export const CHEMISTRY_TOPICS = AQUARIUM_CATALOG.filter(record => record.kind === 'chemistry-topic').map(record => record.commonName);
 
 export const CATALOGUE_COUNTS = {
   speciesProfiles: speciesRecords.length,
@@ -280,5 +324,5 @@ export function getCatalogueRecords(category: string, subcategoryId?: string): C
 export const CATALOGUE_NAVIGATION = {
   waterTypes: WATER_TYPE_CATEGORIES,
   chemistry: CHEMISTRY_DIRECTORY,
-  foodSubcategories: FOOD_GUIDES.map(guide => ({ id: guide.id, label: guide.title })),
+  foodSubcategories: SOURCE_FOOD_GUIDES.map(guide => ({ id: guide.id, label: guide.title })),
 };
