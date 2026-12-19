@@ -167,6 +167,15 @@ Added 20 records: Fanwort (`Cabomba caroliniana`), Parrot’s Feather (`Myriophy
 
 High-priority legal holds were added for `Cabomba caroliniana`, `Myriophyllum aquaticum`, `M. spicatum`, `Lagarosiphon major`, `Egeria densa`, `Elodea nuttallii` and `Crassula helmsii`. SANBI identifies `Cabomba caroliniana` as proposed Category 1a; the current consolidated NEMBA position must still be confirmed. These records are for identification and risk education, not availability or cultivation recommendations. <https://www.sanbi.org/resources/infobases/invasive-alien-plant-alert/cabomba-caroliniana/>
 
+
+### Canonical plant collection rules after Batch 7
+
+- The canonical catalogue contains **140 plant records** across seven separately maintained batches of 20.
+- Batch IDs are unique across the seven arrays; duplicate-ID validation returned none.
+- Records with a high-priority legal/biosecurity flag are assigned canonical status `legal-review`, exposed separately as `PLANT_LEGAL_REVIEW_RECORDS`, and excluded from `PLANT_PREVIEW_RECORDS`.
+- The count of 140 is the total research inventory, not the count of publicly selectable plants and not the count of completed profiles.
+- Four wetland taxa with documented slightly brackish habitat associations are tagged with both Freshwater and Brackish habitat labels. This is habitat metadata only; it does not imply suitability for brackish aquaria or marine salinity.
+
 ### Combined batches 1–7 status
 
 - Seven separately named batch arrays; 20 records each; 140 plant research previews in total.
