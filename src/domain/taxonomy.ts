@@ -29,7 +29,7 @@ export const WATER_TYPE_CATEGORIES: Record<WaterType, OrganismCategory[]> = {
     { id: 'invertebrates', label: 'Other freshwater invertebrates', description: 'Other verified freshwater invertebrates', subcategories: ['Freshwater clams', 'Freshwater mussels', 'Other freshwater invertebrates'] },
   ],
   Brackish: [
-    { id: 'fish', label: 'Fish', description: 'Fish with verified brackish suitability', subcategories: ['Livebearers', 'Gobies', 'Puffers', 'Archerfish', 'Other brackish fish'] },
+    { id: 'fish', label: 'Fish', description: 'Fish with verified brackish suitability', subcategories: ['Livebearers', 'Gobies', 'Mudskippers', 'Puffers', 'Archerfish', 'Scats and monos', 'Other brackish fish'] },
     { id: 'shrimp-crustaceans', label: 'Shrimp and other crustaceans', description: 'Crustaceans with verified brackish tolerance', subcategories: ['Brackish shrimp', 'Crabs', 'Other brackish crustaceans'] },
     { id: 'snails-molluscs', label: 'Snails and molluscs', description: 'Molluscs with verified brackish tolerance', subcategories: ['Brackish nerites', 'Other brackish gastropods', 'Other brackish molluscs'] },
     { id: 'plants', label: 'Suitable plants', description: 'Plants verified for specific brackish conditions', subcategories: ['Brackish-tolerant plants', 'Mangroves and marginal plants', 'Other verified brackish plants'] },
