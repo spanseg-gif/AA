@@ -29,7 +29,7 @@ export type PlantCatalogueRecord = {
   imageStatus: 'Not cleared — no image displayed';
   regulatoryFlag?: string;
   southAfricaRegulatoryReview: string;
-  batch: 1 | 2 | 3 | 4 | 5 | 6 | 7;
+  batch: 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12;
   status: 'Research preview — not yet a completed care profile';
 };
 
