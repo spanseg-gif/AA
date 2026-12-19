@@ -456,3 +456,13 @@ Base44 integration access is now active. A live query on 19 December 2026 return
 - Four existing records marked excluded: *Sphaerichthys selatanensis* (Near Threatened), *S. vaillanti* (Endangered), *Stiphodon semoni* (Australian EPBC Critically Endangered) and *Sundadanio axelrodi* (Vulnerable).
 - Duplicate *Schismatogobius ampluvinculus* research row merged; supplier spelling *S. ampluvincus* retained as an alias.
 - Batch details and evidence references: `research/catalogue/supplier/verified-lookup-batch-21.md`.
+
+## Aqua Marindo/QPS supplier lookup Batch 22 — 19 December 2026
+
+- Twenty consecutive labels after *Symphysodon aequifasciata* reviewed.
+- One new CatalogueEntry created: *Trigonopoma pauciperforatum* (Glowlight/Redstripe Rasbora).
+- Thirteen existing canonical records reused/enriched, including four Synodontis, Tateurndina, Tatia, Thayeria, Thiara, Toxotes, Trichopodus and Trigonostigma.
+- *Tarebia lineata* mapped to *Tarebia granifera* and excluded because it is an invasive alien snail in South Africa (Category 1b).
+- Five other labels held out: Synodontis ‘Alberon’, ‘Irregularis’ hybrid and ‘Valentiana’ trade labels; *Tanichthys albonubes* wild-conservation concern; and Vulnerable *Marosatherina ladigesi*.
+- Duplicate *Trigonopoma pauciperforatum* row merged into the canonical record.
+- Batch details and evidence references: `research/catalogue/supplier/verified-lookup-batch-22.md`.
