@@ -163,3 +163,24 @@ For each execution record: date, commit SHA, environment/browser/device, steps, 
 - [ ] UI explains that clearing browser/app data, uninstalling/resetting or losing the phone may remove local records.
 - [ ] Any future backup/export is explicit, user-initiated and local.
 - [ ] Verify network traffic and storage behaviour on supported mobile devices before marking privacy acceptance tests complete.
+
+
+## Plant and snail directory wiring — 19 December 2026
+- [ ] Fresh Water → Aquatic plants opens all 13 populated plant subcategory groups, including labels introduced in batches 13–17.
+- [ ] Each plant group displays only canonical records assigned to that exact group and supports common-name, scientific-name and alias search.
+- [ ] Plant cards are explicitly labelled research previews, not completed care profiles or planting recommendations.
+- [ ] Records under legal/biosecurity review are excluded from public plant cards and My Aquarium plant selection; a count-only notice may indicate withheld records.
+- [ ] Every displayed plant source link opens its evidence source; no uncleared images are shown.
+- [ ] Fresh Water → Snails and molluscs shows per-group research-candidate counts and does not invent records for empty groups.
+- [ ] The two current freshwater snail/mollusc research candidates appear under their exact subcategories: Clithon corona under Nerite-type snails and Faunus ater under Other freshwater molluscs.
+- [ ] No marine mollusc is misclassified as a freshwater snail.
+- [ ] Search matches common and scientific names in plant and snail groups.
+- [ ] Verify the plant and snail directories on a narrow mobile screen and desktop.
+
+## My Aquarium catalogue-backed plants — 19 December 2026
+- [ ] Plant selector lists canonical plant research-preview records and excludes legal-review records.
+- [ ] Selecting a plant stores its canonical catalogue ID, common name, scientific name and research status.
+- [ ] User can still add an unlisted plant as a private free-text tank note.
+- [ ] Existing plant entries saved before this update remain visible and editable/removable.
+- [ ] Plant compatibility actions pass the catalogue ID when one exists; free-text entries remain explicitly unmatched.
+- [ ] Plant entries remain local to the device/browser and are not sent to AI without explicit consent.
