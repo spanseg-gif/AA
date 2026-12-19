@@ -350,3 +350,12 @@ The source registers contain candidate names and some first-pass lookups, but th
 - This closes the identifiable AZOO sheet intake across Batches 1–3; it does not close the separate recovered supplier lists or the broader species research queue.
 - Batch details and evidence references: `research/catalogue/supplier/verified-azoo-batch-03.md`.
 - Candidate remains needs_review; no FishProfile was published.
+
+## Recovered supplier candidate intake Batch 1 — 19 December 2026
+
+- Twenty recovered candidate labels/groups reviewed: L380/L519 unresolved pleco labels; guppy section; Rock Shrimp; thirteen Neocaridina colour forms; Amano shrimp; Vampire shrimp; Bamboo shrimp.
+- One new CatalogueEntry created for *Poecilia reticulata*, linked to the existing draft Guppy FishProfile; that FishProfile was updated with accepted scientific name, synonyms and sources.
+- Existing *Neocaridina davidi* record updated with thirteen colour/pattern variants; *Atyopsis moluccensis*, *Caridina multidentata* and *Atya gabonensis* records reused. Rock Shrimp and Bamboo Shrimp map to the same *Atyopsis moluccensis* record.
+- L380 *Hypancistrus* sp. and L519 *Ancistrus* sp. held out as unresolved genus-only/L-number identities; no guessed species added.
+- Batch details and evidence references: `research/catalogue/supplier/verified-recovered-supplier-batch-01.md`.
+- The recovered 114-name source remains incomplete; exact missing names must be recovered from original supplier rows or a Base44 export before claiming reconciliation.
