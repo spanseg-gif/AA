@@ -247,3 +247,14 @@ The source registers contain candidate names and some first-pass lookups, but th
 - Supplier spellings/older combinations *Toxotes jaculator*, *Trichogaster leeri* and *Trichogaster trichopterus* were linked to accepted names rather than duplicated.
 - Batch details and evidence references: `research/catalogue/supplier/verified-lookup-batch-22.md`.
 - New records remain CatalogueEntry research candidates; none are automatically completed or published FishProfiles.
+
+
+## Supplier lookup Batch 23 — 19 December 2026
+
+- Source order covers the final thirteen Aqua Marindo-only labels after *Trichopodus pectoralis*, then the first seven QPS-only labels.
+- Twenty labels reviewed; twelve new CatalogueEntry research records created immediately in Base44.
+- *Xiphophorus helleri* and *X. hellerii* merged into one canonical *Xiphophorus hellerii* record with the former spelling linked as an alias.
+- Seven labels held out of new app creation: genus-only *Tropheus sp*, *Tylomelania sp* and *Ancistrus sp*; unresolved *Tylomelania marwoto* and *T. ziemais*; Endangered *Xenotoca eiseni*; and Critically Endangered *Aulonocara maylandi*.
+- *Aulonocara mamelela* retained as an unresolved trade identity only.
+- Batch details and evidence references: `research/catalogue/supplier/verified-lookup-batch-23.md`.
+- New records remain CatalogueEntry research candidates; none are automatically completed or published FishProfiles.
