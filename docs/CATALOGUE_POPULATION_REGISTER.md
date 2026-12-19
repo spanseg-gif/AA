@@ -205,3 +205,18 @@ Continue the freshwater plant inventory in the next batch of approximately 20 di
 - Precautionary legal/biosecurity and conservation holds are mapped to canonical `legal-review` status and excluded from ordinary plant previews. The legal-review filter now recognises both explicit regulatory flags and precautionary/conservation hold language.
 - All 100 new entries retain image status “Not cleared”; no image is authorised for display.
 - Many new entries use Kew Plants of the World Online as a taxonomic starting point only. Aquarium husbandry, accepted names, invasive risk, South African legal status and provenance remain to be researched individually. They must not be treated as complete care profiles.
+
+
+### Plant batches 13–17 — 2026-12-19
+
+- Batch 13: 20 sword and rosette plant research candidates.
+- Batch 14: 20 aquatic grass-like plants and quillwort research candidates.
+- Batch 15: 20 additional stem-plant research candidates.
+- Batch 16: 20 aquatic ferns and fern-ally research candidates.
+- Batch 17: 20 other submerged, floating and marginal plant research candidates.
+- Each batch is maintained as its own array (`FRESHWATER_PLANT_BATCH_13` through `_17`) and integrated into the canonical plant catalogue.
+- 100 new IDs were checked against the existing 240 records and against one another: no collisions or duplicates.
+- Total plant catalogue inventory: 17 batches × 20 = 340 research records. These are not completed care profiles and must not be treated as proof of aquarium suitability.
+- Precautionary legal/biosecurity holds are assigned to candidates needing South African NEMBA, invasive-risk, provenance or trade checks. The holds are not legal determinations or availability recommendations.
+- New entries use Kew Plants of the World Online as a taxonomic starting point only. Species-level accepted-name, aquatic growth-form, care, image and South African legal research remains outstanding.
+- New image status: not cleared; no new image is approved for display.
