@@ -318,7 +318,8 @@ export const LEARNING_SOURCES = AQUARIUM_CATALOG.filter(record => record.kind ==
 export const CHEMISTRY_TOPICS = AQUARIUM_CATALOG.filter(record => record.kind === 'chemistry-topic').map(record => record.commonName);
 
 export const CATALOGUE_COUNTS = {
-  speciesProfiles: speciesRecords.length,
+  speciesPreviews: speciesRecords.length,
+  completedProfiles: 0,
   researchCandidates: researchRecords.length,
   foodProducts: foodRecords.length,
   chemistryProducts: chemistryRecords.length,
