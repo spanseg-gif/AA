@@ -154,7 +154,7 @@ const chemistryRecords: CanonicalCatalogueRecord[] = SOURCE_CHEMISTRY_PRODUCTS.m
 });
 
 const foodGuideRecords: CanonicalCatalogueRecord[] = SOURCE_FOOD_GUIDES.map(record => ({
-  id: record.id,
+  id: `food-guide-${record.id}`,
   kind: 'food-guide',
   domain: 'Food',
   categoryId: 'food',
@@ -180,7 +180,7 @@ const treatmentPlacementById: Record<string, { parent: string; parentLabel: stri
 const treatmentGuideRecords: CanonicalCatalogueRecord[] = SOURCE_TREATMENT_GUIDES.map(record => {
   const placement = treatmentPlacementById[record.id];
   return {
-    id: record.id,
+    id: `treatment-${record.id}`,
     kind: 'treatment-guide',
     domain: 'Chemistry',
     categoryId: 'chemistry',
@@ -216,7 +216,7 @@ const chemistryTopicPlacement: Record<string, { label: string; id: string }> = {
 const chemistryTopicRecords: CanonicalCatalogueRecord[] = SOURCE_CHEMISTRY_TOPICS.map(topic => {
   const placement = chemistryTopicPlacement[topic] || { label: 'Other water readings', id: 'other-readings' };
   return {
-    id: topic.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, ''),
+    id: `chemistry-topic-${topic.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '')}`,
     kind: 'chemistry-topic',
     domain: 'Chemistry',
     categoryId: 'chemistry',
@@ -235,7 +235,7 @@ const chemistryTopicRecords: CanonicalCatalogueRecord[] = SOURCE_CHEMISTRY_TOPIC
 
 const publicLearningSources = SOURCE_LEARNING_SOURCES.filter(source => !/birdshaven\.co\.za|brackenfellpets\.co\.za/i.test(source.url));
 const feedingGuildRecords: CanonicalCatalogueRecord[] = SOURCE_FEEDING_GUILDS.map(guild => ({
-  id: guild.name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, ''),
+  id: `feeding-guild-${guild.name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '')}`,
   kind: 'feeding-guild',
   domain: 'Food',
   categoryId: 'food',
@@ -251,7 +251,7 @@ const feedingGuildRecords: CanonicalCatalogueRecord[] = SOURCE_FEEDING_GUILDS.ma
 }));
 
 const learningSourceRecords: CanonicalCatalogueRecord[] = publicLearningSources.map(source => ({
-  id: source.label.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, ''),
+  id: `source-${source.label.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '')}`,
   kind: 'educational-source',
   domain: 'Reference',
   categoryId: 'learning-sources',
