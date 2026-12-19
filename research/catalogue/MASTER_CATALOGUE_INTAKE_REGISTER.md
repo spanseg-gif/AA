@@ -474,3 +474,11 @@ Base44 integration access is now active. A live query on 19 December 2026 return
 - Seven existing canonical records reused/enriched: *Atyopsis moluccensis*, *Betta splendens*, *Anentome helena*, *Osteogaster aenea*, *Hoplisoma sterbai*, *Danio margaritatus* and *Geophagus pyrocephalus*.
 - Four labels held out: genus-only *Aulonocara sp* and *Corydoras sp*, taxonomically unresolved *Botia lohachata* trade label, and Critically Endangered *Epalzeorhynchos bicolor*.
 - Batch record: `research/catalogue/master-intake/verified-batch-01.md`.
+
+## Master intake sequence Batch 02 — 19 December 2026
+
+- Source labels 21–40 in the exact-name overlap section reviewed.
+- Eleven new canonical CatalogueEntry candidates created: *Petitella rhodostomus*, *Hyphessobrycon bentosi*, *H. herbertaxelrodi*, *Melanotaenia praecox*, *Monodactylus argenteus*, *Myloplus schomburgkii*, *Paracheirodon axelrodi*, *P. innesi*, *Poecilia latipinna*, *Polypterus senegalus* and *Pterophyllum scalare*.
+- Four existing canonical records reused/enriched: *Hyphessobrycon amandae*, *Phenacogrammus interruptus*, *Poecilia reticulata* and *Pethia conchonius*.
+- Five labels held out: genus-only *Hypancistrus sp*; oversized *Mastacembelus erythrotaenia*, *Phractocephalus hemioliopterus*, *Polypterus endlicheri* and *Pseudoplatystoma fasciatum*.
+- Batch record: `research/catalogue/master-intake/verified-batch-02.md`.
