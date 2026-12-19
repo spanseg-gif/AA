@@ -108,6 +108,70 @@ Added 20 new records in `FRESHWATER_PLANT_BATCH_02` and connected them to the ca
 4. Clear image rights and attribution before displaying photographs.
 5. Connect plant entries to My Aquarium IDs and test the plant lookup and compatibility pathways.
 
+
+### Batch 3 — South African aquatic and wetland-edge plants
+
+Added 20 distinct research-preview records. This batch deliberately distinguishes true submerged plants from floating-leaved pond plants, emergent sedges, restios and bog-garden species. Inclusion in SANBI's aquatic/waterside list does **not** mean a plant is suitable for permanent aquarium submersion.
+
+| # | Common name | Scientific name |
+|---:|---|---|
+| 1 | Waterblommetjie | `Aponogeton distachyos` |
+| 2 | Blue Water Lily | `Nymphaea nouchali var. caerulea` |
+| 3 | Papyrus | `Cyperus papyrus` |
+| 4 | Vlei Lily | `Crinum campanulatum` |
+| 5 | South African Water Clover | `Marsilea schelpeana` |
+| 6 | Water Snowflake | `Nymphoides indica` |
+| 7 | Goldblatt’s Villarsia | `Villarsia goldblattiana` |
+| 8 | Water Pauridia | `Pauridia aquatica` |
+| 9 | Water Parsnip | `Berula repanda` |
+| 10 | Long-flowered Mudwort | `Limosella longiflora` |
+| 11 | African Pickerelweed | `Monochoria africana` |
+| 12 | Sea Club-rush | `Bolboschoenus maritimus` |
+| 13 | Dwarf Papyrus Sedge | `Cyperus prolifer` |
+| 14 | Cape Bulrush | `Typha capensis` |
+| 15 | Common Reed | `Phragmites australis` |
+| 16 | River Pumpkin | `Gunnera perpensa` |
+| 17 | Cape Thatching Reed | `Elegia capensis` |
+| 18 | Cape Restio | `Calopsis paniculata` |
+| 19 | Jointed Club-rush | `Schoenoplectus articulatus` |
+| 20 | Waterbiesie | `Pycreus nitidus` |
+
+Key sources include SANBI's aquatic/waterside plant list and SANBI Red List records for selected taxa. Some entries are habitat references, not aquarium recommendations. `Typha capensis` and `Phragmites australis` are explicitly flagged for ecological/invasive-risk review. <https://pza.sanbi.org/sites/default/files/info_library/Aquatic%20Plants%20and%20waterside%20plants%20A4.pdf>
+
+### Batch 4 — Mosses, liverworts, epiphytes and compact plants
+
+Added 20 distinct records: Floating Crystalwort (`Riccia fluitans`), Phoenix Moss (`Fissidens fontanus`), Stringy Moss (`Leptodictyum riparium`), Pellia (`Monosolenium tenerum`), Subwassertang (`Lomariopsis lineata`), three Bucephalandra taxa, four Anubias taxa, Mini Bolbitis (`Bolbitis heteroclita`), Miniature Filmy Fern (`Crepidomanes minutum`), four Hydrocotyle taxa, Brookweed (`Samolus valerandi`) and Shoreweed (`Littorella uniflora`).
+
+Important distinction: `Riccia fluitans` is a liverwort, `Monosolenium tenerum` is a thalloid liverwort, and Subwassertang is a fern gametophyte form—not true mosses. Several Bucephalandra and Anubias trade identities need specimen-level taxonomic verification.
+
+### Batch 5 — Foreground, carpet and rosette plants
+
+Added 20 distinct records: Japanese Blyxa (`Blyxa japonica`), Aubert’s Blyxa (`Blyxa aubertii`), Grass-leaved Bladderwort (`Utricularia graminifolia`), three Eleocharis taxa, four additional Marsilea taxa, River Buttercup (`Ranunculus inundatus`), Cardinal Flower (`Lobelia cardinalis`), Creeping Rush (`Juncus repens`), two Echinodorus taxa, two Eriocaulon taxa, New Zealand Micro Sword (`Lilaeopsis novae-zelandiae`), Cuba Pearlweed (`Micranthemum callitrichoides`) and Round-leaved Pearlweed (`Micranthemum umbrosum`).
+
+Taxonomic caution: aquarium trade names can conflate Eleocharis, Echinodorus/Helanthium, Marsilea and Lilaeopsis species. The records remain previews until identity and submerged growth forms are checked.
+
+### Batch 6 — Floating and submerged plants
+
+Added 20 records: Water Spangles (`Salvinia minima`), Floating Watermoss (`Salvinia natans`), Giant Salvinia (`Salvinia molesta`), two Azolla taxa, Water Lettuce (`Pistia stratiotes`), Water Hyacinth (`Pontederia crassipes`, formerly `Eichhornia crassipes`), European Frogbit (`Hydrocharis morsus-ranae`), Greater Duckweed (`Spirodela polyrhiza`), Common Duckweed (`Lemna minor`), two Wolffia taxa, Purple-fringed Riccia (`Ricciocarpos natans`), two Ceratophyllum taxa, Hydrilla (`Hydrilla verticillata`), two Najas taxa, Curly-leaf Pondweed (`Potamogeton crispus`) and Canadian Waterweed (`Elodea canadensis`).
+
+High-priority legal/biosecurity review flags were added for `Salvinia molesta`, `Azolla filiculoides`, `Pistia stratiotes`, `Pontederia crassipes` and `Hydrilla verticillata`. These must not be presented as available aquarium plants until current South African law and controls are confirmed. Other floating plants also require local status checks. No release into natural waterways should be encouraged.
+
+### Batch 7 — Pond, submerged and biosecurity-sensitive plants
+
+Added 20 records: Fanwort (`Cabomba caroliniana`), Parrot’s Feather (`Myriophyllum aquaticum`), Eurasian Watermilfoil (`M. spicatum`), Mattogrossense Milfoil (`M. mattogrossense`), Red Milfoil (`M. tuberculatum`), African Oxygen Weed (`Lagarosiphon major`), Dense Waterweed (`Egeria densa`), three Vallisneria taxa, four Potamogeton taxa, Common Water-crowfoot (`Ranunculus aquatilis`), Water Violet (`Hottonia palustris`), Common Bladderwort (`Utricularia vulgaris`), Nuttall’s Waterweed (`Elodea nuttallii`), Australian Swamp Stonecrop (`Crassula helmsii`) and Marsh Seedbox (`Ludwigia palustris`).
+
+High-priority legal holds were added for `Cabomba caroliniana`, `Myriophyllum aquaticum`, `M. spicatum`, `Lagarosiphon major`, `Egeria densa`, `Elodea nuttallii` and `Crassula helmsii`. SANBI identifies `Cabomba caroliniana` as proposed Category 1a; the current consolidated NEMBA position must still be confirmed. These records are for identification and risk education, not availability or cultivation recommendations. <https://www.sanbi.org/resources/infobases/invasive-alien-plant-alert/cabomba-caroliniana/>
+
+### Combined batches 1–7 status
+
+- Seven separately named batch arrays; 20 records each; 140 plant research previews in total.
+- All seven batches are mapped into the canonical `AQUARIUM_CATALOG` plant read collection.
+- No record is counted as a completed care profile.
+- No plant image has been cleared for use.
+- Every record still requires a record-by-record South African legal/provenance check; the high-priority holds above must be resolved before public availability guidance.
+- Many records use taxonomy/catalogue reference pages rather than species-specific aquarium cultivation sources. Treat care fields as provisional, and do not use them for automated compatibility or stocking decisions.
+- My Aquarium plant selector integration and plant/animal compatibility review remain outstanding.
+
 ## Next population work
 
 Continue the freshwater plant inventory in the next batch of approximately 20 distinct taxa. Before adding them, check for overlap with this batch and with any records discovered elsewhere in the repository. Then proceed through freshwater invertebrates and fish, followed by brackish and marine organisms, while maintaining separate counts for previews, candidates, reviewed profiles and published profiles.
