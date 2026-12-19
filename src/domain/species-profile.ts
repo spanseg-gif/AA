@@ -203,6 +203,8 @@ export interface StructuredSpeciesProfile {
   reviewer?: string;
   reviewedAt?: string;
   unresolvedQuestions: string[];
+  /** Concise, sourced research notes displayed within the app's own profile. */
+  researchSummary?: string[];
 }
 
 export interface ProfileCoverage {
