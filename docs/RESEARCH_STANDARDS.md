@@ -82,3 +82,23 @@ For every supplied batch, retain original source, upload date, file identifier, 
 - Publish progressively: a species that passes the release-critical review may become visible without waiting for the entire catalogue to be complete. Clearly retain any field-level uncertainty and source disagreement. Hide only the entries that remain unresolved or fail a release-critical gate; do not hide unrelated reviewed entries.
 - Research previews are not completed profiles. Keep their preview label and do not use them as compatibility verdicts or definitive stocking recommendations until the full profile and evidence gates pass.
 - After every batch, reconcile canonical IDs and aliases against the existing catalogue, update the master register and running totals, and run the build plus directory/tank-selection checks before calling the batch visible.
+
+## Structured species dossier requirements (19 December 2026)
+
+The canonical TypeScript contract is `src/domain/species-profile.ts`. It is an evidence-first model, not a shortcut for copying free-text source notes into public pages.
+
+- Every field has an explicit state: supported, provisional, conflicting, not researched, or not applicable.
+- Supported/provisional values carry evidence IDs, a confidence label and optional context. Conflicting values preserve source-specific alternatives and a resolution note; never average materially different reports into a false consensus.
+- Unknown fields remain not-researched with a reason or visible research task. They are not silently omitted from internal coverage reporting.
+- Breeding is a core profile section, not a short optional note. Research reproductive mode, sexual dimorphism, maturity, courtship, mating/spawning sequence, triggers, egg/embryo or gestation/incubation details, hatching/birth, larval/fry development, parental care, offspring rearing, brood size/frequency, hybridisation risk, difficulty and common failures as applicable.
+- The model supports organism-specific extensions for plants, shrimp/crustaceans, snails/molluscs, corals and anemones. Do not force fish-only reproductive concepts onto other groups.
+- Images require species identity confidence and a rights state. An image with unresolved identity or licence remains pending and must not be presented as a verified species photograph.
+- Lifecycle states distinguish discovery candidate, research in progress, review required, reviewed, published and retired. A data file or preview is not automatically publishable.
+- The structured detail component displays field states, source links, conflicting evidence and unresolved research tasks. Mobile sections are expandable; breeding is expanded by default.
+- The Guppy pilot is a demonstration of the contract only. It remains research-in-progress and is not a release-approved species profile.
+
+### Current implementation checkpoint
+- Added the structured domain contract and coverage counter.
+- Added the Guppy evidence-backed pilot dossier.
+- Added a reusable profile detail component and connected the pilot to the Livebearers directory.
+- Remaining: migrate existing catalogue research only where claims can be traced, add more species dossiers, build robust schema/data tests, audit source accuracy and rights, and connect the rest of the catalogue/profile routes.
