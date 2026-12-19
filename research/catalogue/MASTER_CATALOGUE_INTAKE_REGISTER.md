@@ -148,7 +148,7 @@ Classify each organism into environmental views only when suitability is support
 
 ## Current limitation
 
-Base44 integration access is now active. A live query on 19 December 2026 returned 114 FishProfile records, all drafts. The first 100 rows have been reconciled in `research/catalogue/fish/verified-fishprofile-inventory-batch-01.md` through `research/catalogue/fish/verified-fishprofile-inventory-batch-05.md`; 14 rows remain. This is a separate reconciliation stream from the 466 Aqua Marindo/QPS printed-name labels, AZOO supplier intake and recovered supplier candidates. Do not combine counts as unique species until duplicates, synonyms, morphs and unresolved trade labels are reconciled.
+Base44 integration access is now active. A live query on 19 December 2026 returned 114 FishProfile records, all drafts. All 114 rows have now been reconciled in `research/catalogue/fish/verified-fishprofile-inventory-batch-01.md` through `research/catalogue/fish/verified-fishprofile-inventory-batch-06.md`. This closes the existing FishProfile stream only; the broader supplier/master intake remains open. This is a separate reconciliation stream from the 466 Aqua Marindo/QPS printed-name labels, AZOO supplier intake and recovered supplier candidates. Do not combine counts as unique species until duplicates, synonyms, morphs and unresolved trade labels are reconciled.
 
 
 
@@ -404,3 +404,11 @@ Base44 integration access is now active. A live query on 19 December 2026 return
 - Five unresolved labels/codes held out: generic Hillstream Loach, Gold Laser CW010, Three-line/Julii Corydoras, Aspidoras C052 and Common Bristlenose.
 - Batch details and evidence references: `research/catalogue/fish/verified-fishprofile-inventory-batch-05.md`.
 - First 100 of 114 existing FishProfiles reconciled; 14 remain. All remain drafts.
+
+## Existing FishProfile inventory Batch 6 — 19 December 2026 (final 14 rows)
+
+- Final 14 rows reviewed.
+- One new CatalogueEntry created: *Hypancistrus seideli*, linked to the L236 Super White draft profile; L236 Super White retained as a trade line, not a separate species.
+- Thirteen L-number, trade-strain or conservation-flagged pleco labels held out of confirmed species creation, including Near Threatened L034 and L201.
+- Batch details and evidence references: `research/catalogue/fish/verified-fishprofile-inventory-batch-06.md`.
+- The live Base44 FishProfile inventory stream is now 114/114 reviewed. This does not complete the wider ~520-entry master intake or 466-name Aqua Marindo/QPS source list.
