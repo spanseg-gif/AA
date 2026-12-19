@@ -65,10 +65,16 @@ export default function SpeciesProfileDetail({ profile, onBack }: { profile: Str
     ['Behaviour', profile.behaviour as unknown as Record<string, unknown>],
     ['Breeding', profile.breeding as unknown as Record<string, unknown>],
     ['Health and stewardship', profile.stewardship as unknown as Record<string, unknown>],
-    ...Object.entries({ 'Plant-specific care': profile.plant, 'Shrimp and crustacean care': profile.shrimpOrCrustacean, 'Snail and mollusc care': profile.snailOrMollusc, 'Coral and anemone care': profile.coralOrAnemone })
-      .filter((entry): entry is [string, NonNullable<typeof entry[1]>] => Boolean(entry[1]))
-      .map(([title, value]) => [title, value as unknown as Record<string, unknown>]),
   ];
+  const optionalSections: [string, unknown][] = [
+    ['Plant-specific care', profile.plant],
+    ['Shrimp and crustacean care', profile.shrimpOrCrustacean],
+    ['Snail and mollusc care', profile.snailOrMollusc],
+    ['Coral and anemone care', profile.coralOrAnemone],
+  ];
+  optionalSections.forEach(([title, value]) => {
+    if (value) sections.push([title, value as Record<string, unknown>]);
+  });
   const allFields = sections.flatMap(([, data]) => Object.values(data).filter(isResearchField));
   const coverage = getProfileCoverage(allFields);
   return <section className="structured-species-profile">
