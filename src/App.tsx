@@ -9,7 +9,7 @@ import {
   WATER_TYPE_CATEGORIES, type WaterType, FISH_PREVIEW_RECORDS,
   CATALOGUE_RESEARCH_CANDIDATES, FOOD_PRODUCT_PREVIEW, CHEMISTRY_PRODUCT_PREVIEW,
   type AquariumProductPreview, TREATMENT_GUIDES, FOOD_GUIDES, FEEDING_GUILDS,
-  LEARNING_SOURCES, getCatalogueRecords, AQUARIUM_CATALOG, CATALOGUE_COUNTS,
+  LEARNING_SOURCES, getCatalogueRecords, AQUARIUM_CATALOG,
 } from './data/aquarium-catalog';
 import MyAquarium from './components/MyAquarium';
 import CompatibilityAssessment from './components/CompatibilityAssessment';
@@ -20,7 +20,7 @@ import { supabase } from './auth/supabase';
 type TankFish = { id: string; name: string; quantity: number; group?: string };
 type Tank = { id: string; name: string; waterType: string; volume: string; length?: string; width?: string; height?: string; fish: TankFish[]; plants?: string; plantEntries?: {id:string;name:string;quantity?:number;notes?:string}[]; equipment?: string; readings?: string; treatments?: string; history?: string; parameters?:Record<string,string> };
 type FaultReport = { id:string; tankName:string; symptom:string; affected:string; started:string; progress:string; changes:string; readings:string; createdAt:string };
-const DEMO_FISH = FISH_PREVIEW_RECORDS.map(fish => fish.commonName);
+const DEMO_FISH = AQUARIUM_CATALOG.filter(record => record.kind === 'species').map(record => record.commonName);
 type Page = 'Home' | 'Fresh Water' | 'Marine Water' | 'Brackish Water' | 'Chemistry' | 'Food' | 'AI Search' | 'My Aquarium' | 'Beginner Tank' | 'Fault Finding' | 'Compatibility Checker';
 const primaryPages: { name: Page; icon: typeof Fish; description: string }[] = [
   { name: 'Fresh Water', icon: Waves, description: 'Explore freshwater fish, crustaceans, snails, plants and other life.' },
