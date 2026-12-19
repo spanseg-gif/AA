@@ -35,6 +35,11 @@ export function buildUnknownOrganismProfile(record: CanonicalCatalogueRecord): S
     ...(organismGroup==='snail'?{snailOrMollusc:fields(MOLLUSC) as StructuredSpeciesProfile['snailOrMollusc']}:{}),
     ...(['coral','anemone'].includes(organismGroup)?{coralOrAnemone:fields(CNIDARIAN) as StructuredSpeciesProfile['coralOrAnemone']}:{}),
     images:[{identityConfidence:'unverified',status:'placeholder',placeholderLabel:'Species-verified image and reuse licence unknown — follow-up required.'}],
+    researchSummary: researched?.notes || [],
+    evidence:[
+      ...urls.map((url,index)=>({id:`${record.id}-source-${index+1}`,title:`${record.commonName} — catalogue research lead`,publisher:'Catalogue research record',url,accessedAt:source.reviewedOn||'2026-12-19',sourceType:'other' as const,supports:['Discovery and follow-up research only; not mapped to individual profile fields.'],limitations:'Do not treat this source list as evidence for every care, compatibility, breeding, legal or conservation field.'})),
+      ...(researched?.evidence || []).map(item=>({...item,accessedAt:'2026-12-19'})),
+    ],
     unresolvedQuestions:[
       'Confirm accepted taxonomy, synonyms, trade names, locality forms and identification.',
       'Research natural range, habitat and ecology.',
