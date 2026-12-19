@@ -1,0 +1,228 @@
+/**
+ * Aquarium Adventures — canonical application catalogue.
+ *
+ * All catalogue-backed screens should import from this module rather than
+ * independently assembling taxonomy, species, food, chemistry and guide data.
+ * Source modules remain as import/migration inputs until their records have
+ * been fully normalised and reviewed; this registry is the single read model.
+ *
+ * Important: a catalogue record is not automatically a verified care profile.
+ * Preserve each record's evidence/research status and never infer compatibility
+ * or water-type suitability from its category alone.
+ */
+import { WATER_TYPE_CATEGORIES, WATER_TYPES, WATER_TYPE_LABELS, CHEMISTRY_TOPICS, CHEMISTRY_DIRECTORY } from '../domain/taxonomy';
+import { FISH_PREVIEW_RECORDS } from './fish-preview';
+import { CATALOGUE_RESEARCH_CANDIDATES } from './catalogue-research';
+import { FOOD_PRODUCT_PREVIEW, CHEMISTRY_PRODUCT_PREVIEW } from './aquarium-products';
+import { TREATMENT_GUIDES, FOOD_GUIDES, FEEDING_GUILDS, LEARNING_SOURCES } from './learning-guides';
+
+export { WATER_TYPE_CATEGORIES, WATER_TYPES, WATER_TYPE_LABELS, CHEMISTRY_TOPICS, CHEMISTRY_DIRECTORY };
+export { FISH_PREVIEW_RECORDS, CATALOGUE_RESEARCH_CANDIDATES, FOOD_PRODUCT_PREVIEW, CHEMISTRY_PRODUCT_PREVIEW, TREATMENT_GUIDES, FOOD_GUIDES, FEEDING_GUILDS, LEARNING_SOURCES };
+export type { FishPreviewRecord } from './fish-preview';
+export type { CatalogueResearchCandidate } from './catalogue-research';
+export type { AquariumProductPreview } from './aquarium-products';
+
+export type CatalogueRecordKind = 'species' | 'research-candidate' | 'food-product' | 'chemistry-product' | 'food-guide' | 'treatment-guide' | 'chemistry-topic';
+export type CatalogueReviewStatus = 'research-preview' | 'research-candidate' | 'educational-guide' | 'product-reference';
+
+export interface CanonicalCatalogueRecord {
+  id: string;
+  kind: CatalogueRecordKind;
+  mainCategory: string;
+  subcategory: string;
+  subcategoryId: string;
+  nestedSubcategory?: string;
+  commonName: string;
+  scientificName?: string;
+  aliases: string[];
+  waterTypes: string[];
+  summary: string;
+  imageUrl?: string;
+  imageSourceUrl?: string;
+  imageCredit?: string;
+  imageLicense?: string;
+  evidenceUrl?: string;
+  status: CatalogueReviewStatus;
+  sourceRecord: unknown;
+}
+
+const foodSubcategoryById: Record<string, { label: string; id: string }> = {
+  'hikari-algae-wafers': { label: 'Wafers and tablets', id: 'wafers-tablets' },
+  'tetra-pleco-spirulina': { label: 'Wafers and tablets', id: 'wafers-tablets' },
+  'tetramin-flakes': { label: 'Flakes', id: 'flakes' },
+  'hikari-micro-pellets': { label: 'Micro pellets and granules', id: 'micro-pellets' },
+};
+
+const chemistrySubcategoryById: Record<string, { label: string; id: string; parent: string; parentLabel: string }> = {
+  'daro-aqua-chlor': { label: 'Water conditioners', id: 'conditioners', parent: 'water-preparation', parentLabel: 'Water Preparation and Treatment' },
+  'api-stress-coat': { label: 'Water conditioners', id: 'conditioners', parent: 'water-preparation', parentLabel: 'Water Preparation and Treatment' },
+  'tetra-aquasafe': { label: 'Water conditioners', id: 'conditioners', parent: 'water-preparation', parentLabel: 'Water Preparation and Treatment' },
+};
+
+const speciesRecords: CanonicalCatalogueRecord[] = FISH_PREVIEW_RECORDS.map(record => ({
+  id: record.id,
+  kind: 'species',
+  mainCategory: 'Fish',
+  subcategory: record.group || record.subcategory,
+  subcategoryId: (record.group || record.subcategory).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, ''),
+  commonName: record.commonName,
+  scientificName: record.scientificName,
+  aliases: record.formerNames || [],
+  waterTypes: [],
+  summary: record.beginnerNote,
+  imageUrl: record.imageUrl,
+  imageSourceUrl: record.imageSourceUrl,
+  imageCredit: record.imageCredit,
+  imageLicense: record.imageLicense,
+  evidenceUrl: record.evidenceUrl,
+  status: 'research-preview',
+  sourceRecord: record,
+}));
+
+const existingSpeciesIds = new Set(speciesRecords.map(record => record.id));
+const researchRecords: CanonicalCatalogueRecord[] = CATALOGUE_RESEARCH_CANDIDATES
+  .filter(record => !existingSpeciesIds.has(record.id))
+  .map(record => ({
+    id: record.id,
+    kind: 'research-candidate',
+    mainCategory: record.category,
+    subcategory: record.subcategory,
+    subcategoryId: record.subcategory.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, ''),
+    commonName: record.commonName,
+    scientificName: record.scientificName,
+    aliases: [],
+    waterTypes: [],
+    summary: record.summary,
+    evidenceUrl: record.sourceUrl,
+    status: 'research-candidate',
+    sourceRecord: record,
+  }));
+
+const foodRecords: CanonicalCatalogueRecord[] = FOOD_PRODUCT_PREVIEW.map(record => {
+  const placement = foodSubcategoryById[record.id];
+  return {
+    id: record.id,
+    kind: 'food-product',
+    mainCategory: 'Food',
+    subcategory: placement?.label || 'Unclassified food — review required',
+    subcategoryId: placement?.id || 'unclassified',
+    commonName: record.name,
+    aliases: [record.brand],
+    waterTypes: [],
+    summary: record.purpose,
+    imageUrl: record.imageUrl,
+    imageSourceUrl: record.imageSourceUrl,
+    evidenceUrl: record.evidenceUrl,
+    status: 'product-reference',
+    sourceRecord: record,
+  };
+});
+
+const chemistryRecords: CanonicalCatalogueRecord[] = CHEMISTRY_PRODUCT_PREVIEW.map(record => {
+  const placement = chemistrySubcategoryById[record.id];
+  return {
+    id: record.id,
+    kind: 'chemistry-product',
+    mainCategory: placement?.parentLabel || 'Chemistry — placement review required',
+    subcategory: placement?.label || 'Unclassified chemistry item — review required',
+    subcategoryId: placement?.id || 'unclassified',
+    nestedSubcategory: placement?.parent,
+    commonName: record.name,
+    aliases: [record.brand],
+    waterTypes: [],
+    summary: record.purpose,
+    imageUrl: record.imageUrl,
+    imageSourceUrl: record.imageSourceUrl,
+    evidenceUrl: record.evidenceUrl,
+    status: 'product-reference',
+    sourceRecord: record,
+  };
+});
+
+const foodGuideRecords: CanonicalCatalogueRecord[] = FOOD_GUIDES.map(record => ({
+  id: record.id,
+  kind: 'food-guide',
+  mainCategory: 'Food',
+  subcategory: record.title,
+  subcategoryId: record.id,
+  commonName: record.title,
+  aliases: [],
+  waterTypes: [],
+  summary: record.description,
+  status: 'educational-guide',
+  sourceRecord: record,
+}));
+
+const treatmentGuideRecords: CanonicalCatalogueRecord[] = TREATMENT_GUIDES.map(record => ({
+  id: record.id,
+  kind: 'treatment-guide',
+  mainCategory: 'Chemistry',
+  subcategory: record.title,
+  subcategoryId: record.id,
+  commonName: record.title,
+  aliases: [],
+  waterTypes: [],
+  summary: record.whatItMeans,
+  status: 'educational-guide',
+  sourceRecord: record,
+}));
+
+const chemistryTopicRecords: CanonicalCatalogueRecord[] = CHEMISTRY_TOPICS.map(topic => ({
+  id: topic.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, ''),
+  kind: 'chemistry-topic',
+  mainCategory: 'Chemistry',
+  subcategory: 'Water Parameters and Testing',
+  subcategoryId: 'water-parameters',
+  commonName: topic,
+  aliases: [],
+  waterTypes: ['Freshwater', 'Brackish', 'Marine'],
+  summary: `Water chemistry reference topic: ${topic}`,
+  status: 'educational-guide',
+  sourceRecord: { topic },
+}));
+
+/** Unified, deduplicated read model used by the app. */
+export const AQUARIUM_CATALOG: CanonicalCatalogueRecord[] = [
+  ...speciesRecords,
+  ...researchRecords,
+  ...foodRecords,
+  ...chemistryRecords,
+  ...foodGuideRecords,
+  ...treatmentGuideRecords,
+  ...chemistryTopicRecords,
+];
+
+export const CATALOGUE_COUNTS = {
+  speciesProfiles: speciesRecords.length,
+  researchCandidates: researchRecords.length,
+  foodProducts: foodRecords.length,
+  chemistryProducts: chemistryRecords.length,
+  foodGuides: foodGuideRecords.length,
+  treatmentGuides: treatmentGuideRecords.length,
+  chemistryTopics: chemistryTopicRecords.length,
+  total: speciesRecords.length + researchRecords.length + foodRecords.length + chemistryRecords.length + foodGuideRecords.length + treatmentGuideRecords.length + chemistryTopicRecords.length,
+};
+
+export function findCatalogueRecord(query: string): CanonicalCatalogueRecord[] {
+  const normalise = (value: string) => value.toLocaleLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
+  const needle = normalise(query);
+  if (!needle) return [];
+  return AQUARIUM_CATALOG.filter(record =>
+    [record.commonName, record.scientificName || '', ...record.aliases, record.mainCategory, record.subcategory]
+      .some(value => normalise(value).includes(needle)),
+  );
+}
+
+export function getCatalogueRecords(category: string, subcategoryId?: string): CanonicalCatalogueRecord[] {
+  return AQUARIUM_CATALOG.filter(record =>
+    record.mainCategory.toLowerCase() === category.toLowerCase() &&
+    (!subcategoryId || record.subcategoryId === subcategoryId),
+  );
+}
+
+/** Navigation metadata and records are intentionally separate: empty groups stay visible. */
+export const CATALOGUE_NAVIGATION = {
+  waterTypes: WATER_TYPE_CATEGORIES,
+  chemistry: CHEMISTRY_DIRECTORY,
+  foodSubcategories: FOOD_GUIDES.map(guide => ({ id: guide.id, label: guide.title })),
+};
