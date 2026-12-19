@@ -17,7 +17,8 @@ import { FOOD_PRODUCT_PREVIEW, CHEMISTRY_PRODUCT_PREVIEW } from './aquarium-prod
 import { TREATMENT_GUIDES, FOOD_GUIDES, FEEDING_GUILDS, LEARNING_SOURCES as SOURCE_LEARNING_SOURCES } from './learning-guides';
 
 export { WATER_TYPE_CATEGORIES, WATER_TYPES, WATER_TYPE_LABELS, CHEMISTRY_TOPICS, CHEMISTRY_DIRECTORY };
-export { FISH_PREVIEW_RECORDS, CATALOGUE_RESEARCH_CANDIDATES, FOOD_PRODUCT_PREVIEW, CHEMISTRY_PRODUCT_PREVIEW, TREATMENT_GUIDES, FOOD_GUIDES, FEEDING_GUILDS, LEARNING_SOURCES };
+export { FISH_PREVIEW_RECORDS, CATALOGUE_RESEARCH_CANDIDATES, FOOD_PRODUCT_PREVIEW, CHEMISTRY_PRODUCT_PREVIEW, TREATMENT_GUIDES, FOOD_GUIDES, FEEDING_GUILDS };
+export const LEARNING_SOURCES = SOURCE_LEARNING_SOURCES.filter(source => !/birdshaven\\.co\\.za|brackenfellpets\\.co\\.za/i.test(source.url));
 export type { FishPreviewRecord } from './fish-preview';
 export type { CatalogueResearchCandidate } from './catalogue-research';
 export type { AquariumProductPreview } from './aquarium-products';
