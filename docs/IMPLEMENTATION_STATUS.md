@@ -424,3 +424,15 @@ Limitations and verification still required:
 - Added an explicit My Aquarium note that plant names are currently personal tank records only because the plant species catalogue is not yet populated; they remain unresolved in compatibility.
 - Renamed catalogue counts so research-preview records are not counted as completed profiles. The current catalogue reports preview and candidate counts separately, with completed profiles at zero.
 - **Verified:** GitHub Actions type-check/build passed for commit `39ce66671a810972f56db4b90895ef2d22c48007`. The GitHub Pages deployment for that commit was still running when this note was written.
+
+
+### Freshwater plant catalogue — Batch 1 (19 December 2026)
+
+- Added 20 distinct freshwater plant research-preview records in `src/data/plant-catalogue.ts`, covering rhizome, rosette, stem, floating, moss, carpeting, bulb/tuber and other plant forms.
+- Integrated the batch into `AQUARIUM_CATALOG` in `src/data/aquarium-catalog.ts`; the canonical module also exports `PLANT_PREVIEW_RECORDS` derived from the canonical registry. The navigation taxonomy already contains the corresponding freshwater plant subcategories.
+- Added plant preview and completed-plant-profile counts separately. These 20 entries are research previews; completed plant profiles remain zero.
+- Added a persistent batch-by-batch population register at `docs/CATALOGUE_POPULATION_REGISTER.md`.
+- Each plant record carries common/scientific names, aliases, category placement, a care-summary structure, evidence URL/label, evidence level, and explicit image-rights and South African regulatory-review status.
+- Crinum calamistratum is cross-tagged for freshwater and low-salinity brackish suitability based on the cited plant profile; this must not be interpreted as suitability for all brackish salinities.
+- **Not yet complete:** My Aquarium's plant editor remains free text; plant selector/ID integration and plant compatibility evidence are not yet implemented. Images are not displayed because image rights have not been cleared. South African import/trade/possession/release checks remain pending per taxon. These records must not be treated as finished care profiles or legal clearance.
+- **Validation:** 20 plant IDs were counted and are unique within the batch; no duplicate IDs were found against the fish, research-candidate and product seed files checked. The plant-only commit's build/type-check passed. A build including the canonical integration and latest follow-up edits must be confirmed before release.
