@@ -177,7 +177,7 @@ function App() {
     'My Aquarium': 'Create tanks and test adding demo inhabitants. Preview data is stored locally in this browser only.',
     'Beginner Tank': 'A guided, step-by-step route from choosing a tank and preparing water to cycling, testing and safely introducing the first inhabitants.',
     'Fault Finding': 'Describe symptoms and a timeline. Diagnostic guidance should explain possible causes and uncertainty.',
-    'Compatibility Checker': 'Compare two or more organisms and understand the reasons behind compatibility risks. The live evidence engine is not connected yet.',
+    'Compatibility Checker': 'Review the inhabitants recorded in a tank or compare selected organisms using the connected local evidence. Missing species evidence remains clearly unresolved.',
   };
 
   return (
