@@ -6,7 +6,7 @@ type Props = { subjects: CompatibilitySubject[]; tank?: CompatibilityTank; title
 type AiReview = { summary?: string; confidence?: string; findings?: { severity?: string; topic?: string; explanation?: string; whatToVerify?: string }[]; missingInformation?: string[]; sources?: { label?: string; url?: string }[] };
 
 export default function CompatibilityAssessment({subjects,tank,title='Evidence-based preliminary check'}:Props) {
-  const [run,setRun]=useState(false);
+  const [run,setRun]=useState(true);
   const [aiReview,setAiReview]=useState<AiReview|null>(null);
   const [aiMessage,setAiMessage]=useState('');
   const [aiLoading,setAiLoading]=useState(false);
