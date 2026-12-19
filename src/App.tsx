@@ -17,7 +17,7 @@ import { useAuth } from './auth/AuthContext';
 import AuthPanel from './components/AuthPanel';
 import { supabase } from './auth/supabase';
 
-type TankFish = { id: string; name: string; quantity: number; group?: string };
+type TankFish = { id: string; name: string; quantity: number; group?: string; catalogueId?: string; scientificName?: string; catalogueStatus?: string };
 type Tank = { id: string; name: string; waterType: string; volume: string; length?: string; width?: string; height?: string; fish: TankFish[]; plants?: string; plantEntries?: {id:string;name:string;quantity?:number;notes?:string}[]; equipment?: string; readings?: string; treatments?: string; history?: string; parameters?:Record<string,string> };
 type FaultReport = { id:string; tankName:string; symptom:string; affected:string; started:string; progress:string; changes:string; readings:string; createdAt:string };
 const DEMO_FISH = AQUARIUM_CATALOG.filter(record => record.kind === 'species').map(record => record.commonName);
@@ -84,6 +84,7 @@ function App() {
   const [compatibilitySpecies, setCompatibilitySpecies] = useState(['', '']);
   const [compatibilityMessage, setCompatibilityMessage] = useState('');
   const [compatibilityCandidate, setCompatibilityCandidate] = useState('');
+  const [compatibilityCandidateId, setCompatibilityCandidateId] = useState('');
   const [tanks, setTanks] = useState<Tank[]>([]);
   const [, setDemoFishName] = useState(DEMO_FISH[0]);
   const [selectedTankId, setSelectedTankId] = useState('');
@@ -139,12 +140,12 @@ function App() {
   const selectedCompatibilityTank = tanks.find(t => t.id === selectedTankId);
   const sourceCompatibilityTank = tanks.find(t => t.id === relocationSourceTankId);
   const compatibilitySubjects = compatibilityCandidate === '__whole_tank__'
-    ? [...(selectedCompatibilityTank?.fish || []).map(f => ({name:f.name,group:f.group,quantity:f.quantity})), ...(selectedCompatibilityTank?.plantEntries || []).map(p => ({name:p.name,group:'Plant',quantity:p.quantity || 1}))]
+    ? [...(selectedCompatibilityTank?.fish || []).map(f => ({name:f.name,group:f.group,quantity:f.quantity,catalogueId:f.catalogueId})), ...(selectedCompatibilityTank?.plantEntries || []).map(p => ({name:p.name,group:'Plant',quantity:p.quantity || 1}))]
     : compatibilityCandidate
-      ? [{name:compatibilityCandidate,group:'Proposed addition',quantity:1}, ...(selectedCompatibilityTank?.fish || []).map(f => ({name:f.name,group:f.group,quantity:f.quantity})), ...(selectedCompatibilityTank?.plantEntries || []).map(p => ({name:p.name,group:'Plant',quantity:p.quantity || 1}))]
+      ? [{name:compatibilityCandidate,group:'Proposed addition',quantity:1}, ...(selectedCompatibilityTank?.fish || []).map(f => ({name:f.name,group:f.group,quantity:f.quantity,catalogueId:f.catalogueId})), ...(selectedCompatibilityTank?.plantEntries || []).map(p => ({name:p.name,group:'Plant',quantity:p.quantity || 1}))]
       : relocationSourceTankId
         ? [...(sourceCompatibilityTank?.fish || []).map(f => ({name:f.name,group:f.group,quantity:f.quantity})), ...(sourceCompatibilityTank?.plantEntries || []).map(p => ({name:p.name,group:'Source plant',quantity:p.quantity || 1})), ...(selectedCompatibilityTank?.fish || []).map(f => ({name:f.name,group:f.group,quantity:f.quantity})), ...(selectedCompatibilityTank?.plantEntries || []).map(p => ({name:p.name,group:'Destination plant',quantity:p.quantity || 1}))]
-        : compatibilitySpecies.filter(name=>name.trim()).map(name=>({name,quantity:1}));
+        : compatibilitySpecies.filter(id=>id.trim()).map(id=>{const record=SELECTABLE_CATALOGUE_ORGANISMS.find(item=>item.id===id);return {name:record?.commonName || id,catalogueId:id,quantity:1};});
   const compatibilityTankContext = selectedCompatibilityTank ? {
     name:selectedCompatibilityTank.name,waterType:selectedCompatibilityTank.waterType,volume:selectedCompatibilityTank.volume,
     length:selectedCompatibilityTank.length,width:selectedCompatibilityTank.width,height:selectedCompatibilityTank.height,
@@ -602,7 +603,7 @@ function App() {
                     {tanks.find(t=>t.id===relocationSourceTankId)&&<div><h4>Inhabitants to relocate · {tanks.find(t=>t.id===relocationSourceTankId)?.name}</h4>{(tanks.find(t=>t.id===relocationSourceTankId)?.fish||[]).length?<ul>{(tanks.find(t=>t.id===relocationSourceTankId)?.fish||[]).map(f=><li key={f.id}>{f.quantity} × {f.name} ({f.group||'Fish'})</li>)}</ul>:<p>No inhabitants recorded in the source tank.</p>}<p>Plants: {(tanks.find(t=>t.id===relocationSourceTankId)?.plantEntries||[]).map(p=>p.name).join(', ')||'No structured plants recorded'}</p></div>}
                     {tanks.find(t=>t.id===selectedTankId)&&<div><h4>Existing destination occupants · {tanks.find(t=>t.id===selectedTankId)?.name}</h4>{(tanks.find(t=>t.id===selectedTankId)?.fish||[]).length?<ul>{(tanks.find(t=>t.id===selectedTankId)?.fish||[]).map(f=><li key={f.id}>{f.quantity} × {f.name} ({f.group||'Fish'})</li>)}</ul>:<p>Destination has no recorded inhabitants.</p>}<p>Water type: {tanks.find(t=>t.id===selectedTankId)?.waterType||'not entered'} · Volume: {tanks.find(t=>t.id===selectedTankId)?.volume||'not entered'} L · Dimensions: {tanks.find(t=>t.id===selectedTankId)?.length||'not entered'} × {tanks.find(t=>t.id===selectedTankId)?.width||'not entered'} × {tanks.find(t=>t.id===selectedTankId)?.height||'not entered'} cm.</p></div>}
                   </div>
-                  <div className="species-compare-grid">{compatibilitySpecies.map((species,index)=><label className="species-entry" key={index}><span>{'Species '+(index+1)}</span><select value={species} onChange={event=>{const next=[...compatibilitySpecies];next[index]=event.target.value;setCompatibilitySpecies(next);setCompatibilityMessage('');}}><option value="">Choose a catalogue organism…</option>{SELECTABLE_CATALOGUE_ORGANISMS.map(record=><option key={record.id} value={record.commonName}>{record.commonName}{record.scientificName?' — '+record.scientificName:''}{record.status==='research-candidate'?' (research candidate)':''}</option>)}</select></label>)}</div>
+                  <div className="species-compare-grid">{compatibilitySpecies.map((species,index)=><label className="species-entry" key={index}><span>{'Species '+(index+1)}</span><select value={species} onChange={event=>{const next=[...compatibilitySpecies];next[index]=event.target.value;setCompatibilitySpecies(next);setCompatibilityMessage('');}}><option value="">Choose a catalogue organism…</option>{SELECTABLE_CATALOGUE_ORGANISMS.map(record=><option key={record.id} value={record.id}>{record.commonName}{record.scientificName?' — '+record.scientificName:''}{record.status==='research-candidate'?' (research candidate)':''}</option>)}</select></label>)}</div>
                   <div className="compare-actions">
                     {compatibilitySpecies.length<4&&<button className="secondary-button" onClick={()=>setCompatibilitySpecies([...compatibilitySpecies,''])}><Plus size={15}/> Add another species</button>}
                     <button className="primary-button" disabled={compatibilitySpecies.filter(x=>x.trim()).length<2} onClick={()=>setCompatibilityMessage('Comparison inputs are ready. Run the on-device evidence check below; AI review is available once a secure server endpoint is configured.')}>Prepare comparison <ChevronRight size={16}/></button>
@@ -626,7 +627,7 @@ function App() {
                 </div>
               )}
 
-              {active === 'My Aquarium' && <MyAquarium onTanksChange={next => setTanks(next as unknown as Tank[])} onSelectTank={setSelectedTankId} onOpenCompatibility={id=>{setRelocationSourceTankId(id);setSelectedTankId('');setCompatibilityCandidate('');setCompatibilitySpecies(['','']);setCompatibilityMessage('');navigate('Compatibility Checker');}} onCheckAddition={(id,candidate)=>{setSelectedTankId(id);setRelocationSourceTankId('');setCompatibilityCandidate(candidate);setCompatibilitySpecies([candidate,'']);setCompatibilityMessage('');navigate('Compatibility Checker');}} onCheckInhabitant={(id,name)=>{setSelectedTankId(id);setRelocationSourceTankId('');setCompatibilityCandidate(name==='All tank inhabitants'?'__whole_tank__':name);setCompatibilitySpecies([name]);setCompatibilityMessage('');navigate('Compatibility Checker');}} />}
+              {active === 'My Aquarium' && <MyAquarium onTanksChange={next => setTanks(next as unknown as Tank[])} onSelectTank={setSelectedTankId} onOpenCompatibility={id=>{setRelocationSourceTankId(id);setSelectedTankId('');setCompatibilityCandidate('');setCompatibilityCandidateId('');setCompatibilitySpecies(['','']);setCompatibilityMessage('');navigate('Compatibility Checker');}} onCheckAddition={(id,candidateId)=>{const record=SELECTABLE_CATALOGUE_ORGANISMS.find(item=>item.id===candidateId);setSelectedTankId(id);setRelocationSourceTankId('');setCompatibilityCandidate(record?.commonName || '');setCompatibilityCandidateId(candidateId);setCompatibilitySpecies(['','']);setCompatibilityMessage('');navigate('Compatibility Checker');}} onCheckInhabitant={(id,name,catalogueId)=>{setSelectedTankId(id);setRelocationSourceTankId('');const whole=name==='All tank inhabitants';setCompatibilityCandidate(whole?'__whole_tank__':name);setCompatibilityCandidateId(whole?'':catalogueId || '');setCompatibilitySpecies(whole?['','']:[catalogueId || '','']);setCompatibilityMessage('');navigate('Compatibility Checker');}} />}
               {active === 'Beginner Tank' && (
                 <div className="beginner-tank-page">
                   <div className="selection-block">
