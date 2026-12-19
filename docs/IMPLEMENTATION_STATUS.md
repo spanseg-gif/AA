@@ -416,3 +416,11 @@ Limitations and verification still required:
 - Parent-subcategory lookups are supported by the catalogue query helper, so both parent groups and their leaf subcategories can retrieve the appropriate records.
 - **Verified:** GitHub Actions build/type-check passed for commit `9c18b1dc21b7464163ec52f6f3b51ff91b1bfa26`. A subsequent parent-subcategory lookup helper change was pushed after that successful build and has its own build run pending.
 - **Still incomplete:** plant species records are not yet populated; some fish/invertebrate records still need evidence-backed water-type and subcategory review; image coverage and licensing checks remain separate work. The canonical catalogue is currently a TypeScript read model in the GitHub app, not yet a Supabase database table. Legacy data modules remain seed inputs and should only be retired after a reviewed migration.
+
+
+### Final validation — 19 December 2026
+
+- Removed retailer, dealer-locator and product-purchase links from both Food and Chemistry brand/product presentation. Product examples remain non-clickable educational references; research-source and image-credit links remain where they are not shop destinations.
+- Added an explicit My Aquarium note that plant names are currently personal tank records only because the plant species catalogue is not yet populated; they remain unresolved in compatibility.
+- Renamed catalogue counts so research-preview records are not counted as completed profiles. The current catalogue reports preview and candidate counts separately, with completed profiles at zero.
+- **Verified:** GitHub Actions type-check/build passed for commit `39ce66671a810972f56db4b90895ef2d22c48007`. The GitHub Pages deployment for that commit was still running when this note was written.
