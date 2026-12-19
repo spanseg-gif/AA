@@ -290,3 +290,13 @@ The source registers contain candidate names and some first-pass lookups, but th
 - Eleven labels held out of new app creation: Vulnerable *Horabagrus brachysoma*; oversized *Hydrocynus vittatus*, *Hydrolycus armatus*, *Hypostomus plecostomus*, *Leptobarbus hoevenii*, *Macrochirichthys macrochirus*, *Macrognathus zebrinus* and *Mastacembelus armatus*; Endangered *Inlecypris auropurpurea*; genus-only *Mastacembelus sp*; and generic *Mix color* label.
 - Batch details and evidence references: `research/catalogue/supplier/verified-lookup-batch-26.md`.
 - New records remain CatalogueEntry research candidates; none are automatically completed or published FishProfiles.
+
+
+## Supplier lookup Batch 27 — 19 December 2026
+
+- Source order continues in the QPS-only list immediately after *Mix color*.
+- Twenty labels reviewed; six new CatalogueEntry research candidates created immediately in Base44.
+- Fourteen labels held out of new app creation: protected/oversized *Myxocyprinus asiaticus*; genus-only *Neritina sp*, *Oryzias sp* and *Phractocephalus sp*; Vulnerable *Nimbochromis fuscotaeniatus*; unresolved *Notopterus blanci*; and large *Notopterus notopterus*, *Notopterus ornatus*, *Osphronemus goramy*, *Osteoglossum bicirrhosum*, *O. ferreirai*, *Oxyeleotris marmorata*, *Pangasius larnaudii* and *P. sanitwongsei*.
+- Supplier *Paraneetroplus synspilus* mapped to canonical *Vieja melanurus*; no duplicate created.
+- Batch details and evidence references: `research/catalogue/supplier/verified-lookup-batch-27.md`.
+- New records remain CatalogueEntry research candidates; none are automatically completed or published FishProfiles.
