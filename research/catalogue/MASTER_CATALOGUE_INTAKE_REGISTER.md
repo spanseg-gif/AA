@@ -543,3 +543,12 @@ Base44 integration access is now active. A live query on 19 December 2026 return
 - Eleven labels held out: oversized *Leptobarbus hoevenii*, *Macrochirichthys macrochirus*, *Mastacembelus armatus*, *Myxocyprinus asiaticus*, *Notopterus blanci*, *Notopterus notopterus* and *Notopterus ornatus*; genus-only *Mastacembelus sp*, *Neritina sp* and *Oryzias sp*; and non-taxonomic *Mix color*.
 - *Neocaridina denticulata* kept distinct from *N. davidi*; synonym and spelling variants merged into canonical entries.
 - Batch details and evidence references: `research/catalogue/supplier/verified-lookup-batch-26.md`.
+
+## QPS Thailand supplier lookup Batch 27 — 19 December 2026
+
+- Twenty labels after *Oryzias sp* reviewed.
+- No new canonical records were required; all eligible species already had CatalogueEntry records.
+- Twelve existing records reused/enriched: *Pangio myersi*, *Vieja melanurus*, *Placidochromis electra*, *Polypterus lapradei* (excluded record), *Poptella orbicularis*, *Protomelas fenestratus*, *Protomelas taeniolatus*, *Pterophyllum altum*, *Puntigrus tetrazona*, *Rasbora borapetensis*, *Rasbora einthovenii* and *Trigonostigma espei*.
+- Eight labels held out: *Osphronemus goramy*, *Osteoglossum bicirrhosum*, *O. ferreirai*, *Oxyeleotris marmorata*, *Pangasius larnaudii*, *P. sanitwongsei*, genus-only *Phractocephalus sp* and *Pterodoras granulosus*.
+- Supplier spelling and older combinations linked to canonical records; no duplicate species entries retained.
+- Batch details and evidence references: `research/catalogue/supplier/verified-lookup-batch-27.md`.
