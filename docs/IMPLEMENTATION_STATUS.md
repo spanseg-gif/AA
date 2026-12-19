@@ -510,3 +510,10 @@ Limitations and verification still required:
 - New image status: not cleared; no new image is approved for display.
 
 - Canonical catalogue now imports batches 1–17. A fresh build and preview/deployment validation are required for these additions.
+
+## 19 December 2026 — Plant batches 13–17 build correction
+
+- The first GitHub Actions build for the batch 13–17 catalogue integration failed TypeScript validation because the `PlantCatalogueRecord.subcategory` union did not include the additional batch labels.
+- Expanded the type union to include all five subcategory labels used by batches 13–17: Sword and rosette plants, Aquatic grasses and quillworts, Additional stem plants, Aquatic ferns and fern allies, and Other submerged and marginal plants.
+- Correction commits: `2f458a6b4bfa4a170c5fb11eb569d7fd8dcfaa3c` and `737ca01c6f378d3750bfd1ec392e9da3f8c4c315`.
+- The previous failed build/deployment are not treated as successful. No subsequent GitHub Actions run was returned for the correction commits at the time of this update; TypeScript/build and deployment validation remain pending.
