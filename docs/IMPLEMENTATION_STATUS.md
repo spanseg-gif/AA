@@ -464,3 +464,7 @@ Limitations and verification still required:
 - Batch 6 and Batch 7 include several biosecurity-sensitive taxa. High-priority legal holds are recorded in the catalogue for identification/risk education only, not availability recommendations. Current consolidated NEMBA status must be verified before any public cultivation, import, possession or trade guidance.
 - No images have been cleared. No completed plant profiles are claimed. Plant selector integration in My Aquarium and species-specific plant/animal compatibility remain outstanding.
 - A validation pass is still required for batch counts, duplicate IDs, canonical mapping, TypeScript build and the current South African legal list before release.
+
+
+- **Canonical legal-review separation:** plant records flagged with a high-priority regulatory/biosecurity concern are assigned `legal-review` status and exposed separately as `PLANT_LEGAL_REVIEW_RECORDS`. They are excluded from the ordinary `PLANT_PREVIEW_RECORDS` collection. This is a data-layer separation; verify all public plant UI and search paths use the filtered collection before enabling plant browsing.
+- **Plant inventory validation:** seven batches, 20 records each (140 total), 140 unique IDs and no cross-batch duplicate IDs. These are research inventory records, not 140 completed care profiles.
