@@ -170,3 +170,14 @@ The source registers contain candidate names and some first-pass lookups, but th
 - Corrected supplier spelling *Julidochromis deckfeldi* to *Julidochromis dickfeldi* while preserving the original as an alias. The Black phantom tetra genus combination remains under taxonomy review.
 - Full evidence notes and decisions: `supplier/verified-lookup-batch-15.md`.
 - All added entries are research candidates, not completed care profiles, stocking recommendations or compatibility verdicts. South African legal/invasive checks and image licensing remain outstanding.
+
+
+## Supplier lookup Batch 16 — 19 December 2026
+
+- Source order continues immediately after *Megalamphodus megalopterus* in the Aqua Marindo exact-label register.
+- Twenty consecutive supplier labels reviewed; thirteen new canonical research candidates added to Base44 CatalogueEntry.
+- Three existing canonical records reused: *Megalamphodus rosaceus*, *Mikrogeophagus altispinosus* and *Moenkhausia costae*.
+- Supplier spelling variants were linked to canonical records: *Melanotaenia partinsoni* to *M. parkinsoni* and three misspellings of *Mikrogeophagus ramirezi* to one Ram cichlid record.
+- One unsuitable organism was flagged and excluded: *Megalops cyprinoides*, a catadromous tarpon reaching about 150 cm TL. A temporary intake row was marked excluded and is not counted as a candidate.
+- Threatened rainbowfish were added as internal conservation-review research records only; no acquisition or sourcing recommendation is made.
+- Full evidence notes and decisions: `supplier/verified-lookup-batch-16.md`.
