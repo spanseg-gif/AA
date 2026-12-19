@@ -563,6 +563,17 @@ Base44 integration access is now active. A live query on 19 December 2026 return
 - Batch record: `research/catalogue/master-intake/verified-batch-10.md`.
 
 
+
+## Master intake sequence Batch 11 — 19 December 2026
+
+- Source labels 201–220 in the Aqua-only section reviewed.
+- No new canonical CatalogueEntry records were needed; 8 existing records enriched/reused: *Pangio alcoides*, *P. bitaimac*, *P. oblonga*, *P. semicincta*, *Pelvicachromis pulcher*, *Pethia padamya*, *Platydoras costatus* and *Poecilia sphenops*.
+- Ten labels held out: six threatened *Parosphromenus* species, Critically Endangered *Paretroplus menarambo*, Endangered *Poecilia wingei*, genus-only *Parosphromenus* sp and genus-only *Periophthalmus* sp.
+- Existing *Polypterus ansorgii* (unresolved size/identity) and *P. bichir* (oversized predator) records retained excluded.
+- Duplicate retry rows for all four Pangio species merged into canonical entries; *Poecillia sphenops* mapped to *Poecilia sphenops*.
+- Batch record: `research/catalogue/master-intake/verified-batch-11.md`.
+
+
 ## QPS Thailand supplier lookup Batch 23 — 19 December 2026
 
 - First 20 QPS-only labels after the Aqua-only source list reviewed.
