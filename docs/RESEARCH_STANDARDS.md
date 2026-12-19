@@ -102,3 +102,18 @@ The canonical TypeScript contract is `src/domain/species-profile.ts`. It is an e
 - Added the Guppy evidence-backed pilot dossier.
 - Added a reusable profile detail component and connected the pilot to the Livebearers directory.
 - Remaining: migrate existing catalogue research only where claims can be traced, add more species dossiers, build robust schema/data tests, audit source accuracy and rights, and connect the rest of the catalogue/profile routes.
+
+## Explicit unknowns and batch-wide profile shells
+
+The catalogue must not wait for research completion before listing a discovered organism. Every organism record in the canonical catalogue must open an in-app structured profile. Unknown values are valid profile data and must be displayed as **Unknown — follow-up research required**. Do not omit fields, invent values, or use a website link as a substitute for the app's own profile.
+
+- Profile shells are created for every canonical organism record, including existing species previews, research candidates, aquatic plants and records under legal review.
+- A shell has lifecycle `research-in-progress`; it is not a completed, reviewed or published profile.
+- Field values remain `not-researched` until evidence is mapped to that exact field. A list of source URLs at profile level is a research lead, not proof for every claim.
+- Use `conflicting` when credible sources disagree. Preserve the alternatives and their evidence; do not average incompatible values.
+- Use `not-applicable` only when the field genuinely does not apply and the reason is recorded.
+- Every profile includes a follow-up queue for taxonomy, natural history, husbandry, feeding, behaviour, detailed reproduction/propagation, health, conservation, South African legal status, biosecurity, sourcing and image rights.
+- Legal-review entries remain visible with their hold status. Profile creation does not clear legal, conservation or biosecurity holds.
+- Incomplete profiles must not power definitive compatibility verdicts or stocking recommendations.
+
+The current master inventory at `research/structured-batches/MASTER_INDEX.md` lists all 652 organism records from the current canonical catalogue in 20-item transformation batches. This is catalogue-shell coverage, not a claim that 652 dossiers have been researched or approved.
