@@ -7,7 +7,7 @@ import {
 import {
   CHEMISTRY_TOPICS, CHEMISTRY_DIRECTORY, WATER_TYPE_LABELS,
   WATER_TYPE_CATEGORIES, type WaterType, FISH_PREVIEW_RECORDS,
-  CATALOGUE_RESEARCH_CANDIDATES, CHEMISTRY_PRODUCT_PREVIEW,
+  CATALOGUE_RESEARCH_CANDIDATES,
   type AquariumProductPreview, TREATMENT_GUIDES, FOOD_GUIDES, FEEDING_GUILDS,
   LEARNING_SOURCES, getCatalogueRecords, AQUARIUM_CATALOG,
 } from './data/aquarium-catalog';
@@ -425,13 +425,16 @@ function App() {
                                     <article><strong>Multi-purpose conditioners</strong><p>List every stated function separately and distinguish label claims from independent evidence.</p></article>
                                   </div>
                                   <h4>Product examples to verify</h4>
-                                  <div className="product-preview-grid">{CHEMISTRY_PRODUCT_PREVIEW.filter(product => ['daro-aqua-chlor','api-stress-coat','tetra-aquasafe'].includes(product.id)).map(product => <ProductPreviewCard key={product.id} product={product}/>)}</div>
+                                  <div className="product-preview-grid">{getCatalogueRecords('Chemistry', chemistryDirectorySubcategory).filter(record => record.kind === 'chemistry-product').map(record => <ProductPreviewCard key={record.id} product={record.sourceRecord as AquariumProductPreview}/>)}</div>
                                   <div className="chemistry-detail-card"><strong>Aqua Chlor — user-suggested product</strong><p>Keep this in the affordable-product research queue. The exact manufacturer, formulation and bottle label still need confirmation before recording what it treats, its dose or whether it handles chloramine as well as chlorine.</p></div>
                                 </>
-                              ) : chemistryDirectoryCategory === 'water-preparation' ? (
-                                <div className="chemistry-detail-card"><strong>Keep this separate from water conditioners</strong><p>This is a related water-preparation category, not a chlorine-removal product. Product records will be added only after label, ingredient, water-type and livestock-safety checks.</p></div>
                               ) : (
-                                <div className="chemistry-detail-card"><strong>Evidence-led information page</strong><p>This section is reserved for focused explanations, testing guidance, product information where relevant, and clear safety limitations. Content will be added only when the species or water-type context is supported.</p></div>
+                                <>
+                                  <div className="chemistry-detail-card"><strong>{subcategory.label} information</strong><p>This section is reserved for focused explanations, testing guidance and evidence-checked product references. Product placement follows the selected chemistry subcategory, not a manually assembled general list.</p></div>
+                                  <h4>Product references in this subcategory</h4>
+                                  <div className="product-preview-grid">{getCatalogueRecords('Chemistry', chemistryDirectorySubcategory).filter(record => record.kind === 'chemistry-product').map(record => <ProductPreviewCard key={record.id} product={record.sourceRecord as AquariumProductPreview}/> )}</div>
+                                  {!getCatalogueRecords('Chemistry', chemistryDirectorySubcategory).some(record => record.kind === 'chemistry-product') && <p className="topic-help">No product reference has been assigned here yet. This does not mean the category is unavailable; its educational information can still be developed independently.</p>}
+                                </>
                               )}
                             </div>
                           )}
