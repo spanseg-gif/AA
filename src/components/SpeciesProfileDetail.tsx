@@ -86,6 +86,7 @@ export default function SpeciesProfileDetail({ profile, onBack }: { profile: Str
       {profile.identity.identificationNotes && <p>{profile.identity.identificationNotes}</p>}
       <p className="profile-coverage-summary">Research coverage: {coverage.supported} supported · {coverage.provisional} provisional · {coverage.conflicting} conflicting · {coverage.notResearched} not researched · {coverage.notApplicable} not applicable</p>
     </header>
+    {profile.researchSummary && profile.researchSummary.length > 0 && <details className="structured-profile-section" open><summary>Researched species information <span>{profile.researchSummary.length} notes</span></summary><ul>{profile.researchSummary.map((note, index) => <li key={index}>{note}</li>)}</ul></details>}
     {sections.map(([title, data]) => <ProfileSection key={title} title={title} data={data}/>)}
     <details className="structured-profile-section">
       <summary>Images and image rights <span>{profile.images.length} records</span></summary>
