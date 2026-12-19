@@ -490,3 +490,6 @@ Limitations and verification still required:
 
 
 - Canonical plant catalogue integration extended to batches 8–12. A total of 240 plant research previews are inventoried; completed care profiles remain 0. Fresh build and deployment validation are required for the new code commit.
+
+
+- **Batch 8–12 type-check correction (2026-12-19):** the first build exposed a narrow batch-number union in the `makePlant` factory. Both the record type and factory parameter now include batches 1–12. A fresh build after this correction is still required; do not treat the earlier failed run as a successful validation.
