@@ -491,3 +491,12 @@ Base44 integration access is now active. A live query on 19 December 2026 return
 - Three labels held out: Endangered *Sahyadria denisonii*, extremely oversized *Acanthicus adonis* and Endangered *Amphilophus lyonsi*.
 - Three duplicate *Apistogramma agassizii* rows merged into one canonical record.
 - Batch record: `research/catalogue/master-intake/verified-batch-03.md`.
+
+## Master intake sequence Batch 04 — 19 December 2026
+
+- Source labels 61–80 in the Aqua-only section reviewed.
+- Six new canonical CatalogueEntry candidates created: *Apistogramma panduro*, *Poropanchax normani*, *Aplocheilus panchax*, *Aristochromis christyi*, *Betta api* and *Betta edithae*.
+- Three existing canonical records reused/enriched: *Apistogramma borellii*, *A. cacatuoides* and *Rocio octofasciata*.
+- Eleven labels held out: *Apistogramma nannacara*, *A. viejita*, *Astyanax fasciatus*, *Aulonocara hansbaenschi*, *Barbodes everetti*, and six threatened Betta species.
+- Duplicate *Apistogramma panduro* rows merged into one canonical record.
+- Batch record: `research/catalogue/master-intake/verified-batch-04.md`.
