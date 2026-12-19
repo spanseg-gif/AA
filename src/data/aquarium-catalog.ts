@@ -343,7 +343,7 @@ export function findCatalogueRecord(query: string): CanonicalCatalogueRecord[] {
 export function getCatalogueRecords(category: string, subcategoryId?: string): CanonicalCatalogueRecord[] {
   return AQUARIUM_CATALOG.filter(record =>
     record.mainCategory.toLowerCase() === category.toLowerCase() &&
-    (!subcategoryId || record.subcategoryId === subcategoryId),
+    (!subcategoryId || record.subcategoryId === subcategoryId || record.parentSubcategoryId === subcategoryId),
   );
 }
 
