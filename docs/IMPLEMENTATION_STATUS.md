@@ -449,3 +449,6 @@ Limitations and verification still required:
 - **Other identity caution:** `Sagittaria subulata` must be distinguished carefully from `Sagittaria platyphylla`, which is listed as invasive in South Africa.
 - **Not yet complete:** These entries are research previews, not completed care profiles. No images have been cleared. South African legal status still needs record-by-record verification. My Aquarium plant ID selection and plant/animal compatibility integration remain outstanding.
 - **Validation:** 20 Batch 2 records were counted; all IDs are unique within the batch and none duplicate Batch 1 IDs. Canonical catalogue imports and maps both batches. Build/type-check for the latest commit must be confirmed before release.
+
+
+- **Build correction:** The first Batch 2 integration build found that the regulatory-review field had been typed as one fixed literal, which rejected the per-species legal-review notes. The field type has been widened to `string`; a fresh build against the corrected main-branch state is still required before release.
