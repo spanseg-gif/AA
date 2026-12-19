@@ -71,3 +71,14 @@ Marine coral coverage includes Soft, LPS, SPS and other validated groups. Resear
 
 ## Research batch integrity
 For every supplied batch, retain original source, upload date, file identifier, item count, processed count, imported count, unresolved count, duplicate matches and reviewer. Uploading a batch does not mean it has been processed.
+
+
+## Fish catalogue batches and public visibility (19 December 2026)
+
+- Process fish research in batches of exactly 20 canonical species records wherever 20 distinct, resolvable taxa are available. If duplicates, synonyms, unresolved trade labels or legal/safety holds reduce the number, record the actual number of unique species and carry unresolved items forward; never invent a replacement species merely to fill a batch.
+- Maintain a batch ledger with batch ID, canonical species IDs, common and accepted scientific names, aliases/synonyms, source references, research status, duplicate decisions, unresolved issues, South African legal/invasive review, image-rights status and publication decision.
+- A supplier lookup, name list, single-source summary or research-candidate record is not a completed species profile.
+- Public fish directory and My Aquarium selection must not expose unverified research candidates. Keep them in GitHub research intake until identity, core care, adult size/footprint, diet, behaviour/social needs, breeding/health essentials, water-type suitability, compatibility risks, South African legal/invasive concerns and image rights have been reviewed to the release standard.
+- Publish progressively: a species that passes the release-critical review may become visible without waiting for the entire catalogue to be complete. Clearly retain any field-level uncertainty and source disagreement. Hide only the entries that remain unresolved or fail a release-critical gate; do not hide unrelated reviewed entries.
+- Research previews are not completed profiles. Keep their preview label and do not use them as compatibility verdicts or definitive stocking recommendations until the full profile and evidence gates pass.
+- After every batch, reconcile canonical IDs and aliases against the existing catalogue, update the master register and running totals, and run the build plus directory/tank-selection checks before calling the batch visible.
