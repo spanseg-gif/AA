@@ -88,7 +88,7 @@ export default function MyAquarium({onTanksChange,onSelectTank,onOpenCompatibili
 function Inhabitants({tank,onSave,onCheck}:{tank:TankRecord;onSave:(p:Partial<TankRecord>)=>void;onCheck?:(name:string,catalogueId?:string)=>void}){
  const [catalogueId,setCatalogueId]=useState(''),[query,setQuery]=useState(''),[qty,setQty]=useState('1'),list=tank.fish||[];
  const options=AQUARIUM_CATALOG.filter(record=>(record.kind==='species'||record.kind==='research-candidate')&&record.status!=='legal-review').sort((a,b)=>a.commonName.localeCompare(b.commonName));
- const normalise=(value:string)=>value.toLocaleLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').trim();
+ const normalise=(value:string)=>value.toLocaleLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim();
  const matches=normalise(query);
  const results=matches?options.filter(record=>[record.commonName,record.scientificName||'',...(record.aliases||[])].some(value=>normalise(value).includes(matches))):[];
  const selected=options.find(record=>record.id===catalogueId);
