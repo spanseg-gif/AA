@@ -311,3 +311,13 @@ The source registers contain candidate names and some first-pass lookups, but th
 - Historical combinations normalized: *Rasbora espei* → *Trigonostigma espei*; *Rasbora maculata* → *Boraras maculatus*; *Tetraodon biocellatus* → *Dichotomyctere ocellatus*; *Tetraodon leiurus* → *Pao leiurus*; *Tetraodon nigroviridis* → *Dichotomyctere nigroviridis*.
 - Batch details and evidence references: `research/catalogue/supplier/verified-lookup-batch-28.md`.
 - New records remain CatalogueEntry research candidates; none are automatically completed or published FishProfiles.
+
+
+## Supplier lookup Batch 29 — 19 December 2026 (final QPS labels)
+
+- Reviewed all six remaining QPS-only labels after *Trichogaster chuna*; this completes the 466-label Aqua Marindo/QPS exact-name comparison sequence.
+- Three new CatalogueEntry research candidates created immediately: *Trichogaster lalius*, *Physoschistura mango* (old fictitious trade name *Tuberoschistura arakanensis*) and *Yasuhikotakia morleti*.
+- Existing *Trichopodus leerii* and *Xiphophorus hellerii* records reused; supplier *Xiphophorus halleri* linked as an alias.
+- *Wallago leeli* held out: likely *Wallago/Wallagonia leerii*, a predatory catfish reaching 150 cm TL.
+- Batch details and evidence references: `research/catalogue/supplier/verified-lookup-batch-29.md`.
+- This closes the Aqua Marindo/QPS 466 printed-label sequence only; AZOO, recovered supplier lists, shrimp/invertebrate candidates and other source registers still require their own intake and reconciliation.
