@@ -115,13 +115,13 @@
 - **Propagation:** side shoots develop roots and can be divided/replanted.
 - Sources: Tropica (https://tropica.com/products/pogostemon-helferi-053h); Tropica plant profile (https://tropica.com/en/plants/plantdetails/Pogostemonhelferi%28053H%29/4499).
 
-## 17. Indian Star Plant — *Pogostemon deccanensis* (trade synonym *Pogostemon erectus*)
-- **Taxonomy correction:** current Tropica profile uses *Pogostemon deccanensis* and lists *P. erectus* as former name. Retain P. erectus as a search synonym to prevent duplicate records.
+## 17. Aquarium Trade "Pogostemon erectus" — *Pogostemon deccanensis* (trade name)
+- **Taxonomy caution:** Tropica uses *Pogostemon deccanensis* for the aquarium plant widely sold as *P. erectus*. Kew accepts true *Pogostemon erectus* as a distinct Indian species. Do not merge the true taxon with the aquarium trade misapplication; preserve the trade label as a search alias for the aquarium cultivar only.
 - **Origin:** India.
 - **Growth:** compact conifer-like stems 15–40 cm tall and 1–3 cm wide; medium growth.
-- **Care:** medium light and medium CO₂; brighter light keeps stems compact. Moderate growth, vigorous roots.
-- **Maintenance/propagation:** frequent pruning; cut shoots root when replanted.
-- Sources: Tropica (https://tropica.com/en/plants/plantdetails/Pogostemonerectus%28053F%29/4496); Tropica current product (https://tropica.com/products/pogostemon-deccanensis-053f-tc).
+- **Care:** medium light and medium CO₂; brighter light keeps stems compact. Moderate growth and vigorous roots.
+- **Maintenance/propagation:** frequent pruning; cut shoots can be replanted.
+- Sources: Tropica (https://tropica.com/en/plants/plantdetails/Pogostemonerectus%28053F%29/4496); Flowgrow (https://www.flowgrow.de/db/aquaticplants/pogostemon-deccanensis); Kew Plants of the World Online — true *P. erectus* (https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A454837-1).
 
 ## 18. Tiger Lotus — *Nymphaea lotus*
 - **Origin:** West Africa.
