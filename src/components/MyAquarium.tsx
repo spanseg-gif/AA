@@ -1,9 +1,10 @@
 import { useEffect, useState } from 'react';
+import { AQUARIUM_CATALOG } from '../data/aquarium-catalog';
 import { AlertCircle, BookOpen, ChevronRight, Plus, Trash2, Pencil, Save, X, Waves, HeartPulse } from 'lucide-react';
 
 export type TankRecord = {
   id:string; name:string; waterType?:string; volume?:string; length?:string; width?:string; height?:string;
-  fish:{id:string;name:string;quantity:number;group?:string}[]; plants?:string; equipment?:string; readings?:string;
+  fish:{id:string;name:string;quantity:number;group?:string;catalogueId?:string;scientificName?:string;catalogueStatus?:string}[]; plants?:string; equipment?:string; readings?:string;
   treatments?:string; history?:string; parameters?:Record<string,string>;
   plantEntries?:{id:string;name:string;quantity?:number;notes?:string}[];
   journal?:{id:string;category:string;title:string;body:string;createdAt:string;updatedAt?:string}[];
