@@ -421,3 +421,12 @@ Base44 integration access is now active. A live query on 19 December 2026 return
 - Three labels held out: *Mormyrus longirostris* (large specialist species), *Mugilogobius rexi* (Near Threatened) and Myleus Blackberry (unresolved trade form).
 - *Neocaridina heteropoda* linked to *N. davidi* as a synonym; *Nentina pulligera* corrected to *Neritina pulligera*.
 - Batch details and evidence references: `research/catalogue/supplier/verified-lookup-batch-17.md`.
+
+## Aqua Marindo/QPS supplier lookup Batch 18 — 19 December 2026
+
+- Twenty consecutive labels after *Neritina auriculata* reviewed.
+- Five new CatalogueEntry candidates created: *Notropis chrosomus*, *Pangio alcoides*, *P. bitaimac*, *P. oblonga* and *P. semicincta*.
+- Existing *Neritina natalensis* reused.
+- Three existing records marked excluded: *Nothobranchius guentheri* (Endangered), *Oryzias woworae* (Endangered) and *Osphronemus septemfasciatus* (oversized).
+- Eleven other labels held out due conservation status, excessive adult size, genus-only identity or unresolved trade identity, including all six named *Parosphromenus* species.
+- Batch details and evidence references: `research/catalogue/supplier/verified-lookup-batch-18.md`.
