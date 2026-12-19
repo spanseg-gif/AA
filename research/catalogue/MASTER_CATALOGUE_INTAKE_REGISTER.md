@@ -342,3 +342,11 @@ The source registers contain candidate names and some first-pass lookups, but th
 - *Premnas biaculeatus* remains needs_review because NCBI/ITIS and WoRMS/FishBase disagree on genus placement.
 - Batch details and evidence references: `research/catalogue/supplier/verified-azoo-batch-02.md`.
 - New records remain internal CatalogueEntry research candidates; none are automatically completed or published FishProfiles.
+
+## AZOO supplier intake Batch 3 — 19 December 2026 (source close-out)
+
+- Final remaining AZOO supplier row reviewed: *Ludwigia inclinata* var. *verticillata* ‘Tornado’.
+- One CatalogueEntry research candidate created immediately under accepted species *Ludwigia inclinata*; ‘Tornado’/‘Curly’/‘Twister’ retained as a trade-form variant pending verification.
+- This closes the identifiable AZOO sheet intake across Batches 1–3; it does not close the separate recovered supplier lists or the broader species research queue.
+- Batch details and evidence references: `research/catalogue/supplier/verified-azoo-batch-03.md`.
+- Candidate remains needs_review; no FishProfile was published.
