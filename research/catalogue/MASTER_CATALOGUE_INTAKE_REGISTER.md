@@ -202,3 +202,14 @@ The source registers contain candidate names and some first-pass lookups, but th
 - Held out from new app creation: unresolved *Neritina juttingae*, genus-only *Panaqolus sp* and *Parosphromenus sp*, giant *Pangasianodon hypophthalmus* under supplier synonym *Pangasius sutchi*, and threatened/critically threatened *Paretroplus menarambo* and six *Parosphromenus* species.
 - Batch details and evidence references: `research/catalogue/supplier/verified-lookup-batch-18.md`.
 - New records remain CatalogueEntry research candidates; none are automatically completed or published FishProfiles.
+
+
+## Supplier lookup Batch 19 — 19 December 2026
+
+- Source order continues immediately after *Parosphromenus sp* in the Aqua Marindo/QPS exact-label comparison.
+- Twenty consecutive labels reviewed; fifteen new CatalogueEntry research candidates created immediately in Base44.
+- Two existing records reused: *Poecilia wingei* and *Pseudomugil gertrudae*.
+- Supplier misspelling *Pseudogastromson myersi* linked to the new canonical *Pseudogastromyzon myersi* record.
+- Genus-only *Periophthalmus sp* and *Protomelas sp* were flagged and not added.
+- Batch details and evidence references: `research/catalogue/supplier/verified-lookup-batch-19.md`.
+- New records remain CatalogueEntry research candidates; none are automatically completed or published FishProfiles.
