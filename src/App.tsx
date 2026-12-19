@@ -478,7 +478,7 @@ function App() {
                         <article><strong>pH / KH buffers and mineral products</strong><p>Used only when water testing and livestock requirements show a genuine need. Incorrect or sudden changes can stress animals. Do not chase a number without understanding the source water.</p><span className="treatment-tag">Example category · water chemistry adjustment</span></article>
                       </div>
                       <h3 className="product-preview-title">Water care products — what each one is for</h3>
-                      <div className="product-preview-grid">{CHEMISTRY_PRODUCT_PREVIEW.filter(product => ['api-stress-coat','tetra-aquasafe','seachem-acid-buffer','seachem-clarity'].includes(product.id)).map(product => <ProductPreviewCard key={product.id} product={product} />)}</div>
+                      <div className="product-preview-grid">{getCatalogueRecords('Chemistry').filter(record => record.kind === 'chemistry-product' && ['conditioners','buffers','clarifiers'].includes(record.subcategoryId)).map(record => <ProductPreviewCard key={record.id} product={record.sourceRecord as AquariumProductPreview} />)}</div>
                     </div>}
                     {chemistryTreatmentTab === 'Fish' && <div className="treatment-content">
                       <h3>Fish treatments</h3>
@@ -489,8 +489,8 @@ function App() {
                         <article><strong>Supportive care</strong><p>Clean, stable, well-oxygenated water and an appropriate quarantine setup can be important. Salt is not a universal fish remedy and is unsuitable for some tankmates and plants.</p><span className="treatment-tag">Example category · supportive care</span></article>
                       </div>
                       <div className="treatment-warning"><AlertCircle size={18}/><span><strong>Cross-species warning:</strong> Some fish medicines, especially products containing copper or other invertebrate-toxic ingredients, can kill shrimp, snails and other invertebrates. Some treatments can also affect the biological filter. Check the active ingredient and label before treating a mixed tank; a separate hospital tank may be necessary.</span></div>
-                      <h3 className="product-preview-title">Examples of fish medicines listed in South Africa</h3>
-                      <div className="product-preview-grid">{CHEMISTRY_PRODUCT_PREVIEW.filter(product => ['sera-costapur','tetra-contraick'].includes(product.id)).map(product => <ProductPreviewCard key={product.id} product={product} />)}</div>
+                      <h3 className="product-preview-title">Fish medicine product references</h3>
+                      <div className="product-preview-grid">{getCatalogueRecords('Chemistry','parasites').filter(record => record.kind === 'chemistry-product').map(record => <ProductPreviewCard key={record.id} product={record.sourceRecord as AquariumProductPreview} />)}</div>
                       <p className="topic-help">These are examples, not a recommendation to medicate without confirming the disease. Read the exact bottle label, check all inhabitants and use the full labelled course.</p>
                     </div>}
                     {chemistryTreatmentTab === 'Plants' && <div className="treatment-content">
