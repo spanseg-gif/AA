@@ -25,7 +25,7 @@ export const WATER_TYPE_CATEGORIES: Record<WaterType, OrganismCategory[]> = {
     { id: 'shrimp', label: 'Shrimp', description: 'Freshwater shrimp groups', subcategories: ['Neocaridina shrimp', 'Caridina shrimp', 'Amano shrimp', 'Ghost and glass shrimp', 'Other freshwater shrimp'] },
     { id: 'crustaceans', label: 'Crayfish and other crustaceans', description: 'Freshwater crustaceans beyond shrimp', subcategories: ['Crayfish', 'Freshwater crabs', 'Other freshwater crustaceans'] },
     { id: 'snails-molluscs', label: 'Snails and molluscs', description: 'Freshwater snails and other molluscs', subcategories: ['Nerite-type snails', 'Mystery and apple snails', 'Rabbit snails', 'Ramshorn snails', 'Bladder and pond snails', 'Malaysian trumpet snails', 'Other freshwater molluscs'] },
-    { id: 'plants', label: 'Aquatic plants', description: 'Freshwater aquatic plants', subcategories: ['Rhizome plants', 'Rosette plants', 'Stem plants', 'Floating plants', 'Mosses', 'Carpeting plants', 'Bulb and tuber plants', 'Other freshwater plants'] },
+    { id: 'plants', label: 'Aquatic plants', description: 'Freshwater aquatic plants', subcategories: ['Rhizome plants', 'Rosette plants', 'Stem plants', 'Floating plants', 'Mosses', 'Carpeting plants', 'Bulb and tuber plants', 'Other freshwater plants', 'Sword and rosette plants', 'Aquatic grasses and quillworts', 'Additional stem plants', 'Aquatic ferns and fern allies', 'Other submerged and marginal plants'] },
     { id: 'invertebrates', label: 'Other freshwater invertebrates', description: 'Other verified freshwater invertebrates', subcategories: ['Freshwater clams', 'Freshwater mussels', 'Other freshwater invertebrates'] },
   ],
   Brackish: [
