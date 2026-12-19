@@ -7,7 +7,7 @@ export type CatalogueResearchCandidate = {
   summary: string;
   caution: string;
   sourceUrl: string;
-  batch: 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15;
+  batch: 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16;
   aliases?: string[];
   references?: string[];
   researchNotes?: string[];
