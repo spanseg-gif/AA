@@ -258,3 +258,14 @@ The source registers contain candidate names and some first-pass lookups, but th
 - *Aulonocara mamelela* retained as an unresolved trade identity only.
 - Batch details and evidence references: `research/catalogue/supplier/verified-lookup-batch-23.md`.
 - New records remain CatalogueEntry research candidates; none are automatically completed or published FishProfiles.
+
+
+## Supplier lookup Batch 24 — 19 December 2026
+
+- Source order continues in the QPS-only list immediately after *Aulonocara maylandi*.
+- Twenty labels reviewed; eleven new CatalogueEntry research candidates created immediately in Base44.
+- Existing *Chromobotia macracanthus* record reused.
+- Seven labels held out of new app creation: trade name *Aulonocara “Rubescens”*; Endangered/oversized *Balantiocheilos melanopterus*; oversized *Belodontichthys truncatus* and *Boesemania microlepis*; giant/critically endangered *Catlocarpio siamensis*; unverified *Chonerhinos modestus*; genus-only *Cichlasoma sp*.
+- Supplier spellings/older combinations normalized: *Beaufortia levetti* → *B. leveretti*; *Botia helodes* → *Syncrossus helodes*; *Botia modesta* → *Yasuhikotakia modesta*; *Cichlasoma severum* → *Heros severus*; *Cichlasoma trimaculatum/trimaculatus* → *Amphilophus trimaculatus*.
+- Batch details and evidence references: `research/catalogue/supplier/verified-lookup-batch-24.md`.
+- New records remain CatalogueEntry research candidates; none are automatically completed or published FishProfiles.
