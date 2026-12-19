@@ -9,7 +9,7 @@ import {
   WATER_TYPE_CATEGORIES, type WaterType, FISH_PREVIEW_RECORDS,
   CATALOGUE_RESEARCH_CANDIDATES,
   type AquariumProductPreview, TREATMENT_GUIDES, FOOD_GUIDES, FEEDING_GUILDS,
-  LEARNING_SOURCES, getCatalogueRecords, AQUARIUM_CATALOG,
+  LEARNING_SOURCES, getCatalogueRecords, AQUARIUM_CATALOG, PLANT_PREVIEW_RECORDS, PLANT_LEGAL_REVIEW_RECORDS,
 } from './data/aquarium-catalog';
 import MyAquarium from './components/MyAquarium';
 import CompatibilityAssessment from './components/CompatibilityAssessment';
@@ -18,7 +18,7 @@ import AuthPanel from './components/AuthPanel';
 import { supabase } from './auth/supabase';
 
 type TankFish = { id: string; name: string; quantity: number; group?: string; catalogueId?: string; scientificName?: string; catalogueStatus?: string };
-type Tank = { id: string; name: string; waterType: string; volume: string; length?: string; width?: string; height?: string; fish: TankFish[]; plants?: string; plantEntries?: {id:string;name:string;quantity?:number;notes?:string}[]; equipment?: string; readings?: string; treatments?: string; history?: string; parameters?:Record<string,string> };
+type Tank = { id: string; name: string; waterType: string; volume: string; length?: string; width?: string; height?: string; fish: TankFish[]; plants?: string; plantEntries?: {id:string;name:string;scientificName?:string;catalogueId?:string;catalogueStatus?:string;quantity?:number;notes?:string}[]; equipment?: string; readings?: string; treatments?: string; history?: string; parameters?:Record<string,string> };
 type FaultReport = { id:string; tankName:string; symptom:string; affected:string; started:string; progress:string; changes:string; readings:string; createdAt:string };
 const DEMO_FISH = AQUARIUM_CATALOG.filter(record => record.kind === 'species').map(record => record.commonName);
 const SELECTABLE_CATALOGUE_ORGANISMS = AQUARIUM_CATALOG.filter(record => record.kind === 'species' || record.kind === 'research-candidate').sort((a,b) => a.commonName.localeCompare(b.commonName));
@@ -130,7 +130,7 @@ function App() {
     () => categories.filter(item => item.label.toLowerCase().includes(search.toLowerCase())),
     [categories, search],
   );
-  const filteredSubcategories = useMemo(() => currentCategory?.subcategories.filter(item => item.toLowerCase().includes(directorySearch.toLowerCase())) ?? [], [currentCategory, directorySearch]);
+  const filteredSubcategories = useMemo(() => { if (!currentCategory) return []; const labels = currentCategory.id === 'plants' ? [...new Set([...currentCategory.subcategories, ...PLANT_PREVIEW_RECORDS.map(record => record.subcategory)])] : currentCategory.subcategories; return labels.filter(item => item.toLowerCase().includes(directorySearch.toLowerCase())); }, [currentCategory, directorySearch]);
   const nestedGroups = selectedSubcategory ? currentCategory?.nestedSubcategories?.[selectedSubcategory] ?? [] : [];
   const filteredNestedGroups = useMemo(() => nestedGroups.filter(item => item.toLowerCase().includes(directorySearch.toLowerCase())), [nestedGroups, directorySearch]);
   const activeDirectoryGroup = selectedGroup ?? selectedSubcategory ?? '';
@@ -140,11 +140,11 @@ function App() {
   const selectedCompatibilityTank = tanks.find(t => t.id === selectedTankId);
   const sourceCompatibilityTank = tanks.find(t => t.id === relocationSourceTankId);
   const compatibilitySubjects = compatibilityCandidate === '__whole_tank__'
-    ? [...(selectedCompatibilityTank?.fish || []).map(f => ({name:f.name,group:f.group,quantity:f.quantity,catalogueId:f.catalogueId})), ...(selectedCompatibilityTank?.plantEntries || []).map(p => ({name:p.name,group:'Plant',quantity:p.quantity || 1}))]
+    ? [...(selectedCompatibilityTank?.fish || []).map(f => ({name:f.name,group:f.group,quantity:f.quantity,catalogueId:f.catalogueId})), ...(selectedCompatibilityTank?.plantEntries || []).map(p => ({name:p.name,group:'Plant',quantity:p.quantity || 1,catalogueId:p.catalogueId}))]
     : compatibilityCandidate
       ? [{name:compatibilityCandidate,group:'Proposed addition',quantity:1,catalogueId:compatibilityCandidateId || undefined}, ...(selectedCompatibilityTank?.fish || []).map(f => ({name:f.name,group:f.group,quantity:f.quantity,catalogueId:f.catalogueId})), ...(selectedCompatibilityTank?.plantEntries || []).map(p => ({name:p.name,group:'Plant',quantity:p.quantity || 1}))]
       : relocationSourceTankId
-        ? [...(sourceCompatibilityTank?.fish || []).map(f => ({name:f.name,group:f.group,quantity:f.quantity,catalogueId:f.catalogueId})), ...(sourceCompatibilityTank?.plantEntries || []).map(p => ({name:p.name,group:'Source plant',quantity:p.quantity || 1})), ...(selectedCompatibilityTank?.fish || []).map(f => ({name:f.name,group:f.group,quantity:f.quantity,catalogueId:f.catalogueId})), ...(selectedCompatibilityTank?.plantEntries || []).map(p => ({name:p.name,group:'Destination plant',quantity:p.quantity || 1}))]
+        ? [...(sourceCompatibilityTank?.fish || []).map(f => ({name:f.name,group:f.group,quantity:f.quantity,catalogueId:f.catalogueId})), ...(sourceCompatibilityTank?.plantEntries || []).map(p => ({name:p.name,group:'Source plant',quantity:p.quantity || 1,catalogueId:p.catalogueId})), ...(selectedCompatibilityTank?.fish || []).map(f => ({name:f.name,group:f.group,quantity:f.quantity,catalogueId:f.catalogueId})), ...(selectedCompatibilityTank?.plantEntries || []).map(p => ({name:p.name,group:'Destination plant',quantity:p.quantity || 1,catalogueId:p.catalogueId}))]
         : compatibilitySpecies.filter(id=>id.trim()).map(id=>{const record=SELECTABLE_CATALOGUE_ORGANISMS.find(item=>item.id===id);return {name:record?.commonName || id,catalogueId:id,quantity:1};});
   const compatibilityTankContext = selectedCompatibilityTank ? {
     name:selectedCompatibilityTank.name,waterType:selectedCompatibilityTank.waterType,volume:selectedCompatibilityTank.volume,
@@ -281,7 +281,7 @@ function App() {
                       <div className="group-dashboard">
                         {filteredSubcategories.map((item, index) => (
                           <button className="dashboard-tile" key={item} onClick={() => { setSelectedSubcategory(item); setSelectedGroup(null); setDirectorySearch(''); }}>
-                            <span className="dashboard-number">{String(index + 1).padStart(2, '0')}</span><span><strong>{item}</strong><small>Open this group</small></span><ChevronRight size={17} />
+                            <span className="dashboard-number">{String(index + 1).padStart(2, '0')}</span><span><strong>{item}</strong><small>{currentCategory.id === 'plants' ? `${PLANT_PREVIEW_RECORDS.filter(record => record.subcategory === item).length} research previews` : (currentCategory.id === 'snails-molluscs' || currentCategory.id === 'molluscs') ? `${CATALOGUE_RESEARCH_CANDIDATES.filter(record => record.category === 'Snails and molluscs' && record.subcategory === item).length} research candidates` : 'Open this group'}</small></span><ChevronRight size={17} />
                           </button>
                         ))}
                       </div>
@@ -324,7 +324,26 @@ function App() {
                         </div>
                       ) : (currentCategory.id === 'snails-molluscs' || currentCategory.id === 'molluscs') ? (
                         <div className="candidate-research-section"><div className="fish-directory-heading"><div><h3>{activeDirectoryGroup}</h3><p>Research candidates connected to this catalogue group. Suitability and full care requirements are not yet approved.</p></div><span>{CATALOGUE_RESEARCH_CANDIDATES.filter(candidate => candidate.category === 'Snails and molluscs' && candidate.subcategory === activeDirectoryGroup).length} candidates</span></div><div className="candidate-research-grid">{CATALOGUE_RESEARCH_CANDIDATES.filter(candidate => candidate.category === 'Snails and molluscs' && candidate.subcategory === activeDirectoryGroup && (candidate.commonName + ' ' + candidate.scientificName).toLowerCase().includes(directorySearch.toLowerCase())).map(candidate => <article className="candidate-research-card" key={candidate.id}><span className="candidate-status">RESEARCH CANDIDATE · NOT VERIFIED</span><h3>{candidate.commonName}</h3><em>{candidate.scientificName}</em><p>{candidate.summary}</p><small><b>Important:</b> {candidate.caution}</small><a href={candidate.sourceUrl} target="_blank" rel="noreferrer">Open research source ↗</a></article>)}</div>{CATALOGUE_RESEARCH_CANDIDATES.filter(candidate => candidate.category === 'Snails and molluscs' && candidate.subcategory === activeDirectoryGroup).length === 0 && <div className="directory-next-level"><h3>Research queue: {activeDirectoryGroup}</h3><p>No candidate has been linked to this group yet.</p></div>}</div>
-                      ) : currentCategory.id === 'fish' ? (
+                      ) : currentCategory.id === 'plants' ? (
+                         <div className="candidate-research-section">
+                           <div className="fish-directory-heading"><div><h3>{activeDirectoryGroup}</h3><p>Plant research previews are discoverable here, but they are not completed care profiles or planting recommendations.</p></div><span>{PLANT_PREVIEW_RECORDS.filter(plant => plant.subcategory === activeDirectoryGroup).length} previews</span></div>
+                           <div className="candidate-research-grid">
+                             {PLANT_PREVIEW_RECORDS.filter(plant => plant.subcategory === activeDirectoryGroup && (plant.commonName + ' ' + plant.scientificName + ' ' + plant.aliases.join(' ')).toLowerCase().includes(directorySearch.toLowerCase())).map(plant => (
+                               <article className="candidate-research-card" key={plant.id}>
+                                 <span className="candidate-status">RESEARCH PREVIEW · NOT A COMPLETED PROFILE</span>
+                                 <h3>{plant.commonName}</h3><em>{plant.scientificName}</em>
+                                 <p>{plant.summary}</p>
+                                 <small><b>Growth form:</b> {plant.care.growthForm} · <b>Placement:</b> {plant.care.placement}</small>
+                                 <small><b>Evidence:</b> {plant.evidenceLevel}. {plant.southAfricaRegulatoryReview}</small>
+                                 <a href={plant.evidenceUrl} target="_blank" rel="noreferrer">Open research source ↗</a>
+                               </article>
+                             ))}
+                           </div>
+                           {PLANT_PREVIEW_RECORDS.filter(plant => plant.subcategory === activeDirectoryGroup).length === 0 && <div className="directory-next-level"><h3>Research queue: {activeDirectoryGroup}</h3><p>No public plant research preview is currently linked to this group. Records under legal or biosecurity review are withheld from this directory.</p></div>}
+                           {PLANT_LEGAL_REVIEW_RECORDS.filter(plant => plant.subcategory === activeDirectoryGroup).length > 0 && <div className="cross-note"><AlertCircle size={16}/> {PLANT_LEGAL_REVIEW_RECORDS.filter(plant => plant.subcategory === activeDirectoryGroup).length} record(s) in this group are withheld pending legal and biosecurity review.</div>}
+                           <div className="cross-note"><AlertCircle size={16}/> Plant names and growth-form notes are research leads only. Confirm accepted taxonomy, fully aquatic growth, aquarium husbandry, provenance and South African legal status before publication or use.</div>
+                         </div>
+                       ) : currentCategory.id === 'fish' ? (
                         <div className="fish-preview-directory">
                           <div className="fish-directory-heading"><div><h3>{activeDirectoryGroup}</h3><p>Research-backed sample profiles for preview testing. These are not yet published species profiles.</p></div><span>{FISH_PREVIEW_RECORDS.filter(fish => fish.subcategory === activeDirectoryGroup).length} sample records</span></div>
                           <div className="fish-preview-grid">
