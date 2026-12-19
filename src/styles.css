@@ -714,3 +714,5 @@
  .inhabitant-row>span{flex-basis:100%}
  .inhabitant-row .text-button{margin:0}
 }
+
+.inhabitant-search-form button{grid-column:1/-1;width:100%;justify-content:center}
