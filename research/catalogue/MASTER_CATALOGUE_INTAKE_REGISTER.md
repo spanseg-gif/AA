@@ -148,7 +148,7 @@ Classify each organism into environmental views only when suitability is support
 
 ## Current limitation
 
-Base44 integration access is now active. A live query on 19 December 2026 returned 114 FishProfile records, all drafts. The first 40 rows have been reconciled in `research/catalogue/fish/verified-fishprofile-inventory-batch-01.md` and `research/catalogue/fish/verified-fishprofile-inventory-batch-02.md`; 74 rows remain. This is a separate reconciliation stream from the 466 Aqua Marindo/QPS printed-name labels, AZOO supplier intake and recovered supplier candidates. Do not combine counts as unique species until duplicates, synonyms, morphs and unresolved trade labels are reconciled.
+Base44 integration access is now active. A live query on 19 December 2026 returned 114 FishProfile records, all drafts. The first 60 rows have been reconciled in `research/catalogue/fish/verified-fishprofile-inventory-batch-01.md`, `research/catalogue/fish/verified-fishprofile-inventory-batch-02.md` and `research/catalogue/fish/verified-fishprofile-inventory-batch-03.md`; 54 rows remain. This is a separate reconciliation stream from the 466 Aqua Marindo/QPS printed-name labels, AZOO supplier intake and recovered supplier candidates. Do not combine counts as unique species until duplicates, synonyms, morphs and unresolved trade labels are reconciled.
 
 
 
@@ -377,3 +377,12 @@ Base44 integration access is now active. A live query on 19 December 2026 return
 - Three ambiguous labels held out of confirmed species creation: Marble Eel, generic Archerfish and Lagos Red Killifish. Three morph-specific Ocellaris FishProfiles marked variant-only.
 - Batch details and evidence references: `research/catalogue/fish/verified-fishprofile-inventory-batch-02.md`.
 - First 40 of 114 existing FishProfiles now reconciled; 74 remain. All remain drafts.
+
+## Existing FishProfile inventory Batch 3 — 19 December 2026
+
+- Rows 41–60 reviewed.
+- Seven new CatalogueEntry candidates created: *Neolamprologus pulcher*, *N. brevis*, *Maylandia fainzilberi*, *Satanoperca daemon*, *Geophagus pyrocephalus*, *Laetacara thayeri* and *Apistogramma panduro*.
+- Eight existing canonical records reused/linked; one duplicate *Apistogramma cacatuoides* CatalogueEntry excluded and merged into the canonical record.
+- Four unresolved labels held out of confirmed species creation: *Neolamprologus hecqui*, generic Silver Dollar, Electric Blue Acara and generic Freshwater Angelfish.
+- Batch details and evidence references: `research/catalogue/fish/verified-fishprofile-inventory-batch-03.md`.
+- First 60 of 114 existing FishProfiles reconciled; 54 remain. All remain drafts.
