@@ -280,3 +280,13 @@ The source registers contain candidate names and some first-pass lookups, but th
 - Older combinations/typos normalized: *Crossocheilus siamensis* → *C. oblongus*; *Epalzeorhynchus kalopterus* → *Epalzeorhynchos kalopterus*; *Gymnocorym thayeri* → *Gymnocorymbus thayeri*; *Hemichromis cristatus* → *Rubricatochromis bimaculatus*.
 - Batch details and evidence references: `research/catalogue/supplier/verified-lookup-batch-25.md`.
 - New records remain CatalogueEntry research candidates; none are automatically completed or published FishProfiles.
+
+
+## Supplier lookup Batch 26 — 19 December 2026
+
+- Source order continues in the QPS-only list immediately after *Hemichromis cristatus*.
+- Twenty labels reviewed; four new CatalogueEntry research candidates created immediately in Base44.
+- Five existing canonical records reused/updated: *Megalamphodus sweglesi* (older *Hyphessobrycon sweglesi* combination), *Neolamprologus brichardi* (*Lamprologus brichardi* basionym), *Leporinus affinis* (supplier misspelling *Leoprinus affinis*), *Mikrogeophagus ramirezi* (erroneous *Microgeophagus ramirezi* spelling), and *Microdevario kubotai* (original *Microrasbora kubotai* combination).
+- Eleven labels held out of new app creation: Vulnerable *Horabagrus brachysoma*; oversized *Hydrocynus vittatus*, *Hydrolycus armatus*, *Hypostomus plecostomus*, *Leptobarbus hoevenii*, *Macrochirichthys macrochirus*, *Macrognathus zebrinus* and *Mastacembelus armatus*; Endangered *Inlecypris auropurpurea*; genus-only *Mastacembelus sp*; and generic *Mix color* label.
+- Batch details and evidence references: `research/catalogue/supplier/verified-lookup-batch-26.md`.
+- New records remain CatalogueEntry research candidates; none are automatically completed or published FishProfiles.
