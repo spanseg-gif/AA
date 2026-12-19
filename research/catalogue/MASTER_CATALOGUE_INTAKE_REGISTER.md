@@ -321,3 +321,14 @@ The source registers contain candidate names and some first-pass lookups, but th
 - *Wallago leeli* held out: likely *Wallago/Wallagonia leerii*, a predatory catfish reaching 150 cm TL.
 - Batch details and evidence references: `research/catalogue/supplier/verified-lookup-batch-29.md`.
 - This closes the Aqua Marindo/QPS 466 printed-label sequence only; AZOO, recovered supplier lists, shrimp/invertebrate candidates and other source registers still require their own intake and reconciliation.
+
+
+## AZOO supplier intake Batch 1 — 19 December 2026
+
+- First 20 supplier rows reviewed in order (freshwater fish, shrimp, then first five Ocellaris clownfish morphs).
+- Seven new CatalogueEntry records created immediately: *Peckoltia compta*, *Panaqolus albivermis*, *Placidochromis phenochilus*, *Cyprichromis leptosoma*, *Paracyprichromis nigripinnis*, *Aulonocranus dewindti* and *Amphiprion ocellaris*.
+- Existing *Vieja melanurus* and *Neocaridina davidi* records reused; three shrimp colour morphs linked to N. davidi, not duplicated.
+- Five rows held out: unresolved CW010, Yellow Head Jumbo locality/trade label, Zebra Chilumba (Maison Reef), Tapajos Red Head *Geophagus* sp. and Super Red *Ancistrus* sp.
+- Five Ocellaris captive morphs linked to one canonical *Amphiprion ocellaris* record.
+- Batch details and evidence references: `research/catalogue/supplier/verified-azoo-batch-01.md`.
+- New records remain CatalogueEntry research candidates; none are automatically completed or published FishProfiles.
