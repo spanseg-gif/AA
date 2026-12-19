@@ -16,7 +16,7 @@ import { CATALOGUE_RESEARCH_CANDIDATES as SOURCE_RESEARCH_CANDIDATES, type Catal
 import { FOOD_PRODUCT_PREVIEW as SOURCE_FOOD_PRODUCTS, CHEMISTRY_PRODUCT_PREVIEW as SOURCE_CHEMISTRY_PRODUCTS, type AquariumProductPreview } from './aquarium-products';
 import { TREATMENT_GUIDES as SOURCE_TREATMENT_GUIDES, FOOD_GUIDES as SOURCE_FOOD_GUIDES, FEEDING_GUILDS as SOURCE_FEEDING_GUILDS, LEARNING_SOURCES as SOURCE_LEARNING_SOURCES, type TreatmentGuide, type FoodGuide } from './learning-guides';
 
-export { WATER_TYPE_CATEGORIES, WATER_TYPES, WATER_TYPE_LABELS, CHEMISTRY_TOPICS, CHEMISTRY_DIRECTORY };
+export { WATER_TYPE_CATEGORIES, WATER_TYPES, WATER_TYPE_LABELS, CHEMISTRY_DIRECTORY };
 export type { WaterType } from '../domain/taxonomy';
 export type { FishPreviewRecord, CatalogueResearchCandidate, AquariumProductPreview, TreatmentGuide, FoodGuide };
 
@@ -300,7 +300,9 @@ export const CATALOGUE_COUNTS = {
   foodGuides: foodGuideRecords.length,
   treatmentGuides: treatmentGuideRecords.length,
   chemistryTopics: chemistryTopicRecords.length,
-  total: speciesRecords.length + researchRecords.length + foodRecords.length + chemistryRecords.length + foodGuideRecords.length + treatmentGuideRecords.length + chemistryTopicRecords.length,
+  feedingGuilds: feedingGuildRecords.length,
+  educationalSources: learningSourceRecords.length,
+  total: speciesRecords.length + researchRecords.length + foodRecords.length + chemistryRecords.length + foodGuideRecords.length + treatmentGuideRecords.length + chemistryTopicRecords.length + feedingGuildRecords.length + learningSourceRecords.length,
 };
 
 export function findCatalogueRecord(query: string): CanonicalCatalogueRecord[] {
@@ -324,5 +326,5 @@ export function getCatalogueRecords(category: string, subcategoryId?: string): C
 export const CATALOGUE_NAVIGATION = {
   waterTypes: WATER_TYPE_CATEGORIES,
   chemistry: CHEMISTRY_DIRECTORY,
-  foodSubcategories: SOURCE_FOOD_GUIDES.map(guide => ({ id: guide.id, label: guide.title })),
+  foodSubcategories: FOOD_GUIDES.map(guide => ({ id: guide.id, label: guide.title })),
 };
