@@ -135,11 +135,21 @@ function App() {
   const visiblePlantLegalReviewRecords = useMemo(() => PLANT_LEGAL_REVIEW_RECORDS.filter(record => record.waterTypes.includes(plantWaterType)), [plantWaterType]);
   const filteredSubcategories = useMemo(() => {
     if (!currentCategory) return [];
+    const dynamicMainCategory = currentCategory.id === 'fish'
+      ? 'Fish'
+      : currentCategory.id === 'snails-molluscs' || currentCategory.id === 'molluscs'
+        ? 'Snails and molluscs'
+        : null;
+    const discoveredGroups = dynamicMainCategory
+      ? AQUARIUM_CATALOG
+          .filter(record => record.domain === 'Organisms' && record.mainCategory === dynamicMainCategory && record.status !== 'legal-review' && (record.waterTypes.length === 0 || record.waterTypes.includes(currentWaterType)))
+          .map(record => record.subcategory)
+      : [];
     const labels = currentCategory.id === 'plants'
       ? [...new Set([...currentCategory.subcategories, ...visiblePlantPreviewRecords.map(record => record.subcategory), ...visiblePlantLegalReviewRecords.map(record => record.subcategory)])]
-      : currentCategory.subcategories;
+      : [...new Set([...currentCategory.subcategories, ...discoveredGroups])];
     return labels.filter(item => item.toLowerCase().includes(directorySearch.toLowerCase()));
-  }, [currentCategory, directorySearch, visiblePlantPreviewRecords, visiblePlantLegalReviewRecords]);
+  }, [currentCategory, currentWaterType, directorySearch, visiblePlantPreviewRecords, visiblePlantLegalReviewRecords]);
   const nestedGroups = selectedSubcategory ? currentCategory?.nestedSubcategories?.[selectedSubcategory] ?? [] : [];
   const filteredNestedGroups = useMemo(() => nestedGroups.filter(item => item.toLowerCase().includes(directorySearch.toLowerCase())), [nestedGroups, directorySearch]);
   const activeDirectoryGroup = selectedGroup ?? selectedSubcategory ?? '';
@@ -340,7 +350,7 @@ function App() {
                                 ? record.mainCategory === 'Snails and molluscs'
                                 : record.mainCategory === 'Crustaceans';
                             const waterMatch = record.waterTypes.length === 0 || record.waterTypes.includes(currentWaterType);
-                            return record.domain === 'Organisms' && record.status !== 'legal-review' && (record.mainCategory !== 'Fish' || record.status === 'published') && categoryMatch && record.subcategory === activeDirectoryGroup && waterMatch;
+                            return record.domain === 'Organisms' && record.status !== 'legal-review' && categoryMatch && record.subcategory === activeDirectoryGroup && waterMatch;
                           }).length} catalogue entries</span></div>
                           <div className="candidate-research-grid">
                             {AQUARIUM_CATALOG.filter(record => {
@@ -370,7 +380,7 @@ function App() {
                                 ? record.mainCategory === 'Snails and molluscs'
                                 : record.mainCategory === 'Crustaceans';
                             const waterMatch = record.waterTypes.length === 0 || record.waterTypes.includes(currentWaterType);
-                            return record.domain === 'Organisms' && (record.mainCategory !== 'Fish' || record.status === 'published') && categoryMatch && record.subcategory === activeDirectoryGroup && waterMatch;
+                            return record.domain === 'Organisms' && record.status !== 'legal-review' && categoryMatch && record.subcategory === activeDirectoryGroup && waterMatch;
                           }).length === 0 && <div className="directory-next-level"><h3>No entries in this group yet</h3><p>This group is ready for catalogue population. No matching records are currently assigned to it.</p></div>}
                         </div>
                       ) : currentCategory.id === 'plants' ? (
