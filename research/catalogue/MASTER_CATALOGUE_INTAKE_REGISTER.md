@@ -607,6 +607,17 @@ Base44 integration access is now active. A live query on 19 December 2026 return
 - Batch record: `research/catalogue/master-intake/verified-batch-14.md`.
 
 
+
+## Master intake sequence Batch 15 — 19 December 2026
+
+- Source labels 281–300 in the Aqua-only section reviewed.
+- No new CatalogueEntry records needed; 14 existing canonical records reused/enriched, including Tateurndina, Tatia, Thayeria, Thiara, Toxotes, Trichopodus, Trigonopoma, Trigonostigma, Uaru and Vieja.
+- Six labels held out: Vulnerable *Marosatherina ladigesi*, Endangered *Xenotoca eiseni*, genus-only *Tropheus* sp and *Tylomelania* sp, plus unresolved *Tylomelania marwoto* and *T. ziemais*.
+- Existing excluded records retained: invasive *Tarebia granifera* (South African Category 1b) and Near Threatened *Tropheus moorii*.
+- Supplier names mapped: *Tarebia lineata* → *Tarebia granifera*; *Toxotes jaculator* → *T. jaculatrix*; *Trichogaster leeri* → *Trichopodus leerii*; *Trichogaster trichopterus* → *T. trichopterus*; *Trigonopoma pauciperforata* → *T. pauciperforatum*.
+- Batch record: `research/catalogue/master-intake/verified-batch-15.md`.
+
+
 ## QPS Thailand supplier lookup Batch 23 — 19 December 2026
 
 - First 20 QPS-only labels after the Aqua-only source list reviewed.
