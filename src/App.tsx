@@ -158,7 +158,7 @@ function App() {
   const filteredNestedGroups = useMemo(() => nestedGroups.filter(item => item.toLowerCase().includes(directorySearch.toLowerCase())), [nestedGroups, directorySearch]);
   const activeDirectoryGroup = selectedGroup ?? selectedSubcategory ?? '';
   const selectedCatalogueRecord = selectedCatalogueProfileId ? AQUARIUM_CATALOG.find(record => record.id === selectedCatalogueProfileId && record.domain === 'Organisms') : undefined;
-  const selectedCatalogueProfile = selectedCatalogueRecord ? buildUnknownOrganismProfile(selectedCatalogueRecord) : undefined;
+  const selectedCatalogueProfile = selectedCatalogueRecord?.id === 'poecilia-reticulata' ? GUPPY_PROFILE_PILOT : selectedCatalogueRecord ? buildUnknownOrganismProfile(selectedCatalogueRecord) : undefined;
   const selectedTreatmentGuide = TREATMENT_GUIDES.find(item => item.id === treatmentTopic) ?? TREATMENT_GUIDES[0];
   const selectedFoodGuide = FOOD_GUIDES.find(item => item.id === foodTopic) ?? FOOD_GUIDES[0];
   const selectedFoodFish = FISH_PREVIEW_RECORDS.find(item => item.id === foodSpeciesId) ?? FISH_PREVIEW_RECORDS[0];
@@ -340,7 +340,7 @@ function App() {
                             {FISH_PREVIEW_RECORDS.filter(fish => fish.group === 'Livebearers' && (fish.commonName + ' ' + fish.scientificName + ' ' + (fish.formerNames || []).join(' ')).toLowerCase().includes(directorySearch.toLowerCase())).map(fish => (
                               <article className="species-visual-card" key={fish.id}>
                                 <div className="species-visual-photo"><img src={fish.imageUrl} alt={fish.commonName} loading="lazy" onError={event => { event.currentTarget.style.display='none'; }}/></div>
-                                <div className="species-visual-copy"><span className="candidate-status">RESEARCH PREVIEW</span><h3>{fish.commonName}</h3><em>{fish.scientificName}</em><p>{fish.adultSize} · {fish.difficulty}</p><a href={fish.imageSourceUrl} target="_blank" rel="noreferrer">Photo credit and licence ↗</a></div>
+                                <div className="species-visual-copy"><span className="candidate-status">RESEARCH PREVIEW</span><h3>{fish.commonName}</h3><em>{fish.scientificName}</em><p>{fish.adultSize} · {fish.difficulty}</p><small>Image attribution retained in catalogue data.</small><button className="back-button" onClick={() => setSelectedCatalogueProfileId(fish.id)}>Open in-app profile</button></div>
                               </article>
                             ))}
                             {('common molly poecilia sphenops molly'.includes(directorySearch.toLowerCase()) || !directorySearch) && (
