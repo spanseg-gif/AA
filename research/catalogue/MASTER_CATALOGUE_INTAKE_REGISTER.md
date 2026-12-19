@@ -269,3 +269,14 @@ The source registers contain candidate names and some first-pass lookups, but th
 - Supplier spellings/older combinations normalized: *Beaufortia levetti* → *B. leveretti*; *Botia helodes* → *Syncrossus helodes*; *Botia modesta* → *Yasuhikotakia modesta*; *Cichlasoma severum* → *Heros severus*; *Cichlasoma trimaculatum/trimaculatus* → *Amphilophus trimaculatus*.
 - Batch details and evidence references: `research/catalogue/supplier/verified-lookup-batch-24.md`.
 - New records remain CatalogueEntry research candidates; none are automatically completed or published FishProfiles.
+
+
+## Supplier lookup Batch 25 — 19 December 2026
+
+- Source order continues in the QPS-only list immediately after *Corydoras hastatus*.
+- Twenty labels reviewed; twelve new CatalogueEntry research candidates created immediately in Base44.
+- Existing *Corydoras panda* record updated to *Hoplisoma panda* under the 2024 Corydoradinae reclassification; supplier typo *Corydorus panda* retained as alias. Existing *Danio kyathit* and *Helostoma temminckii* records reused.
+- Five labels held out of new app creation: Vulnerable *Datnioides undecimradiatus*; genus-only *Dimidiochromis sp*; unresolved *Geophagus geayi*; unverified *Halophryne tryspinosus* and *Haplochromis moorii*.
+- Older combinations/typos normalized: *Crossocheilus siamensis* → *C. oblongus*; *Epalzeorhynchus kalopterus* → *Epalzeorhynchos kalopterus*; *Gymnocorym thayeri* → *Gymnocorymbus thayeri*; *Hemichromis cristatus* → *Rubricatochromis bimaculatus*.
+- Batch details and evidence references: `research/catalogue/supplier/verified-lookup-batch-25.md`.
+- New records remain CatalogueEntry research candidates; none are automatically completed or published FishProfiles.
