@@ -87,7 +87,7 @@ export default function MyAquarium({onTanksChange,onSelectTank,onOpenCompatibili
 }
 function Inhabitants({tank,onSave,onCheck}:{tank:TankRecord;onSave:(p:Partial<TankRecord>)=>void;onCheck?:(name:string,catalogueId?:string)=>void}){
  const [catalogueId,setCatalogueId]=useState(''),[qty,setQty]=useState('1'),list=tank.fish||[];
- const options=AQUARIUM_CATALOG.filter(record=>record.kind==='species'||record.kind==='research-candidate').sort((a,b)=>a.commonName.localeCompare(b.commonName));
+ const options=AQUARIUM_CATALOG.filter(record=>(record.kind==='species'||record.kind==='research-candidate')&&record.status!=='legal-review').sort((a,b)=>a.commonName.localeCompare(b.commonName));
  const selected=options.find(record=>record.id===catalogueId);
  const groupFor=(record:typeof options[number])=>record.mainCategory==='Fish'?'Fish':record.mainCategory==='Snails and molluscs'?'Snail / mollusc':record.mainCategory==='Crustaceans'?'Shrimp / crustacean':record.mainCategory;
  const add=()=>{if(!selected)return;onSave({fish:[...list,{id:uid(),catalogueId:selected.id,name:selected.commonName,scientificName:selected.scientificName,group:groupFor(selected),catalogueStatus:selected.status,quantity:Math.max(1,Number(qty)||1)}]});setCatalogueId('');};
