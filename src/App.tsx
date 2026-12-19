@@ -15,6 +15,7 @@ import MyAquarium from './components/MyAquarium';
 import CompatibilityAssessment from './components/CompatibilityAssessment';
 import SpeciesProfileDetail from './components/SpeciesProfileDetail';
 import { GUPPY_PROFILE_PILOT } from './data/species-profile-pilots/poecilia-reticulata';
+import { buildUnknownOrganismProfile } from './data/unknown-organism-profiles';
 import { useAuth } from './auth/AuthContext';
 import AuthPanel from './components/AuthPanel';
 import { supabase } from './auth/supabase';
@@ -84,6 +85,7 @@ function App() {
   const [selectedSubcategory, setSelectedSubcategory] = useState<string | null>(null);
   const [selectedGroup, setSelectedGroup] = useState<string | null>(null);
   const [showGuppyStructuredProfile, setShowGuppyStructuredProfile] = useState(false);
+  const [selectedCatalogueProfileId, setSelectedCatalogueProfileId] = useState<string | null>(null);
   const [compatibilitySpecies, setCompatibilitySpecies] = useState(['', '']);
   const [compatibilityMessage, setCompatibilityMessage] = useState('');
   const [compatibilityCandidate, setCompatibilityCandidate] = useState('');
@@ -155,6 +157,8 @@ function App() {
   const nestedGroups = selectedSubcategory ? currentCategory?.nestedSubcategories?.[selectedSubcategory] ?? [] : [];
   const filteredNestedGroups = useMemo(() => nestedGroups.filter(item => item.toLowerCase().includes(directorySearch.toLowerCase())), [nestedGroups, directorySearch]);
   const activeDirectoryGroup = selectedGroup ?? selectedSubcategory ?? '';
+  const selectedCatalogueRecord = selectedCatalogueProfileId ? AQUARIUM_CATALOG.find(record => record.id === selectedCatalogueProfileId && record.domain === 'Organisms') : undefined;
+  const selectedCatalogueProfile = selectedCatalogueRecord ? buildUnknownOrganismProfile(selectedCatalogueRecord) : undefined;
   const selectedTreatmentGuide = TREATMENT_GUIDES.find(item => item.id === treatmentTopic) ?? TREATMENT_GUIDES[0];
   const selectedFoodGuide = FOOD_GUIDES.find(item => item.id === foodTopic) ?? FOOD_GUIDES[0];
   const selectedFoodFish = FISH_PREVIEW_RECORDS.find(item => item.id === foodSpeciesId) ?? FISH_PREVIEW_RECORDS[0];
@@ -360,7 +364,8 @@ function App() {
                             return record.domain === 'Organisms' && record.status !== 'legal-review' && categoryMatch && record.subcategory === activeDirectoryGroup && waterMatch;
                           }).length} catalogue entries</span></div>
                           <div className="candidate-research-grid">
-                            {AQUARIUM_CATALOG.filter(record => {
+                            {selectedCatalogueProfile && <SpeciesProfileDetail profile={selectedCatalogueProfile} onBack={() => setSelectedCatalogueProfileId(null)} />}
+                          {AQUARIUM_CATALOG.filter(record => {
                               const categoryMatch = currentCategory.id === 'fish'
                                 ? record.mainCategory === 'Fish'
                                 : currentCategory.id === 'snails-molluscs' || currentCategory.id === 'molluscs'
@@ -376,7 +381,8 @@ function App() {
                                 {record.scientificName && <em>{record.scientificName}</em>}
                                 <p>{record.summary}</p>
                                 {record.waterTypes.length === 0 && <small><b>Water type:</b> Not yet recorded. This entry is displayed for catalogue discovery only; suitability for this aquarium type is unverified.</small>}
-                                <small className="in-app-profile-note">Research references are retained internally. Full care and breeding details are being added to this in-app profile.</small>
+                                <small className="in-app-profile-note">Research references are retained internally. Unknown fields are shown in this in-app profile and can be researched later.</small>
+                                <button className="back-button" onClick={() => setSelectedCatalogueProfileId(record.id)}>Open in-app profile</button>
                               </article>
                             ))}
                           </div>
