@@ -516,14 +516,14 @@ function App() {
                   </section>
 
                   <details className="selection-block chemistry-brands">
-                    <summary><h2>Brands and South African product availability</h2><span>Expand product-source references</span></summary>
-                    <p className="chemistry-readable">These are research examples, not endorsements. Availability varies by retailer and must be checked for each exact product.</p>
+                    <summary><h2>Brand and product identification</h2><span>Educational information only</span></summary>
+                    <p className="chemistry-readable">Brand names are included only to help identify product families and understand label claims. Aquarium Adventures does not direct visitors to shops, dealers, manufacturer sales pages or product-purchase links.</p>
                     <div className="brand-evidence-grid">
-                      <article><strong>API</strong><span>Conditioners, bacteria starters, test kits, pH products and medications. A South African API range is listed through the manufacturer and local retailers.</span><a href="https://apifishcare.co.za/products/" target="_blank" rel="noreferrer">South African product range ↗</a></article>
-                      <article><strong>Seachem</strong><span>Conditioners, biological filtration products, test alerts, buffers and specialist planted/reef products. South African dealers are listed by Seachem.</span><a href="https://www.seachem.com/where-to-buy.php" target="_blank" rel="noreferrer">Dealer locator ↗</a></article>
-                      <article><strong>Tetra, Sera and JBL</strong><span>Brands reported by South African aquarium retailers. Verify the exact product and current stock before listing it as locally available.</span><a href="https://www.wazeersaquariums.co.za/index.php/about-us" target="_blank" rel="noreferrer">South African retailer brand list ↗</a></article>
+                      <article><strong>API</strong><span>Product families include water conditioners, biological filtration support, test kits, pH products and fish treatments. Verify the exact formulation and current label before recording a use.</span></article>
+                      <article><strong>Seachem</strong><span>Product families include conditioners, biological filtration products, buffers and specialist planted-aquarium or reef products. Distinguish manufacturer claims from independent evidence.</span></article>
+                      <article><strong>Tetra, Sera and JBL</strong><span>Product families cover foods, water preparation, testing and treatments. Each product must be assessed individually; a brand name alone does not establish suitability.</span></article>
                     </div>
-                    <div className="cross-note"><BookOpen size={17}/> Every future product entry must state what it treats, what it must not be used with, active ingredients where available, aquarium type, target species, label dose, warnings, South African source and last-checked date. Product images need reuse permission or a suitable licence.</div>
+                    <div className="cross-note"><BookOpen size={17}/> Product records are educational references, not offers for sale. Future records must state the intended use, exclusions, active ingredients where available, aquarium type, target species, label directions, warnings, evidence source and last-checked date. Product images need reuse permission or a suitable licence.</div>
                   </details>
                 </div>
               )}
