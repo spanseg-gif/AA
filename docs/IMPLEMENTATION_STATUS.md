@@ -536,3 +536,13 @@ Limitations and verification still required:
 - Other organism categories retain their existing preview visibility rules; this change is limited to Fish.
 - A fish candidate must be promoted only after the research and publication gates in `docs/RESEARCH_STANDARDS.md` are met. Completed species should be made visible progressively, batch by batch; unresolved entries remain hidden.
 - This is a source-code change only. GitHub Actions, deployed preview, browser/device behaviour and end-to-end My Aquarium selection still require verification. Do not claim live deployment until those checks pass.
+
+
+## 19 December 2026 — GitHub-first and catalogue navigation corrections
+
+- GitHub is the sole active project source for code, research, documentation and release work. Older references to Base44 as the active reference/source are historical notes and do not direct current development.
+- Corrected the fish research intake syntax defects discovered by GitHub Actions. The malformed batch boundary and L187 pleco names had prevented TypeScript compilation; follow-up CI must confirm the repair.
+- Restored discovery visibility for unverified fish research candidates: they appear in the public catalogue with explicit research-only labels and are not presented as completed profiles or stocking advice. They remain excluded from My Aquarium's selectable organism list until explicitly published.
+- Added dynamic subcategory navigation for fish and snail/mollusc catalogue records so research groups not already listed in the static taxonomy can still be browsed. Directory counts and empty states now follow the visible, non-legal-hold records.
+- Legal/biosecurity-review records remain excluded from ordinary public discovery. Plants retain their separate legal-review filter and research-preview labels.
+- This is a code change, not proof of successful deployment. Build, browser/mobile interaction, all water-type routes, category counts, search, and tank-selection gating must pass before this checkpoint is marked verified.
