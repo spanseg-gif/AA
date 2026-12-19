@@ -509,6 +509,17 @@ Base44 integration access is now active. A live query on 19 December 2026 return
 - Seven labels held out: five threatened Betta species, genus-only *Brachygobius sp* and Endangered *Cambarellus patzcuarensis*.
 - Batch record: `research/catalogue/master-intake/verified-batch-05.md`.
 
+
+## Master intake sequence Batch 06 — 19 December 2026
+
+- Source labels 101–120 in the Aqua-only section reviewed.
+- Nine new canonical CatalogueEntry records created: *Geophagus sveni*, *G. winemilleri*, *Guianacara dacrya*, *G. owroewefi*, *G. sphenozona*, *Haludaria fasciata*, *Hemigrammus erythrozonus*, *Psalidodon anisitsi* and *Holopristis ocellifera*.
+- Six existing canonical records reused/enriched: *Gymnocorymbus ternetzi*, *Gyrinocheilus aymonieri*, *Nimbochromis venustus*, *Hasemania nana*, *Helostoma temminckii* and *Hemigrammus rodwayi*.
+- Five labels held out: large amphidromous *Giuris margaritaceus*, Endangered *Glossolepis incisus*, Endangered *Gymnogeophagus caaguazuensis*, large specialist moray *Gymnothorax polyuranodon* and unidentified trade label *Haplochromis red*.
+- Supplier names mapped to accepted/current combinations: *Haplochromis venustus* → *Nimbochromis venustus*; *Hemigrammus caudovittatus* → *Psalidodon anisitsi*; *Hemigrammus ocellifer* → *Holopristis ocellifera*.
+- Batch record: `research/catalogue/master-intake/verified-batch-06.md`.
+
+
 ## QPS Thailand supplier lookup Batch 23 — 19 December 2026
 
 - First 20 QPS-only labels after the Aqua-only source list reviewed.
