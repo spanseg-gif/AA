@@ -1,12 +1,12 @@
 # Master structured catalogue transformation inventory
 
-**Batch size:** 20 items. **Total inventoried:** 645. **Fish/invertebrate research candidates:** 605. **Aquatic plants:** 40. **Transformation batches:** 33.
+**Batch size:** 20 items. **Total inventoried:** 652. **Research candidates:** 605. **Aquatic plants:** 40. **Existing species preview records:** 7. **Transformation batches:** 33.
 
 ## Rule
 
 Every organism must have an in-app profile shell. If information is not known, record **Unknown — follow-up research required** in the relevant field. Never omit a field merely because research is missing; never guess. Supported values need field-level evidence. Conflicting evidence remains visible. Not-applicable requires a reason. Incomplete profiles remain discoverable but must not be treated as verified stocking or compatibility advice.
 
-The app generates profile shells from the organism records in `AQUARIUM_CATALOG` via `buildUnknownOrganismProfile`. Original catalogue lifecycle/legal status is preserved. Shell creation is not the same as research completion or publication approval.
+The app generates profile shells from organism records in `AQUARIUM_CATALOG` via `buildUnknownOrganismProfile`. The researched Guppy pilot is used in place of its generic shell. Original catalogue lifecycle/legal status is preserved. Shell creation is not research completion or publication approval.
 
 ## Full inventory by 20-item transformation batch
 
@@ -810,7 +810,7 @@ The app generates profile shells from the organism records in `AQUARIUM_CATALOG`
 | 19 | `aponogeton-ulvaceus` | Lace-Leaved Aponogeton | see plant record | plant catalogue |
 | 20 | `ceratopteris-thalictroides` | Water Sprite | see plant record | plant catalogue |
 
-### Transformation batch 033 (5 items)
+### Transformation batch 033 (12 items)
 
 | # | Canonical ID | Common name | Scientific name / identifier | Original source batch |
 |---:|---|---|---|---|
@@ -819,16 +819,23 @@ The app generates profile shells from the organism records in `AQUARIUM_CATALOG`
 | 3 | `sagittaria-subulata` | Dwarf Sagittaria | see plant record | plant catalogue |
 | 4 | `bacopa-monnieri` | Brahmi | see plant record | plant catalogue |
 | 5 | `hygrophila-auriculata` | Marsh Barbel | see plant record | plant catalogue |
+| 6 | `poecilia-reticulata` | Guppy | Poecilia reticulata | existing species preview |
+| 7 | `paracheirodon-innesi` | Neon tetra | Paracheirodon innesi | existing species preview |
+| 8 | `betta-splendens` | Siamese fighting fish (Betta) | Betta splendens | existing species preview |
+| 9 | `xiphophorus-maculatus` | Platy | Xiphophorus maculatus | existing species preview |
+| 10 | `danio-rerio` | Zebra danio | Danio rerio | existing species preview |
+| 11 | `osteogaster-aenea` | Bronze cory | Osteogaster aenea | existing species preview |
+| 12 | `puntius-titteya` | Cherry barb | Puntius titteya | existing species preview |
 
 ## Follow-up research checklist for every entry
 
-1. Accepted taxonomy, synonymy, trade names, locality/morph identity and diagnostic identification.
-2. Natural range, habitat, ecology and conservation.
-3. Water type and parameters, tolerance vs preferred conditions, tank footprint, adult size, lifespan, substrate, flow, cover, light and filtration.
-4. Diet, feeding method, aquarium foods, frequency and nutrition cautions.
-5. Temperament, social structure, group/sex ratios, territoriality, predation and tankmate risks.
-6. Detailed reproduction or propagation appropriate to the organism: sex differences, maturity, courtship, mating/spawning sequence, triggers, eggs/embryos, gestation/incubation, hatching/birth, larvae/fry, parental care, rearing, brood size/frequency, hybridisation and breeding failures; plants get propagation; crustaceans/molluscs get larval and salinity details where relevant; corals/anemones get symbiosis and propagation.
-7. Health sensitivities, South African legal status, invasive/biosecurity risk and responsible sourcing.
-8. Verified species image, creator, licence and attribution.
+1. Confirm accepted taxonomy, synonymy, trade names, locality/morph identity and diagnostic identification.
+2. Research natural range, habitat, ecology and conservation.
+3. Research water type and parameters, tolerance vs preferred conditions, tank footprint, adult size, lifespan, substrate, flow, cover, light and filtration.
+4. Research diet, feeding method, aquarium foods, frequency and nutrition cautions.
+5. Research temperament, social structure, group/sex ratios, territoriality, predation and tankmate risks.
+6. Research detailed reproduction or propagation appropriate to the organism: sex differences, maturity, courtship, mating/spawning sequence, triggers, eggs/embryos, gestation/incubation, hatching/birth, larvae/fry, parental care, rearing, brood size/frequency, hybridisation and breeding failures; plants get propagation; crustaceans/molluscs get larval and salinity details where relevant; corals/anemones get symbiosis and propagation.
+7. Check health sensitivities, South African legal status, invasive/biosecurity risk and responsible sourcing.
+8. Verify actual species imagery, creator, licence and attribution.
 
-**Completion definition:** A batch is transformed when all entries are in the app with profile shells and explicit unknown fields. It is researched/reviewed only when the follow-up fields are evidence-backed and review gates pass.
+**Completion definition:** A batch is transformed when all entries are in the app with profile shells and explicit unknown fields. It is researched/reviewed only when follow-up fields are evidence-backed and review gates pass.
