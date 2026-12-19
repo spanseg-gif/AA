@@ -525,3 +525,12 @@ Base44 integration access is now active. A live query on 19 December 2026 return
 - Four labels held out: *Cichlasoma sp*, *Crossocheilus siamensis*, Vulnerable *Datnioides undecimradiatus* and *Dimidiochromis sp*.
 - *Cichlasoma trimaculatum* and *C. trimaculatus* merged into one *Amphilophus trimaculatus* canonical record.
 - Batch details and evidence references: `research/catalogue/supplier/verified-lookup-batch-24.md`.
+
+## QPS Thailand supplier lookup Batch 25 — 19 December 2026
+
+- Twenty labels after *Epalzeorhynchos frenatus* reviewed.
+- Five new canonical CatalogueEntry records created: *Guianacara geayi*, *Batrachomoeus trispinosus*, *Cyrtocara moorii*, *Rubricatochromis cristatus* and *Hypostomus plecostomus*.
+- Eleven existing records reused/enriched: *Epalzeorhynchos kalopterus*, *Geophagus surinamensis*, *Gymnocorymbus thayeri*, *Gyrinocheilus aymonieri*, *Helostoma temminckii*, *Megalamphodus sweglesi*, *Indostomus paradoxus*, *Kryptopterus bicirrhis*, *Labeotropheus trewavasae*, *Neolamprologus brichardi* and *Leporinus affinis*.
+- Four labels held out: Vulnerable *Horabagrus brachysoma*, oversized *Hydrocynus vittatus* and *Hydrolycus armatus*, and Endangered *Inlecypris auropurpurea*.
+- Genus, spelling and synonym corrections were linked to canonical records; no duplicate species entries retained.
+- Batch details and evidence references: `research/catalogue/supplier/verified-lookup-batch-25.md`.
