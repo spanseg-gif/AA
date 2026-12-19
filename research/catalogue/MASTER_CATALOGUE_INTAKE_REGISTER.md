@@ -500,3 +500,11 @@ Base44 integration access is now active. A live query on 19 December 2026 return
 - Eleven labels held out: *Apistogramma nannacara*, *A. viejita*, *Astyanax fasciatus*, *Aulonocara hansbaenschi*, *Barbodes everetti*, and six threatened Betta species.
 - Duplicate *Apistogramma panduro* rows merged into one canonical record.
 - Batch record: `research/catalogue/master-intake/verified-batch-04.md`.
+
+## Master intake sequence Batch 05 — 19 December 2026
+
+- Source labels 81–100 in the Aqua-only section reviewed.
+- Ten new canonical CatalogueEntry candidates created: *Boehlkea fredcochui*, *Boraras merah*, *Syncrossus hymenophysa*, *Danio rerio*, *Brevibora cheeya*, *Cambarellus diminutus*, *Chalceus erythrurus*, *Chilodus punctatus*, *Cincelichthys bocourti* and *Mesoheros festae*.
+- Three existing canonical records reused/enriched: *Boraras brigittae*, *B. maculatus* and *Chromobotia macracanthus*.
+- Seven labels held out: five threatened Betta species, genus-only *Brachygobius sp* and Endangered *Cambarellus patzcuarensis*.
+- Batch record: `research/catalogue/master-intake/verified-batch-05.md`.
