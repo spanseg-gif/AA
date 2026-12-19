@@ -63,6 +63,50 @@ All 20 records are present in `FRESHWATER_PLANT_BATCH_01` and included in `AQUAR
 5. Check plant-specific animal safety and compatibility evidence; do not infer safety solely from a plant being commonly sold for aquaria.
 6. Connect My Aquarium plant entries to catalogue IDs and then test plant lookup and plant/animal compatibility paths. The current plant editor remains a free-text personal note field until that integration is implemented and tested.
 
+
+
+### Batch 2 — Freshwater aquatic and wetland-edge plants
+
+Added 20 new records in `FRESHWATER_PLANT_BATCH_02` and connected them to the canonical `AQUARIUM_CATALOG`. All are research previews; none is a completed care profile.
+
+| # | Common name | Scientific name | Catalogue subcategory |
+|---:|---|---|---|
+| 1 | Pinnatifid Hygrophila | `Hygrophila pinnatifida` | Stem plants |
+| 2 | Water Wisteria | `Hygrophila difformis` | Stem plants |
+| 3 | Temple Plant | `Hygrophila corymbosa` | Stem plants |
+| 4 | Scarlet Temple | `Alternanthera reineckii` | Stem plants |
+| 5 | Wallich’s Rotala | `Rotala wallichii` | Stem plants |
+| 6 | Giant Red Rotala | `Rotala macrandra` | Stem plants |
+| 7 | Asian Ambulia | `Limnophila sessiliflora` | Stem plants |
+| 8 | Rice Paddy Herb | `Limnophila aromatica` | Stem plants |
+| 9 | Stargrass | `Heteranthera zosterifolia` | Stem plants |
+| 10 | Stream Bogmoss | `Mayaca fluviatilis` | Stem plants |
+| 11 | Downoi (Little Star) | `Pogostemon helferi` | Rosette plants |
+| 12 | Indian Star Plant | `Pogostemon erectus` | Stem plants |
+| 13 | Tiger Lotus | `Nymphaea lotus` | Bulb and tuber plants |
+| 14 | Lace-Leaved Aponogeton | `Aponogeton ulvaceus` | Bulb and tuber plants |
+| 15 | Water Sprite | `Ceratopteris thalictroides` | Other freshwater plants |
+| 16 | Glosso | `Glossostigma elatinoides` | Carpeting plants |
+| 17 | Brazilian Micro Sword | `Lilaeopsis brasiliensis` | Carpeting plants |
+| 18 | Dwarf Sagittaria | `Sagittaria subulata` | Carpeting plants |
+| 19 | Brahmi | `Bacopa monnieri` | Other freshwater plants |
+| 20 | Marsh Barbel | `Hygrophila auriculata` | Other freshwater plants |
+
+#### Batch 2 legal and identification holds
+
+- `Limnophila sessiliflora` is marked **high-risk regulatory hold**. South African historical regulatory and research sources identify it among prohibited/high-risk aquarium macrophytes. The current consolidated legal position must be checked before the public app treats it as available or provides cultivation, propagation, trade or import guidance.
+- `Hygrophila auriculata` is documented by SANBI as occurring naturally in Limpopo, Mpumalanga and KwaZulu-Natal, in marshes and water margins. It is classified here as an emergent/marginal wetland plant, not as a permanently submerged aquarium stem.
+- `Sagittaria subulata` must not be confused with `Sagittaria platyphylla`, which is listed as invasive in South Africa.
+- The previous Batch 1 record `Helanthium tenellum` has been flagged for urgent taxonomic/legal review because the 2020 DFFE list names `Echinodorus tenellus` as Category 1b. Whether the names are treated as taxonomic synonyms in the relevant legal list must be confirmed before public guidance.
+
+#### Batch 2 outstanding checks
+
+1. Verify current South African legal status for every taxon against the latest consolidated Gazette, DFFE notices and any provincial rules. Historical lists are not sufficient where a newer list replaced them.
+2. Confirm current accepted names and synonyms, especially trade forms and taxa with former aquarium names.
+3. Expand research previews into full profiles with habitat, emersed/submerged form, parameters, mature size, propagation, nutrient and light needs, sensitivities and animal interactions.
+4. Clear image rights and attribution before displaying photographs.
+5. Connect plant entries to My Aquarium IDs and test the plant lookup and compatibility pathways.
+
 ## Next population work
 
 Continue the freshwater plant inventory in the next batch of approximately 20 distinct taxa. Before adding them, check for overlap with this batch and with any records discovered elsewhere in the repository. Then proceed through freshwater invertebrates and fish, followed by brackish and marine organisms, while maintaining separate counts for previews, candidates, reviewed profiles and published profiles.
