@@ -585,6 +585,17 @@ Base44 integration access is now active. A live query on 19 December 2026 return
 - Batch record: `research/catalogue/master-intake/verified-batch-12.md`.
 
 
+
+## Master intake sequence Batch 13 — 19 December 2026
+
+- Source labels 241–260 in the Aqua-only section reviewed.
+- Seven new canonical CatalogueEntry records created: *Dawkinsia arulius*, *Striuntius lateristriga*, *Striuntius lineatus*, *Oliotius oligolepis*, *Puntius sachsii*, *Desmopuntius rhomboocellatus* and *Puntigrus tetrazona*.
+- Nine existing canonical records reused/enriched: *Rasbora kalochroma*, *Schismatogobius ampluvinculus*, *Sciaenochromis fryeri*, *Selenotoca multifasciata*, *Semaprochilodus taeniurus*, *Sicyopterus lagocephalus*, *S. longifilis*, *Sicyopus auxilimentus* and *S. zosterophorum*.
+- Four labels held out: Vulnerable *Pethia nigrofasciata*, oversized *Barbonymus schwanefeldii*, genus-only *Rineloricaria* sp and Endangered *Sawbwa resplendens*.
+- Supplier names mapped: *Puntius lateristriga* → *Striuntius lateristriga*; *P. lineatus* → *S. lineatus*; *P. oligolepis* → *Oliotius oligolepis*; *P. rhombocellatus* → *Desmopuntius rhomboocellatus*; *P. tetrazona* → *Puntigrus tetrazona*; *P. sachsi* → *Puntius sachsii*; *Sicyopus exallisquamulus* → *S. auxilimentus*.
+- Batch record: `research/catalogue/master-intake/verified-batch-13.md`.
+
+
 ## QPS Thailand supplier lookup Batch 23 — 19 December 2026
 
 - First 20 QPS-only labels after the Aqua-only source list reviewed.
