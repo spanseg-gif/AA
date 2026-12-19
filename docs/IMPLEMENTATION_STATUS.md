@@ -517,3 +517,13 @@ Limitations and verification still required:
 - Expanded the type union to include all five subcategory labels used by batches 13–17: Sword and rosette plants, Aquatic grasses and quillworts, Additional stem plants, Aquatic ferns and fern allies, and Other submerged and marginal plants.
 - Correction commits: `2f458a6b4bfa4a170c5fb11eb569d7fd8dcfaa3c` and `737ca01c6f378d3750bfd1ec392e9da3f8c4c315`.
 - The previous failed build/deployment are not treated as successful. No subsequent GitHub Actions run was returned for the correction commits at the time of this update; TypeScript/build and deployment validation remain pending.
+ 
+## 19 December 2026 — Plant and snail directory wiring repair
+ 
+- Audited the current React directory and canonical catalogue. Plant records were present in the canonical catalogue, but the public organism directory had no plant rendering branch; the fallback always displayed an empty research-queue message.
+- Added the missing plant directory rendering branch, dynamic plant subcategory discovery, plant research-preview cards and count-only notices for records withheld under legal/biosecurity review.
+- Added the five populated plant subcategory labels introduced in batches 13–17 to freshwater taxonomy.
+- Updated My Aquarium's Plants & aquascape editor to select canonical plant research previews, retain canonical IDs and scientific names, exclude legal-review records, and preserve free-text entries for unlisted plants.
+- Passed catalogue IDs for selected plants into tank compatibility context where available.
+- Snail audit found only two freshwater snail/mollusc research candidates currently linked: Clithon corona and Faunus ater. Other groups are empty because no candidates have yet been added; per-group counts are now shown to make that distinction visible.
+- Browser/device testing remains required. A successful TypeScript build alone does not prove that the directory renders correctly at runtime.
