@@ -361,7 +361,7 @@ function App() {
                                 ? record.mainCategory === 'Snails and molluscs'
                                 : record.mainCategory === 'Crustaceans';
                             const waterMatch = record.waterTypes.length === 0 || record.waterTypes.includes(currentWaterType);
-                            return record.domain === 'Organisms' && record.status !== 'legal-review' && categoryMatch && record.subcategory === activeDirectoryGroup && waterMatch;
+                            return record.domain === 'Organisms' && categoryMatch && record.subcategory === activeDirectoryGroup && waterMatch;
                           }).length} catalogue entries</span></div>
                           <div className="candidate-research-grid">
                             {selectedCatalogueProfile && <SpeciesProfileDetail profile={selectedCatalogueProfile} onBack={() => setSelectedCatalogueProfileId(null)} />}
@@ -373,7 +373,7 @@ function App() {
                                   : record.mainCategory === 'Crustaceans';
                               const waterMatch = record.waterTypes.length === 0 || record.waterTypes.includes(currentWaterType);
                               const searchText = [record.commonName, record.scientificName || '', ...record.aliases].join(' ').toLowerCase();
-                              return record.domain === 'Organisms' && record.status !== 'legal-review' && categoryMatch && record.subcategory === activeDirectoryGroup && waterMatch && searchText.includes(directorySearch.toLowerCase());
+                              return record.domain === 'Organisms' && categoryMatch && record.subcategory === activeDirectoryGroup && waterMatch && searchText.includes(directorySearch.toLowerCase());
                             }).map(record => (
                               <article className="candidate-research-card" key={record.id}>
                                 <span className="candidate-status">{record.status === 'research-candidate' ? 'RESEARCH CANDIDATE · NOT VERIFIED' : record.status === 'research-preview' ? 'RESEARCH PREVIEW · NOT A COMPLETED PROFILE' : record.status === 'legal-review' ? 'LEGAL / BIOSECURITY REVIEW' : record.status.toUpperCase()}</span>
@@ -393,7 +393,7 @@ function App() {
                                 ? record.mainCategory === 'Snails and molluscs'
                                 : record.mainCategory === 'Crustaceans';
                             const waterMatch = record.waterTypes.length === 0 || record.waterTypes.includes(currentWaterType);
-                            return record.domain === 'Organisms' && record.status !== 'legal-review' && categoryMatch && record.subcategory === activeDirectoryGroup && waterMatch;
+                            return record.domain === 'Organisms' && categoryMatch && record.subcategory === activeDirectoryGroup && waterMatch;
                           }).length === 0 && <div className="directory-next-level"><h3>No entries in this group yet</h3><p>This group is ready for catalogue population. No matching records are currently assigned to it.</p></div>}
                         </div>
                       ) : currentCategory.id === 'plants' ? (
