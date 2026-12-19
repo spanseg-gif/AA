@@ -224,3 +224,14 @@ The source registers contain candidate names and some first-pass lookups, but th
 - *Pseudotropheus acei* recorded as an unresolved trade identity, not a formally described species.
 - Batch details and evidence references: `research/catalogue/supplier/verified-lookup-batch-20.md`.
 - New records remain CatalogueEntry research candidates; none are automatically completed or published FishProfiles.
+
+
+## Supplier lookup Batch 21 — 19 December 2026
+
+- Source order continues immediately after *Rineloricaria sp* in the Aqua Marindo/QPS exact-label comparison.
+- Twenty consecutive labels reviewed; sixteen new CatalogueEntry research candidates created immediately in Base44.
+- Existing *Sciaenochromis fryeri* record reused.
+- Genus-only *Rineloricaria sp*, Endangered *Sawbwa resplendens* and unverified *Stiphodon annieae* held out of new app creation.
+- Supplier *Sicyopus exallisquamulus* linked to accepted *Sicyopus auxilimentus* rather than duplicated; *Stipodon elegans* corrected to *Stiphodon elegans*.
+- Batch details and evidence references: `research/catalogue/supplier/verified-lookup-batch-21.md`.
+- New records remain CatalogueEntry research candidates; none are automatically completed or published FishProfiles.
