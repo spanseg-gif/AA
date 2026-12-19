@@ -651,7 +651,7 @@ The source-order intake streams now recorded are:
 - Seven new canonical CatalogueEntry candidates created: *Acantopsis dialuzona*, *Andinoacara rivulatus*, *Rocio octofasciata*, *Aulonocara maylandi*, *Beaufortia leveretti*, *Syncrossus helodes* and *Yasuhikotakia modesta*.
 - Six existing entries enriched: *Aulonocara jacobfreibergi*, *Boraras naevus*, *B. urophthalmoides*, *Botia striata*, *Brachygobius doriae* and *Carinotetraodon travancoricus*.
 - Seven labels held out and not added: *Ancistrus sp*, unverified *Aulonocara mamelela* and *A. rubencens*, Endangered *Balantiocheilos melanopterus*, and oversized river fishes *Belodontichthys truncatus*, *Boesemania microlepis* and *Catlocarpio siamensis*.
-- Batch details and evidence references: `research/catalogue/supplier/verified-lookup-batch-23.md`.
+- Batch details and evidence references: `research/catalogue/supplier/qps-only-verified-batch-23.md`.
 
 ## QPS Thailand supplier lookup Batch 24 — 19 December 2026
 
