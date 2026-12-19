@@ -1,6 +1,6 @@
 # Master structured catalogue transformation inventory
 
-**Batch size:** 20 items. **Total inventoried:** 652. **Research candidates:** 605. **Aquatic plants:** 40. **Existing species preview records:** 7. **Transformation batches:** 33.
+**Batch size:** 20 items. **Total inventoried:** 664. **Research candidates:** 617. **Aquatic plants:** 40. **Existing species preview records:** 7. **Transformation batches:** 33 (652 inventoried entries), plus 12 recovered catalogue records previously omitted from the master inventory.
 
 ## Rule
 
@@ -840,6 +840,26 @@ The app generates profile shells from organism records in `AQUARIUM_CATALOG` via
 
 **Completion definition:** A batch is transformed when all entries are in the app with profile shells and explicit unknown fields. It is researched/reviewed only when follow-up fields are evidence-backed and review gates pass.
 
+
+
+## Inventory reconciliation addendum — 12 recovered catalogue records
+
+A final source-code audit found 12 canonical records already present in `src/data/catalogue-research.ts` (original source batch 13) but absent from the 652-row master inventory. They are now included in the total and have in-app research notes. This is a reconciliation addendum, not a new transformation batch.
+
+| # | Canonical ID | Common name | Scientific name / identifier | Original source batch |
+|---:|---|---|---|---:|
+| 1 | `rineloricaria-fallax` | Whiptail catfish | Rineloricaria fallax | 13 |
+| 2 | `rineloricaria-lanceolata` | Lanceolate whiptail catfish | Rineloricaria lanceolata | 13 |
+| 3 | `rineloricaria-morrowi` | Morrow's whiptail catfish | Rineloricaria morrowi | 13 |
+| 4 | `rineloricaria-parva` | Dwarf whiptail catfish | Rineloricaria parva | 13 |
+| 5 | `rineloricaria-sp-l010a` | Red lizard whiptail (L010a) | Rineloricaria sp. L010A | 13 |
+| 6 | `farlowella-spp` | Twig catfish (Farlowella group) | Farlowella spp. | 13 |
+| 7 | `sturisoma-aureum` | Golden royal whiptail | Sturisomatichthys aureus | 13 |
+| 8 | `sturisoma-barbatum` | Royal whiptail catfish | Sturisoma barbatum | 13 |
+| 9 | `sturisoma-panamense` | Royal twig catfish | Sturisomatichthys panamensis | 13 |
+| 10 | `pseudohemiodon-apithanos` | Chameleon whiptail catfish | Pseudohemiodon apithanos | 13 |
+| 11 | `lamontichthys-filamentosus` | Filamented whiptail catfish | Lamontichthys filamentosus | 13 |
+| 12 | `za-marine-strombus-mutabilis` | Forum-listed Strombus mutabilis | Maculastrombus mutabilis | 13 |
 
 ## Detailed research dossiers
 - [Cross-batch backfill — 32 previously unmapped catalogue records](profiles/cross-batch-backfill-32.md): research summaries and source records now connected to existing in-app profiles.
