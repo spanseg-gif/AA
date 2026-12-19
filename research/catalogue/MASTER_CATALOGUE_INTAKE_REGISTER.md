@@ -618,6 +618,16 @@ Base44 integration access is now active. A live query on 19 December 2026 return
 - Batch record: `research/catalogue/master-intake/verified-batch-15.md`.
 
 
+
+## Master intake sequence Batch 16 — final Aqua-only labels — 19 December 2026
+
+- Final source labels 301–303 reviewed; this final sub-batch contains only 3 labels because the Aqua-only list ends at 303.
+- No new CatalogueEntry records needed; existing *Xiphophorus hellerii* and *X. variatus* records enriched.
+- Supplier spelling *Xiphophorus helleri* mapped to accepted *X. hellerii*; *X. variatus* remains a distinct species.
+- Aqua-only supplier source labels 1–303 are now covered by Master intake sequence Batches 01–16.
+- Batch record: `research/catalogue/master-intake/verified-batch-16.md`.
+
+
 ## QPS Thailand supplier lookup Batch 23 — 19 December 2026
 
 - First 20 QPS-only labels after the Aqua-only source list reviewed.
