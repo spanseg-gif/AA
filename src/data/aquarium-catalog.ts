@@ -22,7 +22,7 @@ export type { WaterType } from '../domain/taxonomy';
 export type { FishPreviewRecord, CatalogueResearchCandidate, AquariumProductPreview, TreatmentGuide, FoodGuide, PlantCatalogueRecord };
 
 export type CatalogueRecordKind = 'species' | 'research-candidate' | 'plant' | 'food-product' | 'chemistry-product' | 'food-guide' | 'treatment-guide' | 'chemistry-topic' | 'feeding-guild' | 'educational-source';
-export type CatalogueReviewStatus = 'research-preview' | 'research-candidate' | 'educational-guide' | 'product-reference' | 'legal-review';
+export type CatalogueReviewStatus = 'research-preview' | 'research-candidate' | 'published' | 'educational-guide' | 'product-reference' | 'legal-review';
 
 export interface CanonicalCatalogueRecord {
   id: string;
