@@ -842,6 +842,7 @@ The app generates profile shells from organism records in `AQUARIUM_CATALOG` via
 
 
 ## Detailed research dossiers
+- [Cross-batch backfill — 32 previously unmapped catalogue records](profiles/cross-batch-backfill-32.md): research summaries and source records now connected to existing in-app profiles.
 
 - [Transformation batch 002 — researched profile content](profiles/batch-002.md): 20 entries researched; researched notes and source records are connected to the corresponding in-app profiles. Remaining structured field gaps stay marked unknown.
 - [Transformation batch 003 — researched profile content](profiles/batch-003.md): 20 entries researched; researched notes and source records are connected to the corresponding in-app profiles. Structured field values remain research-in-progress unless explicitly supported.
