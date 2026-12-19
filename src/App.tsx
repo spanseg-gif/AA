@@ -409,6 +409,7 @@ function App() {
                                  <small><b>Growth form:</b> {plant.care.growthForm} · <b>Placement:</b> {plant.care.placement}</small>
                                  <small><b>Evidence:</b> {plant.evidenceLevel}. {plant.southAfricaRegulatoryReview}</small>
                                  <small className="in-app-profile-note">Research references are retained internally; full propagation and care details belong in this in-app profile.</small>
+                                 <button className="back-button" onClick={() => setSelectedCatalogueProfileId(plant.id)}>Open in-app profile</button>
                                </article>
                              ))}
                            </div>
