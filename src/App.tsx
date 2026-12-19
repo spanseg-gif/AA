@@ -21,7 +21,7 @@ type TankFish = { id: string; name: string; quantity: number; group?: string; ca
 type Tank = { id: string; name: string; waterType: string; volume: string; length?: string; width?: string; height?: string; fish: TankFish[]; plants?: string; plantEntries?: {id:string;name:string;scientificName?:string;catalogueId?:string;catalogueStatus?:string;quantity?:number;notes?:string}[]; equipment?: string; readings?: string; treatments?: string; history?: string; parameters?:Record<string,string> };
 type FaultReport = { id:string; tankName:string; symptom:string; affected:string; started:string; progress:string; changes:string; readings:string; createdAt:string };
 const DEMO_FISH = AQUARIUM_CATALOG.filter(record => record.kind === 'species').map(record => record.commonName);
-const SELECTABLE_CATALOGUE_ORGANISMS = AQUARIUM_CATALOG.filter(record => record.status !== 'legal-review' && (record.mainCategory !== 'Fish' || record.kind === 'species') && (record.kind === 'species' || record.kind === 'research-candidate')).sort((a,b) => a.commonName.localeCompare(b.commonName));
+const SELECTABLE_CATALOGUE_ORGANISMS = AQUARIUM_CATALOG.filter(record => record.status !== 'legal-review' && (record.mainCategory !== 'Fish' || record.status === 'published') && (record.kind === 'species' || record.kind === 'research-candidate')).sort((a,b) => a.commonName.localeCompare(b.commonName));
 type Page = 'Home' | 'Fresh Water' | 'Marine Water' | 'Brackish Water' | 'Chemistry' | 'Food' | 'AI Search' | 'My Aquarium' | 'Beginner Tank' | 'Fault Finding' | 'Compatibility Checker';
 const primaryPages: { name: Page; icon: typeof Fish; description: string }[] = [
   { name: 'Fresh Water', icon: Waves, description: 'Explore freshwater fish, crustaceans, snails, plants and other life.' },
@@ -340,7 +340,7 @@ function App() {
                                 ? record.mainCategory === 'Snails and molluscs'
                                 : record.mainCategory === 'Crustaceans';
                             const waterMatch = record.waterTypes.length === 0 || record.waterTypes.includes(currentWaterType);
-                            return record.domain === 'Organisms' && record.status !== 'legal-review' && (record.mainCategory !== 'Fish' || record.kind === 'species') && categoryMatch && record.subcategory === activeDirectoryGroup && waterMatch;
+                            return record.domain === 'Organisms' && record.status !== 'legal-review' && (record.mainCategory !== 'Fish' || record.status === 'published') && categoryMatch && record.subcategory === activeDirectoryGroup && waterMatch;
                           }).length} catalogue entries</span></div>
                           <div className="candidate-research-grid">
                             {AQUARIUM_CATALOG.filter(record => {
@@ -370,7 +370,7 @@ function App() {
                                 ? record.mainCategory === 'Snails and molluscs'
                                 : record.mainCategory === 'Crustaceans';
                             const waterMatch = record.waterTypes.length === 0 || record.waterTypes.includes(currentWaterType);
-                            return record.domain === 'Organisms' && (record.mainCategory !== 'Fish' || record.kind === 'species') && categoryMatch && record.subcategory === activeDirectoryGroup && waterMatch;
+                            return record.domain === 'Organisms' && (record.mainCategory !== 'Fish' || record.status === 'published') && categoryMatch && record.subcategory === activeDirectoryGroup && waterMatch;
                           }).length === 0 && <div className="directory-next-level"><h3>No entries in this group yet</h3><p>This group is ready for catalogue population. No matching records are currently assigned to it.</p></div>}
                         </div>
                       ) : currentCategory.id === 'plants' ? (
