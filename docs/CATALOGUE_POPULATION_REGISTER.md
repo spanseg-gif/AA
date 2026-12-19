@@ -220,3 +220,16 @@ Continue the freshwater plant inventory in the next batch of approximately 20 di
 - Precautionary legal/biosecurity holds are assigned to candidates needing South African NEMBA, invasive-risk, provenance or trade checks. The holds are not legal determinations or availability recommendations.
 - New entries use Kew Plants of the World Online as a taxonomic starting point only. Species-level accepted-name, aquatic growth-form, care, image and South African legal research remains outstanding.
 - New image status: not cleared; no new image is approved for display.
+
+
+### Batch 15 — Brackish fish, marine shrimp and freshwater crayfish risk records
+
+Added 20 new organism research candidates to `src/data/catalogue-research.ts`, batch 15, and connected them to the canonical `AQUARIUM_CATALOG` read model. The batch is intentionally cross-category so the GitHub app can be exercised with more than the current freshwater fish and plant sample.
+
+- **Brackish / estuarine fish (10):** Silver moony (`Monodactylus argenteus`), spotbanded scat (`Selenotoca multifasciata`), banded archerfish (`Toxotes jaculatrix`), smallscale archerfish (`T. microlepis`), spotted archerfish (`T. chatareus`), Atlantic mudskipper (`Periophthalmus barbarus`), bumblebee goby (`Brachygobius doriae`), knight goby (`Stigmatogobius sadanundio`), figure-eight puffer (`Dichotomyctere ocellatus`) and violet goby (`Gobioides broussonnetii`).
+- **Marine shrimp (6):** Pacific cleaner shrimp (`Lysmata amboinensis`), fire/blood shrimp (`L. debelius`), banded coral shrimp (`Stenopus hispidus`), sexy shrimp (`Thor amboinensis`), peppermint shrimp (`L. wurdemanni`) and eggshell shrimp (`Ancylocaris brevicarpalis`; former combination `Periclimenes brevicarpalis` retained as an alias).
+- **Freshwater crayfish (4):** redclaw (`Cherax quadricarinatus`), yabby (`C. destructor`), smooth marron (`C. cainii`) and spiny-cheek crayfish (`Faxonius limosus`; former combination `Orconectes limosus` retained as an alias).
+
+All 20 remain **research candidates**, not completed care profiles or stocking recommendations. Candidate records now carry water-type tags and searchable aliases into the canonical read model. The four crayfish entries carry explicit South African legal/biosecurity holds. This is especially important because South African official schedules and recent risk research identify multiple alien crayfish as regulated or high-risk; the legal position differs by species and has changed over time. See the [2020 DFFE invasive freshwater invertebrate list](https://www.dffe.gov.za/sites/default/files/legislations/nemba_invasivespecieslist_g43726gon1003.pdf) and the [2026 South African crayfish risk assessment](https://abcjournal.org/index.php/abc/article/view/535).
+
+**Outstanding:** verify species-specific salinity/life-stage requirements, exact identities and synonyms, feeding and compatibility, adult dimensions, captive-bred/wild-caught sourcing, current South African legal requirements, and image rights before any candidate becomes a public care profile. The marine shrimp references include WoRMS taxonomic records and Aquarium of the Pacific species notes; taxonomy references alone do not establish aquarium suitability.
