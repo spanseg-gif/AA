@@ -471,3 +471,22 @@ Limitations and verification still required:
 
 
 - **Validation run:** GitHub Actions `Build and type-check` completed successfully for commit `a2d0e8350c7f083707a91220eb18743c350030a1`, which contains the seven-batch canonical integration and legal-review filtering. The paired GitHub Pages preview workflow was cancelled before its build/deploy steps, so a fresh preview deployment is **not confirmed**. Later commits only updated the population/implementation documentation; no new successful deployment is claimed.
+
+
+### Plant batches 8–12 — 2026-12-19
+
+- Batch 8: 20 Cryptocoryne rosette plant research previews.
+- Batch 9: 20 aquatic bulb, tuber and pond-lily research previews.
+- Batch 10: 20 aquatic and amphibious stem-plant research previews.
+- Batch 11: 20 moss, fern and fern-ally research previews.
+- Batch 12: 20 marginal, emergent and amphibious wetland plant research previews.
+- Five separate arrays are maintained: `FRESHWATER_PLANT_BATCH_08` through `FRESHWATER_PLANT_BATCH_12`.
+- All five arrays are integrated into the canonical plant read collection.
+- Inventory total: 12 batches × 20 = 240 plant research records. These are research previews, not completed care profiles or public availability recommendations.
+- New IDs were checked against the existing plant source file and across all five new batches; 100 new IDs were unique with no collisions.
+- Precautionary legal/biosecurity and conservation holds are mapped to canonical `legal-review` status and excluded from ordinary plant previews. The legal-review filter now recognises both explicit regulatory flags and precautionary/conservation hold language.
+- All 100 new entries retain image status “Not cleared”; no image is authorised for display.
+- Many new entries use Kew Plants of the World Online as a taxonomic starting point only. Aquarium husbandry, accepted names, invasive risk, South African legal status and provenance remain to be researched individually. They must not be treated as complete care profiles.
+
+
+- Canonical plant catalogue integration extended to batches 8–12. A total of 240 plant research previews are inventoried; completed care profiles remain 0. Fresh build and deployment validation are required for the new code commit.
