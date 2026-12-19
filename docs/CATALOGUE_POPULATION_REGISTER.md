@@ -26,6 +26,7 @@ Last updated: 2026-12-19
 | Batch | Domain | Records | Status | Completed profiles | Image rights cleared | South African legal review |
 |---|---|---:|---|---:|---:|---|
 | 1 | Freshwater aquatic plants | 20 | Added to canonical read model as research previews | 0 | 0 | 0 |
+| 2 | Freshwater aquatic and wetland-edge plants | 20 | Added to canonical read model as research previews; one high-risk legal hold | 0 | 0 | 0 |
 
 ### Batch 1 — Freshwater aquatic plants
 
