@@ -579,3 +579,11 @@ Base44 integration access is now active. A live query on 19 December 2026 return
 - Captive-bred morphs/strains retained as trade variants under the correct species; no duplicate species profiles.
 - Ocellaris supplier SKU codes retained in source register; exact code-to-morph mapping not asserted where OCR row alignment is unclear.
 - Batch details and evidence references: `research/catalogue/supplier/verified-lookup-batch-30.md`.
+
+## AZOO Taiwan plant lookup Batch 31 — 19 December 2026 (final AZOO batch)
+
+- Five remaining plant rows reviewed: three *Anubias barteri* var. *nana* cultivars, *Anubias lanceolata* and *Ludwigia inclinata* var. *verticillata* 'Tornado'.
+- No new canonical plant species records required; two existing records enriched: *Anubias barteri* and *Ludwigia inclinata*.
+- Kew POWO synonymy applied: *Anubias lanceolata* linked to *Anubias barteri*. Cultivar labels retained as variants.
+- Ludwigia 'Tornado' linked to the 'Curly'/'Twister' cultivar under *L. inclinata* var. *verticillata*; high light, nutrients and CO₂ requirements noted.
+- Batch details and evidence references: `research/catalogue/supplier/verified-lookup-batch-31.md`.
