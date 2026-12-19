@@ -259,3 +259,6 @@ Continued the existing Pleco catalogue in sequential batches, adding L402–L532
 - **Primary reference:** Welsfans/Südamerikafans L-number index (`https://www.suedamerikafans.de/en/wels-datenbank/l-nummern/`) and LDA index (`https://www.suedamerikafans.de/en/wels-datenbank/lda-nummern/`). Secondary cross-checks include PlanetCatfish, AquaInfo and other hobby lists. Trade-code sources are not substitutes for accepted-taxonomy, conservation, South African legal/provenance, husbandry or image-rights research.
 
 Latest catalogue source commit: `e685d1139796f6332e74ff2aeaf780ec5f64373d`.
+
+
+**Follow-up LDA completeness check:** A full identifier scan initially found three omissions (LDA19, LDA23 and LDA39). These have now been corrected: LDA19 is linked to the existing L340 record, and LDA23 (Otocinclus vittatus) plus LDA39 (unresolved Ancistrini) are now included. The latest scan finds every LDA identifier from 01 through 105, no duplicate `pleco-` record IDs, and 547 total `pleco-` research/catalogue IDs (not 547 unique accepted species). Latest catalogue source SHA: `a145d332739457813c94c04e1773baeaed3f0f3c`. This remains source verification, not a successful build or live deployment.
