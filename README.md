@@ -1,12 +1,11 @@
 # Aquarium Adventures
 
-A mobile-first aquarium companion app. This GitHub project is the independent implementation/prototype track alongside the existing Base44 application.
+A mobile-first aquarium companion app. The GitHub repository is the active project source of truth for application code, research, documentation and releases.
 
 ## Project status
 - Repository scaffold: in progress.
-- Existing Base44 app: remains the current reference application and source of existing records.
-- GitHub app: new implementation; no Base44 data has been imported.
-- This scaffold is not yet a production-ready app.
+- GitHub repository: sole active development and documentation source.
+- The application remains under active implementation; do not treat prototype screens as completed production features.
 
 ## Product direction
 - Android / Google Play first; iPhone later.
@@ -38,7 +37,7 @@ npm run build
 - [Roadmap](docs/ROADMAP.md) — phased GitHub build plan.
 
 ## Data integrity
-The known Base44 baseline is 114 FishProfile records (all drafts; none published) and 12 admin-only shrimp CatalogueEntry research records, based on the last reported verification on 16 December 2026. These are different record types and must not be added together as published species profiles. The GitHub project currently contains no imported species data.
+Historical migration figures (114 FishProfile drafts and 12 admin-only shrimp research records, last reported 16 December 2026) are not current GitHub catalogue counts and must not be represented as published species profiles. GitHub research candidates, preview records and published profiles are tracked separately.
 
 ## Working rule
 A feature is only marked verified when implemented and tested. Documentation, placeholders, research candidates, and UI mock-ups do not count as completed functionality.
@@ -55,4 +54,4 @@ The first navigation foundation has been started:
 These screens are structural foundations. Catalogue data, user accounts, saved tanks, AI search, compatibility calculations, Fault Finding logic, backend security and production integrations are not yet implemented or verified.
 
 ## Original requirements history
-The original Master Change Register v1.20 is preserved at [docs/archive/MASTER_CHANGE_REGISTER_v1.20.md](docs/archive/MASTER_CHANGE_REGISTER_v1.20.md). The reconciliation between it and the current controlling register is documented in [docs/RECONCILIATION.md](docs/RECONCILIATION.md).
+The original Master Change Register v1.20 is preserved as historical project material at [docs/archive/MASTER_CHANGE_REGISTER_v1.20.md](docs/archive/MASTER_CHANGE_REGISTER_v1.20.md). The reconciliation between it and the current controlling register is documented in [docs/RECONCILIATION.md](docs/RECONCILIATION.md).
