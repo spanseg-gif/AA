@@ -468,3 +468,6 @@ Limitations and verification still required:
 
 - **Canonical legal-review separation:** plant records flagged with a high-priority regulatory/biosecurity concern are assigned `legal-review` status and exposed separately as `PLANT_LEGAL_REVIEW_RECORDS`. They are excluded from the ordinary `PLANT_PREVIEW_RECORDS` collection. This is a data-layer separation; verify all public plant UI and search paths use the filtered collection before enabling plant browsing.
 - **Plant inventory validation:** seven batches, 20 records each (140 total), 140 unique IDs and no cross-batch duplicate IDs. These are research inventory records, not 140 completed care profiles.
+
+
+- **Validation run:** GitHub Actions `Build and type-check` completed successfully for commit `a2d0e8350c7f083707a91220eb18743c350030a1`, which contains the seven-batch canonical integration and legal-review filtering. The paired GitHub Pages preview workflow was cancelled before its build/deploy steps, so a fresh preview deployment is **not confirmed**. Later commits only updated the population/implementation documentation; no new successful deployment is claimed.
