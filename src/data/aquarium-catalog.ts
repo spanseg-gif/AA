@@ -159,33 +159,63 @@ const foodGuideRecords: CanonicalCatalogueRecord[] = FOOD_GUIDES.map(record => (
   sourceRecord: record,
 }));
 
-const treatmentGuideRecords: CanonicalCatalogueRecord[] = TREATMENT_GUIDES.map(record => ({
-  id: record.id,
-  kind: 'treatment-guide',
-  mainCategory: 'Chemistry',
-  subcategory: record.title,
-  subcategoryId: record.id,
-  commonName: record.title,
-  aliases: [],
-  waterTypes: [],
-  summary: record.whatItMeans,
-  status: 'educational-guide',
-  sourceRecord: record,
-}));
+const treatmentPlacementById: Record<string, { parent: string; parentLabel: string; subcategory: string; subcategoryId: string }> = {
+  'white-spots': { parent: 'fish-health', parentLabel: 'Fish Health Treatments', subcategory: 'Parasite treatments', subcategoryId: 'parasites' },
+  'high-ph': { parent: 'water-preparation', parentLabel: 'Water Preparation and Treatment', subcategory: 'pH and KH buffers', subcategoryId: 'buffers' },
+  'cloudy-water': { parent: 'water-preparation', parentLabel: 'Water Preparation and Treatment', subcategory: 'Water clarifiers', subcategoryId: 'clarifiers' },
+  'high-tds': { parent: 'water-parameters', parentLabel: 'Water Parameters and Testing', subcategory: 'Other water readings', subcategoryId: 'other-readings' },
+  'ammonia': { parent: 'water-parameters', parentLabel: 'Water Parameters and Testing', subcategory: 'Nitrogen compounds', subcategoryId: 'nitrogen' },
+};
 
-const chemistryTopicRecords: CanonicalCatalogueRecord[] = CHEMISTRY_TOPICS.map(topic => ({
-  id: topic.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, ''),
-  kind: 'chemistry-topic',
-  mainCategory: 'Chemistry',
-  subcategory: 'Water Parameters and Testing',
-  subcategoryId: 'water-parameters',
-  commonName: topic,
-  aliases: [],
-  waterTypes: ['Freshwater', 'Brackish', 'Marine'],
-  summary: `Water chemistry reference topic: ${topic}`,
-  status: 'educational-guide',
-  sourceRecord: { topic },
-}));
+const treatmentGuideRecords: CanonicalCatalogueRecord[] = TREATMENT_GUIDES.map(record => {
+  const placement = treatmentPlacementById[record.id];
+  return {
+    id: record.id,
+    kind: 'treatment-guide',
+    mainCategory: placement?.parentLabel || 'Chemistry — placement review required',
+    subcategory: placement?.subcategory || record.title,
+    subcategoryId: placement?.subcategoryId || 'unclassified',
+    nestedSubcategory: placement?.parent,
+    commonName: record.title,
+    aliases: [],
+    waterTypes: [],
+    summary: record.whatItMeans,
+    status: 'educational-guide',
+    sourceRecord: record,
+  };
+});
+const chemistryTopicPlacement: Record<string, { label: string; id: string }> = {
+  'pH': { label: 'pH and buffering', id: 'ph-buffering' },
+  'Ammonia': { label: 'Nitrogen compounds', id: 'nitrogen' },
+  'Nitrite': { label: 'Nitrogen compounds', id: 'nitrogen' },
+  'Nitrate': { label: 'Nitrogen compounds', id: 'nitrogen' },
+  'GH': { label: 'Hardness and minerals', id: 'hardness-minerals' },
+  'KH / Alkalinity': { label: 'pH and buffering', id: 'ph-buffering' },
+  'Chlorine and chloramine': { label: 'Chlorine and chloramine', id: 'disinfectants' },
+  'Temperature': { label: 'Other water readings', id: 'other-readings' },
+  'Dissolved oxygen': { label: 'Oxygen and dissolved gases', id: 'oxygen-gases' },
+  'Salinity / specific gravity': { label: 'Salinity and specific gravity', id: 'salinity' },
+  'TDS / conductivity': { label: 'Other water readings', id: 'other-readings' },
+  'Phosphate': { label: 'Other water readings', id: 'other-readings' },
+  'Calcium and magnesium': { label: 'Hardness and minerals', id: 'hardness-minerals' },
+  'CO₂': { label: 'Oxygen and dissolved gases', id: 'oxygen-gases' },
+};
+const chemistryTopicRecords: CanonicalCatalogueRecord[] = CHEMISTRY_TOPICS.map(topic => {
+  const placement = chemistryTopicPlacement[topic] || { label: 'Other water readings', id: 'other-readings' };
+  return {
+    id: topic.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, ''),
+    kind: 'chemistry-topic',
+    mainCategory: 'Water Parameters and Testing',
+    subcategory: placement.label,
+    subcategoryId: placement.id,
+    commonName: topic,
+    aliases: [],
+    waterTypes: ['Freshwater', 'Brackish', 'Marine'],
+    summary: `Water chemistry reference topic: ${topic}`,
+    status: 'educational-guide',
+    sourceRecord: { topic },
+  };
+});
 
 /** Unified, deduplicated read model used by the app. */
 export const AQUARIUM_CATALOG: CanonicalCatalogueRecord[] = [
