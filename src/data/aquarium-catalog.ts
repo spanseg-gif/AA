@@ -22,7 +22,7 @@ export type { WaterType } from '../domain/taxonomy';
 export type { FishPreviewRecord, CatalogueResearchCandidate, AquariumProductPreview, TreatmentGuide, FoodGuide, PlantCatalogueRecord };
 
 export type CatalogueRecordKind = 'species' | 'research-candidate' | 'plant' | 'food-product' | 'chemistry-product' | 'food-guide' | 'treatment-guide' | 'chemistry-topic' | 'feeding-guild' | 'educational-source';
-export type CatalogueReviewStatus = 'research-preview' | 'research-candidate' | 'educational-guide' | 'product-reference';
+export type CatalogueReviewStatus = 'research-preview' | 'research-candidate' | 'educational-guide' | 'product-reference' | 'legal-review';
 
 export interface CanonicalCatalogueRecord {
   id: string;
@@ -147,7 +147,7 @@ const plantRecords: CanonicalCatalogueRecord[] = [...FRESHWATER_PLANT_BATCH_01, 
   waterTypes: [...record.waterTypes],
   summary: record.summary,
   evidenceUrl: record.evidenceUrl,
-  status: 'research-preview',
+  status: record.regulatoryFlag || /HIGH-PRIORITY/i.test(record.southAfricaRegulatoryReview) ? 'legal-review' : 'research-preview',
   sourceRecord: record,
 }));
 
@@ -330,7 +330,8 @@ export const AQUARIUM_CATALOG: CanonicalCatalogueRecord[] = [
 /** Public read collections are derived from the canonical catalogue, never read independently from seed modules. */
 export const FISH_PREVIEW_RECORDS = AQUARIUM_CATALOG.filter(record => record.kind === 'species').map(record => record.sourceRecord as FishPreviewRecord);
 export const CATALOGUE_RESEARCH_CANDIDATES = AQUARIUM_CATALOG.filter(record => record.kind === 'research-candidate').map(record => record.sourceRecord as CatalogueResearchCandidate);
-export const PLANT_PREVIEW_RECORDS = AQUARIUM_CATALOG.filter(record => record.kind === 'plant').map(record => record.sourceRecord as PlantCatalogueRecord);
+export const PLANT_PREVIEW_RECORDS = AQUARIUM_CATALOG.filter(record => record.kind === 'plant' && record.status === 'research-preview').map(record => record.sourceRecord as PlantCatalogueRecord);
+export const PLANT_LEGAL_REVIEW_RECORDS = AQUARIUM_CATALOG.filter(record => record.kind === 'plant' && record.status === 'legal-review').map(record => record.sourceRecord as PlantCatalogueRecord);
 export const FOOD_PRODUCT_PREVIEW = AQUARIUM_CATALOG.filter(record => record.kind === 'food-product').map(record => record.sourceRecord as AquariumProductPreview);
 export const CHEMISTRY_PRODUCT_PREVIEW = AQUARIUM_CATALOG.filter(record => record.kind === 'chemistry-product').map(record => record.sourceRecord as AquariumProductPreview);
 export const FOOD_GUIDES = AQUARIUM_CATALOG.filter(record => record.kind === 'food-guide').map(record => record.sourceRecord as FoodGuide);
@@ -343,7 +344,8 @@ export const CATALOGUE_COUNTS = {
   speciesPreviews: speciesRecords.length,
   completedProfiles: 0,
   researchCandidates: researchRecords.length,
-  plantPreviews: plantRecords.length,
+  plantPreviews: plantRecords.filter(record => record.status === 'research-preview').length,
+  plantLegalReview: plantRecords.filter(record => record.status === 'legal-review').length,
   completedPlantProfiles: 0,
   foodProducts: foodRecords.length,
   chemistryProducts: chemistryRecords.length,
