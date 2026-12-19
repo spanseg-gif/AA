@@ -604,3 +604,13 @@ Base44 integration access is now active. A live query on 19 December 2026 return
 - Three ambiguous labels held out: Marble Eel, Archerfish and Lagos Red Killifish.
 - All 20 FishProfile records remain drafts; none published.
 - Batch details and evidence references: `research/catalogue/supplier/verified-lookup-batch-33.md`.
+
+## Recovered FishProfile research Batch 34 — 19 December 2026
+
+- Next 20 existing FishProfile drafts after *Vieja synspila* reviewed and updated.
+- Eighteen identified taxa enriched in the app: 17 existing CatalogueEntry records plus a new *Neolamprologus hecqui* candidate linked to its existing FishProfile draft.
+- Two generic labels held out and not added as species: Silver Dollar and Freshwater Angelfish.
+- *Neolamprologus pulcher* versus *N. brichardi* taxonomic conflict recorded; no automatic merge.
+- Electric Blue Acara linked to *Andinoacara pulcher* as a needs-review captive-bred trade strain; Electric Blue and German Blue Ram drafts linked to *Mikrogeophagus ramirezi*.
+- All 20 FishProfile records remain drafts; none published.
+- Batch details and evidence references: `research/catalogue/supplier/verified-lookup-batch-34.md`.
