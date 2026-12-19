@@ -36,6 +36,12 @@
 - **Unknown:** detailed species-specific water, diet, habitat and breeding. As Chaetostoma, high oxygen/current is a genus-level lead only.
 - Sources: L-number list (https://www.welse.net/seiten/l_nummern_liste401bis500.htm); Aquafisher (https://aquafisher.org/en/haratsinovyie-ryibki/l-numbers-loricariidae/).
 
+## 7. Maicuru Rubbernose Pleco — L416, *Chaetostoma orientale*
+- L416 is associated with *Chaetostoma orientale*, the same described species name used for L413, but from a different trade locality/population. Do not create a duplicate species profile without preserving the locality form.
+- **Range:** Rio Maicuru, Pará, Brazil, according to L-number trade lists.
+- **Unknown:** verified diagnostic differences from L413, adult size, habitat/current, diet, water parameters and breeding. Retain L416 as a distinct catalogue trade entry pending specimen comparison.
+- Source lead: L-number list (https://www.welse.net/seiten/l_nummern_liste401bis500.htm).
+
 ## 7. Curuá Rubbernose Pleco — L414, *Chaetostoma* sp.
 - **Range:** Rio Curuá near Cachoeira do Curuá, Pará, Brazil.
 - Keep genus-level identity; adult size, habitat/current, diet, water, behaviour and breeding remain unknown.
