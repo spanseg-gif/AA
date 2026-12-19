@@ -574,6 +574,17 @@ Base44 integration access is now active. A live query on 19 December 2026 return
 - Batch record: `research/catalogue/master-intake/verified-batch-11.md`.
 
 
+
+## Master intake sequence Batch 12 — 19 December 2026
+
+- Source labels 221–240 in the Aqua-only section reviewed.
+- Six new canonical CatalogueEntry records created: *Pseudomugil furcatus*, *Pseudotropheus acei*, *Chindongo demasoni*, *Pseudotropheus flavus*, *Maylandia lombardoi* and *Chindongo socolofi*.
+- Twelve existing records reused/enriched: *Polypterus delhezi*, *P. lapradei*, *P. ornatipinnis*, *P. teugelsi*, *Prionobrama filigera*, *Pristella maxillaris*, *Protomelas spilonotus*, *Pseudogastromyzon myersi*, *Pseudomugil gertrudae*, *P. paskai*, *P. signifer* and *Pseudotropheus perspicax*.
+- *Pseudomugil paskai* (Critically Endangered) and genus-only *Protomelas* sp held out. Existing *Polypterus lapradei* remains excluded.
+- Supplier labels mapped to accepted/current combinations: *Popondichthys furcata* → *Pseudomugil furcatus* (genus conflict retained); *Prionobrama feligera* → *P. filigera*; *Pseudogastromson myersi* → *Pseudogastromyzon myersi*; *Pseudotropheus demasoni* → *Chindongo demasoni*; *P. lombardoi* → *Maylandia lombardoi*; *P. socolofi* → *Chindongo socolofi*.
+- Batch record: `research/catalogue/master-intake/verified-batch-12.md`.
+
+
 ## QPS Thailand supplier lookup Batch 23 — 19 December 2026
 
 - First 20 QPS-only labels after the Aqua-only source list reviewed.
