@@ -152,6 +152,23 @@ Base44 integration access is now active. A live query on 19 December 2026 return
 
 
 
+
+## Progress reconciliation — 19 December 2026
+
+The source-order intake streams now recorded are:
+
+- Aqua Marindo/QPS overlap and Aqua-only source sequence: 351 labels covered by Master intake Batches 01–16 (48 exact-name overlaps plus 303 Aqua-only labels). The final three labels were recorded as a short close-out batch because the Aqua-only section ends at label 303.
+- QPS-only supplier labels: 115 labels covered in QPS Thailand supplier lookup Batches 23–28. Cross-check synonyms and overlap carefully; do not count a label in two streams as a new species.
+- AZOO Taiwan sheet: animal, morph and plant rows covered by AZOO Batches 29–31.
+- Recovered supplier candidate groups: 20 recovered labels/groups covered in Recovered supplier candidate intake Batch 1; the historical source excerpt still does not expose all original supplier row names.
+- Existing Base44 FishProfile inventory: 114 rows queried and reconciled in FishProfile inventory Batches 1–6; all remain drafts and are not counted as new species candidates.
+- Earlier supplier quick-lookup batches and shrimp/invertebrate candidate records remain separate source evidence and must be cross-referenced rather than added to raw label counts.
+
+**Important distinction:** source-label intake and CatalogueEntry candidate creation are not the same as completing 540 unique species dossiers. Some labels are synonyms, colour morphs, hybrids, genus-only trade labels or conservation/size flags. The raw source-row total and the number of unique canonical taxa must remain separate. No public FishProfile is approved merely because a CatalogueEntry candidate was created.
+
+**Remaining research:** complete full species dossiers for eligible canonical candidates (taxonomy, identification, care, breeding, health, compatibility, life cycle, conservation, South African legality/sourcing and licensed images); resolve the missing historic supplier-row names from an original export; and continue the wider freshwater, brackish, marine, plant and invertebrate research queues. Continue to add verified candidates immediately to Base44, linking aliases and duplicates rather than creating duplicate species.
+
+
 ## Supplier lookup Batch 14 — 19 December 2026
 
 - Source order continues after *Haludaria fasciata* in the Aqua Marindo exact-label register.
