@@ -189,3 +189,19 @@ High-priority legal holds were added for `Cabomba caroliniana`, `Myriophyllum aq
 ## Next population work
 
 Continue the freshwater plant inventory in the next batch of approximately 20 distinct taxa. Before adding them, check for overlap with this batch and with any records discovered elsewhere in the repository. Then proceed through freshwater invertebrates and fish, followed by brackish and marine organisms, while maintaining separate counts for previews, candidates, reviewed profiles and published profiles.
+
+
+### Plant batches 8–12 — 2026-12-19
+
+- Batch 8: 20 Cryptocoryne rosette plant research previews.
+- Batch 9: 20 aquatic bulb, tuber and pond-lily research previews.
+- Batch 10: 20 aquatic and amphibious stem-plant research previews.
+- Batch 11: 20 moss, fern and fern-ally research previews.
+- Batch 12: 20 marginal, emergent and amphibious wetland plant research previews.
+- Five separate arrays are maintained: `FRESHWATER_PLANT_BATCH_08` through `FRESHWATER_PLANT_BATCH_12`.
+- All five arrays are integrated into the canonical plant read collection.
+- Inventory total: 12 batches × 20 = 240 plant research records. These are research previews, not completed care profiles or public availability recommendations.
+- New IDs were checked against the existing plant source file and across all five new batches; 100 new IDs were unique with no collisions.
+- Precautionary legal/biosecurity and conservation holds are mapped to canonical `legal-review` status and excluded from ordinary plant previews. The legal-review filter now recognises both explicit regulatory flags and precautionary/conservation hold language.
+- All 100 new entries retain image status “Not cleared”; no image is authorised for display.
+- Many new entries use Kew Plants of the World Online as a taxonomic starting point only. Aquarium husbandry, accepted names, invasive risk, South African legal status and provenance remain to be researched individually. They must not be treated as complete care profiles.
