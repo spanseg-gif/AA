@@ -15,12 +15,13 @@ import { FISH_PREVIEW_RECORDS as SOURCE_FISH_PREVIEW_RECORDS, type FishPreviewRe
 import { CATALOGUE_RESEARCH_CANDIDATES as SOURCE_RESEARCH_CANDIDATES, type CatalogueResearchCandidate } from './catalogue-research';
 import { FOOD_PRODUCT_PREVIEW as SOURCE_FOOD_PRODUCTS, CHEMISTRY_PRODUCT_PREVIEW as SOURCE_CHEMISTRY_PRODUCTS, type AquariumProductPreview } from './aquarium-products';
 import { TREATMENT_GUIDES as SOURCE_TREATMENT_GUIDES, FOOD_GUIDES as SOURCE_FOOD_GUIDES, FEEDING_GUILDS as SOURCE_FEEDING_GUILDS, LEARNING_SOURCES as SOURCE_LEARNING_SOURCES, type TreatmentGuide, type FoodGuide } from './learning-guides';
+import { FRESHWATER_PLANT_BATCH_01, type PlantCatalogueRecord } from './plant-catalogue';
 
 export { WATER_TYPE_CATEGORIES, WATER_TYPES, WATER_TYPE_LABELS, CHEMISTRY_DIRECTORY };
 export type { WaterType } from '../domain/taxonomy';
-export type { FishPreviewRecord, CatalogueResearchCandidate, AquariumProductPreview, TreatmentGuide, FoodGuide };
+export type { FishPreviewRecord, CatalogueResearchCandidate, AquariumProductPreview, TreatmentGuide, FoodGuide, PlantCatalogueRecord };
 
-export type CatalogueRecordKind = 'species' | 'research-candidate' | 'food-product' | 'chemistry-product' | 'food-guide' | 'treatment-guide' | 'chemistry-topic' | 'feeding-guild' | 'educational-source';
+export type CatalogueRecordKind = 'species' | 'research-candidate' | 'plant' | 'food-product' | 'chemistry-product' | 'food-guide' | 'treatment-guide' | 'chemistry-topic' | 'feeding-guild' | 'educational-source';
 export type CatalogueReviewStatus = 'research-preview' | 'research-candidate' | 'educational-guide' | 'product-reference';
 
 export interface CanonicalCatalogueRecord {
@@ -130,6 +131,25 @@ const researchRecords: CanonicalCatalogueRecord[] = SOURCE_RESEARCH_CANDIDATES
       sourceRecord: record,
     };
   });
+
+
+const plantRecords: CanonicalCatalogueRecord[] = FRESHWATER_PLANT_BATCH_01.map(record => ({
+  id: record.id,
+  kind: 'plant',
+  domain: 'Organisms',
+  categoryId: 'plants',
+  mainCategory: 'Aquatic plants',
+  subcategory: record.subcategory,
+  subcategoryId: slug(record.subcategory),
+  commonName: record.commonName,
+  scientificName: record.scientificName,
+  aliases: record.aliases,
+  waterTypes: [...record.waterTypes],
+  summary: record.summary,
+  evidenceUrl: record.evidenceUrl,
+  status: 'research-preview',
+  sourceRecord: record,
+}));
 
 const foodRecords: CanonicalCatalogueRecord[] = SOURCE_FOOD_PRODUCTS.map(record => {
   const placement = foodSubcategoryById[record.id];
@@ -328,7 +348,7 @@ export const CATALOGUE_COUNTS = {
   chemistryTopics: chemistryTopicRecords.length,
   feedingGuilds: feedingGuildRecords.length,
   educationalSources: learningSourceRecords.length,
-  total: speciesRecords.length + researchRecords.length + foodRecords.length + chemistryRecords.length + foodGuideRecords.length + treatmentGuideRecords.length + chemistryTopicRecords.length + feedingGuildRecords.length + learningSourceRecords.length,
+  total: speciesRecords.length + researchRecords.length + plantRecords.length + foodRecords.length + chemistryRecords.length + foodGuideRecords.length + treatmentGuideRecords.length + chemistryTopicRecords.length + feedingGuildRecords.length + learningSourceRecords.length,
 };
 
 export function findCatalogueRecord(query: string): CanonicalCatalogueRecord[] {
