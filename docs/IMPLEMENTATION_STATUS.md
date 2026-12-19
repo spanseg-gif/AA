@@ -436,3 +436,16 @@ Limitations and verification still required:
 - Crinum calamistratum is cross-tagged for freshwater and low-salinity brackish suitability based on the cited plant profile; this must not be interpreted as suitability for all brackish salinities.
 - **Not yet complete:** My Aquarium's plant editor remains free text; plant selector/ID integration and plant compatibility evidence are not yet implemented. Images are not displayed because image rights have not been cleared. South African import/trade/possession/release checks remain pending per taxon. These records must not be treated as finished care profiles or legal clearance.
 - **Validation:** 20 plant IDs were counted and are unique within the batch; no duplicate IDs were found against the fish, research-candidate and product seed files checked. The plant-only commit's build/type-check passed. A build including the canonical integration and latest follow-up edits must be confirmed before release.
+
+
+### Freshwater plant catalogue — Batch 2 (19 December 2026)
+
+- Added 20 additional freshwater aquatic and wetland-edge plant research previews in `src/data/plant-catalogue.ts`.
+- Connected Batch 2 to the canonical `AQUARIUM_CATALOG` by combining Batch 1 and Batch 2 in the shared plant-record mapping. `PLANT_PREVIEW_RECORDS` continues to derive from the canonical catalogue.
+- Verified 20 Batch 2 IDs are unique and have no overlap with Batch 1 IDs. Each record includes a common name, scientific name, aliases, subcategory, care-summary fields, water type, evidence URL and evidence level, image-rights status, South African legal-review status and batch number.
+- Batch 2 broadens stem plants, rosette forms, bulbs/tubers, carpeting plants, floating/rooted ferns and emergent/marginal wetland plants. `Hygrophila auriculata` is explicitly described as emergent/marginal based on SANBI habitat information, not as a fully submerged aquarium plant.
+- **Regulatory caution:** `Limnophila sessiliflora` is held for high-priority South African legal review because historical South African regulatory/research sources identify it as prohibited or high risk. It must not be presented as available for import, possession, propagation, trade or release until the current consolidated legal status is verified.
+- **Batch 1 correction:** `Helanthium tenellum` is now flagged for high-priority legal/taxonomic review because the 2020 DFFE invasive-species list names `Echinodorus tenellus` as Category 1b. Confirm whether the names are treated as synonyms for the legal listing before any public availability or care guidance.
+- **Other identity caution:** `Sagittaria subulata` must be distinguished carefully from `Sagittaria platyphylla`, which is listed as invasive in South Africa.
+- **Not yet complete:** These entries are research previews, not completed care profiles. No images have been cleared. South African legal status still needs record-by-record verification. My Aquarium plant ID selection and plant/animal compatibility integration remain outstanding.
+- **Validation:** 20 Batch 2 records were counted; all IDs are unique within the batch and none duplicate Batch 1 IDs. Canonical catalogue imports and maps both batches. Build/type-check for the latest commit must be confirmed before release.
