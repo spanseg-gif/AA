@@ -587,3 +587,12 @@ Base44 integration access is now active. A live query on 19 December 2026 return
 - Kew POWO synonymy applied: *Anubias lanceolata* linked to *Anubias barteri*. Cultivar labels retained as variants.
 - Ludwigia 'Tornado' linked to the 'Curly'/'Twister' cultivar under *L. inclinata* var. *verticillata*; high light, nutrients and CO₂ requirements noted.
 - Batch details and evidence references: `research/catalogue/supplier/verified-lookup-batch-31.md`.
+
+## Recovered FishProfile research Batch 32 — 19 December 2026
+
+- First 20 records from the recovered 114-draft FishProfile inventory reviewed and updated directly in the app.
+- Eleven established taxa had both FishProfile drafts and corresponding CatalogueEntry research records enriched: *Blyxa japonica*, *Crinum calamistratum*, *Cryptocoryne wendtii*, *Cryptocoryne affinis*, *Vesicularia montagnei*, *Taxiphyllum barbieri*, *Neocaridina davidi*, *Caridina multidentata*, *Dunckerocampus dactyliophorus*, *Chromis viridis* and *Ptereleotris evides*.
+- Nine entries held for identity/conservation review: two Vallisneria labels, Red Sea Cucumber, Sea Hare, Red Banded Snail, both Mexican Dwarf Crayfish drafts, Blue Shrimp and Yellow Scribbled Pipefish.
+- *Cambarellus patzcuarensis* remains flagged because the wild species is Endangered; no new species candidate or acquisition recommendation was created.
+- All 20 FishProfile records remain drafts; none published.
+- Batch details and evidence references: `research/catalogue/supplier/verified-lookup-batch-32.md`.
