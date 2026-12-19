@@ -148,7 +148,7 @@ Classify each organism into environmental views only when suitability is support
 
 ## Current limitation
 
-The source registers contain candidate names and some first-pass lookups, but this does not prove that every candidate has been imported as an individual Base44 CatalogueEntry. Base44 integration access was previously paused because the workspace had exhausted its integration credits. Once access is restored, compare this master intake register with Base44 records and import the missing candidates without duplicating existing entries.
+Base44 integration access is now active. A live query on 19 December 2026 returned 114 FishProfile records, all drafts. The first 20 rows have been reconciled in `research/catalogue/fish/verified-fishprofile-inventory-batch-01.md`; 94 rows remain. This is a separate reconciliation stream from the 466 Aqua Marindo/QPS printed-name labels, AZOO supplier intake and recovered supplier candidates. Do not combine counts as unique species until duplicates, synonyms, morphs and unresolved trade labels are reconciled.
 
 
 
@@ -359,3 +359,12 @@ The source registers contain candidate names and some first-pass lookups, but th
 - L380 *Hypancistrus* sp. and L519 *Ancistrus* sp. held out as unresolved genus-only/L-number identities; no guessed species added.
 - Batch details and evidence references: `research/catalogue/supplier/verified-recovered-supplier-batch-01.md`.
 - The recovered 114-name source remains incomplete; exact missing names must be recovered from original supplier rows or a Base44 export before claiming reconciliation.
+
+## Existing FishProfile inventory Batch 1 — 19 December 2026
+
+- Queried the live Base44 FishProfile inventory: 114 rows, all drafts.
+- First 20 rows reviewed; 5 new CatalogueEntry records created, 4 existing candidates enriched/canonicalised, and 2 existing canonical shrimp records reused.
+- Nine ambiguous or conservation-flagged entries were held out of confirmed species creation; their existing FishProfiles were marked needs_review with reasons.
+- Corrected the Crinum draft common-name error, linked Cryptocoryne cultivars to canonical species, and retained the Vallisneria and pipefish trade-name uncertainties.
+- Batch details and evidence references: `research/catalogue/fish/verified-fishprofile-inventory-batch-01.md`.
+- 94 of the 114 FishProfile rows remain to be reconciled in consecutive groups of 20; all remain drafts until reviewed and approved.
