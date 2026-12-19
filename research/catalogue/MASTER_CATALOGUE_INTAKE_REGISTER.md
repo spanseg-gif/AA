@@ -447,3 +447,12 @@ Base44 integration access is now active. A live query on 19 December 2026 return
 - Seven labels held out: *Pseudomugil paskai* (CR), *Pseudotropheus acei* (undescribed trade taxon), *Dawkinsia arulius* (EN), *Pethia nigrofasciata* (VU/protected), *Barbonymus schwanenfeldii* (oversized), *Rineloricaria sp* (genus-only) and *Sawbwa resplendens* (EN).
 - *Puntius sachsi* mapped to the canonical *Barbodes semifasciolatus* record.
 - Batch details and evidence references: `research/catalogue/supplier/verified-lookup-batch-20.md`.
+
+## Aqua Marindo/QPS supplier lookup Batch 21 — 19 December 2026
+
+- Twenty consecutive labels after *Sawbwa resplendens* reviewed.
+- Three new CatalogueEntry candidates created: *Schismatogobius ampluvinculus*, *Sicyopus exallisquamulus* and *Stiphodon annieae*.
+- Thirteen existing canonical records reused/enriched, including *Sciaenochromis fryeri*, the Sicyopterus/Sicyopus/Stiphodon stream gobies, Chocolate Gourami and Discus.
+- Four existing records marked excluded: *Sphaerichthys selatanensis* (Near Threatened), *S. vaillanti* (Endangered), *Stiphodon semoni* (Australian EPBC Critically Endangered) and *Sundadanio axelrodi* (Vulnerable).
+- Duplicate *Schismatogobius ampluvinculus* research row merged; supplier spelling *S. ampluvincus* retained as an alias.
+- Batch details and evidence references: `research/catalogue/supplier/verified-lookup-batch-21.md`.
