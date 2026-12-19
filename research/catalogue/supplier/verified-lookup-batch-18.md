@@ -34,7 +34,7 @@
 - 20 consecutive labels reviewed.
 - **7 new CatalogueEntry records created immediately** in Base44: *Nothobranchius guentheri*, *Hydrophlox chrosomus*, *Oryzias woworae*, and four *Pangio* species.
 - 2 existing records reused: *Neritina natalensis* and *Osphronemus septemfasciatus*.
-- 11 labels held out of new app creation: one unverified nerite identity, one genus-only *Panaqolus*, one giant pangasiid unsuitable for ordinary aquaria, one Critically Endangered cichlid, six threatened *Parosphromenus* species, and one unresolved *Parosphromenus* genus-only label. (The count includes the five distinct *Parosphromenus* species plus the genus-only entry; all conservation flags are retained below.)
+- 11 labels held out of new app creation: one unverified nerite identity, one genus-only *Panaqolus*, one giant pangasiid unsuitable for ordinary aquaria, one Critically Endangered cichlid, six threatened *Parosphromenus* species, and one unresolved *Parosphromenus* genus-only label. (The count includes six distinct *Parosphromenus* species plus the genus-only entry; all conservation flags are retained below.)
 - No FishProfile records were published or promoted. New entries remain internal CatalogueEntry research candidates; several are marked `needs_review`.
 
 ## Important taxonomy, conservation and welfare notes
