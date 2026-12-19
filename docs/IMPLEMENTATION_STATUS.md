@@ -452,3 +452,15 @@ Limitations and verification still required:
 
 
 - **Build correction:** The first Batch 2 integration build found that the regulatory-review field had been typed as one fixed literal, which rejected the per-species legal-review notes. The field type has been widened to `string`; a fresh build against the corrected main-branch state is still required before release.
+
+
+### Freshwater plant population — Batches 3–7 (19 December 2026)
+
+- Added five separate batch arrays of 20 research-preview records each: Batch 3 South African aquatic/wetland-edge taxa; Batch 4 mosses, liverworts, epiphytes and compact plants; Batch 5 foreground/carpet/rosette taxa; Batch 6 floating and submerged plants; Batch 7 pond/submerged and biosecurity-sensitive taxa.
+- The seven batch arrays (Batches 1–7) are now imported and combined in `src/data/aquarium-catalog.ts`. The canonical plant read collection continues to be derived from `AQUARIUM_CATALOG`.
+- The five new batches are provisional research records, not complete care profiles. Some sources are taxonomy or habitat references rather than aquarium husbandry references; their cultivation fields must be checked before being treated as reliable care advice.
+- Batch 3 includes several South African wetland plants that are emergent, marginal or floating-leaved; the app must not describe all of them as permanently submerged aquarium plants.
+- Batch 4 distinguishes true mosses from liverworts and fern gametophyte forms; trade identity of some Bucephalandra and Anubias taxa requires verification.
+- Batch 6 and Batch 7 include several biosecurity-sensitive taxa. High-priority legal holds are recorded in the catalogue for identification/risk education only, not availability recommendations. Current consolidated NEMBA status must be verified before any public cultivation, import, possession or trade guidance.
+- No images have been cleared. No completed plant profiles are claimed. Plant selector integration in My Aquarium and species-specific plant/animal compatibility remain outstanding.
+- A validation pass is still required for batch counts, duplicate IDs, canonical mapping, TypeScript build and the current South African legal list before release.
