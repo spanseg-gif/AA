@@ -148,7 +148,7 @@ Classify each organism into environmental views only when suitability is support
 
 ## Current limitation
 
-Base44 integration access is now active. A live query on 19 December 2026 returned 114 FishProfile records, all drafts. The first 20 rows have been reconciled in `research/catalogue/fish/verified-fishprofile-inventory-batch-01.md`; 94 rows remain. This is a separate reconciliation stream from the 466 Aqua Marindo/QPS printed-name labels, AZOO supplier intake and recovered supplier candidates. Do not combine counts as unique species until duplicates, synonyms, morphs and unresolved trade labels are reconciled.
+Base44 integration access is now active. A live query on 19 December 2026 returned 114 FishProfile records, all drafts. The first 40 rows have been reconciled in `research/catalogue/fish/verified-fishprofile-inventory-batch-01.md` and `research/catalogue/fish/verified-fishprofile-inventory-batch-02.md`; 74 rows remain. This is a separate reconciliation stream from the 466 Aqua Marindo/QPS printed-name labels, AZOO supplier intake and recovered supplier candidates. Do not combine counts as unique species until duplicates, synonyms, morphs and unresolved trade labels are reconciled.
 
 
 
@@ -368,3 +368,12 @@ Base44 integration access is now active. A live query on 19 December 2026 return
 - Corrected the Crinum draft common-name error, linked Cryptocoryne cultivars to canonical species, and retained the Vallisneria and pipefish trade-name uncertainties.
 - Batch details and evidence references: `research/catalogue/fish/verified-fishprofile-inventory-batch-01.md`.
 - 94 of the 114 FishProfile rows remain to be reconciled in consecutive groups of 20; all remain drafts until reviewed and approved.
+
+## Existing FishProfile inventory Batch 2 — 19 December 2026
+
+- Rows 21–40 of the live Base44 FishProfile inventory reviewed.
+- Six new CatalogueEntry candidates created: *Microphis fluviatilis*, *Brachirus villosus*, *Fundulopanchax gardneri*, *Epiplatys annulatus*, *Aplocheilus lineatus* and *Trichopsis pumila*.
+- Eight existing canonical CatalogueEntry records reused and linked, including the three clownfish species, pea puffer, swordtail, Endler, guppy and *Vieja melanurus*.
+- Three ambiguous labels held out of confirmed species creation: Marble Eel, generic Archerfish and Lagos Red Killifish. Three morph-specific Ocellaris FishProfiles marked variant-only.
+- Batch details and evidence references: `research/catalogue/fish/verified-fishprofile-inventory-batch-02.md`.
+- First 40 of 114 existing FishProfiles now reconciled; 74 remain. All remain drafts.
