@@ -143,7 +143,7 @@ function App() {
       ? 'Fish'
       : currentCategory.id === 'snails-molluscs' || currentCategory.id === 'molluscs'
         ? 'Snails and molluscs'
-        : null;
+        : currentCategory.id === 'crustaceans' ? 'Crustaceans' : null;
     const discoveredGroups = dynamicMainCategory
       ? AQUARIUM_CATALOG
           .filter(record => record.domain === 'Organisms' && record.mainCategory === dynamicMainCategory && (record.waterTypes.length === 0 || (currentWaterType !== null && record.waterTypes.includes(currentWaterType))))
