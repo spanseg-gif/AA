@@ -22,7 +22,7 @@ export type PlantCatalogueRecord = {
     propagation: string;
     notes: string[];
   };
-  waterTypes: ['Freshwater'];
+  waterTypes: ('Freshwater' | 'Brackish')[];
   evidenceUrl: string;
   evidenceLabel: string;
   evidenceLevel: 'Moderate' | 'Limited';
@@ -330,7 +330,7 @@ export const FRESHWATER_PLANT_BATCH_01: PlantCatalogueRecord[] = [
     subcategory: 'Bulb and tuber plants',
     summary: 'A West African bulb plant with long, narrow, curly leaves. It grows slowly and can become a large background specimen.',
     care: { growthForm: 'Bulb', placement: 'Background; allow room for long leaves', growthRate: 'Slow', lightDemand: 'Low', co2Demand: 'Low', typicalHeight: 'Leaves may reach about 40–120 cm according to the cited profile', plantingOrAttachment: 'Set the bulb in the substrate without burying the growing point; confirm exact planting depth from specialist guidance.', propagation: 'Forms smaller bulbs around the parent plant.', notes: ['Tropica describes it as less light-demanding than some other Crinum species.', 'The long leaves need space and may shade neighbouring plants.'] },
-    waterTypes: ['Freshwater'],
+    waterTypes: ['Freshwater', 'Brackish'],
     evidenceUrl: 'https://tropica.com/products/crinum-calamistratum-094a',
     evidenceLabel: 'Tropica — Crinum calamistratum plant profile',
     evidenceLevel: 'Moderate',
