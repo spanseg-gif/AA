@@ -1,6 +1,6 @@
-import { FISH_PREVIEW_RECORDS, type FishPreviewRecord } from '../data/fish-preview';
+import { AQUARIUM_CATALOG, type FishPreviewRecord } from '../data/aquarium-catalog';
 
-export type CompatibilitySubject = { name: string; group?: string; quantity?: number };
+export type CompatibilitySubject = { name: string; group?: string; quantity?: number; catalogueId?: string };
 export type CompatibilityTank = {
   name?: string; waterType?: string; volume?: string; length?: string; width?: string; height?: string;
   parameters?: Record<string, string>;
@@ -21,10 +21,16 @@ export type CompatibilityAssessment = {
 };
 
 const normalise = (value: string) => value.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
-export function findPreviewSpecies(name: string): FishPreviewRecord | undefined {
+export function findPreviewSpecies(name: string, catalogueId?: string): FishPreviewRecord | undefined {
   const query = normalise(name);
+  if (catalogueId) {
+    const exact = AQUARIUM_CATALOG.find(item => item.id === catalogueId && item.kind === 'species');
+    if (exact) return exact.sourceRecord as FishPreviewRecord;
+    return undefined;
+  }
   if (!query) return undefined;
-  return FISH_PREVIEW_RECORDS.find(record =>
+  const species = AQUARIUM_CATALOG.filter(item => item.kind === 'species');
+  return species.map(item => item.sourceRecord as FishPreviewRecord).find(record =>
     [record.commonName, record.scientificName, ...(record.formerNames || [])].some(alias => normalise(alias) === query)
   );
 }
@@ -37,7 +43,7 @@ function overlap(a: [number,number], b: [number,number]) { return Math.max(a[0],
 
 export function assessCompatibility(subjects: CompatibilitySubject[], tank?: CompatibilityTank): CompatibilityAssessment {
   const unique = subjects.filter(s => s.name.trim()).filter((s,i,all) => all.findIndex(x=>normalise(x.name)===normalise(s.name))===i);
-  const records = unique.map(subject => ({ subject, record: findPreviewSpecies(subject.name) }));
+  const records = unique.map(subject => ({ subject, record: findPreviewSpecies(subject.name, subject.catalogueId) }));
   const findings: CompatibilityFinding[] = [];
   const unknownOrganisms = records.filter(x=>!x.record).map(x=>x.subject.name);
   const add = (finding: CompatibilityFinding) => findings.push(finding);
