@@ -159,3 +159,14 @@ The source registers contain candidate names and some first-pass lookups, but th
 - Three flagged labels were not added: `Haplochromis red` (unresolved trade label), `Hypergastromyzon humilis` (narrow endemic/bycatch and specialist welfare/provenance concerns), and `Hyphessobrycon sarpae` (supplier spelling/identity unresolved).
 - Full evidence notes and decisions: `supplier/verified-lookup-batch-14.md`.
 - All seventeen remain research candidates, not complete profiles, stocking recommendations, compatibility verdicts or sourcing guidance. South African legal/invasive checks, full husbandry research and image licensing remain outstanding.
+
+
+## Supplier lookup Batch 15 — 19 December 2026
+
+- Source order continues immediately after *Inpaichthys kerri* in the Aqua Marindo exact-label register.
+- Twenty consecutive supplier labels reviewed; seventeen new canonical research candidates added to Base44 CatalogueEntry.
+- One existing candidate, *Iriatherina werneri*, was reused; a duplicate import was marked excluded and linked to the existing canonical record.
+- Two genus-only labels were flagged and not added: *Krobia sp* and *Labidochromis sp*.
+- Corrected supplier spelling *Julidochromis deckfeldi* to *Julidochromis dickfeldi* while preserving the original as an alias. The Black phantom tetra genus combination remains under taxonomy review.
+- Full evidence notes and decisions: `supplier/verified-lookup-batch-15.md`.
+- All added entries are research candidates, not completed care profiles, stocking recommendations or compatibility verdicts. South African legal/invasive checks and image licensing remain outstanding.
