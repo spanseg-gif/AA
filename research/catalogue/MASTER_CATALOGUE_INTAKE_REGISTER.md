@@ -332,3 +332,13 @@ The source registers contain candidate names and some first-pass lookups, but th
 - Five Ocellaris captive morphs linked to one canonical *Amphiprion ocellaris* record.
 - Batch details and evidence references: `research/catalogue/supplier/verified-azoo-batch-01.md`.
 - New records remain CatalogueEntry research candidates; none are automatically completed or published FishProfiles.
+
+## AZOO supplier intake Batch 2 — 19 December 2026
+
+- Next 20 supplier rows reviewed (remaining Ocellaris forms, six Percula forms, two Maroon forms and four Anubias plant labels).
+- Two new canonical CatalogueEntry records created immediately: *Amphiprion percula* and *Premnas biaculeatus*.
+- Existing *Amphiprion ocellaris* record updated with all supplier captive morph labels across Batches 1–2; *Anubias barteri* updated with three Nana-group trade forms.
+- *Anubias lanceolata* linked as a synonym of accepted *Anubias barteri* per Kew; no duplicate plant species created.
+- *Premnas biaculeatus* remains needs_review because NCBI/ITIS and WoRMS/FishBase disagree on genus placement.
+- Batch details and evidence references: `research/catalogue/supplier/verified-azoo-batch-02.md`.
+- New records remain internal CatalogueEntry research candidates; none are automatically completed or published FishProfiles.
