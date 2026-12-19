@@ -680,3 +680,37 @@
 .ai-search-result{margin-top:15px;padding:16px;border:1px solid #dce9e1;border-radius:12px;background:#fbfdfb}.ai-search-result p{white-space:pre-wrap;color:#405e52;font-size:13px;line-height:1.7}
 .ai-search-sources{display:flex;flex-direction:column;gap:7px;border-top:1px solid #e4ece6;padding-top:10px}.ai-search-sources strong{font-size:11px;color:#345a49}.ai-search-sources a{font-size:11px;color:#31715b;text-decoration:underline}
 @media(max-width:640px){.auth-topbar-button{padding:8px 9px}.auth-modal{border-radius:14px}.auth-panel{padding:19px}.ai-search-actions{align-items:stretch;flex-direction:column}.ai-search-actions .primary-button{justify-content:center}}
+
+
+/* Mobile fixes: tank community action and searchable inhabitant picker */
+.inhabitants-heading-row{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;min-width:0}
+.inhabitants-heading-row h3{margin:5px 0 0;min-width:0}
+.inhabitants-heading-row .compact-check-button{margin:0;max-width:100%;min-width:0;white-space:normal;text-align:left;line-height:1.35;overflow-wrap:anywhere;justify-content:center}
+.inhabitant-search-form{grid-template-columns:minmax(0,1fr) 100px;align-items:end}
+.inhabitant-search-form label:first-child{min-width:0}
+.inhabitant-search-results{max-height:320px;overflow-y:auto;border:1px solid #dce9e1;border-radius:10px;background:#fff;display:flex;flex-direction:column}
+.inhabitant-search-result{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;padding:10px 12px;border:0;border-bottom:1px solid #edf2ee;background:#fff;text-align:left;color:#31564d;cursor:pointer;min-width:0}
+.inhabitant-search-result:last-child{border-bottom:0}
+.inhabitant-search-result.selected,.inhabitant-search-result:hover{background:#edf6f0}
+.inhabitant-search-result>span{display:flex;flex-direction:column;gap:3px;min-width:0}
+.inhabitant-search-result strong{font-size:12px;line-height:1.35}
+.inhabitant-search-result small{font-size:10px;color:#84978e;line-height:1.35;overflow-wrap:anywhere}
+.inhabitant-search-result>small{flex:0 0 auto;text-align:right}
+.inhabitant-no-results{margin:0;padding:12px;font-size:11px;color:#82958f}
+.inhabitant-row>span{display:flex;flex-direction:column;gap:3px;min-width:0;flex:1}
+.inhabitant-row>span strong{font-size:11px;color:#31564d}
+.inhabitant-row>span small{font-size:10px;color:#82958f;overflow-wrap:anywhere}
+.compatibility-panel.tank-context-active .species-compare-grid,
+.compatibility-panel.tank-context-active .compare-actions{display:none}
+.compatibility-panel .tank-compatibility-context{min-width:0;overflow-wrap:anywhere}
+@media(max-width:640px){
+ .inhabitants-heading-row{align-items:stretch;flex-direction:column}
+ .inhabitants-heading-row .compact-check-button{width:100%;margin:0;justify-content:center}
+ .inhabitant-search-form{grid-template-columns:minmax(0,1fr) 88px}
+ .inhabitant-search-form button{grid-column:1/-1;width:100%;justify-content:center}
+ .inhabitant-search-result{align-items:flex-start}
+ .inhabitant-search-result>small{max-width:36%;white-space:normal}
+ .inhabitant-row{flex-wrap:wrap}
+ .inhabitant-row>span{flex-basis:100%}
+ .inhabitant-row .text-button{margin:0}
+}
