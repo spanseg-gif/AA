@@ -541,6 +541,17 @@ Base44 integration access is now active. A live query on 19 December 2026 return
 - Batch record: `research/catalogue/master-intake/verified-batch-08.md`.
 
 
+
+## Master intake sequence Batch 09 — 19 December 2026
+
+- Source labels 161–180 in the Aqua-only section reviewed.
+- One new canonical CatalogueEntry created: *Moenkhausia sanctaefilomenae* (Red-eye Tetra).
+- Thirteen existing canonical records reused/enriched: *Melanotaenia maccullochi*, *M. parkinsoni*, *M. parva*, *Metynnis lippincottianus*, *Microdevario kubotai*, *Mikrogeophagus ramirezi*, *M. altispinosus*, *Moenkhausia costae*, *Makunaima pittieri*, *Mormyrus longirostris*, *Mugilogobius rexi*, *Nandopsis haitiensis*, *N. tetracanthus* and *Nannostomus beckfordi*.
+- *Melanotaenia parva* (Critically Endangered), *Mormyrus longirostris* (oversized specialist) and *Mugilogobius rexi* (Near Threatened) retained excluded; *Myleus blackberry* held out as unverified trade label.
+- Supplier variants mapped: *M. partinsoni* → *M. parkinsoni*; three Ram Cichlid misspellings → *Mikrogeophagus ramirezi*; *M. altispinosa* → *M. altispinosus*; *Moenkhausia pittieri* → *Makunaima pittieri*.
+- Batch record: `research/catalogue/master-intake/verified-batch-09.md`.
+
+
 ## QPS Thailand supplier lookup Batch 23 — 19 December 2026
 
 - First 20 QPS-only labels after the Aqua-only source list reviewed.
