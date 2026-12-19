@@ -534,3 +534,12 @@ Base44 integration access is now active. A live query on 19 December 2026 return
 - Four labels held out: Vulnerable *Horabagrus brachysoma*, oversized *Hydrocynus vittatus* and *Hydrolycus armatus*, and Endangered *Inlecypris auropurpurea*.
 - Genus, spelling and synonym corrections were linked to canonical records; no duplicate species entries retained.
 - Batch details and evidence references: `research/catalogue/supplier/verified-lookup-batch-25.md`.
+
+## QPS Thailand supplier lookup Batch 26 — 19 December 2026
+
+- Twenty labels after *Leoprinus affinis* reviewed.
+- Two new canonical CatalogueEntry records created: *Macrognathus zebrinus* and *Nimbochromis fuscotaeniatus*.
+- Seven existing records reused/enriched: *Macrognathus siamensis*, *Mikrogeophagus ramirezi*, *Microdevario kubotai*, *Monodactylus sebae*, *Neocaridina denticulata*, *Nimbochromis livingstonii* and *Neolamprologus meeli*.
+- Eleven labels held out: oversized *Leptobarbus hoevenii*, *Macrochirichthys macrochirus*, *Mastacembelus armatus*, *Myxocyprinus asiaticus*, *Notopterus blanci*, *Notopterus notopterus* and *Notopterus ornatus*; genus-only *Mastacembelus sp*, *Neritina sp* and *Oryzias sp*; and non-taxonomic *Mix color*.
+- *Neocaridina denticulata* kept distinct from *N. davidi*; synonym and spelling variants merged into canonical entries.
+- Batch details and evidence references: `research/catalogue/supplier/verified-lookup-batch-26.md`.
