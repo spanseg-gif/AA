@@ -181,3 +181,14 @@ The source registers contain candidate names and some first-pass lookups, but th
 - One unsuitable organism was flagged and excluded: *Megalops cyprinoides*, a catadromous tarpon reaching about 150 cm TL. A temporary intake row was marked excluded and is not counted as a candidate.
 - Threatened rainbowfish were added as internal conservation-review research records only; no acquisition or sourcing recommendation is made.
 - Full evidence notes and decisions: `supplier/verified-lookup-batch-16.md`.
+
+
+## Supplier lookup Batch 17 — 19 December 2026
+
+- Source order continues immediately after *Moenkhausia costae* in the Aqua Marindo/QPS exact-label comparison.
+- Twenty consecutive labels reviewed; seventeen new CatalogueEntry research candidates created in Base44 immediately.
+- Two canonical records reused without duplication: *Neocaridina davidi* (supplier synonym *N. heteropoda*) and *Neolamprologus multifasciatus*.
+- *Mormyrus longirostris* flagged and not added because FishBase reports up to 75 cm standard length and a large predatory elephantfish unsuitable for ordinary home aquaria.
+- *Myleus blackberry* retained as an unresolved trade-name record, not asserted as a verified species or pedigree.
+- Batch details and evidence references: `research/catalogue/supplier/verified-lookup-batch-17.md`.
+- New records remain CatalogueEntry research candidates; none are automatically completed or published FishProfiles.
