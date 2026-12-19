@@ -562,3 +562,12 @@ Base44 integration access is now active. A live query on 19 December 2026 return
 - Synonyms, historical trade names and spelling variants linked to canonical records; no duplicate species records retained.
 - The Aqua Marindo/QPS exact-name comparison is now fully reviewed through all 466 printed labels (303 Aqua-only, 115 QPS-only and 48 exact overlaps).
 - Batch details and evidence references: `research/catalogue/supplier/verified-lookup-batch-28.md`.
+
+## AZOO Taiwan supplier lookup Batch 29 — 19 December 2026
+
+- First 20 AZOO animal rows reviewed, including plecos, Malawi/Tanganyika cichlids, shrimp colour labels and five Ocellaris clownfish variants.
+- No new canonical species records required; ten existing records enriched: *Peckoltia compta*, *Panaqolus albivermis*, *Placidochromis phenochilus*, *Cyprichromis leptosoma*, *Paracyprichromis nigripinnis*, *Aulonocranus dewindti*, *Vieja melanurus*, *Neocaridina davidi*, *Neocaridina denticulata* and *Amphiprion ocellaris*.
+- Four unresolved labels held out: CW010 Gold Laser, *Metriaclima* sp. Zebra Chilumba, *Geophagus* sp. Tapajos Red Head and *Ancistrus* sp. Super Red.
+- Ocellaris and *Cyprichromis leptosoma* morph/locality labels recorded as variants, not separate species.
+- Neocaridina supplier label conflict preserved: plain *N. denticulata* is not automatically mapped to *N. davidi*.
+- Batch details and evidence references: `research/catalogue/supplier/verified-lookup-batch-29.md`.
