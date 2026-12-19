@@ -482,3 +482,12 @@ Base44 integration access is now active. A live query on 19 December 2026 return
 - Four existing canonical records reused/enriched: *Hyphessobrycon amandae*, *Phenacogrammus interruptus*, *Poecilia reticulata* and *Pethia conchonius*.
 - Five labels held out: genus-only *Hypancistrus sp*; oversized *Mastacembelus erythrotaenia*, *Phractocephalus hemioliopterus*, *Polypterus endlicheri* and *Pseudoplatystoma fasciatum*.
 - Batch record: `research/catalogue/master-intake/verified-batch-02.md`.
+
+## Master intake sequence Batch 03 — 19 December 2026
+
+- Source labels 41–48 in the exact-name overlap section and the first 12 Aqua-only labels reviewed.
+- Eleven new canonical CatalogueEntry candidates created: *Brevibora dorsiocellata*, *Trigonostigma heteromorpha*, *Maskaheros argenteus*, *Xiphophorus maculatus*, *Agamyxis pectinifrons*, *Alestopetersius caudalis*, *Ancistrus temminckii*, *Andinoacara pulcher*, *Anomalochromis thomasi*, *Aphyocharax nattereri* and *Aphyocharax rathbuni*.
+- Six existing canonical records reused/enriched: *Pethia titteya*, *Rasbora trilineata*, *Sturisoma panamense*, *Acantopsis dialuzona*, *Fundulopanchax gardneri* and *Apistogramma agassizii*.
+- Three labels held out: Endangered *Sahyadria denisonii*, extremely oversized *Acanthicus adonis* and Endangered *Amphilophus lyonsi*.
+- Three duplicate *Apistogramma agassizii* rows merged into one canonical record.
+- Batch record: `research/catalogue/master-intake/verified-batch-03.md`.
