@@ -6,12 +6,11 @@ import {
 } from 'lucide-react';
 import {
   CHEMISTRY_TOPICS, CHEMISTRY_DIRECTORY, WATER_TYPE_LABELS,
-  WATER_TYPE_CATEGORIES, type WaterType,
-} from './domain/taxonomy';
-import { FISH_PREVIEW_RECORDS } from './data/fish-preview';
-import { CATALOGUE_RESEARCH_CANDIDATES } from './data/catalogue-research';
-import { FOOD_PRODUCT_PREVIEW, CHEMISTRY_PRODUCT_PREVIEW, type AquariumProductPreview } from './data/aquarium-products';
-import { TREATMENT_GUIDES, FOOD_GUIDES, FEEDING_GUILDS, LEARNING_SOURCES } from './data/learning-guides';
+  WATER_TYPE_CATEGORIES, type WaterType, FISH_PREVIEW_RECORDS,
+  CATALOGUE_RESEARCH_CANDIDATES, FOOD_PRODUCT_PREVIEW, CHEMISTRY_PRODUCT_PREVIEW,
+  type AquariumProductPreview, TREATMENT_GUIDES, FOOD_GUIDES, FEEDING_GUILDS,
+  LEARNING_SOURCES, getCatalogueRecords, AQUARIUM_CATALOG, CATALOGUE_COUNTS,
+} from './data/aquarium-catalog';
 import MyAquarium from './components/MyAquarium';
 import CompatibilityAssessment from './components/CompatibilityAssessment';
 import { useAuth } from './auth/AuthContext';
@@ -40,17 +39,16 @@ const pageWater: Partial<Record<Page, WaterType>> = {
 function ProductPreviewCard({ product }: { product: AquariumProductPreview }) {
   return (
     <article className="product-preview-card">
-      <a className="product-preview-image" href={product.imageSourceUrl || product.retailerUrl} target="_blank" rel="noreferrer" aria-label={`View ${product.name} image source`}>
-        {product.imageUrl && <img src={product.imageUrl} alt={`${product.brand} ${product.name} product packaging`} loading="lazy" onError={event => { event.currentTarget.style.display = 'none'; const fallback = event.currentTarget.parentElement?.querySelector('.product-brand-fallback') as HTMLElement | null; if (fallback) fallback.style.display = 'block'; }} />}<span className="product-brand-fallback" style={{ display: product.imageUrl ? 'none' : 'block' }}>{product.brand}</span>
-      </a>
+      <div className="product-preview-image" aria-label={`${product.name} image reference`}>
+        {product.imageUrl && <img src={product.imageUrl} alt={`${product.brand} ${product.name} product packaging reference`} loading="lazy" onError={event => { event.currentTarget.style.display = 'none'; const fallback = event.currentTarget.parentElement?.querySelector('.product-brand-fallback') as HTMLElement | null; if (fallback) fallback.style.display = 'block'; }} />}<span className="product-brand-fallback" style={{ display: product.imageUrl ? 'none' : 'block' }}>{product.brand}</span>
+      </div>
       <div className="product-preview-copy">
-        <span className="product-brand-label">{product.brand} · {product.category}</span>
+        <span className="product-brand-label">{product.brand} · Educational product reference</span>
         <strong>{product.name}</strong>
         <p>{product.purpose}</p>
         <small><b>For:</b> {product.suitableFor}</small>
         {product.dosingNote && <small className="product-dose-note"><b>Label guidance:</b> {product.dosingNote}</small>}
-        <a href={product.retailerUrl} target="_blank" rel="noreferrer">View South African retailer listing ↗</a>
-        <small className="product-evidence-note">{product.stockStatus} · Checked {product.lastChecked}</small>
+        <small className="product-evidence-note">Reference checked {product.lastChecked}. No retailer link or sales relationship is provided.</small>
         <small className="product-image-rights">{product.imageRights}</small>
       </div>
     </article>
@@ -157,7 +155,7 @@ function App() {
     'Marine Water': 'Explore marine life by organism group. Corals and anemones are separate groups; species-level care and suitability require evidence review.',
     'Brackish Water': 'Choose an organism group, then explore organisms with evidence-supported brackish tolerance. Salinity and life-stage needs matter.',
     Chemistry: 'Learn how water chemistry works across freshwater, brackish and marine systems. Interpret readings in context.',
-    Food: 'Learn how to choose suitable food for your aquarium animals, understand feeding habits and explore food brands and products listed by South African retailers.',
+    Food: 'Learn how to choose suitable food for aquarium animals and understand feeding habits. Educational information only; no shop or sales links.',
     'AI Search': 'Search by common name, scientific name, synonym, trade name or natural-language question.',
     'My Aquarium': 'Create tanks and test adding demo inhabitants. Preview data is stored locally in this browser only.',
     'Beginner Tank': 'A guided, step-by-step route from choosing a tank and preparing water to cycling, testing and safely introducing the first inhabitants.',
@@ -545,13 +543,13 @@ function App() {
                   </div>
                   <div className="selection-block food-topics-panel">
                     <h2>Learn about food types</h2>
-                    <p>Choose a food type to understand what it is, where it may be useful and what to check before buying.</p>
+                    <p>Choose a food type to understand what it is, where it may be useful and what to check on a product label.</p>
                     <div className="food-guide-grid">{FOOD_GUIDES.map(guide => <button key={guide.id} className={foodTopic === guide.id ? 'food-guide-tile active' : 'food-guide-tile'} onClick={() => setFoodTopic(guide.id)}><span className="food-guide-symbol">{guide.id === 'spirulina' ? '🌿' : guide.id === 'wafers-tablets' ? '◉' : guide.id === 'frozen-live' ? '❄️' : guide.id === 'flakes' ? '▱' : guide.id === 'marine-foods' ? '🌊' : guide.id === 'shrimp-invert' ? '🦐' : '◈'}</span><strong>{guide.title}</strong><small>{guide.format}</small></button>)}</div>
                     <article className="food-guide-detail">
                       <span className="eyebrow">FOOD TYPE EXPLAINED</span><h3>{selectedFoodGuide.title}</h3><p>{selectedFoodGuide.description}</p>
                       <h4>What does it contain?</h4><p>{selectedFoodGuide.nutrients}</p>
                       <h4>Which fish or animals is it suitable for?</h4><p>{selectedFoodGuide.bestFor}</p>
-                      <h4>Examples available through South African retailers</h4><ul>{selectedFoodGuide.examples.map(item => <li key={item}>{item}</li>)}</ul>
+                      <h4>Examples for educational identification</h4><ul>{selectedFoodGuide.examples.map(item => <li key={item}>{item}</li>)}</ul>
                       <div className="treatment-warning"><AlertCircle size={17}/><span><strong>What to watch for:</strong> {selectedFoodGuide.watchFor}</span></div>
                     </article>
 
@@ -562,16 +560,13 @@ function App() {
                     <div className="feeding-guild-grid">{FEEDING_GUILDS.map(guild => <article key={guild.name}><h3>{guild.name}</h3><p>{guild.description}</p><small><b>Examples:</b> {guild.examples}</small><small><b>Food direction:</b> {guild.food}</small></article>)}</div>
                   </div>
                   <div className="selection-block food-brands">
-                    <h2>Food brands found through South African retailers</h2>
-                    <p>Examples with South African retailer listings or product pages. This is evidence of local listings, not a guarantee that every product is in stock at every shop.</p>
-                    <div className="brand-evidence-grid">
-                      <article><strong>Tetra</strong><span>Tropical flakes, crisps, granules, goldfish foods, wafers and specialist diets appear in South African retailer listings.</span><a href="https://petandpool.co.za/brand/tetra/" target="_blank" rel="noreferrer">View South African range ↗</a></article>
-                      <article><strong>Hikari</strong><span>Fish, betta, cichlid, marine, fry, bottom-feeder and shrimp foods are listed by South African aquarium shops.</span><a href="https://jungleaquatics.com/collections/hikari" target="_blank" rel="noreferrer">View local listings ↗</a></article>
-                      <article><strong>Dennerle and Dymax</strong><span>Fish foods and shrimp foods are listed by South African aquarium retailers. Check the exact formulation and target animal.</span><a href="https://aquaatlantis.co.za/collection/food/fish-food/" target="_blank" rel="noreferrer">View local listings ↗</a></article>
-                      <article><strong>Sera and Ocean Nutrition</strong><span>These brands appear in South African aquarium retail ranges; exact food products and current stock need product-level verification.</span><a href="https://www.petworld.co.za/collections/fish" target="_blank" rel="noreferrer">Retailer food range ↗</a></article>
-                    </div>
-                    <h3 className="product-preview-title">Different food products listed by South African retailers</h3><div className="product-preview-grid">{FOOD_PRODUCT_PREVIEW.map(product => <ProductPreviewCard key={product.id} product={product} />)}</div><div className="cross-note"><BookOpen size={16}/> Each product record should include target species or animal group, freshwater/marine/brackish suitability, diet type, food format, particle size, life stage, ingredients, feeding directions, warnings, retailer, source and last-checked date. Never rank a product as “best” from brand recognition alone. Product images are linked from their source listings; production reuse rights still need approval.</div>
-                    <div className="guide-sources"><strong>Nutrition research and South African listings</strong>{LEARNING_SOURCES.map(source => <a key={source.url} href={source.url} target="_blank" rel="noreferrer">{source.label} ↗</a>)}</div>
+                    <h2>Product examples — educational reference only</h2>
+                    <p>These names and packaging references help explain food formats. They are not sales listings, endorsements or links to shops. Product image reuse rights still require review.</p>
+                    <h3 className="product-preview-title">Products in this food subcategory</h3>
+                    <div className="product-preview-grid">{getCatalogueRecords('Food', selectedFoodGuide.id).filter(record => record.kind === 'food-product').map(record => <ProductPreviewCard key={record.id} product={record.sourceRecord as AquariumProductPreview} />)}</div>
+                    {!getCatalogueRecords('Food', selectedFoodGuide.id).some(record => record.kind === 'food-product') && <p className="topic-help">No product reference has been assigned to this food subcategory yet. The category remains available for future verified research.</p>}
+                    <div className="cross-note"><BookOpen size={16}/> Product examples are educational references only. No retailer links, shop referrals, stock claims or sales relationships are displayed.</div>
+                    <div className="guide-sources"><strong>Educational reading</strong>{LEARNING_SOURCES.map(source => <a key={source.url} href={source.url} target="_blank" rel="noreferrer">{source.label} ↗</a>)}</div>
                   </div>
                 </div>
               )}
