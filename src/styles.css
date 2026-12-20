@@ -780,3 +780,8 @@
 .fish-dossier-grid details { min-width: 0; border: 1px solid var(--border, #d9e0e7); border-radius: 0.65rem; padding: 0.6rem; background: var(--surface-subtle, rgba(127,127,127,0.04)); }
 .fish-dossier-grid details p { margin: 0.45rem 0 0; font-size: 0.9rem; line-height: 1.45; }
 @media (max-width: 620px) { .fish-dossier-grid { grid-template-columns: 1fr; } }
+
+
+.candidate-research-photo { margin: 0.45rem 0 0.7rem; }
+.candidate-research-photo img { display: block; width: 100%; max-height: 180px; object-fit: contain; border-radius: 0.55rem; background: var(--surface-subtle, rgba(127,127,127,0.06)); }
+.candidate-research-photo small { display: block; margin-top: 0.25rem; }
