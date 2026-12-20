@@ -2,7 +2,7 @@
 
 **Scope:** Add only species-matched plant images whose source page, attribution and reuse licence were individually checked.  
 **Implementation:** `src/data/plant-catalogue.ts`  
-**Counting rule:** Eight existing plant records received image metadata; this is an incremental batch and 12 of the 20 planned assignments remain. No new plant taxa or completed care profiles were created.
+**Counting rule:** Twenty existing plant records received image metadata; the 20 planned assignments are now complete. No new plant taxa or completed care profiles were created. No new plant taxa or completed care profiles were created.
 
 ## Images cleared
 
@@ -17,6 +17,19 @@
 7. `eleocharis-vivipara` — Giant Hairgrass (*Eleocharis vivipara*). Wikimedia Commons file [Viviparous Spikerush iNaturalist.jpg](https://commons.wikimedia.org/wiki/File:Viviparous_Spikerush_iNaturalist.jpg) identifies the exact species, credits Samuel A. Schmid via iNaturalist and records CC BY 4.0. The image is used as a taxon reference only; it does not establish aquarium-trade form or suitability.
 8. `micranthemum-umbrosum` — Round-leaved Pearlweed (*Micranthemum umbrosum*). Wikimedia Commons file [Micranthemum umbrosum (J.F. Gmel.) S.F. Blake (9714581011).jpg](https://commons.wikimedia.org/wiki/File:Micranthemum_umbrosum_%28J.F._Gmel.%29_S.F._Blake_%289714581011%29.jpg) identifies the exact species, credits Alex Popovkin and records CC BY 2.0. The photograph is from Bahia, Brazil; it depicts M. umbrosum, not the separate carpet-forming M. callitrichoides.
 
+9. `potamogeton-crispus` — Curly-leaf Pondweed (*Potamogeton crispus*). Wikimedia Commons [Potamogeton crispus kz01.jpg](https://commons.wikimedia.org/wiki/File:Potamogeton_crispus_kz01.jpg) identifies the exact species, credits Krzysztof Ziarnek, Kenraiz and records CC BY-SA 4.0. Photographed at Czarnogłowy near Golczewo, north-western Poland.
+10. `ceratophyllum-submersum` — Soft Hornwort (*Ceratophyllum submersum*). Wikimedia Commons [Ceratophyllum submersum.jpg](https://commons.wikimedia.org/wiki/File:Ceratophyllum_submersum.jpg) identifies the exact species, credits Totodilefan and records a public-domain dedication by the author.
+11. `limnobium-spongia` — American Frogbit (*Limnobium spongia*). Wikimedia Commons [Limnobium spongia 70276935.jpg](https://commons.wikimedia.org/wiki/File:Limnobium_spongia_70276935.jpg) identifies the exact species, credits Alex Abair via iNaturalist and records CC BY 4.0. The observation is from Florida, USA.
+12. `wolffia-globosa` — Globose Wolffia (*Wolffia globosa*). Wikimedia Commons [Wolffia globosa joch9212872-fig-0001-m cc by sa.jpg](https://commons.wikimedia.org/wiki/File:Wolffia_globosa_joch9212872-fig-0001-m_cc_by_sa.jpg) identifies the exact species and records CC BY-SA 2.5. The file is a 600 × 369 figure associated with a 2022 Journal of Chemistry paper and credits Orawan Monthakantirat et al.
+13. `juncus-repens` — Creeping Rush (*Juncus repens*). Wikimedia Commons [Juncus repens.png](https://commons.wikimedia.org/wiki/File:Juncus_repens.png) identifies the exact species, credits Yikrazuul and records CC BY-SA 3.0. The photograph is from the Botanical Garden Munich-Nymphenburg, Germany.
+14. `potamogeton-natans` — Floating-leaved Pondweed (*Potamogeton natans*). Wikimedia Commons [PotamogetonNatans.jpg](https://commons.wikimedia.org/wiki/File:PotamogetonNatans.jpg) identifies the exact species, credits Christian Fischer and records CC BY-SA 3.0. The image shows flowering plants at a pond surface in north-eastern Lower Saxony, Germany.
+15. `utricularia-vulgaris` — Common Bladderwort (*Utricularia vulgaris*). Wikimedia Commons [Utricularia vulgaris.jpg](https://commons.wikimedia.org/wiki/File:Utricularia_vulgaris.jpg) identifies the exact species, credits Hans Hillewaert and records CC BY-SA 3.0.
+16. `elodea-canadensis` — Canadian Waterweed (*Elodea canadensis*). Wikimedia Commons [Elodea Canadensis.jpg](https://commons.wikimedia.org/wiki/File:Elodea_Canadensis.jpg) identifies the species, credits Cascafico and records CC0 1.0.
+17. `potamogeton-lucens` — Shining Pondweed (*Potamogeton lucens*). Wikimedia Commons [Potamogeton lucens.jpg](https://commons.wikimedia.org/wiki/File:Potamogeton_lucens.jpg) identifies the exact species, credits T. Voekler and records CC BY-SA 3.0.
+18. `potamogeton-perfoliatus` — Clasping-leaved Pondweed (*Potamogeton perfoliatus*). Wikimedia Commons [PotamogetonPerfoliatus.jpg](https://commons.wikimedia.org/wiki/File:PotamogetonPerfoliatus.jpg) identifies the exact species, credits Christian Fischer and records CC BY-SA 3.0. The photograph shows submerged plants in a canal in north-eastern Lower Saxony, Germany.
+19. `elodea-nuttallii` — Nuttall’s Waterweed (*Elodea nuttallii*). Wikimedia Commons [ElodeaNuttallii.jpg](https://commons.wikimedia.org/wiki/File:ElodeaNuttallii.jpg) identifies the exact species, credits Christian Fischer and records CC BY-SA 3.0. The photograph is from north-eastern Lower Saxony, Germany.
+20. `myriophyllum-spicatum` — Eurasian Watermilfoil (*Myriophyllum spicatum*). Wikimedia Commons [Myriophyllum spicatum shoot.jpg](https://commons.wikimedia.org/wiki/File:Myriophyllum_spicatum_shoot.jpg) identifies the exact species, credits Matt Pelikan via iNaturalist and records CC BY 4.0.
+
 ## Safeguards
 
 - All eight entries retain their existing IDs, common names, scientific names, water types, care notes, evidence and regulatory review.
@@ -28,7 +41,7 @@
 ## Result
 
 - Plant records: 340 (unchanged).
-- Records with image URLs: 102 (up from 98 before this continuation).
-- Records still without image URLs: 238 (down from 242 before this continuation).
-- Batch 59 progress: 8 of 20 verified assignments; 12 remain.
+- Records with image URLs: 114 (up from 102 before this continuation).
+- Records still without image URLs: 226 (down from 238 before this continuation).
+- Batch 59 progress: 20 of 20 verified assignments.
 - No duplicate IDs or new taxa.
