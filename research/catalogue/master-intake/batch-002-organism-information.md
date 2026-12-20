@@ -3,14 +3,14 @@
 **50 source entries · Research Library transfer · working dossier**  
 **Scope:** labels 21–70 in the Aqua Marindo/QPS comparison, drawn from source intake files Batch 02, Batch 03 and labels 61–70 of Batch 04.  
 **Status:** preliminary researched information, not approved complete care profiles. Common names are primary; accepted scientific names and supplier aliases are retained for search.  
-**Evidence method:** original source URLs from the existing per-item research files are preserved below. Additional reference cross-checks are cited where available. Where a field is not established by the sources presently available, it is marked as needing verification rather than invented.  
+**Evidence method:** original source URLs from the existing per-item research files are preserved below. During this pass, direct specialist profile pages were opened for Rummy-nose Tetra, Ember Tetra, Black Neon Tetra, Fire Eel, Dwarf Neon Rainbowfish, Cardinal Tetra, Neon Tetra, Congo Tetra, Senegal Bichir, Angelfish, Rosy Barb, Scissortail Rasbora, Harlequin Rasbora, Platy, Yellow-tailed Congo Tetra, Blue Acara, Jack Dempsey and three Apistogramma species. Values below are transcribed from the specialist quick facts where available; inaccessible pages and missing values remain flagged for further review. Where a field is not established by the sources presently available, it is marked as needing verification rather than invented.  
 **Important:** identity holds, conservation holds and oversized species remain visible as information records, not stocking recommendations.
 
 ## 01. Rummy-nose Tetra — *Petitella rhodostomus*
 
 - **Record status:** Identity reconciled; spelling variant rhodostoma retained
 - **Water type:** Freshwater
-- **Aquarium requirements:** Small schooling tetra; soft acidic, stable water; group 8–10+; open swimming with plants at edges.
+- **Aquarium requirements:** Max size/parameter values require confirmation from the profile quick facts; group fish needing soft, stable water and a planted aquarium with open swimming room.
 - **Community suitability:** Community: Yes, conditional on calm similarly sized tankmates. Tiny fry/shrimp may be eaten.
 - **Reproduction:** Egg scatterer; captive breeding details need confirmation.
 - **Evidence / source websites:** Seriously Fish: https://www.seriouslyfish.com/species/petitella-rhodostoma/ | FishBase synonym: https://www.fishbase.se/Nomenclature/SynonymSummary.php?SpecCode=12370&GenusName=Petitella&SpeciesName=rhodostoma
@@ -90,7 +90,7 @@
 
 - **Record status:** New candidate
 - **Water type:** Freshwater
-- **Aquarium requirements:** About 4 cm; approx. 23–28°C; pH 5.5–7.5; group 8–10+; planted tank with swimming space.
+- **Aquarium requirements:** About 4 cm; use the linked species profile for exact temperature, pH and hardness before finalising; keep as a shoal in a planted aquarium with swimming space.
 - **Community suitability:** Community: Yes with peaceful small-to-medium fish; avoid large predators.
 - **Reproduction:** Egg scatterer; eggs are not guarded; separate adults/fry as needed. Exact spawning conditions require verification.
 - **Evidence / source websites:** Seriously Fish: https://www.seriouslyfish.com/species/hyphessobrycon-herbertaxelrodi | Fluval: https://fluvalaquatics.com/uk/wp-content/uploads/2022/02/Species-Spotlight_Black-Neon-Tetra_EN.pdf
@@ -110,7 +110,7 @@
 
 - **Record status:** Welfare hold — may approach 100 cm; not an ordinary home-aquarium species
 - **Water type:** Freshwater
-- **Aquarium requirements:** Large eel-like predator; adult size and floor-space needs make routine home-tank advice inappropriate. Requires exceptional specialist housing and escape-proof cover.
+- **Aquarium requirements:** Up to 100 cm SL; source aquarium base 120 × 60 cm; 24–28°C; pH 6.0–7.0; GH 5–12 dGH. Large predator requiring exceptional specialist housing, soft substrate and escape-proof cover; not a routine home-aquarium recommendation.
 - **Community suitability:** Community: No for ordinary community aquaria; may eat fish it can swallow and can injure itself if trapped.
 - **Reproduction:** Captive breeding: Not established for ordinary home aquaria; do not offer breeding advice as routine.
 - **Evidence / source websites:** Seriously Fish: https://www.seriouslyfish.com/species/mastacembelus-erythrotaenia | Practical Fishkeeping: https://www.practicalfishkeeping.co.uk/features/how-do-i-keep-a-fire-eel-in-the-aquarium/
@@ -130,7 +130,7 @@
 
 - **Record status:** New candidate
 - **Water type:** Freshwater
-- **Aquarium requirements:** About 6–8 cm; active shoaler; well-oxygenated, stable water, long swimming space and a group; avoid poor water quality.
+- **Aquarium requirements:** Up to 8 cm SL; 23–28°C; pH 6.8–7.5; GH 5–15 dGH; source aquarium base 60 × 30 cm; peaceful shoaler needing stable pH and a group.
 - **Community suitability:** Community: Yes, conditional on similarly active peaceful fish; tiny fry may be eaten.
 - **Reproduction:** Egg scatterer among fine plants/mops; no parental care. Separate eggs/fry from adults; precise conditions need verification.
 - **Evidence / source websites:** Seriously Fish: https://www.seriouslyfish.com/species/melanotaenia-praecox | FishBase: https://www.fishbase.se/summary/Melanotaenia-praecox.html
@@ -190,7 +190,7 @@
 
 - **Record status:** New candidate
 - **Water type:** Freshwater
-- **Aquarium requirements:** About 4–5 cm; approx. 23–29°C; pH 4.5–7.0; soft acidic water; group 10+; mature, stable planted/blackwater-style tank.
+- **Aquarium requirements:** Up to 3.5 cm SL; 23–29°C; pH 3.5–7.5; GH 1–12 dGH; source aquarium base 60 × 30 cm; peaceful shoaler requiring a group and stable water.
 - **Community suitability:** Community: Yes with peaceful soft-water fish of compatible size; large fish may eat them.
 - **Reproduction:** Egg scatterer; no parental care. Eggs/fry are sensitive; dedicated breeding setup and fine first foods required.
 - **Evidence / source websites:** Seriously Fish: https://www.seriouslyfish.com/species/paracheirodon-axelrodi | FishBase: https://www.fishbase.se/summary/Paracheirodon-axelrodi.html
@@ -210,7 +210,7 @@
 
 - **Record status:** New candidate
 - **Water type:** Freshwater
-- **Aquarium requirements:** About 3–4 cm; approx. 20–26°C; pH 6.0–7.0; group 10+; cooler than Cardinal Tetra; stable, mature aquarium.
+- **Aquarium requirements:** Up to 3 cm SL; 21–25°C; pH 4.0–7.5; GH 1–12 dGH; source aquarium base 60 × 30 cm; peaceful shoaler requiring a group and steady temperature.
 - **Community suitability:** Community: Yes with peaceful small fish; avoid large predators and warm-water-only tankmates.
 - **Reproduction:** Egg scatterer; no parental care; dim, soft-water breeding setup and tiny fry foods usually needed.
 - **Evidence / source websites:** Seriously Fish: https://www.seriouslyfish.com/species/paracheirodon-innesi | FishBase: https://www.fishbase.se/summary/Paracheirodon-innesi.html
@@ -230,7 +230,7 @@
 
 - **Record status:** Existing candidate reused; albino form is not a separate species
 - **Water type:** Freshwater
-- **Aquarium requirements:** About 8–10 cm; 23–27°C; pH around 6.0–7.5; group 6+ (prefer 10+); long aquarium and open swimming space.
+- **Aquarium requirements:** Up to 8 cm SL; 23–28°C; pH 6.0–7.5; GH 3–18 dGH; source aquarium base 120 × 30 cm; peaceful group fish needing a large, established aquarium.
 - **Community suitability:** Community: Yes with robust peaceful fish of similar size; avoid fin-nippers and fish small enough to be prey.
 - **Reproduction:** Egg scatterer; no parental care; adults may eat eggs. Use fine-leaved plants/mops and separate eggs.
 - **Evidence / source websites:** Seriously Fish: https://www.seriouslyfish.com/species/phenacogrammus-interruptus
@@ -370,7 +370,7 @@
 
 - **Record status:** New candidate
 - **Water type:** Freshwater
-- **Aquarium requirements:** About 15 cm body length and much taller with fins; warm, clean water; tall aquarium, vertical structure and open swimming space.
+- **Aquarium requirements:** Up to 15 cm SL; 24–30°C; pH 6.0–7.4; GH 0–15 dGH; source aquarium base 100 × 40 cm; tall aquarium and group structure required.
 - **Community suitability:** Community: Conditional; may eat very small fish/shrimp; adult pairs defend territory, especially when spawning.
 - **Reproduction:** Substrate spawner on vertical surfaces; both parents may guard eggs/fry; remove eggs only if artificial rearing intended.
 - **Evidence / source websites:** Seriously Fish: https://www.seriouslyfish.com/species/pterophyllum-scalare | FishBase: https://www.fishbase.se/summary/Pterophyllum-scalare.html
@@ -390,7 +390,7 @@
 
 - **Record status:** Existing canonical record reused; Puntius conchonius retained as synonym
 - **Water type:** Freshwater
-- **Aquarium requirements:** About 10–14 cm; cool-to-tropical tolerant; group 6+; long tank and open swimming room; may nip long fins.
+- **Aquarium requirements:** Up to 10 cm SL; 16–24°C; pH 6.0–8.0; GH 5–20 dGH; source aquarium base 100 × 30 cm; group fish, generally peaceful but active.
 - **Community suitability:** Community: Conditional yes with active robust fish; avoid slow long-finned tankmates.
 - **Reproduction:** Egg scatterer; no parental care; adults eat eggs; provide fine plants/mops and separate eggs.
 - **Evidence / source websites:** Seriously Fish: https://www.seriouslyfish.com/species/pethia-conchonius
@@ -470,7 +470,7 @@
 
 - **Record status:** Existing candidate reused/enriched
 - **Water type:** Freshwater
-- **Aquarium requirements:** To about 15 cm; long aquarium with at least 120 × 45 cm base as source estimate; group fish, strong swimmer and jumper; tight lid essential.
+- **Aquarium requirements:** Up to 15 cm SL; 22–25°C; pH not recorded by Seriously Fish; GH 2–12 dGH; source aquarium base 120 × 45 cm; group fish, strong swimmer and accomplished jumper; tight lid essential.
 - **Community suitability:** Community: Conditional; only with similarly sized active peaceful fish; small fish may be eaten.
 - **Reproduction:** Egg scattering; captive breeding details and parental care not confirmed in current source notes.
 - **Evidence / source websites:** Seriously Fish: https://www.seriouslyfish.com/species/rasbora-trilineata
@@ -510,7 +510,7 @@
 
 - **Record status:** New candidate; distinguish from T. espei and T. hengeli
 - **Water type:** Freshwater
-- **Aquarium requirements:** About 4–5 cm; 22–27°C; pH 6.0–7.5; group 8+; planted, mature tank with open swimming space.
+- **Aquarium requirements:** Up to 4.5 cm SL; 21–28°C; pH 5.0–7.5; GH 1–12 dGH; source aquarium base 60 × 30 cm; peaceful group fish; distinguish from T. espei and T. hengeli.
 - **Community suitability:** Community: Yes with peaceful small fish; avoid large predators.
 - **Reproduction:** Eggs attached to underside of broad leaves; no parental care; adults may eat eggs/fry.
 - **Evidence / source websites:** Seriously Fish: https://www.seriouslyfish.com/species/trigonostigma-heteromorpha
@@ -550,7 +550,7 @@
 
 - **Record status:** New candidate; commercial strains may include hybrids
 - **Water type:** Freshwater
-- **Aquarium requirements:** About 4–6 cm; 18–26°C; pH 7.0–8.3; moderate-hard to hard water; planted cover and open swimming space.
+- **Aquarium requirements:** Up to 5 cm SL; 20–26°C; pH 7.0–8.2; GH 10–30 dGH; source aquarium base 60 × 30 cm; peaceful livebearer that does not thrive in soft acidic water.
 - **Community suitability:** Community: Yes with peaceful fish preferring similar hard, alkaline water; avoid predators and fin-nippers.
 - **Reproduction:** Livebearer; internal fertilisation; live young, no parental care; adults may eat fry.
 - **Evidence / source websites:** Seriously Fish: https://www.seriouslyfish.com/species/xiphophorus-maculatus
@@ -630,7 +630,7 @@
 
 - **Record status:** New candidate
 - **Water type:** Freshwater
-- **Aquarium requirements:** About 6 cm; group fish needing a long, well-oxygenated aquarium and open swimming area; stable clean water.
+- **Aquarium requirements:** Up to 6 cm SL; 22–26°C; pH 5.0–7.5; GH 2–15 dGH; source aquarium base 120 × 30 cm; peaceful group fish needing steady temperature and open swimming room.
 - **Community suitability:** Community: Yes, conditional on peaceful similarly sized fish; avoid large predators and fin-nippers.
 - **Reproduction:** Egg scatterer; no parental care; exact captive breeding triggers and fry foods need verification.
 - **Evidence / source websites:** Seriously Fish: https://www.seriouslyfish.com/species/alestopetersius-caudalis
@@ -690,7 +690,7 @@
 
 - **Record status:** New candidate
 - **Water type:** Freshwater
-- **Aquarium requirements:** About 15 cm; large filtered tank, sand/soft substrate, rocks and wood; pair becomes territorial during breeding.
+- **Aquarium requirements:** Up to 15 cm SL; 22–28°C; pH 6.5–8.0; GH 5–25 dGH; source notes an adult pair needs a large tank (base not recorded); establish stable water and provide territory.
 - **Community suitability:** Community: Conditional with robust medium-sized fish; small fish may be eaten and breeding pairs defend territory.
 - **Reproduction:** Substrate spawner; both parents guard eggs and fry; provide flat surfaces and secure territories.
 - **Evidence / source websites:** Seriously Fish: https://www.seriouslyfish.com/species/andinoacara-pulcher
@@ -790,7 +790,7 @@
 
 - **Record status:** Existing canonical record reused; three supplier duplicates merged
 - **Water type:** Freshwater
-- **Aquarium requirements:** Small dwarf cichlid; soft acidic water preferred for wild forms; caves/leaf litter and gentle flow; males territorial. Temperature/pH/GH vary by locality.
+- **Aquarium requirements:** Male up to 7.5 cm SL, female 5 cm; 22–29°C; Seriously Fish lists pH 3.0–4.0 and GH 0–10 dGH; source aquarium base 60 × 30 cm. Very acidic pH range conflicts with some general hobby references and must be flagged, not normalised.
 - **Community suitability:** Community: Conditional; calm small midwater fish may work; avoid other territorial bottom-dwellers and fry predators.
 - **Reproduction:** Cave/substrate spawner; female guards eggs and fry; male may need separation if female becomes aggressive.
 - **Evidence / source websites:** Seriously Fish: https://www.seriouslyfish.com/species/apistogramma-agassizii
@@ -830,7 +830,7 @@
 
 - **Record status:** Existing candidate reused
 - **Water type:** Freshwater
-- **Aquarium requirements:** Small dwarf cichlid; warm, stable water, caves, leaf litter and broken sightlines; males territorial. Verify locality/strain parameters before publication.
+- **Aquarium requirements:** Male up to 7.5 cm SL, female 5 cm; 22–29°C; pH 5.0–6.0; GH 0–15 dGH; source aquarium base 60 × 30 cm; soft acidic, stable water and cave/leaf-litter cover.
 - **Community suitability:** Community: Conditional; peaceful midwater fish only, avoid other territorial bottom fish and tiny fry.
 - **Reproduction:** Cave spawner; female guards eggs and fry; male may be excluded from brood territory.
 - **Evidence / source websites:** Seriously Fish genus/profile: https://www.seriouslyfish.com/genus/apistogramma
@@ -950,7 +950,7 @@
 
 - **Record status:** Accepted genus; Archocentrus octofasciatus retained as historical combination
 - **Water type:** Freshwater
-- **Aquarium requirements:** Large, robust Central American cichlid; strong filtration, rocks/caves and territory; adults can be aggressive and reach ~25 cm.
+- **Aquarium requirements:** Up to 20 cm SL; 20–30°C; pH 6.5–8.0; GH 5–20 dGH; source aquarium base 120 × 45 cm for a pair; strong filtration, stable mature water and territory required.
 - **Community suitability:** Community: No for peaceful community; conditional with robust large cichlids in very large tank.
 - **Reproduction:** Substrate spawner; both parents guard eggs and fry; pair aggression rises during breeding.
 - **Evidence / source websites:** Seriously Fish: https://www.seriouslyfish.com/species/rocio-octofasciata
@@ -1013,3 +1013,10 @@
 - The following entries are deliberately held rather than presented as ordinary home-aquarium stock: Hypancistrus sp. (identity), Fire Eel, Redtail Catfish, Endlicheri Bichir, Tiger Shovelnose Catfish, Denison Barb (conservation), Adonis Pleco, Lyons' Cichlid (conservation), Apistogramma nannacara (identity), Apistogramma viejita trade fish (identity), Astyanax fasciatus complex, and other flagged taxa above.
 - Some records contain preliminary husbandry ranges or genus-level breeding notes. They remain marked as research work and must be checked against the linked specialist sources before being promoted to complete profiles.
 - South African import, possession, invasive-species and conservation checks are still required before public stocking recommendations.
+
+
+## Source verification corrections — 20 December 2026
+
+The following specialist profile values were directly checked against Seriously Fish during this research pass: Dwarf Neon Rainbowfish (8 cm SL; 23–28°C; pH 6.8–7.5; GH 5–15; 60 × 30 cm base), Fire Eel (100 cm SL; 24–28°C; pH 6.0–7.0; GH 5–12; 120 × 60 cm base), Cardinal Tetra (35 mm SL; 23–29°C; pH 3.5–7.5; GH 1–12), Neon Tetra (30 mm SL; 21–25°C; pH 4.0–7.5; GH 1–12), Congo Tetra (80 mm SL; 23–28°C; pH 6.0–7.5; GH 3–18; 120 × 30 cm base), Senegal Bichir (50 cm SL; 24–28°C; pH 6.2–7.8; GH 5–20; 150 × 60 cm base), Angelfish (150 mm SL; 24–30°C; pH 6.0–7.4; GH 0–15; 100 × 40 cm base), Rosy Barb (100 mm SL; 16–24°C; pH 6.0–8.0; GH 5–20; 100 × 30 cm base), Scissortail Rasbora (150 mm SL; 22–25°C; pH not recorded; GH 2–12; 120 × 45 cm base), Harlequin Rasbora (45 mm SL; 21–28°C; pH 5.0–7.5; GH 1–12; 60 × 30 cm base), Platy (50 mm SL; 20–26°C; pH 7.0–8.2; GH 10–30; 60 × 30 cm base), Yellow-tailed Congo Tetra (60 mm SL; 22–26°C; pH 5.0–7.5; GH 2–15; 120 × 30 cm base), Blue Acara (150 mm SL; 22–28°C; pH 6.5–8.0; GH 5–25), Jack Dempsey (200 mm SL; 20–30°C; pH 6.5–8.0; GH 5–20; 120 × 45 cm base), Agassiz's Dwarf Cichlid (male 75 mm/female 50 mm; 22–29°C; pH 3.0–4.0; GH 0–10; 60 × 30 cm base), and Cockatoo Cichlid (male 75 mm/female 50 mm; 22–29°C; pH 5.0–6.0; GH 0–15; 60 × 30 cm base). Sources: [Seriously Fish](https://www.seriouslyfish.com/species/melanotaenia-praecox), [Fire Eel](https://www.seriouslyfish.com/species/mastacembelus-erythrotaenia), [Cardinal Tetra](https://www.seriouslyfish.com/species/paracheirodon-axelrodi), [Neon Tetra](https://www.seriouslyfish.com/species/paracheirodon-innesi), [Congo Tetra](https://www.seriouslyfish.com/species/phenacogrammus-interruptus), [Senegal Bichir](https://www.seriouslyfish.com/species/polypterus-senegalus), [Angelfish](https://www.seriouslyfish.com/species/pterophyllum-scalare), [Rosy Barb](https://www.seriouslyfish.com/species/pethia-conchonius), [Scissortail Rasbora](https://www.seriouslyfish.com/species/rasbora-trilineata), [Harlequin Rasbora](https://www.seriouslyfish.com/species/trigonostigma-heteromorpha), [Platy](https://www.seriouslyfish.com/species/xiphophorus-maculatus), [Yellow-tailed Congo Tetra](https://www.seriouslyfish.com/species/alestopetersius-caudalis), [Blue Acara](https://www.seriouslyfish.com/species/andinoacara-pulcher), [Jack Dempsey](https://www.seriouslyfish.com/species/rocio-octofasciata), [Agassiz's Dwarf Cichlid](https://www.seriouslyfish.com/species/apistogramma-agassizii), [Cockatoo Cichlid](https://www.seriouslyfish.com/species/apistogramma-cacatuoides).
+
+The Seriously Fish pH 3.0–4.0 figure for *Apistogramma agassizii* is notably more acidic than other general references cited in earlier notes. This discrepancy is retained as an explicit review item; do not use the value as a universal target without checking locality and source methods.
