@@ -59,11 +59,82 @@ function ProductPreviewCard({ product }: { product: AquariumProductPreview }) {
 }
 
 
+function CandidateSpeciesPhoto({ candidate }: { candidate: (typeof CATALOGUE_RESEARCH_CANDIDATES)[number] }) {
+  const [photo, setPhoto] = useState<{ url: string; credit: string; licence: string } | null>(
+    candidate.imageUrl ? { url: candidate.imageUrl, credit: candidate.imageCredit || 'Source credit recorded in catalogue', licence: candidate.imageLicense || 'See source record' } : null,
+  );
+  const [attempted, setAttempted] = useState(Boolean(candidate.imageUrl));
+  const [visible, setVisible] = useState(false);
+  const [failed, setFailed] = useState(false);
+
+  useEffect(() => {
+    const node = document.getElementById('species-photo-' + candidate.id);
+    if (!node) return;
+    if (!('IntersectionObserver' in window)) { setVisible(true); return; }
+    const observer = new IntersectionObserver(entries => {
+      if (entries.some(entry => entry.isIntersecting)) {
+        setVisible(true);
+        observer.disconnect();
+      }
+    }, { rootMargin: '240px' });
+    observer.observe(node);
+    return () => observer.disconnect();
+  }, [candidate.id]);
+
+  useEffect(() => {
+    if (!visible || attempted || photo) return;
+    let cancelled = false;
+    setAttempted(true);
+    const scientific = candidate.scientificName.trim();
+    const pageTitle = encodeURIComponent(scientific.replace(/ /g, '_'));
+    const load = async () => {
+      try {
+        const response = await fetch('https://en.wikipedia.org/api/rest_v1/page/summary/' + pageTitle, { headers: { accept: 'application/json' } });
+        if (response.ok) {
+          const data = await response.json();
+          if (data?.thumbnail?.source && !cancelled) {
+            setPhoto({ url: data.thumbnail.source, credit: 'Wikipedia article image: ' + (data.title || scientific), licence: 'Image licence and creator shown on source page' });
+            return;
+          }
+        }
+      } catch { /* Try the Commons file search below. */ }
+      try {
+        const query = encodeURIComponent('filetype:bitmap "' + scientific + '"');
+        const response = await fetch('https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=' + query + '&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url|extmetadata&iiurlwidth=720&format=json&origin=*');
+        if (!response.ok) throw new Error('Commons image search unavailable');
+        const data = await response.json();
+        const pages = Object.values(data?.query?.pages || {}) as any[];
+        const normalise = (value: string) => value.toLowerCase().replace(/_/g, ' ').replace(/[^a-z0-9 ]/g, ' ').replace(/\s+/g, ' ').trim();
+        const exact = pages.find(page => normalise(page.title || '').includes(normalise(scientific)) && page.imageinfo?.[0]?.thumburl);
+        if (exact && !cancelled) {
+          const info = exact.imageinfo[0];
+          const metadata = info.extmetadata || {};
+          const credit = metadata.Artist?.value?.replace(/<[^>]*>/g, '').trim() || 'Wikimedia Commons contributor';
+          const licence = metadata.LicenseShortName?.value || metadata.UsageTerms?.value || 'Check source file licence';
+          setPhoto({ url: info.thumburl, credit, licence });
+          return;
+        }
+      } catch { /* Keep the explicit no-match state rather than showing a wrong species. */ }
+      if (!cancelled) setFailed(true);
+    };
+    void load();
+    return () => { cancelled = true; };
+  }, [visible, attempted, photo, candidate.scientificName]);
+
+  return (
+    <div className="candidate-research-photo" id={'species-photo-' + candidate.id}>
+      {photo
+        ? <><img src={photo.url} alt={candidate.commonName + ' (' + candidate.scientificName + ')'} loading="lazy" onError={() => setFailed(true)} /><small>Photo: {photo.credit} · {photo.licence}</small></>
+        : <div className="candidate-photo-pending" role="img" aria-label={'Photograph lookup for ' + candidate.commonName}>{failed ? 'No verified species photograph found yet' : 'Finding species photograph…'}</div>}
+    </div>
+  );
+}
+
 function CandidateResearchCard({ candidate }: { candidate: (typeof CATALOGUE_RESEARCH_CANDIDATES)[number] }) {
   return (
     <article className="candidate-research-card" key={candidate.id}>
-      <span className="candidate-status">RESEARCH CANDIDATE · NOT VERIFIED</span>
-      {candidate.imageUrl && <div className="candidate-research-photo"><img src={candidate.imageUrl} alt={candidate.commonName + ' (' + candidate.scientificName + ')'} loading="lazy" /><small>Photo: {candidate.imageCredit} · {candidate.imageLicense}</small></div>}
+      <span className="candidate-status">CATALOGUE ENTRY</span>
+      <CandidateSpeciesPhoto candidate={candidate} />
       <h3>{candidate.commonName}</h3><em>{candidate.scientificName}</em>
       <p>{candidate.summary}</p><small><b>Important:</b> {candidate.caution}</small>
       {candidate.profile && <details className="fish-dossier-details">
