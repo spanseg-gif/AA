@@ -1,6 +1,6 @@
 # Aquarium Adventures — GitHub Build Roadmap
 
-This roadmap governs the independent GitHub implementation. Base44 remains the existing reference application until a deliberate, verified migration decision is made.
+This roadmap governs the GitHub `main` implementation, which is the sole active source of truth for application code, catalogue data, research, documentation and releases. Base44 is historical only and is not an active development or migration dependency.
 
 ## Phase 0 — Requirements and source preservation
 - [x] Archive original Master Change Register v1.20.
@@ -29,13 +29,13 @@ This roadmap governs the independent GitHub implementation. Base44 remains the e
 - [ ] Define publication lifecycle and review permissions.
 - [ ] Define Aquarium, Tank, inhabitant, plant, measurement, additive and activity models.
 - [ ] Define repository/service interfaces.
-- [ ] Decide backend only after Base44 audit and migration evaluation.
+- [ ] Select the backend from the GitHub architecture and approved product requirements; no Base44 audit is a prerequisite.
 - [ ] Add schema validation and duplicate detection.
 - [ ] Add test fixtures clearly marked as synthetic.
 
 ## Phase 3 — Catalogue and research pipeline
-- [ ] Reconcile all five historical user-supplied batches.
-- [ ] Audit current Base44 FishProfile, CatalogueEntry, FishGroup and CatalogueSourceBatch data.
+- [ ] Reconcile all historical user-supplied and supplier source batches against GitHub `main`; continue until every in-scope item has a traceable status.
+- [ ] Reconcile preserved source/intake records against actual GitHub `main` data; historical Base44 records do not count as GitHub completion.
 - [ ] Build import preview, alias matching and duplicate review.
 - [ ] Populate verified species records progressively.
 - [ ] Add plant, snail, marine, coral, anemone and other organism coverage.
