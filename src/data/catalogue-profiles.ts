@@ -18,6 +18,7 @@ export const CATALOGUE_DETAILED_PROFILES: Record<string, CatalogueDetailedProfil
     imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Apteronotus_albifrons_Aquarium_tropical_du_Palais_de_la_Porte_Dor%C3%A9e_10_04_2016_1.jpg',
     imageCredit: 'Vassil',
     imageLicense: 'CC0 1.0',
+    imageStatus: 'needs_review',
     profile: {
       identification: 'Long, laterally compressed knifefish with a continuous undulating anal fin and a weak electric organ discharge. Its electric field is used for navigation, prey detection and communication; it is not dangerous to people.',
       origin: 'Upper South America, recorded from Colombia, Ecuador, the Guianas, Venezuela, Peru, Bolivia, Brazil and Paraguay.',
@@ -41,6 +42,7 @@ export const CATALOGUE_DETAILED_PROFILES: Record<string, CatalogueDetailedProfil
     imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Astronotus_ocellatus_-_Karlsruhe_Zoo_01.jpg',
     imageCredit: 'H. Zell',
     imageLicense: 'CC BY-SA 3.0',
+    imageStatus: 'needs_review',
     profile: {
       identification: 'Large, deep-bodied South American cichlid with variable blotched or barred colour patterns and an ocellated spot near the caudal peduncle in many populations. Juveniles are often dark with pale bars; ornamental strains vary.',
       origin: 'Amazon region and adjacent northern South American river systems, recorded from Colombia, Venezuela, Bolivia, Ecuador, Peru, Brazil, French Guiana, Paraguay and Argentina.',
@@ -64,6 +66,7 @@ export const CATALOGUE_DETAILED_PROFILES: Record<string, CatalogueDetailedProfil
     imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Frankfurt_Zoo_-_Aulonocara_stuartgranti_Usisya_male_beta.jpg',
     imageCredit: 'Mike Peel',
     imageLicense: 'CC BY-SA 4.0',
+    imageStatus: 'needs_review',
     profile: {
       identification: 'Lake Malawi peacock cichlid with strong locality-linked colour variation. Adult males are usually much more colourful than females. Preserve locality names because populations can differ and some may represent distinct taxa.',
       origin: 'Endemic to Lake Malawi, with populations recorded along both east and west coasts.',
@@ -87,6 +90,7 @@ export const CATALOGUE_DETAILED_PROFILES: Record<string, CatalogueDetailedProfil
     imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Botia_lohachata_Natural_History_Museum_University_of_Pisa.jpg',
     imageCredit: 'Mattia Nocciola / Natural History Museum, University of Pisa',
     imageLicense: 'CC BY-SA 4.0',
+    imageStatus: 'needs_review',
     profile: {
       identification: 'Reticulate or yo-yo-patterned botiid loach. Aquarium trade names are confused: fish sold as Botia almorhae, B. lohachata and related Kosi or Teesta forms may not all be the same taxon. Keep supplier identity and locality details rather than silently merging them.',
       origin: 'Reported from the Indus and Ganges drainage regions of Pakistan, India, Bangladesh and Nepal; exact records depend on the taxonomic identity being applied.',
@@ -110,6 +114,7 @@ export const CATALOGUE_DETAILED_PROFILES: Record<string, CatalogueDetailedProfil
     imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Epalzeorhynchos_bicolor1.jpg',
     imageCredit: 'Astellar87',
     imageLicense: 'CC BY-SA 4.0',
+    imageStatus: 'needs_review',
     profile: {
       identification: 'Distinctive cyprinid with a black body and bright red caudal fin. It is not a true shark; the common name refers to its body shape and swimming style.',
       origin: 'Native to central and western Thailand, historically recorded from the lower Mae Klong, lower Chao Phraya and Bang Pakong river systems. Some other basin records need confirmation.',
