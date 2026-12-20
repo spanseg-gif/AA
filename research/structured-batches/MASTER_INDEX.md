@@ -1,6 +1,6 @@
 # Master structured catalogue transformation inventory
 
-**Batch size:** 20 items. **Total inventoried:** 664. **Research candidates:** 617. **Aquatic plants:** 40. **Existing species preview records:** 7. **Transformation batches:** 33 (652 inventoried entries), plus 12 recovered catalogue records previously omitted from the master inventory.
+**Batch size:** 20 items. **Total inventoried:** 684. **Research candidates:** 637. **Aquatic plants:** 40. **Existing species preview records:** 7. **Transformation batches:** 34 (672 inventoried entries), plus 12 recovered catalogue records previously omitted from the master inventory.
 
 ## Rule
 
@@ -861,6 +861,32 @@ A final source-code audit found 12 canonical records already present in `src/dat
 | 11 | `lamontichthys-filamentosus` | Filamented whiptail catfish | Lamontichthys filamentosus | 13 |
 | 12 | `za-marine-strombus-mutabilis` | Forum-listed Strombus mutabilis | Maculastrombus mutabilis | 13 |
 
+
+### Transformation batch 034 (20 items)
+
+| # | Canonical ID | Common name | Scientific name / identifier | Original source batch |
+|---:|---|---|---|---:|
+| 1 | `amatolacypris-trevelyani` | Border barb | Amatolacypris trevelyani | 16 |
+| 2 | `enteromius-fasciolatus` | African banded barb | Enteromius fasciolatus | 16 |
+| 3 | `enteromius-unitaeniatus` | Slender barb | Enteromius unitaeniatus | 16 |
+| 4 | `lacustricola-myaposae` | Natal topminnow | Lacustricola myaposae | 16 |
+| 5 | `nothobranchius-rachovii` | Bluefin notho | Nothobranchius rachovii | 16 |
+| 6 | `pseudocrenilabrus-philander` | Southern mouthbrooder | Pseudocrenilabrus philander | 16 |
+| 7 | `sandelia-capensis` | Cape kurper | Sandelia capensis | 16 |
+| 8 | `sandelia-bainsii` | Eastern Cape / rocky kurper | Sandelia bainsii | 16 |
+| 9 | `galaxias-zebratus` | Cape galaxias | Galaxias zebratus | 16 |
+| 10 | `tilapia-sparrmanii` | Banded tilapia | Tilapia sparrmanii | 16 |
+| 11 | `phenacogrammus-interruptus` | Congo tetra | Phenacogrammus interruptus | 16 |
+| 12 | `pterophyllum-altum` | Altum angelfish | Pterophyllum altum | 16 |
+| 13 | `pterophyllum-leopoldi` | Leopold's angelfish | Pterophyllum leopoldi | 16 |
+| 14 | `pterophyllum-scalare` | Freshwater angelfish | Pterophyllum scalare | 16 |
+| 15 | `hypancistrus-zebra` | Zebra pleco (L046) | Hypancistrus zebra | 16 |
+| 16 | `pantodon-buchholzi` | African butterflyfish | Pantodon buchholzi | 16 |
+| 17 | `poecilia-sphenops` | Common molly | Poecilia sphenops | 16 |
+| 18 | `carassius-auratus` | Goldfish | Carassius auratus | 16 |
+| 19 | `xiphophorus-hellerii` | Swordtail | Xiphophorus hellerii | 16 |
+| 20 | `micropanchax-johnstoni` | Johnston's topminnow | Micropanchax johnstoni | 16 |
+
 ## Detailed research dossiers
 - [Transformation batch 001 — original breeding and research dossier](batch-001.md): all 20 records now have in-app research summaries; full care, breeding, legal, image and review gates remain incomplete.
 - [Cross-batch backfill — 32 previously unmapped catalogue records](profiles/cross-batch-backfill-32.md): research summaries and source records now connected to existing in-app profiles.
@@ -897,3 +923,4 @@ A final source-code audit found 12 canonical records already present in `src/dat
 - [Transformation batch 031 — researched profile content](profiles/batch-031.md): 5 catfish and 15 aquatic plant entries researched. Catfish notes are connected to in-app profiles; plant care fields, research summaries and references are wired into the plant profiles rather than left as external links.
 - [Transformation batch 032 — researched profile content](profiles/batch-032.md): 20 aquatic plant entries researched; care fields, research summaries and source references are connected to their in-app plant profiles. Taxonomy conflicts and cultivar-specific limitations are noted.
 - [Transformation batch 033 — researched profile content](profiles/batch-033.md): 5 aquatic plants and 7 existing fish profiles researched; plant care fields and fish research notes are connected to their in-app profiles. Fish aliases, wild-vs-domestic distinctions and plant suitability cautions are retained.
+- [Transformation batch 034 — researched profile content](profiles/batch-034.md): 20 additional fish records now have in-app research-note mappings and source evidence.
