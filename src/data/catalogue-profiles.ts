@@ -681,4 +681,149 @@ export const CATALOGUE_DETAILED_PROFILES: Record<string, CatalogueDetailedProfil
       "researchStatus": "Incremental detailed draft. Seriously Fish supports size, lower Mekong distribution, habitat, water values, group size and compatibility. No image with verified reuse rights was found; Pangio kuhlii images must not be substituted."
     }
   },
+  "puntigrus-tetrazona": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Puntius_tetrazona001.JPG?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Puntius_tetrazona001.JPG",
+    "imageCredit": "Faucon",
+    "imageLicense": "CC BY-SA 2.5",
+    "imageStatus": "cleared",
+    "imageReviewedAt": "2026-12-20",
+    "imageNotes": "Commons file identifies a young tiger barb, Puntigrus tetrazona (historically Puntius tetrazona); CC BY-SA 2.5 verified. Attribution and ShareAlike conditions apply.",
+    "profile": {
+      "identification": "Tiger barb, a small but boisterous cyprinid with four dark vertical bars on a golden body. The accepted genus is Puntigrus; older references and image repositories use Puntius tetrazona. Commercial aquarium stocks are often farmed and may include ornamental colour strains, and the identity of some trade fish can be confused with related Puntigrus species.",
+      "origin": "Probably endemic to central and southern Sumatra, Indonesia. Records from Borneo may represent related congeners rather than true P. tetrazona.",
+      "habitat": "Natural habitat is not fully confirmed. Related Bornean Puntigrus are associated with forest streams and tributaries with clear water and sandy or stony substrates; this should not be presented as confirmed for every wild tiger barb population.",
+      "aquariumRequirements": "A mature freshwater aquarium with a base of at least 80 × 30 cm. Keep at least 8–10 individuals, with larger groups preferred, so social sparring is directed towards conspecifics. Provide plants, driftwood roots and branches, open swimming space and stable water. Seriously Fish reports 20–26 °C, pH 5.0–8.0 and 1–20 dGH; wild stock generally does best towards the softer end.",
+      "suitableTankmates": "Robust, active fish of similar size and temperament that occupy compatible water conditions. Suitable loaches and sturdy midwater fish may work in a sufficiently large aquarium after individual compatibility is assessed.",
+      "incompatibleSpecies": "Timid, slow-moving or long-finned fish such as bettas, gouramis and many livebearers; tiger barbs may nip fins, especially in undersized groups or cramped aquaria.",
+      "commonProblems": "Fin-nipping when group size is too small, overcrowding, and poor condition in some heavily inbred commercial strains. Artificially dyed or injected fluorescent fish are not separate species; genetically modified fluorescent lines require separate South African regulatory checks before import or sale.",
+      "communitySuitability": {
+        "verdict": "Conditional",
+        "reason": "Can work in a robust community when kept in a large group and given enough space, but it is boisterous and unsuitable for slow or long-finned tankmates."
+      },
+      "reproduction": {
+        "breedingConditions": "Egg-scattering free spawner. Condition the group with small live and frozen foods; use a separate dim spawning tank with fine-leaved plants, spawning mops or a mesh/marble layer to protect eggs from adults.",
+        "eggsOrYoung": "Eggs generally hatch in 24–48 hours, with fry becoming free-swimming about a day later. Start fry on infusoria-grade foods, then progress to microworms or Artemia nauplii.",
+        "parentalCare": "No parental care. Adults should be removed after spawning because they readily eat eggs and fry."
+      },
+      "southAfricaStatus": "South African GMO import and handling authorisation must be checked for genetically modified fluorescent strains. Ordinary tiger barb import, possession and invasive-species status has not been independently verified here.",
+      "researchStatus": "Incremental detailed draft. Seriously Fish provides the current Puntigrus placement, size, water values, group and breeding guidance. It also warns about uncertain trade identity and inbreeding in commercial stocks."
+    }
+  },
+  "trigonostigma-espei": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Trigonostigma_espei.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Trigonostigma_espei.jpg",
+    "imageCredit": "Lerdsuwa",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageStatus": "cleared",
+    "imageReviewedAt": "2026-12-20",
+    "imageNotes": "Commons file page identifies Trigonostigma espei and provides CC BY-SA 3.0 (also GFDL) licensing. Attribution and ShareAlike conditions apply.",
+    "profile": {
+      "identification": "Lambchop rasbora, a small copper-orange cyprinid with a distinctive black lambchop-shaped wedge on the flank. It can be confused with T. heteromorpha and T. hengeli; T. espei generally has a narrower, more angular dark marking and a brighter copper body.",
+      "origin": "Southwestern and southeastern Thailand, southwestern Cambodia and Phu Quoc Island, Vietnam. Reports from Laos may be misidentifications.",
+      "habitat": "Gently flowing forest streams and tributaries with dense submerged plants, roots, branches and leaf litter. Many localities have soft, weakly acidic to neutral water, but a documented Krabi population lives in clear alkaline limestone pools at pH 7.0–7.4.",
+      "aquariumRequirements": "Use a mature planted freshwater aquarium with a base of at least 60 × 30 cm. Keep a group of at least 8–10, preferably more. A dark sandy substrate, roots, branches, broad-leaved plants, leaf litter and floating plants provide cover; use gentle flow and fairly dim lighting. Seriously Fish reports 23–28 °C, pH 5.5–7.5 and 1–10 dGH, while recognising locality variation.",
+      "suitableTankmates": "Peaceful small cyprinids, tetras, livebearers, dwarf cichlids, catfish and loaches that are not large enough to prey on them and have compatible water requirements.",
+      "incompatibleSpecies": "Large predatory fish, aggressive species and boisterous feeders that outcompete or intimidate a small shoaling fish.",
+      "commonProblems": "Keeping too few individuals, insufficient plant cover, bright lighting and assuming all populations require the same pH. It is generally peaceful and suitable for carefully planned community aquaria.",
+      "communitySuitability": {
+        "verdict": "Yes",
+        "reason": "A peaceful shoaling species for a well-maintained community with appropriately sized tankmates and suitable freshwater conditions."
+      },
+      "reproduction": {
+        "breedingConditions": "Eggs are attached to the underside of broad leaves or similar surfaces rather than scattered randomly. Condition adults with small live foods and provide broad-leaved plants in a dimly lit mature spawning tank.",
+        "eggsOrYoung": "Eggs hatch after a short incubation; exact timing varies with temperature and was not fixed to one universal figure in the reviewed source. Fry are tiny and need appropriately small foods.",
+        "parentalCare": "No parental care. Adults may eat eggs and should be removed after spawning if a high fry yield is desired."
+      },
+      "southAfricaStatus": "South African import, possession and invasive-species status has not been verified for this profile. Check current requirements before acquisition or import.",
+      "researchStatus": "Incremental detailed draft. Seriously Fish provides current taxonomy, locality variation, aquarium values, group size and the unusual leaf-underside egg attachment method."
+    }
+  },
+  "dichotomyctere-nigroviridis": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Dichotomyctere_nigroviridis_Natural_History_Museum_University_of_Pisa.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Dichotomyctere_nigroviridis_Natural_History_Museum_University_of_Pisa.jpg",
+    "imageCredit": "Mattia Nocciola / Natural History Museum of the University of Pisa",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageStatus": "cleared",
+    "imageReviewedAt": "2026-12-20",
+    "imageNotes": "Original Commons file identifies D. nigroviridis and credits the photographer acting on behalf of the museum; CC BY-SA 4.0 verified.",
+    "profile": {
+      "identification": "Green spotted puffer, formerly widely traded as Tetraodon nigroviridis. A robust, active puffer with a greenish upper body covered in dark spots and a pale underside. It is often confused with D. fluviatilis and the Congo green spotted puffer, Tetraodon schoutedeni; check the pattern and geographic origin carefully.",
+      "origin": "Widespread in South and Southeast Asia, including India, Sri Lanka, Myanmar, Thailand, Cambodia, Vietnam, Malaysia, Indonesia and the Philippines.",
+      "habitat": "Occurs in coastal brackish water as well as freshwater rivers, streams, lakes and flooded areas. It is euryhaline; a freshwater record does not mean that every captive specimen should be kept permanently in freshwater.",
+      "aquariumRequirements": "Use a mature, stable aquarium with a base around 120 × 30 cm or larger for one adult. Provide sandy substrate, roots, branches, plants with tougher leaves and open swimming space. Seriously Fish reports 24–28 °C, pH 7.5–8.5 and 10–20 dGH. Freshwater maintenance is possible, but Seriously Fish notes that low brackish salinity around SG 1.005 may support longer life in aquaria. Do not jump directly to full marine salinity without a deliberate, gradual plan.",
+      "suitableTankmates": "Often best kept alone. Some robust, active fish may work in a very large brackish setup, but compatibility is individual and cannot be guaranteed. Other brackish fish must tolerate the same salinity and be too large to be prey.",
+      "incompatibleSpecies": "Slow-moving or long-finned fish, small fish and invertebrates that may be eaten, and other green spotted puffers in ordinary-sized aquaria. Conspecific aggression can be severe, especially between males.",
+      "commonProblems": "Overgrown teeth from lack of hard shelled foods, deteriorating water quality, fin and scale biting, conspecific aggression and mistaken assumptions that it is a routine freshwater community puffer. Offer snails and unshelled shellfish regularly to help wear down the teeth.",
+      "communitySuitability": {
+        "verdict": "Conditional",
+        "reason": "Usually best kept alone; only consider robust, active brackish-compatible tankmates in a large aquarium after individual temperament is assessed."
+      },
+      "reproduction": {
+        "breedingConditions": "Has spawned in aquaria but is not easy to breed. Brackish water and flat rock surfaces are recommended as spawning sites.",
+        "eggsOrYoung": "Eggs are laid on the substrate or a flat rock and hatch in about seven days. Fry are difficult to raise and require very small live foods such as Cyclops nauplii.",
+        "parentalCare": "The male guards the eggs and moves newly hatched fry to a pre-excavated pit, where he continues to guard them."
+      },
+      "southAfricaStatus": "South African import, possession and invasive-species status has not been verified for this profile. Check current requirements before acquisition or import.",
+      "researchStatus": "Incremental detailed draft. Seriously Fish confirms 17 cm SL, 120 × 30 cm base, water values, freshwater/brackish tolerance, SG 1.005 longevity note, dental diet and male brood care. FishBase reports global Least Concern."
+    }
+  },
+  "monodactylus-sebae": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Monodactylus_sebae.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Monodactylus_sebae.jpg",
+    "imageCredit": "Ltshears",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageStatus": "cleared",
+    "imageReviewedAt": "2026-12-20",
+    "imageNotes": "Commons file identifies Monodactylus sebae at Louisville Zoo; CC BY-SA 3.0 verified. Attribution and ShareAlike conditions apply.",
+    "profile": {
+      "identification": "African moony, a deep, strongly compressed silver fish with dark vertical bands across the head and body. The body is taller than it is long, with a steep forehead and large eyes. Adults lose some juvenile pattern contrast.",
+      "origin": "Eastern Atlantic coast of West Africa, from Cape Verde and Senegal south to Angola, including the Canary Islands.",
+      "habitat": "Estuaries, lagoons, marshes and lower river courses, sometimes travelling far into freshwater; it also occurs in shallow marine bays and harbours. Shoals may contain hundreds of fish.",
+      "aquariumRequirements": "This is a large, active shoaling fish, not a small brackish community species. OATA recommends an aquarium of at least 600 L for a group of monos, scats or archerfish, with a group of at least six. Provide strong water movement, high dissolved oxygen, root-like cover and a secure lid. OATA gives general group guidance of 24–27 °C and pH 7.5–8.5; salinity should be species- and life-stage-specific. Juveniles can be kept in brackish water, while adults do best in full-strength seawater. FishBase records it from freshwater, brackish and marine environments and reports 24–28 °C.",
+      "suitableTankmates": "Best maintained in a species-focused shoal or with carefully selected large, robust marine/brackish fish that share the adult salinity and cannot be swallowed. Compatibility should be planned for full-grown fish.",
+      "incompatibleSpecies": "Small fish, delicate or slow-moving tankmates and freshwater species that cannot tolerate the adult salinity. Avoid keeping a single individual or a small group in a cramped aquarium.",
+      "commonProblems": "Outgrowing juvenile brackish setups, keeping adults in freshwater, inadequate swimming space, poor oxygenation and stress from keeping too few individuals. OATA notes that monos and scats may eat live plants and can jump.",
+      "communitySuitability": {
+        "verdict": "Conditional",
+        "reason": "Social and generally suitable only for a very large brackish-to-marine system with compatible adult-sized fish; not appropriate for ordinary freshwater communities."
+      },
+      "reproduction": {
+        "breedingConditions": "Spawning occurs in estuaries and lagoons. OATA considers successful home-aquarium breeding unlikely because the life cycle requires salinity changes and microscopic larval foods.",
+        "eggsOrYoung": "FishBase reports distinct pairing and a female laying 15,000 or more eggs, which hatch in about 24 hours. Larval requirements are specialised.",
+        "parentalCare": "No extended parental care is documented in the sources reviewed; successful larval rearing requires conditions beyond routine home aquaria."
+      },
+      "southAfricaStatus": "South African import, possession and invasive-species status has not been verified for this profile. Check current requirements before acquisition or import.",
+      "researchStatus": "Incremental detailed draft. FishBase supports 25 cm TL, eastern Atlantic distribution, euryhaline ecology, shoaling and reproduction; OATA provides adult marine salinity guidance, group size and a 600 L minimum group aquarium recommendation."
+    }
+  },
+  "scatophagus-argus": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Scatophagus_argus.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Scatophagus_argus.jpg",
+    "imageCredit": "Fokko Toelstede (Nyks)",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageStatus": "cleared",
+    "imageReviewedAt": "2026-12-20",
+    "imageNotes": "Commons file identifies Scatophagus argus and credits Fokko Toelstede; CC BY-SA 3.0 verified. Attribution and ShareAlike conditions apply.",
+    "profile": {
+      "identification": "Spotted scat, a deep, laterally compressed Indo-Pacific fish with a greenish or silvery body covered in dark spots. Juveniles may have large round spots or broad vertical bars; spots can become fainter and more restricted to the upper body in large adults.",
+      "origin": "Indo-Pacific, from the Persian Gulf and Kuwait east to Fiji, north to southern Japan and south to New Caledonia.",
+      "habitat": "Adults inhabit harbours, natural embayments, brackish estuaries, mangroves and lower freshwater streams. It is euryhaline and feeds on worms, crustaceans, insects and plant matter.",
+      "aquariumRequirements": "A very large, stable brackish-to-marine aquarium is required. OATA recommends at least 600 L for a group of monos, scats or archerfish and a group of at least six. Provide strong water movement, high oxygen, root-like cover, sand or gravel and a secure lid. General OATA guidance is 24–27 °C and pH 7.5–8.5; medium-to-high brackish salinity is appropriate for juveniles, while adults do best in full-strength seawater. FishBase reports maximum length 45 cm TL, while OATA gives 30–40 cm for scats; plan for the larger reported size.",
+      "suitableTankmates": "Best in a dedicated shoal or a carefully planned large brackish/marine aquarium with robust fish that tolerate the same salinity and adult size. Do not combine with freshwater fish that cannot adapt to marine conditions.",
+      "incompatibleSpecies": "Small or delicate fish that may be eaten, species requiring soft freshwater, and aggressive fish that compete for food. Live plants may be eaten or damaged, especially at higher salinity.",
+      "commonProblems": "Underestimating adult size, keeping adults in freshwater, inadequate group size, insufficient oxygenation, poor water quality and injury from sharp fin spines. Scats have venomous dorsal spines according to OATA; handle with extreme care and do not grasp the fish.",
+      "communitySuitability": {
+        "verdict": "Conditional",
+        "reason": "Social and potentially compatible with robust brackish or marine fish in a very large system, but not suitable for ordinary freshwater communities and requires a group."
+      },
+      "reproduction": {
+        "breedingConditions": "Spawning is associated with estuarine and marine conditions. OATA considers home-aquarium breeding unlikely because successful larval development requires salinity changes and microscopic foods.",
+        "eggsOrYoung": "FishBase classifies it as a multiple spawner, but dependable captive clutch size, incubation and larval details were not established in the sources reviewed.",
+        "parentalCare": "No dependable parental-care protocol for aquarium breeding was confirmed."
+      },
+      "southAfricaStatus": "South African import, possession and invasive-species status has not been verified for this profile. Check current requirements before acquisition or import.",
+      "researchStatus": "Incremental detailed draft. FishBase supports Indo-Pacific range, 45 cm TL maximum, omnivorous diet and Least Concern status (assessed 2009); OATA provides brackish-to-marine life-stage guidance, group size, 600 L recommendation and spine-safety warning."
+    }
+  },
 };
