@@ -14,7 +14,7 @@
 
 | Topic | Original v1.20 | Later/current direction | Reconciliation |
 |---|---|---|---|
-| Homepage primary selections | Exact final four main buttons and order were unresolved. | Exactly five: Fish, Shrimp, Plants, Snails, Chemistry. | Five selections are current and controlling. The old unresolved four-button note is historical only. |
+| Homepage primary selections | Exact final four main buttons and order were unresolved in the original v1.20 record. | Exactly five: Fresh Water, Marine Water, Brackish Water, Chemistry and Food. | These five selections are current and controlling. Water environments open organism categories; Chemistry and Food remain separate primary selections. |
 | Crustaceans vs Shrimp | Main directory should be Crustaceans, with Shrimp, Crayfish, Crabs and Other Crustaceans. | Homepage has a Shrimp primary selection. | Preserve the five homepage labels. The Shrimp entry opens the broader Crustaceans directory and must expose all four subcategories. |
 | Fish hierarchy | Fish → Freshwater, Saltwater, Brackish. | Still required. | Retain exactly these three primary fish water-type divisions. |
 | Plants and Snails | Dedicated directories; research freshwater, marine and brackish distinctions. | Must also appear under each applicable water type. | Keep their own homepage directories and cross-list the same canonical records under relevant water-type views. No duplicate species records. |
@@ -82,3 +82,11 @@ For each new original register or historical discussion:
 4. Update the correct supporting documents and tests.
 5. Record the change and evidence.
 6. Never mark implementation complete solely because the documentation was updated.
+
+
+## 20 December 2026 — register and implementation follow-up
+
+- The controlling requirements document is `docs/MASTER_REGISTER.md`, now version 2.1. The original `MASTER_CHANGE_REGISTER_v1.20.md` remains preserved as a historical source and is not the current controlling register.
+- Batch 001 received the concise reproduction and care/compatibility fields for all 20 records. Research candidates, identity holds and completed profiles remain separate.
+- The Batch 001 fish-directory visibility defect is recorded as DEF-020. The code fix is in GitHub `main`; build and GitHub Pages deployment passed for commit `ce6a0d2aade4319cc355a07415f37a1b4955f3ca`. Manual browser/mobile retest is still required before closing the defect.
+- The current homepage primary selections remain Fresh Water, Marine Water, Brackish Water, Chemistry and Food.
