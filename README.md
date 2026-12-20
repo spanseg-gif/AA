@@ -35,6 +35,7 @@ npm run build
 - [Data Dictionary](docs/DATA_DICTIONARY.md) — vendor-neutral domain model.
 - [Research Standards](docs/RESEARCH_STANDARDS.md) — evidence, identity and publication rules.
 - [Roadmap](docs/ROADMAP.md) — phased GitHub build plan.
+- [GitHub main audit](docs/GITHUB_MAIN_AUDIT_2026-12-20.md) — authoritative catalogue counts, source-of-truth correction and remaining work.
 
 ## Data integrity
 Historical migration figures (114 FishProfile drafts and 12 admin-only shrimp research records, last reported 16 December 2026) are not current GitHub catalogue counts and must not be represented as published species profiles. GitHub research candidates, preview records and published profiles are tracked separately.
