@@ -1,0 +1,342 @@
+import sourceExport from './base44-source-export.json';
+import type { PlantCatalogueRecord } from './plant-catalogue';
+
+type Row = Record<string, any>;
+type CanonicalLike = {
+  id: string;
+  kind: string;
+  mainCategory: string;
+  subcategory: string;
+  commonName: string;
+  scientificName?: string;
+  aliases: string[];
+  waterTypes: string[];
+  summary: string;
+  status: string;
+  sourceRecord: unknown;
+  additionalSources?: unknown[];
+  categoryId: string;
+  subcategoryId: string;
+  domain: string;
+};
+
+const entries = sourceExport.CatalogueEntry as Row[];
+const legacyProfiles = sourceExport.FishProfile as Row[];
+const sourceGroups = sourceExport.FishGroup as Row[];
+
+export const BASE44_IMPORT_COUNTS = {
+  CatalogueEntry: entries.length,
+  FishProfile: legacyProfiles.length,
+  FishGroup: sourceGroups.length,
+  CatalogueSourceBatch: sourceExport.CatalogueSourceBatch.length,
+};
+
+const normalise = (value: unknown) => String(value ?? '').toLocaleLowerCase().normalize('NFD')
+  .replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
+const unique = (values: string[]) => [...new Set(values.map(value => value.trim()).filter(Boolean))];
+
+function getWaterTypes(row: Row, defaultType?: string): string[] {
+  const habitat = String(row.habitat_type ?? '').toLowerCase();
+  const types: string[] = [];
+  if (/freshwater|fresh water/.test(habitat)) types.push('Freshwater');
+  if (/brackish|estuarine|estuary/.test(habitat)) types.push('Brackish');
+  if (/marine|coastal|saline|sea water|seawater/.test(habitat)) types.push('Marine');
+  if (types.length) return unique(types);
+  if (defaultType) return [defaultType];
+  switch (row.category) {
+    case 'freshwater_fish':
+    case 'freshwater_invertebrate':
+    case 'aquatic_plant':
+    case 'shrimp':
+    case 'crayfish':
+      return ['Freshwater'];
+    case 'marine_fish':
+      return ['Marine'];
+    case 'brackish_fish':
+      return ['Brackish'];
+    case 'brackish_marine_fish':
+      return ['Marine'];
+    case 'snail':
+      return /marine|reef|coastal/i.test(String(row.subgroup ?? '')) ? ['Marine']
+        : /brackish|estuarine/i.test(String(row.subgroup ?? '')) ? ['Brackish'] : ['Freshwater'];
+    case 'other_invertebrate':
+      return /marine|sea |reef/i.test(String(row.subgroup ?? '')) ? ['Marine'] : [];
+    default:
+      return [];
+  }
+}
+
+function fishSubcategory(row: Row, waterTypes: string[]): string {
+  const raw = String(row.subgroup ?? '').trim();
+  const marine = waterTypes.includes('Marine') && !waterTypes.includes('Freshwater');
+  const brackish = waterTypes.includes('Brackish') && !waterTypes.includes('Freshwater');
+  if (marine) return raw && /reef|damselfish|clownfish|tang|wrasse|goby/i.test(raw) ? raw : 'Other marine fish';
+  if (brackish) return raw && /goby|mudskipper|puffer|archerfish|scat|mono/i.test(raw) ? raw : 'Other brackish fish';
+  const family = String(row.family ?? '').toLowerCase();
+  const name = String(row.display_name ?? '').toLowerCase();
+  if (/angelfish/.test(name)) return 'Angelfish';
+  if (/cichlid/.test(family)) return 'Cichlids';
+  if (/poeciliidae/.test(family)) return 'Livebearers';
+  if (/cyprinidae/.test(family)) return 'Barbs';
+  if (/characidae|alestidae/.test(family)) return 'Tetras';
+  if (/danionidae/.test(family)) return 'Rasboras';
+  if (/botiidae|cobitidae/.test(family)) return 'Loaches';
+  if (/callichthyidae|loricariidae|mochokidae|clariidae|ariidae/.test(family)) return 'Catfish';
+  if (/osphronemidae/.test(family)) return 'Gouramis';
+  if (/melanotaeniidae/.test(family)) return 'Rainbowfish';
+  if (/gobiidae/.test(family)) return 'Gobies';
+  if (/tetraodontidae/.test(family)) return 'Puffers';
+  if (/aplocheilidae/.test(family)) return 'Killifish';
+  return raw || 'Other freshwater fish';
+}
+
+function categoryFor(row: Row, waterTypes: string[]) {
+  const category = String(row.category ?? '');
+  const subgroup = String(row.subgroup ?? '').toLowerCase();
+  const label = String(row.display_name ?? '').toLowerCase();
+  if (category === 'aquatic_plant') return { mainCategory: 'Aquatic plants', categoryId: 'plants', subcategory: row.subgroup || 'Other freshwater plants' };
+  if (category === 'snail' || (category === 'freshwater_invertebrate' && /snail|mollusc|nerite/i.test(label + ' ' + subgroup))) {
+    const marine = waterTypes.includes('Marine') && !waterTypes.includes('Freshwater');
+    const brackish = waterTypes.includes('Brackish') && !waterTypes.includes('Freshwater');
+    return {
+      mainCategory: 'Snails and molluscs',
+      categoryId: marine ? 'molluscs' : 'snails-molluscs',
+      subcategory: marine ? 'Other marine gastropods' : brackish ? 'Other brackish gastropods' : 'Other freshwater molluscs',
+    };
+  }
+  if (category === 'shrimp' || category === 'crayfish' || (category === 'freshwater_invertebrate' && /shrimp|crayfish|crab/i.test(label + ' ' + subgroup))) {
+    const marine = waterTypes.includes('Marine') && !waterTypes.includes('Freshwater');
+    const subcategory = /crayfish/i.test(label + ' ' + subgroup) ? 'Crayfish'
+      : marine ? 'Other marine shrimp'
+      : /neocaridina/i.test(label + ' ' + subgroup) ? 'Neocaridina shrimp'
+      : /caridina/i.test(label + ' ' + subgroup) ? 'Caridina shrimp'
+      : /amano/i.test(label + ' ' + subgroup) ? 'Amano shrimp'
+      : 'Other freshwater shrimp';
+    return { mainCategory: 'Crustaceans', categoryId: marine ? 'crustaceans' : 'shrimp', subcategory };
+  }
+  if (category === 'other_invertebrate' || category === 'freshwater_invertebrate') {
+    const marine = waterTypes.includes('Marine');
+    return { mainCategory: marine ? 'Other marine invertebrates' : 'Other freshwater invertebrates', categoryId: 'invertebrates', subcategory: marine ? 'Other marine invertebrates' : 'Other freshwater invertebrates' };
+  }
+  if (category.includes('fish')) return { mainCategory: 'Fish', categoryId: 'fish', subcategory: fishSubcategory(row, waterTypes) };
+  return { mainCategory: 'Other aquatic life', categoryId: 'other-aquatic-life', subcategory: 'Unresolved identities' };
+}
+
+function formatRange(min: unknown, max: unknown, unit = ''): string {
+  if (min == null && max == null) return '';
+  if (min != null && max != null) return min === max ? `${min}${unit}` : `${min}–${max}${unit}`;
+  return `${min ?? max}${unit}`;
+}
+
+function profileFrom(row: Row, legacy?: Row) {
+  const source = legacy || row;
+  const tankParts = [
+    source.minimum_tank_litres != null ? `Minimum volume: ${source.minimum_tank_litres} L.` : '',
+    source.minimum_tank_length_cm != null ? `Minimum tank length: ${source.minimum_tank_length_cm} cm.` : '',
+    source.minimum_group_size != null ? `Minimum group size: ${source.minimum_group_size}.` : '',
+  ].filter(Boolean);
+  const waterParts = [
+    formatRange(source.ph_min, source.ph_max, ' pH'),
+    formatRange(source.gh_min, source.gh_max, ' dGH'),
+    formatRange(source.kh_min, source.kh_max, ' dKH'),
+    formatRange(source.tds_min, source.tds_max, ' ppm TDS'),
+    formatRange(source.salinity_min, source.salinity_max, ' salinity'),
+  ].filter(Boolean);
+  const reproduction = source.breeding || row.breeding || '';
+  return {
+    identification: source.identification_notes || row.identification_notes || '',
+    origin: source.origin || row.origin || '',
+    habitat: source.natural_habitat || row.natural_habitat || '',
+    aquariumRequirements: tankParts.join(' ') || '',
+    waterParameters: waterParts.join('; '),
+    temperature: formatRange(source.temperature_min_c, source.temperature_max_c, ' °C'),
+    feeding: source.diet || row.diet || '',
+    suitableTankmates: source.compatibility || row.compatibility || '',
+    incompatibleSpecies: '',
+    communitySuitability: undefined,
+    commonProblems: source.health_notes || row.health_notes || '',
+    reproduction: {
+      breedingConditions: reproduction,
+      eggsOrYoung: 'Eggs or young: not separately recorded in the source profile.',
+      parentalCare: 'Parental care: not separately recorded in the source profile.',
+    },
+    southAfricaStatus: source.south_africa_legal_notes || source.conservation_notes || row.south_africa_legal_notes || 'South African legal status has not been assessed in this source record.',
+    researchStatus: `Source status retained: catalogue=${row.catalogue_status || 'legacy profile'}, profile=${legacy?.profile_status || 'draft'}, research=${legacy?.research_status || row.research_status || 'not assessed'}. This is not an approved care profile.`,
+  };
+}
+
+function notesFrom(row: Row): string[] {
+  return unique([
+    row.taxonomy_notes, row.identification_notes, row.natural_habitat,
+    row.evidence_notes, row.research_summary,
+    ...(Array.isArray(row.research_gaps) ? row.research_gaps : []),
+    ...(Array.isArray(row.source_records) ? row.source_records.map((source: Row) => source.title ? `${source.title}: ${source.evidence_scope || source.notes || ''}` : '') : []),
+  ]);
+}
+
+function toPlantRecord(row: Row, legacy?: Row): PlantCatalogueRecord {
+  const source = legacy || row;
+  const sourceRecords = Array.isArray(row.source_records) ? row.source_records : Array.isArray(legacy?.source_records) ? legacy.source_records : [];
+  const firstSource = sourceRecords[0] || {};
+  const subcategory = String(row.subgroup || legacy?.subgroup || row.planting_position || legacy?.planting_position || 'Other freshwater plants');
+  const record: PlantCatalogueRecord = {
+    id: `base44-${row.id || legacy?.id}`,
+    commonName: String(row.display_name || legacy?.display_name || 'Unresolved aquatic plant'),
+    scientificName: String(row.scientific_name || legacy?.scientific_name || ''),
+    aliases: unique([...(row.common_names || []), ...(row.synonyms || []), ...(row.trade_names || []), ...(legacy?.common_names || []), ...(legacy?.synonyms || []), ...(legacy?.trade_names || [])]),
+    subcategory: subcategory as PlantCatalogueRecord['subcategory'],
+    summary: String(row.care_summary || legacy?.care_summary || row.identification_notes || legacy?.identification_notes || 'Plant research record retained; a complete care summary has not yet been recorded.'),
+    care: {
+      growthForm: String(row.subgroup || legacy?.subgroup || 'Not recorded'),
+      placement: String(row.planting_position || legacy?.planting_position || 'Not recorded'),
+      growthRate: String(row.growth_rate || legacy?.growth_rate || 'Not recorded'),
+      lightDemand: String(row.light_requirement || legacy?.light_requirement || 'Not recorded'),
+      co2Demand: String(row.co2_requirement || legacy?.co2_requirement || 'Not recorded'),
+      typicalHeight: formatRange(row.mature_height_cm, row.mature_height_cm, ' cm') || 'Not recorded',
+      plantingOrAttachment: String(row.planting_position || legacy?.planting_position || 'Not recorded'),
+      propagation: String(row.propagation || legacy?.propagation || 'Not recorded'),
+      notes: notesFrom(row),
+    },
+    waterTypes: getWaterTypes(row, 'Freshwater') as PlantCatalogueRecord['waterTypes'],
+    evidenceUrl: String(firstSource.url || row.image_source_url || legacy?.image_source_url || ''),
+    evidenceLabel: String(firstSource.title || 'Base44 source record'),
+    evidenceLevel: 'Limited',
+    imageStatus: 'Not cleared — no image displayed',
+    southAfricaRegulatoryReview: String(row.south_africa_legal_notes || legacy?.conservation_notes || 'Pending species-specific South African regulatory and biosecurity review.'),
+    batch: 18,
+    status: 'Research preview — not yet a completed care profile',
+  };
+  return record;
+}
+
+function makeCanonical(row: Row, legacy?: Row): CanonicalLike {
+  const waterTypes = getWaterTypes(row, row.category === 'aquatic_plant' ? 'Freshwater' : undefined);
+  const category = categoryFor(row, waterTypes);
+  const profile = profileFrom(row, legacy);
+  const names = unique([...(row.common_names || []), ...(row.synonyms || []), ...(row.trade_names || []), ...(legacy?.common_names || []), ...(legacy?.synonyms || []), ...(legacy?.trade_names || []), ...(legacy?.lnumbers || [])]);
+  const sourceRecord = {
+    ...row,
+    profile,
+    researchNotes: notesFrom(row),
+    legacyFishProfile: legacy || undefined,
+  };
+  return {
+    id: `base44-${row.id}`,
+    kind: category.mainCategory === 'Aquatic plants' ? 'plant' : 'imported-entry',
+    domain: 'Organisms',
+    categoryId: category.categoryId,
+    mainCategory: category.mainCategory,
+    subcategory: category.subcategory,
+    subcategoryId: normalise(category.subcategory).replace(/ /g, '-'),
+    commonName: String(row.display_name || legacy?.display_name || 'Unresolved entry'),
+    scientificName: String(row.scientific_name || legacy?.scientific_name || '') || undefined,
+    aliases: names,
+    waterTypes,
+    summary: String(row.care_summary || legacy?.care_summary || row.identification_notes || legacy?.identification_notes || row.origin || 'Research entry retained; further species-specific information is required.'),
+    status: row.catalogue_status === 'excluded' ? 'legal-review' : 'research-preview',
+    sourceRecord: category.mainCategory === 'Aquatic plants' ? toPlantRecord(row, legacy) : sourceRecord,
+  };
+}
+
+function makeLegacyOnly(legacy: Row): CanonicalLike {
+  const group = String(legacy.group_slug || '');
+  const groupRecord = sourceGroups.find(item => item.slug === group);
+  const habitat = String(groupRecord?.habitat || '').toLowerCase();
+  const category = group === 'aquatic-plants' ? 'aquatic_plant'
+    : group === 'marine-fish' ? 'marine_fish'
+    : group === 'shrimp-crayfish' ? 'shrimp'
+    : group === 'invertebrates' ? 'other_invertebrate'
+    : 'freshwater_fish';
+  const waterTypes = category === 'aquatic_plant' ? ['Freshwater']
+    : category === 'marine_fish' || habitat === 'marine' ? ['Marine']
+    : habitat === 'multiple' ? [] : ['Freshwater'];
+  const row = {
+    ...legacy,
+    category,
+    display_name: legacy.display_name,
+    scientific_name: legacy.scientific_name,
+    subgroup: legacy.subgroup || groupRecord?.name || '',
+    family: legacy.family || '',
+    habitat_type: habitat,
+    care_summary: legacy.care_summary,
+    source_records: legacy.source_records || [],
+  };
+  const result = makeCanonical(row, legacy);
+  result.id = `base44-legacy-${legacy.id}`;
+  result.status = 'research-preview';
+  if (category === 'aquatic_plant') result.sourceRecord = toPlantRecord(row, legacy);
+  return result;
+}
+
+export function buildBase44ImportedRecords(existingRecords: CanonicalLike[]): CanonicalLike[] {
+  const allKnown = [...existingRecords];
+  const imported: CanonicalLike[] = [];
+  const profileUsed = new Set<string>();
+  const byScientific = new Map<string, CanonicalLike>();
+  const byName = new Map<string, CanonicalLike>();
+  const addIndex = (record: CanonicalLike) => {
+    if (record.scientificName) byScientific.set(normalise(record.scientificName), record);
+    byName.set(normalise(record.commonName), record);
+    for (const alias of record.aliases || []) if (!byName.has(normalise(alias))) byName.set(normalise(alias), record);
+  };
+  allKnown.forEach(addIndex);
+
+  const findMatch = (row: Row) => {
+    const sci = normalise(row.scientific_name);
+    if (sci && byScientific.has(sci)) return byScientific.get(sci);
+    const name = normalise(row.display_name);
+    return name ? byName.get(name) : undefined;
+  };
+  const attach = (match: CanonicalLike, row: Row, legacy?: Row) => {
+    const current = match.sourceRecord && typeof match.sourceRecord === 'object' ? match.sourceRecord as Row : {};
+    const currentSources = Array.isArray(match.additionalSources) ? match.additionalSources : [];
+    match.additionalSources = [...currentSources, { source: 'Base44 CatalogueEntry', record: row, legacyFishProfile: legacy || undefined }];
+    match.aliases = unique([...(match.aliases || []), ...(row.common_names || []), ...(row.synonyms || []), ...(row.trade_names || []), ...(legacy?.common_names || []), ...(legacy?.synonyms || []), ...(legacy?.trade_names || []), ...(legacy?.lnumbers || [])]);
+    match.sourceRecord = {
+      ...current,
+      profile: current.profile || profileFrom(row, legacy),
+      researchNotes: unique([...(Array.isArray(current.researchNotes) ? current.researchNotes : []), ...notesFrom(row)]),
+      base44SourceRecords: [...(Array.isArray(current.base44SourceRecords) ? current.base44SourceRecords : []), row],
+      legacyFishProfile: current.legacyFishProfile || legacy,
+    };
+  };
+
+  const profileByScientific = new Map<string, Row>();
+  const profileByName = new Map<string, Row>();
+  legacyProfiles.forEach(profile => {
+    const sci = normalise(profile.scientific_name);
+    if (sci) profileByScientific.set(sci, profile);
+    const name = normalise(profile.display_name);
+    if (name) profileByName.set(name, profile);
+  });
+
+  for (const row of entries) {
+    const sci = normalise(row.scientific_name);
+    const legacy = (sci && profileByScientific.get(sci)) || profileByName.get(normalise(row.display_name));
+    if (legacy) profileUsed.add(String(legacy.id));
+    const match = findMatch(row);
+    if (match) {
+      attach(match, row, legacy);
+      continue;
+    }
+    const record = makeCanonical(row, legacy);
+    imported.push(record);
+    addIndex(record);
+  }
+
+  for (const legacy of legacyProfiles) {
+    if (profileUsed.has(String(legacy.id))) continue;
+    const match = findMatch(legacy);
+    if (match) {
+      attach(match, legacy, legacy);
+      profileUsed.add(String(legacy.id));
+      continue;
+    }
+    const record = makeLegacyOnly(legacy);
+    imported.push(record);
+    addIndex(record);
+    profileUsed.add(String(legacy.id));
+  }
+
+  return imported;
+}
