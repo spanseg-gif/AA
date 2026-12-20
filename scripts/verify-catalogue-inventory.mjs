@@ -279,7 +279,7 @@ if (siteUrl) {
       await page.goto(siteUrl, {waitUntil:'networkidle', timeout:60000});
       await page.locator('button.nav-item').filter({hasText:'Fresh Water'}).click();
       await page.getByRole('button', {name:'Fish Freshwater fish groups', exact:true}).click();
-      await page.locator('button.dashboard-tile').filter({hasText:group}).click();
+      await page.locator('button.dashboard-tile').filter({has: page.locator('strong').getByText(group, {exact:true})}).click();
       await page.waitForTimeout(500);
       const heading = (await page.locator('.selection-title h2').first().textContent())?.trim() || '';
       const entries = await page.locator('.organism-card-open').count();
