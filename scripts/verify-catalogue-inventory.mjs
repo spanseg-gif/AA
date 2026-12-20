@@ -179,26 +179,48 @@ if (hasHistory) {
   if (lostProfiles.length) failures.push('Detailed draft profiles removed: ' + lostProfiles.join(', '));
 }
 
-// Validate every unique assigned image URL. HEAD is preferred; GET fallback handles hosts that reject HEAD.
+// Validate every unique assigned image URL. Use modest concurrency and retry transient
+// Wikimedia/CDN rate limits; a 429/503 is inconclusive, not proof that an image is broken.
 const uniqueUrls = [...new Set(imageUrls)];
-const concurrency = 8;
+const concurrency = 3;
 let cursor = 0;
 const checkWorker = async () => {
   while (cursor < uniqueUrls.length) {
     const url = uniqueUrls[cursor++];
     try {
-      let response = await fetch(url, { method: 'HEAD', redirect: 'follow', signal: AbortSignal.timeout(20000) });
-      if (!response.ok || !/^image\//i.test(response.headers.get('content-type') || '')) {
-        response = await fetch(url, { method: 'GET', headers: { Range: 'bytes=0-1023' }, redirect: 'follow', signal: AbortSignal.timeout(20000) });
+      let response;
+      for (let attempt = 0; attempt < 3; attempt++) {
+        response = await fetch(url, { method: 'HEAD', redirect: 'follow', signal: AbortSignal.timeout(20000) });
+        if (response.status === 429 || response.status === 503) {
+          if (attempt < 2) {
+            await new Promise(resolve => setTimeout(resolve, 1500 * (attempt + 1)));
+            continue;
+          }
+          break;
+        }
+        if (!response.ok || !/^image\//i.test(response.headers.get('content-type') || '')) {
+          response = await fetch(url, { method: 'GET', headers: { Range: 'bytes=0-1023' }, redirect: 'follow', signal: AbortSignal.timeout(20000) });
+        }
+        if ((response.status === 429 || response.status === 503) && attempt < 2) {
+          await new Promise(resolve => setTimeout(resolve, 1500 * (attempt + 1)));
+          continue;
+        }
+        break;
       }
-      const type = response.headers.get('content-type') || '';
-      if (!response.ok || !/^image\//i.test(type)) report.imageChecks.broken.push({url,status:response.status,contentType:type});
-      else report.imageChecks.working++;
+      const type = response?.headers.get('content-type') || '';
+      if (response && (response.status === 429 || response.status === 503)) {
+        report.imageChecks.skipped.push({url,status:response.status,reason:'temporary host rate limit; retry needed'});
+      } else if (!response?.ok || !/^image\//i.test(type)) {
+        report.imageChecks.broken.push({url,status:response?.status ?? 'no-response',contentType:type});
+      } else {
+        report.imageChecks.working++;
+      }
     } catch (e) { report.imageChecks.broken.push({url,error:String(e.message || e)}); }
     report.imageChecks.checked++;
   }
 };
 await Promise.all(Array.from({length:concurrency}, checkWorker));
+if (report.imageChecks.skipped.length) warnings.push('Some image hosts rate-limited automated checks; these URLs remain unverified by this run.');
 if (report.imageChecks.broken.length) failures.push('Broken or non-image URLs: ' + report.imageChecks.broken.length);
 
 // Confirm that the published app renders at least the image URLs present on its currently loaded routes.

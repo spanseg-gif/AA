@@ -5,6 +5,9 @@ export type CatalogueDetailedProfile = {
   imageSourceUrl: string;
   imageCredit: string;
   imageLicense: string;
+  imageStatus?: 'cleared' | 'needs_review' | 'permission_required' | 'not_reusable' | 'no_match_found' | 'rejected_identity';
+  imageReviewedAt?: string;
+  imageNotes?: string;
   profile: FishDetailedProfile;
 };
 
@@ -131,6 +134,9 @@ export const CATALOGUE_DETAILED_PROFILES: Record<string, CatalogueDetailedProfil
     imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Corydoras-sterbai.jpg',
     imageCredit: 'Nicklas Iversen / akvaportalen.no',
     imageLicense: 'CC BY-SA 4.0',
+    imageStatus: 'cleared',
+    imageReviewedAt: '2026-12-20',
+    imageNotes: 'Commons source page and CC BY-SA 4.0 licence recorded; preserve photographer attribution and ShareAlike terms.',
     profile: {
       identification: "Sterbai's cory has pale spotting on a dark head. This pattern helps distinguish it from Brochis haraldschultzi, which has dark markings on a lighter head; B. haraldschultzi also has a more elongated snout.",
       origin: 'Bolivia and Brazil; the type specimen was collected from the Rio Guaporé.',
@@ -154,6 +160,9 @@ export const CATALOGUE_DETAILED_PROFILES: Record<string, CatalogueDetailedProfil
     imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Corydoras_trilineatus1.jpg',
     imageCredit: 'Soulkeeper',
     imageLicense: 'Public domain (author release)',
+    imageStatus: 'cleared',
+    imageReviewedAt: '2026-12-20',
+    imageNotes: "Commons source page records the uploader’s public-domain release; verify attribution statement is retained in the asset record.",
     profile: {
       identification: 'Three-lined cory with variable spotted or reticulated markings. It is often sold as the Julii cory. Pattern alone may not reliably separate it from Hoplisoma julii; collection locality and expert identification can be important.',
       origin: 'Amazon basin in Colombia, Peru and Brazil, and coastal river systems in Suriname.',
@@ -177,6 +186,9 @@ export const CATALOGUE_DETAILED_PROFILES: Record<string, CatalogueDetailedProfil
     imageSourceUrl: '',
     imageCredit: 'Not assigned',
     imageLicense: 'Not assigned — reuse licence not verified',
+    imageStatus: 'no_match_found',
+    imageReviewedAt: '2026-12-20',
+    imageNotes: 'A taxonomic paper and hobbyist photos were found, but no image with a verified reuse licence was assigned.',
     profile: {
       identification: 'Small Aspidoras armoured catfish. Seriously Fish identifies the aquarium-trade form as C125. The 2022 taxonomic revision treats Aspidoras spilotus as a synonym of A. raimundi.',
       origin: 'Northern and northeastern Brazil, including the Parnaíba basin and coastal drainages in Ceará; the 2022 revision reports a wider set of northeastern Brazilian basins.',
@@ -200,6 +212,9 @@ export const CATALOGUE_DETAILED_PROFILES: Record<string, CatalogueDetailedProfil
     imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:C.pygmaeus.jpg',
     imageCredit: 'AquaTuer',
     imageLicense: 'CC BY-SA 4.0',
+    imageStatus: 'cleared',
+    imageReviewedAt: '2026-12-20',
+    imageNotes: 'Commons source page and CC BY-SA 4.0 licence recorded; preserve photographer attribution and ShareAlike terms.',
     profile: {
       identification: 'Tiny corydoradine with a dark stripe running along the lateral line. It is often confused with Gastrodermus hastatus, which has a distinct dark diamond-shaped spot at the caudal peduncle.',
       origin: 'Apparently endemic to the Rio Madeira basin, Brazil.',
@@ -224,6 +239,9 @@ export const CATALOGUE_DETAILED_PROFILES: Record<string, CatalogueDetailedProfil
     imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Corydoras-adolfoi.jpg',
     imageCredit: 'Nicklas Iversen / akvaportalen.no',
     imageLicense: 'CC BY-SA 4.0',
+    imageStatus: 'cleared',
+    imageReviewedAt: '2026-12-20',
+    imageNotes: 'Commons source page and CC BY-SA 4.0 licence recorded; preserve photographer attribution and ShareAlike terms.',
     profile: {
       identification: "Adolfo's cory has a dark oblique bar across the back and a coloured patch near the dorsal fin, but colour alone cannot reliably separate it from similar Rio Negro species such as Hoplisoma duplicareum. Confirm identity using several characters and locality where possible.",
       origin: 'Apparently highly endemic to the upper Rio Negro near São Gabriel da Cachoeira, Amazonas, Brazil. Reports from the Rio Uaupés require confirmation.',
@@ -240,6 +258,137 @@ export const CATALOGUE_DETAILED_PROFILES: Record<string, CatalogueDetailedProfil
       },
       southAfricaStatus: 'South African import, possession and invasive-species status has not been checked for this profile.',
       researchStatus: 'Existing research candidate enriched in place; stable ID retained. A CC BY-SA 4.0 image is assigned. Independent corroboration, aquarium-size guidance and South African legal review remain outstanding.'
+    }
+  },
+
+  'peckoltia-compta': {
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Peckoltia_compta_L134.jpg?width=900',
+    imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Peckoltia_compta_L134.jpg',
+    imageCredit: 'Christian Dresel',
+    imageLicense: 'CC BY-SA 4.0',
+    imageStatus: 'cleared',
+    imageReviewedAt: '2026-12-20',
+    imageNotes: 'Species identity and CC BY-SA 4.0 licence verified on the original Wikimedia Commons file page. Preserve attribution and ShareAlike conditions.',
+    profile: {
+      identification: 'Leopard frog pleco (L134), a patterned loricariid with a pale line running within the dark longitudinal markings on the snout and head. Body pattern varies with age and locality: juveniles are often boldly banded, while adults may develop broken bands, spots and vermiculations. Do not identify every L134-looking fish from colour alone.',
+      origin: 'Rio Tapajós drainage, including the Rio Jamanxim and tributaries in Pará, Brazil.',
+      habitat: 'Freshwater river habitats in the Tapajós basin. Available field and aquarium accounts describe variable flow and wood- and rock-associated refuges; do not assume it requires the strong current used for some other loricariids.',
+      aquariumRequirements: 'A mature, well-filtered aquarium with a base around 80 × 30 cm or larger for a small group, fine sand or smooth substrate, several caves and shaded refuges, driftwood for cover, good oxygenation and stable warm water. A commonly cited range is 25–29 °C, pH 5.5–7.5 and approximately 2–12 dGH. Provide several caves so males can establish separate territories.',
+      suitableTankmates: 'Peaceful, similarly sized fish that tolerate warm, clean water, such as suitable small-to-medium characins and peaceful dwarf cichlids. Keep enough bottom space and caves for the pleco.',
+      incompatibleSpecies: 'Large aggressive bottom-dwellers, cave competitors that monopolise shelters, or boisterous fish that continually disturb it. Avoid tankmates that require substantially cooler water.',
+      commonProblems: 'Insufficient hiding places, poor oxygenation, deteriorating water quality, and competition for caves. Pattern and size differ between local forms, so trade labels should not be treated as proof of provenance.',
+      communitySuitability: { verdict: 'Conditional', reason: 'Generally peaceful, but needs warm, clean water, multiple caves and tankmates that do not harass it or compete aggressively for shelters.' },
+      reproduction: {
+        breedingConditions: 'Cave spawning is reported. Provide clean, appropriately sized caves and stable warm water; a compatible pair and low disturbance are important.',
+        eggsOrYoung: 'Specialist breeding accounts describe small clutches attached within a cave. Reported counts vary; no single clutch-size figure is treated as definitive here.',
+        parentalCare: 'The male guards and fans the eggs in the cave until hatching. Protect the cave from disturbance and avoid treating this as a free-spawning community species.'
+      },
+      southAfricaStatus: 'South African import, possession and invasive-species status has not been verified for this profile. Do not infer legality from aquarium-trade availability.',
+      researchStatus: 'Incremental detailed draft. Taxonomy and core identification are supported by the original description and specialist catfish references; breeding and locality-form details still need additional independent review.'
+    }
+  },
+  'panaqolus-albivermis': {
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Panaqolus_sp._L204.jpg?width=900',
+    imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Panaqolus_sp._L204.jpg',
+    imageCredit: 'Hantanplan',
+    imageLicense: 'CC0 1.0',
+    imageStatus: 'cleared',
+    imageReviewedAt: '2026-12-20',
+    imageNotes: 'Wikimedia Commons file depicts Panaqolus sp. L204 and its structured data identifies P. albivermis; CC0 dedication verified.',
+    profile: {
+      identification: 'Flash pleco (L204), a dark-bodied wood-associated loricariid with white to yellow spots, fine vermiculations and narrow oblique markings. Juveniles often show more continuous pale stripes; markings commonly break into shorter lines and spots as the fish matures.',
+      origin: 'Known from the San Alejandro River, a tributary of the upper Ucayali River in central Peru. The original species description is based on specimens from this locality.',
+      habitat: 'Freshwater upper Ucayali tributary habitat in the western Amazon basin. The precise range is restricted in the original description; do not generalise it to the whole Amazon.',
+      aquariumRequirements: 'Use a mature, strongly filtered and well-oxygenated aquarium with abundant safe driftwood, caves and shaded resting places. Wood is an essential dietary component for this genus, not merely decoration. Keep warm, commonly around 25–29 °C, with pH about 6.0–7.5. Provide a long footprint of roughly 90 cm or more for an adult, with additional space for groups. Avoid cool-water community setups.',
+      suitableTankmates: 'Peaceful fish that tolerate warm, highly oxygenated water and do not compete aggressively for caves or wood surfaces. Select tankmates for the actual aquarium size and water conditions.',
+      incompatibleSpecies: 'Cool-water species, aggressive cave competitors, and fish that continually disturb or injure a relatively shy nocturnal pleco. Avoid relying on a small tank simply because juveniles are sold at a small size.',
+      commonProblems: 'Lack of driftwood, inadequate oxygenation, excessive protein with insufficient plant/wood matter, and immature or unstable aquaria. Males can be territorial around caves and food. Conservation risk makes traceable captive-bred sourcing preferable.',
+      communitySuitability: { verdict: 'Conditional', reason: 'Peaceful with suitable warm-water tankmates, but its wood-dependent diet, oxygen needs, adult size and cave territoriality require deliberate planning.' },
+      reproduction: {
+        breedingConditions: 'Cave spawner. Provide secure caves and mature water conditions; breeding is considered more challenging than for some common plecos.',
+        eggsOrYoung: 'Eggs are deposited inside a cave. A reliable, consistent clutch-size or incubation-time figure was not established from the sources reviewed.',
+        parentalCare: 'The male guards the clutch and brood within the cave, as is typical for this group.'
+      },
+      southAfricaStatus: 'South African import, possession and invasive-species status has not been verified for this profile. The global IUCN assessment is Endangered; this is not a substitute for checking South African legal requirements.',
+      researchStatus: 'Incremental detailed draft. Original taxonomic description and FishBase support the restricted locality and 95.8 mm standard-length type specimen. Aquarium sources report larger total lengths; standard and total length must not be conflated.'
+    }
+  },
+  'osteogaster-sp-cw010': {
+    imageUrl: '',
+    imageSourceUrl: '',
+    imageCredit: 'Not assigned',
+    imageLicense: 'Not assigned — reuse licence not verified',
+    imageStatus: 'no_match_found',
+    imageReviewedAt: '2026-12-20',
+    imageNotes: 'CW010-labelled photographs were discovered, but no suitable original-source reuse licence was verified. Do not use retailer or hobbyist images without permission.',
+    profile: {
+      identification: 'Gold laser cory (CW010), an undescribed Corydoradinae form identified by its gold or orange shoulder stripe running from behind the head towards the caudal peduncle over a greenish body. CW010 is a stable hobby/research code, not a formally described binomial species name.',
+      origin: 'Reported from the Pucallpa region of Peru. More precise collection locality and formal taxonomic identity remain unresolved in the specialist hobby references.',
+      habitat: 'Species-specific field habitat information is limited because CW010 has not been formally described. Treat general Corydoradinae habitat assumptions as provisional rather than verified facts for this form.',
+      aquariumRequirements: 'Keep in a mature, clean, well-filtered aquarium with fine, smooth sand, shelter and a social group of at least six. Specialist CW010 references report approximately 22–26 °C and pH 6.5–7.2. A dependable species-specific minimum footprint and hardness range were not located; size the aquarium for the group and tankmates rather than inventing a precise minimum.',
+      suitableTankmates: 'Peaceful small-to-medium community fish with overlapping water requirements, such as suitable small tetras, rasboras and danios. Keep with other calm bottom-dwellers only where there is enough floor space and food.',
+      incompatibleSpecies: 'Large predatory fish, aggressive bottom-dwellers, and boisterous tankmates that outcompete or intimidate a small shoaling catfish.',
+      commonProblems: 'Misidentification with other laser Cory forms, especially CW009 and CW023; keeping too few individuals; coarse or sharp substrate; and assuming a formal species identity that has not been established.',
+      communitySuitability: { verdict: 'Conditional', reason: 'Reported to be peaceful and suitable for calm communities, but its exact taxonomy and full water-chemistry tolerances remain unresolved.' },
+      reproduction: {
+        breedingConditions: 'No dependable, species-specific breeding protocol for CW010 was confirmed in the sources reviewed.',
+        eggsOrYoung: 'Egg number, incubation and fry-development details remain unverified for CW010.',
+        parentalCare: 'Parental care has not been established from reliable CW010-specific documentation.'
+      },
+      southAfricaStatus: 'South African import, possession and invasive-species status has not been verified for this undescribed form. Check current requirements before acquisition or import.',
+      researchStatus: 'Incremental draft only. CW010 remains an undescribed form; 2024 Corydoradinae classification work supports use of Osteogaster as a genus-level placement, but does not establish CW010 as a formally named species. Image rights remain unresolved.'
+    }
+  },
+  'placidochromis-phenochilus': {
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Zoo_K%C3%B6ln_Placidochromis_phenochilus_31122014_2.jpg?width=900',
+    imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Zoo_K%C3%B6ln_Placidochromis_phenochilus_31122014_2.jpg',
+    imageCredit: 'Vassil',
+    imageLicense: 'CC0 1.0',
+    imageStatus: 'cleared',
+    imageReviewedAt: '2026-12-20',
+    imageNotes: 'Original Commons description explicitly identifies this as Mdoka White Lips (Placidochromis phenochilus Mdoka); CC0 dedication verified.',
+    profile: {
+      identification: 'Mdoka white lips cichlid, the locality-associated aquarium form commonly traded as Placidochromis phenochilus “Mdoka”. Adult males develop a strong blue body and conspicuous pale lips; females and juveniles are less brightly coloured. Keep this distinct from the undescribed “phenochilus Tanzania” trade form.',
+      origin: 'Lake Malawi, with the Mdoka locality form associated with the northwestern part of the lake. The nominal species description is based on a specimen from Vua; aquarium locality names should be retained rather than treated as proof that every traded fish has verified provenance.',
+      habitat: 'Sandy and intermediate habitats of Lake Malawi, including deeper open sand areas. Specialist locality accounts describe fish over sandy substrates at depths greater than about 15 m.',
+      aquariumRequirements: 'A large, mature Lake Malawi aquarium with open swimming space, fine sand and limited rockwork for refuge. Specialist sources recommend around 500 L or more for a group of five to six; larger is preferable, particularly for adult males. A commonly reported temperature range is 23–28 °C and pH 7.5–8.5. Exact hardness should be matched to stable Lake Malawi conditions; do not use soft, acidic-water community assumptions.',
+      suitableTankmates: 'Carefully selected Lake Malawi haplochromines and other robust, similarly sized species with compatible water requirements and temperament. Avoid overcrowding and allow adequate space for females to retreat.',
+      incompatibleSpecies: 'Small fish that may be harassed or outcompeted, highly aggressive species, and mbuna or other tankmates whose territorial behaviour makes the combination unstable. Do not keep in a small mixed community aquarium.',
+      commonProblems: 'Undersized aquaria, insufficient group space, persistent male harassment, unstable alkaline water and confusion with Placidochromis sp. “phenochilus Tanzania”. Preserve the locality identity in sourcing records.',
+      communitySuitability: { verdict: 'Conditional', reason: 'Can work in a carefully planned Lake Malawi community with suitable haplochromines, but adult size, group requirements and territorial behaviour rule out ordinary community tanks.' },
+      reproduction: {
+        breedingConditions: 'Maternal mouthbrooder. Provide a spacious group with more females than males and suitable open sand or rock surfaces; breeding males can become territorial.',
+        eggsOrYoung: 'The female carries eggs and developing young in her mouth. Specialist accounts report an incubation period of roughly three weeks, with duration varying by conditions.',
+        parentalCare: 'The female mouthbroods and protects the developing young until release. The male does not provide ongoing brood care.'
+      },
+      southAfricaStatus: 'South African import, possession and invasive-species status has not been verified for this profile. The global IUCN assessment for the nominal species is Endangered; check current South African requirements independently.',
+      researchStatus: 'Incremental detailed draft. FishBase and Eschmeyer support the nominal species identity and type locality; specialist Lake Malawi locality sources support the Mdoka form and aquarium context. Do not merge with the separate “phenochilus Tanzania” form.'
+    }
+  },
+  'cyprichromis-leptosoma-kitumba': {
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Cyprichromis_leptosoma_%27Kitumba%27_-_Karlsruhe_Zoo_01.jpg?width=900',
+    imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Cyprichromis_leptosoma_%27Kitumba%27_-_Karlsruhe_Zoo_01.jpg',
+    imageCredit: 'H. Zell',
+    imageLicense: 'CC BY-SA 3.0',
+    imageStatus: 'cleared',
+    imageReviewedAt: '2026-12-20',
+    imageNotes: 'Commons description identifies C. leptosoma “Kitumba”; preserve attribution and ShareAlike terms. This does not verify that all supplier-labelled “Jumbo Kitumba” fish are the same population.',
+    profile: {
+      identification: 'Kitumba sardine cichlid, a locality-labelled form associated in aquarium references with Cyprichromis leptosoma. Males are typically more colourful and polymorphic than females. Some trade sources use “Jumbo Kitumba” for a larger, potentially distinct form; verify the supplier locality and identity before treating all Kitumba-labelled stock as identical.',
+      origin: 'Lake Tanganyika, East Africa. Cyprichromis leptosoma is endemic to the lake; the Kitumba name refers to a locality or trade form and is not a separately described species.',
+      habitat: 'Open water along rocky shorelines, commonly at about 5–30 m depth, where fish form large shoals. They are midwater swimmers and need open horizontal swimming space.',
+      aquariumRequirements: 'Use a long, stable Tanganyika-style aquarium with open swimming space, secure cover and a substantial shoal. For standard C. leptosoma, specialist references cite a footprint around 120 × 45 cm; larger “brilliant jumbo” Kitumba forms are reported to need at least about 400 L, with larger tanks strongly preferred. Typical species conditions are 24–27 °C, pH 7.8–9.0 and about 10–25 dGH. Confirm which form is being kept before applying the larger-form guidance.',
+      suitableTankmates: 'Peaceful Lake Tanganyika species that occupy compatible niches and tolerate the same alkaline, mineral-rich water. Avoid crowding the open-water swimming zone.',
+      incompatibleSpecies: 'Aggressive rock-dwelling cichlids that dominate the water column, predatory fish, and fish kept in soft or acidic water. Avoid mixing distinct locality forms when maintaining breeding-line provenance.',
+      commonProblems: 'Keeping too few individuals, using a tank that is too short, poor cover that allows jumping, and confusing standard C. leptosoma with the larger “brilliant jumbo” trade form. Males can display actively and may jump.',
+      communitySuitability: { verdict: 'Conditional', reason: 'A peaceful shoaling cichlid when kept in a sufficiently large Tanganyika community, but needs a large group, open-water space, secure cover and compatible alkaline-water tankmates.' },
+      reproduction: {
+        breedingConditions: 'Maternal mouthbrooder. Maintain a substantial group with multiple females per male and stable Tanganyika water conditions. Avoid mixing locality forms if preserving provenance.',
+        eggsOrYoung: 'The female collects eggs and incubates them in her mouth; fry are released as free-swimming young. Exact brood size and incubation time vary and were not fixed to one number here.',
+        parentalCare: 'The female mouthbroods and protects the developing young. No extended biparental care is expected.'
+      },
+      southAfricaStatus: 'South African import, possession and invasive-species status has not been verified for this profile. Check current requirements before acquisition or import.',
+      researchStatus: 'Incremental detailed draft. Species-level distribution and habitat are supported by specialist Tanganyika references; the Kitumba locality/trade label remains conditional and must not be conflated with “Cyprichromis sp. brilliant jumbo Kitumba” without supplier-level evidence.'
     }
   },
 };
