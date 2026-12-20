@@ -12,7 +12,7 @@ export type CatalogueResearchCandidate = {
   summary: string;
   caution: string;
   sourceUrl: string;
-  batch: 1 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52;
+  batch: 1 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53;
   aliases?: string[];
   references?: string[];
   researchNotes?: string[];
@@ -805,6 +805,152 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   { id: 'hoplisoma-trilineatum', commonName: 'Three-lined cory', scientificName: 'Hoplisoma trilineatum', category: 'Fish', subcategory: 'Corydoradinae', aliases: ['Corydoras trilineatus', 'Threestripe corydoras', 'Leopard catfish', 'False Julii cory'], waterTypes: ['Freshwater'], summary: "The three-lined cory is a peaceful armoured catfish recorded from the Amazon basin in Colombia, Peru and Brazil and coastal rivers of Suriname. It is frequently sold as the Julii cory; separating it from the true H. julii can be difficult without collection locality and careful pattern examination.", caution: "Seriously Fish gives 55 mm standard length, a 45 × 30 cm base reference, 22–26 °C, pH 5.8–7.2 and hardness 1–12 dGH. Keep a group on clean fine sand or smooth rounded substrate. Do not label every spotted specimen as true H. julii; pattern variation and trade misidentification are documented.", sourceUrl: 'https://www.seriouslyfish.com/species/hoplisoma-trilineatum/', references: ['https://www.fishbase.org/summary/12199', 'https://www.seriouslyfish.com/species/hoplisoma-trilineatum/', 'https://commons.wikimedia.org/wiki/File:Corydoras_trilineatus1.jpg'], researchNotes: ['Accepted current combination: Hoplisoma trilineatum; former name Corydoras trilineatus.', 'Seriously Fish: 55 mm SL; 45 × 30 cm base; 22–26 °C; pH 5.8–7.2; hardness 1–12 dGH.', 'FishBase reports 6.1 cm SL and group keeping of five or more; preserve the measurement/source difference.', 'Distribution includes central Amazon, Peruvian Amazon and coastal drainages of Suriname; specialist profile also lists Colombia, Peru and Brazil.', 'Peaceful shoaling fish; keep a group of at least six. Avoid large predators and aggressive tankmates.', 'Image: Soulkeeper, public domain release, Wikimedia Commons file Corydoras trilineatus1.jpg.', 'Species-specific breeding details need further source review; do not infer exact clutch size or incubation time.'], reviewedOn: '2026-12-20', batch: 1, imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Corydoras_trilineatus1.jpg?width=900', imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Corydoras_trilineatus1.jpg', imageCredit: 'Soulkeeper', imageLicense: 'Public domain (author release)', status: 'Research candidate — not verified for stocking advice' },
   { id: 'aspidoras-raimundi', commonName: 'Ceará bulldog cory', scientificName: 'Aspidoras raimundi', category: 'Fish', subcategory: 'Corydoradinae', aliases: ['C125'], waterTypes: ['Freshwater'], summary: "Aspidoras raimundi, known in the aquarium hobby as C125 or the Ceará bulldog cory, is a small armoured catfish from northern and northeastern Brazil. It is recorded from the Parnaíba basin and other coastal river drainages. Taxonomic work treats A. spilotus as a junior synonym.", caution: "Adult-size reports conflict: FishBase gives 3.3 cm standard length, while Seriously Fish gives around 45 mm SL. Keep the discrepancy visible until resolved. Seriously Fish recommends a mature, stable aquarium with a 60 × 30 cm base. Species-specific breeding information is not established here. No reusable image licence has yet been verified, so the image remains pending.", sourceUrl: 'https://www.seriouslyfish.com/species/aspidoras-raimundi/', references: ['https://www.fishbase.org/summary/46265', 'https://www.seriouslyfish.com/species/aspidoras-raimundi/', 'https://www.ni.bio.br/1982-0224-2022-0040/'], researchNotes: ['Accepted name: Aspidoras raimundi (Steindachner, 1907).', 'Former A. spilotus is treated as a synonym following Tencatt et al. 2022; retain A. spilotus as a search alias, not a separate species.', 'Seriously Fish: about 45 mm SL; 60 × 30 cm base; 20–25 °C; pH 6.0–7.5; hardness 2–12 dGH.', 'FishBase reports 3.3 cm SL, pH 5.8–6.5, hardness up to 8 dH and 20–23 °C. These differences must be retained as source conflicts, not averaged.', 'Range: northern/northeastern Brazil including Parnaíba and coastal Ceará drainages; 2022 taxonomic paper reports a wider set of northeastern basins.', 'Found in creeks; freshwater benthopelagic; facultative air-breathing.', 'IUCN assessment reported as Least Concern in FishBase and the 2022 taxonomic paper.', 'No image assigned: FishBase photo credit is visible but image reuse licence has not been established.'], reviewedOn: '2026-12-20', batch: 1, status: 'Research candidate — not verified for stocking advice' },
   { id: 'gastrodermus-pygmaeus', commonName: 'Pygmy cory', scientificName: 'Gastrodermus pygmaeus', category: 'Fish', subcategory: 'Corydoradinae', aliases: ['Corydoras pygmaeus', 'Pygmy catfish', 'Pygmy corydoras'], waterTypes: ['Freshwater'], summary: "The pygmy cory is a very small armoured catfish apparently endemic to Brazil's Rio Madeira basin. Unlike most corydoradines it regularly swims in midwater. It is easily confused with G. hastatus: G. pygmaeus has a dark stripe along the lateral line, while G. hastatus has a distinct dark diamond-shaped caudal-peduncle spot.", caution: "Seriously Fish gives 30 mm standard length, a 45 × 30 cm base reference, 22–26 °C, pH 6.4–7.4 and hardness preferably below 8 dGH. Keep at least six, preferably ten or more. It is easily intimidated and outcompeted by larger fish. Use foods small enough for its tiny mouth. South African legal and sourcing checks remain outstanding.", sourceUrl: 'https://www.seriouslyfish.com/species/gastrodermus-pygmaeus/', references: ['https://www.fishbase.org/summary/12194', 'https://www.seriouslyfish.com/species/gastrodermus-pygmaeus/', 'https://commons.wikimedia.org/wiki/File:C.pygmaeus.jpg'], researchNotes: ['Accepted current combination: Gastrodermus pygmaeus; former name Corydoras pygmaeus.', 'Seriously Fish: 30 mm SL; 45 × 30 cm base; 22–26 °C; pH 6.4–7.4; hardness 0–8 dGH (preferably below 8).', 'FishBase reports 2.1 cm SL, 22–26 °C and broader hardness values; preserve the source difference.', 'Appears endemic to the Rio Madeira basin, Brazil; small tributaries, creeks, pools and flooded forest.', 'Midwater swimmer; keep a group of at least six, preferably ten or more, with similarly tiny peaceful species.', 'Feed fine dried foods and small live/frozen foods such as Daphnia and Artemia nauplii.', 'Egg-layer; specialist source describes a similar method to other Corydoras, with very small fry requiring extra care. Detailed fry protocol remains to be corroborated.', 'Image: AquaTuer, CC BY-SA 4.0, Wikimedia Commons file C.pygmaeus.jpg.'], reviewedOn: '2026-12-20', batch: 1, imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/C.pygmaeus.jpg?width=900', imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:C.pygmaeus.jpg', imageCredit: 'AquaTuer', imageLicense: 'CC BY-SA 4.0', status: 'Research candidate — not verified for stocking advice' },
+
+  // Batch 53 — freshwater snail profiles researched and added incrementally.
+  {
+    id: 'pomacea-diffusa', commonName: 'Spike-topped apple snail', scientificName: 'Pomacea diffusa',
+    category: 'Snails and molluscs', subcategory: 'Freshwater snails', waterTypes: ['Freshwater'],
+    aliases: ['Bridges’ apple snail', 'Pomacea bridgesii diffusa', 'spike-topped applesnail'],
+    summary: 'A South American freshwater apple snail with a globose shell and a pronounced spire. It has both gills and a lung, and females lay large clutches of tan-to-salmon eggs above the water surface.',
+    caution: 'Do not confuse this species with the channeled apple snail Pomacea canaliculata, which has a much stronger invasive-plant-pest reputation. P. diffusa still has ecological introduction risks; never release aquarium snails or eggs. Plant feeding varies in the literature, so do not promise that it is fully plant-safe. South African import and possession rules have not been checked.',
+    sourceUrl: 'https://nas.er.usgs.gov/queries/factsheet.aspx?SpeciesID=2662',
+    references: ['https://nas.er.usgs.gov/queries/factsheet.aspx?SpeciesID=2662'],
+    researchNotes: [
+      'USGS NAS identifies the accepted name as Pomacea diffusa Blume, 1957; Pomacea bridgesii diffusa is a former subspecific combination.',
+      'USGS reports a shell height up to about 60 mm; the species is native to tropical/subtropical South America, including Bolivia, Peru and the Amazon region of Brazil.',
+      'Freshwater rivers, streams, ponds and wetlands. Pomacea has both gills and lungs; sexes are separate.',
+      'USGS reports female clutches of approximately 200–600 tan-to-salmon eggs laid above the waterline on emergent plants or hard surfaces. Hatchlings fall into the water.',
+      'Feeding evidence is mixed: USGS summarises plant feeding, periphyton grazing and consumption of dead animal material. Do not label it reliably plant-safe.',
+      'Do not transfer egg-laying details from P. canaliculata to P. diffusa without checking; species-level identification matters.',
+      'South African legal status and local trade provenance have not been verified.'
+    ],
+    reviewedOn: '2026-12-20', batch: 53,
+    profile: {
+      identification: 'Large, globose-conical apple snail. USGS describes about six whorls, a more pronounced spire than some other Pomacea, and shell colours from yellowish to dark olive-brown. Egg clutches are tan to salmon rather than the bright pink often associated with P. canaliculata.',
+      origin: 'Tropical and subtropical South America. The type locality is a lagoon at Santa Cruz, Bolivia; the species is also native to Peru and the Amazon system of Brazil.',
+      habitat: 'Freshwater rivers, streams, ponds and wetlands. Like other Pomacea, it has both gills and a lung and can breathe air at the surface.',
+      aquariumRequirements: 'Provide a secure lid, access to the water surface for air breathing, and a clear air gap above the waterline where a female can deposit eggs. Maintain stable, clean freshwater and adequate dietary minerals for shell maintenance. A species-specific minimum tank size and target water-chemistry range were not established in the USGS source reviewed; do not invent a numeric minimum.',
+      suitableTankmates: 'Only peaceful tankmates that will not attack the snail or its exposed sensory organs. Evaluate fish and invertebrates individually; avoid assuming that all community fish are safe.',
+      incompatibleSpecies: 'Known snail-eating fish, crayfish and other animals that may injure or consume snails. Avoid mixing with species whose water requirements conflict.',
+      commonProblems: 'Shell erosion or pitting when mineral availability and water chemistry are unsuitable; escape from uncovered aquaria; eggs laid where they can be flooded; and unplanned population growth. Plant damage is possible and feeding reports are not consistent enough to promise plant safety.',
+      communitySuitability: { verdict: 'Conditional', reason: 'Can be kept with peaceful, non-predatory tankmates, but its size, air-breathing needs, egg placement and uncertain plant impact require planning.' },
+      reproduction: {
+        breedingConditions: 'Separate sexes. A female needs access to a suitable surface above the waterline for egg deposition. Do not copy the bright-pink clutch description of P. canaliculata; USGS reports tan-to-salmon eggs for P. diffusa.',
+        eggsOrYoung: 'USGS reports clutches of roughly 200–600 eggs, each about 3 mm in diameter, deposited above the water surface. Eggs hatch and juveniles fall into the water.',
+        parentalCare: 'No post-hatching parental care is described in the reviewed source. Protect the clutch from flooding and prevent unintended release of eggs or juveniles.'
+      },
+      southAfricaStatus: 'South African import, possession and invasive-species status have not been checked for this profile. Do not infer legality from aquarium-trade availability.',
+      researchStatus: 'Research draft based primarily on the USGS Nonindigenous Aquatic Species profile. Detailed captive water parameters, tank-size guidance and South African legal review remain outstanding.'
+    },
+    status: 'Research candidate — not verified for stocking advice'
+  },
+  {
+    id: 'melanoides-tuberculata', commonName: 'Malaysian trumpet snail', scientificName: 'Melanoides tuberculata',
+    category: 'Snails and molluscs', subcategory: 'Freshwater snails', waterTypes: ['Freshwater', 'Brackish'],
+    aliases: ['Red-rim melania', 'red-rimmed melania', 'Malayan livebearing snail'],
+    summary: 'A small, elongated, turret-shelled thiarid snail found in freshwater across tropical and subtropical Africa and Asia. It is present naturally in parts of southern Africa and is also widely traded for aquaria.',
+    caution: 'It can reproduce without fertilisation and may multiply unnoticed. The species is locally indigenous in parts of southern Africa, but that does not make aquarium release safe: never release aquarium stock into waterways. It can also tolerate some brackish conditions; do not assume it is strictly freshwater.',
+    sourceUrl: 'https://www.wrc.org.za/wp-content/uploads/mdocs/TT-182-02.pdf',
+    references: ['https://www.wrc.org.za/wp-content/uploads/mdocs/TT-182-02.pdf', 'https://nas.er.usgs.gov/queries/factsheet.aspx?speciesid=1037', 'https://www.wrc.org.za/wp-content/uploads/mdocs/TT%20532-12.pdf'],
+    researchNotes: [
+      'South African Water Research Commission freshwater invertebrate guide reports M. tuberculata in eastern lowlands and south to the Eastern Cape, as well as Namibia; it is also indigenous to India and mainland Southeast Asia through northern Australia.',
+      'WRC describes shell dimensions up to about 45 × 13 mm; USGS reports average shell length 20–27 mm and a maximum of 80 mm from a different source. Retain source and measurement differences.',
+      'WRC reports females are commonly parthenogenetic and ovoviviparous; reproductive maturity at about six months and shell height around 10 mm.',
+      'USGS describes bottom-sediment habitat in permanent freshwater, occasional brackish occurrence, feeding on microalgae and detritus, and internal brooding of young.',
+      'WRC culture guidance used 18–32 °C and algae/lettuce-based food; a laboratory culture method is not a universal aquarium prescription.',
+      'Aquarium stock may be the same species as local populations; local indigenous status does not justify release or movement between catchments.'
+    ],
+    reviewedOn: '2026-12-20', batch: 53,
+    profile: {
+      identification: 'Small to medium thiarid with a long, pointed, many-whorled conical shell and an operculum. Colour and shell sculpture vary; reddish or rust-coloured markings may occur. Do not identify every small turreted snail as this species without checking shell characters.',
+      origin: 'Broad Old World range across tropical and subtropical Africa and southern Asia. The South African Water Research Commission records it from eastern lowlands south to the Eastern Cape and from isolated Namibian localities.',
+      habitat: 'Freshwater springs, streams, lakes, ponds and other permanent waters, usually on or within bottom sediments. It can also occur in brackish habitats.',
+      aquariumRequirements: 'Provide a stable, mature freshwater aquarium with suitable substrate for burrowing, oxygenated water and ordinary algae/detritus-based food availability. WRC laboratory culture references report 18–32 °C; this is a broad culture range, not a precise optimum for every aquarium. Avoid treating high salinity tolerance as a reason to keep it in marine water.',
+      suitableTankmates: 'Peaceful fish and invertebrates that do not routinely prey on snails. Compatibility depends on the individual fish and the availability of refuges; avoid combining with specialist snail predators if the goal is to maintain a population.',
+      incompatibleSpecies: 'Assassin snails and snail-eating fish or crustaceans if the aim is to maintain this snail. Avoid any tankmate likely to crush or consume it.',
+      commonProblems: 'Rapid population increase when food is abundant, accidental movement on plants or equipment, and confusion with similar turreted snails. Population growth is usually a sign to review feeding and detritus rather than use chemicals that may harm other invertebrates.',
+      communitySuitability: { verdict: 'Conditional', reason: 'Generally unobtrusive in a peaceful freshwater aquarium, but it can reproduce rapidly and is unsuitable where snail predators are being kept or where population control is not planned.' },
+      reproduction: {
+        breedingConditions: 'Females can reproduce parthenogenetically, so a single introduced individual may be enough to establish a population. WRC reports reproductive maturity at about six months under the populations studied.',
+        eggsOrYoung: 'Ovoviviparous/livebearing: embryos develop internally and small crawling juveniles are released rather than a conspicuous external egg clutch. USGS reports brooding in a pouch.',
+        parentalCare: 'No parental care after juveniles are released. Young are miniature snails and may remain hidden in substrate.'
+      },
+      southAfricaStatus: 'The WRC southern African guide documents this species as indigenous in parts of South Africa, including eastern lowlands south to the Eastern Cape. This does not establish the legality of collecting, selling or moving aquarium stock; do not release aquarium animals into natural waters.',
+      researchStatus: 'Research draft cross-checked against the South African Water Research Commission guide and USGS NAS profile. Local distribution is documented, but current provincial/catchment rules and aquarium-specific parameter targets need separate review.'
+    },
+    status: 'Research candidate — not verified for stocking advice'
+  },
+  {
+    id: 'helisoma-duryi', commonName: 'Red ramshorn snail', scientificName: 'Helisoma duryi',
+    category: 'Snails and molluscs', subcategory: 'Freshwater snails', waterTypes: ['Freshwater'],
+    aliases: ['Seminole ramshorn', 'Florida ramshorn', 'Helisoma duryi (Wetherby, 1879)'],
+    summary: 'A North American planorbid snail introduced into southern Africa through the aquarium trade. It is commonly found in aquaria and ornamental ponds, but the South African freshwater guide reports it only rarely from natural wetlands.',
+    caution: 'Do not confuse it with native South African planorbid snails or with medically important Biomphalaria species. The WRC guide reports that H. duryi may be unable to self-fertilise; do not assume a single snail will establish a breeding population.',
+    sourceUrl: 'https://www.wrc.org.za/wp-content/uploads/mdocs/TT-182-02.pdf',
+    references: ['https://www.wrc.org.za/wp-content/uploads/mdocs/TT-182-02.pdf', 'https://keys.lucidcentral.org/keys/v3/freshwater_molluscs/key/australian_freshwater_molluscs/Media/Html/entities/planorbella_duryi.htm'],
+    researchNotes: [
+      'South African WRC guide identifies H. duryi as a North American alien introduced to southern Africa via the aquarium industry.',
+      'WRC gives maximum shell dimensions of about 9 mm high × 22 mm diameter and notes orange/red soft parts in albino forms.',
+      'WRC says it is common in aquaria and ornamental ponds but rarely found in natural wetland systems.',
+      'WRC suggests inability to reproduce by self-fertilisation may explain limited establishment; avoid claiming self-fertilisation or guaranteed single-snail reproduction.',
+      'Species-level diet, exact aquarium parameters and full captive breeding protocol were not established in the sources reviewed. The LucidCentral Planorbella duryi page is a related but distinct taxonomic record and is not used as direct evidence for H. duryi care.'
+    ],
+    reviewedOn: '2026-12-20', batch: 53,
+    profile: {
+      identification: 'Planorbid (ramshorn-type) snail with a rounded, planispiral shell. The South African WRC guide describes a relatively high shell profile, reaching about 9 mm in height and 22 mm in diameter; albino forms may have orange-red soft parts.',
+      origin: 'North America. The South African Water Research Commission records it as introduced into southern Africa through the aquarium industry.',
+      habitat: 'Aquaria and ornamental ponds are common settings in southern Africa. The WRC guide reports it only rarely from natural wetland systems.',
+      aquariumRequirements: 'Use a stable, mature freshwater aquarium with algae and biofilm available and avoid abrupt changes in water quality. A species-specific numeric temperature, pH, hardness or minimum tank size was not established in the reviewed South African source; these values remain unverified rather than guessed.',
+      suitableTankmates: 'Peaceful fish and invertebrates that do not prey on snails. Verify compatibility individually; do not assume all community fish ignore small snails.',
+      incompatibleSpecies: 'Snail-eating fish, assassin snails and crustaceans that may attack or consume small gastropods.',
+      commonProblems: 'Misidentification with native ramshorn snails or Biomphalaria; population expectations based on other planorbids; and lack of verified species-specific water-parameter guidance. Avoid releasing surplus snails or aquarium water.',
+      communitySuitability: { verdict: 'Conditional', reason: 'Potentially suitable with peaceful non-predatory tankmates, but species-specific care information is limited and its introduced status means surplus animals must never be released.' },
+      reproduction: {
+        breedingConditions: 'The WRC guide suggests this species may be unable to reproduce by self-fertilisation. A confirmed captive breeding protocol and reliable mating requirements were not available in the sources reviewed.',
+        eggsOrYoung: 'Egg-laying details and clutch size were not established in the reviewed species-specific South African source. Do not copy clutch information from other ramshorn genera.',
+        parentalCare: 'No parental care information was verified in the sources reviewed.'
+      },
+      southAfricaStatus: 'The WRC freshwater invertebrate guide records H. duryi as an alien species introduced to southern Africa through the aquarium industry. It is common in aquaria and ornamental ponds but was reported rarely from natural wetlands in that guide. Current legal restrictions have not been checked.',
+      researchStatus: 'Research draft grounded in the South African Water Research Commission guide. Species-specific diet, breeding details, water parameters and current legal status remain outstanding.'
+    },
+    status: 'Research candidate — not verified for stocking advice'
+  },
+  {
+    id: 'anentome-helena', commonName: 'Assassin snail', scientificName: 'Anentome helena',
+    category: 'Snails and molluscs', subcategory: 'Freshwater snails', waterTypes: ['Freshwater'],
+    aliases: ['Bumblebee snail', 'Clea helena'],
+    summary: 'A Southeast Asian freshwater neogastropod kept in aquaria for its predatory feeding on other snails. Recent research describes it as a facultative predator rather than an obligate snail-only specialist.',
+    caution: 'Not a safe choice for an aquarium intended to maintain ornamental snails. Research on its life history remains limited, and the aquarium trade may contain multiple geographically structured lineages. Never release it or its eggs into natural waters.',
+    sourceUrl: 'https://www.frontiersin.org/journals/environmental-science/articles/10.3389/fenvs.2026.1771948/full',
+    references: ['https://www.frontiersin.org/journals/environmental-science/articles/10.3389/fenvs.2026.1771948/full', 'https://seer.ufu.br/index.php/biosciencejournal/article/view/62710'],
+    researchNotes: [
+      'Gentry et al. (2026), Frontiers in Environmental Science, reports that the trade taxon likely comprises multiple geographically structured lineages; traded lineage composition has not been directly assessed.',
+      'The 2026 study describes A. helena as a burrowing ambush predator of snails but also a facultative predator; experimental work found preferences for some other prey, including chironomid larvae.',
+      'A 2023 laboratory study found prey selection among several freshwater snail species; it should not be interpreted as a guarantee of aquarium pest control.',
+      'The 2026 review reports separate sexes. A peer-reviewed study described year-round egg laying under constant conditions around 20 °C and protein-rich diet, with clutches of 3–4 eggs; other daily clutch reports are hobby observations and may reflect multiple animals.',
+      'Reported hatch time is about 1–2 months, but the paper notes that life-history knowledge remains limited.',
+      'The 2026 paper documents a Singapore introduction event and warns about aquarium releases; US habitat models do not establish South African invasive status.'
+    ],
+    reviewedOn: '2026-12-20', batch: 53,
+    profile: {
+      identification: 'Small freshwater neogastropod with a distinctive yellow-and-dark-brown banded shell. The aquarium trade often calls it a bumblebee snail. The 2026 research notes that traded animals may represent multiple geographically structured lineages.',
+      origin: 'Southeast Asia. The 2026 review discusses geographically structured lineages associated with Malaysia, Sumatra, Thailand and Vietnam; exact lineage identity of aquarium-trade specimens is usually unknown.',
+      habitat: 'Freshwater systems in its native Southeast Asian range. Published information on fine-scale habitat preferences and long-term captive requirements remains limited.',
+      aquariumRequirements: 'Provide stable, clean freshwater, a substrate it can burrow into and adequate food. Published optimal temperature and water-chemistry ranges remain uncertain; the 2026 review reports hobbyist breeding temperatures around 18.3–26.6 °C and one experimental reproduction study at approximately 20 °C, not a definitive universal care range.',
+      suitableTankmates: 'Fish that ignore snails and are not small enough to be vulnerable to predation. Consider it only in a tank where predatory snail behaviour is acceptable and other inhabitants are not at risk.',
+      incompatibleSpecies: 'Ornamental snails intended to be retained, including nerites, ramshorns, trumpet snails and other gastropods. Do not assume shrimp, eggs or other small invertebrates are completely safe; the 2026 review reports facultative predation and variable prey observations.',
+      commonProblems: 'Buying it as a guaranteed pest-snail solution, underestimating its predatory behaviour, and introducing it to a display where other snails are valued. Its feeding ecology and reproductive ecology are not fully resolved.',
+      communitySuitability: { verdict: 'No', reason: 'Not suitable for a peaceful community intended to include ornamental snails. It is a predator and its prey range may be broader than snails alone.' },
+      reproduction: {
+        breedingConditions: 'Separate sexes. One peer-reviewed study summarised by Gentry et al. (2026) reported reproduction under stable conditions near 20 °C with a protein-rich diet. Optimal conditions are not established.',
+        eggsOrYoung: 'The 2026 review reports experimental clutches of 3–4 eggs and hatching in roughly 1–2 months. Larger or more frequent clutches are also reported by hobbyists, but those observations are not equally well verified.',
+        parentalCare: 'No parental care has been established in the sources reviewed. Newly hatched juveniles may remain hidden in substrate for weeks.'
+      },
+      southAfricaStatus: 'South African import, possession and invasive-species status have not been checked for this profile. The 2026 US study models possible establishment in parts of the United States; this is not evidence of establishment or legality in South Africa. Never release aquarium animals.',
+      researchStatus: 'Research draft based on a 2026 peer-reviewed Frontiers article and a 2023 predation study. Detailed species-level water parameters, captive lifespan, and South African legal status remain outstanding.'
+    },
+    status: 'Research candidate — not verified for stocking advice'
+  },
 ];
 
 // Supplier lookup Batch 14 (20 reviewed labels): 17 unflagged candidates added as batch 52; 3 flagged labels intentionally excluded.
