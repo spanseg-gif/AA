@@ -190,3 +190,19 @@ These ledgers must be generated from parsed source content and cross-checked; no
 **Reconciliation is not complete.** The repository-wide file inventory and key module inspection are complete for the paths listed above, but row-level matching of all supplier, research and existing profile records has not yet been completed. The material discrepancies in REC-002 and REC-003 must be resolved before claiming a reconciled unique-organism count.
 
 No live-app changes or deployments are made by this report. The work remains on `catalogue-rebuild` until reconciled data and acceptance tests are ready.
+
+## 13. Parsed source-to-candidate comparison (additional check)
+
+A line-level parse of the current `src/data/catalogue-research.ts` and the supplier difference register was completed after the initial inventory:
+
+- Candidate records parsed from object declarations: **637**.
+- Candidate records with a scientific-name field: **637**.
+- Parsed category distribution: **614 Fish**, **23 Snails and molluscs**, **0 Crustaceans**.
+- Distinct supplier scientific-name strings extracted from the difference register: **466**.
+- Exact scientific-name string matches between the supplier union and candidate records: **26**.
+
+This low exact-match count is **not** proof that only 26 supplier organisms exist in the candidate data. The supplier register contains older taxonomic combinations, genus-only labels, misspellings and other identity variants, while candidate records may use accepted names. It does, however, demonstrate that the two sources are not yet reconciled. A synonym-aware taxonomic crosswalk is required; do not force fuzzy matches into canonical identities.
+
+Examples of exact supplier labels not found as exact scientific-name strings in the candidate module include `Atyopsis moluccensis`, `Betta splendens`, `Clea helena`, `Corydoras aeneus`, `Danio margaritatus`, `Hyphessobrycon amandae`, `Paracheirodon innesi` and `Hypancistrus sp`. Each requires a deliberate match/alias/hold decision against the full candidate list and the verified research batches.
+
+The prior statement of 617 candidates is superseded by this parsed count of 637 object declarations on the inspected `main` source. The 637 count itself remains a raw candidate-record count, not a unique accepted-taxon count.
