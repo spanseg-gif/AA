@@ -591,3 +591,13 @@ Added a dedicated **Outstanding Work** navigation entry and Project Progress pag
 - `src/App.tsx` imports and renders Batch 002 beneath Batch 001 in Research Library; source URLs are retained as visible text in each card.
 - This transfer does not mean 50 complete approved care profiles exist. Several parameters, breeding details, taxonomy and South African legal/conservation status still require field-by-field verification.
 - Build/deployment for the final source commit and manual mobile/desktop verification remain outstanding until the exact Actions runs succeed and the preview is inspected.
+
+
+## Batch 002 deployment and source-review update — 20 December 2026
+
+- The Batch 002 dossier contains exactly 50 sequential records (01–50); the source file was checked programmatically after fixing its section separators.
+- The Research Library now imports Batch 002 under Batch 001 and renders the retained source URLs as clickable links.
+- Direct specialist species pages were opened for 22 entries; source-backed size, temperature, pH, hardness, tank footprint and breeding/compatibility notes were corrected where the page supplied them. Some pages could not be retrieved in this pass; those entries remain explicitly preliminary or held.
+- Build/type-check run `50610880175` and Pages deployment run `50610880185` succeeded for commit `93e6837f6040798660885656f1caf8c236d8bffb`.
+- Project Progress wording was subsequently updated in commit `24cb6a8dc9fb560778b6eed3426e93d5b70d408a`; verify that exact commit's Actions runs before calling the latest app revision deployed.
+- Manual mobile/desktop verification of all 50 records and the remaining species-by-species research are still outstanding. Batch 002 records are not completed/published care profiles.
