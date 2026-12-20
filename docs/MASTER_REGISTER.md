@@ -1,7 +1,7 @@
 # Aquarium Adventures — Master Product, Research, File and Delivery Register
 
-**Register version:** 2.0 — rebuilt from the beginning  
-**Date:** 18 December 2026  
+**Register version:** 2.1 — updated with 20 December 2026 decisions and implementation evidence  
+**Date:** 20 December 2026  
 **Repository:** spanseg-gif/AA  
 **Purpose:** This is the controlling register for the complete Aquarium Adventures product implemented in the GitHub `main` project. It defines what the product must contain, how it is organised, what research is required, where project files belong, and how completion is verified. Base44 is historical only and is not an active development target.
 
@@ -907,3 +907,38 @@ GitHub Actions workflow `Build and type-check` run #8 completed successfully for
 - Any future export/backup must be user-initiated, clearly explained and under the user's control. No silent transmission. Explain that clearing app/browser data, resetting/uninstalling or losing the device may permanently remove locally stored information; do not claim cloud recovery or cross-device sync.
 - Tank names and notes may contain personal information; treat them as private local content and do not expose them to other users or admins.
 - Beginner and advanced detail must coexist: simple explanation first, expandable technical detail for enthusiasts. Users choose how much to enter and how deeply to read.
+
+
+---
+
+## Register update — 20 December 2026 (Version 2.1)
+
+### Catalogue research field standard
+
+For each relevant fish and aquatic-organism research record, capture the following fields where evidence supports them:
+
+- **Reproduction:** breeding pattern; breeding conditions; eggs or young; parental care.
+- **Care and compatibility:** aquarium requirements; community suitability (**Yes / Conditional / No**) with a short reason; suitable tankmates; incompatible species; common problems.
+- Keep the content concise and practical. Use compact values (for example, `Water temperature: 24–27°C`). Where evidence is missing or uncertain, write **Not confirmed** or **Unknown** rather than estimating.
+- Compatibility must remain context-aware. A community-suitability label is a summary, not a universal guarantee; retain relevant tank-size, group-size, behaviour, water and life-stage qualifications.
+- These fields improve research records; their presence does not make a candidate a completed or approved care profile.
+
+### Batch 001 research update
+
+- Updated `research/catalogue/master-intake/batch-001-organism-information.md` with the reproduction and care/compatibility fields for all 20 intake records.
+- Batch 001 contains 14 identified fish, 3 fish identity-hold records and 3 invertebrate records. These remain preliminary research records; they are not 20 completed profiles.
+- The three unresolved fish identities remain on hold. Do not assign species-level care or compatibility advice to them until identity is established.
+
+### Fish-directory visibility defect and fix
+
+- User reported that none of the Batch 001 fish could be seen in the app.
+- Root cause: the Batch 001 intake file was separate from the fish-directory data sources and had not been mapped into the directory groups.
+- Added an explicit mapping for 17 Batch 001 fish research records (14 identified fish plus 3 identity holds) into their corresponding existing fish-directory groups. Cards are labelled as preliminary research and must not be treated as approved care profiles or stocking recommendations.
+- A source-formatting error was caught by the first build and corrected in a follow-up commit.
+- Current verified GitHub head for this update: `ce6a0d2aade4319cc355a07415f37a1b4955f3ca`.
+- GitHub Actions **Build and type-check** and **Deploy development preview to GitHub Pages** both completed successfully for that exact commit on 20 December 2026.
+- **Manual browser/mobile retest remains outstanding.** Automated build and deployment do not prove that the fish cards are visible and usable on the user's phone. Keep the defect open until the deployed directory is checked.
+
+### Version 2.1 status rule
+
+This register records requirements and evidence; it does not replace acceptance testing. Candidate visibility, profile approval, and public publication are separate states. Never describe the Batch 001 records as completed profiles.
