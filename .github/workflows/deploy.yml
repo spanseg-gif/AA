@@ -86,7 +86,7 @@ jobs:
         run: |
           set -euo pipefail
           SITE="https://spanseg-gif.github.io/AA/"
-          curl --fail --silent --show-error "\${SITE}deployment-meta.json" -o /tmp/aa-deployment-meta.json
+          curl --fail --silent --show-error "${SITE}deployment-meta.json" -o /tmp/aa-deployment-meta.json
           grep -Fq "\"commit\":\"$GITHUB_SHA\"" /tmp/aa-deployment-meta.json
           echo "Published deployment commit matches $GITHUB_SHA."
 
