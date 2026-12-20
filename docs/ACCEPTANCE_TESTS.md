@@ -27,7 +27,7 @@ A test is complete only when its actual result and evidence are recorded. A UI m
 | CAT-006 | Open one species through multiple directories | Same canonical species ID is used; no duplicate profile is created. | Not implemented |
 | CAT-007 | Search by common, scientific, synonym and spelling variant | Correct canonical species resolves, common name is primary, scientific name is supporting. | Not implemented |
 | CAT-008 | Review uncertain trade/supplier name | Identity remains unconfirmed until evidence and review support it. | Not implemented |
-| CAT-009 | Browse Batch 001 fish from Fresh Water through Fish category/subcategory; also search by common/scientific name | The 17 Batch 001 fish research records appear in their intended browse groups, remain labelled as preliminary research, open their information, and are not offered as approved profiles or My Aquarium stocking options. | FAIL — mapping constant is unused by browse rendering; DEF-020 OPEN |
+| CAT-009 | Browse Batch 001 fish from Fresh Water through Fish category/subcategory; also search by common/scientific name | The 17 Batch 001 fish research records appear in their intended browse groups, remain labelled as preliminary research, open their information, and are not offered as approved profiles or My Aquarium stocking options. | CODE PATH PRESENT + BUILD/DEPLOY SUCCESS on 998cfbce; MANUAL MOBILE/DESKTOP RETEST PENDING |
 
 ## C. Chemistry
 
@@ -204,3 +204,10 @@ For each execution record: date, commit SHA, environment/browser/device, steps, 
 ## 20 December 2026 — Batch 001 visibility retest requirement
 
 CAT-009 was added after source inspection found that the Batch 001 mapping constant is not consumed by the fish-directory rendering path. Do not pass this test based on the Research Library page or a successful build/deployment. Record actual mobile and desktop browse-path results.
+
+
+## 20 December 2026 — CAT-009 retest status
+
+Source inspection confirms the current Fresh Water fish-directory branch renders the Batch 001 mapped records as expandable preliminary-research cards and filters them by common/scientific-name search. Exact deployed head `998cfbce891dfcc8b4e21985fd06140e952a8e7d` passed build run `50608893074` and Pages deployment run `50608892988`.
+
+**CAT-009 is not passed.** Manually verify on the deployed preview that all 17 records appear in the intended browse groups, search correctly, expand, remain marked preliminary, and cannot be selected as approved My Aquarium stock. Record device/browser and evidence when tested.
