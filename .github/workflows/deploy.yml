@@ -79,6 +79,29 @@ jobs:
           test -s /tmp/aa-app.js
           echo "Live site HTML and application bundle are reachable."
 
+      - name: Verify research batch records are visible to the app parser
+        shell: bash
+        run: |
+          set -euo pipefail
+          node - <<'NODE'
+          const fs = require('node:fs');
+          const app = fs.readFileSync('src/App.tsx', 'utf8');
+          const batch001 = fs.readFileSync('research/catalogue/master-intake/batch-001-organism-information.md', 'utf8');
+          const batch002 = fs.readFileSync('research/catalogue/master-intake/batch-002-organism-information.md', 'utf8');
+          const sections = (markdown, splitPattern, headingPattern) => markdown
+            .split(splitPattern)
+            .map(section => section.match(headingPattern))
+            .filter(Boolean);
+          const batch001Records = sections(batch001, /(?=^## \\d{2}\\. )/m, /^## (\\d{2})\\. (.+?) — (.+)$/m);
+          const batch002Records = sections(batch002, /(?=^## \\d{2}\\. )/m, /^## (\\d{2})\\. (.+?) — \\*(.+?)\\*$/m);
+          if (batch001Records.length !== 20) throw new Error(`Expected 20 Batch 001 records, found ${batch001Records.length}`);
+          if (batch002Records.length !== 50) throw new Error(`Expected 50 Batch 002 records, found ${batch002Records.length}`);
+          if (!app.includes('.split(/(?=^## \\d{2}\\. )/m)') || !app.includes('section.match(/^## (\\d{2})\\. (.+?) — \\*(.+?)\\*$/m)')) {
+            throw new Error('Batch 002 application parser does not match the verified heading pattern.');
+          }
+          console.log(`Verified research parser inputs: Batch 001 = ${batch001Records.length}; Batch 002 = ${batch002Records.length}.`);
+          NODE
+
       - name: Verify licensed plant image URLs
         shell: bash
         run: |
