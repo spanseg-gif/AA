@@ -314,7 +314,55 @@ const learningSourceRecords: CanonicalCatalogueRecord[] = publicLearningSources.
   sourceRecord: source,
 }));
 
-const base44ImportedRecords = buildBase44ImportedRecords([...speciesRecords, ...researchRecords, ...plantRecords]);
+
+const AI_GENERATED_FISH_IMAGES: Record<string, { imageUrl: string; imageSourceUrl: string; imageCredit: string; imageLicense: string; generationId: string }> = {
+  'base44-6b26bf8976813ed4f3b05520': {
+    imageUrl: 'https://videocdn.pollo.ai/web-cdn/pollo/production/cmtsj9kcs0mfayjy56up43306/ori/cmxwgv5mi2mk8vjmth17m8uq6-0-0abe219236efe87a.png',
+    imageSourceUrl: 'https://pollo.ai/v/cmxwgv5md2mk7vjmtgocs4buz',
+    imageCredit: 'AI-generated illustration',
+    imageLicense: 'AI-generated; not a photograph',
+    generationId: 'cmxwgv5mi2mk8vjmth17m8uq6',
+  },
+  'base44-6b267c9b2162b5882c90d307': {
+    imageUrl: 'https://videocdn.pollo.ai/web-cdn/pollo/production/cmtsj9kcs0mfayjy56up43306/ori/cmxwgxvz12nrxbl44wkg6fx30-0-3ff6864f3c3b0758.png',
+    imageSourceUrl: 'https://pollo.ai/v/cmxwgxvyu2nrubl44jr20abhb',
+    imageCredit: 'AI-generated illustration',
+    imageLicense: 'AI-generated; not a photograph',
+    generationId: 'cmxwgxvz12nrxbl44wkg6fx30',
+  },
+  'base44-6b2671a719d46622c9672504': {
+    imageUrl: 'https://videocdn.pollo.ai/web-cdn/pollo/production/cmtsj9kcs0mfayjy56up43306/ori/cmxwgxvvw2nrrbl4471j969b5-0-1f77796dc1e9f419.png',
+    imageSourceUrl: 'https://pollo.ai/v/cmxwgxvvp2nrqbl44xl3x99xg',
+    imageCredit: 'AI-generated illustration',
+    imageLicense: 'AI-generated; not a photograph',
+    generationId: 'cmxwgxvvw2nrrbl4471j969b5',
+  },
+  'base44-6b267c13716430330d69780b': {
+    imageUrl: 'https://videocdn.pollo.ai/web-cdn/pollo/production/cmtsj9kcs0mfayjy56up43306/ori/cmxwgxvz52nrybl44gmkhvv6t-0-ffbc28bcd1cbf353.png',
+    imageSourceUrl: 'https://pollo.ai/v/cmxwgxvyy2nrwbl44wdryi1q7',
+    imageCredit: 'AI-generated illustration',
+    imageLicense: 'AI-generated; not a photograph',
+    generationId: 'cmxwgxvz52nrybl44gmkhvv6t',
+  },
+};
+const base44ImportedRecords = buildBase44ImportedRecords([...speciesRecords, ...researchRecords, ...plantRecords]).map(record => {
+  const image = AI_GENERATED_FISH_IMAGES[record.id];
+  if (!image) return record;
+  const { generationId, ...imageFields } = image;
+  return {
+    ...record,
+    ...imageFields,
+    sourceRecord: {
+      ...(record.sourceRecord && typeof record.sourceRecord === 'object' ? record.sourceRecord as Record<string, unknown> : {}),
+      aiImage: {
+        provider: 'Pollo AI',
+        generationId,
+        imageType: 'AI-generated illustration',
+        reviewStatus: 'generated — species visual verification pending',
+      },
+    },
+  };
+});
 
 /** Unified, deduplicated read model used by the app. */
 export const AQUARIUM_CATALOG: CanonicalCatalogueRecord[] = [
