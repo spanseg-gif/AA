@@ -204,7 +204,7 @@ function CandidateResearchCard({ candidate, compact = false, onOpen }: { candida
         ].map(([label, value]) => <div className="organism-requirement-row" key={label}><strong>{label}</strong><span>{value || 'Not yet verified — no confirmed species-specific information recorded.'}</span></div>)}
       </div></section>}
       {candidate.originalResearch && <details className="fish-dossier-details"><summary>Original research and care notes</summary><div className="candidate-original-research">{displayOriginalResearch(candidate.originalResearch)}</div></details>}
-      {candidate.researchNotes?.length > 0 && <details className="fish-dossier-details"><summary>Supporting research notes</summary><ul>{candidate.researchNotes.map((note, index) => <li key={index}>{note}</li>)}</ul></details>}
+      {(candidate.researchNotes?.length ?? 0) > 0 && <details className="fish-dossier-details"><summary>Supporting research notes</summary><ul>{candidate.researchNotes?.map((note, index) => <li key={index}>{note}</li>)}</ul></details>}
     </article>
   );
 }
