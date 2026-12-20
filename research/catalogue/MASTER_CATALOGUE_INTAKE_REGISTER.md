@@ -141,14 +141,14 @@ Classify each organism into environmental views only when suitability is support
 - [ ] Reconcile all recovered historic supplier names and codes.
 - [ ] Retain all earlier shrimp and invertebrate candidates.
 - [ ] Reconcile the historical 114 FishProfile names against an actual export/source list; do not infer missing names.
-- [ ] Compare all intake candidates against existing Base44 FishProfile and CatalogueEntry records when Base44 access is restored.
+- [ ] Reconcile all intake candidates against the actual GitHub `main` catalogue; do not treat historical Base44 records as active GitHub records.
 - [ ] Link duplicates and synonyms; do not create duplicate canonical profiles.
 - [ ] Assign each candidate a water type and organism group only after verification.
 - [ ] Research, review and publish only through the separate evidence and editorial workflow.
 
 ## Current limitation
 
-Base44 integration access is now active. A live query on 19 December 2026 returned 114 FishProfile records, all drafts. All 114 rows have now been reconciled in `research/catalogue/fish/verified-fishprofile-inventory-batch-01.md` through `research/catalogue/fish/verified-fishprofile-inventory-batch-06.md`. This closes the existing FishProfile stream only; the broader supplier/master intake remains open. This is a separate reconciliation stream from the 466 Aqua Marindo/QPS printed-name labels, AZOO supplier intake and recovered supplier candidates. Do not combine counts as unique species until duplicates, synonyms, morphs and unresolved trade labels are reconciled.
+Historical Base44 inventory note (19 December 2026; not part of active GitHub status): 114 FishProfile rows were reported, all drafts, and were reconciled in the six historical inventory notes. This does not establish that those records exist in GitHub. The active GitHub inventory and remaining work are recorded in `docs/GITHUB_MAIN_AUDIT_2026-12-20.md`.
 
 
 
@@ -166,7 +166,7 @@ The source-order intake streams now recorded are:
 
 **Important distinction:** source-label intake and CatalogueEntry candidate creation are not the same as completing 540 unique species dossiers. Some labels are synonyms, colour morphs, hybrids, genus-only trade labels or conservation/size flags. The raw source-row total and the number of unique canonical taxa must remain separate. No public FishProfile is approved merely because a CatalogueEntry candidate was created.
 
-**Remaining research:** complete full species dossiers for eligible canonical candidates (taxonomy, identification, care, breeding, health, compatibility, life cycle, conservation, South African legality/sourcing and licensed images); resolve the missing historic supplier-row names from an original export; and continue the wider freshwater, brackish, marine, plant and invertebrate research queues. Continue to add verified candidates immediately to Base44, linking aliases and duplicates rather than creating duplicate species.
+**Remaining research:** complete full species dossiers for eligible canonical candidates (taxonomy, identification, care, breeding, health, compatibility, life cycle, conservation, South African legality/sourcing and licensed images); resolve the missing historic supplier-row names from an original export; and continue the wider freshwater, brackish, marine, plant and invertebrate research queues. Continue to add verified candidates immediately to GitHub `main`, linking aliases and duplicates rather than creating duplicate species.
 
 
 ## Supplier lookup Batch 14 — 19 December 2026
@@ -760,3 +760,12 @@ The source-order intake streams now recorded are:
 - Duplicate *Acantopsis dialuzona* and *Yasuhikotakia modesta* records merged into canonical entries; duplicates marked excluded.
 - No new species CatalogueEntry records created; all 20 FishProfile records remain drafts.
 - Batch details and evidence references: `research/catalogue/supplier/verified-lookup-batch-35.md`.
+
+
+## GitHub-only reconciliation correction — 20 December 2026
+
+GitHub `main` is now the sole active project source for application code, catalogue records, research, documentation and releases. Base44 is historical only. Older batch notes in this register that say records were created in Base44 are historical workflow statements, not proof that the same records exist in GitHub. Count an item as present in the active project only after verifying it in the current GitHub source.
+
+The catalogue target is all identifiable items within the agreed Aquarium Adventures scope. The earlier figure of 540 is not a cap or stopping point. Keep raw supplier labels, research-candidate records, canonical taxa and completed dossiers as separate counts.
+
+See `docs/GITHUB_MAIN_AUDIT_2026-12-20.md` for the verified GitHub inventory: 637 candidate records (not 637 unique species), 340 plant research previews, seven fish previews, zero completed fish profiles and zero completed plant profiles. The source intake and full dossier enrichment process remain open.
