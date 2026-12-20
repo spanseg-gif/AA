@@ -287,6 +287,68 @@ if (siteUrl) {
       .map(img => img.currentSrc || img.src));
     const assigned = new Set(uniqueUrls);
     const matched = [...new Set(rendered)].filter(url => assigned.has(url));
+    // Reproduce a real narrow Android-sized viewport and capture the first screen.
+    const mobileContext = await browser.newContext({
+      viewport: { width: 390, height: 844 },
+      deviceScaleFactor: 2,
+      isMobile: true,
+      hasTouch: true,
+    });
+    const mobilePage = await mobileContext.newPage();
+    const mobileDiagnostics = {
+      viewport: { width: 390, height: 844 },
+      initialUrl: siteUrl + (siteUrl.includes('?') ? '&' : '?') + 'utm_source=chatgpt.com',
+      finalUrl: '',
+      title: '',
+      pageErrors: [],
+      consoleErrors: [],
+      failedRequests: [],
+      rootText: '',
+      rootHtml: '',
+      visibility: {},
+      screenshot: '/tmp/aa-mobile-home.png',
+    };
+    mobilePage.on('pageerror', error => mobileDiagnostics.pageErrors.push(error.message));
+    mobilePage.on('console', message => {
+      if (message.type() === 'error') mobileDiagnostics.consoleErrors.push(message.text());
+    });
+    mobilePage.on('requestfailed', request => mobileDiagnostics.failedRequests.push({
+      url: request.url(), error: request.failure()?.errorText || 'unknown',
+    }));
+    await mobilePage.goto(mobileDiagnostics.initialUrl, { waitUntil: 'networkidle', timeout: 60000 });
+    await mobilePage.waitForTimeout(2500);
+    mobileDiagnostics.finalUrl = mobilePage.url();
+    mobileDiagnostics.title = await mobilePage.title();
+    mobileDiagnostics.rootText = (await mobilePage.locator('#root').innerText().catch(() => '')).slice(0, 3000);
+    mobileDiagnostics.rootHtml = (await mobilePage.locator('#root').innerHTML().catch(() => '')).slice(0, 2500);
+    mobileDiagnostics.visibility = await mobilePage.evaluate(() => {
+      const selectors = ['#root', '.app-shell', '.topbar', '.main-content', '.welcome', '.home-world-grid', '.home-world-card'];
+      return Object.fromEntries(selectors.map(selector => {
+        const el = document.querySelector(selector);
+        if (!el) return [selector, { exists: false }];
+        const style = getComputedStyle(el);
+        const rect = el.getBoundingClientRect();
+        return [selector, {
+          exists: true, display: style.display, visibility: style.visibility, opacity: style.opacity,
+          width: Math.round(rect.width), height: Math.round(rect.height),
+          text: (el.innerText || '').slice(0, 250),
+        }];
+      }));
+    });
+    await mobilePage.screenshot({ path: mobileDiagnostics.screenshot, fullPage: true });
+    report.mobileBrowserDiagnostics = mobileDiagnostics;
+    const mobileHomeVisible = await mobilePage.locator('.home-world-card').count() >= 3
+      && await mobilePage.locator('.home-world-card').first().isVisible()
+      && /Freshwater|Fresh Water/i.test(mobileDiagnostics.rootText)
+      && /Marine/i.test(mobileDiagnostics.rootText)
+      && /Brackish/i.test(mobileDiagnostics.rootText);
+    report.mobileBrowserDiagnostics.homeVisible = mobileHomeVisible;
+    if (!mobileHomeVisible) failures.push('Mobile viewport did not render all three primary water-type home cards.');
+    if (mobileDiagnostics.pageErrors.length || mobileDiagnostics.failedRequests.length) {
+      failures.push('Mobile browser reported runtime errors or failed requests.');
+    }
+    await mobileContext.close();
+
     const categoryNavigation = [];
     for (const group of ['Puffers','Loaches','Cichlids']) {
       // Start each group from a clean app state so one failed navigation cannot
