@@ -92,3 +92,8 @@ Code/data audited at commit `f2f9e84dac8628640f89f97c1994f25220a7063a`. Subseque
 6. Verify each app change with build, route/data checks, and mobile/browser testing before calling it complete.
 
 **Completion statement:** The source-intake and candidate-population work is substantial but partial. The process of turning every catalogue item from a source link into a fully researched, reviewed information record is not complete.
+
+
+## Addendum — 20 December 2026 current-source recheck
+
+The audit snapshot above is based on code/data commit `f2f9e84dac8628640f89f97c1994f25220a7063a`. A later current-`main` inspection of `src/App.tsx` (blob `255984d82580c69700e878bfb800acb9cc10af76`) confirms the Batch 001 fish mapping is now consumed by the Fresh Water fish-directory rendering path, with searchable, expandable preliminary-research cards. Current head `998cfbce891dfcc8b4e21985fd06140e952a8e7d` passed build run `50608893074` and Pages deployment run `50608892988`. Manual mobile/desktop acceptance remains pending; the historical inventory and counts in this audit were not recalculated by this source-path check.
