@@ -134,6 +134,9 @@ export const CATALOGUE_DETAILED_PROFILES: Record<string, CatalogueDetailedProfil
     imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Corydoras-sterbai.jpg',
     imageCredit: 'Nicklas Iversen / akvaportalen.no',
     imageLicense: 'CC BY-SA 4.0',
+    imageStatus: 'cleared',
+    imageReviewedAt: '2026-12-20',
+    imageNotes: 'Commons source page and CC BY-SA 4.0 licence recorded; preserve photographer attribution and ShareAlike terms.',
     profile: {
       identification: "Sterbai's cory has pale spotting on a dark head. This pattern helps distinguish it from Brochis haraldschultzi, which has dark markings on a lighter head; B. haraldschultzi also has a more elongated snout.",
       origin: 'Bolivia and Brazil; the type specimen was collected from the Rio Guaporé.',
@@ -157,6 +160,9 @@ export const CATALOGUE_DETAILED_PROFILES: Record<string, CatalogueDetailedProfil
     imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Corydoras_trilineatus1.jpg',
     imageCredit: 'Soulkeeper',
     imageLicense: 'Public domain (author release)',
+    imageStatus: 'cleared',
+    imageReviewedAt: '2026-12-20',
+    imageNotes: 'Commons source page records the uploader's public-domain release; verify attribution statement is retained in the asset record.',
     profile: {
       identification: 'Three-lined cory with variable spotted or reticulated markings. It is often sold as the Julii cory. Pattern alone may not reliably separate it from Hoplisoma julii; collection locality and expert identification can be important.',
       origin: 'Amazon basin in Colombia, Peru and Brazil, and coastal river systems in Suriname.',
@@ -180,6 +186,9 @@ export const CATALOGUE_DETAILED_PROFILES: Record<string, CatalogueDetailedProfil
     imageSourceUrl: '',
     imageCredit: 'Not assigned',
     imageLicense: 'Not assigned — reuse licence not verified',
+    imageStatus: 'no_match_found',
+    imageReviewedAt: '2026-12-20',
+    imageNotes: 'A taxonomic paper and hobbyist photos were found, but no image with a verified reuse licence was assigned.',
     profile: {
       identification: 'Small Aspidoras armoured catfish. Seriously Fish identifies the aquarium-trade form as C125. The 2022 taxonomic revision treats Aspidoras spilotus as a synonym of A. raimundi.',
       origin: 'Northern and northeastern Brazil, including the Parnaíba basin and coastal drainages in Ceará; the 2022 revision reports a wider set of northeastern Brazilian basins.',
@@ -203,6 +212,9 @@ export const CATALOGUE_DETAILED_PROFILES: Record<string, CatalogueDetailedProfil
     imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:C.pygmaeus.jpg',
     imageCredit: 'AquaTuer',
     imageLicense: 'CC BY-SA 4.0',
+    imageStatus: 'cleared',
+    imageReviewedAt: '2026-12-20',
+    imageNotes: 'Commons source page and CC BY-SA 4.0 licence recorded; preserve photographer attribution and ShareAlike terms.',
     profile: {
       identification: 'Tiny corydoradine with a dark stripe running along the lateral line. It is often confused with Gastrodermus hastatus, which has a distinct dark diamond-shaped spot at the caudal peduncle.',
       origin: 'Apparently endemic to the Rio Madeira basin, Brazil.',
@@ -227,6 +239,9 @@ export const CATALOGUE_DETAILED_PROFILES: Record<string, CatalogueDetailedProfil
     imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Corydoras-adolfoi.jpg',
     imageCredit: 'Nicklas Iversen / akvaportalen.no',
     imageLicense: 'CC BY-SA 4.0',
+    imageStatus: 'cleared',
+    imageReviewedAt: '2026-12-20',
+    imageNotes: 'Commons source page and CC BY-SA 4.0 licence recorded; preserve photographer attribution and ShareAlike terms.',
     profile: {
       identification: "Adolfo's cory has a dark oblique bar across the back and a coloured patch near the dorsal fin, but colour alone cannot reliably separate it from similar Rio Negro species such as Hoplisoma duplicareum. Confirm identity using several characters and locality where possible.",
       origin: 'Apparently highly endemic to the upper Rio Negro near São Gabriel da Cachoeira, Amazonas, Brazil. Reports from the Rio Uaupés require confirmation.',
