@@ -1019,3 +1019,14 @@ The detailed current status remains in `docs/DEFECT_REGISTER.md`, `docs/ACCEPTAN
 ### Owner decision — Project Progress visibility (20 December 2026)
 
 The owner approved showing the Outstanding Work / Project Progress page in the current app preview while they are the only intended user. It is accessible from the project navigation and is not hidden behind sign-in. This is a temporary preview decision, not a security boundary: anyone with the app URL can view the page. Before wider sharing/public launch, add server-enforced admin-role access and test direct-route/API denial for non-admin users.
+
+
+## Research batch-size decision — Batch 002 (20 December 2026)
+
+The requested next information batch is **50 source entries**. The working sequence is labels 21–70 from the Aqua Marindo/QPS source comparison: master-intake Batch 02 (21–40), Batch 03 (41–60), and labels 61–70 from Batch 04. This scope is an interpretation of the existing repository sequence, not a claim that all 50 are unique accepted species.
+
+Use the websites already linked to each source entry, then cross-check with additional reliable taxonomic, scientific, specialist-care, conservation and South African regulatory sources where needed. Preserve the original source links. Keep unresolved identities, endangered/restricted taxa and oversized species visible as research records with clear holds; do not turn them into stocking recommendations. Reuse canonical records and aliases rather than creating duplicates.
+
+The seven-item file `research/catalogue/supplier/verified-lookup-batch-02.md` is a separate supplier quick-lookup series and is not the 50-item Batch 002 scope.
+
+**Progress:** The 50-entry scope has been reconciled. Website checks have begun. The in-app Research Library still displays Batch 001 only; Batch 002 transfer and full dossier review remain outstanding. Do not report Batch 002 as complete until the 50 records have been checked, added to the information list, and the app build/deployment and content display have been verified.
