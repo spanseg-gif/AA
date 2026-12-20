@@ -119,7 +119,7 @@ function CandidateSpeciesPhoto({ candidate }: { candidate: (typeof CATALOGUE_RES
       // Retailer product photographs are a secondary fallback for species
       // that do not have a suitable Commons image. Only accept a close title
       // match; never substitute a vaguely similar fish.
-      const normaliseName = (value: string) => value.toLowerCase().replace(/[_-]/g, ' ').replace(/[^a-z0-9 ]/g, ' ').replace(/\\s+/g, ' ').trim();
+      const normaliseName = (value: string) => value.toLowerCase().replace(/[_-]/g, ' ').replace(/[^a-z0-9 ]/g, ' ').replace(/\s+/g, ' ').trim();
       const wantedNames = [candidate.scientificName, candidate.commonName, ...(candidate.aliases || [])]
         .map(normaliseName).filter(value => value.length > 3);
       const titleMatches = (title: string) => wantedNames.some(name => normaliseName(title).includes(name));
