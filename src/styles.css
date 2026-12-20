@@ -785,3 +785,18 @@
 .candidate-research-photo { margin: 0.45rem 0 0.7rem; }
 .candidate-research-photo img { display: block; width: 100%; max-height: 180px; object-fit: contain; border-radius: 0.55rem; background: var(--surface-subtle, rgba(127,127,127,0.06)); }
 .candidate-research-photo small { display: block; margin-top: 0.25rem; }
+
+
+.candidate-photo-pending {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  min-height: 150px;
+  padding: 1rem;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #102c36, #1e4a50);
+  color: #d7e8e7;
+  text-align: center;
+  font-size: .82rem;
+}
+.candidate-research-photo img { display: block; width: 100%; max-height: 220px; object-fit: cover; border-radius: 12px; }
