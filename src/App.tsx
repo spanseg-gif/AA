@@ -252,22 +252,11 @@ const BATCH_002_SECTIONS: BatchResearchSection[] = batch002Markdown
   .filter((section): section is BatchResearchSection => section !== null);
 
 function renderBatch002Line(line: string, index: number) {
-  const clean = line.replace(/^- /, '').replace(/\*\*/g, '');
+  const clean = line.replace(/^- /, '').replace(/\*\*/g, '').replace(/\[([^\]]+)\]\(([^)]+)\)/g, '$1').replace(/https?:\/\/[^\s)]+/g, '').trim();
   const separator = clean.indexOf(':');
-  const label = separator > 0 ? clean.slice(0, separator + 1) : '';
-  const value = separator > 0 ? clean.slice(separator + 1) : clean;
-  const parts: any[] = [];
-  const linkPattern = /(https?:\/\/[^\s|]+)/g;
-  let last = 0;
-  let match: RegExpExecArray | null;
-  while ((match = linkPattern.exec(value)) !== null) {
-    parts.push(value.slice(last, match.index));
-    const url = match[1].replace(/[.,;]+$/, '');
-    parts.push(<a key={match.index} href={url} target="_blank" rel="noreferrer">{url}</a>);
-    last = match.index + match[0].length;
-  }
-  parts.push(value.slice(last));
-  return <p key={index}>{label && <strong>{label}</strong>}{parts}</p>;
+  return separator > 0
+    ? <p key={index}><strong>{clean.slice(0, separator + 1)}</strong>{clean.slice(separator + 1)}</p>
+    : <p key={index}>{clean}</p>;
 }
 
 function ResearchBatch002() {
