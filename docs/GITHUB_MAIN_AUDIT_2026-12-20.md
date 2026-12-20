@@ -3,7 +3,8 @@
 **Audit date:** 20 December 2026  
 **Repository:** `spanseg-gif/AA`  
 **Branch:** `main`  
-**Audited head:** `f2f9e84dac8628640f89f97c1994f25220a7063a`  
+**Code/data snapshot:** `f2f9e84dac8628640f89f97c1994f25220a7063a`  
+**Current main after documentation-only reconciliation commits:** `317a5ebded03d7467bf92545ee9c9df9b78ef8f6`  
 **Purpose:** Correct the project record after development and research updates continued to refer to Base44 after GitHub became the sole active target.
 
 ## 1. Controlling project rule
@@ -76,7 +77,7 @@ The earlier figure of 540 must not be used as a cap or completion target. The ta
 
 ## 6. Build and deployment verification
 
-Audited head commit: `f2f9e84dac8628640f89f97c1994f25220a7063a`.
+Code/data audited at commit `f2f9e84dac8628640f89f97c1994f25220a7063a`. Subsequent commits through `317a5ebded03d7467bf92545ee9c9df9b78ef8f6` update project documentation only; no application source files changed.
 
 - Build and type-check workflow: completed successfully (run 591).
 - GitHub Pages deployment workflow: completed successfully (run 566).
