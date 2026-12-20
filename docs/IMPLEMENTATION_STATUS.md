@@ -1,8 +1,8 @@
 # Aquarium Adventures — GitHub Implementation Status
 
-**Checkpoint:** 18 December 2026  
+**Checkpoint:** 20 December 2026 audit snapshot (historical implementation notes below retain their original dates)  
 **Branch:** `main`  
-**Scope:** Independent GitHub build only. This does not change or replace the existing Base44 app.
+**Scope:** GitHub `main` only. Base44 is historical and is not an active development, synchronisation, or verification target.
 
 ## Implemented in the repository
 
@@ -51,10 +51,10 @@ GitHub Actions run #8 completed successfully: dependency installation and `npm r
 
 ## Open requirements and dependencies
 - P-037: exact description of the separately requested page is still required; keep open.
-- Base44 audit: do not call Base44 tools until the user confirms credits have renewed or been added, as recorded in original v1.20.
-- Five original research batches: not yet reconciled.
-- Current Base44 record totals: historical figures only; require fresh audit.
-- Backend and migration decisions: pending Base44 audit and documented evaluation.
+- Base44 work is outside the active GitHub workflow; historical Base44 data is not evidence of GitHub completion.
+- All source batches remain in scope and must be reconciled against actual GitHub `main` records; there is no five-batch stopping limit.
+- Historical Base44 totals are not current GitHub counts; use `docs/GITHUB_MAIN_AUDIT_2026-12-20.md` for the active inventory.
+- Backend decision: pending evaluation of the GitHub architecture and approved requirements; no Base44 audit dependency.
 
 ## Completion rule
 A checkbox moves to verified only after implementation, execution of its acceptance tests, and retained evidence. Documentation and navigation shells are not proof of full feature completion.
@@ -546,3 +546,15 @@ Limitations and verification still required:
 - Added dynamic subcategory navigation for fish and snail/mollusc catalogue records so research groups not already listed in the static taxonomy can still be browsed. Directory counts and empty states now follow the visible, non-legal-hold records.
 - Legal/biosecurity-review records remain excluded from ordinary public discovery. Plants retain their separate legal-review filter and research-preview labels.
 - This is a code change, not proof of successful deployment. Build, browser/mobile interaction, all water-type routes, category counts, search, and tank-selection gating must pass before this checkpoint is marked verified.
+
+
+## 20 December 2026 — GitHub main audit and corrected baseline
+
+- GitHub `main` is the sole active source of truth. Older Base44 wording in historical entries is superseded and must not direct current work.
+- Current source inventory: 637 research-candidate records (614 Fish and 23 Snails/molluscs), 340 plant research-preview records across 17 batches, and seven unpublished fish preview records.
+- The 637 candidate IDs are unique record IDs, not unique species. They contain 284 distinct scientific-name strings, including repeated names and unresolved genus-level labels. Canonical identity/deduplication remains open.
+- 615 candidate records contain references, research notes and reviewed dates; 22 lack those research-trace fields; 12 lack an internal batch number.
+- Completed fish profiles: 0. Completed plant profiles: 0. Research candidates and previews are not completed profiles.
+- Plant and snail directory wiring changes are committed. The freshwater snail/mollusc directory currently has only two linked candidates; wider mollusc classification and research remain open.
+- Build/type-check and GitHub Pages deployment passed for audited head `f2f9e84dac8628640f89f97c1994f25220a7063a`. Browser/device verification remains outstanding.
+- Full inventory, count definitions and remaining work: `docs/GITHUB_MAIN_AUDIT_2026-12-20.md`.
