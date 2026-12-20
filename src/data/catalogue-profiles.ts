@@ -536,4 +536,149 @@ export const CATALOGUE_DETAILED_PROFILES: Record<string, CatalogueDetailedProfil
       "researchStatus": "Incremental detailed draft. Seriously Fish provides adult size, tank footprint, water, social and compatibility guidance. The assigned Commons image is a historical scientific illustration, not a live photograph."
     }
   },
+  "ctenopoma-acutirostre": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ctenopoma_acutirostre_1.JPG?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Ctenopoma_acutirostre_1.JPG",
+    "imageCredit": "Karelj",
+    "imageLicense": "Public domain (worldwide dedication)",
+    "imageStatus": "cleared",
+    "imageReviewedAt": "2026-12-20",
+    "imageNotes": "Commons file identifies Ctenopoma acutirostre; uploader explicitly released the photograph into the public domain worldwide.",
+    "profile": {
+      "identification": "Leopard bushfish, also sold as spotted climbing perch. A laterally compressed African labyrinth fish with a pointed snout and irregular dark leopard-like spots. It uses camouflage and slow stalking to ambush prey; it is not a South American leaf fish.",
+      "origin": "Middle Congo River basin in the Republic of the Congo, Democratic Republic of the Congo and Central African Republic, from Malebo Pool upstream to Boyoma Falls and associated tributaries.",
+      "habitat": "Freshwater rivers and tributaries in the Congo basin, where it shelters among vegetation, submerged debris and cover. It is an ambush predator that mimics leaves and other debris.",
+      "aquariumRequirements": "A mature aquarium with a base around 120 × 30 cm or larger for an adult. Provide dim lighting, surface vegetation, submerged cover, driftwood roots and branches, and leaf litter. Maintain 20–28 °C, pH 5.5–7.5 and 2–12 dGH. As a labyrinth fish it breathes air; a secure cover with a warm, humid air space above the water is important, especially if breeding.",
+      "suitableTankmates": "Robust fish too large to be swallowed and that tolerate the same water conditions. Choose tankmates carefully; the leopard bushfish may coexist with suitable medium-to-large fish but is not a safe companion for tiny fish.",
+      "incompatibleSpecies": "Small tetras, small rasboras, shrimp and other animals that can be swallowed; aggressive fish that prevent it from feeding; and delicate long-finned fish that cannot avoid an ambush predator.",
+      "commonProblems": "Feeding with inappropriate mammal or bird meat, offering feeder fish that may carry parasites, lack of hiding places, and a poorly sealed cover. It may be shy and nocturnal, and can live for many years.",
+      "communitySuitability": {
+        "verdict": "Conditional",
+        "reason": "Can live with robust fish that are too large to be prey, but it is an obligate predator and will consume small fish and invertebrates."
+      },
+      "reproduction": {
+        "breedingConditions": "Captive spawning is reported but uncommon. A large breeding aquarium with abundant floating plants and a tightly fitting cover is needed; a group of juveniles may allow a compatible pair to form naturally.",
+        "eggsOrYoung": "The pair releases floating eggs that settle among surface vegetation. Eggs are reported to hatch after about 48 hours; fry become free-swimming soon after and initially require infusoria.",
+        "parentalCare": "Adults show no parental care and should be removed after spawning. Fry survival can be low, and the labyrinth organ requires warm, humid air above the water."
+      },
+      "southAfricaStatus": "South African import, possession and invasive-species status has not been verified for this profile. Check current requirements before acquisition or import.",
+      "researchStatus": "Incremental detailed draft. Seriously Fish supports identification, range, aquarium size, water conditions, predatory diet and breeding. Image rights are cleared via a worldwide public-domain dedication."
+    }
+  },
+  "danio-erythromicron": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/D.erythromicron_crop.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:D.erythromicron_crop.jpg",
+    "imageCredit": "Cantospira",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageStatus": "cleared",
+    "imageReviewedAt": "2026-12-20",
+    "imageNotes": "Commons file page identifies multiple male and female Danio erythromicron; uploader's CC BY-SA 4.0 licence verified. Attribution and ShareAlike conditions apply.",
+    "profile": {
+      "identification": "Emerald dwarf danio, formerly placed in Microrasbora and also marketed as emerald dwarf rasbora or cross-banded dwarf rasbora. A miniature danionin with iridescent blue vertical bars and reddish fin colouration. Do not confuse it with Danio margaritatus; hybridisation has been suspected in trade.",
+      "origin": "Known from Lake Inle and its surrounding watershed in Shan State, eastern Myanmar, with records extending towards Loi Kaw in neighbouring Kayah State.",
+      "habitat": "Clear, shallow Lake Inle water with a fertile loamy substrate and dense marginal vegetation. It is commonly collected around grasses, reeds and floating plant-root mats. The lake is neutral to slightly alkaline, not a peat-swamp blackwater habitat.",
+      "aquariumRequirements": "Use a mature, heavily planted aquarium with a dark substrate and broken sightlines to reduce skittishness. A base of at least 60 × 30 cm is recommended. Use gentle filtration and avoid adding tannin-rich leaf litter or driftwood that acidifies the water. Seriously Fish reports 20–24 °C, pH 7.0–8.0 and 12–20 dGH. Keep a large shoal, ideally around 20 or more, so sparring between males is spread across the group.",
+      "suitableTankmates": "Small, peaceful fish from Lake Inle or nearby Myanmar waters with matching neutral-to-alkaline conditions, such as suitable Danio choprae or Microdevario. Select calm species that will not outcompete this timid fish for food.",
+      "incompatibleSpecies": "Danio margaritatus is not recommended because hybridisation may occur. Avoid larger or boisterous fish that intimidate it, outcompete it for food, or require acidic water.",
+      "commonProblems": "Poor acclimatisation of newly imported fish, skittishness in open aquaria, male sparring and fin-nipping in undersized groups, and keeping it in acidic blackwater conditions. It is a shoaling fish rather than a tight schooling fish.",
+      "communitySuitability": {
+        "verdict": "Conditional",
+        "reason": "Peaceful with similarly sized, calm fish from compatible neutral-to-alkaline water, but it needs a large group and should not be mixed with D. margaritatus due to possible hybridisation."
+      },
+      "reproduction": {
+        "breedingConditions": "An egg-scattering spawner. Condition the adult group with small live and frozen foods, then use a mature, densely planted spawning container with fine-leaved plants or spawning mops.",
+        "eggsOrYoung": "A typical spawning event may deposit around 30 mildly adhesive eggs. Incubation is usually about 72 hours, with fry becoming free-swimming a few days later.",
+        "parentalCare": "No parental care. Adults eat eggs and should be removed after spawning. Newly hatched fry need microscopic foods before they can accept Artemia nauplii or microworms."
+      },
+      "southAfricaStatus": "South African import, possession and invasive-species status has not been verified for this profile. Check current requirements before acquisition or import.",
+      "researchStatus": "Incremental detailed draft. Seriously Fish supports the current Danio placement, Lake Inle distribution, water parameters, group size and breeding notes. Preserve the distinction from D. margaritatus and avoid acidic-water advice."
+    }
+  },
+  "pseudetroplus-maculatus": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Etroplus_Maculatus.JPG?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Etroplus_Maculatus.JPG",
+    "imageCredit": "Raghu.kuttan",
+    "imageLicense": "Public domain (worldwide dedication)",
+    "imageStatus": "cleared",
+    "imageReviewedAt": "2026-12-20",
+    "imageNotes": "Commons file identifies Etroplus maculatus, the former combination of Pseudetroplus maculatus; uploader explicitly released the photograph into the public domain worldwide.",
+    "profile": {
+      "identification": "Orange chromide, a small South Asian cichlid with a laterally compressed body and one to three dark blotches above the midbody. It is now accepted as Pseudetroplus maculatus; older sources and image repositories may label it Etroplus maculatus.",
+      "origin": "Native to peninsular India and Sri Lanka, with records along India's western coast and the western and northwestern parts of Sri Lanka.",
+      "habitat": "Euryhaline fish found mainly in brackish estuaries, coastal lagoons and lower river reaches, but it also occurs in freshwater. It tolerates a range of salinities but not acidic conditions.",
+      "aquariumRequirements": "A large, stable aquarium with a base around 120 × 60 cm for a group of at least eight. It can be kept in freshwater or brackish water provided conditions remain neutral to alkaline. Seriously Fish reports 20–28 °C, pH 7.0–8.5 and 10–20 dGH. Use clean, well-filtered water, sandy substrate, rocks and driftwood for structure, and regular water changes; it is intolerant of accumulated organic pollutants.",
+      "suitableTankmates": "Peaceful, robust fish that tolerate hard, neutral-to-alkaline freshwater or brackish conditions. In freshwater, suitable gregarious Danio, Devario or Rasbora can act as dither fish; in brackish water, choose salt-tolerant species with compatible adult size.",
+      "incompatibleSpecies": "Aggressive territorial fish, most small delicate species during breeding, and fish requiring soft acidic water. Avoid other territorial cichlids unless the aquarium is very large.",
+      "commonProblems": "Keeping it in acidic soft water, undersized aquaria, groups that are too small, poor water quality and breeding aggression. Trade strains sold as red or yellow chromides may lack the dark markings of wild fish.",
+      "communitySuitability": {
+        "verdict": "Conditional",
+        "reason": "Relatively peaceful outside breeding, but needs a large group and hard neutral-to-alkaline water; breeding pairs become territorial and may prey on fry."
+      },
+      "reproduction": {
+        "breedingConditions": "Biparental substrate spawner. Buy a group and allow pairs to form naturally. A pair selects a rock or other firm surface, defends the site and lays eggs attached by short filaments.",
+        "eggsOrYoung": "Incubation is approximately two days at around 27 °C, with fry becoming free-swimming after another two to three days. The adults excavate nursery pits and move newly hatched fry between them.",
+        "parentalCare": "Both parents guard the territory, fan and mouth the eggs to keep them clean, and provide extended care to the fry. Parents may defend young until they are nearly adult-sized."
+      },
+      "southAfricaStatus": "South African import, possession and invasive-species status has not been verified for this profile. Check current requirements before acquisition or import.",
+      "researchStatus": "Incremental detailed draft. Seriously Fish supports current taxonomy, euryhaline habitat, 120 × 60 cm footprint, group size and biparental breeding. FishBase supports 9.5 cm TL and a broad brackish/freshwater ecology. The assigned Commons photograph uses the older Etroplus combination."
+    }
+  },
+  "macrognathus-siamensis": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/UF-237526-Macrognathus-siamensis-IMG_4718_USE.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:UF-237526-Macrognathus-siamensis-IMG_4718_USE.jpg",
+    "imageCredit": "Florida Museum",
+    "imageLicense": "CC BY 4.0",
+    "imageStatus": "cleared",
+    "imageReviewedAt": "2026-12-20",
+    "imageNotes": "Commons file page identifies Macrognathus siamensis collected in Thailand from Florida Museum collection UF 237526; CC BY 4.0 verified.",
+    "profile": {
+      "identification": "Peacock eel, also called peacock spiny eel or spot-finned spiny eel. It is not a true eel but a spiny eel in Mastacembelidae. The elongated brown body has a pale stripe and several eye-like spots along the rear dorsal-fin base.",
+      "origin": "Mainland Southeast Asia, including the Mekong and other regional river systems. It occurs in slow-moving and still freshwater habitats.",
+      "habitat": "Slow rivers, swamps, canals, ponds and flooded areas with soft sand, mud or silt. It is mostly nocturnal and often buries itself in substrate during daylight.",
+      "aquariumRequirements": "Use a long aquarium of around 100–120 cm and approximately 180–200 L or larger for an adult; larger is preferable because it can approach 30 cm total length. Provide a soft sand bed for burrowing, several caves and roots, dim lighting, good filtration and a tightly fitting escape-proof lid. Commonly reported water guidance is 22–28 °C, pH 6.5–7.5 and about 5–15 dGH. Keep water clean and avoid sharp gravel that can damage the skin.",
+      "suitableTankmates": "Peaceful medium-to-large fish too large to be swallowed and that do not compete aggressively for hiding places or food. It can coexist with similarly sized spiny eels where there is ample space and shelter.",
+      "incompatibleSpecies": "Small fish and shrimp that may be eaten, aggressive predators, and tankmates that harass it when it is resting or feeding. Do not assume it is safe with tiny community fish.",
+      "commonProblems": "Escape through small lid gaps, skin damage from coarse substrate, stress from inadequate hiding places, difficulty acclimatising newly imported fish and refusal of prepared foods. It may feed mainly after lights-out.",
+      "communitySuitability": {
+        "verdict": "Conditional",
+        "reason": "Generally peaceful towards fish too large to swallow, but it is a nocturnal carnivore and will prey on smaller fish and invertebrates; only suitable in a large, carefully planned community."
+      },
+      "reproduction": {
+        "breedingConditions": "Reliable captive breeding has not been established in the sources reviewed. Natural spawning is associated with seasonal wet-season conditions and flooded habitats, but this is not a verified aquarium protocol.",
+        "eggsOrYoung": "No dependable captive clutch size, incubation period or fry-rearing schedule was confirmed.",
+        "parentalCare": "Captive parental-care details remain unverified. Do not infer a routine breeding method from other spiny eel species."
+      },
+      "southAfricaStatus": "South African import, possession and invasive-species status has not been verified for this profile. Check current requirements before acquisition or import.",
+      "researchStatus": "Incremental detailed draft. FishBase and specialist aquarium references support the Southeast Asian range, carnivorous diet and burrowing habit. Aquarium size and water values vary between sources; the profile uses conservative adult-oriented guidance and keeps captive breeding unconfirmed."
+    }
+  },
+  "pangio-myersi": {
+    "imageUrl": "",
+    "imageSourceUrl": "",
+    "imageCredit": "Not assigned",
+    "imageLicense": "Not assigned — reuse licence not verified",
+    "imageStatus": "no_match_found",
+    "imageReviewedAt": "2026-12-20",
+    "imageNotes": "Search results returned Pangio kuhlii and retailer photos, but no clearly identified Pangio myersi image with verified reuse rights. Do not substitute a related species.",
+    "profile": {
+      "identification": "Giant kuhli loach, also known as Myer's loach. A barred cobitid with an orange body and usually 8–11 very broad, regular dark bars. A dark submarginal bar or row of spots on the caudal fin helps distinguish it from P. kuhlii and P. semicincta, which have a dark caudal-base blotch only.",
+      "origin": "Native to the lower Mekong basin in Laos, Cambodia and Thailand. The type locality is Nong Khor in southeastern Thailand.",
+      "habitat": "Shallow, slow-moving forest streams, swamps, oxbows and backwaters. Some populations inhabit blackwater peat-swamp habitats with very soft, acidic water and deep leaf litter; others occur in clearer water.",
+      "aquariumRequirements": "A mature aquarium with a base of at least 60 × 30 cm for a group. Use soft, fine sand because the fish buries itself; add roots, branches, leaf litter and shaded refuges. Gentle filtration and low flow are preferred. Fit a tight lid and guard filter intakes. Seriously Fish reports 21–26 °C, pH 3.5–7.0 and 0–8 dGH.",
+      "suitableTankmates": "Small, peaceful fish from similar soft-water habitats, such as Boraras, Sundadanio, small Rasbora, Trichopsis and Sphaerichthys. Keep a group of at least five or six.",
+      "incompatibleSpecies": "Large predatory fish, aggressive bottom-dwellers and boisterous fish that prevent it from feeding or resting. It may eat eggs or fry, so do not assume it is safe in a breeding tank.",
+      "commonProblems": "Coarse substrate that damages the fish or prevents burrowing, strong current, insufficient group size, uncovered tanks and small specimens entering filter intakes. It may be confused with other barred Pangio species.",
+      "communitySuitability": {
+        "verdict": "Yes",
+        "reason": "A peaceful social loach for calm, small-fish communities with similar water requirements, provided it is kept in a group and has fine sand, leaf litter and secure cover."
+      },
+      "reproduction": {
+        "breedingConditions": "Captive reproduction is unrecorded in the specialist species profile. No verified breeding protocol should be supplied.",
+        "eggsOrYoung": "Captive egg number, incubation and fry requirements remain unknown.",
+        "parentalCare": "No verified parental-care information is available; do not infer a method from related Pangio species."
+      },
+      "southAfricaStatus": "South African import, possession and invasive-species status has not been verified for this profile. Check current requirements before acquisition or import.",
+      "researchStatus": "Incremental detailed draft. Seriously Fish supports size, lower Mekong distribution, habitat, water values, group size and compatibility. No image with verified reuse rights was found; Pangio kuhlii images must not be substituted."
+    }
+  },
 };
