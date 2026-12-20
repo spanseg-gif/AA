@@ -259,7 +259,7 @@ export const CATALOGUE_DETAILED_PROFILES: Record<string, CatalogueDetailedProfil
       southAfricaStatus: 'South African import, possession and invasive-species status has not been checked for this profile.',
       researchStatus: 'Existing research candidate enriched in place; stable ID retained. A CC BY-SA 4.0 image is assigned. Independent corroboration, aquarium-size guidance and South African legal review remain outstanding.'
     }
-  },,
+  },
 
   'peckoltia-compta': {
     imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Peckoltia_compta_L134.jpg?width=900',
