@@ -95,3 +95,8 @@ Source URLs and evidence notes may remain in internal research data for traceabi
 ## Latest implementation check
 
 The 114-row inventory has been confirmed in the six existing reconciliation files on `main`. The first 12 fish drafts are also committed separately (7 original preview profiles and 5 enriched candidate records). GitHub Actions **Build and type-check** passed for the candidate-profile and photo display changes on commit `daa3880`. The corresponding development-preview build and artifact upload passed, but the deploy step was cancelled when a newer commit arrived. The subsequent image-URL-only commit has no separate workflow run recorded yet, so the live preview is not confirmed.
+
+
+## Addendum — 20 December 2026 plant image work
+
+Batch 1 contains 20 freshwater plant research previews. Individual image sources, credits and reuse terms have now been recorded for 18/20 entries; two remain without a cleared species-matched image (`Cryptocoryne parva` and `Staurogyne repens`). The plant directory now renders available photos with attribution and a licence label. These are not completed plant profiles, and legal/regulatory review remains pending. Latest app build/deployment verification must be checked against the commit that contains this change; the earlier deployment result does not verify this update.

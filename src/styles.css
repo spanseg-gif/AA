@@ -848,3 +848,12 @@
 @media (max-width: 640px) {
   .organism-requirement-row { grid-template-columns: 1fr; gap: 4px; padding: 10px; }
 }
+
+
+/* Plant catalogue image and attribution */
+.plant-catalogue-photo{margin:2px 0 6px;display:flex;flex-direction:column;gap:5px}
+.plant-catalogue-photo img{display:block;width:100%;height:190px;object-fit:cover;border-radius:10px;background:#eef3f1}
+.plant-catalogue-photo figcaption{font-size:10px;line-height:1.45;color:#607276}
+.plant-catalogue-photo figcaption a{display:inline;margin:0;padding:0;color:#286b68;text-decoration:underline;font-weight:700}
+.plant-photo-pending{min-height:64px;display:flex;align-items:center;justify-content:center;padding:12px;border:1px dashed #b8c8c6;border-radius:10px;background:#f7faf9;color:#687b7a;font-size:11px;text-align:center}
+@media(max-width:640px){.plant-catalogue-photo img{height:170px}}

@@ -755,6 +755,7 @@ function App() {
                              ) : (
                                <article className="candidate-research-card organism-directory-card" key={plant.id}>
                                  <span className="candidate-status">RESEARCH PREVIEW · NOT A COMPLETED PROFILE</span>
+                                 {plant.imageUrl ? <figure className="plant-catalogue-photo"><img src={plant.imageUrl} alt={`${plant.commonName} (${plant.scientificName})`} loading="lazy" /><figcaption>Photo: {plant.imageCredit}. {plant.imageLicenseUrl ? <a href={plant.imageLicenseUrl} target="_blank" rel="noreferrer">{plant.imageLicense}</a> : plant.imageLicense}{plant.imageNote ? ` · ${plant.imageNote}` : ''}</figcaption></figure> : <div className="plant-photo-pending">Species-specific photo not yet cleared for reuse.</div>}
                                  <h3>{plant.commonName}</h3><em>{plant.scientificName}</em>
                                  <p>{plant.summary}</p>
                                  <small><b>Growth form:</b> {plant.care.growthForm} · <b>Placement:</b> {plant.care.placement}</small>
