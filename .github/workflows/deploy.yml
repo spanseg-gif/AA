@@ -121,6 +121,14 @@ jobs:
           restore-keys: |
             aa-plant-inventory-
 
+      - name: Seed baseline if no successful-run cache exists
+        shell: bash
+        run: |
+          if [ ! -f /tmp/aa-verification-baseline.json ]; then
+            cp verification/plant-inventory-baseline.json /tmp/aa-verification-baseline.json
+            echo "Using checked-in source inventory as the initial baseline; this is not represented as a prior live deployment."
+          fi
+
       - name: Install browser verification
         run: |
           npm install --no-save --no-package-lock playwright@1.56.1
