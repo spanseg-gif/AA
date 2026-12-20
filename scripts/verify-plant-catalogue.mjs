@@ -11,7 +11,7 @@ const js = ts.transpileModule(source, {
 const sandbox = { exports: {} };
 vm.runInNewContext(js, sandbox, { timeout: 10000 });
 const batches = Object.entries(sandbox.exports)
-  .filter(([name, value]) => /^FRESHWATER_PLANT_BATCH_\\d+$/.test(name) && Array.isArray(value))
+  .filter(([name, value]) => /^FRESHWATER_PLANT_BATCH_\d+$/.test(name) && Array.isArray(value))
   .sort(([a], [b]) => a.localeCompare(b));
 if (!batches.length) throw new Error('No freshwater plant catalogue batches were exported.');
 
