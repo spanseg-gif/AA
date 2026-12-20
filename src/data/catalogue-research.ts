@@ -1,3 +1,6 @@
+import type { FishDetailedProfile } from './fish-preview';
+import { CATALOGUE_DETAILED_PROFILES } from './catalogue-profiles';
+
 export type CatalogueResearchCandidate = {
   id: string;
   commonName: string;
@@ -13,6 +16,11 @@ export type CatalogueResearchCandidate = {
   researchNotes?: string[];
   reviewedOn?: string;
   waterTypes?: ('Freshwater' | 'Brackish' | 'Marine')[];
+  imageUrl?: string;
+  imageSourceUrl?: string;
+  imageCredit?: string;
+  imageLicense?: string;
+  profile?: FishDetailedProfile;
   status: 'Research candidate — not verified for stocking advice';
 };
 
@@ -20,7 +28,7 @@ export type CatalogueResearchCandidate = {
  * These are deliberately separate from complete species profiles.
  * Never use these records for compatibility verdicts or stocking advice.
  */
-export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = [
+const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   { id: 'apteronotus-albifrons', commonName: "Black ghost knifefish", scientificName: 'Apteronotus albifrons', category: 'Fish', subcategory: 'Other freshwater fish', summary: "Weakly electric South American freshwater knifefish from the upper half of the continent, recorded from Colombia, Venezuela, the Guianas, Peru, Bolivia, Brazil and Paraguay. It inhabits swiftly flowing streams and rivers over sand and uses a weak electric field to navigate, find prey and communicate.", caution: "Can reach about 50 cm total length and requires a very large aquarium: Seriously Fish cites a minimum adult footprint around 180 × 60 cm. It is nocturnal, has poor eyesight and needs dim light, cover, a sandy substrate, efficient filtration and excellent water quality. It may eat small fish.", sourceUrl: "https://www.seriouslyfish.com/species/apteronotus-albifrons", references: ["https://www.seriouslyfish.com/species/apteronotus-albifrons"], researchNotes: ["Freshwater; upper South America from Colombia to Paraguay.","Maximum 50 cm TL; adult base about 180 × 60 cm; 23–28 °C, pH 6–8, hardness 5–10 dGH.","Swiftly flowing streams/rivers over sand; also flooded forests in wet season.","Weak electric organ discharge used for navigation, prey detection and communication; not dangerous to humans.","Nocturnal, timid, poor eyesight; dim light, shelter, soft sand and clean oxygenated water."], reviewedOn: '2026-12-19', batch: 4, status: 'Research candidate — not verified for stocking advice' },
   { id: 'astronotus-ocellatus', commonName: "Oscar", scientificName: 'Astronotus ocellatus', category: 'Fish', subcategory: 'Cichlids', summary: "Oscar, a large South American freshwater cichlid from slow-moving or still forest waters, especially silt-laden whitewater habitats with submerged roots and marginal vegetation. It is long-lived, intelligent and predatory; most aquarium strains are commercially bred.", caution: "Can reach about 35 cm standard length and live 10–20 years. Seriously Fish recommends a minimum base around 150 × 60 cm for one adult, with more space for pairs/groups. Not suitable for ordinary community tanks or small tankmates. Oscars are frequently surrendered when they outgrow tanks; plan for adult size and long-term care before purchase.", sourceUrl: "https://www.seriouslyfish.com/species/astronotus-ocellatus", references: ["https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/oscar/","https://www.seriouslyfish.com/species/astronotus-ocellatus"], researchNotes: ["Freshwater; Amazon region and adjacent northern South American river systems.","Maximum about 350 mm SL; 150 × 60 cm base for one adult; larger for pairs/groups.","Typical lifespan 10–20 years; long-term commitment.","Predatory omnivore; quality cichlid pellets plus varied live/frozen foods. Avoid mammal/avian meat and feeder fish.","Pair forms; both parents guard eggs and fry. A female may lay up to 2,000 eggs."], reviewedOn: '2026-12-19', batch: 4, status: 'Research candidate — not verified for stocking advice' },
   { id: 'aulonocara-stuartgranti', commonName: "Grant's peacock", scientificName: 'Aulonocara stuartgranti', category: 'Fish', subcategory: 'Cichlids', summary: "Grant's peacock, a freshwater cichlid endemic to Lake Malawi and widely distributed along both shorelines. It inhabits intermediate zones where rocky shores meet open sand; males vary strongly in colour by locality.", caution: "Can reach about 13 cm standard length and needs a base around 120 × 45 cm. Males are territorial and aggressive toward similarly coloured fish; keep one male with 4–6 females unless the aquarium is very large. Other Aulonocara species can hybridise, and locality forms may prove to be distinct species. Preserve locality labels.", sourceUrl: "https://www.seriouslyfish.com/species/aulonocara-stuartgranti/", references: ["https://www.seriouslyfish.com/species/aulonocara-stuartgranti/"], researchNotes: ["Freshwater; endemic to Lake Malawi; many locality populations.","Maximum 130 mm SL; base 120 × 45 cm; 23–29 °C, pH 7.5–9.0, hardness 10–25 dGH.","Intermediate habitat of rocky shores and sandy expanses with scattered rocks.","Maternal mouthbrooder; one male with 4–6 females recommended.","Males aggressive to similar colour patterns; avoid mixing Aulonocara species due hybridisation.","Locality forms vary from blue-dominant north to yellow-dominant south; some taxonomic questions remain."], reviewedOn: '2026-12-19', batch: 4, status: 'Research candidate — not verified for stocking advice' },
@@ -792,3 +800,10 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = [
 // Batch 13 inventory: 20 additional research-only supplier candidates.
 // Batch 14 inventory: South African marine-snail discovery candidates from a 2015 hobbyist thread; identities and suitability remain unverified.
 // Batch 15 inventory: 20 cross-category candidates covering brackish fish, marine shrimp and freshwater crayfish; crayfish carry South African legal/biosecurity holds.
+
+
+// Enrich candidate records by stable ID; source URLs remain internal evidence only.
+export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATALOGUE_RESEARCH_CANDIDATES_BASE.map(candidate => ({
+  ...candidate,
+  ...(CATALOGUE_DETAILED_PROFILES[candidate.id] || {}),
+}));
