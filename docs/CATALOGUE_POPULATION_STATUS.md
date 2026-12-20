@@ -60,4 +60,4 @@ Source URLs and evidence notes may remain in internal research data for traceabi
 
 ## Latest implementation check
 
-The first 12 research drafts are committed on `main`. GitHub Actions **Build and type-check** passed for the current candidate-profile and photo display changes. The development preview deployment is completing its post-build steps; verify the live preview after the deployment run finishes.
+The first 12 research drafts are committed on `main`. GitHub Actions **Build and type-check** passed for the candidate-profile and photo display changes on commit `daa3880`. The corresponding development-preview build and artifact upload passed, but the deploy step was cancelled when a newer commit arrived. The subsequent image-URL-only commit has no separate workflow run recorded yet, so the live preview is not confirmed.
