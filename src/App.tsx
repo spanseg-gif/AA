@@ -242,9 +242,9 @@ const BATCH_001_FISH_SECTIONS = BATCH_001_SECTIONS.filter(record => Boolean(BATC
 
 
 const BATCH_002_SECTIONS: BatchResearchSection[] = batch002Markdown
-  .split(/(?=^## \\d{2}\\. )/m)
+  .split(/(?=^## \d{2}\. )/m)
   .map(section => {
-    const match = section.match(/^## (\\d{2})\\. (.+?) — \\*(.+?)\\*$/m);
+    const match = section.match(/^## (\d{2})\. (.+?) — \*(.+?)\*$/m);
     if (!match) return null;
     const body = section.slice(match.index! + match[0].length).split(/^## /m)[0].trim();
     return { number: match[1], commonName: match[2], scientificName: match[3], body };
