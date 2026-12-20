@@ -709,7 +709,7 @@ function App() {
                                 </button>
                               ) : (
                               <article className="candidate-research-card organism-directory-card" key={record.id}>
-                                <span className="candidate-status">{record.status === 'research-candidate' ? 'CATALOGUE ENTRY · UNDER REVIEW' : record.status === 'research-preview' ? 'RESEARCH PREVIEW · NOT A COMPLETED PROFILE' : record.status === 'legal-review' ? 'LEGAL / BIOSECURITY REVIEW' : record.status.toUpperCase()}</span>
+                                {record.status !== 'research-preview' && <span className="candidate-status">{record.status === 'research-candidate' ? 'CATALOGUE ENTRY · UNDER REVIEW' : record.status === 'legal-review' ? 'LEGAL / BIOSECURITY REVIEW' : record.status.toUpperCase()}</span>}
                                 {record.kind === 'research-candidate' && <CandidateSpeciesPhoto candidate={record.sourceRecord as (typeof CATALOGUE_RESEARCH_CANDIDATES)[number]} />}
                                 <h3>{record.commonName}</h3>
                                 {record.scientificName && <em>{record.scientificName}</em>}
@@ -754,7 +754,7 @@ function App() {
                                <button type="button" className="organism-card-open organism-list-row" key={plant.id} onClick={() => setSelectedOrganism({ kind: 'plant', id: plant.id })}><span><strong>{plant.commonName}</strong><em>{plant.scientificName}</em></span><ChevronRight size={18}/></button>
                              ) : (
                                <article className="candidate-research-card organism-directory-card" key={plant.id}>
-                                 <span className="candidate-status">RESEARCH PREVIEW · NOT A COMPLETED PROFILE</span>
+                                 
                                  {plant.imageUrl ? <figure className="plant-catalogue-photo"><img src={plant.imageUrl} alt={`${plant.commonName} (${plant.scientificName})`} loading="lazy" /><figcaption>Photo: {plant.imageCredit}. {plant.imageLicenseUrl ? <a href={plant.imageLicenseUrl} target="_blank" rel="noreferrer">{plant.imageLicense}</a> : plant.imageLicense}{plant.imageNote ? ` · ${plant.imageNote}` : ''}</figcaption></figure> : <div className="plant-photo-pending">Species-specific photo not yet cleared for reuse.</div>}
                                  <h3>{plant.commonName}</h3><em>{plant.scientificName}</em>
                                  <p>{plant.summary}</p>
