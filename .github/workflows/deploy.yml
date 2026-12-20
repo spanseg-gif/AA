@@ -88,8 +88,10 @@ jobs:
           index=0
           for url in "${IMAGE_URLS[@]}"; do
             index=$((index + 1))
-            curl --fail --location --silent --show-error "$url" -o /tmp/aa-catalogue-image.bin
+            echo "Checking catalogue image $index: $url"
+            curl --fail --location --silent --show-error --retry 5 --retry-delay 5 --retry-max-time 45 --retry-all-errors --user-agent "AquariumAdventures/0.1 (https://spanseg-gif.github.io/AA/)" "$url" -o /tmp/aa-catalogue-image.bin
             mime_type=$(file --brief --mime-type /tmp/aa-catalogue-image.bin)
+            sleep 2
             case "$mime_type" in
               image/*) ;;
               *) echo "Catalogue image $index returned $mime_type instead of image data: $url"; exit 1 ;;
