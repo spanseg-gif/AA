@@ -40,7 +40,7 @@ The candidate module currently contains 614 Fish and 23 Snails/molluscs records;
 
 The plant source contains 340 unique plant records across 17 batches. These are research-preview records, not completed care profiles. The previous statement that only 40 plants were present was caused by a counting method that missed records stored through the `makePlant()` helper; that count is withdrawn.
 
-The directory defect audit identifies only two freshwater snail/mollusc candidates currently linked for freshwater browsing: *Clithon corona* and *Faunus ater*. The other 21 mollusc candidates are marine forum-listed entries in the research module, but they do not yet have water-type metadata there. The directory wiring/count notice was corrected; the wider snail/mollusc coverage remains incomplete.
+The directory defect audit identifies only two freshwater snail/mollusc candidates currently linked for freshwater browsing: *Clithon corona* and *Faunus ater*. The other 21 are forum-listed mollusc candidates; several listed identities appear marine, but none has water-type metadata in the research module, so they must not be treated as correctly classified yet. The directory wiring/count notice was corrected; the wider snail/mollusc coverage remains incomplete.
 
 ## 3. What has actually been completed
 
