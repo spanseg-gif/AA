@@ -777,3 +777,13 @@ See `docs/GITHUB_MAIN_AUDIT_2026-12-20.md` for the verified GitHub inventory: 63
 - Added freshwater water-type metadata and species-specific evidence provenance to the existing records; preserved their original source batch numbers and identities.
 - No new taxa were counted, no existing records were deleted, and no stocking suitability or South African legal conclusion is implied.
 - Evidence and implementation detail: `research/catalogue/water-type-verification-batch-54.md`.
+
+
+## Water-type verification Batch 55 — 20 December 2026
+
+- Verified water-type metadata for eleven existing whiptail/twig-catfish candidates: *Rineloricaria eigenmanni*, *R. fallax*, *R. lanceolata*, *R. morrowi*, *R. parva*, *Rineloricaria* sp. L010A, *Sturisomatichthys aureus*, *Sturisoma barbatum*, *Sturisomatichthys panamensis*, *Pseudohemiodon apithanos* and *Lamontichthys filamentosus*.
+- Ten candidates were assigned freshwater; *Sturisomatichthys panamensis* was assigned freshwater and brackish because FishBase records both environments.
+- L010A remains an unresolved trade-form identifier; its freshwater assignment does not resolve its lineage or wild origin.
+- The genus-level *Farlowella spp.* record was held out because it is an unspecified multi-species group.
+- No new taxa counted; existing identities and original source batches preserved. Water type does not imply stocking suitability or South African legal status.
+- Evidence and implementation detail: `research/catalogue/water-type-verification-batch-55.md`.
