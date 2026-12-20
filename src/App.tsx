@@ -110,12 +110,13 @@ function renderBatch002Line(line: string, index: number) {
   const label = separator > 0 ? clean.slice(0, separator + 1) : '';
   const value = separator > 0 ? clean.slice(separator + 1) : clean;
   const parts: any[] = [];
-  const linkPattern = /\[([^\]]+)\]\((https?:\/\/[^)]+)\)/g;
+  const linkPattern = /(https?:\/\/[^\s|]+)/g;
   let last = 0;
   let match: RegExpExecArray | null;
   while ((match = linkPattern.exec(value)) !== null) {
     parts.push(value.slice(last, match.index));
-    parts.push(<a key={match.index} href={match[2]} target="_blank" rel="noreferrer">{match[1]}</a>);
+    const url = match[1].replace(/[.,;]+$/, '');
+    parts.push(<a key={match.index} href={url} target="_blank" rel="noreferrer">{url}</a>);
     last = match.index + match[0].length;
   }
   parts.push(value.slice(last));
