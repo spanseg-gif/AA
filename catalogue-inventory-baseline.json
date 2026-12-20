@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-20T22:05:24.832Z",
-  "sourceCommit": "35812e9eb872dd9a42bb2a44df4020da779560e8",
+  "generatedAt": "2026-12-20T22:16:50.090Z",
+  "sourceCommit": "44a902d7f57fc8ad167c129b5cc6ed0d33949db1",
   "categories": {
     "fish": {
       "label": "Fish",
@@ -10,7 +10,8 @@
       "recordsWithoutImages": 696,
       "imageCoveragePercent": 5.3,
       "imageStatusCounts": {
-        "status_missing": 12,
+        "status_missing": 7,
+        "needs_review": 5,
         "cleared": 27,
         "no_match_found": 7,
         "no_image_assigned": 688,
@@ -1579,12 +1580,12 @@
     "recordsWithoutImages": 954,
     "imageRights": {
       "cleared": 27,
-      "needsReview": 0,
+      "needsReview": 5,
       "permissionRequired": 0,
       "notReusable": 0,
       "rejectedIdentity": 1,
       "noMatchFound": 7,
-      "assignedButStatusMissing": 12
+      "assignedButStatusMissing": 7
     }
   }
 }
