@@ -1,14 +1,14 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-20T19:15:05.980Z",
-  "sourceCommit": "ac119d2525a6f95da617f0657cbc6f0112234570",
+  "generatedAt": "2026-12-20T19:17:23.646Z",
+  "sourceCommit": "9136325ab3d9e78dda476de6e669e33c081c2a74",
   "categories": {
     "fish": {
       "label": "Fish",
       "totalRecords": 735,
-      "recordsWithImages": 15,
-      "recordsWithoutImages": 720,
-      "imageCoveragePercent": 2,
+      "recordsWithImages": 19,
+      "recordsWithoutImages": 716,
+      "imageCoveragePercent": 2.6,
       "recordIds": [
         "acanthicus-adonis",
         "acantopsis-dialuzona-trade-choirorhynchos",
@@ -747,7 +747,10 @@
         "xiphophorus-maculatus"
       ],
       "imageRecordIds": [
+        "aulonocranus-dewindti",
+        "betta-mulyadii",
         "betta-splendens",
+        "boraras-merah",
         "corydoras-adolfoi",
         "cyprichromis-leptosoma-kitumba",
         "danio-rerio",
@@ -761,10 +764,14 @@
         "placidochromis-phenochilus",
         "poecilia-reticulata",
         "puntius-titteya",
+        "syncrossus-hymenophysa",
         "xiphophorus-maculatus"
       ],
       "imageUrls": [
+        "https://binary.pensoft.net/fig/1330593",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Aulonocranus_dewindti_LT.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Bettasplendens.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Boraras_merah1.png?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/C.pygmaeus.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Corydoras-adolfoi.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Corydoras-sterbai.jpg?width=900",
@@ -776,6 +783,7 @@
         "https://commons.wikimedia.org/wiki/Special:FilePath/Panaqolus_sp._L204.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Peckoltia_compta_L134.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Puntius_titteya.JPG?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Syncrossus_hymenophysa_Bleeker.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Two_Xiphophorus_maculatus_in_aquarium.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Zebrafisch.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Zoo_K%C3%B6ln_Placidochromis_phenochilus_31122014_2.jpg?width=900"
@@ -997,6 +1005,9 @@
     "aspidoras-raimundi",
     "astronotus-ocellatus",
     "aulonocara-stuartgranti",
+    "aulonocranus-dewindti",
+    "betta-mulyadii",
+    "boraras-merah",
     "botia-lohachata",
     "corydoras-adolfoi",
     "cyprichromis-leptosoma-kitumba",
@@ -1006,18 +1017,20 @@
     "hoplisoma-trilineatum",
     "osteogaster-sp-cw010",
     "panaqolus-albivermis",
+    "paracyprichromis-nigripinnis",
     "peckoltia-compta",
-    "placidochromis-phenochilus"
+    "placidochromis-phenochilus",
+    "syncrossus-hymenophysa"
   ],
   "totals": {
     "organismRecords": 809,
     "fishPreviewRecords": 7,
     "researchCandidates": 762,
-    "repositoryDetailedDraftProfiles": 15,
+    "repositoryDetailedDraftProfiles": 20,
     "repositoryPublishedProfiles": 0,
     "externalDatabaseProfileRecords": "not queried by this GitHub source inventory",
     "plantRecords": 40,
-    "imageAssignments": 55,
-    "recordsWithoutImages": 754
+    "imageAssignments": 59,
+    "recordsWithoutImages": 750
   }
 }
