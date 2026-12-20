@@ -102,31 +102,44 @@ jobs:
           console.log(`Verified research parser inputs: Batch 001 = ${batch001Records.length}; Batch 002 = ${batch002Records.length}.`);
           NODE
 
-      - name: Verify licensed plant image URLs
-        shell: bash
+      - name: Restore previous successful catalogue inventory
+        uses: actions/cache/restore@v4
+        with:
+          path: /tmp/aa-verification-baseline.json
+          key: aa-plant-inventory-${{ github.run_id }}
+          restore-keys: |
+            aa-plant-inventory-
+
+      - name: Install browser verification
         run: |
-          set -euo pipefail
-          node - <<'NODE'
-          const fs = require('node:fs');
-          const source = fs.readFileSync('src/data/plant-catalogue.ts', 'utf8');
-          const urls = [...source.matchAll(/(?:imageUrl:\s*'([^']+)'|"imageUrl":"([^"]+)")/g)].map(match => match[1] || match[2]);
-          if (urls.length === 0) throw new Error('No catalogue image URLs were found.');
-          fs.writeFileSync('/tmp/aa-catalogue-image-urls.txt', urls.join('\n'));
-          console.log(`Found ${urls.length} catalogue image URLs to verify.`);
-          NODE
-          mapfile -t IMAGE_URLS < /tmp/aa-catalogue-image-urls.txt
-          test "${#IMAGE_URLS[@]}" -gt 0
-          index=0
-          for url in "${IMAGE_URLS[@]}"; do
-            index=$((index + 1))
-            echo "Checking catalogue image $index: $url"
-            curl --fail --location --silent --show-error --retry 5 --retry-delay 5 --retry-max-time 45 --retry-all-errors --user-agent "AquariumAdventures/0.1 (https://spanseg-gif.github.io/AA/)" "$url" -o /tmp/aa-catalogue-image.bin
-            mime_type=$(file --brief --mime-type /tmp/aa-catalogue-image.bin)
-            sleep 2
-            case "$mime_type" in
-              image/*) ;;
-              *) echo "Catalogue image $index returned $mime_type instead of image data: $url"; exit 1 ;;
-            esac
-            test -s /tmp/aa-catalogue-image.bin
-          done
-          echo "All ${#IMAGE_URLS[@]} plant image URLs return image data."
+          npm install --no-save --no-package-lock playwright@1.56.1
+          npx playwright install --with-deps chromium
+
+      - name: Verify catalogue inventory, image URLs and live rendering
+        id: catalogue-verification
+        env:
+          AA_SITE_URL: https://spanseg-gif.github.io/AA/
+          BASELINE_PATH: /tmp/aa-verification-baseline.json
+          REPORT_PATH: /tmp/aa-verification-report.json
+          NEXT_BASELINE_PATH: /tmp/aa-verification-baseline.next.json
+        run: node scripts/verify-plant-catalogue.mjs
+
+      - name: Upload catalogue verification report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: aquarium-adventures-catalogue-verification-${{ github.run_id }}
+          path: /tmp/aa-verification-report.json
+          if-no-files-found: warn
+          retention-days: 90
+
+      - name: Prepare next successful inventory baseline
+        if: success()
+        run: cp /tmp/aa-verification-baseline.next.json /tmp/aa-verification-baseline.json
+
+      - name: Save successful catalogue inventory baseline
+        if: success()
+        uses: actions/cache/save@v4
+        with:
+          path: /tmp/aa-verification-baseline.json
+          key: aa-plant-inventory-${{ github.run_id }}
