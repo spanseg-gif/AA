@@ -43,3 +43,34 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+
+  verify-live:
+    runs-on: ubuntu-latest
+    needs: deploy
+    steps:
+      - name: Verify published GitHub Pages site
+        shell: bash
+        run: |
+          set -euo pipefail
+          SITE="https://spanseg-gif.github.io/AA/"
+          for attempt in {1..12}; do
+            if curl --fail --silent --show-error "$SITE" -o /tmp/aa-index.html; then
+              break
+            fi
+            if [ "$attempt" -eq 12 ]; then
+              echo "Published site did not become available."
+              exit 1
+            fi
+            sleep 10
+          done
+          grep -q '<div id="root"></div>' /tmp/aa-index.html
+          ASSET=$(grep -oE 'src="[^"]+\.js"' /tmp/aa-index.html | head -n 1 | cut -d '"' -f 2)
+          test -n "$ASSET"
+          case "$ASSET" in
+            http*) ASSET_URL="$ASSET" ;;
+            /*) ASSET_URL="https://spanseg-gif.github.io$ASSET" ;;
+            *) ASSET_URL="${SITE%/}/$ASSET" ;;
+          esac
+          curl --fail --silent --show-error "$ASSET_URL" -o /tmp/aa-app.js
+          test -s /tmp/aa-app.js
+          echo "Live site HTML and application bundle are reachable."
