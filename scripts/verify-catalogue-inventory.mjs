@@ -248,19 +248,45 @@ if (siteUrl) {
   try {
     browser = await chromium.launch({headless:true});
     const page = await browser.newPage();
+    const invalidUrlErrors = [];
+    page.on('pageerror', error => {
+      if (/invalid url|string|err_invalid_url/i.test(error.message)) invalidUrlErrors.push({source:'pageerror',message:error.message});
+    });
+    page.on('console', message => {
+      if (message.type() === 'error' && /invalid url|string|err_invalid_url/i.test(message.text())) invalidUrlErrors.push({source:'console',message:message.text()});
+    });
     await page.goto(siteUrl, {waitUntil:'networkidle', timeout:60000});
-    await page.waitForTimeout(2500);
+    await page.waitForTimeout(1200);
     const rendered = await page.locator('img').evaluateAll(nodes => nodes
       .filter(img => img.complete && img.naturalWidth > 0)
       .map(img => img.currentSrc || img.src));
     const assigned = new Set(uniqueUrls);
     const matched = [...new Set(rendered)].filter(url => assigned.has(url));
+    const categoryNavigation = [];
+    for (const group of ['Puffers','Loaches','Cichlids']) {
+      await page.locator('button.nav-item').filter({hasText:'Fresh Water'}).click();
+      await page.locator('button.category-card').filter({hasText:'Fish'}).click();
+      await page.locator('button.dashboard-tile').filter({hasText:group}).click();
+      await page.waitForTimeout(500);
+      const heading = (await page.locator('.selection-title h2').first().textContent())?.trim() || '';
+      const entries = await page.locator('.organism-card-open').count();
+      if (entries > 0) {
+        await page.locator('.organism-card-open').first().click();
+        await page.waitForTimeout(700);
+      }
+      const visibleError = await page.locator('body').innerText();
+      if (/Invalid URL string|ERR_INVALID_URL/i.test(visibleError)) invalidUrlErrors.push({source:'visible-page',group,message:'Invalid URL string shown in page'});
+      categoryNavigation.push({group,heading,entries,detailOpened:entries > 0,passed:heading.toLowerCase()===group.toLowerCase()});
+    }
+    report.categoryNavigation = {checks:categoryNavigation,invalidUrlErrors};
+    if (categoryNavigation.some(check => !check.passed)) failures.push('Fish category navigation failed for: ' + categoryNavigation.filter(check=>!check.passed).map(check=>check.group).join(', '));
+    if (invalidUrlErrors.length) failures.push('Invalid URL errors detected while opening fish categories: ' + JSON.stringify(invalidUrlErrors));
     report.liveRendering = {
       status: matched.length ? 'partial-render-confirmed' : 'no-catalogue-images-detected-on-initial-route',
       renderedCatalogueImages: matched.length,
-      note: 'Only image elements rendered on the initial published route are counted; this is not a claim that every category route was visually traversed.',
+      note: 'Initial route image rendering plus in-app Puffers, Loaches and Cichlids navigation/detail checks were exercised in this run.',
     };
-    if (!matched.length) warnings.push('No assigned catalogue image was detected on the initial published route; category-route rendering remains unverified.');
+    if (!matched.length) warnings.push('No assigned catalogue image was detected on the initial published route.');
   } catch (e) {
     report.liveRendering = {status:'failed-to-inspect',renderedCatalogueImages:0,error:String(e.message || e)};
     failures.push('Live rendering inspection failed: ' + String(e.message || e));
