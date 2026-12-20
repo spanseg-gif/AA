@@ -698,7 +698,8 @@ function App() {
                                 {record.scientificName && <em>{record.scientificName}</em>}
                                 <p>{record.summary}</p>
                                 {record.waterTypes.length === 0 && <small><b>Water type:</b> Not yet recorded. This entry remains listed for discovery; suitability for this aquarium type is not confirmed.</small>}
-                                {record.kind === 'research-candidate' && (record.sourceRecord as (typeof CATALOGUE_RESEARCH_CANDIDATES)[number]).originalResearch && <details className="fish-dossier-details"><summary>Original research and care notes</summary><div className="candidate-original-research">{displayOriginalResearch((record.sourceRecord as (typeof CATALOGUE_RESEARCH_CANDIDATES)[number]).originalResearch!)}</div></details>}
+                                {record.kind === 'research-candidate' && (record.sourceRecord as (typeof CATALOGUE_RESEARCH_CANDIDATES)[number]).researchNotes?.length ? <details className="fish-dossier-details"><summary>Research details</summary><ul>{(record.sourceRecord as (typeof CATALOGUE_RESEARCH_CANDIDATES)[number]).researchNotes!.map((note, index) => <li key={index}>{note}</li>)}</ul></details> : null}
+                                {record.kind === 'research-candidate' && (record.sourceRecord as (typeof CATALOGUE_RESEARCH_CANDIDATES)[number]).originalResearch && <details className="fish-dossier-details"><summary>Original supplied research</summary><div className="candidate-original-research">{displayOriginalResearch((record.sourceRecord as (typeof CATALOGUE_RESEARCH_CANDIDATES)[number]).originalResearch!)}</div></details>}
                               </article>
                             ))}
                           </div>
