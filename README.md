@@ -23,6 +23,9 @@ npm run dev
 npm run build
 ```
 
+## Existing 114 profile inventory
+The original 114-row FishProfile reconciliation is preserved in six files under `research/catalogue/fish/` (batches 01–06). These contain all 114 supplier/profile labels and their reuse, merge, new-candidate or unresolved-hold decisions. They are migration/research records, not 114 completed app dossiers. See [the catalogue population tracker](docs/CATALOGUE_POPULATION_STATUS.md) for verified counts and remaining work.
+
 ## Documentation
 - [Master Register](docs/MASTER_REGISTER.md) — scope, requirements, statuses and acceptance criteria.
 - [Architecture](docs/ARCHITECTURE.md) — proposed system design and migration principles.
