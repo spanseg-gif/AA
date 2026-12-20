@@ -262,3 +262,22 @@ Latest catalogue source commit: `e685d1139796f6332e74ff2aeaf780ec5f64373d`.
 
 
 **Follow-up LDA completeness check:** A full identifier scan initially found three omissions (LDA19, LDA23 and LDA39). These have now been corrected: LDA19 is linked to the existing L340 record, and LDA23 (Otocinclus vittatus) plus LDA39 (unresolved Ancistrini) are now included. The latest scan finds every LDA identifier from 01 through 105, no duplicate `pleco-` record IDs, and 547 total `pleco-` research/catalogue IDs (not 547 unique accepted species). Latest catalogue source SHA: `a145d332739457813c94c04e1773baeaed3f0f3c`. This remains source verification, not a successful build or live deployment.
+
+
+## Batch 002 — 50-item research transfer (working scope, 20 December 2026)
+
+**Working scope:** source labels 21–70 in the Aqua Marindo/QPS master comparison, giving 50 source entries:
+- Labels 21–40: existing `master-intake/verified-batch-02.md`.
+- Labels 41–60: existing `master-intake/verified-batch-03.md`.
+- Labels 61–70: first ten labels in `master-intake/verified-batch-04.md`.
+
+This is the practical 50-item sequence for the requested Batch 002. The three original source files and their per-item evidence URLs remain the source trail. The separate `supplier/verified-lookup-batch-02.md` is a different seven-candidate quick-lookup batch and must not be confused with this 50-item sequence.
+
+**Transfer rules**
+- Retain all 50 source entries, including identity holds, conservation holds and species unsuitable for ordinary home aquaria. A hold is an information record, not a stocking recommendation.
+- Reuse existing canonical candidates/profiles and aliases; do not create duplicates for synonyms, older combinations, spelling variants or trade labels.
+- Keep source label, accepted/proposed identity, common name, source URLs and evidence notes together.
+- Do not publish supplier stock, prices, quantities or commercial details.
+- Mark every unknown field explicitly. Research candidates are not complete profiles or published profiles.
+
+**Status on 20 December 2026:** Scope reconciled from the three source registers. Further website verification and completion of species information are in progress. The in-app Research Library currently displays Batch 001 only; Batch 002 has not yet been transferred into that screen. No claim is made that all 50 dossiers are complete or published.
