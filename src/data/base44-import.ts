@@ -4,7 +4,7 @@ import type { PlantCatalogueRecord } from './plant-catalogue';
 type Row = Record<string, any>;
 type CanonicalLike = {
   id: string;
-  kind: string;
+  kind: 'species' | 'research-candidate' | 'imported-entry' | 'plant' | 'food-product' | 'chemistry-product' | 'food-guide' | 'treatment-guide' | 'chemistry-topic' | 'feeding-guild' | 'educational-source';
   mainCategory: string;
   subcategory: string;
   commonName: string;
@@ -12,12 +12,12 @@ type CanonicalLike = {
   aliases: string[];
   waterTypes: string[];
   summary: string;
-  status: string;
+  status: 'research-preview' | 'research-candidate' | 'published' | 'educational-guide' | 'product-reference' | 'legal-review';
   sourceRecord: unknown;
   additionalSources?: unknown[];
   categoryId: string;
   subcategoryId: string;
-  domain: string;
+  domain: 'Organisms' | 'Food' | 'Chemistry' | 'Reference';
 };
 
 const entries = sourceExport.CatalogueEntry as Row[];
@@ -175,7 +175,6 @@ function notesFrom(row: Row): string[] {
 }
 
 function toPlantRecord(row: Row, legacy?: Row): PlantCatalogueRecord {
-  const source = legacy || row;
   const sourceRecords = Array.isArray(row.source_records) ? row.source_records : Array.isArray(legacy?.source_records) ? legacy.source_records : [];
   const firstSource = sourceRecords[0] || {};
   const subcategory = String(row.subgroup || legacy?.subgroup || row.planting_position || legacy?.planting_position || 'Other freshwater plants');
@@ -257,7 +256,7 @@ function makeLegacyOnly(legacy: Row): CanonicalLike {
     scientific_name: legacy.scientific_name,
     subgroup: legacy.subgroup || groupRecord?.name || '',
     family: legacy.family || '',
-    habitat_type: habitat,
+    habitat_type: waterTypes.join('; ') || habitat,
     care_summary: legacy.care_summary,
     source_records: legacy.source_records || [],
   };
@@ -314,7 +313,7 @@ export function buildBase44ImportedRecords(existingRecords: CanonicalLike[]): Ca
     const sci = normalise(row.scientific_name);
     const legacy = (sci && profileByScientific.get(sci)) || profileByName.get(normalise(row.display_name));
     if (legacy) profileUsed.add(String(legacy.id));
-    const match = findMatch(row);
+    const match = row.catalogue_status === 'excluded' ? undefined : findMatch(row);
     if (match) {
       attach(match, row, legacy);
       continue;
