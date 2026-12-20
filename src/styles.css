@@ -720,6 +720,12 @@
 
 /* Batch 001 in-app research library */
 .batch-research-library{display:grid;gap:18px;margin-top:22px}
+.batch-record-detail{display:grid;gap:14px;background:var(--panel,#fff);border:1px solid var(--line,#dce5e7);border-radius:16px;padding:20px;min-width:0}
+.batch-record-detail h3{margin:0;font-size:1.35rem;color:var(--ink,#17343a)}
+.batch-record-detail>em{color:var(--muted,#61777b)}
+.batch-record-detail .batch-record-fields{padding:0;border:0;display:grid;gap:12px}
+.batch-record-detail .batch-record-fields p{margin:0;line-height:1.6}
+.batch-research-list .organism-list-row{width:100%;text-align:left}
 .batch-library-summary,.batch-research-card{background:var(--panel,#fff);border:1px solid var(--line,#dce5e7);border-radius:16px}
 .batch-library-summary{padding:22px}
 .batch-library-summary h2{margin:10px 0 8px;font-size:1.35rem}
