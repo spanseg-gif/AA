@@ -812,21 +812,21 @@ function extractOriginalResearch(markdown: string) {
   const sections = markdown.split(/(?=^## \\d{2}\\. )/m).slice(1);
   const result = new Map<string, string>();
   for (const section of sections) {
-    const heading = section.match(/^## \\d{2}\\. (.+?) — \\*([^*]+)\\*/m);
+    const heading = section.match(/^## \\d{2}\\. (.+?) — \*([^*]+)\*/m);
     if (!heading) continue;
-    const scientificName = heading[2].replace(/\\s*\\([^)]*\\)\\s*$/, '').trim();
-    const body = section.slice(section.indexOf('\\n') + 1).trim();
+    const scientificName = heading[2].replace(/\s*\([^)]*\)\s*$/, '').trim();
+    const body = section.slice(section.indexOf('\n') + 1).trim();
     const key = normaliseScientificName(scientificName);
     if (!key || !body) continue;
     const previous = result.get(key);
-    result.set(key, previous ? previous + '\\n\\n---\\n\\n' + body : body);
+    result.set(key, previous ? previous + '\n\n---\n\n' + body : body);
   }
   return result;
 }
 const ORIGINAL_RESEARCH_BY_SPECIES = new Map<string, string>();
 for (const [key, value] of [...extractOriginalResearch(batch001Markdown), ...extractOriginalResearch(batch002Markdown)]) {
   const previous = ORIGINAL_RESEARCH_BY_SPECIES.get(key);
-  ORIGINAL_RESEARCH_BY_SPECIES.set(key, previous ? previous + '\\n\\n---\\n\\n' + value : value);
+  ORIGINAL_RESEARCH_BY_SPECIES.set(key, previous ? previous + '\n\n---\n\n' + value : value);
 }
 
 // Enrich candidate records by stable ID and the matching original research.
