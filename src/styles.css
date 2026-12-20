@@ -771,3 +771,12 @@
 .project-progress-warning{display:flex;align-items:flex-start;gap:8px;padding:12px;border-radius:9px;background:#fff4e8;color:#825e35;font-size:10px;line-height:1.55}
 .project-progress-warning svg{flex:0 0 auto;margin-top:1px}
 @media(max-width:640px){.project-progress-banner{padding:17px}.project-progress-banner h2{font-size:20px}.progress-group-heading{align-items:flex-start;flex-direction:column;gap:4px}.progress-task{padding:12px}.progress-task>div{align-items:flex-start;flex-direction:column;gap:7px}.project-progress-meta{gap:7px;flex-direction:column}}
+
+
+/* Compact, independently expandable species dossiers. */
+.fish-dossier-details { margin-top: 0.65rem; border-top: 1px solid var(--border, #d9e0e7); padding-top: 0.55rem; }
+.fish-dossier-details > summary, .fish-dossier-grid details > summary { cursor: pointer; font-weight: 650; }
+.fish-dossier-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.45rem; margin-top: 0.65rem; }
+.fish-dossier-grid details { min-width: 0; border: 1px solid var(--border, #d9e0e7); border-radius: 0.65rem; padding: 0.6rem; background: var(--surface-subtle, rgba(127,127,127,0.04)); }
+.fish-dossier-grid details p { margin: 0.45rem 0 0; font-size: 0.9rem; line-height: 1.45; }
+@media (max-width: 620px) { .fish-dossier-grid { grid-template-columns: 1fr; } }
