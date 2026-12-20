@@ -373,7 +373,11 @@ function App() {
       ? 'Fish'
       : currentCategory.id === 'snails-molluscs' || currentCategory.id === 'molluscs'
         ? 'Snails and molluscs'
-        : null;
+        : ['shrimp', 'crustaceans', 'shrimp-crustaceans'].includes(currentCategory.id)
+          ? 'Crustaceans'
+          : currentCategory.id === 'invertebrates'
+            ? (currentWaterType === 'Marine' ? 'Other marine invertebrates' : 'Other freshwater invertebrates')
+            : null;
     const discoveredGroups = dynamicMainCategory
       ? AQUARIUM_CATALOG
           .filter(record => record.domain === 'Organisms' && record.mainCategory === dynamicMainCategory && record.status !== 'legal-review' && (record.waterTypes.length === 0 || (currentWaterType !== null && record.waterTypes.includes(currentWaterType))))
@@ -641,7 +645,11 @@ function App() {
                               ? record.mainCategory === 'Fish'
                               : currentCategory.id === 'snails-molluscs' || currentCategory.id === 'molluscs'
                                 ? record.mainCategory === 'Snails and molluscs'
-                                : record.mainCategory === 'Crustaceans';
+                                : ['shrimp', 'crustaceans', 'shrimp-crustaceans'].includes(currentCategory.id)
+                                  ? record.mainCategory === 'Crustaceans'
+                                  : currentCategory.id === 'invertebrates'
+                                    ? record.mainCategory === 'Other freshwater invertebrates' || record.mainCategory === 'Other marine invertebrates'
+                                    : false;
                             const waterMatch = record.waterTypes.length === 0 || record.waterTypes.includes(currentWaterType);
                             return record.domain === 'Organisms' && record.status !== 'legal-review' && categoryMatch && record.subcategory === activeDirectoryGroup && waterMatch;
                           }).length} catalogue entries</span></div>
@@ -693,7 +701,11 @@ function App() {
                               ? record.mainCategory === 'Fish'
                               : currentCategory.id === 'snails-molluscs' || currentCategory.id === 'molluscs'
                                 ? record.mainCategory === 'Snails and molluscs'
-                                : record.mainCategory === 'Crustaceans';
+                                : ['shrimp', 'crustaceans', 'shrimp-crustaceans'].includes(currentCategory.id)
+                                  ? record.mainCategory === 'Crustaceans'
+                                  : currentCategory.id === 'invertebrates'
+                                    ? record.mainCategory === 'Other freshwater invertebrates' || record.mainCategory === 'Other marine invertebrates'
+                                    : false;
                             const waterMatch = record.waterTypes.length === 0 || record.waterTypes.includes(currentWaterType);
                             return record.domain === 'Organisms' && record.status !== 'legal-review' && categoryMatch && record.subcategory === activeDirectoryGroup && waterMatch;
                           }).length === 0 && <div className="directory-next-level"><h3>No entries in this group yet</h3><p>This group is ready for catalogue population. No matching records are currently assigned to it.</p></div>}
