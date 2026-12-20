@@ -125,22 +125,28 @@ function CandidateSpeciesPhoto({ candidate }: { candidate: (typeof CATALOGUE_RES
       const titleMatches = (title: string) => wantedNames.some(name => normaliseName(title).includes(name));
       const retailerLookups = [
         async () => {
-          const url = 'https://www.glassandgill.co.za/search/suggest.json?q=' + encodeURIComponent(scientific) + '&resources[type]=product&resources[limit]=10';
-          const response = await fetch(url, { headers: { accept: 'application/json' } });
-          if (!response.ok) return null;
-          const data = await response.json();
-          const products = data?.resources?.results?.products || [];
-          const match = products.find((product: any) => titleMatches(product.title || '') && (product.image || product.featured_image));
-          const image = match?.image || match?.featured_image;
-          return image ? { url: String(image).startsWith('//') ? 'https:' + image : image, credit: 'Product photograph: Glass & Gill', licence: 'Retailer image; reuse permission not confirmed', source: 'retailer' } : null;
+          for (const term of [candidate.commonName, scientific, ...(candidate.aliases || [])]) {
+            const url = 'https://www.glassandgill.co.za/search/suggest.json?q=' + encodeURIComponent(term) + '&resources[type]=product&resources[limit]=10';
+            const response = await fetch(url, { headers: { accept: 'application/json' } });
+            if (!response.ok) continue;
+            const data = await response.json();
+            const products = data?.resources?.results?.products || [];
+            const match = products.find((product: any) => titleMatches(product.title || '') && (product.image || product.featured_image));
+            const image = match?.image || match?.featured_image;
+            if (image) return { url: String(image).startsWith('//') ? 'https:' + image : image, credit: 'Product photograph: Glass & Gill', licence: 'Retailer image; reuse permission not confirmed', source: 'retailer' };
+          }
+          return null;
         },
         async () => {
-          const url = 'https://aqua-express.co.za/wp-json/wc/store/v1/products?search=' + encodeURIComponent(scientific) + '&per_page=10';
-          const response = await fetch(url, { headers: { accept: 'application/json' } });
-          if (!response.ok) return null;
-          const products = await response.json();
-          const match = (Array.isArray(products) ? products : []).find((product: any) => titleMatches(product.name || '') && product.images?.[0]?.src);
-          return match ? { url: match.images[0].src, credit: 'Product photograph: Aqua Express', licence: 'Retailer image; reuse permission not confirmed', source: 'retailer' } : null;
+          for (const term of [candidate.commonName, scientific, ...(candidate.aliases || [])]) {
+            const url = 'https://aqua-express.co.za/wp-json/wc/store/v1/products?search=' + encodeURIComponent(term) + '&per_page=10';
+            const response = await fetch(url, { headers: { accept: 'application/json' } });
+            if (!response.ok) continue;
+            const products = await response.json();
+            const match = (Array.isArray(products) ? products : []).find((product: any) => titleMatches(product.name || '') && product.images?.[0]?.src);
+            if (match) return { url: match.images[0].src, credit: 'Product photograph: Aqua Express', licence: 'Retailer image; reuse permission not confirmed', source: 'retailer' };
+          }
+          return null;
         },
       ];
       for (const lookup of retailerLookups) {
