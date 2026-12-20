@@ -1,0 +1,244 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import ts from 'typescript';
+import { chromium } from 'playwright';
+
+const files = {
+  fish: 'src/data/fish-preview.ts',
+  research: 'src/data/catalogue-research.ts',
+  plants: 'src/data/plant-catalogue.ts',
+  profiles: 'src/data/catalogue-profiles.ts',
+};
+const failures = [];
+const warnings = [];
+const read = p => fs.readFileSync(p, 'utf8');
+const sourceFiles = Object.fromEntries(Object.entries(files).map(([k,p]) => [k, ts.createSourceFile(p, read(p), ts.ScriptTarget.Latest, true)]));
+if (Object.values(sourceFiles).some(f => f.parseDiagnostics.length)) throw new Error('Catalogue TypeScript contains parse errors.');
+
+function propertyName(node) {
+  if (ts.isIdentifier(node) || ts.isStringLiteral(node) || ts.isNumericLiteral(node)) return node.text;
+  return undefined;
+}
+function literal(node) {
+  if (!node) return undefined;
+  if (ts.isStringLiteral(node) || ts.isNoSubstitutionTemplateLiteral(node)) return node.text;
+  if (ts.isNumericLiteral(node)) return Number(node.text);
+  if (node.kind === ts.SyntaxKind.TrueKeyword) return true;
+  if (node.kind === ts.SyntaxKind.FalseKeyword) return false;
+  if (node.kind === ts.SyntaxKind.NullKeyword) return null;
+  if (ts.isArrayLiteralExpression(node)) return node.elements.map(literal);
+  if (ts.isObjectLiteralExpression(node)) {
+    const out = {};
+    for (const p of node.properties) {
+      if (!ts.isPropertyAssignment(p)) continue;
+      const key = propertyName(p.name);
+      if (key) out[key] = literal(p.initializer);
+    }
+    return out;
+  }
+  return undefined;
+}
+function findInitializer(sf, name) {
+  let found;
+  const visit = n => {
+    if (ts.isVariableDeclaration(n) && ts.isIdentifier(n.name) && n.name.text === name) found = n.initializer;
+    ts.forEachChild(n, visit);
+  };
+  visit(sf);
+  return found;
+}
+function arrayExport(sf, name) {
+  const init = findInitializer(sf, name);
+  if (!init || !ts.isArrayLiteralExpression(init)) throw new Error('Expected literal array export: ' + name);
+  return init.elements.map(literal).filter(Boolean);
+}
+function objectExport(sf, name) {
+  const init = findInitializer(sf, name);
+  if (!init || !ts.isObjectLiteralExpression(init)) throw new Error('Expected literal object export: ' + name);
+  return literal(init);
+}
+
+const fish = arrayExport(sourceFiles.fish, 'FISH_PREVIEW_RECORDS');
+const research = arrayExport(sourceFiles.research, 'CATALOGUE_RESEARCH_CANDIDATES_BASE');
+const plantBatches = [];
+for (const statement of sourceFiles.plants.statements) {
+  if (!ts.isVariableStatement(statement)) continue;
+  for (const d of statement.declarationList.declarations) {
+    if (ts.isIdentifier(d.name) && /^FRESHWATER_PLANT_BATCH_\d+$/.test(d.name.text) && d.initializer && ts.isArrayLiteralExpression(d.initializer)) {
+      plantBatches.push({ name: d.name.text, records: d.initializer.elements.map(literal).filter(Boolean) });
+    }
+  }
+}
+if (!plantBatches.length) throw new Error('No plant catalogue batches found.');
+const plantRecords = plantBatches.flatMap(b => b.records);
+const detailedProfiles = objectExport(sourceFiles.profiles, 'CATALOGUE_DETAILED_PROFILES');
+const profileIds = Object.keys(detailedProfiles);
+
+const fishIds = new Set(fish.map(x => x.id));
+const researchUnique = research.filter(x => !fishIds.has(x.id));
+const categories = {
+  fish: { label: 'Fish', records: fish.map(r => ({...r, category: 'Fish', recordType: 'fish-preview'})) },
+  shrimp: { label: 'Shrimp', records: [] },
+  snails: { label: 'Snails and molluscs', records: [] },
+  otherInvertebrates: { label: 'Other invertebrates', records: [] },
+  plants: { label: 'Plants', records: plantRecords.map(r => ({...r, category: 'Plants', recordType: 'plant-research'})) },
+  uncategorised: { label: 'Uncategorised organism candidates', records: [] },
+};
+for (const r of researchUnique) {
+  const cat = String(r.category || '').toLowerCase();
+  const sub = String(r.subcategory || '').toLowerCase();
+  const label = String(r.commonName || '').toLowerCase();
+  const item = {...r, recordType: 'research-candidate'};
+  if (cat.includes('snail') || cat.includes('mollusc')) categories.snails.records.push(item);
+  else if (cat.includes('crustacean') && /(shrimp|prawn)/.test(sub + ' ' + label)) categories.shrimp.records.push(item);
+  else if (cat.includes('crustacean') || cat.includes('invertebrate')) categories.otherInvertebrates.records.push(item);
+  else if (cat.includes('fish')) categories.fish.records.push(item);
+  else categories.uncategorised.records.push(item);
+}
+const allRecords = Object.values(categories).flatMap(c => c.records);
+const ids = allRecords.map(r => r.id).filter(Boolean);
+const duplicateIds = [...new Set(ids.filter((id,i) => ids.indexOf(id) !== i))];
+if (duplicateIds.length) failures.push('Duplicate organism IDs: ' + duplicateIds.join(', '));
+
+const profileIdSet = new Set(profileIds);
+const imageRecordIds = [];
+const imageUrls = [];
+const categoryReport = {};
+for (const [key, group] of Object.entries(categories)) {
+  const records = group.records;
+  const withImage = records.filter(r => typeof r.imageUrl === 'string' && /^https?:\/\//i.test(r.imageUrl));
+  const missing = records.filter(r => !r.imageUrl);
+  const rowIds = records.map(r => r.id);
+  const duplicateCategoryIds = [...new Set(rowIds.filter((id,i) => rowIds.indexOf(id) !== i))];
+  if (duplicateCategoryIds.length) failures.push('Duplicate IDs in ' + key + ': ' + duplicateCategoryIds.join(', '));
+  categoryReport[key] = {
+    label: group.label,
+    totalRecords: records.length,
+    recordsWithImages: withImage.length,
+    recordsWithoutImages: missing.length,
+    imageCoveragePercent: records.length ? Math.round(withImage.length / records.length * 1000) / 10 : 0,
+    recordIds: rowIds.sort(),
+    imageRecordIds: withImage.map(r => r.id).sort(),
+    imageUrls: [...new Set(withImage.map(r => r.imageUrl))].sort(),
+  };
+  for (const r of withImage) { imageRecordIds.push(r.id); imageUrls.push(r.imageUrl); }
+}
+const duplicateImageUrls = [...new Set(imageUrls.filter((u,i) => imageUrls.indexOf(u) !== i))];
+if (duplicateImageUrls.length) warnings.push('Image URLs assigned to multiple records: ' + duplicateImageUrls.length);
+const missingImageCount = Object.values(categoryReport).reduce((n,c)=>n+c.recordsWithoutImages,0);
+
+const report = {
+  generatedAt: new Date().toISOString(),
+  sourceCommit: process.env.GITHUB_SHA || 'local',
+  baselineStatus: 'not-loaded',
+  totals: {
+    organismRecords: allRecords.length,
+    fishPreviewRecords: fish.length,
+    researchCandidates: researchUnique.length,
+    repositoryDetailedDraftProfiles: profileIds.length,
+    repositoryPublishedProfiles: allRecords.filter(r => /published/i.test(String(r.status || '')) && !/not yet published/i.test(String(r.status || ''))).length,
+    externalDatabaseProfileRecords: 'not queried by this GitHub source inventory',
+    plantRecords: plantRecords.length,
+    imageAssignments: imageUrls.length,
+    recordsWithoutImages: missingImageCount,
+  },
+  categories: categoryReport,
+  profileIds: profileIds.sort(),
+  scopeNote: 'Counts describe records present in the GitHub source modules. Supabase/Base44 FishProfile or other live database rows are not queried here and must be reported separately; repository drafts and research candidates are never represented as database profiles.',
+  duplicateImageUrls,
+  imageChecks: { checked: 0, working: 0, broken: [], skipped: [] },
+  liveRendering: { status: 'not-run', renderedCatalogueImages: 0, note: 'Will be measured against image elements rendered by the published app.' },
+  warnings,
+  failures,
+};
+
+const baselinePath = process.env.BASELINE_PATH || 'verification/catalogue-inventory-baseline.json';
+const reportPath = process.env.REPORT_PATH || '/tmp/aa-catalogue-verification-report.json';
+const nextPath = process.env.NEXT_BASELINE_PATH || '/tmp/aa-catalogue-inventory-baseline.next.json';
+let baseline;
+try { baseline = JSON.parse(read(baselinePath)); }
+catch (e) { throw new Error('Catalogue baseline missing or unreadable; refusing to reset history: ' + e.message); }
+const hasHistory = baseline?.version === 1 && baseline?.categories && Object.keys(baseline.categories).length > 0;
+report.baselineStatus = hasHistory ? 'previous-successful-run' : 'initial-source-snapshot';
+if (hasHistory) {
+  for (const [key, previous] of Object.entries(baseline.categories)) {
+    const current = categoryReport[key];
+    if (!current) { failures.push('Previously tracked category missing: ' + key); continue; }
+    const now = new Set(current.recordIds);
+    const removed = (previous.recordIds || []).filter(id => !now.has(id));
+    const previousImages = new Set(previous.imageRecordIds || []);
+    const nowImages = new Set(current.imageRecordIds);
+    const lostImages = [...previousImages].filter(id => !nowImages.has(id));
+    if (removed.length) failures.push(key + ': records removed since last successful verification: ' + removed.join(', '));
+    if (lostImages.length) failures.push(key + ': previous image assignments removed: ' + lostImages.join(', '));
+    if (current.totalRecords < (previous.totalRecords || 0)) failures.push(key + ': total record count decreased from ' + previous.totalRecords + ' to ' + current.totalRecords);
+  }
+  const previousProfiles = new Set(baseline.profileIds || []);
+  const currentProfiles = new Set(profileIds);
+  const lostProfiles = [...previousProfiles].filter(id => !currentProfiles.has(id));
+  if (lostProfiles.length) failures.push('Detailed draft profiles removed: ' + lostProfiles.join(', '));
+}
+
+// Validate every unique assigned image URL. HEAD is preferred; GET fallback handles hosts that reject HEAD.
+const uniqueUrls = [...new Set(imageUrls)];
+const concurrency = 8;
+let cursor = 0;
+const checkWorker = async () => {
+  while (cursor < uniqueUrls.length) {
+    const url = uniqueUrls[cursor++];
+    try {
+      let response = await fetch(url, { method: 'HEAD', redirect: 'follow', signal: AbortSignal.timeout(20000) });
+      if (!response.ok || !/^image\//i.test(response.headers.get('content-type') || '')) {
+        response = await fetch(url, { method: 'GET', headers: { Range: 'bytes=0-1023' }, redirect: 'follow', signal: AbortSignal.timeout(20000) });
+      }
+      const type = response.headers.get('content-type') || '';
+      if (!response.ok || !/^image\//i.test(type)) report.imageChecks.broken.push({url,status:response.status,contentType:type});
+      else report.imageChecks.working++;
+    } catch (e) { report.imageChecks.broken.push({url,error:String(e.message || e)}); }
+    report.imageChecks.checked++;
+  }
+};
+await Promise.all(Array.from({length:concurrency}, checkWorker));
+if (report.imageChecks.broken.length) failures.push('Broken or non-image URLs: ' + report.imageChecks.broken.length);
+
+// Confirm that the published app renders at least the image URLs present on its currently loaded routes.
+const siteUrl = process.env.AA_SITE_URL;
+if (siteUrl) {
+  let browser;
+  try {
+    browser = await chromium.launch({headless:true});
+    const page = await browser.newPage();
+    await page.goto(siteUrl, {waitUntil:'networkidle', timeout:60000});
+    await page.waitForTimeout(2500);
+    const rendered = await page.locator('img').evaluateAll(nodes => nodes
+      .filter(img => img.complete && img.naturalWidth > 0)
+      .map(img => img.currentSrc || img.src));
+    const assigned = new Set(uniqueUrls);
+    const matched = [...new Set(rendered)].filter(url => assigned.has(url));
+    report.liveRendering = {
+      status: matched.length ? 'partial-render-confirmed' : 'no-catalogue-images-detected-on-initial-route',
+      renderedCatalogueImages: matched.length,
+      note: 'Only image elements rendered on the initial published route are counted; this is not a claim that every category route was visually traversed.',
+    };
+    if (!matched.length) warnings.push('No assigned catalogue image was detected on the initial published route; category-route rendering remains unverified.');
+  } catch (e) {
+    report.liveRendering = {status:'failed-to-inspect',renderedCatalogueImages:0,error:String(e.message || e)};
+    failures.push('Live rendering inspection failed: ' + String(e.message || e));
+  } finally { if (browser) await browser.close(); }
+}
+
+report.failures = failures;
+report.warnings = warnings;
+fs.mkdirSync(path.dirname(reportPath), {recursive:true});
+fs.writeFileSync(reportPath, JSON.stringify(report,null,2));
+const nextBaseline = {
+  version: 1,
+  generatedAt: report.generatedAt,
+  sourceCommit: report.sourceCommit,
+  categories: categoryReport,
+  profileIds: profileIds.sort(),
+  totals: report.totals,
+};
+if (!failures.length) fs.writeFileSync(nextPath, JSON.stringify(nextBaseline,null,2));
+console.log(JSON.stringify({totals:report.totals,categories:Object.fromEntries(Object.entries(categoryReport).map(([k,v])=>[k,{total:v.totalRecords,withImages:v.recordsWithImages,withoutImages:v.recordsWithoutImages}])),baselineStatus:report.baselineStatus,imageChecks:report.imageChecks,liveRendering:report.liveRendering,warnings,failures},null,2));
+if (failures.length) process.exitCode = 1;
