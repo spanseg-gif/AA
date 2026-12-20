@@ -740,3 +740,34 @@
 .batch-record-fields p strong{color:#285c57}
 .batch-library-footnote{font-size:.84rem;line-height:1.55;color:var(--muted,#627276)}
 @media(max-width:640px){.batch-library-summary{padding:17px}.batch-research-card summary{gap:10px;padding:13px}.batch-record-open{font-size:.72rem}.batch-record-number{flex-basis:34px;height:34px}.batch-record-fields{padding:13px;gap:10px}}
+
+
+/* Project progress / outstanding work tracker */
+.project-progress-page{display:grid;gap:16px;max-width:940px}
+.project-progress-banner{padding:22px;background:#edf5f0;border:1px solid #dce9e1;border-radius:14px}
+.project-progress-banner h2{margin:9px 0 7px;color:#1b443b;font:800 23px Manrope,sans-serif}
+.project-progress-banner p{max-width:760px;margin:0;color:#637d71;font-size:12px;line-height:1.65}
+.project-progress-meta{display:flex;gap:18px;flex-wrap:wrap;margin-top:14px;padding-top:12px;border-top:1px solid #d8e6dc;color:#59766a;font-size:10px}
+.project-progress-legend{display:flex;gap:15px;flex-wrap:wrap;color:#748b80;font-size:10px}
+.project-progress-legend span{display:flex;align-items:center;gap:6px}
+.progress-dot{height:8px;width:8px;border-radius:50%;display:inline-block;background:#c69b4c}
+.progress-dot.progress-high{background:#bd625a}.progress-dot.progress-medium{background:#c69b4c}.progress-dot.progress-open{background:#789b87}
+.progress-group{display:grid;gap:9px}
+.progress-group-heading{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.progress-group-heading h3{margin:3px 0;color:#254b40;font:750 16px Manrope,sans-serif}
+.progress-group-heading>span{font-size:10px;color:#8a7960;background:#f7f2e9;border-radius:20px;padding:5px 9px}
+.progress-task{padding:14px 15px;border:1px solid #e1ebe4;background:#fff;border-radius:11px}
+.progress-task>div{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.progress-task>div>strong{font-size:12px;color:#315648}
+.progress-status{font-size:9px;font-weight:800;letter-spacing:.25px;padding:5px 8px;border-radius:6px;background:#edf3ef;color:#577568}
+.progress-status.retest-status{background:#fff4e5;color:#8a6330}
+.progress-status.high-status{background:#faecea;color:#984d46}
+.progress-status.blocked-status{background:#f0eef7;color:#655b8c}
+.progress-task p{margin:8px 0 6px;color:#647d72;font-size:11px;line-height:1.6}
+.progress-task small{display:block;color:#84968d;font-size:10px;line-height:1.55}
+.project-progress-links{display:flex;gap:10px 16px;flex-wrap:wrap;padding:15px;border:1px solid #e1ebe4;border-radius:11px;background:#fff}
+.project-progress-links h3{flex-basis:100%;margin:0;color:#315648;font:750 14px Manrope,sans-serif}
+.project-progress-links a{color:#34745d;font-size:11px;text-decoration:underline}
+.project-progress-warning{display:flex;align-items:flex-start;gap:8px;padding:12px;border-radius:9px;background:#fff4e8;color:#825e35;font-size:10px;line-height:1.55}
+.project-progress-warning svg{flex:0 0 auto;margin-top:1px}
+@media(max-width:640px){.project-progress-banner{padding:17px}.project-progress-banner h2{font-size:20px}.progress-group-heading{align-items:flex-start;flex-direction:column;gap:4px}.progress-task{padding:12px}.progress-task>div{align-items:flex-start;flex-direction:column;gap:7px}.project-progress-meta{gap:7px;flex-direction:column}}
