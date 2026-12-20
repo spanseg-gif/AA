@@ -574,7 +574,7 @@ export const FRESHWATER_PLANT_BATCH_02: PlantCatalogueRecord[] = [
     imageCredit: 'Krzysztof Ziarnek, Kenraiz',
     imageLicense: 'CC BY-SA 4.0',
     imageLicenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/',
-    imageNote: 'Photograph shows the \\'Liliacina\\' cultivar, not every form sold as Alternanthera reineckii.',
+    imageNote: 'Photograph shows the Liliacina cultivar, not every form sold as Alternanthera reineckii.',
     southAfricaRegulatoryReview: 'Pending — verify current DFFE lists and taxonomic identity before any legal-status statement',
     batch: 2,
     status: 'Research preview — not yet a completed care profile',
