@@ -178,25 +178,33 @@ function CandidateSpeciesPhoto({ candidate }: { candidate: (typeof CATALOGUE_RES
   );
 }
 
-function CandidateResearchCard({ candidate }: { candidate: (typeof CATALOGUE_RESEARCH_CANDIDATES)[number] }) {
+function CandidateResearchCard({ candidate, compact = false, onOpen }: { candidate: (typeof CATALOGUE_RESEARCH_CANDIDATES)[number]; compact?: boolean; onOpen?: () => void }) {
+  if (compact) return (
+    <article className="candidate-research-card organism-directory-card">
+      <button className="organism-card-open" onClick={onOpen} aria-label={`Open ${candidate.commonName} individual entry`}>Open individual entry <ChevronRight size={15}/></button>
+      <span className="candidate-status">CATALOGUE ENTRY · UNDER REVIEW</span>
+      <h3>{candidate.commonName}</h3><em>{candidate.scientificName}</em>
+      <p>{candidate.summary}</p>
+    </article>
+  );
   return (
-    <article className="candidate-research-card" key={candidate.id}>
-      <span className="candidate-status">CATALOGUE ENTRY</span>
+    <article className="candidate-research-card organism-directory-card">
+      <span className="candidate-status">CATALOGUE ENTRY · UNDER REVIEW</span>
       <CandidateSpeciesPhoto candidate={candidate} />
       <h3>{candidate.commonName}</h3><em>{candidate.scientificName}</em>
       <p>{candidate.summary}</p><small><b>Important:</b> {candidate.caution}</small>
+      {candidate.profile && <section className="organism-requirements"><h4>Care and compatibility</h4><div className="organism-requirement-list">
+        {[
+          ['Identification', candidate.profile.identification], ['Origin', candidate.profile.origin], ['Natural habitat', candidate.profile.habitat],
+          ['Aquarium requirements', candidate.profile.aquariumRequirements], ['Suitable tankmates', candidate.profile.suitableTankmates],
+          ['Incompatible species', candidate.profile.incompatibleSpecies], ['Common problems', candidate.profile.commonProblems],
+          ['Community suitability', candidate.profile.communitySuitability ? candidate.profile.communitySuitability.verdict + ': ' + candidate.profile.communitySuitability.reason : undefined],
+          ['Breeding conditions', candidate.profile.reproduction?.breedingConditions], ['Eggs or young', candidate.profile.reproduction?.eggsOrYoung],
+          ['Parental care', candidate.profile.reproduction?.parentalCare], ['South African legal and sourcing status', candidate.profile.southAfricaStatus],
+        ].map(([label, value]) => <div className="organism-requirement-row" key={label}><strong>{label}</strong><span>{value || 'Not yet verified — no confirmed species-specific information recorded.'}</span></div>)}
+      </div></section>}
       {candidate.originalResearch && <details className="fish-dossier-details"><summary>Original research and care notes</summary><div className="candidate-original-research">{displayOriginalResearch(candidate.originalResearch)}</div></details>}
-      {candidate.profile && <details className="fish-dossier-details">
-        <summary>Full care, compatibility and breeding information</summary>
-        <div className="fish-dossier-grid">
-          <details><summary>Identification</summary><p>{candidate.profile.identification}</p></details>
-          <details><summary>Origin and habitat</summary><p><b>Origin:</b> {candidate.profile.origin}</p><p><b>Habitat:</b> {candidate.profile.habitat}</p></details>
-          <details><summary>Aquarium requirements</summary><p>{candidate.profile.aquariumRequirements}</p></details>
-          <details><summary>Care and compatibility</summary><p><b>Suitable tankmates:</b> {candidate.profile.suitableTankmates}</p><p><b>Incompatible species:</b> {candidate.profile.incompatibleSpecies}</p><p><b>Common problems:</b> {candidate.profile.commonProblems}</p><p><b>Community suitability — {candidate.profile.communitySuitability.verdict}:</b> {candidate.profile.communitySuitability.reason}</p></details>
-          <details><summary>Reproduction</summary><p><b>Breeding conditions:</b> {candidate.profile.reproduction.breedingConditions}</p><p><b>Eggs or young:</b> {candidate.profile.reproduction.eggsOrYoung}</p><p><b>Parental care:</b> {candidate.profile.reproduction.parentalCare}</p></details>
-          <details><summary>South African status</summary><p>{candidate.profile.southAfricaStatus}</p></details>
-        </div>
-      </details>}
+      {candidate.researchNotes?.length > 0 && <details className="fish-dossier-details"><summary>Supporting research notes</summary><ul>{candidate.researchNotes.map((note, index) => <li key={index}>{note}</li>)}</ul></details>}
     </article>
   );
 }
@@ -353,6 +361,7 @@ function App() {
   const [selectedSubcategory, setSelectedSubcategory] = useState<string | null>(null);
   const [selectedGroup, setSelectedGroup] = useState<string | null>(null);
   const [selectedOrganism, setSelectedOrganism] = useState<{ kind: 'catalogue' | 'plant'; id: string } | null>(null);
+  const [selectedResearchCandidate, setSelectedResearchCandidate] = useState<string | null>(null);
   const [compatibilitySpecies, setCompatibilitySpecies] = useState(['', '']);
   const [compatibilityMessage, setCompatibilityMessage] = useState('');
   const [compatibilityCandidate, setCompatibilityCandidate] = useState('');
@@ -789,7 +798,7 @@ function App() {
                               </article>
                             ))}
                           </div>
-                          {CATALOGUE_RESEARCH_CANDIDATES.filter(candidate => candidate.category === 'Fish' && candidate.subcategory === activeDirectoryGroup).length > 0 && <section className="candidate-research-section"><div className="fish-directory-heading"><div><h3>Additional catalogue research</h3><p>These candidates are now connected to the app for discovery and testing. They are not complete care profiles and must not be used as stocking recommendations.</p></div><span>{CATALOGUE_RESEARCH_CANDIDATES.filter(candidate => candidate.category === 'Fish' && candidate.subcategory === activeDirectoryGroup).length} candidates</span></div><div className="candidate-research-grid">{CATALOGUE_RESEARCH_CANDIDATES.filter(candidate => candidate.category === 'Fish' && candidate.subcategory === activeDirectoryGroup && (candidate.commonName + ' ' + candidate.scientificName).toLowerCase().includes(directorySearch.toLowerCase())).map(candidate => <CandidateResearchCard candidate={candidate} key={candidate.id} />)}</div></section>}
+                          {CATALOGUE_RESEARCH_CANDIDATES.filter(candidate => candidate.category === 'Fish' && candidate.subcategory === activeDirectoryGroup).length > 0 && <section className="candidate-research-section"><div className="fish-directory-heading"><div><h3>Additional catalogue research</h3><p>These candidates are now connected to the app for discovery and testing. They are not complete care profiles and must not be used as stocking recommendations.</p></div><span>{CATALOGUE_RESEARCH_CANDIDATES.filter(candidate => candidate.category === 'Fish' && candidate.subcategory === activeDirectoryGroup).length} candidates</span></div><div className="candidate-research-grid">{selectedResearchCandidate ? <><button className="back-button" onClick={() => setSelectedResearchCandidate(null)}><ArrowLeft size={15}/> Back to {activeDirectoryGroup}</button><CandidateResearchCard candidate={CATALOGUE_RESEARCH_CANDIDATES.find(candidate => candidate.id === selectedResearchCandidate)!} /></> : CATALOGUE_RESEARCH_CANDIDATES.filter(candidate => candidate.category === 'Fish' && candidate.subcategory === activeDirectoryGroup && (candidate.commonName + ' ' + candidate.scientificName).toLowerCase().includes(directorySearch.toLowerCase())).map(candidate => <CandidateResearchCard candidate={candidate} compact key={candidate.id} onOpen={() => setSelectedResearchCandidate(candidate.id)} />)}</div></section>}
                           {FISH_PREVIEW_RECORDS.filter(fish => fish.subcategory === activeDirectoryGroup).length === 0 && CATALOGUE_RESEARCH_CANDIDATES.filter(candidate => candidate.category === 'Fish' && candidate.subcategory === activeDirectoryGroup).length === 0 && <div className="directory-next-level"><span className="empty-icon"><BookOpen size={24} /></span><h3>Research queue: {activeDirectoryGroup}</h3><p>This fish group has a taxonomy entry but no sample profile has been added to this preview yet. No species are being invented to fill the gap.</p></div>}
                           <div className="cross-note"><AlertCircle size={16}/> Temperature and water ranges are source-reported reference values, not automatic tank targets. Confirm the exact fish identity, stock origin, life stage and local conditions before stocking.</div>
                         </div>
@@ -797,7 +806,7 @@ function App() {
                         <section className="candidate-research-section">
                           <div className="fish-directory-heading"><div><h3>{activeDirectoryGroup}</h3><p>Snail and mollusc catalogue candidates. Each entry is individually listed; uncertain taxonomy, water type or husbandry remains flagged for review.</p></div><span>{CATALOGUE_RESEARCH_CANDIDATES.filter(candidate => candidate.category === 'Snails and molluscs' && candidate.subcategory === activeDirectoryGroup && (candidate.waterTypes?.length === 0 || !candidate.waterTypes || candidate.waterTypes.includes(currentWaterType as WaterType))).length} entries</span></div>
                           <div className="candidate-research-grid">
-                            {CATALOGUE_RESEARCH_CANDIDATES.filter(candidate => candidate.category === 'Snails and molluscs' && candidate.subcategory === activeDirectoryGroup && (candidate.waterTypes?.length === 0 || !candidate.waterTypes || candidate.waterTypes.includes(currentWaterType as WaterType)) && (candidate.commonName + ' ' + candidate.scientificName + ' ' + (candidate.aliases || []).join(' ')).toLowerCase().includes(directorySearch.toLowerCase())).map(candidate => <CandidateResearchCard candidate={candidate} key={candidate.id} />)}
+                            {selectedResearchCandidate ? <><button className="back-button" onClick={() => setSelectedResearchCandidate(null)}><ArrowLeft size={15}/> Back to {activeDirectoryGroup}</button><CandidateResearchCard candidate={CATALOGUE_RESEARCH_CANDIDATES.find(candidate => candidate.id === selectedResearchCandidate)!} /></> : CATALOGUE_RESEARCH_CANDIDATES.filter(candidate => candidate.category === 'Snails and molluscs' && candidate.subcategory === activeDirectoryGroup && (candidate.waterTypes?.length === 0 || !candidate.waterTypes || candidate.waterTypes.includes(currentWaterType as WaterType)) && (candidate.commonName + ' ' + candidate.scientificName + ' ' + (candidate.aliases || []).join(' ')).toLowerCase().includes(directorySearch.toLowerCase())).map(candidate => <CandidateResearchCard candidate={candidate} compact key={candidate.id} onOpen={() => setSelectedResearchCandidate(candidate.id)} />)}
                           </div>
                           {CATALOGUE_RESEARCH_CANDIDATES.filter(candidate => candidate.category === 'Snails and molluscs' && candidate.subcategory === activeDirectoryGroup && (candidate.waterTypes?.length === 0 || !candidate.waterTypes || candidate.waterTypes.includes(currentWaterType as WaterType))).length === 0 && <div className="directory-next-level"><h3>No entries assigned to this group yet</h3><p>Other mollusc candidates remain under their researched subcategories.</p></div>}
                         </section>
