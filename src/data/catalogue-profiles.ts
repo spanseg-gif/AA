@@ -138,21 +138,21 @@ export const CATALOGUE_DETAILED_PROFILES: Record<string, CatalogueDetailedProfil
     imageReviewedAt: '2026-12-20',
     imageNotes: 'Commons source page and CC BY-SA 4.0 licence recorded; preserve photographer attribution and ShareAlike terms.',
     profile: {
-      identification: "Sterbai's cory has pale spotting on a dark head. This pattern helps distinguish it from Brochis haraldschultzi, which has dark markings on a lighter head; B. haraldschultzi also has a more elongated snout.",
+      identification: "Sterbai cory (*Hoplisoma sterbai*; formerly *Corydoras sterbai*) has pale spots on a dark head and orange pectoral-fin spines. Do not confuse it with *Brochis haraldschultzi*, which has dark markings on a pale head and a more elongated snout.",
       origin: 'Bolivia and Brazil; the type specimen was collected from the Rio Guaporé.',
-      habitat: 'Small tributaries, creeks, pools and flooded forest. Aquarium layouts can use clean sand, driftwood, roots and leaf litter, with subdued lighting or a well-planted alternative.',
-      aquariumRequirements: 'Seriously Fish reference: 45 × 30 cm base for a small group; 24–28 °C, pH 6.0–7.6 and 1–15 dGH. Keep at least six in a mature, well-filtered aquarium. Use fine sand or clean smooth substrate, maintain excellent substrate hygiene and oxygenation, and avoid deteriorating water quality.',
-      suitableTankmates: 'Peaceful small characins, cyprinids, anabantoids, dwarf cichlids and other peaceful catfish with compatible water and temperature needs.',
-      incompatibleSpecies: 'Large or aggressive fish and species likely to injure, harass or outcompete this peaceful bottom-dweller.',
-      commonProblems: 'Dirty substrate and poor maintenance can damage barbels; poor oxygenation and deteriorating water quality are risks. Corydoradine pectoral spines can snag nets and puncture skin.',
-      communitySuitability: { verdict: 'Yes', reason: 'A peaceful shoaling species suitable for many community aquaria when kept in a group with compatible, non-aggressive tankmates.' },
+      habitat: 'Small tributaries, creeks, pools and flooded forest. In the aquarium provide clean fine sand, driftwood, roots and optional leaf litter, with subdued lighting or a well-planted alternative.',
+      aquariumRequirements: 'Seriously Fish reference: 45 × 30 cm base for a small group; 24–28 °C, pH 6.0–7.6 and 1–15 dGH. Keep at least six conspecifics in a mature, well-filtered aquarium. Use fine sand or clean smooth substrate, maintain excellent substrate hygiene and oxygenation, and avoid deteriorating water quality. Do not treat the fish as a tank cleaner or rely on leftovers for its food.',
+      suitableTankmates: 'Peaceful small characins, cyprinids, anabantoids, dwarf cichlids and other peaceful catfish with compatible water and temperature needs. Ensure bottom-dwelling tankmates do not outcompete it for food.',
+      incompatibleSpecies: 'Large or aggressive fish, predators, and boisterous tankmates likely to injure, harass or outcompete this peaceful bottom-dweller.',
+      commonProblems: 'Dirty substrate and poor maintenance can damage barbels; poor oxygenation and deteriorating water quality are risks. Corydoradine pectoral spines can snag nets and puncture skin, so use a container rather than a fine net when practical.',
+      communitySuitability: { verdict: 'Yes', reason: 'A peaceful shoaling species suitable for many community aquaria when kept in a group with compatible, non-aggressive tankmates and given reliable access to sinking foods.' },
       reproduction: {
-        breedingConditions: 'Condition a group on varied live, frozen and prepared foods. Seriously Fish describes a dedicated shallow spawning setup, around 24 °C and pH 6.5, with fine substrate or bare bottom, gentle sponge filtration and vegetation. A higher male-to-female ratio is suggested; cooler, oxygenating water changes may trigger spawning.',
-        eggsOrYoung: 'Egg-layer. Exact clutch size and incubation period were not specified in the reviewed profile and remain unrecorded here.',
-        parentalCare: 'No parental care is reported in the reviewed aquarium source; adults should not be assumed to guard eggs.'
+        breedingConditions: 'Condition a group on varied live, frozen and prepared foods. Seriously Fish describes a dedicated spawning setup around 24 °C and pH 6.5, with fine substrate or bare bottom, gentle air-powered sponge filtration and vegetation such as Java moss. A higher male-to-female ratio is suggested (about two males per female). When females are visibly full of eggs, a large 50–70% water change using cooler, appropriately conditioned water, with increased aeration and flow, may trigger spawning. Do not make abrupt temperature or chemistry changes that risk the adults.',
+        eggsOrYoung: 'Egg-layer. Females carry eggs in a pelvic-fin basket after the characteristic T-position pairing and attach individual eggs to glass, plants or other smooth surfaces, often where flow is good. Seriously Fish reports hatching in about 3–5 days. Once yolk sacs are absorbed, offer very small first foods such as microworms and newly hatched Artemia; keep the rearing water clean and well oxygenated.',
+        parentalCare: 'No parental care: adults may eat eggs. After spawning, either remove the adults or carefully transfer the eggs to a separate, well-oxygenated container with water matching the spawning tank. Inspect eggs and remove fungused ones promptly.'
       },
       southAfricaStatus: 'South African import, possession and invasive-species status has not been checked for this profile.',
-      researchStatus: 'Research candidate enriched with specialist care information and a CC BY-SA 4.0 image. Independent corroboration, detailed egg/fry data and South African legal review remain outstanding.'
+      researchStatus: 'Species-specific care and breeding instructions expanded from the Seriously Fish profile, with supporting taxonomic and husbandry references. The Commons image is rights-cleared under CC BY-SA 4.0; preserve creator attribution and ShareAlike terms. South African legal review and final publication review remain outstanding.'
     }
   },
   'hoplisoma-trilineatum': {
