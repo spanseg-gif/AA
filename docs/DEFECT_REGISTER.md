@@ -36,9 +36,21 @@ For every defect add: date, environment, test steps, expected result, actual res
 | DEF-017 | Inhabitant selection used a very long native dropdown with common and scientific names in one line. | Replace with search across common names, scientific names and aliases; show common name prominently and scientific name smaller. | MERGED TO MAIN — automated build passed; live browser/device retest pending |
 | DEF-018 | Whole-community action overflowed the mobile card and its label was clipped. | Make the heading/action responsive and allow the action to wrap to a full-width mobile button. | MERGED TO MAIN — automated build passed; live browser/device retest pending |
 | DEF-019 | Compatibility Checker displayed the unrelated tank-transfer panel before the user could focus on the selected tank; local evidence results required an extra action. | Remove the transfer panel from this screen and show the local evidence assessment automatically. | MERGED TO MAIN — automated build passed; live browser/device retest pending |
-| DEF-020 | Batch 001 fish research records were not visible in the fish directory because the separate intake file was not connected to the directory's data source. | Wire the 17 fish records (14 identified plus 3 identity holds) into the actual Fresh Water fish browse rendering path; preserve preliminary-research labels; verify category/subcategory placement, search, card expansion and mobile display. The current `BATCH_001_FISH_SECTIONS` constant is declared but unused; Research Library rendering alone does not resolve this defect. | OPEN — previous fix claim withdrawn; source-path inspection 20 Dec 2026 confirms mapping is not consumed by fish-directory rendering |
+| DEF-020 | Batch 001 fish research records were not visible in the fish directory because the separate intake file was not connected to the directory's data source. | Wire the 17 fish records (14 identified plus 3 identity holds) into the actual Fresh Water fish browse rendering path; preserve preliminary-research labels; verify category/subcategory placement, search, card expansion and mobile display. | CODE INTEGRATION PRESENT AND DEPLOYED — manual mobile/desktop retest pending |
 
 
 ## 20 December 2026 — DEF-020 status correction
 
 The earlier status saying the directory fix was merged was premature. Inspection of the current `src/App.tsx` shows `BATCH_001_FISH_SECTIONS` is declared but not referenced by the fish-directory render path. The Batch 001 Research Library is a separate view and does not satisfy the requested browse-directory visibility. Keep DEF-020 OPEN until the actual browse path is wired and manually retested.
+
+
+## 20 December 2026 — DEF-020 source and deployment recheck
+
+A fresh inspection of `src/App.tsx` on current `main` confirms `BATCH_001_FISH_SECTIONS` is consumed in the Fresh Water fish-directory rendering branch (the grouped result section appears at source lines 446–457 in the inspected file). The records are filtered by their mapped group, searchable by common/scientific name and displayed as expandable preliminary-research cards.
+
+Exact current `main` head: `998cfbce891dfcc8b4e21985fd06140e952a8e7d`.
+- Build/type-check run `50608893074`: success.
+- Pages deployment run `50608892988`: success.
+- Browser/device retest: not yet performed.
+
+DEF-020 is therefore not “source mapping unused” anymore. Keep it open pending manual retest. Do not mark it verified until the 17 entries are actually confirmed in the deployed browse groups on mobile and desktop.
