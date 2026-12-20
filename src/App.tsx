@@ -23,7 +23,7 @@ type Tank = { id: string; name: string; waterType: string; volume: string; lengt
 type FaultReport = { id:string; tankName:string; symptom:string; affected:string; started:string; progress:string; changes:string; readings:string; createdAt:string };
 const DEMO_FISH = AQUARIUM_CATALOG.filter(record => record.kind === 'species').map(record => record.commonName);
 const SELECTABLE_CATALOGUE_ORGANISMS = AQUARIUM_CATALOG.filter(record => record.status !== 'legal-review' && (record.mainCategory !== 'Fish' || record.status === 'published') && (record.kind === 'species' || record.kind === 'research-candidate')).sort((a,b) => a.commonName.localeCompare(b.commonName));
-type Page = 'Home' | 'Research Library' | 'Fresh Water' | 'Marine Water' | 'Brackish Water' | 'Chemistry' | 'Food' | 'AI Search' | 'My Aquarium' | 'Beginner Tank' | 'Fault Finding' | 'Compatibility Checker';
+type Page = 'Home' | 'Project Progress' | 'Research Library' | 'Fresh Water' | 'Marine Water' | 'Brackish Water' | 'Chemistry' | 'Food' | 'AI Search' | 'My Aquarium' | 'Beginner Tank' | 'Fault Finding' | 'Compatibility Checker';
 const primaryPages: { name: Page; icon: typeof Fish; description: string }[] = [
   { name: 'Fresh Water', icon: Waves, description: 'Explore freshwater fish, crustaceans, snails, plants and other life.' },
   { name: 'Marine Water', icon: Fish, description: 'Explore marine fish, reef life, corals, anemones and invertebrates.' },
@@ -239,6 +239,7 @@ function App() {
 
   const descriptions: Partial<Record<Page, string>> = {
     'Research Library': 'Browse the actual information researched for each organism in Batch 001.',
+    'Project Progress': 'Internal development tracker showing outstanding Aquarium Adventures work and what still needs verification.',
     'Fresh Water': 'Choose an organism group, then explore its subcategories. Species appear here only when freshwater suitability has been researched and verified.',
     'Marine Water': 'Explore marine life by organism group. Corals and anemones are separate groups; species-level care and suitability require evidence review.',
     'Brackish Water': 'Choose an organism group, then explore organisms with evidence-supported brackish tolerance. Salinity and life-stage needs matter.',
@@ -277,6 +278,9 @@ function App() {
           ))}
           <button className={`nav-item ${active === 'AI Search' ? 'selected' : ''}`} onClick={() => navigate('AI Search')}><Search size={18} /><span>AI Search</span></button>
           <button className={`nav-item ${active === 'Research Library' ? 'selected' : ''}`} onClick={() => navigate('Research Library')}><BookOpen size={18}/><span>Research Library</span></button>
+          <div className="nav-divider" />
+          <div className="nav-label">PROJECT</div>
+          <button className={`nav-item ${active === 'Project Progress' ? 'selected' : ''}`} onClick={() => navigate('Project Progress')}><Layers3 size={18}/><span>Outstanding Work</span></button>
           <div className="nav-divider" />
           <div className="nav-label">MY TANK</div>
           <button className={`nav-item ${active === 'My Aquarium' ? 'selected' : ''}`} onClick={() => navigate('My Aquarium')}><Waves size={18} /><span>My Aquarium</span></button>
@@ -347,6 +351,58 @@ function App() {
               <p className="page-intro">{descriptions[active]}</p>
 
               {active === 'Research Library' && <ResearchBatch001 />}
+              {active === 'Project Progress' && (
+                <div className="project-progress-page">
+                  <div className="project-progress-banner">
+                    <span className="candidate-status">PROJECT OWNER VIEW · DEVELOPMENT PREVIEW</span>
+                    <h2>What still needs to be done</h2>
+                    <p>This is the working checklist for Aquarium Adventures. “Code complete” does not mean manually tested or ready for public release. Statuses are based on the GitHub project registers, not live automatic monitoring.</p>
+                    <div className="project-progress-meta"><span><strong>Last register review:</strong> 20 December 2026</span><span><strong>Code baseline:</strong> 998cfbce</span></div>
+                  </div>
+                  <div className="project-progress-legend">
+                    <span><i className="progress-dot progress-high"/> High priority</span>
+                    <span><i className="progress-dot progress-medium"/> Medium priority</span>
+                    <span><i className="progress-dot progress-open"/> Open / ongoing</span>
+                  </div>
+                  <section className="progress-group">
+                    <div className="progress-group-heading"><h3>1. App checks and navigation</h3><span>Retest required</span></div>
+                    <article className="progress-task"><div><strong>Batch 001 fish directory</strong><span className="progress-status code-status">Code integrated and deployed</span></div><p>17 research entries are wired into Fresh Water fish groups, with common/scientific-name search and expandable preliminary cards. Still needs a real mobile and desktop browse test.</p><small>Next: verify all intended groups, search, card expansion and that research candidates cannot be stocked as approved profiles.</small></article>
+                    <article className="progress-task"><div><strong>Whole-app mobile and desktop testing</strong><span className="progress-status retest-status">Retest required</span></div><p>Check all five homepage sections, navigation, direct links, browser back/forward, cards, forms, image fallbacks and small-screen layouts.</p><small>Next: run the acceptance checklist on an actual phone and desktop browser and record evidence.</small></article>
+                  </section>
+                  <section className="progress-group">
+                    <div className="progress-group-heading"><h3>2. Catalogue visibility and coverage</h3><span>High priority</span></div>
+                    <article className="progress-task"><div><strong>Plants and water-type placement</strong><span className="progress-status open-status">In progress</span></div><p>Plant previews exist, but water-type suitability and category placement still need evidence review. Marine algae and seagrass content is not populated.</p><small>Next: audit freshwater, brackish and marine plant records and their directory routes.</small></article>
+                    <article className="progress-task"><div><strong>Snails and molluscs</strong><span className="progress-status open-status">In progress</span></div><p>Freshwater directory coverage is sparse. The current research audit found 23 mollusc candidates without verified water-type assignments; only a small number are linked into freshwater browsing.</p><small>Next: classify each candidate from evidence and expand freshwater, brackish and marine coverage without misplacing species.</small></article>
+                    <article className="progress-task"><div><strong>Crustaceans, marine life and other organisms</strong><span className="progress-status open-status">Not complete</span></div><p>Broader coverage is still needed for shrimp, crayfish, crabs, marine fish, corals, anemones and other aquatic invertebrates.</p><small>Next: continue research intake and map validated records to the correct directories.</small></article>
+                  </section>
+                  <section className="progress-group">
+                    <div className="progress-group-heading"><h3>3. Research and species profiles</h3><span>Ongoing</span></div>
+                    <article className="progress-task"><div><strong>Reconcile all source batches and identities</strong><span className="progress-status open-status">In progress</span></div><p>Reconcile original intake lists against GitHub records; resolve duplicates, synonyms, supplier labels, spelling variants, identity holds and missing provenance.</p><small>Next: compare each original batch with the GitHub candidate inventory. Do not count old Base44-only work as imported.</small></article>
+                    <article className="progress-task"><div><strong>Complete evidence-backed organism profiles</strong><span className="progress-status open-status">Not complete</span></div><p>Research care, habitat, identification, reproduction, breeding conditions, eggs or young, parental care, compatibility, common problems, conservation, South African legal/biosecurity status and image rights as applicable.</p><small>Next: enrich candidates into reviewed profiles. Candidate records are not completed or published profiles.</small></article>
+                  </section>
+                  <section className="progress-group">
+                    <div className="progress-group-heading"><h3>4. Core app features</h3><span>Major work outstanding</span></div>
+                    <article className="progress-task"><div><strong>My Aquarium data and accounts</strong><span className="progress-status open-status">Preview / incomplete</span></div><p>Tank data currently uses browser-local preview storage. Secure account-linked persistence, recovery, backups and data separation still need implementation and testing.</p><small>Next: implement and test secure per-user, per-tank storage and recovery.</small></article>
+                    <article className="progress-task"><div><strong>AI Search and Fault Finding</strong><span className="progress-status open-status">Partially implemented</span></div><p>AI search has a working UI path that depends on authentication and a configured backend. Fault Finding currently records observations; it does not yet provide a validated diagnostic engine.</p><small>Next: verify backend availability, evidence handling, uncertainty and safe triage behaviour.</small></article>
+                    <article className="progress-task"><div><strong>Compatibility Checker and Chemistry</strong><span className="progress-status open-status">Partially implemented</span></div><p>Some local evidence and educational content exist, but complete species-specific compatibility reasoning and comprehensive chemistry guidance are still outstanding.</p><small>Next: complete evidence coverage, context-dependent explanations, safety rules and acceptance tests.</small></article>
+                  </section>
+                  <section className="progress-group">
+                    <div className="progress-group-heading"><h3>5. Security and release readiness</h3><span>Not ready for public launch</span></div>
+                    <article className="progress-task"><div><strong>Admin permissions and privacy</strong><span className="progress-status high-status">Not implemented / verify</span></div><p>This progress page is currently visible in the app to anyone who can access the preview URL. There is no verified admin-role restriction yet.</p><small>Next: before wider sharing, add real role-based access control enforced server-side and protect internal project information.</small></article>
+                    <article className="progress-task"><div><strong>Marketplace stays disabled</strong><span className="progress-status retest-status">Must verify</span></div><p>Marketplace must remain absent and inaccessible to ordinary users until deliberately activated, including direct routes and backend actions.</p><small>Next: complete route/API denial and security acceptance tests.</small></article>
+                    <article className="progress-task"><div><strong>Outstanding product requirement P-037</strong><span className="progress-status blocked-status">Blocked — detail missing</span></div><p>The exact separately requested page requirement has not yet been recovered. Its purpose must not be guessed.</p><small>Next: recover the original request and then scope, build and test the page.</small></article>
+                  </section>
+                  <div className="project-progress-links">
+                    <h3>Project records</h3>
+                    <a href="https://github.com/spanseg-gif/AA/blob/main/docs/MASTER_REGISTER.md" target="_blank" rel="noreferrer">Master Register ↗</a>
+                    <a href="https://github.com/spanseg-gif/AA/blob/main/docs/DEFECT_REGISTER.md" target="_blank" rel="noreferrer">Defect Register ↗</a>
+                    <a href="https://github.com/spanseg-gif/AA/blob/main/docs/ACCEPTANCE_TESTS.md" target="_blank" rel="noreferrer">Acceptance Tests ↗</a>
+                    <a href="https://github.com/spanseg-gif/AA/blob/main/docs/IMPLEMENTATION_STATUS.md" target="_blank" rel="noreferrer">Implementation Status ↗</a>
+                  </div>
+                  <p className="project-progress-warning"><AlertCircle size={16}/> Temporary visibility note: this page is not private. Anyone with access to the app can currently see it. Add administrator permissions before sharing the app more widely.</p>
+                </div>
+              )}
+
 
               {currentWaterType && (
                 <div className="selection-block">
