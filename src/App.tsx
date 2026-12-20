@@ -802,6 +802,21 @@ function App() {
                                     <details><summary>South African status</summary><p>{fish.profile.southAfricaStatus}</p></details>
                                   </div>
                                 </details>
+                                <details className="fish-dossier-details">
+                                  <summary>Additional species research</summary>
+                                  <div className="fish-dossier-grid">
+                                    <details><summary>Lifespan and life history</summary><p>{fish.expandedResearch.lifespan}</p></details>
+                                    <details><summary>Natural diet</summary><p>{fish.expandedResearch.feedingInNature}</p></details>
+                                    <details><summary>Practical feeding guide</summary><p>{fish.expandedResearch.feedingInAquarium}</p></details>
+                                    <details><summary>Behaviour and social needs</summary><p>{fish.expandedResearch.behaviour}</p></details>
+                                    <details><summary>Aquarium layout and setup</summary><p>{fish.expandedResearch.aquariumSetup}</p></details>
+                                    <details><summary>How to tell males and females apart</summary><p>{fish.expandedResearch.sexing}</p></details>
+                                    <details><summary>Health, quarantine and warning signs</summary><p>{fish.expandedResearch.healthAndQuarantine}</p></details>
+                                    <details><summary>Conservation, sourcing and South African context</summary><p>{fish.expandedResearch.conservationAndSourcing}</p></details>
+                                    <details><summary>Evidence limitations</summary><p>{fish.expandedResearch.evidenceNotes}</p></details>
+                                    <details><summary>Supporting sources</summary><ul>{fish.expandedResearch.sources.map(source => <li key={source.url}><a href={source.url} target="_blank" rel="noreferrer">{source.label}</a></li>)}</ul></details>
+                                  </div>
+                                </details>
                                 <div className="fish-preview-actions"><button className="text-button" onClick={() => { setDemoFishName(fish.commonName); navigate('My Aquarium'); }}>Use in tank test</button></div>
                                 <small>Evidence: {fish.evidenceLevel} · {fish.status}</small>
                               </article>
