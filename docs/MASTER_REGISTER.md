@@ -1,6 +1,6 @@
 # Aquarium Adventures — Master Product, Research, File and Delivery Register
 
-**Register version:** 2.1 — updated with 20 December 2026 decisions and implementation evidence  
+**Register version:** 2.2 — corrected Batch 001 visibility status and reconciled current GitHub evidence  
 **Date:** 20 December 2026  
 **Repository:** spanseg-gif/AA  
 **Purpose:** This is the controlling register for the complete Aquarium Adventures product implemented in the GitHub `main` project. It defines what the product must contain, how it is organised, what research is required, where project files belong, and how completion is verified. Base44 is historical only and is not an active development target.
@@ -911,7 +911,7 @@ GitHub Actions workflow `Build and type-check` run #8 completed successfully for
 
 ---
 
-## Register update — 20 December 2026 (Version 2.1)
+## Register update — 20 December 2026 (Version 2.2)
 
 ### Catalogue research field standard
 
@@ -942,3 +942,27 @@ For each relevant fish and aquatic-organism research record, capture the followi
 ### Version 2.1 status rule
 
 This register records requirements and evidence; it does not replace acceptance testing. Candidate visibility, profile approval, and public publication are separate states. Never describe the Batch 001 records as completed profiles.
+
+
+## Register continuation — 20 December 2026 (Version 2.2)
+
+### Correction: Batch 001 fish-directory visibility
+
+The Version 2.1 statement that all 17 Batch 001 fish records had been mapped into browse groups was premature and is withdrawn as an implementation claim. A source inspection of `src/App.tsx` confirms:
+
+- The `BATCH_001_FISH_GROUPS` mapping and `BATCH_001_FISH_SECTIONS` list are declared.
+- `BATCH_001_FISH_SECTIONS` is not consumed by the fish-directory rendering path.
+- The Batch 001 records are rendered by the separate Research Library component; this does not make them visible in the Fresh Water fish category/subcategory browse flow.
+- Therefore DEF-020 remains OPEN. Do not describe the fish-directory visibility problem as fixed until the records appear in the intended browse groups and the result is manually verified on mobile and desktop.
+
+The successful build/deployment for commit `ce6a0d2` verifies that commit was deployed; it does not verify the intended directory behaviour. The latest repository reconciliation commit is `a140f70364e986b8658d947f7969a9af5efb975e`. Its build passed; its GitHub Pages deployment was still in progress at the time of this register update.
+
+### Register maintenance findings
+
+- The current homepage primary selections in `src/App.tsx` are Fresh Water, Marine Water, Brackish Water, Chemistry and Food. This is the controlling set.
+- The Roadmap contained obsolete Phase 1 checkbox wording naming Fish, Shrimp, Plants, Snails and Chemistry as the five homepage selections. That wording is corrected in the supporting roadmap.
+- P-037 remains unresolved: the exact separately requested page has not been recovered. Do not invent its purpose or close it.
+- The historical catalogue-batch reconciliation, canonical identity/duplicate review, incomplete provenance, water-type assignment, and mobile/browser acceptance testing remain open.
+- Automated compilation and deployment are not substitutes for user-facing acceptance tests.
+
+Version 2.2 is a documentation correction and status reconciliation. It does not claim the Batch 001 fish browse issue is resolved or that any research candidate is an approved profile.
