@@ -26,6 +26,8 @@ export type PlantCatalogueRecord = {
   evidenceUrl: string;
   evidenceLabel: string;
   evidenceLevel: 'Moderate' | 'Limited';
+  researchSummary?: string[];
+  researchReferences?: { title: string; publisher: string; url: string; supports: string[]; limitations?: string }[];
   imageStatus: 'Not cleared — no image displayed';
   regulatoryFlag?: string;
   southAfricaRegulatoryReview: string;
@@ -49,7 +51,9 @@ export const FRESHWATER_PLANT_BATCH_01: PlantCatalogueRecord[] = [
     imageStatus: 'Not cleared — no image displayed',
     southAfricaRegulatoryReview: 'Pending — check current DFFE / SANBI requirements before any import, trade, possession or release guidance',
     batch: 1,
-    status: 'Research preview — not yet a completed care profile',
+        researchSummary: ["Native to Cameroon, West Africa; grows submerged or emersed.","Slow-growing rhizome plant, usually 5–10 cm tall; low light/partial shade and 22–26 °C are supported by NParks horticultural guidance.","Attach to wood or stone and keep the rhizome uncovered; buried rhizomes can rot. Propagate by rhizome division.","Tolerates broad pH (5.5–8.0 in NParks source); CO₂ and added fertiliser are usually not essential."],
+    researchReferences: [{"title":"NParks Flora & Fauna Web","publisher":"NParks Flora & Fauna Web","url":"https://www.nparks.gov.sg/florafaunaweb/flora/5/7/5757","supports":["growthForm","lightDemand","growthRate","placement","propagation","emersedAndSubmersedForms","water parameters"],"limitations":"Plant nursery or horticultural care reference; confirm exact cultivar/variety and local water conditions before treating this as a universal range."},{"title":"Tropica Aquarium Plants","publisher":"Tropica Aquarium Plants","url":"https://tropica.com/en/plants/plantdetails/Anubiasbarterivar.nana%28101YWS%29/4548","supports":["growthForm","placement","growthRate","lightDemand","co2Demand","propagation"],"limitations":"Plant nursery or horticultural care reference; confirm exact cultivar/variety and local water conditions before treating this as a universal range."}],
+status: 'Research preview — not yet a completed care profile',
   },
   {
     id: 'microsorum-pteropus',
@@ -66,7 +70,9 @@ export const FRESHWATER_PLANT_BATCH_01: PlantCatalogueRecord[] = [
     imageStatus: 'Not cleared — no image displayed',
     southAfricaRegulatoryReview: 'Pending — check current DFFE / SANBI requirements before any import, trade, possession or release guidance',
     batch: 1,
-    status: 'Research preview — not yet a completed care profile',
+        researchSummary: ["Native across tropical/subtropical Asia; an epiphytic fern with creeping rhizome.","Very easy and slow-growing; attach to rocks or driftwood rather than burying the rhizome.","Low to moderate light is suitable; intense light can cause transparent patches or leaf melt.","Propagate by rhizome division; daughter plantlets may develop on mature leaves."],
+    researchReferences: [{"title":"Flowgrow Aquatic Plant Database","publisher":"Flowgrow Aquatic Plant Database","url":"https://www.flowgrow.de/db/aquaticplants/microsorum-pteropus","supports":["growthForm","placement","growthRate","lightDemand","propagation","emersedAndSubmersedForms"],"limitations":"Plant nursery or horticultural care reference; confirm exact cultivar/variety and local water conditions before treating this as a universal range."},{"title":"London Aquaria Society","publisher":"London Aquaria Society","url":"https://www.londonaquariasociety.com/wp-content/uploads/2018/10/October-2018-Newsletter.pdf#page=19","supports":["lightDemand","placement","propagation","growthRate"],"limitations":"Plant nursery or horticultural care reference; confirm exact cultivar/variety and local water conditions before treating this as a universal range."}],
+status: 'Research preview — not yet a completed care profile',
   },
   {
     id: 'bolbitis-heudelotii',
@@ -83,7 +89,9 @@ export const FRESHWATER_PLANT_BATCH_01: PlantCatalogueRecord[] = [
     imageStatus: 'Not cleared — no image displayed',
     southAfricaRegulatoryReview: 'Pending — check current DFFE / SANBI requirements before any import, trade, possession or release guidance',
     batch: 1,
-    status: 'Research preview — not yet a completed care profile',
+        researchSummary: ["West African aquatic fern naturally attached to rocks in flowing streams near the waterline.","Slow-growing rhizomatous fern, commonly 15–40 cm tall/wide; medium light and soft, slightly acidic water are preferred.","Do not bury the rhizome; attach to wood or stone. CO₂ can substantially improve growth.","Propagate by splitting the horizontal rhizome."],
+    researchReferences: [{"title":"Tropica Aquarium Plants","publisher":"Tropica Aquarium Plants","url":"https://tropica.com/products/bolbitis-heudelotii-006","supports":["growthForm","placement","growthRate","lightDemand","co2Demand","propagation","emersedAndSubmersedForms"],"limitations":"Plant nursery or horticultural care reference; confirm exact cultivar/variety and local water conditions before treating this as a universal range."},{"title":"AquariumTrader South Africa","publisher":"AquariumTrader South Africa","url":"https://aquariumtrader.co.za/product/rtg-bolbitis-heudelotii-2/","supports":["growthForm","placement","lightDemand","growthRate","co2Demand"],"limitations":"Plant nursery or horticultural care reference; confirm exact cultivar/variety and local water conditions before treating this as a universal range."}],
+status: 'Research preview — not yet a completed care profile',
   },
   {
     id: 'cryptocoryne-wendtii',
@@ -100,7 +108,9 @@ export const FRESHWATER_PLANT_BATCH_01: PlantCatalogueRecord[] = [
     imageStatus: 'Not cleared — no image displayed',
     southAfricaRegulatoryReview: 'Pending — check current DFFE / SANBI requirements before any import, trade, possession or release guidance',
     batch: 1,
-    status: 'Research preview — not yet a completed care profile',
+        researchSummary: ["Sri Lankan rosette plant; cultivar forms vary in leaf shape and colour.","The Tropica 'Tropica' cultivar has leaves around 10–20 cm and a rosette around 10–20 cm wide.","Hardy and suitable for low light; tolerates hard water and shade. Root-zone nutrition supports growth.","Allow stability after planting; Cryptocoryne forms may shed leaves after relocation, so avoid repeated disturbance."],
+    researchReferences: [{"title":"Tropica Aquarium Plants","publisher":"Tropica Aquarium Plants","url":"https://tropica.com/products/cryptocoryne-wendtii-tropica-109e","supports":["growthForm","placement","growthRate","lightDemand","co2Demand","nutrientDemand","emersedAndSubmersedForms"],"limitations":"Plant nursery or horticultural care reference; confirm exact cultivar/variety and local water conditions before treating this as a universal range."}],
+status: 'Research preview — not yet a completed care profile',
   },
   {
     id: 'cryptocoryne-parva',
@@ -117,7 +127,9 @@ export const FRESHWATER_PLANT_BATCH_01: PlantCatalogueRecord[] = [
     imageStatus: 'Not cleared — no image displayed',
     southAfricaRegulatoryReview: 'Pending — check current DFFE / SANBI requirements before any import, trade, possession or release guidance',
     batch: 1,
-    status: 'Research preview — not yet a completed care profile',
+        researchSummary: ["Small Sri Lankan rosette plant and one of the smallest Cryptocoryne species.","Slow-growing foreground plant, usually around 4–10 cm; carpet formation takes months rather than weeks.","Requires more light than many other Cryptocoryne species; root fertiliser is useful, and CO₂ can accelerate growth but is not essential.","Plant individual portions a few centimetres apart and allow runners to fill the space."],
+    researchReferences: [{"title":"Aquarium Industries","publisher":"Aquarium Industries","url":"https://www.aquariumindustries.com.au/product/crypt-parva/","supports":["growthForm","placement","growthRate","lightDemand","co2Demand","nutrientDemand","propagation"],"limitations":"Plant nursery or horticultural care reference; confirm exact cultivar/variety and local water conditions before treating this as a universal range."},{"title":"AZAqua","publisher":"AZAqua","url":"https://www.azaqua.nl/en/foreground-plants/cryptocoryne-parva","supports":["growthForm","placement","growthRate","lightDemand","co2Demand","nutrientDemand","propagation"],"limitations":"Plant nursery or horticultural care reference; confirm exact cultivar/variety and local water conditions before treating this as a universal range."}],
+status: 'Research preview — not yet a completed care profile',
   },
   {
     id: 'echinodorus-grisebachii',
@@ -134,7 +146,9 @@ export const FRESHWATER_PLANT_BATCH_01: PlantCatalogueRecord[] = [
     imageStatus: 'Not cleared — no image displayed',
     southAfricaRegulatoryReview: 'Pending — check current DFFE / SANBI requirements before any import, trade, possession or release guidance',
     batch: 1,
-    status: 'Research preview — not yet a completed care profile',
+        researchSummary: ["South American sword plant sold as Echinodorus grisebachii 'Bleherae'; historical trade names include Echinodorus bleheri and 'paniculatus'.","Large, fast-growing rosette reaching roughly 20–50 cm; best suited to medium/large aquaria.","Easy and tolerant of relatively low light; nutrient-rich substrate promotes growth and CO₂ is generally optional.","Remove older leaves and manage placement because mature leaves can shade smaller plants."],
+    researchReferences: [{"title":"Tropica Aquarium Plants","publisher":"Tropica Aquarium Plants","url":"https://tropica.com/products/echinodorus-grisebachii-bleherae-071","supports":["growthForm","placement","growthRate","lightDemand","co2Demand","nutrientDemand","propagation"],"limitations":"Plant nursery or horticultural care reference; confirm exact cultivar/variety and local water conditions before treating this as a universal range."}],
+status: 'Research preview — not yet a completed care profile',
   },
   {
     id: 'bacopa-caroliniana',
@@ -151,7 +165,9 @@ export const FRESHWATER_PLANT_BATCH_01: PlantCatalogueRecord[] = [
     imageStatus: 'Not cleared — no image displayed',
     southAfricaRegulatoryReview: 'Pending — check current DFFE / SANBI requirements before any import, trade, possession or release guidance',
     batch: 1,
-    status: 'Research preview — not yet a completed care profile',
+        researchSummary: ["North American stem plant, not South American.","Slow-growing, undemanding stems around 10–30 cm; best planted in small groups.","Easy beginner plant; low to moderate light and low/optional CO₂. Brighter light improves compact growth and colour.","Propagate by cutting side shoots and replanting; damaged stems/leaves can release a noticeable scent."],
+    researchReferences: [{"title":"Tropica Aquarium Plants","publisher":"Tropica Aquarium Plants","url":"https://tropica.com/en/plants/plantdetails/4464/4464","supports":["growthForm","placement","growthRate","lightDemand","co2Demand","propagation"],"limitations":"Plant nursery or horticultural care reference; confirm exact cultivar/variety and local water conditions before treating this as a universal range."},{"title":"Tropica Bacopa product profile","publisher":"Tropica Bacopa product profile","url":"https://tropica.com/products/bacopa-caroliniana-043-mp-043-mp","supports":["growthForm","placement","growthRate","lightDemand","co2Demand","propagation"],"limitations":"Plant nursery or horticultural care reference; confirm exact cultivar/variety and local water conditions before treating this as a universal range."}],
+status: 'Research preview — not yet a completed care profile',
   },
   {
     id: 'rotala-rotundifolia',
@@ -168,7 +184,9 @@ export const FRESHWATER_PLANT_BATCH_01: PlantCatalogueRecord[] = [
     imageStatus: 'Not cleared — no image displayed',
     southAfricaRegulatoryReview: 'Pending — check current DFFE / SANBI requirements before any import, trade, possession or release guidance',
     batch: 1,
-    status: 'Research preview — not yet a completed care profile',
+        researchSummary: ["Southeast Asian stem plant; submerged aquarium forms usually have narrow leaves, while round leaves are more typical of emersed/marsh growth.","Medium-growing stem plant, 15–30+ cm; forms side shoots and dense bushes.","Easy and relatively undemanding; good light intensifies red colour. CO₂ demand is low and a broad water-hardness range is tolerated.","Prune frequently to prevent lower leaves being shaded; replant cuttings to propagate."],
+    researchReferences: [{"title":"Tropica Aquarium Plants","publisher":"Tropica Aquarium Plants","url":"https://tropica.com/products/rotala-rotundifolia-033","supports":["growthForm","placement","growthRate","lightDemand","co2Demand","propagation","emersedAndSubmersedForms"],"limitations":"Plant nursery or horticultural care reference; confirm exact cultivar/variety and local water conditions before treating this as a universal range."}],
+status: 'Research preview — not yet a completed care profile',
   },
   {
     id: 'ludwigia-repens',
@@ -185,7 +203,9 @@ export const FRESHWATER_PLANT_BATCH_01: PlantCatalogueRecord[] = [
     imageStatus: 'Not cleared — no image displayed',
     southAfricaRegulatoryReview: 'Pending — check current DFFE / SANBI requirements before any import, trade, possession or release guidance',
     batch: 1,
-    status: 'Research preview — not yet a completed care profile',
+        researchSummary: ["North American stem plant; aquarium trade includes red cultivar 'Rubin', which should not be confused with every wild-type Ludwigia repens.","The 'Rubin' cultivar grows around 20–50 cm; medium growth.","Easy to grow; medium light improves red colour while insufficient light can cause lower-leaf loss. CO₂ requirement is low in Tropica's cultivar profile.","Plant in groups and prune regularly to encourage bushier growth; propagate from cuttings."],
+    researchReferences: [{"title":"Tropica Aquarium Plants","publisher":"Tropica Aquarium Plants","url":"https://tropica.com/collections/all-products/products/ludwigia-repens-rubin","supports":["growthForm","placement","growthRate","lightDemand","co2Demand","propagation"],"limitations":"Plant nursery or horticultural care reference; confirm exact cultivar/variety and local water conditions before treating this as a universal range."}],
+status: 'Research preview — not yet a completed care profile',
   },
   {
     id: 'staurogyne-repens',
@@ -202,7 +222,9 @@ export const FRESHWATER_PLANT_BATCH_01: PlantCatalogueRecord[] = [
     imageStatus: 'Not cleared — no image displayed',
     southAfricaRegulatoryReview: 'Pending — check current DFFE / SANBI requirements before any import, trade, possession or release guidance',
     batch: 1,
-    status: 'Research preview — not yet a completed care profile',
+        researchSummary: ["South American plant recorded from Rio Cristalino in the southern Amazon.","Compact foreground plant, usually 5–10 cm; medium growth and naturally bushy form.","Low light causes more upright growth and fewer side shoots; brighter light supports a denser creeping carpet. CO₂ is low/optional but can improve growth.","Plant stems separately and trim upright shoots to encourage horizontal creeping shoots."],
+    researchReferences: [{"title":"Tropica Aquarium Plants","publisher":"Tropica Aquarium Plants","url":"https://tropica.com/en/plants/plantdetails/?id=4481","supports":["growthForm","placement","growthRate","lightDemand","co2Demand","propagation"],"limitations":"Plant nursery or horticultural care reference; confirm exact cultivar/variety and local water conditions before treating this as a universal range."},{"title":"AZAqua","publisher":"AZAqua","url":"https://www.azaqua.nl/en/in-vitro-plants/staurogyne-repens","supports":["growthForm","placement","growthRate","lightDemand","co2Demand","nutrientDemand"],"limitations":"Plant nursery or horticultural care reference; confirm exact cultivar/variety and local water conditions before treating this as a universal range."}],
+status: 'Research preview — not yet a completed care profile',
   },
   {
     id: 'limnobium-laevigatum',
@@ -219,7 +241,9 @@ export const FRESHWATER_PLANT_BATCH_01: PlantCatalogueRecord[] = [
     imageStatus: 'Not cleared — no image displayed',
     southAfricaRegulatoryReview: 'Pending — check current DFFE / SANBI requirements before any import, trade, possession or release guidance',
     batch: 1,
-    status: 'Research preview — not yet a completed care profile',
+        researchSummary: ["South American floating plant with broad rosettes and long fine roots that shelter fry, shrimp and surface fish.","Easy, medium-growing floating plant; leaves commonly 5–15 cm wide.","Low light and low CO₂ demand; grows faster when nutrients and light are available. Open aquaria are particularly suitable.","Thin regularly to prevent surface cover from shading submerged plants; remove surplus responsibly and never release into waterways."],
+    researchReferences: [{"title":"Tropica Aquarium Plants","publisher":"Tropica Aquarium Plants","url":"https://tropica.com/products/limnobium-laevigatum","supports":["growthForm","placement","growthRate","lightDemand","co2Demand","nutrientDemand","propagation"],"limitations":"Plant nursery or horticultural care reference; confirm exact cultivar/variety and local water conditions before treating this as a universal range."},{"title":"AZAqua","publisher":"AZAqua","url":"https://www.azaqua.nl/en/in-vitro-plants/limnobium-laevigatum","supports":["growthForm","placement","growthRate","lightDemand","co2Demand"],"limitations":"Plant nursery or horticultural care reference; confirm exact cultivar/variety and local water conditions before treating this as a universal range."}],
+status: 'Research preview — not yet a completed care profile',
   },
   {
     id: 'phyllanthus-fluitans',
@@ -236,7 +260,9 @@ export const FRESHWATER_PLANT_BATCH_01: PlantCatalogueRecord[] = [
     imageStatus: 'Not cleared — no image displayed',
     southAfricaRegulatoryReview: 'Pending — check current DFFE / SANBI requirements before any import, trade, possession or release guidance',
     batch: 1,
-    status: 'Research preview — not yet a completed care profile',
+        researchSummary: ["South American floating plant with water-repellent round leaves and often red roots; leaf colour ranges green/brown to deep red.","Easy floating plant; red coloration is strongest with good light and adequate nutrients.","Lower surface movement helps it spread; it may shade submerged plants if allowed to cover the surface.","Propagates readily by branching; remove excess and never release into natural waterways."],
+    researchReferences: [{"title":"Tropica Aquarium Plants","publisher":"Tropica Aquarium Plants","url":"https://stagetropica.conicio.dk/en/articles/phyllanthus-fluitans/","supports":["growthForm","placement","growthRate","lightDemand","nutrientDemand","propagation"],"limitations":"Plant nursery or horticultural care reference; confirm exact cultivar/variety and local water conditions before treating this as a universal range."}],
+status: 'Research preview — not yet a completed care profile',
   },
   {
     id: 'taxiphyllum-barbieri',
@@ -253,7 +279,9 @@ export const FRESHWATER_PLANT_BATCH_01: PlantCatalogueRecord[] = [
     imageStatus: 'Not cleared — no image displayed',
     southAfricaRegulatoryReview: 'Pending — check current DFFE / SANBI requirements before any import, trade, possession or release guidance',
     batch: 1,
-    status: 'Research preview — not yet a completed care profile',
+        researchSummary: ["Southeast Asian moss, commonly called Java moss; historically confused in aquarium trade with Vesicularia dubyana.","Hardy, medium-growing moss forming roughly 3–10 cm mats; low light and CO₂ are tolerated.","Attach to rock or wood with thread/line until it takes hold; trim if growth becomes too dense.","Propagate by division or cuttings; provides cover for fry and shrimp."],
+    researchReferences: [{"title":"Tropica Aquarium Plants","publisher":"Tropica Aquarium Plants","url":"https://tropica.com/products/taxiphyllum-barbieri-bogor-moss-003-tc","supports":["growthForm","placement","growthRate","lightDemand","co2Demand","propagation"],"limitations":"Plant nursery or horticultural care reference; confirm exact cultivar/variety and local water conditions before treating this as a universal range."},{"title":"ADA South Africa","publisher":"ADA South Africa","url":"https://www.adasouthafrica.co.za/product/taxiphyllum-barbieri-java-moss/","supports":["growthForm","placement","growthRate","lightDemand","co2Demand","propagation"],"limitations":"Plant nursery or horticultural care reference; confirm exact cultivar/variety and local water conditions before treating this as a universal range."}],
+status: 'Research preview — not yet a completed care profile',
   },
   {
     id: 'vesicularia-montagnei',
@@ -270,7 +298,9 @@ export const FRESHWATER_PLANT_BATCH_01: PlantCatalogueRecord[] = [
     imageStatus: 'Not cleared — no image displayed',
     southAfricaRegulatoryReview: 'Pending — check current DFFE / SANBI requirements before any import, trade, possession or release guidance',
     batch: 1,
-    status: 'Research preview — not yet a completed care profile',
+        researchSummary: ["South American moss with side branches resembling fir/Christmas tree branches; distinct from ordinary Java moss.","Slow-growing and more demanding than Java moss; usually 1–3 cm tall.","Medium light and low CO₂; attaches to roots and stones but needs time to establish.","Prune to maintain shape; keep taxonomic identity distinct from misapplied Vesicularia dubyana trade names."],
+    researchReferences: [{"title":"Tropica Aquarium Plants","publisher":"Tropica Aquarium Plants","url":"https://tropica.com/products/vesicularia-montagnei-christmas-moss-003a-yws","supports":["growthForm","placement","growthRate","lightDemand","co2Demand","propagation"],"limitations":"Plant nursery or horticultural care reference; confirm exact cultivar/variety and local water conditions before treating this as a universal range."},{"title":"AZAqua","publisher":"AZAqua","url":"https://www.azaqua.nl/en/in-vitro-plants/vesicularia-montagnei-christmas-","supports":["growthForm","placement","growthRate","lightDemand","co2Demand","propagation"],"limitations":"Plant nursery or horticultural care reference; confirm exact cultivar/variety and local water conditions before treating this as a universal range."}],
+status: 'Research preview — not yet a completed care profile',
   },
   {
     id: 'eleocharis-acicularis',
@@ -287,7 +317,9 @@ export const FRESHWATER_PLANT_BATCH_01: PlantCatalogueRecord[] = [
     imageStatus: 'Not cleared — no image displayed',
     southAfricaRegulatoryReview: 'Pending — check current DFFE / SANBI requirements before any import, trade, possession or release guidance',
     batch: 1,
-    status: 'Research preview — not yet a completed care profile',
+        researchSummary: ["Cosmopolitan aquatic sedge used as a foreground carpet plant.","Forms a medium-growing carpet about 6–15 cm tall once established.","Easy and adaptable, with low light and low CO₂ demands; an open, unshaded area helps carpet growth.","Spreads by runners; trim carefully if the carpet grows taller than desired."],
+    researchReferences: [{"title":"Tropica Aquarium Plants","publisher":"Tropica Aquarium Plants","url":"https://tropica.com/products/eleocharis-acicularis","supports":["growthForm","placement","growthRate","lightDemand","co2Demand","propagation"],"limitations":"Plant nursery or horticultural care reference; confirm exact cultivar/variety and local water conditions before treating this as a universal range."}],
+status: 'Research preview — not yet a completed care profile',
   },
   {
     id: 'marsilea-hirsuta',
@@ -304,7 +336,9 @@ export const FRESHWATER_PLANT_BATCH_01: PlantCatalogueRecord[] = [
     imageStatus: 'Not cleared — no image displayed',
     southAfricaRegulatoryReview: 'Pending — check current DFFE / SANBI requirements before any import, trade, possession or release guidance',
     batch: 1,
-    status: 'Research preview — not yet a completed care profile',
+        researchSummary: ["Native to Australia; a creeping aquatic fern, not a grass.","Leaf form changes after submerging and varies with growth conditions; Tropica reports 2–10 cm forms and a 5–20+ cm potential height range.","Easy carpet plant with low light and low CO₂ demand; medium growth. It spreads by runners and roots anchor well in substrate.","Allow a transition period after planting; trim runners and replant portions to fill gaps."],
+    researchReferences: [{"title":"Tropica","publisher":"Tropica","url":"https://tropica.com/products/marsilea-hirsuta?variant=53816296440146","supports":["growthForm","placement","growthRate","lightDemand","co2Demand","propagation"],"limitations":"Horticultural or specialist plant reference; confirm exact cultivar, growth form and local aquarium conditions before treating values as universal."},{"title":"NParks","publisher":"NParks","url":"https://www.nparks.gov.sg/florafaunaweb/flora/5/7/5754","supports":["growthForm","placement","propagation","emersedAndSubmersedForms"],"limitations":"Horticultural or specialist plant reference; confirm exact cultivar, growth form and local aquarium conditions before treating values as universal."}],
+status: 'Research preview — not yet a completed care profile',
   },
   {
     id: 'helanthium-tenellum',
@@ -322,7 +356,9 @@ export const FRESHWATER_PLANT_BATCH_01: PlantCatalogueRecord[] = [
     southAfricaRegulatoryReview: 'HIGH-PRIORITY LEGAL REVIEW — the 2020 DFFE invasive-species list names Echinodorus tenellus as Category 1b; verify whether this taxon is treated as a synonym of Helanthium tenellum before any public availability or care guidance',
     regulatoryFlag: 'Potential match to Echinodorus tenellus, listed Category 1b in the 2020 South African invasive-species list; taxonomy and legal scope require confirmation.',
     batch: 1,
-    status: 'Research preview — not yet a completed care profile',
+        researchSummary: ["Native to South America; synonym Echinodorus tenellus is common in older aquarium literature.","Creeping rosette 5–15 cm tall, spreading by underground runners; can grow emergent or submerged.","Fine sand/nutrient-rich substrate and bright light support a dense foreground carpet; CO₂ is not essential but speeds growth. NParks reports pH 5.5–7.5 and 18–28 °C.","Trim damaged leaves and propagate by runners/stolons."],
+    researchReferences: [{"title":"NParks","publisher":"NParks","url":"https://www.nparks.gov.sg/florafaunaweb/flora/5/7/5754","supports":["growthForm","placement","growthRate","lightDemand","co2Demand","propagation","emersedAndSubmersedForms"],"limitations":"Horticultural or specialist plant reference; confirm exact cultivar, growth form and local aquarium conditions before treating values as universal."},{"title":"Biotope Aquarium Project","publisher":"Biotope Aquarium Project","url":"https://biotopeaquariumproject.com/plant/helanthium-tenellum-hbleher/","supports":["growthForm","placement","lightDemand","co2Demand","nutrientDemand"],"limitations":"Horticultural or specialist plant reference; confirm exact cultivar, growth form and local aquarium conditions before treating values as universal."},{"title":"Tropica","publisher":"Tropica","url":"https://tropica.com/products/helanthium-tenellum-green","supports":["growthForm","placement","growthRate","lightDemand","co2Demand"],"limitations":"Horticultural or specialist plant reference; confirm exact cultivar, growth form and local aquarium conditions before treating values as universal."}],
+status: 'Research preview — not yet a completed care profile',
   },
   {
     id: 'crinum-calamistratum',
@@ -339,7 +375,9 @@ export const FRESHWATER_PLANT_BATCH_01: PlantCatalogueRecord[] = [
     imageStatus: 'Not cleared — no image displayed',
     southAfricaRegulatoryReview: 'Pending — check current DFFE / SANBI requirements before any import, trade, possession or release guidance',
     batch: 1,
-    status: 'Research preview — not yet a completed care profile',
+        researchSummary: ["West/Central African bulb plant with narrow, strongly curled dark-green leaves; leaves may reach 40–120 cm.","Slow-growing and best as a solitary midground/background plant in larger aquaria; it is generally not eaten by herbivorous fish.","Low to medium light and low/optional CO₂; NParks reports pH 6.8–7.5 and 24–28 °C. Tolerates varied water hardness.","Plant bulb with about one-third above substrate; burying too deeply can cause rot. Propagate by side bulbs/division."],
+    researchReferences: [{"title":"NParks","publisher":"NParks","url":"https://www.nparks.gov.sg/florafaunaweb/flora/5/7/5733","supports":["growthForm","placement","growthRate","lightDemand","co2Demand","propagation","water parameters"],"limitations":"Horticultural or specialist plant reference; confirm exact cultivar, growth form and local aquarium conditions before treating values as universal."},{"title":"Tropica","publisher":"Tropica","url":"https://stagetropica.conicio.dk/en/plants/plantdetails/Crinumcalamistratum%28094A%29/4541","supports":["growthForm","placement","growthRate","lightDemand","co2Demand","propagation"],"limitations":"Horticultural or specialist plant reference; confirm exact cultivar, growth form and local aquarium conditions before treating values as universal."},{"title":"Aquarium Co-op","publisher":"Aquarium Co-op","url":"https://www.aquariumcoop.com/products/crinum-calamistratum","supports":["plantingOrAttachment","propagation","nutrientDemand"],"limitations":"Horticultural or specialist plant reference; confirm exact cultivar, growth form and local aquarium conditions before treating values as universal."}],
+status: 'Research preview — not yet a completed care profile',
   },
   {
     id: 'aponogeton-crispus',
@@ -356,7 +394,9 @@ export const FRESHWATER_PLANT_BATCH_01: PlantCatalogueRecord[] = [
     imageStatus: 'Not cleared — no image displayed',
     southAfricaRegulatoryReview: 'Pending — check current DFFE / SANBI requirements before any import, trade, possession or release guidance',
     batch: 1,
-    status: 'Research preview — not yet a completed care profile',
+        researchSummary: ["Native to Sri Lanka and southern India; bulb/tuber plant with wavy, translucent light-green leaves, often 25–50 cm long.","Fast-growing and suitable for midground/background; soft, slightly acidic water and nutrient-rich substrate support best growth.","Sources differ on dormancy: Tropica-derived profiles report it does not need a dormant period in aquaria, while some hobby sources report occasional dormancy. Do not remove a healthy bulb automatically.","Plant bulb on or partly above substrate; do not bury fully. Propagate by seed; flowers may appear above water."],
+    researchReferences: [{"title":"UK Aquatic Plant Society / Tropica source","publisher":"UK Aquatic Plant Society / Tropica source","url":"https://www.ukaps.org/forum/plants/aponogeton-crispus.22/","supports":["growthForm","placement","growthRate","lightDemand","co2Demand","propagation"],"limitations":"Horticultural or specialist plant reference; confirm exact cultivar, growth form and local aquarium conditions before treating values as universal."},{"title":"Flowgrow","publisher":"Flowgrow","url":"https://www.flowgrow.de/db/aquaticplants/aponogeton-crispus","supports":["growthForm","placement","growthRate","lightDemand","propagation"],"limitations":"Horticultural or specialist plant reference; confirm exact cultivar, growth form and local aquarium conditions before treating values as universal."},{"title":"Aquarium Co-op","publisher":"Aquarium Co-op","url":"https://www.aquariumcoop.com/products/aponogeton-crispus","supports":["plantingOrAttachment","propagation","nutrientDemand"],"limitations":"Horticultural or specialist plant reference; confirm exact cultivar, growth form and local aquarium conditions before treating values as universal."}],
+status: 'Research preview — not yet a completed care profile',
   },
   {
     id: 'vallisneria-spiralis',
@@ -373,7 +413,9 @@ export const FRESHWATER_PLANT_BATCH_01: PlantCatalogueRecord[] = [
     imageStatus: 'Not cleared — no image displayed',
     southAfricaRegulatoryReview: 'Pending — check current DFFE / SANBI requirements before any import, trade, possession or release guidance',
     batch: 1,
-    status: 'Research preview — not yet a completed care profile',
+        researchSummary: ["Old World aquatic rosette plant; aquarium cultivars such as 'Tiger' have striped leaves and should be recorded as cultivars rather than assumed wild-type.","Fast-growing ribbon-leaved background plant; Tropica 'Tiger' leaves about 30–50 cm long and 1–2 cm wide.","Easy, low light and low CO₂; tolerates a wide range of aquarium conditions.","Spreads by runners/stolons; thin daughter plants to manage spread and prevent excessive shading."],
+    researchReferences: [{"title":"Tropica","publisher":"Tropica","url":"https://tropica.com/products/vallisneria-spiralis-tiger","supports":["growthForm","placement","growthRate","lightDemand","co2Demand","propagation"],"limitations":"Horticultural or specialist plant reference; confirm exact cultivar, growth form and local aquarium conditions before treating values as universal."},{"title":"Tropica plant profile","publisher":"Tropica plant profile","url":"https://stagetropica.conicio.dk/en/plants/plantdetails/Vallisneriaspiralis%27Tiger%27%28055A%29/4503","supports":["growthForm","placement","growthRate","lightDemand","co2Demand","propagation"],"limitations":"Horticultural or specialist plant reference; confirm exact cultivar, growth form and local aquarium conditions before treating values as universal."}],
+status: 'Research preview — not yet a completed care profile',
   },
 ];
 
@@ -398,7 +440,9 @@ export const FRESHWATER_PLANT_BATCH_02: PlantCatalogueRecord[] = [
     imageStatus: 'Not cleared — no image displayed',
     southAfricaRegulatoryReview: 'Pending — check current DFFE / SANBI requirements before any import, trade, possession or release guidance',
     batch: 2,
-    status: 'Research preview — not yet a completed care profile',
+        researchSummary: ["Native to India; stem plant with brown patterned upper leaves and burgundy undersides.","Moderate growth, 15–40 cm tall and 10–20 cm wide; horizontal side shoots can attach to wood and rocks.","Medium light and medium CO₂ in Tropica's profile; brighter light keeps it compact and intensifies colour.","Pinch top shoots to maintain compact growth; side shoots root/attach to hardscape."],
+    researchReferences: [{"title":"Tropica","publisher":"Tropica","url":"https://tropica.com/products/hygrophila-pinnatifida-051a","supports":["growthForm","placement","growthRate","lightDemand","co2Demand","propagation"],"limitations":"Horticultural or specialist plant reference; confirm exact cultivar, growth form and local aquarium conditions before treating values as universal."},{"title":"Tropica plant profile","publisher":"Tropica plant profile","url":"https://stagetropica.conicio.dk/en/plants/plantdetails/Hygrophilapinnatifida%28051A%29/4486","supports":["growthForm","placement","growthRate","lightDemand","co2Demand","propagation"],"limitations":"Horticultural or specialist plant reference; confirm exact cultivar, growth form and local aquarium conditions before treating values as universal."}],
+status: 'Research preview — not yet a completed care profile',
   },
   {
     id: 'hygrophila-difformis',
@@ -415,7 +459,9 @@ export const FRESHWATER_PLANT_BATCH_02: PlantCatalogueRecord[] = [
     imageStatus: 'Not cleared — no image displayed',
     southAfricaRegulatoryReview: 'Pending — check current DFFE / SANBI requirements before any import, trade, possession or release guidance',
     batch: 2,
-    status: 'Research preview — not yet a completed care profile',
+        researchSummary: ["Native to South Asia; can grow emergent or fully submerged. Submerged leaves are finely divided/lacy; emersed leaves are smaller and serrated.","Fast-growing stem plant, around 20–50 cm; Tropica profile reports stems 20–30 cm tall and 6–12 cm wide.","Easy, low light and low CO₂; rapid nutrient uptake can help limit algae. USDA weed-risk assessment documents non-native establishment concerns outside native range.","Prune regularly and replant cuttings; do not release aquarium plants into waterways."],
+    researchReferences: [{"title":"Tropica","publisher":"Tropica","url":"https://tropica.com/products/hygrophila-difformis-051-bdt","supports":["growthForm","placement","growthRate","lightDemand","co2Demand","propagation"],"limitations":"Horticultural or specialist plant reference; confirm exact cultivar, growth form and local aquarium conditions before treating values as universal."},{"title":"USDA APHIS Weed Risk Assessment","publisher":"USDA APHIS Weed Risk Assessment","url":"https://www.aphis.usda.gov/media/document/85777/file#page=2","supports":["growthForm","emersedAndSubmersedForms","propagation","biosecurity"],"limitations":"Horticultural or specialist plant reference; confirm exact cultivar, growth form and local aquarium conditions before treating values as universal."}],
+status: 'Research preview — not yet a completed care profile',
   },
   {
     id: 'hygrophila-corymbosa',
@@ -432,7 +478,9 @@ export const FRESHWATER_PLANT_BATCH_02: PlantCatalogueRecord[] = [
     imageStatus: 'Not cleared — no image displayed',
     southAfricaRegulatoryReview: 'Pending — verify exact taxon against current DFFE lists and provincial requirements',
     batch: 2,
-    status: 'Research preview — not yet a completed care profile',
+        researchSummary: ["Native to Asia; broad-leaved stem plant with bright-green foliage.","Fast-growing and undemanding; Tropica reports 20–30+ cm height, low light and low CO₂, tolerating very soft to very hard water.","Frequent pruning promotes bushier growth; replant stem cuttings, which root readily.","Remove lower leaves before planting bunches and space stems for establishment."],
+    researchReferences: [{"title":"Tropica","publisher":"Tropica","url":"https://tropica.com/products/hygrophila-corymbosa","supports":["growthForm","placement","growthRate","lightDemand","co2Demand","propagation"],"limitations":"Horticultural or specialist plant reference; confirm exact cultivar, growth form and local aquarium conditions before treating values as universal."},{"title":"Tropica plant profile","publisher":"Tropica plant profile","url":"https://stagetropica.conicio.dk/en/plants/plantdetails/Hygrophilacorymbosa%28053BDT%29/4490","supports":["growthForm","placement","growthRate","lightDemand","co2Demand","propagation"],"limitations":"Horticultural or specialist plant reference; confirm exact cultivar, growth form and local aquarium conditions before treating values as universal."}],
+status: 'Research preview — not yet a completed care profile',
   },
   {
     id: 'alternanthera-reineckii',
@@ -449,7 +497,9 @@ export const FRESHWATER_PLANT_BATCH_02: PlantCatalogueRecord[] = [
     imageStatus: 'Not cleared — no image displayed',
     southAfricaRegulatoryReview: 'Pending — verify current DFFE lists and taxonomic identity before any legal-status statement',
     batch: 2,
-    status: 'Research preview — not yet a completed care profile',
+        researchSummary: ["South American stem plant; aquarium trade includes several cultivars with different leaf colours and growth forms.","Tropica 'Pink' grows around 25–50 cm; leaves have pink undersides and stronger light encourages red/pink coloration.","Medium light and medium CO₂ in the Tropica cultivar profile; good nutrient conditions support colour and growth.","Propagate by pinching terminal buds and replanting; pruning encourages side shoots. Confirm cultivar before applying exact care."],
+    researchReferences: [{"title":"Tropica 'Pink'","publisher":"Tropica 'Pink'","url":"https://tropica.com/products/alternanthera-reineckii-pink-023","supports":["growthForm","placement","growthRate","lightDemand","co2Demand","propagation"],"limitations":"Horticultural or specialist plant reference; confirm exact cultivar, growth form and local aquarium conditions before treating values as universal."},{"title":"Tropica 'Rosanervig'","publisher":"Tropica 'Rosanervig'","url":"https://tropica.com/products/alternanthera-reineckii-rosanervig-023d-clp","supports":["growthForm","placement","growthRate","lightDemand","co2Demand","propagation"],"limitations":"Horticultural or specialist plant reference; confirm exact cultivar, growth form and local aquarium conditions before treating values as universal."}],
+status: 'Research preview — not yet a completed care profile',
   },
   {
     id: 'rotala-wallichii',
@@ -466,7 +516,9 @@ export const FRESHWATER_PLANT_BATCH_02: PlantCatalogueRecord[] = [
     imageStatus: 'Not cleared — no image displayed',
     southAfricaRegulatoryReview: 'Pending — check current DFFE / SANBI requirements before any import, trade, possession or release guidance',
     batch: 2,
-    status: 'Research preview — not yet a completed care profile',
+        researchSummary: ["Asian fine-leaved stem plant, 15–30+ cm; medium growth.","Demanding plant; high light and CO₂ 15–25 mg/L promote red shoot tips. Soft, slightly acidic water is preferred.","Plant stems with space between them so light reaches lower growth; group planting gives best visual effect.","Prune and replant cuttings; lower leaves can be lost if shaded."],
+    researchReferences: [{"title":"AZAqua","publisher":"AZAqua","url":"https://www.azaqua.nl/en/midground-plants/rotala-wallichii","supports":["growthForm","placement","growthRate","lightDemand","co2Demand","propagation"],"limitations":"Horticultural or specialist plant reference; confirm exact cultivar, growth form and local aquarium conditions before treating values as universal."},{"title":"Tropica","publisher":"Tropica","url":"https://tropica.com/products/rotala-wallichii","supports":["growthForm","placement","growthRate","lightDemand","co2Demand","propagation"],"limitations":"Horticultural or specialist plant reference; confirm exact cultivar, growth form and local aquarium conditions before treating values as universal."}],
+status: 'Research preview — not yet a completed care profile',
   },
   {
     id: 'rotala-macrandra',
@@ -483,7 +535,9 @@ export const FRESHWATER_PLANT_BATCH_02: PlantCatalogueRecord[] = [
     imageStatus: 'Not cleared — no image displayed',
     southAfricaRegulatoryReview: 'Pending — check current DFFE / SANBI requirements before any import, trade, possession or release guidance',
     batch: 2,
-    status: 'Research preview — not yet a completed care profile',
+        researchSummary: ["South Asian stem plant; aquarium cultivar 'Japan' is somewhat easier than standard forms but still demanding.","Medium growth, around 20–30+ cm; high light and high CO₂, with soft water, support strong red coloration.","Plant in spaced groups to allow light penetration; shade causes lower leaves to deteriorate.","Trim longest stems 5–10 cm above substrate and replant tops."],
+    researchReferences: [{"title":"Tropica","publisher":"Tropica","url":"https://tropica.com/products/rotala-macrandra","supports":["growthForm","placement","growthRate","lightDemand","co2Demand","propagation"],"limitations":"Horticultural or specialist plant reference; confirm exact cultivar, growth form and local aquarium conditions before treating values as universal."},{"title":"ADA South Africa","publisher":"ADA South Africa","url":"https://www.adasouthafrica.co.za/product/rotala-macrandra/","supports":["growthForm","placement","lightDemand","co2Demand","propagation"],"limitations":"Horticultural or specialist plant reference; confirm exact cultivar, growth form and local aquarium conditions before treating values as universal."}],
+status: 'Research preview — not yet a completed care profile',
   },
   {
     id: 'limnophila-sessiliflora',
@@ -501,7 +555,9 @@ export const FRESHWATER_PLANT_BATCH_02: PlantCatalogueRecord[] = [
     southAfricaRegulatoryReview: 'Pending — HIGH-RISK REGULATORY HOLD: do not present as available or recommend import, possession, propagation, trade or release until current DFFE legal status is confirmed',
     regulatoryFlag: 'High-risk South African biosecurity hold; older regulatory sources identify this taxon as prohibited / invasive-risk.',
     batch: 2,
-    status: 'Research preview — not yet a completed care profile',
+        researchSummary: ["Native to Southeast Asia; historical aquarium common name Ambulia.","Fast-growing stem plant up to about 40 cm tall and 3–4 cm wide; can become leggy in low light.","Easy, low light and low CO₂; good growing conditions may produce runners across substrate.","Plant in groups; cuttings root readily and can be replanted."],
+    researchReferences: [{"title":"Tropica","publisher":"Tropica","url":"https://tropica.com/products/limnophila-sessiliflora-047","supports":["growthForm","placement","growthRate","lightDemand","co2Demand","propagation"],"limitations":"Horticultural or specialist plant reference; confirm exact cultivar, growth form and local aquarium conditions before treating values as universal."}],
+status: 'Research preview — not yet a completed care profile',
   },
   {
     id: 'limnophila-aromatica',
@@ -518,7 +574,9 @@ export const FRESHWATER_PLANT_BATCH_02: PlantCatalogueRecord[] = [
     imageStatus: 'Not cleared — no image displayed',
     southAfricaRegulatoryReview: 'Pending — check current DFFE / SANBI requirements before any import, trade, possession or release guidance',
     batch: 2,
-    status: 'Research preview — not yet a completed care profile',
+        researchSummary: ["Native across South and Southeast Asia; known as Rice Paddy Herb and grows in shallow ponds, rice fields and marshes.","Fast-growing stem plant, about 25–50 cm; submerged leaves can show purple undersides and become red under high light.","More demanding than L. sessiliflora; high light, nutrient-rich substrate and CO₂ support growth. Fishkeeper reports 22–28 °C and pH 5–7; verify local form.","Propagate by stem cuttings; trim regularly. Emergent growth has different leaf form and may flower above water."],
+    researchReferences: [{"title":"NParks","publisher":"NParks","url":"https://www.nparks.gov.sg/florafaunaweb/flora/5/6/5657","supports":["growthForm","placement","growthRate","lightDemand","propagation","emersedAndSubmersedForms"],"limitations":"Horticultural or specialist plant reference; confirm exact cultivar, growth form and local aquarium conditions before treating values as universal."},{"title":"Flowgrow","publisher":"Flowgrow","url":"https://www.flowgrow.de/db/aquaticplants/limnophila-aromatica","supports":["growthForm","placement","growthRate","lightDemand"],"limitations":"Horticultural or specialist plant reference; confirm exact cultivar, growth form and local aquarium conditions before treating values as universal."},{"title":"Fishkeeper","publisher":"Fishkeeper","url":"https://www.fishkeeper.co.uk/fish/plant/aquarium-plants/limnophila-aromatica-","supports":["growthForm","lightDemand","co2Demand","nutrientDemand"],"limitations":"Horticultural or specialist plant reference; confirm exact cultivar, growth form and local aquarium conditions before treating values as universal."}],
+status: 'Research preview — not yet a completed care profile',
   },
   {
     id: 'heteranthera-zosterifolia',
@@ -535,7 +593,9 @@ export const FRESHWATER_PLANT_BATCH_02: PlantCatalogueRecord[] = [
     imageStatus: 'Not cleared — no image displayed',
     southAfricaRegulatoryReview: 'Pending — check current DFFE / SANBI requirements before any import, trade, possession or release guidance',
     batch: 2,
-    status: 'Research preview — not yet a completed care profile',
+        researchSummary: ["South American stem plant; grows naturally in still waters and swampy regions in Brazil.","Fast-growing bushy stems, about 30–50 cm tall and 6–12 cm wide; forms many side shoots and water roots.","Low to medium light and medium CO₂; stronger light/CO₂ increase growth and leaf size. Good nutrient uptake can help control algae but requires regular pruning.","Replant cuttings/water-rooted shoots; allow some stems to reach surface for small blue flowers in open aquaria."],
+    researchReferences: [{"title":"Tropica","publisher":"Tropica","url":"https://tropica.com/en/plants/plantdetails/?id=4544","supports":["growthForm","placement","growthRate","lightDemand","co2Demand","propagation","emersedAndSubmersedForms"],"limitations":"Horticultural or specialist plant reference; confirm exact cultivar, growth form and local aquarium conditions before treating values as universal."},{"title":"Wazeers Aquariums South Africa","publisher":"Wazeers Aquariums South Africa","url":"https://www.wazeersaquariums.co.za/component/eshop/download-pdf?product_id=1299#page=1","supports":["growthForm","placement","growthRate","lightDemand","co2Demand","propagation"],"limitations":"Horticultural or specialist plant reference; confirm exact cultivar, growth form and local aquarium conditions before treating values as universal."}],
+status: 'Research preview — not yet a completed care profile',
   },
   {
     id: 'mayaca-fluviatilis',
@@ -552,7 +612,9 @@ export const FRESHWATER_PLANT_BATCH_02: PlantCatalogueRecord[] = [
     imageStatus: 'Not cleared — no image displayed',
     southAfricaRegulatoryReview: 'Pending — check current DFFE / SANBI requirements before any import, trade, possession or release guidance',
     batch: 2,
-    status: 'Research preview — not yet a completed care profile',
+        researchSummary: ["Native to South and Central America; soft, flexible stems with very narrow bright-green leaves.","Fast-growing stem plant, around 15–30+ cm; branches readily.","Prefers soft, slightly acidic water but tolerates medium-hard water. Pale shoots can indicate iron deficiency; Tropica rates light and CO₂ demand medium.","Plant stem cuttings after removing lower leaves; prune regularly."],
+    researchReferences: [{"title":"Tropica","publisher":"Tropica","url":"https://stagetropica.conicio.dk/en/plants/plantdetails/Mayacafluviatilis%28140BDT%29/19792","supports":["growthForm","placement","growthRate","lightDemand","co2Demand","nutrientDemand","propagation"],"limitations":"Horticultural or specialist plant reference; confirm exact cultivar, growth form and local aquarium conditions before treating values as universal."}],
+status: 'Research preview — not yet a completed care profile',
   },
   {
     id: 'pogostemon-helferi',
@@ -569,7 +631,9 @@ export const FRESHWATER_PLANT_BATCH_02: PlantCatalogueRecord[] = [
     imageStatus: 'Not cleared — no image displayed',
     southAfricaRegulatoryReview: 'Pending — check current DFFE / SANBI requirements before any import, trade, possession or release guidance',
     batch: 2,
-    status: 'Research preview — not yet a completed care profile',
+        researchSummary: ["Discovered by aquarists in Thailand near Myanmar border; common name Downoi means little star.","Compact foreground plant about 5–10 cm tall and wide, with curly leaves; medium growth.","Medium light and medium CO₂; nutrient-rich substrate supports side shoots and a dense carpet.","Propagate by side shoots that develop small roots; divide and replant."],
+    researchReferences: [{"title":"Tropica","publisher":"Tropica","url":"https://tropica.com/products/pogostemon-helferi-053h","supports":["growthForm","placement","growthRate","lightDemand","co2Demand","nutrientDemand","propagation"],"limitations":"Horticultural or specialist plant reference; confirm exact cultivar, growth form and local aquarium conditions before treating values as universal."},{"title":"Tropica plant profile","publisher":"Tropica plant profile","url":"https://tropica.com/en/plants/plantdetails/Pogostemonhelferi%28053H%29/4499","supports":["growthForm","placement","growthRate","lightDemand","co2Demand","propagation"],"limitations":"Horticultural or specialist plant reference; confirm exact cultivar, growth form and local aquarium conditions before treating values as universal."}],
+status: 'Research preview — not yet a completed care profile',
   },
   {
     id: 'pogostemon-erectus',
@@ -586,7 +650,9 @@ export const FRESHWATER_PLANT_BATCH_02: PlantCatalogueRecord[] = [
     imageStatus: 'Not cleared — no image displayed',
     southAfricaRegulatoryReview: 'Pending — check current DFFE / SANBI requirements before any import, trade, possession or release guidance',
     batch: 2,
-    status: 'Research preview — not yet a completed care profile',
+        researchSummary: ["Aquarium trade name Pogostemon erectus is often misapplied to Pogostemon deccanensis; Tropica uses P. deccanensis for the aquarium plant commonly sold as P. erectus.","Aquarium-trade form is a compact conifer-like stem plant, about 15–40 cm tall and 1–3 cm wide; medium growth.","Medium light and medium CO₂; brighter light keeps stems compact. Requires regular pruning and replanting of cut shoots.","Taxonomy conflict: Kew accepts true Pogostemon erectus as a distinct Indian species, while Flowgrow says the aquarium plant sold as P. erectus is P. deccanensis. Keep true taxon separate from trade misapplication."],
+    researchReferences: [{"title":"Tropica (aquarium trade name)","publisher":"Tropica (aquarium trade name)","url":"https://tropica.com/en/plants/plantdetails/Pogostemonerectus%28053F%29/4496","supports":["growthForm","placement","growthRate","lightDemand","co2Demand","propagation"],"limitations":"Horticultural or specialist plant reference; confirm exact cultivar, growth form and local aquarium conditions before treating values as universal."},{"title":"Flowgrow P. deccanensis","publisher":"Flowgrow P. deccanensis","url":"https://www.flowgrow.de/db/aquaticplants/pogostemon-deccanensis","supports":["identity","growthForm","placement","growthRate"],"limitations":"Horticultural or specialist plant reference; confirm exact cultivar, growth form and local aquarium conditions before treating values as universal."},{"title":"Kew Plants of the World Online — true P. erectus","publisher":"Kew Plants of the World Online — true P. erectus","url":"https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A454837-1","supports":["taxonomy","identity"],"limitations":"Horticultural or specialist plant reference; confirm exact cultivar, growth form and local aquarium conditions before treating values as universal."}],
+status: 'Research preview — not yet a completed care profile',
   },
   {
     id: 'nymphaea-lotus',
@@ -603,7 +669,9 @@ export const FRESHWATER_PLANT_BATCH_02: PlantCatalogueRecord[] = [
     imageStatus: 'Not cleared — no image displayed',
     southAfricaRegulatoryReview: 'Pending — verify exact taxon and cultivated form against current DFFE requirements',
     batch: 2,
-    status: 'Research preview — not yet a completed care profile',
+        researchSummary: ["West African bulb/rosette plant with green to red-brown leaves and variable purple spotting.","Large solitary plant, roughly 20–80 cm; can develop floating leaves and flowers in open aquaria.","Medium light and low CO₂; nutrient-rich substrate promotes growth. Plant bulb with growing point just above substrate.","Prune floating leaves if submerged foliage is preferred; allow space for mature leaves."],
+    researchReferences: [{"title":"Tropica","publisher":"Tropica","url":"https://tropica.com/products/nymphaea-lotus?variant=53816298864978","supports":["growthForm","placement","growthRate","lightDemand","co2Demand","nutrientDemand","propagation"],"limitations":"Horticultural or specialist plant reference; confirm exact cultivar, growth form and local aquarium conditions before treating values as universal."}],
+status: 'Research preview — not yet a completed care profile',
   },
   {
     id: 'aponogeton-ulvaceus',
@@ -620,7 +688,9 @@ export const FRESHWATER_PLANT_BATCH_02: PlantCatalogueRecord[] = [
     imageStatus: 'Not cleared — no image displayed',
     southAfricaRegulatoryReview: 'Pending — check current DFFE / SANBI requirements before any import, trade, possession or release guidance',
     batch: 2,
-    status: 'Research preview — not yet a completed care profile',
+        researchSummary: ["Native to Madagascar; large bulb plant with delicate translucent light-green leaves and fluted margins.","A single bulb may produce 40+ leaves 30–60 cm long and a plant up to about 50 cm wide; best as a solitary plant in large aquaria.","Medium light, low CO₂; tolerates soft and hard water. Some varieties need a dormant period; dormancy is variety-dependent.","Plant bulb with sprout tip above substrate; allow room for leaves and do not discard a firm bulb during natural rest."],
+    researchReferences: [{"title":"Tropica","publisher":"Tropica","url":"https://tropica.com/en/plants/plantdetails/Aponogetonulvaceus%28086KN%29/4533","supports":["growthForm","placement","growthRate","lightDemand","co2Demand","propagation"],"limitations":"Horticultural or specialist plant reference; confirm exact cultivar, growth form and local aquarium conditions before treating values as universal."},{"title":"Tropica product profile","publisher":"Tropica product profile","url":"https://tropica.com/collections/aquarium-plants/products/aponogeton-ulvaceus","supports":["growthForm","placement","growthRate","lightDemand","co2Demand"],"limitations":"Horticultural or specialist plant reference; confirm exact cultivar, growth form and local aquarium conditions before treating values as universal."}],
+status: 'Research preview — not yet a completed care profile',
   },
   {
     id: 'ceratopteris-thalictroides',
@@ -637,7 +707,9 @@ export const FRESHWATER_PLANT_BATCH_02: PlantCatalogueRecord[] = [
     imageStatus: 'Not cleared — no image displayed',
     southAfricaRegulatoryReview: 'Pending — check current DFFE / SANBI requirements before any import, trade, possession or release guidance',
     batch: 2,
-    status: 'Research preview — not yet a completed care profile',
+        researchSummary: ["Pantropical aquatic fern; may be rooted or grown floating.","Fast-growing, about 15–30 cm high and 10–20 cm wide; finely divided leaves provide cover.","Medium light and low CO₂; grows rapidly in good light and absorbs nutrients, potentially helping reduce algae. May grow above water in open tanks.","Can be grown floating or rooted; remove excess growth to prevent shading."],
+    researchReferences: [{"title":"Tropica","publisher":"Tropica","url":"https://tropica.com/products/ceratopteris-thalictroides-005a","supports":["growthForm","placement","growthRate","lightDemand","co2Demand","nutrientDemand","propagation","emersedAndSubmersedForms"],"limitations":"Horticultural or specialist plant reference; confirm exact cultivar, growth form and local aquarium conditions before treating values as universal."},{"title":"Tropica plant profile","publisher":"Tropica plant profile","url":"https://tropica.com/en/plants/plantdetails/Ceratopteris-thalictroides-%28005A%29/4405","supports":["growthForm","placement","growthRate","lightDemand","co2Demand","propagation"],"limitations":"Horticultural or specialist plant reference; confirm exact cultivar, growth form and local aquarium conditions before treating values as universal."}],
+status: 'Research preview — not yet a completed care profile',
   },
   {
     id: 'glossostigma-elatinoides',
@@ -654,7 +726,9 @@ export const FRESHWATER_PLANT_BATCH_02: PlantCatalogueRecord[] = [
     imageStatus: 'Not cleared — no image displayed',
     southAfricaRegulatoryReview: 'Pending — check current DFFE / SANBI requirements before any import, trade, possession or release guidance',
     batch: 2,
-    status: 'Research preview — not yet a completed care profile',
+        researchSummary: ["Tiny foreground carpeting plant, around 2–3 cm tall. Tropica's narrative identifies New Zealand as origin while metadata lists Australia; preserve origin discrepancy pending authoritative flora review.","Demanding high-light, high-CO₂ plant; soft water and open, unshaded planting position support compact growth. Poor light causes upright growth.","Plant small clumps a few centimetres apart; runners fill gaps and create a dense carpet."],
+    researchReferences: [{"title":"Tropica product profile","publisher":"Tropica product profile","url":"https://tropica.com/products/glossostigma-elatinoides","supports":["growthForm","placement","growthRate","lightDemand","co2Demand","propagation"],"limitations":"Species or horticultural reference; verify variety and whether it is genuinely suitable for continuous submerged aquarium growth."},{"title":"Tropica plant profile","publisher":"Tropica plant profile","url":"https://tropica.com/en/plants/plantdetails/4470/4470","supports":["growthForm","placement","lightDemand","co2Demand","emersedAndSubmersedForms"],"limitations":"Species or horticultural reference; verify variety and whether it is genuinely suitable for continuous submerged aquarium growth."}],
+status: 'Research preview — not yet a completed care profile',
   },
   {
     id: 'lilaeopsis-brasiliensis',
@@ -671,7 +745,9 @@ export const FRESHWATER_PLANT_BATCH_02: PlantCatalogueRecord[] = [
     imageStatus: 'Not cleared — no image displayed',
     southAfricaRegulatoryReview: 'Pending — check current DFFE / SANBI requirements before any import, trade, possession or release guidance',
     batch: 2,
-    status: 'Research preview — not yet a completed care profile',
+        researchSummary: ["South American stolon-forming foreground plant; slow growth and 3–5+ cm height in Tropica profile.","A compact 4–7 cm lawn requires bright, unshaded light. Tropica product variants differ in stated light/CO₂ demand (low versus medium), so distinguish pot/tissue-culture forms and real growing conditions.","Plant small clumps about one-eighth pot a few centimetres apart; spreads by stolons. Can grow in ponds and tolerates low salinity in brackish aquaria."],
+    researchReferences: [{"title":"Tropica plant profile","publisher":"Tropica plant profile","url":"https://tropica.com/en/plants/plantdetails/?id=18808","supports":["growthForm","placement","growthRate","lightDemand","co2Demand","propagation"],"limitations":"Species or horticultural reference; verify variety and whether it is genuinely suitable for continuous submerged aquarium growth."},{"title":"Tropica product profile","publisher":"Tropica product profile","url":"https://tropica.com/products/lilaeopsis-brasiliensis-040","supports":["growthForm","placement","growthRate","lightDemand","co2Demand","propagation"],"limitations":"Species or horticultural reference; verify variety and whether it is genuinely suitable for continuous submerged aquarium growth."}],
+status: 'Research preview — not yet a completed care profile',
   },
   {
     id: 'sagittaria-subulata',
@@ -688,7 +764,9 @@ export const FRESHWATER_PLANT_BATCH_02: PlantCatalogueRecord[] = [
     imageStatus: 'Not cleared — no image displayed',
     southAfricaRegulatoryReview: 'Pending — verify species identity carefully; do not confuse with listed Sagittaria taxa',
     batch: 2,
-    status: 'Research preview — not yet a completed care profile',
+        researchSummary: ["South American stolon-forming foreground/midground plant; fast growth, 5–30+ cm height.","Easy and undemanding; low light and medium CO₂ in Tropica profile; medium-to-hard water tolerated.","Plant individual portions 2–4 cm apart; short runners form groups. Older plants may suddenly reach about 50 cm and send flower stalks to the surface."],
+    researchReferences: [{"title":"Tropica plant profile","publisher":"Tropica plant profile","url":"https://tropica.com/en/plants/plantdetails/4530/4530","supports":["growthForm","placement","growthRate","lightDemand","co2Demand","propagation","emersedAndSubmersedForms"],"limitations":"Species or horticultural reference; verify variety and whether it is genuinely suitable for continuous submerged aquarium growth."},{"title":"Tropica product profile","publisher":"Tropica product profile","url":"https://tropica.com/products/sagittaria-subulata-079","supports":["growthForm","placement","growthRate","lightDemand","co2Demand","propagation"],"limitations":"Species or horticultural reference; verify variety and whether it is genuinely suitable for continuous submerged aquarium growth."}],
+status: 'Research preview — not yet a completed care profile',
   },
   {
     id: 'bacopa-monnieri',
@@ -705,7 +783,9 @@ export const FRESHWATER_PLANT_BATCH_02: PlantCatalogueRecord[] = [
     imageStatus: 'Not cleared — no image displayed',
     southAfricaRegulatoryReview: 'Pending — confirm current South African status, origin and applicable regulations before publication',
     batch: 2,
-    status: 'Research preview — not yet a completed care profile',
+        researchSummary: ["Widespread pantropical wetland plant grown as an aquarium stem plant; can grow submerged or emersed.","Flowgrow reports medium light to high, 15–30 °C tolerance and pH 5–9; a retailer reports pH 6–7.5, moderate-high light and no essential CO₂. Preserve source variation.","Upright growth when submerged; pseudo-runners at the base and lateral shoots can be cut/replanted. Tropica 'Compact' is a distinct cultivar with a much more compact form and low light/CO₂ demand."],
+    researchReferences: [{"title":"Flowgrow","publisher":"Flowgrow","url":"https://www.flowgrow.de/db/aquaticplants/bacopa-monnieri","supports":["growthForm","placement","growthRate","lightDemand","co2Demand","propagation","emersedAndSubmersedForms"],"limitations":"Species or horticultural reference; verify variety and whether it is genuinely suitable for continuous submerged aquarium growth."},{"title":"Buce Plant","publisher":"Buce Plant","url":"https://buceplant.com/a/amp-1/products/bacopa-monnieri","supports":["growthForm","placement","lightDemand","co2Demand","propagation"],"limitations":"Species or horticultural reference; verify variety and whether it is genuinely suitable for continuous submerged aquarium growth."},{"title":"Tropica Bacopa monnieri 'Compact'","publisher":"Tropica Bacopa monnieri 'Compact'","url":"https://tropica.com/en/plants/plantdetails/4467/4467","supports":["growthForm","growthRate","lightDemand","co2Demand"],"limitations":"Species or horticultural reference; verify variety and whether it is genuinely suitable for continuous submerged aquarium growth."}],
+status: 'Research preview — not yet a completed care profile',
   },
   {
     id: 'hygrophila-auriculata',
@@ -722,7 +802,9 @@ export const FRESHWATER_PLANT_BATCH_02: PlantCatalogueRecord[] = [
     imageStatus: 'Not cleared — no image displayed',
     southAfricaRegulatoryReview: 'Pending — native-range and provincial occurrence are documented, but confirm provenance and any applicable collection rules before use',
     batch: 2,
-    status: 'Research preview — not yet a completed care profile',
+        researchSummary: ["Accepted species; synonyms include Asteracantha longifolia, Barleria auriculata and Hygrophila spinosa.","Indigenous to southern/tropical Africa and South/Southeast Asia; in South Africa occurs in Mpumalanga and Limpopo Lowveld and parts of KwaZulu-Natal.","SANBI describes a spiny herbaceous marsh-margin shrub to about 1.5 m, growing on stream/lake/dam edges, swamps, flooded grassland and waterlogged soil. It is not confirmed as a plant that can remain fully submerged long-term in an aquarium.","Can be grown in damp nutrient-rich soil and propagated by stem cuttings; full sun/strong light. South African Red List Least Concern (2020)."],
+    researchReferences: [{"title":"SANBI PlantZAfrica","publisher":"SANBI PlantZAfrica","url":"https://pza.sanbi.org/hygrophila-auriculata","supports":["identity","growthForm","placement","propagation","emersedAndSubmersedForms","biosecurity"],"limitations":"Species or horticultural reference; verify variety and whether it is genuinely suitable for continuous submerged aquarium growth."},{"title":"SANBI Red List","publisher":"SANBI Red List","url":"https://redlist.sanbi.org/species.php?species=3941-4","supports":["identity","range","habitat","conservation"],"limitations":"Species or horticultural reference; verify variety and whether it is genuinely suitable for continuous submerged aquarium growth."},{"title":"Kew Plants of the World Online","publisher":"Kew Plants of the World Online","url":"https://powo.science.kew.org/taxon/49646-1","supports":["identity","taxonomy","range"],"limitations":"Species or horticultural reference; verify variety and whether it is genuinely suitable for continuous submerged aquarium growth."}],
+status: 'Research preview — not yet a completed care profile',
   },
 ];
 

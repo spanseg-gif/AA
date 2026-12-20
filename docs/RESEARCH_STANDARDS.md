@@ -82,3 +82,38 @@ For every supplied batch, retain original source, upload date, file identifier, 
 - Publish progressively: a species that passes the release-critical review may become visible without waiting for the entire catalogue to be complete. Clearly retain any field-level uncertainty and source disagreement. Hide only the entries that remain unresolved or fail a release-critical gate; do not hide unrelated reviewed entries.
 - Research previews are not completed profiles. Keep their preview label and do not use them as compatibility verdicts or definitive stocking recommendations until the full profile and evidence gates pass.
 - After every batch, reconcile canonical IDs and aliases against the existing catalogue, update the master register and running totals, and run the build plus directory/tank-selection checks before calling the batch visible.
+
+## Structured species dossier requirements (19 December 2026)
+
+The canonical TypeScript contract is `src/domain/species-profile.ts`. It is an evidence-first model, not a shortcut for copying free-text source notes into public pages.
+
+- Every field has an explicit state: supported, provisional, conflicting, not researched, or not applicable.
+- Supported/provisional values carry evidence IDs, a confidence label and optional context. Conflicting values preserve source-specific alternatives and a resolution note; never average materially different reports into a false consensus.
+- Unknown fields remain not-researched with a reason or visible research task. They are not silently omitted from internal coverage reporting.
+- Breeding is a core profile section, not a short optional note. Research reproductive mode, sexual dimorphism, maturity, courtship, mating/spawning sequence, triggers, egg/embryo or gestation/incubation details, hatching/birth, larval/fry development, parental care, offspring rearing, brood size/frequency, hybridisation risk, difficulty and common failures as applicable.
+- The model supports organism-specific extensions for plants, shrimp/crustaceans, snails/molluscs, corals and anemones. Do not force fish-only reproductive concepts onto other groups.
+- Images require species identity confidence and a rights state. An image with unresolved identity or licence remains pending and must not be presented as a verified species photograph.
+- Lifecycle states distinguish discovery candidate, research in progress, review required, reviewed, published and retired. A data file or preview is not automatically publishable.
+- The structured detail component displays field states, source links, conflicting evidence and unresolved research tasks. Mobile sections are expandable; breeding is expanded by default.
+- The Guppy pilot is a demonstration of the contract only. It remains research-in-progress and is not a release-approved species profile.
+
+### Current implementation checkpoint
+- Added the structured domain contract and coverage counter.
+- Added the Guppy evidence-backed pilot dossier.
+- Added a reusable profile detail component and connected the pilot to the Livebearers directory.
+- Remaining: migrate existing catalogue research only where claims can be traced, add more species dossiers, build robust schema/data tests, audit source accuracy and rights, and connect the rest of the catalogue/profile routes.
+
+## Explicit unknowns and batch-wide profile shells
+
+The catalogue must not wait for research completion before listing a discovered organism. Every organism record in the canonical catalogue must open an in-app structured profile. Unknown values are valid profile data and must be displayed as **Unknown — follow-up research required**. Do not omit fields, invent values, or use a website link as a substitute for the app's own profile.
+
+- Profile shells are created for every canonical organism record, including existing species previews, research candidates, aquatic plants and records under legal review.
+- A shell has lifecycle `research-in-progress`; it is not a completed, reviewed or published profile.
+- Field values remain `not-researched` until evidence is mapped to that exact field. A list of source URLs at profile level is a research lead, not proof for every claim.
+- Use `conflicting` when credible sources disagree. Preserve the alternatives and their evidence; do not average incompatible values.
+- Use `not-applicable` only when the field genuinely does not apply and the reason is recorded.
+- Every profile includes a follow-up queue for taxonomy, natural history, husbandry, feeding, behaviour, detailed reproduction/propagation, health, conservation, South African legal status, biosecurity, sourcing and image rights.
+- Legal-review entries remain visible with their hold status. Profile creation does not clear legal, conservation or biosecurity holds.
+- Incomplete profiles must not power definitive compatibility verdicts or stocking recommendations.
+
+The current master inventory at `research/structured-batches/MASTER_INDEX.md` lists all 652 organism records from the current canonical catalogue in 20-item transformation batches. This is catalogue-shell coverage, not a claim that 652 dossiers have been researched or approved.
