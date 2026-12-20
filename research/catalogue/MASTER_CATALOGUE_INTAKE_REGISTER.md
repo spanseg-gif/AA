@@ -787,3 +787,12 @@ See `docs/GITHUB_MAIN_AUDIT_2026-12-20.md` for the verified GitHub inventory: 63
 - The genus-level *Farlowella spp.* record was held out because it is an unspecified multi-species group.
 - No new taxa counted; existing identities and original source batches preserved. Water type does not imply stocking suitability or South African legal status.
 - Evidence and implementation detail: `research/catalogue/water-type-verification-batch-55.md`.
+
+
+## Water-type verification Batch 56 — 20 December 2026
+
+- Classified the remaining 25 previously unclassified candidates: 21 marine gastropods, two freshwater fish candidates, *Faunus ater* (freshwater/brackish), and *Clithon corona* (freshwater/brackish/marine habitat occurrence).
+- *Osteogaster* sp. CW010 remains an undescribed CW identifier; *Farlowella* spp. remains genus-level. No species identity inferred.
+- The *Conus* entries retain their existing hazard holds. Marine habitat classification is not an aquarium recommendation.
+- Existing names and intake IDs were preserved despite accepted-name changes noted for *Strombus mutabilis* and *Turbo coronatus*. Taxonomy reconciliation is a separate task.
+- No candidates deleted or merged. Detailed evidence: `research/catalogue/water-type-verification-batch-56.md`.
