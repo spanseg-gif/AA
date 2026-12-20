@@ -469,10 +469,10 @@ function App() {
                   <h1>Make every tank<br /><em>a thriving world.</em></h1>
                   <p>Explore aquatic life, understand its needs, and make more confident choices for your aquarium.</p>
                   <span className="welcome-slogan">Your Addiction, Our Solution</span>
-                  <button className="primary-button" onClick={() => navigate('Fresh Water')}>Explore the catalogue <ChevronRight size={17} /></button>
+                  <button className="primary-button" onClick={() => document.getElementById('home-water-section')?.scrollIntoView({ behavior: 'smooth', block: 'start' })}>Explore the catalogue <ChevronRight size={17} /></button>
                 </div>
               </section>
-              <section className="section-block home-water-section">
+              <section id="home-water-section" className="section-block home-water-section" aria-label="Choose a catalogue water type">
                 <div className="section-heading"><div><span className="eyebrow">DIVE IN</span><h2>Explore aquatic worlds</h2></div><span className="subtle">Choose your aquarium environment</span></div>
                 <div className="home-world-grid">
                   <button className="home-world-card freshwater-world" onClick={() => navigate('Fresh Water')}>
