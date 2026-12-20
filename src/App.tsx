@@ -450,7 +450,7 @@ function App() {
                                 {BATCH_001_FISH_SECTIONS.filter(record => BATCH_001_FISH_GROUPS[record.number] === activeDirectoryGroup && (record.commonName + ' ' + record.scientificName).toLowerCase().includes(directorySearch.toLowerCase())).map(record => (
                                   <details className="candidate-research-card batch-001-fish-card" key={record.number}>
                                     <summary><span className="candidate-status">BATCH 001 · PRELIMINARY RESEARCH</span><h3>{record.commonName}</h3><em>{record.scientificName}</em><span className="batch-record-open">View research details</span></summary>
-                                    <div className="batch-record-fields">{record.body.split("\\n").filter(line => line.trim() && !line.startsWith('- **Evidence:**')).map((line, index) => { const clean = line.replace(/^- /, '').replace(/\\*\\*/g, '').replace(/\\[([^\\]]+)\\]\\(([^)]+)\\)/g, '$1'); const separator = clean.indexOf(':'); return separator > 0 ? <p key={index}><strong>{clean.slice(0, separator + 1)}</strong>{clean.slice(separator + 1)}</p> : <p key={index}>{clean}</p>; })}</div>
+                                    <div className="batch-record-fields">{record.body.split("\n").filter(line => line.trim() && !line.startsWith('- **Evidence:**')).map((line, index) => { const clean = line.replace(/^- /, '').replace(/\*\*/g, '').replace(/\[([^\]]+)\]\(([^)]+)\)/g, '$1'); const separator = clean.indexOf(':'); return separator > 0 ? <p key={index}><strong>{clean.slice(0, separator + 1)}</strong>{clean.slice(separator + 1)}</p> : <p key={index}>{clean}</p>; })}</div>
                                   </details>
                                 ))}
                               </div>
