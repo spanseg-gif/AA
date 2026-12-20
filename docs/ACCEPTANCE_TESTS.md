@@ -227,6 +227,6 @@ Source inspection confirms the current Fresh Water fish-directory branch renders
 
 | Test ID | Scenario | Expected result | Status |
 |---|---|---|---|
-| CAT-010 | Open Research Library and inspect Batch 002 | Exactly 50 numbered records (01–50) display; each shows common name, scientific name, identity/review status, aquarium/care notes, reproduction notes, compatibility and retained source links. Holds and unknowns remain explicit and are not promoted to approved stock. | Implemented in source; build/deploy and manual mobile/desktop verification pending |
-| CAT-011 | Open Batch 002 source links | Source URLs remain visible in each record and open the cited reference. | Implemented as visible URLs; manual link check pending |
+| CAT-010 | Open Research Library and inspect Batch 002 | Exactly 50 numbered records (01–50) display; each shows common name, scientific name, identity/review status, aquarium/care notes, reproduction notes, compatibility and retained source links. Holds and unknowns remain explicit and are not promoted to approved stock. | Implemented; build/deploy succeeded for `93e6837`; manual mobile/desktop verification pending |
+| CAT-011 | Open Batch 002 source links | Source URLs remain visible in each record and open the cited reference. | Implemented as clickable source URLs; manual link check pending |
 | CAT-012 | Review Batch 002 factual completeness | Each record's water parameters, adult size, feeding, reproduction and compatibility claims are independently checked against the linked specialist source(s); conflicts and unavailable facts are documented. | Not passed — further source-by-source review required |
