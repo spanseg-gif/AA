@@ -1,6 +1,6 @@
 # Aquarium Adventures — Master Product, Research, File and Delivery Register
 
-**Register version:** 2.2 — corrected Batch 001 visibility status and reconciled current GitHub evidence  
+**Register version:** 2.3 — refreshed outstanding-work visibility and Batch 001 source status  
 **Date:** 20 December 2026  
 **Repository:** spanseg-gif/AA  
 **Purpose:** This is the controlling register for the complete Aquarium Adventures product implemented in the GitHub `main` project. It defines what the product must contain, how it is organised, what research is required, where project files belong, and how completion is verified. Base44 is historical only and is not an active development target.
@@ -966,3 +966,51 @@ The successful build/deployment for commit `ce6a0d2` verifies that commit was de
 - Automated compilation and deployment are not substitutes for user-facing acceptance tests.
 
 Version 2.2 is a documentation correction and status reconciliation. It does not claim the Batch 001 fish browse issue is resolved or that any research candidate is an approved profile.
+
+
+---
+
+## Register update — 20 December 2026 (Version 2.3)
+
+### Current code recheck: Batch 001 fish directory
+
+A fresh inspection of `src/App.tsx` on GitHub `main` (file blob `255984d82580c69700e878bfb800acb9cc10af76`) changes the earlier Version 2.2 source-path finding:
+
+- `BATCH_001_FISH_SECTIONS` is now consumed by the actual fish-directory rendering path.
+- The directory filters these records by the mapped browse group and searches both common and scientific names.
+- Each matching record is rendered as an expandable preliminary-research card.
+- The cards are clearly labelled as preliminary research, not approved care profiles or stocking recommendations.
+- This confirms the source integration is present. It does not establish that every intended record is visible in the deployed browser or that mobile interaction works.
+
+GitHub `main` head at this check: `998cfbce891dfcc8b4e21985fd06140e952a8e7d`.
+
+For that exact head:
+- Build and type-check run `50608893074`: **success**.
+- GitHub Pages deployment run `50608892988`: **success**.
+- Manual mobile and desktop acceptance testing: **outstanding**.
+
+Therefore, DEF-020 is updated from “source mapping unused” to “code integration committed and deployed; manual acceptance retest pending”. CAT-009 must remain unpassed until the actual deployed browse flow is checked.
+
+### Outstanding-work visibility requirement
+
+Add a dedicated **Project Progress / Outstanding Work** area for the project owner, showing:
+- outstanding items grouped by app area and priority;
+- status labels (Not started, In progress, Blocked, Code complete, Retest required, Verified);
+- short next action and dependency;
+- links to the relevant register/acceptance evidence;
+- a last-checked date and the GitHub commit used for the status snapshot.
+
+This is an internal project-management view, not a public aquarium feature. Do not expose internal defects, incomplete research queues, private project notes or release risks to ordinary users. Do not use sign-in alone as an admin permission check: role-based access control and server-side enforcement are not yet implemented. The in-app view's access method is pending the owner's decision and a secure authorization design.
+
+### Current high-priority outstanding work (summary, not a replacement for the detailed registers)
+
+1. **Mobile/desktop acceptance:** manually retest Batch 001 browse cards and all main navigation/category flows on the deployed preview.
+2. **Plants and snails:** validate water-type placement and browsing; plant previews exist, while freshwater snail/mollusc coverage remains sparse and the 23 mollusc candidate water assignments need review.
+3. **Catalogue reconciliation:** reconcile original intake batches and supplier labels to GitHub records; resolve aliases, duplicates, identity holds and missing provenance.
+4. **Research quality:** enrich candidates into reviewed, evidence-backed profiles, including reproduction, care, compatibility, health, conservation, South African legal/biosecurity status and image rights.
+5. **Organism coverage:** expand shrimp/crustaceans, marine fish, corals, anemones, molluscs and other in-scope aquatic life; do not imply the current candidate counts are the complete catalogue.
+6. **Core functional engines:** implement real AI Search, chemistry guidance, My Aquarium persistence/local data handling, public and tank-specific compatibility, and Fault Finding beyond their current UI shells/previews.
+7. **Security and release:** implement and test role-based permissions, privacy, backups/export, accessibility, direct-route behaviour and Marketplace server-side denial while inactive.
+8. **Open product decision:** recover the exact separately requested P-037 page requirement; do not guess its purpose.
+
+The detailed current status remains in `docs/DEFECT_REGISTER.md`, `docs/ACCEPTANCE_TESTS.md`, `docs/ROADMAP.md` and `docs/IMPLEMENTATION_STATUS.md`. No item is verified merely because this summary lists it.
