@@ -17,6 +17,7 @@ import { useAuth } from './auth/AuthContext';
 import AuthPanel from './components/AuthPanel';
 import { supabase } from './auth/supabase';
 import batch001Markdown from '../research/catalogue/master-intake/batch-001-organism-information.md?raw';
+import batch002Markdown from '../research/catalogue/master-intake/batch-002-organism-information.md?raw';
 
 type TankFish = { id: string; name: string; quantity: number; group?: string; catalogueId?: string; scientificName?: string; catalogueStatus?: string };
 type Tank = { id: string; name: string; waterType: string; volume: string; length?: string; width?: string; height?: string; fish: TankFish[]; plants?: string; plantEntries?: {id:string;name:string;scientificName?:string;catalogueId?:string;catalogueStatus?:string;quantity?:number;notes?:string}[]; equipment?: string; readings?: string; treatments?: string; history?: string; parameters?:Record<string,string> };
@@ -91,6 +92,51 @@ const BATCH_001_FISH_GROUPS: Record<string, string> = {
   '20': 'Cichlids',
 };
 const BATCH_001_FISH_SECTIONS = BATCH_001_SECTIONS.filter(record => Boolean(BATCH_001_FISH_GROUPS[record.number]));
+
+
+const BATCH_002_SECTIONS: BatchResearchSection[] = batch002Markdown
+  .split(/(?=^## \\d{2}\\. )/m)
+  .map(section => {
+    const match = section.match(/^## (\\d{2})\\. (.+?) — \\*(.+?)\\*$/m);
+    if (!match) return null;
+    const body = section.slice(match.index! + match[0].length).split(/^## /m)[0].trim();
+    return { number: match[1], commonName: match[2], scientificName: match[3], body };
+  })
+  .filter((section): section is BatchResearchSection => section !== null);
+
+function ResearchBatch002() {
+  return (
+    <section className="batch-research-library">
+      <div className="batch-library-summary">
+        <span className="candidate-status">RESEARCH BATCH 002 · WORK IN PROGRESS</span>
+        <h2>50 organism information records</h2>
+        <p>Source labels 21–70 from the existing Aqua Marindo/QPS research sequence. Common names are shown first; accepted scientific names and supplier aliases are retained. Identity, conservation and welfare holds are not stocking recommendations.</p>
+        <strong>{BATCH_002_SECTIONS.length} organism records in this batch</strong>
+      </div>
+      <div className="batch-research-list">
+        {BATCH_002_SECTIONS.map(record => (
+          <details className="batch-research-card" key={record.number}>
+            <summary>
+              <span className="batch-record-number">{record.number}</span>
+              <span className="batch-record-heading"><strong>{record.commonName}</strong><em>{record.scientificName}</em></span>
+              <span className="batch-record-open">View information</span>
+            </summary>
+            <div className="batch-record-fields">
+              {record.body.split("\\n").filter(line => line.trim() && !line.startsWith('- **Evidence:**')).map((line, index) => {
+                const clean = line.replace(/^- /, '').replace(/\\*\\*/g, '').replace(/\\[([^\\]]+)\\]\\(([^)]+)\\)/g, '$1');
+                const separator = clean.indexOf(':');
+                return separator > 0
+                  ? <p key={index}><strong>{clean.slice(0, separator + 1)}</strong>{clean.slice(separator + 1)}</p>
+                  : <p key={index}>{clean}</p>;
+              })}
+            </div>
+          </details>
+        ))}
+      </div>
+      <p className="batch-library-footnote">Batch 002 is a preliminary research transfer. Fields explicitly marked as unconfirmed require further source verification before profiles can be approved or used for automated stocking advice.</p>
+    </section>
+  );
+}
 
 function ResearchBatch001() {
   return (
@@ -238,7 +284,7 @@ function App() {
   } : undefined;
 
   const descriptions: Partial<Record<Page, string>> = {
-    'Research Library': 'Browse the actual information researched for each organism in Batch 001.',
+    'Research Library': 'Browse the researched organism information records in Batch 001 and Batch 002.',
     'Project Progress': 'Internal development tracker showing outstanding Aquarium Adventures work and what still needs verification.',
     'Fresh Water': 'Choose an organism group, then explore its subcategories. Species appear here only when freshwater suitability has been researched and verified.',
     'Marine Water': 'Explore marine life by organism group. Corals and anemones are separate groups; species-level care and suitability require evidence review.',
@@ -350,7 +396,7 @@ function App() {
               <h1>{active}</h1>
               <p className="page-intro">{descriptions[active]}</p>
 
-              {active === 'Research Library' && <ResearchBatch001 />}
+              {active === 'Research Library' && <><ResearchBatch001 /><ResearchBatch002 /></>}
               {active === 'Project Progress' && (
                 <div className="project-progress-page">
                   <div className="project-progress-banner">
