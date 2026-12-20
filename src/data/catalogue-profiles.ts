@@ -124,7 +124,7 @@ export const CATALOGUE_DETAILED_PROFILES: Record<string, CatalogueDetailedProfil
       southAfricaStatus: 'South African import, possession and invasive-species status has not been checked for this profile. Global Critically Endangered status does not by itself determine South African trade legality.',
       researchStatus: 'Detailed draft populated from the 2026 revised species profile and supporting fish reference. Global conservation status, captive-bred provenance and South African legal review remain to be independently rechecked before publication.'
     }
-  }
+  },
 
   'hoplisoma-sterbai': {
     imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Corydoras-sterbai.jpg?width=900',
