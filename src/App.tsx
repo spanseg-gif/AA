@@ -75,7 +75,7 @@ function CandidateSpeciesPhoto({ candidate }: { candidate: (typeof CATALOGUE_RES
   return (
     <div className="candidate-research-photo" id={'species-photo-' + candidate.id}>
       {cleared && !failed
-        ? <><img src={candidate.imageUrl} alt={candidate.commonName + ' (' + candidate.scientificName + ')'} loading="lazy" onError={() => setFailed(true)} /><small>Photo: {candidate.imageCredit} · {candidate.imageLicense} · <a href={candidate.imageSourceUrl} target="_blank" rel="noreferrer">Source and licence</a></small></>
+        ? <><img src={candidate.imageUrl} alt={candidate.commonName + ' (' + candidate.scientificName + ')'} loading="lazy" onError={() => setFailed(true)} /><small>Image: {candidate.imageCredit} · {candidate.imageLicense} · <a href={candidate.imageSourceUrl} target="_blank" rel="noreferrer">Source and licence</a></small></>
         : <div className="candidate-photo-pending" role="img" aria-label={'No cleared photograph currently assigned for ' + candidate.commonName}>{failed ? 'Cleared photograph could not be loaded' : candidate.imageStatus === 'no_match_found' ? 'No reusable photograph verified yet' : 'Photograph awaiting identity and licence review'}</div>}
     </div>
   );
