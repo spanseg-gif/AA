@@ -567,3 +567,13 @@ Limitations and verification still required:
 - Therefore Batch 001 fish are not yet connected to the intended Fresh Water → Fish category/subcategory browse flow. DEF-020 remains OPEN; acceptance test CAT-009 currently fails.
 - The application build and Pages deployment passed for code commit `a140f70364e986b8658d947f7969a9af5efb975e`; this does not pass CAT-009 or establish mobile/browser behaviour.
 - The latest documentation-only commits are still undergoing their own Actions checks. Always verify the exact head commit before claiming the current preview is deployed.
+
+
+## 20 December 2026 — current source and delivery recheck
+
+- Batch 001 fish directory integration is present in the current `src/App.tsx`: mapped entries are rendered in the Fresh Water fish browse path as expandable preliminary-research cards, searchable by common/scientific name.
+- Current `main` head: `998cfbce891dfcc8b4e21985fd06140e952a8e7d`.
+- Build/type-check run `50608893074`: success.
+- GitHub Pages deployment run `50608892988`: success.
+- CAT-009 manual mobile/desktop retest: outstanding; do not call the directory verified yet.
+- The current app has sign-in but no verified role-based admin authorization. An in-app project-progress tracker must not be exposed as a public feature or protected merely by checking whether a user is signed in. Admin authorization/server-side enforcement remains outstanding.
