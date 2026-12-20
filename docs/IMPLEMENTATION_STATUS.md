@@ -582,3 +582,12 @@ Limitations and verification still required:
 ## 20 December 2026 — Project Progress page
 
 Added a dedicated **Outstanding Work** navigation entry and Project Progress page to the app preview. It groups open work into app checks, catalogue visibility, research/profile completion, core features, and security/release readiness. It includes status labels, next actions, register links, snapshot date and audited code baseline. Owner explicitly approved current visibility while they are the only intended user. It is currently visible to anyone with the preview URL; no admin authorization is implied. Build/deployment and mobile browser retest are pending.
+
+
+## 20 December 2026 — Batch 002 information-list transfer
+
+- Added `research/catalogue/master-intake/batch-002-organism-information.md` with 50 numbered source entries (labels 21–70) from the existing Aqua Marindo/QPS intake sequence.
+- The dossier retains common/scientific identity, existing identity/conservation/welfare holds, preliminary care/compatibility notes, reproduction notes and linked evidence sources. Unknown or species-unverified values are marked rather than silently invented.
+- `src/App.tsx` imports and renders Batch 002 beneath Batch 001 in Research Library; source URLs are retained as visible text in each card.
+- This transfer does not mean 50 complete approved care profiles exist. Several parameters, breeding details, taxonomy and South African legal/conservation status still require field-by-field verification.
+- Build/deployment for the final source commit and manual mobile/desktop verification remain outstanding until the exact Actions runs succeed and the preview is inspected.
