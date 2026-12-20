@@ -84,7 +84,7 @@ jobs:
         run: |
           set -euo pipefail
           mapfile -t IMAGE_URLS < <(grep -oE "imageUrl: '[^']+'" src/data/plant-catalogue.ts | sed "s/^imageUrl: '//; s/'$//")
-          test "${#IMAGE_URLS[@]}" -eq 19
+          test "${#IMAGE_URLS[@]}" -eq 39
           index=0
           for url in "${IMAGE_URLS[@]}"; do
             index=$((index + 1))
@@ -98,4 +98,4 @@ jobs:
             esac
             test -s /tmp/aa-catalogue-image.bin
           done
-          echo "All 19 plant image URLs return image data."
+          echo "All 39 plant image URLs return image data."

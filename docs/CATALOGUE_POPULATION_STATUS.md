@@ -103,3 +103,8 @@ Batch 1 contains 20 freshwater plant research previews. Individual image sources
 
 
 The Dwarf Cryptocoryne image was added after confirming the image credit and CC0 1.0 licence on its source page. Creeping Staurogyne remains without an image because the only exact Commons photo found still has an unreviewed-file warning.
+
+
+## Addendum — 20 December 2026 plant image batch 2
+
+The second 20-plant batch has image assets, creator credits and reuse terms recorded for 20/20 entries. Combined with batch 1, this makes 39/40 image sources recorded in the first two 20-item batches; Creeping Staurogyne remains the one unresolved image in those batches. The wider plant catalogue currently contains 340 records, so 300 records remain outside these first two image batches. This is image work only, not full-profile completion or legal clearance.

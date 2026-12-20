@@ -296,3 +296,13 @@ This is image-source and reuse-metadata progress only. It does not make any of t
 
 
 Follow-up: the Dwarf Cryptocoryne photo was subsequently verified as a CC0 1.0 image by Pedro Gallego Guerrero and added from the Ondaqua image asset. The source page explicitly identifies the photograph and its CC0 licence. This brings Batch 1 to 19/20 image sources with recorded reuse terms.
+
+
+## Batch 2 — individual plant images and reuse checks (20 December 2026)
+
+The next 20 freshwater plant research previews now each have an image asset, internal source-page record, creator credit and reuse terms in `src/data/plant-catalogue.ts`. The existing plant card renderer displays the image with its credit and licence label. Source-page URLs are retained in internal metadata and are not shown as source links on the cards.
+
+- Image sources and reuse terms recorded: 20/20.
+- Creative Commons attribution/share-alike terms are shown with the relevant licence link; public-domain/CC0 assets retain their creator credit.
+- Context notes distinguish botanical-garden, wild/emergent, flowering, low-resolution and illustration assets from submerged aquarium-growth photographs. In particular, the Marsh Barbel entry is not presented as proof that `Hygrophila auriculata` is an aquarium-suitable submerged plant.
+- This batch's image work does not constitute a completed care profile or clear South African legal/sourcing status. Profile research, taxonomy, aquarium suitability and local regulatory checks remain separate tasks.
