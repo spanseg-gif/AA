@@ -27,6 +27,7 @@ A test is complete only when its actual result and evidence are recorded. A UI m
 | CAT-006 | Open one species through multiple directories | Same canonical species ID is used; no duplicate profile is created. | Not implemented |
 | CAT-007 | Search by common, scientific, synonym and spelling variant | Correct canonical species resolves, common name is primary, scientific name is supporting. | Not implemented |
 | CAT-008 | Review uncertain trade/supplier name | Identity remains unconfirmed until evidence and review support it. | Not implemented |
+| CAT-009 | Browse Batch 001 fish from Fresh Water through Fish category/subcategory; also search by common/scientific name | The 17 Batch 001 fish research records appear in their intended browse groups, remain labelled as preliminary research, open their information, and are not offered as approved profiles or My Aquarium stocking options. | FAIL — mapping constant is unused by browse rendering; DEF-020 OPEN |
 
 ## C. Chemistry
 
@@ -198,3 +199,8 @@ For each execution record: date, commit SHA, environment/browser/device, steps, 
 - [ ] Confirm local evidence results appear automatically and unmatched organisms are explicitly reported as unresolved.
 - [ ] Verify that no compatibility result claims safety when species evidence is missing.
 - [ ] Mobile and desktop browser/device QA remains required after the PR is merged and deployed.
+
+
+## 20 December 2026 — Batch 001 visibility retest requirement
+
+CAT-009 was added after source inspection found that the Batch 001 mapping constant is not consumed by the fish-directory rendering path. Do not pass this test based on the Research Library page or a successful build/deployment. Record actual mobile and desktop browse-path results.
