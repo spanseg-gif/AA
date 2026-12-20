@@ -271,62 +271,76 @@ function renderBatch002Line(line: string, index: number) {
 }
 
 function ResearchBatch002() {
+  const [selectedNumber, setSelectedNumber] = useState<string | null>(null);
+  const selectedRecord = BATCH_002_SECTIONS.find(record => record.number === selectedNumber);
   return (
     <section className="batch-research-library">
       <div className="batch-library-summary">
         <span className="candidate-status">RESEARCH BATCH 002 · WORK IN PROGRESS</span>
-        <h2>50 organism information records</h2>
+        <h2>Organism information records</h2>
         <p>Source labels 21–70 from the existing Aqua Marindo/QPS research sequence. Common names are shown first; accepted scientific names and supplier aliases are retained. Identity, conservation and welfare holds are not stocking recommendations.</p>
-        <strong>{BATCH_002_SECTIONS.length} organism records in this batch</strong>
+        <strong>{BATCH_002_SECTIONS.length} organism records</strong>
       </div>
-      <div className="batch-research-list">
-        {BATCH_002_SECTIONS.map(record => (
-          <details className="batch-research-card" key={record.number}>
-            <summary>
-              <span className="batch-record-number">{record.number}</span>
-              <span className="batch-record-heading"><strong>{record.commonName}</strong><em>{record.scientificName}</em></span>
-              <span className="batch-record-open">View information</span>
-            </summary>
-            <div className="batch-record-fields">
-              {record.body.split("\n").filter(line => line.trim() && !line.startsWith('- **Evidence:**')).map((line, index) => renderBatch002Line(line, index))}
-            </div>
-          </details>
-        ))}
-      </div>
+      {selectedRecord ? (
+        <article className="batch-record-detail">
+          <button type="button" className="back-button" onClick={() => setSelectedNumber(null)}><ArrowLeft size={15}/> Back to Batch 002 entries</button>
+          <span className="candidate-status">RESEARCH BATCH 002 · INDIVIDUAL ENTRY</span>
+          <h3>{selectedRecord.commonName}</h3>
+          <em>{selectedRecord.scientificName}</em>
+          <div className="batch-record-fields">
+            {selectedRecord.body.split("\n").filter(line => line.trim() && !line.startsWith('- **Evidence:**')).map((line, index) => renderBatch002Line(line, index))}
+          </div>
+        </article>
+      ) : (
+        <div className="batch-research-list" aria-label="Batch 002 organism entries">
+          {BATCH_002_SECTIONS.map(record => (
+            <button type="button" className="organism-card-open organism-list-row" key={record.number} onClick={() => setSelectedNumber(record.number)}>
+              <span><strong>{record.commonName}</strong><em>{record.scientificName}</em></span><ChevronRight size={18}/>
+            </button>
+          ))}
+        </div>
+      )}
       <p className="batch-library-footnote">Batch 002 is a preliminary research transfer. Fields explicitly marked as unconfirmed require further source verification before profiles can be approved or used for automated stocking advice.</p>
     </section>
   );
 }
 
 function ResearchBatch001() {
+  const [selectedNumber, setSelectedNumber] = useState<string | null>(null);
+  const selectedRecord = BATCH_001_SECTIONS.find(record => record.number === selectedNumber);
   return (
     <section className="batch-research-library">
       <div className="batch-library-summary">
         <span className="candidate-status">RESEARCH BATCH 001 · WORK IN PROGRESS</span>
         <h2>Organism information records</h2>
         <p>These are researched information records, not just source links. Unknown or conflicting details remain clearly marked. They are not yet approved as complete care profiles or stocking advice.</p>
-        <strong>{BATCH_001_SECTIONS.length} organism records in this batch</strong>
+        <strong>{BATCH_001_SECTIONS.length} organism records</strong>
       </div>
-      <div className="batch-research-list">
-        {BATCH_001_SECTIONS.map(record => (
-          <details className="batch-research-card" key={record.number}>
-            <summary>
-              <span className="batch-record-number">{record.number}</span>
-              <span className="batch-record-heading"><strong>{record.commonName}</strong><em>{record.scientificName}</em></span>
-              <span className="batch-record-open">View information</span>
-            </summary>
-            <div className="batch-record-fields">
-              {record.body.split("\n").filter(line => line.trim() && !line.startsWith('- **Evidence:**')).map((line, index) => {
-                const clean = line.replace(/^- /, '').replace(/\*\*/g, '').replace(/\[([^\]]+)\]\(([^)]+)\)/g, '$1');
-                const separator = clean.indexOf(':');
-                return separator > 0
-                  ? <p key={index}><strong>{clean.slice(0, separator + 1)}</strong>{clean.slice(separator + 1)}</p>
-                  : <p key={index}>{clean}</p>;
-              })}
-            </div>
-          </details>
-        ))}
-      </div>
+      {selectedRecord ? (
+        <article className="batch-record-detail">
+          <button type="button" className="back-button" onClick={() => setSelectedNumber(null)}><ArrowLeft size={15}/> Back to Batch 001 entries</button>
+          <span className="candidate-status">RESEARCH BATCH 001 · INDIVIDUAL ENTRY</span>
+          <h3>{selectedRecord.commonName}</h3>
+          <em>{selectedRecord.scientificName}</em>
+          <div className="batch-record-fields">
+            {selectedRecord.body.split("\n").filter(line => line.trim() && !line.startsWith('- **Evidence:**')).map((line, index) => {
+              const clean = line.replace(/^- /, '').replace(/\*\*/g, '').replace(/\[([^\]]+)\]\(([^)]+)\)/g, '$1').replace(/https?:\/\/[^\s)]+/g, '').trim();
+              const separator = clean.indexOf(':');
+              return separator > 0
+                ? <p key={index}><strong>{clean.slice(0, separator + 1)}</strong>{clean.slice(separator + 1)}</p>
+                : <p key={index}>{clean}</p>;
+            })}
+          </div>
+        </article>
+      ) : (
+        <div className="batch-research-list" aria-label="Batch 001 organism entries">
+          {BATCH_001_SECTIONS.map(record => (
+            <button type="button" className="organism-card-open organism-list-row" key={record.number} onClick={() => setSelectedNumber(record.number)}>
+              <span><strong>{record.commonName}</strong><em>{record.scientificName}</em></span><ChevronRight size={18}/>
+            </button>
+          ))}
+        </div>
+      )}
       <p className="batch-library-footnote">Research evidence and source URLs are retained in the internal Batch 001 research file for verification. This screen prioritises the actual information collected for each organism.</p>
     </section>
   );
