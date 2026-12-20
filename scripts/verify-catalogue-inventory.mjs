@@ -59,7 +59,11 @@ function objectExport(sf, name) {
 }
 
 const fish = arrayExport(sourceFiles.fish, 'FISH_PREVIEW_RECORDS');
-const research = arrayExport(sourceFiles.research, 'CATALOGUE_RESEARCH_CANDIDATES_BASE');
+const rawResearch = arrayExport(sourceFiles.research, 'CATALOGUE_RESEARCH_CANDIDATES_BASE');
+const detailedProfiles = objectExport(sourceFiles.profiles, 'CATALOGUE_DETAILED_PROFILES');
+// Match the app's merge order so image URLs, credits, licences and rights statuses
+// stored in detailed profile records are included in the durable inventory.
+const research = rawResearch.map(r => ({...r, ...(detailedProfiles[r.id] || {})}));
 const plantBatches = [];
 for (const statement of sourceFiles.plants.statements) {
   if (!ts.isVariableStatement(statement)) continue;
@@ -71,7 +75,6 @@ for (const statement of sourceFiles.plants.statements) {
 }
 if (!plantBatches.length) throw new Error('No plant catalogue batches found.');
 const plantRecords = plantBatches.flatMap(b => b.records);
-const detailedProfiles = objectExport(sourceFiles.profiles, 'CATALOGUE_DETAILED_PROFILES');
 const profileIds = Object.keys(detailedProfiles);
 
 const fishIds = new Set(fish.map(x => x.id));
@@ -111,12 +114,18 @@ for (const [key, group] of Object.entries(categories)) {
   const rowIds = records.map(r => r.id);
   const duplicateCategoryIds = [...new Set(rowIds.filter((id,i) => rowIds.indexOf(id) !== i))];
   if (duplicateCategoryIds.length) failures.push('Duplicate IDs in ' + key + ': ' + duplicateCategoryIds.join(', '));
+  const imageStatusCounts = records.reduce((counts, r) => {
+    const status = r.imageStatus || (r.imageUrl ? 'status_missing' : 'no_image_assigned');
+    counts[status] = (counts[status] || 0) + 1;
+    return counts;
+  }, {});
   categoryReport[key] = {
     label: group.label,
     totalRecords: records.length,
     recordsWithImages: withImage.length,
     recordsWithoutImages: missing.length,
     imageCoveragePercent: records.length ? Math.round(withImage.length / records.length * 1000) / 10 : 0,
+    imageStatusCounts,
     recordIds: rowIds.sort(),
     imageRecordIds: withImage.map(r => r.id).sort(),
     imageUrls: [...new Set(withImage.map(r => r.imageUrl))].sort(),
@@ -141,6 +150,14 @@ const report = {
     plantRecords: plantRecords.length,
     imageAssignments: imageUrls.length,
     recordsWithoutImages: missingImageCount,
+    imageRights: {
+      cleared: allRecords.filter(r => r.imageStatus === 'cleared').length,
+      needsReview: allRecords.filter(r => r.imageStatus === 'needs_review').length,
+      permissionRequired: allRecords.filter(r => r.imageStatus === 'permission_required').length,
+      notReusable: allRecords.filter(r => r.imageStatus === 'not_reusable').length,
+      noMatchFound: allRecords.filter(r => r.imageStatus === 'no_match_found').length,
+      assignedButStatusMissing: allRecords.filter(r => r.imageUrl && r.imageStatus !== 'cleared' && !r.imageStatus).length,
+    },
   },
   categories: categoryReport,
   profileIds: profileIds.sort(),
