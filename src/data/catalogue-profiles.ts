@@ -11,8 +11,8 @@ export type CatalogueDetailedProfile = {
 /** Individually researched drafts joined to candidate records by stable ID. */
 export const CATALOGUE_DETAILED_PROFILES: Record<string, CatalogueDetailedProfile> = {
   'apteronotus-albifrons': {
-    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Apteronotus_albifrons_Aquarium_tropical_du_Palais_de_la_Porte_Dor%C3%A9e_10_04_2016_2.jpg?width=900',
-    imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Apteronotus_albifrons_Aquarium_tropical_du_Palais_de_la_Porte_Dor%C3%A9e_10_04_2016_2.jpg',
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/b/bf/Apteronotus_albifrons_Aquarium_tropical_du_Palais_de_la_Porte_Dor%C3%A9e_10_04_2016_1.jpg',
+    imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Apteronotus_albifrons_Aquarium_tropical_du_Palais_de_la_Porte_Dor%C3%A9e_10_04_2016_1.jpg',
     imageCredit: 'Vassil',
     imageLicense: 'CC0 1.0',
     profile: {
@@ -34,7 +34,7 @@ export const CATALOGUE_DETAILED_PROFILES: Record<string, CatalogueDetailedProfil
     }
   },
   'astronotus-ocellatus': {
-    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Astronotus_ocellatus_-_Karlsruhe_Zoo_01.jpg?width=900',
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/f/f1/Astronotus_ocellatus_-_Karlsruhe_Zoo_01.jpg',
     imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Astronotus_ocellatus_-_Karlsruhe_Zoo_01.jpg',
     imageCredit: 'H. Zell',
     imageLicense: 'CC BY-SA 3.0',
@@ -57,7 +57,7 @@ export const CATALOGUE_DETAILED_PROFILES: Record<string, CatalogueDetailedProfil
     }
   },
   'aulonocara-stuartgranti': {
-    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Frankfurt_Zoo_-_Aulonocara_stuartgranti_Usisya_male_beta.jpg?width=900',
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/2/29/Frankfurt_Zoo_-_Aulonocara_stuartgranti_Usisya_male_beta.jpg',
     imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Frankfurt_Zoo_-_Aulonocara_stuartgranti_Usisya_male_beta.jpg',
     imageCredit: 'Mike Peel',
     imageLicense: 'CC BY-SA 4.0',
@@ -103,7 +103,7 @@ export const CATALOGUE_DETAILED_PROFILES: Record<string, CatalogueDetailedProfil
     }
   },
   'epalzeorhynchos-bicolor': {
-    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Epalzeorhynchos_bicolor1.jpg?width=900',
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/0/01/Epalzeorhynchos_bicolor1.jpg',
     imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Epalzeorhynchos_bicolor1.jpg',
     imageCredit: 'Astellar87',
     imageLicense: 'CC BY-SA 4.0',
