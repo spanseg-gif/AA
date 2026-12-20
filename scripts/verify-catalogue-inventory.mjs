@@ -263,14 +263,25 @@ if (siteUrl) {
     browser = await chromium.launch({headless:true});
     const page = await browser.newPage();
     const invalidUrlErrors = [];
+    const browserDiagnostics = { pageErrors: [], consoleErrors: [], failedRequests: [], initialUrl: siteUrl, finalUrl: '', title: '', rootHtml: '', bodyText: '' };
     page.on('pageerror', error => {
+      browserDiagnostics.pageErrors.push(error.message);
       if (/invalid url|err_invalid_url/i.test(error.message)) invalidUrlErrors.push({source:'pageerror',message:error.message});
     });
     page.on('console', message => {
-      if (message.type() === 'error' && /invalid url|err_invalid_url/i.test(message.text())) invalidUrlErrors.push({source:'console',message:message.text()});
+      if (message.type() === 'error') {
+        browserDiagnostics.consoleErrors.push(message.text());
+        if (/invalid url|err_invalid_url/i.test(message.text())) invalidUrlErrors.push({source:'console',message:message.text()});
+      }
     });
+    page.on('requestfailed', request => browserDiagnostics.failedRequests.push({url:request.url(),error:request.failure()?.errorText || 'unknown'}));
     await page.goto(siteUrl, {waitUntil:'networkidle', timeout:60000});
-    await page.waitForTimeout(1200);
+    await page.waitForTimeout(2500);
+    browserDiagnostics.finalUrl = page.url();
+    browserDiagnostics.title = await page.title();
+    browserDiagnostics.rootHtml = (await page.locator('#root').innerHTML().catch(() => '')).slice(0,5000);
+    browserDiagnostics.bodyText = (await page.locator('body').innerText().catch(() => '')).slice(0,3000);
+    report.browserDiagnostics = browserDiagnostics;
     const rendered = await page.locator('img').evaluateAll(nodes => nodes
       .filter(img => img.complete && img.naturalWidth > 0)
       .map(img => img.currentSrc || img.src));
