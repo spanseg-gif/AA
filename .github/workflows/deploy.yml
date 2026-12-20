@@ -121,15 +121,15 @@ jobs:
         continue-on-error: true
         with:
           ref: catalogue-inventory
-          path: /tmp/aa-inventory-store
+          path: inventory-store
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Select last successful catalogue inventory
         shell: bash
         run: |
           set -euo pipefail
-          if [ -f /tmp/aa-inventory-store/catalogue-inventory-baseline.json ]; then
-            cp /tmp/aa-inventory-store/catalogue-inventory-baseline.json /tmp/aa-verification-baseline.json
+          if [ -f inventory-store/catalogue-inventory-baseline.json ]; then
+            cp inventory-store/catalogue-inventory-baseline.json /tmp/aa-verification-baseline.json
             echo "Restored the previous successful inventory from the dedicated catalogue-inventory branch."
           else
             cp verification/catalogue-inventory-baseline.json /tmp/aa-verification-baseline.json
@@ -166,7 +166,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          STORE="/tmp/aa-inventory-store"
+          STORE="$GITHUB_WORKSPACE/inventory-store"
           if [ ! -d "$STORE/.git" ]; then
             mkdir -p "$STORE"
             git -C "$STORE" init
