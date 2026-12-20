@@ -124,7 +124,7 @@ function CandidateSpeciesPhoto({ candidate }: { candidate: (typeof CATALOGUE_RES
   return (
     <div className="candidate-research-photo" id={'species-photo-' + candidate.id}>
       {photo
-        ? <><img src={photo.url} alt={candidate.commonName + ' (' + candidate.scientificName + ')'} loading="lazy" onError={() => setFailed(true)} /><small>Photo: {photo.credit} · {photo.licence}</small></>
+        ? <><img src={photo.url} alt={candidate.commonName + ' (' + candidate.scientificName + ')'} loading="lazy" onError={() => { setPhoto(null); setAttempted(false); setFailed(false); }} /><small>Photo: {photo.credit} · {photo.licence}</small></>
         : <div className="candidate-photo-pending" role="img" aria-label={'Photograph lookup for ' + candidate.commonName}>{failed ? 'No verified species photograph found yet' : 'Finding species photograph…'}</div>}
     </div>
   );
@@ -622,7 +622,7 @@ function App() {
                         </div>
                       ) : (currentCategory.id === 'fish' || currentCategory.id === 'shrimp' || currentCategory.id === 'crustaceans' || currentCategory.id === 'shrimp-crustaceans' || currentCategory.id === 'snails-molluscs' || currentCategory.id === 'molluscs') ? (
                         <div className="candidate-research-section">
-                          <div className="fish-directory-heading"><div><h3>{activeDirectoryGroup}</h3><p>Fish entries appear here only after they have been promoted from research intake into the species directory. Unverified fish research candidates remain hidden until reviewed. Other organism research records retain their own clearly labelled preview status.</p></div><span>{AQUARIUM_CATALOG.filter(record => {
+                          <div className="fish-directory-heading"><div><h3>{activeDirectoryGroup}</h3><p>All matching catalogue records are listed individually here. Research entries stay visible with their current review status; no record is silently dropped.</p></div><span>{AQUARIUM_CATALOG.filter(record => {
                             const categoryMatch = currentCategory.id === 'fish'
                               ? record.mainCategory === 'Fish'
                               : currentCategory.id === 'snails-molluscs' || currentCategory.id === 'molluscs'
@@ -643,12 +643,12 @@ function App() {
                               return record.domain === 'Organisms' && record.status !== 'legal-review' && categoryMatch && record.subcategory === activeDirectoryGroup && waterMatch && searchText.includes(directorySearch.toLowerCase());
                             }).map(record => (
                               <article className="candidate-research-card" key={record.id}>
-                                <span className="candidate-status">{record.status === 'research-candidate' ? 'RESEARCH CANDIDATE · NOT VERIFIED' : record.status === 'research-preview' ? 'RESEARCH PREVIEW · NOT A COMPLETED PROFILE' : record.status === 'legal-review' ? 'LEGAL / BIOSECURITY REVIEW' : record.status.toUpperCase()}</span>
+                                <span className="candidate-status">{record.status === 'research-candidate' ? 'CATALOGUE ENTRY · UNDER REVIEW' : record.status === 'research-preview' ? 'RESEARCH PREVIEW · NOT A COMPLETED PROFILE' : record.status === 'legal-review' ? 'LEGAL / BIOSECURITY REVIEW' : record.status.toUpperCase()}</span>
+                                {record.kind === 'research-candidate' && <CandidateSpeciesPhoto candidate={record.sourceRecord as (typeof CATALOGUE_RESEARCH_CANDIDATES)[number]} />}
                                 <h3>{record.commonName}</h3>
                                 {record.scientificName && <em>{record.scientificName}</em>}
                                 <p>{record.summary}</p>
-                                {record.waterTypes.length === 0 && <small><b>Water type:</b> Not yet recorded. This entry is displayed for catalogue discovery only; suitability for this aquarium type is unverified.</small>}
-                                
+                                {record.waterTypes.length === 0 && <small><b>Water type:</b> Not yet recorded. This entry remains listed for discovery; suitability for this aquarium type is not confirmed.</small>}
                               </article>
                             ))}
                           </div>
