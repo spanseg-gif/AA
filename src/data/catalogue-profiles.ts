@@ -162,7 +162,7 @@ export const CATALOGUE_DETAILED_PROFILES: Record<string, CatalogueDetailedProfil
     imageLicense: 'Public domain (author release)',
     imageStatus: 'cleared',
     imageReviewedAt: '2026-12-20',
-    imageNotes: 'Commons source page records the uploader's public-domain release; verify attribution statement is retained in the asset record.',
+    imageNotes: "Commons source page records the uploader’s public-domain release; verify attribution statement is retained in the asset record.",
     profile: {
       identification: 'Three-lined cory with variable spotted or reticulated markings. It is often sold as the Julii cory. Pattern alone may not reliably separate it from Hoplisoma julii; collection locality and expert identification can be important.',
       origin: 'Amazon basin in Colombia, Peru and Brazil, and coastal river systems in Suriname.',
