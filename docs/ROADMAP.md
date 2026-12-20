@@ -10,16 +10,16 @@ This roadmap governs the GitHub `main` implementation, which is the sole active 
 - [ ] Recover exact separately requested page P-037.
 
 ## Phase 1 — App shell and navigation
-- [x] Five homepage primary selections: Fish, Shrimp, Plants, Snails, Chemistry.
+- [x] Five homepage primary selections: Fresh Water, Marine Water, Brackish Water, Chemistry and Food.
 - [x] Keep My Aquarium outside the five homepage tiles.
 - [x] Place Beginner Setups conceptually under My Aquarium.
 - [x] Add global Fault Finding entry.
 - [x] Add water-type-first navigation for Fish.
-- [x] Add water-type views for Plants and Snails.
+- [x] Add water-type navigation views for Plants and Snails (cross-classified catalogue data and verified coverage remain incomplete).
 - [x] Preserve Crustaceans as the wider directory behind the Shrimp homepage entry.
 - [x] Include marine coral groups and separate anemones in Marine navigation.
 - [ ] Add proper route handling and browser history.
-- [ ] Publish a public development preview on GitHub Pages; preview must be clearly labelled as work in progress.
+- [x] Publish a public development preview on GitHub Pages; preview must be clearly labelled as work in progress. (Deployment is commit-specific; latest run must be checked before claiming the newest source is live.)
 - [ ] Add responsive/accessibility checks and automated UI tests.
 - [ ] Replace remaining decorative/illustrative art with approved licensed assets when assets are available.
 
@@ -79,3 +79,8 @@ This roadmap governs the GitHub `main` implementation, which is the sole active 
 - [ ] Research intake remains open after release.
 - [ ] Backups, monitoring, incident response and rollback are documented.
 - [ ] Android/PWA release plan is validated; iPhone remains a later target unless changed.
+
+
+## 20 December 2026 — roadmap status correction
+
+The homepage checkpoint now reflects the actual five selections in `src/App.tsx`: Fresh Water, Marine Water, Brackish Water, Chemistry and Food. The former Fish/Shrimp/Plants/Snails/Chemistry checkbox was obsolete and has been replaced. Water-type navigation foundations exist, but full many-to-many classification and evidence-verified organism placement remain incomplete. The public GitHub Pages development preview exists; each new commit still requires its own successful deployment and browser/device acceptance testing.
