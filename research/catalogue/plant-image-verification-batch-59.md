@@ -2,7 +2,7 @@
 
 **Scope:** Add only species-matched plant images whose source page, attribution and reuse licence were individually checked.  
 **Implementation:** `src/data/plant-catalogue.ts`  
-**Counting rule:** Two existing plant records received image metadata. No new plant taxa or completed care profiles were created.
+**Counting rule:** Four existing plant records received image metadata. No new plant taxa or completed care profiles were created.
 
 ## Images cleared
 
@@ -14,7 +14,7 @@
 
 ## Safeguards
 
-- Both entries retain their existing IDs, common names, scientific names, water types, care notes, evidence and regulatory review.
+- All four entries retain their existing IDs, common names, scientific names, water types, care notes, evidence and regulatory review.
 - Image source URL, creator attribution, licence name and licence URL are stored separately from the display URL.
 - Geographic origin is disclosed in the image note; neither image is represented as a South African specimen.
 - No genus-level or visually similar substitute was used. No image was added where exact identity or licence could not be confirmed.
