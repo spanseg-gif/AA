@@ -796,3 +796,13 @@ See `docs/GITHUB_MAIN_AUDIT_2026-12-20.md` for the verified GitHub inventory: 63
 - The *Conus* entries retain their existing hazard holds. Marine habitat classification is not an aquarium recommendation.
 - Existing names and intake IDs were preserved despite accepted-name changes noted for *Strombus mutabilis* and *Turbo coronatus*. Taxonomy reconciliation is a separate task.
 - No candidates deleted or merged. Detailed evidence: `research/catalogue/water-type-verification-batch-56.md`.
+
+
+## Marine gastropod research Batch 57 — 20 December 2026
+
+- Enriched ten existing marine gastropod candidates with dated review metadata, source references and evidence notes: *Strombus mutabilis*, *Diloma sinensis*, *Monodonta australis*, *Turbo coronatus*, *Stomatella rosacea*, *Trochus nigropunctatus*, *Trochus cariniferus*, *Diloma tabularis*, *Nerita albicilla* and *Cerithium citrinum*.
+- Added common-name labels only where a source supported them; unresolved forum/trade labels remain provisional.
+- Recorded current-name/synonym findings without silently renaming candidate records: *Strombus mutabilis* / *Maculastrombus mutabilis*; *Diloma sinensis* / *Oxystele sinensis*; *Diloma tabularis* / *Oxystele tabularis*; *Turbo coronatus* / *Lunella coronata*.
+- Added South African field evidence for *Monodonta australis* and *Oxystele tabularis*, and local-range records for selected trochids and *Cerithium citrinum*.
+- Species-specific gaps remain explicit for taxa where the reviewed sources did not establish diet, breeding, aquarium survival or reef safety. No stocking, reef-safety, collection or legal approval is implied.
+- No new taxa counted; existing IDs and Batch 56 water-type classifications preserved. Detailed evidence: `research/catalogue/water-type-verification-batch-57.md`.
