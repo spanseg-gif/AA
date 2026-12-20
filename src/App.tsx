@@ -114,7 +114,41 @@ function CandidateSpeciesPhoto({ candidate }: { candidate: (typeof CATALOGUE_RES
           setPhoto({ url: info.thumburl, credit, licence });
           return;
         }
-      } catch { /* Keep the explicit no-match state rather than showing a wrong species. */ }
+      } catch { /* Try retailer catalogues below. */ }
+
+      // Retailer product photographs are a secondary fallback for species
+      // that do not have a suitable Commons image. Only accept a close title
+      // match; never substitute a vaguely similar fish.
+      const normaliseName = (value: string) => value.toLowerCase().replace(/[_-]/g, ' ').replace(/[^a-z0-9 ]/g, ' ').replace(/\\s+/g, ' ').trim();
+      const wantedNames = [candidate.scientificName, candidate.commonName, ...(candidate.aliases || [])]
+        .map(normaliseName).filter(value => value.length > 3);
+      const titleMatches = (title: string) => wantedNames.some(name => normaliseName(title).includes(name));
+      const retailerLookups = [
+        async () => {
+          const url = 'https://www.glassandgill.co.za/search/suggest.json?q=' + encodeURIComponent(scientific) + '&resources[type]=product&resources[limit]=10';
+          const response = await fetch(url, { headers: { accept: 'application/json' } });
+          if (!response.ok) return null;
+          const data = await response.json();
+          const products = data?.resources?.results?.products || [];
+          const match = products.find((product: any) => titleMatches(product.title || '') && (product.image || product.featured_image));
+          const image = match?.image || match?.featured_image;
+          return image ? { url: String(image).startsWith('//') ? 'https:' + image : image, credit: 'Product photograph: Glass & Gill', licence: 'Retailer image; reuse permission not confirmed' } : null;
+        },
+        async () => {
+          const url = 'https://aqua-express.co.za/wp-json/wc/store/v1/products?search=' + encodeURIComponent(scientific) + '&per_page=10';
+          const response = await fetch(url, { headers: { accept: 'application/json' } });
+          if (!response.ok) return null;
+          const products = await response.json();
+          const match = (Array.isArray(products) ? products : []).find((product: any) => titleMatches(product.name || '') && product.images?.[0]?.src);
+          return match ? { url: match.images[0].src, credit: 'Product photograph: Aqua Express', licence: 'Retailer image; reuse permission not confirmed' } : null;
+        },
+      ];
+      for (const lookup of retailerLookups) {
+        try {
+          const retailerPhoto = await lookup();
+          if (retailerPhoto && !cancelled) { setPhoto(retailerPhoto); return; }
+        } catch { /* Continue to the next source. */ }
+      }
       if (!cancelled) setFailed(true);
     };
     void load();
