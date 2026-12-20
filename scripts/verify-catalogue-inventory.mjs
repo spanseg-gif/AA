@@ -79,6 +79,17 @@ const profileIds = Object.keys(detailedProfiles);
 
 const fishIds = new Set(fish.map(x => x.id));
 const researchUnique = research.filter(x => !fishIds.has(x.id));
+const freshwaterGroupNames = new Set(['Cichlids', 'Loaches', 'Puffers']);
+const waterTypeAssignmentErrors = researchUnique
+  .filter(r => r.category === 'Fish' && freshwaterGroupNames.has(r.subcategory))
+  .filter(r => {
+    const expected = r.id === 'dichotomyctere-nigroviridis' || r.id === 'pseudetroplus-maculatus'
+      ? ['Freshwater', 'Brackish']
+      : ['Freshwater'];
+    return JSON.stringify(r.waterTypes || []) !== JSON.stringify(expected);
+  })
+  .map(r => r.id + ': ' + JSON.stringify(r.waterTypes || []));
+if (waterTypeAssignmentErrors.length) failures.push('Incorrect water-type assignments in Cichlids/Loaches/Puffers: ' + waterTypeAssignmentErrors.join('; '));
 const categories = {
   fish: { label: 'Fish', records: fish.map(r => ({...r, category: 'Fish', recordType: 'fish-preview'})) },
   shrimp: { label: 'Shrimp', records: [] },
@@ -264,19 +275,24 @@ if (siteUrl) {
     const matched = [...new Set(rendered)].filter(url => assigned.has(url));
     const categoryNavigation = [];
     for (const group of ['Puffers','Loaches','Cichlids']) {
+      // Start each group from a clean app state so one failed navigation cannot
+      // contaminate the next category check.
+      await page.goto(siteUrl, {waitUntil:'networkidle', timeout:60000});
       await page.locator('button.nav-item').filter({hasText:'Fresh Water'}).click();
       await page.locator('button.category-card').filter({hasText:'Fish'}).click();
       await page.locator('button.dashboard-tile').filter({hasText:group}).click();
       await page.waitForTimeout(500);
       const heading = (await page.locator('.selection-title h2').first().textContent())?.trim() || '';
       const entries = await page.locator('.organism-card-open').count();
+      let detailOpened = false;
       if (entries > 0) {
         await page.locator('.organism-card-open').first().click();
         await page.waitForTimeout(700);
+        detailOpened = await page.locator('.organism-directory-card').count() > 0;
       }
       const visibleError = await page.locator('body').innerText();
       if (/Invalid URL string|ERR_INVALID_URL/i.test(visibleError)) invalidUrlErrors.push({source:'visible-page',group,message:'Invalid URL string shown in page'});
-      categoryNavigation.push({group,heading,entries,detailOpened:entries > 0,passed:heading.toLowerCase()===group.toLowerCase()});
+      categoryNavigation.push({group,heading,entries,detailOpened,passed:heading.toLowerCase()===group.toLowerCase() && entries > 0 && detailOpened});
     }
     report.categoryNavigation = {checks:categoryNavigation,invalidUrlErrors};
     if (categoryNavigation.some(check => !check.passed)) failures.push('Fish category navigation failed for: ' + categoryNavigation.filter(check=>!check.passed).map(check=>check.group).join(', '));
