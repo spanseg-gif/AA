@@ -59,6 +59,14 @@ function ProductPreviewCard({ product }: { product: AquariumProductPreview }) {
 }
 
 
+function displayOriginalResearch(value: string) {
+  return value
+    .replace(/\[([^\]]+)\]\((https?:\/\/[^)]+)\)/g, '$1')
+    .replace(/https?:\/\/[^\s)]+/g, '')
+    .replace(/\n{3,}/g, '\n\n')
+    .trim();
+}
+
 function CandidateSpeciesPhoto({ candidate }: { candidate: (typeof CATALOGUE_RESEARCH_CANDIDATES)[number] }) {
   const [photo, setPhoto] = useState<{ url: string; credit: string; licence: string; source: string } | null>(
     candidate.imageUrl ? { url: candidate.imageUrl, credit: candidate.imageCredit || 'Source credit recorded in catalogue', licence: candidate.imageLicense || 'See source record', source: 'catalogue' } : null,
@@ -177,6 +185,7 @@ function CandidateResearchCard({ candidate }: { candidate: (typeof CATALOGUE_RES
       <CandidateSpeciesPhoto candidate={candidate} />
       <h3>{candidate.commonName}</h3><em>{candidate.scientificName}</em>
       <p>{candidate.summary}</p><small><b>Important:</b> {candidate.caution}</small>
+      {candidate.originalResearch && <details className="fish-dossier-details"><summary>Original research and care notes</summary><div className="candidate-original-research">{displayOriginalResearch(candidate.originalResearch)}</div></details>}
       {candidate.profile && <details className="fish-dossier-details">
         <summary>Full care, compatibility and breeding information</summary>
         <div className="fish-dossier-grid">
@@ -689,6 +698,7 @@ function App() {
                                 {record.scientificName && <em>{record.scientificName}</em>}
                                 <p>{record.summary}</p>
                                 {record.waterTypes.length === 0 && <small><b>Water type:</b> Not yet recorded. This entry remains listed for discovery; suitability for this aquarium type is not confirmed.</small>}
+                                {record.kind === 'research-candidate' && (record.sourceRecord as (typeof CATALOGUE_RESEARCH_CANDIDATES)[number]).originalResearch && <details className="fish-dossier-details"><summary>Original research and care notes</summary><div className="candidate-original-research">{displayOriginalResearch((record.sourceRecord as (typeof CATALOGUE_RESEARCH_CANDIDATES)[number]).originalResearch!)}</div></details>}
                               </article>
                             ))}
                           </div>
