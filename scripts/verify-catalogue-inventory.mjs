@@ -22,6 +22,10 @@ function propertyName(node) {
 function literal(node) {
   if (!node) return undefined;
   if (ts.isStringLiteral(node) || ts.isNoSubstitutionTemplateLiteral(node)) return node.text;
+  // Plant batches 3–17 store each record through makePlant({...}, batch).
+  // Unwrap the source object so the verifier counts the real records instead of
+  // silently dropping every helper-created plant from the inventory.
+  if (ts.isCallExpression(node) && ts.isIdentifier(node.expression) && node.expression.text === 'makePlant' && node.arguments[0]) return literal(node.arguments[0]);
   if (ts.isNumericLiteral(node)) return Number(node.text);
   if (node.kind === ts.SyntaxKind.TrueKeyword) return true;
   if (node.kind === ts.SyntaxKind.FalseKeyword) return false;
