@@ -3,7 +3,7 @@
 **50 source entries · Research Library transfer · working dossier**  
 **Scope:** labels 21–70 in the Aqua Marindo/QPS comparison, drawn from source intake files Batch 02, Batch 03 and labels 61–70 of Batch 04.  
 **Status:** preliminary researched information, not approved complete care profiles. Common names are primary; accepted scientific names and supplier aliases are retained for search.  
-**Evidence method:** original source URLs from the existing per-item research files are preserved below. During this pass, direct specialist profile pages were opened for Rummy-nose Tetra, Ember Tetra, Black Neon Tetra, Fire Eel, Dwarf Neon Rainbowfish, Cardinal Tetra, Neon Tetra, Congo Tetra, Senegal Bichir, Angelfish, Rosy Barb, Scissortail Rasbora, Harlequin Rasbora, Platy, Yellow-tailed Congo Tetra, Blue Acara, Jack Dempsey and three Apistogramma species. Values below are transcribed from the specialist quick facts where available; inaccessible pages and missing values remain flagged for further review. Where a field is not established by the sources presently available, it is marked as needing verification rather than invented.  
+**Evidence method:** original source URLs from the existing per-item research files are preserved below. During this pass, direct specialist profile pages were opened for Rummy-nose Tetra, Ember Tetra, Black Neon Tetra, Fire Eel, Dwarf Neon Rainbowfish, Cardinal Tetra, Neon Tetra, Congo Tetra, Senegal Bichir, Angelfish, Rosy Barb, Scissortail Rasbora, Harlequin Rasbora, Platy, Eyespot Rasbora, Bloodfin Tetra, Yellow-tailed Congo Tetra, Blue Acara, Jack Dempsey and three Apistogramma species. Values below are transcribed from the specialist quick facts where available; inaccessible pages and missing values remain flagged for further review. Where a field is not established by the sources presently available, it is marked as needing verification rather than invented.  
 **Important:** identity holds, conservation holds and oversized species remain visible as information records, not stocking recommendations.
 
 ## 01. Rummy-nose Tetra — *Petitella rhodostomus*
@@ -450,9 +450,9 @@
 
 - **Record status:** New candidate; supplier Rasbora dorsiocellata retained as synonym
 - **Water type:** Freshwater
-- **Aquarium requirements:** Small shoaling fish; peaceful planted aquarium, gentle flow and group; verify adult size and parameters from linked profile before finalising.
+- **Aquarium requirements:** Up to 23 mm SL; 20–25°C; pH 5.0–7.5; GH 1–10 dGH; source aquarium base 45 × 30 cm. Peaceful shoaler; keep at least 8–10; planted, dimly lit tank; micropredator taking small live/frozen foods and suitably sized prepared foods.
 - **Community suitability:** Community: Yes, conditional on small peaceful tankmates; avoid large fish.
-- **Reproduction:** Egg-scattering; parental care and detailed captive spawning conditions need verification.
+- **Reproduction:** Continuous egg-scatterer with no parental care; adults may eat eggs. Dense mature plants or a dedicated dim breeding tank protect adhesive eggs; fry need infusoria/Paramecium first, then Artemia nauplii.
 - **Evidence / source websites:** Seriously Fish: https://www.seriouslyfish.com/species/brevibora-dorsiocellata
 
 ### Reproduction
@@ -750,9 +750,9 @@
 
 - **Record status:** New candidate
 - **Water type:** Freshwater
-- **Aquarium requirements:** Small active shoaler; provide group, open swimming space and clean, stable water; monitor fin-nipping.
+- **Aquarium requirements:** Up to 45 mm SL; 20–26°C; pH 6.5–7.5; GH 2–20 dGH; source aquarium base 60 × 30 cm; keep at least 6. Peaceful but has a fin-nipping reputation; provide planted cover, sand and moderate flow.
 - **Community suitability:** Community: Conditional; can nip long-finned/slow tankmates; best with active robust fish.
-- **Reproduction:** Egg scatterer; no parental care expected; exact breeding protocol needs source verification.
+- **Reproduction:** Group-spawning egg scatterer; adhesive eggs among fine-leaved plants; no parental care. Source describes a soft-water breeding setup around pH 6.5; eggs hatch in 2–3 days and fry become free-swimming around days 4–5; begin with infusoria then newly hatched Artemia.
 - **Evidence / source websites:** Seriously Fish: https://www.seriouslyfish.com/species/aphyocharax-rathbuni
 
 ### Reproduction
@@ -1020,3 +1020,6 @@
 The following specialist profile values were directly checked against Seriously Fish during this research pass: Dwarf Neon Rainbowfish (8 cm SL; 23–28°C; pH 6.8–7.5; GH 5–15; 60 × 30 cm base), Fire Eel (100 cm SL; 24–28°C; pH 6.0–7.0; GH 5–12; 120 × 60 cm base), Cardinal Tetra (35 mm SL; 23–29°C; pH 3.5–7.5; GH 1–12), Neon Tetra (30 mm SL; 21–25°C; pH 4.0–7.5; GH 1–12), Congo Tetra (80 mm SL; 23–28°C; pH 6.0–7.5; GH 3–18; 120 × 30 cm base), Senegal Bichir (50 cm SL; 24–28°C; pH 6.2–7.8; GH 5–20; 150 × 60 cm base), Angelfish (150 mm SL; 24–30°C; pH 6.0–7.4; GH 0–15; 100 × 40 cm base), Rosy Barb (100 mm SL; 16–24°C; pH 6.0–8.0; GH 5–20; 100 × 30 cm base), Scissortail Rasbora (150 mm SL; 22–25°C; pH not recorded; GH 2–12; 120 × 45 cm base), Harlequin Rasbora (45 mm SL; 21–28°C; pH 5.0–7.5; GH 1–12; 60 × 30 cm base), Platy (50 mm SL; 20–26°C; pH 7.0–8.2; GH 10–30; 60 × 30 cm base), Yellow-tailed Congo Tetra (60 mm SL; 22–26°C; pH 5.0–7.5; GH 2–15; 120 × 30 cm base), Blue Acara (150 mm SL; 22–28°C; pH 6.5–8.0; GH 5–25), Jack Dempsey (200 mm SL; 20–30°C; pH 6.5–8.0; GH 5–20; 120 × 45 cm base), Agassiz's Dwarf Cichlid (male 75 mm/female 50 mm; 22–29°C; pH 3.0–4.0; GH 0–10; 60 × 30 cm base), and Cockatoo Cichlid (male 75 mm/female 50 mm; 22–29°C; pH 5.0–6.0; GH 0–15; 60 × 30 cm base). Sources: [Seriously Fish](https://www.seriouslyfish.com/species/melanotaenia-praecox), [Fire Eel](https://www.seriouslyfish.com/species/mastacembelus-erythrotaenia), [Cardinal Tetra](https://www.seriouslyfish.com/species/paracheirodon-axelrodi), [Neon Tetra](https://www.seriouslyfish.com/species/paracheirodon-innesi), [Congo Tetra](https://www.seriouslyfish.com/species/phenacogrammus-interruptus), [Senegal Bichir](https://www.seriouslyfish.com/species/polypterus-senegalus), [Angelfish](https://www.seriouslyfish.com/species/pterophyllum-scalare), [Rosy Barb](https://www.seriouslyfish.com/species/pethia-conchonius), [Scissortail Rasbora](https://www.seriouslyfish.com/species/rasbora-trilineata), [Harlequin Rasbora](https://www.seriouslyfish.com/species/trigonostigma-heteromorpha), [Platy](https://www.seriouslyfish.com/species/xiphophorus-maculatus), [Yellow-tailed Congo Tetra](https://www.seriouslyfish.com/species/alestopetersius-caudalis), [Blue Acara](https://www.seriouslyfish.com/species/andinoacara-pulcher), [Jack Dempsey](https://www.seriouslyfish.com/species/rocio-octofasciata), [Agassiz's Dwarf Cichlid](https://www.seriouslyfish.com/species/apistogramma-agassizii), [Cockatoo Cichlid](https://www.seriouslyfish.com/species/apistogramma-cacatuoides).
 
 The Seriously Fish pH 3.0–4.0 figure for *Apistogramma agassizii* is notably more acidic than other general references cited in earlier notes. This discrepancy is retained as an explicit review item; do not use the value as a universal target without checking locality and source methods.
+
+
+Additional direct source checks: [Eyespot Rasbora](https://www.seriouslyfish.com/species/brevibora-dorsiocellata/) and [Bloodfin / Green Fire Tetra](https://www.seriouslyfish.com/species/aphyocharax-rathbuni/). These sources provide species-level size, parameter, group, diet, compatibility and reproduction details used above. The Bloodfin Tetra source specifically warns against long-finned tankmates because of fin-nipping; the Eyespot Rasbora source confirms a peaceful group fish with egg-scattering reproduction and no parental care.
