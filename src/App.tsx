@@ -398,6 +398,7 @@ function App() {
     setSelectedSubcategory(null);
     setSelectedGroup(null);
     setSelectedOrganism(null);
+    setSelectedResearchCandidate(null);
     setCompatibilitySpecies(['', '']);
     setCompatibilityMessage('');
     setSearch('');
