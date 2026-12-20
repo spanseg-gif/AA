@@ -104,6 +104,24 @@ const BATCH_002_SECTIONS: BatchResearchSection[] = batch002Markdown
   })
   .filter((section): section is BatchResearchSection => section !== null);
 
+function renderBatch002Line(line: string, index: number) {
+  const clean = line.replace(/^- /, '').replace(/\*\*/g, '');
+  const separator = clean.indexOf(':');
+  const label = separator > 0 ? clean.slice(0, separator + 1) : '';
+  const value = separator > 0 ? clean.slice(separator + 1) : clean;
+  const parts: any[] = [];
+  const linkPattern = /\[([^\]]+)\]\((https?:\/\/[^)]+)\)/g;
+  let last = 0;
+  let match: RegExpExecArray | null;
+  while ((match = linkPattern.exec(value)) !== null) {
+    parts.push(value.slice(last, match.index));
+    parts.push(<a key={match.index} href={match[2]} target="_blank" rel="noreferrer">{match[1]}</a>);
+    last = match.index + match[0].length;
+  }
+  parts.push(value.slice(last));
+  return <p key={index}>{label && <strong>{label}</strong>}{parts}</p>;
+}
+
 function ResearchBatch002() {
   return (
     <section className="batch-research-library">
@@ -122,13 +140,7 @@ function ResearchBatch002() {
               <span className="batch-record-open">View information</span>
             </summary>
             <div className="batch-record-fields">
-              {record.body.split("\n").filter(line => line.trim() && !line.startsWith('- **Evidence:**')).map((line, index) => {
-                const clean = line.replace(/^- /, '').replace(/\*\*/g, '').replace(/\[([^\]]+)\]\(([^)]+)\)/g, '$1 — $2');
-                const separator = clean.indexOf(':');
-                return separator > 0
-                  ? <p key={index}><strong>{clean.slice(0, separator + 1)}</strong>{clean.slice(separator + 1)}</p>
-                  : <p key={index}>{clean}</p>;
-              })}
+              {record.body.split("\n").filter(line => line.trim() && !line.startsWith('- **Evidence:**')).map((line, index) => renderBatch002Line(line, index))}
             </div>
           </details>
         ))}
