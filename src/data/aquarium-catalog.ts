@@ -15,13 +15,14 @@ import { FISH_PREVIEW_RECORDS as SOURCE_FISH_PREVIEW_RECORDS, type FishPreviewRe
 import { CATALOGUE_RESEARCH_CANDIDATES as SOURCE_RESEARCH_CANDIDATES, type CatalogueResearchCandidate } from './catalogue-research';
 import { FOOD_PRODUCT_PREVIEW as SOURCE_FOOD_PRODUCTS, CHEMISTRY_PRODUCT_PREVIEW as SOURCE_CHEMISTRY_PRODUCTS, type AquariumProductPreview } from './aquarium-products';
 import { TREATMENT_GUIDES as SOURCE_TREATMENT_GUIDES, FOOD_GUIDES as SOURCE_FOOD_GUIDES, FEEDING_GUILDS as SOURCE_FEEDING_GUILDS, LEARNING_SOURCES as SOURCE_LEARNING_SOURCES, type TreatmentGuide, type FoodGuide } from './learning-guides';
+import { buildBase44ImportedRecords, BASE44_IMPORT_COUNTS } from './base44-import';
 import { FRESHWATER_PLANT_BATCH_01, FRESHWATER_PLANT_BATCH_02, FRESHWATER_PLANT_BATCH_03, FRESHWATER_PLANT_BATCH_04, FRESHWATER_PLANT_BATCH_05, FRESHWATER_PLANT_BATCH_06, FRESHWATER_PLANT_BATCH_07, FRESHWATER_PLANT_BATCH_08, FRESHWATER_PLANT_BATCH_09, FRESHWATER_PLANT_BATCH_10, FRESHWATER_PLANT_BATCH_11, FRESHWATER_PLANT_BATCH_12, FRESHWATER_PLANT_BATCH_13, FRESHWATER_PLANT_BATCH_14, FRESHWATER_PLANT_BATCH_15, FRESHWATER_PLANT_BATCH_16, FRESHWATER_PLANT_BATCH_17, type PlantCatalogueRecord } from './plant-catalogue';
 
 export { WATER_TYPE_CATEGORIES, WATER_TYPES, WATER_TYPE_LABELS, CHEMISTRY_DIRECTORY };
 export type { WaterType } from '../domain/taxonomy';
 export type { FishPreviewRecord, CatalogueResearchCandidate, AquariumProductPreview, TreatmentGuide, FoodGuide, PlantCatalogueRecord };
 
-export type CatalogueRecordKind = 'species' | 'research-candidate' | 'plant' | 'food-product' | 'chemistry-product' | 'food-guide' | 'treatment-guide' | 'chemistry-topic' | 'feeding-guild' | 'educational-source';
+export type CatalogueRecordKind = 'species' | 'research-candidate' | 'imported-entry' | 'plant' | 'food-product' | 'chemistry-product' | 'food-guide' | 'treatment-guide' | 'chemistry-topic' | 'feeding-guild' | 'educational-source';
 export type CatalogueReviewStatus = 'research-preview' | 'research-candidate' | 'published' | 'educational-guide' | 'product-reference' | 'legal-review';
 
 export interface CanonicalCatalogueRecord {
@@ -46,6 +47,7 @@ export interface CanonicalCatalogueRecord {
   evidenceUrl?: string;
   status: CatalogueReviewStatus;
   sourceRecord: unknown;
+  additionalSources?: unknown[];
 }
 
 const slug = (value: string) => value.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
@@ -312,6 +314,8 @@ const learningSourceRecords: CanonicalCatalogueRecord[] = publicLearningSources.
   sourceRecord: source,
 }));
 
+const base44ImportedRecords = buildBase44ImportedRecords([...speciesRecords, ...researchRecords, ...plantRecords]);
+
 /** Unified, deduplicated read model used by the app. */
 export const AQUARIUM_CATALOG: CanonicalCatalogueRecord[] = [
   ...speciesRecords,
@@ -324,6 +328,7 @@ export const AQUARIUM_CATALOG: CanonicalCatalogueRecord[] = [
   ...chemistryTopicRecords,
   ...feedingGuildRecords,
   ...learningSourceRecords,
+  ...base44ImportedRecords,
 ];
 
 
@@ -354,7 +359,10 @@ export const CATALOGUE_COUNTS = {
   chemistryTopics: chemistryTopicRecords.length,
   feedingGuilds: feedingGuildRecords.length,
   educationalSources: learningSourceRecords.length,
-  total: speciesRecords.length + researchRecords.length + plantRecords.length + foodRecords.length + chemistryRecords.length + foodGuideRecords.length + treatmentGuideRecords.length + chemistryTopicRecords.length + feedingGuildRecords.length + learningSourceRecords.length,
+  base44ImportedEntries: base44ImportedRecords.length,
+  base44SourceCatalogueEntries: BASE44_IMPORT_COUNTS.CatalogueEntry,
+  base44SourceLegacyProfiles: BASE44_IMPORT_COUNTS.FishProfile,
+  total: speciesRecords.length + researchRecords.length + plantRecords.length + base44ImportedRecords.length + foodRecords.length + chemistryRecords.length + foodGuideRecords.length + treatmentGuideRecords.length + chemistryTopicRecords.length + feedingGuildRecords.length + learningSourceRecords.length,
 };
 
 export function findCatalogueRecord(query: string): CanonicalCatalogueRecord[] {
