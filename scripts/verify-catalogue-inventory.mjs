@@ -83,9 +83,8 @@ const freshwaterGroupNames = new Set(['Cichlids', 'Loaches', 'Puffers']);
 const waterTypeAssignmentErrors = researchUnique
   .filter(r => r.category === 'Fish' && freshwaterGroupNames.has(r.subcategory))
   .filter(r => {
-    const expected = r.id === 'dichotomyctere-nigroviridis' || r.id === 'pseudetroplus-maculatus'
-      ? ['Freshwater', 'Brackish']
-      : ['Freshwater'];
+    const brackishTolerant = new Set(['dichotomyctere-nigroviridis', 'dichotomyctere-ocellatus', 'pseudetroplus-maculatus', 'etroplus-suratensis']);
+    const expected = brackishTolerant.has(r.id) ? ['Freshwater', 'Brackish'] : ['Freshwater'];
     return JSON.stringify(r.waterTypes || []) !== JSON.stringify(expected);
   })
   .map(r => r.id + ': ' + JSON.stringify(r.waterTypes || []));
@@ -279,7 +278,7 @@ if (siteUrl) {
       // contaminate the next category check.
       await page.goto(siteUrl, {waitUntil:'networkidle', timeout:60000});
       await page.locator('button.nav-item').filter({hasText:'Fresh Water'}).click();
-      await page.locator('button.category-card').filter({hasText:'Fish'}).click();
+      await page.getByRole('button', {name:'Fish Freshwater fish groups', exact:true}).click();
       await page.locator('button.dashboard-tile').filter({hasText:group}).click();
       await page.waitForTimeout(500);
       const heading = (await page.locator('.selection-title h2').first().textContent())?.trim() || '';
