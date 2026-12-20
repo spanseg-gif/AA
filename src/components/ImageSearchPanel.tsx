@@ -31,7 +31,7 @@ export default function ImageSearchPanel({ onRequireSignIn }: { onRequireSignIn:
   const [query, setQuery] = useState('');
   const [items, setItems] = useState<Candidate[]>([]);
   const [taxon, setTaxon] = useState<SearchResponse['taxon']>();
-  const [suggestions, setSuggestions] = useState<SearchResponse['suggestions']>([]);
+  const [suggestions, setSuggestions] = useState<NonNullable<SearchResponse['suggestions']>>([]);
   const [message, setMessage] = useState('');
   const [error, setError] = useState('');
   const [busy, setBusy] = useState(false);
