@@ -625,12 +625,12 @@ function App() {
                                 <details className="fish-dossier-details">
                                   <summary>Full care, compatibility and breeding information</summary>
                                   <div className="fish-dossier-grid">
-                                    <section><h4>Identification</h4><p>{fish.profile.identification}</p></section>
-                                    <section><h4>Origin and habitat</h4><p><b>Origin:</b> {fish.profile.origin}</p><p><b>Habitat:</b> {fish.profile.habitat}</p></section>
-                                    <section><h4>Aquarium requirements</h4><p>{fish.profile.aquariumRequirements}</p></section>
-                                    <section><h4>Care and compatibility</h4><p><b>Suitable tankmates:</b> {fish.profile.suitableTankmates}</p><p><b>Incompatible species:</b> {fish.profile.incompatibleSpecies}</p><p><b>Common problems:</b> {fish.profile.commonProblems}</p><p><b>Community suitability — {fish.profile.communitySuitability.verdict}:</b> {fish.profile.communitySuitability.reason}</p></section>
-                                    <section><h4>Reproduction</h4><p><b>Breeding conditions:</b> {fish.profile.reproduction.breedingConditions}</p><p><b>Eggs or young:</b> {fish.profile.reproduction.eggsOrYoung}</p><p><b>Parental care:</b> {fish.profile.reproduction.parentalCare}</p></section>
-                                    <section><h4>South African status</h4><p>{fish.profile.southAfricaStatus}</p></section>
+                                    <details><summary>Identification</summary><p>{fish.profile.identification}</p></details>
+                                    <details><summary>Origin and habitat</summary><p><b>Origin:</b> {fish.profile.origin}</p><p><b>Habitat:</b> {fish.profile.habitat}</p></details>
+                                    <details><summary>Aquarium requirements</summary><p>{fish.profile.aquariumRequirements}</p></details>
+                                    <details><summary>Care and compatibility</summary><p><b>Suitable tankmates:</b> {fish.profile.suitableTankmates}</p><p><b>Incompatible species:</b> {fish.profile.incompatibleSpecies}</p><p><b>Common problems:</b> {fish.profile.commonProblems}</p><p><b>Community suitability — {fish.profile.communitySuitability.verdict}:</b> {fish.profile.communitySuitability.reason}</p></details>
+                                    <details><summary>Reproduction</summary><p><b>Breeding conditions:</b> {fish.profile.reproduction.breedingConditions}</p><p><b>Eggs or young:</b> {fish.profile.reproduction.eggsOrYoung}</p><p><b>Parental care:</b> {fish.profile.reproduction.parentalCare}</p></details>
+                                    <details><summary>South African status</summary><p>{fish.profile.southAfricaStatus}</p></details>
                                   </div>
                                 </details>
                                 <div className="fish-preview-actions"><button className="text-button" onClick={() => { setDemoFishName(fish.commonName); navigate('My Aquarium'); }}>Use in tank test</button></div>
