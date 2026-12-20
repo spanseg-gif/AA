@@ -60,8 +60,8 @@ function ProductPreviewCard({ product }: { product: AquariumProductPreview }) {
 
 
 function CandidateSpeciesPhoto({ candidate }: { candidate: (typeof CATALOGUE_RESEARCH_CANDIDATES)[number] }) {
-  const [photo, setPhoto] = useState<{ url: string; credit: string; licence: string } | null>(
-    candidate.imageUrl ? { url: candidate.imageUrl, credit: candidate.imageCredit || 'Source credit recorded in catalogue', licence: candidate.imageLicense || 'See source record' } : null,
+  const [photo, setPhoto] = useState<{ url: string; credit: string; licence: string; source: string } | null>(
+    candidate.imageUrl ? { url: candidate.imageUrl, credit: candidate.imageCredit || 'Source credit recorded in catalogue', licence: candidate.imageLicense || 'See source record', source: 'catalogue' } : null,
   );
   const [attempted, setAttempted] = useState(Boolean(candidate.imageUrl));
   const [visible, setVisible] = useState(false);
@@ -93,7 +93,7 @@ function CandidateSpeciesPhoto({ candidate }: { candidate: (typeof CATALOGUE_RES
         if (response.ok) {
           const data = await response.json();
           if (data?.thumbnail?.source && !cancelled) {
-            setPhoto({ url: data.thumbnail.source, credit: 'Wikipedia article image: ' + (data.title || scientific), licence: 'Image licence and creator shown on source page' });
+            setPhoto({ url: data.thumbnail.source, credit: 'Wikipedia article image: ' + (data.title || scientific), licence: 'Image licence and creator shown on source page', source: 'wikipedia' });
             return;
           }
         }
@@ -111,7 +111,7 @@ function CandidateSpeciesPhoto({ candidate }: { candidate: (typeof CATALOGUE_RES
           const metadata = info.extmetadata || {};
           const credit = metadata.Artist?.value?.replace(/<[^>]*>/g, '').trim() || 'Wikimedia Commons contributor';
           const licence = metadata.LicenseShortName?.value || metadata.UsageTerms?.value || 'Check source file licence';
-          setPhoto({ url: info.thumburl, credit, licence });
+          setPhoto({ url: info.thumburl, credit, licence, source: 'commons' });
           return;
         }
       } catch { /* Try retailer catalogues below. */ }
@@ -132,7 +132,7 @@ function CandidateSpeciesPhoto({ candidate }: { candidate: (typeof CATALOGUE_RES
           const products = data?.resources?.results?.products || [];
           const match = products.find((product: any) => titleMatches(product.title || '') && (product.image || product.featured_image));
           const image = match?.image || match?.featured_image;
-          return image ? { url: String(image).startsWith('//') ? 'https:' + image : image, credit: 'Product photograph: Glass & Gill', licence: 'Retailer image; reuse permission not confirmed' } : null;
+          return image ? { url: String(image).startsWith('//') ? 'https:' + image : image, credit: 'Product photograph: Glass & Gill', licence: 'Retailer image; reuse permission not confirmed', source: 'retailer' } : null;
         },
         async () => {
           const url = 'https://aqua-express.co.za/wp-json/wc/store/v1/products?search=' + encodeURIComponent(scientific) + '&per_page=10';
@@ -140,7 +140,7 @@ function CandidateSpeciesPhoto({ candidate }: { candidate: (typeof CATALOGUE_RES
           if (!response.ok) return null;
           const products = await response.json();
           const match = (Array.isArray(products) ? products : []).find((product: any) => titleMatches(product.name || '') && product.images?.[0]?.src);
-          return match ? { url: match.images[0].src, credit: 'Product photograph: Aqua Express', licence: 'Retailer image; reuse permission not confirmed' } : null;
+          return match ? { url: match.images[0].src, credit: 'Product photograph: Aqua Express', licence: 'Retailer image; reuse permission not confirmed', source: 'retailer' } : null;
         },
       ];
       for (const lookup of retailerLookups) {
@@ -157,9 +157,9 @@ function CandidateSpeciesPhoto({ candidate }: { candidate: (typeof CATALOGUE_RES
 
   return (
     <div className="candidate-research-photo" id={'species-photo-' + candidate.id}>
-      {photo
-        ? <><img src={photo.url} alt={candidate.commonName + ' (' + candidate.scientificName + ')'} loading="lazy" onError={() => { setPhoto(null); setAttempted(false); setFailed(false); }} /><small>Photo: {photo.credit} · {photo.licence}</small></>
-        : <div className="candidate-photo-pending" role="img" aria-label={'Photograph lookup for ' + candidate.commonName}>{failed ? 'No verified species photograph found yet' : 'Finding species photograph…'}</div>}
+      {photo && !failed
+        ? <><img src={photo.url} alt={candidate.commonName + ' (' + candidate.scientificName + ')'} loading="lazy" onError={() => { if (photo.source === 'catalogue') { setPhoto(null); setAttempted(false); } else { setFailed(true); } }} /><small>Photo: {photo.credit} · {photo.licence}</small></>
+        : <div className="candidate-photo-pending" role="img" aria-label={'Photograph lookup for ' + candidate.commonName}>{failed ? 'Species photo could not be loaded' : 'Finding species photograph…'}</div>}
     </div>
   );
 }
