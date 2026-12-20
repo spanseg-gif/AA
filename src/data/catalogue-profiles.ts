@@ -173,6 +173,10 @@ export const CATALOGUE_DETAILED_PROFILES: Record<string, CatalogueDetailedProfil
     }
   },
   'aspidoras-raimundi': {
+    imageUrl: '',
+    imageSourceUrl: '',
+    imageCredit: 'Not assigned',
+    imageLicense: 'Not assigned — reuse licence not verified',
     profile: {
       identification: 'Small Aspidoras armoured catfish. Seriously Fish identifies the aquarium-trade form as C125. The 2022 taxonomic revision treats Aspidoras spilotus as a synonym of A. raimundi.',
       origin: 'Northern and northeastern Brazil, including the Parnaíba basin and coastal drainages in Ceará; the 2022 revision reports a wider set of northeastern Brazilian basins.',
