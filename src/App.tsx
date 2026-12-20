@@ -206,6 +206,18 @@ function App() {
   const [menuOpen, setMenuOpen] = useState(false);
   const [search, setSearch] = useState('');
   const [directorySearch, setDirectorySearch] = useState('');
+  const localSearchResults = useMemo(() => {
+    const query = search.trim().toLocaleLowerCase();
+    if (!query) return [];
+    const terms = query.split(/\\s+/).filter(Boolean);
+    return AQUARIUM_CATALOG
+      .filter(record => record.domain === 'Organisms' || record.domain === 'Food' || record.domain === 'Chemistry')
+      .filter(record => {
+        const haystack = [record.commonName, record.scientificName || '', record.mainCategory, record.subcategory, record.summary, ...record.aliases].join(' ').toLocaleLowerCase();
+        return terms.every(term => haystack.includes(term));
+      })
+      .slice(0, 30);
+  }, [search]);
   const [waterType, setWaterType] = useState<WaterType | null>(null);
   const [selectedCategory, setSelectedCategory] = useState<string | null>(null);
   const [selectedSubcategory, setSelectedSubcategory] = useState<string | null>(null);
@@ -897,6 +909,32 @@ function App() {
                   <h2>Search Aquarium Adventures</h2>
                   <p>Common names are primary. Search must also recognise scientific names, synonyms, trade names and spelling variations without creating duplicate species records.</p>
                   <label className="search-box"><Search size={18} /><input value={search} onChange={event => setSearch(event.target.value)} placeholder="Try a common name, scientific name or aquarium question…" /></label>
+                  <section className="local-search-results" aria-live="polite">
+                    <div className="local-search-heading"><strong>Catalogue matches</strong><span>{localSearchResults.length} results</span></div>
+                    {localSearchResults.length > 0 ? <div className="local-search-grid">{localSearchResults.map(record => {
+                      const source = record.sourceRecord as any;
+                      const imageUrl = record.imageUrl || source?.imageUrl;
+                      const detail = source?.care ? [
+                        ['Growth form', source.care.growthForm],
+                        ['Placement', source.care.placement],
+                        ['Growth rate', source.care.growthRate],
+                        ['Light', source.care.lightDemand],
+                        ['CO₂', source.care.co2Demand],
+                        ['Propagation', source.care.propagation]
+                      ] : source?.researchNotes ? [['Research notes', source.researchNotes.slice(0, 4).join(' · ')]] : [];
+                      return <article className="local-search-card" key={record.id}>
+                        {imageUrl ? <img className="local-search-image" src={imageUrl} alt={record.commonName} loading="lazy" onError={event => { event.currentTarget.style.display='none'; }} /> : <div className="local-search-image local-search-image-fallback"><Leaf size={24}/></div>}
+                        <div className="local-search-copy">
+                          <span className="candidate-status">{record.kind === 'research-candidate' ? 'RESEARCH CANDIDATE' : record.status === 'published' ? 'PUBLISHED PROFILE' : record.status === 'product-reference' ? 'PRODUCT REFERENCE' : 'CATALOGUE PREVIEW'}</span>
+                          <h3>{record.commonName}</h3>
+                          {record.scientificName && <em>{record.scientificName}</em>}
+                          <p>{record.summary}</p>
+                          <small>{record.mainCategory} · {record.subcategory}</small>
+                          {detail.map(([label,value]) => <small key={label}><b>{label}:</b> {value}</small>)}
+                        </div>
+                      </article>;
+                    })}</div> : <p className="local-search-empty">{search.trim() ? 'No exact catalogue match yet. Try a common name, scientific name, synonym or shorter search term.' : 'Type a name or aquarium topic to search the catalogue.'}</p>}
+                  </section>
                   <div className="ai-search-actions"><button className="primary-button" onClick={() => void runAiSearch()} disabled={aiLoading || !search.trim()}>{aiLoading ? 'Searching…' : 'Search with AI'} <Sparkles size={16}/></button><span>{user ? `Signed in as ${user.email || 'Aquarium Adventures user'}` : 'Sign in to use AI search.'}</span></div>
                   {aiError && <div className="auth-error" role="alert">{aiError}</div>}
                   {aiAnswer && <article className="ai-search-result"><span className="eyebrow">AI-ASSISTED SEARCH · VERIFY BEFORE RELYING</span><p>{aiAnswer}</p>{aiSources.length>0 && <div className="ai-search-sources"><strong>Sources returned by web search</strong>{aiSources.map(source=><a key={source.url} href={source.url} target="_blank" rel="noreferrer">{source.label} ↗</a>)}</div>}</article>}
