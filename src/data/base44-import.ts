@@ -45,9 +45,9 @@ function getWaterTypes(row: Row, legacy?: Row): string[] {
     legacy?.origin,
   ].filter(Boolean).join('; ').toLowerCase();
 
-  const freshwater = /fresh ?water|river|stream|tributary|creek|lake|pond|peat swamp|swamp|oxbow|flooded forest|waterfall pool|inland water/i.test(habitat);
+  const freshwater = /fresh ?water|river|stream|tributar|creek|lake|pond|peat swamp|swamp|oxbow|floodplain|flooded forest|waterfall pool|headwater|blackwater|inland water|grassland pool|riffle/i.test(habitat);
   const brackish = /brackish|estuarine|estuary|mangrove|salt ?marsh|saline lagoon|tidal creek|freshwater\/brackish/i.test(habitat);
-  const marine = /marine|ocean|sea water|seawater|intertidal|coral reef|kelp forest|seagrass bed|coastal marine|saline water/i.test(habitat);
+  const marine = /marine|ocean|sea water|seawater|intertidal|coral reef|outer reef|reef slope|reef flat|tropical reefs|indo[- ]?pacific|red sea|kelp forest|seagrass bed|coastal marine|saline water/i.test(habitat);
   const types: string[] = [];
   if (freshwater) types.push('Freshwater');
   if (marine) types.push('Marine');
