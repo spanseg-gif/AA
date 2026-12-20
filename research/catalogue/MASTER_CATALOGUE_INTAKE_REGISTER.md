@@ -823,3 +823,13 @@ See `docs/GITHUB_MAIN_AUDIT_2026-12-20.md` for the verified GitHub inventory: 63
 - Recorded creator, source page, licence URL and geographic context for all 20 assignments. Images are visual references only; neither geographic origin nor submerged aquarium suitability is inferred from a photograph.
 - Plant catalogue remains 340 records; image URL coverage increases from 94 to 114, leaving 226 without image URLs. No taxa or completed care profiles were added.
 - Detailed evidence: `research/catalogue/plant-image-verification-batch-59.md`.
+
+
+## Plant image verification Batch 60 — 20 December 2026
+
+- Added five exact, licence-checked image assignments to existing plant records: `salvinia-molesta`, `azolla-pinnata`, `eichhornia-crassipes` (accepted name `Pontederia crassipes`), `hydrocharis-morsus-ranae`, and `ricciocarpos-natans`.
+- Recorded source page, creator, licence, licence URL and context note for each assignment in `src/data/plant-catalogue.ts`.
+- The existing invasive-species holds for Giant Salvinia and Water Hyacinth remain unchanged; their images are identification references only.
+- Five previously unresolved native/wetland plant image targets remain without substitutions: `villarsia-goldblattiana`, `limosella-longiflora`, `monochoria-africana` (accepted name `Pontederia africana`), `schoenoplectus-articulatus` (accepted name `Schoenoplectiella articulata`), and `pycreus-nitidus` (accepted name `Cyperus nitidus`).
+- No taxa or completed care profiles were added. Build and live Plants-directory rendering verification remain pending.
+- Detailed evidence: `research/catalogue/plant-image-verification-batch-60.md`.
