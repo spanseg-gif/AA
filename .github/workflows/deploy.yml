@@ -167,7 +167,8 @@ jobs:
         run: |
           set -euo pipefail
           STORE="$GITHUB_WORKSPACE/inventory-store"
-          if [ ! -d "$STORE/.git" ]; then
+          if [ ! -d "$STORE/.git" ] || ! git -C "$STORE" rev-parse --verify HEAD >/dev/null 2>&1; then
+            rm -rf "$STORE"
             mkdir -p "$STORE"
             git -C "$STORE" init
             git -C "$STORE" remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
