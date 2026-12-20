@@ -155,6 +155,7 @@ const report = {
       needsReview: allRecords.filter(r => r.imageStatus === 'needs_review').length,
       permissionRequired: allRecords.filter(r => r.imageStatus === 'permission_required').length,
       notReusable: allRecords.filter(r => r.imageStatus === 'not_reusable').length,
+      rejectedIdentity: allRecords.filter(r => r.imageStatus === 'rejected_identity').length,
       noMatchFound: allRecords.filter(r => r.imageStatus === 'no_match_found').length,
       assignedButStatusMissing: allRecords.filter(r => r.imageUrl && r.imageStatus !== 'cleared' && !r.imageStatus).length,
     },
