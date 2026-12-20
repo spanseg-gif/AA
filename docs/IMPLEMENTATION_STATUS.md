@@ -558,3 +558,12 @@ Limitations and verification still required:
 - Plant and snail directory wiring changes are committed. The freshwater snail/mollusc directory currently has only two linked candidates; wider mollusc classification and research remain open.
 - Build/type-check and GitHub Pages deployment passed for audited head `f2f9e84dac8628640f89f97c1994f25220a7063a`. Browser/device verification remains outstanding.
 - Full inventory, count definitions and remaining work: `docs/GITHUB_MAIN_AUDIT_2026-12-20.md`.
+
+
+## 20 December 2026 — Batch 001 directory status correction
+
+- The Batch 001 research records are displayed in the separate Research Library view.
+- Although `src/App.tsx` declares `BATCH_001_FISH_GROUPS` and `BATCH_001_FISH_SECTIONS`, the latter is not consumed by the fish-directory rendering path.
+- Therefore Batch 001 fish are not yet connected to the intended Fresh Water → Fish category/subcategory browse flow. DEF-020 remains OPEN; acceptance test CAT-009 currently fails.
+- The application build and Pages deployment passed for code commit `a140f70364e986b8658d947f7969a9af5efb975e`; this does not pass CAT-009 or establish mobile/browser behaviour.
+- The latest documentation-only commits are still undergoing their own Actions checks. Always verify the exact head commit before claiming the current preview is deployed.
