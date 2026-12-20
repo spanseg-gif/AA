@@ -826,4 +826,149 @@ export const CATALOGUE_DETAILED_PROFILES: Record<string, CatalogueDetailedProfil
       "researchStatus": "Incremental detailed draft. FishBase supports Indo-Pacific range, 45 cm TL maximum, omnivorous diet and Least Concern status (assessed 2009); OATA provides brackish-to-marine life-stage guidance, group size, 600 L recommendation and spine-safety warning."
     }
   },
+  "acanthicus-adonis": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Acanthicus_adonis2.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Acanthicus_adonis2.jpg",
+    "imageCredit": "Emőke Dénes",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageStatus": "cleared",
+    "imageReviewedAt": "2026-12-20",
+    "imageNotes": "Commons page identifies Acanthicus adonis; VRT permission archive confirms rights-holder approval and CC BY-SA 4.0 licence. Preserve attribution and ShareAlike.",
+    "profile": {
+      "identification": "Adonis pleco, also called polka-dot lyretail pleco. Juveniles have conspicuous white spots over a dark body and long tail filaments; the spots fade or disappear as the fish matures. Adult males develop strong odontodes and become increasingly territorial.",
+      "origin": "Described from the lower Rio Tocantins near Cametá, Pará, Brazil. Seriously Fish suggests a much wider Amazon-basin distribution, but definitive range details remain incomplete.",
+      "habitat": "Reported from slower-moving sections of rivers and tributaries, sometimes near human settlements. It is a large loricariid and, unlike some relatives, cannot respire atmospheric air; high dissolved oxygen is essential.",
+      "aquariumRequirements": "This species is unsuitable for ordinary private aquaria. Seriously Fish lists an adult footprint exceeding 600 × 200 cm (about 24,000 L), while its text says 600 mm or more and its quick facts list 1,000 mm standard length. The existing IUCN-linked candidate source reports a much smaller figure around 30.4 cm standard length. These sources conflict and the size must not be silently reconciled. Do not provide a normal home-tank minimum until the discrepancy is resolved; adult-scale specialist facilities, enormous filtration and high oxygenation would be required.",
+      "suitableTankmates": "No routine community recommendation. Any specialist holding plan would need tankmates too large to be swallowed and robust enough to tolerate a large, increasingly territorial pleco; compatibility is not established here.",
+      "incompatibleSpecies": "Small fish, vulnerable bottom-dwellers, other territorial plecos in limited space, and any species requiring low-oxygen or poorly filtered conditions.",
+      "commonProblems": "Selling or buying juveniles without accounting for adult size, underestimating filtration and oxygen demand, aggression as the fish matures, and treating the fading juvenile spots as a different species.",
+      "communitySuitability": {
+        "verdict": "No",
+        "reason": "Not suitable for ordinary community aquaria because of extreme and unresolved adult-size reports, territorial behaviour and specialist space and filtration requirements."
+      },
+      "reproduction": {
+        "breedingConditions": "Reliable species-specific captive breeding information was not established in the sources reviewed.",
+        "eggsOrYoung": "Clutch size, incubation and fry requirements remain unverified.",
+        "parentalCare": "No dependable captive parental-care information was found."
+      },
+      "southAfricaStatus": "South African import, possession and invasive-species status has not been verified. Check official requirements before acquisition or import; the species' extreme adult requirements should be considered independently of legal status.",
+      "researchStatus": "Conservation and welfare-sensitive detailed draft. Seriously Fish reports 600 mm or more in its text but 1,000 mm SL in quick facts and an adult footprint over 600 × 200 cm; the existing IUCN-linked candidate source gives a much smaller size. Conflict remains explicit and no ordinary home-tank recommendation is made."
+    }
+  },
+  "acantopsis-dialuzona-trade-choirorhynchos": {
+    "imageUrl": "",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Acantopsis_dialuzona.jpg",
+    "imageCredit": "Drachenschwertträger36",
+    "imageLicense": "CC BY-SA 2.0 Germany",
+    "imageStatus": "rejected_identity",
+    "imageReviewedAt": "2026-12-20",
+    "imageNotes": "The Commons image is a correctly identified A. dialuzona reference with CC BY-SA 2.0 Germany rights, but the supplier specimen remains unidentified. Do not assign a representative image until the actual fish is checked.",
+    "profile": {
+      "identification": "Horseface loach candidate. The supplier label “Acanthopsis choirorhynchus” is misspelled and appears to refer to the historic Acantopsis choirorhynchos name, which some specialist sources treat as a junior synonym of A. dialuzona. A 2017 revision recognises several distinct Acantopsis species; the supplier specimen cannot be confirmed from the label alone.",
+      "origin": "Unknown for the supplier specimen. The trade label does not include a collection locality or a diagnostic photograph.",
+      "habitat": "Species-specific habitat cannot be assigned until the specimen is identified. Horseface loaches generally use soft substrates and may bury themselves, but this is genus-level guidance, not a confirmed record for the supplier fish.",
+      "aquariumRequirements": "Do not publish a definitive species-specific tank size or water range yet. For temporary holding only, provide a mature, well-oxygenated freshwater aquarium with fine sand, open burrowing areas, secure cover and gentle-to-moderate flow. Confirm identity against the 2017 Acantopsis revision before adding precise parameters.",
+      "suitableTankmates": "No final compatibility list until species identity is confirmed. If held temporarily, use only calm freshwater fish that cannot harass or prey on the loach.",
+      "incompatibleSpecies": "Large predators, aggressive bottom-dwellers and sharp gravel or décor that could injure a burrowing fish.",
+      "commonProblems": "Misidentification within a taxonomically complex genus, accepting misspelled supplier labels as valid names, and applying care data from one Acantopsis species to another.",
+      "communitySuitability": {
+        "verdict": "Conditional",
+        "reason": "The genus includes peaceful bottom-dwellers, but the actual supplier fish is not identified. Do not make a stocking recommendation until the specimen is checked."
+      },
+      "reproduction": {
+        "breedingConditions": "No species-specific breeding conditions can be assigned while the supplier fish remains unidentified.",
+        "eggsOrYoung": "Clutch size, incubation and fry requirements are unknown for this specimen.",
+        "parentalCare": "No species-specific parental-care information can be assigned."
+      },
+      "southAfricaStatus": "South African import, possession and invasive-species status has not been verified for the unidentified supplier fish. Resolve taxonomy and check official requirements before acquisition or import.",
+      "researchStatus": "Identity-unresolved draft. The 2017 Zootaxa revision and Seriously Fish support the taxonomy warning. A reusable image of confirmed A. dialuzona was found but deliberately rejected for this listing because it could falsely imply the supplier specimen is that species."
+    }
+  },
+  "agamyxis-pectinifrons": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Dornwels.JPG?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Dornwels.JPG",
+    "imageCredit": "Pit one (author attribution assumed on Commons)",
+    "imageLicense": "Public domain (worldwide dedication)",
+    "imageStatus": "cleared",
+    "imageReviewedAt": "2026-12-20",
+    "imageNotes": "Commons page identifies Agamyxis pectinifrons and records the uploader's worldwide public-domain dedication. The author is assumed from upload history, not machine-readable; credit is retained cautiously.",
+    "profile": {
+      "identification": "Spotted Raphael catfish, also called spotted talking catfish or white-spotted doradid. A dark, heavily armoured catfish with white to pale-yellow spots, serrated scutes and strong defensive fin spines. It may produce audible croaking or clicking sounds when disturbed.",
+      "origin": "Amazon basin in Bolivia, Brazil, Colombia and Peru. The precise extent of the natural range is not completely clear.",
+      "habitat": "Freshwater Amazonian habitats. It is nocturnal and spends much of the day concealed among vegetation, wood, roots and caves.",
+      "aquariumRequirements": "Use a mature aquarium with a base of at least 120 × 30 cm for adult fish. Provide soft sand, subdued lighting, driftwood tangles, caves and dense shaded cover. Seriously Fish reports 22–26 °C, pH 5.5–7.5 and 1–20 dGH. A group of four or more shows more natural gregarious behaviour, although solitary maintenance is possible.",
+      "suitableTankmates": "Peaceful medium-sized Amazonian characins, cichlids and other catfish that are too large to be swallowed. Provide adequate hiding places and avoid food competition at night.",
+      "incompatibleSpecies": "Very small fish, shrimp and fry may be eaten, especially at night. Avoid aggressive bottom-dwellers that compete for caves or damage the catfish.",
+      "commonProblems": "Handling injuries from strong pectoral and dorsal spines, fish becoming trapped in fine nets, bright lighting and lack of hiding places. Use a rigid container rather than a net when moving it.",
+      "communitySuitability": {
+        "verdict": "Conditional",
+        "reason": "Generally non-aggressive and suitable for a medium-to-large Amazonian community, but it may eat very small fish and needs hiding places and careful handling."
+      },
+      "reproduction": {
+        "breedingConditions": "No regular aquarium breeding reports were found apart from hormone-induced spawning in specialist literature.",
+        "eggsOrYoung": "Natural clutch size, incubation and fry-rearing requirements remain poorly documented for captive breeding.",
+        "parentalCare": "No dependable captive parental-care protocol was established in the sources reviewed."
+      },
+      "southAfricaStatus": "South African import, possession and invasive-species status has not been verified for this profile. Check current requirements before acquisition or import.",
+      "researchStatus": "Incremental detailed draft. Seriously Fish provides current size, aquarium footprint, water values, group behaviour and breeding uncertainty. The Commons image is rights-cleared under a worldwide public-domain dedication; its uploader's author attribution is assumed rather than machine-readable."
+    }
+  },
+  "alestopetersius-caudalis": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Yellow_tailed_tetra.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Yellow_tailed_tetra.jpg",
+    "imageCredit": "The Great Mule of Eupatoria",
+    "imageLicense": "CC0 1.0",
+    "imageStatus": "cleared",
+    "imageReviewedAt": "2026-12-20",
+    "imageNotes": "Commons page identifies the aquarium photograph as Alestopetersius caudalis and confirms CC0 1.0 dedication.",
+    "profile": {
+      "identification": "Yellowtail tetra, also called yellow-tailed or yellow Congo tetra. A streamlined African alestid with a narrow dark lateral stripe that broadens onto the caudal fin. Adult males develop elongated median caudal rays and more extended white-tipped fins than females.",
+      "origin": "Lower Congo region of the Democratic Republic of the Congo, from Boma upriver beyond Pool Malebo and as far as the Irebu channel, the principal outflow of Lake Tumba.",
+      "habitat": "Little has been published about the species' precise natural habitat. A stream-like aquarium with rocks, sand and open swimming space is based on specialist husbandry guidance, not a fully documented field habitat description.",
+      "aquariumRequirements": "Use a long freshwater aquarium with a base of at least 120 × 30 cm. Keep a group of at least 8–10, including males and females, and leave generous open swimming space. A river-style layout with sand, fine gravel, water-worn rocks and driftwood roots is suitable. Seriously Fish reports 22–26 °C, pH 5.0–7.5 and 2–15 dGH.",
+      "suitableTankmates": "Peaceful, similarly sized cyprinids, other alestids, suitable cichlids, catfish and loaches that tolerate the same water conditions and do not outcompete a somewhat skittish shoaling fish.",
+      "incompatibleSpecies": "Large predators, highly aggressive fish and boisterous tankmates that prevent normal shoaling or feeding. Avoid keeping it in a short aquarium without open swimming space.",
+      "commonProblems": "Skittishness in small groups, male sparring and scale loss when space is limited, and assuming that its natural habitat is fully understood. The species is not bred regularly in the aquarium hobby.",
+      "communitySuitability": {
+        "verdict": "Yes",
+        "reason": "Generally peaceful and suitable for a well-researched larger freshwater community with similarly sized fish, provided it is kept in a group and has open swimming space."
+      },
+      "reproduction": {
+        "breedingConditions": "An egg-scattering free spawner. Regular captive breeding is uncommon and details are limited. Specialist guidance describes conditioning a group and using an egg trap or separate spawning tank.",
+        "eggsOrYoung": "Eggs are collected and hatched separately; fry need microscopic foods until large enough to accept Artemia nauplii and similar foods. Exact clutch size and incubation time were not established.",
+        "parentalCare": "No parental care. Adults do not guard eggs or fry."
+      },
+      "southAfricaStatus": "South African import, possession and invasive-species status has not been verified for this profile. Check current requirements before acquisition or import.",
+      "researchStatus": "Incremental detailed draft. Seriously Fish supports size, range, aquarium base, water conditions, social group and egg-scattering reproduction. FishBase water figures differ slightly; the profile uses the specialist aquarium range and records the distinction in research notes."
+    }
+  },
+  "amphilophus-lyonsi": {
+    "imageUrl": "",
+    "imageSourceUrl": "",
+    "imageCredit": "Not assigned",
+    "imageLicense": "Not assigned — reuse licence not verified",
+    "imageStatus": "no_match_found",
+    "imageReviewedAt": "2026-12-20",
+    "imageNotes": "No suitable image with a verified original-source reuse licence was found in this discovery pass. Do not use aquarium-trade images without rights confirmation.",
+    "profile": {
+      "identification": "Lyons' cichlid, a Central American cichlid known from the Pacific slope of Costa Rica and Panama. The 2022 rediscovery paper provides updated morphological and ecological information; do not confuse rediscovery with a formal change in conservation status.",
+      "origin": "Known from the Coto River in Costa Rica and the Dupí River in Panama, on the Pacific slope of Central America.",
+      "habitat": "Reported from rivers with moderate flow and sandy bottoms. The species was rediscovered in Costa Rica in 2022, adding ecological observations to the earlier distribution record.",
+      "aquariumRequirements": "Species-specific aquarium footprint, pH and hardness were not established in the sources reviewed. FishBase reports a habitat temperature around 26–29 °C and maximum size around 15 cm standard length. Provide a large, mature freshwater aquarium with sand, rocks, stable warm water and enough territory for a breeding pair; do not invent a precise minimum tank size or water-chemistry range.",
+      "suitableTankmates": "Only robust Central American fish of compatible size and water needs in a large aquarium, with careful observation. A bonded breeding pair may need a dedicated setup.",
+      "incompatibleSpecies": "Small delicate fish, slow-moving species and other territorial cichlids in insufficient space. Breeding pairs may become strongly defensive.",
+      "commonProblems": "Confusing rediscovery with recovery, overlooking the Endangered global assessment, and using guessed pH or tank-size values where species-specific data are limited. Captive-bred provenance should be preferred.",
+      "communitySuitability": {
+        "verdict": "Conditional",
+        "reason": "May be kept with robust, appropriately sized Central American fish in a large aquarium, but territorial breeding behaviour and conservation status require caution."
+      },
+      "reproduction": {
+        "breedingConditions": "A substrate-spawning cichlid. Provide stable warm water, a clean firm spawning surface and sufficient territory. Pair compatibility and space are important.",
+        "eggsOrYoung": "Exact clutch size, incubation time and fry-care details were not confirmed in the reviewed species-specific sources.",
+        "parentalCare": "Parental care is reported for the species; both adults defend the spawning territory and developing young. Further detail needs a specialist breeding source."
+      },
+      "southAfricaStatus": "South African import, possession and invasive-species status has not been verified for this profile. Check current requirements before acquisition or import.",
+      "researchStatus": "Conservation-sensitive detailed draft. FishBase reports up to 15 cm SL and a 26–29 °C habitat temperature. The global IUCN assessment is Endangered (2019); a 2022 rediscovery paper adds ecological information but does not replace the official assessment. No reusable image was verified."
+    }
+  },
 };
