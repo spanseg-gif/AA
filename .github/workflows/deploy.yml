@@ -92,8 +92,8 @@ jobs:
             .split(splitPattern)
             .map(section => section.match(headingPattern))
             .filter(Boolean);
-          const batch001Records = sections(batch001, /(?=^## \\d{2}\\. )/m, /^## (\\d{2})\\. (.+?) — (.+)$/m);
-          const batch002Records = sections(batch002, /(?=^## \\d{2}\\. )/m, /^## (\\d{2})\\. (.+?) — \\*(.+?)\\*$/m);
+          const batch001Records = sections(batch001, /(?=^## \d{2}\. )/m, /^## (\d{2})\. (.+?) — (.+)$/m);
+          const batch002Records = sections(batch002, /(?=^## \d{2}\. )/m, /^## (\d{2})\. (.+?) — \*(.+?)\*$/m);
           if (batch001Records.length !== 20) throw new Error(`Expected 20 Batch 001 records, found ${batch001Records.length}`);
           if (batch002Records.length !== 50) throw new Error(`Expected 50 Batch 002 records, found ${batch002Records.length}`);
           if (!app.includes('.split(/(?=^## \\d{2}\\. )/m)') || !app.includes('section.match(/^## (\\d{2})\\. (.+?) — \\*(.+?)\\*$/m)')) {
