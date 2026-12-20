@@ -29,7 +29,9 @@ jobs:
       - name: Install dependencies
         run: npm install --no-audit --no-fund
       - name: Build preview
-        run: npm run build
+        run: |
+          npm run build
+          printf '{"commit":"%s"}\n' "$GITHUB_SHA" > dist/deployment-meta.json
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
@@ -78,6 +80,15 @@ jobs:
           curl --fail --silent --show-error "$ASSET_URL" -o /tmp/aa-app.js
           test -s /tmp/aa-app.js
           echo "Live site HTML and application bundle are reachable."
+
+      - name: Verify published deployment matches the source commit
+        shell: bash
+        run: |
+          set -euo pipefail
+          SITE="https://spanseg-gif.github.io/AA/"
+          curl --fail --silent --show-error "\${SITE}deployment-meta.json" -o /tmp/aa-deployment-meta.json
+          grep -Fq "\"commit\":\"$GITHUB_SHA\"" /tmp/aa-deployment-meta.json
+          echo "Published deployment commit matches $GITHUB_SHA."
 
       - name: Verify research batch records are visible to the app parser
         shell: bash
