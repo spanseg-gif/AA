@@ -16,7 +16,21 @@ Tracking method: stable record IDs; no batch-number dependency.
 
 The 637 candidate records are 614 fish and 23 snail/mollusc records. The seven fish previews are separate from those 637 candidates. Plant records are a separate set. These counts are record counts, not a claim that every record is a confirmed distinct species.
 
-The historical 114 profile count is not represented as 114 current GitHub species profiles. Do not count historical records as migrated or completed unless they are actually present in this repository.
+## Existing 114 FishProfile inventory — found in GitHub
+
+The 114-row inventory is already preserved on `main` in six reconciliation files:
+- `research/catalogue/fish/verified-fishprofile-inventory-batch-01.md` — rows 1–20
+- `research/catalogue/fish/verified-fishprofile-inventory-batch-02.md` — rows 21–40
+- `research/catalogue/fish/verified-fishprofile-inventory-batch-03.md` — rows 41–60
+- `research/catalogue/fish/verified-fishprofile-inventory-batch-04.md` — rows 61–80
+- `research/catalogue/fish/verified-fishprofile-inventory-batch-05.md` — rows 81–100
+- `research/catalogue/fish/verified-fishprofile-inventory-batch-06.md` — rows 101–114
+
+Verified total: **114/114 inventory rows**. These are reconciliation records, not 114 confirmed distinct species and not 114 completed app dossiers. The first batch also includes plants, invertebrates and marine entries, so the old `FishProfile` label must not be used to classify every row as a fish species.
+
+Reconciliation decisions across the 114 rows: **40 new candidate additions**, **31 existing records reused/enriched/canonicalised**, **4 variety/morph aliases to merge into canonical records**, and **39 held as unresolved, conservation-sensitive, identity-ambiguous or otherwise not safe to add as confirmed species**. All 114 source labels and decisions remain recorded; flagged items are retained as research holds rather than discarded.
+
+Important distinction: the six files preserve the 114-row inventory and the research decisions made against those records. They do not prove that the original full profile bodies, images or every prior research note have been migrated into standalone app-ready dossiers. That content migration and profile-by-profile verification remain open. Do not claim 114 complete profiles until those individual dossiers have actually been checked and populated.
 
 ## Populated fish drafts
 
@@ -60,4 +74,4 @@ Source URLs and evidence notes may remain in internal research data for traceabi
 
 ## Latest implementation check
 
-The first 12 research drafts are committed on `main`. GitHub Actions **Build and type-check** passed for the candidate-profile and photo display changes on commit `daa3880`. The corresponding development-preview build and artifact upload passed, but the deploy step was cancelled when a newer commit arrived. The subsequent image-URL-only commit has no separate workflow run recorded yet, so the live preview is not confirmed.
+The 114-row inventory has been confirmed in the six existing reconciliation files on `main`. The first 12 fish drafts are also committed separately (7 original preview profiles and 5 enriched candidate records). GitHub Actions **Build and type-check** passed for the candidate-profile and photo display changes on commit `daa3880`. The corresponding development-preview build and artifact upload passed, but the deploy step was cancelled when a newer commit arrived. The subsequent image-URL-only commit has no separate workflow run recorded yet, so the live preview is not confirmed.
