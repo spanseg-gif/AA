@@ -41,10 +41,23 @@ if (baseline) {
   const previousImageIds = new Set(baseline.imageRecordIds || []);
   const currentImageIds = new Set(withImages.map(record => record.id));
   const lostImageIds = [...previousImageIds].filter(id => !currentImageIds.has(id));
+  const previousRecords = baseline.recordsById || {};
+  const changedRecords = Object.keys(previousRecords).filter(id => currentIds.has(id) &&
+    JSON.stringify(previousRecords[id]) !== JSON.stringify(records.find(record => record.id === id)));
+  const destructiveChanges = changedRecords.filter(id => {
+    const before = previousRecords[id];
+    const after = records.find(record => record.id === id);
+    return (before.imageUrl && !after.imageUrl) ||
+      Object.entries(before).some(([key, value]) =>
+        value !== undefined && value !== null && value !== '' &&
+        (after[key] === undefined || after[key] === null || after[key] === '' ||
+         (Array.isArray(value) && value.length > 0 && Array.isArray(after[key]) && after[key].length === 0)));
+  });
   if (records.length < Number(baseline.totalPlantRecords || 0)) failures.push(`Plant record count decreased from ${baseline.totalPlantRecords} to ${records.length}.`);
   if (withImages.length < Number(baseline.recordsWithImages || 0)) failures.push(`Image coverage decreased from ${baseline.recordsWithImages} to ${withImages.length}.`);
   if (removedIds.length) failures.push(`Previously tracked plant records disappeared: ${removedIds.join(', ')}`);
   if (lostImageIds.length) failures.push(`Previously assigned plant images disappeared: ${lostImageIds.join(', ')}`);
+  if (destructiveChanges.length) failures.push(`Existing plant records lost previously populated fields: ${destructiveChanges.join(', ')}`);
 }
 
 async function mapLimit(items, limit, fn) {
@@ -85,7 +98,7 @@ try {
   const page = await browser.newPage({ viewport: { width: 1365, height: 900 } });
   await page.goto(site, { waitUntil: 'networkidle', timeout: 60000 });
   // Open the Plants area if it is reachable through a visible navigation control.
-  const plantsControl = page.getByText(/plants/i).filter({ visible: true }).first();
+  const plantsControl = page.getByRole('button', { name: /plants/i }).first();
   if (await plantsControl.count()) {
     try { await plantsControl.click({ timeout: 7000 }); } catch { /* may be a heading rather than a control */ }
   }
@@ -141,7 +154,7 @@ const report = {
   missingImageRecordIds: withoutImages.map(record => record.id),
   brokenImageDetails: brokenUrls,
   browserCheck: browserResult,
-  previousDeployment: baseline ? {
+  changedExistingRecords: baseline ? (baseline.recordsById ? Object.keys(baseline.recordsById).filter(id => ids.includes(id) && JSON.stringify(baseline.recordsById[id]) !== JSON.stringify(records.find(record => record.id === id))) : []) : [],\n  destructiveRecordChanges: baseline ? (baseline.recordsById ? Object.keys(baseline.recordsById).filter(id => ids.includes(id) && baseline.recordsById[id].imageUrl && !records.find(record => record.id === id).imageUrl) : []) : [],\n  previousDeployment: baseline ? {
     totalPlantRecords: baseline.totalPlantRecords,
     recordsWithImages: baseline.recordsWithImages,
     recordsWithoutImages: baseline.recordsWithoutImages,
@@ -165,5 +178,5 @@ fs.writeFileSync(nextBaselinePath, JSON.stringify({
   recordsWithoutImages: withoutImages.length,
   recordIds: ids,
   imageRecordIds: withImages.map(record => record.id),
-  imageUrlsByRecordId: Object.fromEntries(withImages.map(record => [record.id, record.imageUrl])),
+  imageUrlsByRecordId: Object.fromEntries(withImages.map(record => [record.id, record.imageUrl])),\n  recordsById: Object.fromEntries(records.map(record => [record.id, record])),
 }, null, 2) + '\\n');
