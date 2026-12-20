@@ -515,7 +515,7 @@ function App() {
                             {FISH_PREVIEW_RECORDS.filter(fish => fish.group === 'Livebearers' && (fish.commonName + ' ' + fish.scientificName + ' ' + (fish.formerNames || []).join(' ')).toLowerCase().includes(directorySearch.toLowerCase())).map(fish => (
                               <article className="species-visual-card" key={fish.id}>
                                 <div className="species-visual-photo"><img src={fish.imageUrl} alt={fish.commonName} loading="lazy" onError={event => { event.currentTarget.style.display='none'; }}/></div>
-                                <div className="species-visual-copy"><span className="candidate-status">RESEARCH PREVIEW</span><h3>{fish.commonName}</h3><em>{fish.scientificName}</em><p>{fish.adultSize} · {fish.difficulty}</p><a href={fish.imageSourceUrl} target="_blank" rel="noreferrer">Photo credit and licence ↗</a></div>
+                                <div className="species-visual-copy"><span className="candidate-status">RESEARCH PREVIEW</span><h3>{fish.commonName}</h3><em>{fish.scientificName}</em><p>{fish.adultSize} · {fish.difficulty}</p></div>
                               </article>
                             ))}
                             {('common molly poecilia sphenops molly'.includes(directorySearch.toLowerCase()) || !directorySearch) && (
@@ -555,7 +555,7 @@ function App() {
                                 {record.scientificName && <em>{record.scientificName}</em>}
                                 <p>{record.summary}</p>
                                 {record.waterTypes.length === 0 && <small><b>Water type:</b> Not yet recorded. This entry is displayed for catalogue discovery only; suitability for this aquarium type is unverified.</small>}
-                                {record.evidenceUrl && <a href={record.evidenceUrl} target="_blank" rel="noreferrer">Open research source ↗</a>}
+                                
                               </article>
                             ))}
                           </div>
@@ -593,7 +593,7 @@ function App() {
                                  <p>{plant.summary}</p>
                                  <small><b>Growth form:</b> {plant.care.growthForm} · <b>Placement:</b> {plant.care.placement}</small>
                                  <small><b>Evidence:</b> {plant.evidenceLevel}. {plant.southAfricaRegulatoryReview}</small>
-                                 <a href={plant.evidenceUrl} target="_blank" rel="noreferrer">Open research source ↗</a>
+                                 
                                </article>
                              ))}
                            </div>
@@ -618,16 +618,27 @@ function App() {
                                 </div>
                                 <div className="fish-preview-card-top"><span className="fish-preview-status">RESEARCH PREVIEW</span><span className="difficulty-label">{fish.difficulty}</span></div>
                                 <h3>{fish.commonName}</h3><em>{fish.scientificName}</em>
-                                <div className="fish-image-credit">Photo: {fish.imageCredit} · {fish.imageLicense} · <a href={fish.imageSourceUrl} target="_blank" rel="noreferrer">Image source</a></div>
+                                <div className="fish-image-credit">Photo: {fish.imageCredit} · {fish.imageLicense} · </div>
                                 {fish.imageNote && <p className="fish-image-note">{fish.imageNote}</p>}
                                 <div className="fish-facts"><span><b>Diet</b>{fish.diet}</span><span><b>Adult size</b>{fish.adultSize}</span><span><b>Temperature</b>{fish.temperature}</span><span><b>pH</b>{fish.pH}</span><span><b>Hardness</b>{fish.hardness}</span><span><b>Social needs</b>{fish.socialNeeds}</span></div>
                                 <p>{fish.beginnerNote}</p><p><b>Feeding:</b> {fish.feedingNote}</p>
-                                <div className="fish-preview-actions"><a href={fish.evidenceUrl} target="_blank" rel="noreferrer">{fish.evidenceLabel} ↗</a><button className="text-button" onClick={() => { setDemoFishName(fish.commonName); navigate('My Aquarium'); }}>Use in tank test</button></div>
+                                <details className="fish-dossier-details">
+                                  <summary>Full care, compatibility and breeding information</summary>
+                                  <div className="fish-dossier-grid">
+                                    <section><h4>Identification</h4><p>{fish.profile.identification}</p></section>
+                                    <section><h4>Origin and habitat</h4><p><b>Origin:</b> {fish.profile.origin}</p><p><b>Habitat:</b> {fish.profile.habitat}</p></section>
+                                    <section><h4>Aquarium requirements</h4><p>{fish.profile.aquariumRequirements}</p></section>
+                                    <section><h4>Care and compatibility</h4><p><b>Suitable tankmates:</b> {fish.profile.suitableTankmates}</p><p><b>Incompatible species:</b> {fish.profile.incompatibleSpecies}</p><p><b>Common problems:</b> {fish.profile.commonProblems}</p><p><b>Community suitability — {fish.profile.communitySuitability.verdict}:</b> {fish.profile.communitySuitability.reason}</p></section>
+                                    <section><h4>Reproduction</h4><p><b>Breeding conditions:</b> {fish.profile.reproduction.breedingConditions}</p><p><b>Eggs or young:</b> {fish.profile.reproduction.eggsOrYoung}</p><p><b>Parental care:</b> {fish.profile.reproduction.parentalCare}</p></section>
+                                    <section><h4>South African status</h4><p>{fish.profile.southAfricaStatus}</p></section>
+                                  </div>
+                                </details>
+                                <div className="fish-preview-actions"><button className="text-button" onClick={() => { setDemoFishName(fish.commonName); navigate('My Aquarium'); }}>Use in tank test</button></div>
                                 <small>Evidence: {fish.evidenceLevel} · {fish.status}</small>
                               </article>
                             ))}
                           </div>
-                          {CATALOGUE_RESEARCH_CANDIDATES.filter(candidate => candidate.category === 'Fish' && candidate.subcategory === activeDirectoryGroup).length > 0 && <section className="candidate-research-section"><div className="fish-directory-heading"><div><h3>Additional catalogue research</h3><p>These candidates are now connected to the app for discovery and testing. They are not complete care profiles and must not be used as stocking recommendations.</p></div><span>{CATALOGUE_RESEARCH_CANDIDATES.filter(candidate => candidate.category === 'Fish' && candidate.subcategory === activeDirectoryGroup).length} candidates</span></div><div className="candidate-research-grid">{CATALOGUE_RESEARCH_CANDIDATES.filter(candidate => candidate.category === 'Fish' && candidate.subcategory === activeDirectoryGroup && (candidate.commonName + ' ' + candidate.scientificName).toLowerCase().includes(directorySearch.toLowerCase())).map(candidate => <article className="candidate-research-card" key={candidate.id}><span className="candidate-status">RESEARCH CANDIDATE · NOT VERIFIED</span><h3>{candidate.commonName}</h3><em>{candidate.scientificName}</em><p>{candidate.summary}</p><small><b>Important:</b> {candidate.caution}</small><a href={candidate.sourceUrl} target="_blank" rel="noreferrer">Open research source ↗</a></article>)}</div></section>}
+                          {CATALOGUE_RESEARCH_CANDIDATES.filter(candidate => candidate.category === 'Fish' && candidate.subcategory === activeDirectoryGroup).length > 0 && <section className="candidate-research-section"><div className="fish-directory-heading"><div><h3>Additional catalogue research</h3><p>These candidates are now connected to the app for discovery and testing. They are not complete care profiles and must not be used as stocking recommendations.</p></div><span>{CATALOGUE_RESEARCH_CANDIDATES.filter(candidate => candidate.category === 'Fish' && candidate.subcategory === activeDirectoryGroup).length} candidates</span></div><div className="candidate-research-grid">{CATALOGUE_RESEARCH_CANDIDATES.filter(candidate => candidate.category === 'Fish' && candidate.subcategory === activeDirectoryGroup && (candidate.commonName + ' ' + candidate.scientificName).toLowerCase().includes(directorySearch.toLowerCase())).map(candidate => <article className="candidate-research-card" key={candidate.id}><span className="candidate-status">RESEARCH CANDIDATE · NOT VERIFIED</span><h3>{candidate.commonName}</h3><em>{candidate.scientificName}</em><p>{candidate.summary}</p><small><b>Important:</b> {candidate.caution}</small></article>)}</div></section>}
                           {FISH_PREVIEW_RECORDS.filter(fish => fish.subcategory === activeDirectoryGroup).length === 0 && CATALOGUE_RESEARCH_CANDIDATES.filter(candidate => candidate.category === 'Fish' && candidate.subcategory === activeDirectoryGroup).length === 0 && <div className="directory-next-level"><span className="empty-icon"><BookOpen size={24} /></span><h3>Research queue: {activeDirectoryGroup}</h3><p>This fish group has a taxonomy entry but no sample profile has been added to this preview yet. No species are being invented to fill the gap.</p></div>}
                           <div className="cross-note"><AlertCircle size={16}/> Temperature and water ranges are source-reported reference values, not automatic tank targets. Confirm the exact fish identity, stock origin, life stage and local conditions before stocking.</div>
                         </div>
