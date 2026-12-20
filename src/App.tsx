@@ -15,6 +15,7 @@ import MyAquarium from './components/MyAquarium';
 import CompatibilityAssessment from './components/CompatibilityAssessment';
 import { useAuth } from './auth/AuthContext';
 import AuthPanel from './components/AuthPanel';
+import ImageSearchPanel from './components/ImageSearchPanel';
 import { supabase } from './auth/supabase';
 import batch001Markdown from '../research/catalogue/master-intake/batch-001-organism-information.md?raw';
 import batch002Markdown from '../research/catalogue/master-intake/batch-002-organism-information.md?raw';
@@ -1069,6 +1070,7 @@ function App() {
                   {aiError && <div className="auth-error" role="alert">{aiError}</div>}
                   {aiAnswer && <article className="ai-search-result"><span className="eyebrow">AI-ASSISTED SEARCH · VERIFY BEFORE RELYING</span><p>{aiAnswer}</p>{aiSources.length>0 && <div className="ai-search-sources"><strong>Sources returned by web search</strong>{aiSources.map(source=><a key={source.url} href={source.url} target="_blank" rel="noreferrer">{source.label} ↗</a>)}</div>}</article>}
                   <div className="cross-note"><AlertCircle size={17} /> AI search recognises common and scientific names, synonyms and spelling variants. Results are research assistance, not verified catalogue profiles.</div>
+                  <ImageSearchPanel onRequireSignIn={() => setAuthOpen(true)} />
                 </div>
               )}
 
