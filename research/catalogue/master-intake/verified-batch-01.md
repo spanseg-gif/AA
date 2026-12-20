@@ -62,6 +62,10 @@
 - *Faunus ater*: [GBIF](https://www.gbif.org/species/4562877); [McMerwe Aquatics](https://mcmerwe.co.za/shop/black-devil-snail-faunus-ater/).
 - *Geophagus pyrocephalus*: [NCBI Taxonomy](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=2983621); [Chuctaya et al. 2022](https://pubmed.ncbi.nlm.nih.gov/36059085/); [Aquarium Glaser](https://www.aquariumglaser.de/en/fisharchive/geophagus-pyrocephalus-tapajos-red-head-2/).
 
+## Expanded organism information records
+
+The field-by-field research pass for this 20-label intake sequence is maintained in [`batch-001-organism-information.md`](./batch-001-organism-information.md). It contains actual organism information under each label, with unknowns explicitly marked; it is not a set of website links or a claim that the profiles are complete.
+
 ## Remaining work
 
 Continue with source labels 21–40 in the exact-name overlap section, then proceed through the Aqua-only and QPS-only sections in order. After the 466-label comparison, continue with the AZOO and other catalogue sources in the master intake.
