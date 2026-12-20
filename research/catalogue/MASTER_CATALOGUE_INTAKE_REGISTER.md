@@ -769,3 +769,11 @@ GitHub `main` is now the sole active project source for application code, catalo
 The catalogue target is all identifiable items within the agreed Aquarium Adventures scope. The earlier figure of 540 is not a cap or stopping point. Keep raw supplier labels, research-candidate records, canonical taxa and completed dossiers as separate counts.
 
 See `docs/GITHUB_MAIN_AUDIT_2026-12-20.md` for the verified GitHub inventory: 637 candidate records (not 637 unique species), 340 plant research previews, seven fish previews, zero completed fish profiles and zero completed plant profiles. The source intake and full dossier enrichment process remain open.
+
+
+## Water-type verification Batch 54 — 20 December 2026
+
+- Verified freshwater classification for nine existing fish research candidates whose water-type metadata was missing: *Apteronotus albifrons*, *Epalzeorhynchos bicolor*, *Peckoltia compta*, *Panaqolus albivermis*, *Betta mulyadii*, *Boraras merah*, *Ctenopoma acutirostre*, *Danio erythromicron* and *Macrognathus siamensis*.
+- Added freshwater water-type metadata and species-specific evidence provenance to the existing records; preserved their original source batch numbers and identities.
+- No new taxa were counted, no existing records were deleted, and no stocking suitability or South African legal conclusion is implied.
+- Evidence and implementation detail: `research/catalogue/water-type-verification-batch-54.md`.
