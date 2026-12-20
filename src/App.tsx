@@ -39,6 +39,47 @@ const pageWater: Partial<Record<Page, WaterType>> = {
 };
 
 
+
+function VenezuelanCoryColourComparison() {
+  const Fish = ({ x, tone, label }: { x: number; tone: 'green' | 'orange'; label: string }) => {
+    const orange = tone === 'orange';
+    const body = orange ? '#c96f32' : '#777b48';
+    const highlight = orange ? '#f2a04b' : '#a4bb6b';
+    const stripe = orange ? '#287e83' : '#4d9b79';
+    return (
+      <g transform={`translate(${x} 0)`}>
+        <path d="M105 154 L35 111 L43 170 L35 224 L108 188 Z" fill={body} stroke="#293b35" strokeWidth="3" />
+        <path d="M130 133 Q158 64 214 87 Q257 95 283 132" fill={highlight} stroke="#35463b" strokeWidth="3" />
+        <path d="M160 198 Q190 248 235 224 L255 190" fill={body} stroke="#35463b" strokeWidth="3" />
+        <path d="M118 155 Q130 94 224 100 Q315 99 353 151 Q376 183 346 207 Q302 240 205 221 Q132 215 118 183 Z" fill={body} stroke="#293b35" strokeWidth="4" />
+        <path d="M124 163 Q220 125 346 160" fill="none" stroke={stripe} strokeWidth="18" opacity=".95" />
+        <path d="M132 177 Q235 150 351 179" fill="none" stroke={highlight} strokeWidth="5" opacity=".8" />
+        {Array.from({ length: 8 }, (_, i) => <path key={i} d={`M${160 + i * 22} 145 Q${150 + i * 22} 180 ${168 + i * 22} 214`} fill="none" stroke="#34433c" strokeWidth="3" opacity=".55" />)}
+        <path d="M354 160 Q375 151 386 164" fill="none" stroke="#293b35" strokeWidth="4" />
+        <circle cx="333" cy="148" r="10" fill="#f5f0d9" stroke="#293b35" strokeWidth="3" />
+        <circle cx="335" cy="148" r="5" fill="#172b2a" />
+        <path d="M366 183 Q395 201 408 191 M366 188 Q395 218 411 216" fill="none" stroke="#e9e4ce" strokeWidth="3" strokeLinecap="round" />
+        <text x="210" y="285" textAnchor="middle" fill="#24352f" fontSize="18" fontWeight="700">{label}</text>
+      </g>
+    );
+  };
+  return (
+    <figure className="fish-preview-photo" style={{ height: 'auto', padding: '12px', background: 'linear-gradient(135deg,#e8efdf,#d8e8d6)' }}>
+      <svg viewBox="0 0 850 310" role="img" aria-label="Illustrative comparison of Green Venezuela and Orange Venezuela trade colour forms, not a taxonomic identification">
+        <rect x="8" y="8" width="410" height="294" rx="18" fill="#f4f5e9" stroke="#8aa27c" strokeWidth="2" />
+        <rect x="432" y="8" width="410" height="294" rx="18" fill="#f8eee1" stroke="#d59a59" strokeWidth="2" />
+        <text x="213" y="42" textAnchor="middle" fill="#315d3e" fontSize="19" fontWeight="800">GREEN VENEZUELA</text>
+        <text x="213" y="64" textAnchor="middle" fill="#61735d" fontSize="12" fontWeight="700">TRADE NAME</text>
+        <text x="637" y="42" textAnchor="middle" fill="#9b5428" fontSize="19" fontWeight="800">ORANGE VENEZUELA</text>
+        <text x="637" y="64" textAnchor="middle" fill="#8b6a4b" fontSize="12" fontWeight="700">TRADE NAME</text>
+        <Fish x={-5} tone="green" label="Metallic green / bronze tones" />
+        <Fish x={419} tone="orange" label="Copper-orange / blue-green tones" />
+        <text x="425" y="296" textAnchor="middle" fill="#4d5149" fontSize="10">Illustrative colour comparison — not diagnostic species artwork</text>
+      </svg>
+    </figure>
+  );
+}
+
 function ProductPreviewCard({ product }: { product: AquariumProductPreview }) {
   return (
     <article className="product-preview-card">
@@ -684,13 +725,13 @@ function App() {
                               <button type="button" className="organism-card-open organism-list-row" key={fish.id} onClick={() => setSelectedResearchCandidate(fish.id)}><span><strong>{fish.commonName}</strong><em>{fish.scientificName}</em></span><ChevronRight size={18}/></button>
                             ) : (
                               <article className="fish-preview-card" key={fish.id}>
-                                <div className="fish-preview-photo">
+                                {fish.id === 'osteogaster-aenea' ? <VenezuelanCoryColourComparison /> : <div className="fish-preview-photo">
                                   <img src={fish.imageUrl} alt={`Live ${fish.commonName} (${fish.scientificName}) identification photograph`} loading="lazy" onError={event => { event.currentTarget.style.display = 'none'; const fallback = event.currentTarget.parentElement?.querySelector('.fish-photo-fallback') as HTMLElement | null; if (fallback) fallback.style.display = 'flex'; }} />
                                   <span className="fish-photo-fallback" style={{display:'none'}}>Photo unavailable</span>
-                                </div>
+                                </div>}
                                 <div className="fish-preview-card-top"><span className="fish-preview-status">RESEARCH PREVIEW</span><span className="difficulty-label">{fish.difficulty}</span></div>
                                 <h3>{fish.commonName}</h3><em>{fish.scientificName}</em>
-                                <div className="fish-image-credit">Photo: {fish.imageCredit} · {fish.imageLicense} · </div>
+                                <div className="fish-image-credit">{fish.id === 'osteogaster-aenea' ? 'Original illustrative colour comparison · not a specimen photograph' : `Photo: ${fish.imageCredit} · ${fish.imageLicense} · `}</div>
                                 {fish.imageNote && <p className="fish-image-note">{fish.imageNote}</p>}
                                 <div className="fish-facts"><span><b>Diet</b>{fish.diet}</span><span><b>Adult size</b>{fish.adultSize}</span><span><b>Temperature</b>{fish.temperature}</span><span><b>pH</b>{fish.pH}</span><span><b>Hardness</b>{fish.hardness}</span><span><b>Social needs</b>{fish.socialNeeds}</span></div>
                                 <p>{fish.beginnerNote}</p><p><b>Feeding:</b> {fish.feedingNote}</p>
