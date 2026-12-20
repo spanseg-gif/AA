@@ -18,6 +18,8 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
+      - name: Confirm build job started
+        run: echo "Aquarium Adventures build has started for the main branch."
       - name: Check out repository
         uses: actions/checkout@v4
       - name: Set up Node.js
