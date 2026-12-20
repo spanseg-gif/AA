@@ -12,6 +12,10 @@ type CanonicalLike = {
   aliases: string[];
   waterTypes: string[];
   summary: string;
+  imageUrl?: string;
+  imageSourceUrl?: string;
+  imageCredit?: string;
+  imageLicense?: string;
   status: 'research-preview' | 'research-candidate' | 'published' | 'educational-guide' | 'product-reference' | 'legal-review';
   sourceRecord: unknown;
   additionalSources?: unknown[];
@@ -291,6 +295,12 @@ export function buildBase44ImportedRecords(existingRecords: CanonicalLike[]): Ca
     const currentSources = Array.isArray(match.additionalSources) ? match.additionalSources : [];
     match.additionalSources = [...currentSources, { source: 'Base44 CatalogueEntry', record: row, legacyFishProfile: legacy || undefined }];
     match.waterTypes = unique([...(match.waterTypes || []), ...getWaterTypes(row, legacy)]);
+    if (legacy?.image_url && !match.imageUrl) {
+      match.imageUrl = String(legacy.image_url);
+      match.imageSourceUrl = String(legacy.image_source_url || '');
+      match.imageCredit = String(legacy.image_creator || 'Base44 source attribution unavailable');
+      match.imageLicense = String(legacy.image_license || 'Licence not recorded');
+    }
     match.aliases = unique([...(match.aliases || []), ...(row.common_names || []), ...(row.synonyms || []), ...(row.trade_names || []), ...(legacy?.common_names || []), ...(legacy?.synonyms || []), ...(legacy?.trade_names || []), ...(legacy?.lnumbers || [])]);
     match.sourceRecord = {
       ...current,
