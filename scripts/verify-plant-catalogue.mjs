@@ -146,7 +146,7 @@ const report = {
   totalPlantRecords: records.length,
   recordsWithImages: withImages.length,
   recordsWithoutImages: withoutImages.length,
-  workingImageUrls: workingUrls.length,
+  workingImageUrls: workingUrls.length,\n  workingImageDetails: workingUrls,
   brokenOrMissingImageUrls: brokenUrls.length,
   renderedImages: browserResult.renderedImageCount,
   duplicateRecordIds: [...new Set(duplicateIds)],
