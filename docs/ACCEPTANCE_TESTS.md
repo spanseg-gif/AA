@@ -221,3 +221,12 @@ Source inspection confirms the current Fresh Water fish-directory branch renders
 | PROG-002 | Open progress page on mobile | Content is readable, cards fit screen width, and links/status labels remain usable without horizontal scrolling. | Needs device test |
 | PROG-003 | Review progress status accuracy | Code-complete, retest-required, ongoing and blocked items are clearly distinguished; snapshot date and code baseline are shown. | Needs owner review |
 | PROG-004 | Access progress page as ordinary unauthorised user | Temporary preview currently allows access by anyone with the app URL, as explicitly approved by the owner. Before public sharing, enforce server-side administrator access. | TEMPORARILY VISIBLE BY OWNER APPROVAL — security restriction required before wider release |
+
+
+## 20 December 2026 — CAT-010 Batch 002 Research Library transfer
+
+| Test ID | Scenario | Expected result | Status |
+|---|---|---|---|
+| CAT-010 | Open Research Library and inspect Batch 002 | Exactly 50 numbered records (01–50) display; each shows common name, scientific name, identity/review status, aquarium/care notes, reproduction notes, compatibility and retained source links. Holds and unknowns remain explicit and are not promoted to approved stock. | Implemented in source; build/deploy and manual mobile/desktop verification pending |
+| CAT-011 | Open Batch 002 source links | Source URLs remain visible in each record and open the cited reference. | Implemented as visible URLs; manual link check pending |
+| CAT-012 | Review Batch 002 factual completeness | Each record's water parameters, adult size, feeding, reproduction and compatibility claims are independently checked against the linked specialist source(s); conflicts and unavailable facts are documented. | Not passed — further source-by-source review required |
