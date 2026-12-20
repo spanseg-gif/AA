@@ -285,11 +285,14 @@ This is the practical 50-item sequence for the requested Batch 002. The three or
 
 ## Batch 1 — individual plant photographs and reuse checks (20 December 2026)
 
-The first 20 freshwater plant records were checked for species-matched Commons photographs. **18 of 20** now have an individual image source, creator credit and reuse terms recorded in `src/data/plant-catalogue.ts`; the plant directory renders each available image with a creator credit and licence label. Source-file URLs remain in internal catalogue metadata and are not shown as source links on the plant cards.
+The first 20 freshwater plant records were checked for species-matched Commons photographs. **19 of 20** now have an individual image source, creator credit and reuse terms recorded in `src/data/plant-catalogue.ts`; the plant directory renders each available image with a creator credit and licence label. Source-file URLs remain in internal catalogue metadata and are not shown as source links on the plant cards.
 
-- Reuse terms verified: 18 images (public-domain or Creative Commons files).
-- No image added: Dwarf Cryptocoryne (`Cryptocoryne parva`) and Creeping Staurogyne (`Staurogyne repens`). A species-matched image with adequately verified reuse terms was not established for these two entries in this pass. Do not substitute a related species or an unreviewed Commons file.
+- Reuse terms verified: 19 images (public-domain or Creative Commons files).
+- No image added: Creeping Staurogyne (`Staurogyne repens`). The only species-matched Commons photo found in this pass still carries an unreviewed-file warning, so it remains undisplayed. Do not substitute a related species or an unreviewed Commons file.
 - Notes are retained for the Java-moss trade-name/taxonomy ambiguity, the mixed Christmas-moss/Riccia photograph, the species-level rather than cultivar-specific Amazon Sword photograph, the Helanthium legal hold, and the low-resolution Aponogeton photograph.
 - CC BY and CC BY-SA attribution is displayed with the image; the licence name links to the applicable licence text. Public-domain images show the author credit.
 
 This is image-source and reuse-metadata progress only. It does not make any of the 20 plants a completed care profile, clear South African legal status, or approve sale/import/release guidance. Manual image rendering and mobile crop checks remain required.
+
+
+Follow-up: the Dwarf Cryptocoryne photo was subsequently verified as a CC0 1.0 image by Pedro Gallego Guerrero and added from the Ondaqua image asset. The source page explicitly identifies the photograph and its CC0 licence. This brings Batch 1 to 19/20 image sources with recorded reuse terms.

@@ -99,4 +99,7 @@ The 114-row inventory has been confirmed in the six existing reconciliation file
 
 ## Addendum — 20 December 2026 plant image work
 
-Batch 1 contains 20 freshwater plant research previews. Individual image sources, credits and reuse terms have now been recorded for 18/20 entries; two remain without a cleared species-matched image (`Cryptocoryne parva` and `Staurogyne repens`). The plant directory now renders available photos with attribution and a licence label. These are not completed plant profiles, and legal/regulatory review remains pending. Latest app build/deployment verification must be checked against the commit that contains this change; the earlier deployment result does not verify this update.
+Batch 1 contains 20 freshwater plant research previews. Individual image sources, credits and reuse terms have now been recorded for 19/20 entries; one remains without a cleared species-matched image (`Staurogyne repens`). The plant directory now renders available photos with attribution and a licence label. These are not completed plant profiles, and legal/regulatory review remains pending. Latest app build/deployment verification must be checked against the commit that contains this change; the earlier deployment result does not verify this update.
+
+
+The Dwarf Cryptocoryne image was added after confirming the image credit and CC0 1.0 licence on its source page. Creeping Staurogyne remains without an image because the only exact Commons photo found still has an unreviewed-file warning.

@@ -50,6 +50,8 @@ jobs:
     runs-on: ubuntu-latest
     needs: deploy
     steps:
+      - name: Check out repository for catalogue checks
+        uses: actions/checkout@v4
       - name: Verify published GitHub Pages site
         shell: bash
         run: |
@@ -76,3 +78,22 @@ jobs:
           curl --fail --silent --show-error "$ASSET_URL" -o /tmp/aa-app.js
           test -s /tmp/aa-app.js
           echo "Live site HTML and application bundle are reachable."
+
+      - name: Verify licensed plant image URLs
+        shell: bash
+        run: |
+          set -euo pipefail
+          mapfile -t IMAGE_URLS < <(grep -oE "imageUrl: '[^']+'" src/data/plant-catalogue.ts | sed "s/^imageUrl: '//; s/'$//")
+          test "${#IMAGE_URLS[@]}" -eq 19
+          index=0
+          for url in "${IMAGE_URLS[@]}"; do
+            index=$((index + 1))
+            curl --fail --location --silent --show-error "$url" -o /tmp/aa-catalogue-image.bin
+            mime_type=$(file --brief --mime-type /tmp/aa-catalogue-image.bin)
+            case "$mime_type" in
+              image/*) ;;
+              *) echo "Catalogue image $index returned $mime_type instead of image data: $url"; exit 1 ;;
+            esac
+            test -s /tmp/aa-catalogue-image.bin
+          done
+          echo "All 19 plant image URLs return image data."
