@@ -63,13 +63,18 @@ The AZOO Taiwan and recovered supplier documents add further discovery material.
 - Candidate records carry supplier/research summaries and cautions. They are not complete care profiles and must not be treated as stocking recommendations.
 - A prior progress snapshot referred to 617 candidates. The current raw source scan yields 637 candidate object declarations. This is a material count discrepancy; the 637 raw declaration count is provisional until a parser validates the TypeScript structure and checks duplicate IDs.
 
-### 3.3 Plant module
+### 3.3 Plant module — discrepancy corrected
 
 - File: `src/data/plant-catalogue.ts`
-- The file declares imports/exports for plant batches 01–17 and the application read model imports those 17 named batches.
-- A raw scan of the current module found 40 record IDs, with most carrying batch values 1–3. This conflicts with prior register descriptions of 20 records in each of the first seven batches and the apparent 17-batch import structure.
-- Therefore the previously stated plant inventory (including the 140-preview claim for batches 1–7) is not confirmed by the current raw module scan. The plant file requires a proper AST-based extraction and cross-check of all exported arrays before a defensible total can be stated.
-- Existing plant records are research previews/legal-review records, not completed profiles. The current register reports zero completed plant profiles.
+- The file declares **17** arrays named `FRESHWATER_PLANT_BATCH_01` through `FRESHWATER_PLANT_BATCH_17`.
+- Each array contains **exactly 20 entries**. Batches 01–02 use literal object records; batches 03–17 use `makePlant(..., batchNumber)` calls. The earlier raw scan counted only explicit `id:` and `commonName:` object properties and therefore missed the generated `makePlant` entries.
+- Correct source total: **340 batch entries** (17 × 20).
+- Extracting scientific names from all 17 array blocks yields **338 distinct exact scientific-name strings**, with two repeated names:
+  - `Leptodictyum riparium`: IDs `leptodictyum-riparium` and `leptodictyum-riparium-var`.
+  - `Salvinia cucullata`: IDs `salvinia-cucullata` and `salvinia-cucullata-var`.
+- These are duplicate-name candidates, not automatically confirmed duplicate taxa: the suffix `var` may encode a form/cultivar distinction. Preserve both intake records until their intended taxonomic rank and trade identity are checked. Do not delete or merge based on string equality alone.
+- The previous claim that the source contains only 40 plants was wrong. The earlier register's claim of 140 entries in batches 01–07 is consistent with the current source (7 × 20 = 140).
+- All 340 are research-preview records, not completed plant profiles. The source file reports zero completed plant profiles. The total 340 is a source-entry count, not 340 fully researched, verified, aquarium-suitable or legally cleared species.
 
 ### 3.4 Canonical application read model
 
@@ -206,3 +211,50 @@ This low exact-match count is **not** proof that only 26 supplier organisms exis
 Examples of exact supplier labels not found as exact scientific-name strings in the candidate module include `Atyopsis moluccensis`, `Betta splendens`, `Clea helena`, `Corydoras aeneus`, `Danio margaritatus`, `Hyphessobrycon amandae`, `Paracheirodon innesi` and `Hypancistrus sp`. Each requires a deliberate match/alias/hold decision against the full candidate list and the verified research batches.
 
 The prior statement of 617 candidates is superseded by this parsed count of 637 object declarations on the inspected `main` source. The 637 count itself remains a raw candidate-record count, not a unique accepted-taxon count.
+
+## 14. Plant source parsing method and evidence review
+
+The discrepancy was resolved by parsing the body of each named exported batch array, rather than counting only literal `id:` properties. The parser counted both literal records and `makePlant(..., batch)` factory calls within each array. Results:
+
+| Batch | Entries |
+|---|---:|
+| 01 | 20 |
+| 02 | 20 |
+| 03 | 20 |
+| 04 | 20 |
+| 05 | 20 |
+| 06 | 20 |
+| 07 | 20 |
+| 08 | 20 |
+| 09 | 20 |
+| 10 | 20 |
+| 11 | 20 |
+| 12 | 20 |
+| 13 | 20 |
+| 14 | 20 |
+| 15 | 20 |
+| 16 | 20 |
+| 17 | 20 |
+| **Total** | **340** |
+
+The 40-record raw scan was a parser-method error, not missing batches. The corrected 340-entry count is now the comparison baseline for plant intake and app coverage.
+
+### Research standard and source limitations
+
+Kew's Plants of the World Online (POWO) uses the World Checklist of Vascular Plants as a names backbone, includes accepted names and synonymy, and updates its names/geography dataset regularly. Kew also cautions that POWO is advisory and taxonomic changes may be missed or require interpretation. Therefore it is a taxonomic authority, not an aquarium-care or South African legal authority.
+
+SANBI's South African National Plant Checklist is the regional checklist reference for plants occurring in South Africa. It must be used to check native occurrence and names, not to infer that an introduced aquarium plant is legal or safe.
+
+South African biosecurity must be checked independently. SANBI's invasive-plant alerts identify, for example, Hydrilla verticillata and Cabomba caroliniana as proposed NEMBA category 1a plants. This is a high-risk warning requiring current legal-list verification, not permission to sell, possess, propagate, import or release them. Other plants require their own species-level legal review; a generic pending note is not a completed clearance.
+
+### Immediate plant research quality result
+
+- Batches 01–02 contain more developed species-specific notes and named aquarium-trade evidence, but still need fact-by-fact verification, legal review and image rights.
+- Batches 03–17 are mostly generated preliminary candidate records. Their shared template currently uses generic growth form, placement, growth rate, light, CO2, height, planting and propagation placeholders, and the Kew homepage as a taxonomy starting point. Those are **not** species-specific care findings.
+- Thus 340 entries are populated in source code, but only the first 40 appear to have the older hand-written preview format; the remaining 300 are not viable care profiles yet.
+- No plant should be promoted to a recommended aquarium plant until its natural growth form (fully submerged, amphibious, floating, marginal, bog/wetland, or terrestrial), ability to persist submerged, practical aquarium care, propagation, and legal/biosecurity status are individually established.
+- The app must not show an external source link as the main way to obtain the plant information. The profile should display researched content internally. Source provenance can be stored in the record and made available as non-navigating citations/attribution, without sending users away from AA.
+
+### Image requirement
+
+All 340 plant entries need an individual, correctly identified image before being presented as illustrated profiles. No generic species collage, guessed AI depiction, or reused image should be attached to multiple taxa as if it were a verified photograph. For each image, record exact taxon/form, photographer/creator, source, licence/permission, attribution text and review status. If a suitable rights-cleared image is not yet available, show a clearly labelled image-pending placeholder; do not publish an unlicensed or misidentified image. This image inventory has not yet been completed.
