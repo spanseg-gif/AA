@@ -33,7 +33,7 @@ export const BASE44_IMPORT_COUNTS = {
 
 const normalise = (value: unknown) => String(value ?? '').toLocaleLowerCase().normalize('NFD')
   .replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
-const unique = (values: string[]) => [...new Set(values.map(value => value.trim()).filter(Boolean))];
+const unique = (values: unknown[]) => [...new Set(values.map(value => String(value ?? '').trim()).filter(Boolean))];
 
 function getWaterTypes(row: Row, legacy?: Row): string[] {
   const group = sourceGroups.find(item => item.slug === String(legacy?.group_slug || row.group_slug || ''));
