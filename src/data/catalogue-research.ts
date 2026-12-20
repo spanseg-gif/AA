@@ -809,10 +809,10 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
 // species records so it appears on the individual catalogue entries.
 const normaliseScientificName = (value: string) => value.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
 function extractOriginalResearch(markdown: string) {
-  const sections = markdown.split(/(?=^## \\d{2}\\. )/m).slice(1);
+  const sections = markdown.split(/(?=^## \d{2}\. )/m).slice(1);
   const result = new Map<string, string>();
   for (const section of sections) {
-    const heading = section.match(/^## \\d{2}\\. (.+?) — \*([^*]+)\*/m);
+    const heading = section.match(/^## \d{2}\. (.+?) — \*([^*]+)\*/m);
     if (!heading) continue;
     const scientificName = heading[2].replace(/\s*\([^)]*\)\s*$/, '').trim();
     const body = section.slice(section.indexOf('\n') + 1).trim();
