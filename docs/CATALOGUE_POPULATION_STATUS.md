@@ -1,0 +1,63 @@
+# Aquarium Adventures — catalogue population status
+
+Last checked: 20 December 2026  
+Working source: GitHub `spanseg-gif/AA`, branch `main`  
+Tracking method: stable record IDs; no batch-number dependency.
+
+## Live repository inventory
+
+| Record set | Current records | Populated research drafts | Published profiles |
+|---|---:|---:|---:|
+| Fish research candidates | 614 | 5 | 0 |
+| Snail and mollusc research candidates | 23 | 0 | 0 |
+| Existing fish preview records | 7 | 7 | 0 |
+| Aquatic plant research records | 340 | 0 | 0 |
+| **Total across these separate record sets** | **984** | **12** | **0** |
+
+The 637 candidate records are 614 fish and 23 snail/mollusc records. The seven fish previews are separate from those 637 candidates. Plant records are a separate set. These counts are record counts, not a claim that every record is a confirmed distinct species.
+
+The historical 114 profile count is not represented as 114 current GitHub species profiles. Do not count historical records as migrated or completed unless they are actually present in this repository.
+
+## Populated fish drafts
+
+### Existing fish previews
+- `poecilia-reticulata` — Guppy
+- `paracheirodon-innesi` — Neon tetra
+- `betta-splendens` — Betta
+- `xiphophorus-maculatus` — Platy
+- `danio-rerio` — Zebra danio
+- `osteogaster-aenea` — Bronze cory
+- `puntius-titteya` — Cherry barb
+
+### Candidate records with an individual photo and detailed draft
+- `apteronotus-albifrons` — Black ghost knifefish
+- `astronotus-ocellatus` — Oscar
+- `aulonocara-stuartgranti` — Grant's peacock
+- `botia-lohachata` — Reticulate / Pakistani loach
+- `epalzeorhynchos-bicolor` — Red-tail black shark
+
+Each populated draft has identification, origin, habitat, aquarium requirements, suitable tankmates, incompatible species, common problems, a Yes/Conditional/No community-suitability judgement, reproduction (breeding conditions, eggs or young, parental care), and a South African legal-status caveat.
+
+## Completion rules
+
+A record is not counted as a completed or publishable profile merely because it has a summary, photo, or first-pass care text. It remains a research draft until:
+1. Taxonomic identity, synonyms and trade-name ambiguity are resolved or explicitly described.
+2. Care, diet, adult size, social needs, breeding and compatibility information have adequate independent evidence.
+3. Conflicting or context-dependent compatibility claims are explained.
+4. South African import, possession, invasive-species and conservation concerns are checked against appropriate current sources.
+5. The photo is correctly identified and its reuse rights and attribution requirements are checked.
+6. The profile is complete, reviewed, and connected to the app without exposing research-source website links on the item.
+
+Source URLs and evidence notes may remain in internal research data for traceability; they are not displayed as clickable website links on catalogue items. Image credits and licence text remain with the photo.
+
+## Remaining work
+
+- Complete the remaining 609 fish candidate records by stable ID.
+- Complete the 23 snail/mollusc candidates, resolving freshwater, brackish and marine identity before showing suitability.
+- Populate and image-check all 340 aquatic plant records.
+- Reconcile any further source material against stable IDs to prevent duplicate species records.
+- Keep the public directory compact, with each item's information in its own expandable sections; do not publish unreviewed candidates as stocking advice.
+
+## Latest implementation check
+
+The first 12 research drafts are committed on `main`. GitHub Actions **Build and type-check** passed for the current candidate-profile and photo display changes. The development preview deployment is completing its post-build steps; verify the live preview after the deployment run finishes.
