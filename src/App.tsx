@@ -123,7 +123,7 @@ function ResearchBatch002() {
             </summary>
             <div className="batch-record-fields">
               {record.body.split("\\n").filter(line => line.trim() && !line.startsWith('- **Evidence:**')).map((line, index) => {
-                const clean = line.replace(/^- /, '').replace(/\\*\\*/g, '').replace(/\\[([^\\]]+)\\]\\(([^)]+)\\)/g, '$1 — $2');
+                const clean = line.replace(/^- /, '').replace(/\*\*/g, '').replace(/\[([^\]]+)\]\(([^)]+)\)/g, '$1 — $2');
                 const separator = clean.indexOf(':');
                 return separator > 0
                   ? <p key={index}><strong>{clean.slice(0, separator + 1)}</strong>{clean.slice(separator + 1)}</p>
