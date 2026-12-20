@@ -1,19 +1,20 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-20T19:23:56.759Z",
-  "sourceCommit": "5bc217c2116aad07424d1e471ec0aacb617a7983",
+  "generatedAt": "2026-12-20T19:28:30.449Z",
+  "sourceCommit": "56fbeab510fb5b1e0754132ffa64960b4576ac62",
   "categories": {
     "fish": {
       "label": "Fish",
       "totalRecords": 735,
-      "recordsWithImages": 33,
-      "recordsWithoutImages": 702,
-      "imageCoveragePercent": 4.5,
+      "recordsWithImages": 36,
+      "recordsWithoutImages": 699,
+      "imageCoveragePercent": 4.9,
       "imageStatusCounts": {
         "status_missing": 12,
-        "cleared": 21,
-        "no_match_found": 4,
-        "no_image_assigned": 698
+        "cleared": 24,
+        "no_match_found": 5,
+        "no_image_assigned": 693,
+        "rejected_identity": 1
       },
       "recordIds": [
         "acanthicus-adonis",
@@ -753,6 +754,9 @@
         "xiphophorus-maculatus"
       ],
       "imageRecordIds": [
+        "acanthicus-adonis",
+        "agamyxis-pectinifrons",
+        "alestopetersius-caudalis",
         "apteronotus-albifrons",
         "astronotus-ocellatus",
         "aulonocara-stuartgranti",
@@ -789,6 +793,7 @@
       ],
       "imageUrls": [
         "https://binary.pensoft.net/fig/1330593",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Acanthicus_adonis2.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Aulonocranus_dewindti_LT.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Bettasplendens.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Boraras_merah1.png?width=900",
@@ -801,6 +806,7 @@
         "https://commons.wikimedia.org/wiki/Special:FilePath/Cyprichromis_leptosoma_%27Kitumba%27_-_Karlsruhe_Zoo_01.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/D.erythromicron_crop.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Dichotomyctere_nigroviridis_Natural_History_Museum_University_of_Pisa.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Dornwels.JPG?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Etroplus_Maculatus.JPG?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Female_Bronze_Corydoras_(Corydoras_aeneus).jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Guppy_Poecilia_reticulata.jpg?width=900",
@@ -815,6 +821,7 @@
         "https://commons.wikimedia.org/wiki/Special:FilePath/Trigonostigma_espei.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Two_Xiphophorus_maculatus_in_aquarium.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/UF-237526-Macrognathus-siamensis-IMG_4718_USE.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Yellow_tailed_tetra.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Zebrafisch.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Zoo_K%C3%B6ln_Placidochromis_phenochilus_31122014_2.jpg?width=900",
         "https://upload.wikimedia.org/wikipedia/commons/0/01/Epalzeorhynchos_bicolor1.jpg",
@@ -1048,6 +1055,11 @@
     }
   },
   "profileIds": [
+    "acanthicus-adonis",
+    "acantopsis-dialuzona-trade-choirorhynchos",
+    "agamyxis-pectinifrons",
+    "alestopetersius-caudalis",
+    "amphilophus-lyonsi",
     "apteronotus-albifrons",
     "aspidoras-raimundi",
     "astronotus-ocellatus",
@@ -1083,18 +1095,19 @@
     "organismRecords": 809,
     "fishPreviewRecords": 7,
     "researchCandidates": 762,
-    "repositoryDetailedDraftProfiles": 30,
+    "repositoryDetailedDraftProfiles": 35,
     "repositoryPublishedProfiles": 0,
     "externalDatabaseProfileRecords": "not queried by this GitHub source inventory",
     "plantRecords": 40,
-    "imageAssignments": 73,
-    "recordsWithoutImages": 736,
+    "imageAssignments": 76,
+    "recordsWithoutImages": 733,
     "imageRights": {
-      "cleared": 21,
+      "cleared": 24,
       "needsReview": 0,
       "permissionRequired": 0,
       "notReusable": 0,
-      "noMatchFound": 4,
+      "rejectedIdentity": 1,
+      "noMatchFound": 5,
       "assignedButStatusMissing": 12
     }
   }
