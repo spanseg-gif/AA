@@ -9,9 +9,13 @@
 
 
 
-## Active source of truth — 20 December 2026
+## Active source of truth — 21 December 2026
 
 GitHub repository `spanseg-gif/AA`, branch `main`, is the only active project source for code, catalogue data, research, documentation and releases. Do not continue Base44 development, synchronisation, or verification. Use `docs/GITHUB_MAIN_AUDIT_2026-12-20.md` for the verified current GitHub inventory and reconciliation findings. The catalogue target is all identifiable in-scope items; no fixed 540-item cap applies.
+
+### Latest image-catalogue checkpoint — 21 December 2026
+
+The mollusc image-candidate attachment batch is recorded in `research/catalogue/image-search/mollusc-image-candidate-attachment-batch-01.md`. The existing 23 snail/mollusc research candidates plus 4 freshwater snail profile records were audited: 17 exact-taxon image candidates are now attached to their individual catalogue records with source, credit, licence field and `needs_review` status; 10 marine candidates have `no_match_found` recorded for this discovery pass. No candidate is counted as rights-cleared or publicly displayed. Cone-snail hazard holds remain unchanged. Continue from this inventory; do not restart image discovery or claim full mollusc image coverage.
 
 ## 1. Status and evidence rules
 
