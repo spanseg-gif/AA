@@ -747,9 +747,10 @@ function App() {
                          <div className="candidate-research-section">
                            <div className="fish-directory-heading"><div><h3>{activeDirectoryGroup}</h3><p>All entries not under an active legal or biosecurity hold are shown here, including incomplete research records. They are not automatically care recommendations.</p></div><span>{visiblePlantPreviewRecords.filter(plant => plant.subcategory === activeDirectoryGroup).length} entries</span></div>
                            <div className="candidate-research-grid">
-                             {visiblePlantPreviewRecords.filter(plant => plant.subcategory === activeDirectoryGroup && (!selectedOrganism || (selectedOrganism.kind === 'plant' && selectedOrganism.id === plant.id)) && (plant.commonName + ' ' + plant.scientificName + ' ' + plant.aliases.join(' ')).toLowerCase().includes(directorySearch.toLowerCase())).map(plant => (
+                             {visiblePlantPreviewRecords.filter(plant => plant.subcategory === activeDirectoryGroup && (!selectedOrganism || (selectedOrganism.kind === 'plant' && selectedOrganism.id === plant.id)) && (plant.commonName + ' ' + plant.scientificName + ' ' + plant.aliases.join(' ')).toLowerCase().includes(directorySearch.toLowerCase())).map(plant => !selectedOrganism ? (
+                               <button type="button" className="organism-card-open organism-list-row" key={plant.id} onClick={() => setSelectedOrganism({ kind: 'plant', id: plant.id })}><span><strong>{plant.commonName}</strong><em>{plant.scientificName}</em></span><ChevronRight size={18}/></button>
+                             ) : (
                                <article className="candidate-research-card organism-directory-card" key={plant.id}>
-                                 {!selectedOrganism && <button className="organism-card-open" onClick={() => setSelectedOrganism({ kind: 'plant', id: plant.id })} aria-label={`Open ${plant.commonName} profile`}>Open individual profile <ChevronRight size={15}/></button>}
                                  <span className="candidate-status">RESEARCH PREVIEW · NOT A COMPLETED PROFILE</span>
                                  <h3>{plant.commonName}</h3><em>{plant.scientificName}</em>
                                  <p>{plant.summary}</p>
@@ -772,7 +773,9 @@ function App() {
                         <div className="fish-preview-directory">
                           <div className="fish-directory-heading"><div><h3>{activeDirectoryGroup}</h3><p>Research-backed sample profiles for preview testing. These are not yet published species profiles.</p></div><span>{FISH_PREVIEW_RECORDS.filter(fish => fish.subcategory === activeDirectoryGroup).length} sample records</span></div>
                           <div className="fish-preview-grid">
-                            {FISH_PREVIEW_RECORDS.filter(fish => fish.subcategory === activeDirectoryGroup && (fish.commonName + ' ' + fish.scientificName + ' ' + (fish.formerNames || []).join(' ')).toLowerCase().includes(directorySearch.toLowerCase())).map(fish => (
+                            {FISH_PREVIEW_RECORDS.filter(fish => fish.subcategory === activeDirectoryGroup && (fish.commonName + ' ' + fish.scientificName + ' ' + (fish.formerNames || []).join(' ')).toLowerCase().includes(directorySearch.toLowerCase())).map(fish => selectedResearchCandidate !== fish.id ? (
+                              <button type="button" className="organism-card-open organism-list-row" key={fish.id} onClick={() => setSelectedResearchCandidate(fish.id)}><span><strong>{fish.commonName}</strong><em>{fish.scientificName}</em></span><ChevronRight size={18}/></button>
+                            ) : (
                               <article className="fish-preview-card" key={fish.id}>
                                 <div className="fish-preview-photo">
                                   <img src={fish.imageUrl} alt={`Live ${fish.commonName} (${fish.scientificName}) identification photograph`} loading="lazy" onError={event => { event.currentTarget.style.display = 'none'; const fallback = event.currentTarget.parentElement?.querySelector('.fish-photo-fallback') as HTMLElement | null; if (fallback) fallback.style.display = 'flex'; }} />
