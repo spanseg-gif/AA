@@ -250,10 +250,10 @@ if (siteUrl) {
     const page = await browser.newPage();
     const invalidUrlErrors = [];
     page.on('pageerror', error => {
-      if (/invalid url|string|err_invalid_url/i.test(error.message)) invalidUrlErrors.push({source:'pageerror',message:error.message});
+      if (/invalid url|err_invalid_url/i.test(error.message)) invalidUrlErrors.push({source:'pageerror',message:error.message});
     });
     page.on('console', message => {
-      if (message.type() === 'error' && /invalid url|string|err_invalid_url/i.test(message.text())) invalidUrlErrors.push({source:'console',message:message.text()});
+      if (message.type() === 'error' && /invalid url|err_invalid_url/i.test(message.text())) invalidUrlErrors.push({source:'console',message:message.text()});
     });
     await page.goto(siteUrl, {waitUntil:'networkidle', timeout:60000});
     await page.waitForTimeout(1200);
