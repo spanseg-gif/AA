@@ -1000,7 +1000,7 @@ Add a dedicated **Project Progress / Outstanding Work** area for the project own
 - links to the relevant register/acceptance evidence;
 - a last-checked date and the GitHub commit used for the status snapshot.
 
-This is an internal project-management view, not a public aquarium feature. Do not expose internal defects, incomplete research queues, private project notes or release risks to ordinary users. Do not use sign-in alone as an admin permission check: role-based access control and server-side enforcement are not yet implemented. The in-app view's access method is pending the owner's decision and a secure authorization design.
+This is a project-management view, not a normal aquarium-care feature. The project owner explicitly approved making it visible in the current app preview because they are currently the only intended user. The view is therefore visible to anyone who can access the preview URL; it is not private or access-controlled. Before the app is shared more widely or opened to public users, implement real role-based access control enforced server-side and restrict internal defects, research queues, project notes and release risks to authorised administrators. Sign-in alone is not an admin permission check.
 
 ### Current high-priority outstanding work (summary, not a replacement for the detailed registers)
 
@@ -1014,3 +1014,8 @@ This is an internal project-management view, not a public aquarium feature. Do n
 8. **Open product decision:** recover the exact separately requested P-037 page requirement; do not guess its purpose.
 
 The detailed current status remains in `docs/DEFECT_REGISTER.md`, `docs/ACCEPTANCE_TESTS.md`, `docs/ROADMAP.md` and `docs/IMPLEMENTATION_STATUS.md`. No item is verified merely because this summary lists it.
+
+
+### Owner decision — Project Progress visibility (20 December 2026)
+
+The owner approved showing the Outstanding Work / Project Progress page in the current app preview while they are the only intended user. It is accessible from the project navigation and is not hidden behind sign-in. This is a temporary preview decision, not a security boundary: anyone with the app URL can view the page. Before wider sharing/public launch, add server-enforced admin-role access and test direct-route/API denial for non-admin users.
