@@ -577,3 +577,8 @@ Limitations and verification still required:
 - GitHub Pages deployment run `50608892988`: success.
 - CAT-009 manual mobile/desktop retest: outstanding; do not call the directory verified yet.
 - The current app has sign-in but no verified role-based admin authorization. An in-app project-progress tracker must not be exposed as a public feature or protected merely by checking whether a user is signed in. Admin authorization/server-side enforcement remains outstanding.
+
+
+## 20 December 2026 — Project Progress page
+
+Added a dedicated **Outstanding Work** navigation entry and Project Progress page to the app preview. It groups open work into app checks, catalogue visibility, research/profile completion, core features, and security/release readiness. It includes status labels, next actions, register links, snapshot date and audited code baseline. Owner explicitly approved current visibility while they are the only intended user. It is currently visible to anyone with the preview URL; no admin authorization is implied. Build/deployment and mobile browser retest are pending.
