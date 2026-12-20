@@ -806,3 +806,12 @@ See `docs/GITHUB_MAIN_AUDIT_2026-12-20.md` for the verified GitHub inventory: 63
 - Added South African field evidence for *Monodonta australis* and *Oxystele tabularis*, and local-range records for selected trochids and *Cerithium citrinum*.
 - Species-specific gaps remain explicit for taxa where the reviewed sources did not establish diet, breeding, aquarium survival or reef safety. No stocking, reef-safety, collection or legal approval is implied.
 - No new taxa counted; existing IDs and Batch 56 water-type classifications preserved. Detailed evidence: `research/catalogue/water-type-verification-batch-57.md`.
+
+
+## Remaining snail research Batch 58 — 20 December 2026
+
+- Enriched ten existing snail/mollusc candidates with dated research notes and references: `clithon-corona`, `faunus-ater`, `za-marine-rhinoclavis-sinensis`, `za-marine-scutus-unguis`, `za-marine-nassarius-gaudiosus`, `za-marine-nassarius-arcularius-plicatus`, `za-marine-clanculus-atricatena`, `za-marine-dactylastele-burnupi`, `za-marine-hydatina-physis`, and `za-marine-nerita-textilis`.
+- Added common-name labels only where source-backed: Obelisk vertagus, Duckbill limpet, Rose-petal bubble shell, Black devil snail. The rest retain scientific/trade labels.
+- Separated species-level evidence from genus/family-level context and anecdotal forum reports. Explicitly retained unknown diet/ecology for *Scutus unguis* and *Nassarius gaudiosus*; *Nassarius arcularia plicatus* ecology is marked unknown in CIESM.
+- No new candidate IDs or completed profiles; existing water-type labels remain unchanged. The three *Conus* candidates remain untouched under their existing hazard holds.
+- Detailed evidence: `research/catalogue/water-type-verification-batch-58.md`.
