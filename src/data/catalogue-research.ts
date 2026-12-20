@@ -1,5 +1,7 @@
 import type { FishDetailedProfile } from './fish-preview';
 import { CATALOGUE_DETAILED_PROFILES } from './catalogue-profiles';
+import batch001Markdown from '../../research/catalogue/master-intake/batch-001-organism-information.md?raw';
+import batch002Markdown from '../../research/catalogue/master-intake/batch-002-organism-information.md?raw';
 
 export type CatalogueResearchCandidate = {
   id: string;
@@ -21,6 +23,7 @@ export type CatalogueResearchCandidate = {
   imageCredit?: string;
   imageLicense?: string;
   profile?: FishDetailedProfile;
+  originalResearch?: string;
   status: 'Research candidate — not verified for stocking advice';
 };
 
@@ -802,8 +805,36 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
 // Batch 15 inventory: 20 cross-category candidates covering brackish fish, marine shrimp and freshwater crayfish; crayfish carry South African legal/biosecurity holds.
 
 
-// Enrich candidate records by stable ID; source URLs remain internal evidence only.
+// Match the user's previously supplied batch research back to the same
+// species records so it appears on the individual catalogue entries.
+const normaliseScientificName = (value: string) => value.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+function extractOriginalResearch(markdown: string) {
+  const sections = markdown.split(/(?=^## \\d{2}\\. )/m).slice(1);
+  const result = new Map<string, string>();
+  for (const section of sections) {
+    const heading = section.match(/^## \\d{2}\\. (.+?) — \\*([^*]+)\\*/m);
+    if (!heading) continue;
+    const scientificName = heading[2].replace(/\\s*\\([^)]*\\)\\s*$/, '').trim();
+    const body = section.slice(section.indexOf('\\n') + 1).trim();
+    const key = normaliseScientificName(scientificName);
+    if (!key || !body) continue;
+    const previous = result.get(key);
+    result.set(key, previous ? previous + '\\n\\n---\\n\\n' + body : body);
+  }
+  return result;
+}
+const ORIGINAL_RESEARCH_BY_SPECIES = new Map<string, string>();
+for (const [key, value] of [...extractOriginalResearch(batch001Markdown), ...extractOriginalResearch(batch002Markdown)]) {
+  const previous = ORIGINAL_RESEARCH_BY_SPECIES.get(key);
+  ORIGINAL_RESEARCH_BY_SPECIES.set(key, previous ? previous + '\\n\\n---\\n\\n' + value : value);
+}
+
+// Enrich candidate records by stable ID and the matching original research.
+// Source URLs stay in the internal research data, not as public item links.
 export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATALOGUE_RESEARCH_CANDIDATES_BASE.map(candidate => ({
   ...candidate,
   ...(CATALOGUE_DETAILED_PROFILES[candidate.id] || {}),
+  ...(ORIGINAL_RESEARCH_BY_SPECIES.get(normaliseScientificName(candidate.scientificName))
+    ? { originalResearch: ORIGINAL_RESEARCH_BY_SPECIES.get(normaliseScientificName(candidate.scientificName)) }
+    : {}),
 }));
