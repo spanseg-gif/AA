@@ -971,4 +971,149 @@ export const CATALOGUE_DETAILED_PROFILES: Record<string, CatalogueDetailedProfil
       "researchStatus": "Conservation-sensitive detailed draft. FishBase reports up to 15 cm SL and a 26–29 °C habitat temperature. The global IUCN assessment is Endangered (2019); a 2022 rediscovery paper adds ecological information but does not replace the official assessment. No reusable image was verified."
     }
   },
+  "ancistrus-temminckii": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ancistrus_temminckii_%28Mitaraka_Mountains%2C_French_Guiana%29.png?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Ancistrus_temminckii_(Mitaraka_Mountains,_French_Guiana).png",
+    "imageCredit": "Fréderic Melki",
+    "imageLicense": "CC0 1.0",
+    "imageStatus": "cleared",
+    "imageReviewedAt": "2026-12-20",
+    "imageNotes": "Commons page identifies a wild Ancistrus temminckii from a stream in the Mitaraka Mountains, French Guiana; CC0 1.0 confirmed. Original figure credits Fréderic Melki.",
+    "profile": {
+      "identification": "Temminck's bristlenose, Ancistrus temminckii, a small freshwater loricariid. The accepted scientific name is supported by FishBase and the Catalog of Fishes, but the common name is a descriptive trade label rather than a universally standard name. Do not confuse confirmed A. temminckii with the mass-traded Ancistrus cf. cirrhosus / Ancistrus sp. '3' complex.",
+      "origin": "Saramacca River basin in Suriname and Maroni River basin in French Guiana and Suriname.",
+      "habitat": "A wild specimen has been documented in a stream in the Mitaraka Mountains of French Guiana. Species-specific habitat and flow preferences remain sparsely documented.",
+      "aquariumRequirements": "Species-specific aquarium requirements are poorly documented. FishBase reports a maximum of 9.8 cm standard length, a temperature reference of 21–24 °C and hardness up to 25 dH, but does not provide a reliable complete pH or aquarium-footprint range. Use a mature, well-filtered, oxygenated freshwater aquarium with smooth surfaces, driftwood, caves and stable conditions. Do not simply copy every care parameter from the common bristlenose complex.",
+      "suitableTankmates": "No species-specific compatibility trials were located. If captive care is attempted, choose peaceful fish that tolerate the verified water conditions and do not compete aggressively for bottom refuges or food.",
+      "incompatibleSpecies": "Aggressive bottom-dwellers and tankmates that require substantially different water conditions. Avoid assuming that every common bristlenose community recommendation applies to this species.",
+      "commonProblems": "Misidentification with Ancistrus sp. '3', A. cf. cirrhosus and other trade bristlenoses; unverified captive provenance; and overconfident husbandry advice based on related species rather than A. temminckii itself.",
+      "communitySuitability": {
+        "verdict": "Conditional",
+        "reason": "Ancistrus are generally peaceful, but species-specific captive behaviour and water requirements are insufficiently documented for a firm community recommendation."
+      },
+      "reproduction": {
+        "breedingConditions": "A species-specific captive breeding protocol was not confirmed in the sources reviewed. Do not assume that cave-spawning details for common bristlenose forms have been demonstrated for A. temminckii.",
+        "eggsOrYoung": "Clutch size, incubation time and fry requirements remain unverified for this species.",
+        "parentalCare": "Species-specific parental-care details remain unverified."
+      },
+      "southAfricaStatus": "South African import, possession and invasive-species status has not been verified for this profile. Check current requirements before acquisition or import.",
+      "researchStatus": "Incremental detailed draft. FishBase supports distribution, maximum size and limited water references; Zenodo's Fishes of the Mitaraka Mountains provides a wild photograph and stream locality. Species-specific aquarium diet and breeding remain unresolved."
+    }
+  },
+  "andinoacara-pulcher": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Aequidens_pulcher.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Aequidens_pulcher.jpg",
+    "imageCredit": "Loïc Tremblay",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageStatus": "cleared",
+    "imageReviewedAt": "2026-12-20",
+    "imageNotes": "Commons file caption identifies Andinoacara pulcher under its former combination Aequidens pulcher; CC BY-SA 3.0 verified. Preserve attribution and ShareAlike.",
+    "profile": {
+      "identification": "Blue acara, Andinoacara pulcher, formerly widely known as Aequidens pulcher. A medium-sized freshwater cichlid with iridescent blue-green markings and a dark central blotch. Commercial electric-blue strains and mixed/hybrid stocks should not be assumed to represent wild-typical A. pulcher.",
+      "origin": "Native to Trinidad and Tobago and parts of Venezuela. Introduced populations occur elsewhere.",
+      "habitat": "An adaptable species occupying murky standing waters as well as clear flowing streams and rivers.",
+      "aquariumRequirements": "A mature, well-filtered aquarium with a base around 120 × 30 cm is cited as just sufficient for a pair; larger is preferable, especially for a community or a breeding pair. Provide soft sand, driftwood branches, floating plants for shade and stable biological filtration. It is an avid digger, so rooted plants may be uprooted. Seriously Fish reports 22–28 °C, pH 6.5–8.0 and 5–25 dGH.",
+      "suitableTankmates": "Medium-sized characins, suitable catfish and loricariids, Corydoras and relatively peaceful cichlids that are too large to be swallowed and can tolerate the same water conditions.",
+      "incompatibleSpecies": "Small fish that may be eaten, aggressive cichlids and delicate tankmates that cannot tolerate territorial behaviour during breeding. Avoid relying on rooted plants in the substrate.",
+      "commonProblems": "Breeding aggression, poor water quality, uprooted plants, and confusion between wild-typical blue acara and pale or electric-blue commercial strains. Some aquarium stocks may have hybrid ancestry or narrowed captive gene pools.",
+      "communitySuitability": {
+        "verdict": "Conditional",
+        "reason": "Generally peaceful for a cichlid of its size, but it becomes territorial when breeding and should only be combined with robust fish in a sufficiently large aquarium."
+      },
+      "reproduction": {
+        "breedingConditions": "A readily bred substrate-spawning cichlid. A group of six juveniles can be grown together to allow a compatible pair to form; remove other fish unless the aquarium is very large. Provide flat stones, broad leaves or a clean pit as spawning sites. Slightly soft, mildly acidic water around pH 6.5–7.0 and 25–28 °C is recommended for spawning.",
+        "eggsOrYoung": "The female lays rows of eggs on the selected surface and the male fertilises them. Up to about 200 eggs are reported. Eggs hatch in approximately 48–72 hours; fry become free-swimming after another roughly 72 hours.",
+        "parentalCare": "Both parents guard the clutch. The male defends the spawning site while the female tends the eggs; role-swapping may occur. Brood care can continue for about two weeks after free swimming."
+      },
+      "southAfricaStatus": "South African import, possession and invasive-species status has not been verified for this profile. Check current requirements before acquisition or import.",
+      "researchStatus": "Incremental detailed draft. Seriously Fish supports 15 cm SL, 120 × 30 cm pair footprint, water parameters, diet and detailed substrate-spawning behaviour. FishBase reports up to 16 cm TL and global IUCN Least Concern (2020); keep SL and TL separate."
+    }
+  },
+  "rineloricaria-eigenmanni": {
+    "imageUrl": "",
+    "imageSourceUrl": "",
+    "imageCredit": "Not assigned",
+    "imageLicense": "Not assigned — reuse licence not verified",
+    "imageStatus": "no_match_found",
+    "imageReviewedAt": "2026-12-20",
+    "imageNotes": "Image discovery returned Hemiloricaria eigenmanni retailer/AI-style images, but no verified original-source reuse licence. Keep image unassigned.",
+    "profile": {
+      "identification": "Common whiptail catfish, Rineloricaria eigenmanni. The black bars across the extended caudal peduncle continue right around the underside and the fins are barred; this combination helps distinguish it from other species sold as whiptail catfish. Older sources may use Hemiloricaria eigenmanni.",
+      "origin": "Colombia and Venezuela.",
+      "habitat": "Found among leaf litter over sandy substrates in both clearwater and sediment-rich whitewater habitats.",
+      "aquariumRequirements": "A largely inactive species that can be kept in a base around 90 × 30 cm. Provide sand, dried leaf litter, twisted branches, rounded stones and rock/wood caves or PVC spawning tubes. Avoid very bright lighting. Seriously Fish reports 24–29 °C, pH 6.0–7.4 and 2–15 dGH.",
+      "suitableTankmates": "Small characins, Apistogramma, Corydoras and other quiet loricariids, as well as peaceful community fish that will not outcompete it for food.",
+      "incompatibleSpecies": "Vigorous or aggressive fish that intimidate it or outcompete it at feeding time. Avoid sharp substrate and high-energy tankmates that disturb the bottom.",
+      "commonProblems": "Misidentification with other whiptail species, underfeeding due to competition, overly bright lighting and insufficient leaf litter or cave refuges.",
+      "communitySuitability": {
+        "verdict": "Yes",
+        "reason": "A peaceful whiptail suitable for calm communities with small characins, dwarf cichlids and other quiet bottom-dwellers, provided it can feed without competition."
+      },
+      "reproduction": {
+        "breedingConditions": "Cave spawner. Start with a group of six or more juveniles to allow a pair to form. Provide narrow PVC tubes or caves, soft slightly acidic water and a varied diet with greens and live/frozen foods.",
+        "eggsOrYoung": "The female deposits eggs inside a cleaned cave. Eggs hatch in about 4–5 days and fry become free-swimming roughly 2–3 days later. Fry need constant access to soft greens and small live foods and are sensitive to water quality.",
+        "parentalCare": "The male guards and fans the eggs; the female takes no further part after laying. The male can be removed after fry become free-swimming."
+      },
+      "southAfricaStatus": "South African import, possession and invasive-species status has not been verified for this profile. Check current requirements before acquisition or import.",
+      "researchStatus": "Incremental detailed draft. Seriously Fish reports 15 cm SL and 90 × 30 cm base, while FishBase reports 10.2 cm SL; the size discrepancy is preserved. The 2026 specialist profile supports identification, water values, group and breeding."
+    }
+  },
+  "rineloricaria-fallax": {
+    "imageUrl": "",
+    "imageSourceUrl": "",
+    "imageCredit": "Not assigned",
+    "imageLicense": "Not assigned — reuse licence not verified",
+    "imageStatus": "no_match_found",
+    "imageReviewedAt": "2026-12-20",
+    "imageNotes": "Only specialist database images and historical plates with unclear reuse rights were found. Keep image unassigned until original source and licence can be verified.",
+    "profile": {
+      "identification": "Whiptail catfish, Rineloricaria fallax, a slender freshwater loricariid with a long, tapering body and flattened head. Older sources may refer to it as Hemiloricaria fallax, but Rineloricaria is the currently accepted genus.",
+      "origin": "Upper Rupununi and Branco River basins in Guyana and Brazil.",
+      "habitat": "Shallow, flowing waters, almost always among leaf litter over sandy substrates.",
+      "aquariumRequirements": "A mature aquarium with a base around 90 × 30 cm. Provide a layer of fine sand, dried leaf litter, twisted branches, rounded stones and rock or wood caves or narrow PVC spawning tubes. It does not appreciate very bright lighting or high temperatures. Seriously Fish reports 15–25 °C, pH 5.8–7.8 and 1–25 dGH.",
+      "suitableTankmates": "Small characins, Apistogramma, Corydoras and other quiet loricariids or peaceful fish that do not outcompete it for food.",
+      "incompatibleSpecies": "Vigorous or aggressive fish that intimidate it or outcompete it at feeding time. Avoid warm-water tankmates that require temperatures above its preferred range.",
+      "commonProblems": "Being outcompeted for food, keeping it too warm, insufficient leaf litter and hiding places, and confusing it with other whiptails sold under the same common name.",
+      "communitySuitability": {
+        "verdict": "Yes",
+        "reason": "Very peaceful and suitable for calm freshwater communities, provided tankmates do not outcompete it and temperatures remain relatively cool."
+      },
+      "reproduction": {
+        "breedingConditions": "Cave spawner. Start with six or more juveniles to allow a pair to form. Provide narrow PVC spawning tubes or caves, soft slightly acidic water and a varied diet including greens and live/frozen foods.",
+        "eggsOrYoung": "The female deposits eggs in the cave. Eggs hatch in about 4–5 days; fry become free-swimming another 2–3 days later. Fry need constant access to soft greens and small live foods.",
+        "parentalCare": "The male guards and fans the eggs; the female leaves after spawning. The male can be removed once fry are free-swimming."
+      },
+      "southAfricaStatus": "South African import, possession and invasive-species status has not been verified for this profile. Check current requirements before acquisition or import.",
+      "researchStatus": "Incremental detailed draft. Seriously Fish supports 15.5 cm SL, 90 × 30 cm base, 15–25 °C and detailed breeding. The species is sensitive to high temperatures; no image with verified reuse rights was found."
+    }
+  },
+  "rineloricaria-lanceolata": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rineloricaria_lanceolata_01.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Rineloricaria_lanceolata_01.jpg",
+    "imageCredit": "5snake5",
+    "imageLicense": "CC0 1.0",
+    "imageStatus": "cleared",
+    "imageReviewedAt": "2026-12-20",
+    "imageNotes": "Commons file identifies Rineloricaria lanceolata in an aquarium; creator's CC0 1.0 dedication verified.",
+    "profile": {
+      "identification": "Lanceolate whiptail catfish, also known as chocolate-coloured catfish. A slender, peaceful loricariid with a long tapering tail. Colouration is highly variable, and it may be confused with other Rineloricaria species sold as whiptails.",
+      "origin": "Upper Amazon basin in Peru and Brazil.",
+      "habitat": "Found among leaf litter over sandy substrates in clearwater and sediment-rich whitewater habitats.",
+      "aquariumRequirements": "Use a mature freshwater aquarium at least around 80 cm long, with fine sand, leaf litter, driftwood roots, branches, caves and subdued lighting. It is peaceful and should be kept with other calm fish. FishBase reports 25–28 °C, pH 6.0–8.0 and 5–19 dGH; Seriously Fish reports 9.5 cm SL, while FishBase reports 12.3 cm total length, so measurement labels must remain distinct.",
+      "suitableTankmates": "Small characins, Apistogramma, Corydoras and other quiet loricariids. It can be kept in most peaceful communities if food reaches the bottom.",
+      "incompatibleSpecies": "Vigorous or aggressive tankmates that outcompete it for food or make it retreat. Avoid sharp gravel and boisterous bottom-dwellers.",
+      "commonProblems": "Being outcompeted at feeding time, confusion with similar whiptails, inadequate caves and bright lighting. Its peaceful nature can make it seem inactive or shy in unsuitable company.",
+      "communitySuitability": {
+        "verdict": "Yes",
+        "reason": "One of the more peaceful whiptails and suitable for most calm freshwater communities, provided it is not outcompeted for food."
+      },
+      "reproduction": {
+        "breedingConditions": "Cave spawner. Provide a narrow pipe or cave around 5–7 cm diameter and a mature aquarium. The male cleans the cave before spawning.",
+        "eggsOrYoung": "The female deposits eggs inside the cave. The eggs hatch after about 4–5 days; exact clutch size varies and was not fixed in the sources reviewed.",
+        "parentalCare": "The male guards and fans the eggs until hatching. Remove or protect eggs/fry if adults or tankmates are likely to eat them."
+      },
+      "southAfricaStatus": "South African import, possession and invasive-species status has not been verified for this profile. Check current requirements before acquisition or import.",
+      "researchStatus": "Incremental detailed draft. Seriously Fish and FishBase support range, habitat, care and breeding. Size values differ by measurement: FishBase 12.3 cm TL versus Seriously Fish 9.5 cm SL. Commons image is rights-cleared under CC0 1.0."
+    }
+  },
 };
