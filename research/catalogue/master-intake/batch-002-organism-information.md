@@ -26,7 +26,7 @@
 - **Incompatible species:** Large predators, aggressive fish, fin-nippers or species with conflicting water/space needs; assess individual pairings.
 - **Common problems:** Stress from unsuitable water quality, inadequate group/space, diet mismatch, aggression or breeding-related territorial behaviour; species-specific health risks require further source review.
 
-,## 02. Unidentified Hypancistrus pleco — *Hypancistrus sp.*
+## 02. Unidentified Hypancistrus pleco — *Hypancistrus sp.*
 
 - **Record status:** Identity hold — genus-only trade label; L-number/specimen evidence missing
 - **Water type:** Freshwater
@@ -46,7 +46,7 @@
 - **Incompatible species:** Do not combine with unsuitable small prey, aggressive competitors or species requiring incompatible conditions; identity/conservation/welfare hold applies where stated.
 - **Common problems:** Misidentification, inappropriate adult housing or conservation/sourcing risk.
 
-,## 03. Ember Tetra — *Hyphessobrycon amandae*
+## 03. Ember Tetra — *Hyphessobrycon amandae*
 
 - **Record status:** Existing candidate reused and enriched
 - **Water type:** Freshwater
@@ -66,7 +66,7 @@
 - **Incompatible species:** Large predators, aggressive fish, fin-nippers or species with conflicting water/space needs; assess individual pairings.
 - **Common problems:** Stress from unsuitable water quality, inadequate group/space, diet mismatch, aggression or breeding-related territorial behaviour; species-specific health risks require further source review.
 
-,## 04. Rosy Tetra — *Hyphessobrycon bentosi*
+## 04. Rosy Tetra — *Hyphessobrycon bentosi*
 
 - **Record status:** New candidate; distinguish from H. rosaceus using diagnostic markings
 - **Water type:** Freshwater
@@ -86,7 +86,7 @@
 - **Incompatible species:** Large predators, aggressive fish, fin-nippers or species with conflicting water/space needs; assess individual pairings.
 - **Common problems:** Stress from unsuitable water quality, inadequate group/space, diet mismatch, aggression or breeding-related territorial behaviour; species-specific health risks require further source review.
 
-,## 05. Black Neon Tetra — *Hyphessobrycon herbertaxelrodi*
+## 05. Black Neon Tetra — *Hyphessobrycon herbertaxelrodi*
 
 - **Record status:** New candidate
 - **Water type:** Freshwater
@@ -106,7 +106,7 @@
 - **Incompatible species:** Large predators, aggressive fish, fin-nippers or species with conflicting water/space needs; assess individual pairings.
 - **Common problems:** Stress from unsuitable water quality, inadequate group/space, diet mismatch, aggression or breeding-related territorial behaviour; species-specific health risks require further source review.
 
-,## 06. Fire Eel — *Mastacembelus erythrotaenia*
+## 06. Fire Eel — *Mastacembelus erythrotaenia*
 
 - **Record status:** Welfare hold — may approach 100 cm; not an ordinary home-aquarium species
 - **Water type:** Freshwater
@@ -126,7 +126,7 @@
 - **Incompatible species:** Do not combine with unsuitable small prey, aggressive competitors or species requiring incompatible conditions; identity/conservation/welfare hold applies where stated.
 - **Common problems:** Misidentification, inappropriate adult housing or conservation/sourcing risk.
 
-,## 07. Dwarf Neon Rainbowfish — *Melanotaenia praecox*
+## 07. Dwarf Neon Rainbowfish — *Melanotaenia praecox*
 
 - **Record status:** New candidate
 - **Water type:** Freshwater
@@ -146,7 +146,7 @@
 - **Incompatible species:** Large predators, aggressive fish, fin-nippers or species with conflicting water/space needs; assess individual pairings.
 - **Common problems:** Stress from unsuitable water quality, inadequate group/space, diet mismatch, aggression or breeding-related territorial behaviour; species-specific health risks require further source review.
 
-,## 08. Silver Moony — *Monodactylus argenteus*
+## 08. Silver Moony — *Monodactylus argenteus*
 
 - **Record status:** Needs review — euryhaline coastal fish; salinity changes with life stage
 - **Water type:** Brackish / Marine transition
@@ -166,7 +166,7 @@
 - **Incompatible species:** Large predators, aggressive fish, fin-nippers or species with conflicting water/space needs; assess individual pairings.
 - **Common problems:** Stress from unsuitable water quality, inadequate group/space, diet mismatch, aggression or breeding-related territorial behaviour; species-specific health risks require further source review.
 
-,## 09. Black-barred Myleus — *Myloplus schomburgkii*
+## 09. Black-barred Myleus — *Myloplus schomburgkii*
 
 - **Record status:** Accepted combination; supplier Myleus schomburgkii retained as alias
 - **Water type:** Freshwater
@@ -186,7 +186,7 @@
 - **Incompatible species:** Large predators, aggressive fish, fin-nippers or species with conflicting water/space needs; assess individual pairings.
 - **Common problems:** Stress from unsuitable water quality, inadequate group/space, diet mismatch, aggression or breeding-related territorial behaviour; species-specific health risks require further source review.
 
-,## 10. Cardinal Tetra — *Paracheirodon axelrodi*
+## 10. Cardinal Tetra — *Paracheirodon axelrodi*
 
 - **Record status:** New candidate
 - **Water type:** Freshwater
@@ -206,7 +206,7 @@
 - **Incompatible species:** Large predators, aggressive fish, fin-nippers or species with conflicting water/space needs; assess individual pairings.
 - **Common problems:** Stress from unsuitable water quality, inadequate group/space, diet mismatch, aggression or breeding-related territorial behaviour; species-specific health risks require further source review.
 
-,## 11. Neon Tetra — *Paracheirodon innesi*
+## 11. Neon Tetra — *Paracheirodon innesi*
 
 - **Record status:** New candidate
 - **Water type:** Freshwater
@@ -226,7 +226,7 @@
 - **Incompatible species:** Large predators, aggressive fish, fin-nippers or species with conflicting water/space needs; assess individual pairings.
 - **Common problems:** Stress from unsuitable water quality, inadequate group/space, diet mismatch, aggression or breeding-related territorial behaviour; species-specific health risks require further source review.
 
-,## 12. Congo Tetra — *Phenacogrammus interruptus*
+## 12. Congo Tetra — *Phenacogrammus interruptus*
 
 - **Record status:** Existing candidate reused; albino form is not a separate species
 - **Water type:** Freshwater
@@ -246,7 +246,7 @@
 - **Incompatible species:** Large predators, aggressive fish, fin-nippers or species with conflicting water/space needs; assess individual pairings.
 - **Common problems:** Stress from unsuitable water quality, inadequate group/space, diet mismatch, aggression or breeding-related territorial behaviour; species-specific health risks require further source review.
 
-,## 13. Redtail Catfish — *Phractocephalus hemioliopterus*
+## 13. Redtail Catfish — *Phractocephalus hemioliopterus*
 
 - **Record status:** Welfare hold — may exceed 1 m; specialist/public-aquarium scale
 - **Water type:** Freshwater
@@ -266,7 +266,7 @@
 - **Incompatible species:** Do not combine with unsuitable small prey, aggressive competitors or species requiring incompatible conditions; identity/conservation/welfare hold applies where stated.
 - **Common problems:** Misidentification, inappropriate adult housing or conservation/sourcing risk.
 
-,## 14. Sailfin Molly — *Poecilia latipinna*
+## 14. Sailfin Molly — *Poecilia latipinna*
 
 - **Record status:** New candidate
 - **Water type:** Freshwater / Brackish
@@ -286,7 +286,7 @@
 - **Incompatible species:** Large predators, aggressive fish, fin-nippers or species with conflicting water/space needs; assess individual pairings.
 - **Common problems:** Stress from unsuitable water quality, inadequate group/space, diet mismatch, aggression or breeding-related territorial behaviour; species-specific health risks require further source review.
 
-,## 15. Guppy — *Poecilia reticulata*
+## 15. Guppy — *Poecilia reticulata*
 
 - **Record status:** Existing candidate reused; preserve wild/locality forms separately from commercial hybrids
 - **Water type:** Freshwater / Brackish tolerance
@@ -306,7 +306,7 @@
 - **Incompatible species:** Large predators, aggressive fish, fin-nippers or species with conflicting water/space needs; assess individual pairings.
 - **Common problems:** Stress from unsuitable water quality, inadequate group/space, diet mismatch, aggression or breeding-related territorial behaviour; species-specific health risks require further source review.
 
-,## 16. Endlicheri Bichir — *Polypterus endlicheri*
+## 16. Endlicheri Bichir — *Polypterus endlicheri*
 
 - **Record status:** Welfare hold — up to about 75 cm; requires exceptional adult footprint
 - **Water type:** Freshwater
@@ -326,7 +326,7 @@
 - **Incompatible species:** Do not combine with unsuitable small prey, aggressive competitors or species requiring incompatible conditions; identity/conservation/welfare hold applies where stated.
 - **Common problems:** Misidentification, inappropriate adult housing or conservation/sourcing risk.
 
-,## 17. Senegal Bichir — *Polypterus senegalus*
+## 17. Senegal Bichir — *Polypterus senegalus*
 
 - **Record status:** New candidate; air-breathing predator
 - **Water type:** Freshwater
@@ -346,7 +346,7 @@
 - **Incompatible species:** Large predators, aggressive fish, fin-nippers or species with conflicting water/space needs; assess individual pairings.
 - **Common problems:** Stress from unsuitable water quality, inadequate group/space, diet mismatch, aggression or breeding-related territorial behaviour; species-specific health risks require further source review.
 
-,## 18. Tiger Shovelnose Catfish — *Pseudoplatystoma fasciatum*
+## 18. Tiger Shovelnose Catfish — *Pseudoplatystoma fasciatum*
 
 - **Record status:** Welfare hold — may approach 100 cm; not for home aquaria
 - **Water type:** Freshwater
@@ -366,7 +366,7 @@
 - **Incompatible species:** Do not combine with unsuitable small prey, aggressive competitors or species requiring incompatible conditions; identity/conservation/welfare hold applies where stated.
 - **Common problems:** Misidentification, inappropriate adult housing or conservation/sourcing risk.
 
-,## 19. Freshwater Angelfish — *Pterophyllum scalare*
+## 19. Freshwater Angelfish — *Pterophyllum scalare*
 
 - **Record status:** New candidate
 - **Water type:** Freshwater
@@ -386,7 +386,7 @@
 - **Incompatible species:** Large predators, aggressive fish, fin-nippers or species with conflicting water/space needs; assess individual pairings.
 - **Common problems:** Stress from unsuitable water quality, inadequate group/space, diet mismatch, aggression or breeding-related territorial behaviour; species-specific health risks require further source review.
 
-,## 20. Rosy Barb — *Pethia conchonius*
+## 20. Rosy Barb — *Pethia conchonius*
 
 - **Record status:** Existing canonical record reused; Puntius conchonius retained as synonym
 - **Water type:** Freshwater
@@ -406,7 +406,7 @@
 - **Incompatible species:** Large predators, aggressive fish, fin-nippers or species with conflicting water/space needs; assess individual pairings.
 - **Common problems:** Stress from unsuitable water quality, inadequate group/space, diet mismatch, aggression or breeding-related territorial behaviour; species-specific health risks require further source review.
 
-,## 21. Denison Barb — *Sahyadria denisonii*
+## 21. Denison Barb — *Sahyadria denisonii*
 
 - **Record status:** Conservation hold — Endangered; sourcing/legal review required
 - **Water type:** Freshwater
@@ -426,7 +426,7 @@
 - **Incompatible species:** Do not combine with unsuitable small prey, aggressive competitors or species requiring incompatible conditions; identity/conservation/welfare hold applies where stated.
 - **Common problems:** Misidentification, inappropriate adult housing or conservation/sourcing risk.
 
-,## 22. Cherry Barb — *Pethia titteya*
+## 22. Cherry Barb — *Pethia titteya*
 
 - **Record status:** Existing canonical record reused; Puntius titteya retained as synonym
 - **Water type:** Freshwater
@@ -446,7 +446,7 @@
 - **Incompatible species:** Large predators, aggressive fish, fin-nippers or species with conflicting water/space needs; assess individual pairings.
 - **Common problems:** Stress from unsuitable water quality, inadequate group/space, diet mismatch, aggression or breeding-related territorial behaviour; species-specific health risks require further source review.
 
-,## 23. Eyespot Rasbora — *Brevibora dorsiocellata*
+## 23. Eyespot Rasbora — *Brevibora dorsiocellata*
 
 - **Record status:** New candidate; supplier Rasbora dorsiocellata retained as synonym
 - **Water type:** Freshwater
@@ -466,7 +466,7 @@
 - **Incompatible species:** Large predators, aggressive fish, fin-nippers or species with conflicting water/space needs; assess individual pairings.
 - **Common problems:** Stress from unsuitable water quality, inadequate group/space, diet mismatch, aggression or breeding-related territorial behaviour; species-specific health risks require further source review.
 
-,## 24. Scissortail Rasbora — *Rasbora trilineata*
+## 24. Scissortail Rasbora — *Rasbora trilineata*
 
 - **Record status:** Existing candidate reused/enriched
 - **Water type:** Freshwater
@@ -486,7 +486,7 @@
 - **Incompatible species:** Large predators, aggressive fish, fin-nippers or species with conflicting water/space needs; assess individual pairings.
 - **Common problems:** Stress from unsuitable water quality, inadequate group/space, diet mismatch, aggression or breeding-related territorial behaviour; species-specific health risks require further source review.
 
-,## 25. Royal Whiptail Catfish — *Sturisoma panamense*
+## 25. Royal Whiptail Catfish — *Sturisoma panamense*
 
 - **Record status:** Existing candidate reused/enriched
 - **Water type:** Freshwater
@@ -506,7 +506,7 @@
 - **Incompatible species:** Large predators, aggressive fish, fin-nippers or species with conflicting water/space needs; assess individual pairings.
 - **Common problems:** Stress from unsuitable water quality, inadequate group/space, diet mismatch, aggression or breeding-related territorial behaviour; species-specific health risks require further source review.
 
-,## 26. Harlequin Rasbora — *Trigonostigma heteromorpha*
+## 26. Harlequin Rasbora — *Trigonostigma heteromorpha*
 
 - **Record status:** New candidate; distinguish from T. espei and T. hengeli
 - **Water type:** Freshwater
@@ -526,7 +526,7 @@
 - **Incompatible species:** Large predators, aggressive fish, fin-nippers or species with conflicting water/space needs; assess individual pairings.
 - **Common problems:** Stress from unsuitable water quality, inadequate group/space, diet mismatch, aggression or breeding-related territorial behaviour; species-specific health risks require further source review.
 
-,## 27. Silver Cichlid — *Maskaheros argenteus*
+## 27. Silver Cichlid — *Maskaheros argenteus*
 
 - **Record status:** Accepted genus; supplier Vieja argentea retained as synonym
 - **Water type:** Freshwater
@@ -546,7 +546,7 @@
 - **Incompatible species:** Large predators, aggressive fish, fin-nippers or species with conflicting water/space needs; assess individual pairings.
 - **Common problems:** Stress from unsuitable water quality, inadequate group/space, diet mismatch, aggression or breeding-related territorial behaviour; species-specific health risks require further source review.
 
-,## 28. Platy — *Xiphophorus maculatus*
+## 28. Platy — *Xiphophorus maculatus*
 
 - **Record status:** New candidate; commercial strains may include hybrids
 - **Water type:** Freshwater
@@ -566,7 +566,7 @@
 - **Incompatible species:** Large predators, aggressive fish, fin-nippers or species with conflicting water/space needs; assess individual pairings.
 - **Common problems:** Stress from unsuitable water quality, inadequate group/space, diet mismatch, aggression or breeding-related territorial behaviour; species-specific health risks require further source review.
 
-,## 29. Adonis Pleco — *Acanthicus adonis*
+## 29. Adonis Pleco — *Acanthicus adonis*
 
 - **Record status:** Welfare hold — may reach ~100 cm; public-aquarium scale footprint
 - **Water type:** Freshwater
@@ -586,7 +586,7 @@
 - **Incompatible species:** Do not combine with unsuitable small prey, aggressive competitors or species requiring incompatible conditions; identity/conservation/welfare hold applies where stated.
 - **Common problems:** Misidentification, inappropriate adult housing or conservation/sourcing risk.
 
-,## 30. Horseface Loach — *Acantopsis dialuzona*
+## 30. Horseface Loach — *Acantopsis dialuzona*
 
 - **Record status:** Needs review — supplier Acantopsis choirorhynchos label may cover confused trade specimens
 - **Water type:** Freshwater
@@ -606,7 +606,7 @@
 - **Incompatible species:** Large predators, aggressive fish, fin-nippers or species with conflicting water/space needs; assess individual pairings.
 - **Common problems:** Stress from unsuitable water quality, inadequate group/space, diet mismatch, aggression or breeding-related territorial behaviour; species-specific health risks require further source review.
 
-,## 31. Spotted Raphael Catfish — *Agamyxis pectinifrons*
+## 31. Spotted Raphael Catfish — *Agamyxis pectinifrons*
 
 - **Record status:** New candidate
 - **Water type:** Freshwater
@@ -626,7 +626,7 @@
 - **Incompatible species:** Large predators, aggressive fish, fin-nippers or species with conflicting water/space needs; assess individual pairings.
 - **Common problems:** Stress from unsuitable water quality, inadequate group/space, diet mismatch, aggression or breeding-related territorial behaviour; species-specific health risks require further source review.
 
-,## 32. Yellow-tailed Congo Tetra — *Alestopetersius caudalis*
+## 32. Yellow-tailed Congo Tetra — *Alestopetersius caudalis*
 
 - **Record status:** New candidate
 - **Water type:** Freshwater
@@ -646,7 +646,7 @@
 - **Incompatible species:** Large predators, aggressive fish, fin-nippers or species with conflicting water/space needs; assess individual pairings.
 - **Common problems:** Stress from unsuitable water quality, inadequate group/space, diet mismatch, aggression or breeding-related territorial behaviour; species-specific health risks require further source review.
 
-,## 33. Lyons' Cichlid — *Amphilophus lyonsi*
+## 33. Lyons' Cichlid — *Amphilophus lyonsi*
 
 - **Record status:** Conservation hold — assessed Endangered (2019); verify current status and lawful sourcing
 - **Water type:** Freshwater
@@ -666,7 +666,7 @@
 - **Incompatible species:** Do not combine with unsuitable small prey, aggressive competitors or species requiring incompatible conditions; identity/conservation/welfare hold applies where stated.
 - **Common problems:** Misidentification, inappropriate adult housing or conservation/sourcing risk.
 
-,## 34. Temminck's Bristlenose — *Ancistrus temminckii*
+## 34. Temminck's Bristlenose — *Ancistrus temminckii*
 
 - **Record status:** New candidate; taxonomy/trade identification should be checked against current catalogues
 - **Water type:** Freshwater
@@ -686,7 +686,7 @@
 - **Incompatible species:** Large predators, aggressive fish, fin-nippers or species with conflicting water/space needs; assess individual pairings.
 - **Common problems:** Stress from unsuitable water quality, inadequate group/space, diet mismatch, aggression or breeding-related territorial behaviour; species-specific health risks require further source review.
 
-,## 35. Blue Acara — *Andinoacara pulcher*
+## 35. Blue Acara — *Andinoacara pulcher*
 
 - **Record status:** New candidate
 - **Water type:** Freshwater
@@ -706,7 +706,7 @@
 - **Incompatible species:** Large predators, aggressive fish, fin-nippers or species with conflicting water/space needs; assess individual pairings.
 - **Common problems:** Stress from unsuitable water quality, inadequate group/space, diet mismatch, aggression or breeding-related territorial behaviour; species-specific health risks require further source review.
 
-,## 36. African Butterfly Cichlid — *Anomalochromis thomasi*
+## 36. African Butterfly Cichlid — *Anomalochromis thomasi*
 
 - **Record status:** New candidate
 - **Water type:** Freshwater
@@ -726,7 +726,7 @@
 - **Incompatible species:** Large predators, aggressive fish, fin-nippers or species with conflicting water/space needs; assess individual pairings.
 - **Common problems:** Stress from unsuitable water quality, inadequate group/space, diet mismatch, aggression or breeding-related territorial behaviour; species-specific health risks require further source review.
 
-,## 37. Dawn Tetra — *Aphyocharax nattereri*
+## 37. Dawn Tetra — *Aphyocharax nattereri*
 
 - **Record status:** Accepted name mapping from supplier Aphyocharax paraguayensis; verify taxonomy
 - **Water type:** Freshwater
@@ -746,7 +746,7 @@
 - **Incompatible species:** Large predators, aggressive fish, fin-nippers or species with conflicting water/space needs; assess individual pairings.
 - **Common problems:** Stress from unsuitable water quality, inadequate group/space, diet mismatch, aggression or breeding-related territorial behaviour; species-specific health risks require further source review.
 
-,## 38. Bloodfin Tetra — *Aphyocharax rathbuni*
+## 38. Bloodfin Tetra — *Aphyocharax rathbuni*
 
 - **Record status:** New candidate
 - **Water type:** Freshwater
@@ -766,7 +766,7 @@
 - **Incompatible species:** Large predators, aggressive fish, fin-nippers or species with conflicting water/space needs; assess individual pairings.
 - **Common problems:** Stress from unsuitable water quality, inadequate group/space, diet mismatch, aggression or breeding-related territorial behaviour; species-specific health risks require further source review.
 
-,## 39. Gardner's Killifish — *Fundulopanchax gardneri*
+## 39. Gardner's Killifish — *Fundulopanchax gardneri*
 
 - **Record status:** Existing candidate reused; Aphyosemion gardneri retained as former combination
 - **Water type:** Freshwater
@@ -786,7 +786,7 @@
 - **Incompatible species:** Large predators, aggressive fish, fin-nippers or species with conflicting water/space needs; assess individual pairings.
 - **Common problems:** Stress from unsuitable water quality, inadequate group/space, diet mismatch, aggression or breeding-related territorial behaviour; species-specific health risks require further source review.
 
-,## 40. Agassiz's Dwarf Cichlid — *Apistogramma agassizii*
+## 40. Agassiz's Dwarf Cichlid — *Apistogramma agassizii*
 
 - **Record status:** Existing canonical record reused; three supplier duplicates merged
 - **Water type:** Freshwater
@@ -806,7 +806,7 @@
 - **Incompatible species:** Large predators, aggressive fish, fin-nippers or species with conflicting water/space needs; assess individual pairings.
 - **Common problems:** Stress from unsuitable water quality, inadequate group/space, diet mismatch, aggression or breeding-related territorial behaviour; species-specific health risks require further source review.
 
-,## 41. Umbrella Dwarf Cichlid — *Apistogramma borellii*
+## 41. Umbrella Dwarf Cichlid — *Apistogramma borellii*
 
 - **Record status:** Existing candidate reused
 - **Water type:** Freshwater
@@ -826,7 +826,7 @@
 - **Incompatible species:** Large predators, aggressive fish, fin-nippers or species with conflicting water/space needs; assess individual pairings.
 - **Common problems:** Stress from unsuitable water quality, inadequate group/space, diet mismatch, aggression or breeding-related territorial behaviour; species-specific health risks require further source review.
 
-,## 42. Cockatoo Dwarf Cichlid — *Apistogramma cacatuoides*
+## 42. Cockatoo Dwarf Cichlid — *Apistogramma cacatuoides*
 
 - **Record status:** Existing candidate reused
 - **Water type:** Freshwater
@@ -846,7 +846,7 @@
 - **Incompatible species:** Large predators, aggressive fish, fin-nippers or species with conflicting water/space needs; assess individual pairings.
 - **Common problems:** Stress from unsuitable water quality, inadequate group/space, diet mismatch, aggression or breeding-related territorial behaviour; species-specific health risks require further source review.
 
-,## 43. Unverified 'Apistogramma nannacara' trade label — *Apistogramma nannacara*
+## 43. Unverified 'Apistogramma nannacara' trade label — *Apistogramma nannacara*
 
 - **Record status:** Identity hold — no accepted species-level taxon confirmed under this exact combination
 - **Water type:** Freshwater label unresolved
@@ -866,7 +866,7 @@
 - **Incompatible species:** Do not combine with unsuitable small prey, aggressive competitors or species requiring incompatible conditions; identity/conservation/welfare hold applies where stated.
 - **Common problems:** Misidentification, inappropriate adult housing or conservation/sourcing risk.
 
-,## 44. Blue Panda Dwarf Cichlid — *Apistogramma panduro*
+## 44. Blue Panda Dwarf Cichlid — *Apistogramma panduro*
 
 - **Record status:** Accepted name; trade label A. sp. 'pandurini' retained as alias
 - **Water type:** Freshwater
@@ -886,7 +886,7 @@
 - **Incompatible species:** Large predators, aggressive fish, fin-nippers or species with conflicting water/space needs; assess individual pairings.
 - **Common problems:** Stress from unsuitable water quality, inadequate group/space, diet mismatch, aggression or breeding-related territorial behaviour; species-specific health risks require further source review.
 
-,## 45. Unverified Viejita trade fish — *Apistogramma viejita*
+## 45. Unverified Viejita trade fish — *Apistogramma viejita*
 
 - **Record status:** Identity hold — trade fish commonly mislabelled as A. macmasteri; diagnostic confirmation needed
 - **Water type:** Freshwater label unresolved
@@ -906,7 +906,7 @@
 - **Incompatible species:** Do not combine with unsuitable small prey, aggressive competitors or species requiring incompatible conditions; identity/conservation/welfare hold applies where stated.
 - **Common problems:** Misidentification, inappropriate adult housing or conservation/sourcing risk.
 
-,## 46. Norman's Lampeye — *Poropanchax normani*
+## 46. Norman's Lampeye — *Poropanchax normani*
 
 - **Record status:** Accepted genus; Aplocheilichthys normani retained as former combination
 - **Water type:** Freshwater
@@ -926,7 +926,7 @@
 - **Incompatible species:** Large predators, aggressive fish, fin-nippers or species with conflicting water/space needs; assess individual pairings.
 - **Common problems:** Stress from unsuitable water quality, inadequate group/space, diet mismatch, aggression or breeding-related territorial behaviour; species-specific health risks require further source review.
 
-,## 47. Blue Panchax — *Aplocheilus panchax*
+## 47. Blue Panchax — *Aplocheilus panchax*
 
 - **Record status:** Supplier spelling phanchax corrected to panchax
 - **Water type:** Freshwater
@@ -946,7 +946,7 @@
 - **Incompatible species:** Large predators, aggressive fish, fin-nippers or species with conflicting water/space needs; assess individual pairings.
 - **Common problems:** Stress from unsuitable water quality, inadequate group/space, diet mismatch, aggression or breeding-related territorial behaviour; species-specific health risks require further source review.
 
-,## 48. Jack Dempsey — *Rocio octofasciata*
+## 48. Jack Dempsey — *Rocio octofasciata*
 
 - **Record status:** Accepted genus; Archocentrus octofasciatus retained as historical combination
 - **Water type:** Freshwater
@@ -966,7 +966,7 @@
 - **Incompatible species:** Do not combine with unsuitable small prey, aggressive competitors or species requiring incompatible conditions; identity/conservation/welfare hold applies where stated.
 - **Common problems:** Stress from unsuitable water quality, inadequate group/space, diet mismatch, aggression or breeding-related territorial behaviour; species-specific health risks require further source review.
 
-,## 49. Malawi Hawk Cichlid — *Aristochromis christyi*
+## 49. Malawi Hawk Cichlid — *Aristochromis christyi*
 
 - **Record status:** Needs review — large piscivore, ~30 cm SL; not a community fish
 - **Water type:** Freshwater
@@ -986,7 +986,7 @@
 - **Incompatible species:** Do not combine with unsuitable small prey, aggressive competitors or species requiring incompatible conditions; identity/conservation/welfare hold applies where stated.
 - **Common problems:** Stress from unsuitable water quality, inadequate group/space, diet mismatch, aggression or breeding-related territorial behaviour; species-specific health risks require further source review.
 
-,## 50. Unidentified Astyanax / Mexican tetra complex — *Astyanax fasciatus*
+## 50. Unidentified Astyanax / Mexican tetra complex — *Astyanax fasciatus*
 
 - **Record status:** Identity hold — broad species complex and historical misidentifications; trade specimen unresolved
 - **Water type:** Freshwater label unresolved
