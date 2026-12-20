@@ -817,3 +817,28 @@
   margin: .35rem 0;
   line-height: 1.5;
 }
+
+
+/* Individual organism profile views: compact directory cards, focused single-entry detail. */
+.organism-directory-card { position: relative; }
+.organism-card-open {
+  display: inline-flex; align-items: center; gap: 6px; margin: 0 0 12px;
+  padding: 7px 10px; border: 1px solid var(--line, #d7e1e8); border-radius: 9px;
+  background: var(--surface, #fff); color: var(--ink, #173044); font: inherit;
+  font-size: .82rem; font-weight: 650; cursor: pointer;
+}
+.organism-card-open:hover { border-color: var(--accent, #398b87); }
+.organism-requirements { margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--line, #d7e1e8); }
+.organism-requirements h4 { margin: 0 0 7px; font-size: 1.05rem; }
+.organism-requirements > p { margin: 0 0 14px; color: var(--muted, #647783); font-size: .9rem; line-height: 1.5; }
+.organism-requirement-list { display: grid; gap: 9px; }
+.organism-requirement-row {
+  display: grid; grid-template-columns: minmax(150px, .8fr) minmax(0, 1.5fr);
+  gap: 12px; padding: 11px 12px; border: 1px solid var(--line, #d7e1e8);
+  border-radius: 10px; background: var(--surface, #fff);
+}
+.organism-requirement-row strong { font-size: .88rem; }
+.organism-requirement-row span { font-size: .9rem; line-height: 1.5; overflow-wrap: anywhere; }
+@media (max-width: 640px) {
+  .organism-requirement-row { grid-template-columns: 1fr; gap: 4px; padding: 10px; }
+}
