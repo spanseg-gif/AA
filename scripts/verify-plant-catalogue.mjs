@@ -165,7 +165,7 @@ const report = {
     deltaRecordsWithImages: withImages.length - baseline.recordsWithImages,
     deltaRecordsWithoutImages: withoutImages.length - baseline.recordsWithoutImages,
   } : null,
-  baselineInitialized: !baseline,
+  baselineInitialized: !baseline,\n  baselineType: baseline?.baselineSourceCommit ? 'initial source snapshot (not a verified prior live deployment)' : 'previous successful deployment inventory',
   failures,
   status: failures.length ? 'FAILED' : 'PASSED',
 };
