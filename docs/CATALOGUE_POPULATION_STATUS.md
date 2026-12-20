@@ -116,3 +116,8 @@ Batch 3 has 15/20 image sources with documented reuse terms; seven entries remai
 
 
 Two additional CC0 field photographs (Crinum campanulatum and Berula repanda) have been added from iNaturalist observations. Three older plant names in batch 3 were also reconciled to current Kew POWO accepted names, with former names retained as searchable aliases: Monochoria africana → Pontederia africana; Schoenoplectus articulatus → Schoenoplectiella articulata; Pycreus nitidus → Cyperus nitidus.
+
+
+## Addendum — 20 December 2026 plant image batch 4 (Batch 60)
+
+Five additional existing plant records now have species-matched Commons image URLs with creator attribution and reuse terms recorded: Giant Salvinia, Feathered Mosquito Fern, Water Hyacinth, European Frogbit and Purple-fringed Riccia. The two invasive-risk species remain under their existing legal/biosecurity holds; these images are identification references only. No image was substituted for the five still-unresolved Batch 3 native/wetland taxa. This is image coverage only, not completed care profiles, aquarium suitability or South African legal clearance. The source record is `research/catalogue/plant-image-verification-batch-60.md`. The live Plants directory has not yet been verified for this commit.
