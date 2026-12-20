@@ -86,7 +86,16 @@ For each new original register or historical discussion:
 
 ## 20 December 2026 — register and implementation follow-up
 
-- The controlling requirements document is `docs/MASTER_REGISTER.md`, now version 2.1. The original `MASTER_CHANGE_REGISTER_v1.20.md` remains preserved as a historical source and is not the current controlling register.
+- The controlling requirements document is `docs/MASTER_REGISTER.md`, now version 2.2. The original `MASTER_CHANGE_REGISTER_v1.20.md` remains preserved as a historical source and is not the current controlling register.
 - Batch 001 received the concise reproduction and care/compatibility fields for all 20 records. Research candidates, identity holds and completed profiles remain separate.
-- The Batch 001 fish-directory visibility defect is recorded as DEF-020. The code fix is in GitHub `main`; build and GitHub Pages deployment passed for commit `ce6a0d2aade4319cc355a07415f37a1b4955f3ca`. Manual browser/mobile retest is still required before closing the defect.
+- The Batch 001 fish-directory visibility defect is recorded as DEF-020. A later source-path inspection found that the declared `BATCH_001_FISH_SECTIONS` mapping is unused by the fish-directory rendering path. The separate Research Library display does not resolve the defect. The previous fix claim is withdrawn; DEF-020 remains OPEN. Build/deployment success for `ce6a0d2` proves deployment only, not directory visibility.
 - The current homepage primary selections remain Fresh Water, Marine Water, Brackish Water, Chemistry and Food.
+
+
+## 20 December 2026 — correction after source-path verification
+
+- Master Register advanced to v2.2 to correct the Batch 001 visibility status and align supporting records.
+- The mapping constant for Batch 001 fish exists in `src/App.tsx`, but the fish-directory UI does not consume it. The records are accessible in the separate Research Library component only.
+- DEF-020 is OPEN. A real browse-path integration and manual mobile/desktop retest are required.
+- Current homepage primary selections were verified directly in `src/App.tsx`: Fresh Water, Marine Water, Brackish Water, Chemistry and Food.
+- Commit `a140f70364e986b8658d947f7969a9af5efb975e` has a successful build; its deployment was in progress when checked.
