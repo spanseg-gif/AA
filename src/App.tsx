@@ -352,6 +352,7 @@ function App() {
   const [selectedCategory, setSelectedCategory] = useState<string | null>(null);
   const [selectedSubcategory, setSelectedSubcategory] = useState<string | null>(null);
   const [selectedGroup, setSelectedGroup] = useState<string | null>(null);
+  const [selectedOrganism, setSelectedOrganism] = useState<{ kind: 'catalogue' | 'plant'; id: string } | null>(null);
   const [compatibilitySpecies, setCompatibilitySpecies] = useState(['', '']);
   const [compatibilityMessage, setCompatibilityMessage] = useState('');
   const [compatibilityCandidate, setCompatibilityCandidate] = useState('');
@@ -387,6 +388,7 @@ function App() {
     setSelectedCategory(null);
     setSelectedSubcategory(null);
     setSelectedGroup(null);
+    setSelectedOrganism(null);
     setCompatibilitySpecies(['', '']);
     setCompatibilityMessage('');
     setSearch('');
@@ -637,8 +639,9 @@ function App() {
                   ) : (
                     <>
                       <button className="back-button" onClick={() => { if (selectedGroup) setSelectedGroup(null); else setSelectedSubcategory(null); setDirectorySearch(''); }}><ArrowLeft size={15} /> {selectedGroup ? 'Back to Catfish groups' : `Back to ${currentCategory.label}`}</button>
-                      <div className="selection-title"><div><h2>{activeDirectoryGroup}</h2><p>{currentCategory.label} · {WATER_TYPE_LABELS[currentWaterType]}</p></div></div>
-                      <label className="directory-search" aria-label="Search species in this group"><Search size={17}/><input value={directorySearch} onChange={event => setDirectorySearch(event.target.value)} placeholder={`Search ${selectedSubcategory.toLowerCase()} by common or scientific name…`} /></label>
+                      <div className="selection-title"><div><h2>{selectedOrganism ? 'Individual profile' : activeDirectoryGroup}</h2><p>{currentCategory.label} · {WATER_TYPE_LABELS[currentWaterType]}</p></div></div>
+                      {!selectedOrganism && <label className="directory-search" aria-label="Search species in this group"><Search size={17}/><input value={directorySearch} onChange={event => setDirectorySearch(event.target.value)} placeholder={`Search ${selectedSubcategory.toLowerCase()} by common or scientific name…`} /></label>}
+                      {selectedOrganism && <button className="back-button" onClick={() => setSelectedOrganism(null)}><ArrowLeft size={15}/> Back to {activeDirectoryGroup}</button>}
                       {currentCategory.id === 'fish' && nestedGroups.length > 0 && !selectedGroup ? (
                         <div className="group-dashboard">
                           <div className="fish-directory-heading"><div><h3>Catfish groups</h3><p>Choose a separate catfish family or body-type directory. Each opens its own species list.</p></div><span>Catfish directory</span></div>
@@ -689,9 +692,10 @@ function App() {
                                   : record.mainCategory === 'Crustaceans';
                               const waterMatch = record.waterTypes.length === 0 || record.waterTypes.includes(currentWaterType);
                               const searchText = [record.commonName, record.scientificName || '', ...record.aliases].join(' ').toLowerCase();
-                              return record.domain === 'Organisms' && record.status !== 'legal-review' && categoryMatch && record.subcategory === activeDirectoryGroup && waterMatch && searchText.includes(directorySearch.toLowerCase());
+                              return record.domain === 'Organisms' && record.status !== 'legal-review' && categoryMatch && record.subcategory === activeDirectoryGroup && waterMatch && (!selectedOrganism || (selectedOrganism.kind === 'catalogue' && selectedOrganism.id === record.id)) && searchText.includes(directorySearch.toLowerCase());
                             }).map(record => (
-                              <article className="candidate-research-card" key={record.id}>
+                              <article className="candidate-research-card organism-directory-card" key={record.id}>
+                                {!selectedOrganism && <button className="organism-card-open" onClick={() => setSelectedOrganism({ kind: 'catalogue', id: record.id })} aria-label={`Open ${record.commonName} profile`}>Open individual profile <ChevronRight size={15}/></button>}
                                 <span className="candidate-status">{record.status === 'research-candidate' ? 'CATALOGUE ENTRY · UNDER REVIEW' : record.status === 'research-preview' ? 'RESEARCH PREVIEW · NOT A COMPLETED PROFILE' : record.status === 'legal-review' ? 'LEGAL / BIOSECURITY REVIEW' : record.status.toUpperCase()}</span>
                                 {record.kind === 'research-candidate' && <CandidateSpeciesPhoto candidate={record.sourceRecord as (typeof CATALOGUE_RESEARCH_CANDIDATES)[number]} />}
                                 <h3>{record.commonName}</h3>
@@ -699,7 +703,9 @@ function App() {
                                 <p>{record.summary}</p>
                                 {record.waterTypes.length === 0 && <small><b>Water type:</b> Not yet recorded. This entry remains listed for discovery; suitability for this aquarium type is not confirmed.</small>}
                                 {record.kind === 'research-candidate' && (record.sourceRecord as (typeof CATALOGUE_RESEARCH_CANDIDATES)[number]).researchNotes?.length ? <details className="fish-dossier-details"><summary>Research details</summary><ul>{(record.sourceRecord as (typeof CATALOGUE_RESEARCH_CANDIDATES)[number]).researchNotes!.map((note, index) => <li key={index}>{note}</li>)}</ul></details> : null}
-                                {record.kind === 'research-candidate' && (record.sourceRecord as (typeof CATALOGUE_RESEARCH_CANDIDATES)[number]).originalResearch && <details className="fish-dossier-details"><summary>Original supplied research</summary><div className="candidate-original-research">{displayOriginalResearch((record.sourceRecord as (typeof CATALOGUE_RESEARCH_CANDIDATES)[number]).originalResearch!)}</div></details>}
+                                {selectedOrganism?.kind === 'catalogue' && selectedOrganism.id === record.id && (() => { const source = record.sourceRecord as any; const profile = source?.profile; const noteItems: string[] = Array.isArray(source?.researchNotes) ? source.researchNotes : []; const requirements = [
+                                  ['Aquarium size and footprint', profile?.aquariumRequirements], ['Water parameters', profile?.waterParameters], ['Temperature', profile?.temperature], ['Substrate and layout', profile?.substrate], ['Filtration and flow', profile?.filtration], ['Lighting', profile?.lighting], ['Feeding requirements', profile?.feeding], ['Suitable tankmates', profile?.suitableTankmates], ['Incompatible species', profile?.incompatibleSpecies], ['Community suitability', profile?.communitySuitability ? `${profile.communitySuitability.verdict}: ${profile.communitySuitability.reason}` : undefined], ['Common problems', profile?.commonProblems], ['Breeding conditions', profile?.reproduction?.breedingConditions], ['Eggs or young', profile?.reproduction?.eggsOrYoung], ['Parental care', profile?.reproduction?.parentalCare], ['South African legal and sourcing status', profile?.southAfricaStatus]
+                                ]; return <section className="organism-requirements"><h4>Care requirements</h4><p>Information is shown as requirements, not raw research notes. Anything marked “Not yet verified” still needs species-specific research before it can be used as care advice.</p><div className="organism-requirement-list">{requirements.map(([label,value]) => <div className="organism-requirement-row" key={label}><strong>{label}</strong><span>{value || 'Not yet verified — no confirmed species-specific requirement recorded.'}</span></div>)}</div>{noteItems.length > 0 && <details className="fish-dossier-details"><summary>Supporting research notes</summary><ul>{noteItems.map((note,index)=><li key={index}>{note}</li>)}</ul></details>}{source?.originalResearch && <details className="fish-dossier-details"><summary>Original supplied research</summary><div className="candidate-original-research">{displayOriginalResearch(source.originalResearch)}</div></details>}</section>; })()}
                               </article>
                             ))}
                           </div>
@@ -730,14 +736,15 @@ function App() {
                          <div className="candidate-research-section">
                            <div className="fish-directory-heading"><div><h3>{activeDirectoryGroup}</h3><p>All entries not under an active legal or biosecurity hold are shown here, including incomplete research records. They are not automatically care recommendations.</p></div><span>{visiblePlantPreviewRecords.filter(plant => plant.subcategory === activeDirectoryGroup).length} entries</span></div>
                            <div className="candidate-research-grid">
-                             {visiblePlantPreviewRecords.filter(plant => plant.subcategory === activeDirectoryGroup && (plant.commonName + ' ' + plant.scientificName + ' ' + plant.aliases.join(' ')).toLowerCase().includes(directorySearch.toLowerCase())).map(plant => (
-                               <article className="candidate-research-card" key={plant.id}>
+                             {visiblePlantPreviewRecords.filter(plant => plant.subcategory === activeDirectoryGroup && (!selectedOrganism || (selectedOrganism.kind === 'plant' && selectedOrganism.id === plant.id)) && (plant.commonName + ' ' + plant.scientificName + ' ' + plant.aliases.join(' ')).toLowerCase().includes(directorySearch.toLowerCase())).map(plant => (
+                               <article className="candidate-research-card organism-directory-card" key={plant.id}>
+                                 {!selectedOrganism && <button className="organism-card-open" onClick={() => setSelectedOrganism({ kind: 'plant', id: plant.id })} aria-label={`Open ${plant.commonName} profile`}>Open individual profile <ChevronRight size={15}/></button>}
                                  <span className="candidate-status">RESEARCH PREVIEW · NOT A COMPLETED PROFILE</span>
                                  <h3>{plant.commonName}</h3><em>{plant.scientificName}</em>
                                  <p>{plant.summary}</p>
                                  <small><b>Growth form:</b> {plant.care.growthForm} · <b>Placement:</b> {plant.care.placement}</small>
                                  <small><b>Evidence:</b> {plant.evidenceLevel}. {plant.southAfricaRegulatoryReview}</small>
-                                 
+                                 {selectedOrganism?.kind === 'plant' && selectedOrganism.id === plant.id && <section className="organism-requirements"><h4>Plant care requirements</h4><p>These are the recorded care details for this plant. Unrecorded requirements are identified rather than guessed.</p><div className="organism-requirement-list">{[['Growth form',plant.care.growthForm],['Aquarium placement',plant.care.placement],['Growth rate',plant.care.growthRate],['Lighting',plant.care.lightDemand],['CO₂ requirement',plant.care.co2Demand],['Typical height',plant.care.typicalHeight],['Planting or attachment',plant.care.plantingOrAttachment],['Propagation',plant.care.propagation],['Care notes',plant.care.notes.join(' ')],['South African legal and sourcing status',plant.southAfricaRegulatoryReview]].map(([label,value])=><div className="organism-requirement-row" key={label}><strong>{label}</strong><span>{value || 'Not yet verified — no confirmed requirement recorded.'}</span></div>)}</div></section>}
                                </article>
                              ))}
                            </div>
