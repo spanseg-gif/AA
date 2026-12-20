@@ -391,4 +391,149 @@ export const CATALOGUE_DETAILED_PROFILES: Record<string, CatalogueDetailedProfil
       researchStatus: 'Incremental detailed draft. Species-level distribution and habitat are supported by specialist Tanganyika references; the Kitumba locality/trade label remains conditional and must not be conflated with “Cyprichromis sp. brilliant jumbo Kitumba” without supplier-level evidence.'
     }
   },
+  "paracyprichromis-nigripinnis": {
+    "imageUrl": "",
+    "imageSourceUrl": "",
+    "imageCredit": "Not assigned",
+    "imageLicense": "Not assigned — reuse licence not verified",
+    "imageStatus": "no_match_found",
+    "imageReviewedAt": "2026-12-20",
+    "imageNotes": "Specialist-site photographs were discovered, but no original-source reuse licence was verified. Keep image unassigned.",
+    "profile": {
+      "identification": "Blue neon cichlid, a deep-bodied Paracyprichromis with prominent eyes and iridescent blue lines in males. It is easily confused with P. brieni; P. nigripinnis generally has larger eyes and a deeper, stockier body. Several locality colour forms exist and should not be mixed casually because hybridisation is possible.",
+      "origin": "Endemic to Lake Tanganyika, East Africa. The type locality is Msambu; populations occur around the lake, although the boundaries of some nigripinnis-like forms remain debated.",
+      "habitat": "Deep rocky habitat, commonly below 25 m, with crevices and caves. Females feed in open water above rocky substrate while males hold positions under overhangs or inside caves.",
+      "aquariumRequirements": "Use a deep, stable Tanganyika aquarium with a base around 120 × 45 cm or larger for a small shoal. Keep a group of at least eight, with ten or more preferred by some specialist sources. Provide open swimming space above vertical rock faces, overhangs and caves; subdued lighting helps preserve colour. Typical water guidance is 24–27 °C, pH 7.5–9.0 and 8–25 dGH.",
+      "suitableTankmates": "Carefully selected peaceful Lake Tanganyika species that tolerate alkaline, mineral-rich water and do not dominate the open-water zone. Some peaceful bottom-dwellers may be suitable if the aquarium is large enough.",
+      "incompatibleSpecies": "Aggressive or boisterous cichlids, fast disruptive fish that prevent normal feeding, and tankmates that require soft acidic water. Do not mix distinct colour/locality forms when maintaining breeding-line identity.",
+      "commonProblems": "Loss of colour under bright lighting or with boisterous tankmates, stress from missing cave/overhang refuges, and aggression caused by too-small groups or cramped territories. Males may defend caves.",
+      "communitySuitability": {
+        "verdict": "Conditional",
+        "reason": "Can be maintained with carefully chosen Tanganyika tankmates, but it is a deep-water specialist requiring a large group, subdued lighting and rocky overhangs; it is not a general community fish."
+      },
+      "reproduction": {
+        "breedingConditions": "Maternal mouthbrooder. Provide a group with several females per male and large caves or vertical rock walls. Males establish territories beneath overhangs and display to passing females.",
+        "eggsOrYoung": "The female collects fertilised eggs into her mouth during spawning. Specialist accounts report around 5–25 eggs, with typical clutches smaller than the maximum.",
+        "parentalCare": "The female carries the brood for roughly 3–4 weeks, then releases free-swimming fry. Brood care ends after release."
+      },
+      "southAfricaStatus": "South African import, possession and invasive-species status has not been verified for this profile. Check current requirements before acquisition or import.",
+      "researchStatus": "Incremental detailed draft. Seriously Fish and Tanganyika.si support the habitat, group, aquarium and reproduction notes. No image with verified reuse rights was found in this batch."
+    }
+  },
+  "aulonocranus-dewindti": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Aulonocranus_dewindti_LT.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Aulonocranus_dewindti_LT.jpg",
+    "imageCredit": "Stephan Koblm",
+    "imageLicense": "CC BY 3.0",
+    "imageStatus": "cleared",
+    "imageReviewedAt": "2026-12-20",
+    "imageNotes": "Wikimedia Commons confirms the species identification and CC BY 3.0 licence; attribution required. The source image was originally hosted by FishBase.",
+    "profile": {
+      "identification": "Dewindti cichlid, a featherfin cichlid in the genus Aulonocranus. Do not confuse it with Aulonocara peacock cichlids; the accepted genus is Aulonocranus. It has delicate elongated fins and sensory pores on the head used to detect prey in sand.",
+      "origin": "Widespread in Lake Tanganyika, with additional records from the Rusizi and Lukuga rivers in East Africa.",
+      "habitat": "Semi-pelagic fish that forage over sandy bottoms, often in large schools. The species uses intermediate habitat with sand, scattered rocks and shells; it detects crustaceans and insect larvae in the substrate.",
+      "aquariumRequirements": "Provide a large, stable Tanganyika aquarium with a broad sandy area, scattered smooth rocks and shells, open swimming space and several refuges. Keep a social group rather than a single fish. Use hard, alkaline, mineral-rich water and avoid rapid chemistry changes. FishBase reports a natural temperature range around 24–26 °C; an aquarium source recommends approximately 24–27 °C and pH near 8.2. A single harmonised hardness range was not confirmed.",
+      "suitableTankmates": "Peaceful or moderately robust Lake Tanganyika species with compatible water chemistry and similar adult size. Leave open sandy foraging areas and provide enough space to reduce male harassment.",
+      "incompatibleSpecies": "Aggressive territorial fish, small delicate species likely to be bullied, and fish requiring soft acidic water. Avoid overcrowding or keeping too few females around active males.",
+      "commonProblems": "Male harassment of females or subordinate males, insufficient sand for natural feeding behaviour, unstable alkaline water and inadequate group space. Supplier labels may incorrectly spell the genus as Aulonocara.",
+      "communitySuitability": {
+        "verdict": "Conditional",
+        "reason": "A social Tanganyika cichlid that may fit a carefully planned lake community, but it needs a large sandy habitat, stable alkaline water and enough space to manage male territories."
+      },
+      "reproduction": {
+        "breedingConditions": "Males establish breeding territories and construct nests using shells, crushed coral, small rocks or similar material. Specialist accounts describe a female-biased group, although an ideal ratio is not established.",
+        "eggsOrYoung": "Females incubate eggs and developing young in the mouth. Exact clutch size and incubation duration were not consistently established in the sources reviewed.",
+        "parentalCare": "Maternal mouthbrooding; the female protects the brood until fry are ready for release."
+      },
+      "southAfricaStatus": "South African import, possession and invasive-species status has not been verified for this profile. Check current requirements before acquisition or import.",
+      "researchStatus": "Incremental detailed draft. FishBase supports distribution, maximum length, temperature and mouthbrooding; AquaticCommunity provides locality-specific housing and breeding observations. Do not overgeneralise Ikola locality observations to every population."
+    }
+  },
+  "betta-mulyadii": {
+    "imageUrl": "https://binary.pensoft.net/fig/1330593",
+    "imageSourceUrl": "https://doi.org/10.3897/zookeys.1238.142857",
+    "imageCredit": "Ding et al. (2025), ZooKeys 1238, Figure 5",
+    "imageLicense": "CC BY 4.0",
+    "imageStatus": "cleared",
+    "imageReviewedAt": "2026-12-20",
+    "imageNotes": "Original description figure identifies B. mulyadii, including a breeding male with bubble nest. ZooKeys article is open access under CC BY 4.0; preserve article and figure attribution.",
+    "profile": {
+      "identification": "Api-api betta, Betta mulyadii Ding, Lei, Haryono, Shi & Zhang, 2025. A small member of the Betta coccina complex with a reddish body and red unpaired fins edged in bright blue. It was previously circulated in the aquarium trade as Betta sp. Riau Red or api-api before formal description.",
+      "origin": "Known only from Riau, Sumatra, Indonesia. The type locality is a tiny swamp near Duri; the exact location was withheld by the describing authors to reduce pressure on the wild population.",
+      "habitat": "A very small peat-swamp remnant within an oil-palm plantation and adjacent to oil wells. The original forest swamp has been severely degraded; the remaining site is shaded by secondary shrubs.",
+      "aquariumRequirements": "No dependable species-specific aquarium temperature, pH, hardness, tank-size or filtration range was established in the original description. Do not invent care numbers or substitute generic Betta splendens guidance. The species belongs to the Betta coccina complex associated with forest peat swamps and bubble-nest building, but exact water parameters for B. mulyadii remain unverified. Any future captive-care guidance must come from documented, legally sourced captive stock and specialist experience.",
+      "suitableTankmates": "No community tankmates are recommended at this stage. Its natural history, captive-care needs and responsible captive availability are not sufficiently documented.",
+      "incompatibleSpecies": "Do not recommend mixed-community stocking. Avoid wild collection or any supplier stock without credible legal and captive-bred provenance.",
+      "commonProblems": "Major risks are habitat loss, extremely restricted known range, misidentification with older Riau Red trade labels, and inventing husbandry values from related species. The authors' proposed Critically Endangered category is not the same as a completed official IUCN assessment.",
+      "communitySuitability": {
+        "verdict": "No",
+        "reason": "Not recommended for community stocking or routine aquarium trade while husbandry, legal provenance and captive-bred availability remain unverified; conservation and provenance take priority."
+      },
+      "reproduction": {
+        "breedingConditions": "The original description illustrates a breeding male with a bubble nest, consistent with bubble-nest building in the Betta coccina complex. Detailed captive breeding conditions have not been established.",
+        "eggsOrYoung": "The species description does not provide a verified clutch-size, incubation or fry-rearing protocol for aquarium use.",
+        "parentalCare": "A male bubble nest is documented. Species-specific parental-care details beyond this observation require further research."
+      },
+      "southAfricaStatus": "South African import and possession status has not been verified. Do not assume that a newly described species is legal to import or keep; obtain official guidance and documented captive-bred provenance.",
+      "researchStatus": "Conservation-sensitive detailed draft. Valid species described in 2025; the paper reports an 18.5 mm SL male holotype and paratypes 22.4–28.4 mm SL. Authors propose CR B2ab(iii) due to one known swamp under 5 km² and severe habitat degradation; this is a proposal, not a confirmed IUCN Red List category. Do not recommend wild collection."
+    }
+  },
+  "boraras-merah": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Boraras_merah1.png?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Boraras_merah1.png",
+    "imageCredit": "Andrewbogott",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageStatus": "cleared",
+    "imageReviewedAt": "2026-12-20",
+    "imageNotes": "Commons file page identifies Boraras merah and confirms uploader's CC BY-SA 4.0 licence; attribution and ShareAlike conditions apply.",
+    "profile": {
+      "identification": "Phoenix rasbora, a miniature cyprinid with red pigmentation concentrated around dark spots or blotches. It is distinct from the chili rasbora, Boraras brigittae, which usually has more extensive red/orange pigmentation and a more continuous dark stripe. Fully striped B. merah males occur, so pattern alone is not always decisive.",
+      "origin": "Appears endemic to southern Borneo, Indonesia. The type specimens came from the Jelai Bila river basin near Sukamara in Central Kalimantan.",
+      "habitat": "Blackwater streams and rivers associated with ancient forest peat swamps, with tannin-stained water, very soft acidic conditions, leaf litter, twigs and dim light beneath forest canopy.",
+      "aquariumRequirements": "Use a mature, biologically stable, densely planted aquarium with a base of at least 45 × 30 cm for a group. Provide soft sand, floating plants, roots, branches, leaf litter and subdued lighting. Avoid strong current and immature aquaria. Seriously Fish reports 20–28 °C, pH 4.0–6.5 and 1–5 dGH.",
+      "suitableTankmates": "Other tiny, peaceful fish with matching soft acidic-water requirements, such as suitable Microdevario, Sundadanio, Danionella, small Trigonostigma, pygmy Corydoradinae and shy small anabantoids. Compatible dwarf freshwater shrimp may also be suitable.",
+      "incompatibleSpecies": "Large, predatory or boisterous fish, fast feeders that outcompete it, and species that require hard alkaline water. Avoid tankmates large enough to view these 20 mm fish as food.",
+      "commonProblems": "Stress or losses in immature tanks with unstable chemistry, strong flow, unsuitable hard water, insufficient group size and food that is too large. Confusion with B. brigittae is common in trade.",
+      "communitySuitability": {
+        "verdict": "Conditional",
+        "reason": "Very peaceful but tiny and timid; best in a species-focused aquarium or with similarly diminutive, calm fish and closely matched soft acidic water."
+      },
+      "reproduction": {
+        "breedingConditions": "An egg-scattering, continuous spawner. Condition a group with tiny live/frozen foods and provide dense fine-leaved plants or moss in a mature, dimly lit tank.",
+        "eggsOrYoung": "Small numbers of eggs may be laid daily. Eggs generally hatch around two days after spawning; fry are extremely small and initially need microscopic foods such as Paramecium before moving to Artemia nauplii or microworms.",
+        "parentalCare": "No parental care. Adults may eat eggs, although they do not actively hunt for them as some other small cyprinids do."
+      },
+      "southAfricaStatus": "South African import, possession and invasive-species status has not been verified for this profile. Check current requirements before acquisition or import.",
+      "researchStatus": "Incremental detailed draft. Seriously Fish provides current identification, water, group and breeding information; FishBase should be checked for the latest conservation assessment. Do not confuse B. merah with B. brigittae."
+    }
+  },
+  "syncrossus-hymenophysa": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Syncrossus_hymenophysa_Bleeker.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Syncrossus_hymenophysa_Bleeker.jpg",
+    "imageCredit": "Zoologische Mededelingen; uploaded by Neil916",
+    "imageLicense": "CC BY 3.0",
+    "imageStatus": "cleared",
+    "imageReviewedAt": "2026-12-20",
+    "imageNotes": "Historical scientific illustration of Syncrossus hymenophysa; Commons page confirms CC BY 3.0. This is an illustration, not a modern aquarium photograph.",
+    "profile": {
+      "identification": "Green tiger loach, a large botiid with 12–15 vertical body bars bordered in blue and a dark spot in the dorsal fin. It is sometimes confused with S. helodes; the number and blue edging of the bars and the dorsal-fin spot help distinguish it.",
+      "origin": "Described from near Palembang in the Musi River basin, South Sumatra, Indonesia. Also recorded from elsewhere on Sumatra, Borneo and parts of the Malay Peninsula; some historical Peninsular Malaysia records may no longer represent extant populations.",
+      "habitat": "Occurs in varied freshwater habitats from upland headwater streams to main river channels and lakes. It is associated with submerged branches, roots and logs, and moves into flooded areas during the wet season to feed and spawn.",
+      "aquariumRequirements": "A large, mature, well-oxygenated aquarium with a minimum base around 150 × 45 cm for long-term care. Provide sand or fine smooth gravel, water-worn rocks, driftwood, roots, caves and secure cover; seal gaps where fish could become trapped and use a tightly fitting lid. Maintain clean water with flow and stable conditions. Seriously Fish reports 25–30 °C, pH 5.0–7.5 and 1–12 dGH.",
+      "suitableTankmates": "Robust, fast-moving midwater fish such as suitable Devario, Rasbora and Danio, plus carefully selected robust bottom-dwellers in a large aquarium. Keep a proper group of at least five or six; ten or more may reduce social stress if the tank can support them.",
+      "incompatibleSpecies": "Small fish that may be intimidated or eaten, slow-moving or long-finned fish such as guppies and bettas, and delicate cichlids. Avoid keeping only a pair or trio because dominant individuals may repeatedly attack subordinates.",
+      "commonProblems": "Aggression in undersized groups, fin-nipping, stress from poor water quality, entrapment in narrow décor gaps and injury from the sharp movable subocular spines. Newly imported fish can be affected by wasting/skinny disease; diagnosis and treatment need veterinary or specialist input.",
+      "communitySuitability": {
+        "verdict": "Conditional",
+        "reason": "Can live with robust, fast-moving fish in a very large aquarium and a proper group, but its active, sometimes belligerent behaviour makes it unsuitable for ordinary community tanks."
+      },
+      "reproduction": {
+        "breedingConditions": "Appears not to have been bred in aquaria. In nature it is presumed to be a seasonal migratory spawner associated with wet-season flooding.",
+        "eggsOrYoung": "Captive egg and fry details are not established in the sources reviewed.",
+        "parentalCare": "No verified parental-care information for captive breeding; do not infer a captive protocol from other botiids."
+      },
+      "southAfricaStatus": "South African import, possession and invasive-species status has not been verified for this profile. Check current requirements before acquisition or import.",
+      "researchStatus": "Incremental detailed draft. Seriously Fish provides adult size, tank footprint, water, social and compatibility guidance. The assigned Commons image is a historical scientific illustration, not a live photograph."
+    }
+  },
 };
