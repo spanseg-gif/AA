@@ -155,7 +155,8 @@ const report = {
   brokenImageDetails: brokenUrls,
   browserCheck: browserResult,
   changedExistingRecords: baseline ? (baseline.recordsById ? Object.keys(baseline.recordsById).filter(id => ids.includes(id) && JSON.stringify(baseline.recordsById[id]) !== JSON.stringify(records.find(record => record.id === id))) : []) : [],
-  destructiveRecordChanges: baseline ? (baseline.recordsById ? Object.keys(baseline.recordsById).filter(id => ids.includes(id) && baseline.recordsById[id].imageUrl && !records.find(record => record.id === id).imageUrl) : []) : [],\n  previousDeployment: baseline ? {
+  destructiveRecordChanges: baseline ? (baseline.recordsById ? Object.keys(baseline.recordsById).filter(id => ids.includes(id) && baseline.recordsById[id].imageUrl && !records.find(record => record.id === id).imageUrl) : []) : [],
+  previousDeployment: baseline ? {
     totalPlantRecords: baseline.totalPlantRecords,
     recordsWithImages: baseline.recordsWithImages,
     recordsWithoutImages: baseline.recordsWithoutImages,
