@@ -35,35 +35,38 @@ const normalise = (value: unknown) => String(value ?? '').toLocaleLowerCase().no
   .replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
 const unique = (values: string[]) => [...new Set(values.map(value => value.trim()).filter(Boolean))];
 
-function getWaterTypes(row: Row, defaultType?: string): string[] {
-  const habitat = String(row.habitat_type ?? '').toLowerCase();
+function getWaterTypes(row: Row, legacy?: Row): string[] {
+  const group = sourceGroups.find(item => item.slug === String(legacy?.group_slug || row.group_slug || ''));
+  const habitat = [
+    row.habitat_type,
+    row.natural_habitat,
+    row.origin,
+    legacy?.natural_habitat,
+    legacy?.origin,
+  ].filter(Boolean).join('; ').toLowerCase();
+
+  const freshwater = /fresh ?water|river|stream|tributary|creek|lake|pond|peat swamp|swamp|oxbow|flooded forest|waterfall pool|inland water/i.test(habitat);
+  const brackish = /brackish|estuarine|estuary|mangrove|salt ?marsh|saline lagoon|tidal creek|freshwater\/brackish/i.test(habitat);
+  const marine = /marine|ocean|sea water|seawater|intertidal|coral reef|kelp forest|seagrass bed|coastal marine|saline water/i.test(habitat);
   const types: string[] = [];
-  if (/freshwater|fresh water/.test(habitat)) types.push('Freshwater');
-  if (/brackish|estuarine|estuary/.test(habitat)) types.push('Brackish');
-  if (/marine|coastal|saline|sea water|seawater/.test(habitat)) types.push('Marine');
-  if (types.length) return unique(types);
-  if (defaultType) return [defaultType];
-  switch (row.category) {
-    case 'freshwater_fish':
-    case 'freshwater_invertebrate':
-    case 'aquatic_plant':
-    case 'shrimp':
-    case 'crayfish':
-      return ['Freshwater'];
-    case 'marine_fish':
-      return ['Marine'];
-    case 'brackish_fish':
-      return ['Brackish'];
-    case 'brackish_marine_fish':
-      return ['Marine'];
-    case 'snail':
-      return /marine|reef|coastal/i.test(String(row.subgroup ?? '')) ? ['Marine']
-        : /brackish|estuarine/i.test(String(row.subgroup ?? '')) ? ['Brackish'] : ['Freshwater'];
-    case 'other_invertebrate':
-      return /marine|sea |reef/i.test(String(row.subgroup ?? '')) ? ['Marine'] : [];
-    default:
-      return [];
+  if (freshwater) types.push('Freshwater');
+  if (marine) types.push('Marine');
+  if (brackish) types.push('Brackish');
+
+  // Amphidromous/euryhaline life histories can involve both fresh and marine
+  // environments. Do not force them into a single water type.
+  if (/amphidromous|euryhaline|freshwater\/brackish\/marine|freshwater to marine/i.test(habitat)) {
+    if (!types.includes('Freshwater')) types.push('Freshwater');
+    if (!types.includes('Marine')) types.push('Marine');
   }
+
+  if (types.length) return ['Freshwater', 'Marine', 'Brackish'].filter(type => types.includes(type));
+
+  // FishGroup habitat is source habitat metadata, not a navigation category.
+  const groupHabitat = String(group?.habitat || '').toLowerCase();
+  if (groupHabitat === 'freshwater') return ['Freshwater'];
+  if (groupHabitat === 'marine') return ['Marine'];
+  return [];
 }
 
 function fishSubcategory(row: Row, waterTypes: string[]): string {
@@ -196,7 +199,7 @@ function toPlantRecord(row: Row, legacy?: Row): PlantCatalogueRecord {
       propagation: String(row.propagation || legacy?.propagation || 'Not recorded'),
       notes: notesFrom(row),
     },
-    waterTypes: getWaterTypes(row, 'Freshwater') as PlantCatalogueRecord['waterTypes'],
+    waterTypes: getWaterTypes(row, legacy) as PlantCatalogueRecord['waterTypes'],
     evidenceUrl: String(firstSource.url || row.image_source_url || legacy?.image_source_url || ''),
     evidenceLabel: String(firstSource.title || 'Base44 source record'),
     evidenceLevel: 'Limited',
@@ -209,7 +212,7 @@ function toPlantRecord(row: Row, legacy?: Row): PlantCatalogueRecord {
 }
 
 function makeCanonical(row: Row, legacy?: Row): CanonicalLike {
-  const waterTypes = getWaterTypes(row, row.category === 'aquatic_plant' ? 'Freshwater' : undefined);
+  const waterTypes = getWaterTypes(row, legacy);
   const category = categoryFor(row, waterTypes);
   const profile = profileFrom(row, legacy);
   const names = unique([...(row.common_names || []), ...(row.synonyms || []), ...(row.trade_names || []), ...(legacy?.common_names || []), ...(legacy?.synonyms || []), ...(legacy?.trade_names || []), ...(legacy?.lnumbers || [])]);
@@ -246,9 +249,6 @@ function makeLegacyOnly(legacy: Row): CanonicalLike {
     : group === 'shrimp-crayfish' ? 'shrimp'
     : group === 'invertebrates' ? 'other_invertebrate'
     : 'freshwater_fish';
-  const waterTypes = category === 'aquatic_plant' ? ['Freshwater']
-    : category === 'marine_fish' || habitat === 'marine' ? ['Marine']
-    : habitat === 'multiple' ? [] : ['Freshwater'];
   const row = {
     ...legacy,
     category,
@@ -256,7 +256,7 @@ function makeLegacyOnly(legacy: Row): CanonicalLike {
     scientific_name: legacy.scientific_name,
     subgroup: legacy.subgroup || groupRecord?.name || '',
     family: legacy.family || '',
-    habitat_type: waterTypes.join('; ') || habitat,
+    habitat_type: habitat,
     care_summary: legacy.care_summary,
     source_records: legacy.source_records || [],
   };
@@ -290,6 +290,7 @@ export function buildBase44ImportedRecords(existingRecords: CanonicalLike[]): Ca
     const current = match.sourceRecord && typeof match.sourceRecord === 'object' ? match.sourceRecord as Row : {};
     const currentSources = Array.isArray(match.additionalSources) ? match.additionalSources : [];
     match.additionalSources = [...currentSources, { source: 'Base44 CatalogueEntry', record: row, legacyFishProfile: legacy || undefined }];
+    match.waterTypes = unique([...(match.waterTypes || []), ...getWaterTypes(row, legacy)]);
     match.aliases = unique([...(match.aliases || []), ...(row.common_names || []), ...(row.synonyms || []), ...(row.trade_names || []), ...(legacy?.common_names || []), ...(legacy?.synonyms || []), ...(legacy?.trade_names || []), ...(legacy?.lnumbers || [])]);
     match.sourceRecord = {
       ...current,
