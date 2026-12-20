@@ -16,6 +16,16 @@ Tracking method: stable record IDs; no batch-number dependency.
 
 The 637 candidate records are 614 fish and 23 snail/mollusc records. The seven fish previews are separate from those 637 candidates. Plant records are a separate set. These counts are record counts, not a claim that every record is a confirmed distinct species.
 
+## 637-candidate directory listing — current implementation
+
+The full source candidate array contains **637 individual records**: **614 fish** and **23 snails/molluscs**. The source records remain research candidates, not completed care dossiers.
+
+- Fish candidates were already rendered as individual cards under their researched fish groups.
+- On 20 December 2026, the Snails and Molluscs directory was connected to the same candidate-card renderer so its 23 candidate records can also be listed under their assigned subcategories.
+- Candidate cards preserve common name, scientific name, summary, caution, and any available research notes/profile/image data. They do not display clickable external source websites.
+- Existing detailed candidate dossiers remain limited to the five entries listed below. The remaining candidates must not be represented as fully researched or safe stocking recommendations merely because they are listed.
+- The current code change is commit `6e0ea2c4c16361336f87b8a561b20e829b744a2b`. No GitHub Actions run or combined status was returned for this commit at the time of this check, so build and live-preview verification remain pending.
+
 ## Existing 114 FishProfile inventory — found in GitHub
 
 The 114-row inventory is already preserved on `main` in six reconciliation files:
