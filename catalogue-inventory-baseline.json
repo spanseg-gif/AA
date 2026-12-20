@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-20T20:41:11.012Z",
-  "sourceCommit": "c3d163931e7129ed20e260813933bbdc7ef35368",
+  "generatedAt": "2026-12-20T20:48:18.569Z",
+  "sourceCommit": "a255f6be824e14274f0f5dddae44c5dd842d8e66",
   "categories": {
     "fish": {
       "label": "Fish",
@@ -858,16 +858,20 @@
     },
     "snails": {
       "label": "Snails and molluscs",
-      "totalRecords": 23,
+      "totalRecords": 27,
       "recordsWithImages": 0,
-      "recordsWithoutImages": 23,
+      "recordsWithoutImages": 27,
       "imageCoveragePercent": 0,
       "imageStatusCounts": {
-        "no_image_assigned": 23
+        "no_image_assigned": 27
       },
       "recordIds": [
+        "anentome-helena",
         "clithon-corona",
         "faunus-ater",
+        "helisoma-duryi",
+        "melanoides-tuberculata",
+        "pomacea-diffusa",
         "za-marine-cerithium-citrinum",
         "za-marine-clanculus-atricatena",
         "za-marine-conus-biliosus",
@@ -1103,15 +1107,15 @@
     "trigonostigma-espei"
   ],
   "totals": {
-    "organismRecords": 809,
+    "organismRecords": 813,
     "fishPreviewRecords": 7,
-    "researchCandidates": 762,
+    "researchCandidates": 766,
     "repositoryDetailedDraftProfiles": 40,
     "repositoryPublishedProfiles": 0,
     "externalDatabaseProfileRecords": "not queried by this GitHub source inventory",
     "plantRecords": 40,
     "imageAssignments": 79,
-    "recordsWithoutImages": 730,
+    "recordsWithoutImages": 734,
     "imageRights": {
       "cleared": 27,
       "needsReview": 0,
