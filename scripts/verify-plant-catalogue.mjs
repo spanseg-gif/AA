@@ -168,7 +168,7 @@ const report = {
   failures,
   status: failures.length ? 'FAILED' : 'PASSED',
 };
-fs.writeFileSync(reportPath, JSON.stringify(report, null, 2) + '\\n');
+fs.writeFileSync(reportPath, JSON.stringify(report, null, 2) + '\n');
 console.log(JSON.stringify(report, null, 2));
 if (failures.length) process.exit(1);
 
@@ -180,5 +180,6 @@ fs.writeFileSync(nextBaselinePath, JSON.stringify({
   recordsWithoutImages: withoutImages.length,
   recordIds: ids,
   imageRecordIds: withImages.map(record => record.id),
-  imageUrlsByRecordId: Object.fromEntries(withImages.map(record => [record.id, record.imageUrl])),\n  recordsById: Object.fromEntries(records.map(record => [record.id, record])),
-}, null, 2) + '\\n');
+  imageUrlsByRecordId: Object.fromEntries(withImages.map(record => [record.id, record.imageUrl])),
+  recordsById: Object.fromEntries(records.map(record => [record.id, record])),
+}, null, 2) + '\n');
