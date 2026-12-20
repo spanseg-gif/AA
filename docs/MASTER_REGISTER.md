@@ -3,14 +3,20 @@
 **Register version:** 2.0 — rebuilt from the beginning  
 **Date:** 18 December 2026  
 **Repository:** spanseg-gif/AA  
-**Purpose:** This is the controlling register for the complete Aquarium Adventures product across the existing Base44 app and the independent GitHub build. It defines what the product must contain, how it is organised, what research is required, where project files belong, and how completion is verified.
+**Purpose:** This is the controlling register for the complete Aquarium Adventures product implemented in the GitHub `main` project. It defines what the product must contain, how it is organised, what research is required, where project files belong, and how completion is verified. Base44 is historical only and is not an active development target.
 
-> **Important:** This is a requirements register, not a claim that all features exist. A feature is complete only after implementation and acceptance testing. Base44 and GitHub status must be tracked separately.
+> **Important:** This is a requirements register, not a claim that all features exist. A feature is complete only after implementation and acceptance testing. GitHub `main` is the sole active implementation source. Historical Base44 notes must never be counted as GitHub implementation or completion.
+
+
+
+## Active source of truth — 20 December 2026
+
+GitHub repository `spanseg-gif/AA`, branch `main`, is the only active project source for code, catalogue data, research, documentation and releases. Do not continue Base44 development, synchronisation, or verification. Use `docs/GITHUB_MAIN_AUDIT_2026-12-20.md` for the verified current GitHub inventory and reconciliation findings. The catalogue target is all identifiable in-scope items; no fixed 540-item cap applies.
 
 ## 1. Status and evidence rules
 
 - **Confirmed requirement:** explicitly requested or accepted by the user.
-- **Existing in Base44 (reported/verified):** exists in the current Base44 project to the stated level; re-audit before migration.
+- **Historical Base44 record:** legacy context only; it is not part of the active GitHub implementation status.
 - **GitHub prototype:** present in the GitHub codebase but not necessarily connected to real data or production services.
 - **Planned:** required but not implemented.
 - **In progress:** implementation or research has started.
