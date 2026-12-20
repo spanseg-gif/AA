@@ -819,7 +819,7 @@ See `docs/GITHUB_MAIN_AUDIT_2026-12-20.md` for the verified GitHub inventory: 63
 
 ## Plant image verification Batch 59 — 20 December 2026
 
-- Added two species-matched, licence-checked image assignments to existing plant records: *Crepidomanes minutum* (CC BY 2.0, David Eickhoff) and *Blyxa aubertii* (CC BY 4.0, coenobita via iNaturalist).
-- Recorded creator, source page, licence URL and geographic context. Both images are reference photographs from outside South Africa; neither implies local provenance or submerged aquarium suitability.
-- Plant catalogue remains 340 records; image URL coverage increases from 94 to 96, leaving 244 without image URLs. No taxa or completed care profiles were added.
+- Added 20 species-matched, licence-checked image assignments to existing plant records. The full list, source pages, creators, licence terms and provenance notes are recorded in `research/catalogue/plant-image-verification-batch-59.md`.
+- Recorded creator, source page, licence URL and geographic context for all 20 assignments. Images are visual references only; neither geographic origin nor submerged aquarium suitability is inferred from a photograph.
+- Plant catalogue remains 340 records; image URL coverage increases from 94 to 114, leaving 226 without image URLs. No taxa or completed care profiles were added.
 - Detailed evidence: `research/catalogue/plant-image-verification-batch-59.md`.
