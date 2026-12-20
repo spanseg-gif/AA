@@ -700,8 +700,7 @@ function App() {
                               const waterMatch = record.waterTypes.length === 0 || record.waterTypes.includes(currentWaterType);
                               const searchText = [record.commonName, record.scientificName || '', ...record.aliases].join(' ').toLowerCase();
                               return record.domain === 'Organisms' && record.status !== 'legal-review' && categoryMatch && record.subcategory === activeDirectoryGroup && waterMatch && (!selectedOrganism || (selectedOrganism.kind === 'catalogue' && selectedOrganism.id === record.id)) && searchText.includes(directorySearch.toLowerCase());
-                            }).map(record => (
-                              {!selectedOrganism ? (
+                            }).map(record => !selectedOrganism ? (
                                 <button type="button" className="organism-card-open organism-list-row" key={record.id} onClick={() => setSelectedOrganism({ kind: 'catalogue', id: record.id })}>
                                   <span><strong>{record.commonName}</strong><em>{record.scientificName}</em></span><ChevronRight size={18}/>
                                 </button>
@@ -718,8 +717,8 @@ function App() {
                                   ['Aquarium size and footprint', profile?.aquariumRequirements], ['Water parameters', profile?.waterParameters], ['Temperature', profile?.temperature], ['Substrate and layout', profile?.substrate], ['Filtration and flow', profile?.filtration], ['Lighting', profile?.lighting], ['Feeding requirements', profile?.feeding], ['Suitable tankmates', profile?.suitableTankmates], ['Incompatible species', profile?.incompatibleSpecies], ['Community suitability', profile?.communitySuitability ? `${profile.communitySuitability.verdict}: ${profile.communitySuitability.reason}` : undefined], ['Common problems', profile?.commonProblems], ['Breeding conditions', profile?.reproduction?.breedingConditions], ['Eggs or young', profile?.reproduction?.eggsOrYoung], ['Parental care', profile?.reproduction?.parentalCare], ['South African legal and sourcing status', profile?.southAfricaStatus]
                                 ]; return <section className="organism-requirements"><h4>Care requirements</h4><p>Information is shown as requirements, not raw research notes. Anything marked “Not yet verified” still needs species-specific research before it can be used as care advice.</p><div className="organism-requirement-list">{requirements.map(([label,value]) => <div className="organism-requirement-row" key={label}><strong>{label}</strong><span>{value || 'Not yet verified — no confirmed species-specific requirement recorded.'}</span></div>)}</div>{noteItems.length > 0 && <details className="fish-dossier-details"><summary>Supporting research notes</summary><ul>{noteItems.map((note,index)=><li key={index}>{note}</li>)}</ul></details>}{source?.originalResearch && <details className="fish-dossier-details"><summary>Original supplied research</summary><div className="candidate-original-research">{displayOriginalResearch(source.originalResearch)}</div></details>}</section>; })()}
                               </article>
-                              )}
-                            ))}
+                              )
+                            )}
                           </div>
                           {BATCH_001_FISH_SECTIONS.filter(record => BATCH_001_FISH_GROUPS[record.number] === activeDirectoryGroup && (record.commonName + ' ' + record.scientificName).toLowerCase().includes(directorySearch.toLowerCase())).length > 0 && (
                             <section className="candidate-research-section batch-001-fish-results">
