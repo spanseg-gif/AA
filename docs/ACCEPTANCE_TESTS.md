@@ -211,3 +211,13 @@ CAT-009 was added after source inspection found that the Batch 001 mapping const
 Source inspection confirms the current Fresh Water fish-directory branch renders the Batch 001 mapped records as expandable preliminary-research cards and filters them by common/scientific-name search. Exact deployed head `998cfbce891dfcc8b4e21985fd06140e952a8e7d` passed build run `50608893074` and Pages deployment run `50608892988`.
 
 **CAT-009 is not passed.** Manually verify on the deployed preview that all 17 records appear in the intended browse groups, search correctly, expand, remain marked preliminary, and cannot be selected as approved My Aquarium stock. Record device/browser and evidence when tested.
+
+
+## G. Project Progress / Outstanding Work page
+
+| Test ID | Scenario | Expected result | Status |
+|---|---|---|---|
+| PROG-001 | Open Outstanding Work from project navigation | Page lists remaining work grouped by app area, with priorities, statuses, next actions and links to project registers. | Implemented in source — build/deployment and browser retest pending |
+| PROG-002 | Open progress page on mobile | Content is readable, cards fit screen width, and links/status labels remain usable without horizontal scrolling. | Needs device test |
+| PROG-003 | Review progress status accuracy | Code-complete, retest-required, ongoing and blocked items are clearly distinguished; snapshot date and code baseline are shown. | Needs owner review |
+| PROG-004 | Access progress page as ordinary unauthorised user | Temporary preview currently allows access by anyone with the app URL, as explicitly approved by the owner. Before public sharing, enforce server-side administrator access. | TEMPORARILY VISIBLE BY OWNER APPROVAL — security restriction required before wider release |
