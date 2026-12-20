@@ -16,6 +16,16 @@ Tracking method: stable record IDs; no batch-number dependency.
 
 The 637 candidate records are 614 fish and 23 snail/mollusc records. The seven fish previews are separate from those 637 candidates. Plant records are a separate set. These counts are record counts, not a claim that every record is a confirmed distinct species.
 
+## Species photograph loading — current implementation
+
+- Every organism research-candidate card now includes an individual photograph area.
+- Existing curated image records are used first.
+- When no curated image is stored, the card attempts an exact scientific-name Wikipedia image, then an exact scientific-name Wikimedia Commons file match.
+- If those sources do not return a match, the card checks matching product photographs from Glass & Gill and Aqua Express using common name, scientific name and recorded aliases.
+- The lookup is lazy-loaded as cards enter view, so the directory does not request hundreds of images before they are needed.
+- Photo credits and licence notes are shown on the card. Retailer photographs are explicitly marked as retailer images whose reuse permission has not been confirmed; these need rights clearance before a commercial release.
+- This is a live image-matching mechanism, not proof that all 637 images have already resolved. A card shows a no-photo message rather than a mismatched species image when no reliable match loads.
+
 ## 637-candidate directory listing — current implementation
 
 The full source candidate array contains **637 individual records**: **614 fish** and **23 snails/molluscs**. The source records remain research candidates, not completed care dossiers.
