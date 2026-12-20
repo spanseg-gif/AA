@@ -16,13 +16,14 @@ import CompatibilityAssessment from './components/CompatibilityAssessment';
 import { useAuth } from './auth/AuthContext';
 import AuthPanel from './components/AuthPanel';
 import { supabase } from './auth/supabase';
+import batch001Markdown from '../research/catalogue/master-intake/batch-001-organism-information.md?raw';
 
 type TankFish = { id: string; name: string; quantity: number; group?: string; catalogueId?: string; scientificName?: string; catalogueStatus?: string };
 type Tank = { id: string; name: string; waterType: string; volume: string; length?: string; width?: string; height?: string; fish: TankFish[]; plants?: string; plantEntries?: {id:string;name:string;scientificName?:string;catalogueId?:string;catalogueStatus?:string;quantity?:number;notes?:string}[]; equipment?: string; readings?: string; treatments?: string; history?: string; parameters?:Record<string,string> };
 type FaultReport = { id:string; tankName:string; symptom:string; affected:string; started:string; progress:string; changes:string; readings:string; createdAt:string };
 const DEMO_FISH = AQUARIUM_CATALOG.filter(record => record.kind === 'species').map(record => record.commonName);
 const SELECTABLE_CATALOGUE_ORGANISMS = AQUARIUM_CATALOG.filter(record => record.status !== 'legal-review' && (record.mainCategory !== 'Fish' || record.status === 'published') && (record.kind === 'species' || record.kind === 'research-candidate')).sort((a,b) => a.commonName.localeCompare(b.commonName));
-type Page = 'Home' | 'Fresh Water' | 'Marine Water' | 'Brackish Water' | 'Chemistry' | 'Food' | 'AI Search' | 'My Aquarium' | 'Beginner Tank' | 'Fault Finding' | 'Compatibility Checker';
+type Page = 'Home' | 'Research Library' | 'Fresh Water' | 'Marine Water' | 'Brackish Water' | 'Chemistry' | 'Food' | 'AI Search' | 'My Aquarium' | 'Beginner Tank' | 'Fault Finding' | 'Compatibility Checker';
 const primaryPages: { name: Page; icon: typeof Fish; description: string }[] = [
   { name: 'Fresh Water', icon: Waves, description: 'Explore freshwater fish, crustaceans, snails, plants and other life.' },
   { name: 'Marine Water', icon: Fish, description: 'Explore marine fish, reef life, corals, anemones and invertebrates.' },
@@ -53,6 +54,52 @@ function ProductPreviewCard({ product }: { product: AquariumProductPreview }) {
         <small className="product-image-rights">{product.imageRights}</small>
       </div>
     </article>
+  );
+}
+
+
+type BatchResearchSection = { number: string; commonName: string; scientificName: string; body: string };
+const BATCH_001_SECTIONS: BatchResearchSection[] = batch001Markdown
+  .split(/(?=^## \d{2}\. )/m)
+  .map(section => {
+    const match = section.match(/^## (\d{2})\. (.+?) — (.+)$/m);
+    if (!match) return null;
+    const body = section.slice(match.index! + match[0].length).split(/^## /m)[0].trim();
+    return { number: match[1], commonName: match[2], scientificName: match[3], body };
+  })
+  .filter((section): section is BatchResearchSection => section !== null);
+
+function ResearchBatch001() {
+  return (
+    <section className="batch-research-library">
+      <div className="batch-library-summary">
+        <span className="candidate-status">RESEARCH BATCH 001 · WORK IN PROGRESS</span>
+        <h2>Organism information records</h2>
+        <p>These are researched information records, not just source links. Unknown or conflicting details remain clearly marked. They are not yet approved as complete care profiles or stocking advice.</p>
+        <strong>{BATCH_001_SECTIONS.length} organism records in this batch</strong>
+      </div>
+      <div className="batch-research-list">
+        {BATCH_001_SECTIONS.map(record => (
+          <details className="batch-research-card" key={record.number}>
+            <summary>
+              <span className="batch-record-number">{record.number}</span>
+              <span className="batch-record-heading"><strong>{record.commonName}</strong><em>{record.scientificName}</em></span>
+              <span className="batch-record-open">View information</span>
+            </summary>
+            <div className="batch-record-fields">
+              {record.body.split("\n").filter(line => line.trim() && !line.startsWith('- **Evidence:**')).map((line, index) => {
+                const clean = line.replace(/^- /, '').replace(/\*\*/g, '').replace(/\[([^\]]+)\]\(([^)]+)\)/g, '$1');
+                const separator = clean.indexOf(':');
+                return separator > 0
+                  ? <p key={index}><strong>{clean.slice(0, separator + 1)}</strong>{clean.slice(separator + 1)}</p>
+                  : <p key={index}>{clean}</p>;
+              })}
+            </div>
+          </details>
+        ))}
+      </div>
+      <p className="batch-library-footnote">Research evidence and source URLs are retained in the internal Batch 001 research file for verification. This screen prioritises the actual information collected for each organism.</p>
+    </section>
   );
 }
 
@@ -168,6 +215,7 @@ function App() {
   } : undefined;
 
   const descriptions: Partial<Record<Page, string>> = {
+    'Research Library': 'Browse the actual information researched for each organism in Batch 001.',
     'Fresh Water': 'Choose an organism group, then explore its subcategories. Species appear here only when freshwater suitability has been researched and verified.',
     'Marine Water': 'Explore marine life by organism group. Corals and anemones are separate groups; species-level care and suitability require evidence review.',
     'Brackish Water': 'Choose an organism group, then explore organisms with evidence-supported brackish tolerance. Salinity and life-stage needs matter.',
@@ -205,6 +253,7 @@ function App() {
             </button>
           ))}
           <button className={`nav-item ${active === 'AI Search' ? 'selected' : ''}`} onClick={() => navigate('AI Search')}><Search size={18} /><span>AI Search</span></button>
+          <button className={`nav-item ${active === 'Research Library' ? 'selected' : ''}`} onClick={() => navigate('Research Library')}><BookOpen size={18}/><span>Research Library</span></button>
           <div className="nav-divider" />
           <div className="nav-label">MY TANK</div>
           <button className={`nav-item ${active === 'My Aquarium' ? 'selected' : ''}`} onClick={() => navigate('My Aquarium')}><Waves size={18} /><span>My Aquarium</span></button>
@@ -273,6 +322,8 @@ function App() {
               <span className="eyebrow">AQUARIUM ADVENTURES / {active.toUpperCase()}</span>
               <h1>{active}</h1>
               <p className="page-intro">{descriptions[active]}</p>
+
+              {active === 'Research Library' && <ResearchBatch001 />}
 
               {currentWaterType && (
                 <div className="selection-block">
