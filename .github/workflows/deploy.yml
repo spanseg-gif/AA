@@ -87,11 +87,11 @@ jobs:
           const fs = require('node:fs');
           const source = fs.readFileSync('src/data/plant-catalogue.ts', 'utf8');
           const urls = [...source.matchAll(/(?:imageUrl:\s*'([^']+)'|"imageUrl":"([^"]+)")/g)].map(match => match[1] || match[2]);
-          if (urls.length !== 52) throw new Error(`Expected 52 catalogue image URLs, found ${urls.length}`);
+          if (urls.length !== 54) throw new Error(`Expected 54 catalogue image URLs, found ${urls.length}`);
           fs.writeFileSync('/tmp/aa-catalogue-image-urls.txt', urls.join('\n'));
           NODE
           mapfile -t IMAGE_URLS < /tmp/aa-catalogue-image-urls.txt
-          test "${#IMAGE_URLS[@]}" -eq 52
+          test "${#IMAGE_URLS[@]}" -eq 54
           index=0
           for url in "${IMAGE_URLS[@]}"; do
             index=$((index + 1))
@@ -105,4 +105,4 @@ jobs:
             esac
             test -s /tmp/aa-catalogue-image.bin
           done
-          echo "All 52 plant image URLs return image data."
+          echo "All 54 plant image URLs return image data."

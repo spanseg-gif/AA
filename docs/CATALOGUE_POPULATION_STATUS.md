@@ -112,4 +112,7 @@ The second 20-plant batch has image assets, creator credits and reuse terms reco
 
 ## Addendum — 20 December 2026 native wetland plant batch 3
 
-Batch 3 has 13/20 image sources with documented reuse terms; seven entries remain without a cleared species-matched image. Across the first three 20-item plant batches, 52/60 records have image metadata and eight remain without a cleared image (Creeping Staurogyne plus the seven batch-3 species listed in the population register). The wider plant catalogue currently contains 340 records; 280 records remain outside these first three image batches. All remain research previews, not completed care profiles or legal clearance.
+Batch 3 has 15/20 image sources with documented reuse terms; seven entries remain without a cleared species-matched image. Across the first three 20-item plant batches, 54/60 records have image metadata and six remain without a cleared image (Creeping Staurogyne plus the five batch-3 species listed in the population register). The wider plant catalogue currently contains 340 records; 280 records remain outside these first three image batches. All remain research previews, not completed care profiles or legal clearance.
+
+
+Two additional CC0 field photographs (Crinum campanulatum and Berula repanda) have been added from iNaturalist observations. Three older plant names in batch 3 were also reconciled to current Kew POWO accepted names, with former names retained as searchable aliases: Monochoria africana → Pontederia africana; Schoenoplectus articulatus → Schoenoplectiella articulata; Pycreus nitidus → Cyperus nitidus.

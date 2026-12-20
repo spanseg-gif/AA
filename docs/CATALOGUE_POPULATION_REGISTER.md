@@ -310,8 +310,11 @@ The next 20 freshwater plant research previews now each have an image asset, int
 
 ## Batch 3 — South African native wetland and pond plants (20 December 2026)
 
-This batch contains 20 native/wetland research previews. **13/20** now have species-matched images with documented creator credits and reuse terms. The remaining seven stay undisplayed because no suitably licensed, species-matched image was established in this pass: Crinum campanulatum, Villarsia goldblattiana, Berula repanda, Limosella longiflora, Monochoria africana, Schoenoplectus articulatus and Pycreus nitidus. Do not substitute copyrighted SANBI/PlantZAfrica images, herbarium scans, or related species.
+This batch contains 20 native/wetland research previews. **15/20** now have species-matched images with documented creator credits and reuse terms. The remaining seven stay undisplayed because no suitably licensed, species-matched image was established in this pass: Villarsia goldblattiana, Limosella longiflora, Monochoria africana, Schoenoplectiella articulata and Cyperus nitidus. Do not substitute copyrighted SANBI/PlantZAfrica images, herbarium scans, or related species.
 
 - Image metadata is now passed through the shared `makePlant` builder, so subsequent native-plant batches can carry the same source, credit and licence fields without losing them during record construction.
-- Context notes distinguish local South African photographs from overseas reference images, low-resolution files and habitat forms. Pauridia aquatica's source image is labelled by its former synonym `Spiloxene aquatica`, which is recorded as a synonym rather than treated as a separate species.
+- Context notes distinguish local South African photographs from overseas reference images, low-resolution files and habitat forms. Pauridia aquatica's source image is labelled by its former synonym `Spiloxene aquatica`, which is recorded as a synonym rather than treated as a separate species. Crinum campanulatum and Berula repanda now use CC0 iNaturalist photographs with creator credits recorded.
 - These records remain research previews; an image does not establish aquarium suitability, cultivation method, legal collection status or sale/import permission.
+
+
+Taxonomic reconciliation in this batch: Kew POWO's accepted names are used for Pontederia africana (formerly Monochoria africana), Schoenoplectiella articulata (formerly Schoenoplectus articulatus) and Cyperus nitidus (formerly Pycreus nitidus). Former names remain in searchable aliases. No unsupported common name is assigned to Pontederia africana.
