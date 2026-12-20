@@ -127,7 +127,7 @@ export const CATALOGUE_DETAILED_PROFILES: Record<string, CatalogueDetailedProfil
   }
 
   'hoplisoma-sterbai': {
-    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/0/00/Corydoras-sterbai.jpg',
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Corydoras-sterbai.jpg?width=900',
     imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Corydoras-sterbai.jpg',
     imageCredit: 'Nicklas Iversen / akvaportalen.no',
     imageLicense: 'CC BY-SA 4.0',
@@ -150,7 +150,7 @@ export const CATALOGUE_DETAILED_PROFILES: Record<string, CatalogueDetailedProfil
     }
   },
   'hoplisoma-trilineatum': {
-    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/2/2e/Corydoras_trilineatus1.jpg',
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Corydoras_trilineatus1.jpg?width=900',
     imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Corydoras_trilineatus1.jpg',
     imageCredit: 'Soulkeeper',
     imageLicense: 'Public domain (author release)',
@@ -192,7 +192,7 @@ export const CATALOGUE_DETAILED_PROFILES: Record<string, CatalogueDetailedProfil
     }
   },
   'gastrodermus-pygmaeus': {
-    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/5/5e/C.pygmaeus.jpg',
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/C.pygmaeus.jpg?width=900',
     imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:C.pygmaeus.jpg',
     imageCredit: 'AquaTuer',
     imageLicense: 'CC BY-SA 4.0',
@@ -212,6 +212,30 @@ export const CATALOGUE_DETAILED_PROFILES: Record<string, CatalogueDetailedProfil
       },
       southAfricaStatus: 'South African import, possession and invasive-species status has not been checked for this profile.',
       researchStatus: 'Research candidate enriched with specialist husbandry information and a CC BY-SA 4.0 image. Independent corroboration and South African legal review remain outstanding.'
+    }
+  },
+
+  'corydoras-adolfoi': {
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Corydoras-adolfoi.jpg?width=900',
+    imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Corydoras-adolfoi.jpg',
+    imageCredit: 'Nicklas Iversen / akvaportalen.no',
+    imageLicense: 'CC BY-SA 4.0',
+    profile: {
+      identification: "Adolfo's cory has a dark oblique bar across the back and a coloured patch near the dorsal fin, but colour alone cannot reliably separate it from similar Rio Negro species such as Hoplisoma duplicareum. Confirm identity using several characters and locality where possible.",
+      origin: 'Apparently highly endemic to the upper Rio Negro near São Gabriel da Cachoeira, Amazonas, Brazil. Reports from the Rio Uaupés require confirmation.',
+      habitat: 'Pristine blackwater tributaries and flooded forest, with tea-coloured water, very low hardness and conductivity, and naturally acidic conditions.',
+      aquariumRequirements: 'Seriously Fish reports 20–26 °C, pH 4.0–7.0 and hardness 1–5 dGH; the natural habitat is commonly pH 4–6 with very low mineral content. Aquarium size is not recorded by the source. Use fine sand or clean rounded gravel, cover, driftwood and leaf litter; maintain stable, clean water and a group of at least 4–6.',
+      suitableTankmates: 'Peaceful small characins, lebiasinids, dwarf cichlids such as Apistogramma and other calm species with compatible soft-water needs.',
+      incompatibleSpecies: 'Large predators, aggressive fish and species requiring hard, alkaline water or likely to outcompete this peaceful bottom-dweller.',
+      commonProblems: 'Incorrect identification with H. duplicareum and other Rio Negro lookalikes; unstable or mineral-rich water; dirty substrate and barbel damage; stress when kept alone. Pectoral spines can puncture skin.',
+      communitySuitability: { verdict: 'Yes', reason: 'Peaceful and group-oriented; suitable with carefully selected small, calm soft-water species. It is not a fit for hard-water or aggressive communities.' },
+      reproduction: {
+        breedingConditions: 'Condition a group with varied foods; a higher male-to-female ratio is suggested. Seriously Fish describes repeated 50–70% cooler water changes with increased oxygenation and flow when females are full of eggs.',
+        eggsOrYoung: 'Eggs are usually deposited on aquarium glass; provide fine-leaved plants or spawning mops as alternatives. Incubation is normally about 3–4 days according to the specialist profile. Fry need very small foods such as microworms or Artemia nauplii.',
+        parentalCare: 'No parental care is described. Remove adults or transfer eggs after spawning; adults may consume eggs.'
+      },
+      southAfricaStatus: 'South African import, possession and invasive-species status has not been checked for this profile.',
+      researchStatus: 'Existing research candidate enriched in place; stable ID retained. A CC BY-SA 4.0 image is assigned. Independent corroboration, aquarium-size guidance and South African legal review remain outstanding.'
     }
   },
 };
