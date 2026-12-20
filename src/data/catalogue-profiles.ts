@@ -125,4 +125,93 @@ export const CATALOGUE_DETAILED_PROFILES: Record<string, CatalogueDetailedProfil
       researchStatus: 'Detailed draft populated from the 2026 revised species profile and supporting fish reference. Global conservation status, captive-bred provenance and South African legal review remain to be independently rechecked before publication.'
     }
   }
+
+  'hoplisoma-sterbai': {
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/0/00/Corydoras-sterbai.jpg',
+    imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Corydoras-sterbai.jpg',
+    imageCredit: 'Nicklas Iversen / akvaportalen.no',
+    imageLicense: 'CC BY-SA 4.0',
+    profile: {
+      identification: "Sterbai's cory has pale spotting on a dark head. This pattern helps distinguish it from Brochis haraldschultzi, which has dark markings on a lighter head; B. haraldschultzi also has a more elongated snout.",
+      origin: 'Bolivia and Brazil; the type specimen was collected from the Rio Guaporé.',
+      habitat: 'Small tributaries, creeks, pools and flooded forest. Aquarium layouts can use clean sand, driftwood, roots and leaf litter, with subdued lighting or a well-planted alternative.',
+      aquariumRequirements: 'Seriously Fish reference: 45 × 30 cm base for a small group; 24–28 °C, pH 6.0–7.6 and 1–15 dGH. Keep at least six in a mature, well-filtered aquarium. Use fine sand or clean smooth substrate, maintain excellent substrate hygiene and oxygenation, and avoid deteriorating water quality.',
+      suitableTankmates: 'Peaceful small characins, cyprinids, anabantoids, dwarf cichlids and other peaceful catfish with compatible water and temperature needs.',
+      incompatibleSpecies: 'Large or aggressive fish and species likely to injure, harass or outcompete this peaceful bottom-dweller.',
+      commonProblems: 'Dirty substrate and poor maintenance can damage barbels; poor oxygenation and deteriorating water quality are risks. Corydoradine pectoral spines can snag nets and puncture skin.',
+      communitySuitability: { verdict: 'Yes', reason: 'A peaceful shoaling species suitable for many community aquaria when kept in a group with compatible, non-aggressive tankmates.' },
+      reproduction: {
+        breedingConditions: 'Condition a group on varied live, frozen and prepared foods. Seriously Fish describes a dedicated shallow spawning setup, around 24 °C and pH 6.5, with fine substrate or bare bottom, gentle sponge filtration and vegetation. A higher male-to-female ratio is suggested; cooler, oxygenating water changes may trigger spawning.',
+        eggsOrYoung: 'Egg-layer. Exact clutch size and incubation period were not specified in the reviewed profile and remain unrecorded here.',
+        parentalCare: 'No parental care is reported in the reviewed aquarium source; adults should not be assumed to guard eggs.'
+      },
+      southAfricaStatus: 'South African import, possession and invasive-species status has not been checked for this profile.',
+      researchStatus: 'Research candidate enriched with specialist care information and a CC BY-SA 4.0 image. Independent corroboration, detailed egg/fry data and South African legal review remain outstanding.'
+    }
+  },
+  'hoplisoma-trilineatum': {
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/2/2e/Corydoras_trilineatus1.jpg',
+    imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Corydoras_trilineatus1.jpg',
+    imageCredit: 'Soulkeeper',
+    imageLicense: 'Public domain (author release)',
+    profile: {
+      identification: 'Three-lined cory with variable spotted or reticulated markings. It is often sold as the Julii cory. Pattern alone may not reliably separate it from Hoplisoma julii; collection locality and expert identification can be important.',
+      origin: 'Amazon basin in Colombia, Peru and Brazil, and coastal river systems in Suriname.',
+      habitat: 'Small tributaries, creeks, pools and flooded forest.',
+      aquariumRequirements: 'Seriously Fish reference: 45 × 30 cm base; 22–26 °C, pH 5.8–7.2 and 1–12 dGH. Keep a group on clean fine sand or smooth rounded substrate with cover and stable, oxygenated water.',
+      suitableTankmates: 'Peaceful small characins, cyprinids, dwarf cichlids and other calm fish with compatible water conditions and adult size.',
+      incompatibleSpecies: 'Large predators, aggressive fish and tankmates likely to outcompete or injure this peaceful bottom-dweller.',
+      commonProblems: 'Trade misidentification with H. julii, dirty substrate, barbel erosion, inadequate group size and poor water quality.',
+      communitySuitability: { verdict: 'Yes', reason: 'A peaceful shoaling catfish suitable for a calm community with compatible water conditions and non-predatory tankmates.' },
+      reproduction: {
+        breedingConditions: 'Seriously Fish describes it as relatively easy to spawn, but a complete species-specific trigger and setup protocol was not captured in the reviewed evidence. Do not substitute generic Corydoras breeding figures as confirmed species facts.',
+        eggsOrYoung: 'Egg-layer; exact clutch size, egg placement and incubation time require further species-specific verification.',
+        parentalCare: 'Specific parental-care details were not confirmed in the reviewed sources; do not assume guarding behaviour.'
+      },
+      southAfricaStatus: 'South African import, possession and invasive-species status has not been checked for this profile.',
+      researchStatus: 'New research candidate with a public-domain image and specialist profile references. Identity caveat, breeding detail and South African legal review remain outstanding.'
+    }
+  },
+  'aspidoras-raimundi': {
+    profile: {
+      identification: 'Small Aspidoras armoured catfish. Seriously Fish identifies the aquarium-trade form as C125. The 2022 taxonomic revision treats Aspidoras spilotus as a synonym of A. raimundi.',
+      origin: 'Northern and northeastern Brazil, including the Parnaíba basin and coastal drainages in Ceará; the 2022 revision reports a wider set of northeastern Brazilian basins.',
+      habitat: 'Freshwater creeks and river drainages. FishBase classifies it as benthopelagic and facultatively air-breathing.',
+      aquariumRequirements: 'Seriously Fish reference: 60 × 30 cm base; 20–25 °C, pH 6.0–7.5 and 2–12 dGH. Use fine sand or clean rounded gravel, cover and stable, clean water. Do not add it to a biologically immature aquarium.',
+      suitableTankmates: 'Peaceful, small fish with compatible water requirements; maintain a conspecific group. Species-specific community trials remain limited.',
+      incompatibleSpecies: 'Large predators, aggressive fish and tankmates that compete strongly for food or require incompatible water conditions.',
+      commonProblems: 'Unstable water and immature aquaria are highlighted risks. Misidentification may occur where A. spilotus is used as a separate label. Adult size reports conflict between FishBase (3.3 cm SL) and Seriously Fish (about 4.5 cm SL).',
+      communitySuitability: { verdict: 'Conditional', reason: 'Likely suitable only with small peaceful tankmates in a mature, stable aquarium; detailed species-specific compatibility evidence is limited.' },
+      reproduction: {
+        breedingConditions: 'Species-specific captive breeding conditions were not established in the reviewed sources.',
+        eggsOrYoung: 'Not confirmed from the reviewed species-specific sources.',
+        parentalCare: 'Not confirmed from the reviewed species-specific sources.'
+      },
+      southAfricaStatus: 'South African import, possession and invasive-species status has not been checked for this profile.',
+      researchStatus: 'Research candidate based on FishBase, Seriously Fish and the 2022 taxonomic revision. Adult-size conflict, image licensing, breeding detail and South African legal review remain outstanding.'
+    }
+  },
+  'gastrodermus-pygmaeus': {
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/5/5e/C.pygmaeus.jpg',
+    imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:C.pygmaeus.jpg',
+    imageCredit: 'AquaTuer',
+    imageLicense: 'CC BY-SA 4.0',
+    profile: {
+      identification: 'Tiny corydoradine with a dark stripe running along the lateral line. It is often confused with Gastrodermus hastatus, which has a distinct dark diamond-shaped spot at the caudal peduncle.',
+      origin: 'Apparently endemic to the Rio Madeira basin, Brazil.',
+      habitat: 'Small tributaries, creeks, pools and flooded forest; often found among marginal vegetation and tree roots.',
+      aquariumRequirements: 'Seriously Fish reference: 45 × 30 cm base; 22–26 °C, pH 6.4–7.4 and hardness preferably below 8 dGH. Use fine sand, roots, driftwood, plants or leaf litter and subdued lighting. Keep a group of at least six, preferably ten or more. Provide very small foods and ensure larger fish do not outcompete or prey on them.',
+      suitableTankmates: 'Other tiny, peaceful characins or cyprinids and carefully selected small freshwater shrimp; species-only housing is also suitable.',
+      incompatibleSpecies: 'Large fish, angelfish, gouramis, larger catfish, aggressive species and any tankmates likely to swallow or intimidate them.',
+      commonProblems: 'Intimidation by larger fish, food competition, inadequate group size, oversized foods and unstable pH or temperature.',
+      communitySuitability: { verdict: 'Conditional', reason: 'Suitable only for a carefully planned nano community with similarly tiny, peaceful species; ordinary community fish may prey on or outcompete it.' },
+      reproduction: {
+        breedingConditions: 'Seriously Fish describes breeding in a dedicated small tank with gentle sponge filtration, fine substrate or bare bottom, vegetation and approximately 24 °C / pH 6.5. Condition with varied foods; cooler water changes and increased oxygenation/flow may stimulate spawning.',
+        eggsOrYoung: 'Egg-layer. Fry are exceptionally small and need appropriately tiny first foods; exact clutch size and incubation period were not confirmed in the reviewed text.',
+        parentalCare: 'No parental care is reported in the reviewed aquarium profile; protect eggs and fry from adults.'
+      },
+      southAfricaStatus: 'South African import, possession and invasive-species status has not been checked for this profile.',
+      researchStatus: 'Research candidate enriched with specialist husbandry information and a CC BY-SA 4.0 image. Independent corroboration and South African legal review remain outstanding.'
+    }
+  },
 };
