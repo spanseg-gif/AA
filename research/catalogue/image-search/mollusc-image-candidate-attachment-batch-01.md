@@ -8,8 +8,8 @@
 ## Result
 
 - **27** snail/mollusc catalogue records checked: the original 23 research candidates plus 4 later freshwater snail profiles.
-- **17** species-matched image candidates attached to their exact catalogue records.
-- **17** records are marked `needs_review`; none were promoted to `cleared` in this batch.
+- **13** species-matched image candidates attached to their exact catalogue records.
+- **13** records are marked `needs_review`; none were promoted to `cleared` in this batch.
 - **10** marine candidates have `no_match_found` recorded for this discovery pass.
 - Candidate images remain hidden from ordinary public display until identity, attribution and reuse requirements pass review.
 - Existing species IDs and category assignments were preserved.
