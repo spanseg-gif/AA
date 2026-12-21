@@ -433,6 +433,8 @@ if (siteUrl) {
     await page.locator('button.home-world-card').first().waitFor({state:'visible',timeout:30000});
     const homeVisible = await page.locator('button.home-world-card').count().catch(()=>0);
     browserDiagnostics.homeVisible=homeVisible>=3;
+    await page.screenshot({path:'/tmp/aa-mobile-home.png',fullPage:true});
+    browserDiagnostics.rootText=(await page.locator('#root').innerText().catch(()=>'' )).slice(0,3000);
     report.browserDiagnostics=browserDiagnostics;
     const renderedAssignedUrls=[...renderedAssignedKeys].sort();
     const unmatchedAssignedUrls=uniqueUrls.filter(url=>!renderedAssignedKeys.has(normalizedImageKey(url)));
