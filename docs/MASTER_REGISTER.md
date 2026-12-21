@@ -1042,7 +1042,7 @@ The authenticated AI Search area now includes an iNaturalist photograph-search p
 
 ### Latest image attachment checkpoint — 21 December 2026
 
-- Fish research records: 598 total. Current source-code audit: 35 have non-empty image URLs (23 already marked `cleared`, 8 new `needs_review` candidates from fish batch 01, plus 4 older URL/status combinations that need reconciliation); 6 records are marked `no_match_found`. Most fish records still have no image URL. Continue immediately with the remaining fish records; do not treat research notes or search results as attached images.
+- Fish research records: 598 total. Current source-code audit: 36 have non-empty image URLs (23 already marked `cleared`, 9 new `needs_review` candidates from fish batch 01, plus 4 older URL/status combinations that need reconciliation); 5 records are marked `no_match_found`. Most fish records still have no image URL. Continue immediately with the remaining fish records; do not treat research notes or search results as attached images.
 - Mollusc research records: 23 total. Current source-code audit: 13 have non-empty image URLs and are marked `needs_review`; 10 have `no_match_found` recorded for the discovery pass. No mollusc candidate in this batch is counted as cleared.
 - Fish candidate details: `research/catalogue/image-search/fish-image-candidate-attachment-batch-01.md`.
 - Mollusc candidate details: `research/catalogue/image-search/mollusc-image-candidate-attachment-batch-01.md`.
