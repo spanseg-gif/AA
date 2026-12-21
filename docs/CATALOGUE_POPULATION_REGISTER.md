@@ -334,5 +334,6 @@ Repairs are committed on `fix/verification-blockers-852` in `docs/VERIFICATION_F
 - Image URL checks now use sequential GET range requests, a descriptive User-Agent, and numeric/date Retry-After handling. HTTP 429/503 remain inconclusive/unverified, not broken.
 - Existing catalogue-inventory history and count-decrease checks are retained. No image assignment or organism count is removed by this repair.
 - GitHub Actions updated to current major action versions to address the Node.js 20 deprecation warning; live verification has a 60-minute timeout.
+- Also repaired the Run #853 research-image-discovery workflow's missing `actions: write` permission for dispatching the Pages deployment. Its 139 eligible image candidates still had no licensed observations, so this permission fix does not claim new images were discovered.
 - Full details and acceptance criteria: `docs/IMAGE_VERIFICATION_STAGE_1_FIX.md`.
 - Status: **Implemented not yet verified**. Pull-request build and post-merge live verification are still required. Image coverage remains at the last measured GitHub-only baseline until new image assignments are separately researched and deployed.
