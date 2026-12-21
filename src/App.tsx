@@ -322,6 +322,7 @@ function App() {
   const [compatibilityMessage, setCompatibilityMessage] = useState('');
   const [compatibilityCandidate, setCompatibilityCandidate] = useState('');
   const [compatibilityCandidateId, setCompatibilityCandidateId] = useState('');
+  const [compatibilityWaterType, setCompatibilityWaterType] = useState<WaterType | ''>('');
   const [tanks, setTanks] = useState<Tank[]>([]);
   const [, setDemoFishName] = useState(DEMO_FISH[0]);
   const [selectedTankId, setSelectedTankId] = useState('');
@@ -357,6 +358,7 @@ function App() {
     setSelectedResearchCandidate(null);
     setCompatibilityCandidate('');
     setCompatibilityCandidateId('');
+    setCompatibilityWaterType('');
     setSelectedTankId('');
     setCompatibilitySpecies(['', '']);
     setCompatibilityMessage('');
@@ -405,11 +407,14 @@ function App() {
   const compatibilitySubjects = compatibilityCandidate
     ? [{name:compatibilityCandidate,group:SELECTABLE_CATALOGUE_ORGANISMS.find(item=>item.id===compatibilityCandidateId)?.mainCategory || 'Proposed addition',quantity:1,catalogueId:compatibilityCandidateId || undefined}, ...(selectedCompatibilityTank?.fish || []).map(f => ({name:f.name,group:f.group,quantity:f.quantity,catalogueId:f.catalogueId})), ...(selectedCompatibilityTank?.plantEntries || []).map(p => ({name:p.name,group:'Plant',quantity:p.quantity || 1,catalogueId:p.catalogueId}))]
     : compatibilitySpecies.slice(0,2).filter(id=>id.trim()).map(id=>{const record=SELECTABLE_CATALOGUE_ORGANISMS.find(item=>item.id===id);return {name:record?.commonName || id,group:record?.mainCategory,catalogueId:id,quantity:1};});
+  const effectiveCompatibilityWaterType = compatibilityCandidate && selectedCompatibilityTank?.waterType
+    ? selectedCompatibilityTank.waterType as WaterType
+    : compatibilityWaterType;
   const compatibilityTankContext = compatibilityCandidate && selectedCompatibilityTank ? {
-    name:selectedCompatibilityTank.name,waterType:selectedCompatibilityTank.waterType,volume:selectedCompatibilityTank.volume,
+    name:selectedCompatibilityTank.name,waterType:effectiveCompatibilityWaterType,volume:selectedCompatibilityTank.volume,
     length:selectedCompatibilityTank.length,width:selectedCompatibilityTank.width,height:selectedCompatibilityTank.height,
     parameters:selectedCompatibilityTank.parameters
-  } : undefined;
+  } : effectiveCompatibilityWaterType ? { waterType: effectiveCompatibilityWaterType } : undefined;
 
   const descriptions: Partial<Record<Page, string>> = {
     'Research Library': 'Browse the researched organism information records in Batch 001 and Batch 002.',
@@ -1063,13 +1068,15 @@ function App() {
                         {(selectedCompatibilityTank.plantEntries||[]).map(p=><p key={p.id}>{p.quantity||1} × {p.name} (Plant)</p>)}
                         {!(selectedCompatibilityTank.fish||[]).length&&!(selectedCompatibilityTank.plantEntries||[]).length&&<p>No current inhabitants or plants are recorded. Add them in My Aquarium for a complete community assessment.</p>}
                         <p>Water type: {selectedCompatibilityTank.waterType||'not entered'} · Volume: {selectedCompatibilityTank.volume||'not entered'} L · Temperature: {selectedCompatibilityTank.parameters?.temperature||'not entered'} · pH: {selectedCompatibilityTank.parameters?.ph||'not entered'}</p>
+                        {!selectedCompatibilityTank.waterType && <label className="species-entry"><span>Select this tank’s water type before assessing</span><select value={compatibilityWaterType} onChange={event=>setCompatibilityWaterType(event.target.value as WaterType | '')}><option value="">Choose water type…</option><option value="Freshwater">Freshwater</option><option value="Marine">Marine / saltwater</option><option value="Brackish">Brackish</option></select></label>}
                       </> : <p>Tank not found. Return to My Aquarium and select it again.</p>}
                       <div className="cross-note"><AlertCircle size={17}/>All recorded tank animals and plants are included. Missing organism evidence or tank readings remain unknown; this is not a safety guarantee.</div>
                       <button className="text-button" onClick={()=>{setCompatibilityCandidate('');setCompatibilityCandidateId('');setSelectedTankId('');setCompatibilitySpecies(['','']);setCompatibilityMessage('');}}>Exit My Aquarium check</button>
                     </div>
                   ) : (
                     <>
-                      <p>Choose exactly two organisms or aquarium items to compare directly. This standalone check does not use a saved tank or tank conditions.</p>
+                      <p>Choose the water type first, then select exactly two organisms or aquarium items. The checker is available for freshwater, marine and brackish aquariums; this standalone check does not use a saved tank.</p>
+                      <label className="species-entry"><span>Water type</span><select value={compatibilityWaterType} onChange={event=>setCompatibilityWaterType(event.target.value as WaterType | '')}><option value="">Choose water type…</option><option value="Freshwater">Freshwater</option><option value="Marine">Marine / saltwater</option><option value="Brackish">Brackish</option></select></label>
                       <div className="species-compare-grid">
                         {compatibilitySpecies.slice(0,2).map((species,index)=><label className="species-entry" key={index}><span>{index===0?'First item':'Second item'}</span><select value={species} onChange={event=>{const next=[...compatibilitySpecies.slice(0,2)];next[index]=event.target.value;setCompatibilitySpecies(next);setCompatibilityMessage('');}}><option value="">Choose an organism or plant…</option>{SELECTABLE_CATALOGUE_ORGANISMS.map(record=><option key={record.id} value={record.id}>{record.commonName}{record.kind==='plant'?' (plant)':record.status==='research-candidate'?' (research candidate)':''}</option>)}</select></label>)}
                       </div>
@@ -1077,7 +1084,7 @@ function App() {
                     </>
                   )}
                   {compatibilityMessage&&<div className="cross-note"><AlertCircle size={17}/>{compatibilityMessage}</div>}
-                  <CompatibilityAssessment subjects={compatibilitySubjects} tank={compatibilityTankContext} title={compatibilityCandidate?'Proposed addition vs entire tank community':'Direct comparison · exactly two items'}/>
+                  {(!compatibilityCandidate && !compatibilityWaterType) ? <div className="cross-note"><AlertCircle size={17}/>Select Freshwater, Marine or Brackish before running a standalone comparison. The water type helps check whether each selected organism is suitable for that environment.</div> : <CompatibilityAssessment subjects={compatibilitySubjects} tank={compatibilityTankContext} title={compatibilityCandidate?'Proposed addition vs entire tank community':'Direct comparison · exactly two items'}/ >}
                   <div className="compatibility-checklist"><h3>Factors considered when evidence is available</h3><div className="group-grid">{['Aggression and territory','Fin-nipping and harassment','Predation and prey size','Adult size and tank footprint','Water parameters and salinity','Group size, age and sex','Breeding behaviour','Food and habitat-zone competition','Life stage and individual variation'].map(item=><span className="group-chip static-chip" key={item}>{item}</span>)}</div></div>
                   <p className="topic-help">The local evidence check may not contain verified information for every organism, especially plants and research candidates. Unresolved results must remain unknown; do not treat missing evidence as compatibility.</p>
                 </div>
@@ -1096,7 +1103,7 @@ function App() {
                 </div>
               )}
 
-              {active === 'My Aquarium' && <MyAquarium onTanksChange={next => setTanks(next as unknown as Tank[])} onSelectTank={setSelectedTankId} onCheckAddition={(id,candidateId)=>{const record=SELECTABLE_CATALOGUE_ORGANISMS.find(item=>item.id===candidateId);navigate('Compatibility Checker');setSelectedTankId(id);setCompatibilityCandidate(record?.commonName || '');setCompatibilityCandidateId(candidateId);setCompatibilitySpecies(['','']);setCompatibilityMessage('');}} />}
+              {active === 'My Aquarium' && <MyAquarium onTanksChange={next => setTanks(next as unknown as Tank[])} onSelectTank={setSelectedTankId} onCheckAddition={(id,candidateId)=>{const record=SELECTABLE_CATALOGUE_ORGANISMS.find(item=>item.id===candidateId);navigate('Compatibility Checker');setSelectedTankId(id);setCompatibilityWaterType((tanks.find(t=>t.id===id)?.waterType as WaterType) || '');setCompatibilityCandidate(record?.commonName || '');setCompatibilityCandidateId(candidateId);setCompatibilitySpecies(['','']);setCompatibilityMessage('');}} />}
               {active === 'Beginner Tank' && (
                 <div className="beginner-tank-page">
                   <div className="selection-block">
