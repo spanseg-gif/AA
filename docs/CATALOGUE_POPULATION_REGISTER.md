@@ -338,3 +338,10 @@ Repairs are committed on `fix/verification-blockers-852` in `docs/VERIFICATION_F
 - First post-merge live attempt (`50884186982`) built and deployed successfully but the expanded verifier stopped at its overly specific Fresh Water button selector before catalogue traversal. Follow-up branch `fix/stage1-mobile-route-detection` uses the generic visible water-card selector, waits for network idle, and captures startup diagnostics/screenshot on failure.
 - Full details and acceptance criteria: `docs/IMAGE_VERIFICATION_STAGE_1_FIX.md`.
 - Status: **Implemented not yet verified**. PR #19 is merged; the first post-merge live traversal failed before opening catalogue routes. Follow-up build and live verification are required. Image coverage remains at the last measured GitHub-only baseline until new image assignments are separately researched and deployed.
+
+
+### Stage 1 rate-limit efficiency follow-up
+
+- The full live test was running longer than expected because the URL checker retried every rate-limited image URL. The next follow-up checks each URL once and applies a host-level cooldown after HTTP 429/503, recording the affected URLs as unverified rather than broken.
+- Lazy-image decode wait is capped at five seconds; each URL request has a 12-second timeout.
+- Branch: `fix/image-check-rate-limit-cooldown`. Status: **Implemented not yet verified**; PR/build/live verification pending.
