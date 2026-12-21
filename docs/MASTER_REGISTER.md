@@ -1049,3 +1049,13 @@ The authenticated AI Search area now includes an iNaturalist photograph-search p
 - Every future image batch must update the exact organism record with `imageUrl`, `imageSourceUrl`, `imageCredit`, `imageLicense`, `imageStatus`, and review notes. Never count an image as attached unless a non-empty URL exists on the matching record.
 
 - Additional fish image candidates: `research/catalogue/image-search/fish-image-candidate-attachment-batch-02.md`.
+
+## 21 December 2026 — mobile tank layout and navigation drawer correction
+
+- User reported that the My Aquarium “Thinking of adding another inhabitant?” area was misaligned on a phone and that the three-line mobile navigation drawer could not be scrolled far enough to reach lower tools such as Fault Finding.
+- Source inspection found the mobile sidebar was fixed to the viewport but had no vertical overflow scrolling. The mobile tank editor had nested grid/flex children without a consistent zero-minimum-width constraint, allowing controls to exceed their available width on narrow screens.
+- CSS correction committed in `src/styles.css`, commit `cf4c50bebc7f26d96d13c963a60c85e7597ac8f6`:
+  - Make the mobile navigation drawer vertically scrollable with contained touch scrolling and safe-area bottom padding.
+  - Constrain the My Aquarium panels, tank card, workspace, dashboard content and proposed-inhabitant controls to the available viewport width.
+  - Prevent horizontal overflow inside the tank workspace.
+- **Verification status: code committed; build, deployment and live mobile interaction retest are not yet confirmed.** Do not mark this fix verified until the exact commit passes GitHub Actions and the live phone-width drawer and inhabitant form are tested.
