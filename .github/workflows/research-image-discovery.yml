@@ -1,0 +1,44 @@
+name: Research image discovery
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'src/data/catalogue-research.ts'
+      - 'scripts/discover-research-images.mjs'
+      - '.github/workflows/research-image-discovery.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: research-image-discovery
+  cancel-in-progress: false
+
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Discover licensed species photos
+        run: node scripts/discover-research-images.mjs
+      - name: Commit image candidates and audit report
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/data/research-image-candidates.json research/catalogue/image-search/
+          if git diff --cached --quiet; then
+            echo "No new image candidates or report changes."
+          else
+            git commit -m "Add researched iNaturalist image candidates"
+            git push
+          fi
