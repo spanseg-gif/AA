@@ -1,21 +1,22 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-20T23:49:27.693Z",
-  "sourceCommit": "c80aed068a033d67f715d36c75b3c861aec2f122",
+  "generatedAt": "2026-12-21T18:08:40.522Z",
+  "sourceCommit": "3400d48f270266909d37156331b31f1d236f2a8a",
   "categories": {
     "fish": {
       "label": "Fish",
       "totalRecords": 735,
-      "recordsWithImages": 39,
-      "recordsWithoutImages": 696,
-      "imageCoveragePercent": 5.3,
+      "recordsWithImages": 44,
+      "recordsWithoutImages": 691,
+      "imageCoveragePercent": 6,
       "imageStatusCounts": {
         "status_missing": 7,
-        "needs_review": 5,
+        "needs_review": 10,
         "cleared": 27,
         "no_match_found": 7,
-        "no_image_assigned": 688,
-        "rejected_identity": 1
+        "no_image_assigned": 682,
+        "rejected_identity": 1,
+        "permission_required": 1
       },
       "recordIds": [
         "acanthicus-adonis",
@@ -785,12 +786,17 @@
         "paracheirodon-innesi",
         "peckoltia-compta",
         "placidochromis-phenochilus",
+        "pleco-l001",
         "poecilia-reticulata",
         "pseudetroplus-maculatus",
         "puntigrus-tetrazona",
         "puntius-titteya",
         "rineloricaria-lanceolata",
+        "rineloricaria-parva",
         "scatophagus-argus",
+        "sturisoma-aureum",
+        "sturisoma-barbatum",
+        "sturisoma-panamense",
         "syncrossus-hymenophysa",
         "trigonostigma-espei",
         "xiphophorus-maculatus"
@@ -820,10 +826,15 @@
         "https://commons.wikimedia.org/wiki/Special:FilePath/Neonsalmler_Paracheirodon_innesi.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Panaqolus_sp._L204.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Peckoltia_compta_L134.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Pterygoplichthys_joselimaianus.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Puntius_tetrazona001.JPG?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Puntius_titteya.JPG?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Rineloricaria_lanceolata_01.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Rineloricaria_parva.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Scatophagus_argus.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Sturisoma_aureum_Richard_Bartz.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Sturisoma_barbatum.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Sturisoma_panamense.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Syncrossus_hymenophysa_Bleeker.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Trigonostigma_espei.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Two_Xiphophorus_maculatus_in_aquarium.jpg?width=900",
@@ -860,11 +871,14 @@
     "snails": {
       "label": "Snails and molluscs",
       "totalRecords": 27,
-      "recordsWithImages": 0,
-      "recordsWithoutImages": 27,
-      "imageCoveragePercent": 0,
+      "recordsWithImages": 17,
+      "recordsWithoutImages": 10,
+      "imageCoveragePercent": 63,
       "imageStatusCounts": {
-        "no_image_assigned": 27
+        "needs_review": 12,
+        "no_match_found": 10,
+        "cleared": 1,
+        "status_missing": 4
       },
       "recordIds": [
         "anentome-helena",
@@ -895,8 +909,44 @@
         "za-marine-trochus-nigropunctatus",
         "za-marine-turbo-coronatus"
       ],
-      "imageRecordIds": [],
-      "imageUrls": []
+      "imageRecordIds": [
+        "anentome-helena",
+        "clithon-corona",
+        "faunus-ater",
+        "helisoma-duryi",
+        "melanoides-tuberculata",
+        "pomacea-diffusa",
+        "za-marine-cerithium-citrinum",
+        "za-marine-clanculus-atricatena",
+        "za-marine-conus-biliosus",
+        "za-marine-conus-ebraeus",
+        "za-marine-conus-namocanus",
+        "za-marine-dactylastele-burnupi",
+        "za-marine-hydatina-physis",
+        "za-marine-nerita-albicilla",
+        "za-marine-scutus-unguis",
+        "za-marine-strombus-mutabilis",
+        "za-marine-trochus-nigropunctatus"
+      ],
+      "imageUrls": [
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Anentome_Helena.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/CONEHEBRAIQUE.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Cerithium_citrinum_001.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Clanculus_atricatena_002.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Clithon_corona,_Horned_nerite_snail_from_the_Philippines_01.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Conus_biliosus_1.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Conus_namocanus_1.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Faunus_aterr.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Hydatina_physis.png?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Melanoides_tuberculatus.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Naturalis_Biodiversity_Center_-_RMNH.MOL.143595_-_Trochus_nigropunctatus_Reeve,_1861_-_Trochidae_-_Mollusc_shell.jpeg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Nerita_albicilla_%289274058332%29.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Planorbella_duryi_shell.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Pomacea_diffusa_%2851714970375%29.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Scutus_unguis.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Strombus_mutabilis_%289274040516%29.jpg?width=900",
+        "https://upload.wikimedia.org/wikipedia/commons/4/41/Adolphe_Millot_mollusques_troque_de_Burch.jpg"
+      ]
     },
     "otherInvertebrates": {
       "label": "Other invertebrates",
@@ -1576,16 +1626,16 @@
     "repositoryPublishedProfiles": 0,
     "externalDatabaseProfileRecords": "not queried by this GitHub source inventory",
     "plantRecords": 340,
-    "imageAssignments": 159,
-    "recordsWithoutImages": 954,
+    "imageAssignments": 181,
+    "recordsWithoutImages": 932,
     "imageRights": {
-      "cleared": 27,
-      "needsReview": 5,
-      "permissionRequired": 0,
+      "cleared": 28,
+      "needsReview": 22,
+      "permissionRequired": 1,
       "notReusable": 0,
       "rejectedIdentity": 1,
-      "noMatchFound": 7,
-      "assignedButStatusMissing": 7
+      "noMatchFound": 17,
+      "assignedButStatusMissing": 11
     }
   }
 }
