@@ -40,5 +40,14 @@ jobs:
             echo "No new image candidates or report changes."
           else
             git commit -m "Add researched iNaturalist image candidates"
-            git push
+            for attempt in 1 2 3; do
+              git fetch origin main
+              git rebase origin/main
+              if git push; then
+                exit 0
+              fi
+              sleep $((attempt * 3))
+            done
+            echo "Could not push image discovery results after three attempts."
+            exit 1
           fi
