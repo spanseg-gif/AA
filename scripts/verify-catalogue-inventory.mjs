@@ -214,34 +214,34 @@ if (hasHistory) {
 // Validate every unique assigned image URL. Use modest concurrency and retry transient
 // Wikimedia/CDN rate limits; a 429/503 is inconclusive, not proof that an image is broken.
 const uniqueUrls = [...new Set(imageUrls)];
-const concurrency = 3;
+const concurrency = 2;
 let cursor = 0;
+const requestWithRetries = async (url, options) => {
+  let response;
+  for (let attempt = 0; attempt < 5; attempt++) {
+    response = await fetch(url, {...options, redirect: 'follow', signal: AbortSignal.timeout(20000)});
+    if (response.status !== 429 && response.status !== 503) return response;
+    if (attempt < 4) {
+      const retryAfter = Number(response.headers.get('retry-after'));
+      const delayMs = Number.isFinite(retryAfter) && retryAfter > 0
+        ? Math.min(retryAfter * 1000, 30000)
+        : Math.min(2000 * (2 ** attempt), 30000);
+      await new Promise(resolve => setTimeout(resolve, delayMs));
+    }
+  }
+  return response;
+};
 const checkWorker = async () => {
   while (cursor < uniqueUrls.length) {
     const url = uniqueUrls[cursor++];
     try {
-      let response;
-      for (let attempt = 0; attempt < 3; attempt++) {
-        response = await fetch(url, { method: 'HEAD', redirect: 'follow', signal: AbortSignal.timeout(20000) });
-        if (response.status === 429 || response.status === 503) {
-          if (attempt < 2) {
-            await new Promise(resolve => setTimeout(resolve, 1500 * (attempt + 1)));
-            continue;
-          }
-          break;
-        }
-        if (!response.ok || !/^image\//i.test(response.headers.get('content-type') || '')) {
-          response = await fetch(url, { method: 'GET', headers: { Range: 'bytes=0-1023' }, redirect: 'follow', signal: AbortSignal.timeout(20000) });
-        }
-        if ((response.status === 429 || response.status === 503) && attempt < 2) {
-          await new Promise(resolve => setTimeout(resolve, 1500 * (attempt + 1)));
-          continue;
-        }
-        break;
+      let response = await requestWithRetries(url, {method: 'HEAD'});
+      if (!response.ok || !/^image\//i.test(response.headers.get('content-type') || '')) {
+        response = await requestWithRetries(url, {method: 'GET', headers: {Range: 'bytes=0-1023'}});
       }
       const type = response?.headers.get('content-type') || '';
       if (response && (response.status === 429 || response.status === 503)) {
-        report.imageChecks.skipped.push({url,status:response.status,reason:'temporary host rate limit; retry needed'});
+        report.imageChecks.skipped.push({url,status:response.status,reason:'temporary host rate limit after exponential backoff; still unverified'});
       } else if (!response?.ok || !/^image\//i.test(type)) {
         report.imageChecks.broken.push({url,status:response?.status ?? 'no-response',contentType:type});
       } else {
@@ -282,11 +282,16 @@ if (siteUrl) {
     browserDiagnostics.rootHtml = (await page.locator('#root').innerHTML().catch(() => '')).slice(0,5000);
     browserDiagnostics.bodyText = (await page.locator('body').innerText().catch(() => '')).slice(0,3000);
     report.browserDiagnostics = browserDiagnostics;
-    const rendered = await page.locator('img').evaluateAll(nodes => nodes
-      .filter(img => img.complete && img.naturalWidth > 0)
-      .map(img => img.currentSrc || img.src));
     const assigned = new Set(uniqueUrls);
-    const matched = [...new Set(rendered)].filter(url => assigned.has(url));
+    const renderedCatalogueImageUrls = new Set();
+    const collectRenderedCatalogueImages = async targetPage => {
+      const rendered = await targetPage.locator('img').evaluateAll(nodes => nodes
+        .filter(img => img.complete && img.naturalWidth > 0)
+        .map(img => img.currentSrc || img.src));
+      for (const url of rendered) if (assigned.has(url)) renderedCatalogueImageUrls.add(url);
+    };
+    // The home screen is a water-type launcher, not a catalogue listing. Catalogue
+    // images are measured after real group and organism-detail navigation below.
     // Reproduce a real narrow Android-sized viewport and capture the first screen.
     const mobileContext = await browser.newContext({
       viewport: { width: 390, height: 844 },
@@ -358,13 +363,16 @@ if (siteUrl) {
       await page.getByRole('button', {name:'Fish Freshwater fish groups', exact:true}).click();
       await page.locator('button.dashboard-tile').filter({has: page.locator('strong').getByText(group, {exact:true})}).click();
       await page.waitForTimeout(500);
+      await page.waitForTimeout(800);
+      await collectRenderedCatalogueImages(page);
       const heading = (await page.locator('.selection-title h2').first().textContent())?.trim() || '';
       const entries = await page.locator('.organism-card-open').count();
       let detailOpened = false;
       if (entries > 0) {
         await page.locator('.organism-card-open').first().click();
-        await page.waitForTimeout(700);
+        await page.waitForTimeout(900);
         detailOpened = await page.locator('.organism-directory-card').count() > 0;
+        await collectRenderedCatalogueImages(page);
       }
       const visibleError = await page.locator('body').innerText();
       if (/Invalid URL string|ERR_INVALID_URL/i.test(visibleError)) invalidUrlErrors.push({source:'visible-page',group,message:'Invalid URL string shown in page'});
@@ -374,11 +382,13 @@ if (siteUrl) {
     if (categoryNavigation.some(check => !check.passed)) failures.push('Fish category navigation failed for: ' + categoryNavigation.filter(check=>!check.passed).map(check=>check.group).join(', '));
     if (invalidUrlErrors.length) failures.push('Invalid URL errors detected while opening fish categories: ' + JSON.stringify(invalidUrlErrors));
     report.liveRendering = {
-      status: matched.length ? 'partial-render-confirmed' : 'no-catalogue-images-detected-on-initial-route',
-      renderedCatalogueImages: matched.length,
-      note: 'Initial route image rendering plus in-app Puffers, Loaches and Cichlids navigation/detail checks were exercised in this run.',
+      status: renderedCatalogueImageUrls.size ? 'catalogue-images-rendered-on-tested-category-detail-routes' : 'no-assigned-catalogue-images-detected-on-tested-category-detail-routes',
+      renderedCatalogueImages: renderedCatalogueImageUrls.size,
+      renderedImageUrls: [...renderedCatalogueImageUrls].sort(),
+      testedCategoryRoutes: categoryNavigation.map(check => check.group),
+      note: 'Image rendering is measured after opening actual Puffers, Loaches and Cichlids catalogue routes and organism detail views. The water-type launcher is not treated as a catalogue listing.',
     };
-    if (!matched.length) warnings.push('No assigned catalogue image was detected on the initial published route.');
+    if (!renderedCatalogueImageUrls.size) warnings.push('No assigned catalogue image was detected on the tested category/detail routes; this is a rendering warning, not a homepage-only failure.');
   } catch (e) {
     report.liveRendering = {status:'failed-to-inspect',renderedCatalogueImages:0,error:String(e.message || e)};
     failures.push('Live rendering inspection failed: ' + String(e.message || e));

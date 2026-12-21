@@ -318,3 +318,8 @@ This batch contains 20 native/wetland research previews. **15/20** now have spec
 
 
 Taxonomic reconciliation in this batch: Kew POWO's accepted names are used for Pontederia africana (formerly Monochoria africana), Schoenoplectiella articulata (formerly Schoenoplectus articulatus) and Cyperus nitidus (formerly Pycreus nitidus). Former names remain in searchable aliases. No unsupported common name is assigned to Pontederia africana.
+
+
+## Run 852 verification repairs — 21 December 2026
+
+Repairs are committed on `fix/verification-blockers-852` in `docs/VERIFICATION_FIX_RUN_852.md`. The L002 HTTP 403 image assignment was withdrawn pending reuse permission; its organism record remains. Dactylastele burnupi now uses an exact-taxon historic public-domain shell illustration instead of the blocked MNHN media endpoint. The image checker now retries 429/503 with exponential backoff and honours Retry-After. Live-image measurement now samples actual Puffers, Loaches and Cichlids category/detail routes rather than interpreting the water-type launcher as a catalogue page. Expected image assignments after the repair: 181 (down one intentionally); organism record count unchanged. Awaiting merge, a fresh main-branch workflow, live visual check and successful durable-baseline update. No deployment success is claimed yet.
