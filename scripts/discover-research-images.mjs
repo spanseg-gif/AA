@@ -72,7 +72,7 @@ function queryScientificName(value) {
   const match = String(value || '').match(/^([A-Z][a-z-]+) ([a-z][a-z-]+)/);
   if (!match) return '';
   const remainder = String(value).slice(match[0].length);
-  if (/\b(complex|provisional|unresolved|cf\.|aff\.|sp\.|spp\.|sensu)\b/i.test(remainder) || /\\//.test(remainder)) return '';
+  if (/\b(complex|provisional|unresolved|cf\.|aff\.|sp\.|spp\.|sensu)\b/i.test(remainder) || /\//.test(remainder)) return '';
   return match[1] + ' ' + match[2];
 }
 
@@ -134,7 +134,8 @@ for (let index = 0; index < eligible.length; index++) {
   const record = eligible[index];
   try {
     const url = new URL('https://api.inaturalist.org/v1/observations');
-    const queryName = queryScientificName(record.scientificName);\n    url.searchParams.set('taxon_name', queryName);
+    const queryName = queryScientificName(record.scientificName);
+    url.searchParams.set('taxon_name', queryName);
     url.searchParams.set('photos', 'true');
     url.searchParams.set('quality_grade', 'research');
     url.searchParams.set('photo_license', 'cc0,cc-by,cc-by-sa');
