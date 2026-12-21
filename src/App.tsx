@@ -24,7 +24,7 @@ type TankFish = { id: string; name: string; quantity: number; group?: string; ca
 type Tank = { id: string; name: string; waterType: string; volume: string; length?: string; width?: string; height?: string; fish: TankFish[]; plants?: string; plantEntries?: {id:string;name:string;scientificName?:string;catalogueId?:string;catalogueStatus?:string;quantity?:number;notes?:string}[]; equipment?: string; readings?: string; treatments?: string; history?: string; parameters?:Record<string,string> };
 type FaultReport = { id:string; tankName:string; symptom:string; affected:string; started:string; progress:string; changes:string; readings:string; createdAt:string };
 const DEMO_FISH = AQUARIUM_CATALOG.filter(record => record.kind === 'species').map(record => record.commonName);
-const SELECTABLE_CATALOGUE_ORGANISMS = AQUARIUM_CATALOG.filter(record => record.status !== 'legal-review' && (record.mainCategory !== 'Fish' || record.status === 'published') && (record.kind === 'species' || record.kind === 'research-candidate')).sort((a,b) => a.commonName.localeCompare(b.commonName));
+const SELECTABLE_CATALOGUE_ORGANISMS = AQUARIUM_CATALOG.filter(record => record.status !== 'legal-review' && (record.mainCategory !== 'Fish' || record.status === 'published') && (record.kind === 'species' || record.kind === 'research-candidate' || record.kind === 'plant')).sort((a,b) => a.commonName.localeCompare(b.commonName));
 type Page = 'Home' | 'Project Progress' | 'Research Library' | 'Fresh Water' | 'Marine Water' | 'Brackish Water' | 'Chemistry' | 'Food' | 'AI Search' | 'My Aquarium' | 'Beginner Tank' | 'Fault Finding' | 'Compatibility Checker';
 const primaryPages: { name: Page; icon: typeof Fish; description: string }[] = [
   { name: 'Fresh Water', icon: Waves, description: 'Explore freshwater fish, crustaceans, snails, plants and other life.' },
@@ -399,12 +399,10 @@ function App() {
   const selectedFoodGuide = FOOD_GUIDES.find(item => item.id === foodTopic) ?? FOOD_GUIDES[0];
   const selectedFoodFish = FISH_PREVIEW_RECORDS.find(item => item.id === foodSpeciesId) ?? FISH_PREVIEW_RECORDS[0];
   const selectedCompatibilityTank = tanks.find(t => t.id === selectedTankId);
-  const compatibilitySubjects = compatibilityCandidate === '__whole_tank__'
-    ? [...(selectedCompatibilityTank?.fish || []).map(f => ({name:f.name,group:f.group,quantity:f.quantity,catalogueId:f.catalogueId})), ...(selectedCompatibilityTank?.plantEntries || []).map(p => ({name:p.name,group:'Plant',quantity:p.quantity || 1,catalogueId:p.catalogueId}))]
-    : compatibilityCandidate
-      ? [{name:compatibilityCandidate,group:'Proposed addition',quantity:1,catalogueId:compatibilityCandidateId || undefined}, ...(selectedCompatibilityTank?.fish || []).map(f => ({name:f.name,group:f.group,quantity:f.quantity,catalogueId:f.catalogueId})), ...(selectedCompatibilityTank?.plantEntries || []).map(p => ({name:p.name,group:'Plant',quantity:p.quantity || 1,catalogueId:p.catalogueId}))]
-      : compatibilitySpecies.filter(id=>id.trim()).map(id=>{const record=SELECTABLE_CATALOGUE_ORGANISMS.find(item=>item.id===id);return {name:record?.commonName || id,catalogueId:id,quantity:1};});
-  const compatibilityTankContext = selectedCompatibilityTank ? {
+  const compatibilitySubjects = compatibilityCandidate
+    ? [{name:compatibilityCandidate,group:SELECTABLE_CATALOGUE_ORGANISMS.find(item=>item.id===compatibilityCandidateId)?.mainCategory || 'Proposed addition',quantity:1,catalogueId:compatibilityCandidateId || undefined}, ...(selectedCompatibilityTank?.fish || []).map(f => ({name:f.name,group:f.group,quantity:f.quantity,catalogueId:f.catalogueId})), ...(selectedCompatibilityTank?.plantEntries || []).map(p => ({name:p.name,group:'Plant',quantity:p.quantity || 1,catalogueId:p.catalogueId}))]
+    : compatibilitySpecies.slice(0,2).filter(id=>id.trim()).map(id=>{const record=SELECTABLE_CATALOGUE_ORGANISMS.find(item=>item.id===id);return {name:record?.commonName || id,group:record?.mainCategory,catalogueId:id,quantity:1};});
+  const compatibilityTankContext = compatibilityCandidate && selectedCompatibilityTank ? {
     name:selectedCompatibilityTank.name,waterType:selectedCompatibilityTank.waterType,volume:selectedCompatibilityTank.volume,
     length:selectedCompatibilityTank.length,width:selectedCompatibilityTank.width,height:selectedCompatibilityTank.height,
     parameters:selectedCompatibilityTank.parameters
@@ -1052,16 +1050,33 @@ function App() {
               {active === 'Compatibility Checker' && (
                 <div className={`selection-block compatibility-panel${compatibilityCandidate ? " tank-context-active" : ""}`}>
                   <h2>Compatibility Checker</h2>
-                  {compatibilityCandidate&&<div className="tank-compatibility-context"><h3>{compatibilityCandidate==='__whole_tank__'?'Check this tank’s current community':`Check ${compatibilityCandidate} against this tank`}</h3><p>{compatibilityCandidate==='__whole_tank__'?'The checker compares all recorded inhabitants and plants with the tank details.':'The checker compares this organism with every recorded fish, plant, shrimp, snail and other organism, including quantities and tank conditions.'}</p>{(()=>{const t=tanks.find(x=>x.id===selectedTankId);return t?<><h4>Existing tank community · {t.name}</h4>{(t.fish||[]).map(f=><p key={f.id}>{f.quantity} × {f.name} ({f.group||'Fish'})</p>)}{(t.plantEntries||[]).map(p=><p key={p.id}>{p.quantity||1} × {p.name} (Plant)</p>)}{!(t.fish||[]).length&&!(t.plantEntries||[]).length&&<p>No inhabitants are recorded yet. Add the current occupants to My Aquarium for a meaningful whole-tank check.</p>}<p>Water type: {t.waterType||'not entered'} · Volume: {t.volume||'not entered'} L · Temperature: {t.parameters?.temperature||'not entered'} · pH: {t.parameters?.ph||'not entered'}</p></>:<p>Tank not found. Return to My Aquarium and select it again.</p>})()}<div className="cross-note"><AlertCircle size={17}/>{compatibilityCandidate==='__whole_tank__'?'The evidence check below reviews the complete recorded tank community and available tank readings.':'The evidence check below compares the selected organism with the recorded community and tank readings.'} Missing species records remain unresolved; no safety guarantee is given.</div><button className="text-button" onClick={()=>{setCompatibilityCandidate('');setCompatibilityCandidateId('');setSelectedTankId('');}}>Exit tank compatibility check</button></div>}
-                  <div className="species-compare-grid">{compatibilitySpecies.map((species,index)=><label className="species-entry" key={index}><span>{'Species '+(index+1)}</span><select value={species} onChange={event=>{const next=[...compatibilitySpecies];next[index]=event.target.value;setCompatibilitySpecies(next);setCompatibilityMessage('');}}><option value="">Choose a catalogue organism…</option>{SELECTABLE_CATALOGUE_ORGANISMS.map(record=><option key={record.id} value={record.id}>{record.commonName}{record.status==='research-candidate'?' (research candidate)':''}</option>)}</select></label>)}</div>
-                  <div className="compare-actions">
-                    {compatibilitySpecies.length<4&&<button className="secondary-button" onClick={()=>setCompatibilitySpecies([...compatibilitySpecies,''])}><Plus size={15}/> Add another species</button>}
-                    <button className="primary-button" disabled={compatibilitySpecies.filter(x=>x.trim()).length<2} onClick={()=>setCompatibilityMessage('Comparison inputs are ready. Run the on-device evidence check below; AI review is available once a secure server endpoint is configured.')}>Prepare comparison <ChevronRight size={16}/></button>
-                  </div>
+                  {compatibilityCandidate ? (
+                    <div className="tank-compatibility-context">
+                      <h3>Proposed addition: {compatibilityCandidate}</h3>
+                      <p>This My Aquarium check compares one proposed organism with every animal and plant recorded in the selected tank, including quantities and the tank’s saved conditions.</p>
+                      {selectedCompatibilityTank ? <>
+                        <h4>Selected tank · {selectedCompatibilityTank.name}</h4>
+                        {(selectedCompatibilityTank.fish||[]).map(f=><p key={f.id}>{f.quantity} × {f.name} ({f.group||'Animal'})</p>)}
+                        {(selectedCompatibilityTank.plantEntries||[]).map(p=><p key={p.id}>{p.quantity||1} × {p.name} (Plant)</p>)}
+                        {!(selectedCompatibilityTank.fish||[]).length&&!(selectedCompatibilityTank.plantEntries||[]).length&&<p>No current inhabitants or plants are recorded. Add them in My Aquarium for a complete community assessment.</p>}
+                        <p>Water type: {selectedCompatibilityTank.waterType||'not entered'} · Volume: {selectedCompatibilityTank.volume||'not entered'} L · Temperature: {selectedCompatibilityTank.parameters?.temperature||'not entered'} · pH: {selectedCompatibilityTank.parameters?.ph||'not entered'}</p>
+                      </> : <p>Tank not found. Return to My Aquarium and select it again.</p>}
+                      <div className="cross-note"><AlertCircle size={17}/>All recorded tank animals and plants are included. Missing organism evidence or tank readings remain unknown; this is not a safety guarantee.</div>
+                      <button className="text-button" onClick={()=>{setCompatibilityCandidate('');setCompatibilityCandidateId('');setSelectedTankId('');setCompatibilitySpecies(['','']);setCompatibilityMessage('');}}>Exit My Aquarium check</button>
+                    </div>
+                  ) : (
+                    <>
+                      <p>Choose exactly two organisms or aquarium items to compare directly. This standalone check does not use a saved tank or tank conditions.</p>
+                      <div className="species-compare-grid">
+                        {compatibilitySpecies.slice(0,2).map((species,index)=><label className="species-entry" key={index}><span>{index===0?'First item':'Second item'}</span><select value={species} onChange={event=>{const next=[...compatibilitySpecies.slice(0,2)];next[index]=event.target.value;setCompatibilitySpecies(next);setCompatibilityMessage('');}}><option value="">Choose an organism or plant…</option>{SELECTABLE_CATALOGUE_ORGANISMS.map(record=><option key={record.id} value={record.id}>{record.commonName}{record.kind==='plant'?' (plant)':record.status==='research-candidate'?' (research candidate)':''}</option>)}</select></label>)}
+                      </div>
+                      <button className="text-button" onClick={()=>{setCompatibilitySpecies(['','']);setCompatibilityMessage('');}}>Clear both selections</button>
+                    </>
+                  )}
                   {compatibilityMessage&&<div className="cross-note"><AlertCircle size={17}/>{compatibilityMessage}</div>}
-                  <CompatibilityAssessment subjects={compatibilitySubjects} tank={compatibilityTankContext} title={compatibilityCandidate==='__whole_tank__'?'Whole-tank community assessment':compatibilityCandidate?'Proposed addition and current community':'Species and tankmate comparison'}/>
-                  <div className="compatibility-checklist"><h3>Factors the completed checker must assess</h3><div className="group-grid">{['Aggression and territory','Fin-nipping and harassment','Predation and prey size','Adult size and tank footprint','Water parameters and salinity','Group size, age and sex','Breeding behaviour','Food and habitat-zone competition','Life stage and individual variation'].map(item=><span className="group-chip static-chip" key={item}>{item}</span>)}</div></div>
-                  <p className="topic-help">A preliminary local evidence check is available below. The central catalogue includes research previews and unverified candidates as well as gaps. Only a confirmed species record with sufficient evidence can support a compatibility conclusion; unresolved results must remain unknown.</p>
+                  <CompatibilityAssessment subjects={compatibilitySubjects} tank={compatibilityTankContext} title={compatibilityCandidate?'Proposed addition vs entire tank community':'Direct comparison · exactly two items'}/>
+                  <div className="compatibility-checklist"><h3>Factors considered when evidence is available</h3><div className="group-grid">{['Aggression and territory','Fin-nipping and harassment','Predation and prey size','Adult size and tank footprint','Water parameters and salinity','Group size, age and sex','Breeding behaviour','Food and habitat-zone competition','Life stage and individual variation'].map(item=><span className="group-chip static-chip" key={item}>{item}</span>)}</div></div>
+                  <p className="topic-help">The local evidence check may not contain verified information for every organism, especially plants and research candidates. Unresolved results must remain unknown; do not treat missing evidence as compatibility.</p>
                 </div>
               )}
 
@@ -1078,7 +1093,7 @@ function App() {
                 </div>
               )}
 
-              {active === 'My Aquarium' && <MyAquarium onTanksChange={next => setTanks(next as unknown as Tank[])} onSelectTank={setSelectedTankId} onOpenCompatibility={id=>{setSelectedTankId(id);setCompatibilityCandidate('__whole_tank__');setCompatibilityCandidateId('');setCompatibilitySpecies(['','']);setCompatibilityMessage('');navigate('Compatibility Checker');}} onCheckAddition={(id,candidateId)=>{const record=SELECTABLE_CATALOGUE_ORGANISMS.find(item=>item.id===candidateId);setSelectedTankId(id);setCompatibilityCandidate(record?.commonName || '');setCompatibilityCandidateId(candidateId);setCompatibilitySpecies(['','']);setCompatibilityMessage('');navigate('Compatibility Checker');}} onCheckInhabitant={(id,name,catalogueId)=>{setSelectedTankId(id);const whole=name==='All tank inhabitants';setCompatibilityCandidate(whole?'__whole_tank__':name);setCompatibilityCandidateId(whole?'':catalogueId || '');setCompatibilitySpecies(whole?['','']:[catalogueId || '','']);setCompatibilityMessage('');navigate('Compatibility Checker');}} />}
+              {active === 'My Aquarium' && <MyAquarium onTanksChange={next => setTanks(next as unknown as Tank[])} onSelectTank={setSelectedTankId} onCheckAddition={(id,candidateId)=>{const record=SELECTABLE_CATALOGUE_ORGANISMS.find(item=>item.id===candidateId);setSelectedTankId(id);setCompatibilityCandidate(record?.commonName || '');setCompatibilityCandidateId(candidateId);setCompatibilitySpecies(['','']);setCompatibilityMessage('');navigate('Compatibility Checker');}} />}
               {active === 'Beginner Tank' && (
                 <div className="beginner-tank-page">
                   <div className="selection-block">
