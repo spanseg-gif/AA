@@ -271,7 +271,7 @@ const siteUrl = process.env.AA_SITE_URL;
 const normalizedImageKey = value => {
   try {
     const u = new URL(value);
-    return (u.origin + u.pathname).replace(/\/+$/, '').toLowerCase();
+    return (u.origin.toLowerCase() + u.pathname).replace(/\/+$/, '');
   } catch { return String(value || '').split('#')[0].toLowerCase(); }
 };
 if (siteUrl) {
@@ -324,7 +324,10 @@ if (siteUrl) {
         if (state.complete && state.naturalWidth>0 && url) {
           renderedImageUrls.add(url);
           const key=normalizedImageKey(url);
-          if (assignedKeys.has(key)) renderedAssignedKeys.add(key);
+          const declaredKey=normalizedImageKey(state.declared);
+          if (assignedKeys.has(key) || assignedKeys.has(declaredKey)) {
+            renderedAssignedKeys.add(assignedKeys.has(key) ? key : declaredKey);
+          }
         }
         imageObservations.push({route:routeLabel,...state});
       }
