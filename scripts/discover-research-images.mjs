@@ -17,7 +17,8 @@ const delay = ms => new Promise(resolve => setTimeout(resolve, ms));
 function extractObjects(text) {
   const marker = 'const CATALOGUE_RESEARCH_CANDIDATES_BASE';
   const markerIndex = text.indexOf(marker);
-  const arrayStart = text.indexOf('[', markerIndex);
+  const arrayAssignment = text.indexOf('= [', markerIndex);
+  const arrayStart = arrayAssignment < 0 ? -1 : arrayAssignment + 2;
   if (markerIndex < 0 || arrayStart < 0) throw new Error('Could not locate catalogue research array');
   const objects = [];
   let braceDepth = 0;
