@@ -323,3 +323,16 @@ Taxonomic reconciliation in this batch: Kew POWO's accepted names are used for P
 ## Run 852 verification repairs — 21 December 2026
 
 Repairs are committed on `fix/verification-blockers-852` in `docs/VERIFICATION_FIX_RUN_852.md`. The L002 HTTP 403 image assignment was withdrawn pending reuse permission; its organism record remains. Dactylastele burnupi now uses an exact-taxon historic public-domain shell illustration instead of the blocked MNHN media endpoint. The image checker now retries 429/503 with exponential backoff and honours Retry-After. Live-image measurement now samples actual Puffers, Loaches and Cichlids category/detail routes rather than interpreting the water-type launcher as a catalogue page. Expected image assignments after the repair: 181 (down one intentionally); organism record count unchanged. Awaiting merge, a fresh main-branch workflow, live visual check and successful durable-baseline update. No deployment success is claimed yet.
+
+
+## Stage 1 image verification repair — 2026-12-21
+
+- Run #853 (`50865502167`) passed build, deployment and live verification, but its image-render result was under-scoped: the browser test visited only Puffers, Loaches and Cichlids and compared exact loaded URL strings.
+- Repair branch: `fix/stage-1-image-verification`.
+- Updated live verification to traverse all three water types, visible categories and groups, nested Catfish groups, and each compact organism detail entry; scroll lazy images into view; wait for image decode; and match assigned URLs by normalized origin/path.
+- Report now separates per-record image assignments from unique URLs and records route coverage, details opened, rendered image elements, assigned URLs observed rendered, and assigned URLs not observed rendered.
+- Image URL checks now use sequential GET range requests, a descriptive User-Agent, and numeric/date Retry-After handling. HTTP 429/503 remain inconclusive/unverified, not broken.
+- Existing catalogue-inventory history and count-decrease checks are retained. No image assignment or organism count is removed by this repair.
+- GitHub Actions updated to current major action versions to address the Node.js 20 deprecation warning; live verification has a 60-minute timeout.
+- Full details and acceptance criteria: `docs/IMAGE_VERIFICATION_STAGE_1_FIX.md`.
+- Status: **Implemented not yet verified**. Pull-request build and post-merge live verification are still required. Image coverage remains at the last measured GitHub-only baseline until new image assignments are separately researched and deployed.
