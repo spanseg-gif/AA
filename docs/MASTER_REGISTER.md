@@ -1069,3 +1069,8 @@ The owner clarified that Aquarium Adventures must have exactly two compatibility
 2. **Standalone Compatibility Checker — item vs item:** exactly two organisms or aquarium items compared directly, with no selected tank context.
 
 Source changes now remove the individual-inhabitant and whole-community actions, include catalogue plants in the My Aquarium proposed-addition selector, and separate the standalone two-selector interface from the tank-context interface. The assessment engine still has limited species-backed local evidence; plants or other unsupported records must remain unresolved rather than being presented as compatible. Build, deployment, live interaction and acceptance tests are pending. Do not mark this feature verified.
+
+
+## 21 December 2026 — compatibility water-type selection (implementation in progress)
+
+The Compatibility Checker is a cross-water-type tool and must work for Freshwater, Marine and Brackish aquariums, not only whichever catalogue section the user last browsed. Standalone item-vs-item comparisons now require the user to select the water type first. My Aquarium proposed-addition checks use the selected tank's saved water type; if the tank has no water type recorded, the user must choose one before assessment. The assessment screens each selected organism against the canonical catalogue waterTypes mapping when available and flags mismatches or missing mapping as unresolved. This is only a preliminary water-type suitability screen: detailed pairwise care/behaviour evidence is still incomplete for most organism groups. Build, deployment and live verification pending.
