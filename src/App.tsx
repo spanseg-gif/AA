@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import {
-  Fish, Leaf, Search, Shell, Waves, Plus, ChevronRight, Droplets,
+  Fish, Leaf, Search, Shell, Waves, ChevronRight, Droplets,
   Menu, X, Sparkles, FlaskConical, AlertCircle, ArrowLeft, HeartPulse,
   Utensils, BookOpen, Layers3,
 } from 'lucide-react';
