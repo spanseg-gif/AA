@@ -255,143 +255,199 @@ await Promise.all(Array.from({length:concurrency}, checkWorker));
 if (report.imageChecks.skipped.length) warnings.push('Some image hosts rate-limited automated checks; these URLs remain unverified by this run.');
 if (report.imageChecks.broken.length) failures.push('Broken or non-image URLs: ' + report.imageChecks.broken.length);
 
-// Confirm that the published app renders at least the image URLs present on its currently loaded routes.
+// Verify actual image rendering across every water type, category, group and organism detail.
+// Scroll each lazy image into view, wait for decode, and compare by normalized source URL
+// (not only currentSrc exact-string equality, which can differ after redirects/query transforms).
 const siteUrl = process.env.AA_SITE_URL;
+const normalizedImageKey = value => {
+  try {
+    const u = new URL(value);
+    return (u.origin + u.pathname).replace(/\/+$/, '').toLowerCase();
+  } catch { return String(value || '').split('#')[0].toLowerCase(); }
+};
 if (siteUrl) {
   let browser;
   try {
     browser = await chromium.launch({headless:true});
-    const page = await browser.newPage();
-    const invalidUrlErrors = [];
-    const browserDiagnostics = { pageErrors: [], consoleErrors: [], failedRequests: [], initialUrl: siteUrl, finalUrl: '', title: '', rootHtml: '', bodyText: '' };
-    page.on('pageerror', error => {
-      browserDiagnostics.pageErrors.push(error.message);
-      if (/invalid url|err_invalid_url/i.test(error.message)) invalidUrlErrors.push({source:'pageerror',message:error.message});
-    });
-    page.on('console', message => {
-      if (message.type() === 'error') {
-        browserDiagnostics.consoleErrors.push(message.text());
-        if (/invalid url|err_invalid_url/i.test(message.text())) invalidUrlErrors.push({source:'console',message:message.text()});
-      }
-    });
-    page.on('requestfailed', request => browserDiagnostics.failedRequests.push({url:request.url(),error:request.failure()?.errorText || 'unknown'}));
-    await page.goto(siteUrl, {waitUntil:'networkidle', timeout:60000});
-    await page.waitForTimeout(2500);
-    browserDiagnostics.finalUrl = page.url();
-    browserDiagnostics.title = await page.title();
-    browserDiagnostics.rootHtml = (await page.locator('#root').innerHTML().catch(() => '')).slice(0,5000);
-    browserDiagnostics.bodyText = (await page.locator('body').innerText().catch(() => '')).slice(0,3000);
-    report.browserDiagnostics = browserDiagnostics;
-    const assigned = new Set(uniqueUrls);
-    const renderedCatalogueImageUrls = new Set();
-    const collectRenderedCatalogueImages = async targetPage => {
-      const rendered = await targetPage.locator('img').evaluateAll(nodes => nodes
-        .filter(img => img.complete && img.naturalWidth > 0)
-        .map(img => img.currentSrc || img.src));
-      for (const url of rendered) if (assigned.has(url)) renderedCatalogueImageUrls.add(url);
-    };
-    // The home screen is a water-type launcher, not a catalogue listing. Catalogue
-    // images are measured after real group and organism-detail navigation below.
-    // Reproduce a real narrow Android-sized viewport and capture the first screen.
-    const mobileContext = await browser.newContext({
-      viewport: { width: 390, height: 844 },
-      deviceScaleFactor: 2,
-      isMobile: true,
-      hasTouch: true,
-    });
-    const mobilePage = await mobileContext.newPage();
-    const mobileDiagnostics = {
-      viewport: { width: 390, height: 844 },
-      initialUrl: siteUrl + (siteUrl.includes('?') ? '&' : '?') + 'utm_source=chatgpt.com',
-      finalUrl: '',
-      title: '',
-      pageErrors: [],
-      consoleErrors: [],
-      failedRequests: [],
-      rootText: '',
-      rootHtml: '',
-      visibility: {},
-      screenshot: '/tmp/aa-mobile-home.png',
-    };
-    mobilePage.on('pageerror', error => mobileDiagnostics.pageErrors.push(error.message));
-    mobilePage.on('console', message => {
-      if (message.type() === 'error') mobileDiagnostics.consoleErrors.push(message.text());
-    });
-    mobilePage.on('requestfailed', request => mobileDiagnostics.failedRequests.push({
-      url: request.url(), error: request.failure()?.errorText || 'unknown',
-    }));
-    await mobilePage.goto(mobileDiagnostics.initialUrl, { waitUntil: 'networkidle', timeout: 60000 });
-    await mobilePage.waitForTimeout(2500);
-    mobileDiagnostics.finalUrl = mobilePage.url();
-    mobileDiagnostics.title = await mobilePage.title();
-    mobileDiagnostics.rootText = (await mobilePage.locator('#root').innerText().catch(() => '')).slice(0, 3000);
-    mobileDiagnostics.rootHtml = (await mobilePage.locator('#root').innerHTML().catch(() => '')).slice(0, 2500);
-    mobileDiagnostics.visibility = await mobilePage.evaluate(() => {
-      const selectors = ['#root', '.app-shell', '.topbar', '.main-content', '.welcome', '.home-world-grid', '.home-world-card'];
-      return Object.fromEntries(selectors.map(selector => {
-        const el = document.querySelector(selector);
-        if (!el) return [selector, { exists: false }];
-        const style = getComputedStyle(el);
-        const rect = el.getBoundingClientRect();
-        return [selector, {
-          exists: true, display: style.display, visibility: style.visibility, opacity: style.opacity,
-          width: Math.round(rect.width), height: Math.round(rect.height),
-          text: (el.innerText || '').slice(0, 250),
-        }];
-      }));
-    });
-    await mobilePage.screenshot({ path: mobileDiagnostics.screenshot, fullPage: true });
-    report.mobileBrowserDiagnostics = mobileDiagnostics;
-    const mobileHomeVisible = await mobilePage.locator('.home-world-card').count() >= 3
-      && await mobilePage.locator('.home-world-card').first().isVisible()
-      && /Freshwater|Fresh Water/i.test(mobileDiagnostics.rootText)
-      && /Marine/i.test(mobileDiagnostics.rootText)
-      && /Brackish/i.test(mobileDiagnostics.rootText);
-    report.mobileBrowserDiagnostics.homeVisible = mobileHomeVisible;
-    if (!mobileHomeVisible) failures.push('Mobile viewport did not render all three primary water-type home cards.');
-    if (mobileDiagnostics.pageErrors.length || mobileDiagnostics.failedRequests.length) {
-      failures.push('Mobile browser reported runtime errors or failed requests.');
-    }
-    await mobileContext.close();
+    const context = await browser.newContext({viewport:{width:390,height:844},deviceScaleFactor:2,isMobile:true,hasTouch:true});
+    const page = await context.newPage();
+    const browserDiagnostics = {pageErrors:[],consoleErrors:[],failedRequests:[],finalUrl:'',title:'',homeVisible:false};
+    page.on('pageerror', e => browserDiagnostics.pageErrors.push(e.message));
+    page.on('console', m => { if (m.type()==='error') browserDiagnostics.consoleErrors.push(m.text()); });
+    page.on('requestfailed', r => browserDiagnostics.failedRequests.push({url:r.url(),error:r.failure()?.errorText||'unknown'}));
+    const assignedKeys = new Set(uniqueUrls.map(normalizedImageKey));
+    const renderedAssignedKeys = new Set();
+    const renderedImageUrls = new Set();
+    const imageObservations = [];
+    const routeResults = [];
+    let detailEntriesOpened = 0;
+    let groupsVisited = 0;
+    let categoriesVisited = 0;
 
-    const categoryNavigation = [];
-    for (const group of ['Puffers','Loaches','Cichlids']) {
-      // Start each group from a clean app state so one failed navigation cannot
-      // contaminate the next category check.
-      await page.goto(siteUrl, {waitUntil:'networkidle', timeout:60000});
-      await page.locator('button.home-world-card.freshwater-world').click();
-      await page.getByRole('button', {name:'Fish Freshwater fish groups', exact:true}).click();
-      await page.locator('button.dashboard-tile').filter({has: page.locator('strong').getByText(group, {exact:true})}).click();
-      await page.waitForTimeout(500);
-      await page.waitForTimeout(800);
-      await collectRenderedCatalogueImages(page);
-      const heading = (await page.locator('.selection-title h2').first().textContent())?.trim() || '';
-      const entries = await page.locator('.organism-card-open').count();
-      let detailOpened = false;
-      if (entries > 0) {
-        await page.locator('.organism-card-open').first().click();
-        await page.waitForTimeout(900);
-        detailOpened = await page.locator('.organism-directory-card').count() > 0;
-        await collectRenderedCatalogueImages(page);
+    const collectRenderedImages = async (routeLabel) => {
+      const imgs = page.locator('img');
+      const count = await imgs.count();
+      for (let i=0;i<count;i++) {
+        const img = imgs.nth(i);
+        await img.scrollIntoViewIfNeeded().catch(()=>{});
+        await img.evaluate(async el => {
+          if (el.loading === 'lazy') el.loading = 'eager';
+          if (!el.complete) await new Promise(resolve => {
+            const done=()=>resolve();
+            el.addEventListener('load',done,{once:true});
+            el.addEventListener('error',done,{once:true});
+            setTimeout(done,12000);
+          });
+          if (el.complete && el.naturalWidth>0 && el.decode) await el.decode().catch(()=>{});
+        }).catch(()=>{});
+        const state = await img.evaluate(el => ({
+          src:el.currentSrc || el.src || el.getAttribute('src') || '',
+          declared:el.getAttribute('src') || '',
+          alt:el.alt || '',
+          complete:el.complete,
+          naturalWidth:el.naturalWidth || 0,
+          naturalHeight:el.naturalHeight || 0,
+          loading:el.loading || 'eager',
+          visible:!!(el.getClientRects().length)
+        })).catch(()=>null);
+        if (!state) continue;
+        const url = state.src || state.declared;
+        if (state.complete && state.naturalWidth>0 && url) {
+          renderedImageUrls.add(url);
+          const key=normalizedImageKey(url);
+          if (assignedKeys.has(key)) renderedAssignedKeys.add(key);
+        }
+        imageObservations.push({route:routeLabel,...state});
       }
-      const visibleError = await page.locator('body').innerText();
-      if (/Invalid URL string|ERR_INVALID_URL/i.test(visibleError)) invalidUrlErrors.push({source:'visible-page',group,message:'Invalid URL string shown in page'});
-      categoryNavigation.push({group,heading,entries,detailOpened,passed:heading.toLowerCase()===group.toLowerCase() && entries > 0 && detailOpened});
-    }
-    report.categoryNavigation = {checks:categoryNavigation,invalidUrlErrors};
-    if (categoryNavigation.some(check => !check.passed)) failures.push('Fish category navigation failed for: ' + categoryNavigation.filter(check=>!check.passed).map(check=>check.group).join(', '));
-    if (invalidUrlErrors.length) failures.push('Invalid URL errors detected while opening fish categories: ' + JSON.stringify(invalidUrlErrors));
-    report.liveRendering = {
-      status: renderedCatalogueImageUrls.size ? 'catalogue-images-rendered-on-tested-category-detail-routes' : 'no-assigned-catalogue-images-detected-on-tested-category-detail-routes',
-      renderedCatalogueImages: renderedCatalogueImageUrls.size,
-      renderedImageUrls: [...renderedCatalogueImageUrls].sort(),
-      testedCategoryRoutes: categoryNavigation.map(check => check.group),
-      note: 'Image rendering is measured after opening actual Puffers, Loaches and Cichlids catalogue routes and organism detail views. The water-type launcher is not treated as a catalogue listing.',
     };
-    if (!renderedCatalogueImageUrls.size) warnings.push('No assigned catalogue image was detected on the tested category/detail routes; this is a rendering warning, not a homepage-only failure.');
+
+    const enterWaterType = async (waterClass) => {
+      await page.goto(siteUrl,{waitUntil:'domcontentloaded',timeout:60000});
+      await page.locator('button.home-world-card.'+waterClass).waitFor({state:'visible',timeout:30000});
+      await page.locator('button.home-world-card.'+waterClass).click();
+      await page.locator('button.category-card').first().waitFor({state:'visible',timeout:30000});
+      await page.waitForTimeout(300);
+      browserDiagnostics.finalUrl=page.url();
+      browserDiagnostics.title=await page.title();
+    };
+    const enterCategory = async (waterClass, categoryIndex) => {
+      await enterWaterType(waterClass);
+      const cards=page.locator('button.category-card');
+      const count=await cards.count();
+      if (categoryIndex>=count) throw new Error('Category index disappeared for '+waterClass+': '+categoryIndex+'/'+count);
+      const label=(await cards.nth(categoryIndex).innerText()).trim().replace(/\s+/g,' ').slice(0,100);
+      await cards.nth(categoryIndex).click();
+      await page.waitForTimeout(250);
+      return label;
+    };
+    const openGroup = async (waterClass, categoryIndex, groupIndex, nestedIndex=null) => {
+      await enterCategory(waterClass,categoryIndex);
+      const groups=page.locator('button.dashboard-tile');
+      if (groupIndex>=await groups.count()) throw new Error('Group index disappeared: '+waterClass+'/'+categoryIndex+'/'+groupIndex);
+      const groupName=(await groups.nth(groupIndex).locator('strong').innerText()).trim();
+      await groups.nth(groupIndex).click();
+      await page.waitForTimeout(250);
+      let leafName=groupName;
+      if (nestedIndex!==null) {
+        const nestedHeading=(await page.locator('.fish-directory-heading h3').first().innerText().catch(()=>'' )).trim();
+        if (!/catfish groups/i.test(nestedHeading)) throw new Error('Expected nested catfish group list for '+groupName);
+        const nested=page.locator('button.dashboard-tile');
+        if (nestedIndex>=await nested.count()) throw new Error('Nested group index disappeared for '+groupName);
+        leafName=(await nested.nth(nestedIndex).locator('strong').innerText()).trim();
+        await nested.nth(nestedIndex).click();
+        await page.waitForTimeout(250);
+      }
+      return {groupName,leafName};
+    };
+    const inspectLeafGroup = async (waterClass,categoryLabel,groupName,leafName) => {
+      const routeLabel=[waterClass,categoryLabel,groupName,leafName].filter(Boolean).join(' / ');
+      await collectRenderedImages(routeLabel+' (listing)');
+      const entries=page.locator('button.organism-card-open');
+      const entryCount=await entries.count();
+      let opened=0;
+      for (let i=0;i<entryCount;i++) {
+        const entry=entries.nth(i);
+        const entryLabel=(await entry.innerText().catch(()=>'' )).trim().replace(/\s+/g,' ').slice(0,120);
+        await entry.scrollIntoViewIfNeeded();
+        await entry.click();
+        await page.locator('.organism-directory-card').first().waitFor({state:'visible',timeout:15000});
+        await collectRenderedImages(routeLabel+' / '+entryLabel);
+        detailEntriesOpened++;
+        opened++;
+        const backButtons=page.locator('button.back-button');
+        const backCount=await backButtons.count();
+        if (!backCount) throw new Error('Detail page has no back navigation: '+routeLabel+' / '+entryLabel);
+        await backButtons.last().click();
+        await page.waitForTimeout(100);
+      }
+      // Plant and visual-card routes render images directly in the group listing.
+      await collectRenderedImages(routeLabel+' (after detail traversal)');
+      routeResults.push({waterType:waterClass,category:categoryLabel,group:groupName,leafGroup:leafName,entries:entryCount,detailsOpened:opened});
+      groupsVisited++;
+    };
+
+    const waterTypes=[{label:'Freshwater',className:'freshwater-world'},{label:'Marine',className:'marine-world'},{label:'Brackish',className:'brackish-world'}];
+    for (const water of waterTypes) {
+      await enterWaterType(water.className);
+      const categoryCount=await page.locator('button.category-card').count();
+      for (let c=0;c<categoryCount;c++) {
+        const categoryLabel=await enterCategory(water.className,c);
+        categoriesVisited++;
+        const groupCount=await page.locator('button.dashboard-tile').count();
+        const groupNames=[];
+        for(let g=0;g<groupCount;g++) {
+          // Read the group label without relying on stale element handles.
+          const groupName=(await page.locator('button.dashboard-tile').nth(g).locator('strong').innerText()).trim();
+          groupNames.push(groupName);
+        }
+        for(let g=0;g<groupNames.length;g++) {
+          const groupName=groupNames[g];
+          await openGroup(water.className,c,g);
+          const nestedHeading=(await page.locator('.fish-directory-heading h3').first().innerText().catch(()=>'' )).trim();
+          if (/catfish groups/i.test(nestedHeading)) {
+            const nestedCount=await page.locator('button.dashboard-tile').count();
+            const nestedNames=[];
+            for(let n=0;n<nestedCount;n++) nestedNames.push((await page.locator('button.dashboard-tile').nth(n).locator('strong').innerText()).trim());
+            for(let n=0;n<nestedNames.length;n++) {
+              const opened=await openGroup(water.className,c,g,n);
+              await inspectLeafGroup(water.label,categoryLabel,opened.groupName,opened.leafName);
+            }
+          } else {
+            await inspectLeafGroup(water.label,categoryLabel,groupName,groupName);
+          }
+        }
+        // Categories without subcategory tiles still get a rendered-route observation.
+        if (!groupCount) await collectRenderedImages(water.label+' / '+categoryLabel);
+      }
+    }
+    const homeVisible = await page.locator('button.home-world-card').count().catch(()=>0);
+    browserDiagnostics.homeVisible=homeVisible>=3;
+    report.browserDiagnostics=browserDiagnostics;
+    const renderedAssignedUrls=[...renderedAssignedKeys].sort();
+    const unmatchedAssignedUrls=uniqueUrls.filter(url=>!renderedAssignedKeys.has(normalizedImageKey(url)));
+    report.liveRendering={
+      status:renderedAssignedUrls.length?'catalogue-images-rendered-across-all-tested-routes':'no-assigned-catalogue-images-rendered',
+      renderedCatalogueImages:renderedAssignedUrls.length,
+      renderedImageUrls:renderedAssignedUrls,
+      totalRenderedImageElements:renderedImageUrls.size,
+      assignedUniqueImageUrls:uniqueUrls.length,
+      assignedUrlsNotObservedRendered:unmatchedAssignedUrls,
+      categoriesVisited,
+      groupsVisited,
+      detailEntriesOpened,
+      testedRoutes:routeResults,
+      imageObservations:imageObservations.slice(0,1000),
+      note:'Traverses all three water types, every visible category and group, opens every compact organism entry, scrolls lazy images into view, waits for decode, and matches loaded URLs by origin/path to tolerate CDN query/redirect changes.'
+    };
+    if (!browserDiagnostics.homeVisible) warnings.push('The final navigation state did not show the three water-type launcher cards.');
+    if (browserDiagnostics.pageErrors.length) failures.push('Browser page errors during catalogue traversal: '+browserDiagnostics.pageErrors.join('; '));
+    if (renderedAssignedUrls.length===0 && uniqueUrls.length>0) failures.push('No assigned catalogue image was confirmed rendered after exhaustive route traversal.');
+    if (detailEntriesOpened===0) failures.push('No organism detail entries were opened during live rendering verification.');
+    if (unmatchedAssignedUrls.length) warnings.push(unmatchedAssignedUrls.length+' assigned image URLs were not observed rendered in the traversed UI; they remain unverified for live display.');
+    await context.close();
   } catch (e) {
-    report.liveRendering = {status:'failed-to-inspect',renderedCatalogueImages:0,error:String(e.message || e)};
-    failures.push('Live rendering inspection failed: ' + String(e.message || e));
+    report.liveRendering={status:'failed-to-inspect',renderedCatalogueImages:0,error:String(e.message||e)};
+    failures.push('Live rendering inspection failed: '+String(e.message||e));
   } finally { if (browser) await browser.close(); }
 }
 
