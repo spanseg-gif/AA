@@ -358,7 +358,7 @@ if (siteUrl) {
       await enterWaterType(waterLabel);
       const cards=page.locator('button.category-card');
       const count=await cards.count();
-      if (categoryIndex>=count) throw new Error('Category index disappeared for '+waterClass+': '+categoryIndex+'/'+count);
+      if (categoryIndex>=count) throw new Error('Category index disappeared for '+waterLabel+': '+categoryIndex+'/'+count);
       const label=(await cards.nth(categoryIndex).innerText()).trim().replace(/\s+/g,' ').slice(0,100);
       await cards.nth(categoryIndex).click();
       await page.waitForTimeout(250);
