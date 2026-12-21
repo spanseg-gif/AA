@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-21T18:08:40.522Z",
-  "sourceCommit": "3400d48f270266909d37156331b31f1d236f2a8a",
+  "generatedAt": "2026-12-21T20:00:01.455Z",
+  "sourceCommit": "3d1220dc51bac309aebc387b6bb957bb1e754770",
   "categories": {
     "fish": {
       "label": "Fish",
@@ -1627,6 +1627,7 @@
     "externalDatabaseProfileRecords": "not queried by this GitHub source inventory",
     "plantRecords": 340,
     "imageAssignments": 181,
+    "uniqueImageUrls": 181,
     "recordsWithoutImages": 932,
     "imageRights": {
       "cleared": 28,
