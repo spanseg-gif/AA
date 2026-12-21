@@ -241,7 +241,7 @@ function ResearchBatch002() {
         <div className="batch-research-list" aria-label="Batch 002 organism entries">
           {BATCH_002_SECTIONS.map(record => (
             <button type="button" className="organism-card-open organism-list-row" key={record.number} onClick={() => setSelectedNumber(record.number)}>
-              <span><strong>{record.commonName}</strong><em>{record.scientificName}</em></span><ChevronRight size={18}/>
+              <span><strong>{record.commonName}</strong></span><ChevronRight size={18}/>
             </button>
           ))}
         </div>
@@ -282,7 +282,7 @@ function ResearchBatch001() {
         <div className="batch-research-list" aria-label="Batch 001 organism entries">
           {BATCH_001_SECTIONS.map(record => (
             <button type="button" className="organism-card-open organism-list-row" key={record.number} onClick={() => setSelectedNumber(record.number)}>
-              <span><strong>{record.commonName}</strong><em>{record.scientificName}</em></span><ChevronRight size={18}/>
+              <span><strong>{record.commonName}</strong></span><ChevronRight size={18}/>
             </button>
           ))}
         </div>
@@ -631,7 +631,7 @@ function App() {
                             {FISH_PREVIEW_RECORDS.filter(fish => fish.group === 'Livebearers' && (fish.commonName + ' ' + fish.scientificName + ' ' + (fish.formerNames || []).join(' ')).toLowerCase().includes(directorySearch.toLowerCase())).map(fish => (
                               <article className="species-visual-card" key={fish.id}>
                                 <div className="species-visual-photo"><img src={fish.imageUrl} alt={fish.commonName} loading="lazy" onError={event => { event.currentTarget.style.display='none'; }}/></div>
-                                <div className="species-visual-copy"><span className="candidate-status">RESEARCH PREVIEW</span><h3>{fish.commonName}</h3><em>{fish.scientificName}</em><p>{fish.adultSize} · {fish.difficulty}</p></div>
+                                <div className="species-visual-copy"><span className="candidate-status">RESEARCH PREVIEW</span><h3>{fish.commonName}</h3><p>{fish.adultSize} · {fish.difficulty}</p></div>
                               </article>
                             ))}
                             {('common molly poecilia sphenops molly'.includes(directorySearch.toLowerCase()) || !directorySearch) && (
@@ -670,7 +670,7 @@ function App() {
                               return record.domain === 'Organisms' && record.status !== 'legal-review' && categoryMatch && record.subcategory === activeDirectoryGroup && waterMatch && (!selectedOrganism || (selectedOrganism.kind === 'catalogue' && selectedOrganism.id === record.id)) && searchText.includes(directorySearch.toLowerCase());
                             }).map(record => !selectedOrganism ? (
                                 <button type="button" className="organism-card-open organism-list-row" key={record.id} onClick={() => setSelectedOrganism({ kind: 'catalogue', id: record.id })}>
-                                  <span><strong>{record.commonName}</strong><em>{record.scientificName}</em></span><ChevronRight size={18}/>
+                                  <span><strong>{record.commonName}</strong></span><ChevronRight size={18}/>
                                 </button>
                               ) : (
                               <article className="candidate-research-card organism-directory-card" key={record.id}>
@@ -695,7 +695,7 @@ function App() {
                               <div className="candidate-research-grid">
                                 {BATCH_001_FISH_SECTIONS.filter(record => BATCH_001_FISH_GROUPS[record.number] === activeDirectoryGroup && (record.commonName + ' ' + record.scientificName).toLowerCase().includes(directorySearch.toLowerCase())).map(record => (
                                   <details className="candidate-research-card batch-001-fish-card" key={record.number}>
-                                    <summary><span className="candidate-status">BATCH 001 · PRELIMINARY RESEARCH</span><h3>{record.commonName}</h3><em>{record.scientificName}</em><span className="batch-record-open">View research details</span></summary>
+                                    <summary><span className="candidate-status">BATCH 001 · PRELIMINARY RESEARCH</span><h3>{record.commonName}</h3><span className="batch-record-open">View research details</span></summary>
                                     <div className="batch-record-fields">{record.body.split("\n").filter(line => line.trim() && !line.startsWith('- **Evidence:**')).map((line, index) => { const clean = line.replace(/^- /, '').replace(/\*\*/g, '').replace(/\[([^\]]+)\]\(([^)]+)\)/g, '$1'); const separator = clean.indexOf(':'); return separator > 0 ? <p key={index}><strong>{clean.slice(0, separator + 1)}</strong>{clean.slice(separator + 1)}</p> : <p key={index}>{clean}</p>; })}</div>
                                   </details>
                                 ))}
@@ -721,7 +721,7 @@ function App() {
                            <div className="fish-directory-heading"><div><h3>{selectedOrganism ? visiblePlantPreviewRecords.find(plant => plant.id === selectedOrganism.id)?.commonName || "Plant profile" : activeDirectoryGroup}</h3><p>{selectedOrganism ? "Individual plant research profile and recorded care requirements." : "All plants in this group that are not under an active legal or biosecurity hold. Research entries may be incomplete and are not automatically care recommendations."}</p></div>{!selectedOrganism && <span>{visiblePlantPreviewRecords.filter(plant => plant.subcategory === activeDirectoryGroup).length} plants</span>}</div>
                            <div className="candidate-research-grid">
                              {visiblePlantPreviewRecords.filter(plant => plant.subcategory === activeDirectoryGroup && (!selectedOrganism || (selectedOrganism.kind === 'plant' && selectedOrganism.id === plant.id)) && (plant.commonName + ' ' + plant.scientificName + ' ' + plant.aliases.join(' ')).toLowerCase().includes(directorySearch.toLowerCase())).map(plant => !selectedOrganism ? (
-                               <button type="button" className="organism-card-open organism-list-row" key={plant.id} onClick={() => setSelectedOrganism({ kind: 'plant', id: plant.id })}><span><strong>{plant.commonName}</strong><em>{plant.scientificName}</em></span><ChevronRight size={18}/></button>
+                               <button type="button" className="organism-card-open organism-list-row" key={plant.id} onClick={() => setSelectedOrganism({ kind: 'plant', id: plant.id })}><span><strong>{plant.commonName}</strong></span><ChevronRight size={18}/></button>
                              ) : (
                                <article className="candidate-research-card organism-directory-card" key={plant.id}>
                                  
