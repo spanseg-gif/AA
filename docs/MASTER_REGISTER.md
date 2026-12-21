@@ -1088,3 +1088,11 @@ The Compatibility Checker is a cross-water-type tool and must work for Freshwate
 - The 0-image result is a live-rendering failure signal that needs investigation; it does not prove the entire catalogue has no assigned images. The report notes that navigation/detail checks were also exercised, but the initial route still yielded zero detected catalogue images.
 - Verification artifact: `aquarium-adventures-catalogue-verification-50702492961` (artifact ID `17396654519`).
 - Follow-up: investigate/replace the two 403 image assignments while retaining source, credit and licence audit data; investigate why initial-route image detection returned zero; rerun checks with rate-limit-aware retries. Do not rerun unchanged and mark passed.
+## 21 December 2026 — workflow restart checkpoint (#839–#842)
+
+- Run #839 (`50703840702`) was **cancelled**, not failed; its build, deploy and live-verification jobs were all cancelled. It cannot be restarted as a failed-job retry.
+- Run #840 (`50703844698`) failed in the **build** job; deploy and live verification were skipped.
+- Run #842 (`50703963326`) is the latest observed run and also failed in the **build** job; deploy and live verification were skipped.
+- Exact build error in #842: `src/App.tsx(3,37): error TS6133: 'Plus' is declared but its value is never read.` This is TypeScript no-unused-local/import enforcement, not a runtime or image-host failure.
+- Fixed in `src/App.tsx` by removing the unused `Plus` import. Fix commit: `ced13fa64cc9e411fe5ba1e1539ec48dd967812e`.
+- A new workflow run should be triggered by this fix commit. Build, deployment and live verification remain pending until that run completes. Do not retry the old cancelled #839 or claim the new fix is verified.
