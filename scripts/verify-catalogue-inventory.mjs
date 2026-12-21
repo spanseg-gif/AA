@@ -212,55 +212,65 @@ if (hasHistory) {
   if (lostProfiles.length) failures.push('Detailed draft profiles removed: ' + lostProfiles.join(', '));
 }
 
-// Validate every unique assigned image URL. Use modest concurrency and retry transient
-// Wikimedia/CDN rate limits; a 429/503 is inconclusive, not proof that an image is broken.
+// Validate each unique assigned image URL once. A 429/503 is inconclusive, not broken.
+// Back off at the host level instead of retrying every URL repeatedly: one rate limit
+// marks the host temporarily unverified and prevents the checker from amplifying it.
 const uniqueUrls = [...new Set(imageUrls)];
-const concurrency = 1;
+const hostCooldownUntil = new Map();
 let cursor = 0;
-const requestWithRetries = async (url, options) => {
-  let response;
-  for (let attempt = 0; attempt < 4; attempt++) {
-    response = await fetch(url, {
-      ...options,
-      redirect: 'follow',
-      headers: {
-        'User-Agent': 'AquariumAdventuresCatalogueVerifier/1.0 (https://github.com/spanseg-gif/AA; image verification)',
-        'Range': 'bytes=0-2047',
-        ...(options?.headers || {}),
-      },
-      signal: AbortSignal.timeout(25000),
-    });
-    if (response.status !== 429 && response.status !== 503) return response;
-    if (attempt < 3) {
-      const header = response.headers.get('retry-after');
-      const seconds = Number(header);
-      const dateDelay = header && !Number.isFinite(seconds) ? Date.parse(header) - Date.now() : 0;
-      const delayMs = header && Number.isFinite(seconds) && seconds > 0
-        ? Math.min(seconds * 1000, 60000)
-        : dateDelay > 0 ? Math.min(dateDelay, 60000) : Math.min(5000 * (2 ** attempt), 60000);
-      await new Promise(resolve => setTimeout(resolve, delayMs));
-    }
-  }
-  return response;
-};
 const checkWorker = async () => {
   while (cursor < uniqueUrls.length) {
     const url = uniqueUrls[cursor++];
+    let host = '';
+    try { host = new URL(url).host; } catch {}
+    const cooldown = hostCooldownUntil.get(host) || 0;
+    if (cooldown > Date.now()) {
+      report.imageChecks.skipped.push({
+        url,
+        status: 'host-cooldown',
+        reason: 'host was rate-limited earlier in this run; skipped without retry and remains unverified',
+      });
+      report.imageChecks.checked++;
+      continue;
+    }
     try {
-      const response = await requestWithRetries(url, {method: 'GET'});
-      const type = response?.headers.get('content-type') || '';
-      if (response && (response.status === 429 || response.status === 503)) {
-        report.imageChecks.skipped.push({url,status:response.status,reason:'temporary host rate limit after exponential backoff; still unverified'});
-      } else if (!response?.ok || !/^image\//i.test(type)) {
-        report.imageChecks.broken.push({url,status:response?.status ?? 'no-response',contentType:type});
+      const response = await fetch(url, {
+        method: 'GET',
+        redirect: 'follow',
+        headers: {
+          'User-Agent': 'AquariumAdventuresCatalogueVerifier/1.0 (https://github.com/spanseg-gif/AA; image verification)',
+          'Range': 'bytes=0-2047',
+        },
+        signal: AbortSignal.timeout(12000),
+      });
+      const type = response.headers.get('content-type') || '';
+      if (response.status === 429 || response.status === 503) {
+        const header = response.headers.get('retry-after');
+        const seconds = Number(header);
+        const dateDelay = header && !Number.isFinite(seconds) ? Date.parse(header) - Date.now() : 0;
+        const cooldownMs = header && Number.isFinite(seconds) && seconds > 0
+          ? Math.min(seconds * 1000, 60000)
+          : dateDelay > 0 ? Math.min(dateDelay, 60000) : 30000;
+        if (host) hostCooldownUntil.set(host, Date.now() + cooldownMs);
+        report.imageChecks.skipped.push({
+          url,
+          status: response.status,
+          reason: 'temporary host rate limit; remaining URLs on this host are deferred as unverified',
+        });
+      } else if (!response.ok || !/^image\//i.test(type)) {
+        report.imageChecks.broken.push({url,status:response.status,contentType:type});
       } else {
         report.imageChecks.working++;
       }
-    } catch (e) { report.imageChecks.broken.push({url,error:String(e.message || e)}); }
+    } catch (e) {
+      report.imageChecks.broken.push({url,error:String(e.message || e)});
+    }
     report.imageChecks.checked++;
+    await new Promise(resolve => setTimeout(resolve, 150));
   }
 };
-await Promise.all(Array.from({length:concurrency}, checkWorker));
+await checkWorker();
+
 if (report.imageChecks.skipped.length) warnings.push('Some image hosts rate-limited automated checks; these URLs remain unverified by this run.');
 if (report.imageChecks.broken.length) failures.push('Broken or non-image URLs: ' + report.imageChecks.broken.length);
 
@@ -306,7 +316,7 @@ if (siteUrl) {
             const done=()=>resolve();
             el.addEventListener('load',done,{once:true});
             el.addEventListener('error',done,{once:true});
-            setTimeout(done,12000);
+            setTimeout(done,5000);
           });
           if (el.complete && el.naturalWidth>0 && el.decode) await el.decode().catch(()=>{});
         }).catch(()=>{});
