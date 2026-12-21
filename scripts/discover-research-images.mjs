@@ -116,7 +116,7 @@ function makeCandidate(observation, photo, record) {
     imageLicense: licenceLabels[code],
     imageStatus: 'needs_review',
     imageReviewedAt: new Date().toISOString().slice(0, 10),
-    imageNotes: 'Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: ' + record.scientificName + '. Photo licence code: ' + code + '. Review the visible specimen against the species diagnosis before promoting to cleared.'
+    imageNotes: 'Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: ' + String(observation.taxon?.name || record.scientificName) + '. Photo licence code: ' + code + '. Review the visible specimen against the species diagnosis before promoting to cleared.'
   };
 }
 
