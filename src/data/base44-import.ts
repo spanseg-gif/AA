@@ -66,6 +66,10 @@ function getWaterTypes(row: Row, legacy?: Row): string[] {
 
   if (types.length) return ['Freshwater', 'Marine', 'Brackish'].filter(type => types.includes(type));
 
+  // Explicit source classifications for freshwater-only organism groups.
+  // These are source taxonomy labels, not guesses from a display-name string.
+  if (row.category === 'freshwater_invertebrate' || row.category === 'crayfish') return ['Freshwater'];
+
   // FishGroup habitat is source habitat metadata, not a navigation category.
   const groupHabitat = String(group?.habitat || '').toLowerCase();
   if (groupHabitat === 'freshwater') return ['Freshwater'];
