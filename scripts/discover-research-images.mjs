@@ -60,7 +60,7 @@ function extractObjects(text) {
 }
 
 function stringField(object, field) {
-  const pattern = /(?:^|[,\\s])"?([A-Za-z]+)"?\\s*:\\s*(?:"([^"]*)"|'([^']*)')/gs;
+  const pattern = /(?:^|[,\s])"?([A-Za-z]+)"?\s*:\s*(?:"([^"]*)"|'([^']*)')/gs;
   let value = '';
   for (const match of object.matchAll(pattern)) {
     if (match[1] === field) value = match[2] ?? match[3] ?? '';
@@ -72,7 +72,7 @@ function queryScientificName(value) {
   const match = String(value || '').match(/^([A-Z][a-z-]+) ([a-z][a-z-]+)/);
   if (!match) return '';
   const remainder = String(value).slice(match[0].length);
-  if (/\\b(complex|provisional|unresolved|cf\\.|aff\\.|sp\\.|spp\\.|sensu)\\b/i.test(remainder) || /\\//.test(remainder)) return '';
+  if (/\b(complex|provisional|unresolved|cf\.|aff\.|sp\.|spp\.|sensu)\b/i.test(remainder) || /\\//.test(remainder)) return '';
   return match[1] + ' ' + match[2];
 }
 
