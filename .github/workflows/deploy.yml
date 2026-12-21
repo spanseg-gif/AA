@@ -21,9 +21,9 @@ jobs:
       - name: Confirm build job started
         run: echo "Aquarium Adventures build has started for the main branch."
       - name: Check out repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
       - name: Set up Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
           node-version: 22
       - name: Install dependencies
@@ -35,7 +35,7 @@ jobs:
           npm run build
           printf '{"commit":"%s"}\n' "$GITHUB_SHA" > dist/deployment-meta.json
       - name: Upload Pages artifact
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v5
         with:
           path: dist
 
@@ -48,15 +48,16 @@ jobs:
     steps:
       - name: Deploy to GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
 
   verify-live:
+    timeout-minutes: 60
     # Playwright 1.56.1 does not support Ubuntu 26.04; pin this browser job.
     runs-on: ubuntu-24.04
     needs: deploy
     steps:
       - name: Check out repository for catalogue checks
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
       - name: Verify published GitHub Pages site
         shell: bash
         run: |
@@ -118,7 +119,7 @@ jobs:
 
       - name: Restore durable catalogue inventory history
         id: inventory-history
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         continue-on-error: true
         with:
           ref: catalogue-inventory
@@ -153,7 +154,7 @@ jobs:
 
       - name: Upload catalogue verification report
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: aquarium-adventures-catalogue-verification-${{ github.run_id }}
           path: |
