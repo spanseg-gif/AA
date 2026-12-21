@@ -7,7 +7,7 @@
 
 ## Result
 
-Eight image candidates were attached to their exact fish research records. Each record stores the image URL, original Wikimedia Commons file page, available creator credit, licence information, and `imageStatus: needs_review`. They are stored now; none of these eight are counted as licence-cleared. Candidates with a verified exact-taxon caption/synonym match are preferred; the weaker Epalzeorhynchos and Rineloricaria file candidates are explicitly flagged for individual file-page checks.
+Nine image candidates were attached to their exact fish research records. Each record stores the image URL, original Wikimedia Commons file page, available creator credit, licence information, and `imageStatus: needs_review`. They are stored now; none of these eight are counted as licence-cleared. Candidates with a verified exact-taxon caption/synonym match are preferred; the weaker Epalzeorhynchos and Rineloricaria file candidates are explicitly flagged for individual file-page checks.
 
 | Catalogue ID | Species | Source file / attribution | Licence state |
 |---|---|---|---|
