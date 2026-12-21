@@ -70,3 +70,11 @@ DEF-020 is therefore not “source mapping unused” anymore. Keep it open pendi
 - Run #840 had the same build-job failure. Run #839 was cancelled, not failed.
 - **Fix committed:** removed unused `Plus` from the `lucide-react` import in `src/App.tsx`; commit `ced13fa64cc9e411fe5ba1e1539ec48dd967812e`.
 - **Status:** Fix committed; new build/deploy/live verification pending.
+
+## DEFECT-AA-2026-12-21-EDIT-TANK-ALIGNMENT — Mobile Edit Tank fields misaligned
+
+- **Detected:** User reports the Edit Tank misalignment remains after the earlier general mobile layout correction.
+- **Code evidence:** A later `@media(max-width:640px)` rule in `src/styles.css` set the Edit Tank detail grid to two columns, overriding the earlier one-column mobile rule.
+- **Fix committed:** Restore one full-width column for Edit Tank detail fields, nested tank forms and journal edit forms; constrain controls to the available width.
+- **Acceptance:** Check 320px, 360px, 390px and 430px widths for common left/right alignment, no horizontal overflow and intact desktop/tablet layout. Exercise all Edit Tank sections.
+- **Status:** Fix committed; CI and live-browser verification pending. Do not close on build success alone.
