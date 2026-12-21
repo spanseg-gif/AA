@@ -60,8 +60,20 @@ function extractObjects(text) {
 }
 
 function stringField(object, field) {
-  const match = object.match(new RegExp('(?:^|[,\\s])' + field + '\\s*:\\s*([\\\'"])(.*?)\\1', 's'));
-  return match ? match[2].replace(/\\(['"\\])/g, '$1') : '';
+  const pattern = /(?:^|[,\\s])"?([A-Za-z]+)"?\\s*:\\s*(?:"([^"]*)"|'([^']*)')/gs;
+  let value = '';
+  for (const match of object.matchAll(pattern)) {
+    if (match[1] === field) value = match[2] ?? match[3] ?? '';
+  }
+  return value.replace(/\\(['"\\])/g, '$1');
+}
+
+function queryScientificName(value) {
+  const match = String(value || '').match(/^([A-Z][a-z-]+) ([a-z][a-z-]+)/);
+  if (!match) return '';
+  const remainder = String(value).slice(match[0].length);
+  if (/\\b(complex|provisional|unresolved|cf\\.|aff\\.|sp\\.|spp\\.|sensu)\\b/i.test(remainder) || /\\//.test(remainder)) return '';
+  return match[1] + ' ' + match[2];
 }
 
 function parseCandidate(object) {
@@ -104,7 +116,7 @@ function makeCandidate(observation, photo, record) {
     imageLicense: licenceLabels[code],
     imageStatus: 'needs_review',
     imageReviewedAt: new Date().toISOString().slice(0, 10),
-    imageNotes: 'Retrieved automatically from an iNaturalist research-grade observation. The observation taxon exactly matches ' + record.scientificName + '. Photo licence code: ' + code + '. Review the visible specimen against the species diagnosis before promoting to cleared.'
+    imageNotes: 'Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: ' + record.scientificName + '. Photo licence code: ' + code + '. Review the visible specimen against the species diagnosis before promoting to cleared.'
   };
 }
 
@@ -113,7 +125,7 @@ const eligible = candidates.filter(record =>
   ['Fish', 'Snails and molluscs', 'Crustaceans'].includes(record.category) &&
   !record.imageUrl &&
   !['rejected_identity', 'not_reusable'].includes(record.imageStatus) &&
-  /^[A-Z][a-z-]+ [a-z][a-z-]+$/.test(record.scientificName) &&
+  Boolean(queryScientificName(record.scientificName)) &&
   !existing[record.id]
 );
 
@@ -122,7 +134,7 @@ for (let index = 0; index < eligible.length; index++) {
   const record = eligible[index];
   try {
     const url = new URL('https://api.inaturalist.org/v1/observations');
-    url.searchParams.set('taxon_name', record.scientificName);
+    const queryName = queryScientificName(record.scientificName);\n    url.searchParams.set('taxon_name', queryName);
     url.searchParams.set('photos', 'true');
     url.searchParams.set('quality_grade', 'research');
     url.searchParams.set('photo_license', 'cc0,cc-by,cc-by-sa');
@@ -132,7 +144,7 @@ for (let index = 0; index < eligible.length; index++) {
     const payload = await fetchJson(url);
     let selected = null;
     for (const observation of payload.results || []) {
-      if (String(observation.taxon?.name || '').toLowerCase() !== record.scientificName.toLowerCase()) continue;
+      if (String(observation.taxon?.name || '').toLowerCase() !== queryName.toLowerCase()) continue;
       const photo = (observation.photos || []).find(allowedPhoto);
       if (photo) { selected = { observation, photo }; break; }
     }
