@@ -248,6 +248,6 @@ Source inspection confirms the current Fresh Water fish-directory branch renders
 | Test ID | Scenario | Expected result | Status |
 |---|---|---|---|
 | COMP-006 | Standalone comparison water type | User must choose Freshwater, Marine or Brackish before the two-item assessment is displayed. Checker remains accessible from all catalogue sections. | Implementation in progress; build/live verification pending |
-| COMP-007 | My Aquarium saved water type | Proposed-addition check uses the selected tank's saved water type automatically. | Implementation in progress; build/live verification pending |
+| COMP-007 | My Aquarium saved water type | Proposed-addition check preselects the tank's saved water type and lets the user confirm or change the water type used for that assessment without silently editing saved tank details. | Implementation in progress; build/live verification pending |
 | COMP-008 | My Aquarium missing water type | Do not assume freshwater; require an explicit Freshwater, Marine or Brackish selection before assessment. | Implementation in progress; build/live verification pending |
 | COMP-009 | Organism water-type screening | Each selected organism is checked against canonical catalogue waterTypes when present; mismatch is flagged and missing mapping remains unknown. | Implementation in progress; mapping coverage and evidence QA pending |
