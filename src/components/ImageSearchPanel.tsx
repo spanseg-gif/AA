@@ -68,15 +68,15 @@ export default function ImageSearchPanel({ onRequireSignIn }: { onRequireSignIn:
         <span>{user ? 'Authenticated search' : 'Sign in to search'}</span>
       </div>
       {error && <div className="auth-error" role="alert">{error}</div>}
-      {taxon && <p style={{ marginTop: 14 }}><strong>Matched taxon:</strong> {taxon.preferredCommonName || taxon.name} <em>({taxon.name})</em> · {taxon.rank || 'taxon'}</p>}
-      {suggestions.length > 0 && <div style={{ marginTop: 12 }}><strong>Possible taxon matches — choose a more exact name and search again:</strong><ul>{suggestions.map(item => <li key={item.id}>{item.preferredCommonName || item.name} <em>({item.name})</em></li>)}</ul></div>}
+      {taxon && <p style={{ marginTop: 14 }}><strong>Matched taxon:</strong> {taxon.preferredCommonName || 'Common name not recorded'} · {taxon.rank || 'taxon'}</p>}
+      {suggestions.length > 0 && <div style={{ marginTop: 12 }}><strong>Possible taxon matches — choose a more exact name and search again:</strong><ul>{suggestions.map(item => <li key={item.id}>{item.preferredCommonName || 'Common name not recorded'}</li>)}</ul></div>}
       {message && <p role="status" style={{ marginTop: 12 }}>{message}</p>}
       {items.length > 0 && <div className="ai-image-results" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(210px,1fr))', gap: 14, marginTop: 16 }}>
         {items.map(item => <article key={item.observationId + '-' + item.imageUrl} style={{ border: '1px solid var(--border, #d8e2df)', borderRadius: 12, overflow: 'hidden', minWidth: 0 }}>
           <img src={item.imageUrl} alt={item.commonName || item.scientificName} loading="lazy" style={{ display: 'block', width: '100%', aspectRatio: '4 / 3', objectFit: 'cover', background: '#edf2ef' }}/>
           <div style={{ padding: 12 }}>
-            <strong>{item.commonName || item.scientificName}</strong><br/>
-            <em>{item.scientificName}</em>
+            <strong>{item.commonName || 'Common name not recorded'}</strong>
+            <details style={{ marginTop: 6 }}><summary>Research and identification</summary><p><strong>Scientific name:</strong> <em>{item.scientificName}</em></p></details>
             <p style={{ fontSize: 12, margin: '8px 0' }}>{item.attribution}</p>
             <p style={{ fontSize: 12, margin: '6px 0' }}>Licence: <a href={item.licenseUrl} target="_blank" rel="noreferrer">{item.licenseLabel}</a></p>
             {item.observedOn && <p style={{ fontSize: 12, margin: '6px 0' }}>Observed: {item.observedOn}</p>}
