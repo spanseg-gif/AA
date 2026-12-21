@@ -138,15 +138,16 @@ function CandidateSpeciesPhoto({ candidate }: { candidate: (typeof CATALOGUE_RES
 function CandidateResearchCard({ candidate, compact = false, onOpen }: { candidate: (typeof CATALOGUE_RESEARCH_CANDIDATES)[number]; compact?: boolean; onOpen?: () => void }) {
   if (compact) return (
     <button type="button" className="organism-card-open organism-list-row" onClick={onOpen} aria-label={`Open ${candidate.commonName} individual entry`}>
-      <span><strong>{candidate.commonName}</strong><em>{candidate.scientificName}</em></span><ChevronRight size={18}/>
+      <span><strong>{candidate.commonName}</strong></span><ChevronRight size={18}/>
     </button>
   );
   return (
     <article className="candidate-research-card organism-directory-card">
       <span className="candidate-status">CATALOGUE ENTRY · UNDER REVIEW</span>
       <CandidateSpeciesPhoto candidate={candidate} />
-      <h3>{candidate.commonName}</h3><em>{candidate.scientificName}</em>
-      <p>{candidate.summary}</p><small><b>Important:</b> {candidate.caution}</small>
+      <h3>{candidate.commonName}</h3>
+      <p>{candidate.summary}</p>
+      <details className="fish-dossier-details"><summary>Research and identification</summary><p><strong>Scientific name:</strong> <em>{candidate.scientificName}</em></p><small><b>Important:</b> {candidate.caution}</small>
       {candidate.profile && <section className="organism-requirements"><h4>Care and compatibility</h4><div className="organism-requirement-list">
         {[
           ['Identification', candidate.profile.identification], ['Origin', candidate.profile.origin], ['Natural habitat', candidate.profile.habitat],
@@ -157,8 +158,8 @@ function CandidateResearchCard({ candidate, compact = false, onOpen }: { candida
           ['Parental care', candidate.profile.reproduction?.parentalCare], ['South African legal and sourcing status', candidate.profile.southAfricaStatus],
         ].map(([label, value]) => <div className="organism-requirement-row" key={label}><strong>{label}</strong><span>{value || 'Not yet verified — no confirmed species-specific information recorded.'}</span></div>)}
       </div></section>}
-      {candidate.originalResearch && <details className="fish-dossier-details"><summary>Original research and care notes</summary><div className="candidate-original-research">{displayOriginalResearch(candidate.originalResearch)}</div></details>}
-      {(candidate.researchNotes?.length ?? 0) > 0 && <details className="fish-dossier-details"><summary>Supporting research notes</summary><ul>{candidate.researchNotes?.map((note, index) => <li key={index}>{note}</li>)}</ul></details>}
+      {candidate.originalResearch && <div className="candidate-original-research">{displayOriginalResearch(candidate.originalResearch)}</div>}
+      {(candidate.researchNotes?.length ?? 0) > 0 && <ul>{candidate.researchNotes?.map((note, index) => <li key={index}>{note}</li>)}</ul>}</details>
     </article>
   );
 }
@@ -232,8 +233,7 @@ function ResearchBatch002() {
           <button type="button" className="back-button" onClick={() => setSelectedNumber(null)}><ArrowLeft size={15}/> Back to Batch 002 entries</button>
           <span className="candidate-status">RESEARCH BATCH 002 · INDIVIDUAL ENTRY</span>
           <h3>{selectedRecord.commonName}</h3>
-          <em>{selectedRecord.scientificName}</em>
-          <div className="batch-record-fields">
+          <div className="batch-record-fields"><h4>Research</h4><p><strong>Scientific name:</strong> <em>{selectedRecord.scientificName}</em></p>
             {selectedRecord.body.split("\n").filter(line => line.trim() && !line.startsWith('- **Evidence:**')).map((line, index) => renderBatch002Line(line, index))}
           </div>
         </article>
@@ -267,8 +267,7 @@ function ResearchBatch001() {
           <button type="button" className="back-button" onClick={() => setSelectedNumber(null)}><ArrowLeft size={15}/> Back to Batch 001 entries</button>
           <span className="candidate-status">RESEARCH BATCH 001 · INDIVIDUAL ENTRY</span>
           <h3>{selectedRecord.commonName}</h3>
-          <em>{selectedRecord.scientificName}</em>
-          <div className="batch-record-fields">
+          <div className="batch-record-fields"><h4>Research</h4><p><strong>Scientific name:</strong> <em>{selectedRecord.scientificName}</em></p>
             {selectedRecord.body.split("\n").filter(line => line.trim() && !line.startsWith('- **Evidence:**')).map((line, index) => {
               const clean = line.replace(/^- /, '').replace(/\*\*/g, '').replace(/\[([^\]]+)\]\(([^)]+)\)/g, '$1').replace(/https?:\/\/[^\s)]+/g, '').trim();
               const separator = clean.indexOf(':');
@@ -681,7 +680,7 @@ function App() {
                                 {record.scientificName && <em>{record.scientificName}</em>}
                                 <p>{record.summary}</p>
                                 {record.waterTypes.length === 0 && <small><b>Water type:</b> Not yet recorded. This entry remains listed for discovery; suitability for this aquarium type is not confirmed.</small>}
-                                {record.kind === 'research-candidate' && (record.sourceRecord as (typeof CATALOGUE_RESEARCH_CANDIDATES)[number]).researchNotes?.length ? <details className="fish-dossier-details"><summary>Research details</summary><ul>{(record.sourceRecord as (typeof CATALOGUE_RESEARCH_CANDIDATES)[number]).researchNotes!.map((note, index) => <li key={index}>{note}</li>)}</ul></details> : null}
+                                {record.scientificName && <details className="fish-dossier-details"><summary>Research and identification</summary><p><strong>Scientific name:</strong> <em>{record.scientificName}</em></p>{record.kind === 'research-candidate' && (record.sourceRecord as (typeof CATALOGUE_RESEARCH_CANDIDATES)[number]).researchNotes?.length ? <ul>{(record.sourceRecord as (typeof CATALOGUE_RESEARCH_CANDIDATES)[number]).researchNotes!.map((note, index) => <li key={index}>{note}</li>)}</ul> : null}</details>}
                                 {selectedOrganism?.kind === 'catalogue' && selectedOrganism.id === record.id && (() => { const source = record.sourceRecord as any; const profile = source?.profile; const noteItems: string[] = Array.isArray(source?.researchNotes) ? source.researchNotes : []; const requirements = [
                                   ['Aquarium size and footprint', profile?.aquariumRequirements], ['Water parameters', profile?.waterParameters], ['Temperature', profile?.temperature], ['Substrate and layout', profile?.substrate], ['Filtration and flow', profile?.filtration], ['Lighting', profile?.lighting], ['Feeding requirements', profile?.feeding], ['Suitable tankmates', profile?.suitableTankmates], ['Incompatible species', profile?.incompatibleSpecies], ['Community suitability', profile?.communitySuitability ? `${profile.communitySuitability.verdict}: ${profile.communitySuitability.reason}` : undefined], ['Common problems', profile?.commonProblems], ['Breeding conditions', profile?.reproduction?.breedingConditions], ['Eggs or young', profile?.reproduction?.eggsOrYoung], ['Parental care', profile?.reproduction?.parentalCare], ['South African legal and sourcing status', profile?.southAfricaStatus]
                                 ]; return <section className="organism-requirements"><h4>Care requirements</h4><p>Information is shown as requirements, not raw research notes. Anything marked “Not yet verified” still needs species-specific research before it can be used as care advice.</p><div className="organism-requirement-list">{requirements.map(([label,value]) => <div className="organism-requirement-row" key={label}><strong>{label}</strong><span>{value || 'Not yet verified — no confirmed species-specific requirement recorded.'}</span></div>)}</div>{noteItems.length > 0 && <details className="fish-dossier-details"><summary>Supporting research notes</summary><ul>{noteItems.map((note,index)=><li key={index}>{note}</li>)}</ul></details>}{source?.originalResearch && <details className="fish-dossier-details"><summary>Original supplied research</summary><div className="candidate-original-research">{displayOriginalResearch(source.originalResearch)}</div></details>}</section>; })()}
@@ -726,7 +725,8 @@ function App() {
                                <article className="candidate-research-card organism-directory-card" key={plant.id}>
                                  
                                  {plant.imageUrl ? <figure className="plant-catalogue-photo"><img src={plant.imageUrl} alt={`${plant.commonName} (${plant.scientificName})`} loading="lazy" /><figcaption>Photo: {plant.imageCredit}. {plant.imageLicenseUrl ? <a href={plant.imageLicenseUrl} target="_blank" rel="noreferrer">{plant.imageLicense}</a> : plant.imageLicense}{plant.imageNote ? ` · ${plant.imageNote}` : ''}</figcaption></figure> : <div className="plant-photo-pending">Species-specific photo not yet cleared for reuse.</div>}
-                                 <h3>{plant.commonName}</h3><em>{plant.scientificName}</em>
+                                 <h3>{plant.commonName}</h3>
+                                 <details className="fish-dossier-details"><summary>Research and identification</summary><p><strong>Scientific name:</strong> <em>{plant.scientificName}</em></p></details>
                                  <p>{plant.summary}</p>
                                  <small><b>Growth form:</b> {plant.care.growthForm} · <b>Placement:</b> {plant.care.placement}</small>
                                  <small><b>Evidence:</b> {plant.evidenceLevel}. {plant.southAfricaRegulatoryReview}</small>
@@ -748,7 +748,7 @@ function App() {
                           <div className="fish-directory-heading"><div><h3>{activeDirectoryGroup}</h3><p>Research-backed sample profiles for preview testing. These are not yet published species profiles.</p></div><span>{FISH_PREVIEW_RECORDS.filter(fish => fish.subcategory === activeDirectoryGroup).length} sample records</span></div>
                           <div className="fish-preview-grid">
                             {FISH_PREVIEW_RECORDS.filter(fish => fish.subcategory === activeDirectoryGroup && (fish.commonName + ' ' + fish.scientificName + ' ' + (fish.formerNames || []).join(' ')).toLowerCase().includes(directorySearch.toLowerCase())).map(fish => selectedResearchCandidate !== fish.id ? (
-                              <button type="button" className="organism-card-open organism-list-row" key={fish.id} onClick={() => setSelectedResearchCandidate(fish.id)}><span><strong>{fish.commonName}</strong><em>{fish.scientificName}</em></span><ChevronRight size={18}/></button>
+                              <button type="button" className="organism-card-open organism-list-row" key={fish.id} onClick={() => setSelectedResearchCandidate(fish.id)}><span><strong>{fish.commonName}</strong></span><ChevronRight size={18}/></button>
                             ) : (
                               <article className="fish-preview-card" key={fish.id}>
                                 {fish.id === 'osteogaster-aenea' ? <VenezuelanCoryColourComparison /> : <div className="fish-preview-photo">
@@ -756,7 +756,7 @@ function App() {
                                   <span className="fish-photo-fallback" style={{display:'none'}}>Photo unavailable</span>
                                 </div>}
                                 <div className="fish-preview-card-top"><span className="fish-preview-status">RESEARCH PREVIEW</span><span className="difficulty-label">{fish.difficulty}</span></div>
-                                <h3>{fish.commonName}</h3><em>{fish.scientificName}</em>
+                                <h3>{fish.commonName}</h3>
                                 <div className="fish-image-credit">{fish.id === 'osteogaster-aenea' ? 'Original illustrative colour comparison · not a specimen photograph' : `Photo: ${fish.imageCredit} · ${fish.imageLicense} · `}</div>
                                 {fish.imageNote && <p className="fish-image-note">{fish.imageNote}</p>}
                                 <div className="fish-facts"><span><b>Diet</b>{fish.diet}</span><span><b>Adult size</b>{fish.adultSize}</span><span><b>Temperature</b>{fish.temperature}</span><span><b>pH</b>{fish.pH}</span><span><b>Hardness</b>{fish.hardness}</span><span><b>Social needs</b>{fish.socialNeeds}</span></div>
@@ -774,6 +774,7 @@ function App() {
                                 </details>
                                 <details className="fish-dossier-details">
                                   <summary>Additional species research</summary>
+                                  <p><strong>Scientific name:</strong> <em>{fish.scientificName}</em></p>
                                   <div className="fish-dossier-grid">
                                     <details><summary>Lifespan and life history</summary><p>{fish.expandedResearch.lifespan}</p></details>
                                     <details><summary>Natural diet</summary><p>{fish.expandedResearch.feedingInNature}</p></details>
