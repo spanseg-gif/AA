@@ -857,3 +857,52 @@
 .plant-catalogue-photo figcaption a{display:inline;margin:0;padding:0;color:#286b68;text-decoration:underline;font-weight:700}
 .plant-photo-pending{min-height:64px;display:flex;align-items:center;justify-content:center;padding:12px;border:1px dashed #b8c8c6;border-radius:10px;background:#f7faf9;color:#687b7a;font-size:11px;text-align:center}
 @media(max-width:640px){.plant-catalogue-photo img{height:170px}}
+
+/* Mobile layout correction: scrollable navigation drawer and contained tank editor */
+@media(max-width:640px){
+  .sidebar{
+    min-height:0;
+    max-height:calc(100dvh - 62px);
+    overflow-y:auto;
+    overflow-x:hidden;
+    overscroll-behavior-y:contain;
+    -webkit-overflow-scrolling:touch;
+    touch-action:pan-y;
+    padding:18px 18px calc(24px + env(safe-area-inset-bottom));
+  }
+  .sidebar.open{
+    overflow-y:auto;
+    overscroll-behavior-y:contain;
+  }
+  .my-aquarium-panel,
+  .tank-list-panel,
+  .tank-card-list,
+  .tank-card,
+  .tank-card-main,
+  .tank-workspace,
+  .tank-dashboard-block,
+  .tank-dashboard-content,
+  .add-inhabitant-check{
+    width:100%;
+    max-width:100%;
+    min-width:0;
+  }
+  .tank-card-main,
+  .tank-dashboard-content,
+  .add-inhabitant-check{
+    box-sizing:border-box;
+  }
+  .add-inhabitant-check>*,
+  .add-inhabitant-check label,
+  .add-inhabitant-check select,
+  .add-inhabitant-check button{
+    min-width:0;
+    max-width:100%;
+  }
+  .add-inhabitant-check select{
+    width:100%;
+  }
+  .tank-workspace{
+    overflow-x:hidden;
+  }
+}
