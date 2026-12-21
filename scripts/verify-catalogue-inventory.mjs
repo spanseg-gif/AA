@@ -236,13 +236,13 @@ const checkWorker = async () => {
     const url = uniqueUrls[cursor++];
     try {
       let response = await requestWithRetries(url, {method: 'HEAD'});
-      if (!response.ok || !/^image\\//i.test(response.headers.get('content-type') || '')) {
+      if (!response.ok || !/^image\//i.test(response.headers.get('content-type') || '')) {
         response = await requestWithRetries(url, {method: 'GET', headers: {Range: 'bytes=0-1023'}});
       }
       const type = response?.headers.get('content-type') || '';
       if (response && (response.status === 429 || response.status === 503)) {
         report.imageChecks.skipped.push({url,status:response.status,reason:'temporary host rate limit after exponential backoff; still unverified'});
-      } else if (!response?.ok || !/^image\\//i.test(type)) {
+      } else if (!response?.ok || !/^image\//i.test(type)) {
         report.imageChecks.broken.push({url,status:response?.status ?? 'no-response',contentType:type});
       } else {
         report.imageChecks.working++;
