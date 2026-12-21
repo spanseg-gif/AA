@@ -1074,3 +1074,17 @@ Source changes now remove the individual-inhabitant and whole-community actions,
 ## 21 December 2026 — compatibility water-type selection (implementation in progress)
 
 The Compatibility Checker is a cross-water-type tool and must work for Freshwater, Marine and Brackish aquariums, not only whichever catalogue section the user last browsed. Standalone item-vs-item comparisons now require the user to select the water type first. My Aquarium proposed-addition checks prefill the selected tank's saved water type and let the user confirm or change the water type used for that check; the temporary selection does not silently edit the saved tank record. If the tank has no water type recorded, the user must choose one before assessment. The assessment screens each selected organism against the canonical catalogue waterTypes mapping when available and flags mismatches or missing mapping as unresolved. This is only a preliminary water-type suitability screen: detailed pairwise care/behaviour evidence is still incomplete for most organism groups. Build, deployment and live verification pending.
+
+## 21 December 2026 — GitHub Actions run #827 failure checkpoint
+
+- Workflow: **Deploy development preview to GitHub Pages**; run ID `50702492961`; source commit `1420a2182d698c98d058cd3b00b56829a3a928a7`.
+- Overall result: **failure**. Build job passed; Pages deployment passed; only the `verify-live` job failed.
+- The verifier confirmed the published site and deployment/source commit match. It also confirmed both research batch records were visible to the app parser and restored the durable inventory baseline.
+- Image/rendering verification failed: 182 image URLs checked; 76 reported working; 2 classified broken/non-image (both returned HTTP 403 HTML); several additional URLs were skipped after HTTP 429 rate limiting; initial-route browser check detected 0 catalogue images.
+- HTTP 403 candidates:
+  - `https://www.planetcatfish.com/common/image.php?image_id=5905` — HTTP 403, `text/html`. Source record: `pleco-l002` in `src/data/catalogue-research.ts`. Image match and licence/version were already `needs_review`; do not count as cleared.
+  - `https://mediaphoto.mnhn.fr/media/1415832136523dhTQzLAPw7k3wEA9` — HTTP 403, `text/html`. Source record: `za-marine-dactylastele-burnupi` in `src/data/catalogue-research.ts`. Reuse permission is not established; do not count as cleared.
+- Wikimedia HTTP 429 results are **unverified due to rate limiting**, not confirmed broken.
+- The 0-image result is a live-rendering failure signal that needs investigation; it does not prove the entire catalogue has no assigned images. The report notes that navigation/detail checks were also exercised, but the initial route still yielded zero detected catalogue images.
+- Verification artifact: `aquarium-adventures-catalogue-verification-50702492961` (artifact ID `17396654519`).
+- Follow-up: investigate/replace the two 403 image assignments while retaining source, credit and licence audit data; investigate why initial-route image detection returned zero; rerun checks with rate-limit-aware retries. Do not rerun unchanged and mark passed.
