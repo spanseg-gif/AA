@@ -1039,3 +1039,11 @@ The seven-item file `research/catalogue/supplier/verified-lookup-batch-02.md` is
 ## 21 December 2026 — iNaturalist image discovery checkpoint
 
 The authenticated AI Search area now includes an iNaturalist photograph-search panel. The protected `aa-ai` Supabase Edge Function has an `aquarium_image_search` task (version 2, ACTIVE, JWT verification enabled). Exact taxon matching is required before photos are returned; only CC0, CC BY and CC BY-SA research-grade observation photos are candidates. Each result preserves its observation URL, photographer attribution and licence. Candidates remain review-only and are never automatically published. See `research/catalogue/image-search/inaturalist-image-search-integration-batch-01.md`. This integration does not change catalogue image counts; existing plant/snail image gaps remain outstanding until individually reviewed and assigned.
+
+### Latest image attachment checkpoint — 21 December 2026
+
+- Fish research records: 598 total. Current source-code audit: 35 have non-empty image URLs (23 already marked `cleared`, 8 new `needs_review` candidates from fish batch 01, plus 4 older URL/status combinations that need reconciliation); 6 records are marked `no_match_found`. Most fish records still have no image URL. Continue immediately with the remaining fish records; do not treat research notes or search results as attached images.
+- Mollusc research records: 23 total. Current source-code audit: 13 have non-empty image URLs and are marked `needs_review`; 10 have `no_match_found` recorded for the discovery pass. No mollusc candidate in this batch is counted as cleared.
+- Fish candidate details: `research/catalogue/image-search/fish-image-candidate-attachment-batch-01.md`.
+- Mollusc candidate details: `research/catalogue/image-search/mollusc-image-candidate-attachment-batch-01.md`.
+- Every future image batch must update the exact organism record with `imageUrl`, `imageSourceUrl`, `imageCredit`, `imageLicense`, `imageStatus`, and review notes. Never count an image as attached unless a non-empty URL exists on the matching record.
