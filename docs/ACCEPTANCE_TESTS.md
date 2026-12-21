@@ -230,3 +230,14 @@ Source inspection confirms the current Fresh Water fish-directory branch renders
 | CAT-010 | Open Research Library and inspect Batch 002 | Exactly 50 numbered records (01–50) display; each shows common name, scientific name, identity/review status, aquarium/care notes, reproduction notes, compatibility and retained source links. Holds and unknowns remain explicit and are not promoted to approved stock. | Implemented; build/deploy succeeded for `93e6837`; manual mobile/desktop verification pending |
 | CAT-011 | Open Batch 002 source links | Source URLs remain visible in each record and open the cited reference. | Implemented as clickable source URLs; manual link check pending |
 | CAT-012 | Review Batch 002 factual completeness | Each record's water parameters, adult size, feeding, reproduction and compatibility claims are independently checked against the linked specialist source(s); conflicts and unavailable facts are documented. | Not passed — further source-by-source review required |
+
+
+## H. Compatibility workflow separation — 21 December 2026
+
+| Test ID | Scenario | Expected result | Status |
+|---|---|---|---|
+| COMP-001 | My Aquarium proposed animal vs tank | One candidate is assessed against all saved animal inhabitants, all saved plants, quantities, water type, dimensions/volume and available readings. No individual-inhabitant or whole-tank-only action is offered. | Implementation in progress; build/live verification pending |
+| COMP-002 | My Aquarium proposed plant vs tank | A catalogue plant can be selected as the one proposed addition and is compared against all saved tank animals and plants plus tank conditions. Unsupported plant evidence remains unknown. | Implementation in progress; build/live verification pending |
+| COMP-003 | Standalone compatibility checker | Exactly two selectable organisms/items are shown; the user cannot add a third. The assessment receives no saved tank context. | Implementation in progress; build/live verification pending |
+| COMP-004 | Workflow separation | Opening the standalone checker does not inherit a previously selected tank; entering My Aquarium proposed-addition mode does not show standalone selectors. | Implementation in progress; build/live verification pending |
+| COMP-005 | Evidence limitations | Missing or unsupported species/plant evidence is explicitly unresolved and never treated as proof of safety. | Existing engine limitation; requires targeted tests and possible future data coverage |
