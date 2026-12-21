@@ -23,6 +23,7 @@ Therefore the reported `renderedCatalogueImages: 1` was not a reliable measure o
 - Preserves the mobile-home screenshot expected by the workflow artifact.
 - Adds a 60-minute cap to the live-verification job.
 - Upgrades GitHub Actions to current major releases to remove the Node.js 20 runtime deprecation warning: checkout v7, setup-node v7, upload-artifact v7, upload-pages-artifact v5 and deploy-pages v5.
+- Fixes the separate Run #853 research-image-discovery workflow failure: it successfully scanned 645 records but attached no images because 139 eligible records had no licensed observations; the job then failed when its token lacked permission to dispatch the Pages workflow. The workflow now requests the required `actions: write` permission. This fixes the dispatch permission, not the lack of licensed image observations.
 
 ## Baseline protection
 
