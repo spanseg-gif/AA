@@ -1096,3 +1096,11 @@ The Compatibility Checker is a cross-water-type tool and must work for Freshwate
 - Exact build error in #842: `src/App.tsx(3,37): error TS6133: 'Plus' is declared but its value is never read.` This is TypeScript no-unused-local/import enforcement, not a runtime or image-host failure.
 - Fixed in `src/App.tsx` by removing the unused `Plus` import. Fix commit: `ced13fa64cc9e411fe5ba1e1539ec48dd967812e`.
 - A new workflow run should be triggered by this fix commit. Build, deployment and live verification remain pending until that run completes. Do not retry the old cancelled #839 or claim the new fix is verified.
+
+## 21 December 2026 — Edit Tank mobile alignment follow-up
+
+- **Status:** Fix committed; build and live mobile verification pending.
+- The Edit Tank dashboard's mobile CSS contained a conflicting later rule that forced `.tank-dashboard-content .tank-detail-grid` back to two columns at widths up to 640px, overriding the earlier single-column mobile rule.
+- Corrected the mobile layout so water/setup detail fields, nested tank forms and journal edit forms use one full-width column on narrow screens; constrained labels and controls to the available width with `box-sizing:border-box`.
+- Acceptance checks: at 320px, 360px, 390px and 430px viewport widths, all Edit Tank field labels and controls align to the same content edges; no field/control overflows horizontally; desktop/tablet layout remains intact; test water parameters, tank setup/equipment, inhabitants/plants and journal edit forms.
+- Do not mark resolved until the updated build/deployment succeeds and live browser checks confirm the Edit Tank layout. Physical Android confirmation remains separate.
