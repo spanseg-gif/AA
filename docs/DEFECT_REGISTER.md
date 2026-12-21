@@ -63,3 +63,10 @@ DEF-020 is therefore not “source mapping unused” anymore. Keep it open pendi
 - **Affected records:** `pleco-l002` (PlanetCatfish image URL HTTP 403; licence/version and match still need review) and `za-marine-dactylastele-burnupi` (MNHN media URL HTTP 403; reuse permission not established).
 - **Required action:** remove or replace unusable image assignments without deleting provenance/rights notes; inspect initial-route rendering detection; distinguish rate-limited/unverified URLs from broken URLs; rerun the full verification workflow. Do not classify either candidate as cleared.
 - **Status:** Open — investigation/fix required.
+## DEFECT-AA-2026-12-21-BUILD-842 — Unused icon import blocks build
+
+- **Detected:** workflow run #842 (`50703963326`), commit `20e936cd7757eda0d0bc190ba0fa3220607e4c9a`.
+- **Failure:** TypeScript `TS6133` at `src/App.tsx(3,37)`: imported `Plus` is never read. Build failed; deploy and live verification were skipped.
+- Run #840 had the same build-job failure. Run #839 was cancelled, not failed.
+- **Fix committed:** removed unused `Plus` from the `lucide-react` import in `src/App.tsx`; commit `ced13fa64cc9e411fe5ba1e1539ec48dd967812e`.
+- **Status:** Fix committed; new build/deploy/live verification pending.
