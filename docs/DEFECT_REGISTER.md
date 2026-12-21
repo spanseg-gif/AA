@@ -78,3 +78,11 @@ DEF-020 is therefore not “source mapping unused” anymore. Keep it open pendi
 - **Fix committed:** Restore one full-width column for Edit Tank detail fields, nested tank forms and journal edit forms; constrain controls to the available width.
 - **Acceptance:** Check 320px, 360px, 390px and 430px widths for common left/right alignment, no horizontal overflow and intact desktop/tablet layout. Exercise all Edit Tank sections.
 - **Status:** Fix committed; CI and live-browser verification pending. Do not close on build success alone.
+
+
+### Screenshot evidence and focused correction (21 December 2026)
+
+- Inspected the newly uploaded Library screenshot. The circled element is specifically the **“Check against this tank” button** in the proposed-inhabitant panel; it is clipped horizontally and does not align beneath the selector.
+- Added a narrow-screen flex-column layout for `.add-inhabitant-check`, forcing the label/select and button to full available width and allowing button text to wrap.
+- Acceptance: selector and button align to common content edges and remain fully visible at 320/360/390/430 CSS px; plants editor below remains in bounds; desktop layout remains intact.
+- **Status:** screenshot-specific correction committed; build/deploy/live-browser verification pending.
