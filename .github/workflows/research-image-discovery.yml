@@ -44,6 +44,7 @@ jobs:
               git fetch origin main
               git rebase origin/main
               if git push; then
+                gh workflow run deploy.yml --ref main
                 exit 0
               fi
               sleep $((attempt * 3))
