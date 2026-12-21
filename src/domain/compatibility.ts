@@ -71,9 +71,14 @@ export function assessCompatibility(subjects: CompatibilitySubject[], tank?: Com
     }
   }
 
-  for(const {record} of records) {
+  for(const {subject,record} of records) {
+    const catalogueRecord = subject.catalogueId ? AQUARIUM_CATALOG.find(item=>item.id===subject.catalogueId) : AQUARIUM_CATALOG.find(item=>normalise(item.commonName)===normalise(subject.name));
+    if(tank?.waterType) {
+      const supportedWaterTypes = catalogueRecord?.waterTypes || [];
+      if(supportedWaterTypes.length && !supportedWaterTypes.includes(tank.waterType)) add({severity:'high concern',topic:'Water-type suitability mismatch',organisms:[subject.name],explanation:`The catalogue currently lists this organism for ${supportedWaterTypes.join(', ')}, not ${tank.waterType}. Do not assume it can be kept in the selected water type. Check identity, habitat evidence and the exact salinity range.`,evidence:catalogueRecord?.evidenceUrl || 'Canonical catalogue water-type mapping'});
+      else if(!supportedWaterTypes.length) add({severity:'unknown',topic:'Water-type suitability not established',organisms:[subject.name],explanation:`No confirmed water-type mapping is available for this organism, so suitability for ${tank.waterType} cannot be established from the current catalogue.`,evidence:'No confirmed water-type mapping'});
+    }
     if(!record) continue;
-    if(tank?.waterType && /marine|salt/i.test(tank.waterType)) add({severity:'high concern',topic:'Water-type mismatch',organisms:[record.commonName],explanation:`This available profile is a freshwater fish preview, but the selected tank is marked ${tank.waterType}. This is a major mismatch unless the tank record or species identity is wrong.`,evidence:record.evidenceLabel});
     for(const [key,label,profileValue] of [['temperature','Temperature',record.temperature],['ph','pH',record.pH],['gh','GH / hardness',record.hardness]] as const) {
       const measured=tank?.parameters?.[key];
       const expected=range(profileValue), actual=measured ? range(measured) : null;
@@ -87,9 +92,10 @@ export function assessCompatibility(subjects: CompatibilitySubject[], tank?: Com
   if(unknownOrganisms.length) add({severity:'unknown',topic:'Organisms without a connected evidence profile',organisms:unknownOrganisms,explanation:'No matching reviewed preview profile was found for these names. This does not mean they are compatible or incompatible. Identity, taxonomy, adult size, care and behaviour evidence must be researched before any conclusion.',evidence:'No connected species evidence record'});
   if(unique.length<2) add({severity:'unknown',topic:'Not enough organisms to compare',organisms:unique.map(x=>x.name),explanation:'Add at least two organisms, or select a tank containing recorded inhabitants, for a comparison.',evidence:'Input validation'});
   if(!tank) add({severity:'information',topic:'Tank context not supplied',organisms:[],explanation:'This is a species-only comparison. Tank footprint, usable volume, water type, measured water values, habitat and group sizes can materially change the assessment.',evidence:'Tank context not supplied'});
+  else if(tank.waterType && !tank.name && !tank.volume && !tank.parameters) add({severity:'information',topic:'Selected aquarium water type',organisms:unique.map(x=>x.name),explanation:`The comparison is checking catalogue water-type suitability for ${tank.waterType}. No tank dimensions, volume or measured readings were supplied.`,evidence:'User-selected water type and canonical catalogue habitat mapping'});
   if(!findings.length) add({severity:'unknown',topic:'No evidence-backed pairwise conclusion',organisms:unique.map(x=>x.name),explanation:'The connected preview dataset does not contain enough matched species evidence to assess these organisms. No conflict detected is not the same as confirmed compatible.',evidence:'Limited preview dataset'});
   const concernCount=findings.filter(f=>f.severity==='high concern'||f.severity==='caution').length;
   const headline=concernCount?'Potential compatibility concerns identified':unknownOrganisms.length?'Insufficient species evidence for a reliable conclusion':'No specific conflict identified in the connected preview data — this is not confirmation of safety';
-  const limitations=['Only connected research-preview fish records are checked; most catalogue groups, plants, shrimp, snails, corals and invertebrates are not yet covered.','The rules compare selected profile fields and cannot observe individual behaviour, actual adult size, sex, life stage, disease, territoriality or hidden tank conditions.','Research previews are not completed care profiles and must not be treated as stocking approval.'];
+  const limitations=['Detailed pairwise behaviour and care rules currently use only connected research-preview fish records; most catalogue groups, plants, shrimp, snails, corals and invertebrates are not yet covered. Water-type screening uses the canonical catalogue waterTypes mapping where present, but this is not a complete salinity or habitat assessment.','The rules compare selected profile fields and cannot observe individual behaviour, actual adult size, sex, life stage, disease, territoriality or hidden tank conditions.','Research previews are not completed care profiles and must not be treated as stocking approval.'];
   return {headline,findings,unknownOrganisms,limitations,sources:records.flatMap(x=>x.record?[{label:x.record.evidenceLabel,url:x.record.evidenceUrl}]:[]).filter((x,i,a)=>a.findIndex(y=>y.url===x.url)===i)};
 }
