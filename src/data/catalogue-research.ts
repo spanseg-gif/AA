@@ -2,6 +2,7 @@ import type { FishDetailedProfile } from './fish-preview';
 import { CATALOGUE_DETAILED_PROFILES } from './catalogue-profiles';
 import batch001Markdown from '../../research/catalogue/master-intake/batch-001-organism-information.md?raw';
 import batch002Markdown from '../../research/catalogue/master-intake/batch-002-organism-information.md?raw';
+import researchImageCandidates from './research-image-candidates.json';
 
 export type CatalogueResearchCandidate = {
   id: string;
@@ -990,6 +991,7 @@ for (const [key, value] of [...extractOriginalResearch(batch001Markdown), ...ext
 export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATALOGUE_RESEARCH_CANDIDATES_BASE.map(candidate => ({
   ...candidate,
   ...(CATALOGUE_DETAILED_PROFILES[candidate.id] || {}),
+  ...(!candidate.imageUrl ? ((researchImageCandidates as Record<string, Partial<CatalogueResearchCandidate>>)[candidate.id] || {}) : {}),
   ...(ORIGINAL_RESEARCH_BY_SPECIES.get(normaliseScientificName(candidate.scientificName))
     ? { originalResearch: ORIGINAL_RESEARCH_BY_SPECIES.get(normaliseScientificName(candidate.scientificName)) }
     : {}),
