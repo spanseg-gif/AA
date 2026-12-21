@@ -23,17 +23,25 @@ Therefore the reported `renderedCatalogueImages: 1` was not a reliable measure o
 - Preserves the mobile-home screenshot expected by the workflow artifact.
 - Adds a 60-minute cap to the live-verification job.
 - Upgrades GitHub Actions to current major releases to remove the Node.js 20 runtime deprecation warning: checkout v7, setup-node v7, upload-artifact v7, upload-pages-artifact v5 and deploy-pages v5.
-- Fixes the separate Run #853 research-image-discovery workflow failure: it successfully scanned 645 records but attached no images because 139 eligible records had no licensed observations; the job then failed when its token lacked permission to dispatch the Pages workflow. The workflow now requests the required `actions: write` permission. This fixes the dispatch permission, not the lack of licensed image observations.
+- Diagnoses the separate Run #853 research-image-discovery failure: it scanned 645 records but attached no images because 139 eligible records had no licensed observations; it then failed when attempting to manually dispatch Pages without `actions: write`. Since a successful push to `main` already triggers the Pages workflow, the redundant manual dispatch and its extra permission have been removed to avoid duplicate deployments and follow least privilege.
 
 ## Baseline protection
 
 Existing baseline comparison remains in place: records removed, prior image assignments removed, category record totals decreased, and detailed profiles removed cause verification failure. The existing durable `catalogue-inventory` branch remains the historical baseline; this repair does not reset it.
 
+## Follow-up after first live attempt
+
+- Deployment run `50884186982` built and published commit `fedcabc22a5211d431824bc36f1c535fc033710d` successfully.
+- The first exhaustive test attempt failed before catalogue traversal because it waited for an overly specific CSS selector (`button.home-world-card.freshwater-world`). The existing run #853 screenshot shows the three water-type cards, but the failed run did not save its own screenshot or startup diagnostics.
+- Follow-up branch `fix/stage1-mobile-route-detection` now waits for network idle, checks the generic `.home-world-card` collection, selects the requested water type by its visible label, and records root text/HTML and a screenshot if startup fails.
+- The research-image workflow no longer performs a redundant manual Pages dispatch after pushing; a main-branch push already triggers Pages.
+
 ## Status
 
-- Source changes: implemented on `fix/stage-1-image-verification`.
-- Build/type-check: pending GitHub Actions pull-request run.
-- Exhaustive live image traversal: pending deployment verification after merge.
+- First repair: merged in PR #19.
+- First post-merge live attempt: build and deployment passed; exhaustive test failed at water-type launcher detection, before image traversal.
+- Follow-up source changes: implemented on `fix/stage1-mobile-route-detection`.
+- Follow-up build and live verification: pending.
 - Image coverage: unchanged by this repair. The last known source inventory had 1,113 records, 181 image assignments and 932 records without images. This work repairs verification; it does not fabricate or add photographs.
 - External-host 429 responses: still may remain inconclusive even after the improved checker. They must be reported separately from confirmed broken URLs.
 
