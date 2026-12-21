@@ -241,3 +241,13 @@ Source inspection confirms the current Fresh Water fish-directory branch renders
 | COMP-003 | Standalone compatibility checker | Exactly two selectable organisms/items are shown; the user cannot add a third. The assessment receives no saved tank context. | Implementation in progress; build/live verification pending |
 | COMP-004 | Workflow separation | Opening the standalone checker does not inherit a previously selected tank; entering My Aquarium proposed-addition mode does not show standalone selectors. | Implementation in progress; build/live verification pending |
 | COMP-005 | Evidence limitations | Missing or unsupported species/plant evidence is explicitly unresolved and never treated as proof of safety. | Existing engine limitation; requires targeted tests and possible future data coverage |
+
+
+## I. Cross-water-type compatibility selection — 21 December 2026
+
+| Test ID | Scenario | Expected result | Status |
+|---|---|---|---|
+| COMP-006 | Standalone comparison water type | User must choose Freshwater, Marine or Brackish before the two-item assessment is displayed. Checker remains accessible from all catalogue sections. | Implementation in progress; build/live verification pending |
+| COMP-007 | My Aquarium saved water type | Proposed-addition check uses the selected tank's saved water type automatically. | Implementation in progress; build/live verification pending |
+| COMP-008 | My Aquarium missing water type | Do not assume freshwater; require an explicit Freshwater, Marine or Brackish selection before assessment. | Implementation in progress; build/live verification pending |
+| COMP-009 | Organism water-type screening | Each selected organism is checked against canonical catalogue waterTypes when present; mismatch is flagged and missing mapping remains unknown. | Implementation in progress; mapping coverage and evidence QA pending |
