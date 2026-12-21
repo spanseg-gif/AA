@@ -54,3 +54,12 @@ Exact current `main` head: `998cfbce891dfcc8b4e21985fd06140e952a8e7d`.
 - Browser/device retest: not yet performed.
 
 DEF-020 is therefore not “source mapping unused” anymore. Keep it open pending manual retest. Do not mark it verified until the 17 entries are actually confirmed in the deployed browse groups on mobile and desktop.
+
+## DEFECT-AA-2026-12-21-827 — Live catalogue image verification failure
+
+- **Detected:** GitHub Actions run #827 (`50702492961`), 21 December 2026.
+- **Build/deploy:** passed. **Live verification:** failed.
+- **Evidence:** 182 image URLs checked; 76 reported working and 2 HTTP 403 HTML responses; some URLs skipped on HTTP 429 rate limiting; initial-route browser check found 0 catalogue images. Published deployment/source SHA matched.
+- **Affected records:** `pleco-l002` (PlanetCatfish image URL HTTP 403; licence/version and match still need review) and `za-marine-dactylastele-burnupi` (MNHN media URL HTTP 403; reuse permission not established).
+- **Required action:** remove or replace unusable image assignments without deleting provenance/rights notes; inspect initial-route rendering detection; distinguish rate-limited/unverified URLs from broken URLs; rerun the full verification workflow. Do not classify either candidate as cleared.
+- **Status:** Open — investigation/fix required.
