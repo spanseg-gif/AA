@@ -70,7 +70,7 @@ function stringField(object, field) {
 
 function queryScientificName(value) {
   const match = String(value || '').match(/^([A-Z][a-z-]+) ([a-z][a-z-]+)/);
-  if (!match) return '';
+  if (!match || ['sp', 'spp', 'cf', 'aff', 'nr'].includes(match[2].toLowerCase())) return '';
   const remainder = String(value).slice(match[0].length);
   if (/\b(complex|provisional|unresolved|cf\.|aff\.|sp\.|spp\.|sensu)\b/i.test(remainder) || /\//.test(remainder)) return '';
   return match[1] + ' ' + match[2];
