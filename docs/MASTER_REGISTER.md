@@ -1104,3 +1104,12 @@ The Compatibility Checker is a cross-water-type tool and must work for Freshwate
 - Corrected the mobile layout so water/setup detail fields, nested tank forms and journal edit forms use one full-width column on narrow screens; constrained labels and controls to the available width with `box-sizing:border-box`.
 - Acceptance checks: at 320px, 360px, 390px and 430px viewport widths, all Edit Tank field labels and controls align to the same content edges; no field/control overflows horizontally; desktop/tablet layout remains intact; test water parameters, tank setup/equipment, inhabitants/plants and journal edit forms.
 - Do not mark resolved until the updated build/deployment succeeds and live browser checks confirm the Edit Tank layout. Physical Android confirmation remains separate.
+
+
+## 21 December 2026 — Edit Tank alignment screenshot reviewed
+
+- User-provided Library screenshot `Screenshot_2026-12-21-08-22-27-635_com.android.chrome-edit.jpg` was inspected.
+- **Exact visible issue:** within the expanded Inhabitants & plants section, the “Check against this tank” action is constrained/clipped at the right edge instead of aligning below the proposed-inhabitant selector. This is a specific action-row overflow, not merely a general tank detail-field grid issue.
+- Added a narrow-screen flex-column layout for `.add-inhabitant-check`; selector and action now each occupy the full available width, with the action text allowed to wrap and centered. This supplements the earlier Edit Tank field alignment change.
+- Acceptance: check the selector and “Check against this tank” button at 320px, 360px, 390px and 430px CSS viewport widths; verify neither clips, the button sits below the selector and both share the same left/right content edges. Also check the plants editor immediately below and desktop layout.
+- **Status:** screenshot-specific fix committed; CI, deployment and live browser verification pending. Keep defect open until confirmed.
