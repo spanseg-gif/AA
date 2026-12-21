@@ -1059,3 +1059,13 @@ The authenticated AI Search area now includes an iNaturalist photograph-search p
   - Constrain the My Aquarium panels, tank card, workspace, dashboard content and proposed-inhabitant controls to the available viewport width.
   - Prevent horizontal overflow inside the tank workspace.
 - **Verification status: code committed; build, deployment and live mobile interaction retest are not yet confirmed.** Do not mark this fix verified until the exact commit passes GitHub Actions and the live phone-width drawer and inhabitant form are tested.
+
+
+## 21 December 2026 — compatibility workflow separation (implementation in progress)
+
+The owner clarified that Aquarium Adventures must have exactly two compatibility workflows, not multiple overlapping tank checks:
+
+1. **My Aquarium — proposed addition vs entire selected tank:** one proposed animal or plant is compared against every recorded tank animal and plant, quantities, water type, tank dimensions/volume and saved readings. No individual-inhabitant checker and no standalone whole-tank-only checker.
+2. **Standalone Compatibility Checker — item vs item:** exactly two organisms or aquarium items compared directly, with no selected tank context.
+
+Source changes now remove the individual-inhabitant and whole-community actions, include catalogue plants in the My Aquarium proposed-addition selector, and separate the standalone two-selector interface from the tank-context interface. The assessment engine still has limited species-backed local evidence; plants or other unsupported records must remain unresolved rather than being presented as compatible. Build, deployment, live interaction and acceptance tests are pending. Do not mark this feature verified.
