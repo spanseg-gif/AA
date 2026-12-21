@@ -354,7 +354,7 @@ if (siteUrl) {
       await page.locator('button.category-card').first().waitFor({state:'visible',timeout:30000});
       await page.waitForTimeout(300);
     };
-    const enterCategory = async (waterClass, categoryIndex) => {
+    const enterCategory = async (waterLabel, categoryIndex) => {
       await enterWaterType(waterLabel);
       const cards=page.locator('button.category-card');
       const count=await cards.count();
@@ -367,7 +367,7 @@ if (siteUrl) {
     const openGroup = async (waterLabel, categoryIndex, groupIndex, nestedIndex=null) => {
       await enterCategory(waterLabel,categoryIndex);
       const groups=page.locator('button.dashboard-tile');
-      if (groupIndex>=await groups.count()) throw new Error('Group index disappeared: '+waterClass+'/'+categoryIndex+'/'+groupIndex);
+      if (groupIndex>=await groups.count()) throw new Error('Group index disappeared: '+waterLabel+'/'+categoryIndex+'/'+groupIndex);
       const groupName=(await groups.nth(groupIndex).locator('strong').innerText()).trim();
       await groups.nth(groupIndex).click();
       await page.waitForTimeout(250);
