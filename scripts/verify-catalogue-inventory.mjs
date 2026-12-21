@@ -280,7 +280,8 @@ if (siteUrl) {
     browser = await chromium.launch({headless:true});
     const context = await browser.newContext({viewport:{width:390,height:844},deviceScaleFactor:2,isMobile:true,hasTouch:true});
     const page = await context.newPage();
-    const browserDiagnostics = {pageErrors:[],consoleErrors:[],failedRequests:[],finalUrl:'',title:'',homeVisible:false};
+    const browserDiagnostics = {pageErrors:[],consoleErrors:[],failedRequests:[],finalUrl:'',title:'',homeVisible:false,initialRootText:'',initialRootHtml:''};
+    report.browserDiagnostics=browserDiagnostics;
     page.on('pageerror', e => browserDiagnostics.pageErrors.push(e.message));
     page.on('console', m => { if (m.type()==='error') browserDiagnostics.consoleErrors.push(m.text()); });
     page.on('requestfailed', r => browserDiagnostics.failedRequests.push({url:r.url(),error:r.failure()?.errorText||'unknown'}));
@@ -333,17 +334,28 @@ if (siteUrl) {
       }
     };
 
-    const enterWaterType = async (waterClass) => {
-      await page.goto(siteUrl,{waitUntil:'domcontentloaded',timeout:60000});
-      await page.locator('button.home-world-card.'+waterClass).waitFor({state:'visible',timeout:30000});
-      await page.locator('button.home-world-card.'+waterClass).click();
-      await page.locator('button.category-card').first().waitFor({state:'visible',timeout:30000});
-      await page.waitForTimeout(300);
+    const enterWaterType = async (waterLabel) => {
+      await page.goto(siteUrl,{waitUntil:'networkidle',timeout:60000});
+      await page.locator('#root').waitFor({state:'attached',timeout:30000});
+      await page.waitForTimeout(1200);
       browserDiagnostics.finalUrl=page.url();
       browserDiagnostics.title=await page.title();
+      browserDiagnostics.initialRootText=(await page.locator('#root').innerText().catch(()=>'' )).slice(0,2500);
+      browserDiagnostics.initialRootHtml=(await page.locator('#root').innerHTML().catch(()=>'' )).slice(0,3500);
+      const homeCards=page.locator('button.home-world-card');
+      const homeCount=await homeCards.count();
+      if (homeCount<3) {
+        await page.screenshot({path:'/tmp/aa-mobile-home.png',fullPage:true}).catch(()=>{});
+        throw new Error('Expected three home water-type cards, found '+homeCount+'. Page title: '+browserDiagnostics.title+'. Root text: '+browserDiagnostics.initialRootText.slice(0,700));
+      }
+      const target=homeCards.filter({hasText:waterLabel}).first();
+      await target.waitFor({state:'visible',timeout:30000});
+      await target.click();
+      await page.locator('button.category-card').first().waitFor({state:'visible',timeout:30000});
+      await page.waitForTimeout(300);
     };
     const enterCategory = async (waterClass, categoryIndex) => {
-      await enterWaterType(waterClass);
+      await enterWaterType(waterLabel);
       const cards=page.locator('button.category-card');
       const count=await cards.count();
       if (categoryIndex>=count) throw new Error('Category index disappeared for '+waterClass+': '+categoryIndex+'/'+count);
@@ -352,8 +364,8 @@ if (siteUrl) {
       await page.waitForTimeout(250);
       return label;
     };
-    const openGroup = async (waterClass, categoryIndex, groupIndex, nestedIndex=null) => {
-      await enterCategory(waterClass,categoryIndex);
+    const openGroup = async (waterLabel, categoryIndex, groupIndex, nestedIndex=null) => {
+      await enterCategory(waterLabel,categoryIndex);
       const groups=page.locator('button.dashboard-tile');
       if (groupIndex>=await groups.count()) throw new Error('Group index disappeared: '+waterClass+'/'+categoryIndex+'/'+groupIndex);
       const groupName=(await groups.nth(groupIndex).locator('strong').innerText()).trim();
@@ -398,12 +410,12 @@ if (siteUrl) {
       groupsVisited++;
     };
 
-    const waterTypes=[{label:'Freshwater',className:'freshwater-world'},{label:'Marine',className:'marine-world'},{label:'Brackish',className:'brackish-world'}];
+    const waterTypes=[{label:'Freshwater',buttonText:'Fresh Water'},{label:'Marine',buttonText:'Marine Water'},{label:'Brackish',buttonText:'Brackish Water'}];
     for (const water of waterTypes) {
-      await enterWaterType(water.className);
+      await enterWaterType(water.buttonText);
       const categoryCount=await page.locator('button.category-card').count();
       for (let c=0;c<categoryCount;c++) {
-        const categoryLabel=await enterCategory(water.className,c);
+        const categoryLabel=await enterCategory(water.buttonText,c);
         categoriesVisited++;
         const groupCount=await page.locator('button.dashboard-tile').count();
         const groupNames=[];
@@ -414,14 +426,14 @@ if (siteUrl) {
         }
         for(let g=0;g<groupNames.length;g++) {
           const groupName=groupNames[g];
-          await openGroup(water.className,c,g);
+          await openGroup(water.buttonText,c,g);
           const nestedHeading=(await page.locator('.fish-directory-heading h3').first().innerText().catch(()=>'' )).trim();
           if (/catfish groups/i.test(nestedHeading)) {
             const nestedCount=await page.locator('button.dashboard-tile').count();
             const nestedNames=[];
             for(let n=0;n<nestedCount;n++) nestedNames.push((await page.locator('button.dashboard-tile').nth(n).locator('strong').innerText()).trim());
             for(let n=0;n<nestedNames.length;n++) {
-              const opened=await openGroup(water.className,c,g,n);
+              const opened=await openGroup(water.buttonText,c,g,n);
               await inspectLeafGroup(water.label,categoryLabel,opened.groupName,opened.leafName);
             }
           } else {
@@ -462,6 +474,7 @@ if (siteUrl) {
     if (unmatchedAssignedUrls.length) warnings.push(unmatchedAssignedUrls.length+' assigned image URLs were not observed rendered in the traversed UI; they remain unverified for live display.');
     await context.close();
   } catch (e) {
+    report.browserDiagnostics=report.browserDiagnostics || {pageErrors:[],consoleErrors:[],failedRequests:[]};
     report.liveRendering={status:'failed-to-inspect',renderedCatalogueImages:0,error:String(e.message||e)};
     failures.push('Live rendering inspection failed: '+String(e.message||e));
   } finally { if (browser) await browser.close(); }
