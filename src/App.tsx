@@ -407,9 +407,7 @@ function App() {
   const compatibilitySubjects = compatibilityCandidate
     ? [{name:compatibilityCandidate,group:SELECTABLE_CATALOGUE_ORGANISMS.find(item=>item.id===compatibilityCandidateId)?.mainCategory || 'Proposed addition',quantity:1,catalogueId:compatibilityCandidateId || undefined}, ...(selectedCompatibilityTank?.fish || []).map(f => ({name:f.name,group:f.group,quantity:f.quantity,catalogueId:f.catalogueId})), ...(selectedCompatibilityTank?.plantEntries || []).map(p => ({name:p.name,group:'Plant',quantity:p.quantity || 1,catalogueId:p.catalogueId}))]
     : compatibilitySpecies.slice(0,2).filter(id=>id.trim()).map(id=>{const record=SELECTABLE_CATALOGUE_ORGANISMS.find(item=>item.id===id);return {name:record?.commonName || id,group:record?.mainCategory,catalogueId:id,quantity:1};});
-  const effectiveCompatibilityWaterType = compatibilityCandidate && selectedCompatibilityTank?.waterType
-    ? selectedCompatibilityTank.waterType as WaterType
-    : compatibilityWaterType;
+  const effectiveCompatibilityWaterType = compatibilityWaterType || (compatibilityCandidate ? selectedCompatibilityTank?.waterType as WaterType || '' : '');
   const compatibilityTankContext = compatibilityCandidate && selectedCompatibilityTank ? {
     name:selectedCompatibilityTank.name,waterType:effectiveCompatibilityWaterType,volume:selectedCompatibilityTank.volume,
     length:selectedCompatibilityTank.length,width:selectedCompatibilityTank.width,height:selectedCompatibilityTank.height,
@@ -1068,7 +1066,8 @@ function App() {
                         {(selectedCompatibilityTank.plantEntries||[]).map(p=><p key={p.id}>{p.quantity||1} × {p.name} (Plant)</p>)}
                         {!(selectedCompatibilityTank.fish||[]).length&&!(selectedCompatibilityTank.plantEntries||[]).length&&<p>No current inhabitants or plants are recorded. Add them in My Aquarium for a complete community assessment.</p>}
                         <p>Water type: {selectedCompatibilityTank.waterType||'not entered'} · Volume: {selectedCompatibilityTank.volume||'not entered'} L · Temperature: {selectedCompatibilityTank.parameters?.temperature||'not entered'} · pH: {selectedCompatibilityTank.parameters?.ph||'not entered'}</p>
-                        {!selectedCompatibilityTank.waterType && <label className="species-entry"><span>Select this tank’s water type before assessing</span><select value={compatibilityWaterType} onChange={event=>setCompatibilityWaterType(event.target.value as WaterType | '')}><option value="">Choose water type…</option><option value="Freshwater">Freshwater</option><option value="Marine">Marine / saltwater</option><option value="Brackish">Brackish</option></select></label>}
+                        <label className="species-entry"><span>Water type used for this check {selectedCompatibilityTank.waterType ? `(tank saved: ${selectedCompatibilityTank.waterType})` : '(not saved on tank yet)'}</span><select value={compatibilityWaterType || (selectedCompatibilityTank.waterType as WaterType) || ''} onChange={event=>setCompatibilityWaterType(event.target.value as WaterType | '')}><option value="">Choose water type…</option><option value="Freshwater">Freshwater</option><option value="Marine">Marine / saltwater</option><option value="Brackish">Brackish</option></select></label>
+                        <p className="topic-help">Changing this selection affects this compatibility check only; it does not edit the tank’s saved details.</p>
                       </> : <p>Tank not found. Return to My Aquarium and select it again.</p>}
                       <div className="cross-note"><AlertCircle size={17}/>All recorded tank animals and plants are included. Missing organism evidence or tank readings remain unknown; this is not a safety guarantee.</div>
                       <button className="text-button" onClick={()=>{setCompatibilityCandidate('');setCompatibilityCandidateId('');setSelectedTankId('');setCompatibilitySpecies(['','']);setCompatibilityMessage('');}}>Exit My Aquarium check</button>
