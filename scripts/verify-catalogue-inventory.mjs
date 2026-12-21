@@ -162,7 +162,8 @@ const report = {
     repositoryPublishedProfiles: allRecords.filter(r => /published/i.test(String(r.status || '')) && !/not yet published/i.test(String(r.status || ''))).length,
     externalDatabaseProfileRecords: 'not queried by this GitHub source inventory',
     plantRecords: plantRecords.length,
-    imageAssignments: imageUrls.length,
+    imageAssignments: imageRecordIds.length,
+    uniqueImageUrls: [...new Set(imageUrls)].length,
     recordsWithoutImages: missingImageCount,
     imageRights: {
       cleared: allRecords.filter(r => r.imageStatus === 'cleared').length,
@@ -214,18 +215,29 @@ if (hasHistory) {
 // Validate every unique assigned image URL. Use modest concurrency and retry transient
 // Wikimedia/CDN rate limits; a 429/503 is inconclusive, not proof that an image is broken.
 const uniqueUrls = [...new Set(imageUrls)];
-const concurrency = 2;
+const concurrency = 1;
 let cursor = 0;
 const requestWithRetries = async (url, options) => {
   let response;
-  for (let attempt = 0; attempt < 5; attempt++) {
-    response = await fetch(url, {...options, redirect: 'follow', signal: AbortSignal.timeout(20000)});
+  for (let attempt = 0; attempt < 4; attempt++) {
+    response = await fetch(url, {
+      ...options,
+      redirect: 'follow',
+      headers: {
+        'User-Agent': 'AquariumAdventuresCatalogueVerifier/1.0 (https://github.com/spanseg-gif/AA; image verification)',
+        'Range': 'bytes=0-2047',
+        ...(options?.headers || {}),
+      },
+      signal: AbortSignal.timeout(25000),
+    });
     if (response.status !== 429 && response.status !== 503) return response;
-    if (attempt < 4) {
-      const retryAfter = Number(response.headers.get('retry-after'));
-      const delayMs = Number.isFinite(retryAfter) && retryAfter > 0
-        ? Math.min(retryAfter * 1000, 30000)
-        : Math.min(2000 * (2 ** attempt), 30000);
+    if (attempt < 3) {
+      const header = response.headers.get('retry-after');
+      const seconds = Number(header);
+      const dateDelay = header && !Number.isFinite(seconds) ? Date.parse(header) - Date.now() : 0;
+      const delayMs = header && Number.isFinite(seconds) && seconds > 0
+        ? Math.min(seconds * 1000, 60000)
+        : dateDelay > 0 ? Math.min(dateDelay, 60000) : Math.min(5000 * (2 ** attempt), 60000);
       await new Promise(resolve => setTimeout(resolve, delayMs));
     }
   }
@@ -235,10 +247,7 @@ const checkWorker = async () => {
   while (cursor < uniqueUrls.length) {
     const url = uniqueUrls[cursor++];
     try {
-      let response = await requestWithRetries(url, {method: 'HEAD'});
-      if (!response.ok || !/^image\//i.test(response.headers.get('content-type') || '')) {
-        response = await requestWithRetries(url, {method: 'GET', headers: {Range: 'bytes=0-1023'}});
-      }
+      const response = await requestWithRetries(url, {method: 'GET'});
       const type = response?.headers.get('content-type') || '';
       if (response && (response.status === 429 || response.status === 503)) {
         report.imageChecks.skipped.push({url,status:response.status,reason:'temporary host rate limit after exponential backoff; still unverified'});
@@ -420,6 +429,8 @@ if (siteUrl) {
         if (!groupCount) await collectRenderedImages(water.label+' / '+categoryLabel);
       }
     }
+    await page.goto(siteUrl,{waitUntil:'domcontentloaded',timeout:60000});
+    await page.locator('button.home-world-card').first().waitFor({state:'visible',timeout:30000});
     const homeVisible = await page.locator('button.home-world-card').count().catch(()=>0);
     browserDiagnostics.homeVisible=homeVisible>=3;
     report.browserDiagnostics=browserDiagnostics;
