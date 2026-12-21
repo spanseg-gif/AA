@@ -55,3 +55,12 @@ Existing baseline comparison remains in place: records removed, prior image assi
 6. No existing record or image assignment count decreases without an explicit, documented removal.
 7. Workflow actions no longer emit the Node.js 20 deprecation warning.
 8. Live verification report and mobile screenshot are uploaded as run artifacts.
+
+
+## Rate-limit efficiency follow-up
+
+- The first full verifier attempt was designed to retry every 429/503 URL several times. With many URLs on one image host, that can extend the run unnecessarily and amplify the host's rate limit.
+- Follow-up branch `fix/image-check-rate-limit-cooldown` changes this to one bounded GET range request per URL. On the first 429/503 from a host, that URL is recorded as unverified and the remaining URLs on the same host are skipped during a host cooldown. These are never counted as broken.
+- Other hosts continue to be checked. Requests have a 12-second timeout and a small inter-request pause. Lazy-image decode waits are capped at five seconds.
+- This makes the verifier faster and more respectful of external image hosts while preserving the distinction between confirmed broken and unverified.
+- Build and live verification for this follow-up are pending.
