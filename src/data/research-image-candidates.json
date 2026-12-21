@@ -1,1 +1,281 @@
-{}
+{
+  "za-marine-monodonta-australis": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/376662965/medium.jpeg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/213139830",
+    "imageCredit": "(c) Suvarna Parbhoo Mohan, some rights reserved (CC BY-SA)",
+    "imageLicense": "CC BY-SA (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-21",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Monodonta australis. Photo licence code: cc-by-sa. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "za-marine-rhinoclavis-sinensis": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/745869753/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/406010420",
+    "imageCredit": "no rights reserved",
+    "imageLicense": "CC0 1.0",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-21",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Rhinoclavis sinensis. Photo licence code: cc0. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "za-marine-nassarius-gaudiosus": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/699434572/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/382223661",
+    "imageCredit": "(c) ttsquid, some rights reserved (CC BY)",
+    "imageLicense": "CC BY (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-21",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Nassarius gaudiosus. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "za-marine-nerita-textilis": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/455612726/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/254371621",
+    "imageCredit": "(c) Tobias Demetz, some rights reserved (CC BY)",
+    "imageLicense": "CC BY (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-21",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Nerita textilis. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "enteromius-fasciolatus": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/53277517/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/33891974",
+    "imageCredit": "(c) Wilderness Safaris Botswana - Conservation Team, some rights reserved (CC BY)",
+    "imageLicense": "CC BY (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-21",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Enteromius fasciolatus. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "enteromius-unitaeniatus": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/127707092/medium.jpeg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/78060836",
+    "imageCredit": "no rights reserved",
+    "imageLicense": "CC0 1.0",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-21",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Enteromius unitaeniatus. Photo licence code: cc0. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "pseudocrenilabrus-philander": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/610463283/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/335980573",
+    "imageCredit": "(c) Dylan Leonard, some rights reserved (CC BY-SA)",
+    "imageLicense": "CC BY-SA (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-21",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Pseudocrenilabrus philander. Photo licence code: cc-by-sa. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "sandelia-capensis": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/606864596/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/334207487",
+    "imageCredit": "(c) douglaseustonbrown, some rights reserved (CC BY-SA)",
+    "imageLicense": "CC BY-SA (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-21",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Sandelia capensis. Photo licence code: cc-by-sa. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "tilapia-sparrmanii": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/772666002/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/419281249",
+    "imageCredit": "(c) Kyle Campbell, some rights reserved (CC BY)",
+    "imageLicense": "CC BY (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-21",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Tilapia sparrmanii. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "pterophyllum-scalare": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/755697273/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/410850356",
+    "imageCredit": "no rights reserved",
+    "imageLicense": "CC0 1.0",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-21",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Pterophyllum scalare. Photo licence code: cc0. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "pleco-l018": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/323002865/medium.jpeg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/184990543",
+    "imageCredit": "(c) Fábio Olmos, some rights reserved (CC BY)",
+    "imageLicense": "CC BY (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-21",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Baryancistrus xanthellus. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "pleco-l021": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/767163435/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/416554904",
+    "imageCredit": "no rights reserved",
+    "imageLicense": "CC0 1.0",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-21",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Pterygoplichthys pardalis. Photo licence code: cc0. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "pleco-l041": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/206890821/medium.jpeg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/122210434",
+    "imageCredit": "(c) Guillaume Delaitre, some rights reserved (CC BY)",
+    "imageLicense": "CC BY (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-21",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Guyanancistrus brevispinis. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "pleco-l047": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/207343279/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/122461760",
+    "imageCredit": "no rights reserved",
+    "imageLicense": "CC0 1.0",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-21",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Baryancistrus chrysolomus. Photo licence code: cc0. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "pleco-l051": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/472345826/medium.jpeg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/262977014",
+    "imageCredit": "no rights reserved",
+    "imageLicense": "CC0 1.0",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-21",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Hypostomus latifrons. Photo licence code: cc0. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "pleco-l085": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/323002865/medium.jpeg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/184990543",
+    "imageCredit": "(c) Fábio Olmos, some rights reserved (CC BY)",
+    "imageLicense": "CC BY (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-21",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Baryancistrus xanthellus. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "pleco-l095": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/205175781/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/121260649",
+    "imageCredit": "no rights reserved",
+    "imageLicense": "CC0 1.0",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-21",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Pseudorinelepis genibarbis. Photo licence code: cc0. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "pleco-l165": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/772685832/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/419291125",
+    "imageCredit": "(c) James-LaFontaine, some rights reserved (CC BY)",
+    "imageLicense": "CC BY (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-21",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Pterygoplichthys gibbiceps. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "pleco-l190": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/207342294/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/122462786",
+    "imageCredit": "no rights reserved",
+    "imageLicense": "CC0 1.0",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-21",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Panaque nigrolineatus. Photo licence code: cc0. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "pleco-l196": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/64694808/medium.jpeg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/40809864",
+    "imageCredit": "(c) Leonardo Bergamini, some rights reserved (CC BY)",
+    "imageLicense": "CC BY (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-21",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Pterygoplichthys lituratus. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "pleco-l302": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/455393222/medium.jpeg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/254262686",
+    "imageCredit": "(c) Laurimar Sepulveda, some rights reserved (CC BY)",
+    "imageLicense": "CC BY (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-21",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Lasiancistrus schomburgkii. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "pleco-l310": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/636701268/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/349062248",
+    "imageCredit": "no rights reserved",
+    "imageLicense": "CC0 1.0",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-21",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Hypostomus cochliodon. Photo licence code: cc0. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "pleco-l330": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/207342294/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/122462786",
+    "imageCredit": "no rights reserved",
+    "imageLicense": "CC0 1.0",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-21",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Panaque nigrolineatus. Photo licence code: cc0. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "pleco-lda08": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/584371307/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/322987009",
+    "imageCredit": "(c) Donald Davesne, some rights reserved (CC BY)",
+    "imageLicense": "CC BY (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-21",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Ancistrus claro. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "pleco-lda12": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/561313911/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/310975576",
+    "imageCredit": "(c) Celso Henrique Varela Rios, some rights reserved (CC BY)",
+    "imageLicense": "CC BY (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-21",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Hypostomus nigromaculatus. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "pleco-lda13": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/613886839/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/337665394",
+    "imageCredit": "no rights reserved",
+    "imageLicense": "CC0 1.0",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-21",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Hypoptopoma inexspectatum. Photo licence code: cc0. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "pleco-lda23": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/1565327/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/1246049",
+    "imageCredit": "(c) Nicolas Olejnik, some rights reserved (CC BY)",
+    "imageLicense": "CC BY (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-21",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Otocinclus vittatus. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "pantodon-buchholzi": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/53146715/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/33814781",
+    "imageCredit": "(c) John P Friel, some rights reserved (CC BY)",
+    "imageLicense": "CC BY (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-21",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Pantodon buchholzi. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "poecilia-sphenops": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/754926550/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/410471758",
+    "imageCredit": "(c) Jan Vršovský, some rights reserved (CC BY-SA)",
+    "imageLicense": "CC BY-SA (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-21",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Poecilia sphenops. Photo licence code: cc-by-sa. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "carassius-auratus": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/774916193/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/420380538",
+    "imageCredit": "no rights reserved",
+    "imageLicense": "CC0 1.0",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-21",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Carassius auratus. Photo licence code: cc0. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "xiphophorus-hellerii": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/772717955/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/419268108",
+    "imageCredit": "(c) Sula Vanderplank, some rights reserved (CC BY)",
+    "imageLicense": "CC BY (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-21",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Xiphophorus hellerii. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
+  }
+}
