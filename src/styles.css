@@ -916,28 +916,55 @@
   .add-inhabitant-check select{
     width:100%;
   }
-  /* The proposed-inhabitant action was still being squeezed into the
-     second grid track on the phone. Stack the selector and action explicitly. */
+  /* Keep the proposed-inhabitant control in a single, full-width
+     column. Override inherited button sizing so its label cannot be clipped. */
   .add-inhabitant-check{
-    display:flex;
-    flex-direction:column;
-    align-items:stretch;
+    display:flex !important;
+    flex-flow:column nowrap !important;
+    align-items:stretch !important;
     gap:10px;
-  }
-  .add-inhabitant-check label,
-  .add-inhabitant-check select,
-  .add-inhabitant-check button{
-    display:flex;
     width:100%;
-    max-width:100%;
     min-width:0;
     box-sizing:border-box;
   }
-  .add-inhabitant-check button{
+  .add-inhabitant-check > label{
+    display:flex;
+    flex:0 1 auto;
+    flex-direction:column;
+    width:100%;
+    min-width:0;
+    max-width:100%;
+    box-sizing:border-box;
+  }
+  .add-inhabitant-check > label > select{
+    display:block;
+    flex:0 1 auto;
+    width:100%;
+    min-width:0;
+    max-width:100%;
+    box-sizing:border-box;
+  }
+  .add-inhabitant-check > button.secondary-button{
+    display:flex;
+    flex:0 0 auto;
+    align-self:stretch;
+    align-items:center;
     justify-content:center;
+    width:100%;
+    min-width:0;
+    max-width:100%;
+    min-height:48px;
+    height:auto;
+    padding:12px 14px;
+    box-sizing:border-box;
+    overflow:visible;
     white-space:normal;
     overflow-wrap:anywhere;
     text-align:center;
+    line-height:1.35;
+  }
+  .add-inhabitant-check > button.secondary-button svg{
+    flex:0 0 auto;
   }
   .tank-workspace{
     overflow-x:hidden;
