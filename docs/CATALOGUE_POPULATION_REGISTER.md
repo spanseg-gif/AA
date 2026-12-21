@@ -318,3 +318,17 @@ This batch contains 20 native/wetland research previews. **15/20** now have spec
 
 
 Taxonomic reconciliation in this batch: Kew POWO's accepted names are used for Pontederia africana (formerly Monochoria africana), Schoenoplectiella articulata (formerly Schoenoplectus articulatus) and Cyperus nitidus (formerly Pycreus nitidus). Former names remain in searchable aliases. No unsupported common name is assigned to Pontederia africana.
+
+
+## Marine intake — user-supplied list (21 December 2026)
+
+**Status:** intake and preliminary identity triage recorded on branch `research/marine-intake-2026-12-21`; not merged, not deployed, and not counted as app catalogue records or completed profiles.
+
+- Source file: `research/catalogue/fish/marine-intake-2026-12-21.md`.
+- The sheet includes marine fish plus shrimp and anemone invertebrates; keep organism groups separate.
+- Duplicate rows, same-species male/female labels and red/yellow Ritteri Anemone colour labels are consolidated at species level pending verification.
+- The Yellow Bristletooth / `Ctenochaetus strigosus` pairing is on identity hold because FishBase records that species as endemic to Hawaii and Johnston Island.
+- No new image has been cleared. Candidate images still require original-source identity, creator and reuse-rights checks.
+- Next gate: finish full canonical duplicate/alias checks, complete species-level research and image-rights review, then update app data only for records that pass.
+- Existing main-branch latest known Actions run 852 is failed; no deployment claim is made. Fix the failure before merge/deploy.
+
