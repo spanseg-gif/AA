@@ -654,7 +654,7 @@ function App() {
                                   : currentCategory.id === 'invertebrates'
                                     ? record.mainCategory === 'Other freshwater invertebrates' || record.mainCategory === 'Other marine invertebrates'
                                     : false;
-                            const waterMatch = record.waterTypes.length === 0 || record.waterTypes.includes(currentWaterType);
+                            const waterMatch = record.waterTypes.includes(currentWaterType);
                             return record.domain === 'Organisms' && record.status !== 'legal-review' && categoryMatch && record.subcategory === activeDirectoryGroup && waterMatch;
                           }).length} catalogue entries</span></div>
                           <div className="candidate-research-grid">
@@ -664,7 +664,7 @@ function App() {
                                 : currentCategory.id === 'snails-molluscs' || currentCategory.id === 'molluscs'
                                   ? record.mainCategory === 'Snails and molluscs'
                                   : record.mainCategory === 'Crustaceans';
-                              const waterMatch = record.waterTypes.length === 0 || record.waterTypes.includes(currentWaterType);
+                              const waterMatch = record.waterTypes.includes(currentWaterType);
                               const searchText = [record.commonName, record.scientificName || '', ...record.aliases].join(' ').toLowerCase();
                               return record.domain === 'Organisms' && record.status !== 'legal-review' && categoryMatch && record.subcategory === activeDirectoryGroup && waterMatch && (!selectedOrganism || (selectedOrganism.kind === 'catalogue' && selectedOrganism.id === record.id)) && searchText.includes(directorySearch.toLowerCase());
                             }).map(record => !selectedOrganism ? (
@@ -710,7 +710,7 @@ function App() {
                                   : currentCategory.id === 'invertebrates'
                                     ? record.mainCategory === 'Other freshwater invertebrates' || record.mainCategory === 'Other marine invertebrates'
                                     : false;
-                            const waterMatch = record.waterTypes.length === 0 || record.waterTypes.includes(currentWaterType);
+                            const waterMatch = record.waterTypes.includes(currentWaterType);
                             return record.domain === 'Organisms' && record.status !== 'legal-review' && categoryMatch && record.subcategory === activeDirectoryGroup && waterMatch;
                           }).length === 0 && <div className="directory-next-level"><h3>No entries in this group yet</h3><p>This group is ready for catalogue population. No matching records are currently assigned to it.</p></div>}
                         </div>
@@ -798,11 +798,11 @@ function App() {
                         </div>
                       ) : currentCategory.id === 'snails-molluscs' || currentCategory.id === 'molluscs' ? (
                         <section className="candidate-research-section">
-                          <div className="fish-directory-heading"><div><h3>{activeDirectoryGroup}</h3><p>Snail and mollusc catalogue candidates. Each entry is individually listed; uncertain taxonomy, water type or husbandry remains flagged for review.</p></div><span>{CATALOGUE_RESEARCH_CANDIDATES.filter(candidate => candidate.category === 'Snails and molluscs' && candidate.subcategory === activeDirectoryGroup && (candidate.waterTypes?.length === 0 || !candidate.waterTypes || candidate.waterTypes.includes(currentWaterType as WaterType))).length} entries</span></div>
+                          <div className="fish-directory-heading"><div><h3>{activeDirectoryGroup}</h3><p>Snail and mollusc catalogue candidates. Each entry is individually listed; uncertain taxonomy, water type or husbandry remains flagged for review.</p></div><span>{CATALOGUE_RESEARCH_CANDIDATES.filter(candidate => candidate.category === 'Snails and molluscs' && candidate.subcategory === activeDirectoryGroup && (candidate.waterTypes?.includes(currentWaterType as WaterType) === true)).length} entries</span></div>
                           <div className="candidate-research-grid">
-                            {selectedResearchCandidate ? <><button className="back-button" onClick={() => setSelectedResearchCandidate(null)}><ArrowLeft size={15}/> Back to {activeDirectoryGroup}</button><CandidateResearchCard candidate={CATALOGUE_RESEARCH_CANDIDATES.find(candidate => candidate.id === selectedResearchCandidate)!} /></> : CATALOGUE_RESEARCH_CANDIDATES.filter(candidate => candidate.category === 'Snails and molluscs' && candidate.subcategory === activeDirectoryGroup && (candidate.waterTypes?.length === 0 || !candidate.waterTypes || candidate.waterTypes.includes(currentWaterType as WaterType)) && (candidate.commonName + ' ' + candidate.scientificName + ' ' + (candidate.aliases || []).join(' ')).toLowerCase().includes(directorySearch.toLowerCase())).map(candidate => <CandidateResearchCard candidate={candidate} compact key={candidate.id} onOpen={() => setSelectedResearchCandidate(candidate.id)} />)}
+                            {selectedResearchCandidate ? <><button className="back-button" onClick={() => setSelectedResearchCandidate(null)}><ArrowLeft size={15}/> Back to {activeDirectoryGroup}</button><CandidateResearchCard candidate={CATALOGUE_RESEARCH_CANDIDATES.find(candidate => candidate.id === selectedResearchCandidate)!} /></> : CATALOGUE_RESEARCH_CANDIDATES.filter(candidate => candidate.category === 'Snails and molluscs' && candidate.subcategory === activeDirectoryGroup && (candidate.waterTypes?.includes(currentWaterType as WaterType) === true) && (candidate.commonName + ' ' + candidate.scientificName + ' ' + (candidate.aliases || []).join(' ')).toLowerCase().includes(directorySearch.toLowerCase())).map(candidate => <CandidateResearchCard candidate={candidate} compact key={candidate.id} onOpen={() => setSelectedResearchCandidate(candidate.id)} />)}
                           </div>
-                          {CATALOGUE_RESEARCH_CANDIDATES.filter(candidate => candidate.category === 'Snails and molluscs' && candidate.subcategory === activeDirectoryGroup && (candidate.waterTypes?.length === 0 || !candidate.waterTypes || candidate.waterTypes.includes(currentWaterType as WaterType))).length === 0 && <div className="directory-next-level"><h3>No entries assigned to this group yet</h3><p>Other mollusc candidates remain under their researched subcategories.</p></div>}
+                          {CATALOGUE_RESEARCH_CANDIDATES.filter(candidate => candidate.category === 'Snails and molluscs' && candidate.subcategory === activeDirectoryGroup && (candidate.waterTypes?.includes(currentWaterType as WaterType) === true)).length === 0 && <div className="directory-next-level"><h3>No entries assigned to this group yet</h3><p>Other mollusc candidates remain under their researched subcategories.</p></div>}
                         </section>
                       ) : (
                         <div className="directory-next-level">
