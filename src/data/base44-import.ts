@@ -79,6 +79,28 @@ function getWaterTypes(row: Row, legacy?: Row): string[] {
   return [];
 }
 
+const CORYDORADINAE_GENERA = new Set([
+  'Corydoras', 'Aspidoras', 'Scleromystax', 'Gastrodermus',
+  'Osteogaster', 'Brochis', 'Hoplisoma',
+]);
+
+function corydoradinaeSubcategory(row: Row): string | undefined {
+  const scientificName = String(row.scientific_name ?? '').trim();
+  const scientificGenus = scientificName.split(/\\s+/)[0];
+  if (CORYDORADINAE_GENERA.has(scientificGenus)) return scientificGenus;
+
+  // Apply only familiar trade names whose genus assignment is sufficiently clear.
+  // Ambiguous labels remain in an unresolved Corydoradinae group rather than
+  // being forced into Corydoras or another genus.
+  const identity = normalise([row.display_name, row.subgroup, row.scientific_name].filter(Boolean).join(' '));
+  if (/\\bsterbai\\b|\\bpanda cory\\b|\\bpeppered cory\\b/.test(identity)) return 'Hoplisoma';
+  if (/\\bpygmy cory\\b/.test(identity)) return 'Gastrodermus';
+  if (/\\baspidoras\\b/.test(identity)) return 'Aspidoras';
+  if (/\\bemerald brochis\\b|\\bemerald cory\\b/.test(identity)) return 'Brochis';
+  if (/\\bcory\\b|\\bcorydoras\\b|\\bbrochis\\b/.test(identity)) return 'Corydoradinae — unresolved identity';
+  return undefined;
+}
+
 function fishSubcategory(row: Row, waterTypes: string[]): string {
   const raw = String(row.subgroup ?? '').trim();
   const marine = waterTypes.includes('Marine') && !waterTypes.includes('Freshwater');
@@ -87,6 +109,8 @@ function fishSubcategory(row: Row, waterTypes: string[]): string {
   if (brackish) return raw && /goby|mudskipper|puffer|archerfish|scat|mono/i.test(raw) ? raw : 'Other brackish fish';
   const family = String(row.family ?? '').toLowerCase();
   const name = String(row.display_name ?? '').toLowerCase();
+  const corydoradinae = corydoradinaeSubcategory(row);
+  if (corydoradinae) return corydoradinae;
   if (/angelfish/.test(name)) return 'Angelfish';
   if (/cichlid/.test(family)) return 'Cichlids';
   if (/poeciliidae/.test(family)) return 'Livebearers';
@@ -94,7 +118,8 @@ function fishSubcategory(row: Row, waterTypes: string[]): string {
   if (/characidae|alestidae/.test(family)) return 'Tetras';
   if (/danionidae/.test(family)) return 'Rasboras';
   if (/botiidae|cobitidae/.test(family)) return 'Loaches';
-  if (/callichthyidae|loricariidae|mochokidae|clariidae|ariidae/.test(family)) return 'Catfish';
+  if (/callichthyidae/.test(family)) return 'Hoplo & other armoured catfish';
+  if (/loricariidae|mochokidae|clariidae|ariidae/.test(family)) return 'Catfish';
   if (/osphronemidae/.test(family)) return 'Gouramis';
   if (/melanotaeniidae/.test(family)) return 'Rainbowfish';
   if (/gobiidae/.test(family)) return 'Gobies';
