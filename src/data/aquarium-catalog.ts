@@ -144,7 +144,25 @@ const researchRecords: CanonicalCatalogueRecord[] = SOURCE_RESEARCH_CANDIDATES
 const plantRecords: CanonicalCatalogueRecord[] = [...FRESHWATER_PLANT_BATCH_01, ...FRESHWATER_PLANT_BATCH_02, ...FRESHWATER_PLANT_BATCH_03, ...FRESHWATER_PLANT_BATCH_04, ...FRESHWATER_PLANT_BATCH_05, ...FRESHWATER_PLANT_BATCH_06, ...FRESHWATER_PLANT_BATCH_07, ...FRESHWATER_PLANT_BATCH_08, ...FRESHWATER_PLANT_BATCH_09, ...FRESHWATER_PLANT_BATCH_10, ...FRESHWATER_PLANT_BATCH_11, ...FRESHWATER_PLANT_BATCH_12, ...FRESHWATER_PLANT_BATCH_13, ...FRESHWATER_PLANT_BATCH_14, ...FRESHWATER_PLANT_BATCH_15, ...FRESHWATER_PLANT_BATCH_16, ...FRESHWATER_PLANT_BATCH_17]
   // Waterblommetjie and Brookweed are currently documented for pond/marginal
   // or emersed growth, not reliable permanent submerged aquarium culture.
-  .filter(record => !['aponogeton-distachyos', 'samolus-valerandi'].includes(record.id))
+  .filter(record => ![
+    // Pond, wetland-margin or emergent-only plants without established aquarium use.
+    'aponogeton-distachyos',
+    'samolus-valerandi',
+    'cyperus-papyrus',
+    'crinum-campanulatum',
+    'berula-repanda',
+    'pauridia-aquatica',
+    'limosella-longiflora',
+    'monochoria-africana',
+    'bolboschoenus-maritimus',
+    'cyperus-prolifer',
+    'typha-capensis',
+    'phragmites-australis',
+    'gunnera-perpensa',
+    'elegia-capensis',
+    'nymphaea-nouchali-var-caerulea',
+    'elegia-capensis',
+  ].includes(record.id))
   .map(record => ({
   id: record.id,
   kind: 'plant',
