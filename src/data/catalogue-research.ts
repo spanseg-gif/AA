@@ -992,6 +992,26 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
     reviewedOn: '2026-12-22',
     batch: 54,
     status: 'Research candidate — not verified for stocking advice'
+  },,
+
+  {
+    id: 'clithon-diadema',
+    commonName: 'Zebra Thorn Nerite',
+    scientificName: 'Clithon diadema',
+    category: 'Snails and molluscs',
+    subcategory: 'Nerite-type snails',
+    waterTypes: ['Freshwater', 'Brackish'],
+    aliases: ['Horned nerite', 'Thorn nerite', 'Antlered nerite', 'Zebra crown nerite'],
+    summary: 'A distinct accepted Clithon species, commonly traded as a horned or thorn nerite. It is not a synonym of Clithon corona; the Aquascaping Love article groups the two names together, but current taxonomic databases list them separately.',
+    caution: 'Research candidate only. Aquarium specimens may be difficult to identify reliably from trade labels. Verify the actual species, adult salinity tolerance, larval development, long-term care and South African legal/import status before stocking advice.',
+    sourceUrl: 'https://www.gbif.org/taxon/W85W',
+    references: ['https://www.gbif.org/taxon/W85W', 'https://www.vliz.be/imisdocs/publications/407995.pdf', 'https://www.aqua-imports.com/product/horned-nerite-snail/','https://aquascapinglove.com/aquarium-inverts/'],
+    researchNotes: ['GBIF/Checklist Bank recognises Clithon diadema as an accepted species with the English vernacular name zebra crown nerite.', 'A 2024 peer-reviewed study reports occurrence in both freshwater and brackish environments and describes larval development.', 'Do not merge with Clithon corona: the two are separately accepted species in current taxonomic sources.', 'South African legal/import status and species-specific captive husbandry remain unreviewed.'],
+    imageStatus: 'no_match_found',
+    imageNotes: 'A species-matched photo was located on Fishipedia, but a reusable licence was not established; do not copy it into AA.',
+    reviewedOn: '2026-12-22',
+    batch: 54,
+    status: 'Research candidate — not verified for stocking advice'
   },
 ];
 
