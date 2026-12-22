@@ -652,15 +652,7 @@ function App() {
                       ) : (currentCategory.id === 'fish' || currentCategory.id === 'shrimp' || currentCategory.id === 'crustaceans' || currentCategory.id === 'shrimp-crustaceans' || currentCategory.id === 'snails-molluscs' || currentCategory.id === 'molluscs' || currentCategory.id === 'invertebrates') ? (
                         <div className="candidate-research-section">
                           {!selectedOrganism && <div className="fish-directory-heading"><div><h3>{activeDirectoryGroup}</h3><p>All matching catalogue records are listed individually here. Research entries stay visible with their current review status; no record is silently dropped.</p></div><span>{AQUARIUM_CATALOG.filter(record => {
-                            const categoryMatch = currentCategory.id === 'fish'
-                              ? record.mainCategory === 'Fish'
-                              : currentCategory.id === 'snails-molluscs' || currentCategory.id === 'molluscs'
-                                ? record.mainCategory === 'Snails and molluscs'
-                                : ['shrimp', 'crustaceans', 'shrimp-crustaceans'].includes(currentCategory.id)
-                                  ? record.mainCategory === 'Crustaceans'
-                                  : currentCategory.id === 'invertebrates'
-                                    ? record.mainCategory === 'Other freshwater invertebrates' || record.mainCategory === 'Other marine invertebrates'
-                                    : false;
+                            const categoryMatch = record.categoryId === currentCategory.id;
                             const waterMatch = record.waterTypes.includes(currentWaterType);
                             return record.domain === 'Organisms' && record.status !== 'legal-review' && categoryMatch && record.subcategory === activeDirectoryGroup && waterMatch;
                           }).length} catalogue entries</span></div>}
@@ -677,15 +669,7 @@ function App() {
                           ))}
                           <div className="candidate-research-grid">
                             {AQUARIUM_CATALOG.filter(record => {
-                              const categoryMatch = currentCategory.id === 'fish'
-                                ? record.mainCategory === 'Fish'
-                                : currentCategory.id === 'snails-molluscs' || currentCategory.id === 'molluscs'
-                                  ? record.mainCategory === 'Snails and molluscs'
-                                  : ['shrimp', 'crustaceans', 'shrimp-crustaceans'].includes(currentCategory.id)
-                                  ? record.mainCategory === 'Crustaceans'
-                                  : currentCategory.id === 'invertebrates'
-                                    ? record.mainCategory === 'Other freshwater invertebrates' || record.mainCategory === 'Other marine invertebrates'
-                                    : false;
+                              const categoryMatch = record.categoryId === currentCategory.id;
                               const waterMatch = record.waterTypes.includes(currentWaterType);
                               const searchText = [record.commonName, record.scientificName || '', ...record.aliases].join(' ').toLowerCase();
                               return record.domain === 'Organisms' && record.status !== 'legal-review' && categoryMatch && record.subcategory === activeDirectoryGroup && waterMatch && (!selectedOrganism || (selectedOrganism.kind === 'catalogue' && selectedOrganism.id === record.id)) && searchText.includes(directorySearch.toLowerCase());
@@ -723,15 +707,7 @@ function App() {
                             </section>
                           )}
                           {AQUARIUM_CATALOG.filter(record => {
-                            const categoryMatch = currentCategory.id === 'fish'
-                              ? record.mainCategory === 'Fish'
-                              : currentCategory.id === 'snails-molluscs' || currentCategory.id === 'molluscs'
-                                ? record.mainCategory === 'Snails and molluscs'
-                                : ['shrimp', 'crustaceans', 'shrimp-crustaceans'].includes(currentCategory.id)
-                                  ? record.mainCategory === 'Crustaceans'
-                                  : currentCategory.id === 'invertebrates'
-                                    ? record.mainCategory === 'Other freshwater invertebrates' || record.mainCategory === 'Other marine invertebrates'
-                                    : false;
+                            const categoryMatch = record.categoryId === currentCategory.id;
                             const waterMatch = record.waterTypes.includes(currentWaterType);
                             return record.domain === 'Organisms' && record.status !== 'legal-review' && categoryMatch && record.subcategory === activeDirectoryGroup && waterMatch;
                           }).length === 0 && <div className="directory-next-level"><h3>No entries in this group yet</h3><p>This group is ready for catalogue population. No matching records are currently assigned to it.</p></div>}
