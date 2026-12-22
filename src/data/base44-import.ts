@@ -113,9 +113,9 @@ function fishSubcategory(row: Row, waterTypes: string[]): string {
   if (corydoradinae) return corydoradinae;
   const scientificName = String(row.scientific_name ?? '').trim().toLowerCase();
   const livebearerIdentity = normalise([row.display_name, row.subgroup, row.scientific_name].filter(Boolean).join(' '));
-  const isGuppy = /\\bguppy\\b|poecilia reticulata|poecilia wingei/.test(livebearerIdentity);
-  const isEndlerHybrid = isGuppy && /hybrid|cross|endler.?s?\\s*[-×x/]\\s*guppy|guppy\\s*[-×x/]\\s*endler/i.test(livebearerIdentity);
-  const fancyGuppyTraits = /\\b(cobra|snakeskin|mosaic|leopard|grass|tuxedo|half.?black|moscow|koi|platinum|albino|full red|delta tail|deltatail|roundtail|round tail|fantail|lyretail|lyre tail|swordtail|sword tail|pintail|needle tail|spear tail|spade tail|cofer|scarf tail|flag tail|swallow|dumbo|big ear)\\b/i.test(livebearerIdentity);
+  const isGuppy = /\bguppy\b|poecilia reticulata|poecilia wingei/.test(livebearerIdentity);
+  const isEndlerHybrid = isGuppy && /hybrid|cross|endler.?s?\s*[-×x/]\s*guppy|guppy\s*[-×x/]\s*endler/i.test(livebearerIdentity);
+  const fancyGuppyTraits = /\b(cobra|snakeskin|mosaic|leopard|grass|tuxedo|half.?black|moscow|koi|platinum|albino|full red|delta tail|deltatail|roundtail|round tail|fantail|lyretail|lyre tail|swordtail|sword tail|pintail|needle tail|spear tail|spade tail|cofer|scarf tail|flag tail|swallow|dumbo|big ear)\b/i.test(livebearerIdentity);
   if (isEndlerHybrid) return 'Guppy–Endler hybrids — identity to confirm';
   if (scientificName === 'poecilia reticulata') return fancyGuppyTraits ? 'Fancy Guppy varieties' : 'Common Guppy';
   if (scientificName === 'poecilia wingei') return 'Endler’s Livebearer';
