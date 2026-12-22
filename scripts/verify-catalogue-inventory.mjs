@@ -164,6 +164,10 @@ const imageAssignmentDetails = Object.entries(categories).flatMap(([categoryKey,
     imageCredit: record.imageCredit || '',
     imageLicense: record.imageLicense || '',
     regulatoryFlag: record.regulatoryFlag || '',
+    southAfricaRegulatoryReview: record.southAfricaRegulatoryReview || '',
+    displayPolicy: categoryKey === 'plants' && Boolean(record.regulatoryFlag || /HIGH-PRIORITY|PRECAUTIONARY|CONSERVATION HOLD/i.test(record.southAfricaRegulatoryReview || ''))
+      ? 'withheld-legal-or-biosecurity-review'
+      : 'expected-visible',
   })));
 
 const report = {
@@ -480,6 +484,9 @@ if (siteUrl) {
     report.browserDiagnostics=browserDiagnostics;
     const renderedAssignedUrls=[...renderedAssignedKeys].sort();
     const unmatchedAssignedUrls=uniqueUrls.filter(url=>!renderedAssignedKeys.has(normalizedImageKey(url)));
+    const unmatchedAssignmentDetails=imageAssignmentDetails.filter(item=>!renderedAssignedKeys.has(normalizedImageKey(item.imageUrl)));
+    const withheldUnmatchedAssignments=unmatchedAssignmentDetails.filter(item=>item.displayPolicy==='withheld-legal-or-biosecurity-review');
+    const expectedVisibleUnmatchedAssignments=unmatchedAssignmentDetails.filter(item=>item.displayPolicy==='expected-visible');
     report.liveRendering={
       status:renderedAssignedUrls.length?'catalogue-images-rendered-across-all-tested-routes':'no-assigned-catalogue-images-rendered',
       renderedCatalogueImages:renderedAssignedUrls.length,
@@ -487,7 +494,9 @@ if (siteUrl) {
       totalRenderedImageElements:renderedImageUrls.size,
       assignedUniqueImageUrls:uniqueUrls.length,
       assignedUrlsNotObservedRendered:unmatchedAssignedUrls,
-      assignedUrlsNotObservedRenderedDetails:imageAssignmentDetails.filter(item => !renderedAssignedKeys.has(normalizedImageKey(item.imageUrl))),
+      assignedUrlsNotObservedRenderedDetails:unmatchedAssignmentDetails,
+      expectedVisibleAssignedUrlsNotObservedRendered:expectedVisibleUnmatchedAssignments,
+      intentionallyWithheldAssignedUrlsNotObservedRendered:withheldUnmatchedAssignments,
       categoriesVisited,
       groupsVisited,
       detailEntriesOpened,
@@ -499,7 +508,8 @@ if (siteUrl) {
     if (browserDiagnostics.pageErrors.length) failures.push('Browser page errors during catalogue traversal: '+browserDiagnostics.pageErrors.join('; '));
     if (renderedAssignedUrls.length===0 && uniqueUrls.length>0) failures.push('No assigned catalogue image was confirmed rendered after exhaustive route traversal.');
     if (detailEntriesOpened===0) failures.push('No organism detail entries were opened during live rendering verification.');
-    if (unmatchedAssignedUrls.length) warnings.push(unmatchedAssignedUrls.length+' assigned image URLs were not observed rendered in the traversed UI; they remain unverified for live display.');
+    if (expectedVisibleUnmatchedAssignments.length) warnings.push(expectedVisibleUnmatchedAssignments.length+' expected-visible image assignments were not observed rendered and need display investigation.');
+    if (withheldUnmatchedAssignments.length) warnings.push(withheldUnmatchedAssignments.length+' image assignments belong to plant entries intentionally withheld by legal or biosecurity review; they are not expected to render in the public catalogue until that review is resolved.');
     await context.close();
   } catch (e) {
     report.browserDiagnostics=report.browserDiagnostics || {pageErrors:[],consoleErrors:[],failedRequests:[]};
