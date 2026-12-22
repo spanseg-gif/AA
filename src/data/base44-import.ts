@@ -139,7 +139,7 @@ function categoryFor(row: Row, waterTypes: string[]) {
   }
 
   const isCrustacean = /shrimp|prawn|crayfish|crab|crustacean/i.test(identity);
-  if (category === 'shrimp' || category === 'crayfish' ||
+  if (category === 'shrimp' || category === 'crayfish' || category === 'crab' ||
       (isCrustacean && ['freshwater_invertebrate', 'other_invertebrate', 'freshwater_fish', 'marine_fish'].includes(category))) {
     const isCrayfish = /crayfish/i.test(identity);
     const isCrab = /crab/i.test(identity);
