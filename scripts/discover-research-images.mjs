@@ -123,7 +123,8 @@ function makeCandidate(observation, photo, record) {
 
 const candidates = extractObjects(source).map(parseCandidate).filter(record => record.id && record.scientificName && record.category);
 const base44Source = JSON.parse(fs.readFileSync(base44SourcePath, 'utf8'));
-const importedCrustaceans = (base44Source.CatalogueEntry || [])
+const importedRows = base44Source.CatalogueEntry || [];
+const importedCrustaceans = importedRows
   .filter(row => {
     const identity = [row.display_name, row.scientific_name, row.subgroup, row.category].join(' ').toLowerCase();
     const isCrustacean = ['shrimp', 'crayfish', 'crab'].includes(String(row.category || '').toLowerCase()) ||
@@ -139,7 +140,23 @@ const importedCrustaceans = (base44Source.CatalogueEntry || [])
     imageUrl: '',
     imageStatus: ''
   }));
-const eligible = [...candidates, ...importedCrustaceans].filter(record =>
+const fishSourceCategories = new Set(['freshwater_fish', 'brackish_fish', 'brackish_marine_fish', 'marine_fish']);
+const importedFish = importedRows
+  .filter(row =>
+    fishSourceCategories.has(String(row.category || '').toLowerCase()) &&
+    row.catalogue_status !== 'excluded' &&
+    !row.image_url
+  )
+  .map(row => ({
+    id: 'base44-' + row.id,
+    commonName: String(row.display_name || 'Unresolved fish'),
+    scientificName: String(row.scientific_name || ''),
+    category: 'Fish',
+    imageUrl: '',
+    imageStatus: ''
+  }));
+const discoveryPool = [...candidates, ...importedCrustaceans, ...importedFish];
+const eligible = discoveryPool.filter(record =>
   ['Fish', 'Snails and molluscs', 'Crustaceans'].includes(record.category) &&
   !record.imageUrl &&
   !['rejected_identity', 'not_reusable'].includes(record.imageStatus) &&
@@ -147,7 +164,16 @@ const eligible = [...candidates, ...importedCrustaceans].filter(record =>
   !existing[record.id]
 );
 
-const summary = { scanned: candidates.length, eligible: eligible.length, attached: 0, noLicensedObservation: 0, skippedUnresolved: candidates.length - eligible.length, errors: [] };
+const summary = {
+  researchRecordsScanned: candidates.length,
+  importedFishScanned: importedFish.length,
+  importedCrustaceansScanned: importedCrustaceans.length,
+  eligible: eligible.length,
+  attached: 0,
+  noLicensedObservation: 0,
+  skippedUnresolvedOrAlreadyCovered: discoveryPool.length - eligible.length,
+  errors: []
+};
 for (let index = 0; index < eligible.length; index++) {
   const record = eligible[index];
   try {
@@ -195,11 +221,11 @@ const report = [
   '',
   '## Results',
   '',
-  '- Catalogue research records scanned: ' + summary.scanned,
+  '- Catalogue research records scanned: ' + summary.researchRecordsScanned,\n  '- Imported fish records without an image scanned: ' + summary.importedFishScanned,\n  '- Imported crustacean records without an image scanned: ' + summary.importedCrustaceansScanned,
   '- Records eligible for this pass: ' + summary.eligible,
   '- New image candidates attached to the ID-keyed JSON registry: ' + summary.attached,
   '- No licensed exact-taxon observation returned: ' + summary.noLicensedObservation,
-  '- Skipped (already has image, unresolved/non-binomial identity, or excluded status): ' + summary.skippedUnresolved,
+  '- Skipped (already has image/candidate, excluded status, or unresolved/non-binomial identity): ' + summary.skippedUnresolvedOrAlreadyCovered,
   '- API errors: ' + summary.errors.length,
   '',
   'Every result is stored as `needs_review`, with the original iNaturalist observation URL, attribution, and photo licence. No result is automatically promoted to `cleared`.',
