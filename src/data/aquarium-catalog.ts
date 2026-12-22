@@ -109,8 +109,14 @@ const speciesRecords: CanonicalCatalogueRecord[] = SOURCE_FISH_PREVIEW_RECORDS.m
 });
 
 const existingSpeciesIds = new Set(speciesRecords.map(record => record.id));
+// Hold records out of the public aquarium catalogue when the stored evidence
+// explicitly fails to establish aquarium suitability or requires a non-aquarium habitat.
+const aquariumScopeExcludedResearchIds = new Set([
+  'za-marine-diloma-tabularis',
+  'za-marine-nassarius-arcularius-plicatus',
+]);
 const researchRecords: CanonicalCatalogueRecord[] = SOURCE_RESEARCH_CANDIDATES
-  .filter(record => !existingSpeciesIds.has(record.id))
+  .filter(record => !existingSpeciesIds.has(record.id) && !aquariumScopeExcludedResearchIds.has(record.id))
   .map(record => {
     const placement = resolveOrganismPath(record.category, record.subcategory);
     return {
@@ -135,7 +141,11 @@ const researchRecords: CanonicalCatalogueRecord[] = SOURCE_RESEARCH_CANDIDATES
   });
 
 
-const plantRecords: CanonicalCatalogueRecord[] = [...FRESHWATER_PLANT_BATCH_01, ...FRESHWATER_PLANT_BATCH_02, ...FRESHWATER_PLANT_BATCH_03, ...FRESHWATER_PLANT_BATCH_04, ...FRESHWATER_PLANT_BATCH_05, ...FRESHWATER_PLANT_BATCH_06, ...FRESHWATER_PLANT_BATCH_07, ...FRESHWATER_PLANT_BATCH_08, ...FRESHWATER_PLANT_BATCH_09, ...FRESHWATER_PLANT_BATCH_10, ...FRESHWATER_PLANT_BATCH_11, ...FRESHWATER_PLANT_BATCH_12, ...FRESHWATER_PLANT_BATCH_13, ...FRESHWATER_PLANT_BATCH_14, ...FRESHWATER_PLANT_BATCH_15, ...FRESHWATER_PLANT_BATCH_16, ...FRESHWATER_PLANT_BATCH_17].map(record => ({
+const plantRecords: CanonicalCatalogueRecord[] = [...FRESHWATER_PLANT_BATCH_01, ...FRESHWATER_PLANT_BATCH_02, ...FRESHWATER_PLANT_BATCH_03, ...FRESHWATER_PLANT_BATCH_04, ...FRESHWATER_PLANT_BATCH_05, ...FRESHWATER_PLANT_BATCH_06, ...FRESHWATER_PLANT_BATCH_07, ...FRESHWATER_PLANT_BATCH_08, ...FRESHWATER_PLANT_BATCH_09, ...FRESHWATER_PLANT_BATCH_10, ...FRESHWATER_PLANT_BATCH_11, ...FRESHWATER_PLANT_BATCH_12, ...FRESHWATER_PLANT_BATCH_13, ...FRESHWATER_PLANT_BATCH_14, ...FRESHWATER_PLANT_BATCH_15, ...FRESHWATER_PLANT_BATCH_16, ...FRESHWATER_PLANT_BATCH_17]
+  // Waterblommetjie and Brookweed are currently documented for pond/marginal
+  // or emersed growth, not reliable permanent submerged aquarium culture.
+  .filter(record => !['aponogeton-distachyos', 'samolus-valerandi'].includes(record.id))
+  .map(record => ({
   id: record.id,
   kind: 'plant',
   domain: 'Organisms',
