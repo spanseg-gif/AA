@@ -11,6 +11,21 @@ const files = {
 };
 const failures = [];
 const warnings = [];
+
+// Explicit, evidence-backed exclusions from the aquarium-only catalogue scope.
+// A prior inventory may contain an item that is later correctly excluded; record
+// the decision here so the verifier distinguishes an approved scope correction
+// from accidental loss. Do not add entries without identity and husbandry evidence.
+const approvedCatalogueExclusions = {
+  'periophthalmus-barbarus': {
+    category: 'fish',
+    commonName: 'Atlantic mudskipper',
+    scientificName: 'Periophthalmus barbarus',
+    reason: 'Requires a paludarium with extensive exposed land/mudflat, burrows and humid air; it is not suitable for the aquarium-only catalogue.',
+    evidence: 'research record source: https://www.seriouslyfish.com/species/periophthalmus-barbarus; previous research notes in catalogue-research.ts',
+    decisionDate: '2026-12-23',
+  },
+};
 const read = p => fs.readFileSync(p, 'utf8');
 const sourceFiles = Object.fromEntries(Object.entries(files).map(([k,p]) => [k, ts.createSourceFile(p, read(p), ts.ScriptTarget.Latest, true)]));
 if (Object.values(sourceFiles).some(f => f.parseDiagnostics.length)) throw new Error('Catalogue TypeScript contains parse errors.');
@@ -199,12 +214,16 @@ if (hasHistory) {
     if (!current) { failures.push('Previously tracked category missing: ' + key); continue; }
     const now = new Set(current.recordIds);
     const removed = (previous.recordIds || []).filter(id => !now.has(id));
+    const approvedRemoved = removed.filter(id => approvedCatalogueExclusions[id]?.category === key);
+    const unapprovedRemoved = removed.filter(id => !approvedCatalogueExclusions[id] || approvedCatalogueExclusions[id].category !== key);
     const previousImages = new Set(previous.imageRecordIds || []);
     const nowImages = new Set(current.imageRecordIds);
     const lostImages = [...previousImages].filter(id => !nowImages.has(id));
-    if (removed.length) failures.push(key + ': records removed since last successful verification: ' + removed.join(', '));
-    if (lostImages.length) failures.push(key + ': previous image assignments removed: ' + lostImages.join(', '));
-    if (current.totalRecords < (previous.totalRecords || 0)) failures.push(key + ': total record count decreased from ' + previous.totalRecords + ' to ' + current.totalRecords);
+    if (approvedRemoved.length) warnings.push(key + ': documented aquarium-scope exclusions: ' + approvedRemoved.map(id => id + ' (' + approvedCatalogueExclusions[id].reason + ')').join('; '));
+    if (unapprovedRemoved.length) failures.push(key + ': records removed without an approved exclusion: ' + unapprovedRemoved.join(', '));
+    if (lostImages.some(id => !approvedRemoved.includes(id))) failures.push(key + ': previous image assignments removed: ' + lostImages.filter(id => !approvedRemoved.includes(id)).join(', '));
+    const expectedTotal = (previous.totalRecords || 0) - approvedRemoved.length;
+    if (current.totalRecords !== expectedTotal) failures.push(key + ': record count differs from previous total after approved exclusions (expected ' + expectedTotal + ', found ' + current.totalRecords + ')');
   }
   const previousProfiles = new Set(baseline.profileIds || []);
   const currentProfiles = new Set(profileIds);
