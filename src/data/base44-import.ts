@@ -1,5 +1,6 @@
 import sourceExport from './base44-source-export.json';
 import type { PlantCatalogueRecord } from './plant-catalogue';
+import researchImageCandidates from './research-image-candidates.json';
 
 type Row = Record<string, any>;
 type CanonicalLike = {
@@ -268,6 +269,11 @@ function makeCanonical(row: Row, legacy?: Row): CanonicalLike {
     researchNotes: notesFrom(row),
     legacyFishProfile: legacy || undefined,
   };
+  const imageCandidate = (researchImageCandidates as Record<string, Partial<CanonicalLike>>)[`base44-${row.id}`];
+  const imageUrl = String(imageCandidate?.imageUrl || row.image_url || legacy?.image_url || '') || undefined;
+  const imageSourceUrl = String(imageCandidate?.imageSourceUrl || row.image_source_url || legacy?.image_source_url || '') || undefined;
+  const imageCredit = String(imageCandidate?.imageCredit || row.image_creator || legacy?.image_creator || '') || undefined;
+  const imageLicense = String(imageCandidate?.imageLicense || row.image_license || legacy?.image_license || '') || undefined;
   return {
     id: `base44-${row.id}`,
     kind: category.mainCategory === 'Aquatic plants' ? 'plant' : 'imported-entry',
@@ -281,6 +287,10 @@ function makeCanonical(row: Row, legacy?: Row): CanonicalLike {
     aliases: names,
     waterTypes,
     summary: String(row.care_summary || legacy?.care_summary || row.identification_notes || legacy?.identification_notes || row.origin || 'Research entry retained; further species-specific information is required.'),
+    imageUrl,
+    imageSourceUrl,
+    imageCredit,
+    imageLicense,
     status: row.catalogue_status === 'excluded' ? 'legal-review' : 'research-preview',
     sourceRecord: category.mainCategory === 'Aquatic plants' ? toPlantRecord(row, legacy) : sourceRecord,
   };
