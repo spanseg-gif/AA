@@ -53,7 +53,7 @@ export interface CanonicalCatalogueRecord {
 const slug = (value: string) => value.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
 const sameLabel = (left: string, right: string) => slug(left) === slug(right);
 function resolveOrganismPath(category: string, rawSubcategory: string) {
-  const categoryId = category === 'Fish' ? 'fish' : category === 'Crustaceans' ? 'crustaceans' : category === 'Snails and molluscs' ? 'snails-molluscs' : slug(category);
+  const categoryId = category === 'Fish' ? 'fish' : category === 'Crustaceans' || category === 'Shrimp' ? 'crustaceans' : category === 'Snails and molluscs' ? 'snails-molluscs' : slug(category);
   const taxonomy = WATER_TYPE_CATEGORIES.Freshwater.find(item => item.id === categoryId);
   if (taxonomy) {
     const nested = Object.entries(taxonomy.nestedSubcategories || {}).find(([, children]) => children.some(child => sameLabel(child, rawSubcategory)));
