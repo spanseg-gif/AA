@@ -150,7 +150,7 @@ const duplicateImageUrls = [...new Set(imageUrls.filter((u,i) => imageUrls.index
 if (duplicateImageUrls.length) warnings.push('Image URLs assigned to multiple records: ' + duplicateImageUrls.length);
 const missingImageCount = Object.values(categoryReport).reduce((n,c)=>n+c.recordsWithoutImages,0);
 const imageAssignmentDetails = Object.entries(categories).flatMap(([categoryKey, group]) => group.records
-  .filter(record => typeof record.imageUrl === 'string' && /^https?:\\/\\//i.test(record.imageUrl))
+  .filter(record => typeof record.imageUrl === 'string' && /^https?:\/\//i.test(record.imageUrl))
   .map(record => ({
     category: categoryKey,
     recordId: record.id,
