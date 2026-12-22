@@ -392,9 +392,12 @@ function App() {
           .filter(record => record.domain === 'Organisms' && record.mainCategory === dynamicMainCategory && record.status !== 'legal-review' && (record.waterTypes.length === 0 || (currentWaterType !== null && record.waterTypes.includes(currentWaterType))))
           .map(record => record.subcategory)
       : [];
+    const fishPreviewGroups = currentCategory.id === 'fish' && currentWaterType === 'Freshwater'
+      ? FISH_PREVIEW_RECORDS.map(record => record.subcategory)
+      : [];
     const labels = currentCategory.id === 'plants'
       ? [...new Set([...currentCategory.subcategories, ...visiblePlantPreviewRecords.map(record => record.subcategory), ...visiblePlantLegalReviewRecords.map(record => record.subcategory)])]
-      : [...new Set([...currentCategory.subcategories, ...discoveredGroups])];
+      : [...new Set([...currentCategory.subcategories, ...discoveredGroups, ...fishPreviewGroups])];
     return labels.filter(item => item.toLowerCase().includes(directorySearch.toLowerCase()));
   }, [currentCategory, currentWaterType, directorySearch, visiblePlantPreviewRecords, visiblePlantLegalReviewRecords]);
   const nestedGroups = selectedSubcategory ? currentCategory?.nestedSubcategories?.[selectedSubcategory] ?? [] : [];
@@ -661,6 +664,17 @@ function App() {
                             const waterMatch = record.waterTypes.includes(currentWaterType);
                             return record.domain === 'Organisms' && record.status !== 'legal-review' && categoryMatch && record.subcategory === activeDirectoryGroup && waterMatch;
                           }).length} catalogue entries</span></div>
+                          {currentCategory.id === 'fish' && FISH_PREVIEW_RECORDS.filter(fish => fish.subcategory === activeDirectoryGroup && (fish.commonName + ' ' + fish.scientificName + ' ' + (fish.formerNames || []).join(' ')).toLowerCase().includes(directorySearch.toLowerCase())).map(fish => (
+                            <article className="candidate-research-card organism-directory-card" key={fish.id}>
+                              <figure className="candidate-research-photo">
+                                <img src={fish.imageUrl} alt={fish.id === 'osteogaster-aenea' ? 'Representative bronze Corydoras; exact Venezuela trade-form identity is not confirmed' : fish.commonName} loading="lazy" onError={event => { event.currentTarget.style.display = 'none'; }} />
+                                <figcaption><small>Research preview · Photo: {fish.imageCredit} · {fish.imageLicense} · <a href={fish.imageSourceUrl} target="_blank" rel="noreferrer">Source and licence</a></small></figcaption>
+                              </figure>
+                              <h3>{fish.commonName}</h3>
+                              <p><em>{fish.scientificName}</em></p>
+                              {fish.imageNote && <p>{fish.imageNote}</p>}
+                            </article>
+                          ))}
                           <div className="candidate-research-grid">
                             {AQUARIUM_CATALOG.filter(record => {
                               const categoryMatch = currentCategory.id === 'fish'
