@@ -257,7 +257,10 @@ function makeCanonical(row: Row, legacy?: Row): CanonicalLike {
   const waterTypes = getWaterTypes(row, legacy);
   const category = categoryFor(row, waterTypes);
   const profile = profileFrom(row, legacy);
-  const names = unique([...(row.common_names || []), ...(row.synonyms || []), ...(row.trade_names || []), ...(legacy?.common_names || []), ...(legacy?.synonyms || []), ...(legacy?.trade_names || []), ...(legacy?.lnumbers || [])]);
+  const curatedAliasesByScientificName: Record<string, string[]> = {
+    'caridina multidentata': ['Yamato Shrimp', 'Algae-Eating Shrimp', 'Japonica Shrimp'],
+  };
+  const names = unique([...(row.common_names || []), ...(row.synonyms || []), ...(row.trade_names || []), ...(curatedAliasesByScientificName[normalise(row.scientific_name)] || []), ...(legacy?.common_names || []), ...(legacy?.synonyms || []), ...(legacy?.trade_names || []), ...(legacy?.lnumbers || [])]);
   const sourceRecord = {
     ...row,
     profile,
