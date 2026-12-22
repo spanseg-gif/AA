@@ -651,7 +651,7 @@ function App() {
                         </div>
                       ) : (currentCategory.id === 'fish' || currentCategory.id === 'shrimp' || currentCategory.id === 'crustaceans' || currentCategory.id === 'shrimp-crustaceans' || currentCategory.id === 'snails-molluscs' || currentCategory.id === 'molluscs') ? (
                         <div className="candidate-research-section">
-                          <div className="fish-directory-heading"><div><h3>{activeDirectoryGroup}</h3><p>All matching catalogue records are listed individually here. Research entries stay visible with their current review status; no record is silently dropped.</p></div><span>{AQUARIUM_CATALOG.filter(record => {
+                          {!selectedOrganism && <div className="fish-directory-heading"><div><h3>{activeDirectoryGroup}</h3><p>All matching catalogue records are listed individually here. Research entries stay visible with their current review status; no record is silently dropped.</p></div><span>{AQUARIUM_CATALOG.filter(record => {
                             const categoryMatch = currentCategory.id === 'fish'
                               ? record.mainCategory === 'Fish'
                               : currentCategory.id === 'snails-molluscs' || currentCategory.id === 'molluscs'
@@ -663,7 +663,7 @@ function App() {
                                     : false;
                             const waterMatch = record.waterTypes.includes(currentWaterType);
                             return record.domain === 'Organisms' && record.status !== 'legal-review' && categoryMatch && record.subcategory === activeDirectoryGroup && waterMatch;
-                          }).length} catalogue entries</span></div>
+                          }).length} catalogue entries</span></div>}
                           {currentCategory.id === 'fish' && FISH_PREVIEW_RECORDS.filter(fish => fish.subcategory === activeDirectoryGroup && (fish.commonName + ' ' + fish.scientificName + ' ' + (fish.formerNames || []).join(' ')).toLowerCase().includes(directorySearch.toLowerCase())).map(fish => (
                             <article className="candidate-research-card organism-directory-card" key={fish.id}>
                               <figure className="candidate-research-photo">
