@@ -376,7 +376,13 @@ export function buildBase44ImportedRecords(existingRecords: CanonicalLike[]): Ca
     if (name) profileByName.set(name, profile);
   });
 
+  // This source row is an unresolved mixed fish fragment (including mudskipper),
+  // not a single identifiable aquarium species. Keep it in the raw source archive,
+  // but never expose it as a catalogue organism.
+  const nonSpeciesSourceIds = new Set(['6b229f637a3bf58651461bab']);
+
   for (const row of entries) {
+    if (nonSpeciesSourceIds.has(String(row.id || ''))) continue;
     const sci = normalise(row.scientific_name);
     const legacy = (sci && profileByScientific.get(sci)) || profileByName.get(normalise(row.display_name));
     if (legacy) profileUsed.add(String(legacy.id));
