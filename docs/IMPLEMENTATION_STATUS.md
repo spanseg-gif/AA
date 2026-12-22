@@ -601,3 +601,15 @@ Added a dedicated **Outstanding Work** navigation entry and Project Progress pag
 - Build/type-check run `50610880175` and Pages deployment run `50610880185` succeeded for commit `93e6837f6040798660885656f1caf8c236d8bffb`.
 - Project Progress wording was subsequently updated in commit `24cb6a8dc9fb560778b6eed3426e93d5b70d408a`; verify that exact commit's Actions runs before calling the latest app revision deployed.
 - Manual mobile/desktop verification of all 50 records and the remaining species-by-species research are still outstanding. Batch 002 records are not completed/published care profiles.
+
+
+## 22 December 2026 — Guppy and livebearer catalogue structure
+
+- Added nested Livebearer groups beneath Freshwater Fish: Common Guppy, Fancy Guppy varieties, Endler’s Livebearer, Guppy–Endler hybrids — identity to confirm, Guppy identity — species to confirm, and Other livebearers.
+- The curated *Poecilia reticulata* preview record is assigned to Common Guppy. Imported records are classified by scientific name first; verified *P. reticulata* fancy strains with recognised variety terms are grouped under Fancy Guppy varieties; *P. wingei* is separated as Endler’s Livebearer. Uncertain guppy identities and hybrid labels are not silently assigned to either species.
+- Fancy guppy characteristics are treated as overlapping descriptors (colour, pattern and tail shape), not automatically as separate species or duplicate profiles.
+- Source changes: `src/domain/taxonomy.ts`, `src/data/base44-import.ts`, `src/data/fish-preview.ts`, and `src/App.tsx`.
+- Current source implementation: **Implemented not yet verified**. The latest code changes have not yet completed a successful build/deploy or manual mobile/desktop inspection.
+- Guppy variety photographs: **Not implemented / image verification outstanding**. Search results include commercial product images and copyrighted article images; none have been added as approved assets without confirmed reuse rights, exact variety identity, photographer credit and licence.
+- Latest source commit before this register update: `e387b886fb68204d101a5a77882c357cfb3e42f4`.
+- Build/deploy and live preview verification remain outstanding. Do not count the variety gallery as complete until verified photos are linked to the correct variety cards and the live app is inspected.
