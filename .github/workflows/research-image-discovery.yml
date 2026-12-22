@@ -5,6 +5,8 @@ on:
     branches: [main]
     paths:
       - 'src/data/catalogue-research.ts'
+      - 'src/data/base44-source-export.json'
+      - 'src/data/base44-import.ts'
       - 'scripts/discover-research-images.mjs'
       - '.github/workflows/research-image-discovery.yml'
   workflow_dispatch:
