@@ -848,6 +848,7 @@
   font-size: .82rem; font-weight: 650; cursor: pointer;
 }
 .organism-card-open:hover { border-color: var(--accent, #398b87); }
+.organism-card-open.organism-list-row { display:flex; width:100%; justify-content:space-between; text-align:left; }
 .organism-requirements { margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--line, #d7e1e8); }
 .organism-requirements h4 { margin: 0 0 7px; font-size: 1.05rem; }
 .organism-requirements > p { margin: 0 0 14px; color: var(--muted, #647783); font-size: .9rem; line-height: 1.5; }
