@@ -615,14 +615,14 @@ function App() {
                     </>
                   ) : (
                     <>
-                      <button className="back-button" onClick={() => { if (selectedGroup) setSelectedGroup(null); else setSelectedSubcategory(null); setDirectorySearch(''); }}><ArrowLeft size={15} /> {selectedGroup ? 'Back to Catfish groups' : `Back to ${currentCategory.label}`}</button>
+                      <button className="back-button" onClick={() => { if (selectedGroup) setSelectedGroup(null); else setSelectedSubcategory(null); setDirectorySearch(''); }}><ArrowLeft size={15} /> {selectedGroup ? `Back to ${selectedSubcategory} groups` : `Back to ${currentCategory.label}`}</button>
                       <div className="selection-title"><div><h2>{selectedOrganism ? 'Individual profile' : activeDirectoryGroup}</h2><p>{currentCategory.label} · {WATER_TYPE_LABELS[currentWaterType]}</p></div></div>
                       {!selectedOrganism && <label className="directory-search" aria-label="Search species in this group"><Search size={17}/><input value={directorySearch} onChange={event => setDirectorySearch(event.target.value)} placeholder={`Search ${selectedSubcategory.toLowerCase()} by common or scientific name…`} /></label>}
                       {selectedOrganism && <button className="back-button" onClick={() => setSelectedOrganism(null)}><ArrowLeft size={15}/> Back to {activeDirectoryGroup}</button>}
                       {currentCategory.id === 'fish' && nestedGroups.length > 0 && !selectedGroup ? (
                         <div className="group-dashboard">
-                          <div className="fish-directory-heading"><div><h3>Catfish groups</h3><p>Choose a separate catfish family or body-type directory. Each opens its own species list.</p></div><span>Catfish directory</span></div>
-                          <label className="directory-search" aria-label="Search catfish groups"><Search size={17}/><input value={directorySearch} onChange={event => setDirectorySearch(event.target.value)} placeholder="Find a catfish group…" /></label>
+                          <div className="fish-directory-heading"><div><h3>{selectedSubcategory === 'Livebearers' ? 'Guppy and livebearer groups' : 'Catfish groups'}</h3><p>{selectedSubcategory === 'Livebearers' ? 'Separate the common guppy, fancy guppy forms and Endler’s livebearer. Variety names describe appearance, not separate species.' : 'Choose a separate catfish family or body-type directory. Each opens its own species list.'}</p></div><span>{selectedSubcategory === 'Livebearers' ? 'Livebearer directory' : 'Catfish directory'}</span></div>
+                          <label className="directory-search" aria-label="Search fish groups"><Search size={17}/><input value={directorySearch} onChange={event => setDirectorySearch(event.target.value)} placeholder={selectedSubcategory === 'Livebearers' ? 'Find a guppy or livebearer group…' : 'Find a catfish group…'} /></label>
                           {filteredNestedGroups.map((item, index) => (
                             <button className="dashboard-tile" key={item} onClick={() => { setSelectedGroup(item); setDirectorySearch(''); }}>
                               <span className="dashboard-number">{String(index + 1).padStart(2, '0')}</span><span><strong>{item}</strong><small>Open species list</small></span><ChevronRight size={17} />
