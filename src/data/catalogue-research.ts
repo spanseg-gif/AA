@@ -953,7 +953,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
       researchStatus: 'Research draft based on a 2026 peer-reviewed Frontiers article and a 2023 predation study. Detailed species-level water parameters, captive lifespan, and South African legal status remain outstanding.'
     },
     status: 'Research candidate — not verified for stocking advice'
-  },,
+  },
 
   {
     id: 'vittina-semiconica',
