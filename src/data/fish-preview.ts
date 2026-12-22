@@ -47,7 +47,7 @@ export const FISH_PREVIEW_RECORDS: FishPreviewRecord[] = [
     imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Guppy_Poecilia_reticulata.jpg?width=900',
     imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Guppy_Poecilia_reticulata.jpg', imageCredit: 'Holger Krisp', imageLicense: 'CC BY 3.0',
     imageNote: 'Female guppy; male guppies can have very different colours and tail shapes.', commonName: 'Guppy', scientificName: 'Poecilia reticulata',
-    group: 'Livebearers', subcategory: 'Livebearers', diet: 'Omnivore; accepts quality small prepared foods with suitable frozen/live variety',
+    group: 'Livebearers', subcategory: 'Common Guppy', diet: 'Omnivore; accepts quality small prepared foods with suitable frozen/live variety',
     temperament: 'Generally peaceful; flowing fins can be targeted by fin-nippers',
     socialNeeds: 'Keep a social group; manage sex ratio and rapid breeding',
     difficulty: 'Beginner', temperature: '17–28 °C', pH: '7.0–8.5', hardness: '8–30 dGH',
