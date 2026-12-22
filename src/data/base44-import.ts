@@ -106,6 +106,14 @@ function categoryFor(row: Row, waterTypes: string[]) {
   const subgroup = String(row.subgroup ?? '').toLowerCase();
   const label = String(row.display_name ?? '').toLowerCase();
   if (category === 'aquatic_plant') return { mainCategory: 'Aquatic plants', categoryId: 'plants', subcategory: row.subgroup || 'Other freshwater plants' };
+  if ((category === 'freshwater_invertebrate' || category === 'other_invertebrate') && /clam|mussel|bivalve/i.test(label + ' ' + subgroup)) {
+    const marine = waterTypes.includes('Marine') && !waterTypes.includes('Freshwater');
+    return {
+      mainCategory: 'Snails and molluscs',
+      categoryId: marine ? 'molluscs' : 'snails-molluscs',
+      subcategory: 'Bivalves',
+    };
+  }
   if (category === 'snail' || (category === 'freshwater_invertebrate' && /snail|mollusc|nerite/i.test(label + ' ' + subgroup))) {
     const marine = waterTypes.includes('Marine') && !waterTypes.includes('Freshwater');
     const brackish = waterTypes.includes('Brackish') && !waterTypes.includes('Freshwater');
@@ -123,7 +131,9 @@ function categoryFor(row: Row, waterTypes: string[]) {
       : /caridina/i.test(label + ' ' + subgroup) ? 'Caridina shrimp'
       : /amano/i.test(label + ' ' + subgroup) ? 'Amano shrimp'
       : 'Other freshwater shrimp';
-    return { mainCategory: 'Crustaceans', categoryId: marine ? 'crustaceans' : 'shrimp', subcategory };
+    const isCrayfishOrCrab = /crayfish|crab/i.test(label + ' ' + subgroup);
+    const categoryId = marine ? 'crustaceans' : brackish ? 'shrimp-crustaceans' : isCrayfishOrCrab ? 'crustaceans' : 'shrimp';
+    return { mainCategory: 'Crustaceans', categoryId, subcategory };
   }
   if (category === 'other_invertebrate' || category === 'freshwater_invertebrate') {
     const marine = waterTypes.includes('Marine');
