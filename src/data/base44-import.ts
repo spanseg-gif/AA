@@ -125,7 +125,9 @@ function categoryFor(row: Row, waterTypes: string[]) {
   }
   if (category === 'shrimp' || category === 'crayfish' || (category === 'freshwater_invertebrate' && /shrimp|crayfish|crab/i.test(label + ' ' + subgroup))) {
     const marine = waterTypes.includes('Marine') && !waterTypes.includes('Freshwater');
+    const brackish = waterTypes.includes('Brackish') && !waterTypes.includes('Freshwater');
     const subcategory = /crayfish/i.test(label + ' ' + subgroup) ? 'Crayfish'
+      : /crab/i.test(label + ' ' + subgroup) ? 'Freshwater crabs'
       : marine ? 'Other marine shrimp'
       : /neocaridina/i.test(label + ' ' + subgroup) ? 'Neocaridina shrimp'
       : /caridina/i.test(label + ' ' + subgroup) ? 'Caridina shrimp'
