@@ -501,7 +501,7 @@ if (siteUrl) {
       groupsVisited,
       detailEntriesOpened,
       testedRoutes:routeResults,
-      imageObservations:imageObservations.slice(0,1000),
+      imageObservations:imageObservations.slice(0,10000),
       note:'Traverses all three water types, every visible category and group, opens every compact organism entry, scrolls lazy images into view, waits for decode, and matches loaded URLs by origin/path to tolerate CDN query/redirect changes.'
     };
     if (!browserDiagnostics.homeVisible) warnings.push('The final navigation state did not show the three water-type launcher cards.');
