@@ -13,7 +13,7 @@ export type CatalogueResearchCandidate = {
   summary: string;
   caution: string;
   sourceUrl: string;
-  batch: 1 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53;
+  batch: 1 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54;
   aliases?: string[];
   references?: string[];
   researchNotes?: string[];
@@ -952,6 +952,45 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
       southAfricaStatus: 'South African import, possession and invasive-species status have not been checked for this profile. The 2026 US study models possible establishment in parts of the United States; this is not evidence of establishment or legality in South Africa. Never release aquarium animals.',
       researchStatus: 'Research draft based on a 2026 peer-reviewed Frontiers article and a 2023 predation study. Detailed species-level water parameters, captive lifespan, and South African legal status remain outstanding.'
     },
+    status: 'Research candidate — not verified for stocking advice'
+  },,
+
+  {
+    id: 'vittina-semiconica',
+    commonName: 'Ruby Onion Nerite Snail',
+    scientificName: 'Vittina semiconica',
+    category: 'Snails and molluscs',
+    subcategory: 'Nerite-type snails',
+    waterTypes: ['Freshwater'],
+    aliases: ['Ruby Onion Snail', 'Red Onion Nerite', 'Onion Snail', 'Tractor Snail', 'Orange Track Nerite', 'Neritina semiconica', 'Tiger Nerite (trade label; identity should be checked)'],
+    summary: 'Accepted freshwater nerite species. GBIF records the common name Ruby Onion Snail; aquarium sources also use Red Onion, Tractor Snail and Orange Track Nerite. The Aquascaping Love article calls it Tiger Nerite, but that trade label is ambiguous and should not be treated as a separate species.',
+    caution: 'Research candidate only. Confirm the identity of trade-labelled specimens, adult salinity tolerance, larval development, long-term aquarium care and South African legal/import status before giving stocking advice. A Commons image located during research shows a shell rather than a live animal, so it has not been assigned as the profile image.',
+    sourceUrl: 'https://www.gbif.org/taxon/7TMBS',
+    references: ['https://www.marinespecies.org/aphia.php?p=taxdetails&id=1353187', 'https://www.gbif.org/taxon/7TMBS', 'https://www.aquariumglaser.de/en/31-crayfishes-shrimps-crabs-snails-mussels/vittina-turrita-and-v-semiconica/', 'https://aquascapinglove.com/aquarium-inverts/'],
+    researchNotes: ['WoRMS/MolluscaBase accepts Vittina semiconica; Neritina semiconica is the original combination.', 'GBIF lists Ruby Onion Snail as the English vernacular name.', 'Some aquarium sources call it Tiger Nerite, Orange Track Nerite or Tractor Snail; retain these as trade aliases, not separate species.', 'The Commons photograph found during this audit depicts a shell only and is not suitable as the main live-animal image.', 'Freshwater is the conservative catalogue water-type placement; possible adult brackish tolerance and saline larval development need species-specific review.'],
+    imageStatus: 'no_match_found',
+    imageNotes: 'A correctly identified CC BY-SA Commons shell photograph was found, but no suitable live-animal photograph has yet been cleared for the profile card.',
+    reviewedOn: '2026-12-22',
+    batch: 54,
+    status: 'Research candidate — not verified for stocking advice'
+  },
+  {
+    id: 'neocaridina-palmata',
+    commonName: 'Palmata Shrimp',
+    scientificName: 'Neocaridina palmata',
+    category: 'Crustaceans',
+    subcategory: 'Neocaridina shrimp',
+    waterTypes: ['Freshwater'],
+    aliases: ['Neocaridina palmata palmata', 'Caridina palmata'],
+    summary: 'A recognised freshwater Neocaridina taxon. Aquarium trade names such as White Pearl and Blue Pearl have been associated with more than one identification, so colour names alone cannot confirm this species.',
+    caution: 'Research candidate only. Do not merge this record with Pearl Shrimp (Neocaridina zhangjiajiensis) or assign White Pearl/Blue Pearl trade lines without stronger identity evidence. Confirm taxonomy, phenotype, husbandry and South African legal/import status before stocking advice.',
+    sourceUrl: 'https://www.marinespecies.org/aphia.php?p=taxlist&tName=Neocaridina',
+    references: ['https://www.marinespecies.org/aphia.php?p=taxlist&tName=Neocaridina', 'https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=1174493', 'https://www.gbif.org/taxon/8VKXV', 'https://aquascapinglove.com/aquarium-inverts/'],
+    researchNotes: ['WoRMS lists Neocaridina palmata as a species; ITIS recognises N. palmata palmata as a valid subspecies.', 'GBIF and ITIS currently list N. zhangjiajiensis as accepted separately; do not automatically synonymise it with N. palmata.', 'Aquarium trade sources disagree about whether White Pearl and Blue Pearl lines should be called N. palmata or N. zhangjiajiensis. Treat those colour names as uncertain trade identifications pending breeder/photo evidence.'],
+    imageStatus: 'needs_review',
+    imageNotes: 'No species-confirmed live image assigned yet; avoid using a generic white/blue Neocaridina image as proof of taxonomic identity.',
+    reviewedOn: '2026-12-22',
+    batch: 54,
     status: 'Research candidate — not verified for stocking advice'
   },
 ];
