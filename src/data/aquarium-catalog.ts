@@ -161,7 +161,6 @@ const plantRecords: CanonicalCatalogueRecord[] = [...FRESHWATER_PLANT_BATCH_01, 
     'gunnera-perpensa',
     'elegia-capensis',
     'nymphaea-nouchali-var-caerulea',
-    'elegia-capensis',
   ].includes(record.id))
   .map(record => ({
   id: record.id,
