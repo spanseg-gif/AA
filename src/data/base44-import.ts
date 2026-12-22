@@ -43,6 +43,7 @@ function getWaterTypes(row: Row, legacy?: Row): string[] {
   const group = sourceGroups.find(item => item.slug === String(legacy?.group_slug || row.group_slug || ''));
   const habitat = [
     row.habitat_type,
+    row.subgroup,
     row.natural_habitat,
     row.origin,
     legacy?.natural_habitat,
@@ -152,7 +153,7 @@ function categoryFor(row: Row, waterTypes: string[]) {
         : /caridina/i.test(identity) ? 'Caridina shrimp'
         : /amano/i.test(identity) ? 'Amano shrimp'
         : 'Other freshwater shrimp';
-    const categoryId = marine ? 'crustaceans' : brackish ? 'shrimp-crustaceans' : isCrayfish || isCrab ? 'crustaceans' : 'shrimp';
+    const categoryId = marine ? 'crustaceans' : brackish ? 'shrimp-crustaceans' : 'crustaceans';
     return { mainCategory: 'Crustaceans', categoryId, subcategory };
   }
 
@@ -330,7 +331,14 @@ export function buildBase44ImportedRecords(existingRecords: CanonicalLike[]): Ca
   const scientificAliasTargets: Record<string, string> = {
     'neripteron auriculata': 'neripteron auriculatum',
   };
+  // This legacy source row is a collection-level Rabbit Snail label, not a
+  // separate taxon. Preserve it as provenance on the canonical Tylomelania group.
+  const sourceRecordTargets: Record<string, string> = {
+    '6b229f637a3bf58651461bae': 'tylomelania spp',
+  };
   const findMatch = (row: Row) => {
+    const sourceTarget = sourceRecordTargets[String(row.id || '')];
+    if (sourceTarget && byScientific.has(sourceTarget)) return byScientific.get(sourceTarget);
     const sci = normalise(row.scientific_name);
     const canonicalSci = scientificAliasTargets[sci] || sci;
     if (canonicalSci && byScientific.has(canonicalSci)) return byScientific.get(canonicalSci);
