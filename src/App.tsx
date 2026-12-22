@@ -754,13 +754,16 @@ function App() {
                               <button type="button" className="organism-card-open organism-list-row" key={fish.id} onClick={() => setSelectedResearchCandidate(fish.id)}><span><strong>{fish.commonName}</strong></span><ChevronRight size={18}/></button>
                             ) : (
                               <article className="fish-preview-card" key={fish.id}>
-                                {fish.id === 'osteogaster-aenea' ? <VenezuelanCoryColourComparison /> : <div className="fish-preview-photo">
+                                {fish.id === 'osteogaster-aenea' ? <><div className="fish-preview-photo">
+                                  <img src={fish.imageUrl} alt={`Representative bronze Corydoras (${fish.scientificName}) identification photograph`} loading="lazy" onError={event => { event.currentTarget.style.display = 'none'; const fallback = event.currentTarget.parentElement?.querySelector('.fish-photo-fallback') as HTMLElement | null; if (fallback) fallback.style.display = 'flex'; }} />
+                                  <span className="fish-photo-fallback" style={{display:'none'}}>Photo unavailable</span>
+                                </div><VenezuelanCoryColourComparison /></> : <div className="fish-preview-photo">
                                   <img src={fish.imageUrl} alt={`Live ${fish.commonName} (${fish.scientificName}) identification photograph`} loading="lazy" onError={event => { event.currentTarget.style.display = 'none'; const fallback = event.currentTarget.parentElement?.querySelector('.fish-photo-fallback') as HTMLElement | null; if (fallback) fallback.style.display = 'flex'; }} />
                                   <span className="fish-photo-fallback" style={{display:'none'}}>Photo unavailable</span>
                                 </div>}
                                 <div className="fish-preview-card-top"><span className="fish-preview-status">RESEARCH PREVIEW</span><span className="difficulty-label">{fish.difficulty}</span></div>
                                 <h3>{fish.commonName}</h3>
-                                <div className="fish-image-credit">{fish.id === 'osteogaster-aenea' ? 'Original illustrative colour comparison · not a specimen photograph' : `Photo: ${fish.imageCredit} · ${fish.imageLicense} · `}</div>
+                                <div className="fish-image-credit">{fish.id === 'osteogaster-aenea' ? `Representative bronze Corydoras photo: ${fish.imageCredit} · ${fish.imageLicense} · Colour comparison below is illustrative, not a set of specimen photographs.` : `Photo: ${fish.imageCredit} · ${fish.imageLicense} · `}</div>
                                 {fish.imageNote && <p className="fish-image-note">{fish.imageNote}</p>}
                                 <div className="fish-facts"><span><b>Diet</b>{fish.diet}</span><span><b>Adult size</b>{fish.adultSize}</span><span><b>Temperature</b>{fish.temperature}</span><span><b>pH</b>{fish.pH}</span><span><b>Hardness</b>{fish.hardness}</span><span><b>Social needs</b>{fish.socialNeeds}</span></div>
                                 <p>{fish.beginnerNote}</p><p><b>Feeding:</b> {fish.feedingNote}</p>
