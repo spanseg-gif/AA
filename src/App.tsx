@@ -392,8 +392,9 @@ function App() {
           .filter(record => record.domain === 'Organisms' && record.mainCategory === dynamicMainCategory && record.status !== 'legal-review' && (record.waterTypes.length === 0 || (currentWaterType !== null && record.waterTypes.includes(currentWaterType))))
           .map(record => record.subcategory)
       : [];
+    const nestedLabels = new Set(Object.values(currentCategory.nestedSubcategories || {}).flat());
     const fishPreviewGroups = currentCategory.id === 'fish' && currentWaterType === 'Freshwater'
-      ? FISH_PREVIEW_RECORDS.map(record => record.subcategory)
+      ? FISH_PREVIEW_RECORDS.map(record => record.subcategory).filter(item => !nestedLabels.has(item))
       : [];
     const labels = currentCategory.id === 'plants'
       ? [...new Set([...currentCategory.subcategories, ...visiblePlantPreviewRecords.map(record => record.subcategory), ...visiblePlantLegalReviewRecords.map(record => record.subcategory)])]
