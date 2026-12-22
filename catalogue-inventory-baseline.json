@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-22T08:45:44.201Z",
-  "sourceCommit": "3d1220dc51bac309aebc387b6bb957bb1e754770",
+  "generatedAt": "2026-12-22T11:54:52.015Z",
+  "sourceCommit": "eb5b886b4ee7f4b9e1b10c83ecf4b7229b58c49c",
   "categories": {
     "fish": {
       "label": "Fish",
@@ -875,10 +875,9 @@
       "recordsWithoutImages": 10,
       "imageCoveragePercent": 63,
       "imageStatusCounts": {
-        "needs_review": 12,
+        "needs_review": 16,
         "no_match_found": 10,
-        "cleared": 1,
-        "status_missing": 4
+        "cleared": 1
       },
       "recordIds": [
         "anentome-helena",
@@ -1631,12 +1630,12 @@
     "recordsWithoutImages": 932,
     "imageRights": {
       "cleared": 28,
-      "needsReview": 22,
+      "needsReview": 26,
       "permissionRequired": 1,
       "notReusable": 0,
       "rejectedIdentity": 1,
       "noMatchFound": 17,
-      "assignedButStatusMissing": 11
+      "assignedButStatusMissing": 7
     }
   }
 }
