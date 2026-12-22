@@ -86,18 +86,18 @@ const CORYDORADINAE_GENERA = new Set([
 
 function corydoradinaeSubcategory(row: Row): string | undefined {
   const scientificName = String(row.scientific_name ?? '').trim();
-  const scientificGenus = scientificName.split(/\\s+/)[0];
+  const scientificGenus = scientificName.split(/\s+/)[0];
   if (CORYDORADINAE_GENERA.has(scientificGenus)) return scientificGenus;
 
   // Apply only familiar trade names whose genus assignment is sufficiently clear.
   // Ambiguous labels remain in an unresolved Corydoradinae group rather than
   // being forced into Corydoras or another genus.
   const identity = normalise([row.display_name, row.subgroup, row.scientific_name].filter(Boolean).join(' '));
-  if (/\\bsterbai\\b|\\bpanda cory\\b|\\bpeppered cory\\b/.test(identity)) return 'Hoplisoma';
-  if (/\\bpygmy cory\\b/.test(identity)) return 'Gastrodermus';
-  if (/\\baspidoras\\b/.test(identity)) return 'Aspidoras';
-  if (/\\bemerald brochis\\b|\\bemerald cory\\b/.test(identity)) return 'Brochis';
-  if (/\\bcory\\b|\\bcorydoras\\b|\\bbrochis\\b/.test(identity)) return 'Corydoradinae — unresolved identity';
+  if (/\bsterbai\b|\bpanda cory\b|\bpeppered cory\b/.test(identity)) return 'Hoplisoma';
+  if (/\bpygmy cory\b/.test(identity)) return 'Gastrodermus';
+  if (/\baspidoras\b/.test(identity)) return 'Aspidoras';
+  if (/\bemerald brochis\b|\bemerald cory\b/.test(identity)) return 'Brochis';
+  if (/\bcory\b|\bcorydoras\b|\bbrochis\b/.test(identity)) return 'Corydoradinae — unresolved identity';
   return undefined;
 }
 
