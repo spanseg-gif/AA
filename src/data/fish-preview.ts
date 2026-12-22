@@ -212,7 +212,7 @@ export const FISH_PREVIEW_RECORDS: FishPreviewRecord[] = [
     imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Female_Bronze_Corydoras_(Corydoras_aeneus).jpg?width=900',
     imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Female_Bronze_Corydoras_(Corydoras_aeneus).jpg', imageCredit: 'Andrew Keller', imageLicense: 'CC0 1.0', imageNote: 'Representative bronze/green-type image only. Green Venezuela and Orange Venezuela trade forms are grouped under this single Cory browse entry for now; a rights-cleared, correctly identified colour comparison collage is still outstanding.', commonName: 'Venezuelan Cory (Green and Orange forms)', scientificName: 'Osteogaster aenea',
     formerNames: ['Corydoras aeneus', 'Green Venezuela Cory', 'Green Venezuela Corydoras', 'Orange Venezuela Cory', 'Orange Venezuela Corydoras', 'Venezuelan Orange Cory'],
-    group: 'Catfish', subcategory: 'Corydoras', diet: 'Omnivore; sinking foods formulated for bottom-feeding catfish plus suitable frozen/live foods',
+    group: 'Catfish', subcategory: 'Osteogaster', diet: 'Omnivore; sinking foods formulated for bottom-feeding catfish plus suitable frozen/live foods',
     temperament: 'Peaceful bottom-dweller',
     socialNeeds: 'Social species; keep a group. Provide suitable substrate and access to food at the bottom.',
     difficulty: 'Beginner', temperature: '21–27 °C', pH: '6.0–8.0', hardness: '2–15 dGH',
