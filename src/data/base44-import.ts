@@ -361,11 +361,17 @@ export function buildBase44ImportedRecords(existingRecords: CanonicalLike[]): Ca
     const currentSources = Array.isArray(match.additionalSources) ? match.additionalSources : [];
     match.additionalSources = [...currentSources, { source: 'Base44 CatalogueEntry', record: row, legacyFishProfile: legacy || undefined }];
     match.waterTypes = unique([...(match.waterTypes || []), ...getWaterTypes(row, legacy)]);
-    if (legacy?.image_url && !match.imageUrl) {
-      match.imageUrl = String(legacy.image_url);
-      match.imageSourceUrl = String(legacy.image_source_url || '');
-      match.imageCredit = String(legacy.image_creator || 'Base44 source attribution unavailable');
-      match.imageLicense = String(legacy.image_license || 'Licence not recorded');
+    const discoveredImage = (researchImageCandidates as Record<string, Partial<CanonicalLike>>)[`base44-${row.id}`];
+    if (discoveredImage?.imageUrl && !match.imageUrl) {
+      match.imageUrl = discoveredImage.imageUrl;
+      match.imageSourceUrl = discoveredImage.imageSourceUrl;
+      match.imageCredit = discoveredImage.imageCredit;
+      match.imageLicense = discoveredImage.imageLicense;
+    } else if ((row.image_url || legacy?.image_url) && !match.imageUrl) {
+      match.imageUrl = String(row.image_url || legacy?.image_url);
+      match.imageSourceUrl = String(row.image_source_url || legacy?.image_source_url || '');
+      match.imageCredit = String(row.image_creator || legacy?.image_creator || 'Base44 source attribution unavailable');
+      match.imageLicense = String(row.image_license || legacy?.image_license || 'Licence not recorded');
     }
     match.aliases = unique([...(match.aliases || []), ...(row.common_names || []), ...(row.synonyms || []), ...(row.trade_names || []), ...(legacy?.common_names || []), ...(legacy?.synonyms || []), ...(legacy?.trade_names || []), ...(legacy?.lnumbers || [])]);
     match.sourceRecord = {
