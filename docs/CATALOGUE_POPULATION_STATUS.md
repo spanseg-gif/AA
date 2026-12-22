@@ -4,6 +4,15 @@ Last checked: 20 December 2026
 Working source: GitHub `spanseg-gif/AA`, branch `main`  
 Tracking method: stable record IDs; no batch-number dependency.
 
+## Aquarium-only inclusion audit — 22 December 2026
+
+- **Rule:** every visible organism must be suitable for responsible keeping in a freshwater, brackish or marine aquarium. Items requiring a land-based habitat or a paludarium are outside AA's catalogue scope.
+- **Completed exclusion:** removed the Atlantic mudskipper (*Periophthalmus barbarus*) research candidate because its own care record specifies an extensive land/mudflat paludarium.
+- **Navigation cleanup:** removed the Mudskippers fish subcategory so the out-of-scope group is not offered as a catalogue destination.
+- **Source-fragment cleanup:** excluded Base44 source record `6b229f637a3bf58651461bab` from the public catalogue. It is an unresolved mixed fish fragment containing a mudskipper reference, not one identifiable aquarium species. The original source remains preserved in the raw migration archive.
+- **Commits:** `b9aa022611c7b7452bea915fcd4c529915fecb2e` (taxonomy); `731d03628d85c8ab93c9975f759859e0ff4a3704` (mudskipper candidate); `d956c6a23c82f33baa2248c54d34393ebd8cd29e` (mixed source fragment).
+- **Status:** Implemented, build and live verification pending. This is the first confirmed exclusion pass, not a claim that the entire catalogue has been audited. Fish, crustaceans, molluscs and plants still require record-by-record suitability review; amphibious plants are not automatically excluded if they can genuinely grow submerged in an aquarium.
+
 ## Live repository inventory
 
 | Record set | Current records | Populated research drafts | Published profiles |
