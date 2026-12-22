@@ -105,41 +105,63 @@ function categoryFor(row: Row, waterTypes: string[]) {
   const category = String(row.category ?? '');
   const subgroup = String(row.subgroup ?? '').toLowerCase();
   const label = String(row.display_name ?? '').toLowerCase();
-  if (category === 'aquatic_plant') return { mainCategory: 'Aquatic plants', categoryId: 'plants', subcategory: row.subgroup || 'Other freshwater plants' };
-  if ((category === 'freshwater_invertebrate' || category === 'other_invertebrate') && /clam|mussel|bivalve/i.test(label + ' ' + subgroup)) {
-    const marine = waterTypes.includes('Marine') && !waterTypes.includes('Freshwater');
+  const identity = [label, subgroup, String(row.scientific_name ?? '').toLowerCase()].join(' ');
+  const marine = waterTypes.includes('Marine') && !waterTypes.includes('Freshwater');
+  const brackish = waterTypes.includes('Brackish') && !waterTypes.includes('Freshwater');
+
+  // Correct legacy source misclassifications before the broad fish-category
+  // fallback. In particular, one imported Rabbit Snails batch was labelled
+  // freshwater_fish even though it contains molluscs.
+  const isMollusc = /snail|mollusc|mollusk|nerite|bivalve|clam|mussel|sea hare|aplysia|gastropod/i.test(identity);
+  if (isMollusc && (
+    category === 'snail' ||
+    category === 'freshwater_invertebrate' ||
+    category === 'other_invertebrate' ||
+    category === 'freshwater_fish' ||
+    category === 'marine_fish'
+  )) {
+    const isBivalve = /clam|mussel|bivalve/i.test(identity);
     return {
       mainCategory: 'Snails and molluscs',
       categoryId: marine ? 'molluscs' : 'snails-molluscs',
-      subcategory: 'Bivalves',
+      subcategory: isBivalve ? 'Bivalves'
+        : /sea hare|aplysia/i.test(identity) ? 'Other marine molluscs'
+        : marine ? 'Other marine gastropods'
+        : brackish ? 'Other brackish gastropods'
+        : /rabbit/i.test(identity) ? 'Rabbit snails'
+        : /nerite|nerit/i.test(identity) ? 'Nerite-type snails'
+        : /ramshorn|planor/i.test(identity) ? 'Ramshorn snails'
+        : /bladder|pond snail/i.test(identity) ? 'Bladder and pond snails'
+        : /malaysian trumpet|melanoides|tarebia|thiara/i.test(identity) ? 'Malaysian trumpet snails'
+        : 'Other freshwater molluscs',
     };
   }
-  if (category === 'snail' || (category === 'freshwater_invertebrate' && /snail|mollusc|nerite/i.test(label + ' ' + subgroup))) {
-    const marine = waterTypes.includes('Marine') && !waterTypes.includes('Freshwater');
-    const brackish = waterTypes.includes('Brackish') && !waterTypes.includes('Freshwater');
-    return {
-      mainCategory: 'Snails and molluscs',
-      categoryId: marine ? 'molluscs' : 'snails-molluscs',
-      subcategory: marine ? 'Other marine gastropods' : brackish ? 'Other brackish gastropods' : 'Other freshwater molluscs',
-    };
-  }
-  if (category === 'shrimp' || category === 'crayfish' || (category === 'freshwater_invertebrate' && /shrimp|crayfish|crab/i.test(label + ' ' + subgroup))) {
-    const marine = waterTypes.includes('Marine') && !waterTypes.includes('Freshwater');
-    const brackish = waterTypes.includes('Brackish') && !waterTypes.includes('Freshwater');
-    const subcategory = /crayfish/i.test(label + ' ' + subgroup) ? 'Crayfish'
-      : /crab/i.test(label + ' ' + subgroup) ? 'Freshwater crabs'
-      : marine ? 'Other marine shrimp'
-      : /neocaridina/i.test(label + ' ' + subgroup) ? 'Neocaridina shrimp'
-      : /caridina/i.test(label + ' ' + subgroup) ? 'Caridina shrimp'
-      : /amano/i.test(label + ' ' + subgroup) ? 'Amano shrimp'
-      : 'Other freshwater shrimp';
-    const isCrayfishOrCrab = /crayfish|crab/i.test(label + ' ' + subgroup);
-    const categoryId = marine ? 'crustaceans' : brackish ? 'shrimp-crustaceans' : isCrayfishOrCrab ? 'crustaceans' : 'shrimp';
+
+  const isCrustacean = /shrimp|prawn|crayfish|crab|crustacean/i.test(identity);
+  if (category === 'shrimp' || category === 'crayfish' ||
+      (isCrustacean && ['freshwater_invertebrate', 'other_invertebrate', 'freshwater_fish', 'marine_fish'].includes(category))) {
+    const isCrayfish = /crayfish/i.test(identity);
+    const isCrab = /crab/i.test(identity);
+    const subcategory = isCrayfish
+      ? marine || brackish ? 'Other brackish crustaceans' : 'Crayfish'
+      : isCrab
+        ? marine ? 'Marine crabs' : brackish ? 'Crabs' : 'Freshwater crabs'
+        : marine ? 'Other marine shrimp'
+        : brackish ? 'Brackish shrimp'
+        : /neocaridina/i.test(identity) ? 'Neocaridina shrimp'
+        : /caridina/i.test(identity) ? 'Caridina shrimp'
+        : /amano/i.test(identity) ? 'Amano shrimp'
+        : 'Other freshwater shrimp';
+    const categoryId = marine ? 'crustaceans' : brackish ? 'shrimp-crustaceans' : isCrayfish || isCrab ? 'crustaceans' : 'shrimp';
     return { mainCategory: 'Crustaceans', categoryId, subcategory };
   }
+
+  if (category === 'aquatic_plant') return { mainCategory: 'Aquatic plants', categoryId: 'plants', subcategory: row.subgroup || 'Other freshwater plants' };
   if (category === 'other_invertebrate' || category === 'freshwater_invertebrate') {
-    const marine = waterTypes.includes('Marine');
     return { mainCategory: marine ? 'Other marine invertebrates' : 'Other freshwater invertebrates', categoryId: 'invertebrates', subcategory: marine ? 'Other marine invertebrates' : 'Other freshwater invertebrates' };
+  }
+  if (category === 'snail') {
+    return { mainCategory: 'Snails and molluscs', categoryId: marine ? 'molluscs' : 'snails-molluscs', subcategory: marine ? 'Other marine gastropods' : brackish ? 'Other brackish gastropods' : 'Other freshwater molluscs' };
   }
   if (category.includes('fish')) return { mainCategory: 'Fish', categoryId: 'fish', subcategory: fishSubcategory(row, waterTypes) };
   return { mainCategory: 'Other aquatic life', categoryId: 'other-aquatic-life', subcategory: 'Unresolved identities' };
@@ -300,9 +322,16 @@ export function buildBase44ImportedRecords(existingRecords: CanonicalLike[]): Ca
   };
   allKnown.forEach(addIndex);
 
+  // Current accepted combination is retained as the canonical key; older
+  // combinations resolve to it so the same taxon is not imported twice.
+  const scientificAliasTargets: Record<string, string> = {
+    'neripteron auriculata': 'neripteron auriculatum',
+  };
   const findMatch = (row: Row) => {
     const sci = normalise(row.scientific_name);
-    if (sci && byScientific.has(sci)) return byScientific.get(sci);
+    const canonicalSci = scientificAliasTargets[sci] || sci;
+    if (canonicalSci && byScientific.has(canonicalSci)) return byScientific.get(canonicalSci);
+    if (sci && byName.has(sci)) return byName.get(sci);
     const name = normalise(row.display_name);
     return name ? byName.get(name) : undefined;
   };
