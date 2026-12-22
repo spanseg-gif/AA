@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "policy": "Only aquarium-suitable organisms belong in the active AA catalogue. Explicitly excluded records are retained here to distinguish intentional scope decisions from accidental data loss.",
+  "records": {
+    "periophthalmus-barbarus": {
+      "commonName": "Atlantic mudskipper",
+      "scientificName": "Periophthalmus barbarus",
+      "reason": "Excluded from the active aquarium-organism catalogue under the current scope because mudskippers are amphibious, semi-terrestrial fish that require a substantial exposed mud/land area rather than a fully aquatic aquarium. This is a documented scope exclusion, not a missing record. Revisit only if AA explicitly expands its scope to paludariums and semi-terrestrial setups.",
+      "decisionDate": "2026-12-23",
+      "status": "excluded-by-scope",
+      "sourceNote": "Identity and semi-terrestrial husbandry classification to be retained with the original research references if the record is reintroduced."
+    }
+  }
+}
