@@ -149,6 +149,22 @@ for (const [key, group] of Object.entries(categories)) {
 const duplicateImageUrls = [...new Set(imageUrls.filter((u,i) => imageUrls.indexOf(u) !== i))];
 if (duplicateImageUrls.length) warnings.push('Image URLs assigned to multiple records: ' + duplicateImageUrls.length);
 const missingImageCount = Object.values(categoryReport).reduce((n,c)=>n+c.recordsWithoutImages,0);
+const imageAssignmentDetails = Object.entries(categories).flatMap(([categoryKey, group]) => group.records
+  .filter(record => typeof record.imageUrl === 'string' && /^https?:\\/\\//i.test(record.imageUrl))
+  .map(record => ({
+    category: categoryKey,
+    recordId: record.id,
+    commonName: record.commonName || '',
+    scientificName: record.scientificName || '',
+    subcategory: record.subcategory || '',
+    waterTypes: record.waterTypes || [],
+    imageUrl: record.imageUrl,
+    imageSourceUrl: record.imageSourceUrl || record.sourceUrl || '',
+    imageStatus: record.imageStatus || 'status_missing',
+    imageCredit: record.imageCredit || '',
+    imageLicense: record.imageLicense || '',
+    regulatoryFlag: record.regulatoryFlag || '',
+  })));
 
 const report = {
   generatedAt: new Date().toISOString(),
@@ -176,6 +192,7 @@ const report = {
     },
   },
   categories: categoryReport,
+  imageAssignmentDetails,
   profileIds: profileIds.sort(),
   scopeNote: 'Counts describe records present in the GitHub source modules. Supabase/Base44 FishProfile or other live database rows are not queried here and must be reported separately; repository drafts and research candidates are never represented as database profiles.',
   duplicateImageUrls,
@@ -470,6 +487,7 @@ if (siteUrl) {
       totalRenderedImageElements:renderedImageUrls.size,
       assignedUniqueImageUrls:uniqueUrls.length,
       assignedUrlsNotObservedRendered:unmatchedAssignedUrls,
+      assignedUrlsNotObservedRenderedDetails:imageAssignmentDetails.filter(item => !renderedAssignedKeys.has(normalizedImageKey(item.imageUrl))),
       categoriesVisited,
       groupsVisited,
       detailEntriesOpened,
