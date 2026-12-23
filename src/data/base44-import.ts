@@ -523,7 +523,7 @@ export function buildBase44ImportedRecords(existingRecords: CanonicalLike[]): Ca
     const nameLegacyScientific = normalise(nameLegacyCandidate?.scientific_name);
     const nameLegacyMatches = !sci || !nameLegacyScientific || sci === nameLegacyScientific || scientificAliasTargets[sci] === nameLegacyScientific;
     // A common-name collision must not attach a legacy profile for a different taxon.
-    const legacy = linkedLegacy && linkedIdentityMatches ? linkedLegacy : exactLegacy || (nameLegacyMatches ? nameLegacyCandidate : undefined);
+    const legacy = (linkedLegacy && linkedIdentityMatches ? linkedLegacy : undefined) || exactLegacy || (nameLegacyMatches ? nameLegacyCandidate : undefined);
     if (legacy) profileUsed.add(String(legacy.id));
     // Excluded rows still need reconciliation against an existing canonical record.
     // If a match exists, attach the source evidence and exclusion rationale there;
