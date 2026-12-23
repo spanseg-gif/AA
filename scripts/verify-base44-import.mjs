@@ -1,0 +1,173 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+import vm from 'node:vm';
+import { fileURLToPath } from 'node:url';
+import ts from 'typescript';
+
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const readJson = relative => JSON.parse(fs.readFileSync(path.join(root, relative), 'utf8'));
+const sourceExport = readJson('src/data/base44-source-export.json');
+const researchImageCandidates = readJson('src/data/research-image-candidates.json');
+
+const importerSource = fs.readFileSync(path.join(root, 'src/data/base44-import.ts'), 'utf8');
+const compiled = ts.transpile(importerSource, {
+  module: ts.ModuleKind.CommonJS,
+  target: ts.ScriptTarget.ES2022,
+  esModuleInterop: true,
+});
+const sandbox = {
+  exports: {},
+  require(specifier) {
+    if (specifier.endsWith('base44-source-export.json')) return sourceExport;
+    if (specifier.endsWith('research-image-candidates.json')) return researchImageCandidates;
+    throw new Error('Unexpected importer dependency: ' + specifier);
+  },
+};
+vm.runInNewContext(compiled, sandbox, { filename: 'base44-import.cjs' });
+const importer = sandbox.exports;
+
+const entries = sourceExport.CatalogueEntry || [];
+const profiles = sourceExport.FishProfile || [];
+const groups = sourceExport.FishGroup || [];
+const batches = sourceExport.CatalogueSourceBatch || [];
+const ids = new Set(entries.map(row => String(row.id)));
+const profileIds = new Set(profiles.map(row => String(row.id)));
+const groupSlugs = new Set(groups.map(row => String(row.slug)));
+
+assert.equal(entries.length, 655, 'Base44 CatalogueEntry source count changed; re-audit before proceeding.');
+assert.equal(profiles.length, 114, 'Base44 FishProfile source count changed; re-audit before proceeding.');
+assert.equal(groups.length, 29, 'Base44 FishGroup source count changed; re-audit before proceeding.');
+assert.equal(batches.length, 12, 'Base44 CatalogueSourceBatch source count changed; re-audit before proceeding.');
+assert.equal(ids.size, entries.length, 'Duplicate CatalogueEntry IDs detected.');
+assert.equal(profileIds.size, profiles.length, 'Duplicate FishProfile IDs detected.');
+assert.equal(groupSlugs.size, groups.length, 'Duplicate FishGroup slugs detected.');
+
+for (const row of entries) {
+  if (row.linked_fish_profile_id) {
+    assert.ok(profileIds.has(String(row.linked_fish_profile_id)), 'Dangling FishProfile link on ' + row.id);
+  }
+  if (row.duplicate_of_id) {
+    assert.ok(ids.has(String(row.duplicate_of_id)), 'Dangling duplicate_of_id on ' + row.id);
+  }
+}
+for (const profile of profiles) {
+  if (profile.group_slug) assert.ok(groupSlugs.has(String(profile.group_slug)), 'Unknown FishGroup slug on ' + profile.id);
+}
+
+const imported = importer.buildBase44ImportedRecords([]);
+const audit = importer.buildBase44ReconciliationAudit([], imported);
+assert.equal(audit.catalogueEntries.sourceCount, entries.length);
+assert.equal(audit.legacyFishProfiles.sourceCount, profiles.length);
+assert.equal(audit.catalogueEntries.counts.unaccounted, 0, 'Some CatalogueEntry rows were not reconciled.');
+assert.equal(audit.legacyFishProfiles.counts.unaccounted, 0, 'Some FishProfile rows were not reconciled.');
+assert.equal(audit.catalogueEntries.complete, true, 'CatalogueEntry reconciliation is incomplete.');
+assert.equal(audit.legacyFishProfiles.complete, true, 'FishProfile reconciliation is incomplete.');
+
+const targetById = new Map(imported.map(record => [record.id, record]));
+const dispositions = new Map(audit.catalogueEntries.records.map(row => [row.sourceId, row]));
+const sourceOnly = new Set(importer.BASE44_SOURCE_ONLY_REVIEW_IDS);
+for (const row of entries) {
+  const disposition = dispositions.get(String(row.id));
+  assert.ok(disposition, 'Missing reconciliation disposition for source row ' + row.id);
+  if (sourceOnly.has(String(row.id))) {
+    assert.equal(disposition.disposition, 'source-only-review');
+    continue;
+  }
+  assert.ok(disposition.targetRecordId, 'Source row has no destination: ' + row.id);
+  assert.ok(targetById.has(disposition.targetRecordId), 'Reconciliation target does not exist: ' + row.id);
+}
+
+const unresolvedIds = new Set(['6b22afe4e64ed8e9a6fdda0d', '6b22afe4e64ed8e9a6fdda0b']);
+const unresolvedTargets = [...unresolvedIds].map(id => {
+  const disposition = dispositions.get(id);
+  assert.ok(disposition?.targetRecordId, 'Unresolved identity source row is not accounted for: ' + id);
+  return targetById.get(disposition.targetRecordId);
+});
+assert.equal(new Set(unresolvedTargets.map(record => record.id)).size, 2,
+  'Unrelated Red Banded Snail and Red Sea Cucumber rows were merged together.');
+assert.ok(unresolvedTargets.every(record => !record.scientificName),
+  'Placeholder scientific names must not be treated as accepted scientific identities.');
+
+for (const row of entries.filter(item => item.category === 'aquatic_plant')) {
+  const disposition = dispositions.get(String(row.id));
+  if (!disposition?.targetRecordId) continue;
+  const target = targetById.get(disposition.targetRecordId);
+  const sourceRecord = target?.sourceRecord && typeof target.sourceRecord === 'object' ? target.sourceRecord : {};
+  const primarySourceId = sourceRecord.base44SourceData?.catalogueEntry?.id;
+  const attachedSource = (sourceRecord.base44SourceRecords || []).some(source => String(source.id) === String(row.id));
+  const additionalSource = (target?.additionalSources || []).some(source => String(source.record?.id) === String(row.id));
+  assert.ok(String(primarySourceId) === String(row.id) || attachedSource || additionalSource,
+    'Raw Base44 plant source row was not retained: ' + row.id);
+}
+
+const normalise = value => String(value ?? '').toLowerCase().normalize('NFD')
+  .replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
+const duplicateClusters = field => {
+  const map = new Map();
+  for (const row of entries) {
+    const key = normalise(row[field]);
+    if (!key) continue;
+    map.set(key, (map.get(key) || 0) + 1);
+  }
+  return [...map.values()].filter(count => count > 1).length;
+};
+const linked = entries.filter(row => row.linked_fish_profile_id);
+const duplicateRefs = entries.filter(row => row.duplicate_of_id);
+const directImageRows = entries.filter(row => row.image_url || row.image_source_url || row.image_creator || row.image_license);
+const unknownScientific = entries.filter(row => ['unresolved','unknown','not known','not identified','not identified to species','pending','n a','na','tbc','to be confirmed'].includes(normalise(row.scientific_name)));
+
+const profileById = new Map(profiles.map(profile => [String(profile.id), profile]));
+const waterTypes = row => {
+  const legacy = profileById.get(String(row.linked_fish_profile_id || ''));
+  const group = groups.find(item => item.slug === String(legacy?.group_slug || row.group_slug || ''));
+  const habitat = [row.habitat_type,row.subgroup,row.natural_habitat,row.origin,legacy?.natural_habitat,legacy?.origin].filter(Boolean).join('; ').toLowerCase();
+  const freshwater = /fresh ?water|river|stream|tributar|creek|lake|pond|peat swamp|swamp|oxbow|floodplain|flooded forest|waterfall pool|headwater|blackwater|inland water|grassland pool|riffle/i.test(habitat);
+  const brackish = /brackish|estuarine|estuary|mangrove|salt ?marsh|saline lagoon|tidal creek|freshwater\/brackish/i.test(habitat);
+  const marine = /marine|ocean|sea water|seawater|intertidal|coral reef|outer reef|reef slope|reef flat|tropical reefs|indo[- ]?pacific|red sea|kelp forest|seagrass bed|coastal marine|saline water/i.test(habitat);
+  const types = [];
+  if (freshwater) types.push('Freshwater');
+  if (marine) types.push('Marine');
+  if (brackish) types.push('Brackish');
+  if (/amphidromous|euryhaline|freshwater\/brackish\/marine|freshwater to marine/i.test(habitat)) {
+    if (!types.includes('Freshwater')) types.push('Freshwater');
+    if (!types.includes('Marine')) types.push('Marine');
+  }
+  if (types.length) return ['Freshwater','Marine','Brackish'].filter(type => types.includes(type));
+  if (['freshwater_fish','freshwater_invertebrate','crayfish'].includes(row.category)) return ['Freshwater'];
+  if (row.category === 'brackish_fish') return ['Brackish'];
+  if (row.category === 'marine_fish') return ['Marine'];
+  if (row.category === 'brackish_marine_fish') return ['Brackish','Marine'];
+  const groupHabitat = String(group?.habitat || '').toLowerCase();
+  if (groupHabitat === 'freshwater') return ['Freshwater'];
+  if (groupHabitat === 'marine') return ['Marine'];
+  return [];
+};
+const unclassifiedWater = entries.filter(row => waterTypes(row).length === 0);
+const counts = {};
+for (const row of entries) {
+  const key = row.catalogue_status || '(blank)';
+  counts[key] = (counts[key] || 0) + 1;
+}
+
+console.log(JSON.stringify({
+  result: 'PASS',
+  source: { CatalogueEntry: entries.length, FishProfile: profiles.length, FishGroup: groups.length, CatalogueSourceBatch: batches.length },
+  reconciliation: {
+    importedRecords: imported.length,
+    CatalogueEntry: audit.catalogueEntries.counts,
+    FishProfile: audit.legacyFishProfiles.counts,
+  },
+  sourceChecks: {
+    duplicateCatalogueEntryIds: entries.length - ids.size,
+    duplicateFishProfileIds: profiles.length - profileIds.size,
+    linkedFishProfiles: linked.length,
+    explicitDuplicateReferences: duplicateRefs.length,
+    scientificNameDuplicateGroups: duplicateClusters('scientific_name'),
+    commonNameDuplicateGroups: duplicateClusters('display_name'),
+    placeholderScientificNames: unknownScientific.length,
+    entriesWithDirectImageMetadata: directImageRows.length,
+    entriesWithUnclassifiedWaterType: unclassifiedWater.length,
+    statusCounts: counts,
+  },
+}, null, 2));

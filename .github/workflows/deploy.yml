@@ -30,6 +30,8 @@ jobs:
         run: npm install --no-audit --no-fund
       - name: Validate catalogue verifier syntax
         run: node --check scripts/verify-catalogue-inventory.mjs
+      - name: Verify Base44 source reconciliation and migration safeguards
+        run: node scripts/verify-base44-import.mjs
       - name: Build preview
         run: |
           npm run build
