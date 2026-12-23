@@ -515,8 +515,13 @@ if (siteUrl) {
       await desktopPage.locator('.tank-create-panel .tank-form input').fill('Desktop layout review');
       await desktopPage.locator('.tank-create-panel .tank-form button').click();
       await desktopPage.locator('.tank-card').first().waitFor({state:'visible',timeout:15000});
-      await desktopPage.locator('.tank-card button.text-button').filter({hasText:'Open tank workspace'}).click();
-      await desktopPage.locator('.tank-workspace').waitFor({state:'visible',timeout:15000});
+      // Creating a tank opens its workspace automatically. Only click the open
+      // control when the workspace is not already visible.
+      const desktopWorkspace = desktopPage.locator('.tank-workspace').first();
+      if (!(await desktopWorkspace.isVisible().catch(() => false))) {
+        await desktopPage.locator('.tank-card button.text-button').filter({hasText:'Open tank workspace'}).click();
+      }
+      await desktopWorkspace.waitFor({state:'visible',timeout:15000});
       const dashboardToggles=desktopPage.locator('button.tank-dashboard-toggle');
       for(let i=0;i<await dashboardToggles.count();i++) await dashboardToggles.nth(i).click();
       await desktopPage.waitForTimeout(250);
