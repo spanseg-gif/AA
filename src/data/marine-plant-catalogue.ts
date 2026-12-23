@@ -116,7 +116,6 @@ export const MARINE_PLANT_BATCH_18: PlantCatalogueRecord[] = [
     southAfricaRegulatoryReview: 'Pending — verify current South African import, possession, trade and biosecurity requirements before any availability guidance.',
     batch: 18,
     status: 'Research preview — not yet a completed care profile'
-  }
   },
   {
     id: 'ulva-lactuca',
