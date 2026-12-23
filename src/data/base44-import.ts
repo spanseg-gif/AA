@@ -507,7 +507,7 @@ function makeCanonical(row: Row, legacy?: Row, commonNameOverride?: string): Can
   const imageLicense = String(imageCandidate?.imageLicense || row.image_license || legacy?.image_license || '') || undefined;
   return {
     id: `base44-${row.id}`,
-    kind: category.mainCategory === 'Aquatic plants' ? 'plant' : 'imported-entry',
+    kind: row.category === 'aquatic_plant' ? 'plant' : 'imported-entry',
     domain: 'Organisms',
     categoryId: category.categoryId,
     mainCategory: category.mainCategory,
@@ -525,8 +525,8 @@ function makeCanonical(row: Row, legacy?: Row, commonNameOverride?: string): Can
     imageCredit,
     imageLicense,
     status: row.catalogue_status === 'excluded' ? 'legal-review' : 'research-preview',
-    sourceRecord: category.mainCategory === 'Aquatic plants'
-      ? { ...toPlantRecord(row, legacy), base44SourceData: { catalogueEntry: row, legacyFishProfile: legacy || undefined } }
+    sourceRecord: row.category === 'aquatic_plant'
+      ? { ...toPlantRecord(row, legacy), base44SourceData: { catalogueEntry: row, legacyFishProfile: legacy || undefined }, base44SourceRecords: [row], legacyFishProfile: legacy || undefined }
       : sourceRecord,
   };
 }
@@ -558,6 +558,8 @@ function makeLegacyOnly(legacy: Row): CanonicalLike {
     result.sourceRecord = {
       ...toPlantRecord(row, legacy),
       base44SourceData: { catalogueEntry: undefined, legacyFishProfile: legacy },
+      base44SourceRecords: [],
+      legacyFishProfile: legacy,
     };
   }
   return result;
@@ -747,6 +749,9 @@ export function buildBase44ReconciliationAudit(existingRecords: CanonicalLike[],
       }
     }
     const sourceRecord = record.sourceRecord && typeof record.sourceRecord === 'object' ? record.sourceRecord as Row : {};
+    const base44SourceData = sourceRecord.base44SourceData && typeof sourceRecord.base44SourceData === 'object' ? sourceRecord.base44SourceData as Row : {};
+    if (base44SourceData.catalogueEntry?.id) mergedEntryTargets.set(String(base44SourceData.catalogueEntry.id), record.id);
+    if (base44SourceData.legacyFishProfile?.id) mergedLegacyTargets.set(String(base44SourceData.legacyFishProfile.id), record.id);
     for (const source of Array.isArray(sourceRecord.base44SourceRecords) ? sourceRecord.base44SourceRecords as Row[] : []) {
       if (source.id) mergedEntryTargets.set(String(source.id), record.id);
     }
@@ -810,6 +815,7 @@ export function buildBase44ReconciliationAudit(existingRecords: CanonicalLike[],
       sourceCount: entries.length,
       counts: catalogueEntryCounts,
       accountedFor: catalogueEntryCounts.unaccounted === 0 && entries.length === catalogueEntries.length,
+      complete: catalogueEntryCounts.unaccounted === 0 && entries.length === catalogueEntries.length,
       fullyResolved: catalogueEntryCounts.unaccounted === 0 && catalogueEntryCounts.sourceOnlyReview === 0,
       records: catalogueEntries,
     },
@@ -817,6 +823,7 @@ export function buildBase44ReconciliationAudit(existingRecords: CanonicalLike[],
       sourceCount: legacyProfiles.length,
       counts: legacyProfileCounts,
       accountedFor: legacyProfileCounts.unaccounted === 0 && legacyProfiles.length === legacyFishProfiles.length,
+      complete: legacyProfileCounts.unaccounted === 0 && legacyProfiles.length === legacyFishProfiles.length,
       fullyResolved: legacyProfileCounts.unaccounted === 0,
       records: legacyFishProfiles,
     },
