@@ -10,6 +10,14 @@ const readJson = relative => JSON.parse(fs.readFileSync(path.join(root, relative
 const sourceExport = readJson('src/data/base44-source-export.json');
 const researchImageCandidates = readJson('src/data/research-image-candidates.json');
 
+const taxonomySource = fs.readFileSync(path.join(root, 'src/domain/taxonomy.ts'), 'utf8');
+const taxonomyCompiled = ts.transpile(taxonomySource, {
+  module: ts.ModuleKind.CommonJS,
+  target: ts.ScriptTarget.ES2022,
+});
+const taxonomySandbox = { exports: {} };
+vm.runInNewContext(taxonomyCompiled, taxonomySandbox, { filename: 'taxonomy.cjs' });
+
 const importerSource = fs.readFileSync(path.join(root, 'src/data/base44-import.ts'), 'utf8');
 const compiled = ts.transpile(importerSource, {
   module: ts.ModuleKind.CommonJS,
@@ -21,6 +29,7 @@ const sandbox = {
   require(specifier) {
     if (specifier.endsWith('base44-source-export.json')) return sourceExport;
     if (specifier.endsWith('research-image-candidates.json')) return researchImageCandidates;
+    if (specifier.endsWith('/domain/taxonomy')) return taxonomySandbox.exports;
     throw new Error('Unexpected importer dependency: ' + specifier);
   },
 };
