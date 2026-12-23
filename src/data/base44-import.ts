@@ -43,7 +43,6 @@ export const BASE44_SOURCE_ONLY_REVIEW_REASONS: Record<string, string> = {
   '6b229eaae1f555314a562a0c': 'Tropheus supplier group combines multiple forms and possible species; no single taxon.',
   '6b229eaae1f555314a5629f9': 'Angelfish supplier group combines multiple Pterophyllum species and strains.',
   '6b229e6db036b8ede7aa59ce': 'Discus supplier group combines multiple strains and potentially different species.',
-  '6b229ef6a0323e013649c593': 'Brushmouth is crosswalked only to a genus-level Ancistrus sp. placeholder; exact species and supplier identity remain unconfirmed.',
   '6b229ef6a0323e013649c58a': 'The explicit Spotted Borneo Sucker fragment is crosswalked to Gastromyzon punctulatus; the separate generic Borneo Hillstream label remains ambiguous.',
   '6b229ef6a0323e013649c57f': 'Unresolved Corydoras supplier group; not a separate species and must not reappear as a catalogue item.',
   '6b229ef6a0323e013649c574': 'Pencilfish supplier group does not identify a single species.',
