@@ -14,7 +14,7 @@ Rule: retain the original Base44 IDs and provenance; map only identities support
 | `6b229f637a3bf58651461bad` | Assorted and shortbody red rainbowfish | Retain as supplier forms; species identity not established by this OCR label. Do not create species from colour/body-form wording. | Held for source-image identification |
 | `6b229f637a3bf58651461bac` | Halfbeaks and Cuvier's Bichir (including albino) | Halfbeak remains a group label; Cuvier's bichir is a recognisable species-level common name but supplier text does not securely establish the exact taxon/variant. Albino is a morph, not a species. | Partial; taxon review required |
 | `6b229f637a3bf58651461ba4` | Licorice Gouramis — Parosphromenus group, including parvulus | Preserve genus-level grouping. The source includes damaged species epithets; do not infer species from OCR fragments or make one species record for the entire genus. | Held for source-image identification |
-| `6b229f637a3bf58651461ba2` | Wild Betta — dimidiata, foerschi, macrostoma, rubra, rutilans and uberis | Match existing research candidates: `betta-dimidiata`, `betta-foerschi`, `betta-macrostoma`, `betta-rubra`, `betta-rutilans`, `betta-uberis`. Keep as six taxa, not one group record. | Matched to existing research candidates; profile completion remains separate |
+| `6b229f637a3bf58651461ba2` | Wild Betta — dimidiata, foerschi, macrostoma, rubra, rutilans and uberis | Five existing candidates matched: `betta-dimidiata`, `betta-foerschi`, `betta-rubra`, `betta-rutilans`, `betta-uberis`. Added missing `betta-macrostoma` in research Batch 55 from the explicit supplier label. Keep as six taxa, not one group record. | Six identities now allocated as research candidates; profile completion remains separate |
 | `6b229f637a3bf58651461bb5` | Koi — Butterfly, Sanke and Showa size grades | Allocate to the existing common carp/koi taxon record; Butterfly, Sanke and Showa are varieties/pattern forms, and size bands are listing attributes. | Merge to existing taxon; no duplicate species |
 | `6b229f637a3bf58651461bb0` | Cherry, Black Coco, Blue Pearl, Blue Rili, Chocolate, Yellow Fire, Orange Sunkist, Red and Sakura shrimp forms | Cherry/Sakura/Yellow Fire/Orange Sunkist/Red forms are trade colour lines, not separate species by name alone. Black Coco, Blue Pearl and Blue Rili require identity evidence; retain unresolved trade labels and do not force them into one Neocaridina species. | Partial; variant identities held |
 | `6b229eaae1f555314a562a0c` | Tropheus supplier variety group | Preserve the named forms as Tropheus locality/colour trade labels where supported. The trailing “Venustus” fragment is not assigned to Tropheus; keep it separate for review. | Partial; no new species inferred |
@@ -35,3 +35,13 @@ Rule: retain the original Base44 IDs and provenance; map only identities support
 - The aquarium-only scope is applied: the mudskipper fragment is not restored as an aquarium organism.
 - The remaining OCR-damaged and ambiguous labels are preserved for follow-up instead of being silently discarded or assigned invented species.
 - This register is a reconciliation aid, not a claim that all associated care profiles, images, licences or South African regulatory checks are complete.
+
+
+## Repair batch 55 — recovered identities (23 December 2026)
+
+Two genuine missing aquarium fish identities have now been added to `src/data/catalogue-research.ts` and flow into the canonical catalogue read model:
+
+- `betta-macrostoma` — Brunei beauty betta, explicitly named in Base44 source entry `6b229f637a3bf58651461ba2`. Seriously Fish supports the species identity and specialist husbandry; it remains a research candidate, with conservation, export and South African import checks outstanding.
+- `polypterus-senegalus` — Senegal bichir / Cuvier’s bichir, explicitly named in Base44 source entry `6b229f637a3bf58651461bac`. The supplier’s albino listing is recorded as a morph, not a second species. It remains a research candidate, with South African legal/provenance checks outstanding.
+
+The other mixed supplier groups remain partial or held where the OCR does not establish distinct species. No colour form, sex/pair listing or size grade was converted into a separate species. This batch does not mark all 18 source rows fully resolved.
