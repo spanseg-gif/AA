@@ -160,6 +160,7 @@ jobs:
           path: |
             /tmp/aa-verification-report.json
             /tmp/aa-mobile-home.png
+            /tmp/aa-desktop-my-aquarium.png
           if-no-files-found: warn
           retention-days: 90
 
