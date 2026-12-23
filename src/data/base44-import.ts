@@ -29,6 +29,10 @@ const entries = sourceExport.CatalogueEntry as Row[];
 const legacyProfiles = sourceExport.FishProfile as Row[];
 const sourceGroups = sourceExport.FishGroup as Row[];
 
+// One mixed supplier OCR fragment is retained in the source archive for review,
+// but it is not a single identifiable organism and must not become a public item.
+export const BASE44_SOURCE_ONLY_REVIEW_IDS = ['6b229f637a3bf58651461bab'] as const;
+
 export const BASE44_IMPORT_COUNTS = {
   CatalogueEntry: entries.length,
   FishProfile: legacyProfiles.length,
@@ -68,9 +72,13 @@ function getWaterTypes(row: Row, legacy?: Row): string[] {
 
   if (types.length) return ['Freshwater', 'Marine', 'Brackish'].filter(type => types.includes(type));
 
-  // Explicit source classifications for freshwater-only organism groups.
-  // These are source taxonomy labels, not guesses from a display-name string.
-  if (row.category === 'freshwater_invertebrate' || row.category === 'crayfish') return ['Freshwater'];
+  // Explicit source water-type classifications are used only as a fallback when
+  // the habitat text is silent. They map into GitHub's water-type navigation;
+  // Base44's category labels are never copied into the app's navigation.
+  if (row.category === 'freshwater_fish' || row.category === 'freshwater_invertebrate' || row.category === 'crayfish') return ['Freshwater'];
+  if (row.category === 'brackish_fish') return ['Brackish'];
+  if (row.category === 'marine_fish') return ['Marine'];
+  if (row.category === 'brackish_marine_fish') return ['Brackish', 'Marine'];
 
   // FishGroup habitat is source habitat metadata, not a navigation category.
   const groupHabitat = String(group?.habitat || '').toLowerCase();
@@ -286,9 +294,31 @@ function mergeProfile(current: Row | undefined, row: Row, legacy?: Row): Row {
 }
 
 function notesFrom(row: Row): string[] {
+  const labelled = (label: string, value: unknown): string[] => {
+    if (value === undefined || value === null || value === '') return [];
+    if (Array.isArray(value)) return value.map(item =>
+      `${label}: ${typeof item === 'string' ? item : JSON.stringify(item)}`
+    );
+    return [`${label}: ${typeof value === 'string' ? value : JSON.stringify(value)}`];
+  };
   return unique([
     row.taxonomy_notes, row.identification_notes, row.natural_habitat,
     row.evidence_notes, row.admin_notes, row.research_summary,
+    ...labelled('Taxonomy confidence', row.taxonomy_confidence),
+    ...labelled('Care difficulty', row.difficulty),
+    ...labelled('Difficulty notes', row.difficulty_explanation),
+    ...labelled('Temperament', row.temperament),
+    ...labelled('Social behaviour', row.social_behaviour),
+    ...labelled('Activity zone', row.activity_zone),
+    ...labelled('Distinguishing features', row.distinguishing_features),
+    ...labelled('Similar species', row.similar_species),
+    ...labelled('Varieties and forms', row.varieties),
+    ...labelled('Feeding frequency', row.feeding_frequency),
+    ...labelled('Feeding notes', row.feeding_notes),
+    ...labelled('Breeding difficulty', row.breeding_difficulty),
+    ...labelled('Sourcing notes', row.sourcing_notes),
+    ...labelled('Image research notes', row.image_research_notes),
+    ...labelled('Conflicting evidence', row.conflicting_evidence),
     ...(Array.isArray(row.research_gaps) ? row.research_gaps : []),
     ...(Array.isArray(row.source_records) ? row.source_records.map((source: Row) => source.title ? `${source.title}: ${source.evidence_scope || source.notes || ''}` : '') : []),
   ]);
@@ -413,6 +443,10 @@ export function buildBase44ImportedRecords(existingRecords: CanonicalLike[]): Ca
   // combinations resolve to it so the same taxon is not imported twice.
   const scientificAliasTargets: Record<string, string> = {
     'neripteron auriculata': 'neripteron auriculatum',
+    'sturisoma panamense': 'sturisomatichthys panamensis',
+    'pethia titteya': 'puntius titteya',
+    'taxiphyllum barbieri commonly sold under this name verify': 'taxiphyllum barbieri',
+    'vesicularia montagnei commonly sold under this name verify': 'vesicularia montagnei',
   };
   // This legacy source row is a collection-level Rabbit Snail label, not a
   // separate taxon. Preserve it as provenance on the canonical Tylomelania group.
@@ -462,9 +496,11 @@ export function buildBase44ImportedRecords(existingRecords: CanonicalLike[]): Ca
     };
   };
 
+  const profileById = new Map<string, Row>();
   const profileByScientific = new Map<string, Row>();
   const profileByName = new Map<string, Row>();
   legacyProfiles.forEach(profile => {
+    if (profile.id) profileById.set(String(profile.id), profile);
     const sci = normalise(profile.scientific_name);
     if (sci) profileByScientific.set(sci, profile);
     const name = normalise(profile.display_name);
@@ -474,12 +510,15 @@ export function buildBase44ImportedRecords(existingRecords: CanonicalLike[]): Ca
   // This source row is an unresolved mixed fish fragment (including mudskipper),
   // not a single identifiable aquarium species. Keep it in the raw source archive,
   // but never expose it as a catalogue organism.
-  const nonSpeciesSourceIds = new Set(['6b229f637a3bf58651461bab']);
+  const nonSpeciesSourceIds = new Set<string>(BASE44_SOURCE_ONLY_REVIEW_IDS);
 
   for (const row of entries) {
     if (nonSpeciesSourceIds.has(String(row.id || ''))) continue;
     const sci = normalise(row.scientific_name);
-    const legacy = (sci && profileByScientific.get(sci)) || profileByName.get(normalise(row.display_name));
+    const linkedLegacy = row.linked_fish_profile_id ? profileById.get(String(row.linked_fish_profile_id)) : undefined;
+    const linkedScientific = normalise(linkedLegacy?.scientific_name);
+    const linkedIdentityMatches = !sci || !linkedScientific || sci === linkedScientific || scientificAliasTargets[sci] === linkedScientific;
+    const legacy = (linkedLegacy && linkedIdentityMatches) || (sci && profileByScientific.get(sci)) || profileByName.get(normalise(row.display_name));
     if (legacy) profileUsed.add(String(legacy.id));
     // Excluded rows still need reconciliation against an existing canonical record.
     // If a match exists, attach the source evidence and exclusion rationale there;
@@ -509,4 +548,99 @@ export function buildBase44ImportedRecords(existingRecords: CanonicalLike[]): Ca
   }
 
   return imported;
+}
+
+
+/**
+ * Explicitly accounts for every source row in the 655-entry Base44 export and
+ * every linked legacy FishProfile. This is an internal reconciliation register,
+ * not public catalogue navigation or a claim that care profiles are complete.
+ */
+export function buildBase44ReconciliationAudit(existingRecords: CanonicalLike[], importedRecords: CanonicalLike[]) {
+  const mergedEntryTargets = new Map<string, string>();
+  const mergedLegacyTargets = new Map<string, string>();
+  const allRecords = [...existingRecords, ...importedRecords];
+
+  for (const record of allRecords) {
+    const additional = Array.isArray(record.additionalSources) ? record.additionalSources as Row[] : [];
+    for (const source of additional) {
+      if (source.source === 'Base44 CatalogueEntry' && source.record?.id) {
+        mergedEntryTargets.set(String(source.record.id), record.id);
+      }
+      if (source.legacyFishProfile?.id) {
+        mergedLegacyTargets.set(String(source.legacyFishProfile.id), record.id);
+      }
+    }
+    const sourceRecord = record.sourceRecord && typeof record.sourceRecord === 'object' ? record.sourceRecord as Row : {};
+    for (const source of Array.isArray(sourceRecord.base44SourceRecords) ? sourceRecord.base44SourceRecords as Row[] : []) {
+      if (source.id) mergedEntryTargets.set(String(source.id), record.id);
+    }
+    if (sourceRecord.legacyFishProfile?.id) {
+      mergedLegacyTargets.set(String(sourceRecord.legacyFishProfile.id), record.id);
+    }
+  }
+
+  const addedEntryTargets = new Map<string, string>();
+  const addedLegacyTargets = new Map<string, string>();
+  for (const record of importedRecords) {
+    if (record.id.startsWith('base44-legacy-')) {
+      addedLegacyTargets.set(record.id.slice('base44-legacy-'.length), record.id);
+    } else if (record.id.startsWith('base44-')) {
+      addedEntryTargets.set(record.id.slice('base44-'.length), record.id);
+    }
+  }
+
+  const sourceOnly = new Set<string>(BASE44_SOURCE_ONLY_REVIEW_IDS);
+  const catalogueEntries = entries.map(row => {
+    const id = String(row.id || '');
+    const addedTarget = addedEntryTargets.get(id);
+    const mergedTarget = mergedEntryTargets.get(id);
+    const disposition = addedTarget ? 'added' : mergedTarget ? 'merged' : sourceOnly.has(id) ? 'source-only-review' : 'unaccounted';
+    return {
+      sourceId: id,
+      commonName: String(row.display_name || ''),
+      scientificName: String(row.scientific_name || ''),
+      entryType: String(row.entry_type || ''),
+      sourceStatus: String(row.catalogue_status || ''),
+      duplicateOfId: String(row.duplicate_of_id || ''),
+      disposition,
+      targetRecordId: addedTarget || mergedTarget || '',
+    };
+  });
+  const legacyFishProfiles = legacyProfiles.map(profile => {
+    const id = String(profile.id || '');
+    const addedTarget = addedLegacyTargets.get(id);
+    const mergedTarget = mergedLegacyTargets.get(id);
+    const disposition = addedTarget ? 'added' : mergedTarget ? 'merged' : 'unaccounted';
+    return {
+      sourceId: id,
+      commonName: String(profile.display_name || ''),
+      scientificName: String(profile.scientific_name || ''),
+      groupSlug: String(profile.group_slug || ''),
+      disposition,
+      targetRecordId: addedTarget || mergedTarget || '',
+    };
+  });
+  const summarize = (items: { disposition: string }[]) => ({
+    added: items.filter(item => item.disposition === 'added').length,
+    merged: items.filter(item => item.disposition === 'merged').length,
+    sourceOnlyReview: items.filter(item => item.disposition === 'source-only-review').length,
+    unaccounted: items.filter(item => item.disposition === 'unaccounted').length,
+  });
+  const catalogueEntryCounts = summarize(catalogueEntries);
+  const legacyProfileCounts = summarize(legacyFishProfiles);
+  return {
+    catalogueEntries: {
+      sourceCount: entries.length,
+      counts: catalogueEntryCounts,
+      complete: catalogueEntryCounts.unaccounted === 0 && entries.length === catalogueEntries.length,
+      records: catalogueEntries,
+    },
+    legacyFishProfiles: {
+      sourceCount: legacyProfiles.length,
+      counts: legacyProfileCounts,
+      complete: legacyProfileCounts.unaccounted === 0 && legacyProfiles.length === legacyFishProfiles.length,
+      records: legacyFishProfiles,
+    },
+  };
 }
