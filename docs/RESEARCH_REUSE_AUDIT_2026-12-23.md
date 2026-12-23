@@ -15,8 +15,8 @@ The current plant source file contains **340 plant records across 17 batches**:
 - Of the 300 generated records, **200 (batches 3–12)** contain item-specific research text and/or evidence beyond the generic research placeholder.
 - **100 records (batches 13–17)** currently have generic research-preview summaries and Kew POWO starting-point links only. These are candidate identities, not completed husbandry research.
 - **220/340** plant records currently have no image URL in the plant source record.
-- **284/340** have a South African regulatory field containing a pending / verify / hold instruction.
-- **56/340** contain pond, wetland, marginal, emergent or paludarium wording in summary, placement or growth-form fields. This is a screening flag only; each record needs a species-specific aquarium-suitability decision.
+- **336/340** have a South African regulatory field containing a pending / verify / hold instruction.
+- **61/340** contain pond, wetland, marginal, emergent or paludarium wording in summary, placement or growth-form fields. This is a screening flag only; each record needs a species-specific aquarium-suitability decision.
 
 The 340 count is confirmed by the source structure: 40 literal records in batches 1–2 plus 300 `makePlant(...)` records in batches 3–17 (20 per batch).
 
