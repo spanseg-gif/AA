@@ -210,38 +210,42 @@ function formatRange(min: unknown, max: unknown, unit = ''): string {
 }
 
 function profileFrom(row: Row, legacy?: Row) {
-  const source = legacy || row;
+  // A linked FishProfile is not guaranteed to be more complete than its
+  // CatalogueEntry. Resolve every field independently so a blank legacy
+  // value never hides useful information from the primary source row.
+  const preferred = (key: string) => legacy?.[key] ?? row[key];
+  const preferredText = (key: string) => legacy?.[key] || row[key] || '';
   const tankParts = [
-    source.minimum_tank_litres != null ? `Minimum volume: ${source.minimum_tank_litres} L.` : '',
-    source.minimum_tank_length_cm != null ? `Minimum tank length: ${source.minimum_tank_length_cm} cm.` : '',
-    source.minimum_group_size != null ? `Minimum group size: ${source.minimum_group_size}.` : '',
+    preferred('minimum_tank_litres') != null ? `Minimum volume: ${preferred('minimum_tank_litres')} L.` : '',
+    preferred('minimum_tank_length_cm') != null ? `Minimum tank length: ${preferred('minimum_tank_length_cm')} cm.` : '',
+    preferred('minimum_group_size') != null ? `Minimum group size: ${preferred('minimum_group_size')}.` : '',
   ].filter(Boolean);
   const waterParts = [
-    formatRange(source.ph_min, source.ph_max, ' pH'),
-    formatRange(source.gh_min, source.gh_max, ' dGH'),
-    formatRange(source.kh_min, source.kh_max, ' dKH'),
-    formatRange(source.tds_min, source.tds_max, ' ppm TDS'),
-    formatRange(source.salinity_min, source.salinity_max, ' salinity'),
+    formatRange(preferred('ph_min'), preferred('ph_max'), ' pH'),
+    formatRange(preferred('gh_min'), preferred('gh_max'), ' dGH'),
+    formatRange(preferred('kh_min'), preferred('kh_max'), ' dKH'),
+    formatRange(preferred('tds_min'), preferred('tds_max'), ' ppm TDS'),
+    formatRange(preferred('salinity_min'), preferred('salinity_max'), ' salinity'),
   ].filter(Boolean);
-  const reproduction = source.breeding || row.breeding || '';
+  const reproduction = preferredText('breeding');
   return {
-    identification: source.identification_notes || row.identification_notes || '',
-    origin: source.origin || row.origin || '',
-    habitat: source.natural_habitat || row.natural_habitat || '',
+    identification: preferredText('identification_notes'),
+    origin: preferredText('origin'),
+    habitat: preferredText('natural_habitat'),
     aquariumRequirements: tankParts.join(' ') || '',
     waterParameters: waterParts.join('; '),
-    temperature: formatRange(source.temperature_min_c, source.temperature_max_c, ' °C'),
-    feeding: source.diet || row.diet || '',
-    suitableTankmates: source.compatibility || row.compatibility || '',
+    temperature: formatRange(preferred('temperature_min_c'), preferred('temperature_max_c'), ' °C'),
+    feeding: preferredText('diet'),
+    suitableTankmates: preferredText('compatibility'),
     incompatibleSpecies: '',
     communitySuitability: undefined,
-    commonProblems: source.health_notes || row.health_notes || '',
+    commonProblems: preferredText('health_notes'),
     reproduction: {
       breedingConditions: reproduction,
       eggsOrYoung: 'Eggs or young: not separately recorded in the source profile.',
       parentalCare: 'Parental care: not separately recorded in the source profile.',
     },
-    southAfricaStatus: source.south_africa_legal_notes || source.conservation_notes || row.south_africa_legal_notes || 'South African legal status has not been assessed in this source record.',
+    southAfricaStatus: legacy?.south_africa_legal_notes || legacy?.conservation_notes || row.south_africa_legal_notes || 'South African legal status has not been assessed in this source record.',
     researchStatus: `Source status retained: catalogue=${row.catalogue_status || 'legacy profile'}, profile=${legacy?.profile_status || 'draft'}, research=${legacy?.research_status || row.research_status || 'not assessed'}. This is not an approved care profile.`,
   };
 }
