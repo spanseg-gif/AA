@@ -130,3 +130,15 @@ Two additional CC0 field photographs (Crinum campanulatum and Berula repanda) ha
 ## Addendum — 20 December 2026 plant image batch 4 (Batch 60)
 
 Five additional existing plant records now have species-matched Commons image URLs with creator attribution and reuse terms recorded: Giant Salvinia, Feathered Mosquito Fern, Water Hyacinth, European Frogbit and Purple-fringed Riccia. The two invasive-risk species remain under their existing legal/biosecurity holds; these images are identification references only. No image was substituted for the five still-unresolved Batch 3 native/wetland taxa. This is image coverage only, not completed care profiles, aquarium suitability or South African legal clearance. The source record is `research/catalogue/plant-image-verification-batch-60.md`. The live Plants directory has not yet been verified for this commit.
+
+
+## Addendum — 23 December 2026 marine plant catalogue repair
+
+- Added marine macroalgae batch 18 in `src/data/marine-plant-catalogue.ts`: Spaghetti Algae (`Chaetomorpha sp.`), Red Gracilaria (`Gracilaria parvispora`), Cactus Algae (`Halimeda opuntia`) and Sea Lettuce (`Ulva lactuca`).
+- Four entries have source-linked image URLs, creator credits and reuse terms recorded. The Chaetomorpha image is explicitly genus-level; it is not presented as proof of a particular species.
+- Updated the canonical catalogue aggregator so Marine-only plants route to `plants-algae` / “Marine plants and algae”, Brackish-only plants route to “Suitable plants”, and Freshwater plants remain under “Aquatic plants”.
+- Replaced the hard-coded empty Marine plants page with catalogue-driven listing and detail rendering, including each record’s image, attribution, care notes and South African review status.
+- Preserved image review status in canonical records so the inventory can distinguish assigned images from records whose status metadata is missing.
+- Seagrasses remain unpopulated; no species has been added until aquarium suitability and a suitable species-matched live image are supported.
+- Source-level expected plant inventory after this batch: 338 in-scope plant records, 111 with assigned images. This is an estimate derived from the last completed source inventory (334 / 107) plus four new marine records; it is not a verified live count.
+- Status: **Implemented not yet verified**. Run #962 (commit `9559ed4`) built and deployed successfully, but its live verification was still running at the last check. Latest marine repair commit: `cca1a9b4d534a4722f41a0327f86d111744f7519`; its deployment workflow is queued. Do not treat the new Marine page as live-verified until that run completes and the published page is checked.
