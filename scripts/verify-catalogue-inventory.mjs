@@ -18,6 +18,39 @@ const warnings = [];
 // the decision here so the verifier distinguishes an approved scope correction
 // from accidental loss. Do not add entries without identity and husbandry evidence.
 const approvedCatalogueExclusions = {
+  // Research-only marine snail candidates remain outside the stocking catalogue
+  // until species-level aquarium suitability and husbandry are established.
+  'za-marine-diloma-tabularis': {
+    category: 'snails',
+    commonName: 'Tabular top shell',
+    scientificName: 'Diloma tabularis',
+    reason: 'South African intertidal grazer; stored research explicitly says aquarium suitability and reef safety are not established. Retain as a research hold, not stocking advice.',
+    evidence: 'src/data/catalogue-research.ts, batch 14; https://www.marineaquariumsa.com/threads/south-african-local-marine-snails.58980/; https://mpaforum.org.za/wp-content/uploads/2016/08/Hluleka-MPA-Lesiak-1987.pdf',
+    decisionDate: '2026-12-23',
+  },
+  'za-marine-nassarius-arcularius-plicatus': {
+    category: 'snails',
+    commonName: 'Forum-listed Nassarius arcularius plicatus',
+    scientificName: 'Nassarius arcularius plicatus',
+    reason: 'Stored research says ecology, accepted name and aquarium suitability remain unresolved; retain as a research hold, not stocking advice.',
+    evidence: 'src/data/catalogue-research.ts, batch 14; https://www.ciesm.org/atlas_preview/Nassariusarculariapli.html; https://www.marinespecies.org/aphia.php?p=taxlist&tName=Nassarius+arcularius+plicatus',
+    decisionDate: '2026-12-23',
+  },
+  'aponogeton-distachyos': { category: 'plants', commonName: 'Waterblommetjie', scientificName: 'Aponogeton distachyos', reason: 'Stored research documents pond and seasonal aquatic growth, without established permanent submerged aquarium culture.', evidence: 'src/data/plant-catalogue.ts, existing plant research record and placement notes.', decisionDate: '2026-12-23' },
+  'berula-repanda': { category: 'plants', commonName: 'Brookweed', scientificName: 'Berula repanda', reason: 'Stored research does not establish permanent submerged aquarium culture; retained as a pond/wetland-margin research hold.', evidence: 'src/data/plant-catalogue.ts, existing plant research record and growth-form notes.', decisionDate: '2026-12-23' },
+  'bolboschoenus-maritimus': { category: 'plants', commonName: 'Sea Club-rush', scientificName: 'Bolboschoenus maritimus', reason: 'Emergent wetland-margin sedge; permanent submerged aquarium suitability is not established.', evidence: 'src/data/plant-catalogue.ts, existing plant research record and growth-form notes.', decisionDate: '2026-12-23' },
+  'crinum-campanulatum': { category: 'plants', commonName: 'Swamp Crinum', scientificName: 'Crinum campanulatum', reason: 'Stored research places this as a wetland/marginal plant without established permanent submerged aquarium culture.', evidence: 'src/data/plant-catalogue.ts, existing plant research record and growth-form notes.', decisionDate: '2026-12-23' },
+  'cyperus-papyrus': { category: 'plants', commonName: 'Papyrus', scientificName: 'Cyperus papyrus', reason: 'Large emergent wetland plant; permanent submerged aquarium suitability is not established.', evidence: 'src/data/plant-catalogue.ts, existing plant research record and growth-form notes.', decisionDate: '2026-12-23' },
+  'cyperus-prolifer': { category: 'plants', commonName: 'Dwarf Papyrus', scientificName: 'Cyperus prolifer', reason: 'Emergent wetland-margin plant; permanent submerged aquarium suitability is not established.', evidence: 'src/data/plant-catalogue.ts, existing plant research record and growth-form notes.', decisionDate: '2026-12-23' },
+  'elegia-capensis': { category: 'plants', commonName: 'Cape Restio', scientificName: 'Elegia capensis', reason: 'Terrestrial/wetland-margin restio, not established as a permanently submerged aquarium plant.', evidence: 'src/data/plant-catalogue.ts, existing plant research record and growth-form notes.', decisionDate: '2026-12-23' },
+  'gunnera-perpensa': { category: 'plants', commonName: 'River Pumpkin', scientificName: 'Gunnera perpensa', reason: 'Wetland-margin plant without established permanent submerged aquarium culture.', evidence: 'src/data/plant-catalogue.ts, existing plant research record and growth-form notes.', decisionDate: '2026-12-23' },
+  'limosella-longiflora': { category: 'plants', commonName: 'Long-flowered Mudwort', scientificName: 'Limosella longiflora', reason: 'Wet mud and marginal growth form; permanent submerged aquarium suitability is not established.', evidence: 'src/data/plant-catalogue.ts, existing plant research record and growth-form notes.', decisionDate: '2026-12-23' },
+  'monochoria-africana': { category: 'plants', commonName: 'African Monochoria', scientificName: 'Monochoria africana', reason: 'Emergent/marginal aquatic growth; permanent submerged aquarium suitability is not established.', evidence: 'src/data/plant-catalogue.ts, existing plant research record and growth-form notes.', decisionDate: '2026-12-23' },
+  'nymphaea-nouchali-var-caerulea': { category: 'plants', commonName: 'Blue Water Lily', scientificName: 'Nymphaea nouchali var. caerulea', reason: 'Water-lily pond growth with floating leaves; not established as a suitable permanently submerged aquarium plant.', evidence: 'src/data/plant-catalogue.ts, existing plant research record and growth-form notes.', decisionDate: '2026-12-23' },
+  'pauridia-aquatica': { category: 'plants', commonName: 'Water Pauridia', scientificName: 'Pauridia aquatica', reason: 'Wetland/marginal growth form; permanent submerged aquarium suitability is not established.', evidence: 'src/data/plant-catalogue.ts, existing plant research record and growth-form notes.', decisionDate: '2026-12-23' },
+  'phragmites-australis': { category: 'plants', commonName: 'Common Reed', scientificName: 'Phragmites australis', reason: 'Large emergent reed, not established for permanent submerged aquarium culture.', evidence: 'src/data/plant-catalogue.ts, existing plant research record and growth-form notes.', decisionDate: '2026-12-23' },
+  'samolus-valerandi': { category: 'plants', commonName: 'Brookweed', scientificName: 'Samolus valerandi', reason: 'Stored research indicates marginal/emergent growth; permanent submerged aquarium suitability is not established.', evidence: 'src/data/plant-catalogue.ts, existing plant research record and growth-form notes.', decisionDate: '2026-12-23' },
+  'typha-capensis': { category: 'plants', commonName: 'Cape Bulrush', scientificName: 'Typha capensis', reason: 'Large emergent wetland plant, not suitable for permanent submerged aquarium display.', evidence: 'src/data/plant-catalogue.ts, existing plant research record and growth-form notes.', decisionDate: '2026-12-23' },
   'periophthalmus-barbarus': {
     category: 'fish',
     commonName: 'Atlantic mudskipper',
