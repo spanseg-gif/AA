@@ -98,6 +98,8 @@ const invalidPlantSubcategories = imported.filter(record =>
 );
 assert.equal(invalidPlantSubcategories.length, 0,
   'Base44 plant subgroup labels must map into existing AA plant taxonomy.');
+assert.equal(imported.filter(record => record.categoryId === 'other-aquatic-life').length, 0,
+  'Unresolved non-organism supplier labels must not create an Other aquatic life navigation category.');
 
 const targetById = new Map(imported.map(record => [record.id, record]));
 const dispositions = new Map(audit.catalogueEntries.records.map(row => [row.sourceId, row]));
