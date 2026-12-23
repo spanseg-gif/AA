@@ -17,6 +17,17 @@ const taxonomyCompiled = ts.transpile(taxonomySource, {
 });
 const taxonomySandbox = { exports: {} };
 vm.runInNewContext(taxonomyCompiled, taxonomySandbox, { filename: 'taxonomy.cjs' });
+const waterTypeTaxonomy = taxonomySandbox.exports.WATER_TYPE_CATEGORIES;
+const canonicalFishSubcategories = new Set(Object.values(waterTypeTaxonomy).flatMap(categories =>
+  categories.filter(category => category.id === 'fish').flatMap(category => [
+    ...(category.subcategories || []),
+    ...Object.values(category.nestedSubcategories || {}).flat(),
+  ])
+));
+const canonicalPlantSubcategories = new Set(Object.values(waterTypeTaxonomy).flatMap(categories =>
+  categories.filter(category => ['plants', 'plants-algae'].includes(category.id))
+    .flatMap(category => category.subcategories || [])
+));
 
 const importerSource = fs.readFileSync(path.join(root, 'src/data/base44-import.ts'), 'utf8');
 const compiled = ts.transpile(importerSource, {
@@ -72,6 +83,21 @@ assert.equal(audit.catalogueEntries.counts.unaccounted, 0, 'Some CatalogueEntry 
 assert.equal(audit.legacyFishProfiles.counts.unaccounted, 0, 'Some FishProfile rows were not reconciled.');
 assert.equal(audit.catalogueEntries.complete, true, 'CatalogueEntry reconciliation is incomplete.');
 assert.equal(audit.legacyFishProfiles.complete, true, 'FishProfile reconciliation is incomplete.');
+assert.equal(audit.catalogueEntries.counts.sourceOnlyReview, importer.BASE44_SOURCE_ONLY_REVIEW_IDS.length,
+  'Every source-only review ID must have one explicit audit disposition.');
+assert.equal(audit.catalogueEntries.fullyResolved, false,
+  'Source-only review rows must keep the full reconciliation status open until resolved.');
+
+const invalidFishSubcategories = imported.filter(record =>
+  record.categoryId === 'fish' && !canonicalFishSubcategories.has(record.subcategory)
+);
+assert.equal(invalidFishSubcategories.length, 0,
+  'Base44 fish subgroup labels must not create new AA navigation categories.');
+const invalidPlantSubcategories = imported.filter(record =>
+  ['plants', 'plants-algae'].includes(record.categoryId) && !canonicalPlantSubcategories.has(record.subcategory)
+);
+assert.equal(invalidPlantSubcategories.length, 0,
+  'Base44 plant subgroup labels must map into existing AA plant taxonomy.');
 
 const targetById = new Map(imported.map(record => [record.id, record]));
 const dispositions = new Map(audit.catalogueEntries.records.map(row => [row.sourceId, row]));
@@ -143,7 +169,7 @@ const waterTypes = row => {
   const legacy = profileById.get(String(row.linked_fish_profile_id || ''));
   const group = groups.find(item => item.slug === String(legacy?.group_slug || row.group_slug || ''));
   const habitat = [row.habitat_type,row.subgroup,row.natural_habitat,row.origin,legacy?.natural_habitat,legacy?.origin].filter(Boolean).join('; ').toLowerCase();
-  const freshwater = /fresh ?water|river|stream|tributar|creek|lake|pond|peat swamp|swamp|oxbow|floodplain|flooded forest|waterfall pool|headwater|blackwater|inland water|grassland pool|riffle/i.test(habitat);
+  const freshwater = /fresh ?water|river|stream|tributar|creek|lake|pond|peat swamp|swamp|oxbow|floodplain|flooded forest|waterfall pool|headwater|blackwater|inland water|grassland pool|riffle|aquatic stem plant/i.test(habitat);
   const brackish = /brackish|estuarine|estuary|mangrove|salt ?marsh|saline lagoon|tidal creek|freshwater\/brackish/i.test(habitat);
   const marine = /marine|ocean|sea water|seawater|intertidal|coral reef|outer reef|reef slope|reef flat|tropical reefs|indo[- ]?pacific|red sea|kelp forest|seagrass bed|coastal marine|saline water/i.test(habitat);
   const types = [];
@@ -159,6 +185,13 @@ const waterTypes = row => {
   if (row.category === 'brackish_fish') return ['Brackish'];
   if (row.category === 'marine_fish') return ['Marine'];
   if (row.category === 'brackish_marine_fish') return ['Brackish','Marine'];
+  const scientific = String(row.scientific_name || '').toLowerCase().normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
+  const freshwaterShrimpTaxa = new Set([
+    'atyoida serrata', 'palaemon capensis', 'caridina spp sulawesi endemics species to be separated',
+    'caridina babaulti', 'caridina mariae', 'caridina logemanni', 'neocaridina davidi',
+  ]);
+  if (freshwaterShrimpTaxa.has(scientific)) return ['Freshwater'];
   const groupHabitat = String(group?.habitat || '').toLowerCase();
   if (groupHabitat === 'freshwater') return ['Freshwater'];
   if (groupHabitat === 'marine') return ['Marine'];
