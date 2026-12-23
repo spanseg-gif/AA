@@ -372,3 +372,13 @@ The recovery pass found that the two apparently missing species already existed 
 - `Polypterus senegalus` — existing imported record `base44-6b267c9b2162b5882c90d306`.
 
 The temporary duplicate research-candidate additions were removed. Instead, `src/data/base44-import.ts` now attaches original grouped supplier rows to their existing canonical targets and reports the target IDs in the reconciliation audit. The six-species wild Betta group is fully crosswalked; other groups retain partial-review status where labels remain ambiguous. No organism records were duplicated or removed.
+
+
+## Build, deployment and live verification — Base44 source-group crosswalk (23 December 2026)
+
+- Merged main commit: `5973595a70671013f55df070fa4ad342161ba304`.
+- PR build/type-check and Base44 safeguard passed for the final repair branch commit `4890132428448aff76a8a21d7cdbb11ff7141b73`; run: https://github.com/spanseg-gif/AA/actions/runs/51389708473.
+- The safeguard confirmed all 655 CatalogueEntry rows and 114 FishProfile rows are accounted for, with zero unaccounted rows. The 18 grouped source-only review rows are now 17: the wild Betta group is fully crosswalked to six existing canonical records. The importer-only test harness reported 565 added, 73 merged and 17 source-only-review CatalogueEntry dispositions; these are reconciliation harness counts with no pre-existing canonical inputs, not the live app's total catalogue count.
+- GitHub Pages deployment run https://github.com/spanseg-gif/AA/actions/runs/51389865170 completed successfully: build/package, publish and live homepage/bundle/deployed-commit verification all passed.
+- Live app: https://spanseg-gif.github.io/AA/.
+- Remaining 17 source-group rows are still partial or held. Do not mark the 655-entry Base44 reconciliation fully resolved until each residual label is either matched, excluded under the aquarium-only scope, or explicitly retained as unresolved with provenance.
