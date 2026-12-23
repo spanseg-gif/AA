@@ -1013,7 +1013,6 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
     batch: 54,
     status: 'Research candidate — not verified for stocking advice'
   },
-,
 
   // Base44 source-group recovery: identities are linked to their original grouped
   // supplier rows. These remain research candidates, not completed care profiles.
