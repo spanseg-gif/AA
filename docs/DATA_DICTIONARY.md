@@ -184,8 +184,23 @@ Product identity, variants, context links, retailer listings, evidence, image ri
 - id, tankId, optional relatedRecordType/relatedRecordId, noteText, createdAt, updatedAt
 - Free-form private note; no mandatory structured fields. Owner can edit/delete.
 
+### FaultFindingInvestigation
+- id, tankId, tankNameSnapshot, waterType, concern, reported symptoms/affected organisms, onset, progression and recent changes
+- Optional keeper-reported readings by parameter, each with a validated numeric value and explicit unit
+- Optional free-text additional readings, test method/kit and measurement notes; these are displayed as keeper-reported and are not parsed for urgency
+- Reported urgent signs, createdAt
+- A saved Action Plan references both this investigation ID and the tank ID
+
+### FaultFindingActionPlan
+- id, tankId, investigationId, createdAt
+- suspected causes with the evidence/rationale that makes each one possible; never treat a suspected cause as a confirmed diagnosis
+- ordered actions with priority, safe instructions, rationale and individual status (not_started, in_progress, completed, not_applicable)
+- append-only progress entries for action-status changes and reassessments (outcome, note, timestamp)
+- Keep prior plans and progress entries; a new investigation creates a new plan rather than replacing an earlier one
+- If its tank is removed or its active ID is ambiguous, keep the plan visible in an archive under the original tank name/ID; never relink by tank name
+
 ### Local storage/privacy constraint
-- TankRecord, TankReading, TankJournalNote, livestock/plant/equipment/treatment/maintenance records and related personal photos are local-device data only.
+- TankRecord, TankReading, TankJournalNote, FaultFindingInvestigation, FaultFindingActionPlan, livestock/plant/equipment/treatment/maintenance records and related personal photos are local-device data only.
 - No server persistence, cloud sync, analytics transmission, AI transmission or public/admin visibility.
 - Any future export/import must be user-initiated and local unless a new explicit privacy requirement is approved.
 - Clearing browser/app data or losing the device can lose data; do not represent local browser storage as backup or cross-device sync.

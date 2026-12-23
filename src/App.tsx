@@ -14,6 +14,7 @@ import {
 import MyAquarium from './components/MyAquarium';
 import CompatibilityAssessment from './components/CompatibilityAssessment';
 import AquaticPlantHealth from './components/AquaticPlantHealth';
+import FaultFinding from './components/FaultFinding';
 import { useAuth } from './auth/AuthContext';
 import AuthPanel from './components/AuthPanel';
 import ImageSearchPanel from './components/ImageSearchPanel';
@@ -23,7 +24,6 @@ import batch002Markdown from '../research/catalogue/master-intake/batch-002-orga
 
 type TankFish = { id: string; name: string; quantity: number; group?: string; catalogueId?: string; scientificName?: string; catalogueStatus?: string };
 type Tank = { id: string; name: string; waterType: string; volume: string; length?: string; width?: string; height?: string; fish: TankFish[]; plants?: string; plantEntries?: {id:string;name:string;scientificName?:string;catalogueId?:string;catalogueStatus?:string;quantity?:number;notes?:string}[]; equipment?: string; readings?: string; treatments?: string; history?: string; parameters?:Record<string,string> };
-type FaultReport = { id:string; tankName:string; symptom:string; affected:string; started:string; progress:string; changes:string; readings:string; createdAt:string };
 const DEMO_FISH = AQUARIUM_CATALOG.filter(record => record.kind === 'species').map(record => record.commonName);
 const SELECTABLE_CATALOGUE_ORGANISMS = AQUARIUM_CATALOG.filter(record => record.status !== 'legal-review' && (record.mainCategory !== 'Fish' || record.status === 'published') && (record.kind === 'species' || record.kind === 'research-candidate' || record.kind === 'plant')).sort((a,b) => a.commonName.localeCompare(b.commonName));
 type Page = 'Home' | 'Project Progress' | 'Research Library' | 'Fresh Water' | 'Marine Water' | 'Brackish Water' | 'Chemistry' | 'Food' | 'AI Search' | 'My Aquarium' | 'Beginner Tank' | 'Fault Finding' | 'Plant Health' | 'Compatibility Checker';
@@ -311,19 +311,14 @@ function App() {
   const [treatmentTopic, setTreatmentTopic] = useState('white-spots');
   const [foodTopic, setFoodTopic] = useState('spirulina');
   const [foodSpeciesId, setFoodSpeciesId] = useState('poecilia-reticulata');
-  const [faultSymptom,setFaultSymptom]=useState(''); const [faultAffected,setFaultAffected]=useState(''); const [faultStarted,setFaultStarted]=useState(''); const [faultProgress,setFaultProgress]=useState(''); const [faultChanges,setFaultChanges]=useState(''); const [faultReadings,setFaultReadings]=useState(''); const [faultResult,setFaultResult]=useState(''); const [faultReports,setFaultReports]=useState<FaultReport[]>([]);
-
   useEffect(() => {
     try {
       const saved = window.localStorage.getItem('aa-preview-tanks-v1');
       if (saved) setTanks(JSON.parse(saved) as Tank[]);
-      const savedReports=window.localStorage.getItem('aa-preview-fault-reports-v1'); if(savedReports) setFaultReports(JSON.parse(savedReports) as FaultReport[]);
     } catch {
       // Preserve the existing saved records if local data cannot be parsed.
     }
   }, []);
-
-  const submitFaultFinding = (event: React.FormEvent<HTMLFormElement>) => { event.preventDefault(); const selected=tanks.find(tank=>tank.id===selectedTankId); const report:FaultReport={id:String(Date.now()),tankName:selected?.name||'No tank selected',symptom:faultSymptom,affected:faultAffected,started:faultStarted,progress:faultProgress,changes:faultChanges,readings:faultReadings,createdAt:new Date().toLocaleString()}; const next=[report,...faultReports]; setFaultReports(next); try{window.localStorage.setItem('aa-preview-fault-reports-v1',JSON.stringify(next));setFaultResult('Observation report saved on this device for '+report.tankName+'.');}catch{setFaultResult('Report captured for this session, but this browser could not save it.');} };
 
   const navigate = (page: Page) => {
     setActive(page);
@@ -1011,22 +1006,7 @@ function App() {
               )}
 
               {active === 'Fault Finding' && (
-                <div className="selection-block fault-finding-panel"><h2>Describe what is happening</h2><p>Record observations first. Water readings are optional. Use “unknown” or “not tested” rather than entering zero when you do not know a value.</p>
-                  <div className="fault-plant-link"><Leaf size={18}/><span><strong>Plant problem?</strong><small>Open the dedicated Aquatic Plant Health investigation for melt, deficiencies, rot, algae, pests and growing conditions.</small></span><button type="button" className="secondary-button" onClick={() => navigate('Plant Health')}>Open Plant Health <ChevronRight size={15}/></button></div>
-                  {tanks.length>0 && <label className="species-entry">Tank context<select value={selectedTankId} onChange={e=>setSelectedTankId(e.target.value)}><option value="">No tank selected</option>{tanks.map(t=><option key={t.id} value={t.id}>{t.name}</option>)}</select></label>}
-                  <form className="fault-form" onSubmit={submitFaultFinding}>
-                    <label>What are you seeing?<textarea required value={faultSymptom} onChange={e=>setFaultSymptom(e.target.value)} placeholder="Fish gasping, spots, clamped fins, cloudy water, plants melting…"/></label>
-                    <label>Which inhabitants or plants are affected?<textarea value={faultAffected} onChange={e=>setFaultAffected(e.target.value)} placeholder="Species, number affected, life stage if known"/></label>
-                    <label>When did it start?<input value={faultStarted} onChange={e=>setFaultStarted(e.target.value)} placeholder="Date or approximate duration"/></label>
-                    <label>How has it changed?<textarea value={faultProgress} onChange={e=>setFaultProgress(e.target.value)} placeholder="Improving, worsening, spreading or intermittent…"/></label>
-                    <label>Recent changes, equipment and maintenance<textarea value={faultChanges} onChange={e=>setFaultChanges(e.target.value)} placeholder="New livestock, water change, filter cleaning, medication, power outage…"/></label>
-                    <label>Optional water readings<textarea value={faultReadings} onChange={e=>setFaultReadings(e.target.value)} placeholder="Values with units/test method, or unknown/not tested"/></label>
-                    <button className="primary-button" type="submit">Save observation report <ChevronRight size={16}/></button>
-                  </form>
-                  {faultResult&&<div className="cross-note"><AlertCircle size={17}/>{faultResult}</div>}{faultReports.length>0&&<div className="fault-report-list"><h3>Saved observation reports</h3>{faultReports.slice(0,5).map(report=><article key={report.id}><strong>{report.tankName} · {report.createdAt}</strong><p>{report.symptom}</p><small>Started: {report.started||'Not stated'} · Affected: {report.affected||'Not stated'}</small></article>)}</div>}
-                  <div className="compatibility-checklist"><h3>Immediate safety checks</h3><ul><li>Check filter flow, circulation, heater/chiller and aeration.</li><li>If animals are gasping, increase surface agitation and promptly check temperature, ammonia and nitrite.</li><li>Do not medicate based on symptoms alone, especially with shrimp, snails, corals or plants present.</li><li>For rapid deterioration or severe distress, seek an aquatic veterinarian or experienced specialist promptly.</li></ul></div>
-                  <p className="topic-help">This is a working observation and triage intake. It does not yet calculate likely causes or diagnose disease.</p>
-                </div>
+                <FaultFinding tanks={tanks} selectedTankId={selectedTankId} onSelectTank={setSelectedTankId} onOpenMyAquarium={() => navigate('My Aquarium')} onOpenPlantHealth={() => navigate('Plant Health')} />
               )}
 
               {active === 'Plant Health' && <AquaticPlantHealth />}
