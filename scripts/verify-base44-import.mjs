@@ -9,6 +9,8 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const readJson = relative => JSON.parse(fs.readFileSync(path.join(root, relative), 'utf8'));
 const sourceExport = readJson('src/data/base44-source-export.json');
 const researchImageCandidates = readJson('src/data/research-image-candidates.json');
+const catalogueResearchSource = fs.readFileSync(path.join(root, 'src/data/catalogue-research.ts'), 'utf8');
+const catalogueResearchIds = new Set([...catalogueResearchSource.matchAll(/\\bid:\\s*['\"]([^'\"]+)['\"]/g)].map(match => match[1]));
 
 const taxonomySource = fs.readFileSync(path.join(root, 'src/domain/taxonomy.ts'), 'utf8');
 const taxonomyCompiled = ts.transpile(taxonomySource, {
@@ -119,7 +121,8 @@ for (const row of entries) {
     continue;
   }
   assert.ok(disposition.targetRecordId, 'Source row has no destination: ' + row.id);
-  assert.ok(targetById.has(disposition.targetRecordId), 'Reconciliation target does not exist: ' + row.id);
+  const targetExists = targetById.has(disposition.targetRecordId) || catalogueResearchIds.has(disposition.targetRecordId);
+  assert.ok(targetExists, 'Reconciliation target does not exist in imported or research catalogue records: ' + row.id + ' -> ' + disposition.targetRecordId);
 }
 
 const unresolvedIds = new Set(['6b22afe4e64ed8e9a6fdda0d', '6b22afe4e64ed8e9a6fdda0b']);
