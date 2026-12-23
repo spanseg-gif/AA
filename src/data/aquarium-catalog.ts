@@ -15,7 +15,7 @@ import { FISH_PREVIEW_RECORDS as SOURCE_FISH_PREVIEW_RECORDS, type FishPreviewRe
 import { CATALOGUE_RESEARCH_CANDIDATES as SOURCE_RESEARCH_CANDIDATES, type CatalogueResearchCandidate } from './catalogue-research';
 import { FOOD_PRODUCT_PREVIEW as SOURCE_FOOD_PRODUCTS, CHEMISTRY_PRODUCT_PREVIEW as SOURCE_CHEMISTRY_PRODUCTS, type AquariumProductPreview } from './aquarium-products';
 import { TREATMENT_GUIDES as SOURCE_TREATMENT_GUIDES, FOOD_GUIDES as SOURCE_FOOD_GUIDES, FEEDING_GUILDS as SOURCE_FEEDING_GUILDS, LEARNING_SOURCES as SOURCE_LEARNING_SOURCES, type TreatmentGuide, type FoodGuide } from './learning-guides';
-import { buildBase44ImportedRecords, BASE44_IMPORT_COUNTS } from './base44-import';
+import { buildBase44ImportedRecords, buildBase44ReconciliationAudit, BASE44_IMPORT_COUNTS } from './base44-import';
 import { FRESHWATER_PLANT_BATCH_01, FRESHWATER_PLANT_BATCH_02, FRESHWATER_PLANT_BATCH_03, FRESHWATER_PLANT_BATCH_04, FRESHWATER_PLANT_BATCH_05, FRESHWATER_PLANT_BATCH_06, FRESHWATER_PLANT_BATCH_07, FRESHWATER_PLANT_BATCH_08, FRESHWATER_PLANT_BATCH_09, FRESHWATER_PLANT_BATCH_10, FRESHWATER_PLANT_BATCH_11, FRESHWATER_PLANT_BATCH_12, FRESHWATER_PLANT_BATCH_13, FRESHWATER_PLANT_BATCH_14, FRESHWATER_PLANT_BATCH_15, FRESHWATER_PLANT_BATCH_16, FRESHWATER_PLANT_BATCH_17, type PlantCatalogueRecord } from './plant-catalogue';
 
 export { WATER_TYPE_CATEGORIES, WATER_TYPES, WATER_TYPE_LABELS, CHEMISTRY_DIRECTORY };
@@ -376,7 +376,8 @@ const AI_GENERATED_FISH_IMAGES: Record<string, { imageUrl: string; imageSourceUr
     generationId: 'cmxwgxvz52nrybl44gmkhvv6t',
   },
 };
-const base44ImportedRecords = buildBase44ImportedRecords([...speciesRecords, ...researchRecords, ...plantRecords]).map(record => {
+const base44CanonicalInputs = [...speciesRecords, ...researchRecords, ...plantRecords];
+const base44ImportedRecords = buildBase44ImportedRecords(base44CanonicalInputs).map(record => {
   const image = AI_GENERATED_FISH_IMAGES[record.id];
   if (!image) return record;
   const { generationId, ...imageFields } = image;
@@ -394,6 +395,8 @@ const base44ImportedRecords = buildBase44ImportedRecords([...speciesRecords, ...
     },
   };
 });
+
+export const BASE44_RECONCILIATION_AUDIT = buildBase44ReconciliationAudit(base44CanonicalInputs, base44ImportedRecords);
 
 /** Unified, deduplicated read model used by the app. */
 export const AQUARIUM_CATALOG: CanonicalCatalogueRecord[] = [
@@ -440,7 +443,16 @@ export const CATALOGUE_COUNTS = {
   educationalSources: learningSourceRecords.length,
   base44ImportedEntries: base44ImportedRecords.length,
   base44SourceCatalogueEntries: BASE44_IMPORT_COUNTS.CatalogueEntry,
+  base44SourceEntriesAdded: BASE44_RECONCILIATION_AUDIT.catalogueEntries.counts.added,
+  base44SourceEntriesMerged: BASE44_RECONCILIATION_AUDIT.catalogueEntries.counts.merged,
+  base44SourceEntriesSourceOnlyReview: BASE44_RECONCILIATION_AUDIT.catalogueEntries.counts.sourceOnlyReview,
+  base44SourceEntriesUnaccounted: BASE44_RECONCILIATION_AUDIT.catalogueEntries.counts.unaccounted,
+  base44SourceEntriesComplete: BASE44_RECONCILIATION_AUDIT.catalogueEntries.complete,
   base44SourceLegacyProfiles: BASE44_IMPORT_COUNTS.FishProfile,
+  base44LegacyProfilesAdded: BASE44_RECONCILIATION_AUDIT.legacyFishProfiles.counts.added,
+  base44LegacyProfilesMerged: BASE44_RECONCILIATION_AUDIT.legacyFishProfiles.counts.merged,
+  base44LegacyProfilesUnaccounted: BASE44_RECONCILIATION_AUDIT.legacyFishProfiles.counts.unaccounted,
+  base44LegacyProfilesComplete: BASE44_RECONCILIATION_AUDIT.legacyFishProfiles.complete,
   total: speciesRecords.length + researchRecords.length + plantRecords.length + base44ImportedRecords.length + foodRecords.length + chemistryRecords.length + foodGuideRecords.length + treatmentGuideRecords.length + chemistryTopicRecords.length + feedingGuildRecords.length + learningSourceRecords.length,
 };
 
