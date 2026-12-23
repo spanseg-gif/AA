@@ -748,7 +748,7 @@ export function buildBase44ImportedRecords(existingRecords: CanonicalLike[]): Ca
   // Attach each grouped supplier row as provenance to the already-existing
   // organism records it describes. This avoids importing the group as a duplicate
   // public organism while retaining its original Base44 source ID.
-  const recordsById = new Map([...allKnown, ...imported].map(record => [record.id, record]));
+  const recordsById = new Map<string, CanonicalLike>([...allKnown, ...imported].map(record => [record.id, record] as const));
   for (const [sourceId, targetIds] of Object.entries(BASE44_SOURCE_GROUP_TARGETS)) {
     const sourceRow = entries.find(row => String(row.id || '') === sourceId);
     if (!sourceRow) continue;
