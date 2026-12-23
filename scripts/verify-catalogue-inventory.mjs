@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import ts from 'typescript';
 import { chromium } from 'playwright';
+import { createServer } from 'vite';
 
 const files = {
   fish: 'src/data/fish-preview.ts',
@@ -108,26 +109,60 @@ const waterTypeAssignmentErrors = researchUnique
   })
   .map(r => r.id + ': ' + JSON.stringify(r.waterTypes || []));
 if (waterTypeAssignmentErrors.length) failures.push('Incorrect water-type assignments in Cichlids/Loaches/Puffers: ' + waterTypeAssignmentErrors.join('; '));
+
+// Load the app's actual unified catalogue through Vite SSR. This includes the
+// Base44 export rows after the same merge logic used by the app, without querying
+// the retired Base44 service or counting source rows as separate organisms.
+const viteServer = await createServer({ server: { middlewareMode: true }, appType: 'custom', logLevel: 'error' });
+let aquariumModule;
+try {
+  aquariumModule = await viteServer.ssrLoadModule('/src/data/aquarium-catalog.ts');
+} finally {
+  await viteServer.close();
+}
+const aquariumCatalog = aquariumModule.AQUARIUM_CATALOG || [];
+const base44Audit = aquariumModule.BASE44_RECONCILIATION_AUDIT;
+const base44SourceExport = JSON.parse(read('src/data/base44-source-export.json'));
+const organismKinds = new Set(['species', 'research-candidate', 'plant', 'imported-entry']);
+const aquariumRecords = aquariumCatalog.filter(record => organismKinds.has(record.kind));
+const base44ImportedRecords = aquariumRecords.filter(record => String(record.id || '').startsWith('base44-'));
+
 const categories = {
-  fish: { label: 'Fish', records: fish.map(r => ({...r, category: 'Fish', recordType: 'fish-preview'})) },
+  fish: { label: 'Fish', records: [] },
   shrimp: { label: 'Shrimp', records: [] },
   snails: { label: 'Snails and molluscs', records: [] },
   otherInvertebrates: { label: 'Other invertebrates', records: [] },
-  plants: { label: 'Plants', records: plantRecords.map(r => ({...r, category: 'Plants', recordType: 'plant-research'})) },
+  plants: { label: 'Plants', records: [] },
   uncategorised: { label: 'Uncategorised organism candidates', records: [] },
 };
-for (const r of researchUnique) {
-  const cat = String(r.category || '').toLowerCase();
-  const sub = String(r.subcategory || '').toLowerCase();
-  const label = String(r.commonName || '').toLowerCase();
-  const item = {...r, recordType: 'research-candidate'};
-  if (cat.includes('snail') || cat.includes('mollusc')) categories.snails.records.push(item);
-  else if (cat.includes('crustacean') && /(shrimp|prawn)/.test(sub + ' ' + label)) categories.shrimp.records.push(item);
-  else if (cat.includes('crustacean') || cat.includes('invertebrate')) categories.otherInvertebrates.records.push(item);
-  else if (cat.includes('fish')) categories.fish.records.push(item);
-  else categories.uncategorised.records.push(item);
+for (const record of aquariumRecords) {
+  const main = String(record.mainCategory || '').toLowerCase();
+  const categoryId = String(record.categoryId || '').toLowerCase();
+  const subcategory = String(record.subcategory || '').toLowerCase();
+  const commonName = String(record.commonName || '').toLowerCase();
+  const identity = [main, categoryId, subcategory, commonName].join(' ');
+  const item = { ...record, recordType: record.kind };
+  if (record.kind === 'plant' || categoryId === 'plants' || categoryId === 'plants-algae') {
+    categories.plants.records.push(item);
+  } else if (categoryId === 'fish' || main === 'fish') {
+    categories.fish.records.push(item);
+  } else if (/mollusc|snail|nerite|clam|mussel|slug|sea hare/.test(identity)) {
+    categories.snails.records.push(item);
+  } else if (/crustacean|shrimp|prawn|crayfish|crab/.test(identity)) {
+    if (/shrimp|prawn/.test(identity)) categories.shrimp.records.push(item);
+    else categories.otherInvertebrates.records.push(item);
+  } else if (/invertebrate|coral|anemone|echinoderm|sea cucumber|urchin|starfish|jellyfish/.test(identity)) {
+    categories.otherInvertebrates.records.push(item);
+  } else {
+    categories.uncategorised.records.push(item);
+  }
 }
-const allRecords = Object.values(categories).flatMap(c => c.records);
+const allRecords = Object.values(categories).flatMap(group => group.records);
+if (!base44Audit?.catalogueEntries?.accountedFor || !base44Audit?.legacyFishProfiles?.accountedFor) {
+  failures.push('Base44 source reconciliation has unaccounted rows.');
+}
+if (base44Audit?.catalogueEntries?.counts?.unaccounted) failures.push('Base44 CatalogueEntry unaccounted rows: ' + base44Audit.catalogueEntries.counts.unaccounted);
+if (base44Audit?.legacyFishProfiles?.counts?.unaccounted) failures.push('Base44 FishProfile unaccounted rows: ' + base44Audit.legacyFishProfiles.counts.unaccounted);
 const ids = allRecords.map(r => r.id).filter(Boolean);
 const duplicateIds = [...new Set(ids.filter((id,i) => ids.indexOf(id) !== i))];
 if (duplicateIds.length) failures.push('Duplicate organism IDs: ' + duplicateIds.join(', '));
@@ -176,7 +211,10 @@ const report = {
     repositoryDetailedDraftProfiles: profileIds.length,
     repositoryPublishedProfiles: allRecords.filter(r => /published/i.test(String(r.status || '')) && !/not yet published/i.test(String(r.status || ''))).length,
     externalDatabaseProfileRecords: 'not queried by this GitHub source inventory',
-    plantRecords: plantRecords.length,
+    plantRecords: categories.plants.records.length,
+    repositoryPlantSourceRecords: plantRecords.length,
+    sourceModuleOrganismRecords: fish.length + researchUnique.length + plantRecords.length,
+    base44ImportedRecords: base44ImportedRecords.length,
     imageAssignments: imageRecordIds.length,
     uniqueImageUrls: [...new Set(imageUrls)].length,
     recordsWithoutImages: missingImageCount,
@@ -191,9 +229,18 @@ const report = {
     },
   },
   categories: categoryReport,
+  base44Reconciliation: {
+    sourceCatalogueEntries: base44SourceExport.CatalogueEntry.length,
+    sourceLegacyFishProfiles: base44SourceExport.FishProfile.length,
+    sourceFishGroups: base44SourceExport.FishGroup.length,
+    sourceBatches: base44SourceExport.CatalogueSourceBatch.length,
+    catalogueEntries: { ...base44Audit.catalogueEntries.counts, accountedFor: base44Audit.catalogueEntries.accountedFor, fullyResolved: base44Audit.catalogueEntries.fullyResolved },
+    legacyFishProfiles: { ...base44Audit.legacyFishProfiles.counts, accountedFor: base44Audit.legacyFishProfiles.accountedFor, fullyResolved: base44Audit.legacyFishProfiles.fullyResolved },
+    actualImportedCanonicalRecords: base44ImportedRecords.length,
+  },
   inventoryChanges: {},
   profileIds: profileIds.sort(),
-  scopeNote: 'Counts describe records present in the GitHub source modules. Supabase/Base44 FishProfile or other live database rows are not queried here and must be reported separately; repository drafts and research candidates are never represented as database profiles.',
+  scopeNote: 'Counts include the GitHub canonical source modules and Base44 export rows merged through the version-controlled importer. No live Base44 or Supabase database is queried. Source-row counts and merge/add dispositions are reported separately; repository drafts and research candidates are not represented as completed profiles.',
   duplicateImageUrls,
   imageChecks: { checked: 0, working: 0, broken: [], skipped: [] },
   liveRendering: { status: 'not-run', renderedCatalogueImages: 0, note: 'Will be measured against image elements rendered by the published app.' },
