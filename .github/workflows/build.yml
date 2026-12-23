@@ -3,23 +3,39 @@ name: Build and type-check
 on:
   pull_request:
     branches: [main]
+  workflow_dispatch:
 
 permissions:
   contents: read
 
+concurrency:
+  group: aa-build-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
 jobs:
   build:
+    name: Validate application and catalogue sources
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - name: Check out repository
-        uses: actions/checkout@v7
+        uses: actions/checkout@v4
+
       - name: Set up Node.js
-        uses: actions/setup-node@v7
+        uses: actions/setup-node@v4
         with:
           node-version: 22
+
       - name: Install dependencies
         run: npm install --no-audit --no-fund
-      - name: Validate catalogue verifier syntax
-        run: node --check scripts/verify-catalogue-inventory.mjs
+
+      - name: Validate verifier and migration scripts
+        run: |
+          node --check scripts/verify-catalogue-inventory.mjs
+          node --check scripts/verify-base44-import.mjs
+
+      - name: Verify Base44 reconciliation safeguards
+        run: node scripts/verify-base44-import.mjs
+
       - name: Type-check and build
         run: npm run build
