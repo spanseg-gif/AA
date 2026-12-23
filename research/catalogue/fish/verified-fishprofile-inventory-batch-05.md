@@ -18,7 +18,7 @@
 | 8 | *Chaca chaca* | Added | Created Frogmouth Catfish candidate; sedentary ambush predator, not a community catfish. |
 | 9 | *Akysis prashadi* | Added — needs review | Created candidate; small secretive stream catfish that buries in sand. Akysid spines can cause a painful sting. |
 | 10 | Hoplo Catfish | Existing *Megalechis thoracata* reused | Linked to existing candidate; robust ~15 cm SL catfish from still waters, needs cover and surface air access. |
-| 11 | Gold Laser Corydoras | **Flagged — not added** | CW010 is an undescribed trade code (sometimes called *Osteogaster* sp. CW010); not a formally named species. |
+| 11 | Gold Laser Corydoras | **Added as a provisional research candidate** | Added under the Corydoras navigation group as *Osteogaster* sp. CW010. CW010 remains an undescribed trade/research code, not a formally named species; do not merge with CW009/CW023 or assign to *O. aenea*. |
 | 12 | Venezuelan Orange Corydoras | Added — needs review | Created *Osteogaster aenea* candidate with ‘Venezuela Orange’ as a trade form. *Corydoras venezuelanus* is treated as a synonym of *O. aenea*. |
 | 13 | Panda Corydoras | Existing *Hoplisoma panda* reused | Linked to existing candidate; current genus combination from 2024 revision. |
 | 14 | Sterbai Corydoras | Added | Created *Hoplisoma sterbai*; former *Corydoras sterbai* retained as synonym. |
@@ -34,7 +34,7 @@
 - 20 existing FishProfile rows reviewed.
 - 12 new CatalogueEntry candidates created: *Annamia normani*, *Sturisoma panamense*, *Rineloricaria parva*, *Hemiodontichthys acipenserinus*, *Kryptopterus vitreolus*, *Chaca chaca*, *Akysis prashadi*, *Osteogaster aenea*, *Hoplisoma sterbai*, *Hoplisoma adolfoi*, *Aspidoras raimundi* and *Gastrodermus pygmaeus*.
 - 3 existing canonical records reused and linked: *Chromobotia macracanthus*, *Megalechis thoracata* and *Hoplisoma panda*.
-- 5 unresolved trade groups/codes held out of confirmed species creation: generic Hillstream Loach, Gold Laser CW010, Three-line/Julii Corydoras, Aspidoras C052 and Common Bristlenose.
+- 4 unresolved trade groups/codes held out of confirmed species creation: generic Hillstream Loach, Three-line/Julii Corydoras, Aspidoras C052 and Common Bristlenose. Gold Laser CW010 is now a provisional research candidate, not a formally named species.
 - All FishProfiles remain drafts; no profile was published.
 
 ## Important taxonomy, care and welfare notes
@@ -44,7 +44,7 @@
 - The transparent aquarium Glass Catfish is *Kryptopterus vitreolus*, formally described in 2013; it is distinct from *K. bicirrhis*, *K. minor* and the previously catalogued striped Glass Catfish *K. macrocephalus*.
 - Frogmouth Catfish (*Chaca chaca*) is an ambush predator and may eat tankmates small enough to swallow.
 - *Akysis prashadi* and other akysids have spine-associated venom/irritant apparatus; handling may cause a painful sting.
-- Gold Laser Corydoras CW010 remains an undescribed species-level trade code. Do not assign it to *Osteogaster aenea* or another species without taxonomic evidence.
+- Gold Laser Corydoras CW010 is now included as a provisional *Osteogaster* sp. CW010 research candidate. It remains an undescribed species-level trade code; do not assign it to *Osteogaster aenea* or another species without taxonomic evidence.
 - The 2024 Corydoradinae revision moved Panda, Sterbai and Adolfo's Cory to *Hoplisoma*, and Pygmy Cory to *Gastrodermus*. Older *Corydoras* combinations remain searchable aliases.
 - Venezuelan Orange Cory is usually sold as *Corydoras aeneus* ‘Venezuela Orange’; *Corydoras venezuelanus* is treated as a synonym of *Osteogaster aenea* by Catalog of Fishes.
 - True Julii Cory (*Hoplisoma julii*) is often confused with *H. trilineatum* in trade; head markings are not always sufficient without locality/photo.
