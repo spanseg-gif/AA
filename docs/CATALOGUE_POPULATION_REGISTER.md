@@ -404,7 +404,8 @@ The temporary duplicate research-candidate additions were removed. Instead, `src
 - The 17 remaining source-only-review rows reduce first to 15 through two scope exclusions, then to 14 when the exact Brushmouth Pleco label is resolved to the existing `ancistrus-sp` genus-level candidate. All 655 source entries remain accounted for: 14 source-only-review, two excluded-scope, and two resolved source-group rows (wild Betta and Brushmouth). This is not a claim that the remaining 14 are fully resolved.
 - Updated `scripts/verify-base44-import.mjs` to assert excluded rows have a reason, no catalogue target, and no imported public record.
 - Exact supplier OCR remains preserved in `src/data/base44-source-export.json`; no price or stock alignment was inferred.
-- Build, tests, merge and deployment: pending this branch's checks.
+- PR #26 merged as `c4e3d84b676b17fcda87a27bef7c06b695aa00ee` after build/type-check and Base44 safeguard passed (PR run: https://github.com/spanseg-gif/AA/actions/runs/51424184451).
+- Deployment and live verification passed for the merge commit: https://github.com/spanseg-gif/AA/actions/runs/51424378656.
 
 
 ## Follow-up crosswalk checkpoint — 23 December 2026
@@ -413,3 +414,15 @@ The temporary duplicate research-candidate additions were removed. Instead, `src
 - `BASE44_SOURCE_GROUP_TARGETS` now counts configured canonical crosswalks as merged dispositions when the row is not otherwise held for review. The verification script checks targets against the imported records and the canonical research source IDs.
 - Current disposition expected for the 18 historical rows: 2 resolved/merged (wild Betta and Brushmouth), 14 source-only-review (partial/ambiguous groups), and 2 excluded-scope (koi and Soldier Croaker); 0 unaccounted.
 - The latest PR verifier run will determine whether these changes are ready to merge. Deployment remains pending until after merge.
+
+
+## Final verification checkpoint — 23 December 2026
+
+- Main commit containing scope-exclusion and Brushmouth crosswalk repairs: `c4e3d84b676b17fcda87a27bef7c06b695aa00ee`.
+- PR: https://github.com/spanseg-gif/AA/pull/26.
+- Build/type-check and reconciliation safeguards: passed; https://github.com/spanseg-gif/AA/actions/runs/51424184451.
+- Reconciliation test totals: 655 source entries, 114 legacy fish profiles, 0 unaccounted source rows; CatalogueEntry dispositions 565 added / 74 merged / 14 source-only-review / 2 excluded-scope.
+- The 14 source-only-review rows are still partial or unresolved groups; no full Base44 reconciliation claim is made.
+- GitHub Pages build/package, publish and live homepage/bundle/exact deployed-commit smoke test: passed; https://github.com/spanseg-gif/AA/actions/runs/51424378656.
+- Live application: https://spanseg-gif.github.io/AA/.
+- No catalogue organism record was added or deleted in this repair; the two exclusions are omitted from the public importer, and the Brushmouth source group is linked to the existing genus-level `ancistrus-sp` candidate.
