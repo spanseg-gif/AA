@@ -362,3 +362,13 @@ Source module: `src/data/marine-plant-catalogue.ts`.
 Canonical routing: `plants-algae` / “Marine plants and algae”.
 Live rendering: `src/App.tsx` now reads the canonical marine plant records and renders the photo, attribution, profile and care details instead of the former empty placeholder.
 Outstanding: seagrasses are not yet populated; add only after species-specific aquarium suitability and a suitable live image are verified. Latest build/deploy/live verification remains pending for the newest repair commit.
+
+
+## Base44 source-group crosswalk repair — 23 December 2026
+
+The recovery pass found that the two apparently missing species already existed in the 655-entry Base44 source export and were imported into the GitHub canonical read model:
+
+- `Betta macrostoma` — existing imported record `base44-6b2528a8d2451b7f9439a858`.
+- `Polypterus senegalus` — existing imported record `base44-6b267c9b2162b5882c90d306`.
+
+The temporary duplicate research-candidate additions were removed. Instead, `src/data/base44-import.ts` now attaches original grouped supplier rows to their existing canonical targets and reports the target IDs in the reconciliation audit. The six-species wild Betta group is fully crosswalked; other groups retain partial-review status where labels remain ambiguous. No organism records were duplicated or removed.

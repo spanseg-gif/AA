@@ -38,7 +38,7 @@ export const BASE44_SOURCE_ONLY_REVIEW_REASONS: Record<string, string> = {
   '6b229f637a3bf58651461bad': 'Assorted rainbowfish and shortbody colour forms; multiple identities need separation.',
   '6b229f637a3bf58651461bac': 'Combines halfbeaks and Cuvier’s bichir; these require separate organism records.',
   '6b229f637a3bf58651461ba4': 'Parosphromenus group contains multiple licorice gourami species; not one species profile.',
-  '6b229f637a3bf58651461ba2': 'Wild Betta group lists multiple Betta species; split into verified species records.',
+  
   '6b229f637a3bf58651461bb5': 'Koi variety group is pond-focused; aquarium suitability has not been established for this catalogue.',
   '6b229f637a3bf58651461bb0': 'Combines several shrimp colour forms that may represent more than one species.',
   '6b229eaae1f555314a562a0c': 'Tropheus supplier group combines multiple forms and possible species; no single taxon.',
@@ -53,6 +53,23 @@ export const BASE44_SOURCE_ONLY_REVIEW_REASONS: Record<string, string> = {
   '6b229cb5cfdb53cbafb26204': 'Soldier Croaker is an unresolved supplier label without a scientific identity or verified aquarium suitability.',
 };
 export const BASE44_SOURCE_ONLY_REVIEW_IDS = Object.keys(BASE44_SOURCE_ONLY_REVIEW_REASONS);
+
+export const BASE44_SOURCE_GROUP_TARGETS: Record<string, string[]> = {
+  // These are source-group crosswalks, not new catalogue records. Partial groups
+  // remain in source-only review while their known organism identities are linked.
+  '6b229f637a3bf58651461bab': ['brachygobius-sp', 'eigenmannia-virescens'],
+  '6b229f637a3bf58651461baf': ['clithon-diadema'],
+  '6b229f637a3bf58651461bac': ['base44-6b267c9b2162b5882c90d306'],
+  // All six wild Betta identities in this group are already represented in the
+  // canonical read model; the Brunei beauty is an existing Base44 import, not a new candidate.
+  '6b229f637a3bf58651461ba2': ['base44-6b2528a8d2451b7f9439a858', 'betta-dimidiata', 'betta-foerschi', 'betta-rubra', 'betta-rutilans', 'betta-uberis'],
+  '6b229f637a3bf58651461bb0': ['base44-6b229c3581c5757406cde862'],
+  '6b229eaae1f555314a562a0c': ['base44-6b2671f716ddc45e36c5adf0'],
+  '6b229eaae1f555314a5629f9': ['pterophyllum-altum', 'pterophyllum-scalare'],
+  '6b229e6db036b8ede7aa59ce': ['base44-6b2671a719d46622c9672504'],
+  '6b229ef6a0323e013649c57f': ['hoplisoma-sterbai', 'gastrodermus-pygmaeus', 'base44-6b229ef6a0323e013649c588', 'base44-6b229ef6a0323e013649c587', 'base44-6b229ef6a0323e013649c589'],
+};
+
 
 export const BASE44_IMPORT_COUNTS = {
   CatalogueEntry: entries.length,
@@ -673,7 +690,7 @@ export function buildBase44ImportedRecords(existingRecords: CanonicalLike[]): Ca
   // This source row is an unresolved mixed fish fragment (including mudskipper),
   // not a single identifiable aquarium species. Keep it in the raw source archive,
   // but never expose it as a catalogue organism.
-  const nonSpeciesSourceIds = new Set<string>(BASE44_SOURCE_ONLY_REVIEW_IDS);
+  const nonSpeciesSourceIds = new Set<string>([...BASE44_SOURCE_ONLY_REVIEW_IDS, ...Object.keys(BASE44_SOURCE_GROUP_TARGETS)]);
 
   const importPriority: Record<string, number> = {
     species: 0,
@@ -728,6 +745,23 @@ export function buildBase44ImportedRecords(existingRecords: CanonicalLike[]): Ca
     profileUsed.add(String(legacy.id));
   }
 
+  // Attach each grouped supplier row as provenance to the already-existing
+  // organism records it describes. This avoids importing the group as a duplicate
+  // public organism while retaining its original Base44 source ID.
+  const recordsById = new Map<string, CanonicalLike>([...allKnown, ...imported].map(record => [record.id, record] as const));
+  for (const [sourceId, targetIds] of Object.entries(BASE44_SOURCE_GROUP_TARGETS)) {
+    const sourceRow = entries.find(row => String(row.id || '') === sourceId);
+    if (!sourceRow) continue;
+    for (const targetId of targetIds) {
+      const target = recordsById.get(targetId);
+      if (!target) continue;
+      const current = target.sourceRecord && typeof target.sourceRecord === 'object' ? target.sourceRecord as Row : {};
+      const currentGroups = Array.isArray(current.base44SourceGroupRecords) ? current.base44SourceGroupRecords as Row[] : [];
+      if (currentGroups.some(group => String(group.id || '') === sourceId)) continue;
+      target.sourceRecord = { ...current, base44SourceGroupRecords: [...currentGroups, sourceRow] };
+    }
+  }
+
   return imported;
 }
 
@@ -740,6 +774,7 @@ export function buildBase44ImportedRecords(existingRecords: CanonicalLike[]): Ca
 export function buildBase44ReconciliationAudit(existingRecords: CanonicalLike[], importedRecords: CanonicalLike[]) {
   const mergedEntryTargets = new Map<string, string>();
   const mergedLegacyTargets = new Map<string, string>();
+  const mergedSourceGroupTargets = new Map<string, string[]>();
   const allRecords = [...existingRecords, ...importedRecords];
 
   for (const record of allRecords) {
@@ -758,6 +793,12 @@ export function buildBase44ReconciliationAudit(existingRecords: CanonicalLike[],
     if (base44SourceData.legacyFishProfile?.id) mergedLegacyTargets.set(String(base44SourceData.legacyFishProfile.id), record.id);
     for (const source of Array.isArray(sourceRecord.base44SourceRecords) ? sourceRecord.base44SourceRecords as Row[] : []) {
       if (source.id) mergedEntryTargets.set(String(source.id), record.id);
+    }
+    for (const source of Array.isArray(sourceRecord.base44SourceGroupRecords) ? sourceRecord.base44SourceGroupRecords as Row[] : []) {
+      if (!source.id) continue;
+      const targets = mergedSourceGroupTargets.get(String(source.id)) || [];
+      if (!targets.includes(record.id)) targets.push(record.id);
+      mergedSourceGroupTargets.set(String(source.id), targets);
     }
     if (sourceRecord.legacyFishProfile?.id) {
       mergedLegacyTargets.set(String(sourceRecord.legacyFishProfile.id), record.id);
@@ -779,7 +820,9 @@ export function buildBase44ReconciliationAudit(existingRecords: CanonicalLike[],
     const id = String(row.id || '');
     const addedTarget = addedEntryTargets.get(id);
     const mergedTarget = mergedEntryTargets.get(id);
-    const disposition = addedTarget ? 'added' : mergedTarget ? 'merged' : sourceOnly.has(id) ? 'source-only-review' : 'unaccounted';
+    const groupTargets = mergedSourceGroupTargets.get(id) || [];
+    const configuredGroupTargets = BASE44_SOURCE_GROUP_TARGETS[id] || [];
+    const disposition = addedTarget ? 'added' : mergedTarget || (groupTargets.length && !sourceOnly.has(id)) ? 'merged' : sourceOnly.has(id) ? 'source-only-review' : 'unaccounted';
     return {
       sourceId: id,
       commonName: String(row.display_name || ''),
@@ -789,7 +832,8 @@ export function buildBase44ReconciliationAudit(existingRecords: CanonicalLike[],
       duplicateOfId: String(row.duplicate_of_id || ''),
       disposition,
       reviewReason: BASE44_SOURCE_ONLY_REVIEW_REASONS[id] || '',
-      targetRecordId: addedTarget || mergedTarget || '',
+      targetRecordId: addedTarget || mergedTarget || configuredGroupTargets[0] || groupTargets[0] || '',
+      targetRecordIds: unique([...(addedTarget ? [addedTarget] : []), ...(mergedTarget ? [mergedTarget] : []), ...configuredGroupTargets, ...groupTargets]),
     };
   });
   const legacyFishProfiles = legacyProfiles.map(profile => {
