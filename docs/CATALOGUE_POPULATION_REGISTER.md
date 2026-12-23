@@ -382,3 +382,13 @@ The temporary duplicate research-candidate additions were removed. Instead, `src
 - GitHub Pages deployment run https://github.com/spanseg-gif/AA/actions/runs/51389865170 completed successfully: build/package, publish and live homepage/bundle/deployed-commit verification all passed.
 - Live app: https://spanseg-gif.github.io/AA/.
 - Remaining 17 source-group rows are still partial or held. Do not mark the 655-entry Base44 reconciliation fully resolved until each residual label is either matched, excluded under the aquarium-only scope, or explicitly retained as unresolved with provenance.
+
+
+## Base44 source-group identity recovery — 23 December 2026
+
+- Added seven research-only candidates from exact supplier OCR: five named `Parosphromenus` species, `Gastromyzon punctulatus` (Spotted Borneo Sucker), and genus-level `Ancistrus sp.` (Brushmouth trade label).
+- Crosswalked the koi variety group to existing `cyprinus-carpio`; aquarium suitability remains held because koi are pond fish.
+- Identified Soldier Croaker as `Nibea soldado`; maximum size and coastal/estuarine ecology do not establish home-aquarium suitability, so no stocking profile was created.
+- Preserved unresolved supplier fragments rather than inventing identities: the Cherry Spotted Pygmy Licorice Gourami, shortbody red rainbowfish, generic Borneo Hillstream, generic pencilfish and hatchetfish, mixed snail/shrimp varieties, and remaining group fragments.
+- New candidates have no image assignments; image search/rights verification is a separate task. All are research candidates, not completed profiles or compatibility inputs.
+- Source-only review queue remains open; no claim of full 655-entry resolution is made.
