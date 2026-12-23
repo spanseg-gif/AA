@@ -117,4 +117,42 @@ export const MARINE_PLANT_BATCH_18: PlantCatalogueRecord[] = [
     batch: 18,
     status: 'Research preview — not yet a completed care profile'
   }
+  },
+  {
+    id: 'ulva-lactuca',
+    commonName: 'Sea Lettuce',
+    scientificName: 'Ulva lactuca',
+    aliases: ['Sea lettuce algae'],
+    subcategory: 'Macroalgae',
+    summary: 'A sheet-forming green marine macroalga found attached to hard surfaces in coastal water. In aquaria it can be grown as a macroalgae specimen or harvested for suitable herbivores, but loose fragments can enter filters.',
+    care: {
+      growthForm: 'Thin, bright-green, sheet-like blade',
+      placement: 'Attach or allow to rest in a well-lit marine macroalgae area with suitable water movement',
+      growthRate: 'Fast when light and nutrients are sufficient',
+      lightDemand: 'Moderate',
+      co2Demand: 'No routine CO₂ injection established for normal marine aquarium use',
+      typicalHeight: 'Variable sheet size; trim and remove excess growth',
+      plantingOrAttachment: 'Can attach to hard surfaces; do not bury',
+      propagation: 'Fragments can grow under suitable conditions',
+      notes: [
+        'Provide water movement and remove decaying or trapped fragments.',
+        'Rapid growth can help export nutrients when harvested.',
+        'The image identifies U. lactuca; care observations from genus-level marine-aquarium guidance should not be treated as a complete species-specific profile.'
+      ]
+    },
+    waterTypes: ['Marine'],
+    evidenceUrl: 'https://www.petco.com/content/content-hub/home/articlePages/caresheets/aquatic-plant/Marine-Aquatic-Plant-Macroalgae.html',
+    evidenceLabel: 'Petco marine macroalgae care sheet — Ulva genus and marine aquarium care context',
+    evidenceLevel: 'Moderate',
+    imageStatus: 'Image reuse terms verified',
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Sea_lettuce_in_Brofjorden_2.jpg?width=900',
+    imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Sea_lettuce_in_Brofjorden_2.jpg',
+    imageCredit: 'W.carter',
+    imageLicense: 'CC0 1.0 Universal',
+    imageLicenseUrl: 'https://creativecommons.org/publicdomain/zero/1.0/',
+    imageNote: 'Commons caption identifies Ulva lactuca growing on a marine quay; uploader dedicated the image to CC0 1.0.',
+    southAfricaRegulatoryReview: 'Pending — verify current South African import, possession, trade and biosecurity requirements before any availability guidance.',
+    batch: 18,
+    status: 'Research preview — not yet a completed care profile'
+  }
 ];
