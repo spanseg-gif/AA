@@ -332,7 +332,7 @@ function plantSubcategoryFor(row: Row, waterTypes: string[]): string {
     'other freshwater plants': 'Other freshwater plants',
     'other submerged and marginal plants': 'Other submerged and marginal plants',
   };
-  const mapped = aliases[raw] || row.subcategory || '';
+  const mapped = aliases[raw] || '';
   const freshwaterPlantLabels = new Set(WATER_TYPE_CATEGORIES.Freshwater.find(item => item.id === 'plants')?.subcategories || []);
   return freshwaterPlantLabels.has(mapped) ? mapped : 'Other freshwater plants';
 }
@@ -589,20 +589,12 @@ export function buildBase44ImportedRecords(existingRecords: CanonicalLike[]): Ca
   // This legacy source row is a collection-level Rabbit Snail label, not a
   // separate taxon. Preserve it as provenance on the canonical Tylomelania group.
   const sourceRecordTargets: Record<string, string> = {
+    // Collection-level records that describe one parent organism.
     '6b229f637a3bf58651461bae': 'tylomelania spp',
     '6b229f637a3bf58651461bb4': 'carassius auratus',
     '6b229f637a3bf58651461ba9': 'trichogaster lalius',
     '6b229f637a3bf58651461b94': 'poecilia reticulata',
     '6b229f637a3bf58651461b95': 'poecilia wingei',
-    '6b229ef6a0323e013649c589': 'osteogaster aenea',
-    '6b229ef6a0323e013649c588': 'hoplisoma sterbai',
-    '6b229ef6a0323e013649c5ae': 'danio rerio',
-    '6b229ef6a0323e013649c5a0': 'danio rerio',
-    '6b229ef6a0323e013649c5ab': 'puntigrus tetrazona',
-    '6b229ef6a0323e013649c59b': 'puntigrus tetrazona',
-    '6b229ef6a0323e013649c566': 'paracheirodon innesi',
-    '6b229eaae1f555314a5629fc': 'pterophyllum scalare',
-    '6b229eaae1f555314a5629f4': 'cyphotilapia frontosa',
   };
   const findMatch = (row: Row) => {
     const sourceTarget = sourceRecordTargets[String(row.id || '')];
@@ -677,7 +669,20 @@ export function buildBase44ImportedRecords(existingRecords: CanonicalLike[]): Ca
   // but never expose it as a catalogue organism.
   const nonSpeciesSourceIds = new Set<string>(BASE44_SOURCE_ONLY_REVIEW_IDS);
 
-  for (const row of entries) {
+  const importPriority: Record<string, number> = {
+    species: 0,
+    variety: 1,
+    genus_group: 2,
+    species_group: 3,
+    variety_group: 4,
+    trade_name: 5,
+    hybrid: 6,
+  };
+  const orderedEntries = [...entries].sort((a, b) =>
+    (importPriority[String(a.entry_type || '')] ?? 7) - (importPriority[String(b.entry_type || '')] ?? 7)
+  );
+
+  for (const row of orderedEntries) {
     if (nonSpeciesSourceIds.has(String(row.id || ''))) continue;
     const sci = normaliseScientificIdentity(row.scientific_name);
     const linkedLegacy = row.linked_fish_profile_id ? profileById.get(String(row.linked_fish_profile_id)) : undefined;
