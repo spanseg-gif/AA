@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-23T13:24:15.296Z",
-  "sourceCommit": "9559ed40a257045be2d20f1828d07bc9a1971886",
+  "generatedAt": "2026-12-23T13:36:56.414Z",
+  "sourceCommit": "e62a9de0ae64c5f391143be99360cea1a806a91e",
   "categories": {
     "fish": {
       "label": "Fish",
@@ -10,8 +10,13 @@
       "recordsWithoutImages": 1009,
       "imageCoveragePercent": 14,
       "imageStatusCounts": {
-        "status_missing": 164,
-        "no_image_assigned": 1009
+        "status_missing": 100,
+        "needs_review": 37,
+        "cleared": 27,
+        "no_match_found": 7,
+        "no_image_assigned": 1000,
+        "rejected_identity": 1,
+        "permission_required": 1
       },
       "recordIds": [
         "acanthicus-adonis",
@@ -1526,7 +1531,8 @@
       "recordsWithoutImages": 17,
       "imageCoveragePercent": 26.1,
       "imageStatusCounts": {
-        "no_image_assigned": 17,
+        "no_image_assigned": 16,
+        "needs_review": 1,
         "status_missing": 6
       },
       "recordIds": [
@@ -1578,8 +1584,11 @@
       "recordsWithoutImages": 27,
       "imageCoveragePercent": 44.9,
       "imageStatusCounts": {
-        "status_missing": 22,
-        "no_image_assigned": 27
+        "needs_review": 20,
+        "no_match_found": 6,
+        "cleared": 1,
+        "no_image_assigned": 21,
+        "status_missing": 1
       },
       "recordIds": [
         "anentome-helena",
@@ -1707,13 +1716,14 @@
     },
     "plants": {
       "label": "Plants",
-      "totalRecords": 334,
-      "recordsWithImages": 107,
+      "totalRecords": 338,
+      "recordsWithImages": 111,
       "recordsWithoutImages": 227,
-      "imageCoveragePercent": 32,
+      "imageCoveragePercent": 32.8,
       "imageStatusCounts": {
-        "status_missing": 107,
-        "no_image_assigned": 227
+        "Image reuse terms verified": 111,
+        "Not cleared — no image displayed": 218,
+        "no_image_assigned": 9
       },
       "recordIds": [
         "acorus-calamus",
@@ -1780,6 +1790,7 @@
         "ceratopteris-pteridoides",
         "ceratopteris-richardii",
         "ceratopteris-thalictroides",
+        "chaetomorpha-sp",
         "crassula-helmsii",
         "crepidomanes-minutum",
         "crinum-americanum",
@@ -1846,6 +1857,8 @@
         "fissidens-nobilis",
         "fontinalis-antipyretica",
         "glossostigma-elatinoides",
+        "gracilaria-parvispora",
+        "halimeda-opuntia",
         "helanthium-bolivianum",
         "helanthium-latifolius",
         "helanthium-tenellum",
@@ -2035,6 +2048,7 @@
         "thuidium-tamariscinum",
         "trapa-natans",
         "typha-minima",
+        "ulva-lactuca",
         "utricularia-australis",
         "utricularia-gibba",
         "utricularia-gracilis",
@@ -2073,6 +2087,7 @@
         "ceratophyllum-demersum",
         "ceratophyllum-submersum",
         "ceratopteris-thalictroides",
+        "chaetomorpha-sp",
         "crepidomanes-minutum",
         "crinum-calamistratum",
         "cryptocoryne-parva",
@@ -2087,6 +2102,8 @@
         "eriocaulon-cinereum",
         "fissidens-fontanus",
         "glossostigma-elatinoides",
+        "gracilaria-parvispora",
+        "halimeda-opuntia",
         "helanthium-tenellum",
         "heteranthera-zosterifolia",
         "hydrilla-verticillata",
@@ -2150,6 +2167,7 @@
         "spirodela-polyrhiza",
         "staurogyne-repens",
         "taxiphyllum-barbieri",
+        "ulva-lactuca",
         "utricularia-graminifolia",
         "utricularia-vulgaris",
         "vallisneria-americana",
@@ -2184,6 +2202,7 @@
         "https://commons.wikimedia.org/wiki/Special:FilePath/Cabomba_caroliniana_5447113.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Ceratophyllum_submersum.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Ceratopteris_thalictroides_kz01.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Chaetomorpha.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Christmas_moss_and_riccia_%2814441185564%29.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Common_Duckweed_%28Lemna_minor%29.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Crepidomanes_minutum_%284743439285%29.jpg?width=900",
@@ -2197,6 +2216,7 @@
         "https://commons.wikimedia.org/wiki/Special:FilePath/Eriocaulon_cinereum_%2810%29.JPG_-_Photo_by_V_C_Balakrishnan.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/F.fontanus.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Glossostigma_elatinoides_flower.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Gracilaria_parvispora.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Helanthium_tenellum_kz02.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Heteranthera_zosterifolia_kz03.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Hydrilla_verticillata_kz01_01.jpg?width=900",
@@ -2254,6 +2274,7 @@
         "https://commons.wikimedia.org/wiki/Special:FilePath/Sagittaria_subulata_kz04.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Salvinia_molesta_kz01.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Salvinia_natans_Salwinia_p%C5%82ywaj%C4%85ca_O%C5%82awa_2023-08-11_03.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Sea_lettuce_in_Brofjorden_2.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Starr_031108-3176_Salvinia_minima.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Utricularia_graminifolia.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Utricularia_vulgaris.jpg?width=900",
@@ -2261,6 +2282,7 @@
         "https://commons.wikimedia.org/wiki/Special:FilePath/Vallisneria_nana_%286968943781%29.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Vallisneria_spiralis.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Viviparous_Spikerush_iNaturalist.jpg?width=900",
+        "https://commons.wikimedia.org/wiki/Special:FilePath/Watercress_algae_(Halimeda_opuntia).jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Wolffia-Spirodela.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/WolffiaArrhiza1.jpg?width=900",
         "https://commons.wikimedia.org/wiki/Special:FilePath/Wolffia_globosa_joch9212872-fig-0001-m_cc_by_sa.jpg?width=900",
@@ -2325,27 +2347,27 @@
     "trigonostigma-espei"
   ],
   "totals": {
-    "organismRecords": 1589,
+    "organismRecords": 1593,
     "fishPreviewRecords": 7,
     "researchCandidates": 768,
     "repositoryDetailedDraftProfiles": 40,
     "repositoryPublishedProfiles": 0,
     "externalDatabaseProfileRecords": "not queried by this GitHub source inventory",
-    "plantRecords": 334,
+    "plantRecords": 338,
     "repositoryPlantSourceRecords": 340,
     "sourceModuleOrganismRecords": 1115,
     "base44ImportedRecords": 491,
-    "imageAssignments": 299,
-    "uniqueImageUrls": 297,
+    "imageAssignments": 303,
+    "uniqueImageUrls": 301,
     "recordsWithoutImages": 1290,
     "imageRights": {
-      "cleared": 0,
-      "needsReview": 0,
-      "permissionRequired": 0,
+      "cleared": 28,
+      "needsReview": 58,
+      "permissionRequired": 1,
       "notReusable": 0,
-      "rejectedIdentity": 0,
-      "noMatchFound": 0,
-      "assignedButStatusMissing": 299
+      "rejectedIdentity": 1,
+      "noMatchFound": 13,
+      "assignedButStatusMissing": 107
     }
   }
 }
