@@ -13,6 +13,7 @@ import {
 } from './data/aquarium-catalog';
 import MyAquarium from './components/MyAquarium';
 import CompatibilityAssessment from './components/CompatibilityAssessment';
+import AquaticPlantHealth from './components/AquaticPlantHealth';
 import { useAuth } from './auth/AuthContext';
 import AuthPanel from './components/AuthPanel';
 import ImageSearchPanel from './components/ImageSearchPanel';
@@ -25,7 +26,7 @@ type Tank = { id: string; name: string; waterType: string; volume: string; lengt
 type FaultReport = { id:string; tankName:string; symptom:string; affected:string; started:string; progress:string; changes:string; readings:string; createdAt:string };
 const DEMO_FISH = AQUARIUM_CATALOG.filter(record => record.kind === 'species').map(record => record.commonName);
 const SELECTABLE_CATALOGUE_ORGANISMS = AQUARIUM_CATALOG.filter(record => record.status !== 'legal-review' && (record.mainCategory !== 'Fish' || record.status === 'published') && (record.kind === 'species' || record.kind === 'research-candidate' || record.kind === 'plant')).sort((a,b) => a.commonName.localeCompare(b.commonName));
-type Page = 'Home' | 'Project Progress' | 'Research Library' | 'Fresh Water' | 'Marine Water' | 'Brackish Water' | 'Chemistry' | 'Food' | 'AI Search' | 'My Aquarium' | 'Beginner Tank' | 'Fault Finding' | 'Compatibility Checker';
+type Page = 'Home' | 'Project Progress' | 'Research Library' | 'Fresh Water' | 'Marine Water' | 'Brackish Water' | 'Chemistry' | 'Food' | 'AI Search' | 'My Aquarium' | 'Beginner Tank' | 'Fault Finding' | 'Plant Health' | 'Compatibility Checker';
 const primaryPages: { name: Page; icon: typeof Fish; description: string }[] = [
   { name: 'Fresh Water', icon: Waves, description: 'Explore freshwater fish, crustaceans, snails, plants and other life.' },
   { name: 'Marine Water', icon: Fish, description: 'Explore marine fish, reef life, corals, anemones and invertebrates.' },
@@ -428,7 +429,8 @@ function App() {
     'AI Search': 'Search by common name, scientific name, synonym, trade name or natural-language question.',
     'My Aquarium': 'Create tanks and test adding demo inhabitants. Preview data is stored locally in this browser only.',
     'Beginner Tank': 'A guided, step-by-step route from choosing a tank and preparing water to cycling, testing and safely introducing the first inhabitants.',
-    'Fault Finding': 'Describe symptoms and a timeline. Diagnostic guidance should explain possible causes and uncertainty.',
+    'Fault Finding': 'Describe symptoms and a timeline. Fault Finding connects plant, fish health, chemistry and equipment guidance as relevant.',
+    'Plant Health': 'Investigate aquatic plant melt, nutrient symptoms, rot, algae, pests and growing conditions. Save observations locally.',
     'Compatibility Checker': 'Review the inhabitants recorded in a tank or compare selected organisms using the connected local evidence. Missing species evidence remains clearly unresolved.',
   };
 
@@ -466,6 +468,7 @@ function App() {
           <button className={`nav-item ${active === 'My Aquarium' ? 'selected' : ''}`} onClick={() => navigate('My Aquarium')}><Waves size={18} /><span>My Aquarium</span></button>
           <button className={`nav-item ${active === 'Beginner Tank' ? 'selected' : ''}`} onClick={() => navigate('Beginner Tank')}><BookOpen size={18} /><span>Beginner Tank</span></button>
           <button className={`nav-item ${active === 'Fault Finding' ? 'selected' : ''}`} onClick={() => navigate('Fault Finding')}><AlertCircle size={18} /><span>Fault Finding</span></button>
+          <button className={`nav-item ${active === 'Plant Health' ? 'selected' : ''}`} onClick={() => navigate('Plant Health')}><Leaf size={18} /><span>Plant Health</span></button>
           <button className={`nav-item ${active === 'Compatibility Checker' ? 'selected' : ''}`} onClick={() => navigate('Compatibility Checker')}><HeartPulse size={18} /><span>Compatibility Checker</span></button>
           <div className="sidebar-foot"><span className="status-dot" /> GitHub development preview</div>
         </aside>
@@ -1047,6 +1050,8 @@ function App() {
                 </div>
               )}
 
+              {active === 'Plant Health' && <AquaticPlantHealth />}
+
               {active === 'Compatibility Checker' && (
                 <div className={`selection-block compatibility-panel${compatibilityCandidate ? " tank-context-active" : ""}`}>
                   <h2>Compatibility Checker</h2>
@@ -1122,9 +1127,6 @@ function App() {
                 </div>
               )}
 
-              {active === 'Fault Finding' && (
-                <div className="empty-state"><span className="empty-icon"><AlertCircle size={27} /></span><h2>Describe the problem</h2><p>Fault Finding will accept ordinary-language observations, a timeline and optional water readings. It will explain possible causes and uncertainty rather than claim an unverified diagnosis.</p><label className="search-box"><Search size={18} /><input placeholder="Describe what is happening in your aquarium…" /></label></div>
-              )}
             </section>
           )}
           <footer><strong className="footer-brand">Aquarium Adventure</strong><span className="footer-slogan">Your Addiction, Our Solution</span><span className="footer-meta">© Aquarium Adventure <span>•</span> GitHub development preview — catalogue records and personal data are not connected yet.</span></footer>
