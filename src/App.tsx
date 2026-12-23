@@ -186,7 +186,6 @@ const BATCH_001_FISH_GROUPS: Record<string, string> = {
   '07': 'Bettas',
   '08': 'Loaches',
   '09': 'Goldfish',
-  '11': 'Corydoras',
   '12': 'Other Corydoradinae',
   '13': 'Corydoras',
   '14': 'Corydoras',
