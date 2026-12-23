@@ -545,6 +545,27 @@ if (siteUrl) {
     report.browserDiagnostics=browserDiagnostics;
     const renderedAssignedUrls=[...renderedAssignedKeys].sort();
     const unmatchedAssignedUrls=uniqueUrls.filter(url=>!renderedAssignedKeys.has(normalizedImageKey(url)));
+    const duplicateImageMap = new Map();
+    for (const observation of imageObservations) {
+      const url = observation.src || observation.declared;
+      if (!observation.visible || !url || /\/brand\/aquarium-adventure-icon\.svg(?:[?#]|$)/i.test(url)) continue;
+      const key = String(observation.route || '') + '::' + normalizedImageKey(url);
+      const item = duplicateImageMap.get(key) || {
+        route: observation.route || '',
+        url: normalizedImageKey(url),
+        count: 0,
+        altTexts: new Set(),
+      };
+      item.count++;
+      if (observation.alt) item.altTexts.add(observation.alt);
+      duplicateImageMap.set(key, item);
+    }
+    const duplicateRenderedImageInstances = [...duplicateImageMap.values()]
+      .filter(item => item.count > 1)
+      .map(item => ({...item, altTexts:[...item.altTexts]}))
+      .sort((a,b) => b.count-a.count || a.route.localeCompare(b.route));
+    const duplicateRenderedImageElementCount = duplicateRenderedImageInstances
+      .reduce((total,item) => total + item.count - 1, 0);
     report.liveRendering={
       status:renderedAssignedUrls.length?'catalogue-images-rendered-across-all-tested-routes':'no-assigned-catalogue-images-rendered',
       renderedCatalogueImages:renderedAssignedUrls.length,
@@ -552,6 +573,9 @@ if (siteUrl) {
       totalRenderedImageElements:renderedImageUrls.size,
       assignedUniqueImageUrls:uniqueUrls.length,
       assignedUrlsNotObservedRendered:unmatchedAssignedUrls,
+      duplicateRenderedImageInstances:duplicateRenderedImageInstances.slice(0,200),
+      duplicateRenderedImageGroups:duplicateRenderedImageInstances.length,
+      duplicateRenderedImageElementCount,
       categoriesVisited,
       groupsVisited,
       detailEntriesOpened,
@@ -564,6 +588,10 @@ if (siteUrl) {
     if (renderedAssignedUrls.length===0 && uniqueUrls.length>0) failures.push('No assigned catalogue image was confirmed rendered after exhaustive route traversal.');
     if (detailEntriesOpened===0) failures.push('No organism detail entries were opened during live rendering verification.');
     if (unmatchedAssignedUrls.length) warnings.push(unmatchedAssignedUrls.length+' assigned image URLs were not observed rendered in the traversed UI; they remain unverified for live display.');
+    if (duplicateRenderedImageElementCount) {
+      const examples = duplicateRenderedImageInstances.slice(0,5).map(item => item.route+' ('+item.count+' copies)').join('; ');
+      warnings.push(duplicateRenderedImageElementCount+' repeated rendered image element(s) found on the same route. Examples: '+examples);
+    }
     await context.close();
   } catch (e) {
     report.browserDiagnostics=report.browserDiagnostics || {pageErrors:[],consoleErrors:[],failedRequests:[]};
