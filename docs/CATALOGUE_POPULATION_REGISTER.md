@@ -362,3 +362,13 @@ Source module: `src/data/marine-plant-catalogue.ts`.
 Canonical routing: `plants-algae` / “Marine plants and algae”.
 Live rendering: `src/App.tsx` now reads the canonical marine plant records and renders the photo, attribution, profile and care details instead of the former empty placeholder.
 Outstanding: seagrasses are not yet populated; add only after species-specific aquarium suitability and a suitable live image are verified. Latest build/deploy/live verification remains pending for the newest repair commit.
+
+
+## Base44 18 repair — Batch 55 (23 December 2026)
+
+Two explicit supplier identities missing from the GitHub research index have been added to `src/data/catalogue-research.ts` and the canonical read model:
+
+- `betta-macrostoma` — Brunei beauty betta; sourced from Base44 entry `6b229f637a3bf58651461ba2`.
+- `polypterus-senegalus` — Senegal/Cuvier’s bichir; sourced from Base44 entry `6b229f637a3bf58651461bac`. Albino remains a morph of the same species.
+
+Both are research candidates only, not completed care profiles or stocking recommendations. Taxonomy/husbandry references are recorded in the source data; South African legal/import/provenance checks and image rights remain outstanding. The remaining mixed OCR groups are still being reconciled individually. No deployment or live verification is claimed by this documentation checkpoint.
