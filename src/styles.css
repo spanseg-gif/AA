@@ -971,3 +971,36 @@
     overflow-x:hidden;
   }
 }
+
+
+/* Applied Aquatic Plant Health workflow */
+.plant-health-page{display:grid;gap:16px;max-width:980px}
+.plant-health-intro h2{margin-top:7px}
+.plant-health-safety{display:flex;align-items:flex-start;gap:9px;padding:12px;border-radius:10px;background:#fff6e9;color:#765b35;font-size:12px;line-height:1.6}
+.plant-health-safety svg{flex:0 0 auto;margin-top:2px}
+.plant-issue-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:14px 0}
+.plant-issue-tile{display:flex;align-items:center;justify-content:space-between;gap:10px;min-width:0;padding:13px;border:1px solid #dce8e0;border-radius:10px;background:#fff;color:#315648;text-align:left;font:650 12px 'DM Sans';cursor:pointer}
+.plant-issue-tile.active{border-color:#57917c;background:#edf6f0;box-shadow:inset 0 0 0 1px #57917c}
+.plant-issue-detail{padding:17px;border:1px solid #dce8e0;border-radius:12px;background:#fbfdfb}
+.plant-issue-detail h3{margin:6px 0 12px;color:#285247}
+.plant-issue-detail h4{margin:16px 0 6px;color:#315c4b;font-size:13px}
+.plant-issue-detail p,.plant-issue-detail li{color:#5e766c;font-size:12px;line-height:1.65}
+.plant-issue-detail ul,.plant-issue-detail ol{padding-left:21px}
+.plant-health-intake label{display:flex;flex-direction:column;gap:6px;margin:12px 0;color:#45685a;font-size:11px;font-weight:700}
+.plant-health-intake input,.plant-health-intake textarea,.plant-health-intake select{width:100%;min-width:0;box-sizing:border-box;border:1px solid #d7e4dc;border-radius:9px;padding:10px 12px;background:#fff;color:#24483d;font:13px 'DM Sans'}
+.plant-health-intake textarea{min-height:82px;resize:vertical}
+.plant-intake-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.plant-log-message{padding:10px;border-radius:8px;background:#edf7f0;color:#38674e;font-size:12px}
+.plant-source-list{display:grid;gap:8px;margin-top:12px}
+.plant-source-list article{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px;border:1px solid #e1ebe4;border-radius:9px;background:#fff}
+.plant-source-list article div{display:grid;gap:4px;min-width:0}
+.plant-source-list strong{font-size:12px;color:#315648}
+.plant-source-list small{font-size:10px;color:#83958c}
+.plant-source-list a{flex:0 0 auto;color:#34745d;font-size:11px;text-decoration:underline}
+.fault-plant-link{display:flex;align-items:center;gap:11px;margin:14px 0;padding:13px;border:1px solid #d8e8dd;border-radius:11px;background:#f5faf6;color:#315648}
+.fault-plant-link>svg{flex:0 0 auto}
+.fault-plant-link>span{display:grid;gap:3px;flex:1;min-width:0}
+.fault-plant-link strong{font-size:12px}
+.fault-plant-link small{font-size:11px;line-height:1.5;color:#70877b}
+.fault-plant-link button{flex:0 0 auto;white-space:normal}
+@media(max-width:640px){.plant-issue-grid,.plant-intake-grid{grid-template-columns:1fr}.plant-source-list article{align-items:flex-start;flex-direction:column}.fault-plant-link{align-items:flex-start;flex-wrap:wrap}.fault-plant-link button{width:100%;justify-content:center}}
