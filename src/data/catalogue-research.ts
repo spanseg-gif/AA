@@ -13,7 +13,7 @@ export type CatalogueResearchCandidate = {
   summary: string;
   caution: string;
   sourceUrl: string;
-  batch: 1 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54;
+  batch: 1 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55;
   aliases?: string[];
   references?: string[];
   researchNotes?: string[];
@@ -1011,6 +1011,44 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
     imageNotes: 'A species-matched photo was located on Fishipedia, but a reusable licence was not established; do not copy it into AA.',
     reviewedOn: '2026-12-22',
     batch: 54,
+    status: 'Research candidate — not verified for stocking advice'
+  },,
+  {
+    id: 'betta-macrostoma',
+    commonName: 'Brunei beauty betta',
+    scientificName: 'Betta macrostoma',
+    aliases: ['Brunei Beauty', 'Brunei beauty betta', 'Macrostoma betta'],
+    waterTypes: ['Freshwater'],
+    waterTypeReviewBatch: 55,
+    waterTypeReferences: ['https://www.seriouslyfish.com/species/betta-macrostoma/'],
+    category: 'Fish',
+    subcategory: 'Other freshwater fish',
+    summary: 'A large, paternal-mouthbrooding wild Betta endemic to Brunei and the northern tip of Sarawak, Borneo. It inhabits shaded, still pools in rainforest streams and waterfalls, with very soft, acidic water.',
+    caution: 'Can reach about 10 cm standard length. Specialist husbandry: Seriously Fish gives 20–25°C, pH 4.0–6.0, 0–5 dGH and an 80 × 30 cm aquarium footprint for a pair. It is not a standard community fish; keep locality forms distinct and verify captive-bred provenance. Seriously Fish reports Vulnerable status and an export ban from Brunei; South African import/legal status still requires separate review.',
+    sourceUrl: 'https://www.seriouslyfish.com/species/betta-macrostoma/',
+    references: ['https://www.seriouslyfish.com/species/betta-macrostoma/'],
+    researchNotes: ['Base44 source entry 6b229f637a3bf58651461ba2 explicitly includes “Cupang Macrostoma (Pair)” in the preserved Part 5/5 supplier transcription.', 'This is a genuinely missing candidate: no Betta macrostoma record existed in the GitHub research index before this batch.', 'Paternal mouthbrooder. Locality-specific populations should not be mixed casually.', 'IUCN status, Brunei export restriction, captive-bred provenance and South African import requirements must be rechecked before stocking advice.'],
+    reviewedOn: '2026-12-23',
+    batch: 55,
+    status: 'Research candidate — not verified for stocking advice'
+  },
+  {
+    id: 'polypterus-senegalus',
+    commonName: 'Senegal bichir',
+    scientificName: 'Polypterus senegalus',
+    aliases: ['Cuvier’s bichir', "Cuvier's bichir", 'Gray bichir', 'Grey bichir', 'Senegal bichir'],
+    waterTypes: ['Freshwater'],
+    waterTypeReviewBatch: 55,
+    waterTypeReferences: ['https://www.seriouslyfish.com/species/polypterus-senegalus/', 'https://www.fishbase.org/summary/Polypterus_senegalus.html'],
+    category: 'Fish',
+    subcategory: 'Other freshwater fish',
+    summary: 'A large African freshwater bichir from slow-moving swamps, marshes and lagoons. It is a bottom-oriented predator that may take fish small enough to swallow.',
+    caution: 'Reaches about 50 cm standard length. Seriously Fish recommends a very large aquarium with a 150 × 60 cm base, 24–28°C, pH 6.2–7.8 and 5–20 dGH. It needs a secure lid and is unsuitable for ordinary small-fish community tanks. The supplier’s albino listing is a colour morph of this species, not a separate taxon.',
+    sourceUrl: 'https://www.seriouslyfish.com/species/polypterus-senegalus/',
+    references: ['https://www.seriouslyfish.com/species/polypterus-senegalus/', 'https://www.fishbase.org/summary/Polypterus_senegalus.html', 'https://biotopeaquariumproject.com/fish/polypterus-senegalus-kdsoleimani/'],
+    researchNotes: ['Base44 source entry 6b229f637a3bf58651461bac and the preserved Part 5/5 supplier transcription explicitly name Cuvier’s Bichir and an albino form.', 'Cuvier’s bichir is a documented common name for Polypterus senegalus; the accepted species name is retained.', 'Do not create a second species record for the albino morph.', 'South African legal/import status, captive-bred provenance and image rights remain unreviewed.'],
+    reviewedOn: '2026-12-23',
+    batch: 55,
     status: 'Research candidate — not verified for stocking advice'
   },
 ];
