@@ -7,12 +7,12 @@ import type { PlantCatalogueRecord } from './plant-catalogue';
  */
 export const MARINE_PLANT_BATCH_18: PlantCatalogueRecord[] = [
   {
-    id: 'chaetomorpha-linum',
+    id: 'chaetomorpha-sp',
     commonName: 'Spaghetti Algae',
-    scientificName: 'Chaetomorpha linum',
+    scientificName: 'Chaetomorpha sp.',
     aliases: ['Chaeto', 'Green wire algae'],
     subcategory: 'Macroalgae',
-    summary: 'A marine filamentous green alga commonly grown in a refugium. Its tangled, wiry growth provides habitat for small microcrustaceans and can export nutrients when harvested.',
+    summary: 'A marine filamentous green alga of the genus Chaetomorpha, commonly grown in a refugium. Its tangled, wiry growth provides habitat for small microcrustaceans and can export nutrients when harvested.',
     care: {
       growthForm: 'Unbranched filamentous macroalga forming loose tangled masses',
       placement: 'Refugium or algae chamber; may be kept in a display only where its growth and appearance are suitable',
@@ -25,12 +25,12 @@ export const MARINE_PLANT_BATCH_18: PlantCatalogueRecord[] = [
       notes: [
         'Provide good water movement through the clump and remove trapped detritus.',
         'Harvest excess growth to export nutrients from the system.',
-        'Do not treat all Chaetomorpha species as interchangeable; this record is for C. linum.'
+        'The aquarium photograph identifies Chaetomorpha at genus level only; the exact species of a trade clump must be confirmed separately.'
       ]
     },
     waterTypes: ['Marine'],
     evidenceUrl: 'https://www.algaebarn.com/blog/macro-algae/an-overview-of-the-green-alga-chaetomorpha/',
-    evidenceLabel: 'AlgaeBarn — Chaetomorpha identification and refugium husbandry',
+    evidenceLabel: 'AlgaeBarn — genus-level Chaetomorpha refugium guidance; not a species-specific care profile',
     evidenceLevel: 'Moderate',
     imageStatus: 'Image reuse terms verified',
     imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Chaetomorpha.jpg?width=900',
@@ -38,7 +38,7 @@ export const MARINE_PLANT_BATCH_18: PlantCatalogueRecord[] = [
     imageCredit: 'Tappinen',
     imageLicense: 'GNU Free Documentation License 1.2 or later',
     imageLicenseUrl: 'https://www.gnu.org/licenses/old-licenses/fdl-1.2.html',
-    imageNote: 'Commons file description identifies green Chaetomorpha algae in a reef-tank refugium. The file page offers GFDL 1.2 or later.',
+    imageNote: 'Genus-level photograph of green Chaetomorpha algae in a reef-tank refugium; it does not establish the exact species. The file page offers GFDL 1.2 or later.',
     southAfricaRegulatoryReview: 'Pending — verify current South African import, possession, trade and biosecurity requirements before any availability guidance.',
     batch: 18,
     status: 'Research preview — not yet a completed care profile'
