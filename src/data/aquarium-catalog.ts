@@ -17,6 +17,7 @@ import { FOOD_PRODUCT_PREVIEW as SOURCE_FOOD_PRODUCTS, CHEMISTRY_PRODUCT_PREVIEW
 import { TREATMENT_GUIDES as SOURCE_TREATMENT_GUIDES, FOOD_GUIDES as SOURCE_FOOD_GUIDES, FEEDING_GUILDS as SOURCE_FEEDING_GUILDS, LEARNING_SOURCES as SOURCE_LEARNING_SOURCES, type TreatmentGuide, type FoodGuide } from './learning-guides';
 import { buildBase44ImportedRecords, buildBase44ReconciliationAudit, BASE44_IMPORT_COUNTS } from './base44-import';
 import { FRESHWATER_PLANT_BATCH_01, FRESHWATER_PLANT_BATCH_02, FRESHWATER_PLANT_BATCH_03, FRESHWATER_PLANT_BATCH_04, FRESHWATER_PLANT_BATCH_05, FRESHWATER_PLANT_BATCH_06, FRESHWATER_PLANT_BATCH_07, FRESHWATER_PLANT_BATCH_08, FRESHWATER_PLANT_BATCH_09, FRESHWATER_PLANT_BATCH_10, FRESHWATER_PLANT_BATCH_11, FRESHWATER_PLANT_BATCH_12, FRESHWATER_PLANT_BATCH_13, FRESHWATER_PLANT_BATCH_14, FRESHWATER_PLANT_BATCH_15, FRESHWATER_PLANT_BATCH_16, FRESHWATER_PLANT_BATCH_17, type PlantCatalogueRecord } from './plant-catalogue';
+import { MARINE_PLANT_BATCH_18 } from './marine-plant-catalogue';
 
 export { WATER_TYPE_CATEGORIES, WATER_TYPES, WATER_TYPE_LABELS, CHEMISTRY_DIRECTORY };
 export type { WaterType } from '../domain/taxonomy';
@@ -145,7 +146,7 @@ const researchRecords: CanonicalCatalogueRecord[] = SOURCE_RESEARCH_CANDIDATES
   });
 
 
-const plantRecords: CanonicalCatalogueRecord[] = [...FRESHWATER_PLANT_BATCH_01, ...FRESHWATER_PLANT_BATCH_02, ...FRESHWATER_PLANT_BATCH_03, ...FRESHWATER_PLANT_BATCH_04, ...FRESHWATER_PLANT_BATCH_05, ...FRESHWATER_PLANT_BATCH_06, ...FRESHWATER_PLANT_BATCH_07, ...FRESHWATER_PLANT_BATCH_08, ...FRESHWATER_PLANT_BATCH_09, ...FRESHWATER_PLANT_BATCH_10, ...FRESHWATER_PLANT_BATCH_11, ...FRESHWATER_PLANT_BATCH_12, ...FRESHWATER_PLANT_BATCH_13, ...FRESHWATER_PLANT_BATCH_14, ...FRESHWATER_PLANT_BATCH_15, ...FRESHWATER_PLANT_BATCH_16, ...FRESHWATER_PLANT_BATCH_17]
+const plantRecords: CanonicalCatalogueRecord[] = [...FRESHWATER_PLANT_BATCH_01, ...FRESHWATER_PLANT_BATCH_02, ...FRESHWATER_PLANT_BATCH_03, ...FRESHWATER_PLANT_BATCH_04, ...FRESHWATER_PLANT_BATCH_05, ...FRESHWATER_PLANT_BATCH_06, ...FRESHWATER_PLANT_BATCH_07, ...FRESHWATER_PLANT_BATCH_08, ...FRESHWATER_PLANT_BATCH_09, ...FRESHWATER_PLANT_BATCH_10, ...FRESHWATER_PLANT_BATCH_11, ...FRESHWATER_PLANT_BATCH_12, ...FRESHWATER_PLANT_BATCH_13, ...FRESHWATER_PLANT_BATCH_14, ...FRESHWATER_PLANT_BATCH_15, ...FRESHWATER_PLANT_BATCH_16, ...FRESHWATER_PLANT_BATCH_17, ...MARINE_PLANT_BATCH_18]
   // Waterblommetjie and Brookweed are currently documented for pond/marginal
   // or emersed growth, not reliable permanent submerged aquarium culture.
   .filter(record => ![
@@ -170,8 +171,8 @@ const plantRecords: CanonicalCatalogueRecord[] = [...FRESHWATER_PLANT_BATCH_01, 
   id: record.id,
   kind: 'plant',
   domain: 'Organisms',
-  categoryId: 'plants',
-  mainCategory: 'Aquatic plants',
+  categoryId: record.waterTypes.includes('Marine') && !record.waterTypes.includes('Freshwater') ? 'plants-algae' : 'plants',
+  mainCategory: record.waterTypes.includes('Marine') && !record.waterTypes.includes('Freshwater') ? 'Marine plants and algae' : record.waterTypes.includes('Brackish') && !record.waterTypes.includes('Freshwater') ? 'Suitable plants' : 'Aquatic plants',
   subcategory: record.subcategory,
   subcategoryId: slug(record.subcategory),
   commonName: record.commonName,
