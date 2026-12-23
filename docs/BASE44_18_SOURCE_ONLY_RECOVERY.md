@@ -22,7 +22,7 @@ Rule: retain the original Base44 IDs and provenance; map only identities support
 | `6b229e6db036b8ede7aa59ce` | Discus supplier variety group | Link the group to the existing imported discus record `base44-6b2671a719d46622c9672504` (`Symphysodon aequifasciatus`) as a provisional parent match. Exact strain labels and possible alternative species remain unverified. | Partial; existing discus record linked, strains held |
 | `6b229ef6a0323e013649c593` | Brushmouth Pleco | The exact generic trade label “Brushmouth Pleco” matches the existing genus-level research candidate `ancistrus-sp` (`Ancistrus sp.`). No species or L-number is inferred; it remains distinct from species-level `Ancistrus temminckii`. | Resolved at genus level; no duplicate record created |
 | `6b229ef6a0323e013649c58a` | Borneo Hillstream Loach / Borneo Sucker | Added `gastromyzon-punctulatus` for the explicit “Spotted Borneo Sucker” fragment, supported by GBIF and FishBase. The separate generic “Borneo Hillstream” label remains unresolved because common trade names cover multiple species and mixed shipments. | Partial; one named species allocated, generic label held |
-| `6b229ef6a0323e013649c57f` | Corydoras unresolved supplier group | Link explicit Sterbai and Pygmy identities to `hoplisoma-sterbai` and `gastrodermus-pygmaeus`; preserve existing Base44 entries for Albino Sterbai, Sterbai Corydoras, Venezuela Orange and Red Laser under their original IDs. Other damaged labels remain unresolved; no unsupported species assignment. | Partial; identifiable records crosswalked, remaining labels held |
+| `6b229ef6a0323e013649c57f` | Corydoras unresolved supplier group | Link exact supplier labels to existing records: Sterbai → `hoplisoma-sterbai`; Pygmy Cory → `gastrodermus-pygmaeus`; Peppered Cory → `hoplisoma-paleatum`; Bandit Cory → `hoplisoma-metae`; Flag-tailed Panda Cory → `hoplisoma-oiapoquense`. Preserve existing Base44 entries for Albino Sterbai, Sterbai Corydoras and Venezuela Orange under their original IDs. Do not assign the generic Leopard Cory label to `H. julii` or `H. trilineatum` without identification; Red Laser, Emerald Brochis and other damaged labels remain unresolved. | Partial; identifiable records crosswalked, remaining labels held |
 | `6b229ef6a0323e013649c574` | Pencilfish unresolved | The preserved supplier text is OCR-damaged around the pencilfish names and does not securely establish Beckford's pencilfish. Keep generic and damaged labels unresolved; do not force a match to `Nannostomus beckfordi`. | Held for source-image identification |
 | `6b229ef6a0323e013649c56f` | Hatchetfish unresolved | The supplier label is only “Hatchet fish”; it does not identify `Gasteropelecus sternicla` or another species. Keep it unresolved. | Held for source-image identification |
 | `6b22afe4e64ed8e9a6fdda0c` | Sea Hare | Retain as a marine mollusc family-level record (`Aplysiidae`); do not classify as freshwater snail. Species-specific suitability and care remain unverified. | Correct category/domain; hold from stocking advice |
@@ -69,3 +69,16 @@ The earlier note saying koi was crosswalked to `cyprinus-carpio` is superseded: 
 ## Additional confirmed source-row resolution — 23 December 2026
 
 The original Part 4/5 transcription confirms the exact supplier label “Brushmouth Pleco”. It is now resolved to the pre-existing `ancistrus-sp` research candidate because that record is explicitly genus-level and lists Brushmouth Pleco as an alias. This is a valid generic-level match; no species or L-number is inferred. The source row is no longer in source-only review, and no duplicate record was created.
+
+
+## Corydoras source-row crosswalk expansion — 23 December 2026
+
+The original Part 4/5 supplier transcription names several Corydoras directly. The source group is now cross-referenced to existing candidates for the exact labels Peppered Cory (`Hoplisoma paleatum`), Bandit Cory (`Hoplisoma metae`) and Flag-tailed Panda Cory (`Hoplisoma oiapoquense`), in addition to Sterbai and Pygmy Cory already crosswalked.
+
+Ambiguous labels remain unassigned:
+- “Leopard Cory” is not enough to distinguish `Hoplisoma julii` from the frequently confused `H. trilineatum`.
+- “Red Laser Cory” does not establish a species-level identity.
+- “Emerald Brochis” is not assigned to a guessed Brochis species.
+- “Venezuela Orange” remains attached to its existing supplier record while its species-level identity is reviewed; do not force a colour-form label into a scientific name.
+
+This expands the provenance links only. It does not create duplicate records, change category structure, or mark the Corydoras source group fully resolved.
