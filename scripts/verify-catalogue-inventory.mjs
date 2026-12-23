@@ -497,6 +497,39 @@ if (siteUrl) {
     const homeVisible = await page.locator('button.home-world-card').count().catch(()=>0);
     browserDiagnostics.homeVisible=homeVisible>=3;
     await page.screenshot({path:'/tmp/aa-mobile-home.png',fullPage:true});
+
+    // Capture the actual My Aquarium workspace at a desktop viewport as well.
+    // Tank records are local to each browser, so use an isolated temporary test tank.
+    let desktopLayoutReview={status:'not-captured'};
+    try {
+      const desktopContext=await browser.newContext({viewport:{width:1440,height:1000},deviceScaleFactor:1});
+      const desktopPage=await desktopContext.newPage();
+      await desktopPage.goto(siteUrl,{waitUntil:'networkidle',timeout:60000});
+      await desktopPage.locator('button.nav-item').filter({hasText:'My Aquarium'}).click();
+      await desktopPage.locator('.tank-create-panel .tank-form input').fill('Desktop layout review');
+      await desktopPage.locator('.tank-create-panel .tank-form button').click();
+      await desktopPage.locator('.tank-card').first().waitFor({state:'visible',timeout:15000});
+      await desktopPage.locator('.tank-card button.text-button').filter({hasText:'Open tank workspace'}).click();
+      await desktopPage.locator('.tank-workspace').waitFor({state:'visible',timeout:15000});
+      const dashboardToggles=desktopPage.locator('button.tank-dashboard-toggle');
+      for(let i=0;i<await dashboardToggles.count();i++) await dashboardToggles.nth(i).click();
+      await desktopPage.waitForTimeout(250);
+      await desktopPage.screenshot({path:'/tmp/aa-desktop-my-aquarium.png',fullPage:true});
+      desktopLayoutReview=await desktopPage.evaluate(()=>({
+        status:'captured',
+        viewportWidth:window.innerWidth,
+        documentWidth:document.documentElement.scrollWidth,
+        contentWidth:document.querySelector('.main-content')?.getBoundingClientRect().width || 0,
+        aquariumPanelWidth:document.querySelector('.my-aquarium-panel')?.getBoundingClientRect().width || 0,
+        workspaceWidth:document.querySelector('.tank-workspace')?.getBoundingClientRect().width || 0,
+        horizontalOverflow:document.documentElement.scrollWidth>window.innerWidth
+      }));
+      await desktopContext.close();
+    } catch(e) {
+      desktopLayoutReview={status:'capture-failed',error:String(e.message||e)};
+      warnings.push('Desktop My Aquarium screenshot could not be captured: '+String(e.message||e));
+    }
+    report.desktopLayoutReview=desktopLayoutReview;
     browserDiagnostics.rootText=(await page.locator('#root').innerText().catch(()=>'' )).slice(0,3000);
     report.browserDiagnostics=browserDiagnostics;
     const renderedAssignedUrls=[...renderedAssignedKeys].sort();
