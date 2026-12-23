@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-22T11:54:52.015Z",
-  "sourceCommit": "eb5b886b4ee7f4b9e1b10c83ecf4b7229b58c49c",
+  "generatedAt": "2026-12-23T06:32:45.469Z",
+  "sourceCommit": "4b123207fae3e60ac66626fa3df52e2302d17891",
   "categories": {
     "fish": {
       "label": "Fish",
-      "totalRecords": 735,
+      "totalRecords": 734,
       "recordsWithImages": 44,
-      "recordsWithoutImages": 691,
+      "recordsWithoutImages": 690,
       "imageCoveragePercent": 6,
       "imageStatusCounts": {
         "status_missing": 7,
         "needs_review": 10,
         "cleared": 27,
         "no_match_found": 7,
-        "no_image_assigned": 682,
+        "no_image_assigned": 681,
         "rejected_identity": 1,
         "permission_required": 1
       },
@@ -166,7 +166,6 @@
         "paracheirodon-innesi",
         "paracyprichromis-nigripinnis",
         "peckoltia-compta",
-        "periophthalmus-barbarus",
         "phenacogrammus-interruptus",
         "placidochromis-phenochilus",
         "pleco-l001",
@@ -850,18 +849,20 @@
     },
     "shrimp": {
       "label": "Shrimp",
-      "totalRecords": 6,
+      "totalRecords": 7,
       "recordsWithImages": 0,
-      "recordsWithoutImages": 6,
+      "recordsWithoutImages": 7,
       "imageCoveragePercent": 0,
       "imageStatusCounts": {
-        "no_image_assigned": 6
+        "no_image_assigned": 6,
+        "needs_review": 1
       },
       "recordIds": [
         "ancylocaris-brevicarpalis",
         "lysmata-amboinensis",
         "lysmata-debelius",
         "lysmata-wurdemanni",
+        "neocaridina-palmata",
         "stenopus-hispidus",
         "thor-amboinensis"
       ],
@@ -870,22 +871,24 @@
     },
     "snails": {
       "label": "Snails and molluscs",
-      "totalRecords": 27,
+      "totalRecords": 29,
       "recordsWithImages": 17,
-      "recordsWithoutImages": 10,
-      "imageCoveragePercent": 63,
+      "recordsWithoutImages": 12,
+      "imageCoveragePercent": 58.6,
       "imageStatusCounts": {
         "needs_review": 16,
-        "no_match_found": 10,
+        "no_match_found": 12,
         "cleared": 1
       },
       "recordIds": [
         "anentome-helena",
         "clithon-corona",
+        "clithon-diadema",
         "faunus-ater",
         "helisoma-duryi",
         "melanoides-tuberculata",
         "pomacea-diffusa",
+        "vittina-semiconica",
         "za-marine-cerithium-citrinum",
         "za-marine-clanculus-atricatena",
         "za-marine-conus-biliosus",
@@ -1618,23 +1621,23 @@
     "trigonostigma-espei"
   ],
   "totals": {
-    "organismRecords": 1113,
+    "organismRecords": 1115,
     "fishPreviewRecords": 7,
-    "researchCandidates": 766,
+    "researchCandidates": 768,
     "repositoryDetailedDraftProfiles": 40,
     "repositoryPublishedProfiles": 0,
     "externalDatabaseProfileRecords": "not queried by this GitHub source inventory",
     "plantRecords": 340,
     "imageAssignments": 181,
     "uniqueImageUrls": 181,
-    "recordsWithoutImages": 932,
+    "recordsWithoutImages": 934,
     "imageRights": {
       "cleared": 28,
-      "needsReview": 26,
+      "needsReview": 27,
       "permissionRequired": 1,
       "notReusable": 0,
       "rejectedIdentity": 1,
-      "noMatchFound": 17,
+      "noMatchFound": 19,
       "assignedButStatusMissing": 7
     }
   }
