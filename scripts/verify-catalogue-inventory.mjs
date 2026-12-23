@@ -158,6 +158,24 @@ for (const record of aquariumRecords) {
   }
 }
 const allRecords = Object.values(categories).flatMap(group => group.records);
+const plantScopeReviewRecords = categories.plants.records.flatMap(record => {
+  const source = record.sourceRecord && typeof record.sourceRecord === 'object' ? record.sourceRecord : record;
+  const fields = [
+    ['summary', source.summary || record.summary],
+    ['plantingPosition', source.plantingPosition || source.planting_position || record.plantingPosition],
+    ['growthForm', source.growthForm || source.growth_form || record.growthForm],
+  ];
+  const matchedFields = fields
+    .filter(([, value]) => /pond|wetland|marginal|emergent|paludarium|terrestrial/i.test(String(value || '')))
+    .map(([name]) => name);
+  return matchedFields.length ? [{
+    id: record.id,
+    commonName: record.commonName,
+    scientificName: record.scientificName || '',
+    batch: source.batch || record.batch || null,
+    matchedFields,
+  }] : [];
+});
 if (!base44Audit?.catalogueEntries?.accountedFor || !base44Audit?.legacyFishProfiles?.accountedFor) {
   failures.push('Base44 source reconciliation has unaccounted rows.');
 }
@@ -229,6 +247,11 @@ const report = {
     },
   },
   categories: categoryReport,
+  plantScopeReview: {
+    count: plantScopeReviewRecords.length,
+    records: plantScopeReviewRecords,
+    note: 'Screening flags only. Do not automatically exclude or publish; each record needs an aquarium-suitability decision.',
+  },
   base44Reconciliation: {
     sourceCatalogueEntries: base44SourceExport.CatalogueEntry.length,
     sourceLegacyFishProfiles: base44SourceExport.FishProfile.length,
