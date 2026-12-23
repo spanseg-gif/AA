@@ -1,6 +1,7 @@
 import sourceExport from './base44-source-export.json';
 import type { PlantCatalogueRecord } from './plant-catalogue';
 import researchImageCandidates from './research-image-candidates.json';
+import { WATER_TYPE_CATEGORIES } from '../domain/taxonomy';
 
 type Row = Record<string, any>;
 type CanonicalLike = {
@@ -29,9 +30,28 @@ const entries = sourceExport.CatalogueEntry as Row[];
 const legacyProfiles = sourceExport.FishProfile as Row[];
 const sourceGroups = sourceExport.FishGroup as Row[];
 
-// One mixed supplier OCR fragment is retained in the source archive for review,
-// but it is not a single identifiable organism and must not become a public item.
-export const BASE44_SOURCE_ONLY_REVIEW_IDS = ['6b229f637a3bf58651461bab'] as const;
+// Mixed supplier groups and unresolved group-level fragments remain in the source
+// register, not as separate public organism profiles. Their source rows are retained.
+export const BASE44_SOURCE_ONLY_REVIEW_REASONS: Record<string, string> = {
+  '6b229f637a3bf58651461bab': 'Mixed fish OCR fragment containing several unrelated labels; not one identifiable organism.',
+  '6b229f637a3bf58651461baf': 'Combines several different snail identities; split into verified species before creating profiles.',
+  '6b229f637a3bf58651461bad': 'Assorted rainbowfish and shortbody colour forms; multiple identities need separation.',
+  '6b229f637a3bf58651461bac': 'Combines halfbeaks and Cuvier’s bichir; these require separate organism records.',
+  '6b229f637a3bf58651461ba4': 'Parosphromenus group contains multiple licorice gourami species; not one species profile.',
+  '6b229f637a3bf58651461ba2': 'Wild Betta group lists multiple Betta species; split into verified species records.',
+  '6b229f637a3bf58651461bb5': 'Koi variety group is pond-focused; aquarium suitability has not been established for this catalogue.',
+  '6b229f637a3bf58651461bb0': 'Combines several shrimp colour forms that may represent more than one species.',
+  '6b229eaae1f555314a562a0c': 'Tropheus supplier group combines multiple forms and possible species; no single taxon.',
+  '6b229eaae1f555314a5629f9': 'Angelfish supplier group combines multiple Pterophyllum species and strains.',
+  '6b229e6db036b8ede7aa59ce': 'Discus supplier group combines multiple strains and potentially different species.',
+  '6b229ef6a0323e013649c593': 'Brushmouth Pleco is an unresolved supplier label without a confirmed species identity.',
+  '6b229ef6a0323e013649c58a': 'Borneo Hillstream Loach/Borneo Sucker is an ambiguous supplier label; species identity is unconfirmed.',
+  '6b229ef6a0323e013649c57f': 'Unresolved Corydoras supplier group; not a separate species and must not reappear as a catalogue item.',
+  '6b229ef6a0323e013649c574': 'Pencilfish supplier group does not identify a single species.',
+  '6b229ef6a0323e013649c56f': 'Hatchetfish supplier group does not identify a single species.',
+  '6b22afe4e64ed8e9a6fdda0c': 'Sea Hare is identified only at family level; a species-specific aquarium profile is not established.',
+};
+export const BASE44_SOURCE_ONLY_REVIEW_IDS = Object.keys(BASE44_SOURCE_ONLY_REVIEW_REASONS);
 
 export const BASE44_IMPORT_COUNTS = {
   CatalogueEntry: entries.length,
@@ -61,7 +81,7 @@ function getWaterTypes(row: Row, legacy?: Row): string[] {
     legacy?.origin,
   ].filter(Boolean).join('; ').toLowerCase();
 
-  const freshwater = /fresh ?water|river|stream|tributar|creek|lake|pond|peat swamp|swamp|oxbow|floodplain|flooded forest|waterfall pool|headwater|blackwater|inland water|grassland pool|riffle/i.test(habitat);
+  const freshwater = /fresh ?water|river|stream|tributar|creek|lake|pond|peat swamp|swamp|oxbow|floodplain|flooded forest|waterfall pool|headwater|blackwater|inland water|grassland pool|riffle|aquatic stem plant/i.test(habitat);
   const brackish = /brackish|estuarine|estuary|mangrove|salt ?marsh|saline lagoon|tidal creek|freshwater\/brackish/i.test(habitat);
   const marine = /marine|ocean|sea water|seawater|intertidal|coral reef|outer reef|reef slope|reef flat|tropical reefs|indo[- ]?pacific|red sea|kelp forest|seagrass bed|coastal marine|saline water/i.test(habitat);
   const types: string[] = [];
@@ -85,6 +105,11 @@ function getWaterTypes(row: Row, legacy?: Row): string[] {
   if (row.category === 'brackish_fish') return ['Brackish'];
   if (row.category === 'marine_fish') return ['Marine'];
   if (row.category === 'brackish_marine_fish') return ['Brackish', 'Marine'];
+  const freshwaterShrimpTaxa = new Set([
+    'atyoida serrata', 'palaemon capensis', 'caridina spp sulawesi endemics species to be separated',
+    'caridina babaulti', 'caridina mariae', 'caridina logemanni', 'neocaridina davidi',
+  ]);
+  if (freshwaterShrimpTaxa.has(normalise(row.scientific_name))) return ['Freshwater'];
 
   // FishGroup habitat is source habitat metadata, not a navigation category.
   const groupHabitat = String(group?.habitat || '').toLowerCase();
@@ -103,47 +128,103 @@ function corydoradinaeSubcategory(row: Row): string | undefined {
   const scientificGenus = scientificName.split(/\s+/)[0];
   if (CORYDORADINAE_GENERA.has(scientificGenus)) return 'Corydoras';
 
-  // Keep Corydoradinae together under the app's Corydoras navigation group.
-  // Species-level identity remains in the scientific-name/detail fields.
+  // Corydoras and Aspidoras remain together under the familiar Corydoras
+  // navigation group. Species-level identity stays in the profile itself.
   const identity = normalise([row.display_name, row.subgroup, row.scientific_name].filter(Boolean).join(' '));
-  if (/\bsterbai\b|\bpanda cory\b|\bpeppered cory\b|\bpygmy cory\b|\baspidoras\b|\bemerald brochis\b|\bemerald cory\b|\bcory\b|\bcorydoras\b|\bbrochis\b/.test(identity)) return 'Corydoras';
+  if (/\bsterbai\b|\bpanda cory\b|\bpeppered cory\b|\baspidoras\b|\bemerald brochis\b|\bemerald cory\b|\bcory\b|\bcorydoras\b|\bbrochis\b/.test(identity)) return 'Corydoras';
   return undefined;
 }
 
 function fishSubcategory(row: Row, waterTypes: string[]): string {
   const raw = String(row.subgroup ?? '').trim();
+  const identity = normalise([row.display_name, row.subgroup, row.scientific_name].filter(Boolean).join(' '));
+  const family = String(row.family ?? '').toLowerCase();
+  const scientificName = normalise(row.scientific_name);
   const marine = waterTypes.includes('Marine') && !waterTypes.includes('Freshwater');
   const brackish = waterTypes.includes('Brackish') && !waterTypes.includes('Freshwater');
-  if (marine) return raw && /reef|damselfish|clownfish|tang|wrasse|goby/i.test(raw) ? raw : 'Other marine fish';
-  if (brackish) return raw && /goby|mudskipper|puffer|archerfish|scat|mono/i.test(raw) ? raw : 'Other brackish fish';
-  const family = String(row.family ?? '').toLowerCase();
-  const name = String(row.display_name ?? '').toLowerCase();
+
+  const marineLabels = new Set(WATER_TYPE_CATEGORIES.Marine.find(item => item.id === 'fish')?.subcategories || []);
+  const brackishLabels = new Set(WATER_TYPE_CATEGORIES.Brackish.find(item => item.id === 'fish')?.subcategories || []);
+  const freshwaterFish = WATER_TYPE_CATEGORIES.Freshwater.find(item => item.id === 'fish');
+  const freshwaterLabels = new Set([
+    ...(freshwaterFish?.subcategories || []),
+    ...Object.values(freshwaterFish?.nestedSubcategories || {}).flat(),
+  ]);
+
+  if (marine) {
+    if (/damselfish/.test(identity)) return 'Damselfish';
+    if (/clownfish|anemonefish/.test(identity)) return 'Clownfish';
+    if (/tang|surgeonfish/.test(identity)) return 'Tangs and surgeonfish';
+    if (/wrasse/.test(identity)) return 'Wrasses';
+    if (/goby|gobies/.test(identity)) return 'Gobies';
+    if (/reef/.test(identity) && marineLabels.has('Reef fish')) return 'Reef fish';
+    return marineLabels.has(raw) ? raw : 'Other marine fish';
+  }
+  if (brackish) {
+    if (/livebearer|molly|guppy|platy|swordtail/.test(identity)) return 'Livebearers';
+    if (/goby|gobies/.test(identity)) return 'Gobies';
+    if (/puffer/.test(identity)) return 'Puffers';
+    if (/archerfish/.test(identity)) return 'Archerfish';
+    if (/scat|mono/.test(identity)) return 'Scats and monos';
+    if (/moray/.test(identity)) return 'Moray eels';
+    return brackishLabels.has(raw) ? raw : 'Other brackish fish';
+  }
+
   const corydoradinae = corydoradinaeSubcategory(row);
   if (corydoradinae) return corydoradinae;
-  const scientificName = String(row.scientific_name ?? '').trim().toLowerCase();
-  const livebearerIdentity = normalise([row.display_name, row.subgroup, row.scientific_name].filter(Boolean).join(' '));
-  const isGuppy = /\bguppy\b|poecilia reticulata|poecilia wingei/.test(livebearerIdentity);
-  const isEndlerHybrid = isGuppy && /hybrid|cross|endler.?s?\s*[-×x/]\s*guppy|guppy\s*[-×x/]\s*endler/i.test(livebearerIdentity);
-  const fancyGuppyTraits = /\b(cobra|snakeskin|mosaic|leopard|grass|tuxedo|half.?black|moscow|koi|platinum|albino|full red|delta tail|deltatail|roundtail|round tail|fantail|lyretail|lyre tail|swordtail|sword tail|pintail|needle tail|spear tail|spade tail|cofer|scarf tail|flag tail|swallow|dumbo|big ear)\b/i.test(livebearerIdentity);
+
+  const isGuppy = /\bguppy\b|poecilia reticulata|poecilia wingei/.test(identity);
+  const isEndlerHybrid = isGuppy && /hybrid|cross|endler.?s?\s*[-×x/]\s*guppy|guppy\s*[-×x/]\s*endler/i.test(identity);
+  const fancyGuppyTraits = /\b(cobra|snakeskin|mosaic|leopard|grass|tuxedo|half.?black|moscow|koi|platinum|albino|full red|delta tail|deltatail|roundtail|round tail|fantail|lyretail|lyre tail|swordtail|sword tail|pintail|needle tail|spear tail|spade tail|cofer|scarf tail|flag tail|swallow|dumbo|big ear)\b/i.test(identity);
   if (isEndlerHybrid) return 'Guppy–Endler hybrids — identity to confirm';
   if (scientificName === 'poecilia reticulata') return fancyGuppyTraits ? 'Fancy Guppy varieties' : 'Common Guppy';
-  if (scientificName === 'poecilia wingei') return 'Endler’s Livebearer';
+  if (scientificName === 'poecilia wingei' || (/\bendler\b/.test(identity) && !isEndlerHybrid)) return 'Endler’s Livebearer';
   if (isGuppy) return 'Guppy identity — species to confirm';
-  if (/angelfish/.test(name)) return 'Angelfish';
-  if (/cichlid/.test(family)) return 'Cichlids';
-  if (/poeciliidae/.test(family)) return 'Other livebearers';
-  if (/cyprinidae/.test(family)) return 'Barbs';
-  if (/characidae|alestidae/.test(family)) return 'Tetras';
-  if (/danionidae/.test(family)) return 'Rasboras';
-  if (/botiidae|cobitidae/.test(family)) return 'Loaches';
-  if (/callichthyidae/.test(family)) return 'Hoplo & other armoured catfish';
-  if (/loricariidae|mochokidae|clariidae|ariidae/.test(family)) return 'Catfish';
-  if (/osphronemidae/.test(family)) return 'Gouramis';
-  if (/melanotaeniidae/.test(family)) return 'Rainbowfish';
-  if (/gobiidae/.test(family)) return 'Gobies';
-  if (/tetraodontidae/.test(family)) return 'Puffers';
-  if (/aplocheilidae/.test(family)) return 'Killifish';
-  return raw || 'Other freshwater fish';
+
+  if (/angelfish|discus|cichlid/.test(identity) || family.includes('cichlidae')) return 'Cichlids';
+  if (/molly|platy|swordtail|livebearer/.test(identity) || family.includes('poeciliidae')) return 'Other livebearers';
+  if (/bristlenose|ancistrus|pleco|loricariidae/.test(identity) || family.includes('loricariidae')) return 'Plecos & suckermouth catfish';
+  if (/whiptail|twig|sturisoma|sturisomatichthys|farlowella|rineloricaria/.test(identity)) return 'Whiptails & twig catfish';
+  if (/synodontis|upside.?down catfish/.test(identity) || family.includes('mochokidae')) return 'Synodontis & upside-down catfish';
+  if (/hoplo|armoured catfish/.test(identity) || family.includes('callichthyidae')) return 'Hoplo & other armoured catfish';
+  if (/danio|white cloud|minnow/.test(identity) || family.includes('danionidae')) return 'Danios';
+  if (/tetra/.test(identity) || /characidae|alestidae/.test(family)) return 'Tetras';
+  if (/barb/.test(identity) || family.includes('cyprinidae')) return 'Barbs';
+  if (/gourami/.test(identity) || family.includes('osphronemidae')) return 'Gouramis';
+  if (/betta/.test(identity)) return 'Bettas';
+  if (/goldfish/.test(identity)) return 'Goldfish';
+  if (/rasbora/.test(identity)) return 'Rasboras';
+  if (/loach/.test(identity) || /botiidae|cobitidae/.test(family)) return 'Loaches';
+  if (/puffer/.test(identity) || family.includes('tetraodontidae')) return 'Puffers';
+  if (/killifish/.test(identity) || family.includes('aplocheilidae')) return 'Killifish';
+  if (/rainbowfish/.test(identity) || family.includes('melanotaeniidae')) return 'Rainbowfish';
+  if (/goby|gobies/.test(identity) || family.includes('gobiidae')) return 'Gobies';
+  if (/hatchetfish/.test(identity)) return 'Hatchetfish';
+  if (/knifefish/.test(identity)) return 'Knifefish';
+  if (/archerfish/.test(identity)) return 'Archerfish';
+
+  const rawAliases: Record<string, string> = {
+    'plecos': 'Plecos & suckermouth catfish',
+    'bristlenose': 'Plecos & suckermouth catfish',
+    'mollies': 'Other livebearers',
+    'molly varieties': 'Other livebearers',
+    'platies': 'Other livebearers',
+    'platy varieties': 'Other livebearers',
+    'swordtails': 'Other livebearers',
+    'swordtail varieties': 'Other livebearers',
+    'guppy varieties': 'Guppy identity — species to confirm',
+    'endler varieties': 'Endler’s Livebearer',
+    'danios and minnows': 'Danios',
+    'hoplo catfish': 'Hoplo & other armoured catfish',
+    'synodontis': 'Synodontis & upside-down catfish',
+    'south american cichlids': 'Cichlids',
+    'african cichlids': 'Cichlids',
+    'peacock cichlids': 'Cichlids',
+    'angelfish': 'Cichlids',
+    'discus': 'Cichlids',
+  };
+  const mapped = rawAliases[normalise(raw)] || raw;
+  return freshwaterLabels.has(mapped) ? mapped : 'Other freshwater fish';
 }
 
 function categoryFor(row: Row, waterTypes: string[]) {
@@ -201,7 +282,15 @@ function categoryFor(row: Row, waterTypes: string[]) {
     return { mainCategory: 'Crustaceans', categoryId, subcategory };
   }
 
-  if (category === 'aquatic_plant') return { mainCategory: 'Aquatic plants', categoryId: 'plants', subcategory: row.subgroup || 'Other freshwater plants' };
+  if (category === 'aquatic_plant') {
+    const marinePlant = waterTypes.includes('Marine') && !waterTypes.includes('Freshwater');
+    const brackishPlant = waterTypes.includes('Brackish') && !waterTypes.includes('Freshwater');
+    return {
+      mainCategory: marinePlant ? 'Marine plants and algae' : brackishPlant ? 'Suitable plants' : 'Aquatic plants',
+      categoryId: marinePlant ? 'plants-algae' : 'plants',
+      subcategory: plantSubcategoryFor(row, waterTypes),
+    };
+  }
   if (category === 'other_invertebrate' || category === 'freshwater_invertebrate') {
     return { mainCategory: marine ? 'Other marine invertebrates' : 'Other freshwater invertebrates', categoryId: 'invertebrates', subcategory: marine ? 'Other marine invertebrates' : 'Other freshwater invertebrates' };
   }
@@ -210,6 +299,42 @@ function categoryFor(row: Row, waterTypes: string[]) {
   }
   if (category.includes('fish')) return { mainCategory: 'Fish', categoryId: 'fish', subcategory: fishSubcategory(row, waterTypes) };
   return { mainCategory: 'Other aquatic life', categoryId: 'other-aquatic-life', subcategory: 'Unresolved identities' };
+}
+
+function plantSubcategoryFor(row: Row, waterTypes: string[]): string {
+  const raw = normalise(row.subgroup || row.planting_position || '');
+  const marine = waterTypes.includes('Marine') && !waterTypes.includes('Freshwater');
+  const brackish = waterTypes.includes('Brackish') && !waterTypes.includes('Freshwater');
+  if (marine) {
+    if (/seagrass/.test(raw)) return 'Seagrasses';
+    if (/algae|macroalgae/.test(raw)) return 'Macroalgae';
+    return 'Other marine photosynthetic organisms';
+  }
+  if (brackish) {
+    if (/mangrove|marginal/.test(raw)) return 'Mangroves and marginal plants';
+    return 'Brackish-tolerant plants';
+  }
+  const aliases: Record<string, string> = {
+    'aquatic mosses': 'Mosses',
+    'mosses': 'Mosses',
+    'freshwater epiphytes': 'Rhizome plants',
+    'epiphytes': 'Rhizome plants',
+    'rosette plants': 'Rosette plants',
+    'cryptocoryne': 'Rosette plants',
+    'bulb plants': 'Bulb and tuber plants',
+    'stem and rosette plants': 'Stem plants',
+    'stem plants': 'Stem plants',
+    'freshwater stem plant': 'Stem plants',
+    'aquatic stem plant': 'Stem plants',
+    'floating freshwater plant': 'Floating plants',
+    'floating plants': 'Floating plants',
+    'aquatic grasses and quillworts': 'Aquatic grasses and quillworts',
+    'other freshwater plants': 'Other freshwater plants',
+    'other submerged and marginal plants': 'Other submerged and marginal plants',
+  };
+  const mapped = aliases[raw] || row.subcategory || '';
+  const freshwaterPlantLabels = new Set(WATER_TYPE_CATEGORIES.Freshwater.find(item => item.id === 'plants')?.subcategories || []);
+  return freshwaterPlantLabels.has(mapped) ? mapped : 'Other freshwater plants';
 }
 
 function formatRange(min: unknown, max: unknown, unit = ''): string {
@@ -330,7 +455,7 @@ function toPlantRecord(row: Row, legacy?: Row): PlantCatalogueRecord {
     ? row.source_records
     : Array.isArray(legacy?.source_records) ? legacy.source_records : [];
   const firstSource = sourceRecords[0] || {};
-  const subcategory = String(row.subgroup || legacy?.subgroup || row.planting_position || legacy?.planting_position || 'Other freshwater plants');
+  const subcategory = plantSubcategoryFor(row, getWaterTypes(row, legacy));
   const record: PlantCatalogueRecord = {
     id: `base44-${row.id || legacy?.id}`,
     commonName: String(row.display_name || legacy?.display_name || 'Unresolved aquatic plant'),
@@ -361,14 +486,14 @@ function toPlantRecord(row: Row, legacy?: Row): PlantCatalogueRecord {
   return record;
 }
 
-function makeCanonical(row: Row, legacy?: Row): CanonicalLike {
+function makeCanonical(row: Row, legacy?: Row, commonNameOverride?: string): CanonicalLike {
   const waterTypes = getWaterTypes(row, legacy);
   const category = categoryFor(row, waterTypes);
   const profile = profileFrom(row, legacy);
   const curatedAliasesByScientificName: Record<string, string[]> = {
     'caridina multidentata': ['Yamato Shrimp', 'Algae-Eating Shrimp', 'Japonica Shrimp'],
   };
-  const names = unique([...(row.common_names || []), ...(row.synonyms || []), ...(row.trade_names || []), ...(curatedAliasesByScientificName[normalise(row.scientific_name)] || []), ...(legacy?.common_names || []), ...(legacy?.synonyms || []), ...(legacy?.trade_names || []), ...(legacy?.lnumbers || [])]);
+  const names = unique([String(row.display_name || legacy?.display_name || ''), ...(row.common_names || []), ...(row.synonyms || []), ...(row.trade_names || []), ...(curatedAliasesByScientificName[normalise(row.scientific_name)] || []), ...(legacy?.common_names || []), ...(legacy?.synonyms || []), ...(legacy?.trade_names || []), ...(legacy?.lnumbers || [])]);
   const sourceRecord = {
     ...row,
     profile,
@@ -388,7 +513,7 @@ function makeCanonical(row: Row, legacy?: Row): CanonicalLike {
     mainCategory: category.mainCategory,
     subcategory: category.subcategory,
     subcategoryId: normalise(category.subcategory).replace(/ /g, '-'),
-    commonName: String(row.display_name || legacy?.display_name || 'Unresolved entry'),
+    commonName: commonNameOverride || String(row.display_name || legacy?.display_name || 'Unresolved entry'),
     scientificName: normaliseScientificIdentity(row.scientific_name || legacy?.scientific_name)
       ? String(row.scientific_name || legacy?.scientific_name)
       : undefined,
@@ -465,6 +590,19 @@ export function buildBase44ImportedRecords(existingRecords: CanonicalLike[]): Ca
   // separate taxon. Preserve it as provenance on the canonical Tylomelania group.
   const sourceRecordTargets: Record<string, string> = {
     '6b229f637a3bf58651461bae': 'tylomelania spp',
+    '6b229f637a3bf58651461bb4': 'carassius auratus',
+    '6b229f637a3bf58651461ba9': 'trichogaster lalius',
+    '6b229f637a3bf58651461b94': 'poecilia reticulata',
+    '6b229f637a3bf58651461b95': 'poecilia wingei',
+    '6b229ef6a0323e013649c589': 'osteogaster aenea',
+    '6b229ef6a0323e013649c588': 'hoplisoma sterbai',
+    '6b229ef6a0323e013649c5ae': 'danio rerio',
+    '6b229ef6a0323e013649c5a0': 'danio rerio',
+    '6b229ef6a0323e013649c5ab': 'puntigrus tetrazona',
+    '6b229ef6a0323e013649c59b': 'puntigrus tetrazona',
+    '6b229ef6a0323e013649c566': 'paracheirodon innesi',
+    '6b229eaae1f555314a5629fc': 'pterophyllum scalare',
+    '6b229eaae1f555314a5629f4': 'cyphotilapia frontosa',
   };
   const findMatch = (row: Row) => {
     const sourceTarget = sourceRecordTargets[String(row.id || '')];
@@ -482,6 +620,20 @@ export function buildBase44ImportedRecords(existingRecords: CanonicalLike[]): Ca
     if (sci && existingScientific && sci !== existingScientific) return undefined;
     return nameMatch;
   };
+  const resolveDisplayName = (row: Row, legacy?: Row) => {
+    const sourceName = String(row.display_name || legacy?.display_name || 'Unresolved entry');
+    const sourceScientific = normaliseScientificIdentity(row.scientific_name || legacy?.scientific_name);
+    const existing = byName.get(normalise(sourceName));
+    const existingScientific = normaliseScientificIdentity(existing?.scientificName);
+    if (!existing || !sourceScientific || !existingScientific || sourceScientific === existingScientific) return sourceName;
+    const alternatives = unique([...(row.common_names || []), ...(legacy?.common_names || [])])
+      .filter(name => normalise(name) !== normalise(sourceName) && !byName.has(normalise(name)));
+    return alternatives.find(name => /panama/i.test(name))
+      || alternatives.find(name => /suckermouth/i.test(name))
+      || alternatives[0]
+      || sourceName;
+  };
+
   const attach = (match: CanonicalLike, row: Row, legacy?: Row) => {
     const current = match.sourceRecord && typeof match.sourceRecord === 'object' ? match.sourceRecord as Row : {};
     const currentSources = Array.isArray(match.additionalSources) ? match.additionalSources : [];
@@ -546,7 +698,7 @@ export function buildBase44ImportedRecords(existingRecords: CanonicalLike[]): Ca
       attach(match, row, legacy);
       continue;
     }
-    const record = makeCanonical(row, legacy);
+    const record = makeCanonical(row, legacy, resolveDisplayName(row, legacy));
     imported.push(record);
     addIndex(record);
   }
@@ -622,6 +774,7 @@ export function buildBase44ReconciliationAudit(existingRecords: CanonicalLike[],
       sourceStatus: String(row.catalogue_status || ''),
       duplicateOfId: String(row.duplicate_of_id || ''),
       disposition,
+      reviewReason: BASE44_SOURCE_ONLY_REVIEW_REASONS[id] || '',
       targetRecordId: addedTarget || mergedTarget || '',
     };
   });
@@ -651,13 +804,15 @@ export function buildBase44ReconciliationAudit(existingRecords: CanonicalLike[],
     catalogueEntries: {
       sourceCount: entries.length,
       counts: catalogueEntryCounts,
-      complete: catalogueEntryCounts.unaccounted === 0 && entries.length === catalogueEntries.length,
+      accountedFor: catalogueEntryCounts.unaccounted === 0 && entries.length === catalogueEntries.length,
+      fullyResolved: catalogueEntryCounts.unaccounted === 0 && catalogueEntryCounts.sourceOnlyReview === 0,
       records: catalogueEntries,
     },
     legacyFishProfiles: {
       sourceCount: legacyProfiles.length,
       counts: legacyProfileCounts,
-      complete: legacyProfileCounts.unaccounted === 0 && legacyProfiles.length === legacyFishProfiles.length,
+      accountedFor: legacyProfileCounts.unaccounted === 0 && legacyProfiles.length === legacyFishProfiles.length,
+      fullyResolved: legacyProfileCounts.unaccounted === 0,
       records: legacyFishProfiles,
     },
   };
