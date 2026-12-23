@@ -1034,6 +1034,7 @@ function App() {
 
               {active === 'Fault Finding' && (
                 <div className="selection-block fault-finding-panel"><h2>Describe what is happening</h2><p>Record observations first. Water readings are optional. Use “unknown” or “not tested” rather than entering zero when you do not know a value.</p>
+                  <div className="fault-plant-link"><Leaf size={18}/><span><strong>Plant problem?</strong><small>Open the dedicated Aquatic Plant Health investigation for melt, deficiencies, rot, algae, pests and growing conditions.</small></span><button type="button" className="secondary-button" onClick={() => navigate('Plant Health')}>Open Plant Health <ChevronRight size={15}/></button></div>
                   {tanks.length>0 && <label className="species-entry">Tank context<select value={selectedTankId} onChange={e=>setSelectedTankId(e.target.value)}><option value="">No tank selected</option>{tanks.map(t=><option key={t.id} value={t.id}>{t.name}</option>)}</select></label>}
                   <form className="fault-form" onSubmit={submitFaultFinding}>
                     <label>What are you seeing?<textarea required value={faultSymptom} onChange={e=>setFaultSymptom(e.target.value)} placeholder="Fish gasping, spots, clamped fins, cloudy water, plants melting…"/></label>
