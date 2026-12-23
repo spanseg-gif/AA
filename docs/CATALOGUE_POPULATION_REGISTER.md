@@ -345,3 +345,20 @@ Repairs are committed on `fix/verification-blockers-852` in `docs/VERIFICATION_F
 - The full live test was running longer than expected because the URL checker retried every rate-limited image URL. The next follow-up checks each URL once and applies a host-level cooldown after HTTP 429/503, recording the affected URLs as unverified rather than broken.
 - Lazy-image decode wait is capped at five seconds; each URL request has a 12-second timeout.
 - Branch: `fix/image-check-rate-limit-cooldown`. Status: **Implemented not yet verified**; PR/build/live verification pending.
+
+
+## Marine plants and algae — Batch 18 (23 December 2026)
+
+Four aquarium-oriented marine macroalgae records have been added to the canonical catalogue. All four have an image URL and recorded attribution/licence metadata; they remain research previews, not completed care profiles or stocking recommendations.
+
+| Common name | Scientific identity | Image status | Notes |
+|---|---|---|---|
+| Spaghetti Algae | `Chaetomorpha sp.` | Image reuse terms verified | Photo is genus-level; exact trade specimen species is not claimed. |
+| Red Gracilaria | `Gracilaria parvispora` | Image reuse terms verified | Commons image caption identifies the species in a planted marine aquarium. |
+| Cactus Algae | `Halimeda opuntia` | Image reuse terms verified | Commons image caption identifies the species in a planted marine aquarium. |
+| Sea Lettuce | `Ulva lactuca` | Image reuse terms verified | Commons image caption identifies the species in a marine coastal habitat. |
+
+Source module: `src/data/marine-plant-catalogue.ts`.
+Canonical routing: `plants-algae` / “Marine plants and algae”.
+Live rendering: `src/App.tsx` now reads the canonical marine plant records and renders the photo, attribution, profile and care details instead of the former empty placeholder.
+Outstanding: seagrasses are not yet populated; add only after species-specific aquarium suitability and a suitable live image are verified. Latest build/deploy/live verification remains pending for the newest repair commit.
