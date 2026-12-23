@@ -447,12 +447,14 @@ export const CATALOGUE_COUNTS = {
   base44SourceEntriesMerged: BASE44_RECONCILIATION_AUDIT.catalogueEntries.counts.merged,
   base44SourceEntriesSourceOnlyReview: BASE44_RECONCILIATION_AUDIT.catalogueEntries.counts.sourceOnlyReview,
   base44SourceEntriesUnaccounted: BASE44_RECONCILIATION_AUDIT.catalogueEntries.counts.unaccounted,
-  base44SourceEntriesComplete: BASE44_RECONCILIATION_AUDIT.catalogueEntries.complete,
+  base44SourceEntriesAccountedFor: BASE44_RECONCILIATION_AUDIT.catalogueEntries.accountedFor,
+  base44SourceEntriesFullyResolved: BASE44_RECONCILIATION_AUDIT.catalogueEntries.fullyResolved,
   base44SourceLegacyProfiles: BASE44_IMPORT_COUNTS.FishProfile,
   base44LegacyProfilesAdded: BASE44_RECONCILIATION_AUDIT.legacyFishProfiles.counts.added,
   base44LegacyProfilesMerged: BASE44_RECONCILIATION_AUDIT.legacyFishProfiles.counts.merged,
   base44LegacyProfilesUnaccounted: BASE44_RECONCILIATION_AUDIT.legacyFishProfiles.counts.unaccounted,
-  base44LegacyProfilesComplete: BASE44_RECONCILIATION_AUDIT.legacyFishProfiles.complete,
+  base44LegacyProfilesAccountedFor: BASE44_RECONCILIATION_AUDIT.legacyFishProfiles.accountedFor,
+  base44LegacyProfilesFullyResolved: BASE44_RECONCILIATION_AUDIT.legacyFishProfiles.fullyResolved,
   total: speciesRecords.length + researchRecords.length + plantRecords.length + base44ImportedRecords.length + foodRecords.length + chemistryRecords.length + foodGuideRecords.length + treatmentGuideRecords.length + chemistryTopicRecords.length + feedingGuildRecords.length + learningSourceRecords.length,
 };
 
