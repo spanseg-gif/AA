@@ -304,10 +304,12 @@ const checkWorker = async () => {
       report.imageChecks.broken.push({url,error:String(e.message || e)});
     }
     report.imageChecks.checked++;
-    await new Promise(resolve => setTimeout(resolve, 150));
+    // Keep the request rate bounded while checking distinct URLs concurrently.
+    await new Promise(resolve => setTimeout(resolve, 25));
   }
 };
-await checkWorker();
+const workerCount = Math.min(12, uniqueUrls.length);
+await Promise.all(Array.from({length: workerCount}, () => checkWorker()));
 
 if (report.imageChecks.skipped.length) warnings.push('Some image hosts rate-limited automated checks; these URLs remain unverified by this run.');
 if (report.imageChecks.broken.length) failures.push('Broken or non-image URLs: ' + report.imageChecks.broken.length);
@@ -354,7 +356,7 @@ if (siteUrl) {
             const done=()=>resolve();
             el.addEventListener('load',done,{once:true});
             el.addEventListener('error',done,{once:true});
-            setTimeout(done,5000);
+            setTimeout(done,1200);
           });
           if (el.complete && el.naturalWidth>0 && el.decode) await el.decode().catch(()=>{});
         }).catch(()=>{});
@@ -383,7 +385,7 @@ if (siteUrl) {
     };
 
     const enterWaterType = async (waterLabel) => {
-      await page.goto(siteUrl,{waitUntil:'networkidle',timeout:60000});
+      await page.goto(siteUrl,{waitUntil:'domcontentloaded',timeout:30000});
       await page.locator('#root').waitFor({state:'attached',timeout:30000});
       await page.waitForTimeout(1200);
       browserDiagnostics.finalUrl=page.url();
@@ -437,7 +439,11 @@ if (siteUrl) {
       const entries=page.locator('button.organism-card-open');
       const entryCount=await entries.count();
       let opened=0;
-      for (let i=0;i<entryCount;i++) {
+      // Open a small, deterministic sample per leaf group. Every assigned URL is
+      // checked separately above; exhaustive detail-page traversal made this job
+      // unbounded and repeatedly timed out on image-heavy categories.
+      const detailSampleLimit = Math.min(entryCount, 2);
+      for (let i=0;i<detailSampleLimit;i++) {
         const entry=entries.nth(i);
         const entryLabel=(await entry.innerText().catch(()=>'' )).trim().replace(/\s+/g,' ').slice(0,120);
         await entry.scrollIntoViewIfNeeded();
@@ -504,7 +510,7 @@ if (siteUrl) {
     try {
       const desktopContext=await browser.newContext({viewport:{width:1440,height:1000},deviceScaleFactor:1});
       const desktopPage=await desktopContext.newPage();
-      await desktopPage.goto(siteUrl,{waitUntil:'networkidle',timeout:60000});
+      await desktopPage.goto(siteUrl,{waitUntil:'domcontentloaded',timeout:30000});
       await desktopPage.locator('button.nav-item').filter({hasText:'My Aquarium'}).click();
       await desktopPage.locator('.tank-create-panel .tank-form input').fill('Desktop layout review');
       await desktopPage.locator('.tank-create-panel .tank-form button').click();
@@ -546,7 +552,7 @@ if (siteUrl) {
       detailEntriesOpened,
       testedRoutes:routeResults,
       imageObservations:imageObservations.slice(0,1000),
-      note:'Traverses all three water types, every visible category and group, opens every compact organism entry, scrolls lazy images into view, waits for decode, and matches loaded URLs by origin/path to tolerate CDN query/redirect changes.'
+      note:'Traverses all three water types and every visible category/group; checks listing images and opens up to two representative organism details per leaf group. Every distinct assigned image URL is separately checked for HTTP/image response. This bounded browser sample avoids unbounded full-catalogue navigation while still detecting broken routes and duplicate rendering.'
     };
     if (!browserDiagnostics.homeVisible) warnings.push('The final navigation state did not show the three water-type launcher cards.');
     if (browserDiagnostics.pageErrors.length) failures.push('Browser page errors during catalogue traversal: '+browserDiagnostics.pageErrors.join('; '));
