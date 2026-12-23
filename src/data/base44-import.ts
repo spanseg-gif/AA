@@ -75,7 +75,7 @@ export const BASE44_SOURCE_GROUP_TARGETS: Record<string, string[]> = {
   '6b229e6db036b8ede7aa59ce': ['base44-6b2671a719d46622c9672504'],
   '6b229ef6a0323e013649c593': ['ancistrus-sp'],
   '6b229ef6a0323e013649c58a': ['gastromyzon-punctulatus'],
-  '6b229ef6a0323e013649c57f': ['hoplisoma-sterbai', 'gastrodermus-pygmaeus', 'base44-6b229ef6a0323e013649c588', 'base44-6b229ef6a0323e013649c587', 'base44-6b229ef6a0323e013649c589'],
+  '6b229ef6a0323e013649c57f': ['hoplisoma-sterbai', 'gastrodermus-pygmaeus', 'hoplisoma-paleatum', 'hoplisoma-metae', 'hoplisoma-oiapoquense', 'base44-6b229ef6a0323e013649c588', 'base44-6b229ef6a0323e013649c587', 'base44-6b229ef6a0323e013649c589'],
 };
 
 
