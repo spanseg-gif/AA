@@ -831,7 +831,7 @@ export function buildBase44ReconciliationAudit(existingRecords: CanonicalLike[],
     const mergedTarget = mergedEntryTargets.get(id);
     const groupTargets = mergedSourceGroupTargets.get(id) || [];
     const configuredGroupTargets = BASE44_SOURCE_GROUP_TARGETS[id] || [];
-    const disposition = addedTarget ? 'added' : mergedTarget || (groupTargets.length && !sourceOnly.has(id) && !sourceExcluded.has(id)) ? 'merged' : sourceExcluded.has(id) ? 'excluded-scope' : sourceOnly.has(id) ? 'source-only-review' : 'unaccounted';
+    const disposition = addedTarget ? 'added' : mergedTarget ? 'merged' : sourceExcluded.has(id) ? 'excluded-scope' : sourceOnly.has(id) ? 'source-only-review' : (groupTargets.length || configuredGroupTargets.length) ? 'merged' : 'unaccounted';
     return {
       sourceId: id,
       commonName: String(row.display_name || ''),
