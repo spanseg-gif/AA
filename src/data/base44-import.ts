@@ -518,7 +518,12 @@ export function buildBase44ImportedRecords(existingRecords: CanonicalLike[]): Ca
     const linkedLegacy = row.linked_fish_profile_id ? profileById.get(String(row.linked_fish_profile_id)) : undefined;
     const linkedScientific = normalise(linkedLegacy?.scientific_name);
     const linkedIdentityMatches = !sci || !linkedScientific || sci === linkedScientific || scientificAliasTargets[sci] === linkedScientific;
-    const legacy = (linkedLegacy && linkedIdentityMatches) || (sci && profileByScientific.get(sci)) || profileByName.get(normalise(row.display_name));
+    const exactLegacy = sci ? profileByScientific.get(scientificAliasTargets[sci] || sci) || profileByScientific.get(sci) : undefined;
+    const nameLegacyCandidate = profileByName.get(normalise(row.display_name));
+    const nameLegacyScientific = normalise(nameLegacyCandidate?.scientific_name);
+    const nameLegacyMatches = !sci || !nameLegacyScientific || sci === nameLegacyScientific || scientificAliasTargets[sci] === nameLegacyScientific;
+    // A common-name collision must not attach a legacy profile for a different taxon.
+    const legacy = (linkedLegacy && linkedIdentityMatches) || exactLegacy || (nameLegacyMatches ? nameLegacyCandidate : undefined);
     if (legacy) profileUsed.add(String(legacy.id));
     // Excluded rows still need reconciliation against an existing canonical record.
     // If a match exists, attach the source evidence and exclusion rationale there;
