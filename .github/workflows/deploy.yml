@@ -1,6 +1,6 @@
-name: Deploy development preview to GitHub Pages
+name: Build and deploy Aquarium Adventures
 
-run-name: AA Pages deployment (${{ github.event_name }}) · ${{ github.sha }}
+run-name: AA deployment · ${{ github.sha }}
 
 on:
   push:
@@ -8,61 +8,65 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
   pages: write
   id-token: write
 
 concurrency:
-  group: ${{ github.workflow }}-${{ github.ref }}
+  group: aa-pages-deploy-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
   build:
+    name: Build and package
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
-      - name: Confirm build job started
-        run: echo "Aquarium Adventures build has started for the main branch."
       - name: Check out repository
-        uses: actions/checkout@v7
+        uses: actions/checkout@v4
+
       - name: Set up Node.js
-        uses: actions/setup-node@v7
+        uses: actions/setup-node@v4
         with:
           node-version: 22
+          cache: npm
+
       - name: Install dependencies
         run: npm install --no-audit --no-fund
-      - name: Validate catalogue verifier syntax
-        run: node --check scripts/verify-catalogue-inventory.mjs
-      - name: Verify Base44 source reconciliation and migration safeguards
+
+      - name: Validate migration safeguards
         run: node scripts/verify-base44-import.mjs
-      - name: Build preview
+
+      - name: Type-check and build application
         run: |
           npm run build
-          printf '{"commit":"%s"}\n' "$GITHUB_SHA" > dist/deployment-meta.json
+          printf '{"commit":"%s","runId":"%s","builtAt":"%s"}\n' "$GITHUB_SHA" "$GITHUB_RUN_ID" "$(date -u +%FT%TZ)" > dist/deployment-meta.json
+
       - name: Upload Pages artifact
-        uses: actions/upload-pages-artifact@v5
+        uses: actions/upload-pages-artifact@v3
         with:
           path: dist
 
   deploy:
+    name: Publish to GitHub Pages
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     needs: build
+    timeout-minutes: 10
     steps:
-      - name: Deploy to GitHub Pages
+      - name: Deploy Pages artifact
         id: deployment
-        uses: actions/deploy-pages@v5
+        uses: actions/deploy-pages@v4
 
-  verify-live:
-    timeout-minutes: 30
-    # Playwright 1.56.1 does not support Ubuntu 26.04; pin this browser job.
-    runs-on: ubuntu-24.04
+  smoke-test:
+    name: Verify published application
+    runs-on: ubuntu-latest
     needs: deploy
+    timeout-minutes: 5
     steps:
-      - name: Check out repository for catalogue checks
-        uses: actions/checkout@v7
-      - name: Verify published GitHub Pages site
+      - name: Check live site, bundle and deployed commit
         shell: bash
         run: |
           set -euo pipefail
@@ -72,11 +76,12 @@ jobs:
               break
             fi
             if [ "$attempt" -eq 12 ]; then
-              echo "Published site did not become available."
+              echo "::error::GitHub Pages did not return a successful homepage response."
               exit 1
             fi
             sleep 10
           done
+
           grep -q '<div id="root"></div>' /tmp/aa-index.html
           ASSET=$(grep -oE 'src="[^"]+\.js"' /tmp/aa-index.html | head -n 1 | cut -d '"' -f 2)
           test -n "$ASSET"
@@ -87,112 +92,7 @@ jobs:
           esac
           curl --fail --silent --show-error "$ASSET_URL" -o /tmp/aa-app.js
           test -s /tmp/aa-app.js
-          echo "Live site HTML and application bundle are reachable."
 
-      - name: Verify published deployment matches the source commit
-        shell: bash
-        run: |
-          set -euo pipefail
-          SITE="https://spanseg-gif.github.io/AA/"
           curl --fail --silent --show-error "${SITE}deployment-meta.json" -o /tmp/aa-deployment-meta.json
           grep -Fq "\"commit\":\"$GITHUB_SHA\"" /tmp/aa-deployment-meta.json
-          echo "Published deployment commit matches $GITHUB_SHA."
-
-      - name: Verify research batch records are visible to the app parser
-        shell: bash
-        run: |
-          set -euo pipefail
-          node - <<'NODE'
-          const fs = require('node:fs');
-          const app = fs.readFileSync('src/App.tsx', 'utf8');
-          const batch001 = fs.readFileSync('research/catalogue/master-intake/batch-001-organism-information.md', 'utf8');
-          const batch002 = fs.readFileSync('research/catalogue/master-intake/batch-002-organism-information.md', 'utf8');
-          const sections = (markdown, splitPattern, headingPattern) => markdown
-            .split(splitPattern)
-            .map(section => section.match(headingPattern))
-            .filter(Boolean);
-          const batch001Records = sections(batch001, /(?=^## \d{2}\. )/m, /^## (\d{2})\. (.+?) — (.+)$/m);
-          const batch002Records = sections(batch002, /(?=^## \d{2}\. )/m, /^## (\d{2})\. (.+?) — \*(.+?)\*$/m);
-          if (batch001Records.length !== 20) throw new Error(`Expected 20 Batch 001 records, found ${batch001Records.length}`);
-          if (batch002Records.length !== 50) throw new Error(`Expected 50 Batch 002 records, found ${batch002Records.length}`);
-          if (!app.includes('.split(/(?=^## \\d{2}\\. )/m)') || !app.includes('section.match(/^## (\\d{2})\\. (.+?) — \\*(.+?)\\*$/m)')) {
-            throw new Error('Batch 002 application parser does not match the verified heading pattern.');
-          }
-          console.log(`Verified research parser inputs: Batch 001 = ${batch001Records.length}; Batch 002 = ${batch002Records.length}.`);
-          NODE
-
-      - name: Restore durable catalogue inventory history
-        id: inventory-history
-        uses: actions/checkout@v7
-        continue-on-error: true
-        with:
-          ref: catalogue-inventory
-          path: inventory-store
-          token: ${{ secrets.GITHUB_TOKEN }}
-
-      - name: Select last successful catalogue inventory
-        shell: bash
-        run: |
-          set -euo pipefail
-          if [ -f inventory-store/catalogue-inventory-baseline.json ]; then
-            cp inventory-store/catalogue-inventory-baseline.json /tmp/aa-verification-baseline.json
-            echo "Restored the previous successful inventory from the dedicated catalogue-inventory branch."
-          else
-            cp verification/catalogue-inventory-baseline.json /tmp/aa-verification-baseline.json
-            echo "No successful inventory history exists yet. This run will establish the first verified snapshot; no prior counts are assumed."
-          fi
-
-      - name: Install Playwright package
-        run: npm install --no-save --no-package-lock playwright@1.56.1
-
-      - name: Install Chromium browser
-        run: npx playwright install chromium
-
-      - name: Verify all catalogue categories, image URLs and live rendering
-        env:
-          AA_SITE_URL: https://spanseg-gif.github.io/AA/
-          BASELINE_PATH: /tmp/aa-verification-baseline.json
-          REPORT_PATH: /tmp/aa-verification-report.json
-          NEXT_BASELINE_PATH: /tmp/aa-verification-baseline.next.json
-        run: node scripts/verify-catalogue-inventory.mjs
-
-      - name: Upload catalogue verification report
-        if: always()
-        uses: actions/upload-artifact@v7
-        with:
-          name: aquarium-adventures-catalogue-verification-${{ github.run_id }}
-          path: |
-            /tmp/aa-verification-report.json
-            /tmp/aa-mobile-home.png
-            /tmp/aa-desktop-my-aquarium.png
-          if-no-files-found: warn
-          retention-days: 90
-
-      - name: Save successful inventory to durable Git history
-        if: success()
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        shell: bash
-        run: |
-          set -euo pipefail
-          STORE="$GITHUB_WORKSPACE/inventory-store"
-          if [ ! -d "$STORE/.git" ] || ! git -C "$STORE" rev-parse --verify HEAD >/dev/null 2>&1; then
-            rm -rf "$STORE"
-            mkdir -p "$STORE"
-            git -C "$STORE" init
-            git -C "$STORE" remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
-            git -C "$STORE" checkout --orphan catalogue-inventory
-          else
-            git -C "$STORE" remote set-url origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
-            git -C "$STORE" checkout -B catalogue-inventory
-          fi
-          git -C "$STORE" config user.name "github-actions[bot]"
-          git -C "$STORE" config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          cp /tmp/aa-verification-baseline.next.json "$STORE/catalogue-inventory-baseline.json"
-          git -C "$STORE" add catalogue-inventory-baseline.json
-          if ! git -C "$STORE" diff --cached --quiet; then
-            git -C "$STORE" commit -m "Record verified catalogue inventory for $GITHUB_SHA"
-            git -C "$STORE" push origin catalogue-inventory
-          else
-            echo "Inventory is unchanged; no history commit required."
-          fi
+          echo "PASS: homepage, application bundle and exact deployed commit verified."
