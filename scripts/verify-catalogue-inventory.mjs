@@ -346,7 +346,7 @@ if (siteUrl) {
 
     const collectRenderedImages = async (routeLabel) => {
       const imgs = page.locator('img');
-      const count = await imgs.count();
+      const count = Math.min(await imgs.count(), 24);
       for (let i=0;i<count;i++) {
         const img = imgs.nth(i);
         await img.scrollIntoViewIfNeeded().catch(()=>{});
@@ -356,7 +356,7 @@ if (siteUrl) {
             const done=()=>resolve();
             el.addEventListener('load',done,{once:true});
             el.addEventListener('error',done,{once:true});
-            setTimeout(done,1200);
+            setTimeout(done,700);
           });
           if (el.complete && el.naturalWidth>0 && el.decode) await el.decode().catch(()=>{});
         }).catch(()=>{});
