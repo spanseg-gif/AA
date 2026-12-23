@@ -37,20 +37,20 @@ export const BASE44_SOURCE_ONLY_REVIEW_REASONS: Record<string, string> = {
   '6b229f637a3bf58651461baf': 'Combines several different snail identities; split into verified species before creating profiles.',
   '6b229f637a3bf58651461bad': 'Assorted rainbowfish and shortbody colour forms; multiple identities need separation.',
   '6b229f637a3bf58651461bac': 'Combines halfbeaks and Cuvier’s bichir; these require separate organism records.',
-  '6b229f637a3bf58651461ba4': 'Parosphromenus group contains multiple licorice gourami species; not one species profile.',
+  '6b229f637a3bf58651461ba4': 'Five named Parosphromenus species are crosswalked to research candidates; the damaged Cherry Spotted Pygmy Licorice Gourami and remaining fragments still need identification.',
   
-  '6b229f637a3bf58651461bb5': 'Koi variety group is pond-focused; aquarium suitability has not been established for this catalogue.',
+  '6b229f637a3bf58651461bb5': 'Butterfly, Sanke and Showa koi forms are crosswalked to the existing Cyprinus carpio candidate; retain review because koi are pond fish and are not suitable for ordinary long-term aquarium stocking.',
   '6b229f637a3bf58651461bb0': 'Combines several shrimp colour forms that may represent more than one species.',
   '6b229eaae1f555314a562a0c': 'Tropheus supplier group combines multiple forms and possible species; no single taxon.',
   '6b229eaae1f555314a5629f9': 'Angelfish supplier group combines multiple Pterophyllum species and strains.',
   '6b229e6db036b8ede7aa59ce': 'Discus supplier group combines multiple strains and potentially different species.',
-  '6b229ef6a0323e013649c593': 'Brushmouth Pleco is an unresolved supplier label without a confirmed species identity.',
-  '6b229ef6a0323e013649c58a': 'Borneo Hillstream Loach/Borneo Sucker is an ambiguous supplier label; species identity is unconfirmed.',
+  '6b229ef6a0323e013649c593': 'Brushmouth is crosswalked only to a genus-level Ancistrus sp. placeholder; exact species and supplier identity remain unconfirmed.',
+  '6b229ef6a0323e013649c58a': 'The explicit Spotted Borneo Sucker fragment is crosswalked to Gastromyzon punctulatus; the separate generic Borneo Hillstream label remains ambiguous.',
   '6b229ef6a0323e013649c57f': 'Unresolved Corydoras supplier group; not a separate species and must not reappear as a catalogue item.',
   '6b229ef6a0323e013649c574': 'Pencilfish supplier group does not identify a single species.',
   '6b229ef6a0323e013649c56f': 'Hatchetfish supplier group does not identify a single species.',
   '6b22afe4e64ed8e9a6fdda0c': 'Sea Hare is identified only at family level; a species-specific aquarium profile is not established.',
-  '6b229cb5cfdb53cbafb26204': 'Soldier Croaker is an unresolved supplier label without a scientific identity or verified aquarium suitability.',
+  '6b229cb5cfdb53cbafb26204': 'The common name identifies Nibea soldado, but FishBase reports up to 60 cm standard length and coastal/estuarine river habitats; suitability for AA home-aquarium scope is not established.',
 };
 export const BASE44_SOURCE_ONLY_REVIEW_IDS = Object.keys(BASE44_SOURCE_ONLY_REVIEW_REASONS);
 
@@ -63,10 +63,14 @@ export const BASE44_SOURCE_GROUP_TARGETS: Record<string, string[]> = {
   // All six wild Betta identities in this group are already represented in the
   // canonical read model; the Brunei beauty is an existing Base44 import, not a new candidate.
   '6b229f637a3bf58651461ba2': ['base44-6b2528a8d2451b7f9439a858', 'betta-dimidiata', 'betta-foerschi', 'betta-rubra', 'betta-rutilans', 'betta-uberis'],
+  '6b229f637a3bf58651461ba4': ['parosphromenus-filamentosus', 'parosphromenus-gunawani', 'parosphromenus-linkei', 'parosphromenus-ornaticauda', 'parosphromenus-parvulus'],
+  '6b229f637a3bf58651461bb5': ['cyprinus-carpio'],
   '6b229f637a3bf58651461bb0': ['base44-6b229c3581c5757406cde862'],
   '6b229eaae1f555314a562a0c': ['base44-6b2671f716ddc45e36c5adf0'],
   '6b229eaae1f555314a5629f9': ['pterophyllum-altum', 'pterophyllum-scalare'],
   '6b229e6db036b8ede7aa59ce': ['base44-6b2671a719d46622c9672504'],
+  '6b229ef6a0323e013649c593': ['ancistrus-sp'],
+  '6b229ef6a0323e013649c58a': ['gastromyzon-punctulatus'],
   '6b229ef6a0323e013649c57f': ['hoplisoma-sterbai', 'gastrodermus-pygmaeus', 'base44-6b229ef6a0323e013649c588', 'base44-6b229ef6a0323e013649c587', 'base44-6b229ef6a0323e013649c589'],
 };
 
