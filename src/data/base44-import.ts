@@ -42,6 +42,12 @@ export const BASE44_IMPORT_COUNTS = {
 
 const normalise = (value: unknown) => String(value ?? '').toLocaleLowerCase().normalize('NFD')
   .replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
+const normaliseScientificIdentity = (value: unknown) => {
+  const identity = normalise(value);
+  return ['unresolved', 'unknown', 'not known', 'not identified', 'not identified to species', 'pending', 'n a', 'na', 'tbc', 'to be confirmed'].includes(identity)
+    ? ''
+    : identity;
+};
 const unique = (values: unknown[]) => [...new Set(values.map(value => String(value ?? '').trim()).filter(Boolean))];
 
 function getWaterTypes(row: Row, legacy?: Row): string[] {
@@ -95,17 +101,13 @@ const CORYDORADINAE_GENERA = new Set([
 function corydoradinaeSubcategory(row: Row): string | undefined {
   const scientificName = String(row.scientific_name ?? '').trim();
   const scientificGenus = scientificName.split(/\s+/)[0];
-  if (CORYDORADINAE_GENERA.has(scientificGenus)) return scientificGenus;
+  if (CORYDORADINAE_GENERA.has(scientificGenus)) return 'Corydoras';
 
   // Apply only familiar trade names whose genus assignment is sufficiently clear.
   // Ambiguous labels remain in an unresolved Corydoradinae group rather than
   // being forced into Corydoras or another genus.
   const identity = normalise([row.display_name, row.subgroup, row.scientific_name].filter(Boolean).join(' '));
-  if (/\bsterbai\b|\bpanda cory\b|\bpeppered cory\b/.test(identity)) return 'Hoplisoma';
-  if (/\bpygmy cory\b/.test(identity)) return 'Gastrodermus';
-  if (/\baspidoras\b/.test(identity)) return 'Aspidoras';
-  if (/\bemerald brochis\b|\bemerald cory\b/.test(identity)) return 'Brochis';
-  if (/\bcory\b|\bcorydoras\b|\bbrochis\b/.test(identity)) return 'Corydoradinae — unresolved identity';
+  if (/\bsterbai\b|\bpanda cory\b|\bpeppered cory\b|\bpygmy cory\b|\baspidoras\b|\bemerald brochis\b|\bemerald cory\b|\bcory\b|\bcorydoras\b|\bbrochis\b/.test(identity)) return 'Corydoras';
   return undefined;
 }
 
@@ -325,7 +327,9 @@ function notesFrom(row: Row): string[] {
 }
 
 function toPlantRecord(row: Row, legacy?: Row): PlantCatalogueRecord {
-  const sourceRecords = Array.isArray(row.source_records) ? row.source_records : Array.isArray(legacy?.source_records) ? legacy.source_records : [];
+  const sourceRecords = Array.isArray(row.source_records) && row.source_records.length
+    ? row.source_records
+    : Array.isArray(legacy?.source_records) ? legacy.source_records : [];
   const firstSource = sourceRecords[0] || {};
   const subcategory = String(row.subgroup || legacy?.subgroup || row.planting_position || legacy?.planting_position || 'Other freshwater plants');
   const record: PlantCatalogueRecord = {
@@ -386,7 +390,9 @@ function makeCanonical(row: Row, legacy?: Row): CanonicalLike {
     subcategory: category.subcategory,
     subcategoryId: normalise(category.subcategory).replace(/ /g, '-'),
     commonName: String(row.display_name || legacy?.display_name || 'Unresolved entry'),
-    scientificName: String(row.scientific_name || legacy?.scientific_name || '') || undefined,
+    scientificName: normaliseScientificIdentity(row.scientific_name || legacy?.scientific_name)
+      ? String(row.scientific_name || legacy?.scientific_name)
+      : undefined,
     aliases: names,
     waterTypes,
     summary: String(row.care_summary || legacy?.care_summary || row.identification_notes || legacy?.identification_notes || row.origin || 'Research entry retained; further species-specific information is required.'),
@@ -395,7 +401,9 @@ function makeCanonical(row: Row, legacy?: Row): CanonicalLike {
     imageCredit,
     imageLicense,
     status: row.catalogue_status === 'excluded' ? 'legal-review' : 'research-preview',
-    sourceRecord: category.mainCategory === 'Aquatic plants' ? toPlantRecord(row, legacy) : sourceRecord,
+    sourceRecord: category.mainCategory === 'Aquatic plants'
+      ? { ...toPlantRecord(row, legacy), base44SourceData: { catalogueEntry: row, legacyFishProfile: legacy || undefined } }
+      : sourceRecord,
   };
 }
 
@@ -433,7 +441,8 @@ export function buildBase44ImportedRecords(existingRecords: CanonicalLike[]): Ca
   const byScientific = new Map<string, CanonicalLike>();
   const byName = new Map<string, CanonicalLike>();
   const addIndex = (record: CanonicalLike) => {
-    if (record.scientificName) byScientific.set(normalise(record.scientificName), record);
+    const scientificIdentity = normaliseScientificIdentity(record.scientificName);
+    if (scientificIdentity) byScientific.set(scientificIdentity, record);
     byName.set(normalise(record.commonName), record);
     for (const alias of record.aliases || []) if (!byName.has(normalise(alias))) byName.set(normalise(alias), record);
   };
@@ -456,14 +465,14 @@ export function buildBase44ImportedRecords(existingRecords: CanonicalLike[]): Ca
   const findMatch = (row: Row) => {
     const sourceTarget = sourceRecordTargets[String(row.id || '')];
     if (sourceTarget && byScientific.has(sourceTarget)) return byScientific.get(sourceTarget);
-    const sci = normalise(row.scientific_name);
+    const sci = normaliseScientificIdentity(row.scientific_name);
     const canonicalSci = scientificAliasTargets[sci] || sci;
     if (canonicalSci && byScientific.has(canonicalSci)) return byScientific.get(canonicalSci);
     if (sci && byName.has(sci)) return byName.get(sci);
     const name = normalise(row.display_name);
     const nameMatch = name ? byName.get(name) : undefined;
     if (!nameMatch) return undefined;
-    const existingScientific = normalise(nameMatch.scientificName);
+    const existingScientific = normaliseScientificIdentity(nameMatch.scientificName);
     // Do not merge two explicitly different taxa just because a trade/common name matches.
     // Name-only matching is retained when at least one side has no scientific identity.
     if (sci && existingScientific && sci !== existingScientific) return undefined;
@@ -501,7 +510,7 @@ export function buildBase44ImportedRecords(existingRecords: CanonicalLike[]): Ca
   const profileByName = new Map<string, Row>();
   legacyProfiles.forEach(profile => {
     if (profile.id) profileById.set(String(profile.id), profile);
-    const sci = normalise(profile.scientific_name);
+    const sci = normaliseScientificIdentity(profile.scientific_name);
     if (sci) profileByScientific.set(sci, profile);
     const name = normalise(profile.display_name);
     if (name) profileByName.set(name, profile);
@@ -514,13 +523,13 @@ export function buildBase44ImportedRecords(existingRecords: CanonicalLike[]): Ca
 
   for (const row of entries) {
     if (nonSpeciesSourceIds.has(String(row.id || ''))) continue;
-    const sci = normalise(row.scientific_name);
+    const sci = normaliseScientificIdentity(row.scientific_name);
     const linkedLegacy = row.linked_fish_profile_id ? profileById.get(String(row.linked_fish_profile_id)) : undefined;
-    const linkedScientific = normalise(linkedLegacy?.scientific_name);
+    const linkedScientific = normaliseScientificIdentity(linkedLegacy?.scientific_name);
     const linkedIdentityMatches = !sci || !linkedScientific || sci === linkedScientific || scientificAliasTargets[sci] === linkedScientific;
     const exactLegacy = sci ? profileByScientific.get(scientificAliasTargets[sci] || sci) || profileByScientific.get(sci) : undefined;
     const nameLegacyCandidate = profileByName.get(normalise(row.display_name));
-    const nameLegacyScientific = normalise(nameLegacyCandidate?.scientific_name);
+    const nameLegacyScientific = normaliseScientificIdentity(nameLegacyCandidate?.scientific_name);
     const nameLegacyMatches = !sci || !nameLegacyScientific || sci === nameLegacyScientific || scientificAliasTargets[sci] === nameLegacyScientific;
     // A common-name collision must not attach a legacy profile for a different taxon.
     const legacy = (linkedLegacy && linkedIdentityMatches ? linkedLegacy : undefined) || exactLegacy || (nameLegacyMatches ? nameLegacyCandidate : undefined);
