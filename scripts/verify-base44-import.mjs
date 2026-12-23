@@ -111,6 +111,13 @@ for (const row of entries) {
     assert.equal(disposition.disposition, 'source-only-review');
     continue;
   }
+  if (importer.BASE44_SOURCE_EXCLUDED_IDS.includes(String(row.id))) {
+    assert.equal(disposition.disposition, 'excluded-scope');
+    assert.ok(disposition.exclusionReason, 'Scope exclusion needs a recorded reason: ' + row.id);
+    assert.equal(disposition.targetRecordId, '', 'Excluded source rows must not be attached to aquarium catalogue records: ' + row.id);
+    assert.equal(targetById.has('base44-' + row.id), false, 'Excluded source row was imported as a public record: ' + row.id);
+    continue;
+  }
   assert.ok(disposition.targetRecordId, 'Source row has no destination: ' + row.id);
   assert.ok(targetById.has(disposition.targetRecordId), 'Reconciliation target does not exist: ' + row.id);
 }
