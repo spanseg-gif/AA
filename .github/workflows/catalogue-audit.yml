@@ -1,0 +1,104 @@
+name: Aquarium Adventures catalogue audit
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 2 * * 1"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: aa-catalogue-audit-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  catalogue-audit:
+    name: Deep catalogue and image audit
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Install application dependencies
+        run: npm install --no-audit --no-fund
+
+      - name: Restore last successful inventory
+        continue-on-error: true
+        uses: actions/checkout@v4
+        with:
+          ref: catalogue-inventory
+          path: inventory-store
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Select comparison baseline
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [ -f inventory-store/catalogue-inventory-baseline.json ]; then
+            cp inventory-store/catalogue-inventory-baseline.json /tmp/aa-verification-baseline.json
+            echo "Using last successfully verified inventory."
+          else
+            cp verification/catalogue-inventory-baseline.json /tmp/aa-verification-baseline.json
+            echo "No successful history exists; using the repository's initial baseline."
+          fi
+
+      - name: Install Playwright and Chromium
+        run: |
+          npm install --no-save --no-package-lock playwright@1.56.1
+          npx playwright install --with-deps chromium
+
+      - name: Run deep catalogue, image and browser audit
+        env:
+          AA_SITE_URL: https://spanseg-gif.github.io/AA/
+          BASELINE_PATH: /tmp/aa-verification-baseline.json
+          REPORT_PATH: /tmp/aa-verification-report.json
+          NEXT_BASELINE_PATH: /tmp/aa-verification-baseline.next.json
+        run: node scripts/verify-catalogue-inventory.mjs
+
+      - name: Upload audit report and screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: aa-catalogue-audit-${{ github.run_id }}
+          path: |
+            /tmp/aa-verification-report.json
+            /tmp/aa-mobile-home.png
+            /tmp/aa-desktop-my-aquarium.png
+          if-no-files-found: warn
+          retention-days: 90
+
+      - name: Save new baseline only after a fully successful audit
+        if: success()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          STORE="$GITHUB_WORKSPACE/inventory-store"
+          if [ ! -d "$STORE/.git" ] || ! git -C "$STORE" rev-parse --verify HEAD >/dev/null 2>&1; then
+            rm -rf "$STORE"
+            mkdir -p "$STORE"
+            git -C "$STORE" init
+            git -C "$STORE" remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+            git -C "$STORE" checkout --orphan catalogue-inventory
+          else
+            git -C "$STORE" remote set-url origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+            git -C "$STORE" checkout -B catalogue-inventory
+          fi
+          git -C "$STORE" config user.name "github-actions[bot]"
+          git -C "$STORE" config user.email "41898282+users.noreply.github.com"
+          cp /tmp/aa-verification-baseline.next.json "$STORE/catalogue-inventory-baseline.json"
+          git -C "$STORE" add catalogue-inventory-baseline.json
+          if ! git -C "$STORE" diff --cached --quiet; then
+            git -C "$STORE" commit -m "Record verified AA catalogue inventory for $GITHUB_SHA"
+            git -C "$STORE" push origin catalogue-inventory
+          else
+            echo "Inventory unchanged; no baseline update required."
+          fi
