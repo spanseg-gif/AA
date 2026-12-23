@@ -36,8 +36,8 @@ The source-integrity test, run with an empty canonical input set, passed with:
 | CatalogueEntry disposition | Count |
 |---|---:|
 | Add path | 565 |
-| Merge within source rows | 72 |
-| Source-only review | 18 |
+| Merge within source rows | 73 |
+| Source-only review | 17 |
 | Unaccounted | 0 |
 
 All 114 legacy FishProfile rows also received a disposition in that test (33 add path, 81 merge path, 0 unaccounted). **These are integrity-test counts, not the final live GitHub merge counts.** The actual canonical merge/add totals are being added to the unified catalogue inventory report.
@@ -46,7 +46,7 @@ The code exposes a per-source-row `BASE44_RECONCILIATION_AUDIT`. `accountedFor` 
 
 ## Source-only review queue
 
-These 18 rows are deliberately not emitted as separate public organism records. Their original data remains in `src/data/base44-source-export.json`, and their reasons are included in the audit manifest.
+These 17 rows are deliberately not emitted as separate public organism records. Their original data remains in `src/data/base44-source-export.json`, and their reasons are included in the audit manifest.
 
 | Source label | Reason held for review |
 |---|---|
@@ -54,20 +54,20 @@ These 18 rows are deliberately not emitted as separate public organism records. 
 | Snails — Black/Zebra Thorn Nerites, Sulawesi King Snail, Antenna and Zebra Sun Snail | Multiple snail identities in one row |
 | Rainbowfish — assorted and shortbody red forms | Multiple forms/identities |
 | Other fishes — halfbeaks and Cuvier's Bichir | Different organisms bundled together |
-| Licorice Gouramis — Parosphromenus group | Multiple species |
+| Licorice Gouramis — Parosphromenus group | Five explicit species are crosswalked to separate research candidates; one damaged pygmy/licorice trade label remains unresolved |
 | Wild Betta group | Multiple Betta species |
-| Koi variety group | Pond-focused; aquarium suitability not established |
+| Koi variety group | Crosswalked to existing `cyprinus-carpio` candidate; remains held because koi are pond fish, not ordinary long-term aquarium stock |
 | Shrimp variety group | Colour forms may represent multiple species |
 | Tropheus supplier variety group | Multiple forms/possible species |
 | Angelfish supplier variety group | Multiple Pterophyllum species and strains |
 | Discus supplier variety group | Multiple strains/possible species |
-| Brushmouth Pleco | Unresolved supplier label |
-| Borneo Hillstream Loach / Borneo Sucker | Ambiguous supplier identity |
+| Brushmouth Pleco | Genus-level `Ancistrus sp.` candidate added; exact species not inferred |
+| Borneo Hillstream Loach / Borneo Sucker | Spotted Borneo Sucker crosswalked to `Gastromyzon punctulatus`; generic Borneo Hillstream label remains ambiguous |
 | Corydoras unresolved supplier group | Not a species; must not reappear as a Corydoras catalogue item |
 | Pencilfish unresolved | No single species identified |
 | Hatchetfish unresolved | No single species identified |
 | Sea Hare | Family-level identity only |
-| Soldier Croaker | Supplier label without scientific identity or verified aquarium suitability |
+| Soldier Croaker | Identified as `Nibea soldado`; 60 cm standard length and aquarium suitability not established, so held from stocking advice |
 
 Five previously unclassified water-type rows have now been given evidence-based freshwater mapping (four known freshwater plant genera and Tarebia). The latest automated water-type review is pending; ambiguous snail, shrimp and broad Macrobrachium labels remain unclassified rather than guessed.
 
@@ -94,3 +94,21 @@ Manual review of that run's rendered observations found no repeated non-brand im
 | Previous run `51332663134` | Build and deploy succeeded; live verification still running at last check |
 
 Do not mark reconciliation complete or remove any source export/batch material until the latest unified inventory, live rendering, image verification and per-entry audit pass with zero unaccounted rows.
+
+## Source-group identity recovery — 23 December 2026
+
+The original Part 5/5, Part 3/5 and Part 4/5 supplier OCR was re-read. Seven new research candidates were added to `src/data/catalogue-research.ts`:
+
+- `parosphromenus-filamentosus`
+- `parosphromenus-gunawani`
+- `parosphromenus-linkei`
+- `parosphromenus-ornaticauda`
+- `parosphromenus-parvulus`
+- `gastromyzon-punctulatus`
+- `ancistrus-sp` (genus-level only)
+
+Existing `cyprinus-carpio` is now explicitly crosswalked to the koi variety source row. No species was invented for the shortbody red rainbowfish, generic pencilfish, generic hatchetfish, mixed Nerite/Sulawesi snail group, Sea Hare or remaining damaged supplier fragments.
+
+The Soldier Croaker common name is taxonomically identifiable as `Nibea soldado`; FishBase reports marine, brackish and freshwater occurrence, shallow coastal/estuarine and lower-river habitat, feeding on small fish and invertebrates, and maximum 60 cm standard length. This is not enough to establish suitable home-aquarium husbandry, so it remains held from stocking advice.
+
+All seven new research records have no image assigned. No generated or generic images were substituted. The candidates remain research-only and are not compatibility or stocking-advice records.
