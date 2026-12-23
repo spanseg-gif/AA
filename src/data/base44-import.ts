@@ -103,9 +103,8 @@ function corydoradinaeSubcategory(row: Row): string | undefined {
   const scientificGenus = scientificName.split(/\s+/)[0];
   if (CORYDORADINAE_GENERA.has(scientificGenus)) return 'Corydoras';
 
-  // Apply only familiar trade names whose genus assignment is sufficiently clear.
-  // Ambiguous labels remain in an unresolved Corydoradinae group rather than
-  // being forced into Corydoras or another genus.
+  // Keep Corydoradinae together under the app's Corydoras navigation group.
+  // Species-level identity remains in the scientific-name/detail fields.
   const identity = normalise([row.display_name, row.subgroup, row.scientific_name].filter(Boolean).join(' '));
   if (/\bsterbai\b|\bpanda cory\b|\bpeppered cory\b|\bpygmy cory\b|\baspidoras\b|\bemerald brochis\b|\bemerald cory\b|\bcory\b|\bcorydoras\b|\bbrochis\b/.test(identity)) return 'Corydoras';
   return undefined;
@@ -430,7 +429,12 @@ function makeLegacyOnly(legacy: Row): CanonicalLike {
   const result = makeCanonical(row, legacy);
   result.id = `base44-legacy-${legacy.id}`;
   result.status = 'research-preview';
-  if (category === 'aquatic_plant') result.sourceRecord = toPlantRecord(row, legacy);
+  if (category === 'aquatic_plant') {
+    result.sourceRecord = {
+      ...toPlantRecord(row, legacy),
+      base44SourceData: { catalogueEntry: undefined, legacyFishProfile: legacy },
+    };
+  }
   return result;
 }
 

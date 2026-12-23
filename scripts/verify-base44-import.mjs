@@ -89,6 +89,18 @@ assert.equal(new Set(unresolvedTargets.map(record => record.id)).size, 2,
 assert.ok(unresolvedTargets.every(record => !record.scientificName),
   'Placeholder scientific names must not be treated as accepted scientific identities.');
 
+for (const profile of profiles.filter(item => item.group_slug === 'aquatic-plants')) {
+  const disposition = audit.legacyFishProfiles.records.find(row => row.sourceId === String(profile.id));
+  assert.ok(disposition?.targetRecordId, 'Aquatic plant FishProfile has no destination: ' + profile.id);
+  const target = targetById.get(disposition.targetRecordId);
+  const sourceRecord = target?.sourceRecord && typeof target.sourceRecord === 'object' ? target.sourceRecord : {};
+  const inBase44Data = sourceRecord.base44SourceData?.legacyFishProfile?.id === profile.id;
+  const inLegacyField = sourceRecord.legacyFishProfile?.id === profile.id;
+  const inAdditional = (target?.additionalSources || []).some(source => source.legacyFishProfile?.id === profile.id);
+  assert.ok(inBase44Data || inLegacyField || inAdditional,
+    'Raw Base44 plant FishProfile was not retained: ' + profile.id);
+}
+
 for (const row of entries.filter(item => item.category === 'aquatic_plant')) {
   const disposition = dispositions.get(String(row.id));
   if (!disposition?.targetRecordId) continue;
