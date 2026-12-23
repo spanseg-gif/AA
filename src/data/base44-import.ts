@@ -34,7 +34,10 @@ const sourceGroups = sourceExport.FishGroup as Row[];
 // register, not as separate public organism profiles. Their source rows are retained.
 export const BASE44_SOURCE_ONLY_REVIEW_REASONS: Record<string, string> = {
   '6b229f637a3bf58651461bab': 'Mixed fish OCR fragment containing several unrelated labels; not one identifiable organism.',
-  '6b229f637a3bf58651461baf': 'Combines several different snail identities; split into verified species before creating profiles.',
+  '6b229f637a3bf58651461baf': 'Part 5 OCR names Black Thorn Nerite, Horn Nerite, Sulawesi King Snail, Antenna Snail and Zebra Sun Snail. Only the exact Horn Nerite label is crosswalked to the existing Clithon diadema research candidate; the other labels remain unresolved.',
+  '6b229f637a3bf58651461bae': 'Part 5 OCR rabbit-snail labels include Poso, Golden Spotted, Orange Poso, Triangle Sulawesi, Yellow Poso and Yellow Spotted forms. They are retained as one Tylomelania-group source row; colour/locality labels are not separate species.',
+  '6b229f637a3bf58651461bb1': 'Part 5 OCR reads Atya Singapore Bamboo Shrimp. Linked to the existing Bamboo Shrimp candidate; supplier spelling is not used to create a second species.',
+  '6b229f637a3bf58651461bb2': 'Part 5 OCR mixes Blue Dwarf Crayfish with Orange Mexican and Green Mexican Dwarf Crayfish. Only the Blue Dwarf label is provisionally linked to the existing Cambarellus diminutus candidate; Mexican forms remain unresolved pending specimen evidence.',
   '6b229f637a3bf58651461bad': 'Assorted rainbowfish and shortbody colour forms; multiple identities need separation.',
   '6b229f637a3bf58651461bac': 'Combines halfbeaks and Cuvier’s bichir; these require separate organism records.',
   '6b229f637a3bf58651461ba4': 'Five named Parosphromenus species are crosswalked to research candidates; the damaged Cherry Spotted Pygmy Licorice Gourami and remaining fragments still need identification.',
@@ -63,7 +66,12 @@ export const BASE44_SOURCE_GROUP_TARGETS: Record<string, string[]> = {
   // These are source-group crosswalks, not new catalogue records. Partial groups
   // remain in source-only review while their known organism identities are linked.
   '6b229f637a3bf58651461bab': ['brachygobius-sp', 'eigenmannia-virescens'],
+  // Only the explicit Horn Nerite label supports Clithon diadema; the
+  // Black Thorn, Sulawesi King, Antenna and Zebra Sun labels remain unresolved.
   '6b229f637a3bf58651461baf': ['clithon-diadema'],
+  '6b229f637a3bf58651461bae': ['base44-6b2528c7c27270b1e0ecb5a7'],
+  '6b229f637a3bf58651461bb1': ['base44-6b229c3581c5757406cde868'],
+  '6b229f637a3bf58651461bb2': ['base44-6b267e153ce3bd277835b40f'],
   '6b229f637a3bf58651461bac': ['base44-6b267c9b2162b5882c90d306'],
   // All six wild Betta identities in this group are already represented in the
   // canonical read model; the Brunei beauty is an existing Base44 import, not a new candidate.
