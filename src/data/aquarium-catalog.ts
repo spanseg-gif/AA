@@ -82,7 +82,7 @@ const chemistrySubcategoryById: Record<string, { label: string; id: string; pare
 };
 
 const speciesRecords: CanonicalCatalogueRecord[] = SOURCE_FISH_PREVIEW_RECORDS.map(record => {
-  const placement = resolveOrganismPath('Fish', record.group || record.subcategory);
+  const placement = resolveOrganismPath('Fish', record.subcategory || record.group);
   return {
     id: record.id,
     kind: 'species',

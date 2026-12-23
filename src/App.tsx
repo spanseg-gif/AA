@@ -176,29 +176,6 @@ const BATCH_001_SECTIONS: BatchResearchSection[] = batch001Markdown
   })
   .filter((section): section is BatchResearchSection => section !== null);
 
-// Batch 001 is a separate research intake file, so explicitly map its fish
-// into the matching browse groups without promoting them to published profiles.
-const BATCH_001_FISH_GROUPS: Record<string, string> = {
-  '01': 'Knifefish',
-  '02': 'Cichlids',
-  '04': 'Cichlids',
-  '05': 'Cichlids',
-  '06': 'Cichlids',
-  '07': 'Bettas',
-  '08': 'Loaches',
-  '09': 'Goldfish',
-  '12': 'Other Corydoradinae',
-  '13': 'Corydoras',
-  '14': 'Corydoras',
-  '15': 'Danios',
-  '16': 'Danios',
-  '17': 'Danios',
-  '18': 'Other freshwater fish',
-  '20': 'Cichlids',
-};
-const BATCH_001_FISH_SECTIONS = BATCH_001_SECTIONS.filter(record => Boolean(BATCH_001_FISH_GROUPS[record.number]));
-
-
 const BATCH_002_SECTIONS: BatchResearchSection[] = batch002Markdown
   .split(/(?=^## \d{2}\. )/m)
   .map(section => {
@@ -659,7 +636,7 @@ function App() {
                             const waterMatch = record.waterTypes.includes(currentWaterType);
                             return record.domain === 'Organisms' && record.status !== 'legal-review' && categoryMatch && record.subcategory === activeDirectoryGroup && waterMatch;
                           }).length} catalogue entries</span></div>}
-                          {currentCategory.id === 'fish' && FISH_PREVIEW_RECORDS.filter(fish => fish.subcategory === activeDirectoryGroup && (fish.commonName + ' ' + fish.scientificName + ' ' + (fish.formerNames || []).join(' ')).toLowerCase().includes(directorySearch.toLowerCase())).map(fish => (
+                          {currentCategory.id === 'fish' && !selectedOrganism && FISH_PREVIEW_RECORDS.filter(fish => fish.subcategory === activeDirectoryGroup && (fish.commonName + ' ' + fish.scientificName + ' ' + (fish.formerNames || []).join(' ')).toLowerCase().includes(directorySearch.toLowerCase())).map(fish => (
                             <article className="candidate-research-card organism-directory-card" key={fish.id}>
                               <figure className="candidate-research-photo">
                                 <img src={fish.imageUrl} alt={fish.id === 'osteogaster-aenea' ? 'Representative bronze Corydoras; exact Venezuela trade-form identity is not confirmed' : fish.commonName} loading="lazy" onError={event => { event.currentTarget.style.display = 'none'; }} />
@@ -696,19 +673,7 @@ function App() {
                               )
                             )}
                           </div>
-                          {BATCH_001_FISH_SECTIONS.filter(record => BATCH_001_FISH_GROUPS[record.number] === activeDirectoryGroup && (record.commonName + ' ' + record.scientificName).toLowerCase().includes(directorySearch.toLowerCase())).length > 0 && (
-                            <section className="candidate-research-section batch-001-fish-results">
-                              <div className="fish-directory-heading"><div><h3>Batch 001 fish research</h3><p>These records are now connected to the fish directory. They are preliminary research notes, not approved care profiles or stocking recommendations.</p></div><span>{BATCH_001_FISH_SECTIONS.filter(record => BATCH_001_FISH_GROUPS[record.number] === activeDirectoryGroup).length} records</span></div>
-                              <div className="candidate-research-grid">
-                                {BATCH_001_FISH_SECTIONS.filter(record => BATCH_001_FISH_GROUPS[record.number] === activeDirectoryGroup && (record.commonName + ' ' + record.scientificName).toLowerCase().includes(directorySearch.toLowerCase())).map(record => (
-                                  <details className="candidate-research-card batch-001-fish-card" key={record.number}>
-                                    <summary><span className="candidate-status">BATCH 001 · PRELIMINARY RESEARCH</span><h3>{record.commonName}</h3><span className="batch-record-open">View research details</span></summary>
-                                    <div className="batch-record-fields">{record.body.split("\n").filter(line => line.trim() && !line.startsWith('- **Evidence:**')).map((line, index) => { const clean = line.replace(/^- /, '').replace(/\*\*/g, '').replace(/\[([^\]]+)\]\(([^)]+)\)/g, '$1'); const separator = clean.indexOf(':'); return separator > 0 ? <p key={index}><strong>{clean.slice(0, separator + 1)}</strong>{clean.slice(separator + 1)}</p> : <p key={index}>{clean}</p>; })}</div>
-                                  </details>
-                                ))}
-                              </div>
-                            </section>
-                          )}
+
                           {AQUARIUM_CATALOG.filter(record => {
                             const categoryMatch = record.categoryId === currentCategory.id;
                             const waterMatch = record.waterTypes.includes(currentWaterType);
