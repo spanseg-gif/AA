@@ -9,7 +9,7 @@ export type PlantCatalogueRecord = {
   commonName: string;
   scientificName: string;
   aliases: string[];
-  subcategory: 'Rhizome plants' | 'Rosette plants' | 'Stem plants' | 'Floating plants' | 'Mosses' | 'Carpeting plants' | 'Bulb and tuber plants' | 'Other freshwater plants' | 'Sword and rosette plants' | 'Aquatic grasses and quillworts' | 'Additional stem plants' | 'Aquatic ferns and fern allies' | 'Other submerged and marginal plants';
+  subcategory: 'Rhizome plants' | 'Rosette plants' | 'Stem plants' | 'Floating plants' | 'Mosses' | 'Carpeting plants' | 'Bulb and tuber plants' | 'Other freshwater plants' | 'Sword and rosette plants' | 'Aquatic grasses and quillworts' | 'Additional stem plants' | 'Aquatic ferns and fern allies' | 'Other submerged and marginal plants' | 'Seagrasses' | 'Macroalgae' | 'Other marine photosynthetic organisms' | 'Brackish-tolerant plants' | 'Mangroves and marginal plants' | 'Other verified brackish plants';
   summary: string;
   care: {
     growthForm: string;
@@ -22,7 +22,11 @@ export type PlantCatalogueRecord = {
     propagation: string;
     notes: string[];
   };
-  waterTypes: ('Freshwater' | 'Brackish')[];
+  waterTypes: ('Freshwater' | 'Brackish' | 'Marine')[];
+  /** Raw Base44 provenance retained for reconciliation; never shown as navigation data. */
+  base44SourceData?: { catalogueEntry?: unknown; legacyFishProfile?: unknown };
+  base44SourceRecords?: unknown[];
+  legacyFishProfile?: unknown;
   evidenceUrl: string;
   evidenceLabel: string;
   evidenceLevel: 'Moderate' | 'Limited';
