@@ -434,4 +434,16 @@ The temporary duplicate research-candidate additions were removed. Instead, `src
 - Added these existing candidate IDs to the Corydoras group provenance crosswalk alongside Sterbai and Pygmy Cory.
 - Kept ambiguous names unassigned: generic Leopard Cory (cannot distinguish `H. julii` from `H. trilineatum`), Red Laser Cory, Emerald Brochis and the species identity of the Venezuela Orange trade form.
 - No new organism records or category changes. The Corydoras source group remains partial because several labels still require image/source confirmation.
-- Branch: `base44-cory-crosswalk-2026-12-23`; build and reconciliation verification pending.
+- PR #27 merged as `c03f96218bdf6498eb68294b39b0d78aad9d164f`; build, type-check and Base44 reconciliation safeguards passed (run: https://github.com/spanseg-gif/AA/actions/runs/51424955882).
+- Deployment and live verification passed for the merge commit (run: https://github.com/spanseg-gif/AA/actions/runs/51425145837).
+
+
+## Corydoras crosswalk final checkpoint — 23 December 2026
+
+- PR #27: https://github.com/spanseg-gif/AA/pull/27.
+- Merged main commit: `c03f96218bdf6498eb68294b39b0d78aad9d164f`.
+- Build/type-check and Base44 reconciliation safeguards: passed; https://github.com/spanseg-gif/AA/actions/runs/51424955882.
+- GitHub Pages build/package, publish and live homepage/bundle/exact deployed-commit verification: passed; https://github.com/spanseg-gif/AA/actions/runs/51425145837.
+- Corydoras source-group provenance now includes exact matches for Sterbai, Pygmy, Peppered, Bandit and Flag-tailed Panda Cory candidates. Generic Leopard Cory, Red Laser Cory, Emerald Brochis and Venezuela Orange species identity remain unassigned pending better evidence.
+- No new organism records, no duplicate species and no category changes. The mixed Corydoras source row remains one of the 14 source-only-review entries until the residual labels are resolved.
+- Live app: https://spanseg-gif.github.io/AA/.
