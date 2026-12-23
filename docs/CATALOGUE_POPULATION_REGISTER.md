@@ -401,7 +401,15 @@ The temporary duplicate research-candidate additions were removed. Instead, `src
 - Koi group `6b229f637a3bf58651461bb5`: Butterfly, Sanke and Showa are pond koi varieties. Removed the incorrect crosswalk to the generic `cyprinus-carpio` research candidate; disposition is now `excluded-scope`.
 - Soldier Croaker `6b229cb5cfdb53cbafb26204`: identified as `Nibea soldado`, a large coastal/estuarine fish with no established home-aquarium suitability; disposition is now `excluded-scope`.
 - Both original Base44 source rows remain preserved with explicit exclusion reasons and are skipped by the public organism importer.
-- The 17 remaining source-only-review rows reduce to 15; all 655 source entries remain accounted for, with two scope exclusions separately counted. This is a reconciliation disposition, not a claim that the other 15 are fully resolved.
+- The 17 remaining source-only-review rows reduce first to 15 through two scope exclusions, then to 14 when the exact Brushmouth Pleco label is resolved to the existing `ancistrus-sp` genus-level candidate. All 655 source entries remain accounted for: 14 source-only-review, two excluded-scope, and two resolved source-group rows (wild Betta and Brushmouth). This is not a claim that the remaining 14 are fully resolved.
 - Updated `scripts/verify-base44-import.mjs` to assert excluded rows have a reason, no catalogue target, and no imported public record.
 - Exact supplier OCR remains preserved in `src/data/base44-source-export.json`; no price or stock alignment was inferred.
 - Build, tests, merge and deployment: pending this branch's checks.
+
+
+## Follow-up crosswalk checkpoint — 23 December 2026
+
+- Exact supplier OCR label “Brushmouth Pleco” now resolves to the existing `ancistrus-sp` research candidate at genus level. The research record's aliases and caution explicitly support this generic identification; no species-level name was invented.
+- `BASE44_SOURCE_GROUP_TARGETS` now counts configured canonical crosswalks as merged dispositions when the row is not otherwise held for review. The verification script checks targets against the imported records and the canonical research source IDs.
+- Current disposition expected for the 18 historical rows: 2 resolved/merged (wild Betta and Brushmouth), 14 source-only-review (partial/ambiguous groups), and 2 excluded-scope (koi and Soldier Croaker); 0 unaccounted.
+- The latest PR verifier run will determine whether these changes are ready to merge. Deployment remains pending until after merge.
