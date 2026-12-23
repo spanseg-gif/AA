@@ -1012,7 +1012,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
     reviewedOn: '2026-12-22',
     batch: 54,
     status: 'Research candidate — not verified for stocking advice'
-  },,
+  },
   {
     id: 'betta-macrostoma',
     commonName: 'Brunei beauty betta',
