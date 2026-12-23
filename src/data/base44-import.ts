@@ -246,10 +246,37 @@ function profileFrom(row: Row, legacy?: Row) {
   };
 }
 
+function hasProfileValue(value: unknown): boolean {
+  return value !== undefined && value !== null && value !== '' &&
+    !(Array.isArray(value) && value.length === 0);
+}
+
+function mergeProfile(current: Row | undefined, row: Row, legacy?: Row): Row {
+  const incoming = profileFrom(row, legacy) as Row;
+  const merged: Row = { ...(current || {}) };
+  for (const [key, value] of Object.entries(incoming)) {
+    if (key === 'reproduction' && value && typeof value === 'object') {
+      const existing = merged.reproduction && typeof merged.reproduction === 'object'
+        ? merged.reproduction as Row
+        : {};
+      const next: Row = { ...existing };
+      for (const [nestedKey, nestedValue] of Object.entries(value as Row)) {
+        if (!hasProfileValue(next[nestedKey]) && hasProfileValue(nestedValue)) {
+          next[nestedKey] = nestedValue;
+        }
+      }
+      if (Object.keys(next).length) merged.reproduction = next;
+    } else if (!hasProfileValue(merged[key]) && hasProfileValue(value)) {
+      merged[key] = value;
+    }
+  }
+  return merged;
+}
+
 function notesFrom(row: Row): string[] {
   return unique([
     row.taxonomy_notes, row.identification_notes, row.natural_habitat,
-    row.evidence_notes, row.research_summary,
+    row.evidence_notes, row.admin_notes, row.research_summary,
     ...(Array.isArray(row.research_gaps) ? row.research_gaps : []),
     ...(Array.isArray(row.source_records) ? row.source_records.map((source: Row) => source.title ? `${source.title}: ${source.evidence_scope || source.notes || ''}` : '') : []),
   ]);
@@ -410,7 +437,7 @@ export function buildBase44ImportedRecords(existingRecords: CanonicalLike[]): Ca
     match.aliases = unique([...(match.aliases || []), ...(row.common_names || []), ...(row.synonyms || []), ...(row.trade_names || []), ...(legacy?.common_names || []), ...(legacy?.synonyms || []), ...(legacy?.trade_names || []), ...(legacy?.lnumbers || [])]);
     match.sourceRecord = {
       ...current,
-      profile: current.profile || profileFrom(row, legacy),
+      profile: mergeProfile(current.profile as Row | undefined, row, legacy),
       researchNotes: unique([...(Array.isArray(current.researchNotes) ? current.researchNotes : []), ...notesFrom(row)]),
       base44SourceRecords: [...(Array.isArray(current.base44SourceRecords) ? current.base44SourceRecords : []), row],
       legacyFishProfile: current.legacyFishProfile || legacy,
@@ -436,7 +463,10 @@ export function buildBase44ImportedRecords(existingRecords: CanonicalLike[]): Ca
     const sci = normalise(row.scientific_name);
     const legacy = (sci && profileByScientific.get(sci)) || profileByName.get(normalise(row.display_name));
     if (legacy) profileUsed.add(String(legacy.id));
-    const match = row.catalogue_status === 'excluded' ? undefined : findMatch(row);
+    // Excluded rows still need reconciliation against an existing canonical record.
+    // If a match exists, attach the source evidence and exclusion rationale there;
+    // only unmatched excluded rows remain separate hidden legal-review records.
+    const match = findMatch(row);
     if (match) {
       attach(match, row, legacy);
       continue;
