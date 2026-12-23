@@ -392,3 +392,16 @@ The temporary duplicate research-candidate additions were removed. Instead, `src
 - Preserved unresolved supplier fragments rather than inventing identities: the Cherry Spotted Pygmy Licorice Gourami, shortbody red rainbowfish, generic Borneo Hillstream, generic pencilfish and hatchetfish, mixed snail/shrimp varieties, and remaining group fragments.
 - New candidates have no image assignments; image search/rights verification is a separate task. All are research candidates, not completed profiles or compatibility inputs.
 - Source-only review queue remains open; no claim of full 655-entry resolution is made.
+
+
+## Aquarium-only scope exclusions — 23 December 2026
+
+- Branch: `base44-scope-exclusions-2026-12-23`.
+- Corrected the Base44 reconciliation importer so source entries outside AA's aquarium-only scope are explicitly accounted for without being imported or attached to an aquarium organism.
+- Koi group `6b229f637a3bf58651461bb5`: Butterfly, Sanke and Showa are pond koi varieties. Removed the incorrect crosswalk to the generic `cyprinus-carpio` research candidate; disposition is now `excluded-scope`.
+- Soldier Croaker `6b229cb5cfdb53cbafb26204`: identified as `Nibea soldado`, a large coastal/estuarine fish with no established home-aquarium suitability; disposition is now `excluded-scope`.
+- Both original Base44 source rows remain preserved with explicit exclusion reasons and are skipped by the public organism importer.
+- The 17 remaining source-only-review rows reduce to 15; all 655 source entries remain accounted for, with two scope exclusions separately counted. This is a reconciliation disposition, not a claim that the other 15 are fully resolved.
+- Updated `scripts/verify-base44-import.mjs` to assert excluded rows have a reason, no catalogue target, and no imported public record.
+- Exact supplier OCR remains preserved in `src/data/base44-source-export.json`; no price or stock alignment was inferred.
+- Build, tests, merge and deployment: pending this branch's checks.
