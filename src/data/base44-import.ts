@@ -213,12 +213,18 @@ function profileFrom(row: Row, legacy?: Row) {
   // A linked FishProfile is not guaranteed to be more complete than its
   // CatalogueEntry. Resolve every field independently so a blank legacy
   // value never hides useful information from the primary source row.
-  const preferred = (key: string) => legacy?.[key] ?? row[key];
+  const preferred = (key: string) => legacy?.[key] !== undefined && legacy?.[key] !== null && legacy?.[key] !== '' ? legacy[key] : row[key];
   const preferredText = (key: string) => legacy?.[key] || row[key] || '';
   const tankParts = [
     preferred('minimum_tank_litres') != null ? `Minimum volume: ${preferred('minimum_tank_litres')} L.` : '',
     preferred('minimum_tank_length_cm') != null ? `Minimum tank length: ${preferred('minimum_tank_length_cm')} cm.` : '',
     preferred('minimum_group_size') != null ? `Minimum group size: ${preferred('minimum_group_size')}.` : '',
+    preferred('adult_size_cm') != null ? `Adult size: ${preferred('adult_size_cm')} cm.` : '',
+    preferred('lifespan_years') != null ? `Reported lifespan: ${preferred('lifespan_years')} years.` : '',
+    preferredText('aquascape_needs'),
+    preferredText('oxygenation_needs'),
+    preferred('water_flow') ? `Water flow: ${preferred('water_flow')}.` : '',
+    preferredText('hiding_places'),
   ].filter(Boolean);
   const waterParts = [
     formatRange(preferred('ph_min'), preferred('ph_max'), ' pH'),
@@ -235,17 +241,19 @@ function profileFrom(row: Row, legacy?: Row) {
     aquariumRequirements: tankParts.join(' ') || '',
     waterParameters: waterParts.join('; '),
     temperature: formatRange(preferred('temperature_min_c'), preferred('temperature_max_c'), ' °C'),
-    feeding: preferredText('diet'),
+    feeding: preferredText('diet') || preferredText('feeding_notes'),
+    feedingFrequency: preferredText('feeding_frequency'),
+    temperament: preferredText('temperament') || preferredText('social_behaviour'),
     suitableTankmates: preferredText('compatibility'),
     incompatibleSpecies: '',
     communitySuitability: undefined,
     commonProblems: preferredText('health_notes'),
     reproduction: {
       breedingConditions: reproduction,
-      eggsOrYoung: 'Eggs or young: not separately recorded in the source profile.',
-      parentalCare: 'Parental care: not separately recorded in the source profile.',
+      eggsOrYoung: '',
+      parentalCare: '',
     },
-    southAfricaStatus: legacy?.south_africa_legal_notes || legacy?.conservation_notes || row.south_africa_legal_notes || 'South African legal status has not been assessed in this source record.',
+    southAfricaStatus: legacy?.south_africa_legal_notes || legacy?.conservation_notes || row.south_africa_legal_notes || row.conservation_notes || '',
     researchStatus: `Source status retained: catalogue=${row.catalogue_status || 'legacy profile'}, profile=${legacy?.profile_status || 'draft'}, research=${legacy?.research_status || row.research_status || 'not assessed'}. This is not an approved care profile.`,
   };
 }
@@ -419,7 +427,13 @@ export function buildBase44ImportedRecords(existingRecords: CanonicalLike[]): Ca
     if (canonicalSci && byScientific.has(canonicalSci)) return byScientific.get(canonicalSci);
     if (sci && byName.has(sci)) return byName.get(sci);
     const name = normalise(row.display_name);
-    return name ? byName.get(name) : undefined;
+    const nameMatch = name ? byName.get(name) : undefined;
+    if (!nameMatch) return undefined;
+    const existingScientific = normalise(nameMatch.scientificName);
+    // Do not merge two explicitly different taxa just because a trade/common name matches.
+    // Name-only matching is retained when at least one side has no scientific identity.
+    if (sci && existingScientific && sci !== existingScientific) return undefined;
+    return nameMatch;
   };
   const attach = (match: CanonicalLike, row: Row, legacy?: Row) => {
     const current = match.sourceRecord && typeof match.sourceRecord === 'object' ? match.sourceRecord as Row : {};
