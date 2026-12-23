@@ -62,7 +62,7 @@ export const BASE44_SOURCE_GROUP_TARGETS: Record<string, string[]> = {
   '6b229f637a3bf58651461bac': ['base44-6b267c9b2162b5882c90d306'],
   // All six wild Betta identities in this group are already represented in the
   // canonical read model; the Brunei beauty is an existing Base44 import, not a new candidate.
-  '6b229f637a3bf58651461ba2': ['betta-dimidiata', 'betta-foerschi', 'base44-6b2528a8d2451b7f9439a858', 'betta-rubra', 'betta-rutilans', 'betta-uberis'],
+  '6b229f637a3bf58651461ba2': ['base44-6b2528a8d2451b7f9439a858', 'betta-dimidiata', 'betta-foerschi', 'betta-rubra', 'betta-rutilans', 'betta-uberis'],
   '6b229f637a3bf58651461bb0': ['base44-6b229c3581c5757406cde862'],
   '6b229eaae1f555314a562a0c': ['base44-6b2671f716ddc45e36c5adf0'],
   '6b229eaae1f555314a5629f9': ['pterophyllum-altum', 'pterophyllum-scalare'],
@@ -821,6 +821,7 @@ export function buildBase44ReconciliationAudit(existingRecords: CanonicalLike[],
     const addedTarget = addedEntryTargets.get(id);
     const mergedTarget = mergedEntryTargets.get(id);
     const groupTargets = mergedSourceGroupTargets.get(id) || [];
+    const configuredGroupTargets = BASE44_SOURCE_GROUP_TARGETS[id] || [];
     const disposition = addedTarget ? 'added' : mergedTarget || (groupTargets.length && !sourceOnly.has(id)) ? 'merged' : sourceOnly.has(id) ? 'source-only-review' : 'unaccounted';
     return {
       sourceId: id,
@@ -831,8 +832,8 @@ export function buildBase44ReconciliationAudit(existingRecords: CanonicalLike[],
       duplicateOfId: String(row.duplicate_of_id || ''),
       disposition,
       reviewReason: BASE44_SOURCE_ONLY_REVIEW_REASONS[id] || '',
-      targetRecordId: addedTarget || mergedTarget || groupTargets[0] || '',
-      targetRecordIds: unique([...(addedTarget ? [addedTarget] : []), ...(mergedTarget ? [mergedTarget] : []), ...groupTargets]),
+      targetRecordId: addedTarget || mergedTarget || configuredGroupTargets[0] || groupTargets[0] || '',
+      targetRecordIds: unique([...(addedTarget ? [addedTarget] : []), ...(mergedTarget ? [mergedTarget] : []), ...configuredGroupTargets, ...groupTargets]),
     };
   });
   const legacyFishProfiles = legacyProfiles.map(profile => {
