@@ -50,6 +50,7 @@ export const BASE44_SOURCE_ONLY_REVIEW_REASONS: Record<string, string> = {
   '6b229ef6a0323e013649c574': 'Pencilfish supplier group does not identify a single species.',
   '6b229ef6a0323e013649c56f': 'Hatchetfish supplier group does not identify a single species.',
   '6b22afe4e64ed8e9a6fdda0c': 'Sea Hare is identified only at family level; a species-specific aquarium profile is not established.',
+  '6b229cb5cfdb53cbafb26204': 'Soldier Croaker is an unresolved supplier label without a scientific identity or verified aquarium suitability.',
 };
 export const BASE44_SOURCE_ONLY_REVIEW_IDS = Object.keys(BASE44_SOURCE_ONLY_REVIEW_REASONS);
 
