@@ -191,6 +191,7 @@ const report = {
     },
   },
   categories: categoryReport,
+  inventoryChanges: {},
   profileIds: profileIds.sort(),
   scopeNote: 'Counts describe records present in the GitHub source modules. Supabase/Base44 FishProfile or other live database rows are not queried here and must be reported separately; repository drafts and research candidates are never represented as database profiles.',
   duplicateImageUrls,
@@ -222,8 +223,26 @@ if (hasHistory) {
     if (approvedRemoved.length) warnings.push(key + ': documented aquarium-scope exclusions: ' + approvedRemoved.map(id => id + ' (' + approvedCatalogueExclusions[id].reason + ')').join('; '));
     if (unapprovedRemoved.length) failures.push(key + ': records removed without an approved exclusion: ' + unapprovedRemoved.join(', '));
     if (lostImages.some(id => !approvedRemoved.includes(id))) failures.push(key + ': previous image assignments removed: ' + lostImages.filter(id => !approvedRemoved.includes(id)).join(', '));
-    const expectedTotal = (previous.totalRecords || 0) - approvedRemoved.length;
-    if (current.totalRecords !== expectedTotal) failures.push(key + ': record count differs from previous total after approved exclusions (expected ' + expectedTotal + ', found ' + current.totalRecords + ')');
+    const addedRecords = current.recordIds.filter(id => !(previous.recordIds || []).includes(id));
+    const minimumExpectedTotal = (previous.totalRecords || 0) - approvedRemoved.length;
+    // Existing IDs must never disappear without an approved exclusion (checked above),
+    // but newly researched records are legitimate catalogue growth, not verification failures.
+    if (current.totalRecords < minimumExpectedTotal) {
+      failures.push(key + ': record count fell below the previous total after approved exclusions (minimum ' + minimumExpectedTotal + ', found ' + current.totalRecords + ')');
+    }
+    if (current.totalRecords !== current.recordIds.length) {
+      failures.push(key + ': inventory total does not match its recorded ID list (' + current.totalRecords + ' vs ' + current.recordIds.length + ')');
+    }
+    if (addedRecords.length) {
+      warnings.push(key + ': new records added since the previous successful inventory: ' + addedRecords.join(', '));
+    }
+    report.inventoryChanges[key] = {
+      previousTotal: previous.totalRecords || 0,
+      currentTotal: current.totalRecords,
+      approvedExclusions: approvedRemoved,
+      addedRecordIds: addedRecords,
+      netChange: current.totalRecords - (previous.totalRecords || 0) + approvedRemoved.length,
+    };
   }
   const previousProfiles = new Set(baseline.profileIds || []);
   const currentProfiles = new Set(profileIds);
