@@ -426,3 +426,12 @@ The temporary duplicate research-candidate additions were removed. Instead, `src
 - GitHub Pages build/package, publish and live homepage/bundle/exact deployed-commit smoke test: passed; https://github.com/spanseg-gif/AA/actions/runs/51424378656.
 - Live application: https://spanseg-gif.github.io/AA/.
 - No catalogue organism record was added or deleted in this repair; the two exclusions are omitted from the public importer, and the Brushmouth source group is linked to the existing genus-level `ancistrus-sp` candidate.
+
+
+## Corydoras source-group expansion — 23 December 2026
+
+- Re-read the preserved Part 4/5 OCR and confirmed exact common-name matches for Peppered Cory (`hoplisoma-paleatum`), Bandit Cory (`hoplisoma-metae`) and Flag-tailed Panda Cory (`hoplisoma-oiapoquense`).
+- Added these existing candidate IDs to the Corydoras group provenance crosswalk alongside Sterbai and Pygmy Cory.
+- Kept ambiguous names unassigned: generic Leopard Cory (cannot distinguish `H. julii` from `H. trilineatum`), Red Laser Cory, Emerald Brochis and the species identity of the Venezuela Orange trade form.
+- No new organism records or category changes. The Corydoras source group remains partial because several labels still require image/source confirmation.
+- Branch: `base44-cory-crosswalk-2026-12-23`; build and reconciliation verification pending.
