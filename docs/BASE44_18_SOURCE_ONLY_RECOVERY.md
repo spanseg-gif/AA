@@ -20,7 +20,7 @@ Rule: retain the original Base44 IDs and provenance; map only identities support
 | `6b229eaae1f555314a562a0c` | Tropheus supplier variety group | Link the identifiable Tropheus locality/colour forms provisionally to the existing `Tropheus moorii` record `base44-6b2671f716ddc45e36c5adf0`. The Duboisi fragment may be a different taxon and “Venustus” is not assigned to Tropheus; both remain held. | Partial; one existing taxon linked, fragments held |
 | `6b229eaae1f555314a5629f9` | Angelfish supplier variety group | Crosswalk common angelfish forms to `pterophyllum-scalare` and the clearly identified true Altum entry to `pterophyllum-altum`. “Peru Altum” and “Altum Albino” trade labels remain provisional; do not assume they are true P. altum. | Partial; core taxa linked, ambiguous trade labels held |
 | `6b229e6db036b8ede7aa59ce` | Discus supplier variety group | Link the group to the existing imported discus record `base44-6b2671a719d46622c9672504` (`Symphysodon aequifasciatus`) as a provisional parent match. Exact strain labels and possible alternative species remain unverified. | Partial; existing discus record linked, strains held |
-| `6b229ef6a0323e013649c593` | Brushmouth Pleco | Added genus-level candidate `ancistrus-sp` (`Ancistrus sp.`) for the bristlenose-type trade label. No species or L-number is inferred; keep it separate from species-level `Ancistrus temminckii`. | Partial; genus-level identity allocated, species unresolved |
+| `6b229ef6a0323e013649c593` | Brushmouth Pleco | The exact generic trade label “Brushmouth Pleco” matches the existing genus-level research candidate `ancistrus-sp` (`Ancistrus sp.`). No species or L-number is inferred; it remains distinct from species-level `Ancistrus temminckii`. | Resolved at genus level; no duplicate record created |
 | `6b229ef6a0323e013649c58a` | Borneo Hillstream Loach / Borneo Sucker | Added `gastromyzon-punctulatus` for the explicit “Spotted Borneo Sucker” fragment, supported by GBIF and FishBase. The separate generic “Borneo Hillstream” label remains unresolved because common trade names cover multiple species and mixed shipments. | Partial; one named species allocated, generic label held |
 | `6b229ef6a0323e013649c57f` | Corydoras unresolved supplier group | Link explicit Sterbai and Pygmy identities to `hoplisoma-sterbai` and `gastrodermus-pygmaeus`; preserve existing Base44 entries for Albino Sterbai, Sterbai Corydoras, Venezuela Orange and Red Laser under their original IDs. Other damaged labels remain unresolved; no unsupported species assignment. | Partial; identifiable records crosswalked, remaining labels held |
 | `6b229ef6a0323e013649c574` | Pencilfish unresolved | The preserved supplier text is OCR-damaged around the pencilfish names and does not securely establish Beckford's pencilfish. Keep generic and damaged labels unresolved; do not force a match to `Nannostomus beckfordi`. | Held for source-image identification |
@@ -48,7 +48,7 @@ No duplicate Betta macrostoma or Polypterus senegalus research candidate was cre
 
 ## Identity recovery update — 23 December 2026
 
-The preserved supplier OCR was re-read before allocating names. Seven research-candidate records were added to GitHub:
+The preserved supplier OCR was re-read before allocating names. Seven matching research-candidate records were confirmed as already present in GitHub and reused; no duplicate candidates were added:
 
 - Five separate licorice gouramis: `Parosphromenus filamentosus`, `P. gunawani`, `P. linkei`, `P. ornaticauda` and `P. parvulus`.
 - Spotted Borneo sucker: `Gastromyzon punctulatus`, kept distinct from the still-ambiguous generic Borneo Hillstream label.
@@ -64,3 +64,8 @@ The Parosphromenus source also contains “Cherry Spotted Pygmy Licorice Gourami
 The exact preserved supplier transcriptions confirm the koi group is Butterfly/Sanke/Showa koi size and pattern forms, and the Soldier Croaker label resolves to `Nibea soldado`. Neither is suitable for AA's aquarium-only organism catalogue on the available evidence. Both are now recorded as explicit `excluded-scope` dispositions rather than unresolved aquarium candidates. They are not imported, not attached to other aquarium records, and their original source IDs and exclusion reasons remain auditable.
 
 The earlier note saying koi was crosswalked to `cyprinus-carpio` is superseded: that crosswalk has been removed to avoid implying that pond koi is an aquarium organism.
+
+
+## Additional confirmed source-row resolution — 23 December 2026
+
+The original Part 4/5 transcription confirms the exact supplier label “Brushmouth Pleco”. It is now resolved to the pre-existing `ancistrus-sp` research candidate because that record is explicitly genus-level and lists Brushmouth Pleco as an alias. This is a valid generic-level match; no species or L-number is inferred. The source row is no longer in source-only review, and no duplicate record was created.
