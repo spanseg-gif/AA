@@ -106,11 +106,14 @@ function getWaterTypes(row: Row, legacy?: Row): string[] {
   if (row.category === 'brackish_fish') return ['Brackish'];
   if (row.category === 'marine_fish') return ['Marine'];
   if (row.category === 'brackish_marine_fish') return ['Brackish', 'Marine'];
+  const scientificIdentity = normalise(row.scientific_name);
+  if (row.category === 'aquatic_plant' && /^(taxiphyllum|vesicularia|vallisneria|cryptocoryne)\b/.test(scientificIdentity)) return ['Freshwater'];
+  if (row.category === 'snail' && /\btarebia\b/.test(normalise(row.display_name))) return ['Freshwater'];
   const freshwaterShrimpTaxa = new Set([
     'atyoida serrata', 'palaemon capensis', 'caridina spp sulawesi endemics species to be separated',
     'caridina babaulti', 'caridina mariae', 'caridina logemanni', 'neocaridina davidi',
   ]);
-  if (freshwaterShrimpTaxa.has(normalise(row.scientific_name))) return ['Freshwater'];
+  if (freshwaterShrimpTaxa.has(scientificIdentity)) return ['Freshwater'];
 
   // FishGroup habitat is source habitat metadata, not a navigation category.
   const groupHabitat = String(group?.habitat || '').toLowerCase();
