@@ -111,12 +111,22 @@ Quick corrections committed:
 
 Still outstanding and not claimed as fixed:
 - My Aquarium requires a complete multi-tank workspace with independent tank tabs/details, dimensions (L × W × H), all inhabitant groups, plants, equipment, readings, additives, history and tank-specific compatibility.
-- Fault Finding still needs a guided observation/timeline workflow and evidence-backed diagnostic logic.
+- Fault Finding has a guided, rule-based safe Action Plan and tank-linked progress log; a validated evidence-backed diagnostic engine remains outstanding.
 - Chemistry layout/card-label clipping needs visual/device QA and correction.
 - The wider logo/brand treatment needs user review; the compact header emblem is only a first correction.
 - No production backend, account sync or secure cloud persistence is implemented. Existing tank preview data remains local to the browser.
 
 Build and deployment status for these commits must be verified from GitHub Actions before claiming the updated live preview is ready.
+
+
+## 23 December 2026 — Fault Finding Action Plan
+
+- Added a guided investigation with tank and water-type context (freshwater, marine or brackish), free-text symptoms/timeline/recent changes, urgent-sign checks and optional water readings.
+- Added prioritised rule-based checks with explanations, monitoring/reassessment, and a visible distinction between keeper-reported findings and suspected causes. This is not a validated diagnostic engine and does not recommend medication or chemical dosing.
+- Saved each new plan against both a tank ID and investigation ID in a separate local store. Action statuses are independent; status changes and reassessment notes append to plan history.
+- Added the investigation-plan history to each tank’s Tank Progress Log while leaving tank journal entries and earlier unlinked Fault Finding reports untouched.
+- Added focused unit tests for water-type coverage, uncertainty/urgent prioritisation, append-only plan/progress history and malformed-data preservation.
+- Local-device storage remains non-synced and is not a backup. Browser/mobile review, full usability/accessibility review and expert review of the aquarium guidance remain pending.
 
 
 ## 18 December 2026 — Supplier research connected to catalogue preview

@@ -1004,3 +1004,101 @@
 .fault-plant-link small{font-size:11px;line-height:1.5;color:#70877b}
 .fault-plant-link button{flex:0 0 auto;white-space:normal}
 @media(max-width:640px){.plant-issue-grid,.plant-intake-grid{grid-template-columns:1fr}.plant-source-list article{align-items:flex-start;flex-direction:column}.fault-plant-link{align-items:flex-start;flex-wrap:wrap}.fault-plant-link button{width:100%;justify-content:center}}
+
+/* Guided, tank-linked Fault Finding and append-only action progress */
+.fault-investigation-form>label:nth-of-type(4),
+.fault-investigation-form>label:nth-of-type(5),
+.fault-investigation-form>label:nth-of-type(7),
+.fault-investigation-form>label:nth-of-type(8),
+.fault-investigation-form>.fault-context-note,
+.fault-urgent-options,
+.fault-readings{grid-column:1/-1}
+.fault-context-note{margin:0;color:#6b8277;font-size:11px;line-height:1.55}
+.fault-urgent-options{display:grid;gap:8px;margin:0;padding:12px;border:1px solid #e1e9e3;border-radius:10px;background:#fbfdfb}
+.fault-urgent-options legend{padding:0 5px;color:#355e50;font-size:12px;font-weight:750}
+.fault-urgent-options label{display:flex;align-items:center;gap:8px;font-size:12px}
+.fault-urgent-options input{width:auto;min-height:0;accent-color:#287659}
+.fault-urgent-options small,.fault-readings>p{color:#7a8d83;font-size:10px;line-height:1.5}
+.fault-readings{padding:12px;border:1px solid #e1e9e3;border-radius:10px;background:#fbfdfb}
+.fault-readings summary{color:#355e50;font-size:12px;font-weight:750;cursor:pointer}
+.fault-reading-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:12px}
+.fault-reading-grid label{display:flex;flex-direction:column;gap:4px}
+.fault-reading-grid label span{color:#819187;font-size:10px;font-weight:400}
+.fault-plan-list,.fault-legacy-reports{display:grid;gap:12px;margin-top:22px}
+.fault-plan-list>h3,.fault-legacy-reports>h3{margin:0;color:#285247;font:750 17px Manrope}
+.fault-plan-list>p,.fault-legacy-reports>p{margin:0;color:#6e857a;font-size:11px;line-height:1.6}
+.fault-plan-card{display:grid;gap:14px;padding:15px;border:1px solid #dce9e0;border-radius:12px;background:#fbfdfb;min-width:0}
+.fault-plan-header{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
+.fault-plan-header h4{margin:5px 0 0;color:#285247;font-size:14px}
+.fault-urgency{padding:5px 8px;border-radius:99px;background:#e8f4ec;color:#3e7656;font-size:10px;font-weight:750;white-space:nowrap}
+.fault-urgency.urgent{background:#fff0dd;color:#8a5222}
+.fault-plan-card section h5{margin:0 0 7px;color:#355e50;font-size:12px}
+.fault-plan-card section>p,.fault-plan-card section li,.fault-cause p{color:#61796e;font-size:11px;line-height:1.65;overflow-wrap:anywhere}
+.fault-plan-card section ul{margin:5px 0;padding-left:20px}
+.fault-cause{padding:9px 10px;margin:7px 0;border-left:3px solid #d9b36b;border-radius:5px;background:#fffaf0}
+.fault-cause strong{color:#75572e;font-size:11px}
+.fault-cause p{margin:4px 0 0}
+.fault-action-list{display:grid;gap:9px;margin:0;padding-left:24px}
+.fault-action-list>li{padding:11px;border:1px solid #e2ebe5;border-radius:9px;background:#fff}
+.fault-action-heading{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.fault-action-heading>strong{color:#2e5848;font-size:12px}
+.fault-action-heading label,.fault-reassessment label{display:grid;gap:4px;color:#456b5d;font-size:10px;font-weight:700}
+.fault-action-heading select,.fault-reassessment select,.fault-reassessment textarea{min-width:150px;border:1px solid #d7e6dc;border-radius:8px;background:#fff;padding:7px;color:#24483f;font:12px 'DM Sans'}
+.fault-action-list li p{margin:8px 0 0}
+.fault-reassessment{display:grid;gap:8px;padding:12px;border:1px solid #e2ebe5;border-radius:9px;background:#f5faf6}
+.fault-reassessment>p{margin:0}
+.fault-reassessment textarea{width:100%;min-height:65px;box-sizing:border-box;resize:vertical}
+.fault-reassessment .secondary-button{justify-self:start;margin:0}
+.fault-history ol{display:grid;gap:7px;margin:0;padding:0;list-style:none}
+.fault-history li,.fault-legacy-reports article{padding:9px;border:1px solid #e2ebe5;border-radius:8px;background:#fff}
+.fault-history time{display:block;color:#809187;font-size:9px}
+.fault-history li strong,.fault-legacy-reports article strong{display:block;margin:4px 0;color:#355e50;font-size:11px}
+.fault-history li p,.fault-legacy-reports article p{margin:3px 0;color:#61796e;font-size:11px;line-height:1.5}
+.fault-plan-link-note{margin:0;color:#91a097;font-size:9px;overflow-wrap:anywhere}
+.fault-id-warning{grid-column:1/-1}
+.fault-reading-entry{display:grid;grid-template-columns:1fr;gap:5px;padding:10px;border:1px solid #e4ece6;border-radius:8px;background:#fff}
+.fault-reading-entry>label{color:#456b5d;font-size:10px}
+.fault-reading-entry>label:nth-of-type(2){margin-top:3px}
+.fault-reading-entry input,.fault-reading-entry select,.fault-extra-reading input,.fault-extra-reading textarea{width:100%;min-width:0;box-sizing:border-box;border:1px solid #d7e6dc;border-radius:8px;background:#fff;padding:8px;color:#24483f;font:12px/1.5 'DM Sans'}
+.fault-extra-reading{display:flex;flex-direction:column;gap:5px;margin-top:12px}
+.fault-extra-reading textarea{min-height:62px;resize:vertical}
+.fault-reading-errors{grid-column:1/-1;margin:8px 0;padding:9px 10px 9px 28px;border-radius:8px;background:#fff2e8;color:#8a4c26;font-size:10px;line-height:1.55}
+.fault-form-actions{grid-column:1/-1;display:flex;align-items:flex-start;gap:10px;flex-wrap:wrap}
+.fault-form-actions .secondary-button{margin:0}
+.fault-form-actions small{flex-basis:100%;color:#778a80;font-size:10px;line-height:1.5}
+.fault-legacy-toggle{display:flex;width:100%;align-items:center;justify-content:space-between;gap:12px;padding:10px;border:0;background:#fff;text-align:left;cursor:pointer}
+.fault-legacy-toggle>span{display:grid;gap:4px;min-width:0}
+.fault-legacy-toggle>span>span{color:#58776a;font-size:11px;overflow-wrap:anywhere}
+.fault-legacy-toggle small{color:#82978d;font-size:10px}
+.fault-legacy-toggle>b{flex:0 0 auto;color:#34745d;font-size:10px}
+.fault-legacy-detail{padding:10px;border-top:1px solid #e5eee8}
+.fault-legacy-detail p{margin:6px 0;color:#61796e;font-size:11px;line-height:1.55;overflow-wrap:anywhere}
+.fault-legacy-detail pre{max-width:100%;white-space:pre-wrap;overflow-wrap:anywhere;color:#61796e;font-size:10px}
+.fault-archive-list{display:grid;gap:12px}
+.fault-archive-list>p{margin:0;color:#6e857a;font-size:11px;line-height:1.6}
+.fault-archived-plan{padding:12px;border:1px solid #e1ebe4;border-radius:9px;background:#fbfdfb}
+.tank-progress-plan{display:grid;gap:8px;padding:11px 0;border-top:1px solid #e1ebe4}
+.tank-progress-plan>strong{color:#355e50;font-size:12px}
+.tank-progress-plan>small{color:#87978f;font-size:9px;overflow-wrap:anywhere}
+.tank-progress-plan>ol{display:grid;gap:6px;margin:0;padding-left:20px}
+.tank-progress-plan>ol li{padding-left:2px;color:#637c70;font-size:10px}
+.tank-progress-plan>ol li strong{color:#355e50}
+.tank-progress-plan>ol li span{margin-left:7px;color:#819187}
+.tank-progress-plan h4{margin:5px 0 0;color:#355e50;font-size:11px}
+.tank-progress-plan>p{margin:0;color:#778a80;font-size:10px}
+.tank-progress-plan .journal-list{display:grid;gap:6px}
+.tank-progress-plan .journal-entry{padding:8px}
+@media(max-width:640px){
+ .fault-investigation-form>label:nth-of-type(n){grid-column:auto}
+ .fault-investigation-form>label:nth-of-type(4),.fault-investigation-form>label:nth-of-type(5),.fault-investigation-form>label:nth-of-type(7),.fault-investigation-form>label:nth-of-type(8),
+ .fault-investigation-form>.fault-context-note,.fault-urgent-options,.fault-readings{grid-column:1/-1}
+ .fault-reading-grid{grid-template-columns:1fr}
+ .fault-plan-header,.fault-action-heading{align-items:flex-start;flex-direction:column}
+ .fault-action-heading label,.fault-action-heading select,.fault-reassessment select{width:100%;box-sizing:border-box}
+ .fault-reassessment .secondary-button{width:100%;justify-content:center}
+ .fault-form-actions{flex-direction:column}
+ .fault-form-actions button{width:100%;justify-content:center}
+ .fault-legacy-toggle{align-items:flex-start;flex-direction:column}
+}
+@media(max-width:640px){.fault-plant-link button{margin-left:0}}
+@media(max-width:375px){.topbar{gap:6px}}

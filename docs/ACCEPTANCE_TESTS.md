@@ -57,10 +57,19 @@ A test is complete only when its actual result and evidence are recorded. A UI m
 | COMP-003 | Run tank-specific pairing | Uses actual tank dimensions, inhabitants, quantities, plants and water parameters. | Not implemented |
 | COMP-004 | Conflicting compatibility sources | Disagreement and likely reasons are explained; no guaranteed-safe claim. | Not implemented |
 | COMP-005 | Explain context-dependent result | Explains how tank size/footprint, habitat, breeding, life stage and individual behaviour may change the outcome. | Not implemented |
-| FAULT-001 | Submit plain-language symptom with no readings | User can proceed; no forced technical test fields. | Not implemented |
-| FAULT-002 | Add timeline and several symptoms | Combined symptoms and recent events influence ranked possible causes. | Not implemented |
-| FAULT-003 | Submit urgent water/oxygen risk | Safe immediate actions and urgent warning are surfaced. | Not implemented |
-| FAULT-004 | Submit unclear symptoms | Uncertainty and useful follow-up questions are provided; no definitive unsupported diagnosis. | Not implemented |
+| FAULT-001 | Submit plain-language symptom with no readings | User can proceed; no forced technical test fields. | Implemented — unit-tested; browser verification pending |
+| FAULT-002 | Add timeline and several symptoms | Timeline and reported events appear in the investigation-linked plan; cause statements remain explicitly suspected. | Implemented — unit-tested; browser verification pending |
+| FAULT-003 | Submit urgent water/oxygen risk | Prompt checks are prioritised, result is identified as user-reported, and expert escalation is advised for severe distress. | Implemented — unit-tested; browser verification pending |
+| FAULT-004 | Submit unclear symptoms | Uncertainty, practical checks and reassessment steps are provided; no definitive unsupported diagnosis. | Implemented — unit-tested; browser verification pending |
+| FAULT-005 | Generate freshwater, marine and brackish plans | Every plan is linked to its selected tank and investigation; marine/brackish guidance includes salinity verification. | Implemented — unit-tested; browser verification pending |
+| FAULT-006 | Update action status and reassess | Each action has an independent status; updates append dated entries visible in the relevant tank’s Tank Progress Log. | Implemented — unit-tested; browser verification pending |
+| FAULT-007 | Create multiple plans and retain existing journal history | Earlier plans, action events, reassessments and tank journal entries remain intact. | Implemented — unit-tested; browser verification pending |
+| FAULT-008 | Read malformed plan data | Show an error without overwriting existing local data. | Implemented — unit-tested |
+| FAULT-009 | Read legacy observations | Display every original report and its stored details read-only; do not rewrite or discard records. | Implemented — mocked-storage tests; browser verification pending |
+| FAULT-010 | Enter additional readings/method notes | Preserve parameter fields, units, free text, test method and measurement notes as keeper-reported data. | Implemented — unit-tested; browser verification pending |
+| FAULT-011 | Delete a tank with Action Plans | Keep the plans and all progress history in an accessible archive under the original tank name and ID. | Implemented — mocked-storage test; browser verification pending |
+| FAULT-012 | Enter malformed numeric reading or unit | Request clarification and do not use that value in urgency calculation. | Implemented — unit-tested; browser verification pending |
+| FAULT-013 | Encounter duplicate/missing tank IDs | Block new linked plans and avoid ambiguous plan attachment without overwriting existing records. | Implemented — unit-tested; browser verification pending |
 
 ## F. Privacy, security and release
 
