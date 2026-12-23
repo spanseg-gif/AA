@@ -189,6 +189,8 @@ const waterTypes = row => {
   if (row.category === 'brackish_marine_fish') return ['Brackish','Marine'];
   const scientific = String(row.scientific_name || '').toLowerCase().normalize('NFD')
     .replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
+  if (row.category === 'aquatic_plant' && /^(taxiphyllum|vesicularia|vallisneria|cryptocoryne)\b/.test(scientific)) return ['Freshwater'];
+  if (row.category === 'snail' && /\btarebia\b/.test(String(row.display_name || '').toLowerCase())) return ['Freshwater'];
   const freshwaterShrimpTaxa = new Set([
     'atyoida serrata', 'palaemon capensis', 'caridina spp sulawesi endemics species to be separated',
     'caridina babaulti', 'caridina mariae', 'caridina logemanni', 'neocaridina davidi',
@@ -224,6 +226,7 @@ console.log(JSON.stringify({
     placeholderScientificNames: unknownScientific.length,
     entriesWithDirectImageMetadata: directImageRows.length,
     entriesWithUnclassifiedWaterType: unclassifiedWater.length,
+    unclassifiedWaterTypeRows: unclassifiedWater.map(row => ({ id: row.id, name: row.display_name, category: row.category, entryType: row.entry_type })),
     statusCounts: counts,
   },
 }, null, 2));
