@@ -39,20 +39,25 @@ export const BASE44_SOURCE_ONLY_REVIEW_REASONS: Record<string, string> = {
   '6b229f637a3bf58651461bac': 'Combines halfbeaks and Cuvier’s bichir; these require separate organism records.',
   '6b229f637a3bf58651461ba4': 'Five named Parosphromenus species are crosswalked to research candidates; the damaged Cherry Spotted Pygmy Licorice Gourami and remaining fragments still need identification.',
   
-  '6b229f637a3bf58651461bb5': 'Butterfly, Sanke and Showa koi forms are crosswalked to the existing Cyprinus carpio candidate; retain review because koi are pond fish and are not suitable for ordinary long-term aquarium stocking.',
   '6b229f637a3bf58651461bb0': 'Combines several shrimp colour forms that may represent more than one species.',
   '6b229eaae1f555314a562a0c': 'Tropheus supplier group combines multiple forms and possible species; no single taxon.',
   '6b229eaae1f555314a5629f9': 'Angelfish supplier group combines multiple Pterophyllum species and strains.',
   '6b229e6db036b8ede7aa59ce': 'Discus supplier group combines multiple strains and potentially different species.',
-  '6b229ef6a0323e013649c593': 'Brushmouth is crosswalked only to a genus-level Ancistrus sp. placeholder; exact species and supplier identity remain unconfirmed.',
   '6b229ef6a0323e013649c58a': 'The explicit Spotted Borneo Sucker fragment is crosswalked to Gastromyzon punctulatus; the separate generic Borneo Hillstream label remains ambiguous.',
   '6b229ef6a0323e013649c57f': 'Unresolved Corydoras supplier group; not a separate species and must not reappear as a catalogue item.',
   '6b229ef6a0323e013649c574': 'Pencilfish supplier group does not identify a single species.',
   '6b229ef6a0323e013649c56f': 'Hatchetfish supplier group does not identify a single species.',
   '6b22afe4e64ed8e9a6fdda0c': 'Sea Hare is identified only at family level; a species-specific aquarium profile is not established.',
-  '6b229cb5cfdb53cbafb26204': 'The common name identifies Nibea soldado, but FishBase reports up to 60 cm standard length and coastal/estuarine river habitats; suitability for AA home-aquarium scope is not established.',
 };
 export const BASE44_SOURCE_ONLY_REVIEW_IDS = Object.keys(BASE44_SOURCE_ONLY_REVIEW_REASONS);
+
+// Explicit aquarium-scope exclusions remain accounted for in the source audit but
+// are never imported or attached to public aquarium organism records.
+export const BASE44_SOURCE_EXCLUDED_REASONS: Record<string, string> = {
+  '6b229f637a3bf58651461bb5': 'Butterfly, Sanke and Showa are ornamental koi varieties of Cyprinus carpio. Koi require pond-scale long-term housing and are excluded from the aquarium-only AA organism catalogue; retain the supplier source row for provenance.',
+  '6b229cb5cfdb53cbafb26204': 'Soldier croaker (Nibea soldado) is a large coastal/estuarine fish, reported to reach about 60 cm standard length. It is not an appropriate home-aquarium organism and is excluded from the aquarium-only AA catalogue; retain the supplier label and source provenance.',
+};
+export const BASE44_SOURCE_EXCLUDED_IDS = Object.keys(BASE44_SOURCE_EXCLUDED_REASONS);
 
 export const BASE44_SOURCE_GROUP_TARGETS: Record<string, string[]> = {
   // These are source-group crosswalks, not new catalogue records. Partial groups
@@ -64,7 +69,6 @@ export const BASE44_SOURCE_GROUP_TARGETS: Record<string, string[]> = {
   // canonical read model; the Brunei beauty is an existing Base44 import, not a new candidate.
   '6b229f637a3bf58651461ba2': ['base44-6b2528a8d2451b7f9439a858', 'betta-dimidiata', 'betta-foerschi', 'betta-rubra', 'betta-rutilans', 'betta-uberis'],
   '6b229f637a3bf58651461ba4': ['parosphromenus-filamentosus', 'parosphromenus-gunawani', 'parosphromenus-linkei', 'parosphromenus-ornaticauda', 'parosphromenus-parvulus'],
-  '6b229f637a3bf58651461bb5': ['cyprinus-carpio'],
   '6b229f637a3bf58651461bb0': ['base44-6b229c3581c5757406cde862'],
   '6b229eaae1f555314a562a0c': ['base44-6b2671f716ddc45e36c5adf0'],
   '6b229eaae1f555314a5629f9': ['pterophyllum-altum', 'pterophyllum-scalare'],
@@ -694,7 +698,7 @@ export function buildBase44ImportedRecords(existingRecords: CanonicalLike[]): Ca
   // This source row is an unresolved mixed fish fragment (including mudskipper),
   // not a single identifiable aquarium species. Keep it in the raw source archive,
   // but never expose it as a catalogue organism.
-  const nonSpeciesSourceIds = new Set<string>([...BASE44_SOURCE_ONLY_REVIEW_IDS, ...Object.keys(BASE44_SOURCE_GROUP_TARGETS)]);
+  const nonSpeciesSourceIds = new Set<string>([...BASE44_SOURCE_ONLY_REVIEW_IDS, ...BASE44_SOURCE_EXCLUDED_IDS, ...Object.keys(BASE44_SOURCE_GROUP_TARGETS)]);
 
   const importPriority: Record<string, number> = {
     species: 0,
@@ -820,13 +824,14 @@ export function buildBase44ReconciliationAudit(existingRecords: CanonicalLike[],
   }
 
   const sourceOnly = new Set<string>(BASE44_SOURCE_ONLY_REVIEW_IDS);
+  const sourceExcluded = new Set<string>(BASE44_SOURCE_EXCLUDED_IDS);
   const catalogueEntries = entries.map(row => {
     const id = String(row.id || '');
     const addedTarget = addedEntryTargets.get(id);
     const mergedTarget = mergedEntryTargets.get(id);
     const groupTargets = mergedSourceGroupTargets.get(id) || [];
     const configuredGroupTargets = BASE44_SOURCE_GROUP_TARGETS[id] || [];
-    const disposition = addedTarget ? 'added' : mergedTarget || (groupTargets.length && !sourceOnly.has(id)) ? 'merged' : sourceOnly.has(id) ? 'source-only-review' : 'unaccounted';
+    const disposition = addedTarget ? 'added' : mergedTarget ? 'merged' : sourceExcluded.has(id) ? 'excluded-scope' : sourceOnly.has(id) ? 'source-only-review' : (groupTargets.length || configuredGroupTargets.length) ? 'merged' : 'unaccounted';
     return {
       sourceId: id,
       commonName: String(row.display_name || ''),
@@ -836,6 +841,7 @@ export function buildBase44ReconciliationAudit(existingRecords: CanonicalLike[],
       duplicateOfId: String(row.duplicate_of_id || ''),
       disposition,
       reviewReason: BASE44_SOURCE_ONLY_REVIEW_REASONS[id] || '',
+      exclusionReason: BASE44_SOURCE_EXCLUDED_REASONS[id] || '',
       targetRecordId: addedTarget || mergedTarget || configuredGroupTargets[0] || groupTargets[0] || '',
       targetRecordIds: unique([...(addedTarget ? [addedTarget] : []), ...(mergedTarget ? [mergedTarget] : []), ...configuredGroupTargets, ...groupTargets]),
     };
@@ -858,6 +864,7 @@ export function buildBase44ReconciliationAudit(existingRecords: CanonicalLike[],
     added: items.filter(item => item.disposition === 'added').length,
     merged: items.filter(item => item.disposition === 'merged').length,
     sourceOnlyReview: items.filter(item => item.disposition === 'source-only-review').length,
+    excludedScope: items.filter(item => item.disposition === 'excluded-scope').length,
     unaccounted: items.filter(item => item.disposition === 'unaccounted').length,
   });
   const catalogueEntryCounts = summarize(catalogueEntries);
