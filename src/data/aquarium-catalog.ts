@@ -45,6 +45,7 @@ export interface CanonicalCatalogueRecord {
   imageSourceUrl?: string;
   imageCredit?: string;
   imageLicense?: string;
+  imageStatus?: string;
   evidenceUrl?: string;
   status: CatalogueReviewStatus;
   sourceRecord: unknown;
@@ -139,6 +140,7 @@ const researchRecords: CanonicalCatalogueRecord[] = SOURCE_RESEARCH_CANDIDATES
       imageSourceUrl: record.imageSourceUrl,
       imageCredit: record.imageCredit,
       imageLicense: record.imageLicense,
+      imageStatus: record.imageStatus,
       evidenceUrl: record.sourceUrl,
       status: 'research-candidate',
       sourceRecord: record,
@@ -184,6 +186,7 @@ const plantRecords: CanonicalCatalogueRecord[] = [...FRESHWATER_PLANT_BATCH_01, 
   imageSourceUrl: record.imageSourceUrl,
   imageCredit: record.imageCredit,
   imageLicense: record.imageLicense,
+  imageStatus: record.imageStatus,
   evidenceUrl: record.evidenceUrl,
   status: record.regulatoryFlag || /HIGH-PRIORITY|PRECAUTIONARY|CONSERVATION HOLD/i.test(record.southAfricaRegulatoryReview) ? 'legal-review' : 'research-preview',
   sourceRecord: record,
