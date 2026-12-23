@@ -10,7 +10,7 @@ const readJson = relative => JSON.parse(fs.readFileSync(path.join(root, relative
 const sourceExport = readJson('src/data/base44-source-export.json');
 const researchImageCandidates = readJson('src/data/research-image-candidates.json');
 const catalogueResearchSource = fs.readFileSync(path.join(root, 'src/data/catalogue-research.ts'), 'utf8');
-const catalogueResearchIds = new Set([...catalogueResearchSource.matchAll(/\\bid:\\s*['\"]([^'\"]+)['\"]/g)].map(match => match[1]));
+const catalogueResearchIds = new Set([...catalogueResearchSource.matchAll(/\bid:\s*['"]([^'"]+)['"]/g)].map(match => match[1]));
 
 const taxonomySource = fs.readFileSync(path.join(root, 'src/domain/taxonomy.ts'), 'utf8');
 const taxonomyCompiled = ts.transpile(taxonomySource, {
