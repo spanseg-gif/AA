@@ -6,7 +6,7 @@ A test is complete only when its actual result and evidence are recorded. A UI m
 
 | Test ID | Scenario | Expected result | Status |
 |---|---|---|---|
-| NAV-001 | Open homepage on mobile and desktop | Exactly five primary selections: Fresh Water, Marine Water, Brackish Water, Chemistry, Food. | Navigation implemented — needs browser test |
+| NAV-001 | Open homepage on mobile and desktop | Exactly three water-type entry points: Fresh Water, Marine Water and Brackish Water; Food is separate and Chemistry is outside those water-type tiles. | Navigation implemented — needs browser test |
 | NAV-002 | Inspect global navigation | My Aquarium, Fault Finding, AI Search and Compatibility Checker are accessible without becoming extra homepage category tiles. | Navigation implemented — needs browser test |
 | NAV-006 | Select each water type | The selected water type shows its applicable organism categories, then subcategories. | Navigation implemented — needs browser test |
 | NAV-007 | Check species placement | Only species with evidence-verified suitability appear under that water type; taxonomy alone is not proof. | Not implemented — catalogue data pending |
