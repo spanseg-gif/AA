@@ -66,7 +66,7 @@ Homepage design direction previously accepted: visual, photography-led, organise
 
 ### 3.2 Global navigation and secondary areas
 
-- My Aquarium must be readily accessible as a core app area, but it is not one of the five homepage category tiles.
+- My Aquarium must be readily accessible as a core app area, but it is not one of the three water-type homepage entry points.
 - Beginner Setups is a section within My Aquarium.
 - AI Search must be accessible and discoverable without cluttering the three water-type homepage entry points.
 - Chemistry opens the water education, water-type and water-parameter tools.
@@ -236,7 +236,7 @@ It must:
 
 ## 8. Chemistry — homepage primary section
 
-Chemistry is one of the five exact homepage selections. It must be a complete learning and practical reference area, not merely a list of numbers.
+Chemistry is a separate knowledge/tool area, not one of the three water-type homepage entry points. It must be a complete learning and practical reference area, not merely a list of numbers.
 
 ### 8.1 Water types and subcategories
 
@@ -791,7 +791,7 @@ GitHub initial scaffold:
 - South African retailer/product data sources and update frequency.
 - Marketplace commercial model, payment provider, seller eligibility and launch date.
 - Exact tank tab arrangement after mobile usability testing; all listed tank information groups remain required.
-- Any change to the five homepage primary selections requires explicit user approval.
+- Any change to the three water-type homepage entry points requires explicit user approval.
 
 ## 25. Definition of done
 
@@ -868,7 +868,7 @@ Detailed requirements from v1.20 remain in force unless explicitly superseded, i
 
 ### 27.1 Reconciled category decision — superseded by latest user instruction
 
-The current homepage primary selections are exactly **Fresh Water, Marine Water, Brackish Water, Chemistry and Food**. This explicitly supersedes the older five-selection arrangement recorded earlier in this register and in historical register v1.20. The historical source remains archived unchanged. Each water type opens organism categories and then subcategories; Chemistry and Food are separate selections. My Aquarium, Fault Finding, AI Search and Compatibility Checker remain global/navigation tools rather than homepage category tiles.
+The homepage structure recorded at this historical checkpoint has been superseded by the 24 December 2026 user decision. The current homepage has exactly three water-type entry points: **Fresh Water, Marine Water and Brackish Water**. Food is a separate South African food section; Chemistry is a separate knowledge/tool area. Each water type opens organism categories and then subcategories. My Aquarium, Fault Finding, AI Search and Compatibility Checker remain global/navigation tools rather than homepage category tiles.
 
 ### 27.2 Water-type and marine coverage
 
@@ -880,7 +880,7 @@ Release catalogue readiness is a finite, testable gate for the agreed release sc
 
 ### 27.4 GitHub build checkpoint — 18 December 2026
 
-The GitHub implementation now has a first water-type-first navigation foundation: five homepage selections (Fresh Water, Marine Water, Brackish Water, Chemistry and Food), organism categories and subcategories within each water environment, global My Aquarium, Fault Finding, AI Search and Compatibility Checker entry points. The public Compatibility Checker is a requirement/interface shell only; no compatibility engine is connected. The personalised checker remains required inside each individual tank.
+Historical implementation checkpoint (superseded 24 December 2026): GitHub then had five homepage selections (Fresh Water, Marine Water, Brackish Water, Chemistry and Food), organism categories and subcategories within each water environment, and global My Aquarium, Fault Finding, AI Search and Compatibility Checker entry points. The current homepage requirement is exactly three water-type entry points, with Food separate and Chemistry outside the homepage water-type tiles. The public Compatibility Checker is a requirement/interface shell only; no compatibility engine is connected. The personalised checker remains required inside each individual tank.
 
 This checkpoint is **not** a claim of completed product functionality. Species records, persistent aquarium data, chemistry explanations, live AI search, compatibility logic, Fault Finding engine, authentication, backend access control and production security remain outstanding and must be implemented and tested.
 
