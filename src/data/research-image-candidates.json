@@ -1384,5 +1384,14 @@
     "imageStatus": "needs_review",
     "imageReviewedAt": "2026-12-22",
     "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Betta splendens. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "base44-6b267060673c8b5d9a4c566b": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/777211870/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/421508160",
+    "imageCredit": "(c) Zach Johnson, some rights reserved (CC BY)",
+    "imageLicense": "CC BY (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-24",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Neolamprologus tretocephalus. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
   }
 }
