@@ -638,7 +638,6 @@ function App() {
                                 <figcaption><small>Research preview · Photo: {fish.imageCredit} · {fish.imageLicense} · <a href={fish.imageSourceUrl} target="_blank" rel="noreferrer">Source and licence</a></small></figcaption>
                               </figure>
                               <h3>{fish.commonName}</h3>
-                              <p><em>{fish.scientificName}</em></p>
                               {fish.imageNote && <p>{fish.imageNote}</p>}
                             </article>
                           ))}
