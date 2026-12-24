@@ -4,7 +4,7 @@
 
 ## Source documents and authority
 
-1. `docs/archive/MASTER_CHANGE_REGISTER_v1.20.md` is the preserved original source register, dated 17 December 2026. It is archived verbatim and must not be overwritten.
+1. `docs/archive/MASTER_CHANGE_REGISTER_v1.20.md` is the preserved original source register, dated 17 December 2026. Its original text is archived unchanged, with a labelled Part S audit-reconciliation addendum added 24 December 2026, and it must not be overwritten.
 2. `docs/MASTER_REGISTER.md` version 2.0 is the current controlling requirements register, dated 18 December 2026.
 3. Supporting registers (pages, defects, roadmap, tests, data dictionary, research standards and Base44 audit) operationalise the controlling requirements.
 4. Later explicit user instructions supersede earlier conflicting details. Historical requirements remain recorded here so that changes are traceable.

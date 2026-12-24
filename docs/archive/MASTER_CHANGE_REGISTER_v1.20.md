@@ -712,6 +712,8 @@ These observations came from different audit points and must not be merged into 
 
 Reconcile current Base44 records before reporting the latest counts.
 
+Recovered later audits and their status are recorded in Part S (Section 71).
+
 ## 21. Research batching and progress
 
 The user previously uploaded five batches of catalogue material.
@@ -1867,3 +1869,81 @@ It explicitly records:
 The exact tank-type hierarchy and certain category subcategories remain open because the original decisions could not be fully recovered. They must be confirmed from the earlier discussion or by the user, not invented.
 
 **Next review:** Compare the full register against the current Base44 app and the user's next implementation feedback.
+
+---
+
+# PART S – AUDIT RECONCILIATION (ADDED 24 DECEMBER 2026)
+
+## 71. Audit reconciliation
+
+**Reconciliation date:** 24 December 2026
+**Remote `main` inspected at commit:** `ae1728006aa7ee727e31319199d251931817c95f`; re-checked and rebased on `3ac4ff25fb93ef3d164ea9add4737ba1d6a2960d` before publication (two documentation-only commits added the 24 Dec deep-audit records below)
+**Nature of this section:** Additive record only. No earlier entry above has been altered or removed. No status below is upgraded beyond what the linked document itself states.
+
+### 71.1 Evidence limits
+
+- **Audit 02 and Audit 03 were not found.** No file, branch, pull request, issue or commit in `spanseg-gif/AA` carries those references or titles, and no Audit 03 verification report exists in the repository. Their findings must not be inferred.
+- **Codex session feedback was not recoverable.** Codex session transcripts are not stored in the repository and could not be accessed. No feedback or corrections from those sessions are recorded here.
+- **Action required from the user:** supply the Audit 02, Audit 03 and Audit 03 verification reports, plus the Codex feedback, or confirm they should be re-created. Until then these entries stay **Open – Not recovered**.
+
+### 71.2 Audit index
+
+Status key: **Verified** = findings are evidence-based in the linked document at the stated date. **Reported** = recorded in the linked document but not independently re-verified by this reconciliation. Re-verification against current `main` has not been performed for any entry.
+
+| Ref | Document | Date | Findings basis | Current status |
+|---|---|---|---|---|
+| DEEP-AUDIT-2026-12-24 | [CATALOGUE_POPULATION_STATUS.md](../CATALOGUE_POPULATION_STATUS.md) and [IMPLEMENTATION_STATUS.md](../IMPLEMENTATION_STATUS.md), sections dated 24 December 2026 | 24 Dec 2026 (deep audits #907 and #909; deployment run #990) | Reported in those sections (#909 inventory: 1,115 records; Fish 734, Shrimp 7, Snails 29, other invertebrates 5, Plants 340; 145/181 image URLs observed rendering). Source head reviewed `ae1728006aa7`. Not re-verified here | Implemented not yet verified; current-`main` deep audit outstanding; 36 image-render gaps open |
+| PR4-AUDIT-2026-12-19 | [PR4_TRANSFORMATION_AUDIT_2026-12-19.md](../audits/PR4_TRANSFORMATION_AUDIT_2026-12-19.md) | 19 and 20 Dec 2026 | Recovered verbatim from two PR #4 comments; reported by the author, not re-verified (617 candidates, 40 plants, 7 previews at that point) | Open; PR #4 still draft/open |
+| GH-MAIN-2026-12-20 | [GITHUB_MAIN_AUDIT_2026-12-20.md](../GITHUB_MAIN_AUDIT_2026-12-20.md) | 20 Dec 2026 (snapshot `f2f9e84dac86`) | Verified (counts calculated from source files at that snapshot) | Open |
+| PREVIEW-2026-12-18 | [PREVIEW_REVIEW_2026-12-18.md](../PREVIEW_REVIEW_2026-12-18.md) | 18 Dec 2026 | User review of six preview images (reported; not fixed per document) | Open |
+| RUN-852 | [VERIFICATION_FIX_RUN_852.md](../VERIFICATION_FIX_RUN_852.md) | Document undated; PR #18 merged 21 Dec 2026 | Confirmed failure cause: two image URLs returned HTTP 403 | Fix committed; fresh verification pending |
+| STAGE1-IMG | [IMAGE_VERIFICATION_STAGE_1_FIX.md](../IMAGE_VERIFICATION_STAGE_1_FIX.md) | 21 Dec 2026 | Confirmed defect in run #853 checker coverage | Repair merged (PR #19, #20, #21); live verification pending; PR #22 open |
+| REUSE-2026-12-23 | [RESEARCH_REUSE_AUDIT_2026-12-23.md](../RESEARCH_REUSE_AUDIT_2026-12-23.md) | 23 Dec 2026 (base `fa1ca5af4053`) | Verified (internal source audit; merged in PR #23) | Open |
+| B44-TRANSFER-2026-12-23 | [BASE44_TRANSFER_AUDIT.md](../BASE44_TRANSFER_AUDIT.md) | 23 Dec 2026 | Verified against preserved export; safeguards "awaiting CI result" per document | Open |
+| B44-18-RECOVERY | [BASE44_18_SOURCE_ONLY_RECOVERY.md](../BASE44_18_SOURCE_ONLY_RECOVERY.md) | 23 Dec 2026 | Reconciliation register (PRs #25–#28) | Reconciliation aid only; ambiguous OCR labels left for follow-up; profiles, images, licences and SA regulatory checks not claimed complete. Open |
+| B44-BASELINE | [BASE44_AUDIT.md](../BASE44_AUDIT.md) | n/a | Not performed; historical figures only | Unverified |
+| AUDIT-02 | Not found | Unknown | Not recovered | Open – Not recovered |
+| AUDIT-03 | Not found | Unknown | Not recovered | Open – Not recovered |
+| AUDIT-03-VERIFY | Not found | Unknown | Not recovered | Open – Not recovered |
+
+### 71.3 Findings and outstanding actions (summarised from the linked documents)
+
+**GH-MAIN-2026-12-20 (verified at snapshot)**
+- 637 candidate records in `catalogue-research.ts` (614 Fish, 23 Snails/molluscs, 0 Crustaceans); 284 distinct scientific-name strings, so not 637 taxa. 340 plant records; 7 fish previews; 0 completed fish or plant profiles.
+- 22 candidates lack research-trace fields; 12 lack batch provenance; 42 fish and all 23 mollusc candidates lack water type.
+- Outstanding: reconcile duplicates, synonyms and genus-level identities; resolve provenance and water-type gaps; extend crustacean, marine, coral, plant and invertebrate coverage; build evidence-backed dossiers; manual phone review. Build and Pages deployment passing does not prove on-device behaviour.
+- Counts are as at that snapshot and must be re-verified before being quoted as current.
+
+**REUSE-2026-12-23 (verified)**
+- 340 plants: 40 individually written (batches 1–2), 200 with item-specific text (3–12), 100 with generic placeholder text (13–17). 220 have no image URL. 336 have a pending/verify South African regulatory field. 61 carry pond/wetland/paludarium wording (screening flag only).
+- Outstanding: per-record evidence checks, replace generic summaries, locate images (retain existing licence metadata), species-level aquarium-suitability decisions, no automatic publication of non-aquatic plants. Profile enrichment, fish/invertebrate migration and live verification are stated as not yet implemented.
+
+**B44-TRANSFER-2026-12-23**
+- Four code defects recorded as implemented, awaiting CI result: placeholder `unresolved` identity collision, Corydoradinae placement, raw plant source preservation, TypeScript type error. A verification script was added to the deployment build. It verifies mechanical reconciliation only, not identity, suitability, water type, image rights or publication readiness.
+- Open: ambiguous last-write-wins duplicate matching; 27 `duplicate_of_id` links not authoritative; 19 entries with no water type that currently show in every water-type directory; no entry-to-batch foreign key; no image provenance in the source; imported plants all assigned batch 18; excluded rows merged into existing records keep prior status; aquarium-scope review (Soldier Croaker, unresolved invertebrates, mixed OCR fragment).
+- Later PRs #25–#28 addressed some source-only crosswalks; this reconciliation has not re-checked whether the items above are now closed, so they remain open.
+
+**PREVIEW-2026-12-18 (user feedback, recorded in the document)**
+- Required corrections: logo/emblem presentation, My Aquarium multi-tank workspaces, Fault Finding, Chemistry and Beginner Tank placement, Fish → Livebearers navigation. The document states these are not claimed as fixed. This reconciliation has not checked later PRs (for example #29 Fault Finding action plans), so all remain open.
+
+**RUN-852 and STAGE1-IMG**
+- Run 852: two assigned image URLs returned HTTP 403 (L002 Tiger Pleco, Dactylastele burnupi). Fix committed; fresh workflow and live visual verification pending.
+- Run #853: the checker visited only three freshwater fish groups, so `renderedCatalogueImages: 1` was not a reliable measure. First post-merge live attempt failed at water-type launcher detection. Image coverage is unchanged (last known 1,113 records, 181 with images, 932 without). External-host 429 responses must be reported as inconclusive, not as broken URLs.
+- Outstanding: complete live verification pass and durable-baseline update only after all blocking checks pass.
+
+### 71.4 Decisions and corrective actions
+
+| Item | Status |
+|---|---|
+| Locate Audit 02, Audit 03 and the Audit 03 verification report | Open – Not recovered; searched all git history, branches, 29 PRs, issues, comments and local files on 24 Dec 2026 without a match; user input required |
+| Recover Codex session feedback and corrections | Open – Not recovered; user input required |
+| Re-verify every count in 71.3 against current `main` | Open |
+| Record Audit 02 / Audit 03 findings once supplied, as Verified or Reported | Open |
+| Proposed fixes in the linked documents | Not marked complete; closure needs build, deployment and live evidence |
+
+### 71.5 Reconciliation notes and discrepancy register
+
+- **Diff explanation:** The earlier "newline-only" description of this register's diff was incomplete. The real change is +72/−1 lines at that time: the single deletion is the old final line, which lacked an end-of-file newline, and the other lines are new content (a pointer in §20 and Part S). Original requirement text is unchanged.
+- **Addendum status:** Part S is a labelled addendum added on user instruction. Other documents that call this file "verbatim" now say so with this exception.
+- **Counts differ between audit points** (PR4: 617 candidates / 40 plants; 20 Dec: 637 / 340; Stage 1: 1,113 records; deep audit #909: 1,115 records). They are not merged. A fresh recount on current `main` is open.
+- **Full numbered register (17 discrepancies):** [AUDIT_DISCREPANCY_REGISTER_2026-12-24.md](../audits/AUDIT_DISCREPANCY_REGISTER_2026-12-24.md). Totals: 8 completed and verified, 5 not implemented, 4 blocked (Audit 02, Audit 03, Audit 03 verification report, Codex feedback). The audit repair is not complete.

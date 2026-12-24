@@ -1,0 +1,40 @@
+# Audit discrepancy register — 24 December 2026
+
+**Remote `main` at inspection:** `ae1728006aa7ee727e31319199d251931817c95f`; rebased onto `3ac4ff25fb93ef3d164ea9add4737ba1d6a2960d` before publication
+**Scope:** Documentation only. Linked from Master Change Register v1.20, Part S (§71).
+
+## Search performed for Audit 02, Audit 03 and the Audit 03 verification report
+
+Searched, with no match for those references or titles: all git history on all branches (commit messages, file names, file content); all 29 pull requests (titles, bodies, comments, reviews); issue #2 and issue/PR comments repository-wide; both local checkouts; the local Copilot session folder. The only session-file hit for "audit 02/03" is this working session's own conversation, which is not evidence of those reports. Codex sessions are held outside the repository and are not accessible from this environment.
+
+## Evidence classes used
+
+- **Recovered:** original text retrieved unchanged (preserved in a separate document).
+- **Reconstructed:** summary written by this reconciliation from a linked document; the linked document governs.
+- **Unavailable:** not found; nothing has been inferred.
+
+## Numbered discrepancy register
+
+| # | Discrepancy | Evidence | Required correction | File affected | Status |
+|---|---|---|---|---|---|
+| 1 | Audit 02 report absent | Search above | User to supply report; do not infer | Register §71.2 | Blocked |
+| 2 | Audit 03 report absent | Search above | User to supply report | Register §71.2 | Blocked |
+| 3 | Audit 03 verification report absent | Search above | User to supply report | Register §71.2 | Blocked |
+| 4 | Codex session feedback and corrections unrecovered | No transcripts in repo or environment | User to supply transcripts or restate feedback | Register §71.1 | Blocked |
+| 5 | Two audit write-ups on PR #4 (19 and 20 Dec) were not preserved in docs or indexed | PR #4 comments 7875126641 and 7880735099 | Preserve verbatim and index | `docs/audits/PR4_TRANSFORMATION_AUDIT_2026-12-19.md`; Register §71.2 | Completed & verified (text compared to source) |
+| 6 | Earlier report of a "newline-only" diff for the register | `git diff --stat` shows +72/−1: the single deletion is the old final line, which lacked an end-of-file newline; 71 added lines are real content in §20 and Part S | Record explanation | Register §71.5 | Completed & verified |
+| 7 | Register §71.2 dated RUN-852 "21 Dec 2026" although the document is undated | `VERIFICATION_FIX_RUN_852.md` has no date; PR #18 merged 21 Dec | Reword to "undated; PR #18 merged 21 Dec" | Register §71.2 | Completed & verified |
+| 8 | Register §71.2 listed B44-18-RECOVERY status as "See document" | Document states it is a reconciliation aid, not a completeness claim; ambiguous OCR labels left for follow-up | State status explicitly | Register §71.2 | Completed & verified |
+| 9 | Documents state the v1.20 register is archived "verbatim" and "never overwrite", which now conflicts with the labelled Part S addendum | `FILE_DIRECTORY.md`, `MASTER_REGISTER.md` (§ on archive), `RECONCILIATION.md` item 1 | Clarify that original text is unchanged and Part S is an addendum | those three files | Completed & verified |
+| 10 | `FILE_DIRECTORY.md` does not index the audit documents | Only `BASE44_AUDIT.md` is listed | Add audit document index | `docs/FILE_DIRECTORY.md` | Completed & verified |
+| 11 | `FILE_DIRECTORY.md` contains literal `\n` text and lists files that do not exist (`SOUTH_AFRICA.md`, `MARKETPLACE_PLAN.md`, `decisions/`) | Directory listing of `docs/` | Rewrite directory tree | `docs/FILE_DIRECTORY.md` | Not implemented (pre-existing; outside audit scope) |
+| 12 | Register version cited inconsistently | `MASTER_REGISTER.md` header 2.3; its archive paragraph says 2.0; `RECONCILIATION.md` says 2.2 | Align version references | `MASTER_REGISTER.md`, `RECONCILIATION.md` | Not implemented (pre-existing; outside audit scope) |
+| 13 | Counts differ between audit points with no reconciling note: PR #4 comments report 617 candidates, 40 plants, 7 previews (664); the 20 Dec audit reports 637 candidates, 340 plants, 7 previews; Stage 1 doc reports 1,113 records, 181 images; deep audit #909 reports 1,115 records, 181 images | Respective documents | Fresh recount on current `main`; do not merge figures | Register §71.3 | Not implemented (requires data recount; not a documentation edit) |
+| 14 | `README.md` links only one of the audit reports | README lines 36 and 41 | Add links to other audits | `README.md` | Not implemented (outside the permitted file set) |
+| 15 | Duplicate/contradictory audit-ID check on the register | Each ID in §71.2 appears once; §20 historical counts match `BASE44_AUDIT.md` | None | Register | Completed & verified |
+| 16 | Open findings in the linked audits (identity matching, water types, image coverage, plant evidence, run 852/Stage 1 live verification, preview-review defects) not re-verified against current `main` | Each document's own status section | Re-verify with build, deployment and live evidence | Linked audit documents | Not implemented |
+| 17 | Deep audits #907/#909 and deployment run #990 (24 Dec) were recorded on `main` after the first snapshot and not indexed in the register | `CATALOGUE_POPULATION_STATUS.md` and `IMPLEMENTATION_STATUS.md`, sections dated 24 Dec 2026 | Index as DEEP-AUDIT-2026-12-24 with status as stated there | Register §71.2 | Completed & verified (indexing only; underlying verification still Implemented not yet verified) |
+
+## Totals
+
+17 identified: 8 completed and verified (5–10, 15, 17), 5 not implemented (11–14, 16), 4 blocked (1–4). None is "implemented not yet verified". The audit repair is **not complete**: items 1–4 need the user, and 11–14 and 16 remain open.

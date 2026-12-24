@@ -125,7 +125,8 @@ Research intake remains ongoing after release. Keep raw source batches, dated ev
 
 ## Historical and reconciliation documents
 
-- `docs/archive/MASTER_CHANGE_REGISTER_v1.20.md`: verbatim archived original requirements register; never overwrite.
+- `docs/archive/MASTER_CHANGE_REGISTER_v1.20.md`: archived original requirements register; original v1.20 text is unchanged and must not be overwritten. Part S (§71) is a labelled audit-reconciliation addendum added 24 December 2026.
+- Audit documents: `docs/GITHUB_MAIN_AUDIT_2026-12-20.md`, `docs/RESEARCH_REUSE_AUDIT_2026-12-23.md`, `docs/BASE44_TRANSFER_AUDIT.md`, `docs/BASE44_18_SOURCE_ONLY_RECOVERY.md`, `docs/PREVIEW_REVIEW_2026-12-18.md`, `docs/VERIFICATION_FIX_RUN_852.md`, `docs/IMAGE_VERIFICATION_STAGE_1_FIX.md`, `docs/CATALOGUE_POPULATION_STATUS.md` and `docs/IMPLEMENTATION_STATUS.md` (24 Dec 2026 deep-audit sections), `docs/audits/PR4_TRANSFORMATION_AUDIT_2026-12-19.md` and `docs/audits/AUDIT_DISCREPANCY_REGISTER_2026-12-24.md`. Audit 02, Audit 03 and the Audit 03 verification report are not recovered.
 - `docs/RECONCILIATION.md`: records retained, superseded, unresolved and newly added requirements across register versions.
 - `docs/ROADMAP.md`: phased GitHub implementation plan.
 - `docs/ACCEPTANCE_TESTS.md`: test scenarios and evidence/status register.
