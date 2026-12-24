@@ -7,7 +7,7 @@
 ## Implemented in the repository
 
 ### Product/navigation foundation
-- [x] Five homepage primary selections: Fresh Water, Marine Water, Brackish Water, Chemistry and Food.
+- [x] Three water-type homepage entry points: Fresh Water, Marine Water and Brackish Water; Food is separate and Chemistry is a separate knowledge/tool area.
 - [x] Water-first navigation: each water type opens organism categories and then subcategories.
 - [x] Freshwater, brackish and marine organism groups are represented in the shared taxonomy, including coral groups and separate anemones.
 - [x] Global navigation includes My Aquarium, Fault Finding, AI Search and the public Compatibility Checker.
