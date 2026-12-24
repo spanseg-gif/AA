@@ -142,3 +142,13 @@ Five additional existing plant records now have species-matched Commons image UR
 - Seagrasses remain unpopulated; no species has been added until aquarium suitability and a suitable species-matched live image are supported.
 - Source-level expected plant inventory after this batch: 338 in-scope plant records, 111 with assigned images. This is an estimate derived from the last completed source inventory (334 / 107) plus four new marine records; it is not a verified live count.
 - Status: **Implemented not yet verified**. Run #962 (commit `9559ed4`) built and deployed successfully, but its live verification was still running at the last check. Latest marine repair commit: `cca1a9b4d534a4722f41a0327f86d111744f7519`; its deployment workflow is queued. Do not treat the new Marine page as live-verified until that run completes and the published page is checked.
+
+
+## 24 December 2026 — inventory and verification checkpoint
+
+- Source head reviewed: `ae1728006aa7ee727e31319199d251931817c95f`; latest app deployment run #990 (`51475099727`) passed build, Pages deployment and live smoke verification.
+- Deep audit #907 (`51172897623`) failure cause was the removal of `periophthalmus-barbarus` from Fish (735 → 734). Existing species research confirms exposed land/mudflat, burrows and humid air are essential; this is an intentional exclusion under the aquarium-only catalogue rule, not accidental loss. The verifier exclusion was committed as `7608250386a1d8b9c6388702bf3142df769d0f71`.
+- Deep audit #909 (`51188033331`) accepted that fish exclusion but failed on count-growth logic for Shrimp (6 → 7) and Snails (27 → 29). The report contained no ID-removal failure for either category. Current `main` verifier logic allows additions and still fails on unapproved removals or counts falling below the prior baseline. Current-main deep audit still outstanding.
+- Last available deep-audit inventory (#909): 1,115 total; Fish 734, Shrimp 7, Snails 29, other invertebrates 5, Plants 340; 40 detailed drafts, 0 published detailed profiles; 181 image assignments/unique URLs; 934 records without images. Image HTTP checks 181/181 working, 0 broken, 0 skipped. Live browser rendering 145/181 assigned URLs observed; 36 unverified. Render traversal: 17 categories, 328 groups, 1,883 detail entries opened.
+- Per-category image counts: Fish 44 assigned / 690 missing; Shrimp 0 / 7; Snails 17 / 12; other invertebrates 0 / 5; Plants 120 / 220.
+- Status: **Implemented not yet verified** for full catalogue and live-image verification. The later deployment #990 was a smoke test only and did not rerun the deep audit. Do not advance the baseline until a current-main deep audit fully passes.
