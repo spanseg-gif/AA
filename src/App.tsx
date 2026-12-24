@@ -361,7 +361,7 @@ function App() {
             : null;
     const discoveredGroups = dynamicMainCategory
       ? AQUARIUM_CATALOG
-          .filter(record => record.domain === 'Organisms' && record.mainCategory === dynamicMainCategory && record.status !== 'legal-review' && (record.waterTypes.length === 0 || (currentWaterType !== null && record.waterTypes.includes(currentWaterType))))
+          .filter(record => record.domain === 'Organisms' && record.mainCategory === dynamicMainCategory && !record.parentSubcategoryId && record.status !== 'legal-review' && (record.waterTypes.length === 0 || (currentWaterType !== null && record.waterTypes.includes(currentWaterType))))
           .map(record => record.subcategory)
       : [];
     const nestedLabels = new Set(Object.values(currentCategory.nestedSubcategories || {}).flat());
@@ -596,7 +596,7 @@ function App() {
                       {selectedOrganism && <button className="back-button" onClick={() => setSelectedOrganism(null)}><ArrowLeft size={15}/> Back to {activeDirectoryGroup}</button>}
                       {currentCategory.id === 'fish' && nestedGroups.length > 0 && !selectedGroup ? (
                         <div className="group-dashboard">
-                          <div className="fish-directory-heading"><div><h3>{selectedSubcategory === 'Livebearers' ? 'Guppy and livebearer groups' : 'Catfish groups'}</h3><p>{selectedSubcategory === 'Livebearers' ? 'Separate the common guppy, fancy guppy forms and Endler’s livebearer. Variety names describe appearance, not separate species.' : 'Choose a separate catfish family or body-type directory. Each opens its own species list.'}</p></div><span>{selectedSubcategory === 'Livebearers' ? 'Livebearer directory' : 'Catfish directory'}</span></div>
+                          <div className="fish-directory-heading"><div><h3>{selectedSubcategory === 'Livebearers' ? 'Guppy and livebearer groups' : 'Catfish groups'}</h3><p>{selectedSubcategory === 'Livebearers' ? 'Guppies and Endler’s livebearers belong in this livebearer directory. Keep the common guppy (Poecilia reticulata) and Endler’s livebearer (Poecilia wingei) distinct; varieties and hybrids are labelled separately.' : 'All catfish are grouped here once. Plecos are suckermouth loricariid catfish, including bristlenose forms; whiptails are a separate, typically slender-bodied catfish group (such as Rineloricaria, Farlowella and Sturisoma), not plecos. Choose the correct group below.'}</p></div><span>{selectedSubcategory === 'Livebearers' ? 'Livebearer directory' : 'Catfish directory'}</span></div>
                           <label className="directory-search" aria-label="Search fish groups"><Search size={17}/><input value={directorySearch} onChange={event => setDirectorySearch(event.target.value)} placeholder={selectedSubcategory === 'Livebearers' ? 'Find a guppy or livebearer group…' : 'Find a catfish group…'} /></label>
                           {filteredNestedGroups.map((item, index) => (
                             <button className="dashboard-tile" key={item} onClick={() => { setSelectedGroup(item); setDirectorySearch(''); }}>
