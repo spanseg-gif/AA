@@ -2,6 +2,7 @@ export type FishPreviewRecord = {
   id: string;
   commonName: string;
   scientificName: string;
+  waterTypes?: ('Freshwater' | 'Brackish' | 'Marine')[];
   formerNames?: string[];
   imageUrl: string;
   imageSourceUrl: string;
@@ -79,7 +80,7 @@ export const FISH_PREVIEW_RECORDS: FishPreviewRecord[] = [
   {
     id: 'paracheirodon-innesi',
     imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Neonsalmler_Paracheirodon_innesi.jpg?width=900',
-    imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Neonsalmler_Paracheirodon_innesi.jpg', imageCredit: 'Holger Krisp', imageLicense: 'CC BY 3.0', commonName: 'Neon tetra', scientificName: 'Paracheirodon innesi',
+    imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Neonsalmler_Paracheirodon_innesi.jpg', imageCredit: 'Holger Krisp', imageLicense: 'CC BY 3.0', commonName: 'Neon tetra', scientificName: 'Paracheirodon innesi', waterTypes: ['Freshwater'],
     formerNames: ['Hyphessobrycon innesi', 'Cheirodon innesi'],
     group: 'Tetras', subcategory: 'Tetras', diet: 'Omnivore; small invertebrates and varied small prepared, frozen or live foods',
     temperament: 'Generally peaceful; very small and can be preyed upon by larger fish',
@@ -210,7 +211,7 @@ export const FISH_PREVIEW_RECORDS: FishPreviewRecord[] = [
   {
     id: 'osteogaster-aenea',
     imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Female_Bronze_Corydoras_(Corydoras_aeneus).jpg?width=900',
-    imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Female_Bronze_Corydoras_(Corydoras_aeneus).jpg', imageCredit: 'Andrew Keller', imageLicense: 'CC0 1.0', imageNote: 'Representative Bronze Cory image. Green Venezuela and Orange Venezuela remain searchable trade-form names pending confirmation of their exact identities; this image must not be taken as a verified image of every trade form.', commonName: 'Bronze Cory', scientificName: 'Osteogaster aenea',
+    imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Female_Bronze_Corydoras_(Corydoras_aeneus).jpg', imageCredit: 'Andrew Keller', imageLicense: 'CC0 1.0', waterTypes: ['Freshwater'], imageNote: 'Representative Bronze Cory image. Green Venezuela and Orange Venezuela remain searchable trade-form names pending confirmation of their exact identities; this image must not be taken as a verified image of every trade form.', commonName: 'Bronze Cory', scientificName: 'Osteogaster aenea',
     formerNames: ['Corydoras aeneus', 'Green Venezuela Cory', 'Green Venezuela Corydoras', 'Orange Venezuela Cory', 'Orange Venezuela Corydoras', 'Venezuelan Orange Cory'],
     group: 'Catfish', subcategory: 'Corydoras', diet: 'Omnivore; sinking foods formulated for bottom-feeding catfish plus suitable frozen/live foods',
     temperament: 'Peaceful bottom-dweller',
