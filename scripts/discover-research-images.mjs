@@ -121,6 +121,61 @@ function makeCandidate(observation, photo, record) {
   };
 }
 
+
+function plainText(value) {
+  return String(value || '')
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/&amp;/g, '&')
+    .replace(/&quot;/g, '"')
+    .replace(/&#039;/g, "'")
+    .replace(/&#39;/g, "'")
+    .replace(/&nbsp;/g, ' ')
+    .replace(/\\s+/g, ' ')
+    .trim();
+}
+
+async function findCommonsCandidate(record) {
+  const scientificName = queryScientificName(record.scientificName);
+  if (!scientificName) return null;
+  const url = new URL('https://commons.wikimedia.org/w/api.php');
+  url.searchParams.set('action', 'query');
+  url.searchParams.set('generator', 'search');
+  url.searchParams.set('gsrsearch', 'filetype:bitmap "' + scientificName + '"');
+  url.searchParams.set('gsrnamespace', '6');
+  url.searchParams.set('gsrlimit', '8');
+  url.searchParams.set('prop', 'imageinfo');
+  url.searchParams.set('iiprop', 'url|extmetadata');
+  url.searchParams.set('iiurlwidth', '900');
+  url.searchParams.set('format', 'json');
+  const payload = await fetchJson(url);
+  const pages = Object.values(payload.query?.pages || {});
+  for (const page of pages) {
+    const info = page.imageinfo?.[0];
+    if (!info || !/^image\\/(jpeg|png|webp)$/i.test(info.mime || '')) continue;
+    const title = String(page.title || '');
+    const metadata = info.extmetadata || {};
+    const description = plainText(metadata.ImageDescription?.value);
+    const searchable = (title + ' ' + description).toLowerCase();
+    if (!searchable.includes(scientificName.toLowerCase())) continue;
+    if (/\\b(map|distribution|range|chart|diagram|sketch|drawing|illustration|x-ray|skeleton)\\b/i.test(title)) continue;
+    const license = plainText(metadata.LicenseShortName?.value);
+    if (!/^(CC0 1\\.0|CC BY(?:-SA)?(?: \\d+(?:\\.\\d+)?)?|Public domain(?:\\s|$))/i.test(license)) continue;
+    const artist = plainText(metadata.Artist?.value);
+    const credit = plainText(metadata.Credit?.value);
+    const fileName = title.replace(/^File:/, '').replace(/ /g, '_');
+    return {
+      imageUrl: info.thumburl || info.url,
+      imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:' + encodeURIComponent(fileName),
+      imageCredit: artist || credit || 'Wikimedia Commons contributor; attribution needs confirmation',
+      imageLicense: license,
+      imageStatus: 'needs_review',
+      imageReviewedAt: new Date().toISOString().slice(0, 10),
+      imageNotes: 'Discovered through Wikimedia Commons API using the exact scientific name in the file title or description. Licence metadata was present; visual specimen identity and attribution formatting still require human review before clearance.'
+    };
+  }
+  return null;
+}
+
 const candidates = extractObjects(source).map(parseCandidate).filter(record => record.id && record.scientificName && record.category);
 const base44Source = JSON.parse(fs.readFileSync(base44SourcePath, 'utf8'));
 const importedRows = base44Source.CatalogueEntry || [];
@@ -171,6 +226,8 @@ const summary = {
   eligible: eligible.length,
   attached: 0,
   noLicensedObservation: 0,
+  commonsAttached: 0,
+  commonsNoMatch: 0,
   skippedUnresolvedOrAlreadyCovered: discoveryPool.length - eligible.length,
   errors: []
 };
@@ -198,6 +255,13 @@ for (let index = 0; index < eligible.length; index++) {
       summary.attached++;
     } else {
       summary.noLicensedObservation++;
+      const commonsCandidate = await findCommonsCandidate(record);
+      if (commonsCandidate) {
+        existing[record.id] = commonsCandidate;
+        summary.commonsAttached++;
+      } else {
+        summary.commonsNoMatch++;
+      }
     }
   } catch (error) {
     summary.errors.push({ id: record.id, message: String(error?.message || error) });
@@ -226,7 +290,9 @@ const report = [
   '- Imported crustacean records without an image scanned: ' + summary.importedCrustaceansScanned,
   '- Records eligible for this pass: ' + summary.eligible,
   '- New image candidates attached to the ID-keyed JSON registry: ' + summary.attached,
-  '- No licensed exact-taxon observation returned: ' + summary.noLicensedObservation,
+  '- No licensed exact-taxon iNaturalist observation returned: ' + summary.noLicensedObservation,
+  '- Commons exact-name image candidates attached for human review: ' + summary.commonsAttached,
+  '- No matching reusable Commons image found: ' + summary.commonsNoMatch,
   '- Skipped (already has image/candidate, excluded status, or unresolved/non-binomial identity): ' + summary.skippedUnresolvedOrAlreadyCovered,
   '- API errors: ' + summary.errors.length,
   '',
