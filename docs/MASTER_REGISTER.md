@@ -1,6 +1,6 @@
 # Aquarium Adventures — Master Product, Research, File and Delivery Register
 
-**Register version:** 2.3 — refreshed outstanding-work visibility and Batch 001 source status  
+**Register version:** 2.4 — reconciled current user-approved homepage structure and documentation references  
 **Date:** 20 December 2026  
 **Repository:** spanseg-gif/AA  
 **Purpose:** This is the controlling register for the complete Aquarium Adventures product implemented in the GitHub `main` project. It defines what the product must contain, how it is organised, what research is required, where project files belong, and how completion is verified. Base44 is historical only and is not an active development target.
@@ -862,7 +862,7 @@ The Master Register controls scope. Page Register controls pages/routes. Catalog
 
 ## 27. Original register preservation and reconciliation
 
-The original **Master Change Register v1.20 (17 December 2026)** is preserved at `docs/archive/MASTER_CHANGE_REGISTER_v1.20.md`; its original text is unchanged, with a labelled Part S audit-reconciliation addendum added 24 December 2026. It is a historical source document and must not be overwritten. The current version 2.0 remains the controlling register, with later explicit user decisions taking precedence over conflicting older notes. See `docs/RECONCILIATION.md` for the topic-by-topic reconciliation.
+The original **Master Change Register v1.20 (17 December 2026)** is preserved at `docs/archive/MASTER_CHANGE_REGISTER_v1.20.md`; its original text is unchanged, with a labelled Part S audit-reconciliation addendum added 24 December 2026. It is a historical source document and must not be overwritten. The current version 2.4 remains the controlling register, with later explicit user decisions taking precedence over conflicting older notes. See `docs/RECONCILIATION.md` for the topic-by-topic reconciliation.
 
 Detailed requirements from v1.20 remain in force unless explicitly superseded, including the Fish → Freshwater/Saltwater/Brackish hierarchy; Crustaceans → Shrimp/Crayfish/Crabs/Other Crustaceans; tank footprint and adult-size suitability; the full beginner setup sequence; species profile and image-rights standards; catalogue-first AI search; source provenance and five-batch reconciliation; public and tank-specific compatibility; My Aquarium plants, water/additive history and tank calculator; observation-led Fault Finding; food/nutrition; Marketplace seller/listing/WhatsApp/AA Inbox and supplier-upload safeguards; subscriptions/no-commission direction; account recovery, admin audit and privacy; and Base44 migration/testing controls.
 
@@ -1113,3 +1113,17 @@ The Compatibility Checker is a cross-water-type tool and must work for Freshwate
 - Added a narrow-screen flex-column layout for `.add-inhabitant-check`; selector and action now each occupy the full available width, with the action text allowed to wrap and centered. This supplements the earlier Edit Tank field alignment change.
 - Acceptance: check the selector and “Check against this tank” button at 320px, 360px, 390px and 430px CSS viewport widths; verify neither clips, the button sits below the selector and both share the same left/right content edges. Also check the plants editor immediately below and desktop layout.
 - **Status:** screenshot-specific fix committed; CI, deployment and live browser verification pending. Keep defect open until confirmed.
+
+
+## Register update — 24 December 2026 (Version 2.4)
+
+This addendum records later explicit user direction and supersedes conflicting historical homepage wording above:
+
+- The homepage has exactly **three water-type entry points**: Fresh Water, Marine Water and Brackish Water.
+- **Food** is a separate South African food section, not a fourth water-type entry point.
+- **Chemistry** is a separate knowledge/tool area and is not part of the cycling journey or a homepage water-type tile.
+- Marine includes corals.
+- Do not restore the historical five-selection layout. Earlier five-selection statements in this register are retained only as historical records and are superseded by this dated addendum.
+- GitHub `main` remains the sole active implementation and deployment source.
+
+The current register version is 2.4. This version number identifies the controlling register; older version references in historical change notes remain historical and must not be rewritten as though they were current.
