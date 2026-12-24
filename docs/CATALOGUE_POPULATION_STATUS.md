@@ -152,3 +152,23 @@ Five additional existing plant records now have species-matched Commons image UR
 - Last available deep-audit inventory (#909): 1,115 total; Fish 734, Shrimp 7, Snails 29, other invertebrates 5, Plants 340; 40 detailed drafts, 0 published detailed profiles; 181 image assignments/unique URLs; 934 records without images. Image HTTP checks 181/181 working, 0 broken, 0 skipped. Live browser rendering 145/181 assigned URLs observed; 36 unverified. Render traversal: 17 categories, 328 groups, 1,883 detail entries opened.
 - Per-category image counts: Fish 44 assigned / 690 missing; Shrimp 0 / 7; Snails 17 / 12; other invertebrates 0 / 5; Plants 120 / 220.
 - Status: **Implemented not yet verified** for full catalogue and live-image verification. The later deployment #990 was a smoke test only and did not rerun the deep audit. Do not advance the baseline until a current-main deep audit fully passes.
+
+
+## 24 December 2026 — source inventory audit observation
+
+Audit run 2 tested commit `83912146ba7600de4f6ea74660fda64010cbd4ac`. It generated a report and screenshots but failed its baseline gate, so the prior successful baseline was not replaced.
+
+| Group | Previous | Observed | Change | Assigned images |
+|---|---:|---:|---:|---:|
+| Fish | 1,173 | 1,180 | +7 | 164 |
+| Shrimp | 23 | 22 | -1 | 6 |
+| Snails/molluscs | 49 | 49 | 0 | 22 |
+| Other invertebrates | 10 | 9 | -1 | 0 |
+| Plants | 338 | 338 | 0 | 111 |
+| **Total** | **1,593** | **1,598** | **+5** | **303** |
+
+The two reductions are preserved source-row consolidations, not confirmed losses of canonical species. The Atya Singapore Bamboo Shrimp row is linked to the existing Bamboo Shrimp candidate; the unresolved Blue Dwarf/Mexican Orange/Green Dwarf Crayfish source row remains a research hold. Both remain in the raw source export and recovery crosswalk. Seven fish IDs were added: `ancistrus-sp`, `gastromyzon-punctulatus`, `parosphromenus-filamentosus`, `parosphromenus-gunawani`, `parosphromenus-linkei`, `parosphromenus-ornaticauda`, `parosphromenus-parvulus`.
+
+Image check: 303 assignments, 301 unique URLs; 172 working responses, 129 deferred after host rate limits, 0 classified broken. Browser traversal observed 59 rendered catalogue image URLs; 242 assigned URLs were not observed in the bounded traversal and remain unverified. Two URLs are shared across records. Rights metadata: 28 cleared, 58 needs review, 1 permission required, 1 rejected identity, 20 no match found, 107 assigned records missing a status. The report measured 40 detailed drafts, 0 published profiles and 1,295 records without assigned images.
+
+The verifier failed because the two source-row dispositions were not in its approved inventory-removal map. That map was repaired in commit `e08d0dc4c78bb8bde3ed7610a1ea56b55802bd78`; a successful rerun is still required before accepting a new baseline. These figures are source-inventory counts, not confirmed unique species or completed profiles.
