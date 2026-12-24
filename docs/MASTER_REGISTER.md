@@ -48,17 +48,17 @@ Core principles:
 
 ## 3. Homepage, navigation and core sections
 
-### 3.1 Homepage — exact five primary selections
+### 3.1 Homepage — exactly three water-type entry points
 
-The homepage's five primary selections are exactly:
+The homepage has exactly three water-type entry points:
 
 1. **Fresh Water**
 2. **Marine Water**
 3. **Brackish Water**
-4. **Chemistry**
-5. **Food**
 
-Selecting a water environment opens its applicable organism categories, followed by subcategories. Organism categories are not additional homepage selections. Show species only under environments for which suitability has been researched and verified. One canonical organism record may appear in multiple verified views without duplication.
+Selecting a water environment opens its applicable organism categories, followed by subcategories. Organism categories are not additional homepage entry points. Show species only under environments for which suitability has been researched and verified. One canonical organism record may appear in multiple verified views without duplication.
+
+**Food** is a separate South African food section, not a water-type entry point. **Chemistry** is a separate knowledge/tool area, not a water-type entry point; cycling guidance belongs under My Aquarium → Beginner Setups, not Chemistry. Marine includes corals.
 
 Do not add Marketplace/Shop to the homepage while it is inactive. **Beginner Setups belongs under My Aquarium**, not as a sixth homepage selection.
 
@@ -68,7 +68,7 @@ Homepage design direction previously accepted: visual, photography-led, organise
 
 - My Aquarium must be readily accessible as a core app area, but it is not one of the five homepage category tiles.
 - Beginner Setups is a section within My Aquarium.
-- AI Search must be accessible and discoverable without cluttering the five primary homepage selections.
+- AI Search must be accessible and discoverable without cluttering the three water-type homepage entry points.
 - Chemistry opens the water education, water-type and water-parameter tools.
 - Fault Finding / Problem Solver must be reachable from relevant areas (Chemistry, species profiles, plants, livestock and My Aquarium) and through a clear help/problem-solving entry point.
 - Account, settings, help, privacy and admin functions must be permission-aware.
@@ -76,7 +76,7 @@ Homepage design direction previously accepted: visual, photography-led, organise
 
 ### 3.3 Homepage and navigation acceptance
 
-- The five primary selections are exactly Fresh Water, Marine Water, Brackish Water, Chemistry and Food.
+- The three water-type entry points are exactly Fresh Water, Marine Water and Brackish Water. Food is separate; Chemistry is a separate knowledge/tool area.
 - Beginner Setups is located within My Aquarium.
 - Marketplace has no public trace when inactive.
 - Navigation works on common mobile screen sizes and desktop.
@@ -763,7 +763,7 @@ GitHub initial scaffold:
 1. **Register and file structure:** keep this register authoritative; create FILE_DIRECTORY, architecture, decisions, roadmap and acceptance-test documents.
 2. **Base44 audit and data inventory:** inspect all five user-supplied batches, all 29 groups, all 114 profiles, 12 shrimp candidates, pages, entities and functions. Reconcile counts.
 3. **Domain/data architecture:** canonical species identity, aliases, category hierarchy, profile states, evidence and user/tank ownership.
-4. **Core mobile shell:** exact five homepage selections, navigation, brand and responsive layout.
+4. **Core mobile shell:** exact three water-type entry points, navigation, brand and responsive layout.
 5. **Catalogue hierarchy and content:** fish, shrimp, plants, snails, crustaceans, subcategories, images and profiles.
 6. **Difficulty labels:** Beginner / Moderate / Advanced, reviewed and visible throughout fish discovery.
 7. **AI Search:** name resolution, aliases, natural-language discovery, tank-aware answers and evidence controls.
@@ -1127,3 +1127,8 @@ This addendum records later explicit user direction and supersedes conflicting h
 - GitHub `main` remains the sole active implementation and deployment source.
 
 The current register version is 2.4. This version number identifies the controlling register; older version references in historical change notes remain historical and must not be rewritten as though they were current.
+
+
+## Current homepage requirement clarification — 24 December 2026
+
+This dated clarification supersedes any earlier five-selection language retained in historical sections or dated notes: the homepage has exactly three water-type entry points (Fresh Water, Marine Water and Brackish Water). Food is a separate South African food section. Chemistry is a separate knowledge/tool area, and cycling belongs under My Aquarium → Beginner Setups. Marine includes corals.
