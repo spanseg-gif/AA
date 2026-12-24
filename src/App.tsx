@@ -359,13 +359,14 @@ function App() {
           : currentCategory.id === 'invertebrates'
             ? (currentWaterType === 'Marine' ? 'Other marine invertebrates' : 'Other freshwater invertebrates')
             : null;
+    const normaliseGroupLabel = (value: string) => value.trim().toLocaleLowerCase().replace(/[’']/g, "'");
+    const nestedLabels = new Set(Object.values(currentCategory.nestedSubcategories || {}).flat().map(normaliseGroupLabel));
     const discoveredGroups = dynamicMainCategory
       ? AQUARIUM_CATALOG
           .filter(record => record.domain === 'Organisms' && record.mainCategory === dynamicMainCategory && !record.parentSubcategoryId && record.status !== 'legal-review' && (record.waterTypes.length === 0 || (currentWaterType !== null && record.waterTypes.includes(currentWaterType))))
           .map(record => record.subcategory)
+          .filter(item => !nestedLabels.has(normaliseGroupLabel(item)))
       : [];
-    const normaliseGroupLabel = (value: string) => value.trim().toLocaleLowerCase().replace(/[’']/g, "'");
-    const nestedLabels = new Set(Object.values(currentCategory.nestedSubcategories || {}).flat().map(normaliseGroupLabel));
     const fishPreviewGroups = currentCategory.id === 'fish' && currentWaterType === 'Freshwater'
       ? FISH_PREVIEW_RECORDS.map(record => record.subcategory).filter(item => !nestedLabels.has(normaliseGroupLabel(item)))
       : [];
