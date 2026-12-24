@@ -39,6 +39,8 @@ The original 114-row FishProfile reconciliation is preserved in six files under 
 - [Research Standards](docs/RESEARCH_STANDARDS.md) — evidence, identity and publication rules.
 - [Roadmap](docs/ROADMAP.md) — phased GitHub build plan.
 - [GitHub main audit](docs/GITHUB_MAIN_AUDIT_2026-12-20.md) — authoritative catalogue counts, source-of-truth correction and remaining work.
+- [Recovered PR #4 transformation audit](docs/audits/PR4_TRANSFORMATION_AUDIT_2026-12-19.md) — two audit comments preserved verbatim; not Audit 02 or Audit 03.
+- [Audit discrepancy register](docs/audits/AUDIT_DISCREPANCY_REGISTER_2026-12-24.md) — recovered evidence, unresolved discrepancies and audit-repair status.
 
 ## Data integrity
 Historical migration figures (114 FishProfile drafts and 12 admin-only shrimp research records, last reported 16 December 2026) are not current GitHub catalogue counts and must not be represented as published species profiles. GitHub research candidates, preview records and published profiles are tracked separately.
