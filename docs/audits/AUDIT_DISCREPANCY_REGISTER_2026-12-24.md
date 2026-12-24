@@ -1,6 +1,6 @@
 # Audit discrepancy register — 24 December 2026
 
-**Remote `main` at inspection:** `ae1728006aa7ee727e31319199d251931817c95f`; rebased onto `3ac4ff25fb93ef3d164ea9add4737ba1d6a2960d` before publication
+**Remote `main` at this follow-up:** `e9cfe4d18c207a6f72284b253ba08cd93633980e`
 **Scope:** Documentation only. Linked from Master Change Register v1.20, Part S (§71).
 
 ## Search performed for Audit 02, Audit 03 and the Audit 03 verification report
