@@ -653,6 +653,10 @@ export function buildBase44ImportedRecords(existingRecords: CanonicalLike[]): Ca
   const resolveDisplayName = (row: Row, legacy?: Row) => {
     const sourceName = String(row.display_name || legacy?.display_name || 'Unresolved entry');
     const sourceScientific = normaliseScientificIdentity(row.scientific_name || legacy?.scientific_name);
+    // The canonical Neocaridina davidi record was stored under its scientific
+    // display name, hiding the familiar Cherry Shrimp identity in the directory.
+    // Keep one species record and expose its established aquarium common name.
+    if (sourceScientific === 'neocaridina davidi') return 'Cherry Neocaridina Shrimp';
     const existing = byName.get(normalise(sourceName));
     const existingScientific = normaliseScientificIdentity(existing?.scientificName);
     if (!existing || !sourceScientific || !existingScientific || sourceScientific === existingScientific) return sourceName;
