@@ -2,6 +2,11 @@ name: Aquarium Adventures catalogue audit
 
 on:
   workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - .github/workflows/catalogue-audit.yml
   schedule:
     - cron: "17 2 * * 1"
 
