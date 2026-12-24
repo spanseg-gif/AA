@@ -7,7 +7,7 @@ This register lists every required user-facing and admin page. A page is not com
 - Selecting a water environment opens its applicable organism categories, then subcategories; show only evidence-verified species under each environment.
 - My Aquarium is a core area accessible from global navigation, but is not a sixth homepage category tile.
 - Beginner Setups is located under My Aquarium.
-- AI Search and the public Compatibility Checker are accessible from global navigation without changing the five homepage selections.
+- AI Search and the public Compatibility Checker are accessible from global navigation without changing the three water-type homepage entry points.
 - The general Compatibility Checker is usable without My Aquarium; each individual tank also has its own personalised compatibility checker.
 - Fault Finding / Problem Solver is reachable from relevant species, plant, chemistry and tank areas.
 - Marketplace is entirely hidden and inaccessible to ordinary users while its feature flag is OFF.
@@ -17,7 +17,7 @@ This register lists every required user-facing and admin page. A page is not com
 
 | Page ID | Page / route concept | Required content | Status |
 |---|---|---|---|
-| P-001 | Home | AA branding, prominent search access, exactly five primary selections, mobile-first design. | REQUIRED |
+| P-001 | Home | AA branding, prominent search access, exactly three water-type entry points, with Food separate and Chemistry outside those entry points, mobile-first design. | REQUIRED |
 | P-002 | Fish directory | Parent categories, subcategories, searchable cards, difficulty labels and published profiles. | REQUIRED |
 | P-003 | Shrimp directory | Shrimp types, varieties, identity distinctions and care profiles. | REQUIRED |
 | P-004 | Plants directory | Plant types/subcategories, real licensed imagery, plant profiles and plant care. | REQUIRED |
@@ -85,7 +85,7 @@ Water type pages are not fish-only directories. Each water-type page must expose
 - Marine/Saltwater: include marine fish, shrimp/crustaceans, snails/molluscs, **Corals (Soft, LPS, SPS and other validated groups)**, anemones, macroalgae/marine plants where appropriate and other marine invertebrates. Anemones are not corals and must remain separately classified.
 - Pond/specialist: include relevant organisms only when researched, with pond-specific care distinctions.
 
-The organism directory and water-type pages are cross-linked views of the same canonical records. Do not duplicate species records. Plants and Snails remain two of the five homepage primary selections and must also be discoverable under applicable water types.
+The organism directory and water-type pages are cross-linked views of the same canonical records. Do not duplicate species records. Plants and Snails are catalogue directories discoverable under applicable water types; they are not homepage primary selections.
 
 ## Research and catalogue readiness rule
 
@@ -98,7 +98,7 @@ P-037 remains open until the user's longer original page description is supplied
 
 ## GitHub navigation foundation — current implementation checkpoint
 
-The GitHub app shell now exposes exactly five homepage selections: Fresh Water, Marine Water, Brackish Water, Chemistry and Food. Each water environment opens its relevant organism categories and then subcategories. This is a navigation foundation only; the following remain requirements, not completed content:
+The current homepage requirement is exactly three water-type entry points: Fresh Water, Marine Water and Brackish Water. Food is separate; Chemistry is a separate knowledge/tool area. Each water environment opens its relevant organism categories and then subcategories. This is a navigation foundation only; the following remain requirements, not completed content:
 - Freshwater includes relevant fish, shrimp, crayfish/other crustaceans, snails, aquatic plants and other freshwater invertebrates.
 - Brackish includes only species and plants with evidenced tolerance, including salinity and life-stage caveats.
 - Marine includes fish, crustaceans, molluscs, Soft/LPS/SPS/other corals, separate anemones, marine algae/plants and other invertebrates.
