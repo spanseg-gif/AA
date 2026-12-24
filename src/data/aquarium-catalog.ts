@@ -98,7 +98,7 @@ const speciesRecords: CanonicalCatalogueRecord[] = SOURCE_FISH_PREVIEW_RECORDS.m
     commonName: record.commonName,
     scientificName: record.scientificName,
     aliases: record.formerNames || [],
-    waterTypes: [],
+    waterTypes: record.waterTypes || [],
     summary: record.beginnerNote,
     imageUrl: record.imageUrl,
     imageSourceUrl: record.imageSourceUrl,
