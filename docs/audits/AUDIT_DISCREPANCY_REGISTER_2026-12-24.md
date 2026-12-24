@@ -37,4 +37,4 @@ Searched, with no match for those references or titles: all git history on all b
 
 ## Totals
 
-17 identified: 11 completed and verified (5–12, 14, 15, 17), 1 implemented not yet verified (13), 1 not implemented (16), and 4 blocked (1–4). None is "implemented not yet verified" in this discrepancy register; the separate deep-audit index still records its underlying verification as pending. The audit repair is **not complete**: items 1–4 need the user, and 11–13 and 16 remain open.
+17 identified: 11 completed and verified (5–12, 14, 15, 17), 1 implemented not yet verified (13), 1 not implemented (16), and 4 blocked (1–4). Item 13 is implemented but awaits a successful rerun; item 16 remains not implemented. The audit repair is **not complete**: items 1–4 require the missing source material, item 13 requires a successful rerun, and item 16 requires further item-by-item verification.
