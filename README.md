@@ -50,8 +50,9 @@ A feature is only marked verified when implemented and tested. Documentation, pl
 
 ## Current GitHub build checkpoint
 The first navigation foundation has been started:
-- Five homepage selections: Fish, Shrimp, Plants, Snails and Chemistry.
-- My Aquarium and Fault Finding in global navigation, outside the five primary tiles.
+- Exactly three water-type homepage entry points: Fresh Water, Marine Water and Brackish Water.
+- Food is a separate South African food section; Chemistry is a separate knowledge/tool area, not part of cycling.
+- Marine includes corals. My Aquarium and Fault Finding remain accessible through global navigation.
 - Fish water-type-first navigation; Plants and Snails water-type navigation.
 - Crustaceans directory structure behind the Shrimp entry.
 - Chemistry topic navigation and Marine organism coverage including Soft/LPS/SPS corals and separate anemones.
