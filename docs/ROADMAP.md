@@ -5,13 +5,14 @@ This roadmap governs the GitHub `main` implementation, which is the sole active 
 ## Phase 0 — Requirements and source preservation
 - [x] Archive original Master Change Register v1.20.
 - [x] Establish reconciliation rules between v1.20 and current Master Register v2.0.
-- [x] Begin implementation of the five primary homepage selections.
+- [x] Begin implementation of the homepage navigation; the current user-approved structure is three water-type entry points (24 Dec 2026).
 - [ ] Complete supporting register reconciliation.
 - [ ] Recover exact separately requested page P-037.
 
 ## Phase 1 — App shell and navigation
-- [x] Five homepage primary selections: Fresh Water, Marine Water, Brackish Water, Chemistry and Food.
-- [x] Keep My Aquarium outside the five homepage tiles.
+- [x] Three water-type homepage entry points: Fresh Water, Marine Water and Brackish Water.
+- [x] Keep Food as a separate South African food section and Chemistry as a separate knowledge/tool area.
+- [x] Keep My Aquarium outside the three water-type homepage entry points.
 - [x] Place Beginner Setups conceptually under My Aquarium.
 - [x] Add global Fault Finding entry.
 - [x] Add water-type-first navigation for Fish.
@@ -83,4 +84,4 @@ This roadmap governs the GitHub `main` implementation, which is the sole active 
 
 ## 20 December 2026 — roadmap status correction
 
-The homepage checkpoint now reflects the actual five selections in `src/App.tsx`: Fresh Water, Marine Water, Brackish Water, Chemistry and Food. The former Fish/Shrimp/Plants/Snails/Chemistry checkbox was obsolete and has been replaced. Water-type navigation foundations exist, but full many-to-many classification and evidence-verified organism placement remain incomplete. The public GitHub Pages development preview exists; each new commit still requires its own successful deployment and browser/device acceptance testing.
+The current user-approved homepage requirement is exactly three water-type entry points: Fresh Water, Marine Water and Brackish Water. Food is a separate South African food section; Chemistry is a separate knowledge/tool area and is not part of cycling. Marine includes corals. Water-type navigation foundations exist, but full many-to-many classification and evidence-verified organism placement remain incomplete. The public GitHub Pages development preview exists; each new commit still requires its own successful deployment and browser/device acceptance testing.
