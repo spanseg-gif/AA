@@ -656,7 +656,7 @@ export function buildBase44ImportedRecords(existingRecords: CanonicalLike[]): Ca
     // The canonical Neocaridina davidi record was stored under its scientific
     // display name, hiding the familiar Cherry Shrimp identity in the directory.
     // Keep one species record and expose its established aquarium common name.
-    if (sourceScientific === 'neocaridina davidi') return 'Cherry Neocaridina Shrimp';
+    if (sourceScientific === 'neocaridina davidi') return 'Cherry Shrimp';
     const existing = byName.get(normalise(sourceName));
     const existingScientific = normaliseScientificIdentity(existing?.scientificName);
     if (!existing || !sourceScientific || !existingScientific || sourceScientific === existingScientific) return sourceName;
@@ -743,9 +743,11 @@ export function buildBase44ImportedRecords(existingRecords: CanonicalLike[]): Ca
     const match = findMatch(row);
     if (match) {
       attach(match, row, legacy);
+      if (sci === 'neocaridina davidi') { match.commonName = 'Cherry Shrimp'; match.subcategory = 'Cherry shrimp'; }
       continue;
     }
     const record = makeCanonical(row, legacy, resolveDisplayName(row, legacy));
+    if (sci === 'neocaridina davidi') record.subcategory = 'Cherry shrimp';
     imported.push(record);
     addIndex(record);
   }
