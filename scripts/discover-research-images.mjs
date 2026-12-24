@@ -151,7 +151,7 @@ async function findCommonsCandidate(record) {
   const pages = Object.values(payload.query?.pages || {});
   for (const page of pages) {
     const info = page.imageinfo?.[0];
-    if (!info || !/^image\\/(jpeg|png|webp)$/i.test(info.mime || '')) continue;
+    if (!info || !/^image\/(jpeg|png|webp)$/i.test(info.mime || '')) continue;
     const title = String(page.title || '');
     const metadata = info.extmetadata || {};
     const description = plainText(metadata.ImageDescription?.value);
