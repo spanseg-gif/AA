@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-23T13:52:44.025Z",
-  "sourceCommit": "a63bf0b7957f8130c5eb7bf318451b0fa8da2b8e",
+  "generatedAt": "2026-12-24T12:39:31.025Z",
+  "sourceCommit": "e24da58c6f0f8135f0b992807b64456c1fa11e25",
   "categories": {
     "fish": {
       "label": "Fish",
-      "totalRecords": 1173,
+      "totalRecords": 1180,
       "recordsWithImages": 164,
-      "recordsWithoutImages": 1009,
-      "imageCoveragePercent": 14,
+      "recordsWithoutImages": 1016,
+      "imageCoveragePercent": 13.9,
       "imageStatusCounts": {
         "status_missing": 100,
         "needs_review": 37,
         "cleared": 27,
-        "no_match_found": 7,
+        "no_match_found": 14,
         "no_image_assigned": 1000,
         "rejected_identity": 1,
         "permission_required": 1
@@ -25,6 +25,7 @@
         "alestopetersius-caudalis",
         "amatolacypris-trevelyani",
         "amphilophus-lyonsi",
+        "ancistrus-sp",
         "ancistrus-sp-l519",
         "ancistrus-temminckii",
         "andinoacara-pulcher",
@@ -544,6 +545,7 @@
         "gastrodermus-pygmaeus",
         "gastromyzon-ocellatus",
         "gastromyzon-ornaticauda",
+        "gastromyzon-punctulatus",
         "geophagus-heckelii",
         "geophagus-sveni",
         "geophagus-winemilleri",
@@ -604,6 +606,11 @@
         "pantodon-buchholzi",
         "paracheirodon-innesi",
         "paracyprichromis-nigripinnis",
+        "parosphromenus-filamentosus",
+        "parosphromenus-gunawani",
+        "parosphromenus-linkei",
+        "parosphromenus-ornaticauda",
+        "parosphromenus-parvulus",
         "peckoltia-compta",
         "phenacogrammus-interruptus",
         "placidochromis-phenochilus",
@@ -1526,12 +1533,12 @@
     },
     "shrimp": {
       "label": "Shrimp",
-      "totalRecords": 23,
+      "totalRecords": 22,
       "recordsWithImages": 6,
-      "recordsWithoutImages": 17,
-      "imageCoveragePercent": 26.1,
+      "recordsWithoutImages": 16,
+      "imageCoveragePercent": 27.3,
       "imageStatusCounts": {
-        "no_image_assigned": 16,
+        "no_image_assigned": 15,
         "needs_review": 1,
         "status_missing": 6
       },
@@ -1549,7 +1556,6 @@
         "base44-6b229c3581c5757406cde86b",
         "base44-6b229c3581c5757406cde86c",
         "base44-6b229c3581c5757406cde86d",
-        "base44-6b229f637a3bf58651461bb1",
         "base44-6b267060673c8b5d9a4c5667",
         "base44-6b2673101a449cf3eceea8a1",
         "base44-legacy-6b2179b008a0eddf8c45e27e",
@@ -1692,15 +1698,14 @@
     },
     "otherInvertebrates": {
       "label": "Other invertebrates",
-      "totalRecords": 10,
+      "totalRecords": 9,
       "recordsWithImages": 0,
-      "recordsWithoutImages": 10,
+      "recordsWithoutImages": 9,
       "imageCoveragePercent": 0,
       "imageStatusCounts": {
-        "no_image_assigned": 10
+        "no_image_assigned": 9
       },
       "recordIds": [
-        "base44-6b229f637a3bf58651461bb2",
         "base44-6b229f637a3bf58651461bb3",
         "base44-6b22afe4e64ed8e9a6fdda0b",
         "base44-6b267e153ce3bd277835b40f",
@@ -2347,26 +2352,26 @@
     "trigonostigma-espei"
   ],
   "totals": {
-    "organismRecords": 1593,
+    "organismRecords": 1598,
     "fishPreviewRecords": 7,
-    "researchCandidates": 768,
+    "researchCandidates": 775,
     "repositoryDetailedDraftProfiles": 40,
     "repositoryPublishedProfiles": 0,
     "externalDatabaseProfileRecords": "not queried by this GitHub source inventory",
     "plantRecords": 338,
     "repositoryPlantSourceRecords": 340,
-    "sourceModuleOrganismRecords": 1115,
-    "base44ImportedRecords": 491,
+    "sourceModuleOrganismRecords": 1122,
+    "base44ImportedRecords": 489,
     "imageAssignments": 303,
     "uniqueImageUrls": 301,
-    "recordsWithoutImages": 1290,
+    "recordsWithoutImages": 1295,
     "imageRights": {
       "cleared": 28,
       "needsReview": 58,
       "permissionRequired": 1,
       "notReusable": 0,
       "rejectedIdentity": 1,
-      "noMatchFound": 13,
+      "noMatchFound": 20,
       "assignedButStatusMissing": 107
     }
   }
