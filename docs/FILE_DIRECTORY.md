@@ -14,7 +14,10 @@ AA/
 ├── .gitignore
 ├── .env.example
 ├── docs/
-│   ├── archive/MASTER_CHANGE_REGISTER_v1.20.md\n│   ├── MASTER_REGISTER.md
+│   ├── archive/MASTER_CHANGE_REGISTER_v1.20.md
+│   ├── audits/PR4_TRANSFORMATION_AUDIT_2026-12-19.md
+│   └── audits/AUDIT_DISCREPANCY_REGISTER_2026-12-24.md
+│   ├── MASTER_REGISTER.md
 │   ├── FILE_DIRECTORY.md
 │   ├── ARCHITECTURE.md
 │   ├── DECISIONS.md
@@ -22,11 +25,12 @@ AA/
 │   ├── ACCEPTANCE_TESTS.md
 │   ├── DATA_DICTIONARY.md
 │   ├── BASE44_AUDIT.md
-│   ├── MIGRATION_PLAN.md\n│   ├── IMPLEMENTATION_STATUS.md\n│   ├── RECONCILIATION.md
+│   ├── MIGRATION_PLAN.md
+│   ├── IMPLEMENTATION_STATUS.md
+│   ├── RECONCILIATION.md
 │   ├── RESEARCH_STANDARDS.md
-│   ├── SOUTH_AFRICA.md
-│   ├── MARKETPLACE_PLAN.md
-│   └── decisions/
+│   ├── audits/
+│   └── archive/
 ├── research/
 │   ├── catalogue/fish/                 # index + freshwater, brackish and marine research files
 │   ├── catalogue/{shrimp,crustaceans,snails,plants,corals,anemones}/
@@ -34,7 +38,6 @@ AA/
 │   ├── compatibility/
 │   ├── chemistry/                      # includes SA_PRODUCT_IMAGE_REGISTER.md
 │   ├── food/                           # includes SA_PRODUCT_IMAGE_REGISTER.md
-│   ├── food/
 │   ├── troubleshooting/
 │   ├── health-breeding/
 │   ├── south-africa/
@@ -114,7 +117,13 @@ AA/
 This is the target directory map, not a claim that every folder already exists. Create folders/files as real work begins. Do not create empty placeholder folders or files and count the feature as implemented. Update this guide when the architecture changes, and keep it aligned with the master register.
 
 
-## Current fish and product research files\n\nImplemented in the repository: \`research/catalogue/fish/README.md\`, \`freshwater-preview-research.md\`, \`brackish-research-queue.md\`, and \`marine-research-queue.md\`. The GitHub preview data is in \`src/data/fish-preview.ts\`; it contains seven limited freshwater test profiles only. Product evidence and image registers are in \`research/food/SA_PRODUCT_IMAGE_REGISTER.md\` and \`research/chemistry/SA_PRODUCT_IMAGE_REGISTER.md\`, with test card data in \`src/data/aquarium-products.ts\`.\n\nThe marine and brackish fish files currently document research scope and gaps; they do not represent populated or published species directories. Product images currently link to retailer/manufacturer-hosted assets; image reuse rights must be cleared before production.\n\n## Cross-classification data storage
+## Current fish and product research files
+
+Implemented in the repository: \`research/catalogue/fish/README.md\`, \`freshwater-preview-research.md\`, \`brackish-research-queue.md\`, and \`marine-research-queue.md\`. The GitHub preview data is in \`src/data/fish-preview.ts\`; it contains seven limited freshwater test profiles only. Product evidence and image registers are in \`research/food/SA_PRODUCT_IMAGE_REGISTER.md\` and \`research/chemistry/SA_PRODUCT_IMAGE_REGISTER.md\`, with test card data in \`src/data/aquarium-products.ts\`.
+
+The marine and brackish fish files currently document research scope and gaps; they do not represent populated or published species directories. Product images currently link to retailer/manufacturer-hosted assets; image reuse rights must be cleared before production.
+
+## Cross-classification data storage
 
 Add/maintain a canonical taxonomy and classification register under `research/taxonomy/` (for example `WATER_TYPE_ORGANISM_MATRIX.md`). It must map each canonical organism record to one or more applicable water environments and directory groups. Keep the same record ID across all views; do not duplicate records to make an item appear under Freshwater, Brackish, Marine or Pond.
 
