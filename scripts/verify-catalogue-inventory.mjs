@@ -13,11 +13,11 @@ const files = {
 const failures = [];
 const warnings = [];
 
-// Explicit, evidence-backed exclusions from the aquarium-only catalogue scope.
-// A prior inventory may contain an item that is later correctly excluded; record
-// the decision here so the verifier distinguishes an approved scope correction
-// from accidental loss. Do not add entries without identity and husbandry evidence.
-const approvedCatalogueExclusions = {
+// Explicit, evidence-backed inventory dispositions for records present in an older baseline.
+// This includes genuine aquarium-scope exclusions and legacy source fragments that were
+// merged into an existing canonical organism or retained as unresolved research-only holds.
+// The raw source rows remain preserved; these IDs must not be counted as separate organisms.
+const approvedInventoryRemovals = {
   // Research-only marine snail candidates remain outside the stocking catalogue
   // until species-level aquarium suitability and husbandry are established.
   'za-marine-diloma-tabularis': {
@@ -58,6 +58,22 @@ const approvedCatalogueExclusions = {
     reason: 'Requires a paludarium with extensive exposed land/mudflat, burrows and humid air; it is not suitable for the aquarium-only catalogue.',
     evidence: 'research record source: https://www.seriouslyfish.com/species/periophthalmus-barbarus; previous research notes in catalogue-research.ts',
     decisionDate: '2026-12-23',
+  },
+  'base44-6b229f637a3bf58651461bb1': {
+    category: 'shrimp',
+    commonName: 'Atya Singapore Bamboo Shrimp — legacy source-row alias',
+    scientificName: 'Atyopsis moluccensis (linked to existing canonical candidate)',
+    reason: 'The legacy OCR supplier row is crosswalked to the existing Bamboo Shrimp candidate; it is not a second organism record. Keep the original row in the source export and provenance crosswalk.',
+    evidence: 'docs/BASE44_18_SOURCE_ONLY_RECOVERY.md; src/data/base44-import.ts; src/data/base44-source-export.json',
+    decisionDate: '2026-12-24',
+  },
+  'base44-6b229f637a3bf58651461bb2': {
+    category: 'otherInvertebrates',
+    commonName: 'Blue Dwarf / Mexican Orange and Green Dwarf Crayfish — unresolved legacy source row',
+    scientificName: 'Unresolved; no species-level crosswalk supported',
+    reason: 'The source row combines unresolved trade labels and cannot be counted as one confirmed organism. Retain it in the raw source export and research hold; do not create a speculative species record.',
+    evidence: 'docs/BASE44_18_SOURCE_ONLY_RECOVERY.md; src/data/base44-import.ts; src/data/base44-source-export.json',
+    decisionDate: '2026-12-24',
   },
 };
 const read = p => fs.readFileSync(p, 'utf8');
@@ -318,12 +334,12 @@ if (hasHistory) {
     if (!current) { failures.push('Previously tracked category missing: ' + key); continue; }
     const now = new Set(current.recordIds);
     const removed = (previous.recordIds || []).filter(id => !now.has(id));
-    const approvedRemoved = removed.filter(id => approvedCatalogueExclusions[id]?.category === key);
-    const unapprovedRemoved = removed.filter(id => !approvedCatalogueExclusions[id] || approvedCatalogueExclusions[id].category !== key);
+    const approvedRemoved = removed.filter(id => approvedInventoryRemovals[id]?.category === key);
+    const unapprovedRemoved = removed.filter(id => !approvedInventoryRemovals[id] || approvedInventoryRemovals[id].category !== key);
     const previousImages = new Set(previous.imageRecordIds || []);
     const nowImages = new Set(current.imageRecordIds);
     const lostImages = [...previousImages].filter(id => !nowImages.has(id));
-    if (approvedRemoved.length) warnings.push(key + ': documented aquarium-scope exclusions: ' + approvedRemoved.map(id => id + ' (' + approvedCatalogueExclusions[id].reason + ')').join('; '));
+    if (approvedRemoved.length) warnings.push(key + ': documented aquarium-scope exclusions: ' + approvedRemoved.map(id => id + ' (' + approvedInventoryRemovals[id].reason + ')').join('; '));
     if (unapprovedRemoved.length) failures.push(key + ': records removed without an approved exclusion: ' + unapprovedRemoved.join(', '));
     if (lostImages.some(id => !approvedRemoved.includes(id))) failures.push(key + ': previous image assignments removed: ' + lostImages.filter(id => !approvedRemoved.includes(id)).join(', '));
     const addedRecords = current.recordIds.filter(id => !(previous.recordIds || []).includes(id));
