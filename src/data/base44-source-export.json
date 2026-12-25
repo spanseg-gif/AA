@@ -13859,18 +13859,13 @@
       "scientific_name": "Osteogaster aenea",
       "common_names": [
         "Bronze corydoras",
-        "Bronze cory",
-        "Venezuelan orange corydoras"
+        "Bronze cory"
       ],
       "synonyms": [
         "Corydoras aeneus",
-        "Corydoras aenea",
-        "Corydoras venezuelanus (historical use)"
+        "Corydoras aenea"
       ],
-      "trade_names": [
-        "Venezuela Orange",
-        "Venezuelan Orange"
-      ],
+      "trade_names": [],
       "entry_type": "species",
       "category": "freshwater_fish",
       "subgroup": null,
@@ -13979,7 +13974,7 @@
       ],
       "research_summary": null,
       "catalogue_status": "needs_review",
-      "discovery_source": "Existing AA FishProfile inventory — Venezuelan Orange Corydoras",
+      "discovery_source": "Existing AA FishProfile inventory — Bronze Cory",
       "evidence_notes": null,
       "taxonomy_confidence": "medium",
       "linked_fish_profile_id": "6b2179aedbd7c05c32312ebc",
@@ -58195,10 +58190,7 @@
         "Corydoras aeneus",
         "Callichthys aeneus"
       ],
-      "trade_names": [
-        "Venezuela Orange",
-        "Venezuelan Orange"
-      ],
+      "trade_names": [],
       "lnumbers": [],
       "group_slug": "corydoras",
       "subgroup": null,
