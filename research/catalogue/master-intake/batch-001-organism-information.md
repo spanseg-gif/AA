@@ -277,7 +277,7 @@ These are preliminary research notes, not approved care profiles. Unknown values
 - **Identity:** Current name *Brochis splendens*; *Corydoras splendens* retained as a former combination / supplier label.
 - **Adult size:** Not confirmed
 - **Water temperature:** Not confirmed
-- **Care / food / behaviour / breeding:** Species-specific details still need research; do not copy care values from other green Corydoras.
+- **Care / food / behaviour / breeding:** Species-specific details still need research; do not copy care values from other other Corydoradinae species.
 - **Status:** Preliminary identity; no completed care profile.
 - **Evidence:** [Seriously Fish — Brochis splendens](https://www.seriouslyfish.com/species/brochis-splendens/) · [NCBI Taxonomy](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=245764)
 
@@ -291,7 +291,7 @@ These are preliminary research notes, not approved care profiles. Unknown values
 - **Community suitability:** Not assessed — preliminary identity only.
 - **Suitable tankmates:** Not confirmed.
 - **Incompatible species:** Not confirmed.
-- **Common problems:** Applying care information from other green Corydoras without confirming this species.
+- **Common problems:** Applying care information from other other Corydoradinae species without confirming this species.
 
 ## 14. Sterba's Cory — *Hoplisoma sterbai* (supplier label: *Corydoras sterbai*)
 - **Water type:** Freshwater
