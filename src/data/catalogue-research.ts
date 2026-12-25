@@ -1153,6 +1153,35 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
     status: 'Research candidate — not verified for stocking advice'
   },
   {
+    id: 'mexican-blue-dwarf-crayfish-user-photo',
+    commonName: 'Mexican Blue Dwarf Crayfish',
+    scientificName: 'Unresolved — aquarium trade identity',
+    category: 'Crustaceans',
+    subcategory: 'Crayfish',
+    waterTypes: ['Freshwater'],
+    aliases: ['Mexican Blue Crayfish', 'Blue Dwarf Crayfish'],
+    summary: 'A dwarf freshwater crayfish identified by the photographer as a Mexican Blue Dwarf Crayfish. The exact scientific identity has not yet been independently established.',
+    caution: 'The user confirms this is a dwarf crayfish. Do not assign Cambarellus patzcuarensis, another Cambarellus species, or a larger blue crayfish species without specimen-level evidence.',
+    sourceUrl: 'User-supplied photograph',
+    references: [],
+    researchNotes: [
+      'Original photograph supplied by the photographer and used with permission.',
+      'The photographer confirms this is a dwarf crayfish; retain “dwarf” in the common name.',
+      'The earlier image assignment to Gardenia Blue Shrimp was incorrect. Keep this crayfish record and the Gardenia Blue Shrimp record completely separate.',
+      'Scientific identity and South African import, possession and invasive-species status remain to be verified before species-specific stocking advice.'
+    ],
+    reviewedOn: '2026-12-25',
+    batch: 54,
+    imageSourceUrl: 'User-supplied photograph',
+    imageCredit: 'User-supplied photograph',
+    imageLicense: 'Photographer permission granted',
+    imageStatus: 'needs_review',
+    imageIdentityStatus: 'confirmed_by_user',
+    imageIdentityConfirmedAt: '2026-12-25',
+    imageNotes: 'User-uploaded photograph identified by the photographer as a Mexican Blue Dwarf Crayfish. Image binary still needs to be added to the public repository before it can display in the live app.',
+    status: 'Research candidate — not verified for stocking advice'
+  },
+  {
     id: 'gardenia-blue-shrimp-user-photo',
     commonName: 'Gardenia Blue Shrimp',
     scientificName: 'Unresolved — aquarium trade identity',
