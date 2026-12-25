@@ -127,7 +127,7 @@ function CandidateSpeciesPhoto({ candidate }: { candidate: (typeof CATALOGUE_RES
   const reviewCandidate = candidate.imageStatus === 'needs_review' && hasImageDetails && licenceRecorded;
   const aiGeneratedPending = candidate.imageStatus === 'generated_ai_pending_visual_review' && Boolean(candidate.imageUrl);
   const showImage = cleared || reviewCandidate || aiGeneratedPending;
-  const hasHttpSource = /^https?:\\/\\//i.test(candidate.imageSourceUrl || '');
+  const hasHttpSource = (candidate.imageSourceUrl || '').startsWith('http://') || (candidate.imageSourceUrl || '').startsWith('https://');
 
   return (
     <div className="candidate-research-photo" id={'species-photo-' + candidate.id}>
