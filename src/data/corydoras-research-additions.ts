@@ -202,55 +202,6 @@ export const CORYDORAS_RESEARCH_ADDITIONS: CatalogueResearchCandidate[] = [
     }
   },
   {
-    id: 'hoplisoma-simile',
-    commonName: 'Smudge Spot Cory',
-    scientificName: 'Hoplisoma simile',
-    category: 'Fish',
-    subcategory: 'Corydoras',
-    waterTypes: ['Freshwater'],
-    aliases: ['Corydoras similis', 'Similis Cory'],
-    summary: 'Armoured catfish from the Rio Madeira basin in Brazil, identified by a bluish smudge-like marking at the caudal peduncle. It is easily confused with several similar corydoradine species.',
-    caution: 'Use the current combination Hoplisoma simile, not the older Corydoras similis. Do not confuse it with Gastrodermus guapore or Hoplisoma caudimaculatum; compare the tail-base marking carefully.',
-    sourceUrl: 'https://www.seriouslyfish.com/group/armoured-catfishes',
-    references: ['https://www.seriouslyfish.com/group/armoured-catfishes', 'https://commons.wikimedia.org/wiki/File:Corydoras_similis.jpg'],
-    researchNotes: [
-      'Accepted current name: Hoplisoma simile; former combination: Corydoras similis.',
-      'Known from the Rio Madeira basin in Brazil.',
-      'Seriously Fish: up to 60 mm standard length; base 45 × 30 cm; 21–27 °C; pH 5.6–7.0.',
-      'Bluish smudge-like caudal-peduncle marking helps distinguish it from similar taxa; H. caudimaculatum has a darker, more sharply defined blotch.',
-      'Peaceful, social bottom-dweller; maintain a group and provide fine sand or clean rounded substrate.',
-      'Omnivorous Corydoradinae forager; use sinking foods with varied small frozen/live foods.',
-      'Species-specific breeding details should be confirmed before adding exact spawning or incubation values.',
-      'Image: Sergen Tuncer, CC BY 3.0, Wikimedia Commons file Corydoras similis.jpg.'
-    ],
-    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Corydoras_similis.jpg?width=900',
-    imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Corydoras_similis.jpg',
-    imageCredit: 'Sergen Tuncer',
-    imageLicense: 'CC BY 3.0',
-    imageStatus: 'needs_review',
-    imageNotes: 'Exact-species Commons file identifies Corydoras similis and records CC BY 3.0. Visual review remains pending.',
-    reviewedOn: '2026-12-25',
-    batch: 54,
-    status: 'Research candidate — not verified for stocking advice',
-    profile: {
-      identification: 'Armoured catfish with a bluish, diffuse smudge-like mark at the caudal peduncle. Similar-looking species require close pattern comparison.',
-      origin: 'Rio Madeira basin, Brazil.',
-      habitat: 'Freshwater tributaries and river habitats in the Rio Madeira drainage; exact microhabitat details were not captured in the sources reviewed.',
-      aquariumRequirements: 'Reference base 45 × 30 cm. Keep 21–27 °C and pH 5.6–7.0. Provide fine sand, shelter, clean substrate and good oxygenation.',
-      suitableTankmates: 'Peaceful small-to-medium South American fish with compatible water parameters.',
-      incompatibleSpecies: 'Large predators, aggressive bottom-dwellers and species that compete strongly for food.',
-      commonProblems: 'Misidentification with H. caudimaculatum, Gastrodermus guapore and other smudge-marked species; dirty substrate and inadequate group size.',
-      communitySuitability: { verdict: 'Yes', reason: 'Generally peaceful when maintained in a group with compatible tankmates and adequate bottom space.' },
-      reproduction: {
-        breedingConditions: 'A reliable species-specific breeding protocol was not confirmed in the sources checked.',
-        eggsOrYoung: 'Egg and fry details remain unverified for this profile.',
-        parentalCare: 'Unknown from the sources checked.'
-      },
-      southAfricaStatus: 'South African import, possession and invasive-species status has not been checked for this profile.',
-      researchStatus: 'Identification and basic care draft populated from specialist group data; reproduction and South African legal review remain outstanding.'
-    }
-  },
-  {
     id: 'brochis-arcuata',
     commonName: 'Skunk Cory',
     scientificName: 'Brochis arcuata',
