@@ -24,6 +24,8 @@ export type CatalogueResearchCandidate = {
   imageCredit?: string;
   imageLicense?: string;
   imageStatus?: 'cleared' | 'needs_review' | 'permission_required' | 'not_reusable' | 'no_match_found' | 'rejected_identity';
+  imageIdentityStatus?: 'confirmed_by_user';
+  imageIdentityConfirmedAt?: string;
   imageReviewedAt?: string;
   imageNotes?: string;
   waterTypeReviewBatch?: 54 | 55 | 56;
