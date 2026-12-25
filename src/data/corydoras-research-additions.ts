@@ -325,4 +325,49 @@ export const CORYDORAS_RESEARCH_ADDITIONS: CatalogueResearchCandidate[] = [
     imageNotes: 'No species-confirmed and reuse-cleared image located in this pass; do not substitute generic Bronze Cory or Orange Laser images.',
     status: 'Research candidate — not verified for stocking advice'
   }
+  {
+    id: 'osteogaster-cw023',
+    commonName: 'Orange Stripe Cory (CW023)',
+    scientificName: 'Osteogaster sp. CW023',
+    category: 'Fish',
+    subcategory: 'Corydoras',
+    waterTypes: ['Freshwater'],
+    aliases: ['Orange Laser Cory', 'Orange Stripe Corydoras', 'Corydoras sp. CW023', 'CW023'],
+    summary: 'Orange Stripe Cory (CW023), an undescribed Osteogaster from Peru. It is a distinct numbered trade/research form and must not be confused with Gold Laser Cory (CW010) or the South African Orange Venezuela trade label.',
+    caution: 'CW023 is not a formally described species. Specialist sources disagree on its relationship to other Osteogaster forms; retain CW023 as the identifier and do not assign a species binomial.',
+    sourceUrl: 'https://www.scotcat.com/callichthyidae/osteogaster_sp_cw023.htm',
+    references: ['https://www.scotcat.com/callichthyidae/osteogaster_sp_cw023.htm', 'https://catfishstudygroup.org/pdf/journal/2017_2.pdf#page=24', 'https://www.fishkeeper.co.uk/fish/freshwater/catfish/orange-cory'],
+    researchNotes: [
+      'CW023 is commonly called Orange Stripe Cory; some aquarium sources use Orange Laser Cory or Red Laser Cory.',
+      'Current genus placement is Osteogaster; CW023 remains undescribed and should not be assigned a formal species name.',
+      'ScotCat records Peru as its origin, male size about 5.5 cm and female size about 6 cm, temperature 22–26 °C and pH 6.0–7.2.',
+      'Specialist sources consider CW023 potentially close to O. aenea or O. melanotaenia; its exact relationships remain unresolved.',
+      'Keep CW023 separate from Gold Laser Cory CW010. CW010 and CW023 have different shoulder-stripe patterns and are distinct hobby identifiers.',
+      'Peaceful group-dwelling fish; use soft sand, clean water, sinking foods and small-to-medium peaceful tankmates.',
+      'Breeding information is incomplete; do not copy a confirmed species breeding protocol from O. aenea.',
+      'No photograph is assigned because the specialist photos located were not verified as reusable under a licence for this catalogue.'
+    ],
+    reviewedOn: '2026-12-25',
+    batch: 54,
+    imageStatus: 'no_match_found',
+    imageNotes: 'Species-specific photos located on specialist sources, but no reuse licence verified. Keep image blank rather than using a mismatched CW010 or Bronze Cory image.',
+    status: 'Research candidate — not verified for stocking advice',
+    profile: {
+      identification: 'Undescribed Osteogaster form identified by CW023. The orange stripe is typically shorter and differently placed than the stripe of CW010; verify with specialist reference images and locality.',
+      origin: 'Peru, South America.',
+      habitat: 'Species-specific field habitat details remain limited because CW023 has not been formally described.',
+      aquariumRequirements: 'ScotCat reports 22–26 °C and pH 6.0–7.2, with adult sizes around 5.5 cm for males and 6 cm for females. Use fine sand, clean well-oxygenated water and adequate floor space for a group. A reliable hardness range and minimum footprint were not confirmed.',
+      suitableTankmates: 'Small-to-medium peaceful tetras, rasboras and danios with compatible water requirements; a species-focused aquarium is also appropriate.',
+      incompatibleSpecies: 'Large predators, aggressive bottom-dwellers and fish that compete strongly for sinking foods.',
+      commonProblems: 'Confusion with CW010 Gold Laser, CW009 Green Laser and trade-labelled Orange Venezuela fish; insufficient group size and poor substrate hygiene.',
+      communitySuitability: { verdict: 'Conditional', reason: 'Reported as peaceful, but its exact identity and full husbandry profile remain provisional.' },
+      reproduction: {
+        breedingConditions: 'A species-specific captive breeding protocol was not established in the sources reviewed.',
+        eggsOrYoung: 'Egg and fry details remain unverified.',
+        parentalCare: 'Unknown from the sources reviewed.'
+      },
+      southAfricaStatus: 'South African import, possession and invasive-species status has not been checked for this profile.',
+      researchStatus: 'Provisional CW-number record populated from ScotCat and specialist catfish-group research. Full taxonomy, hardness, tank footprint, reproduction, legal review and image rights remain outstanding.'
+    }
+  },
 ];
