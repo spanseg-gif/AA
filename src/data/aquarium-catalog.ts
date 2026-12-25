@@ -85,9 +85,16 @@ const chemistrySubcategoryById: Record<string, { label: string; id: string; pare
 };
 
 const speciesRecords: CanonicalCatalogueRecord[] = SOURCE_FISH_PREVIEW_RECORDS.map(record => {
-  const placement = resolveOrganismPath('Fish', record.subcategory || record.group);
+  const placement = resolveOrganismPath('Fish', resolvedRecord.subcategory || resolvedRecord.group);
+  // A matching research-candidate record can carry a confirmed user-supplied
+  // photograph even when the detailed preview record predates that image.
+  // Preserve an image already assigned directly to the preview resolvedRecord.
+  const researchMatch = SOURCE_RESEARCH_CANDIDATES.find(candidate => candidate.id === record.id);
+  const resolvedRecord = record.imageUrl || !researchMatch?.imageUrl
+    ? record
+    : { ...record, ...researchMatch };
   return {
-    id: record.id,
+    id: resolvedRecord.id,
     kind: 'species',
     domain: 'Organisms',
     categoryId: placement.categoryId,
@@ -96,16 +103,16 @@ const speciesRecords: CanonicalCatalogueRecord[] = SOURCE_FISH_PREVIEW_RECORDS.m
     mainCategory: 'Fish',
     subcategory: placement.subcategory,
     subcategoryId: placement.subcategoryId,
-    commonName: record.commonName,
-    scientificName: record.scientificName,
-    aliases: record.formerNames || [],
-    waterTypes: record.waterTypes || [],
-    summary: record.beginnerNote,
-    imageUrl: record.imageUrl,
-    imageSourceUrl: record.imageSourceUrl,
-    imageCredit: record.imageCredit,
-    imageLicense: record.imageLicense,
-    evidenceUrl: record.evidenceUrl,
+    commonName: resolvedRecord.commonName,
+    scientificName: resolvedRecord.scientificName,
+    aliases: resolvedRecord.formerNames || [],
+    waterTypes: resolvedRecord.waterTypes || [],
+    summary: resolvedRecord.beginnerNote,
+    imageUrl: resolvedRecord.imageUrl,
+    imageSourceUrl: resolvedRecord.imageSourceUrl,
+    imageCredit: resolvedRecord.imageCredit,
+    imageLicense: resolvedRecord.imageLicense,
+    evidenceUrl: resolvedRecord.evidenceUrl,
     status: 'research-preview',
     sourceRecord: record,
   };
