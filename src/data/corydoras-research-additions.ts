@@ -298,7 +298,6 @@ export const CORYDORAS_RESEARCH_ADDITIONS: CatalogueResearchCandidate[] = [
     imageNotes: 'No specimen-confirmed, reuse-cleared image found for the generic Orange Laser trade name. Do not substitute CW010, CW023, Bronze or Orange Venezuela photos.',
     status: 'Research candidate — not verified for stocking advice'
   },
-,
 
   {
     id: 'hoplisoma-paleatum',
