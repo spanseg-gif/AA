@@ -104,55 +104,6 @@ export const CORYDORAS_RESEARCH_ADDITIONS: CatalogueResearchCandidate[] = [
     }
   },
   {
-    id: 'hoplisoma-paleatum',
-    commonName: 'Peppered Cory',
-    scientificName: 'Hoplisoma paleatum',
-    category: 'Fish',
-    subcategory: 'Corydoras',
-    waterTypes: ['Freshwater'],
-    aliases: ['Corydoras paleatus', 'Peppered Corydoras'],
-    summary: 'Peppered Cory, an armoured catfish native to southern Brazil, Uruguay, Paraguay and Argentina. It occurs in rivers, tributaries and still waters including pools and small lakes.',
-    caution: 'A relatively larger Cory: Seriously Fish reports up to 70 mm standard length and a 61 × 38 cm aquarium base. Its cooler-to-moderate temperature range should not be replaced with generic warm-water Cory advice.',
-    sourceUrl: 'https://www.seriouslyfish.com/species/hoplisoma-paleatum',
-    references: ['https://www.seriouslyfish.com/species/hoplisoma-paleatum', 'https://www.fishbase.org/summary/10926', 'https://commons.wikimedia.org/wiki/Category:Hoplisoma_paleatum'],
-    researchNotes: [
-      'Accepted current name: Hoplisoma paleatum; former combination: Corydoras paleatus.',
-      'Native to southern Brazil, Uruguay, Paraguay and Argentina; found in rivers, tributaries, pools and small lakes.',
-      'Seriously Fish: up to 70 mm standard length; base 61 × 38 cm; 22–26 °C; pH 6.0–7.0; hardness 0–12 dGH.',
-      'Peaceful, social bottom-dweller; maintain a group and provide fine sand or clean rounded gravel, cover and excellent substrate hygiene.',
-      'Omnivorous; use sinking foods and varied frozen/live foods. Do not rely on leftover food.',
-      'Egg-layer; females attach eggs to glass, leaves or other surfaces. Adults should be removed or eggs protected; precise fry protocol requires further review.',
-      'Most trade fish are captive-bred; wild specimens may show stronger colour.',
-      'Image candidate: Mattia Nocciola, CC BY-SA 4.0, Wikimedia Commons file Hoplisoma paleatum Natural History Museum University of Pisa.jpg; visual review pending.'
-    ],
-    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Hoplisoma_paleatum_Natural_History_Museum_University_of_Pisa.jpg?width=900',
-    imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Hoplisoma_paleatum_Natural_History_Museum_University_of_Pisa.jpg',
-    imageCredit: 'Mattia Nocciola',
-    imageLicense: 'CC BY-SA 4.0',
-    imageStatus: 'needs_review',
-    imageNotes: 'Exact-species Commons file is listed in the Hoplisoma paleatum category; CC BY-SA 4.0 attribution is recorded in the photo-credit source. Verify the individual file page before clearing.',
-    reviewedOn: '2026-12-25',
-    batch: 54,
-    status: 'Research candidate — not verified for stocking advice',
-    profile: {
-      identification: 'Mottled grey-brown armoured catfish with pepper-like dark markings; wild fish may be more vividly patterned than captive-bred stock.',
-      origin: 'Southern Brazil, Uruguay, Paraguay and Argentina.',
-      habitat: 'Rivers, tributaries and standing waters, including pools and small lakes.',
-      aquariumRequirements: 'Reference base 61 × 38 cm. Keep 22–26 °C, pH 6.0–7.0 and 0–12 dGH. Provide fine sand, cover and clean, well-oxygenated water.',
-      suitableTankmates: 'Peaceful temperate-to-tropical community fish with overlapping water needs and no risk of predation.',
-      incompatibleSpecies: 'Large predators, aggressive bottom-dwellers and fish requiring persistently hot water.',
-      commonProblems: 'Barbel infections and damage from dirty or sharp substrate; chronic overheating and poor water quality.',
-      communitySuitability: { verdict: 'Yes', reason: 'Peaceful when kept in a group with compatible water conditions and sufficient floor space.' },
-      reproduction: {
-        breedingConditions: 'Condition a group with varied foods; clean water and a substantial cooler water change are commonly used Corydoradinae breeding cues, but exact species-specific triggers need verification.',
-        eggsOrYoung: 'Eggs are attached to glass or plant leaves; incubation is reported at about three days in specialist aquarium guidance.',
-        parentalCare: 'No parental care; remove adults or protect eggs after spawning.'
-      },
-      southAfricaStatus: 'South African import, possession and invasive-species status has not been checked for this profile.',
-      researchStatus: 'Profile populated from Seriously Fish and FishBase; species-specific breeding details and image file licence check remain outstanding.'
-    }
-  },
-  {
     id: 'gastrodermus-hastatus',
     commonName: 'Tail-spot Pygmy Cory',
     scientificName: 'Gastrodermus hastatus',

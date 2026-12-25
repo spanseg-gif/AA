@@ -1121,4 +1121,30 @@ export const CATALOGUE_DETAILED_PROFILES: Record<string, CatalogueDetailedProfil
       "researchStatus": "Incremental detailed draft. Seriously Fish and FishBase support range, habitat, care and breeding. Size values differ by measurement: FishBase 12.3 cm TL versus Seriously Fish 9.5 cm SL. Commons image is rights-cleared under CC0 1.0."
     }
   },
+  'hoplisoma-paleatum': {
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Hoplisoma_paleatum_Natural_History_Museum_University_of_Pisa.jpg?width=900',
+    imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Hoplisoma_paleatum_Natural_History_Museum_University_of_Pisa.jpg',
+    imageCredit: 'Mattia Nocciola',
+    imageLicense: 'CC BY-SA 4.0',
+    imageStatus: 'needs_review',
+    imageNotes: 'Exact-species Commons file is listed in the Hoplisoma paleatum category. CC BY-SA 4.0 attribution is recorded in the supporting photo-credit reference; individual file-page licence and visual suitability still require final verification.',
+    profile: {
+      identification: 'Mottled grey-brown armoured catfish with pepper-like dark markings; wild specimens may show stronger patterning than many captive-bred fish.',
+      origin: 'Southern Brazil, Uruguay, Paraguay and Argentina.',
+      habitat: 'Rivers, tributaries and standing waters including pools and small lakes.',
+      aquariumRequirements: 'Reference base 61 × 38 cm. Keep 22–26 °C, pH 6.0–7.0 and 0–12 dGH. Provide fine sand, cover and clean, well-oxygenated water.',
+      suitableTankmates: 'Peaceful fish with overlapping water requirements and no risk of predation; allow sufficient bottom space for the Cory group.',
+      incompatibleSpecies: 'Large predators, aggressive bottom-dwellers and fish requiring persistently hot water.',
+      commonProblems: 'Barbel damage or infection from dirty substrate, sharp gravel, poor water quality and chronic overheating.',
+      communitySuitability: { verdict: 'Yes', reason: 'Peaceful and suitable for a compatible community when kept in a group with sufficient floor area and stable water.' },
+      reproduction: {
+        breedingConditions: 'Condition a group with varied foods; specialist Cory breeding accounts describe cooler, well-oxygenated water changes as common triggers, but exact species-specific cues need further verification.',
+        eggsOrYoung: 'Eggs are attached to glass or plant leaves; specialist aquarium guidance reports hatching in roughly three days.',
+        parentalCare: 'No parental care; remove adults or protect eggs after spawning.'
+      },
+      southAfricaStatus: 'South African import, possession and invasive-species status has not been checked for this profile.',
+      researchStatus: 'Profile enriched from Seriously Fish and FishBase. Breeding specifics, South African legal review and final image-rights check remain outstanding.'
+    }
+  },
+
 };
