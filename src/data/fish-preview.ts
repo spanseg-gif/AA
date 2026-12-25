@@ -8,6 +8,7 @@ export type FishPreviewRecord = {
   imageSourceUrl: string;
   imageCredit: string;
   imageLicense: string;
+  imageStatus?: string;
   imageNote?: string;
   group: string;
   subcategory: string;
