@@ -19,7 +19,7 @@
 | 10 | *Clea helena* | Existing *Anentome helena* reused | Assassin Snail; current accepted name *Anentome helena*. Supplier combination *Clea helena* added as searchable synonym. |
 | 11 | *Corydoras aeneus* | Existing *Osteogaster aenea* reused | Bronze Cory; 2024 Corydoradinae revision transferred it from *Corydoras* to *Osteogaster*. Supplier name retained as alias. |
 | 12 | *Corydoras sp* | **Flagged — not added** | Genus-only label; no C/CW number or species-level identity. |
-| 13 | *Corydoras splendens* | Retained as Emerald Cory — *Brochis splendens* | Corrected the common name and post-2024 genus assignment; this is the Emerald Cory, not a separate Green Corydoras listing. |
+| 13 | *Corydoras splendens* | Retained as Emerald Cory — *Brochis splendens* | Corrected the common name and post-2024 genus assignment; this is the Emerald Cory, not a separate Emerald Cory listing. |
 | 14 | *Corydoras sterbai* | Existing *Hoplisoma sterbai* reused | Sterba's Cory; 2024 genus change recorded and supplier combination retained as alias. |
 | 15 | *Danio erythromicron* | Added | Created Emerald Dwarf Danio candidate; small, shy Inle Lake species needing a group and small foods. |
 | 16 | *Danio margaritatus* | Existing candidate reused | Celestial Pearl Danio; no duplicate created. |
@@ -31,7 +31,7 @@
 ## Batch result
 
 - 20 source labels reviewed.
-- 9 new canonical CatalogueEntry candidates created: *Apteronotus albifrons*, *Astronotus ocellatus*, *Aulonocara baenschi*, *Aulonocara stuartgranti*, *Carassius auratus*, *Hoplisoma splendens*, *Danio erythromicron*, *Devario aequipinnatus* and *Faunus ater*.
+- 9 new canonical CatalogueEntry candidates created: *Apteronotus albifrons*, *Astronotus ocellatus*, *Aulonocara baenschi*, *Aulonocara stuartgranti*, *Carassius auratus*, *Brochis splendens*, *Danio erythromicron*, *Devario aequipinnatus* and *Faunus ater*.
 - 7 existing canonical records reused/enriched: *Atyopsis moluccensis*, *Betta splendens*, *Anentome helena*, *Osteogaster aenea*, *Hoplisoma sterbai*, *Danio margaritatus* and *Geophagus pyrocephalus*.
 - 4 labels held out: genus-only *Aulonocara sp* and *Corydoras sp*, taxonomically unresolved *Botia lohachata* trade label, and Critically Endangered *Epalzeorhynchos bicolor*.
 - Supplier synonyms and 2024 Corydoradinae genus updates were linked; no duplicate canonical species records retained.
