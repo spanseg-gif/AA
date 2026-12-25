@@ -324,7 +324,7 @@ export const CORYDORAS_RESEARCH_ADDITIONS: CatalogueResearchCandidate[] = [
     imageStatus: 'no_match_found',
     imageNotes: 'No species-confirmed and reuse-cleared image located in this pass; do not substitute generic Bronze Cory or Orange Laser images.',
     status: 'Research candidate — not verified for stocking advice'
-  }
+  },
   {
     id: 'osteogaster-cw023',
     commonName: 'Orange Stripe Cory (CW023)',
