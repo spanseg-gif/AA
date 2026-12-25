@@ -202,32 +202,6 @@ export const CORYDORAS_RESEARCH_ADDITIONS: CatalogueResearchCandidate[] = [
     }
   },
   {
-    id: 'osteogaster-orange-venezuela-trade',
-    commonName: 'Orange Venezuela Cory',
-    scientificName: 'Osteogaster sp. (Orange Venezuela trade form; identity unresolved)',
-    category: 'Fish',
-    subcategory: 'Corydoras & Aspidoras',
-    waterTypes: ['Freshwater'],
-    aliases: ['Orange Venezuela Corydoras', 'Venezuelan Orange Cory'],
-    summary: 'Orange Venezuela is a South African aquarium-trade name used for a distinctive orange-toned Corydoradinae form. It is kept separate as a provisional trade-form record while its exact taxonomic identity is unresolved.',
-    caution: 'Do not automatically assign Osteogaster venezuelanus or merge it into confirmed Osteogaster aenea. The Orange Laser Cory trade name is a different label and must not be treated as the same fish.',
-    sourceUrl: 'https://www.glassandgill.co.za/pages/corydoras',
-    references: ['https://www.glassandgill.co.za/pages/corydoras', 'https://www.fishkeeper.co.uk/fish/freshwater/catfish/orange-cory'],
-    researchNotes: [
-      'South African trade evidence: Glass and Gill lists Orange Venezuela Corydoras as a separate trade name.',
-      'Taxonomic caution: specialist sources treat Corydoras venezuelanus as a synonym of Osteogaster aenea, while some aquarium-trade sources continue to market orange Venezuelan forms separately.',
-      'A trade label does not establish a separate species. Do not publish a confirmed binomial until specimen identity, locality and diagnostic characters are supported.',
-      'Do not merge with Orange Laser Cory (CW023); the shared word Orange is not evidence of identity.',
-      'Species-specific size, temperature, pH, hardness, diet, group size and breeding data remain unresolved; do not copy a complete O. aenea profile unless the fish is confirmed as that species.',
-      'No photograph is assigned until a correctly identified Orange Venezuela specimen and a reusable image source are verified.'
-    ],
-    reviewedOn: '2026-12-25',
-    batch: 54,
-    imageStatus: 'no_match_found',
-    imageNotes: 'No species-confirmed and reuse-cleared image located in this pass; do not substitute generic Bronze Cory or Orange Laser images.',
-    status: 'Research candidate — not verified for stocking advice'
-  },
-  {
     id: 'osteogaster-cw023',
     commonName: 'Orange Stripe Cory (CW023)',
     scientificName: 'Osteogaster sp. CW023',
