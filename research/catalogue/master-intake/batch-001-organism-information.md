@@ -272,14 +272,14 @@ These are preliminary research notes, not approved care profiles. Unknown values
 - **Incompatible species:** Not confirmed.
 - **Common problems:** Misidentification and applying another Corydoradinae species' care data.
 
-## 13. Green Corydoras — *Hoplisoma splendens* (supplier label: *Corydoras splendens*)
+## 13. Emerald Cory — *Brochis splendens* (supplier label: *Corydoras splendens*)
 - **Water type:** Freshwater
-- **Identity:** Current working name *Hoplisoma splendens*; supplier name retained as an alias.
+- **Identity:** Current name *Brochis splendens*; *Corydoras splendens* retained as a former combination / supplier label.
 - **Adult size:** Not confirmed
 - **Water temperature:** Not confirmed
 - **Care / food / behaviour / breeding:** Species-specific details still need research; do not copy care values from other green Corydoras.
 - **Status:** Preliminary identity; no completed care profile.
-- **Evidence:** [Corydoras World taxonomy context](https://www.corydorasworld.com/lineages/osteogaster)
+- **Evidence:** [Seriously Fish — Brochis splendens](https://www.seriouslyfish.com/species/brochis-splendens/) · [NCBI Taxonomy](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=245764)
 
 ### Reproduction
 - **Breeding conditions:** Not confirmed for this species.

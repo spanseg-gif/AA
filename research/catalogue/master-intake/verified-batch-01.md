@@ -19,7 +19,7 @@
 | 10 | *Clea helena* | Existing *Anentome helena* reused | Assassin Snail; current accepted name *Anentome helena*. Supplier combination *Clea helena* added as searchable synonym. |
 | 11 | *Corydoras aeneus* | Existing *Osteogaster aenea* reused | Bronze Cory; 2024 Corydoradinae revision transferred it from *Corydoras* to *Osteogaster*. Supplier name retained as alias. |
 | 12 | *Corydoras sp* | **Flagged — not added** | Genus-only label; no C/CW number or species-level identity. |
-| 13 | *Corydoras splendens* | Added as *Hoplisoma splendens* | Created Green Corydoras candidate using the post-2024 genus combination. |
+| 13 | *Corydoras splendens* | Retained as Emerald Cory — *Brochis splendens* | Corrected the common name and post-2024 genus assignment; this is the Emerald Cory, not a separate Green Corydoras listing. |
 | 14 | *Corydoras sterbai* | Existing *Hoplisoma sterbai* reused | Sterba's Cory; 2024 genus change recorded and supplier combination retained as alias. |
 | 15 | *Danio erythromicron* | Added | Created Emerald Dwarf Danio candidate; small, shy Inle Lake species needing a group and small foods. |
 | 16 | *Danio margaritatus* | Existing candidate reused | Celestial Pearl Danio; no duplicate created. |
