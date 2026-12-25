@@ -85,3 +85,20 @@ Three Commons photo assignments were added for these existing records:
 Total assigned/updated photos in this Cory update: eight. All remain marked needs_review until rendered image identity and exact licence are checked. No new image was assigned to Orange Venezuela or CW023.
 
 Latest profile commit 0166138a785abcb67a5f6ed8e4d23aa1a66a6855 passed GitHub Actions run #51733876768: build, Pages deployment and automated published-app verification all succeeded.
+
+
+## 25 December 2026 — Orange Laser identity separation
+
+The generic Orange Laser Cory name is now represented as a separate unresolved trade-name candidate because the supplied Spruce Pets article notes that the trade lineage can vary. It has no assigned species binomial, species-specific husbandry values or photograph. It must not be conflated with:
+- Orange Venezuela Cory (separate South African trade-form candidate, identity unresolved);
+- Gold Laser Cory CW010 (existing numbered candidate);
+- Orange Stripe Cory CW023 (separate numbered provisional form).
+
+The CW023 record no longer uses Orange Laser as a direct search alias. Its research notes preserve the fact that some sources apply the name inconsistently.
+
+The updated taxonomy/distribution notes use current references:
+- Eschmeyer's Catalog of Fishes: Brochis arcuata and Brochis splendens.
+- Eschmeyer's Catalog of Fishes / Seriously Fish: Gastrodermus hastatus.
+- Dias et al. (2024) Corydoradinae phylogenomic revision.
+
+Latest data commit 31710fed265442669ef9a9132585e254555c3b6d passed GitHub Actions run #51734285955: build, Pages deployment and automated published-app verification.

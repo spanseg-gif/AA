@@ -202,3 +202,15 @@ The verifier failed because the two source-row dispositions were not in its appr
 - Image inventory for the Cory update now includes 8 assigned/updated Commons photos: Emerald, Panda, Peppered, Tail-spot Pygmy, Skunk, Julii, Bandit and Similis. All eight remain needs_review pending visual confirmation in the rendered app and individual file-page rights checks.
 - Orange Venezuela and Orange Stripe CW023 remain intentionally image-less until a correctly identified, reusable image is available. Bronze's existing AI image remains pending visual identity review.
 - Status: **Completed & verified** for source build, deployment and automated live-app smoke verification. **Implemented not yet verified** for the image visual-review inventory and full record-by-record profile completeness. Do not mark image verification complete yet.
+
+
+## 25 December 2026 — Orange Laser distinction and latest deployment
+
+- Latest Cory data commit: 31710fed265442669ef9a9132585e254555c3b6d.
+- GitHub Actions run #51734285955 passed all three stages: TypeScript build, GitHub Pages deployment and automated published-application verification.
+- The source model now contains 24 Corydoradinae-group entries: 1 Bronze Cory preview species record plus 23 research-candidate records. Candidate status remains explicit; this is not a count of 24 completed care profiles.
+- Added a separate unresolved Orange Laser Cory trade-name candidate because the supplied Spruce Pets article uses Orange Laser as a variable trade label. It is not treated as Orange Venezuela, Gold Laser CW010 or Orange Stripe CW023.
+- Orange Stripe CW023 remains its own numbered provisional form; CW023 may be called Orange Laser in some trade sources, but the generic label is inconsistent and is not used as a direct alias.
+- Updated distributions for Brochis splendens, Brochis arcuata and Gastrodermus hastatus against current specialist/taxonomic references.
+- Image assignments remain 8 for this pass (Emerald, Panda, Peppered, Tail-spot Pygmy, Skunk, Julii, Bandit and Similis), all marked needs_review. Orange Venezuela, Orange Laser trade name and CW023 remain intentionally image-less until identity and reuse rights are established.
+- Status: **Completed & verified** for source build, deployment and automated live-app smoke verification. **Implemented not yet verified** for rendered image identity/licence checks and full record-by-record care-profile completeness.
