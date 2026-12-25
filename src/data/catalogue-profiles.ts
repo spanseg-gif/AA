@@ -206,8 +206,8 @@ export const CATALOGUE_DETAILED_PROFILES: Record<string, CatalogueDetailedProfil
       communitySuitability: { verdict: 'Conditional', reason: 'Likely suitable only with small peaceful tankmates in a mature, stable aquarium; detailed species-specific compatibility evidence is limited.' },
       reproduction: {
         breedingConditions: 'Species-specific captive breeding conditions were not established in the reviewed sources.',
-        eggsOrYoung: 'Not confirmed from the reviewed species-specific sources.',
-        parentalCare: 'Not confirmed from the reviewed species-specific sources.'
+        eggsOrYoung: 'The reviewed sources do not confirm egg deposition, clutch size or fry development for this species.',
+        parentalCare: 'Parental care after spawning is not described in the reviewed species-specific sources.'
       },
       southAfricaStatus: 'South African import, possession and invasive-species status has not been checked for this profile.',
       researchStatus: 'Research candidate based on FishBase, Seriously Fish and the 2022 taxonomic revision. Adult-size conflict, image licensing, breeding detail and South African legal review remain outstanding.'
