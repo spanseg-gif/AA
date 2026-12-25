@@ -16,6 +16,7 @@ import { CATALOGUE_RESEARCH_CANDIDATES as SOURCE_RESEARCH_CANDIDATES, type Catal
 import { FOOD_PRODUCT_PREVIEW as SOURCE_FOOD_PRODUCTS, CHEMISTRY_PRODUCT_PREVIEW as SOURCE_CHEMISTRY_PRODUCTS, type AquariumProductPreview } from './aquarium-products';
 import { TREATMENT_GUIDES as SOURCE_TREATMENT_GUIDES, FOOD_GUIDES as SOURCE_FOOD_GUIDES, FEEDING_GUILDS as SOURCE_FEEDING_GUILDS, LEARNING_SOURCES as SOURCE_LEARNING_SOURCES, type TreatmentGuide, type FoodGuide } from './learning-guides';
 import { buildBase44ImportedRecords, buildBase44ReconciliationAudit, BASE44_IMPORT_COUNTS } from './base44-import';
+import researchImageCandidates from './research-image-candidates.json';
 import { FRESHWATER_PLANT_BATCH_01, FRESHWATER_PLANT_BATCH_02, FRESHWATER_PLANT_BATCH_03, FRESHWATER_PLANT_BATCH_04, FRESHWATER_PLANT_BATCH_05, FRESHWATER_PLANT_BATCH_06, FRESHWATER_PLANT_BATCH_07, FRESHWATER_PLANT_BATCH_08, FRESHWATER_PLANT_BATCH_09, FRESHWATER_PLANT_BATCH_10, FRESHWATER_PLANT_BATCH_11, FRESHWATER_PLANT_BATCH_12, FRESHWATER_PLANT_BATCH_13, FRESHWATER_PLANT_BATCH_14, FRESHWATER_PLANT_BATCH_15, FRESHWATER_PLANT_BATCH_16, FRESHWATER_PLANT_BATCH_17, type PlantCatalogueRecord } from './plant-catalogue';
 import { MARINE_PLANT_BATCH_18 } from './marine-plant-catalogue';
 
@@ -386,20 +387,33 @@ const AI_GENERATED_FISH_IMAGES: Record<string, { imageUrl: string; imageSourceUr
 };
 const base44CanonicalInputs = [...speciesRecords, ...researchRecords, ...plantRecords];
 const base44ImportedRecords = buildBase44ImportedRecords(base44CanonicalInputs).map(record => {
-  const image = AI_GENERATED_FISH_IMAGES[record.id];
-  if (!image) return record;
-  const { generationId, ...imageFields } = image;
+  const generatedImage = AI_GENERATED_FISH_IMAGES[record.id];
+  const researchedImage = (researchImageCandidates as Record<string, {
+    imageUrl?: string; imageSourceUrl?: string; imageCredit?: string; imageLicense?: string;
+    imageStatus?: string; imageReviewedAt?: string; imageIdentityStatus?: string;
+    imageIdentityConfirmedAt?: string; imageNotes?: string;
+  }>)[record.id];
+  const imageFields = generatedImage
+    ? (({ generationId: _generationId, ...fields }) => fields)(generatedImage)
+    : (!record.imageUrl && researchedImage?.imageUrl && researchedImage.imageSourceUrl
+      && researchedImage.imageCredit && researchedImage.imageLicense
+      ? researchedImage
+      : undefined);
+  if (!imageFields) return record;
   return {
     ...record,
     ...imageFields,
     sourceRecord: {
       ...(record.sourceRecord && typeof record.sourceRecord === 'object' ? record.sourceRecord as Record<string, unknown> : {}),
-      aiImage: {
-        provider: 'Pollo AI',
-        generationId,
-        imageType: 'AI-generated illustration',
-        reviewStatus: 'generated — species visual verification pending',
-      },
+      ...imageFields,
+      ...(generatedImage ? {
+        aiImage: {
+          provider: 'Pollo AI',
+          generationId: generatedImage.generationId,
+          imageType: 'AI-generated illustration',
+          reviewStatus: 'generated — species visual verification pending',
+        },
+      } : {}),
     },
   };
 });
