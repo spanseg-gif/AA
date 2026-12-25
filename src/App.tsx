@@ -43,6 +43,187 @@ const pageWater: Partial<Record<Page, WaterType>> = {
 
 
 
+function ProductPreviewCard({ product }: { product: AquariumProductPreview }) {
+  return (
+    <article className="product-preview-card">
+      <div className="product-preview-image" aria-label={`${product.name} image reference`}>
+        {product.imageUrl && <img src={product.imageUrl} alt={`${product.brand} ${product.name} product packaging reference`} loading="lazy" onError={event => { event.currentTarget.style.display = 'none'; const fallback = event.currentTarget.parentElement?.querySelector('.product-brand-fallback') as HTMLElement | null; if (fallback) fallback.style.display = 'block'; }} />}<span className="product-brand-fallback" style={{ display: product.imageUrl ? 'none' : 'block' }}>{product.brand}</span>
+      </div>
+      <div className="product-preview-copy">
+        <span className="product-brand-label">{product.brand} · Educational product reference</span>
+        <strong>{product.name}</strong>
+        <p>{product.purpose}</p>
+        <small><b>For:</b> {product.suitableFor}</small>
+        {product.dosingNote && <small className="product-dose-note"><b>Label guidance:</b> {product.dosingNote}</small>}
+        <small className="product-evidence-note">Reference checked {product.lastChecked}. No retailer link or sales relationship is provided.</small>
+        <small className="product-image-rights">{product.imageRights}</small>
+      </div>
+    </article>
+  );
+}
+
+
+function displayOriginalResearch(value: string) {
+  return value
+    .replace(/\[([^\]]+)\]\((https?:\/\/[^)]+)\)/g, '$1')
+    .replace(/https?:\/\/[^\s)]+/g, '')
+    .replace(/\n{3,}/g, '\n\n')
+    .trim();
+}
+
+function CandidateSpeciesPhoto({ candidate }: { candidate: (typeof CATALOGUE_RESEARCH_CANDIDATES)[number] }) {
+  const [failed, setFailed] = useState(false);
+  const hasImageDetails = Boolean(candidate.imageUrl && candidate.imageSourceUrl && candidate.imageCredit && candidate.imageLicense);
+  const cleared = candidate.imageStatus === 'cleared' && hasImageDetails;
+  const licenceRecorded = /^(CC0 1\.0|CC BY(?:-SA)?(?: \d+(?:\.\d+)?)?|Creative Commons Attribution|Public domain(?:\s|$))/i.test(candidate.imageLicense || '')
+    && !/not established|not yet|pending|to confirm|permission/i.test(candidate.imageLicense || '');
+  const reviewCandidate = candidate.imageStatus === 'needs_review' && hasImageDetails && licenceRecorded;
+  const aiGeneratedPending = candidate.imageStatus === 'generated_ai_pending_visual_review' && Boolean(candidate.imageUrl);
+  const showImage = cleared || reviewCandidate || aiGeneratedPending;
+  const hasHttpSource = (candidate.imageSourceUrl || '').startsWith('http://') || (candidate.imageSourceUrl || '').startsWith('https://');
+
+  return (
+    <div className="candidate-research-photo" id={'species-photo-' + candidate.id}>
+      {showImage && !failed
+        ? <><img src={candidate.imageUrl} alt={candidate.commonName + ' (' + candidate.scientificName + ')'} loading="lazy" onError={() => setFailed(true)} /><small>{cleared ? 'Image' : aiGeneratedPending ? 'AI-generated image · visual review pending' : 'Image candidate · visual identity review pending'}: {candidate.imageCredit}{!aiGeneratedPending && candidate.imageLicense ? ' · ' + candidate.imageLicense : ''}{hasHttpSource && <> · <a href={candidate.imageSourceUrl} target="_blank" rel="noreferrer">Source and licence</a></>}</small></>
+        : <div className="candidate-photo-pending" role="img" aria-label={'No cleared photograph currently available for ' + candidate.commonName}>{failed ? 'Image unavailable' : 'Photo coming soon'}</div>}
+    </div>
+  );
+}
+
+function CandidateResearchCard({ candidate, compact = false, onOpen }: { candidate: (typeof CATALOGUE_RESEARCH_CANDIDATES)[number]; compact?: boolean; onOpen?: () => void }) {
+  if (compact) return (
+    <button type="button" className="organism-card-open organism-list-row" onClick={onOpen} aria-label={`Open ${candidate.commonName} individual entry`}>
+      <span><strong>{candidate.commonName}</strong></span><ChevronRight size={18}/>
+    </button>
+  );
+  return (
+    <article className="candidate-research-card organism-directory-card">
+      <span className="candidate-status">CATALOGUE ENTRY · UNDER REVIEW</span>
+      <CandidateSpeciesPhoto candidate={candidate} />
+      <h3>{candidate.commonName}</h3>
+      <p>{candidate.summary}</p>
+      <details className="fish-dossier-details"><summary>Research and identification</summary><p><strong>Scientific name:</strong> <em>{candidate.scientificName}</em></p><small><b>Important:</b> {candidate.caution}</small>
+      {candidate.profile && <section className="organism-requirements"><h4>Care and compatibility</h4><div className="organism-requirement-list">
+        {[
+          ['Identification', candidate.profile.identification], ['Origin', candidate.profile.origin], ['Natural habitat', candidate.profile.habitat],
+          ['Aquarium requirements', candidate.profile.aquariumRequirements], ['Suitable tankmates', candidate.profile.suitableTankmates],
+          ['Incompatible species', candidate.profile.incompatibleSpecies], ['Common problems', candidate.profile.commonProblems],
+          ['Community suitability', candidate.profile.communitySuitability ? candidate.profile.communitySuitability.verdict + ': ' + candidate.profile.communitySuitability.reason : undefined],
+          ['Breeding conditions', candidate.profile.reproduction?.breedingConditions], ['Eggs or young', candidate.profile.reproduction?.eggsOrYoung],
+          ['Parental care', candidate.profile.reproduction?.parentalCare], ['South African legal and sourcing status', candidate.profile.southAfricaStatus],
+        ].map(([label, value]) => <div className="organism-requirement-row" key={label}><strong>{label}</strong><span>{value || 'Not yet verified — no confirmed species-specific information recorded.'}</span></div>)}
+      </div></section>}
+      {candidate.originalResearch && <div className="candidate-original-research">{displayOriginalResearch(candidate.originalResearch)}</div>}
+      {(candidate.researchNotes?.length ?? 0) > 0 && <ul>{candidate.researchNotes?.map((note, index) => <li key={index}>{note}</li>)}</ul>}</details>
+    </article>
+  );
+}
+
+type BatchResearchSection = { number: string; commonName: string; scientificName: string; body: string };
+const BATCH_001_SECTIONS: BatchResearchSection[] = batch001Markdown
+  .split(/(?=^## \d{2}\. )/m)
+  .map(section => {
+    const match = section.match(/^## (\d{2})\. (.+?) — (.+)$/m);
+    if (!match) return null;
+    const body = section.slice(match.index! + match[0].length).split(/^## /m)[0].trim();
+    return { number: match[1], commonName: match[2], scientificName: match[3], body };
+  })
+  .filter((section): section is BatchResearchSection => section !== null);
+
+const BATCH_002_SECTIONS: BatchResearchSection[] = batch002Markdown
+  .split(/(?=^## \d{2}\. )/m)
+  .map(section => {
+    const match = section.match(/^## (\d{2})\. (.+?) — \*(.+?)\*$/m);
+    if (!match) return null;
+    const body = section.slice(match.index! + match[0].length).split(/^## /m)[0].trim();
+    return { number: match[1], commonName: match[2], scientificName: match[3], body };
+  })
+  .filter((section): section is BatchResearchSection => section !== null);
+
+function renderBatch002Line(line: string, index: number) {
+  const clean = line.replace(/^- /, '').replace(/\*\*/g, '').replace(/\[([^\]]+)\]\(([^)]+)\)/g, '$1').replace(/https?:\/\/[^\s)]+/g, '').trim();
+  const separator = clean.indexOf(':');
+  return separator > 0
+    ? <p key={index}><strong>{clean.slice(0, separator + 1)}</strong>{clean.slice(separator + 1)}</p>
+    : <p key={index}>{clean}</p>;
+}
+
+function ResearchBatch002() {
+  const [selectedNumber, setSelectedNumber] = useState<string | null>(null);
+  const selectedRecord = BATCH_002_SECTIONS.find(record => record.number === selectedNumber);
+  return (
+    <section className="batch-research-library">
+      <div className="batch-library-summary">
+        <span className="candidate-status">RESEARCH BATCH 002 · WORK IN PROGRESS</span>
+        <h2>Organism information records</h2>
+        <p>Source labels 21–70 from the existing Aqua Marindo/QPS research sequence. Common names are shown first; accepted scientific names and supplier aliases are retained. Identity, conservation and welfare holds are not stocking recommendations.</p>
+        <strong>{BATCH_002_SECTIONS.length} organism records</strong>
+      </div>
+      {selectedRecord ? (
+        <article className="batch-record-detail">
+          <button type="button" className="back-button" onClick={() => setSelectedNumber(null)}><ArrowLeft size={15}/> Back to Batch 002 entries</button>
+          <span className="candidate-status">RESEARCH BATCH 002 · INDIVIDUAL ENTRY</span>
+          <h3>{selectedRecord.commonName}</h3>
+          <div className="batch-record-fields"><h4>Research</h4><p><strong>Scientific name:</strong> <em>{selectedRecord.scientificName}</em></p>
+            {selectedRecord.body.split("\n").filter(line => line.trim() && !line.startsWith('- **Evidence:**')).map((line, index) => renderBatch002Line(line, index))}
+          </div>
+        </article>
+      ) : (
+        <div className="batch-research-list" aria-label="Batch 002 organism entries">
+          {BATCH_002_SECTIONS.map(record => (
+            <button type="button" className="organism-card-open organism-list-row" key={record.number} onClick={() => setSelectedNumber(record.number)}>
+              <span><strong>{record.commonName}</strong></span><ChevronRight size={18}/>
+            </button>
+          ))}
+        </div>
+      )}
+      <p className="batch-library-footnote">Batch 002 is a preliminary research transfer. Fields explicitly marked as unconfirmed require further source verification before profiles can be approved or used for automated stocking advice.</p>
+    </section>
+  );
+}
+
+function ResearchBatch001() {
+  const [selectedNumber, setSelectedNumber] = useState<string | null>(null);
+  const selectedRecord = BATCH_001_SECTIONS.find(record => record.number === selectedNumber);
+  return (
+    <section className="batch-research-library">
+      <div className="batch-library-summary">
+        <span className="candidate-status">RESEARCH BATCH 001 · WORK IN PROGRESS</span>
+        <h2>Organism information records</h2>
+        <p>These are researched information records, not just source links. Unknown or conflicting details remain clearly marked. They are not yet approved as complete care profiles or stocking advice.</p>
+        <strong>{BATCH_001_SECTIONS.length} organism records</strong>
+      </div>
+      {selectedRecord ? (
+        <article className="batch-record-detail">
+          <button type="button" className="back-button" onClick={() => setSelectedNumber(null)}><ArrowLeft size={15}/> Back to Batch 001 entries</button>
+          <span className="candidate-status">RESEARCH BATCH 001 · INDIVIDUAL ENTRY</span>
+          <h3>{selectedRecord.commonName}</h3>
+          <div className="batch-record-fields"><h4>Research</h4><p><strong>Scientific name:</strong> <em>{selectedRecord.scientificName}</em></p>
+            {selectedRecord.body.split("\n").filter(line => line.trim() && !line.startsWith('- **Evidence:**')).map((line, index) => {
+              const clean = line.replace(/^- /, '').replace(/\*\*/g, '').replace(/\[([^\]]+)\]\(([^)]+)\)/g, '$1').replace(/https?:\/\/[^\s)]+/g, '').trim();
+              const separator = clean.indexOf(':');
+              return separator > 0
+                ? <p key={index}><strong>{clean.slice(0, separator + 1)}</strong>{clean.slice(separator + 1)}</p>
+                : <p key={index}>{clean}</p>;
+            })}
+          </div>
+        </article>
+      ) : (
+        <div className="batch-research-list" aria-label="Batch 001 organism entries">
+          {BATCH_001_SECTIONS.map(record => (
+            <button type="button" className="organism-card-open organism-list-row" key={record.number} onClick={() => setSelectedNumber(record.number)}>
+              <span><strong>{record.commonName}</strong></span><ChevronRight size={18}/>
+            </button>
+          ))}
+        </div>
+      )}
+      <p className="batch-library-footnote">Research evidence and source URLs are retained in the internal Batch 001 research file for verification. This screen prioritises the actual information collected for each organism.</p>
+    </section>
+  );
+}
+
+
 function App() {
   const { user, signOut } = useAuth();
   const [authOpen, setAuthOpen] = useState(false);
