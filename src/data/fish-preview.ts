@@ -211,7 +211,7 @@ export const FISH_PREVIEW_RECORDS: FishPreviewRecord[] = [
   },
   {
     id: 'osteogaster-aenea',
-    imageUrl: '/AA/images/catalogue/osteogaster-aenea-green-venezuela.jpg',
+    imageUrl: '/AA/images/catalogue/bronze-cory-ai.jpg',
     imageSourceUrl: 'AI-generated for Aquarium Adventures', imageCredit: 'Aquarium Adventures AI image', imageLicense: 'AI-generated asset', waterTypes: ['Freshwater'], imageStatus: 'generated_ai_pending_visual_review', imageNote: 'AI-generated Bronze Cory image; visual identity review pending. Not a verified species photograph.', commonName: 'Bronze Cory', scientificName: 'Osteogaster aenea',
     formerNames: ['Corydoras aeneus', 'Orange Venezuela Cory', 'Orange Venezuela Corydoras', 'Venezuelan Orange Cory'],
     group: 'Catfish', subcategory: 'Corydoras', diet: 'Omnivore; sinking foods formulated for bottom-feeding catfish plus suitable frozen/live foods',
