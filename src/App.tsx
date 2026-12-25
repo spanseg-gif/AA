@@ -125,12 +125,14 @@ function CandidateSpeciesPhoto({ candidate }: { candidate: (typeof CATALOGUE_RES
   const licenceRecorded = /^(CC0 1\.0|CC BY(?:-SA)?(?: \d+(?:\.\d+)?)?|Creative Commons Attribution|Public domain(?:\s|$))/i.test(candidate.imageLicense || '')
     && !/not established|not yet|pending|to confirm|permission/i.test(candidate.imageLicense || '');
   const reviewCandidate = candidate.imageStatus === 'needs_review' && hasImageDetails && licenceRecorded;
-  const showImage = cleared || reviewCandidate;
+  const aiGeneratedPending = candidate.imageStatus === 'generated_ai_pending_visual_review' && Boolean(candidate.imageUrl);
+  const showImage = cleared || reviewCandidate || aiGeneratedPending;
+  const hasHttpSource = /^https?:\\/\\//i.test(candidate.imageSourceUrl || '');
 
   return (
     <div className="candidate-research-photo" id={'species-photo-' + candidate.id}>
       {showImage && !failed
-        ? <><img src={candidate.imageUrl} alt={candidate.commonName + ' (' + candidate.scientificName + ')'} loading="lazy" onError={() => setFailed(true)} /><small>{cleared ? 'Image' : 'Image candidate · visual identity review pending'}: {candidate.imageCredit} · {candidate.imageLicense} · <a href={candidate.imageSourceUrl} target="_blank" rel="noreferrer">Source and licence</a></small></>
+        ? <><img src={candidate.imageUrl} alt={candidate.commonName + ' (' + candidate.scientificName + ')'} loading="lazy" onError={() => setFailed(true)} /><small>{cleared ? 'Image' : aiGeneratedPending ? 'AI-generated image · visual review pending' : 'Image candidate · visual identity review pending'}: {candidate.imageCredit}{!aiGeneratedPending && candidate.imageLicense ? ' · ' + candidate.imageLicense : ''}{hasHttpSource && <> · <a href={candidate.imageSourceUrl} target="_blank" rel="noreferrer">Source and licence</a></>}</small></>
         : <div className="candidate-photo-pending" role="img" aria-label={'No cleared photograph currently available for ' + candidate.commonName}>{failed ? 'Image unavailable' : 'Photo coming soon'}</div>}
     </div>
   );
