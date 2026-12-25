@@ -135,13 +135,13 @@ export const CATALOGUE_DETAILED_PROFILES: Record<string, CatalogueDetailedProfil
   },
 
   'hoplisoma-sterbai': {
-    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Corydoras-sterbai.jpg?width=900',
-    imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Corydoras-sterbai.jpg',
-    imageCredit: 'Nicklas Iversen / akvaportalen.no',
-    imageLicense: 'CC BY-SA 4.0',
+    imageUrl: '/AA/images/catalogue/user-sterbai-cory.webp',
+    imageSourceUrl: 'User-supplied photograph',
+    imageCredit: 'User-supplied photograph',
+    imageLicense: 'Photographer permission granted',
     imageStatus: 'cleared',
-    imageReviewedAt: '2026-12-20',
-    imageNotes: 'Commons source page and CC BY-SA 4.0 licence recorded; preserve photographer attribution and ShareAlike terms.',
+    imageReviewedAt: '2026-12-25',
+    imageNotes: 'Original Sterbai Cory photograph supplied by the photographer and used with permission; resized for web display without changing the fish.',
     profile: {
       identification: "Sterbai cory (*Hoplisoma sterbai*; formerly *Corydoras sterbai*) has pale spots on a dark head and orange pectoral-fin spines. Do not confuse it with *Brochis haraldschultzi*, which has dark markings on a pale head and a more elongated snout.",
       origin: 'Bolivia and Brazil; the type specimen was collected from the Rio Guaporé.',

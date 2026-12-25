@@ -211,10 +211,10 @@ export const FISH_PREVIEW_RECORDS: FishPreviewRecord[] = [
   },
   {
     id: 'osteogaster-aenea',
-    imageUrl: '/AA/images/catalogue/bronze-cory-ai.jpg',
-    imageSourceUrl: 'AI-generated for Aquarium Adventures', imageCredit: 'Aquarium Adventures AI image', imageLicense: 'AI-generated asset', waterTypes: ['Freshwater'], imageStatus: 'generated_ai_pending_visual_review', imageNote: 'AI-generated Bronze Cory image; visual identity review pending. Not a verified species photograph.', commonName: 'Bronze Cory', scientificName: 'Osteogaster aenea',
+    imageUrl: '/AA/images/catalogue/user-bronze-cory.webp',
+    imageSourceUrl: 'User-supplied photograph', imageCredit: 'User-supplied photograph', imageLicense: 'Photographer permission granted', waterTypes: ['Freshwater'], imageStatus: 'cleared', imageNote: 'Original photograph supplied by the photographer and used with permission; resized for web display without changing the fish.', commonName: 'Bronze Cory', scientificName: 'Osteogaster aenea',
     formerNames: ['Corydoras aeneus', 'Albino Bronze Cory (colour morph)'],
-    group: 'Catfish', subcategory: 'Corydoras', diet: 'Omnivore; sinking foods formulated for bottom-feeding catfish plus suitable frozen/live foods',
+    group: 'Catfish', subcategory: 'Corydoras & Aspidoras', diet: 'Omnivore; sinking foods formulated for bottom-feeding catfish plus suitable frozen/live foods',
     temperament: 'Peaceful bottom-dweller',
     socialNeeds: 'Social species; keep a group. Provide suitable substrate and access to food at the bottom.',
     difficulty: 'Beginner', temperature: '21–27 °C', pH: '6.0–8.0', hardness: '2–15 dGH',
