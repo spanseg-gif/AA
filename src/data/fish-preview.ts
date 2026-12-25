@@ -210,8 +210,8 @@ export const FISH_PREVIEW_RECORDS: FishPreviewRecord[] = [
   },
   {
     id: 'osteogaster-aenea',
-    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Female_Bronze_Corydoras_(Corydoras_aeneus).jpg?width=900',
-    imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Female_Bronze_Corydoras_(Corydoras_aeneus).jpg', imageCredit: 'Andrew Keller', imageLicense: 'CC0 1.0', waterTypes: ['Freshwater'], imageNote: 'Representative Bronze Cory image. Green Venezuela and Orange Venezuela remain searchable trade-form names pending confirmation of their exact identities; this image must not be taken as a verified image of every trade form.', commonName: 'Bronze Cory', scientificName: 'Osteogaster aenea',
+    imageUrl: '/AA/images/catalogue/osteogaster-aenea-green-venezuela.jpg',
+    imageSourceUrl: 'AI-generated for Aquarium Adventures', imageCredit: 'Aquarium Adventures AI image', imageLicense: 'AI-generated asset', waterTypes: ['Freshwater'], imageStatus: 'generated_ai_pending_visual_review', imageNote: 'AI-generated Green Venezuela-style Cory image. Displayed provisionally while visual and trade-form identity review remains pending; do not treat as a verified species photograph.', commonName: 'Bronze Cory', scientificName: 'Osteogaster aenea',
     formerNames: ['Corydoras aeneus', 'Green Venezuela Cory', 'Green Venezuela Corydoras', 'Orange Venezuela Cory', 'Orange Venezuela Corydoras', 'Venezuelan Orange Cory'],
     group: 'Catfish', subcategory: 'Corydoras', diet: 'Omnivore; sinking foods formulated for bottom-feeding catfish plus suitable frozen/live foods',
     temperament: 'Peaceful bottom-dweller',
