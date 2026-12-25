@@ -747,17 +747,6 @@
     "imageIdentityStatus": "confirmed_by_user",
     "imageIdentityConfirmedAt": "2026-12-25"
   },
-  "base44-6b267755f37126de1528b8f2": {
-    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/467226658/medium.png",
-    "imageSourceUrl": "https://www.inaturalist.org/observations/260198819",
-    "imageCredit": "(c) Zakqary Roy, some rights reserved (CC BY)",
-    "imageLicense": "CC BY (version recorded by iNaturalist)",
-    "imageStatus": "cleared",
-    "imageReviewedAt": "2026-12-22",
-    "imageNotes": "Image identity confirmed by the user on 2026-12-25. Source observation, creator attribution and photo licence are recorded in this entry. Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Osteogaster aenea. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared. Visual identity confirmed by the user on 2026-12-25. This confirmation does not change the separate image reuse/licence status.",
-    "imageIdentityStatus": "confirmed_by_user",
-    "imageIdentityConfirmedAt": "2026-12-25"
-  },
   "base44-6b267755f37126de1528b8f1": {
     "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/179490715/medium.jpeg",
     "imageSourceUrl": "https://www.inaturalist.org/observations/106799231",
