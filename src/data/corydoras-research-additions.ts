@@ -111,7 +111,7 @@ export const CORYDORAS_RESEARCH_ADDITIONS: CatalogueResearchCandidate[] = [
     subcategory: 'Corydoras',
     waterTypes: ['Freshwater'],
     aliases: ['Corydoras hastatus', 'Hastatus Cory', 'Tail-spot Pygmy Catfish'],
-    summary: 'Tiny midwater-swimming corydoradine from the Amazon and Río Paraguay basins in Brazil, Bolivia, Paraguay and northeastern Argentina. It has a dark diamond-shaped spot on the caudal peduncle.',
+    summary: 'Tiny midwater-swimming corydoradine from the Amazon and Río Paraguay basins in Argentina, Bolivia, Brazil, Paraguay and Uruguay. It has a dark diamond-shaped spot on the caudal peduncle.',
     caution: 'Do not confuse it with Pygmy Cory (Gastrodermus pygmaeus): hastatus has a tail-base diamond spot, while pygmaeus has a dark lateral stripe. It needs tiny foods and peaceful, suitably small tankmates.',
     sourceUrl: 'https://www.seriouslyfish.com/group/armoured-catfishes',
     references: ['https://www.seriouslyfish.com/group/armoured-catfishes', 'https://commons.wikimedia.org/wiki/File:Corydoras_hastatus.jpg'],
@@ -166,7 +166,7 @@ export const CORYDORAS_RESEARCH_ADDITIONS: CatalogueResearchCandidate[] = [
     references: ['https://www.seriouslyfish.com/group/armoured-catfishes', 'https://commons.wikimedia.org/wiki/File:Corydoras_arcuatus_PiaH.jpg'],
     researchNotes: [
       'Accepted current name: Brochis arcuata; former combination: Corydoras arcuatus; hobby code C020.',
-      'Upper Amazon region in Brazil, Peru, Ecuador and Colombia.',
+      'Middle Rio Juruá and Rio Javari drainages in Brazil and Peru, plus streams north of Leticia in Colombia.',
       'Seriously Fish: up to 55 mm standard length; 20–28 °C; pH 5.0–7.5. A minimum base size was not specified in the source used.',
       'Peaceful, group-dwelling bottom fish; keep a group and use fine sand or clean rounded substrate.',
       'The dark arched stripe can be confused with Hoplisoma urucu, where the stripe ends behind the eye, and larger long-snouted species.',
@@ -185,7 +185,7 @@ export const CORYDORAS_RESEARCH_ADDITIONS: CatalogueResearchCandidate[] = [
     status: 'Research candidate — not verified for stocking advice',
     profile: {
       identification: 'Corydoradine with a dark, arched stripe running along the upper flank. Compare the stripe termination with similar Hoplisoma species before confirming identity.',
-      origin: 'Upper Amazon region in Brazil, Peru, Ecuador and Colombia.',
+      origin: 'Middle Rio Juruá and Rio Javari drainages in Brazil and Peru, plus streams north of Leticia in Colombia.',
       habitat: 'Freshwater upper Amazon tributaries and associated river habitats; detailed microhabitat evidence was not established in this pass.',
       aquariumRequirements: 'Keep 20–28 °C and pH 5.0–7.5. The specialist group page did not provide a minimum aquarium footprint; choose a tank with sufficient floor area for a social group.',
       suitableTankmates: 'Peaceful Amazonian fish of compatible size and water requirements.',
@@ -234,7 +234,7 @@ export const CORYDORAS_RESEARCH_ADDITIONS: CatalogueResearchCandidate[] = [
     category: 'Fish',
     subcategory: 'Corydoras',
     waterTypes: ['Freshwater'],
-    aliases: ['Orange Laser Cory', 'Orange Stripe Corydoras', 'Corydoras sp. CW023', 'CW023'],
+    aliases: ['Orange Stripe Corydoras', 'Corydoras sp. CW023', 'CW023'],
     summary: 'Orange Stripe Cory (CW023), an undescribed Osteogaster from Peru. It is a distinct numbered trade/research form and must not be confused with Gold Laser Cory (CW010) or the South African Orange Venezuela trade label.',
     caution: 'CW023 is not a formally described species. Specialist sources disagree on its relationship to other Osteogaster forms; retain CW023 as the identifier and do not assign a species binomial.',
     sourceUrl: 'https://www.scotcat.com/callichthyidae/osteogaster_sp_cw023.htm',
@@ -272,4 +272,31 @@ export const CORYDORAS_RESEARCH_ADDITIONS: CatalogueResearchCandidate[] = [
       researchStatus: 'Provisional CW-number record populated from ScotCat and specialist catfish-group research. Full taxonomy, hardness, tank footprint, reproduction, legal review and image rights remain outstanding.'
     }
   },
+  {
+    id: 'orange-laser-cory-trade',
+    commonName: 'Orange Laser Cory (trade name)',
+    scientificName: 'Corydoradinae sp. (trade identity unresolved)',
+    category: 'Fish',
+    subcategory: 'Corydoras',
+    waterTypes: ['Freshwater'],
+    aliases: ['Orange Laser Corydoras', 'Orange Laser'],
+    summary: 'Orange Laser Cory is an aquarium-trade name used for orange-striped Corydoradinae fish. The name alone does not establish a species or CW number, so this remains a separate unresolved trade-name record.',
+    caution: 'Do not automatically identify Orange Laser as Orange Venezuela, Gold Laser CW010 or Orange Stripe CW023. A photograph, locality and diagnostic pattern are required before assigning a scientific name or care profile.',
+    sourceUrl: 'https://www.thesprucepets.com/cory-species-1381075',
+    references: ['https://www.thesprucepets.com/cory-species-1381075', 'https://www.scotcat.com/callichthyidae/osteogaster_sp_cw023.htm'],
+    researchNotes: [
+      'The Spruce Pets article uses Orange Laser Cory as a trade/common name and notes that the exact lineage may vary.',
+      'The term is not a formal species name and should not be treated as a synonym for any one CW number without specimen-level evidence.',
+      'Keep this record separate from Orange Venezuela Cory, Gold Laser Cory CW010 and Orange Stripe Cory CW023.',
+      'No species-specific adult size, water parameters, diet, group size, breeding pattern or compatibility profile can be assigned safely while the identity is unresolved.',
+      'Do not copy the Bronze Cory / Osteogaster aenea profile onto an unidentified Orange Laser trade fish.',
+      'No photograph assigned: a generic orange Cory image could misidentify the trade form.'
+    ],
+    reviewedOn: '2026-12-25',
+    batch: 54,
+    imageStatus: 'no_match_found',
+    imageNotes: 'No specimen-confirmed, reuse-cleared image found for the generic Orange Laser trade name. Do not substitute CW010, CW023, Bronze or Orange Venezuela photos.',
+    status: 'Research candidate — not verified for stocking advice'
+  },
+
 ];
