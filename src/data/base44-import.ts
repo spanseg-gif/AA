@@ -162,12 +162,12 @@ const CORYDORADINAE_GENERA = new Set([
 function corydoradinaeSubcategory(row: Row): string | undefined {
   const scientificName = String(row.scientific_name ?? '').trim();
   const scientificGenus = scientificName.split(/\s+/)[0];
-  if (CORYDORADINAE_GENERA.has(scientificGenus)) return 'Corydoras';
+  if (CORYDORADINAE_GENERA.has(scientificGenus)) return 'Corydoras & Aspidoras';
 
-  // Corydoras and Aspidoras remain together under the familiar Corydoras
-  // navigation group. Species-level identity stays in the profile itself.
+  // Corydoras and Aspidoras remain together under the Catfish directory's
+  // Corydoras & Aspidoras subgroup. Species-level identity stays in the profile itself.
   const identity = normalise([row.display_name, row.subgroup, row.scientific_name].filter(Boolean).join(' '));
-  if (/\bsterbai\b|\bpanda cory\b|\bpeppered cory\b|\baspidoras\b|\bemerald brochis\b|\bemerald cory\b|\bcory\b|\bcorydoras\b|\bbrochis\b/.test(identity)) return 'Corydoras';
+  if (/\bsterbai\b|\bpanda cory\b|\bpeppered cory\b|\baspidoras\b|\bemerald brochis\b|\bemerald cory\b|\bcory\b|\bcorydoras\b|\bbrochis\b/.test(identity)) return 'Corydoras & Aspidoras';
   return undefined;
 }
 
