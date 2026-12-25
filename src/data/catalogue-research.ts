@@ -1153,26 +1153,25 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
     status: 'Research candidate — not verified for stocking advice'
   },
   {
-    id: 'mexican-blue-dwarf-crayfish-user-photo',
-    commonName: 'Mexican Blue Dwarf Crayfish',
+    id: 'gardenia-blue-shrimp-user-photo',
+    commonName: 'Gardenia Blue Shrimp',
     scientificName: 'Unresolved — aquarium trade identity',
     category: 'Crustaceans',
-    subcategory: 'Crayfish',
+    subcategory: 'Shrimp',
     waterTypes: ['Freshwater'],
-    aliases: ['Blue Dwarf Crayfish', 'Mexican Blue Crayfish'],
-    summary: 'A blue crayfish supplied as a Mexican Blue Dwarf Crayfish. The photograph is the photographer’s own aquarium specimen; the exact species or colour-form identity has not yet been established.',
-    caution: 'Photo identification is user-confirmed as the aquarium trade name only. Do not assign Cambarellus patzcuarensis, Cambarellus diminutus or Procambarus alleni without specimen-level evidence. Species-specific care, conservation and South African legal checks remain outstanding.',
+    aliases: ['Blue Gardenia Shrimp', 'Gardenia Shrimp'],
+    summary: 'A blue freshwater shrimp identified by the photographer as a Gardenia Blue Shrimp. Its exact scientific identity has not yet been independently established.',
+    caution: 'Keep the user-confirmed trade name, but do not assign a Caridina or Neocaridina species without clear specimen-level evidence.',
     sourceUrl: 'User-supplied photograph',
     references: [],
     researchNotes: [
       'Original photograph supplied by the photographer and used with permission.',
-      'The blue colour form and trade label do not establish a scientific identity. Retain as an unresolved crayfish candidate until verified.',
-      'Do not map this record to the previously flagged Mexican dwarf crayfish draft without confirming that the specimen is the same taxon.',
-      'South African import, possession and invasive-species status must be checked before any stocking or acquisition advice.'
+      'The photograph was previously misassigned to a crayfish entry. It is now correctly classified as a shrimp image based on the photographer’s correction.',
+      'Scientific identity remains unresolved; do not infer a species from the trade name alone.'
     ],
     reviewedOn: '2026-12-25',
     batch: 54,
-    imageUrl: '/AA/images/catalogue/user-mexican-blue-crayfish.webp',
+    imageUrl: '/AA/images/catalogue/user-gardenia-blue-shrimp.webp',
     imageSourceUrl: 'User-supplied photograph',
     imageCredit: 'User-supplied photograph',
     imageLicense: 'Photographer permission granted',
@@ -1180,7 +1179,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
     imageIdentityStatus: 'confirmed_by_user',
     imageIdentityConfirmedAt: '2026-12-25',
     imageReviewedAt: '2026-12-25',
-    imageNotes: 'Original blue crayfish photograph supplied by the photographer and used with permission; resized for web display. Trade-name identity only; scientific identity remains unresolved.',
+    imageNotes: 'User-confirmed Gardenia Blue Shrimp photograph; resized for web display. Scientific identity remains unresolved.',
     status: 'Research candidate — not verified for stocking advice'
   },
   ...CORYDORAS_RESEARCH_ADDITIONS
