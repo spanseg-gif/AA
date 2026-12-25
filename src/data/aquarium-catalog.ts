@@ -122,32 +122,42 @@ const researchRecords: CanonicalCatalogueRecord[] = SOURCE_RESEARCH_CANDIDATES
   .filter(record => !existingSpeciesIds.has(record.id) && !aquariumScopeExcludedResearchIds.has(record.id))
   .map(record => {
     const placement = resolveOrganismPath(record.category, record.subcategory);
+    const candidate = (researchImageCandidates as Record<string, {
+      imageUrl?: string; imageSourceUrl?: string; imageCredit?: string; imageLicense?: string;
+      imageStatus?: string; imageReviewedAt?: string; imageIdentityStatus?: string;
+      imageIdentityConfirmedAt?: string; imageNotes?: string;
+    }>)[record.id];
+    // Apply a researched candidate image only where the canonical record has no image.
+    // Keep the image source, attribution, licence and review metadata alongside the record.
+    const resolvedRecord = !record.imageUrl && candidate?.imageUrl && candidate.imageSourceUrl
+      && candidate.imageCredit && candidate.imageLicense && candidate.imageStatus === 'cleared'
+      ? { ...record, ...candidate }
+      : record;
     return {
-      id: record.id,
+      id: resolvedRecord.id,
       kind: 'research-candidate',
       domain: 'Organisms',
       categoryId: placement.categoryId,
       parentSubcategoryId: placement.parentSubcategoryId,
       parentSubcategory: placement.parentSubcategory,
-      mainCategory: record.category,
+      mainCategory: resolvedRecord.category,
       subcategory: placement.subcategory,
       subcategoryId: placement.subcategoryId,
-      commonName: record.commonName,
-      scientificName: record.scientificName,
-      aliases: record.aliases || [],
-      waterTypes: record.waterTypes || [],
-      summary: record.summary,
-      imageUrl: record.imageUrl,
-      imageSourceUrl: record.imageSourceUrl,
-      imageCredit: record.imageCredit,
-      imageLicense: record.imageLicense,
-      imageStatus: record.imageStatus,
-      evidenceUrl: record.sourceUrl,
+      commonName: resolvedRecord.commonName,
+      scientificName: resolvedRecord.scientificName,
+      aliases: resolvedRecord.aliases || [],
+      waterTypes: resolvedRecord.waterTypes || [],
+      summary: resolvedRecord.summary,
+      imageUrl: resolvedRecord.imageUrl,
+      imageSourceUrl: resolvedRecord.imageSourceUrl,
+      imageCredit: resolvedRecord.imageCredit,
+      imageLicense: resolvedRecord.imageLicense,
+      imageStatus: resolvedRecord.imageStatus,
+      evidenceUrl: resolvedRecord.sourceUrl,
       status: 'research-candidate',
-      sourceRecord: record,
+      sourceRecord: resolvedRecord,
     };
   });
-
 
 const plantRecords: CanonicalCatalogueRecord[] = [...FRESHWATER_PLANT_BATCH_01, ...FRESHWATER_PLANT_BATCH_02, ...FRESHWATER_PLANT_BATCH_03, ...FRESHWATER_PLANT_BATCH_04, ...FRESHWATER_PLANT_BATCH_05, ...FRESHWATER_PLANT_BATCH_06, ...FRESHWATER_PLANT_BATCH_07, ...FRESHWATER_PLANT_BATCH_08, ...FRESHWATER_PLANT_BATCH_09, ...FRESHWATER_PLANT_BATCH_10, ...FRESHWATER_PLANT_BATCH_11, ...FRESHWATER_PLANT_BATCH_12, ...FRESHWATER_PLANT_BATCH_13, ...FRESHWATER_PLANT_BATCH_14, ...FRESHWATER_PLANT_BATCH_15, ...FRESHWATER_PLANT_BATCH_16, ...FRESHWATER_PLANT_BATCH_17, ...MARINE_PLANT_BATCH_18]
   // Waterblommetjie and Brookweed are currently documented for pond/marginal
