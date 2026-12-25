@@ -1194,7 +1194,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
     caution: 'Keep the dwarf designation and user-confirmed trade name. Do not assign Cambarellus patzcuarensis or another species without independent taxonomic confirmation. South African legal and invasive-species status must be checked before any stocking advice.',
     sourceUrl: 'User-supplied photograph',
     batch: 54,
-    status: 'Research candidate — scientific identity and stocking guidance not yet verified',
+    status: 'Research candidate — not verified for stocking advice',
     references: [],
     researchNotes: [
       'Original photograph supplied by the photographer and used with permission.',

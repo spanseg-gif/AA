@@ -37,7 +37,7 @@ export type FishPreviewRecord = {
 
 export type FishDetailedProfile = {
   identification: string; origin: string; habitat: string; aquariumRequirements: string;
-  suitableTankmates: string; incompatibleSpecies: string; commonProblems: string;
+  feeding?: string; suitableTankmates: string; incompatibleSpecies: string; commonProblems: string;
   communitySuitability: { verdict: 'Yes' | 'Conditional' | 'No'; reason: string };
   reproduction: { breedingConditions: string; eggsOrYoung: string; parentalCare: string };
   southAfricaStatus: string; researchStatus: string;
