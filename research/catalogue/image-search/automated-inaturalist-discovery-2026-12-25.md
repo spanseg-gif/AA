@@ -6,7 +6,7 @@
 
 ## Results
 
-- Catalogue research records scanned: 655
+- Catalogue research records scanned: 656
 - Imported fish records without an image scanned: 535
 - Imported crustacean records without an image scanned: 18
 - Records eligible for this pass: 358
@@ -14,7 +14,7 @@
 - No licensed exact-taxon iNaturalist observation returned: 358
 - Commons exact-name image candidates attached for human review: 0
 - No matching reusable Commons image found: 358
-- Skipped (already has image/candidate, excluded status, or unresolved/non-binomial identity): 850
+- Skipped (already has image/candidate, excluded status, or unresolved/non-binomial identity): 851
 - API errors: 0
 
 Every result is stored as `needs_review`, with the original iNaturalist observation URL, attribution, and photo licence. No result is automatically promoted to `cleared`.
