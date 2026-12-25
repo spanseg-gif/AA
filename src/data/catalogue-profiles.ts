@@ -1147,4 +1147,80 @@ export const CATALOGUE_DETAILED_PROFILES: Record<string, CatalogueDetailedProfil
     }
   },
 
+  'hoplisoma-julii': {
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Corydoras_julii.jpg?width=900',
+    imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Corydoras_julii.jpg',
+    imageCredit: 'Kai Schreiber',
+    imageLicense: 'CC BY-SA 2.0',
+    imageStatus: 'needs_review',
+    imageNotes: 'Commons file identifies Corydoras julii and records CC BY-SA 2.0. The file is a photograph; visual identity review is still required because H. trilineatum is frequently sold as Julii Cory.',
+    profile: {
+      identification: 'Small spotted armoured catfish. Hoplisoma julii has numerous small, distinct spots on the head; H. trilineatum more often has vermiform head markings, although overlap occurs and trade fish are frequently misidentified.',
+      origin: 'Coastal river systems south of the Amazon delta in northeastern Brazil, including the states of Piauí, Maranhão, Pará and Amapá.',
+      habitat: 'Freshwater coastal rivers and tributaries in northeastern Brazil. Exact aquarium layout should provide clean fine sand, cover and stable water.',
+      aquariumRequirements: 'Reference base 90 × 30 cm. Keep 20–26 °C, pH 5.5–7.5 and 2–12 dGH. Use fine sand or clean rounded gravel, secure cover and excellent substrate hygiene.',
+      suitableTankmates: 'Peaceful small-to-medium community fish with compatible water requirements; keep a group of at least 4–6 conspecifics.',
+      incompatibleSpecies: 'Large predators, aggressive bottom-dwellers and fish that monopolise sinking food. Do not mix uncertain Cory trade forms when preserving pure species identity is important.',
+      commonProblems: 'Trade misidentification with H. trilineatum, barbel damage from dirty or sharp substrate, poor water quality and insufficient group size.',
+      communitySuitability: { verdict: 'Yes', reason: 'Peaceful and gregarious when kept in a compatible community with enough bottom area and a proper group.' },
+      reproduction: {
+        breedingConditions: 'Condition adults with varied foods; a ratio of two or more males per female is useful. When females are full of eggs, use a large 50–70% cooler-water change and increase oxygenation and flow; repeat as needed.',
+        eggsOrYoung: 'Eggs are deposited on glass, fine-leaved vegetation or spawning mops. Incubation is normally 3–4 days; fry can begin with microworms and Artemia nauplii after yolk absorption.',
+        parentalCare: 'No parental care. Remove adults or protect/remove eggs after spawning.'
+      },
+      southAfricaStatus: 'South African import, possession and invasive-species status has not been checked for this profile.',
+      researchStatus: 'Detailed care and breeding profile populated from Seriously Fish and ScotCat. Exact identity of individual trade fish and South African legal review remain outstanding.'
+    }
+  },
+  'hoplisoma-metae': {
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Acuario.jpg?width=900',
+    imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Acuario.jpg',
+    imageCredit: 'Gonzalo Valenzuela',
+    imageLicense: 'CC BY-SA 2.0',
+    imageStatus: 'needs_review',
+    imageNotes: 'Commons file page identifies Corydoras metae and records CC BY-SA 2.0. Visual identity review is still required.',
+    profile: {
+      identification: 'Bandit or masked Cory. The oblique dark bar on the rear body ends at the caudal-fin base and does not continue onto the tail fin or split along the caudal peduncle.',
+      origin: 'Endemic to the upper Río Meta basin and tributaries in eastern Colombia.',
+      habitat: 'Freshwater tributaries of the upper Río Meta system; detailed microhabitat data remain limited in the sources checked.',
+      aquariumRequirements: 'Reference base 80 × 30 cm. Keep 20–26 °C, pH 6.0–7.5 and 5–12 dGH. Provide fine sand or clean rounded substrate, cover and excellent water quality.',
+      suitableTankmates: 'Peaceful small-to-medium fish with compatible water needs; keep at least 4–6 Bandit Corys together.',
+      incompatibleSpecies: 'Large predators, aggressive bottom-dwellers and fish that compete strongly for sinking foods.',
+      commonProblems: 'Misidentification with other masked or barred Corydoradinae, dirty substrate, barbel damage and insufficient group size. The species has a restricted natural range and its sourcing deserves care.',
+      communitySuitability: { verdict: 'Yes', reason: 'Peaceful and gregarious, suitable for a compatible community with sufficient floor space and stable water.' },
+      reproduction: {
+        breedingConditions: 'Condition a group on varied foods; a ratio of about two males per female is recommended. When females are full of eggs, use a large 50–70% cooler-water change and increase oxygenation and flow.',
+        eggsOrYoung: 'Eggs are normally deposited on glass, fine-leaved vegetation or spawning mops. Incubation is usually 3–4 days; fry accept microworms and Artemia nauplii after yolk absorption.',
+        parentalCare: 'No parental care. Remove adults or transfer eggs after spawning to reduce egg predation.'
+      },
+      southAfricaStatus: 'South African import, possession and invasive-species status has not been checked for this profile. Wild sourcing should be assessed carefully because of its restricted range.',
+      researchStatus: 'Detailed care and breeding profile populated from Seriously Fish and NCBI taxonomy. Conservation and South African legal/sourcing checks remain outstanding.'
+    }
+  },
+  'hoplisoma-simile': {
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Corydoras_similis.jpg?width=900',
+    imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Corydoras_similis.jpg',
+    imageCredit: 'Sergen Tuncer',
+    imageLicense: 'CC BY 3.0',
+    imageStatus: 'needs_review',
+    imageNotes: 'Commons file identifies Corydoras similis and records CC BY 3.0. The current accepted name is Hoplisoma simile; visual identity review is still required.',
+    profile: {
+      identification: 'Smudge Spot Cory with a bluish diffuse blotch at the caudal peduncle. Distinguish from H. caudimaculatum, which has a darker, more sharply defined blotch, and from midwater-swimming Gastrodermus guapore.',
+      origin: 'Rio Madeira basin, Brazil.',
+      habitat: 'Small tributaries, creeks, pools and areas of flooded forest.',
+      aquariumRequirements: 'Reference base 45 × 30 cm for a small group. Keep 21–27 °C, pH 5.6–7.0 and 0–12 dGH. Use river sand, driftwood and leaf litter or a well-planted alternative; keep the substrate scrupulously clean and avoid undergravel filtration.',
+      suitableTankmates: 'Small peaceful characins, cyprinids, anabantoids, dwarf cichlids and other peaceful catfish with compatible water needs. Keep a group of at least six.',
+      incompatibleSpecies: 'Large or aggressive fish and species that outcompete it for sinking food.',
+      commonProblems: 'Sensitivity to deteriorating water and dirty substrate, barbel loss, confusion with similarly marked species and being kept in too small a group.',
+      communitySuitability: { verdict: 'Yes', reason: 'Very peaceful and suitable for many community tanks when maintained in a group with compatible tankmates.' },
+      reproduction: {
+        breedingConditions: 'A breeding setup around 45 × 30 cm with sponge filtration, sand or fine gravel and vegetation is described. Condition with varied live, frozen and prepared foods; two males per female is recommended. A 50–70% cooler-water change with increased oxygenation and flow can trigger spawning.',
+        eggsOrYoung: 'Eggs are laid on the glass, often in higher-flow areas. Adults may eat eggs. Hatch time is about 3–5 days; fry accept microworms and brine shrimp nauplii after yolk absorption.',
+        parentalCare: 'No parental care. Remove adults or move eggs to a separate, similarly oxygenated container.'
+      },
+      southAfricaStatus: 'South African import, possession and invasive-species status has not been checked for this profile.',
+      researchStatus: 'Detailed profile populated from the 2026 Seriously Fish species page and specialist ScotCat reference. South African legal review and final image verification remain outstanding.'
+    }
+  },
+
 };
