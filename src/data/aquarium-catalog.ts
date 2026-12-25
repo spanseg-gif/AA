@@ -85,10 +85,10 @@ const chemistrySubcategoryById: Record<string, { label: string; id: string; pare
 };
 
 const speciesRecords: CanonicalCatalogueRecord[] = SOURCE_FISH_PREVIEW_RECORDS.map(record => {
-  const placement = resolveOrganismPath('Fish', resolvedRecord.subcategory || resolvedRecord.group);
+  const placement = resolveOrganismPath('Fish', record.subcategory || record.group);
   // A matching research-candidate record can carry a confirmed user-supplied
   // photograph even when the detailed preview record predates that image.
-  // Preserve an image already assigned directly to the preview resolvedRecord.
+  // Preserve an image already assigned directly to the preview record.
   const researchMatch = SOURCE_RESEARCH_CANDIDATES.find(candidate => candidate.id === record.id);
   const resolvedRecord = record.imageUrl || !researchMatch?.imageUrl
     ? record
@@ -114,7 +114,7 @@ const speciesRecords: CanonicalCatalogueRecord[] = SOURCE_FISH_PREVIEW_RECORDS.m
     imageLicense: resolvedRecord.imageLicense,
     evidenceUrl: resolvedRecord.evidenceUrl,
     status: 'research-preview',
-    sourceRecord: record,
+    sourceRecord: resolvedRecord,
   };
 });
 
