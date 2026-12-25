@@ -1151,7 +1151,8 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
     reviewedOn: '2026-12-23',
     batch: 12,
     status: 'Research candidate — not verified for stocking advice'
-  },
+  },,
+  ...CORYDORAS_RESEARCH_ADDITIONS
 
 ];
 
