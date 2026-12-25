@@ -4,10 +4,10 @@ export type FishPreviewRecord = {
   scientificName: string;
   waterTypes?: ('Freshwater' | 'Brackish' | 'Marine')[];
   formerNames?: string[];
-  imageUrl: string;
-  imageSourceUrl: string;
-  imageCredit: string;
-  imageLicense: string;
+  imageUrl?: string;
+  imageSourceUrl?: string;
+  imageCredit?: string;
+  imageLicense?: string;
   imageStatus?: string;
   imageNote?: string;
   group: string;
