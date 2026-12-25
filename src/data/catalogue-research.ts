@@ -3,6 +3,7 @@ import { CATALOGUE_DETAILED_PROFILES } from './catalogue-profiles';
 import batch001Markdown from '../../research/catalogue/master-intake/batch-001-organism-information.md?raw';
 import batch002Markdown from '../../research/catalogue/master-intake/batch-002-organism-information.md?raw';
 import researchImageCandidates from './research-image-candidates.json';
+import { CORYDORAS_RESEARCH_ADDITIONS } from './corydoras-research-additions';
 
 export type CatalogueResearchCandidate = {
   id: string;
