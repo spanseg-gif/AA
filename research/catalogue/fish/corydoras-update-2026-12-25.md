@@ -67,3 +67,21 @@ All assigned images remain marked needs_review; none is marked cleared based sol
 - Bandit Cory: https://www.seriouslyfish.com/species/hoplisoma-metae/
 - ScotCat CW023: https://www.scotcat.com/callichthyidae/osteogaster_sp_cw023.htm
 - Dias et al. 2024 taxonomic revision: https://doi.org/10.1093/zoolinnean/zlae053
+
+
+## 25 December 2026 — follow-up profile enrichment and deployment
+
+Three existing candidate records were enriched in place rather than duplicated:
+
+- Julii Cory — Hoplisoma julii: 55 mm SL; 90 × 30 cm base; 20–26 °C; pH 5.5–7.5; 2–12 dGH; 4–6 fish. The profile includes the important confusion with H. trilineatum and species-specific egg/fry notes.
+- Bandit Cory — Hoplisoma metae: 50 mm SL; 80 × 30 cm base; 20–26 °C; pH 6.0–7.5; 5–12 dGH; 4–6 fish. The profile records its restricted upper Río Meta distribution and the diagonal mask pattern.
+- Similis Cory — Hoplisoma simile: 60 mm SL; 45 × 30 cm base; 21–27 °C; pH 5.6–7.0; 0–12 dGH; group of at least six. The profile distinguishes its bluish caudal-peduncle smudge from similar species and includes breeding notes.
+
+Three Commons photo assignments were added for these existing records:
+- Julii: Corydoras julii.jpg — Kai Schreiber, CC BY-SA 2.0.
+- Bandit: Acuario.jpg — Gonzalo Valenzuela, CC BY-SA 2.0.
+- Similis: Corydoras similis.jpg — Sergen Tuncer, CC BY 3.0.
+
+Total assigned/updated photos in this Cory update: eight. All remain marked needs_review until rendered image identity and exact licence are checked. No new image was assigned to Orange Venezuela or CW023.
+
+Latest profile commit 0166138a785abcb67a5f6ed8e4d23aa1a66a6855 passed GitHub Actions run #51733876768: build, Pages deployment and automated published-app verification all succeeded.

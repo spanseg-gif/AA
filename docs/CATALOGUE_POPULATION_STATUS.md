@@ -190,3 +190,15 @@ The verifier failed because the two source-row dispositions were not in its appr
 - Important care values populated from specialist references include: Emerald up to 80 mm SL and a 120 × 45 cm base; Panda up to 50 mm SL and 45 × 30 cm base; Peppered up to 70 mm SL and 61 × 38 cm base; Tail-spot Pygmy up to 32 mm SL and a 60 × 30 cm base. Values are source references, not universal stocking rules.
 - Taxonomy references include Dias et al. (2024) and specialist species/group pages; see source URLs in src/data/corydoras-research-additions.ts and src/data/catalogue-profiles.ts.
 - Status: Implemented not yet verified for the latest main commit. The preceding commit ea5682e passed build, GitHub Pages deployment and the automated published-app verification job. Do not mark the latest commit complete until its own workflow and smoke verification pass.
+
+
+## 25 December 2026 — Corydoradinae deployment verification follow-up
+
+- Latest Cory profile commit: 0166138a785abcb67a5f6ed8e4d23aa1a66a6855.
+- Latest checkpoint/documentation commit before this follow-up: 550cca8a50c88e71ee4c7c46ea1104006f4dcf99.
+- GitHub Actions run #51733876768 completed successfully for commit 0166138: build passed, GitHub Pages deployment passed, and the automated published-application verification passed.
+- The same run confirms the latest profile additions are in the deployed build: Julii Cory (Hoplisoma julii), Bandit Cory (Hoplisoma metae) and Similis Cory (Hoplisoma simile) each received a detailed profile and a Commons photo assignment.
+- Corydoradinae source-model count remains 23 records: 1 Bronze Cory species preview plus 22 research candidates. Candidate records are still marked research-only and are not treated as completed stocking advice.
+- Image inventory for the Cory update now includes 8 assigned/updated Commons photos: Emerald, Panda, Peppered, Tail-spot Pygmy, Skunk, Julii, Bandit and Similis. All eight remain needs_review pending visual confirmation in the rendered app and individual file-page rights checks.
+- Orange Venezuela and Orange Stripe CW023 remain intentionally image-less until a correctly identified, reusable image is available. Bronze's existing AI image remains pending visual identity review.
+- Status: **Completed & verified** for source build, deployment and automated live-app smoke verification. **Implemented not yet verified** for the image visual-review inventory and full record-by-record profile completeness. Do not mark image verification complete yet.
