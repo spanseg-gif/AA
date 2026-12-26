@@ -13,47 +13,20 @@ export const CORYDORAS_RESEARCH_ADDITIONS: CatalogueResearchCandidate[] = [
     category: 'Fish',
     subcategory: 'Corydoras & Aspidoras',
     waterTypes: ['Freshwater'],
-    summary: 'Emerald Cory (Emerald Brochis), an armoured catfish from the Amazon basin in Brazil, Bolivia, Colombia, Ecuador and Peru. The accepted genus is Brochis; Corydoras splendens is the familiar former combination.',
-    caution: 'A larger corydoradine than the small Hoplisoma species: Seriously Fish reports up to 80 mm standard length and recommends a 120 × 45 cm aquarium base. Do not apply small-Cory minimum tank sizes to this fish.',
-    sourceUrl: 'https://www.seriouslyfish.com/species/brochis-splendens/',
-    references: ['https://www.seriouslyfish.com/species/brochis-splendens/', 'https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=245764', 'https://www.fishbase.org/summary/Brochis-splendens.html'],
-    researchNotes: [
-      'Accepted current name: Brochis splendens; former aquarium combination: Corydoras splendens.',
-      'Amazon basin records include Brazil, Bolivia, Colombia, Ecuador and Peru; populations may represent more than one taxon.',
-      'Seriously Fish: up to 80 mm standard length; suggested base 120 × 45 cm; 20–28 °C; pH 5.0–8.0; hardness 2–15 dGH.',
-      'Peaceful, gregarious benthic forager; maintain a group of at least 6–8. Fine sand is preferred; clean rounded gravel is an alternative.',
-      'Omnivorous; use sinking prepared foods and varied small frozen/live foods. It is not an aquarium-cleaning substitute and must receive its own food.',
-      'Eggs are laid near the water surface; detailed incubation and fry-rearing specifics need further species-specific verification.',
-      'Juveniles may be sold as hi-fin Cory due to their enlarged dorsal fin; this is not a separate species.',
-      'Image: Maschinenkanone, CC BY-SA 2.0 Germany, Wikimedia Commons file Brochis splendens im Aquarium.jpg.'
-    ],
+
+
+
+
+
     imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Brochis_splendens_im_Aquarium.jpg?width=900',
     imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Brochis_splendens_im_Aquarium.jpg',
     imageCredit: 'Maschinenkanone',
     imageLicense: 'CC BY-SA 2.0 Germany',
     imageStatus: 'needs_review',
     imageNotes: 'File page identifies Brochis splendens and records CC BY-SA 2.0 Germany. Visual crop and final match review remain pending.',
-    reviewedOn: '2026-12-25',
+
     batch: 54,
-    status: 'Research candidate — not verified for stocking advice',
-    profile: {
-      identification: 'Large, metallic emerald-green armoured catfish. The high dorsal fin and 10–12 branched dorsal rays distinguish B. splendens from B. britskii and B. multiradiata, which have more rays.',
-      origin: 'Amazon basin in Brazil, Peru, Ecuador and Colombia; some populations may require future taxonomic separation.',
-      habitat: 'Smaller tributaries and still waters such as backwaters, oxbows and marginal lakes.',
-      aquariumRequirements: 'Reference base 120 × 45 cm or equivalent for a group. 20–28 °C, pH 5.0–8.0 and 2–15 dGH. Use fine sand or clean rounded substrate, shelter and strong biological filtration.',
-      suitableTankmates: 'Peaceful medium-sized Amazonian fish with compatible water needs and enough space; avoid very small fish that could be eaten.',
-      incompatibleSpecies: 'Large aggressive predators, fish that attack barbels or fins, and small tankmates that may be swallowed.',
-      commonProblems: 'Undersized aquaria, inadequate group size, poor substrate hygiene and being left to subsist on food scraps.',
-      communitySuitability: { verdict: 'Conditional', reason: 'Peaceful, but its adult size and larger space requirement make it unsuitable for small community aquaria.' },
-      reproduction: {
-        breedingConditions: 'Egg laying is documented, but a complete species-specific spawning trigger and breeding setup were not established in the sources checked.',
-        eggsOrYoung: 'Eggs are reported near the water surface. Incubation time and reliable fry-care details remain unverified here.',
-        parentalCare: 'No dependable species-specific parental-care account was confirmed; do not assume adults guard eggs.'
-      },
-      southAfricaStatus: 'South African import, possession and invasive-species status has not been checked for this profile.',
-      researchStatus: 'Research candidate populated from specialist care and taxonomy sources. Independent corroboration, detailed reproduction research, South African legal review and image visual review remain outstanding.'
-    }
-  },
+    status: 'Research candidate — not verified for stocking advice'},
   {
     id: 'hoplisoma-panda',
     commonName: 'Panda Cory',
@@ -62,47 +35,20 @@ export const CORYDORAS_RESEARCH_ADDITIONS: CatalogueResearchCandidate[] = [
     subcategory: 'Corydoras & Aspidoras',
     waterTypes: ['Freshwater'],
     aliases: ['Corydoras panda', 'Panda Corydoras'],
-    summary: 'Panda Cory, an armoured catfish native to the upper Amazon in Peru. Its contrasting dark and pale markings give it its common name; most aquarium-trade specimens are commercially bred.',
-    caution: 'Seriously Fish reports up to 50 mm standard length and a 45 × 30 cm base reference. Wild fish experience seasonal cooling; long-term warm-water housing above the cited 22–25 °C range may shorten lifespan.',
-    sourceUrl: 'https://www.seriouslyfish.com/species/hoplisoma-panda',
-    references: ['https://www.seriouslyfish.com/species/hoplisoma-panda', 'https://www.fishbase.org/summary/Hoplisoma_panda.html', 'https://commons.wikimedia.org/wiki/File:Corydoras_panda._(46592394085).jpg'],
-    researchNotes: [
-      'Accepted current name: Hoplisoma panda; former combination: Corydoras panda.',
-      'Native to parts of the upper Amazon in Peru; inhabits clearwater and blackwater streams and tributaries, often over sand.',
-      'Seriously Fish: up to 50 mm standard length; base 45 × 30 cm; 22–25 °C; pH 6.0–7.4; hardness 1–12 dGH.',
-      'Peaceful and social; keep a group of at least six. Use fine sand or clean rounded gravel and maintain excellent substrate hygiene.',
-      'Omnivorous; sinking pellets/tablets plus suitable live and frozen foods such as Daphnia, Artemia and bloodworm.',
-      'Egg-layer. Adults may eat eggs; remove adults after spawning or transfer eggs to a separate, well-oxygenated container. Exact fry protocol requires further source review.',
-      'Most aquarium-trade specimens are commercially farmed; verify provenance rather than assuming wild collection.',
-      'Image: Harry Kramer, CC BY 2.0, Wikimedia Commons file Corydoras panda. (46592394085).jpg.'
-    ],
+
+
+
+
+
     imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Corydoras_panda._(46592394085).jpg?width=900',
     imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Corydoras_panda._(46592394085).jpg',
     imageCredit: 'Harry Kramer',
     imageLicense: 'CC BY 2.0',
     imageStatus: 'needs_review',
     imageNotes: 'Commons file identifies Corydoras panda and records CC BY 2.0. Visual suitability review remains pending.',
-    reviewedOn: '2026-12-25',
+
     batch: 54,
-    status: 'Research candidate — not verified for stocking advice',
-    profile: {
-      identification: 'Small armoured catfish with distinctive dark markings around the eyes and at the caudal peduncle on a pale body.',
-      origin: 'Upper Amazon basin in Peru.',
-      habitat: 'Clearwater and blackwater streams and tributaries, often flowing over sandy substrates; some sites receive cool Andean meltwater.',
-      aquariumRequirements: 'Reference base 45 × 30 cm for a small group. Keep 22–25 °C, pH 6.0–7.4 and 1–12 dGH. Provide fine sand, cover, stable water and gentle-to-moderate flow.',
-      suitableTankmates: 'Peaceful, similarly sized fish that tolerate the same temperature and water chemistry; other calm bottom-dwellers only where floor space is sufficient.',
-      incompatibleSpecies: 'Large predators, aggressive fish and warm-water tankmates requiring temperatures persistently above this species’ preferred range.',
-      commonProblems: 'Chronic overheating, dirty substrate, barbel damage, inadequate group size and competition for sinking food.',
-      communitySuitability: { verdict: 'Yes', reason: 'A peaceful shoaling species for a mature community with suitable cooler tropical conditions and enough bottom area.' },
-      reproduction: {
-        breedingConditions: 'Condition adults with varied foods. Species-specific trigger details vary; use stable, clean water and avoid abrupt chemistry changes.',
-        eggsOrYoung: 'Egg-layer; eggs are attached to surfaces or vegetation. Exact incubation and fry timing should be verified before being presented as fixed values.',
-        parentalCare: 'No parental care; adults may consume eggs, so protect or remove eggs after spawning.'
-      },
-      southAfricaStatus: 'South African import, possession and invasive-species status has not been checked for this profile.',
-      researchStatus: 'Care profile drafted from specialist aquarium guidance and FishBase. Detailed breeding values and South African legal review remain outstanding.'
-    }
-  },
+    status: 'Research candidate — not verified for stocking advice'},
   {
     id: 'gastrodermus-hastatus',
     commonName: 'Tail-spot Pygmy Cory',
@@ -111,47 +57,20 @@ export const CORYDORAS_RESEARCH_ADDITIONS: CatalogueResearchCandidate[] = [
     subcategory: 'Corydoras & Aspidoras',
     waterTypes: ['Freshwater'],
     aliases: ['Corydoras hastatus', 'Hastatus Cory', 'Tail-spot Pygmy Catfish'],
-    summary: 'Tiny midwater-swimming corydoradine from the Amazon and Río Paraguay basins in Argentina, Bolivia, Brazil, Paraguay and Uruguay. It has a dark diamond-shaped spot on the caudal peduncle.',
-    caution: 'Do not confuse it with Pygmy Cory (Gastrodermus pygmaeus): hastatus has a tail-base diamond spot, while pygmaeus has a dark lateral stripe. It needs tiny foods and peaceful, suitably small tankmates.',
-    sourceUrl: 'https://www.seriouslyfish.com/group/armoured-catfishes',
-    references: ['https://www.seriouslyfish.com/group/armoured-catfishes', 'https://commons.wikimedia.org/wiki/File:Corydoras_hastatus.jpg'],
-    researchNotes: [
-      'Accepted current name: Gastrodermus hastatus; former combination: Corydoras hastatus.',
-      'Distribution spans the Amazon and Río Paraguay basins in Argentina, Bolivia, Brazil, Paraguay and Uruguay.',
-      'Seriously Fish: up to 32 mm standard length; base 60 × 30 cm; 20–26 °C; pH 6.0–7.5.',
-      'Unlike most Corydoradinae it spends much time in midwater and can form mixed schools with similarly sized small characins.',
-      'Distinguish from G. pygmaeus by the dark diamond-shaped caudal-peduncle spot rather than a dark lateral stripe.',
-      'Keep a group; provide very small sinking foods and suitable fine foods in the midwater. Do not allow larger fish to outcompete it.',
-      'Species-specific spawning and fry-rearing details remain to be researched.',
-      'Image: AquariaNR, CC BY-SA 3.0 Germany, Wikimedia Commons file Corydoras hastatus.jpg.'
-    ],
+
+
+
+
+
     imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Corydoras_hastatus.jpg?width=900',
     imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Corydoras_hastatus.jpg',
     imageCredit: 'AquariaNR',
     imageLicense: 'CC BY-SA 3.0 Germany',
     imageStatus: 'needs_review',
     imageNotes: 'Exact-species Commons file identifies Corydoras hastatus and records CC BY-SA 3.0 Germany. This is the only reuse-cleared exact-species Commons image located in this pass; it is soft/low-resolution at 800 × 600 and is retained only as a temporary listing image pending a sharper licensed replacement.',
-    reviewedOn: '2026-12-25',
+
     batch: 54,
-    status: 'Research candidate — not verified for stocking advice',
-    profile: {
-      identification: 'Tiny armoured catfish with a distinct dark, roughly diamond-shaped marking at the caudal peduncle; it is an active midwater swimmer.',
-      origin: 'Amazon and Río Paraguay basins in Brazil, Bolivia, Paraguay and northeastern Argentina.',
-      habitat: 'Small freshwater streams and tributaries across the Amazon and Paraguay systems; often swims in open water rather than remaining on the bottom.',
-      aquariumRequirements: 'Reference base 60 × 30 cm for a group. Keep 20–26 °C and pH 6.0–7.5. Provide dense fine-leaved plants, gentle flow, open midwater and excellent water quality.',
-      suitableTankmates: 'Very small, peaceful characins and other tiny fish that share its water requirements and will not outcompete it for food.',
-      incompatibleSpecies: 'Medium or large fish that may eat it, boisterous species and fast feeders that prevent it accessing small foods.',
-      commonProblems: 'Being outcompeted for food, keeping too few individuals, poor water quality and confusion with G. pygmaeus.',
-      communitySuitability: { verdict: 'Conditional', reason: 'Suitable only with very small peaceful tankmates and a deliberate feeding plan; many standard community fish are too large.' },
-      reproduction: {
-        breedingConditions: 'A species-specific captive breeding protocol was not confirmed in the sources checked.',
-        eggsOrYoung: 'Egg and fry details remain unverified for this profile.',
-        parentalCare: 'Unknown from the sources checked; do not infer parental care.'
-      },
-      southAfricaStatus: 'South African import, possession and invasive-species status has not been checked for this profile.',
-      researchStatus: 'Care and identification draft based on specialist genus/group data. Reproduction and South African legal review remain outstanding.'
-    }
-  },
+    status: 'Research candidate — not verified for stocking advice'},
   {
     id: 'brochis-arcuata',
     commonName: 'Skunk Cory',
@@ -160,47 +79,20 @@ export const CORYDORAS_RESEARCH_ADDITIONS: CatalogueResearchCandidate[] = [
     subcategory: 'Corydoras & Aspidoras',
     waterTypes: ['Freshwater'],
     aliases: ['Corydoras arcuatus', 'C020', 'Arched Cory'],
-    summary: 'Skunk Cory (C020), an armoured catfish from the middle Rio Juruá and Rio Javari drainages in Brazil and Peru, and streams north of Leticia in Colombia. Its dark arched stripe gives rise to the skunk and arched Cory names.',
-    caution: 'Current specialist taxonomy places this species in Brochis, not Corydoras. It can be confused with Hoplisoma urucu and other arched-stripe Corydoradinae; check where the stripe ends.',
-    sourceUrl: 'https://www.seriouslyfish.com/group/armoured-catfishes',
-    references: ['https://www.seriouslyfish.com/group/armoured-catfishes', 'https://commons.wikimedia.org/wiki/File:Corydoras_arcuatus_PiaH.jpg'],
-    researchNotes: [
-      'Accepted current name: Brochis arcuata; former combination: Corydoras arcuatus; hobby code C020.',
-      'Middle Rio Juruá and Rio Javari drainages in Brazil and Peru, plus streams north of Leticia in Colombia.',
-      'Seriously Fish: up to 55 mm standard length; 20–28 °C; pH 5.0–7.5. A minimum base size was not specified in the source used.',
-      'Peaceful, group-dwelling bottom fish; keep a group and use fine sand or clean rounded substrate.',
-      'The dark arched stripe can be confused with Hoplisoma urucu, where the stripe ends behind the eye, and larger long-snouted species.',
-      'Use sinking prepared foods and varied small frozen/live foods; do not rely on scavenging.',
-      'Species-specific breeding conditions and fry details remain to be researched.',
-      'Image: Pia Helminen, GNU Free Documentation License 1.2 or later, Wikimedia Commons file Corydoras arcuatus PiaH.jpg.'
-    ],
+
+
+
+
+
     imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Corydoras_arcuatus_PiaH.jpg?width=900',
     imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Corydoras_arcuatus_PiaH.jpg',
     imageCredit: 'Pia Helminen',
     imageLicense: 'GNU Free Documentation License 1.2 or later',
     imageStatus: 'needs_review',
     imageNotes: 'Exact-species Commons file identifies Skunk Cory; GNU FDL 1.2 or later recorded. Visual review and attribution format remain pending.',
-    reviewedOn: '2026-12-25',
+
     batch: 54,
-    status: 'Research candidate — not verified for stocking advice',
-    profile: {
-      identification: 'Corydoradine with a dark, arched stripe running along the upper flank. Compare the stripe termination with similar Hoplisoma species before confirming identity.',
-      origin: 'Middle Rio Juruá and Rio Javari drainages in Brazil and Peru, plus streams north of Leticia in Colombia.',
-      habitat: 'Freshwater upper Amazon tributaries and associated river habitats; detailed microhabitat evidence was not established in this pass.',
-      aquariumRequirements: 'Keep 20–28 °C and pH 5.0–7.5. The specialist group page did not provide a minimum aquarium footprint; choose a tank with sufficient floor area for a social group.',
-      suitableTankmates: 'Peaceful Amazonian fish of compatible size and water requirements.',
-      incompatibleSpecies: 'Large predators, aggressive bottom fish and tankmates that monopolise sinking food.',
-      commonProblems: 'Confusion with similar arched-stripe species, inadequate group size, dirty substrate and relying on leftover food.',
-      communitySuitability: { verdict: 'Yes', reason: 'Peaceful and suitable for a carefully planned community with compatible water conditions and enough bottom space.' },
-      reproduction: {
-        breedingConditions: 'A species-specific captive breeding protocol was not confirmed in the sources checked.',
-        eggsOrYoung: 'Egg and fry details remain unverified for this profile.',
-        parentalCare: 'Unknown from the sources checked.'
-      },
-      southAfricaStatus: 'South African import, possession and invasive-species status has not been checked for this profile.',
-      researchStatus: 'Basic taxonomy and care data populated from specialist group reference; tank footprint, reproduction and South African legal review remain outstanding.'
-    }
-  },
+    status: 'Research candidate — not verified for stocking advice'},
   {
     id: 'osteogaster-cw023',
     commonName: 'Orange Stripe Cory (CW023)',
@@ -209,43 +101,16 @@ export const CORYDORAS_RESEARCH_ADDITIONS: CatalogueResearchCandidate[] = [
     subcategory: 'Corydoras & Aspidoras',
     waterTypes: ['Freshwater'],
     aliases: ['Orange Stripe Corydoras', 'Corydoras sp. CW023', 'CW023'],
-    summary: 'Orange Stripe Cory (CW023), an undescribed Osteogaster from Peru. It is a distinct numbered trade/research form and must not be confused with Gold Laser Cory (CW010) or other unverified orange Cory trade labels.',
-    caution: 'CW023 is not a formally described species. Specialist sources disagree on its relationship to other Osteogaster forms; retain CW023 as the identifier and do not assign a species binomial.',
-    sourceUrl: 'https://www.scotcat.com/callichthyidae/osteogaster_sp_cw023.htm',
-    references: ['https://www.scotcat.com/callichthyidae/osteogaster_sp_cw023.htm', 'https://catfishstudygroup.org/pdf/journal/2017_2.pdf#page=24', 'https://www.fishkeeper.co.uk/fish/freshwater/catfish/orange-cory'],
-    researchNotes: [
-      'CW023 is commonly called Orange Stripe Cory. Some sources also use Orange Laser or Red Laser, but the generic Orange Laser trade name is inconsistently applied and is kept in a separate unresolved record.',
-      'Current genus placement is Osteogaster; CW023 remains undescribed and should not be assigned a formal species name.',
-      'ScotCat records Peru as its origin, male size about 5.5 cm and female size about 6 cm, temperature 22–26 °C and pH 6.0–7.2.',
-      'Specialist sources consider CW023 potentially close to O. aenea or O. melanotaenia; its exact relationships remain unresolved.',
-      'Keep CW023 separate from Gold Laser Cory CW010. CW010 and CW023 have different shoulder-stripe patterns and are distinct hobby identifiers.',
-      'Peaceful group-dwelling fish; use soft sand, clean water, sinking foods and small-to-medium peaceful tankmates.',
-      'Breeding information is incomplete; do not copy a confirmed species breeding protocol from O. aenea.',
-      'No photograph is assigned because the specialist photos located were not verified as reusable under a licence for this catalogue.'
-    ],
-    reviewedOn: '2026-12-25',
+
+
+
+
+
+
     batch: 54,
     imageStatus: 'no_match_found',
     imageNotes: 'Species-specific photos located on specialist sources, but no reuse licence verified. Keep image blank rather than using a mismatched CW010 or Bronze Cory image.',
-    status: 'Research candidate — not verified for stocking advice',
-    profile: {
-      identification: 'Undescribed Osteogaster form identified by CW023. The orange stripe is typically shorter and differently placed than the stripe of CW010; verify with specialist reference images and locality.',
-      origin: 'Peru, South America.',
-      habitat: 'Species-specific field habitat details remain limited because CW023 has not been formally described.',
-      aquariumRequirements: 'ScotCat reports 22–26 °C and pH 6.0–7.2, with adult sizes around 5.5 cm for males and 6 cm for females. Use fine sand, clean well-oxygenated water and adequate floor space for a group. A reliable hardness range and minimum footprint were not confirmed.',
-      suitableTankmates: 'Small-to-medium peaceful tetras, rasboras and danios with compatible water requirements; a species-focused aquarium is also appropriate.',
-      incompatibleSpecies: 'Large predators, aggressive bottom-dwellers and fish that compete strongly for sinking foods.',
-      commonProblems: 'Confusion with CW010 Gold Laser, CW009 Green Laser and other orange Cory trade labels; insufficient group size and poor substrate hygiene.',
-      communitySuitability: { verdict: 'Conditional', reason: 'Reported as peaceful, but its exact identity and full husbandry profile remain provisional.' },
-      reproduction: {
-        breedingConditions: 'A species-specific captive breeding protocol was not established in the sources reviewed.',
-        eggsOrYoung: 'Egg and fry details remain unverified.',
-        parentalCare: 'Unknown from the sources reviewed.'
-      },
-      southAfricaStatus: 'South African import, possession and invasive-species status has not been checked for this profile.',
-      researchStatus: 'Provisional CW-number record populated from ScotCat and specialist catfish-group research. Full taxonomy, hardness, tank footprint, reproduction, legal review and image rights remain outstanding.'
-    }
-  },
+    status: 'Research candidate — not verified for stocking advice'},
   {
     id: 'orange-laser-cory-trade',
     commonName: 'Orange Laser Cory (trade name)',
@@ -254,19 +119,12 @@ export const CORYDORAS_RESEARCH_ADDITIONS: CatalogueResearchCandidate[] = [
     subcategory: 'Corydoras & Aspidoras',
     waterTypes: ['Freshwater'],
     aliases: ['Orange Laser Corydoras', 'Orange Laser'],
-    summary: 'Orange Laser Cory is an aquarium-trade name used for orange-striped Corydoradinae fish. The name alone does not establish a species or CW number, so this remains a separate unresolved trade-name record.',
-    caution: 'Do not automatically identify Orange Laser as unverified orange trade forms, Gold Laser CW010 or Orange Stripe CW023. A photograph, locality and diagnostic pattern are required before assigning a scientific name or care profile.',
-    sourceUrl: 'https://www.thesprucepets.com/cory-species-1381075',
-    references: ['https://www.thesprucepets.com/cory-species-1381075', 'https://www.scotcat.com/callichthyidae/osteogaster_sp_cw023.htm'],
-    researchNotes: [
-      'The Spruce Pets article uses Orange Laser Cory as a trade/common name and notes that the exact lineage may vary.',
-      'The term is not a formal species name and should not be treated as a synonym for any one CW number without specimen-level evidence.',
-      'Keep this record separate from unverified orange trade forms, Gold Laser Cory CW010 and Orange Stripe Cory CW023.',
-      'No species-specific adult size, water parameters, diet, group size, breeding pattern or compatibility profile can be assigned safely while the identity is unresolved.',
-      'Do not copy the Bronze Cory / Osteogaster aenea profile onto an unidentified Orange Laser trade fish.',
-      'No photograph assigned: a generic orange Cory image could misidentify the trade form.'
-    ],
-    reviewedOn: '2026-12-25',
+
+
+
+
+
+
     batch: 54,
     imageStatus: 'no_match_found',
     imageNotes: 'No specimen-confirmed, reuse-cleared image found for the generic Orange Laser trade name. Do not substitute CW010, CW023, Bronze or unverified orange trade forms photos.',
@@ -281,11 +139,11 @@ export const CORYDORAS_RESEARCH_ADDITIONS: CatalogueResearchCandidate[] = [
     subcategory: 'Corydoras & Aspidoras',
     aliases: ['Corydoras paleatus', 'Peppered Corydoras', 'Peppered catfish'],
     waterTypes: ['Freshwater'],
-    summary: 'Peppered Cory, a southern South American armoured catfish found in Brazil, Uruguay, Paraguay and Argentina. The current accepted combination is Hoplisoma paleatum; Corydoras paleatus remains a familiar synonym.',
-    caution: 'Keep a social group over fine sand or smooth rounded substrate with clean, oxygenated water. It tolerates cooler conditions than many tropical Corydoradinae. This is a research candidate, not a completed stocking recommendation.',
-    sourceUrl: 'https://www.seriouslyfish.com/species/hoplisoma-paleatum',
-    references: ['https://www.seriouslyfish.com/species/hoplisoma-paleatum', 'https://www.fishbase.org/summary/Hoplisoma_paleatum.html', 'https://commons.wikimedia.org/wiki/File:Hoplisoma_paleatum_Natural_History_Museum_University_of_Pisa.jpg'],
-    researchNotes: ['Current combination: Hoplisoma paleatum; former combination: Corydoras paleatus.', 'The assigned photograph is captioned as Hoplisoma paleatum by the Natural History Museum, University of Pisa.', 'Photo author: Mattia Nocciola, on behalf of the Natural History Museum of the University of Pisa. Licence: CC BY-SA 4.0.', 'Photo is assigned for catalogue display; final in-app visual check remains pending.'],
+
+
+
+
+
     imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Hoplisoma_paleatum_Natural_History_Museum_University_of_Pisa.jpg?width=900',
     imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Hoplisoma_paleatum_Natural_History_Museum_University_of_Pisa.jpg',
     imageCredit: 'Mattia Nocciola / Natural History Museum, University of Pisa',
@@ -293,7 +151,7 @@ export const CORYDORAS_RESEARCH_ADDITIONS: CatalogueResearchCandidate[] = [
     imageStatus: 'needs_review',
     imageReviewedAt: '2026-12-25',
     imageNotes: 'Exact species named in the Commons caption and file description. Licence is CC BY-SA 4.0. Photograph visually inspected; fish is clear enough for the catalogue listing. Final app rendering still needs live verification.',
-    reviewedOn: '2026-12-25',
+
     batch: 54,
     status: 'Research candidate — not verified for stocking advice'
   },
@@ -305,18 +163,18 @@ export const CORYDORAS_RESEARCH_ADDITIONS: CatalogueResearchCandidate[] = [
     subcategory: 'Corydoras & Aspidoras',
     aliases: ['Corydoras julii', 'Leopard Cory'],
     waterTypes: ['Freshwater'],
-    summary: 'Julii Cory, a spotted armoured catfish from coastal rivers in northeastern Brazil. It is frequently confused with the Three-lined Cory (Hoplisoma trilineatum), especially in aquarium-trade fish.',
-    caution: 'Confirm the identity of individual fish carefully; many fish sold as Julii Cory are H. trilineatum. The assigned image is labelled Corydoras julii by its source, but visual identity review remains pending.',
-    sourceUrl: 'https://www.seriouslyfish.com/species/hoplisoma-julii',
-    references: ['https://www.seriouslyfish.com/species/hoplisoma-julii', 'https://www.fishbase.se/Fieldguide/FieldGuideSummary.php?c_code=076&genusname=Hoplisoma&speciesname=julii', 'https://commons.wikimedia.org/wiki/File:Corydoras_julii.jpg'],
-    researchNotes: ['Current combination: Hoplisoma julii; former combination: Corydoras julii.', 'Often confused with H. trilineatum in the aquarium trade; source image identity is not independently specimen-verified.', 'Assigned photo by Kai Schreiber; CC BY-SA 2.0.'],
+
+
+
+
+
     imageUrl: "https://commons.wikimedia.org/wiki/Special:FilePath/Corydoras_julii.jpg?width=900",
     imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Corydoras_julii.jpg",
     imageCredit: "Kai Schreiber",
     imageLicense: "CC BY-SA 2.0",
     imageStatus: "needs_review",
     imageNotes: "Exact-name Commons file identifies Corydoras julii; 3,395 × 2,266 px; CC BY-SA 2.0. Species is often confused with H. trilineatum, so specimen-level visual review remains pending.",
-    reviewedOn: '2026-12-25',
+
     batch: 54,
     status: 'Research candidate — not verified for stocking advice'
   },
@@ -328,18 +186,18 @@ export const CORYDORAS_RESEARCH_ADDITIONS: CatalogueResearchCandidate[] = [
     subcategory: 'Corydoras & Aspidoras',
     aliases: ['Corydoras metae', 'Masked Cory'],
     waterTypes: ['Freshwater'],
-    summary: 'Bandit or Masked Cory, an armoured catfish endemic to the upper Río Meta basin in Colombia. Its distinctive dark oblique bar crosses the eye and runs toward the base of the tail.',
-    caution: 'Keep a group in a well-maintained aquarium with fine sand and stable water. The species has a restricted range and is assessed as Vulnerable; sourcing deserves care. Image identity is based on the Commons file caption and still needs visual review in the app.',
-    sourceUrl: 'https://www.seriouslyfish.com/species/hoplisoma-metae/',
-    references: ['https://www.seriouslyfish.com/species/hoplisoma-metae/', 'https://www.fishbase.se/Fieldguide/FieldGuideSummary.php?c_code=170&genusname=Hoplisoma&speciesname=metae', 'https://commons.wikimedia.org/wiki/File:Acuario.jpg'],
-    researchNotes: ['Current combination: Hoplisoma metae; former combination: Corydoras metae.', 'Endemic to the upper Río Meta basin in eastern Colombia.', 'Global IUCN status reported as Vulnerable (2020).', 'Assigned photo by Gonzalo Valenzuela; CC BY-SA 2.0.'],
+
+
+
+
+
     imageUrl: "https://commons.wikimedia.org/wiki/Special:FilePath/Acuario.jpg?width=900",
     imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Acuario.jpg",
     imageCredit: "Gonzalo Valenzuela",
     imageLicense: "CC BY-SA 2.0",
     imageStatus: "needs_review",
     imageNotes: "Commons caption identifies Corydoras metae; 2,592 × 1,944 px; CC BY-SA 2.0. Exact taxon and licence confirmed from file page; final app visual review remains pending.",
-    reviewedOn: '2026-12-25',
+
     batch: 54,
     status: 'Research candidate — not verified for stocking advice'
   },
@@ -351,18 +209,18 @@ export const CORYDORAS_RESEARCH_ADDITIONS: CatalogueResearchCandidate[] = [
     subcategory: 'Corydoras & Aspidoras',
     aliases: ['Corydoras similis', 'Smudge Spot Cory'],
     waterTypes: ['Freshwater'],
-    summary: 'Similis Cory, also known as the Smudge Spot Cory, from the Rio Madeira basin in Brazil. Its diffuse dark marking near the tail helps distinguish it from similar Corydoradinae.',
-    caution: 'Use fine sand, clean substrate and suitable peaceful tankmates. The source photograph is small (437 × 480) but identifies Corydoras similis; final in-app visibility and image quality still need checking.',
-    sourceUrl: 'https://www.seriouslyfish.com/species/hoplisoma-simile',
-    references: ['https://www.seriouslyfish.com/species/hoplisoma-simile', 'https://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatget.asp?spid=60417', 'https://commons.wikimedia.org/wiki/File:Corydoras_similis.jpg'],
-    researchNotes: ['Current combination: Hoplisoma simile; former combination: Corydoras similis.', 'The source photograph is by Sergen Tuncer and is licensed CC BY 3.0.', 'The source image is modest resolution and should be replaced if a sharper reusable photograph is found.'],
+
+
+
+
+
     imageUrl: "https://commons.wikimedia.org/wiki/Special:FilePath/Corydoras_similis.jpg?width=900",
     imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Corydoras_similis.jpg",
     imageCredit: "Sergen Tuncer",
     imageLicense: "CC BY 3.0",
     imageStatus: "needs_review",
     imageNotes: "Exact-name Commons file depicts Corydoras similis; CC BY 3.0. Source file is only 437 × 480 px (37 KB), so assigned as a temporary listing image; replace when a sharper permission-cleared image is available.",
-    reviewedOn: '2026-12-25',
+
     batch: 54,
     status: 'Research candidate — not verified for stocking advice'
   },
