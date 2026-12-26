@@ -715,7 +715,7 @@ function App() {
                                           3: [['Aquarium size and usable footprint', profile.adultSizeAndFootprint]],
                                           4: [['Water parameters and stability', profile.waterAndStability]],
                                           5: [['Substrate, flow, oxygen and aquarium layout', profile.flowOxygenSubstrate]],
-                                          6: [['Diet and nutrition overview', profile.dietAndHealth]],
+                                          6: categoryNumber === 6 && profile.dietAndHealth.startsWith('Beginner food suggestions only') ? [['Diet and nutrition overview', profile.dietAndHealth]] : [],
                                           7: [['Social structure and behaviour', profile.socialBehaviour]],
                                           8: [['Community suitability — ' + profile.communitySuitability.verdict, profile.communitySuitability.reason]],
                                           9: [['Breeding and reproduction', profile.breeding]],
