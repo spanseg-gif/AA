@@ -210,7 +210,6 @@ test('expanded fish profiles render readable one-answer-per-entry blocks without
   assert.ok(app.includes('.split(/(?<=[.!?])\\s+(?=[A-Za-z0-9])/'), 'Profile prose must split into separate readable sentences');
   assert.ok(app.includes('capitaliseInitial(prefix, text)') && app.includes('capitaliseInitial(\'\', text)'), 'Sentence beginnings must be capitalised consistently');
   assert.ok(app.includes('notes.flatMap((note, noteIndex) => note.notes.flatMap'));
-  assert.ok(app.includes('const feedingCategoryForText = (value: string) =>'), 'Feeding text must be routed into the approved subcategories');
   assert.ok(app.includes('const feedingGroups = categoryNumber === 6'), 'All feeding entries must be grouped beneath their subcategory headings');
   assert.ok(app.includes('feedingGroups.map(group =>'), 'Grouped feeding entries must be rendered in the expanded profile');
   assert.ok(app.includes('return readableParts(rawValue).map((part, partIndex) => {') && app.includes('const resolvedLabel = feedingSubcategoryFor(part, rawLabel)'), 'Combined feeding notes must be split first and each statement routed independently into the nine approved fields');
