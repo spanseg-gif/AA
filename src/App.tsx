@@ -743,7 +743,7 @@ function App() {
                                         const notes = (profile.appliedResearchNotes || []).flatMap(note => {
                                           const routedItems = note.notes.filter(item => {
                                             const colon = item.indexOf(':');
-                                            const rawLabel = colon > 0 && colon < 90 ? item.slice(0, colon).trim() : '';
+                                            const rawLabel = colon > 0 && colon < 90 ? displayItem.slice(0, colon).trim() : '';
                                             return researchCategoryForLabel(rawLabel, note.section) === categoryNumber;
                                           });
                                           return routedItems.length ? [{ ...note, notes: routedItems }] : [];
@@ -811,6 +811,17 @@ function App() {
                                             return { label: waterParameterLabel(match[1]), value };
                                           }).filter(item => item.value);
                                         };
+                                        // Sex-specific adult sizes are hidden across every fish profile unless species-specific evidence has been explicitly reviewed and approved. Add an ID only after a reliable source establishes a real size difference on a comparable measurement basis.
+                                        const verifiedSexSpecificSizeSpecies = new Set<string>([]);
+                                        const hasVerifiedSexSpecificSizeEvidence = verifiedSexSpecificSizeSpecies.has(profile.id);
+                                        const isUnverifiedSexSpecificSize = (label: string, value: string) => {
+                                          if (hasVerifiedSexSpecificSizeEvidence) return false;
+                                          const combined = (label + ': ' + value).toLowerCase();
+                                          return /adult\\s+(?:male|female)\\s+size|adult\\s+size\\s*[—:-]\\s*(?:male|female)|(?:males?|females?)\\b[^.!?;]{0,100}\\b\\d+(?:\\.\\d+)?\\s*(?:mm|cm|inches|inch)\\b|\\b\\d+(?:\\.\\d+)?\\s*(?:mm|cm|inches|inch)\\b[^.!?;]{0,100}\\b(?:males?|females?)\\b|(?:males?|females?)\\s+(?:grow|reach|become|are|can be|tend to be)\\s+(?:significantly\\s+)?(?:larger|smaller|longer|shorter)\\b/i.test(combined);
+                                        };
+                                        const normaliseSexDifferenceText = (value: string) => value
+                                          .replace(/males?\\s+grow\\s+larger\\s+and\\s+females?\\s+become\\s+rounder/gi, 'Females become rounder')
+                                          .replace(/females?\\s+(?:tend to be\\s+)?larger and broader-bodied than males?/gi, 'Females may be broader-bodied than males');
                                         const normaliseCoryLabel = (category: number, rawLabel: string) => {
                                           const label = rawLabel.toLowerCase();
                                           if (category === 2) {
@@ -842,9 +853,14 @@ function App() {
                                           );
                                         });
                                         const noteEntries = deduplicateEntries(notes.flatMap((note, noteIndex) => note.notes.flatMap((item, itemIndex) => {
-                                          const colon = item.indexOf(':');
+                                          if (categoryNumber === 2 && isUnverifiedSexSpecificSize('', item)) {
+                                            const shapeOnly = normaliseSexDifferenceText(item);
+                                            if (!shapeOnly || isUnverifiedSexSpecificSize('', shapeOnly)) return [];
+                                          }
+                                          const displayItem = categoryNumber === 2 ? normaliseSexDifferenceText(item) : item;
+                                          const colon = displayItem.indexOf(':');
                                           const rawLabel = colon > 0 && colon < 90 ? item.slice(0, colon).trim() : '';
-                                          const rawValue = colon > 0 && colon < 90 ? item.slice(colon + 1).trim() : item;
+                                          const rawValue = colon > 0 && colon < 90 ? displayItem.slice(colon + 1).trim() : displayItem;
                                           const feedingLabel = categoryNumber === 6 ? feedingSubcategoryFor(rawValue, rawLabel) : '';
                                           const resolvedFeedingLabel = feedingLabel || (categoryNumber === 6 ? feedingCategoryForText(rawValue) : '');
                                           const expanded = categoryNumber === 4
@@ -867,7 +883,8 @@ function App() {
                                             label: capitaliseEntry(label),
                                             value: capitaliseEntry(part)
                                           })))
-                                          .filter(field => Boolean(field.value.trim()));
+                                          .filter(field => Boolean(field.value.trim()))
+                                          .filter(field => !(categoryNumber === 2 && isUnverifiedSexSpecificSize(field.label, field.value)));
                                         const groupEntries = (entries: { key: string; label: string; value: string }[]) =>
                                           deduplicateEntries(entries).reduce((groups, entry) => {
                                             let group = groups.find(item => item.label === entry.label);
