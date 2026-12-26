@@ -184,7 +184,7 @@ test('expanded fish profiles render readable one-answer-per-entry blocks without
   assert.match(app, /className="fish-field-entry"/);
   assert.ok(app.includes('<strong>{field.label}</strong><p>{field.value}</p>'));
   assert.ok(app.includes('value: capitaliseEntry(colon > 0 && colon < 90 ? part.slice(colon + 1).trim() : part)'));
-  assert.match(css, /\\.fish-field-entry p\\{[^}]*line-height:1\\.65[^}]*white-space:normal/);
+  assert.match(css, /\.fish-field-entry p\{[^}]*line-height:1\.65[^}]*white-space:normal/);
   assert.ok(css.includes('.fish-research-category[open]>.fish-field-list{max-height:none;overflow:visible;}'));
-  assert.doesNotMatch(app, /isCorydorasProfile && notes\\.length > 0/);
+  assert.doesNotMatch(app, /isCorydorasProfile && notes\.length > 0/);
 });
