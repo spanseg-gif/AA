@@ -348,7 +348,7 @@ function App() {
     const labels = currentCategory.id === 'plants'
       ? [...new Set([...currentCategory.subcategories, ...visiblePlantPreviewRecords.map(record => record.subcategory), ...visiblePlantLegalReviewRecords.map(record => record.subcategory)])]
       : currentCategory.id === 'fish'
-        ? [...new Set(['All Fish Listings', ...currentCategory.subcategories, ...discoveredGroups, ...fishPreviewGroups])]
+        ? [...new Set([...currentCategory.subcategories, ...discoveredGroups, ...fishPreviewGroups])]
         : [...new Set([...currentCategory.subcategories, ...discoveredGroups, ...fishPreviewGroups])];
     return labels.filter(item => item.toLowerCase().includes(directorySearch.toLowerCase()));
   }, [currentCategory, currentWaterType, directorySearch, visiblePlantPreviewRecords, visiblePlantLegalReviewRecords]);
