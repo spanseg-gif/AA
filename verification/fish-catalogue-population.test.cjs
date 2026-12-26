@@ -223,6 +223,8 @@ test('expanded fish profiles render readable one-answer-per-entry blocks without
   assert.ok(data.includes("Body shape and distinguishing features: '+review.physical"), 'Physical traits must be separated from aquarium size');
   assert.ok(data.includes('review.aquariumSize'), 'Species-specific aquarium size notes must be placed in the aquarium category');
   assert.ok(data.includes('...(base.appliedResearchNotes || [])'), 'Species overlays must preserve the shared Corydoras template category notes');
+  assert.ok(data.includes("...(base.appliedResearchNotes || []).filter(note => note.section !== '4. Water parameters')"), 'Species-specific water values must not be mixed with generic group placeholders');
+  assert.ok(app.includes('Ideal breeding temperature|Breeding temperature|Spawning temperature'), 'Breeding-temperature values must share the Water temperature heading');
   assert.ok(data.includes("notes:[...(review.aquariumSize ? ['Species-specific aquarium size: '+review.aquariumSize] : [])]"), 'Species-specific aquarium size must supplement, not replace, the shared aquarium guidance');
   assert.ok(app.includes("categoryNumber === 6 && profile.dietAndHealth.startsWith('Beginner food suggestions only')"), 'Generic diet summaries must not repeat detailed feeding guidance');
 

@@ -787,7 +787,7 @@ function App() {
                                         const feedingSubcategoryFor = (value: string) => feedingCategoryForText(value);
                                         const waterParameterLabel = (rawLabel: string) => {
                                           const label = rawLabel.toLowerCase();
-                                          if (/^temp|temperature/.test(label)) return 'Water temperature';
+                                          if (/temperature|^temp/.test(label)) return 'Water temperature';
                                           if (/^ph\b/.test(label)) return 'pH';
                                           if (/^gh\b|general hardness/.test(label)) return 'General hardness (GH)';
                                           if (/^kh\b|carbonate hardness/.test(label)) return 'Carbonate hardness (KH)';
@@ -810,7 +810,7 @@ function App() {
                                             { label: 'Nitrite', value: rawValue }
                                           ];
                                           const combined = (/^(common-ground care guidance|water parameters and stability)$/i.test(rawLabel) ? rawValue : (rawLabel ? rawLabel + ': ' : '') + rawValue);
-                                          const pattern = /(?:^|[;.]\s*)(Temperature|Temp\.?|pH|GH|KH|TDS|Ammonia(?: and nitrite)?|Nitrite|Nitrate|Salinity|Water stability)\s*(?:\([^)]*\))?\s*(?:—\s*[^:.;]{0,90})?:?\s*/gi;
+                                          const pattern = /(?:^|[;.]\s*)(Ideal breeding temperature|Breeding temperature|Spawning temperature|Temperature|Temp\.?|pH|GH|KH|TDS|Ammonia(?: and nitrite)?|Nitrite|Nitrate|Salinity|Water stability)\s*(?:\([^)]*\))?\s*(?:—\s*[^:.;]{0,90})?:?\s*/gi;
                                           const matches = [...combined.matchAll(pattern)];
                                           if (!matches.length) return [{ label: waterParameterLabel(rawLabel), value: rawValue }];
                                           return matches.map((match, index) => {
