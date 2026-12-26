@@ -784,8 +784,12 @@ export const CORYDORAS_RESEARCH_ADDITIONS: CatalogueResearchCandidate[] = [
       "The display title is a working English catalogue label unless a recognised vernacular is stated above; it is not asserted to be an official common name. Wikimedia Commons category discovery material exists, but an individual file, exact species match, creator and reuse licence have not yet been cleared. No photograph is assigned pending that review."
     ],
     "reviewedOn": "2026-12-26",
-    "imageStatus": "permission_required",
-    "imageNotes": "No image assigned. Review an individual Wikimedia Commons file for exact taxon match, creator and licence before use.",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Corydoras_napoensis.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Corydoras napoensis.jpg",
+    "imageCredit": "BRKOSLAV SEVERNÍ",
+    "imageLicense": "CC0 1.0",
+    "imageStatus": "needs_review",
+    "imageNotes": "Commons file identifies Corydoras napoensis; 4,128 × 3,096 px; creator BRKOSLAV SEVERNÍ dedicated the photograph to CC0 1.0. Original taxon combination retained in the file name; rendered-image check remains pending.",
     "status": "Research candidate — not verified for stocking advice"
   },
   {
