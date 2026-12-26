@@ -64,7 +64,7 @@ test('all 733 fish receive a standard research profile and visible checklist', (
   assert.match(catalogue, /FISH_RESEARCH_PROFILES\[entry\.id\] \|\| \(placement\.subcategory === 'Corydoras & Aspidoras'[\s\S]*?createPendingFishResearchProfile\(entry\.id\)\)/);
   assert.match(catalogue, /researchChecklist: FISH_RESEARCH_CHECKLIST\.map/);
   assert.match(profiles, /export const FISH_RESEARCH_CHECKLIST = \[/);
-  assert.match(profiles, /adult length and body mass/i);
+  assert.match(profiles, /Adult size — male/);
   assert.match(profiles, /South African import, possession, collection/i);
   assert.match(app, /Main fish research template/);
   const checklistStart = profiles.indexOf('export const FISH_RESEARCH_CHECKLIST = [');
