@@ -709,12 +709,12 @@ function App() {
                                         const categoryNumber = Number((section.section.match(/^\d+/) || ['0'])[0]);
                                         const profile = record.researchProfile!;
                                         const mappedFields: Record<number, [string, string][]> = {
-                                          1: [['Identification and classification', profile.identification]],
-                                          2: [],
-                                          3: [['Adult size and aquarium footprint', profile.adultSizeAndFootprint], ['Natural range and habitat', profile.originAndHabitat]],
-                                          4: [['Water chemistry and stability', profile.waterAndStability]],
-                                          5: [['Flow, oxygen, substrate and aquascape', profile.flowOxygenSubstrate]],
-                                          6: [['Diet, nutrition and health notes', profile.dietAndHealth]],
+                                          1: [['Identification and classification', profile.identification], ['Natural range and habitat', profile.originAndHabitat]],
+                                          2: [['Adult size and sex differences', profile.adultSizeAndFootprint], ['Lifespan, growth and sourcing', profile.lifespanGrowthSourcing]],
+                                          3: [['Aquarium size and usable footprint', profile.adultSizeAndFootprint]],
+                                          4: [['Water parameters and stability', profile.waterAndStability]],
+                                          5: [['Substrate, flow, oxygen and aquarium layout', profile.flowOxygenSubstrate]],
+                                          6: [['Feeding and nutrition', profile.dietAndHealth]],
                                           7: [['Social structure and behaviour', profile.socialBehaviour]],
                                           8: [['Community suitability — ' + profile.communitySuitability.verdict, profile.communitySuitability.reason]],
                                           9: [['Breeding and reproduction', profile.breeding]],
@@ -735,12 +735,10 @@ function App() {
                                             (categoryNumber === 8 && (label.includes('compatib') || label.includes('tankmate'))) ||
                                             (categoryNumber === 10 && (label.includes('health') || label.includes('disease')));
                                         });
-                                        const isCorydorasProfile = record.subcategory === 'Corydoras & Aspidoras' && !record.scientificName?.startsWith('Aspidoras');
-                                        // Corydoras research notes already contain the approved field-labelled
-                                        // entries. Do not print the broad profile summary a second time
-                                        // beside those same facts; retain it only where that category has
-                                        // no applied field entries.
-                                        const fields = (isCorydorasProfile && notes.length > 0 ? [] : (mappedFields[categoryNumber] || []))
+                                        // Always show the full structured profile fields. Applied research
+                                        // notes are additional individually listed details, never a replacement
+                                        // for the profile information above.
+                                        const fields = (mappedFields[categoryNumber] || [])
                                           .filter(([, value]) => Boolean(value && value.trim()));
                                         return <details className="fish-research-category" key={section.section}>
                                           <summary><span className="fish-research-category-title">{section.section}</span><span className="fish-research-category-hint">Tap to expand</span></summary>
