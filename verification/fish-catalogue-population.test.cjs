@@ -216,7 +216,7 @@ test('expanded fish profiles render readable one-answer-per-entry blocks without
   assert.match(data, /Remove remaining prepared or frozen food before it decays or is left overnight/i, 'Feeding leftovers must have clear removal guidance');
   assert.ok(data.includes('Corydoras are not algae cleaners or a clean-up crew'), 'Feeding guidance must warn against treating Corydoras as a clean-up crew');
 
-  assert.ok(data.includes('Fry feeding frequency and first foods: Newly hatched fry can use their yolk sacs'));
+  assert.ok(data.includes('Fry feeding frequency and first foods: Newly hatched fry generally use the yolk sac before external feeding begins'), 'Fry guidance must describe the yolk-sac stage before external feeding');
   assert.ok(data.includes('Feeding behaviour, food access and feeding management:') && data.includes('remove uneaten food before it decomposes'), 'Feeding access and leftover removal must remain covered in the approved management subsection');
 
   for (const label of ['Adult feeding frequency','Juvenile feeding frequency','Fry feeding frequency and first foods','Breeding and recovery feeding','Portion sizes and signs of inadequate or excessive feeding','Food variety, suitable food types, rotation and nutritional balance','Food size, preparation and suitable prepared foods','Natural diet, feeding classification and feeding adaptations','Feeding behaviour, food access and feeding management']) assert.ok(data.includes(label + ':'), `Missing approved feeding content: ${label}`);
