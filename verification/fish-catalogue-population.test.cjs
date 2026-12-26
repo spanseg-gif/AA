@@ -150,6 +150,26 @@ test('Corydoradinae group findings are applied to all relevant Corydoras profile
 });
 
 
+
+test('28 approved Corydoradinae additions are present as research candidates with no unverified photos', () => {
+  const additions = fs.readFileSync(path.join(root, 'src/data/corydoras-research-additions.ts'), 'utf8');
+  const ids = [
+    'corydoras-acutus','brochis-agassizii','hoplisoma-armatum','hoplisoma-cruziense',
+    'brochis-delphax','hoplisoma-duplicareum','gastrodermus-elegans','hoplisoma-griseum',
+    'hoplisoma-guianense','hoplisoma-habrosum','brochis-haraldschultzi','brochis-imitator',
+    'hoplisoma-kanei','brochis-leopardus','hoplisoma-leucomelas','hoplisoma-loxozonum',
+    'osteogaster-melanotaenia','hoplisoma-melini','gastrodermus-napoensis','hoplisoma-nattereri',
+    'brochis-pantanalensis','hoplisoma-punctatum','brochis-reticulata','hoplisoma-schwartzi',
+    'brochis-seussi','corydoras-simulatus','gastrodermus-undulatus','osteogaster-zygata'
+  ];
+  assert.equal(entries.filter(entry => entry.group === 'Corydoras & Aspidoras').length, 51);
+  for (const id of ids) {
+    assert.ok(entries.some(entry => entry.id === id), `Missing approved Corydoradinae listing: ${id}`);
+    assert.ok(additions.includes(`"id": "${id}"`), `Missing research candidate source: ${id}`);
+  }
+  assert.match(additions, /No photograph is assigned pending that review/);
+});
+
 test('Corydoras detail pages use one green field list per category without repeating profile summaries', () => {
   assert.match(app, /Species research — one 12-category profile/);
   assert.match(app, /isCorydorasProfile && notes\.length > 0 \? \[\] : \(mappedFields\[categoryNumber\] \|\| \[\]\)/);
