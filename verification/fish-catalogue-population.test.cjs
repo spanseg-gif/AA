@@ -66,7 +66,7 @@ test('all 733 fish receive a standard research profile and visible checklist', (
   assert.match(profiles, /export const FISH_RESEARCH_CHECKLIST = \[/);
   assert.match(profiles, /Adult size — male/);
   assert.match(profiles, /South African import, possession, collection/i);
-  assert.match(app, /Complete 12-category research template/);
+  assert.match(app, /Species research — one 12-category profile/);
   const checklistStart = profiles.indexOf('export const FISH_RESEARCH_CHECKLIST = [');
   const checklistEnd = profiles.indexOf('] as const;', checklistStart);
   const masterChecklist = profiles.slice(checklistStart, checklistEnd);
@@ -74,7 +74,9 @@ test('all 733 fish receive a standard research profile and visible checklist', (
   for (const requiredField of ['Common name', 'Adult size — male', 'Suggested minimum aquarium volume', 'Recommended substrate', 'Suitable tankmates', 'Type of breeding and reproductive mode', 'Common diseases and health conditions', 'Overall difficulty level']) {
     assert.ok(masterChecklist.includes(requiredField), `Missing master-template field: ${requiredField}`);
   }
-  assert.match(app, /This same template appears on every fish/);
+  assert.equal((app.match(/Species research — one 12-category profile/g) || []).length, 1, 'Each fish detail must render one research template, not two');
+  assert.doesNotMatch(app, /Research still to complete — grouped by category|Complete 12-category research template/);
+  assert.match(app, /fish-preview-grid-detail/);
   assert.match(app, /record\.researchProfile\.researchChecklist/);
   assert.match(profiles, /verdict: 'Yes' \| 'Conditional' \| 'No' \| 'Not assessed'/);
 });
@@ -117,7 +119,7 @@ test('first fish research batch is attached to canonical records with source lin
   assert.match(catalogue, /researchProfile: \{[\s\S]*?FISH_RESEARCH_PROFILES\[entry\.id\] \|\| \(placement\.subcategory === 'Corydoras & Aspidoras'[\s\S]*?createPendingFishResearchProfile\(entry\.id\)\)/);
   assert.match(catalogue, /researchChecklist: FISH_RESEARCH_CHECKLIST\.map/);
   assert.match(app, /RESEARCH INCOMPLETE · OPEN ITEMS SHOWN/);
-  assert.match(app, /Research still to complete — grouped by category/);
+  assert.match(app, /Species research — one 12-category profile/);
 });
 
 test('freshwater fish groups do not show a confusing cross-water All Fish Listings option', () => {
@@ -139,9 +141,9 @@ test('Corydoradinae group findings are applied to all relevant Corydoras profile
   assert.match(profiles, /thin-walled, highly vascularised posterior intestine/);
   assert.match(profiles, /appliedResearchNotes/);
   assert.match(app, /Research still to complete — grouped by category/);
-  assert.match(app, /outstanding research fields/);
+  assert.match(app, /profile\.appliedResearchNotes/);
   assert.match(app, /currentCategory\.id === 'shrimp' \|\| currentCategory\.id === 'crustaceans'/);
   assert.match(app, /: currentCategory\.id === 'fish' \?/);
-  assert.match(app, /This same template appears on every fish\. Research values remain blank until species-specific evidence is established/);
+  assert.match(app, /Research fields in this category/);
   assert.ok(!catalogue.includes("entry.id !== 'aspidoras-raimundi' ? createCorydoradinaeResearchProfile('aspidoras-raimundi')"));
 });
