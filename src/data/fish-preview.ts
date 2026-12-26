@@ -224,7 +224,7 @@ export const FISH_PREVIEW_RECORDS: FishPreviewRecord[] = [
     difficulty: 'Beginner',
     temperature: '21–27 °C', pH: '6.0–8.0', hardness: '2–15 dGH',
     adultSize: 'Up to about 7.5 cm standard length',
-    beginnerNote: 'A beginner-friendly, peaceful bottom-dweller that spends much of its time searching the substrate for food.',
+    beginnerNote: 'A beginner-friendly Corydoradinae catfish that forages along the aquarium floor.',
     feedingNote: 'Offer quality sinking catfish pellets/wafers and a varied diet including suitable frozen/live foods such as bloodworm or Tubifex. Make sure the Cory receives its own food.',
     profile: {
       identification: 'A stocky, armoured catfish with a bronze-to-olive body that often shows a metallic green sheen. Look for the small barbels around the mouth and the typical Corydoras body shape. Colour varies between individuals and strains; albino Bronze Corys are pale with pinkish eyes.',
