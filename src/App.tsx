@@ -705,21 +705,21 @@ function App() {
                                         const profile = record.researchProfile!;
                                         const mappedFields: Record<number, [string, string][]> = {
                                           1: [['Identification and classification', profile.identification]],
-                                          2: [['Adult size and physical characteristics', profile.adultSizeAndFootprint], ['Growth and lifespan', profile.lifespanGrowthSourcing]],
-                                          3: [['Aquarium footprint and adult space needs', profile.adultSizeAndFootprint], ['Natural range and habitat', profile.originAndHabitat]],
+                                          2: [],
+                                          3: [['Adult size and aquarium footprint', profile.adultSizeAndFootprint], ['Natural range and habitat', profile.originAndHabitat]],
                                           4: [['Water chemistry and stability', profile.waterAndStability]],
                                           5: [['Flow, oxygen, substrate and aquascape', profile.flowOxygenSubstrate]],
-                                          6: [['Diet and nutrition', profile.dietAndHealth]],
+                                          6: [['Diet, nutrition and health notes', profile.dietAndHealth]],
                                           7: [['Social structure and behaviour', profile.socialBehaviour]],
                                           8: [['Community suitability — ' + profile.communitySuitability.verdict, profile.communitySuitability.reason]],
                                           9: [['Breeding and reproduction', profile.breeding]],
-                                          10: [['Health and medication considerations', profile.dietAndHealth]],
-                                          11: [['Sourcing and lifespan considerations', profile.lifespanGrowthSourcing], ['South African legal and collection status', profile.southAfricaLegal]],
-                                          12: [['Overall care assessment', profile.communitySuitability.reason]]
+                                          10: [],
+                                          11: [['South African legal and collection status', profile.southAfricaLegal]],
+                                          12: []
                                         };
                                         const notes = (profile.appliedResearchNotes || []).filter(note => {
                                           const label = note.section.toLowerCase();
-                                          return (categoryNumber === 3 && (label.includes('adult size') || label.includes('respiration') || label.includes('oxygen'))) ||
+                                          return (categoryNumber === 3 && label.includes('adult size')) ||
                                             (categoryNumber === 5 && (label.includes('substrate') || label.includes('respiration') || label.includes('oxygen'))) ||
                                             (categoryNumber === 7 && label.includes('social')) ||
                                             (categoryNumber === 9 && (label.includes('breeding') || label.includes('reproduction'))) ||
