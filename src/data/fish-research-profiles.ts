@@ -182,15 +182,73 @@ export function createPendingFishResearchProfile(id: string): FishResearchProfil
 
 const CORYDORADINAE_GROUP_RESEARCH = {
   reviewedOn: '2026-12-26',
-  adultSizeAndFootprint: 'Beginner guidance: 60 litres is a practical starting recommendation for a small group of commonly available Corydoras only when the aquarium has a suitable footprint, filtration and open bottom area. It is not a universal biological minimum and does not establish suitability for every species or group size. Assess each species by adult size, activity, number kept, bioload and usable floor dimensions; use a larger aquarium where those needs require it. Volume alone is not enough.',
-  flowOxygenSubstrate: 'Corydoras breathe primarily through their gills and can supplement oxygen uptake by gulping atmospheric air. The air passes through a thin-walled, highly vascularised posterior intestine where gas exchange occurs; residual gas is expelled through the vent. This is intestinal air breathing, not labyrinth breathing: Corydoras do not possess a labyrinth organ. Occasional brief surface gulps can be normal. Repeated or prolonged surfacing, several fish gasping together, rapid gill movement or lingering at the surface warrants checks of temperature, dissolved oxygen and surface movement, ammonia, nitrite and possible gill irritation or disease. Avoid a persistent surface film. Provide smooth fine sand or another demonstrably safe substrate, open bottom area for foraging and turning, and suitable cover without crowding the floor with hardscape.',
-  socialBehaviour: 'Corydoras are social, group-living catfish. Keep at least four together; six or more of the same species is preferable where the aquarium can support their adult size and waste output. Do not present solitary keeping as the normal long-term arrangement. The group-size guidance does not override species-specific footprint, adult size, activity, filtration or water-quality requirements.',
+  adultSizeAndFootprint: 'There is no single aquarium volume or footprint that suits every Corydoras. Choose the species first, then size the aquarium for its adult body size, activity, same-species group, filtration and bioload. Corydoras spend much of their time moving and feeding along the bottom, so usable floor area and open foraging routes matter at least as much as litres. Long rectangular tanks generally provide more useful bottom area than tall tanks of similar volume. Do not use a retailer’s generic 60 L+ figure as a universal minimum.',
+  flowOxygenSubstrate: 'Corydoras breathe primarily through their gills and can supplement oxygen uptake by gulping atmospheric air. The air passes through a thin-walled, highly vascularised posterior intestine where gas exchange occurs; residual gas is expelled through the vent. This is intestinal air breathing, not labyrinth breathing: Corydoras do not possess a labyrinth organ. Occasional brief surface gulps can be normal. Repeated or prolonged surfacing, several fish gasping together, rapid gill movement or lingering at the surface warrants checks of temperature, dissolved oxygen and surface movement, ammonia, nitrite and possible gill irritation or disease. Provide smooth fine sand or smooth rounded gravel; avoid sharp or abrasive substrate. Keep open areas for foraging and turning, with plants, wood and shaded retreats nearby. Do not crowd the usable floor with hardscape.',
+  socialBehaviour: 'Corydoras are social, group-living catfish. Keep at least four together; six or more of the same species is a stronger practical starting point for many commonly kept species. Eight to ten or more may be beneficial where adult size, floor area, filtration and feeding capacity allow. Tiny shoaling species such as pygmaeus and hastatus may benefit from larger same-species groups. A mixed collection of single Corydoras species is not a reliable substitute for a proper same-species group. Never increase numbers beyond what the aquarium can safely support.',
+  dietAndHealth: 'Corydoras are bottom-foraging omnivores that search the substrate for small food items. They are not algae-eating cleaners and must not be expected to survive on leftovers. Provide a deliberate, varied diet that reaches the bottom in suitable pieces, including quality sinking foods and appropriate frozen or live foods. Spread food across more than one accessible area when needed so faster tankmates or dominant individuals do not monopolise it. Monitor body condition and ensure every fish is feeding.',
   appliedResearchNotes: [
-    { section: 'Adult size and aquarium footprint', notes: ['60 litres is a practical beginner starting recommendation for a small group of commonly available Corydoras when footprint, filtration and open bottom area are suitable. It is not a universal biological minimum. Larger, more active species or larger groups may need more space. Assess species-specific adult size, activity, bioload and usable floor dimensions.'] },
-    { section: 'Respiration, oxygen and substrate', notes: ['Primary respiration is through the gills. Supplementary intestinal air breathing occurs when surface air is gulped and gas exchange takes place in the thin-walled, vascularised posterior intestine; residual gas exits through the vent. Corydoras do not have a labyrinth organ.', 'Occasional brief surface gulps can be normal. Repeated/prolonged surfacing, group gasping, rapid gill movement or lingering at the surface warrants checks of temperature, dissolved oxygen, surface movement, ammonia, nitrite and possible gill irritation/disease.', 'Provide smooth fine sand or another demonstrably safe substrate, open bottom area for foraging and turning, and suitable cover without crowding the floor with hardscape.'] },
-    { section: 'Social behaviour', notes: ['Keep at least four Corydoras together; six or more of the same species is preferable where adult size, floor space, filtration and water quality allow. Do not present solitary keeping as the normal long-term arrangement.'] }
+    { section: '3. Aquarium size and environment', notes: [
+      'Suggested minimum aquarium volume, with assumptions: No single litre minimum applies to all Corydoras. Select the species and group first; assess adult size, activity, floor dimensions, filtration and bioload. A retailer’s generic 60 L+ listing is not a universal minimum.',
+      'Recommended aquarium dimensions — length, width and height: Use a long, suitably wide footprint with enough open bottom area for the adult group. A tall tank can provide litres without providing equivalent usable floor space.',
+      'Required swimming space and usable footprint: Leave open substrate and clear routes for the group to forage and move together; increase usable floor area as group size or adult body size increases.',
+      'Suitable aquarium setup: Provide open foraging areas alongside planted or wooded cover and shaded retreats. The bottom should be treated as active habitat, not leftover space.'
+    ] },
+    { section: '4. Water parameters', notes: [
+      'Temperature — preferred and tolerated range: Requirements differ among species. Use the individual species’ supported range; do not apply one genus-wide temperature band.',
+      'pH — preferred and tolerated range: Requirements differ among species. Match the selected species and maintain stable conditions rather than chasing a single genus-wide value.',
+      'GH (general hardness): Check the individual species’ documented range. The reviewed group guide does not establish one shared GH target.',
+      'KH (carbonate hardness): No single group-wide KH target is established by these sources; leave species-specific value unresolved until verified.',
+      'TDS (total dissolved solids): No single group-wide TDS target is established by these sources; leave species-specific value unresolved until verified.',
+      'Water stability requirements: Maintain clean, stable water and match the exact species rather than treating all Corydoras as identical.'
+    ] },
+    { section: '5. Substrate and aquarium layout', notes: [
+      'Recommended substrate: Smooth fine sand supports natural sifting and foraging.',
+      'Suitable substrate alternatives: Smooth, rounded gravel can work where it is not abrasive and the fish can forage safely.',
+      'Unsuitable or potentially harmful substrate: Avoid sharp or abrasive material that may injure barbels or the underside.',
+      'Bottom-dwelling and foraging requirements: Keep open substrate and feeding areas so the group can search the bottom naturally.',
+      'Plant and decoration requirements: Plants and wood provide structure and cover, but leave open routes and foraging areas.',
+      'Wood, rock, cave and shelter requirements: Provide nearby shaded retreats and cover without filling the entire floor with hardscape.'
+    ] },
+    { section: '6. Feeding and nutrition', notes: [
+      'Natural diet: Corydoras forage for small food items in and on the substrate; genus-level sources describe small invertebrates and other organic food items.',
+      'Suitable aquarium foods: Provide quality sinking foods in pieces appropriate to the fish. Supplement with suitable frozen or live foods as part of a varied diet.',
+      'Feeding frequency and portion guidance: Ensure food reaches the bottom and is available to all individuals. Spread food across multiple spots if competition prevents slower fish from eating.',
+      'Feeding competition and feeding behaviour: Do not rely on leftovers. Surface and midwater fish may intercept food before it reaches the Corydoras; monitor each fish’s body condition and access.'
+    ] },
+    { section: '7. Behaviour and temperament', notes: [
+      'Temperament: Generally peaceful and non-territorial, although individuals may compete for food at feeding points.',
+      'Preferred swimming region: Most species forage on the bottom. Pygmaeus and hastatus are notable small species that also use midwater.',
+      'Shoaling or schooling behaviour: Corydoras often associate loosely, forage near one another, separate and regroup; they do not need to remain in a rigid synchronized school.',
+      'Minimum group size: At least four is a lower practical floor, not a guarantee of ideal social conditions.',
+      'Preferred group size: Six or more of the same species is a useful starting point for many common species; eight to ten or more can be better where space, filtration and feeding capacity allow. Pygmaeus and hastatus may benefit from larger groups.',
+      'Male-to-female ratio, where applicable: No universal group sex ratio is established by the reviewed sources.'
+    ] },
+    { section: '8. Tankmates and compatibility', notes: [
+      'Suitable tankmates: Choose peaceful species whose water requirements overlap and which do not harass Corydoras or prevent them from reaching food.',
+      'Conditionally suitable tankmates and conditions: Other bottom-dwellers require assessment for space, feeding competition and whether they dominate or harass the bottom area.',
+      'Incompatible fish and reasons: Avoid aggressive or predatory fish that can injure, harass or swallow Corydoras; assess adult size and behaviour rather than relying on a blanket community label.',
+      'Community aquarium suitability — Yes, Conditional or No, with reasons: Often suitable with peaceful, compatible fish when water needs, bottom space and feeding access are appropriate. This is not approval for every community combination.'
+    ] },
+    { section: '9. Breeding and reproduction', notes: [
+      'Breeding behaviour and courtship: Genus-level references describe seasonal associations with rising water and cooler rain influx; spawning cues and exact conditions vary by species and should not be copied as a universal recipe.',
+      'Spawning requirements and egg-laying location: Egg placement differs among species and may include plants, glass, rocks or sheltered surfaces. Confirm the individual species before giving a specific spawning-site instruction.'
+    ] },
+    { section: '11. Special considerations', notes: [
+      'Common identification mistakes and look-alike species: Julii Cory and Three-Lined Cory are frequently confused in trade. Glass & Gill distinguishes the finer, separate spotting of Julii from the reticulated pattern and lateral markings of Three-Lined Cory; confirm identity from reliable diagnostic features, not the shop label alone.',
+      'Important species-specific warnings: Pygmaeus and hastatus are small and may use midwater; their tiny adult size does not make them safe with predatory tankmates or exempt them from group, food-size and filtration needs.',
+      'Important species-specific warnings: Glass & Gill lists Black Venezuela as Osteogaster aenea complex and notes the older trade name “schultzei”. Treat “Black Venezuela” as a trade colour designation, not a separate confirmed species without specimen-level evidence. Orange Venezuela is also a trade label; the listing alone does not establish a scientific identity.'
+    ] }
   ],
   sources: [
+    { label: 'Glass & Gill — Corydoras care and species guide (South Africa)', url: 'https://www.glassandgill.co.za/pages/corydoras' },
+    { label: 'Glass & Gill — Corydoras group size guide', url: 'https://www.glassandgill.co.za/blogs/the-complete-guide-to-corydoras/should-corydoras-be-in-groups' },
+    { label: 'Glass & Gill — Corydoras aquarium setup guide', url: 'https://www.glassandgill.co.za/blogs/the-complete-guide-to-corydoras/the-perfect-corydoras-aquarium' },
+    { label: 'Glass & Gill — Corydoras feeding guide', url: 'https://www.glassandgill.co.za/blogs/the-complete-guide-to-corydoras/what-do-corydoras-eat' },
+    { label: 'Glass & Gill — Best tankmates for Corydoras', url: 'https://www.glassandgill.co.za/blogs/the-complete-guide-to-corydoras/best-tank-mates-for-corydoras' },
+    { label: 'Glass & Gill — Corydoras water parameters guide', url: 'https://www.glassandgill.co.za/blogs/the-complete-guide-to-corydoras/corydoras-water-parameters-temperature-ph-hardness' },
+    { label: 'A-Z Animals — Cory catfish genus overview', url: 'https://a-z-animals.com/animals/cory-catfish/' },
+    { label: 'Creature Companion — 10 common Cory catfish types', url: 'https://creature-companions.in/10-common-types-of-cory-catfish/' },
+    { label: 'The Spruce Pets — 12 Corydoras species', url: 'https://www.thesprucepets.com/cory-species-1381075' },
     { label: 'Graham et al. — Aerial respiration in Corydoras aeneus', url: 'https://www.researchgate.net/publication/237986846_Aerial_respiration_in_the_catfish_Corydoras_aeneus_Callichthyidae' },
     { label: 'PubMed — Intestinal adaptations and aerial respiration', url: 'https://pubmed.ncbi.nlm.nih.gov/12597538/' },
     { label: 'Practical Fishkeeping — Why Corydoras take gulps from the surface', url: 'https://www.practicalfishkeeping.co.uk/features/why-do-corydoras-take-gulps-from-the-surface/' }
