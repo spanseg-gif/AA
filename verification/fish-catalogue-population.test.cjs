@@ -136,7 +136,7 @@ test('Corydoradinae group findings are applied to all relevant Corydoras profile
   assert.match(catalogue, /placement\.subcategory === 'Corydoras & Aspidoras' && !entry\.scientificName\?\.startsWith\('Aspidoras'\) \? createCorydoradinaeResearchProfile\(entry\.id\)/);
   assert.match(profiles, /export function createCorydoradinaeResearchProfile/);
   assert.match(profiles, /There is no single aquarium volume or footprint that suits every Corydoras/);
-  assert.match(profiles, /Keep at least four Corydoras together; six or more of the same species is preferable/);
+  assert.match(profiles, /Keep at least four together; six or more of the same species is a stronger practical starting point/);
   assert.match(profiles, /do not possess a labyrinth organ/);
   assert.match(profiles, /thin-walled, highly vascularised posterior intestine/);
   assert.match(profiles, /appliedResearchNotes/);
