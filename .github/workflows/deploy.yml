@@ -99,7 +99,7 @@ jobs:
           const fs = require('node:fs');
           const register = fs.readFileSync('docs/FISH_PROFILE_CLEARANCE_REGISTER_2026-12-26.md', 'utf8');
           const bundle = fs.readFileSync('/tmp/aa-app.js', 'utf8');
-          const pattern = /^- \\*\\*(.+?)\\*\\* — \\*(.+?)\\* · (.+?) · (Freshwater(?:, Brackish)?(?:, Marine)?|Brackish(?:, Marine)?|Marine|Water type to confirm) · \`([^\`]+)\`$/gm;
+          const pattern = /^- \*\*(.+?)\*\* — \*(.+?)\* · (.+?) · (Freshwater(?:, Brackish)?(?:, Marine)?|Brackish(?:, Marine)?|Marine|Water type to confirm) · \`([^\`]+)\`$/gm;
           const entries = [...register.matchAll(pattern)];
           if (entries.length !== 733) throw new Error(`Expected 733 fish rows in source register; found ${entries.length}`);
           const missing = entries.filter(row => !bundle.includes(row[1]) || !bundle.includes(row[5]));
