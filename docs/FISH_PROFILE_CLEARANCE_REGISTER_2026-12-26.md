@@ -4,7 +4,7 @@ Date: 2026-12-26
 
 ## Allocation target
 
-**735 unique fish listings** are recorded below. This complete inventory is the authoritative name-and-placement list for the next research phase; it deliberately contains no care profiles or stocking advice. The application now reads this inventory directly, validates all 735 IDs as unique during the build, and creates one live catalogue entry per register row.
+**733 unique fish listings** are recorded below. This complete inventory is the authoritative name-and-placement list for the next research phase; it deliberately contains no care profiles or stocking advice. The application now reads this inventory directly, validates all 733 IDs as unique during the build, and creates one live catalogue entry per register row.
 
 ## Application allocation rules
 
@@ -19,23 +19,23 @@ Date: 2026-12-26
 
 | Register inventory check | Records | Result |
 |---|---:|---|
-| Complete fish inventory rows | 735 | Parsed directly from this register by the app |
-| Unique catalogue IDs | 735 | No repeated IDs |
-| Unique common-name titles | 735 | No repeated titles |
+| Complete fish inventory rows | 733 | Parsed directly from this register by the app |
+| Unique catalogue IDs | 733 | No repeated IDs |
+| Unique common-name titles | 733 | No repeated titles |
 | Category groups | 31 | Listed through the water-type/category navigation |
-| **Live fish catalogue target** | **735** | **One listing per register row** |
+| **Live fish catalogue target** | **733** | **One listing per register row** |
 
 - Fish requiring water-type assignment: **54**; these remain visible in the Fresh Water review directory with **Water type to confirm**.
-- Freshwater-assigned records: **677**; records may also carry brackish or marine occurrence.
+- Freshwater-assigned records: **675**; records may also carry brackish or marine occurrence.
 - Brackish-assigned records: **16**; Marine-assigned records: **7**.
 - Corydoras & Aspidoras group: **23** listings.
-- All 735 fish have a photo slot in the listing and individual entry.
+- All 733 fish have a photo slot in the listing and individual entry.
 - Duplicate ID audit: **0 remaining**.
 - Duplicate common-name audit: **0 remaining**.
 
 ## Confirmed duplicate-allocation consolidation — 2026-12-26
 
-Seven pairs of register rows were confirmed to represent the same fish allocation and consolidated into one canonical listing each. The surviving stable IDs are retained; both L-numbers and former listing names remain searchable as aliases.
+Eight duplicate allocation groups were confirmed to represent the same fish allocation and consolidated into one canonical listing each. The surviving stable IDs are retained; both L-numbers and former listing names remain searchable as aliases.
 
 | Canonical listing | Combined allocations | Retained ID | Evidence |
 |---|---|---|---|
@@ -46,15 +46,16 @@ Seven pairs of register rows were confirmed to represent the same fish allocatio
 | Mega Cupu Pleco | L290 / L291 | `pleco-l290` | The L-number list explicitly identifies L291 as L290. |
 | Honeycomb Pleco | L037 / L161 | `pleco-l037` | Welsfans records L161 as a synonym of L037; Plazi's species treatment explains the historical L161 misnumbering. |
 | Blonde Rubbernose Bulldog Pleco | L187b / L444 | `pleco-l187b` | ScotCat lists both codes under Chaetostoma formosae; Welsfans records L187b as a synonym on its L444 record. |
+| Sacramento Rubbernose Pleco | L455 / L456 / L457 | `pleco-l455` | Welsfans lists all three as synonyms of Chaetostoma sacramento; Aquarium Glaser's 2026 review treats them as one species with variable markings. |
 
 - Pre-consolidation register rows: **742**.
-- Confirmed duplicate rows removed: **7**.
-- Current canonical fish listings: **735**.
+- Confirmed redundant rows removed: **9**.
+- Current canonical fish listings: **733**.
 - The canonical listings retain 158 distinct L-number labels across titles and searchable aliases; no exact L-number label is duplicated. Additional same-fish overlaps among repeated common-name groups remain under identity review. Similar names or genus-level scientific names were not treated as proof of identity.
 - L052 and L168 remain separate pending resolution of conflicting published interpretations of their relationship; distinct locality forms and unresolved identities are not merged.
 - Every canonical listing retains one photo slot. No new photographs or care details were fabricated.
 
-Sources: [ScotCat — L142/LDA033](https://www.scotcat.com/loricariidae/baryancistrus_lda33.htm); [ScotCat — L213/L370](https://www.scotcat.com/loricariidae/ancistrus_sp_l213.htm); [ScotCat — L485 same as L289](https://www.scotcat.com/loricarfamily.htm); [AquaInfo — LDA09 = L224/L233](https://aquainfo.nl/en/l-numbers-and-lda-numbers-the-explanation/); [Welse.net — L291 = L290](https://www.welse.net/seiten/l_nummern_liste201bis300.htm); [Welsfans — L161 synonym of L037](https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=832); [Plazi — original Hypostomus faveolus species treatment, explaining L161 misnumbering](https://treatment.plazi.org/GgServer/html/039187CC5C0FBF2F577DA001AC71FD49); [ScotCat — L187b and L444 under Chaetostoma formosae](https://www.scotcat.com/loricariidae/chaetostoma_formosae.htm); [Welsfans — L187b synonym on L444 record](https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=1295); [Seriously Fish — L052/L168 discussion](https://www.seriouslyfish.com/species/dekeyseria-picta/); [Catfish Codex — L052 vs L168 locality-form discussion](https://catfishcodex.com/page-one/dekeyseria/dekeyseria-picta/).
+Sources: [ScotCat — L142/LDA033](https://www.scotcat.com/loricariidae/baryancistrus_lda33.htm); [ScotCat — L213/L370](https://www.scotcat.com/loricariidae/ancistrus_sp_l213.htm); [ScotCat — L485 same as L289](https://www.scotcat.com/loricarfamily.htm); [AquaInfo — LDA09 = L224/L233](https://aquainfo.nl/en/l-numbers-and-lda-numbers-the-explanation/); [Welse.net — L291 = L290](https://www.welse.net/seiten/l_nummern_liste201bis300.htm); [Welsfans — L161 synonym of L037](https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=832); [Plazi — original Hypostomus faveolus species treatment, explaining L161 misnumbering](https://treatment.plazi.org/GgServer/html/039187CC5C0FBF2F577DA001AC71FD49); [ScotCat — L187b and L444 under Chaetostoma formosae](https://www.scotcat.com/loricariidae/chaetostoma_formosae.htm); [Welsfans — L187b synonym on L444 record](https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=1295); [Welsfans — L455/L456/L457 under Chaetostoma sacramento](https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=3386); [Aquarium Glaser — Chaetostoma sacramento = L455/L456/L457 (2026)](https://www.aquariumglaser.de/en/fisharchive/chaetostoma-sacramento-l455-l456-l457-2/); [Seriously Fish — L052/L168 discussion](https://www.seriouslyfish.com/species/dekeyseria-picta/); [Catfish Codex — L052 vs L168 locality-form discussion](https://catfishcodex.com/page-one/dekeyseria/dekeyseria-picta/).
 
 ## Previous live application publication — 2026-12-26 (742-row pre-consolidation baseline)
 
@@ -68,16 +69,16 @@ Sources: [ScotCat — L142/LDA033](https://www.scotcat.com/loricariidae/baryanci
 - **Build, type-check, Pages publish and live-site verification:** completed successfully in workflow 1186: https://github.com/spanseg-gif/AA/actions/runs/51949154949.
 - **Live application:** https://spanseg-gif.github.io/AA/.
 
-## Current canonical catalogue implementation — 735 listings
+## Current canonical catalogue implementation — 733 listings
 
-- **Source of truth:** the 735-row register below is parsed directly by `src/data/aquarium-catalog.ts`.
-- **Build-time guard:** the source now requires exactly 735 rows and 735 unique IDs.
-- **Duplicate aliases:** the seven confirmed duplicate pairs retain all L-numbers and former names as searchable aliases on the surviving canonical entries.
+- **Source of truth:** the 733-row register below is parsed directly by `src/data/aquarium-catalog.ts`.
+- **Build-time guard:** the source now requires exactly 733 rows and 733 unique IDs.
+- **Duplicate aliases:** the eight confirmed duplicate groups retain all L-numbers and former names as searchable aliases on the surviving canonical entries.
 - **Photo slots:** the existing fish list and individual-entry components provide one photo slot per canonical fish; entries without cleared, attributed images show **Photo coming soon**.
 - **Water-type handling:** 54 entries remain marked **Water type to confirm** and are visible in the freshwater review directory without being assigned confirmed freshwater suitability.
 - **Details:** species care/profile details remain blank; this population pass changes identity and listing coverage only.
-- **Code commit:** `42ac53f5f1467a46d85104b0b3681adf3b92b01f`.
-- **Build/deployment/live verification:** pending for this 735-listing revision. The previous 737-listing deployment remains the last verified live version.
+- **Code commit:** `02fd1a0db650c72f5656d0113f3a3d878d4af113`.
+- **Build/deployment/live verification:** pending for this 733-listing revision. The previous 737-listing deployment remains the last verified live version.
 - **Build/deploy workflow safeguard:** the legacy export-validation script is no longer invoked or syntax-checked by the build/deploy workflows.
 
 ## Complete fish inventory
@@ -646,9 +647,7 @@ Sources: [ScotCat — L142/LDA033](https://www.scotcat.com/loricariidae/baryanci
 - **Royal Pleco – locality forms** — *Panaque cf. armbrusteri* · Plecos & suckermouth catfish · Freshwater · `pleco-l027`
 - **Rubber Pleco** — *Pseudancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l056`
 - **Rurópolis Hypostomus** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l367`
-- **Sacramento Rubbernose Pleco (L455)** — *Chaetostoma sacramento* · Plecos & suckermouth catfish · Freshwater · `pleco-l455`
-- **Sacramento Rubbernose Pleco (L456)** — *Chaetostoma sacramento* · Plecos & suckermouth catfish · Freshwater · `pleco-l456`
-- **Sacramento Rubbernose Pleco (L457)** — *Chaetostoma sacramento* · Plecos & suckermouth catfish · Freshwater · `pleco-l457`
+- **Sacramento Rubbernose Pleco (L455 / L456 / L457)** — *Chaetostoma sacramento* · Plecos & suckermouth catfish · Freshwater · `pleco-l455`
 - **Sailfin Pleco** — *Pterygoplichthys gibbiceps* · Plecos & suckermouth catfish · Freshwater · `pleco-l165`
 - **San Alejandro Spotted Panaqolus** — *Panaqolus cf. albomaculatus* · Plecos & suckermouth catfish · Freshwater · `pleco-lda31`
 - **San Juan Hypostomus** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l525`
