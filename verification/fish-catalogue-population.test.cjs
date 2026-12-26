@@ -202,6 +202,22 @@ test('expanded fish profiles render readable one-answer-per-entry blocks without
   assert.ok(app.includes('const rawValue = colon > 0 && colon < 90 ? item.slice(colon + 1).trim() : item'), 'A field label must stay attached to all of its sentences');
   assert.ok(app.includes('noteEntries.findIndex(item => item.label === entry.label)'), 'Repeated subcategory labels should render once');
   assert.ok(data.includes('Adult maintenance feeding schedule: For routine maintenance of healthy adult Corydoras, one deliberate feed per day'));
+  const expandedCoryFeedingTopics = [
+    'Natural diet and feeding type:', 'Suitable prepared staple foods:', 'Live foods:',
+    'Frozen foods:', 'Vegetable and plant matter:', 'Adult feeding frequency:',
+    'Juvenile feeding frequency:', 'Fry feeding frequency and first foods:',
+    'Breeding and recovery feeding:', 'Portion sizes:', 'Feeding duration and leftovers:',
+    'Food size and preparation:', 'Feeding zone and delivery:', 'Feeding time and behaviour:',
+    'Food variety and rotation:', 'Nutritional balance:', 'Community feeding access:',
+    'Signs of inadequate feeding or feeding difficulty:', 'Signs of overfeeding:',
+    'Species-specific feeding cautions:'
+  ];
+  for (const topic of expandedCoryFeedingTopics) assert.ok(data.includes(topic), `Missing full feeding content: ${topic}`);
+  assert.ok(data.includes('Do not leave adults unfed for a week or longer'), 'Adult routine schedule must guard against excessive gaps between meals');
+  assert.ok(data.includes('divide the daily ration rather than automatically doubling the total'), 'Second adult feed must not automatically double the daily ration');
+  assert.ok(data.includes('remove remaining prepared or frozen food before it decays or is left overnight'), 'Feeding leftovers must have clear removal guidance');
+  assert.ok(data.includes('Corydoras are not algae cleaners or a clean-up crew'), 'Feeding guidance must warn against treating Corydoras as a clean-up crew');
+
   assert.ok(data.includes('Fry feeding schedule and first foods: Newly hatched fry can rely on their yolk sacs'));
   assert.ok(data.includes('Feeding duration and leftovers: Watch the fish while they feed'));
 
