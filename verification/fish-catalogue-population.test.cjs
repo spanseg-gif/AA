@@ -124,7 +124,7 @@ test('Corydoradinae group findings are applied to all relevant Corydoras profile
   const profiles = fs.readFileSync(path.join(root, 'src/data/fish-research-profiles.ts'), 'utf8');
   const coryEntries = entries.filter(entry => entry.group === 'Corydoras & Aspidoras');
   assert.equal(coryEntries.length, 23);
-  assert.match(catalogue, /entry\.subcategory === 'Corydoras & Aspidoras' && entry\.id !== 'aspidoras-raimundi' \? createCorydoradinaeResearchProfile\(entry\.id\)/);
+  assert.match(catalogue, /placement\.subcategory === 'Corydoras & Aspidoras' && entry\.id !== 'aspidoras-raimundi' \? createCorydoradinaeResearchProfile\(entry\.id\)/);
   assert.match(profiles, /export function createCorydoradinaeResearchProfile/);
   assert.match(profiles, /60 litres is a practical starting recommendation[\s\S]*?not a universal biological minimum/);
   assert.match(profiles, /Keep at least four Corydoras together; six or more of the same species is preferable/);
