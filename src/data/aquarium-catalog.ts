@@ -15,7 +15,6 @@ import { FISH_PREVIEW_RECORDS as SOURCE_FISH_PREVIEW_RECORDS, type FishPreviewRe
 import { CATALOGUE_RESEARCH_CANDIDATES as SOURCE_RESEARCH_CANDIDATES, type CatalogueResearchCandidate } from './catalogue-research';
 import { FOOD_PRODUCT_PREVIEW as SOURCE_FOOD_PRODUCTS, CHEMISTRY_PRODUCT_PREVIEW as SOURCE_CHEMISTRY_PRODUCTS, type AquariumProductPreview } from './aquarium-products';
 import { TREATMENT_GUIDES as SOURCE_TREATMENT_GUIDES, FOOD_GUIDES as SOURCE_FOOD_GUIDES, FEEDING_GUILDS as SOURCE_FEEDING_GUILDS, LEARNING_SOURCES as SOURCE_LEARNING_SOURCES, type TreatmentGuide, type FoodGuide } from './learning-guides';
-import { buildBase44ImportedRecords, buildBase44ReconciliationAudit, BASE44_IMPORT_COUNTS } from './base44-import';
 import researchImageCandidates from './research-image-candidates.json';
 import { FRESHWATER_PLANT_BATCH_01, FRESHWATER_PLANT_BATCH_02, FRESHWATER_PLANT_BATCH_03, FRESHWATER_PLANT_BATCH_04, FRESHWATER_PLANT_BATCH_05, FRESHWATER_PLANT_BATCH_06, FRESHWATER_PLANT_BATCH_07, FRESHWATER_PLANT_BATCH_08, FRESHWATER_PLANT_BATCH_09, FRESHWATER_PLANT_BATCH_10, FRESHWATER_PLANT_BATCH_11, FRESHWATER_PLANT_BATCH_12, FRESHWATER_PLANT_BATCH_13, FRESHWATER_PLANT_BATCH_14, FRESHWATER_PLANT_BATCH_15, FRESHWATER_PLANT_BATCH_16, FRESHWATER_PLANT_BATCH_17, type PlantCatalogueRecord } from './plant-catalogue';
 import { MARINE_PLANT_BATCH_18 } from './marine-plant-catalogue';
@@ -47,6 +46,7 @@ export interface CanonicalCatalogueRecord {
   imageCredit?: string;
   imageLicense?: string;
   imageStatus?: string;
+  waterTypeAssignmentPending?: boolean;
   evidenceUrl?: string;
   status: CatalogueReviewStatus;
   sourceRecord: unknown;
@@ -57,14 +57,15 @@ const slug = (value: string) => value.toLowerCase().replace(/[^a-z0-9]+/g, '-').
 const sameLabel = (left: string, right: string) => slug(left) === slug(right);
 function resolveOrganismPath(category: string, rawSubcategory: string) {
   const categoryId = category === 'Fish' ? 'fish' : category === 'Crustaceans' || category === 'Shrimp' ? 'crustaceans' : category === 'Snails and molluscs' ? 'snails-molluscs' : slug(category);
+  const subcategory = category === 'Fish' && sameLabel(rawSubcategory, 'Corydoras') ? 'Corydoras & Aspidoras' : rawSubcategory;
   const taxonomy = WATER_TYPE_CATEGORIES.Freshwater.find(item => item.id === categoryId);
   if (taxonomy) {
-    const nested = Object.entries(taxonomy.nestedSubcategories || {}).find(([, children]) => children.some(child => sameLabel(child, rawSubcategory)));
-    if (nested) return { categoryId, parentSubcategoryId: slug(nested[0]), parentSubcategory: nested[0], subcategory: rawSubcategory, subcategoryId: slug(rawSubcategory) };
-    const direct = taxonomy.subcategories.find(item => sameLabel(item, rawSubcategory));
+    const nested = Object.entries(taxonomy.nestedSubcategories || {}).find(([, children]) => children.some(child => sameLabel(child, subcategory)));
+    if (nested) return { categoryId, parentSubcategoryId: slug(nested[0]), parentSubcategory: nested[0], subcategory, subcategoryId: slug(subcategory) };
+    const direct = taxonomy.subcategories.find(item => sameLabel(item, subcategory));
     if (direct) return { categoryId, subcategory: direct, subcategoryId: slug(direct) };
   }
-  return { categoryId, subcategory: rawSubcategory, subcategoryId: slug(rawSubcategory) };
+  return { categoryId, subcategory, subcategoryId: slug(subcategory) };
 }
 
 const foodSubcategoryById: Record<string, { label: string; id: string }> = {
@@ -112,11 +113,40 @@ const speciesRecords: CanonicalCatalogueRecord[] = SOURCE_FISH_PREVIEW_RECORDS.m
     imageSourceUrl: resolvedRecord.imageSourceUrl,
     imageCredit: resolvedRecord.imageCredit,
     imageLicense: resolvedRecord.imageLicense,
+    imageStatus: resolvedRecord.imageStatus,
     evidenceUrl: resolvedRecord.evidenceUrl,
     status: 'research-preview',
     sourceRecord: resolvedRecord,
   };
 });
+
+function mergeResearchCandidatesByIdentity(records: CatalogueResearchCandidate[]): CatalogueResearchCandidate[] {
+  const byId = new Map<string, CatalogueResearchCandidate>();
+  for (const incoming of records) {
+    const existing = byId.get(incoming.id);
+    if (!existing) { byId.set(incoming.id, incoming); continue; }
+    const isCorydoras = existing.category === 'Fish' && incoming.category === 'Fish'
+      && [existing.subcategory, incoming.subcategory].some(value => sameLabel(value, 'Corydoras') || sameLabel(value, 'Corydoras & Aspidoras'));
+    const preferIncomingCoryEntry = isCorydoras && sameLabel(incoming.subcategory, 'Corydoras & Aspidoras');
+    const useIncomingImage = Boolean(incoming.imageUrl && (!existing.imageUrl || incoming.imageStatus === 'cleared'));
+    byId.set(incoming.id, {
+      ...existing,
+      commonName: preferIncomingCoryEntry ? incoming.commonName : existing.commonName,
+      scientificName: preferIncomingCoryEntry ? incoming.scientificName : existing.scientificName,
+      subcategory: isCorydoras ? 'Corydoras & Aspidoras' : existing.subcategory,
+      aliases: [...new Set([...(existing.aliases || []), ...(incoming.aliases || []), ...(existing.commonName !== incoming.commonName ? [existing.commonName] : []), ...(existing.scientificName !== incoming.scientificName ? [existing.scientificName] : [])].filter(Boolean))],
+      waterTypes: [...new Set([...(existing.waterTypes || []), ...(incoming.waterTypes || [])])],
+      imageUrl: useIncomingImage ? incoming.imageUrl : existing.imageUrl || incoming.imageUrl,
+      imageSourceUrl: useIncomingImage ? incoming.imageSourceUrl : existing.imageSourceUrl || incoming.imageSourceUrl,
+      imageCredit: useIncomingImage ? incoming.imageCredit : existing.imageCredit || incoming.imageCredit,
+      imageLicense: useIncomingImage ? incoming.imageLicense : existing.imageLicense || incoming.imageLicense,
+      imageStatus: useIncomingImage ? incoming.imageStatus : existing.imageStatus || incoming.imageStatus,
+      imageReviewedAt: useIncomingImage ? incoming.imageReviewedAt : existing.imageReviewedAt || incoming.imageReviewedAt,
+      imageNotes: useIncomingImage ? incoming.imageNotes : existing.imageNotes || incoming.imageNotes,
+    });
+  }
+  return [...byId.values()];
+}
 
 const existingSpeciesIds = new Set(speciesRecords.map(record => record.id));
 // Hold records out of the public aquarium catalogue when the stored evidence
@@ -125,7 +155,7 @@ const aquariumScopeExcludedResearchIds = new Set([
   'za-marine-diloma-tabularis',
   'za-marine-nassarius-arcularius-plicatus',
 ]);
-const researchRecords: CanonicalCatalogueRecord[] = SOURCE_RESEARCH_CANDIDATES
+const researchRecords: CanonicalCatalogueRecord[] = mergeResearchCandidatesByIdentity(SOURCE_RESEARCH_CANDIDATES)
   .filter(record => !existingSpeciesIds.has(record.id) && !aquariumScopeExcludedResearchIds.has(record.id))
   .map(record => {
     const placement = resolveOrganismPath(record.category, record.subcategory);
@@ -154,6 +184,7 @@ const researchRecords: CanonicalCatalogueRecord[] = SOURCE_RESEARCH_CANDIDATES
       scientificName: resolvedRecord.scientificName,
       aliases: resolvedRecord.aliases || [],
       waterTypes: resolvedRecord.waterTypes || [],
+      waterTypeAssignmentPending: resolvedRecord.category === 'Fish' && !(resolvedRecord.waterTypes?.length),
       summary: resolvedRecord.summary || '',
       imageUrl: resolvedRecord.imageUrl,
       imageSourceUrl: resolvedRecord.imageSourceUrl,
@@ -372,71 +403,6 @@ const learningSourceRecords: CanonicalCatalogueRecord[] = publicLearningSources.
 }));
 
 
-const AI_GENERATED_FISH_IMAGES: Record<string, { imageUrl: string; imageSourceUrl: string; imageCredit: string; imageLicense: string; generationId: string }> = {
-  'base44-6b26bf8976813ed4f3b05520': {
-    imageUrl: 'https://videocdn.pollo.ai/web-cdn/pollo/production/cmtsj9kcs0mfayjy56up43306/ori/cmxwgv5mi2mk8vjmth17m8uq6-0-0abe219236efe87a.png',
-    imageSourceUrl: 'https://pollo.ai/v/cmxwgv5md2mk7vjmtgocs4buz',
-    imageCredit: 'AI-generated illustration',
-    imageLicense: 'AI-generated; not a photograph',
-    generationId: 'cmxwgv5mi2mk8vjmth17m8uq6',
-  },
-  'base44-6b267c9b2162b5882c90d307': {
-    imageUrl: 'https://videocdn.pollo.ai/web-cdn/pollo/production/cmtsj9kcs0mfayjy56up43306/ori/cmxwgxvz12nrxbl44wkg6fx30-0-3ff6864f3c3b0758.png',
-    imageSourceUrl: 'https://pollo.ai/v/cmxwgxvyu2nrubl44jr20abhb',
-    imageCredit: 'AI-generated illustration',
-    imageLicense: 'AI-generated; not a photograph',
-    generationId: 'cmxwgxvz12nrxbl44wkg6fx30',
-  },
-  'base44-6b2671a719d46622c9672504': {
-    imageUrl: 'https://videocdn.pollo.ai/web-cdn/pollo/production/cmtsj9kcs0mfayjy56up43306/ori/cmxwgxvvw2nrrbl4471j969b5-0-1f77796dc1e9f419.png',
-    imageSourceUrl: 'https://pollo.ai/v/cmxwgxvvp2nrqbl44xl3x99xg',
-    imageCredit: 'AI-generated illustration',
-    imageLicense: 'AI-generated; not a photograph',
-    generationId: 'cmxwgxvvw2nrrbl4471j969b5',
-  },
-  'base44-6b267c13716430330d69780b': {
-    imageUrl: 'https://videocdn.pollo.ai/web-cdn/pollo/production/cmtsj9kcs0mfayjy56up43306/ori/cmxwgxvz52nrybl44gmkhvv6t-0-ffbc28bcd1cbf353.png',
-    imageSourceUrl: 'https://pollo.ai/v/cmxwgxvyy2nrwbl44wdryi1q7',
-    imageCredit: 'AI-generated illustration',
-    imageLicense: 'AI-generated; not a photograph',
-    generationId: 'cmxwgxvz52nrybl44gmkhvv6t',
-  },
-};
-const base44CanonicalInputs = [...speciesRecords, ...researchRecords, ...plantRecords];
-const base44ImportedRecords = buildBase44ImportedRecords(base44CanonicalInputs).map(record => {
-  const generatedImage = AI_GENERATED_FISH_IMAGES[record.id];
-  const researchedImage = (researchImageCandidates as Record<string, {
-    imageUrl?: string; imageSourceUrl?: string; imageCredit?: string; imageLicense?: string;
-    imageStatus?: string; imageReviewedAt?: string; imageIdentityStatus?: string;
-    imageIdentityConfirmedAt?: string; imageNotes?: string;
-  }>)[record.id];
-  const imageFields = generatedImage
-    ? (({ generationId: _generationId, ...fields }) => fields)(generatedImage)
-    : (!record.imageUrl && researchedImage?.imageUrl && researchedImage.imageSourceUrl
-      && researchedImage.imageCredit && researchedImage.imageLicense
-      ? researchedImage
-      : undefined);
-  if (!imageFields) return record;
-  return {
-    ...record,
-    ...imageFields,
-    sourceRecord: {
-      ...(record.sourceRecord && typeof record.sourceRecord === 'object' ? record.sourceRecord as Record<string, unknown> : {}),
-      ...imageFields,
-      ...(generatedImage ? {
-        aiImage: {
-          provider: 'Pollo AI',
-          generationId: generatedImage.generationId,
-          imageType: 'AI-generated illustration',
-          reviewStatus: 'generated — species visual verification pending',
-        },
-      } : {}),
-    },
-  };
-});
-
-export const BASE44_RECONCILIATION_AUDIT = buildBase44ReconciliationAudit(base44CanonicalInputs, base44ImportedRecords);
-
 /** Unified, deduplicated read model used by the app. */
 export const AQUARIUM_CATALOG: CanonicalCatalogueRecord[] = [
   ...speciesRecords,
@@ -449,7 +415,6 @@ export const AQUARIUM_CATALOG: CanonicalCatalogueRecord[] = [
   ...chemistryTopicRecords,
   ...feedingGuildRecords,
   ...learningSourceRecords,
-  ...base44ImportedRecords,
 ];
 
 
@@ -466,9 +431,17 @@ export const FEEDING_GUILDS = AQUARIUM_CATALOG.filter(record => record.kind === 
 export const LEARNING_SOURCES = AQUARIUM_CATALOG.filter(record => record.kind === 'educational-source').map(record => record.sourceRecord as typeof publicLearningSources[number]);
 export const CHEMISTRY_TOPICS = AQUARIUM_CATALOG.filter(record => record.kind === 'chemistry-topic').map(record => record.commonName);
 
+const uniqueFishRecords = new Map<string, CanonicalCatalogueRecord>();
+for (const record of [...speciesRecords, ...researchRecords].filter(item => item.mainCategory === 'Fish')) {
+  if (!uniqueFishRecords.has(record.id)) uniqueFishRecords.set(record.id, record);
+}
+export const FISH_CATALOGUE_RECORDS: CanonicalCatalogueRecord[] = [...uniqueFishRecords.values()];
+
 export const CATALOGUE_COUNTS = {
   speciesPreviews: speciesRecords.length,
   completedProfiles: 0,
+  fishListings: FISH_CATALOGUE_RECORDS.length,
+  fishResearchCandidates: researchRecords.filter(record => record.mainCategory === 'Fish').length,
   researchCandidates: researchRecords.length,
   plantPreviews: plantRecords.filter(record => record.status === 'research-preview').length,
   plantLegalReview: plantRecords.filter(record => record.status === 'legal-review').length,
@@ -480,21 +453,7 @@ export const CATALOGUE_COUNTS = {
   chemistryTopics: chemistryTopicRecords.length,
   feedingGuilds: feedingGuildRecords.length,
   educationalSources: learningSourceRecords.length,
-  base44ImportedEntries: base44ImportedRecords.length,
-  base44SourceCatalogueEntries: BASE44_IMPORT_COUNTS.CatalogueEntry,
-  base44SourceEntriesAdded: BASE44_RECONCILIATION_AUDIT.catalogueEntries.counts.added,
-  base44SourceEntriesMerged: BASE44_RECONCILIATION_AUDIT.catalogueEntries.counts.merged,
-  base44SourceEntriesSourceOnlyReview: BASE44_RECONCILIATION_AUDIT.catalogueEntries.counts.sourceOnlyReview,
-  base44SourceEntriesUnaccounted: BASE44_RECONCILIATION_AUDIT.catalogueEntries.counts.unaccounted,
-  base44SourceEntriesAccountedFor: BASE44_RECONCILIATION_AUDIT.catalogueEntries.accountedFor,
-  base44SourceEntriesFullyResolved: BASE44_RECONCILIATION_AUDIT.catalogueEntries.fullyResolved,
-  base44SourceLegacyProfiles: BASE44_IMPORT_COUNTS.FishProfile,
-  base44LegacyProfilesAdded: BASE44_RECONCILIATION_AUDIT.legacyFishProfiles.counts.added,
-  base44LegacyProfilesMerged: BASE44_RECONCILIATION_AUDIT.legacyFishProfiles.counts.merged,
-  base44LegacyProfilesUnaccounted: BASE44_RECONCILIATION_AUDIT.legacyFishProfiles.counts.unaccounted,
-  base44LegacyProfilesAccountedFor: BASE44_RECONCILIATION_AUDIT.legacyFishProfiles.accountedFor,
-  base44LegacyProfilesFullyResolved: BASE44_RECONCILIATION_AUDIT.legacyFishProfiles.fullyResolved,
-  total: speciesRecords.length + researchRecords.length + plantRecords.length + base44ImportedRecords.length + foodRecords.length + chemistryRecords.length + foodGuideRecords.length + treatmentGuideRecords.length + chemistryTopicRecords.length + feedingGuildRecords.length + learningSourceRecords.length,
+  total: speciesRecords.length + researchRecords.length + plantRecords.length + foodRecords.length + chemistryRecords.length + foodGuideRecords.length + treatmentGuideRecords.length + chemistryTopicRecords.length + feedingGuildRecords.length + learningSourceRecords.length,
 };
 
 export function findCatalogueRecord(query: string): CanonicalCatalogueRecord[] {
