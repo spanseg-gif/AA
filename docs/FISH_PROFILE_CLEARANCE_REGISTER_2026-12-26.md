@@ -4,7 +4,7 @@ Date: 2026-12-26
 
 ## Scope
 
-Fish care, behaviour, compatibility, breeding, sourcing, legal-status, summary, caution and research detail fields have been cleared from the active fish catalogue exports. Common names, scientific names, category/subcategory placement, water-type assignments, and existing image URLs/credits/licences are retained. The selected-fish detail area is rendered blank. No duplicate records were deleted or merged.
+Fish care, behaviour, compatibility, breeding, sourcing, legal-status, summary, caution and research detail fields have been cleared from the active fish catalogue exports. Common names, scientific names, category/subcategory placement, water-type assignments, and existing image URLs/credits/licences are retained. The selected-fish detail area is rendered blank. Five repeated Pleco records with matching common names and scientific names were consolidated; their alternate L-numbers are retained as aliases. Seven other repeated titles with different or uncertain identities remain separate and now carry L-number suffixes. Sterbai's single GitHub-native record is placed under Corydoras & Aspidoras.
 
 ## Fish preview records
 
@@ -16,7 +16,7 @@ Fish care, behaviour, compatibility, breeding, sourcing, legal-status, summary, 
 - Bronze Cory — Osteogaster aenea (`osteogaster-aenea`)
 - Cherry barb — Puntius titteya (`puntius-titteya`)
 
-## Fish research-candidate records (625)
+## Fish research-candidate records (620)
 
 - Black ghost knifefish — Apteronotus albifrons (`apteronotus-albifrons`)
 - Oscar — Astronotus ocellatus (`astronotus-ocellatus`)
@@ -84,7 +84,7 @@ Fish care, behaviour, compatibility, breeding, sourcing, legal-status, summary, 
 - Kieser Pleco — Baryancistrus sp. (`pleco-l003`)
 - Angelicus Pleco — Hypancistrus sp. (`pleco-l004`)
 - Brown Dot Peckoltia — Peckoltia oligospila (`pleco-l006`)
-- Galaxy Pleco — Leporacanthicus cf. galaxias (`pleco-l007`)
+- Galaxy Pleco (L007) — Leporacanthicus cf. galaxias (`pleco-l007`)
 - Leopard Peckoltia — Peckoltia sp. (`pleco-l008`)
 - Smoky Peckoltia — Peckoltia sp. (`pleco-l009`)
 - Xingu Lipbrooder — Loricaria birindellii (`pleco-l010`)
@@ -94,7 +94,7 @@ Fish care, behaviour, compatibility, breeding, sourcing, legal-status, summary, 
 - Candy Stripe Pleco — Peckoltia vittata (`pleco-l015`)
 - Blue-spotted Pleco — Spectracanthicus punctatissimus (`pleco-l016`)
 - Wolverine Pleco — Hopliancistrus wolverine (`pleco-l017`)
-- Gold Nugget Pleco — Baryancistrus xanthellus (`pleco-l018`)
+- Gold Nugget Pleco — Baryancistrus xanthellus (L085 merged as alias) (`pleco-l018`)
 - Baryancistrus Pleco (L019) — Baryancistrus sp. (`pleco-l019`)
 - Spectracanthicus Pleco (L020) — Spectracanthicus zuanoni (`pleco-l020`)
 - Common Pleco — Pterygoplichthys pardalis (`pleco-l021`)
@@ -102,8 +102,8 @@ Fish care, behaviour, compatibility, breeding, sourcing, legal-status, summary, 
 - Scarlet Pleco — Pseudacanthicus pirarara (`pleco-l025`)
 - Baryancistrus Niveatus Pleco — Baryancistrus niveatus (`pleco-l026`)
 - Royal Pleco – locality forms — Panaque cf. armbrusteri (`pleco-l027`)
-- Galaxy Pleco — Leporacanthicus galaxias (`pleco-l029`)
-- Peppermint Pleco — Parancistrus nudiventris (`pleco-l031`)
+- Galaxy Pleco (L029) — Leporacanthicus galaxias (`pleco-l029`)
+- Peppermint Pleco — Parancistrus nudiventris (L300 merged as alias) (`pleco-l031`)
 - Ancistrus Aguaboensis — Ancistrus aguaboensis (`pleco-l032`)
 - Lasiancistrus Pleco (L033) — Lasiancistrus sp. (`pleco-l033`)
 - Medusa Pleco — Ancistrus ranunculus (`pleco-l034`)
@@ -122,7 +122,7 @@ Fish care, behaviour, compatibility, breeding, sourcing, legal-status, summary, 
 - Peckoltia Multispinis — Peckoltia multispinis (`pleco-l049`)
 - Spotted Cochliodon Pleco — Hypostomus cf. cochliodon (`pleco-l050`)
 - Paraguay Pleco — Hypostomus latifrons (`pleco-l051`)
-- Butterfly Pleco — Dekeyseria sp. (`pleco-l052`)
+- Butterfly Pleco (L052) — Dekeyseria sp. (`pleco-l052`)
 - Harttia Whiptail (L053) — Harttia sp. (`pleco-l053`)
 - Hypostomus Pleco (L054) — Hypostomus sp. (`pleco-l054`)
 - Peckoltia Pleco (L055) — Peckoltia sp. (`pleco-l055`)
@@ -141,16 +141,15 @@ Fish care, behaviour, compatibility, breeding, sourcing, legal-status, summary, 
 - Zombie Pleco — Hypancistrus sp. (`pleco-l070`)
 - Ancistrus Pleco (L071) — Ancistrus sp. (`pleco-l071`)
 - Peckoltia Pleco (L072) — Peckoltia sp. (`pleco-l072`)
-- Para Pleco — Peckoltia sabaji (`pleco-l075`)
+- Para Pleco — Peckoltia sabaji (L301 merged as alias) (`pleco-l075`)
 - Orange-seam Pleco (L076) — Peckoltia sp. (`pleco-l076`)
 - Bruno Pleco — Hypostomus sp. (`pleco-l077`)
 - Hypostomus Pleco (L078) — Hypostomus sp. (`pleco-l078`)
 - Pseudacanthicus Pleco (L079) — Pseudacanthicus sp. (`pleco-l079`)
 - Peckoltia Pleco (L080) — Peckoltia sp. (`pleco-l080`)
 - Opal-spot Pleco — Ancistrini sp. (`pleco-l082`)
-- Xingu Sailfin Pleco — Pterygoplichthys xinguensis (`pleco-l083`)
+- Xingu Sailfin Pleco (L083) — Pterygoplichthys xinguensis (`pleco-l083`)
 - Baryancistrus Pleco (L084) — Baryancistrus sp. (`pleco-l084`)
-- Gold Nugget Pleco — Baryancistrus xanthellus (`pleco-l085`)
 - Oligancistrus Pleco — Oligancistrus sp. (`pleco-l086`)
 - Hypostomus Pleco (L087) — Hypostomus sp. (`pleco-l087`)
 - Ancistrus Pleco (L088) — Ancistrus sp. (`pleco-l088`)
@@ -170,7 +169,7 @@ Fish care, behaviour, compatibility, breeding, sourcing, legal-status, summary, 
 - Peckoltia Pleco (L103) — Peckoltia sp. (`pleco-l103`)
 - Clown Pleco — Panaque maccus (`pleco-l104`)
 - Panaque Pleco (L105) — Panaque sp. (`pleco-l105`)
-- Spotted Orange-seam Pleco — Hemiancistrus guahiborum (`pleco-l106`)
+- Spotted Orange-seam Pleco (L106) — Hemiancistrus guahiborum (`pleco-l106`)
 - Brilliant Bristlenose — Ancistrus sp. (`pleco-l107`)
 - Ecuador Pleco — Aphanotorulus cf. unicolor (`pleco-l109`)
 - Red-spot Bristlenose — Ancistrus sp. (`pleco-l110`)
@@ -178,13 +177,13 @@ Fish care, behaviour, compatibility, breeding, sourcing, legal-status, summary, 
 - Hypostomus Pleco (L112) — Hypostomus sp. (`pleco-l112`)
 - Megalancistrus Pleco — Megalancistrus parananus (`pleco-l113`)
 - Leopard Cactus Pleco — Pseudacanthicus sp. (`pleco-l114`)
-- Mega Snowball Pleco — Baryancistrus sp. (`pleco-l115`)
+- Mega Snowball Pleco — Baryancistrus sp. (L248 merged as alias) (`pleco-l115`)
 - Hypostomus Pleco (L117) — Hypostomus sp. (`pleco-l117`)
 - Hypostomus Pleco (L118) — Hypostomus sp. (`pleco-l118`)
 - Hypostomus Pleco (L119) — Hypostomus sp. (`pleco-l119`)
 - Starlight Bristlenose — Ancistrus sp. (`pleco-l120`)
 - Worm-line Peckoltia — Peckoltia braueri (`pleco-l121`)
-- Spotted Orange-seam Pleco — Pseudancistrus sp. (`pleco-l122`)
+- Spotted Orange-seam Pleco (L122) — Pseudancistrus sp. (`pleco-l122`)
 - Ancistrus Pleco (L125) — Ancistrus sp. (`pleco-l125`)
 - Large-snouted Pleco — Lithoxancistrus orinoco (`pleco-l126`)
 - Ancistrini Pleco (L127) — Ancistrini sp. (`pleco-l127`)
@@ -204,7 +203,7 @@ Fish care, behaviour, compatibility, breeding, sourcing, legal-status, summary, 
 - Lasiancistrus Pleco (L143) — Lasiancistrus sp. (`pleco-l143`)
 - Black-eyed Yellow Bristlenose — Ancistrus sp. (`pleco-l144`)
 - Hypostomus Pleco (L145) — Hypostomus sp. (`pleco-l145`)
-- Bola Pleco — Peckoltichthys bachi (`pleco-l146`)
+- Bola Pleco — Peckoltichthys bachi (L232 merged as alias) (`pleco-l146`)
 - Peckoltia Pleco (L147) — Peckoltia sp. (`pleco-l147`)
 - Ancistrus Pleco (L148) — Ancistrus sp. (`pleco-l148`)
 - Ancistrus Pleco (L149) — Ancistrus sp. (`pleco-l149`)
@@ -221,7 +220,7 @@ Fish care, behaviour, compatibility, breeding, sourcing, legal-status, summary, 
 - Sailfin Pleco — Pterygoplichthys gibbiceps (`pleco-l165`)
 - Hypostomus Pleco (L166) — Hypostomus sp. (`pleco-l166`)
 - Weber's Pleco — Hypostomus weberi (`pleco-l167`)
-- Butterfly Pleco — Dekeyseria brachyura (`pleco-l168`)
+- Butterfly Pleco (L168) — Dekeyseria brachyura (`pleco-l168`)
 - Gold-stripe Panaque — Panaque sp. (`pleco-l169`)
 - Peckoltia Pleco (L170) — Peckoltia sp. (`pleco-l170`)
 - Grey-spotted Hook Pleco — Hopliancistrus xikrin (`pleco-l171`)
@@ -246,7 +245,7 @@ Fish care, behaviour, compatibility, breeding, sourcing, legal-status, summary, 
 - Hypostomus Pleco (L192) — Hypostomus sp. (`pleco-l192`)
 - Velour Pleco — Acanthicus sp. (`pleco-l193`)
 - Fatamorgana Pleco — Pterygoplichthys lituratus (`pleco-l196`)
-- Non-spot Pleco — Spectracanthicus cf. immaculatus (`pleco-l197`)
+- Non-spot Pleco (L197) — Spectracanthicus cf. immaculatus (`pleco-l197`)
 - Copper Pleco — Ancistrini sp. (`pleco-l198`)
 - Hypancistrus Furunculus Pleco — Hypancistrus furunculus (`pleco-l199`)
 - Hi-fin Green Phantom Pleco — Baryancistrus demantoides (`pleco-l200-a`)
@@ -278,7 +277,6 @@ Fish care, behaviour, compatibility, breeding, sourcing, legal-status, summary, 
 - Ucayali Hypostomus (Requena) — Hypostomus sp. (`pleco-l229`)
 - Putumayo Peckoltia — Peckoltia sp. (`pleco-l230`)
 - Ucayali Hypostomus (L231) — Hypostomus sp. (`pleco-l231`)
-- Bola Pleco — Peckoltichthys bachi (`pleco-l232`)
 - Cuiabá Hypostomus (L233) — Hypostomus sp. (`pleco-l233`)
 - Dragon Hi-fin Pleco — Megalancistrus parananus (`pleco-l234`)
 - Flyer Cat — Pseudolithoxus anthrax (`pleco-l235`)
@@ -293,7 +291,6 @@ Fish care, behaviour, compatibility, breeding, sourcing, legal-status, summary, 
 - São Francisco Hypostomus (L245) — Hypostomus sp. (`pleco-l245`)
 - São Francisco Hypostomus (L246) — Hypostomus sp. (`pleco-l246`)
 - Peckoltia Pleco (L247) — Peckoltia sp. (`pleco-l247`)
-- Mega Snowball Pleco — Baryancistrus sp. (`pleco-l248`)
 - Iriri Hypancistrus — Hypancistrus sp. (`pleco-l250`)
 - Cumina Pseudancistrus — Pseudancistrus sp. (`pleco-l251`)
 - Xingu Ancistrini Pleco — Ancistrini sp. (`pleco-l252`)
@@ -313,7 +310,7 @@ Fish care, behaviour, compatibility, breeding, sourcing, legal-status, summary, 
 - Pachitea Hypostomus — Hypostomus sp. (`pleco-l266`)
 - Yanesha Bristlenose — Ancistrus yanesha (`pleco-l267`)
 - Tapajós Ancistrini Pleco — Ancistrini sp. (`pleco-l268`)
-- Non-spot Pleco — Spectracanthicus immaculatus (`pleco-l269`)
+- Non-spot Pleco (L269) — Spectracanthicus immaculatus (`pleco-l269`)
 - Chocolate Zebra Pleco — Hypancistrus sp. (`pleco-l270`)
 - Tapajós Panaqolus — Panaqolus sp. (`pleco-l271`)
 - Tocantins Panaqolus — Panaqolus sp. (`pleco-l272`)
@@ -342,8 +339,6 @@ Fish care, behaviour, compatibility, breeding, sourcing, legal-status, summary, 
 - Hypancistrus Pleco (L297) — Hypancistrus sp. (`pleco-l297`)
 - Hypostomus Pleco (L298) — Hypostomus sp. (`pleco-l298`)
 - Panaqolus Pleco (L299) — Panaqolus sp. (`pleco-l299`)
-- Peppermint Pleco — Parancistrus nudiventris (`pleco-l300`)
-- Para Pleco — Peckoltia sabaji (`pleco-l301`)
 - Schomburgk's Lasiancistrus — Lasiancistrus schomburgkii (`pleco-l302`)
 - Macushi Pleco — Hypostomus macushi (`pleco-l303`)
 - Nudiceps Bristlenose — Ancistrus nudiceps (`pleco-l304`)
@@ -353,14 +348,14 @@ Fish care, behaviour, compatibility, breeding, sourcing, legal-status, summary, 
 - Cuiabá Cochliodon Pleco — Hypostomus cochliodon (`pleco-l310`)
 - Bahia Hypostomus — Hypostomus sp. (`pleco-l311`)
 - Columbia Brown Lasiancistrus — Lasiancistrus caucanus (`pleco-l312`)
-- Xingu Sailfin Pleco — Pterygoplichthys cf. joselimaianus (`pleco-l313`)
+- Xingu Sailfin Pleco (L313) — Pterygoplichthys cf. joselimaianus (`pleco-l313`)
 - Curuá-Una Vampire Pleco — Leporacanthicus sp. (`pleco-l314`)
 - Jari Zebra Pleco — Hypancistrus sp. (`pleco-l316`)
 - Spotted Jari Pleco — Guyanancistrus sp. (`pleco-l317`)
 - Jari Arabesque Pleco — Hypancistrus sp. (`pleco-l318`)
 - Jari Baryancistrus — Baryancistrus sp. (`pleco-l319`)
 - Black Cactus Pleco — Pseudacanthicus sp. (`pleco-l320`)
-- Tapajós Stream Pleco — Pseudancistrus zawadzkii (`pleco-l321`)
+- Tapajós Stream Pleco (L321) — Pseudancistrus zawadzkii (`pleco-l321`)
 - Guamá Lasiancistrus — Lasiancistrus saetiger (`pleco-l322`)
 - Jari Baryancistrus (L323) — Baryancistrus sp. (`pleco-l323`)
 - Jari Baryancistrus (L324) — Baryancistrus sp. (`pleco-l324`)
@@ -472,7 +467,7 @@ Fish care, behaviour, compatibility, breeding, sourcing, legal-status, summary, 
 - Maicuru Pseudancistrus — Pseudancistrus sp. (`pleco-l436`)
 - Curuá Pseudancistrus — Pseudancistrus sp. (`pleco-l437`)
 - Rio Branco Pseudancistrus — Pseudancistrus sp. (`pleco-l438`)
-- Jauaperi Pseudancistrus — Pseudancistrus sp. (`pleco-l439`)
+- Jauaperi Pseudancistrus (L439) — Pseudancistrus sp. (`pleco-l439`)
 - Jatapu Pseudancistrus — Pseudancistrus sp. (`pleco-l440`)
 - Madeira Hypostomus — Hypostomus sp. (`pleco-l441`)
 - Fuessli's Stream Pleco — Dolichancistrus fuesslii (`pleco-l442`)
@@ -523,7 +518,7 @@ Fish care, behaviour, compatibility, breeding, sourcing, legal-status, summary, 
 - Aripuanã Royal Panaque — Panaque cf. armbrusteri (`pleco-l488`)
 - Jatapu Hypancistrus (L489) — Hypancistrus sp. (`pleco-l489`)
 - Jatapu Guyanancistrus — Guyanancistrus sp. (`pleco-l490`)
-- Jauaperi Pseudancistrus — Pseudancistrus sp. (`pleco-l491`)
+- Jauaperi Pseudancistrus (L491) — Pseudancistrus sp. (`pleco-l491`)
 - Branquinho Green Flyer Pleco — Pseudolithoxus cf. kinja (`pleco-l492`)
 - Jari Peckoltia (L493) — Peckoltia sp. (`pleco-l493`)
 - Paru Peckoltia — Peckoltia sp. (`pleco-l494`)
@@ -607,7 +602,7 @@ Fish care, behaviour, compatibility, breeding, sourcing, legal-status, summary, 
 - Belém Cactus Pleco — Pseudacanthicus sp. (`pleco-lda85`)
 - Tapajós Peckoltia (LDA87) — Peckoltia sp. (`pleco-lda87`)
 - Colombian Dolichancistrus — Dolichancistrus sp. (`pleco-lda88`)
-- Tapajós Stream Pleco — Pseudancistrus sp. (`pleco-lda89`)
+- Tapajós Stream Pleco (LDA89) — Pseudancistrus sp. (`pleco-lda89`)
 - Garbei Stream Pleco — Pareiorhaphis garbei (`pleco-lda90`)
 - Amapari Rubbernose Pleco — Chaetostoma sp. (`pleco-lda91`)
 - Colombian Rubbernose Pleco (LDA92) — Chaetostoma sp. (`pleco-lda92`)
@@ -644,9 +639,9 @@ Fish care, behaviour, compatibility, breeding, sourcing, legal-status, summary, 
 - Spotted Borneo sucker — Gastromyzon punctulatus (`gastromyzon-punctulatus`)
 - Unidentified brushmouth bristlenose — Ancistrus sp. (`ancistrus-sp`)
 
-## Separate Corydoras research-addition source records (10)
+## Corydoras research-addition source records (10)
 
-These are retained as a separate source file; no duplicate entries were merged or deleted.
+These ten source records are now included in the application's fish research-candidate export. Their source file remains intact, with names and image metadata preserved.
 
 - Emerald Cory — Brochis splendens (`brochis-splendens`)
 - Panda Cory — Hoplisoma panda (`hoplisoma-panda`)
@@ -662,8 +657,9 @@ These are retained as a separate source file; no duplicate entries were merged o
 ## Verification status
 
 - Fish preview records: 7 detail payloads cleared; names and image attribution retained.
-- Fish research-candidate records: 625 detail payloads cleared; names, scientific names, categories, water-type assignments and image metadata retained.
-- Separate Corydoras research-addition source: 10 detail payloads cleared; names and image metadata retained.
+- Fish research-candidate records: 620 unique listings after five same-identity Pleco duplicates were merged; names, scientific names, categories, water-type assignments and image metadata retained.
+- Duplicate-title audit: five exact same-name/same-scientific-name pairs merged; seven different/uncertain identity groups retained with L-number-specific titles. No image data was removed from retained entries.
+- Corydoras research additions: 10 records included in the application fish research-candidate export; names and image metadata retained.
 - Detailed profile source: 19 populated fish profiles removed; image records retained.
-- Duplicate records were not deleted or merged.
-- GitHub Actions build/deployment and live-site behaviour still require successful verification.
+- Five redundant duplicate listings were removed after their aliases were transferred to the surviving canonical records.
+- GitHub Actions build/deployment and live-site behaviour still require successful verification for the deduplication commit.
