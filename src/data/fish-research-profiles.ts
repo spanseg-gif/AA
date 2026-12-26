@@ -525,6 +525,8 @@ const CORYDORAS_SPECIES_RESEARCH: Record<string, Partial<FishResearchProfile>> =
     status: 'researched-draft', reviewedOn: '2026-12-26',
     identification: "Ceará Bulldog Cory / Raimundi's Aspidoras — Aspidoras raimundi (Steindachner, 1907); family Callichthyidae, subfamily Corydoradinae. The accepted genus remains Aspidoras. ScotCat lists Aspidoras menezesi and A. spilotus as synonyms and notes that C125/C119 trade codes refer to this species.",
     adultSizeAndFootprint: 'FishBase reports 3.26 cm standard length; ScotCat reports males around 3.5 cm and females around 4.0 cm. These are different measurement bases. A species-specific minimum footprint was not established; provide a planted, open-bottom aquarium for a same-species group of six or more.',
+    socialBehaviour: 'Small, group-living Aspidoras. ScotCat recommends groups of six or more and small, non-aggressive companions. Aspidoras have different swimming habits and body/head proportions from Corydoras; do not assume every genus-level Corydoras behaviour applies.',
+    flowOxygenSubstrate: 'Provide a planted area for cover and a soft substrate such as sand or small rounded gravel. Species-specific current and oxygen targets were not established in the retrieved sources.',
     originAndHabitat: 'Parnaíba River basin, Maranhão, Brazil. FishBase records creek habitats. ScotCat notes that Aspidoras differ from Corydoras in swimming habits and body/head proportions.',
     waterAndStability: 'Temperature: 20–23°C is reported by both FishBase and ScotCat. pH: 6.0–6.5 is the overlap between FishBase (5.8–6.5) and ScotCat (6.0–7.0). FishBase gives hardness up to 8 dH; no reliable KH or TDS value found. Maintain clean, stable water.',
     dietAndHealth: 'Accepts flake, tablet foods and small live or frozen foods. Provide appropriately sized food and ensure all individuals feed. Species-specific disease and medication sensitivities are not established.',
@@ -764,7 +766,8 @@ export function createCorydoradinaeResearchProfile(id: string): FishResearchProf
   const remaining = FISH_RESEARCH_CHECKLIST.flatMap(section => section.items);
   const individual = CORYDORAS_SPECIES_RESEARCH[id] || {};
   const individualNotes = individual.appliedResearchNotes || [];
-  const groupNotes = CORYDORADINAE_GROUP_RESEARCH.appliedResearchNotes.map(section => ({ section: section.section, notes: [...section.notes] }));
+  const isAspidoras = id.startsWith('aspidoras-');
+  const groupNotes = isAspidoras ? [] : CORYDORADINAE_GROUP_RESEARCH.appliedResearchNotes.map(section => ({ section: section.section, notes: [...section.notes] }));
   const mergedNotes = groupNotes.map(section => ({
     ...section,
     notes: [...section.notes, ...individualNotes.filter(item => item.section === section.section).flatMap(item => item.notes)]
@@ -776,9 +779,9 @@ export function createCorydoradinaeResearchProfile(id: string): FishResearchProf
     ...base,
     ...individual,
     reviewedOn: individual.reviewedOn || CORYDORADINAE_GROUP_RESEARCH.reviewedOn,
-    adultSizeAndFootprint: individual.adultSizeAndFootprint || CORYDORADINAE_GROUP_RESEARCH.adultSizeAndFootprint,
-    flowOxygenSubstrate: individual.flowOxygenSubstrate || CORYDORADINAE_GROUP_RESEARCH.flowOxygenSubstrate,
-    socialBehaviour: individual.socialBehaviour || CORYDORADINAE_GROUP_RESEARCH.socialBehaviour,
+    adultSizeAndFootprint: individual.adultSizeAndFootprint || (isAspidoras ? '' : CORYDORADINAE_GROUP_RESEARCH.adultSizeAndFootprint),
+    flowOxygenSubstrate: individual.flowOxygenSubstrate || (isAspidoras ? '' : CORYDORADINAE_GROUP_RESEARCH.flowOxygenSubstrate),
+    socialBehaviour: individual.socialBehaviour || (isAspidoras ? '' : CORYDORADINAE_GROUP_RESEARCH.socialBehaviour),
     communitySuitability: individual.communitySuitability || {
       verdict: 'Not assessed',
       reason: 'Group-level social and respiratory guidance is available, but compatibility must be assessed for the individual species, aquarium and proposed tankmates.'
@@ -792,6 +795,7 @@ export function createCorydoradinaeResearchProfile(id: string): FishResearchProf
 const legalPending = 'South African import, possession, collection and invasive-species requirements have not yet been checked against current official schedules for this species.';
 
 export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
+  'aspidoras-raimundi': createCorydoradinaeResearchProfile('aspidoras-raimundi'),
   'corydoras-adolfoi': {
     ...createCorydoradinaeResearchProfile('corydoras-adolfoi'),
     id: 'corydoras-adolfoi', status: 'researched-draft', reviewedOn: '2026-12-26',
