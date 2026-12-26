@@ -723,18 +723,30 @@ function App() {
                                           11: [['South African legal and collection status', profile.southAfricaLegal]],
                                           12: []
                                         };
-                                        const notes = (profile.appliedResearchNotes || []).filter(note => {
-                                          const label = note.section.toLowerCase();
-                                          // Prefer exact approved template-category placement. The legacy
-                                          // keyword checks remain for older research notes until migrated.
-                                          return note.section === section.section ||
-                                            note.section.startsWith(section.section + ' ') ||
-                                            (categoryNumber === 3 && label.includes('adult size')) ||
-                                            (categoryNumber === 5 && (label.includes('substrate') || label.includes('respiration') || label.includes('oxygen'))) ||
-                                            (categoryNumber === 7 && label.includes('social')) ||
-                                            (categoryNumber === 9 && (label.includes('breeding') || label.includes('reproduction'))) ||
-                                            (categoryNumber === 8 && (label.includes('compatib') || label.includes('tankmate'))) ||
-                                            (categoryNumber === 10 && (label.includes('health') || label.includes('disease')));
+                                        const researchCategoryForLabel = (rawLabel: string, fallbackSection: string) => {
+                                          const label = rawLabel.toLowerCase();
+                                          if (/common name|scientific name|family|genus|taxonom|synonym|trade identity|natural distribution|natural range|natural habitat|identification|distinguishing feature|wild-caught|captive-bred status/.test(label)) return 1;
+                                          if (/adult size|maximum recorded size|sexual difference|sexing|lifespan|growth rate/.test(label)) return 2;
+                                          if (/aquarium size|aquarium volume|aquarium dimension|footprint|swimming space|aquarium setup|flow|current|oxygenation|surface movement|filtration/.test(label)) return 3;
+                                          if (/temperature|\bpH\b|\bGH\b|\bKH\b|\bTDS\b|water stability|ammonia|nitrite|nitrate|salinity/.test(label)) return 4;
+                                          if (/substrate|foraging surface|bottom-dwelling|plant|decoration|wood|rock|cave|shelter|aquascape|aquarium layout/.test(label)) return 5;
+                                          if (/feeding|food|diet|nutrition|live prey|frozen prey|portion|leftover|overfeeding|underfeeding|first foods/.test(label)) return 6;
+                                          if (/temperament|activity level|preferred swimming region|daytime|dusk|night activity|territorial behaviour|shoaling|schooling|social structure|group size|male-to-female ratio/.test(label)) return 7;
+                                          if (/tankmate|compatib|predation risk|shrimp|crayfish|snail|incompatible fish|community suitability/.test(label)) return 8;
+                                          if (/breeding|reproduction|courtship|spawning|egg|fry|offspring|parental care|incubation/.test(label)) return 9;
+                                          if (/health|disease|parasite|infection|stress indicator|illness|quarantine|medication|handling warning|barbel damage/.test(label)) return 10;
+                                          if (/beginner suitability|advanced care|special equipment|special dietary|conservation|south african|legal|import|possession|common identification mistake|look-alike|warning|special consideration|trade naming/.test(label)) return 11;
+                                          if (/overall difficulty|main care challenge|essential things|overall care assessment/.test(label)) return 12;
+                                          const fallback = Number((fallbackSection.match(/^\d+/) || ['0'])[0]);
+                                          return fallback;
+                                        };
+                                        const notes = (profile.appliedResearchNotes || []).flatMap(note => {
+                                          const routedItems = note.notes.filter(item => {
+                                            const colon = item.indexOf(':');
+                                            const rawLabel = colon > 0 && colon < 90 ? item.slice(0, colon).trim() : '';
+                                            return researchCategoryForLabel(rawLabel, note.section) === categoryNumber;
+                                          });
+                                          return routedItems.length ? [{ ...note, notes: routedItems }] : [];
                                         });
                                         // Turn long research prose into short, readable entries.
                                         // Sentence splitting is deliberately presentation-only: it does not
