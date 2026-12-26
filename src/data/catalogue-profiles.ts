@@ -283,7 +283,7 @@ export const CATALOGUE_DETAILED_PROFILES: Record<string, CatalogueDetailedProfil
       temperature: '25–29 °C (commonly cited aquarium-care range; locality and form may vary).',
       waterParameters: 'pH 5.5–7.5; approximately 2–12 dGH (commonly cited aquarium-care range).',
       substrate: 'Use fine sand or smooth substrate, several caves and shaded refuges, and driftwood for cover. Provide multiple caves so males can establish separate territories.',
-      filtration: 'Use a mature, well-filtered, well-oxygenated aquarium and maintain stable warm water.'
+      filtration: 'Use a mature, well-filtered, well-oxygenated aquarium and maintain stable warm water.',
       suitableTankmates: 'Peaceful, similarly sized fish that tolerate warm, clean water, such as suitable small-to-medium characins and peaceful dwarf cichlids. Keep enough bottom space and caves for the pleco.',
       incompatibleSpecies: 'Large aggressive bottom-dwellers, cave competitors that monopolise shelters, or boisterous fish that continually disturb it. Avoid tankmates that require substantially cooler water.',
       commonProblems: 'Insufficient hiding places, poor oxygenation, deteriorating water quality, and competition for caves. Pattern and size differ between local forms, so trade labels should not be treated as proof of provenance.',
@@ -313,7 +313,7 @@ export const CATALOGUE_DETAILED_PROFILES: Record<string, CatalogueDetailedProfil
       temperature: '25–29 °C (commonly cited aquarium-care range).',
       waterParameters: 'pH about 6.0–7.5; a dependable species-specific hardness range was not established in the reviewed sources.',
       substrate: 'Provide abundant safe driftwood, caves and shaded resting places. Wood is an essential dietary component for this genus, not merely decoration.',
-      filtration: 'Use a mature, strongly filtered and well-oxygenated aquarium. Avoid cool-water community setups.'
+      filtration: 'Use a mature, strongly filtered and well-oxygenated aquarium. Avoid cool-water community setups.',
       suitableTankmates: 'Peaceful fish that tolerate warm, highly oxygenated water and do not compete aggressively for caves or wood surfaces. Select tankmates for the actual aquarium size and water conditions.',
       incompatibleSpecies: 'Cool-water species, aggressive cave competitors, and fish that continually disturb or injure a relatively shy nocturnal pleco. Avoid relying on a small tank simply because juveniles are sold at a small size.',
       commonProblems: 'Lack of driftwood, inadequate oxygenation, excessive protein with insufficient plant/wood matter, and immature or unstable aquaria. Males can be territorial around caves and food. Conservation risk makes traceable captive-bred sourcing preferable.',
@@ -852,8 +852,8 @@ export const CATALOGUE_DETAILED_PROFILES: Record<string, CatalogueDetailedProfil
       "identification": "Adonis pleco, also called polka-dot lyretail pleco. Juveniles have conspicuous white spots over a dark body and long tail filaments; the spots fade or disappear as the fish matures. Adult males develop strong odontodes and become increasingly territorial.",
       "origin": "Described from the lower Rio Tocantins near Cametá, Pará, Brazil. Seriously Fish suggests a much wider Amazon-basin distribution, but definitive range details remain incomplete.",
       "habitat": "Reported from slower-moving sections of rivers and tributaries, sometimes near human settlements. It is a large loricariid and, unlike some relatives, cannot respire atmospheric air; high dissolved oxygen is essential.",
-"No ordinary home-aquarium minimum can be recommended. Seriously Fish lists an adult footprint exceeding 600 × 200 cm (about 24,000 L), while its text says 600 mm or more and its quick facts list 1,000 mm standard length. The existing IUCN-linked candidate source reports a much smaller figure around 30.4 cm standard length. These sources conflict; do not silently reconcile them or use the large footprint as a settled minimum. Specialist-scale housing would be required if the larger reports are correct.",
-      "filtration": "Very high-capacity filtration and high dissolved oxygen would be essential for any specialist holding system. This does not make the species suitable for a private home aquarium."
+      "aquariumRequirements": "No ordinary home-aquarium minimum can be recommended. Seriously Fish lists an adult footprint exceeding 600 × 200 cm (about 24,000 L), while its text says 600 mm or more and its quick facts list 1,000 mm standard length. The existing IUCN-linked candidate source reports a much smaller figure around 30.4 cm standard length. These sources conflict; do not silently reconcile them or use the large footprint as a settled minimum. Specialist-scale housing would be required if the larger reports are correct.",
+      "filtration": "Very high-capacity filtration and high dissolved oxygen would be essential for any specialist holding system. This does not make the species suitable for a private home aquarium.",
       "suitableTankmates": "No routine community recommendation. Any specialist holding plan would need tankmates too large to be swallowed and robust enough to tolerate a large, increasingly territorial pleco; compatibility is not established here.",
       "incompatibleSpecies": "Small fish, vulnerable bottom-dwellers, other territorial plecos in limited space, and any species requiring low-oxygen or poorly filtered conditions.",
       "commonProblems": "Selling or buying juveniles without accounting for adult size, underestimating filtration and oxygen demand, aggression as the fish matures, and treating the fading juvenile spots as a different species.",
@@ -998,11 +998,11 @@ export const CATALOGUE_DETAILED_PROFILES: Record<string, CatalogueDetailedProfil
       "identification": "Temminck's bristlenose, Ancistrus temminckii, a small freshwater loricariid. The accepted scientific name is supported by FishBase and the Catalog of Fishes, but the common name is a descriptive trade label rather than a universally standard name. Do not confuse confirmed A. temminckii with the mass-traded Ancistrus cf. cirrhosus / Ancistrus sp. '3' complex.",
       "origin": "Saramacca River basin in Suriname and Maroni River basin in French Guiana and Suriname.",
       "habitat": "A wild specimen has been documented in a stream in the Mitaraka Mountains of French Guiana. Species-specific habitat and flow preferences remain sparsely documented.",
-"A dependable species-specific aquarium footprint has not been established in the sources reviewed. Do not copy a minimum tank size from the common bristlenose complex.",
+      "aquariumRequirements": "A dependable species-specific aquarium footprint has not been established in the sources reviewed. Do not copy a minimum tank size from the common bristlenose complex.",
       "temperature": "21–24 °C (FishBase environmental reference; not independently confirmed here as an aquarium-care target).",
       "waterParameters": "pH range not established. FishBase reports hardness up to 25 dH as an environmental reference; this is not a complete aquarium-care range.",
       "substrate": "Provide smooth surfaces, driftwood and caves.",
-      "filtration": "Use a mature, well-filtered, oxygenated freshwater aquarium with stable conditions."
+      "filtration": "Use a mature, well-filtered, oxygenated freshwater aquarium with stable conditions.",
       "suitableTankmates": "No species-specific compatibility trials were located. If captive care is attempted, choose peaceful fish that tolerate the verified water conditions and do not compete aggressively for bottom refuges or food.",
       "incompatibleSpecies": "Aggressive bottom-dwellers and tankmates that require substantially different water conditions. Avoid assuming that every common bristlenose community recommendation applies to this species.",
       "commonProblems": "Misidentification with Ancistrus sp. '3', A. cf. cirrhosus and other trade bristlenoses; unverified captive provenance; and overconfident husbandry advice based on related species rather than A. temminckii itself.",
