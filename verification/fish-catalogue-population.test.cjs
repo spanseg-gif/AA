@@ -64,3 +64,17 @@ test('fish directory keeps details blank and exposes all records by group and se
   assert.match(app, /record\.domain === 'Organisms' && record\.status !== 'legal-review' && categoryMatch && record\.subcategory === activeDirectoryGroup && waterMatch/);
   assert.match(app, /record\.commonName, record\.scientificName \|\| '', \.\.\.record\.aliases/);
 });
+
+
+test('cleared fish photo assignments are matched to canonical fish IDs and fully attributed', () => {
+  const imageCandidates = JSON.parse(fs.readFileSync(path.join(root, 'src/data/research-image-candidates.json'), 'utf8'));
+  const fishIds = new Set(entries.map(entry => entry.id));
+  const matchedCandidates = Object.entries(imageCandidates).filter(([id]) => fishIds.has(id));
+  assert.ok(matchedCandidates.length >= 26, `Expected at least 26 cleared fish image candidates; found ${matchedCandidates.length}`);
+  for (const [id, candidate] of matchedCandidates) {
+    assert.equal(candidate.imageStatus, 'cleared', `${id} is not marked cleared`);
+    assert.ok(candidate.imageUrl && candidate.imageSourceUrl && candidate.imageCredit && candidate.imageLicense, `${id} is missing image attribution metadata`);
+  }
+  const bronzePreview = fs.readFileSync(path.join(root, 'src/data/fish-preview.ts'), 'utf8');
+  assert.match(bronzePreview, /id: 'osteogaster-aenea',[\\s\\S]*?imageStatus: 'cleared'/);
+});
