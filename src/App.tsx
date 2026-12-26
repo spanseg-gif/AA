@@ -15,7 +15,6 @@ import MyAquarium from './components/MyAquarium';
 import CompatibilityAssessment from './components/CompatibilityAssessment';
 import AquaticPlantHealth from './components/AquaticPlantHealth';
 import FaultFinding from './components/FaultFinding';
-import { FISH_FEEDING_SUBCATEGORIES } from './data/fish-research-profiles';
 import { useAuth } from './auth/AuthContext';
 import AuthPanel from './components/AuthPanel';
 import ImageSearchPanel from './components/ImageSearchPanel';
@@ -719,7 +718,7 @@ function App() {
                                           7: [['Social structure and behaviour', profile.socialBehaviour]],
                                           8: [['Community suitability — ' + profile.communitySuitability.verdict, profile.communitySuitability.reason]],
                                           9: [['Breeding and reproduction', profile.breeding]],
-                                          10: [],
+                                          10: [['Health, handling and husbandry cautions', profile.dietAndHealth]],
                                           11: [['South African legal and collection status', profile.southAfricaLegal]],
                                           12: []
                                         };
@@ -751,36 +750,76 @@ function App() {
                                           .flatMap(part => part.split(/;\s+(?=[A-Za-z0-9])/))
                                           .map(part => capitaliseEntry(part.trim()))
                                           .filter(Boolean);
+                                        const isFeedingDetail = (value: string) => !/no reliable species-specific diet or health profile/i.test(value) && /\b(food|feed|feeding|diet|omniv|forag|sinking|pellet|tablet|wafer|flake|granul|live|frozen|bloodworm|artemia|daphnia|worms|crustacean|invertebrate|leftover|portion|brine shrimp|fry|juvenile|adult|thaw|body condition|intake|algae cleaner|clean-up crew)\b/i.test(value);
+                                        const feedingCategoryForText = (value: string) => {
+                                          const text = value.toLowerCase();
+                                          if (/\b(fry|yolk sac|newly hatched|baby brine shrimp)\b/.test(text)) return 'Fry feeding frequency and first foods';
+                                          if (/\b(juvenile|juveniles|subadult|growing young)\b/.test(text)) return 'Juvenile feeding frequency';
+                                          if (/\b(breeding condition|conditioning|spawning|recovery feeding)\b/.test(text)) return 'Breeding and recovery feeding';
+                                          if (/\b(once daily|once or twice daily|once per day|twice daily|twice per day|one feed per day|one deliberate feed per day|feed per day|feeding per day|two feeds|two smaller feeds|two feedings|feeds daily|feeds per day|feeding frequency|adult maintenance)\b/.test(text)) return 'Adult feeding frequency';
+                                          if (/\b(underfeed|overfeed|hollow belly|weight loss|thin(?:ner)?|loses condition|poor growth|misses meals|feeding difficulty|bloating|accumulating debris|deteriorating water quality)\b/.test(text)) return 'Signs of underfeeding and overfeeding';
+                                          if (/\b(do not rely on leftovers|not an algae cleaner|not a clean-up crew|feeding caution)\b/.test(text)) return 'Species-specific feeding cautions';
+                                          if (/\b(outcompet|monopolis|feeding access|all individuals|all fish feed|every fish|faster tankmates|slower fish|shy fish|multiple feeding points|more than one feeding point|spread food)\b/.test(text)) return 'Ensuring every fish gets food';
+                                          if (/\b(portion|portions|amount to feed|feeding amount|body condition)\b/.test(text)) return 'Portion sizes';
+                                          if (/\b(leftover|uneaten|remove uneaten|food removal|food accumulation|food decay|watch fish while they feed|check substrate afterwards|feeding window)\b/.test(text)) return 'Feeding duration and leftovers';
+                                          if (/\b(pellet|tablet|wafer|flake|granul|powdered|food size|food sized|thaw|crush|mouth size)\b/.test(text)) return 'Food size and preparation';
+                                          if (/\b(sinking|bottom|midwater|surface|water column|feeding point|feeding location)\b/.test(text)) return 'Feeding location, delivery and behaviour';
+                                          if (/\b(natural diet|wild gut|wild food|insect larva|insect larvae|worms|crustacean|zoobenthos|omnivor|foraging|bottom-forager)\b/.test(text)) return 'Natural diet and suitable foods';
+                                          if (/\b(live|frozen|variety|varied|supplement|rotation|daphnia|artemia|bloodworm|microworm)\b/.test(text)) return 'Food variety and nutritional balance';
+                                          if (/\b(do not rely on leftovers|not an algae cleaner|not a clean-up crew|feeding caution)\b/.test(text)) return 'Species-specific feeding cautions';
+                                          return 'Natural diet and suitable foods';
+                                        };
                                         const fields = (mappedFields[categoryNumber] || [])
                                           .filter(([, value]) => Boolean(value && value.trim()))
-                                          .flatMap(([label, value]) => readableParts(value).map((part, index) => ({
-                                            key: label + '-' + index, label: index === 0 ? label : label + ' — continued', value: part
-                                          })));
-                                        const feedingSubcategoryFor = (rawLabel: string) => {
-                                          const normalised = rawLabel.toLowerCase();
-                                          return FISH_FEEDING_SUBCATEGORIES.find(item => item.matches.some(match => normalised.includes(match)))?.label || rawLabel;
-                                        };
+                                          .flatMap(([label, value]) => readableParts(value)
+                                            .filter(part => categoryNumber === 6 ? isFeedingDetail(part) : categoryNumber === 10 ? !isFeedingDetail(part) : true)
+                                            .map((part, index) => ({
+                                              key: label + '-' + index,
+                                              label: categoryNumber === 6 ? feedingCategoryForText(part) : label,
+                                              value: part
+                                            })));
+                                        const feedingSubcategoryFor = (value: string) => feedingCategoryForText(value);
                                         const noteEntries = notes.flatMap((note, noteIndex) => note.notes.flatMap((item, itemIndex) => {
                                           const colon = item.indexOf(':');
                                           const rawLabel = colon > 0 && colon < 90 ? item.slice(0, colon).trim() : '';
                                           const rawValue = colon > 0 && colon < 90 ? item.slice(colon + 1).trim() : item;
-                                          const label = categoryNumber === 6 ? (rawLabel ? feedingSubcategoryFor(rawLabel) : 'Diet and nutrition overview') : rawLabel;
-                                          return readableParts(rawValue).map((part, partIndex) => ({
-                                            key: note.section + '-' + noteIndex + '-' + itemIndex + '-' + partIndex,
-                                            label: label ? capitaliseEntry(label) : '',
-                                            value: capitaliseEntry(part)
-                                          }));
+                                          return readableParts(rawValue).map((part, partIndex) => {
+                                            const label = categoryNumber === 6 ? feedingSubcategoryFor(part) : rawLabel;
+                                            return {
+                                              key: note.section + '-' + noteIndex + '-' + itemIndex + '-' + partIndex,
+                                              label: label ? capitaliseEntry(label) : '',
+                                              value: capitaliseEntry(part)
+                                            };
+                                          });
                                         }));
+                                        const feedingGroups = categoryNumber === 6
+                                          ? [...fields, ...noteEntries].reduce((groups, entry) => {
+                                              let group = groups.find(item => item.label === entry.label);
+                                              if (!group) {
+                                                group = { label: entry.label, entries: [] as { key: string; value: string }[] };
+                                                groups.push(group);
+                                              }
+                                              group.entries.push({ key: entry.key, value: entry.value });
+                                              return groups;
+                                            }, [] as { label: string; entries: { key: string; value: string }[] }[])
+                                          : [];
                                         return <details className="fish-research-category" key={section.section}>
                                           <summary><span className="fish-research-category-title">{section.section}</span><span className="fish-research-category-hint">Tap to expand</span></summary>
                                           {(fields.length > 0 || noteEntries.length > 0) && <div className="fish-field-list">
-                                            {fields.map(field => <div className="fish-field-entry" key={field.key}>
-                                              <strong>{field.label}</strong><p>{field.value}</p>
-                                            </div>)}
-                                            {noteEntries.map(entry => <div className="fish-field-entry" key={entry.key}>
-                                              {entry.label && noteEntries.findIndex(item => item.label === entry.label) === noteEntries.indexOf(entry) && <strong>{entry.label}</strong>}
-                                              <p>{entry.value}</p>
-                                            </div>)}
+                                            {categoryNumber === 6
+                                              ? feedingGroups.map(group => <div className="fish-field-entry" key={group.label}>
+                                                  <strong>{group.label}</strong>
+                                                  {group.entries.map(entry => <p key={entry.key}>{entry.value}</p>)}
+                                                </div>)
+                                              : <>
+                                                  {fields.map(field => <div className="fish-field-entry" key={field.key}>
+                                                    <strong>{field.label}</strong><p>{field.value}</p>
+                                                  </div>)}
+                                                  {noteEntries.map(entry => <div className="fish-field-entry" key={entry.key}>
+                                                    {entry.label && noteEntries.findIndex(item => item.label === entry.label) === noteEntries.indexOf(entry) && <strong>{entry.label}</strong>}
+                                                    <p>{entry.value}</p>
+                                                  </div>)}
+                                                </>}
                                           </div>}
                                         </details>;
                                       })}
