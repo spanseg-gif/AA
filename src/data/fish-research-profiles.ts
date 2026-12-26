@@ -11,11 +11,81 @@ export type FishResearchProfile = {
   dietAndHealth: string;
   lifespanGrowthSourcing: string;
   breeding: string;
-  communitySuitability: { verdict: 'Yes' | 'Conditional' | 'No'; reason: string };
+  communitySuitability: { verdict: 'Yes' | 'Conditional' | 'No' | 'Not assessed'; reason: string };
   southAfricaLegal: string;
   unresolved: string[];
   sources: { label: string; url: string }[];
+  researchChecklist?: { section: string; items: string[] }[];
 };
+
+export const FISH_RESEARCH_CHECKLIST = [
+  { section: 'Identification, adult size and space', items: [
+    'Confirm accepted scientific name, synonyms, trade names and identification risks.',
+    'Record adult length and body mass where documented, including sex differences and maximum versus typical size.',
+    'Record adult growth rate and age or size at maturity.',
+    'Set species-specific minimum tank length, width, height and usable floor footprint; explain the group-size and stocking assumptions.',
+    'Assess adult bioload, waste output, filtration capacity and water-change needs.'
+  ]},
+  { section: 'Water, habitat and aquarium setup', items: [
+    'Research temperature range, preferred range and sensitivity to daily or seasonal swings.',
+    'Research pH, GH, KH and TDS ranges, stability needs and documented tolerance limits.',
+    'Record salinity range and life-stage changes where relevant; do not infer water-type suitability.',
+    'Describe natural range, habitat, depth, climate and seasonal conditions.',
+    'Describe flow/current, dissolved-oxygen needs, surface access and aeration.',
+    'Specify substrate, aquascape, plants, cover, caves, swimming space and tank-level niche.',
+    'Check lid, jumping, climbing, escape and enclosure-security requirements.'
+  ]},
+  { section: 'Behaviour, social needs and compatibility', items: [
+    'Describe temperament, activity pattern, territoriality and triggers for aggression or stress.',
+    'Specify social structure, minimum group or pair size, sex ratio and male/female interaction.',
+    'Record sex differences and risks of male competition or female harassment.',
+    'Assess suitable tankmates and incompatible species with reasons.',
+    'Assess predation or injury risks to fish, shrimp, snails, eggs and juveniles.',
+    'Record plant damage, substrate disturbance and other habitat impacts.',
+    'Set community suitability to Yes, Conditional or No only when evidence supports a verdict.'
+  ]},
+  { section: 'Diet, health, lifespan and responsible sourcing', items: [
+    'Describe natural feeding guild and diet.',
+    'List suitable prepared, frozen, live and specialist foods, acceptance and feeding difficulty.',
+    'Specify feeding frequency, portion guidance and target-feeding needs where supported.',
+    'Record lifespan and factors that affect longevity.',
+    'Research common diseases, susceptibilities, warning signs and prevention.',
+    'Check medication sensitivities, including salt, copper and commonly used treatments.',
+    'Describe quarantine, parasite and pathogen risks, and captive-bred versus wild-caught considerations.',
+    'Check handling hazards, spines, venom, bites, escape risks and safe handling.',
+    'Check current South African import, possession, collection, invasive-species and permit requirements.'
+  ]},
+  { section: 'Breeding and reproduction', items: [
+    'Identify reproductive mode and documented sexing or dimorphism.',
+    'Record maturity age or size, pairing method and breeding group or sex ratio.',
+    'Describe conditioning diet, environmental triggers and breeding setup.',
+    'Describe spawning, mating, egg/young development, incubation and hatching.',
+    'Assess egg, fry or juvenile predation and whether parents or young need separation.',
+    'Describe parental care or explicitly state when none is documented.',
+    'Record first foods, juvenile care, grow-out needs and size grading.',
+    'Assess breeding capacity, responsible rehoming and risks of uncontrolled reproduction.'
+  ]},
+  { section: 'Evidence and review', items: [
+    'Attach reliable species-specific sources and record what each source supports.',
+    'Separate confirmed facts, estimates, conflicting evidence and unknown information.',
+    'Record review date and list unresolved questions; never fill gaps with guessed values.'
+  ]}
+] as const;
+
+export function createPendingFishResearchProfile(id: string): FishResearchProfile {
+  const pending = 'Not yet researched for this species — no care recommendation should be inferred.';
+  return {
+    id, status: 'research-incomplete', reviewedOn: 'Not yet reviewed',
+    identification: pending, adultSizeAndFootprint: pending, originAndHabitat: pending,
+    waterAndStability: pending, flowOxygenSubstrate: pending, socialBehaviour: pending,
+    dietAndHealth: pending, lifespanGrowthSourcing: pending, breeding: pending,
+    communitySuitability: { verdict: 'Not assessed', reason: 'Compatibility has not yet been researched; do not treat this listing as stocking approval.' },
+    southAfricaLegal: pending,
+    unresolved: FISH_RESEARCH_CHECKLIST.flatMap(section => section.items),
+    sources: [],
+    researchChecklist: FISH_RESEARCH_CHECKLIST.map(section => ({ section: section.section, items: [...section.items] }))
+  };
+}
 
 const legalPending = 'South African import, possession, collection and invasive-species requirements have not yet been checked against current official schedules for this species.';
 
