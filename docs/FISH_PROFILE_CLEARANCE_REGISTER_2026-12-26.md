@@ -12,7 +12,7 @@ Date: 2026-12-26
 - Corydoras entries are grouped under **Catfish → Corydoras & Aspidoras**; duplicate source records are merged by ID and alternate names are retained as aliases.
 - Fish with a recorded water type appear in the matching water-type directory. Fish without an assigned water type remain visible in the Fresh Water review directory with **Water type to confirm**; they are not treated as confirmed freshwater fish.
 - Every fish listing and its blank entry view have a reserved photograph area. Existing cleared, fully attributed photographs may display; otherwise the visible wording is **Photo coming soon**.
-- The detail area remains empty apart from the photo allocation. Research can be added later, species by species.
+- Fish detail pages now display structured research where a profile has been added. Unverified fields and open research tasks are shown explicitly; draft profiles do not automatically authorise compatibility or stocking advice.
 - The active application fish collection is built from GitHub-native sources only. No Base44 import is included in the active catalogue.
 
 ## Reconciliation
@@ -30,6 +30,27 @@ Date: 2026-12-26
 - Brackish-assigned records: **16**; Marine-assigned records: **7**.
 - Corydoras & Aspidoras group: **23** listings.
 - All 733 fish have a photo slot in the listing and individual entry.
+
+## Fish research rollout — Batch 001
+
+Research is being added in batches of 20 canonical fish. The first 20 records below now have profile data connected directly to their catalogue entries and detail pages.
+
+| Research status | Records |
+|---|---:|
+| Researched draft — evidence-backed profile fields entered; review remains open | 12 |
+| Research incomplete — verified facts entered, with substantial open questions displayed | 8 |
+| **Batch 001 total** | **20** |
+
+Batch 001 IDs:
+- `nimbochromis-venustus`, `toxotes-jaculatrix`, `toxotes-microlepis`, `toxotes-chatareus`
+- `enteromius-fasciolatus`, `dawkinsia-assimilis`, `amatolacypris-trevelyani`, `puntius-titteya`
+- `desmopuntius-endecanalis`, `eirmotus-octozona`, `dawkinsia-filamentosa`, `desmopuntius-pentazona`
+- `haludaria-fasciata`, `enteromius-unitaeniatus`, `puntigrus-tetrazona`, `betta-splendens`
+- `herotilapia-multispinosa`, `anomalochromis-thomasi`, `apistogramma-agassizii`, `pterophyllum-altum`
+
+Each profile addresses adult size and footprint, habitat, water chemistry and stability, flow/oxygen/substrate, social behaviour, diet and health, lifespan/growth/sourcing, breeding, community suitability, South African legal checks and unresolved evidence. Unknowns remain visible rather than being filled with generic assumptions. Conflicting measurements are recorded as conflicts, not silently harmonised.
+
+The first batch is **not complete clearance**: South African legal checks, health/medication sensitivities, lifespan, adult mass, chemistry swing tolerance and reproductive details remain open for many entries. The 12 researched-draft records are still drafts, not final stocking approvals.
 
 ## Photograph allocation checkpoint — 2026-12-26
 
