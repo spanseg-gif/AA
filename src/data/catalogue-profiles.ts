@@ -1133,7 +1133,7 @@ export const CATALOGUE_DETAILED_PROFILES: Record<string, CatalogueDetailedProfil
       identification: 'Mottled grey-brown armoured catfish with pepper-like dark markings; wild specimens may show stronger patterning than many captive-bred fish.',
       origin: 'Southern Brazil, Uruguay, Paraguay and Argentina.',
       habitat: 'Rivers, tributaries and standing waters including pools and small lakes.',
-      aquariumRequirements: 'Reference base 61 × 38 cm. Keep 22–26 °C, pH 6.0–7.0 and 0–12 dGH. Provide fine sand, cover and clean, well-oxygenated water.',
+      aquariumRequirements: 'Reference base 61 × 38 cm. Keep 22–26 °C, pH 6.0–7.0 and 0–12 dGH. This is a moderate-temperature species, not a genuinely cold-water cory; do not assume it is suitable for an unheated room or persistently cool tank. Provide fine sand, cover and clean, well-oxygenated water.',
       suitableTankmates: 'Peaceful fish with overlapping water requirements and no risk of predation; allow sufficient bottom space for the Cory group.',
       incompatibleSpecies: 'Large predators, aggressive bottom-dwellers and fish requiring persistently hot water.',
       commonProblems: 'Barbel damage or infection from dirty substrate, sharp gravel, poor water quality and chronic overheating.',
