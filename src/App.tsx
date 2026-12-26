@@ -859,7 +859,7 @@ function App() {
                                           }
                                           const displayItem = normaliseSexDifferenceText(item);
                                           const colon = displayItem.indexOf(':');
-                                          const rawLabel = colon > 0 && colon < 90 ? item.slice(0, colon).trim() : '';
+                                          const rawLabel = colon > 0 && colon < 90 ? displayItem.slice(0, colon).trim() : '';
                                           const rawValue = colon > 0 && colon < 90 ? displayItem.slice(colon + 1).trim() : displayItem;
                                           const feedingLabel = categoryNumber === 6 ? feedingSubcategoryFor(rawValue, rawLabel) : '';
                                           const resolvedFeedingLabel = feedingLabel || (categoryNumber === 6 ? feedingCategoryForText(rawValue) : '');
