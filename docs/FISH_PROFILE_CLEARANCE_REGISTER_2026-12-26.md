@@ -4,9 +4,7 @@ Date: 2026-12-26
 
 ## Allocation target
 
-**742 unique fish listings** are now assembled from the authorised GitHub project sources. This register is the name-and-placement inventory for the next research phase; it deliberately contains no care profiles or stocking advice.
-
-The previous register's count of 620 fish candidates was incorrect. The source audit found 731 fish candidates in the main research source. Ten Corydoras additions included four IDs already present in that source, and seven preview records included two IDs already present in the main source. After merging those six repeated IDs, the unique application inventory is 742 fish.
+**742 unique fish listings** are recorded below. This complete inventory is the authoritative name-and-placement list for the next research phase; it deliberately contains no care profiles or stocking advice. The application now reads this inventory directly, validates all 742 IDs as unique during the build, and creates one live catalogue entry per register row.
 
 ## Application allocation rules
 
@@ -19,18 +17,33 @@ The previous register's count of 620 fish candidates was incorrect. The source a
 
 ## Reconciliation
 
-| Source | Records | Treatment |
+| Register inventory check | Records | Result |
 |---|---:|---|
-| Main fish research candidates | 731 | Source records retained |
-| Corydoras additions | 10 | 4 repeated IDs merged with existing records |
-| Fish preview records | 7 | 2 repeated IDs resolved against the canonical entry |
-| **Unique fish application listings** | **742** | **No repeated IDs or common-name titles** |
+| Complete fish inventory rows | 742 | Parsed directly from this register by the app |
+| Unique catalogue IDs | 742 | No repeated IDs |
+| Unique common-name titles | 742 | No repeated titles |
+| Category groups | 31 | Listed through the water-type/category navigation |
+| **Live fish catalogue target** | **742** | **One listing per register row** |
 
-- Fish requiring water-type assignment: **54**.
+- Fish requiring water-type assignment: **54**; these remain visible in the Fresh Water review directory with **Water type to confirm**.
+- Freshwater-assigned records: **684**; records may also carry brackish or marine occurrence.
+- Brackish-assigned records: **16**; Marine-assigned records: **7**.
 - Corydoras & Aspidoras group: **23** listings.
-- All 742 fish have a photo slot allocated.
+- All 742 fish have a photo slot in the listing and individual entry.
 - Duplicate ID audit: **0 remaining**.
 - Duplicate common-name audit: **0 remaining**.
+
+## Live application publication — 2026-12-26
+
+- **Register-driven catalogue:** the application parses the complete inventory below at build time. It does not rely on the old partial candidate array to decide which fish are listed.
+- **Build-time guard:** the build fails unless exactly 742 register rows and 742 unique IDs are parsed.
+- **Application collection:** 742 registered fish entries are supplied to the fish directory, one per register ID.
+- **Placement:** the register's group and water-type fields drive directory placement. The 54 unassigned records are shown in the Fresh Water review directory and are not represented as confirmed freshwater species.
+- **Photographs:** every list row and individual entry has a reserved photo area. Only cleared, attributed images display; otherwise the placeholder reads **Photo coming soon**.
+- **Research:** detail/profile content remains blank for the species-by-species research phase.
+- **GitHub commit:** `77e68e6ce297ab1dc98361a72d320ad4bce14f0b`.
+- **Build, type-check, Pages publish and live-site verification:** completed successfully in workflow 1186: https://github.com/spanseg-gif/AA/actions/runs/51949154949.
+- **Live application:** https://spanseg-gif.github.io/AA/.
 
 ## Complete fish inventory
 
