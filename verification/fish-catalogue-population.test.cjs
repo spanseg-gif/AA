@@ -260,7 +260,8 @@ test('expanded fish profiles render readable one-answer-per-entry blocks without
   assert.match(css, /\.fish-field-entry p\{[^}]*line-height:1\.65[^}]*white-space:normal/);
   assert.ok(css.includes('.fish-research-category[open]>.fish-field-list{max-height:none;overflow:visible;}'));
   assert.ok(app.includes('const isCorydoradinaeProfile = /^(hoplisoma-|brochis-|gastrodermus-|osteogaster-|corydoras-|aspidoras-|scleromystax-)/.test(profile.id)'), 'Corydoradinae profiles must receive category clarity rules');
-  assert.ok(catalogue.includes("'Orange Laser Cory', 'Peru Orange Stripe Cory', 'CW010'"), 'Orange Laser must remain a searchable alias of the CW010 Gold Laser record, not a duplicate species entry');
+  assert.ok(catalogue.includes("'osteogaster-sp-cw010': ['Gold Laser Cory', 'Orange Laser Cory', 'Orange Laser Corydoras'"), 'Orange Laser must remain a searchable alias of the CW010 Gold Laser record, not a duplicate species entry');
+  assert.doesNotMatch(catalogue, /'orange-laser-cory-trade'/);
   assert.ok(app.includes("if (/female/.test(label)) return 'Adult female size';\n                                            if (/male/.test(label)) return 'Adult male size';"), 'Female and male size labels must not be confused');
   assert.ok(app.includes('[1, 2, 3, 4, 5, 7, 9].includes(categoryNumber)'), 'Duplicate profile summaries must be suppressed when detailed category notes exist');
   const sharedCorySpecial = data.slice(data.indexOf('const CORYDORADINAE_GROUP_RESEARCH'), data.indexOf('const CORYDORAS_SPECIES_RESEARCH'));
