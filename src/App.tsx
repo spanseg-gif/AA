@@ -943,10 +943,10 @@ function App() {
                                                       <strong>{field.label}</strong>
                                                       <ul className="fish-profile-bullets">{readableParts(field.value).map((part, partIndex) => <li key={field.key + '-' + partIndex}>{part}</li>)}</ul>
                                                     </div>)}
-                                                    groupEntries(noteEntries).map(group => <div className="fish-field-entry" key={group.label || group.entries[0]?.key}>
-                                                          {group.label && <strong>{group.label}</strong>}
-                                                          <ul className="fish-profile-bullets">{group.entries.map(entry => <li key={entry.key}>{entry.value}</li>)}</ul>
-                                                        </div>)
+                                                    {groupEntries(noteEntries).map(group => <div className="fish-field-entry" key={group.label || group.entries[0]?.key}>
+                                                      {group.label && <strong>{group.label}</strong>}
+                                                      <ul className="fish-profile-bullets">{group.entries.map(entry => <li key={entry.key}>{entry.value}</li>)}</ul>
+                                                    </div>)}
                                                   </>}
                                           </div>}
                                           {categoryNumber === 4 && isCorydoradinaeProfile && <p className="fish-parameter-glossary">Terms explained: GH means general hardness; KH means carbonate hardness; TDS means total dissolved solids. dGH and dH are degrees of water hardness.</p>}
