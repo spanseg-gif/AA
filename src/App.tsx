@@ -762,7 +762,7 @@ function App() {
                                           readableParts(item).map((part, partIndex) => {
                                             const colon = part.indexOf(':');
                                             const rawLabel = colon > 0 && colon < 90 ? part.slice(0, colon).trim() : '';
-                                            const label = categoryNumber === 6 && rawLabel ? feedingSubcategoryFor(rawLabel) : rawLabel;
+                                            const label = categoryNumber === 6 ? (rawLabel ? feedingSubcategoryFor(rawLabel) : 'Diet and nutrition overview') : rawLabel;
                                             return {
                                               key: note.section + '-' + noteIndex + '-' + itemIndex + '-' + partIndex,
                                               label: label ? capitaliseEntry(label) : '',
