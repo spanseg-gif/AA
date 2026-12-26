@@ -708,7 +708,7 @@ function App() {
                                       {(record.researchProfile.researchChecklist || []).map(section => {
                                         const categoryNumber = Number((section.section.match(/^\d+/) || ['0'])[0]);
                                         const profile = record.researchProfile!;
-                                        const isCorydoradinaeProfile = /^(hoplisoma-|brochis-|gastrodermus-|osteogaster-|corydoras-|aspidoras-|scleromystax-)/.test(profile.id) || profile.id === 'orange-laser-cory-trade';
+                                        const isCorydoradinaeProfile = /^(hoplisoma-|brochis-|gastrodermus-|osteogaster-|corydoras-|aspidoras-|scleromystax-)/.test(profile.id);
                                         const mappedFields: Record<number, [string, string][]> = {
                                           1: [['Identification and classification', profile.identification], ['Natural range and habitat', profile.originAndHabitat]],
                                           2: [['Adult size and sex differences', profile.adultSizeAndFootprint], ['Lifespan, growth and sourcing', profile.lifespanGrowthSourcing]],
@@ -755,12 +755,38 @@ function App() {
                                         // Only sentence starts are changed; scientific names, abbreviations and measurements retain their case.
                                         const capitaliseInitial = (prefix: string, text: string) =>
                                           /^pH(?:\b|$)/.test(text) ? prefix + text : prefix + text.charAt(0).toUpperCase() + text.slice(1);
-                                        const cleanProfileFact = (value: string) => value
+                                        const escapeProfileSource = (source: string) => source.replace(/[.*+?^${}()|[\]\\]/g, '\\const cleanProfileFact = (value: string) => value
                                           .replace(/\b(?:Seriously Fish|FishBase|Glass & Gill|The Australian Museum|Australian Museum)\s+describes?\s+(?:this species|the species)\s+as\s+/gi, '')
                                           .replace(/\b(?:Seriously Fish|FishBase|Glass & Gill|The Australian Museum|Australian Museum)\s+describes?\s+([A-Z][a-z]+)\s+as\s+/g, '$1 are ')
                                           .replace(/\b(?:Seriously Fish|FishBase|Glass & Gill|The Australian Museum|Australian Museum)\s+(?:also\s+)?(?:records?|lists?|reports?|recommends?|notes?|states?|indicates?|confirms?|distinguishes?)\s+/gi, '')
                                           .replace(/\b(?:according to|as reported by|as described by|as noted by)\s+(?:Seriously Fish|FishBase|Glass & Gill|The Australian Museum|Australian Museum)\b[:,]?\s*/gi, '')
-                                          .replace(/\s*\((?:according to )?(?:Seriously Fish|FishBase|Glass & Gill|The Australian Museum|Australian Museum)\)\s*/gi, ' ');
+                                          .replace(/\s*\((?:according to )?(?:Seriously Fish|FishBase|Glass & Gill|The Australian Museum|Australian Museum)\)\s*/gi, ' ');');
+                                        const profileSourceNames = [...new Set([
+                                          ...(profile.sources || []).map(source => source.label.split(/\s+[—–]\s+/)[0].trim()),
+                                          'Seriously Fish','FishBase','ScotCat','Glass & Gill','The Australian Museum','Australian Museum',
+                                          'A-Z Animals','Creature Companion','The Spruce Pets','Practical Fishkeeping','PubMed',
+                                          'Tropical Fish Hobbyist','CAT CHAT','Catfish Study Group','AquaInfo','Fishipedia',
+                                          'Aquarist Atlas','Fauna Tropica','Faunafri','SANBI Red List','Eschmeyer’s Catalog of Fishes',
+                                          'Landelijk InformatieCentrum Gezelschapsdieren (LICG)',
+                                          'Ornamental Aquatic Trade Association (OATA)','Wikimedia Commons'
+                                        ])].filter(Boolean).sort((a, b) => b.length - a.length);
+                                        const profileSourcePattern = profileSourceNames.map(escapeProfileSource).join('|');
+                                        const cleanProfileFact = (value: string) => {
+                                          if (!profileSourcePattern) return value;
+                                          const sourceNames = new RegExp(profileSourcePattern, 'gi');
+                                          const attribution = new RegExp('\\b(?:according to|as reported by|as described by|as noted by)\\s+(?:' + profileSourcePattern + ')\\b[:,]?\\s*', 'gi');
+                                          const sourceVerb = new RegExp('\\b(?:' + profileSourcePattern + ')\\s+(?:also\\s+)?(?:records?|lists?|reports?|recommends?|notes?|states?|indicates?|confirms?|describes?|gives?|shows?|suggests?)\\s+', 'gi');
+                                          return value
+                                            .replace(attribution, '')
+                                            .replace(sourceVerb, '')
+                                            .replace(sourceNames, '')
+                                            .replace(/\\b(?:the )?(?:species care guide|species factsheet|species database|species account|aquarium publication)\\s+(?:also\\s+)?(?:records?|lists?|reports?|recommends?|notes?|states?|indicates?|confirms?|describes?|gives?|shows?|suggests?)\\s+/gi, '')
+                                            .replace(/\\b(?:the )?(?:species care guide|species factsheet|species database|species account|aquarium publication)\\b/gi, '')
+                                            .replace(/\\s+([,.;:])/g, '$1')
+                                            .replace(/([,;])\\s*(?:and|or)\\s*(?=[.;,])/gi, '$1 ')
+                                            .replace(/\\s{2,}/g, ' ')
+                                            .trim();
+                                        };
                                         const capitaliseEntry = (value: string) => cleanProfileFact(value)
                                           .replace(/^(\s*(?:[-*•▪◦]\s*)?["'“‘([{]*)([a-z].*)$/, (_match, prefix, text) => capitaliseInitial(prefix, text))
                                           .replace(/([.!?]\s+|\n\s*(?:[-*•▪◦]\s*)?["'“‘([{]*)([a-z].*)/g, (_match, boundary, text) => boundary + capitaliseInitial('', text));
