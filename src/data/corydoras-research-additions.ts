@@ -230,8 +230,12 @@ export const CORYDORAS_RESEARCH_ADDITIONS: CatalogueResearchCandidate[] = [
       "The display title is a working English catalogue label unless a recognised vernacular is stated above; it is not asserted to be an official common name. Wikimedia Commons category discovery material exists, but an individual file, exact species match, creator and reuse licence have not yet been cleared. No photograph is assigned pending that review."
     ],
     "reviewedOn": "2026-12-26",
-    "imageStatus": "permission_required",
-    "imageNotes": "No image assigned. Review an individual Wikimedia Commons file for exact taxon match, creator and licence before use.",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Corydoras_acutus_by_Frank_M._Greco.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Corydoras acutus by Frank M. Greco.jpg",
+    "imageCredit": "Frank M. Greco",
+    "imageLicense": "CC BY 3.0",
+    "imageStatus": "needs_review",
+    "imageNotes": "File page identifies Corydoras acutus from the Rio Para; CC BY 3.0. Species caption, creator and licence recorded; rendered-image check remains pending.",
     "status": "Research candidate — not verified for stocking advice"
   },
   {
@@ -258,8 +262,12 @@ export const CORYDORAS_RESEARCH_ADDITIONS: CatalogueResearchCandidate[] = [
       "The display title is a working English catalogue label unless a recognised vernacular is stated above; it is not asserted to be an official common name. Wikimedia Commons category discovery material exists, but an individual file, exact species match, creator and reuse licence have not yet been cleared. No photograph is assigned pending that review."
     ],
     "reviewedOn": "2026-12-26",
-    "imageStatus": "permission_required",
-    "imageNotes": "No image assigned. Review an individual Wikimedia Commons file for exact taxon match, creator and licence before use.",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Corydoras_agassizii.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Corydoras agassizii.jpg",
+    "imageCredit": "Claudio de Oliveira, Laboratório de Biologia e Genética de Peixes – UNESP Botucatu",
+    "imageLicense": "CC BY 3.0",
+    "imageStatus": "needs_review",
+    "imageNotes": "Commons file identifies Corydoras agassizii; CC BY 3.0. Original taxon combination is retained in the source file title; rendered-image check remains pending.",
     "status": "Research candidate — not verified for stocking advice"
   },
   {
@@ -483,8 +491,12 @@ export const CORYDORAS_RESEARCH_ADDITIONS: CatalogueResearchCandidate[] = [
       "The display title is a working English catalogue label unless a recognised vernacular is stated above; it is not asserted to be an official common name. Wikimedia Commons category discovery material exists, but an individual file, exact species match, creator and reuse licence have not yet been cleared. No photograph is assigned pending that review."
     ],
     "reviewedOn": "2026-12-26",
-    "imageStatus": "permission_required",
-    "imageNotes": "No image assigned. Review an individual Wikimedia Commons file for exact taxon match, creator and licence before use.",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Three_Corydoras_habrosus.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Three Corydoras habrosus.jpg",
+    "imageCredit": "TheJammingYam",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageStatus": "needs_review",
+    "imageNotes": "Commons file caption identifies three Corydoras habrosus; CC BY-SA 3.0. This is the original taxon combination for Hoplisoma habrosum; rendered-image check remains pending.",
     "status": "Research candidate — not verified for stocking advice"
   },
   {
@@ -510,8 +522,12 @@ export const CORYDORAS_RESEARCH_ADDITIONS: CatalogueResearchCandidate[] = [
       "The display title is a working English catalogue label unless a recognised vernacular is stated above; it is not asserted to be an official common name. Wikimedia Commons category discovery material exists, but an individual file, exact species match, creator and reuse licence have not yet been cleared. No photograph is assigned pending that review."
     ],
     "reviewedOn": "2026-12-26",
-    "imageStatus": "permission_required",
-    "imageNotes": "No image assigned. Review an individual Wikimedia Commons file for exact taxon match, creator and licence before use.",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Corydoras_haraldschultzi.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Corydoras haraldschultzi.jpg",
+    "imageCredit": "Commons file author recorded on file page",
+    "imageLicense": "CC BY-SA 2.5",
+    "imageStatus": "needs_review",
+    "imageNotes": "Commons file identifies Corydoras haraldschultzi; CC BY-SA 2.5. Low-resolution 411 × 259 image; temporary listing image pending sharper alternative and rendered-image check.",
     "status": "Research candidate — not verified for stocking advice"
   },
   {
@@ -565,8 +581,12 @@ export const CORYDORAS_RESEARCH_ADDITIONS: CatalogueResearchCandidate[] = [
       "The display title is a working English catalogue label unless a recognised vernacular is stated above; it is not asserted to be an official common name. Wikimedia Commons category discovery material exists, but an individual file, exact species match, creator and reuse licence have not yet been cleared. No photograph is assigned pending that review."
     ],
     "reviewedOn": "2026-12-26",
-    "imageStatus": "permission_required",
-    "imageNotes": "No image assigned. Review an individual Wikimedia Commons file for exact taxon match, creator and licence before use.",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Corydoras_kanei_238028908.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Corydoras kanei 238028908.jpg",
+    "imageCredit": "Whaldener Endo",
+    "imageLicense": "CC0 1.0",
+    "imageStatus": "needs_review",
+    "imageNotes": "Commons file identifies Kane's Corydora (Corydoras kanei); CC0 1.0. The source is an iNaturalist observation mirrored to Commons; rendered-image check remains pending.",
     "status": "Research candidate — not verified for stocking advice"
   },
   {
@@ -593,8 +613,12 @@ export const CORYDORAS_RESEARCH_ADDITIONS: CatalogueResearchCandidate[] = [
       "The display title is a working English catalogue label unless a recognised vernacular is stated above; it is not asserted to be an official common name. Wikimedia Commons category discovery material exists, but an individual file, exact species match, creator and reuse licence have not yet been cleared. No photograph is assigned pending that review."
     ],
     "reviewedOn": "2026-12-26",
-    "imageStatus": "permission_required",
-    "imageNotes": "No image assigned. Review an individual Wikimedia Commons file for exact taxon match, creator and licence before use.",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Corydoras_leopardus.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Corydoras leopardus.jpg",
+    "imageCredit": "Frank M. Greco",
+    "imageLicense": "CC BY 3.0",
+    "imageStatus": "needs_review",
+    "imageNotes": "Commons file identifies Corydoras leopardus; CC BY 3.0. Original taxon combination is retained in the source file title; rendered-image check remains pending.",
     "status": "Research candidate — not verified for stocking advice"
   },
   {
@@ -621,8 +645,12 @@ export const CORYDORAS_RESEARCH_ADDITIONS: CatalogueResearchCandidate[] = [
       "The display title is a working English catalogue label unless a recognised vernacular is stated above; it is not asserted to be an official common name. Wikimedia Commons category discovery material exists, but an individual file, exact species match, creator and reuse licence have not yet been cleared. No photograph is assigned pending that review."
     ],
     "reviewedOn": "2026-12-26",
-    "imageStatus": "permission_required",
-    "imageNotes": "No image assigned. Review an individual Wikimedia Commons file for exact taxon match, creator and licence before use.",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Corydoras_leucomelas.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Corydoras leucomelas.jpg",
+    "imageCredit": "Debivort",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageStatus": "needs_review",
+    "imageNotes": "Commons file identifies Corydoras leucomelas / False spotted catfish; CC BY-SA 3.0. Rendered-image check remains pending.",
     "status": "Research candidate — not verified for stocking advice"
   },
   {
@@ -648,8 +676,12 @@ export const CORYDORAS_RESEARCH_ADDITIONS: CatalogueResearchCandidate[] = [
       "The display title is a working English catalogue label unless a recognised vernacular is stated above; it is not asserted to be an official common name. Wikimedia Commons category discovery material exists, but an individual file, exact species match, creator and reuse licence have not yet been cleared. No photograph is assigned pending that review."
     ],
     "reviewedOn": "2026-12-26",
-    "imageStatus": "permission_required",
-    "imageNotes": "No image assigned. Review an individual Wikimedia Commons file for exact taxon match, creator and licence before use.",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Corydoras_loxozonus_1.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Corydoras loxozonus 1.jpg",
+    "imageCredit": "Soulkeeper",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageStatus": "needs_review",
+    "imageNotes": "Commons file identifies Corydoras loxozonus; CC BY-SA 4.0. Original taxon combination is retained in the source file title; rendered-image check remains pending.",
     "status": "Research candidate — not verified for stocking advice"
   },
   {
@@ -676,8 +708,12 @@ export const CORYDORAS_RESEARCH_ADDITIONS: CatalogueResearchCandidate[] = [
       "The display title is a working English catalogue label unless a recognised vernacular is stated above; it is not asserted to be an official common name. Wikimedia Commons category discovery material exists, but an individual file, exact species match, creator and reuse licence have not yet been cleared. No photograph is assigned pending that review."
     ],
     "reviewedOn": "2026-12-26",
-    "imageStatus": "permission_required",
-    "imageNotes": "No image assigned. Review an individual Wikimedia Commons file for exact taxon match, creator and licence before use.",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Corydoras_melanotaenia.JPG?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Corydoras melanotaenia.JPG",
+    "imageCredit": "Karsten Schönherr",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageStatus": "needs_review",
+    "imageNotes": "Commons file identifies Green Gold Catfish (Corydoras melanotaenia); CC BY-SA 4.0. Original taxon combination is retained in the source file title; rendered-image check remains pending.",
     "status": "Research candidate — not verified for stocking advice"
   },
   {
@@ -705,8 +741,12 @@ export const CORYDORAS_RESEARCH_ADDITIONS: CatalogueResearchCandidate[] = [
       "The display title is a working English catalogue label unless a recognised vernacular is stated above; it is not asserted to be an official common name. Wikimedia Commons category discovery material exists, but an individual file, exact species match, creator and reuse licence have not yet been cleared. No photograph is assigned pending that review."
     ],
     "reviewedOn": "2026-12-26",
-    "imageStatus": "permission_required",
-    "imageNotes": "No image assigned. Review an individual Wikimedia Commons file for exact taxon match, creator and licence before use.",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Corydoras_melini.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Corydoras melini.jpg",
+    "imageCredit": "Frank M. Greco",
+    "imageLicense": "CC BY 3.0",
+    "imageStatus": "needs_review",
+    "imageNotes": "Commons file identifies Corydoras melini; CC BY 3.0. Original taxon combination is retained in the source file title; rendered-image check remains pending.",
     "status": "Research candidate — not verified for stocking advice"
   },
   {
@@ -760,8 +800,12 @@ export const CORYDORAS_RESEARCH_ADDITIONS: CatalogueResearchCandidate[] = [
       "The display title is a working English catalogue label unless a recognised vernacular is stated above; it is not asserted to be an official common name. Wikimedia Commons category discovery material exists, but an individual file, exact species match, creator and reuse licence have not yet been cleared. No photograph is assigned pending that review."
     ],
     "reviewedOn": "2026-12-26",
-    "imageStatus": "permission_required",
-    "imageNotes": "No image assigned. Review an individual Wikimedia Commons file for exact taxon match, creator and licence before use.",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Corydoras_nattereri_45975398.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Corydoras nattereri 45975398.jpg",
+    "imageCredit": "Diogo Luiz",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageStatus": "needs_review",
+    "imageNotes": "Commons file identifies Blue Corydora (Corydoras nattereri); CC BY-SA 4.0. Original taxon combination is retained in the source file title; rendered-image check remains pending.",
     "status": "Research candidate — not verified for stocking advice"
   },
   {
@@ -899,8 +943,12 @@ export const CORYDORAS_RESEARCH_ADDITIONS: CatalogueResearchCandidate[] = [
       "The display title is a working English catalogue label unless a recognised vernacular is stated above; it is not asserted to be an official common name. Wikimedia Commons category discovery material exists, but an individual file, exact species match, creator and reuse licence have not yet been cleared. No photograph is assigned pending that review."
     ],
     "reviewedOn": "2026-12-26",
-    "imageStatus": "permission_required",
-    "imageNotes": "No image assigned. Review an individual Wikimedia Commons file for exact taxon match, creator and licence before use.",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Corydoras_seussi_01.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Corydoras seussi 01.jpg",
+    "imageCredit": "Claudio de Oliveira, Laboratório de Biologia e Genética de Peixes – UNESP Botucatu",
+    "imageLicense": "CC BY 3.0",
+    "imageStatus": "needs_review",
+    "imageNotes": "Commons file identifies Corydoras seussi; CC BY 3.0. Original taxon combination is retained in the source file title; rendered-image check remains pending.",
     "status": "Research candidate — not verified for stocking advice"
   },
   {
@@ -927,8 +975,12 @@ export const CORYDORAS_RESEARCH_ADDITIONS: CatalogueResearchCandidate[] = [
       "The display title is a working English catalogue label unless a recognised vernacular is stated above; it is not asserted to be an official common name. Wikimedia Commons category discovery material exists, but an individual file, exact species match, creator and reuse licence have not yet been cleared. No photograph is assigned pending that review."
     ],
     "reviewedOn": "2026-12-26",
-    "imageStatus": "permission_required",
-    "imageNotes": "No image assigned. Review an individual Wikimedia Commons file for exact taxon match, creator and licence before use.",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Corydoras_simulatus.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Corydoras simulatus.jpg",
+    "imageCredit": "Frank M. Greco",
+    "imageLicense": "CC BY 3.0",
+    "imageStatus": "needs_review",
+    "imageNotes": "Commons file identifies Olga cory (Corydoras simulatus); CC BY 3.0. Low-resolution 400 × 211 image; temporary listing image pending sharper alternative and rendered-image check.",
     "status": "Research candidate — not verified for stocking advice"
   },
   {
