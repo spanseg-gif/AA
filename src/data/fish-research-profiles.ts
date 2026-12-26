@@ -20,61 +20,152 @@ export type FishResearchProfile = {
 };
 
 export const FISH_RESEARCH_CHECKLIST = [
-  { section: 'Identification, adult size and space', items: [
-    'Confirm accepted scientific name, synonyms, trade names and identification risks.',
-    'Record adult length and body mass where documented, including sex differences and maximum versus typical size.',
-    'Record adult growth rate and age or size at maturity.',
-    'Set species-specific minimum tank length, width, height and usable floor footprint; explain the group-size and stocking assumptions.',
-    'Assess adult bioload, waste output, filtration capacity and water-change needs.'
+  { section: '1. Fish identification', items: [
+    'Common name',
+    'Scientific name',
+    'Other common names, trade names and synonyms',
+    'Fish type and classification',
+    'Family',
+    'Genus',
+    'Natural distribution',
+    'Natural habitat',
+    'Wild-caught or captive-bred status'
   ]},
-  { section: 'Water, habitat and aquarium setup', items: [
-    'Research temperature range, preferred range and sensitivity to daily or seasonal swings.',
-    'Research pH, GH, KH and TDS ranges, stability needs and documented tolerance limits.',
-    'Record salinity range and life-stage changes where relevant; do not infer water-type suitability.',
-    'Describe natural range, habitat, depth, climate and seasonal conditions.',
-    'Describe flow/current, dissolved-oxygen needs, surface access and aeration.',
-    'Specify substrate, aquascape, plants, cover, caves, swimming space and tank-level niche.',
-    'Check lid, jumping, climbing, escape and enclosure-security requirements.'
+  { section: '2. Physical characteristics', items: [
+    'Adult size — male',
+    'Adult size — female',
+    'Maximum recorded adult size',
+    'Body shape and distinguishing physical features',
+    'Sexual differences and reliable sex identification',
+    'Growth rate and development',
+    'Expected lifespan in captivity'
   ]},
-  { section: 'Behaviour, social needs and compatibility', items: [
-    'Describe temperament, activity pattern, territoriality and triggers for aggression or stress.',
-    'Specify social structure, minimum group or pair size, sex ratio and male/female interaction.',
-    'Record sex differences and risks of male competition or female harassment.',
-    'Assess suitable tankmates and incompatible species with reasons.',
-    'Assess predation or injury risks to fish, shrimp, snails, eggs and juveniles.',
-    'Record plant damage, substrate disturbance and other habitat impacts.',
-    'Set community suitability to Yes, Conditional or No only when evidence supports a verdict.'
+  { section: '3. Aquarium size and environment', items: [
+    'Suggested minimum aquarium volume, with assumptions',
+    'Recommended aquarium dimensions — length, width and height',
+    'Required swimming space and usable footprint',
+    'Suitable aquarium setup',
+    'Open swimming areas',
+    'Hiding places, shelters and territory',
+    'Plant and decoration requirements',
+    'Lighting requirements',
+    'Water flow and current requirements',
+    'Oxygenation and surface movement requirements',
+    'Filtration requirements and adult bioload'
   ]},
-  { section: 'Diet, health, lifespan and responsible sourcing', items: [
-    'Describe natural feeding guild and diet.',
-    'List suitable prepared, frozen, live and specialist foods, acceptance and feeding difficulty.',
-    'Specify feeding frequency, portion guidance and target-feeding needs where supported.',
-    'Record lifespan and factors that affect longevity.',
-    'Research common diseases, susceptibilities, warning signs and prevention.',
-    'Check medication sensitivities, including salt, copper and commonly used treatments.',
-    'Describe quarantine, parasite and pathogen risks, and captive-bred versus wild-caught considerations.',
-    'Check handling hazards, spines, venom, bites, escape risks and safe handling.',
-    'Check current South African import, possession, collection, invasive-species and permit requirements.'
+  { section: '4. Water parameters', items: [
+    'Temperature — preferred and tolerated range',
+    'pH — preferred and tolerated range',
+    'GH (general hardness)',
+    'KH (carbonate hardness)',
+    'TDS (total dissolved solids)',
+    'Salinity, where applicable',
+    'Ammonia considerations and sensitivity',
+    'Nitrite considerations and sensitivity',
+    'Nitrate considerations and sensitivity',
+    'Water stability requirements',
+    'Sensitivity to sudden parameter changes and swings'
   ]},
-  { section: 'Breeding and reproduction', items: [
-    'Identify reproductive mode and documented sexing or dimorphism.',
-    'Record maturity age or size, pairing method and breeding group or sex ratio.',
-    'Describe conditioning diet, environmental triggers and breeding setup.',
-    'Describe spawning, mating, egg/young development, incubation and hatching.',
-    'Assess egg, fry or juvenile predation and whether parents or young need separation.',
-    'Describe parental care or explicitly state when none is documented.',
-    'Record first foods, juvenile care, grow-out needs and size grading.',
-    'Assess breeding capacity, responsible rehoming and risks of uncontrolled reproduction.'
+  { section: '5. Substrate and aquarium layout', items: [
+    'Recommended substrate',
+    'Suitable substrate alternatives',
+    'Unsuitable or potentially harmful substrate',
+    'Bottom-dwelling and foraging requirements',
+    'Digging, sifting or burrowing behaviour',
+    'Plant compatibility and plant disturbance',
+    'Wood, rock, cave and shelter requirements',
+    'Natural habitat simulation and aquascape'
   ]},
-  { section: 'Evidence and review', items: [
-    'Attach reliable species-specific sources and record what each source supports.',
-    'Separate confirmed facts, estimates, conflicting evidence and unknown information.',
-    'Record review date and list unresolved questions; never fill gaps with guessed values.'
+  { section: '6. Feeding and nutrition', items: [
+    'Natural diet',
+    'Dietary classification and feeding guild',
+    'Suitable aquarium foods',
+    'Suitable commercial and prepared foods',
+    'Live food requirements or options',
+    'Frozen food requirements or options',
+    'Vegetable and plant-matter requirements',
+    'Feeding frequency and portion guidance',
+    'Special nutritional requirements',
+    'Feeding competition and feeding behaviour'
+  ]},
+  { section: '7. Behaviour and temperament', items: [
+    'Temperament',
+    'Activity level',
+    'Preferred swimming region',
+    'Day, dusk or night activity',
+    'Territorial behaviour',
+    'Aggression and triggers',
+    'Shoaling or schooling behaviour',
+    'Social hierarchy and conspecific interactions',
+    'Minimum group size',
+    'Preferred group size',
+    'Male-to-female ratio, where applicable'
+  ]},
+  { section: '8. Tankmates and compatibility', items: [
+    'Suitable tankmates',
+    'Conditionally suitable tankmates and conditions',
+    'Incompatible fish and reasons',
+    'Shrimp compatibility and predation risk',
+    'Crayfish compatibility and predation or injury risk',
+    'Snail compatibility',
+    'Other invertebrate compatibility',
+    'Predation risks based on adult size and mouth/gape',
+    'Competition risks — territory, activity and feeding',
+    'Community aquarium suitability — Yes, Conditional or No, with reasons'
+  ]},
+  { section: '9. Breeding and reproduction', items: [
+    'Type of breeding and reproductive mode',
+    'Livebearer or egg-layer; specific reproductive method',
+    'Breeding behaviour and courtship',
+    'Sexual maturity — age and/or size',
+    'Reliable sexing features and breeding sex ratio',
+    'Conditioning diet and breeding preparation',
+    'Breeding conditions and environmental triggers',
+    'Temperature and water conditions for breeding',
+    'Spawning requirements and egg-laying location',
+    'Number of eggs or offspring, where documented',
+    'Egg incubation and development period',
+    'Fry or young development',
+    'Parental care or absence of parental care',
+    'Fry first foods and feeding schedule',
+    'Fry survival, grow-out and separation considerations',
+    'Breeding difficulty and responsible rehoming considerations'
+  ]},
+  { section: '10. Health and common problems', items: [
+    'Common diseases and health conditions',
+    'Parasites and parasite risks',
+    'Bacterial infections',
+    'Fungal infections',
+    'Known genetic vulnerabilities',
+    'Stress indicators and warning signs',
+    'Common causes of illness',
+    'Water-quality sensitivity and health consequences',
+    'Quarantine requirements',
+    'Prevention and evidence-based care',
+    'Medication sensitivities, including salt or copper where species-specific evidence supports them'
+  ]},
+  { section: '11. Special considerations', items: [
+    'Beginner suitability and reasons',
+    'Intermediate or advanced care requirements',
+    'Special equipment requirements',
+    'Special dietary needs',
+    'Wild-caught or captive-bred sourcing considerations',
+    'Conservation status',
+    'South African legal, import, possession and invasive-species considerations',
+    'Common identification mistakes and look-alike species',
+    'Important species-specific warnings'
+  ]},
+  { section: '12. Overall care assessment', items: [
+    'Overall difficulty level',
+    'Community suitability — Yes, Conditional or No, with explanation',
+    'Main care challenges',
+    'Recommended aquarium conditions',
+    'Essential things an aquarist should know before acquiring this fish'
   ]}
 ] as const;
 
 export function createPendingFishResearchProfile(id: string): FishResearchProfile {
-  const pending = 'Not yet researched for this species — no care recommendation should be inferred.';
+  const pending = '';
   return {
     id, status: 'research-incomplete', reviewedOn: 'Not yet reviewed',
     identification: pending, adultSizeAndFootprint: pending, originAndHabitat: pending,
