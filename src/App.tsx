@@ -15,6 +15,7 @@ import MyAquarium from './components/MyAquarium';
 import CompatibilityAssessment from './components/CompatibilityAssessment';
 import AquaticPlantHealth from './components/AquaticPlantHealth';
 import FaultFinding from './components/FaultFinding';
+import { FISH_FEEDING_SUBCATEGORIES } from './data/fish-research-profiles';
 import { useAuth } from './auth/AuthContext';
 import AuthPanel from './components/AuthPanel';
 import ImageSearchPanel from './components/ImageSearchPanel';
@@ -714,7 +715,7 @@ function App() {
                                           3: [['Aquarium size and usable footprint', profile.adultSizeAndFootprint]],
                                           4: [['Water parameters and stability', profile.waterAndStability]],
                                           5: [['Substrate, flow, oxygen and aquarium layout', profile.flowOxygenSubstrate]],
-                                          6: [['Feeding and nutrition', profile.dietAndHealth]],
+                                          6: [['Diet and nutrition overview', profile.dietAndHealth]],
                                           7: [['Social structure and behaviour', profile.socialBehaviour]],
                                           8: [['Community suitability — ' + profile.communitySuitability.verdict, profile.communitySuitability.reason]],
                                           9: [['Breeding and reproduction', profile.breeding]],
@@ -753,12 +754,18 @@ function App() {
                                           .flatMap(([label, value]) => readableParts(value).map((part, index) => ({
                                             key: label + '-' + index, label: index === 0 ? label : label + ' — continued', value: part
                                           })));
+                                        const feedingSubcategoryFor = (rawLabel: string) => {
+                                          const normalised = rawLabel.toLowerCase();
+                                          return FISH_FEEDING_SUBCATEGORIES.find(item => item.matches.some(match => normalised.includes(match)))?.label || rawLabel;
+                                        };
                                         const noteEntries = notes.flatMap((note, noteIndex) => note.notes.flatMap((item, itemIndex) =>
                                           readableParts(item).map((part, partIndex) => {
                                             const colon = part.indexOf(':');
+                                            const rawLabel = colon > 0 && colon < 90 ? part.slice(0, colon).trim() : '';
+                                            const label = categoryNumber === 6 && rawLabel ? feedingSubcategoryFor(rawLabel) : rawLabel;
                                             return {
                                               key: note.section + '-' + noteIndex + '-' + itemIndex + '-' + partIndex,
-                                              label: colon > 0 && colon < 90 ? capitaliseEntry(part.slice(0, colon).trim()) : '',
+                                              label: label ? capitaliseEntry(label) : '',
                                               value: capitaliseEntry(colon > 0 && colon < 90 ? part.slice(colon + 1).trim() : part)
                                             };
                                           })
