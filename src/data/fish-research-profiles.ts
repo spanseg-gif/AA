@@ -1259,7 +1259,7 @@ for (const review of corySpeciesReviews) {
     southAfricaLegal: legalPending,
     unresolved: ['Species-specific minimum aquarium footprint and adult bioload','Species-specific KH and TDS evidence','Captive lifespan and growth curve','Verified wild-caught versus captive-bred trade status','Species-specific fry incubation and first-food schedule where not established','Current South African import and possession requirements'],
     appliedResearchNotes: [
-      ...(base.appliedResearchNotes || []),
+      ...(base.appliedResearchNotes || []).filter(note => note.section !== '4. Water parameters'),
       {section:'1. Fish identification',notes:['Common name: '+review.name+'.','Scientific name: '+review.scientific+'.','Natural distribution: '+review.distribution,review.identity]},
       {section:'2. Physical characteristics',notes:['Adult size and measurement: '+review.size,...(review.physical ? ['Body shape and distinguishing features: '+review.physical] : [])]},
       {section:'3. Aquarium size and environment',notes:[...(review.aquariumSize ? ['Species-specific aquarium size: '+review.aquariumSize] : [])]},
