@@ -170,9 +170,10 @@ test('28 approved Corydoradinae additions are present as research candidates wit
   assert.match(additions, /No photograph is assigned pending that review/);
 });
 
-test('Corydoras detail pages use one green field list per category without repeating profile summaries', () => {
+test('expanded fish profiles retain structured fields and list applied research notes separately', () => {
   assert.match(app, /Species research — one 12-category profile/);
-  assert.match(app, /isCorydorasProfile && notes\.length > 0 \? \[\] : \(mappedFields\[categoryNumber\] \|\| \[\]\)/);
+  assert.match(app, /const fields = \(mappedFields\[categoryNumber\] \|\| \[\]\)/);
+  assert.doesNotMatch(app, /isCorydorasProfile && notes\.length > 0/);
   assert.match(app, /fish-applied-research-note fish-field-list/);
   assert.match(app, /notes\.flatMap\(note => note\.notes\.map/);
 });
