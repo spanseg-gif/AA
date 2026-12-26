@@ -857,6 +857,12 @@ function App() {
                                             value: capitaliseEntry(part)
                                           })));
                                         })));
+                                        // Prefer detailed, source-backed category notes over repeating the same broad profile summary.
+                                        // Keep the summary when no detailed note exists, so useful profile information is never lost.
+                                        const fields = (mappedFields[categoryNumber] || [])
+                                          .filter(([label, value]) => !( [1, 3, 4, 5, 7, 9].includes(categoryNumber) && notes.length > 0 && Boolean(value.trim())))
+                                          .map(([label, value], index) => ({ key: 'profile-' + categoryNumber + '-' + index, label, value: capitaliseEntry(value) }))
+                                          .filter(field => Boolean(field.value.trim()));
                                         const groupEntries = (entries: { key: string; label: string; value: string }[]) =>
                                           deduplicateEntries(entries).reduce((groups, entry) => {
                                             let group = groups.find(item => item.label === entry.label);
