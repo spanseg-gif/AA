@@ -756,9 +756,9 @@ function App() {
                                         const capitaliseInitial = (prefix: string, text: string) =>
                                           /^pH(?:\b|$)/.test(text) ? prefix + text : prefix + text.charAt(0).toUpperCase() + text.slice(1);
                                         const cleanProfileFact = (value: string) => value
-                                          .replace(/\b(?:Seriously Fish|FishBase|Glass & Gill)\s+(?:records?|lists?|reports?|describes?|recommends?|notes?|states?|indicates?|confirms?|distinguishes?)\s+/gi, '')
-                                          .replace(/\b(?:according to|as reported by|as described by|as noted by)\s+(?:Seriously Fish|FishBase|Glass & Gill)\b[:,]?\s*/gi, '')
-                                          .replace(/\s*\((?:according to )?(?:Seriously Fish|FishBase|Glass & Gill)\)\s*/gi, ' ');
+                                          .replace(/\b(?:Seriously Fish|FishBase|Glass & Gill|The Australian Museum|Australian Museum)\s+(?:records?|lists?|reports?|describes?|recommends?|notes?|states?|indicates?|confirms?|distinguishes?)\s+/gi, '')
+                                          .replace(/\b(?:according to|as reported by|as described by|as noted by)\s+(?:Seriously Fish|FishBase|Glass & Gill|The Australian Museum|Australian Museum)\b[:,]?\s*/gi, '')
+                                          .replace(/\s*\((?:according to )?(?:Seriously Fish|FishBase|Glass & Gill|The Australian Museum|Australian Museum)\)\s*/gi, ' ');
                                         const capitaliseEntry = (value: string) => cleanProfileFact(value)
                                           .replace(/^(\s*(?:[-*•▪◦]\s*)?["'“‘([{]*)([a-z].*)$/, (_match, prefix, text) => capitaliseInitial(prefix, text))
                                           .replace(/([.!?]\s+|\n\s*(?:[-*•▪◦]\s*)?["'“‘([{]*)([a-z].*)/g, (_match, boundary, text) => boundary + capitaliseInitial('', text));
