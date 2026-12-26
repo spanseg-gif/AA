@@ -557,7 +557,7 @@ function App() {
                   ) : !selectedSubcategory ? (
                     <>
                       <button className="back-button" onClick={() => { setSelectedCategory(null); setSelectedSubcategory(null); setDirectorySearch(''); }}><ArrowLeft size={15} /> All {WATER_TYPE_LABELS[currentWaterType]} categories</button>
-                      <div className="selection-title"><div><h2>{currentCategory.label}</h2><p>Find a group directly — no long scrolling list.</p></div>{currentCategory.id === 'fish' && <span className="catalogue-total-count">{FISH_CATALOGUE_RECORDS.length} fish listings</span>}</div>
+                      <div className="selection-title"><div><h2>{currentCategory.label}</h2><p>Find a group directly — no long scrolling list.</p></div>{currentCategory.id === 'fish' && <span className="catalogue-total-count">{FISH_CATALOGUE_RECORDS.length} unique fish · all water types</span>}</div>
                       <label className="directory-search" aria-label="Search organism groups"><Search size={17}/><input value={directorySearch} onChange={event => setDirectorySearch(event.target.value)} placeholder={`Search ${currentCategory.label.toLowerCase()} groups…`} /></label>
                       <div className="group-dashboard">
                         {filteredSubcategories.map((item, index) => (
