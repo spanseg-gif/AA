@@ -78,7 +78,7 @@ test('cleared fish photo assignments are matched to canonical fish IDs and fully
     assert.ok(candidate.imageUrl && candidate.imageSourceUrl && candidate.imageCredit && candidate.imageLicense, `${id} is missing image attribution metadata`);
   }
   const bronzePreview = fs.readFileSync(path.join(root, 'src/data/fish-preview.ts'), 'utf8');
-  assert.match(bronzePreview, /id: 'osteogaster-aenea',[\\s\\S]*?imageStatus: 'cleared'/);
+  assert.match(bronzePreview, /id: 'osteogaster-aenea',[\s\S]*?imageStatus: 'cleared'/);
 });
 
 test('first fish research batch is attached to canonical records with source links and unresolved fields', () => {
