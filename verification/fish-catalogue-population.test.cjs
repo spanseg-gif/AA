@@ -171,13 +171,15 @@ test('28 approved Corydoradinae additions are present as research candidates wit
   assert.match(additions, /No photograph is assigned pending that review/);
 });
 
-test('expanded fish profiles render readable one-answer-per-entry blocks without clipping and consistent capitalisation', () => {
+test('expanded fish profiles render readable one-answer-per-entry blocks without clipping, with consistent capitalisation and structured feeding subcategories', () => {
   assert.match(app, /Species research — one 12-category profile/);
-  assert.match(app, /const readableParts = \\(value: string\\)/);
-  assert.match(app, /const capitaliseEntry = \\(value: string\\)/);
+  assert.match(app, /const readableParts = \(value: string\)/);
+  assert.match(app, /const capitaliseEntry = \(value: string\)/);
   assert.ok(app.includes('.split(/(?<=[.!?])\\s+(?=[A-Za-z0-9])/'), 'Profile prose must split into separate readable sentences');
   assert.ok(app.includes('.replace(/([.!?]\\s+)([a-z])/g'), 'Sentence beginnings must be capitalised consistently');
   assert.ok(app.includes('notes.flatMap((note, noteIndex) => note.notes.flatMap'));
+  assert.ok(app.includes('FISH_FEEDING_SUBCATEGORIES.find(item => item.matches.some(match => normalised.includes(match)))'));
+  for (const label of ['Natural diet and suitable foods','Adult feeding frequency','Juvenile feeding frequency','Fry feeding frequency and first foods','Breeding and recovery feeding','Portion sizes','Feeding duration and leftovers','Food size and preparation','Feeding location, delivery and behaviour','Food variety and nutritional balance','Ensuring every fish gets food','Signs of underfeeding and overfeeding','Species-specific feeding cautions']) assert.ok(data.includes(`label: '${label}'`), `Missing feeding subcategory: ${label}`);
   assert.match(app, /className="fish-field-entry"/);
   assert.ok(app.includes('<strong>{field.label}</strong><p>{field.value}</p>'));
   assert.ok(app.includes('value: capitaliseEntry(colon > 0 && colon < 90 ? part.slice(colon + 1).trim() : part)'));
