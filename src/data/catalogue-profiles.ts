@@ -8,7 +8,7 @@ export type CatalogueDetailedProfile = {
   imageStatus?: 'cleared' | 'needs_review' | 'permission_required' | 'not_reusable' | 'no_match_found' | 'rejected_identity';
   imageReviewedAt?: string;
   imageNotes?: string;
-  profile: FishDetailedProfile;
+  profile?: FishDetailedProfile;
 };
 
 /** Individually researched drafts joined to candidate records by stable ID. */
