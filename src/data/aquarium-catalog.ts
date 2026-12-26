@@ -236,6 +236,7 @@ const registeredFishAliasOverrides: Record<string, string[]> = {
   'pleco-l037': ['Hypostomus Honeycomb Pleco (L161)', 'L161', 'L037', 'L37'],
   'pleco-l187b': ['Formosa Rubbernose Pleco (L444)', 'L444', 'L187B'],
   'pleco-l455': ['Sacramento Rubbernose Pleco (L456)', 'Sacramento Rubbernose Pleco (L457)', 'L456', 'L457', 'L455', 'Chaetostoma sp. Tiger', 'Chaetostoma sp. Pisqui', 'Chaetostoma sp. Tingo Red'],
+  'osteogaster-sp-cw010': ['Gold Laser Cory', 'Orange Laser Cory', 'Orange Laser Corydoras', 'Orange Laser', 'Peru Orange Stripe Cory', 'Peru Orange Stripe', 'CW010'],
 };
 
 const registeredFishRecords: CanonicalCatalogueRecord[] = fishRegisterEntries.map(entry => {
