@@ -18,6 +18,7 @@ import { TREATMENT_GUIDES as SOURCE_TREATMENT_GUIDES, FOOD_GUIDES as SOURCE_FOOD
 import researchImageCandidates from './research-image-candidates.json';
 import { FRESHWATER_PLANT_BATCH_01, FRESHWATER_PLANT_BATCH_02, FRESHWATER_PLANT_BATCH_03, FRESHWATER_PLANT_BATCH_04, FRESHWATER_PLANT_BATCH_05, FRESHWATER_PLANT_BATCH_06, FRESHWATER_PLANT_BATCH_07, FRESHWATER_PLANT_BATCH_08, FRESHWATER_PLANT_BATCH_09, FRESHWATER_PLANT_BATCH_10, FRESHWATER_PLANT_BATCH_11, FRESHWATER_PLANT_BATCH_12, FRESHWATER_PLANT_BATCH_13, FRESHWATER_PLANT_BATCH_14, FRESHWATER_PLANT_BATCH_15, FRESHWATER_PLANT_BATCH_16, FRESHWATER_PLANT_BATCH_17, type PlantCatalogueRecord } from './plant-catalogue';
 import { MARINE_PLANT_BATCH_18 } from './marine-plant-catalogue';
+import fishRegisterMarkdown from '../../docs/FISH_PROFILE_CLEARANCE_REGISTER_2026-12-26.md?raw';
 
 export { WATER_TYPE_CATEGORIES, WATER_TYPES, WATER_TYPE_LABELS, CHEMISTRY_DIRECTORY };
 export type { WaterType } from '../domain/taxonomy';
@@ -196,6 +197,79 @@ const researchRecords: CanonicalCatalogueRecord[] = mergeResearchCandidatesByIde
       sourceRecord: resolvedRecord,
     };
   });
+
+const fishRegisterEntryPattern = /^- \*\*(.+?)\*\* — \*(.+?)\* · (.+?) · (Freshwater(?:, Brackish)?(?:, Marine)?|Brackish(?:, Marine)?|Marine|Water type to confirm) · `([^`]+)`$/;
+const fishRegisterEntries = fishRegisterMarkdown.split(/\r?\n/).flatMap(line => {
+  const match = line.match(fishRegisterEntryPattern);
+  if (!match) return [];
+  const waterTypes = match[4] === 'Water type to confirm'
+    ? []
+    : match[4].split(', ').map(value => value === 'Freshwater' ? 'Freshwater' : value);
+  return [{
+    commonName: match[1],
+    scientificName: match[2],
+    subcategory: match[3],
+    waterTypes,
+    id: match[5],
+  }];
+});
+if (fishRegisterEntries.length !== 742 || new Set(fishRegisterEntries.map(entry => entry.id)).size !== fishRegisterEntries.length) {
+  throw new Error('Fish register inventory failed validation: expected 742 unique fish entries.');
+}
+
+// The GitHub fish register is the authoritative publication inventory.
+// Source records contribute only their already-recorded image/alias metadata;
+// identity, group and water-type placement are taken from the register.
+const existingFishRecordById = new Map(
+  [...speciesRecords, ...researchRecords]
+    .filter(record => record.mainCategory === 'Fish')
+    .map(record => [record.id, record] as const),
+);
+const registeredFishRecords: CanonicalCatalogueRecord[] = fishRegisterEntries.map(entry => {
+  const existing = existingFishRecordById.get(entry.id);
+  const placement = resolveOrganismPath('Fish', entry.subcategory);
+  const source = existing?.sourceRecord && typeof existing.sourceRecord === 'object'
+    ? existing.sourceRecord as Record<string, unknown>
+    : {};
+  const aliases = existing?.aliases || (Array.isArray(source.formerNames) ? source.formerNames as string[] : []);
+  const sourceRecord = {
+    ...source,
+    id: entry.id,
+    commonName: entry.commonName,
+    scientificName: entry.scientificName,
+    category: 'Fish',
+    group: typeof source.group === 'string' ? source.group : placement.parentSubcategory || entry.subcategory,
+    subcategory: placement.subcategory,
+    waterTypes: entry.waterTypes,
+    summary: '',
+    caution: '',
+    sourceUrl: '',
+  };
+  return {
+    id: entry.id,
+    kind: existing?.kind || 'research-candidate',
+    domain: 'Organisms',
+    categoryId: placement.categoryId,
+    parentSubcategoryId: placement.parentSubcategoryId,
+    parentSubcategory: placement.parentSubcategory,
+    mainCategory: 'Fish',
+    subcategory: placement.subcategory,
+    subcategoryId: placement.subcategoryId,
+    commonName: entry.commonName,
+    scientificName: entry.scientificName,
+    aliases,
+    waterTypes: entry.waterTypes,
+    waterTypeAssignmentPending: entry.waterTypes.length === 0,
+    summary: '',
+    imageUrl: existing?.imageUrl,
+    imageSourceUrl: existing?.imageSourceUrl,
+    imageCredit: existing?.imageCredit,
+    imageLicense: existing?.imageLicense,
+    imageStatus: existing?.imageStatus,
+    status: existing?.status || 'research-candidate',
+    sourceRecord,
+  };
+});
 
 const plantRecords: CanonicalCatalogueRecord[] = [...FRESHWATER_PLANT_BATCH_01, ...FRESHWATER_PLANT_BATCH_02, ...FRESHWATER_PLANT_BATCH_03, ...FRESHWATER_PLANT_BATCH_04, ...FRESHWATER_PLANT_BATCH_05, ...FRESHWATER_PLANT_BATCH_06, ...FRESHWATER_PLANT_BATCH_07, ...FRESHWATER_PLANT_BATCH_08, ...FRESHWATER_PLANT_BATCH_09, ...FRESHWATER_PLANT_BATCH_10, ...FRESHWATER_PLANT_BATCH_11, ...FRESHWATER_PLANT_BATCH_12, ...FRESHWATER_PLANT_BATCH_13, ...FRESHWATER_PLANT_BATCH_14, ...FRESHWATER_PLANT_BATCH_15, ...FRESHWATER_PLANT_BATCH_16, ...FRESHWATER_PLANT_BATCH_17, ...MARINE_PLANT_BATCH_18]
   // Waterblommetjie and Brookweed are currently documented for pond/marginal
@@ -405,8 +479,8 @@ const learningSourceRecords: CanonicalCatalogueRecord[] = publicLearningSources.
 
 /** Unified, deduplicated read model used by the app. */
 export const AQUARIUM_CATALOG: CanonicalCatalogueRecord[] = [
-  ...speciesRecords,
-  ...researchRecords,
+  ...registeredFishRecords,
+  ...researchRecords.filter(record => record.mainCategory !== 'Fish'),
   ...plantRecords,
   ...foodRecords,
   ...chemistryRecords,
@@ -431,18 +505,14 @@ export const FEEDING_GUILDS = AQUARIUM_CATALOG.filter(record => record.kind === 
 export const LEARNING_SOURCES = AQUARIUM_CATALOG.filter(record => record.kind === 'educational-source').map(record => record.sourceRecord as typeof publicLearningSources[number]);
 export const CHEMISTRY_TOPICS = AQUARIUM_CATALOG.filter(record => record.kind === 'chemistry-topic').map(record => record.commonName);
 
-const uniqueFishRecords = new Map<string, CanonicalCatalogueRecord>();
-for (const record of [...speciesRecords, ...researchRecords].filter(item => item.mainCategory === 'Fish')) {
-  if (!uniqueFishRecords.has(record.id)) uniqueFishRecords.set(record.id, record);
-}
-export const FISH_CATALOGUE_RECORDS: CanonicalCatalogueRecord[] = [...uniqueFishRecords.values()];
+export const FISH_CATALOGUE_RECORDS: CanonicalCatalogueRecord[] = registeredFishRecords;
 
 export const CATALOGUE_COUNTS = {
-  speciesPreviews: speciesRecords.length,
+  speciesPreviews: registeredFishRecords.filter(record => record.kind === 'species').length,
   completedProfiles: 0,
   fishListings: FISH_CATALOGUE_RECORDS.length,
-  fishResearchCandidates: researchRecords.filter(record => record.mainCategory === 'Fish').length,
-  researchCandidates: researchRecords.length,
+  fishResearchCandidates: registeredFishRecords.filter(record => record.kind === 'research-candidate').length,
+  researchCandidates: registeredFishRecords.filter(record => record.kind === 'research-candidate').length + researchRecords.filter(record => record.mainCategory !== 'Fish').length,
   plantPreviews: plantRecords.filter(record => record.status === 'research-preview').length,
   plantLegalReview: plantRecords.filter(record => record.status === 'legal-review').length,
   completedPlantProfiles: 0,
@@ -453,7 +523,7 @@ export const CATALOGUE_COUNTS = {
   chemistryTopics: chemistryTopicRecords.length,
   feedingGuilds: feedingGuildRecords.length,
   educationalSources: learningSourceRecords.length,
-  total: speciesRecords.length + researchRecords.length + plantRecords.length + foodRecords.length + chemistryRecords.length + foodGuideRecords.length + treatmentGuideRecords.length + chemistryTopicRecords.length + feedingGuildRecords.length + learningSourceRecords.length,
+  total: registeredFishRecords.length + researchRecords.filter(record => record.mainCategory !== 'Fish').length + plantRecords.length + foodRecords.length + chemistryRecords.length + foodGuideRecords.length + treatmentGuideRecords.length + chemistryTopicRecords.length + feedingGuildRecords.length + learningSourceRecords.length,
 };
 
 export function findCatalogueRecord(query: string): CanonicalCatalogueRecord[] {
