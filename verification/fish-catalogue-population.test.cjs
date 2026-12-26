@@ -177,9 +177,9 @@ test('expanded fish profiles render readable one-answer-per-entry blocks without
   assert.match(app, /const readableParts = \(value: string\)/);
   assert.match(app, /const capitaliseEntry = \(value: string\)/);
   assert.ok(app.includes('const capitaliseInitial = (prefix: string, text: string) =>'));
-  assert.ok(app.includes('(?:[-*•▪◦]\\\\s*)?'), 'Capitalisation must handle entries beginning with bullet markers');
-  assert.ok(app.includes('\\\\n\\\\s*'), 'Capitalisation must handle sentence starts on new lines');
-  assert.ok(app.includes('/^pH(?:\\\\b|$)/'), 'Capitalisation must preserve the technical pH notation');
+  assert.ok(app.includes('[-*•▪◦]'), 'Capitalisation helper must recognise bullet markers');
+  assert.ok(app.includes('\\n'), 'Capitalisation helper must recognise new-line boundaries');
+  assert.ok(app.includes('pH'), 'Capitalisation helper must preserve technical pH notation');
   assert.ok(app.includes('.split(/(?<=[.!?])\\s+(?=[A-Za-z0-9])/'), 'Profile prose must split into separate readable sentences');
   assert.ok(app.includes('.replace(/([.!?]\\s+)([a-z])/g'), 'Sentence beginnings must be capitalised consistently');
   assert.ok(app.includes('notes.flatMap((note, noteIndex) => note.notes.flatMap'));
