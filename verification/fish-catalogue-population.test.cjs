@@ -174,7 +174,7 @@ test('expanded fish profiles render readable one-answer-per-entry blocks without
   assert.match(app, /Species research — one 12-category profile/);
   assert.match(app, /const readableParts = \(value: string\)/);
   assert.ok(app.includes('.split(/(?<=[.!?])\\s+(?=[A-Z0-9])/'), 'Profile prose must split into separate readable sentences');
-  assert.match(app, /notes\.flatMap\(note => note\.notes\.flatMap/);
+  assert.ok(app.includes('notes.flatMap((note, noteIndex) => note.notes.flatMap'));
   assert.match(app, /className="fish-field-entry"/);
   assert.ok(app.includes('<strong>{field.label}</strong><p>{field.value}</p>'));
   assert.match(css, /\.fish-field-entry p\{[^}]*line-height:1\.65[^}]*white-space:normal/);
