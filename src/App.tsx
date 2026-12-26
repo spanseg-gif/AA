@@ -679,7 +679,7 @@ function App() {
                                 <h3>{fish.commonName}</h3>
                                 <div className="fish-image-credit">{fish.imageStatus === 'generated_ai_pending_visual_review' ? 'AI-generated image · visual identity review pending' : `Photo: ${fish.imageCredit} · ${fish.imageLicense} · `}</div>
                                 {fish.imageNote && <p className="fish-image-note">{fish.imageNote}</p>}
-                                <div className="fish-facts"><span><b>Diet</b>{fish.diet}</span><span><b>Adult size</b>{fish.adultSize}</span><span><b>Social needs</b>{fish.socialNeeds}</span></div>
+                                <div className="fish-facts"><span><b>Diet</b>{fish.diet}</span><span><b>Temperament</b>{fish.temperament}</span><span><b>Adult size</b>{fish.adultSize}</span></div>
                                 <p>{fish.beginnerNote}</p><p><b>Feeding:</b> {fish.feedingNote}</p>
                                 <details className="fish-dossier-details">
                                   <summary>Full care, compatibility and breeding information</summary>
@@ -687,7 +687,7 @@ function App() {
                                     <details><summary>Identification</summary><p>{fish.profile.identification}</p></details>
                                     <details><summary>Origin and habitat</summary><p><b>Origin:</b> {fish.profile.origin}</p><p><b>Habitat:</b> {fish.profile.habitat}</p></details>
                                     <details><summary>Aquarium requirements</summary><p><b>Aquarium size and footprint:</b> {fish.profile.aquariumRequirements}</p>{fish.profile.waterParameters && <p><b>Water parameters:</b> {fish.profile.waterParameters}</p>}{fish.profile.temperature && <p><b>Temperature:</b> {fish.profile.temperature}</p>}</details>
-                                    <details><summary>Care and compatibility</summary><p><b>Suitable tankmates:</b> {fish.profile.suitableTankmates}</p><p><b>Incompatible species:</b> {fish.profile.incompatibleSpecies}</p><p><b>Common problems:</b> {fish.profile.commonProblems}</p><p><b>Community suitability — {fish.profile.communitySuitability.verdict}:</b> {fish.profile.communitySuitability.reason}</p></details>
+                                    <details><summary>Care and compatibility</summary><p><b>Suitable tankmates:</b> {fish.profile.suitableTankmates}</p><p><b>Incompatible species:</b> {fish.profile.incompatibleSpecies}</p><p><b>Common problems:</b> {fish.profile.commonProblems}</p><p><b>Community suitability — {fish.profile.communitySuitability.verdict}:</b> {fish.profile.communitySuitability.reason} <b>Social behaviour:</b> {fish.socialNeeds}</p></details>
                                     <details><summary>Reproduction</summary><p><b>Breeding conditions:</b> {fish.profile.reproduction.breedingConditions}</p><p><b>Eggs or young:</b> {fish.profile.reproduction.eggsOrYoung}</p><p><b>Parental care:</b> {fish.profile.reproduction.parentalCare}</p></details>
                                     <details><summary>South African status</summary><p>{fish.profile.southAfricaStatus}</p></details>
                                   </div>
