@@ -84,8 +84,11 @@ Sources: [ScotCat — L142/LDA033](https://www.scotcat.com/loricariidae/baryanci
 - **Catalogue source commit:** `02fd1a0db650c72f5656d0113f3a3d878d4af113`.
 - **Population regression tests:** added in `b5032d7ab32e0a0a93cf90a64cd09f22beb33d37`; the project test command now includes inventory, alias, water-type, placeholder and rendering-path checks.
 - **Published-bundle audit:** the Pages workflow now checks that every canonical fish name and ID, all 54 pending water-type records, the photo placeholder and retained L-number aliases are present in the deployed JavaScript bundle.
-- **Source-level visibility review:** the directory uses the register-derived fish collection, searches common names, scientific names and aliases, and renders a photo slot in both listing and detail views. This is a code-path review, not a screenshot-based browser audit.
-- **Build/deployment/live verification:** pending for this 733-listing revision. The previous 737-listing deployment remains the last verified live version.
+- **Source-level visibility review:** all 31 register groups are represented by the Freshwater navigation taxonomy or dynamically discovered from the register (including Gudgeons and Halfbeaks); the directory uses the register-derived fish collection, searches common names, scientific names and aliases, and renders a photo slot in both listing and detail views. This is a code-path review, not a screenshot-based browser audit.
+- **Build, regression tests, type-check, Pages publication and published-bundle smoke test:** completed successfully in workflow **1214** (run ID `51953758195`). The bundle audit verified all 733 fish names and IDs, 54 pending water-type records, the photo placeholder and the retained duplicate-allocation aliases.
+- **Verified deployed commit:** `f4bc395ebc338254a80188367bed6ffa35b7aac9`.
+- **Live application:** https://spanseg-gif.github.io/AA/.
+- **Visual limitation:** no screenshot-based browser review was available in this run; the audit verifies the live bundle's inventory and source-level rendering paths, not the visual appearance of every card on a device.
 - **Workflow update:** `90c6c5bc489e5d095195fc04454edd3b697096b8`.
 - **Build/deploy workflow safeguard:** the legacy export-validation script is no longer invoked or syntax-checked by the build/deploy workflows.
 
