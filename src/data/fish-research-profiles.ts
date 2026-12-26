@@ -25,8 +25,8 @@ export const FISH_FEEDING_SUBCATEGORIES = [
   { id: 'juvenile-frequency', label: 'Juvenile feeding frequency', matches: ['juvenile feeding schedule', 'juvenile feeding frequency'] },
   { id: 'fry-frequency', label: 'Fry feeding frequency and first foods', matches: ['fry feeding schedule', 'fry first foods', 'fry feeding frequency'] },
   { id: 'breeding-recovery', label: 'Breeding and recovery feeding', matches: ['breeding and recovery feeding', 'conditioning diet', 'breeding preparation'] },
-  { id: 'portion-sizes', label: 'Portion sizes', matches: ['portion size', 'portion sizes'] },
-  { id: 'leftovers', label: 'Feeding duration and leftovers', matches: ['feeding duration and leftovers', 'leftover food', 'uneaten food'] },
+  { id: 'portion-sizes', label: 'Portion sizes', matches: ['portion size', 'portion sizes', 'portion guidance'] },
+  { id: 'leftovers', label: 'Feeding duration and leftovers', matches: ['feeding duration and leftovers', 'leftover food', 'uneaten food', 'food removal'] },
   { id: 'food-preparation', label: 'Food size and preparation', matches: ['food size and preparation', 'food format', 'food preparation', 'suitable commercial and prepared foods'] },
   { id: 'delivery-behaviour', label: 'Feeding location, delivery and behaviour', matches: ['feeding zone and delivery', 'feeding time and behaviour', 'feeding location', 'feeding behaviour'] },
   { id: 'variety-balance', label: 'Food variety and nutritional balance', matches: ['food variety and rotation', 'natural diet and nutritional balance', 'nutritional balance'] },
@@ -238,10 +238,19 @@ const CORYDORADINAE_GROUP_RESEARCH = {
       'Wood, rock, cave and shelter requirements: Provide nearby shaded retreats and cover without filling the entire floor with hardscape.'
     ] },
     { section: '6. Feeding and nutrition', notes: [
-      'Natural diet: Corydoras forage for small food items in and on the substrate; genus-level sources describe small invertebrates and other organic food items.',
-      'Suitable aquarium foods: Provide quality sinking foods in pieces appropriate to the fish. Supplement with suitable frozen or live foods as part of a varied diet.',
-      'Feeding frequency and portion guidance: Ensure food reaches the bottom and is available to all individuals. Spread food across multiple spots if competition prevents slower fish from eating.',
-      'Feeding competition and feeding behaviour: Do not rely on leftovers. Surface and midwater fish may intercept food before it reaches the Corydoras; monitor each fish’s body condition and access.'
+      'Natural diet and suitable foods: Corydoras are bottom-foraging omnivores. They search the substrate for small invertebrates and other edible organic material. In aquariums, provide a complete sinking staple rather than expecting them to live on leftovers.',
+      'Adult maintenance feeding schedule: For routine maintenance of healthy adult Corydoras, one deliberate feed per day is sufficient as a basic starting schedule. Some community aquariums use two smaller feeds; if a second feed is needed for access or body condition, divide the daily amount rather than automatically doubling it. Breeding conditioning is a separate situation.',
+      'Juvenile feeding schedule: After the tiny-fry stage, use a daily sinking staple in granules small enough for the juvenile to swallow. A juvenile/subadult Corydoras husbandry study used daily granules with thawed bloodworms twice weekly; treat this as a reference point rather than a fixed rule for every species, and adjust food size and portion as the fish grows.',
+      'Fry feeding schedule and first foods: Newly hatched fry can rely on their yolk sacs for approximately the first 1–2 days. Once the yolk is absorbed, start with two small feeds daily using tiny powdered prepared granules, thawed baby brine shrimp or live microworms. Some specialist fry guidance recommends two to three feeds daily; increase to three only when the fry consume the food and water quality can be maintained. This is a documented starting approach, not a guarantee that every species or very small fry can take the same food size.',
+      'Breeding and recovery feeding: Before spawning, condition mature fish with a varied selection of suitable prepared, frozen and live foods. Treat this as a temporary conditioning approach, not the routine adult maintenance schedule; maintain water quality and avoid leaving excess food in the aquarium.',
+      'Portion sizes: Offer a modest amount of sinking food distributed over the accessible bottom area. Increase or divide the portion only when needed to feed the whole group and maintain healthy body condition; do not judge the amount by how much other fish eat at the surface.',
+      'Feeding duration and leftovers: Watch the fish while they feed and check the substrate afterwards. Remove uneaten prepared foods rather than allowing them to accumulate; fry-rearing guidance specifically calls for daily removal of uneaten food.',
+      'Food size and preparation: Use small sinking granules or pellets as a practical staple. The granules can be pulverised for very small fry; thaw frozen baby brine shrimp before offering it, and use live microworms only at a size the fry can swallow.',
+      'Feeding location, delivery and behaviour: Corydoras search along the bottom, so food must sink and remain accessible on the substrate. Do not assume floating or midwater food will reach them.',
+      'Food variety and nutritional balance: A complete sinking prepared food can form the adult staple. Add suitable live or frozen invertebrate foods as variety rather than relying on one treat or an unbalanced single food.',
+      'Ensuring every fish gets food: Spread food over more than one feeding point when needed. Watch the slower or more timid fish and check individual body condition; fast midwater tankmates can intercept food before it reaches the bottom.',
+      'Signs of underfeeding and overfeeding: A fish that becomes noticeably thinner, loses condition or repeatedly misses meals may not be receiving enough food. Uneaten food, accumulating debris, bloating or deteriorating water quality are reasons to reduce portions and review the feeding method.',
+      'Species-specific feeding cautions: Corydoras are not algae-cleaning fish and should not be treated as a clean-up crew. Match food size to the species and life stage; tiny species and newly free-swimming fry need much smaller food than adult medium-sized Corydoras.'
     ] },
     { section: '7. Behaviour and temperament', notes: [
       'Temperament: Generally peaceful and non-territorial, although individuals may compete for food at feeding points.',
@@ -290,7 +299,11 @@ const CORYDORADINAE_GROUP_RESEARCH = {
     { label: 'The Spruce Pets — 12 Corydoras species', url: 'https://www.thesprucepets.com/cory-species-1381075' },
     { label: 'Graham et al. — Aerial respiration in Corydoras aeneus', url: 'https://www.researchgate.net/publication/237986846_Aerial_respiration_in_the_catfish_Corydoras_aeneus_Callichthyidae' },
     { label: 'PubMed — Intestinal adaptations and aerial respiration', url: 'https://pubmed.ncbi.nlm.nih.gov/12597538/' },
-    { label: 'Practical Fishkeeping — Why Corydoras take gulps from the surface', url: 'https://www.practicalfishkeeping.co.uk/features/why-do-corydoras-take-gulps-from-the-surface/' }
+    { label: 'Practical Fishkeeping — Why Corydoras take gulps from the surface', url: 'https://www.practicalfishkeeping.co.uk/features/why-do-corydoras-take-gulps-from-the-surface/' },
+    { label: 'Comprehensive Corydoras husbandry protocol — adult and fry feeding', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC11467888/' },
+    { label: 'OATA — Freshwater catfish feeding and care', url: 'https://ornamentalfish.org/what-we-do/advice-information/care-sheets/caresheets-tropical-freshwater-fish/how-to-look-after-freshwater-catfish/' },
+    { label: 'Tropical Fish Hobbyist — Dwarf Corydoras and fry feeding', url: 'https://www.tfhmagazine.com/articles/freshwater/corydoras-in-miniature-full-article' },
+    { label: 'Corydoras juvenile/subadult husbandry study', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC11470158/' }
   ]
 };
 

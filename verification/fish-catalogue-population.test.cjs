@@ -184,10 +184,17 @@ test('expanded fish profiles render readable one-answer-per-entry blocks without
   assert.ok(app.includes('capitaliseInitial(prefix, text)') && app.includes('capitaliseInitial(\'\', text)'), 'Sentence beginnings must be capitalised consistently');
   assert.ok(app.includes('notes.flatMap((note, noteIndex) => note.notes.flatMap'));
   assert.ok(app.includes('FISH_FEEDING_SUBCATEGORIES.find(item => item.matches.some(match => normalised.includes(match)))'));
+  assert.ok(app.includes('const rawValue = colon > 0 && colon < 90 ? item.slice(colon + 1).trim() : item'), 'A field label must stay attached to all of its sentences');
+  assert.ok(app.includes('noteEntries.findIndex(item => item.label === entry.label)'), 'Repeated subcategory labels should render once');
+  assert.ok(data.includes('Adult maintenance feeding schedule: For routine maintenance of healthy adult Corydoras, one deliberate feed per day'));
+  assert.ok(data.includes('Fry feeding schedule and first foods: Newly hatched fry can rely on their yolk sacs'));
+  assert.ok(data.includes('Feeding duration and leftovers: Watch the fish while they feed'));
+
   for (const label of ['Natural diet and suitable foods','Adult feeding frequency','Juvenile feeding frequency','Fry feeding frequency and first foods','Breeding and recovery feeding','Portion sizes','Feeding duration and leftovers','Food size and preparation','Feeding location, delivery and behaviour','Food variety and nutritional balance','Ensuring every fish gets food','Signs of underfeeding and overfeeding','Species-specific feeding cautions']) assert.ok(data.includes(`label: '${label}'`), `Missing feeding subcategory: ${label}`);
   assert.match(app, /className="fish-field-entry"/);
   assert.ok(app.includes('<strong>{field.label}</strong><p>{field.value}</p>'));
-  assert.ok(app.includes('value: capitaliseEntry(colon > 0 && colon < 90 ? part.slice(colon + 1).trim() : part)'));
+  assert.ok(app.includes('const rawValue = colon > 0 && colon < 90 ? item.slice(colon + 1).trim() : item'), 'Field labels must be extracted before sentence splitting');
+  assert.ok(app.includes('value: capitaliseEntry(part)'), 'Each sentence must be capitalised after its original field label is preserved');
   assert.match(css, /\.fish-field-entry p\{[^}]*line-height:1\.65[^}]*white-space:normal/);
   assert.ok(css.includes('.fish-research-category[open]>.fish-field-list{max-height:none;overflow:visible;}'));
   assert.doesNotMatch(app, /isCorydorasProfile && notes\.length > 0/);
