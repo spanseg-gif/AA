@@ -97,6 +97,7 @@ function CandidateResearchCard({ candidate, compact = false, onOpen }: { candida
       <span><strong>{candidate.commonName}</strong></span><ChevronRight size={18}/>
     </button>
   );
+  if (candidate.category === 'Fish') return <div className="fish-detail-blank" style={{ minHeight: '65vh', background: '#fff', width: '100%' }} aria-label="Blank fish profile" />;
   return (
     <article className="candidate-research-card organism-directory-card">
       <span className="candidate-status">CATALOGUE ENTRY · UNDER REVIEW</span>
@@ -657,47 +658,7 @@ function App() {
                             {FISH_PREVIEW_RECORDS.filter(fish => fish.subcategory === activeDirectoryGroup && (fish.commonName + ' ' + fish.scientificName + ' ' + (fish.formerNames || []).join(' ')).toLowerCase().includes(directorySearch.toLowerCase())).map(fish => selectedResearchCandidate !== fish.id ? (
                               <button type="button" className="organism-card-open organism-list-row" key={fish.id} onClick={() => setSelectedResearchCandidate(fish.id)}><span><strong>{fish.commonName}</strong></span><ChevronRight size={18}/></button>
                             ) : (
-                              <article className="fish-preview-card" key={fish.id}>
-                                <div className="fish-preview-photo">
-                                  <img src={fish.imageUrl} alt={`Aquarium image of ${fish.commonName} (${fish.scientificName}); visual identity review pending where noted`} loading="lazy" onError={event => { event.currentTarget.style.display = 'none'; const fallback = event.currentTarget.parentElement?.querySelector('.fish-photo-fallback') as HTMLElement | null; if (fallback) fallback.style.display = 'flex'; }} />
-                                  <span className="fish-photo-fallback" style={{display:'none'}}>Photo unavailable</span>
-                                </div>
-                                <div className="fish-preview-card-top"><span className="fish-preview-status">RESEARCH PREVIEW</span><span className="difficulty-label">{fish.difficulty}</span></div>
-                                <h3>{fish.commonName}</h3>
-                                <div className="fish-image-credit">{fish.imageStatus === 'generated_ai_pending_visual_review' ? 'AI-generated image · visual identity review pending' : `Photo: ${fish.imageCredit} · ${fish.imageLicense} · `}</div>
-                                {fish.imageNote && <p className="fish-image-note">{fish.imageNote}</p>}
-                                <div className="fish-facts"><span><b>Diet</b>{fish.diet}</span><span><b>Temperament</b>{fish.temperament}</span><span><b>Adult size</b>{fish.adultSize}</span></div>
-                                <p>{fish.beginnerNote}</p><p><b>Feeding:</b> {fish.feedingNote}</p>
-                                <details className="fish-dossier-details">
-                                  <summary>Full care, compatibility and breeding information</summary>
-                                  <div className="fish-dossier-grid">
-                                    <details><summary>Identification</summary><p>{fish.profile.identification}</p></details>
-                                    <details><summary>Origin and habitat</summary><p><b>Origin:</b> {fish.profile.origin}</p><p><b>Habitat:</b> {fish.profile.habitat}</p></details>
-                                    <details><summary>Aquarium requirements</summary><p><b>Aquarium size and footprint:</b> {fish.profile.aquariumRequirements}</p>{fish.profile.waterParameters && <p><b>Water parameters:</b> {fish.profile.waterParameters}</p>}{fish.profile.temperature && <p><b>Temperature:</b> {fish.profile.temperature}</p>}</details>
-                                    <details><summary>Care and compatibility</summary><p><b>Suitable tankmates:</b> {fish.profile.suitableTankmates}</p><p><b>Incompatible species:</b> {fish.profile.incompatibleSpecies}</p><p><b>Common problems:</b> {fish.profile.commonProblems}</p><p><b>Community suitability — {fish.profile.communitySuitability.verdict}:</b> {fish.profile.communitySuitability.reason}{!/\b(group|shoal|school|pair|harem|solitary)\b/i.test(fish.profile.communitySuitability.reason) && <> <b>Social behaviour:</b> {fish.socialNeeds}</>}</p></details>
-                                    <details><summary>Reproduction</summary><p><b>Breeding conditions:</b> {fish.profile.reproduction.breedingConditions}</p><p><b>Eggs or young:</b> {fish.profile.reproduction.eggsOrYoung}</p><p><b>Parental care:</b> {fish.profile.reproduction.parentalCare}</p></details>
-                                    <details><summary>South African status</summary><p>{fish.profile.southAfricaStatus}</p></details>
-                                  </div>
-                                </details>
-                                <details className="fish-dossier-details">
-                                  <summary>Additional species research</summary>
-                                  <p><strong>Scientific name:</strong> <em>{fish.scientificName}</em></p>
-                                  <div className="fish-dossier-grid">
-                                    <details><summary>Lifespan and life history</summary><p>{fish.expandedResearch.lifespan}</p></details>
-                                    <details><summary>Natural diet</summary><p>{fish.expandedResearch.feedingInNature}</p></details>
-                                    <details><summary>Practical feeding guide</summary><p>{fish.expandedResearch.feedingInAquarium}</p></details>
-                                    <details><summary>Behaviour and social needs</summary><p>{fish.expandedResearch.behaviour}</p></details>
-                                    <details><summary>Aquarium layout and setup</summary><p>{fish.expandedResearch.aquariumSetup}</p></details>
-                                    <details><summary>How to tell males and females apart</summary><p>{fish.expandedResearch.sexing}</p></details>
-                                    <details><summary>Health, quarantine and warning signs</summary><p>{fish.expandedResearch.healthAndQuarantine}</p></details>
-                                    <details><summary>Conservation, sourcing and South African context</summary><p>{fish.expandedResearch.conservationAndSourcing}</p></details>
-                                    <details><summary>Evidence limitations</summary><p>{fish.expandedResearch.evidenceNotes}</p></details>
-                                    <details><summary>Supporting sources</summary><ul>{fish.expandedResearch.sources.map(source => <li key={source.url}><a href={source.url} target="_blank" rel="noreferrer">{source.label}</a></li>)}</ul></details>
-                                  </div>
-                                </details>
-                                <div className="fish-preview-actions"><button className="text-button" onClick={() => { setDemoFishName(fish.commonName); navigate('My Aquarium'); }}>Use in tank test</button></div>
-                                <small>Evidence: {fish.evidenceLevel} · {fish.status}</small>
-                              </article>
+                              <div className="fish-detail-blank" key={fish.id} style={{ minHeight: '65vh', background: '#fff', width: '100%' }} aria-label="Blank fish profile" />
                             ))}
                           </div>
                           {CATALOGUE_RESEARCH_CANDIDATES.filter(candidate => candidate.category === 'Fish' && candidate.subcategory === activeDirectoryGroup).length > 0 && <section className="candidate-research-section"><div className="fish-directory-heading"><div><h3>Additional catalogue research</h3><p>These candidates are now connected to the app for discovery and testing. They are not complete care profiles and must not be used as stocking recommendations.</p></div><span>{CATALOGUE_RESEARCH_CANDIDATES.filter(candidate => candidate.category === 'Fish' && candidate.subcategory === activeDirectoryGroup).length} candidates</span></div><div className="candidate-research-grid">{selectedResearchCandidate ? <><button className="back-button" onClick={() => setSelectedResearchCandidate(null)}><ArrowLeft size={15}/> Back to {activeDirectoryGroup}</button><CandidateResearchCard candidate={CATALOGUE_RESEARCH_CANDIDATES.find(candidate => candidate.id === selectedResearchCandidate)!} /></> : CATALOGUE_RESEARCH_CANDIDATES.filter(candidate => candidate.category === 'Fish' && candidate.subcategory === activeDirectoryGroup && (candidate.commonName + ' ' + candidate.scientificName).toLowerCase().includes(directorySearch.toLowerCase())).map(candidate => <CandidateResearchCard candidate={candidate} compact key={candidate.id} onOpen={() => setSelectedResearchCandidate(candidate.id)} />)}</div></section>}
