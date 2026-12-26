@@ -682,7 +682,11 @@ function App() {
                           </div>
                           <div className="fish-preview-grid">
                             {displayedFishGroupRecords.map(record => selectedOrganism?.kind === 'catalogue' ? (
-                              <div className="fish-detail-blank" key={record.id}><FishPhotoSlot record={record} /></div>
+                              <article className="fish-detail-blank fish-detail-blank-entry" key={record.id}>
+                                <h3>{record.commonName}</h3>
+                                {record.scientificName && <em className="fish-detail-scientific-name">{record.scientificName}</em>}
+                                <FishPhotoSlot record={record} />
+                              </article>
                             ) : (
                               <button type="button" className="organism-card-open organism-list-row" key={record.id} onClick={() => setSelectedOrganism({ kind: 'catalogue', id: record.id })}>
                                 <FishPhotoSlot record={record} compact />
