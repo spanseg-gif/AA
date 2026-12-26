@@ -59,10 +59,12 @@ test('every canonical fish is constructed from the register and receives a photo
   assert.match(app, /<FishPhotoSlot record=\{record\} \/>/);
 });
 
-test('fish directory keeps details blank and exposes all records by group and search', () => {
-  assert.match(catalogue, /summary: '',\s+caution: '',\s+sourceUrl: ''/);
+test('fish directory exposes all records and selected profiles render their research', () => {
   assert.match(app, /record\.domain === 'Organisms' && record\.status !== 'legal-review' && categoryMatch && record\.subcategory === activeDirectoryGroup && waterMatch/);
   assert.match(app, /record\.commonName, record\.scientificName \|\| '', \.\.\.record\.aliases/);
+  assert.match(app, /record\.researchProfile\.adultSizeAndFootprint/);
+  assert.match(app, /record\.researchProfile\.communitySuitability\.verdict/);
+  assert.match(app, /record\.researchProfile\.southAfricaLegal/);
 });
 
 
@@ -77,4 +79,22 @@ test('cleared fish photo assignments are matched to canonical fish IDs and fully
   }
   const bronzePreview = fs.readFileSync(path.join(root, 'src/data/fish-preview.ts'), 'utf8');
   assert.match(bronzePreview, /id: 'osteogaster-aenea',[\\s\\S]*?imageStatus: 'cleared'/);
+});
+
+test('first fish research batch is attached to canonical records with source links and unresolved fields', () => {
+  const profiles = fs.readFileSync(path.join(root, 'src/data/fish-research-profiles.ts'), 'utf8');
+  const expectedIds = [
+    'nimbochromis-venustus','toxotes-jaculatrix','toxotes-microlepis','toxotes-chatareus',
+    'enteromius-fasciolatus','dawkinsia-assimilis','amatolacypris-trevelyani','puntius-titteya',
+    'desmopuntius-endecanalis','eirmotus-octozona','dawkinsia-filamentosa','desmopuntius-pentazona',
+    'haludaria-fasciata','enteromius-unitaeniatus','puntigrus-tetrazona','betta-splendens',
+    'herotilapia-multispinosa','anomalochromis-thomasi','apistogramma-agassizii','pterophyllum-altum'
+  ];
+  for (const id of expectedIds) {
+    assert.ok(entries.some(entry => entry.id === id), `Research profile ID is not in the canonical register: ${id}`);
+    assert.ok(profiles.includes(`'${id}': {`) || profiles.includes(`"${id}": {`), `Missing profile data for ${id}`);
+  }
+  assert.match(catalogue, /researchProfile: FISH_RESEARCH_PROFILES\[entry\.id\]/);
+  assert.match(app, /RESEARCH INCOMPLETE · OPEN ITEMS SHOWN/);
+  assert.match(app, /Research still to complete/);
 });
