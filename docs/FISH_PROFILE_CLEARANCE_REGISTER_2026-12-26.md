@@ -4,7 +4,7 @@ Date: 2026-12-26
 
 ## Allocation target
 
-**761 unique fish listings** are recorded below. This complete inventory is the authoritative name-and-placement list for the next research phase; it deliberately contains no care profiles or stocking advice. The application now reads this inventory directly, validates all 733 IDs as unique during the build, and creates one live catalogue entry per register row.
+**761 unique fish listings** are recorded below. This complete inventory is the authoritative name-and-placement list for the next research phase; it deliberately contains no care profiles or stocking advice. The application now reads this inventory directly, validates all 761 IDs as unique during the build, and creates one live catalogue entry per register row.
 
 ## Application allocation rules
 
@@ -29,7 +29,7 @@ Date: 2026-12-26
 - Freshwater-assigned records: **703**; records may also carry brackish or marine occurrence.
 - Brackish-assigned records: **16**; Marine-assigned records: **7**.
 - Corydoras & Aspidoras group: **51** listings (23 existing + 28 identity-checked additions).
-- All 733 fish have a photo slot in the listing and individual entry.
+- All 761 fish have a photo slot in the listing and individual entry.
 
 ## Listing-first hold — 2026-12-26
 
@@ -42,7 +42,7 @@ Acceptance conditions before any further fish research:
 - The visible total reconciles to 761; no record is omitted because it lacks research.
 - Build, automated regression tests, deployment and live browser navigation are verified.
 
-Batch 001 remains historical work already entered; no Batch 002 or later fish research is to proceed until these listing conditions pass. A GitHub commit or passing source-level test alone is not proof that the live app displays all 733 listings.
+Batch 001 remains historical work already entered. The 28 approved Corydoradinae records below are identity-stage catalogue candidates only; full species profiles and stocking guidance remain paused until these listing conditions pass. A GitHub commit or passing source-level test alone is not proof that the live app displays all 761 listings.
 
 ## Fish research rollout — Batch 001
 
@@ -97,7 +97,7 @@ Eight duplicate allocation groups were confirmed to represent the same fish allo
 
 - Pre-consolidation register rows: **742**.
 - Confirmed redundant rows removed: **9**.
-- Current canonical fish listings: **733**.
+- Current canonical fish listings before these additions: **733**; current register total after this change: **761**.
 - The canonical listings retain **163 distinct L-number labels** across titles and searchable aliases; no exact L-number label is duplicated. Additional same-fish overlaps among repeated common-name groups remain under identity review. Similar names or genus-level scientific names were not treated as proof of identity.
 - **L113 / L234 remain separate:** sources conflict. Current Seriously Fish treatment regards L234 as an unidentified São Francisco species rather than *Megalancistrus parananus*; an older Aquarium Glaser article had grouped the numbers. The disagreement is not resolved by merging them.
 - **L197 / L269 remain separate:** a specialist account says they may be varieties of one species, but also records substantial differences and does not establish identity.
@@ -120,7 +120,7 @@ Sources: [ScotCat — L142/LDA033](https://www.scotcat.com/loricariidae/baryanci
 - **Build, type-check, Pages publish and live-site verification:** completed successfully in workflow 1186: https://github.com/spanseg-gif/AA/actions/runs/51949154949.
 - **Live application:** https://spanseg-gif.github.io/AA/.
 
-## Current canonical catalogue implementation — 733 listings
+## Previous canonical catalogue implementation — 733 listings (before the 28 Corydoradinae additions)
 
 - **Source of truth:** the 733-row register below is parsed directly by `src/data/aquarium-catalog.ts`.
 - **Build-time guard:** the source now requires exactly 733 rows and 733 unique IDs.
