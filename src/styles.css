@@ -1115,3 +1115,16 @@
 .water-type-pending{font-size:.68rem;color:#8a641c;font-weight:650}
 
 .catalogue-total-count{align-self:center;white-space:nowrap;padding:7px 11px;border-radius:999px;background:#e8f3ef;color:#245b54;font-size:.8rem;font-weight:750}
+
+
+/* Fish detail pages use the full desktop content width instead of a directory tile column. */
+.fish-preview-grid-detail{grid-template-columns:minmax(0,1fr);width:100%;}
+.fish-preview-grid-detail>.fish-research-profile{width:100%;max-width:none;min-width:0;}
+.fish-research-profile{min-width:0;}
+.fish-research-category{min-width:0;}
+.fish-research-category>summary{display:flex;align-items:center;gap:10px;flex-wrap:wrap;}
+.fish-applied-research-note{margin:12px 0;padding:12px;border-left:3px solid #77a99a;background:#f4f9f6;border-radius:0 8px 8px 0;}
+.fish-applied-research-note strong{display:block;margin-bottom:6px;}
+.fish-applied-research-note ul{margin:0;padding-left:20px;}
+.fish-applied-research-note li{margin:5px 0;line-height:1.5;}
+.fish-template-fields-heading{margin:14px 0 6px;font-size:.82rem;font-weight:700;color:#49645e;}
