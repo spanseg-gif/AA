@@ -142,7 +142,7 @@ test('detailed Corydoras size notes replace the broad profile summary instead of
 test('Corydoradinae beginner feeding guidance appears once under Feeding, not Health cautions', () => {
   assert.match(app, /6: categoryNumber === 6 && profile\.dietAndHealth\.startsWith\('Beginner food suggestions only'\) \? \[\['Feeding guidance', profile\.dietAndHealth\.replace/);
   assert.match(app, /10: profile\.dietAndHealth\.startsWith\('Beginner food suggestions only'\) \? \[\] : \[\['Health, handling and husbandry cautions', profile\.dietAndHealth\]\]/);
-  assert.match(app, /<ul className=\"fish-profile-bullets\">\\{readableParts\\(field\\.value\\)\\.map/);
+  assert.match(app, /<ul className="fish-profile-bullets">\{readableParts\(field\.value\)\.map/);
   assert.match(data, /Beginner food suggestions only: offer appropriately sized sinking prepared foods as a staple, with suitable small live or frozen invertebrate foods for variety\. These are food types, not required products or brands\. Ensure every fish gets food/);
 });
 
@@ -227,7 +227,7 @@ test('expanded fish profiles render readable one-answer-per-entry blocks without
   assert.ok(app.includes("return 'Feeding behaviour, food access and feeding management'"), 'Community feeding access, food delivery and feeding management must share the approved subsection');
   assert.ok(app.includes('const feedingGroups = categoryNumber === 6') && app.includes('const structuredGroups = [2, 3, 4, 5].includes(categoryNumber)'), 'Feeding entries must remain in category 6 while health and handling content stays in its own profile category');
   assert.ok(app.includes('const rawValue = colon > 0 && colon < 90 ? displayItem.slice(colon + 1).trim() : displayItem'), 'The original field label must be available while each feeding statement is classified');
-  assert.ok(app.includes('noteEntries.findIndex(item => item.label === entry.label)'), 'Repeated subcategory labels should render once');
+  assert.ok(app.includes('groupEntries(noteEntries).map(group =>') && app.includes('<ul className="fish-profile-bullets">{group.entries.map'), 'Repeated field labels must be grouped once and all facts rendered as bullet points');
   assert.ok(data.includes('Adult feeding frequency: For healthy adult Corydoradinae in routine maintenance, one deliberate daily feeding is a practical starting point.'), 'The shared Corydoradinae adult routine must remain explicit and evidence-qualified');
   const expandedCoryFeedingTopics = [
     'Adult feeding frequency:', 'Juvenile feeding frequency:',
@@ -296,7 +296,7 @@ test("sex-specific adult size display rule applies to every fish profile", () =>
   assert.ok(app.includes("if (isUnverifiedSexSpecificSize('', item))"), "The size rule must filter detailed research notes across fish categories");
   assert.ok(app.includes(".filter(field => !isUnverifiedSexSpecificSize(field.label, field.value))"), "The size rule must also filter profile summary fields");
   assert.ok(app.includes("normaliseSexDifferenceText"), "Supported body-shape observations must remain separate from adult-size claims");
-  assert.ok(app.includes("categoryNumber === 2 || categoryNumber === 3"), "The rule must cover both physical-characteristics and aquarium-size summary fields");
+  assert.ok(app.includes('readableParts(value)'), 'All fish profile summary fields must be split into readable fact bullets');
 });
 
 test("Adolfo's Cory size and aquarium footprint guidance is concise and not duplicated", () => {
