@@ -46,7 +46,7 @@ Three pairs of register rows were confirmed to represent the same fish allocatio
 - Pre-consolidation register rows: **742**.
 - Confirmed duplicate rows removed: **3**.
 - Current canonical fish listings: **739**.
-- No other repeated L-number allocations were found in the current register. Similar names or genus-level scientific names were not treated as proof of identity.
+- The register contains 153 distinct L-number labels; no exact L-number label is duplicated. Additional same-fish overlaps among repeated common-name groups remain under identity review. Similar names or genus-level scientific names were not treated as proof of identity.
 - L052 and L168 remain separate pending resolution of conflicting published interpretations of their relationship; distinct locality forms and unresolved identities are not merged.
 - Every canonical listing retains one photo slot. No new photographs or care details were fabricated.
 
