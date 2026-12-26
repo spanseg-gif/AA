@@ -4,7 +4,7 @@ Date: 2026-12-26
 
 ## Allocation target
 
-**739 unique fish listings** are recorded below. This complete inventory is the authoritative name-and-placement list for the next research phase; it deliberately contains no care profiles or stocking advice. The application now reads this inventory directly, validates all 739 IDs as unique during the build, and creates one live catalogue entry per register row.
+**737 unique fish listings** are recorded below. This complete inventory is the authoritative name-and-placement list for the next research phase; it deliberately contains no care profiles or stocking advice. The application now reads this inventory directly, validates all 737 IDs as unique during the build, and creates one live catalogue entry per register row.
 
 ## Application allocation rules
 
@@ -19,38 +19,40 @@ Date: 2026-12-26
 
 | Register inventory check | Records | Result |
 |---|---:|---|
-| Complete fish inventory rows | 739 | Parsed directly from this register by the app |
-| Unique catalogue IDs | 739 | No repeated IDs |
-| Unique common-name titles | 739 | No repeated titles |
+| Complete fish inventory rows | 737 | Parsed directly from this register by the app |
+| Unique catalogue IDs | 737 | No repeated IDs |
+| Unique common-name titles | 737 | No repeated titles |
 | Category groups | 31 | Listed through the water-type/category navigation |
-| **Live fish catalogue target** | **739** | **One listing per register row** |
+| **Live fish catalogue target** | **737** | **One listing per register row** |
 
 - Fish requiring water-type assignment: **54**; these remain visible in the Fresh Water review directory with **Water type to confirm**.
-- Freshwater-assigned records: **681**; records may also carry brackish or marine occurrence.
+- Freshwater-assigned records: **679**; records may also carry brackish or marine occurrence.
 - Brackish-assigned records: **16**; Marine-assigned records: **7**.
 - Corydoras & Aspidoras group: **23** listings.
-- All 739 fish have a photo slot in the listing and individual entry.
+- All 737 fish have a photo slot in the listing and individual entry.
 - Duplicate ID audit: **0 remaining**.
 - Duplicate common-name audit: **0 remaining**.
 
 ## Confirmed duplicate-allocation consolidation — 2026-12-26
 
-Three pairs of register rows were confirmed to represent the same fish allocation and consolidated into one canonical listing each. The surviving stable IDs are retained; both L-numbers and former listing names remain searchable as aliases.
+Five pairs of register rows were confirmed to represent the same fish allocation and consolidated into one canonical listing each. The surviving stable IDs are retained; both L-numbers and former listing names remain searchable as aliases.
 
 | Canonical listing | Combined allocations | Retained ID | Evidence |
 |---|---|---|---|
 | Big White-spot Pleco | L142 / L172 (LDA033) | `pleco-l142` | ScotCat identifies L142/LDA033 as one fish; L172 is listed as the LDA33 allocation. |
 | Tapajós Ancistrus | L213 / L370 | `pleco-l213` | ScotCat explicitly records L370 as the same species as L213. |
 | Curuá-Una Ancistrus | L289 / L485 | `pleco-l289` | ScotCat's Loricariidae list explicitly marks L485 as the same as L289. |
+| Cuiabá Hypostomus | L224 / L233 (LDA09) | `pleco-l224` | AquaInfo lists LDA09 as the same Hypostomus allocation as L224 and L233. |
+| Mega Cupu Pleco | L290 / L291 | `pleco-l290` | The L-number list explicitly identifies L291 as L290. |
 
 - Pre-consolidation register rows: **742**.
-- Confirmed duplicate rows removed: **3**.
-- Current canonical fish listings: **739**.
+- Confirmed duplicate rows removed: **5**.
+- Current canonical fish listings: **737**.
 - The register contains 153 distinct L-number labels; no exact L-number label is duplicated. Additional same-fish overlaps among repeated common-name groups remain under identity review. Similar names or genus-level scientific names were not treated as proof of identity.
 - L052 and L168 remain separate pending resolution of conflicting published interpretations of their relationship; distinct locality forms and unresolved identities are not merged.
 - Every canonical listing retains one photo slot. No new photographs or care details were fabricated.
 
-Sources: [ScotCat — L142/LDA033](https://www.scotcat.com/loricariidae/baryancistrus_lda33.htm); [ScotCat — L213/L370](https://www.scotcat.com/loricariidae/ancistrus_sp_l213.htm); [ScotCat — Loricariidae list, including L485 same as L289](https://www.scotcat.com/loricarfamily.htm); [Seriously Fish — L052/L168 discussion](https://www.seriouslyfish.com/species/dekeyseria-picta/); [Catfish Codex — L052 vs L168 locality-form discussion](https://catfishcodex.com/page-one/dekeyseria/dekeyseria-picta/).
+Sources: [ScotCat — L142/LDA033](https://www.scotcat.com/loricariidae/baryancistrus_lda33.htm); [ScotCat — L213/L370](https://www.scotcat.com/loricariidae/ancistrus_sp_l213.htm); [ScotCat — L485 same as L289](https://www.scotcat.com/loricarfamily.htm); [AquaInfo — LDA09 = L224/L233](https://aquainfo.nl/en/l-numbers-and-lda-numbers-the-explanation/); [Welse.net — L291 = L290](https://www.welse.net/seiten/l_nummern_liste201bis300.htm); [Seriously Fish — L052/L168 discussion](https://www.seriouslyfish.com/species/dekeyseria-picta/); [Catfish Codex — L052 vs L168 locality-form discussion](https://catfishcodex.com/page-one/dekeyseria/dekeyseria-picta/).
 
 ## Previous live application publication — 2026-12-26 (742-row pre-consolidation baseline)
 
@@ -64,10 +66,10 @@ Sources: [ScotCat — L142/LDA033](https://www.scotcat.com/loricariidae/baryanci
 - **Build, type-check, Pages publish and live-site verification:** completed successfully in workflow 1186: https://github.com/spanseg-gif/AA/actions/runs/51949154949.
 - **Live application:** https://spanseg-gif.github.io/AA/.
 
-## Current canonical catalogue implementation — 739 listings
+## Current canonical catalogue implementation — 737 listings
 
-- **Source of truth:** the 739-row register below is parsed directly by `src/data/aquarium-catalog.ts`.
-- **Build-time guard:** the source now requires exactly 739 rows and 739 unique IDs.
+- **Source of truth:** the 737-row register below is parsed directly by `src/data/aquarium-catalog.ts`.
+- **Build-time guard:** the source now requires exactly 737 rows and 737 unique IDs.
 - **Duplicate aliases:** the three confirmed duplicate pairs retain their L-numbers and former names as searchable aliases on the surviving canonical entries.
 - **Photo slots:** the existing fish list and individual-entry components provide one photo slot per canonical fish; entries without cleared, attributed images show **Photo coming soon**.
 - **Water-type handling:** 54 entries remain marked **Water type to confirm** and are visible in the freshwater review directory without being assigned confirmed freshwater suitability.
@@ -346,8 +348,7 @@ Sources: [ScotCat — L142/LDA033](https://www.scotcat.com/loricariidae/baryanci
 - **Copper Pleco** — *Ancistrini sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l198`
 - **Cotton-spotted Pleco** — *Ancistrini sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l068`
 - **Cuiabá Cochliodon Pleco** — *Hypostomus cochliodon* · Plecos & suckermouth catfish · Freshwater · `pleco-l310`
-- **Cuiabá Hypostomus** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l224`
-- **Cuiabá Hypostomus (L233)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l233`
+- **Cuiabá Hypostomus (L224 / L233)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l224`
 - **Cuiabá Hypostomus (L388)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l388`
 - **Cuiabá Hypostomus (L389)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l389`
 - **Cumina Pseudancistrus** — *Pseudancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l251`
@@ -531,8 +532,7 @@ Sources: [ScotCat — L142/LDA033](https://www.scotcat.com/loricariidae/baryanci
 - **Maze Pleco** — *Pterygoplichthys sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l164`
 - **Medusa Pleco** — *Ancistrus ranunculus* · Plecos & suckermouth catfish · Freshwater · `pleco-l034`
 - **Mega Clown Pleco** — *Hypancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l340`
-- **Mega Cupu Pleco** — *Squaliforma cf. horrida* · Plecos & suckermouth catfish · Freshwater · `pleco-l290`
-- **Mega Cupu Pleco (L291)** — *Squaliforma cf. horrida* · Plecos & suckermouth catfish · Freshwater · `pleco-l291`
+- **Mega Cupu Pleco (L290 / L291)** — *Squaliforma cf. horrida* · Plecos & suckermouth catfish · Freshwater · `pleco-l290`
 - **Mega Snowball Pleco** — *Baryancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l115`
 - **Megalancistrus Pleco** — *Megalancistrus parananus* · Plecos & suckermouth catfish · Freshwater · `pleco-l113`
 - **Meta Clown Panaqolus** — *Panaqolus sp. aff. maccus* · Plecos & suckermouth catfish · Freshwater · `pleco-l448`
