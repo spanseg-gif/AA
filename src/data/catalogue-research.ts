@@ -170,7 +170,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   category: 'Fish',
   subcategory: 'Corydoras & Aspidoras',
   waterTypes: ['Freshwater'],
-  aliases: ['Gold Laser Cory', 'Gold Laser Corydoras', 'CW010', 'Osteogaster sp. CW010', 'Gold Laser cory (unresolved CW-number)'],
+  aliases: ['Gold Laser Cory', 'Gold Laser Corydoras', 'Orange Laser Cory', 'Peru Orange Stripe Cory', 'CW010', 'Osteogaster sp. CW010', 'Gold Laser cory (unresolved CW-number)'],
   imageUrl: "",
   imageSourceUrl: "",
   imageCredit: "Not assigned",
