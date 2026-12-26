@@ -779,10 +779,27 @@ export function createCorydoradinaeResearchProfile(id: string): FishResearchProf
   const individualNotes = individual.appliedResearchNotes || [];
   const isAspidoras = id.startsWith('aspidoras-');
   const groupNotes = isAspidoras ? [] : CORYDORADINAE_GROUP_RESEARCH.appliedResearchNotes.map(section => ({ section: section.section, notes: [...section.notes] }));
-  const mergedNotes = groupNotes.map(section => ({
-    ...section,
-    notes: [...section.notes, ...individualNotes.filter(item => item.section === section.section).flatMap(item => item.notes)]
-  }));
+  const mergedNotes = groupNotes.map(section => {
+    const specificNotes = individualNotes.filter(item => item.section === section.section).flatMap(item => item.notes);
+    const specificLabels = new Set(specificNotes.map(note => {
+      const colon = note.indexOf(':');
+      return colon < 0 ? '' : note.slice(0, colon).trim().toLowerCase();
+    }).filter(Boolean));
+    return {
+      ...section,
+      notes: [
+        ...section.notes.filter(note => {
+          const colon = note.indexOf(':');
+          if (colon < 0) return true;
+          const label = note.slice(0, colon).trim().toLowerCase();
+          if (specificLabels.has(label)) return false;
+          if (individual.communitySuitability && label.startsWith('community aquarium suitability')) return false;
+          return true;
+        }),
+        ...specificNotes
+      ]
+    };
+  });
   for (const section of individualNotes.filter(item => !groupNotes.some(group => group.section === item.section))) {
     mergedNotes.push({ section: section.section, notes: [...section.notes] });
   }
