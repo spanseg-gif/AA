@@ -728,7 +728,7 @@ function App() {
                                         });
                                         const fields = (mappedFields[categoryNumber] || []).filter(([, value]) => Boolean(value && value.trim()));
                                         return <details className="fish-research-category" key={section.section}>
-                                          <summary>{section.section}</summary>
+                                          <summary><span className="fish-research-category-title">{section.section}</span><span className="fish-research-category-hint">Tap to expand</span></summary>
                                           {fields.length > 0 && <div className="organism-requirement-list">{fields.map(([label, value]) => <div className="organism-requirement-row" key={label}><strong>{label}</strong><span>{value}</span></div>)}</div>}
                                           {notes.map(note => <div className="fish-applied-research-note" key={note.section}><strong>{note.section}</strong><ul>{note.notes.map((item, index) => <li key={index}>{item}</li>)}</ul></div>)}
                                           <p className="fish-template-fields-heading">Research fields in this category</p>
