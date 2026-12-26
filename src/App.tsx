@@ -771,15 +771,15 @@ function App() {
                                           const sourceNames = new RegExp(profileSourcePattern, 'gi');
                                           const attribution = new RegExp('\\b(?:according to|as reported by|as described by|as noted by|as stated by|as listed by|as recommended by)\\s+(?:the\\s+)?(?:' + profileSourcePattern + ')\\b[:,]?\\s*', 'gi');
                                           const sourceVerb = new RegExp('\\b(?:' + profileSourcePattern + ')\\s+(?:also\\s+)?(?:records?|lists?|reports?|recommends?|notes?|states?|indicates?|confirms?|describes?|gives?|shows?|suggests?|says?|estimates?|provides?)\\s+', 'gi');
-                                          const genericSourceVerb = /\\b(?:the )?(?:species care guide|species factsheet|species database|species account|aquarium publication|care guide|factsheet|database|reference|source|website|webpage)\\s+(?:also\\s+)?(?:records?|lists?|reports?|recommends?|notes?|states?|indicates?|confirms?|describes?|gives?|shows?|suggests?|says?|estimates?|provides?)\\s+/gi;
-                                          const genericAttribution = /\\b(?:according to|as reported in|as described in|as noted in|as stated in|as listed in|as recommended in)\\s+(?:the )?(?:species care guide|species factsheet|species database|species account|aquarium publication|care guide|factsheet|database|reference|source|website|webpage)\\b[:,]?\\s*/gi;
+                                          const genericSourceVerb = /\b(?:the )?(?:species care guide|species factsheet|species database|species account|aquarium publication|care guide|factsheet|database|reference|source|website|webpage)\\s+(?:also\\s+)?(?:records?|lists?|reports?|recommends?|notes?|states?|indicates?|confirms?|describes?|gives?|shows?|suggests?|says?|estimates?|provides?)\\s+/gi;
+                                          const genericAttribution = /\b(?:according to|as reported in|as described in|as noted in|as stated in|as listed in|as recommended in)\\s+(?:the )?(?:species care guide|species factsheet|species database|species account|aquarium publication|care guide|factsheet|database|reference|source|website|webpage)\\b[:,]?\\s*/gi;
                                           return value
                                             .replace(attribution, '')
                                             .replace(genericAttribution, '')
                                             .replace(sourceVerb, '')
                                             .replace(genericSourceVerb, '')
                                             .replace(sourceNames, '')
-                                            .replace(/\\b(?:the )?(?:species care guide|species factsheet|species database|species account|aquarium publication|care guide|factsheet|database|reference|source|website|webpage)\\b/gi, '')
+                                            .replace(/\b(?:the )?(?:species care guide|species factsheet|species database|species account|aquarium publication|care guide|factsheet|database|reference|source|website|webpage)\\b/gi, '')
                                             .replace(/\s+([,.;:])/g, '$1')
                                             .replace(/([,;])\s*(?:and|or)\s*(?=[.;,])/gi, '$1 ')
                                             .replace(/\s{2,}/g, ' ')
