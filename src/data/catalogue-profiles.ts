@@ -83,7 +83,7 @@ const CATALOGUE_DETAILED_PROFILES_SOURCE: Record<string, CatalogueDetailedProfil
     imageCredit: 'Nicklas Iversen / akvaportalen.no',
     imageLicense: 'CC BY-SA 4.0',
     imageStatus: 'cleared',
-    imageReviewedAt: '2026-12-20',
+    imageReviewedAt: '2026-12-26',
     imageNotes: 'Single-fish photograph; Commons identifies the subject as Corydoras adolfoi. Attribution: © Nicklas Iversen / akvaportalen.no. CC BY-SA 4.0; preserve attribution, link the licence, and indicate any changes.'},
 
   'peckoltia-compta': {
