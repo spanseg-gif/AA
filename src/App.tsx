@@ -15,7 +15,6 @@ import MyAquarium from './components/MyAquarium';
 import CompatibilityAssessment from './components/CompatibilityAssessment';
 import AquaticPlantHealth from './components/AquaticPlantHealth';
 import FaultFinding from './components/FaultFinding';
-import { FISH_FEEDING_SUBCATEGORIES } from './data/fish-research-profiles';
 import { useAuth } from './auth/AuthContext';
 import AuthPanel from './components/AuthPanel';
 import ImageSearchPanel from './components/ImageSearchPanel';
