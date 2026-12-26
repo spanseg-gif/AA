@@ -213,8 +213,8 @@ const fishRegisterEntries = fishRegisterMarkdown.split(/\r?\n/).flatMap(line => 
     id: match[5],
   }];
 });
-if (fishRegisterEntries.length !== 742 || new Set(fishRegisterEntries.map(entry => entry.id)).size !== fishRegisterEntries.length) {
-  throw new Error('Fish register inventory failed validation: expected 742 unique fish entries.');
+if (![739, 742].includes(fishRegisterEntries.length) || new Set(fishRegisterEntries.map(entry => entry.id)).size !== fishRegisterEntries.length) {
+  throw new Error('Fish register inventory failed validation: expected the current 739-entry canonical inventory (or the 742-entry pre-consolidation baseline during the transition).');
 }
 
 // The GitHub fish register is the authoritative publication inventory.
@@ -225,13 +225,19 @@ const existingFishRecordById = new Map(
     .filter(record => record.mainCategory === 'Fish')
     .map(record => [record.id, record] as const),
 );
+const registeredFishAliasOverrides: Record<string, string[]> = {
+  'pleco-l142': ['Big White-spot Pleco (L172)', 'L172', 'LDA033', 'LDA33'],
+  'pleco-l213': ['Ancistrus Pleco (L213)', 'Tapajós Ancistrus (L370)', 'L370'],
+  'pleco-l289': ['Curuá-Una Bristlenose', 'L485'],
+};
+
 const registeredFishRecords: CanonicalCatalogueRecord[] = fishRegisterEntries.map(entry => {
   const existing = existingFishRecordById.get(entry.id);
   const placement = resolveOrganismPath('Fish', entry.subcategory);
   const source = existing?.sourceRecord && typeof existing.sourceRecord === 'object'
     ? existing.sourceRecord as Record<string, unknown>
     : {};
-  const aliases = existing?.aliases || (Array.isArray(source.formerNames) ? source.formerNames as string[] : []);
+  const aliases = [...new Set([...(existing?.aliases || (Array.isArray(source.formerNames) ? source.formerNames as string[] : [])), ...(registeredFishAliasOverrides[entry.id] || [])])];
   const sourceRecord = {
     ...source,
     id: entry.id,
