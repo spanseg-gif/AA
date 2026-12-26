@@ -40,7 +40,8 @@ export type CatalogueResearchCandidate = {
  * These are deliberately separate from complete species profiles.
  * Never use these records for compatibility verdicts or stocking advice.
  */
-const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
+const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
+  {
   id: 'apteronotus-albifrons',
   commonName: "Black ghost knifefish",
   scientificName: 'Apteronotus albifrons',
