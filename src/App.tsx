@@ -715,11 +715,11 @@ function App() {
                                           3: isCorydoradinaeProfile ? [] : [['Aquarium size and usable footprint', profile.adultSizeAndFootprint]],
                                           4: [['Water parameters and stability', profile.waterAndStability]],
                                           5: [['Substrate, flow, oxygen and aquarium layout', profile.flowOxygenSubstrate]],
-                                          6: categoryNumber === 6 && profile.dietAndHealth.startsWith('Beginner food suggestions only') ? [['Diet and nutrition overview', profile.dietAndHealth]] : [],
+                                          6: categoryNumber === 6 && profile.dietAndHealth.startsWith('Beginner food suggestions only') ? [['Feeding guidance', profile.dietAndHealth.replace(/^Beginner food suggestions only:\s*/i, '')]] : [],
                                           7: [['Social structure and behaviour', profile.socialBehaviour]],
                                           8: [['Community suitability — ' + profile.communitySuitability.verdict, profile.communitySuitability.reason]],
                                           9: [['Breeding and reproduction', profile.breeding]],
-                                          10: [['Health, handling and husbandry cautions', profile.dietAndHealth]],
+                                          10: profile.dietAndHealth.startsWith('Beginner food suggestions only') ? [] : [['Health, handling and husbandry cautions', profile.dietAndHealth]],
                                           11: [['South African legal and collection status', profile.southAfricaLegal]],
                                           12: []
                                         };
@@ -878,7 +878,7 @@ function App() {
                                         // Keep the summary when no detailed note exists, so useful profile information is never lost.
                                         const fields = (mappedFields[categoryNumber] || [])
                                           .filter(([, value]) => !([1, 2, 3, 4, 5, 7, 9].includes(categoryNumber) && notes.length > 0 && Boolean(value.trim())))
-                                          .flatMap(([label, value], index) => ((isCorydoradinaeProfile || categoryNumber === 2 || categoryNumber === 3) ? readableParts(value) : [capitaliseEntry(value)]).map((part, partIndex) => ({
+                                          .flatMap(([label, value], index) => ((isCorydoradinaeProfile && categoryNumber === 6) ? [capitaliseEntry(value)] : ((isCorydoradinaeProfile || categoryNumber === 2 || categoryNumber === 3) ? readableParts(value) : [capitaliseEntry(value)])).map((part, partIndex) => ({
                                             key: 'profile-' + categoryNumber + '-' + index + '-' + partIndex,
                                             label: capitaliseEntry(label),
                                             value: capitaliseEntry(part)
@@ -928,7 +928,7 @@ function App() {
                                                 : <>
                                                     {fields.map(field => <div className="fish-field-entry" key={field.key}>
                                                       <strong>{field.label}</strong>
-                                                      {isCorydoradinaeProfile ? <ul className="fish-profile-bullets"><li>{field.value}</li></ul> : <p>{field.value}</p>}
+                                                      {isCorydoradinaeProfile && categoryNumber === 6 ? <ul className="fish-profile-bullets">{readableParts(field.value).map((part, partIndex) => <li key={field.key + '-' + partIndex}>{part}</li>)}</ul> : isCorydoradinaeProfile ? <ul className="fish-profile-bullets"><li>{field.value}</li></ul> : <p>{field.value}</p>}
                                                     </div>)}
                                                     {isCorydoradinaeProfile
                                                       ? groupEntries(noteEntries).map(group => <div className="fish-field-entry" key={group.label || group.entries[0]?.key}>
