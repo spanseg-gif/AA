@@ -222,6 +222,10 @@ test('expanded fish profiles render readable one-answer-per-entry blocks without
   assert.ok(data.includes('No minimum aquarium size or base dimensions are listed in the main species account.'), 'Axelrod aquarium size must not be inferred from body length');
   assert.ok(data.includes("Body shape and distinguishing features: '+review.physical"), 'Physical traits must be separated from aquarium size');
   assert.ok(data.includes('review.aquariumSize'), 'Species-specific aquarium size notes must be placed in the aquarium category');
+  assert.ok(data.includes('...(base.appliedResearchNotes || [])'), 'Species overlays must preserve the shared Corydoras template category notes');
+  assert.ok(data.includes("notes:[...(review.aquariumSize ? ['Species-specific aquarium size: '+review.aquariumSize] : [])]"), 'Species-specific aquarium size must supplement, not replace, the shared aquarium guidance');
+  assert.ok(app.includes("categoryNumber === 6 && profile.dietAndHealth.startsWith('Beginner food suggestions only')"), 'Generic diet summaries must not repeat detailed feeding guidance');
+
   assert.ok(data.includes('ScotCat — Hoplisoma axelrodi factsheet: sex-specific size and water range'), 'Axelrod sex-specific measurements must have a bottom reference');
   assert.ok(data.includes('AquaInfo — Axelrod’s Cory aquarium care and tank length') && data.includes('Fishipedia — Axelrod’s Cory aquarium recommendations'), 'Conflicting aquarium-size references must remain available at the bottom');
   assert.ok(data.includes('Temperature 22–25°C; pH 6.5–7.0; GH approximately 2–12 dGH'), 'Axelrod water ranges must use the supported common overlap');
