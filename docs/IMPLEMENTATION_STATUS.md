@@ -699,3 +699,10 @@ Added a dedicated **Outstanding Work** navigation entry and Project Progress pag
 - [x] Preserved the existing Corydoras/Aspidoras and Pleco-specific extraction handling.
 - [ ] This is a schema/display and research-standard change, not proof that all 626 fish have species-specific evidence populated.
 - [ ] Build, GitHub Actions deployment, live page and rendered fish profiles must be verified before marking the update deployed.
+
+## 26 December 2026 — Exact user fish checklist applied to catalogue display
+- [x] Replaced the assistant-expanded/reworded field list with the user's exact four headings and every individual bullet prompt in the fish profile requirements display.
+- [x] Applied the checklist display to every fish record handled by the shared canonical catalogue profile renderer, not just selected fish groups.
+- [x] Checklist prompts are shown as research requirements, not passed off as researched species-specific answers; existing profile evidence remains displayed where present and missing data stays visibly unverified.
+- [ ] This display change does not mean every fish has completed species-specific research. Research population and verification remain outstanding per record.
+- [ ] Build, deployment, live URL and rendered profiles still require verification.
