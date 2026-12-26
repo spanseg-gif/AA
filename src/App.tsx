@@ -100,7 +100,7 @@ function FishPhotoSlot({ record, compact = false }: { record: CanonicalCatalogue
   const [failed, setFailed] = useState(false);
   const hasAttribution = Boolean(record.imageUrl && record.imageSourceUrl && record.imageCredit && record.imageLicense);
   const cleared = record.imageStatus === 'cleared' && hasAttribution;
-  const licenceRecorded = /^(CC0 1\\.0|CC BY(?:-SA)?(?: \\d+(?:\\.\\d+)?)?|Creative Commons Attribution|Public domain(?:\\s|$))/i.test(record.imageLicense || '')
+  const licenceRecorded = /^(CC0 1\.0|CC BY(?:-SA)?(?: \d+(?:\.\d+)?)?|Creative Commons Attribution|Public domain(?:\s|$))/i.test(record.imageLicense || '')
     && !/not established|not yet|pending|to confirm|permission/i.test(record.imageLicense || '');
   const reviewCandidate = record.imageStatus === 'needs_review' && hasAttribution && licenceRecorded;
   const showImage = cleared || reviewCandidate;
