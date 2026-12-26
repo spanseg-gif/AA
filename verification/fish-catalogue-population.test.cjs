@@ -183,7 +183,13 @@ test('expanded fish profiles render readable one-answer-per-entry blocks without
   assert.ok(app.includes('.split(/(?<=[.!?])\\s+(?=[A-Za-z0-9])/'), 'Profile prose must split into separate readable sentences');
   assert.ok(app.includes('capitaliseInitial(prefix, text)') && app.includes('capitaliseInitial(\'\', text)'), 'Sentence beginnings must be capitalised consistently');
   assert.ok(app.includes('notes.flatMap((note, noteIndex) => note.notes.flatMap'));
-  assert.ok(app.includes('FISH_FEEDING_SUBCATEGORIES.find(item => item.matches.some(match => normalised.includes(match)))'));
+  assert.ok(app.includes('const feedingCategoryForText = (value: string) =>'), 'Feeding text must be routed into the approved subcategories');
+  assert.ok(app.includes("return 'Adult feeding frequency'"), 'Adult feeding schedules must have their own subcategory');
+  assert.ok(app.includes("return 'Juvenile feeding frequency'"), 'Juvenile feeding guidance must have its own subcategory');
+  assert.ok(app.includes("return 'Fry feeding frequency and first foods'"), 'Fry guidance must have its own subcategory');
+  assert.ok(app.includes("return 'Ensuring every fish gets food'"), 'Community feeding access must have its own subcategory');
+  assert.ok(app.includes("return 'Feeding location, delivery and behaviour'"), 'Food delivery must have its own subcategory');
+  assert.ok(app.includes('categoryNumber === 6 ? isFeedingDetail(part) : categoryNumber === 10 ? !isFeedingDetail(part)'), 'Feeding and health/handling details must be separated into their relevant categories');
   assert.ok(app.includes('const rawValue = colon > 0 && colon < 90 ? item.slice(colon + 1).trim() : item'), 'A field label must stay attached to all of its sentences');
   assert.ok(app.includes('noteEntries.findIndex(item => item.label === entry.label)'), 'Repeated subcategory labels should render once');
   assert.ok(data.includes('Adult maintenance feeding schedule: For routine maintenance of healthy adult Corydoras, one deliberate feed per day'));
