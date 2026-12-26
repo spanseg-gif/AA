@@ -741,9 +741,11 @@ function App() {
                                         // invent values or move information to a different template category.
                                         // Keep every displayed sentence and semicolon-separated entry professionally capitalised.
                                         // Only sentence starts are changed; scientific names, abbreviations and measurements retain their case.
+                                        const capitaliseInitial = (prefix: string, text: string) =>
+                                          /^pH(?:\b|$)/.test(text) ? prefix + text : prefix + text.charAt(0).toUpperCase() + text.slice(1);
                                         const capitaliseEntry = (value: string) => value
-                                          .replace(/^(\s*["'“‘([{]*)([a-z])/, (_match, prefix, letter) => prefix + letter.toUpperCase())
-                                          .replace(/([.!?]\s+)([a-z])/g, (_match, boundary, letter) => boundary + letter.toUpperCase());
+                                          .replace(/^(\s*(?:[-*•▪◦]\s*)?["'“‘([{]*)([a-z].*)$/, (_match, prefix, text) => capitaliseInitial(prefix, text))
+                                          .replace(/([.!?]\s+|\n\s*(?:[-*•▪◦]\s*)?["'“‘([{]*)([a-z].*)/g, (_match, boundary, text) => boundary + capitaliseInitial('', text));
                                         const readableParts = (value: string) => value
                                           .split(/(?<=[.!?])\s+(?=[A-Za-z0-9])/)
                                           .flatMap(part => part.split(/;\s+(?=[A-Za-z0-9])/))
