@@ -213,8 +213,8 @@ const fishRegisterEntries = fishRegisterMarkdown.split(/\r?\n/).flatMap(line => 
     id: match[5],
   }];
 });
-if (![737, 739].includes(fishRegisterEntries.length) || new Set(fishRegisterEntries.map(entry => entry.id)).size !== fishRegisterEntries.length) {
-  throw new Error('Fish register inventory failed validation: expected the current 737-entry canonical inventory (or the 739-entry pre-consolidation baseline during the transition).');
+if (fishRegisterEntries.length !== 737 || new Set(fishRegisterEntries.map(entry => entry.id)).size !== fishRegisterEntries.length) {
+  throw new Error('Fish register inventory failed validation: expected 737 unique canonical fish listings.');
 }
 
 // The GitHub fish register is the authoritative publication inventory.
