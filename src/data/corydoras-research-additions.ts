@@ -226,8 +226,8 @@ export const CORYDORAS_RESEARCH_ADDITIONS: CatalogueResearchCandidate[] = [
     ],
     "researchNotes": [
       "Corydoras acutus Cope, 1872 remains in Corydoras under the 2024 genus revision.",
-      "Identity checked against the 2024 Corydoradinae genus revision and current catalogue resources. This is a catalogue identity record, not a completed care profile.",
-      "Wikimedia Commons has Corydoras-category discovery material, but an individual file, exact species match, creator and reuse licence have not yet been cleared. No photograph is assigned pending that review."
+      "Preliminary taxonomic mapping follows the 2024 Corydoradinae genus revision and current catalogue resources. Species-level diagnostic review and the full care profile remain open.",
+      "The display title is a working English catalogue label unless a recognised vernacular is stated above; it is not asserted to be an official common name. Wikimedia Commons category discovery material exists, but an individual file, exact species match, creator and reuse licence have not yet been cleared. No photograph is assigned pending that review."
     ],
     "reviewedOn": "2026-12-26",
     "imageStatus": "permission_required",
@@ -254,8 +254,8 @@ export const CORYDORAS_RESEARCH_ADDITIONS: CatalogueResearchCandidate[] = [
     ],
     "researchNotes": [
       "Accepted combination Brochis agassizii; original combination Corydoras agassizii.",
-      "Identity checked against the 2024 Corydoradinae genus revision and current catalogue resources. This is a catalogue identity record, not a completed care profile.",
-      "Wikimedia Commons has Corydoras-category discovery material, but an individual file, exact species match, creator and reuse licence have not yet been cleared. No photograph is assigned pending that review."
+      "Preliminary taxonomic mapping follows the 2024 Corydoradinae genus revision and current catalogue resources. Species-level diagnostic review and the full care profile remain open.",
+      "The display title is a working English catalogue label unless a recognised vernacular is stated above; it is not asserted to be an official common name. Wikimedia Commons category discovery material exists, but an individual file, exact species match, creator and reuse licence have not yet been cleared. No photograph is assigned pending that review."
     ],
     "reviewedOn": "2026-12-26",
     "imageStatus": "permission_required",
@@ -282,8 +282,8 @@ export const CORYDORAS_RESEARCH_ADDITIONS: CatalogueResearchCandidate[] = [
     ],
     "researchNotes": [
       "Accepted combination is Hoplisoma armatum; the original epithet armatus changes to armatum in this genus.",
-      "Identity checked against the 2024 Corydoradinae genus revision and current catalogue resources. This is a catalogue identity record, not a completed care profile.",
-      "Wikimedia Commons has Corydoras-category discovery material, but an individual file, exact species match, creator and reuse licence have not yet been cleared. No photograph is assigned pending that review."
+      "Preliminary taxonomic mapping follows the 2024 Corydoradinae genus revision and current catalogue resources. Species-level diagnostic review and the full care profile remain open.",
+      "The display title is a working English catalogue label unless a recognised vernacular is stated above; it is not asserted to be an official common name. Wikimedia Commons category discovery material exists, but an individual file, exact species match, creator and reuse licence have not yet been cleared. No photograph is assigned pending that review."
     ],
     "reviewedOn": "2026-12-26",
     "imageStatus": "permission_required",
@@ -309,8 +309,8 @@ export const CORYDORAS_RESEARCH_ADDITIONS: CatalogueResearchCandidate[] = [
     ],
     "researchNotes": [
       "Accepted combination is Hoplisoma cruziense; not Hoplisoma cruziensis.",
-      "Identity checked against the 2024 Corydoradinae genus revision and current catalogue resources. This is a catalogue identity record, not a completed care profile.",
-      "Wikimedia Commons has Corydoras-category discovery material, but an individual file, exact species match, creator and reuse licence have not yet been cleared. No photograph is assigned pending that review."
+      "Preliminary taxonomic mapping follows the 2024 Corydoradinae genus revision and current catalogue resources. Species-level diagnostic review and the full care profile remain open.",
+      "The display title is a working English catalogue label unless a recognised vernacular is stated above; it is not asserted to be an official common name. Wikimedia Commons category discovery material exists, but an individual file, exact species match, creator and reuse licence have not yet been cleared. No photograph is assigned pending that review."
     ],
     "reviewedOn": "2026-12-26",
     "imageStatus": "permission_required",
@@ -337,8 +337,8 @@ export const CORYDORAS_RESEARCH_ADDITIONS: CatalogueResearchCandidate[] = [
     ],
     "researchNotes": [
       "Accepted combination Brochis delphax; GBIF lists False Corydoras blochi as an English vernacular name.",
-      "Identity checked against the 2024 Corydoradinae genus revision and current catalogue resources. This is a catalogue identity record, not a completed care profile.",
-      "Wikimedia Commons has Corydoras-category discovery material, but an individual file, exact species match, creator and reuse licence have not yet been cleared. No photograph is assigned pending that review."
+      "Preliminary taxonomic mapping follows the 2024 Corydoradinae genus revision and current catalogue resources. Species-level diagnostic review and the full care profile remain open.",
+      "The display title is a working English catalogue label unless a recognised vernacular is stated above; it is not asserted to be an official common name. Wikimedia Commons category discovery material exists, but an individual file, exact species match, creator and reuse licence have not yet been cleared. No photograph is assigned pending that review."
     ],
     "reviewedOn": "2026-12-26",
     "imageStatus": "permission_required",
@@ -366,8 +366,8 @@ export const CORYDORAS_RESEARCH_ADDITIONS: CatalogueResearchCandidate[] = [
     ],
     "researchNotes": [
       "Accepted combination Hoplisoma duplicareum; commonly distinguished from Hoplisoma adolfoi.",
-      "Identity checked against the 2024 Corydoradinae genus revision and current catalogue resources. This is a catalogue identity record, not a completed care profile.",
-      "Wikimedia Commons has Corydoras-category discovery material, but an individual file, exact species match, creator and reuse licence have not yet been cleared. No photograph is assigned pending that review."
+      "Preliminary taxonomic mapping follows the 2024 Corydoradinae genus revision and current catalogue resources. Species-level diagnostic review and the full care profile remain open.",
+      "The display title is a working English catalogue label unless a recognised vernacular is stated above; it is not asserted to be an official common name. Wikimedia Commons category discovery material exists, but an individual file, exact species match, creator and reuse licence have not yet been cleared. No photograph is assigned pending that review."
     ],
     "reviewedOn": "2026-12-26",
     "imageStatus": "permission_required",
@@ -393,8 +393,8 @@ export const CORYDORAS_RESEARCH_ADDITIONS: CatalogueResearchCandidate[] = [
     ],
     "researchNotes": [
       "Accepted combination Gastrodermus elegans under the 2024 revision.",
-      "Identity checked against the 2024 Corydoradinae genus revision and current catalogue resources. This is a catalogue identity record, not a completed care profile.",
-      "Wikimedia Commons has Corydoras-category discovery material, but an individual file, exact species match, creator and reuse licence have not yet been cleared. No photograph is assigned pending that review."
+      "Preliminary taxonomic mapping follows the 2024 Corydoradinae genus revision and current catalogue resources. Species-level diagnostic review and the full care profile remain open.",
+      "The display title is a working English catalogue label unless a recognised vernacular is stated above; it is not asserted to be an official common name. Wikimedia Commons category discovery material exists, but an individual file, exact species match, creator and reuse licence have not yet been cleared. No photograph is assigned pending that review."
     ],
     "reviewedOn": "2026-12-26",
     "imageStatus": "permission_required",
@@ -421,8 +421,8 @@ export const CORYDORAS_RESEARCH_ADDITIONS: CatalogueResearchCandidate[] = [
     ],
     "researchNotes": [
       "Accepted combination Hoplisoma griseum; original combination Corydoras griseus.",
-      "Identity checked against the 2024 Corydoradinae genus revision and current catalogue resources. This is a catalogue identity record, not a completed care profile.",
-      "Wikimedia Commons has Corydoras-category discovery material, but an individual file, exact species match, creator and reuse licence have not yet been cleared. No photograph is assigned pending that review."
+      "Preliminary taxonomic mapping follows the 2024 Corydoradinae genus revision and current catalogue resources. Species-level diagnostic review and the full care profile remain open.",
+      "The display title is a working English catalogue label unless a recognised vernacular is stated above; it is not asserted to be an official common name. Wikimedia Commons category discovery material exists, but an individual file, exact species match, creator and reuse licence have not yet been cleared. No photograph is assigned pending that review."
     ],
     "reviewedOn": "2026-12-26",
     "imageStatus": "permission_required",
@@ -449,8 +449,8 @@ export const CORYDORAS_RESEARCH_ADDITIONS: CatalogueResearchCandidate[] = [
     ],
     "researchNotes": [
       "Accepted combination Hoplisoma guianense; note the corrected neuter ending.",
-      "Identity checked against the 2024 Corydoradinae genus revision and current catalogue resources. This is a catalogue identity record, not a completed care profile.",
-      "Wikimedia Commons has Corydoras-category discovery material, but an individual file, exact species match, creator and reuse licence have not yet been cleared. No photograph is assigned pending that review."
+      "Preliminary taxonomic mapping follows the 2024 Corydoradinae genus revision and current catalogue resources. Species-level diagnostic review and the full care profile remain open.",
+      "The display title is a working English catalogue label unless a recognised vernacular is stated above; it is not asserted to be an official common name. Wikimedia Commons category discovery material exists, but an individual file, exact species match, creator and reuse licence have not yet been cleared. No photograph is assigned pending that review."
     ],
     "reviewedOn": "2026-12-26",
     "imageStatus": "permission_required",
@@ -479,8 +479,8 @@ export const CORYDORAS_RESEARCH_ADDITIONS: CatalogueResearchCandidate[] = [
     ],
     "researchNotes": [
       "Accepted combination Hoplisoma habrosum; Salt and pepper catfish is a recorded common name.",
-      "Identity checked against the 2024 Corydoradinae genus revision and current catalogue resources. This is a catalogue identity record, not a completed care profile.",
-      "Wikimedia Commons has Corydoras-category discovery material, but an individual file, exact species match, creator and reuse licence have not yet been cleared. No photograph is assigned pending that review."
+      "Preliminary taxonomic mapping follows the 2024 Corydoradinae genus revision and current catalogue resources. Species-level diagnostic review and the full care profile remain open.",
+      "The display title is a working English catalogue label unless a recognised vernacular is stated above; it is not asserted to be an official common name. Wikimedia Commons category discovery material exists, but an individual file, exact species match, creator and reuse licence have not yet been cleared. No photograph is assigned pending that review."
     ],
     "reviewedOn": "2026-12-26",
     "imageStatus": "permission_required",
@@ -506,8 +506,8 @@ export const CORYDORAS_RESEARCH_ADDITIONS: CatalogueResearchCandidate[] = [
     ],
     "researchNotes": [
       "Accepted combination Brochis haraldschultzi under the 2024 revision.",
-      "Identity checked against the 2024 Corydoradinae genus revision and current catalogue resources. This is a catalogue identity record, not a completed care profile.",
-      "Wikimedia Commons has Corydoras-category discovery material, but an individual file, exact species match, creator and reuse licence have not yet been cleared. No photograph is assigned pending that review."
+      "Preliminary taxonomic mapping follows the 2024 Corydoradinae genus revision and current catalogue resources. Species-level diagnostic review and the full care profile remain open.",
+      "The display title is a working English catalogue label unless a recognised vernacular is stated above; it is not asserted to be an official common name. Wikimedia Commons category discovery material exists, but an individual file, exact species match, creator and reuse licence have not yet been cleared. No photograph is assigned pending that review."
     ],
     "reviewedOn": "2026-12-26",
     "imageStatus": "permission_required",
@@ -533,8 +533,8 @@ export const CORYDORAS_RESEARCH_ADDITIONS: CatalogueResearchCandidate[] = [
     ],
     "researchNotes": [
       "Accepted combination Brochis imitator; older literature questioned its distinction from H. adolfoi, while the 2024 revision treats it as valid.",
-      "Identity checked against the 2024 Corydoradinae genus revision and current catalogue resources. This is a catalogue identity record, not a completed care profile.",
-      "Wikimedia Commons has Corydoras-category discovery material, but an individual file, exact species match, creator and reuse licence have not yet been cleared. No photograph is assigned pending that review."
+      "Preliminary taxonomic mapping follows the 2024 Corydoradinae genus revision and current catalogue resources. Species-level diagnostic review and the full care profile remain open.",
+      "The display title is a working English catalogue label unless a recognised vernacular is stated above; it is not asserted to be an official common name. Wikimedia Commons category discovery material exists, but an individual file, exact species match, creator and reuse licence have not yet been cleared. No photograph is assigned pending that review."
     ],
     "reviewedOn": "2026-12-26",
     "imageStatus": "permission_required",
@@ -561,8 +561,8 @@ export const CORYDORAS_RESEARCH_ADDITIONS: CatalogueResearchCandidate[] = [
     ],
     "researchNotes": [
       "Accepted combination Hoplisoma kanei; FishBase records Kane's cory as a common name.",
-      "Identity checked against the 2024 Corydoradinae genus revision and current catalogue resources. This is a catalogue identity record, not a completed care profile.",
-      "Wikimedia Commons has Corydoras-category discovery material, but an individual file, exact species match, creator and reuse licence have not yet been cleared. No photograph is assigned pending that review."
+      "Preliminary taxonomic mapping follows the 2024 Corydoradinae genus revision and current catalogue resources. Species-level diagnostic review and the full care profile remain open.",
+      "The display title is a working English catalogue label unless a recognised vernacular is stated above; it is not asserted to be an official common name. Wikimedia Commons category discovery material exists, but an individual file, exact species match, creator and reuse licence have not yet been cleared. No photograph is assigned pending that review."
     ],
     "reviewedOn": "2026-12-26",
     "imageStatus": "permission_required",
@@ -589,8 +589,8 @@ export const CORYDORAS_RESEARCH_ADDITIONS: CatalogueResearchCandidate[] = [
     ],
     "researchNotes": [
       "Accepted combination Brochis leopardus; use Leopard catfish to avoid confusion with the aquarium trade name Leopard/Juli Cory.",
-      "Identity checked against the 2024 Corydoradinae genus revision and current catalogue resources. This is a catalogue identity record, not a completed care profile.",
-      "Wikimedia Commons has Corydoras-category discovery material, but an individual file, exact species match, creator and reuse licence have not yet been cleared. No photograph is assigned pending that review."
+      "Preliminary taxonomic mapping follows the 2024 Corydoradinae genus revision and current catalogue resources. Species-level diagnostic review and the full care profile remain open.",
+      "The display title is a working English catalogue label unless a recognised vernacular is stated above; it is not asserted to be an official common name. Wikimedia Commons category discovery material exists, but an individual file, exact species match, creator and reuse licence have not yet been cleared. No photograph is assigned pending that review."
     ],
     "reviewedOn": "2026-12-26",
     "imageStatus": "permission_required",
@@ -617,8 +617,8 @@ export const CORYDORAS_RESEARCH_ADDITIONS: CatalogueResearchCandidate[] = [
     ],
     "researchNotes": [
       "Accepted combination Hoplisoma leucomelas; False spotted catfish is a recorded vernacular name.",
-      "Identity checked against the 2024 Corydoradinae genus revision and current catalogue resources. This is a catalogue identity record, not a completed care profile.",
-      "Wikimedia Commons has Corydoras-category discovery material, but an individual file, exact species match, creator and reuse licence have not yet been cleared. No photograph is assigned pending that review."
+      "Preliminary taxonomic mapping follows the 2024 Corydoradinae genus revision and current catalogue resources. Species-level diagnostic review and the full care profile remain open.",
+      "The display title is a working English catalogue label unless a recognised vernacular is stated above; it is not asserted to be an official common name. Wikimedia Commons category discovery material exists, but an individual file, exact species match, creator and reuse licence have not yet been cleared. No photograph is assigned pending that review."
     ],
     "reviewedOn": "2026-12-26",
     "imageStatus": "permission_required",
@@ -644,8 +644,8 @@ export const CORYDORAS_RESEARCH_ADDITIONS: CatalogueResearchCandidate[] = [
     ],
     "researchNotes": [
       "Accepted combination Hoplisoma loxozonum; original combination Corydoras loxozonus.",
-      "Identity checked against the 2024 Corydoradinae genus revision and current catalogue resources. This is a catalogue identity record, not a completed care profile.",
-      "Wikimedia Commons has Corydoras-category discovery material, but an individual file, exact species match, creator and reuse licence have not yet been cleared. No photograph is assigned pending that review."
+      "Preliminary taxonomic mapping follows the 2024 Corydoradinae genus revision and current catalogue resources. Species-level diagnostic review and the full care profile remain open.",
+      "The display title is a working English catalogue label unless a recognised vernacular is stated above; it is not asserted to be an official common name. Wikimedia Commons category discovery material exists, but an individual file, exact species match, creator and reuse licence have not yet been cleared. No photograph is assigned pending that review."
     ],
     "reviewedOn": "2026-12-26",
     "imageStatus": "permission_required",
@@ -672,8 +672,8 @@ export const CORYDORAS_RESEARCH_ADDITIONS: CatalogueResearchCandidate[] = [
     ],
     "researchNotes": [
       "Accepted combination Osteogaster melanotaenia; Green gold catfish is a recorded common name.",
-      "Identity checked against the 2024 Corydoradinae genus revision and current catalogue resources. This is a catalogue identity record, not a completed care profile.",
-      "Wikimedia Commons has Corydoras-category discovery material, but an individual file, exact species match, creator and reuse licence have not yet been cleared. No photograph is assigned pending that review."
+      "Preliminary taxonomic mapping follows the 2024 Corydoradinae genus revision and current catalogue resources. Species-level diagnostic review and the full care profile remain open.",
+      "The display title is a working English catalogue label unless a recognised vernacular is stated above; it is not asserted to be an official common name. Wikimedia Commons category discovery material exists, but an individual file, exact species match, creator and reuse licence have not yet been cleared. No photograph is assigned pending that review."
     ],
     "reviewedOn": "2026-12-26",
     "imageStatus": "permission_required",
@@ -701,8 +701,8 @@ export const CORYDORAS_RESEARCH_ADDITIONS: CatalogueResearchCandidate[] = [
     ],
     "researchNotes": [
       "Accepted combination Hoplisoma melini; avoid using Bandit Cory as the primary title because AA already has that common title for H. metae.",
-      "Identity checked against the 2024 Corydoradinae genus revision and current catalogue resources. This is a catalogue identity record, not a completed care profile.",
-      "Wikimedia Commons has Corydoras-category discovery material, but an individual file, exact species match, creator and reuse licence have not yet been cleared. No photograph is assigned pending that review."
+      "Preliminary taxonomic mapping follows the 2024 Corydoradinae genus revision and current catalogue resources. Species-level diagnostic review and the full care profile remain open.",
+      "The display title is a working English catalogue label unless a recognised vernacular is stated above; it is not asserted to be an official common name. Wikimedia Commons category discovery material exists, but an individual file, exact species match, creator and reuse licence have not yet been cleared. No photograph is assigned pending that review."
     ],
     "reviewedOn": "2026-12-26",
     "imageStatus": "permission_required",
@@ -728,8 +728,8 @@ export const CORYDORAS_RESEARCH_ADDITIONS: CatalogueResearchCandidate[] = [
     ],
     "researchNotes": [
       "Accepted combination Gastrodermus napoensis under the 2024 revision.",
-      "Identity checked against the 2024 Corydoradinae genus revision and current catalogue resources. This is a catalogue identity record, not a completed care profile.",
-      "Wikimedia Commons has Corydoras-category discovery material, but an individual file, exact species match, creator and reuse licence have not yet been cleared. No photograph is assigned pending that review."
+      "Preliminary taxonomic mapping follows the 2024 Corydoradinae genus revision and current catalogue resources. Species-level diagnostic review and the full care profile remain open.",
+      "The display title is a working English catalogue label unless a recognised vernacular is stated above; it is not asserted to be an official common name. Wikimedia Commons category discovery material exists, but an individual file, exact species match, creator and reuse licence have not yet been cleared. No photograph is assigned pending that review."
     ],
     "reviewedOn": "2026-12-26",
     "imageStatus": "permission_required",
@@ -756,8 +756,8 @@ export const CORYDORAS_RESEARCH_ADDITIONS: CatalogueResearchCandidate[] = [
     ],
     "researchNotes": [
       "Accepted combination Hoplisoma nattereri; Blue corydoras is a recorded common name.",
-      "Identity checked against the 2024 Corydoradinae genus revision and current catalogue resources. This is a catalogue identity record, not a completed care profile.",
-      "Wikimedia Commons has Corydoras-category discovery material, but an individual file, exact species match, creator and reuse licence have not yet been cleared. No photograph is assigned pending that review."
+      "Preliminary taxonomic mapping follows the 2024 Corydoradinae genus revision and current catalogue resources. Species-level diagnostic review and the full care profile remain open.",
+      "The display title is a working English catalogue label unless a recognised vernacular is stated above; it is not asserted to be an official common name. Wikimedia Commons category discovery material exists, but an individual file, exact species match, creator and reuse licence have not yet been cleared. No photograph is assigned pending that review."
     ],
     "reviewedOn": "2026-12-26",
     "imageStatus": "permission_required",
@@ -783,8 +783,8 @@ export const CORYDORAS_RESEARCH_ADDITIONS: CatalogueResearchCandidate[] = [
     ],
     "researchNotes": [
       "Accepted combination Brochis pantanalensis under the 2024 revision.",
-      "Identity checked against the 2024 Corydoradinae genus revision and current catalogue resources. This is a catalogue identity record, not a completed care profile.",
-      "Wikimedia Commons has Corydoras-category discovery material, but an individual file, exact species match, creator and reuse licence have not yet been cleared. No photograph is assigned pending that review."
+      "Preliminary taxonomic mapping follows the 2024 Corydoradinae genus revision and current catalogue resources. Species-level diagnostic review and the full care profile remain open.",
+      "The display title is a working English catalogue label unless a recognised vernacular is stated above; it is not asserted to be an official common name. Wikimedia Commons category discovery material exists, but an individual file, exact species match, creator and reuse licence have not yet been cleared. No photograph is assigned pending that review."
     ],
     "reviewedOn": "2026-12-26",
     "imageStatus": "permission_required",
@@ -812,8 +812,8 @@ export const CORYDORAS_RESEARCH_ADDITIONS: CatalogueResearchCandidate[] = [
     ],
     "researchNotes": [
       "Accepted combination Hoplisoma punctatum; do not retain the old masculine-looking combination Hoplisoma punctatus.",
-      "Identity checked against the 2024 Corydoradinae genus revision and current catalogue resources. This is a catalogue identity record, not a completed care profile.",
-      "Wikimedia Commons has Corydoras-category discovery material, but an individual file, exact species match, creator and reuse licence have not yet been cleared. No photograph is assigned pending that review."
+      "Preliminary taxonomic mapping follows the 2024 Corydoradinae genus revision and current catalogue resources. Species-level diagnostic review and the full care profile remain open.",
+      "The display title is a working English catalogue label unless a recognised vernacular is stated above; it is not asserted to be an official common name. Wikimedia Commons category discovery material exists, but an individual file, exact species match, creator and reuse licence have not yet been cleared. No photograph is assigned pending that review."
     ],
     "reviewedOn": "2026-12-26",
     "imageStatus": "permission_required",
@@ -840,8 +840,8 @@ export const CORYDORAS_RESEARCH_ADDITIONS: CatalogueResearchCandidate[] = [
     ],
     "researchNotes": [
       "Accepted combination is Brochis reticulata (feminine); not Brochis reticulatus.",
-      "Identity checked against the 2024 Corydoradinae genus revision and current catalogue resources. This is a catalogue identity record, not a completed care profile.",
-      "Wikimedia Commons has Corydoras-category discovery material, but an individual file, exact species match, creator and reuse licence have not yet been cleared. No photograph is assigned pending that review."
+      "Preliminary taxonomic mapping follows the 2024 Corydoradinae genus revision and current catalogue resources. Species-level diagnostic review and the full care profile remain open.",
+      "The display title is a working English catalogue label unless a recognised vernacular is stated above; it is not asserted to be an official common name. Wikimedia Commons category discovery material exists, but an individual file, exact species match, creator and reuse licence have not yet been cleared. No photograph is assigned pending that review."
     ],
     "reviewedOn": "2026-12-26",
     "imageStatus": "permission_required",
@@ -868,8 +868,8 @@ export const CORYDORAS_RESEARCH_ADDITIONS: CatalogueResearchCandidate[] = [
     ],
     "researchNotes": [
       "Accepted combination Hoplisoma schwartzi under the 2024 revision.",
-      "Identity checked against the 2024 Corydoradinae genus revision and current catalogue resources. This is a catalogue identity record, not a completed care profile.",
-      "Wikimedia Commons has Corydoras-category discovery material, but an individual file, exact species match, creator and reuse licence have not yet been cleared. No photograph is assigned pending that review."
+      "Preliminary taxonomic mapping follows the 2024 Corydoradinae genus revision and current catalogue resources. Species-level diagnostic review and the full care profile remain open.",
+      "The display title is a working English catalogue label unless a recognised vernacular is stated above; it is not asserted to be an official common name. Wikimedia Commons category discovery material exists, but an individual file, exact species match, creator and reuse licence have not yet been cleared. No photograph is assigned pending that review."
     ],
     "reviewedOn": "2026-12-26",
     "imageStatus": "permission_required",
@@ -895,8 +895,8 @@ export const CORYDORAS_RESEARCH_ADDITIONS: CatalogueResearchCandidate[] = [
     ],
     "researchNotes": [
       "Accepted combination Brochis seussi under the 2024 revision.",
-      "Identity checked against the 2024 Corydoradinae genus revision and current catalogue resources. This is a catalogue identity record, not a completed care profile.",
-      "Wikimedia Commons has Corydoras-category discovery material, but an individual file, exact species match, creator and reuse licence have not yet been cleared. No photograph is assigned pending that review."
+      "Preliminary taxonomic mapping follows the 2024 Corydoradinae genus revision and current catalogue resources. Species-level diagnostic review and the full care profile remain open.",
+      "The display title is a working English catalogue label unless a recognised vernacular is stated above; it is not asserted to be an official common name. Wikimedia Commons category discovery material exists, but an individual file, exact species match, creator and reuse licence have not yet been cleared. No photograph is assigned pending that review."
     ],
     "reviewedOn": "2026-12-26",
     "imageStatus": "permission_required",
@@ -923,8 +923,8 @@ export const CORYDORAS_RESEARCH_ADDITIONS: CatalogueResearchCandidate[] = [
     ],
     "researchNotes": [
       "Catalog of Fishes retains Corydoras simulatus as valid after the 2024 revision.",
-      "Identity checked against the 2024 Corydoradinae genus revision and current catalogue resources. This is a catalogue identity record, not a completed care profile.",
-      "Wikimedia Commons has Corydoras-category discovery material, but an individual file, exact species match, creator and reuse licence have not yet been cleared. No photograph is assigned pending that review."
+      "Preliminary taxonomic mapping follows the 2024 Corydoradinae genus revision and current catalogue resources. Species-level diagnostic review and the full care profile remain open.",
+      "The display title is a working English catalogue label unless a recognised vernacular is stated above; it is not asserted to be an official common name. Wikimedia Commons category discovery material exists, but an individual file, exact species match, creator and reuse licence have not yet been cleared. No photograph is assigned pending that review."
     ],
     "reviewedOn": "2026-12-26",
     "imageStatus": "permission_required",
@@ -950,8 +950,8 @@ export const CORYDORAS_RESEARCH_ADDITIONS: CatalogueResearchCandidate[] = [
     ],
     "researchNotes": [
       "Accepted combination Gastrodermus undulatus under the 2024 revision.",
-      "Identity checked against the 2024 Corydoradinae genus revision and current catalogue resources. This is a catalogue identity record, not a completed care profile.",
-      "Wikimedia Commons has Corydoras-category discovery material, but an individual file, exact species match, creator and reuse licence have not yet been cleared. No photograph is assigned pending that review."
+      "Preliminary taxonomic mapping follows the 2024 Corydoradinae genus revision and current catalogue resources. Species-level diagnostic review and the full care profile remain open.",
+      "The display title is a working English catalogue label unless a recognised vernacular is stated above; it is not asserted to be an official common name. Wikimedia Commons category discovery material exists, but an individual file, exact species match, creator and reuse licence have not yet been cleared. No photograph is assigned pending that review."
     ],
     "reviewedOn": "2026-12-26",
     "imageStatus": "permission_required",
@@ -978,8 +978,8 @@ export const CORYDORAS_RESEARCH_ADDITIONS: CatalogueResearchCandidate[] = [
     ],
     "researchNotes": [
       "Accepted combination is Osteogaster zygata; not Osteogaster zygatus.",
-      "Identity checked against the 2024 Corydoradinae genus revision and current catalogue resources. This is a catalogue identity record, not a completed care profile.",
-      "Wikimedia Commons has Corydoras-category discovery material, but an individual file, exact species match, creator and reuse licence have not yet been cleared. No photograph is assigned pending that review."
+      "Preliminary taxonomic mapping follows the 2024 Corydoradinae genus revision and current catalogue resources. Species-level diagnostic review and the full care profile remain open.",
+      "The display title is a working English catalogue label unless a recognised vernacular is stated above; it is not asserted to be an official common name. Wikimedia Commons category discovery material exists, but an individual file, exact species match, creator and reuse licence have not yet been cleared. No photograph is assigned pending that review."
     ],
     "reviewedOn": "2026-12-26",
     "imageStatus": "permission_required",
