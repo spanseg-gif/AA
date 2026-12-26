@@ -430,6 +430,120 @@ const CORYDORAS_SPECIES_RESEARCH: Record<string, Partial<FishResearchProfile>> =
       { label: 'ScotCat — Hoplisoma trilineatum comparison', url: 'https://www.scotcat.com/factsheets/hoplisoma_trilineatum.htm' }
     ]
   },
+  'hoplisoma-metae': {
+    status: 'researched-draft', reviewedOn: '2026-12-26',
+    identification: 'Bandit Cory — Hoplisoma metae (Eigenmann, 1914), formerly Corydoras metae; family Callichthyidae, subfamily Corydoradinae. Native to the Rio Meta basin in Colombia. The dark eye band crossing the head is a key identifying feature.',
+    adultSizeAndFootprint: 'ScotCat reports males around 4.5 cm and females around 5.0 cm. A species-specific minimum footprint was not established in the sources retrieved; provide a long enough open bottom area for a same-species group rather than inventing a volume.',
+    originAndHabitat: 'Rio Meta basin, Colombia. More detailed species-specific habitat measurements were not established in the retrieved sources.',
+    waterAndStability: 'ScotCat gives 22–25°C and pH 6.0–7.2. A second independent species-specific source is still needed to establish consensus. GH, KH and TDS are unresolved. Keep water clean and stable.',
+    dietAndHealth: 'Accepts quality flake, sinking tablets and suitably sized frozen foods such as bloodworm; varied live foods including whiteworms and grindal worms can be offered. Ensure food reaches the bottom and all fish feed.',
+    breeding: 'Oviparous egg-layer. ScotCat describes reproduction as following the general Corydoras/Hoplisoma pattern but does not provide a species-specific egg count, incubation period or fry schedule. Keep those details unresolved.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Peaceful and suitable with small, calm fish with compatible water needs. Maintain a same-species group of six or more where the aquarium footprint and filtration allow. Avoid predatory fish and assess bottom-space and food competition.' },
+    unresolved: ['Independent second source for temperature and pH','Species-specific GH, KH and TDS','Species-specific natural habitat detail','Egg count, incubation and fry schedule','Captive lifespan and sourcing proportions','Current South African import and possession requirements'],
+    appliedResearchNotes: [
+      { section: '1. Fish identification', notes: ['Common name: Bandit Cory.', 'Scientific name: Hoplisoma metae (Eigenmann, 1914); formerly Corydoras metae.', 'Natural distribution: Rio Meta basin, Colombia.', 'Distinguishing feature: dark band crossing the eyes and head.'] },
+      { section: '2. Physical characteristics', notes: ['Adult size — male: approximately 4.5 cm reported by ScotCat.', 'Adult size — female: approximately 5.0 cm reported by ScotCat.'] },
+      { section: '4. Water parameters', notes: ['Temperature — ScotCat reference: 22–25°C; a second independent species-specific range is still required.', 'pH — ScotCat reference: 6.0–7.2; independent confirmation is still required.', 'GH, KH and TDS: species-specific values not yet established.'] },
+      { section: '6. Feeding and nutrition', notes: ['Suitable aquarium foods: quality flake, sinking tablets, frozen bloodworm and suitable live whiteworms or grindal worms.'] },
+      { section: '7. Behaviour and temperament', notes: ['Preferred group size: ScotCat recommends purchasing at least six specimens.'] },
+      { section: '9. Breeding and reproduction', notes: ['Breeding pattern: ScotCat describes general Corydoras/Hoplisoma-style reproduction; exact species-specific timings and fry care remain unresolved.'] }
+    ],
+    sources: [{ label: 'ScotCat — Hoplisoma metae factsheet', url: 'https://www.scotcat.com/factsheets/hoplisoma_metae.html' }]
+  },
+  'hoplisoma-simile': {
+    status: 'researched-draft', reviewedOn: '2026-12-26',
+    identification: 'Similis Cory — Hoplisoma simile (Hieronimus, 1991), formerly Corydoras similis; also traded as False Blotch-tail Cory or Smudge-spot Cory. Native to the Madeira River basin in Brazil, including the Jamari River drainage in Rondônia.',
+    adultSizeAndFootprint: 'ScotCat reports males around 5.5 cm and females around 6.0 cm, while FishBase reports a maximum 3.8 cm standard length. These measurements are not directly comparable and the discrepancy needs a measurement-basis check. Do not choose a tank size from the smaller figure alone; allow open floor area for a group.',
+    originAndHabitat: 'Madeira River basin, Brazil, including the Jamari River drainage in Rondônia. ScotCat notes it occurs alongside other Corydoradinae in its natural habitat.',
+    waterAndStability: 'Temperature: 22–26°C is supported by ScotCat and FishBase. pH: 6.0–7.2 is the common overlap between ScotCat (6.0–7.2) and FishBase (6.0–8.0). GH: ScotCat gives 6–15 dGH and FishBase gives 2–25 dH; 6–15 dGH is the overlap. KH and TDS not established. Maintain stable, clean water.',
+    dietAndHealth: 'Readily accepts commercial flake, granular and tablet foods, plus frozen foods such as bloodworm and Daphnia. Suitable live foods include Daphnia, Cyclops, Grindal worms and bloodworm. Ensure prepared food reaches the bottom and is not monopolised.',
+    breeding: 'Oviparous egg-layer. Species-specific breeding timing, egg number, incubation and fry schedule were not established in the retrieved sources; do not copy another species’ figures.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Peaceful and suited to small-to-medium calm tankmates such as tetras, rasboras and danios when water needs overlap. ScotCat recommends six or more. Avoid predatory fish and assess bottom-space and food competition.' },
+    unresolved: ['Resolve adult-size measurement discrepancy (ScotCat vs FishBase)','Species-specific KH and TDS','Species-specific breeding and fry-rearing details','Captive lifespan and trade sourcing','Current South African import and possession requirements'],
+    appliedResearchNotes: [
+      { section: '1. Fish identification', notes: ['Common name: Similis Cory; also called False Blotch-tail Cory or Smudge-spot Cory.', 'Scientific name: Hoplisoma simile (Hieronimus, 1991); formerly Corydoras similis.', 'Natural distribution: Madeira River basin, Brazil; Jamari River drainage in Rondônia.'] },
+      { section: '2. Physical characteristics', notes: ['Adult size: ScotCat reports males 5.5 cm and females 6.0 cm; FishBase reports 3.8 cm standard length. Measurement basis must be reconciled before treating these as equivalent.'] },
+      { section: '4. Water parameters', notes: ['Temperature — 22–26°C (ScotCat and FishBase).', 'pH — common overlap 6.0–7.2 (ScotCat 6.0–7.2; FishBase 6.0–8.0).', 'GH (general hardness): common overlap 6–15 dGH (ScotCat 6–15; FishBase 2–25 dH).', 'KH and TDS: species-specific values not established.'] },
+      { section: '6. Feeding and nutrition', notes: ['Suitable aquarium foods: flake, granular and tablet foods; frozen Daphnia and bloodworm; live Daphnia, Cyclops and Grindal worms.'] },
+      { section: '7. Behaviour and temperament', notes: ['Preferred group size: ScotCat recommends six or more individuals.'] },
+      { section: '8. Tankmates and compatibility', notes: ['Suitable tankmates: small-to-medium peaceful tetras, rasboras and danios with overlapping water requirements.'] }
+    ],
+    sources: [
+      { label: 'ScotCat — Hoplisoma simile factsheet', url: 'https://www.scotcat.com/callichthyidae/hoplisoma_simile.htm' },
+      { label: 'FishBase — Hoplisoma simile', url: 'https://www.fishbase.org/summary/SpeciesSummary.php?id=49839&lang=English' },
+      { label: 'ScotCat — Hoplisoma simile species notes', url: 'https://www.scotcat.com/factsheets/hoplisoma_similie.htm' }
+    ]
+  },
+  'brochis-arcuata': {
+    status: 'researched-draft', reviewedOn: '2026-12-26',
+    identification: 'Skunk Cory — Brochis arcuata (Elwin, 1938), formerly Corydoras arcuatus; also called Arched Cory. Family Callichthyidae, subfamily Corydoradinae. The broad dark arched stripe from the snout, across the eye and along the back to the tail is distinctive.',
+    adultSizeAndFootprint: 'ScotCat reports males around 7.5 cm and females around 8.0 cm, while FishBase reports 4.8 cm standard length. The measurement bases are not directly comparable and should be reconciled; plan for a medium-to-large Corydoradinae and do not use the smaller standard-length figure as total length.',
+    originAndHabitat: 'Reported from the Rio Madeira near the Humaitá region of Brazil; FishBase records the upper Amazon basin. The exact extent of the distribution needs taxonomic/locality reconciliation.',
+    waterAndStability: 'Temperature: 22–26°C is the overlap of ScotCat (22–26°C) and FishBase (22–26°C). pH: 6.0–7.2 is the common overlap of ScotCat (6.5–7.2 in one factsheet) and FishBase (6.0–8.0). FishBase gives GH 2–25 dH; no narrower independent GH consensus found. KH and TDS unresolved. Maintain clean, stable water.',
+    dietAndHealth: 'Accepts a varied omnivorous diet including granular foods, sinking tablets, quality flake and frozen bloodworm. Maintain smooth, clean substrate for snout-led foraging; avoid abrasive surfaces.',
+    breeding: 'Oviparous egg-layer. FishBase describes a Corydoradinae-style egg-transfer sequence for this species: the female holds 2–4 eggs between the pelvic fins during fertilisation, then attaches sticky eggs to a surface; repeated cycles may yield about 100 eggs in the cited account. Incubation and fry schedule remain unresolved.',
+    communitySuitability: { verdict: 'Conditional', reason: 'ScotCat describes it as suitable for a community with smaller tankmates such as rasboras and tetras. Confirm adult size and floor-space needs, avoid aggressive or predatory fish, and assess food competition. Eggs and fry remain vulnerable.' },
+    unresolved: ['Resolve adult-size measurement basis','Confirm exact distribution limits','Species-specific GH, KH and TDS','Egg incubation and fry first-food schedule','Captive lifespan and sourcing','Current South African import and possession requirements'],
+    appliedResearchNotes: [
+      { section: '1. Fish identification', notes: ['Common name: Skunk Cory; also called Arched Cory.', 'Scientific name: Brochis arcuata (Elwin, 1938); formerly Corydoras arcuatus.', 'Natural distribution: Rio Madeira, Humaitá region, Brazil; FishBase also records the upper Amazon basin.', 'Distinguishing feature: broad dark arched stripe running from the mouth/eye along the back to the tail.'] },
+      { section: '2. Physical characteristics', notes: ['Adult size: ScotCat reports males 7.5 cm and females 8.0 cm; FishBase reports 4.8 cm standard length. Measurement basis needs reconciliation.'] },
+      { section: '4. Water parameters', notes: ['Temperature — 22–26°C (ScotCat and FishBase).', 'pH — common overlap 6.5–7.2 (ScotCat 6.5–7.2; FishBase 6.0–8.0).', 'GH (general hardness): FishBase 2–25 dH; narrower consensus not established.', 'KH and TDS: species-specific values not established.'] },
+      { section: '6. Feeding and nutrition', notes: ['Suitable aquarium foods: granular foods, sinking tablets, quality flake and frozen bloodworm.'] },
+      { section: '8. Tankmates and compatibility', notes: ['Suitable tankmates: peaceful smaller fish such as rasboras and tetras, provided adult size and feeding access are considered.'] },
+      { section: '9. Breeding and reproduction', notes: ['Egg-laying sequence: female carries 2–4 eggs between pelvic fins during fertilisation, then attaches adhesive eggs to a surface; FishBase cites about 100 eggs per repeated spawning sequence. Exact incubation and fry timing unresolved.'] }
+    ],
+    sources: [
+      { label: 'ScotCat — Brochis arcuata', url: 'https://www.scotcat.com/callichthyidae/brochis_arcuata.htm' },
+      { label: 'FishBase — Brochis arcuatus', url: 'https://www.fishbase.org/summary/Brochis_arcuatus.html' },
+      { label: 'ScotCat — Brochis arcuata factsheet', url: 'https://www.scotcat.com/factsheets/brochis_arcuata.html' }
+    ]
+  },
+  'brochis-splendens': {
+    status: 'researched-draft', reviewedOn: '2026-12-26',
+    identification: 'Emerald Cory / Emerald Catfish — Brochis splendens (Castelnau, 1855), formerly sold under several Brochis and Corydoras combinations. Family Callichthyidae, subfamily Corydoradinae. Brochis differs from typical short-snouted Corydoras in its deeper body, longer-based dorsal fin and armoured snout.',
+    adultSizeAndFootprint: 'FishBase records up to 9.9 cm standard length and a published weight of 40 g; ScotCat gives about 8 cm without specifying the same measurement basis. Treat 9.9 cm SL as the larger documented reference and plan for a substantially larger, deeper-bodied fish with a broad bottom footprint and robust filtration.',
+    originAndHabitat: 'Amazon basin. ScotCat records the Rio Tocantins in Brazil and upper Amazon localities in Peru and Ecuador. FishBase describes sluggish waters with dense vegetation and shallow muddy habitats.',
+    waterAndStability: 'Temperature: 22–27°C is the overlap of ScotCat (22–27°C) and FishBase (22–28°C). pH: 6.5–7.0 is the overlap of ScotCat (6.5–7.0) and FishBase (5.8–8.0). FishBase reports GH 2–30 dH, a broad database range rather than a narrow optimum. KH and TDS unresolved. Maintain clean, stable water and avoid sudden changes.',
+    dietAndHealth: 'Natural diet includes insect larvae, worms and small crustaceans. In aquaria provide varied sinking foods and suitable frozen/live invertebrate foods; ensure portions are large enough to reach the bottom but small enough for the fish to eat.',
+    breeding: 'Oviparous egg-layer. FishBase reports females collecting eggs in the pelvic-fin basket and attaching them individually to plants or other objects; reported captive spawnings include approximately 830 to 1,100 eggs. This is a source-specific captive record, not a guaranteed clutch size. Incubation and fry schedule need further verification.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Peaceful, but substantially larger and deeper-bodied than many Corydoras. Choose tankmates that are peaceful and too large to be eaten, and ensure sufficient floor area and feeding access. Small shrimp, fry and eggs are vulnerable.' },
+    unresolved: ['Species-specific minimum aquarium footprint and adult bioload','Narrower GH range and species-specific KH/TDS','Reliable captive lifespan and growth curve','Egg incubation and fry first-food schedule','Medication sensitivities','Current South African import and possession requirements'],
+    appliedResearchNotes: [
+      { section: '1. Fish identification', notes: ['Common name: Emerald Cory or Emerald Catfish.', 'Scientific name: Brochis splendens (Castelnau, 1855).', 'Natural distribution: Amazon basin, with records from the Rio Tocantins in Brazil and upper Amazon localities in Peru and Ecuador.', 'Classification: Brochis has a deeper body, longer-based dorsal fin and armoured snout compared with typical short-snouted Corydoras.'] },
+      { section: '2. Physical characteristics', notes: ['Maximum recorded adult size: 9.9 cm standard length and published weight 40 g in FishBase; ScotCat gives about 8 cm without matching measurement basis.'] },
+      { section: '3. Aquarium size and environment', notes: ['Required swimming space and usable footprint: provide a broad bottom footprint for a large, deep-bodied Corydoradinae; do not size the tank from the smaller Corydoras species examples.'] },
+      { section: '4. Water parameters', notes: ['Temperature — common overlap: 22–27°C (ScotCat 22–27°C; FishBase 22–28°C).', 'pH — common overlap: 6.5–7.0 (ScotCat 6.5–7.0; FishBase 5.8–8.0).', 'GH (general hardness): FishBase 2–30 dH; narrow species optimum not established.', 'KH and TDS: species-specific values not established.'] },
+      { section: '6. Feeding and nutrition', notes: ['Natural diet: insect larvae, worms and small crustaceans.', 'Suitable aquarium foods: varied sinking foods and suitable live/frozen invertebrates.'] },
+      { section: '9. Breeding and reproduction', notes: ['Egg-laying method: female carries eggs in the pelvic-fin basket and attaches them individually to plants or other objects.', 'Number of eggs: FishBase reports captive spawnings around 830–1,100 eggs; these are documented reports, not a guaranteed clutch size.', 'Egg incubation and fry first foods: exact timings and diet remain unresolved.'] }
+    ],
+    sources: [
+      { label: 'FishBase — Brochis splendens', url: 'https://www.fishbase.org/summary/Brochis_splendens.html' },
+      { label: 'ScotCat — Brochis splendens factsheet', url: 'https://www.scotcat.com/factsheets/brochis_splendens.htm' }
+    ]
+  },
+  'aspidoras-raimundi': {
+    status: 'researched-draft', reviewedOn: '2026-12-26',
+    identification: "Ceará Bulldog Cory / Raimundi's Aspidoras — Aspidoras raimundi (Steindachner, 1907); family Callichthyidae, subfamily Corydoradinae. The accepted genus remains Aspidoras. ScotCat lists Aspidoras menezesi and A. spilotus as synonyms and notes that C125/C119 trade codes refer to this species.",
+    adultSizeAndFootprint: 'FishBase reports 3.26 cm standard length; ScotCat reports males around 3.5 cm and females around 4.0 cm. These are different measurement bases. A species-specific minimum footprint was not established; provide a planted, open-bottom aquarium for a same-species group of six or more.',
+    originAndHabitat: 'Parnaíba River basin, Maranhão, Brazil. FishBase records creek habitats. ScotCat notes that Aspidoras differ from Corydoras in swimming habits and body/head proportions.',
+    waterAndStability: 'Temperature: 20–23°C is reported by both FishBase and ScotCat. pH: 6.0–6.5 is the overlap between FishBase (5.8–6.5) and ScotCat (6.0–7.0). FishBase gives hardness up to 8 dH; no reliable KH or TDS value found. Maintain clean, stable water.',
+    dietAndHealth: 'Accepts flake, tablet foods and small live or frozen foods. Provide appropriately sized food and ensure all individuals feed. Species-specific disease and medication sensitivities are not established.',
+    breeding: 'Oviparous egg-layer. Detailed species-specific courtship, egg number, incubation and fry diet were not verified in the retrieved sources; keep those details unresolved rather than copying Corydoras figures.',
+    communitySuitability: { verdict: 'Conditional', reason: 'A small, peaceful Aspidoras best kept in a group of six or more with small, non-aggressive tankmates. Avoid predatory fish and monitor competition for food and bottom space.' },
+    unresolved: ['Species-specific aquarium footprint and adult bioload','Exact sex differences and growth curve','KH and TDS','Species-specific breeding, egg incubation and fry diet','Captive lifespan and trade sourcing','Current South African import and possession requirements'],
+    appliedResearchNotes: [
+      { section: '1. Fish identification', notes: ["Common name: Ceará Bulldog Cory; Raimundi's Aspidoras.", 'Scientific name: Aspidoras raimundi (Steindachner, 1907).', 'Synonyms/trade identity: ScotCat lists A. menezesi and A. spilotus as synonyms and notes C125/C119 as the same species.', 'Natural distribution: Parnaíba River basin, Maranhão, Brazil.', 'Genus distinction: Aspidoras differ from Corydoras in swimming habits and skull/body proportions; do not present them as identical genus members.'] },
+      { section: '2. Physical characteristics', notes: ['Adult size: FishBase 3.26 cm standard length; ScotCat reports males 3.5 cm and females 4.0 cm. Measurement bases differ.'] },
+      { section: '4. Water parameters', notes: ['Temperature — 20–23°C (FishBase and ScotCat).', 'pH — common overlap 6.0–6.5 (FishBase 5.8–6.5; ScotCat 6.0–7.0).', 'GH (general hardness): FishBase reports up to 8 dH.', 'KH and TDS: species-specific values not established.'] },
+      { section: '7. Behaviour and temperament', notes: ['Preferred group size: ScotCat recommends groups of six or more; choose small, non-aggressive companions.'] },
+      { section: '8. Tankmates and compatibility', notes: ['Suitable tankmates: small, peaceful, non-aggressive fish with matching cooler-water conditions.', 'Incompatible fish and reasons: avoid predatory or boisterous species that can injure, swallow or outcompete this small Aspidoras.'] }
+    ],
+    sources: [
+      { label: 'ScotCat — Aspidoras raimundi', url: 'https://www.scotcat.com/callichthyidae/aspidoras_raimundi.htm' },
+      { label: 'FishBase — Aspidoras raimundi', url: 'https://fishbase.se/FieldGuide/FieldGuideSummary.php?GenusName=Aspidoras&SpeciesName=raimundi&pda=1&sps=' },
+      { label: 'FishBase — Aspidoras raimundi species summary', url: 'https://www.fishbase.org/summary/SpeciesSummary.php?id=46265&lang=English' }
+    ]
+  },
   'hoplisoma-trilineatum': {
     status: 'researched-draft', reviewedOn: '2026-12-26',
     identification: 'Three-lined Cory — Hoplisoma trilineatum (Cope, 1872), formerly Corydoras trilineatus/trilineatus. Native to the central and Peruvian Amazon region; species identity is often confused with H. julii in aquarium trade.',
