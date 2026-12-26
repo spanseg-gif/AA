@@ -61,7 +61,7 @@ test('every canonical fish is constructed from the register and receives a photo
 
 test('all 733 fish receive a standard research profile and visible checklist', () => {
   const profiles = fs.readFileSync(path.join(root, 'src/data/fish-research-profiles.ts'), 'utf8');
-  assert.match(catalogue, /FISH_RESEARCH_PROFILES\[entry\.id\] \|\| createPendingFishResearchProfile\(entry\.id\)/);
+  assert.match(catalogue, /FISH_RESEARCH_PROFILES\[entry\.id\] \|\| \(entry\.subcategory === 'Corydoras & Aspidoras'[\s\S]*?createPendingFishResearchProfile\(entry\.id\)\)/);
   assert.match(catalogue, /researchChecklist: FISH_RESEARCH_CHECKLIST\.map/);
   assert.match(profiles, /export const FISH_RESEARCH_CHECKLIST = \[/);
   assert.match(profiles, /adult length and body mass/i);
@@ -106,7 +106,7 @@ test('first fish research batch is attached to canonical records with source lin
     assert.ok(entries.some(entry => entry.id === id), `Research profile ID is not in the canonical register: ${id}`);
     assert.ok(profiles.includes(`'${id}': {`) || profiles.includes(`"${id}": {`), `Missing profile data for ${id}`);
   }
-  assert.match(catalogue, /researchProfile: \{[\s\S]*?FISH_RESEARCH_PROFILES\[entry\.id\] \|\| createPendingFishResearchProfile\(entry\.id\)/);
+  assert.match(catalogue, /researchProfile: \{[\s\S]*?FISH_RESEARCH_PROFILES\[entry\.id\] \|\| \(entry\.subcategory === 'Corydoras & Aspidoras'[\s\S]*?createPendingFishResearchProfile\(entry\.id\)\)/);
   assert.match(catalogue, /researchChecklist: FISH_RESEARCH_CHECKLIST\.map/);
   assert.match(app, /RESEARCH INCOMPLETE · OPEN ITEMS SHOWN/);
   assert.match(app, /Research still to complete/);
@@ -118,4 +118,20 @@ test('all 733 canonical fish are accessible together before research continues',
   assert.match(app, /All Fish Listings[\s\S]*?Complete fish inventory across Freshwater, Marine, Brackish and water-type-pending records/);
   assert.match(app, /\{visibleFishGroupRecords\.length\} of \{FISH_CATALOGUE_RECORDS\.length\} fish listings/);
   assert.match(app, /\['All Fish Listings', \.\.\.currentCategory\.subcategories/);
+});
+
+test('Corydoradinae group findings are applied to all relevant Corydoras profiles without clearing species-specific research', () => {
+  const profiles = fs.readFileSync(path.join(root, 'src/data/fish-research-profiles.ts'), 'utf8');
+  const coryEntries = entries.filter(entry => entry.group === 'Corydoras & Aspidoras');
+  assert.equal(coryEntries.length, 23);
+  assert.match(catalogue, /entry\.subcategory === 'Corydoras & Aspidoras' && entry\.id !== 'aspidoras-raimundi' \? createCorydoradinaeResearchProfile\(entry\.id\)/);
+  assert.match(profiles, /export function createCorydoradinaeResearchProfile/);
+  assert.match(profiles, /60 litres is a practical starting recommendation[\s\S]*?not a universal biological minimum/);
+  assert.match(profiles, /Keep at least four Corydoras together; six or more of the same species is preferable/);
+  assert.match(profiles, /do not possess a labyrinth organ/);
+  assert.match(profiles, /thin-walled, highly vascularised posterior intestine/);
+  assert.match(profiles, /appliedResearchNotes/);
+  assert.match(app, /Applied group-level research/);
+  assert.match(app, /Group-level findings are shown above; checklist items remain pending/);
+  assert.ok(!catalogue.includes("entry.id !== 'aspidoras-raimundi' ? createCorydoradinaeResearchProfile('aspidoras-raimundi')"));
 });
