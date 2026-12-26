@@ -31,6 +31,19 @@ Date: 2026-12-26
 - Corydoras & Aspidoras group: **23** listings.
 - All 733 fish have a photo slot in the listing and individual entry.
 
+## Listing-first hold — 2026-12-26
+
+**Fish research is paused until the complete inventory is visibly accessible in the application.** The app is being given a dedicated **All Fish Listings** directory route that includes every canonical fish record, regardless of freshwater/marine/brackish assignment, water-type-pending status, or research status. The three water-type directories remain available as separate browsing routes.
+
+Acceptance conditions before any further fish research:
+- All **733** canonical register IDs appear in the All Fish Listings route.
+- Search can find records across all water types and pending assignments.
+- Each record opens its own individual listing.
+- The visible total reconciles to 733; no record is omitted because it lacks research.
+- Build, automated regression tests, deployment and live browser navigation are verified.
+
+Batch 001 remains historical work already entered; no Batch 002 or later fish research is to proceed until these listing conditions pass. A GitHub commit or passing source-level test alone is not proof that the live app displays all 733 listings.
+
 ## Fish research rollout — Batch 001
 
 Research is being added in batches of 20 canonical fish. The first 20 records below now have profile data connected directly to their catalogue entries and detail pages.
