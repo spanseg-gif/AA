@@ -755,7 +755,11 @@ function App() {
                                         // Only sentence starts are changed; scientific names, abbreviations and measurements retain their case.
                                         const capitaliseInitial = (prefix: string, text: string) =>
                                           /^pH(?:\b|$)/.test(text) ? prefix + text : prefix + text.charAt(0).toUpperCase() + text.slice(1);
-                                        const capitaliseEntry = (value: string) => value
+                                        const cleanProfileFact = (value: string) => value
+                                          .replace(/\b(?:Seriously Fish|FishBase|Glass & Gill)\s+(?:records?|lists?|reports?|describes?|recommends?|notes?|states?|indicates?|confirms?|distinguishes?)\s+/gi, '')
+                                          .replace(/\b(?:according to|as reported by|as described by|as noted by)\s+(?:Seriously Fish|FishBase|Glass & Gill)\b[:,]?\s*/gi, '')
+                                          .replace(/\s*\((?:according to )?(?:Seriously Fish|FishBase|Glass & Gill)\)\s*/gi, ' ');
+                                        const capitaliseEntry = (value: string) => cleanProfileFact(value)
                                           .replace(/^(\s*(?:[-*•▪◦]\s*)?["'“‘([{]*)([a-z].*)$/, (_match, prefix, text) => capitaliseInitial(prefix, text))
                                           .replace(/([.!?]\s+|\n\s*(?:[-*•▪◦]\s*)?["'“‘([{]*)([a-z].*)/g, (_match, boundary, text) => boundary + capitaliseInitial('', text));
                                         const readableParts = (value: string) => value
@@ -889,7 +893,7 @@ function App() {
                                         // Keep the summary when no detailed note exists, so useful profile information is never lost.
                                         const fields = (mappedFields[categoryNumber] || [])
                                           .filter(([, value]) => !([1, 2, 3, 4, 5, 7, 9].includes(categoryNumber) && notes.length > 0 && Boolean(value.trim())))
-                                          .flatMap(([label, value], index) => ((isCorydoradinaeProfile && categoryNumber === 6) ? [capitaliseEntry(value)] : ((isCorydoradinaeProfile || categoryNumber === 2 || categoryNumber === 3) ? readableParts(value) : [capitaliseEntry(value)])).map((part, partIndex) => ({
+                                          .flatMap(([label, value], index) => ((isCorydoradinaeProfile && categoryNumber === 6) ? [capitaliseEntry(value)] : readableParts(value)).map((part, partIndex) => ({
                                             key: 'profile-' + categoryNumber + '-' + index + '-' + partIndex,
                                             label: capitaliseEntry(label),
                                             value: capitaliseEntry(part)
@@ -925,31 +929,22 @@ function App() {
                                             {categoryNumber === 6
                                               ? feedingGroups.map(group => <div className="fish-field-entry" key={group.label}>
                                                   <strong>{group.label}</strong>
-                                                  {isCorydoradinaeProfile
-                                                    ? <ul className="fish-profile-bullets">{group.entries.map(entry => <li key={entry.key}>{entry.value}</li>)}</ul>
-                                                    : group.entries.map(entry => <p key={entry.key}>{entry.value}</p>)}
+                                                  <ul className="fish-profile-bullets">{group.entries.map(entry => <li key={entry.key}>{entry.value}</li>)}</ul>
                                                 </div>)
                                               : [2, 3, 4, 5].includes(categoryNumber)
                                                 ? structuredGroups.map(group => <div className="fish-field-entry" key={group.label}>
                                                     <strong>{group.label}</strong>
-                                                    {categoryNumber === 4 || isCorydoradinaeProfile
-                                                      ? <ul className={categoryNumber === 4 ? "fish-parameter-values" : "fish-profile-bullets"}>{group.entries.map(entry => <li key={entry.key}>{entry.value}</li>)}</ul>
-                                                      : group.entries.map(entry => <p key={entry.key}>{entry.value}</p>)}
+                                                    <ul className={categoryNumber === 4 ? "fish-parameter-values" : "fish-profile-bullets"}>{group.entries.map(entry => <li key={entry.key}>{entry.value}</li>)}</ul>
                                                   </div>)
                                                 : <>
                                                     {fields.map(field => <div className="fish-field-entry" key={field.key}>
                                                       <strong>{field.label}</strong>
-                                                      {isCorydoradinaeProfile && categoryNumber === 6 ? <ul className="fish-profile-bullets">{readableParts(field.value).map((part, partIndex) => <li key={field.key + '-' + partIndex}>{part}</li>)}</ul> : isCorydoradinaeProfile ? <ul className="fish-profile-bullets"><li>{field.value}</li></ul> : <p>{field.value}</p>}
+                                                      <ul className="fish-profile-bullets">{readableParts(field.value).map((part, partIndex) => <li key={field.key + '-' + partIndex}>{part}</li>)}</ul>
                                                     </div>)}
-                                                    {isCorydoradinaeProfile
-                                                      ? groupEntries(noteEntries).map(group => <div className="fish-field-entry" key={group.label || group.entries[0]?.key}>
+                                                    groupEntries(noteEntries).map(group => <div className="fish-field-entry" key={group.label || group.entries[0]?.key}>
                                                           {group.label && <strong>{group.label}</strong>}
                                                           <ul className="fish-profile-bullets">{group.entries.map(entry => <li key={entry.key}>{entry.value}</li>)}</ul>
                                                         </div>)
-                                                      : noteEntries.map(entry => <div className="fish-field-entry" key={entry.key}>
-                                                          {entry.label && noteEntries.findIndex(item => item.label === entry.label) === noteEntries.indexOf(entry) && <strong>{entry.label}</strong>}
-                                                          <p>{entry.value}</p>
-                                                        </div>)}
                                                   </>}
                                           </div>}
                                           {categoryNumber === 4 && isCorydoradinaeProfile && <p className="fish-parameter-glossary">Terms explained: GH means general hardness; KH means carbonate hardness; TDS means total dissolved solids. dGH and dH are degrees of water hardness.</p>}
