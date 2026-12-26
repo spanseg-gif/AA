@@ -279,10 +279,11 @@ test("Adolfo's Cory size and aquarium footprint guidance is concise and not dupl
   assert.ok(start >= 0 && end > start, "Adolfo's Cory research profile must remain present");
   const adolfo = data.slice(start, end);
   assert.ok(adolfo.includes("Adult length: about 5.5–6 cm."), "Adult length must use one practical consensus range");
-  assert.ok(adolfo.includes("60 mm maximum standard length") && adolfo.includes("5.7 cm standard length for male/unsexed specimens"), "Measurement differences must be retained as context");
-  assert.ok(adolfo.includes("Sex differences: mature females are usually broader and rounder than males"), "Sex differences must be stated separately");
-  assert.ok(adolfo.includes("No reliable species-specific minimum aquarium dimensions or litre volume have been established."), "No unsupported aquarium minimum may be invented");
-  assert.ok(adolfo.includes("Provide a suitably long, open bottom area for the same-species group"), "Footprint guidance must focus on usable bottom area");
+  assert.ok(!/males?[^.]{0,80}\\d+(?:\\.\\d+)?\\s*cm|females?[^.]{0,80}\\d+(?:\\.\\d+)?\\s*cm/i.test(adolfo), "Do not publish unsupported sex-specific adult sizes");
+  assert.ok(adolfo.includes("Sex differences: mature females may appear broader and rounder") && adolfo.includes("not evidence of a different adult size"), "Body-shape differences must be separate from size claims");
+  assert.ok(adolfo.includes("no reliable species-specific minimum aquarium footprint has been established"), "Do not invent a species-specific aquarium minimum");
+  assert.ok(adolfo.includes("provide a suitable open bottom area for a same-species group"), "Footprint guidance must focus on usable bottom area");
+  assert.ok(!data.includes("A retailer’s generic 60 L+ listing is not a universal minimum"), "Do not leave a generic litre figure in inherited Corydoras guidance");
   assert.ok(!/3\. Aquarium size and environment', notes: \[[^\]]*adultSizeAndFootprint/.test(adolfo), "Aquarium category must not repeat the adult-size summary");
   assert.ok(app.includes("3: isCorydoradinaeProfile ? [] : [['Aquarium size and usable footprint', profile.adultSizeAndFootprint]]"), "Corydoradinae profiles must use their dedicated aquarium-footprint notes rather than repeating adult size");
 });
