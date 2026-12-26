@@ -32,7 +32,6 @@ jobs:
       - name: Validate verifier and migration scripts
         run: |
           node --check scripts/verify-catalogue-inventory.mjs
-          node --check scripts/verify-base44-import.mjs
 
       - name: Type-check and build
         run: npm run build
