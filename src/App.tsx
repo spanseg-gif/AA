@@ -686,7 +686,7 @@ function App() {
                             <div><h3>{activeDirectoryGroup}</h3><p>Every fish assigned to this group and water type is listed here. Research remains paused until the full water-type directory is reconciled.</p></div>
                             <span>{visibleFishGroupRecords.length} fish listings</span>
                           </div>
-                          <div className="fish-preview-grid">
+                          <div className={`fish-preview-grid ${selectedOrganism?.kind === "catalogue" ? "fish-preview-grid-detail" : ""}`}>
                             {displayedFishGroupRecords.map(record => selectedOrganism?.kind === 'catalogue' ? (
                               <article className="candidate-research-card organism-directory-card fish-research-profile" key={record.id}>
                                 <button type="button" className="back-button" onClick={() => setSelectedOrganism(null)}><ArrowLeft size={15}/> Back to {activeDirectoryGroup}</button>
@@ -697,26 +697,45 @@ function App() {
                                   <>
                                     <span className="candidate-status">{record.researchProfile.status === 'researched-draft' ? 'RESEARCHED DRAFT · REVIEW STILL OPEN' : 'RESEARCH INCOMPLETE · OPEN ITEMS SHOWN'}</span>
                                     <p>{record.researchProfile.identification}</p>
-                                    <section className="organism-requirements"><h4>Tank fit and water requirements</h4><div className="organism-requirement-list">
-                                      {[
-                                        ['Adult size and tank footprint',record.researchProfile.adultSizeAndFootprint],
-                                        ['Natural range and habitat',record.researchProfile.originAndHabitat],
-                                        ['Water chemistry and stability',record.researchProfile.waterAndStability],
-                                        ['Flow, oxygen, substrate and aquascape',record.researchProfile.flowOxygenSubstrate]
-                                      ].map(([label,value])=><div className="organism-requirement-row" key={label}><strong>{label}</strong><span>{value}</span></div>)}
-                                    </div></section>
-                                    <section className="organism-requirements"><h4>Behaviour, care and breeding</h4><div className="organism-requirement-list">
-                                      {[
-                                        ['Social structure and behaviour',record.researchProfile.socialBehaviour],
-                                        ['Diet, health and medication',record.researchProfile.dietAndHealth],
-                                        ['Lifespan, growth and sourcing',record.researchProfile.lifespanGrowthSourcing],
-                                        ['Breeding and reproduction',record.researchProfile.breeding],
-                                        ['Community suitability — '+record.researchProfile.communitySuitability.verdict,record.researchProfile.communitySuitability.reason],
-                                        ['South African legal and collection status',record.researchProfile.southAfricaLegal]
-                                      ].map(([label,value])=><div className="organism-requirement-row" key={label}><strong>{label}</strong><span>{value}</span></div>)}
-                                    </div></section>
-                                    <section className="organism-requirements fish-research-checklist"><h4>Research still to complete — grouped by category</h4><p>Open a category to see its outstanding research fields. Related questions stay together, making it easier to find what you are looking for.</p>{(record.researchProfile.researchChecklist || []).map(section => { const outstanding = section.items.filter(item => record.researchProfile!.unresolved.includes(item)); return <details className="fish-research-category" key={section.section}><summary><strong>{section.section}</strong><span>{outstanding.length} outstanding</span></summary>{outstanding.length ? <ul>{outstanding.map(item => <li key={item}>{item}</li>)}</ul> : <p>All checklist fields in this category have been addressed in the research record.</p>}</details>; })}</section>
-                                    <section className="organism-requirements fish-research-checklist"><h4>Complete 12-category research template</h4><p>This same template appears on every fish. Research values remain blank until species-specific evidence is established. A field may be hidden only after thorough investigation finds no reliable information.</p>{(record.researchProfile.researchChecklist || []).map(section => <details className="fish-research-category" key={section.section}><summary>{section.section}</summary><ul>{section.items.map(item => <li key={item}><span className="research-pending-label">Research field:</span> {item}</li>)}</ul></details>)}</section>
+                                    <section className="organism-requirements fish-research-checklist">
+                                      <h4>Species research — one 12-category profile</h4>
+                                      <p>Each category contains the relevant researched information and its research fields. Unverified details remain clearly identified rather than being presented as facts.</p>
+                                      {(record.researchProfile.researchChecklist || []).map(section => {
+                                        const categoryNumber = Number((section.section.match(/^\d+/) || ['0'])[0]);
+                                        const profile = record.researchProfile!;
+                                        const mappedFields: Record<number, [string, string][]> = {
+                                          1: [['Identification and classification', profile.identification]],
+                                          2: [['Adult size and physical characteristics', profile.adultSizeAndFootprint], ['Growth and lifespan', profile.lifespanGrowthSourcing]],
+                                          3: [['Aquarium footprint and adult space needs', profile.adultSizeAndFootprint], ['Natural range and habitat', profile.originAndHabitat]],
+                                          4: [['Water chemistry and stability', profile.waterAndStability]],
+                                          5: [['Flow, oxygen, substrate and aquascape', profile.flowOxygenSubstrate]],
+                                          6: [['Diet and nutrition', profile.dietAndHealth]],
+                                          7: [['Social structure and behaviour', profile.socialBehaviour]],
+                                          8: [['Community suitability — ' + profile.communitySuitability.verdict, profile.communitySuitability.reason]],
+                                          9: [['Breeding and reproduction', profile.breeding]],
+                                          10: [['Health and medication considerations', profile.dietAndHealth]],
+                                          11: [['Sourcing and lifespan considerations', profile.lifespanGrowthSourcing], ['South African legal and collection status', profile.southAfricaLegal]],
+                                          12: [['Overall care assessment', profile.communitySuitability.reason]]
+                                        };
+                                        const notes = (profile.appliedResearchNotes || []).filter(note => {
+                                          const label = note.section.toLowerCase();
+                                          return (categoryNumber === 3 && (label.includes('adult size') || label.includes('respiration') || label.includes('oxygen'))) ||
+                                            (categoryNumber === 5 && (label.includes('substrate') || label.includes('respiration') || label.includes('oxygen'))) ||
+                                            (categoryNumber === 7 && label.includes('social')) ||
+                                            (categoryNumber === 9 && (label.includes('breeding') || label.includes('reproduction'))) ||
+                                            (categoryNumber === 8 && (label.includes('compatib') || label.includes('tankmate'))) ||
+                                            (categoryNumber === 10 && (label.includes('health') || label.includes('disease')));
+                                        });
+                                        const fields = (mappedFields[categoryNumber] || []).filter(([, value]) => Boolean(value && value.trim()));
+                                        return <details className="fish-research-category" key={section.section}>
+                                          <summary>{section.section}</summary>
+                                          {fields.length > 0 && <div className="organism-requirement-list">{fields.map(([label, value]) => <div className="organism-requirement-row" key={label}><strong>{label}</strong><span>{value}</span></div>)}</div>}
+                                          {notes.map(note => <div className="fish-applied-research-note" key={note.section}><strong>{note.section}</strong><ul>{note.notes.map((item, index) => <li key={index}>{item}</li>)}</ul></div>)}
+                                          <p className="fish-template-fields-heading">Research fields in this category</p>
+                                          <ul>{section.items.map(item => <li key={item}>{item}</li>)}</ul>
+                                        </details>;
+                                      })}
+                                    </section>
                                     <section className="organism-requirements"><small className="research-reference-line"><strong>Ref:</strong> {record.researchProfile.sources.map((source, index) => <span key={source.url}>{index > 0 ? " · " : ""}<a href={source.url} target="_blank" rel="noreferrer">{source.label}</a></span>)}</small><small>Reviewed {record.researchProfile.reviewedOn}. This is a research draft, not a stocking approval. Unverified details are stated as unknown.</small></section>
                                   </>
                                 ) : <p>Species-specific research has not yet been added. No care or compatibility recommendation is implied.</p>}
