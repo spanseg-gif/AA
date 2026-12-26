@@ -44,7 +44,7 @@ export type FishDetailedProfile = {
   southAfricaStatus: string; researchStatus: string;
 };
 
-const FISH_PREVIEW_RECORDS_SOURCE: Pick<FishPreviewRecord, 'id' | 'commonName' | 'scientificName' | 'imageUrl' | 'imageSourceUrl' | 'imageCredit' | 'imageLicense' | 'imageNote' | 'imageStatus' | 'group' | 'subcategory' | 'evidenceLevel' | 'status'>[] = {
+const FISH_PREVIEW_RECORDS_SOURCE: Pick<FishPreviewRecord, 'id' | 'commonName' | 'scientificName' | 'imageUrl' | 'imageSourceUrl' | 'imageCredit' | 'imageLicense' | 'imageNote' | 'imageStatus' | 'group' | 'subcategory' | 'evidenceLevel' | 'status'>[] = [
   id: 'poecilia-reticulata',
   commonName: 'Guppy',
   scientificName: 'Poecilia reticulata',
@@ -68,7 +68,7 @@ const FISH_PREVIEW_RECORDS_SOURCE: Pick<FishPreviewRecord, 'id' | 'commonName' |
   imageLicense: 'CC BY 3.0',
   group: 'Tetras',
   subcategory: 'Tetras',
-  evidenceLevel: 'Moderate',
+
   status: 'Research preview — not yet published'
 },
 {
@@ -81,7 +81,7 @@ const FISH_PREVIEW_RECORDS_SOURCE: Pick<FishPreviewRecord, 'id' | 'commonName' |
   imageLicense: 'CC BY-SA 3.0',
   group: 'Bettas',
   subcategory: 'Bettas',
-  evidenceLevel: 'Moderate',
+
   status: 'Research preview — not yet published'
 },
 {
@@ -92,10 +92,10 @@ const FISH_PREVIEW_RECORDS_SOURCE: Pick<FishPreviewRecord, 'id' | 'commonName' |
   imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Two_Xiphophorus_maculatus_in_aquarium.jpg',
   imageCredit: 'Carlosar',
   imageLicense: 'CC BY-SA 3.0',
-  imageNote: 'Shows two aquarium platies; commercial colour varieties can look quite different.',
+
   group: 'Livebearers',
   subcategory: 'Livebearers',
-  evidenceLevel: 'Moderate',
+
   status: 'Research preview — not yet published'
 },
 {
@@ -106,10 +106,10 @@ const FISH_PREVIEW_RECORDS_SOURCE: Pick<FishPreviewRecord, 'id' | 'commonName' |
   imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Zebrafisch.jpg',
   imageCredit: 'Azul',
   imageLicense: 'Copyrighted free use (Commons file page)',
-  imageNote: 'Long-finned/fantail breeding form, not the standard short-fin form. Use as a species reference, not a morph standard.',
+
   group: 'Danios',
   subcategory: 'Danios',
-  evidenceLevel: 'Moderate',
+
   status: 'Research preview — not yet published'
 },
 {
@@ -123,7 +123,7 @@ const FISH_PREVIEW_RECORDS_SOURCE: Pick<FishPreviewRecord, 'id' | 'commonName' |
   imageStatus: 'cleared',
   group: 'Catfish',
   subcategory: 'Corydoras & Aspidoras',
-  evidenceLevel: 'Moderate',
+
   status: 'Research preview — not yet published'
 },
 {
@@ -134,10 +134,10 @@ const FISH_PREVIEW_RECORDS_SOURCE: Pick<FishPreviewRecord, 'id' | 'commonName' |
   imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Puntius_titteya.JPG',
   imageCredit: 'Jakub Friedl',
   imageLicense: 'CC BY-SA 3.0',
-  imageNote: 'Female cherry barb; males are typically more intensely red.',
+
   group: 'Barbs',
   subcategory: 'Barbs',
-  evidenceLevel: 'Moderate',
+
   status: 'Research preview — not yet published'
 }
 ];
