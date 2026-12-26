@@ -100,12 +100,19 @@ function FishPhotoSlot({ record, compact = false }: { record: CanonicalCatalogue
   const [failed, setFailed] = useState(false);
   const hasAttribution = Boolean(record.imageUrl && record.imageSourceUrl && record.imageCredit && record.imageLicense);
   const cleared = record.imageStatus === 'cleared' && hasAttribution;
+  const licenceRecorded = /^(CC0 1\\.0|CC BY(?:-SA)?(?: \\d+(?:\\.\\d+)?)?|Creative Commons Attribution|Public domain(?:\\s|$))/i.test(record.imageLicense || '')
+    && !/not established|not yet|pending|to confirm|permission/i.test(record.imageLicense || '');
+  const reviewCandidate = record.imageStatus === 'needs_review' && hasAttribution && licenceRecorded;
+  const showImage = cleared || reviewCandidate;
   const Wrapper = compact ? 'span' : 'div';
   return (
-    <Wrapper className={compact ? 'fish-photo-slot fish-photo-slot-compact' : 'fish-photo-slot'} aria-label={'Photo area for ' + record.commonName + ' (' + (record.scientificName || 'scientific name pending') + ')'}>
-      {cleared && !failed
-        ? <img src={record.imageUrl} alt={record.commonName + ' (' + (record.scientificName || '') + ')'} loading="lazy" onError={() => setFailed(true)} />
-        : <span>Photo coming soon</span>}
+    <Wrapper className={compact ? 'fish-photo-slot fish-photo-slot-compact' : 'fish-photo-slot'} aria-label={'Photo area for ' + record.commonName + ' (' + (record.scientificName || 'scientific name pending') + ')' + (reviewCandidate ? ' — image candidate pending final visual identity review' : '')}>
+      {showImage && !failed
+        ? <>
+            <img src={record.imageUrl} alt={record.commonName + ' (' + (record.scientificName || '') + ')' + (reviewCandidate ? ' — image candidate pending final visual identity review' : '')} loading="lazy" onError={() => setFailed(true)} />
+            {reviewCandidate && !compact && <small className="fish-photo-review-note">Image candidate · final visual identity check pending</small>}
+          </>
+        : <span>{failed ? 'Image unavailable' : 'Photo coming soon'}</span>}
     </Wrapper>
   );
 }
