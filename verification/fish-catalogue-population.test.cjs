@@ -125,6 +125,12 @@ test('first fish research batch is attached to canonical records with source lin
   assert.match(app, /Species research — one 12-category profile/);
 });
 
+test('mobile navigation menu can scroll to every navigation item', () => {
+  assert.match(css, /\.sidebar\{[^}]*overflow-y:auto/);
+  assert.match(css, /overscroll-behavior:contain/);
+  assert.match(css, /-webkit-overflow-scrolling:touch/);
+});
+
 test('freshwater fish groups do not show a confusing cross-water All Fish Listings option', () => {
   assert.doesNotMatch(app, /'All Fish Listings'/);
   assert.match(app, /record\.subcategory === activeDirectoryGroup &&\s*isCatalogueRecordVisibleInWaterType\(record, currentWaterType\)/);
