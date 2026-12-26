@@ -800,14 +800,14 @@ function App() {
                                         };
                                         const expandWaterParameterItem = (rawLabel: string, rawValue: string) => {
                                           if (categoryNumber !== 4) return [{ label: rawLabel, value: rawValue }];
-                                          const combined = (rawLabel ? rawLabel + ': ' : '') + rawValue;
-                                          const pattern = /(?:^|[;.]\\s*)(Temperature|Temp\\.?|pH|GH|KH|TDS|Ammonia(?: and nitrite)?|Nitrite|Nitrate|Salinity|Water stability)\\s*(?:\\([^)]*\\))?\\s*(?:—\\s*[^:.;]{0,90})?:?\\s*/gi;
+                                          const combined = (/^(common-ground care guidance|water parameters and stability)$/i.test(rawLabel) ? rawValue : (rawLabel ? rawLabel + ': ' : '') + rawValue);
+                                          const pattern = /(?:^|[;.]\s*)(Temperature|Temp\\.?|pH|GH|KH|TDS|Ammonia(?: and nitrite)?|Nitrite|Nitrate|Salinity|Water stability)\s*(?:\\([^)]*\\))?\s*(?:—\s*[^:.;]{0,90})?:?\s*/gi;
                                           const matches = [...combined.matchAll(pattern)];
                                           if (!matches.length) return [{ label: waterParameterLabel(rawLabel), value: rawValue }];
                                           return matches.map((match, index) => {
                                             const start = (match.index || 0) + match[0].length;
                                             const end = index + 1 < matches.length ? (matches[index + 1].index || combined.length) : combined.length;
-                                            const value = combined.slice(start, end).replace(/^[\\s:;,.—-]+|[\\s;,.]+$/g, '').trim();
+                                            const value = combined.slice(start, end).replace(/^[\s:;,.—-]+|[\s;,.]+$/g, '').trim();
                                             return { label: waterParameterLabel(match[1]), value };
                                           }).filter(item => item.value);
                                         };
@@ -879,7 +879,9 @@ function App() {
                                               : [2, 3, 4, 5].includes(categoryNumber)
                                                 ? structuredGroups.map(group => <div className="fish-field-entry" key={group.label}>
                                                     <strong>{group.label}</strong>
-                                                    {group.entries.map(entry => <p key={entry.key}>{entry.value}</p>)}
+                                                    {categoryNumber === 4
+                                                      ? <ul className="fish-parameter-values">{group.entries.map(entry => <li key={entry.key}>{entry.value}</li>)}</ul>
+                                                      : group.entries.map(entry => <p key={entry.key}>{entry.value}</p>)}
                                                   </div>)
                                                 : <>
                                                     {fields.map(field => <div className="fish-field-entry" key={field.key}>
