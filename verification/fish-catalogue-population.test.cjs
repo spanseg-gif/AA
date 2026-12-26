@@ -140,6 +140,8 @@ test('Corydoradinae group findings are applied to all relevant Corydoras profile
   assert.match(profiles, /appliedResearchNotes/);
   assert.match(app, /Applied group-level research/);
   assert.match(app, /Applied group-level research —/);
+  assert.match(app, /currentCategory\.id === 'shrimp' \|\| currentCategory\.id === 'crustaceans'/);
+  assert.match(app, /: currentCategory\.id === 'fish' \?/);
   assert.match(app, /This complete template appears on every fish\. Research values remain blank until species-specific evidence is established/);
   assert.ok(!catalogue.includes("entry.id !== 'aspidoras-raimundi' ? createCorydoradinaeResearchProfile('aspidoras-raimundi')"));
 });
