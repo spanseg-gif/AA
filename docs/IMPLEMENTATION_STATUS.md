@@ -4,6 +4,18 @@
 **Branch:** `main`  
 **Scope:** GitHub `main` only. Base44 is historical and is not an active development, synchronisation, or verification target.
 
+
+
+## 26 December 2026 — Fish catalogue care-display consistency
+- [x] Extended the structured care-requirements display to fish records across the catalogue, not only Corydoras/Aspidoras and Plecos/suckermouth catfish.
+- [x] Scope check: 626 `category: 'Fish'` entries are present in `src/data/catalogue-research.ts` at this checkpoint.
+- [x] Where existing species profiles contain the values, the display separates aquarium footprint, aquarium setup, water parameters, temperature, substrate/layout, filtration/flow, feeding, compatibility, community suitability, common problems and breeding information.
+- [x] Extracted footprint, temperature, pH and hardness values are only displayed when explicitly present in the existing profile text; missing information remains marked as not yet verified.
+- [x] Preserved the existing Corydoras/Aspidoras and Plecos/suckermouth catfish handling, including the FishBase environmental-reference exclusion for Pleco supporting-note extraction.
+- [ ] Species-by-species research completeness is not implied: this is a shared display/field-separation improvement, not a claim that all 626 fish records now have verified care data.
+- [ ] Build, Actions deployment, live deployment metadata and rendered catalogue view must still be verified for the new commit.
+- Source commit: `87a97ff9b453d62b1aa77831bfe76ea4f6f795d3`.
+
 ## Implemented in the repository
 
 ### Product/navigation foundation
