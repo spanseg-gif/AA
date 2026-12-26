@@ -173,6 +173,7 @@ test('28 approved Corydoradinae additions are present as research candidates wit
 test('expanded fish profiles render readable one-answer-per-entry blocks without clipping', () => {
   assert.match(app, /Species research — one 12-category profile/);
   assert.match(app, /const readableParts = \(value: string\)/);
+  assert.ok(app.includes('.split(/(?<=[.!?])\\s+(?=[A-Z0-9])/'), 'Profile prose must split into separate readable sentences');
   assert.match(app, /notes\.flatMap\(note => note\.notes\.flatMap/);
   assert.match(app, /className="fish-field-entry"/);
   assert.match(app, /<strong>\{field\.label\}<\\/strong><p>\{field\.value\}<\\/p>/);
