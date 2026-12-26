@@ -112,13 +112,11 @@ test('first fish research batch is attached to canonical records with source lin
   assert.match(app, /Research still to complete/);
 });
 
-test('all 733 canonical fish are accessible together before research continues', () => {
-  assert.match(app, /'All Fish Listings'/);
-  assert.match(app, /activeDirectoryGroup === 'All Fish Listings'[\s\S]*?\? true/);
-  assert.match(app, /All Fish Listings[\s\S]*?Complete fish inventory across Freshwater, Marine, Brackish and water-type-pending records/);
-  assert.match(app, /\{visibleFishGroupRecords\.length\} of \{FISH_CATALOGUE_RECORDS\.length\} fish listings/);
-  assert.match(app, /\['All Fish Listings', \.\.\.currentCategory\.subcategories/);
-  assert.match(app, /item === 'All Fish Listings' \? `\\$\{FISH_CATALOGUE_RECORDS\.length\} fish listings · all water types`/);
+test('freshwater fish groups do not show a confusing cross-water All Fish Listings option', () => {
+  assert.doesNotMatch(app, /'All Fish Listings'/);
+  assert.match(app, /record\.subcategory === activeDirectoryGroup &&\s*isCatalogueRecordVisibleInWaterType\(record, currentWaterType\)/);
+  assert.match(app, /\{visibleFishGroupRecords\.length\} fish listings/);
+  assert.match(app, /const SELECTABLE_CATALOGUE_ORGANISMS = AQUARIUM_CATALOG\.filter/);
 });
 
 test('Corydoradinae group findings are applied to all relevant Corydoras profiles without clearing species-specific research', () => {
