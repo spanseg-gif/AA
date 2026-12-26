@@ -7,6 +7,7 @@ const root = process.cwd();
 const register = fs.readFileSync(path.join(root, 'docs/FISH_PROFILE_CLEARANCE_REGISTER_2026-12-26.md'), 'utf8');
 const catalogue = fs.readFileSync(path.join(root, 'src/data/aquarium-catalog.ts'), 'utf8');
 const app = fs.readFileSync(path.join(root, 'src/App.tsx'), 'utf8');
+const css = fs.readFileSync(path.join(root, 'src/styles.css'), 'utf8');
 
 const entryPattern = /^- \*\*(.+?)\*\* — \*(.+?)\* · (.+?) · (Freshwater(?:, Brackish)?(?:, Marine)?|Brackish(?:, Marine)?|Marine|Water type to confirm) · `([^`]+)`$/gm;
 const entries = [...register.matchAll(entryPattern)].map(match => ({
@@ -170,10 +171,14 @@ test('28 approved Corydoradinae additions are present as research candidates wit
   assert.match(additions, /No photograph is assigned pending that review/);
 });
 
-test('expanded fish profiles retain structured fields and list applied research notes separately', () => {
+test('expanded fish profiles render readable one-answer-per-entry blocks without clipping', () => {
   assert.match(app, /Species research — one 12-category profile/);
-  assert.match(app, /const fields = \(mappedFields\[categoryNumber\] \|\| \[\]\)/);
+  assert.match(app, /const readableParts = \(value: string\)/);
+  assert.ok(app.includes('.split(/(?<=[.!?])\\s+(?=[A-Z0-9])/'), 'Profile prose must split into separate readable sentences');
+  assert.ok(app.includes('notes.flatMap((note, noteIndex) => note.notes.flatMap'));
+  assert.match(app, /className="fish-field-entry"/);
+  assert.ok(app.includes('<strong>{field.label}</strong><p>{field.value}</p>'));
+  assert.match(css, /\.fish-field-entry p\{[^}]*line-height:1\.65[^}]*white-space:normal/);
+  assert.ok(css.includes('.fish-research-category[open]>.fish-field-list{max-height:none;overflow:visible;}'));
   assert.doesNotMatch(app, /isCorydorasProfile && notes\.length > 0/);
-  assert.match(app, /fish-applied-research-note fish-field-list/);
-  assert.match(app, /notes\.flatMap\(note => note\.notes\.map/);
 });
