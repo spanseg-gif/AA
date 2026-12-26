@@ -525,6 +525,8 @@ export { FISH_RESEARCH_PROFILES, FISH_RESEARCH_BATCH_001_IDS } from './fish-rese
 export const CATALOGUE_COUNTS = {
   speciesPreviews: registeredFishRecords.filter(record => record.kind === 'species').length,
   completedProfiles: 0,
+  researchedDraftFishProfiles: FISH_CATALOGUE_RECORDS.filter(record => record.researchProfile?.status === 'researched-draft').length,
+  incompleteFishResearchProfiles: FISH_CATALOGUE_RECORDS.filter(record => record.researchProfile?.status === 'research-incomplete').length,
   fishListings: FISH_CATALOGUE_RECORDS.length,
   fishResearchCandidates: registeredFishRecords.filter(record => record.kind === 'research-candidate').length,
   researchCandidates: registeredFishRecords.filter(record => record.kind === 'research-candidate').length + researchRecords.filter(record => record.mainCategory !== 'Fish').length,
