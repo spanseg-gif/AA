@@ -59,6 +59,8 @@ export const BASE44_SOURCE_ONLY_REVIEW_IDS = Object.keys(BASE44_SOURCE_ONLY_REVI
 export const BASE44_SOURCE_EXCLUDED_REASONS: Record<string, string> = {
   '6b229f637a3bf58651461bb5': 'Butterfly, Sanke and Showa are ornamental koi varieties of Cyprinus carpio. Koi require pond-scale long-term housing and are excluded from the aquarium-only AA organism catalogue; retain the supplier source row for provenance.',
   '6b229cb5cfdb53cbafb26204': 'Soldier croaker (Nibea soldado) is a large coastal/estuarine fish, reported to reach about 60 cm standard length. It is not an appropriate home-aquarium organism and is excluded from the aquarium-only AA catalogue; retain the supplier label and source provenance.',
+  '6b229ef6a0323e013649c589': 'Venezuela Orange Corydoras is a trade-form label associated with the Bronze Cory species complex, not a separate catalogue species. Per user instruction, retain this historical supplier row only as source provenance and do not publish a Venezuela Cory entry.',
+  '6b267c13716430330d69780f': 'The legacy display name Green corydoras conflicts with its scientific identity Hoplisoma splendens and its Emerald Cory common-name synonym. The canonical Emerald Cory (Brochis splendens) is already represented; do not publish a separate Green Cory listing.',
 };
 export const BASE44_SOURCE_EXCLUDED_IDS = Object.keys(BASE44_SOURCE_EXCLUDED_REASONS);
 
