@@ -82,3 +82,43 @@ For every supplied batch, retain original source, upload date, file identifier, 
 - Publish progressively: a species that passes the release-critical review may become visible without waiting for the entire catalogue to be complete. Clearly retain any field-level uncertainty and source disagreement. Hide only the entries that remain unresolved or fail a release-critical gate; do not hide unrelated reviewed entries.
 - Research previews are not completed profiles. Keep their preview label and do not use them as compatibility verdicts or definitive stocking recommendations until the full profile and evidence gates pass.
 - After every batch, reconcile canonical IDs and aliases against the existing catalogue, update the master register and running totals, and run the build plus directory/tank-selection checks before calling the batch visible.
+
+
+## Mandatory fish profile research standard — 26 December 2026
+
+Every fish profile, existing and new, must be researched against the following keeper-focused checklist. The purpose is to establish how the species' biology fits the actual aquarium and keeper routine, not merely provide a short generic care summary.
+
+### 1. Tank fit and environment
+- Adult size (standard and total length where relevant), body mass where useful, adult bioload/waste output; never use juvenile shop size as the planning size.
+- Minimum aquarium dimensions and footprint, swimming length, territory and usable habitat; explain why litres alone may mislead.
+- Species-specific pH, GH, KH, TDS, temperature and salinity where relevant; identify preferred range, tolerance range and sensitivity to rapid swings. Do not invent values.
+- Flow/current, oxygenation, surface agitation and known low-oxygen tolerance.
+- Substrate, aquascape, caves, wood, plants, floating cover, shelter, lighting and activity-related habitat needs.
+
+### 2. Social and behaviour profile
+- Temperament, hierarchy, territoriality, conspecific aggression, spawning aggression and fin-nipping.
+- Social system: solitary, bonded pair, harem, group, shoal or school; evidence-based minimum group size and sex ratio, with explanation of loose grouping versus coordinated schooling.
+- Tankmate compatibility by adult size, mouth/gape, predation, activity zone, feeding competition and water chemistry; explicitly assess shrimp, snails and other vulnerable invertebrates where relevant.
+- Activity cycle (diurnal, crepuscular or nocturnal), startle response and hiding needs.
+
+### 3. Care, diet and health
+- Feeding guild (herbivore, omnivore, carnivore, micropredator, filter feeder or specialist), natural diet, aquarium diet, prepared-food acceptance and live/frozen food needs.
+- Expected captive lifespan and growth rate/life stages, with source and variability.
+- Quarantine needs, common health risks, disease susceptibility and evidence-based medication sensitivities (including salt/copper or scaleless-fish cautions only when species-specific evidence supports them).
+- Wild-caught versus captive-bred considerations, provenance/acclimatisation, conservation status and current South African import, possession and invasive-species/legal context.
+
+### 4. Breeding and fry rearing
+- Reproductive mode: livebearing, egg scattering, substrate/cave spawning, bubble nesting, mouthbrooding or other verified mode.
+- Sexual maturity, reliable sexing features, maturity size/age and practical sex ratios.
+- Conditioning diet, pairing/group-spawning behaviour, courtship and aggression.
+- Spawning triggers such as seasonal temperature/rain simulation, water changes, tannins, photoperiod, flow or spawning substrate/mops.
+- Egg/young development, incubation/hatching where known, parental care, egg/fry predation and fungal risk; when to remove adults or eggs if supported.
+- First foods and timing, fry-safe filtration, grow-out space, grading/cannibalism risks and realistic capacity/rehoming considerations.
+
+### Evidence and application rules
+- Apply this standard to every canonical fish record, across freshwater, brackish and marine directories; do not restrict it to preview records or selected catfish groups.
+- Every field must contain species-specific evidence or an explicit “Not yet verified” / “Not applicable” state. A placeholder is not research completion.
+- Separate preferred conditions from survival tolerances and note source disagreement instead of averaging incompatible values.
+- Retain claim-level source, access/review date, evidence quality, regional applicability and uncertainty.
+- Keep research completeness separate from catalogue-entry counts. Do not label all fish profiles complete merely because the shared display exposes all required fields.
+- Compatibility must be contextual and explain mechanisms; a generic peaceful/aggressive label is not enough.
