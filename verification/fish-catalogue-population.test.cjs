@@ -209,5 +209,30 @@ test('expanded fish profiles render readable one-answer-per-entry blocks without
   assert.ok(app.includes('value: capitaliseEntry(part)'), 'Each sentence must be capitalised after its original field label is preserved');
   assert.match(css, /\.fish-field-entry p\{[^}]*line-height:1\.65[^}]*white-space:normal/);
   assert.ok(css.includes('.fish-research-category[open]>.fish-field-list{max-height:none;overflow:visible;}'));
-  assert.doesNotMatch(app, /isCorydorasProfile && notes\.length > 0/);
+  assert.ok(app.includes('const isCorydoradinaeProfile = /^(hoplisoma-|brochis-|gastrodermus-|osteogaster-|corydoras-|aspidoras-|scleromystax-)/.test(profile.id)'), 'Corydoradinae profiles must receive category clarity rules');
+  assert.ok(app.includes("profile.id === 'orange-laser-cory-trade'"), 'Corydoras trade-code entries must receive the same category clarity rules');
+  assert.ok(app.includes("if (/female/.test(label)) return 'Adult female size';\n                                            if (/male/.test(label)) return 'Adult male size';"), 'Female and male size labels must not be confused');
+  assert.ok(app.includes('[1, 3, 4, 5, 7, 9].includes(categoryNumber)'), 'Duplicate profile summaries must be suppressed when detailed category notes exist');
+  assert.ok(app.includes('const waterParameterLabel = (rawLabel: string)'), 'Water parameters must be grouped under consistent labels');
+  assert.ok(app.includes('const expandWaterParameterItem = (rawLabel: string, rawValue: string)'), 'Combined water notes must be split into individual parameters');
+  assert.ok(app.includes('const structuredGroups = [2, 3, 4, 5].includes(categoryNumber)'), 'Physical, aquarium, water and substrate entries must be grouped');
+  assert.ok(app.includes('className="fish-parameter-values"'), 'Water values must render as bullet lists beneath one parameter heading');
+  assert.ok(app.includes('Terms explained: GH means general hardness; KH means carbonate hardness; TDS means total dissolved solids.'), 'Water abbreviations must be explained in the app');
+  assert.ok(data.includes('50 mm standard length. A separate record lists 4.2 cm standard length'), 'Axelrod size must be stated clearly under physical characteristics');
+  assert.ok(data.includes('No minimum aquarium size or base dimensions are listed in the main species account.'), 'Axelrod aquarium size must not be inferred from body length');
+  assert.ok(data.includes("Body shape and distinguishing features: '+review.physical"), 'Physical traits must be separated from aquarium size');
+  assert.ok(data.includes('review.aquariumSize'), 'Species-specific aquarium size notes must be placed in the aquarium category');
+  assert.ok(data.includes('ScotCat — Hoplisoma axelrodi factsheet: sex-specific size and water range'), 'Axelrod sex-specific measurements must have a bottom reference');
+  assert.ok(data.includes('AquaInfo — Axelrod’s Cory aquarium care and tank length') && data.includes('Fishipedia — Axelrod’s Cory aquarium recommendations'), 'Conflicting aquarium-size references must remain available at the bottom');
+  assert.ok(data.includes('Temperature 22–25°C; pH 6.5–7.0; GH approximately 2–12 dGH'), 'Axelrod water ranges must use the supported common overlap');
+  const coryReviewMatch = data.match(/const corySpeciesReviews: CorySpeciesReview\[\] = (\[[\s\S]*?\]);\nfor \(const review of corySpeciesReviews\)/);
+  assert.ok(coryReviewMatch, 'Cory species review records must remain inspectable');
+  const coryReviews = JSON.parse(coryReviewMatch[1]);
+  assert.ok(coryReviews.every(profile => !/(Seriously Fish|FishBase|OATA|LICG)/i.test(profile.water)), 'Water-care prose must not contain unexplained source names or abbreviations');
+  assert.ok(coryReviews.every(profile => !/95–105 ppm|CW097/.test(profile.water)), 'A genus-level captive protocol must not be repeated as a species-specific water target');
+
+  assert.ok(data.includes('Water flow and current requirements:') && data.includes('Oxygenation and surface movement:'), 'Water flow and oxygenation must be separate entries');
+  assert.ok(data.includes('Landelijk InformatieCentrum Gezelschapsdieren (LICG)') && data.includes('Ornamental Aquatic Trade Association (OATA)'), 'Reference abbreviations must be expanded to full organisation names');
+  assert.doesNotMatch(data, /OATA guidance|LICG species table|\d+\s*(?:mm|cm)\s+SL/);
+
 });
