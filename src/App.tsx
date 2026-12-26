@@ -794,16 +794,34 @@ function App() {
                                             };
                                           });
                                         }));
+                                        const feedingGroups = categoryNumber === 6
+                                          ? [...fields, ...noteEntries].reduce((groups, entry) => {
+                                              let group = groups.find(item => item.label === entry.label);
+                                              if (!group) {
+                                                group = { label: entry.label, entries: [] as { key: string; value: string }[] };
+                                                groups.push(group);
+                                              }
+                                              group.entries.push({ key: entry.key, value: entry.value });
+                                              return groups;
+                                            }, [] as { label: string; entries: { key: string; value: string }[] }[])
+                                          : [];
                                         return <details className="fish-research-category" key={section.section}>
                                           <summary><span className="fish-research-category-title">{section.section}</span><span className="fish-research-category-hint">Tap to expand</span></summary>
                                           {(fields.length > 0 || noteEntries.length > 0) && <div className="fish-field-list">
-                                            {fields.map(field => <div className="fish-field-entry" key={field.key}>
-                                              <strong>{field.label}</strong><p>{field.value}</p>
-                                            </div>)}
-                                            {noteEntries.map(entry => <div className="fish-field-entry" key={entry.key}>
-                                              {entry.label && noteEntries.findIndex(item => item.label === entry.label) === noteEntries.indexOf(entry) && <strong>{entry.label}</strong>}
-                                              <p>{entry.value}</p>
-                                            </div>)}
+                                            {categoryNumber === 6
+                                              ? feedingGroups.map(group => <div className="fish-field-entry" key={group.label}>
+                                                  <strong>{group.label}</strong>
+                                                  {group.entries.map(entry => <p key={entry.key}>{entry.value}</p>)}
+                                                </div>)
+                                              : <>
+                                                  {fields.map(field => <div className="fish-field-entry" key={field.key}>
+                                                    <strong>{field.label}</strong><p>{field.value}</p>
+                                                  </div>)}
+                                                  {noteEntries.map(entry => <div className="fish-field-entry" key={entry.key}>
+                                                    {entry.label && noteEntries.findIndex(item => item.label === entry.label) === noteEntries.indexOf(entry) && <strong>{entry.label}</strong>}
+                                                    <p>{entry.value}</p>
+                                                  </div>)}
+                                                </>}
                                           </div>}
                                         </details>;
                                       })}
