@@ -473,14 +473,14 @@ export function createCorydoradinaeResearchProfile(id: string): FishResearchProf
     ...base,
     ...individual,
     reviewedOn: individual.reviewedOn || CORYDORADINAE_GROUP_RESEARCH.reviewedOn,
-    adultSizeAndFootprint: CORYDORADINAE_GROUP_RESEARCH.adultSizeAndFootprint,
-    flowOxygenSubstrate: CORYDORADINAE_GROUP_RESEARCH.flowOxygenSubstrate,
-    socialBehaviour: CORYDORADINAE_GROUP_RESEARCH.socialBehaviour,
-    communitySuitability: {
+    adultSizeAndFootprint: individual.adultSizeAndFootprint || CORYDORADINAE_GROUP_RESEARCH.adultSizeAndFootprint,
+    flowOxygenSubstrate: individual.flowOxygenSubstrate || CORYDORADINAE_GROUP_RESEARCH.flowOxygenSubstrate,
+    socialBehaviour: individual.socialBehaviour || CORYDORADINAE_GROUP_RESEARCH.socialBehaviour,
+    communitySuitability: individual.communitySuitability || {
       verdict: 'Not assessed',
       reason: 'Group-level social and respiratory guidance is available, but compatibility must be assessed for the individual species, aquarium and proposed tankmates.'
     },
-    unresolved: remaining,
+    unresolved: individual.unresolved || remaining,
     appliedResearchNotes: mergedNotes,
     sources: individual.sources || [...CORYDORADINAE_GROUP_RESEARCH.sources]
   };
