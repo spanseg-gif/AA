@@ -738,10 +738,15 @@ function App() {
                                         // Turn long research prose into short, readable entries.
                                         // Sentence splitting is deliberately presentation-only: it does not
                                         // invent values or move information to a different template category.
+                                        // Keep every displayed sentence and semicolon-separated entry professionally capitalised.
+                                        // Only sentence starts are changed; scientific names, abbreviations and measurements retain their case.
+                                        const capitaliseEntry = (value: string) => value
+                                          .replace(/^(\\s*["'“‘([{]*)([a-z])/, (_match, prefix, letter) => prefix + letter.toUpperCase())
+                                          .replace(/([.!?]\\s+)([a-z])/g, (_match, boundary, letter) => boundary + letter.toUpperCase());
                                         const readableParts = (value: string) => value
-                                          .split(/(?<=[.!?])\s+(?=[A-Z0-9])/)
-                                          .flatMap(part => part.split(/;\s+(?=[A-Z0-9])/))
-                                          .map(part => part.trim())
+                                          .split(/(?<=[.!?])\\s+(?=[A-Za-z0-9])/)
+                                          .flatMap(part => part.split(/;\\s+(?=[A-Za-z0-9])/))
+                                          .map(part => capitaliseEntry(part.trim()))
                                           .filter(Boolean);
                                         const fields = (mappedFields[categoryNumber] || [])
                                           .filter(([, value]) => Boolean(value && value.trim()))
@@ -753,8 +758,8 @@ function App() {
                                             const colon = part.indexOf(':');
                                             return {
                                               key: note.section + '-' + noteIndex + '-' + itemIndex + '-' + partIndex,
-                                              label: colon > 0 && colon < 90 ? part.slice(0, colon).trim() : '',
-                                              value: colon > 0 && colon < 90 ? part.slice(colon + 1).trim() : part
+                                              label: colon > 0 && colon < 90 ? capitaliseEntry(part.slice(0, colon).trim()) : '',
+                                              value: capitaliseEntry(colon > 0 && colon < 90 ? part.slice(colon + 1).trim() : part)
                                             };
                                           })
                                         ));
