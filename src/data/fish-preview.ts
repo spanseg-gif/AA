@@ -44,7 +44,7 @@ export type FishDetailedProfile = {
   southAfricaStatus: string; researchStatus: string;
 };
 
-export const FISH_PREVIEW_RECORDS: FishPreviewRecord[] = [
+const FISH_PREVIEW_RECORDS_SOURCE: FishPreviewRecord[] = [
   {
     id: 'poecilia-reticulata',
     imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Guppy_Poecilia_reticulata.jpg?width=900',
@@ -303,3 +303,23 @@ export const FISH_PREVIEW_RECORDS: FishPreviewRecord[] = [
     status: 'Research preview — not yet published'
   }
 ];
+
+export const FISH_PREVIEW_RECORDS: FishPreviewRecord[] = FISH_PREVIEW_RECORDS_SOURCE.map(record => ({
+  ...record,
+  diet: '', temperament: '', socialNeeds: '', difficulty: 'Not assessed',
+  temperature: '', pH: '', hardness: '', adultSize: '',
+  beginnerNote: '', feedingNote: '',
+  profile: {
+    identification: '', origin: '', habitat: '', aquariumRequirements: '',
+    suitableTankmates: '', incompatibleSpecies: '', commonProblems: '',
+    communitySuitability: { verdict: 'Conditional', reason: '' },
+    reproduction: { breedingConditions: '', eggsOrYoung: '', parentalCare: '' },
+    southAfricaStatus: '', researchStatus: '',
+  },
+  expandedResearch: {
+    lifespan: '', feedingInNature: '', feedingInAquarium: '', behaviour: '',
+    aquariumSetup: '', sexing: '', healthAndQuarantine: '',
+    conservationAndSourcing: '', evidenceNotes: '', sources: [],
+  },
+  evidenceUrl: '', evidenceLabel: '',
+}));
