@@ -753,7 +753,7 @@ function App() {
                                         </details>;
                                       })}
                                     </section>
-                                    <section className="organism-requirements"><h4>References</h4><div className="guide-sources">{record.researchProfile.sources.map(source => <a key={source.url} href={source.url} target="_blank" rel="noreferrer">{source.label} ↗</a>)}</div><small>Reviewed {record.researchProfile.reviewedOn}. This is a research draft, not a stocking approval. Unverified details are stated as unknown.</small></section>
+                                    <section className="organism-requirements"><h4>References</h4><div className="guide-sources">{record.researchProfile.sources.map(source => <a key={source.url} href={source.url} target="_blank" rel="noreferrer">{source.label} ↗</a>)}</div><small>Reviewed {record.researchProfile.reviewedOn}. This is a research draft, not a stocking approval. Details without reliable supporting information are omitted rather than shown as placeholders.</small></section>
                                   </>
                                 ) : <p>Species-specific research has not yet been added. No care or compatibility recommendation is implied.</p>}
                               </article>
