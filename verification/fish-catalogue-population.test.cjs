@@ -17,15 +17,15 @@ const entries = [...register.matchAll(entryPattern)].map(match => ({
   id: match[5],
 }));
 
-test('fish register contains 735 unique canonical listings', () => {
-  assert.equal(entries.length, 735);
-  assert.equal(new Set(entries.map(entry => entry.id)).size, 735);
-  assert.equal(new Set(entries.map(entry => entry.name)).size, 735);
+test('fish register contains 733 unique canonical listings', () => {
+  assert.equal(entries.length, 733);
+  assert.equal(new Set(entries.map(entry => entry.id)).size, 733);
+  assert.equal(new Set(entries.map(entry => entry.name)).size, 733);
 });
 
 test('water-type assignments and pending identities remain explicit', () => {
   assert.equal(entries.filter(entry => entry.water === 'Water type to confirm').length, 54);
-  assert.equal(entries.filter(entry => entry.water.split(', ').includes('Freshwater')).length, 677);
+  assert.equal(entries.filter(entry => entry.water.split(', ').includes('Freshwater')).length, 675);
   assert.equal(entries.filter(entry => entry.water.split(', ').includes('Brackish')).length, 16);
   assert.equal(entries.filter(entry => entry.water.split(', ').includes('Marine')).length, 7);
   assert.match(catalogue, /waterTypeAssignmentPending: entry\.waterTypes\.length === 0/);
@@ -41,9 +41,10 @@ test('confirmed duplicate allocations remain searchable aliases on canonical rec
     "'pleco-l290': ['Mega Cupu Pleco (L291)', 'L291']",
     "'pleco-l037': ['Hypostomus Honeycomb Pleco (L161)', 'L161', 'L037', 'L37']",
     "'pleco-l187b': ['Formosa Rubbernose Pleco (L444)', 'L444', 'L187B']",
+    "'pleco-l455': ['Sacramento Rubbernose Pleco (L456)', 'Sacramento Rubbernose Pleco (L457)', 'L456', 'L457', 'L455', 'Chaetostoma sp. Tiger', 'Chaetostoma sp. Pisqui', 'Chaetostoma sp. Tingo Red']", 
   ];
   for (const alias of requiredAliases) assert.ok(catalogue.includes(alias), `Missing alias mapping: ${alias}`);
-  for (const removedId of ['pleco-l172', 'pleco-l370', 'pleco-l485', 'pleco-l233', 'pleco-l291', 'pleco-l161', 'pleco-l444']) {
+  for (const removedId of ['pleco-l172', 'pleco-l370', 'pleco-l485', 'pleco-l233', 'pleco-l291', 'pleco-l161', 'pleco-l444', 'pleco-l456', 'pleco-l457']) {
     assert.ok(!entries.some(entry => entry.id === removedId), `Duplicate ID still listed: ${removedId}`);
   }
   assert.match(app, /\[record\.commonName, record\.scientificName \|\| '', \.\.\.record\.aliases\]/);
