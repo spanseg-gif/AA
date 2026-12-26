@@ -862,7 +862,7 @@ function App() {
                                         // Keep the summary when no detailed note exists, so useful profile information is never lost.
                                         const fields = (mappedFields[categoryNumber] || [])
                                           .filter(([, value]) => !([1, 3, 4, 5, 7, 9].includes(categoryNumber) && notes.length > 0 && Boolean(value.trim())))
-                                          .map(([, value], index) => ({ key: 'profile-' + categoryNumber + '-' + index, label, value: capitaliseEntry(value) }))
+                                          .map(([label, value], index) => ({ key: 'profile-' + categoryNumber + '-' + index, label: capitaliseEntry(label), value: capitaliseEntry(value) }))
                                           .filter(field => Boolean(field.value.trim()));
                                         const groupEntries = (entries: { key: string; label: string; value: string }[]) =>
                                           deduplicateEntries(entries).reduce((groups, entry) => {
