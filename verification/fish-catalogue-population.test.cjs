@@ -137,6 +137,7 @@ test('Corydoras adult size is shown once and never repeated in physical-characte
   assert.match(app, /\[1, 2, 3, 4, 5, 7, 9\]\.includes\(categoryNumber\) && notes\.length > 0/);
   assert.ok(data.includes("...(review.physical ? ['Body shape and distinguishing features: '+review.physical] : [])"));
   assert.ok(!data.includes("Adult size and measurement: '+review.size"), 'The adult-size summary must not be copied into physical-characteristic notes');
+  assert.ok(app.includes('!(isCorydoradinaeProfile && categoryNumber === 2)'), 'Corydoras adult-size summaries must remain visible once alongside non-size physical facts');
   assert.ok(data.includes("adultSizeAndFootprint: ''"), 'Unresearched Corydoradinae profiles must not inherit a generic size/volume statement');
 });
 
@@ -288,6 +289,9 @@ test('expanded fish profiles render readable one-answer-per-entry blocks without
   const coryReviews = JSON.parse(coryReviewMatch[1]);
   assert.ok(coryReviews.every(profile => !/(Seriously Fish|FishBase|OATA|LICG)/i.test(profile.water)), 'Water-care prose must not contain unexplained source names or abbreviations');
   assert.ok(coryReviews.every(profile => !/95–105 ppm|CW097/.test(profile.water)), 'A genus-level captive protocol must not be repeated as a species-specific water target');
+  assert.equal(coryReviews.find(profile => profile.id === 'scleromystax-barbatus').size, 'Approximately 9.0–10.0 cm standard length.', 'The 90–100 mm and 9.8 cm Bearded Cory records must appear as one range');
+  assert.ok(coryReviews.every(profile => !/(?:\\d+\\s*mm[^.]{0,100}\\d+(?:\\.\\d+)?\\s*cm|\\d+(?:\\.\\d+)?\\s*cm[^.]{0,100}\\d+\\s*mm|equals \\d+(?:\\.\\d+)? cm)/i.test(profile.size)), 'Equivalent millimetre and centimetre size records must not be repeated in the same profile');
+  assert.ok(!coryReviews.some(profile => /Adult size — (?:male|female)/i.test(profile.size)), 'Sex-specific sizes must not be shown in the adult-size summary');
 
   assert.ok(data.includes('Water flow and current requirements:') && data.includes('Oxygenation and surface movement:'), 'Water flow and oxygenation must be separate entries');
   assert.ok(data.includes('Landelijk InformatieCentrum Gezelschapsdieren (LICG)') && data.includes('Ornamental Aquatic Trade Association (OATA)'), 'Reference abbreviations must be expanded to full organisation names');
