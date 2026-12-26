@@ -697,7 +697,7 @@ function App() {
                                   <>
                                     <span className="candidate-status">{record.researchProfile.status === 'researched-draft' ? 'RESEARCHED DRAFT · REVIEW STILL OPEN' : 'RESEARCH INCOMPLETE · OPEN ITEMS SHOWN'}</span>
                                     <section className="organism-requirements fish-research-checklist">
-                                      <h4>Species research — 12-category profile</h4>
+                                      <h4>Species research — one 12-category profile</h4>
                                       {(record.researchProfile.researchChecklist || []).map(section => {
                                         const categoryNumber = Number((section.section.match(/^\d+/) || ['0'])[0]);
                                         const profile = record.researchProfile!;
@@ -728,7 +728,13 @@ function App() {
                                             (categoryNumber === 8 && (label.includes('compatib') || label.includes('tankmate'))) ||
                                             (categoryNumber === 10 && (label.includes('health') || label.includes('disease')));
                                         });
-                                        const fields = (mappedFields[categoryNumber] || []).filter(([, value]) => Boolean(value && value.trim()));
+                                        const isCorydorasProfile = record.subcategory === 'Corydoras & Aspidoras' && !record.scientificName?.startsWith('Aspidoras');
+                                        // Corydoras research notes already contain the approved field-labelled
+                                        // entries. Do not print the broad profile summary a second time
+                                        // beside those same facts; retain it only where that category has
+                                        // no applied field entries.
+                                        const fields = (isCorydorasProfile && notes.length > 0 ? [] : (mappedFields[categoryNumber] || []))
+                                          .filter(([, value]) => Boolean(value && value.trim()));
                                         return <details className="fish-research-category" key={section.section}>
                                           <summary><span className="fish-research-category-title">{section.section}</span><span className="fish-research-category-hint">Tap to expand</span></summary>
                                           {(fields.length > 0 || notes.length > 0) && <div className="fish-applied-research-note fish-field-list">
