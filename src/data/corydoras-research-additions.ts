@@ -209,7 +209,7 @@ export const CORYDORAS_RESEARCH_ADDITIONS: CatalogueResearchCandidate[] = [
     subcategory: 'Corydoras & Aspidoras',
     waterTypes: ['Freshwater'],
     aliases: ['Orange Stripe Corydoras', 'Corydoras sp. CW023', 'CW023'],
-    summary: 'Orange Stripe Cory (CW023), an undescribed Osteogaster from Peru. It is a distinct numbered trade/research form and must not be confused with Gold Laser Cory (CW010) or the South African Orange Venezuela trade label.',
+    summary: 'Orange Stripe Cory (CW023), an undescribed Osteogaster from Peru. It is a distinct numbered trade/research form and must not be confused with Gold Laser Cory (CW010) or other unverified orange Cory trade labels.',
     caution: 'CW023 is not a formally described species. Specialist sources disagree on its relationship to other Osteogaster forms; retain CW023 as the identifier and do not assign a species binomial.',
     sourceUrl: 'https://www.scotcat.com/callichthyidae/osteogaster_sp_cw023.htm',
     references: ['https://www.scotcat.com/callichthyidae/osteogaster_sp_cw023.htm', 'https://catfishstudygroup.org/pdf/journal/2017_2.pdf#page=24', 'https://www.fishkeeper.co.uk/fish/freshwater/catfish/orange-cory'],
@@ -235,7 +235,7 @@ export const CORYDORAS_RESEARCH_ADDITIONS: CatalogueResearchCandidate[] = [
       aquariumRequirements: 'ScotCat reports 22–26 °C and pH 6.0–7.2, with adult sizes around 5.5 cm for males and 6 cm for females. Use fine sand, clean well-oxygenated water and adequate floor space for a group. A reliable hardness range and minimum footprint were not confirmed.',
       suitableTankmates: 'Small-to-medium peaceful tetras, rasboras and danios with compatible water requirements; a species-focused aquarium is also appropriate.',
       incompatibleSpecies: 'Large predators, aggressive bottom-dwellers and fish that compete strongly for sinking foods.',
-      commonProblems: 'Confusion with CW010 Gold Laser, CW009 Green Laser and trade-labelled Orange Venezuela fish; insufficient group size and poor substrate hygiene.',
+      commonProblems: 'Confusion with CW010 Gold Laser, CW009 Green Laser and other orange Cory trade labels; insufficient group size and poor substrate hygiene.',
       communitySuitability: { verdict: 'Conditional', reason: 'Reported as peaceful, but its exact identity and full husbandry profile remain provisional.' },
       reproduction: {
         breedingConditions: 'A species-specific captive breeding protocol was not established in the sources reviewed.',
@@ -255,13 +255,13 @@ export const CORYDORAS_RESEARCH_ADDITIONS: CatalogueResearchCandidate[] = [
     waterTypes: ['Freshwater'],
     aliases: ['Orange Laser Corydoras', 'Orange Laser'],
     summary: 'Orange Laser Cory is an aquarium-trade name used for orange-striped Corydoradinae fish. The name alone does not establish a species or CW number, so this remains a separate unresolved trade-name record.',
-    caution: 'Do not automatically identify Orange Laser as Orange Venezuela, Gold Laser CW010 or Orange Stripe CW023. A photograph, locality and diagnostic pattern are required before assigning a scientific name or care profile.',
+    caution: 'Do not automatically identify Orange Laser as unverified orange trade forms, Gold Laser CW010 or Orange Stripe CW023. A photograph, locality and diagnostic pattern are required before assigning a scientific name or care profile.',
     sourceUrl: 'https://www.thesprucepets.com/cory-species-1381075',
     references: ['https://www.thesprucepets.com/cory-species-1381075', 'https://www.scotcat.com/callichthyidae/osteogaster_sp_cw023.htm'],
     researchNotes: [
       'The Spruce Pets article uses Orange Laser Cory as a trade/common name and notes that the exact lineage may vary.',
       'The term is not a formal species name and should not be treated as a synonym for any one CW number without specimen-level evidence.',
-      'Keep this record separate from Orange Venezuela Cory, Gold Laser Cory CW010 and Orange Stripe Cory CW023.',
+      'Keep this record separate from unverified orange trade forms, Gold Laser Cory CW010 and Orange Stripe Cory CW023.',
       'No species-specific adult size, water parameters, diet, group size, breeding pattern or compatibility profile can be assigned safely while the identity is unresolved.',
       'Do not copy the Bronze Cory / Osteogaster aenea profile onto an unidentified Orange Laser trade fish.',
       'No photograph assigned: a generic orange Cory image could misidentify the trade form.'
@@ -269,7 +269,7 @@ export const CORYDORAS_RESEARCH_ADDITIONS: CatalogueResearchCandidate[] = [
     reviewedOn: '2026-12-25',
     batch: 54,
     imageStatus: 'no_match_found',
-    imageNotes: 'No specimen-confirmed, reuse-cleared image found for the generic Orange Laser trade name. Do not substitute CW010, CW023, Bronze or Orange Venezuela photos.',
+    imageNotes: 'No specimen-confirmed, reuse-cleared image found for the generic Orange Laser trade name. Do not substitute CW010, CW023, Bronze or unverified orange trade forms photos.',
     status: 'Research candidate — not verified for stocking advice'
   },
 
