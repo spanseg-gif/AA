@@ -775,7 +775,6 @@ function App() {
                                           if (/feeding behaviour|feeding location|delivery|feeding zone|feeding time|daytime|dusk|night|feeding access|community feeding|leftover|uneaten|food removal|feeding duration|competition|outcompet|monopolis|shy|timid|dominant|species-specific.*caution|feeding difficulty|all fish feed|every fish|spread food/.test(text)) return 'Feeding behaviour, food access and feeding management';
                                           return 'Food variety, suitable food types, rotation and nutritional balance';
                                         };
-                                        const feedingCategoryForText = (value: string) => feedingSubcategoryFor(value);
                                         const waterParameterLabel = (rawLabel: string) => {
                                           const label = rawLabel.toLowerCase();
                                           if (/temperature|^temp/.test(label)) return 'Water temperature';
