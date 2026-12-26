@@ -321,8 +321,12 @@ export const CORYDORAS_RESEARCH_ADDITIONS: CatalogueResearchCandidate[] = [
       "The display title is a working English catalogue label unless a recognised vernacular is stated above; it is not asserted to be an official common name. Wikimedia Commons category discovery material exists, but an individual file, exact species match, creator and reuse licence have not yet been cleared. No photograph is assigned pending that review."
     ],
     "reviewedOn": "2026-12-26",
-    "imageStatus": "permission_required",
-    "imageNotes": "No image assigned. Review an individual Wikimedia Commons file for exact taxon match, creator and licence before use.",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Corydoras_cruziensis_63402655.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Corydoras cruziensis 63402655.jpg",
+    "imageCredit": "Ramon and Suzanne Vargas",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageStatus": "needs_review",
+    "imageNotes": "Commons file identifies Corydoras cruziensis; 2,048 × 1,360 px; iNaturalist source and CC BY-SA 4.0 review recorded on Commons. Rendered-image check remains pending.",
     "status": "Research candidate — not verified for stocking advice"
   },
   {
@@ -405,8 +409,12 @@ export const CORYDORAS_RESEARCH_ADDITIONS: CatalogueResearchCandidate[] = [
       "The display title is a working English catalogue label unless a recognised vernacular is stated above; it is not asserted to be an official common name. Wikimedia Commons category discovery material exists, but an individual file, exact species match, creator and reuse licence have not yet been cleared. No photograph is assigned pending that review."
     ],
     "reviewedOn": "2026-12-26",
-    "imageStatus": "permission_required",
-    "imageNotes": "No image assigned. Review an individual Wikimedia Commons file for exact taxon match, creator and licence before use.",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Corydoras_elegans.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Corydoras elegans.jpg",
+    "imageCredit": "Toniher",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageStatus": "needs_review",
+    "imageNotes": "Commons file identifies Corydoras elegans; 1,048 × 700 px; CC BY-SA 3.0 selected from the available licence options. Original taxon combination is retained in the file name; rendered-image check remains pending.",
     "status": "Research candidate — not verified for stocking advice"
   },
   {
@@ -522,12 +530,8 @@ export const CORYDORAS_RESEARCH_ADDITIONS: CatalogueResearchCandidate[] = [
       "The display title is a working English catalogue label unless a recognised vernacular is stated above; it is not asserted to be an official common name. Wikimedia Commons category discovery material exists, but an individual file, exact species match, creator and reuse licence have not yet been cleared. No photograph is assigned pending that review."
     ],
     "reviewedOn": "2026-12-26",
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Corydoras_haraldschultzi.jpg?width=900",
-    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Corydoras haraldschultzi.jpg",
-    "imageCredit": "Commons file author recorded on file page",
-    "imageLicense": "CC BY-SA 2.5",
-    "imageStatus": "needs_review",
-    "imageNotes": "Commons file identifies Corydoras haraldschultzi; CC BY-SA 2.5. Low-resolution 411 × 259 image; temporary listing image pending sharper alternative and rendered-image check.",
+    "imageStatus": "rejected_identity",
+    "imageNotes": "Not assigned: although the Commons description names Corydoras haraldschultzi, the file carries a conflicting C. trilineatus image annotation and is not safe to use as a species-specific photo.",
     "status": "Research candidate — not verified for stocking advice"
   },
   {
@@ -860,8 +864,12 @@ export const CORYDORAS_RESEARCH_ADDITIONS: CatalogueResearchCandidate[] = [
       "The display title is a working English catalogue label unless a recognised vernacular is stated above; it is not asserted to be an official common name. Wikimedia Commons category discovery material exists, but an individual file, exact species match, creator and reuse licence have not yet been cleared. No photograph is assigned pending that review."
     ],
     "reviewedOn": "2026-12-26",
-    "imageStatus": "permission_required",
-    "imageNotes": "No image assigned. Review an individual Wikimedia Commons file for exact taxon match, creator and licence before use.",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Corydoras_punctatus_Gran_Rio.JPG?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Corydoras punctatus Gran Rio.JPG",
+    "imageCredit": "Karsten Schönherr",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageStatus": "needs_review",
+    "imageNotes": "Commons file identifies Corydoras punctatus, wild-caught from Gran Rio, Suriname; 1,200 × 800 px; CC BY-SA 4.0. Original taxon combination retained in file name; rendered-image check remains pending.",
     "status": "Research candidate — not verified for stocking advice"
   },
   {
@@ -888,8 +896,12 @@ export const CORYDORAS_RESEARCH_ADDITIONS: CatalogueResearchCandidate[] = [
       "The display title is a working English catalogue label unless a recognised vernacular is stated above; it is not asserted to be an official common name. Wikimedia Commons category discovery material exists, but an individual file, exact species match, creator and reuse licence have not yet been cleared. No photograph is assigned pending that review."
     ],
     "reviewedOn": "2026-12-26",
-    "imageStatus": "permission_required",
-    "imageNotes": "No image assigned. Review an individual Wikimedia Commons file for exact taxon match, creator and licence before use.",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Callichthyidae_Corydoras_reticulatus_1.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Callichthyidae Corydoras reticulatus 1.jpg",
+    "imageCredit": "NasserHalaweh",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageStatus": "needs_review",
+    "imageNotes": "Commons file identifies Corydoras reticulatus / reticulated corydoras; 1,292 × 969 px; CC BY-SA 4.0. Original taxon combination retained in file name; rendered-image check remains pending.",
     "status": "Research candidate — not verified for stocking advice"
   },
   {
@@ -916,8 +928,12 @@ export const CORYDORAS_RESEARCH_ADDITIONS: CatalogueResearchCandidate[] = [
       "The display title is a working English catalogue label unless a recognised vernacular is stated above; it is not asserted to be an official common name. Wikimedia Commons category discovery material exists, but an individual file, exact species match, creator and reuse licence have not yet been cleared. No photograph is assigned pending that review."
     ],
     "reviewedOn": "2026-12-26",
-    "imageStatus": "permission_required",
-    "imageNotes": "No image assigned. Review an individual Wikimedia Commons file for exact taxon match, creator and licence before use.",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Corydoras_schwartzi_f.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Corydoras schwartzi f.jpg",
+    "imageCredit": "Thomas Land",
+    "imageLicense": "Public domain (author release)",
+    "imageStatus": "needs_review",
+    "imageNotes": "Commons file identifies Corydoras schwartzi; 1,024 × 768 px; author released it into the public domain. Rendered-image check remains pending.",
     "status": "Research candidate — not verified for stocking advice"
   },
   {
@@ -1034,8 +1050,12 @@ export const CORYDORAS_RESEARCH_ADDITIONS: CatalogueResearchCandidate[] = [
       "The display title is a working English catalogue label unless a recognised vernacular is stated above; it is not asserted to be an official common name. Wikimedia Commons category discovery material exists, but an individual file, exact species match, creator and reuse licence have not yet been cleared. No photograph is assigned pending that review."
     ],
     "reviewedOn": "2026-12-26",
-    "imageStatus": "permission_required",
-    "imageNotes": "No image assigned. Review an individual Wikimedia Commons file for exact taxon match, creator and licence before use.",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Corydoras_zygatus.JPG?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Corydoras zygatus.JPG",
+    "imageCredit": "Kennyannydenny",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageStatus": "needs_review",
+    "imageNotes": "Commons file identifies Corydoras zygatus; 2,816 × 2,112 px; CC BY-SA 3.0. Original taxon combination retained in file name; rendered-image check remains pending.",
     "status": "Research candidate — not verified for stocking advice"
   }
 ];
