@@ -19,6 +19,22 @@ export type FishResearchProfile = {
   appliedResearchNotes?: { section: string; notes: string[] }[];
 };
 
+export const FISH_FEEDING_SUBCATEGORIES = [
+  { id: 'natural-diet', label: 'Natural diet and suitable foods', matches: ['natural diet', 'dietary classification', 'suitable aquarium foods'] },
+  { id: 'adult-frequency', label: 'Adult feeding frequency', matches: ['adult maintenance feeding schedule', 'adult feeding frequency'] },
+  { id: 'juvenile-frequency', label: 'Juvenile feeding frequency', matches: ['juvenile feeding schedule', 'juvenile feeding frequency'] },
+  { id: 'fry-frequency', label: 'Fry feeding frequency and first foods', matches: ['fry feeding schedule', 'fry first foods', 'fry feeding frequency'] },
+  { id: 'breeding-recovery', label: 'Breeding and recovery feeding', matches: ['breeding and recovery feeding', 'conditioning diet', 'breeding preparation'] },
+  { id: 'portion-sizes', label: 'Portion sizes', matches: ['portion size', 'portion sizes'] },
+  { id: 'leftovers', label: 'Feeding duration and leftovers', matches: ['feeding duration and leftovers', 'leftover food', 'uneaten food'] },
+  { id: 'food-preparation', label: 'Food size and preparation', matches: ['food size and preparation', 'food format', 'food preparation', 'suitable commercial and prepared foods'] },
+  { id: 'delivery-behaviour', label: 'Feeding location, delivery and behaviour', matches: ['feeding zone and delivery', 'feeding time and behaviour', 'feeding location', 'feeding behaviour'] },
+  { id: 'variety-balance', label: 'Food variety and nutritional balance', matches: ['food variety and rotation', 'natural diet and nutritional balance', 'nutritional balance'] },
+  { id: 'feeding-access', label: 'Ensuring every fish gets food', matches: ['community feeding access', 'feeding access', 'every fish receives food'] },
+  { id: 'feeding-signs', label: 'Signs of underfeeding and overfeeding', matches: ['signs of inadequate feeding or feeding difficulty', 'signs of overfeeding', 'underfeeding', 'overfeeding'] },
+  { id: 'cautions', label: 'Species-specific feeding cautions', matches: ['species-specific feeding cautions', 'feeding cautions'] },
+] as const;
+
 export const FISH_RESEARCH_CHECKLIST = [
   { section: '1. Fish identification', items: [
     'Common name',
