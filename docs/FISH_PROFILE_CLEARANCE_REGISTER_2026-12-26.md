@@ -783,4 +783,9 @@ The previous register's count of 620 fish candidates was incorrect. The source a
 - Fish category and subcategory allocation: Implemented; live visual verification pending.
 - Water-type-pending entries: Visible in Fresh Water review directory and marked for later assignment.
 - Photo placeholder: Implemented for list rows and selected fish entry views.
-- Build, deployment and published-app verification: Pending for the latest commit. This register will be updated after the workflow completes.
+- Build, type-check and package: Completed & verified.
+- GitHub Pages deployment: Completed & verified.
+- Published live site, application bundle and exact deployed commit: Completed & verified.
+- Fish catalogue implementation commit: `496d923b703408e7f17f717f424f37d75d1f4896`.
+- Successful deployment workflow 1184: https://github.com/spanseg-gif/AA/actions/runs/51943201527.
+- Live application: https://spanseg-gif.github.io/AA/.
