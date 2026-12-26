@@ -200,7 +200,7 @@ test('expanded fish profiles render readable one-answer-per-entry blocks without
   assert.ok(app.includes('const feedingGroups = categoryNumber === 6') && app.includes('const structuredGroups = [2, 3, 4, 5].includes(categoryNumber)'), 'Feeding entries must remain in category 6 while health and handling content stays in its own profile category');
   assert.ok(app.includes('const rawValue = colon > 0 && colon < 90 ? item.slice(colon + 1).trim() : item'), 'A field label must stay attached to all of its sentences');
   assert.ok(app.includes('noteEntries.findIndex(item => item.label === entry.label)'), 'Repeated subcategory labels should render once');
-  assert.ok(data.includes('Adult feeding frequency: For healthy adult Corydoras in routine maintenance, one deliberate feed per day'));
+  assert.ok(data.includes('Adult feeding frequency: For healthy adult Corydoradinae in routine maintenance, one deliberate daily feeding is a practical starting point.'), 'The shared Corydoradinae adult routine must remain explicit and evidence-qualified');
   const expandedCoryFeedingTopics = [
     'Adult feeding frequency:', 'Juvenile feeding frequency:',
     'Fry feeding frequency and first foods:', 'Breeding and recovery feeding:',
