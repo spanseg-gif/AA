@@ -708,7 +708,7 @@ function App() {
                                       {(record.researchProfile.researchChecklist || []).map(section => {
                                         const categoryNumber = Number((section.section.match(/^\d+/) || ['0'])[0]);
                                         const profile = record.researchProfile!;
-                                        const isCorydoradinaeProfile = /^(hoplisoma-|brochis-|gastrodermus-|osteogaster-|corydoras-|aspidoras-|scleromystax-)/.test(profile.id);
+                                        const isCorydoradinaeProfile = /^(hoplisoma-|brochis-|gastrodermus-|osteogaster-|corydoras-|aspidoras-|scleromystax-)/.test(profile.id) || profile.id === 'orange-laser-cory-trade';
                                         const mappedFields: Record<number, [string, string][]> = {
                                           1: [['Identification and classification', profile.identification], ['Natural range and habitat', profile.originAndHabitat]],
                                           2: [['Adult size and sex differences', profile.adultSizeAndFootprint], ['Lifespan, growth and sourcing', profile.lifespanGrowthSourcing]],
@@ -800,6 +800,14 @@ function App() {
                                         };
                                         const expandWaterParameterItem = (rawLabel: string, rawValue: string) => {
                                           if (categoryNumber !== 4) return [{ label: rawLabel, value: rawValue }];
+                                          if (categoryNumber === 4 && /^KH and TDS$/i.test(rawLabel)) return [
+                                            { label: 'Carbonate hardness (KH)', value: rawValue },
+                                            { label: 'Total dissolved solids (TDS)', value: rawValue }
+                                          ];
+                                          if (categoryNumber === 4 && /^Ammonia and nitrite$/i.test(rawLabel)) return [
+                                            { label: 'Ammonia', value: rawValue },
+                                            { label: 'Nitrite', value: rawValue }
+                                          ];
                                           const combined = (/^(common-ground care guidance|water parameters and stability)$/i.test(rawLabel) ? rawValue : (rawLabel ? rawLabel + ': ' : '') + rawValue);
                                           const pattern = /(?:^|[;.]\s*)(Temperature|Temp\.?|pH|GH|KH|TDS|Ammonia(?: and nitrite)?|Nitrite|Nitrate|Salinity|Water stability)\s*(?:\([^)]*\))?\s*(?:—\s*[^:.;]{0,90})?:?\s*/gi;
                                           const matches = [...combined.matchAll(pattern)];
@@ -814,8 +822,8 @@ function App() {
                                         const normaliseCoryLabel = (category: number, rawLabel: string) => {
                                           const label = rawLabel.toLowerCase();
                                           if (category === 2) {
-                                            if (/male/.test(label)) return 'Adult male size';
                                             if (/female/.test(label)) return 'Adult female size';
+                                            if (/male/.test(label)) return 'Adult male size';
                                             if (/maximum|recorded adult size/.test(label)) return 'Maximum recorded adult size';
                                             if (/adult size|size and measurement/.test(label)) return 'Adult size';
                                           }
