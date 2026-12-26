@@ -1287,4 +1287,24 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATAL
   ...(ORIGINAL_RESEARCH_BY_SPECIES.get(normaliseScientificName(candidate.scientificName))
     ? { originalResearch: ORIGINAL_RESEARCH_BY_SPECIES.get(normaliseScientificName(candidate.scientificName)) }
     : {}),
-}));
+})).map(candidate => candidate.category === 'Fish' ? ({
+  id: candidate.id,
+  commonName: candidate.commonName,
+  scientificName: candidate.scientificName,
+  category: candidate.category,
+  subcategory: candidate.subcategory,
+  waterTypes: candidate.waterTypes,
+  aliases: candidate.aliases,
+  imageUrl: candidate.imageUrl,
+  imageSourceUrl: candidate.imageSourceUrl,
+  imageCredit: candidate.imageCredit,
+  imageLicense: candidate.imageLicense,
+  imageStatus: candidate.imageStatus,
+  imageIdentityStatus: candidate.imageIdentityStatus,
+  imageIdentityConfirmedAt: candidate.imageIdentityConfirmedAt,
+  imageReviewedAt: candidate.imageReviewedAt,
+  imageNotes: candidate.imageNotes,
+  status: candidate.status,
+  batch: candidate.batch,
+  waterTypeReviewBatch: candidate.waterTypeReviewBatch,
+}) : candidate);
