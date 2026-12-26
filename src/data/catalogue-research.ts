@@ -55,13 +55,9 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   imageReviewedAt: '2026-12-21',
   imageNotes: "Wikimedia Commons caption explicitly identifies black ghost knifefish (Apteronotus albifrons), photographed at River Safari Singapore. Stored as a candidate; exact licence version and visual suitability still need review.",
   waterTypeReviewBatch: 54,
-  waterTypeReferences: ['https://www.fishbase.se/summary/apteronotus-albifrons.html'],
+
   batch: 4,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'astronotus-ocellatus',
   commonName: "Oscar",
@@ -77,11 +73,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   imageReviewedAt: '2026-12-21',
   imageNotes: "Wikimedia Commons description identifies Astronotus ocellatus (Oscar); original Flickr attribution and CC BY-SA 2.0 are recorded. Verify final visual suitability before clearing.",
   batch: 4,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'aulonocara-stuartgranti',
   commonName: "Grant's peacock",
@@ -97,11 +89,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   imageReviewedAt: '2026-12-21',
   imageNotes: "Commons page and file usage identify Aulonocara stuartgranti Usisya; creator and CC BY-SA 4.0 recorded. Locality form is retained in source attribution; visual suitability review pending.",
   batch: 4,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'botia-lohachata',
   commonName: "Reticulate loach (Pakistani loach)",
@@ -117,11 +105,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   imageReviewedAt: '2026-12-21',
   imageNotes: "Commons caption identifies Botia almorhae and explicitly includes Botia lohachata as a synonym/common-name equivalent. Attached as a synonym-matched candidate; confirm current taxonomy and licence version before clearing.",
   batch: 4,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'epalzeorhynchos-bicolor',
   commonName: "Red-tail black shark",
@@ -137,13 +121,9 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   imageReviewedAt: '2026-12-21',
   imageNotes: "Exact-species Commons category lists Epalzeorhynchos bicolor1.jpg; an external attribution list names Astellar87 and CC BY-SA 4.0. Individual Commons file-page licence still needs confirmation.",
   waterTypeReviewBatch: 54,
-  waterTypeReferences: ['https://www.fishbase.se/summary/Epalzeorhynchos_bicolor.html'],
+
   batch: 4,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 { id: 'clithon-corona', commonName: 'Crown nerite', scientificName: 'Clithon corona', waterTypes: ['Freshwater', 'Brackish', 'Marine'], waterTypeReviewBatch: 56, waterTypeReferences: ['https://www.zobodat.at/pdf/ANNA_86B_0145-0204.pdf#page=13', 'https://www.sealifebase.ca/Ecology/SpeciesEcologySummary.php?GenusName=Clithon&SpeciesName=corona&StockCode=40042', 'https://www.researchgate.net/publication/332603564_Kerr_A_M_2013_Annotated_checklist_of_the_aquatic_snails_of_the_Mariana_Islands_Micronesia_University_of_Guam_Marine_Laboratory_Technical_Report_147_1-16'], category: 'Snails and molluscs', subcategory: 'Nerite-type snails', summary: 'Neritid snail with taxonomic and life-cycle details requiring species-specific confirmation.', caution: 'Do not assume freshwater-only suitability or freshwater breeding; salinity and larval development remain unresolved.', sourceUrl: 'https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=537759', imageUrl: "https://commons.wikimedia.org/wiki/Special:FilePath/Clithon_corona,_Horned_nerite_snail_from_the_Philippines_01.jpg?width=900", imageStatus: 'needs_review', imageReviewedAt: '2026-12-21', imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Clithon_corona,_Horned_nerite_snail_from_the_Philippines_01.jpg", imageCredit: "Obsidian Soul", imageLicense: "CC0 1.0 Universal", imageNotes: "Photograph caption identifies Clithon corona; candidate attached immediately. Rights are marked CC0 on the Commons file page; final visual suitability review remains pending.", batch: 4, references: ['https://mczbase.mcz.harvard.edu/name/Clithon%20corona', 'https://www.zobodat.at/pdf/ANNA_86B_0145-0204.pdf#page=13', 'https://www.sealifebase.ca/Ecology/SpeciesEcologySummary.php?GenusName=Clithon&SpeciesName=corona&StockCode=40042', 'https://keys.lucidcentral.org/keys/v3/freshwater_molluscs/key/australian_freshwater_molluscs/Media/Html/entities/clithon_spp.htm', 'https://www.azaqua.nl/en/snails/clithon-corona-antler-snail'], researchNotes: ['Harvard MCZbase, using WoRMS authority data, records Clithon corona (Linnaeus, 1758) as a Neritidae species occurring in brackish and freshwater habitats.', 'The ecological study cited in the Batch 56 water-type review reports Clithon corona in lower coastal streams and at stream mouths, including observations in seawater; this is habitat occurrence evidence, not proof of a complete marine life cycle.', 'A freshwater-mollusc field key describes Clithon nerites generally in lower reaches of tidal streams, with small oval egg capsules; it explicitly warns that species identification in the genus can be problematic. Treat genus-level biology as contextual, not as species-specific proof.', 'An aquarium specialist states that Clithon corona does not reproduce in freshwater and that larval development requires brackish conditions; this is a secondary husbandry source and should not be used to set a precise salinity target.', 'The broad Freshwater/Brackish/Marine habitat classification remains a record of reported occurrence, not a recommendation to transfer or maintain this species across all three salinities.'], reviewedOn: '2026-12-20', status: 'Research candidate — not verified for stocking advice' },
 { id: 'faunus-ater', commonName: 'Black devil snail', scientificName: 'Faunus ater', aliases: ['Faunus ater', 'Black devil snail', 'Lava snail'], waterTypes: ['Freshwater', 'Brackish'], waterTypeReviewBatch: 56, waterTypeReferences: ['https://www.aquariumglaser.de/en/31-crayfishes-shrimps-crabs-snails-mussels/faunus_ater_en/', 'https://nopr.niscpr.res.in/bitstream/123456789/45162/1/IJMS%2047%2810%29%202002-2007.pdf'], category: 'Snails and molluscs', subcategory: 'Other freshwater molluscs', summary: 'Tropical coastal and estuarine snail sold in the aquarium trade as a black lava or devil snail.', caution: 'Freshwater/brackish placement, salinity tolerance, adult size and reproduction need malacological source verification.', sourceUrl: 'https://www.marinespecies.org/', imageUrl: "https://commons.wikimedia.org/wiki/Special:FilePath/Faunus_aterr.jpg?width=900", imageStatus: 'needs_review', imageReviewedAt: '2026-12-21', imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Faunus_aterr.jpg", imageCredit: "-serwacy01-", imageLicense: "CC BY-SA 4.0", imageNotes: "Commons caption identifies Faunus ater. Attribution and ShareAlike terms recorded; final visual suitability review remains pending.", batch: 4, references: ['https://lkcnhm.nus.edu.sg/wp-content/uploads/sites/11/app/uploads/2017/06/2011nis115-121.pdf#page=1', 'https://www.aquariumglaser.de/en/31-crayfishes-shrimps-crabs-snails-mussels/faunus_ater_en/', 'https://nopr.niscpr.res.in/bitstream/123456789/45162/1/IJMS%2047%2810%29%202002-2007.pdf', 'https://mcmerwe.co.za/shop/black-devil-snail-faunus-ater/'], researchNotes: ['A Singapore natural-history study reports Faunus ater from mouths and lower reaches of freshwater streams and rivers with brackish influence, including estuaries, lagoons and tidal mudflats; freshwater and slightly brackish records are documented.', 'The same study says the species is oviparous, but its reproductive biology is largely unknown; its wide range suggests an extended free-swimming larval stage. Do not present captive breeding details as established.', 'Aquarium Glaser reports adults around 6 cm, egg laying, larvae requiring a marine environment, and feeding on silt, mud and detrital material rather than functioning as a dedicated algae eater.', 'The scientific study describes coarse-substrate grazing morphology but states that ecology remains poorly known; this and aquarium-trade descriptions should be distinguished rather than collapsed into a definitive diet claim.', 'South African retailer listings demonstrate local trade availability only, not local nativeness or proof of long-term compatibility with every freshwater or brackish aquarium.'], reviewedOn: '2026-12-20', status: 'Research candidate — not verified for stocking advice' },
 {
@@ -161,13 +141,9 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   imageReviewedAt: '2026-12-20',
   imageNotes: "Species identified on Commons file page; creator is rights holder; attribution and ShareAlike terms must be retained.",
   waterTypeReviewBatch: 54,
-  waterTypeReferences: ['https://www.fishbase.se/summary/65613'],
+
   batch: 5,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'panaqolus-albivermis',
   commonName: "Flash pleco (L204)",
@@ -183,13 +159,9 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   imageReviewedAt: '2026-12-20',
   imageNotes: "Commons file depicts Panaqolus sp. L204 and structured data identifies P. albivermis; CC0 dedication verified.",
   waterTypeReviewBatch: 54,
-  waterTypeReferences: ['https://www.fishbase.se/summary/panaqolus-albivermis.html'],
+
   batch: 5,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'osteogaster-sp-cw010',
   commonName: "Gold Laser Cory (CW010)",
@@ -206,13 +178,9 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   imageReviewedAt: '2026-12-20',
   imageNotes: "Google-style image discovery found labelled CW010 photographs, but no suitable original-source reuse licence was verified. Do not use retailer/hobby-site photos without permission.",
   waterTypeReviewBatch: 56,
-  waterTypeReferences: ['https://www.scotcat.com/callichthyidae/osteogaster_sp_cw010.htm', 'https://www.scotcat.com/factsheets/osteogaster_sp_cw010.htm'],
+
   batch: 5,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'placidochromis-phenochilus',
   commonName: "Mdoka white lips cichlid",
@@ -228,11 +196,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   imageReviewedAt: '2026-12-20',
   imageNotes: "Commons description explicitly identifies the photograph as Mdoka White Lips (P. phenochilus Mdoka); CC0 dedication verified.",
   batch: 5,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'cyprichromis-leptosoma-kitumba',
   commonName: "Kitumba sardine cichlid (locality form)",
@@ -248,11 +212,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   imageReviewedAt: '2026-12-20',
   imageNotes: "Commons description identifies C. leptosoma 'Kitumba'; attribution and ShareAlike terms must be retained. Does not establish that supplier-labelled 'Jumbo Kitumba' is the same population.",
   batch: 5,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'paracyprichromis-nigripinnis',
   commonName: "Blue neon cichlid",
@@ -268,11 +228,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   imageReviewedAt: '2026-12-20',
   imageNotes: "Candidate photographs found on specialist sites, but no original-source licence was verified. Keep image unassigned.",
   batch: 5,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'aulonocranus-dewindti',
   commonName: 'Dewindti cichlid',
@@ -288,11 +244,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   imageReviewedAt: '2026-12-20',
   imageNotes: "Wikimedia Commons confirms the species identification and CC BY 3.0 licence; attribution required. Source image originally hosted by FishBase.",
   batch: 5,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {"id":"apistogramma-agassizii","commonName":"Agassiz's dwarf cichlid","scientificName":"Apistogramma agassizii","category":"Fish","subcategory":"Cichlids", "waterTypes":['Freshwater'],"summary":"Amazon-basin dwarf cichlid from slow tributaries, backwaters and leaf-litter habitats; clear-, black- and white-water populations occur. Males are larger and more colourful; locality-linked colour forms and trade strains should retain provenance.","caution":"Adult-size sources conflict: FishBase gives 4.35 cm standard length, while an Embrapa ornamental-fish review reports males up to about 8 cm and females 5 cm. Do not hard-code one maximum without explaining the measurement/source difference. Territorial breeding females guard eggs and fry; provide caves, cover and soft substrate. Wild water chemistry varies by locality.","sourceUrl":"https://www.seriouslyfish.com/species/apistogramma-agassizii/", references: ["https://www.fishbase.se/Fieldguide/FieldGuideSummary.php?c_code=076&genusname=Apistogramma&speciesname=agassizii","https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1177428/1/AmazonianOrnamentalFish.pdf"], researchNotes: ["Freshwater; Amazon basin.","FishBase reports pH 5–7 and hardness 0–12 dH; wild populations vary.","A 60 × 30 cm footprint is cited for a pair; larger quarters are needed for groups or multiple territories.","Cave/substrate spawner; female provides parental care. Male may need separation if female aggression becomes dangerous in a small aquarium.","FishBase reports global IUCN Least Concern, assessed 2020."], "reviewedOn":"2026-12-19", "batch":6,"status":"Research candidate — not verified for stocking advice"},
 {"id":"pseudomugil-gertrudae","commonName":"Spotted blue-eye","scientificName":"Pseudomugil gertrudae","category":"Fish","subcategory":"Other freshwater fish","summary":"Small blue-eye native to northern Australia, southern New Guinea and the Aru Islands. It occupies shallow, slow or still, heavily vegetated creeks, swamps, lagoons and backwaters; populations vary geographically and some are sold with locality labels.","caution":"Delicate, peaceful and easily outcompeted by boisterous tankmates. Use a mature, stable, well-oxygenated aquarium with fine foods and plant cover; a 45 × 30 cm footprint is a cited minimum. FishBase records freshwater and brackish occurrence, but this does not mean routine brackish maintenance is required. Keep locality forms distinct where provenance is known.","sourceUrl":"https://www.seriouslyfish.com/species/pseudomugil-gertrudae", references: ["https://www.fishbase.org/summary/Pseudomugil-gertrudae.html"], researchNotes: ["Freshwater; FishBase also records brackish occurrence. Do not prescribe added salt without a specific locality/husbandry basis.","FishBase maximum: 3.8 cm standard length; recorded habitat temperatures 23–30 °C and pH 5.2–6.7. Aquarium sources report broader tolerance.","Group fish; keep with similarly small, peaceful species. Fine live/frozen foods and suitably small prepared foods.","Eggs are scattered/attached among fine plants or spawning media; adults may eat eggs and fry.","FishBase reports global IUCN Least Concern, assessed 2019."], "reviewedOn":"2026-12-19", "batch":6,"status":"Research candidate — not verified for stocking advice"},
 {"id":"iriatherina-werneri","commonName":"Threadfin rainbowfish","scientificName":"Iriatherina werneri","category":"Fish","subcategory":"Other freshwater fish","summary":"Threadfin rainbowfish from northern Australia and southern New Guinea, especially vegetated lagoon margins, grassy swamps and slow-flowing streams. Usually 3–4 cm in aquaria, with males developing elongated display fins.","caution":"Exceptionally peaceful and timid; its small mouth and gentle feeding behaviour make it vulnerable to food competition. Keep a group of at least five in a mature, planted aquarium around 60 cm or longer, with gentle tankmates and appropriately tiny foods. Aquarium parameters are based mainly on long-term hobby observations, not a single narrow wild-water range.","sourceUrl":"https://www.rainbowfish.angfa.org.au/rainbowfish_species/iriatherina/iriatherina_werneri.html", references: ["https://rainbowfish.angfa.org.au/rainbowfish_species/iriatherina/iriatherina_werneri.html"], researchNotes: ["Freshwater; natural habitats include slow, clear streams, swamps and lagoons with dense marginal vegetation.","Common aquarium guidance: 23–28 °C, pH 6.0–7.0; ANGFA documents successful maintenance over a much wider range, illustrating variation.","Group of five or more; avoid fast, assertive community fish.","Feeds on planktonic algae/diatoms and tiny invertebrates; captive foods include Artemia nauplii, Daphnia, copepods, microworm and small floating prepared foods.","Spawns among fine-leaved plants; eggs can be collected and raised separately."], "reviewedOn":"2026-12-19", "batch":6,"status":"Research candidate — not verified for stocking advice"},
@@ -315,13 +267,9 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   imageReviewedAt: '2026-12-20',
   imageNotes: "Original description figure identifies B. mulyadii, including a breeding male with bubble nest; article is open access under CC BY 4.0. Preserve article and figure attribution.",
   waterTypeReviewBatch: 54,
-  waterTypeReferences: ['https://www.fishbase.se/summary/Betta_mulyadii.html'],
+
   batch: 7,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'boraras-merah',
   commonName: 'Phoenix rasbora',
@@ -337,13 +285,9 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   imageReviewedAt: '2026-12-20',
   imageNotes: "Commons file page identifies Boraras merah and confirms uploader's CC BY-SA 4.0 licence; attribution and ShareAlike conditions apply.",
   waterTypeReviewBatch: 54,
-  waterTypeReferences: ['https://www.fishbase.se/summary/Boraras-merah.html'],
+
   batch: 7,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'syncrossus-hymenophysa',
   commonName: 'Green tiger loach',
@@ -359,11 +303,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   imageReviewedAt: '2026-12-20',
   imageNotes: "Historical scientific illustration of Syncrossus hymenophysa; Commons page confirms CC BY 3.0. This is an illustration, not a modern aquarium photograph.",
   batch: 7,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'corydoras-adolfoi',
   commonName: "Adolfo's cory",
@@ -377,11 +317,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   imageCredit: 'Nicklas Iversen / akvaportalen.no',
   imageLicense: 'CC BY-SA 4.0',
   batch: 7,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'ctenopoma-acutirostre',
   commonName: 'Leopard bushfish',
@@ -397,13 +333,9 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   imageReviewedAt: '2026-12-20',
   imageNotes: "Commons file identifies Ctenopoma acutirostre; uploader explicitly released the photograph into the public domain worldwide.",
   waterTypeReviewBatch: 54,
-  waterTypeReferences: ['https://www.fishbase.org/summary/Ctenopoma-acutirostre'],
+
   batch: 7,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'danio-erythromicron',
   commonName: 'Emerald dwarf danio',
@@ -419,13 +351,9 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   imageReviewedAt: '2026-12-20',
   imageNotes: "Commons file page identifies multiple male and female Danio erythromicron; uploader's CC BY-SA 4.0 licence verified. Attribution and ShareAlike conditions apply.",
   waterTypeReviewBatch: 54,
-  waterTypeReferences: ['https://www.fishbase.se/summary/Microrasbora_erythromicron.html'],
+
   batch: 7,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pseudetroplus-maculatus',
   commonName: 'Orange chromide',
@@ -441,11 +369,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   imageReviewedAt: '2026-12-20',
   imageNotes: "Commons file identifies Etroplus maculatus, the former combination of Pseudetroplus maculatus; uploader explicitly released the photograph into the public domain worldwide.",
   batch: 7,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'macrognathus-siamensis',
   commonName: 'Peacock eel',
@@ -461,13 +385,9 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   imageReviewedAt: '2026-12-20',
   imageNotes: "Commons file page identifies Macrognathus siamensis collected in Thailand from Florida Museum collection UF 237526; CC BY 4.0 verified.",
   waterTypeReviewBatch: 54,
-  waterTypeReferences: ['https://www.fishbase.org/summary/Macrognathus_siamensis.html'],
+
   batch: 8,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pangio-myersi',
   commonName: "Giant kuhli loach / Myer's loach",
@@ -483,11 +403,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   imageReviewedAt: '2026-12-20',
   imageNotes: "Image searches returned Pangio kuhlii and retailer images, but no clearly identified Pangio myersi photograph with a verified reuse licence. Do not substitute a related species.",
   batch: 8,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'puntigrus-tetrazona',
   commonName: 'Tiger barb',
@@ -504,11 +420,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   imageReviewedAt: '2026-12-20',
   imageNotes: "Commons file identifies a young tiger barb, Puntigrus tetrazona (historically Puntius tetrazona); CC BY-SA 2.5 verified. Attribution and ShareAlike conditions apply.",
   batch: 8,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'trigonostigma-espei',
   commonName: 'Lambchop rasbora',
@@ -524,11 +436,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   imageReviewedAt: '2026-12-20',
   imageNotes: "Commons file page identifies Trigonostigma espei and provides CC BY-SA 3.0 (also GFDL) licensing. Attribution and ShareAlike conditions apply.",
   batch: 8,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'dichotomyctere-nigroviridis',
   commonName: 'Green spotted puffer',
@@ -544,11 +452,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   imageReviewedAt: '2026-12-20',
   imageNotes: "Original Commons file identifies D. nigroviridis and credits the photographer acting on behalf of the museum; CC BY-SA 4.0 verified.",
   batch: 8,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'monodactylus-sebae',
   commonName: 'African moony',
@@ -564,11 +468,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   imageReviewedAt: '2026-12-20',
   imageNotes: "Commons file identifies Monodactylus sebae at Louisville Zoo; CC BY-SA 3.0 verified. Attribution and ShareAlike conditions apply.",
   batch: 8,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'scatophagus-argus',
   commonName: "Spotted scat",
@@ -584,11 +484,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   imageReviewedAt: '2026-12-20',
   imageNotes: "Commons file identifies Scatophagus argus and credits Fokko Toelstede; CC BY-SA 3.0 verified. Attribution and ShareAlike conditions apply.",
   batch: 8,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'acanthicus-adonis',
   commonName: 'Adonis pleco',
@@ -604,11 +500,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   imageReviewedAt: '2026-12-20',
   imageNotes: "Commons page identifies Acanthicus adonis; VRT permission archive confirms rights holder approval and CC BY-SA 4.0 licence. Preserve attribution and ShareAlike.",
   batch: 9,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'acantopsis-dialuzona-trade-choirorhynchos',
   commonName: 'Horseface loach (supplier identity unresolved)',
@@ -624,11 +516,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   imageReviewedAt: '2026-12-20',
   imageNotes: "This is a correctly identified A. dialuzona reference image with CC BY-SA 2.0 Germany rights, but the supplier specimen's identity is unresolved. Do not assign a representative species image until the actual specimen is identified.",
   batch: 9,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'agamyxis-pectinifrons',
   commonName: 'Spotted Raphael catfish',
@@ -644,11 +532,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   imageReviewedAt: '2026-12-20',
   imageNotes: "Commons page identifies Agamyxis pectinifrons and records the uploader's worldwide public-domain dedication. The author is assumed from upload history, not machine-readable; credit is retained cautiously.",
   batch: 9,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'alestopetersius-caudalis',
   commonName: 'Yellowtail tetra',
@@ -664,11 +548,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   imageReviewedAt: '2026-12-20',
   imageNotes: "Commons page identifies the aquarium photograph as Alestopetersius caudalis and confirms CC0 1.0 dedication.",
   batch: 9,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'amphilophus-lyonsi',
   commonName: "Lyons' cichlid",
@@ -684,11 +564,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   imageReviewedAt: '2026-12-20',
   imageNotes: "No suitable image with a verified original-source reuse licence was found in this discovery pass. Do not use aquarium-trade images without rights confirmation.",
   batch: 9,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'ancistrus-temminckii',
   commonName: "Temminck's bristlenose",
@@ -704,11 +580,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   imageReviewedAt: '2026-12-20',
   imageNotes: "Commons page identifies a wild Ancistrus temminckii from a stream in the Mitaraka Mountains, French Guiana; CC0 1.0 confirmed. Original figure credits Fréderic Melki.",
   batch: 9,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'andinoacara-pulcher',
   commonName: 'Blue acara',
@@ -724,11 +596,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   imageReviewedAt: '2026-12-20',
   imageNotes: "Commons file caption identifies Andinoacara pulcher under its former combination Aequidens pulcher; CC BY-SA 3.0 verified. Preserve attribution and ShareAlike.",
   batch: 9,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {"id":"anomalochromis-thomasi","commonName":"African butterfly cichlid","scientificName":"Anomalochromis thomasi","category":"Fish","subcategory":"Cichlids", "waterTypes":['Freshwater'],"summary":"African butterfly cichlid, a small West African dwarf cichlid from forest streams in Guinea, Sierra Leone and Liberia. It inhabits shaded, tannin-stained streams with overhanging vegetation and is relatively peaceful outside breeding.","caution":"Reaches about 8 cm standard length. It is loosely gregarious and does best in a small group, but spawning pairs become territorial. It is a shy fish, so avoid fast or boisterous tankmates. Aquarium breeding is well documented compared with many wild dwarf cichlids; still provide flat spawning surfaces and cover.","sourceUrl":"https://www.seriouslyfish.com/species/anomalochromis-thomasi", reviewedOn: '2026-12-19', "batch":10,"status":"Research candidate — not verified for stocking advice"},
 {"id":"aphyocharax-nattereri-trade-paraguayensis","commonName":"Dawn tetra","scientificName":"Aphyocharax nattereri","category":"Fish","subcategory":"Other freshwater fish","summary":"Dawn tetra (also called white spot tetra), a small freshwater characin from the Amazon and Paraguay river basins. The supplier label Aphyocharax paraguayensis is a junior synonym of the accepted name Aphyocharax nattereri, so it belongs in this single species record.","caution":"FishBase reports only about 3.1 cm standard length. Do not confuse this species with other Aphyocharax tetras or infer care from the larger bloodfin tetra. A group and small foods are appropriate, but detailed species-specific aquarium and breeding evidence remains limited.","sourceUrl":"https://www.fishbase.org/summary/51080", reviewedOn: '2026-12-19', "batch":10,"status":"Research candidate — not verified for stocking advice"},
 {"id":"aphyocharax-rathbuni","commonName":"Redflank bloodfin","scientificName":"Aphyocharax rathbuni","category":"Fish","subcategory":"Other freshwater fish","summary":"Redflank bloodfin, a freshwater characin from the Paraguay River basin and Pantanal region of South America. FishBase recognises Aphyocharax rathbuni as the valid species name and gives a maximum size of about 7.1 cm standard length.","caution":"Use Redflank bloodfin as the primary common name. The species is distinct from Aphyocharax nattereri and other bloodfin tetras; verify trade photographs and avoid transferring care or compatibility claims between congeners.","sourceUrl":"https://www.fishbase.se/Fieldguide/FieldGuideSummary.php?c_code=076&genusname=Aphyocharax&speciesname=rathbuni", reviewedOn: '2026-12-19', "batch":10,"status":"Research candidate — not verified for stocking advice"},
@@ -823,12 +691,8 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   imageReviewedAt: "2026-12-21",
   imageNotes: "Exact-taxon Commons file page caption and description identify Rineloricaria eigenmanni; uploader Ckf6412 and CC BY-SA 4.0 confirmed.",
   waterTypeReviewBatch: 55,
-  waterTypeReferences: ['https://www.fishbase.org/summary/50573'],
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'rineloricaria-fallax',
   commonName: 'Whiptail catfish',
@@ -844,12 +708,8 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   imageReviewedAt: '2026-12-20',
   imageNotes: "Only specialist database images and historical plates with unclear reuse rights were found. Keep image unassigned until original source and licence can be verified.",
   waterTypeReviewBatch: 55,
-  waterTypeReferences: ['https://www.fishbase.se/Fieldguide/FieldGuideSummary.php?c_code=076&genusname=Rineloricaria&speciesname=fallax'],
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'rineloricaria-lanceolata',
   commonName: 'Lanceolate whiptail catfish',
@@ -865,12 +725,8 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   imageReviewedAt: '2026-12-20',
   imageNotes: "Commons file identifies Rineloricaria lanceolata in an aquarium; creator's CC0 1.0 dedication verified.",
   waterTypeReviewBatch: 55,
-  waterTypeReferences: ['https://www.fishbase.se/Fieldguide/FieldGuideSummary.php?c_code=604&genusname=Rineloricaria&speciesname=lanceolata'],
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'rineloricaria-morrowi',
   commonName: "Morrow's whiptail catfish",
@@ -879,12 +735,8 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   subcategory: 'Whiptails & twig catfish',
   waterTypes: ['Freshwater'],
   waterTypeReviewBatch: 55,
-  waterTypeReferences: ['https://www.fishbase.org/summary/50594'],
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'rineloricaria-parva',
   commonName: 'Dwarf whiptail catfish',
@@ -900,12 +752,8 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   imageReviewedAt: '2026-12-21',
   imageNotes: "Commons file page identifies a Rineloricaria parva specimen from the Río Uruguay, Uruguay; author W.S. Serra and CC BY 4.0 are recorded. Final aquarium-form visual suitability review remains pending., creator and licence still require review.",
   waterTypeReviewBatch: 55,
-  waterTypeReferences: ['https://www.fishbase.se/Fieldguide/FieldGuideSummary.php?c_code=076&genusname=Rineloricaria&speciesname=parva'],
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'rineloricaria-sp-l010a',
   commonName: "Red lizard whiptail (L010a)",
@@ -914,12 +762,8 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   subcategory: 'Whiptails & twig catfish',
   waterTypes: ['Freshwater'],
   waterTypeReviewBatch: 55,
-  waterTypeReferences: ['https://www.seriouslyfish.com/species/rineloricaria-sp', 'https://www.fishkeeper.co.uk/fish/freshwater/catfish/red-whiptail-catfish-l010a'],
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'farlowella-spp',
   commonName: "Twig catfish (Farlowella group)",
@@ -928,12 +772,8 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   subcategory: 'Whiptails & twig catfish',
   waterTypes: ['Freshwater'],
   waterTypeReviewBatch: 56,
-  waterTypeReferences: ['https://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatget.asp?genus=Farlowella&tbl=species', 'https://www.ni.bio.br/content/v21n1/1982-0224-2022-0097/1982-0224-ni-21-01-e220097.pdf'],
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'sturisoma-aureum',
   commonName: "Golden royal whiptail",
@@ -949,12 +789,8 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   imageReviewedAt: '2026-12-21',
   imageNotes: "Commons caption identifies Sturisomatichthys aureus, synonym Sturisoma aureum. Attached by accepted-name/synonym match; preserve CC BY-SA 2.5 attribution.",
   waterTypeReviewBatch: 55,
-  waterTypeReferences: ['https://www.fishbase.org/summary/50519'],
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'sturisoma-barbatum',
   commonName: 'Royal whiptail catfish',
@@ -970,12 +806,8 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   imageReviewedAt: "2026-12-21",
   imageNotes: "Exact-taxon Commons file page identifies Sturisoma barbatum; iNaturalist observation source and CC0 1.0 dedication confirmed.",
   waterTypeReviewBatch: 55,
-  waterTypeReferences: ['https://www.fishbase.org/summary/50520'],
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'sturisoma-panamense',
   commonName: "Royal twig catfish",
@@ -991,12 +823,8 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   imageReviewedAt: '2026-12-21',
   imageNotes: "Commons file identifies Sturisoma panamense, synonym/current combination Sturisomatichthys panamensis. Creator/source and CC BY-SA 2.5 recorded; final visual suitability review pending.",
   waterTypeReviewBatch: 55,
-  waterTypeReferences: ['https://www.fishbase.se/summary/Sturisomatichthys-panamensis.html'],
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pseudohemiodon-apithanos',
   commonName: "Chameleon whiptail catfish",
@@ -1005,12 +833,8 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   subcategory: 'Whiptails & twig catfish',
   waterTypes: ['Freshwater'],
   waterTypeReviewBatch: 55,
-  waterTypeReferences: ['https://www.fishbase.se/FieldGuide/FieldGuideSummary.php?GenusName=Pseudohemiodon&SpeciesName=apithanos'],
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'lamontichthys-filamentosus',
   commonName: 'Filamented whiptail catfish',
@@ -1019,12 +843,8 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   subcategory: 'Whiptails & twig catfish',
   waterTypes: ['Freshwater'],
   waterTypeReviewBatch: 55,
-  waterTypeReferences: ['https://www.fishbase.org/summary/50512'],
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+
+  status: 'Research candidate — not verified for stocking advice'},
 { id: 'za-marine-strombus-mutabilis', commonName: 'Variable stromb', scientificName: 'Strombus mutabilis', aliases: ['Strombus mutabilis', 'Mutable conch', 'Maculastrombus mutabilis'], waterTypes: ['Marine'], waterTypeReviewBatch: 56, waterTypeReferences: ['https://www.marineaquariumsa.com/threads/south-african-local-marine-snails.58980/', 'https://www.marinespecies.org/aphia.php?p=taxlist&tName=Strombus+mutabilis'], category: 'Snails and molluscs', subcategory: 'Reef-associated snails', summary: 'A 2015 South African marine-aquarium forum thread identifies this as a likely local Strombus; the identification and accepted genus require current taxonomic checking.', caution: 'Historical hobbyist observation only. Verify accepted name, local range, adult size, diet, collection rules and aquarium survival before any care or reef-safety claim.', sourceUrl: 'https://www.marineaquariumsa.com/threads/south-african-local-marine-snails.58980/', imageUrl: "https://commons.wikimedia.org/wiki/Special:FilePath/Strombus_mutabilis_%289274040516%29.jpg?width=900", imageStatus: 'needs_review', imageReviewedAt: '2026-12-21', imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Strombus_mutabilis_(9274040516).jpg", imageCredit: "Harry Rose (Macleay Grass Man)", imageLicense: "CC BY 2.0", imageNotes: "Commons file identifies Strombus mutabilis; accepted name reconciliation and final visual suitability review remain pending.", batch: 14, references: ['https://www.vliz.be/imisdocs/publications/391449.pdf#page=494', 'https://www.sealifebase.ca/FieldGuide/FieldGuideSummary.php?GenusName=Strombus&SpeciesName=mutabilis&pda=&sps=', 'https://www.gbif.org/taxon/KZ9TF', 'https://www.ciesm.org/atlas/Strombusmutabilis.html'], researchNotes: ['FAO guide reports a maximum shell length around 4 cm and a widespread Indo-West Pacific range extending from East Africa, including Madagascar and the Red Sea, to Polynesia.', 'Reported from sandy and rubble bottoms around coral and rocky reefs, from intertidal areas to about 20 m; SeaLifeBase describes it as marine and benthic.', 'Strombidae are described as mainly herbivorous, browsing delicate algae or ingesting sand and detritus; CIESM notes planktotrophic larvae for this species.', 'GBIF Catalogue of Life currently accepts Maculastrombus mutabilis; Strombus mutabilis is retained here as the historical/source label pending a separate canonical-name reconciliation.', 'The South African hobby forum is only the discovery lead; the wider range and ecology sources do not prove that the exact forum specimen was correctly identified or is suitable for home aquaria.'], reviewedOn: '2026-12-20', status: 'Research candidate — not verified for stocking advice' },
 { id: 'za-marine-diloma-sinensis', commonName: 'Rosy-base top shell', scientificName: 'Diloma sinensis', aliases: ['Diloma sinensis', 'Oxystele sinensis', 'Trochus sinensis'], waterTypes: ['Marine'], waterTypeReviewBatch: 56, waterTypeReferences: ['https://www.marineaquariumsa.com/threads/south-african-local-marine-snails.58980/', 'https://www.marineaquariumsa.com/threads/south-african-local-marine-snails.58980/'], category: 'Snails and molluscs', subcategory: 'Reef-associated snails', summary: 'Listed in a South African intertidal-snail hobby discussion as a possible grazing gastropod.', caution: 'Historical hobbyist listing only. Confirm identification, habitat, diet, temperature range and whether it survives long-term in tropical aquaria.', sourceUrl: 'https://www.marineaquariumsa.com/threads/south-african-local-marine-snails.58980/', imageStatus: 'no_match_found', imageReviewedAt: '2026-12-21', imageNotes: "No exact-species image candidate was attached in this discovery batch; continue image discovery.", batch: 14, references: ['https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=336182', 'https://www.biotaxa.org/Zootaxa/article/download/zootaxa.4049.1.1/53929#page=59', 'https://www.marineaquariumsa.com/threads/south-african-local-marine-snails.58980/'], researchNotes: ['NCBI Taxonomy treats Oxystele sinensis as the current name and lists Diloma sinensis as a homotypic synonym; retain the original candidate ID and source label for reconciliation.', 'The South African vetigastropod catalogue records the species from the Mbashe River area of the Transkei to the west coast of the Cape Peninsula, in the intertidal zone.', 'The retrieved species-level sources establish marine/intertidal occurrence and taxonomy, but do not provide enough evidence here for a detailed diet, breeding schedule or aquarium-care recommendation.', 'The forum entry remains a discovery record only; local identification of an individual specimen has not been independently verified.'], reviewedOn: '2026-12-20', status: 'Research candidate — not verified for stocking advice' },
 { id: 'za-marine-monodonta-australis', commonName: 'Forum-listed Monodonta australis', scientificName: 'Monodonta australis', waterTypes: ['Marine'], waterTypeReviewBatch: 56, waterTypeReferences: ['https://www.marineaquariumsa.com/threads/south-african-local-marine-snails.58980/', 'https://www.marineaquariumsa.com/threads/south-african-local-marine-snails.58980/'], category: 'Snails and molluscs', subcategory: 'Reef-associated snails', summary: 'Listed in a South African marine-snail discussion among potential algae-grazing species.', caution: 'Historical hobbyist listing only. Verify current taxonomy, local distribution, feeding ecology and aquarium suitability independently.', sourceUrl: 'https://www.marineaquariumsa.com/threads/south-african-local-marine-snails.58980/', imageStatus: 'no_match_found', imageReviewedAt: '2026-12-21', imageNotes: "No exact-species image candidate was attached in this discovery batch; continue image discovery.", batch: 14, references: ['https://mpaforum.org.za/wp-content/uploads/2016/08/Hluleka-MPA-Lesiak-1987.pdf#page=1', 'https://marinebiodiversity.org.bd/species/monodonta-australis/', 'https://www.marineaquariumsa.com/threads/south-african-local-marine-snails.58980/'], researchNotes: ['A South African field study identifies Monodonta australis as a conspicuous intertidal grazer on the Transkei coast, restricted in that study to the upper littoral zone.', 'The 1982–1983 study examined specimens 13–30 mm long and found approximately equal numbers of males and females; sexes are separate.', 'In the Transkei study, spawning occurred from February to June, with gonadal development increasing as sea temperatures rose and a short inactive winter period.', 'These are observations from one South African population and period; they should not be treated as a universal captive-breeding calendar or aquarium-care guide.', 'The Bangladesh biodiversity portal also lists the species as marine and gives the common name Top shell; the South African forum remains only the original discovery lead.'], reviewedOn: '2026-12-20', status: 'Research candidate — not verified for stocking advice' },
@@ -1073,11 +893,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   subcategory: "Barbs",
   waterTypes: ['Freshwater'],
   batch: 16,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: "enteromius-fasciolatus",
   commonName: "African banded barb",
@@ -1086,11 +902,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   subcategory: "Barbs",
   waterTypes: ['Freshwater'],
   batch: 16,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: "enteromius-unitaeniatus",
   commonName: "Slender barb",
@@ -1099,11 +911,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   subcategory: "Barbs",
   waterTypes: ['Freshwater'],
   batch: 16,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: "lacustricola-myaposae",
   commonName: "Natal topminnow",
@@ -1112,11 +920,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   subcategory: "Killifish",
   waterTypes: ['Freshwater'],
   batch: 16,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: "nothobranchius-rachovii",
   commonName: "Bluefin notho",
@@ -1125,11 +929,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   subcategory: "Killifish",
   waterTypes: ['Freshwater'],
   batch: 16,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: "pseudocrenilabrus-philander",
   commonName: "Southern mouthbrooder",
@@ -1138,11 +938,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   subcategory: "Cichlids",
   waterTypes: ['Freshwater'],
   batch: 16,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: "sandelia-capensis",
   commonName: "Cape kurper",
@@ -1151,11 +947,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   subcategory: "Cichlids",
   waterTypes: ['Freshwater'],
   batch: 16,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: "sandelia-bainsii",
   commonName: "Eastern Cape kurper",
@@ -1164,11 +956,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   subcategory: "Cichlids",
   waterTypes: ['Freshwater'],
   batch: 16,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: "galaxias-zebratus",
   commonName: "Cape galaxias",
@@ -1177,11 +965,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   subcategory: "Other freshwater fish",
   waterTypes: ['Freshwater'],
   batch: 16,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: "tilapia-sparrmanii",
   commonName: "Banded tilapia",
@@ -1190,11 +974,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   subcategory: "Cichlids",
   waterTypes: ['Freshwater'],
   batch: 16,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: "phenacogrammus-interruptus",
   commonName: "Congo tetra",
@@ -1203,11 +983,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   subcategory: "Tetras",
   waterTypes: ['Freshwater'],
   batch: 16,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: "pterophyllum-altum",
   commonName: "Altum angelfish",
@@ -1216,11 +992,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   subcategory: "Cichlids",
   waterTypes: ['Freshwater'],
   batch: 16,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: "pterophyllum-leopoldi",
   commonName: "Dwarf angelfish (Leopold's angelfish)",
@@ -1229,11 +1001,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   subcategory: "Cichlids",
   waterTypes: ['Freshwater'],
   batch: 16,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: "pterophyllum-scalare",
   commonName: "Freshwater angelfish",
@@ -1242,11 +1010,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   subcategory: "Cichlids",
   waterTypes: ['Freshwater'],
   batch: 16,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'hypancistrus-seideli-l333',
   commonName: 'King Tiger Pleco (L333)',
@@ -1256,11 +1020,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ['L066', 'L236', 'L287', 'L333', 'L399', 'L400', 'L470', 'King Tiger Pleco', 'Yellow Tiger Pleco', 'Network Pleco', 'Scribbled Pleco', 'Hypancistrus sp. L333', 'Hypancistrus sp. L399', 'Hypancistrus sp. L400'],
   batch: 17,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'ancistrus-sp-l519',
   commonName: 'Honeycomb Bristlenose Pleco (L519)',
@@ -1270,11 +1030,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ['L519', 'Honeycomb Bristlenose', 'Itenez Antenna Catfish', 'Ancistrus sp. Rio Iténez', 'Ancistrus sp. Kiefneri II', 'Ancistrus sp. Rio Itene'],
   batch: 17,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l001',
   commonName: 'Gold Spot Pleco',
@@ -1291,11 +1047,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   imageReviewedAt: "2026-12-21",
   imageNotes: "Exact-taxon Commons file page identifies Pterygoplichthys joselimaianus; original source is FishBase photo record; CC BY 3.0 confirmed.",
   batch: 18,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l002',
   commonName: 'Tiger Peckoltia',
@@ -1311,11 +1063,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   imageReviewedAt: "2026-12-21",
   imageNotes: "The PlanetCatfish image endpoint returned HTTP 403 in verification run 852. Retain the source/credit as a research lead, but do not display this blocked image or treat it as reusable until access and permission are confirmed.",
   batch: 18,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l003',
   commonName: 'Kieser Pleco',
@@ -1325,11 +1073,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L003"],
   batch: 18,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l004',
   commonName: 'Angelicus Pleco',
@@ -1339,11 +1083,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L004","L005","L028","L073","Angelicus Pleco"],
   batch: 18,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l006',
   commonName: 'Brown Dot Peckoltia',
@@ -1353,11 +1093,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L006"],
   batch: 18,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l007',
   commonName: 'Galaxy Pleco',
@@ -1367,11 +1103,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L007","Vampire Pleco","Tusken Pleco"],
   batch: 18,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l008',
   commonName: 'Leopard Peckoltia',
@@ -1381,11 +1113,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L008"],
   batch: 18,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l009',
   commonName: 'Smoky Peckoltia',
@@ -1395,11 +1123,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L009"],
   batch: 18,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l010',
   commonName: 'Xingu Lipbrooder',
@@ -1409,11 +1133,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L010"],
   batch: 18,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l011',
   commonName: 'Thresher Pleco',
@@ -1423,11 +1143,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L011","L035","L108","L116","Red Fin Thresher Pleco"],
   batch: 18,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l012',
   commonName: 'Gainsboro Pleco',
@@ -1437,11 +1153,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L012","L013","Orange-fin Xingu Pleco"],
   batch: 18,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l014',
   commonName: 'Goldie Pleco',
@@ -1451,11 +1163,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L014","Sunshine Pleco"],
   batch: 18,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l015',
   commonName: 'Candy Stripe Pleco',
@@ -1465,11 +1173,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L015"],
   batch: 18,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l016',
   commonName: 'Blue-spotted Pleco',
@@ -1479,11 +1183,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L016","L030","L315"],
   batch: 18,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l017',
   commonName: 'Wolverine Pleco',
@@ -1493,11 +1193,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L017"],
   batch: 18,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l018',
   commonName: 'Gold Nugget Pleco',
@@ -1507,11 +1203,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L018","L081","L085","L177","LDA60","LDA116","LDA117", 'LDA59'],
   batch: 18,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l019',
   commonName: 'Baryancistrus Pleco (L019)',
@@ -1521,11 +1213,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L019"],
   batch: 18,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l020',
   commonName: 'Spectracanthicus Pleco (L020)',
@@ -1535,11 +1223,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L020"],
   batch: 18,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l021',
   commonName: 'Common Pleco',
@@ -1549,11 +1233,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L021","L023","Common Sailfin Pleco"],
   batch: 19,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l024',
   commonName: 'Flame Pleco',
@@ -1563,11 +1243,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L024","LDA118","Red-fin Cactus Pleco"],
   batch: 19,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l025',
   commonName: 'Scarlet Pleco',
@@ -1577,11 +1253,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L025"],
   batch: 19,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l026',
   commonName: 'Baryancistrus Niveatus Pleco',
@@ -1591,11 +1263,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L026"],
   batch: 19,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l027',
   commonName: 'Royal Pleco – locality forms',
@@ -1605,11 +1273,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L027","L027a","L027b","LDA63","LDA77","LDA107","Xingu Royal Pleco","Tapajos Royal Pleco","Tocantins Royal Pleco","Teles Pires Royal Pleco"],
   batch: 19,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l029',
   commonName: 'Galaxy Pleco',
@@ -1619,11 +1283,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L029","L007","Tusken Pleco","Vampire Pleco"],
   batch: 19,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l031',
   commonName: 'Peppermint Pleco',
@@ -1633,11 +1293,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L031","L176","L300","LDA04"],
   batch: 19,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l032',
   commonName: 'Ancistrus Aguaboensis',
@@ -1647,11 +1303,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L032"],
   batch: 19,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l033',
   commonName: 'Lasiancistrus Pleco (L033)',
@@ -1661,11 +1313,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L033"],
   batch: 19,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l034',
   commonName: 'Medusa Pleco',
@@ -1675,11 +1323,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L034"],
   batch: 19,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l036',
   commonName: 'Spilomma Pleco',
@@ -1689,11 +1333,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L036"],
   batch: 19,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l037',
   commonName: 'Honeycomb Pleco',
@@ -1703,11 +1343,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L037","L037a"],
   batch: 19,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l038',
   commonName: 'Peckoltia Pleco (L038)',
@@ -1717,11 +1353,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L038"],
   batch: 19,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l039',
   commonName: 'Black Wing Pleco',
@@ -1731,11 +1363,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L039"],
   batch: 19,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l040',
   commonName: 'Harttia Surinamensis',
@@ -1745,11 +1373,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L040"],
   batch: 19,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l041',
   commonName: 'Shortspined Wing Pleco',
@@ -1759,11 +1383,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L041", 'LDA43'],
   batch: 20,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l042',
   commonName: 'Pearlscale Whiptail',
@@ -1773,11 +1393,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L042"],
   batch: 20,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l043',
   commonName: 'Ancistrus Pleco (L043)',
@@ -1787,11 +1403,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L043"],
   batch: 20,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l044',
   commonName: 'Green Broad-lip Pleco',
@@ -1801,11 +1413,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L044"],
   batch: 20,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l045',
   commonName: 'Ancistrus Pleco (L045)',
@@ -1815,11 +1423,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L045"],
   batch: 20,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l047',
   commonName: 'Magnum Pleco',
@@ -1829,11 +1433,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L047","Mango Pleco"],
   batch: 20,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l048',
   commonName: 'Golden Cloud Pleco (L048)',
@@ -1843,11 +1443,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L048"],
   batch: 20,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l049',
   commonName: 'Peckoltia Multispinis',
@@ -1857,11 +1453,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L049"],
   batch: 20,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l050',
   commonName: 'Spotted Cochliodon Pleco',
@@ -1871,11 +1463,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L050","Spotted Humpbacked Pleco"],
   batch: 20,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l051',
   commonName: 'Paraguay Pleco',
@@ -1885,11 +1473,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L051","L281"],
   batch: 20,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l052',
   commonName: 'Butterfly Pleco',
@@ -1899,11 +1483,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L052","Flounder Pleco"],
   batch: 20,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l053',
   commonName: 'Harttia Whiptail (L053)',
@@ -1913,11 +1493,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L053"],
   batch: 20,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l054',
   commonName: 'Hypostomus Pleco (L054)',
@@ -1927,11 +1503,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L054"],
   batch: 20,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l055',
   commonName: 'Peckoltia Pleco (L055)',
@@ -1941,11 +1513,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L055"],
   batch: 20,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l056',
   commonName: 'Rubber Pleco',
@@ -1955,11 +1523,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L056","Black Gudgeon Pleco"],
   batch: 20,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l057',
   commonName: 'Baryancistrus Pleco (L057)',
@@ -1969,11 +1533,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L057"],
   batch: 20,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l059',
   commonName: 'Orange-spotted Bristlenose',
@@ -1983,11 +1543,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L059"],
   batch: 20,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l060',
   commonName: 'Hypostomus Pleco (L060)',
@@ -1997,11 +1553,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L060"],
   batch: 20,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l061',
   commonName: 'Peckoltia Pleco (L061)',
@@ -2011,11 +1563,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L061"],
   batch: 20,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l062',
   commonName: 'Ancistrus Pleco (L062)',
@@ -2025,11 +1573,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L062"],
   batch: 20,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l063',
   commonName: 'Brown-finned Cactus Pleco',
@@ -2039,11 +1583,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L063"],
   batch: 21,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l064',
   commonName: 'Broad-tail Cactus Pleco',
@@ -2053,11 +1593,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L064"],
   batch: 21,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l065',
   commonName: 'Blizzard Cactus Pleco',
@@ -2067,11 +1603,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L065","Mustang Cactus Pleco"],
   batch: 21,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l067',
   commonName: 'Yellow-spotted Stream Pleco',
@@ -2081,11 +1613,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L067"],
   batch: 21,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l068',
   commonName: 'Cotton-spotted Pleco',
@@ -2095,11 +1623,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L068"],
   batch: 21,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l069',
   commonName: 'Orange-black Pleco',
@@ -2109,11 +1633,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L069"],
   batch: 21,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l070',
   commonName: 'Zombie Pleco',
@@ -2123,11 +1643,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L070"],
   batch: 21,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l071',
   commonName: 'Ancistrus Pleco (L071)',
@@ -2137,11 +1653,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L071","L181","L249"],
   batch: 21,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l072',
   commonName: 'Peckoltia Pleco (L072)',
@@ -2151,11 +1663,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L072"],
   batch: 21,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l075',
   commonName: 'Para Pleco',
@@ -2165,11 +1673,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L075","L124","L301","LDA02"],
   batch: 21,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l076',
   commonName: 'Orange-seam Pleco (L076)',
@@ -2179,11 +1683,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L076","Orange Seam Pleco"],
   batch: 21,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l077',
   commonName: 'Bruno Pleco',
@@ -2193,11 +1693,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L077","Rusty Pleco","Violet Pleco"],
   batch: 21,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l078',
   commonName: 'Hypostomus Pleco (L078)',
@@ -2207,11 +1703,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L078"],
   batch: 21,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l079',
   commonName: 'Pseudacanthicus Pleco (L079)',
@@ -2221,11 +1713,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L079"],
   batch: 21,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l080',
   commonName: 'Peckoltia Pleco (L080)',
@@ -2235,11 +1723,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L080"],
   batch: 21,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l082',
   commonName: 'Opal-spot Pleco',
@@ -2249,11 +1733,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L082","Polka-dot Cigar Pleco"],
   batch: 21,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l083',
   commonName: 'Xingu Sailfin Pleco',
@@ -2263,11 +1743,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L083"],
   batch: 21,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l084',
   commonName: 'Baryancistrus Pleco (L084)',
@@ -2277,11 +1753,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L084"],
   batch: 21,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l085',
   commonName: 'Gold Nugget Pleco',
@@ -2291,11 +1763,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L085","L018","L081","L177","LDA60","LDA116","LDA117"],
   batch: 21,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l086',
   commonName: 'Oligancistrus Pleco',
@@ -2305,11 +1773,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L086","LDA14"],
   batch: 22,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l087',
   commonName: 'Hypostomus Pleco (L087)',
@@ -2319,11 +1783,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L087"],
   batch: 22,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l088',
   commonName: 'Ancistrus Pleco (L088)',
@@ -2333,11 +1793,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L088"],
   batch: 22,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l089',
   commonName: 'Ancistrus Pleco (L089)',
@@ -2347,11 +1803,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L089"],
   batch: 22,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l090',
   commonName: 'Papa Panaque',
@@ -2361,11 +1813,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L090"],
   batch: 22,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l091',
   commonName: 'Three Beacon Pleco',
@@ -2375,11 +1823,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L091"],
   batch: 22,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l092',
   commonName: 'Woodeating Lasiancistrus',
@@ -2389,11 +1833,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L092","L194"],
   batch: 22,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l093',
   commonName: 'Blue-fin Thresher Pleco',
@@ -2403,11 +1843,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L093","L153","L195"],
   batch: 22,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l094',
   commonName: 'Cute Pleco',
@@ -2417,11 +1853,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L094","L123","Black-spotted Pleco"],
   batch: 22,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l095',
   commonName: 'Orange-cheek Pinecone Pleco',
@@ -2431,11 +1863,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L095"],
   batch: 22,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l096',
   commonName: 'Coffee-and-cream Pleco',
@@ -2445,11 +1873,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L096","L160","Spiny Monster Pleco"],
   batch: 22,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l097',
   commonName: 'Polka-dot Cactus Pleco',
@@ -2459,11 +1883,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L097"],
   batch: 22,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l099',
   commonName: 'Peckoltia Pleco (L099)',
@@ -2473,11 +1893,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L099"],
   batch: 22,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l100',
   commonName: 'Ancistrus Pleco (L100)',
@@ -2487,11 +1903,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L100","LDA75"],
   batch: 22,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l101',
   commonName: 'Hypostomus Pleco (L101)',
@@ -2501,11 +1913,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L101"],
   batch: 22,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l102',
   commonName: 'Snowball Pleco',
@@ -2515,11 +1923,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L102"],
   batch: 22,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l103',
   commonName: 'Peckoltia Pleco (L103)',
@@ -2529,11 +1933,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L103"],
   batch: 22,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l104',
   commonName: 'Clown Pleco',
@@ -2543,11 +1943,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L104","L162","LDA22"],
   batch: 22,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l105',
   commonName: 'Panaque Pleco (L105)',
@@ -2557,11 +1953,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L105"],
   batch: 22,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l106',
   commonName: 'Spotted Orange-seam Pleco',
@@ -2571,11 +1963,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L106"],
   batch: 23,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l107',
   commonName: 'Brilliant Bristlenose',
@@ -2585,11 +1973,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L107","L184"],
   batch: 23,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l109',
   commonName: 'Ecuador Pleco',
@@ -2599,11 +1983,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L109"],
   batch: 23,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l110',
   commonName: 'Red-spot Bristlenose',
@@ -2613,11 +1993,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L110","L157"],
   batch: 23,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l111',
   commonName: 'Ancistrus Pleco (L111)',
@@ -2627,11 +2003,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L111"],
   batch: 23,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l112',
   commonName: 'Hypostomus Pleco (L112)',
@@ -2641,11 +2013,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L112"],
   batch: 23,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l113',
   commonName: 'Megalancistrus Pleco',
@@ -2655,11 +2023,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L113","L234"],
   batch: 23,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l114',
   commonName: 'Leopard Cactus Pleco',
@@ -2669,11 +2033,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L114","LDA07", 'LDA73'],
   batch: 23,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l115',
   commonName: 'Mega Snowball Pleco',
@@ -2683,11 +2043,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L115","L248"],
   batch: 23,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l117',
   commonName: 'Hypostomus Pleco (L117)',
@@ -2697,11 +2053,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L117"],
   batch: 23,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l118',
   commonName: 'Hypostomus Pleco (L118)',
@@ -2711,11 +2063,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L118"],
   batch: 23,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l119',
   commonName: 'Hypostomus Pleco (L119)',
@@ -2725,11 +2073,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L119"],
   batch: 23,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l120',
   commonName: 'Starlight Bristlenose',
@@ -2739,11 +2083,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L120","L182"],
   batch: 23,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l121',
   commonName: 'Worm-line Peckoltia',
@@ -2753,11 +2093,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L121","L135","L305"],
   batch: 23,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l122',
   commonName: 'Spotted Orange-seam Pleco',
@@ -2767,11 +2103,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L122"],
   batch: 23,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l125',
   commonName: 'Ancistrus Pleco (L125)',
@@ -2781,11 +2113,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L125","L150"],
   batch: 23,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l126',
   commonName: 'Large-snouted Pleco',
@@ -2795,11 +2123,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L126"],
   batch: 24,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l127',
   commonName: 'Ancistrini Pleco (L127)',
@@ -2809,11 +2133,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L127","L207"],
   batch: 24,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l128',
   commonName: 'Blue Phantom Pleco',
@@ -2823,11 +2143,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L128"],
   batch: 24,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l129',
   commonName: 'Colombian Zebra Pleco',
@@ -2837,11 +2153,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L129"],
   batch: 24,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l130',
   commonName: 'Hypostomus Pleco (L130)',
@@ -2851,11 +2163,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L130"],
   batch: 24,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l131',
   commonName: 'Hypostomus Pleco (L131)',
@@ -2865,11 +2173,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L131"],
   batch: 24,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l132',
   commonName: 'Hypostomus Pleco (L132)',
@@ -2879,11 +2183,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L132"],
   batch: 24,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l133',
   commonName: 'Golden Cloud Pleco',
@@ -2893,11 +2193,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L133"],
   batch: 24,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l136',
   commonName: 'Angelicus Pleco (L136 group)',
@@ -2907,11 +2203,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L136","L136a","L136b","LDA05","LDA06"],
   batch: 24,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l137',
   commonName: 'Blue-eyed Red-fin Pleco',
@@ -2921,11 +2213,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L137"],
   batch: 24,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l138',
   commonName: 'Hypostomus Pleco (L138)',
@@ -2935,11 +2223,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L138"],
   batch: 24,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l139',
   commonName: 'Hypostomus Pleco (L139)',
@@ -2949,11 +2233,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L139"],
   batch: 24,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l140',
   commonName: 'Peckoltia Pleco (L140)',
@@ -2963,11 +2243,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L140","LDA61","LDA62"],
   batch: 24,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l141',
   commonName: 'Ghost Pleco',
@@ -2977,11 +2253,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L141","L215"],
   batch: 24,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l142',
   commonName: 'Big White-spot Pleco',
@@ -2991,11 +2263,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L142","LDA33"],
   batch: 24,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l143',
   commonName: 'Lasiancistrus Pleco (L143)',
@@ -3005,11 +2273,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L143"],
   batch: 24,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l144',
   commonName: 'Black-eyed Yellow Bristlenose',
@@ -3019,11 +2283,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L144"],
   batch: 24,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l145',
   commonName: 'Hypostomus Pleco (L145)',
@@ -3033,11 +2293,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L145"],
   batch: 24,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l146',
   commonName: 'Bola Pleco',
@@ -3047,11 +2303,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L146","L232","LDA30"],
   batch: 25,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l147',
   commonName: 'Peckoltia Pleco (L147)',
@@ -3061,11 +2313,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L147"],
   batch: 25,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l148',
   commonName: 'Ancistrus Pleco (L148)',
@@ -3075,11 +2323,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L148"],
   batch: 25,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l149',
   commonName: 'Ancistrus Pleco (L149)',
@@ -3089,11 +2333,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L149"],
   batch: 25,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l151',
   commonName: 'Flat-head Pleco',
@@ -3103,11 +2343,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L151","L216"],
   batch: 25,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l152',
   commonName: 'Pineapple Pleco',
@@ -3117,11 +2353,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L152"],
   batch: 25,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l154',
   commonName: 'Pterygoplichthys Pleco (L154)',
@@ -3131,11 +2363,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L154"],
   batch: 25,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l155',
   commonName: 'Lyretail Pleco',
@@ -3145,11 +2373,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L155"],
   batch: 25,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l156',
   commonName: 'Ancistrus Pleco (L156)',
@@ -3159,11 +2383,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L156"],
   batch: 25,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l158',
   commonName: 'Hypancistrus Pleco (L158)',
@@ -3173,11 +2393,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L158"],
   batch: 25,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l159',
   commonName: 'Ancistrus Pleco (L159)',
@@ -3187,11 +2403,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L159"],
   batch: 25,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l161',
   commonName: 'Hypostomus Honeycomb Pleco',
@@ -3201,11 +2413,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L161","L037","L037a"],
   batch: 25,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l163',
   commonName: 'Big-spot Peckoltia',
@@ -3215,11 +2423,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L163"],
   batch: 25,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l164',
   commonName: 'Maze Pleco',
@@ -3229,11 +2433,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L164"],
   batch: 25,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l165',
   commonName: 'Sailfin Pleco',
@@ -3243,11 +2443,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L165"],
   batch: 25,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l166',
   commonName: 'Hypostomus Pleco (L166)',
@@ -3257,11 +2453,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L166"],
   batch: 26,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l167',
   commonName: "Weber's Pleco",
@@ -3271,11 +2463,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L167"],
   batch: 26,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l168',
   commonName: 'Butterfly Pleco',
@@ -3285,11 +2473,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L168","Flounder Pleco"],
   batch: 26,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l169',
   commonName: 'Gold-stripe Panaque',
@@ -3299,11 +2483,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L169","LDA01","Gold Stripe Panaque","Rio Negro Tiger Panaque"],
   batch: 26,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l170',
   commonName: 'Peckoltia Pleco (L170)',
@@ -3313,11 +2493,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L170"],
   batch: 26,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l171',
   commonName: 'Grey-spotted Hook Pleco',
@@ -3327,11 +2503,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L171","LDA15"],
   batch: 26,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l172',
   commonName: 'Big White-spot Pleco (L172)',
@@ -3341,11 +2513,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L172","LDA33"],
   batch: 26,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l173',
   commonName: 'Wavy Zebra Pleco',
@@ -3355,11 +2523,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L173"],
   batch: 26,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l173b',
   commonName: 'Thin-striped Zebra Pleco',
@@ -3369,11 +2533,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L173b"],
   batch: 26,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l174',
   commonName: 'Spotted Zebra Pleco',
@@ -3383,11 +2543,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L174"],
   batch: 26,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l175',
   commonName: 'Spectracanthicus Pleco (L175)',
@@ -3397,11 +2553,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L175"],
   batch: 26,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l178',
   commonName: 'Red-fin Lasiancistrus',
@@ -3411,11 +2563,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L178"],
   batch: 26,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l179',
   commonName: 'Pseudacanthicus Pleco (L179)',
@@ -3425,11 +2573,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L179"],
   batch: 26,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l180',
   commonName: 'Ancistrus Pleco (L180)',
@@ -3439,11 +2583,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L180"],
   batch: 26,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l183',
   commonName: 'Starlight Bristlenose Catfish',
@@ -3453,11 +2593,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L183"],
   batch: 26,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l186',
   commonName: 'Pseudacanthicus Pleco (L186)',
@@ -3467,11 +2603,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L186"],
   batch: 27,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l187-a',
   commonName: 'Black-finned Rubbernose Pleco',
@@ -3481,11 +2613,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L187","L187"],
   batch: 27,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l187-b',
   commonName: "Pears' Rubbernose Pleco",
@@ -3495,11 +2623,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L187","L187"],
   batch: 27,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l187-c',
   commonName: 'White-spot Rubbernose Pleco',
@@ -3509,11 +2633,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L187","L187"],
   batch: 27,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l187b',
   commonName: 'Blonde Rubbernose Bulldog Pleco',
@@ -3523,11 +2643,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L187b","L444"],
   batch: 27,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l188',
   commonName: 'Light Rubbernose Pleco',
@@ -3537,11 +2653,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L188"],
   batch: 27,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l189',
   commonName: 'Banded Pancake Pleco',
@@ -3551,11 +2663,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L189"],
   batch: 27,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l190',
   commonName: 'Royal Pleco',
@@ -3565,11 +2673,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L190"],
   batch: 27,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l191',
   commonName: 'Dull-eyed Royal Pleco',
@@ -3579,11 +2683,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L191"],
   batch: 27,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l192',
   commonName: 'Hypostomus Pleco (L192)',
@@ -3593,11 +2693,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L192"],
   batch: 27,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l193',
   commonName: 'Velour Pleco',
@@ -3607,11 +2703,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L193"],
   batch: 27,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l196',
   commonName: 'Fatamorgana Pleco',
@@ -3621,11 +2713,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L196"],
   batch: 27,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l197',
   commonName: 'Non-spot Pleco',
@@ -3635,11 +2723,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L197"],
   batch: 27,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l198',
   commonName: 'Copper Pleco',
@@ -3649,11 +2733,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L198"],
   batch: 27,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l199',
   commonName: 'Hypancistrus Furunculus Pleco',
@@ -3663,11 +2743,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L199"],
   batch: 27,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l200-a',
   commonName: 'Hi-fin Green Phantom Pleco',
@@ -3677,11 +2753,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L200","L200"],
   batch: 27,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l200-b',
   commonName: 'Green Phantom Pleco',
@@ -3691,11 +2763,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L200","L200","Lemon-spotted Green Pleco"],
   batch: 27,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l201',
   commonName: 'Colombian Snowball Pleco',
@@ -3705,11 +2773,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L201"],
   batch: 27,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l202',
   commonName: 'Short-lined Peckoltia',
@@ -3719,11 +2783,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L202","LDA57","LDA79"],
   batch: 28,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l203',
   commonName: 'Titanic Pleco',
@@ -3733,11 +2793,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L203","LDA65","Volkswagen Pleco"],
   batch: 28,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l205',
   commonName: 'Peckoltia Pleco (L205)',
@@ -3747,11 +2803,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L205"],
   batch: 28,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l206',
   commonName: 'Panaque Pleco (L206)',
@@ -3761,11 +2813,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L206","LDA26"],
   batch: 28,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l208',
   commonName: 'Ancistrini Pleco (L208)',
@@ -3775,11 +2823,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L208"],
   batch: 28,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l209',
   commonName: 'Peckoltia Pleco (L209)',
@@ -3789,11 +2833,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L209"],
   batch: 28,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l210',
   commonName: 'Ancistrini Pleco (L210)',
@@ -3803,11 +2843,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L210"],
   batch: 28,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l211',
   commonName: 'Peckoltia Pleco (L211)',
@@ -3817,11 +2853,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L211","L295"],
   batch: 28,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l212',
   commonName: 'Hooked Pleco',
@@ -3831,11 +2863,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L212"],
   batch: 28,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l213',
   commonName: 'Ancistrus Pleco (L213)',
@@ -3845,11 +2873,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L213"],
   batch: 28,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l214',
   commonName: 'Peckoltia Pleco (L214)',
@@ -3859,11 +2883,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L214"],
   batch: 28,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l217',
   commonName: 'Spotted Baleen Pleco',
@@ -3873,11 +2893,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L217"],
   batch: 28,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l218',
   commonName: 'Peckoltia Pleco (L218)',
@@ -3887,11 +2903,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L218","L247"],
   batch: 28,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l219',
   commonName: 'Baryancistrus Hadrostomus',
@@ -3901,11 +2913,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L219"],
   batch: 28,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l220',
   commonName: 'Lemon-spotted Pleco',
@@ -3915,11 +2923,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L220"],
   batch: 28,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l221',
   commonName: 'Green Flathead Pleco',
@@ -3929,11 +2933,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L221","L223"],
   batch: 28,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l222',
   commonName: 'Rio Paru Hypostomus',
@@ -3943,11 +2943,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L222"],
   batch: 29,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l223',
   commonName: 'Rio Paru Flathead Pleco',
@@ -3957,11 +2953,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L223","L221"],
   batch: 29,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l224',
   commonName: 'Cuiabá Hypostomus',
@@ -3971,11 +2963,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L224","L233","LDA09"],
   batch: 29,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l225',
   commonName: 'Big White-spot Bulldog Pleco',
@@ -3985,11 +2973,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L225","Big White-spot Bulldog"],
   batch: 29,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l226',
   commonName: 'Iquitos Tiger Pleco',
@@ -3999,11 +2983,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L226","LDA26","Panaque changae"],
   batch: 29,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l227',
   commonName: 'Ucayali Hypostomus (Pucallpa)',
@@ -4013,11 +2993,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L227"],
   batch: 29,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l228',
   commonName: 'Yavarí Lasiancistrus',
@@ -4027,11 +3003,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L228"],
   batch: 29,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l229',
   commonName: 'Ucayali Hypostomus (Requena)',
@@ -4041,11 +3013,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L229"],
   batch: 29,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l230',
   commonName: 'Putumayo Peckoltia',
@@ -4055,11 +3023,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L230"],
   batch: 29,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l231',
   commonName: 'Ucayali Hypostomus (L231)',
@@ -4069,11 +3033,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L231"],
   batch: 29,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l232',
   commonName: 'Bola Pleco',
@@ -4083,11 +3043,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L232","L146","LDA30","Peckoltia ucayalensis"],
   batch: 29,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l233',
   commonName: 'Cuiabá Hypostomus (L233)',
@@ -4097,11 +3053,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L233"],
   batch: 29,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l234',
   commonName: 'Dragon Hi-fin Pleco',
@@ -4111,11 +3063,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L234","L113"],
   batch: 29,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l235',
   commonName: 'Flyer Cat',
@@ -4125,11 +3073,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L235"],
   batch: 29,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l237',
   commonName: 'Putumayo Ancistrus',
@@ -4139,11 +3083,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L237"],
   batch: 29,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l238',
   commonName: 'Brook Pleco',
@@ -4153,11 +3093,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L238","LDA40"],
   batch: 29,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l239',
   commonName: 'Blue Panaque',
@@ -4167,11 +3103,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L239"],
   batch: 29,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l240',
   commonName: 'Orinoco Vampire Pleco',
@@ -4181,11 +3113,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L240"],
   batch: 29,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l241',
   commonName: 'Orinoco Vampire Pleco (L241)',
@@ -4195,11 +3123,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L241"],
   batch: 29,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l242',
   commonName: 'Ventuari Hypostomus',
@@ -4209,11 +3133,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L242"],
   batch: 30,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l243',
   commonName: "Werneke's Pleco",
@@ -4223,11 +3143,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L243","LDA86","Ancistomus wernekei"],
   batch: 30,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l244',
   commonName: 'Yellow-seam Flounder Pleco',
@@ -4237,11 +3153,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L244"],
   batch: 30,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l245',
   commonName: 'São Francisco Hypostomus (L245)',
@@ -4251,11 +3163,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L245"],
   batch: 30,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l246',
   commonName: 'São Francisco Hypostomus (L246)',
@@ -4265,11 +3173,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L246"],
   batch: 30,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l247',
   commonName: 'Peckoltia Pleco (L247)',
@@ -4279,11 +3183,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L247","L218"],
   batch: 30,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l248',
   commonName: 'Mega Snowball Pleco',
@@ -4293,11 +3193,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L248","L115"],
   batch: 30,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l250',
   commonName: 'Iriri Hypancistrus',
@@ -4307,11 +3203,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L250"],
   batch: 30,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l251',
   commonName: 'Cumina Pseudancistrus',
@@ -4321,11 +3213,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L251"],
   batch: 30,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l252',
   commonName: 'Xingu Ancistrini Pleco',
@@ -4335,11 +3223,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L252"],
   batch: 30,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l253',
   commonName: 'Thousand-spots Pleco',
@@ -4349,11 +3233,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L253"],
   batch: 30,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l254',
   commonName: 'São Félix Spectracanthicus',
@@ -4363,11 +3243,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L254"],
   batch: 30,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l255',
   commonName: 'Spotted Medusa Pleco',
@@ -4377,11 +3253,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L255"],
   batch: 30,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l256',
   commonName: 'Dotted Snake Pleco',
@@ -4391,11 +3263,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L256"],
   batch: 30,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l257',
   commonName: 'Tiger Pseudolithoxus',
@@ -4405,11 +3273,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L257"],
   batch: 30,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l258',
   commonName: 'Iriri Parancistrus',
@@ -4419,11 +3283,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L258"],
   batch: 30,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l259',
   commonName: 'Yellow-seam Stream Pleco',
@@ -4433,11 +3293,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L259","LDA32"],
   batch: 30,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l260',
   commonName: 'Queen Arabesque Pleco',
@@ -4447,11 +3303,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L260"],
   batch: 30,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l261',
   commonName: 'Long-spined Stream Pleco',
@@ -4461,11 +3313,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L261"],
   batch: 30,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l262',
   commonName: 'Tapajós Hypancistrus (L262)',
@@ -4475,11 +3323,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L262"],
   batch: 31,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l263',
   commonName: 'Tapajós Leporacanthicus',
@@ -4489,11 +3333,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L263"],
   batch: 31,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l264',
   commonName: 'Sultan Pleco',
@@ -4503,11 +3343,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L264"],
   batch: 31,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l265',
   commonName: 'Tapajós Peckoltia',
@@ -4517,11 +3353,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L265","LDA84"],
   batch: 31,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l266',
   commonName: 'Pachitea Hypostomus',
@@ -4531,11 +3363,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L266"],
   batch: 31,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l267',
   commonName: 'Yanesha Bristlenose',
@@ -4545,11 +3373,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L267"],
   batch: 31,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l268',
   commonName: 'Tapajós Ancistrini Pleco',
@@ -4559,11 +3383,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L268"],
   batch: 31,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l269',
   commonName: 'Non-spot Pleco',
@@ -4573,11 +3393,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L269"],
   batch: 31,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l270',
   commonName: 'Chocolate Zebra Pleco',
@@ -4587,11 +3403,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L270","L307","LDA76","Chocolate Zebra Pleco","Tapajós Zebra Pleco"],
   batch: 31,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l271',
   commonName: 'Tapajós Panaqolus',
@@ -4601,11 +3413,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L271"],
   batch: 31,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l272',
   commonName: 'Tocantins Panaqolus',
@@ -4615,11 +3423,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L272"],
   batch: 31,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l273',
   commonName: 'Titanicus Cactus Pleco',
@@ -4629,11 +3433,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L273"],
   batch: 31,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l274',
   commonName: 'Tocantins Baryancistrus',
@@ -4643,11 +3443,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L274"],
   batch: 31,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l275',
   commonName: 'Tapajós Pseudacanthicus',
@@ -4657,11 +3453,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L275"],
   batch: 31,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l276',
   commonName: 'Bloodfin Bulldog Pleco',
@@ -4671,11 +3463,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L276"],
   batch: 31,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l277',
   commonName: 'Roundhead Rubbernose Pleco',
@@ -4685,11 +3473,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L277"],
   batch: 31,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l278',
   commonName: 'Apure Tiger Pleco',
@@ -4699,11 +3483,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L278"],
   batch: 31,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l279',
   commonName: 'Huacamayo Dwarf Ancistrus',
@@ -4713,11 +3493,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L279","LDA58"],
   batch: 31,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l280',
   commonName: 'Dwarf Spiny Pleco',
@@ -4727,11 +3503,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L280","Hypancistrus vandragti"],
   batch: 31,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l282',
   commonName: 'King Galaxy Cactus Pleco',
@@ -4741,11 +3513,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L282"],
   batch: 32,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l283',
   commonName: 'Tapajós Cactus Pleco (L283)',
@@ -4755,11 +3523,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L283"],
   batch: 32,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l284',
   commonName: 'São Francisco Hypostomus (L284)',
@@ -4769,11 +3533,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L284"],
   batch: 32,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l285',
   commonName: 'São Francisco Hypostomus (L285)',
@@ -4783,11 +3543,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L285"],
   batch: 32,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l286',
   commonName: 'São Francisco Hypostomus (L286)',
@@ -4797,11 +3553,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L286"],
   batch: 32,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l288',
   commonName: 'Curuá-Una Peckoltia',
@@ -4811,11 +3563,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L288"],
   batch: 32,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l289',
   commonName: 'Curuá-Una Ancistrus',
@@ -4825,11 +3573,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L289"],
   batch: 32,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l290',
   commonName: 'Mega Cupu Pleco',
@@ -4839,11 +3583,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L290"],
   batch: 32,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l291',
   commonName: 'Mega Cupu Pleco (L291)',
@@ -4853,11 +3593,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L291","L290"],
   batch: 32,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l292',
   commonName: 'Ancistrus Pleco (L292)',
@@ -4867,11 +3603,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L292"],
   batch: 32,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l293',
   commonName: 'Ancistrus Pleco (L293)',
@@ -4881,11 +3613,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L293"],
   batch: 32,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l294',
   commonName: 'Galaxy Vampire Pleco',
@@ -4895,11 +3623,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L294"],
   batch: 32,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l295',
   commonName: 'Peckoltia Pleco (L295)',
@@ -4909,11 +3633,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L295","L211"],
   batch: 32,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l296',
   commonName: 'Panaque Pleco (L296)',
@@ -4923,11 +3643,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L296"],
   batch: 32,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l297',
   commonName: 'Hypancistrus Pleco (L297)',
@@ -4937,11 +3653,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L297"],
   batch: 32,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l298',
   commonName: 'Hypostomus Pleco (L298)',
@@ -4951,11 +3663,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L298"],
   batch: 32,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l299',
   commonName: 'Panaqolus Pleco (L299)',
@@ -4965,11 +3673,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L299"],
   batch: 32,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l300',
   commonName: 'Peppermint Pleco',
@@ -4979,11 +3683,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L300","L031","L176","LDA04", 'LDA48'],
   batch: 32,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l301',
   commonName: 'Para Pleco',
@@ -4993,11 +3693,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L301","L075","L124","LDA02"],
   batch: 32,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l302',
   commonName: "Schomburgk's Lasiancistrus",
@@ -5007,11 +3703,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L302"],
   batch: 33,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l303',
   commonName: 'Macushi Pleco',
@@ -5021,11 +3713,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L303"],
   batch: 33,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l304',
   commonName: 'Nudiceps Bristlenose',
@@ -5035,11 +3723,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L304"],
   batch: 33,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l306',
   commonName: 'Takutu Tiger Panaque',
@@ -5049,11 +3733,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L306","LDA64"],
   batch: 33,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l308',
   commonName: 'Aripuanã Hypostomus',
@@ -5063,11 +3743,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L308"],
   batch: 33,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l309',
   commonName: 'Tapajós Ancistrus',
@@ -5077,11 +3753,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L309"],
   batch: 33,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l310',
   commonName: 'Cuiabá Cochliodon Pleco',
@@ -5091,11 +3763,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L310","LDA51"],
   batch: 33,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l311',
   commonName: 'Bahia Hypostomus',
@@ -5105,11 +3773,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L311"],
   batch: 33,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l312',
   commonName: 'Columbia Brown Lasiancistrus',
@@ -5119,11 +3783,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L312","LDA71"],
   batch: 33,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l313',
   commonName: 'Xingu Sailfin Pleco',
@@ -5133,11 +3793,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L313"],
   batch: 33,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l314',
   commonName: 'Curuá-Una Vampire Pleco',
@@ -5147,11 +3803,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L314","LDA56"],
   batch: 33,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l316',
   commonName: 'Jari Zebra Pleco',
@@ -5161,11 +3813,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L316"],
   batch: 33,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l317',
   commonName: 'Spotted Jari Pleco',
@@ -5175,11 +3823,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L317"],
   batch: 33,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l318',
   commonName: 'Jari Arabesque Pleco',
@@ -5189,11 +3833,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L318"],
   batch: 33,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l319',
   commonName: 'Jari Baryancistrus',
@@ -5203,11 +3843,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L319"],
   batch: 33,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l320',
   commonName: 'Black Cactus Pleco',
@@ -5217,11 +3853,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L320"],
   batch: 33,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l321',
   commonName: 'Tapajós Stream Pleco',
@@ -5231,11 +3863,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L321"],
   batch: 33,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l322',
   commonName: 'Guamá Lasiancistrus',
@@ -5245,11 +3873,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L322"],
   batch: 34,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l323',
   commonName: 'Jari Baryancistrus (L323)',
@@ -5259,11 +3883,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L323"],
   batch: 34,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l324',
   commonName: 'Jari Baryancistrus (L324)',
@@ -5273,11 +3893,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L324"],
   batch: 34,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l325',
   commonName: 'Ancistrus Pleco (L325)',
@@ -5287,11 +3903,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L325"],
   batch: 34,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l326',
   commonName: 'Jari Leporacanthicus',
@@ -5301,11 +3913,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L326"],
   batch: 34,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l327',
   commonName: 'Ancistrus Pleco (L327)',
@@ -5315,11 +3923,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L327"],
   batch: 34,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l328',
   commonName: 'Green-spotted Plane Pleco',
@@ -5329,11 +3933,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L328"],
   batch: 34,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l329',
   commonName: 'Peru Orange Lyretail Panaque',
@@ -5343,11 +3943,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L329","LDA27","LDA28"],
   batch: 34,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l330',
   commonName: 'Watermelon Pleco',
@@ -5357,11 +3953,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L330"],
   batch: 34,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l331',
   commonName: 'Hypostomus Pleco (L331)',
@@ -5371,11 +3963,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L331"],
   batch: 34,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l332',
   commonName: 'Parancistrus Pleco (L332)',
@@ -5385,11 +3973,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L332"],
   batch: 34,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l337',
   commonName: 'Lasiancistrus Pleco (L337)',
@@ -5399,11 +3983,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L337"],
   batch: 34,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l338',
   commonName: 'Violet Ancistrus',
@@ -5413,11 +3993,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L338","LDA16"],
   batch: 34,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l339',
   commonName: 'Lunaorum Hypancistrus',
@@ -5427,11 +4003,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L339"],
   batch: 34,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l340',
   commonName: 'Mega Clown Pleco',
@@ -5441,11 +4013,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L340", 'LDA19'],
   batch: 34,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l341',
   commonName: 'Panaque Pleco (L341)',
@@ -5455,11 +4023,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L341"],
   batch: 34,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l342',
   commonName: 'Iquitos Hypostomus',
@@ -5469,11 +4033,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L342"],
   batch: 35,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l343',
   commonName: 'Jari Cactus Pleco',
@@ -5483,11 +4043,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L343"],
   batch: 35,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l344',
   commonName: 'Jari Ancistrus',
@@ -5497,11 +4053,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L344"],
   batch: 35,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l345',
   commonName: 'Rio do Pará Zebra Pleco',
@@ -5511,11 +4063,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L345"],
   batch: 35,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l346',
   commonName: 'Rio do Pará Hypostomus',
@@ -5525,11 +4073,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L346"],
   batch: 35,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l347',
   commonName: 'Pará Sailfin Pleco',
@@ -5539,11 +4083,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L347"],
   batch: 35,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l348',
   commonName: 'Huallaga Chaetostoma',
@@ -5553,11 +4093,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L348"],
   batch: 35,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l349',
   commonName: 'Huallaga Ancistrus',
@@ -5567,11 +4103,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L349","LDA45"],
   batch: 35,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l350',
   commonName: 'Coal Pleco',
@@ -5581,11 +4113,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L350","Coal Pleco","Peruvian Lyretail"],
   batch: 35,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l351',
   commonName: 'Huallaga Panaqolus',
@@ -5595,11 +4123,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L351"],
   batch: 35,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l352',
   commonName: 'Iriri Ancistrus (L352)',
@@ -5609,11 +4133,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L352"],
   batch: 35,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l353',
   commonName: 'Night Sky Pleco',
@@ -5623,11 +4143,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L353"],
   batch: 35,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l354',
   commonName: 'Brick Pleco',
@@ -5637,11 +4153,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L354","Brick Pleco"],
   batch: 35,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l355',
   commonName: 'Tocantins Ancistrus',
@@ -5651,11 +4163,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L355"],
   batch: 35,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l356',
   commonName: 'Hypostomus Pleco (L356)',
@@ -5665,11 +4173,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L356"],
   batch: 35,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l357',
   commonName: 'Ancistrus Pleco (L357)',
@@ -5679,11 +4183,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L357"],
   batch: 35,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l358',
   commonName: 'Peckoltia Pleco (L358)',
@@ -5693,11 +4193,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L358"],
   batch: 35,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l359',
   commonName: 'Jamanxim Ancistrus',
@@ -5707,11 +4203,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L359"],
   batch: 35,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l360',
   commonName: 'Yellow-fin Hypostomus',
@@ -5721,11 +4213,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L360"],
   batch: 35,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l361',
   commonName: 'Spotted Hook Pleco',
@@ -5735,11 +4223,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L361"],
   batch: 35,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l362',
   commonName: 'Spotted Sawdust Pleco',
@@ -5749,11 +4233,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L362"],
   batch: 36,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l363',
   commonName: 'Jamanxim Oligancistrus',
@@ -5763,11 +4243,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L363"],
   batch: 36,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l364',
   commonName: 'Jamanxim Baryancistrus',
@@ -5777,11 +4253,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L364"],
   batch: 36,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l365',
   commonName: 'Jamanxim Lasiancistrus',
@@ -5791,11 +4263,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L365"],
   batch: 36,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l366',
   commonName: 'Tapajós Hypostomus (L366)',
@@ -5805,11 +4273,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L366"],
   batch: 36,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l367',
   commonName: 'Rurópolis Hypostomus',
@@ -5819,11 +4283,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L367"],
   batch: 36,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l368',
   commonName: 'Moon Pleco',
@@ -5833,11 +4293,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L368"],
   batch: 36,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l369',
   commonName: 'Itaituba Ancistrus',
@@ -5847,11 +4303,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L369"],
   batch: 36,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l370',
   commonName: 'Tapajós Ancistrus (L370)',
@@ -5861,11 +4313,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L370"],
   batch: 36,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l371',
   commonName: 'Orange-fin Bristlenose',
@@ -5875,11 +4323,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L371"],
   batch: 36,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l372',
   commonName: 'Slate Bristlenose',
@@ -5889,11 +4333,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L372"],
   batch: 36,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l373',
   commonName: 'Anapu Oligancistrus',
@@ -5903,11 +4343,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L373"],
   batch: 36,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l374',
   commonName: 'Anapu Tiger Panaque',
@@ -5917,11 +4353,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L374"],
   batch: 36,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l375',
   commonName: 'Anapu Cactus Pleco',
@@ -5931,11 +4363,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L375"],
   batch: 36,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l376',
   commonName: 'Mazaruni Stream Pleco',
@@ -5945,11 +4373,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L376"],
   batch: 36,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l377',
   commonName: 'Prince Tiger Pleco',
@@ -5959,11 +4383,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L377","LDA18","Prince Tiger Pleco"],
   batch: 36,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l378',
   commonName: 'Gurupi Ancistrus',
@@ -5973,11 +4393,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L378", 'LDA44'],
   batch: 36,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l379',
   commonName: 'Gurupi Hypostomus',
@@ -5987,11 +4403,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L379"],
   batch: 36,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l380',
   commonName: 'Gurupi Cactus Pleco',
@@ -6001,11 +4413,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L380"],
   batch: 36,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l381',
   commonName: 'Gurupi Hypostomus (L381)',
@@ -6015,11 +4423,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L381"],
   batch: 36,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l382',
   commonName: 'Gurupi Peckoltia',
@@ -6029,11 +4433,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L382"],
   batch: 37,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l383',
   commonName: 'Trombetas Stream Pleco',
@@ -6043,11 +4443,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L383"],
   batch: 37,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l384',
   commonName: 'Trombetas Baryancistrus',
@@ -6057,11 +4453,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L384"],
   batch: 37,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l385',
   commonName: 'Green Flyer Pleco',
@@ -6071,11 +4463,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L385","L492"],
   batch: 37,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l386',
   commonName: 'Magdalena Lasiancistrus',
@@ -6085,11 +4473,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L386"],
   batch: 37,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l387',
   commonName: 'Tangerine Tiger Pleco',
@@ -6099,11 +4483,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L387"],
   batch: 37,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l388',
   commonName: 'Cuiabá Hypostomus (L388)',
@@ -6113,11 +4493,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L388"],
   batch: 37,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l389',
   commonName: 'Cuiabá Hypostomus (L389)',
@@ -6127,11 +4503,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L389"],
   batch: 37,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l390',
   commonName: 'Peckoltoides Hypostomus',
@@ -6141,11 +4513,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L390"],
   batch: 37,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l391',
   commonName: 'Curuá Starry-sky Pleco',
@@ -6155,11 +4523,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L391"],
   batch: 37,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l392',
   commonName: 'Madre de Dios Ancistrus (L392)',
@@ -6169,11 +4533,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L392"],
   batch: 37,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l393',
   commonName: 'Madre de Dios Ancistrus (L393)',
@@ -6183,11 +4543,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L393"],
   batch: 37,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l394',
   commonName: 'Madre de Dios Hypostominae',
@@ -6197,11 +4553,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L394"],
   batch: 37,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l395',
   commonName: 'Madeira Panaqolus',
@@ -6211,11 +4563,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L395"],
   batch: 37,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l396',
   commonName: 'Tambopata Ancistrus',
@@ -6225,11 +4573,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L396"],
   batch: 37,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l397',
   commonName: 'Tangerine Tiger Panaqolus',
@@ -6239,11 +4583,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L397"],
   batch: 37,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l398',
   commonName: 'Tanke Tiger Pleco',
@@ -6253,11 +4593,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L398"],
   batch: 37,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l401',
   commonName: 'Hypancistrus Pleco (L401)',
@@ -6267,11 +4603,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L401"],
   batch: 37,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l402',
   commonName: 'Zuata Bulldog Pleco',
@@ -6281,11 +4613,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L402","Chaetostoma cf. joropo"],
   batch: 38,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l403',
   commonName: 'Anapu Panaqolus',
@@ -6295,11 +4623,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L403"],
   batch: 38,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l404',
   commonName: 'Margarita Pleco',
@@ -6309,11 +4633,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L404"],
   batch: 38,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l405',
   commonName: 'Madeira Peckoltia',
@@ -6323,11 +4643,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L405"],
   batch: 38,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l406',
   commonName: 'Hystrix Cactus Pleco',
@@ -6337,11 +4653,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L406"],
   batch: 38,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l407',
   commonName: 'Giant Hystrix Cactus Pleco',
@@ -6351,11 +4663,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L407"],
   batch: 38,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l408',
   commonName: 'Patía Rubbernose Pleco',
@@ -6365,11 +4673,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L408"],
   batch: 38,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l409',
   commonName: 'Cauca Rubbernose Pleco',
@@ -6379,11 +4683,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L409"],
   batch: 38,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l410',
   commonName: 'Jari Hypancistrus (L410)',
@@ -6393,11 +4693,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L410"],
   batch: 38,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l411',
   commonName: 'Jari Hypancistrus (L411)',
@@ -6407,11 +4703,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L411"],
   batch: 38,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l412',
   commonName: 'Jauari Rubbernose Pleco',
@@ -6421,11 +4713,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L412"],
   batch: 38,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l413',
   commonName: 'Oriental Rubbernose Pleco',
@@ -6435,11 +4723,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L413"],
   batch: 38,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l414',
   commonName: 'Curuá Rubbernose Pleco',
@@ -6449,11 +4733,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L414"],
   batch: 38,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l415',
   commonName: 'Paru Rubbernose Pleco',
@@ -6463,11 +4743,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L415"],
   batch: 38,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l416',
   commonName: 'Maicuru Rubbernose Pleco',
@@ -6477,11 +4753,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L416"],
   batch: 38,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l417',
   commonName: 'Xingu Spectracanthicus',
@@ -6491,11 +4763,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L417","Oligancistrus sp."],
   batch: 38,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l418',
   commonName: 'Huallaga Titan Panaque',
@@ -6505,11 +4773,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L418"],
   batch: 38,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l419',
   commonName: 'Marabá Hypostomus',
@@ -6519,11 +4783,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L419"],
   batch: 38,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l420',
   commonName: 'Marabá Cactus Pleco',
@@ -6533,11 +4793,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L420"],
   batch: 38,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l421',
   commonName: 'Inhuçu Bristlenose',
@@ -6547,11 +4803,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L421"],
   batch: 38,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l422',
   commonName: 'Xavante Stream Pleco',
@@ -6561,11 +4813,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L422"],
   batch: 39,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l423',
   commonName: 'Portel Bristlenose',
@@ -6575,11 +4823,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L423"],
   batch: 39,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l424',
   commonName: 'Portel Peckoltia',
@@ -6589,11 +4833,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L424"],
   batch: 39,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l425',
   commonName: 'Maquía Tiger Panaqolus',
@@ -6603,11 +4843,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L425"],
   batch: 39,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l426',
   commonName: 'Marañón Spotted Panaqolus',
@@ -6617,11 +4853,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L426"],
   batch: 39,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l427',
   commonName: 'Jatapu Leopard Cactus Pleco',
@@ -6631,11 +4863,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L427"],
   batch: 39,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l428',
   commonName: 'Curuá Hypancistrus (L428)',
@@ -6645,11 +4873,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L428"],
   batch: 39,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l429',
   commonName: 'Jatapu Hypancistrus',
@@ -6659,11 +4883,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L429"],
   batch: 39,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l430',
   commonName: 'Jatapu Peckoltia',
@@ -6673,11 +4893,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L430","Ancistomus sp."],
   batch: 39,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l431',
   commonName: 'Jatapu Lithoxus',
@@ -6687,11 +4903,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L431"],
   batch: 39,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l432',
   commonName: 'Curuá Lithoxus',
@@ -6701,11 +4913,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L432"],
   batch: 39,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l433',
   commonName: 'Maicuru Lithoxus',
@@ -6715,11 +4923,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L433"],
   batch: 39,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l434',
   commonName: 'Jauari Lithoxus',
@@ -6729,11 +4933,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L434"],
   batch: 39,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l435',
   commonName: 'Mazaruni-Rio Branco Paralithoxus',
@@ -6743,11 +4943,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L435","LDA66"],
   batch: 39,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l436',
   commonName: 'Maicuru Pseudancistrus',
@@ -6757,11 +4953,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L436"],
   batch: 39,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l437',
   commonName: 'Curuá Pseudancistrus',
@@ -6771,11 +4963,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L437"],
   batch: 39,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l438',
   commonName: 'Rio Branco Pseudancistrus',
@@ -6785,11 +4973,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L438"],
   batch: 39,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l439',
   commonName: 'Jauaperi Pseudancistrus',
@@ -6799,11 +4983,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L439"],
   batch: 39,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l440',
   commonName: 'Jatapu Pseudancistrus',
@@ -6813,11 +4993,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L440"],
   batch: 39,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l441',
   commonName: 'Madeira Hypostomus',
@@ -6827,11 +5003,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L441"],
   batch: 39,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l442',
   commonName: "Fuessli's Stream Pleco",
@@ -6841,11 +5013,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L442"],
   batch: 40,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l443',
   commonName: 'Meta Dorsale Rubbernose',
@@ -6855,11 +5023,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L443"],
   batch: 40,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l444',
   commonName: 'Formosa Rubbernose Pleco',
@@ -6869,11 +5033,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L444"],
   batch: 40,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l445',
   commonName: 'Joropo Rubbernose Pleco',
@@ -6883,11 +5043,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L445"],
   batch: 40,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l446',
   commonName: 'Meta Rubbernose Pleco (L446)',
@@ -6897,11 +5053,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L446"],
   batch: 40,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l447',
   commonName: 'Meta Rubbernose Pleco (L447)',
@@ -6911,11 +5063,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L447"],
   batch: 40,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l448',
   commonName: 'Meta Clown Panaqolus',
@@ -6925,11 +5073,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L448","LDA67"],
   batch: 40,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l449',
   commonName: 'Meta Hypostomus',
@@ -6939,11 +5083,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L449"],
   batch: 40,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l450',
   commonName: 'Santarém Hypancistrus',
@@ -6953,11 +5093,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L450"],
   batch: 40,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l451',
   commonName: 'Santarém Peckoltia',
@@ -6967,11 +5103,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L451"],
   batch: 40,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l452',
   commonName: 'Tapiche Cactus Pleco',
@@ -6981,11 +5113,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L452"],
   batch: 40,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l453',
   commonName: 'Moa Tiger Panaqolus',
@@ -6995,11 +5123,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L453"],
   batch: 40,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l454',
   commonName: 'Atabapo Debilittera Hypancistrus',
@@ -7009,11 +5133,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L454"],
   batch: 40,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l455',
   commonName: 'Sacramento Rubbernose Pleco (L455)',
@@ -7023,11 +5143,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L455"],
   batch: 40,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l456',
   commonName: 'Sacramento Rubbernose Pleco (L456)',
@@ -7037,11 +5153,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L456"],
   batch: 40,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l457',
   commonName: 'Sacramento Rubbernose Pleco (L457)',
@@ -7051,11 +5163,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L457"],
   batch: 40,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l458',
   commonName: 'Itaya Tiger Panaqolus (L458)',
@@ -7065,11 +5173,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L458"],
   batch: 40,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l459',
   commonName: 'Itaya Tiger Panaqolus (L459)',
@@ -7079,11 +5183,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L459"],
   batch: 40,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l460',
   commonName: 'Tigre Panaqolus',
@@ -7093,11 +5193,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L460"],
   batch: 40,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l461',
   commonName: 'Bolivian Ancistrini Pleco',
@@ -7107,11 +5203,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L461"],
   batch: 40,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l462',
   commonName: 'Bolivian Ancistrini Pleco (L462)',
@@ -7121,11 +5213,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L462"],
   batch: 41,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l463',
   commonName: 'Chipiriri Bristlenose',
@@ -7135,11 +5223,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L463"],
   batch: 41,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l464',
   commonName: 'Palometilla Bristlenose',
@@ -7149,11 +5233,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L464"],
   batch: 41,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l465',
   commonName: 'Tomo Clown Panaqolus',
@@ -7163,11 +5243,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L465"],
   batch: 41,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l466',
   commonName: 'Napo Tiger Panaqolus (L466)',
@@ -7177,11 +5253,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L466"],
   batch: 41,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l467',
   commonName: 'Napo Tiger Panaqolus (L467)',
@@ -7191,11 +5263,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L467"],
   batch: 41,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l468',
   commonName: 'Moa Panaqolus (L468)',
@@ -7205,11 +5273,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L468"],
   batch: 41,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l469',
   commonName: 'Moa Changa Panaqolus',
@@ -7219,11 +5283,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L469"],
   batch: 41,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l471',
   commonName: 'Ventuari Contradens Hypancistrus',
@@ -7233,11 +5293,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L471"],
   batch: 41,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l472',
   commonName: 'Bolivian Sailfin Pleco',
@@ -7247,11 +5303,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L472"],
   batch: 41,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l473',
   commonName: 'Atabapo Vampire Pleco',
@@ -7261,11 +5313,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L473"],
   batch: 41,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l474',
   commonName: 'Cinaruco Debilittera Hypancistrus',
@@ -7275,11 +5323,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L474"],
   batch: 41,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l475',
   commonName: 'Nhamundá Hypancistrus',
@@ -7289,11 +5333,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L475"],
   batch: 41,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l476',
   commonName: 'Vaupés Green Phantom Pleco',
@@ -7303,11 +5343,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L476"],
   batch: 41,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l477',
   commonName: 'Nhamundá Peckoltia (L477)',
@@ -7317,11 +5353,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L477"],
   batch: 41,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l478',
   commonName: 'Nhamundá Peckoltia (L478)',
@@ -7331,11 +5363,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L478"],
   batch: 41,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l479',
   commonName: 'Juma Lasiancistrus',
@@ -7345,11 +5373,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L479"],
   batch: 41,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l480',
   commonName: 'Juma Bristlenose',
@@ -7359,11 +5383,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L480"],
   batch: 41,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l481',
   commonName: 'Abacaxis Bristlenose',
@@ -7373,11 +5393,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L481"],
   batch: 41,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l482',
   commonName: 'Ipixuna Tiger Panaqolus',
@@ -7387,11 +5403,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L482"],
   batch: 42,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l483',
   commonName: 'Curuá-Una Panaqolus (L483)',
@@ -7401,11 +5413,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L483"],
   batch: 42,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l484',
   commonName: 'Curuá-Una Panaqolus (L484)',
@@ -7415,11 +5423,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L484"],
   batch: 42,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l485',
   commonName: 'Curuá-Una Bristlenose',
@@ -7429,11 +5433,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L485"],
   batch: 42,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l486',
   commonName: 'Caura Bristlenose',
@@ -7443,11 +5443,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L486"],
   batch: 42,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l487',
   commonName: 'Sucunduri Peckoltia',
@@ -7457,11 +5453,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L487"],
   batch: 42,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l488',
   commonName: 'Aripuanã Royal Panaque',
@@ -7471,11 +5463,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L488"],
   batch: 42,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l489',
   commonName: 'Jatapu Hypancistrus (L489)',
@@ -7485,11 +5473,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L489"],
   batch: 42,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l490',
   commonName: 'Jatapu Guyanancistrus',
@@ -7499,11 +5483,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L490"],
   batch: 42,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l491',
   commonName: 'Jauaperi Pseudancistrus',
@@ -7513,11 +5493,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L491"],
   batch: 42,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l492',
   commonName: 'Branquinho Green Flyer Pleco',
@@ -7527,11 +5503,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L492","L385"],
   batch: 42,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l493',
   commonName: 'Jari Peckoltia (L493)',
@@ -7541,11 +5513,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L493"],
   batch: 42,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l494',
   commonName: 'Paru Peckoltia',
@@ -7555,11 +5523,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L494"],
   batch: 42,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l495',
   commonName: 'Maicuru Peckoltia',
@@ -7569,11 +5533,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L495"],
   batch: 42,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l496',
   commonName: 'Curuá Peckoltia',
@@ -7583,11 +5543,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L496"],
   batch: 42,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l497',
   commonName: 'Uatumã Peckoltia',
@@ -7597,11 +5553,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L497"],
   batch: 42,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l498',
   commonName: 'Madeira Peckoltia (L498)',
@@ -7611,11 +5563,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L498"],
   batch: 42,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l499',
   commonName: 'Padauari Hypancistrus',
@@ -7625,11 +5573,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L499"],
   batch: 42,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l500',
   commonName: 'Uatumã Hypancistrus',
@@ -7639,11 +5583,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L500"],
   batch: 42,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l501',
   commonName: 'Vaupés Inspector Hypancistrus',
@@ -7653,11 +5593,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L501"],
   batch: 42,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l502',
   commonName: 'Sipaliwini Peckoltia',
@@ -7667,11 +5603,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L502"],
   batch: 43,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l503',
   commonName: 'Mindrineti Ancistrus',
@@ -7681,11 +5613,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L503"],
   batch: 43,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l504',
   commonName: 'Chaquiayo Bristlenose',
@@ -7695,11 +5623,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L504"],
   batch: 43,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l505',
   commonName: 'Inambari Bristlenose (L505)',
@@ -7709,11 +5633,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L505"],
   batch: 43,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l506',
   commonName: 'Inambari Bristlenose (L506)',
@@ -7723,11 +5643,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L506"],
   batch: 43,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l507',
   commonName: 'Quebrada Amazonas Bristlenose',
@@ -7737,11 +5653,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L507"],
   batch: 43,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l508',
   commonName: 'Inambari Dwarf Bristlenose',
@@ -7751,11 +5663,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L508"],
   batch: 43,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l509',
   commonName: 'Araza Large-mouth Bristlenose',
@@ -7765,11 +5673,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L509"],
   batch: 43,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l510',
   commonName: 'Araza Bristlenose (L510)',
@@ -7779,11 +5683,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L510"],
   batch: 43,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l511',
   commonName: 'Saucipata Bristlenose',
@@ -7793,11 +5693,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L511"],
   batch: 43,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l512',
   commonName: 'Saucipata Bristlenose (L512)',
@@ -7807,11 +5703,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L512"],
   batch: 43,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l513',
   commonName: 'Las Piedras Bristlenose',
@@ -7821,11 +5713,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L513"],
   batch: 43,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l514',
   commonName: 'Blanco Bristlenose',
@@ -7835,11 +5723,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L514"],
   batch: 43,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l515',
   commonName: 'Bodoquero Tiger Panaqolus',
@@ -7849,11 +5733,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L515"],
   batch: 43,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l516',
   commonName: 'San Pedro Lasiancistrus',
@@ -7863,11 +5743,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L516"],
   batch: 43,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l517',
   commonName: 'Teles Pires Hypostomus',
@@ -7877,11 +5753,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L517", "Cochliodon sp."],
   batch: 43,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l518',
   commonName: 'Tapajós Hypancistrus (L518)',
@@ -7891,11 +5763,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L518"],
   batch: 43,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l520',
   commonName: 'Curuá Cactus Pleco',
@@ -7905,11 +5773,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L520"],
   batch: 43,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l521',
   commonName: 'Penedo Bristlenose',
@@ -7919,11 +5783,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L521"],
   batch: 43,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l522',
   commonName: 'Argentine Hemiancistrus',
@@ -7933,11 +5793,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L522"],
   batch: 44,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l523',
   commonName: 'Catalán Grande Hemiancistrus',
@@ -7947,11 +5803,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L523"],
   batch: 44,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l524',
   commonName: 'Amaya Bristlenose',
@@ -7961,11 +5813,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L524"],
   batch: 44,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l525',
   commonName: 'San Juan Hypostomus',
@@ -7975,11 +5823,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L525"],
   batch: 44,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l526',
   commonName: 'Sipapo Pseudancistrus',
@@ -7989,11 +5833,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L526"],
   batch: 44,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l527',
   commonName: 'Vaupés Debilittera Hypancistrus',
@@ -8003,11 +5843,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L527"],
   batch: 44,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l528',
   commonName: 'Paraguay Bristlenose',
@@ -8017,11 +5853,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L528"],
   batch: 44,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l529',
   commonName: 'Tocantins Bristlenose',
@@ -8031,11 +5863,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L529"],
   batch: 44,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l530',
   commonName: 'Manaus Bristlenose',
@@ -8045,11 +5873,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L530"],
   batch: 44,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l531',
   commonName: 'Portel Bristlenose (L531)',
@@ -8059,11 +5883,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L531"],
   batch: 44,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l532',
   commonName: 'Unspecified Ancistrus Trade Form',
@@ -8073,11 +5893,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["L532"],
   batch: 44,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-lda03',
   commonName: 'Black-and-white Bristlenose',
@@ -8087,11 +5903,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["LDA03"],
   batch: 45,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-lda08',
   commonName: 'Claro Bristlenose',
@@ -8101,11 +5913,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["LDA08"],
   batch: 45,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-lda10',
   commonName: 'Spotted Mato Grosso Hypostomus',
@@ -8115,11 +5923,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["LDA10"],
   batch: 45,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-lda11',
   commonName: 'Recife Hypostomus',
@@ -8129,11 +5933,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["LDA11"],
   batch: 45,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-lda12',
   commonName: 'Black-spotted Hypostomus',
@@ -8143,11 +5943,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["LDA12"],
   batch: 45,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-lda13',
   commonName: 'Inexspectatum Dwarf Suckermouth',
@@ -8157,11 +5953,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["LDA13"],
   batch: 45,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-lda17',
   commonName: 'Bahian Pareiorhaphis',
@@ -8171,11 +5963,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["LDA17"],
   batch: 45,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-lda20',
   commonName: 'Caenosa Peckoltia',
@@ -8185,11 +5973,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["LDA20","LDA21"],
   batch: 45,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-lda24',
   commonName: 'Recife Hypostomus (LDA24)',
@@ -8199,11 +5983,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["LDA24"],
   batch: 46,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-lda25',
   commonName: 'Jumbo Pitbull Pleco',
@@ -8213,11 +5993,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["LDA25"],
   batch: 46,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-lda29',
   commonName: 'Peruvian Panaque (LDA29)',
@@ -8227,11 +6003,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["LDA29"],
   batch: 46,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-lda31',
   commonName: 'San Alejandro Spotted Panaqolus',
@@ -8241,11 +6013,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["LDA31"],
   batch: 46,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-lda34',
   commonName: 'Microps Neoplecostomus',
@@ -8255,11 +6023,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["LDA34"],
   batch: 46,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-lda35',
   commonName: 'Luetkeni Hypostomus',
@@ -8269,11 +6033,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["LDA35"],
   batch: 46,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-lda36',
   commonName: 'Tapajós Peppermint Hypostomus',
@@ -8283,11 +6043,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["LDA36"],
   batch: 46,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-lda37',
   commonName: 'Xingu Hypostomus',
@@ -8297,11 +6053,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["LDA37"],
   batch: 46,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-lda38',
   commonName: 'Plecostomoides Hypostomus',
@@ -8311,11 +6063,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["LDA38"],
   batch: 46,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-lda41',
   commonName: 'Brazilian Chaetostoma (LDA41)',
@@ -8325,11 +6073,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["LDA41"],
   batch: 47,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-lda42',
   commonName: 'Venezuelan Hypostomus (LDA42)',
@@ -8339,11 +6083,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["LDA42"],
   batch: 47,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-lda46',
   commonName: 'Northeastern Parancistrus',
@@ -8353,11 +6093,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["LDA46"],
   batch: 47,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-lda47',
   commonName: 'Iquitos Spectracanthicus',
@@ -8367,11 +6103,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["LDA47"],
   batch: 47,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-lda49',
   commonName: 'Aranio Lasiancistrus',
@@ -8381,11 +6113,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["LDA49"],
   batch: 47,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-lda50',
   commonName: 'Mazaruni Unplaced Hypostominae',
@@ -8395,11 +6123,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["LDA50"],
   batch: 47,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-lda52',
   commonName: 'Paraguay Whiptail Catfish',
@@ -8409,11 +6133,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["LDA52"],
   batch: 47,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-lda53',
   commonName: 'Pirareta Bristlenose',
@@ -8423,11 +6143,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["LDA53"],
   batch: 47,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-lda54',
   commonName: 'Paraguay Hypostomus (LDA54)',
@@ -8437,11 +6153,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["LDA54"],
   batch: 47,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-lda55',
   commonName: 'Ternetzi Hypostomus',
@@ -8451,11 +6163,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["LDA55"],
   batch: 47,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-lda59',
   commonName: 'Colombian Lasiancistrus',
@@ -8465,11 +6173,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["LDA59"],
   batch: 47,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-lda61',
   commonName: 'Xingu Peckoltia (LDA61)',
@@ -8479,11 +6183,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["LDA61"],
   batch: 48,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-lda62',
   commonName: 'Tapajós Peckoltia (LDA62)',
@@ -8493,11 +6193,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["LDA62"],
   batch: 48,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-lda68',
   commonName: 'Meta Panaqolus (LDA68)',
@@ -8507,11 +6203,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["LDA68"],
   batch: 48,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-lda69',
   commonName: 'Venezuelan Hypancistrus (LDA69)',
@@ -8521,11 +6213,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["LDA69"],
   batch: 48,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-lda70',
   commonName: 'Venezuelan Ancistrini (LDA70)',
@@ -8535,11 +6223,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["LDA70"],
   batch: 48,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-lda72',
   commonName: 'Colombian Ancistrus (LDA72)',
@@ -8549,11 +6233,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["LDA72"],
   batch: 48,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-lda74',
   commonName: 'Macrophthalmus Bristlenose',
@@ -8563,11 +6243,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["LDA74"],
   batch: 48,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-lda78',
   commonName: 'Brevis Peckoltia',
@@ -8577,11 +6253,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["LDA78"],
   batch: 48,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-lda80',
   commonName: 'Iriri Hypostomus (LDA80)',
@@ -8591,11 +6263,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["LDA80"],
   batch: 48,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-lda81',
   commonName: 'Manaus Peckoltia (LDA81)',
@@ -8605,11 +6273,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["LDA81"],
   batch: 49,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-lda82',
   commonName: 'Portel Baryancistrus',
@@ -8619,11 +6283,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["LDA82"],
   batch: 49,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-lda83',
   commonName: 'Belém Hypostomus',
@@ -8633,11 +6293,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["LDA83"],
   batch: 49,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-lda85',
   commonName: 'Belém Cactus Pleco',
@@ -8647,11 +6303,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["LDA85"],
   batch: 49,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-lda87',
   commonName: 'Tapajós Peckoltia (LDA87)',
@@ -8661,11 +6313,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["LDA87"],
   batch: 49,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-lda88',
   commonName: 'Colombian Dolichancistrus',
@@ -8675,11 +6323,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["LDA88"],
   batch: 49,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-lda89',
   commonName: 'Tapajós Stream Pleco',
@@ -8689,11 +6333,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["LDA89"],
   batch: 49,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-lda90',
   commonName: 'Garbei Stream Pleco',
@@ -8703,11 +6343,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["LDA90"],
   batch: 49,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-lda91',
   commonName: 'Amapari Rubbernose Pleco',
@@ -8717,11 +6353,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["LDA91"],
   batch: 49,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-lda92',
   commonName: 'Colombian Rubbernose Pleco (LDA92)',
@@ -8731,11 +6363,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["LDA92"],
   batch: 49,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-lda93',
   commonName: 'Manaus Bristlenose (LDA93)',
@@ -8745,11 +6373,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["LDA93"],
   batch: 49,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-lda94',
   commonName: 'Colombian Bristlenose (LDA94)',
@@ -8759,11 +6383,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["LDA94"],
   batch: 49,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-lda95',
   commonName: 'Colombian Hypostomus (LDA95)',
@@ -8773,11 +6393,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["LDA95"],
   batch: 49,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-lda96',
   commonName: 'Jaguaribe Hypostomus',
@@ -8787,11 +6403,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["LDA96"],
   batch: 49,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-lda97',
   commonName: 'São Francisco Megalancistrus',
@@ -8801,11 +6413,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["LDA97"],
   batch: 49,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-lda98',
   commonName: 'Rio de Janeiro Hypostomus (LDA98)',
@@ -8815,11 +6423,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["LDA98"],
   batch: 49,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-lda99',
   commonName: 'Rio de Janeiro Hypostomus (LDA99)',
@@ -8829,11 +6433,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["LDA99"],
   batch: 49,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-lda100',
   commonName: 'Rio de Janeiro Aphanotorulus',
@@ -8843,11 +6443,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["LDA100"],
   batch: 49,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-lda101',
   commonName: 'Neoplecostomus (LDA101)',
@@ -8857,11 +6453,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["LDA101"],
   batch: 50,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-lda102',
   commonName: 'Neoplecostomus (LDA102)',
@@ -8871,11 +6463,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["LDA102"],
   batch: 50,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-lda103',
   commonName: 'Seco River Whiptail',
@@ -8885,11 +6473,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["LDA103"],
   batch: 50,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-lda104',
   commonName: 'Santarém Hypostomus',
@@ -8899,11 +6483,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["LDA104"],
   batch: 50,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-lda105',
   commonName: 'Jamanxim Cactus Pleco',
@@ -8913,11 +6493,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["LDA105"],
   batch: 50,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-lda23',
   commonName: 'Vittatus Dwarf Suckermouth',
@@ -8927,11 +6503,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["LDA23"],
   batch: 51,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-lda39',
   commonName: 'Xingu Ancistrini (LDA39)',
@@ -8941,11 +6513,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ["LDA39"],
   batch: 51,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: "hypancistrus-zebra",
   commonName: "Zebra pleco (L046)",
@@ -8954,11 +6522,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   subcategory: "Plecos & suckermouth catfish",
   waterTypes: ['Freshwater'],
   batch: 16,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: "pantodon-buchholzi",
   commonName: "African butterflyfish",
@@ -8967,11 +6531,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   subcategory: "Hatchetfish",
   waterTypes: ['Freshwater'],
   batch: 16,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: "poecilia-sphenops",
   commonName: "Common molly",
@@ -8980,11 +6540,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   subcategory: "Livebearers",
   waterTypes: ['Freshwater'],
   batch: 16,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: "carassius-auratus",
   commonName: "Goldfish",
@@ -8993,11 +6549,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   subcategory: "Goldfish",
   waterTypes: ['Freshwater'],
   batch: 16,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: "xiphophorus-hellerii",
   commonName: "Swordtail",
@@ -9006,11 +6558,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   subcategory: "Livebearers",
   waterTypes: ['Freshwater'],
   batch: 16,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: "micropanchax-johnstoni",
   commonName: "Johnston's topminnow",
@@ -9019,11 +6567,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   subcategory: "Killifish",
   waterTypes: ['Freshwater'],
   batch: 16,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {"id":"nimbochromis-venustus","commonName":"Giraffe cichlid","scientificName":"Nimbochromis venustus","category":"Fish","subcategory":"African cichlids","aliases":["Haplochromis venustus","Cyrtocara venusta"],"summary":"Lake Malawi haplochromine cichlid and ambush predator. The accepted combination is Nimbochromis venustus; Haplochromis venustus is a historical supplier combination.","caution":"Large predatory Malawi cichlid, not a general community fish. Adult footprint, prey-size risk, aggression, water chemistry and sourcing need a complete species dossier before advice.","sourceUrl":"https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=648219","references":["https://www.fishbase.org/Nomenclature/SynonymSummary.php?GenusName=Nimbochromis&SpeciesName=venustus","https://www.gbif.org/taxon/47FCJ"],"researchNotes":["Freshwater; Lake Malawi.","Supplier label Haplochromis venustus is retained as a searchable alias; accepted name Nimbochromis venustus.","Predatory ambush-feeding cichlid; do not use generic community-cichlid compatibility assumptions."],"reviewedOn":"2026-12-19","batch":52,"waterTypes":["Freshwater"],"status":"Research candidate — not verified for stocking advice"},
 {"id":"hasemania-nana","commonName":"Silvertip tetra","scientificName":"Hasemania nana","category":"Fish","subcategory":"Tetras","summary":"Small South American freshwater characin known in the aquarium trade as the silvertip tetra.","caution":"Shoaling behaviour and fin-interaction risk require species-specific review. Confirm adult size, group structure, water range and compatible tankmates before public care guidance.","sourceUrl":"https://www.fishbase.org/summary/Hasemania-nana.html","references":["https://www.fishbase.org/summary/Hasemania-nana.html"],"researchNotes":["Freshwater; South American range.","FishBase recognises Hasemania nana as a valid aquarium species.","Research candidate only; no complete care or compatibility dossier yet."],"reviewedOn":"2026-12-19","batch":52,"waterTypes":["Freshwater"],"status":"Research candidate — not verified for stocking advice"},
 {"id":"helostoma-temminckii","commonName":"Kissing gourami","scientificName":"Helostoma temminckii","category":"Fish","subcategory":"Gouramis","summary":"Southeast Asian freshwater labyrinth fish associated with slow-moving, vegetated lakes and rivers; feeds on a mixture of plant and animal material.","caution":"Grows substantially larger than many community gouramis and may become assertive. Introduced populations are documented outside its native range; South African legal and invasive-risk review is still required before availability guidance.","sourceUrl":"https://www.fws.gov/sites/default/files/documents/Ecological-Risk-Screening-Summary-Kissing-Gourami.pdf","references":["https://www.fws.gov/sites/default/files/documents/Ecological-Risk-Screening-Summary-Kissing-Gourami.pdf"],"researchNotes":["Freshwater; Southeast Asian origin.","Reported habitat includes slow-moving vegetated lakes and rivers.","Ecological risk screening documents introduced populations outside the native range; this is not a South African legal determination."],"reviewedOn":"2026-12-19","batch":52,"waterTypes":["Freshwater"],"status":"Research candidate — not verified for stocking advice"},
@@ -9059,11 +6603,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   imageReviewedAt: '2026-12-25',
   imageNotes: 'Original Sterbai Cory photograph supplied by the photographer and used with permission; resized for web display without changing the fish.',
   batch: 1,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'hoplisoma-trilineatum',
   commonName: 'Three-lined cory',
@@ -9077,11 +6617,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   imageCredit: 'Soulkeeper',
   imageLicense: 'Public domain (author release)',
   batch: 1,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'aspidoras-raimundi',
   commonName: 'Ceará bulldog cory',
@@ -9091,11 +6627,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   waterTypes: ['Freshwater'],
   aliases: ['C125', 'Aspidoras spilotus', 'Aspidoras menezesi'],
   batch: 1,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'gastrodermus-pygmaeus',
   commonName: 'Pygmy cory',
@@ -9109,11 +6641,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   imageCredit: 'AquaTuer',
   imageLicense: 'CC BY-SA 4.0',
   batch: 1,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
     id: 'pomacea-diffusa', commonName: 'Spike-topped apple snail', scientificName: 'Pomacea diffusa',
     category: 'Snails and molluscs', subcategory: 'Freshwater snails', waterTypes: ['Freshwater'],
@@ -9326,11 +6854,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   imageStatus: 'no_match_found',
   imageNotes: 'No species-matched image with verified reuse rights assigned. Do not substitute a generic licorice gourami image.',
   batch: 12,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'parosphromenus-gunawani',
   commonName: 'Blue licorice gourami',
@@ -9342,11 +6866,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   imageStatus: 'no_match_found',
   imageNotes: 'No species-matched image with verified reuse rights assigned.',
   batch: 12,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'parosphromenus-linkei',
   commonName: 'Linkei licorice gourami',
@@ -9358,11 +6878,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   imageStatus: 'no_match_found',
   imageNotes: 'No species-matched image with verified reuse rights assigned.',
   batch: 12,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'parosphromenus-ornaticauda',
   commonName: 'Ornate-tail licorice gourami',
@@ -9374,11 +6890,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   imageStatus: 'no_match_found',
   imageNotes: 'No species-matched image with verified reuse rights assigned.',
   batch: 12,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'parosphromenus-parvulus',
   commonName: 'Parvulus licorice gourami',
@@ -9390,11 +6902,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   imageStatus: 'no_match_found',
   imageNotes: 'No species-matched image with verified reuse rights assigned.',
   batch: 12,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'gastromyzon-punctulatus',
   commonName: 'Spotted Borneo sucker',
@@ -9406,11 +6914,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   imageStatus: 'no_match_found',
   imageNotes: 'No species-matched image with verified reuse rights assigned.',
   batch: 12,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'ancistrus-sp',
   commonName: 'Unidentified brushmouth bristlenose',
@@ -9422,11 +6926,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = {
   imageStatus: 'no_match_found',
   imageNotes: 'No supplier image or species-matched image with verified reuse rights supplied.',
   batch: 12,
-  status: 'Research candidate — not verified for stocking advice',
-  summary: '',
-  caution: '',
-  sourceUrl: ''
-},
+  status: 'Research candidate — not verified for stocking advice'},
 {
     id: 'mexican-blue-dwarf-crayfish-user-photo',
     commonName: 'Mexican Blue Dwarf Crayfish',
