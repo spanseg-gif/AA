@@ -133,9 +133,11 @@ test('Corydoras profile information is rendered as readable bullet points', () =
 });
 
 
-test('detailed Corydoras size notes replace the broad profile summary instead of duplicating it', () => {
+test('Corydoras adult size is shown once and never repeated in physical-characteristic notes', () => {
   assert.match(app, /\[1, 2, 3, 4, 5, 7, 9\]\.includes\(categoryNumber\) && notes\.length > 0/);
-  assert.match(data, /'hoplisoma-metae': \{[\s\S]*?Adult size — male:[\s\S]*?Adult size — female:/);
+  assert.ok(data.includes("...(review.physical ? ['Body shape and distinguishing features: '+review.physical] : [])"));
+  assert.ok(!data.includes("Adult size and measurement: '+review.size"), 'The adult-size summary must not be copied into physical-characteristic notes');
+  assert.ok(data.includes("adultSizeAndFootprint: ''"), 'Unresearched Corydoradinae profiles must not inherit a generic size/volume statement');
 });
 
 
@@ -165,7 +167,7 @@ test('Corydoradinae group findings are applied to all relevant Corydoras profile
   assert.equal(coryEntries.length, 51);
   assert.match(catalogue, /placement\.subcategory === 'Corydoras & Aspidoras' && !entry\.scientificName\?\.startsWith\('Aspidoras'\) \? createCorydoradinaeResearchProfile\(entry\.id\)/);
   assert.match(profiles, /export function createCorydoradinaeResearchProfile/);
-  assert.match(profiles, /There is no single aquarium volume or footprint that suits every Corydoras/);
+  assert.ok(profiles.includes("adultSizeAndFootprint: ''"), 'The shared Corydoradinae template must not repeat a genus-wide volume statement in the adult-size field');
   assert.match(profiles, /Keep at least four together; six or more of the same species is a stronger practical starting point/);
   assert.match(profiles, /do not possess a labyrinth organ/);
   assert.match(profiles, /thin-walled, highly vascularised posterior intestine/);
@@ -250,14 +252,14 @@ test('expanded fish profiles render readable one-answer-per-entry blocks without
   for (const label of ['Adult feeding frequency','Juvenile feeding frequency','Fry feeding frequency and first foods','Breeding and recovery feeding','Portion sizes and signs of inadequate or excessive feeding','Food variety, suitable food types, rotation and nutritional balance','Food size, preparation and suitable prepared foods','Natural diet, feeding classification and feeding adaptations','Feeding behaviour, food access and feeding management']) assert.ok(data.includes(label + ':'), `Missing approved feeding content: ${label}`);
   assert.match(app, /className="fish-field-entry"/);
   assert.ok(app.includes('<ul className="fish-profile-bullets">{readableParts(field.value).map((part, partIndex) => <li key={field.key + \'-\' + partIndex}>{part}</li>)}</ul>'), 'Every fish profile field must render as readable bullet points');
-  assert.ok(app.includes('const cleanProfileFact = (value: string) => value') && app.includes('FishBase|Glass & Gill'), 'Inline website attributions must be removed from displayed facts while references remain separately listed');
+  assert.ok(app.includes('const cleanProfileFact = (value: string) =>') && app.includes('const genericSourceVerb =') && app.includes("'Seriously Fish','FishBase','ScotCat','Glass & Gill'"), 'Inline website attributions must be removed from displayed facts while references remain separately listed');
   assert.ok(app.includes('groupEntries(noteEntries).map(group =>') && app.includes('<ul className="fish-profile-bullets">{group.entries.map'), 'Research notes must be grouped and rendered as bullet lists for every fish');
   assert.ok(app.includes('const rawValue = colon > 0 && colon < 90 ? displayItem.slice(colon + 1).trim() : displayItem'), 'Field labels must be extracted before sentence splitting');
   assert.ok(app.includes('value: capitaliseEntry(part)'), 'Each sentence must be capitalised after its original field label is preserved');
   assert.match(css, /\.fish-field-entry p\{[^}]*line-height:1\.65[^}]*white-space:normal/);
   assert.ok(css.includes('.fish-research-category[open]>.fish-field-list{max-height:none;overflow:visible;}'));
   assert.ok(app.includes('const isCorydoradinaeProfile = /^(hoplisoma-|brochis-|gastrodermus-|osteogaster-|corydoras-|aspidoras-|scleromystax-)/.test(profile.id)'), 'Corydoradinae profiles must receive category clarity rules');
-  assert.ok(app.includes("profile.id === 'orange-laser-cory-trade'"), 'Corydoras trade-code entries must receive the same category clarity rules');
+  assert.ok(catalogue.includes("'Orange Laser Cory', 'Peru Orange Stripe Cory', 'CW010'"), 'Orange Laser must remain a searchable alias of the CW010 Gold Laser record, not a duplicate species entry');
   assert.ok(app.includes("if (/female/.test(label)) return 'Adult female size';\n                                            if (/male/.test(label)) return 'Adult male size';"), 'Female and male size labels must not be confused');
   assert.ok(app.includes('[1, 2, 3, 4, 5, 7, 9].includes(categoryNumber)'), 'Duplicate profile summaries must be suppressed when detailed category notes exist');
   const sharedCorySpecial = data.slice(data.indexOf('const CORYDORADINAE_GROUP_RESEARCH'), data.indexOf('const CORYDORAS_SPECIES_RESEARCH'));
@@ -268,14 +270,14 @@ test('expanded fish profiles render readable one-answer-per-entry blocks without
   assert.ok(app.includes('const structuredGroups = [2, 3, 4, 5].includes(categoryNumber)'), 'Physical, aquarium, water and substrate entries must be grouped');
   assert.ok(app.includes('className={categoryNumber === 4 ? "fish-parameter-values" : "fish-profile-bullets"}') && app.includes('<ul className="fish-profile-bullets">{group.entries.map'), 'All structured fish facts must render as bullet lists beneath their field headings');
   assert.ok(app.includes('Terms explained: GH means general hardness; KH means carbonate hardness; TDS means total dissolved solids.'), 'Water abbreviations must be explained in the app');
-  assert.ok(data.includes('50 mm standard length. A separate record lists 4.2 cm standard length'), 'Axelrod size must be stated clearly under physical characteristics');
-  assert.ok(data.includes('No minimum aquarium size or base dimensions are listed in the main species account.'), 'Axelrod aquarium size must not be inferred from body length');
+  assert.ok(data.includes('Approximately 4.2–5.0 cm standard length.'), 'Axelrod size records must be consolidated into one range');
+  assert.ok(data.includes('Published aquarium recommendations differ: one gives a 60 cm tank length and another suggests 80 litres for a group of eight.'), 'Axelrod aquarium recommendations must be concise and free of inline source attribution');
   assert.ok(data.includes("Body shape and distinguishing features: '+review.physical"), 'Physical traits must be separated from aquarium size');
   assert.ok(data.includes('review.aquariumSize'), 'Species-specific aquarium size notes must be placed in the aquarium category');
   assert.ok(data.includes('...(base.appliedResearchNotes || [])'), 'Species overlays must preserve the shared Corydoras template category notes');
   assert.ok(data.includes("...(base.appliedResearchNotes || []).filter(note => note.section !== '4. Water parameters')"), 'Species-specific water values must not be mixed with generic group placeholders');
   assert.ok(app.includes('Ideal breeding temperature|Breeding temperature|Spawning temperature'), 'Breeding-temperature values must share the Water temperature heading');
-  assert.ok(data.includes("notes:[...(review.aquariumSize ? ['Species-specific aquarium size: '+review.aquariumSize] : [])]"), 'Species-specific aquarium size must supplement, not replace, the shared aquarium guidance');
+  assert.ok(data.includes("if (review.aquariumSize) appendSection('3. Aquarium size and environment', ['Species-specific aquarium size: '+review.aquariumSize])"), 'Species-specific aquarium guidance must be placed in the aquarium category');
   assert.ok(app.includes("categoryNumber === 6 && profile.dietAndHealth.startsWith('Beginner food suggestions only')"), 'Generic diet summaries must not repeat detailed feeding guidance');
 
   assert.ok(data.includes('ScotCat — Hoplisoma axelrodi factsheet: sex-specific size and water range'), 'Axelrod sex-specific measurements must have a bottom reference');
