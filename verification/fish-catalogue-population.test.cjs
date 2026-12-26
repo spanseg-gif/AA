@@ -7,6 +7,7 @@ const root = process.cwd();
 const register = fs.readFileSync(path.join(root, 'docs/FISH_PROFILE_CLEARANCE_REGISTER_2026-12-26.md'), 'utf8');
 const catalogue = fs.readFileSync(path.join(root, 'src/data/aquarium-catalog.ts'), 'utf8');
 const app = fs.readFileSync(path.join(root, 'src/App.tsx'), 'utf8');
+const css = fs.readFileSync(path.join(root, 'src/styles.css'), 'utf8');
 
 const entryPattern = /^- \*\*(.+?)\*\* — \*(.+?)\* · (.+?) · (Freshwater(?:, Brackish)?(?:, Marine)?|Brackish(?:, Marine)?|Marine|Water type to confirm) · `([^`]+)`$/gm;
 const entries = [...register.matchAll(entryPattern)].map(match => ({
