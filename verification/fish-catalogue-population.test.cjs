@@ -125,6 +125,13 @@ test('first fish research batch is attached to canonical records with source lin
   assert.match(app, /Species research — one 12-category profile/);
 });
 
+test('Corydoras profile information is rendered as readable bullet points', () => {
+  assert.match(app, /readableParts\(entry\.value\)\.map\(\(part, partIndex\)/);
+  assert.match(app, /isCorydoradinaeProfile \? readableParts\(value\)/);
+  assert.match(app, /fish-profile-bullets/);
+  assert.match(app, /groupEntries\(noteEntries\)\.map\(group/);
+});
+
 test('mobile navigation menu can scroll to every navigation item', () => {
   assert.match(css, /\.sidebar\{[^}]*overflow-y:auto/);
   assert.match(css, /overscroll-behavior-y:contain/);
