@@ -750,23 +750,23 @@ function App() {
                                           .flatMap(part => part.split(/;\s+(?=[A-Za-z0-9])/))
                                           .map(part => capitaliseEntry(part.trim()))
                                           .filter(Boolean);
-                                        const isFeedingDetail = (value: string) => !/no reliable species-specific diet or health profile/i.test(value) && /\\b(food|feed|feeding|diet|omniv|forag|sinking|pellet|tablet|wafer|flake|granul|live|frozen|bloodworm|artemia|daphnia|worms|crustacean|invertebrate|leftover|portion|brine shrimp|fry|juvenile|adult|thaw|body condition|intake|algae cleaner|clean-up crew)\\b/i.test(value);
+                                        const isFeedingDetail = (value: string) => !/no reliable species-specific diet or health profile/i.test(value) && /\b(food|feed|feeding|diet|omniv|forag|sinking|pellet|tablet|wafer|flake|granul|live|frozen|bloodworm|artemia|daphnia|worms|crustacean|invertebrate|leftover|portion|brine shrimp|fry|juvenile|adult|thaw|body condition|intake|algae cleaner|clean-up crew)\b/i.test(value);
                                         const feedingCategoryForText = (value: string) => {
                                           const text = value.toLowerCase();
-                                          if (/\\b(fry|yolk sac|newly hatched|baby brine shrimp)\\b/.test(text)) return 'Fry feeding frequency and first foods';
-                                          if (/\\b(juvenile|juveniles|subadult|growing young)\\b/.test(text)) return 'Juvenile feeding frequency';
-                                          if (/\\b(breeding condition|conditioning|spawning|recovery feeding)\\b/.test(text)) return 'Breeding and recovery feeding';
-                                          if (/\\b(once daily|once per day|twice daily|two feeds|two feedings|feeds per day|feeding frequency|adult maintenance)\\b/.test(text)) return 'Adult feeding frequency';
-                                          if (/\\b(underfeed|overfeed|hollow belly|weight loss|thin(?:ner)?|loses condition|poor growth|misses meals|feeding difficulty|bloating|accumulating debris|deteriorating water quality)\\b/.test(text)) return 'Signs of underfeeding and overfeeding';
-                                          if (/\\b(do not rely on leftovers|not an algae cleaner|not a clean-up crew|feeding caution)\\b/.test(text)) return 'Species-specific feeding cautions';
-                                          if (/\\b(outcompet|monopolis|feeding access|all individuals|all fish feed|every fish|faster tankmates|slower fish|shy fish|multiple feeding points|more than one feeding point|spread food)\\b/.test(text)) return 'Ensuring every fish gets food';
-                                          if (/\\b(portion|portions|amount to feed|feeding amount|body condition)\\b/.test(text)) return 'Portion sizes';
-                                          if (/\\b(leftover|uneaten|remove uneaten|food removal|food accumulation|food decay|watch fish while they feed|check substrate afterwards|feeding window)\\b/.test(text)) return 'Feeding duration and leftovers';
-                                          if (/\\b(pellet|tablet|wafer|flake|granul|powdered|food size|food sized|thaw|crush|mouth size)\\b/.test(text)) return 'Food size and preparation';
-                                          if (/\\b(sinking|bottom|midwater|surface|water column|feeding point|feeding location)\\b/.test(text)) return 'Feeding location, delivery and behaviour';
-                                          if (/\\b(natural diet|wild gut|wild food|insect larva|insect larvae|worms|crustacean|zoobenthos|omnivor|foraging|bottom-forager)\\b/.test(text)) return 'Natural diet and suitable foods';
-                                          if (/\\b(live|frozen|variety|varied|supplement|rotation|daphnia|artemia|bloodworm|microworm)\\b/.test(text)) return 'Food variety and nutritional balance';
-                                          if (/\\b(do not rely on leftovers|not an algae cleaner|not a clean-up crew|feeding caution)\\b/.test(text)) return 'Species-specific feeding cautions';
+                                          if (/\b(fry|yolk sac|newly hatched|baby brine shrimp)\b/.test(text)) return 'Fry feeding frequency and first foods';
+                                          if (/\b(juvenile|juveniles|subadult|growing young)\b/.test(text)) return 'Juvenile feeding frequency';
+                                          if (/\b(breeding condition|conditioning|spawning|recovery feeding)\b/.test(text)) return 'Breeding and recovery feeding';
+                                          if (/\b(once daily|once per day|twice daily|two feeds|two feedings|feeds per day|feeding frequency|adult maintenance)\b/.test(text)) return 'Adult feeding frequency';
+                                          if (/\b(underfeed|overfeed|hollow belly|weight loss|thin(?:ner)?|loses condition|poor growth|misses meals|feeding difficulty|bloating|accumulating debris|deteriorating water quality)\b/.test(text)) return 'Signs of underfeeding and overfeeding';
+                                          if (/\b(do not rely on leftovers|not an algae cleaner|not a clean-up crew|feeding caution)\b/.test(text)) return 'Species-specific feeding cautions';
+                                          if (/\b(outcompet|monopolis|feeding access|all individuals|all fish feed|every fish|faster tankmates|slower fish|shy fish|multiple feeding points|more than one feeding point|spread food)\b/.test(text)) return 'Ensuring every fish gets food';
+                                          if (/\b(portion|portions|amount to feed|feeding amount|body condition)\b/.test(text)) return 'Portion sizes';
+                                          if (/\b(leftover|uneaten|remove uneaten|food removal|food accumulation|food decay|watch fish while they feed|check substrate afterwards|feeding window)\b/.test(text)) return 'Feeding duration and leftovers';
+                                          if (/\b(pellet|tablet|wafer|flake|granul|powdered|food size|food sized|thaw|crush|mouth size)\b/.test(text)) return 'Food size and preparation';
+                                          if (/\b(sinking|bottom|midwater|surface|water column|feeding point|feeding location)\b/.test(text)) return 'Feeding location, delivery and behaviour';
+                                          if (/\b(natural diet|wild gut|wild food|insect larva|insect larvae|worms|crustacean|zoobenthos|omnivor|foraging|bottom-forager)\b/.test(text)) return 'Natural diet and suitable foods';
+                                          if (/\b(live|frozen|variety|varied|supplement|rotation|daphnia|artemia|bloodworm|microworm)\b/.test(text)) return 'Food variety and nutritional balance';
+                                          if (/\b(do not rely on leftovers|not an algae cleaner|not a clean-up crew|feeding caution)\b/.test(text)) return 'Species-specific feeding cautions';
                                           return 'Natural diet and suitable foods';
                                         };
                                         const fields = (mappedFields[categoryNumber] || [])
