@@ -253,8 +253,6 @@ const CORYDORADINAE_GROUP_RESEARCH = {
     ] },
     { section: '11. Special considerations', notes: [
       'Common identification mistakes and look-alike species: Julii Cory and Three-Lined Cory are frequently confused in trade. Glass & Gill distinguishes the finer, separate spotting of Julii from the reticulated pattern and lateral markings of Three-Lined Cory; confirm identity from reliable diagnostic features, not the shop label alone.',
-      'Important species-specific warnings: Pygmaeus and hastatus are small and may use midwater; their tiny adult size does not make them safe with predatory tankmates or exempt them from group, food-size and filtration needs.',
-      'Important species-specific warnings: Glass & Gill lists Black Venezuela as Osteogaster aenea complex and notes the older trade name “schultzei”. Treat “Black Venezuela” as a trade colour designation, not a separate confirmed species without specimen-level evidence. Orange Venezuela is also a trade label; the listing alone does not establish a scientific identity.'
     ] },
     { section: '10. Health and common problems', notes: [
       'Common health risks: no single disease profile applies to every Corydoradinae species. Check water quality, oxygenation, substrate hygiene, quarantine and stress before attributing illness to a species-specific vulnerability.',
@@ -428,7 +426,8 @@ const CORYDORAS_SPECIES_RESEARCH: Record<string, Partial<FishResearchProfile>> =
       { section: '4. Water parameters', notes: ['Temperature — the species database range: 22–26°C.', 'pH — the species database range: 6.0–8.0.', 'GH (general hardness): the species database range 2–25 dH.', 'KH (carbonate hardness): species-specific target not established.', 'TDS (total dissolved solids): species-specific target not established.'] },
       { section: '7. Behaviour and temperament', notes: ['Preferred swimming region: unlike most Corydoras, pygmaeus regularly uses midwater as well as the bottom.', 'Preferred group size: maintain a substantial same-species group; exact optimum group size is not established by the cited species account.'] },
       { section: '8. Tankmates and compatibility', notes: ['Predation risks based on adult size and mouth/gape: because adults reach only about 2.1 cm standard length, avoid fish large enough to swallow or hunt them.'] },
-      { section: '9. Breeding and reproduction', notes: ['Egg-laying method: female carries 2–4 eggs between pelvic fins during fertilisation, then attaches adhesive eggs to a surface; the cycle repeats. About 100 eggs are reported in the cited the species database account.', 'Egg incubation and fry first foods: species-specific timing and first-food schedule remain unresolved.'] }
+      { section: '9. Breeding and reproduction', notes: ['Egg-laying method: female carries 2–4 eggs between pelvic fins during fertilisation, then attaches adhesive eggs to a surface; the cycle repeats. About 100 eggs are reported in the cited the species database account.', 'Egg incubation and fry first foods: species-specific timing and first-food schedule remain unresolved.'] },
+      { section: '11. Special considerations', notes: ['Small adult size does not make this species safe with predatory tankmates or remove its need for an adequate same-species group, appropriately sized food and suitable filtration.'] }
     ],
     sources: [
       { label: 'FishBase — Gastrodermus pygmaeus', url: 'https://www.fishbase.org/summary/SpeciesSummary.php?id=12194&lang=English' },
@@ -453,7 +452,8 @@ const CORYDORAS_SPECIES_RESEARCH: Record<string, Partial<FishResearchProfile>> =
       { section: '4. Water parameters', notes: ['Temperature, pH, GH, KH and TDS: species-specific values not yet verified; keep unresolved rather than substituting a generic Corydoras range.'] },
       { section: '7. Behaviour and temperament', notes: ['Preferred swimming region: midwater; unlike most Corydoras, it forms shoals away from the substrate.', 'Natural group observation: the specialist catfish group describes natural groups of approximately 15–20; treat this as a field observation, not a universal aquarium minimum.'] },
       { section: '8. Tankmates and compatibility', notes: ['Predation risks based on adult size and mouth/gape: avoid larger fish that could swallow this small species; exact adult size still needs verification.'] },
-      { section: '9. Breeding and reproduction', notes: ['Species-specific breeding method, egg count, incubation and fry first foods remain unresolved; do not copy G. pygmaeus figures.'] }
+      { section: '9. Breeding and reproduction', notes: ['Species-specific breeding method, egg count, incubation and fry first foods remain unresolved; do not copy G. pygmaeus figures.'] },
+      { section: '11. Special considerations', notes: ['Its tiny adult size and midwater behaviour do not make this species safe with predatory tankmates or remove its need for an adequate same-species group, appropriately sized food and suitable filtration.'] }
     ],
     sources: [
       { label: 'Seriously Fish — Gastrodermus hastatus', url: 'https://www.seriouslyfish.com/species/gastrodermus-hastatus' },
