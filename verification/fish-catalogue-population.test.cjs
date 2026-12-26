@@ -176,7 +176,7 @@ test('expanded fish profiles render readable one-answer-per-entry blocks without
   assert.ok(app.includes('.split(/(?<=[.!?])\\s+(?=[A-Z0-9])/'), 'Profile prose must split into separate readable sentences');
   assert.match(app, /notes\.flatMap\(note => note\.notes\.flatMap/);
   assert.match(app, /className="fish-field-entry"/);
-  assert.match(app, /<strong>\{field\.label\}<\\/strong><p>\{field\.value\}<\\/p>/);
+  assert.ok(app.includes('<strong>{field.label}</strong><p>{field.value}</p>'));
   assert.match(css, /\.fish-field-entry p\{[^}]*line-height:1\.65[^}]*white-space:normal/);
   assert.match(css, /\.fish-research-category\[open\]>\.fish-field-list\{max-height:none;overflow:visible\}/);
   assert.doesNotMatch(app, /isCorydorasProfile && notes\.length > 0/);
