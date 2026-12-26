@@ -24,7 +24,6 @@ import batch002Markdown from '../research/catalogue/master-intake/batch-002-orga
 
 type TankFish = { id: string; name: string; quantity: number; group?: string; catalogueId?: string; scientificName?: string; catalogueStatus?: string };
 type Tank = { id: string; name: string; waterType: string; volume: string; length?: string; width?: string; height?: string; fish: TankFish[]; plants?: string; plantEntries?: {id:string;name:string;scientificName?:string;catalogueId?:string;catalogueStatus?:string;quantity?:number;notes?:string}[]; equipment?: string; readings?: string; treatments?: string; history?: string; parameters?:Record<string,string> };
-const DEMO_FISH = AQUARIUM_CATALOG.filter(record => record.kind === 'species').map(record => record.commonName);
 const SELECTABLE_CATALOGUE_ORGANISMS = AQUARIUM_CATALOG.filter(record => record.status !== 'legal-review' && (record.mainCategory !== 'Fish' || record.status === 'published') && (record.kind === 'species' || record.kind === 'research-candidate' || record.kind === 'plant')).sort((a,b) => a.commonName.localeCompare(b.commonName));
 type Page = 'Home' | 'Project Progress' | 'Research Library' | 'Fresh Water' | 'Marine Water' | 'Brackish Water' | 'Chemistry' | 'Food' | 'AI Search' | 'My Aquarium' | 'Beginner Tank' | 'Fault Finding' | 'Plant Health' | 'Compatibility Checker';
 const primaryPages: { name: Page; icon: typeof Fish; description: string }[] = [
@@ -258,7 +257,6 @@ function App() {
   const [compatibilityCandidateId, setCompatibilityCandidateId] = useState('');
   const [compatibilityWaterType, setCompatibilityWaterType] = useState<WaterType | ''>('');
   const [tanks, setTanks] = useState<Tank[]>([]);
-  const [, setDemoFishName] = useState(DEMO_FISH[0]);
   const [selectedTankId, setSelectedTankId] = useState('');
   const [chemistryTopic, setChemistryTopic] = useState('start');
   const [chemistryTreatmentTab, setChemistryTreatmentTab] = useState('Water');
