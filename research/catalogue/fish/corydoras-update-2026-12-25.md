@@ -133,3 +133,28 @@ Corydoras do **not** possess a labyrinth organ. They use their gills for aquatic
 - Peqaboo — air-breathing fish and surface-gulping context: https://peqaboo.com/knowledge/en/guides/fish-that-breathe-air-bettas-gouramis-corydoras-and-what-surface-gulping-means
 
 This is a correction to Corydoras group-level respiratory guidance, not a new fish-research batch. Species-specific profiles should repeat or link this explanation where their detail pages expose respiratory biology/oxygenation information.
+
+## 26 December 2026 — Corydoras beginner tank-size and group guidance
+
+### Display-ready Aquarium Adventures profile text
+
+**Practical beginner starting point:** For a beginner planning a small group of commonly available Corydoras, use **60 litres as a practical starting recommendation**, provided the aquarium has a suitable footprint, good filtration and enough open bottom area for active foraging and movement. This is a conservative, easy-to-understand starting guide for the group; it is **not a universal biological minimum** and does not make every Corydoras species suitable for every 60-litre aquarium.
+
+**Group size:** Keep at least **4 Corydoras together**; **6 or more of the same species is preferable** where the aquarium can support the adult fish and their waste output. They are social, group-living catfish. Do not recommend keeping a single Corydoras as the normal long-term arrangement.
+
+**When a larger aquarium is needed:** Increase the recommended tank size and footprint for larger-bodied species, particularly active species, or when keeping a larger group. Assess adult size, activity, adult number, filtration/bioload and the usable floor area. A long, suitably wide base with open sand foraging space is more useful than relying on litre capacity alone. Species-specific footprint recommendations take priority over the 60-litre beginner baseline.
+
+**Substrate and layout:** Provide smooth, fine sand or another demonstrably safe substrate, open bottom area for searching and turning, and suitable cover/resting areas. Avoid crowding the floor with hardscape.
+
+### Editorial and research safeguards
+
+- Label 60 L as a **practical beginner baseline**, not a proven minimum for all members of Corydoradinae.
+- Do not imply that a 60 L aquarium is automatically suitable for larger species, high group numbers, or an unsuitable footprint.
+- Retain species-specific adult size, activity, bioload and footprint requirements in each species profile.
+- State the social requirement prominently: at least four, preferably six or more of the same species, subject to adequate space and water quality.
+- Do not replace footprint/dimensions with volume alone.
+- If reliable species-specific evidence supports a larger minimum, show the larger requirement and explain why.
+
+### Evidence status
+
+The 60-litre figure is recorded here as the user's practical beginner-care recommendation, not as a universal figure attributed to a scientific study or specialist source. Species-level dimensions and exceptions must continue to be researched and sourced individually.
