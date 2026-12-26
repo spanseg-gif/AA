@@ -61,7 +61,7 @@ test('every canonical fish is constructed from the register and receives a photo
 
 test('all 733 fish receive a standard research profile and visible checklist', () => {
   const profiles = fs.readFileSync(path.join(root, 'src/data/fish-research-profiles.ts'), 'utf8');
-  assert.match(catalogue, /FISH_RESEARCH_PROFILES\[entry\.id\] \|\| \(entry\.subcategory === 'Corydoras & Aspidoras'[\s\S]*?createPendingFishResearchProfile\(entry\.id\)\)/);
+  assert.match(catalogue, /FISH_RESEARCH_PROFILES\[entry\.id\] \|\| \(placement\.subcategory === 'Corydoras & Aspidoras'[\s\S]*?createPendingFishResearchProfile\(entry\.id\)\)/);
   assert.match(catalogue, /researchChecklist: FISH_RESEARCH_CHECKLIST\.map/);
   assert.match(profiles, /export const FISH_RESEARCH_CHECKLIST = \[/);
   assert.match(profiles, /adult length and body mass/i);
@@ -106,7 +106,7 @@ test('first fish research batch is attached to canonical records with source lin
     assert.ok(entries.some(entry => entry.id === id), `Research profile ID is not in the canonical register: ${id}`);
     assert.ok(profiles.includes(`'${id}': {`) || profiles.includes(`"${id}": {`), `Missing profile data for ${id}`);
   }
-  assert.match(catalogue, /researchProfile: \{[\s\S]*?FISH_RESEARCH_PROFILES\[entry\.id\] \|\| \(entry\.subcategory === 'Corydoras & Aspidoras'[\s\S]*?createPendingFishResearchProfile\(entry\.id\)\)/);
+  assert.match(catalogue, /researchProfile: \{[\s\S]*?FISH_RESEARCH_PROFILES\[entry\.id\] \|\| \(placement\.subcategory === 'Corydoras & Aspidoras'[\s\S]*?createPendingFishResearchProfile\(entry\.id\)\)/);
   assert.match(catalogue, /researchChecklist: FISH_RESEARCH_CHECKLIST\.map/);
   assert.match(app, /RESEARCH INCOMPLETE · OPEN ITEMS SHOWN/);
   assert.match(app, /Research still to complete/);
