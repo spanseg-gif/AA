@@ -87,9 +87,9 @@ export const CORYDORAS_RESEARCH_ADDITIONS: CatalogueResearchCandidate[] = [
     imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Corydoras_arcuatus_PiaH.jpg?width=900',
     imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Corydoras_arcuatus_PiaH.jpg',
     imageCredit: 'Pia Helminen',
-    imageLicense: 'GNU Free Documentation License 1.2 or later',
+    imageLicense: 'CC BY-SA 3.0',
     imageStatus: 'needs_review',
-    imageNotes: 'Exact-species Commons file identifies Skunk Cory; GNU FDL 1.2 or later recorded. Visual review and attribution format remain pending.',
+    imageNotes: 'Exact-species Commons file identifies Skunk Cory; CC BY-SA 3.0 is one of the licences offered on the Commons file page. Visual review remains pending.',
 
     batch: 54,
     status: 'Research candidate — not verified for stocking advice'},
@@ -126,13 +126,13 @@ export const CORYDORAS_RESEARCH_ADDITIONS: CatalogueResearchCandidate[] = [
 
 
 
-    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Hoplisoma_paleatum_Natural_History_Museum_University_of_Pisa.jpg?width=900',
-    imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Hoplisoma_paleatum_Natural_History_Museum_University_of_Pisa.jpg',
-    imageCredit: 'Mattia Nocciola / Natural History Museum, University of Pisa',
-    imageLicense: 'CC BY-SA 4.0',
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Corydora_paleatus.jpg?width=900',
+    imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Corydora paleatus.jpg',
+    imageCredit: 'Rcfernandes',
+    imageLicense: 'Public domain (author release)',
     imageStatus: 'needs_review',
     imageReviewedAt: '2026-12-25',
-    imageNotes: 'Exact species named in the Commons caption and file description. Licence is CC BY-SA 4.0. Photograph visually inspected; fish is clear enough for the catalogue listing. Final app rendering still needs live verification.',
+    imageNotes: 'Commons file identifies Corydora paleatus; 604 × 590 px; author Rcfernandes released the photograph into the public domain. It shows a live aquarium fish; final visual check pending.',
 
     batch: 54,
     status: 'Research candidate — not verified for stocking advice'
