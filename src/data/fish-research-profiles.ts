@@ -17,7 +17,6 @@ export type FishResearchProfile = {
   sources: { label: string; url: string }[];
 };
 
-const pending = 'Not established in the sources reviewed for this batch; do not infer.';
 const legalPending = 'South African import, possession, collection and invasive-species requirements have not yet been checked against current official schedules for this species.';
 
 export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
