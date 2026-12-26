@@ -353,6 +353,9 @@ function App() {
   const filteredNestedGroups = useMemo(() => nestedGroups.filter(item => item.toLowerCase().includes(directorySearch.toLowerCase())), [nestedGroups, directorySearch]);
   const activeDirectoryGroup = selectedGroup ?? selectedSubcategory ?? '';
   const directoryCatalogueRecords = currentCategory?.id === 'fish' ? FISH_CATALOGUE_RECORDS : AQUARIUM_CATALOG;
+  const visibleFishGroupRecords = FISH_CATALOGUE_RECORDS.filter(record => record.categoryId === 'fish' && record.subcategory === activeDirectoryGroup && isCatalogueRecordVisibleInWaterType(record, currentWaterType));
+  const filteredFishGroupRecords = visibleFishGroupRecords.filter(record => [record.commonName, record.scientificName || '', ...record.aliases].join(' ').toLowerCase().includes(directorySearch.toLowerCase()));
+  const displayedFishGroupRecords = selectedOrganism?.kind === 'catalogue' ? filteredFishGroupRecords.filter(record => record.id === selectedOrganism.id) : filteredFishGroupRecords;
   const selectedTreatmentGuide = TREATMENT_GUIDES.find(item => item.id === treatmentTopic) ?? TREATMENT_GUIDES[0];
   const selectedFoodGuide = FOOD_GUIDES.find(item => item.id === foodTopic) ?? FOOD_GUIDES[0];
   const selectedFoodFish = FISH_PREVIEW_RECORDS.find(item => item.id === foodSpeciesId) ?? FISH_PREVIEW_RECORDS[0];
@@ -670,19 +673,25 @@ function App() {
                            </div>
                            {AQUARIUM_CATALOG.filter(record => record.domain === 'Organisms' && record.kind === 'plant' && record.categoryId === 'plants-algae' && record.status !== 'legal-review' && record.subcategory === activeDirectoryGroup && record.waterTypes.includes('Marine')).length === 0 && <div className="directory-next-level"><h3>No entries yet: {activeDirectoryGroup}</h3><p>This group remains available for future verified marine plant and algae research.</p></div>}
                          </div>
-                       ) : currentCategory.id === 'fish' ? (
+                        ) : currentCategory.id === 'fish' ? (
                         <div className="fish-preview-directory">
-                          <div className="fish-directory-heading"><div><h3>{activeDirectoryGroup}</h3><p>Research-backed sample profiles for preview testing. These are not yet published species profiles.</p></div><span>{FISH_PREVIEW_RECORDS.filter(fish => fish.subcategory === activeDirectoryGroup).length} sample records</span></div>
+                          <div className="fish-directory-heading">
+                            <div><h3>{activeDirectoryGroup}</h3><p>Every fish assigned to this group is listed here. Care and compatibility details will be researched and added later.</p></div>
+                            <span>{visibleFishGroupRecords.length} fish listings</span>
+                          </div>
                           <div className="fish-preview-grid">
-                            {FISH_PREVIEW_RECORDS.filter(fish => fish.subcategory === activeDirectoryGroup && (fish.commonName + ' ' + fish.scientificName + ' ' + (fish.formerNames || []).join(' ')).toLowerCase().includes(directorySearch.toLowerCase())).map(fish => selectedResearchCandidate !== fish.id ? (
-                              <button type="button" className="organism-card-open organism-list-row" key={fish.id} onClick={() => setSelectedResearchCandidate(fish.id)}><span><strong>{fish.commonName}</strong></span><ChevronRight size={18}/></button>
+                            {displayedFishGroupRecords.map(record => selectedOrganism?.kind === 'catalogue' ? (
+                              <div className="fish-detail-blank" key={record.id}><FishPhotoSlot record={record} /></div>
                             ) : (
-                              <div className="fish-detail-blank" key={fish.id} style={{ minHeight: '65vh', background: '#fff', width: '100%' }} aria-label="Blank fish profile" />
+                              <button type="button" className="organism-card-open organism-list-row" key={record.id} onClick={() => setSelectedOrganism({ kind: 'catalogue', id: record.id })}>
+                                <FishPhotoSlot record={record} compact />
+                                <span className="organism-list-copy"><strong>{record.commonName}</strong>{record.scientificName && <em>{record.scientificName}</em>}{record.waterTypeAssignmentPending && <small className="water-type-pending">Water type to confirm</small>}</span>
+                                <ChevronRight size={18}/>
+                              </button>
                             ))}
                           </div>
-                          {CATALOGUE_RESEARCH_CANDIDATES.filter(candidate => candidate.category === 'Fish' && candidate.subcategory === activeDirectoryGroup).length > 0 && <section className="candidate-research-section"><div className="fish-directory-heading"><div><h3>Additional catalogue research</h3><p>These candidates are now connected to the app for discovery and testing. They are not complete care profiles and must not be used as stocking recommendations.</p></div><span>{CATALOGUE_RESEARCH_CANDIDATES.filter(candidate => candidate.category === 'Fish' && candidate.subcategory === activeDirectoryGroup).length} candidates</span></div><div className="candidate-research-grid">{selectedResearchCandidate ? <><button className="back-button" onClick={() => setSelectedResearchCandidate(null)}><ArrowLeft size={15}/> Back to {activeDirectoryGroup}</button><CandidateResearchCard candidate={CATALOGUE_RESEARCH_CANDIDATES.find(candidate => candidate.id === selectedResearchCandidate)!} /></> : CATALOGUE_RESEARCH_CANDIDATES.filter(candidate => candidate.category === 'Fish' && candidate.subcategory === activeDirectoryGroup && (candidate.commonName + ' ' + candidate.scientificName).toLowerCase().includes(directorySearch.toLowerCase())).map(candidate => <CandidateResearchCard candidate={candidate} compact key={candidate.id} onOpen={() => setSelectedResearchCandidate(candidate.id)} />)}</div></section>}
-                          {FISH_PREVIEW_RECORDS.filter(fish => fish.subcategory === activeDirectoryGroup).length === 0 && CATALOGUE_RESEARCH_CANDIDATES.filter(candidate => candidate.category === 'Fish' && candidate.subcategory === activeDirectoryGroup).length === 0 && <div className="directory-next-level"><span className="empty-icon"><BookOpen size={24} /></span><h3>Research queue: {activeDirectoryGroup}</h3><p>This fish group has a taxonomy entry but no sample profile has been added to this preview yet. No species are being invented to fill the gap.</p></div>}
-                          <div className="cross-note"><AlertCircle size={16}/> Temperature and water ranges are source-reported reference values, not automatic tank targets. Confirm the exact fish identity, stock origin, life stage and local conditions before stocking.</div>
+                          {displayedFishGroupRecords.length === 0 && <div className="directory-next-level"><h3>{directorySearch ? 'No matching fish' : 'No fish assigned to this group yet'}</h3><p>Every fish record is retained in the GitHub catalogue. Unassigned water types are shown in the freshwater review directory until they can be classified accurately.</p></div>}
+                          <div className="cross-note"><AlertCircle size={16}/> Photo slots are ready for all fish. Unassigned photographs show “Photo coming soon”; no care, compatibility or stocking recommendation is implied by a catalogue listing.</div>
                         </div>
                       ) : currentCategory.id === 'snails-molluscs' || currentCategory.id === 'molluscs' ? (
                         <section className="candidate-research-section">
