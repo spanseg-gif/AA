@@ -214,3 +214,19 @@ The verifier failed because the two source-row dispositions were not in its appr
 - Updated distributions for Brochis splendens, Brochis arcuata and Gastrodermus hastatus against current specialist/taxonomic references.
 - Image assignments remain 8 for this pass (Emerald, Panda, Peppered, Tail-spot Pygmy, Skunk, Julii, Bandit and Similis), all marked needs_review. Orange Venezuela, Orange Laser trade name and CW023 remain intentionally image-less until identity and reuse rights are established.
 - Status: **Completed & verified** for source build, deployment and automated live-app smoke verification. **Implemented not yet verified** for rendered image identity/licence checks and full record-by-record care-profile completeness.
+
+
+## 27 December 2026 — Corydoras duplicate reconciliation and profile cleanup
+
+- Reconciled the full Corydoras & Aspidoras directory against the canonical GitHub register. Removed the separate **Orange Laser Cory (trade name)** row because Orange Laser is retained as a searchable alias of **Gold Laser Cory CW010**; this was a duplicate listing, not a second confirmed taxon.
+- **Orange Stripe Cory CW023** remains separate from CW010. A CW number and verified specimen pattern take precedence over an inconsistent common/trade name.
+- The unresolved supplier listing **Two-point Cory / Corydoras ellisae** remains provisional. The recorded synonymy with *Corydoras aurofrenatus* does not establish that the supplier specimen is correctly identified, and it is not counted as a separately confirmed valid species.
+- Canonical counts after removal: **50 Corydoras & Aspidoras listings**, **760 total fish listings**, **702 freshwater-assigned**, and **54 water-type-pending**. Register IDs and common-name titles are unique.
+- Adult-size values were compared after converting millimetres to centimetres. Bearded Cory's 90–100 mm and 9.8 cm standard-length records now appear once as **9.0–10.0 cm**. Axelrod, Bandit and other profiles with genuinely different reported maxima use one consolidated range rather than repeating equivalent units.
+- The Aspidoras size summary no longer repeats sex-specific figures or a second physical-characteristics size entry. Unverified or non-comparable measurement bases remain qualified rather than blended as if they were identical.
+- Adult size is displayed once in the size field; duplicate size notes are not copied into Physical characteristics. Bearded Cory's male facial bristles are listed separately as a sex difference.
+- Bearded Cory's spawning conditions, egg-laying surfaces (glass, fine-leaved plants and spawning mops), incubation and fry-care facts are placed under **Breeding and reproduction**.
+- Website/source attributions are removed from displayed factual prose across fish profiles. Source URLs and source names remain in the References list at the bottom of each profile.
+- The shared Corydoradinae template no longer displays a redundant genus-wide minimum-volume statement. Useful species-specific footprint information remains under aquarium environment.
+- The nine approved Feeding subcategories remain unchanged; no additional Feeding headings were introduced.
+- **Verification status:** regression tests and type-check/build passed on the current profile implementation. Latest deployment workflow #1423 includes the corrected 760-record runtime and live-verification guards; final published-app/Chromium verification is pending. Do not mark the latest deployment complete until that run passes.
