@@ -106,7 +106,8 @@ test('first fish research batch is attached to canonical records with source lin
     assert.ok(entries.some(entry => entry.id === id), `Research profile ID is not in the canonical register: ${id}`);
     assert.ok(profiles.includes(`'${id}': {`) || profiles.includes(`"${id}": {`), `Missing profile data for ${id}`);
   }
-  assert.match(catalogue, /researchProfile: \{[\s\S]*?FISH_RESEARCH_PROFILES\[entry\.id\] \|\| createPendingFishResearchProfile\(entry\.id\)/);\n  assert.match(catalogue, /researchChecklist: FISH_RESEARCH_CHECKLIST\.map/);
+  assert.match(catalogue, /researchProfile: \{[\s\S]*?FISH_RESEARCH_PROFILES\[entry\.id\] \|\| createPendingFishResearchProfile\(entry\.id\)/);
+  assert.match(catalogue, /researchChecklist: FISH_RESEARCH_CHECKLIST\.map/);
   assert.match(app, /RESEARCH INCOMPLETE · OPEN ITEMS SHOWN/);
   assert.match(app, /Research still to complete/);
 });
