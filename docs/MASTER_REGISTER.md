@@ -1149,3 +1149,16 @@ Each field must be evidence-backed or explicitly marked not yet verified/not app
 ## Mandatory fish profile checklist — verbatim user specification (26 December 2026)
 
 The required fish information is the user's exact four-section checklist recorded in `docs/RESEARCH_STANDARDS.md`. It must be applied to every freshwater, brackish and marine fish record. Do not replace it with a shortened or assistant-reinterpreted list. Each listed bullet is a separate research requirement. Record species-specific evidence or mark the answer “Not yet verified”; checklist prompts are not factual species answers. The four sections are Tank Fit & Environment; Social & Behavior Profile; Care, Diet & Health; and Breeding & Fry Rearing.
+
+
+## Corydoras image assignment checkpoint — 26 December 2026
+
+- **Authorised source:** GitHub repository `spanseg-gif/AA` only. Wikimedia Commons is the preferred image source for this pass.
+- **Newly approved additions:** 23 of the 28 new Corydoradinae research candidates now have individual Wikimedia Commons image URLs with file-page source, creator credit, licence and review notes. Five remain without a suitable exact-species photograph.
+- **Identity safeguard:** The tempting Commons file for *Brochis haraldschultzi* was rejected because the page description and image annotation conflict (the image annotation identifies *Corydoras trilineatus*). No lookalike substitution was made.
+- **Existing Corydoras records:** Added image candidates for *Osteogaster rabauti*, *Corydoras septentrionalis* and *Scleromystax barbatus*. Improved the *Brochis arcuata* licence record to use the Commons CC BY-SA 3.0 option and changed *Hoplisoma paleatum* to a public-domain live-fish photograph. Existing species-matched images for Julii, Bandit/Metae, Similis, Panda, Emerald, Tail-spot Pygmy, Sterbai, Three-lined, Adolfo's, Pygmy and Bronze Cory are retained.
+- **Display behaviour:** Attributed `needs_review` image candidates are now shown in catalogue photo slots with a pending visual-identity review note on full-size views. They are not marked `cleared` until final visual verification.
+- **Rights status:** These image candidates are not counted as fully rights-and-identity cleared. The Commons file page, author and licence are stored on the matching record; the final visual inspection and live per-species image review remain outstanding.
+- **Merged source commits:** `621946af7dc37f5ffb090e9b978f3d3a4472e1f9` (23 new candidate images and source metadata), `989109ce7696291cd61114b327281c93b7237d4e` (candidate image display and existing Corydoras additions), and `e8975994e6c3cf6243566cd37c4ea24373d32b47` (refined existing assignments).
+- **Verification:** The deployment for `989109ce7696291cd61114b327281c93b7237d4e` completed build, regression tests, type-check, Pages publish, live-site/bundle/inventory/deployed-commit checks and Chromium launch successfully. The deployment for the final refinement commit is pending at the time of this register entry.
+
