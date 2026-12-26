@@ -282,7 +282,7 @@ const registeredFishRecords: CanonicalCatalogueRecord[] = fishRegisterEntries.ma
     status: existing?.status || 'research-candidate',
     sourceRecord,
     researchProfile: {
-      ...(FISH_RESEARCH_PROFILES[entry.id] || (placement.subcategory === 'Corydoras & Aspidoras' && entry.id !== 'aspidoras-raimundi' ? createCorydoradinaeResearchProfile(entry.id) : createPendingFishResearchProfile(entry.id))),
+      ...(FISH_RESEARCH_PROFILES[entry.id] || (placement.subcategory === 'Corydoras & Aspidoras' && !entry.scientificName?.startsWith('Aspidoras') ? createCorydoradinaeResearchProfile(entry.id) : createPendingFishResearchProfile(entry.id))),
       researchChecklist: FISH_RESEARCH_CHECKLIST.map(section => ({ section: section.section, items: [...section.items] })),
     },
   };
