@@ -127,7 +127,7 @@ test('first fish research batch is attached to canonical records with source lin
 
 test('Corydoras profile information is rendered as readable bullet points', () => {
   assert.match(app, /readableParts\(entry\.value\)\.map\(\(part, partIndex\)/);
-  assert.match(app, /isCorydoradinaeProfile \? <ul className=\"fish-profile-bullets\"><li>\{field\.value\}<\/li><\/ul>/);
+  assert.match(app, /<ul className="fish-profile-bullets">\{readableParts\(field\.value\)\.map/);
   assert.match(app, /fish-profile-bullets/);
   assert.match(app, /groupEntries\(noteEntries\)\.map\(group/);
 });
