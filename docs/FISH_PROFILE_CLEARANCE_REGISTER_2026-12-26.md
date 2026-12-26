@@ -77,6 +77,7 @@ Sources: [ScotCat — L142/LDA033](https://www.scotcat.com/loricariidae/baryanci
 - **Code commit:** `818acb6e3d873601f2ae528e7de0930c8d540d83`.
 - **Register commit:** `43f29c837a477a66b259a4c591cc191a63cd7a53`.
 - **Build/deployment/live verification:** pending. Do not treat this update as deployed until the Pages workflow and live catalogue are checked.
+- **Build/deploy workflow safeguard:** the legacy export-validation script is no longer invoked or syntax-checked by the build/deploy workflows.
 
 ## Complete fish inventory
 
