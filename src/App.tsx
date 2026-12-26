@@ -784,7 +784,30 @@ function App() {
                                               label: categoryNumber === 6 ? feedingCategoryForText(part) : label,
                                               value: part
                                             })));
-                                        const feedingSubcategoryFor = (value: string) => feedingCategoryForText(value);
+                                        const feedingSubcategoryFor = (value: string, sourceLabel = '') => {
+                                          const source = sourceLabel.toLowerCase();
+                                          if (/fry|yolk sac|newly hatched|first foods/.test(source)) return 'Fry feeding frequency and first foods';
+                                          if (/juvenile|subadult/.test(source)) return 'Juvenile feeding frequency';
+                                          if (/adult.*feeding frequency|adult maintenance feeding schedule/.test(source)) return 'Adult feeding frequency';
+                                          if (/breeding|conditioning|recovery/.test(source)) return 'Breeding and recovery feeding';
+                                          if (/portion/.test(source)) return 'Portion sizes';
+                                          if (/leftover|uneaten|food removal|feeding duration/.test(source)) return 'Feeding duration and leftovers';
+                                          if (/food size|preparation/.test(source)) return 'Food size and preparation';
+                                          if (/feeding location|delivery|feeding behaviour|feeding zone/.test(source)) return 'Feeding location, delivery and behaviour';
+                                          if (/feeding time|daytime|dusk|night activity/.test(source)) return 'Feeding time and behaviour';
+                                          if (/variety|food rotation/.test(source)) return 'Food variety and rotation';
+                                          if (/nutritional balance|nutrition/.test(source)) return 'Nutritional balance';
+                                          if (/feeding access|community feeding/.test(source)) return 'Ensuring every fish gets food';
+                                          if (/inadequate feeding|underfeeding|feeding difficulty/.test(source)) return 'Signs of inadequate feeding and feeding difficulty';
+                                          if (/overfeeding/.test(source)) return 'Signs of overfeeding';
+                                          if (/species-specific.*caution|feeding caution/.test(source)) return 'Species-specific feeding cautions';
+                                          if (/live food/.test(source)) return 'Suitable live foods';
+                                          if (/frozen food/.test(source)) return 'Suitable frozen foods';
+                                          if (/vegetable|plant matter/.test(source)) return 'Vegetable and plant matter';
+                                          if (/prepared staple|commercial.*prepared|suitable prepared/.test(source)) return 'Suitable prepared staple foods';
+                                          if (/natural diet|feeding type|dietary classification|suitable aquarium foods/.test(source)) return 'Natural diet and feeding type';
+                                          return feedingCategoryForText(value);
+                                        };
                                         const waterParameterLabel = (rawLabel: string) => {
                                           const label = rawLabel.toLowerCase();
                                           if (/temperature|^temp/.test(label)) return 'Water temperature';
@@ -859,7 +882,7 @@ function App() {
                                             : [{ label: categoryNumber === 6 ? feedingSubcategoryFor(rawValue) : normaliseCoryLabel(categoryNumber, rawLabel), value: rawValue }];
                                           return expanded.flatMap((entry, expandedIndex) => readableParts(entry.value).map((part, partIndex) => ({
                                             key: note.section + '-' + noteIndex + '-' + itemIndex + '-' + expandedIndex + '-' + partIndex,
-                                            label: categoryNumber === 6 ? capitaliseEntry(feedingSubcategoryFor(part)) : entry.label ? capitaliseEntry(entry.label) : '',
+                                            label: categoryNumber === 6 ? capitaliseEntry(feedingSubcategoryFor(part, rawLabel)) : entry.label ? capitaliseEntry(entry.label) : '',
                                             value: capitaliseEntry(part)
                                           })));
                                         })));

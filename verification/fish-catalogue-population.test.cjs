@@ -186,9 +186,12 @@ test('expanded fish profiles render readable one-answer-per-entry blocks without
   assert.ok(app.includes('const feedingCategoryForText = (value: string) =>'), 'Feeding text must be routed into the approved subcategories');
   assert.ok(app.includes('const feedingGroups = categoryNumber === 6'), 'All feeding entries must be grouped beneath their subcategory headings');
   assert.ok(app.includes('feedingGroups.map(group =>'), 'Grouped feeding entries must be rendered in the expanded profile');
-  assert.ok(app.includes('feedingSubcategoryFor(part)'), 'Each sentence must be classified from its own content, not its old broad heading');
+  assert.ok(app.includes('feedingSubcategoryFor(part, rawLabel)'), 'Explicit feeding field labels must be preserved when notes are split into sentences');
+  assert.ok(app.includes("if (/adult.*feeding frequency|adult maintenance feeding schedule/.test(source)) return 'Adult feeding frequency';"), 'Adult feeding schedule must remain in its own feeding subsection');
+  assert.ok(app.includes("if (/juvenile|subadult/.test(source)) return 'Juvenile feeding frequency';"), 'Juvenile feeding schedule must remain in its own feeding subsection');
+  assert.ok(app.includes("if (/fry|yolk sac|newly hatched|first foods/.test(source)) return 'Fry feeding frequency and first foods';"), 'Fry schedule and first foods must remain in their own feeding subsection');
   assert.ok(app.includes('no reliable species-specific diet or health profile'), 'Unverified diet disclaimers must not be presented as feeding advice');
-  for (const label of ['Natural diet and suitable foods','Adult feeding frequency','Juvenile feeding frequency','Fry feeding frequency and first foods','Breeding and recovery feeding','Portion sizes','Feeding duration and leftovers','Food size and preparation','Feeding location, delivery and behaviour','Food variety and nutritional balance','Ensuring every fish gets food','Signs of underfeeding and overfeeding','Species-specific feeding cautions']) assert.ok(app.includes(`return '${label}'`), `Missing display routing for ${label}`);
+  for (const label of ['Natural diet and feeding type','Suitable prepared staple foods','Suitable live foods','Suitable frozen foods','Vegetable and plant matter','Adult feeding frequency','Juvenile feeding frequency','Fry feeding frequency and first foods','Breeding and recovery feeding','Portion sizes','Feeding duration and leftovers','Food size and preparation','Feeding location, delivery and behaviour','Feeding time and behaviour','Food variety and rotation','Nutritional balance','Ensuring every fish gets food','Signs of inadequate feeding and feeding difficulty','Signs of overfeeding','Species-specific feeding cautions']) assert.ok(app.includes(`return '${label}'`), `Missing display routing for ${label}`);
 
   assert.ok(app.includes("return 'Adult feeding frequency'"), 'Adult feeding schedules must have their own subcategory');
   assert.ok(app.includes("return 'Juvenile feeding frequency'"), 'Juvenile feeding guidance must have its own subcategory');
@@ -198,11 +201,27 @@ test('expanded fish profiles render readable one-answer-per-entry blocks without
   assert.ok(app.includes('categoryNumber === 6 ? isFeedingDetail(part) : categoryNumber === 10 ? !isFeedingDetail(part)'), 'Feeding and health/handling details must be separated into their relevant categories');
   assert.ok(app.includes('const rawValue = colon > 0 && colon < 90 ? item.slice(colon + 1).trim() : item'), 'A field label must stay attached to all of its sentences');
   assert.ok(app.includes('noteEntries.findIndex(item => item.label === entry.label)'), 'Repeated subcategory labels should render once');
-  assert.ok(data.includes('Adult maintenance feeding schedule: For routine maintenance of healthy adult Corydoras, one deliberate feed per day'));
-  assert.ok(data.includes('Fry feeding schedule and first foods: Newly hatched fry can rely on their yolk sacs'));
+  assert.ok(data.includes('Adult feeding frequency: For healthy adult Corydoras in routine maintenance, one deliberate feed per day'));
+  const expandedCoryFeedingTopics = [
+    'Natural diet and feeding type:', 'Suitable prepared staple foods:', 'Live foods:',
+    'Frozen foods:', 'Vegetable and plant matter:', 'Adult feeding frequency:',
+    'Juvenile feeding frequency:', 'Fry feeding frequency and first foods:',
+    'Breeding and recovery feeding:', 'Portion sizes:', 'Feeding duration and leftovers:',
+    'Food size and preparation:', 'Feeding zone and delivery:', 'Feeding time and behaviour:',
+    'Food variety and rotation:', 'Nutritional balance:', 'Community feeding access:',
+    'Signs of inadequate feeding or feeding difficulty:', 'Signs of overfeeding:',
+    'Species-specific feeding cautions:'
+  ];
+  for (const topic of expandedCoryFeedingTopics) assert.ok(data.includes(topic), `Missing full feeding content: ${topic}`);
+  assert.ok(data.includes('Do not leave adults unfed for a week or longer'), 'Adult routine schedule must guard against excessive gaps between meals');
+  assert.ok(data.includes('divide the daily ration rather than automatically doubling the total'), 'Second adult feed must not automatically double the daily ration');
+  assert.match(data, /Remove remaining prepared or frozen food before it decays or is left overnight/i, 'Feeding leftovers must have clear removal guidance');
+  assert.ok(data.includes('Corydoras are not algae cleaners or a clean-up crew'), 'Feeding guidance must warn against treating Corydoras as a clean-up crew');
+
+  assert.ok(data.includes('Fry feeding frequency and first foods: Newly hatched fry can use their yolk sacs'));
   assert.ok(data.includes('Feeding duration and leftovers: Watch the fish while they feed'));
 
-  for (const label of ['Natural diet and suitable foods','Adult feeding frequency','Juvenile feeding frequency','Fry feeding frequency and first foods','Breeding and recovery feeding','Portion sizes','Feeding duration and leftovers','Food size and preparation','Feeding location, delivery and behaviour','Food variety and nutritional balance','Ensuring every fish gets food','Signs of underfeeding and overfeeding','Species-specific feeding cautions']) assert.ok(data.includes(`label: '${label}'`), `Missing feeding subcategory: ${label}`);
+  for (const label of ['Natural diet and feeding type','Suitable prepared staple foods','Suitable live foods','Suitable frozen foods','Vegetable and plant matter','Adult feeding frequency','Juvenile feeding frequency','Fry feeding frequency and first foods','Breeding and recovery feeding','Portion sizes','Feeding duration and leftovers','Food size and preparation','Feeding location, delivery and behaviour','Feeding time and behaviour','Food variety and rotation','Nutritional balance','Ensuring every fish gets food','Signs of inadequate feeding and feeding difficulty','Signs of overfeeding','Species-specific feeding cautions']) assert.ok(data.includes(`label: '${label}'`), `Missing feeding subcategory: ${label}`);
   assert.match(app, /className="fish-field-entry"/);
   assert.ok(app.includes('<strong>{field.label}</strong><p>{field.value}</p>'));
   assert.ok(app.includes('const rawValue = colon > 0 && colon < 90 ? item.slice(colon + 1).trim() : item'), 'Field labels must be extracted before sentence splitting');
