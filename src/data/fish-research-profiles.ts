@@ -239,8 +239,9 @@ const CORYDORADINAE_GROUP_RESEARCH = {
     ] },
     { section: '6. Feeding and nutrition', notes: [
       'Natural diet and suitable foods: Corydoras are bottom-foraging omnivores. They search the substrate for small invertebrates and other edible organic material. In aquariums, provide a complete sinking staple rather than expecting them to live on leftovers.',
-      'Adult maintenance feeding schedule: For routine maintenance of healthy adult Corydoras, one deliberate feed per day is a supported starting schedule. Adjust the portion and delivery for group size, body condition, competition and tank conditions; breeding conditioning is a separate situation.',
-      'Fry feeding schedule and first foods: Newly hatched fry can rely on their yolk sacs for approximately the first 1–2 days. Once the yolk is absorbed, a published Corydoras rearing protocol uses tiny powdered prepared granules, thawed baby brine shrimp and live microworms, offered twice daily. This is a documented starting protocol for larger Corydoras species, not a guarantee that every species or very small fry can take the same food size.',
+      'Adult maintenance feeding schedule: For routine maintenance of healthy adult Corydoras, one deliberate feed per day is sufficient as a basic starting schedule. Some community aquariums use two smaller feeds; if a second feed is needed for access or body condition, divide the daily amount rather than automatically doubling it. Breeding conditioning is a separate situation.',
+      'Juvenile feeding schedule: After the tiny-fry stage, use a daily sinking staple in granules small enough for the juvenile to swallow. A juvenile/subadult Corydoras husbandry study used daily granules with thawed bloodworms twice weekly; treat this as a reference point rather than a fixed rule for every species, and adjust food size and portion as the fish grows.',
+      'Fry feeding schedule and first foods: Newly hatched fry can rely on their yolk sacs for approximately the first 1–2 days. Once the yolk is absorbed, start with two small feeds daily using tiny powdered prepared granules, thawed baby brine shrimp or live microworms. Some specialist fry guidance recommends two to three feeds daily; increase to three only when the fry consume the food and water quality can be maintained. This is a documented starting approach, not a guarantee that every species or very small fry can take the same food size.',
       'Breeding and recovery feeding: Before spawning, condition mature fish with a varied selection of suitable prepared, frozen and live foods. Treat this as a temporary conditioning approach, not the routine adult maintenance schedule; maintain water quality and avoid leaving excess food in the aquarium.',
       'Portion sizes: Offer a modest amount of sinking food distributed over the accessible bottom area. Increase or divide the portion only when needed to feed the whole group and maintain healthy body condition; do not judge the amount by how much other fish eat at the surface.',
       'Feeding duration and leftovers: Watch the fish while they feed and check the substrate afterwards. Remove uneaten prepared foods rather than allowing them to accumulate; fry-rearing guidance specifically calls for daily removal of uneaten food.',
@@ -300,7 +301,9 @@ const CORYDORADINAE_GROUP_RESEARCH = {
     { label: 'PubMed — Intestinal adaptations and aerial respiration', url: 'https://pubmed.ncbi.nlm.nih.gov/12597538/' },
     { label: 'Practical Fishkeeping — Why Corydoras take gulps from the surface', url: 'https://www.practicalfishkeeping.co.uk/features/why-do-corydoras-take-gulps-from-the-surface/' },
     { label: 'Comprehensive Corydoras husbandry protocol — adult and fry feeding', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC11467888/' },
-    { label: 'OATA — Freshwater catfish feeding and care', url: 'https://ornamentalfish.org/what-we-do/advice-information/care-sheets/caresheets-tropical-freshwater-fish/how-to-look-after-freshwater-catfish/' }
+    { label: 'OATA — Freshwater catfish feeding and care', url: 'https://ornamentalfish.org/what-we-do/advice-information/care-sheets/caresheets-tropical-freshwater-fish/how-to-look-after-freshwater-catfish/' },
+    { label: 'Tropical Fish Hobbyist — Dwarf Corydoras and fry feeding', url: 'https://www.tfhmagazine.com/articles/freshwater/corydoras-in-miniature-full-article' },
+    { label: 'Corydoras juvenile/subadult husbandry study', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC11470158/' }
   ]
 };
 
