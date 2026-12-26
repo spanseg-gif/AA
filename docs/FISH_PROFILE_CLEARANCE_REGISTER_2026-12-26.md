@@ -75,7 +75,9 @@ Sources: [ScotCat — L142/LDA033](https://www.scotcat.com/loricariidae/baryanci
 - **Water-type handling:** 54 entries remain marked **Water type to confirm** and are visible in the freshwater review directory without being assigned confirmed freshwater suitability.
 - **Details:** species care/profile details remain blank; this population pass changes identity and listing coverage only.
 - **Code commit:** `984f7191af4ae2bfb5d3c0242aea45eda48797c7`.
-- **Build/deployment/live verification:** pending. Do not treat this update as deployed until the Pages workflow and live catalogue are checked.
+- **Build, type-check, Pages publication and live smoke-test:** completed successfully in workflow **1202** (run ID `51950877048`). The smoke-test confirmed the homepage, JavaScript bundle and exact deployed commit.
+- **Deployed commit:** `526e813a15a484f6b9347f40efc63293fe5aff28`.
+- **Live application:** https://spanseg-gif.github.io/AA/.
 - **Build/deploy workflow safeguard:** the legacy export-validation script is no longer invoked or syntax-checked by the build/deploy workflows.
 
 ## Complete fish inventory
