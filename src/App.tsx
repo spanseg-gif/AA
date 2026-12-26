@@ -801,7 +801,7 @@ function App() {
                                         const expandWaterParameterItem = (rawLabel: string, rawValue: string) => {
                                           if (categoryNumber !== 4) return [{ label: rawLabel, value: rawValue }];
                                           const combined = (/^(common-ground care guidance|water parameters and stability)$/i.test(rawLabel) ? rawValue : (rawLabel ? rawLabel + ': ' : '') + rawValue);
-                                          const pattern = /(?:^|[;.]\s*)(Temperature|Temp\\.?|pH|GH|KH|TDS|Ammonia(?: and nitrite)?|Nitrite|Nitrate|Salinity|Water stability)\s*(?:\\([^)]*\\))?\s*(?:—\s*[^:.;]{0,90})?:?\s*/gi;
+                                          const pattern = /(?:^|[;.]\s*)(Temperature|Temp\.?|pH|GH|KH|TDS|Ammonia(?: and nitrite)?|Nitrite|Nitrate|Salinity|Water stability)\s*(?:\([^)]*\))?\s*(?:—\s*[^:.;]{0,90})?:?\s*/gi;
                                           const matches = [...combined.matchAll(pattern)];
                                           if (!matches.length) return [{ label: waterParameterLabel(rawLabel), value: rawValue }];
                                           return matches.map((match, index) => {
