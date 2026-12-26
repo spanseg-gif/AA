@@ -102,3 +102,34 @@ The updated taxonomy/distribution notes use current references:
 - Dias et al. (2024) Corydoradinae phylogenomic revision.
 
 Latest data commit 31710fed265442669ef9a9132585e254555c3b6d passed GitHub Actions run #51734285955: build, Pages deployment and automated published-app verification.
+
+## 26 December 2026 — Corydoras respiratory biology correction
+
+### Correct mechanism
+
+Corydoras do **not** possess a labyrinth organ. They use their gills for aquatic respiration and can supplement oxygen uptake by gulping atmospheric air at the surface. The swallowed air passes into the specialised posterior intestine, whose thin, vascularised lining permits gas exchange with the bloodstream. Residual gas is expelled through the vent. Do not describe this as labyrinth breathing or imply that Corydoras rely on intestinal respiration instead of their gills.
+
+### Display-ready Aquarium Adventures profile text
+
+**Respiration:** Corydoras breathe primarily through their gills, but they can also gulp atmospheric air at the water surface. Oxygen is absorbed through a thin-walled, richly vascularised section of the posterior intestine. This is intestinal air breathing, not labyrinth breathing; Corydoras do not have a labyrinth organ. A brief, occasional dash to the surface can be normal, even in a well-maintained aquarium.
+
+**When to investigate:** Look at the pattern rather than treating one quick gulp as an emergency. Repeated or prolonged surfacing, several fish gasping together, rapid gill movement, or fish remaining at the surface can indicate poor water conditions, inadequate dissolved oxygen, excessive temperature, or gill irritation/disease. Check temperature, dissolved oxygen and surface movement, ammonia and nitrite, and investigate possible gill problems. Avoid a persistent surface film where possible.
+
+**Transport note:** Leave an appropriate air space in transport bags; do not fill them completely with water. Follow safe fish-transport practice and avoid prolonged transport.
+
+### Research and wording safeguards
+
+- Explain gill respiration as the primary route and intestinal air breathing as a supplementary/facultative adaptation.
+- Do not state that every surface gulp means low oxygen; occasional gulping can occur under otherwise good conditions.
+- Do not dismiss persistent or abnormal surfacing as normal species behaviour.
+- Keep this respiratory explanation distinct from the species-specific water chemistry, oxygenation, flow and health requirements.
+- The mechanism is documented in *Corydoras aeneus* research; avoid assuming that every behavioural frequency or husbandry threshold is identical across all Corydoradinae without species-specific evidence.
+
+### Sources
+
+- Graham, J. B. et al. — research on aerial respiration in *Corydoras aeneus*: https://www.researchgate.net/publication/237986846_Aerial_respiration_in_the_catfish_Corydoras_aeneus_Callichthyidae
+- PubMed record on intestinal adaptations and aerial respiration: https://pubmed.ncbi.nlm.nih.gov/12597538/
+- Practical Fishkeeping — why Corydoras take gulps from the surface: https://www.practicalfishkeeping.co.uk/features/why-do-corydoras-take-gulps-from-the-surface/
+- Peqaboo — air-breathing fish and surface-gulping context: https://peqaboo.com/knowledge/en/guides/fish-that-breathe-air-bettas-gouramis-corydoras-and-what-surface-gulping-means
+
+This is a correction to Corydoras group-level respiratory guidance, not a new fish-research batch. Species-specific profiles should repeat or link this explanation where their detail pages expose respiratory biology/oxygenation information.
