@@ -4,7 +4,7 @@ Date: 2026-12-26
 
 ## Allocation target
 
-**742 unique fish listings** are recorded below. This complete inventory is the authoritative name-and-placement list for the next research phase; it deliberately contains no care profiles or stocking advice. The application now reads this inventory directly, validates all 742 IDs as unique during the build, and creates one live catalogue entry per register row.
+**739 unique fish listings** are recorded below. This complete inventory is the authoritative name-and-placement list for the next research phase; it deliberately contains no care profiles or stocking advice. The application now reads this inventory directly, validates all 739 IDs as unique during the build, and creates one live catalogue entry per register row.
 
 ## Application allocation rules
 
@@ -19,19 +19,38 @@ Date: 2026-12-26
 
 | Register inventory check | Records | Result |
 |---|---:|---|
-| Complete fish inventory rows | 742 | Parsed directly from this register by the app |
-| Unique catalogue IDs | 742 | No repeated IDs |
-| Unique common-name titles | 742 | No repeated titles |
+| Complete fish inventory rows | 739 | Parsed directly from this register by the app |
+| Unique catalogue IDs | 739 | No repeated IDs |
+| Unique common-name titles | 739 | No repeated titles |
 | Category groups | 31 | Listed through the water-type/category navigation |
-| **Live fish catalogue target** | **742** | **One listing per register row** |
+| **Live fish catalogue target** | **739** | **One listing per register row** |
 
 - Fish requiring water-type assignment: **54**; these remain visible in the Fresh Water review directory with **Water type to confirm**.
-- Freshwater-assigned records: **684**; records may also carry brackish or marine occurrence.
+- Freshwater-assigned records: **681**; records may also carry brackish or marine occurrence.
 - Brackish-assigned records: **16**; Marine-assigned records: **7**.
 - Corydoras & Aspidoras group: **23** listings.
-- All 742 fish have a photo slot in the listing and individual entry.
+- All 739 fish have a photo slot in the listing and individual entry.
 - Duplicate ID audit: **0 remaining**.
 - Duplicate common-name audit: **0 remaining**.
+
+## Confirmed duplicate-allocation consolidation — 2026-12-26
+
+Three pairs of register rows were confirmed to represent the same fish allocation and consolidated into one canonical listing each. The surviving stable IDs are retained; both L-numbers and former listing names remain searchable as aliases.
+
+| Canonical listing | Combined allocations | Retained ID | Evidence |
+|---|---|---|---|
+| Big White-spot Pleco | L142 / L172 (LDA033) | `pleco-l142` | ScotCat identifies L142/LDA033 as one fish; L172 is listed as the LDA33 allocation. |
+| Tapajós Ancistrus | L213 / L370 | `pleco-l213` | ScotCat explicitly records L370 as the same species as L213. |
+| Curuá-Una Ancistrus | L289 / L485 | `pleco-l289` | ScotCat's Loricariidae list explicitly marks L485 as the same as L289. |
+
+- Pre-consolidation register rows: **742**.
+- Confirmed duplicate rows removed: **3**.
+- Current canonical fish listings: **739**.
+- No other repeated L-number allocations were found in the current register. Similar names or genus-level scientific names were not treated as proof of identity.
+- L052 and L168 remain separate pending resolution of conflicting published interpretations of their relationship; distinct locality forms and unresolved identities are not merged.
+- Every canonical listing retains one photo slot. No new photographs or care details were fabricated.
+
+Sources: [ScotCat — L142/LDA033](https://www.scotcat.com/loricariidae/baryancistrus_lda33.htm); [ScotCat — L213/L370](https://www.scotcat.com/loricariidae/ancistrus_sp_l213.htm); [ScotCat — Loricariidae list, including L485 same as L289](https://www.scotcat.com/loricarfamily.htm); [Seriously Fish — L052/L168 discussion](https://www.seriouslyfish.com/species/dekeyseria-picta/); [Catfish Codex — L052 vs L168 locality-form discussion](https://catfishcodex.com/page-one/dekeyseria/dekeyseria-picta/).
 
 ## Live application publication — 2026-12-26
 
@@ -228,7 +247,7 @@ Date: 2026-12-26
 - **Ancistrus Pleco (L156)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l156`
 - **Ancistrus Pleco (L159)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l159`
 - **Ancistrus Pleco (L180)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l180`
-- **Ancistrus Pleco (L213)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l213`
+- **Tapajós Ancistrus (L213 / L370)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l213`
 - **Ancistrus Pleco (L292)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l292`
 - **Ancistrus Pleco (L293)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l293`
 - **Ancistrus Pleco (L325)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l325`
@@ -256,8 +275,7 @@ Date: 2026-12-26
 - **Belém Cactus Pleco** — *Pseudacanthicus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda85`
 - **Belém Hypostomus** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda83`
 - **Big White-spot Bulldog Pleco** — *Dolichancistrus setosus* · Plecos & suckermouth catfish · Freshwater · `pleco-l225`
-- **Big White-spot Pleco** — *Baryancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l142`
-- **Big White-spot Pleco (L172)** — *Baryancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l172`
+- **Big White-spot Pleco (L142 / L172)** — *Baryancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l142`
 - **Big-spot Peckoltia** — *Ancistomus cf. feldbergae* · Plecos & suckermouth catfish · Freshwater · `pleco-l163`
 - **Black Cactus Pleco** — *Pseudacanthicus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l320`
 - **Black Wing Pleco** — *Guyanancistrus niger* · Plecos & suckermouth catfish · Freshwater · `pleco-l039`
@@ -328,8 +346,7 @@ Date: 2026-12-26
 - **Curuá Pseudancistrus** — *Pseudancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l437`
 - **Curuá Rubbernose Pleco** — *Chaetostoma sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l414`
 - **Curuá Starry-sky Pleco** — *Spectracanthicus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l391`
-- **Curuá-Una Ancistrus** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l289`
-- **Curuá-Una Bristlenose** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l485`
+- **Curuá-Una Ancistrus (L289 / L485)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l289`
 - **Curuá-Una Panaqolus (L483)** — *Panaqolus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l483`
 - **Curuá-Una Panaqolus (L484)** — *Panaqolus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l484`
 - **Curuá-Una Peckoltia** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l288`
@@ -669,7 +686,6 @@ Date: 2026-12-26
 - **Tanke Tiger Pleco** — *Panaqolus tankei* · Plecos & suckermouth catfish · Freshwater · `pleco-l398`
 - **Tapajós Ancistrini Pleco** — *Ancistrini sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l268`
 - **Tapajós Ancistrus** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l309`
-- **Tapajós Ancistrus (L370)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l370`
 - **Tapajós Cactus Pleco (L283)** — *Pseudacanthicus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l283`
 - **Tapajós Hypancistrus (L262)** — *Hypancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l262`
 - **Tapajós Hypancistrus (L518)** — *Hypancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l518`
