@@ -293,7 +293,7 @@ test('expanded fish profiles render readable one-answer-per-entry blocks without
   assert.ok(coryReviews.every(profile => !/(Seriously Fish|FishBase|OATA|LICG)/i.test(profile.water)), 'Water-care prose must not contain unexplained source names or abbreviations');
   assert.ok(coryReviews.every(profile => !/95–105 ppm|CW097/.test(profile.water)), 'A genus-level captive protocol must not be repeated as a species-specific water target');
   assert.equal(coryReviews.find(profile => profile.id === 'scleromystax-barbatus').size, 'Approximately 9.0–10.0 cm standard length.', 'The 90–100 mm and 9.8 cm Bearded Cory records must appear as one range');
-  assert.ok(coryReviews.every(profile => !/(?:\\d+\\s*mm[^.]{0,100}\\d+(?:\\.\\d+)?\\s*cm|\\d+(?:\\.\\d+)?\\s*cm[^.]{0,100}\\d+\\s*mm|equals \\d+(?:\\.\\d+)? cm)/i.test(profile.size)), 'Equivalent millimetre and centimetre size records must not be repeated in the same profile');
+  assert.ok(coryReviews.every(profile => !/(?:mm.*cm|cm.*mm|equals [0-9.]+ cm)/i.test(profile.size)), 'Equivalent millimetre and centimetre size records must not be repeated in the same profile');
   assert.ok(!coryReviews.some(profile => /Adult size — (?:male|female)/i.test(profile.size)), 'Sex-specific sizes must not be shown in the adult-size summary');
 
   assert.ok(data.includes('Water flow and current requirements:') && data.includes('Oxygenation and surface movement:'), 'Water flow and oxygenation must be separate entries');
