@@ -347,14 +347,22 @@ function App() {
       : [];
     const labels = currentCategory.id === 'plants'
       ? [...new Set([...currentCategory.subcategories, ...visiblePlantPreviewRecords.map(record => record.subcategory), ...visiblePlantLegalReviewRecords.map(record => record.subcategory)])]
-      : [...new Set([...currentCategory.subcategories, ...discoveredGroups, ...fishPreviewGroups])];
+      : currentCategory.id === 'fish'
+        ? [...new Set(['All Fish Listings', ...currentCategory.subcategories, ...discoveredGroups, ...fishPreviewGroups])]
+        : [...new Set([...currentCategory.subcategories, ...discoveredGroups, ...fishPreviewGroups])];
     return labels.filter(item => item.toLowerCase().includes(directorySearch.toLowerCase()));
   }, [currentCategory, currentWaterType, directorySearch, visiblePlantPreviewRecords, visiblePlantLegalReviewRecords]);
   const nestedGroups = selectedSubcategory ? currentCategory?.nestedSubcategories?.[selectedSubcategory] ?? [] : [];
   const filteredNestedGroups = useMemo(() => nestedGroups.filter(item => item.toLowerCase().includes(directorySearch.toLowerCase())), [nestedGroups, directorySearch]);
   const activeDirectoryGroup = selectedGroup ?? selectedSubcategory ?? '';
   const directoryCatalogueRecords = currentCategory?.id === 'fish' ? FISH_CATALOGUE_RECORDS : AQUARIUM_CATALOG;
-  const visibleFishGroupRecords = FISH_CATALOGUE_RECORDS.filter(record => record.categoryId === 'fish' && record.subcategory === activeDirectoryGroup && isCatalogueRecordVisibleInWaterType(record, currentWaterType));
+  const visibleFishGroupRecords = FISH_CATALOGUE_RECORDS.filter(record =>
+    record.categoryId === 'fish' && (
+      activeDirectoryGroup === 'All Fish Listings'
+        ? true
+        : record.subcategory === activeDirectoryGroup && isCatalogueRecordVisibleInWaterType(record, currentWaterType)
+    )
+  );
   const filteredFishGroupRecords = visibleFishGroupRecords.filter(record => [record.commonName, record.scientificName || '', ...record.aliases].join(' ').toLowerCase().includes(directorySearch.toLowerCase()));
   const displayedFishGroupRecords = selectedOrganism?.kind === 'catalogue' ? filteredFishGroupRecords.filter(record => record.id === selectedOrganism.id) : filteredFishGroupRecords;
   const selectedTreatmentGuide = TREATMENT_GUIDES.find(item => item.id === treatmentTopic) ?? TREATMENT_GUIDES[0];
@@ -677,8 +685,8 @@ function App() {
                         ) : currentCategory.id === 'fish' ? (
                         <div className="fish-preview-directory">
                           <div className="fish-directory-heading">
-                            <div><h3>{activeDirectoryGroup}</h3><p>Every fish assigned to this group is listed here. Research profiles are being completed in evidence-checked batches. Unverified details remain clearly marked.</p></div>
-                            <span>{visibleFishGroupRecords.length} fish listings</span>
+                            <div><h3>{activeDirectoryGroup}</h3><p>{activeDirectoryGroup === 'All Fish Listings' ? 'Complete fish inventory across Freshwater, Marine, Brackish and water-type-pending records. Listings remain visible whether research has started or not.' : 'Every fish assigned to this group is listed here. Research has been paused until the complete inventory is visible.'}</p></div>
+                            <span>{visibleFishGroupRecords.length} of {FISH_CATALOGUE_RECORDS.length} fish listings</span>
                           </div>
                           <div className="fish-preview-grid">
                             {displayedFishGroupRecords.map(record => selectedOrganism?.kind === 'catalogue' ? (
