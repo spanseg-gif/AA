@@ -38,7 +38,7 @@ Baseline reviewed: `main` at `95ec17a12c81f6112dcfb1e369794b4f2ef38f27`.
 1. The app has the approved 12 category headings, but it does not render every checklist item as an empty field. It renders populated profile properties and applied research notes only. This is intentional for the user's rule that genuinely unsupported fields remain hidden, but it means a category heading is not proof that every item beneath it has been researched.
 2. The shared Corydoradinae research supplies group-level notes in most categories. These notes must not be mistaken for species-specific evidence where the species differs in adult size, water chemistry, habitat, behaviour or breeding.
 3. Feeding was not yet consistently split into the 13 approved subcategories. A single feeding note could also be split into sentences before its label was extracted, causing later sentences to lose their correct subheading. The app renderer has now been changed to extract each note label first, keep it attached to every sentence in that note, and avoid repeating the same subheading for every sentence.
-4. The shared Corydoradinae feeding guidance now includes supported adult maintenance, fry, conditioning, portioning, leftovers, food size, delivery, variety, feeding access and body-condition checks. A fixed juvenile feeding frequency is not inserted because the reviewed evidence does not establish one universal number for all species and growth stages.
+4. The shared Corydoradinae feeding guidance now includes supported adult maintenance, fry, conditioning, portioning, leftovers, food size, delivery, variety, feeding access and body-condition checks. The juvenile subcategory now uses a daily sinking staple as a cautious reference, with a study-specific caveat; it is not presented as a universal species-wide rule.
 5. The Corydoras fry protocol is presented as a documented starting protocol, not a universal species-specific guarantee: newly hatched fry use their yolk sacs for about 1–2 days; after absorption, the published protocol uses tiny powdered prepared food, thawed baby brine shrimp and live microworms twice daily. Food size and water quality remain critical.
 6. The detail-page References list remains at the bottom of the profile. No website names are intended in the practical care prose.
 7. Unsupported values remain omitted from the public profile. This is not permission to call an incomplete profile complete.
@@ -46,7 +46,8 @@ Baseline reviewed: `main` at `95ec17a12c81f6112dcfb1e369794b4f2ef38f27`.
 ## Feeding evidence added to the shared Corydoradinae guidance
 
 - Adult routine maintenance: one deliberate feed daily is supported as a basic maintenance schedule for healthy adult Corydoras.
-- Fry: wait until yolk-sac absorption (about 1–2 days after hatching), then use suitably tiny foods twice daily under the documented rearing protocol.
+- Fry: wait until yolk-sac absorption (about 1–2 days after hatching), then begin with two small feeds daily; two to three is reported in specialist fry guidance, with the higher frequency dependent on consumption and water quality.
+- Juveniles: use appropriately small sinking granules daily as a reference; the cited juvenile/subadult study is not a universal schedule for every species.
 - Food: use sinking prepared granules or pellets as the staple; pulverise appropriately for very small fry; suitable live or frozen invertebrate foods provide variety.
 - Portion and access: distribute food over the bottom, observe that slower fish feed, and adjust amounts to body condition and competition.
 - Leftovers: remove uneaten food; fry-rearing guidance specifically calls for daily removal.
