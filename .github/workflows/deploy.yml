@@ -106,7 +106,7 @@ jobs:
           const bundle = fs.readFileSync('/tmp/aa-app.js', 'utf8');
           const pattern = /^- \*\*(.+?)\*\* — \*(.+?)\* · (.+?) · (Freshwater(?:, Brackish)?(?:, Marine)?|Brackish(?:, Marine)?|Marine|Water type to confirm) · \`([^\`]+)\`$/gm;
           const entries = [...register.matchAll(pattern)];
-          if (entries.length !== 733) throw new Error(`Expected 733 fish rows in source register; found ${entries.length}`);
+          if (entries.length !== 761) throw new Error(`Expected 761 fish rows in source register; found ${entries.length}`);
           const missing = entries.filter(row => !bundle.includes(row[1]) || !bundle.includes(row[5]));
           if (missing.length) throw new Error(`Published bundle is missing ${missing.length} fish names or IDs: ${missing.slice(0, 10).map(row => row[1] + ' [' + row[5] + ']').join(', ')}`);
           if (!bundle.includes('Photo coming soon')) throw new Error('Published bundle is missing the fish photo placeholder');
@@ -115,7 +115,7 @@ jobs:
           for (const alias of ['L172', 'L370', 'L485', 'L233', 'L291', 'L161', 'L444', 'L456', 'L457']) {
             if (!bundle.includes(alias)) throw new Error(`Published bundle is missing searchable L-number alias ${alias}`);
           }
-          console.log('PASS: all 733 fish names and IDs, 54 pending water-type labels and photo placeholder are present in the published bundle.');
+          console.log('PASS: all 761 fish names and IDs, 54 pending water-type labels and photo placeholder are present in the published bundle.');
           NODE
 
           curl --fail --silent --show-error "${SITE}deployment-meta.json" -o /tmp/aa-deployment-meta.json
