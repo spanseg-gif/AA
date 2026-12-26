@@ -127,7 +127,7 @@ test('first fish research batch is attached to canonical records with source lin
 
 test('mobile navigation menu can scroll to every navigation item', () => {
   assert.match(css, /\.sidebar\{[^}]*overflow-y:auto/);
-  assert.match(css, /overscroll-behavior:contain/);
+  assert.match(css, /overscroll-behavior-y:contain/);
   assert.match(css, /-webkit-overflow-scrolling:touch/);
 });
 
