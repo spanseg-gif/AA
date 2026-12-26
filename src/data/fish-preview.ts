@@ -224,15 +224,15 @@ export const FISH_PREVIEW_RECORDS: FishPreviewRecord[] = [
     difficulty: 'Beginner',
     temperature: '21–27 °C', pH: '6.0–8.0', hardness: '2–15 dGH',
     adultSize: 'Up to about 7.5 cm standard length',
-    beginnerNote: 'Use the separate temperature and water-parameter values in the care profile as the aquarium-care guidance. Environmental records in supporting research are labelled separately and are not additional care targets.',
+    beginnerNote: 'A beginner-friendly, peaceful bottom-dweller that spends much of its time searching the substrate for food.',
     feedingNote: 'Offer quality sinking catfish pellets/wafers and a varied diet including suitable frozen/live foods such as bloodworm or Tubifex. Make sure the Cory receives its own food.',
     profile: {
-      identification: 'Armoured Corydoradinae catfish long known in the aquarium trade as Corydoras aeneus. The current accepted name used here is Osteogaster aenea; Corydoras aeneus is retained as a searchable former combination. Commercial fish sold under the old name may include similar taxa, so supplier labels alone do not guarantee identity.',
+      identification: 'A stocky, armoured catfish with a bronze-to-olive body that often shows a metallic green sheen. Look for the small barbels around the mouth and the typical Corydoras body shape. Colour varies between individuals and strains; albino Bronze Corys are pale with pinkish eyes.',
       origin: 'Described from Trinidad. A much wider South American distribution is reported, but the apparent range may represent a complex of similar species rather than one confirmed taxon.',
       habitat: 'Freshwater bottom-dweller that forages by sifting through the substrate. Provide open, clean foraging lanes with fine smooth sand where possible, plus sheltered pockets among plants and driftwood. A precise species-specific wild habitat description still needs corroboration.',
-      aquariumRequirements: 'Minimum footprint 80 × 30 cm (about 72 L), based on the Seriously Fish aquarium-care recommendation. This is a footprint recommendation, not a universal volume-only rule.',
-      waterParameters: 'pH 6.0–8.0; hardness 2–15 dGH (Seriously Fish aquarium-care recommendation).',
-      temperature: '21–27 °C (Seriously Fish aquarium-care recommendation).',
+      aquariumRequirements: 'Minimum footprint 80 × 30 cm (about 72 L). This is a footprint recommendation, not a universal volume-only rule.',
+      waterParameters: 'pH 6.0–8.0; hardness 2–15 dGH.',
+      temperature: '21–27 °C.',
       substrate: 'Fine, smooth sand is preferred for natural sifting and barbel protection. Smooth rounded fine gravel or suitable aquasoil can be alternatives if non-abrasive and kept clean. Leave open sand/foraging lanes rather than carpeting the entire bottom; use low plants in side clumps, driftwood and smooth shelters to create shaded resting pockets. Avoid narrow décor gaps where fish can become trapped.',
       filtration: 'Aim for low-to-moderate overall flow: maintain steady circulation and a surface ripple for oxygenation, while keeping bottom-foraging areas gentle and providing calm refuges out of the strongest current. Avoid blasting the substrate and prevent stagnant dead spots. Keep clear access to the surface, which Corydoras may visit to gulp air. A specific filter type or turnover rate has not been established.',
       suitableTankmates: 'Peaceful community fish occupying other levels and sharing compatible water conditions. Select other Corydoras carefully; avoid mixing uncertain commercial forms if maintaining a confirmed conspecific group matters.',
@@ -240,7 +240,7 @@ export const FISH_PREVIEW_RECORDS: FishPreviewRecord[] = [
       commonProblems: 'Trade-name identity confusion; inadequate group size; dirty or abrasive substrate; barbel damage; excessive bottom current or stagnant/dead spots; insufficient oxygenation; trapped debris in dense ground cover; and being left to subsist on food scraps. Check breathing, barbels, body condition and ability to forage.',
       communitySuitability: {
         verdict: 'Yes',
-        reason: 'Peaceful and gregarious in a compatible community when there is sufficient floor space, clean soft/smooth substrate, good oxygenation and a proper group. Confirm the identity of commercial stock and match water conditions.'
+        reason: 'A peaceful community fish when given sufficient floor space, clean soft or smooth substrate, good oxygenation and compatible tankmates.'
       },
       reproduction: {
         breedingConditions: 'Condition a group with varied foods. A commonly reported approach is about two males per female, followed by a large 50–70% cooler-water change when females are full of eggs; increase oxygenation and water movement during the spawning response. Treat exact triggers as husbandry guidance rather than a guaranteed formula.',
@@ -254,12 +254,12 @@ export const FISH_PREVIEW_RECORDS: FishPreviewRecord[] = [
       lifespan: 'A reliable species-specific aquarium lifespan was not established in the sources checked. Avoid attaching a generic Corydoras lifespan without qualification, particularly while commercial-stock identity may be uncertain.',
       feedingInNature: 'A bottom-foraging omnivore. Specialist Corydoradinae references describe small invertebrates and other edible material taken from or near the substrate; a more precise species-specific diet account remains to be corroborated.',
       feedingInAquarium: 'Provide a complete sinking diet, including quality catfish pellets or wafers and appropriately sized frozen/live foods such as bloodworm or Tubifex. Feed deliberately, including after lights dim if needed. It is not an aquarium cleaner and must not live on leftovers.',
-      behaviour: 'Peaceful and gregarious. Aim for at least six of the same confirmed type; do not count unrelated Cory species as substitutes for a conspecific group. Mature females tend to be larger and broader-bodied; males are generally slimmer. Commercial labels may cover more than one similar taxon.',
+      behaviour: 'Peaceful and gregarious. Mature females tend to be larger and broader-bodied; males are generally slimmer. Commercial labels may cover more than one similar taxon.',
       aquariumSetup: 'Provide fine smooth sand where possible, open foraging lanes, low plants in side clumps, driftwood and smooth sheltered pockets. Keep flow low to moderate overall, with steady circulation and a surface ripple but gentle current at the substrate. These flow/layout details are husbandry guidance supplied for this profile and still need independent source corroboration; no exact filter model or turnover rate is specified.',
       sexing: 'Mature females tend to be larger and broader when viewed from above; males are generally slimmer. Sexing young or underconditioned fish is unreliable.',
       healthAndQuarantine: 'Check barbels, body condition, breathing and ability to forage. Damaged barbels may indicate unsuitable substrate or poor bottom hygiene. Quarantine new arrivals and verify trade identity where possible; similar species may be mixed in commercial lines.',
       conservationAndSourcing: 'Commercially farmed specimens are common, but exact origins and identity of fish sold under the old name Corydoras aeneus can be unclear. Ask suppliers for breeding and identity details. South African import/possession status remains unchecked.',
-      evidenceNotes: 'The aquarium-care recommendation is shown once in the care profile and is attributed to Seriously Fish. FishBase reports separate species-environment observations; those records are not a second aquarium-care recommendation and must not be used as stocking targets. Accepted name used here: Osteogaster aenea; Corydoras aeneus is the familiar former combination. The public care fields separate footprint, water parameters, temperature, substrate/layout and filtration/flow into their matching categories. The flow/layout details in this update are user-supplied husbandry notes, not independently verified source claims. Exact filter specification/turnover and precise wild habitat still need corroboration.',
+      evidenceNotes: 'FishBase records are environmental observations, not additional aquarium-care targets. Exact identity can vary among fish sold under older trade names; check provenance when the precise form matters. The separate care values are listed in the care profile.',
       sources: [
         { label: 'Seriously Fish — Bronze Cory (Osteogaster aenea)', url: 'https://www.seriouslyfish.com/species/osteogaster-aenea/' },
         { label: 'FishBase — Osteogaster aenea (environment data, not aquarium-care range)', url: 'https://www.fishbase.org/summary/Osteogaster-aenea' },
