@@ -763,7 +763,6 @@ function App() {
                                           .flatMap(part => part.split(/;\s+(?=[A-Za-z0-9])/))
                                           .map(part => capitaliseEntry(part.trim()))
                                           .filter(Boolean);
-                                        const isFeedingDetail = (value: string) => !/no reliable species-specific diet or health profile/i.test(value) && /\b(food|feed|feeding|diet|omniv|forag|sinking|pellet|tablet|wafer|flake|granul|live|frozen|bloodworm|artemia|daphnia|worms|crustacean|invertebrate|leftover|portion|brine shrimp|fry|juvenile|adult|thaw|body condition|intake|algae cleaner|clean-up crew)\b/i.test(value);
                                         const feedingSubcategoryFor = (value: string, sourceLabel = '') => {
                                           const text = (sourceLabel + ' ' + value).toLowerCase();
                                           if (/fry|yolk sac|newly hatched|first foods|baby brine/.test(text)) return 'Fry feeding frequency and first foods';
@@ -776,7 +775,6 @@ function App() {
                                           if (/feeding behaviour|feeding location|delivery|feeding zone|feeding time|daytime|dusk|night|feeding access|community feeding|leftover|uneaten|food removal|feeding duration|competition|outcompet|monopolis|shy|timid|dominant|species-specific.*caution|feeding difficulty|all fish feed|every fish|spread food/.test(text)) return 'Feeding behaviour, food access and feeding management';
                                           return 'Food variety, suitable food types, rotation and nutritional balance';
                                         };
-                                        const feedingCategoryForText = (value: string) => feedingSubcategoryFor(value);
                                         const waterParameterLabel = (rawLabel: string) => {
                                           const label = rawLabel.toLowerCase();
                                           if (/temperature|^temp/.test(label)) return 'Water temperature';
@@ -860,8 +858,8 @@ function App() {
                                         // Prefer detailed, source-backed category notes over repeating the same broad profile summary.
                                         // Keep the summary when no detailed note exists, so useful profile information is never lost.
                                         const fields = (mappedFields[categoryNumber] || [])
-                                          .filter(([label, value]) => !( [1, 3, 4, 5, 7, 9].includes(categoryNumber) && notes.length > 0 && Boolean(value.trim())))
-                                          .map(([label, value], index) => ({ key: 'profile-' + categoryNumber + '-' + index, label, value: capitaliseEntry(value) }))
+                                          .filter(([, value]) => !([1, 3, 4, 5, 7, 9].includes(categoryNumber) && notes.length > 0 && Boolean(value.trim())))
+                                          .map(([, value], index) => ({ key: 'profile-' + categoryNumber + '-' + index, label, value: capitaliseEntry(value) }))
                                           .filter(field => Boolean(field.value.trim()));
                                         const groupEntries = (entries: { key: string; label: string; value: string }[]) =>
                                           deduplicateEntries(entries).reduce((groups, entry) => {
