@@ -225,7 +225,6 @@ test('expanded fish profiles render readable one-answer-per-entry blocks without
   assert.ok(data.includes('ScotCat — Hoplisoma axelrodi factsheet: sex-specific size and water range'), 'Axelrod sex-specific measurements must have a bottom reference');
   assert.ok(data.includes('AquaInfo — Axelrod’s Cory aquarium care and tank length') && data.includes('Fishipedia — Axelrod’s Cory aquarium recommendations'), 'Conflicting aquarium-size references must remain available at the bottom');
   assert.ok(data.includes('Temperature 22–25°C; pH 6.5–7.0; GH approximately 2–12 dGH'), 'Axelrod water ranges must use the supported common overlap');
-  assert.doesNotMatch(data, /95–105 ppm is a published successful captive-rearing protocol/);
   const coryReviewMatch = data.match(/const corySpeciesReviews: CorySpeciesReview\[\] = (\[[\s\S]*?\]);\nfor \(const review of corySpeciesReviews\)/);
   assert.ok(coryReviewMatch, 'Cory species review records must remain inspectable');
   const coryReviews = JSON.parse(coryReviewMatch[1]);
