@@ -739,8 +739,8 @@ function App() {
                                         // Sentence splitting is deliberately presentation-only: it does not
                                         // invent values or move information to a different template category.
                                         const readableParts = (value: string) => value
-                                          .split(/(?<=[.!?])\\s+(?=[A-Z0-9])/)
-                                          .flatMap(part => part.split(/;\\s+(?=[A-Z0-9])/))
+                                          .split(/(?<=[.!?])\s+(?=[A-Z0-9])/)
+                                          .flatMap(part => part.split(/;\s+(?=[A-Z0-9])/))
                                           .map(part => part.trim())
                                           .filter(Boolean);
                                         const fields = (mappedFields[categoryNumber] || [])
