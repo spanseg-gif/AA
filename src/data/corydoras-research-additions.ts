@@ -111,25 +111,7 @@ export const CORYDORAS_RESEARCH_ADDITIONS: CatalogueResearchCandidate[] = [
     imageStatus: 'no_match_found',
     imageNotes: 'Species-specific photos located on specialist sources, but no reuse licence verified. Keep image blank rather than using a mismatched CW010 or Bronze Cory image.',
     status: 'Research candidate — not verified for stocking advice'},
-  {
-    id: 'orange-laser-cory-trade',
-    commonName: 'Orange Laser Cory (trade name)',
-    scientificName: 'Corydoradinae sp. (trade identity unresolved)',
-    category: 'Fish',
-    subcategory: 'Corydoras & Aspidoras',
-    waterTypes: ['Freshwater'],
-    aliases: ['Orange Laser Corydoras', 'Orange Laser'],
 
-
-
-
-
-
-    batch: 54,
-    imageStatus: 'no_match_found',
-    imageNotes: 'No specimen-confirmed, reuse-cleared image found for the generic Orange Laser trade name. Do not substitute CW010, CW023, Bronze or unverified orange trade forms photos.',
-    status: 'Research candidate — not verified for stocking advice'
-  },
 
   {
     id: 'hoplisoma-paleatum',
