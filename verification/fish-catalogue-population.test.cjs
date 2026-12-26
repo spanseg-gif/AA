@@ -66,7 +66,15 @@ test('all 733 fish receive a standard research profile and visible checklist', (
   assert.match(profiles, /export const FISH_RESEARCH_CHECKLIST = \[/);
   assert.match(profiles, /adult length and body mass/i);
   assert.match(profiles, /South African import, possession, collection/i);
-  assert.match(app, /Required research checklist/);
+  assert.match(app, /Main fish research template/);
+  const checklistStart = profiles.indexOf('export const FISH_RESEARCH_CHECKLIST = [');
+  const checklistEnd = profiles.indexOf('] as const;', checklistStart);
+  const masterChecklist = profiles.slice(checklistStart, checklistEnd);
+  assert.equal((masterChecklist.match(/\\{ section:/g) || []).length, 12, 'The master fish template must contain exactly 12 sections');
+  for (const requiredField of ['Common name', 'Adult size — male', 'Suggested minimum aquarium volume', 'Recommended substrate', 'Suitable tankmates', 'Type of breeding and reproductive mode', 'Common diseases and health conditions', 'Overall difficulty level']) {
+    assert.ok(masterChecklist.includes(requiredField), `Missing master-template field: ${requiredField}`);
+  }
+  assert.match(app, /This complete template appears on every fish/);
   assert.match(app, /record\.researchProfile\.researchChecklist/);
   assert.match(profiles, /verdict: 'Yes' \| 'Conditional' \| 'No' \| 'Not assessed'/);
 });
