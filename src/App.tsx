@@ -775,9 +775,9 @@ function App() {
                                             !(isCorydoradinaeProfile && notes.length > 0 && (
                                               [1, 3, 4, 5, 7, 9].includes(categoryNumber) ||
                                               (categoryNumber === 2 && label.startsWith('Adult size')) ||
-                                              (categoryNumber === 6 && profile.dietAndHealth.startsWith('Beginner food suggestions only'))
+                                              (categoryNumber === 6 && notes.some(note => note.section === '6. Feeding and nutrition'))
                                             )))
-                                          .flatMap(([label, value]) => readableParts(value)
+                                          .flatMap(([label, value]) => (isCorydoradinaeProfile && notes.length > 0 ? [value.trim()] : readableParts(value))
                                             .filter(part => categoryNumber === 6 ? isFeedingDetail(part) : categoryNumber === 10 ? !isFeedingDetail(part) : true)
                                             .map((part, index) => ({
                                               key: label + '-' + index,
@@ -880,7 +880,7 @@ function App() {
                                           const expanded = categoryNumber === 4
                                             ? expandWaterParameterItem(rawLabel, rawValue)
                                             : [{ label: categoryNumber === 6 ? feedingSubcategoryFor(rawValue) : normaliseCoryLabel(categoryNumber, rawLabel), value: rawValue }];
-                                          return expanded.flatMap((entry, expandedIndex) => readableParts(entry.value).map((part, partIndex) => ({
+                                          return expanded.flatMap((entry, expandedIndex) => (isCorydoradinaeProfile ? [entry.value.trim()] : readableParts(entry.value)).map((part, partIndex) => ({
                                             key: note.section + '-' + noteIndex + '-' + itemIndex + '-' + expandedIndex + '-' + partIndex,
                                             label: categoryNumber === 6 ? capitaliseEntry(feedingSubcategoryFor(part, rawLabel)) : entry.label ? capitaliseEntry(entry.label) : '',
                                             value: capitaliseEntry(part)
