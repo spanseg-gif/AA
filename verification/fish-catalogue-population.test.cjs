@@ -215,7 +215,7 @@ test('expanded fish profiles render readable one-answer-per-entry blocks without
   for (const topic of expandedCoryFeedingTopics) assert.ok(data.includes(topic), `Missing full feeding content: ${topic}`);
   assert.ok(data.includes('Do not leave adults unfed for a week or longer'), 'Adult routine schedule must guard against excessive gaps between meals');
   assert.ok(data.includes('divide the daily ration rather than automatically doubling the total'), 'Second adult feed must not automatically double the daily ration');
-  assert.ok(data.includes('remove remaining prepared or frozen food before it decays or is left overnight'), 'Feeding leftovers must have clear removal guidance');
+  assert.match(data, /Remove remaining prepared or frozen food before it decays or is left overnight/i, 'Feeding leftovers must have clear removal guidance');
   assert.ok(data.includes('Corydoras are not algae cleaners or a clean-up crew'), 'Feeding guidance must warn against treating Corydoras as a clean-up crew');
 
   assert.ok(data.includes('Fry feeding frequency and first foods: Newly hatched fry can use their yolk sacs'));
