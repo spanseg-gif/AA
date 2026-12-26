@@ -213,8 +213,8 @@ const fishRegisterEntries = fishRegisterMarkdown.split(/\r?\n/).flatMap(line => 
     id: match[5],
   }];
 });
-if (fishRegisterEntries.length !== 735 || new Set(fishRegisterEntries.map(entry => entry.id)).size !== fishRegisterEntries.length) {
-  throw new Error('Fish register inventory failed validation: expected 735 unique canonical fish listings.');
+if (fishRegisterEntries.length !== 733 || new Set(fishRegisterEntries.map(entry => entry.id)).size !== fishRegisterEntries.length) {
+  throw new Error('Fish register inventory failed validation: expected 733 unique canonical fish listings.');
 }
 
 // The GitHub fish register is the authoritative publication inventory.
@@ -233,6 +233,7 @@ const registeredFishAliasOverrides: Record<string, string[]> = {
   'pleco-l290': ['Mega Cupu Pleco (L291)', 'L291'],
   'pleco-l037': ['Hypostomus Honeycomb Pleco (L161)', 'L161', 'L037', 'L37'],
   'pleco-l187b': ['Formosa Rubbernose Pleco (L444)', 'L444', 'L187B'],
+  'pleco-l455': ['Sacramento Rubbernose Pleco (L456)', 'Sacramento Rubbernose Pleco (L457)', 'L456', 'L457', 'L455', 'Chaetostoma sp. Tiger', 'Chaetostoma sp. Pisqui', 'Chaetostoma sp. Tingo Red'],
 };
 
 const registeredFishRecords: CanonicalCatalogueRecord[] = fishRegisterEntries.map(entry => {
