@@ -273,6 +273,14 @@ test('expanded fish profiles render readable one-answer-per-entry blocks without
 
 });
 
+test("sex-specific adult size display rule applies to every fish profile", () => {
+  assert.ok(app.includes("const verifiedSexSpecificSizeSpecies = new Set<string>([])"), "No fish may show separate male/female sizes until species-specific evidence is explicitly verified");
+  assert.ok(app.includes("if (isUnverifiedSexSpecificSize('', item))"), "The size rule must filter detailed research notes across fish categories");
+  assert.ok(app.includes(".filter(field => !isUnverifiedSexSpecificSize(field.label, field.value))"), "The size rule must also filter profile summary fields");
+  assert.ok(app.includes("normaliseSexDifferenceText"), "Supported body-shape observations must remain separate from adult-size claims");
+  assert.ok(app.includes("categoryNumber === 2 || categoryNumber === 3"), "The rule must cover both physical-characteristics and aquarium-size summary fields");
+});
+
 test("Adolfo's Cory size and aquarium footprint guidance is concise and not duplicated", () => {
   const start = data.indexOf("'corydoras-adolfoi': {");
   const end = data.indexOf("\n  'nimbochromis-venustus':", start);
