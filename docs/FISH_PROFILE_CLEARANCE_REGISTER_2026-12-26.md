@@ -51,8 +51,12 @@ Eight duplicate allocation groups were confirmed to represent the same fish allo
 - Pre-consolidation register rows: **742**.
 - Confirmed redundant rows removed: **9**.
 - Current canonical fish listings: **733**.
-- The canonical listings retain 158 distinct L-number labels across titles and searchable aliases; no exact L-number label is duplicated. Additional same-fish overlaps among repeated common-name groups remain under identity review. Similar names or genus-level scientific names were not treated as proof of identity.
-- L052 and L168 remain separate pending resolution of conflicting published interpretations of their relationship; distinct locality forms and unresolved identities are not merged.
+- The canonical listings retain **163 distinct L-number labels** across titles and searchable aliases; no exact L-number label is duplicated. Additional same-fish overlaps among repeated common-name groups remain under identity review. Similar names or genus-level scientific names were not treated as proof of identity.
+- **L113 / L234 remain separate:** sources conflict. Current Seriously Fish treatment regards L234 as an unidentified São Francisco species rather than *Megalancistrus parananus*; an older Aquarium Glaser article had grouped the numbers. The disagreement is not resolved by merging them.
+- **L197 / L269 remain separate:** a specialist account says they may be varieties of one species, but also records substantial differences and does not establish identity.
+- **L413 / L416 remain separate locality records:** both are assigned *Chaetostoma orientale*, but their L-number references identify different source rivers; the locality-form distinction is retained.
+- **L309 remains separate from L213 / L370:** despite sharing the Tapajós region and genus, a specialist account describes L309 as a distinct, unusual Ancistrus form.
+- **L052 / L168 remain separate** pending resolution of conflicting published interpretations. Other distinct locality forms and unresolved identities are not merged.
 - Every canonical listing retains one photo slot. No new photographs or care details were fabricated.
 
 Sources: [ScotCat — L142/LDA033](https://www.scotcat.com/loricariidae/baryancistrus_lda33.htm); [ScotCat — L213/L370](https://www.scotcat.com/loricariidae/ancistrus_sp_l213.htm); [ScotCat — L485 same as L289](https://www.scotcat.com/loricarfamily.htm); [AquaInfo — LDA09 = L224/L233](https://aquainfo.nl/en/l-numbers-and-lda-numbers-the-explanation/); [Welse.net — L291 = L290](https://www.welse.net/seiten/l_nummern_liste201bis300.htm); [Welsfans — L161 synonym of L037](https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=832); [Plazi — original Hypostomus faveolus species treatment, explaining L161 misnumbering](https://treatment.plazi.org/GgServer/html/039187CC5C0FBF2F577DA001AC71FD49); [ScotCat — L187b and L444 under Chaetostoma formosae](https://www.scotcat.com/loricariidae/chaetostoma_formosae.htm); [Welsfans — L187b synonym on L444 record](https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=1295); [Welsfans — L455/L456/L457 under Chaetostoma sacramento](https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=3386); [Aquarium Glaser — Chaetostoma sacramento = L455/L456/L457 (2026)](https://www.aquariumglaser.de/en/fisharchive/chaetostoma-sacramento-l455-l456-l457-2/); [Seriously Fish — L052/L168 discussion](https://www.seriouslyfish.com/species/dekeyseria-picta/); [Catfish Codex — L052 vs L168 locality-form discussion](https://catfishcodex.com/page-one/dekeyseria/dekeyseria-picta/).
@@ -77,8 +81,12 @@ Sources: [ScotCat — L142/LDA033](https://www.scotcat.com/loricariidae/baryanci
 - **Photo slots:** the existing fish list and individual-entry components provide one photo slot per canonical fish; entries without cleared, attributed images show **Photo coming soon**.
 - **Water-type handling:** 54 entries remain marked **Water type to confirm** and are visible in the freshwater review directory without being assigned confirmed freshwater suitability.
 - **Details:** species care/profile details remain blank; this population pass changes identity and listing coverage only.
-- **Code commit:** `02fd1a0db650c72f5656d0113f3a3d878d4af113`.
+- **Catalogue source commit:** `02fd1a0db650c72f5656d0113f3a3d878d4af113`.
+- **Population regression tests:** added in `b5032d7ab32e0a0a93cf90a64cd09f22beb33d37`; the project test command now includes inventory, alias, water-type, placeholder and rendering-path checks.
+- **Published-bundle audit:** the Pages workflow now checks that every canonical fish name and ID, all 54 pending water-type records, the photo placeholder and retained L-number aliases are present in the deployed JavaScript bundle.
+- **Source-level visibility review:** the directory uses the register-derived fish collection, searches common names, scientific names and aliases, and renders a photo slot in both listing and detail views. This is a code-path review, not a screenshot-based browser audit.
 - **Build/deployment/live verification:** pending for this 733-listing revision. The previous 737-listing deployment remains the last verified live version.
+- **Workflow update:** `90c6c5bc489e5d095195fc04454edd3b697096b8`.
 - **Build/deploy workflow safeguard:** the legacy export-validation script is no longer invoked or syntax-checked by the build/deploy workflows.
 
 ## Complete fish inventory
