@@ -680,3 +680,14 @@ Added a dedicated **Outstanding Work** navigation entry and Project Progress pag
 - **Source change:** `src/App.tsx` (renderer only; catalogue source records unchanged).
 - **Verification:** source scope confirmed at 549 records; app renderer contains the Pleco-group branch, note de-duplication and FishBase environmental exclusion. GitHub Actions build/deploy for commit `1574138dd2261eafd78d21970e833a6edfaf2b69` is pending.
 - **Status:** Implemented in source; automated build/deploy and visual inspection pending.
+
+
+## 26 December 2026 — Fish profile wording and community-suitability cleanup
+
+- **Bronze Cory (*Osteogaster aenea*):** replaced the research-process sentence in the short description with a concise beginner-friendly description; temperament is displayed as its own fish fact; identification now describes the bronze/olive body, metallic sheen and mouth barbels in plain language.
+- **Community suitability:** the Bronze Cory group requirement (at least six of the same confirmed type) is presented under Community suitability, not as a separate social-needs fact. Across the fish-preview renderer, social behaviour is moved into that section and is suppressed when the community-suitability reason already mentions a group/shoal/school/pair/harem/solitary arrangement.
+- **Repeated research text:** removed repeated source attribution from Bronze Cory's individual aquarium-care values; the source list remains in one supporting-sources location. Shortened its evidence note so it no longer repeats the accepted-name/synonym explanation or duplicates the care guidance. The FishBase environmental-observation distinction remains.
+- **Other fish previews:** the shared display change applies to all 7 records in `src/data/fish-preview.ts`: temperament is shown in the compact facts and social requirements are grouped with community suitability. Existing species-specific values and unknowns are preserved. This does not mean all 734 fish catalogue records have been individually researched or had their prose manually rewritten; this pass covers the seven detailed fish-preview profiles plus the shared display rule.
+- **Source commits:** `da33c2b685da095b98e2468b28627a765b14b67f` (Bronze Cory content); `7f87cb2dabc7d6fe356d8a59bacf630c109f6e99` (fish display grouping); `c4cea49d722c9f10ebae8cf3c31aec9347544962` (short description refinement).
+- **Verification:** source updates committed to `main`. Automated build, GitHub Pages deployment, live commit verification and visual mobile/desktop review are pending. Do not mark deployed until those checks pass.
+- **Status:** Implemented in source; automated verification pending.
