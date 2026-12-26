@@ -738,7 +738,7 @@ const CORYDORAS_SPECIES_RESEARCH: Record<string, Partial<FishResearchProfile>> =
     communitySuitability: { verdict: 'Not assessed', reason: 'Supplier identity is unresolved. Do not provide stocking compatibility approval until the fish is confirmed as Corydoras aurofrenatus or another species.' },
     unresolved: ['Confirm supplier specimen identity with diagnostic photographs/locality','Confirm accepted taxon before publishing full care parameters','Species-specific footprint, chemistry, diet, breeding and compatibility','Current South African import and possession requirements'],
     appliedResearchNotes: [
-      { section: '1. Fish identification', notes: ["Supplier/common label: 'C. elisae' / Corydoras ellisae.", 'Taxonomic status: Corydoras ellisae Gosline, 1940 is treated as a synonym of Corydoras aurofrenatus by Tencatt et al. (2020) and Eschmeyer’s Catalog of Fishes.', 'Identification warning: synonymy does not confirm that an aquarium specimen sold as “C. elisae” is truly C. aurofrenatus; keep the record provisional pending specimen-level confirmation.'] },
+      { section: '1. Fish identification', notes: ["Supplier/common label: 'C. elisae' / Corydoras ellisae.", 'Taxonomic status: Corydoras ellisae Gosline, 1940 is treated as a synonym of Corydoras aurofrenatus in current taxonomic catalogues.', 'Identification warning: synonymy does not confirm that an aquarium specimen sold as “C. elisae” is truly C. aurofrenatus; keep the record provisional pending specimen-level confirmation.'] },
       { section: '2. Physical characteristics', notes: ['Adult size: only use the 5.0 cm male / 5.5 cm female values if the specimen is confirmed as Corydoras aurofrenatus.'] },
       { section: '4. Water parameters', notes: ['Temperature and pH: the species factsheet reports 22–26°C and pH 6.0–7.2 for confirmed C. aurofrenatus only; do not assign these values to the unverified supplier specimen.', 'GH, KH and TDS: unresolved until identity is confirmed.'] },
       { section: '8. Tankmates and compatibility', notes: ['Community suitability: not assessed while the supplier identity remains unresolved.'] },
@@ -867,7 +867,7 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
     sources: [
       { label: 'Seriously Fish — Hoplisoma adolfoi species profile', url: 'https://www.seriouslyfish.com/species/hoplisoma-adolfoi/' },
       { label: 'FishBase — Hoplisoma adolfoi species summary', url: 'https://fishbase.org/summary/46040' },
-      { label: 'ScotCat — Hoplisoma adolfoi factsheet', url: 'https://www.scotcat.com/factsheets/osteogaster_sp_cw010.htmfactsheets/hoplisoma_adolfoi.htm' },
+      { label: 'ScotCat — Hoplisoma adolfoi factsheet', url: 'https://www.scotcat.com/factsheets/hoplisoma_adolfoi.htm' },
       { label: 'Glass & Gill — Corydoras care and species guide (South Africa)', url: 'https://www.glassandgill.co.za/pages/corydoras' }
     ]
   },
