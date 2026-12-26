@@ -1142,3 +1142,12 @@
 .fish-research-category-hint{font-size:.72rem;font-weight:600;color:#52766c;background:#fff;border:1px solid #cbded5;border-radius:999px;padding:4px 8px;white-space:nowrap;}
 .fish-research-category[open]>summary .fish-research-category-hint{color:#286c59;background:#f7fcf9;border-color:#a9cdbd;}
 .fish-research-category>summary:focus-visible{outline:3px solid #2d8b77;outline-offset:-3px;}
+
+
+/* Expanded fish profiles: one calm, clearly separated answer at a time. */
+.fish-field-list{display:grid;grid-template-columns:minmax(0,1fr);gap:0;padding:4px 14px 12px;min-width:0;}
+.fish-field-entry{min-width:0;padding:12px 2px;border-bottom:1px solid #e5eeea;overflow-wrap:anywhere;}
+.fish-field-entry:last-child{border-bottom:0;}
+.fish-field-entry strong{display:block;margin:0 0 5px;color:#285b50;font-size:.88rem;line-height:1.35;}
+.fish-field-entry p{margin:0;color:#263b36;font-size:.94rem;line-height:1.65;white-space:normal;overflow-wrap:anywhere;word-break:normal;}
+.fish-research-category[open]>.fish-field-list{max-height:none;overflow:visible;}
