@@ -84,9 +84,9 @@ test('all 733 fish receive a standard research profile and visible checklist', (
 test('fish directory exposes all records and selected profiles render their research', () => {
   assert.match(app, /record\.domain === 'Organisms' && record\.status !== 'legal-review' && categoryMatch && record\.subcategory === activeDirectoryGroup && waterMatch/);
   assert.match(app, /record\.commonName, record\.scientificName \|\| '', \.\.\.record\.aliases/);
-  assert.match(app, /record\.researchProfile\.adultSizeAndFootprint/);
-  assert.match(app, /record\.researchProfile\.communitySuitability\.verdict/);
-  assert.match(app, /record\.researchProfile\.southAfricaLegal/);
+  assert.match(app, /profile\.adultSizeAndFootprint/);
+  assert.match(app, /profile\.communitySuitability\.verdict/);
+  assert.match(app, /profile\.southAfricaLegal/);
 });
 
 
@@ -140,7 +140,7 @@ test('Corydoradinae group findings are applied to all relevant Corydoras profile
   assert.match(profiles, /do not possess a labyrinth organ/);
   assert.match(profiles, /thin-walled, highly vascularised posterior intestine/);
   assert.match(profiles, /appliedResearchNotes/);
-  assert.match(app, /Research still to complete — grouped by category/);
+  assert.match(app, /Species research — one 12-category profile/);
   assert.match(app, /profile\.appliedResearchNotes/);
   assert.match(app, /currentCategory\.id === 'shrimp' \|\| currentCategory\.id === 'crustaceans'/);
   assert.match(app, /: currentCategory\.id === 'fish' \?/);
