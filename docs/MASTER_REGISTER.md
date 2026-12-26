@@ -1145,3 +1145,7 @@ Required sections:
 4. **Breeding & Fry Rearing:** reproductive mode; maturity and sexing; conditioning/pairing/sex ratios; spawning triggers; egg/fry development and parental care, predation/fungus risks; first foods, fry-safe filtration, grow-out, grading and rehoming capacity.
 
 Each field must be evidence-backed or explicitly marked not yet verified/not applicable. Juvenile shop size must never substitute for adult size. Distinguish preferred ranges from tolerance limits and record source conflicts. Shared UI fields are a presentation requirement only; they do not imply that all 626 fish records have been researched to this standard. Catalogue counts and profile-completion counts must remain separate.
+
+## Mandatory fish profile checklist — verbatim user specification (26 December 2026)
+
+The required fish information is the user's exact four-section checklist recorded in `docs/RESEARCH_STANDARDS.md`. It must be applied to every freshwater, brackish and marine fish record. Do not replace it with a shortened or assistant-reinterpreted list. Each listed bullet is a separate research requirement. Record species-specific evidence or mark the answer “Not yet verified”; checklist prompts are not factual species answers. The four sections are Tank Fit & Environment; Social & Behavior Profile; Care, Diet & Health; and Breeding & Fry Rearing.
