@@ -52,7 +52,7 @@ Three pairs of register rows were confirmed to represent the same fish allocatio
 
 Sources: [ScotCat — L142/LDA033](https://www.scotcat.com/loricariidae/baryancistrus_lda33.htm); [ScotCat — L213/L370](https://www.scotcat.com/loricariidae/ancistrus_sp_l213.htm); [ScotCat — Loricariidae list, including L485 same as L289](https://www.scotcat.com/loricarfamily.htm); [Seriously Fish — L052/L168 discussion](https://www.seriouslyfish.com/species/dekeyseria-picta/); [Catfish Codex — L052 vs L168 locality-form discussion](https://catfishcodex.com/page-one/dekeyseria/dekeyseria-picta/).
 
-## Live application publication — 2026-12-26
+## Previous live application publication — 2026-12-26 (742-row pre-consolidation baseline)
 
 - **Register-driven catalogue:** the application parses the complete inventory below at build time. It does not rely on the old partial candidate array to decide which fish are listed.
 - **Build-time guard:** the build fails unless exactly 742 register rows and 742 unique IDs are parsed.
@@ -63,6 +63,18 @@ Sources: [ScotCat — L142/LDA033](https://www.scotcat.com/loricariidae/baryanci
 - **GitHub commit:** `77e68e6ce297ab1dc98361a72d320ad4bce14f0b`.
 - **Build, type-check, Pages publish and live-site verification:** completed successfully in workflow 1186: https://github.com/spanseg-gif/AA/actions/runs/51949154949.
 - **Live application:** https://spanseg-gif.github.io/AA/.
+
+## Current canonical catalogue implementation — 739 listings
+
+- **Source of truth:** the 739-row register below is parsed directly by `src/data/aquarium-catalog.ts`.
+- **Build-time guard:** the source now requires exactly 739 rows and 739 unique IDs.
+- **Duplicate aliases:** the three confirmed duplicate pairs retain their L-numbers and former names as searchable aliases on the surviving canonical entries.
+- **Photo slots:** the existing fish list and individual-entry components provide one photo slot per canonical fish; entries without cleared, attributed images show **Photo coming soon**.
+- **Water-type handling:** 54 entries remain marked **Water type to confirm** and are visible in the freshwater review directory without being assigned confirmed freshwater suitability.
+- **Details:** species care/profile details remain blank; this population pass changes identity and listing coverage only.
+- **Code commit:** `818acb6e3d873601f2ae528e7de0930c8d540d83`.
+- **Register commit:** `43f29c837a477a66b259a4c591cc191a63cd7a53`.
+- **Build/deployment/live verification:** pending. Do not treat this update as deployed until the Pages workflow and live catalogue are checked.
 
 ## Complete fish inventory
 
