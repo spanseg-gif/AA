@@ -7,7 +7,7 @@
     "dev": "vite",
     "build": "tsc -b && vite build",
     "preview": "vite preview",
-    "test": "node --test verification/fault-finding.test.cjs verification/fault-finding-regressions.test.cjs"
+    "test": "node --test verification/fault-finding.test.cjs verification/fault-finding-regressions.test.cjs verification/fish-catalogue-population.test.cjs"
   },
   "dependencies": {
     "lucide-react": "^0.468.0",
