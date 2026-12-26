@@ -735,18 +735,39 @@ function App() {
                                             (categoryNumber === 8 && (label.includes('compatib') || label.includes('tankmate'))) ||
                                             (categoryNumber === 10 && (label.includes('health') || label.includes('disease')));
                                         });
-                                        // Always show the full structured profile fields. Applied research
-                                        // notes are additional individually listed details, never a replacement
-                                        // for the profile information above.
+                                        // Turn long research prose into short, readable entries.
+                                        // Sentence splitting is deliberately presentation-only: it does not
+                                        // invent values or move information to a different template category.
+                                        const readableParts = (value: string) => value
+                                          .split(/(?<=[.!?])\\s+(?=[A-Z0-9])/)
+                                          .flatMap(part => part.split(/;\\s+(?=[A-Z0-9])/))
+                                          .map(part => part.trim())
+                                          .filter(Boolean);
                                         const fields = (mappedFields[categoryNumber] || [])
-                                          .filter(([, value]) => Boolean(value && value.trim()));
+                                          .filter(([, value]) => Boolean(value && value.trim()))
+                                          .flatMap(([label, value]) => readableParts(value).map((part, index) => ({
+                                            key: label + '-' + index, label: index === 0 ? label : label + ' — continued', value: part
+                                          })));
+                                        const noteEntries = notes.flatMap((note, noteIndex) => note.notes.flatMap((item, itemIndex) =>
+                                          readableParts(item).map((part, partIndex) => {
+                                            const colon = part.indexOf(':');
+                                            return {
+                                              key: note.section + '-' + noteIndex + '-' + itemIndex + '-' + partIndex,
+                                              label: colon > 0 && colon < 90 ? part.slice(0, colon).trim() : '',
+                                              value: colon > 0 && colon < 90 ? part.slice(colon + 1).trim() : part
+                                            };
+                                          })
+                                        ));
                                         return <details className="fish-research-category" key={section.section}>
                                           <summary><span className="fish-research-category-title">{section.section}</span><span className="fish-research-category-hint">Tap to expand</span></summary>
-                                          {(fields.length > 0 || notes.length > 0) && <div className="fish-applied-research-note fish-field-list">
-                                            <ul>
-                                              {fields.map(([label, value]) => <li key={label}><strong>{label}:</strong> {value}</li>)}
-                                              {notes.flatMap(note => note.notes.map((item, index) => <li key={note.section + '-' + index}>{item}</li>))}
-                                            </ul>
+                                          {(fields.length > 0 || noteEntries.length > 0) && <div className="fish-field-list">
+                                            {fields.map(field => <div className="fish-field-entry" key={field.key}>
+                                              <strong>{field.label}</strong><p>{field.value}</p>
+                                            </div>)}
+                                            {noteEntries.map(entry => <div className="fish-field-entry" key={entry.key}>
+                                              {entry.label && <strong>{entry.label}</strong>}
+                                              <p>{entry.value}</p>
+                                            </div>)}
                                           </div>}
                                         </details>;
                                       })}
