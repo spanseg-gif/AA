@@ -357,11 +357,9 @@ function App() {
   const activeDirectoryGroup = selectedGroup ?? selectedSubcategory ?? '';
   const directoryCatalogueRecords = currentCategory?.id === 'fish' ? FISH_CATALOGUE_RECORDS : AQUARIUM_CATALOG;
   const visibleFishGroupRecords = FISH_CATALOGUE_RECORDS.filter(record =>
-    record.categoryId === 'fish' && (
-      activeDirectoryGroup === 'All Fish Listings'
-        ? true
-        : record.subcategory === activeDirectoryGroup && isCatalogueRecordVisibleInWaterType(record, currentWaterType)
-    )
+    record.categoryId === 'fish' &&
+    record.subcategory === activeDirectoryGroup &&
+    isCatalogueRecordVisibleInWaterType(record, currentWaterType)
   );
   const filteredFishGroupRecords = visibleFishGroupRecords.filter(record => [record.commonName, record.scientificName || '', ...record.aliases].join(' ').toLowerCase().includes(directorySearch.toLowerCase()));
   const displayedFishGroupRecords = selectedOrganism?.kind === 'catalogue' ? filteredFishGroupRecords.filter(record => record.id === selectedOrganism.id) : filteredFishGroupRecords;
@@ -522,7 +520,7 @@ function App() {
                   </section>
                   <section className="progress-group">
                     <div className="progress-group-heading"><h3>3. Research and species profiles</h3><span>Ongoing</span></div>
-                    <article className="progress-task"><div><strong>Catalogue research integration and reconciliation</strong><span className="progress-status open-status">In progress</span></div><p>Species research is paused. First expose and verify every canonical fish listing together in the app, independently of water-type assignment and research status. Do not start another fish research batch until the complete 733-entry inventory is visibly accessible and the listing count is reconciled.</p><small>Next: verify the All Fish Listings view against all 733 canonical register IDs, including entries awaiting water-type assignment. Only then resume research in batches.</small></article>
+                    <article className="progress-task"><div><strong>Catalogue research integration and reconciliation</strong><span className="progress-status open-status">In progress</span></div><p>Species research is paused. First verify that every canonical fish listing appears in its correct water-type and species group in the app, including records awaiting water-type confirmation in the appropriate review process. Do not start another fish research batch until the water-type directories and listing counts are reconciled.</p><small>Next: verify the freshwater, marine and brackish fish groups against the canonical register without mixing water types. Only then resume research in batches.</small></article>
                     <article className="progress-task"><div><strong>Complete evidence-backed organism profiles</strong><span className="progress-status open-status">Not complete</span></div><p>Research care, habitat, identification, reproduction, breeding conditions, eggs or young, parental care, compatibility, common problems, conservation, South African legal/biosecurity status and image rights as applicable.</p><small>Next: enrich candidates into reviewed profiles. Candidate records are not completed or published profiles.</small></article>
                   </section>
                   <section className="progress-group">
@@ -571,7 +569,7 @@ function App() {
                       <div className="group-dashboard">
                         {filteredSubcategories.map((item, index) => (
                           <button className="dashboard-tile" key={item} onClick={() => { setSelectedSubcategory(item); setSelectedGroup(null); setDirectorySearch(''); }}>
-                            <span className="dashboard-number">{String(index + 1).padStart(2, '0')}</span><span><strong>{item}</strong><small>{currentCategory.id === 'fish' ? item === 'All Fish Listings' ? `${FISH_CATALOGUE_RECORDS.length} fish listings · all water types` : `${FISH_CATALOGUE_RECORDS.filter(record => (record.subcategory === item || record.parentSubcategory === item) && isCatalogueRecordVisibleInWaterType(record, currentWaterType)).length} fish listings` : currentCategory.id === 'plants' ? `${visiblePlantPreviewRecords.filter(record => record.subcategory === item).length} plants` : (currentCategory.id === 'snails-molluscs' || currentCategory.id === 'molluscs') ? `${CATALOGUE_RESEARCH_CANDIDATES.filter(record => record.category === 'Snails and molluscs' && record.subcategory === item).length} research candidates` : 'Open this group'}</small></span><ChevronRight size={17} />
+                            <span className="dashboard-number">{String(index + 1).padStart(2, '0')}</span><span><strong>{item}</strong><small>{currentCategory.id === 'fish' ? `${FISH_CATALOGUE_RECORDS.filter(record => (record.subcategory === item || record.parentSubcategory === item) && isCatalogueRecordVisibleInWaterType(record, currentWaterType)).length} fish listings` : currentCategory.id === 'plants' ? `${visiblePlantPreviewRecords.filter(record => record.subcategory === item).length} plants` : (currentCategory.id === 'snails-molluscs' || currentCategory.id === 'molluscs') ? `${CATALOGUE_RESEARCH_CANDIDATES.filter(record => record.category === 'Snails and molluscs' && record.subcategory === item).length} research candidates` : 'Open this group'}</small></span><ChevronRight size={17} />
                           </button>
                         ))}
                       </div>
@@ -685,8 +683,8 @@ function App() {
                         ) : currentCategory.id === 'fish' ? (
                         <div className="fish-preview-directory">
                           <div className="fish-directory-heading">
-                            <div><h3>{activeDirectoryGroup}</h3><p>{activeDirectoryGroup === 'All Fish Listings' ? 'Complete fish inventory across Freshwater, Marine, Brackish and water-type-pending records. Listings remain visible whether research has started or not.' : 'Every fish assigned to this group is listed here. Research has been paused until the complete inventory is visible.'}</p></div>
-                            <span>{visibleFishGroupRecords.length} of {FISH_CATALOGUE_RECORDS.length} fish listings</span>
+                            <div><h3>{activeDirectoryGroup}</h3><p>Every fish assigned to this group and water type is listed here. Research remains paused until the full water-type directory is reconciled.</p></div>
+                            <span>{visibleFishGroupRecords.length} fish listings</span>
                           </div>
                           <div className="fish-preview-grid">
                             {displayedFishGroupRecords.map(record => selectedOrganism?.kind === 'catalogue' ? (
