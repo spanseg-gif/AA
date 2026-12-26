@@ -779,7 +779,7 @@ function App() {
                                             .replace(sourceVerb, '')
                                             .replace(genericSourceVerb, '')
                                             .replace(sourceNames, '')
-                                            .replace(/\b(?:the )?(?:species care guide|species factsheet|species database|species account|aquarium publication|care guide|factsheet|database|reference|source|website|webpage)\\b/gi, '')
+                                            .replace(/\b(?:the )?(?:species care guide|species factsheet|species database|species account|aquarium publication|care guide|factsheet|database|reference|source|website|webpage)\b/gi, '')
                                             .replace(/\s+([,.;:])/g, '$1')
                                             .replace(/([,;])\s*(?:and|or)\s*(?=[.;,])/gi, '$1 ')
                                             .replace(/\s{2,}/g, ' ')
