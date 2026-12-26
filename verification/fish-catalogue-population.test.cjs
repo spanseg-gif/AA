@@ -186,7 +186,7 @@ test('expanded fish profiles render readable one-answer-per-entry blocks without
   assert.ok(app.includes('const feedingCategoryForText = (value: string) =>'), 'Feeding text must be routed into the approved subcategories');
   assert.ok(app.includes('const feedingGroups = categoryNumber === 6'), 'All feeding entries must be grouped beneath their subcategory headings');
   assert.ok(app.includes('feedingGroups.map(group =>'), 'Grouped feeding entries must be rendered in the expanded profile');
-  assert.ok(app.includes('feedingSubcategoryFor(part, rawLabel)'), 'Explicit feeding field labels must be preserved when notes are split into sentences');
+  assert.ok(app.includes('feedingSubcategoryFor(rawValue, rawLabel)') && app.includes('label: categoryNumber === 6 ? capitaliseEntry(entry.label)'), 'Explicit feeding field labels must be assigned before sentence splitting and retained on every split sentence');
   assert.ok(app.includes("if (/adult.*feeding frequency|adult maintenance feeding schedule/.test(source)) return 'Adult feeding frequency';"), 'Adult feeding schedule must remain in its own feeding subsection');
   assert.ok(app.includes("if (/juvenile|subadult/.test(source)) return 'Juvenile feeding frequency';"), 'Juvenile feeding schedule must remain in its own feeding subsection');
   assert.ok(app.includes("if (/fry|yolk sac|newly hatched|first foods/.test(source)) return 'Fry feeding frequency and first foods';"), 'Fry schedule and first foods must remain in their own feeding subsection');
