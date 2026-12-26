@@ -848,10 +848,12 @@ function App() {
                                           const rawValue = colon > 0 && colon < 90 ? item.slice(colon + 1).trim() : item;
                                           const expanded = categoryNumber === 4
                                             ? expandWaterParameterItem(rawLabel, rawValue)
-                                            : [{ label: categoryNumber === 6 ? feedingSubcategoryFor(rawValue) : normaliseCoryLabel(categoryNumber, rawLabel), value: rawValue }];
+                                            : [{ label: categoryNumber === 6 ? feedingSubcategoryFor(rawValue, rawLabel) : normaliseCoryLabel(categoryNumber, rawLabel), value: rawValue }];
                                           return expanded.flatMap((entry, expandedIndex) => (isCorydoradinaeProfile ? [entry.value.trim()] : readableParts(entry.value)).map((part, partIndex) => ({
                                             key: note.section + '-' + noteIndex + '-' + itemIndex + '-' + expandedIndex + '-' + partIndex,
-                                            label: categoryNumber === 6 ? capitaliseEntry(feedingSubcategoryFor(part, rawLabel)) : entry.label ? capitaliseEntry(entry.label) : '',
+                                            // Keep the note's original classification attached to every sentence.
+                                            // Reclassifying sentence fragments can split one researched point across unrelated headings.
+                                            label: categoryNumber === 6 ? capitaliseEntry(entry.label) : entry.label ? capitaliseEntry(entry.label) : '',
                                             value: capitaliseEntry(part)
                                           })));
                                         })));
@@ -865,7 +867,16 @@ function App() {
                                             group.entries.push({ key: entry.key, value: entry.value });
                                             return groups;
                                           }, [] as { label: string; entries: { key: string; value: string }[] }[]);
-                                        const feedingGroups = categoryNumber === 6 ? groupEntries([...fields, ...noteEntries]) : [];
+                                        const populatedFeedingGroups = categoryNumber === 6 ? groupEntries([...fields, ...noteEntries]) : [];
+                                        // Render all nine approved Feeding fields for every fish profile,
+                                        // even when a field has not been researched yet. Empty fields remain
+                                        // visible as template headings; only evidence-backed text is shown beneath them.
+                                        const feedingGroups = categoryNumber === 6
+                                          ? section.items.map(label => ({
+                                              label,
+                                              entries: populatedFeedingGroups.find(group => group.label === label)?.entries || []
+                                            }))
+                                          : [];
                                         const structuredGroups = [2, 3, 4, 5].includes(categoryNumber)
                                           ? groupEntries([...fields, ...noteEntries])
                                           : [];
