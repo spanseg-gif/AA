@@ -80,13 +80,18 @@ export const FISH_RESEARCH_CHECKLIST = [
     'Natural diet',
     'Dietary classification and feeding guild',
     'Suitable aquarium foods',
-    'Suitable commercial and prepared foods',
+    'Suitable commercial and prepared foods — food format, size and how to offer it (for example flakes, micro-pellets, floating or sinking pellets, tablets or wafers)',
     'Live food requirements or options',
     'Frozen food requirements or options',
     'Vegetable and plant-matter requirements',
-    'Feeding frequency and portion guidance',
-    'Special nutritional requirements',
-    'Feeding competition and feeding behaviour'
+    'Adult feeding frequency — state a clear, practical number of feeds per day or other evidence-supported schedule; do not write only “feed regularly”',
+    'Life-stage feeding differences — explain whether fry, juveniles, adults, breeding fish or recovering fish need a different schedule',
+    'Portion size and feeding duration — explain how much to offer, how quickly it should be eaten and how to avoid both underfeeding and excess waste',
+    'Feeding time and behaviour — surface, midwater, bottom, grazing, nocturnal or other species-specific feeding habits',
+    'Community feeding access — explain how to ensure slower, shy or bottom-dwelling fish actually receive their share',
+    'Signs of inadequate feeding or feeding difficulty — for example weight loss, a hollow belly, food refusal or being outcompeted',
+    'Signs of overfeeding — for example persistent leftovers, bloating where relevant, excess waste and deteriorating water quality',
+    'Special nutritional requirements'
   ]},
   { section: '7. Behaviour and temperament', items: [
     'Temperament',
