@@ -817,7 +817,7 @@ function App() {
                                         const isUnverifiedSexSpecificSize = (label: string, value: string) => {
                                           if (hasVerifiedSexSpecificSizeEvidence) return false;
                                           const combined = (label + ': ' + value).toLowerCase();
-                                          return /adult\s+(?:male|female)\s+size|adult\s+size\s*[—:-]\s*(?:male|female)|(?:males?|females?)\b[^.!?;]{0,100}\b\d+(?:\.\d+)?\s*(?:mm|cm|inches|inch)\b|\b\d+(?:\.\d+)?\s*(?:mm|cm|inches|inch)\b[^.!?;]{0,100}\b(?:males?|females?)\b|(?:males?|females?)\s+(?:grow|reach|become|are|can be|tend to be)\s+(?:significantly\s+)?(?:larger|smaller|longer|shorter)\b/i.test(combined);
+                                          return /adult\s+(?:male|female)\s+size|adult\s+size\s*[—:-]\s*(?:male|female)|(?:males?|females?)\b[^.!?;]{0,100}\b\d+(?:\.\d+)?\s*(?:mm|cm|inches|inch)\b|\b\d+(?:\.\d+)?\s*(?:mm|cm|inches|inch)\b[^.!?;]{0,100}\b(?:males?|females?)\b|(?:males?|females?)[^.!?;]{0,100}\b(?:larger|smaller|longer|shorter)\b|\b(?:larger|smaller|longer|shorter)\b[^.!?;]{0,80}\b(?:males?|females?)\b/i.test(combined);
                                         };
                                         const normaliseSexDifferenceText = (value: string) => value
                                           .replace(/males?\s+grow\s+larger\s+and\s+females?\s+become\s+rounder/gi, 'Females become rounder')
