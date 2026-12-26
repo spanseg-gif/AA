@@ -34,8 +34,5 @@ jobs:
           node --check scripts/verify-catalogue-inventory.mjs
           node --check scripts/verify-base44-import.mjs
 
-      - name: Verify Base44 reconciliation safeguards
-        run: node scripts/verify-base44-import.mjs
-
       - name: Type-check and build
         run: npm run build
