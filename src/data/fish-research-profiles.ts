@@ -20,27 +20,17 @@ export type FishResearchProfile = {
 };
 
 export const FISH_FEEDING_SUBCATEGORIES = [
-  { id: 'natural-diet', label: 'Natural diet and feeding type', matches: ['natural diet', 'feeding type', 'dietary classification'] },
-  { id: 'prepared-staple', label: 'Suitable prepared staple foods', matches: ['prepared staple foods', 'suitable prepared foods', 'commercial food'] },
-  { id: 'live-foods', label: 'Suitable live foods', matches: ['live foods', 'live food'] },
-  { id: 'frozen-foods', label: 'Suitable frozen foods', matches: ['frozen foods', 'frozen food'] },
-  { id: 'plant-matter', label: 'Vegetable and plant matter', matches: ['vegetable and plant matter', 'plant matter'] },
   { id: 'adult-frequency', label: 'Adult feeding frequency', matches: ['adult feeding frequency', 'adult maintenance feeding schedule'] },
   { id: 'juvenile-frequency', label: 'Juvenile feeding frequency', matches: ['juvenile feeding frequency', 'juvenile feeding schedule'] },
-  { id: 'fry-frequency', label: 'Fry feeding frequency and first foods', matches: ['fry feeding frequency', 'fry feeding schedule', 'first foods'] },
-  { id: 'breeding-recovery', label: 'Breeding and recovery feeding', matches: ['breeding and recovery feeding', 'conditioning diet', 'breeding preparation'] },
+  { id: 'fry-frequency', label: 'Fry feeding frequency', matches: ['fry feeding frequency', 'fry feeding schedule', 'first foods'] },
+  { id: 'suitable-foods', label: 'Suitable food types', matches: ['suitable food types', 'suitable foods', 'natural diet', 'prepared foods', 'live foods', 'frozen foods', 'plant matter'] },
+  { id: 'feeding-behaviour-method', label: 'Feeding behaviour and method', matches: ['feeding behaviour and method', 'feeding behaviour', 'feeding method', 'feeding time', 'feeding zone', 'food preparation'] },
   { id: 'portion-sizes', label: 'Portion sizes', matches: ['portion size', 'portion sizes', 'portion guidance'] },
-  { id: 'leftovers', label: 'Feeding duration and leftovers', matches: ['feeding duration and leftovers', 'leftover food', 'uneaten food', 'food removal'] },
-  { id: 'food-preparation', label: 'Food size and preparation', matches: ['food size and preparation', 'food preparation'] },
-  { id: 'delivery-behaviour', label: 'Feeding location, delivery and behaviour', matches: ['feeding zone and delivery', 'feeding location', 'feeding behaviour'] },
-  { id: 'feeding-time', label: 'Feeding time and behaviour', matches: ['feeding time and behaviour', 'daytime feeding', 'dusk feeding', 'night feeding'] },
-  { id: 'variety', label: 'Food variety and rotation', matches: ['food variety and rotation', 'food rotation'] },
-  { id: 'nutrition', label: 'Nutritional balance', matches: ['nutritional balance', 'nutrition'] },
-  { id: 'feeding-access', label: 'Ensuring every fish gets food', matches: ['community feeding access', 'feeding access'] },
-  { id: 'underfeeding', label: 'Signs of inadequate feeding and feeding difficulty', matches: ['signs of inadequate feeding', 'underfeeding', 'feeding difficulty'] },
-  { id: 'overfeeding', label: 'Signs of overfeeding', matches: ['signs of overfeeding', 'overfeeding'] },
-  { id: 'cautions', label: 'Species-specific feeding cautions', matches: ['species-specific feeding cautions', 'feeding cautions'] },
-] as const;
+  { id: 'community-access', label: 'Feeding access in community aquariums', matches: ['feeding access in community aquariums', 'community feeding access', 'feeding access'] },
+  { id: 'leftovers-removal', label: 'Leftover food and removal', matches: ['leftover food and removal', 'leftover food', 'uneaten food', 'food removal'] },
+  { id: 'underfeeding-signs', label: 'Signs of underfeeding', matches: ['signs of underfeeding', 'underfeeding', 'feeding difficulty'] },
+  { id: 'overfeeding-signs', label: 'Signs of overfeeding', matches: ['signs of overfeeding', 'overfeeding'] },
+] as const;;
 
 export const FISH_RESEARCH_CHECKLIST = [
   { section: '1. Fish identification', items: [
@@ -100,28 +90,16 @@ export const FISH_RESEARCH_CHECKLIST = [
     'Natural habitat simulation and aquascape'
   ]},
   { section: '6. Feeding and nutrition', items: [
-    'Natural diet',
-    'Dietary classification and feeding guild',
-    'Suitable aquarium foods',
-    'Suitable commercial and prepared foods — food format, size and how to offer it (for example flakes, micro-pellets, floating or sinking pellets, tablets or wafers)',
-    'Live food requirements or options',
-    'Frozen food requirements or options',
-    'Vegetable and plant-matter requirements',
-    'Adult maintenance feeding schedule — give a clear number of feeds per day or an evidence-supported alternative; distinguish routine maintenance from conditioning, breeding or recovery schedules',
-    'Fry feeding schedule — state when feeding should begin after hatching/yolk-sac absorption, the number of feeds per day and suitable first foods',
-    'Juvenile feeding schedule — explain whether growing juveniles need more frequent feeds or different food sizes than adults',
-    'Breeding and recovery feeding — describe any evidence-supported increase, change in food variety or special schedule for conditioning, spawning or recovery; do not assume every fish needs extra feeds',
-    'Portion size — give a practical amount or method for judging portions for the individual fish/group; account for food density, fish size, group size and competition rather than inventing a universal wafer or pellet count',
-    'Feeding duration and leftovers — state the expected feeding window where evidence supports one, how to check that food is eaten, and when to remove uneaten food',
-    'Food size and preparation — match pellet, granule, flake, tablet, wafer, live and frozen food size/texture to the fish’s mouth and life stage; include crushing, soaking or thawing where useful',
-    'Feeding zone and delivery — explain whether food should sink, remain suspended or float, where to place it, and whether more than one feeding point is needed',
-    'Feeding time and behaviour — record species-specific daytime, dusk, night, surface, midwater, bottom, grazing or active-foraging patterns; do not assume all Corydoradinae feed identically',
-    'Food variety and rotation — distinguish staple foods from supplementary live/frozen foods and explain a sensible rotation without implying that every optional food is essential',
-    'Natural diet and nutritional balance — identify documented natural prey/plant matter and any species-specific protein, fibre, algae or other nutritional needs',
-    'Community feeding access — explain how to prevent faster or dominant tankmates from taking the food and how to confirm shy, slow or bottom-dwelling individuals receive their share',
-    'Signs of inadequate feeding or feeding difficulty — include relevant body-condition changes, hollow belly, weight loss, food refusal, weak growth or repeated exclusion from meals',
-    'Signs of overfeeding — include persistent leftovers, bloating where relevant, excess faeces/organic waste, dirty substrate and worsening water quality',
-    'Species-specific feeding cautions — identify foods, sizes, feeding methods or schedules that are unsuitable, and clearly separate verified requirements from optional suggestions'
+    'Adult feeding frequency',
+    'Juvenile feeding frequency',
+    'Fry feeding frequency',
+    'Suitable food types',
+    'Feeding behaviour and method',
+    'Portion sizes',
+    'Feeding access in community aquariums',
+    'Leftover food and removal',
+    'Signs of underfeeding',
+    'Signs of overfeeding'
   ]},
   { section: '7. Behaviour and temperament', items: [
     'Temperament',
