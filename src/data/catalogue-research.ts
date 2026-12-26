@@ -3,6 +3,7 @@ import { CATALOGUE_DETAILED_PROFILES } from './catalogue-profiles';
 import batch001Markdown from '../../research/catalogue/master-intake/batch-001-organism-information.md?raw';
 import batch002Markdown from '../../research/catalogue/master-intake/batch-002-organism-information.md?raw';
 import researchImageCandidates from './research-image-candidates.json';
+import { CORYDORAS_RESEARCH_ADDITIONS } from './corydoras-research-additions';
 
 export type CatalogueResearchCandidate = {
   id: string;
@@ -1096,7 +1097,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l007',
-  commonName: 'Galaxy Pleco',
+  commonName: 'Galaxy Pleco (L007)',
   scientificName: 'Leporacanthicus cf. galaxias',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
@@ -1201,7 +1202,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
   waterTypes: ['Freshwater'],
-  aliases: ["L018","L081","L085","L177","LDA60","LDA116","LDA117", 'LDA59'],
+  aliases: ["L018","L081","L085","L177","LDA60","LDA116","LDA117","LDA59"],
   batch: 18,
   status: 'Research candidate — not verified for stocking advice'},
 {
@@ -1276,7 +1277,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l029',
-  commonName: 'Galaxy Pleco',
+  commonName: 'Galaxy Pleco (L029)',
   scientificName: 'Leporacanthicus galaxias',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
@@ -1291,7 +1292,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
   waterTypes: ['Freshwater'],
-  aliases: ["L031","L176","L300","LDA04"],
+  aliases: ["L031","L176","L300","LDA04","LDA48"],
   batch: 19,
   status: 'Research candidate — not verified for stocking advice'},
 {
@@ -1476,7 +1477,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l052',
-  commonName: 'Butterfly Pleco',
+  commonName: 'Butterfly Pleco (L052)',
   scientificName: 'Dekeyseria sp.',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
@@ -1736,7 +1737,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l083',
-  commonName: 'Xingu Sailfin Pleco',
+  commonName: 'Xingu Sailfin Pleco (L083)',
   scientificName: 'Pterygoplichthys xinguensis',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
@@ -1754,16 +1755,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   aliases: ["L084"],
   batch: 21,
   status: 'Research candidate — not verified for stocking advice'},
-{
-  id: 'pleco-l085',
-  commonName: 'Gold Nugget Pleco',
-  scientificName: 'Baryancistrus xanthellus',
-  category: 'Fish',
-  subcategory: 'Plecos & suckermouth catfish',
-  waterTypes: ['Freshwater'],
-  aliases: ["L085","L018","L081","L177","LDA60","LDA116","LDA117"],
-  batch: 21,
-  status: 'Research candidate — not verified for stocking advice'},
+
 {
   id: 'pleco-l086',
   commonName: 'Oligancistrus Pleco',
@@ -1956,7 +1948,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l106',
-  commonName: 'Spotted Orange-seam Pleco',
+  commonName: 'Spotted Orange-seam Pleco (L106)',
   scientificName: 'Hemiancistrus guahiborum',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
@@ -2096,7 +2088,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l122',
-  commonName: 'Spotted Orange-seam Pleco',
+  commonName: 'Spotted Orange-seam Pleco (L122)',
   scientificName: 'Pseudancistrus sp.',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
@@ -2301,7 +2293,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
   waterTypes: ['Freshwater'],
-  aliases: ["L146","L232","LDA30"],
+  aliases: ["L146","L232","LDA30","Peckoltia ucayalensis"],
   batch: 25,
   status: 'Research candidate — not verified for stocking advice'},
 {
@@ -2466,7 +2458,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l168',
-  commonName: 'Butterfly Pleco',
+  commonName: 'Butterfly Pleco (L168)',
   scientificName: 'Dekeyseria brachyura',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
@@ -2716,7 +2708,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l197',
-  commonName: 'Non-spot Pleco',
+  commonName: 'Non-spot Pleco (L197)',
   scientificName: 'Spectracanthicus cf. immaculatus',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
@@ -3034,16 +3026,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   aliases: ["L231"],
   batch: 29,
   status: 'Research candidate — not verified for stocking advice'},
-{
-  id: 'pleco-l232',
-  commonName: 'Bola Pleco',
-  scientificName: 'Peckoltichthys bachi',
-  category: 'Fish',
-  subcategory: 'Plecos & suckermouth catfish',
-  waterTypes: ['Freshwater'],
-  aliases: ["L232","L146","LDA30","Peckoltia ucayalensis"],
-  batch: 29,
-  status: 'Research candidate — not verified for stocking advice'},
+
 {
   id: 'pleco-l233',
   commonName: 'Cuiabá Hypostomus (L233)',
@@ -3184,16 +3167,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   aliases: ["L247","L218"],
   batch: 30,
   status: 'Research candidate — not verified for stocking advice'},
-{
-  id: 'pleco-l248',
-  commonName: 'Mega Snowball Pleco',
-  scientificName: 'Baryancistrus sp.',
-  category: 'Fish',
-  subcategory: 'Plecos & suckermouth catfish',
-  waterTypes: ['Freshwater'],
-  aliases: ["L248","L115"],
-  batch: 30,
-  status: 'Research candidate — not verified for stocking advice'},
+
 {
   id: 'pleco-l250',
   commonName: 'Iriri Hypancistrus',
@@ -3386,7 +3360,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l269',
-  commonName: 'Non-spot Pleco',
+  commonName: 'Non-spot Pleco (L269)',
   scientificName: 'Spectracanthicus immaculatus',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
@@ -3674,26 +3648,8 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   aliases: ["L299"],
   batch: 32,
   status: 'Research candidate — not verified for stocking advice'},
-{
-  id: 'pleco-l300',
-  commonName: 'Peppermint Pleco',
-  scientificName: 'Parancistrus nudiventris',
-  category: 'Fish',
-  subcategory: 'Plecos & suckermouth catfish',
-  waterTypes: ['Freshwater'],
-  aliases: ["L300","L031","L176","LDA04", 'LDA48'],
-  batch: 32,
-  status: 'Research candidate — not verified for stocking advice'},
-{
-  id: 'pleco-l301',
-  commonName: 'Para Pleco',
-  scientificName: 'Peckoltia sabaji',
-  category: 'Fish',
-  subcategory: 'Plecos & suckermouth catfish',
-  waterTypes: ['Freshwater'],
-  aliases: ["L301","L075","L124","LDA02"],
-  batch: 32,
-  status: 'Research candidate — not verified for stocking advice'},
+
+
 {
   id: 'pleco-l302',
   commonName: "Schomburgk's Lasiancistrus",
@@ -3786,7 +3742,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l313',
-  commonName: 'Xingu Sailfin Pleco',
+  commonName: 'Xingu Sailfin Pleco (L313)',
   scientificName: 'Pterygoplichthys cf. joselimaianus',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
@@ -3856,7 +3812,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l321',
-  commonName: 'Tapajós Stream Pleco',
+  commonName: 'Tapajós Stream Pleco (L321)',
   scientificName: 'Pseudancistrus zawadzkii',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
@@ -4976,7 +4932,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l439',
-  commonName: 'Jauaperi Pseudancistrus',
+  commonName: 'Jauaperi Pseudancistrus (L439)',
   scientificName: 'Pseudancistrus sp.',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
@@ -5486,7 +5442,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l491',
-  commonName: 'Jauaperi Pseudancistrus',
+  commonName: 'Jauaperi Pseudancistrus (L491)',
   scientificName: 'Pseudancistrus sp.',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
@@ -6326,7 +6282,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-lda89',
-  commonName: 'Tapajós Stream Pleco',
+  commonName: 'Tapajós Stream Pleco (LDA89)',
   scientificName: 'Pseudancistrus sp.',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
@@ -7083,4 +7039,4 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATAL
   status: candidate.status,
   batch: candidate.batch,
   waterTypeReviewBatch: candidate.waterTypeReviewBatch,
-}) : candidate);
+}) : candidate).concat(CORYDORAS_RESEARCH_ADDITIONS.map(candidate => ({ ...candidate, summary: '', caution: '', sourceUrl: '' })));
