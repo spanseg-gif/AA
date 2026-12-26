@@ -741,11 +741,11 @@ function App() {
                                         // Keep every displayed sentence and semicolon-separated entry professionally capitalised.
                                         // Only sentence starts are changed; scientific names, abbreviations and measurements retain their case.
                                         const capitaliseEntry = (value: string) => value
-                                          .replace(/^(\\s*["'“‘([{]*)([a-z])/, (_match, prefix, letter) => prefix + letter.toUpperCase())
-                                          .replace(/([.!?]\\s+)([a-z])/g, (_match, boundary, letter) => boundary + letter.toUpperCase());
+                                          .replace(/^(\s*["'“‘([{]*)([a-z])/, (_match, prefix, letter) => prefix + letter.toUpperCase())
+                                          .replace(/([.!?]\s+)([a-z])/g, (_match, boundary, letter) => boundary + letter.toUpperCase());
                                         const readableParts = (value: string) => value
-                                          .split(/(?<=[.!?])\\s+(?=[A-Za-z0-9])/)
-                                          .flatMap(part => part.split(/;\\s+(?=[A-Za-z0-9])/))
+                                          .split(/(?<=[.!?])\s+(?=[A-Za-z0-9])/)
+                                          .flatMap(part => part.split(/;\s+(?=[A-Za-z0-9])/))
                                           .map(part => capitaliseEntry(part.trim()))
                                           .filter(Boolean);
                                         const fields = (mappedFields[categoryNumber] || [])
