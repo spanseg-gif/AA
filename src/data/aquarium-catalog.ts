@@ -154,7 +154,7 @@ const researchRecords: CanonicalCatalogueRecord[] = SOURCE_RESEARCH_CANDIDATES
       scientificName: resolvedRecord.scientificName,
       aliases: resolvedRecord.aliases || [],
       waterTypes: resolvedRecord.waterTypes || [],
-      summary: resolvedRecord.summary,
+      summary: resolvedRecord.summary || '',
       imageUrl: resolvedRecord.imageUrl,
       imageSourceUrl: resolvedRecord.imageSourceUrl,
       imageCredit: resolvedRecord.imageCredit,
