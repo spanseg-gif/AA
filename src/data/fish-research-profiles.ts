@@ -544,6 +544,195 @@ const CORYDORAS_SPECIES_RESEARCH: Record<string, Partial<FishResearchProfile>> =
       { label: 'FishBase — Aspidoras raimundi species summary', url: 'https://www.fishbase.org/summary/SpeciesSummary.php?id=46265&lang=English' }
     ]
   },
+  'hoplisoma-axelrodi': {
+    status: 'researched-draft', reviewedOn: '2026-12-26',
+    identification: 'Banded Cory — Hoplisoma axelrodi (Rössel, 1962), formerly Corydoras axelrodi. Native to the Meta River basin in Colombia. The species shows variable colour forms; CW021 is described by ScotCat as a colour form of H. axelrodi, while C003/Deckeri is similar but should not be merged without identity evidence.',
+    adultSizeAndFootprint: 'ScotCat reports males around 4.5 cm and females around 5.0 cm; FishBase records 4.2 cm standard length. Measurement basis differs. Provide open bottom area for a same-species group of six or more; no reliable species-specific tank footprint was confirmed.',
+    originAndHabitat: 'Meta River basin, Colombia. More detailed species-specific habitat data were not established in the retrieved sources.',
+    waterAndStability: 'Temperature: 22–25°C is the ScotCat range; FishBase gives 22–26°C, so 22–25°C is the overlap. pH: 6.5–7.2 is the ScotCat range and lies within FishBase’s broader 6.0–8.0. FishBase GH 2–25 dH is broad; no species-specific KH or TDS consensus found. Wild imports may be sensitive during initial acclimation; use careful, gradual acclimation and stable clean water.',
+    dietAndHealth: 'Omnivorous. Readily accepts flake, granular and tablet foods, frozen foods such as bloodworm and Daphnia, and suitable live foods including Daphnia, Cyclops and Grindal worms. ScotCat notes wild specimens can be sensitive when first imported.',
+    breeding: 'Oviparous egg-layer. FishBase describes a female carrying 2–4 eggs between the pelvic fins during fertilisation, then attaching the adhesive eggs to a surface; repeated cycles may produce around 100 eggs in the cited account. Exact incubation and fry schedule remain unresolved.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Peaceful and suitable with small-to-medium calm fish such as tetras, rasboras and danios when water needs overlap. Keep a same-species group of six or more where space allows. Avoid predatory fish and assess feeding competition.' },
+    unresolved: ['Species-specific aquarium footprint','Species-specific KH and TDS','Resolve adult-size measurement basis','Captive lifespan and sourcing proportions','Egg incubation and fry schedule','Current South African import and possession requirements'],
+    appliedResearchNotes: [
+      { section: '1. Fish identification', notes: ['Common name: Banded Cory.', 'Scientific name: Hoplisoma axelrodi (Rössel, 1962); formerly Corydoras axelrodi.', 'Natural distribution: Meta River basin, Colombia.', 'Trade variation: ScotCat notes multiple colour forms and identifies CW021 as a colour form of H. axelrodi; similar C003/Deckeri should remain distinct unless identity is confirmed.'] },
+      { section: '2. Physical characteristics', notes: ['Adult size — male: approximately 4.5 cm reported by ScotCat.', 'Adult size — female: approximately 5.0 cm reported by ScotCat.', 'Maximum recorded adult size: 4.2 cm standard length in FishBase; measurement basis differs from ScotCat figures.'] },
+      { section: '4. Water parameters', notes: ['Temperature — common overlap: 22–25°C (ScotCat 22–25°C; FishBase 22–26°C).', 'pH — 6.5–7.2 in ScotCat; FishBase gives a broader 6.0–8.0.', 'GH: FishBase reports 2–25 dH; no narrower consensus.', 'KH and TDS: species-specific values not established.'] },
+      { section: '6. Feeding and nutrition', notes: ['Suitable foods: flake, granular and tablet foods; frozen bloodworm and Daphnia; suitable live Daphnia, Cyclops and Grindal worms.'] },
+      { section: '7. Behaviour and temperament', notes: ['Preferred group size: ScotCat recommends six or more.'] },
+      { section: '9. Breeding and reproduction', notes: ['Egg-laying sequence: female carries 2–4 eggs between pelvic fins during fertilisation, then attaches adhesive eggs to a surface; FishBase cites about 100 eggs after repeated cycles.'] },
+      { section: '11. Special considerations', notes: ['Wild-import acclimation: ScotCat notes that newly imported wild specimens can be sensitive; acclimate carefully and avoid abrupt water changes.'] }
+    ],
+    sources: [
+      { label: 'ScotCat — Hoplisoma axelrodi', url: 'https://www.scotcat.com/callichthyidae/hoplisoma_axelrodi.htm' },
+      { label: 'ScotCat — Hoplisoma axelrodi factsheet', url: 'https://www.scotcat.com/factsheets/hoplisoma_axelrodi.htm' },
+      { label: 'FishBase — Hoplisoma axelrodi', url: 'https://www.fishbase.org/summary/Hoplisoma_axelrodi.html' }
+    ]
+  },
+  'corydoras-septentrionalis': {
+    status: 'researched-draft', reviewedOn: '2026-12-26',
+    identification: 'Northern Kongnose Cory — Corydoras septentrionalis Gosline, 1940. Unlike many Corydoradinae moved in the 2024 revision, this species remains in Corydoras (Lineage 1). ScotCat notes three pairs of rictal barbels, a rare feature shared with only a few other species; C061 and C099 are the same species.',
+    adultSizeAndFootprint: 'FishBase records up to 4.9 cm standard length; ScotCat reports males around 5.0 cm and females around 6.0 cm. Provide open floor area for a same-species group; no reliable species-specific minimum footprint was confirmed.',
+    originAndHabitat: 'Orinoco River basin in Venezuela and Colombia, with reports from northern Guyana. FishBase describes spring habitats with current. ScotCat gives a locality at Río Piña near Maturín, Venezuela.',
+    waterAndStability: 'Temperature: 20–26°C and pH 6.5–7.2 are reported by ScotCat; FishBase gives a broader pH 6.0–8.0 and GH 2–25 dH. Use the ScotCat species range as the practical reference, while retaining the broader database range as source-specific context. KH and TDS unresolved. Provide clean, oxygenated water and some current consistent with spring habitat.',
+    dietAndHealth: 'Accepts a varied omnivorous diet including granular foods, sinking tablets, frozen bloodworm and quality flake. Keep soft, clean substrate for snout-led foraging and ensure food reaches the bottom.',
+    breeding: 'Oviparous egg-layer. Species-specific breeding details, egg count, incubation and fry foods were not confirmed in the retrieved sources. Do not copy another species’ timings.',
+    communitySuitability: { verdict: 'Conditional', reason: 'ScotCat considers the longer-snouted species suitable for many community aquariums. Choose peaceful, similarly sized fish, preserve bottom feeding access and avoid predatory or aggressive tankmates.' },
+    unresolved: ['Species-specific KH and TDS','Specific current/flow and substrate measurements','Species-specific breeding and fry schedule','Captive lifespan and sourcing','Current South African import and possession requirements'],
+    appliedResearchNotes: [
+      { section: '1. Fish identification', notes: ['Common name: Northern Kongnose Cory.', 'Scientific name: Corydoras septentrionalis Gosline, 1940; retained in genus Corydoras in the 2024 classification.', 'Natural distribution: Orinoco River basin, including Venezuela and Colombia; northern Guyana is also reported.', 'Identification: three pairs of rictal barbels are reported; C061 and C099 are trade codes for the same species.'] },
+      { section: '2. Physical characteristics', notes: ['Adult size — male: approximately 5.0 cm reported by ScotCat.', 'Adult size — female: approximately 6.0 cm reported by ScotCat.', 'Maximum recorded adult size: 4.9 cm standard length in FishBase.'] },
+      { section: '3. Aquarium size and environment', notes: ['Water flow and current requirements: FishBase describes spring habitat with current; provide well-oxygenated water and suitable circulation without excessive current.'] },
+      { section: '4. Water parameters', notes: ['Temperature — ScotCat reference: 20–26°C.', 'pH — ScotCat reference: 6.5–7.2; FishBase gives a broader 6.0–8.0.', 'GH: FishBase reports 2–25 dH.', 'KH and TDS: species-specific values not established.'] },
+      { section: '6. Feeding and nutrition', notes: ['Suitable foods: varied granular foods, sinking tablets, frozen bloodworm and quality flake.'] },
+      { section: '11. Special considerations', notes: ['Taxonomy: Corydoras septentrionalis remains in Corydoras; do not automatically rename every Corydoradinae species Hoplisoma.'] }
+    ],
+    sources: [
+      { label: 'FishBase — Corydoras septentrionalis', url: 'https://www.fishbase.se/Fieldguide/FieldGuideSummary.php?GenusName=Corydoras&SpeciesName=septentrionalis&pda=1&sps=' },
+      { label: 'ScotCat — Corydoras septentrionalis', url: 'https://www.scotcat.com/callichthyidae/corydoras_septentrionalis.htm' }
+    ]
+  },
+  'hoplisoma-oiapoquense': {
+    status: 'researched-draft', reviewedOn: '2026-12-26',
+    identification: 'Stripe-tailed Panda Cory — Hoplisoma oiapoquense (Nijssen, 1972), formerly Corydoras oiapoquensis. Native to the Oyapock/Oiapoque River basin in French Guiana. Some specimens vary in tail banding and dorsal-fin blotch expression.',
+    adultSizeAndFootprint: 'ScotCat reports males around 5.0 cm and females around 5.5 cm; FishBase reports a maximum 4.5 cm standard length. A species-specific minimum footprint was not established; preserve open floor area for a same-species group.',
+    originAndHabitat: 'Known from Cumuri Creek on the left bank of the Oyapock/Oiapoque River upstream of the first rapids in French Guiana. FishBase notes the species has not been found beyond the upstream area above the first rapids.',
+    waterAndStability: 'Temperature: 23–25°C is reported by ScotCat; FishBase gives a broader 22–26°C, so 23–25°C is the overlap. pH: 6.0–7.2 is reported by ScotCat. A documented spawning setup used pH 6.0 and GH 1 dGH, but this is a breeding observation, not a universal maintenance target. No species-specific KH or TDS consensus found.',
+    dietAndHealth: 'Accepts quality flake, sinking tablets and suitable frozen foods such as bloodworm; whiteworm should be offered sparingly. Fry can accept newly hatched brine shrimp early in development according to ScotCat. Keep feeding access protected from larger, faster tankmates.',
+    breeding: 'Oviparous egg-layer. ScotCat documents spawning at about 25°C, pH 6.0 and GH 1 dGH in its breeding setup. Adults may eat very small fry; remove eggs or protect them and return juveniles only when large enough to avoid predation. Exact incubation duration was not reported in the retrieved extract.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Shy and peaceful; use small South American characins or smaller rasboras. Larger fish may intimidate it and prevent feeding. Eggs and very small fry are at risk of being eaten, including by adults.' },
+    unresolved: ['Species-specific KH and TDS','Captive lifespan and sourcing proportions','Exact egg incubation and fry grow-out schedule','Species-specific health and medication sensitivities','Current South African import and possession requirements'],
+    appliedResearchNotes: [
+      { section: '1. Fish identification', notes: ['Common name: Stripe-tailed Panda Cory.', 'Scientific name: Hoplisoma oiapoquense (Nijssen, 1972); formerly Corydoras oiapoquensis.', 'Natural distribution: Cumuri Creek, Oyapock/Oiapoque River basin, French Guiana.', 'Appearance varies: some specimens lack tail banding or the black dorsal blotch.'] },
+      { section: '2. Physical characteristics', notes: ['Adult size — male: approximately 5.0 cm reported by ScotCat.', 'Adult size — female: approximately 5.5 cm reported by ScotCat.', 'Maximum recorded adult size: 4.5 cm standard length in FishBase.'] },
+      { section: '4. Water parameters', notes: ['Temperature — common overlap: 23–25°C (ScotCat 23–25°C; FishBase 22–26°C).', 'pH — ScotCat reference: 6.0–7.2.', 'GH: one documented breeding setup used 1 dGH; this is not a universal maintenance target.', 'KH and TDS: species-specific values not established.'] },
+      { section: '8. Tankmates and compatibility', notes: ['Conditionally suitable tankmates: small South American characins and smaller rasboras; avoid larger fish that intimidate it or block feeding access.'] },
+      { section: '9. Breeding and reproduction', notes: ['Breeding conditions: ScotCat documents a spawning setup at approximately 25°C, pH 6.0 and GH 1 dGH.', 'Fry survival: adults may eat very small fry; protect eggs and delay return of young until they are large enough.'] }
+    ],
+    sources: [
+      { label: 'ScotCat — Hoplisoma oiapoquense', url: 'https://www.scotcat.com/callichthyidae/hoplisoma_oiapoquense.htm' },
+      { label: 'ScotCat — Hoplisoma oiapoquense breeding factsheet', url: 'https://www.scotcat.com/factsheets/hoplisoma_oiapoquense.html' },
+      { label: 'FishBase — Hoplisoma oiapoquense', url: 'https://www.fishbase.se/summary/Corydoras_oiapoquensis.html' }
+    ]
+  },
+  'osteogaster-rabauti': {
+    status: 'researched-draft', reviewedOn: '2026-12-26',
+    identification: "Rabaut's Cory — Osteogaster rabauti (La Monte, 1941), formerly Corydoras rabauti; also listed under the older synonym Corydoras myersi. Family Callichthyidae, subfamily Corydoradinae.",
+    adultSizeAndFootprint: 'ScotCat reports males around 5.0 cm and females around 5.5 cm; FishBase records 5.0 cm standard length. No reliable species-specific minimum footprint was confirmed; provide open bottom area for a same-species group.',
+    originAndHabitat: 'Rio Negro basin in Brazil and Rio Yavari near Benjamin Constant, Peru; FishBase also lists upper Amazon, Solimões and Negro River basins.',
+    waterAndStability: 'Temperature: 22–25°C is reported by ScotCat; pH 6.0–7.2. FishBase gives broader pH 6.0–8.0 and GH 2–25 dH. No independent second temperature range retrieved; keep ScotCat range as source-specific until corroborated. KH and TDS unresolved.',
+    dietAndHealth: 'Readily accepts varied granular foods, sinking tablets, quality flake and frozen bloodworm; suitable live foods can add variety. Maintain clean substrate and ensure the fish receive dedicated bottom foods.',
+    breeding: 'Oviparous egg-layer. ScotCat provides images of eggs and fry at several developmental stages, but the retrieved text did not establish exact incubation days or a complete fry-feeding schedule. Do not infer timings from photographs alone.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Peaceful group-living Corydoradinae; choose small, calm fish with compatible water requirements. Maintain a same-species group of six or more where space permits; avoid predatory tankmates and food competition.' },
+    unresolved: ['Independent confirmation of temperature range','Species-specific KH and TDS','Species-specific aquarium footprint','Exact egg count, incubation and fry schedule','Captive lifespan and trade sourcing','Current South African import and possession requirements'],
+    appliedResearchNotes: [
+      { section: '1. Fish identification', notes: ["Common name: Rabaut's Cory.", 'Scientific name: Osteogaster rabauti (La Monte, 1941); formerly Corydoras rabauti.', 'Synonyms: FishBase and ScotCat list Corydoras myersi as an older synonym.', 'Natural distribution: Rio Negro basin, Brazil, and Rio Yavari near Benjamin Constant, Peru; FishBase includes the upper Amazon and Solimões basins.'] },
+      { section: '2. Physical characteristics', notes: ['Adult size — male: approximately 5.0 cm reported by ScotCat.', 'Adult size — female: approximately 5.5 cm reported by ScotCat.', 'Maximum recorded adult size: 5.0 cm standard length in FishBase.'] },
+      { section: '4. Water parameters', notes: ['Temperature — ScotCat reference: 22–25°C; independent corroboration is still required.', 'pH — ScotCat 6.0–7.2; FishBase gives broader 6.0–8.0.', 'GH: FishBase reports 2–25 dH.', 'KH and TDS: species-specific values not established.'] },
+      { section: '6. Feeding and nutrition', notes: ['Suitable foods: varied granular foods, sinking tablets, quality flake and frozen bloodworm; offer appropriate live foods for variety.'] },
+      { section: '9. Breeding and reproduction', notes: ['Eggs and fry are documented in ScotCat image records, but exact incubation and feeding timings remain unresolved from the retrieved text.'] }
+    ],
+    sources: [
+      { label: 'ScotCat — Osteogaster rabauti', url: 'https://www.scotcat.com/callichthyidae/osteogaster_rabauti.htm' },
+      { label: 'FishBase — Osteogaster rabauti', url: 'https://www.fishbase.se/Fieldguide/FieldGuideSummary.php?c_code=076&genusname=Osteogaster&speciesname=rabauti' }
+    ]
+  },
+  'osteogaster-sp-cw010': {
+    status: 'researched-draft', reviewedOn: '2026-12-26',
+    identification: 'Gold Laser Cory / Orange Laser Cory — Osteogaster sp. CW010, an undescribed Corydoradinae trade taxon from Peru. CW010 is the recognised aquarium trade code; Orange Laser is a variable common/trade name for this same CW010 form, not a separately established species. Do not assign a formal binomial until scientifically described.',
+    adultSizeAndFootprint: 'ScotCat reports males around 5.5 cm and females around 6.0 cm. No reliable species-specific minimum footprint was established; maintain a same-species group of six or more and provide open bottom area.',
+    originAndHabitat: 'Reported from Pucallpa, Peru. ScotCat describes a yellow/gold shoulder stripe from the nape to the caudal peduncle, a lighter green body and an opercular gold patch. It resembles CW009 but has a yellow rather than green shoulder stripe.',
+    waterAndStability: 'ScotCat gives 22–26°C and pH 6.5–7.2; it also notes the fish may do better in cooler water. No independent second source with a complete species-specific range was confirmed. GH, KH and TDS remain unresolved. Avoid presenting retailer ranges as scientific limits.',
+    dietAndHealth: 'ScotCat recommends quality flake and tablet foods with occasional frozen or live foods. Ensure food reaches the bottom and all members of the group feed.',
+    breeding: 'Oviparous egg-layer. ScotCat documents breeding as Corydoradinae but exact egg count, incubation and fry schedule were not verified in the retrieved extract. Do not copy a different CW species’ breeding values.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Reported as peaceful and suitable with small-to-medium calm tankmates such as tetras, rasboras and danios. Maintain a same-species group and avoid aggressive or predatory fish. Assess adult shrimp and shrimplet risks separately.' },
+    unresolved: ['Independent species-specific water-parameter source','GH, KH and TDS','Species-specific minimum footprint','Exact breeding and fry-rearing details','Captive lifespan and sourcing','Current South African import and possession requirements'],
+    appliedResearchNotes: [
+      { section: '1. Fish identification', notes: ['Common name: Gold Laser Cory; Orange Laser Cory is an alternate trade/common name for CW010.', 'Scientific name: Osteogaster sp. CW010; undescribed species-level taxon, not a formal binomial.', 'Trade identity: CW010 is the canonical code; do not list Orange Laser as a separate biological species.', 'Natural distribution: Pucallpa, Peru is the locality reported by ScotCat.', 'Distinguishing feature: gold/yellow shoulder stripe from nape to caudal peduncle, with lighter green body; distinguish from CW009 by stripe colour.'] },
+      { section: '2. Physical characteristics', notes: ['Adult size — male: approximately 5.5 cm reported by ScotCat.', 'Adult size — female: approximately 6.0 cm reported by ScotCat.'] },
+      { section: '4. Water parameters', notes: ['Temperature — ScotCat reference: 22–26°C; the same source notes it may do better in cooler water.', 'pH — ScotCat reference: 6.5–7.2.', 'GH, KH and TDS: species-specific values not established.'] },
+      { section: '6. Feeding and nutrition', notes: ['Suitable foods: quality flake and tablet foods, with occasional suitable frozen or live foods.'] },
+      { section: '7. Behaviour and temperament', notes: ['Preferred group size: ScotCat recommends six or more.'] },
+      { section: '11. Special considerations', notes: ['Trade naming: Orange Laser and Gold Laser are used for CW010; retain them as searchable aliases for one CW010 profile, not as separate species.'] }
+    ],
+    sources: [
+      { label: 'ScotCat — Osteogaster sp. CW010', url: 'https://www.scotcat.com/factsheets/osteogaster_sp_cw010.htm' },
+      { label: 'ScotCat — Osteogaster sp. CW010 species page', url: 'https://www.scotcat.com/callichthyidae/osteogaster_sp_cw010.htm' },
+      { label: 'Aquarist Atlas — Osteogaster sp. CW010', url: 'https://www.aquaristatlas.com/corydoras/osteogaster-sp-cw010/' }
+    ]
+  },
+  'osteogaster-cw023': {
+    status: 'researched-draft', reviewedOn: '2026-12-26',
+    identification: 'Orange-stripe Cory — Osteogaster sp. CW023, an undescribed Corydoradinae taxon from Peru. Retain CW023 as its identity code; do not merge it with CW010 Gold/Orange Laser Cory based on similar trade colour descriptions.',
+    adultSizeAndFootprint: 'ScotCat reports males around 5.5 cm and females around 6.0 cm. A reliable species-specific minimum footprint was not established; provide open bottom area for a same-species group.',
+    originAndHabitat: 'Peru. The retrieved species account does not provide a more precise locality or habitat description.',
+    waterAndStability: 'ScotCat gives 22–26°C and pH 6.0–7.2. A second independent species-specific range was not retrieved; GH, KH and TDS remain unresolved. Maintain stable, clean water.',
+    dietAndHealth: 'ScotCat recommends quality flake and tablet foods with occasional frozen or live foods. Feed deliberately at the bottom and monitor all fish for adequate intake.',
+    breeding: 'Oviparous egg-layer. Detailed species-specific spawning conditions, egg count, incubation and fry schedule were not verified in the retrieved account.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Reported as peaceful like many Corydoradinae; use calm, similarly sized tankmates with overlapping water requirements. Maintain a same-species group and assess predation on eggs, fry and shrimplets separately.' },
+    unresolved: ['Precise natural locality and habitat','Independent temperature and pH confirmation','GH, KH and TDS','Species-specific footprint, growth and lifespan','Detailed breeding and fry-rearing evidence','Current South African import and possession requirements'],
+    appliedResearchNotes: [
+      { section: '1. Fish identification', notes: ['Common name: Orange-stripe Cory (CW023).', 'Scientific name: Osteogaster sp. CW023; undescribed trade taxon.', 'Natural distribution: Peru; precise locality not supplied in the retrieved account.', 'Identity warning: CW023 remains separate from CW010; similar orange/gold colour descriptions do not prove they are the same fish.'] },
+      { section: '2. Physical characteristics', notes: ['Adult size — male: approximately 5.5 cm reported by ScotCat.', 'Adult size — female: approximately 6.0 cm reported by ScotCat.'] },
+      { section: '4. Water parameters', notes: ['Temperature — ScotCat reference: 22–26°C.', 'pH — ScotCat reference: 6.0–7.2.', 'GH, KH and TDS: species-specific values not established.'] },
+      { section: '6. Feeding and nutrition', notes: ['Suitable foods: quality flake and tablet foods, with occasional suitable frozen or live foods.'] },
+      { section: '11. Special considerations', notes: ['Keep CW023 separate from CW010 Gold Laser/Orange Laser; confirm identity code rather than relying on colour or common-name wording.'] }
+    ],
+    sources: [{ label: 'ScotCat — Osteogaster sp. CW023', url: 'https://www.scotcat.com/callichthyidae/osteogaster_sp_cw023.htm' }]
+  },
+  'scleromystax-barbatus': {
+    status: 'researched-draft', reviewedOn: '2026-12-26',
+    identification: 'Bearded Cory — Scleromystax barbatus (Quoy & Gaimard, 1824), formerly Corydoras barbatus. This is a distinct genus within Corydoradinae, not a Hoplisoma species. Mature males develop beard-like odontodes on the cheeks and can be strongly territorial toward other males.',
+    adultSizeAndFootprint: 'Seriously Fish records up to 100 mm standard length and recommends a 120 × 45 cm aquarium base. ScotCat reports males around 10 cm and females around 9.5 cm. This is one of the largest Corydoradinae; do not use small Corydoras tank examples.',
+    originAndHabitat: 'Coastal drainages of southeastern Brazil from Rio de Janeiro to Santa Catarina. Found in freshwater small flowing tributary streams and still ponds over sand or fine pebbles, often with mud. It is not a brackish species despite coastal distribution.',
+    waterAndStability: 'Temperature: 19–24°C is the overlap supported by ScotCat (19–24°C), Fauna Tropica (18–24°C) and Practical Fishkeeping (16–24°C). pH: 6.5–7.2 is supported by ScotCat; Practical Fishkeeping gives a broader 5.5–7.5. FishBase gives a broad pH 6–8 and GH 2–25 dH. KH and TDS not established. Avoid chronic warm tropical conditions; provide clean, well-oxygenated water.',
+    dietAndHealth: 'Omnivorous bottom forager with a strong animal-food component; natural foods include worms, insect larvae, small crustaceans and detrital material. Offer suitable frozen/live foods such as Artemia and mosquito larvae alongside quality sinking granules, flakes and tablets. Do not rely on leftovers.',
+    socialBehaviour: 'Large, active Corydoradinae. Mature males can be aggressively territorial toward each other and may fight, sometimes causing serious injury. Do not keep multiple males together in a small aquarium. Sex and adult group composition require planning; a generic Corydoras group-size rule is not adequate for this species.',
+    breeding: 'Oviparous egg-layer. FishBase describes a distinctive spawning sequence in which the female rests on a pectoral fin and fans with the other while eggs enter the pelvic-fin basket and are fertilised. Exact egg number, incubation and fry schedule need further source review.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Potentially suitable only in a large, cooler-water community with peaceful fish that do not compete for bottom space. Adult males can be territorial toward one another; plan sex composition and space carefully. Avoid small prey-sized tankmates and monitor shrimp offspring risk.' },
+    unresolved: ['Reliable male/female tank group composition','Exact territorial behaviour and injury-prevention husbandry','Species-specific GH, KH and TDS','Egg count, incubation and fry-rearing schedule','Captive lifespan and sourcing proportions','Current South African import and possession requirements'],
+    appliedResearchNotes: [
+      { section: '1. Fish identification', notes: ['Common name: Bearded Cory; also called Banded Cory or Checkerboard Cory.', 'Scientific name: Scleromystax barbatus (Quoy & Gaimard, 1824); formerly Corydoras barbatus.', 'Natural distribution: coastal drainages from Rio de Janeiro to Santa Catarina, southeastern Brazil.', 'Sexual differences: mature males develop beard-like cheek odontodes.'] },
+      { section: '2. Physical characteristics', notes: ['Maximum recorded adult size: 100 mm standard length in Seriously Fish.', 'Adult size — male: approximately 10 cm reported by ScotCat.', 'Adult size — female: approximately 9.5 cm reported by ScotCat.'] },
+      { section: '3. Aquarium size and environment', notes: ['Recommended aquarium dimensions — length and width: Seriously Fish recommends a 120 × 45 cm base; this is a large species requiring substantially more floor area than small Corydoras.', 'Natural substrate: sand or fine pebbles, often with mud; replicate smooth foraging surfaces.'] },
+      { section: '4. Water parameters', notes: ['Temperature — common overlap: 19–24°C (ScotCat 19–24°C; Fauna Tropica 18–24°C; Practical Fishkeeping 16–24°C).', 'pH — ScotCat 6.5–7.2; broader sources include 5.5–7.5 and FishBase 6.0–8.0.', 'GH: FishBase gives a broad 2–25 dH; no narrower consensus established.', 'KH and TDS: species-specific values not established.'] },
+      { section: '7. Behaviour and temperament', notes: ['Territorial behaviour: mature males can be aggressively territorial toward other males; do not keep multiple males in a small aquarium.'] },
+      { section: '8. Tankmates and compatibility', notes: ['Conditionally suitable tankmates: peaceful fish suited to cooler water and a large aquarium; avoid small prey-sized fish and bottom-space competitors.'] },
+      { section: '9. Breeding and reproduction', notes: ['Breeding behaviour: FishBase describes the female resting on one pectoral fin and fanning with the other as eggs enter the pelvic-fin basket for fertilisation. Exact incubation and fry schedule unresolved.'] },
+      { section: '11. Special considerations', notes: ['Temperature: this is a subtropical species; do not treat it as a standard warm-water tropical Corydoras.', 'Special warning: male territorial aggression can cause serious injury in confined spaces.'] }
+    ],
+    sources: [
+      { label: 'Seriously Fish — Scleromystax barbatus', url: 'https://www.seriouslyfish.com/species/scleromystax-barbatus/' },
+      { label: 'ScotCat — Scleromystax barbatus', url: 'https://www.scotcat.com/callichthyidae/s_barbatus.htm' },
+      { label: 'FishBase — Scleromystax barbatus', url: 'https://www.fishbase.org/summary/Scleromystax-barbatus' },
+      { label: 'Practical Fishkeeping — Cool-water Corydoras', url: 'https://www.practicalfishkeeping.co.uk/features/articles/2017/3/14/hang-out-with-the-cool-crowd' },
+      { label: 'Fauna Tropica — Scleromystax barbatus', url: 'https://www.faunatropica.eu/animals/fish/corydoradinae/scleromystax-barbatus/' }
+    ]
+  },
+  'corydoras-elisae': {
+    status: 'research-incomplete', reviewedOn: '2026-12-26',
+    identification: "Supplier label: 'C. elisae' / Corydoras ellisae. The accepted taxonomic treatment lists Corydoras ellisae Gosline, 1940 as a synonym of Corydoras aurofrenatus Eigenmann & Kennedy, 1903 (Tencatt et al., 2020). This does not prove that a fish sold under the misspelled label 'elisae' is correctly identified; keep the aquarium listing provisional until specimen identity is checked.",
+    adultSizeAndFootprint: 'If the supplier fish is confirmed as Corydoras aurofrenatus, ScotCat reports males around 5.0 cm and females around 5.5 cm. Do not apply those figures to an unverified specimen.',
+    originAndHabitat: 'Corydoras aurofrenatus is reported from the Río Paraguay-Paraná system in Paraguay, with records in Argentina and Bolivia. The supplier specimen locality is not known.',
+    waterAndStability: 'For confirmed C. aurofrenatus, ScotCat reports 22–26°C and pH 6.0–7.2. Do not assign these parameters to the supplier fish until identity is confirmed. GH, KH and TDS unresolved.',
+    dietAndHealth: 'No reliable species-specific diet or health profile can be safely assigned while the supplier identity remains unconfirmed. Use only cautious general Corydoradinae husbandry and do not present it as species-verified.',
+    breeding: 'No species-specific breeding guidance should be assigned until the supplier specimen is identified. C. ellisae synonymy does not establish the identity of the aquarium fish.',
+    communitySuitability: { verdict: 'Not assessed', reason: 'Supplier identity is unresolved. Do not provide stocking compatibility approval until the fish is confirmed as Corydoras aurofrenatus or another species.' },
+    unresolved: ['Confirm supplier specimen identity with diagnostic photographs/locality','Confirm accepted taxon before publishing full care parameters','Species-specific footprint, chemistry, diet, breeding and compatibility','Current South African import and possession requirements'],
+    appliedResearchNotes: [
+      { section: '1. Fish identification', notes: ["Supplier/common label: 'C. elisae' / Corydoras ellisae.", 'Taxonomic status: Corydoras ellisae Gosline, 1940 is treated as a synonym of Corydoras aurofrenatus by Tencatt et al. (2020) and Eschmeyer’s Catalog of Fishes.', 'Identification warning: synonymy does not confirm that an aquarium specimen sold as “C. elisae” is truly C. aurofrenatus; keep the record provisional pending specimen-level confirmation.'] },
+      { section: '2. Physical characteristics', notes: ['Adult size: only use the 5.0 cm male / 5.5 cm female values if the specimen is confirmed as Corydoras aurofrenatus.'] },
+      { section: '4. Water parameters', notes: ['Temperature and pH: ScotCat reports 22–26°C and pH 6.0–7.2 for confirmed C. aurofrenatus only; do not assign these values to the unverified supplier specimen.', 'GH, KH and TDS: unresolved until identity is confirmed.'] },
+      { section: '8. Tankmates and compatibility', notes: ['Community suitability: not assessed while the supplier identity remains unresolved.'] },
+      { section: '11. Special considerations', notes: ['Do not treat the misspelling “C. elisae” as proof of taxonomic identity; verify the actual fish before publishing a species profile.'] }
+    ],
+    sources: [
+      { label: 'Eschmeyer’s Catalog of Fishes — Corydoras ellisae synonymy', url: 'https://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatget.asp?spid=4845' },
+      { label: 'FishBase — Corydoras ellisae synonym record', url: 'https://www.fishbase.org/Nomenclature/SynonymSummary.php?GSID=4845&GenusName=Corydoras&ID=112117&SpecCode=48825&SpeciesName=ellisae&SynonymsRef=123578' },
+      { label: 'Seriously Fish — Corydoras aurofrenatus', url: 'https://www.seriouslyfish.com/species/corydoras-aurofrenatus' },
+      { label: 'ScotCat — Corydoras aurofrenatus', url: 'https://www.scotcat.com/callichthyidae/c_aurofrenatus.htm' }
+    ]
+  },
   'hoplisoma-trilineatum': {
     status: 'researched-draft', reviewedOn: '2026-12-26',
     identification: 'Three-lined Cory — Hoplisoma trilineatum (Cope, 1872), formerly Corydoras trilineatus/trilineatus. Native to the central and Peruvian Amazon region; species identity is often confused with H. julii in aquarium trade.',
