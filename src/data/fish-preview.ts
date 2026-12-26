@@ -212,7 +212,7 @@ export const FISH_PREVIEW_RECORDS: FishPreviewRecord[] = [
   {
     id: 'osteogaster-aenea',
     waterTypes: ['Freshwater'], commonName: 'Bronze Cory', scientificName: 'Osteogaster aenea',
-    formerNames: ['Corydoras aeneus', 'Albino Bronze Cory (colour morph)'],
+    formerNames: ['Corydoras aeneus', 'Green Cory', 'Green Corydoras', 'Albino Bronze Cory (colour morph)'],
     group: 'Catfish', subcategory: 'Corydoras & Aspidoras', diet: 'Omnivore; sinking foods formulated for bottom-feeding catfish plus suitable frozen/live foods',
     temperament: 'Peaceful bottom-dweller',
     socialNeeds: 'Social species; keep a group. Provide suitable substrate and access to food at the bottom.',
