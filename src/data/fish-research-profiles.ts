@@ -1,0 +1,358 @@
+export type FishResearchProfile = {
+  id: string;
+  status: 'researched-draft' | 'research-incomplete';
+  reviewedOn: string;
+  identification: string;
+  adultSizeAndFootprint: string;
+  originAndHabitat: string;
+  waterAndStability: string;
+  flowOxygenSubstrate: string;
+  socialBehaviour: string;
+  dietAndHealth: string;
+  lifespanGrowthSourcing: string;
+  breeding: string;
+  communitySuitability: { verdict: 'Yes' | 'Conditional' | 'No'; reason: string };
+  southAfricaLegal: string;
+  unresolved: string[];
+  sources: { label: string; url: string }[];
+};
+
+const pending = 'Not established in the sources reviewed for this batch; do not infer.';
+const legalPending = 'South African import, possession, collection and invasive-species requirements have not yet been checked against current official schedules for this species.';
+
+export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
+  'nimbochromis-venustus': {
+    id: 'nimbochromis-venustus', status: 'researched-draft', reviewedOn: '2026-12-26',
+    identification: 'Giraffe cichlid / Venustus, Nimbochromis venustus (Boulenger, 1908), a large predatory haplochromine cichlid. The common name refers to the giraffe-like dark blotches. It is an ambush predator, not a general-purpose Malawi community fish.',
+    adultSizeAndFootprint: 'Seriously Fish records 250 mm standard length and a minimum base of 120 × 45 cm (about 205 L at its example height). This is a minimum reference, not a complete stocking allowance; adult mass was not found.',
+    originAndHabitat: 'Endemic to Lake Malawi. Recorded in relatively shallow shoreline water (15 m or less), across rocky areas and soft mud/sand substrates.',
+    waterAndStability: 'Aquarium reference: 24–28°C, pH 7.6–8.8, GH 10–25 dGH. Keep temperature and alkaline mineral conditions stable; a species-specific KH/TDS target was not established.',
+    flowOxygenSubstrate: 'Use open swimming space, rock piles/caves and preferably sand or other soft substrate. Maintain strong biological filtration and good oxygenation appropriate to a large, meaty-food predator; exact flow rate is not specified by the source.',
+    socialBehaviour: 'Naturally described as a loner. Males may be aggressive to one another. Keep singly, or use one male with several females only in a suitably large dedicated breeding set-up. It may lie against the substrate while ambushing prey.',
+    dietAndHealth: 'Piscivore in nature. In aquaria it accepts dead meaty foods such as prawns and fish flesh; live feeder fish are not necessary. Avoid mammalian meat. Monitor bioload and water quality closely; species-specific medication sensitivity and disease incidence remain unverified.',
+    lifespanGrowthSourcing: 'Adult size is documented; growth rate, lifespan and captive-bred/wild-caught proportions were not established in the source reviewed.',
+    breeding: 'Maternal mouthbrooder. A breeding group reference is one male with 3–6 females in a dedicated aquarium of at least 120 cm length. Male displays and selects a flat rock or substrate depression; female collects fertilised eggs. Incubation duration, maturity age and fry first-food protocol still need a separate source check.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Only with robust, similarly large Lake Malawi fish that cannot be swallowed and that tolerate the same alkaline water. Smaller mbuna, small community fish and juveniles are prey risks; not suitable for a typical mixed community.' },
+    southAfricaLegal: legalPending,
+    unresolved: ['Adult mass and lifespan', 'KH/TDS tolerance and swing sensitivity', 'Specific flow/oxygen target', 'Disease and medication sensitivities', 'Maturity age, incubation duration and fry first foods', 'Current South African legal/import status'],
+    sources: [{label:'Seriously Fish — Nimbochromis venustus',url:'https://www.seriouslyfish.com/species/nimbochromis-venustus'}]
+  },
+  'toxotes-jaculatrix': {
+    id: 'toxotes-jaculatrix', status: 'research-incomplete', reviewedOn: '2026-12-26',
+    identification: 'Banded archerfish, Toxotes jaculatrix (Pallas, 1767). Confirm identity carefully against other Toxotes species; trade names and juvenile markings can cause confusion.',
+    adultSizeAndFootprint: 'FishBase records a maximum of 30 cm total length and a common length around 20 cm. A defensible minimum aquarium footprint has not yet been verified; do not use a small generic community-tank estimate.',
+    originAndHabitat: 'Indo-West Pacific, from India eastwards through Southeast Asia and Oceania to northern Australia. Recorded in freshwater and brackish environments; estuarine and mangrove-edge habitat is important.',
+    waterAndStability: 'FishBase lists tropical conditions around 25–30°C and freshwater/brackish ecology. A reliable species-specific pH, GH, KH, TDS and salinity range has not yet been confirmed. Do not assume it can be moved abruptly between salinities.',
+    flowOxygenSubstrate: 'Surface-oriented fish associated with banks and overhanging vegetation. Aquarium design must provide unobstructed surface access, secure cover and room for feeding behaviour; exact current, substrate and oxygen targets need further research.',
+    socialBehaviour: 'Archerfish are visual surface feeders and use water jets to knock prey from vegetation. Group structure, minimum group size and conspecific aggression for this species require further verification.',
+    dietAndHealth: 'Known archerfish feeding ecology is strongly insectivorous at the surface. Species-specific aquarium diet breadth, vitamin needs, lifespan and medication sensitivity remain to be verified.',
+    lifespanGrowthSourcing: 'Maximum length is recorded by FishBase; growth curve, lifespan and trade sourcing/captive-bred proportion are not yet verified.',
+    breeding: 'Captive breeding details, maturity, courtship, egg type, salinity requirements through early life and larval foods are not yet verified for this profile.',
+    communitySuitability: { verdict: 'Conditional', reason: 'A specialist, surface-feeding fish with substantial adult size and possible salinity needs. Community choices must be assessed for adult size, water regime and competition at the surface; a generic community verdict would be unsafe.' },
+    southAfricaLegal: legalPending,
+    unresolved: ['Minimum tank footprint and height', 'Full salinity and chemistry range', 'Social group requirements', 'Complete diet and lifespan', 'Captive breeding and larval requirements', 'Current South African legal/import status'],
+    sources: [{label:'FishBase — Toxotes jaculatrix',url:'https://www.fishbase.se/summary/8229'}]
+  },
+  'toxotes-microlepis': {
+    id: 'toxotes-microlepis', status: 'research-incomplete', reviewedOn: '2026-12-26',
+    identification: 'Smallscale archerfish, Toxotes microlepis Günther, 1860. Distinguish from T. jaculatrix and T. chatareus using reliable identification references rather than trade labels alone.',
+    adultSizeAndFootprint: 'FishBase records 15 cm standard length. A verified minimum aquarium footprint and adult mass were not found in the sources reviewed.',
+    originAndHabitat: 'Mekong and Chao Phraya basins, Malay Peninsula, Sumatra and Borneo. Occurs in large rivers, along flowing and still shorelines with overhanging vegetation; more frequently found upstream from estuaries than some congeners.',
+    waterAndStability: 'FishBase lists freshwater and brackish ecology. A species-specific temperature, pH, hardness, KH/TDS and salinity range still needs verification; do not infer exact salinity tolerance from habitat labels.',
+    flowOxygenSubstrate: 'Shoreline habitat with overhanging vegetation and access to surface prey. Flow, substrate and dissolved-oxygen targets need a species-specific source check.',
+    socialBehaviour: 'Surface-oriented archerfish. Group size, social hierarchy and compatibility with other archerfish species are not established in the sources reviewed.',
+    dietAndHealth: 'FishBase records terrestrial insects, zooplankton, crustaceans and aquatic insect larvae. Aquarium feeding plan, lifespan, disease profile and medication sensitivity need further research.',
+    lifespanGrowthSourcing: 'Maximum standard length and range are recorded; lifespan, growth rate and captive-bred/wild-caught trade proportions remain unknown.',
+    breeding: 'Breeding mode, salinity at spawning and larval development, maturity and first foods remain unverified.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Requires a specialist assessment of surface feeding, adult size, water regime and social needs. Do not assume compatibility with small fish or with other archerfish species.' },
+    southAfricaLegal: legalPending,
+    unresolved: ['Minimum tank footprint', 'Temperature and full chemistry range', 'Group size and interspecific behaviour', 'Aquarium feeding and lifespan', 'Breeding and larval salinity', 'Current South African legal/import status'],
+    sources: [{label:'FishBase — Toxotes microlepis',url:'https://www.fishbase.se/Fieldguide/FieldGuideSummary.php?c_code=418&genusname=Toxotes&speciesname=microlepis'}]
+  },
+  'toxotes-chatareus': {
+    id: 'toxotes-chatareus', status: 'research-incomplete', reviewedOn: '2026-12-26',
+    identification: 'Spotted / seven-spot archerfish, Toxotes chatareus (Hamilton, 1822). The Australian Museum uses “sevenspot archerfish”; verify spots and meristics where trade identification is uncertain.',
+    adultSizeAndFootprint: 'Sources differ in how maximum length is expressed: FishBase reports up to 40 cm standard length, while the Australian Museum describes a specimen at 24 cm and gives a species maximum around 40 cm total length. Treat the 40 cm figure as an upper reference and resolve the measurement discrepancy before setting a tank minimum. Adult mass has not been verified.',
+    originAndHabitat: 'South and Southeast Asia to New Guinea and northern Australia. Mainly recorded in brackish mangrove estuaries but also enters freshwater rivers, streams, lakes and billabongs; often near shaded banks with overhanging vegetation.',
+    waterAndStability: 'FishBase lists freshwater/brackish ecology and tropical conditions around 25–30°C. It reports breeding in both fresh and brackish water, but that does not prove all life stages thrive at all salinities. Full pH/GH/KH/TDS and salinity ranges remain unverified.',
+    flowOxygenSubstrate: 'Use a large, secure, surface-accessible aquarium with overhanging structure and open feeding space. Flow and substrate targets are not yet established.',
+    socialBehaviour: 'A surface-feeding archerfish that shoots water at insects above the surface. Adult predation risk to smaller tankmates must be considered. Group size and conspecific social behaviour need more evidence.',
+    dietAndHealth: 'FishBase records surface feeding on insects and floating material, with crustaceans and small fish also consumed. The Australian Museum describes swimming and floating insects as primary prey. Aquarium diet breadth, lifespan and medication sensitivities remain unverified.',
+    lifespanGrowthSourcing: 'Maximum size is large for an aquarium fish; lifespan, growth and sourcing status need additional research.',
+    breeding: 'FishBase reports breeding in fresh and brackish water during the wet season; females release buoyant eggs and reported fecundity is 20,000–150,000. Maturity, incubation and larval first foods still need verification.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Specialist large fish; small fish and crustaceans may be prey. Any tankmates must tolerate the same water regime and be too large to be swallowed. Confirm salinity through the animal’s life stage.' },
+    southAfricaLegal: legalPending,
+    unresolved: ['Tank footprint and vertical clearance', 'Full chemistry/salinity tolerances', 'Group behaviour', 'Lifespan and disease sensitivities', 'Larval rearing and maturity details', 'Current South African legal/import status'],
+    sources: [
+      {label:'Australian Museum — Seven-spot Archerfish',url:'https://australian.museum/learn/animals/fishes/sevenspot-archerfish-toxotes-chatareus/'},
+      {label:'FishBase — Toxotes chatareus',url:'https://www.fishbase.se/summary/Toxotes-chatareus.html'}
+    ]
+  },
+  'enteromius-fasciolatus': {
+    id: 'enteromius-fasciolatus', status: 'research-incomplete', reviewedOn: '2026-12-26',
+    identification: 'African banded barb / Red barb / Rooi-ghieliemientjie, Enteromius fasciolatus (Günther, 1868). Formerly placed in Barbus. FishBase also records the name Linyonga.',
+    adultSizeAndFootprint: 'FishBase records 6 cm standard length. A species-specific minimum aquarium footprint and adult mass have not yet been verified.',
+    originAndHabitat: 'Southern and central African inland waters, including Cunene, Okavango, upper and middle Zambezi (including Kafue), upper Kasai and upper Congo/Luapula systems. Associated with well-oxygenated but vegetated waters, floodplain channels and permanent lagoons.',
+    waterAndStability: 'FishBase lists freshwater, pH around 6 and hardness 5–12 dH. Temperature, KH, TDS and tolerance of rapid chemistry changes need additional confirmation.',
+    flowOxygenSubstrate: 'Well-oxygenated vegetated water is reported. Provide cover and oxygenation; exact current and substrate preferences require more species-specific evidence.',
+    socialBehaviour: 'Reported as shy and most active in early morning and late afternoon, emerging in subdued light. Group size and hierarchy are not established in the sources reviewed.',
+    dietAndHealth: 'Omnivorous: small worms, crustaceans, insects and plant matter; often feeds from plant surfaces. Aquarium diet should reflect this mixed feeding guild. Lifespan, growth rate and medication sensitivities are not verified.',
+    lifespanGrowthSourcing: 'Adult standard length is documented. Wild range is broad in southern/central Africa; trade sourcing and captive-bred status need further checking.',
+    breeding: 'FishBase reports seasonal movement during rains. Detailed spawning mode, maturity, egg development, parental care and fry foods remain unverified.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Potentially suitable with peaceful, similarly sized freshwater fish where oxygenation, cover and water conditions match. Its shy nature and activity pattern make boisterous competitors a concern; group requirement needs confirmation.' },
+    southAfricaLegal: 'A southern African native species. Current collection, possession, transport and sale rules must be checked for the relevant province and catchment; do not collect from the wild without confirming permits and conservation rules.',
+    unresolved: ['Minimum tank footprint and group size', 'Temperature, KH/TDS and swing tolerance', 'Detailed substrate/flow preferences', 'Lifespan and health sensitivities', 'Breeding and fry-rearing details', 'Provincial collection and possession rules'],
+    sources: [{label:'FishBase — Enteromius fasciolatus',url:'https://www.fishbase.se/FieldGuide/FieldGuideSummary.php?c_code=516&genusname=Enteromius&speciesname=fasciolatus'}]
+  },
+  'dawkinsia-assimilis': {
+    id: 'dawkinsia-assimilis', status: 'research-incomplete', reviewedOn: '2026-12-26',
+    identification: 'Dawkinsia assimilis (Jerdon, 1849), often called Mascara barb. It belongs to the South Asian Dawkinsia complex; distinguish from D. filamentosa by mouth position, barbel proportions and other diagnostic characters, not colour alone.',
+    adultSizeAndFootprint: 'FishBase records 11.15 cm standard length. No verified minimum aquarium footprint or adult mass was found in the reviewed source.',
+    originAndHabitat: 'Endemic to India. FishBase records a variety of habitats, from slow-flowing bank areas with muddy substrate to clear rocky reaches and relatively fast-flowing water.',
+    waterAndStability: 'Freshwater is recorded. Species-specific aquarium temperature, pH, GH/KH/TDS and swing tolerance require confirmation; do not copy D. filamentosa values automatically.',
+    flowOxygenSubstrate: 'Habitat records range from slow muddy margins to clear, faster rocky reaches, indicating population/habitat variation. A precise aquarium flow and substrate prescription needs a specialist profile.',
+    socialBehaviour: 'A schooling barb; related Dawkinsia husbandry suggests group living, but the minimum group size and adult aggression for D. assimilis need source confirmation.',
+    dietAndHealth: 'A likely omnivorous forager, but the complete species-specific diet and disease/medication sensitivities need further research.',
+    lifespanGrowthSourcing: 'FishBase records 11.15 cm SL. IUCN status in the FishBase record is Endangered (assessed 25 June 2020); confirm the current Red List assessment before publication. Trade origin and captive-bred availability are unverified.',
+    breeding: 'Seriously Fish describes egg-scattering, free spawning without parental care for this species; controlled spawning uses a separate mature-water tank and egg-protection substrate. Maturity, exact fecundity and fry foods need more evidence.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Potentially appropriate only in a large enough, peaceful riverine community with compatible flow and water chemistry. Its adult size and conservation status require careful sourcing; species-specific tankmate evidence remains incomplete.' },
+    southAfricaLegal: legalPending,
+    unresolved: ['Minimum footprint and group size', 'Full chemistry and flow ranges', 'Species-specific diet and lifespan', 'Current IUCN assessment and conservation threats', 'Breeding maturity, fecundity and fry foods', 'South African import status'],
+    sources: [
+      {label:'FishBase — Dawkinsia assimilis',url:'https://www.fishbase.net.br/FieldGuide/FieldGuideSummary.php?GenusName=Dawkinsia&SpeciesName=assimilis&pda=1&sps='},
+      {label:'Seriously Fish — Dawkinsia assimilis',url:'https://www.seriouslyfish.com/species/dawkinsia-assimilis'}
+    ]
+  },
+  'amatolacypris-trevelyani': {
+    id: 'amatolacypris-trevelyani', status: 'research-incomplete', reviewedOn: '2026-12-26',
+    identification: 'Border barb / Grens-ghieliemientjie, Amatolacypris trevelyani (Günther, 1877). Formerly placed in Barbus and later Pseudobarbus; the current genus Amatolacypris was erected in 2018. Keiskamma populations have reported genetic divergence and should not automatically be treated as identical to the Buffalo River type population.',
+    adultSizeAndFootprint: 'Faunafri records 95 mm total length. A minimum aquarium footprint and adult mass have not been established from the sources reviewed.',
+    originAndHabitat: 'South African endemic, known from the Buffalo and Keiskamma river systems in the Eastern Cape. Occurs in clear-water pools and riffles with rocky habitat and woody riparian vegetation; abundance is lower where riparian cover is poor.',
+    waterAndStability: 'Freshwater river species. Aquarium temperature, pH, GH, KH, TDS and tolerance of captive conditions have not been established; do not invent a care range from other barbs.',
+    flowOxygenSubstrate: 'Natural habitat includes clear flowing streams, pools and riffles over rocky habitat. High oxygen and clean, stable water are prudent habitat-derived considerations, but aquarium flow targets and substrate dimensions need verification.',
+    socialBehaviour: 'Wild social structure, activity cycle and aquarium group size are not established in the sources reviewed.',
+    dietAndHealth: 'Feeds on aquatic and terrestrial insects, especially mayfly nymphs, as well as seeds and algae. Captive diet, lifespan, growth, disease and medication sensitivities need more research.',
+    lifespanGrowthSourcing: 'A South African native fish with a restricted river-system range. Do not recommend wild collection or trade sourcing without verifying conservation status, permits and provenance.',
+    breeding: 'Breeds in spring and early summer. Detailed spawning substrate, maturity, egg development, parental care and fry feeding are not yet verified.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Not yet suitable for generic community advice. A riverine, oxygen-demanding native species with limited range; aquarium husbandry and legal sourcing must be established first.' },
+    southAfricaLegal: 'South African native species. Check current provincial and national freshwater-fish collection, possession, transport and trade requirements before acquisition; verify current conservation listing and local catchment provenance. No wild-capture advice should be given.',
+    unresolved: ['Current SANBI/IUCN conservation category', 'Captive husbandry trials and tank footprint', 'Water chemistry and temperature', 'Social group and activity cycle', 'Detailed breeding and fry care', 'Provincial legal/permit requirements'],
+    sources: [{label:'Faunafri — Amatolacypris trevelyani',url:'https://faunafri.africamuseum.be/cloffa/table/taxon2/view?idtaxon%3Aint=13855'},{label:'SANBI Red List — Amatolacypris trevelyani',url:'https://speciesstatus.sanbi.org/taxa/detail/050/'}]
+  },
+  'puntius-titteya': {
+    id: 'puntius-titteya', status: 'researched-draft', reviewedOn: '2026-12-26',
+    identification: 'Cherry barb, Puntius titteya (Deraniyagala, 1929); older combinations include Barbus titteya and Capoeta titteya. Commercial strains include selectively bred red and albino forms.',
+    adultSizeAndFootprint: 'Seriously Fish records 50 mm standard length and a minimum base of 60 × 30 cm. Adult mass and lifespan are not established in the cited profile.',
+    originAndHabitat: 'Endemic to the Kelani and Nilwala river basins in Sri Lanka’s southwestern wet zone. The species is commonly captive-farmed for the aquarium trade.',
+    waterAndStability: 'Aquarium reference: 20–27°C, pH 6.0–8.0, GH 2–20 dGH. KH/TDS limits and tolerance of abrupt shifts are not specified; stable, clean water remains important.',
+    flowOxygenSubstrate: 'Use a planted aquarium with cover and open swimming areas; provide gentle-to-moderate circulation and reliable filtration. Exact wild substrate and flow profile should be added from a habitat source in the next review.',
+    socialBehaviour: 'Peaceful shoaling fish; keep at least 6–10. Males are slimmer and more colourful; adequate conspecific numbers reduce skittishness and improve display behaviour.',
+    dietAndHealth: 'Small omnivore. Offer quality small pellets/flakes with regular small live/frozen foods such as Daphnia, Artemia and insect larvae. Species-specific lifespan, growth and medication sensitivity still need verification.',
+    lifespanGrowthSourcing: 'Mostly commercially farmed according to Seriously Fish, including ornamental strains. Ask for captive-bred provenance; do not assume a colour strain is wild-type. Growth and lifespan remain unresolved.',
+    breeding: 'Egg-scattering free spawner with no parental care. Condition adults, use a separate mature-water spawning tank with fine-leaved plants/mops or mesh/marbles to protect eggs, dim lighting and gentle aeration. Exact incubation and first-food details still need a source.',
+    communitySuitability: { verdict: 'Yes', reason: 'Generally peaceful and suitable for a carefully selected community of similarly sized, non-predatory fish. Maintain a proper group and avoid large predators or highly boisterous tankmates.' },
+    southAfricaLegal: legalPending,
+    unresolved: ['Lifespan and growth curve', 'KH/TDS and rapid-swing tolerance', 'Specific natural substrate/current evidence', 'Disease and medication sensitivities', 'Egg incubation and fry first foods', 'South African import status'],
+    sources: [{label:'Seriously Fish — Cherry barb',url:'https://www.seriouslyfish.com/species/puntius-titteya'}]
+  },
+  'desmopuntius-endecanalis': {
+    id: 'desmopuntius-endecanalis', status: 'researched-draft', reviewedOn: '2026-12-26',
+    identification: 'Desmopuntius endecanalis (Roberts, 1989); older combinations include Systomus endecanalis and Puntius endecanalis. The genus placement has historically been treated tentatively in some taxonomic sources.',
+    adultSizeAndFootprint: 'Seriously Fish records 50 mm standard length and a minimum base of 75 × 30 cm. Adult mass is not recorded.',
+    originAndHabitat: 'Apparently endemic to the Kapuas River basin in West Kalimantan, Borneo, including the Danau Sentarum lake system. Exact habitat is unconfirmed; related species often occupy peat-swamp and blackwater streams with leaf litter and submerged vegetation.',
+    waterAndStability: 'Aquarium reference: 19–26°C, pH 4.0–7.0, GH 1–8 dGH. These are husbandry recommendations, not proof that every wild locality has identical chemistry. KH/TDS and swing sensitivity are unreported.',
+    flowOxygenSubstrate: 'A planted forest-stream style aquarium with soft substrate, dim light, roots, branches and leaf litter is recommended. Strong filtration is not required for its naturally sluggish-water context, but oxygenation and biological stability must be maintained.',
+    socialBehaviour: 'Shoaling species; keep at least 8–10. Avoid vigorous or boisterous tankmates that may outcompete it. Sexual dimorphism is not confirmed; females are suspected to be fuller-bodied.',
+    dietAndHealth: 'Probably a micropredator on small insects, worms, crustaceans and zooplankton. Feed appropriately sized live/frozen foods with quality small prepared foods; prepared food should not be the sole diet. Lifespan and medication sensitivity remain unknown.',
+    lifespanGrowthSourcing: 'Maximum standard length recorded; lifespan, growth curve and captive-bred/wild-caught trade proportions need confirmation.',
+    breeding: 'Breeding is unrecorded in the species account. Do not assume the reproductive details of congeners; maturity, spawning mode, egg care and fry foods remain unknown.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Potentially suitable for a peaceful Southeast Asian community with similarly sized fish and low competition at feeding time, but the exact habitat and reproductive biology remain incompletely documented.' },
+    southAfricaLegal: legalPending,
+    unresolved: ['Confirmed habitat and taxonomic notes', 'Lifespan/growth', 'KH/TDS and stability tolerances', 'Breeding biology and fry care', 'Disease/medication sensitivity', 'South African import status'],
+    sources: [{label:'Seriously Fish — Desmopuntius endecanalis',url:'https://www.seriouslyfish.com/species/desmopuntius-endecanalis'},{label:'Eschmeyer’s Catalog of Fishes',url:'https://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatget.asp?spid=60159'}]
+  },
+  'eirmotus-octozona': {
+    id: 'eirmotus-octozona', status: 'research-incomplete', reviewedOn: '2026-12-26',
+    identification: 'Eirmotus octozona, commonly sold as the false eight-banded barb. It can be confused in trade with E. insignis; confirm the eight-bar pattern and species identity.',
+    adultSizeAndFootprint: 'Seriously Fish records 36 mm standard length and a minimum base of 60 × 30 cm. Adult mass is not recorded.',
+    originAndHabitat: 'Origin is uncertain. Type-series aquarium fish were said to originate from Bueng Boraphet, Thailand, but subsequent sampling did not confirm the species there. Malaysian peat-swamp origin has been suggested; Bornean records may be E. insignis.',
+    waterAndStability: 'Species-specific aquarium temperature, pH, GH, KH and TDS values need further source verification. Do not transfer water parameters from congeners whose habitats differ.',
+    flowOxygenSubstrate: 'Related Eirmotus species inhabit shaded slow forest streams, swamps and peat forests with dense marginal vegetation, leaf litter or mud. This is contextual genus-level habitat information, not confirmed E. octozona habitat.',
+    socialBehaviour: 'Shy shoaling fish; Seriously Fish recommends at least 8–10. It can be intimidated and outcompeted by larger or more boisterous fish.',
+    dietAndHealth: 'Species-specific diet details and health/medication sensitivity remain insufficiently documented. Small live foods and appropriately sized prepared foods should be assessed after confirming feeding ecology.',
+    lifespanGrowthSourcing: 'Adult length recorded; population origin, lifespan, growth and trade provenance remain uncertain. Ask suppliers for collection locality and exact identification.',
+    breeding: 'Detailed species-specific breeding information has not yet been verified.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Only with very small, peaceful fish that will not intimidate or outcompete it. Not suitable for boisterous community tanks; its uncertain identity and origin require care.' },
+    southAfricaLegal: legalPending,
+    unresolved: ['Exact origin and current wild distribution', 'Water chemistry and temperature', 'Detailed diet and lifespan', 'Breeding biology', 'Trade identity and provenance', 'South African import status'],
+    sources: [{label:'Seriously Fish — Eirmotus octozona',url:'https://www.seriouslyfish.com/species/eirmotus-octozona'}]
+  },
+  'dawkinsia-filamentosa': {
+    id: 'dawkinsia-filamentosa', status: 'researched-draft', reviewedOn: '2026-12-26',
+    identification: 'Filament barb, Dawkinsia filamentosa (Valenciennes, 1844); formerly Leuciscus filamentosus and Puntius filamentosus. Adult male fin filaments vary by population and may be seasonal.',
+    adultSizeAndFootprint: 'Seriously Fish records up to 120 mm standard length and recommends a base of at least 120 × 45 cm. FishBase reports a larger maximum total length (18 cm); retain the measurement distinction and do not confuse SL with TL. Adult mass is not verified.',
+    originAndHabitat: 'Endemic to the Western Ghats of southern India, including Kerala, Tamil Nadu and Karnataka. Occurs in riverine habitats; a flowing-stream set-up is recommended.',
+    waterAndStability: 'Aquarium reference: 20–25°C, pH 6.0–7.0, GH 2–15 dGH. KH/TDS and tolerance of rapid swings are not specified.',
+    flowOxygenSubstrate: 'Use a river-style aquarium with water-worn rocks, sand and fine gravel, moderate current and high dissolved oxygen. It is intolerant of accumulated organic pollutants; maintain very clean water and regular water changes.',
+    socialBehaviour: 'Schooling species; ideally 8–10. Active and sizeable; choose tankmates robust enough not to be intimidated. Males develop stronger colour and breeding tubercles.',
+    dietAndHealth: 'Foraging omnivore taking worms, insects, crustaceans, plant material and organic debris. Provide varied live/frozen foods with quality prepared foods. Pristine water is important; specific medication sensitivities and lifespan are not established.',
+    lifespanGrowthSourcing: 'Maximum size varies by source and measurement (12 cm SL in Seriously Fish; FishBase records 18 cm TL). Verify the specimen’s locality and adult form; trade sourcing and captive-bred availability need further checking.',
+    breeding: 'Egg-scattering free spawner with no parental care. A separate spawning tank with egg-protective mesh/marbles or fine-leaved plants is recommended; exact maturity, incubation and fry first foods need confirmation.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Suitable only for a large, clean, well-oxygenated riverine community with similarly active fish. Too large and active for small or timid community species.' },
+    southAfricaLegal: legalPending,
+    unresolved: ['Resolve maximum size differences (SL/TL)', 'Adult mass and lifespan', 'KH/TDS and swing tolerance', 'Detailed breeding timing, incubation and fry diet', 'Health/medication sensitivities', 'South African import status'],
+    sources: [{label:'Seriously Fish — Dawkinsia filamentosa',url:'https://www.seriouslyfish.com/species/dawkinsia-filamentosa'},{label:'FishBase — Dawkinsia filamentosa',url:'https://www.fishbase.org/FieldGuide/FieldGuideSummary.php?GenusName=Dawkinsia&SpeciesName=filamentosa&print=&sps='}]
+  },
+  'desmopuntius-pentazona': {
+    id: 'desmopuntius-pentazona', status: 'researched-draft', reviewedOn: '2026-12-26',
+    identification: 'Five-banded barb, Desmopuntius pentazona. Do not confuse it with D. hexazona or other similarly barred Desmopuntius species.',
+    adultSizeAndFootprint: 'Seriously Fish records 55 mm standard length and a minimum base of 80 × 30 cm. Adult mass is not recorded.',
+    originAndHabitat: 'Most often associated with peat swamps and blackwater streams, still waters with submerged grasses, aquatic plants and dense riparian vegetation.',
+    waterAndStability: 'Aquarium reference: 21–26°C, pH 4.0–7.0, GH 1–5 dGH. Very low mineral content and acidic conditions are part of the natural habitat context; KH/TDS limits and swing tolerance need direct confirmation.',
+    flowOxygenSubstrate: 'Use a heavily planted or forest-stream aquarium with soft substrate, dim lighting, roots, branches and leaf litter. Strong flow is unnecessary; maintain stable oxygenation without creating a torrent.',
+    socialBehaviour: 'Shoaling fish; maintain a group of at least 8–10. Avoid boisterous fish that may intimidate it or outcompete it for food.',
+    dietAndHealth: 'Small omnivore/micropredator; feed small live/frozen invertebrates and suitable prepared foods. Lifespan, growth and medication sensitivity are not established in the reviewed sources.',
+    lifespanGrowthSourcing: 'Adult standard length documented. Wild-caught/captive-bred trade proportions and lifespan need further research; ask for provenance if locality forms are relevant.',
+    breeding: 'Like related small cyprinids, it is expected to be an egg-scattering free spawner, but species-specific breeding evidence and parental care need confirmation before publication as a definitive statement.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Appropriate only with peaceful, small, slow-to-moderate tankmates that tolerate soft acidic water. Avoid large, boisterous or highly competitive fish.' },
+    southAfricaLegal: legalPending,
+    unresolved: ['Lifespan and growth', 'KH/TDS and chemistry swing sensitivity', 'Species-specific diet details', 'Confirm breeding mode, incubation and fry foods', 'Health/medication sensitivity', 'South African import status'],
+    sources: [{label:'Seriously Fish — Desmopuntius pentazona',url:'https://www.seriouslyfish.com/species/desmopuntius-pentazona'}]
+  },
+  'haludaria-fasciata': {
+    id: 'haludaria-fasciata', status: 'researched-draft', reviewedOn: '2026-12-26',
+    identification: 'Melon barb, Haludaria fasciata (Jerdon, 1849); historical trade labels include Puntius fasciatus and “ember”, “banded” or “black spot” barb. Colour and bar patterns vary among Western Ghats populations; avoid mixing locality forms where identity is important.',
+    adultSizeAndFootprint: 'Seriously Fish records 70 mm standard length and a minimum base of 90 × 30 cm. Adult mass is not recorded.',
+    originAndHabitat: 'Endemic to the Western Ghats of southern India, across Goa, Karnataka, Kerala and Tamil Nadu. Recorded in hill streams, major rivers, canals, ponds, lakes and ditches.',
+    waterAndStability: 'Aquarium reference: 22–26°C, pH 6.0–7.5, GH 2–10 dGH. KH/TDS and rapid-swing tolerance are not specified.',
+    flowOxygenSubstrate: 'A slow-flowing stream style with sand/gravel, smooth water-worn rocks, roots, branches, plants and leaf litter. Gentle filtration with some water movement is recommended.',
+    socialBehaviour: 'Peaceful but a vigorous feeder that may outcompete timid or slow fish. Keep a mixed-sex group of at least 8–10; males display and compete for female attention.',
+    dietAndHealth: 'Foraging omnivore taking diatoms, algae, detritus, small insects, worms, crustaceans and zooplankton. Feed a varied diet with live/frozen foods and quality prepared foods containing plant/algal matter. Lifespan and medication sensitivities need further research.',
+    lifespanGrowthSourcing: 'Adult size and geographic range documented; lifespan, growth and captive-bred/wild-caught proportion not yet verified. Confirm source locality because the trade may mix colour forms.',
+    breeding: 'Detailed species-specific breeding schedule, egg incubation, parental care and fry first foods require further research.',
+    communitySuitability: { verdict: 'Yes', reason: 'Generally peaceful for a barb and can suit a well-researched community of similarly sized fish, provided slower feeders are not outcompeted and group size is adequate.' },
+    southAfricaLegal: legalPending,
+    unresolved: ['Lifespan and growth', 'KH/TDS and swing tolerance', 'Breeding and fry-rearing details', 'Disease/medication sensitivities', 'Locality form identity and trade sourcing', 'South African import status'],
+    sources: [{label:'Seriously Fish — Haludaria fasciata',url:'https://www.seriouslyfish.com/species/haludaria-fasciata'}]
+  },
+  'enteromius-unitaeniatus': {
+    id: 'enteromius-unitaeniatus', status: 'research-incomplete', reviewedOn: '2026-12-26',
+    identification: 'Slender barb, Enteromius unitaeniatus, formerly placed in Barbus. SANBI notes that southern African populations differ morphologically from some Congo-basin material and that a taxonomic review is needed.',
+    adultSizeAndFootprint: 'A reliable adult size and minimum aquarium footprint were not confirmed in the SANBI species account reviewed; do not publish an unverified size estimate.',
+    originAndHabitat: 'Southern African populations include isolated localities in the Phongolo system and neighbouring Mozambique/Eswatini/South Africa. SANBI describes medium-to-strong flow over sandy bottoms in main river channels and sandy back-eddies near rapids; also present in open dams and lakes.',
+    waterAndStability: 'Freshwater. Species-specific aquarium temperature, pH, GH, KH and TDS ranges were not available in the reviewed SANBI account.',
+    flowOxygenSubstrate: 'Natural habitat suggests a riverine aquarium with sandy substrate, strong oxygenation and moderate-to-strong current, but the exact aquarium flow requirement needs direct husbandry evidence.',
+    socialBehaviour: 'Schooling/group size, hierarchy and activity cycle not established in the reviewed source.',
+    dietAndHealth: 'SANBI records aquatic invertebrates and grass seeds. Aquarium feeding regime, lifespan, disease and medication sensitivity require further research.',
+    lifespanGrowthSourcing: 'SANBI notes geographically isolated populations and taxonomic uncertainty. Provenance and identification should be checked carefully; captive-bred availability and lifespan are not established.',
+    breeding: 'SANBI reports breeding after summer rains. Spawning mode, maturity, eggs/young, parental care and fry diet remain unverified.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Only consider after adult size, group needs and aquarium water/flow requirements are verified. It is a river-channel species and should not be assumed suitable for a quiet-water community.' },
+    southAfricaLegal: 'South African native-range species. Verify provincial collection, possession, transport and trade rules, and ensure exact catchment provenance. Do not encourage wild collection without permits.',
+    unresolved: ['Adult size and tank footprint', 'Aquarium chemistry range', 'Group size and social behaviour', 'Lifespan and health profile', 'Detailed spawning and fry care', 'Current South African legal and conservation status'],
+    sources: [{label:'SANBI Red List — Enteromius unitaeniatus',url:'https://speciesstatus.sanbi.org/taxa/detail/168/'}]
+  },
+  'puntigrus-tetrazona': {
+    id: 'puntigrus-tetrazona', status: 'researched-draft', reviewedOn: '2026-12-26',
+    identification: 'Tiger barb, Puntigrus tetrazona (Bleeker, 1855); older combinations include Puntius tetrazona, Barbus tetrazona and Capoeta tetrazona. Aquarium-trade tiger barbs may include taxonomic confusion and heavily inbred ornamental strains.',
+    adultSizeAndFootprint: 'Seriously Fish records 60 mm standard length and a minimum base of 80 × 30 cm. Adult mass is not recorded.',
+    originAndHabitat: 'Probably endemic to central and southern Sumatra, Indonesia. Some Bornean records may be other congeners. Habitat is incompletely confirmed; forest streams and tributaries are suggested from related species.',
+    waterAndStability: 'Aquarium reference: 20–26°C, pH 5.0–8.0, GH 1–20 dGH. Wild fish are recommended toward the acidic/soft end; KH/TDS and abrupt-swing tolerance need more evidence.',
+    flowOxygenSubstrate: 'Decorated aquarium with floating/overhanging vegetation and driftwood roots/branches. Exact natural flow and substrate remain unconfirmed; maintain good filtration and oxygenation.',
+    socialBehaviour: 'Gregarious with loose male hierarchies. Keep at least 8–10 to reduce pressure on other fish. Can be fin-nipping and boisterous, especially when kept in insufficient numbers or cramped conditions; avoid timid, slow, long-finned tankmates.',
+    dietAndHealth: 'Likely omnivore taking aquatic invertebrates, plant matter and detritus. Feed quality prepared foods with regular Daphnia, Artemia and insect larvae. Monitor fin damage and stress; specific medication sensitivities and lifespan need research.',
+    lifespanGrowthSourcing: 'Mostly commercially produced; wild specimens are rarely traded. Seriously Fish notes identity confusion and weak/deformed farmed fish from inbreeding. Ask for reputable captive-bred stock.',
+    breeding: 'Egg-scattering free spawner with no parental care. Use a separate mature-water tank, dim lighting and egg-protective mesh/marbles or fine-leaved plants. Exact incubation and fry first foods remain to be documented.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Can fit a robust, active community if kept in a sufficiently large group. Not suitable with slow, timid or long-finned species and may harass tankmates.' },
+    southAfricaLegal: legalPending,
+    unresolved: ['Resolve aquarium-trade identity and strain health', 'Lifespan and growth', 'KH/TDS and swing tolerance', 'Specific disease/medication sensitivities', 'Incubation and fry first foods', 'South African import status'],
+    sources: [{label:'Seriously Fish — Tiger barb',url:'https://www.seriouslyfish.com/species/puntigrus-tetrazona'}]
+  },
+  'betta-splendens': {
+    id: 'betta-splendens', status: 'researched-draft', reviewedOn: '2026-12-26',
+    identification: 'Siamese fighting fish, Betta splendens Regan, 1910. The wild species is distinct from the many ornamental strains with altered colour and finnage; do not assume all trade fish represent wild-type biology.',
+    adultSizeAndFootprint: 'Seriously Fish records 70 mm standard length and a minimum base of 45 × 30 cm (about 41 L at its example height) for a single male or pair. Tiny bowls/jars are not supported.',
+    originAndHabitat: 'Native to central Thailand. Inhabits rice paddies, swamps, ditches, ponds and sluggish streams, often shaded by surface and marginal vegetation over mud, sand or leaf litter.',
+    waterAndStability: 'Aquarium reference: 22–30°C, pH 6.0–8.0, GH 1–15 dGH. Natural waters can fluctuate seasonally, but captive fish still need stable, clean conditions. KH/TDS and swing thresholds need more research.',
+    flowOxygenSubstrate: 'Use a planted, shaded aquarium with surface cover, floating plants, leaf litter and refuges. Avoid strong current; gentle sponge filtration is suitable. Keep the tank covered because bettas jump, but leave access to humid air above the surface for labyrinth breathing.',
+    socialBehaviour: 'Adult males should be housed separately from other males. Best treated as a species-specific, carefully planned set-up rather than a standard community fish; individual temperament varies. Avoid fin-nipping or competitive tankmates.',
+    dietAndHealth: 'Predominantly carnivorous, taking small aquatic invertebrates. Offer suitable high-quality betta pellets and varied small frozen/live foods. Lifespan, growth, common disease risks and medication sensitivities need a fuller evidence pass.',
+    lifespanGrowthSourcing: 'Wild populations face habitat degradation and genetic contamination from introduced ornamental/other Betta forms. Trade fish are commonly selectively bred; distinguish wild conservation status from ornamental strain provenance.',
+    breeding: 'Betta splendens is a bubble-nest builder; detailed courtship, maturity, conditioning, egg/fry timing and first-food requirements need a species-specific source pass before marking complete.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Best kept alone or in a carefully evaluated individual set-up. Do not assume compatibility with other bettas or a generic community; long fins and individual aggression make tankmate selection highly specific.' },
+    southAfricaLegal: legalPending,
+    unresolved: ['Lifespan and growth', 'KH/TDS and swing sensitivity', 'Species-specific disease/medication profile', 'Full breeding protocol and fry foods', 'Wild versus ornamental sourcing and conservation', 'South African import status'],
+    sources: [{label:'Seriously Fish — Betta splendens',url:'https://www.seriouslyfish.com/species/betta-splendens'}]
+  },
+  'herotilapia-multispinosa': {
+    id: 'herotilapia-multispinosa', status: 'researched-draft', reviewedOn: '2026-12-26',
+    identification: 'Rainbow cichlid, Herotilapia multispinosa (Günther, 1867). A relatively peaceful Central American cichlid compared with many larger regional cichlids.',
+    adultSizeAndFootprint: 'Seriously Fish records up to 175 mm standard length and a minimum base of 90 × 38 cm, although its narrative notes aquarium specimens often around 10 cm. FishBase records 17 cm total length. Treat the larger figure as the conservative adult planning value until this discrepancy is resolved; adult mass is unknown.',
+    originAndHabitat: 'Central America, especially eastern Honduras, Nicaragua and Costa Rica. Inhabits turbid lakes, swamps and marshes with soft muddy bottoms.',
+    waterAndStability: 'Aquarium reference: 22–28°C, pH 7.0–8.0, GH 0–20 dGH. FishBase records 7–8 pH and 9–20 dH in nature. KH/TDS and swing sensitivity are not specified.',
+    flowOxygenSubstrate: 'Sand substrate is recommended; natural habitat is muddy. Provide plants and cover, subdued lighting and slow-to-moderate flow.',
+    socialBehaviour: 'Forms pairs and both sexes are territorial, particularly around spawning. Described as peaceful for a Central American cichlid, but pair territories still require space.',
+    dietAndHealth: 'Feeds on detritus, algae and plant material in nature. In aquaria offer quality cichlid pellets with plant/algal content and varied frozen/live foods. Lifespan, growth rate and medication sensitivity need more research.',
+    lifespanGrowthSourcing: 'FishBase lists the species as Least Concern (assessment dated 17 June 2019); this is not a substitute for checking current trade sourcing. Lifespan and captive-bred proportion are not verified.',
+    breeding: 'Substrate spawner. Pair cleans a smooth rock/slate; female lays eggs and male fertilises them. Both parents fan eggs; hatch is reported in about two days and fry become free-swimming roughly a week later. Both parents provide care; first foods need further verification.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Can suit a carefully selected community with robust peaceful fish of compatible size. Breeding pairs become territorial; small fish and delicate tankmates may be at risk.' },
+    southAfricaLegal: legalPending,
+    unresolved: ['Resolve adult size SL/TL/narrative discrepancy', 'Adult mass and lifespan', 'KH/TDS and swing tolerance', 'Disease/medication sensitivity', 'Fry first foods and parental care duration', 'South African import status'],
+    sources: [{label:'Seriously Fish — Rainbow cichlid',url:'https://www.seriouslyfish.com/species/herotilapia-multispinosa'},{label:'FishBase — Herotilapia multispinosa',url:'https://www.fishbase.org/FieldGuide/FieldGuideSummary.php?GenusName=Herotilapia&SpeciesName=multispinosa&print=&sps='}]
+  },
+  'anomalochromis-thomasi': {
+    id: 'anomalochromis-thomasi', status: 'researched-draft', reviewedOn: '2026-12-26',
+    identification: 'African butterfly cichlid, Anomalochromis thomasi (Boulenger, 1915), formerly Paratilapia thomasi. The genus is monotypic in the cited profile, though traded colour forms may represent unresolved diversity.',
+    adultSizeAndFootprint: 'Seriously Fish records 80 mm standard length and a minimum base of 80 × 30 cm. FishBase records 50 mm SL, a notable discrepancy requiring taxonomic/measurement review. Do not collapse the figures; plan conservatively and investigate.',
+    originAndHabitat: 'Coastal rivers from Guinea to Liberia; occurs in shaded forest streams with overhanging vegetation and tannin-stained water.',
+    waterAndStability: 'Aquarium reference: 23–27°C, pH 5.5–7.5, GH 1–15 dGH. FishBase records pH 6–8 and dH 5–12. KH/TDS and rapid-change tolerance remain unverified.',
+    flowOxygenSubstrate: 'Provide flat rocks for spawning, roots, driftwood, clay-pot caves and cover. Plants are optional but useful; this species does not normally dig up substrate. Avoid vigorous flow and disruptive tankmates.',
+    socialBehaviour: 'Peaceful and loosely gregarious; best maintained in a small group while young so pairs can form. Territorial when spawning. Males grow larger and females become rounder when carrying eggs.',
+    dietAndHealth: 'Accepts quality cichlid pellets and varied live/frozen foods. Detailed natural feeding guild, lifespan, growth and medication sensitivity require more research.',
+    lifespanGrowthSourcing: 'Wild origin is West African coastal rivers. Lifespan and trade sourcing are not established; verify the identity of colour/locality forms.',
+    breeding: 'Substrate spawner. A bonded pair cleans a flat rock or broad leaf; female lays eggs and male fertilises. Both parents fan eggs; hatch is reported within about two days and fry become free-swimming after about a week. Raise young with suitable tiny live foods; exact first-food evidence remains to be added.',
+    communitySuitability: { verdict: 'Yes', reason: 'A peaceful dwarf cichlid for a calm community with similarly small fish, Corydoras and small characins, provided spawning territories are respected. Avoid large or boisterous fish.' },
+    southAfricaLegal: legalPending,
+    unresolved: ['Resolve 5 cm vs 8 cm standard-length discrepancy', 'Lifespan and growth', 'KH/TDS and swing tolerance', 'Natural diet and disease sensitivities', 'Exact fry first foods and parental care period', 'South African import status'],
+    sources: [{label:'Seriously Fish — Anomalochromis thomasi',url:'https://www.seriouslyfish.com/species/anomalochromis-thomasi'},{label:'FishBase — Anomalochromis thomasi',url:'https://fishbase.se/Fieldguide/FieldGuideSummary.php?c_code=324&genusname=Anomalochromis&speciesname=thomasi'}]
+  },
+  'apistogramma-agassizii': {
+    id: 'apistogramma-agassizii', status: 'researched-draft', reviewedOn: '2026-12-26',
+    identification: 'Agassiz’s dwarf cichlid, Apistogramma agassizii (Steindachner, 1875); former name Geophagus agassizii and synonym Apistogramma parva. Locality forms vary markedly; avoid mixing distinct forms when maintaining line identity.',
+    adultSizeAndFootprint: 'Seriously Fish records males to 75 mm SL and females to 50 mm SL. A 60 × 30 cm base is cited for a single pair; larger groups need more space. Adult mass is not recorded.',
+    originAndHabitat: 'Amazon/Solimões basin from the Ucayali in Peru to the Capim River in Brazil. Occupies slower tributaries and creeks with accumulated leaf litter.',
+    waterAndStability: 'Aquarium reference: 22–29°C, GH 0–10 dGH. The profile lists pH 3–4 for some wild populations, while commercially produced fish are often more adaptable; this is not a universal target. KH/TDS and source-locality differences need careful assessment.',
+    flowOxygenSubstrate: 'Soft sand, wood roots/branches, caves, dried leaf litter and shaded areas. Dim lighting and floating plants are useful. Keep flow gentle and avoid very large water changes; stability is important.',
+    socialBehaviour: 'Males are larger, more colourful and have extended fins. Captive-raised fish are the better community choice; wild fish are better kept alone or with small dither fish and should not be mixed casually with other Apistogramma.',
+    dietAndHealth: 'Carnivorous, feeding mainly on benthic invertebrates. Offer Artemia, Daphnia, chironomid larvae and suitable sinking prepared foods. Requires a mature, stable aquarium; detailed lifespan and medication sensitivity need more research.',
+    lifespanGrowthSourcing: 'Wild locality forms are distinct in colour/pattern; trade includes captive-bred ornamental forms. Confirm origin and locality rather than assuming all A. agassizii have identical chemistry needs.',
+    breeding: 'Cave-spawning dwarf cichlid; female provides primary egg and fry care while male defends territory. Exact maturity, clutch size, incubation and first foods should be completed from a species-specific breeding source before profile clearance.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Captive-raised fish may fit a peaceful community with suitable small tankmates. Wild fish and locality forms may need specialised soft/acidic water and should be maintained more conservatively.' },
+    southAfricaLegal: legalPending,
+    unresolved: ['Locality-specific chemistry ranges and KH/TDS', 'Lifespan/growth and adult mass', 'Disease and medication sensitivities', 'Exact spawning and fry-rearing figures', 'Captive-bred versus wild-caught sourcing', 'South African import status'],
+    sources: [{label:'Seriously Fish — Apistogramma agassizii',url:'https://www.seriouslyfish.com/species/apistogramma-agassizii'}]
+  },
+  'pterophyllum-altum': {
+    id: 'pterophyllum-altum', status: 'researched-draft', reviewedOn: '2026-12-26',
+    identification: 'Altum angelfish, Pterophyllum altum. Distinguish from P. scalare and P. leopoldi; trade misidentification and hybrids are possible.',
+    adultSizeAndFootprint: 'Seriously Fish records up to 178 mm total length but does not provide a minimum aquarium base. The tall fin profile requires a genuinely tall aquarium and adequate swimming length; a precise footprint and adult mass remain unverified.',
+    originAndHabitat: 'Native to Colombia and Venezuela in the upper Rio Negro and upper Orinoco tributaries, including the Inírida and Atabapo.',
+    waterAndStability: 'Aquarium reference: 28–32°C, pH 4.8–6.2, GH 0–5 dGH. Requires very soft, acidic water and high, stable temperature. KH/TDS values and rapid-swing tolerance need explicit verification.',
+    flowOxygenSubstrate: 'Densely planted, well-covered aquarium with floating plants, broad leaves and overhanging roots. Soft sand/fine gravel; slow flow to reflect quiet rivers. Maintain high water quality and oxygenation without strong current.',
+    socialBehaviour: 'Peaceful with suitably large tankmates, but anything small enough to swallow is prey. A group of juveniles may be grown on to allow a pair to form; detailed adult group requirements need more evidence.',
+    dietAndHealth: 'Wild-caught fish can be difficult to feed and may initially require live foods before transition to frozen/prepared foods. Seriously Fish notes sensitivity to nitrate accumulation and stress-related disease; detailed medication sensitivities need more evidence.',
+    lifespanGrowthSourcing: 'Many traded specimens are wild-caught according to Seriously Fish. Confirm provenance and quarantine carefully. Lifespan and growth curve are not yet verified.',
+    breeding: 'Captive breeding is difficult and very soft, acidic water is required. A group of about six juveniles may yield a pair. Pairs lay eggs on vertical surfaces and may consume spawns; parental care and fry-rearing details require further verification.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Only with peaceful, larger fish that tolerate very warm, soft, acidic water. Small tetras, guppies and other swallowable fish are prey; this is a demanding specialist species.' },
+    southAfricaLegal: legalPending,
+    unresolved: ['Minimum tank height and footprint', 'Adult mass and lifespan', 'KH/TDS and stability thresholds', 'Complete social/group requirements', 'Detailed fry-rearing and first-food plan', 'Wild sourcing/conservation and South African import status'],
+    sources: [{label:'Seriously Fish — Pterophyllum altum',url:'https://www.seriouslyfish.com/species/pterophyllum-altum'}]
+  }
+};
+
+export const FISH_RESEARCH_BATCH_001_IDS = [
+  'nimbochromis-venustus','toxotes-jaculatrix','toxotes-microlepis','toxotes-chatareus',
+  'enteromius-fasciolatus','dawkinsia-assimilis','amatolacypris-trevelyani','puntius-titteya',
+  'desmopuntius-endecanalis','eirmotus-octozona','dawkinsia-filamentosa','desmopuntius-pentazona',
+  'haludaria-fasciata','enteromius-unitaeniatus','puntigrus-tetrazona','betta-splendens',
+  'herotilapia-multispinosa','anomalochromis-thomasi','apistogramma-agassizii','pterophyllum-altum'
+];
