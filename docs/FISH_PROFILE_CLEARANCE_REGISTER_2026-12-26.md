@@ -85,10 +85,10 @@ Sources: [ScotCat — L142/LDA033](https://www.scotcat.com/loricariidae/baryanci
 - **Population regression tests:** added in `b5032d7ab32e0a0a93cf90a64cd09f22beb33d37`; the project test command now includes inventory, alias, water-type, placeholder and rendering-path checks.
 - **Published-bundle audit:** the Pages workflow now checks that every canonical fish name and ID, all 54 pending water-type records, the photo placeholder and retained L-number aliases are present in the deployed JavaScript bundle.
 - **Source-level visibility review:** all 31 register groups are represented by the Freshwater navigation taxonomy or dynamically discovered from the register (including Gudgeons and Halfbeaks); the directory uses the register-derived fish collection, searches common names, scientific names and aliases, and renders a photo slot in both listing and detail views. This is a code-path review, not a screenshot-based browser audit.
-- **Build, regression tests, type-check, Pages publication and published-bundle smoke test:** completed successfully in workflow **1214** (run ID `51953758195`). The bundle audit verified all 733 fish names and IDs, 54 pending water-type records, the photo placeholder and the retained duplicate-allocation aliases.
-- **Verified deployed commit:** `f4bc395ebc338254a80188367bed6ffa35b7aac9`.
+- **Build, regression tests, type-check, Pages publication, published-bundle audit and Chromium browser smoke-test:** completed successfully in workflow **1216** (run ID `51954134846`). The bundle audit verified all 733 fish names and IDs, 54 pending water-type records, the photo placeholder and retained L-number aliases. Chromium opened the published app, confirmed the Aquarium Adventures app shell rendered and reported no JavaScript page errors.
+- **Verified deployed commit:** `21360cfec4b264605b4e073c68cdcde3703b3915`.
 - **Live application:** https://spanseg-gif.github.io/AA/.
-- **Visual limitation:** no screenshot-based browser review was available in this run; the audit verifies the live bundle's inventory and source-level rendering paths, not the visual appearance of every card on a device.
+- **Verification limitation:** this confirms app-shell rendering and absence of startup page errors in Chromium. It does not yet verify every catalogue category visually or test the user's mobile browser.
 - **Workflow update:** `90c6c5bc489e5d095195fc04454edd3b697096b8`.
 - **Build/deploy workflow safeguard:** the legacy export-validation script is no longer invoked or syntax-checked by the build/deploy workflows.
 
