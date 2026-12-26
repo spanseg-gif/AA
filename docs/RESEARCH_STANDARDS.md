@@ -122,3 +122,37 @@ Every fish profile, existing and new, must be researched against the following k
 - Retain claim-level source, access/review date, evidence quality, regional applicability and uncertainty.
 - Keep research completeness separate from catalogue-entry counts. Do not label all fish profiles complete merely because the shared display exposes all required fields.
 - Compatibility must be contextual and explain mechanisms; a generic peaceful/aggressive label is not enough.
+
+## Mandatory fish research checklist — verbatim user specification
+
+Apply the complete checklist below to every fish profile. Preserve all headings and individual checklist items; do not shorten, merge, reinterpret or substitute the requirements.
+
+### Tank Fit & Environment
+- **Adult size & bioload:** Check full-grown length, body mass, and waste output—not juvenile store sizes.
+- **Minimum tank dimensions:** Footprint and swimming room matter more than raw volume (especially for active swimmers or territorial fish).
+- **Water chemistry tolerances:** Exact pH, GH (general hardness), KH (carbonate hardness), TDS, and temperature ranges—plus how sensitive they are to swings.
+- **Flow & oxygenation:** Calm backwaters vs. fast currents, surface agitation, and low-oxygen tolerance.
+- **Aquascape & cover needs:** Fine sand vs. gravel (crucial for bottom feeders), caves, driftwood, floating plants, and lighting sensitivity.
+
+### Social & Behavior Profile
+- **Temperament & hierarchy:** Peaceful, fin-nipping, conspecific aggression, or spawning aggression.
+- **Social structure:** Solitary, bonded pair, harem, or schooling/shoaling minimums (and whether they actually school tightly or just loosely group).
+- **Tank-mate compatibility:** Vertical zone overlap and whether shrimp, snails, or slow-moving fish become snacks.
+- **Activity cycle:** Diurnal, crepuscular, or nocturnal (and how easily they spook).
+
+### Care, Diet & Health
+- **Diet & feeding guild:** Herbivore, omnivore, carnivore, or micropredator; whether they accept prepared foods or need live/frozen staples.
+- **Lifespan & growth rate:** Expected years in captivity and how fast juveniles hit adult size.
+- **Disease & medication sensitivities:** Common parasites, quarantine needs, and scaleless/sensitive reactions to salt or copper.
+- **Origin & sourcing:** Wild-caught vs. captive-bred hardiness, acclimatization needs, and local legality/import rules.
+
+### Breeding & Fry Rearing
+- **Reproductive mode:** Livebearer, egg-scatterer, substrate/cave spawner, bubble-nester, or mouthbrooder.
+- **Sexual maturity & sexing:** Age/size at maturity, dimorphism, and reliable sex ratios (e.g., harems vs. pairs).
+- **Conditioning & pairing:** Pre-spawn high-protein feeding, pair bonding vs. group spawning, and aggression during courtship.
+- **Spawning triggers:** Temperature shifts, simulated rain/water changes, tannins, photoperiod, or substrate/mops.
+- **Egg & parent dynamics:** Parental care vs. egg/fry cannibalism, fungus risk, and when to pull parents or eggs.
+- **First foods & grow-out:** Infusoria/green water, baby brine shrimp, microworms, sponge-safe filtration, grading by size, and a realistic home/rehoming plan for dozens (or hundreds) of fry.
+
+### Research application
+The checklist is the required set of research questions, not pre-filled factual answers. Research each species individually. State the actual species-specific answer where evidence supports it; otherwise clearly mark it “Not yet verified”. Do not present checklist wording as if it were the fish's researched care data. Preserve source citations and uncertainty, and do not use juvenile shop size as adult size.
