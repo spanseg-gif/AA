@@ -210,18 +210,20 @@ test('expanded fish profiles render readable one-answer-per-entry blocks without
   assert.match(css, /\.fish-field-entry p\{[^}]*line-height:1\.65[^}]*white-space:normal/);
   assert.ok(css.includes('.fish-research-category[open]>.fish-field-list{max-height:none;overflow:visible;}'));
   assert.ok(app.includes('const isCorydoradinaeProfile = /^(hoplisoma-|brochis-|gastrodermus-|osteogaster-|corydoras-|aspidoras-|scleromystax-)/.test(profile.id)'), 'Corydoradinae profiles must receive category clarity rules');
+  assert.ok(app.includes("profile.id === 'orange-laser-cory-trade'"), 'Corydoras trade-code entries must receive the same category clarity rules');
+  assert.ok(app.includes("if (/female/.test(label)) return 'Adult female size';\n                                            if (/male/.test(label)) return 'Adult male size';"), 'Female and male size labels must not be confused');
   assert.ok(app.includes('[1, 3, 4, 5, 7, 9].includes(categoryNumber)'), 'Duplicate profile summaries must be suppressed when detailed category notes exist');
   assert.ok(app.includes('const waterParameterLabel = (rawLabel: string)'), 'Water parameters must be grouped under consistent labels');
   assert.ok(app.includes('const expandWaterParameterItem = (rawLabel: string, rawValue: string)'), 'Combined water notes must be split into individual parameters');
   assert.ok(app.includes('const structuredGroups = [2, 3, 4, 5].includes(categoryNumber)'), 'Physical, aquarium, water and substrate entries must be grouped');
   assert.ok(app.includes('className="fish-parameter-values"'), 'Water values must render as bullet lists beneath one parameter heading');
   assert.ok(app.includes('Terms explained: GH means general hardness; KH means carbonate hardness; TDS means total dissolved solids.'), 'Water abbreviations must be explained in the app');
-  assert.ok(data.includes('Maximum recorded adult size: 50 mm standard length.'), 'Axelrod size must be stated clearly under physical characteristics');
+  assert.ok(data.includes('50 mm standard length. A separate record lists 4.2 cm standard length'), 'Axelrod size must be stated clearly under physical characteristics');
   assert.ok(data.includes('No minimum aquarium size or base dimensions are listed in the main species account.'), 'Axelrod aquarium size must not be inferred from body length');
   assert.ok(data.includes("Body shape and distinguishing features: '+review.physical"), 'Physical traits must be separated from aquarium size');
   assert.ok(data.includes('review.aquariumSize'), 'Species-specific aquarium size notes must be placed in the aquarium category');
   assert.ok(data.includes('Water flow and current requirements:') && data.includes('Oxygenation and surface movement:'), 'Water flow and oxygenation must be separate entries');
   assert.ok(data.includes('Landelijk InformatieCentrum Gezelschapsdieren (LICG)') && data.includes('Ornamental Aquatic Trade Association (OATA)'), 'Reference abbreviations must be expanded to full organisation names');
-  assert.doesNotMatch(data, /OATA guidance|LICG species table|\\d+\\s*(?:mm|cm)\\s+SL/);
+  assert.doesNotMatch(data, /OATA guidance|LICG species table|\d+\s*(?:mm|cm)\s+SL/);
 
 });
