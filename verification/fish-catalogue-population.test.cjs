@@ -127,9 +127,15 @@ test('first fish research batch is attached to canonical records with source lin
 
 test('Corydoras profile information is rendered as readable bullet points', () => {
   assert.match(app, /readableParts\(entry\.value\)\.map\(\(part, partIndex\)/);
-  assert.match(app, /isCorydoradinaeProfile \? readableParts\(value\)/);
+  assert.match(app, /isCorydoradinaeProfile \? <ul className=\"fish-profile-bullets\"><li>\{field\.value\}<\/li><\/ul>/);
   assert.match(app, /fish-profile-bullets/);
   assert.match(app, /groupEntries\(noteEntries\)\.map\(group/);
+});
+
+
+test('detailed Corydoras size notes replace the broad profile summary instead of duplicating it', () => {
+  assert.match(app, /\[1, 2, 3, 4, 5, 7, 9\]\.includes\(categoryNumber\) && notes\.length > 0/);
+  assert.match(data, /'hoplisoma-metae': \{[\s\S]*?Adult size — male:[\s\S]*?Adult size — female:/);
 });
 
 test('mobile navigation menu can scroll to every navigation item', () => {
@@ -211,7 +217,7 @@ test('expanded fish profiles render readable one-answer-per-entry blocks without
   assert.ok(app.includes("return 'Fry feeding frequency and first foods'"), 'Fry guidance must have its own subcategory');
   assert.ok(app.includes("return 'Feeding behaviour, food access and feeding management'"), 'Community feeding access, food delivery and feeding management must share the approved subsection');
   assert.ok(app.includes('const feedingGroups = categoryNumber === 6') && app.includes('const structuredGroups = [2, 3, 4, 5].includes(categoryNumber)'), 'Feeding entries must remain in category 6 while health and handling content stays in its own profile category');
-  assert.ok(app.includes('const rawValue = colon > 0 && colon < 90 ? item.slice(colon + 1).trim() : item'), 'A field label must stay attached to all of its sentences');
+  assert.ok(app.includes('const rawValue = colon > 0 && colon < 90 ? displayItem.slice(colon + 1).trim() : displayItem'), 'A field label must stay attached to all of its sentences');
   assert.ok(app.includes('noteEntries.findIndex(item => item.label === entry.label)'), 'Repeated subcategory labels should render once');
   assert.ok(data.includes('Adult feeding frequency: For healthy adult Corydoradinae in routine maintenance, one deliberate daily feeding is a practical starting point.'), 'The shared Corydoradinae adult routine must remain explicit and evidence-qualified');
   const expandedCoryFeedingTopics = [
