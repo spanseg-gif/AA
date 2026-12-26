@@ -750,7 +750,7 @@ function App() {
                                           .flatMap(part => part.split(/;\s+(?=[A-Za-z0-9])/))
                                           .map(part => capitaliseEntry(part.trim()))
                                           .filter(Boolean);
-                                        const isFeedingDetail = (value: string) => /\\b(food|feed|feeding|diet|omniv|forag|sinking|pellet|tablet|wafer|flake|granul|live|frozen|bloodworm|artemia|daphnia|worms|crustacean|invertebrate|leftover|portion|brine shrimp|fry|juvenile|adult|thaw|body condition|intake|algae cleaner|clean-up crew)\\b/i.test(value);
+                                        const isFeedingDetail = (value: string) => !/no reliable species-specific diet or health profile/i.test(value) && /\\b(food|feed|feeding|diet|omniv|forag|sinking|pellet|tablet|wafer|flake|granul|live|frozen|bloodworm|artemia|daphnia|worms|crustacean|invertebrate|leftover|portion|brine shrimp|fry|juvenile|adult|thaw|body condition|intake|algae cleaner|clean-up crew)\\b/i.test(value);
                                         const feedingCategoryForText = (value: string) => {
                                           const text = value.toLowerCase();
                                           if (/\\b(fry|yolk sac|newly hatched|baby brine shrimp)\\b/.test(text)) return 'Fry feeding frequency and first foods';
