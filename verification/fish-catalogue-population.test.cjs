@@ -74,7 +74,7 @@ test('all 733 fish receive a standard research profile and visible checklist', (
   for (const requiredField of ['Common name', 'Adult size — male', 'Suggested minimum aquarium volume', 'Recommended substrate', 'Suitable tankmates', 'Type of breeding and reproductive mode', 'Common diseases and health conditions', 'Overall difficulty level']) {
     assert.ok(masterChecklist.includes(requiredField), `Missing master-template field: ${requiredField}`);
   }
-  assert.match(app, /This complete template appears on every fish/);
+  assert.match(app, /This same template appears on every fish/);
   assert.match(app, /record\.researchProfile\.researchChecklist/);
   assert.match(profiles, /verdict: 'Yes' \| 'Conditional' \| 'No' \| 'Not assessed'/);
 });
