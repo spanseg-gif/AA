@@ -112,7 +112,7 @@ function FishPhotoSlot({ record, compact = false }: { record: CanonicalCatalogue
             <img src={record.imageUrl} alt={record.commonName + ' (' + (record.scientificName || '') + ')' + (reviewCandidate ? ' — image candidate pending final visual identity review' : '')} loading="lazy" onError={() => setFailed(true)} />
             {reviewCandidate && !compact && <small className="fish-photo-review-note">Image candidate · final visual identity check pending</small>}
           </>
-        : <span>{failed ? 'Image unavailable' : 'Photo coming soon'}</span>}
+        : <span>Photo coming soon</span>}
     </Wrapper>
   );
 }
