@@ -78,13 +78,13 @@ const CATALOGUE_DETAILED_PROFILES_SOURCE: Record<string, CatalogueDetailedProfil
     imageNotes: 'Commons source page and CC BY-SA 4.0 licence recorded; preserve photographer attribution and ShareAlike terms.'},
 
   'corydoras-adolfoi': {
-    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Corydoras-adolfoi.jpg?width=900',
-    imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Corydoras-adolfoi.jpg',
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Corydoras-adolfoi-alone.jpg?width=900',
+    imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Corydoras-adolfoi-alone.jpg',
     imageCredit: 'Nicklas Iversen / akvaportalen.no',
     imageLicense: 'CC BY-SA 4.0',
     imageStatus: 'cleared',
-    imageReviewedAt: '2026-12-20',
-    imageNotes: 'Commons source page and CC BY-SA 4.0 licence recorded; preserve photographer attribution and ShareAlike terms.'},
+    imageReviewedAt: '2026-12-26',
+    imageNotes: 'Replaced the distant two-fish tank photograph with the closer single-fish lateral view. Species caption, creator and CC BY-SA 4.0 licence checked on the Commons file page; original is 1,272 × 827 px and has a warm/yellow cast, but presents the fish more clearly. Preserve attribution and ShareAlike terms.'},
 
   'peckoltia-compta': {
     imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Peckoltia_compta_L134.jpg?width=900',
