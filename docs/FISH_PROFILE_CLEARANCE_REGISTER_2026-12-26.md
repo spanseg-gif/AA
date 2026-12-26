@@ -4,7 +4,7 @@ Date: 2026-12-26
 
 ## Allocation target
 
-**733 unique fish listings** are recorded below. This complete inventory is the authoritative name-and-placement list for the next research phase; it deliberately contains no care profiles or stocking advice. The application now reads this inventory directly, validates all 733 IDs as unique during the build, and creates one live catalogue entry per register row.
+**761 unique fish listings** are recorded below. This complete inventory is the authoritative name-and-placement list for the next research phase; it deliberately contains no care profiles or stocking advice. The application now reads this inventory directly, validates all 761 IDs as unique during the build, and creates one live catalogue entry per register row.
 
 ## Application allocation rules
 
@@ -19,30 +19,30 @@ Date: 2026-12-26
 
 | Register inventory check | Records | Result |
 |---|---:|---|
-| Complete fish inventory rows | 733 | Parsed directly from this register by the app |
-| Unique catalogue IDs | 733 | No repeated IDs |
-| Unique common-name titles | 733 | No repeated titles |
+| Complete fish inventory rows | 761 | Parsed directly from this register by the app |
+| Unique catalogue IDs | 761 | No repeated IDs |
+| Unique common-name titles | 761 | No repeated titles |
 | Category groups | 31 | Listed through the water-type/category navigation |
-| **Live fish catalogue target** | **733** | **One listing per register row** |
+| **Live fish catalogue target** | **761** | **One listing per register row** |
 
 - Fish requiring water-type assignment: **54**; these remain visible in the Fresh Water review directory with **Water type to confirm**.
-- Freshwater-assigned records: **675**; records may also carry brackish or marine occurrence.
+- Freshwater-assigned records: **703**; records may also carry brackish or marine occurrence.
 - Brackish-assigned records: **16**; Marine-assigned records: **7**.
-- Corydoras & Aspidoras group: **23** listings.
-- All 733 fish have a photo slot in the listing and individual entry.
+- Corydoras & Aspidoras group: **51** listings (23 existing + 28 identity-checked additions).
+- All 761 fish have a photo slot in the listing and individual entry.
 
 ## Listing-first hold — 2026-12-26
 
 **Fish research is paused until the complete inventory is visibly accessible in the application.** The app is being given a dedicated **All Fish Listings** directory route that includes every canonical fish record, regardless of freshwater/marine/brackish assignment, water-type-pending status, or research status. The three water-type directories remain available as separate browsing routes.
 
 Acceptance conditions before any further fish research:
-- All **733** canonical register IDs appear in the All Fish Listings route.
+- All **761** canonical register IDs appear in the All Fish Listings route.
 - Search can find records across all water types and pending assignments.
 - Each record opens its own individual listing.
-- The visible total reconciles to 733; no record is omitted because it lacks research.
+- The visible total reconciles to 761; no record is omitted because it lacks research.
 - Build, automated regression tests, deployment and live browser navigation are verified.
 
-Batch 001 remains historical work already entered; no Batch 002 or later fish research is to proceed until these listing conditions pass. A GitHub commit or passing source-level test alone is not proof that the live app displays all 733 listings.
+Batch 001 remains historical work already entered. The 28 approved Corydoradinae records below are identity-stage catalogue candidates only; full species profiles and stocking guidance remain paused until these listing conditions pass. A GitHub commit or passing source-level test alone is not proof that the live app displays all 761 listings.
 
 ## Fish research rollout — Batch 001
 
@@ -70,8 +70,8 @@ The first batch is **not complete clearance**: South African legal checks, healt
 | Photo state | Fish | Display behaviour |
 |---|---:|---|
 | Cleared, attributed photographs assigned | 27 | The photograph is displayed in the listing and entry. |
-| No cleared photograph assigned | 706 | The slot displays **Photo coming soon**. |
-| **Total fish photo slots** | **733** | One reserved slot per canonical fish listing. |
+| No cleared photograph assigned | 734 | The slot displays **Photo coming soon**. |
+| **Total fish photo slots** | **761** | One reserved slot per canonical fish listing. |
 
 - The 27 currently cleared assignments comprise 26 fish-specific records in `research-image-candidates.json` and the cleared Bronze Cory photograph in the original fish preview source.
 - The 26 candidate assignments each have an image URL, source URL, credit and licence recorded, and their IDs match canonical fish IDs in this register.
@@ -97,7 +97,7 @@ Eight duplicate allocation groups were confirmed to represent the same fish allo
 
 - Pre-consolidation register rows: **742**.
 - Confirmed redundant rows removed: **9**.
-- Current canonical fish listings: **733**.
+- Current canonical fish listings before these additions: **733**; current register total after this change: **761**.
 - The canonical listings retain **163 distinct L-number labels** across titles and searchable aliases; no exact L-number label is duplicated. Additional same-fish overlaps among repeated common-name groups remain under identity review. Similar names or genus-level scientific names were not treated as proof of identity.
 - **L113 / L234 remain separate:** sources conflict. Current Seriously Fish treatment regards L234 as an unidentified São Francisco species rather than *Megalancistrus parananus*; an older Aquarium Glaser article had grouped the numbers. The disagreement is not resolved by merging them.
 - **L197 / L269 remain separate:** a specialist account says they may be varieties of one species, but also records substantial differences and does not establish identity.
@@ -120,7 +120,7 @@ Sources: [ScotCat — L142/LDA033](https://www.scotcat.com/loricariidae/baryanci
 - **Build, type-check, Pages publish and live-site verification:** completed successfully in workflow 1186: https://github.com/spanseg-gif/AA/actions/runs/51949154949.
 - **Live application:** https://spanseg-gif.github.io/AA/.
 
-## Current canonical catalogue implementation — 733 listings
+## Previous canonical catalogue implementation — 733 listings (before the 28 Corydoradinae additions)
 
 - **Source of truth:** the 733-row register below is parsed directly by `src/data/aquarium-catalog.ts`.
 - **Build-time guard:** the source now requires exactly 733 rows and 733 unique IDs.
@@ -220,6 +220,34 @@ Sources: [ScotCat — L142/LDA033](https://www.scotcat.com/loricariidae/baryanci
 - **Tail-spot Pygmy Cory** — *Gastrodermus hastatus* · Corydoras & Aspidoras · Freshwater · `gastrodermus-hastatus`
 - **Three-lined cory** — *Hoplisoma trilineatum* · Corydoras & Aspidoras · Freshwater · `hoplisoma-trilineatum`
 - **Two-point cory (supplier identity unresolved)** — *Corydoras ellisae (supplier label 'C. elisae'; synonym of Corydoras aurofrenatus)* · Corydoras & Aspidoras · Water type to confirm · `corydoras-elisae`
+- **Longnose Corydoras** — *Corydoras acutus* · Corydoras & Aspidoras · Freshwater · `corydoras-acutus`
+- **Agassiz's Corydoras** — *Brochis agassizii* · Corydoras & Aspidoras · Freshwater · `brochis-agassizii`
+- **Armatus Corydoras** — *Hoplisoma armatum* · Corydoras & Aspidoras · Freshwater · `hoplisoma-armatum`
+- **Cruziensis Corydoras** — *Hoplisoma cruziense* · Corydoras & Aspidoras · Freshwater · `hoplisoma-cruziense`
+- **Delphax Corydoras** — *Brochis delphax* · Corydoras & Aspidoras · Freshwater · `brochis-delphax`
+- **False Adolfo's Corydoras** — *Hoplisoma duplicareum* · Corydoras & Aspidoras · Freshwater · `hoplisoma-duplicareum`
+- **Elegant Corydoras** — *Gastrodermus elegans* · Corydoras & Aspidoras · Freshwater · `gastrodermus-elegans`
+- **Grey Corydoras** — *Hoplisoma griseum* · Corydoras & Aspidoras · Freshwater · `hoplisoma-griseum`
+- **Guianan Corydoras** — *Hoplisoma guianense* · Corydoras & Aspidoras · Freshwater · `hoplisoma-guianense`
+- **Salt-and-pepper catfish** — *Hoplisoma habrosum* · Corydoras & Aspidoras · Freshwater · `hoplisoma-habrosum`
+- **Mosaic Corydoras** — *Brochis haraldschultzi* · Corydoras & Aspidoras · Freshwater · `brochis-haraldschultzi`
+- **Imitator Cory** — *Brochis imitator* · Corydoras & Aspidoras · Freshwater · `brochis-imitator`
+- **Kane's Cory** — *Hoplisoma kanei* · Corydoras & Aspidoras · Freshwater · `hoplisoma-kanei`
+- **Leopard catfish** — *Brochis leopardus* · Corydoras & Aspidoras · Freshwater · `brochis-leopardus`
+- **False spotted catfish** — *Hoplisoma leucomelas* · Corydoras & Aspidoras · Freshwater · `hoplisoma-leucomelas`
+- **Loxozonus Corydoras** — *Hoplisoma loxozonum* · Corydoras & Aspidoras · Freshwater · `hoplisoma-loxozonum`
+- **Green-gold catfish** — *Osteogaster melanotaenia* · Corydoras & Aspidoras · Freshwater · `osteogaster-melanotaenia`
+- **Melini Corydoras** — *Hoplisoma melini* · Corydoras & Aspidoras · Freshwater · `hoplisoma-melini`
+- **Napo Corydoras** — *Gastrodermus napoensis* · Corydoras & Aspidoras · Freshwater · `gastrodermus-napoensis`
+- **Blue Corydoras** — *Hoplisoma nattereri* · Corydoras & Aspidoras · Freshwater · `hoplisoma-nattereri`
+- **Pantanal Corydoras** — *Brochis pantanalensis* · Corydoras & Aspidoras · Freshwater · `brochis-pantanalensis`
+- **Spotfin Corydoras** — *Hoplisoma punctatum* · Corydoras & Aspidoras · Freshwater · `hoplisoma-punctatum`
+- **Network catfish** — *Brochis reticulata* · Corydoras & Aspidoras · Freshwater · `brochis-reticulata`
+- **Schwartz's Corydoras** — *Hoplisoma schwartzi* · Corydoras & Aspidoras · Freshwater · `hoplisoma-schwartzi`
+- **Seuss's Corydoras** — *Brochis seussi* · Corydoras & Aspidoras · Freshwater · `brochis-seussi`
+- **Masquerade Corydora** — *Corydoras simulatus* · Corydoras & Aspidoras · Freshwater · `corydoras-simulatus`
+- **Undulated Corydoras** — *Gastrodermus undulatus* · Corydoras & Aspidoras · Freshwater · `gastrodermus-undulatus`
+- **Zygata Corydoras** — *Osteogaster zygata* · Corydoras & Aspidoras · Freshwater · `osteogaster-zygata`
 - **Zebra danio** — *Danio rerio* · Danios · Freshwater · `danio-rerio`
 - **Bumblebee goby** — *Brachygobius doriae* · Gobies · Brackish · `brachygobius-doriae`
 - **Bumblebee goby (unidentified species)** — *Brachygobius sp.* · Gobies · Water type to confirm · `brachygobius-sp`
