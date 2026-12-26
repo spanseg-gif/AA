@@ -237,6 +237,17 @@ const CORYDORADINAE_GROUP_RESEARCH = {
       'Common identification mistakes and look-alike species: Julii Cory and Three-Lined Cory are frequently confused in trade. Glass & Gill distinguishes the finer, separate spotting of Julii from the reticulated pattern and lateral markings of Three-Lined Cory; confirm identity from reliable diagnostic features, not the shop label alone.',
       'Important species-specific warnings: Pygmaeus and hastatus are small and may use midwater; their tiny adult size does not make them safe with predatory tankmates or exempt them from group, food-size and filtration needs.',
       'Important species-specific warnings: Glass & Gill lists Black Venezuela as Osteogaster aenea complex and notes the older trade name “schultzei”. Treat “Black Venezuela” as a trade colour designation, not a separate confirmed species without specimen-level evidence. Orange Venezuela is also a trade label; the listing alone does not establish a scientific identity.'
+    ] },
+    { section: '10. Health and common problems', notes: [
+      'Common health risks: no single disease profile applies to every Corydoradinae species. Check water quality, oxygenation, substrate hygiene, quarantine and stress before attributing illness to a species-specific vulnerability.',
+      'Stress indicators and warning signs: repeated surface visits, group gasping, rapid gill movement, loss of appetite, damaged barbels or persistent hiding require investigation.',
+      'Medication sensitivities: do not assume a universal salt or copper sensitivity; verify the exact medication and species before treatment.'
+    ] },
+    { section: '12. Overall care assessment', notes: [
+      'Overall difficulty level: varies substantially by species; do not apply one genus-wide beginner rating.',
+      'Main care challenges: correct species identification, matching water conditions, providing suitable floor area and same-species social groups, maintaining clean substrate and ensuring every fish receives food.',
+      'Recommended aquarium conditions: use the individual species profile for temperature and chemistry; maintain stable, clean, well-oxygenated water and an open foraging area.',
+      'Essential things an aquarist should know: Corydoradinae are not interchangeable. Confirm the exact species before selecting tankmates, temperature, aquarium dimensions or breeding conditions.'
     ] }
   ],
   sources: [
@@ -774,6 +785,12 @@ export function createCorydoradinaeResearchProfile(id: string): FishResearchProf
   }));
   for (const section of individualNotes.filter(item => !groupNotes.some(group => group.section === item.section))) {
     mergedNotes.push({ section: section.section, notes: [...section.notes] });
+  }
+  if (individual.communitySuitability && individual.communitySuitability.verdict !== 'Not assessed') {
+    const compatibilitySection = mergedNotes.find(section => section.section === '8. Tankmates and compatibility');
+    if (compatibilitySection) compatibilitySection.notes.push(
+      'Community aquarium suitability — ' + individual.communitySuitability.verdict + ': ' + individual.communitySuitability.reason
+    );
   }
   return {
     ...base,
