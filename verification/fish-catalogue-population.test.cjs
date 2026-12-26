@@ -1,0 +1,65 @@
+const test = require('node:test');
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const path = require('node:path');
+
+const root = process.cwd();
+const register = fs.readFileSync(path.join(root, 'docs/FISH_PROFILE_CLEARANCE_REGISTER_2026-12-26.md'), 'utf8');
+const catalogue = fs.readFileSync(path.join(root, 'src/data/aquarium-catalog.ts'), 'utf8');
+const app = fs.readFileSync(path.join(root, 'src/App.tsx'), 'utf8');
+
+const entryPattern = /^- \*\*(.+?)\*\* — \*(.+?)\* · (.+?) · (Freshwater(?:, Brackish)?(?:, Marine)?|Brackish(?:, Marine)?|Marine|Water type to confirm) · `([^`]+)`$/gm;
+const entries = [...register.matchAll(entryPattern)].map(match => ({
+  name: match[1],
+  scientificName: match[2],
+  group: match[3],
+  water: match[4],
+  id: match[5],
+}));
+
+test('fish register contains 735 unique canonical listings', () => {
+  assert.equal(entries.length, 735);
+  assert.equal(new Set(entries.map(entry => entry.id)).size, 735);
+  assert.equal(new Set(entries.map(entry => entry.name)).size, 735);
+});
+
+test('water-type assignments and pending identities remain explicit', () => {
+  assert.equal(entries.filter(entry => entry.water === 'Water type to confirm').length, 54);
+  assert.equal(entries.filter(entry => entry.water.split(', ').includes('Freshwater')).length, 677);
+  assert.equal(entries.filter(entry => entry.water.split(', ').includes('Brackish')).length, 16);
+  assert.equal(entries.filter(entry => entry.water.split(', ').includes('Marine')).length, 7);
+  assert.match(catalogue, /waterTypeAssignmentPending: entry\.waterTypes\.length === 0/);
+  assert.match(app, /record\.mainCategory === 'Fish' && record\.waterTypeAssignmentPending === true && waterType === 'Freshwater'/);
+});
+
+test('confirmed duplicate allocations remain searchable aliases on canonical records', () => {
+  const requiredAliases = [
+    "'pleco-l142': ['Big White-spot Pleco (L172)', 'L172', 'LDA033', 'LDA33']",
+    "'pleco-l213': ['Ancistrus Pleco (L213)', 'Tapajós Ancistrus (L370)', 'L370']",
+    "'pleco-l289': ['Curuá-Una Bristlenose', 'L485']",
+    "'pleco-l224': ['Cuiabá Hypostomus (L233)', 'L233', 'LDA09']",
+    "'pleco-l290': ['Mega Cupu Pleco (L291)', 'L291']",
+    "'pleco-l037': ['Hypostomus Honeycomb Pleco (L161)', 'L161', 'L037', 'L37']",
+    "'pleco-l187b': ['Formosa Rubbernose Pleco (L444)', 'L444', 'L187B']",
+  ];
+  for (const alias of requiredAliases) assert.ok(catalogue.includes(alias), `Missing alias mapping: ${alias}`);
+  for (const removedId of ['pleco-l172', 'pleco-l370', 'pleco-l485', 'pleco-l233', 'pleco-l291', 'pleco-l161', 'pleco-l444']) {
+    assert.ok(!entries.some(entry => entry.id === removedId), `Duplicate ID still listed: ${removedId}`);
+  }
+  assert.match(app, /\[record\.commonName, record\.scientificName \|\| '', \.\.\.record\.aliases\]/);
+});
+
+test('every canonical fish is constructed from the register and receives a photo slot', () => {
+  assert.match(catalogue, /const registeredFishRecords: CanonicalCatalogueRecord\[\] = fishRegisterEntries\.map/);
+  assert.match(catalogue, /export const FISH_CATALOGUE_RECORDS: CanonicalCatalogueRecord\[\] = registeredFishRecords/);
+  assert.match(app, /function FishPhotoSlot\(/);
+  assert.match(app, /: <span>Photo coming soon<\/span>/);
+  assert.match(app, /<FishPhotoSlot record=\{record\} compact \/>/);
+  assert.match(app, /<FishPhotoSlot record=\{record\} \/>/);
+});
+
+test('fish directory keeps details blank and exposes all records by group and search', () => {
+  assert.match(catalogue, /summary: '',\s+caution: '',\s+sourceUrl: ''/);
+  assert.match(app, /record\.domain === 'Organisms' && record\.status !== 'legal-review' && categoryMatch && record\.subcategory === activeDirectoryGroup && waterMatch/);
+  assert.match(app, /record\.commonName, record\.scientificName \|\| '', \.\.\.record\.aliases/);
+});
