@@ -19,7 +19,7 @@ import researchImageCandidates from './research-image-candidates.json';
 import { FRESHWATER_PLANT_BATCH_01, FRESHWATER_PLANT_BATCH_02, FRESHWATER_PLANT_BATCH_03, FRESHWATER_PLANT_BATCH_04, FRESHWATER_PLANT_BATCH_05, FRESHWATER_PLANT_BATCH_06, FRESHWATER_PLANT_BATCH_07, FRESHWATER_PLANT_BATCH_08, FRESHWATER_PLANT_BATCH_09, FRESHWATER_PLANT_BATCH_10, FRESHWATER_PLANT_BATCH_11, FRESHWATER_PLANT_BATCH_12, FRESHWATER_PLANT_BATCH_13, FRESHWATER_PLANT_BATCH_14, FRESHWATER_PLANT_BATCH_15, FRESHWATER_PLANT_BATCH_16, FRESHWATER_PLANT_BATCH_17, type PlantCatalogueRecord } from './plant-catalogue';
 import { MARINE_PLANT_BATCH_18 } from './marine-plant-catalogue';
 import fishRegisterMarkdown from '../../docs/FISH_PROFILE_CLEARANCE_REGISTER_2026-12-26.md?raw';
-import { FISH_RESEARCH_PROFILES, type FishResearchProfile } from './fish-research-profiles';
+import { FISH_RESEARCH_PROFILES, createPendingFishResearchProfile, FISH_RESEARCH_CHECKLIST, type FishResearchProfile } from './fish-research-profiles';
 
 export { WATER_TYPE_CATEGORIES, WATER_TYPES, WATER_TYPE_LABELS, CHEMISTRY_DIRECTORY };
 export type { WaterType } from '../domain/taxonomy';
@@ -281,7 +281,10 @@ const registeredFishRecords: CanonicalCatalogueRecord[] = fishRegisterEntries.ma
     imageStatus: existing?.imageStatus,
     status: existing?.status || 'research-candidate',
     sourceRecord,
-    researchProfile: FISH_RESEARCH_PROFILES[entry.id],
+    researchProfile: {
+      ...(FISH_RESEARCH_PROFILES[entry.id] || createPendingFishResearchProfile(entry.id)),
+      researchChecklist: FISH_RESEARCH_CHECKLIST.map(section => ({ section: section.section, items: [...section.items] })),
+    },
   };
 });
 
