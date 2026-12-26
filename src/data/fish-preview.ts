@@ -215,22 +215,54 @@ export const FISH_PREVIEW_RECORDS: FishPreviewRecord[] = [
     imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Corydoras_aeneus_2.jpg/960px-Corydoras_aeneus_2.jpg',
     imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Corydoras_aeneus_2.jpg',
     imageCredit: 'Quatermass (Wikimedia Commons)', imageLicense: 'Public domain', imageStatus: 'cleared',
+    formerNames: ['Corydoras aeneus', 'Green Cory', 'Green Corydoras', 'Albino Bronze Cory (colour morph)'],
     group: 'Catfish', subcategory: 'Corydoras & Aspidoras',
-    diet: '', temperament: '', socialNeeds: '', difficulty: 'Not assessed',
-    temperature: '', pH: '', hardness: '', adultSize: '', beginnerNote: '', feedingNote: '',
+    diet: 'Omnivore; provide complete sinking foods for bottom-feeding catfish plus suitable frozen/live foods. Do not rely on leftovers.',
+    temperament: 'Peaceful, gregarious bottom-dweller.',
+    socialNeeds: 'Keep a group of at least six of the same confirmed type; unrelated Corydoras species are not substitutes for a conspecific group.',
+    difficulty: 'Beginner',
+    temperature: '20–28 °C', pH: '6.0–8.0', hardness: '5–19 dGH',
+    adultSize: 'Up to about 7.5 cm standard length',
+    beginnerNote: 'FishBase environmental reference: 20–28 °C, pH 6.0–8.0 and 5–19 dGH. These are species-environment records, not the aquarium-care recommendation. For aquarium husbandry use 21–27 °C, pH 6.0–8.0 and 2–15 dGH, with an 80 × 30 cm minimum footprint (Seriously Fish). Keep these two reference ranges separate.',
+    feedingNote: 'Offer quality sinking catfish pellets/wafers and a varied diet including suitable frozen/live foods such as bloodworm or Tubifex. Make sure the Cory receives its own food.',
     profile: {
-      identification: '', origin: '', habitat: '', aquariumRequirements: '',
-      suitableTankmates: '', incompatibleSpecies: '', commonProblems: '',
-      communitySuitability: { verdict: 'Conditional', reason: '' },
-      reproduction: { breedingConditions: '', eggsOrYoung: '', parentalCare: '' },
-      southAfricaStatus: '', researchStatus: ''
+      identification: 'Armoured Corydoradinae catfish long known in the aquarium trade as Corydoras aeneus. The current accepted name used here is Osteogaster aenea; Corydoras aeneus is retained as a searchable former combination. Commercial fish sold under the old name may include similar taxa, so supplier labels alone do not guarantee identity.',
+      origin: 'Described from Trinidad. A much wider South American distribution is reported, but the apparent range may represent a complex of similar species rather than one confirmed taxon.',
+      habitat: 'Freshwater bottom-dweller. Aquarium provision should include a clean, well-oxygenated bottom area, fine sand or smooth rounded gravel, and secure cover. A precise species-specific wild habitat description still needs corroboration.',
+      aquariumRequirements: 'Specialist aquarium-care reference: minimum footprint 80 × 30 cm (about 72 L); 21–27 °C, pH 6.0–8.0 and 2–15 dGH. Fine sand is preferred; smooth rounded gravel is acceptable only if clean and not abrasive. Provide shelter/cover, a group of at least six conspecifics and well-oxygenated water. Maintain good bottom hygiene to protect barbels. A specific filter type, turnover rate and preferred current speed have not yet been established from the cited sources.',
+      suitableTankmates: 'Peaceful community fish occupying other levels and sharing compatible water conditions. Select other Corydoras carefully; avoid mixing uncertain commercial forms if maintaining a confirmed conspecific group matters.',
+      incompatibleSpecies: 'Avoid aggressive bottom-dwellers, large predators, sharp/abrasive substrate and tankmates that monopolise sinking food. It is not a cleaner fish and must receive a complete diet.',
+      commonProblems: 'Trade-name identity confusion; inadequate group size; dirty or abrasive substrate; barbel damage; insufficient oxygenation; and being left to subsist on food scraps. Check breathing, barbels, body condition and ability to forage.',
+      communitySuitability: {
+        verdict: 'Yes',
+        reason: 'Peaceful and gregarious in a compatible community when there is sufficient floor space, clean soft/smooth substrate, good oxygenation and a proper group. Confirm the identity of commercial stock and match water conditions.'
+      },
+      reproduction: {
+        breedingConditions: 'Condition a group with varied foods. A commonly reported approach is about two males per female, followed by a large 50–70% cooler-water change when females are full of eggs; increase oxygenation and water movement during the spawning response. Treat exact triggers as husbandry guidance rather than a guaranteed formula.',
+        eggsOrYoung: 'Eggs are attached to glass, fine-leaved plants or spawning mops. Incubation is normally around 3–4 days; after yolk absorption, fry require appropriately tiny foods and clean, well-oxygenated water.',
+        parentalCare: 'No parental care. Adults may eat eggs; remove adults after spawning or transfer eggs carefully to a similarly oxygenated rearing container.'
+      },
+      southAfricaStatus: 'South African import, possession and invasive-species status has not been checked for this profile. Do not infer legality from aquarium-trade availability.',
+      researchStatus: 'Existing species research has been reallocated into the correct profile fields. Independent corroboration, exact commercial-stock identity, South African legal review and final publication review remain outstanding.'
     },
     expandedResearch: {
-      lifespan: '', feedingInNature: '', feedingInAquarium: '', behaviour: '',
-      aquariumSetup: '', sexing: '', healthAndQuarantine: '', conservationAndSourcing: '',
-      evidenceNotes: '', sources: []
+      lifespan: 'A reliable species-specific aquarium lifespan was not established in the sources checked. Avoid attaching a generic Corydoras lifespan without qualification, particularly while commercial-stock identity may be uncertain.',
+      feedingInNature: 'A bottom-foraging omnivore. Specialist Corydoradinae references describe small invertebrates and other edible material taken from or near the substrate; a more precise species-specific diet account remains to be corroborated.',
+      feedingInAquarium: 'Provide a complete sinking diet, including quality catfish pellets or wafers and appropriately sized frozen/live foods such as bloodworm or Tubifex. Feed deliberately, including after lights dim if needed. It is not an aquarium cleaner and must not live on leftovers.',
+      behaviour: 'Peaceful and gregarious. Aim for at least six of the same confirmed type; do not count unrelated Cory species as substitutes for a conspecific group. Mature females tend to be larger and broader-bodied; males are generally slimmer. Commercial labels may cover more than one similar taxon.',
+      aquariumSetup: 'Use an 80 × 30 cm or larger footprint, fine sand where possible, or smooth clean rounded gravel, with shelter and well-oxygenated water. Protect barbels from abrasive substrate and keep the bottom clean without removing all cover. A precise filter model, flow rate or current preference remains unverified.',
+      sexing: 'Mature females tend to be larger and broader when viewed from above; males are generally slimmer. Sexing young or underconditioned fish is unreliable.',
+      healthAndQuarantine: 'Check barbels, body condition, breathing and ability to forage. Damaged barbels may indicate unsuitable substrate or poor bottom hygiene. Quarantine new arrivals and verify trade identity where possible; similar species may be mixed in commercial lines.',
+      conservationAndSourcing: 'Commercially farmed specimens are common, but exact origins and identity of fish sold under the old name Corydoras aeneus can be unclear. Ask suppliers for breeding and identity details. South African import/possession status remains unchecked.',
+      evidenceNotes: 'Seriously Fish aquarium-care recommendation: 80 × 30 cm footprint, 21–27 °C, pH 6.0–8.0 and 2–15 dGH. FishBase species-environment data: 20–28 °C, pH 6.0–8.0 and 5–19 dGH. These are different reference types and must not be merged into one aquarium range. Accepted name used here: Osteogaster aenea; Corydoras aeneus is the familiar former combination. Substrate guidance and oxygenation are populated; exact filtration specification/current preference and precise wild habitat still need corroboration.',
+      sources: [
+        { label: 'Seriously Fish — Bronze Cory (Osteogaster aenea)', url: 'https://www.seriouslyfish.com/species/osteogaster-aenea/' },
+        { label: 'FishBase — Osteogaster aenea (environment data, not aquarium-care range)', url: 'https://www.fishbase.org/summary/Osteogaster-aenea' },
+        { label: 'ScotCat — Osteogaster aenea factsheet', url: 'https://www.scotcat.com/factsheets/osteogaster_aenea.html' }
+      ]
     },
-    evidenceUrl: '', evidenceLabel: '', evidenceLevel: 'Moderate',
+    evidenceUrl: 'https://www.seriouslyfish.com/species/osteogaster-aenea/',
+    evidenceLabel: 'Seriously Fish — species profile', evidenceLevel: 'Moderate',
     status: 'Research preview — not yet published'
   },
   {
