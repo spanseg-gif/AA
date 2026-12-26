@@ -59,6 +59,18 @@ test('every canonical fish is constructed from the register and receives a photo
   assert.match(app, /<FishPhotoSlot record=\{record\} \/>/);
 });
 
+test('all 733 fish receive a standard research profile and visible checklist', () => {
+  const profiles = fs.readFileSync(path.join(root, 'src/data/fish-research-profiles.ts'), 'utf8');
+  assert.match(catalogue, /FISH_RESEARCH_PROFILES\[entry\.id\] \|\| createPendingFishResearchProfile\(entry\.id\)/);
+  assert.match(catalogue, /researchChecklist: FISH_RESEARCH_CHECKLIST\.map/);
+  assert.match(profiles, /export const FISH_RESEARCH_CHECKLIST = \[/);
+  assert.match(profiles, /adult length and body mass/i);
+  assert.match(profiles, /South African import, possession, collection/i);
+  assert.match(app, /Required research checklist/);
+  assert.match(app, /record\.researchProfile\.researchChecklist/);
+  assert.match(profiles, /verdict: 'Yes' \| 'Conditional' \| 'No' \| 'Not assessed'/);
+});
+
 test('fish directory exposes all records and selected profiles render their research', () => {
   assert.match(app, /record\.domain === 'Organisms' && record\.status !== 'legal-review' && categoryMatch && record\.subcategory === activeDirectoryGroup && waterMatch/);
   assert.match(app, /record\.commonName, record\.scientificName \|\| '', \.\.\.record\.aliases/);
