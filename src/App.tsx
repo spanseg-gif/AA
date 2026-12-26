@@ -757,10 +757,10 @@ function App() {
                                           if (/\\b(juvenile|juveniles|subadult|growing young)\\b/.test(text)) return 'Juvenile feeding frequency';
                                           if (/\\b(breeding condition|conditioning|spawning|recovery feeding)\\b/.test(text)) return 'Breeding and recovery feeding';
                                           if (/\\b(once daily|once per day|twice daily|two feeds|two feedings|feeds per day|feeding frequency|adult maintenance)\\b/.test(text)) return 'Adult feeding frequency';
+                                          if (/\\b(underfeed|overfeed|hollow belly|weight loss|thin(?:ner)?|loses condition|poor growth|misses meals|feeding difficulty|bloating|accumulating debris|deteriorating water quality)\\b/.test(text)) return 'Signs of underfeeding and overfeeding';
+                                          if (/\\b(outcompet|monopolis|feeding access|all individuals|all fish feed|every fish|faster tankmates|slower fish|shy fish|multiple feeding points|more than one feeding point|spread food)\\b/.test(text)) return 'Ensuring every fish gets food';
                                           if (/\\b(portion|portions|amount to feed|feeding amount|body condition)\\b/.test(text)) return 'Portion sizes';
                                           if (/\\b(leftover|uneaten|remove uneaten|food removal|food accumulation|food decay)\\b/.test(text)) return 'Feeding duration and leftovers';
-                                          if (/\\b(underfeed|overfeed|hollow belly|weight loss|poor growth|misses meals|feeding difficulty)\\b/.test(text)) return 'Signs of underfeeding and overfeeding';
-                                          if (/\\b(outcompet|monopolis|feeding access|all individuals|all fish feed|every fish|faster tankmates|slower fish|shy fish)\\b/.test(text)) return 'Ensuring every fish gets food';
                                           if (/\\b(pellet|tablet|wafer|flake|granul|powdered|food size|food sized|thaw|crush|mouth size)\\b/.test(text)) return 'Food size and preparation';
                                           if (/\\b(sinking|bottom|midwater|surface|water column|feeding point|feeding location)\\b/.test(text)) return 'Feeding location, delivery and behaviour';
                                           if (/\\b(natural diet|wild gut|wild food|insect larva|insect larvae|worms|crustacean|zoobenthos|omnivor|foraging|bottom-forager)\\b/.test(text)) return 'Natural diet and suitable foods';
@@ -777,16 +777,13 @@ function App() {
                                               label: categoryNumber === 6 ? feedingCategoryForText(part) : label,
                                               value: part
                                             })));
-                                        const feedingSubcategoryFor = (rawLabel: string, value: string) => {
-                                          const normalised = (rawLabel + ' ' + value).toLowerCase();
-                                          return feedingCategoryForText(normalised);
-                                        };
+                                        const feedingSubcategoryFor = (value: string) => feedingCategoryForText(value);
                                         const noteEntries = notes.flatMap((note, noteIndex) => note.notes.flatMap((item, itemIndex) => {
                                           const colon = item.indexOf(':');
                                           const rawLabel = colon > 0 && colon < 90 ? item.slice(0, colon).trim() : '';
                                           const rawValue = colon > 0 && colon < 90 ? item.slice(colon + 1).trim() : item;
                                           return readableParts(rawValue).map((part, partIndex) => {
-                                            const label = categoryNumber === 6 ? feedingSubcategoryFor(rawLabel, part) : rawLabel;
+                                            const label = categoryNumber === 6 ? feedingSubcategoryFor(part) : rawLabel;
                                             return {
                                               key: note.section + '-' + noteIndex + '-' + itemIndex + '-' + partIndex,
                                               label: label ? capitaliseEntry(label) : '',
