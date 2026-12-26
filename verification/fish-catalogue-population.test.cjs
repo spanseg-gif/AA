@@ -184,6 +184,12 @@ test('expanded fish profiles render readable one-answer-per-entry blocks without
   assert.ok(app.includes('capitaliseInitial(prefix, text)') && app.includes('capitaliseInitial(\'\', text)'), 'Sentence beginnings must be capitalised consistently');
   assert.ok(app.includes('notes.flatMap((note, noteIndex) => note.notes.flatMap'));
   assert.ok(app.includes('const feedingCategoryForText = (value: string) =>'), 'Feeding text must be routed into the approved subcategories');
+  assert.ok(app.includes('const feedingGroups = categoryNumber === 6'), 'All feeding entries must be grouped beneath their subcategory headings');
+  assert.ok(app.includes('feedingGroups.map(group =>'), 'Grouped feeding entries must be rendered in the expanded profile');
+  assert.ok(app.includes('feedingSubcategoryFor(part)'), 'Each sentence must be classified from its own content, not its old broad heading');
+  assert.ok(app.includes('no reliable species-specific diet or health profile'), 'Unverified diet disclaimers must not be presented as feeding advice');
+  for (const label of ['Natural diet and suitable foods','Adult feeding frequency','Juvenile feeding frequency','Fry feeding frequency and first foods','Breeding and recovery feeding','Portion sizes','Feeding duration and leftovers','Food size and preparation','Feeding location, delivery and behaviour','Food variety and nutritional balance','Ensuring every fish gets food','Signs of underfeeding and overfeeding','Species-specific feeding cautions']) assert.ok(app.includes(`return '${label}'`), `Missing display routing for ${label}`);
+
   assert.ok(app.includes("return 'Adult feeding frequency'"), 'Adult feeding schedules must have their own subcategory');
   assert.ok(app.includes("return 'Juvenile feeding frequency'"), 'Juvenile feeding guidance must have its own subcategory');
   assert.ok(app.includes("return 'Fry feeding frequency and first foods'"), 'Fry guidance must have its own subcategory');
