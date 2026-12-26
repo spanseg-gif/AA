@@ -1113,3 +1113,5 @@
 .organism-list-copy{display:grid;gap:3px;min-width:0;flex:1}
 .organism-list-copy em{font-size:.78rem;font-weight:400;color:#647a7c;overflow-wrap:anywhere}
 .water-type-pending{font-size:.68rem;color:#8a641c;font-weight:650}
+
+.catalogue-total-count{align-self:center;white-space:nowrap;padding:7px 11px;border-radius:999px;background:#e8f3ef;color:#245b54;font-size:.8rem;font-weight:750}
