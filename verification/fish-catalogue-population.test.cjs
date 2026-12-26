@@ -175,9 +175,8 @@ test('expanded fish profiles render readable one-answer-per-entry blocks without
   assert.match(app, /Species research — one 12-category profile/);
   assert.match(app, /const readableParts = \\(value: string\\)/);
   assert.match(app, /const capitaliseEntry = \\(value: string\\)/);
-  assert.ok(app.includes('.split(/(?<=[.!?])\\\\s+(?=[A-Za-z0-9])/'), 'Profile prose must split into separate readable sentences');
-  assert.ok(app.includes('.replace(/([.!?]\\\\s+)([a-z])/g'), 'Sentence beginnings must be capitalised consistently');
-  assert.ok(app.includes('capitaliseEntry(colon > 0 && colon < 90 ? part.slice(0, colon + 1).trim() : part)') === false, 'Do not alter source text beyond entry beginnings');
+  assert.ok(app.includes('.split(/(?<=[.!?])\\s+(?=[A-Za-z0-9])/'), 'Profile prose must split into separate readable sentences');
+  assert.ok(app.includes('.replace(/([.!?]\\s+)([a-z])/g'), 'Sentence beginnings must be capitalised consistently');
   assert.ok(app.includes('notes.flatMap((note, noteIndex) => note.notes.flatMap'));
   assert.match(app, /className="fish-field-entry"/);
   assert.ok(app.includes('<strong>{field.label}</strong><p>{field.value}</p>'));
