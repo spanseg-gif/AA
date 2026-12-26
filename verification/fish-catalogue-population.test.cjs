@@ -256,7 +256,10 @@ test('expanded fish profiles render readable one-answer-per-entry blocks without
   assert.ok(app.includes('const isCorydoradinaeProfile = /^(hoplisoma-|brochis-|gastrodermus-|osteogaster-|corydoras-|aspidoras-|scleromystax-)/.test(profile.id)'), 'Corydoradinae profiles must receive category clarity rules');
   assert.ok(app.includes("profile.id === 'orange-laser-cory-trade'"), 'Corydoras trade-code entries must receive the same category clarity rules');
   assert.ok(app.includes("if (/female/.test(label)) return 'Adult female size';\n                                            if (/male/.test(label)) return 'Adult male size';"), 'Female and male size labels must not be confused');
-  assert.ok(app.includes('[1, 3, 4, 5, 7, 9].includes(categoryNumber)'), 'Duplicate profile summaries must be suppressed when detailed category notes exist');
+  assert.ok(app.includes('[1, 2, 3, 4, 5, 7, 9].includes(categoryNumber)'), 'Duplicate profile summaries must be suppressed when detailed category notes exist');
+  const sharedCorySpecial = data.slice(data.indexOf('const CORYDORADINAE_GROUP_RESEARCH'), data.indexOf('const CORYDORAS_SPECIES_RESEARCH'));
+  assert.ok(!/Important species-specific warnings|Black Venezuela|Orange Venezuela/.test(sharedCorySpecial), 'Species and trade-form warnings must not leak from the shared Corydoradinae template');
+  assert.ok(data.includes('Small adult size does not make this species safe with predatory tankmates') && data.includes('Its tiny adult size and midwater behaviour do not make this species safe'), 'Pygmaeus and Hastatus warnings must live in their own species profiles');
   assert.ok(app.includes('const waterParameterLabel = (rawLabel: string)'), 'Water parameters must be grouped under consistent labels');
   assert.ok(app.includes('const expandWaterParameterItem = (rawLabel: string, rawValue: string)'), 'Combined water notes must be split into individual parameters');
   assert.ok(app.includes('const structuredGroups = [2, 3, 4, 5].includes(categoryNumber)'), 'Physical, aquarium, water and substrate entries must be grouped');
