@@ -30,6 +30,19 @@ Date: 2026-12-26
 - Brackish-assigned records: **16**; Marine-assigned records: **7**.
 - Corydoras & Aspidoras group: **23** listings.
 - All 733 fish have a photo slot in the listing and individual entry.
+
+## Photograph allocation checkpoint — 2026-12-26
+
+| Photo state | Fish | Display behaviour |
+|---|---:|---|
+| Cleared, attributed photographs assigned | 27 | The photograph is displayed in the listing and entry. |
+| No cleared photograph assigned | 706 | The slot displays **Photo coming soon**. |
+| **Total fish photo slots** | **733** | One reserved slot per canonical fish listing. |
+
+- The 27 currently cleared assignments comprise 26 fish-specific records in `research-image-candidates.json` and the cleared Bronze Cory photograph in the original fish preview source.
+- The 26 candidate assignments each have an image URL, source URL, credit and licence recorded, and their IDs match canonical fish IDs in this register.
+- Other legacy preview image URLs are not displayed as cleared photographs unless the required cleared status and attribution are present. They continue to show **Photo coming soon**.
+- This is an allocation/metadata check, not a claim that all 27 remote image URLs have been visually re-opened and re-verified in the live browser during this checkpoint.
 - Duplicate ID audit: **0 remaining**.
 - Duplicate common-name audit: **0 remaining**.
 
