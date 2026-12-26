@@ -691,3 +691,11 @@ Added a dedicated **Outstanding Work** navigation entry and Project Progress pag
 - **Source commits:** `da33c2b685da095b98e2468b28627a765b14b67f` (Bronze Cory content); `7f87cb2dabc7d6fe356d8a59bacf630c109f6e99` (fish display grouping); `c4cea49d722c9f10ebae8cf3c31aec9347544962` (short description refinement).
 - **Verification:** source updates committed to `main`. Automated build, GitHub Pages deployment, live commit verification and visual mobile/desktop review are pending. Do not mark deployed until those checks pass.
 - **Status:** Implemented in source; automated verification pending.
+
+
+## 26 December 2026 — Mandatory fish research standard expanded
+- [x] Defined the new four-part fish dossier standard: Tank Fit & Environment; Social & Behaviour Profile; Care, Diet & Health; Breeding & Fry Rearing.
+- [x] Extended the shared fish-profile requirements display so every fish catalogue record presents the full checklist, using existing profile fields where available and explicit “Not yet verified” placeholders where evidence is absent.
+- [x] Preserved the existing Corydoras/Aspidoras and Pleco-specific extraction handling.
+- [ ] This is a schema/display and research-standard change, not proof that all 626 fish have species-specific evidence populated.
+- [ ] Build, GitHub Actions deployment, live page and rendered fish profiles must be verified before marking the update deployed.
