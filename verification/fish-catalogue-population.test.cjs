@@ -138,6 +138,14 @@ test('detailed Corydoras size notes replace the broad profile summary instead of
   assert.match(data, /'hoplisoma-metae': \{[\s\S]*?Adult size — male:[\s\S]*?Adult size — female:/);
 });
 
+
+test('Corydoradinae beginner feeding guidance appears once under Feeding, not Health cautions', () => {
+  assert.match(app, /6: categoryNumber === 6 && profile\.dietAndHealth\.startsWith\('Beginner food suggestions only'\) \? \[\['Feeding guidance', profile\.dietAndHealth\.replace/);
+  assert.match(app, /10: profile\.dietAndHealth\.startsWith\('Beginner food suggestions only'\) \? \[\] : \[\['Health, handling and husbandry cautions', profile\.dietAndHealth\]\]/);
+  assert.match(app, /isCorydoradinaeProfile && categoryNumber === 6 \? <ul className="fish-profile-bullets">\{readableParts\(field\.value\)\.map/);
+  assert.match(data, /Beginner food suggestions only: offer appropriately sized sinking prepared foods as a staple, with suitable small live or frozen invertebrate foods for variety\. These are food types, not required products or brands\. Ensure every fish gets food/);
+});
+
 test('mobile navigation menu can scroll to every navigation item', () => {
   assert.match(css, /\.sidebar\{[^}]*overflow-y:auto/);
   assert.match(css, /overscroll-behavior-y:contain/);
