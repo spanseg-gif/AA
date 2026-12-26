@@ -118,6 +118,7 @@ test('all 733 canonical fish are accessible together before research continues',
   assert.match(app, /All Fish Listings[\s\S]*?Complete fish inventory across Freshwater, Marine, Brackish and water-type-pending records/);
   assert.match(app, /\{visibleFishGroupRecords\.length\} of \{FISH_CATALOGUE_RECORDS\.length\} fish listings/);
   assert.match(app, /\['All Fish Listings', \.\.\.currentCategory\.subcategories/);
+  assert.match(app, /item === 'All Fish Listings' \? `\\$\{FISH_CATALOGUE_RECORDS\.length\} fish listings · all water types`/);
 });
 
 test('Corydoradinae group findings are applied to all relevant Corydoras profiles without clearing species-specific research', () => {
