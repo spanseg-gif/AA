@@ -755,12 +755,7 @@ function App() {
                                         // Only sentence starts are changed; scientific names, abbreviations and measurements retain their case.
                                         const capitaliseInitial = (prefix: string, text: string) =>
                                           /^pH(?:\b|$)/.test(text) ? prefix + text : prefix + text.charAt(0).toUpperCase() + text.slice(1);
-                                        const escapeProfileSource = (source: string) => source.replace(/[.*+?^${}()|[\]\\]/g, '\\const cleanProfileFact = (value: string) => value
-                                          .replace(/\b(?:Seriously Fish|FishBase|Glass & Gill|The Australian Museum|Australian Museum)\s+describes?\s+(?:this species|the species)\s+as\s+/gi, '')
-                                          .replace(/\b(?:Seriously Fish|FishBase|Glass & Gill|The Australian Museum|Australian Museum)\s+describes?\s+([A-Z][a-z]+)\s+as\s+/g, '$1 are ')
-                                          .replace(/\b(?:Seriously Fish|FishBase|Glass & Gill|The Australian Museum|Australian Museum)\s+(?:also\s+)?(?:records?|lists?|reports?|recommends?|notes?|states?|indicates?|confirms?|distinguishes?)\s+/gi, '')
-                                          .replace(/\b(?:according to|as reported by|as described by|as noted by)\s+(?:Seriously Fish|FishBase|Glass & Gill|The Australian Museum|Australian Museum)\b[:,]?\s*/gi, '')
-                                          .replace(/\s*\((?:according to )?(?:Seriously Fish|FishBase|Glass & Gill|The Australian Museum|Australian Museum)\)\s*/gi, ' ');');
+                                        const escapeProfileSource = (source: string) => source.replace(/[.*+?^$()|[\]\\]/g, '\\$&');
                                         const profileSourceNames = [...new Set([
                                           ...(profile.sources || []).map(source => source.label.split(/\s+[—–]\s+/)[0].trim()),
                                           'Seriously Fish','FishBase','ScotCat','Glass & Gill','The Australian Museum','Australian Museum',
@@ -780,11 +775,11 @@ function App() {
                                             .replace(attribution, '')
                                             .replace(sourceVerb, '')
                                             .replace(sourceNames, '')
-                                            .replace(/\\b(?:the )?(?:species care guide|species factsheet|species database|species account|aquarium publication)\\s+(?:also\\s+)?(?:records?|lists?|reports?|recommends?|notes?|states?|indicates?|confirms?|describes?|gives?|shows?|suggests?)\\s+/gi, '')
-                                            .replace(/\\b(?:the )?(?:species care guide|species factsheet|species database|species account|aquarium publication)\\b/gi, '')
-                                            .replace(/\\s+([,.;:])/g, '$1')
-                                            .replace(/([,;])\\s*(?:and|or)\\s*(?=[.;,])/gi, '$1 ')
-                                            .replace(/\\s{2,}/g, ' ')
+                                            .replace(/\b(?:the )?(?:species care guide|species factsheet|species database|species account|aquarium publication)\s+(?:also\s+)?(?:records?|lists?|reports?|recommends?|notes?|states?|indicates?|confirms?|describes?|gives?|shows?|suggests?)\s+/gi, '')
+                                            .replace(/\b(?:the )?(?:species care guide|species factsheet|species database|species account|aquarium publication)\b/gi, '')
+                                            .replace(/\s+([,.;:])/g, '$1')
+                                            .replace(/([,;])\s*(?:and|or)\s*(?=[.;,])/gi, '$1 ')
+                                            .replace(/\s{2,}/g, ' ')
                                             .trim();
                                         };
                                         const capitaliseEntry = (value: string) => cleanProfileFact(value)
