@@ -100,12 +100,13 @@ function FishPhotoSlot({ record, compact = false }: { record: CanonicalCatalogue
   const [failed, setFailed] = useState(false);
   const hasAttribution = Boolean(record.imageUrl && record.imageSourceUrl && record.imageCredit && record.imageLicense);
   const cleared = record.imageStatus === 'cleared' && hasAttribution;
+  const Wrapper = compact ? 'span' : 'div';
   return (
-    <div className={compact ? 'fish-photo-slot fish-photo-slot-compact' : 'fish-photo-slot'} aria-label={'Photo area for ' + record.commonName + ' (' + (record.scientificName || 'scientific name pending') + ')'}>
+    <Wrapper className={compact ? 'fish-photo-slot fish-photo-slot-compact' : 'fish-photo-slot'} aria-label={'Photo area for ' + record.commonName + ' (' + (record.scientificName || 'scientific name pending') + ')'}>
       {cleared && !failed
         ? <img src={record.imageUrl} alt={record.commonName + ' (' + (record.scientificName || '') + ')'} loading="lazy" onError={() => setFailed(true)} />
         : <span>Photo coming soon</span>}
-    </div>
+    </Wrapper>
   );
 }
 
