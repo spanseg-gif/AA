@@ -30,7 +30,7 @@ export type FishPreviewRecord = {
   };
   evidenceUrl: string;
   evidenceLabel: string;
-  evidenceLevel: 'Moderate';
+  evidenceLevel?: 'Moderate';
   status: 'Research preview — not yet published';
 };
 
