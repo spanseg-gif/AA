@@ -1132,3 +1132,16 @@ The current register version is 2.4. This version number identifies the controll
 ## Current homepage requirement clarification — 24 December 2026
 
 This dated clarification supersedes any earlier five-selection language retained in historical sections or dated notes: the homepage has exactly three water-type entry points (Fresh Water, Marine Water and Brackish Water). Food is a separate South African food section. Chemistry is a separate knowledge/tool area, and cycling belongs under My Aquarium → Beginner Setups. Marine includes corals.
+
+
+## 71. Mandatory fish profile information — user-approved update, 26 December 2026
+
+The mandatory fish profile standard is expanded and supersedes any shorter generic fish-care checklist. Apply it to every canonical fish record, including existing freshwater, brackish and marine records.
+
+Required sections:
+1. **Tank Fit & Environment:** adult size and bioload; minimum dimensions and footprint; pH, GH, KH, TDS, temperature/salinity and swing sensitivity; flow and oxygenation; substrate, aquascape, cover and lighting.
+2. **Social & Behaviour Profile:** temperament and hierarchy; social system and minimum group/sex ratio; compatibility by adult size, predation, activity zone, feeding competition and water chemistry, including shrimp/snails; activity cycle and startle/hiding response.
+3. **Care, Diet & Health:** feeding guild and natural/practical diet; prepared/live/frozen food acceptance; lifespan and growth rate; quarantine, disease and verified medication sensitivities; wild/captive-bred sourcing, conservation and current South African legal/invasive context.
+4. **Breeding & Fry Rearing:** reproductive mode; maturity and sexing; conditioning/pairing/sex ratios; spawning triggers; egg/fry development and parental care, predation/fungus risks; first foods, fry-safe filtration, grow-out, grading and rehoming capacity.
+
+Each field must be evidence-backed or explicitly marked not yet verified/not applicable. Juvenile shop size must never substitute for adult size. Distinguish preferred ranges from tolerance limits and record source conflicts. Shared UI fields are a presentation requirement only; they do not imply that all 626 fish records have been researched to this standard. Catalogue counts and profile-completion counts must remain separate.
