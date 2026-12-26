@@ -858,7 +858,7 @@ function App() {
                                             : [{ label: categoryNumber === 6 ? feedingSubcategoryFor(rawValue) : normaliseCoryLabel(categoryNumber, rawLabel), value: rawValue }];
                                           return expanded.flatMap((entry, expandedIndex) => readableParts(entry.value).map((part, partIndex) => ({
                                             key: note.section + '-' + noteIndex + '-' + itemIndex + '-' + expandedIndex + '-' + partIndex,
-                                            label: entry.label ? capitaliseEntry(entry.label) : '',
+                                            label: categoryNumber === 6 ? capitaliseEntry(feedingSubcategoryFor(part)) : entry.label ? capitaliseEntry(entry.label) : '',
                                             value: capitaliseEntry(part)
                                           })));
                                         })));
