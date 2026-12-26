@@ -148,3 +148,11 @@ test('Corydoradinae group findings are applied to all relevant Corydoras profile
   assert.doesNotMatch(app, /Research fields in this category|fish-template-fields-heading/);
   assert.ok(!catalogue.includes("entry.id !== 'aspidoras-raimundi' ? createCorydoradinaeResearchProfile('aspidoras-raimundi')"));
 });
+
+
+test('Corydoras detail pages use one green field list per category without repeating profile summaries', () => {
+  assert.match(app, /Species research — one 12-category profile/);
+  assert.match(app, /isCorydorasProfile && notes\.length > 0 \? \[\] : \(mappedFields\[categoryNumber\] \|\| \[\]\)/);
+  assert.match(app, /fish-applied-research-note fish-field-list/);
+  assert.match(app, /notes\.flatMap\(note => note\.notes\.map/);
+});
