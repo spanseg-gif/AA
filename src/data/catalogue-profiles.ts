@@ -196,13 +196,13 @@ export const CATALOGUE_DETAILED_PROFILES: Record<string, CatalogueDetailedProfil
     imageReviewedAt: '2026-12-20',
     imageNotes: 'A taxonomic paper and hobbyist photos were found, but no image with a verified reuse licence was assigned.',
     profile: {
-      identification: 'Small Aspidoras armoured catfish. Seriously Fish identifies the aquarium-trade form as C125. The 2022 taxonomic revision treats Aspidoras spilotus as a synonym of A. raimundi.',
+      identification: 'Aspidoras raimundi is a small armoured catfish in the distinct Aspidoras genus (family Callichthyidae, subfamily Corydoradinae), closely related to but not interchangeable with Corydoras-group genera. The aquarium-trade form is C125. The 2022 taxonomic revision treats A. spilotus and A. menezesi as synonyms of A. raimundi; retain those names as search aliases, not separate species.',
       origin: 'Northern and northeastern Brazil, including the Parnaíba basin and coastal drainages in Ceará; the 2022 revision reports a wider set of northeastern Brazilian basins.',
-      habitat: 'Freshwater creeks and river drainages. FishBase classifies it as benthopelagic and facultatively air-breathing.',
-      aquariumRequirements: 'Seriously Fish reference: 60 × 30 cm base; 20–25 °C, pH 6.0–7.5 and 2–12 dGH. Use fine sand or clean rounded gravel, cover and stable, clean water. Do not add it to a biologically immature aquarium.',
-      suitableTankmates: 'Peaceful, small fish with compatible water requirements; maintain a conspecific group. Species-specific community trials remain limited.',
+      habitat: 'Freshwater creeks and coastal river drainages in northern and northeastern Brazil, including the Parnaíba basin and Ceará. FishBase classifies it as benthopelagic and facultatively air-breathing. Aspidoras species are Brazilian endemics; habitat and range must be recorded species by species rather than generalized to all shallow streams.',
+      aquariumRequirements: 'Species-specific Seriously Fish reference: 60 × 30 cm base; 20–25 °C, pH 6.0–7.5 and 2–12 dGH. Use fine sand or clean rounded gravel, cover and stable, clean, well-oxygenated water. Do not add it to a biologically immature aquarium. Do not apply a generic 22–26 °C range to every Aspidoras species; consult the individual species profile.',
+      suitableTankmates: 'Peaceful, small fish with compatible water requirements; maintain a conspecific group. Seriously Fish recommends a group of 4–6 for A. raimundi. Larger or boisterous tankmates may outcompete it for sinking foods. Species-specific community trials remain limited.',
       incompatibleSpecies: 'Large predators, aggressive fish and tankmates that compete strongly for food or require incompatible water conditions.',
-      commonProblems: 'Unstable water and immature aquaria are highlighted risks. Misidentification may occur where A. spilotus is used as a separate label. Adult size reports conflict between FishBase (3.3 cm SL) and Seriously Fish (about 4.5 cm SL).',
+      commonProblems: 'Unstable water and immature aquaria are highlighted risks. Misidentification may occur where A. spilotus or A. menezesi is used as a separate label; the 2022 revision places both in synonymy with A. raimundi. Adult-size reports conflict between FishBase (3.3 cm SL) and Seriously Fish (about 4.5 cm SL); retain standard-length units and source attribution.',
       communitySuitability: { verdict: 'Conditional', reason: 'Likely suitable only with small peaceful tankmates in a mature, stable aquarium; detailed species-specific compatibility evidence is limited.' },
       reproduction: {
         breedingConditions: 'Species-specific captive breeding conditions were not established in the reviewed sources.',
@@ -210,7 +210,7 @@ export const CATALOGUE_DETAILED_PROFILES: Record<string, CatalogueDetailedProfil
         parentalCare: 'Parental care after spawning is not described in the reviewed species-specific sources.'
       },
       southAfricaStatus: 'South African import, possession and invasive-species status has not been checked for this profile.',
-      researchStatus: 'Research candidate based on FishBase, Seriously Fish and the 2022 taxonomic revision. Adult-size conflict, image licensing, breeding detail and South African legal review remain outstanding.'
+      researchStatus: 'Species-level research candidate based on FishBase, Seriously Fish and the 2022 peer-reviewed taxonomic revision. Do not generalize genus-level size or water parameters to this species. Adult-size conflict, image licensing, breeding detail and South African legal review remain outstanding.'
     }
   },
   'gastrodermus-pygmaeus': {
