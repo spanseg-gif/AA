@@ -719,7 +719,11 @@ function App() {
                                         };
                                         const notes = (profile.appliedResearchNotes || []).filter(note => {
                                           const label = note.section.toLowerCase();
-                                          return (categoryNumber === 3 && label.includes('adult size')) ||
+                                          // Prefer exact approved template-category placement. The legacy
+                                          // keyword checks remain for older research notes until migrated.
+                                          return note.section === section.section ||
+                                            note.section.startsWith(section.section + ' ') ||
+                                            (categoryNumber === 3 && label.includes('adult size')) ||
                                             (categoryNumber === 5 && (label.includes('substrate') || label.includes('respiration') || label.includes('oxygen'))) ||
                                             (categoryNumber === 7 && label.includes('social')) ||
                                             (categoryNumber === 9 && (label.includes('breeding') || label.includes('reproduction'))) ||
