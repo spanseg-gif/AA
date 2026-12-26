@@ -817,11 +817,11 @@ function App() {
                                         const isUnverifiedSexSpecificSize = (label: string, value: string) => {
                                           if (hasVerifiedSexSpecificSizeEvidence) return false;
                                           const combined = (label + ': ' + value).toLowerCase();
-                                          return /adult\\s+(?:male|female)\\s+size|adult\\s+size\\s*[—:-]\\s*(?:male|female)|(?:males?|females?)\\b[^.!?;]{0,100}\\b\\d+(?:\\.\\d+)?\\s*(?:mm|cm|inches|inch)\\b|\\b\\d+(?:\\.\\d+)?\\s*(?:mm|cm|inches|inch)\\b[^.!?;]{0,100}\\b(?:males?|females?)\\b|(?:males?|females?)\\s+(?:grow|reach|become|are|can be|tend to be)\\s+(?:significantly\\s+)?(?:larger|smaller|longer|shorter)\\b/i.test(combined);
+                                          return /adult\s+(?:male|female)\s+size|adult\s+size\s*[—:-]\s*(?:male|female)|(?:males?|females?)\b[^.!?;]{0,100}\b\d+(?:\.\d+)?\s*(?:mm|cm|inches|inch)\b|\b\d+(?:\.\d+)?\s*(?:mm|cm|inches|inch)\b[^.!?;]{0,100}\b(?:males?|females?)\b|(?:males?|females?)\s+(?:grow|reach|become|are|can be|tend to be)\s+(?:significantly\s+)?(?:larger|smaller|longer|shorter)\b/i.test(combined);
                                         };
                                         const normaliseSexDifferenceText = (value: string) => value
-                                          .replace(/males?\\s+grow\\s+larger\\s+and\\s+females?\\s+become\\s+rounder/gi, 'Females become rounder')
-                                          .replace(/females?\\s+(?:tend to be\\s+)?larger and broader-bodied than males?/gi, 'Females may be broader-bodied than males');
+                                          .replace(/males?\s+grow\s+larger\s+and\s+females?\s+become\s+rounder/gi, 'Females become rounder')
+                                          .replace(/females?\s+(?:tend to be\s+)?larger and broader-bodied than males?/gi, 'Females may be broader-bodied than males');
                                         const normaliseCoryLabel = (category: number, rawLabel: string) => {
                                           const label = rawLabel.toLowerCase();
                                           if (category === 2) {
@@ -853,11 +853,11 @@ function App() {
                                           );
                                         });
                                         const noteEntries = deduplicateEntries(notes.flatMap((note, noteIndex) => note.notes.flatMap((item, itemIndex) => {
-                                          if (categoryNumber === 2 && isUnverifiedSexSpecificSize('', item)) {
+                                          if (isUnverifiedSexSpecificSize('', item)) {
                                             const shapeOnly = normaliseSexDifferenceText(item);
                                             if (!shapeOnly || isUnverifiedSexSpecificSize('', shapeOnly)) return [];
                                           }
-                                          const displayItem = categoryNumber === 2 ? normaliseSexDifferenceText(item) : item;
+                                          const displayItem = normaliseSexDifferenceText(item);
                                           const colon = displayItem.indexOf(':');
                                           const rawLabel = colon > 0 && colon < 90 ? item.slice(0, colon).trim() : '';
                                           const rawValue = colon > 0 && colon < 90 ? displayItem.slice(colon + 1).trim() : displayItem;
@@ -878,13 +878,13 @@ function App() {
                                         // Keep the summary when no detailed note exists, so useful profile information is never lost.
                                         const fields = (mappedFields[categoryNumber] || [])
                                           .filter(([, value]) => !([1, 3, 4, 5, 7, 9].includes(categoryNumber) && notes.length > 0 && Boolean(value.trim())))
-                                          .flatMap(([label, value], index) => (isCorydoradinaeProfile ? readableParts(value) : [capitaliseEntry(value)]).map((part, partIndex) => ({
+                                          .flatMap(([label, value], index) => ((isCorydoradinaeProfile || categoryNumber === 2 || categoryNumber === 3) ? readableParts(value) : [capitaliseEntry(value)]).map((part, partIndex) => ({
                                             key: 'profile-' + categoryNumber + '-' + index + '-' + partIndex,
                                             label: capitaliseEntry(label),
                                             value: capitaliseEntry(part)
                                           })))
                                           .filter(field => Boolean(field.value.trim()))
-                                          .filter(field => !(categoryNumber === 2 && isUnverifiedSexSpecificSize(field.label, field.value)));
+                                          .filter(field => !isUnverifiedSexSpecificSize(field.label, field.value));
                                         const groupEntries = (entries: { key: string; label: string; value: string }[]) =>
                                           deduplicateEntries(entries).reduce((groups, entry) => {
                                             let group = groups.find(item => item.label === entry.label);
