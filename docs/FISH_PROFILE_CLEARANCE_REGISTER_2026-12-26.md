@@ -915,3 +915,12 @@ Sources: [ScotCat — L142/LDA033](https://www.scotcat.com/loricariidae/baryanci
 - Fish catalogue implementation commit: `496d923b703408e7f17f717f424f37d75d1f4896`.
 - Successful deployment workflow 1184: https://github.com/spanseg-gif/AA/actions/runs/51943201527.
 - Live application: https://spanseg-gif.github.io/AA/.
+
+## Feeding template correction — 2026-12-26
+
+- The nine approved Feeding subcategories are the shared template for every fish research profile, not a Corydoras-only structure.
+- The fish detail renderer now reads the Feeding checklist labels for each profile and renders all nine headings, including headings with no research entered yet. Empty headings are retained as research placeholders; no unsupported feeding facts are invented.
+- Existing feeding notes retain their original classification when prose is split into display sentences. This prevents later sentences from being reclassified into an unrelated Feeding field.
+- The correction applies through the canonical fish catalogue's shared profile fallback: entries with an individual profile, Corydoradinae group profile or pending profile all receive the common 12-category checklist, including the nine Feeding fields.
+- Source commit: `ffaf7bb4ca29b8497cf3bd0f3d5dacd9bec9431d` (`src/App.tsx`).
+- **Status: Implemented, not yet build/deploy/live verified.** The commit has no associated push workflow run or reported status checks at this checkpoint. Do not mark deployment complete until the build, deployment and rendered live fish profiles have been checked.
