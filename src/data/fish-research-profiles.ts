@@ -390,7 +390,7 @@ const CORYDORAS_SPECIES_RESEARCH: Record<string, Partial<FishResearchProfile>> =
       { section: '4. Water parameters', notes: ['Temperature — records range: 22–26°C.', 'pH — records range: 6.0–8.0.', 'GH (general hardness): records range 2–25 dH.', 'KH (carbonate hardness): species-specific target not established.', 'TDS (total dissolved solids): species-specific target not established.'] },
       { section: '7. Behaviour and temperament', notes: ['Preferred swimming region: unlike most Corydoras, pygmaeus regularly uses midwater as well as the bottom.', 'Preferred group size: maintain a substantial same-species group; exact optimum group size is not established by the documented species account.'] },
       { section: '8. Tankmates and compatibility', notes: ['Predation risks based on adult size and mouth/gape: because adults reach only about 2.1 cm SL, avoid fish large enough to swallow or hunt them.'] },
-      { section: '9. Breeding and reproduction', notes: ['Egg-laying method: female carries 2–4 eggs between pelvic fins during fertilisation, then attaches adhesive eggs to a surface; the cycle repeats. About 100 eggs are reported in the cited records account.', 'Egg incubation and fry first foods: species-specific timing and first-food schedule remain unresolved.'] }
+      { section: '9. Breeding and reproduction', notes: ['Egg-laying method: female carries 2–4 eggs between pelvic fins during fertilisation, then attaches adhesive eggs to a surface; the cycle repeats. About 100 eggs are reported in the documented account.', 'Egg incubation and fry first foods: species-specific timing and first-food schedule remain unresolved.'] }
     ],
     research: [
       { label: 'FishBase — Gastrodermus pygmaeus', url: 'https://www.fishbase.org/summary/SpeciesSummary.php?id=12194&lang=English' },
@@ -867,7 +867,7 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
     research: [
       { label: 'Seriously Fish — Hoplisoma adolfoi species profile', url: 'https://www.seriouslyfish.com/species/hoplisoma-adolfoi/' },
       { label: 'FishBase — Hoplisoma adolfoi species summary', url: 'https://fishbase.org/summary/46040' },
-      { label: 'ScotCat — Hoplisoma adolfoi factsheet', url: 'https://www.scotcat.com/factsheets/osteogaster_sp_cw010.htmfactsheets/hoplisoma_adolfoi.htm' },
+      { label: 'ScotCat — Hoplisoma adolfoi factsheet', url: 'https://www.scotcat.com/factsheets/hoplisoma_adolfoi.htm' },
       { label: 'Glass & Gill — Corydoras care and species guide (South Africa)', url: 'https://www.glassandgill.co.za/pages/corydoras' }
     ]
   },
