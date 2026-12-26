@@ -7009,7 +7009,8 @@ for (const [key, value] of [...extractOriginalResearch(batch001Markdown), ...ext
 
 // Enrich candidate records by stable ID and the matching original research.
 // Source URLs stay in the internal research data, not as public item links.
-export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATALOGUE_RESEARCH_CANDIDATES_BASE.map(candidate => ({
+export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = [
+  ...CATALOGUE_RESEARCH_CANDIDATES_BASE.map(candidate => ({
   ...candidate,
   ...(CATALOGUE_DETAILED_PROFILES[candidate.id] || {}),
   ...(!candidate.imageUrl ? ((researchImageCandidates as Record<string, Partial<CatalogueResearchCandidate>>)[candidate.id] || {}) : {}),
@@ -7039,4 +7040,6 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATAL
   status: candidate.status,
   batch: candidate.batch,
   waterTypeReviewBatch: candidate.waterTypeReviewBatch,
-}) : candidate).concat(CORYDORAS_RESEARCH_ADDITIONS.map(candidate => ({ ...candidate, summary: '', caution: '', sourceUrl: '' })));
+}) : candidate),
+  ...CORYDORAS_RESEARCH_ADDITIONS.map(candidate => ({ ...candidate, summary: '', caution: '', sourceUrl: '' })),
+];
