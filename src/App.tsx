@@ -8,8 +8,8 @@ import {
   CHEMISTRY_TOPICS, CHEMISTRY_DIRECTORY, WATER_TYPE_LABELS,
   WATER_TYPE_CATEGORIES, type WaterType, FISH_PREVIEW_RECORDS,
   CATALOGUE_RESEARCH_CANDIDATES,
-  type AquariumProductPreview, TREATMENT_GUIDES, FOOD_GUIDES, FEEDING_GUILDS,
-  LEARNING_SOURCES, getCatalogueRecords, AQUARIUM_CATALOG, PLANT_PREVIEW_RECORDS, PLANT_LEGAL_REVIEW_RECORDS,
+  type AquariumProductPreview, type CanonicalCatalogueRecord, TREATMENT_GUIDES, FOOD_GUIDES, FEEDING_GUILDS,
+  LEARNING_SOURCES, getCatalogueRecords, AQUARIUM_CATALOG, FISH_CATALOGUE_RECORDS, PLANT_PREVIEW_RECORDS, PLANT_LEGAL_REVIEW_RECORDS,
 } from './data/aquarium-catalog';
 import MyAquarium from './components/MyAquarium';
 import CompatibilityAssessment from './components/CompatibilityAssessment';
@@ -86,6 +86,25 @@ function CandidateSpeciesPhoto({ candidate }: { candidate: (typeof CATALOGUE_RES
       {showImage && !failed
         ? <><img src={candidate.imageUrl} alt={candidate.commonName + ' (' + candidate.scientificName + ')'} loading="lazy" onError={() => setFailed(true)} /><small>{cleared ? 'Image' : aiGeneratedPending ? 'AI-generated image · visual review pending' : 'Image candidate · visual identity review pending'}: {candidate.imageCredit}{!aiGeneratedPending && candidate.imageLicense ? ' · ' + candidate.imageLicense : ''}{hasHttpSource && <> · <a href={candidate.imageSourceUrl} target="_blank" rel="noreferrer">Source and licence</a></>}</small></>
         : <div className="candidate-photo-pending" role="img" aria-label={'No cleared photograph currently available for ' + candidate.commonName}>{failed ? 'Image unavailable' : 'Photo coming soon'}</div>}
+    </div>
+  );
+}
+
+function isCatalogueRecordVisibleInWaterType(record: CanonicalCatalogueRecord, waterType: WaterType | null) {
+  if (!waterType) return false;
+  if (record.waterTypes.includes(waterType)) return true;
+  return record.mainCategory === 'Fish' && record.waterTypeAssignmentPending === true && waterType === 'Freshwater';
+}
+
+function FishPhotoSlot({ record, compact = false }: { record: CanonicalCatalogueRecord; compact?: boolean }) {
+  const [failed, setFailed] = useState(false);
+  const hasAttribution = Boolean(record.imageUrl && record.imageSourceUrl && record.imageCredit && record.imageLicense);
+  const cleared = record.imageStatus === 'cleared' && hasAttribution;
+  return (
+    <div className={compact ? 'fish-photo-slot fish-photo-slot-compact' : 'fish-photo-slot'} aria-label={'Photo area for ' + record.commonName + ' (' + (record.scientificName || 'scientific name pending') + ')'}>
+      {cleared && !failed
+        ? <img src={record.imageUrl} alt={record.commonName + ' (' + (record.scientificName || '') + ')'} loading="lazy" onError={() => setFailed(true)} />
+        : <span>Photo coming soon</span>}
     </div>
   );
 }
@@ -317,8 +336,8 @@ function App() {
     const normaliseGroupLabel = (value: string) => value.trim().toLocaleLowerCase().replace(/[’']/g, "'");
     const nestedLabels = new Set(Object.values(currentCategory.nestedSubcategories || {}).flat().map(normaliseGroupLabel));
     const discoveredGroups = dynamicMainCategory
-      ? AQUARIUM_CATALOG
-          .filter(record => record.domain === 'Organisms' && record.mainCategory === dynamicMainCategory && !record.parentSubcategoryId && record.status !== 'legal-review' && (record.waterTypes.length === 0 || (currentWaterType !== null && record.waterTypes.includes(currentWaterType))))
+      ? (currentCategory.id === 'fish' ? FISH_CATALOGUE_RECORDS : AQUARIUM_CATALOG)
+          .filter(record => record.domain === 'Organisms' && record.mainCategory === dynamicMainCategory && !record.parentSubcategoryId && record.status !== 'legal-review' && (isCatalogueRecordVisibleInWaterType(record, currentWaterType) || (record.waterTypes.length === 0 && record.mainCategory !== 'Fish')))
           .map(record => record.subcategory)
           .filter(item => !nestedLabels.has(normaliseGroupLabel(item)))
       : [];
@@ -333,6 +352,7 @@ function App() {
   const nestedGroups = selectedSubcategory ? currentCategory?.nestedSubcategories?.[selectedSubcategory] ?? [] : [];
   const filteredNestedGroups = useMemo(() => nestedGroups.filter(item => item.toLowerCase().includes(directorySearch.toLowerCase())), [nestedGroups, directorySearch]);
   const activeDirectoryGroup = selectedGroup ?? selectedSubcategory ?? '';
+  const directoryCatalogueRecords = currentCategory?.id === 'fish' ? FISH_CATALOGUE_RECORDS : AQUARIUM_CATALOG;
   const selectedTreatmentGuide = TREATMENT_GUIDES.find(item => item.id === treatmentTopic) ?? TREATMENT_GUIDES[0];
   const selectedFoodGuide = FOOD_GUIDES.find(item => item.id === foodTopic) ?? FOOD_GUIDES[0];
   const selectedFoodFish = FISH_PREVIEW_RECORDS.find(item => item.id === foodSpeciesId) ?? FISH_PREVIEW_RECORDS[0];
@@ -583,28 +603,29 @@ function App() {
                         </div>
                       ) : (currentCategory.id === 'fish' || currentCategory.id === 'shrimp' || currentCategory.id === 'crustaceans' || currentCategory.id === 'shrimp-crustaceans' || currentCategory.id === 'snails-molluscs' || currentCategory.id === 'molluscs' || currentCategory.id === 'invertebrates') ? (
                         <div className="candidate-research-section">
-                          {!selectedOrganism && <div className="fish-directory-heading"><div><h3>{activeDirectoryGroup}</h3><p>All matching catalogue records are listed individually here. Research entries stay visible with their current review status; no record is silently dropped.</p></div><span>{AQUARIUM_CATALOG.filter(record => {
+                          {!selectedOrganism && <div className="fish-directory-heading"><div><h3>{activeDirectoryGroup}</h3><p>All matching catalogue records are listed individually here. Research entries stay visible with their current review status; no record is silently dropped.</p></div><span>{directoryCatalogueRecords.filter(record => {
                             const categoryMatch = record.categoryId === currentCategory.id;
-                            const waterMatch = record.waterTypes.includes(currentWaterType);
+                            const waterMatch = isCatalogueRecordVisibleInWaterType(record, currentWaterType);
                             return record.domain === 'Organisms' && record.status !== 'legal-review' && categoryMatch && record.subcategory === activeDirectoryGroup && waterMatch;
                           }).length} catalogue entries</span></div>}
                           <div className="candidate-research-grid">
-                            {AQUARIUM_CATALOG.filter(record => {
+                            {directoryCatalogueRecords.filter(record => {
                               const categoryMatch = record.categoryId === currentCategory.id;
-                              const waterMatch = record.waterTypes.includes(currentWaterType);
+                              const waterMatch = isCatalogueRecordVisibleInWaterType(record, currentWaterType);
                               const searchText = [record.commonName, record.scientificName || '', ...record.aliases].join(' ').toLowerCase();
                               return record.domain === 'Organisms' && record.status !== 'legal-review' && categoryMatch && record.subcategory === activeDirectoryGroup && waterMatch && (!selectedOrganism || (selectedOrganism.kind === 'catalogue' && selectedOrganism.id === record.id)) && searchText.includes(directorySearch.toLowerCase());
                             }).map(record => !selectedOrganism ? (
                                 <button type="button" className="organism-card-open organism-list-row" key={record.id} onClick={() => setSelectedOrganism({ kind: 'catalogue', id: record.id })}>
-                                  <span><strong>{record.commonName}</strong></span><ChevronRight size={18}/>
+                                  {currentCategory.id === 'fish' && <FishPhotoSlot record={record} compact />}
+                                  <span className="organism-list-copy"><strong>{record.commonName}</strong>{record.scientificName && <em>{record.scientificName}</em>}{record.mainCategory === 'Fish' && record.waterTypeAssignmentPending && <small className="water-type-pending">Water type to confirm</small>}</span><ChevronRight size={18}/>
                                 </button>
-                              ) : (<div className="fish-detail-blank" style={{ minHeight: '65vh', background: '#fff', width: '100%' }} aria-label="Blank fish profile" />)
+                              ) : (currentCategory.id === 'fish' ? <div className="fish-detail-blank"><FishPhotoSlot record={record} /></div> : <div className="fish-detail-blank" style={{ minHeight: '65vh', background: '#fff', width: '100%' }} aria-label="Blank organism profile" />)
                             )}
                           </div>
 
-                          {AQUARIUM_CATALOG.filter(record => {
+                          {directoryCatalogueRecords.filter(record => {
                             const categoryMatch = record.categoryId === currentCategory.id;
-                            const waterMatch = record.waterTypes.includes(currentWaterType);
+                            const waterMatch = isCatalogueRecordVisibleInWaterType(record, currentWaterType);
                             return record.domain === 'Organisms' && record.status !== 'legal-review' && categoryMatch && record.subcategory === activeDirectoryGroup && waterMatch;
                           }).length === 0 && <div className="directory-next-level"><h3>No entries in this group yet</h3><p>This group is ready for catalogue population. No matching records are currently assigned to it.</p></div>}
                         </div>
