@@ -170,10 +170,13 @@ test('28 approved Corydoradinae additions are present as research candidates wit
   assert.match(additions, /No photograph is assigned pending that review/);
 });
 
-test('expanded fish profiles retain structured fields and list applied research notes separately', () => {
+test('expanded fish profiles render readable one-answer-per-entry blocks without clipping', () => {
   assert.match(app, /Species research — one 12-category profile/);
-  assert.match(app, /const fields = \(mappedFields\[categoryNumber\] \|\| \[\]\)/);
+  assert.match(app, /const readableParts = \(value: string\)/);
+  assert.match(app, /notes\.flatMap\(note => note\.notes\.flatMap/);
+  assert.match(app, /className="fish-field-entry"/);
+  assert.match(app, /<strong>\{field\.label\}<\\/strong><p>\{field\.value\}<\\/p>/);
+  assert.match(css, /\.fish-field-entry p\{[^}]*line-height:1\.65[^}]*white-space:normal/);
+  assert.match(css, /\.fish-research-category\[open\]>\.fish-field-list\{max-height:none;overflow:visible\}/);
   assert.doesNotMatch(app, /isCorydorasProfile && notes\.length > 0/);
-  assert.match(app, /fish-applied-research-note fish-field-list/);
-  assert.match(app, /notes\.flatMap\(note => note\.notes\.map/);
 });
