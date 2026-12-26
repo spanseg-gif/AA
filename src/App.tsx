@@ -861,16 +861,28 @@ function App() {
                                           const colon = displayItem.indexOf(':');
                                           const rawLabel = colon > 0 && colon < 90 ? displayItem.slice(0, colon).trim() : '';
                                           const rawValue = colon > 0 && colon < 90 ? displayItem.slice(colon + 1).trim() : displayItem;
-                                          const feedingLabel = categoryNumber === 6 ? feedingSubcategoryFor(rawValue, rawLabel) : '';
-                                          const resolvedFeedingLabel = feedingLabel || (categoryNumber === 6 ? feedingCategoryForText(rawValue) : '');
+                                          if (categoryNumber === 6) {
+                                            // A combined diet paragraph can contain several distinct kinds of
+                                            // feeding guidance. Split it into readable statements first, then
+                                            // route each statement to one of the nine approved Feeding fields.
+                                            // An explicit field label is retained when it identifies a field;
+                                            // broad labels such as "Diet and health" do not override the
+                                            // sentence-level evidence.
+                                            return readableParts(rawValue).map((part, partIndex) => {
+                                              const resolvedLabel = feedingSubcategoryFor(part, rawLabel);
+                                              return {
+                                                key: note.section + '-' + noteIndex + '-' + itemIndex + '-' + partIndex,
+                                                label: capitaliseEntry(resolvedLabel),
+                                                value: capitaliseEntry(part)
+                                              };
+                                            });
+                                          }
                                           const expanded = categoryNumber === 4
                                             ? expandWaterParameterItem(rawLabel, rawValue)
-                                            : [{ label: categoryNumber === 6 ? resolvedFeedingLabel : normaliseCoryLabel(categoryNumber, rawLabel), value: rawValue }];
+                                            : [{ label: normaliseCoryLabel(categoryNumber, rawLabel), value: rawValue }];
                                           return expanded.flatMap((entry, expandedIndex) => readableParts(entry.value).map((part, partIndex) => ({
                                             key: note.section + '-' + noteIndex + '-' + itemIndex + '-' + expandedIndex + '-' + partIndex,
-                                            // Keep the note's original classification attached to every sentence.
-                                            // Reclassifying sentence fragments can split one researched point across unrelated headings.
-                                            label: categoryNumber === 6 ? capitaliseEntry(entry.label) : entry.label ? capitaliseEntry(entry.label) : '',
+                                            label: entry.label ? capitaliseEntry(entry.label) : '',
                                             value: capitaliseEntry(part)
                                           })));
                                         })));
