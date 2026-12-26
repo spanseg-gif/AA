@@ -662,4 +662,8 @@ These ten source records are now included in the application's fish research-can
 - Corydoras research additions: 10 records included in the application fish research-candidate export; names and image metadata retained.
 - Detailed profile source: 19 populated fish profiles removed; image records retained.
 - Five redundant duplicate listings were removed after their aliases were transferred to the surviving canonical records.
-- GitHub Actions build/deployment and live-site behaviour still require successful verification for the deduplication commit.
+- Build and type-check: Completed & verified.
+- GitHub Pages deployment: Completed & verified.
+- Published homepage, application bundle and exact deployed commit: Completed & verified by workflow run 1173.
+- Deduplication source commit: `b06aa06e88c7cb241b98df6602855db7518cd7a0`.
+- Verification workflow: https://github.com/spanseg-gif/AA/actions/runs/51941518423
