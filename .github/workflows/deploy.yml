@@ -65,7 +65,10 @@ jobs:
     needs: deploy
     timeout-minutes: 5
     steps:
-      - name: Check live site, bundle and deployed commit
+      - name: Check out source inventory
+        uses: actions/checkout@v4
+
+      - name: Check live site, bundle, fish inventory and deployed commit
         shell: bash
         run: |
           set -euo pipefail
@@ -91,6 +94,24 @@ jobs:
           esac
           curl --fail --silent --show-error "$ASSET_URL" -o /tmp/aa-app.js
           test -s /tmp/aa-app.js
+
+          node <<'NODE'
+          const fs = require('node:fs');
+          const register = fs.readFileSync('docs/FISH_PROFILE_CLEARANCE_REGISTER_2026-12-26.md', 'utf8');
+          const bundle = fs.readFileSync('/tmp/aa-app.js', 'utf8');
+          const pattern = /^- \\*\\*(.+?)\\*\\* — \\*(.+?)\\* · (.+?) · (Freshwater(?:, Brackish)?(?:, Marine)?|Brackish(?:, Marine)?|Marine|Water type to confirm) · \`([^\`]+)\`$/gm;
+          const entries = [...register.matchAll(pattern)];
+          if (entries.length !== 733) throw new Error(`Expected 733 fish rows in source register; found ${entries.length}`);
+          const missing = entries.filter(row => !bundle.includes(row[1]) || !bundle.includes(row[5]));
+          if (missing.length) throw new Error(`Published bundle is missing ${missing.length} fish names or IDs: ${missing.slice(0, 10).map(row => row[1] + ' [' + row[5] + ']').join(', ')}`);
+          if (!bundle.includes('Photo coming soon')) throw new Error('Published bundle is missing the fish photo placeholder');
+          const pending = entries.filter(row => row[4] === 'Water type to confirm').length;
+          if (pending !== 54) throw new Error(`Expected 54 water-type-pending fish; found ${pending}`);
+          for (const alias of ['L172', 'L370', 'L485', 'L233', 'L291', 'L161', 'L444', 'L456', 'L457']) {
+            if (!bundle.includes(alias)) throw new Error(`Published bundle is missing searchable L-number alias ${alias}`);
+          }
+          console.log('PASS: all 733 fish names and IDs, 54 pending water-type labels and photo placeholder are present in the published bundle.');
+          NODE
 
           curl --fail --silent --show-error "${SITE}deployment-meta.json" -o /tmp/aa-deployment-meta.json
           grep -Fq "\"commit\":\"$GITHUB_SHA\"" /tmp/aa-deployment-meta.json
