@@ -23,6 +23,7 @@ test('fish register contains 760 unique canonical listings', () => {
   assert.equal(entries.length, 760);
   assert.equal(new Set(entries.map(entry => entry.id)).size, 760);
   assert.equal(new Set(entries.map(entry => entry.name)).size, 760);
+  assert.ok(catalogue.includes('fishRegisterEntries.length !== 760') && catalogue.includes('expected 760 unique canonical fish listings'), 'Runtime inventory validation must use the same canonical count as the register');
 });
 
 test('water-type assignments and pending identities remain explicit', () => {
