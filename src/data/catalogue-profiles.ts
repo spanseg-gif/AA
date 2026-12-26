@@ -12,7 +12,7 @@ export type CatalogueDetailedProfile = {
 };
 
 /** Individually researched drafts joined to candidate records by stable ID. */
-export const CATALOGUE_DETAILED_PROFILES: Record<string, CatalogueDetailedProfile> = {
+const CATALOGUE_DETAILED_PROFILES_SOURCE: Record<string, CatalogueDetailedProfile> = {
   'apteronotus-albifrons': {
     imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/b/bf/Apteronotus_albifrons_Aquarium_tropical_du_Palais_de_la_Porte_Dor%C3%A9e_10_04_2016_1.jpg',
     imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Apteronotus_albifrons_Aquarium_tropical_du_Palais_de_la_Porte_Dor%C3%A9e_10_04_2016_1.jpg',
@@ -1238,3 +1238,17 @@ export const CATALOGUE_DETAILED_PROFILES: Record<string, CatalogueDetailedProfil
   },
 
 };
+
+const blankDetailedProfile: FishDetailedProfile = {
+  identification: '', origin: '', habitat: '', aquariumRequirements: '',
+  suitableTankmates: '', incompatibleSpecies: '', commonProblems: '',
+  communitySuitability: { verdict: 'Conditional', reason: '' },
+  reproduction: { breedingConditions: '', eggsOrYoung: '', parentalCare: '' },
+  southAfricaStatus: '', researchStatus: '',
+};
+
+export const CATALOGUE_DETAILED_PROFILES: Record<string, CatalogueDetailedProfile> =
+  Object.fromEntries(Object.entries(CATALOGUE_DETAILED_PROFILES_SOURCE).map(([id, entry]) => [
+    id,
+    { ...entry, profile: blankDetailedProfile },
+  ]));
