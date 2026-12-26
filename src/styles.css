@@ -1128,3 +1128,17 @@
 .fish-applied-research-note ul{margin:0;padding-left:20px;}
 .fish-applied-research-note li{margin:5px 0;line-height:1.5;}
 .fish-template-fields-heading{margin:14px 0 6px;font-size:.82rem;font-weight:700;color:#49645e;}
+
+
+/* Make expandable fish research categories unmistakably interactive. */
+.fish-research-category{margin:9px 0;border:1px solid #d7e5e0;border-radius:10px;background:#fbfdfc;overflow:hidden;transition:background .16s ease,border-color .16s ease;}
+.fish-research-category>summary{list-style:none;display:flex;align-items:center;gap:10px;flex-wrap:wrap;min-height:48px;padding:11px 13px;cursor:pointer;user-select:none;font-weight:700;color:#244c45;background:#f1f7f4;}
+.fish-research-category>summary::-webkit-details-marker{display:none;}
+.fish-research-category>summary::after{content:"⌄";margin-left:auto;font-size:1.15rem;line-height:1;color:#287d6b;transform:rotate(0deg);transition:transform .16s ease;}
+.fish-research-category:not([open])>summary::after{content:"›";font-size:1.35rem;}
+.fish-research-category[open]{border-color:#75ad9b;background:#fff;box-shadow:0 2px 8px rgba(24,83,67,.07);}
+.fish-research-category[open]>summary{background:#e5f2ec;border-bottom:1px solid #c9dfd5;}
+.fish-research-category-title{flex:1 1 190px;min-width:0;}
+.fish-research-category-hint{font-size:.72rem;font-weight:600;color:#52766c;background:#fff;border:1px solid #cbded5;border-radius:999px;padding:4px 8px;white-space:nowrap;}
+.fish-research-category[open]>summary .fish-research-category-hint{color:#286c59;background:#f7fcf9;border-color:#a9cdbd;}
+.fish-research-category>summary:focus-visible{outline:3px solid #2d8b77;outline-offset:-3px;}
