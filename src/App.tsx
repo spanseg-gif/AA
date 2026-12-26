@@ -743,7 +743,7 @@ function App() {
                                         const notes = (profile.appliedResearchNotes || []).flatMap(note => {
                                           const routedItems = note.notes.filter(item => {
                                             const colon = item.indexOf(':');
-                                            const rawLabel = colon > 0 && colon < 90 ? displayItem.slice(0, colon).trim() : '';
+                                            const rawLabel = colon > 0 && colon < 90 ? item.slice(0, colon).trim() : '';
                                             return researchCategoryForLabel(rawLabel, note.section) === categoryNumber;
                                           });
                                           return routedItems.length ? [{ ...note, notes: routedItems }] : [];
@@ -877,7 +877,7 @@ function App() {
                                         // Prefer detailed, source-backed category notes over repeating the same broad profile summary.
                                         // Keep the summary when no detailed note exists, so useful profile information is never lost.
                                         const fields = (mappedFields[categoryNumber] || [])
-                                          .filter(([, value]) => !([1, 3, 4, 5, 7, 9].includes(categoryNumber) && notes.length > 0 && Boolean(value.trim())))
+                                          .filter(([, value]) => !([1, 2, 3, 4, 5, 7, 9].includes(categoryNumber) && notes.length > 0 && Boolean(value.trim())))
                                           .flatMap(([label, value], index) => ((isCorydoradinaeProfile || categoryNumber === 2 || categoryNumber === 3) ? readableParts(value) : [capitaliseEntry(value)]).map((part, partIndex) => ({
                                             key: 'profile-' + categoryNumber + '-' + index + '-' + partIndex,
                                             label: capitaliseEntry(label),
