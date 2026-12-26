@@ -31,16 +31,16 @@ Date: 2026-12-26
 - Corydoras & Aspidoras group: **51** listings (23 existing + 28 identity-checked additions).
 - All 761 fish have a photo slot in the listing and individual entry.
 
-## Listing-first hold — 2026-12-26
+## Water-type menu rule — 2026-12-26
 
-**Fish research is paused until the complete inventory is visibly accessible in the application.** The app is being given a dedicated **All Fish Listings** directory route that includes every canonical fish record, regardless of freshwater/marine/brackish assignment, water-type-pending status, or research status. The three water-type directories remain available as separate browsing routes.
+The public browsing menu must remain organised through the three separate water-type entry points: **Fresh Water, Marine Water and Brackish Water**. Do not add a cross-water **All Fish Listings** option to the freshwater group menu; the user has explicitly asked for that duplicate/confusing menu option to be removed. Keep the canonical 761-record inventory in the GitHub source register, and show records only through the appropriate water-type/category directory rules. Water-type-pending fish may remain in the freshwater review directory with their status clearly labelled; this does not make them confirmed freshwater fish.
 
-Acceptance conditions before any further fish research:
-- All **761** canonical register IDs appear in the All Fish Listings route.
-- Search can find records across all water types and pending assignments.
-- Each record opens its own individual listing.
-- The visible total reconciles to 761; no record is omitted because it lacks research.
-- Build, automated regression tests, deployment and live browser navigation are verified.
+Acceptance conditions:
+- The three water-type entry points remain distinct.
+- No All Fish Listings menu option is shown.
+- Each visible fish record opens its own individual listing and searches common names, scientific names and aliases.
+- Duplicate canonical IDs and duplicate common-name titles remain at zero.
+- Build, automated regression tests, deployment and live browser navigation are verified before marking the menu complete.
 
 Batch 001 remains historical work already entered. The 28 approved Corydoradinae records below are identity-stage catalogue candidates only; full species profiles and stocking guidance remain paused until these listing conditions pass. A GitHub commit or passing source-level test alone is not proof that the live app displays all 761 listings.
 
