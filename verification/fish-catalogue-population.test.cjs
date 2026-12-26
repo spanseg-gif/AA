@@ -98,3 +98,11 @@ test('first fish research batch is attached to canonical records with source lin
   assert.match(app, /RESEARCH INCOMPLETE · OPEN ITEMS SHOWN/);
   assert.match(app, /Research still to complete/);
 });
+
+test('all 733 canonical fish are accessible together before research continues', () => {
+  assert.match(app, /'All Fish Listings'/);
+  assert.match(app, /activeDirectoryGroup === 'All Fish Listings'[\s\S]*?\? true/);
+  assert.match(app, /All Fish Listings[\s\S]*?Complete fish inventory across Freshwater, Marine, Brackish and water-type-pending records/);
+  assert.match(app, /\{visibleFishGroupRecords\.length\} of \{FISH_CATALOGUE_RECORDS\.length\} fish listings/);
+  assert.match(app, /\['All Fish Listings', \.\.\.currentCategory\.subcategories/);
+});
