@@ -16,6 +16,7 @@ export type FishResearchProfile = {
   unresolved: string[];
   sources: { label: string; url: string }[];
   researchChecklist?: { section: string; items: string[] }[];
+  completedChecklistItems?: string[];
 };
 
 export const FISH_RESEARCH_CHECKLIST = [
@@ -84,6 +85,45 @@ export function createPendingFishResearchProfile(id: string): FishResearchProfil
     unresolved: FISH_RESEARCH_CHECKLIST.flatMap(section => section.items),
     sources: [],
     researchChecklist: FISH_RESEARCH_CHECKLIST.map(section => ({ section: section.section, items: [...section.items] }))
+  };
+}
+
+
+const CORYDORADINAE_GROUP_RESEARCH = {
+  reviewedOn: '2026-12-26',
+  adultSizeAndFootprint: 'Beginner guidance: 60 litres is a practical starting recommendation for a small group of commonly available Corydoras only when the aquarium has a suitable footprint, filtration and open bottom area. It is not a universal biological minimum and does not establish suitability for every species or group size. Assess each species by adult size, activity, number kept, bioload and usable floor dimensions; use a larger aquarium where those needs require it. Volume alone is not enough.',
+  flowOxygenSubstrate: 'Corydoras breathe primarily through their gills and can supplement oxygen uptake by gulping atmospheric air. The air passes through a thin-walled, highly vascularised posterior intestine where gas exchange occurs; residual gas is expelled through the vent. This is intestinal air breathing, not labyrinth breathing: Corydoras do not possess a labyrinth organ. Occasional brief surface gulps can be normal. Repeated or prolonged surfacing, several fish gasping together, rapid gill movement or lingering at the surface warrants checks of temperature, dissolved oxygen and surface movement, ammonia, nitrite and possible gill irritation or disease. Avoid a persistent surface film. Provide smooth fine sand or another demonstrably safe substrate, open bottom area for foraging and turning, and suitable cover without crowding the floor with hardscape.',
+  socialBehaviour: 'Corydoras are social, group-living catfish. Keep at least four together; six or more of the same species is preferable where the aquarium can support their adult size and waste output. Do not present solitary keeping as the normal long-term arrangement. The group-size guidance does not override species-specific footprint, adult size, activity, filtration or water-quality requirements.',
+  completedChecklistItems: [
+    'Describe flow/current, dissolved-oxygen needs, surface access and aeration.',
+    'Specify substrate, aquascape, plants, cover, caves, swimming space and tank-level niche.',
+    'Specify social structure, minimum group or pair size, sex ratio and male/female interaction.'
+  ],
+  sources: [
+    { label: 'Graham et al. — Aerial respiration in Corydoras aeneus', url: 'https://www.researchgate.net/publication/237986846_Aerial_respiration_in_the_catfish_Corydoras_aeneus_Callichthyidae' },
+    { label: 'PubMed — Intestinal adaptations and aerial respiration', url: 'https://pubmed.ncbi.nlm.nih.gov/12597538/' },
+    { label: 'Practical Fishkeeping — Why Corydoras take gulps from the surface', url: 'https://www.practicalfishkeeping.co.uk/features/why-do-corydoras-take-gulps-from-the-surface/' }
+  ]
+};
+
+export function createCorydoradinaeResearchProfile(id: string): FishResearchProfile {
+  const base = createPendingFishResearchProfile(id);
+  const completed = CORYDORADINAE_GROUP_RESEARCH.completedChecklistItems;
+  const remaining = FISH_RESEARCH_CHECKLIST.flatMap(section => section.items)
+    .filter(item => !completed.includes(item));
+  return {
+    ...base,
+    reviewedOn: CORYDORADINAE_GROUP_RESEARCH.reviewedOn,
+    adultSizeAndFootprint: CORYDORADINAE_GROUP_RESEARCH.adultSizeAndFootprint,
+    flowOxygenSubstrate: CORYDORADINAE_GROUP_RESEARCH.flowOxygenSubstrate,
+    socialBehaviour: CORYDORADINAE_GROUP_RESEARCH.socialBehaviour,
+    communitySuitability: {
+      verdict: 'Not assessed',
+      reason: 'Group-level social and respiratory guidance is available, but compatibility must be assessed for the individual species, aquarium and proposed tankmates.'
+    },
+    unresolved: remaining,
+    completedChecklistItems: [...completed],
+    sources: [...CORYDORADINAE_GROUP_RESEARCH.sources]
   };
 }
 
