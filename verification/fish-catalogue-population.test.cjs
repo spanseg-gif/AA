@@ -176,8 +176,12 @@ test('expanded fish profiles render readable one-answer-per-entry blocks without
   assert.match(app, /Species research — one 12-category profile/);
   assert.match(app, /const readableParts = \(value: string\)/);
   assert.match(app, /const capitaliseEntry = \(value: string\)/);
+  assert.ok(app.includes('const capitaliseInitial = (prefix: string, text: string) =>'));
+  assert.ok(app.includes('[-*•▪◦]'), 'Capitalisation helper must recognise bullet markers');
+  assert.ok(app.includes('\\n'), 'Capitalisation helper must recognise new-line boundaries');
+  assert.ok(app.includes('pH'), 'Capitalisation helper must preserve technical pH notation');
   assert.ok(app.includes('.split(/(?<=[.!?])\\s+(?=[A-Za-z0-9])/'), 'Profile prose must split into separate readable sentences');
-  assert.ok(app.includes('.replace(/([.!?]\\s+)([a-z])/g'), 'Sentence beginnings must be capitalised consistently');
+  assert.ok(app.includes('capitaliseInitial(prefix, text)') && app.includes('capitaliseInitial(\'\', text)'), 'Sentence beginnings must be capitalised consistently');
   assert.ok(app.includes('notes.flatMap((note, noteIndex) => note.notes.flatMap'));
   assert.ok(app.includes('FISH_FEEDING_SUBCATEGORIES.find(item => item.matches.some(match => normalised.includes(match)))'));
   for (const label of ['Natural diet and suitable foods','Adult feeding frequency','Juvenile feeding frequency','Fry feeding frequency and first foods','Breeding and recovery feeding','Portion sizes','Feeding duration and leftovers','Food size and preparation','Feeding location, delivery and behaviour','Food variety and nutritional balance','Ensuring every fish gets food','Signs of underfeeding and overfeeding','Species-specific feeding cautions']) assert.ok(data.includes(`label: '${label}'`), `Missing feeding subcategory: ${label}`);
