@@ -59,7 +59,7 @@ test('every canonical fish is constructed from the register and receives a photo
   assert.match(app, /<FishPhotoSlot record=\{record\} \/>/);
 });
 
-test('all 733 fish receive a standard research profile and visible checklist', () => {
+test('all 733 fish receive the standard 12-category research profile without repeating the field checklist', () => {
   const profiles = fs.readFileSync(path.join(root, 'src/data/fish-research-profiles.ts'), 'utf8');
   assert.match(catalogue, /FISH_RESEARCH_PROFILES\[entry\.id\] \|\| \(placement\.subcategory === 'Corydoras & Aspidoras'[\s\S]*?createPendingFishResearchProfile\(entry\.id\)\)/);
   assert.match(catalogue, /researchChecklist: FISH_RESEARCH_CHECKLIST\.map/);
@@ -78,6 +78,7 @@ test('all 733 fish receive a standard research profile and visible checklist', (
   assert.doesNotMatch(app, /Research still to complete — grouped by category|Complete 12-category research template/);
   assert.match(app, /fish-preview-grid-detail/);
   assert.match(app, /record\.researchProfile\.researchChecklist/);
+  assert.doesNotMatch(app, /Research fields in this category|fish-template-fields-heading/);
   assert.match(profiles, /verdict: 'Yes' \| 'Conditional' \| 'No' \| 'Not assessed'/);
 });
 
@@ -144,6 +145,6 @@ test('Corydoradinae group findings are applied to all relevant Corydoras profile
   assert.match(app, /profile\.appliedResearchNotes/);
   assert.match(app, /currentCategory\.id === 'shrimp' \|\| currentCategory\.id === 'crustaceans'/);
   assert.match(app, /: currentCategory\.id === 'fish' \?/);
-  assert.match(app, /Research fields in this category/);
+  assert.doesNotMatch(app, /Research fields in this category|fish-template-fields-heading/);
   assert.ok(!catalogue.includes("entry.id !== 'aspidoras-raimundi' ? createCorydoradinaeResearchProfile('aspidoras-raimundi')"));
 });
