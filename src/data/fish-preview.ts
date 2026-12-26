@@ -44,7 +44,7 @@ export type FishDetailedProfile = {
   southAfricaStatus: string; researchStatus: string;
 };
 
-const FISH_PREVIEW_RECORDS_SOURCE: Pick<FishPreviewRecord, 'id' | 'commonName' | 'scientificName' | 'imageUrl' | 'imageSourceUrl' | 'imageCredit' | 'imageLicense' | 'imageNote' | 'imageStatus' | 'group' | 'subcategory' | 'evidenceLevel' | 'status'>[] = [
+const FISH_PREVIEW_RECORDS_SOURCE: Pick<FishPreviewRecord, 'id' | 'commonName' | 'scientificName' | 'imageUrl' | 'imageSourceUrl' | 'imageCredit' | 'imageLicense' | 'imageNote' | 'imageStatus' | 'group' | 'subcategory' | 'evidenceLevel' | 'status'>[] = [{
   id: 'poecilia-reticulata',
   commonName: 'Guppy',
   scientificName: 'Poecilia reticulata',
@@ -52,10 +52,10 @@ const FISH_PREVIEW_RECORDS_SOURCE: Pick<FishPreviewRecord, 'id' | 'commonName' |
   imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Guppy_Poecilia_reticulata.jpg',
   imageCredit: 'Holger Krisp',
   imageLicense: 'CC BY 3.0',
-  imageNote: 'Female guppy; male guppies can have very different colours and tail shapes.',
+
   group: 'Livebearers',
   subcategory: 'Common Guppy',
-  evidenceLevel: 'Moderate',
+
   status: 'Research preview — not yet published'
 },
 {
