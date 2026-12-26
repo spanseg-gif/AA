@@ -760,18 +760,17 @@ function App() {
                                           const normalised = rawLabel.toLowerCase();
                                           return FISH_FEEDING_SUBCATEGORIES.find(item => item.matches.some(match => normalised.includes(match)))?.label || rawLabel;
                                         };
-                                        const noteEntries = notes.flatMap((note, noteIndex) => note.notes.flatMap((item, itemIndex) =>
-                                          readableParts(item).map((part, partIndex) => {
-                                            const colon = part.indexOf(':');
-                                            const rawLabel = colon > 0 && colon < 90 ? part.slice(0, colon).trim() : '';
-                                            const label = categoryNumber === 6 ? (rawLabel ? feedingSubcategoryFor(rawLabel) : 'Diet and nutrition overview') : rawLabel;
-                                            return {
-                                              key: note.section + '-' + noteIndex + '-' + itemIndex + '-' + partIndex,
-                                              label: label ? capitaliseEntry(label) : '',
-                                              value: capitaliseEntry(colon > 0 && colon < 90 ? part.slice(colon + 1).trim() : part)
-                                            };
-                                          })
-                                        ));
+                                        const noteEntries = notes.flatMap((note, noteIndex) => note.notes.flatMap((item, itemIndex) => {
+                                          const colon = item.indexOf(':');
+                                          const rawLabel = colon > 0 && colon < 90 ? item.slice(0, colon).trim() : '';
+                                          const rawValue = colon > 0 && colon < 90 ? item.slice(colon + 1).trim() : item;
+                                          const label = categoryNumber === 6 ? (rawLabel ? feedingSubcategoryFor(rawLabel) : 'Diet and nutrition overview') : rawLabel;
+                                          return readableParts(rawValue).map((part, partIndex) => ({
+                                            key: note.section + '-' + noteIndex + '-' + itemIndex + '-' + partIndex,
+                                            label: label ? capitaliseEntry(label) : '',
+                                            value: capitaliseEntry(part)
+                                          }));
+                                        }));
                                         return <details className="fish-research-category" key={section.section}>
                                           <summary><span className="fish-research-category-title">{section.section}</span><span className="fish-research-category-hint">Tap to expand</span></summary>
                                           {(fields.length > 0 || noteEntries.length > 0) && <div className="fish-field-list">
@@ -779,7 +778,7 @@ function App() {
                                               <strong>{field.label}</strong><p>{field.value}</p>
                                             </div>)}
                                             {noteEntries.map(entry => <div className="fish-field-entry" key={entry.key}>
-                                              {entry.label && <strong>{entry.label}</strong>}
+                                              {entry.label && noteEntries.findIndex(item => item.label === entry.label) === noteEntries.indexOf(entry) && <strong>{entry.label}</strong>}
                                               <p>{entry.value}</p>
                                             </div>)}
                                           </div>}
