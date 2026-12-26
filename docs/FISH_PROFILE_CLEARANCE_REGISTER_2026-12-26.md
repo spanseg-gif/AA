@@ -16,7 +16,7 @@ Fish care, behaviour, compatibility, breeding, sourcing, legal-status, summary, 
 - Bronze Cory — Osteogaster aenea (`osteogaster-aenea`)
 - Cherry barb — Puntius titteya (`puntius-titteya`)
 
-## Fish research-candidate records (605)
+## Fish research-candidate records (625)
 
 - Black ghost knifefish — Apteronotus albifrons (`apteronotus-albifrons`)
 - Oscar — Astronotus ocellatus (`astronotus-ocellatus`)
@@ -63,6 +63,20 @@ Fish care, behaviour, compatibility, breeding, sourcing, legal-status, summary, 
 - Royal twig catfish — Sturisomatichthys panamensis (`sturisoma-panamense`)
 - Chameleon whiptail catfish — Pseudohemiodon apithanos (`pseudohemiodon-apithanos`)
 - Filamented whiptail catfish — Lamontichthys filamentosus (`lamontichthys-filamentosus`)
+- Border barb — Amatolacypris trevelyani (`amatolacypris-trevelyani`)
+- African banded barb — Enteromius fasciolatus (`enteromius-fasciolatus`)
+- Slender barb — Enteromius unitaeniatus (`enteromius-unitaeniatus`)
+- Natal topminnow — Lacustricola myaposae (`lacustricola-myaposae`)
+- Bluefin notho — Nothobranchius rachovii (`nothobranchius-rachovii`)
+- Southern mouthbrooder — Pseudocrenilabrus philander (`pseudocrenilabrus-philander`)
+- Cape kurper — Sandelia capensis (`sandelia-capensis`)
+- Eastern Cape kurper — Sandelia bainsii (`sandelia-bainsii`)
+- Cape galaxias — Galaxias zebratus (`galaxias-zebratus`)
+- Banded tilapia — Tilapia sparrmanii (`tilapia-sparrmanii`)
+- Congo tetra — Phenacogrammus interruptus (`phenacogrammus-interruptus`)
+- Altum angelfish — Pterophyllum altum (`pterophyllum-altum`)
+- Dwarf angelfish (Leopold's angelfish) — Pterophyllum leopoldi (`pterophyllum-leopoldi`)
+- Freshwater angelfish — Pterophyllum scalare (`pterophyllum-scalare`)
 - King Tiger Pleco (L333) — Hypancistrus seideli (`hypancistrus-seideli-l333`)
 - Honeycomb Bristlenose Pleco (L519) — Ancistrus sp. (L519; Rio Iténez form) (`ancistrus-sp-l519`)
 - Gold Spot Pleco — Pterygoplichthys joselimaianus (`pleco-l001`)
@@ -612,6 +626,12 @@ Fish care, behaviour, compatibility, breeding, sourcing, legal-status, summary, 
 - Jamanxim Cactus Pleco — Pseudacanthicus sp. (`pleco-lda105`)
 - Vittatus Dwarf Suckermouth — Otocinclus vittatus (`pleco-lda23`)
 - Xingu Ancistrini (LDA39) — Ancistrini sp. (`pleco-lda39`)
+- Zebra pleco (L046) — Hypancistrus zebra (`hypancistrus-zebra`)
+- African butterflyfish — Pantodon buchholzi (`pantodon-buchholzi`)
+- Common molly — Poecilia sphenops (`poecilia-sphenops`)
+- Goldfish — Carassius auratus (`carassius-auratus`)
+- Swordtail — Xiphophorus hellerii (`xiphophorus-hellerii`)
+- Johnston's topminnow — Micropanchax johnstoni (`micropanchax-johnstoni`)
 - Sterbai's cory — Hoplisoma sterbai (`hoplisoma-sterbai`)
 - Three-lined cory — Hoplisoma trilineatum (`hoplisoma-trilineatum`)
 - Ceará bulldog cory — Aspidoras raimundi (`aspidoras-raimundi`)
@@ -624,7 +644,26 @@ Fish care, behaviour, compatibility, breeding, sourcing, legal-status, summary, 
 - Spotted Borneo sucker — Gastromyzon punctulatus (`gastromyzon-punctulatus`)
 - Unidentified brushmouth bristlenose — Ancistrus sp. (`ancistrus-sp`)
 
+## Separate Corydoras research-addition source records (10)
+
+These are retained as a separate source file; no duplicate entries were merged or deleted.
+
+- Emerald Cory — Brochis splendens (`brochis-splendens`)
+- Panda Cory — Hoplisoma panda (`hoplisoma-panda`)
+- Tail-spot Pygmy Cory — Gastrodermus hastatus (`gastrodermus-hastatus`)
+- Skunk Cory — Brochis arcuata (`brochis-arcuata`)
+- Orange Stripe Cory (CW023) — Osteogaster sp. CW023 (`osteogaster-cw023`)
+- Orange Laser Cory (trade name) — Corydoradinae sp. (trade identity unresolved) (`orange-laser-cory-trade`)
+- Peppered Cory — Hoplisoma paleatum (`hoplisoma-paleatum`)
+- Julii Cory — Hoplisoma julii (`hoplisoma-julii`)
+- Bandit Cory — Hoplisoma metae (`hoplisoma-metae`)
+- Similis Cory — Hoplisoma simile (`hoplisoma-simile`)
+
 ## Verification status
 
-- Changes committed to the GitHub main branch.
-- GitHub Actions deployment is pending; live-site behaviour has not yet been verified.
+- Fish preview records: 7 detail payloads cleared; names and image attribution retained.
+- Fish research-candidate records: 625 detail payloads cleared; names, scientific names, categories, water-type assignments and image metadata retained.
+- Separate Corydoras research-addition source: 10 detail payloads cleared; names and image metadata retained.
+- Detailed profile source: 19 populated fish profiles removed; image records retained.
+- Duplicate records were not deleted or merged.
+- GitHub Actions build/deployment and live-site behaviour still require successful verification.
