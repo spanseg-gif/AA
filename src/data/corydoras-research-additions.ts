@@ -847,8 +847,12 @@ export const CORYDORAS_RESEARCH_ADDITIONS: CatalogueResearchCandidate[] = [
       "The display title is a working English catalogue label unless a recognised vernacular is stated above; it is not asserted to be an official common name. Wikimedia Commons category discovery material exists, but an individual file, exact species match, creator and reuse licence have not yet been cleared. No photograph is assigned pending that review."
     ],
     "reviewedOn": "2026-12-26",
-    "imageStatus": "permission_required",
-    "imageNotes": "No image assigned. Review an individual Wikimedia Commons file for exact taxon match, creator and licence before use.",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Corydoras_pantanalensis.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Corydoras pantanalensis.jpg",
+    "imageCredit": "Christian Dresel",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageStatus": "needs_review",
+    "imageNotes": "Commons file identifies Corydoras pantanalensis; 1,920 × 1,280 px; creator Christian Dresel and CC BY-SA 4.0 recorded. Original taxon combination retained in the file name; rendered-image check remains pending.",
     "status": "Research candidate — not verified for stocking advice"
   },
   {
