@@ -1259,11 +1259,11 @@ for (const review of corySpeciesReviews) {
     southAfricaLegal: legalPending,
     unresolved: ['Species-specific minimum aquarium footprint and adult bioload','Species-specific KH and TDS evidence','Captive lifespan and growth curve','Verified wild-caught versus captive-bred trade status','Species-specific fry incubation and first-food schedule where not established','Current South African import and possession requirements'],
     appliedResearchNotes: [
+      ...(base.appliedResearchNotes || []),
       {section:'1. Fish identification',notes:['Common name: '+review.name+'.','Scientific name: '+review.scientific+'.','Natural distribution: '+review.distribution,review.identity]},
       {section:'2. Physical characteristics',notes:['Adult size and measurement: '+review.size,...(review.physical ? ['Body shape and distinguishing features: '+review.physical] : [])]},
-      {section:'3. Aquarium size and environment',notes:['Aquarium footprint: size the tank for adult activity, same-species group, filtration and usable bottom area; do not infer a minimum from body length alone.',...(review.aquariumSize ? ['Species-specific aquarium size: '+review.aquariumSize] : [])]},
+      {section:'3. Aquarium size and environment',notes:[...(review.aquariumSize ? ['Species-specific aquarium size: '+review.aquariumSize] : [])]},
       {section:'4. Water parameters',notes:[review.water]},
-      {section:'6. Feeding and nutrition',notes:['Beginner food suggestions: appropriately sized sinking prepared foods, with suitable small live/frozen invertebrate foods for variety. These are food types, not required products or brands. Ensure food reaches each fish; do not rely on leftovers.']},
       {section:'7. Behaviour and temperament',notes:[review.social]},
       {section:'8. Tankmates and compatibility',notes:['Assess adult community compatibility separately from risk to eggs, fry and shrimplets; do not use a blanket incompatible label without a specific predation, aggression, water or competition reason.']},
       {section:'9. Breeding and reproduction',notes:[review.breeding]},

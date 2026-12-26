@@ -774,7 +774,8 @@ function App() {
                                           .filter(([label, value]) => Boolean(value && value.trim()) &&
                                             !(isCorydoradinaeProfile && notes.length > 0 && (
                                               [1, 3, 4, 5, 7, 9].includes(categoryNumber) ||
-                                              (categoryNumber === 2 && label.startsWith('Adult size'))
+                                              (categoryNumber === 2 && label.startsWith('Adult size')) ||
+                                              (categoryNumber === 6 && profile.dietAndHealth.startsWith('Beginner food suggestions only'))
                                             )))
                                           .flatMap(([label, value]) => readableParts(value)
                                             .filter(part => categoryNumber === 6 ? isFeedingDetail(part) : categoryNumber === 10 ? !isFeedingDetail(part) : true)
