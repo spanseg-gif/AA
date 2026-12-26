@@ -19,10 +19,10 @@ const entries = [...register.matchAll(entryPattern)].map(match => ({
   id: match[5],
 }));
 
-test('fish register contains 761 unique canonical listings', () => {
-  assert.equal(entries.length, 761);
-  assert.equal(new Set(entries.map(entry => entry.id)).size, 761);
-  assert.equal(new Set(entries.map(entry => entry.name)).size, 761);
+test('fish register contains 760 unique canonical listings', () => {
+  assert.equal(entries.length, 760);
+  assert.equal(new Set(entries.map(entry => entry.id)).size, 760);
+  assert.equal(new Set(entries.map(entry => entry.name)).size, 760);
 });
 
 test('water-type assignments and pending identities remain explicit', () => {
@@ -61,7 +61,7 @@ test('every canonical fish is constructed from the register and receives a photo
   assert.match(app, /<FishPhotoSlot record=\{record\} \/>/);
 });
 
-test('all 761 fish receive the standard 12-category research profile without repeating the field checklist', () => {
+test('all 760 fish receive the standard 12-category research profile without repeating the field checklist', () => {
   const profiles = fs.readFileSync(path.join(root, 'src/data/fish-research-profiles.ts'), 'utf8');
   assert.match(catalogue, /FISH_RESEARCH_PROFILES\[entry\.id\] \|\| \(placement\.subcategory === 'Corydoras & Aspidoras'[\s\S]*?createPendingFishResearchProfile\(entry\.id\)\)/);
   assert.match(catalogue, /researchChecklist: FISH_RESEARCH_CHECKLIST\.map/);
@@ -165,7 +165,7 @@ test('freshwater fish groups do not show a confusing cross-water All Fish Listin
 test('Corydoradinae group findings are applied to all relevant Corydoras profiles without clearing species-specific research', () => {
   const profiles = fs.readFileSync(path.join(root, 'src/data/fish-research-profiles.ts'), 'utf8');
   const coryEntries = entries.filter(entry => entry.group === 'Corydoras & Aspidoras');
-  assert.equal(coryEntries.length, 51);
+  assert.equal(coryEntries.length, 50);
   assert.match(catalogue, /placement\.subcategory === 'Corydoras & Aspidoras' && !entry\.scientificName\?\.startsWith\('Aspidoras'\) \? createCorydoradinaeResearchProfile\(entry\.id\)/);
   assert.match(profiles, /export function createCorydoradinaeResearchProfile/);
   assert.ok(profiles.includes("adultSizeAndFootprint: ''"), 'The shared Corydoradinae template must not repeat a genus-wide volume statement in the adult-size field');
@@ -194,7 +194,7 @@ test('28 approved Corydoradinae additions are present as research candidates wit
     'brochis-pantanalensis','hoplisoma-punctatum','brochis-reticulata','hoplisoma-schwartzi',
     'brochis-seussi','corydoras-simulatus','gastrodermus-undulatus','osteogaster-zygata'
   ];
-  assert.equal(entries.filter(entry => entry.group === 'Corydoras & Aspidoras').length, 51);
+  assert.equal(entries.filter(entry => entry.group === 'Corydoras & Aspidoras').length, 50);
   for (const id of ids) {
     assert.ok(entries.some(entry => entry.id === id), `Missing approved Corydoradinae listing: ${id}`);
     assert.ok(additions.includes(`"id": "${id}"`), `Missing research candidate source: ${id}`);
