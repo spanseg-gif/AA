@@ -44,8 +44,9 @@ export type FishDetailedProfile = {
   southAfricaStatus: string; researchStatus: string;
 };
 
-const FISH_PREVIEW_RECORDS_SOURCE: Pick<FishPreviewRecord, 'id' | 'commonName' | 'scientificName' | 'imageUrl' | 'imageSourceUrl' | 'imageCredit' | 'imageLicense' | 'imageNote' | 'imageStatus' | 'group' | 'subcategory' | 'evidenceLevel' | 'status'>[] = [{
+const FISH_PREVIEW_RECORDS_SOURCE: Pick<FishPreviewRecord, 'id' | 'commonName' | 'scientificName' | 'waterTypes' | 'imageUrl' | 'imageSourceUrl' | 'imageCredit' | 'imageLicense' | 'imageNote' | 'imageStatus' | 'group' | 'subcategory' | 'evidenceLevel' | 'status'>[] = [{
   id: 'poecilia-reticulata',
+  waterTypes: ['Freshwater'],
   commonName: 'Guppy',
   scientificName: 'Poecilia reticulata',
   imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Guppy_Poecilia_reticulata.jpg?width=900',
@@ -60,6 +61,7 @@ const FISH_PREVIEW_RECORDS_SOURCE: Pick<FishPreviewRecord, 'id' | 'commonName' |
 },
 {
   id: 'paracheirodon-innesi',
+  waterTypes: ['Freshwater'],
   commonName: 'Neon tetra',
   scientificName: 'Paracheirodon innesi',
   imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Neonsalmler_Paracheirodon_innesi.jpg?width=900',
@@ -73,6 +75,7 @@ const FISH_PREVIEW_RECORDS_SOURCE: Pick<FishPreviewRecord, 'id' | 'commonName' |
 },
 {
   id: 'betta-splendens',
+  waterTypes: ['Freshwater'],
   commonName: 'Siamese fighting fish (Betta)',
   scientificName: 'Betta splendens',
   imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Bettasplendens.jpg?width=900',
@@ -86,6 +89,7 @@ const FISH_PREVIEW_RECORDS_SOURCE: Pick<FishPreviewRecord, 'id' | 'commonName' |
 },
 {
   id: 'xiphophorus-maculatus',
+  waterTypes: ['Freshwater'],
   commonName: 'Platy',
   scientificName: 'Xiphophorus maculatus',
   imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Two_Xiphophorus_maculatus_in_aquarium.jpg?width=900',
@@ -100,6 +104,7 @@ const FISH_PREVIEW_RECORDS_SOURCE: Pick<FishPreviewRecord, 'id' | 'commonName' |
 },
 {
   id: 'danio-rerio',
+  waterTypes: ['Freshwater'],
   commonName: 'Zebra danio',
   scientificName: 'Danio rerio',
   imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Zebrafisch.jpg?width=900',
@@ -114,6 +119,7 @@ const FISH_PREVIEW_RECORDS_SOURCE: Pick<FishPreviewRecord, 'id' | 'commonName' |
 },
 {
   id: 'osteogaster-aenea',
+  waterTypes: ['Freshwater'],
   commonName: 'Bronze Cory',
   scientificName: 'Osteogaster aenea',
   imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Corydoras_aeneus_2.jpg/960px-Corydoras_aeneus_2.jpg',
@@ -128,6 +134,7 @@ const FISH_PREVIEW_RECORDS_SOURCE: Pick<FishPreviewRecord, 'id' | 'commonName' |
 },
 {
   id: 'puntius-titteya',
+  waterTypes: ['Freshwater'],
   commonName: 'Cherry barb',
   scientificName: 'Puntius titteya',
   imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Puntius_titteya.JPG?width=900',
