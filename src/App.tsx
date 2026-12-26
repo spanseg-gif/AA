@@ -712,7 +712,7 @@ function App() {
                                         const mappedFields: Record<number, [string, string][]> = {
                                           1: [['Identification and classification', profile.identification], ['Natural range and habitat', profile.originAndHabitat]],
                                           2: [['Adult size and sex differences', profile.adultSizeAndFootprint], ['Lifespan, growth and sourcing', profile.lifespanGrowthSourcing]],
-                                          3: [['Aquarium size and usable footprint', profile.adultSizeAndFootprint]],
+                                          3: isCorydoradinaeProfile ? [] : [['Aquarium size and usable footprint', profile.adultSizeAndFootprint]],
                                           4: [['Water parameters and stability', profile.waterAndStability]],
                                           5: [['Substrate, flow, oxygen and aquarium layout', profile.flowOxygenSubstrate]],
                                           6: categoryNumber === 6 && profile.dietAndHealth.startsWith('Beginner food suggestions only') ? [['Diet and nutrition overview', profile.dietAndHealth]] : [],
