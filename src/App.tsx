@@ -845,9 +845,11 @@ function App() {
                                           const colon = item.indexOf(':');
                                           const rawLabel = colon > 0 && colon < 90 ? item.slice(0, colon).trim() : '';
                                           const rawValue = colon > 0 && colon < 90 ? item.slice(colon + 1).trim() : item;
+                                          const feedingLabel = categoryNumber === 6 ? feedingSubcategoryFor(rawValue, rawLabel) : '';
+                                          const resolvedFeedingLabel = feedingLabel || (categoryNumber === 6 ? feedingCategoryForText(rawValue) : '');
                                           const expanded = categoryNumber === 4
                                             ? expandWaterParameterItem(rawLabel, rawValue)
-                                            : [{ label: categoryNumber === 6 ? feedingSubcategoryFor(rawValue, rawLabel || feedingCategoryForText(rawValue)) : normaliseCoryLabel(categoryNumber, rawLabel), value: rawValue }];
+                                            : [{ label: categoryNumber === 6 ? resolvedFeedingLabel : normaliseCoryLabel(categoryNumber, rawLabel), value: rawValue }];
                                           return expanded.flatMap((entry, expandedIndex) => (isCorydoradinaeProfile ? [entry.value.trim()] : readableParts(entry.value)).map((part, partIndex) => ({
                                             key: note.section + '-' + noteIndex + '-' + itemIndex + '-' + expandedIndex + '-' + partIndex,
                                             // Keep the note's original classification attached to every sentence.
