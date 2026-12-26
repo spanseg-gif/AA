@@ -775,6 +775,7 @@ function App() {
                                           if (/feeding behaviour|feeding location|delivery|feeding zone|feeding time|daytime|dusk|night|feeding access|community feeding|leftover|uneaten|food removal|feeding duration|competition|outcompet|monopolis|shy|timid|dominant|species-specific.*caution|feeding difficulty|all fish feed|every fish|spread food/.test(text)) return 'Feeding behaviour, food access and feeding management';
                                           return 'Food variety, suitable food types, rotation and nutritional balance';
                                         };
+                                        const feedingCategoryForText = (value: string) => feedingSubcategoryFor(value);
                                         const waterParameterLabel = (rawLabel: string) => {
                                           const label = rawLabel.toLowerCase();
                                           if (/temperature|^temp/.test(label)) return 'Water temperature';
@@ -846,7 +847,7 @@ function App() {
                                           const rawValue = colon > 0 && colon < 90 ? item.slice(colon + 1).trim() : item;
                                           const expanded = categoryNumber === 4
                                             ? expandWaterParameterItem(rawLabel, rawValue)
-                                            : [{ label: categoryNumber === 6 ? feedingSubcategoryFor(rawValue, rawLabel) : normaliseCoryLabel(categoryNumber, rawLabel), value: rawValue }];
+                                            : [{ label: categoryNumber === 6 ? feedingSubcategoryFor(rawValue, rawLabel || feedingCategoryForText(rawValue)) : normaliseCoryLabel(categoryNumber, rawLabel), value: rawValue }];
                                           return expanded.flatMap((entry, expandedIndex) => (isCorydoradinaeProfile ? [entry.value.trim()] : readableParts(entry.value)).map((part, partIndex) => ({
                                             key: note.section + '-' + noteIndex + '-' + itemIndex + '-' + expandedIndex + '-' + partIndex,
                                             // Keep the note's original classification attached to every sentence.
