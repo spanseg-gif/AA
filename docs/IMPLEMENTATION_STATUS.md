@@ -657,3 +657,14 @@ Added a dedicated **Outstanding Work** navigation entry and Project Progress pag
 - **No scope expansion:** other pleco L-number entries without detailed species profiles remain research candidates. No generic genus-level care ranges were copied into them.
 - **Source change:** `src/data/catalogue-profiles.ts`.
 - **Verification status:** source updated; GitHub Actions build/deploy for the corrected commit is pending. Do not mark deployed until the workflow and live commit check pass. Manual mobile/desktop review remains outstanding.
+
+## 26 December 2026 — Whole Plecos & suckermouth catfish group consistency pass
+
+- **Scope checked:** all 549 source records assigned to `Plecos & suckermouth catfish` in `src/data/catalogue-research.ts` (includes Pleco and bristlenose records, L-number/LDA entries and other suckermouth catfish grouped in this directory).
+- **App-wide group renderer:** selected entries now use the same separate care rows for aquarium footprint, water parameters, temperature, substrate/layout, and filtration/flow. Species-specific values are drawn from an existing detailed profile first, then from explicit supporting research notes where present. A reported note value is labelled as reported research and is not silently promoted to a verified care recommendation.
+- **No invented values:** fields without species-specific evidence remain “Not yet verified”. FishBase environmental records are excluded from automatically populated aquarium-care fields; explicit profile text that labels such values as environmental references remains clearly labelled.
+- **Duplicate display handling:** research notes already represented in the structured temperature, water, footprint, setup or flow rows are removed from the visible supporting-notes list for this group, avoiding a second presentation of the same fact.
+- **Data integrity:** no taxonomy, L/LDA identity, aliases, images, or existing numeric care values were bulk-overwritten. The existing four detailed Pleco profiles remain the only records with complete detailed profile structures; the other records still require species-by-species research before their unknown fields can be filled.
+- **Source change:** `src/App.tsx` (renderer only; catalogue source records unchanged).
+- **Verification:** source scope confirmed at 549 records; app renderer contains the Pleco-group branch, note de-duplication and FishBase environmental exclusion. GitHub Actions build/deploy for commit `1574138dd2261eafd78d21970e833a6edfaf2b69` is pending.
+- **Status:** Implemented in source; automated build/deploy and visual inspection pending.
