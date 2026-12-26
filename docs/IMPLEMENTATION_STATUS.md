@@ -647,3 +647,13 @@ Added a dedicated **Outstanding Work** navigation entry and Project Progress pag
 - **Scope note:** this is a presentation/consistency repair. Species-specific numeric care ranges were preserved, not independently re-researched or harmonised into identical values. The renderer separates existing combined research strings into labelled fields and shows missing values as unverified.
 - **Remaining verification:** manually inspect representative Corydoras profiles on mobile and desktop, including Bronze, Sterbai, Pygmy, Adolfo's, CW010, CW023 and entries with unknown footprint/hardness. Automated deployment verification does not replace visual UI inspection.
 - **Status:** Implemented and automated deployment verified; manual visual review pending.
+
+## 26 December 2026 — Pleco care-field consistency repair
+
+- **Scope:** the four pleco records with detailed care profiles in `src/data/catalogue-profiles.ts`: Leopard frog pleco (L134, *Peckoltia compta*), Flash pleco (L204, *Panaqolus albivermis*), Adonis pleco (*Acanthicus adonis*) and Temminck's bristlenose (*Ancistrus temminckii*).
+- **Changes:** split existing combined aquarium-care text into the matching footprint, temperature, water-parameter, substrate and filtration fields. The app's shared catalogue care renderer displays these as separate labelled rows.
+- **Unknowns preserved:** no species-specific hardness was invented for L204; pH and a dependable footprint remain unestablished for *A. temminckii*; no ordinary home-aquarium minimum or water/temperature range was invented for Adonis pleco. FishBase values for *A. temminckii* remain explicitly labelled as environmental references, not confirmed aquarium targets.
+- **Conflicting evidence preserved:** Adonis pleco size/footprint reports remain explicitly unresolved and are not presented as a normal private-aquarium recommendation.
+- **No scope expansion:** other pleco L-number entries without detailed species profiles remain research candidates. No generic genus-level care ranges were copied into them.
+- **Source change:** `src/data/catalogue-profiles.ts`.
+- **Verification status:** source updated; GitHub Actions build/deploy for the corrected commit is pending. Do not mark deployed until the workflow and live commit check pass. Manual mobile/desktop review remains outstanding.
