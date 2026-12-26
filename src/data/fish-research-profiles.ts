@@ -1284,7 +1284,6 @@ for (const review of corySpeciesReviews) {
         appendSection('1. Fish identification', ['Common name: '+review.name+'.','Scientific name: '+review.scientific+'.','Natural distribution: '+review.distribution,review.identity]);
       }
       appendSection('2. Physical characteristics', [
-        ...(review.size ? ['Adult size and measurement: '+review.size] : []),
         ...(review.physical ? ['Body shape and distinguishing features: '+review.physical] : [])
       ]);
       if (review.aquariumSize) appendSection('3. Aquarium size and environment', ['Species-specific aquarium size: '+review.aquariumSize]);
