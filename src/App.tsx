@@ -696,10 +696,8 @@ function App() {
                                 {record.researchProfile ? (
                                   <>
                                     <span className="candidate-status">{record.researchProfile.status === 'researched-draft' ? 'RESEARCHED DRAFT · REVIEW STILL OPEN' : 'RESEARCH INCOMPLETE · OPEN ITEMS SHOWN'}</span>
-                                    <p>{record.researchProfile.identification}</p>
                                     <section className="organism-requirements fish-research-checklist">
-                                      <h4>Species research — one 12-category profile</h4>
-                                      <p>Each category contains the relevant researched information and its research fields. Unverified details remain clearly identified rather than being presented as facts.</p>
+                                      <h4>Species research — 12-category profile</h4>
                                       {(record.researchProfile.researchChecklist || []).map(section => {
                                         const categoryNumber = Number((section.section.match(/^\d+/) || ['0'])[0]);
                                         const profile = record.researchProfile!;
@@ -733,8 +731,12 @@ function App() {
                                         const fields = (mappedFields[categoryNumber] || []).filter(([, value]) => Boolean(value && value.trim()));
                                         return <details className="fish-research-category" key={section.section}>
                                           <summary><span className="fish-research-category-title">{section.section}</span><span className="fish-research-category-hint">Tap to expand</span></summary>
-                                          {fields.length > 0 && <div className="organism-requirement-list">{fields.map(([label, value]) => <div className="organism-requirement-row" key={label}><strong>{label}</strong><span>{value}</span></div>)}</div>}
-                                          {notes.map(note => <div className="fish-applied-research-note" key={note.section}><strong>{note.section}</strong><ul>{note.notes.map((item, index) => <li key={index}>{item}</li>)}</ul></div>)}
+                                          {(fields.length > 0 || notes.length > 0) && <div className="fish-applied-research-note fish-field-list">
+                                            <ul>
+                                              {fields.map(([label, value]) => <li key={label}><strong>{label}:</strong> {value}</li>)}
+                                              {notes.flatMap(note => note.notes.map((item, index) => <li key={note.section + '-' + index}>{item}</li>))}
+                                            </ul>
+                                          </div>}
                                         </details>;
                                       })}
                                     </section>
