@@ -272,3 +272,17 @@ test('expanded fish profiles render readable one-answer-per-entry blocks without
   assert.doesNotMatch(data, /OATA guidance|LICG species table|\d+\s*(?:mm|cm)\s+SL/);
 
 });
+
+test("Adolfo's Cory size and aquarium footprint guidance is concise and not duplicated", () => {
+  const start = data.indexOf("'corydoras-adolfoi': {");
+  const end = data.indexOf("\n  'nimbochromis-venustus':", start);
+  assert.ok(start >= 0 && end > start, "Adolfo's Cory research profile must remain present");
+  const adolfo = data.slice(start, end);
+  assert.ok(adolfo.includes("Adult length: about 5.5–6 cm."), "Adult length must use one practical consensus range");
+  assert.ok(adolfo.includes("60 mm maximum standard length") && adolfo.includes("5.7 cm standard length for male/unsexed specimens"), "Measurement differences must be retained as context");
+  assert.ok(adolfo.includes("Sex differences: mature females are usually broader and rounder than males"), "Sex differences must be stated separately");
+  assert.ok(adolfo.includes("No reliable species-specific minimum aquarium dimensions or litre volume have been established."), "No unsupported aquarium minimum may be invented");
+  assert.ok(adolfo.includes("Provide a suitably long, open bottom area for the same-species group"), "Footprint guidance must focus on usable bottom area");
+  assert.ok(!/3\. Aquarium size and environment', notes: \[[^\]]*adultSizeAndFootprint/.test(adolfo), "Aquarium category must not repeat the adult-size summary");
+  assert.ok(app.includes("3: isCorydoradinaeProfile ? [] : [['Aquarium size and usable footprint', profile.adultSizeAndFootprint]]"), "Corydoradinae profiles must use their dedicated aquarium-footprint notes rather than repeating adult size");
+});
