@@ -632,7 +632,40 @@ function App() {
                                   ['Spawning triggers', profile?.spawningTriggers || profile?.reproduction?.spawningTriggers],
                                   ['Egg & parent dynamics', [profile?.reproduction?.eggsOrYoung, profile?.reproduction?.parentalCare].filter(Boolean).join(' · ') || undefined],
                                   ['First foods & grow-out', profile?.fryRearingAndGrowOut || profile?.breeding?.fryRearing || profile?.reproduction?.firstFoodsAndGrowOut]
-                                ] : isFishRecord ? [ return <section className="organism-requirements">{!isCorydoradinae && <><h4>Care requirements</h4><p>Information is shown as requirements, not raw research notes. Anything marked “Not yet verified” still needs species-specific research before it can be used as care advice.</p></>}<div className="organism-requirement-list">{requirements.map(([label,value]) => value === '' ? <div className="organism-requirement-row" key={label}><strong>{label}</strong></div> : <div className="organism-requirement-row" key={label}><strong>{label}</strong><span>{value || 'Not yet verified — no confirmed species-specific requirement recorded.'}</span></div>)}</div>{!isCorydoradinae && visibleNoteItems.length > 0 && <details className="fish-dossier-details"><summary>Supporting research notes</summary><ul>{visibleNoteItems.map((note,index)=><li key={index}>{note}</li>)}</ul></details>}{!isCorydoradinae && source?.originalResearch && <details className="fish-dossier-details"><summary>Original supplied research</summary><div className="candidate-original-research">{displayOriginalResearch(source.originalResearch)}</div></details>}</section>; })()}
+                                ] : isFishRecord ? [
+                                  ['TANK FIT & ENVIRONMENT', ''],
+                                  ['Adult size & bioload', profile?.adultSize || source?.adultSize],
+                                  ['Minimum tank dimensions', fishFootprintMatch || profile?.minimumTankDimensions || undefined],
+                                  ['Water chemistry tolerances', [profile?.waterParameters || coryWaterParameters, profile?.temperature || coryTemperature].filter(Boolean).join(' · ')],
+                                  ['Flow & oxygenation', profile?.filtration || profile?.flowAndOxygenation || (isPlecoGroup ? plecoFlowNotes.join(' ') : undefined)],
+                                  ['Aquascape & cover needs', profile?.substrate || profile?.aquascape || (isPlecoGroup ? plecoSetupNotes.join(' ') : undefined)],
+                                  ['SOCIAL & BEHAVIOR PROFILE', ''],
+                                  ['Temperament & hierarchy', profile?.temperament || source?.temperament || profile?.behaviour],
+                                  ['Social structure', source?.socialNeeds || profile?.socialNeeds || profile?.socialStructure],
+                                  ['Tank-mate compatibility', [profile?.suitableTankmates, profile?.incompatibleSpecies].filter(Boolean).join(' · ')],
+                                  ['Activity cycle', profile?.activityCycle || source?.expandedResearch?.behaviour],
+                                  ['CARE, DIET & HEALTH', ''],
+                                  ['Diet & feeding guild', profile?.feeding || source?.diet || source?.feedingNote],
+                                  ['Lifespan & growth rate', source?.expandedResearch?.lifespan || profile?.lifespanAndGrowth || profile?.lifespan],
+                                  ['Disease & medication sensitivities', source?.expandedResearch?.healthAndQuarantine || profile?.healthAndMedicationSensitivity || profile?.commonProblems],
+                                  ['Origin & sourcing', profile?.origin || source?.expandedResearch?.conservationAndSourcing || profile?.southAfricaStatus],
+                                  ['BREEDING & FRY REARING', ''],
+                                  ['Reproductive mode', profile?.reproductiveMode || profile?.breeding?.mode],
+                                  ['Sexual maturity & sexing', profile?.maturityAndSexing || source?.expandedResearch?.sexing || profile?.breeding?.sexing],
+                                  ['Conditioning & pairing', profile?.conditioningAndTriggers || profile?.reproduction?.breedingConditions],
+                                  ['Spawning triggers', profile?.spawningTriggers],
+                                  ['Egg & parent dynamics', [profile?.reproduction?.eggsOrYoung, profile?.reproduction?.parentalCare].filter(Boolean).join(' ')],
+                                  ['First foods & grow-out', profile?.fryRearingAndGrowOut || profile?.breeding?.fryRearing],
+                                  ['Community suitability', profile?.communitySuitability ? profile.communitySuitability.verdict + ': ' + profile.communitySuitability.reason : undefined],
+                                  ['South African legal and sourcing status', profile?.southAfricaStatus]
+                                ] : [
+                                  ['Aquarium requirements', profile?.aquariumRequirements], ['Water parameters', coryWaterParameters], ['Temperature', coryTemperature],
+                                  ['Substrate and layout', profile?.substrate], ['Filtration and flow', profile?.filtration], ['Lighting', profile?.lighting],
+                                  ['Feeding requirements', profile?.feeding], ['Suitable tankmates', profile?.suitableTankmates], ['Incompatible species', profile?.incompatibleSpecies],
+                                  ['Community suitability', profile?.communitySuitability ? `${profile.communitySuitability.verdict}: ${profile.communitySuitability.reason}` : undefined],
+                                  ['Common problems', profile?.commonProblems], ['Breeding conditions', profile?.reproduction?.breedingConditions],
+                                  ['Eggs or young', profile?.reproduction?.eggsOrYoung], ['Parental care', profile?.reproduction?.parentalCare], ['South African legal and sourcing status', profile?.southAfricaStatus]
+                                ] return <section className="organism-requirements">{!isCorydoradinae && <><h4>Care requirements</h4><p>Information is shown as requirements, not raw research notes. Anything marked “Not yet verified” still needs species-specific research before it can be used as care advice.</p></>}<div className="organism-requirement-list">{requirements.map(([label,value]) => value === '' ? <div className="organism-requirement-row" key={label}><strong>{label}</strong></div> : <div className="organism-requirement-row" key={label}><strong>{label}</strong><span>{value || 'Not yet verified — no confirmed species-specific requirement recorded.'}</span></div>)}</div>{!isCorydoradinae && visibleNoteItems.length > 0 && <details className="fish-dossier-details"><summary>Supporting research notes</summary><ul>{visibleNoteItems.map((note,index)=><li key={index}>{note}</li>)}</ul></details>}{!isCorydoradinae && source?.originalResearch && <details className="fish-dossier-details"><summary>Original supplied research</summary><div className="candidate-original-research">{displayOriginalResearch(source.originalResearch)}</div></details>}</section>; })()}
                               </article>
                               )
                             )}
