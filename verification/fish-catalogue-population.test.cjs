@@ -201,7 +201,7 @@ test('expanded fish profiles render readable one-answer-per-entry blocks without
   assert.ok(app.includes('categoryNumber === 6 ? isFeedingDetail(part) : categoryNumber === 10 ? !isFeedingDetail(part)'), 'Feeding and health/handling details must be separated into their relevant categories');
   assert.ok(app.includes('const rawValue = colon > 0 && colon < 90 ? item.slice(colon + 1).trim() : item'), 'A field label must stay attached to all of its sentences');
   assert.ok(app.includes('noteEntries.findIndex(item => item.label === entry.label)'), 'Repeated subcategory labels should render once');
-  assert.ok(data.includes('Adult maintenance feeding schedule: For routine maintenance of healthy adult Corydoras, one deliberate feed per day'));
+  assert.ok(data.includes('Adult feeding frequency: For healthy adult Corydoras in routine maintenance, one deliberate feed per day'));
   const expandedCoryFeedingTopics = [
     'Natural diet and feeding type:', 'Suitable prepared staple foods:', 'Live foods:',
     'Frozen foods:', 'Vegetable and plant matter:', 'Adult feeding frequency:',
@@ -218,7 +218,7 @@ test('expanded fish profiles render readable one-answer-per-entry blocks without
   assert.ok(data.includes('remove remaining prepared or frozen food before it decays or is left overnight'), 'Feeding leftovers must have clear removal guidance');
   assert.ok(data.includes('Corydoras are not algae cleaners or a clean-up crew'), 'Feeding guidance must warn against treating Corydoras as a clean-up crew');
 
-  assert.ok(data.includes('Fry feeding schedule and first foods: Newly hatched fry can rely on their yolk sacs'));
+  assert.ok(data.includes('Fry feeding frequency and first foods: Newly hatched fry can use their yolk sacs'));
   assert.ok(data.includes('Feeding duration and leftovers: Watch the fish while they feed'));
 
   for (const label of ['Natural diet and feeding type','Suitable prepared staple foods','Suitable live foods','Suitable frozen foods','Vegetable and plant matter','Adult feeding frequency','Juvenile feeding frequency','Fry feeding frequency and first foods','Breeding and recovery feeding','Portion sizes','Feeding duration and leftovers','Food size and preparation','Feeding location, delivery and behaviour','Feeding time and behaviour','Food variety and rotation','Nutritional balance','Ensuring every fish gets food','Signs of inadequate feeding and feeding difficulty','Signs of overfeeding','Species-specific feeding cautions']) assert.ok(data.includes(`label: '${label}'`), `Missing feeding subcategory: ${label}`);
