@@ -677,15 +677,42 @@ function App() {
                         ) : currentCategory.id === 'fish' ? (
                         <div className="fish-preview-directory">
                           <div className="fish-directory-heading">
-                            <div><h3>{activeDirectoryGroup}</h3><p>Every fish assigned to this group is listed here. Care and compatibility details will be researched and added later.</p></div>
+                            <div><h3>{activeDirectoryGroup}</h3><p>Every fish assigned to this group is listed here. Research profiles are being completed in evidence-checked batches. Unverified details remain clearly marked.</p></div>
                             <span>{visibleFishGroupRecords.length} fish listings</span>
                           </div>
                           <div className="fish-preview-grid">
                             {displayedFishGroupRecords.map(record => selectedOrganism?.kind === 'catalogue' ? (
-                              <article className="fish-detail-blank fish-detail-blank-entry" key={record.id}>
+                              <article className="candidate-research-card organism-directory-card fish-research-profile" key={record.id}>
+                                <button type="button" className="back-button" onClick={() => setSelectedOrganism(null)}><ArrowLeft size={15}/> Back to {activeDirectoryGroup}</button>
+                                <FishPhotoSlot record={record} />
                                 <h3>{record.commonName}</h3>
                                 {record.scientificName && <em className="fish-detail-scientific-name">{record.scientificName}</em>}
-                                <FishPhotoSlot record={record} />
+                                {record.researchProfile ? (
+                                  <>
+                                    <span className="candidate-status">{record.researchProfile.status === 'researched-draft' ? 'RESEARCHED DRAFT · REVIEW STILL OPEN' : 'RESEARCH INCOMPLETE · OPEN ITEMS SHOWN'}</span>
+                                    <p>{record.researchProfile.identification}</p>
+                                    <section className="organism-requirements"><h4>Tank fit and water requirements</h4><div className="organism-requirement-list">
+                                      {[
+                                        ['Adult size and tank footprint',record.researchProfile.adultSizeAndFootprint],
+                                        ['Natural range and habitat',record.researchProfile.originAndHabitat],
+                                        ['Water chemistry and stability',record.researchProfile.waterAndStability],
+                                        ['Flow, oxygen, substrate and aquascape',record.researchProfile.flowOxygenSubstrate]
+                                      ].map(([label,value])=><div className="organism-requirement-row" key={label}><strong>{label}</strong><span>{value}</span></div>)}
+                                    </div></section>
+                                    <section className="organism-requirements"><h4>Behaviour, care and breeding</h4><div className="organism-requirement-list">
+                                      {[
+                                        ['Social structure and behaviour',record.researchProfile.socialBehaviour],
+                                        ['Diet, health and medication',record.researchProfile.dietAndHealth],
+                                        ['Lifespan, growth and sourcing',record.researchProfile.lifespanGrowthSourcing],
+                                        ['Breeding and reproduction',record.researchProfile.breeding],
+                                        ['Community suitability — '+record.researchProfile.communitySuitability.verdict,record.researchProfile.communitySuitability.reason],
+                                        ['South African legal and collection status',record.researchProfile.southAfricaLegal]
+                                      ].map(([label,value])=><div className="organism-requirement-row" key={label}><strong>{label}</strong><span>{value}</span></div>)}
+                                    </div></section>
+                                    <section className="organism-requirements"><h4>Research still to complete</h4><ul>{record.researchProfile.unresolved.map(item=><li key={item}>{item}</li>)}</ul></section>
+                                    <section className="organism-requirements"><h4>Sources</h4><ul>{record.researchProfile.sources.map(source=><li key={source.url}><a href={source.url} target="_blank" rel="noreferrer">{source.label}</a></li>)}</ul><small>Reviewed {record.researchProfile.reviewedOn}. This is a research draft, not a stocking approval. Unverified details are stated as unknown.</small></section>
+                                  </>
+                                ) : <p>Species-specific research has not yet been added. No care or compatibility recommendation is implied.</p>}
                               </article>
                             ) : (
                               <button type="button" className="organism-card-open organism-list-row" key={record.id} onClick={() => setSelectedOrganism({ kind: 'catalogue', id: record.id })}>
