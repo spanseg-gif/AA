@@ -255,12 +255,224 @@ const CORYDORADINAE_GROUP_RESEARCH = {
   ]
 };
 
+const CORYDORAS_SPECIES_RESEARCH: Record<string, Partial<FishResearchProfile>> = {
+  'hoplisoma-sterbai': {
+    status: 'researched-draft', reviewedOn: '2026-12-26',
+    identification: "Sterbai's Cory — Hoplisoma sterbai (Knaack, 1962), formerly Corydoras sterbai; family Callichthyidae, subfamily Corydoradinae. Native to the upper Rio Guaporé region of Brazil and Bolivia. Distinguish it from Brochis haraldschultzi: Sterbai has pale spots on a dark head, while haraldschultzi has darker markings on a lighter head.",
+    adultSizeAndFootprint: 'Seriously Fish records up to 65 mm standard length; ScotCat reports males around 6.0 cm and females around 6.5 cm. Seriously Fish gives a 45 × 30 cm base as its small-group reference; treat this as a source recommendation, not a universal stocking guarantee. Allow additional floor area for a larger same-species group and good feeding access.',
+    originAndHabitat: 'Upper Rio Guaporé, Brazil, with records from Bolivia. Reported habitats include small tributaries, creeks, pools and flooded-forest areas.',
+    waterAndStability: 'Temperature: 24–28°C is the overlap supported by Seriously Fish (24–28°C) and ScotCat (23–28°C); FishBase gives a cooler 21–25°C reference, so retain that source-specific difference rather than blending it into the main range. pH: 6.0–7.2 is the common range between Seriously Fish (6.0–7.6) and ScotCat (6.0–7.2); FishBase gives 6.0–8.0. GH: Seriously Fish reports 1–15 dGH; FishBase gives a broader 2–25 dH. No reliable species-specific KH or TDS consensus found. Maintain stable, clean water; avoid abrupt changes and chronic substrate fouling.',
+    dietAndHealth: 'Omnivorous bottom-forager. Use a quality sinking pellet or tablet as the staple and vary with appropriately sized live or frozen foods such as Daphnia, Artemia and bloodworm. Keep the substrate clean; poorly maintained or dirty substrate can damage barbels. Corydoras have sharp pectoral spines that can snag nets and puncture skin during handling.',
+    breeding: 'Egg-layer and generally considered one of the easier Corydoras to spawn. Seriously Fish describes conditioning with varied live, frozen and prepared foods, then a large cooler-water change with increased oxygenation and flow when females are full of eggs. A male-to-female ratio around 2:1 is commonly recommended. Use gentle sponge filtration and fine plants or moss; exact incubation and fry schedule should be confirmed from a species-specific breeding record before publishing a fixed number.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Peaceful and suitable with small-to-medium peaceful fish sharing compatible water conditions. Avoid large, aggressive or predatory tankmates. Assess other bottom-dwellers for floor-space and food competition; adult shrimp may coexist, but shrimplets and eggs may be eaten.' },
+    unresolved: ['Species-specific KH and TDS','Reliable captive lifespan and growth curve','Exact egg incubation and fry first-food schedule','Species-specific health and medication sensitivities','Current South African import and possession requirements'],
+    appliedResearchNotes: [
+      { section: '1. Fish identification', notes: ["Common name: Sterbai's Cory.", 'Scientific name: Hoplisoma sterbai (Knaack, 1962); formerly Corydoras sterbai.', 'Natural distribution: Upper Rio Guaporé, Brazil; also reported from Bolivia.', 'Distinguishing features: pale spots on a dark head; do not confuse with Brochis haraldschultzi, which has the contrasting dark-on-light head pattern.'] },
+      { section: '2. Physical characteristics', notes: ['Adult size — male: approximately 6.0 cm reported by ScotCat.', 'Adult size — female: approximately 6.5 cm reported by ScotCat.', 'Maximum recorded adult size: 65 mm standard length in Seriously Fish; FishBase reports 6.8 cm standard length.'] },
+      { section: '3. Aquarium size and environment', notes: ['Recommended aquarium dimensions — length and width: Seriously Fish gives a 45 × 30 cm base as a small-group reference; increase floor area for larger groups and ensure open foraging routes.', 'Water flow and current requirements: appreciates some water movement, but provide refuges and avoid excessive current.'] },
+      { section: '4. Water parameters', notes: ['Temperature — preferred range: 24–28°C (common overlap of Seriously Fish and ScotCat); FishBase separately reports 21–25°C.', 'pH — reported care range: 6.0–7.2 (common overlap of Seriously Fish and ScotCat); FishBase reports 6.0–8.0.', 'GH (general hardness): Seriously Fish 1–15 dGH; FishBase 2–25 dH. These are source ranges, not a claim that every value is equally optimal.', 'KH (carbonate hardness): species-specific target not established by the reviewed sources.', 'TDS (total dissolved solids): species-specific target not established by the reviewed sources.'] },
+      { section: '6. Feeding and nutrition', notes: ['Suitable aquarium foods: quality sinking pellets/tablets, with suitable live or frozen Daphnia, Artemia and bloodworm for variety.'] },
+      { section: '8. Tankmates and compatibility', notes: ['Suitable tankmates: peaceful small-to-medium tetras, rasboras, danios and similarly calm fish with overlapping water requirements.', 'Incompatible fish and reasons: avoid large or aggressive fish capable of swallowing, injuring or persistently harassing them.'] },
+      { section: '9. Breeding and reproduction', notes: ['Breeding difficulty: commonly described as relatively easy for a Corydoras.', 'Breeding conditions: condition with varied foods; a cooler, well-oxygenated water change and increased flow are reported spawning cues. Exact incubation time remains unresolved.'] }
+    ],
+    sources: [
+      { label: "Seriously Fish — Hoplisoma sterbai", url: 'https://www.seriouslyfish.com/species/hoplisoma-sterbai' },
+      { label: 'ScotCat — Hoplisoma sterbai factsheet', url: 'https://www.scotcat.com/factsheets/hoplisoma_sterbai.html' },
+      { label: 'FishBase — Corydoras sterbai summary', url: 'https://www.fishbase.org/summary/Corydoras-sterbai.html' }
+    ]
+  },
+  'osteogaster-aenea': {
+    status: 'researched-draft', reviewedOn: '2026-12-26',
+    identification: 'Bronze Cory — Osteogaster aenea (Gill, 1858), formerly Corydoras aeneus. Family Callichthyidae, subfamily Corydoradinae. Taxonomic caution: the historic wide South American range appears to include a complex of similar taxa; many aquarium fish sold as bronze Corys are commercially farmed and may not represent O. aenea sensu stricto.',
+    adultSizeAndFootprint: 'Seriously Fish and FishBase report a maximum around 7.5 cm standard length. Seriously Fish gives an 80 × 30 cm aquarium base as its reference. Treat this as a species-care reference, not an automatic stocking approval; size the footprint and filtration for the adult group.',
+    originAndHabitat: 'Type locality is Trinidad. The currently accepted distribution includes Trinidad and parts of northern South America, but the very broad historical South American range is taxonomically uncertain. The species is demersal and occurs in shallow streams, pools and flowing water; habitat conditions vary.',
+    waterAndStability: 'Temperature: 25–27°C is the common overlap between Seriously Fish (21–27°C) and FishBase records (including 25–28°C in one field-guide entry); retain the broader source ranges as context rather than presenting them as one universal optimum. pH: 6.0–8.0 is shared by Seriously Fish and FishBase. GH: 5–15 dGH is the overlap between Seriously Fish (2–15 dGH) and FishBase (5–19 dH). No reliable species-specific KH or TDS consensus found. Maintain clean, stable water and avoid sudden swings.',
+    dietAndHealth: 'Omnivorous bottom-forager. Offer a varied diet that reaches the substrate, including quality sinking prepared foods and suitable small live or frozen invertebrate foods. Do not rely on leftovers or treat the fish as an algae cleaner. Maintain a clean, non-abrasive foraging surface and monitor barbels and body condition.',
+    lifespanGrowthSourcing: 'Seriously Fish reports that aquarium fish sold under the bronze Cory name are almost all commercially farmed, but the taxonomic identity of some farmed stocks is uncertain. Ask suppliers for provenance and do not assume every fish labelled C. aeneus is wild O. aenea.',
+    breeding: 'Oviparous egg-layer; O. aenea has been widely bred in captivity and is used in published husbandry protocols. Corydoradinae typically use a T-position during spawning and attach adhesive eggs to surfaces. Species-specific egg counts, incubation duration and fry schedule should not be stated without a source tied to the stock/line.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Generally peaceful and suitable with compatible peaceful fish when temperature, water quality, floor area and feeding access are appropriate. Avoid predatory or aggressive tankmates. Adult shrimp may coexist in some setups, but shrimplets, eggs and fry are vulnerable to opportunistic feeding.' },
+    unresolved: ['Resolve the taxonomic identity of individual trade stocks','Species-specific KH and TDS','Reliable captive lifespan and growth curve','Detailed species-specific incubation and fry-rearing schedule','Current South African import and possession requirements'],
+    appliedResearchNotes: [
+      { section: '1. Fish identification', notes: ['Common name: Bronze Cory.', 'Scientific name: Osteogaster aenea (Gill, 1858); formerly Corydoras aeneus.', 'Taxonomic warning: the historical wide range attributed to C. aeneus likely includes similar but distinct taxa; trade labels such as schultzei or venezuelanus may be misapplied.', 'Wild-caught or captive-bred status: most aquarium trade fish sold as bronze Corys are commercially farmed; exact identity/provenance may be uncertain.'] },
+      { section: '2. Physical characteristics', notes: ['Maximum recorded adult size: about 7.5 cm standard length in Seriously Fish and FishBase.'] },
+      { section: '3. Aquarium size and environment', notes: ['Recommended aquarium dimensions — length and width: Seriously Fish gives an 80 × 30 cm base reference; adjust for group size, filtration, feeding and usable floor area.'] },
+      { section: '4. Water parameters', notes: ['Temperature — source overlap: 25–27°C; Seriously Fish reports 21–27°C, while a FishBase field-guide entry reports 25–28°C.', 'pH — common reported range: 6.0–8.0.', 'GH (general hardness): 5–15 dGH is the overlap of Seriously Fish (2–15 dGH) and FishBase (5–19 dH).', 'KH (carbonate hardness): species-specific target not established by the reviewed sources.', 'TDS (total dissolved solids): species-specific target not established by the reviewed sources.'] },
+      { section: '6. Feeding and nutrition', notes: ['Dietary classification and feeding guild: omnivorous bottom-forager; provide a deliberate varied diet rather than relying on leftovers.'] },
+      { section: '9. Breeding and reproduction', notes: ['Breeding status: captive breeding is well established, but exact egg counts, incubation and fry schedule should be tied to a documented breeding source rather than inferred from the genus.'] },
+      { section: '11. Special considerations', notes: ['Important species-specific warning: aquarium trade identity can be uncertain because the old C. aeneus concept covered a broad complex of similar fish. Confirm supplier identity where possible.'] }
+    ],
+    sources: [
+      { label: 'Seriously Fish — Osteogaster aenea', url: 'https://www.seriouslyfish.com/species/osteogaster-aenea/' },
+      { label: 'FishBase — Osteogaster aenea', url: 'https://www.fishbase.org/summary/Corydoras_aeneus.html' },
+      { label: 'FishBase field guide — Osteogaster aenea', url: 'https://www.fishbase.org/FieldGuide/FieldGuideSummary.php?c_code=608&genusname=Osteogaster&print=1&speciesname=aenea' },
+      { label: 'Biosafety Clearing-House — Osteogaster aenea species profile', url: 'https://bch.cbd.int/es/database/ORGA/BCH-ORGA-SCBD-301188-1' }
+    ]
+  },
+  'hoplisoma-panda': {
+    status: 'researched-draft', reviewedOn: '2026-12-26',
+    identification: 'Panda Cory — Hoplisoma panda, formerly Corydoras panda; family Callichthyidae, subfamily Corydoradinae. Native to the upper Amazon in Peru. The dark markings around the eyes and caudal peduncle give the familiar panda-like appearance.',
+    adultSizeAndFootprint: 'Seriously Fish records up to 50 mm standard length and gives a 45 × 30 cm base as a small-group reference. Increase usable floor area as group size and bioload rise; keep open substrate for foraging.',
+    originAndHabitat: 'Upper Amazon, Peru. Reported from clearwater and blackwater streams and tributaries, often with sandy bottoms. Some habitats receive seasonal Andean meltwater and can cool to around 19°C; this is a natural seasonal observation, not a recommendation to expose captive-bred stock to abrupt chilling.',
+    waterAndStability: 'For established captive-bred stock, Seriously Fish gives 22–25°C, pH 6.0–7.4 and GH 1–12 dGH. Wild populations experience seasonal cooler inflows; do not treat the approximately 19°C habitat observation as a routine target or use sudden cooling. No species-specific KH or TDS target confirmed. Keep conditions stable and water clean.',
+    dietAndHealth: 'Omnivorous and readily accepts quality sinking pellets or tablets, supplemented with appropriately sized live or frozen Daphnia, Artemia and bloodworm. Ensure all individuals receive food. Poor substrate hygiene can damage barbels; Corydoras also have sharp pectoral spines, so handle carefully.',
+    lifespanGrowthSourcing: 'Seriously Fish reports that virtually all aquarium-trade specimens are commercially farmed. Wild-caught and captive-bred fish may differ in adaptation to aquarium conditions; request provenance rather than assuming origin.',
+    breeding: 'Oviparous egg-layer. Seriously Fish describes breeding similarly to other Corydoras: condition with varied foods, use a higher male ratio (around two males per female), then a large cooler-water change with increased oxygenation and flow when females are full of eggs. Exact incubation and fry schedule remain unresolved for this profile.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Peaceful and suitable with small, calm fish that share its cooler temperature preference. Avoid long-term warm-water communities and predatory or boisterous tankmates. Assess bottom-space and food competition; adult shrimp may coexist, while shrimplets and eggs can be eaten.' },
+    unresolved: ['Species-specific KH and TDS','Exact captive lifespan and growth curve','Species-specific egg incubation and fry first-food schedule','Medication sensitivities','Current South African import and possession requirements'],
+    appliedResearchNotes: [
+      { section: '1. Fish identification', notes: ['Common name: Panda Cory.', 'Scientific name: Hoplisoma panda; formerly Corydoras panda.', 'Natural distribution: upper Amazon basin, Peru.', 'Natural habitat: clearwater and blackwater streams and tributaries, often over sand; seasonal meltwater can lower wild temperatures.'] },
+      { section: '2. Physical characteristics', notes: ['Maximum recorded adult size: 50 mm standard length.'] },
+      { section: '3. Aquarium size and environment', notes: ['Recommended aquarium dimensions — length and width: 45 × 30 cm base is the Seriously Fish small-group reference; increase floor area for a larger group and maintain open foraging space.'] },
+      { section: '4. Water parameters', notes: ['Temperature — captive-care reference: 22–25°C. Do not turn the approximately 19°C seasonal wild-water observation into an abrupt cooling instruction.', 'pH — reported range: 6.0–7.4.', 'GH (general hardness): 1–12 dGH.', 'KH (carbonate hardness): species-specific target not established.', 'TDS (total dissolved solids): species-specific target not established.'] },
+      { section: '6. Feeding and nutrition', notes: ['Suitable commercial and prepared foods: quality sinking pellets or tablets; supplement with Daphnia, Artemia and bloodworm in suitable live or frozen forms.'] },
+      { section: '9. Breeding and reproduction', notes: ['Breeding conditions: varied conditioning foods; a cooler, large water change and increased oxygenation/flow are reported Corydoras spawning cues. Exact egg and fry timings remain unverified for this species.'] },
+      { section: '11. Special considerations', notes: ['Wild habitat can cool seasonally; captive-bred specimens are generally maintained at 22–25°C and should not be chilled abruptly.'] }
+    ],
+    sources: [
+      { label: 'Seriously Fish — Hoplisoma panda', url: 'https://www.seriouslyfish.com/species/hoplisoma-panda' },
+      { label: 'FishBase — Gastrodermus/Corydoradinae husbandry references', url: 'https://www.fishbase.org/' }
+    ]
+  },
+  'hoplisoma-paleatum': {
+    status: 'researched-draft', reviewedOn: '2026-12-26',
+    identification: 'Peppered Cory — Hoplisoma paleatum, formerly Corydoras paleatus; family Callichthyidae, subfamily Corydoradinae. Native to southern Brazil, Uruguay, Paraguay and Argentina.',
+    adultSizeAndFootprint: 'Seriously Fish records up to 70 mm standard length and gives a 61 × 38 cm base reference. This is a larger-bodied Corydoras than the dwarf species; provide substantial open bottom area for a same-species group.',
+    originAndHabitat: 'Southern Brazil, Uruguay, Paraguay and Argentina. Occurs in rivers, tributaries and standing waters including pools and small lakes.',
+    waterAndStability: 'Seriously Fish gives 22–26°C, pH 6.0–7.0 and GH 0–12 dGH. A separate older husbandry source reports a lower temperature range for some populations; because locality and source differences exist, use 22–26°C as the current species-profile reference and retain lower figures as a source-specific observation rather than the default. No species-specific KH or TDS consensus found. Maintain stable pH and clean water.',
+    dietAndHealth: 'Wild gut analyses indicate an opportunistic omnivore consuming worms, crustaceans, plant matter and other bottom-dwelling food items. In aquaria, provide varied quality sinking prepared foods and suitable small live/frozen foods. Poorly maintained or abrasive substrate can contribute to barbel damage.',
+    lifespanGrowthSourcing: 'Most aquarium-trade fish are captive-bred; wild-caught specimens may show stronger colour. Ask for provenance. A reliable species-specific captive lifespan and growth curve were not established in the reviewed sources.',
+    breeding: 'Oviparous egg-layer. Breeds in the general Corydoras manner; exact species-specific egg count and incubation schedule were not established here. Do not publish a fixed number without a species-specific breeding record.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Peaceful and suitable with calm fish that share its relatively cooler temperature range. Avoid keeping it long-term in warmer tropical communities that require higher temperatures. Assess floor-space and feeding competition; small offspring of shrimp and fish may be eaten.' },
+    unresolved: ['Resolve lower-temperature source discrepancy by population/locality','Species-specific KH and TDS','Captive lifespan and growth curve','Exact incubation and fry schedule','Medication sensitivities','Current South African import and possession requirements'],
+    appliedResearchNotes: [
+      { section: '1. Fish identification', notes: ['Common name: Peppered Cory.', 'Scientific name: Hoplisoma paleatum; formerly Corydoras paleatus.', 'Natural distribution: southern Brazil, Uruguay, Paraguay and Argentina.', 'Natural habitat: rivers, tributaries, pools and small lakes.'] },
+      { section: '2. Physical characteristics', notes: ['Maximum recorded adult size: 70 mm standard length.'] },
+      { section: '3. Aquarium size and environment', notes: ['Recommended aquarium dimensions — length and width: Seriously Fish gives a 61 × 38 cm base reference; maintain open bottom area for a group.'] },
+      { section: '4. Water parameters', notes: ['Temperature — current Seriously Fish reference: 22–26°C; lower values reported by older sources should remain source-specific until population context is verified.', 'pH — 6.0–7.0.', 'GH (general hardness): 0–12 dGH in Seriously Fish.', 'KH (carbonate hardness): species-specific target not established.', 'TDS (total dissolved solids): species-specific target not established.'] },
+      { section: '6. Feeding and nutrition', notes: ['Natural diet: opportunistic omnivore; wild gut analyses report worms, crustaceans, plant matter and other zoobenthos.', 'Suitable aquarium foods: varied sinking prepared foods plus small live or frozen invertebrate foods.'] },
+      { section: '11. Special considerations', notes: ['Temperature compatibility: this species is a cooler-water Corydoras; avoid long-term placement in a warm community solely because it is sold as a tropical fish.'] }
+    ],
+    sources: [
+      { label: 'Seriously Fish — Hoplisoma paleatum', url: 'https://www.seriouslyfish.com/species/hoplisoma-paleatum' },
+      { label: 'CAT CHAT — Corydoras breeding and species notes', url: 'https://www.catfishstudygroup.org/pdf/journal/2004_1.pdf' }
+    ]
+  },
+  'gastrodermus-pygmaeus': {
+    status: 'researched-draft', reviewedOn: '2026-12-26',
+    identification: 'Pygmy Cory — Gastrodermus pygmaeus (Knaack, 1966), formerly Corydoras pygmaeus; family Callichthyidae, subfamily Corydoradinae. Distinguish it from G. hastatus: pygmaeus has a dark lateral stripe running along the body, whereas hastatus has a distinct dark caudal-peduncle spot.',
+    adultSizeAndFootprint: 'FishBase reports a maximum of 2.1 cm standard length for male/unsexed specimens. No reliable species-specific minimum footprint was established in the sources reviewed; provide a long, open aquarium footprint for an active same-species group rather than using body size alone to justify a tiny tank.',
+    originAndHabitat: 'Recorded from the Madeira River basin in Brazil, with older hobby literature also documenting records in tributaries of the Madeira and nearby Amazonian systems. It is a tiny shoaling Corydoradinae that can use the midwater as well as the bottom.',
+    waterAndStability: 'FishBase reports pH 6.0–8.0, GH 2–25 dH and 22–26°C. These are broad database ranges, not a narrow optimum. No species-specific KH or TDS consensus found. Maintain clean, stable water and avoid abrupt changes.',
+    dietAndHealth: 'Small omnivorous forager. Use fine-sized sinking foods that the fish can swallow, with appropriately sized small live or frozen foods. Ensure food is not monopolised by larger tankmates; do not rely on leftovers. Avoid housing with fish large enough to view these tiny Corys as prey.',
+    breeding: 'Oviparous egg-layer. FishBase describes the female carrying 2–4 eggs between the pelvic fins while the male fertilises them, then attaching the sticky eggs to a suitable surface; this sequence repeats, with about 100 eggs reported in the cited account. Provide fine plants or spawning surfaces and remove eggs/adults as needed to protect eggs. Exact incubation and fry first-food schedule remain unresolved.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Peaceful but exceptionally small. Best with similarly small, calm species. Larger fish may prey on adults, and eggs or fry are vulnerable. Do not assume adult shrimp or small fish offspring are safe; separate breeding stock when raising young.' },
+    unresolved: ['Species-specific minimum footprint and adult bioload','Species-specific KH and TDS','Reliable captive lifespan and growth curve','Egg incubation and fry first-food schedule','Medication sensitivities','Current South African import and possession requirements'],
+    appliedResearchNotes: [
+      { section: '1. Fish identification', notes: ['Common name: Pygmy Cory.', 'Scientific name: Gastrodermus pygmaeus (Knaack, 1966); formerly Corydoras pygmaeus.', 'Natural distribution: Madeira River basin, South America.', 'Identification from Tail-spot Pygmy Cory: pygmaeus has a dark lateral body stripe; hastatus has a dark diamond-like spot at the caudal peduncle.'] },
+      { section: '2. Physical characteristics', notes: ['Maximum recorded adult size: 2.1 cm standard length in FishBase.'] },
+      { section: '3. Aquarium size and environment', notes: ['Required swimming space and usable footprint: despite its tiny adult size, provide open routes and enough floor and midwater space for a same-species group; do not choose a tank by litres alone.'] },
+      { section: '4. Water parameters', notes: ['Temperature — FishBase range: 22–26°C.', 'pH — FishBase range: 6.0–8.0.', 'GH (general hardness): FishBase range 2–25 dH.', 'KH (carbonate hardness): species-specific target not established.', 'TDS (total dissolved solids): species-specific target not established.'] },
+      { section: '7. Behaviour and temperament', notes: ['Preferred swimming region: unlike most Corydoras, pygmaeus regularly uses midwater as well as the bottom.', 'Preferred group size: maintain a substantial same-species group; exact optimum group size is not established by the cited species account.'] },
+      { section: '8. Tankmates and compatibility', notes: ['Predation risks based on adult size and mouth/gape: because adults reach only about 2.1 cm SL, avoid fish large enough to swallow or hunt them.'] },
+      { section: '9. Breeding and reproduction', notes: ['Egg-laying method: female carries 2–4 eggs between pelvic fins during fertilisation, then attaches adhesive eggs to a surface; the cycle repeats. About 100 eggs are reported in the cited FishBase account.', 'Egg incubation and fry first foods: species-specific timing and first-food schedule remain unresolved.'] }
+    ],
+    sources: [
+      { label: 'FishBase — Gastrodermus pygmaeus', url: 'https://www.fishbase.org/summary/SpeciesSummary.php?id=12194&lang=English' },
+      { label: 'CAT CHAT — Pygmy Cory and related species', url: 'https://www.catfishstudygroup.org/pdf/journal/2009_1.pdf' },
+      { label: 'Seriously Fish — Corydoras species guide', url: 'https://www.seriouslyfish.com/' }
+    ]
+  },
+  'gastrodermus-hastatus': {
+    status: 'researched-draft', reviewedOn: '2026-12-26',
+    identification: 'Tail-spot Pygmy Cory — Gastrodermus hastatus, formerly Corydoras hastatus; family Callichthyidae, subfamily Corydoradinae. Distinguish it from G. pygmaeus by its dark, roughly diamond-shaped caudal-peduncle spot; pygmaeus has a long dark lateral stripe.',
+    adultSizeAndFootprint: 'A reliable adult maximum and species-specific minimum aquarium footprint were not confirmed from the sources retrieved in this pass. Do not substitute a pygmaeus size figure or invent a litre minimum; keep this field unresolved pending a species-specific measurement source.',
+    originAndHabitat: 'Recorded across the Amazon and Río Paraguay basins, including Brazil, Bolivia, Paraguay and northeastern Argentina. Unlike most Corydoras, it swims in midwater and may form mixed shoals with similarly patterned small characins. Catfish Study Group field notes describe natural groups of roughly 15–20 individuals.',
+    waterAndStability: 'No sufficiently supported species-specific consensus for temperature, pH, GH, KH or TDS was confirmed in the sources retrieved in this pass. Do not copy a generic genus range into the normal field as a species target. Maintain clean, stable freshwater and update this section when species-specific water records are checked.',
+    dietAndHealth: 'Small omnivorous forager. Provide fine-sized sinking foods and suitable tiny live/frozen foods; because this species uses midwater, ensure food is available in the water column as well as at the bottom. Prevent larger tankmates from outcompeting it.',
+    breeding: 'Oviparous Corydoradinae; detailed species-specific breeding conditions, egg counts, incubation and fry foods were not verified in this pass. Do not copy the pygmaeus egg count or assume identical timing.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Peaceful and tiny, with unusual midwater shoaling behaviour. Keep with similarly small, non-predatory fish. Larger tankmates may prey on adults; eggs and fry are vulnerable. Assess food competition in the water column.' },
+    unresolved: ['Verified adult size and sexual dimorphism','Species-specific aquarium footprint','Species-specific temperature, pH, GH, KH and TDS','Species-specific egg count, incubation and fry diet','Captive lifespan and trade sourcing','Current South African import and possession requirements'],
+    appliedResearchNotes: [
+      { section: '1. Fish identification', notes: ['Common name: Tail-spot Pygmy Cory.', 'Scientific name: Gastrodermus hastatus; formerly Corydoras hastatus.', 'Natural distribution: Amazon and Río Paraguay basins; Brazil, Bolivia, Paraguay and northeastern Argentina are reported.', 'Identification from Pygmy Cory: hastatus has a dark diamond-like spot at the tail base; pygmaeus has a continuous dark lateral stripe.'] },
+      { section: '2. Physical characteristics', notes: ['Adult size — male and female: not confirmed from the species-specific sources retrieved; do not copy pygmaeus measurements.'] },
+      { section: '3. Aquarium size and environment', notes: ['Required swimming space and usable footprint: provide open midwater as well as bottom area because this species does not remain exclusively benthic.'] },
+      { section: '4. Water parameters', notes: ['Temperature, pH, GH, KH and TDS: species-specific values not yet verified; keep unresolved rather than substituting a generic Corydoras range.'] },
+      { section: '7. Behaviour and temperament', notes: ['Preferred swimming region: midwater; unlike most Corydoras, it forms shoals away from the substrate.', 'Natural group observation: Catfish Study Group describes natural groups of approximately 15–20; treat this as a field observation, not a universal aquarium minimum.'] },
+      { section: '8. Tankmates and compatibility', notes: ['Predation risks based on adult size and mouth/gape: avoid larger fish that could swallow this small species; exact adult size still needs verification.'] },
+      { section: '9. Breeding and reproduction', notes: ['Species-specific breeding method, egg count, incubation and fry first foods remain unresolved; do not copy G. pygmaeus figures.'] }
+    ],
+    sources: [
+      { label: 'Seriously Fish — Gastrodermus hastatus', url: 'https://www.seriouslyfish.com/species/gastrodermus-hastatus' },
+      { label: 'Catfish Study Group — Cat Chat, dwarf Corydoras notes', url: 'https://www.catfishstudygroup.org/pdf/journal/2009_1.pdf' }
+    ]
+  },
+  'hoplisoma-julii': {
+    status: 'researched-draft', reviewedOn: '2026-12-26',
+    identification: 'Julii Cory — Hoplisoma julii (Steindachner, 1906), formerly Corydoras julii. Native to coastal river systems south of the Amazon delta in northeastern Brazil. Often confused with H. trilineatum; true H. julii has numerous small distinct head spots, while H. trilineatum generally has vermiform/reticulated head markings. Many trade fish labelled Julii may be H. trilineatum.',
+    adultSizeAndFootprint: 'Seriously Fish records up to 55 mm standard length and recommends a 90 × 30 cm aquarium base. ScotCat reports males around 5.5 cm and females around 6 cm. Provide open bottom space for a same-species group.',
+    originAndHabitat: 'Coastal river systems in northeastern Brazil, south of the Amazon delta; recorded from river basins in Piauí, Maranhão, Pará and Amapá. Some wider-range reports may represent misidentifications.',
+    waterAndStability: 'Seriously Fish gives 20–26°C, pH 5.5–7.5 and GH 2–12 dGH. ScotCat gives 23–27°C and pH 6.0–7.2. Common overlap: 23–26°C and pH 6.0–7.2. No species-specific KH or TDS consensus found. Keep water stable and substrate clean.',
+    dietAndHealth: 'Foraging omnivore. Provide varied sinking dried foods and appropriately sized live or frozen foods such as chironomid larvae and other small invertebrates. Never rely on leftovers or describe it as a cleaner. Keep sand or smooth rounded gravel scrupulously clean to protect barbels.',
+    breeding: 'Oviparous egg-layer. Detailed species-specific breeding timings were not confirmed in this pass. Corydoras-style conditioning and spawning triggers may be useful as general context, but exact egg count, incubation and fry feeding should remain unresolved until verified for H. julii.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Peaceful with similarly sized, calm fish sharing its water range. Avoid aggressive or predatory tankmates and ensure bottom space and feeding access. Adult shrimp may coexist depending on setup, but shrimplets, eggs and fry are vulnerable.' },
+    unresolved: ['Resolve trade misidentification with H. trilineatum','Species-specific KH and TDS','Species-specific breeding timing and fry schedule','Captive lifespan and growth curve','Current South African import and possession requirements'],
+    appliedResearchNotes: [
+      { section: '1. Fish identification', notes: ['Common name: Julii Cory; also traded as Leopard Cory.', 'Scientific name: Hoplisoma julii (Steindachner, 1906); formerly Corydoras julii.', 'Natural distribution: coastal river systems in northeastern Brazil south of the Amazon delta.', 'Common identification mistake: H. julii has fine, distinct head spots; H. trilineatum generally has vermiform/reticulated head markings. Many fish sold as Julii may be H. trilineatum.'] },
+      { section: '2. Physical characteristics', notes: ['Adult size — male: approximately 5.5 cm reported by ScotCat.', 'Adult size — female: approximately 6.0 cm reported by ScotCat.', 'Maximum recorded adult size: 55 mm standard length in Seriously Fish.'] },
+      { section: '3. Aquarium size and environment', notes: ['Recommended aquarium dimensions — length and width: Seriously Fish recommends a 90 × 30 cm base; keep clear foraging routes and increase space for larger groups.'] },
+      { section: '4. Water parameters', notes: ['Temperature — common overlap: 23–26°C (Seriously Fish 20–26°C; ScotCat 23–27°C).', 'pH — common overlap: 6.0–7.2 (Seriously Fish 5.5–7.5; ScotCat 6.0–7.2).', 'GH (general hardness): Seriously Fish 2–12 dGH.', 'KH (carbonate hardness): species-specific target not established.', 'TDS (total dissolved solids): species-specific target not established.'] },
+      { section: '6. Feeding and nutrition', notes: ['Suitable aquarium foods: varied sinking dried foods and suitably sized live/frozen invertebrate foods such as chironomid larvae.'] },
+      { section: '11. Special considerations', notes: ['Common identification mistake: trade labels are unreliable; inspect head pattern and confirm provenance before treating a specimen as true H. julii.'] }
+    ],
+    sources: [
+      { label: 'Seriously Fish — Hoplisoma julii', url: 'https://www.seriouslyfish.com/species/hoplisoma-julii' },
+      { label: 'ScotCat — Hoplisoma julii factsheet', url: 'https://www.scotcat.com/callichthyidae/hoplisoma_julii.htm' },
+      { label: 'ScotCat — Hoplisoma trilineatum comparison', url: 'https://www.scotcat.com/factsheets/hoplisoma_trilineatum.htm' }
+    ]
+  },
+  'hoplisoma-trilineatum': {
+    status: 'researched-draft', reviewedOn: '2026-12-26',
+    identification: 'Three-lined Cory — Hoplisoma trilineatum (Cope, 1872), formerly Corydoras trilineatus/trilineatus. Native to the central and Peruvian Amazon region; species identity is often confused with H. julii in aquarium trade.',
+    adultSizeAndFootprint: 'FishBase reports up to 6.1 cm standard length; ScotCat reports males around 5.0 cm and females around 5.5 cm. FishBase cites group keeping of five or more and a 60 cm minimum aquarium length from its referenced husbandry source; treat this as a starting reference, not a universal volume rule.',
+    originAndHabitat: 'Central Amazon River basin, Peruvian Amazon and reported coastal drainages of Suriname. ScotCat lists tributaries of the Rio Ampiyacu in Peru and the Rio Napo and Rio Pastaza in Ecuador; distribution records should be interpreted with taxonomic caution.',
+    waterAndStability: 'FishBase reports pH 6.0–8.0 and GH 5–19 dH; ScotCat reports 24–27°C and pH 6.0–7.2. Common pH overlap is 6.0–7.2. No reliable cross-source temperature consensus from the retrieved sources; use 24–27°C as the ScotCat care reference and flag the lack of a second species-specific temperature source. KH and TDS unresolved. Maintain clean, stable water.',
+    dietAndHealth: 'Omnivorous bottom-forager. Provide varied sinking foods and suitable small live or frozen invertebrate foods. Maintain clean sand or smooth rounded gravel; poor substrate hygiene can damage barbels.',
+    breeding: 'Oviparous egg-layer. Exact species-specific breeding timings, egg count and fry schedule were not established from the retrieved sources. Use general Corydoras breeding context cautiously and do not publish unverified incubation figures.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Peaceful and group-living; suitable with similarly sized calm fish sharing water needs. Avoid predatory or aggressive tankmates. Assess bottom-space and food competition, and remember eggs, fry and shrimplets may be eaten.' },
+    unresolved: ['Species-specific temperature confirmation from another independent source','Species-specific KH and TDS','Exact breeding and fry-rearing details','Captive lifespan and growth curve','Current South African import and possession requirements'],
+    appliedResearchNotes: [
+      { section: '1. Fish identification', notes: ['Common name: Three-lined Cory.', 'Scientific name: Hoplisoma trilineatum (Cope, 1872); former trade/scientific combinations include Corydoras trilineatus.', 'Natural distribution: central Amazon and Peruvian Amazon; Suriname coastal drainages also reported by FishBase.', 'Common identification mistake: often sold as Julii Cory; H. trilineatum generally has vermiform/reticulated head markings and a more robust body, while true H. julii has finer distinct head spots.'] },
+      { section: '2. Physical characteristics', notes: ['Adult size — male: approximately 5.0 cm reported by ScotCat.', 'Adult size — female: approximately 5.5 cm reported by ScotCat.', 'Maximum recorded adult size: 6.1 cm standard length in FishBase.'] },
+      { section: '3. Aquarium size and environment', notes: ['Suggested minimum aquarium length: FishBase cites 60 cm from its referenced aquarium source; also maintain open bottom area for a same-species group.'] },
+      { section: '4. Water parameters', notes: ['Temperature — ScotCat care reference: 24–27°C; a second independent species-specific temperature source is still needed.', 'pH — common overlap: 6.0–7.2 (FishBase 6.0–8.0; ScotCat 6.0–7.2).', 'GH (general hardness): FishBase 5–19 dH.', 'KH (carbonate hardness): species-specific target not established.', 'TDS (total dissolved solids): species-specific target not established.'] },
+      { section: '7. Behaviour and temperament', notes: ['Minimum group size: FishBase cites five or more individuals; aim for six or more same-species fish when space and filtration allow.'] },
+      { section: '11. Special considerations', notes: ['Common identification mistake: H. trilineatum and H. julii are frequently confused in trade; check head pattern and body build rather than relying on the shop label.'] }
+    ],
+    sources: [
+      { label: 'FishBase — Hoplisoma trilineatum', url: 'https://www.fishbase.org/Fieldguide/FieldGuideSummary.php?GenusName=Hoplisoma&SpeciesName=trilineatum&print=&sps=' },
+      { label: 'ScotCat — Hoplisoma trilineatum factsheet', url: 'https://www.scotcat.com/factsheets/hoplisoma_trilineatum.htm' },
+      { label: 'ScotCat — Hoplisoma julii factsheet', url: 'https://www.scotcat.com/callichthyidae/hoplisoma_julii.htm' }
+    ]
+  }
+};
+
 export function createCorydoradinaeResearchProfile(id: string): FishResearchProfile {
   const base = createPendingFishResearchProfile(id);
   const remaining = FISH_RESEARCH_CHECKLIST.flatMap(section => section.items);
+  const individual = CORYDORAS_SPECIES_RESEARCH[id] || {};
+  const individualNotes = individual.appliedResearchNotes || [];
+  const groupNotes = CORYDORADINAE_GROUP_RESEARCH.appliedResearchNotes.map(section => ({ section: section.section, notes: [...section.notes] }));
+  const mergedNotes = groupNotes.map(section => ({
+    ...section,
+    notes: [...section.notes, ...individualNotes.filter(item => item.section === section.section).flatMap(item => item.notes)]
+  }));
+  for (const section of individualNotes.filter(item => !groupNotes.some(group => group.section === item.section))) {
+    mergedNotes.push({ section: section.section, notes: [...section.notes] });
+  }
   return {
     ...base,
-    reviewedOn: CORYDORADINAE_GROUP_RESEARCH.reviewedOn,
+    ...individual,
+    reviewedOn: individual.reviewedOn || CORYDORADINAE_GROUP_RESEARCH.reviewedOn,
     adultSizeAndFootprint: CORYDORADINAE_GROUP_RESEARCH.adultSizeAndFootprint,
     flowOxygenSubstrate: CORYDORADINAE_GROUP_RESEARCH.flowOxygenSubstrate,
     socialBehaviour: CORYDORADINAE_GROUP_RESEARCH.socialBehaviour,
@@ -269,8 +481,8 @@ export function createCorydoradinaeResearchProfile(id: string): FishResearchProf
       reason: 'Group-level social and respiratory guidance is available, but compatibility must be assessed for the individual species, aquarium and proposed tankmates.'
     },
     unresolved: remaining,
-    appliedResearchNotes: CORYDORADINAE_GROUP_RESEARCH.appliedResearchNotes.map(section => ({ section: section.section, notes: [...section.notes] })),
-    sources: [...CORYDORADINAE_GROUP_RESEARCH.sources]
+    appliedResearchNotes: mergedNotes,
+    sources: individual.sources || [...CORYDORADINAE_GROUP_RESEARCH.sources]
   };
 }
 
