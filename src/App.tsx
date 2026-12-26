@@ -708,6 +708,7 @@ function App() {
                                       {(record.researchProfile.researchChecklist || []).map(section => {
                                         const categoryNumber = Number((section.section.match(/^\d+/) || ['0'])[0]);
                                         const profile = record.researchProfile!;
+                                        const isCorydoradinaeProfile = /^(hoplisoma-|brochis-|gastrodermus-|osteogaster-|corydoras-|aspidoras-|scleromystax-)/.test(profile.id);
                                         const mappedFields: Record<number, [string, string][]> = {
                                           1: [['Identification and classification', profile.identification], ['Natural range and habitat', profile.originAndHabitat]],
                                           2: [['Adult size and sex differences', profile.adultSizeAndFootprint], ['Lifespan, growth and sourcing', profile.lifespanGrowthSourcing]],
@@ -770,7 +771,11 @@ function App() {
                                           return 'Natural diet and suitable foods';
                                         };
                                         const fields = (mappedFields[categoryNumber] || [])
-                                          .filter(([, value]) => Boolean(value && value.trim()))
+                                          .filter(([label, value]) => Boolean(value && value.trim()) &&
+                                            !(isCorydoradinaeProfile && notes.length > 0 && (
+                                              [1, 3, 4, 5, 7, 9].includes(categoryNumber) ||
+                                              (categoryNumber === 2 && label.startsWith('Adult size'))
+                                            )))
                                           .flatMap(([label, value]) => readableParts(value)
                                             .filter(part => categoryNumber === 6 ? isFeedingDetail(part) : categoryNumber === 10 ? !isFeedingDetail(part) : true)
                                             .map((part, index) => ({
@@ -779,29 +784,89 @@ function App() {
                                               value: part
                                             })));
                                         const feedingSubcategoryFor = (value: string) => feedingCategoryForText(value);
-                                        const noteEntries = notes.flatMap((note, noteIndex) => note.notes.flatMap((item, itemIndex) => {
+                                        const waterParameterLabel = (rawLabel: string) => {
+                                          const label = rawLabel.toLowerCase();
+                                          if (/^temp|temperature/.test(label)) return 'Water temperature';
+                                          if (/^ph\b/.test(label)) return 'pH';
+                                          if (/^gh\b|general hardness/.test(label)) return 'General hardness (GH)';
+                                          if (/^kh\b|carbonate hardness/.test(label)) return 'Carbonate hardness (KH)';
+                                          if (/^tds\b|total dissolved solids/.test(label)) return 'Total dissolved solids (TDS)';
+                                          if (/ammonia/.test(label)) return 'Ammonia';
+                                          if (/nitrite/.test(label)) return 'Nitrite';
+                                          if (/nitrate/.test(label)) return 'Nitrate';
+                                          if (/salinity/.test(label)) return 'Salinity';
+                                          if (/stability/.test(label)) return 'Water stability';
+                                          return rawLabel || 'Other water guidance';
+                                        };
+                                        const expandWaterParameterItem = (rawLabel: string, rawValue: string) => {
+                                          if (categoryNumber !== 4) return [{ label: rawLabel, value: rawValue }];
+                                          const combined = (rawLabel ? rawLabel + ': ' : '') + rawValue;
+                                          const pattern = /(?:^|[;.]\\s*)(Temperature|Temp\\.?|pH|GH|KH|TDS|Ammonia(?: and nitrite)?|Nitrite|Nitrate|Salinity|Water stability)\\s*(?:\\([^)]*\\))?\\s*(?:—\\s*[^:.;]{0,90})?:?\\s*/gi;
+                                          const matches = [...combined.matchAll(pattern)];
+                                          if (!matches.length) return [{ label: waterParameterLabel(rawLabel), value: rawValue }];
+                                          return matches.map((match, index) => {
+                                            const start = (match.index || 0) + match[0].length;
+                                            const end = index + 1 < matches.length ? (matches[index + 1].index || combined.length) : combined.length;
+                                            const value = combined.slice(start, end).replace(/^[\\s:;,.—-]+|[\\s;,.]+$/g, '').trim();
+                                            return { label: waterParameterLabel(match[1]), value };
+                                          }).filter(item => item.value);
+                                        };
+                                        const normaliseCoryLabel = (category: number, rawLabel: string) => {
+                                          const label = rawLabel.toLowerCase();
+                                          if (category === 2) {
+                                            if (/male/.test(label)) return 'Adult male size';
+                                            if (/female/.test(label)) return 'Adult female size';
+                                            if (/maximum|recorded adult size/.test(label)) return 'Maximum recorded adult size';
+                                            if (/adult size|size and measurement/.test(label)) return 'Adult size';
+                                          }
+                                          if (category === 3) {
+                                            if (/flow|current/.test(label)) return 'Water flow and current';
+                                            if (/oxygen|surface movement/.test(label)) return 'Oxygenation and surface movement';
+                                            if (/footprint|aquarium size|aquarium dimensions/.test(label)) return 'Aquarium size and usable footprint';
+                                            if (/swimming space|foraging space/.test(label)) return 'Open swimming and foraging space';
+                                            if (/setup/.test(label)) return 'Aquarium setup';
+                                          }
+                                          if (category === 4) return waterParameterLabel(rawLabel);
+                                          if (category === 5) {
+                                            if (/substrate/.test(label)) return 'Substrate';
+                                            if (/foraging|bottom-dwelling/.test(label)) return 'Open foraging space';
+                                            if (/plant|decoration|wood|rock|cave|shelter|aquascape|layout/.test(label)) return 'Aquarium layout and shelter';
+                                          }
+                                          return rawLabel;
+                                        };
+                                        const deduplicateEntries = (entries: { key: string; label: string; value: string }[]) => entries.filter((entry, index) => {
+                                          const normalised = entry.value.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+                                          return !entries.slice(0, index).some(previous =>
+                                            previous.label === entry.label &&
+                                            previous.value.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim() === normalised
+                                          );
+                                        });
+                                        const noteEntries = deduplicateEntries(notes.flatMap((note, noteIndex) => note.notes.flatMap((item, itemIndex) => {
                                           const colon = item.indexOf(':');
                                           const rawLabel = colon > 0 && colon < 90 ? item.slice(0, colon).trim() : '';
                                           const rawValue = colon > 0 && colon < 90 ? item.slice(colon + 1).trim() : item;
-                                          return readableParts(rawValue).map((part, partIndex) => {
-                                            const label = categoryNumber === 6 ? feedingSubcategoryFor(part) : rawLabel;
-                                            return {
-                                              key: note.section + '-' + noteIndex + '-' + itemIndex + '-' + partIndex,
-                                              label: label ? capitaliseEntry(label) : '',
-                                              value: capitaliseEntry(part)
-                                            };
-                                          });
-                                        }));
-                                        const feedingGroups = categoryNumber === 6
-                                          ? [...fields, ...noteEntries].reduce((groups, entry) => {
-                                              let group = groups.find(item => item.label === entry.label);
-                                              if (!group) {
-                                                group = { label: entry.label, entries: [] as { key: string; value: string }[] };
-                                                groups.push(group);
-                                              }
-                                              group.entries.push({ key: entry.key, value: entry.value });
-                                              return groups;
-                                            }, [] as { label: string; entries: { key: string; value: string }[] }[])
+                                          const expanded = categoryNumber === 4
+                                            ? expandWaterParameterItem(rawLabel, rawValue)
+                                            : [{ label: categoryNumber === 6 ? feedingSubcategoryFor(rawValue) : normaliseCoryLabel(categoryNumber, rawLabel), value: rawValue }];
+                                          return expanded.flatMap((entry, expandedIndex) => readableParts(entry.value).map((part, partIndex) => ({
+                                            key: note.section + '-' + noteIndex + '-' + itemIndex + '-' + expandedIndex + '-' + partIndex,
+                                            label: entry.label ? capitaliseEntry(entry.label) : '',
+                                            value: capitaliseEntry(part)
+                                          })));
+                                        })));
+                                        const groupEntries = (entries: { key: string; label: string; value: string }[]) =>
+                                          deduplicateEntries(entries).reduce((groups, entry) => {
+                                            let group = groups.find(item => item.label === entry.label);
+                                            if (!group) {
+                                              group = { label: entry.label, entries: [] as { key: string; value: string }[] };
+                                              groups.push(group);
+                                            }
+                                            group.entries.push({ key: entry.key, value: entry.value });
+                                            return groups;
+                                          }, [] as { label: string; entries: { key: string; value: string }[] }[]);
+                                        const feedingGroups = categoryNumber === 6 ? groupEntries([...fields, ...noteEntries]) : [];
+                                        const structuredGroups = [2, 3, 4, 5].includes(categoryNumber)
+                                          ? groupEntries([...fields, ...noteEntries])
                                           : [];
                                         return <details className="fish-research-category" key={section.section}>
                                           <summary><span className="fish-research-category-title">{section.section}</span><span className="fish-research-category-hint">Tap to expand</span></summary>
@@ -811,16 +876,22 @@ function App() {
                                                   <strong>{group.label}</strong>
                                                   {group.entries.map(entry => <p key={entry.key}>{entry.value}</p>)}
                                                 </div>)
-                                              : <>
-                                                  {fields.map(field => <div className="fish-field-entry" key={field.key}>
-                                                    <strong>{field.label}</strong><p>{field.value}</p>
-                                                  </div>)}
-                                                  {noteEntries.map(entry => <div className="fish-field-entry" key={entry.key}>
-                                                    {entry.label && noteEntries.findIndex(item => item.label === entry.label) === noteEntries.indexOf(entry) && <strong>{entry.label}</strong>}
-                                                    <p>{entry.value}</p>
-                                                  </div>)}
-                                                </>}
+                                              : [2, 3, 4, 5].includes(categoryNumber)
+                                                ? structuredGroups.map(group => <div className="fish-field-entry" key={group.label}>
+                                                    <strong>{group.label}</strong>
+                                                    {group.entries.map(entry => <p key={entry.key}>{entry.value}</p>)}
+                                                  </div>)
+                                                : <>
+                                                    {fields.map(field => <div className="fish-field-entry" key={field.key}>
+                                                      <strong>{field.label}</strong><p>{field.value}</p>
+                                                    </div>)}
+                                                    {noteEntries.map(entry => <div className="fish-field-entry" key={entry.key}>
+                                                      {entry.label && noteEntries.findIndex(item => item.label === entry.label) === noteEntries.indexOf(entry) && <strong>{entry.label}</strong>}
+                                                      <p>{entry.value}</p>
+                                                    </div>)}
+                                                  </>}
                                           </div>}
+                                          {categoryNumber === 4 && isCorydoradinaeProfile && <p className="fish-parameter-glossary">Terms explained: GH means general hardness; KH means carbonate hardness; TDS means total dissolved solids. dGH and dH are degrees of water hardness.</p>}
                                         </details>;
                                       })}
                                     </section>
