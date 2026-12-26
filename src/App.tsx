@@ -792,13 +792,20 @@ function App() {
                                           if (/breeding|conditioning|recovery/.test(source)) return 'Breeding and recovery feeding';
                                           if (/portion/.test(source)) return 'Portion sizes';
                                           if (/leftover|uneaten|food removal|feeding duration/.test(source)) return 'Feeding duration and leftovers';
-                                          if (/food size|preparation|prepared foods/.test(source)) return 'Food size and preparation';
+                                          if (/food size|preparation/.test(source)) return 'Food size and preparation';
                                           if (/feeding location|delivery|feeding behaviour|feeding zone/.test(source)) return 'Feeding location, delivery and behaviour';
-                                          if (/variety|nutritional balance|food rotation/.test(source)) return 'Food variety and nutritional balance';
-                                          if (/feeding access|every fish/.test(source)) return 'Ensuring every fish gets food';
-                                          if (/underfeeding|overfeeding|feeding difficulty/.test(source)) return 'Signs of underfeeding and overfeeding';
+                                          if (/feeding time|daytime|dusk|night activity/.test(source)) return 'Feeding time and behaviour';
+                                          if (/variety|food rotation/.test(source)) return 'Food variety and rotation';
+                                          if (/nutritional balance|nutrition/.test(source)) return 'Nutritional balance';
+                                          if (/feeding access|community feeding/.test(source)) return 'Ensuring every fish gets food';
+                                          if (/inadequate feeding|underfeeding|feeding difficulty/.test(source)) return 'Signs of inadequate feeding and feeding difficulty';
+                                          if (/overfeeding/.test(source)) return 'Signs of overfeeding';
                                           if (/species-specific.*caution|feeding caution/.test(source)) return 'Species-specific feeding cautions';
-                                          if (/natural diet|dietary classification|suitable aquarium foods/.test(source)) return 'Natural diet and suitable foods';
+                                          if (/live food/.test(source)) return 'Suitable live foods';
+                                          if (/frozen food/.test(source)) return 'Suitable frozen foods';
+                                          if (/vegetable|plant matter/.test(source)) return 'Vegetable and plant matter';
+                                          if (/prepared staple|commercial.*prepared|suitable prepared/.test(source)) return 'Suitable prepared staple foods';
+                                          if (/natural diet|feeding type|dietary classification|suitable aquarium foods/.test(source)) return 'Natural diet and feeding type';
                                           return feedingCategoryForText(value);
                                         };
                                         const waterParameterLabel = (rawLabel: string) => {
