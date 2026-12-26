@@ -17,15 +17,15 @@ const entries = [...register.matchAll(entryPattern)].map(match => ({
   id: match[5],
 }));
 
-test('fish register contains 733 unique canonical listings', () => {
-  assert.equal(entries.length, 733);
-  assert.equal(new Set(entries.map(entry => entry.id)).size, 733);
-  assert.equal(new Set(entries.map(entry => entry.name)).size, 733);
+test('fish register contains 761 unique canonical listings', () => {
+  assert.equal(entries.length, 761);
+  assert.equal(new Set(entries.map(entry => entry.id)).size, 761);
+  assert.equal(new Set(entries.map(entry => entry.name)).size, 761);
 });
 
 test('water-type assignments and pending identities remain explicit', () => {
   assert.equal(entries.filter(entry => entry.water === 'Water type to confirm').length, 54);
-  assert.equal(entries.filter(entry => entry.water.split(', ').includes('Freshwater')).length, 675);
+  assert.equal(entries.filter(entry => entry.water.split(', ').includes('Freshwater')).length, 703);
   assert.equal(entries.filter(entry => entry.water.split(', ').includes('Brackish')).length, 16);
   assert.equal(entries.filter(entry => entry.water.split(', ').includes('Marine')).length, 7);
   assert.match(catalogue, /waterTypeAssignmentPending: entry\.waterTypes\.length === 0/);
@@ -59,7 +59,7 @@ test('every canonical fish is constructed from the register and receives a photo
   assert.match(app, /<FishPhotoSlot record=\{record\} \/>/);
 });
 
-test('all 733 fish receive the standard 12-category research profile without repeating the field checklist', () => {
+test('all 761 fish receive the standard 12-category research profile without repeating the field checklist', () => {
   const profiles = fs.readFileSync(path.join(root, 'src/data/fish-research-profiles.ts'), 'utf8');
   assert.match(catalogue, /FISH_RESEARCH_PROFILES\[entry\.id\] \|\| \(placement\.subcategory === 'Corydoras & Aspidoras'[\s\S]*?createPendingFishResearchProfile\(entry\.id\)\)/);
   assert.match(catalogue, /researchChecklist: FISH_RESEARCH_CHECKLIST\.map/);
@@ -133,7 +133,7 @@ test('freshwater fish groups do not show a confusing cross-water All Fish Listin
 test('Corydoradinae group findings are applied to all relevant Corydoras profiles without clearing species-specific research', () => {
   const profiles = fs.readFileSync(path.join(root, 'src/data/fish-research-profiles.ts'), 'utf8');
   const coryEntries = entries.filter(entry => entry.group === 'Corydoras & Aspidoras');
-  assert.equal(coryEntries.length, 23);
+  assert.equal(coryEntries.length, 51);
   assert.match(catalogue, /placement\.subcategory === 'Corydoras & Aspidoras' && !entry\.scientificName\?\.startsWith\('Aspidoras'\) \? createCorydoradinaeResearchProfile\(entry\.id\)/);
   assert.match(profiles, /export function createCorydoradinaeResearchProfile/);
   assert.match(profiles, /There is no single aquarium volume or footprint that suits every Corydoras/);
