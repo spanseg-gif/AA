@@ -70,7 +70,7 @@ test('all 733 fish receive a standard research profile and visible checklist', (
   const checklistStart = profiles.indexOf('export const FISH_RESEARCH_CHECKLIST = [');
   const checklistEnd = profiles.indexOf('] as const;', checklistStart);
   const masterChecklist = profiles.slice(checklistStart, checklistEnd);
-  assert.equal((masterChecklist.match(/\\{ section:/g) || []).length, 12, 'The master fish template must contain exactly 12 sections');
+  assert.equal((masterChecklist.match(/\{ section:/g) || []).length, 12, 'The master fish template must contain exactly 12 sections');
   for (const requiredField of ['Common name', 'Adult size — male', 'Suggested minimum aquarium volume', 'Recommended substrate', 'Suitable tankmates', 'Type of breeding and reproductive mode', 'Common diseases and health conditions', 'Overall difficulty level']) {
     assert.ok(masterChecklist.includes(requiredField), `Missing master-template field: ${requiredField}`);
   }
