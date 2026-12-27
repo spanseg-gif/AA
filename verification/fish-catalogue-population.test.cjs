@@ -16,6 +16,7 @@ const brackishBatch06 = fs.readFileSync(path.join(root, 'src/data/brackish-fish-
 const brackishBatch07 = fs.readFileSync(path.join(root, 'src/data/brackish-fish-research-batch-07.ts'), 'utf8');
 const brackishBatch08 = fs.readFileSync(path.join(root, 'src/data/brackish-fish-research-batch-08.ts'), 'utf8');
 const brackishBatch09 = fs.readFileSync(path.join(root, 'src/data/brackish-fish-research-batch-09.ts'), 'utf8');
+const brackishBatch10 = fs.readFileSync(path.join(root, 'src/data/brackish-fish-research-batch-10.ts'), 'utf8');
 const css = fs.readFileSync(path.join(root, 'src/styles.css'), 'utf8');
 
 const entryPattern = /^- \*\*(.+?)\*\* — \*(.+?)\* · (.+?) · (Freshwater(?:, Brackish)?(?:, Marine)?|Brackish(?:, Marine)?|Marine|Water type to confirm) · `([^`]+)`$/gm;
@@ -27,11 +28,11 @@ const entries = [...register.matchAll(entryPattern)].map(match => ({
   id: match[5],
 }));
 
-test('fish register contains 792 unique canonical listings', () => {
-  assert.equal(entries.length, 792);
-  assert.equal(new Set(entries.map(entry => entry.id)).size, 792);
-  assert.equal(new Set(entries.map(entry => entry.name)).size, 792);
-  assert.ok(catalogue.includes('fishRegisterEntries.length !== 792') && catalogue.includes('expected 792 unique canonical fish listings'), 'Runtime inventory validation must use the same canonical count as the register');
+test('fish register contains 802 unique canonical listings', () => {
+  assert.equal(entries.length, 802);
+  assert.equal(new Set(entries.map(entry => entry.id)).size, 802);
+  assert.equal(new Set(entries.map(entry => entry.name)).size, 802);
+  assert.ok(catalogue.includes('fishRegisterEntries.length !== 802') && catalogue.includes('expected 802 unique canonical fish listings'), 'Runtime inventory validation must use the same canonical count as the register');
 });
 
 
@@ -53,9 +54,9 @@ test('760-row historical inventory reconciles to 762 after nine duplicate alloca
 
 test('water-type assignments and pending identities remain explicit', () => {
   assert.equal(entries.filter(entry => entry.water === 'Water type to confirm').length, 54);
-  assert.equal(entries.filter(entry => entry.water.split(', ').includes('Freshwater')).length, 730);
-  assert.equal(entries.filter(entry => entry.water.split(', ').includes('Brackish')).length, 53);
-  assert.equal(entries.filter(entry => entry.water.split(', ').includes('Marine')).length, 32);
+  assert.equal(entries.filter(entry => entry.water.split(', ').includes('Freshwater')).length, 734);
+  assert.equal(entries.filter(entry => entry.water.split(', ').includes('Brackish')).length, 63);
+  assert.equal(entries.filter(entry => entry.water.split(', ').includes('Marine')).length, 39);
   assert.match(catalogue, /waterTypeAssignmentPending: entry\.waterTypes\.length === 0/);
   assert.match(app, /record\.mainCategory === 'Fish' && record\.waterTypeAssignmentPending === true && waterType === 'Freshwater'/);
 });
@@ -684,6 +685,20 @@ test('Brackish Batch 09 adds ten distinct connected estuarine fish profiles with
   assert.ok(brackishBatch09.includes("status: 'research-incomplete'"));
   assert.ok(brackishBatch09.includes('No exact-identity licensed image cleared') || brackishBatch09.includes('No exact-identity image with a verified AA reuse licence has been cleared'));
   assert.ok(!brackishBatch09.includes('Base44'));
+});
+
+test('Brackish Batch 10 adds ten new connected estuarine fish profiles with research safeguards', () => {
+  const ids = ['omobranchus-woodi','clinus-superciliosus','glossogobius-callidus','croilia-mossambica','psammogobius-knysnaensis','hyporhamphus-capensis','caffrogobius-gilchristi','microphis-brachyurus','syngnathus-temminckii','oxyurichthys-keiensis'];
+  for (const id of ids) {
+    assert.ok(entries.some(entry => entry.id === id), 'Missing Batch 10 canonical register entry ' + id);
+    assert.ok(data.includes("Object.entries(BRACKISH_FISH_RESEARCH_BATCH_10)") && brackishBatch10.includes("'" + id + "'"), 'Missing connected Batch 10 profile ' + id);
+  }
+  for (const label of ['Adult feeding frequency:','Juvenile feeding frequency:','Fry feeding frequency:','Suitable food types:','Feeding behaviour and method:','Portion sizes:','Feeding access in community aquariums:','Leftover food and removal:','Signs of underfeeding:','Signs of overfeeding:']) {
+    assert.ok(brackishBatch10.includes(label), 'Batch 10 missing feeding field ' + label);
+  }
+  assert.ok(brackishBatch10.includes("status: 'research-incomplete'"));
+  assert.ok(brackishBatch10.includes('No exact-identity image with a verified AA reuse licence has been cleared'));
+  assert.ok(!brackishBatch10.includes('Base44'));
 });
 
 test('Pleco research batch L211–L290 adds ten connected canonical profiles with all ten feeding fields', () => {
