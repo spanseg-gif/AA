@@ -215,8 +215,8 @@ const fishRegisterEntries = fishRegisterMarkdown.split(/\r?\n/).flatMap(line => 
     id: match[5],
   }];
 });
-if (fishRegisterEntries.length !== 757 || new Set(fishRegisterEntries.map(entry => entry.id)).size !== fishRegisterEntries.length) {
-  throw new Error('Fish register inventory failed validation: expected 757 unique canonical fish listings.');
+if (fishRegisterEntries.length !== 752 || new Set(fishRegisterEntries.map(entry => entry.id)).size !== fishRegisterEntries.length) {
+  throw new Error('Fish register inventory failed validation: expected 752 unique canonical fish listings.');
 }
 
 // The GitHub fish register is the authoritative publication inventory.
@@ -230,6 +230,18 @@ const existingFishRecordById = new Map(
 const registeredFishAliasOverrides: Record<string, string[]> = {
   'pleco-l012': ['Gainsboro Pleco', 'Orange-fin Xingu Pleco', 'L012', 'L013'],
   'pleco-l071': ['Peppermint Bristlenose', 'Dotted Bristlenose', 'White-spotted Bristlenose', 'L071', 'L181', 'L249'],
+  'pleco-l104': ['Clown Pleco', 'L104', 'L162', 'LDA22'],
+  'pleco-l120': ['Gold-spot Giant Bristlenose', 'L120', 'L182'],
+  'pleco-l141': ['Ghost Pleco', 'L141', 'L215'],
+  'pleco-l151': ['Flathead Pleco', 'L151', 'L216'],
+  'pleco-l140': ['White Tiger Peckoltia', 'L140', 'LDA61', 'LDA62'],
+  'pleco-l206': ['Ucayali Tiger Panaque', 'L206', 'LDA26'],
+  'pleco-l211': ['Rondônia Tiger Peckoltia', 'Tiger Rondonia', 'L211', 'L295'],
+  'pleco-l218': ['Trombetas Rapids Peckoltia', 'L218', 'L247'],
+  'pleco-l221': ['Paru Flathead Pleco', 'L221', 'L223'],
+  'pleco-l233': ['Large-spotted Hypostomus', 'L233', 'LDA09'],
+  'pleco-l290': ['Mega Cupu Pleco', 'L290', 'L291'],
+  'pleco-l385': ['Green Flyer Pleco', 'Branquinho Green Flyer Pleco', 'L385', 'L492'],
   'pleco-l127': ["Lujan's Peckoltia", 'L127', 'L207'],
   'pleco-l136': ['Demini Angelicus Pleco', 'L136', 'L136a', 'L136b', 'L136c', 'LDA05', 'LDA06'],
   'pleco-l240': ['Orinoco Vampire Pleco', 'L240', 'L241'],
@@ -258,7 +270,7 @@ const registeredFishAliasOverrides: Record<string, string[]> = {
   'pleco-l142': ['Big White-spot Pleco', 'L142', 'LDA033', 'LDA33'],
   'pleco-l213': ['Ancistrus Pleco (L213)', 'Tapajós Ancistrus (L370)', 'L370'],
   'pleco-l289': ['Curuá-Una Bristlenose', 'L485'],
-  'pleco-l224': ['Cuiabá Hypostomus (L233)', 'L233', 'LDA09'],
+  'pleco-l224': ['Cuiabá Hypostomus', 'L224'],
   'pleco-l290': ['Mega Cupu Pleco (L291)', 'L291'],
   'pleco-l037': ['Hypostomus Honeycomb Pleco (L161)', 'L161', 'L037', 'L37'],
   'pleco-l187b': ['Formosa Rubbernose Pleco (L444)', 'L444', 'L187B'],
