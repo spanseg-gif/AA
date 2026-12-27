@@ -878,11 +878,11 @@ export function createCorydoradinaeResearchProfile(id: string): FishResearchProf
 const legalPending = 'South African import, possession, collection and invasive-species requirements have not yet been checked against current official schedules for this species.';
 
 
-type PlecoResearchDraftInput = Omit<FishResearchProfile, 'status' | 'reviewedOn' | 'researchChecklist' | 'appliedResearchNotes'> & { feedingNotes: string[] };
+type PlecoResearchDraftInput = Omit<FishResearchProfile, 'status' | 'reviewedOn' | 'researchChecklist' | 'appliedResearchNotes'> & { feedingNotes: string[]; reviewedOn?: string };
 function createPlecoResearchDraft(input: PlecoResearchDraftInput): FishResearchProfile {
   const base = createPendingFishResearchProfile(input.id);
   return {
-    ...base, ...input, status: 'researched-draft', reviewedOn: '2026-12-28',
+    ...base, ...input, status: 'researched-draft', reviewedOn: input.reviewedOn || '2026-12-27',
     researchChecklist: FISH_RESEARCH_CHECKLIST.map(section => ({ section: section.section, items: [...section.items] })),
     appliedResearchNotes: [
       { section: '6. Feeding and nutrition', notes: [...input.feedingNotes] },
@@ -4418,7 +4418,7 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
 
 
 FISH_RESEARCH_PROFILES['pleco-l292'] = createPlecoResearchDraft({
-  "id":"pleco-l292",
+  "id":"pleco-l292", "reviewedOn":"2026-12-28",
   "identification":"Aripuanã White-spot Bristlenose — *Ancistrus* sp. L292. A large brown Ancistrus with pale spotting; young fish may show a yellowish caudal-fin margin. L292 is a distinct allocation from L293 despite their shared Aripuanã provenance. No confirmed formal species name or L-number synonym was established.",
   "adultSizeAndFootprint":"Reports range from over 20 cm total length to approximately 20–25 cm. A 120 cm aquarium is given by one specialist account, while another recommends 150 cm; use 150 cm as the conservative baseline for a mature adult, with more floor area for groups. No reliable male-versus-female size difference is established.",
   "originAndHabitat":"Rio Aripuanã upstream of Novo Aripuanã, Amazonas, Brazil, within the Rio Madeira drainage. Clear-water locality. Keep the collection locality attached to the identity; do not confuse the fish with L308, a separate Hypostomus allocation from the same river region.",
@@ -4431,12 +4431,12 @@ FISH_RESEARCH_PROFILES['pleco-l292'] = createPlecoResearchDraft({
   "communitySuitability":{"verdict":"Conditional","reason":"Possible with peaceful fish in a large, mature, well-filtered freshwater aquarium. Its large adult size and bottom-area demand make it unsuitable for small community tanks; assess other bottom-dwellers for cave and food competition. Eggs and fry may be eaten by tankmates."},
   "southAfricaLegal":"Current South African import, possession, transport and invasive-species status has not been verified. Check current official requirements before acquisition or movement; never release aquarium fish.",
   "unresolved":["Confirm formal species identity and whether any scientific name has been proposed.","Resolve the 120 cm versus 150 cm aquarium guidance and adult maximum size.","Verify GH, KH, TDS and exact current/oxygen preferences.","Obtain verified L292-specific spawning and fry-rearing records.","Current South African import and possession requirements."],
-  "sources":[{"label":"Ancistrus.at — Ancistrus sp. L292","url":"https://www.ancistrus.at/en/ancistrus/ancistrus-sp-l292/"},{"label":"Welsfans — Ancistrus sp. L292","url":"https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=380"},{"label":"Seidel (2001) — Harnischwelse aus dem Rio Aripuana, DATZ 3","url":"https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=380"}],
+  "sources":[{"label":"Ancistrus.at — Ancistrus sp. L292","url":"https://www.ancistrus.at/en/ancistrus/ancistrus-sp-l292/"},{"label":"Welsfans — Ancistrus sp. L292","url":"https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=380"},],
   "feedingNotes":["Adult feeding frequency: Offer a deliberate daily feeding as a practical starting point; adjust for adult size, body condition and grazing access.","Juvenile feeding frequency: Provide small daily meals suitable for growth and ensure subordinate juveniles reach the food.","Fry feeding frequency: No verified L292 fry schedule or first-food protocol was found.","Suitable food types: Use complete plant-based sinking foods, soft vegetables and biofilm/aufwuchs; do not rely on algae alone.","Feeding behaviour and method: Place food near wood and sheltered grazing areas and observe actual intake, especially after lights dim.","Portion sizes: No measured L292 ration is published. Start modestly and adjust to body condition and leftovers.","Feeding access in community aquariums: Provide several feeding points so larger or dominant fish do not exclude smaller Ancistrus.","Leftover food and removal: Remove uneaten vegetables and prepared foods before decomposition; siphon waste from caves and hardscape.","Signs of underfeeding: Progressive thinning, hollow abdomen, poor growth, reduced activity or repeated failure to reach food.","Signs of overfeeding: Persistent leftovers, bloating, excess waste, fouled substrate or deteriorating water quality."]
 });
 
 FISH_RESEARCH_PROFILES['pleco-l293'] = createPlecoResearchDraft({
-  "id":"pleco-l293",
+  "id":"pleco-l293", "reviewedOn":"2026-12-28",
   "identification":"Aripuanã Bristlenose (L293) — *Ancistrus* sp. L293. Welsfans records this as a separate L-number allocation from L292, although both are reported from the Rio Aripuanã upstream of Novo Aripuanã. No synonymy or formal species identification linking L292 and L293 was verified; retain separate records.",
   "adultSizeAndFootprint":"Reported above 15 cm total length, with a 100 cm aquarium recommendation. This is smaller than the published L292 estimates, but the figures do not establish a formal taxonomic distinction. No reliable sex-specific size difference is established.",
   "originAndHabitat":"Rio Aripuanã upstream of Novo Aripuanã, Amazonas, Brazil, in the Rio Madeira drainage. Clear-water locality. Shared locality with L292 is not proof that these two L-number forms are the same species.",
@@ -4449,12 +4449,12 @@ FISH_RESEARCH_PROFILES['pleco-l293'] = createPlecoResearchDraft({
   "communitySuitability":{"verdict":"Conditional","reason":"Potentially suitable with peaceful community fish where the aquarium provides at least the specialist 100 cm baseline, clean stable water and adequate cave/feeding access. Keep larger or aggressive bottom-dwellers under review; protect eggs and fry if spawning occurs."},
   "southAfricaLegal":"Current South African import, possession, transport and invasive-species status has not been verified. Check current official requirements before acquisition or movement; never release aquarium fish.",
   "unresolved":["Determine whether L292 and L293 are distinct species, colour forms or collection allocations using diagnostic specimens.","Confirm adult maximum size and whether 100 cm remains adequate for large adults.","Verify GH, KH, TDS and flow preferences.","Obtain verified L293-specific breeding and fry-care observations.","Current South African import and possession requirements."],
-  "sources":[{"label":"Welsfans — Ancistrus sp. L293","url":"https://www.suedamerikafans.de/pt-br/wels-datenbank/welsart/?art=383"},{"label":"Welsfans — Ancistrus genus and L-number overview","url":"https://www.suedamerikafans.de/en/wels-datenbank/welsgattung/?gattung_name=Ancistrus"},{"label":"Seidel (2001) — Harnischwelse aus dem Rio Aripuana, DATZ 3","url":"https://www.suedamerikafans.de/en/wels-datenbank/welsgattung/?gattung_name=Ancistrus"}],
+  "sources":[{"label":"Welsfans — Ancistrus sp. L293","url":"https://www.suedamerikafans.de/pt-br/wels-datenbank/welsart/?art=383"},{"label":"Welsfans — Ancistrus genus and L-number overview","url":"https://www.suedamerikafans.de/en/wels-datenbank/welsgattung/?gattung_name=Ancistrus"},],
   "feedingNotes":["Adult feeding frequency: Offer one deliberate daily feeding as a practical starting schedule and adjust to body condition.","Juvenile feeding frequency: Provide small daily meals and check that growing fish can feed without competition.","Fry feeding frequency: No verified L293 fry schedule or first-food protocol was found.","Suitable food types: Provide complete plant-based sinking foods, suitable vegetables and biofilm/aufwuchs.","Feeding behaviour and method: Place food on the bottom near wood and sheltered grazing areas; confirm that each fish feeds.","Portion sizes: No measured L293 ration is available. Start modestly and adjust to condition and leftovers.","Feeding access in community aquariums: Use multiple feeding points and ensure smaller or subordinate fish are not excluded.","Leftover food and removal: Remove uneaten vegetables and prepared foods before they soften or decompose; siphon trapped waste.","Signs of underfeeding: Progressive thinning, hollow abdomen, poor growth, reduced activity or repeated failure to reach food.","Signs of overfeeding: Persistent leftovers, bloating, excess waste, fouled substrate or deteriorating water quality."]
 });
 
 FISH_RESEARCH_PROFILES['pleco-l302'] = createPlecoResearchDraft({
-  "id":"pleco-l302",
+  "id":"pleco-l302", "reviewedOn":"2026-12-28",
   "identification":"Schomburgk's Lasiancistrus — *Lasiancistrus schomburgkii* (Günther, 1864), associated with the L302 allocation. Historical combinations include *Chaetostomus schomburgkii*, *Hypostomus pictus* and *Lasiancistrus guapore*. The formal species is much more widely distributed than the original L302 collection locality; do not treat every population as a separate L-number form.",
   "adultSizeAndFootprint":"Specialist aquarium references report about 20 cm total length; FishBase records 14.4 cm standard length. These are different measurements, not conflicting like-for-like figures. A 120 cm aquarium is the specialist baseline. No reliable male/female adult-size difference is established.",
   "originAndHabitat":"The L302 trade form was introduced from Sand Creek in the upper Rupununi River, Guyana. The described species has a broad range through parts of the Amazon, upper Orinoco and Essequibo systems. It is a freshwater benthic loricariid; retain the L302 provenance separately from the full species range.",
@@ -4472,7 +4472,7 @@ FISH_RESEARCH_PROFILES['pleco-l302'] = createPlecoResearchDraft({
 });
 
 FISH_RESEARCH_PROFILES['pleco-l306'] = createPlecoResearchDraft({
-  "id":"pleco-l306",
+  "id":"pleco-l306", "reviewedOn":"2026-12-28",
   "identification":"Takutu Tiger Panaqolus — *Panaqolus claustellifer* Tan, de Souza & Armbruster, 2016. L306 and LDA64 are the same described species allocation. The keyhole-like pale markings around the snout support the species name. Do not confuse it with visually similar tiger Panaqolus such as L169.",
   "adultSizeAndFootprint":"Approximately 13 cm total length is reported, with a specialist aquarium baseline of 80 cm. One older hobby source gives a smaller estimate; use 13 cm as the conservative current reference. No reliable sex-specific size difference is established.",
   "originAndHabitat":"Documented from the Takutu/Itacutu and Branco river systems in Brazil and Guyana, with records from tributaries including the Ita, Jauaperi, Anauá and Bem Querer waterfall area. Sand and rocks are reported; the water is classified as whitewater in Welsfans. Do not reduce the locality to the Takutu alone.",
@@ -4485,12 +4485,12 @@ FISH_RESEARCH_PROFILES['pleco-l306'] = createPlecoResearchDraft({
   "communitySuitability":{"verdict":"Yes","reason":"Generally peaceful and suitable with compatible community fish in a mature, well-filtered freshwater aquarium with wood, oxygenation and enough caves. Monitor competition between males and protect eggs/fry from tankmates."},
   "southAfricaLegal":"Current South African import, possession, transport and invasive-species status has not been verified. Check current official requirements before acquisition or movement; never release aquarium fish.",
   "unresolved":["Confirm locality provenance for individual trade specimens within the wider Branco/Takutu system.","Verify species-specific captive lifespan and growth rate.","Confirm GH, KH and TDS ranges from robust species-specific records.","Document repeatable clutch, incubation and fry-rearing data.","Current South African import and possession requirements."],
-  "sources":[{"label":"Tan, de Souza & Armbruster (2016) — Panaqolus claustellifer, Neotropical Ichthyology","url":"https://www.scielo.br/j/ni/a/8nZ5v3V6Q7X3Z8Z7/?lang=en"},{"label":"ScotCat — Panaqolus claustellifer","url":"https://www.scotcat.com/loricariidae/panaqolus_claustellifer.htm"},{"label":"Welsfans — Panaqolus claustellifer L306/LDA64","url":"https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=397"},{"label":"Catfish Codex — Panaqolus claustellifer","url":"https://catfishcodex.com/page-one/panaqolus/panaqolus-claustellifer-l306/"},{"label":"Panaqolus.at — Panaqolus claustellifer","url":"https://www.panaqolus.at/fish/panaqolus-claustellifer/?lang=en"}],
+  "sources":[{"label":"ScotCat — Panaqolus claustellifer","url":"https://www.scotcat.com/loricariidae/panaqolus_claustellifer.htm"},{"label":"Welsfans — Panaqolus claustellifer L306/LDA64","url":"https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=397"},{"label":"Catfish Codex — Panaqolus claustellifer","url":"https://catfishcodex.com/page-one/panaqolus/panaqolus-claustellifer-l306/"},{"label":"Panaqolus.at — Panaqolus claustellifer","url":"https://www.panaqolus.at/fish/panaqolus-claustellifer/?lang=en"}],
   "feedingNotes":["Adult feeding frequency: Offer daily access to suitable soft wood and a deliberate daily plant-based sinking meal; adjust to condition and waste.","Juvenile feeding frequency: Provide daily access to soft wood and small, frequent-enough plant-based foods to support growth.","Fry feeding frequency: Captive breeding is known, but a verified L306-specific fry schedule and first-food protocol were not found.","Suitable food types: Soft driftwood, complete vegetable sinking foods and suitable plant matter; animal foods only sparingly.","Feeding behaviour and method: Place wood and sinking foods in sheltered bottom areas and check that subordinate fish can graze.","Portion sizes: No measured ration is published. Keep wood available, offer modest prepared portions and monitor body condition.","Feeding access in community aquariums: Provide more than one grazing/feeding location and prevent faster fish from monopolising food.","Leftover food and removal: Remove uneaten prepared foods and vegetables before decomposition; maintain clean wood and substrate.","Signs of underfeeding: Progressive thinning, hollow abdomen, poor growth, reduced activity or persistent lack of grazing.","Signs of overfeeding: Persistent prepared-food leftovers, bloating, excess waste or deteriorating water quality; excess animal food is especially inappropriate."]
 });
 
 FISH_RESEARCH_PROFILES['pleco-l308'] = createPlecoResearchDraft({
-  "id":"pleco-l308",
+  "id":"pleco-l308", "reviewedOn":"2026-12-28",
   "identification":"Aripuanã Hypostomus — *Hypostomus* sp. L308. Welsfans and L-Welse place this form in the Rio Aripuanã upstream of Novo Aripuanã, Amazonas, Brazil. L308 is separate from L292 and L293 Ancistrus despite shared drainage. L-Welse documents that an earlier L289 number was mistakenly used for this Hypostomus before L308 was assigned; that historical numbering error does not make it the current L289 Ancistrus.",
   "adultSizeAndFootprint":"Reported above 30 cm total length. Specialist guidance recommends at least 150 cm aquarium length; a larger footprint is prudent for a large, robust Hypostomus. No reliable male/female size difference is established.",
   "originAndHabitat":"Rio Aripuanã south of Novo Aripuanã, Amazonas, Brazil, within the Rio Madeira drainage. Clear-water locality. Historical records describe the number being misapplied to another fish before the L308 allocation was corrected.",
@@ -4508,7 +4508,7 @@ FISH_RESEARCH_PROFILES['pleco-l308'] = createPlecoResearchDraft({
 });
 
 FISH_RESEARCH_PROFILES['pleco-l309'] = createPlecoResearchDraft({
-  "id":"pleco-l309",
+  "id":"pleco-l309", "reviewedOn":"2026-12-28",
   "identification":"Tapajós Ancistrus (L309) — *Ancistrus* sp. L309, an undescribed species from the Rio Tapajós upstream of São Luís/Pimental, Pará, Brazil. It has a relatively flat body and variable blotched/spotty pattern; historical trade names include Bigmouth Bristlenose and Green Spot Ancistrus. Do not confuse it with the unrelated L213/L370 Tapajós Ancistrus allocation.",
   "adultSizeAndFootprint":"Approximately 10–12 cm total length is reported, with a 60 cm aquarium baseline for an individual or pair. Larger groups need additional floor area and caves. No reliable sex-specific body-size difference is established.",
   "originAndHabitat":"Rio Tapajós upstream of São Luís/Pimental, Pará, Brazil. Specialist records describe clear water, strong flow and rocky substrate. Preserve the precise locality; the shared Tapajós basin does not make this the same fish as L213/L370.",
@@ -4526,7 +4526,7 @@ FISH_RESEARCH_PROFILES['pleco-l309'] = createPlecoResearchDraft({
 });
 
 FISH_RESEARCH_PROFILES['pleco-l310'] = createPlecoResearchDraft({
-  "id":"pleco-l310",
+  "id":"pleco-l310", "reviewedOn":"2026-12-28",
   "identification":"Cuiabá Cochliodon Pleco (L310) — the L-number literature is inconsistent. L-Welse and Welsfans place L310 as *Cochliodon* sp. from Bahia, while ScotCat associates L310 with *Hypostomus cochliodon* and LDA051, whose described distribution is in the Paraguay/middle Paraná region. The current catalogue's *Hypostomus cochliodon* assignment is therefore provisional; do not merge LDA051 or claim a confirmed species identity until locality and specimens are reconciled.",
   "adultSizeAndFootprint":"Specialist L310 records report approximately 30 cm total length and a 150 cm aquarium baseline. This is consistent with a large, robust wood-grazing loricariid. No reliable male/female size difference is established.",
   "originAndHabitat":"The L-number allocation is recorded from Bahia, Brazil, with exact collection locality uncertain in Welsfans. Other L-number references place L310 in the Cuiabá drainage, creating a provenance conflict. Keep both reports visible and do not invent a precise locality.",
@@ -4544,7 +4544,7 @@ FISH_RESEARCH_PROFILES['pleco-l310'] = createPlecoResearchDraft({
 });
 
 FISH_RESEARCH_PROFILES['pleco-l311'] = createPlecoResearchDraft({
-  "id":"pleco-l311",
+  "id":"pleco-l311", "reviewedOn":"2026-12-28",
   "identification":"Salvador Hypostomus (L311) — *Hypostomus* sp. L311, recorded from the Salvador/Bahia region of Brazil. Welsfans treats it as an undescribed Hypostomus. Aquarium Glaser has suggested a possible resemblance/relationship to *Hypostomus roseopunctatus*, but explicitly says the identity is unclear because the described species' known southern distribution is far from Bahia. Keep L311 separate and provisional.",
   "adultSizeAndFootprint":"Welsfans reports over 30 cm total length and a 200 cm aquarium baseline. Aquarium Glaser's *H. roseopunctatus* comparison reports about 25 cm, but this is not a verified L311 size. Use the larger L311-specific estimate for planning. No reliable sex-specific size difference is established.",
   "originAndHabitat":"Associated with the Salvador/Bahia region, Brazil; exact locality is not known. The L311 provenance is not equivalent to the documented southern range of *H. roseopunctatus* in Paraguay and the La Plata/Uruguay drainage.",
@@ -4562,7 +4562,7 @@ FISH_RESEARCH_PROFILES['pleco-l311'] = createPlecoResearchDraft({
 });
 
 FISH_RESEARCH_PROFILES['pleco-l312'] = createPlecoResearchDraft({
-  "id":"pleco-l312",
+  "id":"pleco-l312", "reviewedOn":"2026-12-28",
   "identification":"Colombian Lasiancistrus (L312 / LDA71) — *Lasiancistrus caucanus* Eigenmann, 1912. Welsfans explicitly links L312 and LDA71 to this described species and lists *Lasiancistrus volcanensis* as a synonym. This is a supported alias merge; keep the public common name primary and scientific identity in profile details.",
   "adultSizeAndFootprint":"Approximately 22 cm total length is reported; documented standard length is 190.4 mm. Specialist guidance recommends a 120 cm aquarium. These measurements should not be conflated. No reliable male/female adult-size difference is established.",
   "originAndHabitat":"Native to Colombia and Panama, with records from the Magdalena and Cauca drainages and additional Pacific-slope rivers including the Tuira system. The L312 trade allocation is commonly associated with the Magdalena basin; retain the broader documented distribution without inventing a single collection site.",
@@ -4575,12 +4575,12 @@ FISH_RESEARCH_PROFILES['pleco-l312'] = createPlecoResearchDraft({
   "communitySuitability":{"verdict":"Conditional","reason":"Potentially suitable with peaceful fish in a mature freshwater aquarium with sufficient floor space and appropriate water conditions. Assess other bottom-dwellers for feeding and shelter competition; protect eggs and fry if breeding occurs."},
   "southAfricaLegal":"Current South African import, possession, transport and invasive-species status has not been verified. Check current official requirements before acquisition or movement; never release aquarium fish.",
   "unresolved":["Confirm which L312 trade populations correspond to the documented Magdalena versus Pacific-slope records.","Verify GH, KH, TDS and flow preferences from species-specific husbandry evidence.","Obtain detailed captive breeding, clutch and fry-care observations.","Verify captive lifespan and growth curve.","Current South African import and possession requirements."],
-  "sources":[{"label":"Welsfans — Lasiancistrus caucanus L312/LDA71","url":"https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=403&infolimit=100"},{"label":"FishBase — Lasiancistrus caucanus","url":"https://www.fishbase.se/summary/48198"},{"label":"Eigenmann (1912) — original species description, cited in Welsfans taxonomic record","url":"https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=403"},{"label":"L-Welse — L-number index 301–400","url":"https://l-welse.com/index.php?page=l4"}],
+  "sources":[{"label":"Welsfans — Lasiancistrus caucanus L312/LDA71","url":"https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=403&infolimit=100"},{"label":"Eigenmann (1912) — original species description, cited in Welsfans taxonomic record","url":"https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=403"},{"label":"L-Welse — L-number index 301–400","url":"https://l-welse.com/index.php?page=l4"}],
   "feedingNotes":["Adult feeding frequency: Offer a deliberate daily plant-based feeding as a practical starting schedule; adjust to body condition.","Juvenile feeding frequency: Provide small daily meals and ensure juveniles can graze and reach prepared foods.","Fry feeding frequency: Breeding is recorded, but no verified L312-specific fry schedule or first-food protocol was found.","Suitable food types: Use complete plant-based sinking foods, suitable vegetables and biofilm/aufwuchs.","Feeding behaviour and method: Place foods on the bottom and near grazing surfaces; observe actual intake.","Portion sizes: No measured L312 ration is available. Start modestly and adjust to body condition and leftovers.","Feeding access in community aquariums: Use multiple feeding points and prevent larger bottom-dwellers from excluding this fish.","Leftover food and removal: Remove uneaten vegetables and prepared foods before decomposition and siphon waste.","Signs of underfeeding: Progressive thinning, hollow abdomen, poor growth, reduced activity or repeated failure to reach food.","Signs of overfeeding: Persistent leftovers, bloating, excess waste, fouled substrate or deteriorating water quality."]
 });
 
 FISH_RESEARCH_PROFILES['pleco-l314'] = createPlecoResearchDraft({
-  "id":"pleco-l314",
+  "id":"pleco-l314", "reviewedOn":"2026-12-28",
   "identification":"Curuá-Una Vampire Pleco (L314 / LDA56) — *Leporacanthicus* sp., an undescribed species from the Rio Curuá-Una, Pará, Brazil. Welsfans links L314 and LDA56. It is not *Leporacanthicus joselimai* (L264), despite the overlapping trade name Sultan Pleco; L263 and L264 are similar-looking but distinct forms.",
   "adultSizeAndFootprint":"Published estimates range from about 20 cm to 25 cm total length. Welsfans recommends a 120 cm aquarium; Fauna Tropica gives the upper 25 cm estimate. Plan for the larger figure and a substantial bottom footprint. No reliable male/female size difference is established; reported head shape and odontode differences are not a measured size difference.",
   "originAndHabitat":"Rio Curuá-Una, Pará, Brazil. Clear-water locality with moderate current and low conductivity described by specialist trade references. Maintain clean, oxygenated water and stable rockwork/caves.",
