@@ -194,3 +194,17 @@ Both profiles have ten Feeding fields, bottom-only References and explicit unres
 - **Dusky Sleeper** — `eleotris-fusca`: adults inhabit freshwater, lagoons and estuaries; juveniles use more saline mangrove areas and larvae have a marine dispersal phase. Maximum about 26 cm TL. Wild spawning on submerged fine-leaved plants; female tends/fans eggs and loosely guards fry briefly. Captive care remains incomplete; No for routine community stocking.
 - All three have ten Feeding fields and bottom-only References in `src/data/brackish-fish-research-batch-07.ts`. No exact-identity reusable images were cleared; South African legal status remains unverified.
 - Canonical inventory: 770 unique fish rows; 712 freshwater, 33 brackish, 17 marine and 54 pending assignments (overlapping water types). Build/deployment verification pending.
+
+
+## Brackish fish profile batch 08 — in progress (1 of 10)
+
+### Leaf Goblinfish — `neovespicula-depressifrons`
+- Canonical identity confirmed as *Neovespicula depressifrons* (Richardson, 1848), family Tetrarogidae. “Butterfly Goby” and “Freshwater Lionfish” are trade aliases only; this is a waspfish, not a true goby or lionfish.
+- Natural range: Indonesia, New Guinea and the Philippines. Catalog of Fishes lists brackish and marine habitat; FishBase also records freshwater occurrence. Specialist aquarium reports indicate freshwater records largely involve juveniles and that long-term care should be brackish or marine.
+- Maximum published size: about 10 cm TL. FishBase temperature listing: 22–28°C. One aquarium report describes 1–2 ppt for its specimens, while another specialist source states brackish water or seawater without a precise universal target. Preserve the disagreement; do not present 1–2 ppt as a universal requirement.
+- Demersal ambush predator; small fish may be eaten. Venom glands occur at the bases of some spines; handling/netting carries a painful-sting risk. No routine community stocking recommendation.
+- Captive lifespan, minimum footprint, exact salinity/pH/hardness targets, breeding protocol and South African legal/import status remain unresolved. No exact-identity reusable image has been cleared.
+- Profile applied in `src/data/brackish-fish-research-batch-08.ts` and connected to the live fish profile map. Ten distinct Feeding fields and bottom-only References are included. Record remains research-incomplete.
+- References used: Catalog of Fishes https://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatget.asp?spid=42557 ; FishBase https://www.fishbase.se/summary/Neovespicula-depressifrons ; Practical Fishkeeping https://www.practicalfishkeeping.co.uk/features/leaf-goblinfish-neovespicula-depressifrons/ ; Aquarium Glaser https://www.aquariumglaser.de/en/fisharchive/neovespicula-depressifrons-4/ .
+
+**Inventory:** 771 unique fish rows; 712 freshwater, 34 brackish, 18 marine and 54 water-type-pending assignments (water-type assignments overlap). Brackish Batch 08 is 1/10; do not mark complete until further distinct candidates pass identity, habitat/life-stage, aquarium-practicality and legal checks.
