@@ -13,9 +13,33 @@ Six existing freshwater fish entries now have species-level research connected d
 
 Each profile now contains researched identification, adult size/footprint, origin/habitat, water parameters, aquarium layout, behaviour, compatibility, breeding, sourcing/health cautions, unresolved evidence, and a distinct ten-field Feeding section. References are consolidated at the bottom of each profile. Unverified lifespan, KH/TDS, fry timing and South African legal details remain explicitly unresolved rather than inferred.
 
-**Inventory effect:** catalogue remains 802 canonical fish rows; this is a profile-only update. The six records above were checked against the existing register and the research-profile map before application. Deployment and live profile rendering are pending CI verification.
+**Inventory effect:** catalogue remains 812 canonical fish rows; this is a profile-only update. The six records above were checked against the existing register and the research-profile map before application. Build, deployment and live Chromium verification completed successfully in workflow 1804.
 
 Date: 2026-12-26
+
+
+## Freshwater research batch 02 — applied to existing catalogue records (28 December 2026)
+
+Ten existing freshwater cichlid entries now have species-level research connected directly to their live detail profiles. No new catalogue rows were created:
+
+- **Banded tilapia** — *Tilapia sparrmanii* · `tilapia-sparrmanii`
+- **Blue acara** — *Andinoacara pulcher* · `andinoacara-pulcher`
+- **Blue neon cichlid** — *Paracyprichromis nigripinnis* · `paracyprichromis-nigripinnis`
+- **Caaguazú eartheater** — *Gymnogeophagus caaguazuensis* · `gymnogeophagus-caaguazuensis`
+- **Cape kurper** — *Sandelia capensis* · `sandelia-capensis`
+- **Chisel-tooth cichlid** — *Cincelichthys bocourti* · `cincelichthys-bocourti`
+- **Dacrya acara** — *Guianacara dacrya* · `guianacara-dacrya`
+- **Dewindti cichlid** — *Aulonocranus dewindti* · `aulonocranus-dewindti`
+- **Roman-nose angelfish** — *Pterophyllum leopoldi* · `pterophyllum-leopoldi`
+- **Eastern Cape kurper** — *Sandelia bainsii* · `sandelia-bainsii`
+
+All ten existing IDs were confirmed in the register before profile application. Each profile contains identity, adult size, distribution/habitat, researched water information, aquarium layout, behaviour, compatibility assessment, breeding, health/sourcing cautions, unresolved questions and the ten distinct Feeding fields. References are consolidated at the bottom of each profile. Where evidence is limited, numeric values and compatibility remain explicitly unresolved rather than inferred.
+
+**Conservation and suitability flags:** *Gymnogeophagus caaguazuensis* is assessed as Endangered in the wild; the profile requires captive-bred provenance and legal import checks. *Sandelia bainsii* is a range-restricted Endangered South African endemic and is not recommended for home aquarium keeping; current legal listing and permit position require competent-authority confirmation. *Sandelia capensis* is a separate species and must not be merged with *S. bainsii*.
+
+**Duplicate audit (28 December 2026):** the active register contains 812 rows, 812 unique IDs and 812 unique common-name titles. No exact duplicate fully specified scientific binomials were found. Repeated genus-only identities such as *Ancistrus* sp. and other L-number forms remain separate where locality/code identity is unresolved; do not merge by genus alone. Confirmed alias groups already merged remain one catalogue record (including L071/L181/L249 and L413/L416). *Panaque nigrolineatus* (Royal Pleco/L190) and the formally described subspecies *P. nigrolineatus laurafabianae* (Watermelon Pleco/L330) remain separate searchable locality-form entries, not duplicates; the 2020 taxonomic paper recognises the latter as a subspecies.
+
+**Inventory effect:** profile-only update; the active fish register remains 812 canonical rows. Deployment and live profile rendering for this batch are pending CI verification.
 
 ## Allocation target
 
@@ -30,7 +54,7 @@ Date: 2026-12-26
 - Fish detail pages now display structured research where a profile has been added. Unverified fields and open research tasks are shown explicitly; draft profiles do not automatically authorise compatibility or stocking advice.
 - The active application fish collection is built from GitHub-native sources only. No Base44 import is included in the active catalogue.
 
-**Current post-audit register count: 802 rows, 802 unique IDs and 802 unique common-name titles.** The older aggregate water-type and allocation snapshots further below are historical and remain subject to the separate full reconciliation.
+**Current post-audit register count: 812 rows, 812 unique IDs and 812 unique common-name titles.** The older aggregate water-type and allocation snapshots further below are historical and remain subject to the separate full reconciliation.
 
 ## Brackish fish intake and profile batch 09 — 28 December 2026
 
