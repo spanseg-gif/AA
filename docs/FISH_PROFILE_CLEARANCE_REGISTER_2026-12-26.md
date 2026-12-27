@@ -80,9 +80,9 @@ The first batch is **not complete clearance**: South African legal checks, healt
 - Duplicate ID audit: **0 remaining**.
 - Duplicate common-name audit: **0 remaining**.
 
-## Confirmed duplicate-allocation consolidation — 2026-12-26
+## Confirmed duplicate-allocation consolidation — updated 2026-12-27
 
-Eight duplicate allocation groups were confirmed to represent the same fish allocation and consolidated into one canonical listing each. The surviving stable IDs are retained; both L-numbers and former listing names remain searchable as aliases.
+Ten duplicate allocation groups are now confirmed to represent the same fish allocation and consolidated into one canonical listing each. The surviving stable IDs are retained; both L-numbers and former listing names remain searchable as aliases.
 
 | Canonical listing | Combined allocations | Retained ID | Evidence |
 |---|---|---|---|
@@ -94,11 +94,13 @@ Eight duplicate allocation groups were confirmed to represent the same fish allo
 | Honeycomb Pleco | L037 / L161 | `pleco-l037` | Welsfans records L161 as a synonym of L037; Plazi's species treatment explains the historical L161 misnumbering. |
 | Blonde Rubbernose Bulldog Pleco | L187b / L444 | `pleco-l187b` | ScotCat lists both codes under Chaetostoma formosae; Welsfans records L187b as a synonym on its L444 record. |
 | Sacramento Rubbernose Pleco | L455 / L456 / L457 | `pleco-l455` | Welsfans lists all three as synonyms of Chaetostoma sacramento; Aquarium Glaser's 2026 review treats them as one species with variable markings. |
+| Lujan's Peckoltia | L127 / L207 | `pleco-l127` | ScotCat's 2016 species account identifies both L-numbers as the same described species, Peckoltia lujani. |
+| Orinoco Vampire Pleco | L240 / L241 | `pleco-l240` | Fauna Tropica treats both codes as one variable Orinoco Leporacanthicus form; reported pattern differences and source disagreement are retained as uncertainty. |
 
 - Pre-consolidation register rows: **742**.
 - Confirmed redundant rows removed: **9**.
 - Current canonical fish listings before these additions: **733**; historical register total after that batch: **759**.
-- The canonical listings retain **163 distinct L-number labels** across titles and searchable aliases; no exact L-number label is duplicated. Additional same-fish overlaps among repeated common-name groups remain under identity review. Similar names or genus-level scientific names were not treated as proof of identity.
+- The canonical listings retain **163 distinct L-number labels** across titles and searchable aliases; no exact L-number label is duplicated. The L127/L207 and L240/L241 groupings now join the earlier eight consolidations. Other repeated names, shared genera and locality codes were checked separately; they remain distinct unless direct identity evidence supports a merge.
 - **L113 / L234 remain separate:** sources conflict. Current Seriously Fish treatment regards L234 as an unidentified São Francisco species rather than *Megalancistrus parananus*; an older Aquarium Glaser article had grouped the numbers. The disagreement is not resolved by merging them.
 - **L197 / L269 remain separate:** a specialist account says they may be varieties of one species, but also records substantial differences and does not establish identity.
 - **L413 / L416 remain separate locality records:** both are assigned *Chaetostoma orientale*, but their L-number references identify different source rivers; the locality-form distinction is retained.
