@@ -1,12 +1,55 @@
 # Brackish fish research queue
 
-**Status:** no brackish fish records approved for the GitHub preview as of 2026-12-18.
+**Status:** active GitHub research queue. Brackish classification is evidence-led and life-stage-specific; a tolerance statement alone is not sufficient to move a freshwater species into Brackish Water.
 
-Potential research groups, subject to exact identity and salinity review:
-- Mollies and other livebearers with documented salinity tolerance.
-- Selected gobies.
-- Archerfish.
-- Figure-eight and other brackish-associated puffers.
-- Scats and monos where adult-size and specialist-care requirements can be represented.
+## Completed research checkpoints
 
-Every candidate must have accepted scientific identity, exact salinity/specific-gravity ranges by life stage, distinction between euryhaline/brackish/obligate brackish, adult size and footprint, diet, social needs, compatibility, sourcing and South African legal review. Do not populate the directory with generic brackish ranges or mark an organism suitable without evidence.
+### Brackish fish intake batch 01 — 27 December 2026
+Ten new canonical fish listings were added and deployed: African scat, Duncker's river garfish, Zebra blenny, Javanese ricefish, Gulf killifish, Feathered river garfish, Jarbua terapon, New Guinea tiger perch, Paradise threadfin and Indian ricefish. Each has an individual research-incomplete profile and ten distinct Feeding fields. They are not completed stocking approvals.
+
+Deployment verification: GitHub Actions workflow #1612 / run `52156696934` passed build, tests, Pages publication, live bundle/inventory/deployed-commit checks and Chromium. Deployed commit: `bfe6c3c7105a9c2b66ae219fb17b9adcf152849b`.
+
+### Brackish fish profile batch 02 — 27 December 2026
+Ten existing canonical listings were enriched without creating catalogue rows or changing inventory counts:
+- Green chromide — `etroplus-suratensis`
+- Orange chromide — `pseudetroplus-maculatus`
+- Bumblebee goby — `brachygobius-doriae`
+- Knight goby — `stigmatogobius-sadanundio`
+- Violet goby (dragon goby) — `gobioides-broussonnetii`
+- Empire gudgeon — `hypseleotris-compressa`
+- African moony — `monodactylus-sebae`
+- Spotted scat — `scatophagus-argus`
+- Figure-eight puffer — `dichotomyctere-ocellatus`
+- Green spotted puffer — `dichotomyctere-nigroviridis`
+
+Each profile includes identification, adult size/footprint, habitat, available water data, setup, behaviour, diet, breeding, compatibility assessment, South African legal-status hold, References at the bottom and ten distinct Feeding fields. Unsupported values remain unresolved. The records remain research-incomplete and are not stocking approval.
+
+**Important classification cautions retained:**
+- Green and Orange chromides are naturally euryhaline, primarily associated with brackish estuaries/coastal lagoons, and also have freshwater records.
+- Bumblebee goby occurs in fresh and brackish habitats; trade misidentification among Brachygobius species is common.
+- Knight goby occurs in estuarine zones but is more often recorded in freshwater; low-brackish aquarium guidance is not a universal requirement.
+- Violet goby is a large estuarine fish; aquarium guidance favours brackish water, despite broad natural salinity records.
+- Empire gudgeon juveniles use estuaries, while adults commonly occupy lower rivers; seawater tolerance is not an adult marine requirement.
+- African moony and Spotted scat have life-stage-dependent needs; juvenile brackish care must not be presented as the adult long-term target. Adult marine capacity is required.
+- Figure-eight puffer sources conflict: Seriously Fish reports frequent brackish occurrence and a possible longevity benefit around 1.005 SG, while AquaInfo argues it should not be treated as a brackish species. The profile preserves the disagreement and does not prescribe 1.005 SG as mandatory.
+- Green spotted puffer occurs in both freshwater and coastal brackish habitats; no universal life-stage transition schedule is claimed.
+
+**Current implementation status:** Source files added/connected in commit `b40c7f2407a8589c47f6ccb5a8c5a0fe3d429ff6`. GitHub Actions workflow #1615 is pending verification. Do not mark batch 02 deployed until build, regression tests, Pages, live inventory/deployed-commit checks and Chromium pass.
+
+## Remaining brackish-assigned fish requiring profile review
+- Silver moony — `monodactylus-argenteus`
+- Spotbanded scat — `selenotoca-multifasciata`
+- Royal twig catfish — `sturisoma-panamense`
+
+Existing Archerfish profiles are retained and must be reviewed for species-specific salinity/life-stage accuracy; they are not counted as new profiles in batch 02.
+
+## Research requirements for every further candidate
+- Verify canonical scientific identity, common-name aliases and trade-label uncertainty before editing.
+- Separate natural habitat, life-stage distribution and captive tolerance. Do not infer brackish classification from salt tolerance alone.
+- Record salinity as ppt or SG only when the source gives it; state the life stage and context. Do not convert a broad tolerance into a universal aquarium target.
+- Research adult size and footprint, temperature, pH, hardness, diet, behaviour, breeding and parental care.
+- Include all ten distinct Feeding fields. If no species-specific feeding schedule exists, say a daily schedule is a practical starting point, not a verified species-specific schedule.
+- Keep sources only in one deduplicated References section at the bottom of each profile; no inline website names or citations in factual fields.
+- Check South African import, possession, collection and invasive-species rules against current official sources. Unknown status remains explicitly unverified.
+- Use only exact-identity images with reuse permission/licence verified; do not allocate an image because a similar species photo exists.
+- Keep research-incomplete status visible internally. Do not enable compatibility or stocking advice merely because a draft profile exists.
