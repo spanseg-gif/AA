@@ -49,9 +49,9 @@ test('760-row historical inventory reconciles to 762 after nine duplicate alloca
 
 test('water-type assignments and pending identities remain explicit', () => {
   assert.equal(entries.filter(entry => entry.water === 'Water type to confirm').length, 54);
-  assert.equal(entries.filter(entry => entry.water.split(', ').includes('Freshwater')).length, 704);
-  assert.equal(entries.filter(entry => entry.water.split(', ').includes('Brackish')).length, 25);
-  assert.equal(entries.filter(entry => entry.water.split(', ').includes('Marine')).length, 12);
+  assert.equal(entries.filter(entry => entry.water.split(', ').includes('Freshwater')).length, 707);
+  assert.equal(entries.filter(entry => entry.water.split(', ').includes('Brackish')).length, 28);
+  assert.equal(entries.filter(entry => entry.water.split(', ').includes('Marine')).length, 14);
   assert.match(catalogue, /waterTypeAssignmentPending: entry\.waterTypes\.length === 0/);
   assert.match(app, /record\.mainCategory === 'Fish' && record\.waterTypeAssignmentPending === true && waterType === 'Freshwater'/);
 });
