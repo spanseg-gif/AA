@@ -948,3 +948,17 @@ Sources: [ScotCat — L142/LDA033](https://www.scotcat.com/loricariidae/baryanci
 - All ten profiles use common names for public catalogue titles, retain scientific names inside profiles and contain ten distinct feeding fields. Unknown lifespan, chemistry limits, exact portions, juvenile/fry schedules, breeding details and South African legal status remain explicitly unresolved where evidence is insufficient.
 - Inventory remains 752 unique canonical listings; no fish rows or images were added or removed.
 - Status: implemented on working branch; regression/build/deploy/live verification pending.
+
+
+### Pleco research batch — common-name and identity audit L026–L050 — 27 December 2026
+
+- Seven existing listings enriched with researched draft profiles: Snowflake Pleco (L026), Água Boa Bristlenose (L032), Black-winged Guyana Pleco (L039), Shortspined Wing Pleco (L041), Mana Bristlenose (L043), Cacao Bristlenose (L045) and Spotted Cochliodon Pleco (L050).
+- L026 is treated as *Baryancistrus niveatus*, not an unresolved generic Baryancistrus; adult size and temperature guidance remain qualified where sources differ.
+- L032 is *Ancistrus aguaboensis*. Scientific maximum standard length (6.7 cm SL) conflicts with larger hobby-reported sizes; the profile preserves the discrepancy rather than silently choosing one.
+- L039 is *Guyanancistrus niger*; L041 is *Guyanancistrus brevispinis*. They remain separate identities, with L041's variable brevispinis-complex population structure retained as a locality caveat.
+- L043 and L045 remain undescribed *Ancistrus* trade forms under their L-codes; no unsupported species names were assigned.
+- L050 remains *Hypostomus cf. cochliodon*. Published temperature guidance conflicts (21–24°C versus 25–29°C); this is explicitly flagged rather than presented as a settled target.
+- Each draft uses the common name as the public title, keeps scientific identification inside the profile, and includes ten separate feeding fields. Unknown lifespan, precise portions, age-specific schedules, detailed fry protocols, chemistry limits and South African legal status remain unresolved where evidence is insufficient.
+- Inventory remains 752 unique canonical fish listings; these are enrichments of existing records, not additional fish rows or images.
+- Commit: `7a90f30552af7a16df51e48fe812cc4ef385c797`.
+- Status: Implemented not yet build/deploy/live verified. Do not mark complete until the workflow and live rendered application pass.
