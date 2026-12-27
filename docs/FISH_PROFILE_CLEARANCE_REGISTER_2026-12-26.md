@@ -4,7 +4,7 @@ Date: 2026-12-26
 
 ## Allocation target
 
-**758 unique fish listings** are recorded below. This complete inventory is the authoritative name-and-placement list for the next research phase; it deliberately contains no care profiles or stocking advice. The application now reads this inventory directly, validates all 759 IDs as unique during the build, and creates one live catalogue entry per register row.
+**758 unique fish listings** are recorded below. This complete inventory is the authoritative name-and-placement list for the next research phase; it deliberately contains no care profiles or stocking advice. The application now reads this inventory directly, validates all 758 IDs as unique during the build, and creates one live catalogue entry per register row.
 
 ## Application allocation rules
 
@@ -97,7 +97,7 @@ Eight duplicate allocation groups were confirmed to represent the same fish allo
 
 - Pre-consolidation register rows: **742**.
 - Confirmed redundant rows removed: **9**.
-- Current canonical fish listings before these additions: **733**; current register total after this change: **759**.
+- Current canonical fish listings before these additions: **733**; historical register total after that batch: **759**.
 - The canonical listings retain **163 distinct L-number labels** across titles and searchable aliases; no exact L-number label is duplicated. Additional same-fish overlaps among repeated common-name groups remain under identity review. Similar names or genus-level scientific names were not treated as proof of identity.
 - **L113 / L234 remain separate:** sources conflict. Current Seriously Fish treatment regards L234 as an unidentified São Francisco species rather than *Megalancistrus parananus*; an older Aquarium Glaser article had grouped the numbers. The disagreement is not resolved by merging them.
 - **L197 / L269 remain separate:** a specialist account says they may be varieties of one species, but also records substantial differences and does not establish identity.
