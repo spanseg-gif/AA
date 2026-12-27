@@ -456,7 +456,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'monodactylus-sebae',
-  commonName: 'African moony',
+  commonName: 'African Angelfish',
   scientificName: 'Monodactylus sebae',
   category: 'Fish',
   subcategory: 'Other freshwater fish',
