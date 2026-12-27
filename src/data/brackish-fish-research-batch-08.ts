@@ -100,7 +100,7 @@ export const BRACKISH_FISH_RESEARCH_BATCH_08: Record<string, Draft> = {
       { section: '11. Special considerations', notes: ['No exact-identity reusable image with verified permission/licence has been cleared.', legalPending] },
       { section: '12. Overall care assessment', notes: ['Overall care assessment: specialist/educational record only; not recommended for routine home community stocking. Long-term salinity and husbandry evidence remains incomplete.'] }
     ]
-  })
+  }),
 
   'mugilogobius-tigrinus': profile('mugilogobius-tigrinus', {
     reviewedOn: '2026-12-27',
