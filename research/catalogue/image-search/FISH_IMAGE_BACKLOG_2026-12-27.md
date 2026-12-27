@@ -611,3 +611,42 @@ A record with a URL is not automatically visually verified, identity-confirmed o
 ## Completion tracking
 
 For every item, record: Canva generated asset ID/link; generation status; taxonomic accuracy level (species / genus / representative trade-form); reviewed against reliable taxon reference; added to GitHub; app rendering verified. Do not mark complete merely because a Canva generation job was started.
+
+## Canva generation submissions — 27 December 2026
+
+The following 30 individual illustration jobs were submitted to Canva. Job submission is not the same as completed generation, identity review, export, GitHub assignment or live rendering. The Canva generation interface is expected to display/poll these jobs.
+
+| Batch | Fish | Canva generation job ID | Status |
+|---|---|---|---|
+| 1 | Border barb | AaK5TYlN7yvdWzdxlqpW4w | Submitted; result review pending |
+| 1 | Altum angelfish | AaK5TY8kIdJVHB_Fc-2GBg | Submitted; result review pending |
+| 1 | Dwarf angelfish / Leopold's angelfish | AaK5TZTCRCe0Zf2mep9JEQ | Submitted; result review pending |
+| 1 | Eastern Cape kurper | AaK5TZqsKdXwNXSVxxd5jg | Submitted; result review pending |
+| 1 | Lyons cichlid | AaK5TaCXAUPWcAjL3GYnnA | Submitted; result review pending |
+| 1 | Ceará bulldog cory | AaK5TaY3JHM8NaL5Nhle9Q | Submitted; result review pending |
+| 1 | Gold Laser Cory (CW010) | AaK5TawPND-cgRdIyeQrYQ | Submitted; representative genus-level image; review pending |
+| 1 | Orange Stripe Cory (CW023) | AaK5TbGaZAekgJYCYPELsw | Submitted; representative genus-level image; review pending |
+| 1 | Blue licorice gourami | AaK5TbdCQ7Mp3ebXgIAgpQ | Submitted; result review pending |
+| 1 | Linkei licorice gourami | AaK5Tby8OzVNjQM9mFn9rg | Submitted; result review pending |
+| 2 | Honeycomb Bristlenose Pleco (L519) | AaK5Tft7jOscopByrPQKbA | Submitted; representative trade-form image; review pending |
+| 2 | Orange-spotted Bristlenose | AaK5TgFkjZk9MBXoH22MyQ | Submitted; result review pending |
+| 2 | Starlight Bristlenose Catfish | AaK5TggFOh9fXdcgGO9FFw | Submitted; result review pending |
+| 2 | Yanesha Bristlenose | AaK5Tg2A2Dn9Z2o09PUflg | Submitted; result review pending |
+| 2 | Nudiceps Bristlenose | AaK5ThLuTHnTKNKoUYj2Vg | Submitted; result review pending |
+| 2 | Orange-fin Bristlenose | AaK5ThhNdfCsYWSWsKCDfw | Submitted; representative trade-form image; review pending |
+| 2 | Slate Bristlenose | AaK5Th3WdoivNzE8ikRpAA | Submitted; representative trade-form image; review pending |
+| 2 | Inhuçu Bristlenose | AaK5TiQTgFh9LebqgfUaqQ | Submitted; representative trade-form image; review pending |
+| 2 | Portel Bristlenose (L423) | AaK5TimuJtBBfWRFAEfRrQ | Submitted; representative trade-form image; review pending |
+| 2 | Chipiriri Bristlenose | AaK5Tn2eJbVPaJtrxZGOlw | Submitted; representative trade-form image; review pending |
+| 3 | Peppered Cory | AaK5TrI7P4Z_GhEXc_W74Q | Submitted; result review pending |
+| 3 | Julii Cory | AaK5TrgGRXCbTHv83AaPMA | Submitted; result review pending |
+| 3 | Bandit Cory | AaK5Tr2FiSvHBZYmuf1juA | Submitted; result review pending |
+| 3 | Similis Cory | AaK5TsNOwZodJ_Cj1qkghQ | Submitted; result review pending |
+| 3 | Giant Kuhli Loach | AaK5TsjJfRGula2Q3mHE0w | Submitted; result review pending |
+| 3 | Horseface Loach | AaK5Ts62u9Qo-UrQk9AW8A | Submitted; provisional identity; representative image; review pending |
+| 3 | Spotted Borneo Sucker | AaK5TtRCe18zez3zdqJGJA | Submitted; result review pending |
+| 3 | Kottelat's Moony | AaK5Ttko6rbF_eIxI7YNeg | Submitted; result review pending |
+| 3 | Banded Banjo Catfish | AaK5Tt_BfWaLLsLkWecbug | Submitted; result review pending |
+| 3 | Grunting Toadfish | AaK5TuUGB_fFWQmHK5836w | Submitted; result review pending |
+
+**Generation throughput constraint:** Canva returned a limit of 20 image-generation calls per minute. Further batches must be paced accordingly. A later attempted batch hit this limit; no successful job IDs were returned for that batch, so those entries are not counted as submitted.
