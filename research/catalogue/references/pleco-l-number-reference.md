@@ -214,3 +214,11 @@ The existing Tiger Pleco record now has a 12-section research draft. L002 and L0
 - Keep distinct species and demonstrably distinct locality forms separate. Do not merge on genus alone, a similar common name, or a shared uncertain sp. label.
 - When sources disagree, preserve the disagreement and provenance in the profile/reference notes while avoiding duplicate public entries where the user has chosen a single fish identity.
 - L007 and L029 now resolve to one Galaxy Pleco entry (pleco-l007); both codes remain searchable.
+
+
+### Galaxy Pleco L007/L029 identity note — 27 December 2026
+
+- AA intentionally presents one canonical public entry with both L007 and L029 searchable, following the user's preference.
+- This is a catalogue grouping decision, not a claim that every taxonomic source regards the codes as the same biological form. Seriously Fish describes L007 as an undescribed cf. galaxias variant with larger spots, a shorter snout and a higher dorsal fin than L029; ScotCat notes that the differences may instead reflect juvenile/adult variation and illustrates the varieties together as L. galaxias. The historical Brazilian 2012 ornamental-fish list also labels L007 as L. cf. galaxias and L029 as L. galaxias.
+- Keep the one public profile, but preserve both code labels and the identification uncertainty. When a specimen's locality or code is known, retain that provenance rather than assuming all variants are interchangeable.
+- Sources: Seriously Fish — https://www.seriouslyfish.com/species/leporacanthicus-galaxias ; ScotCat — https://www.scotcat.com/loricariidae/leporacanthicus_galaxias.htm ; Brazilian 2012 list — https://www.gov.br/ibama/pt-br/centrais-de-conteudo/arquivos/arquivos-pdf/ini-20mpa-mma-20n01-2012-20-20peixes-20ornamentais-20continentais-pdf

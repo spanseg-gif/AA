@@ -1218,3 +1218,14 @@ The required fish information is the user's exact four-section checklist recorde
 - Galaxy Pleco: removed the duplicate pleco-l029 public listing and consolidated L007 and L029 under canonical pleco-l007, titled Galaxy Pleco (L007 / L029). Searches for either code resolve to the same record. The profile records the historical L007 cf. designation and the evidence uncertainty rather than concealing it.
 - Canonical fish inventory reduced from 760 to 759; no fish has been lost—the second Galaxy Pleco listing was an alternate identifier for the same fish under the chosen AA treatment.
 - Existing confirmed multi-code pleco entries remain single records. Ambiguous code relationships are not auto-merged; they are flagged for research before any consolidation.
+
+
+### Galaxy Pleco consolidation — final deployment verification — 27 December 2026
+
+- **Canonical source commit:** bececd3888d7ee9b742bc2e35ef8eb980f5f0085.
+- **Public record:** one Galaxy Pleco entry, canonical ID pleco-l007, displayed as Galaxy Pleco (L007 / L029). L007 and L029 are both aliases and are searchable from the catalogue search field.
+- **Scientific uncertainty:** sources do not all agree that L007 and L029 are identical. AA follows the user's one-entry preference while retaining the source distinction in the profile: L007 is historically listed as Leporacanthicus cf. galaxias and L029 as L. galaxias. Locality provenance should be kept where known.
+- **Inventory:** 759 unique canonical fish records; freshwater 701, brackish 16, marine 7, water-type pending 54. The two former Galaxy listings are represented by one canonical record.
+- **Automated checks:** regression/catalogue tests passed; type-check and production build passed; GitHub Pages publish passed; live homepage, bundle, 759-row inventory, alias presence and deployed commit passed; Chromium launch of the published app passed.
+- **GitHub Actions:** workflow run #1483 completed successfully. Status: Completed & verified.
+- **Images:** no image was added or changed; image assignment inventory remains unchanged.

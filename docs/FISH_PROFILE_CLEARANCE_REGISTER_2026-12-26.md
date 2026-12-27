@@ -465,7 +465,7 @@ Sources: [ScotCat — L142/LDA033](https://www.scotcat.com/loricariidae/baryanci
 - **Flyer Cat** — *Pseudolithoxus anthrax* · Plecos & suckermouth catfish · Freshwater · `pleco-l235`
 - **Fuessli's Stream Pleco** — *Dolichancistrus fuesslii* · Plecos & suckermouth catfish · Freshwater · `pleco-l442`
 - **Gainsboro Pleco** — *Ancistomus feldbergae* · Plecos & suckermouth catfish · Freshwater · `pleco-l012`
-- **Galaxy Pleco (L007 / L029)** — *Leporacanthicus galaxias* · Plecos & suckermouth catfish · Freshwater · `pleco-l007`
+- **Galaxy Pleco (L007 / L029)** — *Leporacanthicus cf. galaxias* / *L. galaxias* · Plecos & suckermouth catfish · Freshwater · `pleco-l007`
 - **Galaxy Vampire Pleco** — *Leporacanthicus cf. galaxias* · Plecos & suckermouth catfish · Freshwater · `pleco-l294`
 - **Garbei Stream Pleco** — *Pareiorhaphis garbei* · Plecos & suckermouth catfish · Freshwater · `pleco-lda90`
 - **Ghost Pleco** — *Ancistomus snethlageae* · Plecos & suckermouth catfish · Freshwater · `pleco-l141`
