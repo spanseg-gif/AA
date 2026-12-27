@@ -185,3 +185,12 @@ Two new research-incomplete canonical profiles were added:
 Both profiles have ten Feeding fields, bottom-only References and explicit unresolved research. Neither has an exact-identity reusable image cleared. South African legal/import status remains unverified.
 
 **Inventory change:** 765 → 767 unique canonical fish rows. Water-type assignments are now 709 freshwater, 30 brackish, 15 marine and 54 pending (overlapping assignments). Reserved fish photo slots increase to 767; cleared image assignments remain 27. Batch 06 is implemented in `src/data/brackish-fish-research-batch-06.ts`; build, deployment and live verification pending.
+
+
+## Completed research — Batch 07 (27 December 2026)
+
+- **Four-eyed Sleeper** — `bostrychus-sinensis`: naturally inshore/estuarine; FishBase lists marine, brackish and freshwater environments and an amphidromous life history. Maximum about 22 cm SL; wild diet includes crustaceans and small fish. Captive care remains poorly documented; No for routine community stocking.
+- **Duckbill Sleeper** — `butis-butis`: brackish estuary/lagoon/mangrove fish that also enters tidal freshwater. Maximum about 12 cm SL. Published specialist aquarium guidance: 22–27°C, pH 7.0–8.5, 10–20 dGH, and a 75 × 30 cm base for one specimen. Territorial nocturnal ambush predator, usually solitary; small fish/invertebrates are prey. Conditional only for specialist solitary keeping.
+- **Dusky Sleeper** — `eleotris-fusca`: adults inhabit freshwater, lagoons and estuaries; juveniles use more saline mangrove areas and larvae have a marine dispersal phase. Maximum about 26 cm TL. Wild spawning on submerged fine-leaved plants; female tends/fans eggs and loosely guards fry briefly. Captive care remains incomplete; No for routine community stocking.
+- All three have ten Feeding fields and bottom-only References in `src/data/brackish-fish-research-batch-07.ts`. No exact-identity reusable images were cleared; South African legal status remains unverified.
+- Canonical inventory: 770 unique fish rows; 712 freshwater, 33 brackish, 17 marine and 54 pending assignments (overlapping water types). Build/deployment verification pending.
