@@ -1428,3 +1428,13 @@ The application parser, build-time guard, regression test and deployment bundle 
 ## 27 December 2026 — Beginner Tank water-type differentiation
 
 The Beginner Tank guide under My Aquarium now distinguishes Freshwater, Brackish and Marine environments and provides a dedicated brackish setup sequence. Brackish salinity is species-, population- and life-stage-specific; the app must not prescribe one generic SG value or salt dose. Use proper marine/reef salt mix, mix and measure replacement water separately, cycle fishlessly, top up evaporation with fresh conditioned water only, and match salinity/temperature during water changes. Retailer categories are discovery aids only: Wazeer's page explicitly marks Arrowhead Puffer and Dwarf Pea Puffer as freshwater despite their appearance in its brackish category. Current OATA species guidance and Aquarium Co-Op's practical setup guide are used alongside the dated 2010 Tropical Aquariums SA forum article, which is contextual background rather than definitive current advice.
+
+
+## 27 December 2026 — Brackish / estuarine fish intake (Batch 16)
+
+- Added ten new canonical fish listings to the GitHub fish register and ten research-incomplete profiles: African scat (*Scatophagus tetracanthus*), Duncker's river garfish (*Zenarchopterus dunckeri*), Zebra blenny (*Omobranchus zebra*), Javanese ricefish (*Oryzias javanicus*), Gulf killifish (*Fundulus grandis*), Feathered river garfish (*Zenarchopterus dispar*), Jarbua terapon (*Terapon jarbua*), New Guinea tiger perch (*Datnioides campbelli*), Paradise threadfin (*Polynemus paradiseus*) and Indian ricefish (*Oryzias dancena*).
+- Classification follows natural habitat and documented life stages. Naturally cross-salinity species retain their freshwater and/or marine assignments; they are not described as brackish-exclusive. Freshwater-only species that merely tolerate salt are excluded.
+- Each draft includes the ten feeding subfields. Daily adult/juvenile schedules are labelled practical starting points where no species-specific schedule was found; fry schedules and other unknowns remain explicitly unverified.
+- South African legal status, local trade availability, full chemistry, lifespan and some breeding details remain open research items. These drafts are not stocking approval.
+- **Status:** Implemented not yet verified. Build, automated regression, Pages deployment, live bundle/inventory/deployed-commit checks and Chromium verification are pending.
+- **Current inventory:** 762 unique fish listings (702 freshwater-assigned, 26 brackish-assigned, 12 marine-assigned, 54 water-type-pending; assignments overlap).
