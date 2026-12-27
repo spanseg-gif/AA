@@ -4,7 +4,7 @@ Date: 2026-12-26
 
 ## Allocation target
 
-**782 unique fish listings** are recorded below. This complete inventory is the authoritative name-and-placement list for the next research phase; it deliberately contains no care profiles or stocking advice. The application now reads this inventory directly, validates all 780 IDs as unique during the build, and creates one live catalogue entry per register row.
+**792 unique fish listings** are recorded below. This complete inventory is the authoritative name-and-placement list for the next research phase; it deliberately contains no care profiles or stocking advice. The application now reads this inventory directly, validates all 792 IDs as unique during the build, and creates one live catalogue entry per register row.
 
 ## Application allocation rules
 
@@ -15,7 +15,38 @@ Date: 2026-12-26
 - Fish detail pages now display structured research where a profile has been added. Unverified fields and open research tasks are shown explicitly; draft profiles do not automatically authorise compatibility or stocking advice.
 - The active application fish collection is built from GitHub-native sources only. No Base44 import is included in the active catalogue.
 
-**Current post-audit register count: 782 rows, 782 unique IDs and 782 unique common-name titles.** The older aggregate water-type and allocation snapshots further below are historical and remain subject to the separate full reconciliation.
+**Current post-audit register count: 792 rows, 792 unique IDs and 792 unique common-name titles.** The older aggregate water-type and allocation snapshots further below are historical and remain subject to the separate full reconciliation.
+
+## Brackish fish intake and profile batch 09 — 28 December 2026
+
+Ten new canonical fish identities were checked against the GitHub-only register and allocated. The earlier proposed list was not reused because it duplicated Batch 01. The ten Batch 09 records are:
+
+- **Estuarine Roundherring** — *Gilchristella aestuaria* · Other brackish fish · Freshwater, Brackish · `gilchristella-aestuaria`
+- **Cape Silverside** — *Atherina breviceps* · Other brackish fish · Freshwater, Brackish, Marine · `atherina-breviceps`
+- **Commerson’s Glassy** — *Ambassis ambassis* · Other brackish fish · Freshwater, Brackish, Marine · `ambassis-ambassis`
+- **Rainwater Killifish** — *Lucania parva* · Other brackish fish · Freshwater, Brackish, Marine · `lucania-parva`
+- **Mummichog** — *Fundulus heteroclitus* · Other brackish fish · Freshwater, Brackish, Marine · `fundulus-heteroclitus`
+- **Hogchoker** — *Trinectes maculatus* · Other brackish fish · Freshwater, Brackish, Marine · `trinectes-maculatus`
+- **Gulf Pipefish** — *Syngnathus scovelli* · Other brackish fish · Freshwater, Brackish, Marine · `syngnathus-scovelli`
+- **Sheepshead Minnow** — *Cyprinodon variegatus* · Other brackish fish · Freshwater, Brackish, Marine · `cyprinodon-variegatus`
+- **Diamond Killifish** — *Adinia xenica* · Other brackish fish · Brackish · `adinia-xenica`
+- **Estuary Glassfish** — *Ambassis marianus* · Other brackish fish · Freshwater, Brackish · `ambassis-marianus`
+
+The ten profile records are connected through `src/data/fish-research-profiles.ts` and `src/data/brackish-fish-research-batch-09.ts`. Each has the twelve-section research structure, ten distinct Feeding fields, bottom-only References, and explicit unresolved research. Natural habitat records, rather than salt tolerance alone, support brackish assignment. Cross-listing into freshwater or marine reflects documented wild occurrence and is not a captive salinity schedule.
+
+Care and suitability cautions:
+- Estuarine Roundherring and Cape Silverside are schooling, plankton-feeding estuarine fish; aquarium group size, long-term food acceptance and footprint remain unresolved.
+- Commerson’s Glassy is a larger estuarine glassfish with documented predation on fish fry; it is marked **No** for routine community stocking.
+- Rainwater Killifish and Diamond Killifish need specialist brackish/vegetated conditions; the Rainwater Killifish is reported difficult to maintain.
+- Mummichog has intertidal behaviour and population-specific aerial egg incubation; it is not routine community stock.
+- Hogchoker is a benthic flatfish with specialised soft-substrate feeding and unresolved captive care.
+- Gulf Pipefish has specialised live-prey feeding and male brood-pouch reproduction; it is not ordinary community stock.
+- Sheepshead Minnow is euryhaline and captive breeding is reported, but breeding-season aggression requires species-focused housing.
+- Estuary Glassfish is naturally associated with Australian mangrove estuaries; captive water targets and breeding remain unverified.
+
+No exact-identity image with a verified AA reuse licence was cleared for any Batch 09 record. South African import, possession, collection and transport requirements remain unverified; native occurrence is not collection permission. All ten profiles remain **research-incomplete** and are not completed care profiles or stocking approvals.
+
+**Inventory change:** 782 → 792 unique canonical fish rows. Based on the register water tags, assignments now total 729 freshwater, 53 brackish, 33 marine and 54 water-type-pending (assignments overlap). Reserved photo slots increase to 792; cleared fish image assignments remain 27. Deployment and live verification are pending.
 
 ## Reconciliation
 
