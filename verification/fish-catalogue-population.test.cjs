@@ -6,6 +6,7 @@ const path = require('node:path');
 const root = process.cwd();
 const register = fs.readFileSync(path.join(root, 'docs/FISH_PROFILE_CLEARANCE_REGISTER_2026-12-26.md'), 'utf8');
 const catalogue = fs.readFileSync(path.join(root, 'src/data/aquarium-catalog.ts'), 'utf8');
+const researchCatalogue = fs.readFileSync(path.join(root, 'src/data/catalogue-research.ts'), 'utf8');
 const app = fs.readFileSync(path.join(root, 'src/App.tsx'), 'utf8');
 const data = fs.readFileSync(path.join(root, 'src/data/fish-research-profiles.ts'), 'utf8');
 const brackishBatch02 = fs.readFileSync(path.join(root, 'src/data/brackish-fish-research-batch-02.ts'), 'utf8');
@@ -552,4 +553,7 @@ test('brackish profile batch 03 reviews six existing fish profiles without addin
   const namedSourceLines = brackishBatch03.split(/\r?\n/).filter(line => /Seriously Fish|FishBase|Australian Museum|SAIAB|Catalog of Fishes|ScotCat|Aquarium of the Pacific|ANGFA/.test(line));
   assert.ok(namedSourceLines.every(line => line.includes('sources:') || line.includes('label:')), 'Source names must appear only in bottom References entries');
   assert.equal(entries.find(entry => entry.id === 'sturisoma-panamense').water, 'Freshwater');
+  const royalTwig = researchCatalogue.slice(researchCatalogue.indexOf("id: 'sturisoma-panamense'"), researchCatalogue.indexOf("id: 'sturisoma-panamense'") + 800);
+  assert.match(royalTwig, /waterTypes: \['Freshwater'\]/);
+  assert.doesNotMatch(royalTwig, /waterTypes: \['Freshwater', 'Brackish'\]/);
 });
