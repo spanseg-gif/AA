@@ -1196,3 +1196,16 @@ The required fish information is the user's exact four-section checklist recorde
 - **Inventory:** No new fish rows created; existing unique catalogue inventory is preserved at 760.
 - **Status:** Research applied; pending automated regression tests, type-check/build, deployment and live verification.
 - **Sources:** Species-specific specialist references are recorded only in each profile's References list and in the pleco research reference document.
+
+
+### Final deployment checkpoint — pleco batch L004/L005, L006, L007 and L008 — 27 December 2026
+
+- **Final source commit:** `8ae155dc5bcfa797d335bf31adf5b69baa0fd2b4`.
+- **Profiles:** L004/L005, L006, L007 and L008 now each have 12 applied research sections and ten separately labelled feeding fields. L005 is an alias of L004; L028/L073 remain separate population records. L007 remains separate from L029 while the taxonomic evidence conflicts.
+- **Taxonomic names:** L006 uses Peckoltia oligospila as the current combination, with older combinations noted. L007 remains Leporacanthicus cf. galaxias. L008 remains Peckoltia sp. L008.
+- **Uncertainty handling:** L007 adult size source does not consistently specify measurement basis; profile now explicitly records this. Species-specific lifespan, several feeding/fry details, some breeding details and South African legal status remain unresolved rather than guessed.
+- **Catalogue inventory:** 760 unique fish listings remain unchanged; this was enrichment of existing records, not new additions. No catalogue/image count changes were made in this batch.
+- **Automated verification:** regression and catalogue population tests passed; TypeScript type-check and Vite production build passed.
+- **Deployment:** GitHub Pages publish succeeded. Live site/bundle/fish inventory/deployed commit checks passed; published app launched successfully in Chromium.
+- **Workflow:** GitHub Actions run #1478 completed successfully for the final profile commit. Status: **Completed & verified**.
+- **Images:** no image assignment or replacement was performed; image verification inventory is unchanged.

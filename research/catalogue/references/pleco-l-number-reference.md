@@ -191,7 +191,7 @@ The existing Tiger Pleco record now has a 12-section research draft. L002 and L0
 
 - L007 is retained as Leporacanthicus cf. galaxias associated with the Rio Guamá. L029 is retained separately as Leporacanthicus galaxias, associated with the Tocantins in trade references.
 - Evidence conflicts: Seriously Fish treats L007 as an undescribed cf. form with larger spots, shorter snout and higher dorsal fin; ScotCat discusses the possibility that differences may represent age/size variation and has historically grouped the codes. AA does not merge the records while unresolved.
-- L007 sources suggest about 25 cm, 26–30°C and carnivorous feeding. Provide strong flow, high oxygen, large base, secure shelters and meaty invertebrate foods. L007-specific breeding evidence remains unresolved.
+- L007 sources suggest a size around 25 cm, but do not consistently specify whether this is standard or total length; 26–30°C and carnivorous feeding are reported. Provide strong flow, high oxygen, large base, secure shelters and meaty invertebrate foods. L007-specific breeding evidence remains unresolved.
 - Sources: Seriously Fish, Fauna Tropica, ScotCat species page and factsheet.
 
 ### L008 Leopard Peckoltia
