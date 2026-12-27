@@ -315,6 +315,6 @@ Updated application source: `src/data/brackish-fish-research-batch-08.ts`. All t
 
 **Research controls:** all ten have twelve research sections, ten distinct Feeding fields, References consolidated at the bottom, common names as primary labels, and explicit unresolved items. Water-type cross-listing reflects documented natural occurrence, not captive salinity schedules. No exact-identity image reuse licence was cleared for any Batch 09 fish. South African import, possession, collection and transport status remains unverified; no local collection permission is implied. All ten remain research-incomplete and are not stocking approvals.
 
-**Inventory:** 782 → 792 unique canonical fish records; water-type assignments now 729 freshwater, 53 brackish, 33 marine and 54 pending (overlapping assignments). Photo slots 792; cleared fish image assignments remain 27.
+**Inventory:** 782 → 792 unique canonical fish records; water-type assignments now 730 freshwater, 53 brackish, 32 marine and 54 pending (overlapping assignments). Photo slots 792; cleared fish image assignments remain 27.
 
 **GitHub files:** src/data/brackish-fish-research-batch-09.ts, src/data/fish-research-profiles.ts, docs/FISH_PROFILE_CLEARANCE_REGISTER_2026-12-26.md, src/data/aquarium-catalog.ts, and verification/fish-catalogue-population.test.cjs.
