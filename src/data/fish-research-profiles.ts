@@ -971,7 +971,6 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
     reviewedOn: '2026-12-27',
     identification: 'Mega Clown Pleco / Red Zebra Pleco — Hypancistrus sp., Loricariidae. L340 is linked to LDA19 in AquaInfo. Both codes refer to the same code-identified form; retain LDA19 as a search alias and do not create a second species listing.',
     sources: [
-      { label: 'AquariumDomain — Pleco L-number reference, Part 1', url: 'https://www.aquariumdomain.com/blogs/UnderstandingPlecoLNumbersReferenceListPart1.shtml' },
       { label: 'Aquarist Atlas — Plecos', url: 'https://www.aquaristatlas.com/plecos/' },
       { label: 'AquaInfo — L-Numbers and LDA-numbers', url: 'https://aquainfo.nl/en/l-numbers-and-lda-numbers-the-explanation/' }
     ]
