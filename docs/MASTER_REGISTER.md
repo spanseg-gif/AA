@@ -1264,3 +1264,5 @@ The required fish information is the user's exact four-section checklist recorde
 - **Inventory:** unchanged at 757 canonical fish listings; the update consolidates aliases and display labels only.
 - **Sources:** ScotCat, Catfish Codex, Aquarium Glaser and Welsfans records are consolidated in `research/catalogue/references/pleco-l-number-reference.md`.
 - **Verification status:** Implemented; regression, build, deployment and live browser verification pending.
+
+- **L004 / L005 / L028 / L073:** one Angelicus Pleco species listing, with the four L-numbers searchable on the same profile. L004 and L005 represent juvenile/adult forms from the Tocantins population; L028 and L073 represent geographically distinct Guamá and Pará populations. Keep collection locality visible where known, and do not collapse locality provenance into a claim that all fish are identical in appearance.
