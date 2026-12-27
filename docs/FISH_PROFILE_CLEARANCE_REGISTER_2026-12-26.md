@@ -4,7 +4,7 @@ Date: 2026-12-26
 
 ## Allocation target
 
-**770 unique fish listings** are recorded below. This complete inventory is the authoritative name-and-placement list for the next research phase; it deliberately contains no care profiles or stocking advice. The application now reads this inventory directly, validates all 770 IDs as unique during the build, and creates one live catalogue entry per register row.
+**771 unique fish listings** are recorded below. This complete inventory is the authoritative name-and-placement list for the next research phase; it deliberately contains no care profiles or stocking advice. The application now reads this inventory directly, validates all 771 IDs as unique during the build, and creates one live catalogue entry per register row.
 
 ## Application allocation rules
 
@@ -1191,3 +1191,15 @@ The Four-eyed Sleeper is a demersal inshore predator reaching about 22 cm SL; ca
 All three profiles include the ten Feeding fields, bottom-only References and explicit unresolved items. Four-eyed and Dusky Sleepers are marked No for routine community stocking; Duckbill Sleeper is Conditional only for a specialist single-specimen setup with carefully selected robust tankmates. No exact-identity reusable images were cleared. South African legal/import status remains unverified.
 
 **Inventory change:** 767 → 770 unique canonical fish rows. Water-type assignments are now 712 freshwater, 33 brackish, 17 marine and 54 pending (assignments overlap). Reserved fish photo slots increase to 770; cleared image assignments remain 27. Batch 07 is implemented in `src/data/brackish-fish-research-batch-07.ts` and connected to `src/data/fish-research-profiles.ts`. Build, deployment and live verification are pending.
+
+## Brackish fish intake and profile batch 08 — 27 December 2026
+
+One additional canonical fish was added after checking the GitHub-only register and confirming brackish/marine habitat evidence:
+
+- **Leaf Goblinfish** — *Neovespicula depressifrons* · Other brackish fish · Brackish, Marine · `neovespicula-depressifrons`
+
+Maximum published size is about 10 cm TL. Juveniles have been recorded in freshwater, but specialist aquarium guidance indicates that long-term keeping requires brackish water or seawater. One older aquarium account reports approximately 1–2 ppt for its specimens; this is not treated as a universal target. FishBase lists 22–28°C, while pH, hardness, exact long-term salinity and minimum footprint remain unresolved. It is a demersal ambush predator that may eat small fish and has venom glands at the bases of some spines. It is marked **No** for routine community stocking.
+
+The profile includes all ten Feeding fields, bottom-only References and explicit unresolved research. No exact-identity reusable image has been cleared. South African legal/import status remains unverified. This is an educational research record, not stocking approval.
+
+**Inventory change:** 770 → 771 unique canonical fish rows. Water-type assignments are now 712 freshwater, 34 brackish, 18 marine and 54 pending (assignments overlap). Reserved fish photo slots increase to 771; cleared image assignments remain 27. Batch 08 is implemented in `src/data/brackish-fish-research-batch-08.ts` and connected to `src/data/fish-research-profiles.ts`. Build, deployment and live verification are pending.
