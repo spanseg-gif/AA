@@ -143,3 +143,14 @@ All five have ten distinct Feeding fields with unknown schedules explicitly qual
 - `Platycephalus indicus` — very large flathead (about 100 cm TL) with coastal/marine context; not included in the aquarium-focused brackish batch.
 - `Tetraodon baileyi` (currently accepted as `Pao baileyi`) — freshwater Mekong puffer; excluded despite the supplier category placement.
 - “Yellow Tip Mono Angel” remains unresolved as `Monodactylus sp.`; no species-level catalogue entry until identity is verified.
+
+
+## Additional approved source — AquariumStoreDepot (27 December 2026)
+
+5. AquariumStoreDepot — 15 Best Brackish Water Fish: https://aquariumstoredepot.com/blogs/news/brackish-water-fish
+   - Use as a discovery and cross-check source, not as a species authority or automatic Brackish Water classification.
+   - Its article explicitly mixes naturally brackish/estuarine fish with freshwater species that tolerate some salt. Mollies, Guppies, Endlers, Kribensis, Golden Wonder Killifish and Orange Chromides must not be added to the Brackish catalogue solely because this article says they can tolerate brackish conditions. Keep the existing freshwater-default rule for livebearers and freshwater species.
+   - The article includes useful discovery leads already present in AA's work: Archerfish, Scats, Monos, Green Spotted Puffer, Figure-eight Puffer, Bumblebee Goby and Dragon Goby. Resolve each against canonical IDs and existing profiles before making changes.
+   - Its Banded Banjo Catfish and Colombian Shark Catfish entries need particular caution: confirm taxonomic identity, actual estuarine life history, adult salinity progression, and whether the large adult size makes home-aquarium keeping unsuitable. Do not adopt the article's tank sizes or SG figures without species-specific verification.
+   - Article salinity ranges and group-size recommendations are secondary husbandry claims; corroborate independently before placing them in individual profiles. No general SG range should be copied across species.
+   - Keep the article URL in the single bottom References section of any profile where its information is actually used. Do not copy its prose, product links or images.
