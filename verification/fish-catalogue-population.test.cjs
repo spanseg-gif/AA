@@ -407,6 +407,10 @@ test('Pleco duplicate identity audit: confirmed aliases resolve to one canonical
   assert.ok(entries.some(entry => entry.id === 'pleco-l218' && entry.name === 'Trombetas Rapids Peckoltia (L218 / L247)'));
   assert.ok(entries.some(entry => entry.id === 'pleco-l221' && entry.name === 'Paru Flathead Pleco (L221 / L223)'));
   assert.ok(entries.some(entry => entry.id === 'pleco-l385' && entry.name === 'Green Flyer Pleco (L385 / L492)'));
+  for (const [id, alias] of [['pleco-l104', 'LDA22'], ['pleco-l120', 'L182'], ['pleco-l141', 'L215'], ['pleco-l151', 'L216'], ['pleco-l140', 'LDA61'], ['pleco-l140', 'LDA62'], ['pleco-l206', 'LDA26'], ['pleco-l290', 'L291']]) {
+    assert.ok(catalogue.includes(`'${id}':`) && catalogue.includes(`'${alias}'`), `Missing canonical alias ${alias} for ${id}`);
+  }
+  assert.ok(catalogue.includes("'pleco-l224': ['Cuiabá Hypostomus', 'L224']"), 'L224 must not absorb L233/LDA09');
   assert.ok(catalogue.includes("'pleco-l233': ['Large-spotted Hypostomus', 'L233', 'LDA09']"));
   assert.ok(catalogue.includes("'pleco-l206': ['Ucayali Tiger Panaque', 'L206', 'LDA26']"));
   assert.ok(entries.some(entry => entry.id === 'pleco-l071' && entry.name === 'Peppermint Bristlenose (L071 / L181 / L249)'));
