@@ -1390,3 +1390,13 @@ The required fish information is the user's exact four-section checklist recorde
 - Identity safeguards retained: L088/L089/L111 are distinct Ancistrus forms; L099 is not merged with L076 while the colour-form evidence is unresolved; L100 is not merged with similar L180; L104 and L105 remain separate provisional *Panaqolus* forms; L106 is recorded as *Guyanancistrus guahiborum* with former *Hemiancistrus* placement noted.
 - All ten profiles contain the ten separate Feeding fields. Research references are consolidated at the bottom of each profile only.
 - **Status:** **Completed & verified.** GitHub Actions workflow [#52134459995](https://github.com/spanseg-gif/AA/actions/runs/52134459995) completed successfully for deployed `main` commit `a2736fb7d52be4d62ed191dde92df0dc4e138bff`. Regression/catalogue tests, type-check, production build, Pages publication, live-site/bundle/fish-inventory/deployed-commit checks and Chromium launch all passed. No catalogue rows, alias merges or image assignments were added.
+
+
+## 2026-12-27 — Pleco research checkpoint L147–L179
+
+- Ten existing records enriched: L147, L148, L149, L154, L156, L159, L166, L170, L175 and L179. No new catalogue rows, alias merges, image assignments or inventory-count changes.
+- All ten profiles include ten distinct Feeding fields and bottom-only References. Common names/descriptive names are primary; scientific names and taxonomy conflicts remain within profile details.
+- L147 remains `Ancistomus` sp. (formerly `Peckoltia` sp.); L148 locality conflict remains explicit; L149 and L156 remain distinct undescribed Ancistrus forms; L159 is `Ancistrus luzia`; L154 is `Pterygoplichthys multiradiatus` with invasive history elsewhere flagged; L166 is an obsolete L-code for `Hypostomus carinatus`; L170 remains `Peckoltia` sp.; L175 remains unresolved between `Oligancistrus` and `Spectracanthicus`; L179 remains large undescribed `Pseudacanthicus` sp.
+- L158 is held out because it may be part of the L136/LDA5/LDA6 form complex; no duplicate profile/alias merge was made. L131 remains unresolved and excluded.
+- Profile source commit: `bcd5ab4ce9192385e1684ada076a8e3d1ff4deb0`.
+- Status: **Implemented not yet verified** until build, tests, Pages, live inventory/deployed commit and Chromium checks pass.
