@@ -7010,8 +7010,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   imageStatus: 'no_match_found',
   imageNotes: 'Atlas photographs are copyrighted and used with permission; no separate AA reuse licence has been verified.',
   status: 'Research candidate — not verified for stocking advice'
-}
-
+},
 {
   id: 'platystacus-cotylephorus',
   commonName: 'Banded Banjo Catfish',
