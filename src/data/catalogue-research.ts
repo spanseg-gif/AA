@@ -2224,6 +2224,11 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   subcategory: 'Plecos & suckermouth catfish',
   waterTypes: ['Freshwater'],
   aliases: ["L140","LDA61","LDA62"],
+  references: ['https://www.scotcat.com/loricariidae/peckoltia_sp_l140.htm', 'https://aquafisher.org/loricariidae/lda-nomera-loricariidae/'],
+  researchNotes: [
+    'L140, LDA61 and LDA62 are recorded as one White Tiger Peckoltia allocation; the LDA labels preserve locality/population information from the Tapajós and Xingu records.',
+    'Use one species listing and retain specimen locality when known; do not imply the locality forms are identical in appearance.',
+  ],
   batch: 24,
   status: 'Research candidate — not verified for stocking advice'},
 {
@@ -2825,6 +2830,11 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   subcategory: 'Plecos & suckermouth catfish',
   waterTypes: ['Freshwater'],
   aliases: ["L211","L295"],
+  references: ['https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=302', 'https://www.l-welse.com/index.php?page=l3'],
+  researchNotes: [
+    'L211 and L295 are identified as the same Peckoltia allocation from Rondônia, also traded as Tiger Rondonia.',
+    'Keep L295 as a searchable alias on the canonical L211 profile.',
+  ],
   batch: 28,
   status: 'Research candidate — not verified for stocking advice'},
 {
@@ -2875,6 +2885,11 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   subcategory: 'Plecos & suckermouth catfish',
   waterTypes: ['Freshwater'],
   aliases: ["L218","L247"],
+  references: ['https://www.scotcat.com/loricariidae/peckoltia_kahxi.htm', 'https://www.l-welse.com/reviewpost/showproduct.php/product/262'],
+  researchNotes: [
+    'L218 and L247 are the same species, described in 2026 as Peckoltia kahxi from the Rio Trombetas basin.',
+    'Keep one common-name profile and retain both L-numbers as searchable aliases.',
+  ],
   batch: 28,
   status: 'Research candidate — not verified for stocking advice'},
 {
@@ -2905,6 +2920,11 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   subcategory: 'Plecos & suckermouth catfish',
   waterTypes: ['Freshwater'],
   aliases: ["L221","L223"],
+  references: ['https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=312', 'https://aquainfo.nl/en/l-numbers-and-lda-numbers-the-explanation/'],
+  researchNotes: [
+    'L221 and L223 are the same Rio Paru Guyanancistrus allocation; older records used Pseudancistrus for the genus.',
+    'Use the current Guyanancistrus label and keep both L-numbers searchable.',
+  ],
   batch: 28,
   status: 'Research candidate — not verified for stocking advice'},
 {
@@ -3007,6 +3027,11 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   subcategory: 'Plecos & suckermouth catfish',
   waterTypes: ['Freshwater'],
   aliases: ["L233", "LDA09"],
+  references: ['https://doi.org/10.23788/IEF-1176', 'https://www.scotcat.com/loricariidae/hypostomus_fuscomaculatus.htm', 'https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=324'],
+  researchNotes: [
+    'L233 and LDA09 identify Hypostomus fuscomaculatus, formally described in 2022 from the upper Rio Paraguay basin.',
+    'This species is explicitly not identical with L224. Keep L233 as its own catalogue entry and do not alias it to L224.',
+  ],
   batch: 29,
   status: 'Research candidate — not verified for stocking advice'},
 {
@@ -3494,7 +3519,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l290',
-  commonName: 'Mega Cupu Pleco',
+  commonName: 'Mega Cupu Pleco (L290 / L291)',
   scientificName: 'Aphanotorulus horridus',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
@@ -4343,6 +4368,11 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   subcategory: 'Plecos & suckermouth catfish',
   waterTypes: ['Freshwater'],
   aliases: ["L385","L492"],
+  references: ['https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=2472', 'https://www.scotcat.com/loricariidae/pseudolithoxus_kinja5.htm'],
+  researchNotes: [
+    'L492 is listed as Pseudolithoxus cf. kinja and is treated as synonymous with Pseudolithoxus kinja in the specialist L-number database.',
+    'Retain the Branquinho locality and provisional cf. identification for L492 as a locality/provenance note while using one Green Flyer Pleco profile.',
+  ],
   batch: 37,
   status: 'Research candidate — not verified for stocking advice'},
 {
