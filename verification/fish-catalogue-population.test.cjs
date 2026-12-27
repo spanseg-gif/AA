@@ -170,7 +170,7 @@ test('beginner tank distinguishes freshwater, brackish and marine and explains s
     'Waze',
     'OATA',
   ]) assert.ok(app.includes(phrase), 'Missing beginner water-type/brackish guidance: ' + phrase);
-  assert.match(app, /Brackish beginner guide[\s\S]*?target such as 1\.005 for every species/);
+  assert.match(app, /BRACKISH BEGINNER GUIDE[\s\S]*?target such as 1\.005 for every species/);
   assert.match(app, /For evaporation top-ups, add fresh conditioned water only/);
   assert.match(app, /Do not substitute table salt, freshwater aquarium salt, livebearer salt or pond salt/);
 });
