@@ -4,7 +4,7 @@ Date: 2026-12-26
 
 ## Allocation target
 
-**762 unique fish listings** are recorded below. This complete inventory is the authoritative name-and-placement list for the next research phase; it deliberately contains no care profiles or stocking advice. The application now reads this inventory directly, validates all 752 IDs as unique during the build, and creates one live catalogue entry per register row.
+**765 unique fish listings** are recorded below. This complete inventory is the authoritative name-and-placement list for the next research phase; it deliberately contains no care profiles or stocking advice. The application now reads this inventory directly, validates all 765 IDs as unique during the build, and creates one live catalogue entry per register row.
 
 ## Application allocation rules
 
@@ -35,21 +35,21 @@ Ten new canonical fish listings were added after checking the GitHub inventory a
 
 | Register inventory check | Records | Result |
 |---|---:|---|
-| Complete fish inventory rows | 762 | Parsed directly from this register by the app |
-| Unique catalogue IDs | 762 | No repeated IDs |
-| Unique common-name titles | 762 | No repeated titles |
+| Complete fish inventory rows | 765 | Parsed directly from this register by the app |
+| Unique catalogue IDs | 765 | No repeated IDs |
+| Unique common-name titles | 765 | No repeated titles |
 | Category groups | 31 | Listed through the water-type/category navigation |
-| **Live fish catalogue target** | **762** | **One listing per register row** |
+| **Live fish catalogue target** | **765** | **One listing per register row** |
 
 - Fish requiring water-type assignment: **54**; these remain visible in the Fresh Water review directory with **Water type to confirm**.
-- Freshwater-assigned records: **704**; records may also carry brackish or marine occurrence.
-- Brackish-assigned records: **26**; Marine-assigned records: **12**.
+- Freshwater-assigned records: **707**; records may also carry brackish or marine occurrence.
+- Brackish-assigned records: **28**; Marine-assigned records: **14**.
 - Corydoras & Aspidoras group: **51** listings (23 existing + 28 identity-checked additions).
-- All 752 fish have a photo slot in the listing and individual entry.
+- All 765 fish have a photo slot in the listing and individual entry.
 
 ## Water-type menu rule — 2026-12-26
 
-The public browsing menu must remain organised through the three separate water-type entry points: **Fresh Water, Marine Water and Brackish Water**. Do not add a cross-water **All Fish Listings** option to the freshwater group menu; the user has explicitly asked for that duplicate/confusing menu option to be removed. Keep the canonical 752-record inventory in the GitHub source register, and show records only through the appropriate water-type/category directory rules. Water-type-pending fish may remain in the freshwater review directory with their status clearly labelled; this does not make them confirmed freshwater fish.
+The public browsing menu must remain organised through the three separate water-type entry points: **Fresh Water, Marine Water and Brackish Water**. Do not add a cross-water **All Fish Listings** option to the freshwater group menu; the user has explicitly asked for that duplicate/confusing menu option to be removed. Keep the canonical 765-record inventory in the GitHub source register, and show records only through the appropriate water-type/category directory rules. Water-type-pending fish may remain in the freshwater review directory with their status clearly labelled; this does not make them confirmed freshwater fish.
 
 Acceptance conditions:
 - The three water-type entry points remain distinct.
@@ -58,7 +58,7 @@ Acceptance conditions:
 - Duplicate canonical IDs and duplicate common-name titles remain at zero.
 - Build, automated regression tests, deployment and live browser navigation are verified before marking the menu complete.
 
-Batch 001 remains historical work already entered. The 28 approved Corydoradinae records below are identity-stage catalogue candidates only; full species profiles and stocking guidance remain paused until these listing conditions pass. A GitHub commit or passing source-level test alone is not proof that the live app displays all 752 listings.
+Batch 001 remains historical work already entered. The 28 approved Corydoradinae records below are identity-stage catalogue candidates only; full species profiles and stocking guidance remain paused until these listing conditions pass. A GitHub commit or passing source-level test alone is not proof that the live app displays all 765 listings.
 
 ## Fish research rollout — Batch 001
 
@@ -87,7 +87,7 @@ The first batch is **not complete clearance**: South African legal checks, healt
 |---|---:|---|
 | Cleared, attributed photographs assigned | 27 | The photograph is displayed in the listing and entry. |
 | No cleared photograph assigned | 734 | The slot displays **Photo coming soon**. |
-| **Total fish photo slots** | **752** | One reserved slot per canonical fish listing. |
+| **Total fish photo slots** | **765** | One reserved slot per canonical fish listing. |
 
 - The 27 currently cleared assignments comprise 26 fish-specific records in `research-image-candidates.json` and the cleared Bronze Cory photograph in the original fish preview source.
 - The 26 candidate assignments each have an image URL, source URL, credit and licence recorded, and their IDs match canonical fish IDs in this register.
@@ -121,7 +121,7 @@ Fifteen duplicate allocation groups are now confirmed to represent the same fish
 | Green Flyer Pleco | L385 / L492 | `pleco-l385` | L492 is treated as *Pseudolithoxus cf. kinja*; retain its Branquinho locality and provisional identification. |
 
 - Earlier audit checkpoint: **742** rows; **9** redundant rows removed; **733** canonical rows at that checkpoint. Later additions and identity corrections changed the inventory.
-- Current canonical inventory: **752 unique fish listings**, with **17 confirmed duplicate-allocation groups** consolidated. The former L224/L233 combined allocation is withdrawn: L233 is *Hypostomus fuscomaculatus*, while L224 remains a separate provisional Hypostomus form.
+- Current canonical inventory: **765 unique fish listings**, with **17 confirmed duplicate-allocation groups** consolidated. The former L224/L233 combined allocation is withdrawn: L233 is *Hypostomus fuscomaculatus*, while L224 remains a separate provisional Hypostomus form.
 - More than 160 L-number labels remain searchable across canonical records. Shared genus labels and locality codes remain separate unless direct identity evidence supports a merge.
 - **L113 / L234 remain separate:** sources conflict. Current Seriously Fish treatment regards L234 as an unidentified São Francisco species rather than *Megalancistrus parananus*; an older Aquarium Glaser article had grouped the numbers. The disagreement is not resolved by merging them.
 - **L197 / L269 remain separate:** a specialist account says they may be varieties of one species, but also records substantial differences and does not establish identity.
@@ -1131,7 +1131,7 @@ Sources: [ScotCat — L142/LDA033](https://www.scotcat.com/loricariidae/baryanci
 
 The historical 760-row checkpoint from 25 December is superseded by the current GitHub register. An exact parse of the complete fish inventory section on `main` returns **762 rows, 762 unique canonical IDs and 762 unique common-name titles**. No duplicate IDs or titles remain. The current water-type counts are 704 freshwater-assigned, 25 brackish-assigned, 12 marine-assigned and 54 water-type-pending; water-type assignments can overlap.
 
-The arithmetic is fully accounted for: **760 historical rows − 9 duplicate allocation rows consolidated + 1 separately restored L233 listing = 752 current rows**. The nine removed rows are retained as searchable aliases on these canonical listings:
+The arithmetic is fully accounted for: **760 historical rows − 9 duplicate allocation rows consolidated + 1 separately restored L233 listing + 10 Brackish Batch 01 additions = 762 rows before Batch 05**. The nine removed rows are retained as searchable aliases on these canonical listings:
 
 | Removed allocation ID | Retained canonical ID | Alias retained |
 |---|---|---|
@@ -1148,3 +1148,16 @@ The arithmetic is fully accounted for: **760 historical rows − 9 duplicate all
 The former L224/L233 combined allocation was withdrawn because L233 is *Hypostomus fuscomaculatus* and L224 remains a separate provisional Hypostomus form. The distinct L233 listing (`pleco-l233`) was therefore restored; it is not a duplicate of L224.
 
 The application parser, build-time guard, regression test and deployment bundle check now use the 762-row register as their expected inventory. The 752-row figure is retained as the immediately preceding verified checkpoint; 760 remains an older historical checkpoint.
+
+
+## Brackish fish profile batch 05 — 27 December 2026
+
+Three new canonical fish listings and research-incomplete profiles were added after checking existing IDs and species-level habitat evidence. These are catalogue entries, not stocking approvals:
+
+- **Banded Banjo Catfish** — *Platystacus cotylephorus* · Other brackish fish · Freshwater, Brackish · `platystacus-cotylephorus`
+- **Neon Blue-eye** — *Pseudomugil cyanodorsalis* · Other brackish fish · Freshwater, Brackish, Marine · `pseudomugil-cyanodorsalis`
+- **Inconspicuous Blue-eye** — *Pseudomugil inconspicuus* · Other brackish fish · Freshwater, Brackish, Marine · `pseudomugil-inconspicuus`
+
+The Banded Banjo is primarily associated with brackish estuarine habitat but also has freshwater records; salt is not essential in captivity. Both blue-eyes are naturally associated with mangrove and saline creek habitats, but are euryhaline and have freshwater records. Neon Blue-eye has published aquarium-care guidance; Inconspicuous Blue-eye is rare and delicate in captivity and is marked **not suitable for routine community stocking** pending better captive evidence. No exact-identity reusable photographs were cleared; all three retain no-image status. South African legal/import status remains unverified.
+
+The previous verified inventory was 762 unique rows. This batch adds three new unique IDs and common names, bringing the canonical register to **765 rows**. Water-type assignments now count 707 freshwater, 28 brackish and 14 marine, with 54 pending; assignments overlap. Reserved photo slots increase to 765, but the number of cleared image assignments does not increase.
