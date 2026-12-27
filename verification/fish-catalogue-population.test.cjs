@@ -549,7 +549,7 @@ test('brackish profile batch 03 reviews six existing fish profiles without addin
   for (const label of ['Adult feeding frequency:','Juvenile feeding frequency:','Fry feeding frequency:','Suitable food types:','Feeding behaviour and method:','Portion sizes:','Feeding access in community aquariums:','Leftover food and removal:','Signs of underfeeding:','Signs of overfeeding:']) {
     assert.ok(brackishBatch03.includes(label), 'Missing batch 03 feeding field: ' + label);
   }
-  const namedSourceLines = brackishBatch03.split(/\\r?\\n/).filter(line => /Seriously Fish|FishBase|Australian Museum|SAIAB|Catalog of Fishes|ScotCat|Aquarium of the Pacific|ANGFA/.test(line));
+  const namedSourceLines = brackishBatch03.split(/\r?\n/).filter(line => /Seriously Fish|FishBase|Australian Museum|SAIAB|Catalog of Fishes|ScotCat|Aquarium of the Pacific|ANGFA/.test(line));
   assert.ok(namedSourceLines.every(line => line.includes('sources:') || line.includes('label:')), 'Source names must appear only in bottom References entries');
   assert.equal(entries.find(entry => entry.id === 'sturisoma-panamense').water, 'Freshwater');
 });
