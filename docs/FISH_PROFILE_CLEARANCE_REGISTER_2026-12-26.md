@@ -1026,3 +1026,15 @@ Sources: [ScotCat — L142/LDA033](https://www.scotcat.com/loricariidae/baryanci
 - Status: Implemented; regression/build/Pages/live-site verification pending.
 
 - L065 Blizzard Cactus Pleco and L067 Yellow-spotted Stream Pleco: **Completed & verified**. Workflow #52130453234 passed regression/catalogue tests, TypeScript check, production build, GitHub Pages publication, live-site/bundle/fish-inventory/deployed-commit checks and Chromium launch. Deployed commit: `39a79374bc6b3a54760fac4674872deef6098f38`.
+
+## Pleco research batch — L068–L087 — 27 December 2026
+
+- **Batch size:** ten existing research candidates; no catalogue rows or photo assignments were added.
+- Profiles applied in the fish research source: Cotton-spotted Pleco (L068), Orange-black Pleco (L069), Zombie Pleco (L070), Peppermint Bristlenose (L071/L181/L249), Yellow Prince Tiger Pleco (L072), Para Pleco (L075), Orange-seam Pleco (L076), Bruno Pleco (L077), Velhomonge Pleco (L078), and Iron-faced Pleco (L087).
+- Common names are the catalogue display names; scientific identities remain in the profile/details. L068 is updated to *Baryancistrus* sp.; L069 is provisionally *Peckoltia* sp. with the *Ancistomus* placement disagreement retained; L078 is updated to *Hypostomus velhomonge*.
+- L071/L181/L249 remain one canonical Peppermint Bristlenose profile with locality provenance preserved.
+- L076/L099 relationship is recorded as a likely colour-form relationship, but the existing separate L099 candidate is not removed or merged in this batch. L265 remains separate.
+- L077 remains separate from L137 because the Parnaíba-versus-Tapajós identity conflict is unresolved.
+- All ten profiles include the ten distinct Feeding fields. Sources are confined to each profile's bottom References list. Unsupported lifespan, chemistry, fry, breeding and South African legal details remain unresolved.
+- No photographs were assigned or changed. Image-verification inventory remains unchanged.
+- Status: **Implemented not yet verified** — regression/catalogue tests, type-check/build, Pages deployment and live verification pending.
