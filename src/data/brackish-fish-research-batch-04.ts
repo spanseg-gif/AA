@@ -72,9 +72,7 @@ export const BRACKISH_FISH_RESEARCH_BATCH_04: Record<string, Draft> = {
       { section: '6. Feeding and nutrition', notes: feeding },
       { section: '9. Breeding and reproduction', notes: ['No verified species-specific courtship, spawning, egg, larval or captive-breeding information was found. Keep these fields unresolved rather than borrowing from other flatfish.'] }
     ]
-  })
-
-
+  }),
   'allenbatrachus-grunniens': profile('allenbatrachus-grunniens', {
     reviewedOn: '2026-12-27',
     identification: 'Grunting Toadfish — Allenbatrachus grunniens (Linnaeus, 1758). Also called Grunting Frogfish. Older combinations include Cottus grunniens; retain taxonomic synonyms as search terms only.',
