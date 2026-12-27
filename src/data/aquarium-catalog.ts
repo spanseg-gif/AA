@@ -215,8 +215,8 @@ const fishRegisterEntries = fishRegisterMarkdown.split(/\r?\n/).flatMap(line => 
     id: match[5],
   }];
 });
-if (fishRegisterEntries.length !== 759 || new Set(fishRegisterEntries.map(entry => entry.id)).size !== fishRegisterEntries.length) {
-  throw new Error('Fish register inventory failed validation: expected 759 unique canonical fish listings.');
+if (fishRegisterEntries.length !== 758 || new Set(fishRegisterEntries.map(entry => entry.id)).size !== fishRegisterEntries.length) {
+  throw new Error('Fish register inventory failed validation: expected 758 unique canonical fish listings.');
 }
 
 // The GitHub fish register is the authoritative publication inventory.
@@ -228,6 +228,10 @@ const existingFishRecordById = new Map(
     .map(record => [record.id, record] as const),
 );
 const registeredFishAliasOverrides: Record<string, string[]> = {
+  'pleco-l127': ["Lujan's Peckoltia", 'L127', 'L207'],
+  'pleco-l136': ['Demini Angelicus Pleco', 'L136', 'L136a', 'L136b', 'L136c', 'LDA05', 'LDA06'],
+  'pleco-l240': ['Orinoco Vampire Pleco', 'L240', 'L241'],
+  'pleco-l265': ['Orange-fringed Tapajós Peckoltia', 'L265', 'LDA84'],
   'hypancistrus-zebra': ['Zebra Pleco', 'Imperial Pleco', 'L046', 'L098'],
   'pleco-l002': ['Tiger Pleco', 'Tiger Peckoltia', 'Tiger Panaque', 'L002', 'L074'],
   'hypancistrus-seideli-l333': ['King Tiger Pleco', 'L66', 'L066', 'L236', 'L287', 'L333', 'L399', 'L400'],
