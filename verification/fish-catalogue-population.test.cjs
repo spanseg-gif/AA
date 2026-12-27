@@ -19,11 +19,11 @@ const entries = [...register.matchAll(entryPattern)].map(match => ({
   id: match[5],
 }));
 
-test('fish register contains 763 unique canonical listings', () => {
-  assert.equal(entries.length, 763);
-  assert.equal(new Set(entries.map(entry => entry.id)).size, 763);
-  assert.equal(new Set(entries.map(entry => entry.name)).size, 763);
-  assert.ok(catalogue.includes('fishRegisterEntries.length !== 763') && catalogue.includes('expected 763 unique canonical fish listings'), 'Runtime inventory validation must use the same canonical count as the register');
+test('fish register contains 760 unique canonical listings', () => {
+  assert.equal(entries.length, 760);
+  assert.equal(new Set(entries.map(entry => entry.id)).size, 760);
+  assert.equal(new Set(entries.map(entry => entry.name)).size, 760);
+  assert.ok(catalogue.includes('fishRegisterEntries.length !== 760') && catalogue.includes('expected 760 unique canonical fish listings'), 'Runtime inventory validation must use the same canonical count as the register');
 });
 
 test('water-type assignments and pending identities remain explicit', () => {
@@ -62,7 +62,7 @@ test('every canonical fish is constructed from the register and receives a photo
   assert.match(app, /<FishPhotoSlot record=\{record\} \/>/);
 });
 
-test('all 763 fish receive the standard 12-category research profile without repeating the field checklist', () => {
+test('all 760 fish receive the standard 12-category research profile without repeating the field checklist', () => {
   const profiles = fs.readFileSync(path.join(root, 'src/data/fish-research-profiles.ts'), 'utf8');
   assert.match(catalogue, /FISH_RESEARCH_PROFILES\[entry\.id\] \|\| \(placement\.subcategory === 'Corydoras & Aspidoras'[\s\S]*?createPendingFishResearchProfile\(entry\.id\)\)/);
   assert.match(catalogue, /researchChecklist: FISH_RESEARCH_CHECKLIST\.map/);
