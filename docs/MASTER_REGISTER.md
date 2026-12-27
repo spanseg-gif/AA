@@ -1209,3 +1209,12 @@ The required fish information is the user's exact four-section checklist recorde
 - **Deployment:** GitHub Pages publish succeeded. Live site/bundle/fish inventory/deployed commit checks passed; published app launched successfully in Chromium.
 - **Workflow:** GitHub Actions run #1478 completed successfully for the final profile commit. Status: **Completed & verified**.
 - **Images:** no image assignment or replacement was performed; image verification inventory is unchanged.
+
+
+### Pleco canonical-entry rule and Galaxy Pleco consolidation — 27 December 2026
+
+- Permanent catalogue rule: one public canonical entry per actual pleco species or established fish form. Alternative L-numbers, LDA codes and trade labels are searchable aliases on that one entry when identity equivalence is supported. Never create a second public fish listing merely because a specimen has another L-number.
+- Keep genuinely distinct species, geographic forms or unresolved identities separate until evidence supports a merge. Shared genus names, similar appearance or overlapping trade names alone are not enough to merge.
+- Galaxy Pleco: removed the duplicate pleco-l029 public listing and consolidated L007 and L029 under canonical pleco-l007, titled Galaxy Pleco (L007 / L029). Searches for either code resolve to the same record. The profile records the historical L007 cf. designation and the evidence uncertainty rather than concealing it.
+- Canonical fish inventory reduced from 760 to 759; no fish has been lost—the second Galaxy Pleco listing was an alternate identifier for the same fish under the chosen AA treatment.
+- Existing confirmed multi-code pleco entries remain single records. Ambiguous code relationships are not auto-merged; they are flagged for research before any consolidation.

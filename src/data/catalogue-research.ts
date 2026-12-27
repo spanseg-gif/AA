@@ -1102,7 +1102,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
   waterTypes: ['Freshwater'],
-  aliases: ["L007","Vampire Pleco","Tusken Pleco"],
+  aliases: ["L007","L029","Vampire Pleco","Tusken Pleco"],
   batch: 18,
   status: 'Research candidate — not verified for stocking advice'},
 {
@@ -1273,16 +1273,6 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   subcategory: 'Plecos & suckermouth catfish',
   waterTypes: ['Freshwater'],
   aliases: ["L027","L027a","L027b","LDA63","LDA77","LDA107","Xingu Royal Pleco","Tapajos Royal Pleco","Tocantins Royal Pleco","Teles Pires Royal Pleco"],
-  batch: 19,
-  status: 'Research candidate — not verified for stocking advice'},
-{
-  id: 'pleco-l029',
-  commonName: 'Galaxy Pleco (L029)',
-  scientificName: 'Leporacanthicus galaxias',
-  category: 'Fish',
-  subcategory: 'Plecos & suckermouth catfish',
-  waterTypes: ['Freshwater'],
-  aliases: ["L029","L007","Tusken Pleco","Vampire Pleco"],
   batch: 19,
   status: 'Research candidate — not verified for stocking advice'},
 {

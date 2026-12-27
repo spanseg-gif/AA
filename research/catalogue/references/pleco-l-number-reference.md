@@ -95,7 +95,7 @@ The following identities are now connected to existing app records or searchable
 
 - L002 remains undescribed at species level. Older sources use *Panaque* sp.; current specialist catfish references consistently place the Tiger Pleco in *Panaqolus* sp. L002. Do not use the misapplied names *Panaqolus vermiculata* or *Peckoltia vermiculata* for this fish.
 - L004/L005 are treated as one profile based on the juvenile/adult-form interpretation; they are not two separate species listings.
-- L007 and L029 both currently occur in the app inventory. AquaInfo links them, but the app's L007 record is marked *Leporacanthicus cf. galaxias* while L029 is *Leporacanthicus galaxias*. Keep this as an explicit duplicate-identity review item rather than silently deleting a listing or overwriting the uncertainty marker.
+- L007 and L029 are consolidated into one public Galaxy Pleco record by AA's catalogue policy and the user's explicit preference. Both L-numbers are searchable aliases of pleco-l007. The profile retains the historical cf. versus unqualified L. galaxias source difference and locality notes; the separate L029 display listing is removed.
 - L093's generic placement differs between the app's current record and older L-number references. The shared species epithet is not, by itself, sufficient to rewrite the accepted scientific name.
 - L022, L176, L300, L281, L194, L195, L123, L184 and LDA19 are aliases only in this pass; no new fish listing is created for an identifier already linked to an existing species.
 - The supplied AquariumDomain page covers Part 1 (L001–L100), so absence from that page is not evidence that a later L-number is invalid.
@@ -205,3 +205,12 @@ The existing Tiger Pleco record now has a 12-section research draft. L002 and L0
 
 - Species-specific captive lifespan, measured portions, exact juvenile/fry feeding schedules and South African legal status remain unverified unless otherwise noted.
 - Profile content distinguishes measured standard length from total length and does not invent male/female body-size differences.
+
+
+## Permanent pleco duplicate-prevention rule — 27 December 2026
+
+- Publish one canonical entry for one actual pleco species or established fish form, regardless of how many L-numbers are used for it.
+- Add all verified equivalent L-numbers as aliases on the canonical record. Search by any listed L-number must return the same canonical profile, not a separate duplicate result.
+- Keep distinct species and demonstrably distinct locality forms separate. Do not merge on genus alone, a similar common name, or a shared uncertain sp. label.
+- When sources disagree, preserve the disagreement and provenance in the profile/reference notes while avoiding duplicate public entries where the user has chosen a single fish identity.
+- L007 and L029 now resolve to one Galaxy Pleco entry (pleco-l007); both codes remain searchable.
