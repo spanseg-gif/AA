@@ -706,3 +706,13 @@ Added a dedicated **Outstanding Work** navigation entry and Project Progress pag
 - [x] Checklist prompts are shown as research requirements, not passed off as researched species-specific answers; existing profile evidence remains displayed where present and missing data stays visibly unverified.
 - [ ] This display change does not mean every fish has completed species-specific research. Research population and verification remain outstanding per record.
 - [ ] Build, deployment, live URL and rendered profiles still require verification.
+
+
+## 27 December 2026 — Beginner water-type distinctions and brackish setup
+
+- **Implemented in source:** My Aquarium → Beginner Tank now explains the differences between freshwater, brackish and marine environments.
+- **Implemented in source:** Added a species-led brackish setup guide covering target salinity research, suitable equipment, marine/reef salt mix, separate water mixing, salinity measurement, fishless cycling, evaporation top-ups, matched water changes, gradual acclimation and tankmate/plant suitability.
+- **Local South African source review:** Wazeer's brackish category lists Arrowhead Puffer and Dwarf Pea Puffer but explicitly identifies both as 100% freshwater. The guide now warns users not to treat a retailer category as proof of water requirements.
+- **Evidence quality:** Tropical Aquariums SA's forum article is dated 2010 and is linked as historical community guidance, not treated as the final authority for current species targets. OATA's current care sheet and Aquarium Co-Op's setup article inform the species-specific and practical setup points.
+- **Sources:** Wazeer's Aquariums (https://www.wazeersaquariums.co.za/tropical/brackish-water-fish); Tropical Aquariums SA (https://www.tropicalaquarium.co.za/threads/brackish-water-an-introduction-and-guide.5546/); Aquarium Co-Op (https://www.aquariumcoop.com/blogs/aquarium/brackish-aquarium); OATA (https://ornamentalfish.org/what-we-do/advice-information/care-sheets/brackish-fish/how-to-look-after-monos-scats-archerfish/).
+- **Verification status:** Source changes and regression coverage are committed; deployment, live rendering and mobile/desktop visual checks remain pending until the latest GitHub Actions workflow passes.
