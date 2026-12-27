@@ -12,6 +12,7 @@ const data = fs.readFileSync(path.join(root, 'src/data/fish-research-profiles.ts
 const brackishBatch02 = fs.readFileSync(path.join(root, 'src/data/brackish-fish-research-batch-02.ts'), 'utf8');
 const brackishBatch03 = fs.readFileSync(path.join(root, 'src/data/brackish-fish-research-batch-03.ts'), 'utf8');
 const brackishBatch05 = fs.readFileSync(path.join(root, 'src/data/brackish-fish-research-batch-05.ts'), 'utf8');
+const brackishBatch06 = fs.readFileSync(path.join(root, 'src/data/brackish-fish-research-batch-06.ts'), 'utf8');
 const css = fs.readFileSync(path.join(root, 'src/styles.css'), 'utf8');
 
 const entryPattern = /^- \*\*(.+?)\*\* — \*(.+?)\* · (.+?) · (Freshwater(?:, Brackish)?(?:, Marine)?|Brackish(?:, Marine)?|Marine|Water type to confirm) · `([^`]+)`$/gm;
@@ -23,11 +24,11 @@ const entries = [...register.matchAll(entryPattern)].map(match => ({
   id: match[5],
 }));
 
-test('fish register contains 765 unique canonical listings', () => {
-  assert.equal(entries.length, 765);
-  assert.equal(new Set(entries.map(entry => entry.id)).size, 765);
-  assert.equal(new Set(entries.map(entry => entry.name)).size, 765);
-  assert.ok(catalogue.includes('fishRegisterEntries.length !== 765') && catalogue.includes('expected 765 unique canonical fish listings'), 'Runtime inventory validation must use the same canonical count as the register');
+test('fish register contains 767 unique canonical listings', () => {
+  assert.equal(entries.length, 767);
+  assert.equal(new Set(entries.map(entry => entry.id)).size, 767);
+  assert.equal(new Set(entries.map(entry => entry.name)).size, 767);
+  assert.ok(catalogue.includes('fishRegisterEntries.length !== 767') && catalogue.includes('expected 767 unique canonical fish listings'), 'Runtime inventory validation must use the same canonical count as the register');
 });
 
 
@@ -49,9 +50,9 @@ test('760-row historical inventory reconciles to 762 after nine duplicate alloca
 
 test('water-type assignments and pending identities remain explicit', () => {
   assert.equal(entries.filter(entry => entry.water === 'Water type to confirm').length, 54);
-  assert.equal(entries.filter(entry => entry.water.split(', ').includes('Freshwater')).length, 707);
-  assert.equal(entries.filter(entry => entry.water.split(', ').includes('Brackish')).length, 28);
-  assert.equal(entries.filter(entry => entry.water.split(', ').includes('Marine')).length, 14);
+  assert.equal(entries.filter(entry => entry.water.split(', ').includes('Freshwater')).length, 709);
+  assert.equal(entries.filter(entry => entry.water.split(', ').includes('Brackish')).length, 30);
+  assert.equal(entries.filter(entry => entry.water.split(', ').includes('Marine')).length, 15);
   assert.match(catalogue, /waterTypeAssignmentPending: entry\.waterTypes\.length === 0/);
   assert.match(app, /record\.mainCategory === 'Fish' && record\.waterTypeAssignmentPending === true && waterType === 'Freshwater'/);
 });
@@ -132,7 +133,7 @@ test('every canonical fish is constructed from the register and receives a photo
   assert.match(app, /<FishPhotoSlot record=\{record\} \/>/);
 });
 
-test('all 765 fish receive the standard 12-category research profile without repeating the field checklist', () => {
+test('all 767 fish receive the standard 12-category research profile without repeating the field checklist', () => {
   const profiles = fs.readFileSync(path.join(root, 'src/data/fish-research-profiles.ts'), 'utf8');
   assert.match(catalogue, /FISH_RESEARCH_PROFILES\[entry\.id\] \|\| \(placement\.subcategory === 'Corydoras & Aspidoras'[\s\S]*?createPendingFishResearchProfile\(entry\.id\)\)/);
   assert.match(catalogue, /researchChecklist: FISH_RESEARCH_CHECKLIST\.map/);
@@ -585,5 +586,26 @@ test('Brackish batch 05 adds three unique canonical entries with connected resea
   }
   assert.ok(brackishBatch05.includes("verdict: 'No'"), 'Inconspicuous Blue-eye must remain excluded from routine community stocking');
   const namedSourceLines = brackishBatch05.split(/\r?\n/).filter(line => /Seriously Fish|FishBase|FAO|ANGFA|AquaInfo|Shedd Aquarium|Aquarium Glaser/.test(line));
+  assert.ok(namedSourceLines.every(line => line.includes('sources:') || line.includes('label:')), 'Source names must appear only in bottom References entries');
+});
+
+
+test('Brackish batch 06 adds two unique canonical entries with connected research profiles and ten feeding fields', () => {
+  const expected = [
+    ['ariopsis-seemanni', 'Colombian Shark Catfish', 'Freshwater, Brackish, Marine'],
+    ['polynemus-multifilis', 'Elegant Paradise Fish', 'Freshwater, Brackish'],
+  ];
+  for (const [id, name, water] of expected) {
+    assert.equal(entries.filter(entry => entry.id === id).length, 1, 'Expected one canonical register row for ' + id);
+    assert.ok(entries.some(entry => entry.id === id && entry.name === name && entry.water === water), 'Incorrect name or water assignment for ' + id);
+    assert.ok(researchCatalogue.includes("id: '" + id + "'"), 'Missing research candidate record for ' + id);
+    assert.ok(brackishBatch06.includes("'" + id + "': profile('" + id + "'"), 'Missing profile draft for ' + id);
+  }
+  assert.ok(data.includes("Object.entries(BRACKISH_FISH_RESEARCH_BATCH_06)"), 'Batch 06 profiles are not connected to the shared profile map');
+  for (const label of ['Adult feeding frequency:','Juvenile feeding frequency:','Fry feeding frequency:','Suitable food types:','Feeding behaviour and method:','Portion sizes:','Feeding access in community aquariums:','Leftover food and removal:','Signs of underfeeding:','Signs of overfeeding:']) {
+    assert.ok(brackishBatch06.includes(label), 'Missing batch 06 feeding field: ' + label);
+  }
+  assert.ok(brackishBatch06.includes("verdict: 'No'"), 'Large specialist species must not be presented as routine community-stock choices');
+  const namedSourceLines = brackishBatch06.split(/\\r?\\n/).filter(line => /Seriously Fish|FishBase|ScotCat/.test(line));
   assert.ok(namedSourceLines.every(line => line.includes('sources:') || line.includes('label:')), 'Source names must appear only in bottom References entries');
 });
