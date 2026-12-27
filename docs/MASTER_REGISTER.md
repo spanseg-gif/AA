@@ -1303,7 +1303,7 @@ The required fish information is the user's exact four-section checklist recorde
 - Previous pleco batch L009–L025: deployed and verified on commit `f249f87d58c68f25fe91aaf147d0c025c21dfea6`, workflow 52121046564. Build, regression/catalogue tests, Pages publication, live deployed-commit/inventory check and Chromium rendering all passed.
 - Next research batch added to GitHub `main` on commit `7a90f30552af7a16df51e48fe812cc4ef385c797`: L026, L032, L039, L041, L043, L045 and L050. These enrich seven existing listings; they do not increase the canonical fish inventory.
 - Common names remain the public-facing names; scientific names stay within the profile details. L043/L045 remain undescribed trade forms; L050 remains provisional; conflicting size/temperature evidence is explicitly recorded.
-- Status: Completed & verified. Deployment workflow #52126717024 passed build/tests, Pages publication, live bundle/inventory/deployed-commit checks and Chromium launch. Await the workflow and verify the published app before marking complete.
+- Status: Implemented not yet build/deploy/live verified. Await the workflow and verify the published app before marking complete.
 
 - Verification completed: workflow 52121535377 succeeded. Regression/catalogue tests, TypeScript type-check, production build, Pages publication, live bundle/inventory/deployed-commit verification and Chromium rendering all passed for commit `fc1816315f58690ea91f589c55fa598a159a095b`.
 - Status: Completed & verified. Live app: https://spanseg-gif.github.io/AA/ .
@@ -1323,7 +1323,7 @@ The required fish information is the user's exact four-section checklist recorde
 - L053 retained separately from L040 because the suggested equivalence is uncertain; genus usage varies between *Harttia* and *Cteniloricaria*. L054/L055/L057 remain genus-level IDs.
 - Corrected the L056 catalogue entry from the misleading “Rubber Pleco” / *Pseudancistrus* sp. to **Araguari Guyanancistrus** / *Guyanancistrus* sp. The often-repeated L056 = *Parancistrus aurantiacus* trade identification is false; L056 is the undescribed Rio Araguari Guyanancistrus.
 - All five drafts include ten distinct feeding fields; unknown diet, chemistry, breeding and legal details remain explicitly unresolved where species-specific evidence is missing.
-- Profile commit: `3b3615124aac40537b25a9b17ba5d837cda35e9a`; catalogue correction commit: `1ecd06503882b4f6dfb17317dfd0ab427fa2b1ce`. Status: Implemented not yet build/deploy/live verified.
+- Profile commit: `3b3615124aac40537b25a9b17ba5d837cda35e9a`; catalogue correction commit: `1ecd06503882b4f6dfb17317dfd0ab427fa2b1ce`. Status: Completed & verified. Deployment workflow #52126717024 passed build/tests, Pages publication, live bundle/inventory/deployed-commit checks and Chromium launch.
 
 
 ## Pleco research checkpoint — L059–L061 — 27 December 2026
