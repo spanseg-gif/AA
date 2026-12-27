@@ -59,7 +59,7 @@ These three species were already present in the GitHub fish publication register
 ### References
 
 - AquariumDomain — Understanding Pleco L-numbers and Complete L-number: Reference List (Part 1, L001–L100): https://www.aquariumdomain.com/blogs/UnderstandingPlecoLNumbersReferenceListPart1.shtml
-- Glass & Gill — What Are L-Numbers? How Pleco Identification Really Works: https://www.glassandgill.co.za/blogs/plecos/what-are-l-numbers; Snowball Plecos: Why the L-Number Matters More Than the Name: https://www.glassandgill.co.za/blogs/plecos/snowball-pleco-l-number-identification
+- Glass & Gill — What Are L-Numbers? How Pleco Identification Really Works: https://www.glassandgill.co.za/blogs/plecos/what-are-l-numbers; Snowball Plecos: Why the L-Number Matters More Than the Name: https://www.glassandgill.co.za/blogs/plecos/snowball-pleco-l-number-identification; Gold Spot Pleco care and keeping: https://www.glassandgill.co.za/products/gold-spot-pleco
 - Aquarist Atlas — Plecos: https://www.aquaristatlas.com/plecos/
 - AquaInfo — L-Numbers and LDA-numbers? The explanation!: https://aquainfo.nl/en/l-numbers-and-lda-numbers-the-explanation/
 - Neotropical Ichthyology — Two new species of *Hypancistrus* from the rio Xingu (2025): https://www.ni.bio.br/content/v23n1/1982-0224-2024-0080/1982-0224-ni-23-01-e240080.pdf
@@ -106,3 +106,24 @@ The following identities are now connected to existing app records or searchable
 - Glass & Gill — What Are L-Numbers? How Pleco Identification Really Works: https://www.glassandgill.co.za/blogs/plecos/what-are-l-numbers
 - Aquarist Atlas — Plecos: https://www.aquaristatlas.com/plecos/
 - AquaInfo — L-Numbers and LDA-numbers? The explanation!: https://aquainfo.nl/en/l-numbers-and-lda-numbers-the-explanation/
+
+## L001 care-research application — 27 December 2026
+
+The existing Gold Spot Pleco (L001) profile now has a 12-section research draft applied. The record remains research-incomplete while the unresolved fields below are checked.
+
+- **Adult size:** Sources vary from approximately 30–35 cm to 40 cm and up to 50 cm total length. A documented standard-length measurement must not be mistaken for total length. The app plans conservatively around 40–50 cm TL.
+- **Aquarium footprint:** Published minimums vary substantially. The profile treats 250 L / 150 cm as a lower-end reference and recommends planning for an adult tank at least 180 cm long with a broad footprint and roughly 450–570 L or more. Volume alone is not a guarantee of suitability.
+- **Water:** The practical overlap is about 25–29°C and pH 6.5–7.2. GH values differ by source; KH and TDS remain unverified.
+- **Diet:** Omnivorous grazer/forager; algae and biofilm are not a complete diet. The profile includes vegetable matter, complete sinking foods and occasional animal-protein foods, plus feeding-access and leftover-removal guidance.
+- **Behaviour:** Generally peaceful with suitable community fish, but mature individuals may become territorial with their own kind and similarly sized loricariids.
+- **Breeding:** Natural nesting is associated with burrows in muddy riverbanks; home-aquarium breeding is considered very difficult. Egg counts, incubation and fry care remain unresolved.
+- **Sexing:** Males are reported to have larger fins, especially the dorsal fin. No reliable sex-specific body-size difference has been established, so the profile uses one shared adult-size estimate.
+- **Conservation/legal:** Least Concern is reported in the 2022 assessment cited by specialist catfish references. Current South African import and possession status remains unverified.
+
+### L001 source list
+
+- ScotCat — *Pterygoplichthys joselimaianus*: https://www.scotcat.com/loricariidae/pterygoplichthys_joselimaianus.htm
+- Fishkeeping — Gold Spot Pleco L001/L022 care sheet: https://www.fishkeeping.co.uk/modules/caresheets/caresheet.php?caresheetID=94
+- Glass & Gill — Gold Spot Pleco care and keeping: https://www.glassandgill.co.za/products/gold-spot-pleco
+- Fishkeeper — Marbled Sailfin Plec L001/L022: https://www.fishkeeper.co.uk/fish/freshwater/catfish/marbled-sailfin-plec-l001-l022
+- Welsfans — Pterygoplichthys joselimaianus L001: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=86
