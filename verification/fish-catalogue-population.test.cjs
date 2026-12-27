@@ -411,6 +411,8 @@ test('Pleco duplicate identity audit: confirmed aliases resolve to one canonical
     assert.ok(catalogue.includes(`'${id}':`) && catalogue.includes(`'${alias}'`), `Missing canonical alias ${alias} for ${id}`);
   }
   assert.ok(catalogue.includes("'pleco-l224': ['Cuiabá Hypostomus', 'L224']"), 'L224 must not absorb L233/LDA09');
+  const aliasKeys = [...catalogue.matchAll(/^\\s*'([^']+)': \\[/gm)].map(match => match[1]);
+  assert.equal(new Set(aliasKeys).size, aliasKeys.length, 'Alias overrides must have one canonical entry per catalogue ID');
   assert.ok(catalogue.includes("'pleco-l233': ['Large-spotted Hypostomus', 'L233', 'LDA09']"));
   assert.ok(catalogue.includes("'pleco-l206': ['Ucayali Tiger Panaque', 'L206', 'LDA26']"));
   assert.ok(entries.some(entry => entry.id === 'pleco-l071' && entry.name === 'Peppermint Bristlenose (L071 / L181 / L249)'));
