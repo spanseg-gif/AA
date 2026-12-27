@@ -14,7 +14,7 @@ export type CatalogueResearchCandidate = {
   summary?: string;
   caution?: string;
   sourceUrl?: string;
-  batch?: 1 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54;
+  batch?: 1 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55;
   aliases?: string[];
   references?: string[];
   researchNotes?: string[];
@@ -6890,7 +6890,38 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
     imageReviewedAt: '2026-12-25',
     imageNotes: 'User-confirmed Gardenia Blue Shrimp photograph; resized for web display. Scientific identity remains unresolved.',
     status: 'Research candidate — not verified for stocking advice'
-  }
+  },
+{
+  id: 'brachirus-panoides',
+  commonName: 'Indian Tongue Sole',
+  scientificName: 'Brachirus panoides',
+  category: 'Fish',
+  subcategory: 'Other brackish fish',
+  waterTypes: ['Freshwater', 'Brackish'],
+  aliases: ['Freshwater Sole', 'False Freshwater Sole', 'False Pan Sole', 'Pan Sole', 'Tonguefish', 'Euryglossa panoides', 'Synaptura panoides'],
+  summary: 'A euryhaline bottom-dwelling sole recorded from estuaries and lower rivers in Southeast Asia. It reaches about 20 cm total length and feeds on benthic invertebrates.',
+  caution: 'Research-incomplete. Match salinity to specimen origin and acclimation history; no universal aquarium SG, temperature or hardness target is established. Slow feeding, soft sand and a broad footprint are important.',
+  references: [
+    'https://www.fishbase.se/summary/Brachirus_panoides.html',
+    'https://www.aquaristatlas.com/oddballs/brachirus-panoides/',
+    'https://www.aquariumglaser.de/en/26-flatfishes/euryglossa_panoides_en/',
+    'https://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatget.asp?spid=57489',
+    'https://www.wazeersaquariums.co.za/tropical/brackish-water-fish/monos-archers-assorted/sole-fish'
+  ],
+  researchNotes: [
+    'Accepted identity is Brachirus panoides (Bleeker, 1851). Older combinations Euryglossa panoides and Synaptura panoides are synonyms/search aliases, not separate species.',
+    'FishBase records freshwater and brackish habitat and describes the species as euryhaline, occurring on the bottom in estuaries and lower river courses from Thailand to Indonesia.',
+    'Maximum recorded size is approximately 20 cm total length. Natural diet includes benthic invertebrates.',
+    'Aquarium specialist guidance recommends a broad, fine-sand bottom and a slight salt addition for long-term keeping; juveniles have also been collected in pure freshwater. No exact universal salinity target is verified.',
+    'Slow-feeding bottom fish. Target-feed suitable sinking meaty foods, particularly in the evening, and prevent faster tankmates from excluding it.',
+    'Captive breeding, lifespan and species-specific temperature, pH and hardness remain unresolved. South African legal status remains unverified.'
+  ],
+  reviewedOn: '2026-12-27',
+  batch: 55,
+  imageStatus: 'no_match_found',
+  imageNotes: 'No exact-identity image with a verified reusable licence has been assigned. Aquarium Glaser/Aquarist Atlas images are copyrighted and used with permission on the Atlas; do not copy them into AA without separate permission.',
+  status: 'Research candidate — not verified for stocking advice'
+}
 ];
 
 // Supplier lookup Batch 14 (20 reviewed labels): 17 unflagged candidates added as batch 52; 3 flagged labels intentionally excluded.
