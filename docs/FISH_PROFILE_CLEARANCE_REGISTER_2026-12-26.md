@@ -4,7 +4,7 @@ Date: 2026-12-26
 
 ## Allocation target
 
-**780 unique fish listings** are recorded below. This complete inventory is the authoritative name-and-placement list for the next research phase; it deliberately contains no care profiles or stocking advice. The application now reads this inventory directly, validates all 780 IDs as unique during the build, and creates one live catalogue entry per register row.
+**782 unique fish listings** are recorded below. This complete inventory is the authoritative name-and-placement list for the next research phase; it deliberately contains no care profiles or stocking advice. The application now reads this inventory directly, validates all 780 IDs as unique during the build, and creates one live catalogue entry per register row.
 
 ## Application allocation rules
 
@@ -14,6 +14,8 @@ Date: 2026-12-26
 - Every fish listing and its blank entry view have a reserved photograph area. Existing cleared, fully attributed photographs may display; otherwise the visible wording is **Photo coming soon**.
 - Fish detail pages now display structured research where a profile has been added. Unverified fields and open research tasks are shown explicitly; draft profiles do not automatically authorise compatibility or stocking advice.
 - The active application fish collection is built from GitHub-native sources only. No Base44 import is included in the active catalogue.
+
+**Current post-audit register count: 782 rows, 782 unique IDs and 782 unique common-name titles.** The older aggregate water-type and allocation snapshots further below are historical and remain subject to the separate full reconciliation.
 
 ## Reconciliation
 
