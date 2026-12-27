@@ -81,7 +81,7 @@ test('L001 and L002 pleco research drafts apply the full 12-section checklist an
     'Signs of underfeeding:',
     'Signs of overfeeding:',
   ]) assert.ok(profiles.includes(label), 'Missing required feeding field: ' + label);
-  assert.match(profiles, /section: '12\\. Overall care assessment'/);
+  assert.match(profiles, /section: '12\. Overall care assessment'/);
 });
 
 test('every canonical fish is constructed from the register and receives a photo slot', () => {
