@@ -44,7 +44,7 @@ test('confirmed duplicate allocations remain searchable aliases on canonical rec
     "'pleco-l290': ['Mega Cupu Pleco (L291)', 'L291']",
     "'pleco-l037': ['Hypostomus Honeycomb Pleco (L161)', 'L161', 'L037', 'L37']",
     "'pleco-l187b': ['Formosa Rubbernose Pleco (L444)', 'L444', 'L187B']",
-    "'pleco-l455': ['Sacramento Rubbernose Pleco (L456)', 'Sacramento Rubbernose Pleco (L457)', 'L456', 'L457', 'L455', 'Chaetostoma sp. Tiger', 'Chaetostoma sp. Pisqui', 'Chaetostoma sp. Tingo Red']",,
+    "'pleco-l455': ['Sacramento Rubbernose Pleco (L456)', 'Sacramento Rubbernose Pleco (L457)', 'L456', 'L457', 'L455', 'Chaetostoma sp. Tiger', 'Chaetostoma sp. Pisqui', 'Chaetostoma sp. Tingo Red']",
     "'pleco-l004': ['Angelicus Pleco', 'Portel Angelicus Pleco', 'L004', 'L005']",
     "'pleco-l018': ['Gold Nugget Pleco', 'L018', 'L085', 'L177', 'LDA060']",
     "'pleco-l031': ['Peppermint Pleco', 'L031', 'L176', 'L300', 'LDA04', 'LDA48']",
