@@ -977,3 +977,15 @@ Sources: [ScotCat — L142/LDA033](https://www.scotcat.com/loricariidae/baryanci
 - Sources consolidated at the bottom of each profile: Seriously Fish (2026 revision), Catfish Codex L052/L168 pages, and AquaInfo's L-number explanation.
 - Commit: `bd84b4fcc4f2d1d2be24f50f2b18d456a2747c74`.
 - Status: Implemented not yet build/deploy/live verified. Await workflow and verify the published app before marking complete.
+
+
+### Rio Araguari pleco research batch — L053–L057 — 27 December 2026
+
+- Five existing listings enriched with researched draft profiles: Araguari Whiptail (L053), Rio Araguari Hypostomus (L054), Araguari Peckoltia (L055), Araguari Guyanancistrus (L056) and Araguari Baryancistrus (L057). No new fish rows or images added; inventory remains 752 pending a fresh full count audit.
+- L053 genus assignment remains unsettled (*Harttia* vs *Cteniloricaria*); L040 equivalence is not established, so no merge was made.
+- L054 remains *Hypostomus* sp.; L055 remains *Peckoltia* sp.; L057 remains *Baryancistrus* sp. Rio Araguari provenance retained.
+- **L056 correction applied to the catalogue candidate:** *Guyanancistrus* sp. from Rio Araguari. The misleading primary name “Rubber Pleco” was replaced with “Araguari Guyanancistrus”; the false *Parancistrus aurantiacus* trade association is explicitly documented in the profile, not retained as an alias.
+- Published husbandry figures are qualified: L053 30–35 cm, 150 cm tank, 25–28°C and strong flow/high oxygen; L054 >30 cm, 150 cm tank, 25–29°C; L055 about 15 cm, 100 cm tank, 25–29°C, pH 5.5–7.5; L056 about 15 cm, 100 cm tank, 25–29°C, pH 6.0–7.5; L057 >20 cm and 120 cm tank, 26–30°C, with another source reporting >30 cm. Unsupported chemistry, diet and breeding details remain unresolved.
+- All five drafts include the ten separate feeding fields and consolidate sources at the bottom of each profile.
+- Profile commit: `3b3615124aac40537b25a9b17ba5d837cda35e9a`; L056 catalogue identity/name correction commit: `1ecd06503882b4f6dfb17317dfd0ab427fa2b1ce`.
+- Status: Implemented not yet build/deploy/live verified. Await workflow and rendered app verification.
