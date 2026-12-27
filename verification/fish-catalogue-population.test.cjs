@@ -18,6 +18,7 @@ const brackishBatch08 = fs.readFileSync(path.join(root, 'src/data/brackish-fish-
 const brackishBatch09 = fs.readFileSync(path.join(root, 'src/data/brackish-fish-research-batch-09.ts'), 'utf8');
 const brackishBatch10 = fs.readFileSync(path.join(root, 'src/data/brackish-fish-research-batch-10.ts'), 'utf8');
 const brackishBatch11 = fs.readFileSync(path.join(root, 'src/data/brackish-fish-research-batch-11.ts'), 'utf8');
+const freshwaterBatch02 = fs.readFileSync(path.join(root, 'src/data/freshwater-fish-research-batch-02.ts'), 'utf8');
 const css = fs.readFileSync(path.join(root, 'src/styles.css'), 'utf8');
 
 const entryPattern = /^- \*\*(.+?)\*\* — \*(.+?)\* · (.+?) · (Freshwater(?:, Brackish)?(?:, Marine)?|Brackish(?:, Marine)?|Marine|Water type to confirm) · `([^`]+)`$/gm;
@@ -64,9 +65,9 @@ test('760-row historical inventory reconciles to 762 after nine duplicate alloca
 
 test('water-type assignments and pending identities remain explicit', () => {
   assert.equal(entries.filter(entry => entry.water === 'Water type to confirm').length, 54);
-  assert.equal(entries.filter(entry => entry.water.split(', ').includes('Freshwater')).length, 734);
-  assert.equal(entries.filter(entry => entry.water.split(', ').includes('Brackish')).length, 63);
-  assert.equal(entries.filter(entry => entry.water.split(', ').includes('Marine')).length, 39);
+  assert.equal(entries.filter(entry => entry.water.split(', ').includes('Freshwater')).length, 736);
+  assert.equal(entries.filter(entry => entry.water.split(', ').includes('Brackish')).length, 73);
+  assert.equal(entries.filter(entry => entry.water.split(', ').includes('Marine')).length, 44);
   assert.match(catalogue, /waterTypeAssignmentPending: entry\.waterTypes\.length === 0/);
   assert.match(app, /record\.mainCategory === 'Fish' && record\.waterTypeAssignmentPending === true && waterType === 'Freshwater'/);
 });
@@ -246,6 +247,17 @@ test('first fish research batch is attached to canonical records with source lin
   assert.match(catalogue, /researchChecklist: FISH_RESEARCH_CHECKLIST\.map/);
   assert.match(app, /RESEARCH INCOMPLETE · OPEN ITEMS SHOWN/);
   assert.match(app, /Species research — one 12-category profile/);
+});
+
+test('Freshwater research batch 02 connects ten existing cichlid listings without adding duplicates', () => {
+  const ids = ['tilapia-sparrmanii','andinoacara-pulcher','paracyprichromis-nigripinnis','gymnogeophagus-caaguazuensis','sandelia-capensis','cincelichthys-bocourti','guianacara-dacrya','aulonocranus-dewindti','pterophyllum-leopoldi','sandelia-bainsii'];
+  for (const id of ids) {
+    assert.ok(entries.some(entry => entry.id === id), 'Missing canonical register row ' + id);
+    assert.ok(freshwaterBatch02.includes("'" + id + "': profile('" + id + "'"), 'Missing Batch 02 profile ' + id);
+  }
+  for (const label of ['Adult feeding frequency:','Juvenile feeding frequency:','Fry feeding frequency:','Suitable food types:','Feeding behaviour and method:','Portion sizes:','Feeding access in community aquariums:','Leftover food and removal:','Signs of underfeeding:','Signs of overfeeding:']) assert.ok(freshwaterBatch02.includes(label), 'Missing Batch 02 feeding field ' + label);
+  assert.ok(data.includes("FRESHWATER_FISH_RESEARCH_BATCH_02"), 'Batch 02 must be connected to the live research profile map');
+  assert.ok(freshwaterBatch02.includes('Sandelia bainsii') && freshwaterBatch02.includes('not recommended for home aquarium keeping'), 'Endangered Eastern Cape kurper must retain conservation safeguards');
 });
 
 test('Corydoras profile information is rendered as readable bullet points', () => {
