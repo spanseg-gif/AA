@@ -98,7 +98,7 @@ export const BRACKISH_FISH_RESEARCH_BATCH_03: Record<string, Draft> = {
     reviewedOn: '2026-12-27',
     identification: 'Banded Archerfish — Toxotes jaculatrix (Pallas, 1767). The supplier/trade spelling “Toxotes jaculator” is incorrect and should remain only as a search alias/misspelling, not a second taxon. Distinguish from T. chatareus and T. microlepis.',
     adultSizeAndFootprint: 'Specialist aquarium guidance reports up to 30 cm standard length and a 120 × 60 cm aquarium base for an adult. This is a large, surface-oriented fish; provide height/clearance for shooting behaviour and a secure lid.',
-    originAndHabitat: 'Indo-West Pacific. Primarily associated with brackish mangrove swamps and estuaries; it also enters freshwater habitats but is only rarely encountered there in the Australian Museum account. Dense overhanging vegetation provides feeding sites.',
+    originAndHabitat: 'Indo-West Pacific. Primarily associated with brackish mangrove swamps and estuaries; it also enters freshwater habitats but is only rarely encountered there in the regional habitat records. Dense overhanging vegetation provides feeding sites.',
     waterAndStability: 'Tropical, with specialist aquarium guidance around 25–30°C, pH 7.0–8.0 and GH 20–30 dGH. Freshwater occurrence does not establish freshwater as the preferred long-term aquarium regime. Brackish is the safer default husbandry context; the species is believed to migrate to full seawater to breed, but this remains a reported natural-history interpretation, not a captive breeding recipe.',
     flowOxygenSubstrate: 'Provide slow to moderate circulation, unobstructed surface access, overhanging roots/branches, open shooting lanes and a tight-fitting lid. Ensure strong filtration and oxygenation without a disruptive surface jet.',
     socialBehaviour: 'Specialist guidance recommends groups of four or five to reduce conspecific aggression; smaller fish may be eaten. Do not mix with smaller archerfish species on the assumption they are interchangeable.',
@@ -169,7 +169,7 @@ export const BRACKISH_FISH_RESEARCH_BATCH_03: Record<string, Draft> = {
       { section: '3. Aquarium size and environment', notes: ['Specialist adult base recommendation is 120 × 60 cm; maximum size may reach 40 cm SL. Allow additional room for group housing and surface hunting.'] },
       { section: '4. Water parameters', notes: ['Specialist aquarium figures: 25–30°C, pH 7.0–8.0, GH 20–30 dGH. Natural freshwater and brackish occurrence and breeding are documented; no obligatory marine adult stage is established.'] },
       { section: '6. Feeding and nutrition', notes: feeding('Swimming/floating insects, suitable insect larvae and other appropriate invertebrates; wild diet can also include crustaceans and small fish.', 'Feed at the surface and provide open shooting lanes; use secure target-feeding and varied foods.', 'Check that every individual feeds; smaller fish may be outcompeted or eaten by larger specimens.') },
-      { section: '9. Breeding and reproduction', notes: ['FishBase reports wet-season breeding in fresh and brackish water and buoyant eggs, with reported fecundity around 20,000–150,000; incubation and larval rearing remain unresolved.'] }
+      { section: '9. Breeding and reproduction', notes: ['Wild breeding is reported in fresh and brackish water during the wet season; females release buoyant eggs, with reported fecundity around 20,000–150,000; incubation and larval rearing remain unresolved.'] }
     ]
   })
 };
