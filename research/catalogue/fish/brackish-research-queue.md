@@ -158,3 +158,18 @@ All five have ten distinct Feeding fields with unknown schedules explicitly qual
    - Its Banded Banjo Catfish and Colombian Shark Catfish entries need particular caution: confirm taxonomic identity, actual estuarine life history, adult salinity progression, and whether the large adult size makes home-aquarium keeping unsuitable. Do not adopt the article's tank sizes or SG figures without species-specific verification.
    - Article salinity ranges and group-size recommendations are secondary husbandry claims; corroborate independently before placing them in individual profiles. No general SG range should be copied across species.
    - Keep the article URL in the single bottom References section of any profile where its information is actually used. Do not copy its prose, product links or images.
+
+
+## Brackish fish intake and profile batch 05 — 27 December 2026
+
+Three new canonical fish entries were added to the GitHub register and connected to individual research-incomplete profiles; no duplicate IDs were created:
+
+- **Banded Banjo Catfish** — `platystacus-cotylephorus`: primarily brackish estuarine/coastal habitat, with freshwater records and reported movement into freshwater. Captive salt addition is optional; do not prescribe a universal SG/ppt.
+- **Neon Blue-eye** — `pseudomugil-cyanodorsalis`: naturally associated with mangrove creeks and estuaries, recorded from freshwater through marine and hypersaline conditions. Species-specific captive guidance is available, but salinity recommendations differ and must not be treated as mandatory for every locality.
+- **Inconspicuous Blue-eye** — `pseudomugil-inconspicuus`: found in mangrove swamps and saline creeks, with freshwater adaptation documented. It is rare and delicate in captivity; its community-suitability verdict is **No** for routine stocking pending better captive husbandry evidence.
+
+All three profiles include the ten distinct Feeding fields and bottom-only References. Unknown captive parameters remain unresolved. No exact-identity reusable images were cleared; no image assignments were made. Current South African legal/import status remains unverified. These entries are research-incomplete and are not stocking approval.
+
+**Inventory change:** 762 → 765 unique canonical fish rows. Water-type assignments are now 707 freshwater, 28 brackish, 14 marine and 54 pending (overlapping assignments). Reserved fish photo slots are now 765; cleared image assignments did not increase.
+
+**Source module:** `src/data/brackish-fish-research-batch-05.ts`. Profiles are integrated into `src/data/fish-research-profiles.ts`; candidate research notes are in `src/data/catalogue-research.ts`. Regression coverage was added. Build, deployment and live verification are not yet confirmed.
