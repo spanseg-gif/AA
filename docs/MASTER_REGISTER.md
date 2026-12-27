@@ -1371,3 +1371,8 @@ The required fish information is the user's exact four-section checklist recorde
 - Identity safeguards: L068 updated to *Baryancistrus* sp.; L069 remains undescribed with *Peckoltia* versus *Ancistomus* conflict; L071/L181/L249 are one profile; L078 is *Hypostomus velhomonge*; L077 remains separate from L137 due to unresolved locality/identity conflict. L076/L099 possible colour-form link is documented but the existing L099 row is not merged in this batch; L265 remains separate.
 - All ten profiles have the ten required Feeding fields and bottom-only References. Unsupported facts remain explicitly unresolved. No image work was performed.
 - Status: **Implemented not yet verified**; automated tests, build, Pages deployment and live checks pending.
+
+### Verification — pleco batch L068–L087 — 27 December 2026
+
+- Status: **Completed & verified**. Workflow #52132038077 passed regression/catalogue population tests, TypeScript check, production build, GitHub Pages publication, live-site/bundle/fish-inventory/deployed-commit checks and Chromium launch.
+- Deployed commit: `a23d65ff1a13532e3735c61b3ede6dc0e9a71b7a`.
