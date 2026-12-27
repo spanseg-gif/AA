@@ -1303,7 +1303,7 @@ The required fish information is the user's exact four-section checklist recorde
 - Previous pleco batch L009–L025: deployed and verified on commit `f249f87d58c68f25fe91aaf147d0c025c21dfea6`, workflow 52121046564. Build, regression/catalogue tests, Pages publication, live deployed-commit/inventory check and Chromium rendering all passed.
 - Next research batch added to GitHub `main` on commit `7a90f30552af7a16df51e48fe812cc4ef385c797`: L026, L032, L039, L041, L043, L045 and L050. These enrich seven existing listings; they do not increase the canonical fish inventory.
 - Common names remain the public-facing names; scientific names stay within the profile details. L043/L045 remain undescribed trade forms; L050 remains provisional; conflicting size/temperature evidence is explicitly recorded.
-- Status: Implemented not yet build/deploy/live verified. Await the workflow and verify the published app before marking complete.
+- Status: Completed & verified. Deployment workflow #52126717024 passed build/tests, Pages publication, live bundle/inventory/deployed-commit checks and Chromium launch. Await the workflow and verify the published app before marking complete.
 
 - Verification completed: workflow 52121535377 succeeded. Regression/catalogue tests, TypeScript type-check, production build, Pages publication, live bundle/inventory/deployed-commit verification and Chromium rendering all passed for commit `fc1816315f58690ea91f589c55fa598a159a095b`.
 - Status: Completed & verified. Live app: https://spanseg-gif.github.io/AA/ .
@@ -1324,3 +1324,14 @@ The required fish information is the user's exact four-section checklist recorde
 - Corrected the L056 catalogue entry from the misleading “Rubber Pleco” / *Pseudancistrus* sp. to **Araguari Guyanancistrus** / *Guyanancistrus* sp. The often-repeated L056 = *Parancistrus aurantiacus* trade identification is false; L056 is the undescribed Rio Araguari Guyanancistrus.
 - All five drafts include ten distinct feeding fields; unknown diet, chemistry, breeding and legal details remain explicitly unresolved where species-specific evidence is missing.
 - Profile commit: `3b3615124aac40537b25a9b17ba5d837cda35e9a`; catalogue correction commit: `1ecd06503882b4f6dfb17317dfd0ab427fa2b1ce`. Status: Implemented not yet build/deploy/live verified.
+
+
+## Pleco research checkpoint — L059–L061 — 27 December 2026
+
+- Added researched drafts for the three existing catalogue entries L059, L060 and L061; no new fish rows or image assignments were added. The previous 752-item inventory figure remains a prior audit count, not a new recount.
+- L059 retained as **Orange-spotted Bristlenose** / *Ancistrus hoplogenys*. The profile flags that the L059 trade code may cover a species complex and does not assume all trade fish are authenticated Rio Capim *A. hoplogenys*.
+- L060 public common name corrected to **Thread-finned Pleco**; scientific name normalised to *Hypostomus nematopterus*. The profile records the IUCN Endangered assessment (2021), Oyapock-only range and conflicting size reports (standard length versus an unclear hobby listing).
+- L061 public name changed to **Pantanari Peckoltia**, explicitly a descriptive locality-based catalogue name rather than an established common name; scientific identification remains *Peckoltia* sp.
+- All three drafts include the ten distinct feeding fields, preserve sources only in the References/source list at the bottom, and leave unsupported chemistry, social, breeding and legal details unresolved.
+- Aquarist Atlas is now an approved **image-discovery lead** for AA, not blanket image permission. Each candidate image must be checked individually: use only a licence that permits AA's intended use or obtain explicit photographer/rights-holder permission; record photographer, original image URL, exact licence/version, licence URL and any modifications. Do not copy Atlas article prose, page design or compiled material. The L059 and L060 pages currently expose “See photos”/Google Images links rather than an identified, cleared photo in the page content; no image is marked usable from those pages without individual verification.
+- Profile commit: `9a74604061a078cadc67e51e32de780ccda37635`; catalogue common-name commit: `989fb7eced734a39c00940118abf52d42eb08034`. Status: Implemented not yet build/deploy/live verified.
