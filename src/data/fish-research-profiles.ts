@@ -1807,7 +1807,7 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
     sources: [{label:'Seriously Fish — Pterophyllum altum',url:'https://www.seriouslyfish.com/species/pterophyllum-altum'}]
   }
 
-  "pleco-l009": createPlecoResearchDraft({
+  'pleco-l009': createPlecoResearchDraft({
       "id": "pleco-l009",
       "identification": "Smoky Peckoltia — Peckoltia sp. L009, an undescribed loricariid from the Rio do Pará basin near Oeiras do Pará, Brazil. Some trade listings use Peckoltia arenaria, but that identification is not established; keep L009 distinct from L008 unless evidence supports synonymy.",
       "adultSizeAndFootprint": "Approximately 15 cm total length is reported. A 100 cm aquarium length is a published starting reference, not a universal minimum; provide a broad bottom area and several caves.",
@@ -1855,7 +1855,7 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
       ]
     }),
 
-  "pleco-l011": createPlecoResearchDraft({
+  'pleco-l011': createPlecoResearchDraft({
       "id": "pleco-l011",
       "identification": "Red-fin Thresher Pleco — Aphanotorulus emarginatus (Valenciennes, 1840). L011 (Rio Xingu), L035 (Rio Araguaia), L108 (Rio Napo) and L116 (Rio Trombetas) are recognised geographic forms; retain locality provenance. Do not add L131 without stronger evidence.",
       "adultSizeAndFootprint": "Up to about 40 cm standard length is reported; do not confuse SL with total length. A 120 × 45 cm base is described as barely adequate for one fish, not a comfortable universal minimum. Plan substantially larger for adults and multiple fish.",
@@ -1902,7 +1902,7 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
       ]
     }),
 
-  "pleco-l014": createPlecoResearchDraft({
+  'pleco-l014': createPlecoResearchDraft({
       "id": "pleco-l014",
       "identification": "Goldie Pleco — Scobinancistrus aureatus (Burgess, 1994). L014 is a historical trade identifier; Sunshine Pleco is an established alternative common name.",
       "adultSizeAndFootprint": "About 30 cm standard length is reported; aquarium references give 30–40 cm total length. Specialist adult tank guidance reaches 180–200 cm length. Smaller footprints are only suggested when it is the sole bottom-dweller, not as a universal minimum.",
@@ -1952,7 +1952,7 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
       ]
     }),
 
-  "pleco-l015": createPlecoResearchDraft({
+  'pleco-l015': createPlecoResearchDraft({
       "id": "pleco-l015",
       "identification": "Candy Stripe Peckoltia — Peckoltia cf. vittata. Some references use P. vittata without qualification; retain cf. because aquarium-trade identity may vary. L015 is the trade code.",
       "adultSizeAndFootprint": "Approximately 12–14 cm total length. A 100 × 40 cm base is a planning reference for multiple specimens or a mixed bottom community, not a universal minimum.",
@@ -1998,7 +1998,7 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
       ]
     }),
 
-  "pleco-l016": createPlecoResearchDraft({
+  'pleco-l016': createPlecoResearchDraft({
       "id": "pleco-l016",
       "identification": "Blue-spotted Pleco — Spectracanthicus punctatissimus (Steindachner, 1881). L016, L030 and L315 are associated with this species; Oligancistrus is treated as a synonym of Spectracanthicus. Keep distinct from L031 Parancistrus nudiventris, also traded as Peppermint Pleco.",
       "adultSizeAndFootprint": "FishBase reports 10.6 cm standard length; specialist aquarium references give around 15 cm total length. Plan around 12–15 cm TL with a long, well-oxygenated aquarium and secure retreats.",
@@ -2047,7 +2047,7 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
       ]
     }),
 
-  "pleco-l017": createPlecoResearchDraft({
+  'pleco-l017': createPlecoResearchDraft({
       "id": "pleco-l017",
       "identification": "Wolverine Pleco — Hopliancistrus wolverine Oliveira et al., 2021. L017 was first used for a different Pseudancistrus fish now assigned L067, then reassigned to this species. Do not merge with L067 or automatically add LDA15.",
       "adultSizeAndFootprint": "Approximately 15 cm total length. Provide a long aquarium with broad bottom area, secure caves and strong circulation; no species-specific minimum volume established.",
@@ -2092,7 +2092,7 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
       ]
     }),
 
-  "pleco-l019": createPlecoResearchDraft({
+  'pleco-l019': createPlecoResearchDraft({
       "id": "pleco-l019",
       "identification": "Xingu Baryancistrus — Baryancistrus sp. L019, an undescribed trade identification from Rio Xingu near Altamira, Pará, Brazil. Keep separate from L003, L057 and L082; genus-level similarity is not proof of identity.",
       "adultSizeAndFootprint": "Approximately 30 cm total length is reported. Plan for a large adult with broad floor area, substantial filtration and multiple secure retreats.",
@@ -2133,7 +2133,7 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
       ]
     }),
 
-  "pleco-l020": createPlecoResearchDraft({
+  'pleco-l020': createPlecoResearchDraft({
       "id": "pleco-l020",
       "identification": "Polka-dot Pleco — Spectracanthicus zuanoni Chamon & Rapp Py-Daniel, 2014. L020 and L354 are associated trade identifiers.",
       "adultSizeAndFootprint": "Approximately 12–15 cm total length is reported; do not confuse SL and TL. Provide long footprint, multiple caves and open rock surfaces.",
@@ -2182,7 +2182,7 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
       ]
     }),
 
-  "pleco-l024": createPlecoResearchDraft({
+  'pleco-l024': createPlecoResearchDraft({
       "id": "pleco-l024",
       "identification": "Red-fin Cactus Pleco — Pseudacanthicus pitanga Chamon, 2015. L024 is the established trade code; LDA118 is also used for this species in current species-reference material. Keep separate from L025 P. pirarara.",
       "adultSizeAndFootprint": "Specialist sources report around 35 cm; other records exceed 40 cm TL. Plan for 35–40+ cm. Adult aquarium recommendations range from 150 to 200 cm length.",
@@ -2231,7 +2231,7 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
       ]
     }),
 
-  "pleco-l025": createPlecoResearchDraft({
+  'pleco-l025': createPlecoResearchDraft({
       "id": "pleco-l025",
       "identification": "Scarlet Cactus Pleco — Pseudacanthicus pirarara Chamon & Sousa, 2016. L025 is the established trade code; formally described from the Rio Xingu basin. Keep distinct from L024 P. pitanga.",
       "adultSizeAndFootprint": "More than 40 cm total length is reported; documented standard length about 31 cm. Specialist database recommends around 200 cm aquarium length. Plan for a very large adult and broad floor area.",
