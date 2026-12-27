@@ -97,7 +97,9 @@ A record with a URL is not automatically visually verified, identity-confirmed o
 - [ ] **Ancistrus Pleco (L325)** — `pleco-l325` — Ancistrus sp.
 - [ ] **Ancistrus Pleco (L327)** — `pleco-l327` — Ancistrus sp.
 - [ ] **Ancistrus Pleco (L357)** — `pleco-l357` — Ancistrus sp.
-- [ ] **Angelicus Pleco (L004 / L005 / L028 / L073)** — `pleco-l004` — Hypancistrus sp.
+- [ ] **Angelicus Pleco (L004 / L005)** — `pleco-l004` — Hypancistrus sp.
+- [ ] **Guamá Angelicus Pleco (L028)** — `pleco-l028` — Hypancistrus sp.
+- [ ] **Portel Angelicus Pleco (L073)** — `pleco-l073` — Hypancistrus sp.
 - [ ] **Apure Tiger Pleco** — `pleco-l278` — Peckoltia sp.
 - [ ] **Araguari Guyanancistrus** — `pleco-l056` — Guyanancistrus sp.
 - [ ] **Aranio Lasiancistrus** — `pleco-lda49` — Lasiancistrus sp.
