@@ -1266,3 +1266,12 @@ The required fish information is the user's exact four-section checklist recorde
 - **Verification status:** Implemented; regression, build, deployment and live browser verification pending.
 
 - **L004 / L005 / L028 / L073:** one Angelicus Pleco species listing, with the four L-numbers searchable on the same profile. L004 and L005 represent juvenile/adult forms from the Tocantins population; L028 and L073 represent geographically distinct Guamá and Pará populations. Keep collection locality visible where known, and do not collapse locality provenance into a claim that all fish are identical in appearance.
+
+
+### Pleco identity pass — common-name cleanup, species merges and corrected L233 allocation — 27 December 2026
+
+- Consolidated: L140/LDA61/LDA62; L211/L295; L218/L247; L221/L223; L385/L492. Locality information remains documented under one common-name profile each.
+- Corrected *Hypostomus* allocations: L224 and L233 are distinct. L233 is *Hypostomus fuscomaculatus* (L233/LDA09); L224 remains separate.
+- Corrected aliases: LDA26 belongs to L206, not L226; LDA59 is separate from Gold Nugget; LDA33 belongs with L142, not L172.
+- Added alias searches for L120/L182, L141/L215, L151/L216 and L104/L162/LDA22.
+- Inventory: 757 → 752 canonical listings. Six duplicate entries consolidated; the distinct L233 species added. Regression tests and deployment verification pending.
