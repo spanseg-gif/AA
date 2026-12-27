@@ -26,7 +26,7 @@ Date: 2026-12-26
 | **Live fish catalogue target** | **752** | **One listing per register row** |
 
 - Fish requiring water-type assignment: **54**; these remain visible in the Fresh Water review directory with **Water type to confirm**.
-- Freshwater-assigned records: **702**; records may also carry brackish or marine occurrence.
+- Freshwater-assigned records: **694**; records may also carry brackish or marine occurrence.
 - Brackish-assigned records: **16**; Marine-assigned records: **7**.
 - Corydoras & Aspidoras group: **51** listings (23 existing + 28 identity-checked additions).
 - All 752 fish have a photo slot in the listing and individual entry.
@@ -89,18 +89,24 @@ Fifteen duplicate allocation groups are now confirmed to represent the same fish
 | Big White-spot Pleco | L142 / LDA033 | `pleco-l142` | ScotCat identifies L142/LDA033 as one fish. L172 is not assigned to this Baryancistrus record because its identity is disputed. |
 | Tapajós Ancistrus | L213 / L370 | `pleco-l213` | ScotCat explicitly records L370 as the same species as L213. |
 | Curuá-Una Ancistrus | L289 / L485 | `pleco-l289` | ScotCat's Loricariidae list explicitly marks L485 as the same as L289. |
-| Cuiabá Hypostomus | L224 | `pleco-l224` | L224 remains a separate, provisionally identified Hypostomus form. |
 | Mega Cupu Pleco | L290 / L291 | `pleco-l290` | The L-number list explicitly identifies L291 as L290. |
 | Honeycomb Pleco | L037 / L161 | `pleco-l037` | Welsfans records L161 as a synonym of L037; Plazi's species treatment explains the historical L161 misnumbering. |
 | Blonde Rubbernose Bulldog Pleco | L187b / L444 | `pleco-l187b` | ScotCat lists both codes under Chaetostoma formosae; Welsfans records L187b as a synonym on its L444 record. |
 | Sacramento Rubbernose Pleco | L455 / L456 / L457 | `pleco-l455` | Welsfans lists all three as synonyms of Chaetostoma sacramento; Aquarium Glaser's 2026 review treats them as one species with variable markings. |
 | Lujan's Peckoltia | L127 / L207 | `pleco-l127` | ScotCat's 2016 species account identifies both L-numbers as the same described species, Peckoltia lujani. |
 | Orinoco Vampire Pleco | L240 / L241 | `pleco-l240` | Fauna Tropica treats both codes as one variable Orinoco Leporacanthicus form; reported pattern differences and source disagreement are retained as uncertainty. |
+| Angelicus Pleco | L004 / L005 / L028 / L073 | `pleco-l004` | Specialist sources group the four codes as one *Hypancistrus* form; population/locality differences remain recorded. |
+| Gainsboro Pleco | L012 / L013 | `pleco-l012` | L012 and L013 are adult/juvenile forms of *Ancistomus feldbergae*. |
+| Peppermint Bristlenose | L071 / L181 / L249 | `pleco-l071` | ScotCat identifies all three as the same *Ancistrus* species; collection localities differ. |
+| White Tiger Peckoltia | L140 / LDA61 / LDA62 | `pleco-l140` | ScotCat groups the L and LDA codes as one *Peckoltia* allocation; retain locality provenance. |
+| Rondônia Tiger Peckoltia | L211 / L295 | `pleco-l211` | Welsfans and L-Welse identify these as the same Peckoltia allocation. |
+| Trombetas Rapids Peckoltia | L218 / L247 | `pleco-l218` | Both L-numbers are now identified as *Peckoltia kahxi* (described 2026). |
+| Paru Flathead Pleco | L221 / L223 | `pleco-l221` | Welsfans lists the two numbers as the same *Guyanancistrus* allocation. |
+| Green Flyer Pleco | L385 / L492 | `pleco-l385` | L492 is treated as *Pseudolithoxus cf. kinja*; retain its Branquinho locality and provisional identification. |
 
-- Pre-consolidation register rows: **742**.
-- Confirmed redundant rows removed: **9**.
-- Current canonical fish listings after this identity pass: **752**.
-- The canonical listings retain **more than 160 distinct L-number labels** across titles and searchable aliases; no exact L-number label is duplicated. The L127/L207 and L240/L241 groupings now join the earlier eight consolidations. Other repeated names, shared genera and locality codes were checked separately; they remain distinct unless direct identity evidence supports a merge.
+- Earlier audit checkpoint: **742** rows; **9** redundant rows removed; **733** canonical rows at that checkpoint. Later additions and identity corrections changed the inventory.
+- Current canonical inventory: **752 unique fish listings**, with **17 confirmed duplicate-allocation groups** consolidated. The former L224/L233 combined allocation is withdrawn: L233 is *Hypostomus fuscomaculatus*, while L224 remains a separate provisional Hypostomus form.
+- More than 160 L-number labels remain searchable across canonical records. Shared genus labels and locality codes remain separate unless direct identity evidence supports a merge.
 - **L113 / L234 remain separate:** sources conflict. Current Seriously Fish treatment regards L234 as an unidentified São Francisco species rather than *Megalancistrus parananus*; an older Aquarium Glaser article had grouped the numbers. The disagreement is not resolved by merging them.
 - **L197 / L269 remain separate:** a specialist account says they may be varieties of one species, but also records substantial differences and does not establish identity.
 - **L413 / L416 are one species listing:** both identifiers are assigned to *Chaetostoma orientale*. Keep one Oriental Rubbernose Pleco profile and retain known river/locality provenance within that profile.
