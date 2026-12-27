@@ -1444,5 +1444,13 @@ The Beginner Tank guide under My Aquarium now distinguishes Freshwater, Brackish
 
 - Bumblebee goby (*Brachygobius doriae*) is cross-listed Freshwater and Brackish because reliable habitat references record both freshwater and brackish coastal populations.
 - Violet goby (*Gobioides broussonnetii*) is cross-listed Freshwater, Brackish and Marine because FishBase and specialist aquarium references document freshwater, estuarine/brackish and marine/offshore occurrence. Aquarium husbandry guidance still recommends a brackish system; natural occurrence does not mean freshwater is the preferred captive setup.
-- Canonical fish inventory is now 767 unique rows. Current water-type counts: **709 freshwater-assigned, 30 brackish-assigned, 15 marine-assigned and 54 water-type-pending**; assignments overlap.
+- Canonical fish inventory at the Batch 06 checkpoint was 767 unique rows (709 freshwater-assigned, 30 brackish-assigned, 15 marine-assigned and 54 pending; assignments overlap).
 - Updated the register and regression expectation; no rows were added, removed or duplicated.
+
+## 27 December 2026 — Brackish / estuarine fish batch 07
+
+- Added three unique canonical fish listings: Four-eyed Sleeper (*Bostrychus sinensis*), Duckbill Sleeper (*Butis butis*) and Dusky Sleeper (*Eleotris fusca*).
+- Natural water-type assignments: Four-eyed Sleeper — Freshwater, Brackish and Marine (amphidromous inshore species); Duckbill Sleeper — Freshwater and Brackish (coastal/estuarine, also enters tidal freshwater); Dusky Sleeper — Freshwater, Brackish and Marine (adult freshwater/estuary habitat, juvenile brackish mangrove habitat and marine larval dispersal phase).
+- All three have individual research-incomplete profiles and ten separate Feeding fields. Four-eyed and Dusky Sleepers are marked No for routine community stocking; Duckbill Sleeper is Conditional for a specialist solitary setup only.
+- Inventory: 770 unique canonical fish rows; 712 freshwater-assigned, 33 brackish-assigned, 17 marine-assigned and 54 water-type-pending (assignments overlap). Reserved fish photo slots: 770; cleared image assignments remain 27.
+- Source module: `src/data/brackish-fish-research-batch-07.ts`. Build, regression tests, deployment and live verification are pending.
