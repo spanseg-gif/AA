@@ -7103,7 +7103,6 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'
 },
 
-,
 {
   id: 'bostrychus-sinensis',
   commonName: 'Four-eyed Sleeper',
