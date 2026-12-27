@@ -308,7 +308,7 @@ A record with a URL is not automatically visually verified, identity-confirmed o
 - [ ] **Large-snouted Pleco** — `pleco-l126` — Lithoxancistrus orinoco
 - [ ] **Large-spotted Hypostomus (L233 / LDA09)** — `pleco-l233` — Hypostomus fuscomaculatus
 - [ ] **Las Cascadas Ancistrini (L462)** — `pleco-l462` — Ancistrini sp.
-- [ ] **Las Piedras Bristlenose** — `pleco-l513` — Ancistrus sp.
+
 - [ ] **Lasiancistrus Pleco (L033)** — `pleco-l033` — Lasiancistrus sp.
 - [ ] **Lasiancistrus Pleco (L143)** — `pleco-l143` — Lasiancistrus sp.
 - [ ] **Lasiancistrus Pleco (L337)** — `pleco-l337` — Lasiancistrus sp.
@@ -327,7 +327,7 @@ A record with a URL is not automatically visually verified, identity-confirmed o
 - [ ] **Madeira Panaqolus** — `pleco-l395` — Panaqolus nix
 - [ ] **Madeira Peckoltia (L405)** — `pleco-l405` — Peckoltia sp.
 - [ ] **Madeira Peckoltia (L498)** — `pleco-l498` — Peckoltia cf. brevis
-- [ ] **Madre de Dios Ancistrus (L392)** — `pleco-l392` — Ancistrus sp.
+- [ ] **Gold Star Bristlenose (L392 / L513)** — `pleco-l392` — Ancistrus sp.; Madre de Dios and Las Piedras localities retained.
 - [ ] **Madre de Dios Ancistrus (L393)** — `pleco-l393` — Ancistrus sp.
 - [ ] **Madre de Dios Hypostominae** — `pleco-l394` — Hypostominae sp.
 - [ ] **Magdalena Lasiancistrus** — `pleco-l386` — Lasiancistrus sp.
