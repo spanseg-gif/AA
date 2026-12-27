@@ -19,7 +19,7 @@ Date: 2026-12-26
 
 ## Allocation target
 
-**812 unique fish listings** are recorded below. This complete inventory is the authoritative name-and-placement list for the next research phase; it deliberately contains no care profiles or stocking advice. The application now reads this inventory directly, validates all 802 IDs as unique during the build, and creates one live catalogue entry per register row.
+**812 unique fish listings** are recorded below. This complete inventory is the authoritative name-and-placement list for the next research phase; it deliberately contains no care profiles or stocking advice. The application now reads this inventory directly, validates all 812 IDs as unique during the build, and creates one live catalogue entry per register row.
 
 ## Application allocation rules
 
