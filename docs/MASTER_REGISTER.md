@@ -1383,3 +1383,10 @@ The required fish information is the user's exact four-section checklist recorde
 - Final status: **Completed & verified**. Workflow [#52132282782](https://github.com/spanseg-gif/AA/actions/runs/52132282782) completed successfully for commit `c29500951063090dcd084ec57136942a507baafe`.
 - Regression/catalogue population tests, TypeScript check, production build, Pages artifact upload/publication, live-site/bundle/fish-inventory/deployed-commit checks and Chromium launch all passed.
 - This final successful run supersedes earlier pending/failed attempts. No catalogue rows or image assignments were added in this batch.
+
+## Pleco research batch — L088–L111 — 27 December 2026
+
+- Applied researched draft profiles to ten existing pleco records: L088, L089, L099, L100, L101, L103, L104, L105, L106 and L111. No new catalogue rows, alias merges or image assignments.
+- Identity safeguards retained: L088/L089/L111 are distinct Ancistrus forms; L099 is not merged with L076 while the colour-form evidence is unresolved; L100 is not merged with similar L180; L104 and L105 remain separate provisional *Panaqolus* forms; L106 is recorded as *Guyanancistrus guahiborum* with former *Hemiancistrus* placement noted.
+- All ten profiles contain the ten separate Feeding fields. Research references are consolidated at the bottom of each profile only.
+- **Status:** Implemented not yet verified. The commit requires the full build/test/deploy/live verification workflow before it can be marked Completed & verified.
