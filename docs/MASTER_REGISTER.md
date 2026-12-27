@@ -1182,7 +1182,7 @@ The required fish information is the user's exact four-section checklist recorde
 - **Evidence and uncertainty:** Adult size sources differ (approximately 25 cm versus 30 cm total length); temperature and pH ranges also vary. A 150 cm tank length is a published starting recommendation, not a universal minimum. Breeding, lifespan, hardness/TDS targets and South African legal status remain unresolved.
 - **Identity safeguard:** L003 is not merged with Baryancistrus niveatus (L026), a separate look-alike.
 - **Catalogue inventory:** remains 760 unique fish IDs and 760 unique common-name listings; no new listing was created.
-- **Status:** Implemented, pending automated build, deployment and live verification.
+- **Historical checkpoint status superseded:** **Completed & verified** in the current published app. The L003 profile is present in `src/data/fish-research-profiles.ts` and included in the successful current deployment, workflow #52132825530, deployed commit `da510b8705b5a13f33efc0f8aa903a3d14908003`.
 - **References:** ScotCat L003; Welsfans L003 database; L-Welse L003; Brazilian IBAMA 2012 ornamental-fish list; Save the Little Fish L003. Source names remain in the profile References list only.
 
 
@@ -1194,7 +1194,7 @@ The required fish information is the user's exact four-section checklist recorde
 - **L008:** Existing Leopard Peckoltia listing enriched as Peckoltia sp. L008; no formal species name assigned.
 - **Applied research:** Each of the four records now has 12 applied research sections and ten distinct feeding fields. Unknown breeding/lifespan/parameter details remain explicitly unresolved.
 - **Inventory:** No new fish rows created; existing unique catalogue inventory is preserved at 760.
-- **Status:** Research applied; pending automated regression tests, type-check/build, deployment and live verification.
+- **Historical checkpoint status superseded:** **Completed & verified** in the current published app. L004/L005, L006, L007 and L008 profiles are included in the successful current deployment, workflow #52132825530, deployed commit `da510b8705b5a13f33efc0f8aa903a3d14908003`; the earlier batch verification record is retained below.
 - **Sources:** Species-specific specialist references are recorded only in each profile's References list and in the pleco research reference document.
 
 
@@ -1263,7 +1263,7 @@ The required fish information is the user's exact four-section checklist recorde
 - **Search/display:** common-name variants and all associated L-numbers now resolve through the canonical catalogue alias map. The public catalogue continues to show common names; scientific names remain inside profiles.
 - **Inventory at that checkpoint:** 757 canonical fish listings; the update consolidated aliases and display labels only.
 - **Sources:** ScotCat, Catfish Codex, Aquarium Glaser and Welsfans records are consolidated in `research/catalogue/references/pleco-l-number-reference.md`.
-- **Verification status:** Implemented; regression, build, deployment and live browser verification pending.
+- **Historical checkpoint status superseded:** **Completed & verified**. Subsequent identity cleanup was deployed and verified in workflow #52109908132, commit `fd5e3845d95c2cf48b5f755f68553a574aff84bc`; the current published app also includes the correction.
 
 - **L004 / L005 / L028 / L073:** one Angelicus Pleco species listing, with the four L-numbers searchable on the same profile. L004 and L005 represent juvenile/adult forms from the Tocantins population; L028 and L073 represent geographically distinct Guamá and Pará populations. Keep collection locality visible where known, and do not collapse locality provenance into a claim that all fish are identical in appearance.
 
@@ -1274,7 +1274,7 @@ The required fish information is the user's exact four-section checklist recorde
 - Corrected *Hypostomus* allocations: L224 and L233 are distinct. L233 is *Hypostomus fuscomaculatus* (L233/LDA09); L224 remains separate.
 - Corrected aliases: LDA26 belongs to L206, not L226; LDA59 is separate from Gold Nugget; LDA33 belongs with L142, not L172.
 - Added alias searches for L120/L182, L141/L215, L151/L216 and L104/L162/LDA22.
-- Inventory: 757 → 752 canonical listings. Six duplicate entries consolidated; the distinct L233 species added. Regression tests and deployment verification pending.
+- Historical checkpoint status superseded: **Completed & verified** in workflow #52109908132, commit `fd5e3845d95c2cf48b5f755f68553a574aff84bc`; the current published app includes the identity corrections.
 
 
 ### Pleco identity audit — current checkpoint completed and verified — 27 December 2026
@@ -1295,7 +1295,7 @@ The required fish information is the user's exact four-section checklist recorde
 - L024 and L025 remain distinct species. L016 Blue-spotted Pleco remains distinct from L031 Peppermint Pleco.
 - Common names remain public listing titles; scientific names stay within individual profiles. All ten profiles include ten distinct feeding fields.
 - Inventory remains 752 unique canonical fish listings; no photo assignments changed. South African legal status remains explicitly unverified where not researched.
-- Status: implemented on working branch; regression/build/deploy/live verification pending.
+- Historical checkpoint status superseded: **Completed & verified**. Workflow #52121046564 successfully deployed commit `f249f87d58c68f25fe91aaf147d0c025c21dfea6`; all build, regression, Pages, live-bundle/commit and Chromium checks passed.
 
 
 ## Pleco research checkpoint — 27 December 2026
@@ -1357,7 +1357,7 @@ The required fish information is the user's exact four-section checklist recorde
 - L067 is not L017: L017 is Hopliancistrus wolverine. No L017 or LDA15 alias was added. L066 remains a searchable alias on the existing King Tiger Pleco record and is not a separate entry.
 - Both profiles contain the ten distinct Feeding fields. Source names and links are kept only in each profile's bottom References list. Unverified lifespan, chemistry, fry and South African legal details remain open.
 - No images were assigned or changed. Image-verification inventory remains unchanged.
-- Status: Implemented; automated tests, type-check/build, Pages deployment and live verification pending.
+- Historical checkpoint status superseded: **Completed & verified**. Workflow #52130453234 passed regression/catalogue tests, type-check, production build, Pages, live-site/bundle/commit checks and Chromium launch; deployed commit `39a79374bc6b3a54760fac4674872deef6098f38`.
 
 ## Pleco research deployment verification — L065 and L067 — 27 December 2026
 
@@ -1370,7 +1370,7 @@ The required fish information is the user's exact four-section checklist recorde
 - No catalogue rows or image assignments were added. Common names remain the display names; scientific names are held in profile details.
 - Identity safeguards: L068 updated to *Baryancistrus* sp.; L069 remains undescribed with *Peckoltia* versus *Ancistomus* conflict; L071/L181/L249 are one profile; L078 is *Hypostomus velhomonge*; L077 remains separate from L137 due to unresolved locality/identity conflict. L076/L099 possible colour-form link is documented but the existing L099 row is not merged in this batch; L265 remains separate.
 - All ten profiles have the ten required Feeding fields and bottom-only References. Unsupported facts remain explicitly unresolved. No image work was performed.
-- Status: **Implemented not yet verified**; automated tests, build, Pages deployment and live checks pending.
+- Historical checkpoint status superseded: **Completed & verified**. Final deployment workflow #52132282782 passed regression/catalogue tests, type-check, production build, Pages publication, live bundle/inventory/deployed-commit checks and Chromium launch; deployed commit `c29500951063090dcd084ec57136942a507baafe`. The later register-only deployment #52132825530 also passed and is the current register baseline.
 
 ### Verification — pleco batch L068–L087 — 27 December 2026
 
