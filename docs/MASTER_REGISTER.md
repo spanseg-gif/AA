@@ -1376,3 +1376,10 @@ The required fish information is the user's exact four-section checklist recorde
 
 - Status: **Completed & verified**. Workflow #52132038077 passed regression/catalogue population tests, TypeScript check, production build, GitHub Pages publication, live-site/bundle/fish-inventory/deployed-commit checks and Chromium launch.
 - Deployed commit: `a23d65ff1a13532e3735c61b3ede6dc0e9a71b7a`.
+
+
+### Final deployment verification — pleco batch L068–L087 — 27 December 2026
+
+- Final status: **Completed & verified**. Workflow [#52132282782](https://github.com/spanseg-gif/AA/actions/runs/52132282782) completed successfully for commit `c29500951063090dcd084ec57136942a507baafe`.
+- Regression/catalogue population tests, TypeScript check, production build, Pages artifact upload/publication, live-site/bundle/fish-inventory/deployed-commit checks and Chromium launch all passed.
+- This final successful run supersedes earlier pending/failed attempts. No catalogue rows or image assignments were added in this batch.
