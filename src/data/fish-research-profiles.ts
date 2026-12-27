@@ -1049,11 +1049,134 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
   'pleco-l002': {
     ...createPendingFishResearchProfile('pleco-l002'),
     reviewedOn: '2026-12-27',
-    identification: 'Tiger Peckoltia / Tiger Pleco — L002, Loricariidae. Available L-number listings disagree on genus placement: some use Panaque sp., while another places L002 in Panaqolus. Retain the code-based identity and do not force a definitive genus until stronger taxonomic evidence resolves the conflict.',
+    identification: 'Tiger Pleco / Tiger Peckoltia — Panaqolus sp. (L002), Loricariidae. L002 is an undescribed code-identified form from the Rio Tocantins near Cametá, Brazil; L074 is linked to the same trade form in specialist references. Older sources and some official lists use Panaque sp., but current specialist catfish references place the Tiger Pleco in Panaqolus. The names Panaqolus vermiculata and Peckoltia vermiculata are misapplied to this fish and refer to a different species.',
+    adultSizeAndFootprint: 'Adult length is approximately 12–13 cm total length. A source-specific breeding setup describes an 80 × 40 cm footprint for a group of five to six fish; this is not a universal minimum for every stocking combination. Another older profile gives 60 L for one fish, but that should not be used as a blanket recommendation because wood-eating Panaqolus produce substantial waste and males may defend caves and food. Provide a long, well-filtered aquarium with several pieces of suitable wood, rocks and separate cave options. No reliable species-specific difference in male and female adult body size has been established.',
+    originAndHabitat: 'Native to Brazil, Pará, Rio Tocantins near Cametá. The trade form is known as L002 and is linked with L074 in specialist references. Similar-looking Panaqolus from other river systems may be different local forms; do not merge L169, L271, L374 or L403 into this record without stronger evidence. This is a freshwater, bottom-dwelling wood-eating loricariid.',
+    waterAndStability: 'A practical published range is approximately 24–28°C. pH recommendations vary from 6.0–7.0 to 6.5–7.5; use stable water around pH 6.5–7.0 as a conservative overlap rather than chasing a number. No reliable species-specific GH, KH or TDS target was established. Maintain ammonia 0 and nitrite 0, keep nitrate low through effective filtration and regular water changes, and avoid abrupt parameter changes.',
+    flowOxygenSubstrate: 'Provide strong, efficient filtration because wood-eating Panaqolus produce substantial amounts of faeces. Maintain good oxygenation and a noticeable current, with calmer retreats around wood and caves. Driftwood is an essential dietary component as well as structure; provide suitable aquarium-safe wood continuously. Add rocks and secure one-ended breeding caves. No strict species-specific substrate grain size was verified; keep the bottom clean and avoid unstable heavy décor.',
+    socialBehaviour: 'Generally peaceful in a community aquarium once settled, but males can quarrel over caves, territory and food. A fish may venture out during the day when it feels secure; activity is not exclusively nocturnal. There is no absolute requirement to keep a group. If keeping several, provide multiple caves, wood stations and visual barriers, and monitor male competition.',
+    dietAndHealth: 'A wood-eating, predominantly plant-oriented Panaqolus. Wood is an important digestive food component, not merely decoration. Supplement it with vegetable foods and sinking plant-rich tablets. Do not treat it as an algae eater; algae may not be eaten. Avoid a meat-heavy or high-protein staple diet because excessive animal protein is associated with fatty-deposit problems in this fish. Some specialist guidance allows occasional small crustaceans or insect larvae, but these should remain minor supplements, not the dietary base.',
+    lifespanGrowthSourcing: 'A reliable species-specific captive lifespan in years was not established. The species is a regular Brazilian export and wild-caught fish are commonly encountered; captive breeding is possible but is not described as frequent in the reviewed sources. Verify the exact L-code and locality where possible, because similar-looking Panaqolus from different river systems can be confused.',
+    breeding: 'Cave-spawner. The male guards the brood in a one-ended cave and fans the eggs to maintain water movement and oxygenation. A practical breeding setup uses secure caves with a single entrance, strong oxygenation and current directed past the cave entrance. One breeding guide suggests a ratio of one male to two or three females and raising temperature to approximately 26–29°C, but this should be treated as a reported setup rather than a universal requirement. Fry remain in the cave until the yolk sac is used; exact incubation time, egg count and first external foods were not reliably established.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Usually peaceful with suitable community fish, but needs continuous access to wood and plant-based foods, strong filtration and adequate bottom space. Males can quarrel over caves and feeding sites; avoid cramped combinations with similarly territorial bottom-dwellers. Do not place it in a planted aquarium where plant damage is unacceptable or where it cannot receive enough vegetable matter.' },
+    southAfricaLegal: 'Species-specific South African import, possession and invasive-species status has not yet been verified. An older Brazilian field report described restrictions for a locally sampled L02/74 population at that time, but that historical statement is not current legal guidance and does not establish present South African status. Check current national and provincial requirements before import, transport, sale or possession. Never release aquarium fish into the wild.',
+    unresolved: [
+      'Reliable captive lifespan in years.',
+      'Species-specific GH, KH and TDS values and a validated nitrate threshold.',
+      'A robust minimum aquarium dimension for a single adult versus a group; published minimums differ substantially.',
+      'Exact adult male/female body-size ranges; no reliable size dimorphism established.',
+      'Adult, juvenile and fry feeding schedules with measured portions.',
+      'Egg count, incubation duration, fry growth timeline and first external foods.',
+      'Species-specific disease predispositions and medication sensitivities.',
+      'Current South African import, possession and invasive-species rules.'
+    ],
+    appliedResearchNotes: [
+      { section: '1. Fish identification', notes: [
+        'Common name: Tiger Pleco; also traded as Tiger Peckoltia or Tiger Panaque.',
+        'Scientific identification: Panaqolus sp. L002; the species has not been formally described.',
+        'Alternative trade code: L074 is linked to the L002 form in specialist references.',
+        'Older generic placement: some older sources use Panaque sp.; current specialist references place the Tiger Pleco in Panaqolus.',
+        'Incorrect names: Panaqolus vermiculata and Peckoltia vermiculata are misapplied to L002 and refer to a different species.',
+        'Family: Loricariidae. Natural range: Rio Tocantins near Cametá, Pará, Brazil.'
+      ] },
+      { section: '2. Physical characteristics', notes: [
+        'Adult size: approximately 12–13 cm total length.',
+        'Male size: no reliable separate adult body-size range established.',
+        'Female size: no reliable separate adult body-size range established.',
+        'Sex differences: mature males develop a broader head and more prominent odontodes behind the gill covers and on the pectoral spines; these features are shorter in females.',
+        'Growth rate and captive lifespan: exact species-specific figures remain unverified.'
+      ] },
+      { section: '3. Aquarium size and environment', notes: [
+        'Adult footprint: provide a long aquarium with enough bottom area for wood, caves and feeding stations.',
+        'Group example: one breeding guide describes an 80 × 40 cm footprint for five to six fish; treat this as a specific setup, not a universal minimum.',
+        'Volume: an older 60 L single-fish suggestion is not adopted as a general adult recommendation because filtration and territory needs vary.',
+        'Filtration: strong, efficient filtration is important because wood-eating Panaqolus produce substantial waste.',
+        'Flow and oxygen: provide a noticeable current and good oxygenation, with calmer resting areas around wood and caves.',
+        'Shelter: provide several pieces of driftwood, rocks and secure caves with one entrance for breeding.',
+        'Lighting: provide cover and shaded retreats; fish may emerge during the day when secure.'
+      ] },
+      { section: '4. Water parameters', notes: [
+        'Temperature: approximately 24–28°C.',
+        'pH: published ranges vary; a conservative overlap is approximately 6.5–7.0.',
+        'GH: no reliable species-specific target verified.',
+        'KH: no reliable species-specific target verified.',
+        'TDS: no reliable species-specific target verified.',
+        'Ammonia and nitrite: maintain both at 0.',
+        'Nitrate: keep low with effective filtration and regular water changes; no species-specific numerical ceiling established.',
+        'Stability: avoid abrupt temperature, pH or hardness changes.'
+      ] },
+      { section: '5. Substrate and aquarium layout', notes: [
+        'Wood: driftwood is essential as a dietary component and must be continuously available.',
+        'Shelter: provide wood, rocks and secure caves; use one-ended caves for breeding.',
+        'Territory: distribute several wood pieces and caves so individuals are not forced to compete for one retreat.',
+        'Substrate: no strict species-specific grain-size preference verified; keep the bottom clean and décor stable.',
+        'Plants: this is not a safe choice for delicate planted layouts; insufficient vegetable foods can lead to plant damage.'
+      ] },
+      { section: '6. Feeding and nutrition', notes: [
+        'Adult feeding frequency: offer a deliberate plant-rich feed daily as a practical starting point, with suitable wood continuously available. Exact species-specific frequency has not been established.',
+        'Juvenile feeding frequency: provide reliable daily access to suitably sized vegetable foods and sinking plant-rich foods; divide into smaller feeds if body condition or competition requires it. A validated L002-specific schedule is not available.',
+        'Fry feeding frequency and first foods: newly hatched fry remain in the cave while using the yolk sac. The first external foods and feeding schedule are not verified.',
+        'Suitable food types: suitable aquarium-safe wood, courgette/zucchini, cucumber and complete sinking vegetable-rich tablets. Some specialist guidance permits occasional small crustaceans or insect larvae, but keep animal foods minor.',
+        'Feeding behaviour and method: wood-eating grazer/rasper; wood is part of its diet and digestive process. Do not assume it will clean algae from the aquarium.',
+        'Portion sizes: use modest portions that can be consumed without leaving vegetables to decompose; no species-specific pellet count or gram amount established.',
+        'Feeding access in community aquariums: place food close to wood and cave territories, and use multiple feeding points where other bottom-feeders compete.',
+        'Leftover food and removal: remove uneaten vegetables after feeding and check the aquarium the following morning; keep wood in place as a continuous food resource.',
+        'Signs of underfeeding: progressive thinning, poor growth or failure to maintain body condition; check that the fish has access to wood and food rather than relying on visible algae.',
+        'Signs of overfeeding: persistent vegetable remains, excess faecal waste and deteriorating water quality. Avoid regular high-protein feeding because of the reported fatty-deposit risk.',
+        'Breeding and recovery feeding: maintain a varied, plant-rich diet with wood available during conditioning; no specific conditioning frequency has been established.'
+      ] },
+      { section: '7. Behaviour and temperament', notes: [
+        'Temperament: generally peaceful once settled.',
+        'Activity: may forage during daylight when it feels secure; provide cover rather than assuming it is strictly nocturnal.',
+        'Territorial behaviour: males may quarrel over caves, food and preferred territories.',
+        'Social system: can be kept in groups, but there is no requirement to maintain a shoal.',
+        'Group management: provide multiple caves, wood stations and visual barriers if keeping several individuals.'
+      ] },
+      { section: '8. Tankmates and compatibility', notes: [
+        'Suitable tankmates: peaceful community fish that tolerate the same warm freshwater conditions and do not compete heavily for bottom shelters.',
+        'Conditional tankmates: other bottom-dwellers only when there are enough separate caves, wood pieces and feeding stations.',
+        'Incompatible setups: cramped bottom-dweller communities with one cave or limited access to food.',
+        'Plant compatibility: not recommended for delicate planted aquariums where foraging damage is unacceptable.',
+        'Shrimp, crayfish and snail compatibility: species-specific evidence not established; assess individual invertebrate risk rather than assuming compatibility.',
+        'Community verdict: Conditional — peaceful by nature but needs wood, strong filtration and controlled competition for caves and food.'
+      ] },
+      { section: '9. Breeding and reproduction', notes: [
+        'Reproductive mode: egg-layer; cave-spawner.',
+        'Breeding cave: provide a secure cave with one entrance so the male can guard the brood.',
+        'Sex ratio: one male to two or three females is suggested in one breeding guide; not a proven universal ratio.',
+        'Breeding conditions: one guide reports approximately 26–29°C, strong oxygenation and current directed across the cave entrance.',
+        'Parental care: male guards the eggs and fans them to maintain water movement and oxygenation.',
+        'Fry: remain in the cave while the yolk sac is used; external first foods and schedule remain unverified.',
+        'Egg number and incubation time: not yet verified.'
+      ] },
+      { section: '10. Health and common problems', notes: [
+        'Diet-related risk: inadequate wood and plant matter can lead to poor condition; too much animal protein is associated with fatty-deposit problems.',
+        'Water-quality risk: large waste output requires efficient filtration and regular maintenance.',
+        'Stress risks: competition for a single cave or feeding site can cause repeated conflict.',
+        'Prevention: provide continuous wood, a plant-rich diet, multiple shelters, strong filtration and quarantine new fish.',
+        'Disease and medication sensitivities: no reliable species-specific list verified.'
+      ] },
+      { section: '11. Special considerations', notes: [
+        'Care level: manageable once settled, but wood supply, filtration and bottom-territory planning are essential.',
+        'Sourcing: wild-caught imports are common; captive breeding occurs but is not described as frequent.',
+        'Conservation: IUCN status not evaluated in the reviewed species factsheet.',
+        'Legal status: current South African import and possession status not verified.',
+        'Identification: use Panaqolus sp. L002; avoid the misapplied names Panaqolus vermiculata and Peckoltia vermiculata.',
+        'Similar trade forms: L169, L271, L374 and L403 are similar-looking locality forms; do not merge them without evidence.'
+      ] },
+      { section: '12. Overall care assessment', notes: [
+        'Overall difficulty: moderate once established; reliable wood, vegetable foods and strong filtration are non-negotiable.',
+        'Community suitability: Conditional; peaceful with suitable fish but males may defend caves and feeding sites.',
+        'Main care challenges: wood-dependent diet, high waste, cave territory and avoiding excess animal protein.',
+        'Recommended conditions: stable warm freshwater, strong oxygenated current, secure caves, rocks, continuous wood and plant-rich feeding.',
+        'Before acquiring: confirm the fish is L002/L074 rather than a similar-looking Panaqolus from another river system.'
+      ] }
+    ],
     sources: [
-      { label: 'AquariumDomain — Pleco L-number reference, Part 1', url: 'https://www.aquariumdomain.com/blogs/UnderstandingPlecoLNumbersReferenceListPart1.shtml' },
-      { label: 'Aquarist Atlas — Plecos', url: 'https://www.aquaristatlas.com/plecos/' },
-      { label: 'AquaInfo — L-Numbers and LDA-numbers', url: 'https://aquainfo.nl/en/l-numbers-and-lda-numbers-the-explanation/' }
+      { label: 'ScotCat — Panaqolus sp. (L002)', url: 'https://www.scotcat.com/loricariidae/panaqolus_sp_l002.htm' },
+      { label: 'Aquarium Glaser — Panaqolus sp. L2', url: 'https://www.aquariumglaser.de/en/10-catfishes/panaqolus-sp-l2-2/' },
+      { label: 'Catfish Codex — Panaqolus sp. L2 / L74', url: 'https://catfishcodex.com/page-one/panaqolus/panaqolus-sp-l2-l74/' },
+      { label: 'Tropical Fish Site — Tiger Peckoltia L002', url: 'https://www.tropicalfishsite.com/tiger-peckoltia-panaque-sp-l002/' }
     ]
   },
   'pleco-l003': {
