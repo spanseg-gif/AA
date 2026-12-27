@@ -1073,7 +1073,7 @@ Sources: [ScotCat — L142/LDA033](https://www.scotcat.com/loricariidae/baryanci
 - L196 is treated as `Pterygoplichthys lituratus`; adult size, footprint and legal status remain qualified/unverified.
 - L186 was excluded because the current identity reference links it to the already-profiled L064 record; no duplicate profile was created.
 - South African legal status remains unverified for these entries. No image rights or image assignments were changed.
-- Status remains **Implemented not yet verified** until regression tests, build, GitHub Pages publication, live bundle/inventory/deployed-commit checks and Chromium verification all pass.
+- **Status: Completed & verified.** Workflow #52150909136 completed successfully on commit `0ab6a44c920e3417f9fb15418bc40c0a7faa82b0`. Regression/catalogue tests, type-check, production build, Pages artifact upload/publication, live site/bundle/fish inventory/deployed-commit checks and Chromium launch all passed.
 ## Pleco research batch — L147–L179 — 27 December 2026
 
 - Enriched ten existing Pleco research records in `src/data/fish-research-profiles.ts`: L147, L148, L149, L154, L156, L159, L166, L170, L175 and L179. No catalogue rows, aliases, image assignments or inventory counts were changed.
