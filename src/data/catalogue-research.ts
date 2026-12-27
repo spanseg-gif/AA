@@ -1507,12 +1507,12 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l056',
-  commonName: 'Rubber Pleco',
-  scientificName: 'Pseudancistrus sp.',
+  commonName: 'Araguari Guyanancistrus',
+  scientificName: 'Guyanancistrus sp.',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
   waterTypes: ['Freshwater'],
-  aliases: ["L056","Black Gudgeon Pleco"],
+  aliases: ["L056","Guyanancistrus L056"],
   batch: 20,
   status: 'Research candidate — not verified for stocking advice'},
 {
