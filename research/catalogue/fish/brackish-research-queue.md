@@ -173,3 +173,15 @@ All three profiles include the ten distinct Feeding fields and bottom-only Refer
 **Inventory change:** 762 → 765 unique canonical fish rows. Water-type assignments are now 707 freshwater, 28 brackish, 14 marine and 54 pending (overlapping assignments). Reserved fish photo slots are now 765; cleared image assignments did not increase.
 
 **Source module:** `src/data/brackish-fish-research-batch-05.ts`. Profiles are integrated into `src/data/fish-research-profiles.ts`; candidate research notes are in `src/data/catalogue-research.ts`. Regression coverage was added. Deployment verification: **Completed & verified** in [GitHub Actions run #1692](https://github.com/spanseg-gif/AA/actions/runs/52170613598), source commit `4a2506b92ce36a8b3e5f327a271775ecb807d205`. Regression tests (43/43), TypeScript/Vite build, Pages publication, live site/bundle/inventory/deployed-commit checks and Chromium launch all passed. The 16-item Brackish round remains in progress; three research items are completed so far.
+
+
+## Brackish fish intake and profile batch 06 — 27 December 2026
+
+Two new research-incomplete canonical profiles were added:
+
+- **Colombian Shark Catfish** — `ariopsis-seemanni`: naturally coastal brackish/marine and river-associated; juveniles move upstream into freshwater, adults return toward coastal habitat. Reaches approximately 44.4 cm TL; requires exceptional facilities and has venomous fin spines. Not a routine home-aquarium stocking choice.
+- **Elegant Paradise Fish** — `polynemus-multifilis`: documented from lower rivers and estuaries in Thailand and Indonesia, over sandy/muddy bottoms. Reaches approximately 28 cm SL and eats crustaceans and small fish. Captive parameters and tank footprint are not established; not a routine home-aquarium stocking choice.
+
+Both profiles have ten Feeding fields, bottom-only References and explicit unresolved research. Neither has an exact-identity reusable image cleared. South African legal/import status remains unverified.
+
+**Inventory change:** 765 → 767 unique canonical fish rows. Water-type assignments are now 709 freshwater, 30 brackish, 15 marine and 54 pending (overlapping assignments). Reserved fish photo slots increase to 767; cleared image assignments remain 27. Batch 06 is implemented in `src/data/brackish-fish-research-batch-06.ts`; build, deployment and live verification pending.
