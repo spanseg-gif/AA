@@ -44,7 +44,7 @@ Existing Peppered Cory (Hoplisoma paleatum) was enriched in place, not duplicate
 | Peppered Cory | Wikimedia Commons, Hoplisoma paleatum Natural History Museum University of Pisa.jpg | Needs visual and individual file-page licence review; CC BY-SA 4.0 recorded from supporting photo-credit reference |
 | Tail-spot Pygmy Cory | Wikimedia Commons, Corydoras hastatus.jpg | Needs visual review; CC BY-SA 3.0 Germany recorded |
 | Skunk Cory | Wikimedia Commons, Corydoras arcuatus PiaH.jpg | Needs visual review; GNU FDL 1.2 or later recorded |
-| Orange Venezuela Cory | No image assigned | No species-confirmed reusable image found |
+| Orange Venezuela Cory | **Allocated — ChatGPT Image Creator: “Venezuelan Corydoras Colour Comparison” (Orange Venezuela panel)** | User-confirmed Orange Venezuela trade-form illustration; use only for the separate Orange Venezuela entry, never Bronze Cory. Generated artwork; not a licensed third-party photograph. |
 | Orange Stripe CW023 | No image assigned | Specialist images found, but no reuse permission verified |
 
 All assigned images remain marked needs_review; none is marked cleared based solely on a search result. Bronze's existing AI image remains generated_ai_pending_visual_review.
@@ -55,7 +55,7 @@ All assigned images remain marked needs_review; none is marked cleared based sol
 2. Visually inspect every assigned Cory image in the rendered app and confirm the file-page licence before clearing it.
 3. Research full breeding and fry-care details for each species where the current record explicitly marks those fields unknown.
 4. Verify South African import, possession and invasive-species requirements for the individual records.
-5. Research Orange Venezuela and Black Venezuela from correctly identified specimens/locality evidence before assigning formal names or images.
+5. Keep Orange Venezuela as a separate unresolved South African trade-form candidate. Its user-created Orange Venezuela illustration is now allocated to this entry; do not infer a formal species name from the trade label or image.
 6. Continue reviewing existing Corydoradinae candidates for profile completeness and avoid creating aliases as duplicate species entries.
 
 ## Key specialist references
@@ -82,7 +82,7 @@ Three Commons photo assignments were added for these existing records:
 - Bandit: Acuario.jpg — Gonzalo Valenzuela, CC BY-SA 2.0.
 - Similis: Corydoras similis.jpg — Sergen Tuncer, CC BY 3.0.
 
-Total assigned/updated photos in this Cory update: eight. All remain marked needs_review until rendered image identity and exact licence are checked. No new image was assigned to Orange Venezuela or CW023.
+Total assigned/updated photos in this Cory update: eight. All remain marked needs_review until rendered image identity and exact licence are checked. Orange Venezuela now has a user-created image allocated in the image register; CW023 remains without an assigned image.
 
 Latest profile commit 0166138a785abcb67a5f6ed8e4d23aa1a66a6855 passed GitHub Actions run #51733876768: build, Pages deployment and automated published-app verification all succeeded.
 
