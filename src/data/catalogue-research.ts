@@ -6905,7 +6905,6 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
     'https://www.fishbase.se/summary/Brachirus_panoides.html',
     'https://www.aquaristatlas.com/oddballs/brachirus-panoides/',
     'https://www.aquariumglaser.de/en/26-flatfishes/euryglossa_panoides_en/',
-    'https://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatget.asp?spid=57489',
     'https://www.wazeersaquariums.co.za/tropical/brackish-water-fish/monos-archers-assorted/sole-fish'
   ],
   researchNotes: [
