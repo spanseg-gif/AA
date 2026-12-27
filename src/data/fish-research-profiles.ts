@@ -1799,7 +1799,7 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
     southAfricaLegal: legalPending,
     unresolved: ['Minimum tank height and footprint', 'Adult mass and lifespan', 'KH/TDS and stability thresholds', 'Complete social/group requirements', 'Detailed fry-rearing and first-food plan', 'Wild sourcing/conservation and South African import status'],
     sources: [{label:'Seriously Fish — Pterophyllum altum',url:'https://www.seriouslyfish.com/species/pterophyllum-altum'}]
-  }
+  },
 
   'pleco-l009': createPlecoResearchDraft({
       "id": "pleco-l009",
