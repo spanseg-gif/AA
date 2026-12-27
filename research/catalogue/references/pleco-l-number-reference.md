@@ -281,3 +281,14 @@ The existing Tiger Pleco record now has a 12-section research draft. L002 and L0
 - Specialist references group L004, L005, L028 and L073 under one undescribed *Hypancistrus* species. L004 and L005 are juvenile/adult forms from the Rio Tocantins; L028 is associated with the Rio Guamá; L073 with the Rio do Pará near Portel. The different L-numbers reflect locality and life-stage distinctions, not four separate catalogue species.
 - Keep one common-name profile, **Angelicus Pleco**, with all four L-number aliases. Preserve locality information for individual specimens where known.
 - Sources: Seriously Fish species account https://www.seriouslyfish.com/species/hypancistrus-sp-l004 ; ScotCat https://www.scotcat.com/loricariidae/hypancistrus_sp_l004.htm ; Catfish Codex https://catfishcodex.com/page-one/hypancistrus/hypancistrus-sp-l4-l5-l28-l73/ .
+
+
+### Further confirmed pleco identity groups and L233 correction — 27 December 2026
+
+- **L140 / LDA61 / LDA62:** ScotCat identifies these as one *Peckoltia* allocation, commonly called White Tiger Peckoltia. https://www.scotcat.com/loricariidae/peckoltia_sp_l140.htm
+- **L211 / L295:** Welsfans and L-Welse explicitly identify these as the same Peckoltia allocation from Rondônia. https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=302 ; https://www.l-welse.com/index.php?page=l3
+- **L218 / L247:** same species, described in 2026 as *Peckoltia kahxi*. https://www.scotcat.com/loricariidae/peckoltia_kahxi.htm ; https://www.l-welse.com/reviewpost/showproduct.php/product/262
+- **L221 / L223:** one Paru Flathead *Guyanancistrus* allocation. https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=312
+- **L385 / L492:** Welsfans treats L492 as *Pseudolithoxus cf. kinja* and lists *Pseudolithoxus kinja* as its synonym; retain L492's Branquinho locality and provisional qualifier. https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=2472 ; https://www.scotcat.com/loricariidae/pseudolithoxus_kinja5.htm
+- **L224 / L233:** 2022 species description and specialist records identify L233 as *Hypostomus fuscomaculatus* (L233/LDA09), not identical with L224. https://pfeil-verlag.de/wp-content/uploads/2022/04/IEF-1176-www.pdf ; https://www.scotcat.com/loricariidae/hypostomus_fuscomaculatus.htm ; https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=324
+- **Additional aliases:** L206/LDA26, L120/L182, L141/L215, L151/L216 and L104/L162/LDA22. https://www.scotcat.com/loricariidae/panaqolus_sp_l206.htm ; https://www.scotcat.com/loricariidae/ancistrus_sp_l120_2.htm ; https://catfishcodex.com/page-one/ancistomus/ancistomus-snethlageae/ ; https://www.scotcat.com/loricarfamily.htm ; https://www.tankarium.com/clown-pleco/ .
