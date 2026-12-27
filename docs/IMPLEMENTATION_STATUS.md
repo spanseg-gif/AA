@@ -789,8 +789,8 @@ Added a dedicated **Outstanding Work** navigation entry and Project Progress pag
 - [x] Both are marked **No** for routine home-aquarium community stocking due to adult size and/or insufficient captive husbandry evidence.
 - [x] Added regression coverage and updated source register, runtime inventory guard and deployment bundle check to 767 unique rows.
 - [x] Reserved photo slots increased by two; no exact-identity reusable images were cleared. Cleared image assignments remain 27.
-- [ ] Build, regression tests, Pages deployment, live inventory/deployed-commit checks and Chromium verification pending.
-- Status: **Implemented not yet verified**. Source module: `src/data/brackish-fish-research-batch-06.ts`.
+- [x] Build, regression tests, Pages deployment, live inventory/deployed-commit checks and Chromium verification passed in workflow [#52171906813](https://github.com/spanseg-gif/AA/actions/runs/52171906813).
+- Status: **Completed & verified**. Source module: `src/data/brackish-fish-research-batch-06.ts`.
 
 
 ## 27 December 2026 — Brackish fish research batch 07
@@ -802,4 +802,5 @@ Added a dedicated **Outstanding Work** navigation entry and Project Progress pag
 - [x] Updated the canonical register, catalogue candidate source, shared profile map, runtime inventory guard, deployment bundle check and regression test to 770 unique fish rows.
 - [x] Reserved photo slots increased from 767 to 770; cleared image assignments remain 27. No exact-identity reusable images were cleared.
 - [ ] Build, regression tests, GitHub Pages deployment, live inventory/deployed-commit checks and Chromium verification pending.
+- Special 16-item brackish research round progress: **8/16 researched and added** across Batches 05–07; eight candidates remain.
 - Status: **Implemented not yet verified**. Source module: `src/data/brackish-fish-research-batch-07.ts`.
