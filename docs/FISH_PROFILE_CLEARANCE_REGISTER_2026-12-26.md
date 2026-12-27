@@ -4,7 +4,7 @@ Date: 2026-12-26
 
 ## Allocation target
 
-**792 unique fish listings** are recorded below. This complete inventory is the authoritative name-and-placement list for the next research phase; it deliberately contains no care profiles or stocking advice. The application now reads this inventory directly, validates all 792 IDs as unique during the build, and creates one live catalogue entry per register row.
+**802 unique fish listings** are recorded below. This complete inventory is the authoritative name-and-placement list for the next research phase; it deliberately contains no care profiles or stocking advice. The application now reads this inventory directly, validates all 802 IDs as unique during the build, and creates one live catalogue entry per register row.
 
 ## Application allocation rules
 
@@ -15,7 +15,7 @@ Date: 2026-12-26
 - Fish detail pages now display structured research where a profile has been added. Unverified fields and open research tasks are shown explicitly; draft profiles do not automatically authorise compatibility or stocking advice.
 - The active application fish collection is built from GitHub-native sources only. No Base44 import is included in the active catalogue.
 
-**Current post-audit register count: 792 rows, 792 unique IDs and 792 unique common-name titles.** The older aggregate water-type and allocation snapshots further below are historical and remain subject to the separate full reconciliation.
+**Current post-audit register count: 802 rows, 802 unique IDs and 802 unique common-name titles.** The older aggregate water-type and allocation snapshots further below are historical and remain subject to the separate full reconciliation.
 
 ## Brackish fish intake and profile batch 09 — 28 December 2026
 
@@ -1259,3 +1259,23 @@ The profile includes all ten Feeding fields, bottom-only References and explicit
 Batch 08 now contains ten unique canonical fish: Leaf Goblinfish, Tiger Dwarf Goby, Chiseltooth Goby, Mud Sleeper, Java Fat-nose Goby, Bald Glassy, Scalloped Perchlet, Estuarine Glass Perchlet, Spotted Green Goby and Slender Glassy. The nine additional records were checked against the existing GitHub register before allocation. No mudskippers were included because their exposed-land and humid-air requirements fall outside the aquarium-only fish scope.
 
 **Inventory change:** 771 → 780 unique canonical fish rows. Water-type assignments are now 719 freshwater, 43 brackish, 25 marine and 54 pending (assignments overlap). The ten profiles are connected to the shared research-profile map. No exact-identity reusable images were cleared; reserved photo slots increase to 780, while cleared fish image assignments remain 27. All ten remain research-incomplete and are not stocking approvals. Build, deployment and live verification are pending.
+
+
+## Brackish fish intake — Batch 10 (28 December 2026)
+
+Ten new canonical records were checked against the GitHub-only register and allocated. The selection prioritises species with documented natural estuarine use and recorded life-stage movements. Mudskippers were not included because their exposed-land and humid-air requirements fall outside the aquarium-only fish scope.
+
+- **Kappie Blenny** — *Omobranchus woodi* · Other brackish fish · Brackish, Marine · `omobranchus-woodi`
+- **Super Klipfish** — *Clinus superciliosus* · Other brackish fish · Brackish, Marine · `clinus-superciliosus`
+- **River Goby** — *Glossogobius callidus* · Other brackish fish · Freshwater, Brackish · `glossogobius-callidus`
+- **Naked Goby** — *Croilia mossambica* · Other brackish fish · Freshwater, Brackish · `croilia-mossambica`
+- **Knysna Sandgoby** — *Psammogobius knysnaensis* · Other brackish fish · Brackish, Marine · `psammogobius-knysnaensis`
+- **Cape Halfbeak** — *Hyporhamphus capensis* · Other brackish fish · Freshwater, Brackish, Marine · `hyporhamphus-capensis`
+- **Prison Goby** — *Caffrogobius gilchristi* · Other brackish fish · Brackish, Marine · `caffrogobius-gilchristi`
+- **Short-tailed Pipefish** — *Microphis brachyurus* · Other brackish fish · Freshwater, Brackish, Marine · `microphis-brachyurus`
+- **Longsnout Pipefish** — *Syngnathus temminckii* · Other brackish fish · Brackish, Marine · `syngnathus-temminckii`
+- **Speartail Goby** — *Oxyurichthys keiensis* · Other brackish fish · Brackish · `oxyurichthys-keiensis`
+
+**Batch 10 controls:** all ten identities are new and unique in the 802-row register. Common names are primary catalogue labels; scientific names are retained for identity and duplicate checks. All ten profiles are connected to the shared research-profile map, contain twelve research sections and the ten distinct Feeding fields, and keep source references in the bottom References section. All remain research-incomplete. No exact-identity image with a verified AA reuse licence has been cleared for any Batch 10 fish. South African import, possession, collection and transport requirements remain unverified; the Naked Goby has an additional historic local collection-permit warning that must be rechecked against current law.
+
+**Inventory change:** 792 → 802 unique canonical fish rows. Water-type assignments now total 734 freshwater, 63 brackish, 39 marine and 54 water-type-pending (assignments overlap). Reserved photo slots increase to 802; cleared fish image assignments remain 27. Build, deployment and live verification are pending.
