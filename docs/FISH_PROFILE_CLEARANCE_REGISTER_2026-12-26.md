@@ -42,7 +42,7 @@ Ten new canonical fish listings were added after checking the GitHub inventory a
 | **Live fish catalogue target** | **762** | **One listing per register row** |
 
 - Fish requiring water-type assignment: **54**; these remain visible in the Fresh Water review directory with **Water type to confirm**.
-- Freshwater-assigned records: **702**; records may also carry brackish or marine occurrence.
+- Freshwater-assigned records: **704**; records may also carry brackish or marine occurrence.
 - Brackish-assigned records: **26**; Marine-assigned records: **12**.
 - Corydoras & Aspidoras group: **51** listings (23 existing + 28 identity-checked additions).
 - All 752 fish have a photo slot in the listing and individual entry.
