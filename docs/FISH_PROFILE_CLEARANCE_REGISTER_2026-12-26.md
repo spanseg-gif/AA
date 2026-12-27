@@ -86,7 +86,7 @@ Eight duplicate allocation groups were confirmed to represent the same fish allo
 
 | Canonical listing | Combined allocations | Retained ID | Evidence |
 |---|---|---|---|
-| Big White-spot Pleco | L142 / L172 (LDA033) | `pleco-l142` | ScotCat identifies L142/LDA033 as one fish; L172 is listed as the LDA33 allocation. |
+| Big White-spot Pleco | L142 / LDA033 | `pleco-l142` | ScotCat identifies L142/LDA033 as one fish. L172 is not assigned to this Baryancistrus record because its identity is disputed. |
 | Tapajós Ancistrus | L213 / L370 | `pleco-l213` | ScotCat explicitly records L370 as the same species as L213. |
 | Curuá-Una Ancistrus | L289 / L485 | `pleco-l289` | ScotCat's Loricariidae list explicitly marks L485 as the same as L289. |
 | Cuiabá Hypostomus | L224 / L233 (LDA09) | `pleco-l224` | AquaInfo lists LDA09 as the same Hypostomus allocation as L224 and L233. |
@@ -377,7 +377,7 @@ Sources: [ScotCat — L142/LDA033](https://www.scotcat.com/loricariidae/baryanci
 - **Belém Cactus Pleco** — *Pseudacanthicus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda85`
 - **Belém Hypostomus** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda83`
 - **Big White-spot Bulldog Pleco** — *Dolichancistrus setosus* · Plecos & suckermouth catfish · Freshwater · `pleco-l225`
-- **Big White-spot Pleco (L142 / L172)** — *Baryancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l142`
+- **Big White-spot Pleco (L142)** — *Baryancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l142`
 - **Big-spot Peckoltia** — *Ancistomus cf. feldbergae* · Plecos & suckermouth catfish · Freshwater · `pleco-l163`
 - **Black Cactus Pleco** — *Pseudacanthicus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l320`
 - **Black Wing Pleco** — *Guyanancistrus niger* · Plecos & suckermouth catfish · Freshwater · `pleco-l039`

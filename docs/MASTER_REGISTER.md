@@ -1229,3 +1229,10 @@ The required fish information is the user's exact four-section checklist recorde
 - **Automated checks:** regression/catalogue tests passed; type-check and production build passed; GitHub Pages publish passed; live homepage, bundle, 759-row inventory, alias presence and deployed commit passed; Chromium launch of the published app passed.
 - **GitHub Actions:** workflow run #1483 completed successfully. Status: Completed & verified.
 - **Images:** no image was added or changed; image assignment inventory remains unchanged.
+
+
+### Pleco alias-collision audit correction — 27 December 2026
+
+- Corrected the L142 alias set: canonical Baryancistrus sp. L142 now carries L142/LDA033/LDA33 only. Removed the erroneous L172 alias and removed L172 from the public common-name label.
+- L172 remains an unresolved historical code, not a confirmed alias of L142. The available sources disagree about its identity, but they do not support mapping it to the L142 Baryancistrus.
+- Regression coverage now prevents L172 from being reattached to the L142 record. No new fish record was added and the canonical inventory remains 759.

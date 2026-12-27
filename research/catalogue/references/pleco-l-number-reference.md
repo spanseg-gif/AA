@@ -222,3 +222,11 @@ The existing Tiger Pleco record now has a 12-section research draft. L002 and L0
 - This is a catalogue grouping decision, not a claim that every taxonomic source regards the codes as the same biological form. Seriously Fish describes L007 as an undescribed cf. galaxias variant with larger spots, a shorter snout and a higher dorsal fin than L029; ScotCat notes that the differences may instead reflect juvenile/adult variation and illustrates the varieties together as L. galaxias. The historical Brazilian 2012 ornamental-fish list also labels L007 as L. cf. galaxias and L029 as L. galaxias.
 - Keep the one public profile, but preserve both code labels and the identification uncertainty. When a specimen's locality or code is known, retain that provenance rather than assuming all variants are interchangeable.
 - Sources: Seriously Fish — https://www.seriouslyfish.com/species/leporacanthicus-galaxias ; ScotCat — https://www.scotcat.com/loricariidae/leporacanthicus_galaxias.htm ; Brazilian 2012 list — https://www.gov.br/ibama/pt-br/centrais-de-conteudo/arquivos/arquivos-pdf/ini-20mpa-mma-20n01-2012-20-20peixes-20ornamentais-20continentais-pdf
+
+
+### L142/LDA033 versus L172 cross-reference correction — 27 December 2026
+
+- L142 and LDA033 are the same Baryancistrus sp. record, as documented by ScotCat: https://www.scotcat.com/loricariidae/baryancistrus_lda33.htm
+- Do not include L172 as an alias of L142. Historical lists conflict: the 2012 Brazilian ornamental-fish list associates L172 with Leporacanthicus heterodon, while other specialist references question the L172 assignment and distinguish it from L. heterodon. In either case, it is not the L142/LDA033 Baryancistrus.
+- The public L142 entry now carries L142/LDA033 only. L172 remains an unresolved historical identifier and is not routed to the wrong fish profile until its identity is resolved.
+- Sources: ScotCat L142/LDA033 — https://www.scotcat.com/loricariidae/baryancistrus_lda33.htm ; Brazilian 2012 list — https://www.gov.br/ibama/pt-br/centrais-de-conteudo/arquivos/arquivos-pdf/ini-20mpa-mma-20n01-2012-20-20peixes-20ornamentais-20continentais-pdf ; Catfish Codex — https://catfishcodex.com/page-one/leporacanthicus/leporacanthicus-heterodon/
