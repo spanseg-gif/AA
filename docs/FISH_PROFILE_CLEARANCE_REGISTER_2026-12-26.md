@@ -1013,3 +1013,14 @@ Sources: [ScotCat — L142/LDA033](https://www.scotcat.com/loricariidae/baryanci
 - Image licensing rule refined: Aquarist Atlas is an image-discovery lead only. Its species pages may mix CC-licensed photographs with photographs shown by permission from a rights-holder; each photograph must be checked individually. Record the photographer, source page, exact licence/version and licence URL, attribution text, and any changes. Permission for use on Atlas does not transfer to AA. No Atlas image is cleared by default.
 
 - L062 locality/identity conflict clarified in the profile: L-Welse records the code from Rio Amapá Grande, while Aquarist Atlas maps it to *Loricaria cataphracta* and notes a PlanetCatfish association with specimens exported from Suriname. The descriptive “Amapá Grande Whiptail” name is therefore tied to the L-Welse locality record, not assumed for every fish traded as L062.
+
+## Pleco research checkpoint — L065 and L067 — 27 December 2026
+
+- Enriched two existing catalogue records only: Blizzard Cactus Pleco (L065) and Yellow-spotted Stream Pleco (L067). No new fish rows, aliases or image assignments were added.
+- L065 remains an undescribed Pseudacanthicus-like form from Rio Manacapuru. Adult-size reports vary from approximately 20–30 cm total length; 150 cm is used as a conservative aquarium baseline. Juvenile spotting may fade with age. L065 remains separate from L097, L282 and L380 because the proposed relationship is unresolved. Captive cave spawning and male brood guarding are documented, but exact incubation and routine fry schedules remain unknown.
+- L067 is formally described as Pseudancistrus asurini. Its documented range includes Rio Xingu near Altamira and Rio Iriri. Adult size is approximately 25 cm total length, with a specialist 120 cm aquarium recommendation. It is primarily an aufwuchs grazer; adult males can be territorial toward other large loricariids.
+- L067 is not L017: L017 is Hopliancistrus wolverine. No L017/LDA15 alias was added to L067.
+- L066 is already an alias on the King Tiger Pleco record and was not created as a separate listing or profile in this batch.
+- Both new drafts include all ten distinct Feeding fields, keep source names only in the bottom References list, and leave unsupported lifespan, water chemistry, fry and South African legal details unresolved.
+- No image licensing or image assignment was changed. Existing image-verification inventory remains unchanged.
+- Status: Implemented; regression/build/Pages/live-site verification pending.
