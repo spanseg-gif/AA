@@ -4,7 +4,7 @@ Date: 2026-12-26
 
 ## Allocation target
 
-**758 unique fish listings** are recorded below. This complete inventory is the authoritative name-and-placement list for the next research phase; it deliberately contains no care profiles or stocking advice. The application now reads this inventory directly, validates all 758 IDs as unique during the build, and creates one live catalogue entry per register row.
+**757 unique fish listings** are recorded below. This complete inventory is the authoritative name-and-placement list for the next research phase; it deliberately contains no care profiles or stocking advice. The application now reads this inventory directly, validates all 757 IDs as unique during the build, and creates one live catalogue entry per register row.
 
 ## Application allocation rules
 
@@ -19,21 +19,21 @@ Date: 2026-12-26
 
 | Register inventory check | Records | Result |
 |---|---:|---|
-| Complete fish inventory rows | 758 | Parsed directly from this register by the app |
-| Unique catalogue IDs | 758 | No repeated IDs |
-| Unique common-name titles | 758 | No repeated titles |
+| Complete fish inventory rows | 757 | Parsed directly from this register by the app |
+| Unique catalogue IDs | 757 | No repeated IDs |
+| Unique common-name titles | 757 | No repeated titles |
 | Category groups | 31 | Listed through the water-type/category navigation |
-| **Live fish catalogue target** | **758** | **One listing per register row** |
+| **Live fish catalogue target** | **757** | **One listing per register row** |
 
 - Fish requiring water-type assignment: **54**; these remain visible in the Fresh Water review directory with **Water type to confirm**.
 - Freshwater-assigned records: **702**; records may also carry brackish or marine occurrence.
 - Brackish-assigned records: **16**; Marine-assigned records: **7**.
 - Corydoras & Aspidoras group: **51** listings (23 existing + 28 identity-checked additions).
-- All 758 fish have a photo slot in the listing and individual entry.
+- All 757 fish have a photo slot in the listing and individual entry.
 
 ## Water-type menu rule — 2026-12-26
 
-The public browsing menu must remain organised through the three separate water-type entry points: **Fresh Water, Marine Water and Brackish Water**. Do not add a cross-water **All Fish Listings** option to the freshwater group menu; the user has explicitly asked for that duplicate/confusing menu option to be removed. Keep the canonical 758-record inventory in the GitHub source register, and show records only through the appropriate water-type/category directory rules. Water-type-pending fish may remain in the freshwater review directory with their status clearly labelled; this does not make them confirmed freshwater fish.
+The public browsing menu must remain organised through the three separate water-type entry points: **Fresh Water, Marine Water and Brackish Water**. Do not add a cross-water **All Fish Listings** option to the freshwater group menu; the user has explicitly asked for that duplicate/confusing menu option to be removed. Keep the canonical 757-record inventory in the GitHub source register, and show records only through the appropriate water-type/category directory rules. Water-type-pending fish may remain in the freshwater review directory with their status clearly labelled; this does not make them confirmed freshwater fish.
 
 Acceptance conditions:
 - The three water-type entry points remain distinct.
@@ -42,7 +42,7 @@ Acceptance conditions:
 - Duplicate canonical IDs and duplicate common-name titles remain at zero.
 - Build, automated regression tests, deployment and live browser navigation are verified before marking the menu complete.
 
-Batch 001 remains historical work already entered. The 28 approved Corydoradinae records below are identity-stage catalogue candidates only; full species profiles and stocking guidance remain paused until these listing conditions pass. A GitHub commit or passing source-level test alone is not proof that the live app displays all 758 listings.
+Batch 001 remains historical work already entered. The 28 approved Corydoradinae records below are identity-stage catalogue candidates only; full species profiles and stocking guidance remain paused until these listing conditions pass. A GitHub commit or passing source-level test alone is not proof that the live app displays all 757 listings.
 
 ## Fish research rollout — Batch 001
 
@@ -71,7 +71,7 @@ The first batch is **not complete clearance**: South African legal checks, healt
 |---|---:|---|
 | Cleared, attributed photographs assigned | 27 | The photograph is displayed in the listing and entry. |
 | No cleared photograph assigned | 734 | The slot displays **Photo coming soon**. |
-| **Total fish photo slots** | **758** | One reserved slot per canonical fish listing. |
+| **Total fish photo slots** | **757** | One reserved slot per canonical fish listing. |
 
 - The 27 currently cleared assignments comprise 26 fish-specific records in `research-image-candidates.json` and the cleared Bronze Cory photograph in the original fish preview source.
 - The 26 candidate assignments each have an image URL, source URL, credit and licence recorded, and their IDs match canonical fish IDs in this register.
@@ -103,7 +103,7 @@ Ten duplicate allocation groups are now confirmed to represent the same fish all
 - The canonical listings retain **163 distinct L-number labels** across titles and searchable aliases; no exact L-number label is duplicated. The L127/L207 and L240/L241 groupings now join the earlier eight consolidations. Other repeated names, shared genera and locality codes were checked separately; they remain distinct unless direct identity evidence supports a merge.
 - **L113 / L234 remain separate:** sources conflict. Current Seriously Fish treatment regards L234 as an unidentified São Francisco species rather than *Megalancistrus parananus*; an older Aquarium Glaser article had grouped the numbers. The disagreement is not resolved by merging them.
 - **L197 / L269 remain separate:** a specialist account says they may be varieties of one species, but also records substantial differences and does not establish identity.
-- **L413 / L416 remain separate locality records:** both are assigned *Chaetostoma orientale*, but their L-number references identify different source rivers; the locality-form distinction is retained.
+- **L413 / L416 are one species listing:** both identifiers are assigned to *Chaetostoma orientale*. Keep one Oriental Rubbernose Pleco profile and retain known river/locality provenance within that profile.
 - **L309 remains separate from L213 / L370:** despite sharing the Tapajós region and genus, a specialist account describes L309 as a distinct, unusual Ancistrus form.
 - **L052 / L168 remain separate** pending resolution of conflicting published interpretations. Other distinct locality forms and unresolved identities are not merged.
 - Every canonical listing retains one photo slot. No new photographs or care details were fabricated.
@@ -604,7 +604,6 @@ Sources: [ScotCat — L142/LDA033](https://www.scotcat.com/loricariidae/baryanci
 - **Maicuru Lithoxus** — *Lithoxus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l433`
 - **Maicuru Peckoltia** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l495`
 - **Maicuru Pseudancistrus** — *Pseudancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l436`
-- **Maicuru Rubbernose Pleco** — *Chaetostoma orientale* · Plecos & suckermouth catfish · Freshwater · `pleco-l416`
 - **Snowflake Bristlenose (L530)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l530`
 - **Purus Bristlenose (LDA93)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda93`
 - **Manaus Peckoltia (LDA81)** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda81`
