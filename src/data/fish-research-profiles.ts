@@ -3321,6 +3321,330 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
     ]
   }),
 
+  'pleco-l112': createPlecoResearchDraft({
+    id: "pleco-l112",
+    identification: "Trombetas Hypostomus — L112, an undescribed Hypostomus in the Loricariidae. The specialist L-number record places it in the Rio Trombetas near Cachoeira Porteira, Pará, Brazil, and records the German trade synonym Trombetas-Schilderwels. Keep the identification at genus level; do not assign a described species name from appearance alone.",
+    adultSizeAndFootprint: "Reported to exceed 30 cm total length. Welsfans lists a 200 cm aquarium as its planning baseline. This is a large, heavy-bodied fish; prioritise floor area, filtration capacity and swimming room rather than relying on volume alone. No reliable male/female adult-size difference is established.",
+    originAndHabitat: "Rio Trombetas near Cachoeira Porteira, Pará, Brazil, in the Amazon basin. The specialist database classifies the locality as clear water. Detailed species-specific microhabitat, seasonal movements and measured current speeds are not available in the reviewed material.",
+    waterAndStability: "A specialist L-number record gives 25–29°C and pH 5.0–7.0. Treat these as reported husbandry bounds, not values to chase abruptly. GH, KH and TDS are not established for L112. Maintain stable, clean water with ammonia 0 and nitrite 0, low nitrate and strong gas exchange.",
+    flowOxygenSubstrate: "Use very strong biological and mechanical filtration with high oxygenation and good circulation. Provide a broad, open bottom, stable rockwork, large shaded retreats and wood. Secure heavy décor against undermining; avoid sharp substrate and ensure waste can be siphoned from beneath shelters.",
+    socialBehaviour: "The specialist record says small groups may be kept and individual keeping is possible, but detailed L112-specific aggression observations are limited. A single adult is the cautious starting point unless the aquarium is exceptionally large and provides multiple separate retreats. Monitor competition around caves and feeding points.",
+    dietAndHealth: "The specialist record classifies the diet as mainly omnivorous. Offer a varied sinking diet with substantial plant matter, algae/biofilm and suitable animal-protein foods; do not assume it is a dedicated wood-eater. Large Hypostomus produce substantial waste, so feeding and filtration must be managed together.",
+    lifespanGrowthSourcing: "A reliable L112-specific captive lifespan and growth curve were not found. The L-number identifies an undescribed trade form; verify the code and collection provenance because other large Hypostomus can be mislabelled. Current South African import, possession and invasive-species status has not been checked.",
+    breeding: "No reliable L112-specific aquarium breeding account, clutch size, incubation period or fry schedule was established. Do not transfer breeding details from other Hypostomus species as if they were confirmed for L112.",
+    communitySuitability: { verdict: "Conditional", reason: "Only consider with robust, compatible fish in a very large, mature freshwater aquarium. Adult size above 30 cm, high waste output and the need for substantial floor area rule it out for ordinary community tanks and small aquariums." },
+    southAfricaLegal: "Current South African import, possession, transport and invasive-species status has not been verified. Do not infer legality from international trade listings; check current national and provincial requirements before acquisition or movement. Never release aquarium fish into natural waterways.",
+    unresolved: ["Formal species identity and diagnostic characters.", "Exact microhabitat, flow and seasonal habitat use.", "GH, KH and TDS.", "Captive lifespan and growth rate.", "L112-specific social behaviour and breeding/fry development.", "Measured feeding portions and age-specific feeding schedules.", "Current South African legal/import status."],
+    sources: [
+      { label: "Welsfans — Hypostomus sp. L112", url: "https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=172" },
+      { label: "Welsfans — Hypostomus genus and L-number husbandry table", url: "https://www.suedamerikafans.de/en/wels-datenbank/welsgattung/?gattung_name=Hypostomus" },
+      { label: "Aquarium Fish Rescue — L-numbers 101–200", url: "https://fishrescue.wordpress.com/pleco-pages/pleco-l-numbers-101-to-200/" }
+    ],
+    feedingNotes: [
+      "Adult feeding frequency: Provide a measured adult ration daily; adjust to body condition and actual intake.",
+      "Juvenile feeding frequency: Offer smaller portions daily and monitor growth; an L112-specific juvenile schedule is not published.",
+      "Fry feeding frequency: No verified L112 fry schedule or first-food protocol was found.",
+      "Suitable food types: Varied sinking omnivore foods, plant-rich wafers, vegetables, aufwuchs/biofilm and occasional suitable animal-protein foods.",
+      "Feeding behaviour and method: Feed on the bottom, including after lights dim; distribute food so the fish can reach it without competition.",
+      "Portion sizes: No measured L112 ration is published; use small portions that are consumed and adjust against body condition.",
+      "Feeding access in community aquariums: Use several widely spaced feeding stations and verify the pleco is actually eating.",
+      "Leftover food and removal: Remove uneaten vegetables and sinking foods before they decay; siphon trapped waste from shelters.",
+      "Signs of underfeeding: Hollow abdomen, loss of body condition, reduced activity or failure to grow normally.",
+      "Signs of overfeeding: Persistent leftovers, bloating, excess faeces and rising organic load or deteriorating water quality."
+    ]
+  }),
+  'pleco-l117': createPlecoResearchDraft({
+    id: "pleco-l117",
+    identification: "Guyana Hypostomus (L117) — an undescribed Hypostomus trade form in the Loricariidae. Specialist records associate L117 with Guyana but state that the exact collection locality is unknown. Keep it distinct from L118 and L119; no evidence reviewed establishes that the three codes are the same fish.",
+    adultSizeAndFootprint: "A specialist L-number database reports more than 30 cm total length and a 150 cm aquarium baseline. Because the exact species and locality are unresolved, treat this as a minimum planning reference rather than a guaranteed adult maximum. No reliable sex-specific body-size difference is established.",
+    originAndHabitat: "Country-level origin is recorded as Guyana, but the precise river and collection locality are unknown. No defensible species-specific description of water colour, substrate, current or seasonal habitat was found.",
+    waterAndStability: "No reliable L117-specific temperature, pH, GH, KH or TDS range was found. Do not copy the values of L118 or L119 simply because all three are Guyanese Hypostomus trade codes. Maintain stable, clean, well-oxygenated freshwater; ammonia 0 and nitrite 0.",
+    flowOxygenSubstrate: "Species-specific flow and substrate requirements are not documented. Until locality-level evidence is available, provide strong filtration, good oxygenation, open bottom space, smooth hardscape and secure retreats without claiming a particular current regime is proven.",
+    socialBehaviour: "Welsfans indicates small-group keeping may be suitable and individual keeping is possible, but this is a database-level recommendation rather than a detailed behavioural study. Provide multiple shelters if more than one is kept and watch for competition as fish mature.",
+    dietAndHealth: "The specialist database classifies the diet as mainly omnivorous; whether plant matter is a major component is unknown. Use a varied sinking omnivore diet and observe actual feeding response. No L117-specific disease or medication sensitivity profile was established.",
+    lifespanGrowthSourcing: "A captive lifespan, growth curve and reliable identification guide were not found. Retain L117 as an undescribed trade identity and request locality and supplier provenance where possible. South African legal/import status remains unchecked.",
+    breeding: "Breeding is listed as unknown in the specialist database. No reliable L117-specific spawning, egg, parental-care or fry information was found.",
+    communitySuitability: { verdict: "Conditional", reason: "The reported adult size above 30 cm and 150 cm tank baseline make this unsuitable for small community aquariums. Consider only in a large, mature system with compatible robust fish, and only when its identity and adult needs are understood." },
+    southAfricaLegal: "Current South African import, possession, transport and invasive-species status has not been verified. Check current requirements before acquisition or movement; never release aquarium specimens.",
+    unresolved: ["Exact Guyanese river/locality and natural habitat.", "Species identity and diagnostic features.", "Temperature, pH, GH, KH and TDS.", "Whether the >30 cm size is a confirmed adult measurement.", "L117-specific feeding composition, lifespan, breeding and fry care.", "South African legal/import status."],
+    sources: [
+      { label: "Welsfans — Hypostomus sp. L117", url: "https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=205" },
+      { label: "Welsfans — L-numbers 101–200", url: "https://www.suedamerikafans.de/en/wels-datenbank/l-nummern/?db_lnr_bis=200&db_lnr_von=101" },
+      { label: "AquaInfo — L-number reference", url: "https://aquainfo.nl/en/l-numbers-and-lda-numbers-the-explanation/" }
+    ],
+    feedingNotes: [
+      "Adult feeding frequency: Offer a controlled daily feeding opportunity; exact L117 frequency trials are unavailable.",
+      "Juvenile feeding frequency: Small daily meals are a cautious husbandry approach, not an L117-tested schedule.",
+      "Fry feeding frequency: Unknown; no L117 fry protocol was located.",
+      "Suitable food types: The specialist database describes the genus-level diet as omnivorous; use varied sinking omnivore foods while observing acceptance.",
+      "Feeding behaviour and method: Provide food on the substrate and sheltered surfaces; the exact L117 feeding mode is undocumented.",
+      "Portion sizes: No measured portion data exist; begin conservatively and adjust to observed consumption and body condition.",
+      "Feeding access in community aquariums: Provide a separate feeding location and check that faster fish do not consume the ration first.",
+      "Leftover food and removal: Remove uneaten food promptly and keep the substrate clear of trapped organic matter.",
+      "Signs of underfeeding: Hollow abdomen, declining body condition, reduced activity or poor growth.",
+      "Signs of overfeeding: Uneaten food, bloating, excess waste and deteriorating water quality."
+    ]
+  }),
+  'pleco-l118': createPlecoResearchDraft({
+    id: "pleco-l118",
+    identification: "Guyana Hypostomus (L118) — an undescribed Hypostomus trade form in the Loricariidae. Specialist records list Guyana as the country of origin but state that the exact locality is unknown. Keep L118 separate from L117 and L119; no confirmed synonymy between these codes was established.",
+    adultSizeAndFootprint: "Welsfans reports more than 30 cm total length and a 150 cm aquarium baseline. A separate older hobby-forum post gives a smaller 20 cm estimate and different water values, but it is not strong enough to replace the specialist database figure. Plan conservatively for a large fish. No sex-specific size difference is established.",
+    originAndHabitat: "Guyana is the recorded country of origin; the precise river and collection locality are unknown. Habitat type, flow, substrate and seasonal conditions remain unverified.",
+    waterAndStability: "The specialist L-number database does not provide a confirmed temperature or chemistry range. An older hobby-forum post reports 22–25°C and pH 6.5–7.2, but its 20 cm size estimate conflicts with the specialist >30 cm record; treat the forum figures as unverified observations, not care targets. GH, KH and TDS are unknown.",
+    flowOxygenSubstrate: "No L118-specific current or substrate measurements were found. Provide strong filtration, high oxygenation, stable water and a spacious, open bottom with secure smooth shelters. Do not claim a fast-water or soft-substrate requirement without locality evidence.",
+    socialBehaviour: "Welsfans indicates small-group keeping may be possible and individual keeping is also possible. Detailed L118-specific aggression and social observations are not available. Multiple fish need separate retreats and monitoring for competition.",
+    dietAndHealth: "The specialist database describes the diet as mainly omnivorous, while the proportion of plant material is unknown. Offer a varied sinking omnivore diet and monitor intake. No species-specific health or medication sensitivity evidence was found.",
+    lifespanGrowthSourcing: "No verified captive lifespan, growth curve or diagnostic identification guide was located. The reported size disagreement (20 cm in an old hobby post versus >30 cm in specialist records) remains open; use the larger planning assumption until better evidence appears. South African legal/import status is unchecked.",
+    breeding: "Breeding is recorded as unknown in the specialist database. No reliable L118-specific egg, cave, parental-care or fry-development information was found.",
+    communitySuitability: { verdict: "Conditional", reason: "The conservative adult-size and tank-footprint reports make L118 unsuitable for small aquariums. It may be considered only in a large, mature freshwater system with compatible robust tankmates and enough bottom space." },
+    southAfricaLegal: "Current South African import, possession, transport and invasive-species status has not been verified. Check current requirements before acquisition or movement; never release aquarium specimens.",
+    unresolved: ["Exact Guyanese locality and habitat.", "Species identity and diagnostic features.", "Conflict between the older 20 cm hobby report and specialist >30 cm size.", "Temperature, pH, GH, KH and TDS consensus.", "L118-specific feeding, lifespan, breeding and fry data.", "South African legal/import status."],
+    sources: [
+      { label: "Welsfans — Hypostomus sp. L118", url: "https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=204" },
+      { label: "Welsfans — L-numbers 101–200", url: "https://www.suedamerikafans.de/en/wels-datenbank/l-nummern/?db_lnr_bis=200&db_lnr_von=101" },
+      { label: "Aquariofilia.net — older L118 hobby report (conflicting, lower evidence)", url: "https://www.aquariofilia.net/forum/topic/20562-informacao-l118/" }
+    ],
+    feedingNotes: [
+      "Adult feeding frequency: Provide a measured daily feeding opportunity; no L118-specific frequency trial is available.",
+      "Juvenile feeding frequency: Offer small daily meals as a cautious approach and monitor growth; this is not a verified L118 schedule.",
+      "Fry feeding frequency: Unknown; no reliable L118 fry schedule or first-food protocol was found.",
+      "Suitable food types: Specialist data describe an omnivorous diet; use varied sinking omnivore foods and observe whether plant or animal foods are preferred.",
+      "Feeding behaviour and method: Present food on the bottom and at more than one sheltered location; exact feeding behaviour is undocumented.",
+      "Portion sizes: No measured L118 ration is published; adjust small portions to intake and body condition.",
+      "Feeding access in community aquariums: Use multiple feeding points and check the pleco is not outcompeted.",
+      "Leftover food and removal: Remove uneaten foods promptly and siphon trapped waste.",
+      "Signs of underfeeding: Hollow abdomen, reduced condition, low activity or poor growth.",
+      "Signs of overfeeding: Persistent leftovers, bloating, excess faeces and declining water quality."
+    ]
+  }),
+  'pleco-l119': createPlecoResearchDraft({
+    id: "pleco-l119",
+    identification: "Guyana Hypostomus (L119) — an undescribed Hypostomus trade form from Guyana. L-Welse describes the original small specimen as orange-finned, with body spots increasing in size toward the tail, and suggests it may be a local form of Hypostomus plecostomus. That is a hypothesis, not a confirmed species assignment; retain Hypostomus sp. L119.",
+    adultSizeAndFootprint: "Specialist records report more than 30 cm total length and a 150 cm aquarium baseline. The original description was based on a juvenile of about 9 cm, so mature size and ontogenetic pattern change should be treated carefully. No reliable male/female body-size difference is established.",
+    originAndHabitat: "Recorded from Guyana, with a wider possible distribution discussed for Guyana to French Guiana if the proposed H. plecostomus relationship is correct. The exact L119 collection locality is not established. Do not convert this tentative range into a confirmed distribution.",
+    waterAndStability: "L-Welse reports 24–29°C and pH 6.0–7.0. These are published L119 care figures, not experimentally established limits. GH, KH and TDS are not established. Maintain stable, clean, well-oxygenated water and avoid sudden chemistry changes.",
+    flowOxygenSubstrate: "A detailed L119 field habitat description is unavailable. Provide strong filtration, good oxygenation, a broad bottom, smooth hardscape and secure caves or shaded retreats. Avoid inferring a specialised high-current requirement from other Hypostomus.",
+    socialBehaviour: "Species-specific social evidence is sparse. The specialist L-number database permits individual keeping and recommends small groups for the genus-level record. Provide enough floor space and separate shelters if more than one is kept.",
+    dietAndHealth: "No well-supported L119-specific natural diet study was found. A varied omnivorous Hypostomus diet is a cautious provisional approach; include suitable sinking foods and plant matter, then monitor feeding response. Do not describe it as a specialist wood-eater without evidence.",
+    lifespanGrowthSourcing: "No reliable captive lifespan or growth curve was located. The proposed relationship to H. plecostomus remains provisional and should not replace the L119 trade identity. Verify the orange fin colour, spotted pattern and provenance; South African legal/import status is unchecked.",
+    breeding: "No reliable L119-specific captive breeding, clutch-size, incubation or fry-care record was found. Do not apply general Hypostomus breeding behaviour as confirmed L119 information.",
+    communitySuitability: { verdict: "Conditional", reason: "A reported adult size above 30 cm and a 150 cm tank baseline make this unsuitable for small aquariums. Consider only in a large, mature system with robust compatible fish and adequate bottom area." },
+    southAfricaLegal: "Current South African import, possession, transport and invasive-species status has not been verified. Check current national and provincial requirements before acquisition or movement; never release aquarium specimens.",
+    unresolved: ["Whether L119 is a local form of H. plecostomus or a distinct undescribed species.", "Exact collection locality and natural habitat.", "Mature size and pattern changes from juvenile to adult.", "GH, KH and TDS.", "L119-specific diet, lifespan and reproduction.", "South African legal/import status."],
+    sources: [
+      { label: "L-Welse — Hypostomus sp. L119", url: "https://www.l-welse.com/reviewpost/showproduct.php/product/131" },
+      { label: "Welsfans — L-numbers 101–200", url: "https://www.suedamerikafans.de/en/wels-datenbank/l-nummern/?db_lnr_bis=200&db_lnr_von=101" },
+      { label: "AquaInfo — L-number reference", url: "https://aquainfo.nl/en/l-numbers-and-lda-numbers-the-explanation/" }
+    ],
+    feedingNotes: [
+      "Adult feeding frequency: Provide a measured daily feeding opportunity; no L119-specific feeding trial is available.",
+      "Juvenile feeding frequency: Offer small daily meals while monitoring growth; the original L119 description concerns a juvenile, not a tested feeding schedule.",
+      "Fry feeding frequency: Unknown; no L119 fry first-food or frequency data were verified.",
+      "Suitable food types: Use varied sinking omnivore foods with plant matter; exact natural diet proportions are unresolved.",
+      "Feeding behaviour and method: Feed on the bottom and offer food after lights dim if daytime competition prevents access.",
+      "Portion sizes: No measured L119 ration is published; use small portions and adjust to intake and body condition.",
+      "Feeding access in community aquariums: Provide more than one feeding point and check the fish is not displaced.",
+      "Leftover food and removal: Remove uneaten food before decay and siphon waste from beneath shelters.",
+      "Signs of underfeeding: Hollow abdomen, declining body condition, low activity or poor growth.",
+      "Signs of overfeeding: Persistent leftovers, bloating, excess faeces and declining water quality."
+    ]
+  }),
+  'pleco-l125': createPlecoResearchDraft({
+    id: "pleco-l125",
+    identification: "Silver-spot Bristlenose — Ancistrus sp. L125, an undescribed Ancistrus in the Loricariidae. Ancistrus.at describes a small grey fish with fine silvery spots and a pale edge to the caudal fin. AquaInfo and some L-number lists associate L125 with L150, but the current AA inventory keeps the records separate; do not merge them without a dedicated allocation audit.",
+    adultSizeAndFootprint: "A specialist Ancistrus profile reports approximately 10–12 cm and a tank length from 60 cm. Provide a longer footprint for groups, multiple caves and stable feeding access. No reliable evidence establishes a distinct male/female adult body-size range; do not add separate sex-specific sizes.",
+    originAndHabitat: "L-number references associate L125 with the Orinoco region around Puerto Ayacucho, Venezuela. Precise collection habitat and seasonal ecology are not described in the reviewed species profile. Keep the locality attribution qualified because L-number trade histories can be inconsistent.",
+    waterAndStability: "Ancistrus.at reports 24–28°C, pH 6–8 and conductivity below 450 µS/cm. Conductivity is not interchangeable with TDS. GH and KH are not specified. Maintain stable, clean, well-oxygenated water; ammonia 0 and nitrite 0.",
+    flowOxygenSubstrate: "Provide good biological filtration, oxygenation, wood and smooth surfaces for grazing, plus secure caves. Maintain open bottom space and avoid sharp décor. A strict L125-specific current or substrate grain-size requirement was not established.",
+    socialBehaviour: "The species profile describes L125 as a small Ancistrus but does not provide a detailed social study. Ancistrus may compete for preferred caves, especially mature males; provide more shelters than fish and monitor interactions if keeping a group.",
+    dietAndHealth: "Treat as an omnivorous aufwuchs grazer with a plant-forward diet: algae and biofilm, vegetables and complete sinking herbivore foods. Do not rely on tank algae alone. Monitor newly acquired fish for hollow bellies and ensure food reaches them after lights dim.",
+    lifespanGrowthSourcing: "IUCN status is listed as Not Evaluated in the specialist Ancistrus profile. Captive lifespan and growth curve are not documented. The silvery spotting and pale caudal edge are useful identification clues. South African legal/import status has not been verified.",
+    breeding: "The specialist profile rates breeding as possible but does not provide a reliable L125-specific clutch size, incubation period or fry schedule. General Ancistrus cave spawning and male brood care should be treated as genus-level context, not a verified L125 breeding account.",
+    communitySuitability: { verdict: "Conditional", reason: "Its reported 10–12 cm adult size and 60 cm minimum tank length may suit a peaceful freshwater community with adequate floor space, caves and feeding access. Avoid aggressive bottom dwellers and crowded multi-male Ancistrus setups." },
+    southAfricaLegal: "Current South African import, possession, transport and invasive-species status has not been verified. Confirm current requirements before acquisition or movement; never release aquarium specimens.",
+    unresolved: ["Whether L125 and L150 are the same allocation in the current AA register; no merge made here.", "Exact collection locality and natural microhabitat.", "GH, KH and species-specific TDS limits.", "Reliable captive lifespan and growth curve.", "L125-specific clutch, incubation and fry-feeding details.", "South African legal/import status."],
+    sources: [
+      { label: "Ancistrus.at — Ancistrus sp. L125 / Silver-spot Bristlenose", url: "https://www.ancistrus.at/en/ancistrus/ancistrus-sp-l125/" },
+      { label: "AquaInfo — L-numbers and LDA-numbers", url: "https://aquainfo.nl/en/l-numbers-and-lda-numbers-the-explanation/" },
+      { label: "Welsfans — L-number database", url: "https://www.suedamerikafans.de/en/wels-datenbank/l-nummern/" }
+    ],
+    feedingNotes: [
+      "Adult feeding frequency: Provide daily access to suitable plant-based foods and grazing surfaces.",
+      "Juvenile feeding frequency: Offer small sinking herbivore foods daily and monitor growth and body condition.",
+      "Fry feeding frequency: No verified L125-specific fry schedule or first-food protocol was found.",
+      "Suitable food types: Aufwuchs, algae/biofilm, vegetables and complete sinking herbivore foods.",
+      "Feeding behaviour and method: Bottom grazer; offer food on surfaces and in sheltered locations, including after lights dim.",
+      "Portion sizes: No measured L125 ration is published; adjust to actual intake and remove excess.",
+      "Feeding access in community aquariums: Provide a separate feeding point so faster fish do not take the entire ration.",
+      "Leftover food and removal: Remove uneaten vegetables and prepared foods before they decay.",
+      "Signs of underfeeding: Hollow abdomen, reduced grazing, loss of condition or poor juvenile growth.",
+      "Signs of overfeeding: Persistent food residue, bloating, excess waste or deteriorating water quality."
+    ]
+  }),
+  'pleco-l130': createPlecoResearchDraft({
+    id: "pleco-l130",
+    identification: "Tapajós Hypostomus (L130) — an undescribed Hypostomus trade form from the Rio Tapajós near Pimental, Pará, Brazil. Some trade material calls it Black-spotted Tapajós, but the common name is not consistently established. Specialist L-number records retain Hypostomus sp.; do not assign a described species name.",
+    adultSizeAndFootprint: "Published size reports conflict: Welsfans lists more than 30 cm and a 200 cm tank baseline, while one specialist retailer reports about 21 cm and another general page gives about 30 cm. Use the conservative >30 cm / 200 cm planning assumption until better mature-specimen measurements are available. No sex-specific adult-size difference is established.",
+    originAndHabitat: "Rio Tapajós near Pimental, Pará, Brazil. The specialist L-number record associates the fish with clear water in the Tapajós basin. Reports describe rocky or gravelly stretches with sand, roots and current, but fine-scale habitat observations remain limited.",
+    waterAndStability: "Welsfans lists 26–30°C; the retailer account reports 25–29°C and pH 6.0–7.5. Other L-number references give broader pH ranges. Use 26–29°C as a cautious overlap and treat pH around 6–7.5 as provisional, not a narrow target. GH, KH and TDS are unknown.",
+    flowOxygenSubstrate: "Provide strong filtration, high dissolved oxygen and moderate-to-strong circulation with some calmer resting zones. Use smooth rock, gravel or sand, roots and secure shelters. Avoid unstable rock piles and sharp substrate; maintain enough open floor area for a large adult.",
+    socialBehaviour: "One detailed trade account describes the fish as generally peaceful toward other species but territorial around shelters toward conspecifics. This is a limited source, not a controlled study. A single adult is the safer default; multiple fish need a very large footprint and separate retreats.",
+    dietAndHealth: "The trade account describes a varied diet including plant matter, biofilm, vegetables and occasional higher-protein foods. Do not treat it as algae-only. Feed after lights dim if necessary to reduce competition and remove leftovers because large loricariids add substantial organic waste.",
+    lifespanGrowthSourcing: "No reliable captive lifespan or growth curve was found. It is a rare trade form and some listings describe wild-caught origin; verify provenance and acclimate carefully. South African legal/import status remains unchecked.",
+    breeding: "No reliable L130-specific aquarium spawning, egg, parental-care or fry-development record was established. Do not borrow a breeding protocol from L137, L138 or L139 without evidence that it applies to L130.",
+    communitySuitability: { verdict: "Conditional", reason: "Potentially peaceful toward other fish, but the conservative adult-size estimate, large footprint, oxygen demand and shelter competition make it suitable only for a spacious, mature aquarium with robust compatible tankmates." },
+    southAfricaLegal: "Current South African import, possession, transport and invasive-species status has not been verified. Confirm current requirements before acquisition or movement; never release aquarium specimens.",
+    unresolved: ["Conflict in adult-size reports (about 21 cm versus >30 cm).", "Species identity beyond Hypostomus sp.", "Exact pH and hardness tolerance, GH, KH and TDS.", "Quantified natural diet and exact feeding portions.", "L130-specific lifespan and breeding/fry information.", "South African legal/import status."],
+    sources: [
+      { label: "Welsfans — Hypostomus genus and L-number husbandry table", url: "https://www.suedamerikafans.de/en/wels-datenbank/welsgattung/?gattung_name=Hypostomus" },
+      { label: "L-Welse — Hypostomus sp. L130", url: "https://www.l-welse.com/reviewpost/showproduct.php/product/142/cat/47" },
+      { label: "Ton.Fish — Hypostomus sp. L130 (trade profile; size and care claims treated cautiously)", url: "https://tonfish.dygo.net/en/spp/plecos/hypostomus-l-130" },
+      { label: "AquaInfo — L-numbers and LDA-numbers", url: "https://aquainfo.nl/en/l-numbers-and-lda-numbers-the-explanation/" }
+    ],
+    feedingNotes: [
+      "Adult feeding frequency: Provide a controlled daily feeding opportunity; adjust portions to body condition and waste load.",
+      "Juvenile feeding frequency: Offer small daily meals and monitor growth; no L130-specific juvenile schedule was found.",
+      "Fry feeding frequency: No verified L130 fry first-food or feeding schedule was found.",
+      "Suitable food types: Varied sinking foods, plant matter, vegetables, biofilm and occasional suitable animal-protein foods.",
+      "Feeding behaviour and method: Bottom forager; feeding after lights dim may help reduce competition.",
+      "Portion sizes: No measured ration is published; use small portions that are consumed and adjust to body condition.",
+      "Feeding access in community aquariums: Provide multiple feeding points and check the fish receives food before tankmates remove it.",
+      "Leftover food and removal: Remove uneaten vegetables and prepared foods promptly; siphon waste from beneath hardscape.",
+      "Signs of underfeeding: Hollow abdomen, loss of condition, reduced foraging or poor growth.",
+      "Signs of overfeeding: Persistent leftovers, bloating, excess faeces and rising organic load."
+    ]
+  }),
+  'pleco-l132': createPlecoResearchDraft({
+    id: "pleco-l132",
+    identification: "Cupari Hypostomus (L132) — an undescribed Hypostomus trade form from the Rio Cupari in the Rio Tapajós basin, Pará, Brazil. The German trade name Cupari-Schilderwels refers to this locality. Keep the identity at genus level and separate from L130; sources describe them as similar but do not establish that they are one species.",
+    adultSizeAndFootprint: "Specialist records report more than 30 cm total length and a 200 cm aquarium baseline. This is a large fish; provide a broad footprint and filtration sized for its adult waste output. No reliable male/female size difference is established.",
+    originAndHabitat: "Rio Cupari, a tributary in the lower Rio Tapajós basin near Aveiro, Pará, Brazil. Young specimens are reported from bank zones and woody accumulations in smaller tributaries, while larger fish occur in the main river. The source classifies the water as clear water.",
+    waterAndStability: "Welsfans reports 26–30°C; L-Welse gives pH 5.5–7.0. GH, KH and TDS are not established. Maintain stable, clean, oxygen-rich water and avoid abrupt pH or temperature changes.",
+    flowOxygenSubstrate: "Provide strong filtration and high oxygenation with open swimming and bottom space. Use secure rockwork, roots or wood and shaded retreats; keep décor stable and avoid sharp surfaces. The available habitat note distinguishes smaller tributary margins from the main river but does not quantify flow.",
+    socialBehaviour: "L-Welse describes L132 as unusually calm and graceful despite its large size. This is a specialist observation, not a guarantee for every adult. Small-group keeping is listed as possible in the database; provide multiple shelters and monitor conspecific interactions.",
+    dietAndHealth: "The genus-level record places this fish among Hypostomus/Cochliodon forms, but a detailed L132-specific diet analysis was not found. Use a varied sinking omnivore diet with plant matter and suitable grazing foods; do not assume it has the exact wood-eating specialisation recorded for some neighbouring Cochliodon forms.",
+    lifespanGrowthSourcing: "No reliable captive lifespan or growth curve was found. The L132 trade identity remains undescribed. Keep it separate from L130 and other Tapajós Hypostomus unless taxonomic evidence supports a merge. South African legal/import status is unchecked.",
+    breeding: "No reliable L132-specific captive breeding record, clutch size, incubation time or fry-feeding protocol was found.",
+    communitySuitability: { verdict: "Conditional", reason: "The reported size above 30 cm and 200 cm aquarium baseline exclude it from ordinary community tanks. Its calm behaviour may permit compatible tankmates, but only in a very large, mature system with adequate floor space and filtration." },
+    southAfricaLegal: "Current South African import, possession, transport and invasive-species status has not been verified. Check current national and provincial requirements before acquisition or movement; never release aquarium specimens.",
+    unresolved: ["Formal species identity and relationship to L130.", "Exact current speed and microhabitat measurements.", "GH, KH and TDS.", "L132-specific diet and wood requirement.", "Captive lifespan, breeding and fry development.", "South African legal/import status."],
+    sources: [
+      { label: "Welsfans — Hypostomus genus and L-number husbandry table", url: "https://www.suedamerikafans.de/en/wels-datenbank/welsgattung/?gattung_name=Hypostomus" },
+      { label: "L-Welse — Hypostomus sp. L132", url: "https://www.l-welse.com/reviewpost/showproduct.php/product/144" },
+      { label: "AquaInfo — L-numbers and LDA-numbers", url: "https://aquainfo.nl/en/l-numbers-and-lda-numbers-the-explanation/" }
+    ],
+    feedingNotes: [
+      "Adult feeding frequency: Provide a measured daily feeding opportunity; no L132-specific frequency trial is available.",
+      "Juvenile feeding frequency: Offer small daily meals and monitor growth; a specific L132 juvenile schedule is unknown.",
+      "Fry feeding frequency: No verified L132 fry schedule or first-food protocol was found.",
+      "Suitable food types: Varied sinking omnivore foods with plant matter and suitable grazing foods; precise natural diet proportions are unresolved.",
+      "Feeding behaviour and method: Present food on the bottom and at more than one sheltered location.",
+      "Portion sizes: No measured L132 ration is published; adjust to intake and body condition without leaving persistent waste.",
+      "Feeding access in community aquariums: Use separate feeding stations and verify the fish is not outcompeted.",
+      "Leftover food and removal: Remove uneaten food promptly and siphon debris from under wood and rockwork.",
+      "Signs of underfeeding: Hollow abdomen, reduced condition, low activity or poor growth.",
+      "Signs of overfeeding: Persistent leftovers, bloating, excess faeces or deteriorating water quality."
+    ]
+  }),
+  'pleco-l138': createPlecoResearchDraft({
+    id: "pleco-l138",
+    identification: "Red-eyed Cochliodon (L138) — an undescribed Cochliodon/Hypostomus-group loricariid from the Rio Tapajós basin above Itaituba, Pará, Brazil. Specialist L-number sources use both Cochliodon sp. and Hypostomus sp. The trade name Red-eyed Cochliodon is used in specialist discussion, but image-based identification has been confused in some older online records; retain the L138 code and genus-level uncertainty.",
+    adultSizeAndFootprint: "Specialist Welsfans data report approximately 30 cm total length and a 120 cm aquarium baseline. Treat 120 cm as a published minimum, not a guarantee of suitability; provide a broad floor area, strong filtration and multiple retreats. No sex-specific adult-size difference is established.",
+    originAndHabitat: "Rio Tapajós basin above Itaituba, Pará, Brazil. Specialist records classify the locality as clear water and list it alongside L137 and L139. A Catfish Codex review discusses possible extension toward the Rio Teles Pires but states that the original L138 locality is the Tapajós; do not treat Teles Pires as confirmed.",
+    waterAndStability: "Welsfans reports 26–30°C and pH 5.0–7.0. GH, KH and TDS are not established. Maintain stable, clean, well-oxygenated water; these published ranges are guides, not reasons to adjust a stable aquarium abruptly.",
+    flowOxygenSubstrate: "The specialist record associates it with clear-water Tapajós habitat. Provide strong filtration, good oxygenation, moderate-to-strong circulation with calmer resting areas, smooth rock and secure caves. Wood and broad grazing surfaces are recommended in the specialist discussion; avoid unstable hardscape.",
+    socialBehaviour: "Welsfans lists small-group keeping as possible and individual keeping as an option. A Catfish Codex account describes Cochliodon-group plecos as calm and peaceful, but detailed L138-specific behavioural studies are lacking. Provide multiple retreats and watch for competition.",
+    dietAndHealth: "Specialist sources place L138 in the Cochliodon group and describe these forms as wood-associated grazers that also take vegetables and some animal foods. Provide wood as a grazing resource, plant-rich sinking foods and occasional suitable protein. Broad-leaved plants may be grazed; this is a risk rather than a guaranteed behaviour.",
+    lifespanGrowthSourcing: "No reliable L138-specific captive lifespan or growth curve was found. Several older web listings have used incorrect photographs for L138, so do not identify a specimen by a copied online image alone. Confirm locality and pattern with specialist references. South African legal/import status remains unchecked.",
+    breeding: "The Catfish Codex describes cave spawning with male guarding of eggs and hatchlings for Cochliodon-group plecos, but does not establish a measured L138-specific breeding protocol. Exact clutch size, incubation, fry first food and timing remain unknown.",
+    communitySuitability: { verdict: "Conditional", reason: "Reported size around 30 cm and the need for a large, oxygen-rich aquarium make it unsuitable for small community setups. Calm behaviour may allow compatible tankmates, but ensure ample floor space, wood, caves and feeding access." },
+    southAfricaLegal: "Current South African import, possession, transport and invasive-species status has not been verified. Check current requirements before acquisition or movement; never release aquarium specimens.",
+    unresolved: ["Whether L138 should be placed in Cochliodon or Hypostomus pending formal revision.", "Exact distribution beyond the recorded upper Tapajós locality.", "GH, KH and TDS.", "L138-specific lifespan and natural diet proportions.", "L138-specific clutch size, incubation and fry schedule.", "South African legal/import status."],
+    sources: [
+      { label: "Welsfans — Cochliodon/Hypostomus sp. L138", url: "https://www.suedamerikafans.de/en/wels-datenbank/l-nummern/" },
+      { label: "Catfish Codex — Hypostomus sp. L138 “Teles Pires”", url: "https://catfishcodex.com/page-one/hypostomus/hypostomus-sp-l138-teles-pires/" },
+      { label: "AquaInfo — L-numbers and LDA-numbers", url: "https://aquainfo.nl/en/l-numbers-and-lda-numbers-the-explanation/" }
+    ],
+    feedingNotes: [
+      "Adult feeding frequency: Provide daily access to wood-associated grazing and suitable sinking foods.",
+      "Juvenile feeding frequency: Offer small daily meals; no L138-specific juvenile schedule is published.",
+      "Fry feeding frequency: No verified L138 fry first-food or feeding schedule was found.",
+      "Suitable food types: Wood-associated grazing, plant-rich sinking foods, vegetables and occasional suitable animal-protein foods.",
+      "Feeding behaviour and method: Bottom grazer; provide wood and sheltered feeding surfaces, with food available after lights dim.",
+      "Portion sizes: No measured L138 ration is published; adjust to actual intake and body condition.",
+      "Feeding access in community aquariums: Provide more than one feeding location so tankmates cannot monopolise the food.",
+      "Leftover food and removal: Remove uneaten vegetables and prepared foods; keep wood and caves free of decaying food.",
+      "Signs of underfeeding: Hollow abdomen, reduced grazing, loss of condition or poor growth.",
+      "Signs of overfeeding: Persistent leftovers, bloating, excess waste and declining water quality."
+    ]
+  }),
+  'pleco-l139': createPlecoResearchDraft({
+    id: "pleco-l139",
+    identification: "Tapajós Cochliodon (L139) — an undescribed Cochliodon/Hypostomus-group loricariid from the Rio Tapajós basin upstream of Itaituba, Pará, Brazil. Specialist sources list both Cochliodon sp. and Hypostomus sp.; retain the L139 trade identity and do not assign a described species name.",
+    adultSizeAndFootprint: "Welsfans reports more than 30 cm total length and a 200 cm aquarium baseline. A separate L-Welse entry also reports >30 cm and a 150 cm minimum; use the more conservative 200 cm footprint for planning. No sex-specific adult-size difference is established.",
+    originAndHabitat: "Upper Rio Tapajós basin upstream of Itaituba, Pará, Brazil. The specialist database classifies the water as clear water and records L139 as sympatric with L137 and L138. Exact microhabitat and seasonal movement are not described in detail.",
+    waterAndStability: "Welsfans reports 26–30°C and pH 5.0–7.0. GH, KH and TDS are not established. Maintain clean, stable, oxygen-rich water and avoid sudden changes.",
+    flowOxygenSubstrate: "Provide strong filtration, high oxygenation and good circulation with calmer resting areas. Use smooth rocks, secure caves, roots and wood, with enough open bottom space for a large adult. Keep heavy décor stable and avoid sharp substrate.",
+    socialBehaviour: "The specialist record indicates small-group keeping may be possible and individual keeping is possible. Detailed L139-specific aggression observations are limited. A single adult is the safer default unless the aquarium is very large and has multiple separated shelters.",
+    dietAndHealth: "Welsfans classifies the diet as mainly wood-eating and records plant consumption. Provide wood as a grazing resource, plant-rich sinking foods and vegetables; do not assume wood alone is nutritionally complete. No L139-specific medication sensitivity or disease profile was established.",
+    lifespanGrowthSourcing: "A reliable captive lifespan and growth curve were not found. The L139 trade code is associated with the upper Tapajós basin; preserve locality provenance and keep it distinct from L138. South African legal/import status remains unchecked.",
+    breeding: "Breeding is recorded as unknown in the specialist L-number database. No reliable L139-specific spawning, egg, parental-care or fry-development information was found.",
+    communitySuitability: { verdict: "Conditional", reason: "A reported adult size above 30 cm and 200 cm tank baseline exclude it from small aquariums. Consider only in a large, mature freshwater system with compatible robust fish, high oxygenation and sufficient bottom space." },
+    southAfricaLegal: "Current South African import, possession, transport and invasive-species status has not been verified. Check current national and provincial requirements before acquisition or movement; never release aquarium specimens.",
+    unresolved: ["Formal genus/species placement within Cochliodon/Hypostomus.", "Exact microhabitat and flow measurements.", "GH, KH and TDS.", "L139-specific captive lifespan and growth.", "Breeding, clutch, incubation and fry-care details.", "South African legal/import status."],
+    sources: [
+      { label: "Welsfans — Cochliodon/Hypostomus sp. L139", url: "https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=228" },
+      { label: "L-Welse — Cochliodon sp. L139", url: "https://www.l-welse.com/reviewpost/showproduct.php/product/153" },
+      { label: "AquaInfo — L-numbers and LDA-numbers", url: "https://aquainfo.nl/en/l-numbers-and-lda-numbers-the-explanation/" }
+    ],
+    feedingNotes: [
+      "Adult feeding frequency: Provide daily access to wood-associated grazing and balanced sinking foods.",
+      "Juvenile feeding frequency: Offer small daily meals and monitor growth; no L139-specific schedule is published.",
+      "Fry feeding frequency: Unknown; no L139 fry first-food or feeding schedule was verified.",
+      "Suitable food types: Wood-associated grazing, plant-rich sinking foods, vegetables and occasional suitable animal foods.",
+      "Feeding behaviour and method: Bottom grazer; offer food near sheltered retreats and after lights dim if needed.",
+      "Portion sizes: No measured L139 ration is published; adjust to observed intake and body condition.",
+      "Feeding access in community aquariums: Provide several feeding stations and ensure the fish is not displaced by faster tankmates.",
+      "Leftover food and removal: Remove uneaten vegetables and prepared foods promptly; siphon organic waste from caves.",
+      "Signs of underfeeding: Hollow abdomen, reduced grazing, loss of condition or poor growth.",
+      "Signs of overfeeding: Persistent leftovers, bloating, excess faeces and deteriorating water quality."
+    ]
+  }),
+  'pleco-l145': createPlecoResearchDraft({
+    id: "pleco-l145",
+    identification: "Guamá Cochliodon (L145) — an undescribed Cochliodon/Hypostomus-group loricariid associated with the Rio Guamá, Pará, Brazil. Specialist databases use Cochliodon sp. and Hypostomus sp. interchangeably and list the trade synonym Pará-Cochliodonwels. A trade seller uses Hypostomus longiradiatus, but the specialist database does not confirm that formal identification; retain the conservative genus-level identity.",
+    adultSizeAndFootprint: "Welsfans reports approximately 30 cm total length and a 120 cm aquarium baseline. A commercial profile reports about 31 cm. Treat 30–31 cm as a provisional adult estimate and provide a broad footprint with strong filtration. No reliable sex-specific adult-size difference is established.",
+    originAndHabitat: "Rio Guamá, Pará, Brazil, within the Tocantins–Pará drainage. A published transport-stress study collected fish traded as L145 in the Rio Guamá basin, supporting this locality. Detailed natural flow, substrate and seasonal habitat requirements remain limited.",
+    waterAndStability: "Welsfans reports 25–29°C and pH 4.0–7.0. This is a broad published range, not a target to reproduce at its most acidic extreme. GH, KH and TDS are not established. Maintain stable, clean, oxygen-rich water.",
+    flowOxygenSubstrate: "Provide strong filtration, high oxygenation, smooth hardscape, secure caves and wood. Keep the bottom accessible for grazing and maintenance. Exact current speed and substrate preference are not quantified in the available species-specific records.",
+    socialBehaviour: "Welsfans recommends small-group keeping while noting that individual keeping is possible. Detailed L145-specific aggression observations are limited. Provide multiple retreats and monitor mature fish for shelter competition.",
+    dietAndHealth: "Specialist records classify L145 mainly as a wood-eater and note plant consumption. Supply wood as a grazing resource alongside plant-rich sinking foods and vegetables; do not rely on wood alone. A published transport-stress study exists for fish traded as L145, but it does not establish a routine aquarium disease profile.",
+    lifespanGrowthSourcing: "No reliable captive lifespan or growth curve was found. A commercial profile uses the name Hypostomus longiradiatus, but the specialist L-number record retains Cochliodon/Hypostomus sp.; do not upgrade the scientific name without taxonomic confirmation. South African legal/import status is unchecked.",
+    breeding: "The specialist database lists reproduction as unknown. No reliable L145-specific aquarium spawning, clutch-size, incubation or fry-care protocol was found.",
+    communitySuitability: { verdict: "Conditional", reason: "May be considered with compatible robust fish in a large, mature freshwater aquarium. Its approximately 30 cm adult size, wood-associated feeding and oxygen/filtration needs make it unsuitable for small tanks or crowded bottom-dweller communities." },
+    southAfricaLegal: "Current South African import, possession, transport and invasive-species status has not been verified. Check current requirements before acquisition or movement; never release aquarium specimens.",
+    unresolved: ["Whether L145 is correctly placed in Cochliodon or Hypostomus and whether H. longiradiatus is a valid identification.", "Detailed natural habitat and current requirements.", "GH, KH and TDS.", "Captive lifespan and growth curve.", "L145-specific breeding and fry details.", "South African legal/import status."],
+    sources: [
+      { label: "Welsfans — Cochliodon/Hypostomus sp. L145", url: "https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=235" },
+      { label: "ResearchGate — transport stress in ornamental Cochliodon sp. L145 and Hypostomus sp. L28", url: "https://www.researchgate.net/publication/312129016_Estresse_de_transporte_em_cascudos_amazonicos_ornamentais_Cochliodon_sp_L145_e_Hypostomus_sp_L28_Loricariidae" },
+      { label: "Ton.Fish — Hypostomus longiradiatus L145 (trade identification, not treated as confirmed)", url: "https://tonfish.dygo.net/en/spp/plecos/hypostomus-longiradiatus-l-145" },
+      { label: "AquaInfo — L-numbers and LDA-numbers", url: "https://aquainfo.nl/en/l-numbers-and-lda-numbers-the-explanation/" }
+    ],
+    feedingNotes: [
+      "Adult feeding frequency: Provide daily access to wood-associated grazing and a balanced plant-rich sinking diet.",
+      "Juvenile feeding frequency: Offer small daily meals and monitor growth; no L145-specific juvenile schedule is published.",
+      "Fry feeding frequency: Unknown; no L145 fry first-food or feeding schedule was verified.",
+      "Suitable food types: Wood-associated grazing, plant-rich sinking foods, vegetables and occasional suitable animal-protein foods.",
+      "Feeding behaviour and method: Bottom grazer; provide wood and sheltered feeding surfaces.",
+      "Portion sizes: No measured L145 ration is published; adjust to observed intake and body condition.",
+      "Feeding access in community aquariums: Provide multiple feeding locations and ensure faster fish do not monopolise the food.",
+      "Leftover food and removal: Remove uneaten vegetables and prepared foods promptly to prevent decay.",
+      "Signs of underfeeding: Hollow abdomen, reduced grazing, loss of condition or poor growth.",
+      "Signs of overfeeding: Persistent leftovers, bloating, excess faeces and deteriorating water quality."
+    ]
+  }),
+
+
 };
 
 
