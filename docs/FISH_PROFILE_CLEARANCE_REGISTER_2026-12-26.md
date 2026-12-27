@@ -340,7 +340,7 @@ Sources: [ScotCat — L142/LDA033](https://www.scotcat.com/loricariidae/baryanci
 - **Mana Bristlenose (L043)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l043`
 - **Cacao Bristlenose (L045)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l045`
 - **Ancistrus Pleco (L062)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l062`
-- **Ancistrus Pleco (L071)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l071`
+- **Peppermint Bristlenose (L071 / L181 / L249)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l071`
 - **Ancistrus Pleco (L088)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l088`
 - **Ancistrus Pleco (L089)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l089`
 - **Ancistrus Pleco (L100)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l100`
@@ -466,7 +466,7 @@ Sources: [ScotCat — L142/LDA033](https://www.scotcat.com/loricariidae/baryanci
 - **Flat-head Pleco** — *Dekeyseria scaphirhyncha* · Plecos & suckermouth catfish · Freshwater · `pleco-l151`
 - **Flyer Cat** — *Pseudolithoxus anthrax* · Plecos & suckermouth catfish · Freshwater · `pleco-l235`
 - **Fuessli's Stream Pleco** — *Dolichancistrus fuesslii* · Plecos & suckermouth catfish · Freshwater · `pleco-l442`
-- **Gainsboro Pleco** — *Ancistomus feldbergae* · Plecos & suckermouth catfish · Freshwater · `pleco-l012`
+- **Gainsboro Pleco (L012 / L013)** — *Ancistomus feldbergae* · Plecos & suckermouth catfish · Freshwater · `pleco-l012`
 - **Galaxy Pleco (L007 / L029)** — *Leporacanthicus cf. galaxias* / *L. galaxias* · Plecos & suckermouth catfish · Freshwater · `pleco-l007`
 - **Galaxy Vampire Pleco** — *Leporacanthicus cf. galaxias* · Plecos & suckermouth catfish · Freshwater · `pleco-l294`
 - **Garbei Stream Pleco** — *Pareiorhaphis garbei* · Plecos & suckermouth catfish · Freshwater · `pleco-lda90`
