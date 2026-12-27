@@ -102,7 +102,7 @@ The following user-supplied sources are now part of the active research workflow
 - All profile source names and links remain consolidated in one deduplicated References section at the bottom. Do not place inline source names in factual profile fields.
 
 
-## Brackish fish profile batch 04 — in progress (1 of 10)
+## Brackish fish profile batch 04 — in progress (6 of 10)
 
 ### Indian Tongue Sole — `brachirus-panoides`
 - Added a new canonical catalogue research entry and individual research-incomplete profile. No existing record with this canonical ID was found in the active catalogue research data.
@@ -123,3 +123,23 @@ The following user-supplied sources are now part of the active research workflow
 - Brachirus villosus appears in the Atlas mixed brackish list but its species account describes a freshwater fish of New Guinea. Exclude from Brackish Water unless stronger brackish habitat evidence is found.
 - Catathyridium jenynsii is a freshwater South American sole; exclude from Brackish Water. Datnioides undecimradiatus is a Mekong river tiger perch and should not be treated as brackish solely because it appears in the mixed Atlas list.
 - The remaining Atlas species are still under review. Do not complete batch 04 or claim a ten-fish batch until ten distinct candidates pass identity, habitat/life-stage, existing-ID and aquarium-practicality checks.
+
+
+### Additional batch 04 profiles added — 27 December 2026
+Five further canonical records and research-incomplete profiles were added; none duplicates the previously enriched batch 02/03 IDs:
+
+- **Grunting Toadfish** — `allenbatrachus-grunniens`: estuarine/marine bottom predator, about 30 cm TL; venomous dorsal and likely opercular spines. Salt-addition guidance exists but is source-specific (5–15 g/L), not a universal salinity prescription. Small fish are prey.
+- **Kottelat's Moony** — `monodactylus-kottelati`: small species, maximum about 7.8 cm SL, known from Sri Lanka and eastern India. FishBase records brackish/marine; Atlas also reports freshwater, so freshwater assignment remains withheld pending stronger locality evidence. Do not copy Silver/African Moony care values.
+- **Speckled Tonguesole** — `cynoglossus-puncticeps`: maximum about 35 cm SL; freshwater, brackish and marine records, from continental shelf sand/mud, lower rivers and estuaries. Marked not suitable for ordinary home community aquariums; specialist husbandry remains sparse.
+- **Four-barred Tigerfish** — `datnioides-polota`: about 30 cm SL; brackish river mouths/coastal lagoons and freshwater above tidal influence. Specialist source gives 180 × 60 cm base and recommends brackish water; predatory and not a small community fish.
+- **Paradise Threadfin** — `polynemus-paradiseus`: about 30 cm reported, but FishBase length notation is NG and must not be silently converted to SL/TL. Estuarine fish that enters freshwater during breeding season; natural diet includes crustaceans, small fish and benthic organisms. Large specialist aquarium; not ordinary community stock.
+
+All five have ten distinct Feeding fields with unknown schedules explicitly qualified. Captive lifespan, detailed reproductive biology, exact salinity transitions and South African legal/import checks remain unresolved where noted. Each profile has its own bottom-only References section. No images were assigned because no separate AA reuse licence was cleared for the matching Atlas/Aquarium Glaser photos. Research-incomplete status remains in force; these are not stocking approvals.
+
+### Batch 04 exclusions confirmed
+- `Brachirus villosus` — species account identifies a freshwater New Guinea sole, not a brackish candidate.
+- `Catathyridium jenynsii` — freshwater Paraná/Uruguay basin sole, not a brackish candidate.
+- `Datnioides undecimradiatus` — freshwater Mekong river tiger perch; not assigned to Brackish on the basis of the mixed Atlas grouping.
+- `Platycephalus indicus` — very large flathead (about 100 cm TL) with coastal/marine context; not included in the aquarium-focused brackish batch.
+- `Tetraodon baileyi` (currently accepted as `Pao baileyi`) — freshwater Mekong puffer; excluded despite the supplier category placement.
+- “Yellow Tip Mono Angel” remains unresolved as `Monodactylus sp.`; no species-level catalogue entry until identity is verified.
