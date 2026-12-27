@@ -287,3 +287,34 @@ Key corrections/additions:
 Full evidence log: `research/catalogue/fish/brackish-batch-08-research-audit-2026-12-28.md`.
 
 Updated application source: `src/data/brackish-fish-research-batch-08.ts`. All ten records remain `research-incomplete`; captive care, legal status, and licensed image clearance are not complete. This audit is an applied research expansion, not a final profile-completion claim. New deployment and regression verification are pending.
+
+## Brackish fish research intake — Batch 09 (28 December 2026)
+
+**Status: Implemented in GitHub; deployment and live verification pending.** Batch 09 is a new ten-species allocation. The previously proposed ten names were not reused because they were already the Batch 01 allocation. Each Batch 09 identity was checked against the GitHub-only canonical register before allocation; all ten IDs are new and unique.
+
+1. **Estuarine Roundherring** — *Gilchristella aestuaria* (gilchristella-aestuaria)
+   - Southern African estuarine-dependent shoaler; some coastal freshwater lake populations are also documented. Wild plankton diet and spawning ecology are well studied; captive group size, food acceptance and footprint remain unresolved.
+2. **Cape Silverside** — *Atherina breviceps* (atherina-breviceps)
+   - Southern African endemic with estuarine breeding populations and coastal marine/freshwater-lake records. Shoaling, plankton/crustacean diet and plant-attached eggs are documented; captive husbandry remains incomplete.
+3. **Commerson’s Glassy** — *Ambassis ambassis* (ambassis-ambassis)
+   - Eastern South African to western Indian Ocean resident estuarine glassfish. Field diet includes planktonic crustaceans, insects and fish fry/larvae; marked No for routine community stocking because small fish may be prey.
+4. **Rainwater Killifish** — *Lucania parva* (lucania-parva)
+   - Western Atlantic coastal killifish, usually associated with brackish vegetated habitats but also freshwater/marine records. A source reports it is difficult to maintain in aquariums; conditional specialist profile only.
+5. **Mummichog** — *Fundulus heteroclitus* (fundulus-heteroclitus)
+   - Resident salt-marsh/tidal-creek killifish with occasional freshwater use. Intertidal behaviour and population-specific aerial egg incubation make it unsuitable for routine community recommendations.
+6. **Hogchoker** — *Trinectes maculatus* (trinectes-maculatus)
+   - Western Atlantic coastal/estuarine flatfish that enters freshwater and migrates downstream to spawn. Benthic invertebrate feeder requiring soft substrate; routine community stocking not recommended.
+7. **Gulf Pipefish** — *Syngnathus scovelli* (syngnathus-scovelli)
+   - Western Atlantic bay/estuary pipefish among vegetation; male broods embryos in a tail pouch. Specialised feeding and incomplete captive husbandry; No for ordinary community aquariums.
+8. **Sheepshead Minnow** — *Cyprinodon variegatus* (cyprinodon-variegatus)
+   - Euryhaline coastal pupfish of estuaries, salt marshes and lagoons; captive maintenance and breeding reported. Conditional species-focused housing because breeding males can be territorial.
+9. **Diamond Killifish** — *Adinia xenica* (adinia-xenica)
+   - Small brackish coastal killifish associated with shallow vegetated lagoons and salt marshes; prolonged freshwater exposure may be harmful. Conditional specialist brackish profile.
+10. **Estuary Glassfish** — *Ambassis marianus* (ambassis-marianus)
+    - Eastern Australian endemic associated with brackish mangrove estuaries, tidal creeks and lower freshwater streams; schools in natural habitat. Captive parameters, diet and breeding remain unresolved.
+
+**Research controls:** all ten have twelve research sections, ten distinct Feeding fields, References consolidated at the bottom, common names as primary labels, and explicit unresolved items. Water-type cross-listing reflects documented natural occurrence, not captive salinity schedules. No exact-identity image reuse licence was cleared for any Batch 09 fish. South African import, possession, collection and transport status remains unverified; no local collection permission is implied. All ten remain research-incomplete and are not stocking approvals.
+
+**Inventory:** 782 → 792 unique canonical fish records; water-type assignments now 729 freshwater, 53 brackish, 33 marine and 54 pending (overlapping assignments). Photo slots 792; cleared fish image assignments remain 27.
+
+**GitHub files:** src/data/brackish-fish-research-batch-09.ts, src/data/fish-research-profiles.ts, docs/FISH_PROFILE_CLEARANCE_REGISTER_2026-12-26.md, src/data/aquarium-catalog.ts, and verification/fish-catalogue-population.test.cjs.
