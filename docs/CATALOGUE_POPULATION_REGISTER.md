@@ -452,3 +452,15 @@ The temporary duplicate research-candidate additions were removed. Instead, `src
 ### Batch 16 — Brackish and estuarine fish
 
 Ten fish were added to the canonical GitHub register with research-incomplete profiles: African scat, Duncker's river garfish, Zebra blenny, Javanese ricefish, Gulf killifish, Feathered river garfish, Jarbua terapon, New Guinea tiger perch, Paradise threadfin and Indian ricefish. Natural freshwater and marine occurrences remain cross-tagged where supported; brackish tolerance is not treated as proof that a freshwater-only fish belongs in the brackish catalogue. Full profile evidence and unresolved items are recorded in the fish research profile source and References section. The canonical fish listing count is now 762; deployment verification is pending.
+
+
+## Brackish fish Batch 10 — 28 December 2026
+
+- Added ten new estuary-associated fish identities to the GitHub-only canonical fish register: Kappie Blenny, Super Klipfish, River Goby, Naked Goby, Knysna Sandgoby, Cape Halfbeak, Prison Goby, Short-tailed Pipefish, Longsnout Pipefish and Speartail Goby.
+- Connected ten research-incomplete profiles through `src/data/fish-research-profiles.ts`. Each profile has twelve research sections, ten distinct Feeding fields, References consolidated at the bottom, common-name-first identity and explicit unresolved care/legal/image items.
+- Water-type assignments follow documented natural occurrence and life stages: register totals are now 802 unique fish records, 734 freshwater assignments, 63 brackish assignments, 39 marine assignments and 54 water-type-pending records (water assignments overlap).
+- No exact-identity reusable images were cleared; reserved photo slots are 802 and cleared fish image assignments remain 27.
+- Added runtime inventory validation, regression coverage and deployment smoke-test expectations for 802 records.
+- Batch 09 deployment is confirmed successful (run `52180895319`); Batch 10 build, deployment and live verification are pending.
+- All ten Batch 10 profiles remain research-incomplete and are not stocking approvals. South African legal/import/collection status is not confirmed; Naked Goby has an older local permit warning requiring current official confirmation.
+- Live app: https://spanseg-gif.github.io/AA/.
