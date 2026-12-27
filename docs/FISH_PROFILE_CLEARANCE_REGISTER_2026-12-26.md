@@ -1203,3 +1203,17 @@ Maximum published size is about 10 cm TL. Juveniles have been recorded in freshw
 The profile includes all ten Feeding fields, bottom-only References and explicit unresolved research. No exact-identity reusable image has been cleared. South African legal/import status remains unverified. This is an educational research record, not stocking approval.
 
 **Inventory change:** 770 → 771 unique canonical fish rows. Water-type assignments are now 712 freshwater, 34 brackish, 18 marine and 54 pending (assignments overlap). Reserved fish photo slots increase to 771; cleared image assignments remain 27. Batch 08 is implemented in `src/data/brackish-fish-research-batch-08.ts` and connected to `src/data/fish-research-profiles.ts`. Build, deployment and live verification are pending.
+
+
+## Brackish fish intake and profile batch 08 — 27 December 2026
+
+
+- **Tiger Dwarf Goby** — *Mugilogobius tigrinus* · Other brackish fish · Brackish · `mugilogobius-tigrinus`
+- **Chiseltooth Goby** — *Mangarinus waterousi* · Other brackish fish · Freshwater, Brackish, Marine · `mangarinus-waterousi`
+- **Mud Sleeper** — *Butis koilomatodon* · Other brackish fish · Freshwater, Brackish, Marine · `butis-koilomatodon`
+- **Java Fat-nose Goby** — *Pseudogobius javanicus* · Other brackish fish · Brackish · `pseudogobius-javanicus`
+- **Bald Glassy** — *Ambassis gymnocephalus* · Other brackish fish · Freshwater, Brackish, Marine · `ambassis-gymnocephalus`
+- **Scalloped Perchlet** — *Ambassis nalua* · Other brackish fish · Freshwater, Brackish, Marine · `ambassis-nalua`
+- **Estuarine Glass Perchlet** — *Ambassis macracanthus* · Other brackish fish · Freshwater, Brackish, Marine · `ambassis-macracanthus`
+- **Spotted Green Goby** — *Acentrogobius viridipunctatus* · Other brackish fish · Freshwater, Brackish, Marine · `acentrogobius-viridipunctatus`
+- **Slender Glassy** — *Ambassis natalensis* · Other brackish fish · Freshwater, Brackish, Marine · `ambassis-natalensis`
