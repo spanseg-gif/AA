@@ -531,7 +531,7 @@ test('brackish profile batch 02 enriches ten existing listings without duplicate
   for (const label of ['Adult feeding frequency:','Juvenile feeding frequency:','Fry feeding frequency:','Suitable food types:','Feeding behaviour and method:','Portion sizes:','Feeding access in community aquariums:','Leftover food and removal:','Signs of underfeeding:','Signs of overfeeding:']) {
     assert.ok(brackishBatch02.includes(label), 'Missing batch 02 feeding field: ' + label);
   }
-  const namedSourceLines = brackishBatch02.split(/\\r?\\n/).filter(line => /Seriously Fish|FishBase|Aquarium Glaser|OATA|USGS|Australian Museum|AquaInfo|Larson/.test(line));
+  const namedSourceLines = brackishBatch02.split(/\r?\n/).filter(line => /Seriously Fish|FishBase|Aquarium Glaser|OATA|USGS|Australian Museum|AquaInfo|Larson/.test(line));
   assert.ok(namedSourceLines.every(line => line.includes('sources:') || line.includes('label:')), 'Source names must appear only in bottom References entries');
   assert.equal(entries.find(entry => entry.id === 'brachygobius-doriae').water, 'Freshwater, Brackish');
   assert.equal(entries.find(entry => entry.id === 'gobioides-broussonnetii').water, 'Freshwater, Brackish, Marine');
