@@ -1303,7 +1303,7 @@ The required fish information is the user's exact four-section checklist recorde
 - Previous pleco batch L009–L025: deployed and verified on commit `f249f87d58c68f25fe91aaf147d0c025c21dfea6`, workflow 52121046564. Build, regression/catalogue tests, Pages publication, live deployed-commit/inventory check and Chromium rendering all passed.
 - Next research batch added to GitHub `main` on commit `7a90f30552af7a16df51e48fe812cc4ef385c797`: L026, L032, L039, L041, L043, L045 and L050. These enrich seven existing listings; they do not increase the canonical fish inventory.
 - Common names remain the public-facing names; scientific names stay within the profile details. L043/L045 remain undescribed trade forms; L050 remains provisional; conflicting size/temperature evidence is explicitly recorded.
-- Status: Implemented not yet build/deploy/live verified. Await the workflow and verify the published app before marking complete.
+- Historical checkpoint status superseded: **Completed & verified**. Workflow #52121535377 successfully deployed commit `fc1816315f58690ea91f589c55fa598a159a095b`; regression/catalogue tests, type-check, production build, Pages publication, live bundle/inventory/deployed-commit checks and Chromium rendering passed.
 
 - Verification completed: workflow 52121535377 succeeded. Regression/catalogue tests, TypeScript type-check, production build, Pages publication, live bundle/inventory/deployed-commit verification and Chromium rendering all passed for commit `fc1816315f58690ea91f589c55fa598a159a095b`.
 - Status: Completed & verified. Live app: https://spanseg-gif.github.io/AA/ .
@@ -1314,7 +1314,7 @@ The required fish information is the user's exact four-section checklist recorde
 - Added researched drafts to two existing entries on main: Atabapo Butterfly Pleco (L052) and Rio Negro Butterfly Pleco (L168). Inventory remains 752; no new listing or image assignments.
 - Retained locality forms separately pending resolution: Seriously Fish (2026) treats L052 as *Dekeyseria picta*; Catfish Codex still distinguishes L052 and L168 as Orinoco and Rio Negro forms with different pattern/fear-colour traits. No merge/alias applied.
 - Common names remain public titles; scientific names and taxonomy discussion remain inside profiles. Both drafts include ten distinct feeding fields and explicit unresolved items.
-- Commit: `bd84b4fcc4f2d1d2be24f50f2b18d456a2747c74`. Status: Implemented not yet build/deploy/live verified.
+- Commit: `bd84b4fcc4f2d1d2be24f50f2b18d456a2747c74`. Historical checkpoint status superseded: **Completed & verified**. This profile commit is an ancestor of deployed commit `3b3615124aac40537b25a9b17ba5d837cda35e9a`; workflow #52126717024 passed build/tests, Pages publication, live bundle/inventory/deployed-commit checks and Chromium launch.
 
 
 ## Pleco research checkpoint — Rio Araguari L053–L057 — 27 December 2026
