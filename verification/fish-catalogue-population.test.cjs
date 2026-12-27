@@ -26,6 +26,23 @@ test('fish register contains 752 unique canonical listings', () => {
   assert.ok(catalogue.includes('fishRegisterEntries.length !== 752') && catalogue.includes('expected 752 unique canonical fish listings'), 'Runtime inventory validation must use the same canonical count as the register');
 });
 
+
+test('760-row historical inventory reconciles to 752 after nine duplicate allocations are consolidated and L233 is restored separately', () => {
+  for (const id of ['pleco-l385', 'pleco-l007', 'pleco-l413', 'pleco-l240', 'pleco-l218', 'pleco-l211', 'pleco-l221', 'pleco-l140', 'pleco-l233', 'pleco-l224']) {
+    assert.ok(entries.some(entry => entry.id === id), `Missing retained canonical listing ${id}`);
+  }
+  assert.ok(entries.some(entry => entry.id === 'pleco-l233' && entry.name.includes('L233')));
+  assert.ok(entries.some(entry => entry.id === 'pleco-l224'));
+  assert.ok(catalogue.includes("'pleco-l007': ['Galaxy Pleco', 'Galaxy Vampire Pleco', 'Tusken Pleco', 'L007', 'L029']"));
+  assert.ok(catalogue.includes("'pleco-l385': ['Green Flyer Pleco', 'Branquinho Green Flyer Pleco', 'L385', 'L492']"));
+  assert.ok(catalogue.includes("'pleco-l413': ['Oriental Rubbernose Pleco', 'Maicuru Rubbernose Pleco', 'Xingu Rubbernose Pleco', 'L413', 'L416']"));
+  assert.ok(catalogue.includes("'pleco-l240': ['Orinoco Vampire Pleco', 'L240', 'L241']"));
+  assert.ok(catalogue.includes("'pleco-l218': ['Trombetas Rapids Peckoltia', 'L218', 'L247']"));
+  assert.ok(catalogue.includes("'pleco-l211': ['Rondônia Tiger Peckoltia', 'Tiger Rondonia', 'L211', 'L295']"));
+  assert.ok(catalogue.includes("'pleco-l221': ['Paru Flathead Pleco', 'L221', 'L223']"));
+  assert.ok(catalogue.includes("'pleco-l140': ['White Tiger Peckoltia', 'L140', 'LDA61', 'LDA62']"));
+});
+
 test('water-type assignments and pending identities remain explicit', () => {
   assert.equal(entries.filter(entry => entry.water === 'Water type to confirm').length, 54);
   assert.equal(entries.filter(entry => entry.water.split(', ').includes('Freshwater')).length, 694);
@@ -65,10 +82,18 @@ test('confirmed duplicate allocations remain searchable aliases on canonical rec
     "'pleco-l019': ['Xingu Baryancistrus', 'L019']",
     "'pleco-l020': ['Polka-dot Pleco', 'L020', 'L354']",
     "'pleco-l024': ['Red-fin Cactus Pleco', 'Flame Pleco', 'L024', 'LDA118']",
-    "'pleco-l025': ['Scarlet Cactus Pleco', 'Scarlet Pleco', 'L025']"
+    "'pleco-l025': ['Scarlet Cactus Pleco', 'Scarlet Pleco', 'L025']",
+    "'pleco-l007': ['Galaxy Pleco', 'Galaxy Vampire Pleco', 'Tusken Pleco', 'L007', 'L029']",
+    "'pleco-l385': ['Green Flyer Pleco', 'Branquinho Green Flyer Pleco', 'L385', 'L492']",
+    "'pleco-l413': ['Oriental Rubbernose Pleco', 'Maicuru Rubbernose Pleco', 'Xingu Rubbernose Pleco', 'L413', 'L416']",
+    "'pleco-l240': ['Orinoco Vampire Pleco', 'L240', 'L241']",
+    "'pleco-l218': ['Trombetas Rapids Peckoltia', 'L218', 'L247']",
+    "'pleco-l211': ['Rondônia Tiger Peckoltia', 'Tiger Rondonia', 'L211', 'L295']",
+    "'pleco-l221': ['Paru Flathead Pleco', 'L221', 'L223']",
+    "'pleco-l140': ['White Tiger Peckoltia', 'L140', 'LDA61', 'LDA62']"
   ];
   for (const alias of requiredAliases) assert.ok(catalogue.includes(alias), `Missing alias mapping: ${alias}`);
-  for (const removedId of ['pleco-l172', 'pleco-l370', 'pleco-l485', 'pleco-l291', 'pleco-l161', 'pleco-l444', 'pleco-l456', 'pleco-l457']) {
+  for (const removedId of ['pleco-l172', 'pleco-l370', 'pleco-l485', 'pleco-l291', 'pleco-l161', 'pleco-l444', 'pleco-l456', 'pleco-l457', 'pleco-l492', 'pleco-l029', 'pleco-l416', 'pleco-l241', 'pleco-l247', 'pleco-l295', 'pleco-l223', 'pleco-lda61', 'pleco-lda62']) {
     assert.ok(!entries.some(entry => entry.id === removedId), `Duplicate ID still listed: ${removedId}`);
   }
   assert.match(app, /\[record\.commonName, record\.scientificName \|\| '', \.\.\.record\.aliases\]/);
