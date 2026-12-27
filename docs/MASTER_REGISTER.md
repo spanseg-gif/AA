@@ -1358,3 +1358,8 @@ The required fish information is the user's exact four-section checklist recorde
 - Both profiles contain the ten distinct Feeding fields. Source names and links are kept only in each profile's bottom References list. Unverified lifespan, chemistry, fry and South African legal details remain open.
 - No images were assigned or changed. Image-verification inventory remains unchanged.
 - Status: Implemented; automated tests, type-check/build, Pages deployment and live verification pending.
+
+## Pleco research deployment verification — L065 and L067 — 27 December 2026
+
+- Status updated to **Completed & verified** after workflow #52130453234 passed regression/catalogue tests, TypeScript check, production build, Pages publication, live-site/bundle/fish-inventory/deployed-commit checks and Chromium launch.
+- Deployed commit: `39a79374bc6b3a54760fac4674872deef6098f38`.
