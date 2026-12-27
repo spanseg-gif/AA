@@ -4,7 +4,7 @@ Date: 2026-12-26
 
 ## Allocation target
 
-**767 unique fish listings** are recorded below. This complete inventory is the authoritative name-and-placement list for the next research phase; it deliberately contains no care profiles or stocking advice. The application now reads this inventory directly, validates all 767 IDs as unique during the build, and creates one live catalogue entry per register row.
+**770 unique fish listings** are recorded below. This complete inventory is the authoritative name-and-placement list for the next research phase; it deliberately contains no care profiles or stocking advice. The application now reads this inventory directly, validates all 767 IDs as unique during the build, and creates one live catalogue entry per register row.
 
 ## Application allocation rules
 
@@ -1176,4 +1176,18 @@ The Elegant Paradise Fish is recorded from lower rivers and estuaries in Thailan
 
 Both entries include the ten Feeding fields, bottom-only References and unresolved research tasks. Neither has an exact-identity reusable image cleared. South African legal/import status remains unverified. These are educational research records, not stocking approvals.
 
-**Inventory change:** 765 → 767 unique canonical fish rows. Water-type assignments are now 709 freshwater, 30 brackish, 15 marine and 54 pending (assignments overlap). Reserved fish photo slots increase to 767; cleared image assignments remain 27. Batch 06 is implemented in `src/data/brackish-fish-research-batch-06.ts` and connected to `src/data/fish-research-profiles.ts`. Build, deployment and live verification are pending.
+**Inventory change:** 765 → 767 unique canonical fish rows after Batch 06. Water-type assignments at that checkpoint were 709 freshwater, 30 brackish, 15 marine and 54 pending (assignments overlap). Reserved fish photo slots were 767; cleared image assignments remained 27. Batch 06 deployment is verified in GitHub Actions run #52171906813.
+
+## Brackish fish intake and profile batch 07 — 27 December 2026
+
+Three additional unique fish were added after checking the GitHub-only canonical register and confirming natural brackish/estuarine occurrence:
+
+- **Four-eyed Sleeper** — *Bostrychus sinensis* · Other brackish fish · Freshwater, Brackish, Marine · `bostrychus-sinensis`
+- **Duckbill Sleeper** — *Butis butis* · Other brackish fish · Freshwater, Brackish · `butis-butis`
+- **Dusky Sleeper** — *Eleotris fusca* · Other brackish fish · Freshwater, Brackish, Marine · `eleotris-fusca`
+
+The Four-eyed Sleeper is a demersal inshore predator reaching about 22 cm SL; captive water targets and long-term care remain poorly documented. The Duckbill Sleeper is a territorial nocturnal ambush predator reaching about 12 cm SL; brackish water is preferred, with published specialist guidance of 22–27°C, pH 7.0–8.5 and 10–20 dGH. The Dusky Sleeper reaches about 26 cm TL; adults occur in freshwater, lagoons and estuaries, juveniles use more saline mangrove habitat, and larvae have a marine dispersal phase. Wild egg care includes female tending/fanning and brief fry guarding, but a captive breeding protocol is not established.
+
+All three profiles include the ten Feeding fields, bottom-only References and explicit unresolved items. Four-eyed and Dusky Sleepers are marked No for routine community stocking; Duckbill Sleeper is Conditional only for a specialist single-specimen setup with carefully selected robust tankmates. No exact-identity reusable images were cleared. South African legal/import status remains unverified.
+
+**Inventory change:** 767 → 770 unique canonical fish rows. Water-type assignments are now 712 freshwater, 33 brackish, 17 marine and 54 pending (assignments overlap). Reserved fish photo slots increase to 770; cleared image assignments remain 27. Batch 07 is implemented in `src/data/brackish-fish-research-batch-07.ts` and connected to `src/data/fish-research-profiles.ts`. Build, deployment and live verification are pending.
