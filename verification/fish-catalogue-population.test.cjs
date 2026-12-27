@@ -22,11 +22,11 @@ const entries = [...register.matchAll(entryPattern)].map(match => ({
   id: match[5],
 }));
 
-test('fish register contains 762 unique canonical listings', () => {
-  assert.equal(entries.length, 762);
-  assert.equal(new Set(entries.map(entry => entry.id)).size, 762);
-  assert.equal(new Set(entries.map(entry => entry.name)).size, 762);
-  assert.ok(catalogue.includes('fishRegisterEntries.length !== 762') && catalogue.includes('expected 762 unique canonical fish listings'), 'Runtime inventory validation must use the same canonical count as the register');
+test('fish register contains 765 unique canonical listings', () => {
+  assert.equal(entries.length, 765);
+  assert.equal(new Set(entries.map(entry => entry.id)).size, 765);
+  assert.equal(new Set(entries.map(entry => entry.name)).size, 765);
+  assert.ok(catalogue.includes('fishRegisterEntries.length !== 765') && catalogue.includes('expected 765 unique canonical fish listings'), 'Runtime inventory validation must use the same canonical count as the register');
 });
 
 
