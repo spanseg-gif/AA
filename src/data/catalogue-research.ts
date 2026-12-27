@@ -1537,8 +1537,8 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l060',
-  commonName: 'Hypostomus Pleco (L060)',
-  scientificName: 'Hypostomus cf. nematopterus',
+  commonName: 'Thread-finned Pleco',
+  scientificName: 'Hypostomus nematopterus',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
   waterTypes: ['Freshwater'],
@@ -1547,7 +1547,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l061',
-  commonName: 'Peckoltia Pleco (L061)',
+  commonName: 'Pantanari Peckoltia',
   scientificName: 'Peckoltia sp.',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
