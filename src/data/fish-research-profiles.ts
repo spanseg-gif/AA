@@ -5293,7 +5293,7 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
   }),
   'pleco-l381': createPlecoResearchDraft({
     "id":"pleco-l381","reviewedOn":"2026-12-28",
-    "identification":"Gurupi Cochliodon — L381, an undescribed wood-eating loricariid from the Rio Gurupi between Alto Bonito and Marajupema, Pará/Maranhão, Brazil. Specialist databases index it as both Cochliodon sp. and Hypostomus sp.; preserve the dual generic treatment rather than presenting either name as settled. Keep it distinct from the neighbouring L379 allocation.",
+    "identification":"Gurupi Cochliodon — L381, an undescribed wood-eating loricariid from the Rio Gurupi between Alto Bonito and Marajupema, Pará/Maranhão, Brazil. Specialist databases index it as both Cochliodon sp. L381 and Hypostomus sp. L381; preserve the dual generic treatment rather than presenting either name as settled. Keep it distinct from the neighbouring L379 allocation.",
     "adultSizeAndFootprint":"Reported above 30 cm total length, with specialist guidance recommending an aquarium around 200 cm long. Provide a broad bottom footprint, continuous wood access and substantial filtration. No reliable sex-specific body-size difference is established.",
     "originAndHabitat":"Rio Gurupi between Alto Bonito and Marajupema, Pará/Maranhão, Brazil. Specialist records describe clear water. The feeding record identifies it as a wood-eating form; exact natural wood species and seasonal habitat data remain unknown.",
     "waterAndStability":"Published guidance gives 25–29°C and pH 5.5–7.5. GH, KH and TDS targets are not established. Maintain stable, clean and strongly oxygenated freshwater.",
