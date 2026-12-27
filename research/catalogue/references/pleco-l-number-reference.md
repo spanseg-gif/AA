@@ -276,11 +276,12 @@ The existing Tiger Pleco record now has a 12-section research draft. L002 and L0
   - https://www.suedamerikafans.de/en/wels-datenbank/welsgattung/?gattung_name=Ancistomus
 
 
-### Angelicus Pleco locality forms — L004/L005/L028/L073
+### Angelicus Pleco locality forms — L004/L005, L028 and L073
 
-- Specialist references group L004, L005, L028 and L073 under one undescribed *Hypancistrus* species. L004 and L005 are juvenile/adult forms from the Rio Tocantins; L028 is associated with the Rio Guamá; L073 with the Rio do Pará near Portel. The different L-numbers reflect locality and life-stage distinctions, not four separate catalogue species.
-- Keep one common-name profile, **Angelicus Pleco**, with all four L-number aliases. Preserve locality information for individual specimens where known.
-- Sources: Seriously Fish species account https://www.seriouslyfish.com/species/hypancistrus-sp-l004 ; ScotCat https://www.scotcat.com/loricariidae/hypancistrus_sp_l004.htm ; Catfish Codex https://catfishcodex.com/page-one/hypancistrus/hypancistrus-sp-l4-l5-l28-l73/ .
+- Current specialist treatment groups these codes within one undescribed *Hypancistrus* species complex but explicitly distinguishes the collection populations: L004/L005 from the Rio Tocantins near Cametá; L028 from the Rio Guamá near Ourém; and L073 from the Rio do Pará near Portel.
+- AA keeps **three locality listings**: Angelicus Pleco (L004/L005), Guamá Angelicus Pleco (L028), and Portel Angelicus Pleco (L073). L004 and L005 are one population and remain aliases. L028 and L073 are separate searchable catalogue records, not aliases of L004/L005 and not formally described species of their own.
+- Older L-number references sometimes group all four codes as one trade species. The 2026 Seriously Fish treatment is more explicit that the numbers represent separate populations. Preserve the source disagreement in the research notes; do not collapse the locality records.
+- Sources: Seriously Fish (2026 revision) https://www.seriouslyfish.com/species/hypancistrus-sp-l004 ; ScotCat L028 locality/breeding account https://www.scotcat.com/articles/article50.htm ; Welsfans Hypancistrus L-number database https://www.suedamerikafans.de/en/wels-datenbank/welsgattung/?gattung_name=hypancistrus ; L-Welse L028 record https://www.l-welse.com/reviewpost/showproduct.php/product/39/cat/30 ; Catfish Codex https://catfishcodex.com/page-one/hypancistrus/hypancistrus-sp-l4-l5-l28-l73/ .
 
 
 ### Further confirmed pleco identity groups and L233 correction — 27 December 2026
