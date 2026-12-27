@@ -55,7 +55,17 @@ test('confirmed duplicate allocations remain searchable aliases on canonical rec
     "'pleco-l107': ['Brilliant Bristlenose', 'L107', 'L184']",
     "'pleco-l340': ['Mega Clown Pleco', 'Red Zebra Pleco', 'L340', 'LDA19']",
     "'pleco-l002': ['Tiger Pleco', 'Tiger Peckoltia', 'Tiger Panaque', 'L002', 'L074']",
-    "'hypancistrus-seideli-l333': ['King Tiger Pleco', 'L66', 'L066', 'L236', 'L287', 'L333', 'L399', 'L400']" 
+    "'hypancistrus-seideli-l333': ['King Tiger Pleco', 'L66', 'L066', 'L236', 'L287', 'L333', 'L399', 'L400'],
+    "'pleco-l009': ['Smoky Peckoltia', 'L009']",
+    "'pleco-l011': ['Red-fin Thresher Pleco', 'Thresher Pleco', 'L011', 'L035', 'L108', 'L116']",
+    "'pleco-l014': ['Goldie Pleco', 'Sunshine Pleco', 'L014']",
+    "'pleco-l015': ['Candy Stripe Peckoltia', 'Candy Stripe Pleco', 'L015']",
+    "'pleco-l016': ['Blue-spotted Pleco', 'Peppermint Pleco (L016)', 'L016', 'L030', 'L315']",
+    "'pleco-l017': ['Wolverine Pleco', 'L017']",
+    "'pleco-l019': ['Xingu Baryancistrus', 'L019']",
+    "'pleco-l020': ['Polka-dot Pleco', 'L020', 'L354']",
+    "'pleco-l024': ['Red-fin Cactus Pleco', 'Flame Pleco', 'L024', 'LDA118']",
+    "'pleco-l025': ['Scarlet Cactus Pleco', 'Scarlet Pleco', 'L025']"" 
   ];
   for (const alias of requiredAliases) assert.ok(catalogue.includes(alias), `Missing alias mapping: ${alias}`);
   for (const removedId of ['pleco-l172', 'pleco-l370', 'pleco-l485', 'pleco-l291', 'pleco-l161', 'pleco-l444', 'pleco-l456', 'pleco-l457']) {
@@ -429,4 +439,17 @@ test('Pleco duplicate identity audit: confirmed aliases resolve to one canonical
   assert.ok(!catalogue.includes("'pleco-l416'"));
   assert.ok(app.includes("{record.scientificName && <em className=\"fish-detail-scientific-name\">{record.scientificName}</em>}"), 'Scientific names must remain visible inside the individual fish profile');
   assert.doesNotMatch(app, /organism-list-copy[^\n]*record\.scientificName/, 'Catalogue list rows must show common names without scientific names');
+});
+
+
+test('next pleco batch has ten profiles and ten distinct feeding fields', () => {
+  const ids = ['pleco-l009','pleco-l011','pleco-l014','pleco-l015','pleco-l016','pleco-l017','pleco-l019','pleco-l020','pleco-l024','pleco-l025'];
+  for (const id of ids) {
+    assert.ok(entries.some(entry => entry.id === id), 'Missing canonical register entry: ' + id);
+    assert.match(data, new RegExp("'" + id + "': createPlecoResearchDraft\\("));
+  }
+  for (const label of ['Adult feeding frequency:','Juvenile feeding frequency:','Fry feeding frequency:','Suitable food types:','Feeding behaviour and method:','Portion sizes:','Feeding access in community aquariums:','Leftover food and removal:','Signs of underfeeding:','Signs of overfeeding:']) assert.ok(data.includes(label), 'Missing feeding field: ' + label);
+  assert.match(data, /L017 was first used for a different Pseudancistrus fish/);
+  assert.match(data, /LDA118/);
+  assert.match(data, /L354/);
 });
