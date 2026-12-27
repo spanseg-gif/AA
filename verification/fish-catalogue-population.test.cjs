@@ -54,6 +54,7 @@ test('confirmed duplicate allocations remain searchable aliases on canonical rec
     "'pleco-l094': ['Cute Pleco', 'L094', 'L123']",
     "'pleco-l107': ['Brilliant Bristlenose', 'L107', 'L184']",
     "'pleco-l340': ['Mega Clown Pleco', 'Red Zebra Pleco', 'L340', 'LDA19']",
+    "'pleco-l002': ['Tiger Pleco', 'Tiger Peckoltia', 'Tiger Panaque', 'L002', 'L074']",
     "'hypancistrus-seideli-l333': ['King Tiger Pleco', 'L66', 'L066', 'L236', 'L287', 'L333', 'L399', 'L400']" 
   ];
   for (const alias of requiredAliases) assert.ok(catalogue.includes(alias), `Missing alias mapping: ${alias}`);
@@ -61,6 +62,26 @@ test('confirmed duplicate allocations remain searchable aliases on canonical rec
     assert.ok(!entries.some(entry => entry.id === removedId), `Duplicate ID still listed: ${removedId}`);
   }
   assert.match(app, /\[record\.commonName, record\.scientificName \|\| '', \.\.\.record\.aliases\]/);
+});
+
+test('L001 and L002 pleco research drafts apply the full 12-section checklist and distinct feeding fields', () => {
+  const profiles = fs.readFileSync(path.join(root, 'src/data/fish-research-profiles.ts'), 'utf8');
+  for (const id of ['pleco-l001', 'pleco-l002']) {
+    assert.match(profiles, new RegExp("'" + id + "': \\{"));
+  }
+  for (const label of [
+    'Adult feeding frequency:',
+    'Juvenile feeding frequency:',
+    'Fry feeding frequency and first foods:',
+    'Suitable food types:',
+    'Feeding behaviour and method:',
+    'Portion sizes:',
+    'Feeding access in community aquariums:',
+    'Leftover food and removal:',
+    'Signs of underfeeding:',
+    'Signs of overfeeding:',
+  ]) assert.ok(profiles.includes(label), 'Missing required feeding field: ' + label);
+  assert.match(profiles, /section: '12\\. Overall care assessment'/);
 });
 
 test('every canonical fish is constructed from the register and receives a photo slot', () => {
