@@ -13,6 +13,7 @@ const brackishBatch02 = fs.readFileSync(path.join(root, 'src/data/brackish-fish-
 const brackishBatch03 = fs.readFileSync(path.join(root, 'src/data/brackish-fish-research-batch-03.ts'), 'utf8');
 const brackishBatch05 = fs.readFileSync(path.join(root, 'src/data/brackish-fish-research-batch-05.ts'), 'utf8');
 const brackishBatch06 = fs.readFileSync(path.join(root, 'src/data/brackish-fish-research-batch-06.ts'), 'utf8');
+const brackishBatch07 = fs.readFileSync(path.join(root, 'src/data/brackish-fish-research-batch-07.ts'), 'utf8');
 const css = fs.readFileSync(path.join(root, 'src/styles.css'), 'utf8');
 
 const entryPattern = /^- \*\*(.+?)\*\* — \*(.+?)\* · (.+?) · (Freshwater(?:, Brackish)?(?:, Marine)?|Brackish(?:, Marine)?|Marine|Water type to confirm) · `([^`]+)`$/gm;
@@ -24,11 +25,11 @@ const entries = [...register.matchAll(entryPattern)].map(match => ({
   id: match[5],
 }));
 
-test('fish register contains 767 unique canonical listings', () => {
-  assert.equal(entries.length, 767);
-  assert.equal(new Set(entries.map(entry => entry.id)).size, 767);
-  assert.equal(new Set(entries.map(entry => entry.name)).size, 767);
-  assert.ok(catalogue.includes('fishRegisterEntries.length !== 767') && catalogue.includes('expected 767 unique canonical fish listings'), 'Runtime inventory validation must use the same canonical count as the register');
+test('fish register contains 770 unique canonical listings', () => {
+  assert.equal(entries.length, 770);
+  assert.equal(new Set(entries.map(entry => entry.id)).size, 770);
+  assert.equal(new Set(entries.map(entry => entry.name)).size, 770);
+  assert.ok(catalogue.includes('fishRegisterEntries.length !== 770') && catalogue.includes('expected 770 unique canonical fish listings'), 'Runtime inventory validation must use the same canonical count as the register');
 });
 
 
@@ -607,5 +608,26 @@ test('Brackish batch 06 adds two unique canonical entries with connected researc
   }
   assert.ok(brackishBatch06.includes("verdict: 'No'"), 'Large specialist species must not be presented as routine community-stock choices');
   const namedSourceLines = brackishBatch06.split(/\r?\n/).filter(line => /Seriously Fish|FishBase|ScotCat/.test(line));
+  assert.ok(namedSourceLines.every(line => line.includes('sources:') || line.includes('label:')), 'Source names must appear only in bottom References entries');
+});
+
+test('Brackish batch 07 adds three unique canonical entries with connected research profiles and ten feeding fields', () => {
+  const expected = [
+    ['bostrychus-sinensis', 'Four-eyed Sleeper', 'Freshwater, Brackish, Marine'],
+    ['butis-butis', 'Duckbill Sleeper', 'Freshwater, Brackish'],
+    ['eleotris-fusca', 'Dusky Sleeper', 'Freshwater, Brackish, Marine'],
+  ];
+  for (const [id, name, water] of expected) {
+    assert.equal(entries.filter(entry => entry.id === id).length, 1, 'Expected one canonical register row for ' + id);
+    assert.ok(entries.some(entry => entry.id === id && entry.name === name && entry.water === water), 'Incorrect name or water assignment for ' + id);
+    assert.ok(researchCatalogue.includes("id: '" + id + "'"), 'Missing research candidate record for ' + id);
+    assert.ok(brackishBatch07.includes("'" + id + "': profile('" + id + "'"), 'Missing profile draft for ' + id);
+  }
+  assert.ok(data.includes("Object.entries(BRACKISH_FISH_RESEARCH_BATCH_07)"), 'Batch 07 profiles are not connected to the shared profile map');
+  for (const label of ['Adult feeding frequency:','Juvenile feeding frequency:','Fry feeding frequency:','Suitable food types:','Feeding behaviour and method:','Portion sizes:','Feeding access in community aquariums:','Leftover food and removal:','Signs of underfeeding:','Signs of overfeeding:']) {
+    assert.ok(brackishBatch07.includes(label), 'Missing batch 07 feeding field: ' + label);
+  }
+  assert.ok(brackishBatch07.includes("verdict: 'No'") && brackishBatch07.includes("verdict: 'Conditional'"), 'Batch 07 must distinguish unsuitable routine community fish from conditional specialist solitary keeping');
+  const namedSourceLines = brackishBatch07.split(/\\r?\\n/).filter(line => /Seriously Fish|FishBase|US Fish and Wildlife Service/.test(line));
   assert.ok(namedSourceLines.every(line => line.includes('sources:') || line.includes('label:')), 'Source names must appear only in bottom References entries');
 });
