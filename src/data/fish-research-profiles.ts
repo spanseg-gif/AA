@@ -573,7 +573,7 @@ const CORYDORAS_SPECIES_RESEARCH: Record<string, Partial<FishResearchProfile>> =
       { label: 'Corydoras husbandry and captive-rearing protocol', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC11467888/' },
       { label: 'Ornamental Aquatic Trade Association (OATA) — Planted aquarium water-quality guidance', url: 'https://ornamentalfish.org/wp-content/uploads/How-to-set-up-and-maintain-a-planted-aquarium.pdf' }
     ]
-  }),
+  },
   'aspidoras-raimundi': {
     status: 'researched-draft', reviewedOn: '2026-12-26',
     identification: "Ceará Bulldog Cory / Raimundi's Aspidoras — Aspidoras raimundi (Steindachner, 1907); family Callichthyidae, subfamily Corydoradinae. The accepted genus remains Aspidoras. the species factsheet lists Aspidoras menezesi and A. spilotus as synonyms and notes that C125/C119 trade codes refer to this species.",
