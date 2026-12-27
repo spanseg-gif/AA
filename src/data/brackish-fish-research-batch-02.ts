@@ -157,7 +157,7 @@ export const BRACKISH_FISH_RESEARCH_BATCH_02: Record<string, Draft> = {
   }),
   'monodactylus-sebae': profile('monodactylus-sebae', {
     reviewedOn: '2026-12-27',
-    identification: 'African Angelfish — Monodactylus sebae. Other common names: African moony, Mono Angel and Fingerfish. Distinguish it from Silver moony (Monodactylus argenteus) and other monos; verify juvenile pattern and adult proportions.',
+    identification: 'African moony — Monodactylus sebae. Other common names: African Angelfish, Mono Angel and Fingerfish. Distinguish it from Silver moony (Monodactylus argenteus) and other monos; verify juvenile pattern and adult proportions.',
     adultSizeAndFootprint: 'Trade-association care guidance reports monos commonly reach approximately 25–30 cm. A species-specific minimum footprint for M. sebae was not verified; it is active and deep-bodied, requiring a very large aquarium with substantial swimming length.',
     originAndHabitat: 'Primarily associated with estuaries and coastal mangroves. An ecological screening profile notes it can occur in freshwater and marine habitats; experimental work suggests eggs and larvae develop best near 6.5 ppt, indicating a brackish reproductive phase. Trade-association care guidance advises juveniles can be kept in brackish water while adults do best in full-strength seawater.',
     waterAndStability: 'Life-stage-sensitive cross-salinity fish, not a permanent low-brackish adult recommendation. Exact captive transition schedule, temperature, pH, GH/KH and TDS targets were not established. Match current conditions and plan adult marine capacity.',
