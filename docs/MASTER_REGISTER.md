@@ -1261,7 +1261,7 @@ The required fish information is the user's exact four-section checklist recorde
 - **L071 / L181 / L249:** one Peppermint Bristlenose listing, because specialist references identify these three L-numbers as the same *Ancistrus* species. Preserve collection locality as provenance: L071 is associated with the Tapajós, L181 with the Negro, and L249 with the Trombetas/Cuminá region. Do not confuse this group with L183, the distinct Starlight/White-seam Bristlenose (*Ancistrus dolichopterus*).
 - **L012 / L013:** one Gainsboro Pleco listing (*Ancistomus feldbergae*); L012 is the adult form and L013 the juvenile form. L163 remains separate as the provisional Portel/Rio do Pará form; sources differ on whether it is conspecific, so no merge is made without stronger confirmation.
 - **Search/display:** common-name variants and all associated L-numbers now resolve through the canonical catalogue alias map. The public catalogue continues to show common names; scientific names remain inside profiles.
-- **Inventory:** unchanged at 757 canonical fish listings; the update consolidates aliases and display labels only.
+- **Inventory at that checkpoint:** 757 canonical fish listings; the update consolidated aliases and display labels only.
 - **Sources:** ScotCat, Catfish Codex, Aquarium Glaser and Welsfans records are consolidated in `research/catalogue/references/pleco-l-number-reference.md`.
 - **Verification status:** Implemented; regression, build, deployment and live browser verification pending.
 
@@ -1275,3 +1275,13 @@ The required fish information is the user's exact four-section checklist recorde
 - Corrected aliases: LDA26 belongs to L206, not L226; LDA59 is separate from Gold Nugget; LDA33 belongs with L142, not L172.
 - Added alias searches for L120/L182, L141/L215, L151/L216 and L104/L162/LDA22.
 - Inventory: 757 → 752 canonical listings. Six duplicate entries consolidated; the distinct L233 species added. Regression tests and deployment verification pending.
+
+
+### Pleco identity audit — current checkpoint completed and verified — 27 December 2026
+
+- **Canonical inventory:** 752 unique fish listings (694 freshwater-assigned, 16 brackish-assigned, 7 marine-assigned, 54 water-type pending; water-type assignments may overlap).
+- **Identity cleanup:** confirmed L-number groups now use one common-name listing each. L233 is separately listed as *Hypostomus fuscomaculatus* (L233/LDA09), distinct from L224.
+- **Alias corrections:** LDA26 → L206; LDA59 remains separate from Gold Nugget; LDA33 → L142, not L172. Added runtime search aliases for L104/L162/LDA22, L120/L182, L141/L215 and L151/L216.
+- **Presentation:** catalogue rows display common names; scientific names remain visible inside individual fish profiles.
+- **Verification:** <b>Completed & verified.</b> Regression and catalogue-population tests passed; type-check and production build passed; GitHub Pages publication passed; live 752-row inventory and deployed commit passed; Chromium rendered the published application successfully.
+- **Successful workflow:** [AA deployment run 52109908132](https://github.com/spanseg-gif/AA/actions/runs/52109908132), commit `fd5e3845d95c2cf48b5f755f68553a574aff84bc`.
