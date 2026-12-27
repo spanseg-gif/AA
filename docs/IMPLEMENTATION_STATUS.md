@@ -12,7 +12,7 @@
 - [x] Added ten distinct Feeding fields to each profile; sources remain in one bottom References section. Unverified life-history, health, legal and captive breeding details remain unresolved.
 - [x] Corrected Royal twig catfish to Freshwater only in the canonical catalogue record after reviewing conflicting broad FishBase environment tagging against accepted taxonomic habitat and country-level salinity records.
 - [x] Updated the clearance register, research queue, water-type verification record and regression tests. No new fish rows or duplicate IDs were created.
-- [x] GitHub source inventory is now 765 unique fish rows; water-type assignments are 707 freshwater, 28 brackish, 14 marine and 54 pending (assignments overlap).
+- [x] GitHub source inventory is now 767 unique fish rows; water-type assignments are 709 freshwater, 30 brackish, 15 marine and 54 pending (assignments overlap).
 - [ ] Build, regression tests, GitHub Pages publication, live inventory/deployed-commit checks and Chromium verification for the latest commit remain pending.
 - Status: Implemented not yet verified. Profile module: `src/data/brackish-fish-research-batch-03.ts`.
 
@@ -779,3 +779,15 @@ Added a dedicated **Outstanding Work** navigation entry and Project Progress pag
 - [x] Regression tests passed (43/43), TypeScript/Vite build passed, GitHub Pages publication passed, live site/bundle/inventory/deployed-commit checks passed, and Chromium launch verification passed.
 - [x] Deployment verified in [GitHub Actions run #1692](https://github.com/spanseg-gif/AA/actions/runs/52170613598) for source commit `4a2506b92ce36a8b3e5f327a271775ecb807d205`.
 - Status: **Completed & verified**. Source module: `src/data/brackish-fish-research-batch-05.ts`. The 16-item Brackish round remains in progress; three research items are completed so far.
+
+
+## Brackish Batch 06 — 27 December 2026
+
+- [x] Added two unique canonical fish listings: Colombian Shark Catfish (*Ariopsis seemanni*) and Elegant Paradise Fish (*Polynemus multifilis*).
+- [x] Connected both research-incomplete profiles and all ten Feeding fields; references remain at the bottom of each profile.
+- [x] Applied documented natural habitat classifications: Colombian Shark Catfish (Freshwater + Brackish + Marine, with freshwater juvenile migration and marine adult habitat); Elegant Paradise Fish (Freshwater + Brackish).
+- [x] Both are marked **No** for routine home-aquarium community stocking due to adult size and/or insufficient captive husbandry evidence.
+- [x] Added regression coverage and updated source register, runtime inventory guard and deployment bundle check to 767 unique rows.
+- [x] Reserved photo slots increased by two; no exact-identity reusable images were cleared. Cleared image assignments remain 27.
+- [ ] Build, regression tests, Pages deployment, live inventory/deployed-commit checks and Chromium verification pending.
+- Status: **Implemented not yet verified**. Source module: `src/data/brackish-fish-research-batch-06.ts`.
