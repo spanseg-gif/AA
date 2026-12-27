@@ -1608,7 +1608,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
 {
   id: 'pleco-l068',
   commonName: 'Cotton-spotted Pleco',
-  scientificName: 'Ancistrini sp.',
+  scientificName: 'Baryancistrus sp.',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
   waterTypes: ['Freshwater'],
@@ -1618,7 +1618,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
 {
   id: 'pleco-l069',
   commonName: 'Orange-black Pleco',
-  scientificName: 'Ancistrini sp.',
+  scientificName: 'Peckoltia sp.',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
   waterTypes: ['Freshwater'],
@@ -1637,7 +1637,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l071',
-  commonName: 'Peppermint Bristlenose (L071 / L181 / L249)',
+  commonName: 'Peppermint Bristlenose',
   scientificName: 'Ancistrus sp.',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
@@ -1647,7 +1647,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l072',
-  commonName: 'Peckoltia Pleco (L072)',
+  commonName: 'Yellow Prince Tiger Pleco',
   scientificName: 'Peckoltia sp.',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
@@ -1667,7 +1667,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l076',
-  commonName: 'Orange-seam Pleco (L076)',
+  commonName: 'Orange-seam Pleco',
   scientificName: 'Peckoltia sp.',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
@@ -1687,8 +1687,8 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l078',
-  commonName: 'Hypostomus Pleco (L078)',
-  scientificName: 'Hypostomus sp.',
+  commonName: 'Velhomonge Pleco',
+  scientificName: 'Hypostomus velhomonge',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
   waterTypes: ['Freshwater'],
@@ -1758,7 +1758,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l087',
-  commonName: 'Hypostomus Pleco (L087)',
+  commonName: 'Iron-faced Pleco',
   scientificName: 'Hypostomus sp.',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
