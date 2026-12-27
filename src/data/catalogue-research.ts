@@ -3085,6 +3085,8 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   subcategory: 'Plecos & suckermouth catfish',
   waterTypes: ['Freshwater'],
   aliases: ["L240", "L241", "Orinoco Vampire Pleco", "Leporacanthicus sp. L240", "Leporacanthicus sp. L241"],
+  researchNotes: ['L240 and L241 are both reported from the upper Orinoco. Fauna Tropica treats them as one variable Leporacanthicus form and describes overlapping pattern/body variants; older L-number lists still enumerate both codes. Aquarium Adventures uses one canonical entry with both aliases while preserving the reported phenotype differences and the unresolved taxonomic interpretation.'],
+  references: ['https://www.faunatropica.eu/animals/fish/loricariidae/leporacanthicus-sp-l240-l241/', 'https://www.welse.net/seiten/l_nummern_liste201bis300.htm'],
   batch: 29,
   status: 'Research candidate — not verified for stocking advice'},
 {
