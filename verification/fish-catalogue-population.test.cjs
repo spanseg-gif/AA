@@ -19,16 +19,16 @@ const entries = [...register.matchAll(entryPattern)].map(match => ({
   id: match[5],
 }));
 
-test('fish register contains 757 unique canonical listings', () => {
-  assert.equal(entries.length, 757);
-  assert.equal(new Set(entries.map(entry => entry.id)).size, 757);
-  assert.equal(new Set(entries.map(entry => entry.name)).size, 757);
-  assert.ok(catalogue.includes('fishRegisterEntries.length !== 757') && catalogue.includes('expected 757 unique canonical fish listings'), 'Runtime inventory validation must use the same canonical count as the register');
+test('fish register contains 752 unique canonical listings', () => {
+  assert.equal(entries.length, 752);
+  assert.equal(new Set(entries.map(entry => entry.id)).size, 752);
+  assert.equal(new Set(entries.map(entry => entry.name)).size, 752);
+  assert.ok(catalogue.includes('fishRegisterEntries.length !== 752') && catalogue.includes('expected 752 unique canonical fish listings'), 'Runtime inventory validation must use the same canonical count as the register');
 });
 
 test('water-type assignments and pending identities remain explicit', () => {
   assert.equal(entries.filter(entry => entry.water === 'Water type to confirm').length, 54);
-  assert.equal(entries.filter(entry => entry.water.split(', ').includes('Freshwater')).length, 699);
+  assert.equal(entries.filter(entry => entry.water.split(', ').includes('Freshwater')).length, 694);
   assert.equal(entries.filter(entry => entry.water.split(', ').includes('Brackish')).length, 16);
   assert.equal(entries.filter(entry => entry.water.split(', ').includes('Marine')).length, 7);
   assert.match(catalogue, /waterTypeAssignmentPending: entry\.waterTypes\.length === 0/);
@@ -40,8 +40,8 @@ test('confirmed duplicate allocations remain searchable aliases on canonical rec
     "'pleco-l142': ['Big White-spot Pleco', 'L142', 'LDA033', 'LDA33']",
     "'pleco-l213': ['Ancistrus Pleco (L213)', 'Tapajós Ancistrus (L370)', 'L370']",
     "'pleco-l289': ['Curuá-Una Bristlenose', 'L485']",
-    "'pleco-l224': ['Cuiabá Hypostomus (L233)', 'L233', 'LDA09']",
-    "'pleco-l290': ['Mega Cupu Pleco (L291)', 'L291']",
+    "'pleco-l224': ['Cuiabá Hypostomus', 'L224']",
+    "'pleco-l290': ['Mega Cupu Pleco', 'L290', 'L291']",
     "'pleco-l037': ['Hypostomus Honeycomb Pleco (L161)', 'L161', 'L037', 'L37']",
     "'pleco-l187b': ['Formosa Rubbernose Pleco (L444)', 'L444', 'L187B']",
     "'pleco-l455': ['Sacramento Rubbernose Pleco (L456)', 'Sacramento Rubbernose Pleco (L457)', 'L456', 'L457', 'L455', 'Chaetostoma sp. Tiger', 'Chaetostoma sp. Pisqui', 'Chaetostoma sp. Tingo Red']",
@@ -93,7 +93,7 @@ test('every canonical fish is constructed from the register and receives a photo
   assert.match(app, /<FishPhotoSlot record=\{record\} \/>/);
 });
 
-test('all 757 fish receive the standard 12-category research profile without repeating the field checklist', () => {
+test('all 752 fish receive the standard 12-category research profile without repeating the field checklist', () => {
   const profiles = fs.readFileSync(path.join(root, 'src/data/fish-research-profiles.ts'), 'utf8');
   assert.match(catalogue, /FISH_RESEARCH_PROFILES\[entry\.id\] \|\| \(placement\.subcategory === 'Corydoras & Aspidoras'[\s\S]*?createPendingFishResearchProfile\(entry\.id\)\)/);
   assert.match(catalogue, /researchChecklist: FISH_RESEARCH_CHECKLIST\.map/);
@@ -400,6 +400,15 @@ test('Pleco duplicate identity audit: confirmed aliases resolve to one canonical
   assert.ok(register.includes('Pucallpa Cochliodon (L227)') && register.includes('Requena Cochliodon (L229)'));
   assert.ok(register.includes('Dragon Hi-fin Pleco (L234)') && register.includes('*Megalancistrus sp.*'));
   assert.ok(entries.some(entry => entry.id === 'pleco-l413' && entry.name === 'Oriental Rubbernose Pleco'));
+  assert.ok(entries.some(entry => entry.id === 'pleco-l233' && entry.name === 'Large-spotted Hypostomus (L233 / LDA09)' && entry.scientificName === 'Hypostomus fuscomaculatus'));
+  assert.ok(!entries.some(entry => ['pleco-l295','pleco-l247','pleco-l223','pleco-l492','pleco-lda61','pleco-lda62'].includes(entry.id)));
+  assert.ok(entries.some(entry => entry.id === 'pleco-l140' && entry.name === 'White Tiger Peckoltia (L140 / LDA61 / LDA62)'));
+  assert.ok(entries.some(entry => entry.id === 'pleco-l211' && entry.name === 'Rondônia Tiger Peckoltia (L211 / L295)'));
+  assert.ok(entries.some(entry => entry.id === 'pleco-l218' && entry.name === 'Trombetas Rapids Peckoltia (L218 / L247)'));
+  assert.ok(entries.some(entry => entry.id === 'pleco-l221' && entry.name === 'Paru Flathead Pleco (L221 / L223)'));
+  assert.ok(entries.some(entry => entry.id === 'pleco-l385' && entry.name === 'Green Flyer Pleco (L385 / L492)'));
+  assert.ok(catalogue.includes("'pleco-l233': ['Large-spotted Hypostomus', 'L233', 'LDA09']"));
+  assert.ok(catalogue.includes("'pleco-l206': ['Ucayali Tiger Panaque', 'L206', 'LDA26']"));
   assert.ok(entries.some(entry => entry.id === 'pleco-l071' && entry.name === 'Peppermint Bristlenose (L071 / L181 / L249)'));
   assert.ok(entries.some(entry => entry.id === 'pleco-l004' && entry.name === 'Angelicus Pleco (L004 / L005 / L028 / L073)'));
   assert.ok(catalogue.includes("'pleco-l004': ['Angelicus Pleco', 'Portel Angelicus Pleco', 'L004', 'L005', 'L028', 'L073']"));
