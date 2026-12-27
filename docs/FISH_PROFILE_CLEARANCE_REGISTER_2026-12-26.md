@@ -4,7 +4,7 @@ Date: 2026-12-26
 
 ## Allocation target
 
-**752 unique fish listings** are recorded below. This complete inventory is the authoritative name-and-placement list for the next research phase; it deliberately contains no care profiles or stocking advice. The application now reads this inventory directly, validates all 752 IDs as unique during the build, and creates one live catalogue entry per register row.
+**762 unique fish listings** are recorded below. This complete inventory is the authoritative name-and-placement list for the next research phase; it deliberately contains no care profiles or stocking advice. The application now reads this inventory directly, validates all 752 IDs as unique during the build, and creates one live catalogue entry per register row.
 
 ## Application allocation rules
 
@@ -17,17 +17,33 @@ Date: 2026-12-26
 
 ## Reconciliation
 
+### Brackish / estuarine intake — 2026-12-27
+
+Ten new canonical fish listings were added after checking the GitHub inventory and excluding freshwater-only species that merely tolerate salt. Several are naturally euryhaline; their freshwater or marine occurrence is retained rather than mislabelled as brackish-exclusive. All ten are research-incomplete drafts, not stocking approval. Source links are consolidated in each profile's References section.
+
+- **African scat** — *Scatophagus tetracanthus* · Scats and monos · Freshwater, Brackish, Marine · `scatophagus-tetracanthus`
+- **Duncker's river garfish** — *Zenarchopterus dunckeri* · Other brackish fish · Brackish · `zenarchopterus-dunckeri`
+- **Zebra blenny** — *Omobranchus zebra* · Other brackish fish · Brackish, Marine · `omobranchus-zebra`
+- **Javanese ricefish** — *Oryzias javanicus* · Other brackish fish · Freshwater, Brackish · `oryzias-javanicus`
+- **Gulf killifish** — *Fundulus grandis* · Other brackish fish · Freshwater, Brackish · `fundulus-grandis`
+- **Feathered river garfish** — *Zenarchopterus dispar* · Other brackish fish · Freshwater, Brackish, Marine · `zenarchopterus-dispar`
+- **Jarbua terapon** — *Terapon jarbua* · Other brackish fish · Freshwater, Brackish, Marine · `terapon-jarbua`
+- **New Guinea tiger perch** — *Datnioides campbelli* · Other brackish fish · Freshwater, Brackish · `datnioides-campbelli`
+- **Paradise threadfin** — *Polynemus paradiseus* · Other brackish fish · Freshwater, Brackish, Marine · `polynemus-paradiseus`
+- **Indian ricefish** — *Oryzias dancena* · Other brackish fish · Freshwater, Brackish · `oryzias-dancena`
+
+
 | Register inventory check | Records | Result |
 |---|---:|---|
-| Complete fish inventory rows | 752 | Parsed directly from this register by the app |
-| Unique catalogue IDs | 752 | No repeated IDs |
-| Unique common-name titles | 752 | No repeated titles |
+| Complete fish inventory rows | 762 | Parsed directly from this register by the app |
+| Unique catalogue IDs | 762 | No repeated IDs |
+| Unique common-name titles | 762 | No repeated titles |
 | Category groups | 31 | Listed through the water-type/category navigation |
-| **Live fish catalogue target** | **752** | **One listing per register row** |
+| **Live fish catalogue target** | **762** | **One listing per register row** |
 
 - Fish requiring water-type assignment: **54**; these remain visible in the Fresh Water review directory with **Water type to confirm**.
-- Freshwater-assigned records: **694**; records may also carry brackish or marine occurrence.
-- Brackish-assigned records: **16**; Marine-assigned records: **7**.
+- Freshwater-assigned records: **702**; records may also carry brackish or marine occurrence.
+- Brackish-assigned records: **26**; Marine-assigned records: **12**.
 - Corydoras & Aspidoras group: **51** listings (23 existing + 28 identity-checked additions).
 - All 752 fish have a photo slot in the listing and individual entry.
 
