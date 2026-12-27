@@ -965,3 +965,15 @@ Sources: [ScotCat — L142/LDA033](https://www.scotcat.com/loricariidae/baryanci
 
 - Verification completed: workflow 52121535377 succeeded. Regression/catalogue tests, TypeScript type-check, production build, Pages publication, live bundle/inventory/deployed-commit verification and Chromium rendering all passed for commit `fc1816315f58690ea91f589c55fa598a159a095b`.
 - Status: Completed & verified. Live app: https://spanseg-gif.github.io/AA/ .
+
+
+### Pleco locality-form research batch — Butterfly Plecos L052 and L168 — 27 December 2026
+
+- Two existing catalogue records enriched with researched draft profiles: Atabapo Butterfly Pleco (L052) and Rio Negro Butterfly Pleco (L168). Inventory remains 752 unique canonical fish listings; no new fish rows or images were added.
+- L052 is retained as the Orinoco/Atabapo locality form; L168 is retained as the Rio Negro locality form. Both profiles use common names as public titles and keep scientific identification inside the profile.
+- Taxonomic conflict explicitly retained: Seriously Fish's 2026 revision includes L052 within *Dekeyseria picta* (L168), while Catfish Codex continues to distinguish the Orinoco L052 and Rio Negro L168 forms by locality and pattern. No automatic merge or alias was made.
+- L168 profile includes published 25–28°C, pH 5.6–7.0, hardness 2–12 dGH and reported cave-spawning observations; KH/TDS, exact fry first-food schedule, lifespan and South African legal status remain unresolved. L052 has less reliable species-specific parameter and breeding evidence; these gaps are stated rather than copied from L168.
+- Both drafts include ten distinct feeding fields. Their profiles preserve locality, source disagreement and uncertainty.
+- Sources consolidated at the bottom of each profile: Seriously Fish (2026 revision), Catfish Codex L052/L168 pages, and AquaInfo's L-number explanation.
+- Commit: `bd84b4fcc4f2d1d2be24f50f2b18d456a2747c74`.
+- Status: Implemented not yet build/deploy/live verified. Await workflow and verify the published app before marking complete.
