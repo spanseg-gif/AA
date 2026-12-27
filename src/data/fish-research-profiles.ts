@@ -901,7 +901,6 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
     identification: 'Gold Spot Pleco — Pterygoplichthys joselimaianus (Weber, 1991), Loricariidae. Also listed historically under Glyptoperichthys joselimaianus. L001 is the established trade identifier; AquaInfo also cross-lists L022, which should remain a searchable historical allocation rather than a separate species record unless locality evidence establishes otherwise.',
     sources: [
       { label: 'AquariumDomain — Pleco L-number reference, Part 1', url: 'https://www.aquariumdomain.com/blogs/UnderstandingPlecoLNumbersReferenceListPart1.shtml' },
-      { label: 'Glass & Gill — What Are L-Numbers?', url: 'https://www.glassandgill.co.za/blogs/plecos/what-are-l-numbers' },
       { label: 'Aquarist Atlas — Plecos', url: 'https://www.aquaristatlas.com/plecos/' },
       { label: 'AquaInfo — L-Numbers and LDA-numbers', url: 'https://aquainfo.nl/en/l-numbers-and-lda-numbers-the-explanation/' }
     ]
@@ -912,7 +911,6 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
     identification: 'Tiger Peckoltia / Tiger Pleco — L002, Loricariidae. The supplied references disagree on genus placement: AquariumDomain and AquaInfo use Panaque sp., while Aquarist Atlas lists Panaqolus sp. L002. Retain the code-based identity and do not force a definitive genus until stronger taxonomic evidence resolves the conflict.',
     sources: [
       { label: 'AquariumDomain — Pleco L-number reference, Part 1', url: 'https://www.aquariumdomain.com/blogs/UnderstandingPlecoLNumbersReferenceListPart1.shtml' },
-      { label: 'Glass & Gill — What Are L-Numbers?', url: 'https://www.glassandgill.co.za/blogs/plecos/what-are-l-numbers' },
       { label: 'Aquarist Atlas — Plecos', url: 'https://www.aquaristatlas.com/plecos/' },
       { label: 'AquaInfo — L-Numbers and LDA-numbers', url: 'https://aquainfo.nl/en/l-numbers-and-lda-numbers-the-explanation/' }
     ]
@@ -923,7 +921,6 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
     identification: 'Kieser Pleco — Baryancistrus sp., Loricariidae. L003 is the trade identifier. The available references retain the fish at genus level; do not assign a species epithet without reliable taxonomic evidence.',
     sources: [
       { label: 'AquariumDomain — Pleco L-number reference, Part 1', url: 'https://www.aquariumdomain.com/blogs/UnderstandingPlecoLNumbersReferenceListPart1.shtml' },
-      { label: 'Glass & Gill — What Are L-Numbers?', url: 'https://www.glassandgill.co.za/blogs/plecos/what-are-l-numbers' },
       { label: 'Aquarist Atlas — Plecos', url: 'https://www.aquaristatlas.com/plecos/' },
       { label: 'AquaInfo — L-Numbers and LDA-numbers', url: 'https://aquainfo.nl/en/l-numbers-and-lda-numbers-the-explanation/' }
     ]
@@ -934,7 +931,6 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
     identification: 'Angelicus Pleco / Portel Angelicus Pleco — Hypancistrus sp., Loricariidae. L004 and L005 are treated by AquaInfo as juvenile and adult forms of the same Angelicus Pleco; AquariumDomain also lists both codes under the same general identity. Keep L005 searchable through this profile rather than creating a duplicate fish listing. L028 and L073 are described as related forms, not proven synonyms, so keep them separate.',
     sources: [
       { label: 'AquariumDomain — Pleco L-number reference, Part 1', url: 'https://www.aquariumdomain.com/blogs/UnderstandingPlecoLNumbersReferenceListPart1.shtml' },
-      { label: 'Glass & Gill — What Are L-Numbers?', url: 'https://www.glassandgill.co.za/blogs/plecos/what-are-l-numbers' },
       { label: 'Aquarist Atlas — Plecos', url: 'https://www.aquaristatlas.com/plecos/' },
       { label: 'AquaInfo — L-Numbers and LDA-numbers', url: 'https://aquainfo.nl/en/l-numbers-and-lda-numbers-the-explanation/' }
     ]
@@ -945,8 +941,18 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
     identification: 'Brown Dot Peckoltia — Peckoltia oligospila (Günther, 1864), Loricariidae. L006 is the established trade identifier. The common name Spotted Peckoltia is also used.',
     sources: [
       { label: 'AquariumDomain — Pleco L-number reference, Part 1', url: 'https://www.aquariumdomain.com/blogs/UnderstandingPlecoLNumbersReferenceListPart1.shtml' },
-      { label: 'Glass & Gill — What Are L-Numbers?', url: 'https://www.glassandgill.co.za/blogs/plecos/what-are-l-numbers' },
       { label: 'Aquarist Atlas — Plecos', url: 'https://www.aquaristatlas.com/plecos/' },
+      { label: 'AquaInfo — L-Numbers and LDA-numbers', url: 'https://aquainfo.nl/en/l-numbers-and-lda-numbers-the-explanation/' }
+    ]
+  },
+  'pleco-l142': {
+    ...createPendingFishResearchProfile('pleco-l142'),
+    reviewedOn: '2026-12-27',
+    identification: 'Big White-spot Pleco — Baryancistrus sp., Loricariidae, associated with the Tapajós drainage. L142 and LDA33/LDA033 refer to the same trade identity. Do not confuse it with the smaller spotted Hypancistrus forms sold under Snowball names such as L102, L201 or L471.',
+    adultSizeAndFootprint: 'Specialist guidance reports approximately 25–30 cm adult total length. Plan for a broad, unobstructed bottom footprint, substantial grazing surfaces and secure retreats. One South African specialist guide suggests at least 350 L with generous bottom space as a starting point, not a universal stocking guarantee; aquarium dimensions, other bottom dwellers and filtration capacity still matter.',
+    dietAndHealth: 'A grazing Baryancistrus: provide extensive attached biofilm/aufwuchs grazing surfaces and a varied plant-rich and mixed prepared diet. Do not apply the more animal-protein-focused feeding assumption used for smaller Hypancistrus forms.',
+    sources: [
+      { label: 'Glass & Gill — Snowball Plecos: Why the L-Number Matters More Than the Name', url: 'https://www.glassandgill.co.za/blogs/plecos/snowball-pleco-l-number-identification' },
       { label: 'AquaInfo — L-Numbers and LDA-numbers', url: 'https://aquainfo.nl/en/l-numbers-and-lda-numbers-the-explanation/' }
     ]
   },
@@ -966,7 +972,6 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
     identification: 'Mega Clown Pleco / Red Zebra Pleco — Hypancistrus sp., Loricariidae. L340 is linked to LDA19 in AquaInfo. Both codes refer to the same code-identified form; retain LDA19 as a search alias and do not create a second species listing.',
     sources: [
       { label: 'AquariumDomain — Pleco L-number reference, Part 1', url: 'https://www.aquariumdomain.com/blogs/UnderstandingPlecoLNumbersReferenceListPart1.shtml' },
-      { label: 'Glass & Gill — What Are L-Numbers?', url: 'https://www.glassandgill.co.za/blogs/plecos/what-are-l-numbers' },
       { label: 'Aquarist Atlas — Plecos', url: 'https://www.aquaristatlas.com/plecos/' },
       { label: 'AquaInfo — L-Numbers and LDA-numbers', url: 'https://aquainfo.nl/en/l-numbers-and-lda-numbers-the-explanation/' }
     ]
@@ -998,7 +1003,6 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
     identification: 'Para Pleco — Peckoltia sabaji (Armbruster, 2003), Loricariidae. L075, L124, L301 and LDA02 are linked to this species in the reviewed L-number references. Preserve these as aliases on one canonical species record; do not treat the codes as separate species.',
     sources: [
       { label: 'AquariumDomain — Pleco L-number reference, Part 1', url: 'https://www.aquariumdomain.com/blogs/UnderstandingPlecoLNumbersReferenceListPart1.shtml' },
-      { label: 'Glass & Gill — What Are L-Numbers?', url: 'https://www.glassandgill.co.za/blogs/plecos/what-are-l-numbers' },
       { label: 'Aquarist Atlas — Plecos', url: 'https://www.aquaristatlas.com/plecos/' },
       { label: 'AquaInfo — L-Numbers and LDA-numbers', url: 'https://aquainfo.nl/en/l-numbers-and-lda-numbers-the-explanation/' }
     ]
