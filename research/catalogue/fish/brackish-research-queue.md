@@ -100,3 +100,26 @@ The following user-supplied sources are now part of the active research workflow
 - Aqueon's general SG range is contextual only. Each profile must record the source's units, species, life stage and context; no universal salinity schedule is inferred.
 - Atlas candidates such as tigerfish, soles, threadfins, morays and other estuarine taxa require individual checks for aquarium practicality, adult size and identity. Do not pad a batch with marine/large public-aquarium species or freshwater taxa that merely tolerate salt.
 - All profile source names and links remain consolidated in one deduplicated References section at the bottom. Do not place inline source names in factual profile fields.
+
+
+## Brackish fish profile batch 04 — in progress (1 of 10)
+
+### Indian Tongue Sole — `brachirus-panoides`
+- Added a new canonical catalogue research entry and individual research-incomplete profile. No existing record with this canonical ID was found in the active catalogue research data.
+- Primary/common name: Indian Tongue Sole. Search aliases: Freshwater Sole, False Freshwater Sole, False Pan Sole, Pan Sole, Tonguefish, Euryglossa panoides and Synaptura panoides. The latter two are older scientific combinations, not separate species.
+- Identity: Brachirus panoides (Bleeker, 1851), Soleidae. Confirmed against Eschmeyer's Catalog of Fishes and FishBase.
+- Habitat: euryhaline; recorded in freshwater and brackish conditions, particularly estuaries and lower river reaches from Thailand to Indonesia. Juveniles have been collected in freshwater. Do not assume every traded specimen has the same collection salinity.
+- Adult size: about 20 cm total length. Broad bottom footprint and fine soft sand are important. A specialist source recommends a large aquarium (151–341 L class); this is retained as a specialist recommendation, not a validated minimum.
+- Feeding: benthic invertebrates; sinking bloodworm, brine shrimp and finely chopped seafood are reported aquarium foods. It is a slow bottom feeder; target feeding in the evening is advised, and faster tankmates can outcompete it.
+- Salinity: a slight salt addition is recommended by an aquarium specialist for long-term keeping, but no exact universal SG/ppt target is established. Species-specific temperature, pH and hardness, captive lifespan, growth, health sensitivities and breeding remain unresolved.
+- Image: no exact-identity reusable image cleared. Atlas/Aquarium Glaser photos are copyrighted and used on the Atlas with permission; that does not grant AA reuse permission.
+- References are consolidated at the bottom of the profile. South African legal/import status remains unverified. The profile remains research-incomplete and is not stocking approval.
+- Applied in GitHub files: `src/data/brackish-fish-research-batch-04.ts`, `src/data/fish-research-profiles.ts`, and `src/data/catalogue-research.ts`. Candidate research batch ID 55.
+
+### Source-list corrections and exclusions
+- Wazeer's Hairy Puffer product page identifies the fish as Tetraodon baileyi; current Eschmeyer's Catalog of Fishes treats it as valid `Pao baileyi`, native to the freshwater Mekong basin. Exclude it from Brackish Water despite its placement on the brackish shop category.
+- Wazeer's Yellow Tip Mono Angel page gives only `Monodactylus sp.` and a broad, unsupported range claim. Do not map it to African Moony, Silver Moony or another species until a diagnostic identity is supplied.
+- Wazeer's Sole Fish page identifies Brachirus panoides; this is now verified as the Indian Tongue Sole entry above. Keep “Freshwater Sole” as a trade alias, not the sole primary name.
+- Brachirus villosus appears in the Atlas mixed brackish list but its species account describes a freshwater fish of New Guinea. Exclude from Brackish Water unless stronger brackish habitat evidence is found.
+- Catathyridium jenynsii is a freshwater South American sole; exclude from Brackish Water. Datnioides undecimradiatus is a Mekong river tiger perch and should not be treated as brackish solely because it appears in the mixed Atlas list.
+- The remaining Atlas species are still under review. Do not complete batch 04 or claim a ten-fish batch until ten distinct candidates pass identity, habitat/life-stage, existing-ID and aquarium-practicality checks.
