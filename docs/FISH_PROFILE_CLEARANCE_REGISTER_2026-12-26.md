@@ -988,4 +988,15 @@ Sources: [ScotCat — L142/LDA033](https://www.scotcat.com/loricariidae/baryanci
 - Published husbandry figures are qualified: L053 30–35 cm, 150 cm tank, 25–28°C and strong flow/high oxygen; L054 >30 cm, 150 cm tank, 25–29°C; L055 about 15 cm, 100 cm tank, 25–29°C, pH 5.5–7.5; L056 about 15 cm, 100 cm tank, 25–29°C, pH 6.0–7.5; L057 >20 cm and 120 cm tank, 26–30°C, with another source reporting >30 cm. Unsupported chemistry, diet and breeding details remain unresolved.
 - All five drafts include the ten separate feeding fields and consolidate sources at the bottom of each profile.
 - Profile commit: `3b3615124aac40537b25a9b17ba5d837cda35e9a`; L056 catalogue identity/name correction commit: `1ecd06503882b4f6dfb17317dfd0ab427fa2b1ce`.
-- Status: Implemented not yet build/deploy/live verified. Await workflow and rendered app verification.
+- Status: Completed & verified. Deployment workflow #52126717024 passed build/tests, Pages publication, live bundle/inventory/deployed-commit checks and Chromium launch.
+
+
+## Pleco research checkpoint — L059–L061 — 27 December 2026
+
+- Added researched drafts for the three existing catalogue entries L059, L060 and L061; no new fish rows or image assignments were added. The previous 752-item inventory figure remains a prior audit count, not a new recount.
+- L059 retained as **Orange-spotted Bristlenose** / *Ancistrus hoplogenys*. The profile flags that the L059 trade code may cover a species complex and does not assume all trade fish are authenticated Rio Capim *A. hoplogenys*.
+- L060 public common name corrected to **Thread-finned Pleco**; scientific name normalised to *Hypostomus nematopterus*. The profile records the IUCN Endangered assessment (2021), Oyapock-only range and conflicting size reports (standard length versus an unclear hobby listing).
+- L061 public name changed to **Pantanari Peckoltia**, explicitly a descriptive locality-based catalogue name rather than an established common name; scientific identification remains *Peckoltia* sp.
+- All three drafts include the ten distinct feeding fields, preserve sources only in the References/source list at the bottom, and leave unsupported chemistry, social, breeding and legal details unresolved.
+- Aquarist Atlas is now an approved **image-discovery lead** for AA, not blanket image permission. Each candidate image must be checked individually: use only a licence that permits AA's intended use or obtain explicit photographer/rights-holder permission; record photographer, original image URL, exact licence/version, licence URL and any modifications. Do not copy Atlas article prose, page design or compiled material. The L059 and L060 pages currently expose “See photos”/Google Images links rather than an identified, cleared photo in the page content; no image is marked usable from those pages without individual verification.
+- Profile commit: `9a74604061a078cadc67e51e32de780ccda37635`; catalogue common-name commit: `989fb7eced734a39c00940118abf52d42eb08034`. Status: Implemented not yet build/deploy/live verified.
