@@ -267,4 +267,23 @@ Ten distinct canonical fish records are now allocated to Brackish Batch 08. The 
 
 **GitHub files:** src/data/brackish-fish-research-batch-08.ts, src/data/fish-research-profiles.ts, src/data/catalogue-research.ts, src/data/aquarium-catalog.ts, docs/FISH_PROFILE_CLEARANCE_REGISTER_2026-12-26.md and verification/fish-catalogue-population.test.cjs.
 
-**Deployment:** Build, deployment and live verification pending. Do not mark Completed & verified until the full GitHub Actions deployment and live application checks pass.
+**Deployment:** Completed & verified in GitHub Actions run #1765 (`52178970989`), commit `aa3de99cf05a7a65e28c9339a2317b4eaa20cc45`. Build/tests, Pages publication, live inventory/deployed-commit checks and Chromium app launch passed. This confirms deployment only; it does not certify research completeness or image/legal clearance.
+
+
+## Batch 08 research audit — expanded and applied 28 December 2026
+
+A species-by-species evidence audit was completed after the earlier deployment confirmation. The previous deployment established that the ten draft records were present in the live app; it did not establish that the research was complete. New evidence has now been applied to the profile source for Tiger Dwarf Goby, Chiseltooth Goby, Mud Sleeper, Bald Glassy, Scalloped Perchlet, Estuarine Glass Perchlet, Spotted Green Goby and Slender Glassy. The other two records (Leaf Goblinfish and Java Fat-nose Goby) were rechecked and their existing species-specific evidence and unresolved items retained.
+
+Key corrections/additions:
+- Tiger Dwarf Goby: added 2026 husbandry observations on salinity, water conditions, social behaviour, cover/jumping, natural and captive diet, egg guarding and larval feed-weaning. These remain source-reported observations, not universal husbandry guarantees.
+- Chiseltooth Goby: added egg dimensions, incubation time, spawning interval and sexual dimorphism from the 2024 institutional annual report. A conflict between the public 2025 fecundity estimate (800–1,000) and 2024 annual-report estimate (1,150 ± 120) is explicitly preserved.
+- Mud Sleeper: added wild multi-spawning/year-round reproductive evidence and batch fecundity (3,085–32,087 eggs); not represented as a captive breeding protocol.
+- Bald Glassy: expanded diet using southern African field ecology, including crustaceans, zooplankton and winter fish-egg predation.
+- Scalloped Perchlet: added field diet and batch-spawning data, with locality-specific limits stated.
+- Estuarine Glass Perchlet: added 2024 wild feeding study showing generalist omnivory with herbivorous tendency.
+- Spotted Green Goby: added reported mollusc/crustacean/fish diet and year-round mangrove-estuary spawning/life-cycle observations.
+- Slender Glassy: corrected the earlier gap statement; southern African diet research exists and is now included, alongside the 2025 regional monograph.
+
+Full evidence log: `research/catalogue/fish/brackish-batch-08-research-audit-2026-12-28.md`.
+
+Updated application source: `src/data/brackish-fish-research-batch-08.ts`. All ten records remain `research-incomplete`; captive care, legal status, and licensed image clearance are not complete. This audit is an applied research expansion, not a final profile-completion claim. New deployment and regression verification are pending.
