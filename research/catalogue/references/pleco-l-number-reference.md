@@ -254,3 +254,10 @@ The existing Tiger Pleco record now has a 12-section research draft. L002 and L0
 - LDA93 is the Purus Ancistrus, not a Manaus locality species. L423 and L531 are distinct Portel-region Ancistrus forms.
 - L227 and L229 are Cochliodon forms from Pucallpa and Requena; they are not Hypostomus. L231 remains the separate Peruvian Hypostomus code.
 - L113 is *Megalancistrus parananus*; L234 is a distinct, provisionally unidentified *Megalancistrus* from the São Francisco system. Historical sources that combined the codes are superseded by the locality-based distinction.
+
+
+### L413/L416 — Oriental Rubbernose Pleco identity consolidation — 27 December 2026
+
+- L413 and L416 are both associated with the described species *Chaetostoma orientale*. The 2022 species description identifies historical aquarium records for L413 as the Maicuru form and L416 as the Xingu/Seiko form, and describes the species from the Maicuru and Seiko rivers.
+- AA now uses one common-name profile, **Oriental Rubbernose Pleco**, with L413 and L416 as searchable aliases. Keep locality information with an individual specimen when known; the single profile does not mean all specimens share one collection point.
+- Sources: Meza-Vargas et al. (2022), “A New Species of *Chaetostoma* …” DOI: https://doi.org/10.1643/i2021068 ; Welsfans L-number database: https://www.suedamerikafans.de/en/wels-datenbank/l-nummern/ .
