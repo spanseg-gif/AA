@@ -1296,3 +1296,11 @@ The required fish information is the user's exact four-section checklist recorde
 - Common names remain public listing titles; scientific names stay within individual profiles. All ten profiles include ten distinct feeding fields.
 - Inventory remains 752 unique canonical fish listings; no photo assignments changed. South African legal status remains explicitly unverified where not researched.
 - Status: implemented on working branch; regression/build/deploy/live verification pending.
+
+
+## Pleco research checkpoint — 27 December 2026
+
+- Previous pleco batch L009–L025: deployed and verified on commit `f249f87d58c68f25fe91aaf147d0c025c21dfea6`, workflow 52121046564. Build, regression/catalogue tests, Pages publication, live deployed-commit/inventory check and Chromium rendering all passed.
+- Next research batch added to GitHub `main` on commit `7a90f30552af7a16df51e48fe812cc4ef385c797`: L026, L032, L039, L041, L043, L045 and L050. These enrich seven existing listings; they do not increase the canonical fish inventory.
+- Common names remain the public-facing names; scientific names stay within the profile details. L043/L045 remain undescribed trade forms; L050 remains provisional; conflicting size/temperature evidence is explicitly recorded.
+- Status: Implemented not yet build/deploy/live verified. Await the workflow and verify the published app before marking complete.
