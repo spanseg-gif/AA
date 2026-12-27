@@ -912,7 +912,7 @@ Sources: [ScotCat — L142/LDA033](https://www.scotcat.com/loricariidae/baryanci
 - **Paraguay Whiptail Catfish** — *Rineloricaria cf. parva* · Whiptails & twig catfish · Freshwater · `pleco-lda52`
 - **Pearlscale Whiptail** — *Rineloricaria cf. platyura* · Whiptails & twig catfish · Freshwater · `pleco-l042`
 - **Red lizard whiptail (L010a)** — *Rineloricaria sp. L010A* · Whiptails & twig catfish · Freshwater · `rineloricaria-sp-l010a`
-- **Royal twig catfish** — *Sturisomatichthys panamensis* · Whiptails & twig catfish · Freshwater, Brackish · `sturisoma-panamense`
+- **Royal twig catfish** — *Sturisomatichthys panamensis* · Whiptails & twig catfish · Freshwater · `sturisoma-panamense`
 - **Royal whiptail catfish** — *Sturisoma barbatum* · Whiptails & twig catfish · Freshwater · `sturisoma-barbatum`
 - **Seco River Whiptail** — *Loricaria sp.* · Whiptails & twig catfish · Freshwater · `pleco-lda103`
 - **Twig catfish (Farlowella group)** — *Farlowella spp.* · Whiptails & twig catfish · Freshwater · `farlowella-spp`
@@ -1117,9 +1117,19 @@ Sources: [ScotCat — L142/LDA033](https://www.scotcat.com/loricariidae/baryanci
 
 
 
+## Brackish fish profile review batch 03 — 27 December 2026
+
+- Enriched six existing canonical fish profiles; no new catalogue rows or duplicate IDs were created: Silver moony, Spotbanded scat, Royal twig catfish, Banded archerfish, Smallscale archerfish and Spotted archerfish.
+- Added ten distinct Feeding fields to each profile, retained unsupported husbandry/breeding/legal details as unresolved, and consolidated source names/URLs into the References section at the bottom.
+- Corrected the Royal twig catfish classification to Freshwater only. The Catalog of Fishes identifies its habitat as freshwater; FishBase country-level records identify freshwater salinity. A broad FishBase environment tag includes brackish, but the available river-basin habitat evidence does not establish a natural brackish population or a brackish aquarium requirement.
+- Archerfish review preserves species differences: Banded Archerfish is primarily estuarine/brackish; Smallscale Archerfish is primarily freshwater with brackish occurrence; Spotted Archerfish occurs in both freshwater and brackish habitats and has wild breeding records in both.
+- Inventory remains 762 unique fish rows. Brackish assignments decrease from 26 to 25 due to the Royal twig catfish reclassification; freshwater assignments remain 704 and marine assignments remain 12. Assignments may overlap.
+- Profiles remain research-incomplete and are not stocking approval. Current South African legal/import status remains unverified.
+- Source module: `src/data/brackish-fish-research-batch-03.ts`; integration commit: `e5170485b46afa773b61b74fe5c045b7af72eddf`. Final deployment verification pending.
+
 ## Current fish inventory reconciliation — 27 December 2026
 
-The historical 760-row checkpoint from 25 December is superseded by the current GitHub register. An exact parse of the complete fish inventory section on `main` returns **762 rows, 762 unique canonical IDs and 762 unique common-name titles**. No duplicate IDs or titles remain. The current water-type counts are 704 freshwater-assigned, 26 brackish-assigned, 12 marine-assigned and 54 water-type-pending; water-type assignments can overlap.
+The historical 760-row checkpoint from 25 December is superseded by the current GitHub register. An exact parse of the complete fish inventory section on `main` returns **762 rows, 762 unique canonical IDs and 762 unique common-name titles**. No duplicate IDs or titles remain. The current water-type counts are 704 freshwater-assigned, 25 brackish-assigned, 12 marine-assigned and 54 water-type-pending; water-type assignments can overlap.
 
 The arithmetic is fully accounted for: **760 historical rows − 9 duplicate allocation rows consolidated + 1 separately restored L233 listing = 752 current rows**. The nine removed rows are retained as searchable aliases on these canonical listings:
 
