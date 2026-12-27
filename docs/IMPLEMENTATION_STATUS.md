@@ -1,10 +1,20 @@
 # Aquarium Adventures — GitHub Implementation Status
 
-**Checkpoint:** 20 December 2026 audit snapshot (historical implementation notes below retain their original dates)  
+**Checkpoint:** 27 December 2026 — Brackish profile review batch 03 committed; deployment verification pending  
 **Branch:** `main`  
 **Scope:** GitHub `main` only. Base44 is historical and is not an active development, synchronisation, or verification target.
 
 
+
+## 27 December 2026 — Brackish fish profile review batch 03
+
+- [x] Added/connected six existing fish profile reviews: Silver moony, Spotbanded scat, Royal twig catfish, Banded archerfish, Smallscale archerfish and Spotted archerfish.
+- [x] Added ten distinct Feeding fields to each profile; sources remain in one bottom References section. Unverified life-history, health, legal and captive breeding details remain unresolved.
+- [x] Corrected Royal twig catfish to Freshwater only in the canonical catalogue record after reviewing conflicting broad FishBase environment tagging against accepted taxonomic habitat and country-level salinity records.
+- [x] Updated the clearance register, research queue, water-type verification record and regression tests. No new fish rows or duplicate IDs were created.
+- [x] GitHub source inventory remains 762 unique fish rows; water-type assignments now 704 freshwater, 25 brackish, 12 marine and 54 pending (assignments overlap).
+- [ ] Build, regression tests, GitHub Pages publication, live inventory/deployed-commit checks and Chromium verification for the latest commit remain pending.
+- Status: Implemented not yet verified. Profile module: `src/data/brackish-fish-research-batch-03.ts`.
 
 ## 26 December 2026 — Fish catalogue care-display consistency
 - [x] Extended the structured care-requirements display to fish records across the catalogue, not only Corydoras/Aspidoras and Plecos/suckermouth catfish.
