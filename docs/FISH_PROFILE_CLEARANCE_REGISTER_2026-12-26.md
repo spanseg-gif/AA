@@ -379,7 +379,7 @@ Sources: [ScotCat — L142/LDA033](https://www.scotcat.com/loricariidae/baryanci
 - **Banded Pancake Pleco** — *Pseudolithoxus kelsorum* · Plecos & suckermouth catfish · Freshwater · `pleco-l189`
 - **Baryancistrus Hadrostomus** — *Baryancistrus hadrostomus* · Plecos & suckermouth catfish · Freshwater · `pleco-l219`
 - **Baryancistrus Niveatus Pleco** — *Baryancistrus niveatus* · Plecos & suckermouth catfish · Freshwater · `pleco-l026`
-- **Xingu Baryancistrus (L019)** — *Baryancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l019`
+- **Xingu Baryancistrus** — *Baryancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l019`
 - **Baryancistrus Pleco (L057)** — *Baryancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l057`
 - **Baryancistrus Pleco (L084)** — *Baryancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l084`
 - **Belém Cactus Pleco** — *Pseudacanthicus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda85`
@@ -418,7 +418,7 @@ Sources: [ScotCat — L142/LDA033](https://www.scotcat.com/loricariidae/baryanci
 - **Butterfly Pleco (L052)** — *Dekeyseria sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l052`
 - **Butterfly Pleco (L168)** — *Dekeyseria brachyura* · Plecos & suckermouth catfish · Freshwater · `pleco-l168`
 - **Caenosa Peckoltia** — *Peckoltia caenosa* · Plecos & suckermouth catfish · Freshwater · `pleco-lda20`
-- **Candy Stripe Pleco** — *Peckoltia vittata* · Plecos & suckermouth catfish · Freshwater · `pleco-l015`
+- **Candy Stripe Peckoltia** — *Peckoltia vittata* · Plecos & suckermouth catfish · Freshwater · `pleco-l015`
 - **Catalán Grande Hemiancistrus** — *Hemiancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l523`
 - **Cauca Rubbernose Pleco** — *Chaetostoma sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l409`
 - **Caura Bristlenose** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l486`
@@ -466,7 +466,7 @@ Sources: [ScotCat — L142/LDA033](https://www.scotcat.com/loricariidae/baryanci
 - **Dwarf Spiny Pleco** — *Micracanthicus vandragti* · Plecos & suckermouth catfish · Freshwater · `pleco-l280`
 - **Ecuador Pleco** — *Aphanotorulus cf. unicolor* · Plecos & suckermouth catfish · Freshwater · `pleco-l109`
 - **Fatamorgana Pleco** — *Pterygoplichthys lituratus* · Plecos & suckermouth catfish · Freshwater · `pleco-l196`
-- **Flame Pleco** — *Pseudacanthicus pitanga* · Plecos & suckermouth catfish · Freshwater · `pleco-l024`
+- **Red-fin Cactus Pleco** — *Pseudacanthicus pitanga* · Plecos & suckermouth catfish · Freshwater · `pleco-l024`
 - **Flash pleco (L204)** — *Panaqolus albivermis* · Plecos & suckermouth catfish · Freshwater · `panaqolus-albivermis`
 - **Flathead Pleco (L151 / L216)** — *Dekeyseria scaphirhyncha* · Plecos & suckermouth catfish · Freshwater · `pleco-l151`
 - **Flyer Cat** — *Pseudolithoxus anthrax* · Plecos & suckermouth catfish · Freshwater · `pleco-l235`
@@ -751,7 +751,7 @@ Sources: [ScotCat — L142/LDA033](https://www.scotcat.com/loricariidae/baryanci
 - **São Francisco Megalancistrus** — *Megalancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda97`
 - **Blue-eyed Mountain Bristlenose (L511)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l511`
 - **Saucipata Bristlenose (L512)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l512`
-- **Scarlet Pleco** — *Pseudacanthicus pirarara* · Plecos & suckermouth catfish · Freshwater · `pleco-l025`
+- **Scarlet Cactus Pleco** — *Pseudacanthicus pirarara* · Plecos & suckermouth catfish · Freshwater · `pleco-l025`
 - **Schomburgk's Lasiancistrus** — *Lasiancistrus schomburgkii* · Plecos & suckermouth catfish · Freshwater · `pleco-l302`
 - **Short-lined Peckoltia** — *Peckoltia lineola* · Plecos & suckermouth catfish · Freshwater · `pleco-l202`
 - **Shortspined Wing Pleco** — *Guyanancistrus brevispinis* · Plecos & suckermouth catfish · Freshwater · `pleco-l041`
@@ -760,7 +760,7 @@ Sources: [ScotCat — L142/LDA033](https://www.scotcat.com/loricariidae/baryanci
 - **Slate Bristlenose** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l372`
 - **Smoky Peckoltia** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l009`
 - **Snowball Pleco** — *Hypancistrus cf. inspector* · Plecos & suckermouth catfish · Freshwater · `pleco-l102`
-- **Spectracanthicus Pleco (L020)** — *Spectracanthicus zuanoni* · Plecos & suckermouth catfish · Freshwater · `pleco-l020`
+- **Polka-dot Pleco** — *Spectracanthicus zuanoni* · Plecos & suckermouth catfish · Freshwater · `pleco-l020`
 - **Spectracanthicus Pleco (L175)** — *Spectracanthicus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l175`
 - **Spilomma Pleco** — *Ancistomus spilomma* · Plecos & suckermouth catfish · Freshwater · `pleco-l036`
 - **Spotted Baleen Pleco** — *Paralithoxus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l217`
@@ -803,7 +803,7 @@ Sources: [ScotCat — L142/LDA033](https://www.scotcat.com/loricariidae/baryanci
 - **Thin-striped Zebra Pleco** — *Hypancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l173b`
 - **Thousand-spots Pleco** — *Scobinancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l253`
 - **Three Beacon Pleco** — *Leporacanthicus triactis* · Plecos & suckermouth catfish · Freshwater · `pleco-l091`
-- **Thresher Pleco** — *Aphanotorulus emarginatus* · Plecos & suckermouth catfish · Freshwater · `pleco-l011`
+- **Red-fin Thresher Pleco** — *Aphanotorulus emarginatus* · Plecos & suckermouth catfish · Freshwater · `pleco-l011`
 - **Tiger Pleco (L002 / L074)** — *Panaqolus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l002`
 - **Tiger Pseudolithoxus** — *Pseudolithoxus tigris* · Plecos & suckermouth catfish · Freshwater · `pleco-l257`
 - **Tigre Panaqolus** — *Panaqolus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l460`
@@ -937,3 +937,14 @@ Sources: [ScotCat — L142/LDA033](https://www.scotcat.com/loricariidae/baryanci
 - **Additional aliases:** L120/L182, L141/L215, L151/L216 and L104/L162/LDA22 now search to their canonical listings.
 - **Inventory:** 757 → 752 canonical listings; six duplicate rows consolidated and the distinct L233 species added.
 - **Verification:** <b>Completed & verified.</b> Regression and catalogue-population tests passed; type-check/build passed; GitHub Pages publication passed; live 752-row inventory, aliases and deployed commit passed; Chromium rendering passed. Workflow run 52109908132 (commit `fd5e3845d95c2cf48b5f755f68553a574aff84bc`).
+
+
+### Pleco research batch — common-name and identity audit L009–L025 — 27 December 2026
+
+- Ten existing entries enriched with researched profiles: Smoky Peckoltia (L009), Red-fin Thresher Pleco (L011/L035/L108/L116), Goldie Pleco (L014), Candy Stripe Peckoltia (L015), Blue-spotted Pleco (L016/L030/L315), Wolverine Pleco (L017), Xingu Baryancistrus (L019), Polka-dot Pleco (L020/L354), Red-fin Cactus Pleco (L024/LDA118) and Scarlet Cactus Pleco (L025).
+- L009 remains undescribed; L015 retains the qualified Peckoltia cf. vittata identification; L017's historical code reassignment is documented and is not merged with L067 or LDA15; L019 remains separate from other Baryancistrus sp. entries.
+- Confirmed aliases: L011/L035/L108/L116; L016/L030/L315; L020/L354; L024/LDA118. L131 was not added to L011 and LDA15 was not added to L017.
+- L024 (Pseudacanthicus pitanga) and L025 (Pseudacanthicus pirarara) remain separate species. L016 Blue-spotted Pleco remains distinct from L031 Peppermint Pleco.
+- All ten profiles use common names for public catalogue titles, retain scientific names inside profiles and contain ten distinct feeding fields. Unknown lifespan, chemistry limits, exact portions, juvenile/fry schedules, breeding details and South African legal status remain explicitly unresolved where evidence is insufficient.
+- Inventory remains 752 unique canonical listings; no fish rows or images were added or removed.
+- Status: implemented on working branch; regression/build/deploy/live verification pending.
