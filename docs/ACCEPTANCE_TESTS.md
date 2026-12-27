@@ -260,3 +260,16 @@ Source inspection confirms the current Fresh Water fish-directory branch renders
 | COMP-007 | My Aquarium saved water type | Proposed-addition check preselects the tank's saved water type and lets the user confirm or change the water type used for that assessment without silently editing saved tank details. | Implementation in progress; build/live verification pending |
 | COMP-008 | My Aquarium missing water type | Do not assume freshwater; require an explicit Freshwater, Marine or Brackish selection before assessment. | Implementation in progress; build/live verification pending |
 | COMP-009 | Organism water-type screening | Each selected organism is checked against canonical catalogue waterTypes when present; mismatch is flagged and missing mapping remains unknown. | Implementation in progress; mapping coverage and evidence QA pending |
+
+
+## Beginner tank — freshwater, brackish and marine guidance — 27 December 2026
+
+- [ ] Beginner Tank clearly distinguishes freshwater, brackish and marine environments; it does not imply that brackish means a fixed half-fresh/half-salt recipe.
+- [ ] Brackish setup is species-led: target salinity is researched for the selected species, population and life stage; no universal SG target or salt-per-litre dose is presented.
+- [ ] Guide explains use of a proper marine/reef salt mix, separate mixing, full dissolution, temperature matching and salinity measurement with a calibrated refractometer or suitable hydrometer.
+- [ ] Guide explicitly rejects table salt, freshwater aquarium salt, livebearer salt and pond salt as substitutes for marine mix.
+- [ ] Guide explains fishless cycling and confirms that ammonia and nitrite must be processed before stocking.
+- [ ] Evaporation top-ups use fresh conditioned water only; water-change water is mixed to match target salinity and temperature.
+- [ ] Guide warns that species may change salinity requirements with age and that plants/invertebrates/tankmates need individual suitability checks.
+- [ ] Local Wazeer's listing exceptions are explained: Arrowhead Puffer and Dwarf Pea Puffer are identified on the source page as freshwater, despite appearing in its brackish category.
+- [ ] Mobile and desktop layouts keep the three water-type explanations readable and brackish setup steps accessible under My Aquarium → Beginner Tank.
