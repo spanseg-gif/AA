@@ -1207,7 +1207,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l019',
-  commonName: 'Baryancistrus Pleco (L019)',
+  commonName: 'Xingu Baryancistrus (L019)',
   scientificName: 'Baryancistrus sp.',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
@@ -1387,7 +1387,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l043',
-  commonName: 'Ancistrus Pleco (L043)',
+  commonName: 'Mana Bristlenose (L043)',
   scientificName: 'Ancistrus sp.',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
@@ -1407,7 +1407,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l045',
-  commonName: 'Ancistrus Pleco (L045)',
+  commonName: 'Cacao Bristlenose (L045)',
   scientificName: 'Ancistrus sp.',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
@@ -1427,7 +1427,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l048',
-  commonName: 'Golden Cloud Pleco (L048)',
+  commonName: 'Xingu Golden Cloud Pleco (L048)',
   scientificName: 'Scobinancistrus cf. pariolispos',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
@@ -2003,7 +2003,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
   waterTypes: ['Freshwater'],
-  aliases: ["L113","L234"],
+  aliases: ["L113"],
   batch: 23,
   status: 'Research candidate — not verified for stocking advice'},
 {
@@ -2108,12 +2108,12 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l127',
-  commonName: 'Ancistrini Pleco (L127)',
-  scientificName: 'Ancistrini sp.',
+  commonName: 'Lujan\'s Peckoltia (L127 / L207)',
+  scientificName: 'Peckoltia lujani',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
   waterTypes: ['Freshwater'],
-  aliases: ["L127","L207"],
+  aliases: ["L127", "L207", "Lujan's Peckoltia", "Peckoltia lujani"],
   batch: 24,
   status: 'Research candidate — not verified for stocking advice'},
 {
@@ -2168,7 +2168,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l133',
-  commonName: 'Golden Cloud Pleco',
+  commonName: 'Golden Cloud Pleco (L133)',
   scientificName: 'Scobinancistrus pariolispos',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
@@ -2178,12 +2178,12 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l136',
-  commonName: 'Angelicus Pleco (L136 group)',
+  commonName: 'Demini Angelicus Pleco (L136 group)',
   scientificName: 'Hypancistrus sp.',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
   waterTypes: ['Freshwater'],
-  aliases: ["L136","L136a","L136b","LDA05","LDA06"],
+  aliases: ["L136", "L136a", "L136b", "L136c", "LDA05", "LDA06"],
   batch: 24,
   status: 'Research candidate — not verified for stocking advice'},
 {
@@ -2968,8 +2968,8 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l227',
-  commonName: 'Ucayali Hypostomus (Pucallpa)',
-  scientificName: 'Hypostomus sp.',
+  commonName: 'Pucallpa Cochliodon (L227)',
+  scientificName: 'Cochliodon sp.',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
   waterTypes: ['Freshwater'],
@@ -2988,8 +2988,8 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l229',
-  commonName: 'Ucayali Hypostomus (Requena)',
-  scientificName: 'Hypostomus sp.',
+  commonName: 'Requena Cochliodon (L229)',
+  scientificName: 'Cochliodon sp.',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
   waterTypes: ['Freshwater'],
@@ -3008,7 +3008,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l231',
-  commonName: 'Ucayali Hypostomus (L231)',
+  commonName: 'Peruvian Hypostomus (L231)',
   scientificName: 'Hypostomus sp.',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
@@ -3030,11 +3030,11 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
 {
   id: 'pleco-l234',
   commonName: 'Dragon Hi-fin Pleco',
-  scientificName: 'Megalancistrus parananus',
+  scientificName: 'Megalancistrus sp.',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
   waterTypes: ['Freshwater'],
-  aliases: ["L234","L113"],
+  aliases: ["L234"],
   batch: 29,
   status: 'Research candidate — not verified for stocking advice'},
 {
@@ -3079,22 +3079,12 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l240',
-  commonName: 'Orinoco Vampire Pleco',
+  commonName: 'Orinoco Vampire Pleco (L240 / L241)',
   scientificName: 'Leporacanthicus cf. galaxias',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
   waterTypes: ['Freshwater'],
-  aliases: ["L240"],
-  batch: 29,
-  status: 'Research candidate — not verified for stocking advice'},
-{
-  id: 'pleco-l241',
-  commonName: 'Orinoco Vampire Pleco (L241)',
-  scientificName: 'Leporacanthicus cf. galaxias',
-  category: 'Fish',
-  subcategory: 'Plecos & suckermouth catfish',
-  waterTypes: ['Freshwater'],
-  aliases: ["L241"],
+  aliases: ["L240", "L241", "Orinoco Vampire Pleco", "Leporacanthicus sp. L240", "Leporacanthicus sp. L241"],
   batch: 29,
   status: 'Research candidate — not verified for stocking advice'},
 {
@@ -3310,12 +3300,12 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l265',
-  commonName: 'Tapajós Peckoltia',
+  commonName: 'Orange-fringed Tapajós Peckoltia (L265 / LDA84)',
   scientificName: 'Peckoltia sp.',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
   waterTypes: ['Freshwater'],
-  aliases: ["L265","LDA84"],
+  aliases: ["L265", "LDA84"],
   batch: 31,
   status: 'Research candidate — not verified for stocking advice'},
 {
@@ -3692,7 +3682,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l309',
-  commonName: 'Tapajós Ancistrus',
+  commonName: 'Tapajós Ancistrus (L309)',
   scientificName: 'Ancistrus sp.',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
@@ -3782,7 +3772,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l319',
-  commonName: 'Jari Baryancistrus',
+  commonName: 'Jari Baryancistrus (L319)',
   scientificName: 'Baryancistrus sp.',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
@@ -4342,7 +4332,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l379',
-  commonName: 'Gurupi Hypostomus',
+  commonName: 'Gurupi Hypostomus (L379)',
   scientificName: 'Hypostomus sp.',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
@@ -4362,8 +4352,8 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l381',
-  commonName: 'Gurupi Hypostomus (L381)',
-  scientificName: 'Hypostomus sp.',
+  commonName: 'Gurupi Cochliodon (L381)',
+  scientificName: 'Cochliodon sp.',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
   waterTypes: ['Freshwater'],
@@ -4582,7 +4572,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l405',
-  commonName: 'Madeira Peckoltia',
+  commonName: 'Madeira Peckoltia (L405)',
   scientificName: 'Peckoltia sp.',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
@@ -4762,7 +4752,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l423',
-  commonName: 'Portel Bristlenose',
+  commonName: 'Portel Bristlenose (L423)',
   scientificName: 'Ancistrus sp.',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
@@ -4822,7 +4812,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l429',
-  commonName: 'Jatapu Hypancistrus',
+  commonName: 'Jatapu Hypancistrus (L429)',
   scientificName: 'Hypancistrus sp.',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
@@ -5142,7 +5132,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l461',
-  commonName: 'Bolivian Ancistrini Pleco',
+  commonName: 'El Fuerte Ancistrini (L461)',
   scientificName: 'Ancistrini sp.',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
@@ -5152,7 +5142,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l462',
-  commonName: 'Bolivian Ancistrini Pleco (L462)',
+  commonName: 'Las Cascadas Ancistrini (L462)',
   scientificName: 'Ancistrini sp.',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
@@ -5632,7 +5622,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l511',
-  commonName: 'Saucipata Bristlenose',
+  commonName: 'Blue-eyed Mountain Bristlenose (L511)',
   scientificName: 'Ancistrus sp.',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
@@ -5812,7 +5802,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l530',
-  commonName: 'Manaus Bristlenose',
+  commonName: 'Snowflake Bristlenose (L530)',
   scientificName: 'Ancistrus sp.',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
@@ -5822,7 +5812,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l531',
-  commonName: 'Portel Bristlenose (L531)',
+  commonName: 'Starry Night Dwarf Bristlenose (L531)',
   scientificName: 'Ancistrus sp.',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
@@ -5872,7 +5862,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-lda11',
-  commonName: 'Recife Hypostomus',
+  commonName: 'Recife Hypostomus (LDA11)',
   scientificName: 'Hypostomus sp.',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
@@ -6312,7 +6302,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-lda93',
-  commonName: 'Manaus Bristlenose (LDA93)',
+  commonName: 'Purus Bristlenose (LDA93)',
   scientificName: 'Ancistrus sp.',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
