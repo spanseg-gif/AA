@@ -29,7 +29,7 @@ const entries = [...register.matchAll(entryPattern)].map(match => ({
 test('fish register contains 782 unique canonical listings', () => {
   assert.equal(entries.length, 782);
   assert.equal(new Set(entries.map(entry => entry.id)).size, 782);
-  assert.equal(new Set(entries.map(entry => entry.name)).size, 780);
+  assert.equal(new Set(entries.map(entry => entry.name)).size, 782);
   assert.ok(catalogue.includes('fishRegisterEntries.length !== 782') && catalogue.includes('expected 782 unique canonical fish listings'), 'Runtime inventory validation must use the same canonical count as the register');
 });
 
@@ -52,7 +52,7 @@ test('760-row historical inventory reconciles to 762 after nine duplicate alloca
 
 test('water-type assignments and pending identities remain explicit', () => {
   assert.equal(entries.filter(entry => entry.water === 'Water type to confirm').length, 54);
-  assert.equal(entries.filter(entry => entry.water.split(', ').includes('Freshwater')).length, 719);
+  assert.equal(entries.filter(entry => entry.water.split(', ').includes('Freshwater')).length, 721);
   assert.equal(entries.filter(entry => entry.water.split(', ').includes('Brackish')).length, 43);
   assert.equal(entries.filter(entry => entry.water.split(', ').includes('Marine')).length, 25);
   assert.match(catalogue, /waterTypeAssignmentPending: entry\.waterTypes\.length === 0/);
