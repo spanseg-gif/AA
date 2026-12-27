@@ -12,7 +12,7 @@
 - [x] Added ten distinct Feeding fields to each profile; sources remain in one bottom References section. Unverified life-history, health, legal and captive breeding details remain unresolved.
 - [x] Corrected Royal twig catfish to Freshwater only in the canonical catalogue record after reviewing conflicting broad FishBase environment tagging against accepted taxonomic habitat and country-level salinity records.
 - [x] Updated the clearance register, research queue, water-type verification record and regression tests. No new fish rows or duplicate IDs were created.
-- [x] GitHub source inventory remains 762 unique fish rows; water-type assignments now 704 freshwater, 25 brackish, 12 marine and 54 pending (assignments overlap).
+- [x] GitHub source inventory is now 765 unique fish rows; water-type assignments are 707 freshwater, 28 brackish, 14 marine and 54 pending (assignments overlap).
 - [ ] Build, regression tests, GitHub Pages publication, live inventory/deployed-commit checks and Chromium verification for the latest commit remain pending.
 - Status: Implemented not yet verified. Profile module: `src/data/brackish-fish-research-batch-03.ts`.
 
@@ -766,3 +766,15 @@ Added a dedicated **Outstanding Work** navigation entry and Project Progress pag
 - **Status:** Implemented not yet verified. GitHub Actions workflow #1615 was pending at the time of this checkpoint; the follow-up commit triggers a further deployment workflow. Do not mark batch 02 complete until the latest workflow passes build, regression/catalogue tests, Pages publication, live bundle/inventory/deployed-commit checks and Chromium.
 
 - **Water-type refinement:** Bumblebee goby is now Freshwater + Brackish; Violet goby is Freshwater + Brackish + Marine based on documented natural occurrence. This changes no canonical row count: 762 unique fish listings remain, with 704 freshwater-assigned, 26 brackish-assigned, 12 marine-assigned and 54 water-type-pending. The regression test expectation was updated accordingly.
+
+
+## Brackish Batch 05 — 27 December 2026
+
+- [x] Added three unique canonical fish listings: Banded Banjo Catfish, Neon Blue-eye and Inconspicuous Blue-eye.
+- [x] Connected all three research-incomplete profiles and their ten Feeding fields; source references remain at the bottom of each profile.
+- [x] Applied natural habitat cross-listing: Banded Banjo Catfish (Freshwater + Brackish); both blue-eyes (Freshwater + Brackish + Marine).
+- [x] Inconspicuous Blue-eye explicitly marked unsuitable for routine community stocking because captive husbandry evidence is inadequate.
+- [x] Updated the canonical register, runtime inventory guard, deployment bundle check and regression test from 762 to 765 rows.
+- [x] Reserved photo slots increased by three; no new image assignments were made because exact-identity reuse rights were not verified.
+- [ ] Build, regression tests, Pages deployment, live inventory/deployed-commit checks and Chromium verification remain pending.
+- Status: **Implemented not yet verified**. Source module: `src/data/brackish-fish-research-batch-05.ts`.
