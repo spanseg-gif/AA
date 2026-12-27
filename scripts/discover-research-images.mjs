@@ -2,7 +2,6 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const sourcePath = 'src/data/catalogue-research.ts';
-const base44SourcePath = 'src/data/base44-source-export.json';
 const outputPath = 'src/data/research-image-candidates.json';
 const reportDir = 'research/catalogue/image-search';
 const source = fs.readFileSync(sourcePath, 'utf8');
@@ -177,40 +176,7 @@ async function findCommonsCandidate(record) {
 }
 
 const candidates = extractObjects(source).map(parseCandidate).filter(record => record.id && record.scientificName && record.category);
-const base44Source = JSON.parse(fs.readFileSync(base44SourcePath, 'utf8'));
-const importedRows = base44Source.CatalogueEntry || [];
-const importedCrustaceans = importedRows
-  .filter(row => {
-    const identity = [row.display_name, row.scientific_name, row.subgroup, row.category].join(' ').toLowerCase();
-    const isCrustacean = ['shrimp', 'crayfish', 'crab'].includes(String(row.category || '').toLowerCase()) ||
-      (['freshwater_invertebrate', 'other_invertebrate'].includes(String(row.category || '').toLowerCase()) &&
-        /shrimp|prawn|crayfish|crab|crustacean/.test(identity));
-    return isCrustacean && row.catalogue_status !== 'excluded' && !row.image_url;
-  })
-  .map(row => ({
-    id: 'base44-' + row.id,
-    commonName: String(row.display_name || 'Unresolved crustacean'),
-    scientificName: String(row.scientific_name || ''),
-    category: 'Crustaceans',
-    imageUrl: '',
-    imageStatus: ''
-  }));
-const fishSourceCategories = new Set(['freshwater_fish', 'brackish_fish', 'brackish_marine_fish', 'marine_fish']);
-const importedFish = importedRows
-  .filter(row =>
-    fishSourceCategories.has(String(row.category || '').toLowerCase()) &&
-    row.catalogue_status !== 'excluded' &&
-    !row.image_url
-  )
-  .map(row => ({
-    id: 'base44-' + row.id,
-    commonName: String(row.display_name || 'Unresolved fish'),
-    scientificName: String(row.scientific_name || ''),
-    category: 'Fish',
-    imageUrl: '',
-    imageStatus: ''
-  }));
-const discoveryPool = [...candidates, ...importedCrustaceans, ...importedFish];
+const discoveryPool = candidates;
 const eligible = discoveryPool.filter(record =>
   ['Fish', 'Snails and molluscs', 'Crustaceans'].includes(record.category) &&
   !record.imageUrl &&
@@ -221,8 +187,6 @@ const eligible = discoveryPool.filter(record =>
 
 const summary = {
   researchRecordsScanned: candidates.length,
-  importedFishScanned: importedFish.length,
-  importedCrustaceansScanned: importedCrustaceans.length,
   eligible: eligible.length,
   attached: 0,
   noLicensedObservation: 0,
