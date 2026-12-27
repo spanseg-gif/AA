@@ -322,6 +322,17 @@ const registeredFishAliasOverrides: Record<string, string[]> = {
   'pleco-l357': ['Marajó Bristlenose', 'Ancistrus sp. L357', 'L357'],
   'pleco-l373': ['Anapu Oligancistrus', 'Oligancistrus sp. L373', 'Spectracanthicus sp. L373', 'L373'],
   'pleco-l374': ['Anapu Tiger Pleco', 'Panaqolus sp. L374', 'L374'],
+
+  'pleco-l375': ['Anapu Cactus Pleco', 'Pseudacanthicus sp. L375', 'L375'],
+  'pleco-l376': ['Mazaruni Stream Pleco', 'Hypostominae sp. L376', 'L376'],
+  'pleco-l377': ['Prince Tiger Pleco', 'Peckoltia sp. L377', 'L377', 'LDA18'],
+  'pleco-l378': ['Gurupi Ancistrus', 'Gurupi Bristlenose', 'Piriá Bristlenose', 'Ancistrus sp. L378', 'L378', 'LDA44', 'LDA044'],
+  'pleco-l379': ['Gurupi Hypostomus', 'Hypostomus sp. L379', 'L379'],
+  'pleco-l380': ['Gurupi Cactus Pleco', 'Pseudacanthicus sp. L380', 'L380'],
+  'pleco-l381': ['Gurupi Cochliodon', 'Gurupi Hypostomus', 'Cochliodon sp. L381', 'Hypostomus sp. L381', 'L381'],
+  'pleco-l382': ['Gurupi Peckoltia', 'Peckoltia sp. L382', 'L382'],
+  'pleco-l383': ['Trombetas Stream Pleco', 'Pseudancistrus sp. L383', 'Pseudacanthicus sp. L383', 'L383'],
+  'pleco-l384': ['Trombetas Baryancistrus', 'Baryancistrus quilombola', 'Baryancistrus sp. L384', 'L384'],
 };
 
 const registeredFishRecords: CanonicalCatalogueRecord[] = fishRegisterEntries.map(entry => {
