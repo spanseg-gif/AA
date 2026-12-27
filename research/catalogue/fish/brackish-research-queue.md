@@ -17,7 +17,7 @@ Ten existing canonical listings were enriched without creating catalogue rows or
 - Knight goby — `stigmatogobius-sadanundio`
 - Violet goby (dragon goby) — `gobioides-broussonnetii`
 - Empire gudgeon — `hypseleotris-compressa`
-- African moony — `monodactylus-sebae`
+- African Angelfish (also called African moony) — `monodactylus-sebae`
 - Spotted scat — `scatophagus-argus`
 - Figure-eight puffer — `dichotomyctere-ocellatus`
 - Green spotted puffer — `dichotomyctere-nigroviridis`
