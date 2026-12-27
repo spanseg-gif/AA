@@ -28,7 +28,7 @@ test('fish register contains 759 unique canonical listings', () => {
 
 test('water-type assignments and pending identities remain explicit', () => {
   assert.equal(entries.filter(entry => entry.water === 'Water type to confirm').length, 54);
-  assert.equal(entries.filter(entry => entry.water.split(', ').includes('Freshwater')).length, 702);
+  assert.equal(entries.filter(entry => entry.water.split(', ').includes('Freshwater')).length, 701);
   assert.equal(entries.filter(entry => entry.water.split(', ').includes('Brackish')).length, 16);
   assert.equal(entries.filter(entry => entry.water.split(', ').includes('Marine')).length, 7);
   assert.match(catalogue, /waterTypeAssignmentPending: entry\.waterTypes\.length === 0/);
