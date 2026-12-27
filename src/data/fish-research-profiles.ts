@@ -2613,7 +2613,7 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
     unresolved: ["Whether L064 is conspecific with formally described *Pseudacanthicus major* L186.","Conflicting adult-size reports (>60 cm versus >100 cm total length).","Species-specific GH, KH, TDS and flow tolerances.","Captive lifespan and growth curve.","Verified group compatibility and L064-specific breeding.","Current South African legal/import status."],
     sources: [{"label":"L-Welse — *Pseudacanthicus cf. major* L064 profile","url":"https://www.l-welse.com/reviewpost/showproduct.php/product/76/cat/2"},{"label":"Welsfans — *Pseudacanthicus cf. major* L064 profile","url":"https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=150"},{"label":"Aquarist Atlas — *Pseudacanthicus major* L186 profile (comparison only)","url":"https://www.aquaristatlas.com/plecos/pseudacanthicus-major/"},{"label":"Aquarist Atlas — Terms & reuse","url":"https://www.aquaristatlas.com/terms/"}],
     feedingNotes: ["Adult feeding frequency: No L064-specific schedule published; provide regular access to varied carnivorous foods scaled to size.","Juvenile feeding frequency: No L064 juvenile schedule confirmed; offer appropriately sized sinking foods and ensure access.","Fry feeding frequency: No verified L064 fry diet or feeding frequency available.","Suitable food types: Suitable animal-protein foods and quality carnivore pellets; include varied frozen invertebrate foods.","Feeding behaviour and method: Large bottom-feeding carnivore; place sinking foods in accessible areas near shelters and verify intake.","Portion sizes: No measured ration available; scale portions cautiously to body size, appetite, filtration and waste.","Feeding access in community aquariums: In specialist systems, use several feeding stations to prevent exclusion.","Leftover food and removal: Remove uneaten meaty foods promptly and maintain rigorous waste removal.","Signs of underfeeding: Loss of body condition, hollow abdomen, reduced feeding response or poor growth.","Signs of overfeeding: Uneaten food, bloating, excess waste or deteriorating water quality."]
-
+  }),
   'pleco-l065': createPlecoResearchDraft({
     id: "pleco-l065",
     identification: "Blizzard Cactus Pleco — L065, an undescribed *Pseudacanthicus*-like loricariid from the Rio Manacapuru, a tributary of the Rio Negro, Amazonas, Brazil. It remains a code-identified form; do not assign a formal species name. L065 has been compared with L097, L282 and L380, and some authors have suggested they may represent one variable species or related populations, but that relationship is unresolved. Keep all four L-codes separate unless stronger taxonomic evidence supports consolidation.",
@@ -2680,8 +2680,6 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
       "Signs of underfeeding: Progressive thinning, hollow abdomen, reduced grazing or poor growth.",
       "Signs of overfeeding: Persistent vegetable or pellet residues, bloating, excess waste or declining water quality."
     ]
-  }),
-
   }),
 };
 
