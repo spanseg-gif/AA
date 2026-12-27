@@ -274,3 +274,10 @@ The existing Tiger Pleco record now has a 12-section research draft. L002 and L0
   - https://www.l-welse.com/reviewpost/showproduct.php/product/22/cat/35
   - https://catfishcodex.com/page-one/ancistomus/ancistomus-feldbergae/
   - https://www.suedamerikafans.de/en/wels-datenbank/welsgattung/?gattung_name=Ancistomus
+
+
+### Angelicus Pleco locality forms — L004/L005/L028/L073
+
+- Specialist references group L004, L005, L028 and L073 under one undescribed *Hypancistrus* species. L004 and L005 are juvenile/adult forms from the Rio Tocantins; L028 is associated with the Rio Guamá; L073 with the Rio do Pará near Portel. The different L-numbers reflect locality and life-stage distinctions, not four separate catalogue species.
+- Keep one common-name profile, **Angelicus Pleco**, with all four L-number aliases. Preserve locality information for individual specimens where known.
+- Sources: Seriously Fish species account https://www.seriouslyfish.com/species/hypancistrus-sp-l004 ; ScotCat https://www.scotcat.com/loricariidae/hypancistrus_sp_l004.htm ; Catfish Codex https://catfishcodex.com/page-one/hypancistrus/hypancistrus-sp-l4-l5-l28-l73/ .
