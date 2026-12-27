@@ -7103,6 +7103,61 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'
 },
 
+,
+{
+  id: 'bostrychus-sinensis',
+  commonName: 'Four-eyed Sleeper',
+  scientificName: 'Bostrychus sinensis',
+  category: 'Fish',
+  subcategory: 'Other brackish fish',
+  waterTypes: ['Freshwater', 'Brackish', 'Marine'],
+  aliases: ['Four Eyed Sleeper', 'Chinese Sleeper'],
+  summary: 'A demersal Indo-Pacific sleeper found in inshore and estuarine waters, sometimes entering freshwater; reaches about 22 cm standard length.',
+  caution: 'Research-incomplete predatory sleeper. Captive water targets, tank footprint, social behaviour and long-term care are not adequately established; not recommended for routine community stocking.',
+  references: ['https://www.fishbase.org/summary/14480','https://www.fishbase.se/Fieldguide/FieldGuideSummary.php?c_code=156&genusname=Bostrychus&speciesname=sinensis','https://www.fws.gov/sites/default/files/documents/Ecological-Risk-Screening-Summary-Four-eyed-Sleeper.pdf'],
+  researchNotes: ['FishBase lists marine, brackish and freshwater environments and an amphidromous life history; it inhabits inshore waters and sometimes enters freshwater.','Maximum published size is approximately 22 cm SL.','Wild diet includes crustaceans and small fishes. Captive feeding method, frequency and prepared-food acceptance remain unresolved.','Species-specific captive temperature, pH, hardness, salinity, aquarium footprint, social behaviour and breeding protocol have not been verified.','Not recommended for routine community stocking because it is a substantial predator and lifelong captive-care evidence is sparse. South African legal status remains unverified.'],
+  reviewedOn: '2026-12-27',
+  batch: 58,
+  imageStatus: 'no_match_found',
+  imageNotes: 'No exact-identity image with a verified reusable licence has been assigned.',
+  status: 'Research candidate — not verified for stocking advice'
+},
+{
+  id: 'butis-butis',
+  commonName: 'Duckbill Sleeper',
+  scientificName: 'Butis butis',
+  category: 'Fish',
+  subcategory: 'Other brackish fish',
+  waterTypes: ['Freshwater', 'Brackish'],
+  aliases: ['Crazy Fish', 'Crocodile Fish', 'Upside-down Sleeper'],
+  summary: 'A nocturnal, territorial ambush predator of Indo-Pacific estuaries, lagoons and mangroves that also enters tidal freshwater rivers.',
+  caution: 'Specialist brackish predator best kept singly. Small fish and invertebrates are prey; only consider robust, non-territorial tankmates too large to swallow.',
+  references: ['https://www.seriouslyfish.com/species/butis-butis/'],
+  researchNotes: ['Naturally inhabits coastal brackish estuaries, lagoons and mangroves and can enter tidal freshwater rivers.','Maximum published size is approximately 12 cm SL. Specialist aquarium guidance gives a 75 × 30 cm base for one specimen.','Published aquarium guidance: 22–27°C, pH 7.0–8.5 and 10–20 dGH. Brackish water is preferred; no mandatory exact SG target is established.','Nocturnal ambush predator, territorial and generally best kept singly. Small fish and invertebrates are prey.','Aquarium foods include prawn, mussel, squid, chironomid larvae, Artemia and Mysis. Avoid mammal/bird meat and feeder fish.','Aquarium breeding is not thought to have occurred; captive lifespan and South African legal status remain unresolved.'],
+  reviewedOn: '2026-12-27',
+  batch: 58,
+  imageStatus: 'no_match_found',
+  imageNotes: 'No exact-identity image with a verified reusable licence has been assigned.',
+  status: 'Research candidate — not verified for stocking advice'
+},
+{
+  id: 'eleotris-fusca',
+  commonName: 'Dusky Sleeper',
+  scientificName: 'Eleotris fusca',
+  category: 'Fish',
+  subcategory: 'Other brackish fish',
+  waterTypes: ['Freshwater', 'Brackish', 'Marine'],
+  aliases: ['Batingulo', 'Mulug', 'Dusky Gudgeon'],
+  summary: 'A large Indo-West Pacific sleeper whose adults inhabit freshwater, lagoons and estuaries, while juveniles use more saline mangrove areas and larvae disperse through marine waters.',
+  caution: 'Research-incomplete carnivorous sleeper reaching about 26 cm total length. No reliable captive tank footprint or numeric water targets are established; not recommended for routine community stocking.',
+  references: ['https://www.fishbase.org/summary/Eleotris-fusca','https://www.fishbase.org/FieldGuide/FieldGuideSummary.php?c_code=540&genusname=Eleotris&speciesname=fusca'],
+  researchNotes: ['Adults inhabit lagoons, estuaries and freshwater lower streams, usually over mud; juveniles are mainly found among mangrove roots in more saline lagoon and estuary areas. Larvae have a marine dispersal phase.','Maximum published size is approximately 26 cm TL. Distribution extends through the Indo-West Pacific, with east African coastal records south to the Transkei.','Carnivorous; captive diet and feeding schedule are not established.','Wild spawning occurs on submerged plants with small leaves. Females tend and fan eggs until hatching and loosely guard fry for a few days; captive breeding protocol remains unknown.','Species-specific captive water parameters, adult footprint, social behaviour, lifespan and South African legal/collection status remain unresolved.'],
+  reviewedOn: '2026-12-27',
+  batch: 58,
+  imageStatus: 'no_match_found',
+  imageNotes: 'No exact-identity image with a verified reusable licence has been assigned.',
+  status: 'Research candidate — not verified for stocking advice'
+}
 ];
 
 // Supplier lookup Batch 14 (20 reviewed labels): 17 unflagged candidates added as batch 52; 3 flagged labels intentionally excluded.
