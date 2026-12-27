@@ -53,3 +53,9 @@ Existing Archerfish profiles are retained and must be reviewed for species-speci
 - Check South African import, possession, collection and invasive-species rules against current official sources. Unknown status remains explicitly unverified.
 - Use only exact-identity images with reuse permission/licence verified; do not allocate an image because a similar species photo exists.
 - Keep research-incomplete status visible internally. Do not enable compatibility or stocking advice merely because a draft profile exists.
+
+### Water-type cross-list refinement — 27 December 2026
+- Bumblebee goby is listed in Freshwater and Brackish because natural populations are recorded in both habitats.
+- Violet goby is listed in Freshwater, Brackish and Marine because natural freshwater, estuarine and marine/offshore records are documented. Aquarium husbandry guidance still favours brackish conditions; cross-listing natural occurrence is not a recommendation to keep it in freshwater.
+- The fish inventory remains 762 unique rows; current assignments are 704 freshwater, 26 brackish, 12 marine and 54 water-type-pending (overlapping assignments).
+- No new rows were added. The regression test now expects the corrected freshwater assignment count.
