@@ -229,6 +229,7 @@ const existingFishRecordById = new Map(
 );
 const registeredFishAliasOverrides: Record<string, string[]> = {
   'hypancistrus-zebra': ['Zebra Pleco', 'Imperial Pleco', 'L046', 'L098'],
+  'hypancistrus-seideli-l333': ['King Tiger Pleco', 'L066', 'L236', 'L287', 'L333', 'L399', 'L400'],
   'pleco-l102': ['Snowball Pleco', 'L102'],
   'pleco-l201': ['Colombian Snowball Pleco', 'Spotted Hypancistrus', 'L201'],
   'pleco-l471': ['Mini Snowball Pleco', 'Ventuari Contradens Hypancistrus', 'L471'],
