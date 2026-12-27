@@ -599,7 +599,7 @@ test('Brackish batch 06 adds two unique canonical entries with connected researc
     assert.equal(entries.filter(entry => entry.id === id).length, 1, 'Expected one canonical register row for ' + id);
     assert.ok(entries.some(entry => entry.id === id && entry.name === name && entry.water === water), 'Incorrect name or water assignment for ' + id);
     assert.ok(researchCatalogue.includes("id: '" + id + "'"), 'Missing research candidate record for ' + id);
-    assert.ok(brackishBatch06.includes("'" + id + "': profile('" + id + "'"), 'Missing profile draft for ' + id);
+    assert.ok(brackishBatch06.includes("'" + id + "':profile('" + id + "'"), 'Missing profile draft for ' + id);
   }
   assert.ok(data.includes("Object.entries(BRACKISH_FISH_RESEARCH_BATCH_06)"), 'Batch 06 profiles are not connected to the shared profile map');
   for (const label of ['Adult feeding frequency:','Juvenile feeding frequency:','Fry feeding frequency:','Suitable food types:','Feeding behaviour and method:','Portion sizes:','Feeding access in community aquariums:','Leftover food and removal:','Signs of underfeeding:','Signs of overfeeding:']) {
