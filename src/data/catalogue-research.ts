@@ -7321,6 +7321,26 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'
 },
 
+
+{
+  id: 'neovespicula-depressifrons',
+  commonName: 'Leaf Goblinfish',
+  scientificName: 'Neovespicula depressifrons',
+  category: 'Fish',
+  subcategory: 'Other brackish fish',
+  waterTypes: ['Brackish', 'Marine'],
+  aliases: ['Freshwater Waspfish', 'Butterfly Goby', 'Freshwater Lionfish'],
+  summary: 'A small coastal waspfish from Indo-West Pacific brackish and marine habitats; juveniles have also been recorded in freshwater.',
+  caution: 'Research-incomplete venomous-spined ambush predator. Long-term salinity, minimum footprint and captive husbandry remain unresolved; not suitable for routine community stocking.',
+  references: ['https://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatget.asp?spid=42557','https://www.fishbase.se/summary/Neovespicula-depressifrons','https://www.practicalfishkeeping.co.uk/features/leaf-goblinfish-neovespicula-depressifrons/','https://www.aquariumglaser.de/en/fisharchive/neovespicula-depressifrons-4/'],
+  researchNotes: ['Accepted identity is Neovespicula depressifrons (Richardson, 1848), family Tetrarogidae; it is a waspfish, not a true goby or lionfish.','Natural range includes Indonesia, New Guinea and the Philippines. Coastal brackish and marine habitats are documented; freshwater records are associated with juveniles and do not establish long-term freshwater suitability.','Maximum published size is about 10 cm TL. One aquarium account reports 1–2 ppt for its specimens, while another specialist source recommends brackish or marine water; no universal salinity target is established.','Demersal ambush predator that may eat small fish. Venom glands occur at the bases of some spines; handling and netting require care.','No exact-identity reusable image has been cleared. South African legal/import status remains unverified.'],
+  reviewedOn: '2026-12-27',
+  batch: 58,
+  imageStatus: 'no_match_found',
+  imageNotes: 'No exact-identity image with a verified AA reuse licence has been cleared.',
+  status: 'Research candidate — not verified for stocking advice'
+},
+
 ];
 
 // Supplier lookup Batch 14 (20 reviewed labels): 17 unflagged candidates added as batch 52; 3 flagged labels intentionally excluded.
