@@ -1289,6 +1289,15 @@ function App() {
                     <span className="eyebrow">MY TANK / START HERE</span>
                     <h2>Build a healthy aquarium step by step</h2>
                     <p className="chemistry-readable">This guide is for someone starting with no aquarium experience. Follow the order: plan first, prepare the water, cycle the filter, test, then add suitable inhabitants slowly. You do not need to buy fish or chemicals before understanding what your tank needs.</p>
+                    <section className="beginner-water-types" aria-labelledby="beginner-water-types-title">
+                      <h3 id="beginner-water-types-title">First, understand the three water types</h3>
+                      <div className="beginner-water-type-grid">
+                        <article><strong>Freshwater</strong><p>Contains very little dissolved salt. Most community tropical tanks, many planted tanks and freshwater fish belong here. Do not add marine salt unless a specific, researched purpose calls for it.</p></article>
+                        <article><strong>Brackish water</strong><p>Contains more dissolved salt than freshwater but less than full-strength seawater. It represents estuaries and coastal habitats. The correct salinity varies by species, population and life stage; there is no one setting that suits every brackish fish.</p></article>
+                        <article><strong>Marine water</strong><p>Uses seawater-level salinity. Marine fish and reef animals need a stable, appropriate marine environment. Reef tanks may also need close control of alkalinity, calcium and magnesium.</p></article>
+                      </div>
+                      <p className="beginner-water-note"><strong>Important:</strong> Choose the water type from the animals' researched long-term needs, not the shop's shelf label. Some fish tolerate more than one salinity, while others change requirements as they mature.</p>
+                    </section>
                     <div className="beginner-step-list">
                       <article><b>01</b><div><h3>Choose the right tank and location</h3><p>Decide whether you want freshwater, marine or brackish water. Choose a stable, level location away from direct sunlight and heat sources. Tank size and footprint affect which species can live comfortably.</p><strong>Why it matters:</strong><span>A larger, appropriately stocked volume is generally more stable and gives animals room; a small tank is not automatically easier.</span></div></article>
                       <article><b>02</b><div><h3>Plan the inhabitants before buying</h3><p>Research adult size, group needs, temperament, water conditions, swimming space and whether the species can live with plants, shrimp or snails.</p><strong>Why it matters:</strong><span>Fish sold as small juveniles may grow much larger, eat tankmates or need groups. Compatibility depends on the actual combination and tank, not just species names.</span></div></article>
@@ -1298,6 +1307,29 @@ function App() {
                       <article><b>06</b><div><h3>Add inhabitants gradually</h3><p>Only after the cycle is confirmed, acclimate a small, suitable first group. Avoid adding many animals at once. Monitor water quality after each addition and ensure group sizes and tankmates are appropriate.</p><strong>Why it matters:</strong><span>Every new animal adds waste and changes the biological load. Gradual stocking gives the filter time to adjust and makes problems easier to identify.</span></div></article>
                       <article><b>07</b><div><h3>Maintain the aquarium</h3><p>Keep the filter running, perform appropriate partial water changes, remove excess waste, feed carefully and monitor the animals. Clean filter media gently in removed aquarium water when needed; do not replace all biological media at once.</p><strong>Why it matters:</strong><span>Over-cleaning or replacing the filter media can remove beneficial bacteria and cause ammonia or nitrite spikes.</span></div></article>
                     </div>
+                    <section className="beginner-brackish-guide" aria-labelledby="beginner-brackish-title">
+                      <span className="eyebrow">BRACKISH BEGINNER GUIDE</span>
+                      <h3 id="beginner-brackish-title">How to set up a brackish aquarium</h3>
+                      <p>Plan the exact fish and their adult requirements before mixing salt. A low-salinity goby setup and a system for adult monos or scats are not interchangeable.</p>
+                      <ol>
+                        <li><strong>Research the target first.</strong> Record the species-specific salinity range (SG or ppt), temperature, pH, hardness, adult size, social needs and any change required as the fish matures. Do not use a generic “brackish” target such as 1.005 for every species.</li>
+                        <li><strong>Choose suitable equipment.</strong> Use a tank and filter sized for the adult animals, a heater if required, thermometer, good circulation and a secure lid for jumpers. Choose substrate, decor and plants that tolerate the intended salinity. Do not assume ordinary freshwater plants will survive.</li>
+                        <li><strong>Mix water outside the aquarium.</strong> Use conditioned tap water or appropriately prepared RO water, then add a proper marine/reef salt mix according to its instructions. Do not substitute table salt, freshwater aquarium salt, livebearer salt or pond salt.</li>
+                        <li><strong>Measure before adding it.</strong> Let the salt dissolve fully and bring the replacement water close to tank temperature. Check salinity with a correctly calibrated refractometer or suitable hydrometer. Match the species' target; never calculate a dose from a generic spoon-per-litre recipe.</li>
+                        <li><strong>Cycle the filter before stocking.</strong> Fishless cycling is still required. Test ammonia and nitrite and confirm the filter can process the ammonia source before adding animals. Clear water or a fixed number of days does not prove a cycle is complete.</li>
+                        <li><strong>Keep salinity steady.</strong> Salt does not evaporate with water. For evaporation top-ups, add fresh conditioned water only. For water changes, prepare a separate replacement batch at the same target salinity and a similar temperature, then verify it before use.</li>
+                        <li><strong>Acclimate carefully.</strong> Ask what salinity the fish are currently kept in. Plan a gradual, species-appropriate transition; do not rapidly raise salinity or pour concentrated salt into a tank containing animals.</li>
+                        <li><strong>Check every tankmate.</strong> Confirm that fish, plants, snails, shrimp and other invertebrates can all tolerate the chosen salinity. A species that tolerates brackish water is not automatically compatible with every brackish species.</li>
+                      </ol>
+                      <p className="beginner-water-note"><strong>Remember:</strong> Low, medium and high brackish are useful descriptions, not universal care targets. Follow verified species-specific evidence, especially for fish that move from brackish juvenile habitats to more marine adult conditions.</p>
+                      <div className="beginner-reading-links">
+                        <strong>Further reading</strong>
+                        <a href="https://www.tropicalaquarium.co.za/threads/brackish-water-an-introduction-and-guide.5546/" target="_blank" rel="noreferrer">Tropical Aquariums SA — Brackish water introduction (community guide, 2010)</a>
+                        <a href="https://www.wazeersaquariums.co.za/tropical/brackish-water-fish" target="_blank" rel="noreferrer">Wazeer's Aquariums — Brackish fish category (check individual species notes)</a>
+                        <a href="https://www.aquariumcoop.com/blogs/aquarium/brackish-aquarium" target="_blank" rel="noreferrer">Aquarium Co-Op — Brackish aquarium setup and maintenance</a>
+                        <a href="https://ornamentalfish.org/what-we-do/advice-information/care-sheets/brackish-fish/how-to-look-after-monos-scats-archerfish/" target="_blank" rel="noreferrer">OATA — Species-specific guidance for monos, scats and archerfish</a>
+                      </div>
+                    </section>
                     <div className="chemistry-caution"><AlertCircle size={18}/><span><strong>Beginner rule:</strong> Do not add medicine, salt, pH adjusters or algae treatment “just in case”. Identify the problem, test the water and check whether the product is safe for every fish, plant, shrimp and snail in the aquarium.</span></div>
                     <div className="tank-tools-grid">
                       <button className="tank-tool-card" onClick={() => navigate('Chemistry')}><FlaskConical size={21}/><strong>Learn water chemistry</strong><span>Understand cycling, tests and treatments.</span><b>Open Chemistry <ChevronRight size={15}/></b></button>
