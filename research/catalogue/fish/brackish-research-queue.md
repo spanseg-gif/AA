@@ -77,3 +77,26 @@ The previous priority review list (Silver moony, Spotbanded Scat, Royal Twig Cat
 - Violet goby is listed in Freshwater, Brackish and Marine because natural freshwater, estuarine and marine/offshore records are documented. Aquarium husbandry guidance still favours brackish conditions; cross-listing natural occurrence is not a recommendation to keep it in freshwater.
 - The fish inventory remains 762 unique rows; current assignments are 704 freshwater, 25 brackish, 12 marine and 54 water-type-pending (overlapping assignments).
 - No new rows were added. The regression test now expects the corrected freshwater assignment count.
+
+
+## Approved brackish research source set — 27 December 2026
+
+The following user-supplied sources are now part of the active research workflow. Use them to discover candidates and cross-check species-level husbandry; they are research references only, not catalogue entries, endorsements, stocking approvals or public shop links.
+
+1. Wazeer's Aquariums — Brackish Water Fish: https://www.wazeersaquariums.co.za/tropical/brackish-water-fish
+   - South African trade-discovery source. Current page groups monos/archers, puffers and scats and lists 8 Spotted Puffer, Archerfish, Arrowhead Puffer, Bumblebee Goby, Dwarf Pea Puffer, Figure 8 Puffer, Golden Archerfish, Green Scats, Hairy Puffer, Mono Angel/Finger Fish, Ruby/Red Scats, Silver Scats, Sole Fish and Yellow Tip Mono Angel.
+   - The page explicitly labels Arrowhead Puffer and Dwarf Pea Puffer as 100% freshwater; do not classify them as brackish from this page. The Hairy Puffer description appears internally inconsistent (it repeats a Dwarf Pea Puffer note); species identity and salinity must be independently verified before use.
+   - Product presence or local availability is not proof of natural habitat, adult salinity requirement, legal permission or long-term aquarium suitability. Ignore price/stock data in AA.
+2. LiveAquaria — Brackish Fish collection: https://www.liveaquaria.com/collections/brackish-fish
+   - Trade-discovery source only. Collection currently includes monos, scats, Figure-eight Puffer, Bumblebee Goby and other listings; it also includes several mollies and Licorice Gourami. Do not treat collection placement as proof that every listed species is a true brackish fish or needs brackish water. Check accepted identity, natural distribution and life-stage ecology independently.
+3. Aqueon — Brackish Fish Care Guide: https://www.aqueon.com/resources/care-guides/brackish
+   - General husbandry context for estuaries, salinity, alkalinity, filtration, substrate, cover and compatibility. Its broad SG/pH/alkalinity ranges are not species-specific targets and must not be copied into individual profiles without species evidence. Its own list mixes species with different adult sizes, behaviours and salinity needs.
+4. Aquarist Atlas — Oddballs & Brackish: https://www.aquaristatlas.com/oddballs/
+   - Species-level discovery and research source. The page distinguishes 30 brackish fish from other oddball groups and warns that some brackish species need more marine salt as they mature. Open each individual species account; do not treat the full 104-species oddball section as a brackish list. Atlas text/compiled content is copyrighted; use underlying facts with source attribution in the profile References section and do not copy its prose or photographs without permission/licence.
+
+### Initial source reconciliation notes
+- Wazeer's trade list and LiveAquaria's collection overlap with existing brackish work, including scats, monos, archerfish, Figure-eight Puffer and Bumblebee Goby. Resolve each against canonical catalogue IDs and aliases before editing; do not add duplicate rows.
+- LiveAquaria's mollies are not automatically brackish catalogue candidates. Salt tolerance or retailer collection placement alone is insufficient; freshwater-default livebearers remain freshwater unless a naturally brackish population and relevant life-stage evidence justify a cross-list.
+- Aqueon's general SG range is contextual only. Each profile must record the source's units, species, life stage and context; no universal salinity schedule is inferred.
+- Atlas candidates such as tigerfish, soles, threadfins, morays and other estuarine taxa require individual checks for aquarium practicality, adult size and identity. Do not pad a batch with marine/large public-aquarium species or freshwater taxa that merely tolerate salt.
+- All profile source names and links remain consolidated in one deduplicated References section at the bottom. Do not place inline source names in factual profile fields.
