@@ -1038,3 +1038,5 @@ Sources: [ScotCat — L142/LDA033](https://www.scotcat.com/loricariidae/baryanci
 - All ten profiles include the ten distinct Feeding fields. Sources are confined to each profile's bottom References list. Unsupported lifespan, chemistry, fry, breeding and South African legal details remain unresolved.
 - No photographs were assigned or changed. Image-verification inventory remains unchanged.
 - Status: **Implemented not yet verified** — regression/catalogue tests, type-check/build, Pages deployment and live verification pending.
+
+- Verification completed: **Completed & verified**. GitHub Actions workflow #52132038077 passed regression/catalogue population tests, TypeScript check, production build, Pages publication, live-site/bundle/fish-inventory/deployed-commit checks and Chromium launch. Deployed commit: `a23d65ff1a13532e3735c61b3ede6dc0e9a71b7a`.
