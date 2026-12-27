@@ -261,3 +261,16 @@ The existing Tiger Pleco record now has a 12-section research draft. L002 and L0
 - L413 and L416 are both associated with the described species *Chaetostoma orientale*. The 2022 species description identifies historical aquarium records for L413 as the Maicuru form and L416 as the Xingu/Seiko form, and describes the species from the Maicuru and Seiko rivers.
 - AA now uses one common-name profile, **Oriental Rubbernose Pleco**, with L413 and L416 as searchable aliases. Keep locality information with an individual specimen when known; the single profile does not mean all specimens share one collection point.
 - Sources: Meza-Vargas et al. (2022), “A New Species of *Chaetostoma* …” DOI: https://doi.org/10.1643/i2021068 ; Welsfans L-number database: https://www.suedamerikafans.de/en/wels-datenbank/l-nummern/ .
+
+
+### Confirmed L-number identity groups added to the common-name-first catalogue — 27 December 2026
+
+- **L071 / L181 / L249:** one species listing, displayed as **Peppermint Bristlenose**. ScotCat identifies the three L-numbers as one species; Aquarium Glaser and Catfish Codex support the shared identity and show that locality differs between the numbered forms. Keep locality/provenance distinctions when known. This is not L183 (*Ancistrus dolichopterus*), despite superficial similarity.
+  - https://www.scotcat.com/loricariidae/ancistrus_sp_l71.htm
+  - https://www.aquariumglaser.de/en/10-catfishes/10b-catfishes-suckermouths-plecos-and-l-numbers/ancistrus_white_seam_en/
+  - https://catfishcodex.com/page-one/ancistrus/ancistrus-sp-l71/
+- **L012 / L013:** one Gainsboro Pleco listing, *Ancistomus feldbergae*. L012 is the adult form and L013 the juvenile form in L-Welse and Catfish Codex records. L163 remains separate because its Rio do Pará provenance and provisional *cf.* identification are not enough to merge it with the Xingu L012/L013 form.
+  - https://www.l-welse.com/reviewpost/showproduct.php?product=21
+  - https://www.l-welse.com/reviewpost/showproduct.php/product/22/cat/35
+  - https://catfishcodex.com/page-one/ancistomus/ancistomus-feldbergae/
+  - https://www.suedamerikafans.de/en/wels-datenbank/welsgattung/?gattung_name=Ancistomus
