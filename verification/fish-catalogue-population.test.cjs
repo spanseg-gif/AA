@@ -151,6 +151,30 @@ test('all 752 fish receive the standard 12-category research profile without rep
   assert.match(profiles, /verdict: 'Yes' \| 'Conditional' \| 'No' \| 'Not assessed'/);
 });
 
+test('beginner tank distinguishes freshwater, brackish and marine and explains safe brackish setup', () => {
+  for (const phrase of [
+    'First, understand the three water types',
+    'Freshwater',
+    'Brackish water',
+    'Marine water',
+    'species, population and life stage',
+    'How to set up a brackish aquarium',
+    'proper marine/reef salt mix',
+    'table salt',
+    'freshwater aquarium salt',
+    'refractometer or suitable hydrometer',
+    'Fishless cycling',
+    'Salt does not evaporate',
+    'fresh conditioned water only',
+    'Tropical Aquariums SA',
+    'Waze',
+    'OATA',
+  ]) assert.ok(app.includes(phrase), 'Missing beginner water-type/brackish guidance: ' + phrase);
+  assert.match(app, /Brackish beginner guide[\s\S]*?target such as 1\.005 for every species/);
+  assert.match(app, /For evaporation top-ups, add fresh conditioned water only/);
+  assert.match(app, /Do not substitute table salt, freshwater aquarium salt, livebearer salt or pond salt/);
+});
+
 test('fish directory exposes all records and selected profiles render their research', () => {
   assert.match(app, /record\.domain === 'Organisms' && record\.status !== 'legal-review' && categoryMatch && record\.subcategory === activeDirectoryGroup && waterMatch/);
   assert.match(app, /record\.commonName, record\.scientificName \|\| '', \.\.\.record\.aliases/);
