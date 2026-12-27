@@ -19,17 +19,21 @@ The `CATALOGUE_RESEARCH_CANDIDATES_BASE` array in `src/data/catalogue-research.t
   - `permission_required`: 1
   - no explicit image status: 676
 
-The `src/data/research-image-candidates.json` registry contains **156 ID-keyed image candidates**. All 156 have image URLs and recorded licence labels:
+The `src/data/research-image-candidates.json` registry contains **157 ID-keyed image candidates**. All 156 have image URLs and recorded licence labels:
 
-- `cleared`: 154
+- `cleared`: 155
 - `needs_review`: 2
 - CC0: 28
 - CC BY: 116
 - CC BY-SA: 12
 
-Only **30** of those 156 IDs match entries in the current `CATALOGUE_RESEARCH_CANDIDATES_BASE` array. Those 30 IDs have no direct image URL in the base source, and all 30 registry records are labelled `cleared`. Therefore, the current merged module has **91 image URLs assigned** (61 direct + 30 matching registry candidates) and **671 source entries without an assigned image URL**. The other 126 registry IDs do not match this source array; their app usage must be traced before they are counted as visible catalogue coverage.
+Only **31** of those 157 IDs match entries in the current `CATALOGUE_RESEARCH_CANDIDATES_BASE` array. Those 30 IDs have no direct image URL in the base source, and all 31 registry records are labelled `cleared`. Therefore, the current merged module has **92 image URLs assigned** (61 direct + 31 matching registry candidates) and **670 source entries without an assigned image URL**. The other 126 registry IDs do not match this source array; their app usage must be traced before they are counted as visible catalogue coverage.
 
 > The word `cleared` above reports the repository's current status field. This audit has not independently rechecked every photograph, licence page, URL response, or rendered image. A stored URL is not proof that the correct species is shown or that the image renders.
+
+## Individually reviewed Atlas-discovered image added
+
+- Dwarf rasbora — `boraras-maculatus`: added to the GitHub image registry from an individual Aquarist Atlas species-page discovery. The exact Wikimedia Commons original was checked separately; creator Atulbhats and CC BY-SA 4.0 licence verified; 960 px thumb assigned. No Atlas-hosted copyrighted photo was copied. This is one additional matched catalogue image.
 
 ## Corydoras additions — kept separate to avoid double counting
 
