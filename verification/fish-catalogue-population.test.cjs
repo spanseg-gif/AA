@@ -748,3 +748,15 @@ test('Pleco research batch L292–L314 adds ten connected profiles and only evid
   assert.ok(data.includes('L289') && data.includes('L308'), 'Historical duplicate L289 numbering correction must remain documented');
   assert.ok(data.includes('L292') && data.includes('L293'), 'Keep same-locality L292 and L293 records distinct');
 });
+
+
+test('Pleco research batch L375–L384 adds ten connected profiles and preserves disputed identities', () => {
+  const ids = ['pleco-l375','pleco-l376','pleco-l377','pleco-l378','pleco-l379','pleco-l380','pleco-l381','pleco-l382','pleco-l383','pleco-l384'];
+  for (const id of ids) assert.ok(data.includes("'" + id + "': createPlecoResearchDraft({"), 'Missing connected pleco profile ' + id);
+  for (const label of ['Adult feeding frequency:','Juvenile feeding frequency:','Fry feeding frequency:','Suitable food types:','Feeding behaviour and method:','Portion sizes:','Feeding access in community aquariums:','Leftover food and removal:','Signs of underfeeding:','Signs of overfeeding:']) assert.ok(data.includes(label), 'Missing required feeding field ' + label);
+  assert.ok(catalogue.includes("'pleco-l377': ['Prince Tiger Pleco', 'Peckoltia sp. L377', 'L377', 'LDA18']"), 'L377/LDA18 alias missing');
+  assert.ok(catalogue.includes("'pleco-l378': ['Gurupi Ancistrus', 'Gurupi Bristlenose', 'Piriá Bristlenose', 'Ancistrus sp. L378', 'L378', 'LDA44', 'LDA044']"), 'L378/LDA44 alias missing');
+  assert.ok(data.includes('Pseudacanthicus spinosus') && data.includes('L375') && data.includes('L380'), 'L375/L380 pattern resemblance and separation must remain documented');
+  assert.ok(data.includes('Cochliodon sp. L381') && data.includes('Hypostomus sp. L381'), 'L381 generic disagreement must remain documented');
+  assert.ok(data.includes('Baryancistrus quilombola') && data.includes('223.7 mm standard length'), 'L384 formal species identity and standard-length measurement must be retained');
+});

@@ -5098,6 +5098,328 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
   ]
 }),
 
+
+  'pleco-l375': createPlecoResearchDraft({
+    "id":"pleco-l375","reviewedOn":"2026-12-28",
+    "identification":"Anapu Cactus Pleco — Pseudacanthicus sp. L375, an undescribed loricariid from the upper Rio Anapu, Pará, Brazil. Some pattern comparisons place it near Pseudacanthicus spinosus, but the L-number literature continues to treat L375 as Pseudacanthicus sp.; do not upgrade it to P. spinosus without diagnostic confirmation.",
+    "adultSizeAndFootprint":"Reported above 40 cm total length, with a specialist aquarium recommendation around 200 cm long. This is a very large, heavily built cactus pleco; plan a broad, robust footprint and substantial filtration rather than relying on volume alone. No reliable sex-specific body-size difference is established.",
+    "originAndHabitat":"Upper Rio Anapu, Pará, Brazil, in the Pará coastal drainage. Specialist records describe clear water. A 2015 catfish study notes a P. spinosus-like spot pattern among several cactus pleco allocations, but L375 remains a separate trade identity and should not be merged with L380 or L160.",
+    "waterAndStability":"Published husbandry guidance gives 25–29°C and pH 5.5–7.5. Species-specific GH, KH and TDS targets are not established. Maintain stable, clean, strongly filtered and well-oxygenated freshwater.",
+    "flowOxygenSubstrate":"Provide strong filtration and oxygenation, secure heavy rockwork, caves and open bottom space. Keep structures stable against a large fish and allow clear routes between retreats. Exact current speed and substrate preference have not been measured for L375.",
+    "socialBehaviour":"Specialist records say individual keeping is possible and small groups may be maintained, but a 40 cm-plus territorial loricariid needs substantial space and multiple large caves. Monitor conspecific and other bottom-dweller interactions closely.",
+    "dietAndHealth":"Classified as mainly carnivorous. Offer varied sinking carnivore foods and suitable frozen or live invertebrate foods; do not treat algae wafers or vegetables as its staple. Remove uneaten animal foods promptly and manage the large waste load.",
+    "lifespanGrowthSourcing":"No dependable captive lifespan or growth curve was found. L375 is now uncommon in regular imports; a specialist maintenance/conservation breeding effort has been reported, but current availability and provenance must not be assumed. Similar spot patterns do not establish synonymy with P. spinosus or L380. Current South African legal status is unverified.",
+    "breeding":"Specialist records list breeding as unknown. A captive stock-preservation programme has been reported, but no reproducible L375-specific courtship, clutch size, incubation or fry-rearing protocol was verified.",
+    "communitySuitability":{"verdict":"Conditional","reason":"Only consider it for a very large, specialist aquarium with robust tankmates, strong filtration and carefully managed cave territories. Its adult size, carnivorous diet and potential territorial behaviour make it unsuitable for small community tanks, shrimp-focused aquariums or ordinary beginner setups."},
+    "southAfricaLegal":"Current South African import, possession, transport and invasive-species status has not been verified. Check current official requirements before acquisition or movement; never release aquarium fish.",
+    "unresolved":["Confirm whether any L375 populations are conspecific with Pseudacanthicus spinosus; pattern similarity alone is insufficient.","Verify maximum adult total length and growth rate from captive records.","Establish species-specific GH, KH, TDS, flow and substrate requirements.","Obtain reliable details of the reported captive preservation programme and breeding protocol.","Confirm current South African import, possession and invasive-species requirements."],
+    "sources":[
+      {"label":"Welsfans — Pseudacanthicus sp. L375","url":"https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=466"},
+      {"label":"L-Welse — Pseudacanthicus sp. L375","url":"https://www.l-welse.com/reviewpost/showproduct.php/product/390/cat/all"},
+      {"label":"Catfish Study Group Journal 16(1) — Pseudacanthicus pattern and L-number comparisons","url":"https://www.catfishstudygroup.org/pdf/journal/2015_4.pdf#page=28"}
+    ],
+    "feedingNotes":[
+      "Adult feeding frequency: Offer one measured daily feeding as a practical starting point; adjust to body condition and the large waste load.",
+      "Juvenile feeding frequency: Provide small daily meals during growth and check that the fish reaches food without competition.",
+      "Fry feeding frequency: No verified L375-specific fry schedule or first-food protocol was found.",
+      "Suitable food types: Use varied sinking carnivore foods and suitable frozen/live invertebrate foods; do not rely on algae wafers as the staple.",
+      "Feeding behaviour and method: Place food on the bottom near secure retreats and observe actual intake, especially in a large community aquarium.",
+      "Portion sizes: No measured L375 ration is available; start conservatively and adjust to condition, leftovers and water quality.",
+      "Feeding access in community aquariums: Provide more than one feeding point and ensure the large pleco is not excluded by other bottom-dwellers.",
+      "Leftover food and removal: Remove uneaten frozen, live and prepared animal foods promptly and siphon waste from the substrate.",
+      "Signs of underfeeding: Progressive thinning, hollow abdomen, poor growth, reduced activity or repeated failure to reach food.",
+      "Signs of overfeeding: Persistent leftovers, bloating, excess waste, fouled substrate or deteriorating water quality."
+    ]
+  }),
+  'pleco-l376': createPlecoResearchDraft({
+    "id":"pleco-l376","reviewedOn":"2026-12-28",
+    "identification":"Mazaruni Stream Pleco — Hypostominae sp. L376, an undescribed loricariid from the upper Mazaruni River near the Kamarang River, Guyana. It has not been reliably assigned to a genus or species; retain the family-level identification rather than inventing a binomial.",
+    "adultSizeAndFootprint":"Published estimates differ: one specialist record gives about 10 cm and another about 12 cm total length. Aquarium recommendations also vary from approximately 60 to 100 cm; use a conservative footprint of at least 100 cm until more captive information is available. No sex-specific size difference is established.",
+    "originAndHabitat":"Upper Mazaruni River, near Kamarang in Guyana. The exact microhabitat, substrate and seasonal habitat conditions for L376 have not been adequately documented. Do not confuse the fish with similarly named Mazaruni cichlids or other loricariids from the river system.",
+    "waterAndStability":"Available specialist notes give approximately 20–25°C and pH 6.0–7.0. These are limited trade-care values, not a complete species-specific water profile. GH, KH and TDS remain unknown; prioritise stable, clean, oxygen-rich freshwater.",
+    "flowOxygenSubstrate":"Provide efficient biological filtration, vigorous oxygenation and good water movement. The fish is a loricariid from a river system, but its precise preferred current, substrate and shelter microhabitat remain unverified; avoid treating genus-wide assumptions as measured L376 requirements.",
+    "socialBehaviour":"A specialist care note describes the fish as peaceful. Reliable conspecific group-size and territoriality data are limited. Provide several retreats and feeding points, and monitor interactions rather than assuming it must be kept in a group.",
+    "dietAndHealth":"Described as omnivorous, accepting plant and animal foods as well as varied prepared foods. Use a balanced sinking omnivore diet with vegetable and suitable invertebrate components. Species-specific nutritional studies and disease sensitivities were not found.",
+    "lifespanGrowthSourcing":"No dependable captive lifespan or growth curve was found. Commercial export is reported as uncommon or absent in older specialist records; this does not establish present-day availability. Current South African legal status is unverified.",
+    "breeding":"Captive breeding has not been achieved in the specialist account reviewed. No verified courtship, egg, incubation or fry-rearing data are available.",
+    "communitySuitability":{"verdict":"Conditional","reason":"Its reported small size and peaceful disposition may suit a calm, well-oxygenated specialist community, but identity and care evidence are sparse. Use the cooler end of tropical conditions only where compatible tankmates allow it, and do not treat this draft as stocking approval."},
+    "southAfricaLegal":"Current South African import, possession, transport and invasive-species status has not been verified. Check current official requirements before acquisition or movement; never release aquarium fish.",
+    "unresolved":["Resolve the conflicting 10 cm versus 12 cm size reports and 60 cm versus 100 cm aquarium recommendations.","Confirm genus-level placement and diagnostic characters from voucher material.","Verify natural flow, substrate, diet and seasonal conditions in the upper Mazaruni.","Obtain captive lifespan, growth, breeding and fry-care records.","Confirm current South African import and possession requirements."],
+    "sources":[
+      {"label":"L-Welse — Ancistrini/Hypostominae sp. L376","url":"https://www.l-welse.com/reviewpost/showproduct.php/product/391/cat/96"},
+      {"label":"Welsfans — L-number database, L376 and upper Mazaruni locality","url":"https://www.suedamerikafans.de/en/wels-datenbank/l-nummern/"},
+      {"label":"Welsfans — Mazaruni River fish records","url":"https://www.suedamerikafans.de/en/wels-datenbank/suedamerikanisches-gewaesser/?gewaesser=87"}
+    ],
+    "feedingNotes":[
+      "Adult feeding frequency: Offer one measured daily omnivore feeding as a practical starting point; adjust to body condition and leftovers.",
+      "Juvenile feeding frequency: Provide small daily meals during growth and monitor intake and body condition.",
+      "Fry feeding frequency: No verified L376-specific fry schedule or first-food protocol was found.",
+      "Suitable food types: Use a varied omnivore diet with quality sinking foods, vegetable matter and suitable frozen/live invertebrate foods.",
+      "Feeding behaviour and method: Place food on the bottom in more than one sheltered location and observe actual intake.",
+      "Portion sizes: No measured L376 ration is available; begin modestly and adjust to condition and water quality.",
+      "Feeding access in community aquariums: Ensure it can reach food without competition from faster bottom-feeding fish.",
+      "Leftover food and removal: Remove uneaten prepared and frozen foods promptly and siphon accumulated waste.",
+      "Signs of underfeeding: Progressive thinning, hollow abdomen, poor growth, reduced activity or repeated failure to reach food.",
+      "Signs of overfeeding: Persistent leftovers, bloating, excess waste, fouled substrate or deteriorating water quality."
+    ]
+  }),
+  'pleco-l377': createPlecoResearchDraft({
+    "id":"pleco-l377","reviewedOn":"2026-12-28",
+    "identification":"Prince Tiger Pleco — Peckoltia sp. L377, also traded as LDA18. The L377/LDA18 pairing is supported by specialist catfish records. Older literature has placed it in Ancistomus, while other references use Peckoltia; retain Peckoltia sp. as the current catalogue treatment and note the historical genus disagreement.",
+    "adultSizeAndFootprint":"Approximately 12 cm total length is the common specialist estimate; some trade sources report up to about 14 cm. A minimum aquarium length around 80 cm is published. Provide a broad bottom area, caves and good filtration. No reliable sex-specific body-size difference is established.",
+    "originAndHabitat":"Rio Caeté, Pará, Brazil, in the Atlantic coastal drainage. The species is associated with clear-water conditions in specialist records. Keep L377 separate from other Prince Tiger-like Peckoltia unless locality and diagnostic evidence support identity.",
+    "waterAndStability":"Published guidance gives 25–29°C and pH 5.5–7.5. GH, KH and TDS are not established as L377-specific targets. Maintain stable, clean and well-oxygenated freshwater.",
+    "flowOxygenSubstrate":"Provide efficient filtration, good oxygenation, stable rockwork and several secure caves. Good water movement is recommended in hobby references, but a precise flow target and substrate specification have not been established.",
+    "socialBehaviour":"Specialist records allow individual keeping or small groups. Provide separate caves and feeding locations; monitor cave competition and fin damage. Male odontodes and body markings are identification features, not proof of a sex-specific size difference.",
+    "dietAndHealth":"Classified as omnivorous. Offer a varied sinking diet with quality prepared foods, vegetable matter and suitable invertebrate foods. Do not assume it is a strict carnivore or herbivore.",
+    "lifespanGrowthSourcing":"No dependable captive lifespan or growth curve was found. Wild-caught fish may arrive in poor condition and need careful quarantine and gradual conditioning. Current South African legal status and local trade availability are unverified.",
+    "breeding":"Captive breeding has been reported and specialist sources describe breeding as possible, but detailed L377-specific clutch size, incubation and fry-feeding schedules remain insufficiently documented.",
+    "communitySuitability":{"verdict":"Conditional","reason":"A relatively small, generally manageable Peckoltia may suit a spacious, warm freshwater community with compatible fish, caves and good oxygenation. Cave competition and feeding access still require monitoring; do not assume safety for tiny shrimp or fry."},
+    "southAfricaLegal":"Current South African import, possession, transport and invasive-species status has not been verified. Check current official requirements before acquisition or movement; never release aquarium fish.",
+    "unresolved":["Confirm whether all LDA18-labelled fish are the same population and identity as L377.","Resolve historical Peckoltia versus Ancistomus generic treatment in the current taxonomic literature.","Verify the upper adult-size estimate and captive lifespan.","Obtain reliable L377-specific spawning, egg and fry-care details.","Confirm current South African import and possession requirements."],
+    "sources":[
+      {"label":"Welsfans — Peckoltia sp. L377 / LDA18","url":"https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art_lnr=377"},
+      {"label":"Indofish Exporter — Peckoltia sp. L377 / Prince Tiger Pleco","url":"https://indofishexporter.com/2010/02/15/peckoltia-sp-l377/"},
+      {"label":"Welsfans — L-number database, L377–L384","url":"https://www.suedamerikafans.de/en/wels-datenbank/l-nummern/"}
+    ],
+    "feedingNotes":[
+      "Adult feeding frequency: Offer one varied daily feeding as a practical starting point; adjust to body condition and water quality.",
+      "Juvenile feeding frequency: Provide small daily meals during growth and monitor weight and body condition.",
+      "Fry feeding frequency: Captive breeding is reported, but a verified L377-specific fry schedule and first-food protocol were not found.",
+      "Suitable food types: Use varied sinking omnivore foods with vegetable matter and suitable invertebrate foods.",
+      "Feeding behaviour and method: Feed near caves and sheltered bottom areas and observe whether each fish reaches the food.",
+      "Portion sizes: No measured L377 ration is available; begin modestly and adjust to condition and leftovers.",
+      "Feeding access in community aquariums: Provide more than one feeding point so tankmates do not monopolise bottom foods.",
+      "Leftover food and removal: Remove uneaten frozen foods and vegetables promptly and siphon waste from cave entrances.",
+      "Signs of underfeeding: Progressive thinning, hollow abdomen, poor growth, reduced activity or repeated failure to reach food.",
+      "Signs of overfeeding: Persistent leftovers, bloating, excess waste, fouled substrate or deteriorating water quality."
+    ]
+  }),
+  'pleco-l378': createPlecoResearchDraft({
+    "id":"pleco-l378","reviewedOn":"2026-12-28",
+    "identification":"Gurupi Ancistrus — Ancistrus sp. L378, also identified as LDA44. The Rio Gurupi and Rio Piriá forms are both discussed in specialist records; preserve the locality distinction rather than assuming every specimen sold under either river label is identical. Common names include Gurupi bristlenose and Piriá bristlenose.",
+    "adultSizeAndFootprint":"Approximately 13–15 cm total length is reported. Specialist guidance starts around 80 cm aquarium length. Provide caves, wood, broad bottom area and good filtration. No reliable sex-specific body-size difference is established.",
+    "originAndHabitat":"Rio Gurupi between Alto Bonito and Marajupema and the Rio Piriá region, Pará/Maranhão, Brazil. Specialist notes describe clear water. The fish is slender and somewhat flattened, with dark body lines, a reticulated head pattern and banded fins with an orange-brown caudal edge.",
+    "waterAndStability":"Published guidance spans pH 5.5–8.0 and 25–29°C; the pH range differs between references. Conductivity below 450 µS/cm is reported by an Ancistrus specialist source. GH, KH and TDS targets are not otherwise established. Avoid sudden chemistry changes.",
+    "flowOxygenSubstrate":"Use efficient filtration, strong oxygenation, stable caves and wood, with open floor space. Clear-water origin supports clean, well-oxygenated conditions, but exact current and substrate measurements remain unavailable.",
+    "socialBehaviour":"Specialist accounts allow individual keeping and recommend small groups. Provide multiple caves and feeding points. Males develop more and larger head tentacles; this is a sexing feature, not evidence of different adult body-size ranges.",
+    "dietAndHealth":"Classified mainly as vegetarian/herbivorous. Offer a plant-rich sinking diet, vegetables and biofilm/aufwuchs access; supplement with a balanced complete food rather than relying on algae alone. Remove uneaten vegetables before they decay.",
+    "lifespanGrowthSourcing":"No dependable captive lifespan or growth curve was found. IUCN status is listed as Not Evaluated in the Ancistrus specialist profile. Current South African legal status and local availability are unverified.",
+    "breeding":"Captive breeding is reported in specialist records, but detailed L378/LDA44-specific spawning, clutch, incubation and fry-rearing observations are limited. Provide suitable caves but do not invent a fixed breeding schedule.",
+    "communitySuitability":{"verdict":"Conditional","reason":"Its reported moderate size and generally manageable Ancistrus care may suit a spacious freshwater community with suitable water and feeding access. Protect caves from competition and assess risk to very small shrimp and fry individually."},
+    "southAfricaLegal":"Current South African import, possession, transport and invasive-species status has not been verified. Check current official requirements before acquisition or movement; never release aquarium fish.",
+    "unresolved":["Confirm whether L378 and LDA44 always refer to the same locality population and trade identity.","Resolve differences in the published pH range and verify GH, KH and TDS.","Confirm species-specific dietary proportions and lifespan.","Obtain detailed captive breeding and fry-care records.","Confirm current South African import and possession requirements."],
+    "sources":[
+      {"label":"Ancistrus.at — Ancistrus sp. L378 / LDA044","url":"https://www.ancistrus.at/en/ancistrus/ancistrus-sp-l378/"},
+      {"label":"Welsfans — Ancistrus sp. L378 / LDA44","url":"https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=469"},
+      {"label":"Welsfans — L-number database, L377–L384","url":"https://www.suedamerikafans.de/en/wels-datenbank/l-nummern/"}
+    ],
+    "feedingNotes":[
+      "Adult feeding frequency: Offer one measured daily plant-rich feeding as a practical starting point and maintain natural grazing opportunities.",
+      "Juvenile feeding frequency: Provide small daily meals during growth and keep biofilm and suitable plant foods available.",
+      "Fry feeding frequency: Captive breeding is reported, but a verified L378-specific fry schedule and first-food protocol were not found.",
+      "Suitable food types: Use plant-rich sinking foods, vegetables and biofilm/aufwuchs, with a balanced complete food as the staple.",
+      "Feeding behaviour and method: Place food on the bottom near wood and caves and observe grazing and prepared-food intake.",
+      "Portion sizes: No measured L378 ration is available; begin modestly and adjust to condition and leftovers.",
+      "Feeding access in community aquariums: Provide multiple feeding locations and ensure other bottom-dwellers do not exclude it from food.",
+      "Leftover food and removal: Remove uneaten vegetables and prepared foods promptly and siphon waste around shelters.",
+      "Signs of underfeeding: Progressive thinning, hollow abdomen, poor growth, reduced activity or repeated failure to reach food.",
+      "Signs of overfeeding: Persistent leftovers, bloating, excess waste, fouled substrate or deteriorating water quality."
+    ]
+  }),
+  'pleco-l379': createPlecoResearchDraft({
+    "id":"pleco-l379","reviewedOn":"2026-12-28",
+    "identification":"Gurupi Hypostomus — Hypostomus sp. L379, an undescribed species-level allocation from the Rio Gurupi between Alto Bonito and Marajupema, Pará/Maranhão, Brazil. Keep it distinct from L381, which is a separate Gurupi loricariid allocation with a disputed Cochliodon/Hypostomus treatment.",
+    "adultSizeAndFootprint":"Reported above 30 cm total length, with a specialist aquarium recommendation around 150 cm. This is a large Hypostomus, not a small bristlenose. Provide a broad footprint and heavy-duty filtration. No reliable sex-specific body-size difference is established.",
+    "originAndHabitat":"Rio Gurupi, between Alto Bonito and Marajupema, in the Atlantic Northeast drainage of Brazil. Specialist records describe clear water. Exact microhabitat, flow and substrate measurements for L379 are not available.",
+    "waterAndStability":"Published guidance gives 25–29°C and pH 5.5–7.5. GH, KH and TDS are not established as species-specific targets. Maintain stable, clean, well-oxygenated freshwater.",
+    "flowOxygenSubstrate":"Provide strong biological filtration, high oxygenation, secure caves and a large unobstructed bottom area. Exact current and substrate preferences are not documented; maintain good water movement without claiming a measured velocity.",
+    "socialBehaviour":"Specialist guidance recommends small groups but allows individual keeping. Because the fish exceeds 30 cm, group housing requires a very large footprint, multiple retreats and monitoring for competition.",
+    "dietAndHealth":"Classified as omnivorous. Offer a varied sinking diet with vegetable matter and suitable animal foods. Do not confuse L379 with the wood-eating L381 or assume that all Hypostomus have identical dietary requirements.",
+    "lifespanGrowthSourcing":"No dependable captive lifespan or growth curve was found. Adult size and aquarium recommendations indicate a substantial long-term bioload. Current South African legal status and local trade availability are unverified.",
+    "breeding":"Captive breeding is listed as unknown. No L379-specific spawning, egg, incubation or fry-rearing protocol was verified.",
+    "communitySuitability":{"verdict":"Conditional","reason":"May be considered only for a large, well-filtered specialist community with robust tankmates and enough floor space. Its adult size and uncertain interactions make it unsuitable for small tanks, delicate bottom-dwellers or shrimp-focused setups."},
+    "southAfricaLegal":"Current South African import, possession, transport and invasive-species status has not been verified. Check current official requirements before acquisition or movement; never release aquarium fish.",
+    "unresolved":["Confirm maximum adult size and captive growth rate.","Verify the natural microhabitat, current, substrate and water chemistry beyond the published ranges.","Confirm feeding proportions and any wood/biofilm requirement.","Obtain captive breeding and fry-rearing observations.","Confirm current South African import and possession requirements."],
+    "sources":[
+      {"label":"Welsfans — Hypostomus sp. L379","url":"https://www.suedamerikafans.de/wels-datenbank/welsart/?art=470"},
+      {"label":"Welsfans — L-number database, L377–L384","url":"https://www.suedamerikafans.de/en/wels-datenbank/l-nummern/"},
+      {"label":"L-Welse — L-number index 301–400","url":"https://www.l-welse.com/index.php?page=l4"}
+    ],
+    "feedingNotes":[
+      "Adult feeding frequency: Offer one measured daily omnivore feeding as a practical starting point; adjust to body condition and waste.",
+      "Juvenile feeding frequency: Provide small daily meals during growth and monitor intake and body condition.",
+      "Fry feeding frequency: No verified L379-specific fry schedule or first-food protocol was found.",
+      "Suitable food types: Use varied sinking omnivore foods with vegetable matter and suitable invertebrate or animal-protein foods.",
+      "Feeding behaviour and method: Distribute food across the bottom and observe whether the fish can forage without competition.",
+      "Portion sizes: No measured L379 ration is available; begin modestly and adjust to condition and water quality.",
+      "Feeding access in community aquariums: Provide multiple feeding points and ensure other large bottom-dwellers do not monopolise food.",
+      "Leftover food and removal: Remove uneaten prepared and frozen foods promptly and siphon waste from the substrate.",
+      "Signs of underfeeding: Progressive thinning, hollow abdomen, poor growth, reduced activity or repeated failure to reach food.",
+      "Signs of overfeeding: Persistent leftovers, bloating, excess waste, fouled substrate or deteriorating water quality."
+    ]
+  }),
+  'pleco-l380': createPlecoResearchDraft({
+    "id":"pleco-l380","reviewedOn":"2026-12-28",
+    "identification":"Gurupi Cactus Pleco — Pseudacanthicus sp. L380, an undescribed cactus pleco from the Rio Gurupi, Pará/Maranhão, Brazil. A 2015 comparative study notes a P. spinosus-like spot pattern but also a distinctive maze-like reticulation in L380. Keep L380 separate from L375; the pattern resemblance is not proof of synonymy or a formal P. spinosus identification.",
+    "adultSizeAndFootprint":"Reported around 40 cm total length, with specialist guidance recommending an aquarium about 200 cm long. Plan for a very large, powerful fish with a broad footprint, strong filtration and large secure caves. No reliable sex-specific body-size difference is established.",
+    "originAndHabitat":"Rio Gurupi, Pará/Maranhão, Brazil. Specialist records describe a clear-water locality. The 2015 comparative study notes that L380 has spots joining into wavy lines and a maze-like pattern on the body and head, distinguishing its reported appearance from other Pseudacanthicus forms.",
+    "waterAndStability":"Published guidance gives 26–30°C (some specialist lists give 26–29°C) and pH 5.5–7.0. GH, KH and TDS targets are not established. Maintain stable, clean, warm and strongly oxygenated freshwater.",
+    "flowOxygenSubstrate":"Provide heavy-duty filtration, strong oxygenation, secure rockwork and multiple large caves with visual barriers. Leave a broad bottom area for movement; all structures must withstand a large fish shifting them.",
+    "socialBehaviour":"Pseudacanthicus are large, territorial cave-associated catfish. Specialist genus guidance warns about territorial behaviour, especially among conspecifics. Individual keeping is the safer default; group housing requires a very large aquarium, several caves and close observation.",
+    "dietAndHealth":"Classified as mainly carnivorous. Offer varied sinking carnivore foods and suitable frozen/live invertebrates such as shrimp or other appropriate aquatic prey. Small amounts of vegetable matter may be accepted, but should not displace the animal-based staple.",
+    "lifespanGrowthSourcing":"No dependable captive lifespan or growth curve was found. The L380 allocation is associated with a large adult size and substantial waste production. Do not merge it with L375 or assign P. spinosus solely from pattern resemblance. Current South African legal status is unverified.",
+    "breeding":"Specialist records list breeding as unknown. No verified L380-specific spawning, clutch size, incubation or fry-rearing protocol was found.",
+    "communitySuitability":{"verdict":"Conditional","reason":"Only suitable for a very large specialist aquarium with robust tankmates and substantial cave territory. Its size, carnivorous diet and territorial potential make it unsuitable for small community aquariums, delicate fish or shrimp-focused setups."},
+    "southAfricaLegal":"Current South African import, possession, transport and invasive-species status has not been verified. Check current official requirements before acquisition or movement; never release aquarium fish.",
+    "unresolved":["Determine whether L380 is a distinct species or part of the Pseudacanthicus spinosus complex; retain it as a separate trade identity meanwhile.","Confirm adult maximum size and growth from captive records.","Verify species-specific current, GH, KH and TDS requirements.","Obtain captive breeding and fry-care records.","Confirm current South African import and possession requirements."],
+    "sources":[
+      {"label":"ScotCat — Pseudacanthicus sp. L380","url":"https://www.scotcat.com/loricariidae/pseudacanthicus_sp_l380.htm"},
+      {"label":"Catfish Study Group Journal 16(1) — L380 pattern comparison","url":"https://www.catfishstudygroup.org/pdf/journal/2015_4.pdf#page=28"},
+      {"label":"Welsfans — L-number database, L377–L384","url":"https://www.suedamerikafans.de/en/wels-datenbank/l-nummern/"}
+    ],
+    "feedingNotes":[
+      "Adult feeding frequency: Offer one measured daily carnivore feeding as a practical starting point; adjust to condition and water quality.",
+      "Juvenile feeding frequency: Provide small daily meals during growth and monitor condition and waste production.",
+      "Fry feeding frequency: No verified L380-specific fry schedule or first-food protocol was found.",
+      "Suitable food types: Use varied sinking carnivore foods and suitable frozen/live invertebrates; do not rely on algae wafers as the staple.",
+      "Feeding behaviour and method: Feed on the bottom near secure caves and observe whether the fish can reach food without territorial conflict.",
+      "Portion sizes: No measured L380 ration is available; begin conservatively and adjust to condition and leftovers.",
+      "Feeding access in community aquariums: Provide separate feeding locations and ensure tankmates cannot block access to caves and food.",
+      "Leftover food and removal: Remove uneaten animal foods promptly and siphon waste from cave entrances and substrate.",
+      "Signs of underfeeding: Progressive thinning, hollow abdomen, poor growth, reduced activity or repeated failure to reach food.",
+      "Signs of overfeeding: Persistent leftovers, bloating, excess waste, fouled substrate or deteriorating water quality."
+    ]
+  }),
+  'pleco-l381': createPlecoResearchDraft({
+    "id":"pleco-l381","reviewedOn":"2026-12-28",
+    "identification":"Gurupi Cochliodon — L381, an undescribed wood-eating loricariid from the Rio Gurupi between Alto Bonito and Marajupema, Pará/Maranhão, Brazil. Specialist databases index it as both Cochliodon sp. L381 and Hypostomus sp. L381; preserve the dual generic treatment rather than presenting either name as settled. Keep it distinct from the neighbouring L379 allocation.",
+    "adultSizeAndFootprint":"Reported above 30 cm total length, with specialist guidance recommending an aquarium around 200 cm long. Provide a broad bottom footprint, continuous wood access and substantial filtration. No reliable sex-specific body-size difference is established.",
+    "originAndHabitat":"Rio Gurupi between Alto Bonito and Marajupema, Pará/Maranhão, Brazil. Specialist records describe clear water. The feeding record identifies it as a wood-eating form; exact natural wood species and seasonal habitat data remain unknown.",
+    "waterAndStability":"Published guidance gives 25–29°C and pH 5.5–7.5. GH, KH and TDS targets are not established. Maintain stable, clean and strongly oxygenated freshwater.",
+    "flowOxygenSubstrate":"Provide strong filtration and oxygenation, secure caves and suitable driftwood that remains available continuously. Use stable hardscape and a broad bottom area for a fish exceeding 30 cm. Exact current speed and substrate measurements remain unavailable.",
+    "socialBehaviour":"Specialist records recommend small groups but allow individual keeping. Given the large adult size, group housing needs an exceptionally broad aquarium, several retreats and careful monitoring for competition.",
+    "dietAndHealth":"Reported mainly as a wood-eater. Keep suitable driftwood available at all times and supplement with plant-rich sinking foods and varied complete foods. Do not assume wood alone supplies a balanced diet; remove decaying supplementary foods and maintain rigorous waste management.",
+    "lifespanGrowthSourcing":"No dependable captive lifespan or growth curve was found. Preserve both historical Cochliodon and Hypostomus names in search because specialist databases use both. Current South African legal status and local trade availability are unverified.",
+    "breeding":"Captive breeding is listed as unknown. No L381-specific spawning, egg, incubation or fry-rearing protocol was verified.",
+    "communitySuitability":{"verdict":"Conditional","reason":"Only consider it for a large specialist aquarium with continuous wood access, strong filtration and robust compatible tankmates. Its adult size and specialised feeding needs make it unsuitable for small aquariums or delicate bottom-dweller communities."},
+    "southAfricaLegal":"Current South African import, possession, transport and invasive-species status has not been verified. Check current official requirements before acquisition or movement; never release aquarium fish.",
+    "unresolved":["Resolve the genus treatment used for L381 in current taxonomic literature; retain Cochliodon/Hypostomus as searchable alternatives meanwhile.","Confirm maximum adult size and captive growth rate.","Verify species-specific wood, vegetable and protein proportions.","Establish flow, substrate, GH, KH and TDS requirements.","Obtain captive breeding and fry-care records and confirm current South African legal status."],
+    "sources":[
+      {"label":"Welsfans — Hypostomus/Cochliodon sp. L381","url":"https://www.suedamerikafans.de/wels-datenbank/welsart/?art=472"},
+      {"label":"Welsfans — Hypostomus and Cochliodon genus listings for L381","url":"https://www.suedamerikafans.de/en/wels-datenbank/welsgattung/?gattung_name=Hypostomus"},
+      {"label":"L-Welse — L-number index 301–400","url":"https://www.l-welse.com/index.php?page=l4"}
+    ],
+    "feedingNotes":[
+      "Adult feeding frequency: Keep suitable wood continuously available and offer one measured supplementary feeding daily; adjust to body condition and waste.",
+      "Juvenile feeding frequency: Maintain continuous suitable wood access and provide small daily supplementary meals during growth.",
+      "Fry feeding frequency: No verified L381-specific fry schedule or first-food protocol was found.",
+      "Suitable food types: Provide suitable driftwood, plant-rich sinking foods and a balanced complete diet; exact natural food proportions are unknown.",
+      "Feeding behaviour and method: Allow continuous wood rasping and place supplementary foods near sheltered bottom areas.",
+      "Portion sizes: No measured L381 ration is available; begin modestly and adjust to condition and leftovers.",
+      "Feeding access in community aquariums: Ensure it can reach wood and prepared foods without competition from faster bottom-dwellers.",
+      "Leftover food and removal: Remove uneaten vegetables and prepared foods promptly while keeping suitable wood available.",
+      "Signs of underfeeding: Progressive thinning, hollow abdomen, poor growth, reduced activity or repeated failure to reach food.",
+      "Signs of overfeeding: Persistent leftovers, bloating, excess waste, fouled substrate or deteriorating water quality."
+    ]
+  }),
+  'pleco-l382': createPlecoResearchDraft({
+    "id":"pleco-l382","reviewedOn":"2026-12-28",
+    "identification":"Gurupi Peckoltia — Peckoltia sp. L382, an undescribed loricariid from the Rio Gurupi between Alto Bonito and Marajupema, Maranhão/Pará, Brazil. Some older classifications use Ancistomus for parts of Peckoltini, but current specialist species records retain Peckoltia sp. L382. Do not confuse it with Prince Tiger Pleco L377.",
+    "adultSizeAndFootprint":"Approximately 15 cm total length is reported, with an aquarium recommendation around 100 cm long. Provide caves, broad bottom area and good filtration. No reliable sex-specific body-size difference is established.",
+    "originAndHabitat":"Rio Gurupi between Alto Bonito and Marajupema, Maranhão/Pará, Brazil, in the Atlantic Northeast drainage. Specialist records describe clear water. Exact microhabitat and substrate data are limited.",
+    "waterAndStability":"Published guidance gives 25–29°C and pH 5.5–7.5. GH, KH and TDS targets are not established. Maintain stable, clean and well-oxygenated freshwater.",
+    "flowOxygenSubstrate":"Provide efficient filtration, good oxygenation, secure caves and stable rockwork with open bottom space. Exact flow and substrate preferences have not been measured for L382.",
+    "socialBehaviour":"Specialist records recommend small groups, while individual keeping is possible. Provide several separate caves and feeding locations and monitor competition, especially between mature fish.",
+    "dietAndHealth":"Classified as mainly omnivorous. Offer varied sinking foods with vegetable matter and suitable invertebrate components. Do not assume it has the same feeding specialisation as the wood-eating L381.",
+    "lifespanGrowthSourcing":"No dependable captive lifespan or growth curve was found. Captive breeding is recorded in specialist databases, but current local trade availability and wild/captive provenance are unverified. Current South African legal status is unverified.",
+    "breeding":"Captive breeding has been reported. Species-specific details on courtship, clutch size, incubation duration, male care and fry first foods were not sufficiently documented in the sources reviewed.",
+    "communitySuitability":{"verdict":"Conditional","reason":"May suit a spacious, warm freshwater community with compatible fish, secure caves and good feeding access. Monitor cave competition and do not assume safety for very small shrimp or fry."},
+    "southAfricaLegal":"Current South African import, possession, transport and invasive-species status has not been verified. Check current official requirements before acquisition or movement; never release aquarium fish.",
+    "unresolved":["Verify current taxonomic placement and whether any LDA code is associated with L382; none was confirmed in the sources reviewed.","Confirm adult size, lifespan and captive growth.","Verify exact flow, substrate, GH, KH and TDS requirements.","Obtain detailed captive breeding and fry-care records.","Confirm current South African import and possession requirements."],
+    "sources":[
+      {"label":"Welsfans — Peckoltia sp. L382","url":"https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=473"},
+      {"label":"Welsfans — Peckoltia genus listings for L382","url":"https://www.suedamerikafans.de/en/wels-datenbank/welsgattung/?gattung_name=peckoltia"},
+      {"label":"L-Welse — L-number index 301–400","url":"https://www.l-welse.com/index.php?page=l4"}
+    ],
+    "feedingNotes":[
+      "Adult feeding frequency: Offer one varied daily omnivore feeding as a practical starting point; adjust to body condition and water quality.",
+      "Juvenile feeding frequency: Provide small daily meals during growth and monitor intake and body condition.",
+      "Fry feeding frequency: Captive breeding is reported, but a verified L382-specific fry schedule and first-food protocol were not found.",
+      "Suitable food types: Use varied sinking omnivore foods with vegetable matter and suitable invertebrate foods.",
+      "Feeding behaviour and method: Feed on the bottom near caves and sheltered rockwork and observe actual intake.",
+      "Portion sizes: No measured L382 ration is available; begin modestly and adjust to condition and leftovers.",
+      "Feeding access in community aquariums: Provide multiple feeding points so faster tankmates do not exclude it from bottom foods.",
+      "Leftover food and removal: Remove uneaten vegetables and frozen foods promptly and siphon waste around caves.",
+      "Signs of underfeeding: Progressive thinning, hollow abdomen, poor growth, reduced activity or repeated failure to reach food.",
+      "Signs of overfeeding: Persistent leftovers, bloating, excess waste, fouled substrate or deteriorating water quality."
+    ]
+  }),
+  'pleco-l383': createPlecoResearchDraft({
+    "id":"pleco-l383","reviewedOn":"2026-12-28",
+    "identification":"Trombetas Stream Pleco — Pseudancistrus sp. L383, an undescribed loricariid from the Rio Trombetas near Cachoeira Porteira, Pará, Brazil. Welsfans and L-Welse place it in Pseudancistrus; one secondary L-number list has used Pseudacanthicus, so retain the source disagreement in the unresolved notes rather than changing the canonical placement without evidence.",
+    "adultSizeAndFootprint":"Approximately 25 cm total length is reported, with a specialist aquarium recommendation around 120 cm long. Provide a broad bottom footprint, secure rockwork and caves. No reliable sex-specific body-size difference is established.",
+    "originAndHabitat":"Rio Trombetas near Cachoeira Porteira, Pará, Brazil. Specialist records classify the locality as clear water. Exact collection microhabitat, current speed and seasonal water values are not available.",
+    "waterAndStability":"Published guidance gives 25–29°C and pH 5.5–7.5. GH, KH and TDS targets are not established. Maintain stable, clean, strongly oxygenated freshwater.",
+    "flowOxygenSubstrate":"Provide efficient filtration, strong oxygenation, good water movement, stable rockwork and secure retreats. A clear-water river origin supports clean conditions, but no species-specific current velocity has been verified.",
+    "socialBehaviour":"Specialist records recommend small groups, while individual keeping is possible. Provide multiple caves and feeding locations and monitor competition among mature bottom-dwellers.",
+    "dietAndHealth":"Classified as mainly vegetarian in specialist records. Offer plant-rich sinking foods and vegetable matter, with a balanced complete diet; exact natural food proportions and species-specific health risks remain unknown.",
+    "lifespanGrowthSourcing":"No dependable captive lifespan or growth curve was found. Keep the L383 trade identity and Rio Trombetas provenance attached to the record. Current South African legal status and local availability are unverified.",
+    "breeding":"Captive breeding is listed as unknown. No L383-specific spawning, egg, incubation or fry-rearing protocol was verified.",
+    "communitySuitability":{"verdict":"Conditional","reason":"A 25 cm riverine loricariid may suit a spacious, well-oxygenated specialist community with compatible robust fish. Its adult size and uncertain social behaviour make it unsuitable for small aquariums or delicate bottom-dweller communities."},
+    "southAfricaLegal":"Current South African import, possession, transport and invasive-species status has not been verified. Check current official requirements before acquisition or movement; never release aquarium fish.",
+    "unresolved":["Resolve the secondary Pseudacanthicus versus specialist Pseudancistrus genus discrepancy.","Confirm adult size and captive growth rate.","Verify current, substrate, GH, KH and TDS preferences.","Establish the natural diet and appropriate captive dietary proportions.","Obtain captive breeding and fry-care observations and confirm South African legal status."],
+    "sources":[
+      {"label":"Welsfans — Pseudancistrus sp. L383","url":"https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=467"},
+      {"label":"Welsfans — Pseudancistrus genus listings for L383","url":"https://www.suedamerikafans.de/en/wels-datenbank/welsgattung/?gattung_name=Pseudancistrus"},
+      {"label":"L-Welse — L-number index 301–400","url":"https://www.l-welse.com/index.php?page=l4"}
+    ],
+    "feedingNotes":[
+      "Adult feeding frequency: Offer one measured daily plant-rich feeding as a practical starting point; adjust to body condition and waste.",
+      "Juvenile feeding frequency: Provide small daily meals during growth and monitor body condition.",
+      "Fry feeding frequency: No verified L383-specific fry schedule or first-food protocol was found.",
+      "Suitable food types: Use plant-rich sinking foods, vegetable matter and a balanced complete loricariid diet.",
+      "Feeding behaviour and method: Place foods on the bottom near stable rockwork and sheltered retreats and observe actual grazing.",
+      "Portion sizes: No measured L383 ration is available; begin modestly and adjust to condition and leftovers.",
+      "Feeding access in community aquariums: Provide multiple feeding locations so other bottom-dwellers do not monopolise food.",
+      "Leftover food and removal: Remove uneaten vegetables and prepared foods promptly and siphon waste from the substrate.",
+      "Signs of underfeeding: Progressive thinning, hollow abdomen, poor growth, reduced activity or repeated failure to reach food.",
+      "Signs of overfeeding: Persistent leftovers, bloating, excess waste, fouled substrate or deteriorating water quality."
+    ]
+  }),
+  'pleco-l384': createPlecoResearchDraft({
+    "id":"pleco-l384","reviewedOn":"2026-12-28",
+    "identification":"Trombetas Baryancistrus — Baryancistrus quilombola de Oliveira & Rapp Py-Daniel, 2025, formerly traded as Baryancistrus sp. L384. The formal 2025 description confirms L384 as this species. It has a dark green-to-grey body with large irregular orange-red spots and is distinct from other spotted Baryancistrus by diagnostic anatomical characters.",
+    "adultSizeAndFootprint":"The formal description reports a largest examined specimen of 223.7 mm standard length; standard length must not be mistaken for total length. Aquarium references give about 25 cm total length, while one specialist database reports over 30 cm. Plan for at least 25–30+ cm and a minimum 150 cm aquarium footprint until better captive growth data are available. No sex-specific size difference is established.",
+    "originAndHabitat":"Known from the Rio Trombetas basin, including Cachoeira Porteira, Cachoeira Vira-Mundo, Cachoeira Enseada and tributaries such as Igarapé Caxipacoré, Pará, Brazil. Collection records and aquarium references describe shallow, fast-flowing rocky reaches and clear water.",
+    "waterAndStability":"Aquarium references give 26–30°C and pH 5.0–7.0. The formal description does not provide a complete species-specific aquarium chemistry range; GH, KH, TDS and conductivity targets remain unknown. Prioritise stable, clean and highly oxygenated freshwater.",
+    "flowOxygenSubstrate":"Provide strong, well-oxygenated flow, substantial biological filtration, stable rocks and broad open swimming/bottom space. Its collection habitat includes shallow rapids and waterfall rocks; do not keep it in stagnant, poorly oxygenated conditions.",
+    "socialBehaviour":"Species-specific captive social observations and territoriality are not established. Provide several retreats and enough floor area for more than one fish only if adult size and behaviour can be accommodated. Do not assume it is peaceful or group-oriented from genus alone.",
+    "dietAndHealth":"No direct species-specific diet study has been published. Its oral-disc morphology and fast-flowing rocky habitat suggest a periphyton/biofilm grazing role, but this is an evidence-based inference, not a measured diet. Offer a varied grazer-oriented sinking diet and monitor body condition; do not rely on algae alone.",
+    "lifespanGrowthSourcing":"The 2025 taxonomic paper assigns the species Least Concern under IUCN 2024 criteria, although some hobby databases still list it as Not Evaluated; preserve this source-status discrepancy. No dependable captive lifespan or growth curve was found. Current South African legal status and local availability are unverified.",
+    "breeding":"No field or captive breeding observations, nest description, clutch size, incubation duration or fry-rearing protocol were found for B. quilombola. Do not borrow breeding details from other Baryancistrus as confirmed facts.",
+    "communitySuitability":{"verdict":"Conditional","reason":"Only consider it for a large, high-oxygen, fast-flowing specialist aquarium with compatible robust fish. Adult size, specialised habitat and poorly documented captive behaviour make it unsuitable for small community tanks or shrimp-focused setups."},
+    "southAfricaLegal":"Current South African import, possession, transport and invasive-species status has not been verified. Check current official requirements before acquisition or movement; never release aquarium fish.",
+    "unresolved":["Verify the adult total length; published standard-length and aquarium total-length estimates are not directly interchangeable.","Resolve the 25 cm versus over-30 cm aquarium size reports using verified captive specimens.","Confirm water chemistry, current and oxygen targets from live habitat measurements.","Verify the inferred periphyton diet with direct stomach-content or field-feeding data.","Obtain captive behaviour, lifespan and breeding observations.","Confirm the formal IUCN assessment record and current South African import and possession requirements."],
+    "sources":[
+      {"label":"Oliveira & Rapp Py-Daniel (2025) — formal description of Baryancistrus quilombola, Neotropical Ichthyology","url":"https://www.ni.bio.br/1982-0224-2025-0066/"},
+      {"label":"ScotCat — Baryancistrus quilombola / L384","url":"https://www.scotcat.com/loricariidae/baryancistrus_quilombola.htm"},
+      {"label":"Aquarist Atlas — Baryancistrus quilombola","url":"https://www.aquaristatlas.com/plecos/baryancistrus-quilombola/"},
+      {"label":"FishBase — Baryancistrus quilombola","url":"https://www.fishbase.org/summary/71459"}
+    ],
+    "feedingNotes":[
+      "Adult feeding frequency: Offer one measured daily grazer-oriented feeding as a practical starting point; adjust to body condition and waste.",
+      "Juvenile feeding frequency: Provide small daily meals during growth and monitor body condition and grazing activity.",
+      "Fry feeding frequency: No verified Baryancistrus quilombola fry schedule or first-food protocol has been published.",
+      "Suitable food types: Provide varied grazer-oriented sinking foods and vegetable matter; periphyton/biofilm grazing is inferred, not directly measured for this species.",
+      "Feeding behaviour and method: Place food on stable rock surfaces and the bottom in areas of good oxygenation and flow; observe actual intake.",
+      "Portion sizes: No measured species-specific ration is available; begin modestly and adjust to condition, grazing and leftovers.",
+      "Feeding access in community aquariums: Ensure it can graze and reach prepared foods without competition from faster bottom-dwellers.",
+      "Leftover food and removal: Remove uneaten vegetables and prepared foods promptly and maintain clean rock surfaces and substrate.",
+      "Signs of underfeeding: Progressive thinning, hollow abdomen, poor growth, reduced activity or repeated failure to reach food.",
+      "Signs of overfeeding: Persistent leftovers, bloating, excess waste, fouled substrate or deteriorating water quality."
+    ]
+  }),
 };
 
 
