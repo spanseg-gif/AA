@@ -724,4 +724,4 @@ Added a dedicated **Outstanding Work** navigation entry and Project Progress pag
 - **Classification safeguard:** Species naturally occurring across freshwater, brackish and/or marine environments retain those evidenced assignments. Freshwater-only species that merely tolerate salt are not moved into Brackish Water.
 - **Feeding fields:** All ten drafts include the ten distinct feeding sections. Unsupported fry schedules, exact rations and other gaps remain unverified.
 - **Inventory:** 762 unique canonical fish listings; 702 freshwater-assigned, 26 brackish-assigned, 12 marine-assigned and 54 water-type-pending. Water-type assignments overlap.
-- **Status:** Implemented not yet verified. GitHub Actions build, regression tests, Pages deployment, live bundle/inventory/deployed-commit checks and Chromium verification remain pending.
+- **Status:** Completed & verified. Workflow [#52156696934](https://github.com/spanseg-gif/AA/actions/runs/52156696934) passed build, regression tests, type-check, Pages publication, live bundle/inventory/deployed-commit checks and Chromium. Deployed application commit: `bfe6c3c7105a9c2b66ae219fb17b9adcf152849b`.
