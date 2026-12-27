@@ -803,7 +803,7 @@ Sources: [ScotCat — L142/LDA033](https://www.scotcat.com/loricariidae/baryanci
 - **Thousand-spots Pleco** — *Scobinancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l253`
 - **Three Beacon Pleco** — *Leporacanthicus triactis* · Plecos & suckermouth catfish · Freshwater · `pleco-l091`
 - **Thresher Pleco** — *Aphanotorulus emarginatus* · Plecos & suckermouth catfish · Freshwater · `pleco-l011`
-- **Tiger Peckoltia** — *Panaque sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l002`
+- **Tiger Pleco (L002 / L074)** — *Panaqolus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l002`
 - **Tiger Pseudolithoxus** — *Pseudolithoxus tigris* · Plecos & suckermouth catfish · Freshwater · `pleco-l257`
 - **Tigre Panaqolus** — *Panaqolus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l460`
 - **Titanic Pleco** — *Panaque schaeferi* · Plecos & suckermouth catfish · Freshwater · `pleco-l203`
