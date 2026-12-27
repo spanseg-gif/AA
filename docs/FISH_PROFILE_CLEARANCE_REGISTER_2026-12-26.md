@@ -947,7 +947,7 @@ Sources: [ScotCat — L142/LDA033](https://www.scotcat.com/loricariidae/baryanci
 - L024 (Pseudacanthicus pitanga) and L025 (Pseudacanthicus pirarara) remain separate species. L016 Blue-spotted Pleco remains distinct from L031 Peppermint Pleco.
 - All ten profiles use common names for public catalogue titles, retain scientific names inside profiles and contain ten distinct feeding fields. Unknown lifespan, chemistry limits, exact portions, juvenile/fry schedules, breeding details and South African legal status remain explicitly unresolved where evidence is insufficient.
 - Inventory remains 752 unique canonical listings; no fish rows or images were added or removed.
-- Status: implemented on working branch; regression/build/deploy/live verification pending.
+- Historical checkpoint status superseded: **Completed & verified**. Workflow #52121046564 successfully deployed commit `f249f87d58c68f25fe91aaf147d0c025c21dfea6`; all build, regression, Pages, live-bundle/commit and Chromium checks passed.
 
 
 ### Pleco research batch — common-name and identity audit L026–L050 — 27 December 2026
@@ -961,7 +961,7 @@ Sources: [ScotCat — L142/LDA033](https://www.scotcat.com/loricariidae/baryanci
 - Each draft uses the common name as the public title, keeps scientific identification inside the profile, and includes ten separate feeding fields. Unknown lifespan, precise portions, age-specific schedules, detailed fry protocols, chemistry limits and South African legal status remain unresolved where evidence is insufficient.
 - Inventory remains 752 unique canonical fish listings; these are enrichments of existing records, not additional fish rows or images.
 - Commit: `7a90f30552af7a16df51e48fe812cc4ef385c797`.
-- Status: Implemented not yet build/deploy/live verified. Do not mark complete until the workflow and live rendered application pass.
+- Historical checkpoint status superseded: **Completed & verified**. Workflow #52121535377 successfully deployed commit `fc1816315f58690ea91f589c55fa598a159a095b`; regression, type-check, production build, Pages, live-bundle/commit and Chromium checks passed.
 
 - Verification completed: workflow 52121535377 succeeded. Regression/catalogue tests, TypeScript type-check, production build, Pages publication, live bundle/inventory/deployed-commit verification and Chromium rendering all passed for commit `fc1816315f58690ea91f589c55fa598a159a095b`.
 - Status: Completed & verified. Live app: https://spanseg-gif.github.io/AA/ .
@@ -976,7 +976,7 @@ Sources: [ScotCat — L142/LDA033](https://www.scotcat.com/loricariidae/baryanci
 - Both drafts include ten distinct feeding fields. Their profiles preserve locality, source disagreement and uncertainty.
 - Sources consolidated at the bottom of each profile: Seriously Fish (2026 revision), Catfish Codex L052/L168 pages, and AquaInfo's L-number explanation.
 - Commit: `bd84b4fcc4f2d1d2be24f50f2b18d456a2747c74`.
-- Status: Implemented not yet build/deploy/live verified. Await workflow and verify the published app before marking complete.
+- Historical checkpoint status superseded: **Completed & verified**. The L052/L168 profile commit `bd84b4fcc4f2d1d2be24f50f2b18d456a2747c74` is an ancestor of deployed commit `3b3615124aac40537b25a9b17ba5d837cda35e9a`; workflow #52126717024 passed build/tests, Pages, live-bundle/commit and Chromium checks.
 
 
 ### Rio Araguari pleco research batch — L053–L057 — 27 December 2026
@@ -1023,7 +1023,7 @@ Sources: [ScotCat — L142/LDA033](https://www.scotcat.com/loricariidae/baryanci
 - L066 is already an alias on the King Tiger Pleco record and was not created as a separate listing or profile in this batch.
 - Both new drafts include all ten distinct Feeding fields, keep source names only in the bottom References list, and leave unsupported lifespan, water chemistry, fry and South African legal details unresolved.
 - No image licensing or image assignment was changed. Existing image-verification inventory remains unchanged.
-- Status: Implemented; regression/build/Pages/live-site verification pending.
+- Historical checkpoint status superseded: **Completed & verified**. Workflow #52130453234 passed regression/catalogue tests, type-check, production build, Pages, live-site/bundle/commit checks and Chromium launch; deployed commit `39a79374bc6b3a54760fac4674872deef6098f38`.
 
 - L065 Blizzard Cactus Pleco and L067 Yellow-spotted Stream Pleco: **Completed & verified**. Workflow #52130453234 passed regression/catalogue tests, TypeScript check, production build, GitHub Pages publication, live-site/bundle/fish-inventory/deployed-commit checks and Chromium launch. Deployed commit: `39a79374bc6b3a54760fac4674872deef6098f38`.
 
