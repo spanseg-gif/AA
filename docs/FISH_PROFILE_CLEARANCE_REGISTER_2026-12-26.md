@@ -936,4 +936,4 @@ Sources: [ScotCat — L142/LDA033](https://www.scotcat.com/loricariidae/baryanci
 - **Other alias corrections:** LDA26 belongs with L206, not L226; LDA59 is separate from Gold Nugget; LDA33 belongs with L142, not L172.
 - **Additional aliases:** L120/L182, L141/L215, L151/L216 and L104/L162/LDA22 now search to their canonical listings.
 - **Inventory:** 757 → 752 canonical listings; six duplicate rows consolidated and the distinct L233 species added.
-- **Verification:** regression tests, build, deployment and live browser verification pending.
+- **Verification:** <b>Completed & verified.</b> Regression and catalogue-population tests passed; type-check/build passed; GitHub Pages publication passed; live 752-row inventory, aliases and deployed commit passed; Chromium rendering passed. Workflow run 52109908132 (commit `fd5e3845d95c2cf48b5f755f68553a574aff84bc`).
