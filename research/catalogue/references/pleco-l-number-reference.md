@@ -189,8 +189,8 @@ The existing Tiger Pleco record now has a 12-section research draft. L002 and L0
 
 ### L007 Galaxy Pleco
 
-- L007 is retained as Leporacanthicus cf. galaxias associated with the Rio Guamá. L029 is retained separately as Leporacanthicus galaxias, associated with the Tocantins in trade references.
-- Evidence conflicts: Seriously Fish treats L007 as an undescribed cf. form with larger spots, shorter snout and higher dorsal fin; ScotCat discusses the possibility that differences may represent age/size variation and has historically grouped the codes. AA does not merge the records while unresolved.
+- AA now uses one canonical Galaxy Pleco entry for L007/L029. L007 is historically recorded as Leporacanthicus cf. galaxias and associated with the Rio Guamá; L029 is usually listed as L. galaxias. The trade codes remain searchable aliases on the one entry, while reported differences in spots, snout and dorsal-fin profile are preserved as uncertain variation.
+- Evidence conflicts: Seriously Fish treats L007 as an undescribed cf. form with larger spots, shorter snout and higher dorsal fin; ScotCat discusses the possibility that differences may represent age/size variation. AA groups both trade identifiers in one canonical entry by user decision, without claiming that all sources establish formal taxonomic synonymy.
 - L007 sources suggest a size around 25 cm, but do not consistently specify whether this is standard or total length; 26–30°C and carnivorous feeding are reported. Provide strong flow, high oxygen, large base, secure shelters and meaty invertebrate foods. L007-specific breeding evidence remains unresolved.
 - Sources: Seriously Fish, Fauna Tropica, ScotCat species page and factsheet.
 
@@ -230,3 +230,27 @@ The existing Tiger Pleco record now has a 12-section research draft. L002 and L0
 - Do not include L172 as an alias of L142. Historical lists conflict: the 2012 Brazilian ornamental-fish list associates L172 with Leporacanthicus heterodon, while other specialist references question the L172 assignment and distinguish it from L. heterodon. In either case, it is not the L142/LDA033 Baryancistrus.
 - The public L142 entry now carries L142/LDA033 only. L172 remains an unresolved historical identifier and is not routed to the wrong fish profile until its identity is resolved.
 - Sources: ScotCat L142/LDA033 — https://www.scotcat.com/loricariidae/baryancistrus_lda33.htm ; Brazilian 2012 list — https://www.gov.br/ibama/pt-br/centrais-de-conteudo/arquivos/arquivos-pdf/ini-20mpa-mma-20n01-2012-20-20peixes-20ornamentais-20continentais-pdf ; Catfish Codex — https://catfishcodex.com/page-one/leporacanthicus/leporacanthicus-heterodon/
+
+### L127/L207 Lujan's Peckoltia — canonical identity confirmation
+
+- L127 and L207 are the same described species, *Peckoltia lujani*. ScotCat explicitly says both L-numbers were assigned to this species; the 2015 description placed it in Peckoltia.
+- AA uses `pleco-l127` as the one canonical listing. Both L127 and L207 are searchable aliases; do not create a second L207 result.
+- Source: ScotCat — https://www.scotcat.com/factsheets/peckoltia_lujani.htm
+
+### L240/L241 Orinoco Vampire Pleco — catalogue grouping with retained uncertainty
+
+- L240 and L241 are both reported from the upper Orinoco. Fauna Tropica treats them as one variable Leporacanthicus form and notes that many specimens show mixed features; some older code lists still display the identifiers separately.
+- AA uses one canonical entry `pleco-l240` with L240 and L241 aliases. Retain the described spot, body and head-profile differences as variation notes; do not claim a formal scientific synonym has been published.
+- Sources: Fauna Tropica — https://www.faunatropica.eu/animals/fish/loricariidae/leporacanthicus-sp-l240-l241/ ; Welse.net — https://www.welse.net/seiten/l_nummern_liste201bis300.htm
+
+### Repeated common names checked but not merged
+
+- L043 and L045 are distinct Ancistrus forms from the Mana basin and Crique Cacao respectively; they now have separate Mana and Cacao names.
+- L136 is the Demini Angelicus group (L136a/b/c, LDA05/LDA06); it is not the L004 Angelicus population. L158 is similar but not established as a synonym.
+- L461 and L462 are separate Bolivian Ancistrini locality forms from Río El Fuerte and Río Las Cascadas.
+- L048 and L133 are separate Golden Cloud-type records: L048 is the Xingu form and L133 is the described Scobinancistrus pariolispos record.
+- L379 is a Gurupi Hypostomus; L381 is a Gurupi Cochliodon, not another Hypostomus.
+- L319/L323/L324, L429/L489, L405/L498, LDA11/LDA24, L511/L512 and LDA62/LDA87 remain distinct pending species-level evidence; shared river systems or genus labels alone are not synonym evidence.
+- LDA93 is the Purus Ancistrus, not a Manaus locality species. L423 and L531 are distinct Portel-region Ancistrus forms.
+- L227 and L229 are Cochliodon forms from Pucallpa and Requena; they are not Hypostomus. L231 remains the separate Peruvian Hypostomus code.
+- L113 is *Megalancistrus parananus*; L234 is a distinct, provisionally unidentified *Megalancistrus* from the São Francisco system. Historical sources that combined the codes are superseded by the locality-based distinction.
