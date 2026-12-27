@@ -1077,7 +1077,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l004',
-  commonName: 'Angelicus Pleco (L004 / L005)',
+  commonName: 'Angelicus Pleco (L004 / L005 / L028 / L073)',
   scientificName: 'Hypancistrus sp.',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
