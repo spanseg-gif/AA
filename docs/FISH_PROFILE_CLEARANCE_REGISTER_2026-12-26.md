@@ -1055,3 +1055,21 @@ Sources: [ScotCat — L142/LDA033](https://www.scotcat.com/loricariidae/baryanci
 - Identity safeguards: L088, L089 and L111 remain separate Ancistrus forms; L099 remains a separate research candidate while L076/L099 evidence is reconciled; L100 remains distinct from similar L180; L104 and L105 remain separate provisional Panaqolus forms; L106 retains the *Guyanancistrus guahiborum* / former *Hemiancistrus* placement history.
 - Each profile includes the ten distinct feeding fields. No catalogue rows, alias merges or image assignments were added.
 - **Status:** **Completed & verified.** GitHub Actions workflow [#52134459995](https://github.com/spanseg-gif/AA/actions/runs/52134459995) completed successfully for current `main` commit `a2736fb7d52be4d62ed191dde92df0dc4e138bff`. Regression/catalogue tests, type-check, production build, Pages artifact upload/publication, live-site/bundle/fish-inventory/deployed-commit checks and Chromium launch all passed. No catalogue rows, alias merges or image assignments were added.
+
+
+## Pleco research batch — L147–L179 — 27 December 2026
+
+- Enriched ten existing Pleco research records in `src/data/fish-research-profiles.ts`: L147, L148, L149, L154, L156, L159, L166, L170, L175 and L179. No catalogue rows, aliases, image assignments or inventory counts were changed.
+- Common names/descriptive locality names remain the primary profile titles; scientific names and taxonomic history remain inside profile details. All ten profiles contain the ten distinct Feeding fields, and source names/links appear only in each profile's bottom References list.
+- Identity safeguards:
+  - L147 is retained as undescribed `Ancistomus` sp.; older `Peckoltia` placement is preserved as history.
+  - L148 remains `Ancistrus` sp.; locality sources conflict between the middle Orinoco/Puerto Ayacucho and the Manacapuru label. The earlier invalidated Chaetostoma allocation is not reused.
+  - L149 remains a separate undescribed Ancistrus form.
+  - L156 remains Cametá Ancistrus sp.; L159 is the formally described `Ancistrus luzia`.
+  - L154 is the large Orinoco Sailfin Catfish, `Pterygoplichthys multiradiatus`; invasive introductions elsewhere are flagged, but South African legal status remains unverified.
+  - L166 is documented as the obsolete historical code for `Hypostomus carinatus`; it must not become a duplicate species listing.
+  - L170 remains undescribed `Peckoltia` sp.; no LDA61 merge is assumed.
+  - L175 remains code-only and not assessed because references conflict between `Oligancistrus` and `Spectracanthicus`.
+  - L179 remains undescribed `Pseudacanthicus` sp., reported above 40 cm; ordinary community suitability is No.
+- L158 was deliberately held out of this batch because sources disagree whether it is a separate form or part of the L136/LDA5/LDA6 complex. No alias or merge was made. L131 also remains unresolved and excluded pending identity reconciliation.
+- Profile source commit: `bcd5ab4ce9192385e1684ada076a8e3d1ff4deb0`. Status: **Implemented not yet verified** pending regression/catalogue tests, type-check/build, GitHub Pages publication, live inventory/deployed-commit checks and Chromium verification.
