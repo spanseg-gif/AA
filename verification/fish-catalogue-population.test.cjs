@@ -19,16 +19,16 @@ const entries = [...register.matchAll(entryPattern)].map(match => ({
   id: match[5],
 }));
 
-test('fish register contains 758 unique canonical listings', () => {
-  assert.equal(entries.length, 758);
-  assert.equal(new Set(entries.map(entry => entry.id)).size, 758);
-  assert.equal(new Set(entries.map(entry => entry.name)).size, 758);
-  assert.ok(catalogue.includes('fishRegisterEntries.length !== 758') && catalogue.includes('expected 758 unique canonical fish listings'), 'Runtime inventory validation must use the same canonical count as the register');
+test('fish register contains 757 unique canonical listings', () => {
+  assert.equal(entries.length, 757);
+  assert.equal(new Set(entries.map(entry => entry.id)).size, 757);
+  assert.equal(new Set(entries.map(entry => entry.name)).size, 757);
+  assert.ok(catalogue.includes('fishRegisterEntries.length !== 757') && catalogue.includes('expected 757 unique canonical fish listings'), 'Runtime inventory validation must use the same canonical count as the register');
 });
 
 test('water-type assignments and pending identities remain explicit', () => {
   assert.equal(entries.filter(entry => entry.water === 'Water type to confirm').length, 54);
-  assert.equal(entries.filter(entry => entry.water.split(', ').includes('Freshwater')).length, 700);
+  assert.equal(entries.filter(entry => entry.water.split(', ').includes('Freshwater')).length, 699);
   assert.equal(entries.filter(entry => entry.water.split(', ').includes('Brackish')).length, 16);
   assert.equal(entries.filter(entry => entry.water.split(', ').includes('Marine')).length, 7);
   assert.match(catalogue, /waterTypeAssignmentPending: entry\.waterTypes\.length === 0/);
@@ -93,7 +93,7 @@ test('every canonical fish is constructed from the register and receives a photo
   assert.match(app, /<FishPhotoSlot record=\{record\} \/>/);
 });
 
-test('all 758 fish receive the standard 12-category research profile without repeating the field checklist', () => {
+test('all 757 fish receive the standard 12-category research profile without repeating the field checklist', () => {
   const profiles = fs.readFileSync(path.join(root, 'src/data/fish-research-profiles.ts'), 'utf8');
   assert.match(catalogue, /FISH_RESEARCH_PROFILES\[entry\.id\] \|\| \(placement\.subcategory === 'Corydoras & Aspidoras'[\s\S]*?createPendingFishResearchProfile\(entry\.id\)\)/);
   assert.match(catalogue, /researchChecklist: FISH_RESEARCH_CHECKLIST\.map/);
@@ -399,4 +399,10 @@ test('Pleco duplicate identity audit: confirmed aliases resolve to one canonical
   assert.ok(register.includes('Purus Bristlenose (LDA93)'));
   assert.ok(register.includes('Pucallpa Cochliodon (L227)') && register.includes('Requena Cochliodon (L229)'));
   assert.ok(register.includes('Dragon Hi-fin Pleco (L234)') && register.includes('*Megalancistrus sp.*'));
+  assert.ok(entries.some(entry => entry.id === 'pleco-l413' && entry.name === 'Oriental Rubbernose Pleco'));
+  assert.ok(!entries.some(entry => entry.id === 'pleco-l416'));
+  assert.ok(catalogue.includes("'pleco-l413': ['Oriental Rubbernose Pleco', 'Maicuru Rubbernose Pleco', 'Xingu Rubbernose Pleco', 'L413', 'L416']"));
+  assert.ok(!catalogue.includes("'pleco-l416'"));
+  assert.ok(app.includes("{record.scientificName && <em className=\"fish-detail-scientific-name\">{record.scientificName}</em>}"), 'Scientific names must remain visible inside the individual fish profile');
+  assert.doesNotMatch(app, /organism-list-copy[^\n]*record\.scientificName/, 'Catalogue list rows must show common names without scientific names');
 });
