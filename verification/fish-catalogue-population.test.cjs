@@ -193,17 +193,24 @@ test('fish directory exposes all records and selected profiles render their rese
 
 test('cleared fish photo assignments are matched to canonical fish IDs and fully attributed', () => {
   const imageCandidates = JSON.parse(fs.readFileSync(path.join(root, 'src/data/research-image-candidates.json'), 'utf8'));
-  const fishIds = new Set(entries.map(entry => entry.id));
-  const matchedCandidates = Object.entries(imageCandidates).filter(([id]) => fishIds.has(id));
+  const fishEntryById = new Map(entries.map(entry => [entry.id, entry]));
+  const matchedCandidates = Object.entries(imageCandidates).filter(([id]) => fishEntryById.has(id));
   assert.ok(matchedCandidates.length >= 26, `Expected at least 26 cleared fish image candidates; found ${matchedCandidates.length}`);
   for (const [id, candidate] of matchedCandidates) {
     assert.equal(candidate.imageStatus, 'cleared', `${id} is not marked cleared`);
     assert.ok(candidate.imageUrl && candidate.imageSourceUrl && candidate.imageCredit && candidate.imageLicense, `${id} is missing image attribution metadata`);
   }
+  const exactConfirmed = matchedCandidates.filter(([id, candidate]) =>
+    candidate.imageIdentityStatus === 'confirmed_by_user' &&
+    candidate.imageNotes?.includes(`Exact returned observation taxon: ${fishEntryById.get(id).scientificName}.`)
+  );
+  assert.equal(exactConfirmed.length, 25, 'Only exact-taxon, user-confirmed fish images should be applied automatically');
+  assert.ok(!exactConfirmed.some(([id]) => id === 'pleco-l330'), 'The broader Panaque nigrolineatus image must not be assigned to the laurafabianae entry');
+  assert.match(catalogue, /imageCandidateConfirmed[\s\S]*?Exact returned observation taxon/);
+  assert.match(catalogue, /imageUrl: selectedImage\?\.imageUrl/);
   const bronzePreview = fs.readFileSync(path.join(root, 'src/data/fish-preview.ts'), 'utf8');
   assert.match(bronzePreview, /id: 'osteogaster-aenea',[\s\S]*?imageStatus: 'cleared'/);
 });
-
 test('first fish research batch is attached to canonical records with source links and unresolved fields', () => {
   const profiles = fs.readFileSync(path.join(root, 'src/data/fish-research-profiles.ts'), 'utf8');
   const expectedIds = [
