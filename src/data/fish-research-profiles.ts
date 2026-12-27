@@ -4,6 +4,7 @@ import { BRACKISH_FISH_RESEARCH_BATCH_04 } from './brackish-fish-research-batch-
 import { BRACKISH_FISH_RESEARCH_BATCH_05 } from './brackish-fish-research-batch-05';
 import { BRACKISH_FISH_RESEARCH_BATCH_06 } from './brackish-fish-research-batch-06';
 import { BRACKISH_FISH_RESEARCH_BATCH_07 } from './brackish-fish-research-batch-07';
+import { BRACKISH_FISH_RESEARCH_BATCH_08 } from './brackish-fish-research-batch-08';
 export type FishResearchProfile = {
   id: string;
   status: 'researched-draft' | 'research-incomplete';
@@ -4787,6 +4788,10 @@ for (const [id, draft] of Object.entries(BRACKISH_FISH_RESEARCH_BATCH_06)) {
 }
 
 for (const [id, draft] of Object.entries(BRACKISH_FISH_RESEARCH_BATCH_07)) {
+  FISH_RESEARCH_PROFILES[id] = { ...createPendingFishResearchProfile(id), ...draft, id };
+}
+
+for (const [id, draft] of Object.entries(BRACKISH_FISH_RESEARCH_BATCH_08)) {
   FISH_RESEARCH_PROFILES[id] = { ...createPendingFishResearchProfile(id), ...draft, id };
 }
 
