@@ -1,6 +1,6 @@
 # Aquarium Adventures catalogue population register
 
-Last updated: 2026-12-27
+Last updated: 2026-12-28
 
 ## Canonical source
 
@@ -483,3 +483,11 @@ Ten fish were added to the canonical GitHub register with research-incomplete pr
 - Batch 11 remains **Implemented not yet verified**. The ten records and research-incomplete profiles remain in the GitHub source; no claim of public deployment is made.
 - This is one follow-up commit to trigger a clean main-branch deployment attempt. Do not start another batch until this run completes successfully and the live app is checked.
 - Acceptance: build/type-check and catalogue regression checks pass; Pages publish succeeds; live smoke test confirms the deployed commit and app startup; then inspect the Brackish Water catalogue for the ten Batch 11 entries.
+
+
+## Canonical identity reconciliation — L392 / L513 (28 December 2026)
+
+- Specialist species references confirm Ancistrus sp. L392 and L513 refer to the same Gold Star Bristlenose identity. L392 and L513 are now one canonical catalogue entry, keyed as `pleco-l392`.
+- The Madre de Dios (L392) and Las Piedras (L513) locality provenance is retained in the profile and searchable aliases. The separate `pleco-l513` row and duplicate research candidate have been removed; `L513`, `Gold Star Pleco` and `Las Piedras Bristlenose` resolve to `pleco-l392`.
+- Canonical fish inventory: **812 → 811**. Freshwater assignments: **736 → 735**; brackish 73, marine 44 and water-type-pending 54 remain unchanged. Photo slots: **812 → 811**. Cleared fish image assignments remain 27; no image has been newly cleared by this reconciliation.
+- This is a duplicate identity merge, not a deletion of a distinct species. L392 and L513 will not appear as separate listings.
