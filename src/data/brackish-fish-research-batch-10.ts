@@ -184,7 +184,7 @@ export const BRACKISH_FISH_RESEARCH_BATCH_10: Record<string, Draft> = {
   'psammogobius-knysnaensis': profile('psammogobius-knysnaensis', {
     reviewedOn: '2026-12-28',
     identification: 'Knysna Sandgoby — Psammogobius knysnaensis Smith, 1935, family Gobiidae. Also called the Speckled Goby or Speckled Sandgoby in regional estuary literature.',
-    adultSizeAndFootprint: 'A small southern African goby; a reliable species-specific maximum adult length was not consistently established in the sources reviewed. Sexual maturity is reached at a small size, below about 40 mm TL in recent reproductive work. Aquarium footprint and captive growth remain unknown.',
+    adultSizeAndFootprint: 'Maximum recorded length is approximately 60 mm standard length. Sexual maturity is reached at a small size, below about 40 mm TL in recent reproductive work; SL and TL are different measurements. Aquarium footprint and captive growth remain unknown.',
     originAndHabitat: 'Endemic to temperate southern African waters, occurring in estuaries from the Cape region along the south coast. Adults occupy sandy estuary-mouth and channel habitats; it is a major estuarine benthic fish in some systems.',
     waterAndStability: 'Recorded salinity is approximately 2–35, including systems that fall below 5 during prolonged closure. The species occurs and breeds in estuarine and marine waters, but no captive salinity schedule or numeric temperature/pH/hardness targets have been verified.',
     flowOxygenSubstrate: 'Associated with sandy estuary-mouth habitats. It buries itself in sand and may use crab and prawn holes as temporary refuges. Provide stable fine sand and open bottom area in any specialist study; safe substrate depth and aquarium current remain unresolved.',
