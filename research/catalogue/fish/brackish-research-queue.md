@@ -350,3 +350,14 @@ Updated application source: `src/data/brackish-fish-research-batch-08.ts`. All t
 **Inventory:** 792 → 802 unique canonical fish records; water-type assignments now 734 freshwater, 63 brackish, 39 marine and 54 pending (overlapping assignments). Photo slots 802; cleared fish image assignments remain 27. Build, deployment and live verification are pending.
 
 **GitHub files:** `src/data/brackish-fish-research-batch-10.ts`, `src/data/fish-research-profiles.ts`, `docs/FISH_PROFILE_CLEARANCE_REGISTER_2026-12-26.md`, `src/data/aquarium-catalog.ts`, `verification/fish-catalogue-population.test.cjs` and `.github/workflows/deploy.yml`.
+
+
+## Brackish fish research intake — Batch 11 (28 December 2026)
+
+**Status: Implemented in GitHub; build, deployment and live verification pending.** Ten candidate identities were checked against the canonical register and connected to the shared research-profile map. They are Bot River Klipfish (*Clinus spatulatus*), Baldy (*Caffrogobius natalensis*), Barehead Goby (*Caffrogobius nudiceps*), Blackthroat Goby (*Favonigobius melanobranchus*), Tropical Sand Goby (*Favonigobius reichei*), Belly Pipefish (*Hippichthys heptagonus*), Eyebrow Goby (*Oxyurichthys ophthalmonema*), Shadow Goby (*Yongeichthys nebulosus*), Bearded Eelgoby (*Trypauchenopsis intermedia*) and Bellybarred Pipefish (*Hippichthys spicifer*).
+
+The research applied includes verified southern African distribution/habitat records where available, adult size records with TL/SL distinctions retained, natural salinity ranges explicitly separated from captive targets, feeding and reproduction evidence, and explicit unresolved captive-care requirements. Bot River Klipfish is Endangered and excluded from stocking recommendations; Blackthroat Goby has an old Endangered assessment and only one historical local specimen record; Tropical Sand Goby is rare in historical South African records. Shadow Goby has tetrodotoxin in skin and internal organs, recorded as a handling/food-safety warning. The Eyebrow Goby's local occurrence still needs locality-level confirmation. All ten remain research-incomplete, not stocking approvals. No exact-identity licensed images are cleared; South African legal/import/collection status remains unverified.
+
+**Inventory:** 802 → 812 unique canonical fish records. Water-type assignments: 736 freshwater, 73 brackish, 44 marine and 54 pending (overlapping). Photo slots 812; cleared fish image assignments remain 27.
+
+**GitHub files:** `src/data/brackish-fish-research-batch-11.ts`, `src/data/fish-research-profiles.ts`, `docs/FISH_PROFILE_CLEARANCE_REGISTER_2026-12-26.md`, `src/data/aquarium-catalog.ts`, `verification/fish-catalogue-population.test.cjs` and `.github/workflows/deploy.yml`.
