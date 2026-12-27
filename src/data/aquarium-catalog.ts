@@ -228,6 +228,8 @@ const existingFishRecordById = new Map(
     .map(record => [record.id, record] as const),
 );
 const registeredFishAliasOverrides: Record<string, string[]> = {
+  'pleco-l012': ['Gainsboro Pleco', 'Orange-fin Xingu Pleco', 'L012', 'L013'],
+  'pleco-l071': ['Peppermint Bristlenose', 'Dotted Bristlenose', 'White-spotted Bristlenose', 'L071', 'L181', 'L249'],
   'pleco-l127': ["Lujan's Peckoltia", 'L127', 'L207'],
   'pleco-l136': ['Demini Angelicus Pleco', 'L136', 'L136a', 'L136b', 'L136c', 'LDA05', 'LDA06'],
   'pleco-l240': ['Orinoco Vampire Pleco', 'L240', 'L241'],
