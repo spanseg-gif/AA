@@ -2,6 +2,8 @@ import type { FishResearchProfile } from './fish-research-profiles';
 
 type Draft = Omit<FishResearchProfile, 'researchChecklist'>;
 
+const legalPending = 'Current South African import, possession, transport and invasive-species requirements have not been verified against official schedules. Check before acquisition or movement; never release aquarium fish.';
+
 const feeding = [
   'Adult feeding frequency: No species-specific captive schedule was verified. One small, measured evening feeding daily is a practical starting point only; adjust to body condition and uneaten food.',
   'Juvenile feeding frequency: No verified juvenile schedule was found. Offer small, suitably sized meals daily during active growth and confirm that food reaches the fish.',
