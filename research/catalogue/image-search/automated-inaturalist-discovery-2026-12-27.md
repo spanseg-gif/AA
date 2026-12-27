@@ -6,14 +6,14 @@
 
 ## Results
 
-- Catalogue research records scanned: 640
+- Catalogue research records scanned: 646
 - Imported fish records without an image scanned: undefined
 - Imported crustacean records without an image scanned: undefined
-- Records eligible for this pass: 146
-- New image candidates attached to the ID-keyed JSON registry: 0
-- No licensed exact-taxon iNaturalist observation returned: 146
+- Records eligible for this pass: 152
+- New image candidates attached to the ID-keyed JSON registry: 1
+- No licensed exact-taxon iNaturalist observation returned: 151
 - Commons exact-name image candidates attached for human review: 0
-- No matching reusable Commons image found: 146
+- No matching reusable Commons image found: 151
 - Skipped (already has image/candidate, excluded status, or unresolved/non-binomial identity): 494
 - API errors: 0
 

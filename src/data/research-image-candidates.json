@@ -1720,5 +1720,14 @@
     "imageReviewedAt": "2026-12-27",
     "imageNotes": "Discovered individually through the Aquarist Atlas species page for Boraras maculatus. The exact original Wikimedia Commons file was opened and checked: file caption identifies Boraras Maculata/Dwarf Rasbora; author is Atulbhats; file is self-published own work; exact licence is Creative Commons Attribution-ShareAlike 4.0 International. The Commons page provides the original 6000 × 4000 file; app uses the 960 px Wikimedia thumbnail. Credit the photographer, link the file page and CC BY-SA 4.0 licence, and indicate if the image is modified. The photograph visually shows a small orange-red Boraras-like fish with the species-typical flank blotch; species identity is additionally supported by the Commons caption/category and Wikidata depiction statement. No Atlas-hosted copyrighted photo was copied.",
     "imageIdentityStatus": "source_caption_and_structured_data_confirmed"
+  },
+  "cynoglossus-puncticeps": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/428591948/medium.jpeg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/240554889",
+    "imageCredit": "(c) Doreen, some rights reserved (CC BY)",
+    "imageLicense": "CC BY (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-27",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Cynoglossus puncticeps. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
   }
 }
