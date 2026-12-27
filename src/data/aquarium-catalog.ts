@@ -302,6 +302,16 @@ const registeredFishAliasOverrides: Record<string, string[]> = {
   'pleco-l187b': ['Formosa Rubbernose Pleco (L444)', 'L444', 'L187B'],
   'pleco-l455': ['Sacramento Rubbernose Pleco (L456)', 'Sacramento Rubbernose Pleco (L457)', 'L456', 'L457', 'L455', 'Chaetostoma sp. Tiger', 'Chaetostoma sp. Pisqui', 'Chaetostoma sp. Tingo Red'],
   'osteogaster-sp-cw010': ['Gold Laser Cory', 'Orange Laser Cory', 'Orange Laser Corydoras', 'Orange Laser', 'Peru Orange Stripe Cory', 'Peru Orange Stripe', 'CW010'],
+  'pleco-l325': ['Jari Spotted Bristlenose', 'Ancistrus sp. Jari I', 'L325'],
+  'pleco-l327': ['Brilliant Dwarf Bristlenose', 'Ancistrus sp. Jari II', 'L327'],
+  'pleco-l328': ['Green-spotted Plane Pleco', 'Pseudolithoxus sp. L328', 'L328'],
+  'pleco-l329': ['Peru Orange Longtail Pleco', 'Panaqolus cf. nocturnus', 'L329', 'LDA27', 'LDA28'],
+  'pleco-l330': ['Watermelon Pleco', 'Watermelon Royal Pleco', 'Spotted Royal Pleco', 'L330'],
+  'pleco-l331': ['Hypostomus sp. L331', 'L331'],
+  'pleco-l332': ['Parancistrus sp. L332', 'L332'],
+  'pleco-l357': ['Marajó Bristlenose', 'Ancistrus sp. L357', 'L357'],
+  'pleco-l373': ['Anapu Oligancistrus', 'Oligancistrus sp. L373', 'Spectracanthicus sp. L373', 'L373'],
+  'pleco-l374': ['Anapu Tiger Pleco', 'Panaqolus sp. L374', 'L374'],
 };
 
 const registeredFishRecords: CanonicalCatalogueRecord[] = fishRegisterEntries.map(entry => {
