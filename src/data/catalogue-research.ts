@@ -1117,7 +1117,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l009',
-  commonName: 'Smoky Peckoltia',
+  commonName: "Smoky Peckoltia",
   scientificName: 'Peckoltia sp.',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
@@ -1137,7 +1137,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l011',
-  commonName: 'Thresher Pleco',
+  commonName: "Red-fin Thresher Pleco",
   scientificName: 'Aphanotorulus emarginatus',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
@@ -1157,7 +1157,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l014',
-  commonName: 'Goldie Pleco',
+  commonName: "Goldie Pleco",
   scientificName: 'Scobinancistrus aureatus',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
@@ -1167,7 +1167,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l015',
-  commonName: 'Candy Stripe Pleco',
+  commonName: "Candy Stripe Peckoltia",
   scientificName: 'Peckoltia vittata',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
@@ -1177,7 +1177,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l016',
-  commonName: 'Blue-spotted Pleco',
+  commonName: "Blue-spotted Pleco",
   scientificName: 'Spectracanthicus punctatissimus',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
@@ -1187,7 +1187,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l017',
-  commonName: 'Wolverine Pleco',
+  commonName: "Wolverine Pleco",
   scientificName: 'Hopliancistrus wolverine',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
@@ -1207,7 +1207,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l019',
-  commonName: 'Xingu Baryancistrus (L019)',
+  commonName: "Xingu Baryancistrus",
   scientificName: 'Baryancistrus sp.',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
@@ -1217,7 +1217,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l020',
-  commonName: 'Spectracanthicus Pleco (L020)',
+  commonName: "Polka-dot Pleco",
   scientificName: 'Spectracanthicus zuanoni',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
@@ -1237,7 +1237,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l024',
-  commonName: 'Flame Pleco',
+  commonName: "Red-fin Cactus Pleco",
   scientificName: 'Pseudacanthicus pitanga',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
@@ -1247,7 +1247,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l025',
-  commonName: 'Scarlet Pleco',
+  commonName: "Scarlet Cactus Pleco",
   scientificName: 'Pseudacanthicus pirarara',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
