@@ -62,3 +62,39 @@ These three species were already present in the GitHub fish publication register
 - Glass & Gill — What Are L-Numbers? How Pleco Identification Really Works: https://www.glassandgill.co.za/blogs/plecos/what-are-l-numbers
 - Aquarist Atlas — Plecos: https://www.aquaristatlas.com/plecos/
 - AquaInfo — L-Numbers and LDA-numbers? The explanation!: https://aquainfo.nl/en/l-numbers-and-lda-numbers-the-explanation/
+
+## Additional cross-source identity review — 27 December 2026
+
+The following identities are now connected to existing app records or searchable aliases. These are identification updates only; the normal care-profile research remains incomplete until the species-specific evidence is entered in the profile categories.
+
+| Canonical app record | Identity / common name | Codes and aliases added or retained |
+|---|---|---|
+| `pleco-l001` | Gold Spot Pleco — *Pterygoplichthys joselimaianus* | L001; L022 is recorded by AquaInfo as a linked allocation and retained as a searchable historical alias |
+| `pleco-l002` | Tiger Peckoltia / Tiger Pleco — genus unresolved | L002; references differ between *Panaque* sp. and *Panaqolus* sp. |
+| `pleco-l003` | Kieser / Kaiser Pleco — *Baryancistrus* sp. | L003 |
+| `pleco-l004` | Angelicus Pleco — *Hypancistrus* sp. | L004 and L005; AquaInfo describes juvenile/adult forms. L028 and L073 remain separate related forms, not synonyms. |
+| `pleco-l006` | Brown Dot Peckoltia — *Peckoltia oligospila* | L006 |
+| `pleco-l031` | Peppermint Pleco — *Parancistrus nudiventris* | L031, L176, L300, LDA04 and LDA48 |
+| `pleco-l051` | *Hypostomus latifrons* | L051 and L281 |
+| `pleco-l092` | Woodeating Lasiancistrus — *Lasiancistrus tentaculatus* | L092 and L194 |
+| `pleco-l093` | Blue-fin Thresher Pleco — *Isorineloricaria villarsi* | L093 and L195; retain the app's current genus pending a taxonomic synonym check |
+| `pleco-l094` | Cute Pleco — *Aphanotorulus ammophilus* | L094 and L123 |
+| `pleco-l107` | Brilliant Bristlenose — *Ancistrus* sp. | L107 and L184 |
+| `pleco-l260` | Queen Arabesque / Scribble Pleco — *Hypancistrus* sp. | L260 |
+| `pleco-l340` | Mega Clown / Red Zebra Pleco — *Hypancistrus* sp. | L340 and LDA19 |
+
+### Identity cautions retained
+
+- L002 is intentionally kept at code/genus level because the supplied sources disagree on whether it belongs in *Panaque* or *Panaqolus*.
+- L004/L005 are treated as one profile based on the juvenile/adult-form interpretation; they are not two separate species listings.
+- L007 and L029 both currently occur in the app inventory. AquaInfo links them, but the app's L007 record is marked *Leporacanthicus cf. galaxias* while L029 is *Leporacanthicus galaxias*. Keep this as an explicit duplicate-identity review item rather than silently deleting a listing or overwriting the uncertainty marker.
+- L093's generic placement differs between the app's current record and older L-number references. The shared species epithet is not, by itself, sufficient to rewrite the accepted scientific name.
+- L022, L176, L300, L281, L194, L195, L123, L184 and LDA19 are aliases only in this pass; no new fish listing is created for an identifier already linked to an existing species.
+- The supplied AquariumDomain page covers Part 1 (L001–L100), so absence from that page is not evidence that a later L-number is invalid.
+
+### References
+
+- AquariumDomain — Understanding Pleco L-numbers and Complete L-number: Reference List (Part 1, L001–L100): https://www.aquariumdomain.com/blogs/UnderstandingPlecoLNumbersReferenceListPart1.shtml
+- Glass & Gill — What Are L-Numbers? How Pleco Identification Really Works: https://www.glassandgill.co.za/blogs/plecos/what-are-l-numbers
+- Aquarist Atlas — Plecos: https://www.aquaristatlas.com/plecos/
+- AquaInfo — L-Numbers and LDA-numbers? The explanation!: https://aquainfo.nl/en/l-numbers-and-lda-numbers-the-explanation/
