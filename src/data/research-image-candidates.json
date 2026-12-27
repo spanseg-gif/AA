@@ -1729,5 +1729,14 @@
     "imageStatus": "needs_review",
     "imageReviewedAt": "2026-12-27",
     "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Cynoglossus puncticeps. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "pseudomugil-cyanodorsalis": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/764240085/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/415075185",
+    "imageCredit": "(c) Tom Ferguson, some rights reserved (CC BY)",
+    "imageLicense": "CC BY (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-27",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Pseudomugil cyanodorsalis. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
   }
 }
