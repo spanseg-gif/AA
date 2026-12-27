@@ -1322,6 +1322,7 @@ function App() {
                         <li><strong>Check every tankmate.</strong> Confirm that fish, plants, snails, shrimp and other invertebrates can all tolerate the chosen salinity. A species that tolerates brackish water is not automatically compatible with every brackish species.</li>
                       </ol>
                       <p className="beginner-water-note"><strong>Remember:</strong> Low, medium and high brackish are useful descriptions, not universal care targets. Follow verified species-specific evidence, especially for fish that move from brackish juvenile habitats to more marine adult conditions.</p>
+                      <p className="beginner-water-note"><strong>Local listing caution:</strong> Wazeer's brackish category explicitly labels the Arrowhead Puffer and Dwarf Pea Puffer as 100% freshwater. This is why a category heading must never replace checking the individual species' actual water requirements.</p>
                       <div className="beginner-reading-links">
                         <strong>Further reading</strong>
                         <a href="https://www.tropicalaquarium.co.za/threads/brackish-water-an-introduction-and-guide.5546/" target="_blank" rel="noreferrer">Tropical Aquariums SA — Brackish water introduction (community guide, 2010)</a>
