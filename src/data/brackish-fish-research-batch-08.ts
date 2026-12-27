@@ -1,3 +1,4 @@
+// Evidence audit applied 2026-12-28; see research/catalogue/fish/brackish-batch-08-research-audit-2026-12-28.md. All ten records intentionally remain research-incomplete.
 import type { FishResearchProfile } from './fish-research-profiles';
 
 type Draft = Omit<FishResearchProfile, 'researchChecklist'>;
