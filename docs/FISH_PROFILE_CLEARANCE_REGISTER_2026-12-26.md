@@ -4,7 +4,7 @@ Date: 2026-12-26
 
 ## Allocation target
 
-**765 unique fish listings** are recorded below. This complete inventory is the authoritative name-and-placement list for the next research phase; it deliberately contains no care profiles or stocking advice. The application now reads this inventory directly, validates all 765 IDs as unique during the build, and creates one live catalogue entry per register row.
+**767 unique fish listings** are recorded below. This complete inventory is the authoritative name-and-placement list for the next research phase; it deliberately contains no care profiles or stocking advice. The application now reads this inventory directly, validates all 767 IDs as unique during the build, and creates one live catalogue entry per register row.
 
 ## Application allocation rules
 
@@ -35,21 +35,21 @@ Ten new canonical fish listings were added after checking the GitHub inventory a
 
 | Register inventory check | Records | Result |
 |---|---:|---|
-| Complete fish inventory rows | 765 | Parsed directly from this register by the app |
-| Unique catalogue IDs | 765 | No repeated IDs |
-| Unique common-name titles | 765 | No repeated titles |
+| Complete fish inventory rows | 767 | Parsed directly from this register by the app |
+| Unique catalogue IDs | 767 | No repeated IDs |
+| Unique common-name titles | 767 | No repeated titles |
 | Category groups | 31 | Listed through the water-type/category navigation |
-| **Live fish catalogue target** | **765** | **One listing per register row** |
+| **Live fish catalogue target** | **767** | **One listing per register row** |
 
 - Fish requiring water-type assignment: **54**; these remain visible in the Fresh Water review directory with **Water type to confirm**.
-- Freshwater-assigned records: **707**; records may also carry brackish or marine occurrence.
-- Brackish-assigned records: **28**; Marine-assigned records: **14**.
+- Freshwater-assigned records: **709**; records may also carry brackish or marine occurrence.
+- Brackish-assigned records: **30**; Marine-assigned records: **15**.
 - Corydoras & Aspidoras group: **51** listings (23 existing + 28 identity-checked additions).
-- All 765 fish have a photo slot in the listing and individual entry.
+- All 767 fish have a photo slot in the listing and individual entry.
 
 ## Water-type menu rule — 2026-12-26
 
-The public browsing menu must remain organised through the three separate water-type entry points: **Fresh Water, Marine Water and Brackish Water**. Do not add a cross-water **All Fish Listings** option to the freshwater group menu; the user has explicitly asked for that duplicate/confusing menu option to be removed. Keep the canonical 765-record inventory in the GitHub source register, and show records only through the appropriate water-type/category directory rules. Water-type-pending fish may remain in the freshwater review directory with their status clearly labelled; this does not make them confirmed freshwater fish.
+The public browsing menu must remain organised through the three separate water-type entry points: **Fresh Water, Marine Water and Brackish Water**. Do not add a cross-water **All Fish Listings** option to the freshwater group menu; the user has explicitly asked for that duplicate/confusing menu option to be removed. Keep the canonical 767-record inventory in the GitHub source register, and show records only through the appropriate water-type/category directory rules. Water-type-pending fish may remain in the freshwater review directory with their status clearly labelled; this does not make them confirmed freshwater fish.
 
 Acceptance conditions:
 - The three water-type entry points remain distinct.
@@ -1161,3 +1161,19 @@ Three new canonical fish listings and research-incomplete profiles were added af
 The Banded Banjo is primarily associated with brackish estuarine habitat but also has freshwater records; salt is not essential in captivity. Both blue-eyes are naturally associated with mangrove and saline creek habitats, but are euryhaline and have freshwater records. Neon Blue-eye has published aquarium-care guidance; Inconspicuous Blue-eye is rare and delicate in captivity and is marked **not suitable for routine community stocking** pending better captive evidence. No exact-identity reusable photographs were cleared; all three retain no-image status. South African legal/import status remains unverified.
 
 The previous verified inventory was 762 unique rows. This batch adds three new unique IDs and common names, bringing the canonical register to **765 rows**. Water-type assignments now count 707 freshwater, 28 brackish and 14 marine, with 54 pending; assignments overlap. Reserved photo slots increase to 765, but the number of cleared image assignments does not increase. Cleared image assignments remain 27 before and after this batch. Deployment verification is **Completed & verified** in [GitHub Actions run #1692](https://github.com/spanseg-gif/AA/actions/runs/52170613598), source commit `4a2506b92ce36a8b3e5f327a271775ecb807d205`; regression tests (43/43), TypeScript/Vite build, Pages publication, live inventory/deployed-commit checks and Chromium launch all passed.
+
+
+## Brackish fish intake and profile batch 06 — 27 December 2026
+
+Two additional unique species were added after checking canonical identities and natural habitat evidence:
+
+- **Colombian Shark Catfish** — *Ariopsis seemanni* · Other brackish fish · Freshwater, Brackish, Marine · `ariopsis-seemanni`
+- **Elegant Paradise Fish** — *Polynemus multifilis* · Other brackish fish · Freshwater, Brackish · `polynemus-multifilis`
+
+The Colombian Shark Catfish is a large eastern Pacific sea catfish associated with coastal brackish/marine waters and river systems; juveniles move upstream into freshwater while adults return toward coastal habitat. It reaches approximately 44.4 cm TL, requires exceptional facilities and has venomous fin spines. Its suitability verdict is **No** for routine home aquariums.
+
+The Elegant Paradise Fish is recorded from lower rivers and estuaries in Thailand and Indonesia, over sandy or muddy bottoms. Maximum published size is approximately 28 cm SL and its wild diet includes crustaceans and small fishes. Reliable species-specific captive water parameters, tank footprint and breeding guidance remain unavailable; its suitability verdict is **No** for routine home aquariums pending practical lifelong-care evidence.
+
+Both entries include the ten Feeding fields, bottom-only References and unresolved research tasks. Neither has an exact-identity reusable image cleared. South African legal/import status remains unverified. These are educational research records, not stocking approvals.
+
+**Inventory change:** 765 → 767 unique canonical fish rows. Water-type assignments are now 709 freshwater, 30 brackish, 15 marine and 54 pending (assignments overlap). Reserved fish photo slots increase to 767; cleared image assignments remain 27. Batch 06 is implemented in `src/data/brackish-fish-research-batch-06.ts` and connected to `src/data/fish-research-profiles.ts`. Build, deployment and live verification are pending.
