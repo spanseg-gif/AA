@@ -215,9 +215,9 @@ const fishRegisterEntries = fishRegisterMarkdown.split(/\r?\n/).flatMap(line => 
     id: match[5],
   }];
 });
-// 27 Dec 2026: Brackish/estuarine Batch 08 expanded the GitHub-only canonical register to 780 unique fish.
-if (fishRegisterEntries.length !== 780 || new Set(fishRegisterEntries.map(entry => entry.id)).size !== fishRegisterEntries.length) {
-  throw new Error('Fish register inventory failed validation: expected 780 unique canonical fish listings.');
+// 28 Dec 2026: Pleco locality-form audit added separate L028 and L073 population records; register now has 782 unique fish.
+if (fishRegisterEntries.length !== 782 || new Set(fishRegisterEntries.map(entry => entry.id)).size !== fishRegisterEntries.length) {
+  throw new Error('Fish register inventory failed validation: expected 782 unique canonical fish listings.');
 }
 
 // The GitHub fish register is the authoritative publication inventory.
@@ -276,7 +276,9 @@ const registeredFishAliasOverrides: Record<string, string[]> = {
   'pleco-l471': ['Mini Snowball Pleco', 'Ventuari Contradens Hypancistrus', 'L471'],
   'pleco-l001': ['Gold Spot Pleco', 'L001', 'L022'],
   'pleco-l003': ['Kieser Pleco', 'Kaiser Pleco', 'L003'],
-  'pleco-l004': ['Angelicus Pleco', 'Portel Angelicus Pleco', 'L004', 'L005', 'L028', 'L073'],
+  'pleco-l004': ['Angelicus Pleco', 'Tocantins Angelicus Pleco', 'L004', 'L005'],
+  'pleco-l028': ['Guamá Angelicus Pleco', 'L028'],
+  'pleco-l073': ['Portel Angelicus Pleco', 'L073'],
   'pleco-l007': ['Galaxy Pleco', 'Galaxy Vampire Pleco', 'Tusken Pleco', 'L007', 'L029'],
   'pleco-l018': ['Gold Nugget Pleco', 'L018', 'L085', 'L177', 'LDA060'],
   'pleco-l031': ['Peppermint Pleco', 'L031', 'L176', 'L300', 'LDA04', 'LDA48'],
