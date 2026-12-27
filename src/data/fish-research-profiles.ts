@@ -7,6 +7,7 @@ import { BRACKISH_FISH_RESEARCH_BATCH_07 } from './brackish-fish-research-batch-
 import { BRACKISH_FISH_RESEARCH_BATCH_08 } from './brackish-fish-research-batch-08';
 import { BRACKISH_FISH_RESEARCH_BATCH_09 } from './brackish-fish-research-batch-09';
 import { BRACKISH_FISH_RESEARCH_BATCH_10 } from './brackish-fish-research-batch-10';
+import { FRESHWATER_FISH_RESEARCH_BATCH_01 } from './freshwater-fish-research-batch-01';
 export type FishResearchProfile = {
   id: string;
   status: 'researched-draft' | 'research-incomplete';
@@ -5253,3 +5254,9 @@ FISH_RESEARCH_PROFILES['pleco-l290'] = createPlecoResearchDraft({
   "sources":[{"label":"Eschmeyer's Catalog of Fishes — *Aphanotorulus horridus*","url":"https://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatget.asp?spid=5128"},{"label":"ScotCat — *Aphanotorulus horridus* / L290 and L291","url":"https://www.scotcat.com/loricariidae/aphanotorulus_horridus.htm"},{"label":"Welsfans — *Aphanotorulus horridus* L290","url":"https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=381"},{"label":"FishBase — *Aphanotorulus horridus*","url":"https://www.fishbase.org/summary/48914"},{"label":"Ray & Armbruster (2016) — revision of *Isorineloricaria* and *Aphanotorulus*","url":"https://www.mapress.com/zt/article/view/zootaxa.4072.5.1"}],
   "feedingNotes":["Adult feeding frequency: Offer one deliberate daily feeding as a practical starting point; adjust to adult condition, food type and water quality.","Juvenile feeding frequency: Provide small daily meals appropriate to growth; no L290-specific juvenile schedule was verified.","Fry feeding frequency: No verified L290/L291 fry schedule or first-food protocol was found.","Suitable food types: Provide varied sinking foods with vegetable matter and suitable frozen/live animal foods.","Feeding behaviour and method: Distribute food across the bottom and observe actual intake; large fish require reliable access without competition.","Portion sizes: No measured L290-specific ration is available. Adjust to body condition, leftovers and the substantial waste load.","Feeding access in community aquariums: Ensure the fish can access adequate food without excluding smaller bottom-dwellers; do not keep with prey-sized livestock.","Leftover food and removal: Remove uneaten prepared and frozen foods promptly and maintain rigorous substrate cleaning and filtration.","Signs of underfeeding: Progressive thinning, hollow abdomen, poor growth, reduced activity or repeated failure to reach food.","Signs of overfeeding: Persistent leftovers, bloating, excess waste, fouled substrate or deteriorating water quality."]
 });
+
+
+// Freshwater fish research batch 01 — six existing canonical catalogue identities, researched 28 December 2026.
+for (const [id, draft] of Object.entries(FRESHWATER_FISH_RESEARCH_BATCH_01)) {
+  FISH_RESEARCH_PROFILES[id] = { ...createPendingFishResearchProfile(id), ...draft, id };
+}
