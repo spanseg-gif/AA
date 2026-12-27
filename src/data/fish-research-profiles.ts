@@ -868,6 +868,33 @@ export function createCorydoradinaeResearchProfile(id: string): FishResearchProf
 const legalPending = 'South African import, possession, collection and invasive-species requirements have not yet been checked against current official schedules for this species.';
 
 export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
+  'pleco-l102': {
+    ...createPendingFishResearchProfile('pleco-l102'),
+    reviewedOn: '2026-12-27',
+    identification: 'Snowball Pleco — Hypancistrus cf. inspector, Loricariidae. AquaInfo lists L102 as Hypancistrus inspector from the Rio Negro, while the Glass & Gill review cautions that the Rio Negro L102 trade form should not automatically be equated with the named H. inspector population. Retain cf. and treat the identification as provisional.',
+    sources: [
+      { label: 'Glass & Gill — Snowball Plecos: Why the L-Number Matters More Than the Name', url: 'https://www.glassandgill.co.za/blogs/plecos/snowball-pleco-l-number-identification' },
+      { label: 'AquaInfo — L-Numbers and LDA-numbers', url: 'https://aquainfo.nl/en/l-numbers-and-lda-numbers-the-explanation/' }
+    ]
+  },
+  'pleco-l201': {
+    ...createPendingFishResearchProfile('pleco-l201'),
+    reviewedOn: '2026-12-27',
+    identification: 'Spotted Hypancistrus — Hypancistrus sp. L201, Loricariidae. AquaInfo identifies L201 as Hypancistrus contradens from the Orinoco/Casiquiare region, while Glass & Gill treats it as a distinct code-identified spotted Hypancistrus form that is often confused with H. contradens. Keep the code-based name pending stronger evidence; do not silently apply the species name.',
+    sources: [
+      { label: 'Glass & Gill — Snowball Plecos: Why the L-Number Matters More Than the Name', url: 'https://www.glassandgill.co.za/blogs/plecos/snowball-pleco-l-number-identification' },
+      { label: 'AquaInfo — L-Numbers and LDA-numbers', url: 'https://aquainfo.nl/en/l-numbers-and-lda-numbers-the-explanation/' }
+    ]
+  },
+  'pleco-l471': {
+    ...createPendingFishResearchProfile('pleco-l471'),
+    reviewedOn: '2026-12-27',
+    identification: 'Mini Snowball Pleco — Hypancistrus sp. L471, Loricariidae. The code identifies a small, undescribed Hypancistrus form associated in the specialist comparison with the Ventuari region. Retain the genus-level identification; the reported small adult size must be checked against further specialist evidence before being used as a tank-planning guarantee.',
+    sources: [
+      { label: 'Glass & Gill — Snowball Plecos: Why the L-Number Matters More Than the Name', url: 'https://www.glassandgill.co.za/blogs/plecos/snowball-pleco-l-number-identification' },
+      { label: 'Aquarist Atlas — Plecos', url: 'https://www.aquaristatlas.com/plecos/' }
+    ]
+  },
   'pleco-l001': {
     ...createPendingFishResearchProfile('pleco-l001'),
     reviewedOn: '2026-12-27',
