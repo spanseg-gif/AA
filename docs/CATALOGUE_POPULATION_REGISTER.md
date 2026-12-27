@@ -475,3 +475,11 @@ Ten fish were added to the canonical GitHub register with research-incomplete pr
 - GitHub register: 802 → 812 unique canonical fish records. Water-type assignments: 736 freshwater, 73 brackish, 44 marine and 54 pending (overlapping). Photo slots 812; cleared fish image assignments remain 27.
 - Runtime inventory validation, regression coverage and deployment smoke-test expectations updated to 812. Build, deployment and live verification are pending.
 - Live app: https://spanseg-gif.github.io/AA/.
+
+
+## Batch 11 deployment retry checkpoint — 28 December 2026
+
+- The initial Actions run for commit `f64ea3f3c35dd90d8b1e77dfa18bc8eac1a9573d` (run #1817, ID `52183911371`) completed with conclusion **cancelled**. It did not produce a successful build/deployment/live-verification result.
+- Batch 11 remains **Implemented not yet verified**. The ten records and research-incomplete profiles remain in the GitHub source; no claim of public deployment is made.
+- This is one follow-up commit to trigger a clean main-branch deployment attempt. Do not start another batch until this run completes successfully and the live app is checked.
+- Acceptance: build/type-check and catalogue regression checks pass; Pages publish succeeds; live smoke test confirms the deployed commit and app startup; then inspect the Brackish Water catalogue for the ten Batch 11 entries.
