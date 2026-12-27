@@ -1,4 +1,5 @@
 import { BRACKISH_FISH_RESEARCH_BATCH_02 } from './brackish-fish-research-batch-02';
+import { BRACKISH_FISH_RESEARCH_BATCH_03 } from './brackish-fish-research-batch-03';
 export type FishResearchProfile = {
   id: string;
   status: 'researched-draft' | 'research-incomplete';
@@ -4762,6 +4763,10 @@ FISH_RESEARCH_PROFILES['pleco-l210'] = createPlecoResearchDraft({
 
 
 for (const [id, draft] of Object.entries(BRACKISH_FISH_RESEARCH_BATCH_02)) {
+  FISH_RESEARCH_PROFILES[id] = { ...createPendingFishResearchProfile(id), ...draft, id };
+}
+
+for (const [id, draft] of Object.entries(BRACKISH_FISH_RESEARCH_BATCH_03)) {
   FISH_RESEARCH_PROFILES[id] = { ...createPendingFishResearchProfile(id), ...draft, id };
 }
 
