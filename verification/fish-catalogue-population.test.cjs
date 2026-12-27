@@ -55,7 +55,7 @@ test('confirmed duplicate allocations remain searchable aliases on canonical rec
     "'pleco-l107': ['Brilliant Bristlenose', 'L107', 'L184']",
     "'pleco-l340': ['Mega Clown Pleco', 'Red Zebra Pleco', 'L340', 'LDA19']",
     "'pleco-l002': ['Tiger Pleco', 'Tiger Peckoltia', 'Tiger Panaque', 'L002', 'L074']",
-    "'hypancistrus-seideli-l333': ['King Tiger Pleco', 'L66', 'L066', 'L236', 'L287', 'L333', 'L399', 'L400'],
+    "'hypancistrus-seideli-l333': ['King Tiger Pleco', 'L66', 'L066', 'L236', 'L287', 'L333', 'L399', 'L400']",
     "'pleco-l009': ['Smoky Peckoltia', 'L009']",
     "'pleco-l011': ['Red-fin Thresher Pleco', 'Thresher Pleco', 'L011', 'L035', 'L108', 'L116']",
     "'pleco-l014': ['Goldie Pleco', 'Sunshine Pleco', 'L014']",
@@ -65,7 +65,7 @@ test('confirmed duplicate allocations remain searchable aliases on canonical rec
     "'pleco-l019': ['Xingu Baryancistrus', 'L019']",
     "'pleco-l020': ['Polka-dot Pleco', 'L020', 'L354']",
     "'pleco-l024': ['Red-fin Cactus Pleco', 'Flame Pleco', 'L024', 'LDA118']",
-    "'pleco-l025': ['Scarlet Cactus Pleco', 'Scarlet Pleco', 'L025']"" 
+    "'pleco-l025': ['Scarlet Cactus Pleco', 'Scarlet Pleco', 'L025']"
   ];
   for (const alias of requiredAliases) assert.ok(catalogue.includes(alias), `Missing alias mapping: ${alias}`);
   for (const removedId of ['pleco-l172', 'pleco-l370', 'pleco-l485', 'pleco-l291', 'pleco-l161', 'pleco-l444', 'pleco-l456', 'pleco-l457']) {
