@@ -1147,7 +1147,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l012',
-  commonName: 'Gainsboro Pleco',
+  commonName: 'Gainsboro Pleco (L012 / L013)',
   scientificName: 'Ancistomus feldbergae',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
@@ -1637,7 +1637,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l071',
-  commonName: 'Ancistrus Pleco (L071)',
+  commonName: 'Peppermint Bristlenose (L071 / L181 / L249)',
   scientificName: 'Ancistrus sp.',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
