@@ -165,7 +165,7 @@ export const BRACKISH_FISH_RESEARCH_BATCH_08: Record<string, Draft> = {
     unresolved: ['Verify captive temperature, pH, GH, KH, TDS and long-term salinity requirements.', 'Confirm minimum footprint and whether solitary housing is necessary.', 'Establish long-term diet, feeding frequency, lifespan and disease sensitivities.', 'Wild reproductive biology is documented, but captive spawning, egg care and fry-rearing methods remain unverified.', 'Check South African import, possession and invasive-species requirements.', 'No exact-identity image with a verified AA reuse licence has been cleared.'],
     sources: [
       { label: 'PubMed — First reference on reproductive biology of Butis koilomatodon in Mekong Delta, Vietnam', url: 'https://pubmed.ncbi.nlm.nih.gov/37170320/' },
-      { label: 'FishBase — Butis koilomatodon', url: 'https://www.fishbase.org/summary/Butis-koilomatodon.html' }
+      { label: 'FishBase — Butis koilomatodon', url: 'https://www.fishbase.org/summary/Butis-koilomatodon.html' },
       { label: 'Aquarium Glaser — Butis koilomatodon', url: 'https://www.aquariumglaser.de/en/25-perchlike-fishes/25f-perchlike-fishes-6-gobies/butis_koilomatodon_en/' },
       { label: 'Fishes of Andaman Sea — Butis koilomatodon', url: 'https://www.kahaku.go.jp/research/db/zoology/Fishes_of_Andaman_Sea/contents/eleotridae/02.html' }
     ],
