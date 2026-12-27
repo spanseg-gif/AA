@@ -9,6 +9,7 @@ import { BRACKISH_FISH_RESEARCH_BATCH_09 } from './brackish-fish-research-batch-
 import { BRACKISH_FISH_RESEARCH_BATCH_10 } from './brackish-fish-research-batch-10';
 import { BRACKISH_FISH_RESEARCH_BATCH_11 } from './brackish-fish-research-batch-11';
 import { FRESHWATER_FISH_RESEARCH_BATCH_01 } from './freshwater-fish-research-batch-01';
+import { FRESHWATER_FISH_RESEARCH_BATCH_02 } from './freshwater-fish-research-batch-02';
 export type FishResearchProfile = {
   id: string;
   status: 'researched-draft' | 'research-incomplete';
@@ -5759,5 +5760,11 @@ FISH_RESEARCH_PROFILES['pleco-l290'] = createPlecoResearchDraft({
 
 // Freshwater fish research batch 01 — six existing canonical catalogue identities, researched 28 December 2026.
 for (const [id, draft] of Object.entries(FRESHWATER_FISH_RESEARCH_BATCH_01)) {
+  FISH_RESEARCH_PROFILES[id] = { ...createPendingFishResearchProfile(id), ...draft, id };
+}
+
+
+// Freshwater fish research batch 02 — ten existing canonical cichlid identities, researched 28 December 2026.
+for (const [id, draft] of Object.entries(FRESHWATER_FISH_RESEARCH_BATCH_02)) {
   FISH_RESEARCH_PROFILES[id] = { ...createPendingFishResearchProfile(id), ...draft, id };
 }
