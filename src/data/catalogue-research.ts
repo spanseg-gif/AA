@@ -815,7 +815,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   scientificName: "Sturisomatichthys panamensis",
   category: 'Fish',
   subcategory: 'Whiptails & twig catfish',
-  waterTypes: ['Freshwater', 'Brackish'],
+  waterTypes: ['Freshwater'],
   imageUrl: "https://commons.wikimedia.org/wiki/Special:FilePath/Sturisoma_panamense.jpg?width=900",
   imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Sturisoma_panamense.jpg",
   imageCredit: "OpenCage",
