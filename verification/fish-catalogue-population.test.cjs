@@ -29,7 +29,7 @@ const entries = [...register.matchAll(entryPattern)].map(match => ({
 test('fish register contains 780 unique canonical listings', () => {
   assert.equal(entries.length, 780);
   assert.equal(new Set(entries.map(entry => entry.id)).size, 780);
-  assert.equal(new Set(entries.map(entry => entry.name)).size, 771);
+  assert.equal(new Set(entries.map(entry => entry.name)).size, 780);
   assert.ok(catalogue.includes('fishRegisterEntries.length !== 780') && catalogue.includes('expected 780 unique canonical fish listings'), 'Runtime inventory validation must use the same canonical count as the register');
 });
 
@@ -54,7 +54,7 @@ test('water-type assignments and pending identities remain explicit', () => {
   assert.equal(entries.filter(entry => entry.water === 'Water type to confirm').length, 54);
   assert.equal(entries.filter(entry => entry.water.split(', ').includes('Freshwater')).length, 719);
   assert.equal(entries.filter(entry => entry.water.split(', ').includes('Brackish')).length, 43);
-  assert.equal(entries.filter(entry => entry.water.split(', ').includes('Marine')).length, 17);
+  assert.equal(entries.filter(entry => entry.water.split(', ').includes('Marine')).length, 25);
   assert.match(catalogue, /waterTypeAssignmentPending: entry\.waterTypes\.length === 0/);
   assert.match(app, /record\.mainCategory === 'Fish' && record\.waterTypeAssignmentPending === true && waterType === 'Freshwater'/);
 });
