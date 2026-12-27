@@ -868,6 +868,17 @@ export function createCorydoradinaeResearchProfile(id: string): FishResearchProf
 const legalPending = 'South African import, possession, collection and invasive-species requirements have not yet been checked against current official schedules for this species.';
 
 export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
+  'hypancistrus-seideli-l333': {
+    ...createPendingFishResearchProfile('hypancistrus-seideli-l333'),
+    reviewedOn: '2026-12-27',
+    identification: 'King Tiger Pleco — Hypancistrus seideli, Loricariidae; formally described in 2025 from the Rio Xingu. L066, L236, L287, L333, L399 and L400 are documented trade forms/phenotypes assigned to this species. Pattern and body shape vary with age and form, so retain the original L-code as a searchable alias and preserve captive-line identity. Do not add L470 to this group without separate taxonomic confirmation.',
+    sources: [
+      { label: 'Neotropical Ichthyology — Two new species of Hypancistrus from the rio Xingu (2025)', url: 'https://www.ni.bio.br/content/v23n1/1982-0224-2024-0080/1982-0224-ni-23-01-e240080.pdf' },
+      { label: 'Seriously Fish — Hypancistrus seideli', url: 'https://www.seriouslyfish.com/species/hypancistrus-seideli' },
+      { label: 'ScotCat — Hypancistrus seideli factsheet', url: 'https://www.scotcat.com/loricariidae/hypancistrus_seideli.htm' },
+      { label: 'Glass & Gill — What Are L-Numbers?', url: 'https://www.glassandgill.co.za/blogs/plecos/what-are-l-numbers' }
+    ]
+  },
   'pleco-l102': {
     ...createPendingFishResearchProfile('pleco-l102'),
     reviewedOn: '2026-12-27',
