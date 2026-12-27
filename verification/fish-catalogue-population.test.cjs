@@ -44,7 +44,17 @@ test('confirmed duplicate allocations remain searchable aliases on canonical rec
     "'pleco-l290': ['Mega Cupu Pleco (L291)', 'L291']",
     "'pleco-l037': ['Hypostomus Honeycomb Pleco (L161)', 'L161', 'L037', 'L37']",
     "'pleco-l187b': ['Formosa Rubbernose Pleco (L444)', 'L444', 'L187B']",
-    "'pleco-l455': ['Sacramento Rubbernose Pleco (L456)', 'Sacramento Rubbernose Pleco (L457)', 'L456', 'L457', 'L455', 'Chaetostoma sp. Tiger', 'Chaetostoma sp. Pisqui', 'Chaetostoma sp. Tingo Red']", 
+    "'pleco-l455': ['Sacramento Rubbernose Pleco (L456)', 'Sacramento Rubbernose Pleco (L457)', 'L456', 'L457', 'L455', 'Chaetostoma sp. Tiger', 'Chaetostoma sp. Pisqui', 'Chaetostoma sp. Tingo Red']",,
+    "'pleco-l004': ['Angelicus Pleco', 'Portel Angelicus Pleco', 'L004', 'L005']",
+    "'pleco-l018': ['Gold Nugget Pleco', 'L018', 'L085', 'L177', 'LDA060']",
+    "'pleco-l031': ['Peppermint Pleco', 'L031', 'L176', 'L300', 'LDA04', 'LDA48']",
+    "'pleco-l075': ['Para Pleco', 'L075', 'L124', 'L301', 'LDA02']",
+    "'pleco-l092': ['Woodeating Lasiancistrus', 'L092', 'L194']",
+    "'pleco-l093': ['Blue-fin Thresher Pleco', 'L093', 'L195']",
+    "'pleco-l094': ['Cute Pleco', 'L094', 'L123']",
+    "'pleco-l107': ['Brilliant Bristlenose', 'L107', 'L184']",
+    "'pleco-l340': ['Mega Clown Pleco', 'Red Zebra Pleco', 'L340', 'LDA19']",
+    "'hypancistrus-seideli-l333': ['King Tiger Pleco', 'L66', 'L066', 'L236', 'L287', 'L333', 'L399', 'L400']" 
   ];
   for (const alias of requiredAliases) assert.ok(catalogue.includes(alias), `Missing alias mapping: ${alias}`);
   for (const removedId of ['pleco-l172', 'pleco-l370', 'pleco-l485', 'pleco-l233', 'pleco-l291', 'pleco-l161', 'pleco-l444', 'pleco-l456', 'pleco-l457']) {
