@@ -733,3 +733,12 @@ Added a dedicated **Outstanding Work** navigation entry and Project Progress pag
 - **Classification rule:** classify by normal/natural habitat and documented ecology/life stage, not merely captive salt tolerance. Brackish tolerance may be explained in the profile; it does not by itself justify a Brackish catalogue assignment. Do not alter genuinely estuarine/euryhaline species without species-specific evidence.
 - **Inventory effect:** no fish rows or water-type assignments changed in this audit; the canonical register remains 762 unique fish IDs. No application deployment was required for this documentation-only checkpoint.
 - **Status:** Guppy and common molly classification — **Completed & verified in source**. Endler canonical listing — **Not implemented** (held for a complete, evidence-backed profile).
+
+
+## 27 December 2026 — Endler Guppy public naming
+
+- **User-approved public name:** Endler Guppy.
+- **Navigation label updated in source:** Fresh Water → Fish → Livebearers → Endler Guppy. The species remains freshwater; tolerance of brackish water alone does not change its water-type classification.
+- **Identity distinction:** retain *Poecilia wingei* as the scientific identity inside the profile; keep verified Endler Guppies distinct from Common Guppies, Guppy–Endler hybrids and unverified trade-labelled fish.
+- **Scope:** public navigation label and livebearer directory explanation only. No new canonical fish row or profile was created, no inventory count changed, and no unsupported trade fish was classified as pure *P. wingei*.
+- **Status:** Navigation source updated; build, deployment and live UI verification pending.
