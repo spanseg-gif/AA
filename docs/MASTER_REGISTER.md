@@ -1438,3 +1438,11 @@ The Beginner Tank guide under My Aquarium now distinguishes Freshwater, Brackish
 - South African legal status, local trade availability, full chemistry, lifespan and some breeding details remain open research items. These drafts are not stocking approval.
 - **Status:** Completed & verified. Workflow [#52156696934](https://github.com/spanseg-gif/AA/actions/runs/52156696934) passed build, regression tests, type-check, Pages publication, live bundle/inventory/deployed-commit checks and Chromium. Deployed application commit: `bfe6c3c7105a9c2b66ae219fb17b9adcf152849b`.
 - **Current inventory:** 762 unique fish listings (702 freshwater-assigned, 26 brackish-assigned, 12 marine-assigned, 54 water-type-pending; assignments overlap).
+
+
+## Brackish batch 02 water-type cross-list correction — 27 December 2026
+
+- Bumblebee goby (*Brachygobius doriae*) is cross-listed Freshwater and Brackish because reliable habitat references record both freshwater and brackish coastal populations.
+- Violet goby (*Gobioides broussonnetii*) is cross-listed Freshwater, Brackish and Marine because FishBase and specialist aquarium references document freshwater, estuarine/brackish and marine/offshore occurrence. Aquarium husbandry guidance still recommends a brackish system; natural occurrence does not mean freshwater is the preferred captive setup.
+- Canonical fish inventory remains 762 unique rows. Current water-type counts: **704 freshwater-assigned, 26 brackish-assigned, 12 marine-assigned and 54 water-type-pending**; assignments overlap.
+- Updated the register and regression expectation; no rows were added, removed or duplicated.
