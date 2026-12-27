@@ -272,11 +272,11 @@ Sources: [ScotCat — L142/LDA033](https://www.scotcat.com/loricariidae/baryanci
 - **Undulated Corydoras** — *Gastrodermus undulatus* · Corydoras & Aspidoras · Freshwater · `gastrodermus-undulatus`
 - **Zygata Corydoras** — *Osteogaster zygata* · Corydoras & Aspidoras · Freshwater · `osteogaster-zygata`
 - **Zebra danio** — *Danio rerio* · Danios · Freshwater · `danio-rerio`
-- **Bumblebee goby** — *Brachygobius doriae* · Gobies · Brackish · `brachygobius-doriae`
+- **Bumblebee goby** — *Brachygobius doriae* · Gobies · Freshwater, Brackish · `brachygobius-doriae`
 - **Bumblebee goby (unidentified species)** — *Brachygobius sp.* · Gobies · Water type to confirm · `brachygobius-sp`
 - **Knight goby** — *Stigmatogobius sadanundio* · Gobies · Freshwater, Brackish · `stigmatogobius-sadanundio`
 - **Snakehead gudgeon** — *Giuris margaritacea* · Gobies · Water type to confirm · `giuris-margaritacea`
-- **Violet goby (dragon goby)** — *Gobioides broussonnetii* · Gobies · Brackish, Marine · `gobioides-broussonnetii`
+- **Violet goby (dragon goby)** — *Gobioides broussonnetii* · Gobies · Freshwater, Brackish, Marine · `gobioides-broussonnetii`
 - **Goldfish** — *Carassius auratus* · Goldfish · Freshwater · `carassius-auratus`
 - **Blue licorice gourami** — *Parosphromenus gunawani* · Gouramis · Freshwater · `parosphromenus-gunawani`
 - **Dwarf gourami** — *Trichogaster lalius (supplier label: Colisa lalia)* · Gouramis · Water type to confirm · `trichogaster-lalius`
@@ -1119,7 +1119,7 @@ Sources: [ScotCat — L142/LDA033](https://www.scotcat.com/loricariidae/baryanci
 
 ## Current fish inventory reconciliation — 27 December 2026
 
-The historical 760-row checkpoint from 25 December is superseded by the current GitHub register. An exact parse of the complete fish inventory section on `main` returns **762 rows, 762 unique canonical IDs and 762 unique common-name titles**. No duplicate IDs or titles remain. The current water-type counts are 702 freshwater-assigned, 26 brackish-assigned, 12 marine-assigned and 54 water-type-pending; water-type assignments can overlap.
+The historical 760-row checkpoint from 25 December is superseded by the current GitHub register. An exact parse of the complete fish inventory section on `main` returns **762 rows, 762 unique canonical IDs and 762 unique common-name titles**. No duplicate IDs or titles remain. The current water-type counts are 704 freshwater-assigned, 26 brackish-assigned, 12 marine-assigned and 54 water-type-pending; water-type assignments can overlap.
 
 The arithmetic is fully accounted for: **760 historical rows − 9 duplicate allocation rows consolidated + 1 separately restored L233 listing = 752 current rows**. The nine removed rows are retained as searchable aliases on these canonical listings:
 
