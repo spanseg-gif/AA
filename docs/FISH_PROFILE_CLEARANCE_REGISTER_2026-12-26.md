@@ -357,7 +357,7 @@ Sources: [ScotCat — L142/LDA033](https://www.scotcat.com/loricariidae/baryanci
 - **Ancistrus Pleco (L325)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l325`
 - **Ancistrus Pleco (L327)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l327`
 - **Ancistrus Pleco (L357)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l357`
-- **Angelicus Pleco (L004 / L005)** — *Hypancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l004`
+- **Angelicus Pleco (L004 / L005 / L028 / L073)** — *Hypancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l004`
 - **Demini Angelicus Pleco (L136 group)** — *Hypancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l136`
 - **Apure Tiger Pleco** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l278`
 - **Aranio Lasiancistrus** — *Lasiancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda49`
