@@ -1423,3 +1423,8 @@ The arithmetic is fully accounted for: **760 historical rows − 9 duplicate all
 The former L224/L233 combined allocation was withdrawn because L233 is *Hypostomus fuscomaculatus* and L224 remains a separate provisional Hypostomus form. The distinct L233 listing (`pleco-l233`) was therefore restored; it is not a duplicate of L224.
 
 The application parser, build-time guard, regression test and deployment bundle check all use the current 752-row register as their expected inventory. The prior 760 figure is retained only as a dated historical checkpoint, not as the current target.
+
+
+## 27 December 2026 — Beginner Tank water-type differentiation
+
+The Beginner Tank guide under My Aquarium now distinguishes Freshwater, Brackish and Marine environments and provides a dedicated brackish setup sequence. Brackish salinity is species-, population- and life-stage-specific; the app must not prescribe one generic SG value or salt dose. Use proper marine/reef salt mix, mix and measure replacement water separately, cycle fishlessly, top up evaporation with fresh conditioned water only, and match salinity/temperature during water changes. Retailer categories are discovery aids only: Wazeer's page explicitly marks Arrowhead Puffer and Dwarf Pea Puffer as freshwater despite their appearance in its brackish category. Current OATA species guidance and Aquarium Co-Op's practical setup guide are used alongside the dated 2010 Tropical Aquariums SA forum article, which is contextual background rather than definitive current advice.
