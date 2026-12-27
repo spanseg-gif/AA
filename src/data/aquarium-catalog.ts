@@ -215,9 +215,9 @@ const fishRegisterEntries = fishRegisterMarkdown.split(/\r?\n/).flatMap(line => 
     id: match[5],
   }];
 });
-// 28 Dec 2026: Brackish Batch 11 adds ten estuary-associated identities; the GitHub register now has 812 unique fish.
-if (fishRegisterEntries.length !== 812 || new Set(fishRegisterEntries.map(entry => entry.id)).size !== fishRegisterEntries.length) {
-  throw new Error('Fish register inventory failed validation: expected 812 unique canonical fish listings.');
+// 28 Dec 2026: Brackish Batch 11 adds ten estuary-associated identities; the GitHub register now has 811 unique fish.
+if (fishRegisterEntries.length !== 811 || new Set(fishRegisterEntries.map(entry => entry.id)).size !== fishRegisterEntries.length) {
+  throw new Error('Fish register inventory failed validation: expected 811 unique canonical fish listings.');
 }
 
 // The GitHub fish register is the authoritative publication inventory.
@@ -333,6 +333,16 @@ const registeredFishAliasOverrides: Record<string, string[]> = {
   'pleco-l382': ['Gurupi Peckoltia', 'Peckoltia sp. L382', 'L382'],
   'pleco-l383': ['Trombetas Stream Pleco', 'Pseudancistrus sp. L383', 'Pseudacanthicus sp. L383', 'L383'],
   'pleco-l384': ['Trombetas Baryancistrus', 'Baryancistrus quilombola', 'Baryancistrus sp. L384', 'L384'],
+
+  'pleco-l386': ['Magdalena Lasiancistrus', 'Lasiancistrus sp. L386', 'L386'],
+  'pleco-l387': ['Tangerine Tiger Pleco', 'Ancistomus sp. L387', 'Peckoltia sp. L387', 'L387'],
+  'pleco-l388': ['Cuiabá Hypostomus L388', 'Hypostomus sp. L388', 'L388'],
+  'pleco-l389': ['Cuiabá Hypostomus L389', 'Hypostomus sp. L389', 'L389'],
+  'pleco-l390': ['Peckoltoides Hypostomus', 'Hypostomus peckoltoides', 'L390'],
+  'pleco-l391': ['Curuá Starry-sky Pleco', 'Oligancistrus sp. L391', 'Spectracanthicus sp. L391', 'L391'],
+  'pleco-l392': ['Gold Star Bristlenose', 'Gold Star Pleco', 'Las Piedras Bristlenose', 'Ancistrus sp. L392', 'Ancistrus sp. L513', 'L392', 'L513'],
+  'pleco-l393': ['Cheese Creek Bristlenose', 'Ancistrus sp. Cheese Creek', 'L393'],
+  'pleco-l394': ['Madre de Dios Hypostominae', 'Cochliodon sp. L394', 'Hypostomus sp. L394', 'L394'],
 };
 
 const registeredFishRecords: CanonicalCatalogueRecord[] = fishRegisterEntries.map(entry => {

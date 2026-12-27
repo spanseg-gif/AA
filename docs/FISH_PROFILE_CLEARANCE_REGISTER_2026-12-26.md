@@ -567,6 +567,7 @@ Sources: [ScotCat — L142/LDA033](https://www.scotcat.com/loricariidae/baryanci
 - **Giant Hystrix Cactus Pleco** — *Acanthicus sp. aff. hystrix* · Plecos & suckermouth catfish · Freshwater · `pleco-l407`
 - **Gold Nugget Pleco** — *Baryancistrus xanthellus* · Plecos & suckermouth catfish · Freshwater · `pleco-l018`
 - **Gold Spot Pleco** — *Pterygoplichthys joselimaianus* · Plecos & suckermouth catfish · Freshwater · `pleco-l001`
+- **Gold Star Bristlenose** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l392`
 - **Gold-stripe Panaque** — *Panaque sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l169`
 - **Golden Cloud Pleco (L133)** — *Scobinancistrus pariolispos* · Plecos & suckermouth catfish · Freshwater · `pleco-l133`
 - **Xingu Golden Cloud Pleco (L048)** — *Scobinancistrus cf. pariolispos* · Plecos & suckermouth catfish · Freshwater · `pleco-l048`
@@ -671,7 +672,7 @@ Sources: [ScotCat — L142/LDA033](https://www.scotcat.com/loricariidae/baryanci
 - **King Galaxy Cactus Pleco** — *Pseudacanthicus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l282`
 - **King Tiger Pleco (L333)** — *Hypancistrus seideli* · Plecos & suckermouth catfish · Freshwater · `hypancistrus-seideli-l333`
 - **Large-snouted Pleco** — *Lithoxancistrus orinoco* · Plecos & suckermouth catfish · Freshwater · `pleco-l126`
-- **Las Piedras Bristlenose** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l513`
+
 - **Large-spotted Hypostomus (L233 / LDA09)** — *Hypostomus fuscomaculatus* · Plecos & suckermouth catfish · Freshwater · `pleco-l233`
 - **Lasiancistrus Pleco (L033)** — *Lasiancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l033`
 - **Lasiancistrus Pleco (L143)** — *Lasiancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l143`
@@ -691,7 +692,7 @@ Sources: [ScotCat — L142/LDA033](https://www.scotcat.com/loricariidae/baryanci
 - **Madeira Panaqolus** — *Panaqolus nix* · Plecos & suckermouth catfish · Freshwater · `pleco-l395`
 - **Madeira Peckoltia (L405)** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l405`
 - **Madeira Peckoltia (L498)** — *Peckoltia cf. brevis* · Plecos & suckermouth catfish · Freshwater · `pleco-l498`
-- **Madre de Dios Ancistrus (L392)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l392`
+
 - **Madre de Dios Ancistrus (L393)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l393`
 - **Madre de Dios Hypostominae** — *Hypostominae sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l394`
 - **Magdalena Lasiancistrus** — *Lasiancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l386`

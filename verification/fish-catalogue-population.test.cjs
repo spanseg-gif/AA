@@ -30,11 +30,11 @@ const entries = [...register.matchAll(entryPattern)].map(match => ({
   id: match[5],
 }));
 
-test('fish register contains 812 unique canonical listings', () => {
-  assert.equal(entries.length, 812);
-  assert.equal(new Set(entries.map(entry => entry.id)).size, 812);
-  assert.equal(new Set(entries.map(entry => entry.name)).size, 812);
-  assert.ok(catalogue.includes('fishRegisterEntries.length !== 812') && catalogue.includes('expected 812 unique canonical fish listings'), 'Runtime inventory validation must use the same canonical count as the register');
+test('fish register contains 811 unique canonical listings', () => {
+  assert.equal(entries.length, 811);
+  assert.equal(new Set(entries.map(entry => entry.id)).size, 811);
+  assert.equal(new Set(entries.map(entry => entry.name)).size, 811);
+  assert.ok(catalogue.includes('fishRegisterEntries.length !== 811') && catalogue.includes('expected 811 unique canonical fish listings'), 'Runtime inventory validation must use the same canonical count as the register');
 });
 
 test('Brackish Batch 11 connects ten unique research-incomplete profiles', () => {
@@ -65,7 +65,7 @@ test('760-row historical inventory reconciles to 762 after nine duplicate alloca
 
 test('water-type assignments and pending identities remain explicit', () => {
   assert.equal(entries.filter(entry => entry.water === 'Water type to confirm').length, 54);
-  assert.equal(entries.filter(entry => entry.water.split(', ').includes('Freshwater')).length, 736);
+  assert.equal(entries.filter(entry => entry.water.split(', ').includes('Freshwater')).length, 735);
   assert.equal(entries.filter(entry => entry.water.split(', ').includes('Brackish')).length, 73);
   assert.equal(entries.filter(entry => entry.water.split(', ').includes('Marine')).length, 44);
   assert.match(catalogue, /waterTypeAssignmentPending: entry\.waterTypes\.length === 0/);
@@ -759,4 +759,25 @@ test('Pleco research batch L375–L384 adds ten connected profiles and preserves
   assert.ok(data.includes('Pseudacanthicus spinosus') && data.includes('L375') && data.includes('L380'), 'L375/L380 pattern resemblance and separation must remain documented');
   assert.ok(data.includes('Cochliodon sp. L381') && data.includes('Hypostomus sp. L381'), 'L381 generic disagreement must remain documented');
   assert.ok(data.includes('Baryancistrus quilombola') && data.includes('223.7 mm standard length'), 'L384 formal species identity and standard-length measurement must be retained');
+});
+
+
+test('Pleco research batch L385–L394 adds ten profiles and merges confirmed L392/L513 identity', () => {
+  const ids = ['pleco-l385','pleco-l386','pleco-l387','pleco-l388','pleco-l389','pleco-l390','pleco-l391','pleco-l392','pleco-l393','pleco-l394'];
+  for (const id of ids) assert.ok(data.includes("'" + id + "': createPlecoResearchDraft({"), 'Missing connected pleco profile ' + id);
+  for (const id of ids) {
+    const start = data.indexOf("'" + id + "': createPlecoResearchDraft({");
+    const end = data.indexOf("}),", start);
+    const block = data.slice(start, end);
+    for (const label of ['Adult feeding frequency:','Juvenile feeding frequency:','Fry feeding frequency:','Suitable food types:','Feeding behaviour and method:','Portion sizes:','Feeding access in community aquariums:','Leftover food and removal:','Signs of underfeeding:','Signs of overfeeding:']) assert.ok(block.includes(label), id + ' missing ' + label);
+  }
+  assert.equal(entries.filter(entry => entry.id === 'pleco-l392').length, 1, 'L392 must remain one canonical listing');
+  assert.equal(entries.filter(entry => entry.id === 'pleco-l513').length, 0, 'L513 must not remain a duplicate canonical listing');
+  assert.ok(catalogue.includes("'pleco-l392': ['Gold Star Bristlenose', 'Gold Star Pleco', 'Las Piedras Bristlenose', 'Ancistrus sp. L392', 'Ancistrus sp. L513', 'L392', 'L513']"), 'L392/L513 aliases must resolve to the canonical Gold Star Bristlenose');
+  assert.ok(researchCatalogue.includes('"L513"') && !researchCatalogue.includes("id: 'pleco-l513'"), 'L513 must be an alias, not a separate research candidate');
+  assert.ok(data.includes('Rio Branquinho') && data.includes('Rio Trombetas'), 'L385/L492 localities must remain documented');
+  assert.ok(data.includes('Hypostomus renestoi') && data.includes('pleco-l389'), 'L389/H. renestoi similarity must remain unresolved, not merged');
+  assert.ok(data.includes('Oligancistrus sp.') && data.includes('Spectracanthicus sp.'), 'L391 genus disagreement must remain searchable');
+  assert.ok(data.includes('Cochliodon sp. L394') && data.includes('Hypostomus sp. L394'), 'L394 genus disagreement must remain documented');
+  assert.ok(data.includes('Hypostomus peckoltoides') && data.includes('11.07 cm standard length'), 'L390 formal species and standard-length measurement must be retained');
 });

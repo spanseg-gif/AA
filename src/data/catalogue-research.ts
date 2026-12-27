@@ -4437,12 +4437,12 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l392',
-  commonName: 'Madre de Dios Ancistrus (L392)',
+  commonName: 'Gold Star Bristlenose',
   scientificName: 'Ancistrus sp.',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
   waterTypes: ['Freshwater'],
-  aliases: ["L392"],
+  aliases: ["L392", "L513", "Gold Star Pleco", "Las Piedras Bristlenose", "Ancistrus sp. Gold Star"],
   batch: 37,
   status: 'Research candidate — not verified for stocking advice'},
 {
@@ -5595,16 +5595,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   aliases: ["L512"],
   batch: 43,
   status: 'Research candidate — not verified for stocking advice'},
-{
-  id: 'pleco-l513',
-  commonName: 'Las Piedras Bristlenose',
-  scientificName: 'Ancistrus sp.',
-  category: 'Fish',
-  subcategory: 'Plecos & suckermouth catfish',
-  waterTypes: ['Freshwater'],
-  aliases: ["L513"],
-  batch: 43,
-  status: 'Research candidate — not verified for stocking advice'},
+
 {
   id: 'pleco-l514',
   commonName: 'Blanco Bristlenose',
