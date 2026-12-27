@@ -5,7 +5,6 @@ import { BRACKISH_FISH_RESEARCH_BATCH_05 } from './brackish-fish-research-batch-
 import { BRACKISH_FISH_RESEARCH_BATCH_06 } from './brackish-fish-research-batch-06';
 import { BRACKISH_FISH_RESEARCH_BATCH_07 } from './brackish-fish-research-batch-07';
 import { BRACKISH_FISH_RESEARCH_BATCH_08 } from './brackish-fish-research-batch-08';
-import { PLECO_RESEARCH_BATCH_02 } from './pleco-research-batch-02';
 export type FishResearchProfile = {
   id: string;
   status: 'researched-draft' | 'research-incomplete';
@@ -4767,8 +4766,6 @@ FISH_RESEARCH_PROFILES['pleco-l210'] = createPlecoResearchDraft({
   "feedingNotes": ["Adult feeding frequency: No L210-specific feeding schedule was found; one deliberate daily feeding is a cautious practical starting point only, to be adjusted to body condition and water quality.","Juvenile feeding frequency: No L210-specific juvenile schedule was found; provide small, reliable meals appropriate to growth and confirm actual intake.","Fry feeding frequency: No verified L210 fry feeding schedule or first-food protocol was found; do not invent one.","Suitable food types: No L210-specific diet was verified. Offer a varied complete sinking omnivore staple appropriate to loricariid catfish and observe acceptance; do not assume wood dependence or herbivory.","Feeding behaviour and method: Place food near sheltered bottom areas and observe actual feeding; adapt placement once the fish's behaviour is established.","Portion sizes: No measured L210-specific ration is available. Start modestly, observe body condition and remove persistent leftovers.","Feeding access in community aquariums: Until behaviour is better established, provide more than one feeding point and ensure the fish is not excluded by tankmates.","Leftover food and removal: Remove uneaten prepared foods promptly and siphon trapped waste from caves and hardscape.","Signs of underfeeding: Progressive thinning, hollow abdomen, poor growth, reduced activity or repeated failure to reach food.","Signs of overfeeding: Persistent leftovers, bloating, excess waste, fouled substrate or deteriorating water quality."]
 });
 
-
-Object.assign(FISH_RESEARCH_PROFILES, PLECO_RESEARCH_BATCH_02);
 
 for (const [id, draft] of Object.entries(BRACKISH_FISH_RESEARCH_BATCH_02)) {
   FISH_RESEARCH_PROFILES[id] = { ...createPendingFishResearchProfile(id), ...draft, id };
