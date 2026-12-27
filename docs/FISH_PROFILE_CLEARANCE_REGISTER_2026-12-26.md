@@ -19,7 +19,7 @@ Date: 2026-12-26
 
 ## Allocation target
 
-**802 unique fish listings** are recorded below. This complete inventory is the authoritative name-and-placement list for the next research phase; it deliberately contains no care profiles or stocking advice. The application now reads this inventory directly, validates all 802 IDs as unique during the build, and creates one live catalogue entry per register row.
+**812 unique fish listings** are recorded below. This complete inventory is the authoritative name-and-placement list for the next research phase; it deliberately contains no care profiles or stocking advice. The application now reads this inventory directly, validates all 802 IDs as unique during the build, and creates one live catalogue entry per register row.
 
 ## Application allocation rules
 
@@ -1294,3 +1294,21 @@ Ten new canonical records were checked against the GitHub-only register and allo
 **Batch 10 controls:** all ten identities are new and unique in the 802-row register. Common names are primary catalogue labels; scientific names are retained for identity and duplicate checks. All ten profiles are connected to the shared research-profile map, contain twelve research sections and the ten distinct Feeding fields, and keep source references in the bottom References section. All remain research-incomplete. No exact-identity image with a verified AA reuse licence has been cleared for any Batch 10 fish. South African import, possession, collection and transport requirements remain unverified; the Naked Goby has an additional historic local collection-permit warning that must be rechecked against current law.
 
 **Inventory change:** 792 → 802 unique canonical fish rows. Water-type assignments now total 734 freshwater, 63 brackish, 39 marine and 54 water-type-pending (assignments overlap). Reserved photo slots increase to 802; cleared fish image assignments remain 27. Build, deployment and live verification are pending.
+
+
+## Brackish fish research batch 11 — 28 December 2026
+
+- **Bot River Klipfish** — *Clinus spatulatus* · Other brackish fish · Brackish · `clinus-spatulatus`
+- **Baldy** — *Caffrogobius natalensis* · Other brackish fish · Brackish, Marine · `caffrogobius-natalensis`
+- **Barehead Goby** — *Caffrogobius nudiceps* · Other brackish fish · Brackish, Marine · `caffrogobius-nudiceps`
+- **Blackthroat Goby** — *Favonigobius melanobranchus* · Other brackish fish · Brackish · `favonigobius-melanobranchus`
+- **Tropical Sand Goby** — *Favonigobius reichei* · Other brackish fish · Brackish, Marine · `favonigobius-reichei`
+- **Belly Pipefish** — *Hippichthys heptagonus* · Other brackish fish · Freshwater, Brackish · `hippichthys-heptagonus`
+- **Eyebrow Goby** — *Oxyurichthys ophthalmonema* · Other brackish fish · Brackish, Marine · `oxyurichthys-ophthalmonema`
+- **Shadow Goby** — *Yongeichthys nebulosus* · Other brackish fish · Brackish · `yongeichthys-nebulosus`
+- **Bearded Eelgoby** — *Trypauchenopsis intermedia* · Other brackish fish · Brackish · `trypauchenopsis-intermedia`
+- **Bellybarred Pipefish** — *Hippichthys spicifer* · Other brackish fish · Freshwater, Brackish, Marine · `hippichthys-spicifer`
+
+**Batch 11 controls:** ten new IDs screened against the GitHub-only register. Common names remain primary labels; scientific names are retained for identity checks. Profiles are connected to the shared research map and retain the ten distinct Feeding fields, twelve research sections and bottom-only References. All ten remain research-incomplete. Bot River Klipfish is Endangered and must not be collected or recommended for stocking; Blackthroat Goby has an old South African Endangered assessment and only a single historical local specimen record; Tropical Sand Goby is rare in historical South African records. Shadow Goby carries tetrodotoxin in skin and internal organs, a handling/food-safety caution. No exact-identity image with verified AA reuse permission has been cleared. Current South African import, possession, collection and transport requirements remain unverified.
+
+**Inventory change:** 802 → 812 unique canonical fish rows. Water-type assignments are 736 freshwater, 73 brackish, 44 marine and 54 pending (assignments overlap); reserved photo slots increase to 812, while cleared fish image assignments remain 27. Build, deployment and live verification are pending.
