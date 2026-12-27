@@ -230,3 +230,26 @@ The verifier failed because the two source-row dispositions were not in its appr
 - The shared Corydoradinae template no longer displays a redundant genus-wide minimum-volume statement. Useful species-specific footprint information remains under aquarium environment.
 - The nine approved Feeding subcategories remain unchanged; no additional Feeding headings were introduced.
 - **Verification status:** **Completed & verified** on commit `44dbdc40ac41c1d3df65dbaa3c10f1d3aaf7e95f` (workflow [#1425](https://github.com/spanseg-gif/AA/actions/runs/52026004872)). Regression tests, type-check/build, GitHub Pages deployment, published bundle/count/exact-commit verification and Chromium app-shell launch all passed. The deployed bundle contains 760 fish listings; 54 remain water-type pending.
+
+
+## Current fish inventory reconciliation — 27 December 2026
+
+The historical 760-row checkpoint from 25 December is superseded by the current GitHub register. An exact parse of the complete fish inventory section on `main` returns **752 rows, 752 unique canonical IDs and 752 unique common-name titles**. No duplicate IDs or titles remain. The current water-type counts are 694 freshwater-assigned, 16 brackish-assigned, 7 marine-assigned and 54 water-type-pending; water-type assignments can overlap.
+
+The arithmetic is fully accounted for: **760 historical rows − 9 duplicate allocation rows consolidated + 1 separately restored L233 listing = 752 current rows**. The nine removed rows are retained as searchable aliases on these canonical listings:
+
+| Removed allocation ID | Retained canonical ID | Alias retained |
+|---|---|---|
+| `pleco-l492` | `pleco-l385` | L492 |
+| `pleco-l029` | `pleco-l007` | L029 |
+| `pleco-l416` | `pleco-l413` | L416 |
+| `pleco-l241` | `pleco-l240` | L241 |
+| `pleco-l247` | `pleco-l218` | L247 |
+| `pleco-l295` | `pleco-l211` | L295 |
+| `pleco-l223` | `pleco-l221` | L223 |
+| `pleco-lda61` | `pleco-l140` | LDA61 |
+| `pleco-lda62` | `pleco-l140` | LDA62 |
+
+The former L224/L233 combined allocation was withdrawn because L233 is *Hypostomus fuscomaculatus* and L224 remains a separate provisional Hypostomus form. The distinct L233 listing (`pleco-l233`) was therefore restored; it is not a duplicate of L224.
+
+The application parser, build-time guard, regression test and deployment bundle check all use the current 752-row register as their expected inventory. The prior 760 figure is retained only as a dated historical checkpoint, not as the current target.
