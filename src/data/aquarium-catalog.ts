@@ -229,8 +229,17 @@ const existingFishRecordById = new Map(
 );
 const registeredFishAliasOverrides: Record<string, string[]> = {
   'hypancistrus-zebra': ['Zebra Pleco', 'Imperial Pleco', 'L046', 'L098'],
+  'pleco-l001': ['Gold Spot Pleco', 'L001', 'L022'],
+  'pleco-l004': ['Angelicus Pleco', 'Portel Angelicus Pleco', 'L004', 'L005'],
   'pleco-l018': ['Gold Nugget Pleco', 'L018', 'L085', 'L177', 'LDA060'],
+  'pleco-l031': ['Peppermint Pleco', 'L031', 'L176', 'L300', 'LDA04', 'LDA48'],
+  'pleco-l051': ['L051', 'L281'],
   'pleco-l075': ['Para Pleco', 'L075', 'L124', 'L301', 'LDA02'],
+  'pleco-l092': ['Woodeating Lasiancistrus', 'L092', 'L194'],
+  'pleco-l093': ['Blue-fin Thresher Pleco', 'L093', 'L195'],
+  'pleco-l094': ['Cute Pleco', 'L094', 'L123'],
+  'pleco-l107': ['Brilliant Bristlenose', 'L107', 'L184'],
+  'pleco-l340': ['Mega Clown Pleco', 'L340', 'LDA19'],
   'pleco-l142': ['Big White-spot Pleco (L172)', 'L172', 'LDA033', 'LDA33'],
   'pleco-l213': ['Ancistrus Pleco (L213)', 'Tapajós Ancistrus (L370)', 'L370'],
   'pleco-l289': ['Curuá-Una Bristlenose', 'L485'],
