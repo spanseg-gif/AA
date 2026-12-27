@@ -584,6 +584,6 @@ test('Brackish batch 05 adds three unique canonical entries with connected resea
     assert.ok(brackishBatch05.includes(label), 'Missing batch 05 feeding field: ' + label);
   }
   assert.ok(brackishBatch05.includes("verdict: 'No'"), 'Inconspicuous Blue-eye must remain excluded from routine community stocking');
-  const namedSourceLines = brackishBatch05.split(/\\r?\\n/).filter(line => /Seriously Fish|FishBase|FAO|ANGFA|AquaInfo|Shedd Aquarium|Aquarium Glaser/.test(line));
+  const namedSourceLines = brackishBatch05.split(/\r?\n/).filter(line => /Seriously Fish|FishBase|FAO|ANGFA|AquaInfo|Shedd Aquarium|Aquarium Glaser/.test(line));
   assert.ok(namedSourceLines.every(line => line.includes('sources:') || line.includes('label:')), 'Source names must appear only in bottom References entries');
 });
