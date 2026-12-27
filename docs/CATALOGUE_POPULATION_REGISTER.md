@@ -1,6 +1,6 @@
 # Aquarium Adventures catalogue population register
 
-Last updated: 2026-12-19
+Last updated: 2026-12-27
 
 ## Canonical source
 
@@ -447,3 +447,8 @@ The temporary duplicate research-candidate additions were removed. Instead, `src
 - Corydoras source-group provenance now includes exact matches for Sterbai, Pygmy, Peppered, Bandit and Flag-tailed Panda Cory candidates. Generic Leopard Cory, Red Laser Cory, Emerald Brochis and Venezuela Orange species identity remain unassigned pending better evidence.
 - No new organism records, no duplicate species and no category changes. The mixed Corydoras source row remains one of the 14 source-only-review entries until the residual labels are resolved.
 - Live app: https://spanseg-gif.github.io/AA/.
+
+
+### Batch 16 — Brackish and estuarine fish
+
+Ten fish were added to the canonical GitHub register with research-incomplete profiles: African scat, Duncker's river garfish, Zebra blenny, Javanese ricefish, Gulf killifish, Feathered river garfish, Jarbua terapon, New Guinea tiger perch, Paradise threadfin and Indian ricefish. Natural freshwater and marine occurrences remain cross-tagged where supported; brackish tolerance is not treated as proof that a freshwater-only fish belongs in the brackish catalogue. Full profile evidence and unresolved items are recorded in the fish research profile source and References section. The canonical fish listing count is now 762; deployment verification is pending.
