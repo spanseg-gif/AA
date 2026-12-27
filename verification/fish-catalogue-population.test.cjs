@@ -17,6 +17,7 @@ const brackishBatch07 = fs.readFileSync(path.join(root, 'src/data/brackish-fish-
 const brackishBatch08 = fs.readFileSync(path.join(root, 'src/data/brackish-fish-research-batch-08.ts'), 'utf8');
 const brackishBatch09 = fs.readFileSync(path.join(root, 'src/data/brackish-fish-research-batch-09.ts'), 'utf8');
 const brackishBatch10 = fs.readFileSync(path.join(root, 'src/data/brackish-fish-research-batch-10.ts'), 'utf8');
+const brackishBatch11 = fs.readFileSync(path.join(root, 'src/data/brackish-fish-research-batch-11.ts'), 'utf8');
 const css = fs.readFileSync(path.join(root, 'src/styles.css'), 'utf8');
 
 const entryPattern = /^- \*\*(.+?)\*\* — \*(.+?)\* · (.+?) · (Freshwater(?:, Brackish)?(?:, Marine)?|Brackish(?:, Marine)?|Marine|Water type to confirm) · `([^`]+)`$/gm;
@@ -28,11 +29,20 @@ const entries = [...register.matchAll(entryPattern)].map(match => ({
   id: match[5],
 }));
 
-test('fish register contains 802 unique canonical listings', () => {
-  assert.equal(entries.length, 802);
-  assert.equal(new Set(entries.map(entry => entry.id)).size, 802);
-  assert.equal(new Set(entries.map(entry => entry.name)).size, 802);
-  assert.ok(catalogue.includes('fishRegisterEntries.length !== 802') && catalogue.includes('expected 802 unique canonical fish listings'), 'Runtime inventory validation must use the same canonical count as the register');
+test('fish register contains 812 unique canonical listings', () => {
+  assert.equal(entries.length, 812);
+  assert.equal(new Set(entries.map(entry => entry.id)).size, 812);
+  assert.equal(new Set(entries.map(entry => entry.name)).size, 812);
+  assert.ok(catalogue.includes('fishRegisterEntries.length !== 812') && catalogue.includes('expected 812 unique canonical fish listings'), 'Runtime inventory validation must use the same canonical count as the register');
+});
+
+test('Brackish Batch 11 connects ten unique research-incomplete profiles', () => {
+  const ids = ['clinus-spatulatus','caffrogobius-natalensis','caffrogobius-nudiceps','favonigobius-melanobranchus','favonigobius-reichei','hippichthys-heptagonus','oxyurichthys-ophthalmonema','yongeichthys-nebulosus','trypauchenopsis-intermedia','hippichthys-spicifer'];
+  for (const id of ids) {
+    assert.ok(brackishBatch11.includes("'" + id + "': profile('" + id + "'"), 'Missing Batch 11 profile ' + id);
+    assert.ok(entries.some(entry => entry.id === id), 'Missing Batch 11 register row ' + id);
+  }
+  for (const label of ['Adult feeding frequency:','Juvenile feeding frequency:','Fry feeding frequency:','Suitable food types:','Feeding behaviour and method:','Portion sizes:','Feeding access in community aquariums:','Leftover food and removal:','Signs of underfeeding:','Signs of overfeeding:']) assert.ok(brackishBatch11.includes(label), 'Missing Batch 11 feeding field ' + label);
 });
 
 
