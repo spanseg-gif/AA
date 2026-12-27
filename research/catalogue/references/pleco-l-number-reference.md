@@ -34,3 +34,31 @@ Earlier supplier candidates include:
 - Rio Itene L519 — *Ancistrus* sp. (unresolved)
 
 These identifiers must be preserved in source provenance and linked to canonical records only after identity review.
+
+## Cross-source review — 27 December 2026
+
+The four user-supplied sources were checked together. The following already-registered fish recur across multiple independent references and must remain one canonical app record each:
+
+| App record | Common name | Scientific identity | Identifier handling |
+|---|---|---|---|
+| `hypancistrus-zebra` | Zebra Pleco | *Hypancistrus zebra* | L046 is the principal trade identifier; L098 is recorded as a historical/variant allocation in some lists. |
+| `pleco-l018` | Gold Nugget Pleco | *Baryancistrus xanthellus* | L018, L085, L177 and LDA060 are linked identifiers for this species; do not create separate species records for each code. |
+| `pleco-l075` | Para Pleco | *Peckoltia sabaji* | L075 is retained as its trade identifier. |
+
+These three species were already present in the GitHub fish publication register, so no duplicate catalogue records were created. Their search aliases are added to the canonical app records. L-numbers remain searchable identifiers, not formal taxonomic names.
+
+### Cross-source interpretation
+
+- L-numbers are informal hobby/trade identifiers, not a formal taxonomic classification. They can remain in use after a species receives a scientific name.
+- A single species can carry more than one L-number or an LDA-number; keep the L and LDA systems distinct while linking verified synonyms/allocations to one canonical species.
+- A code alone does not prove a specimen's identity. Preserve *sp.*, *cf.* and other uncertainty markers when the species-level assignment is not established.
+- The AquariumDomain page supplied is Part 1 (L001–L100), not a complete list. Do not assume a code absent from that part does not exist.
+- L260 is discussed by Glass & Gill as *Hypancistrus* sp. L260; it remains a code-identified trade form, not an invented binomial. It must only be added as its own candidate if it is not already present in the master fish register.
+- L066 and L333 are treated as *Hypancistrus seideli* by the 2025 species-description discussion cited in Glass & Gill. The existing L236 / *H. seideli* record remains the canonical species; do not create separate species records for trade forms without evidence of separate taxa.
+
+### References
+
+- AquariumDomain — Understanding Pleco L-numbers and Complete L-number: Reference List (Part 1, L001–L100): https://www.aquariumdomain.com/blogs/UnderstandingPlecoLNumbersReferenceListPart1.shtml
+- Glass & Gill — What Are L-Numbers? How Pleco Identification Really Works: https://www.glassandgill.co.za/blogs/plecos/what-are-l-numbers
+- Aquarist Atlas — Plecos: https://www.aquaristatlas.com/plecos/
+- AquaInfo — L-Numbers and LDA-numbers? The explanation!: https://aquainfo.nl/en/l-numbers-and-lda-numbers-the-explanation/
