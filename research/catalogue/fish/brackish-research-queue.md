@@ -2,6 +2,10 @@
 
 **Status:** active GitHub research queue. Brackish classification is evidence-led and life-stage-specific; a tolerance statement alone is not sufficient to move a freshwater species into Brackish Water.
 
+## Navigation correction — 27 December 2026
+
+The Brackish Water → Fish → Livebearers subcategory is hidden because the research to date has not established a verified livebearer group for this section. Mollies, guppies and Endlers remain in Fresh Water; salt tolerance alone does not justify Brackish placement. The subcategory is removed from the Brackish navigation taxonomy, not deleted from species data. The directory numbers are generated from the filtered visible subcategory list (`index + 1`), so hiding an item automatically closes the numbering gap and renumbers every item below it. Preserve this behaviour for future hidden/removed list entries.
+
 ## Completed research checkpoints
 
 ### Brackish fish intake batch 01 — 27 December 2026
