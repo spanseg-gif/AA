@@ -8,6 +8,7 @@ const register = fs.readFileSync(path.join(root, 'docs/FISH_PROFILE_CLEARANCE_RE
 const catalogue = fs.readFileSync(path.join(root, 'src/data/aquarium-catalog.ts'), 'utf8');
 const app = fs.readFileSync(path.join(root, 'src/App.tsx'), 'utf8');
 const data = fs.readFileSync(path.join(root, 'src/data/fish-research-profiles.ts'), 'utf8');
+const brackishBatch02 = fs.readFileSync(path.join(root, 'src/data/brackish-fish-research-batch-02.ts'), 'utf8');
 const css = fs.readFileSync(path.join(root, 'src/styles.css'), 'utf8');
 
 const entryPattern = /^- \*\*(.+?)\*\* — \*(.+?)\* · (.+?) · (Freshwater(?:, Brackish)?(?:, Marine)?|Brackish(?:, Marine)?|Marine|Water type to confirm) · `([^`]+)`$/gm;
@@ -517,4 +518,21 @@ test('brackish and estuarine batch 16 contains ten unique research drafts with t
   for (const label of ['Adult feeding frequency','Juvenile feeding frequency','Fry feeding frequency','Suitable food types','Feeding behaviour and method','Portion sizes','Feeding access in community aquariums','Leftover food and removal','Signs of underfeeding','Signs of overfeeding']) {
     assert.ok(data.includes(label), 'Missing required feeding field: ' + label);
   }
+});
+
+
+test('brackish profile batch 02 enriches ten existing listings without duplicate rows', () => {
+  const ids = ['etroplus-suratensis','pseudetroplus-maculatus','brachygobius-doriae','stigmatogobius-sadanundio','gobioides-broussonnetii','hypseleotris-compressa','monodactylus-sebae','scatophagus-argus','dichotomyctere-ocellatus','dichotomyctere-nigroviridis'];
+  for (const id of ids) {
+    assert.equal(entries.filter(entry => entry.id === id).length, 1, 'Expected one canonical listing for ' + id);
+    assert.ok(brackishBatch02.includes("'" + id + "': profile('" + id + "'"), 'Missing batch 02 profile: ' + id);
+  }
+  assert.ok(data.includes("Object.entries(BRACKISH_FISH_RESEARCH_BATCH_02)"), 'Batch 02 profiles are not connected to the shared profile map');
+  for (const label of ['Adult feeding frequency:','Juvenile feeding frequency:','Fry feeding frequency:','Suitable food types:','Feeding behaviour and method:','Portion sizes:','Feeding access in community aquariums:','Leftover food and removal:','Signs of underfeeding:','Signs of overfeeding:']) {
+    assert.ok(brackishBatch02.includes(label), 'Missing batch 02 feeding field: ' + label);
+  }
+  const namedSourceLines = brackishBatch02.split(/\\r?\\n/).filter(line => /Seriously Fish|FishBase|Aquarium Glaser|OATA|USGS|Australian Museum|AquaInfo|Larson/.test(line));
+  assert.ok(namedSourceLines.every(line => line.includes('sources:') || line.includes('label:')), 'Source names must appear only in bottom References entries');
+  assert.equal(entries.find(entry => entry.id === 'brachygobius-doriae').water, 'Freshwater, Brackish');
+  assert.equal(entries.find(entry => entry.id === 'gobioides-broussonnetii').water, 'Freshwater, Brackish, Marine');
 });
