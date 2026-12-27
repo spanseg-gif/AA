@@ -53,13 +53,13 @@ These three species were already present in the GitHub fish publication register
 - A single species can carry more than one L-number or an LDA-number; keep the L and LDA systems distinct while linking verified synonyms/allocations to one canonical species.
 - A code alone does not prove a specimen's identity. Preserve *sp.*, *cf.* and other uncertainty markers when the species-level assignment is not established.
 - The AquariumDomain page supplied is Part 1 (L001–L100), not a complete list. Do not assume a code absent from that part does not exist.
-- L260 is discussed by Glass & Gill as *Hypancistrus* sp. L260; it remains a code-identified trade form, not an invented binomial. It must only be added as its own candidate if it is not already present in the master fish register.
+- L260 is discussed by Glass & Gill as *Hypancistrus* sp. L260; the record already exists in the app and now retains its code-based identification rather than an invented binomial.
 - L066 and L333 are treated as *Hypancistrus seideli* by the 2025 species-description discussion cited in Glass & Gill. The existing L236 / *H. seideli* record remains the canonical species; do not create separate species records for trade forms without evidence of separate taxa.
 
 ### References
 
 - AquariumDomain — Understanding Pleco L-numbers and Complete L-number: Reference List (Part 1, L001–L100): https://www.aquariumdomain.com/blogs/UnderstandingPlecoLNumbersReferenceListPart1.shtml
-- Glass & Gill — What Are L-Numbers? How Pleco Identification Really Works: https://www.glassandgill.co.za/blogs/plecos/what-are-l-numbers
+- Glass & Gill — What Are L-Numbers? How Pleco Identification Really Works: https://www.glassandgill.co.za/blogs/plecos/what-are-l-numbers; Snowball Plecos: Why the L-Number Matters More Than the Name: https://www.glassandgill.co.za/blogs/plecos/snowball-pleco-l-number-identification
 - Aquarist Atlas — Plecos: https://www.aquaristatlas.com/plecos/
 - AquaInfo — L-Numbers and LDA-numbers? The explanation!: https://aquainfo.nl/en/l-numbers-and-lda-numbers-the-explanation/
 
@@ -82,6 +82,10 @@ The following identities are now connected to existing app records or searchable
 | `pleco-l107` | Brilliant Bristlenose — *Ancistrus* sp. | L107 and L184 |
 | `pleco-l260` | Queen Arabesque / Scribble Pleco — *Hypancistrus* sp. | L260 |
 | `pleco-l340` | Mega Clown / Red Zebra Pleco — *Hypancistrus* sp. | L340 and LDA19 |
+| `pleco-l102` | Snowball Pleco — *Hypancistrus cf. inspector* | L102; retain the provisional *cf.* distinction |
+| `pleco-l142` | Big White-spot Pleco — *Baryancistrus* sp. | L142, LDA33 and LDA033; one trade identity |
+| `pleco-l201` | Colombian Snowball Pleco — *Hypancistrus* sp. L201 | L201; do not silently equate with *H. contradens* |
+| `pleco-l471` | Mini Snowball Pleco — *Hypancistrus* sp. L471 | L471; retain code-based genus-level identity |
 
 ### Identity cautions retained
 
