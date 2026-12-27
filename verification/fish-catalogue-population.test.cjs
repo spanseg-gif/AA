@@ -628,6 +628,6 @@ test('Brackish batch 07 adds three unique canonical entries with connected resea
     assert.ok(brackishBatch07.includes(label), 'Missing batch 07 feeding field: ' + label);
   }
   assert.ok(brackishBatch07.includes("verdict: 'No'") && brackishBatch07.includes("verdict: 'Conditional'"), 'Batch 07 must distinguish unsuitable routine community fish from conditional specialist solitary keeping');
-  const namedSourceLines = brackishBatch07.split(/\\r?\\n/).filter(line => /Seriously Fish|FishBase|US Fish and Wildlife Service/.test(line));
+  const namedSourceLines = brackishBatch07.split(/\r?\n/).filter(line => /Seriously Fish|FishBase|US Fish and Wildlife Service/.test(line));
   assert.ok(namedSourceLines.every(line => line.includes('sources:') || line.includes('label:')), 'Source names must appear only in bottom References entries');
 });
