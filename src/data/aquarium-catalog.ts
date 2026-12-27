@@ -215,9 +215,9 @@ const fishRegisterEntries = fishRegisterMarkdown.split(/\r?\n/).flatMap(line => 
     id: match[5],
   }];
 });
-// 27 Dec 2026: Brackish/estuarine Batch 08 expanded the GitHub-only canonical register to 771 unique fish.
-if (fishRegisterEntries.length !== 771 || new Set(fishRegisterEntries.map(entry => entry.id)).size !== fishRegisterEntries.length) {
-  throw new Error('Fish register inventory failed validation: expected 771 unique canonical fish listings.');
+// 27 Dec 2026: Brackish/estuarine Batch 08 expanded the GitHub-only canonical register to 780 unique fish.
+if (fishRegisterEntries.length !== 780 || new Set(fishRegisterEntries.map(entry => entry.id)).size !== fishRegisterEntries.length) {
+  throw new Error('Fish register inventory failed validation: expected 780 unique canonical fish listings.');
 }
 
 // The GitHub fish register is the authoritative publication inventory.
@@ -229,6 +229,15 @@ const existingFishRecordById = new Map(
     .map(record => [record.id, record] as const),
 );
 const registeredFishAliasOverrides: Record<string, string[]> = {
+  'mugilogobius-tigrinus': ['Tiger Goby', 'Tiger Dwarf Goby'],
+  'mangarinus-waterousi': ['Chiseltooth Goby', 'Bia'],
+  'butis-koilomatodon': ['Mud Gudgeon'],
+  'pseudogobius-javanicus': ['Javanese Fat-nose Goby'],
+  'ambassis-gymnocephalus': ['Bald Glassy Perchlet'],
+  'ambassis-nalua': ['Scalloped Glassfish'],
+  'ambassis-macracanthus': ['Estuarine Glassfish'],
+  'acentrogobius-viridipunctatus': ['Palo'],
+  'ambassis-natalensis': ['Natal Glassy'],
   'neovespicula-depressifrons': ['Freshwater Waspfish', 'Butterfly Goby', 'Freshwater Lionfish'],
   'pleco-l009': ['Smoky Peckoltia', 'L009'],
   'pleco-l011': ['Red-fin Thresher Pleco', 'Thresher Pleco', 'L011', 'L035', 'L108', 'L116'],
