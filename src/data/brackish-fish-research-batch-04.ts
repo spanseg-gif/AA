@@ -63,7 +63,6 @@ export const BRACKISH_FISH_RESEARCH_BATCH_04: Record<string, Draft> = {
       { label: 'FishBase — Brachirus panoides', url: 'https://www.fishbase.se/summary/Brachirus_panoides.html' },
       { label: 'Aquarist Atlas — Brachirus panoides', url: 'https://www.aquaristatlas.com/oddballs/brachirus-panoides/' },
       { label: 'Aquarium Glaser — Euryglossa panoides', url: 'https://www.aquariumglaser.de/en/26-flatfishes/euryglossa_panoides_en/' },
-      { label: 'Eschmeyer’s Catalog of Fishes — Brachirus panoides', url: 'https://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatget.asp?spid=57489' },
       { label: 'Wazeer’s Aquariums — Freshwater Sole', url: 'https://www.wazeersaquariums.co.za/tropical/brackish-water-fish/monos-archers-assorted/sole-fish' }
     ],
     appliedResearchNotes: [
@@ -91,7 +90,6 @@ export const BRACKISH_FISH_RESEARCH_BATCH_04: Record<string, Draft> = {
       { label: 'FishBase — Allenbatrachus grunniens', url: 'https://www.fishbase.org/summary/Allenbatrachus-grunniens.html' },
       { label: 'Aquarist Atlas — Grunting Toadfish', url: 'https://www.aquaristatlas.com/oddballs/allenbatrachus-grunniens/' },
       { label: 'Aquarium Glaser — Allenbatrachus grunniens', url: 'https://www.aquariumglaser.de/en/16-toadfishes/allenbatrachus-grunniens-2/' },
-      { label: 'Eschmeyer’s Catalog of Fishes — Allenbatrachus grunniens', url: 'https://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatget.asp?spid=57022' }
     ],
     appliedResearchNotes: [
       { section: '3. Aquarium size and environment', notes: ['Adult maximum is about 30 cm TL. Use a large bottom footprint and secure shelter; the specialist 151–341 L category is not a validated minimum.'] },
@@ -117,7 +115,6 @@ export const BRACKISH_FISH_RESEARCH_BATCH_04: Record<string, Draft> = {
     sources: [
       { label: 'FishBase — Monodactylus kottelati', url: 'https://www.fishbase.my/FieldGuide/FieldGuideSummary.php?GenusName=Monodactylus&SpeciesName=kottelati' },
       { label: "Aquarist Atlas — Kottelat's Moony", url: 'https://www.aquaristatlas.com/oddballs/monodactylus-kottelati/' },
-      { label: 'Eschmeyer’s Catalog of Fishes — Monodactylus kottelati', url: 'https://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatget.asp?spid=5809' }
     ],
     appliedResearchNotes: [
       { section: '3. Aquarium size and environment', notes: ['Maximum recorded size is 7.8 cm SL. A medium aquarium category is suggested by the specialist atlas, but the exact minimum and group footprint remain unverified.'] },
@@ -143,7 +140,6 @@ export const BRACKISH_FISH_RESEARCH_BATCH_04: Record<string, Draft> = {
     sources: [
       { label: 'FishBase — Cynoglossus puncticeps', url: 'https://www.fishbase.org/summary/4807' },
       { label: 'Aquarist Atlas — Speckled Tonguesole', url: 'https://www.aquaristatlas.com/oddballs/cynoglossus-puncticeps/' },
-      { label: 'Eschmeyer’s Catalog of Fishes — Cynoglossus puncticeps', url: 'https://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatget.asp?spid=4279' }
     ],
     appliedResearchNotes: [
       { section: '3. Aquarium size and environment', notes: ['Maximum recorded size is 35 cm SL. A long, soft-bottom specialist aquarium is required; the 341–662 L category is a broad recommendation, not a proven minimum.'] },
@@ -196,7 +192,6 @@ export const BRACKISH_FISH_RESEARCH_BATCH_04: Record<string, Draft> = {
     sources: [
       { label: 'FishBase — Polynemus paradiseus', url: 'https://www.fishbase.org/FieldGuide/FieldGuideSummary.php?GenusName=Polynemus&SpeciesName=paradiseus' },
       { label: 'Aquarist Atlas — Paradise Threadfin', url: 'https://www.aquaristatlas.com/oddballs/polynemus-paradiseus/' },
-      { label: 'Eschmeyer’s Catalog of Fishes — Polynemus paradiseus', url: 'https://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatget.asp?spid=6201' }
     ],
     appliedResearchNotes: [
       { section: '3. Aquarium size and environment', notes: ['About 30 cm is reported, but FishBase uses an NG length notation; do not relabel it SL or TL without confirmation. Specialist atlas suggests an extra-large aquarium class.'] },
