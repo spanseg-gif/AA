@@ -295,9 +295,34 @@ const registeredFishRecords: CanonicalCatalogueRecord[] = fishRegisterEntries.ma
   const source = existing?.sourceRecord && typeof existing.sourceRecord === 'object'
     ? existing.sourceRecord as Record<string, unknown>
     : {};
+  const imageCandidate = (researchImageCandidates as Record<string, Partial<CatalogueResearchCandidate>>)[entry.id];
+  // Attach only a cleared image whose recorded observation taxon exactly matches
+  // the canonical fish register name and whose visual identity was confirmed.
+  // This deliberately avoids genus/lookalike substitutions and unresolved trade forms.
+  const imageCandidateConfirmed = Boolean(
+    imageCandidate?.imageUrl &&
+    imageCandidate.imageSourceUrl &&
+    imageCandidate.imageCredit &&
+    imageCandidate.imageLicense &&
+    imageCandidate.imageStatus === 'cleared' &&
+    imageCandidate.imageIdentityStatus === 'confirmed_by_user' &&
+    imageCandidate.imageNotes?.includes(`Exact returned observation taxon: ${entry.scientificName}.`)
+  );
+  const selectedImage = imageCandidateConfirmed && (!existing?.imageUrl || existing.imageStatus !== 'cleared')
+    ? imageCandidate
+    : existing;
   const aliases = [...new Set([...(existing?.aliases || (Array.isArray(source.formerNames) ? source.formerNames as string[] : [])), ...(registeredFishAliasOverrides[entry.id] || [])])];
   const sourceRecord = {
     ...source,
+    ...(selectedImage && selectedImage !== existing ? {
+      imageUrl: selectedImage.imageUrl,
+      imageSourceUrl: selectedImage.imageSourceUrl,
+      imageCredit: selectedImage.imageCredit,
+      imageLicense: selectedImage.imageLicense,
+      imageStatus: selectedImage.imageStatus,
+      imageReviewedAt: selectedImage.imageReviewedAt,
+      imageNotes: selectedImage.imageNotes,
+    } : {}),
     id: entry.id,
     commonName: entry.commonName,
     scientificName: entry.scientificName,
@@ -325,11 +350,11 @@ const registeredFishRecords: CanonicalCatalogueRecord[] = fishRegisterEntries.ma
     waterTypes: entry.waterTypes,
     waterTypeAssignmentPending: entry.waterTypes.length === 0,
     summary: '',
-    imageUrl: existing?.imageUrl,
-    imageSourceUrl: existing?.imageSourceUrl,
-    imageCredit: existing?.imageCredit,
-    imageLicense: existing?.imageLicense,
-    imageStatus: existing?.imageStatus,
+    imageUrl: selectedImage?.imageUrl,
+    imageSourceUrl: selectedImage?.imageSourceUrl,
+    imageCredit: selectedImage?.imageCredit,
+    imageLicense: selectedImage?.imageLicense,
+    imageStatus: selectedImage?.imageStatus,
     status: existing?.status || 'research-candidate',
     sourceRecord,
     researchProfile: {
