@@ -378,7 +378,7 @@ test('Pleco L004/L005, L006, L007 and L008 research profiles contain all twelve 
     assert.ok(data.includes(label), 'Missing batch feeding field: ' + label);
   }
   assert.ok(data.includes('L004 and L005 are the juvenile and adult forms'));
-  assert.ok(data.includes('AA uses one canonical Galaxy Pleco record with both L007 and L029 searchable'));
+  assert.ok(data.includes('both L-numbers resolve to this single Galaxy Pleco profile'));
   assert.ok(catalogue.includes("'pleco-l007': ['Galaxy Pleco', 'Galaxy Vampire Pleco', 'Tusken Pleco', 'L007', 'L029']"));
   assert.ok(!entries.some(entry => entry.id === 'pleco-l029'), 'L029 must not create a second canonical fish entry');
   assert.ok(entries.some(entry => entry.id === 'pleco-l007' && entry.name.includes('L007 / L029')), 'Galaxy Pleco must have one combined canonical entry');
