@@ -791,3 +791,15 @@ Added a dedicated **Outstanding Work** navigation entry and Project Progress pag
 - [x] Reserved photo slots increased by two; no exact-identity reusable images were cleared. Cleared image assignments remain 27.
 - [ ] Build, regression tests, Pages deployment, live inventory/deployed-commit checks and Chromium verification pending.
 - Status: **Implemented not yet verified**. Source module: `src/data/brackish-fish-research-batch-06.ts`.
+
+
+## 27 December 2026 — Brackish fish research batch 07
+
+- [x] Added three unique canonical fish listings: Four-eyed Sleeper (*Bostrychus sinensis*), Duckbill Sleeper (*Butis butis*) and Dusky Sleeper (*Eleotris fusca*).
+- [x] Connected three research-incomplete profiles with ten distinct Feeding fields each and bottom-only References.
+- [x] Applied natural habitat classifications: Four-eyed Sleeper (Freshwater + Brackish + Marine); Duckbill Sleeper (Freshwater + Brackish); Dusky Sleeper (Freshwater + Brackish + Marine, including marine larval dispersal).
+- [x] Applied suitability distinctions: Four-eyed and Dusky Sleepers are No for routine community stocking; Duckbill Sleeper is Conditional for a specialist solitary setup with carefully selected robust tankmates.
+- [x] Updated the canonical register, catalogue candidate source, shared profile map, runtime inventory guard, deployment bundle check and regression test to 770 unique fish rows.
+- [x] Reserved photo slots increased from 767 to 770; cleared image assignments remain 27. No exact-identity reusable images were cleared.
+- [ ] Build, regression tests, GitHub Pages deployment, live inventory/deployed-commit checks and Chromium verification pending.
+- Status: **Implemented not yet verified**. Source module: `src/data/brackish-fish-research-batch-07.ts`.
