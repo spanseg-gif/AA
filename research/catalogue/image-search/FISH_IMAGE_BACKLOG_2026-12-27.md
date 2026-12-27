@@ -650,3 +650,7 @@ The following 30 individual illustration jobs were submitted to Canva. Job submi
 | 3 | Grunting Toadfish | AaK5TuUGB_fFWQmHK5836w | Submitted; result review pending |
 
 **Generation throughput constraint:** Canva returned a limit of 20 image-generation calls per minute. Further batches must be paced accordingly. A later attempted batch hit this limit; no successful job IDs were returned for that batch, so those entries are not counted as submitted.
+
+## Canva quota warning — 27 December 2026
+
+Latest Canva quota status: **97% used; approximately 3% remaining**. Usage review: https://www.canva.com/settings/billing-and-teams. Reported reset: 2026-12-29 00:00 UTC (02:00 South Africa time). Exact remaining image generations cannot be inferred from this percentage. **Pause additional Canva image-generation submissions until quota reset and review the quota page.** Keep the existing 30 submitted jobs in the queue; check each result before considering it complete. Subscription expiry remains 2026-12-31.
