@@ -14,7 +14,7 @@ export type CatalogueResearchCandidate = {
   summary?: string;
   caution?: string;
   sourceUrl?: string;
-  batch?: 1 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55;
+  batch?: 1 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55 | 56;
   aliases?: string[];
   references?: string[];
   researchNotes?: string[];
@@ -7011,6 +7011,61 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   imageNotes: 'Atlas photographs are copyrighted and used with permission; no separate AA reuse licence has been verified.',
   status: 'Research candidate — not verified for stocking advice'
 }
+
+{
+  id: 'platystacus-cotylephorus',
+  commonName: 'Banded Banjo Catfish',
+  scientificName: 'Platystacus cotylephorus',
+  category: 'Fish',
+  subcategory: 'Other brackish fish',
+  waterTypes: ['Freshwater', 'Brackish'],
+  aliases: ['Banded Banjo', 'Guitarrita'],
+  summary: 'A secretive, nocturnal banjo catfish from northern South American estuaries, occurring mainly in brackish water but also recorded in freshwater.',
+  caution: 'Research-incomplete specialist fish reaching about 31.8 cm standard length. Needs soft sand and calm shelter; small fish and shrimp may be eaten. Salt is not essential in captivity, and no universal salinity target is established.',
+  references: ['https://www.fishbase.se/summary/Platystacus-cotylephorus.html','https://www.seriouslyfish.com/species/platystacus-cotylephorus/','https://www.sheddaquarium.org/animals/banded-banjo','https://www.aquariumglaser.de/en/10-catfishes/platystacus-cotylephorus-3/'],
+  researchNotes: ['Occurs mainly in brackish estuarine and coastal waters, on soft bottoms near river mouths; freshwater records and movement into freshwater are also reported.','Maximum recorded size is approximately 31.8 cm SL. Specialist aquarium guidance gives a 120 × 30 cm base; treat this as a recommendation rather than a validated minimum.','Use soft sand, subdued light, leaf litter and smooth shelters. It is secretive by day and more active after dark.','Aquarium foods reported include bloodworm, earthworms, frozen meaty foods and sinking prepared foods. Small fish and shrimp may be eaten.','Females carry eggs attached to ventral cotylephores until hatching. Spawning is thought to occur in brackish water; captive breeding is not reliably established.','Captive lifespan, precise salinity target, medication sensitivities and South African legal status remain unresolved.'],
+  reviewedOn: '2026-12-27',
+  batch: 56,
+  imageStatus: 'no_match_found',
+  imageNotes: 'No exact-identity image with a verified reusable licence has been assigned.',
+  status: 'Research candidate — not verified for stocking advice'
+},
+{
+  id: 'pseudomugil-cyanodorsalis',
+  commonName: 'Neon Blue-eye',
+  scientificName: 'Pseudomugil cyanodorsalis',
+  category: 'Fish',
+  subcategory: 'Other brackish fish',
+  waterTypes: ['Freshwater', 'Brackish', 'Marine'],
+  aliases: ['Blueback Blue-eye'],
+  summary: 'A tiny shoaling blue-eye from northern Australian coastal mangroves and estuaries, naturally recorded from freshwater through marine and hypersaline conditions.',
+  caution: 'Research-incomplete and easily outcompeted. Keep in a mature, stable, covered aquarium with small foods and carefully matched salinity; no single mandatory SG is established.',
+  references: ['https://www.seriouslyfish.com/species/pseudomugil-cyanodorsalis/','https://www.fao.org/4/x2400e/x2400e05.pdf','https://aquainfo.nl/en/article/pseudomugil-cyanodorsalis-neon-blue-eye/','https://www.rainbowfish.angfa.org.au/keeping_and_caring/aquatic_plants.html'],
+  researchNotes: ['Naturally associated with coastal mangrove creeks, swamps and estuaries; records range from pure freshwater to full marine and hypersaline waters. Some FAO records report 28–40‰.','Maximum recorded size is approximately 3.5 cm SL. A specialist aquarium source recommends a 45 × 30 cm base for a group.','One specialist captive-care source gives 21–31°C, pH 7.0–8.5, 10–25 dGH and SG 1.001–1.010; these are source-specific aquarium recommendations, not a universal wild or mandatory target.','Peaceful, timid and easily outcompeted; keep in a group of at least 8–10 and avoid large or boisterous tankmates. A tight lid is needed because it jumps.','A small planktivore taking zooplankton and tiny invertebrates. Offer suitably small live/frozen foods and finely crushed prepared foods.','Egg-scattering species; specialist guidance reports 14–21 day incubation and fry accepting Artemia nauplii and micro-worms. Adults may eat eggs and fry.','Captive lifespan and South African legal status remain unresolved.'],
+  reviewedOn: '2026-12-27',
+  batch: 56,
+  imageStatus: 'no_match_found',
+  imageNotes: 'No exact-identity image with a verified reusable licence has been assigned.',
+  status: 'Research candidate — not verified for stocking advice'
+},
+{
+  id: 'pseudomugil-inconspicuus',
+  commonName: 'Inconspicuous Blue-eye',
+  scientificName: 'Pseudomugil inconspicuus',
+  category: 'Fish',
+  subcategory: 'Other brackish fish',
+  waterTypes: ['Freshwater', 'Brackish', 'Marine'],
+  aliases: ['Inconspicuous Blue Eye'],
+  summary: 'A very small planktivorous blue-eye found in mangrove swamps and saline creeks, with freshwater adaptation also documented.',
+  caution: 'Research-incomplete; rare in the aquarium hobby, delicate after collection and difficult to maintain. Not recommended for routine community stocking; exact captive water parameters and breeding protocol are unknown.',
+  references: ['https://www.fishbase.se/summary/Pseudomugil-inconspicuus','https://www.fao.org/4/x2400e/x2400e05.pdf','https://www.rainbowfish.angfa.org.au/blue_eye_species/pseudomugil_inconspicuus.html','https://aquainfo.nl/en/article/pseudomugil-inconspicuus-inconspicuous-blue-eye/'],
+  researchNotes: ['Found in mangrove swamps and saline creeks, including brackish and marine coastal waters; it adapts well to freshwater and may occur in large schools.','Usually no longer than approximately 3.5 cm.','A planktivorous species that is rare in the aquarium hobby and has proved delicate to maintain; captive breeding has not been reliably achieved.','No species-specific captive SG/ppt, temperature, pH, hardness, aquarium footprint or feeding schedule is verified. Do not copy Neon Blue-eye parameters.','Natural spawning is reported around the early wet season in its region, but detailed captive egg and fry care remains unresolved.','Not recommended as a routine home-aquarium community fish pending reliable captive husbandry evidence. South African legal status remains unresolved.'],
+  reviewedOn: '2026-12-27',
+  batch: 56,
+  imageStatus: 'no_match_found',
+  imageNotes: 'No exact-identity image with a verified reusable licence has been assigned.',
+  status: 'Research candidate — not verified for stocking advice'
+},
 ];
 
 // Supplier lookup Batch 14 (20 reviewed labels): 17 unflagged candidates added as batch 52; 3 flagged labels intentionally excluded.
