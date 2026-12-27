@@ -1202,7 +1202,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
   waterTypes: ['Freshwater'],
-  aliases: ["L018","L081","L085","L177","LDA60","LDA116","LDA117","LDA59"],
+  aliases: ["L018","L081","L085","L177","LDA60","LDA116","LDA117"],
   batch: 18,
   status: 'Research candidate — not verified for stocking advice'},
 {
@@ -1918,8 +1918,8 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l104',
-  commonName: 'Clown Pleco',
-  scientificName: 'Panaque maccus',
+  commonName: 'Clown Pleco (L104 / L162 / LDA22)',
+  scientificName: 'Panaqolus maccus',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
   waterTypes: ['Freshwater'],
@@ -2058,7 +2058,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l120',
-  commonName: 'Starlight Bristlenose',
+  commonName: 'Gold-spot Giant Bristlenose (L120 / L182)',
   scientificName: 'Ancistrus sp.',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
@@ -2218,7 +2218,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l140',
-  commonName: 'Peckoltia Pleco (L140)',
+  commonName: 'White Tiger Peckoltia (L140 / LDA61 / LDA62)',
   scientificName: 'Peckoltia sp.',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
@@ -2228,7 +2228,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l141',
-  commonName: 'Ghost Pleco',
+  commonName: 'Ghost Pleco (L141 / L215)',
   scientificName: 'Ancistomus snethlageae',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
@@ -2318,7 +2318,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l151',
-  commonName: 'Flat-head Pleco',
+  commonName: 'Flathead Pleco (L151 / L216)',
   scientificName: 'Dekeyseria scaphirhyncha',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
@@ -2386,16 +2386,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   aliases: ["L159"],
   batch: 25,
   status: 'Research candidate — not verified for stocking advice'},
-{
-  id: 'pleco-l161',
-  commonName: 'Hypostomus Honeycomb Pleco',
-  scientificName: 'Hypostomus faveolus',
-  category: 'Fish',
-  subcategory: 'Plecos & suckermouth catfish',
-  waterTypes: ['Freshwater'],
-  aliases: ["L161","L037","L037a"],
-  batch: 25,
-  status: 'Research candidate — not verified for stocking advice'},
+
 {
   id: 'pleco-l163',
   commonName: 'Big-spot Peckoltia',
@@ -2493,7 +2484,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
   waterTypes: ['Freshwater'],
-  aliases: ["L172","LDA33"],
+  aliases: ["L172"],
   batch: 26,
   status: 'Research candidate — not verified for stocking advice'},
 {
@@ -2788,8 +2779,8 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l206',
-  commonName: 'Panaque Pleco (L206)',
-  scientificName: 'Panaque sp.',
+  commonName: 'Ucayali Tiger Panaque (L206 / LDA26)',
+  scientificName: 'Panaqolus sp.',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
   waterTypes: ['Freshwater'],
@@ -2828,7 +2819,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l211',
-  commonName: 'Peckoltia Pleco (L211)',
+  commonName: 'Rondônia Tiger Peckoltia (L211 / L295)',
   scientificName: 'Peckoltia sp.',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
@@ -2878,8 +2869,8 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l218',
-  commonName: 'Peckoltia Pleco (L218)',
-  scientificName: 'Peckoltia sp.',
+  commonName: 'Trombetas Rapids Peckoltia (L218 / L247)',
+  scientificName: 'Peckoltia kahxi',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
   waterTypes: ['Freshwater'],
@@ -2908,8 +2899,8 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l221',
-  commonName: 'Green Flathead Pleco',
-  scientificName: 'Pseudancistrus sp.',
+  commonName: 'Paru Flathead Pleco (L221 / L223)',
+  scientificName: 'Guyanancistrus sp.',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
   waterTypes: ['Freshwater'],
@@ -2926,24 +2917,15 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   aliases: ["L222"],
   batch: 29,
   status: 'Research candidate — not verified for stocking advice'},
-{
-  id: 'pleco-l223',
-  commonName: 'Rio Paru Flathead Pleco',
-  scientificName: 'Guyanancistrus sp.',
-  category: 'Fish',
-  subcategory: 'Plecos & suckermouth catfish',
-  waterTypes: ['Freshwater'],
-  aliases: ["L223","L221"],
-  batch: 29,
-  status: 'Research candidate — not verified for stocking advice'},
+
 {
   id: 'pleco-l224',
-  commonName: 'Cuiabá Hypostomus',
+  commonName: 'Cuiabá Hypostomus (L224)',
   scientificName: 'Hypostomus sp.',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
   waterTypes: ['Freshwater'],
-  aliases: ["L224","L233","LDA09"],
+  aliases: ["L224"],
   batch: 29,
   status: 'Research candidate — not verified for stocking advice'},
 {
@@ -2963,7 +2945,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
   waterTypes: ['Freshwater'],
-  aliases: ["L226","LDA26","Panaque changae"],
+  aliases: ["L226","Panaque changae"],
   batch: 29,
   status: 'Research candidate — not verified for stocking advice'},
 {
@@ -3019,12 +3001,12 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
 
 {
   id: 'pleco-l233',
-  commonName: 'Cuiabá Hypostomus (L233)',
-  scientificName: 'Hypostomus sp.',
+  commonName: 'Large-spotted Hypostomus (L233 / LDA09)',
+  scientificName: 'Hypostomus fuscomaculatus',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
   waterTypes: ['Freshwater'],
-  aliases: ["L233"],
+  aliases: ["L233", "LDA09"],
   batch: 29,
   status: 'Research candidate — not verified for stocking advice'},
 {
@@ -3139,27 +3121,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   aliases: ["L246"],
   batch: 30,
   status: 'Research candidate — not verified for stocking advice'},
-{
-  id: 'pleco-l247',
-  commonName: 'Peckoltia Pleco (L247)',
-  scientificName: 'Peckoltia sp.',
-  category: 'Fish',
-  subcategory: 'Plecos & suckermouth catfish',
-  waterTypes: ['Freshwater'],
-  aliases: ["L247","L218"],
-  batch: 30,
-  status: 'Research candidate — not verified for stocking advice'},
 
-{
-  id: 'pleco-l250',
-  commonName: 'Iriri Hypancistrus',
-  scientificName: 'Hypancistrus sp.',
-  category: 'Fish',
-  subcategory: 'Plecos & suckermouth catfish',
-  waterTypes: ['Freshwater'],
-  aliases: ["L250"],
-  batch: 30,
-  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l251',
   commonName: 'Cumina Pseudancistrus',
@@ -3533,23 +3495,14 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
 {
   id: 'pleco-l290',
   commonName: 'Mega Cupu Pleco',
-  scientificName: 'Squaliforma cf. horrida',
+  scientificName: 'Aphanotorulus horridus',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
   waterTypes: ['Freshwater'],
-  aliases: ["L290"],
+  aliases: ["L290", "L291"],
   batch: 32,
   status: 'Research candidate — not verified for stocking advice'},
-{
-  id: 'pleco-l291',
-  commonName: 'Mega Cupu Pleco (L291)',
-  scientificName: 'Squaliforma cf. horrida',
-  category: 'Fish',
-  subcategory: 'Plecos & suckermouth catfish',
-  waterTypes: ['Freshwater'],
-  aliases: ["L291","L290"],
-  batch: 32,
-  status: 'Research candidate — not verified for stocking advice'},
+
 {
   id: 'pleco-l292',
   commonName: 'Ancistrus Pleco (L292)',
@@ -3580,16 +3533,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   aliases: ["L294"],
   batch: 32,
   status: 'Research candidate — not verified for stocking advice'},
-{
-  id: 'pleco-l295',
-  commonName: 'Peckoltia Pleco (L295)',
-  scientificName: 'Peckoltia sp.',
-  category: 'Fish',
-  subcategory: 'Plecos & suckermouth catfish',
-  waterTypes: ['Freshwater'],
-  aliases: ["L295","L211"],
-  batch: 32,
-  status: 'Research candidate — not verified for stocking advice'},
+
 {
   id: 'pleco-l296',
   commonName: 'Panaque Pleco (L296)',
@@ -3630,7 +3574,6 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   aliases: ["L299"],
   batch: 32,
   status: 'Research candidate — not verified for stocking advice'},
-
 
 {
   id: 'pleco-l302',
@@ -4394,7 +4337,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l385',
-  commonName: 'Green Flyer Pleco',
+  commonName: 'Green Flyer Pleco (L385 / L492)',
   scientificName: 'Pseudolithoxus kinja',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
@@ -4960,16 +4903,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   aliases: ["L443"],
   batch: 40,
   status: 'Research candidate — not verified for stocking advice'},
-{
-  id: 'pleco-l444',
-  commonName: 'Formosa Rubbernose Pleco',
-  scientificName: 'Chaetostoma formosae',
-  category: 'Fish',
-  subcategory: 'Plecos & suckermouth catfish',
-  waterTypes: ['Freshwater'],
-  aliases: ["L444"],
-  batch: 40,
-  status: 'Research candidate — not verified for stocking advice'},
+
 {
   id: 'pleco-l445',
   commonName: 'Joropo Rubbernose Pleco',
@@ -5430,16 +5364,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   aliases: ["L491"],
   batch: 42,
   status: 'Research candidate — not verified for stocking advice'},
-{
-  id: 'pleco-l492',
-  commonName: 'Branquinho Green Flyer Pleco',
-  scientificName: 'Pseudolithoxus cf. kinja',
-  category: 'Fish',
-  subcategory: 'Plecos & suckermouth catfish',
-  waterTypes: ['Freshwater'],
-  aliases: ["L492","L385"],
-  batch: 42,
-  status: 'Research candidate — not verified for stocking advice'},
+
 {
   id: 'pleco-l493',
   commonName: 'Jari Peckoltia (L493)',
@@ -6110,26 +6035,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   aliases: ["LDA59"],
   batch: 47,
   status: 'Research candidate — not verified for stocking advice'},
-{
-  id: 'pleco-lda61',
-  commonName: 'Xingu Peckoltia (LDA61)',
-  scientificName: 'Peckoltia sp.',
-  category: 'Fish',
-  subcategory: 'Plecos & suckermouth catfish',
-  waterTypes: ['Freshwater'],
-  aliases: ["LDA61"],
-  batch: 48,
-  status: 'Research candidate — not verified for stocking advice'},
-{
-  id: 'pleco-lda62',
-  commonName: 'Tapajós Peckoltia (LDA62)',
-  scientificName: 'Peckoltia sp.',
-  category: 'Fish',
-  subcategory: 'Plecos & suckermouth catfish',
-  waterTypes: ['Freshwater'],
-  aliases: ["LDA62"],
-  batch: 48,
-  status: 'Research candidate — not verified for stocking advice'},
+
 {
   id: 'pleco-lda68',
   commonName: 'Meta Panaqolus (LDA68)',
@@ -6961,7 +6867,6 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
 // Batch 13 inventory: 20 additional research-only supplier candidates.
 // Batch 14 inventory: South African marine-snail discovery candidates from a 2015 hobbyist thread; identities and suitability remain unverified.
 // Batch 15 inventory: 20 cross-category candidates covering brackish fish, marine shrimp and freshwater crayfish; crayfish carry South African legal/biosecurity holds.
-
 
 // Match the user's previously supplied batch research back to the same
 // species records so it appears on the individual catalogue entries.
