@@ -2565,7 +2565,7 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
 
   'pleco-l062': createPlecoResearchDraft({
     id: "pleco-l062",
-    identification: "Amapá Grande Whiptail — L062, provisionally *Loricaria* sp. from Rio Amapá Grande, Amapá, Brazil. One modern atlas maps L062 to *Loricaria cataphracta*, but the specialist L-number entry says that identity is only a possibility and remains unconfirmed. Retain genus-level identification; the common name is a descriptive locality name.",
+    identification: "Amapá Grande Whiptail — L062, provisionally *Loricaria* sp. The L-Welse registry records the L-number from Rio Amapá Grande, Amapá, Brazil; Aquarist Atlas maps L062 to *Loricaria cataphracta* and notes a PlanetCatfish association with specimens exported from Suriname. The specialist L-Welse entry says the *L. cataphracta* identification is only a possibility and remains unconfirmed. The locality and identity conflict must remain visible; retain genus-level identification and treat the common name as a descriptive label for the Amapá record, not every fish traded as L062.",
     adultSizeAndFootprint: "Approximately 25 cm total length is reported. Specialist guidance recommends at least a 120 cm aquarium with a broad, open fine-sand area; this is not a small whiptail.",
     originAndHabitat: "Recorded from Rio Amapá Grande, Amapá, Brazil. Specialist notes describe shallow sandbanks as its natural habitat; detailed field measurements remain limited.",
     waterAndStability: "Reported range: 24–29°C and pH 6.0–7.0. GH, KH and TDS targets are not established. Maintain stable, clean, oxygenated water, zero ammonia and nitrite, and low nitrate.",
