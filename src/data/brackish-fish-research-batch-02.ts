@@ -5,13 +5,13 @@ type FeedingInput = { foods: string; method: string; access: string; adult?: str
 const feeding = (x: FeedingInput): string[] => [
   'Adult feeding frequency: ' + (x.adult || 'No species-specific aquarium schedule was verified; one measured daily feeding is a practical starting point only, adjusted to body condition and water quality.'),
   'Juvenile feeding frequency: ' + (x.juvenile || 'No species-specific juvenile schedule was verified; offer appropriately small daily meals while growth is active and adjust to condition and water quality.'),
-  'Fry feeding frequency: A species-specific first-food protocol and feeding schedule were not verified; leave unresolved rather than copying a related species.'),
+  'Fry feeding frequency: A species-specific first-food protocol and feeding schedule were not verified; leave unresolved rather than copying a related species.',
   'Suitable food types: ' + x.foods,
   'Feeding behaviour and method: ' + x.method,
-  'Portion sizes: No measured species-specific ration is established. Start modestly, observe consumption and body condition, and remove persistent leftovers.'),
+  'Portion sizes: No measured species-specific ration is established. Start modestly, observe consumption and body condition, and remove persistent leftovers.',
   'Feeding access in community aquariums: ' + x.access,
-  'Leftover food and removal: Remove uneaten prepared, frozen or live foods promptly and siphon trapped organic waste before it decomposes.'),
-  'Signs of underfeeding: Progressive thinning, hollow abdomen, poor growth, reduced activity or repeated failure to reach food. Consider illness and competition as well as ration size.'),
+  'Leftover food and removal: Remove uneaten prepared, frozen or live foods promptly and siphon trapped organic waste before it decomposes.',
+  'Signs of underfeeding: Progressive thinning, hollow abdomen, poor growth, reduced activity or repeated failure to reach food. Consider illness and competition as well as ration size.',
   'Signs of overfeeding: Persistent leftovers, bloating where relevant, excess waste, fouled substrate or deteriorating water quality.'
 ];
 const profile = (id: string, data: Omit<Draft, 'id' | 'status'>): Draft => ({ id, status: 'research-incomplete', ...data });
