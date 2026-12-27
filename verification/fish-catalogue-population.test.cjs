@@ -45,9 +45,9 @@ test('760-row historical inventory reconciles to 762 after nine duplicate alloca
 
 test('water-type assignments and pending identities remain explicit', () => {
   assert.equal(entries.filter(entry => entry.water === 'Water type to confirm').length, 54);
-  assert.equal(entries.filter(entry => entry.water.split(', ').includes('Freshwater')).length, 694);
-  assert.equal(entries.filter(entry => entry.water.split(', ').includes('Brackish')).length, 16);
-  assert.equal(entries.filter(entry => entry.water.split(', ').includes('Marine')).length, 7);
+  assert.equal(entries.filter(entry => entry.water.split(', ').includes('Freshwater')).length, 702);
+  assert.equal(entries.filter(entry => entry.water.split(', ').includes('Brackish')).length, 26);
+  assert.equal(entries.filter(entry => entry.water.split(', ').includes('Marine')).length, 12);
   assert.match(catalogue, /waterTypeAssignmentPending: entry\.waterTypes\.length === 0/);
   assert.match(app, /record\.mainCategory === 'Fish' && record\.waterTypeAssignmentPending === true && waterType === 'Freshwater'/);
 });
@@ -505,4 +505,16 @@ test('next pleco batch has ten profiles and ten distinct feeding fields', () => 
   assert.match(data, /L017 was first used for a different Pseudancistrus fish/);
   assert.match(data, /LDA118/);
   assert.match(data, /L354/);
+});
+
+
+test('brackish and estuarine batch 16 contains ten unique research drafts with ten feeding subfields', () => {
+  const ids = ['scatophagus-tetracanthus','zenarchopterus-dunckeri','omobranchus-zebra','oryzias-javanicus','fundulus-grandis','zenarchopterus-dispar','terapon-jarbua','datnioides-campbelli','polynemus-paradiseus','oryzias-dancena'];
+  for (const id of ids) {
+    assert.ok(entries.some(entry => entry.id === id), 'Missing brackish batch listing: ' + id);
+    assert.ok(data.includes("'" + id + "': {"), 'Missing research profile: ' + id);
+  }
+  for (const label of ['Adult feeding frequency','Juvenile feeding frequency','Fry feeding frequency','Suitable food types','Feeding behaviour and method','Portion sizes','Feeding access in community aquariums','Leftover food and removal','Signs of underfeeding','Signs of overfeeding']) {
+    assert.ok(data.includes(label), 'Missing required feeding field: ' + label);
+  }
 });
