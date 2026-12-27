@@ -215,9 +215,9 @@ const fishRegisterEntries = fishRegisterMarkdown.split(/\r?\n/).flatMap(line => 
     id: match[5],
   }];
 });
-// 28 Dec 2026: Pleco locality-form audit added separate L028 and L073 population records; register now has 792 unique fish.
-if (fishRegisterEntries.length !== 792 || new Set(fishRegisterEntries.map(entry => entry.id)).size !== fishRegisterEntries.length) {
-  throw new Error('Fish register inventory failed validation: expected 792 unique canonical fish listings.');
+// 28 Dec 2026: Pleco locality-form audit added separate L028 and L073 population records; register now has 802 unique fish.
+if (fishRegisterEntries.length !== 802 || new Set(fishRegisterEntries.map(entry => entry.id)).size !== fishRegisterEntries.length) {
+  throw new Error('Fish register inventory failed validation: expected 802 unique canonical fish listings.');
 }
 
 // The GitHub fish register is the authoritative publication inventory.
