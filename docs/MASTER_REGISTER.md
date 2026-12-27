@@ -1400,3 +1400,26 @@ The required fish information is the user's exact four-section checklist recorde
 - L158 is held out because it may be part of the L136/LDA5/LDA6 form complex; no duplicate profile/alias merge was made. L131 remains unresolved and excluded.
 - Profile source commit: `bcd5ab4ce9192385e1684ada076a8e3d1ff4deb0`.
 - Status: **Implemented not yet verified** until build, tests, Pages, live inventory/deployed commit and Chromium checks pass.
+
+
+## Current fish inventory reconciliation — 27 December 2026
+
+The historical 760-row checkpoint from 25 December is superseded by the current GitHub register. An exact parse of the complete fish inventory section on `main` returns **752 rows, 752 unique canonical IDs and 752 unique common-name titles**. No duplicate IDs or titles remain. The current water-type counts are 694 freshwater-assigned, 16 brackish-assigned, 7 marine-assigned and 54 water-type-pending; water-type assignments can overlap.
+
+The arithmetic is fully accounted for: **760 historical rows − 9 duplicate allocation rows consolidated + 1 separately restored L233 listing = 752 current rows**. The nine removed rows are retained as searchable aliases on these canonical listings:
+
+| Removed allocation ID | Retained canonical ID | Alias retained |
+|---|---|---|
+| `pleco-l492` | `pleco-l385` | L492 |
+| `pleco-l029` | `pleco-l007` | L029 |
+| `pleco-l416` | `pleco-l413` | L416 |
+| `pleco-l241` | `pleco-l240` | L241 |
+| `pleco-l247` | `pleco-l218` | L247 |
+| `pleco-l295` | `pleco-l211` | L295 |
+| `pleco-l223` | `pleco-l221` | L223 |
+| `pleco-lda61` | `pleco-l140` | LDA61 |
+| `pleco-lda62` | `pleco-l140` | LDA62 |
+
+The former L224/L233 combined allocation was withdrawn because L233 is *Hypostomus fuscomaculatus* and L224 remains a separate provisional Hypostomus form. The distinct L233 listing (`pleco-l233`) was therefore restored; it is not a duplicate of L224.
+
+The application parser, build-time guard, regression test and deployment bundle check all use the current 752-row register as their expected inventory. The prior 760 figure is retained only as a dated historical checkpoint, not as the current target.
