@@ -1219,27 +1219,6 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
   'pleco-l004': {
     ...createPendingFishResearchProfile('pleco-l004'),
     reviewedOn: '2026-12-27',
-    identification: 'Angelicus Pleco / Portel Angelicus Pleco — Hypancistrus sp., Loricariidae. L004 and L005 are treated in L-number listings as juvenile and adult forms of the same Angelicus Pleco. Keep L005 searchable through this profile rather than creating a duplicate fish listing. L028 and L073 are described as related forms, not proven synonyms, so keep them separate.',
-    sources: [
-      { label: 'AquariumDomain — Pleco L-number reference, Part 1', url: 'https://www.aquariumdomain.com/blogs/UnderstandingPlecoLNumbersReferenceListPart1.shtml' },
-      { label: 'Aquarist Atlas — Plecos', url: 'https://www.aquaristatlas.com/plecos/' },
-      { label: 'AquaInfo — L-Numbers and LDA-numbers', url: 'https://aquainfo.nl/en/l-numbers-and-lda-numbers-the-explanation/' }
-    ]
-  },
-  'pleco-l006': {
-    ...createPendingFishResearchProfile('pleco-l006'),
-    reviewedOn: '2026-12-27',
-    identification: 'Brown Dot Peckoltia — Peckoltia oligospila (Günther, 1864), Loricariidae. L006 is the established trade identifier. The common name Spotted Peckoltia is also used.',
-    sources: [
-      { label: 'AquariumDomain — Pleco L-number reference, Part 1', url: 'https://www.aquariumdomain.com/blogs/UnderstandingPlecoLNumbersReferenceListPart1.shtml' },
-      { label: 'Aquarist Atlas — Plecos', url: 'https://www.aquaristatlas.com/plecos/' },
-      { label: 'AquaInfo — L-Numbers and LDA-numbers', url: 'https://aquainfo.nl/en/l-numbers-and-lda-numbers-the-explanation/' }
-    ]
-  },
-
-  'pleco-l004': {
-    ...createPendingFishResearchProfile('pleco-l004'),
-    reviewedOn: '2026-12-27',
     identification: 'Angelicus Pleco — Hypancistrus sp. L004/L005, Loricariidae. L004 and L005 are the juvenile and adult forms from the same Rio Tocantins population near Cametá; retain L005 as a searchable alias, not a separate listing. L028 (Rio Guamá) and L073 (Rio do Pará) are geographically distinct populations and remain separate trade records until their taxonomic relationship is resolved. “Peckoltia angelicus” is an incorrect trade name.',
     adultSizeAndFootprint: 'Adult size is commonly given as approximately 10 cm standard length or 12 cm total length; some references give 12–15 cm. Plan for a fish around 12 cm total length. Seriously Fish gives a minimum base of 120 × 30 cm; this is a footprint reference, not a volume-only rule. Provide several caves, broken sightlines and enough floor area to reduce competition. No reliable sex-specific adult body-size range is established; mature males are more slender than females in body condition and have broader heads and stronger odontodes.',
     originAndHabitat: 'Native to the lower Rio Tocantins near Cametá in Pará, northern Brazil. L004 and L005 are one Tocantins population represented by different growth stages in the L-number trade system. The closely related-looking L028 and L073 labels represent fish from the Rio Guamá and Rio do Pará respectively; do not silently merge these geographically separate populations.',
