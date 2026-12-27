@@ -14,6 +14,7 @@ const brackishBatch03 = fs.readFileSync(path.join(root, 'src/data/brackish-fish-
 const brackishBatch05 = fs.readFileSync(path.join(root, 'src/data/brackish-fish-research-batch-05.ts'), 'utf8');
 const brackishBatch06 = fs.readFileSync(path.join(root, 'src/data/brackish-fish-research-batch-06.ts'), 'utf8');
 const brackishBatch07 = fs.readFileSync(path.join(root, 'src/data/brackish-fish-research-batch-07.ts'), 'utf8');
+const plecoBatch02 = fs.readFileSync(path.join(root, 'src/data/pleco-research-batch-02.ts'), 'utf8');
 const css = fs.readFileSync(path.join(root, 'src/styles.css'), 'utf8');
 
 const entryPattern = /^- \*\*(.+?)\*\* — \*(.+?)\* · (.+?) · (Freshwater(?:, Brackish)?(?:, Marine)?|Brackish(?:, Marine)?|Marine|Water type to confirm) · `([^`]+)`$/gm;
@@ -25,11 +26,11 @@ const entries = [...register.matchAll(entryPattern)].map(match => ({
   id: match[5],
 }));
 
-test('fish register contains 770 unique canonical listings', () => {
-  assert.equal(entries.length, 770);
-  assert.equal(new Set(entries.map(entry => entry.id)).size, 770);
-  assert.equal(new Set(entries.map(entry => entry.name)).size, 770);
-  assert.ok(catalogue.includes('fishRegisterEntries.length !== 770') && catalogue.includes('expected 770 unique canonical fish listings'), 'Runtime inventory validation must use the same canonical count as the register');
+test('fish register contains 771 unique canonical listings', () => {
+  assert.equal(entries.length, 771);
+  assert.equal(new Set(entries.map(entry => entry.id)).size, 771);
+  assert.equal(new Set(entries.map(entry => entry.name)).size, 771);
+  assert.ok(catalogue.includes('fishRegisterEntries.length !== 771') && catalogue.includes('expected 771 unique canonical fish listings'), 'Runtime inventory validation must use the same canonical count as the register');
 });
 
 
@@ -52,7 +53,7 @@ test('760-row historical inventory reconciles to 762 after nine duplicate alloca
 test('water-type assignments and pending identities remain explicit', () => {
   assert.equal(entries.filter(entry => entry.water === 'Water type to confirm').length, 54);
   assert.equal(entries.filter(entry => entry.water.split(', ').includes('Freshwater')).length, 712);
-  assert.equal(entries.filter(entry => entry.water.split(', ').includes('Brackish')).length, 33);
+  assert.equal(entries.filter(entry => entry.water.split(', ').includes('Brackish')).length, 34);
   assert.equal(entries.filter(entry => entry.water.split(', ').includes('Marine')).length, 17);
   assert.match(catalogue, /waterTypeAssignmentPending: entry\.waterTypes\.length === 0/);
   assert.match(app, /record\.mainCategory === 'Fish' && record\.waterTypeAssignmentPending === true && waterType === 'Freshwater'/);
@@ -630,4 +631,18 @@ test('Brackish batch 07 adds three unique canonical entries with connected resea
   assert.ok(brackishBatch07.includes("verdict: 'No'") && brackishBatch07.includes("verdict: 'Conditional'"), 'Batch 07 must distinguish unsuitable routine community fish from conditional specialist solitary keeping');
   const namedSourceLines = brackishBatch07.split(/\r?\n/).filter(line => /Seriously Fish|FishBase|US Fish and Wildlife Service/.test(line));
   assert.ok(namedSourceLines.every(line => line.includes('sources:') || line.includes('label:')), 'Source names must appear only in bottom References entries');
+});
+
+
+test('Pleco research batch 02 connects ten existing canonical profiles with twelve sections and ten feeding fields', () => {
+  const ids = ['pleco-l012','pleco-l018','pleco-l021','pleco-l027','pleco-l031','pleco-l033','pleco-l034','pleco-l036','pleco-l037','pleco-l038'];
+  assert.equal(ids.length, 10);
+  for (const id of ids) {
+    assert.ok(entries.some(entry => entry.id === id), 'Missing canonical pleco listing: ' + id);
+    assert.ok(plecoBatch02.includes("'" + id + "': draft({"), 'Missing pleco profile: ' + id);
+  }
+  assert.ok(data.includes('PLECO_RESEARCH_BATCH_02') && data.includes('Object.assign(FISH_RESEARCH_PROFILES, PLECO_RESEARCH_BATCH_02)'), 'Pleco batch 02 is not connected to the shared profile map');
+  for (const label of ['Adult feeding frequency:','Juvenile feeding frequency:','Fry feeding frequency:','Suitable food types:','Feeding behaviour and method:','Portion sizes:','Feeding access in community aquariums:','Leftover food and removal:','Signs of underfeeding:','Signs of overfeeding:']) assert.ok(plecoBatch02.includes(label), 'Missing feeding field: ' + label);
+  for (const id of ['pleco-l012','pleco-l018','pleco-l021','pleco-l027','pleco-l031','pleco-l033','pleco-l034','pleco-l036','pleco-l037','pleco-l038']) assert.ok(catalogue.includes("'" + id + "':"), 'Missing alias map: ' + id);
+  assert.ok(!plecoBatch02.includes("'pleco-l010':"), 'L010 is a whiptail and must remain in the separate whiptail group');
 });
