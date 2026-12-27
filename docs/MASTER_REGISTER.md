@@ -1315,3 +1315,12 @@ The required fish information is the user's exact four-section checklist recorde
 - Retained locality forms separately pending resolution: Seriously Fish (2026) treats L052 as *Dekeyseria picta*; Catfish Codex still distinguishes L052 and L168 as Orinoco and Rio Negro forms with different pattern/fear-colour traits. No merge/alias applied.
 - Common names remain public titles; scientific names and taxonomy discussion remain inside profiles. Both drafts include ten distinct feeding fields and explicit unresolved items.
 - Commit: `bd84b4fcc4f2d1d2be24f50f2b18d456a2747c74`. Status: Implemented not yet build/deploy/live verified.
+
+
+## Pleco research checkpoint — Rio Araguari L053–L057 — 27 December 2026
+
+- Added researched drafts for five existing records: L053, L054, L055, L056 and L057. No new fish rows or images; canonical inventory remains 752 pending the next full audit.
+- L053 retained separately from L040 because the suggested equivalence is uncertain; genus usage varies between *Harttia* and *Cteniloricaria*. L054/L055/L057 remain genus-level IDs.
+- Corrected the L056 catalogue entry from the misleading “Rubber Pleco” / *Pseudancistrus* sp. to **Araguari Guyanancistrus** / *Guyanancistrus* sp. The often-repeated L056 = *Parancistrus aurantiacus* trade identification is false; L056 is the undescribed Rio Araguari Guyanancistrus.
+- All five drafts include ten distinct feeding fields; unknown diet, chemistry, breeding and legal details remain explicitly unresolved where species-specific evidence is missing.
+- Profile commit: `3b3615124aac40537b25a9b17ba5d837cda35e9a`; catalogue correction commit: `1ecd06503882b4f6dfb17317dfd0ab427fa2b1ce`. Status: Implemented not yet build/deploy/live verified.
