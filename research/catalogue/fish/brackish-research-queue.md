@@ -318,3 +318,35 @@ Updated application source: `src/data/brackish-fish-research-batch-08.ts`. All t
 **Inventory:** 782 → 792 unique canonical fish records; water-type assignments now 730 freshwater, 53 brackish, 32 marine and 54 pending (overlapping assignments). Photo slots 792; cleared fish image assignments remain 27.
 
 **GitHub files:** src/data/brackish-fish-research-batch-09.ts, src/data/fish-research-profiles.ts, docs/FISH_PROFILE_CLEARANCE_REGISTER_2026-12-26.md, src/data/aquarium-catalog.ts, and verification/fish-catalogue-population.test.cjs.
+
+
+## Brackish fish research intake — Batch 10 (28 December 2026)
+
+**Status: Implemented in GitHub; build, deployment and live verification pending.** Ten new canonical identities were screened against the GitHub-only 792-row register and added as Batch 10. The selection uses southern African estuary research and life-stage evidence; no mudskippers are included because their exposed-land and humid-air requirements are outside the aquarium-only fish scope.
+
+1. **Kappie Blenny** — *Omobranchus woodi* (`omobranchus-woodi`)
+   - Southern African endemic recorded from Mlalazi to the Berg Estuary; especially associated with rocky lower reaches of permanently open estuaries. Shy, burrowing blenny; male guards summer nests. Newly hatched larvae leave on ebb tide and return as postlarvae.
+2. **Super Klipfish** — *Clinus superciliosus* (`clinus-superciliosus`)
+   - Coastal and estuary-associated clinid found among stones and submerged plants in lower Cape estuaries and tide pools. Viviparous; recorded salinity 8–42. Large adults eat gobies and hermit crabs; not community stock.
+3. **River Goby** — *Glossogobius callidus* (`glossogobius-callidus`)
+   - Southern African endemic in both freshwater rivers and estuaries. Benthic camouflage, small invertebrate diet and guarded egg nests beneath rocks are documented. Freshwater and brackish listings reflect actual habitat occurrence.
+4. **Naked Goby** — *Croilia mossambica* (`croilia-mossambica`)
+   - Rare, very small burrowing goby of freshwater coastal lakes and brackish estuaries. Constructs sand burrows and feeds on slow-moving benthic invertebrates. Males guard adhesive eggs; older regional conservation material warns that local collection requires permits and captive breeding potential is poor.
+5. **Knysna Sandgoby** — *Psammogobius knysnaensis* (`psammogobius-knysnaensis`)
+   - Southern African endemic of sandy estuary-mouth and channel habitats. Spawns in estuaries and marine waters; larvae are exported to sea at nocturnal high tide and later return. Feeds mainly at night on small benthic invertebrates.
+6. **Cape Halfbeak** — *Hyporhamphus capensis* (`hyporhamphus-capensis`)
+   - Southern African endemic of estuarine and coastal waters, often near submerged aquatic plants. Recorded salinity 1–42 and occasional freshwater entry. Juveniles eat small invertebrates; larger fish also consume macrophytes and plant-associated bivalves.
+7. **Prison Goby** — *Caffrogobius gilchristi* (`caffrogobius-gilchristi`)
+   - Southern African endemic found in estuaries and marine tidal pools, often among macrophytes. Breeds mainly September–January; eggs attach to submerged objects and larvae leave on ebb tide. Wild diet includes small crustaceans, worms, insect larvae and small fish.
+8. **Short-tailed Pipefish** — *Microphis brachyurus* (`microphis-brachyurus`)
+   - Indo-Pacific species recorded on the east African coast to KwaZulu-Natal. Juveniles/subadults are usually estuarine; adults occur upstream in freshwater. Male carries eggs in a tail brood pouch; specialised live-prey feeding is a major unresolved captive-care issue.
+9. **Longsnout Pipefish** — *Syngnathus temminckii* (`syngnathus-temminckii`)
+   - Common in southern African estuaries and submerged eelgrass, also recorded offshore. Male broods embryos; breeding occurs in estuaries and sea. Feeds on copepods and amphipods; a reported mass mortality near 32°C is an important caution, not a captive target.
+10. **Speartail Goby** — *Oxyurichthys keiensis* (`oxyurichthys-keiensis`)
+    - Small western Indian Ocean goby reaching the upper reaches of southern African estuaries. The local monograph reports it as estuarine-only in southern Africa, with a recorded salinity range of 1–35; diet is dominated by small crustaceans and polychaetes. Life-history information is sparse.
+
+**Research controls:** ten new IDs; common names are primary labels; each profile has twelve research sections, ten distinct Feeding fields, bottom-only References and explicit unknowns. Water tags follow natural habitat/life-stage records, not salt tolerance alone. All ten remain **research-incomplete** and are not completed care profiles or stocking approvals. No exact-identity image reuse licence has been cleared. South African legal/import/collection status remains unverified; the Naked Goby has a historic local permit warning requiring current official confirmation.
+
+**Inventory:** 792 → 802 unique canonical fish records; water-type assignments now 734 freshwater, 63 brackish, 39 marine and 54 pending (overlapping assignments). Photo slots 802; cleared fish image assignments remain 27. Build, deployment and live verification are pending.
+
+**GitHub files:** `src/data/brackish-fish-research-batch-10.ts`, `src/data/fish-research-profiles.ts`, `docs/FISH_PROFILE_CLEARANCE_REGISTER_2026-12-26.md`, `src/data/aquarium-catalog.ts`, `verification/fish-catalogue-population.test.cjs` and `.github/workflows/deploy.yml`.
