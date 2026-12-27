@@ -1057,6 +1057,23 @@ Sources: [ScotCat — L142/LDA033](https://www.scotcat.com/loricariidae/baryanci
 - **Status:** **Completed & verified.** GitHub Actions workflow [#52134459995](https://github.com/spanseg-gif/AA/actions/runs/52134459995) completed successfully for current `main` commit `a2736fb7d52be4d62ed191dde92df0dc4e138bff`. Regression/catalogue tests, type-check, production build, Pages artifact upload/publication, live-site/bundle/fish-inventory/deployed-commit checks and Chromium launch all passed. No catalogue rows, alias merges or image assignments were added.
 
 
+
+
+## Pleco research batch — L180–L196 — 27 December 2026
+
+- **Batch size:** ten existing catalogue records enriched in `src/data/fish-research-profiles.ts`: Ancistrus Pleco (L180), Starlight Bristlenose Catfish (L183), Blonde Rubbernose Bulldog Pleco (L187b/L444), Light Rubbernose Pleco (L188), Banded Pancake Pleco (L189), Royal Pleco (L190), Dull-eyed Royal Pleco (L191), Hypostomus Pleco (L192), Velour Pleco (L193), and Fatamorgana Pleco (L196).
+- No new catalogue rows, aliases, image assignments or inventory-count changes were made. All ten entries received the ten distinct feeding fields; where no species-specific schedule or ration was verified, the profile labels the daily schedule as a practical starting point and leaves fry schedules unresolved.
+- L180 remains undescribed `Ancistrus` sp.; locality and lookalike-form uncertainty are retained.
+- L183 is treated as `Ancistrus dolichopterus`; conflicting standard-length/total-length measurements and historical misidentification are retained.
+- L187b/L444 remains one `Chaetostoma formosae` profile. Published temperature recommendations conflict; the profile preserves the conflict and notes its Vulnerable assessment.
+- L188 is identified as `Chaetostoma nudirostre`; detailed water chemistry and captive breeding data remain incomplete.
+- L189 is deliberately unresolved: references conflict between unidentified Ancistrini and a `Pseudolithoxus kelsorum` trade assignment. No binomial is treated as confirmed and community suitability remains Not assessed.
+- L190 remains `Panaque nigrolineatus` with locality/taxonomic caveats; L191 remains a separate undescribed `Panaque` trade form. They are not merged.
+- L192 remains undescribed `Hypostomus` sp.; L193 remains provisional `Acanthicus` sp. aff. `hystrix` with a reported extreme adult size and community suitability No.
+- L196 is treated as `Pterygoplichthys lituratus`; adult size, footprint and legal status remain qualified/unverified.
+- L186 was excluded because the current identity reference links it to the already-profiled L064 record; no duplicate profile was created.
+- South African legal status remains unverified for these entries. No image rights or image assignments were changed.
+- Status remains **Implemented not yet verified** until regression tests, build, GitHub Pages publication, live bundle/inventory/deployed-commit checks and Chromium verification all pass.
 ## Pleco research batch — L147–L179 — 27 December 2026
 
 - Enriched ten existing Pleco research records in `src/data/fish-research-profiles.ts`: L147, L148, L149, L154, L156, L159, L166, L170, L175 and L179. No catalogue rows, aliases, image assignments or inventory counts were changed.
