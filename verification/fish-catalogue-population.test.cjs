@@ -359,7 +359,7 @@ test("Adolfo's Cory size and aquarium footprint guidance is concise and not dupl
 
 test('Kieser Pleco L003 has a researched 12-section profile and ten distinct feeding fields', () => {
   assert.ok(data.includes("'pleco-l003': {"));
-  assert.match(data, /Kieser Pleco — Baryancistrus sp\\. L003/);
+  assert.ok(data.includes('Kieser Pleco — Baryancistrus sp. L003'));
   for (const label of ['Adult feeding frequency:', 'Juvenile feeding frequency:', 'Fry feeding frequency:', 'Suitable food types:', 'Feeding behaviour and method:', 'Portion sizes:', 'Feeding access in community aquariums:', 'Leftover food and removal:', 'Signs of underfeeding:', 'Signs of overfeeding:']) {
     assert.ok(data.includes(label), 'Missing L003 feeding field: ' + label);
   }
