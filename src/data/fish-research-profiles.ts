@@ -909,11 +909,141 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
   'pleco-l001': {
     ...createPendingFishResearchProfile('pleco-l001'),
     reviewedOn: '2026-12-27',
-    identification: 'Gold Spot Pleco — Pterygoplichthys joselimaianus (Weber, 1991), Loricariidae. Also listed historically under Glyptoperichthys joselimaianus. L001 is the established trade identifier; L022 is also cross-listed as a historical allocation and remains a searchable alias rather than a separate species record unless locality evidence establishes otherwise.',
+    identification: 'Gold Spot Pleco — Pterygoplichthys joselimaianus (Weber, 1991), Loricariidae, subfamily Hypostominae. Trade identifiers L001 and L022 are generally treated as the same species, although colour forms have been described differently. Older literature uses Glyptoperichthys joselimaianus. Native to the Tocantins River basin in Brazil.',
+    adultSizeAndFootprint: 'Plan around an adult of approximately 40–50 cm total length. Published figures vary: 30–35 cm in some aquarium care sheets, about 40 cm in specialist catfish references, and up to 50 cm total length in a specialist L-number database; a documented standard-length measurement is about 30.7 cm and must not be confused with total length. For long-term adult care, use a tank at least 180 cm long with a broad floor area; around 450–570 L or more is a conservative planning range, not a guarantee that any tank of that volume is adequate. A 150 cm / 250 L minimum appears in older care sheets but is a low-end figure for a fish that may approach 50 cm total length and produce substantial waste. No reliable species-specific evidence establishes a different male and female body-size range; keep one shared adult-size estimate. Males are reported to develop larger fins, especially the dorsal fin.',
+    originAndHabitat: 'Native to the Tocantins River basin in Brazil, including the Pará, Goiás and Tocantins region; the type locality is associated with the Rio Tocantins near Tucuruí. The exact microhabitat and seasonal habitat use need further species-specific confirmation. This is a freshwater, bottom-dwelling loricariid. The trade forms L001 and L022 are generally treated as one species, with colour-pattern differences reported between forms.',
+    waterAndStability: 'A practical preferred range is approximately 25–29°C, with published aquarium ranges extending about 23–30°C. A commonly reported pH range is 6.5–7.2; broader tolerance claims extend outside this and should not be treated as a reason to make rapid adjustments. One care sheet reports GH around 3–10 dGH, while other references describe broader hardness tolerance; retain 3–10 dGH as a published guide rather than a proven limit. No defensible species-specific KH or TDS target was established. Maintain ammonia 0 and nitrite 0, keep nitrate low through effective filtration and regular water changes, and avoid sudden temperature or pH swings.',
+    flowOxygenSubstrate: 'Use strong, reliable filtration sized for a large, high-waste adult. Provide brisk water movement through part of the aquarium and quieter resting areas out of the current; maintain good oxygenation and surface exchange. Dim lighting, a dark substrate, bogwood, secure rocky caves and shaded retreats are suitable. Secure all heavy décor so it cannot shift if the fish moves around it. Robust plants such as Anubias and Java fern attached to wood are safer choices than delicate or newly planted stems, which may be uprooted during foraging. No single substrate grain size has been established as a strict species-specific requirement.',
+    socialBehaviour: 'A bottom-dwelling fish that commonly shelters in shaded retreats and is more likely to forage when lighting is reduced. Juveniles are generally peaceful, but adults can become boisterous and territorial, particularly toward their own kind and similarly sized loricariids competing for shelters. There is no evidence-based need to keep a group; a single adult is the safer default. Multiple large specimens require a very spacious aquarium, separate shelters and visual barriers.',
+    dietAndHealth: 'Omnivorous grazer and forager. Algae and natural biofilm are supplementary foods, not a complete diet. Offer a varied plant-rich base with complete sinking catfish foods and occasional animal-protein foods. A major avoidable problem is starvation or malnutrition when the fish is purchased as an algae-cleaner and is not deliberately fed. Adults produce substantial waste, so heavy filtration, regular maintenance and removal of uneaten vegetables are important.',
+    lifespanGrowthSourcing: 'Described as long-lived, but a reliable species-specific captive lifespan in years was not established in the reviewed evidence. It grows into a large adult and must be planned for from purchase size. The species has been bred in commercial ponds in Southeast Asia; an individual fish may be captive-bred or wild-caught, so verify provenance rather than assuming. The species is listed as Least Concern in the 2022 assessment cited by specialist catfish references; this does not remove the need to verify current local rules or prevent release into the wild.',
+    breeding: 'Egg-layer. Natural spawning is associated with long tunnels excavated into muddy riverbanks, which provide the spawning/incubation site. Home-aquarium breeding is considered very difficult because a suitable bank-like burrow is not normally available; commercial pond breeding is reported. Exact sexual maturity, courtship sequence, egg count, incubation duration, fry development and parental-care details were not reliably established. Males are reported to have larger fins, especially the dorsal fin; this is not evidence that males have a different adult body-size range.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Can live with appropriately sized, peaceful community fish in a very large, mature freshwater aquarium. Adult size, high waste output and territorial behaviour around other large plecos or similar bottom-dwelling loricariids make it unsuitable for small aquariums and cramped mixed-pleco communities. Provide ample floor space, multiple shelters and feeding access.' },
+    southAfricaLegal: 'Species-specific South African import, possession and invasive-species status has not yet been verified. Do not infer legality from aquarium-trade availability; check current national and provincial requirements before import, transport, sale or possession. Never release aquarium specimens into natural waterways.',
+    unresolved: [
+      'Exact maximum total length and the spread of adult sizes across wild and captive populations.',
+      'A reliable species-specific captive lifespan in years.',
+      'Species-specific KH and TDS targets, and a validated nitrate threshold.',
+      'Juvenile feeding frequency beyond a practical daily baseline; no species-specific fry first-food or fry-feeding schedule was verified.',
+      'Precise adult portion sizes by body mass and feeding frequency across life stages.',
+      'Age/size at sexual maturity, courtship details, egg count, incubation time, fry development and confirmed parental-care behaviour.',
+      'Species-specific disease predispositions and medication sensitivities.',
+      'Current South African import, possession and invasive-species rules.'
+    ],
+    appliedResearchNotes: [
+      { section: '1. Fish identification', notes: [
+        'Common name: Gold Spot Pleco; also called Gold-flecked Sailfin Pleco or Marbled Sailfin Plec.',
+        'Scientific name: Pterygoplichthys joselimaianus (Weber, 1991).',
+        'Trade identifiers: L001 and L022 are generally treated as the same species; preserve the code supplied with the individual fish.',
+        'Older scientific combination: Glyptoperichthys joselimaianus.',
+        'Classification: Family Loricariidae; subfamily Hypostominae; tribe Pterygoplichthini.',
+        'Natural distribution: Tocantins River basin, Brazil, including the states of Pará, Goiás and Tocantins.',
+        'Wild/captive-bred: Commercial pond breeding is reported in Southeast Asia; verify the provenance of each fish.'
+      ] },
+      { section: '2. Physical characteristics', notes: [
+        'Adult size: Plan for approximately 40–50 cm total length; do not confuse the documented standard-length measurement with total length.',
+        'Male size: No reliable separate male body-size range established.',
+        'Female size: No reliable separate female body-size range established.',
+        'Sex differences: Mature males are reported to develop larger fins, especially the dorsal fin. Female fullness alone is not a reliable sexing method.',
+        'Growth: A small shop juvenile is not representative of its eventual adult size; exact species-specific growth rate is not established.',
+        'Lifespan: Described as long-lived, but an exact captive lifespan in years remains unverified.'
+      ] },
+      { section: '3. Aquarium size and environment', notes: [
+        'Adult aquarium planning: Use a tank at least 180 cm long with a broad, unobstructed footprint for a mature specimen.',
+        'Volume: Approximately 450–570 L or more is a conservative planning range; tank dimensions, filtration and stocking still determine suitability.',
+        'Lower published minimums: 150 cm / 250 L appears in older care sheets, but it is a low-end figure for a fish that may approach 50 cm total length.',
+        'Filtration: Use strong, reliable filtration and accessible mechanical media; adults produce substantial waste.',
+        'Lighting: Dim to moderate lighting with shaded resting areas.',
+        'Shelters: Provide secure caves, bogwood and rocky retreats large enough for the adult to turn around.',
+        'Water movement: Create brisk-flow areas and quieter resting zones rather than forcing the whole tank into one strong current.',
+        'Oxygenation: Maintain good oxygenation and surface exchange.',
+        'Plants: Prefer robust plants attached to wood, such as Anubias and Java fern; foraging may uproot delicate or newly planted plants.'
+      ] },
+      { section: '4. Water parameters', notes: [
+        'Temperature: A practical preferred range is 25–29°C; published ranges vary from about 23°C to 30°C.',
+        'pH: A common published range is 6.5–7.2; broader tolerance claims exist, so prioritise stable conditions.',
+        'GH: One care sheet reports approximately 3–10 dGH; broader hardness tolerance is also claimed, so treat this as a guide rather than a proven limit.',
+        'KH: No reliable species-specific target verified.',
+        'TDS: No reliable species-specific target verified.',
+        'Ammonia and nitrite: Maintain both at 0.',
+        'Nitrate: Keep low with effective filtration and regular partial water changes; a species-specific numerical ceiling was not established.',
+        'Stability: Avoid sudden temperature, pH or hardness changes.'
+      ] },
+      { section: '5. Substrate and aquarium layout', notes: [
+        'Substrate: A dark substrate is commonly used in aquarium care; no strict species-specific grain-size requirement was verified.',
+        'Foraging: Leave open bottom areas for the fish to move and graze.',
+        'Wood and rock: Use stable bogwood and secure rocky caves; do not allow heavy décor to wobble or topple.',
+        'Shelter: Provide shaded retreats with enough room for the adult body.',
+        'Planting: Attach robust plants to wood or rock; loose delicate plants may be uprooted during foraging.',
+        'Natural layout: Combine shaded cover, secure retreats, open floor space, brisk-flow areas and calmer resting zones.'
+      ] },
+      { section: '6. Feeding and nutrition', notes: [
+        'Adult feeding frequency: A practical starting point is one deliberate feed daily, offered as lighting is reduced or after lights-out. Fresh vegetable matter can be offered regularly; the exact species-specific schedule has not been established.',
+        'Juvenile feeding frequency: Ensure juveniles receive food every day and are not expected to live on algae. Smaller portions may be divided into more than one feed if growth and body condition require it; no validated L001-specific multiple-feed schedule was found.',
+        'Fry feeding frequency and first foods: Not yet verified for this species. Do not copy a generic pleco fry schedule without evidence.',
+        'Suitable food types: Vegetable matter such as courgette, cucumber, lettuce, pumpkin, squash, spinach and sweet potato; algae wafers; complete sinking catfish pellets, granules, tablets or wafers; occasional frozen foods such as bloodworm and chopped prawn.',
+        'Feeding behaviour and method: Omnivorous grazer/forager. Algae and biofilm supplement the diet but are not sufficient alone. Offer sinking foods and plant matter on the bottom, preferably when the fish is most active.',
+        'Portion sizes: Begin with a modest amount that the fish can consume during its active period. Adjust to body condition and actual intake rather than using a fixed pellet count.',
+        'Feeding access in community aquariums: Place sinking foods where the pleco can reach them without being displaced by faster bottom-feeders. Use more than one feeding location if other large bottom dwellers compete.',
+        'Leftover food and removal: Remove uneaten vegetables the following morning and clear persistent food debris to limit water-quality deterioration.',
+        'Signs of underfeeding: Progressive thinning, a hollow or pinched abdomen, poor growth or continued reliance on algae alone. Check whether the fish is actually reaching the food.',
+        'Signs of overfeeding: Persistent uneaten food, vegetables decomposing in the tank, excess waste and deteriorating water quality. Reduce the ration and improve removal rather than allowing food to accumulate.',
+        'Breeding and recovery feeding: A varied, nutritious diet with complete sinking foods and suitable vegetable matter is appropriate during conditioning; exact conditioning frequency and recovery schedules remain unverified.',
+        'Food preparation: Anchor vegetable pieces so they remain accessible on the bottom; cut them to manageable pieces and thaw frozen foods before offering.'
+      ] },
+      { section: '7. Behaviour and temperament', notes: [
+        'Temperament: Generally peaceful toward appropriately sized community fish, but adults can become boisterous.',
+        'Activity: Often shelters during bright periods and forages more when lighting is reduced.',
+        'Swimming region: Bottom-dwelling.',
+        'Territorial behaviour: Adults may defend preferred shelters against their own kind and similarly sized loricariids.',
+        'Group size: No group requirement established; a single adult is the safer default.',
+        'Multiple specimens: Only consider in a very spacious aquarium with multiple shelters and visual barriers.'
+      ] },
+      { section: '8. Tankmates and compatibility', notes: [
+        'Suitable tankmates: Appropriately sized, peaceful mid-water community fish that tolerate the same warm freshwater conditions.',
+        'Conditional tankmates: Other large bottom-dwellers only where there is ample floor space, separate shelters and reliable feeding access.',
+        'Incompatible situations: Small aquariums, cramped mixed-pleco communities and setups with only one contested cave.',
+        'Shrimp, crayfish and snail compatibility: Species-specific interaction evidence was not established; assess the adult fish size and the invertebrate species rather than assuming blanket safety.',
+        'Predation: No reliable evidence found that this species routinely hunts healthy mid-water fish; do not claim it is a universal predator or a clean-up fish.',
+        'Community verdict: Conditional — appropriate only when adult size, territory, waste production and food access can be accommodated.'
+      ] },
+      { section: '9. Breeding and reproduction', notes: [
+        'Reproductive mode: Egg-layer.',
+        'Natural spawning site: Long tunnels excavated into muddy riverbanks are reported as the natural nesting/incubation site.',
+        'Aquarium breeding: Home-aquarium spawning is considered very difficult because the bank-like burrow is hard to reproduce.',
+        'Commercial breeding: Pond breeding is reported for the ornamental trade.',
+        'Sexing: Males are reported to have larger fins, especially the dorsal fin; reliable juvenile sexing is not established.',
+        'Maturity, courtship, egg count, incubation time, fry development and confirmed parental care: Not yet verified.'
+      ] },
+      { section: '10. Health and common problems', notes: [
+        'Common preventable problem: Starvation or malnutrition when bought as an algae-eating cleaner and not given a complete deliberate diet.',
+        'Water-quality risk: Adults produce substantial waste; insufficient filtration or neglected maintenance can cause deteriorating conditions.',
+        'Stress indicators: Reduced feeding, hiding beyond its normal pattern, rapid breathing or visible loss of body condition require checks of water quality, oxygen and health.',
+        'Prevention: Quarantine new fish, maintain stable clean water, provide strong filtration and monitor actual food intake.',
+        'Disease and medication sensitivities: No reliable species-specific disease list or medication sensitivity was verified.'
+      ] },
+      { section: '11. Special considerations', notes: [
+        'Care level: Intermediate mainly because of adult size, space, filtration and feeding demands.',
+        'Sourcing: Commercial pond-bred fish are reported; ask for provenance and do not assume all stock is captive-bred.',
+        'Conservation: Listed as Least Concern in the 2022 assessment cited by specialist catfish references.',
+        'South African legal status: Not yet verified; check current national and provincial import/possession requirements before acquisition or movement.',
+        'Identification mistakes: Older literature may use Glyptoperichthys joselimaianus. L001 and L022 are generally treated as the same species, but preserve the supplied code and do not confuse this fish with other large sailfin plecos.',
+        'Important warning: This is not a small clean-up fish and should not be acquired for algae control.'
+      ] },
+      { section: '12. Overall care assessment', notes: [
+        'Overall difficulty: Intermediate for a keeper able to provide a very large, mature and well-filtered freshwater aquarium.',
+        'Community suitability: Conditional; choose peaceful tankmates and manage competition with other large bottom-dwellers.',
+        'Main challenges: Adult size, high waste output, shelter territory, plant disturbance and the need for a deliberate varied diet.',
+        'Recommended conditions: A long adult aquarium with broad floor space, strong filtration, oxygenated water, stable warm parameters, secure shaded shelters and reliable bottom-feeding access.',
+        'Before acquiring: Confirm the adult housing plan first. Do not buy a juvenile for a small aquarium or as an algae-cleaner.'
+      ] }
+    ],
     sources: [
-      { label: 'AquariumDomain — Pleco L-number reference, Part 1', url: 'https://www.aquariumdomain.com/blogs/UnderstandingPlecoLNumbersReferenceListPart1.shtml' },
-      { label: 'Aquarist Atlas — Plecos', url: 'https://www.aquaristatlas.com/plecos/' },
-      { label: 'AquaInfo — L-Numbers and LDA-numbers', url: 'https://aquainfo.nl/en/l-numbers-and-lda-numbers-the-explanation/' }
+      { label: 'ScotCat — Pterygoplichthys joselimaianus', url: 'https://www.scotcat.com/loricariidae/pterygoplichthys_joselimaianus.htm' },
+      { label: 'Fishkeeping — Gold Spot Pleco L001/L022 care sheet', url: 'https://www.fishkeeping.co.uk/modules/caresheets/caresheet.php?caresheetID=94' },
+      { label: 'Glass & Gill — Gold Spot Pleco care and keeping', url: 'https://www.glassandgill.co.za/products/gold-spot-pleco' },
+      { label: 'Fishkeeper — Marbled Sailfin Plec L001/L022', url: 'https://www.fishkeeper.co.uk/fish/freshwater/catfish/marbled-sailfin-plec-l001-l022' },
+      { label: 'Welsfans — Pterygoplichthys joselimaianus L001', url: 'https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=86' }
     ]
   },
   'pleco-l002': {
