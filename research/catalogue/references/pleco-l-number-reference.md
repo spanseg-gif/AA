@@ -324,3 +324,39 @@ The existing Tiger Pleco record now has a 12-section research draft. L002 and L0
 - Adult males develop a broader head and stronger snout odontodes; males may be territorial toward other large loricariids. Small groups or individual keeping are both reported.
 - L067 is not L017. L017 is now Hopliancistrus wolverine; the old trade confusion must not create a catalogue alias or duplicate.
 - Sources: Silva, Roxo & Oliveira (2015), ZooKeys 482:21–34 https://doi.org/10.3897/zookeys.482.6909 ; Welsfans https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=155 ; ScotCat https://www.scotcat.com/loricariidae/pseudancistrus_asurini.htm ; Aquarium World https://aquariumworld.nz/forums/fish/articles-guides/tropical-freshwater/gold-nuggets-and-snowflakes-baryancistrus-r10/ .
+
+## Pleco batch L068–L087 identity and care review — 27 December 2026
+
+- **L068 — Cotton-spotted Pleco:** specialist records place it in *Baryancistrus* sp., from the Transamazonica corridor between Altamira and Marabá, Pará. Reported above 25 cm, 150 cm tank baseline, 26–30°C and pH 6.0–7.0; predominantly herbivorous. Captive breeding and detailed life-history information are not established.
+- **L069 — Orange-black Pleco:** undescribed Tapajós form from near Santarém, about 15 cm and a 100 cm tank baseline. Genus placement differs: L-Welse calls it *Peckoltia* sp.; Welsfans retains *Ancistomus* sp. Keep the disagreement visible.
+- **L070 — Zombie Pleco:** *Hypancistrus* sp. from the Rio Tapajós near Santarém; reports range from about 12 to 18 cm, with 80–100 cm aquarium guidance. Warm, oxygen-rich water, caves and sinking animal foods are important. Cave spawning and male brood care are reported.
+- **L071/L181/L249 — Peppermint Bristlenose:** one undescribed *Ancistrus* allocation, not three species. Adult size reported around 25–30 cm, 120 cm aquarium baseline. Preserve code-specific collection locality; do not confuse with L183 *Ancistrus dolichopterus*.
+- **L072 — Yellow Prince Tiger Pleco:** undescribed *Peckoltia* sp. from Rio Tocantins near Cametá; around 12 cm, 80 cm aquarium baseline, 25–29°C and pH 5.5–7.5. Omnivorous; peaceful small-group keeping is reported.
+- **L075 — Para Pleco:** *Peckoltia sabaji* Armbruster, 2003. L075, L124 and L301 are linked identifiers; LDA02 is a separate LDA code associated with the same species. Formal description reports Guyana Shield drainages and a maximum 19.77 cm standard length; aquarium sources commonly cite 20–25 cm total length. Plant/aufwuchs-oriented with animal foods accepted.
+- **L076 — Orange-seam Pleco:** undescribed orange-fringed form, usually listed as *Peckoltia* sp., around 12–15 cm. L099 is reported by some specialist sources as a colour form of L076; AA's existing L099 candidate remains separate pending explicit duplicate-allocation reconciliation. L265 is a similar-looking but geographically separate form and stays distinct.
+- **L077 — Bruno Pleco:** undescribed *Hypostomus* in the cochliodon group from the Rio Parnaíba basin. Sources disagree over whether L077 is linked to L137 *Hypostomus soniae* from the Tapajós. Keep the AA L077 and L137 candidates separate pending specimen/locality reconciliation; do not conflate standard length and total length.
+- **L078 — Velhomonge Pleco:** specialist L-number records identify L078 as *Hypostomus velhomonge*, distributed across tributaries of the Rio Parnaíba basin in Maranhão and Piauí. Reported around 30 cm and 150 cm aquarium baseline.
+- **L087 — Iron-faced Pleco:** undescribed *Hypostomus* sp. from Rio Xingu near Altamira; reported 25–30 cm, 150 cm tank baseline, 26–30°C and pH 5.5–7.5. Captive breeding is not established.
+- No L-number alone is treated as proof of species identity. All uncertain aliases and taxonomic placements remain flagged rather than being silently consolidated.
+
+### Sources for L068–L087
+
+- Welsfans — L-number database, L068–L078: https://www.suedamerikafans.de/en/wels-datenbank/l-nummern/
+- Welsfans — Baryancistrus sp. L068: https://www.suedamerikafans.de/wels-datenbank/welsart/?art=156
+- L-Welse — L-number index: https://www.l-welse.com/index.php?page=l1
+- L-Welse — Peckoltia sp. L069: https://www.l-welse.com/reviewpost/showproduct.php/product/81
+- Welsfans — Ancistomus/Peckoltia sp. L069: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=157
+- ScotCat — Hypancistrus sp. L070: https://www.scotcat.com/loricariidae/hypancistrus_sp_l70.htm
+- L-Welse — Hypancistrus sp. L070: https://www.l-welse.com/reviewpost/showproduct.php/product/82
+- ScotCat — Ancistrus sp. L071: https://www.scotcat.com/loricariidae/ancistrus_sp_l71.htm
+- Catfish Codex — Ancistrus sp. L071: https://catfishcodex.com/page-one/ancistrus/ancistrus-sp-l71/
+- ScotCat — Peckoltia sp. L072: https://www.scotcat.com/loricariidae/peckoltia_sp_1072.htm
+- Armbruster (2003) — Peckoltia sabaji, Zootaxa 344:1–12: https://doi.org/10.11646/zootaxa.344.1.1
+- FishBase — Peckoltia sabaji: https://www.fishbase.se/Fieldguide/FieldGuideSummary.php?c_code=862&genusname=Peckoltia&speciesname=sabaji
+- Aquarium Glaser — L076/L099 colour-form interpretation: https://www.aquariumglaser.de/en/fisharchive/peckoltia-sp-l76-2/
+- Catfish Codex — L076/L099: https://catfishcodex.com/page-one/peckoltia/peckoltia-sp-l76-l99/
+- Seriously Fish — Hypostomus sp. L077/137: https://www.seriouslyfish.com/species/hypostomus-sp
+- AquaInfo — L077/L137 interpretation: https://aquainfo.nl/en/l-numbers-and-lda-numbers-the-explanation/
+- L-Welse forum — Hypostomus velhomonge/L078 identification: https://www.l-welse.com/forum/showthread.php?t=37102
+- Welsfans — Hypostomus sp. L087: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=175
+- L-Welse — Hypostomus sp. L087: https://www.l-welse.com/reviewpost/showproduct.php/product/2/cat/2
