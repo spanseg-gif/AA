@@ -9,17 +9,17 @@ const feeding = (foods: string, method: string, access: string, fry: string) => 
   'Suitable food types: ' + foods,
   'Feeding behaviour and method: ' + method,
   'Portion sizes: No measured species-specific ration is established. Start modestly, observe consumption and body condition, and adjust without persistent leftovers.',
-  'Feeding access in community aquariums: Use more than one feeding point where needed and confirm that each fish actually eats; do not count food merely being present as proof of intake.',
+  'Feeding access in community aquariums: ' + access,
   'Leftover food and removal: Remove uneaten prepared, frozen or fresh foods promptly; siphon trapped organic waste and keep water quality stable.',
   'Signs of underfeeding: Progressive thinning, hollow abdomen, poor growth, reduced activity or repeated failure to reach food.',
   'Signs of overfeeding: Persistent leftovers, bloating, excess waste, fouled substrate or deteriorating water quality.'
 ];
-const applied = (identity: string, size: string, setup: string, water: string, behaviour: string, compatibility: string, breeding: string, feed: string[]) => [
+const applied = (identity: string, size: string, setup: string, water: string, layout: string, behaviour: string, compatibility: string, breeding: string, feed: string[]) => [
   { section: '1. Fish identification', notes: [identity] },
   { section: '2. Physical characteristics', notes: [size, 'Do not show separate male/female adult-size lines unless a reliable species-specific difference is established.'] },
   { section: '3. Aquarium size and environment', notes: [setup, 'Choose dimensions for adult swimming space and social behaviour; volume alone does not establish suitability.'] },
   { section: '4. Water parameters', notes: [water, 'Maintain stable, clean, oxygenated water. Ammonia and nitrite should remain at 0; keep nitrate controlled through filtration and maintenance.'] },
-  { section: '5. Substrate and aquarium layout', notes: [setup] },
+  { section: '5. Substrate and aquarium layout', notes: [layout] },
   { section: '6. Feeding and nutrition', notes: feed },
   { section: '7. Behaviour and temperament', notes: [behaviour] },
   { section: '8. Tankmates and compatibility', notes: [compatibility] },
