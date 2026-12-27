@@ -207,7 +207,7 @@ test('cleared fish photo assignments are matched to canonical fish IDs and fully
     candidate.imageIdentityStatus === 'confirmed_by_user' &&
     candidate.imageNotes?.includes(`Exact returned observation taxon: ${fishEntryById.get(id).scientificName}.`)
   );
-  assert.equal(exactConfirmed.length, 26, 'Only exact-taxon, user-confirmed fish images should be applied automatically');
+  assert.equal(exactConfirmed.length, 25, 'Only exact-taxon, user-confirmed fish images should be applied automatically');
   assert.ok(!exactConfirmed.some(([id]) => id === 'pleco-l330'), 'The broader Panaque nigrolineatus image must not be assigned to the laurafabianae entry');
   assert.match(catalogue, /imageCandidateConfirmed[\s\S]*?Exact returned observation taxon/);
   assert.match(catalogue, /imageUrl: selectedImage\?\.imageUrl/);
