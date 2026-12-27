@@ -11,6 +11,7 @@ const app = fs.readFileSync(path.join(root, 'src/App.tsx'), 'utf8');
 const data = fs.readFileSync(path.join(root, 'src/data/fish-research-profiles.ts'), 'utf8');
 const brackishBatch02 = fs.readFileSync(path.join(root, 'src/data/brackish-fish-research-batch-02.ts'), 'utf8');
 const brackishBatch03 = fs.readFileSync(path.join(root, 'src/data/brackish-fish-research-batch-03.ts'), 'utf8');
+const brackishBatch05 = fs.readFileSync(path.join(root, 'src/data/brackish-fish-research-batch-05.ts'), 'utf8');
 const css = fs.readFileSync(path.join(root, 'src/styles.css'), 'utf8');
 
 const entryPattern = /^- \*\*(.+?)\*\* — \*(.+?)\* · (.+?) · (Freshwater(?:, Brackish)?(?:, Marine)?|Brackish(?:, Marine)?|Marine|Water type to confirm) · `([^`]+)`$/gm;
@@ -563,4 +564,26 @@ test('brackish profile batch 03 reviews six existing fish profiles without addin
   const royalTwig = researchCatalogue.slice(researchCatalogue.indexOf("id: 'sturisoma-panamense'"), researchCatalogue.indexOf("id: 'sturisoma-panamense'") + 800);
   assert.match(royalTwig, /waterTypes: \['Freshwater'\]/);
   assert.doesNotMatch(royalTwig, /waterTypes: \['Freshwater', 'Brackish'\]/);
+});
+
+
+test('Brackish batch 05 adds three unique canonical entries with connected research profiles and ten feeding fields', () => {
+  const expected = [
+    ['platystacus-cotylephorus', 'Banded Banjo Catfish', 'Freshwater, Brackish'],
+    ['pseudomugil-cyanodorsalis', 'Neon Blue-eye', 'Freshwater, Brackish, Marine'],
+    ['pseudomugil-inconspicuus', 'Inconspicuous Blue-eye', 'Freshwater, Brackish, Marine'],
+  ];
+  for (const [id, name, water] of expected) {
+    assert.equal(entries.filter(entry => entry.id === id).length, 1, 'Expected one canonical register row for ' + id);
+    assert.ok(entries.some(entry => entry.id === id && entry.name === name && entry.water === water), 'Incorrect name or water assignment for ' + id);
+    assert.ok(researchCatalogue.includes("id: '" + id + "'"), 'Missing research candidate record for ' + id);
+    assert.ok(brackishBatch05.includes("'" + id + "': profile('" + id + "'"), 'Missing profile draft for ' + id);
+  }
+  assert.ok(data.includes("Object.entries(BRACKISH_FISH_RESEARCH_BATCH_05)"), 'Batch 05 profiles are not connected to the shared profile map');
+  for (const label of ['Adult feeding frequency:','Juvenile feeding frequency:','Fry feeding frequency:','Suitable food types:','Feeding behaviour and method:','Portion sizes:','Feeding access in community aquariums:','Leftover food and removal:','Signs of underfeeding:','Signs of overfeeding:']) {
+    assert.ok(brackishBatch05.includes(label), 'Missing batch 05 feeding field: ' + label);
+  }
+  assert.ok(brackishBatch05.includes("verdict: 'No'"), 'Inconspicuous Blue-eye must remain excluded from routine community stocking');
+  const namedSourceLines = brackishBatch05.split(/\\r?\\n/).filter(line => /Seriously Fish|FishBase|FAO|ANGFA|AquaInfo|Shedd Aquarium|Aquarium Glaser/.test(line));
+  assert.ok(namedSourceLines.every(line => line.includes('sources:') || line.includes('label:')), 'Source names must appear only in bottom References entries');
 });
