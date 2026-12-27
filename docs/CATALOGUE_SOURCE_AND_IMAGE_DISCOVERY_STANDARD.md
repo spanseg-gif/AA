@@ -32,7 +32,7 @@ Use discovery sources broadly, but distinguish discovery from evidence:
 - **Taxonomic and biodiversity references:** use accepted taxonomic authorities, FishBase, GBIF, Catalogue of Life and relevant museum collections where appropriate. Check whether the taxon concept and date match the listing.
 - **Scientific literature:** use primary descriptions, revisions, field studies and peer-reviewed work for taxonomy, distribution, ecology and species-specific details.
 - **Image repositories:** Wikimedia Commons, iNaturalist, museum collections and other repositories can provide reusable images, but each file's licence and any restrictions must be checked individually.
-- **Aquarist Atlas:** use species pages, photographer pages and individual photo credits to discover exact-taxon candidates. The Atlas's permission to display a photographer's work is not automatically permission for AA to reuse it. Reuse only when the individual image has an explicit licence that permits AA's intended use (verify the exact file/page and attribution conditions), or when written permission is obtained from the rights holder. Do not bulk-copy images, scrape the Atlas, reproduce its prose or mirror its compiled selection; its terms expressly restrict those activities. A photographer page listing CC0/CC BY/CC BY-SA is a lead—confirm the individual image's rights record before clearance.
+- **Aquarist Atlas:** inspect each species page and each photograph separately. Record the exact taxon, image title, photographer, image-host/original-file URL and the rights statement for that specific photograph. The Atlas terms state that photos in named-author articles belong to their authors and are displayed with permission; that display permission is not a reuse licence, so request permission before copying those photos. Some individual gallery entries link to separately licensed originals (for example, a Wikimedia Commons file marked CC0 or CC BY); those may be used only after opening and checking that exact original file and satisfying its licence and attribution conditions. Download and add each cleared original individually—never bulk-copy the Atlas or scrape its image collection. Do not reuse Atlas-hosted copyrighted images merely because the page displays them.
 - **Retailers and hobbyist pages:** useful for discovering trade availability and candidate photographs. Do not assume their photos are reusable; obtain an explicit licence or permission.
 
 Prefer primary and authoritative sources for claims. Use multiple independent sources for important care and identification claims. Record source disagreements instead of averaging incompatible figures.
@@ -120,7 +120,7 @@ Work in manageable batches and publish accurate incremental updates. Do not wait
 
 ## 8. GitHub implementation and verification
 
-GitHub repository `spanseg-gif/AA` is the primary target and source of truth for this work. Do not make Base44 changes unless the project owner explicitly changes this instruction.
+GitHub repository `spanseg-gif/AA` is the sole project source of truth and implementation target for this work.
 
 For each batch:
 
