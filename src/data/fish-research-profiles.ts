@@ -4150,57 +4150,7 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
     ]
   }),
 
-  'pleco-l158': createPlecoResearchDraft({
-    "id": "pleco-l158",
-    "identification": "Demini Angelicus Pleco (L158) — an unresolved *Hypancistrus* trade form from the Rio Negro basin, Brazil. Some specialist sources treat L158 as a form or synonym within the variable L136 complex (*Hypancistrus* cf. *margaritatus*), while Welsfans retains a separate L158 record and notes similarities to L136 forms. Do not merge L158 into L136 or create a new canonical species alias until original DATZ and specimen evidence are reconciled.",
-    "adultSizeAndFootprint": "Welsfans reports approximately 12 cm total length and an 80 cm aquarium baseline. Catfish Codex gives approximately 12 cm for the broader L136/L158 form complex. Treat 12 cm as provisional; no reliable sex-specific size difference is established.",
-    "originAndHabitat": "Rio Negro basin, Amazonas, Brazil, with Welsfans specifying the Rio Negro near São Gabriel da Cachoeira. Catfish Codex associates the related L136 forms with the Rio Demini, a Rio Negro tributary. The exact L158 collection point remains uncertain.",
-    "waterAndStability": "Welsfans reports 26–29°C and pH 5.0–7.0. Related L136 references give 25–29°C and pH 6.0–7.2; retain the difference rather than combining into false precision. GH, KH and TDS remain unresolved. Maintain warm, clean, soft-to-moderately mineralised and well-oxygenated water, with exact values checked against confirmed identity.",
-    "flowOxygenSubstrate": "Provide strong filtration and oxygenation, smooth stones, wood and appropriately sized caves. Keep open floor area and ensure cave entrances suit the fish. Do not assume exact L158 requirements are identical to L136 until identity is resolved.",
-    "socialBehaviour": "Related L136 sources describe generally peaceful conspecifics but competition among males for caves and possible female injury during breeding. Because L158 may be a distinct form or part of the L136 complex, use multiple caves and avoid housing it with other Hypancistrus species where hybridisation is a concern.",
-    "dietAndHealth": "Related L136 profiles describe an omnivorous to animal-food-oriented diet with crustaceans, insect larvae, frozen foods and quality sinking foods; juveniles may take more vegetable matter. Apply cautiously to L158 until identity is confirmed. Do not assume algae alone is sufficient.",
-    "lifespanGrowthSourcing": "No reliable L158-specific captive lifespan or growth curve was found. Keep the L-number and Rio Negro provenance, and record the conflicting L136 relationship. South African legal/import status remains unchecked.",
-    "breeding": "Related L136 forms are cave spawners with male brood care and have been bred in aquaria. This is not confirmed specifically for L158. Do not transfer L136 clutch or incubation details as L158 facts.",
-    "communitySuitability": {
-      "verdict": "Conditional",
-      "reason": "A small Hypancistrus may suit a carefully managed community aquarium with warm, clean, highly oxygenated water and adequate caves. Keep away from other Hypancistrus species where hybridisation risk exists, and monitor cave competition; L158 identity remains unresolved."
-    },
-    "southAfricaLegal": "Current South African import, possession, transport and invasive-species status has not been verified. Check current requirements before acquisition or movement; never release aquarium fish.",
-    "unresolved": [
-      "Resolve whether L158 is a distinct L-numbered form or part of the L136/LDA5/LDA6 complex.",
-      "Confirm exact collection locality and diagnostic characters.",
-      "GH, KH and TDS.",
-      "L158-specific diet, breeding and fry data.",
-      "Captive lifespan and growth curve.",
-      "Current South African legal/import status."
-    ],
-    "sources": [
-      {
-        "label": "Welsfans — Hypancistrus sp. L158",
-        "url": "https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=248"
-      },
-      {
-        "label": "Catfish Codex — Hypancistrus cf. margaritatus L136/L158",
-        "url": "https://catfishcodex.com/page-one/hypancistrus/hypancistrus-cf-margaritatus-l136-l158/"
-      },
-      {
-        "label": "ScotCat — Hypancistrus sp. L136 and L158 comparison",
-        "url": "https://www.scotcat.com/loricariidae/hypancistrus_sp_l136.htm"
-      }
-    ],
-    "feedingNotes": [
-      "Adult feeding frequency: If maintained as a Hypancistrus, offer a measured adult ration daily and adjust to body condition; no L158-specific frequency trial is available.",
-      "Juvenile feeding frequency: Provide small daily meals during growth; related L136 guidance is not a confirmed L158 schedule.",
-      "Fry feeding frequency: Related L136 forms have captive fry reports, but no verified L158-specific first-food or frequency protocol was found.",
-      "Suitable food types: Provisionally use quality sinking foods with suitable crustaceans, insect larvae and other small animal foods; modest plant matter may be included. Confirm diet once identity is resolved.",
-      "Feeding behaviour and method: Offer sinking food near caves and after lights dim if needed; observe intake and do not rely on algae alone.",
-      "Portion sizes: No measured L158 ration is published; use small portions that are consumed and monitor condition.",
-      "Feeding access in community aquariums: Provide more than one feeding point and ensure larger fish do not intercept the food.",
-      "Leftover food and removal: Remove uneaten animal foods promptly and siphon waste from caves and substrate.",
-      "Signs of underfeeding: Hollow abdomen, progressive thinning, reduced feeding response or poor growth.",
-      "Signs of overfeeding: Persistent leftovers, bloating, excess waste and declining water quality."
-    ]
-  }),
+
 
 };
 
