@@ -1460,7 +1460,7 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
       "Signs of underfeeding: Progressive thinning, hollow abdomen, reduced grazing or poor growth.",
       "Signs of overfeeding: Persistent residues, bloating, excess waste or deteriorating water quality."
     ]
-  },
+  }),
   'aspidoras-raimundi': createCorydoradinaeResearchProfile('aspidoras-raimundi'),
   'corydoras-adolfoi': {
     ...createCorydoradinaeResearchProfile('corydoras-adolfoi'),
