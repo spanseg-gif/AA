@@ -306,3 +306,21 @@ The existing Tiger Pleco record now has a 12-section research draft. L002 and L0
 - **L020 Polka-dot Pleco:** L020/L354 are associated with Spectracanthicus zuanoni. Taxonomic revision https://www.scielo.br/scielo.php?pid=S1679-62252014000100001&script=sci_arttext ; Fishkeeper https://www.fishkeeper.co.uk/fish/freshwater/catfish/polka-dot-plec-l020
 - **L024 Red-fin Cactus Pleco:** Pseudacanthicus pitanga; LDA118 retained as alias based on species-reference material; remains distinct from L025. ScotCat https://www.scotcat.com/loricariidae/pseudacanthicus_pitanga.htm ; Fauna Tropica https://www.faunatropica.eu/animals/fish/loricariidae/pseudacanthicus-pitanga-l24/ ; Fishkeep https://fishkeep.ing/species/pseudacanthicus-pitanga/
 - **L025 Scarlet Cactus Pleco:** Pseudacanthicus pirarara, formally described from Rio Xingu basin; separate from L024. ScotCat https://www.scotcat.com/loricariidae/pseudacanthicus_pirarara.htm ; Welsfans https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=110 ; Fauna Tropica https://www.faunatropica.eu/animals/fish/loricariidae/pseudacanthicus-pirarara-l25/
+
+### L065 Blizzard Cactus Pleco — identity, variation and captive breeding
+
+- L065 remains an undescribed Pseudacanthicus-like form from Rio Manacapuru, a tributary of the Rio Negro. Do not assign a formal species name.
+- Adult size sources range from approximately 20 cm to 30 cm total length; a captive account records dominant males around 25 cm. A 150 cm aquarium baseline is conservative for a mature territorial fish.
+- Juvenile white blotches may fade, blur or disappear with growth. Pattern differences occur even within one clutch and are not sufficient to split catalogue records.
+- L065 has been compared with L097, L282 and L380. The relationship remains unresolved; keep all codes separate rather than assuming they are synonyms.
+- Captive cave spawning has been documented, with male guarding of eggs/wrigglers and successful fry rearing. One keeper account describes about 75 wrigglers, but exact incubation and routine fry schedules remain unverified.
+- Sources: ScotCat https://www.scotcat.com/loricariidae/pseudacanthicus_sp_l65.htm ; L-Welse https://www.l-welse.com/reviewpost/showproduct.php?cat=all&product=77 ; Welsfans https://www.suedamerikafans.de/wels-datenbank/welsart/?art=153 ; Andrew White, TFH Magazine https://www.tfhmagazine.com/articles/freshwater/the-blizzard-cactus-cat-spawning-a-spectacular-pleco-full ; Markus Kaluza, Journal of the Catfish Study Group 22(1), 2021 https://www.catfishstudygroup.org/pdf/journal/2021_1.pdf .
+
+### L067 Yellow-spotted Stream Pleco — Pseudancistrus asurini identity
+
+- L067 is the formally described Pseudancistrus asurini Silva, Roxo & Oliveira, 2015, from the Rio Xingu near Altamira and Rio Iriri, Pará, Brazil.
+- Documented standard length is 195.8 mm; specialist sources report approximately 25 cm total length and recommend a 120 cm aquarium.
+- Specialist records give 26–30°C and pH 5.0–7.0. It is primarily a vegetarian aufwuchs grazer, with animal foods also taken.
+- Adult males develop a broader head and stronger snout odontodes; males may be territorial toward other large loricariids. Small groups or individual keeping are both reported.
+- L067 is not L017. L017 is now Hopliancistrus wolverine; the old trade confusion must not create a catalogue alias or duplicate.
+- Sources: Silva, Roxo & Oliveira (2015), ZooKeys 482:21–34 https://doi.org/10.3897/zookeys.482.6909 ; Welsfans https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=155 ; ScotCat https://www.scotcat.com/loricariidae/pseudancistrus_asurini.htm ; Aquarium World https://aquariumworld.nz/forums/fish/articles-guides/tropical-freshwater/gold-nuggets-and-snowflakes-baryancistrus-r10/ .
