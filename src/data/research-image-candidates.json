@@ -1765,5 +1765,32 @@
     "imageStatus": "needs_review",
     "imageReviewedAt": "2026-12-27",
     "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Eleotris fusca. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "mugilogobius-tigrinus": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/642409179/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/351990063",
+    "imageCredit": "(c) Oscar Hopgood, some rights reserved (CC BY)",
+    "imageLicense": "CC BY (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-27",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Mugilogobius tigrinus. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "ambassis-nalua": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/165734806/medium.jpeg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/99427411",
+    "imageCredit": "(c) Tim, some rights reserved (CC BY)",
+    "imageLicense": "CC BY (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-27",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Ambassis nalua. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "acentrogobius-viridipunctatus": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/350464164/medium.jpeg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/198799429",
+    "imageCredit": "(c) Samuel GUIRAUDOU, some rights reserved (CC BY)",
+    "imageLicense": "CC BY (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-27",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Acentrogobius viridipunctatus. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
   }
 }
