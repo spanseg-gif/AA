@@ -1047,3 +1047,11 @@ Sources: [ScotCat — L142/LDA033](https://www.scotcat.com/loricariidae/baryanci
 - Final status: **Completed & verified**. Workflow [#52132282782](https://github.com/spanseg-gif/AA/actions/runs/52132282782) completed successfully for commit `c29500951063090dcd084ec57136942a507baafe`.
 - Regression/catalogue population tests, TypeScript check, production build, Pages artifact upload/publication, live-site/bundle/fish-inventory/deployed-commit checks and Chromium launch all passed.
 - This final successful run supersedes earlier pending/failed attempts and confirms the ten-profile batch is deployed. No catalogue rows or image assignments were added in this batch.
+
+## Pleco research batch — L088–L111 — 27 December 2026
+
+- **Batch size:** ten existing pleco candidates enriched in `src/data/fish-research-profiles.ts`: Black Rio Negro Ancistrus (L088), Purus Bristlenose (L089), Peckoltia Pleco (L099), Powder-spot Bristlenose (L100), Large-spotted Hypostomus (L101), Giraffe Peckoltia (L103), Clown Pleco (L104), Panaqolus Pleco (L105), Spotted Orange-seam Pleco (L106), and Mosaic Bristlenose (L111).
+- Common names remain the public-facing names; scientific names and unresolved genus/species assignments remain within profile details.
+- Identity safeguards: L088, L089 and L111 remain separate Ancistrus forms; L099 remains a separate research candidate while L076/L099 evidence is reconciled; L100 remains distinct from similar L180; L104 and L105 remain separate provisional Panaqolus forms; L106 retains the *Guyanancistrus guahiborum* / former *Hemiancistrus* placement history.
+- Each profile includes the ten distinct feeding fields. No catalogue rows, alias merges or image assignments were added.
+- **Status:** Implemented not yet verified. Await build, regression/catalogue tests, Pages publication, live bundle/inventory/deployed-commit checks and Chromium verification before marking Completed & verified.
