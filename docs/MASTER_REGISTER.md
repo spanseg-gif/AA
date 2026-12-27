@@ -1254,3 +1254,13 @@ The required fish information is the user's exact four-section checklist recorde
 - **Inventory change:** 758 → 757 canonical fish listings; pleco/suckermouth rows 534 → 533. Freshwater assignment count 699, brackish 16, marine 7, water-type pending 54 (water-type counts are not mutually exclusive).
 - **No broad genus-level merging:** repeated provisional labels such as *Ancistrus* sp., *Hypancistrus* sp. and *Panaqolus* sp. remain separate where the scientific name does not establish a species-level identity.
 - **Verification:** <b>Completed & verified.</b> Regression tests passed; production type-check/build passed; GitHub Pages publication passed; the live 757-row inventory, searchable L413/L416 aliases and exact deployed commit passed; Chromium rendered the published app successfully. Workflow run #1501 (commit `bb7163f708ec623c192fdb8377c30af144e212fe`).
+
+
+### Pleco common-name and confirmed alias cleanup — 27 December 2026
+
+- **L071 / L181 / L249:** one Peppermint Bristlenose listing, because specialist references identify these three L-numbers as the same *Ancistrus* species. Preserve collection locality as provenance: L071 is associated with the Tapajós, L181 with the Negro, and L249 with the Trombetas/Cuminá region. Do not confuse this group with L183, the distinct Starlight/White-seam Bristlenose (*Ancistrus dolichopterus*).
+- **L012 / L013:** one Gainsboro Pleco listing (*Ancistomus feldbergae*); L012 is the adult form and L013 the juvenile form. L163 remains separate as the provisional Portel/Rio do Pará form; sources differ on whether it is conspecific, so no merge is made without stronger confirmation.
+- **Search/display:** common-name variants and all associated L-numbers now resolve through the canonical catalogue alias map. The public catalogue continues to show common names; scientific names remain inside profiles.
+- **Inventory:** unchanged at 757 canonical fish listings; the update consolidates aliases and display labels only.
+- **Sources:** ScotCat, Catfish Codex, Aquarium Glaser and Welsfans records are consolidated in `research/catalogue/references/pleco-l-number-reference.md`.
+- **Verification status:** Implemented; regression, build, deployment and live browser verification pending.
