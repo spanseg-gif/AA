@@ -667,3 +667,17 @@ test('Brackish Batch 08 contains ten unique canonical fish with connected twelve
   assert.ok(namedSourceLines.every(line => line.includes('label:')), 'Source names must appear only in bottom References entries');
   assert.ok(!brackishBatch08.includes("'perio"), 'Mudskippers requiring exposed land habitat must remain outside this aquarium-only batch');
 });
+
+
+test('Pleco research batch L211–L290 adds ten connected canonical profiles with all ten feeding fields', () => {
+  const ids = ['pleco-l211','pleco-l213','pleco-l218','pleco-l221','pleco-l224','pleco-l233','pleco-l240','pleco-l265','pleco-l289','pleco-l290'];
+  for (const id of ids) {
+    assert.ok(data.includes("FISH_RESEARCH_PROFILES['" + id + "']"), 'Missing connected pleco profile ' + id);
+  }
+  for (const label of ['Adult feeding frequency:','Juvenile feeding frequency:','Fry feeding frequency:','Suitable food types:','Feeding behaviour and method:','Portion sizes:','Feeding access in community aquariums:','Leftover food and removal:','Signs of underfeeding:','Signs of overfeeding:']) {
+    assert.ok(data.includes(label), 'Missing required feeding field: ' + label);
+  }
+  assert.ok(data.includes('Peckoltia kahxi'), 'L218/L247 must use the 2026 described species identity');
+  assert.ok(data.includes('Aphanotorulus horridus'), 'L290/L291 must use the current accepted species placement');
+  assert.ok(data.includes('L224') && data.includes('L233'), 'L224 and L233 separation evidence must remain documented');
+});

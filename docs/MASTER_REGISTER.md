@@ -1470,3 +1470,15 @@ The Beginner Tank guide under My Aquarium now distinguishes Freshwater, Brackish
 - **Verification — Completed & verified:** The first run exposed two stale regression expectations (unique-title count and freshwater count); both were corrected to 782 total and 721 freshwater. Final workflow #52179358531 (run 1767) passed regression tests, type-check, production build, Pages publication, live bundle/inventory/deployed-commit verification and Chromium rendering. Deployed main commit: `8ccbd9583116034abad198e11a3db42532791227`.
 - **GitHub integration:** Merged through pull request #51. Live application: https://spanseg-gif.github.io/AA/.
 - **Branch:** `pleco-audit-locality-forms-2026-12-28-v2` (merged).
+
+
+## 28 December 2026 — Pleco research batch L211–L290
+
+- **Scope:** Ten existing canonical pleco records researched and connected to the shared profile map: L211, L213, L218, L221, L224, L233, L240, L265, L289 and L290. No catalogue rows, water-type assignments or image clearances were changed.
+- **Identity and alias handling:** L211/L295 remain one trade allocation while the Rio Jaci-Paraná versus Rio Aripuanã locality discrepancy is retained as unresolved provenance. L213/L370, L218/L247, L221/L223, L240/L241, L265/LDA84, L289/L485 and L290/L291 remain single canonical records. L224 and L233 remain separate.
+- **New taxonomic update:** L218/L247 is now identified in profile details as *Peckoltia kahxi*, formally described in 2026 from the Rio Trombetas basin. The common-name catalogue heading remains primary.
+- **L224/L233 safeguard:** L233 is *Hypostomus fuscomaculatus* (2022); it is not the juvenile form of L224. L224 remains an unresolved *Hypostomus* sp. trade form with conflicting locality records.
+- **L290/L291 update:** Current accepted placement is *Aphanotorulus horridus* (Kner, 1854), formerly treated as *Squaliforma horrida* and *Hypostomus horridus*. Adult-size sources conflict (approximately 35 cm versus a 65 cm report); the profile explicitly preserves the uncertainty and recommends specialist-scale housing.
+- **Profile quality:** All ten new profiles contain the ten distinct Feeding fields, bottom-only References, compatibility verdicts/reasons, explicit unresolved items and unverified South African legal status. No male/female size difference was invented. No images were marked cleared.
+- **Status:** Implemented, pending regression tests, type-check, production build, Pages deployment, live inventory/deployed-commit verification and Chromium rendering.
+- **Research references:** ScotCat, Welsfans, L-Welse, Ancistrus.at, Aquarium Glaser, Seriously Fish, Fauna Tropica, FishBase, Eschmeyer's Catalog of Fishes, Neotropical Ichthyology and Welse.net. Exact source URLs are consolidated in the individual profile References fields.
