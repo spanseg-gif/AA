@@ -5712,7 +5712,7 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
   }),
   'pleco-l394': createPlecoResearchDraft({
     "id":"pleco-l394","reviewedOn":"2026-12-28",
-    "identification":"Madre de Dios Hypostominae — L394, an undescribed loricariid from the Rio Madre de Dios basin, Peru. Specialist sources list it as both Cochliodon sp. and Hypostomus sp.; one database treatment uses Cochliodon as the genus. Keep the dual label unresolved rather than forcing a genus-level identification.",
+    "identification":"Madre de Dios Hypostominae — L394, an undescribed loricariid from the Rio Madre de Dios basin, Peru. Specialist sources list it as both Cochliodon sp. L394 and Hypostomus sp. L394; one database treatment uses Cochliodon as the genus. Keep the dual label unresolved rather than forcing a genus-level identification.",
     "adultSizeAndFootprint":"Reported above 30 cm total length, with a specialist aquarium recommendation around 200 cm long. This is a large, heavy-bodied wood-eating loricariid; provide substantial floor area, continuous wood access and strong filtration. No reliable sex-specific body-size difference is established.",
     "originAndHabitat":"Rio Madre de Dios basin, Madre de Dios, Peru, within the Rio Beni/Madeira/Amazonas drainage. Exact microhabitat and substrate details for L394 are limited.",
     "waterAndStability":"Published guidance gives 24–28°C and pH 6.0–8.0. GH, KH and TDS targets are not established. Maintain stable, clean and strongly oxygenated freshwater.",
