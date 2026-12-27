@@ -1467,5 +1467,6 @@ The Beginner Tank guide under My Aquarium now distinguishes Freshwater, Brackish
 - **Register audit:** The fish register now contains 782 rows, 782 unique IDs and 782 unique common-name titles. The 530-record Plecos & suckermouth catfish group has 107 linked research profiles; the 17-record Whiptails & twig catfish group has one. The remaining 423 pleco-category records are catalogue entries awaiting species-profile research, not missing catalogue rows.
 - **Alias collision check:** No L/LDA code in the canonical alias override map is assigned to more than one canonical ID. The 16 confirmed duplicate-allocation groups remain one listing each with their supported codes searchable.
 - **Image status:** Added L028 and L073 to the image-verification backlog as pending. No photograph was marked cleared.
-- **Verification:** Branch changes are prepared for pull-request CI. Do not mark deployment complete until build, regression tests, type-check, Pages publication, live bundle/commit/inventory checks and Chromium rendering pass.
-- **Branch:** `pleco-audit-locality-forms-2026-12-28-v2`.
+- **Verification — Completed & verified:** The first run exposed two stale regression expectations (unique-title count and freshwater count); both were corrected to 782 total and 721 freshwater. Final workflow #52179358531 (run 1767) passed regression tests, type-check, production build, Pages publication, live bundle/inventory/deployed-commit verification and Chromium rendering. Deployed main commit: `8ccbd9583116034abad198e11a3db42532791227`.
+- **GitHub integration:** Merged through pull request #51. Live application: https://spanseg-gif.github.io/AA/.
+- **Branch:** `pleco-audit-locality-forms-2026-12-28-v2` (merged).
