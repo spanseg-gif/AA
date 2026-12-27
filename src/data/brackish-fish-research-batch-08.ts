@@ -8,7 +8,7 @@ const profile = (id: string, data: Omit<Draft, 'id' | 'status'>): Draft => ({
 });
 
 const legalPending = 'Current South African import, possession, transport and invasive-species requirements have not been verified. Check official requirements before acquisition or movement; never release aquarium fish.';
-const feeding = [
+const leafGoblinFeeding = [
   'Adult feeding frequency: No species-specific captive schedule verified. One small measured feeding daily is a cautious starting point only; adjust to body condition and remove uneaten food.',
   'Juvenile feeding frequency: No verified juvenile schedule. Offer appropriately sized small meals daily during growth and confirm that the fish is feeding.',
   'Fry feeding frequency: No verified captive fry schedule or first-food protocol; captive rearing details remain unresolved.',
@@ -19,6 +19,39 @@ const feeding = [
   'Leftover food and removal: Remove uneaten live or frozen food promptly and siphon organic waste from the soft substrate.',
   'Signs of underfeeding: Progressive thinning, hollow abdomen, poor condition, reduced activity or repeated failure to take offered food.',
   'Signs of overfeeding: Persistent leftovers, bloating, excess waste, fouled substrate or deteriorating water quality.'
+];
+
+
+const feedingFields = (foods: string, method: string, access: string) => [
+  'Adult feeding frequency: No species-specific captive schedule verified; one small measured feeding daily is a cautious starting point only. Adjust to body condition and remove uneaten food.',
+  'Juvenile feeding frequency: No verified juvenile schedule; offer appropriately sized small meals daily during growth and confirm that the fish is feeding.',
+  'Fry feeding frequency: No verified captive fry schedule or first-food protocol unless stated in the species breeding notes.',
+  'Suitable food types: ' + foods,
+  'Feeding behaviour and method: ' + method,
+  'Portion sizes: No measured species-specific ration established; offer modest portions that are consumed promptly without leaving waste.',
+  'Feeding access in community aquariums: ' + access,
+  'Leftover food and removal: Remove uneaten live or frozen food promptly and siphon organic waste; avoid allowing meaty foods to foul the aquarium.',
+  'Signs of underfeeding: Progressive thinning, pinched or hollow abdomen, poor growth, reduced activity or repeated failure to reach food.',
+  'Signs of overfeeding: Persistent leftovers, bloating, excess waste, fouled substrate or deteriorating water quality.'
+];
+
+const applied = (
+  identity: string, size: string, habitat: string, water: string, setup: string,
+  diet: string, social: string, compatibility: string, breedingNotes: string,
+  unresolvedNotes: string, feedingNotes: string[]
+) => [
+  { section: '1. Fish identification', notes: [identity] },
+  { section: '2. Physical characteristics', notes: [size, 'No male/female size difference is shown because a reliable species-specific difference has not been established.'] },
+  { section: '3. Aquarium size and environment', notes: [setup, 'No unverified minimum aquarium volume or footprint is invented.'] },
+  { section: '4. Water parameters', notes: [water] },
+  { section: '5. Substrate and aquarium layout', notes: [setup] },
+  { section: '6. Feeding and nutrition', notes: feedingNotes },
+  { section: '7. Behaviour and temperament', notes: [social] },
+  { section: '8. Tankmates and compatibility', notes: [compatibility] },
+  { section: '9. Breeding and reproduction', notes: [breedingNotes] },
+  { section: '10. Health and common problems', notes: ['Captive disease profile and medication sensitivities are not established; maintain stable, clean, well-oxygenated water and avoid unverified treatments.', unresolvedNotes] },
+  { section: '11. Special considerations', notes: [legalPending, 'No exact-identity image with a verified AA reuse licence has been cleared.'] },
+  { section: '12. Overall care assessment', notes: ['Research-incomplete educational record. It is not a completed care profile or stocking approval.', compatibility] }
 ];
 
 export const BRACKISH_FISH_RESEARCH_BATCH_08: Record<string, Draft> = {
@@ -59,7 +92,7 @@ export const BRACKISH_FISH_RESEARCH_BATCH_08: Record<string, Draft> = {
       { section: '3. Aquarium size and environment', notes: ['Habitat-led setup: soft sand, shaded retreats and a quiet demersal resting area.', 'No species-specific minimum aquarium dimensions or volume have been verified; do not substitute a generic waspfish minimum.'] },
       { section: '4. Water parameters', notes: ['Temperature: FishBase lists 22–28°C.', 'Salinity: one aquarium account reports 1–2 ppt for its specimens; another specialist account states long-term brackish water or seawater is needed. The exact universal target remains unresolved.', 'pH, GH, KH and TDS: species-specific captive targets not established.'] },
       { section: '5. Substrate and aquarium layout', notes: ['Use soft sand and secure shaded hiding places; avoid sharp décor that could injure the fish or aquarist during maintenance.'] },
-      { section: '6. Feeding and nutrition', notes: feeding },
+      { section: '6. Feeding and nutrition', notes: leafGoblinFeeding },
       { section: '7. Behaviour and temperament', notes: ['Demersal ambush predator; aquarium reports describe it as relatively peaceful but it will eat small fishes.', 'Delicate; avoid boisterous or fin-nipping tankmates. Group size and conspecific behaviour remain unverified.'] },
       { section: '8. Tankmates and compatibility', notes: ['Community aquarium suitability — No for routine community stocking: small fish are prey, the fish has venomous spines and its captive-care requirements remain incomplete.'] },
       { section: '9. Breeding and reproduction', notes: ['Species-specific captive spawning, egg, larval and parental-care information was not verified.'] },
