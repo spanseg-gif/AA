@@ -885,7 +885,6 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
     identification: 'Gold Nugget Pleco — Baryancistrus xanthellus, Loricariidae. The L-number references link L018, L085 and L177, with LDA060 as a separate-system identifier, to this species. These codes describe recognised trade/population forms and must not become separate species records.',
     sources: [
       { label: 'AquariumDomain — Pleco L-number reference, Part 1', url: 'https://www.aquariumdomain.com/blogs/UnderstandingPlecoLNumbersReferenceListPart1.shtml' },
-      { label: 'Glass & Gill — What Are L-Numbers?', url: 'https://www.glassandgill.co.za/blogs/plecos/what-are-l-numbers' },
       { label: 'Aquarist Atlas — Plecos', url: 'https://www.aquaristatlas.com/plecos/' },
       { label: 'AquaInfo — L-Numbers and LDA-numbers', url: 'https://aquainfo.nl/en/l-numbers-and-lda-numbers-the-explanation/' }
     ]
