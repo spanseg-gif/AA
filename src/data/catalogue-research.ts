@@ -7065,6 +7065,44 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   imageNotes: 'No exact-identity image with a verified reusable licence has been assigned.',
   status: 'Research candidate — not verified for stocking advice'
 },
+
+{
+  id: 'ariopsis-seemanni',
+  commonName: 'Colombian Shark Catfish',
+  scientificName: 'Ariopsis seemanni',
+  category: 'Fish',
+  subcategory: 'Other brackish fish',
+  waterTypes: ['Freshwater', 'Brackish', 'Marine'],
+  aliases: ['Colombian Shark', 'Tete Sea Catfish', 'Silver-Tipped Shark', 'West American Cat Shark'],
+  summary: 'A large eastern Pacific sea catfish associated with coastal estuaries and river mouths, with freshwater juvenile migration and marine adult habitat.',
+  caution: 'Educational identification only, not a home-aquarium stocking suggestion. Adults reach about 44.4 cm TL, need exceptionally large facilities and marine conditions; juveniles use freshwater. Venomous fin spines pose a handling hazard.',
+  references: ['https://www.fishbase.org/summary/13480','https://www.seriouslyfish.com/species/ariopsis-seemanni','https://www.scotcat.com/factsheets/ariopsis_seemanni.htm','https://fishbase.org/FieldGuide/FieldGuideSummary.php?GenusName=Ariopsis&SpeciesName=seemanni&pda=1&sps='],
+  researchNotes: ['Occurs around Pacific river mouths and coastal brackish/marine waters and also enters medium and large rivers. Juveniles move upstream into freshwater after male mouthbrooding; adults return toward coastal marine habitat.','Maximum published size is approximately 44.4 cm TL; specialist aquarium guidance describes adults around 35 cm SL and recommends a 240 × 60 cm base (~864 L).','Published environmental records include 22–26°C, pH 6.8–8.0 and 8–30 dH; these are not a single captive target. Adult marine conditions and juvenile freshwater use must be distinguished.','Large, active catfish requiring exceptional swimming space, strong filtration and oxygenation. Not suitable for ordinary community aquariums.','Males mouthbrood and carry young upstream into freshwater rivers. Captive breeding and fry-rearing protocols are not established.','Dorsal and pectoral spines are venomous and can cause painful injuries. Captive lifespan and South African legal status remain unresolved.'],
+  reviewedOn: '2026-12-27',
+  batch: 57,
+  imageStatus: 'no_match_found',
+  imageNotes: 'No exact-identity image with a verified reusable licence has been assigned.',
+  status: 'Research candidate — not suitable for routine home aquarium stocking'
+},
+{
+  id: 'polynemus-multifilis',
+  commonName: 'Elegant Paradise Fish',
+  scientificName: 'Polynemus multifilis',
+  category: 'Fish',
+  subcategory: 'Other brackish fish',
+  waterTypes: ['Freshwater', 'Brackish'],
+  aliases: ['Many-threadfin Paradise Fish'],
+  summary: 'A large threadfin recorded from middle and lower river reaches and estuaries in Thailand and Indonesia.',
+  caution: 'Educational research record only, not a home-aquarium stocking suggestion. Reaches about 28 cm SL, eats crustaceans and small fishes, and lacks reliable species-specific captive water and tank-size guidance.',
+  references: ['https://www.fishbase.org/summary/14508','https://www.fishbase.org/FieldGuide/FieldGuideSummary.php?GenusName=Polynemus&SpeciesName=multifilis&print=&sps='],
+  researchNotes: ['Found in middle and lower reaches of larger rivers and in estuaries over sandy or muddy bottoms. Species records list freshwater and brackish environments.','Maximum published size is approximately 28 cm SL. A defensible aquarium footprint has not been established.','Wild diet includes crustaceans, small fishes and benthic organisms. Captive feeding method, frequency and nutritional balance are not established.','No dependable species-specific captive temperature, pH, hardness, salinity, flow, substrate or social requirements were found. Do not borrow data from other threadfin species.','Do not confuse this species with Paradise Threadfin (Polynemus paradiseus), which is a separate catalogue entry.','Captive lifespan, breeding details and South African legal status remain unresolved.'],
+  reviewedOn: '2026-12-27',
+  batch: 57,
+  imageStatus: 'no_match_found',
+  imageNotes: 'No exact-identity image with a verified reusable licence has been assigned.',
+  status: 'Research candidate — not suitable for routine home aquarium stocking'
+},
+
 ];
 
 // Supplier lookup Batch 14 (20 reviewed labels): 17 unflagged candidates added as batch 52; 3 flagged labels intentionally excluded.
