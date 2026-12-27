@@ -606,6 +606,6 @@ test('Brackish batch 06 adds two unique canonical entries with connected researc
     assert.ok(brackishBatch06.includes(label), 'Missing batch 06 feeding field: ' + label);
   }
   assert.ok(brackishBatch06.includes("verdict: 'No'"), 'Large specialist species must not be presented as routine community-stock choices');
-  const namedSourceLines = brackishBatch06.split(/\\r?\\n/).filter(line => /Seriously Fish|FishBase|ScotCat/.test(line));
+  const namedSourceLines = brackishBatch06.split(/\r?\n/).filter(line => /Seriously Fish|FishBase|ScotCat/.test(line));
   assert.ok(namedSourceLines.every(line => line.includes('sources:') || line.includes('label:')), 'Source names must appear only in bottom References entries');
 });
