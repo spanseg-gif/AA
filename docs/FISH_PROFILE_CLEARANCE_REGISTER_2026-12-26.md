@@ -1,5 +1,20 @@
 # Aquarium Adventures — fish catalogue allocation register
 
+## Freshwater research batch 01 — applied to existing catalogue records (28 December 2026)
+
+Six existing freshwater fish entries now have species-level research connected directly to their live detail profiles; no new catalogue rows were created and no existing records were duplicated:
+
+- **Guppy** — *Poecilia reticulata* · `poecilia-reticulata`
+- **Neon tetra** — *Paracheirodon innesi* · `paracheirodon-innesi`
+- **Platy** — *Xiphophorus maculatus* · `xiphophorus-maculatus`
+- **Zebra danio** — *Danio rerio* · `danio-rerio`
+- **Common molly** — *Poecilia sphenops* · `poecilia-sphenops`
+- **Swordtail** — *Xiphophorus hellerii* · `xiphophorus-hellerii`
+
+Each profile now contains researched identification, adult size/footprint, origin/habitat, water parameters, aquarium layout, behaviour, compatibility, breeding, sourcing/health cautions, unresolved evidence, and a distinct ten-field Feeding section. References are consolidated at the bottom of each profile. Unverified lifespan, KH/TDS, fry timing and South African legal details remain explicitly unresolved rather than inferred.
+
+**Inventory effect:** catalogue remains 802 canonical fish rows; this is a profile-only update. The six records above were checked against the existing register and the research-profile map before application. Deployment and live profile rendering are pending CI verification.
+
 Date: 2026-12-26
 
 ## Allocation target
