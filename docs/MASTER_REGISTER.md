@@ -1304,3 +1304,6 @@ The required fish information is the user's exact four-section checklist recorde
 - Next research batch added to GitHub `main` on commit `7a90f30552af7a16df51e48fe812cc4ef385c797`: L026, L032, L039, L041, L043, L045 and L050. These enrich seven existing listings; they do not increase the canonical fish inventory.
 - Common names remain the public-facing names; scientific names stay within the profile details. L043/L045 remain undescribed trade forms; L050 remains provisional; conflicting size/temperature evidence is explicitly recorded.
 - Status: Implemented not yet build/deploy/live verified. Await the workflow and verify the published app before marking complete.
+
+- Verification completed: workflow 52121535377 succeeded. Regression/catalogue tests, TypeScript type-check, production build, Pages publication, live bundle/inventory/deployed-commit verification and Chromium rendering all passed for commit `fc1816315f58690ea91f589c55fa598a159a095b`.
+- Status: Completed & verified. Live app: https://spanseg-gif.github.io/AA/ .
