@@ -1363,3 +1363,11 @@ The required fish information is the user's exact four-section checklist recorde
 
 - Status updated to **Completed & verified** after workflow #52130453234 passed regression/catalogue tests, TypeScript check, production build, Pages publication, live-site/bundle/fish-inventory/deployed-commit checks and Chromium launch.
 - Deployed commit: `39a79374bc6b3a54760fac4674872deef6098f38`.
+
+## Pleco research batch — L068–L087 — 27 December 2026
+
+- Applied research to ten existing candidates: L068 Cotton-spotted, L069 Orange-black, L070 Zombie, L071/L181/L249 Peppermint Bristlenose, L072 Yellow Prince Tiger, L075 Para, L076 Orange-seam, L077 Bruno, L078 Velhomonge and L087 Iron-faced Pleco.
+- No catalogue rows or image assignments were added. Common names remain the display names; scientific names are held in profile details.
+- Identity safeguards: L068 updated to *Baryancistrus* sp.; L069 remains undescribed with *Peckoltia* versus *Ancistomus* conflict; L071/L181/L249 are one profile; L078 is *Hypostomus velhomonge*; L077 remains separate from L137 due to unresolved locality/identity conflict. L076/L099 possible colour-form link is documented but the existing L099 row is not merged in this batch; L265 remains separate.
+- All ten profiles have the ten required Feeding fields and bottom-only References. Unsupported facts remain explicitly unresolved. No image work was performed.
+- Status: **Implemented not yet verified**; automated tests, build, Pages deployment and live checks pending.
