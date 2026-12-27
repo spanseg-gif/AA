@@ -21,6 +21,19 @@ const profile = (id: string, data: Omit<Draft, 'id' | 'status'>): Draft => ({
   ...data,
 });
 
+const genericFeeding = (foods: string, method: string, access: string) => [
+  'Adult feeding frequency: No species-specific captive schedule was verified; one measured daily feeding is a practical starting point only, adjusted to body condition and water quality.',
+  'Juvenile feeding frequency: No species-specific juvenile schedule was verified; offer appropriately sized small meals daily during active growth and monitor condition.',
+  'Fry feeding frequency: Captive fry schedule and first foods are not established in the sources reviewed.',
+  'Suitable food types: ' + foods,
+  'Feeding behaviour and method: ' + method,
+  'Portion sizes: No measured species-specific ration is established. Offer modest portions, observe consumption and adjust.',
+  'Feeding access in community aquariums: ' + access,
+  'Leftover food and removal: Remove uneaten meaty foods promptly and siphon trapped organic waste before decomposition.',
+  'Signs of underfeeding: Progressive thinning, hollow abdomen, poor growth, reduced activity or repeated failure to reach food; assess health and competition too.',
+  'Signs of overfeeding: Persistent leftovers, bloating where relevant, excess waste, fouled substrate or deteriorating water quality.'
+];
+
 export const BRACKISH_FISH_RESEARCH_BATCH_04: Record<string, Draft> = {
   'brachirus-panoides': profile('brachirus-panoides', {
     reviewedOn: '2026-12-27',
@@ -60,19 +73,6 @@ export const BRACKISH_FISH_RESEARCH_BATCH_04: Record<string, Draft> = {
       { section: '9. Breeding and reproduction', notes: ['No verified species-specific courtship, spawning, egg, larval or captive-breeding information was found. Keep these fields unresolved rather than borrowing from other flatfish.'] }
     ]
   })
-
-const genericFeeding = (foods: string, method: string, access: string) => [
-  'Adult feeding frequency: No species-specific captive schedule was verified; one measured daily feeding is a practical starting point only, adjusted to body condition and water quality.',
-  'Juvenile feeding frequency: No species-specific juvenile schedule was verified; offer appropriately sized small meals daily during active growth and monitor condition.',
-  'Fry feeding frequency: Captive fry schedule and first foods are not established in the sources reviewed.',
-  'Suitable food types: ' + foods,
-  'Feeding behaviour and method: ' + method,
-  'Portion sizes: No measured species-specific ration is established. Offer modest portions, observe consumption and adjust.',
-  'Feeding access in community aquariums: ' + access,
-  'Leftover food and removal: Remove uneaten meaty foods promptly and siphon trapped organic waste before decomposition.',
-  'Signs of underfeeding: Progressive thinning, hollow abdomen, poor growth, reduced activity or repeated failure to reach food; assess health and competition too.',
-  'Signs of overfeeding: Persistent leftovers, bloating where relevant, excess waste, fouled substrate or deteriorating water quality.'
-];
 
 
   'allenbatrachus-grunniens': profile('allenbatrachus-grunniens', {
