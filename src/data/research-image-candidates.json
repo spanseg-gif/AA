@@ -1738,5 +1738,32 @@
     "imageStatus": "needs_review",
     "imageReviewedAt": "2026-12-27",
     "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Pseudomugil cyanodorsalis. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "bostrychus-sinensis": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/767796108/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/416867960",
+    "imageCredit": "(c) Vladislav Isaev, some rights reserved (CC BY)",
+    "imageLicense": "CC BY (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-27",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Bostrychus sinensis. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "butis-butis": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/376663091/medium.jpeg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/213147060",
+    "imageCredit": "(c) Nicola Crockford, some rights reserved (CC BY)",
+    "imageLicense": "CC BY (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-27",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Butis butis. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "eleotris-fusca": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/765841299/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/415880840",
+    "imageCredit": "(c) James-LaFontaine, some rights reserved (CC BY)",
+    "imageLicense": "CC BY (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-27",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Eleotris fusca. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
   }
 }
