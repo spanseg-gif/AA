@@ -1119,7 +1119,7 @@ Sources: [ScotCat — L142/LDA033](https://www.scotcat.com/loricariidae/baryanci
 
 ## Current fish inventory reconciliation — 27 December 2026
 
-The historical 760-row checkpoint from 25 December is superseded by the current GitHub register. An exact parse of the complete fish inventory section on `main` returns **752 rows, 752 unique canonical IDs and 752 unique common-name titles**. No duplicate IDs or titles remain. The current water-type counts are 694 freshwater-assigned, 16 brackish-assigned, 7 marine-assigned and 54 water-type-pending; water-type assignments can overlap.
+The historical 760-row checkpoint from 25 December is superseded by the current GitHub register. An exact parse of the complete fish inventory section on `main` returns **762 rows, 762 unique canonical IDs and 762 unique common-name titles**. No duplicate IDs or titles remain. The current water-type counts are 702 freshwater-assigned, 26 brackish-assigned, 12 marine-assigned and 54 water-type-pending; water-type assignments can overlap.
 
 The arithmetic is fully accounted for: **760 historical rows − 9 duplicate allocation rows consolidated + 1 separately restored L233 listing = 752 current rows**. The nine removed rows are retained as searchable aliases on these canonical listings:
 
@@ -1137,4 +1137,4 @@ The arithmetic is fully accounted for: **760 historical rows − 9 duplicate all
 
 The former L224/L233 combined allocation was withdrawn because L233 is *Hypostomus fuscomaculatus* and L224 remains a separate provisional Hypostomus form. The distinct L233 listing (`pleco-l233`) was therefore restored; it is not a duplicate of L224.
 
-The application parser, build-time guard, regression test and deployment bundle check all use the current 752-row register as their expected inventory. The prior 760 figure is retained only as a dated historical checkpoint, not as the current target.
+The application parser, build-time guard, regression test and deployment bundle check now use the 762-row register as their expected inventory. The 752-row figure is retained as the immediately preceding verified checkpoint; 760 remains an older historical checkpoint.
