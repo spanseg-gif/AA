@@ -4659,7 +4659,15 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
   waterTypes: ['Freshwater'],
-  aliases: ["L413"],
+  aliases: ['L413', 'L416', 'Maicuru Rubbernose Pleco', 'Xingu Rubbernose Pleco'],
+  references: [
+    'https://doi.org/10.1643/i2021068',
+    'https://www.suedamerikafans.de/en/wels-datenbank/l-nummern/',
+  ],
+  researchNotes: [
+    'L413 and L416 are historical aquarium identifiers associated with the same described species, Chaetostoma orientale. The species description records it from the Maicuru and Seiko rivers.',
+    'Keep one public species profile. Preserve specimen locality/provenance when known; do not imply that all individual fish come from the same collection locality.',
+  ],
   batch: 38,
   status: 'Research candidate — not verified for stocking advice'},
 {
@@ -4680,16 +4688,6 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   subcategory: 'Plecos & suckermouth catfish',
   waterTypes: ['Freshwater'],
   aliases: ["L415"],
-  batch: 38,
-  status: 'Research candidate — not verified for stocking advice'},
-{
-  id: 'pleco-l416',
-  commonName: 'Maicuru Rubbernose Pleco',
-  scientificName: 'Chaetostoma orientale',
-  category: 'Fish',
-  subcategory: 'Plecos & suckermouth catfish',
-  waterTypes: ['Freshwater'],
-  aliases: ["L416"],
   batch: 38,
   status: 'Research candidate — not verified for stocking advice'},
 {
