@@ -230,6 +230,7 @@ const existingFishRecordById = new Map(
 const registeredFishAliasOverrides: Record<string, string[]> = {
   'hypancistrus-zebra': ['Zebra Pleco', 'Imperial Pleco', 'L046', 'L098'],
   'pleco-l001': ['Gold Spot Pleco', 'L001', 'L022'],
+  'pleco-l003': ['Kieser Pleco', 'Kaiser Pleco', 'L003'],
   'pleco-l004': ['Angelicus Pleco', 'Portel Angelicus Pleco', 'L004', 'L005'],
   'pleco-l018': ['Gold Nugget Pleco', 'L018', 'L085', 'L177', 'LDA060'],
   'pleco-l031': ['Peppermint Pleco', 'L031', 'L176', 'L300', 'LDA04', 'LDA48'],
