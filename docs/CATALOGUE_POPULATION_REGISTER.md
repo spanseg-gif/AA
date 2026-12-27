@@ -464,3 +464,14 @@ Ten fish were added to the canonical GitHub register with research-incomplete pr
 - Batch 09 deployment is confirmed successful (run `52180895319`); Batch 10 build, deployment and live verification are pending.
 - All ten Batch 10 profiles remain research-incomplete and are not stocking approvals. South African legal/import/collection status is not confirmed; Naked Goby has an older local permit warning requiring current official confirmation.
 - Live app: https://spanseg-gif.github.io/AA/.
+
+
+## Brackish fish Batch 11 — 28 December 2026
+
+- Added ten new canonical brackish/estuary-associated fish records after checking the GitHub-only register: Bot River Klipfish, Baldy, Barehead Goby, Blackthroat Goby, Tropical Sand Goby, Belly Pipefish, Eyebrow Goby, Shadow Goby, Bearded Eelgoby and Bellybarred Pipefish.
+- Connected ten research-incomplete profiles with twelve sections, ten distinct Feeding fields, bottom-only References, species-specific evidence and explicit unresolved captive-care items.
+- Conservation and safety controls: Bot River Klipfish is Endangered and not a stocking recommendation; Blackthroat Goby has a historical Endangered assessment and very limited local records; Tropical Sand Goby is historically rare locally; Shadow Goby has tetrodotoxin in skin and internal organs. Eyebrow Goby South African locality confirmation remains outstanding.
+- No exact-identity licensed images cleared. Current South African legal/import/collection requirements remain unverified.
+- GitHub register: 802 → 812 unique canonical fish records. Water-type assignments: 736 freshwater, 73 brackish, 44 marine and 54 pending (overlapping). Photo slots 812; cleared fish image assignments remain 27.
+- Runtime inventory validation, regression coverage and deployment smoke-test expectations updated to 812. Build, deployment and live verification are pending.
+- Live app: https://spanseg-gif.github.io/AA/.
