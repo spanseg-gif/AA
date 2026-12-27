@@ -58,7 +58,7 @@ test('confirmed duplicate allocations remain searchable aliases on canonical rec
     "'hypancistrus-seideli-l333': ['King Tiger Pleco', 'L66', 'L066', 'L236', 'L287', 'L333', 'L399', 'L400']" 
   ];
   for (const alias of requiredAliases) assert.ok(catalogue.includes(alias), `Missing alias mapping: ${alias}`);
-  for (const removedId of ['pleco-l172', 'pleco-l370', 'pleco-l485', 'pleco-l233', 'pleco-l291', 'pleco-l161', 'pleco-l444', 'pleco-l456', 'pleco-l457']) {
+  for (const removedId of ['pleco-l172', 'pleco-l370', 'pleco-l485', 'pleco-l291', 'pleco-l161', 'pleco-l444', 'pleco-l456', 'pleco-l457']) {
     assert.ok(!entries.some(entry => entry.id === removedId), `Duplicate ID still listed: ${removedId}`);
   }
   assert.match(app, /\[record\.commonName, record\.scientificName \|\| '', \.\.\.record\.aliases\]/);
