@@ -19,15 +19,15 @@ const entries = [...register.matchAll(entryPattern)].map(match => ({
   id: match[5],
 }));
 
-test('fish register contains 752 unique canonical listings', () => {
-  assert.equal(entries.length, 752);
-  assert.equal(new Set(entries.map(entry => entry.id)).size, 752);
-  assert.equal(new Set(entries.map(entry => entry.name)).size, 752);
-  assert.ok(catalogue.includes('fishRegisterEntries.length !== 752') && catalogue.includes('expected 752 unique canonical fish listings'), 'Runtime inventory validation must use the same canonical count as the register');
+test('fish register contains 762 unique canonical listings', () => {
+  assert.equal(entries.length, 762);
+  assert.equal(new Set(entries.map(entry => entry.id)).size, 762);
+  assert.equal(new Set(entries.map(entry => entry.name)).size, 762);
+  assert.ok(catalogue.includes('fishRegisterEntries.length !== 762') && catalogue.includes('expected 762 unique canonical fish listings'), 'Runtime inventory validation must use the same canonical count as the register');
 });
 
 
-test('760-row historical inventory reconciles to 752 after nine duplicate allocations are consolidated and L233 is restored separately', () => {
+test('760-row historical inventory reconciles to 762 after nine duplicate allocations are consolidated and L233 is restored separately', () => {
   for (const id of ['pleco-l385', 'pleco-l007', 'pleco-l413', 'pleco-l240', 'pleco-l218', 'pleco-l211', 'pleco-l221', 'pleco-l140', 'pleco-l233', 'pleco-l224']) {
     assert.ok(entries.some(entry => entry.id === id), `Missing retained canonical listing ${id}`);
   }
@@ -128,7 +128,7 @@ test('every canonical fish is constructed from the register and receives a photo
   assert.match(app, /<FishPhotoSlot record=\{record\} \/>/);
 });
 
-test('all 752 fish receive the standard 12-category research profile without repeating the field checklist', () => {
+test('all 762 fish receive the standard 12-category research profile without repeating the field checklist', () => {
   const profiles = fs.readFileSync(path.join(root, 'src/data/fish-research-profiles.ts'), 'utf8');
   assert.match(catalogue, /FISH_RESEARCH_PROFILES\[entry\.id\] \|\| \(placement\.subcategory === 'Corydoras & Aspidoras'[\s\S]*?createPendingFishResearchProfile\(entry\.id\)\)/);
   assert.match(catalogue, /researchChecklist: FISH_RESEARCH_CHECKLIST\.map/);
