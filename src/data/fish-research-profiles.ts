@@ -928,7 +928,6 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
     reviewedOn: '2026-12-27',
     identification: 'Queen Arabesque Pleco / Scribble Pleco — Hypancistrus sp., Loricariidae. L260 is an undescribed code-identified form in the supplied taxonomic references. Keep the scientific identification at genus level; do not assign a species name.',
     sources: [
-      { label: 'AquariumDomain — Pleco L-number reference, Part 1', url: 'https://www.aquariumdomain.com/blogs/UnderstandingPlecoLNumbersReferenceListPart1.shtml' },
       { label: 'Glass & Gill — What Are L-Numbers?', url: 'https://www.glassandgill.co.za/blogs/plecos/what-are-l-numbers' },
       { label: 'Aquarist Atlas — Plecos', url: 'https://www.aquaristatlas.com/plecos/' },
       { label: 'AquaInfo — L-Numbers and LDA-numbers', url: 'https://aquainfo.nl/en/l-numbers-and-lda-numbers-the-explanation/' }
