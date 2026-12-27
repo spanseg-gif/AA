@@ -215,6 +215,7 @@ const fishRegisterEntries = fishRegisterMarkdown.split(/\r?\n/).flatMap(line => 
     id: match[5],
   }];
 });
+// 27 Dec 2026: Brackish/estuarine batch 16 expanded the GitHub-only canonical register to 762 unique fish.
 if (fishRegisterEntries.length !== 762 || new Set(fishRegisterEntries.map(entry => entry.id)).size !== fishRegisterEntries.length) {
   throw new Error('Fish register inventory failed validation: expected 762 unique canonical fish listings.');
 }
