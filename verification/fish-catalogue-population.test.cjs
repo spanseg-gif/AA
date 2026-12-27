@@ -702,7 +702,7 @@ test('Pleco research batch L211–L290 adds ten connected canonical profiles wit
 
 test('Pleco research batch L292–L314 adds ten connected profiles and only evidence-backed alias merges', () => {
   const ids = ['pleco-l292','pleco-l293','pleco-l302','pleco-l306','pleco-l308','pleco-l309','pleco-l310','pleco-l311','pleco-l312','pleco-l314'];
-  for (const id of ids) assert.ok(data.includes("FISH_RESEARCH_PROFILES['" + id + "']"), 'Missing connected pleco profile ' + id);
+  for (const id of ids) assert.ok(data.includes("'" + id + "': createPlecoResearchDraft({"), 'Missing connected pleco profile ' + id);
   for (const label of ['Adult feeding frequency:','Juvenile feeding frequency:','Fry feeding frequency:','Suitable food types:','Feeding behaviour and method:','Portion sizes:','Feeding access in community aquariums:','Leftover food and removal:','Signs of underfeeding:','Signs of overfeeding:']) assert.ok(data.includes(label), 'Missing required feeding field ' + label);
   assert.ok(catalogue.includes("'pleco-l306': ['Takutu Tiger Panaqolus', 'L306', 'LDA64', 'LDA064']"), 'L306/LDA64 alias missing');
   assert.ok(catalogue.includes("'pleco-l312': ['Colombian Lasiancistrus', 'L312', 'LDA71']"), 'L312/LDA71 alias missing');
