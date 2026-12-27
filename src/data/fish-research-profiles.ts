@@ -20,15 +20,16 @@ export type FishResearchProfile = {
 };
 
 export const FISH_FEEDING_SUBCATEGORIES = [
-  { id: 'adult-frequency', label: 'Adult feeding frequency', matches: ["adult feeding frequency","adult maintenance feeding schedule","adult feeding schedule"] },
-  { id: 'juvenile-frequency', label: 'Juvenile feeding frequency', matches: ["juvenile feeding frequency","juvenile feeding schedule","subadult feeding"] },
-  { id: 'fry-frequency', label: 'Fry feeding frequency and first foods', matches: ["fry feeding frequency","fry feeding schedule","first foods","yolk sac"] },
-  { id: 'breeding-recovery', label: 'Breeding and recovery feeding', matches: ["breeding and recovery feeding","breeding conditioning","conditioning diet","recovery feeding"] },
-  { id: 'portions-and-condition', label: 'Portion sizes and signs of inadequate or excessive feeding', matches: ["portion sizes","portion size","underfeeding","overfeeding","body condition","hollow belly","signs of inadequate feeding"] },
-  { id: 'food-variety-balance', label: 'Food variety, suitable food types, rotation and nutritional balance', matches: ["food variety","food rotation","suitable live foods","suitable frozen foods","vegetable and plant matter","nutritional balance","suitable food types","live foods","frozen foods"] },
-  { id: 'food-size-preparation', label: 'Food size, preparation and suitable prepared foods', matches: ["food size","food preparation","prepared staple foods","suitable prepared foods","pellet size","mouth size","thawing"] },
-  { id: 'natural-diet-adaptations', label: 'Natural diet, feeding classification and feeding adaptations', matches: ["natural diet","feeding classification","feeding type","dietary classification","natural feeding adaptations"] },
-  { id: 'feeding-behaviour-access', label: 'Feeding behaviour, food access and feeding management', matches: ["feeding behaviour","feeding location","feeding time","feeding access","community feeding","leftovers","uneaten food","food removal","species-specific feeding cautions","feeding difficulty"] },
+  { id: 'adult-frequency', label: 'Adult feeding frequency', matches: ['adult feeding frequency', 'adult maintenance feeding schedule', 'adult feeding schedule'] },
+  { id: 'juvenile-frequency', label: 'Juvenile feeding frequency', matches: ['juvenile feeding frequency', 'juvenile feeding schedule', 'subadult feeding'] },
+  { id: 'fry-frequency', label: 'Fry feeding frequency', matches: ['fry feeding frequency', 'fry feeding schedule', 'first foods', 'yolk sac'] },
+  { id: 'suitable-foods', label: 'Suitable food types', matches: ['suitable food types', 'suitable live foods', 'suitable frozen foods', 'vegetable and plant matter', 'food variety', 'prepared staple foods'] },
+  { id: 'feeding-method', label: 'Feeding behaviour and method', matches: ['feeding behaviour and method', 'feeding behaviour', 'feeding location', 'feeding time', 'natural feeding adaptations'] },
+  { id: 'portion-sizes', label: 'Portion sizes', matches: ['portion sizes', 'portion size', 'measured portions'] },
+  { id: 'feeding-access', label: 'Feeding access in community aquariums', matches: ['feeding access in community aquariums', 'feeding access', 'community feeding', 'food access'] },
+  { id: 'leftovers', label: 'Leftover food and removal', matches: ['leftover food and removal', 'leftovers', 'uneaten food', 'food removal'] },
+  { id: 'underfeeding', label: 'Signs of underfeeding', matches: ['signs of underfeeding', 'underfeeding', 'hollow belly', 'sunken abdomen'] },
+  { id: 'overfeeding', label: 'Signs of overfeeding', matches: ['signs of overfeeding', 'overfeeding', 'excessive feeding'] }
 ] as const;
 
 export const FISH_RESEARCH_CHECKLIST = [
@@ -876,15 +877,8 @@ function createPlecoResearchDraft(input: PlecoResearchDraftInput): FishResearchP
     ...base, ...input, status: 'researched-draft', reviewedOn: '2026-12-27',
     researchChecklist: FISH_RESEARCH_CHECKLIST.map(section => ({ section: section.section, items: [...section.items] })),
     appliedResearchNotes: [
-      { section: '1. Fish identification', notes: ['Common name: ' + input.identification.split(' — ')[0] + '.', 'Scientific identity: ' + input.identification, 'Natural distribution: ' + input.originAndHabitat] },
-      { section: '2. Physical characteristics', notes: ['Adult size and measurement basis: ' + input.adultSizeAndFootprint] },
-      { section: '3. Aquarium size and environment', notes: [input.adultSizeAndFootprint, input.flowOxygenSubstrate] },
-      { section: '4. Water parameters', notes: [input.waterAndStability] },
       { section: '6. Feeding and nutrition', notes: [...input.feedingNotes] },
-      { section: '7. Behaviour and temperament', notes: [input.socialBehaviour] },
-      { section: '8. Tankmates and compatibility', notes: [input.communitySuitability.reason] },
-      { section: '9. Breeding and reproduction', notes: [input.breeding] },
-      { section: '12. Overall care assessment', notes: ['Community suitability: ' + input.communitySuitability.verdict + '.', 'Unresolved evidence and legal status remain open; this draft is not stocking approval.'] }
+      { section: '12. Overall care assessment', notes: ['Overall care assessment: Community suitability is ' + input.communitySuitability.verdict + '. This is a research draft, not stocking approval.'] }
     ]
   };
 }
