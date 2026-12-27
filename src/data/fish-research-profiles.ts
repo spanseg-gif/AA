@@ -868,6 +868,39 @@ export function createCorydoradinaeResearchProfile(id: string): FishResearchProf
 const legalPending = 'South African import, possession, collection and invasive-species requirements have not yet been checked against current official schedules for this species.';
 
 export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
+  'hypancistrus-zebra': {
+    ...createPendingFishResearchProfile('hypancistrus-zebra'),
+    reviewedOn: '2026-12-27',
+    identification: 'Zebra Pleco — Hypancistrus zebra (Isbrücker & Nijssen, 1991), Loricariidae. The established trade identifier is L046; L098 is recorded as a variant/historical allocation in some L-number lists. Native to the Rio Xingu in Pará, Brazil. Keep the scientific identity and trade codes as separate searchable fields.',
+    sources: [
+      { label: 'AquariumDomain — Pleco L-number reference, Part 1', url: 'https://www.aquariumdomain.com/blogs/UnderstandingPlecoLNumbersReferenceListPart1.shtml' },
+      { label: 'Glass & Gill — What Are L-Numbers?', url: 'https://www.glassandgill.co.za/blogs/plecos/what-are-l-numbers' },
+      { label: 'Aquarist Atlas — Plecos', url: 'https://www.aquaristatlas.com/plecos/' },
+      { label: 'AquaInfo — L-Numbers and LDA-numbers', url: 'https://aquainfo.nl/en/l-numbers-and-lda-numbers-the-explanation/' }
+    ]
+  },
+  'pleco-l018': {
+    ...createPendingFishResearchProfile('pleco-l018'),
+    reviewedOn: '2026-12-27',
+    identification: 'Gold Nugget Pleco — Baryancistrus xanthellus, Loricariidae. The L-number references link L018, L085 and L177, with LDA060 as a separate-system identifier, to this species. These codes describe recognised trade/population forms and must not become separate species records.',
+    sources: [
+      { label: 'AquariumDomain — Pleco L-number reference, Part 1', url: 'https://www.aquariumdomain.com/blogs/UnderstandingPlecoLNumbersReferenceListPart1.shtml' },
+      { label: 'Glass & Gill — What Are L-Numbers?', url: 'https://www.glassandgill.co.za/blogs/plecos/what-are-l-numbers' },
+      { label: 'Aquarist Atlas — Plecos', url: 'https://www.aquaristatlas.com/plecos/' },
+      { label: 'AquaInfo — L-Numbers and LDA-numbers', url: 'https://aquainfo.nl/en/l-numbers-and-lda-numbers-the-explanation/' }
+    ]
+  },
+  'pleco-l075': {
+    ...createPendingFishResearchProfile('pleco-l075'),
+    reviewedOn: '2026-12-27',
+    identification: 'Para Pleco — Peckoltia sabaji (Armbruster, 2003), Loricariidae. L075, L124, L301 and LDA02 are linked to this species in the reviewed L-number references. Preserve these as aliases on one canonical species record; do not treat the codes as separate species.',
+    sources: [
+      { label: 'AquariumDomain — Pleco L-number reference, Part 1', url: 'https://www.aquariumdomain.com/blogs/UnderstandingPlecoLNumbersReferenceListPart1.shtml' },
+      { label: 'Glass & Gill — What Are L-Numbers?', url: 'https://www.glassandgill.co.za/blogs/plecos/what-are-l-numbers' },
+      { label: 'Aquarist Atlas — Plecos', url: 'https://www.aquaristatlas.com/plecos/' },
+      { label: 'AquaInfo — L-Numbers and LDA-numbers', url: 'https://aquainfo.nl/en/l-numbers-and-lda-numbers-the-explanation/' }
+    ]
+  },
   'aspidoras-raimundi': createCorydoradinaeResearchProfile('aspidoras-raimundi'),
   'corydoras-adolfoi': {
     ...createCorydoradinaeResearchProfile('corydoras-adolfoi'),
