@@ -1024,3 +1024,5 @@ Sources: [ScotCat — L142/LDA033](https://www.scotcat.com/loricariidae/baryanci
 - Both new drafts include all ten distinct Feeding fields, keep source names only in the bottom References list, and leave unsupported lifespan, water chemistry, fry and South African legal details unresolved.
 - No image licensing or image assignment was changed. Existing image-verification inventory remains unchanged.
 - Status: Implemented; regression/build/Pages/live-site verification pending.
+
+- L065 Blizzard Cactus Pleco and L067 Yellow-spotted Stream Pleco: **Completed & verified**. Workflow #52130453234 passed regression/catalogue tests, TypeScript check, production build, GitHub Pages publication, live-site/bundle/fish-inventory/deployed-commit checks and Chromium launch. Deployed commit: `39a79374bc6b3a54760fac4674872deef6098f38`.
