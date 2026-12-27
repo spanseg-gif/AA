@@ -716,3 +716,12 @@ Added a dedicated **Outstanding Work** navigation entry and Project Progress pag
 - **Evidence quality:** Tropical Aquariums SA's forum article is dated 2010 and is linked as historical community guidance, not treated as the final authority for current species targets. OATA's current care sheet and Aquarium Co-Op's setup article inform the species-specific and practical setup points.
 - **Sources:** Wazeer's Aquariums (https://www.wazeersaquariums.co.za/tropical/brackish-water-fish); Tropical Aquariums SA (https://www.tropicalaquarium.co.za/threads/brackish-water-an-introduction-and-guide.5546/); Aquarium Co-Op (https://www.aquariumcoop.com/blogs/aquarium/brackish-aquarium); OATA (https://ornamentalfish.org/what-we-do/advice-information/care-sheets/brackish-fish/how-to-look-after-monos-scats-archerfish/).
 - **Verification status:** Source changes and regression coverage are committed; deployment, live rendering and mobile/desktop visual checks remain pending until the latest GitHub Actions workflow passes.
+
+
+## 27 December 2026 — Brackish / estuarine fish batch 16
+
+- **Implemented in GitHub source:** Ten new canonical fish records and ten research-incomplete profiles were added for African scat, Duncker's river garfish, Zebra blenny, Javanese ricefish, Gulf killifish, Feathered river garfish, Jarbua terapon, New Guinea tiger perch, Paradise threadfin and Indian ricefish.
+- **Classification safeguard:** Species naturally occurring across freshwater, brackish and/or marine environments retain those evidenced assignments. Freshwater-only species that merely tolerate salt are not moved into Brackish Water.
+- **Feeding fields:** All ten drafts include the ten distinct feeding sections. Unsupported fry schedules, exact rations and other gaps remain unverified.
+- **Inventory:** 762 unique canonical fish listings; 702 freshwater-assigned, 26 brackish-assigned, 12 marine-assigned and 54 water-type-pending. Water-type assignments overlap.
+- **Status:** Implemented not yet verified. GitHub Actions build, regression tests, Pages deployment, live bundle/inventory/deployed-commit checks and Chromium verification remain pending.
