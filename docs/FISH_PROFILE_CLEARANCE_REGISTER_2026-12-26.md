@@ -1040,3 +1040,10 @@ Sources: [ScotCat — L142/LDA033](https://www.scotcat.com/loricariidae/baryanci
 - Status: **Implemented not yet verified** — regression/catalogue tests, type-check/build, Pages deployment and live verification pending.
 
 - Verification completed: **Completed & verified**. GitHub Actions workflow #52132038077 passed regression/catalogue population tests, TypeScript check, production build, Pages publication, live-site/bundle/fish-inventory/deployed-commit checks and Chromium launch. Deployed commit: `a23d65ff1a13532e3735c61b3ede6dc0e9a71b7a`.
+
+
+### Final deployment verification — L068–L087 — 27 December 2026
+
+- Final status: **Completed & verified**. Workflow [#52132282782](https://github.com/spanseg-gif/AA/actions/runs/52132282782) completed successfully for commit `c29500951063090dcd084ec57136942a507baafe`.
+- Regression/catalogue population tests, TypeScript check, production build, Pages artifact upload/publication, live-site/bundle/fish-inventory/deployed-commit checks and Chromium launch all passed.
+- This final successful run supersedes earlier pending/failed attempts and confirms the ten-profile batch is deployed. No catalogue rows or image assignments were added in this batch.
