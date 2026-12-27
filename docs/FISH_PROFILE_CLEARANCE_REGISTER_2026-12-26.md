@@ -19,7 +19,7 @@ Date: 2026-12-26
 
 ### Brackish / estuarine intake — 2026-12-27
 
-Ten new canonical fish listings were added after checking the GitHub inventory and excluding freshwater-only species that merely tolerate salt. Several are naturally euryhaline; their freshwater or marine occurrence is retained rather than mislabelled as brackish-exclusive. All ten are research-incomplete drafts, not stocking approval. Source links are consolidated in each profile's References section.
+Ten new canonical fish listings were added after checking the GitHub inventory and excluding freshwater-only species that merely tolerate salt. Several are naturally euryhaline; their freshwater or marine occurrence is retained rather than mislabelled as brackish-exclusive. All ten are research-incomplete drafts, not stocking approval. Source links are consolidated in each profile's References section. Deployment is **Completed & verified**: workflow [#52156696934](https://github.com/spanseg-gif/AA/actions/runs/52156696934) passed build, tests, type-check, Pages publication, live bundle/inventory/deployed-commit checks and Chromium. Deployed application commit: `bfe6c3c7105a9c2b66ae219fb17b9adcf152849b`.
 
 - **African scat** — *Scatophagus tetracanthus* · Scats and monos · Freshwater, Brackish, Marine · `scatophagus-tetracanthus`
 - **Duncker's river garfish** — *Zenarchopterus dunckeri* · Other brackish fish · Brackish · `zenarchopterus-dunckeri`
