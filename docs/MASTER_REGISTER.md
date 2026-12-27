@@ -1307,3 +1307,11 @@ The required fish information is the user's exact four-section checklist recorde
 
 - Verification completed: workflow 52121535377 succeeded. Regression/catalogue tests, TypeScript type-check, production build, Pages publication, live bundle/inventory/deployed-commit verification and Chromium rendering all passed for commit `fc1816315f58690ea91f589c55fa598a159a095b`.
 - Status: Completed & verified. Live app: https://spanseg-gif.github.io/AA/ .
+
+
+## Pleco locality-form research checkpoint — L052/L168 — 27 December 2026
+
+- Added researched drafts to two existing entries on main: Atabapo Butterfly Pleco (L052) and Rio Negro Butterfly Pleco (L168). Inventory remains 752; no new listing or image assignments.
+- Retained locality forms separately pending resolution: Seriously Fish (2026) treats L052 as *Dekeyseria picta*; Catfish Codex still distinguishes L052 and L168 as Orinoco and Rio Negro forms with different pattern/fear-colour traits. No merge/alias applied.
+- Common names remain public titles; scientific names and taxonomy discussion remain inside profiles. Both drafts include ten distinct feeding fields and explicit unresolved items.
+- Commit: `bd84b4fcc4f2d1d2be24f50f2b18d456a2747c74`. Status: Implemented not yet build/deploy/live verified.
