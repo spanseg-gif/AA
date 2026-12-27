@@ -73,7 +73,7 @@ The following identities are now connected to existing app records or searchable
 | Canonical app record | Identity / common name | Codes and aliases added or retained |
 |---|---|---|
 | `pleco-l001` | Gold Spot Pleco — *Pterygoplichthys joselimaianus* | L001; L022 is recorded by AquaInfo as a linked allocation and retained as a searchable historical alias |
-| `pleco-l002` | Tiger Peckoltia / Tiger Pleco — genus unresolved | L002; references differ between *Panaque* sp. and *Panaqolus* sp. |
+| `pleco-l002` | Tiger Pleco / Tiger Peckoltia — *Panaqolus* sp. | L002 and L074; older sources use *Panaque* sp., but current specialist references place the form in *Panaqolus* |
 | `pleco-l003` | Kieser / Kaiser Pleco — *Baryancistrus* sp. | L003 |
 | `pleco-l004` | Angelicus Pleco — *Hypancistrus* sp. | L004 and L005; AquaInfo describes juvenile/adult forms. L028 and L073 remain separate related forms, not synonyms. |
 | `pleco-l006` | Brown Dot Peckoltia — *Peckoltia oligospila* | L006 |
@@ -93,7 +93,7 @@ The following identities are now connected to existing app records or searchable
 
 ### Identity cautions retained
 
-- L002 is intentionally kept at code/genus level because the supplied sources disagree on whether it belongs in *Panaque* or *Panaqolus*.
+- L002 remains undescribed at species level. Older sources use *Panaque* sp.; current specialist catfish references consistently place the Tiger Pleco in *Panaqolus* sp. L002. Do not use the misapplied names *Panaqolus vermiculata* or *Peckoltia vermiculata* for this fish.
 - L004/L005 are treated as one profile based on the juvenile/adult-form interpretation; they are not two separate species listings.
 - L007 and L029 both currently occur in the app inventory. AquaInfo links them, but the app's L007 record is marked *Leporacanthicus cf. galaxias* while L029 is *Leporacanthicus galaxias*. Keep this as an explicit duplicate-identity review item rather than silently deleting a listing or overwriting the uncertainty marker.
 - L093's generic placement differs between the app's current record and older L-number references. The shared species epithet is not, by itself, sufficient to rewrite the accepted scientific name.
@@ -127,3 +127,23 @@ The existing Gold Spot Pleco (L001) profile now has a 12-section research draft 
 - Glass & Gill — Gold Spot Pleco care and keeping: https://www.glassandgill.co.za/products/gold-spot-pleco
 - Fishkeeper — Marbled Sailfin Plec L001/L022: https://www.fishkeeper.co.uk/fish/freshwater/catfish/marbled-sailfin-plec-l001-l022
 - Welsfans — Pterygoplichthys joselimaianus L001: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=86
+
+## L002 care-research application — 27 December 2026
+
+The existing Tiger Pleco record now has a 12-section research draft. L002 and L074 are linked to one canonical app profile; other similar-looking Panaqolus locality forms remain separate until identity evidence supports merging.
+
+- **Identification:** Panaqolus sp. L002, an undescribed Tiger Pleco from the Rio Tocantins near Cametá, Pará, Brazil. Older sources use Panaque sp.; current specialist catfish references place it in Panaqolus. Panaqolus/Peckoltia vermiculata is a misapplied name and belongs to a different species.
+- **Size:** Approximately 12–13 cm total length.
+- **Water:** Approximately 24–28°C; published pH recommendations vary, with 6.5–7.0 a conservative overlap. GH, KH and TDS remain unresolved.
+- **Aquarium:** Provide continuous suitable wood, rocks and secure caves, strong filtration and good oxygenation/current. A published 80 × 40 cm footprint is for a particular breeding group, not a universal minimum.
+- **Diet:** Wood is an essential food component. Use a plant-rich diet with vegetables and sinking plant-based tablets. Avoid a meat-heavy or high-protein staple; excessive animal protein is associated with fatty-deposit problems.
+- **Behaviour:** Generally peaceful, but males may quarrel over caves and food. Provide several shelters and feeding points.
+- **Breeding:** Cave-spawner with male brood care. The male guards and fans the eggs; fry remain in the cave while using the yolk sac. Exact egg count, incubation and first external foods remain unresolved.
+- **Legal/conservation:** The reviewed factsheet lists the species as not evaluated by IUCN. Current South African import and possession status remains unverified.
+
+### L002 source list
+
+- ScotCat — *Panaqolus* sp. (L002): https://www.scotcat.com/loricariidae/panaqolus_sp_l002.htm
+- Aquarium Glaser — *Panaqolus* sp. L2: https://www.aquariumglaser.de/en/10-catfishes/panaqolus-sp-l2-2/
+- Catfish Codex — *Panaqolus* sp. L2/L74: https://catfishcodex.com/page-one/panaqolus/panaqolus-sp-l2-l74/
+- Tropical Fish Site — Tiger Peckoltia L002: https://www.tropicalfishsite.com/tiger-peckoltia-panaque-sp-l002/
