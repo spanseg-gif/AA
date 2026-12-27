@@ -1184,3 +1184,15 @@ The required fish information is the user's exact four-section checklist recorde
 - **Catalogue inventory:** remains 760 unique fish IDs and 760 unique common-name listings; no new listing was created.
 - **Status:** Implemented, pending automated build, deployment and live verification.
 - **References:** ScotCat L003; Welsfans L003 database; L-Welse L003; Brazilian IBAMA 2012 ornamental-fish list; Save the Little Fish L003. Source names remain in the profile References list only.
+
+
+### Pleco batch checkpoint — L004/L005, L006, L007 and L008 — 27 December 2026
+
+- **L004/L005:** Existing Angelicus Pleco listing enriched; L005 retained as alias for the same Rio Tocantins population. L028 and L073 remain separate geographic populations and are not merged.
+- **L006:** Existing Brown Dot Peckoltia listing enriched as Peckoltia oligospila; older Hemiancistrus/Chaetostomus combinations retained as taxonomic history, not the primary name.
+- **L007:** Existing Galaxy Pleco (L007) listing enriched as Leporacanthicus cf. galaxias. L029 remains separate because specialist sources disagree on whether L007 is a distinct population/form or an age-related variant of L. galaxias.
+- **L008:** Existing Leopard Peckoltia listing enriched as Peckoltia sp. L008; no formal species name assigned.
+- **Applied research:** Each of the four records now has 12 applied research sections and ten distinct feeding fields. Unknown breeding/lifespan/parameter details remain explicitly unresolved.
+- **Inventory:** No new fish rows created; existing unique catalogue inventory is preserved at 760.
+- **Status:** Research applied; pending automated regression tests, type-check/build, deployment and live verification.
+- **Sources:** Species-specific specialist references are recorded only in each profile's References list and in the pleco research reference document.

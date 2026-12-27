@@ -365,3 +365,18 @@ test('Kieser Pleco L003 has a researched 12-section profile and ten distinct fee
   }
   assert.ok(catalogue.includes("'pleco-l003': ['Kieser Pleco', 'Kaiser Pleco', 'L003']"));
 });
+
+
+test('Pleco L004/L005, L006, L007 and L008 research profiles contain all twelve sections and ten feeding fields', () => {
+  for (const id of ['pleco-l004', 'pleco-l006', 'pleco-l007', 'pleco-l008']) {
+    assert.ok(data.includes("'" + id + "': {"), 'Missing research profile ' + id);
+    for (const section of ['1. Fish identification', '2. Physical characteristics', '3. Aquarium size and environment', '4. Water parameters', '5. Substrate and aquarium layout', '6. Feeding and nutrition', '7. Behaviour and temperament', '8. Tankmates and compatibility', '9. Breeding and reproduction', '10. Health and common problems', '11. Special considerations', '12. Overall care assessment']) {
+      assert.ok(data.includes("section: '" + section + "'"), 'Missing section ' + section + ' for ' + id);
+    }
+  }
+  for (const label of ['Adult feeding frequency:', 'Juvenile feeding frequency:', 'Fry feeding frequency:', 'Suitable food types:', 'Feeding behaviour and method:', 'Portion sizes:', 'Feeding access in community aquariums:', 'Leftover food and removal:', 'Signs of underfeeding:', 'Signs of overfeeding:']) {
+    assert.ok(data.includes(label), 'Missing batch feeding field: ' + label);
+  }
+  assert.ok(data.includes('L004 and L005 are the juvenile and adult forms'));
+  assert.ok(data.includes('L007 and L029 remain separate'));
+});

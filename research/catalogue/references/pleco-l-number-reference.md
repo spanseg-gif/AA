@@ -167,3 +167,41 @@ The existing Tiger Pleco record now has a 12-section research draft. L002 and L0
 - L-Welse — Baryancistrus sp. L003: https://www.l-welse.com/reviewpost/showproduct.php/product/12
 - Brazilian IBAMA — 2012 ornamental freshwater fish positive list: https://www.gov.br/ibama/pt-br/centrais-de-conteudo/arquivos/arquivos-pdf/ini-20mpa-mma-20n01-2012-20-20peixes-20ornamentais-20continentais-pdf
 - Save the Little Fish — Kieser Pleco L003: https://savethelittlefish.org/species/L003/
+
+
+## Batch research reconciliation — Angelicus L004/L005, Brown Dot L006, Galaxy L007, Leopard Peckoltia L008 — 27 December 2026
+
+### L004/L005 Angelicus Pleco
+
+- L004 and L005 are the same Rio Tocantins population near Cametá, with L004 described as juvenile form and L005 as adult form in classic L-number references. AA keeps L005 as an alias of L004.
+- L028 (Rio Guamá) and L073 (Rio do Pará) are distinct geographic populations and remain separate catalogue identities; do not alias them to L004 without stronger taxonomic evidence.
+- Correct identity is Hypancistrus sp.; “Peckoltia angelicus” is an incorrect trade name.
+- Size reports: approximately 10 cm standard length / 12 cm total length, with some sources reporting 12–15 cm. Temperature 25–30°C; pH 5.5–7.5; strong current and high oxygenation. Cave-spawner; male brood care; captive breeding reported.
+- Sources: Seriously Fish, ScotCat, AquaInfo, Catfish Codex.
+
+### L006 Brown Dot Peckoltia
+
+- Current specialist species treatment uses Peckoltia oligospila (Günther, 1864). Older combinations include Hemiancistrus oligospilus and Chaetostomus oligospilus.
+- Native to Rio Tocantins and Rio Capim systems in Pará/Tocantins, Brazil.
+- Size: about 10 cm standard length; trade care references commonly report 12–15 cm total length. Water: 24–30°C, pH 5.5–7.5, GH 2–15 dGH. Flowing-stream setup, high oxygenation and rock/wood retreats.
+- Omnivorous with likely aquatic-invertebrate preference. Cave-spawner; male brood care. Territorial toward similar-shaped species and conspecifics.
+- Sources: Seriously Fish, Fishkeeper, FishBase, AquaInfo.
+
+### L007 Galaxy Pleco
+
+- L007 is retained as Leporacanthicus cf. galaxias associated with the Rio Guamá. L029 is retained separately as Leporacanthicus galaxias, associated with the Tocantins in trade references.
+- Evidence conflicts: Seriously Fish treats L007 as an undescribed cf. form with larger spots, shorter snout and higher dorsal fin; ScotCat discusses the possibility that differences may represent age/size variation and has historically grouped the codes. AA does not merge the records while unresolved.
+- L007 sources suggest about 25 cm, 26–30°C and carnivorous feeding. Provide strong flow, high oxygen, large base, secure shelters and meaty invertebrate foods. L007-specific breeding evidence remains unresolved.
+- Sources: Seriously Fish, Fauna Tropica, ScotCat species page and factsheet.
+
+### L008 Leopard Peckoltia
+
+- Identity remains Peckoltia sp. L008, an undescribed species from tributaries of the Rio do Pará near Oeiras do Pará, Brazil. Similarity to L205 does not prove synonymy.
+- Size reports: 13–15 cm. Temperature 25–29°C; pH 6.0–7.5; hardness sources vary from soft/medium to 2–20 dGH. L-Welse lists a tank length around 100 cm.
+- Generally peaceful and can be kept in groups with enough caves; omnivorous, taking prepared, frozen/live foods and some vegetables. Captive breeding details remain unverified.
+- Sources: ScotCat, L-Welse, Akvaforum, AquariumDomain.
+
+### Common limitations across batch
+
+- Species-specific captive lifespan, measured portions, exact juvenile/fry feeding schedules and South African legal status remain unverified unless otherwise noted.
+- Profile content distinguishes measured standard length from total length and does not invent male/female body-size differences.
