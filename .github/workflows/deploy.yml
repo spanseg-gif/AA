@@ -106,7 +106,7 @@ jobs:
           const bundle = fs.readFileSync('/tmp/aa-app.js', 'utf8');
           const pattern = /^- \*\*(.+?)\*\* — \*(.+?)\* · (.+?) · (Freshwater(?:, Brackish)?(?:, Marine)?|Brackish(?:, Marine)?|Marine|Water type to confirm) · \`([^\`]+)\`$/gm;
           const entries = [...register.matchAll(pattern)];
-          if (entries.length !== 765) throw new Error(`Expected 765 fish rows in source register; found ${entries.length}`);
+          if (entries.length !== 767) throw new Error(`Expected 767 fish rows in source register; found ${entries.length}`);
           const missing = entries.filter(row => !bundle.includes(row[1]) || !bundle.includes(row[5]));
           if (missing.length) throw new Error(`Published bundle is missing ${missing.length} fish names or IDs: ${missing.slice(0, 10).map(row => row[1] + ' [' + row[5] + ']').join(', ')}`);
           if (!bundle.includes('Photo coming soon')) throw new Error('Published bundle is missing the fish photo placeholder');
