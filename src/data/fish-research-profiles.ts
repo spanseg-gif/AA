@@ -919,7 +919,7 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
   'pleco-l002': {
     ...createPendingFishResearchProfile('pleco-l002'),
     reviewedOn: '2026-12-27',
-    identification: 'Tiger Peckoltia / Tiger Pleco — L002, Loricariidae. Available L-number listings disagree on genus placement: some use Panaque sp., while another places L002 in Panaqolus.  Retain the code-based identity and do not force a definitive genus until stronger taxonomic evidence resolves the conflict.',
+    identification: 'Tiger Peckoltia / Tiger Pleco — L002, Loricariidae. Available L-number listings disagree on genus placement: some use Panaque sp., while another places L002 in Panaqolus. Retain the code-based identity and do not force a definitive genus until stronger taxonomic evidence resolves the conflict.',
     sources: [
       { label: 'AquariumDomain — Pleco L-number reference, Part 1', url: 'https://www.aquariumdomain.com/blogs/UnderstandingPlecoLNumbersReferenceListPart1.shtml' },
       { label: 'Aquarist Atlas — Plecos', url: 'https://www.aquaristatlas.com/plecos/' },
@@ -939,7 +939,7 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
   'pleco-l004': {
     ...createPendingFishResearchProfile('pleco-l004'),
     reviewedOn: '2026-12-27',
-    identification: 'Angelicus Pleco / Portel Angelicus Pleco — Hypancistrus sp., Loricariidae. L004 and L005 are treated in L-number listings as juvenile and adult forms of the same Angelicus Pleco.  Keep L005 searchable through this profile rather than creating a duplicate fish listing. L028 and L073 are described as related forms, not proven synonyms, so keep them separate.',
+    identification: 'Angelicus Pleco / Portel Angelicus Pleco — Hypancistrus sp., Loricariidae. L004 and L005 are treated in L-number listings as juvenile and adult forms of the same Angelicus Pleco. Keep L005 searchable through this profile rather than creating a duplicate fish listing. L028 and L073 are described as related forms, not proven synonyms, so keep them separate.',
     sources: [
       { label: 'AquariumDomain — Pleco L-number reference, Part 1', url: 'https://www.aquariumdomain.com/blogs/UnderstandingPlecoLNumbersReferenceListPart1.shtml' },
       { label: 'Aquarist Atlas — Plecos', url: 'https://www.aquaristatlas.com/plecos/' },
