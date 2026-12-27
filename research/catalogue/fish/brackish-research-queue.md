@@ -34,14 +34,32 @@ Each profile includes identification, adult size/footprint, habitat, available w
 - Figure-eight puffer sources conflict: Seriously Fish reports frequent brackish occurrence and a possible longevity benefit around 1.005 SG, while AquaInfo argues it should not be treated as a brackish species. The profile preserves the disagreement and does not prescribe 1.005 SG as mandatory.
 - Green spotted puffer occurs in both freshwater and coastal brackish habitats; no universal life-stage transition schedule is claimed.
 
-**Current implementation status:** Source files added/connected in commit `b40c7f2407a8589c47f6ccb5a8c5a0fe3d429ff6`. GitHub Actions workflow #1615 is pending verification. Do not mark batch 02 deployed until build, regression tests, Pages, live inventory/deployed-commit checks and Chromium pass.
+**Deployment status:** Batch 02 is deployed and verified in GitHub Actions run #1627 (`52159462153`), commit `ccf6337988884207438bf96b40fa1d7346aab1b1`. Build, regression tests, Pages publication, live inventory/deployed-commit checks and Chromium all passed.
 
-## Remaining brackish-assigned fish requiring profile review
+## Brackish fish profile review batch 03 — 27 December 2026
+
+Six existing canonical listings were enriched; no new catalogue rows were created:
 - Silver moony — `monodactylus-argenteus`
 - Spotbanded scat — `selenotoca-multifasciata`
 - Royal twig catfish — `sturisoma-panamense`
+- Banded archerfish — `toxotes-jaculatrix`
+- Smallscale archerfish — `toxotes-microlepis`
+- Spotted archerfish — `toxotes-chatareus`
 
-Existing Archerfish profiles are retained and must be reviewed for species-specific salinity/life-stage accuracy; they are not counted as new profiles in batch 02.
+Each profile now has ten distinct Feeding fields, practical adult/juvenile/fry guidance with unknown schedules explicitly qualified, and source references only at the bottom. Unsupported lifespan, captive breeding, salinity-transition, health and South African legal details remain unresolved. All six remain research-incomplete and are not stocking approval.
+
+**Classification refinement:**
+- Silver moony: juvenile freshwater entry is documented; adults are associated with estuarine/coastal and marine habitats, and breeding occurs at sea. Freshwater tolerance is not adult freshwater suitability.
+- Spotbanded scat: adults commonly school in estuaries/river mouths; juveniles commonly enter freshwater. Naturally recorded across fresh, brackish and marine environments; no universal captive salinity target is asserted.
+- Royal twig catfish: reclassified to Freshwater only. The accepted taxonomic account identifies freshwater river habitat and FishBase country records list freshwater salinity. A broad FishBase environment tag includes brackish, but no specific natural brackish population or brackish husbandry need was established.
+- Banded archerfish: primarily brackish mangrove/estuary; freshwater occurrence is rare and does not establish a freshwater adult target.
+- Smallscale archerfish: primarily freshwater river-associated; brackish occurrence is recorded but no routine salinity requirement is established.
+- Spotted archerfish: naturally occurs in both freshwater and brackish habitats; wild breeding is reported in both. Do not transfer Banded Archerfish marine-spawning assumptions to this species.
+
+Source module: `src/data/brackish-fish-research-batch-03.ts`. Profile-map integration commit: `e5170485b46afa773b61b74fe5c045b7af72eddf`. Regression coverage added. Deployment verification for the new batch is pending.
+
+## Remaining brackish-assigned fish requiring profile review
+The previous priority review list (Silver moony, Spotbanded Scat, Royal Twig Catfish and the three Archerfish profiles) is now covered by batch 03. Further candidates must be selected only after checking the existing GitHub inventory, canonical identity and natural habitat evidence; do not pad a batch with salt-tolerant freshwater species.
 
 ## Research requirements for every further candidate
 - Verify canonical scientific identity, common-name aliases and trade-label uncertainty before editing.
@@ -57,5 +75,5 @@ Existing Archerfish profiles are retained and must be reviewed for species-speci
 ### Water-type cross-list refinement — 27 December 2026
 - Bumblebee goby is listed in Freshwater and Brackish because natural populations are recorded in both habitats.
 - Violet goby is listed in Freshwater, Brackish and Marine because natural freshwater, estuarine and marine/offshore records are documented. Aquarium husbandry guidance still favours brackish conditions; cross-listing natural occurrence is not a recommendation to keep it in freshwater.
-- The fish inventory remains 762 unique rows; current assignments are 704 freshwater, 26 brackish, 12 marine and 54 water-type-pending (overlapping assignments).
+- The fish inventory remains 762 unique rows; current assignments are 704 freshwater, 25 brackish, 12 marine and 54 water-type-pending (overlapping assignments).
 - No new rows were added. The regression test now expects the corrected freshwater assignment count.
