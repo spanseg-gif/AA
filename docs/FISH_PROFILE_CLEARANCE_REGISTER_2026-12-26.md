@@ -1090,3 +1090,12 @@ Sources: [ScotCat — L142/LDA033](https://www.scotcat.com/loricariidae/baryanci
   - L179 remains undescribed `Pseudacanthicus` sp., reported above 40 cm; ordinary community suitability is No.
 - L158 was deliberately held out of this batch because sources disagree whether it is a separate form or part of the L136/LDA5/LDA6 complex. No alias or merge was made. L131 also remains unresolved and excluded pending identity reconciliation.
 - Profile source commit: `bcd5ab4ce9192385e1684ada076a8e3d1ff4deb0`. Status: **Implemented not yet verified** pending regression/catalogue tests, type-check/build, GitHub Pages publication, live inventory/deployed-commit checks and Chromium verification.
+
+## Pleco research batch — L197–L210 — 27 December 2026
+
+- **Batch size:** ten existing catalogue entries enriched in `src/data/fish-research-profiles.ts`: Non-spot Pleco (L197), Copper Pleco (L198), Hypancistrus Furunculus Pleco (L199), Short-lined Peckoltia (L202), Titanic Pleco (L203), Peckoltia Pleco (L205), Ucayali Tiger Panaque (L206), Ancistrini Pleco (L208), Peckoltia Pleco (L209) and Ancistrini Pleco (L210).
+- L201 was excluded because it already has a research profile. No new catalogue rows, alias merges, image assignments or inventory-count changes were made.
+- Identity safeguards: L197 remains provisional and is not merged with L269; L198 retains the unresolved adult-size discrepancy; L199 is treated as *Hypancistrus furunculus*; L202 keeps LDA57/LDA79 as aliases of *Peckoltia lineola*; L203 is *Panaque schaeferi* with L90c assignment caveats; L205 remains separate from *P. brevis*; L206 retains LDA26 and *Panaqolus* placement; L208 and L210 retain provisional genus-level identities; L209 remains *Peckoltia* sp.
+- All ten profiles include the ten distinct Feeding fields, keep source references at the bottom, and flag unresolved husbandry, breeding, lifespan and South African legal details.
+- **Profile deployment: Completed & verified.** Workflow [#52152178870](https://github.com/spanseg-gif/AA/actions/runs/52152178870) passed build/package, regression and catalogue population tests, type-check and production build, GitHub Pages publication, live site/bundle/fish inventory/deployed-commit checks and Chromium launch. Profile commit: `6d68fbd6a7b0456680e9f20c1d95a7fc9c20f579`.
+
