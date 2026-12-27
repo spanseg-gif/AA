@@ -7156,8 +7156,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   imageStatus: 'no_match_found',
   imageNotes: 'No exact-identity image with a verified reusable licence has been assigned.',
   status: 'Research candidate — not verified for stocking advice'
-}
-
+},
 {
   id: 'mugilogobius-tigrinus',
   commonName: 'Tiger Dwarf Goby',
