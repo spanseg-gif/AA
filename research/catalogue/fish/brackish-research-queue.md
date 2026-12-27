@@ -196,15 +196,75 @@ Both profiles have ten Feeding fields, bottom-only References and explicit unres
 - Canonical inventory: 770 unique fish rows; 712 freshwater, 33 brackish, 17 marine and 54 pending assignments (overlapping water types). Build/deployment verification pending.
 
 
-## Brackish fish profile batch 08 — in progress (1 of 10)
+## Brackish fish profile batch 08 — completed research intake (10 of 10)
 
-### Leaf Goblinfish — `neovespicula-depressifrons`
-- Canonical identity confirmed as *Neovespicula depressifrons* (Richardson, 1848), family Tetrarogidae. “Butterfly Goby” and “Freshwater Lionfish” are trade aliases only; this is a waspfish, not a true goby or lionfish.
-- Natural range: Indonesia, New Guinea and the Philippines. Catalog of Fishes lists brackish and marine habitat; FishBase also records freshwater occurrence. Specialist aquarium reports indicate freshwater records largely involve juveniles and that long-term care should be brackish or marine.
-- Maximum published size: about 10 cm TL. FishBase temperature listing: 22–28°C. One aquarium report describes 1–2 ppt for its specimens, while another specialist source states brackish water or seawater without a precise universal target. Preserve the disagreement; do not present 1–2 ppt as a universal requirement.
-- Demersal ambush predator; small fish may be eaten. Venom glands occur at the bases of some spines; handling/netting carries a painful-sting risk. No routine community stocking recommendation.
-- Captive lifespan, minimum footprint, exact salinity/pH/hardness targets, breeding protocol and South African legal/import status remain unresolved. No exact-identity reusable image has been cleared.
-- Profile applied in `src/data/brackish-fish-research-batch-08.ts` and connected to the live fish profile map. Ten distinct Feeding fields and bottom-only References are included. Record remains research-incomplete.
-- References used: Catalog of Fishes https://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatget.asp?spid=42557 ; FishBase https://www.fishbase.se/summary/Neovespicula-depressifrons ; Practical Fishkeeping https://www.practicalfishkeeping.co.uk/features/leaf-goblinfish-neovespicula-depressifrons/ ; Aquarium Glaser https://www.aquariumglaser.de/en/fisharchive/neovespicula-depressifrons-4/ .
+Ten distinct canonical fish records are now allocated to Brackish Batch 08. The nine additional records were checked against the GitHub-only canonical register before allocation; no duplicate IDs were found. Each profile is connected to src/data/fish-research-profiles.ts and includes the twelve-section research structure, ten separately labelled Feeding fields, bottom-only References, explicit unresolved items and a research-incomplete status.
 
-**Inventory:** 771 unique fish rows; 712 freshwater, 34 brackish, 18 marine and 54 water-type-pending assignments (water-type assignments overlap). Brackish Batch 08 is 1/10; do not mark complete until further distinct candidates pass identity, habitat/life-stage, aquarium-practicality and legal checks.
+### Batch 08 fish
+
+1. **Leaf Goblinfish** — *Neovespicula depressifrons* · neovespicula-depressifrons
+   - Coastal brackish/marine waspfish; juveniles have freshwater records, which do not establish long-term freshwater suitability.
+   - About 10 cm TL; ambush predator with venomous-spined handling risk. One aquarium report describes 1–2 ppt, while another specialist account recommends brackish or marine water. No universal salinity target is claimed.
+   - **Community verdict: No** for routine community stocking.
+
+2. **Tiger Dwarf Goby** — *Mugilogobius tigrinus* · mugilogobius-tigrinus
+   - Tiny mangrove-creek goby, about 2.25 cm SL; natural brackish habitat.
+   - Captive hatchery breeding and seed production have been achieved. Substrate spawner with parental care; 500–750 eggs per spawning reported. Local captive reports describe hard alkaline freshwater and low-brackish maintenance, but this is not proof of a natural freshwater population or a universal salinity target.
+   - **Community verdict: Conditional** for mature, species-focused nano systems; long-term husbandry still needs confirmation.
+
+3. **Chiseltooth Goby** — *Mangarinus waterousi* · mangarinus-waterousi
+   - About 4.8 cm SL; mangrove type locality and amphidromous life history, with freshwater, brackish and marine records.
+   - Captive hatchery breeding achieved; substrate spawner with parental care and 800–1,000 eggs per spawning reported. Home-aquarium water, feeding and social needs remain poorly documented.
+   - **Community verdict: Conditional** pending reliable home-aquarium husbandry evidence.
+
+4. **Mud Sleeper** — *Butis koilomatodon* · butis-koilomatodon
+   - About 10.7 cm TL; tidal-estuary species with freshwater, brackish and marine records.
+   - Predatory and quarrelsome toward conspecifics; small fish and shrimp may be eaten. A specialist source suggests 5–10 g/L salt for long-term care, but this is not a universal requirement.
+   - **Community verdict: Conditional** only for specialist housing with robust tankmates; solitary keeping is the cautious default.
+
+5. **Java Fat-nose Goby** — *Pseudogobius javanicus* · pseudogobius-javanicus
+   - Small mangrove and tidal-estuary goby, about 3.4 cm SL in a museum account; another field account reports up to about 6 cm.
+   - Wild diet includes small fishes and invertebrates. Captive salinity, group size, feeding and breeding remain unresolved.
+   - **Community verdict: Not assessed** due to inadequate captive evidence.
+
+6. **Bald Glassy** — *Ambassis gymnocephalus* · ambassis-gymnocephalus
+   - About 16 cm TL; shallow estuaries and tidal creeks, with African range extending south to Algoa Bay.
+   - Freshwater, brackish and marine records. Freshwater tolerance is reported only within a narrow 23–26°C temperature band. No verified aquarium footprint or complete captive parameter profile.
+   - **Community verdict: No** for routine small community aquariums; predatory diet includes crustaceans, small fish, eggs and larvae.
+
+7. **Scalloped Perchlet** — *Ambassis nalua* · ambassis-nalua
+   - About 12.5 cm TL; usually in brackish bays and estuaries, entering freshwater and mangrove-lined tidal creeks.
+   - Captive water targets, group behaviour, diet and breeding remain unverified.
+   - **Community verdict: Not assessed** due to limited captive evidence.
+
+8. **Estuarine Glass Perchlet** — *Ambassis macracanthus* · ambassis-macracanthus
+   - About 10.5 cm SL; brackish estuaries and lower freshwater streams, usually within about 10 km of the sea.
+   - Species-specific aquarium parameters, social needs, diet and breeding remain unresolved.
+   - **Community verdict: Not assessed** due to limited captive evidence.
+
+9. **Spotted Green Goby** — *Acentrogobius viridipunctatus* · acentrogobius-viridipunctatus
+   - About 16.5 cm TL; primarily brackish tidal waters, estuaries, lagoons and sandy-mud bays, with freshwater records.
+   - Captive diet, footprint, water targets and social behaviour remain poorly documented.
+   - **Community verdict: No** for routine community stocking pending captive-care evidence.
+
+10. **Slender Glassy** — *Ambassis natalensis* · ambassis-natalensis
+    - About 10 cm SL; South African east-coast records from KwaZulu-Natal south to Algoa Bay, with freshwater, brackish and marine records.
+    - Local occurrence does not authorise collection. Captive husbandry and South African collection/possession rules remain unverified.
+    - **Community verdict: Not assessed** due to limited captive evidence.
+
+### Batch 08 classification and quality controls
+
+- Water-type assignments reflect documented natural occurrence, not a recommendation to keep every population at every salinity. Broad euryhaline records are not converted into universal captive SG targets.
+- Tiger Dwarf Goby remains Brackish only in the catalogue despite reports of hard-freshwater captive tolerance.
+- Java Fat-nose Goby remains Brackish only because the reviewed evidence centres on mangroves and tidal estuaries; no broad cross-list is inferred.
+- Mud Sleeper, Chiseltooth Goby and the glassfishes are cross-listed only where natural freshwater/brackish/marine records or amphidromous life history support it.
+- No mudskippers were included. Their exposed-land, humid-air and amphibious enclosure requirements are outside the aquarium-only fish scope.
+- No exact-identity image with a verified AA reuse licence was cleared for any of the ten records. Do not use lookalike fish photographs.
+- South African import, possession, collection, transport and invasive-species status remains unverified for these records. South African native range does not grant collection permission.
+- All ten records remain research-incomplete and are not completed care profiles or stocking approvals.
+
+**Inventory change:** 771 → 780 unique canonical fish rows. Water-type assignments: 719 freshwater, 43 brackish, 25 marine and 54 pending (assignments overlap). Reserved fish photo slots: 780. Cleared fish image assignments remain 27.
+
+**GitHub files:** src/data/brackish-fish-research-batch-08.ts, src/data/fish-research-profiles.ts, src/data/catalogue-research.ts, src/data/aquarium-catalog.ts, docs/FISH_PROFILE_CLEARANCE_REGISTER_2026-12-26.md and verification/fish-catalogue-population.test.cjs.
+
+**Deployment:** Build, deployment and live verification pending. Do not mark Completed & verified until the full GitHub Actions deployment and live application checks pass.
