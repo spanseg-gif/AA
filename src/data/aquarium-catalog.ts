@@ -293,6 +293,9 @@ const registeredFishAliasOverrides: Record<string, string[]> = {
   'pleco-l142': ['Big White-spot Pleco', 'L142', 'LDA033', 'LDA33'],
   'pleco-l213': ['Ancistrus Pleco (L213)', 'Tapajós Ancistrus (L370)', 'L370'],
   'pleco-l289': ['Curuá-Una Bristlenose', 'L485'],
+  'pleco-l306': ['Takutu Tiger Panaqolus', 'L306', 'LDA64', 'LDA064'],
+  'pleco-l312': ['Colombian Lasiancistrus', 'L312', 'LDA71'],
+  'pleco-l314': ['Curuá-Una Vampire Pleco', 'L314', 'LDA56'],
   'pleco-l224': ['Cuiabá Hypostomus', 'L224'],
 
   'pleco-l037': ['Hypostomus Honeycomb Pleco (L161)', 'L161', 'L037', 'L37'],
