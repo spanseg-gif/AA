@@ -634,7 +634,7 @@ function App() {
                             }).map(record => !selectedOrganism ? (
                                 <button type="button" className="organism-card-open organism-list-row" key={record.id} onClick={() => setSelectedOrganism({ kind: 'catalogue', id: record.id })}>
                                   {currentCategory.id === 'fish' && <FishPhotoSlot record={record} compact />}
-                                  <span className="organism-list-copy"><strong>{record.commonName}</strong>{record.scientificName && <em>{record.scientificName}</em>}{record.mainCategory === 'Fish' && record.waterTypeAssignmentPending && <small className="water-type-pending">Water type to confirm</small>}</span><ChevronRight size={18}/>
+                                  <span className="organism-list-copy"><strong>{record.commonName}</strong>{record.mainCategory === 'Fish' && record.waterTypeAssignmentPending && <small className="water-type-pending">Water type to confirm</small>}</span><ChevronRight size={18}/>
                                 </button>
                               ) : (currentCategory.id === 'fish' ? <div className="fish-detail-blank"><FishPhotoSlot record={record} /></div> : <div className="fish-detail-blank" style={{ minHeight: '65vh', background: '#fff', width: '100%' }} aria-label="Blank organism profile" />)
                             )}
@@ -984,7 +984,7 @@ function App() {
                             ) : (
                               <button type="button" className="organism-card-open organism-list-row" key={record.id} onClick={() => setSelectedOrganism({ kind: 'catalogue', id: record.id })}>
                                 <FishPhotoSlot record={record} compact />
-                                <span className="organism-list-copy"><strong>{record.commonName}</strong>{record.scientificName && <em>{record.scientificName}</em>}{record.waterTypeAssignmentPending && <small className="water-type-pending">Water type to confirm</small>}</span>
+                                <span className="organism-list-copy"><strong>{record.commonName}</strong>{record.waterTypeAssignmentPending && <small className="water-type-pending">Water type to confirm</small>}</span>
                                 <ChevronRight size={18}/>
                               </button>
                             ))}
