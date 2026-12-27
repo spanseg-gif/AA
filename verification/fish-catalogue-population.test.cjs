@@ -26,11 +26,11 @@ const entries = [...register.matchAll(entryPattern)].map(match => ({
   id: match[5],
 }));
 
-test('fish register contains 780 unique canonical listings', () => {
-  assert.equal(entries.length, 780);
-  assert.equal(new Set(entries.map(entry => entry.id)).size, 780);
+test('fish register contains 782 unique canonical listings', () => {
+  assert.equal(entries.length, 782);
+  assert.equal(new Set(entries.map(entry => entry.id)).size, 782);
   assert.equal(new Set(entries.map(entry => entry.name)).size, 780);
-  assert.ok(catalogue.includes('fishRegisterEntries.length !== 780') && catalogue.includes('expected 780 unique canonical fish listings'), 'Runtime inventory validation must use the same canonical count as the register');
+  assert.ok(catalogue.includes('fishRegisterEntries.length !== 782') && catalogue.includes('expected 782 unique canonical fish listings'), 'Runtime inventory validation must use the same canonical count as the register');
 });
 
 
@@ -69,7 +69,9 @@ test('confirmed duplicate allocations remain searchable aliases on canonical rec
     "'pleco-l037': ['Hypostomus Honeycomb Pleco (L161)', 'L161', 'L037', 'L37']",
     "'pleco-l187b': ['Formosa Rubbernose Pleco (L444)', 'L444', 'L187B']",
     "'pleco-l455': ['Sacramento Rubbernose Pleco (L456)', 'Sacramento Rubbernose Pleco (L457)', 'L456', 'L457', 'L455', 'Chaetostoma sp. Tiger', 'Chaetostoma sp. Pisqui', 'Chaetostoma sp. Tingo Red']",
-    "'pleco-l004': ['Angelicus Pleco', 'Portel Angelicus Pleco', 'L004', 'L005', 'L028', 'L073']",
+    "'pleco-l004': ['Angelicus Pleco', 'Tocantins Angelicus Pleco', 'L004', 'L005']",
+    "'pleco-l028': ['Guamá Angelicus Pleco', 'L028']",
+    "'pleco-l073': ['Portel Angelicus Pleco', 'L073']",
     "'pleco-l018': ['Gold Nugget Pleco', 'L018', 'L085', 'L177', 'LDA060']",
     "'pleco-l031': ['Peppermint Pleco', 'L031', 'L176', 'L300', 'LDA04', 'LDA48']",
     "'pleco-l075': ['Para Pleco', 'L075', 'L124', 'L301', 'LDA02']",
@@ -445,7 +447,7 @@ test('Kieser Pleco L003 has a researched 12-section profile and ten distinct fee
 
 
 test('Pleco L004/L005, L006, L007 and L008 research profiles contain all twelve sections and ten feeding fields', () => {
-  for (const id of ['pleco-l004', 'pleco-l006', 'pleco-l007', 'pleco-l008']) {
+  for (const id of ['pleco-l004', 'pleco-l006', 'pleco-l007', 'pleco-l008', 'pleco-l028', 'pleco-l073']) {
     assert.ok(data.includes("'" + id + "': {"), 'Missing research profile ' + id);
     for (const section of ['1. Fish identification', '2. Physical characteristics', '3. Aquarium size and environment', '4. Water parameters', '5. Substrate and aquarium layout', '6. Feeding and nutrition', '7. Behaviour and temperament', '8. Tankmates and compatibility', '9. Breeding and reproduction', '10. Health and common problems', '11. Special considerations', '12. Overall care assessment']) {
       assert.ok(data.includes("section: '" + section + "'"), 'Missing section ' + section + ' for ' + id);
@@ -493,8 +495,11 @@ test('Pleco duplicate identity audit: confirmed aliases resolve to one canonical
   assert.ok(catalogue.includes("'pleco-l233': ['Large-spotted Hypostomus', 'L233', 'LDA09']"));
   assert.ok(catalogue.includes("'pleco-l206': ['Ucayali Tiger Panaque', 'L206', 'LDA26']"));
   assert.ok(entries.some(entry => entry.id === 'pleco-l071' && entry.name === 'Peppermint Bristlenose (L071 / L181 / L249)'));
-  assert.ok(entries.some(entry => entry.id === 'pleco-l004' && entry.name === 'Angelicus Pleco (L004 / L005 / L028 / L073)'));
-  assert.ok(catalogue.includes("'pleco-l004': ['Angelicus Pleco', 'Portel Angelicus Pleco', 'L004', 'L005', 'L028', 'L073']"));
+  assert.ok(entries.some(entry => entry.id === 'pleco-l004' && entry.name === 'Angelicus Pleco (L004 / L005)'));
+  assert.ok(catalogue.includes("'pleco-l004': ['Angelicus Pleco', 'Tocantins Angelicus Pleco', 'L004', 'L005']"));
+  assert.ok(entries.some(entry => entry.id === 'pleco-l028' && entry.name === 'Guamá Angelicus Pleco (L028)'));
+  assert.ok(entries.some(entry => entry.id === 'pleco-l073' && entry.name === 'Portel Angelicus Pleco (L073)'));
+  assert.ok(!catalogue.includes("'pleco-l004': ['Angelicus Pleco', 'Tocantins Angelicus Pleco', 'L004', 'L005', 'L028', 'L073']"));
   assert.ok(!entries.some(entry => ['pleco-l181', 'pleco-l249'].includes(entry.id)));
   assert.ok(catalogue.includes("'pleco-l071': ['Peppermint Bristlenose', 'Dotted Bristlenose', 'White-spotted Bristlenose', 'L071', 'L181', 'L249']"));
   assert.ok(entries.some(entry => entry.id === 'pleco-l012' && entry.name === 'Gainsboro Pleco (L012 / L013)'));

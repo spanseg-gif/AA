@@ -4,7 +4,7 @@ Date: 2026-12-26
 
 ## Allocation target
 
-**780 unique fish listings** are recorded below. This complete inventory is the authoritative name-and-placement list for the next research phase; it deliberately contains no care profiles or stocking advice. The application now reads this inventory directly, validates all 780 IDs as unique during the build, and creates one live catalogue entry per register row.
+**782 unique fish listings** are recorded below. This complete inventory is the authoritative name-and-placement list for the next research phase; it deliberately contains no care profiles or stocking advice. The application now reads this inventory directly, validates all 780 IDs as unique during the build, and creates one live catalogue entry per register row.
 
 ## Application allocation rules
 
@@ -14,6 +14,8 @@ Date: 2026-12-26
 - Every fish listing and its blank entry view have a reserved photograph area. Existing cleared, fully attributed photographs may display; otherwise the visible wording is **Photo coming soon**.
 - Fish detail pages now display structured research where a profile has been added. Unverified fields and open research tasks are shown explicitly; draft profiles do not automatically authorise compatibility or stocking advice.
 - The active application fish collection is built from GitHub-native sources only. No Base44 import is included in the active catalogue.
+
+**Current post-audit register count: 782 rows, 782 unique IDs and 782 unique common-name titles.** The older aggregate water-type and allocation snapshots further below are historical and remain subject to the separate full reconciliation.
 
 ## Reconciliation
 
@@ -98,7 +100,7 @@ The first batch is **not complete clearance**: South African legal checks, healt
 
 ## Confirmed duplicate-allocation consolidation — updated 2026-12-27
 
-Fifteen duplicate allocation groups are now confirmed to represent the same fish allocation and consolidated into one canonical listing each. The surviving stable IDs are retained; both L-numbers and former listing names remain searchable as aliases.
+Sixteen duplicate allocation groups are now confirmed to represent the same fish allocation and consolidated into one canonical listing each. The surviving stable IDs are retained; both L-numbers and former listing names remain searchable as aliases.
 
 | Canonical listing | Combined allocations | Retained ID | Evidence |
 |---|---|---|---|
@@ -111,7 +113,6 @@ Fifteen duplicate allocation groups are now confirmed to represent the same fish
 | Sacramento Rubbernose Pleco | L455 / L456 / L457 | `pleco-l455` | Welsfans lists all three as synonyms of Chaetostoma sacramento; Aquarium Glaser's 2026 review treats them as one species with variable markings. |
 | Lujan's Peckoltia | L127 / L207 | `pleco-l127` | ScotCat's 2016 species account identifies both L-numbers as the same described species, Peckoltia lujani. |
 | Orinoco Vampire Pleco | L240 / L241 | `pleco-l240` | Fauna Tropica treats both codes as one variable Orinoco Leporacanthicus form; reported pattern differences and source disagreement are retained as uncertainty. |
-| Angelicus Pleco | L004 / L005 / L028 / L073 | `pleco-l004` | Specialist sources group the four codes as one *Hypancistrus* form; population/locality differences remain recorded. |
 | Gainsboro Pleco | L012 / L013 | `pleco-l012` | L012 and L013 are adult/juvenile forms of *Ancistomus feldbergae*. |
 | Peppermint Bristlenose | L071 / L181 / L249 | `pleco-l071` | ScotCat identifies all three as the same *Ancistrus* species; collection localities differ. |
 | White Tiger Peckoltia | L140 / LDA61 / LDA62 | `pleco-l140` | ScotCat groups the L and LDA codes as one *Peckoltia* allocation; retain locality provenance. |
@@ -121,12 +122,13 @@ Fifteen duplicate allocation groups are now confirmed to represent the same fish
 | Green Flyer Pleco | L385 / L492 | `pleco-l385` | L492 is treated as *Pseudolithoxus cf. kinja*; retain its Branquinho locality and provisional identification. |
 
 - Earlier audit checkpoint: **742** rows; **9** redundant rows removed; **733** canonical rows at that checkpoint. Later additions and identity corrections changed the inventory.
-- Current canonical inventory: **765 unique fish listings**, with **17 confirmed duplicate-allocation groups** consolidated. The former L224/L233 combined allocation is withdrawn: L233 is *Hypostomus fuscomaculatus*, while L224 remains a separate provisional Hypostomus form.
+- Current canonical inventory: **765 unique fish listings**, with **16 confirmed duplicate-allocation groups** consolidated. The former L224/L233 combined allocation is withdrawn: L233 is *Hypostomus fuscomaculatus*, while L224 remains a separate provisional Hypostomus form.
 - More than 160 L-number labels remain searchable across canonical records. Shared genus labels and locality codes remain separate unless direct identity evidence supports a merge.
 - **L113 / L234 remain separate:** sources conflict. Current Seriously Fish treatment regards L234 as an unidentified São Francisco species rather than *Megalancistrus parananus*; an older Aquarium Glaser article had grouped the numbers. The disagreement is not resolved by merging them.
 - **L197 / L269 remain separate:** a specialist account says they may be varieties of one species, but also records substantial differences and does not establish identity.
 - **L413 / L416 are one species listing:** both identifiers are assigned to *Chaetostoma orientale*. Keep one Oriental Rubbernose Pleco profile and retain known river/locality provenance within that profile.
 - **L309 remains separate from L213 / L370:** despite sharing the Tapajós region and genus, a specialist account describes L309 as a distinct, unusual Ancistrus form.
+- **Angelicus locality forms — L004/L005, L028 and L073:** L004/L005 remain one Tocantins listing. L028 (Rio Guamá near Ourém) and L073 (Rio do Pará near Portel) are separate locality records, not aliases of L004/L005. Current specialist evidence treats them as populations of one undescribed *Hypancistrus* species; AA preserves separate searchable catalogue entries because locality identity matters. Do not imply three formally described species.
 - **L052 / L168 remain separate** pending resolution of conflicting published interpretations. Other distinct locality forms and unresolved identities are not merged.
 - Every canonical listing retains one photo slot. No new photographs or care details were fabricated.
 
@@ -379,7 +381,7 @@ Sources: [ScotCat — L142/LDA033](https://www.scotcat.com/loricariidae/baryanci
 - **Ancistrus Pleco (L325)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l325`
 - **Ancistrus Pleco (L327)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l327`
 - **Ancistrus Pleco (L357)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l357`
-- **Angelicus Pleco (L004 / L005 / L028 / L073)** — *Hypancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l004`
+- **Angelicus Pleco (L004 / L005)** — *Hypancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l004`
 - **Demini Angelicus Pleco (L136 group)** — *Hypancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l136`
 - **Apure Tiger Pleco** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l278`
 - **Aranio Lasiancistrus** — *Lasiancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda49`
@@ -505,6 +507,7 @@ Sources: [ScotCat — L142/LDA033](https://www.scotcat.com/loricariidae/baryanci
 - **Green Phantom Pleco** — *Hemiancistrus subviridis* · Plecos & suckermouth catfish · Freshwater · `pleco-l200-b`
 - **Green-spotted Plane Pleco** — *Pseudolithoxus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l328`
 - **Grey-spotted Hook Pleco** — *Hopliancistrus xikrin* · Plecos & suckermouth catfish · Freshwater · `pleco-l171`
+- **Guamá Angelicus Pleco (L028)** — *Hypancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l028`
 - **Guamá Lasiancistrus** — *Lasiancistrus saetiger* · Plecos & suckermouth catfish · Freshwater · `pleco-l322`
 - **Gurupi Ancistrus** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l378`
 - **Gurupi Cactus Pleco** — *Pseudacanthicus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l380`
@@ -721,6 +724,7 @@ Sources: [ScotCat — L142/LDA033](https://www.scotcat.com/loricariidae/baryanci
 - **Pirareta Bristlenose** — *Ancistrus pirareta* · Plecos & suckermouth catfish · Freshwater · `pleco-lda53`
 - **Plecostomoides Hypostomus** — *Hypostomus plecostomoides* · Plecos & suckermouth catfish · Freshwater · `pleco-lda38`
 - **Polka-dot Cactus Pleco** — *Pseudacanthicus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l097`
+- **Portel Angelicus Pleco (L073)** — *Hypancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l073`
 - **Portel Baryancistrus** — *Baryancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda82`
 - **Portel Bristlenose (L423)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l423`
 - **Starry Night Dwarf Bristlenose (L531)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l531`

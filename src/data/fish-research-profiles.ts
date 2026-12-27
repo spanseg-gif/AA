@@ -1455,6 +1455,81 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
       { label: 'Catfish Codex — Hypancistrus sp. L4/L5/L28/L73', url: 'https://catfishcodex.com/page-one/hypancistrus/hypancistrus-sp-l4-l5-l28-l73/' }
     ]
   },
+  'pleco-l028': {
+    ...createPlecoResearchDraft({
+      id: 'pleco-l028',
+      identification: 'Guamá Angelicus Pleco (L028) — undescribed Hypancistrus sp., Loricariidae. This is the Rio Guamá locality form recorded near Ourém, Pará, Brazil. Current specialist treatment groups L004, L005, L028 and L073 within one undescribed species, but identifies them as geographically distinct populations. AA keeps L028 as its own searchable locality record; do not use L004/L005 or L073 as aliases. “Peckoltia angelicus” is an incorrect trade name.',
+      adultSizeAndFootprint: 'Reported maximum is about 12 cm total length; the combined specialist species account gives 100 mm standard length, which is not the same measurement. Aquarium recommendations vary: one L-number database lists a 100 cm tank, while the current specialist species account recommends a 120 × 30 cm base. Use the larger footprint as a conservative starting reference and provide multiple caves and broken sightlines. No reliable male/female adult body-size difference is established.',
+      originAndHabitat: 'Rio Guamá near Ourém in Pará, northern Brazil. This locality distinguishes L028 from the Tocantins L004/L005 population and the Rio do Pará L073 population. It is an undescribed Hypancistrus within the same Angelicus species complex; do not infer that the locality forms are separate formally described species.',
+      waterAndStability: 'Specialist guidance for the shared undescribed species gives 26–30°C, pH 5.5–7.5 and GH 1–20 dGH. Other L-number records give a narrower temperature range. A single L028 breeder reported a maintained aquarium at 27°C, pH 7.4, GH 4–5 dGH, KH 2 dKH and conductivity 140 µS/cm; this is one successful tank observation, not a universal target. KH and TDS limits remain unverified. Keep ammonia and nitrite at 0 and nitrate low with consistent maintenance.',
+      flowOxygenSubstrate: 'Use strong biological filtration, good dissolved oxygen and steady water movement. Recreate a flowing-stream environment with sand, fine gravel, water-worn stones and shaded caves. Keep sheltered resting areas and broken sightlines; avoid stagnant, waste-collecting corners. The current specialist guidance recommends clean water and regular substantial water changes.',
+      socialBehaviour: 'A territorial Hypancistrus. A published L028 keeper described separate male territories at opposite ends of a 250 L aquarium, with cave and driftwood shelter; the author considered this one of the more territorial Hypancistrus forms. Do not assume a group is automatically peaceful. Provide multiple caves and feeding points, and monitor male conflict. Avoid other Hypancistrus species because hybridisation has been reported.',
+      dietAndHealth: 'Omnivorous, with a strong preference for animal-based foods in the observed L028 account. Offer quality sinking foods and suitable frozen/live aquatic invertebrates such as bloodworms, Daphnia, mosquito larvae and freshwater shrimp. Spirulina or vegetable foods may be offered as part of variety, but the L028 keeper reported low interest in vegetables. Ensure food reaches sheltered bottom areas. Poor water quality and low oxygen are important risks for stream-dwelling Hypancistrus.',
+      lifespanGrowthSourcing: 'No dependable L028-specific captive lifespan or growth curve was established. Verify the Rio Guamá locality and retain the L028 code because similar Angelicus populations are traded under other numbers. Spot size and pattern vary with age and locality. Wild-caught versus captive-bred proportions are not established. Current South African legal status remains unverified.',
+      breeding: 'Cave-spawner with male brood care. A published L028 breeding account describes a male fanning a cave clutch and reports approximately 30 eggs, around 5–6 mm, in one observed spawn; those eggs were no longer present after about two weeks. This is a single account, not a dependable normal clutch size or incubation period. Captive spawning is possible, but reliable fry development and first-food schedules remain unresolved.',
+      communitySuitability: { verdict: 'Conditional', reason: 'Potentially suitable with peaceful fish that tolerate warm, clean, oxygen-rich water, provided the aquarium has adequate bottom area, multiple shelters and feeding access. Territoriality toward conspecifics and similarly shaped bottom-dwellers must be monitored. Do not keep with other Hypancistrus because of hybridisation risk.' },
+      southAfricaLegal: 'Current South African import, possession, transport and invasive-species status for Hypancistrus sp. L028 has not been verified. Do not infer legality from trade availability; check current national and provincial requirements before acquisition or movement. Never release aquarium fish.',
+      unresolved: ['Confirm whether all L028 trade specimens represent the Rio Guamá population near Ourém.', 'Resolve standard-length versus total-length reporting and confirm adult maximum.', 'Verify KH, TDS, preferred flow range and long-term nitrate tolerance.', 'Establish a repeatable L028-specific breeding, incubation and fry-rearing protocol; the reported clutch is one observation only.', 'Confirm captive lifespan, growth and wild-caught/captive-bred proportions.', 'Verify current South African import and possession requirements.'],
+      sources: [
+        { label: 'Seriously Fish — Hypancistrus sp. L004 species account and locality populations (revised 2026)', url: 'https://www.seriouslyfish.com/species/hypancistrus-sp-l004' },
+        { label: 'ScotCat — Hypancistrus sp. L028 from the Rio Guamá, including a captive breeding account', url: 'https://www.scotcat.com/articles/article50.htm' },
+        { label: 'ScotCat — Hypancistrus sp. L004/L005 and related forms', url: 'https://www.scotcat.com/loricariidae/hypancistrus_sp_l004.htm' },
+        { label: 'Welsfans — Hypancistrus L-number locality database', url: 'https://www.suedamerikafans.de/en/wels-datenbank/welsgattung/?gattung_name=hypancistrus' },
+        { label: 'L-Welse — Hypancistrus sp. L028 locality record', url: 'https://www.l-welse.com/reviewpost/showproduct.php/product/39/cat/30' },
+        { label: 'Catfish Codex — Hypancistrus sp. L4/L5/L28/L73 locality forms', url: 'https://catfishcodex.com/page-one/hypancistrus/hypancistrus-sp-l4-l5-l28-l73/' }
+      ],
+      feedingNotes: [
+        'Adult feeding frequency: Offer one measured daily feeding as a practical starting schedule; adjust to body condition, actual intake and water quality. No controlled L028-specific schedule was found.',
+        'Juvenile feeding frequency: Provide small daily meals while growing and confirm each fish reaches the food; no validated L028-specific juvenile schedule is available.',
+        'Fry feeding frequency: A repeatable L028 fry schedule and first-food protocol were not established in the reviewed account; do not invent one.',
+        'Suitable food types: Use quality sinking foods with suitable frozen/live aquatic invertebrates such as bloodworms, Daphnia, mosquito larvae and freshwater shrimp. Vegetable/spirulina foods can be offered but may be less readily accepted.',
+        'Feeding behaviour and method: Feed on the bottom near caves and sheltered areas, then observe actual intake. This shy fish may feed most reliably when disturbance is low.',
+        'Portion sizes: No measured L028-specific ration is available. Start modestly, monitor body condition and remove uneaten foods.',
+        'Feeding access in community aquariums: Use more than one feeding point and make sure subordinate fish can reach food without entering a dominant male’s cave territory.',
+        'Leftover food and removal: Remove uneaten frozen and prepared foods promptly; siphon waste from caves, gravel and hardscape.',
+        'Signs of underfeeding: Progressive thinning, hollow abdomen, poor growth, reduced activity or repeated failure to reach food.',
+        'Signs of overfeeding: Persistent leftovers, bloating, excess waste, fouled substrate or deteriorating water quality.'
+      ]
+    }),
+    reviewedOn: '2026-12-28'
+  },
+  'pleco-l073': {
+    ...createPlecoResearchDraft({
+      id: 'pleco-l073',
+      identification: 'Portel Angelicus Pleco (L073) — undescribed Hypancistrus sp., Loricariidae. This locality form is associated with the Rio do Pará near Portel, Pará, Brazil. Current specialist treatment groups L004, L005, L028 and L073 within one undescribed species but explicitly identifies them as geographically distinct populations. AA keeps L073 as its own searchable locality record; do not use L004/L005 or L028 as aliases. “Peckoltia angelicus” is an incorrect trade name.',
+      adultSizeAndFootprint: 'The shared specialist species account reports approximately 100 mm standard length; L-number databases commonly list around 12 cm total length. These are different measurement bases and should not be treated as conflicting identical measurements. A 120 × 30 cm base is the current specialist minimum reference; another database lists a 100 cm aquarium baseline. Prefer the larger usable footprint, several caves and broken sightlines. No reliable sex-specific adult body-size difference is established.',
+      originAndHabitat: 'Rio do Pará near Portel municipality in Pará, northern Brazil. This locality distinguishes L073 from the Tocantins L004/L005 population and the Rio Guamá L028 population. It remains an undescribed Hypancistrus within the same Angelicus species complex; separate locality records do not imply separate formally described species.',
+      waterAndStability: 'Current specialist guidance for the shared undescribed species gives 26–30°C, pH 5.5–7.5 and GH 1–20 dGH. Welsfans lists 26–30°C for the L073 locality entry. KH and TDS limits are not established. Maintain stable, clean, well-oxygenated water; ammonia and nitrite should remain at 0 and nitrate low through regular maintenance.',
+      flowOxygenSubstrate: 'Provide strong biological filtration, good oxygenation and steady water movement. Use sand, fine gravel, water-worn stones and shaded caves to recreate a flowing-stream environment. Include sheltered resting areas and broken sightlines; avoid stagnant, waste-collecting corners. Regular substantial water changes are recommended for the shared species account.',
+      socialBehaviour: 'A peaceful but territorial Hypancistrus, particularly toward conspecifics and similarly shaped bottom-dwellers. Provide several caves and feeding locations; monitor mature males around shelters. Avoid keeping with other Hypancistrus species because hybridisation has been reported. L073-specific group-size evidence is limited.',
+      dietAndHealth: 'The shared specialist species account describes likely omnivory with preference for aquatic invertebrates. Offer quality sinking foods and suitable frozen/live foods such as Daphnia, mosquito larvae, chironomid larvae and prawn/shrimp. Juveniles may also accept some fruit or parboiled vegetable matter. Ensure food reaches the bottom and maintain high water quality and oxygenation.',
+      lifespanGrowthSourcing: 'No dependable L073-specific captive lifespan, growth curve or captive-bred proportion was established. Preserve the L073 code and Portel locality; visually similar L004/L005 and L028 forms should not be assumed to share the same collection population. Spot pattern can vary with age and locality. Current South African legal status remains unverified.',
+      breeding: 'Cave-spawner with male brood care; captive breeding is reported for the undescribed Angelicus species complex. No reliable L073-specific egg count, incubation duration or fry first-food schedule was established. Do not transfer the single L028 clutch observation to L073 as if it were a verified L073 result.',
+      communitySuitability: { verdict: 'Conditional', reason: 'Potentially suitable with peaceful fish that tolerate warm, clean, oxygen-rich water, provided there is enough bottom area, multiple caves and reliable feeding access. Monitor territorial behaviour and avoid other Hypancistrus species because of hybridisation risk.' },
+      southAfricaLegal: 'Current South African import, possession, transport and invasive-species status for Hypancistrus sp. L073 has not been verified. Do not infer legality from trade availability; check current national and provincial requirements before acquisition or movement. Never release aquarium fish.',
+      unresolved: ['Confirm whether all L073 trade specimens represent the Rio do Pará population near Portel.', 'Confirm total-length maximum and distinguish it from standard-length measurements.', 'Verify KH, TDS and any L073-specific flow or water chemistry differences.', 'Establish L073-specific breeding observations, clutch size, incubation and fry first foods.', 'Confirm captive lifespan, growth and wild-caught/captive-bred proportions.', 'Verify current South African import and possession requirements.'],
+      sources: [
+        { label: 'Seriously Fish — Hypancistrus sp. L004 species account and locality populations (revised 2026)', url: 'https://www.seriouslyfish.com/species/hypancistrus-sp-l004' },
+        { label: 'Welsfans — Hypancistrus L-number locality database', url: 'https://www.suedamerikafans.de/en/wels-datenbank/welsgattung/?gattung_name=hypancistrus' },
+        { label: 'ScotCat — Hypancistrus sp. L004/L005 and related forms', url: 'https://www.scotcat.com/loricariidae/hypancistrus_sp_l004.htm' },
+        { label: 'Catfish Codex — Hypancistrus sp. L4/L5/L28/L73 locality forms', url: 'https://catfishcodex.com/page-one/hypancistrus/hypancistrus-sp-l4-l5-l28-l73/' },
+        { label: 'AquariumDomain — L073 locality listing', url: 'https://www.aquariumdomain.com/blogs/UnderstandingPlecoLNumbersReferenceListPart1.shtml' }
+      ],
+      feedingNotes: [
+        'Adult feeding frequency: Offer one measured daily feeding as a practical starting schedule; adjust to body condition, actual intake and water quality. No L073-specific schedule was verified.',
+        'Juvenile feeding frequency: Provide small daily meals while growing and confirm each fish reaches the food; no validated L073-specific juvenile schedule is available.',
+        'Fry feeding frequency: A repeatable L073 fry schedule and first-food protocol were not established; do not invent one.',
+        'Suitable food types: Use quality sinking foods with suitable frozen/live aquatic invertebrates such as Daphnia, mosquito larvae, chironomid larvae and prawn/shrimp. Juveniles may accept some fruit or parboiled vegetable matter.',
+        'Feeding behaviour and method: Feed on the bottom near caves and sheltered areas, then observe actual intake. Keep feeding disturbance low for this shy fish.',
+        'Portion sizes: No measured L073-specific ration is available. Start modestly, monitor body condition and remove uneaten foods.',
+        'Feeding access in community aquariums: Provide multiple feeding points so subordinate fish can reach food without entering a dominant male’s cave territory.',
+        'Leftover food and removal: Remove uneaten frozen and prepared foods promptly; siphon waste from caves, gravel and hardscape.',
+        'Signs of underfeeding: Progressive thinning, hollow abdomen, poor growth, reduced activity or repeated failure to reach food.',
+        'Signs of overfeeding: Persistent leftovers, bloating, excess waste, fouled substrate or deteriorating water quality.'
+      ]
+    }),
+    reviewedOn: '2026-12-28'
+  },
   'pleco-l006': {
     ...createPendingFishResearchProfile('pleco-l006'),
     reviewedOn: '2026-12-27',
