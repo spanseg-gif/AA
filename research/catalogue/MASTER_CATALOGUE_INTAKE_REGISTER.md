@@ -782,7 +782,7 @@ See `docs/GITHUB_MAIN_AUDIT_2026-12-20.md` for the verified GitHub inventory: 63
 ## Water-type verification Batch 55 — 20 December 2026
 
 - Verified water-type metadata for eleven existing whiptail/twig-catfish candidates: *Rineloricaria eigenmanni*, *R. fallax*, *R. lanceolata*, *R. morrowi*, *R. parva*, *Rineloricaria* sp. L010A, *Sturisomatichthys aureus*, *Sturisoma barbatum*, *Sturisomatichthys panamensis*, *Pseudohemiodon apithanos* and *Lamontichthys filamentosus*.
-- Ten candidates were assigned freshwater; *Sturisomatichthys panamensis* was assigned freshwater and brackish because FishBase records both environments.
+- Ten candidates were assigned freshwater. *Sturisomatichthys panamensis* was initially assigned freshwater and brackish because of a broad FishBase environment tag; a 27 December evidence review corrected it to Freshwater only because the accepted taxonomic habitat account and country-level salinity records support freshwater river populations, while no locality-specific brackish population was verified.
 - L010A remains an unresolved trade-form identifier; its freshwater assignment does not resolve its lineage or wild origin.
 - The genus-level *Farlowella spp.* record was held out because it is an unspecified multi-species group.
 - No new taxa counted; existing identities and original source batches preserved. Water type does not imply stocking suitability or South African legal status.
@@ -833,3 +833,12 @@ See `docs/GITHUB_MAIN_AUDIT_2026-12-20.md` for the verified GitHub inventory: 63
 - Five previously unresolved native/wetland plant image targets remain without substitutions: `villarsia-goldblattiana`, `limosella-longiflora`, `monochoria-africana` (accepted name `Pontederia africana`), `schoenoplectus-articulatus` (accepted name `Schoenoplectiella articulata`), and `pycreus-nitidus` (accepted name `Cyperus nitidus`).
 - No taxa or completed care profiles were added. Build and live Plants-directory rendering verification remain pending.
 - Detailed evidence: `research/catalogue/plant-image-verification-batch-60.md`.
+
+## Brackish fish profile review Batch 03 — 27 December 2026
+
+- Enriched six existing canonical records: *Monodactylus argenteus*, *Selenotoca multifasciata*, *Sturisomatichthys panamensis*, *Toxotes jaculatrix*, *Toxotes microlepis* and *Toxotes chatareus*.
+- No new catalogue rows or duplicate identities were created. Each profile has ten distinct Feeding fields; unresolved husbandry, breeding, lifespan and South African legal fields remain explicitly open.
+- Archerfish ecology is species-specific: *T. jaculatrix* is primarily estuarine/brackish; *T. microlepis* is primarily freshwater with brackish occurrence; *T. chatareus* naturally uses both freshwater and brackish habitats and has wild breeding records in both.
+- *Sturisomatichthys panamensis* water-type assignment corrected to Freshwater only after reviewing the accepted Catalog of Fishes habitat account and FishBase country-level salinity records against a broad global environment tag.
+- Profile module: `src/data/brackish-fish-research-batch-03.ts`. Deployment remains pending.
+
