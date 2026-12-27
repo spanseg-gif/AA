@@ -1285,3 +1285,14 @@ The required fish information is the user's exact four-section checklist recorde
 - **Presentation:** catalogue rows display common names; scientific names remain visible inside individual fish profiles.
 - **Verification:** <b>Completed & verified.</b> Regression and catalogue-population tests passed; type-check and production build passed; GitHub Pages publication passed; live 752-row inventory and deployed commit passed; Chromium rendered the published application successfully.
 - **Successful workflow:** [AA deployment run 52109908132](https://github.com/spanseg-gif/AA/actions/runs/52109908132), commit `fd5e3845d95c2cf48b5f755f68553a574aff84bc`.
+
+
+## 2026-12-27 — Pleco research batch L009–L025
+
+- Work prepared on branch work/pleco-batch-009-025-2026-12-27 from main commit ba0ffeb757d1083ec851df9f6f1939cebb6ca0d9.
+- Ten existing pleco listings enriched: L009, L011, L014, L015, L016, L017, L019, L020, L024 and L025.
+- Confirmed aliases: L011/L035/L108/L116; L016/L030/L315; L020/L354; L024/LDA118. L017 historical reassignment documented; L067 and LDA15 not added.
+- L024 and L025 remain distinct species. L016 Blue-spotted Pleco remains distinct from L031 Peppermint Pleco.
+- Common names remain public listing titles; scientific names stay within individual profiles. All ten profiles include ten distinct feeding fields.
+- Inventory remains 752 unique canonical fish listings; no photo assignments changed. South African legal status remains explicitly unverified where not researched.
+- Status: implemented on working branch; regression/build/deploy/live verification pending.
