@@ -4,7 +4,7 @@ Date: 2026-12-26
 
 ## Allocation target
 
-**771 unique fish listings** are recorded below. This complete inventory is the authoritative name-and-placement list for the next research phase; it deliberately contains no care profiles or stocking advice. The application now reads this inventory directly, validates all 771 IDs as unique during the build, and creates one live catalogue entry per register row.
+**780 unique fish listings** are recorded below. This complete inventory is the authoritative name-and-placement list for the next research phase; it deliberately contains no care profiles or stocking advice. The application now reads this inventory directly, validates all 780 IDs as unique during the build, and creates one live catalogue entry per register row.
 
 ## Application allocation rules
 
@@ -1217,3 +1217,10 @@ The profile includes all ten Feeding fields, bottom-only References and explicit
 - **Estuarine Glass Perchlet** — *Ambassis macracanthus* · Other brackish fish · Freshwater, Brackish, Marine · `ambassis-macracanthus`
 - **Spotted Green Goby** — *Acentrogobius viridipunctatus* · Other brackish fish · Freshwater, Brackish, Marine · `acentrogobius-viridipunctatus`
 - **Slender Glassy** — *Ambassis natalensis* · Other brackish fish · Freshwater, Brackish, Marine · `ambassis-natalensis`
+
+
+### Batch 08 final inventory
+
+Batch 08 now contains ten unique canonical fish: Leaf Goblinfish, Tiger Dwarf Goby, Chiseltooth Goby, Mud Sleeper, Java Fat-nose Goby, Bald Glassy, Scalloped Perchlet, Estuarine Glass Perchlet, Spotted Green Goby and Slender Glassy. The nine additional records were checked against the existing GitHub register before allocation. No mudskippers were included because their exposed-land and humid-air requirements fall outside the aquarium-only fish scope.
+
+**Inventory change:** 771 → 780 unique canonical fish rows. Water-type assignments are now 719 freshwater, 43 brackish, 25 marine and 54 pending (assignments overlap). The ten profiles are connected to the shared research-profile map. No exact-identity reusable images were cleared; reserved photo slots increase to 780, while cleared fish image assignments remain 27. All ten remain research-incomplete and are not stocking approvals. Build, deployment and live verification are pending.
