@@ -400,6 +400,13 @@ test('Pleco duplicate identity audit: confirmed aliases resolve to one canonical
   assert.ok(register.includes('Pucallpa Cochliodon (L227)') && register.includes('Requena Cochliodon (L229)'));
   assert.ok(register.includes('Dragon Hi-fin Pleco (L234)') && register.includes('*Megalancistrus sp.*'));
   assert.ok(entries.some(entry => entry.id === 'pleco-l413' && entry.name === 'Oriental Rubbernose Pleco'));
+  assert.ok(entries.some(entry => entry.id === 'pleco-l071' && entry.name === 'Peppermint Bristlenose (L071 / L181 / L249)'));
+  assert.ok(!entries.some(entry => ['pleco-l181', 'pleco-l249'].includes(entry.id)));
+  assert.ok(catalogue.includes("'pleco-l071': ['Peppermint Bristlenose', 'Dotted Bristlenose', 'White-spotted Bristlenose', 'L071', 'L181', 'L249']"));
+  assert.ok(entries.some(entry => entry.id === 'pleco-l012' && entry.name === 'Gainsboro Pleco (L012 / L013)'));
+  assert.ok(!entries.some(entry => entry.id === 'pleco-l013'));
+  assert.ok(catalogue.includes("'pleco-l012': ['Gainsboro Pleco', 'Orange-fin Xingu Pleco', 'L012', 'L013']"));
+  assert.ok(entries.some(entry => entry.id === 'pleco-l163'), 'L163 remains a distinct locality/form record from L012/L013');
   assert.ok(!entries.some(entry => entry.id === 'pleco-l416'));
   assert.ok(catalogue.includes("'pleco-l413': ['Oriental Rubbernose Pleco', 'Maicuru Rubbernose Pleco', 'Xingu Rubbernose Pleco', 'L413', 'L416']"));
   assert.ok(!catalogue.includes("'pleco-l416'"));
