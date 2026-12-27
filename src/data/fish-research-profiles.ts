@@ -1428,14 +1428,37 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
       { label: 'AquaInfo — L-Numbers and LDA-numbers', url: 'https://aquainfo.nl/en/l-numbers-and-lda-numbers-the-explanation/' }
     ]
   },
-  'pleco-l075': {
-    ...createPendingFishResearchProfile('pleco-l075'),
-    reviewedOn: '2026-12-27',
-    identification: 'Para Pleco — Peckoltia sabaji (Armbruster, 2003), Loricariidae. L075, L124, L301 and LDA02 are linked to this species in the reviewed L-number references. Preserve these as aliases on one canonical species record; do not treat the codes as separate species.',
+  'pleco-l075': createPlecoResearchDraft({
+    id: "pleco-l075",
+    identification: "Para Pleco — *Peckoltia sabaji* Armbruster, 2003. L075, L124 and L301 are linked identifiers; LDA02 is a separate LDA code associated with the same species. Older sources sometimes place it in Ancistomus or Hemiancistrus, but the formal description is Peckoltia sabaji.",
+    adultSizeAndFootprint: "Published maximum is 19.77 cm standard length; aquarium references commonly report around 20–25 cm total length. Plan for a broad-footprint aquarium around 120–150 cm long or larger, with substantial bottom space and filtration.",
+    originAndHabitat: "Guyana Shield drainages in Guyana and Venezuela, including Essequibo, Negro and Orinoco systems. Found in medium-to-large rivers among boulders, commonly in runs and riffles; juveniles may shelter in lateritic rock holes.",
+    waterAndStability: "Aquarium references report approximately 25–30°C and pH 6.0–7.5. Reliable species-specific GH, KH and TDS consensus is unavailable. Keep water stable, clean and oxygen-rich; do not interpret broad ranges as measured wild-water limits.",
+    flowOxygenSubstrate: "Provide secure smooth boulders, rock crevices and open bottom space, with steady current and strong oxygenation. Use non-abrasive substrate around rockwork and ensure all stones are stable.",
+    socialBehaviour: "Several specimens may be kept together in spacious aquaria, but minimum group size and male aggression thresholds are not established. Provide multiple retreats and feeding stations.",
+    dietAndHealth: "Plant- and aufwuchs-oriented omnivore. Offer vegetable matter and quality sinking foods, with suitable frozen invertebrates such as mosquito larvae or brine shrimp as variety. It is not an obligate wood-eater.",
+    lifespanGrowthSourcing: "Captive lifespan and growth curve are not established. Diagnostic features include a long body, small head spots becoming larger toward the caudal peduncle and fin, and usually absent opercular odontodes in adults. IUCN assessment is Least Concern (2020). South African legal/import status is unchecked.",
+    breeding: "Species-specific captive breeding, clutch size, incubation and fry care were not confirmed. Do not infer a complete breeding protocol from genus-level cave-spawning behaviour.",
+    communitySuitability: { verdict: "Conditional", reason: "Can suit a carefully planned community with robust fish sharing warm, oxygen-rich conditions, but adult size and bottom-space needs rule out small or crowded aquaria. Monitor feeding and shelter competition." },
+    southAfricaLegal: "Current South African import, possession, transport and invasive-species status has not been verified. Check current requirements before import, transport, sale or possession.",
+    unresolved: ["Captive lifespan and growth rate.","Species-specific GH, KH and TDS.","Minimum group size and adult territoriality.","Captive spawning, clutch size, incubation and fry schedule.","Current South African legal/import status."],
     sources: [
-      { label: 'AquariumDomain — Pleco L-number reference, Part 1', url: 'https://www.aquariumdomain.com/blogs/UnderstandingPlecoLNumbersReferenceListPart1.shtml' },
-      { label: 'Aquarist Atlas — Plecos', url: 'https://www.aquaristatlas.com/plecos/' },
-      { label: 'AquaInfo — L-Numbers and LDA-numbers', url: 'https://aquainfo.nl/en/l-numbers-and-lda-numbers-the-explanation/' }
+      { label: "Armbruster (2003) — Peckoltia sabaji, Zootaxa 344:1–12", url: "https://doi.org/10.11646/zootaxa.344.1.1" },
+      { label: "FishBase — Peckoltia sabaji field guide and biology", url: "https://www.fishbase.se/Fieldguide/FieldGuideSummary.php?c_code=862&genusname=Peckoltia&speciesname=sabaji" },
+      { label: "ScotCat — Peckoltia sabaji factsheet", url: "https://www.scotcat.com/loricariidae/peckoltia_sabaji.htm" },
+      { label: "Welsfans — L-number database", url: "https://www.suedamerikafans.de/en/wels-datenbank/l-nummern/" }
+    ],
+    feedingNotes: [
+      "Adult feeding frequency: Provide daily access to varied plant-forward foods; adjust to body condition and grazing opportunity.",
+      "Juvenile feeding frequency: Offer small sinking foods daily and check that juveniles feed reliably.",
+      "Fry feeding frequency: No verified P. sabaji fry schedule was found.",
+      "Suitable food types: Aufwuchs, vegetable matter, quality sinking herbivore/omnivore foods and occasional frozen invertebrates.",
+      "Feeding behaviour and method: Bottom grazer/forager; place sinking foods near rockwork and sheltered sites.",
+      "Portion sizes: No measured ration is published; adjust to intake, body condition and filtration capacity.",
+      "Feeding access in community aquariums: Use multiple feeding stations so subordinate fish can feed.",
+      "Leftover food and removal: Remove uneaten frozen foods and vegetables promptly.",
+      "Signs of underfeeding: Progressive thinning, hollow abdomen, reduced grazing or poor growth.",
+      "Signs of overfeeding: Persistent residues, bloating, excess waste or deteriorating water quality."
     ]
   },
   'aspidoras-raimundi': createCorydoradinaeResearchProfile('aspidoras-raimundi'),
@@ -2681,6 +2704,300 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
       "Signs of overfeeding: Persistent vegetable or pellet residues, bloating, excess waste or declining water quality."
     ]
   }),
+
+  'pleco-l068': createPlecoResearchDraft({
+    id: "pleco-l068",
+    identification: "Cotton-spotted Pleco — L068, *Baryancistrus* sp. Older generic listings call it Ancistrini sp.; specialist L-number databases place it in Baryancistrus. No formal species identity is established.",
+    adultSizeAndFootprint: "Specialist records report over 25 cm total length and recommend an aquarium around 150 cm long. Provide a broad footprint and strong filtration.",
+    originAndHabitat: "Transamazonica corridor between Altamira and Marabá, Pará, Brazil. Detailed microhabitat measurements are limited.",
+    waterAndStability: "Reported 26–30°C and pH 6.0–7.0. GH, KH and TDS are unverified. Maintain stable, clean, oxygen-rich water.",
+    flowOxygenSubstrate: "Use strong filtration, good oxygenation, secure rockwork and large retreats. Preserve open bottom space; precise natural current data are unavailable.",
+    socialBehaviour: "Small groups are suggested by one specialist database; individual keeping is also possible. Group tolerance and male territoriality are not well documented.",
+    dietAndHealth: "Reported as predominantly herbivorous. Provide algae/aufwuchs foods, vegetable matter and quality sinking herbivore foods.",
+    lifespanGrowthSourcing: "Captive lifespan, growth curve and sexing criteria are unknown. Confirm L068 identity and locality; the available database notes very few recorded specimens. South African legal/import status is unchecked.",
+    breeding: "No L068-specific captive breeding account was found. Clutch size, incubation, parental care and fry diet remain unknown.",
+    communitySuitability: { verdict: "Conditional", reason: "Only for a large, well-filtered aquarium with robust tankmates and adequate bottom space; adult size and uncertain social behaviour make small communities unsuitable." },
+    southAfricaLegal: "Current South African import, possession, transport and invasive-species status has not been verified.",
+    unresolved: ["Formal species identity.","Natural microhabitat and flow.","Captive lifespan and growth.","GH, KH and TDS.","Group size and territoriality.","Breeding and fry care.","South African legal/import status."],
+    sources: [
+      { label: "Welsfans — Baryancistrus sp. L068 profile", url: "https://www.suedamerikafans.de/wels-datenbank/welsart/?art=156" },
+      { label: "L-Welse — L-number index", url: "https://www.l-welse.com/index.php?page=l1" },
+      { label: "ScotCat — Ancistrini sp. L068 record", url: "https://www.scotcat.com/loricariidae/ancistrini_sp_l68_1.htm" }
+    ],
+    feedingNotes: [
+      "Adult feeding frequency: Provide daily access to plant-based foods; no L068-specific schedule is published.",
+      "Juvenile feeding frequency: Offer small sinking herbivore foods daily and monitor growth.",
+      "Fry feeding frequency: No verified L068 fry schedule is available.",
+      "Suitable food types: Algae/aufwuchs foods, vegetable matter and complete sinking herbivore foods.",
+      "Feeding behaviour and method: Primarily a bottom grazer; provide grazing surfaces and sinking feeds.",
+      "Portion sizes: No measured ration is published; adjust to intake and waste.",
+      "Feeding access in community aquariums: Provide multiple grazing and feeding sites.",
+      "Leftover food and removal: Remove uneaten vegetables and prepared foods before decay.",
+      "Signs of underfeeding: Thinning, hollow abdomen, reduced grazing or poor growth.",
+      "Signs of overfeeding: Persistent residues, bloating, excess waste or deteriorating water."
+    ]
+  }),
+  'pleco-l069': createPlecoResearchDraft({
+    id: "pleco-l069",
+    identification: "Orange-black Pleco — L069, undescribed Tapajós loricariid. Genus placement is disputed: L-Welse identifies adult specimens as Peckoltia sp., while Welsfans retains Ancistomus sp. Some trade records use broader Ancistrini wording. Keep the species undescribed and record the genus conflict.",
+    adultSizeAndFootprint: "About 15 cm total length is reported; specialist guidance recommends an aquarium around 100 cm long.",
+    originAndHabitat: "Rio Tapajós near Santarém, Pará, Brazil. Detailed field habitat measurements are limited.",
+    waterAndStability: "Reported 26–30°C and pH 6.0–7.0; GH, KH and TDS are not established. Maintain clean, stable, oxygenated water.",
+    flowOxygenSubstrate: "Provide good filtration, steady oxygenation, smooth rockwork, wood and caves, with open floor space for foraging.",
+    socialBehaviour: "Specialist notes describe it as calm and peaceful. Adult males show stronger odontodes. Minimum group size is not established; provide multiple retreats.",
+    dietAndHealth: "Omnivorous; accepts prepared dry foods, frozen/live invertebrates and vegetable foods. Offer a varied sinking diet.",
+    lifespanGrowthSourcing: "Captive lifespan and growth curve are unknown. L-Welse records a pale white/yellow juvenile colour that may become warmer yellow in mature aquarium fish. Confirm locality and adult morphology. South African legal/import status is unchecked.",
+    breeding: "No confirmed L069 captive spawn was located. Cave spawning and male brood care are suggested from related Peckoltia, but are not verified for this allocation.",
+    communitySuitability: { verdict: "Conditional", reason: "Described as peaceful and potentially suitable for a community aquarium, provided bottom space, caves and feeding access are adequate." },
+    southAfricaLegal: "Current South African import, possession, transport and invasive-species status has not been verified.",
+    unresolved: ["Peckoltia versus Ancistomus genus placement.","Natural microhabitat and water chemistry.","Captive lifespan and growth.","Group size and territoriality.","Species-specific breeding and fry care.","South African legal/import status."],
+    sources: [
+      { label: "L-Welse — Peckoltia sp. L069 profile", url: "https://www.l-welse.com/reviewpost/showproduct.php/product/81" },
+      { label: "Welsfans — Ancistomus/Peckoltia sp. L069 profile", url: "https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=157" },
+      { label: "Jack Fish Aquarismo — L069 Orange Black Pleco profile", url: "https://jackfishaquarismo.com.br/produto/cascudo-peckoltia-sp-l069-laranja-preto-14-cm/" }
+    ],
+    feedingNotes: [
+      "Adult feeding frequency: Provide a varied daily feeding opportunity; no controlled L069 schedule exists.",
+      "Juvenile feeding frequency: Offer small sinking foods daily and check reliable intake.",
+      "Fry feeding frequency: No verified L069 fry schedule is published.",
+      "Suitable food types: Omnivore pellets/tablets, frozen/live invertebrates and vegetable foods.",
+      "Feeding behaviour and method: Bottom-foraging omnivore; offer sinking foods near shelters.",
+      "Portion sizes: No measured ration is published; adjust to consumption and water quality.",
+      "Feeding access in community aquariums: Spread food across multiple bottom-feeding sites.",
+      "Leftover food and removal: Remove uneaten frozen foods and vegetables promptly.",
+      "Signs of underfeeding: Thinning, hollow abdomen or reduced feeding response.",
+      "Signs of overfeeding: Persistent residues, bloating, excess waste or declining water quality."
+    ]
+  }),
+  'pleco-l070': createPlecoResearchDraft({
+    id: "pleco-l070",
+    identification: "Zombie Pleco — L070, undescribed *Hypancistrus* sp. from the Rio Tapajós near Santarém, Pará, Brazil. Retain the code-based identity; do not assign a formal species name.",
+    adultSizeAndFootprint: "Published size estimates range from about 12 cm to 16–18 cm total length. Aquarium recommendations range from 80 to 100 cm long; provide several caves and a broad bottom area.",
+    originAndHabitat: "Rio Tapajós near Santarém, Pará, Brazil. A secretive, cave-associated species; exact natural microhabitat is poorly documented.",
+    waterAndStability: "Reported 26–30°C and pH 5.5–7.5; one specialist database lists GH 0–20°dH and KH 0–7°dH. These are broad records, not a proven optimum. Keep water warm, clean and oxygen-rich.",
+    flowOxygenSubstrate: "Strong biological filtration, high oxygenation and steady circulation with calmer resting pockets. Provide secure caves and rock crevices; wood can provide shelter.",
+    socialBehaviour: "Reported as calm with conspecifics in groups, shy and mainly nocturnal. Males develop broader heads and stronger odontodes; cave competition may occur. Avoid mixing Hypancistrus species where hybridisation is a risk.",
+    dietAndHealth: "Omnivorous with substantial animal-food acceptance: frozen brine shrimp, mosquito larvae, mussels and quality sinking foods. Juveniles may take more vegetable foods.",
+    lifespanGrowthSourcing: "Captive lifespan and growth curve are unknown. Do not identify it from grey colour alone. South African legal/import status is unchecked.",
+    breeding: "Cave spawning and male guarding are reported. Provide multiple caves and monitor female safety during cave trapping. Exact clutch size, incubation and fry schedule are not consistently documented.",
+    communitySuitability: { verdict: "Conditional", reason: "Suitable with peaceful fish that tolerate warm, oxygen-rich water and do not outcompete it for caves or food. Avoid mixing different Hypancistrus species where hybridisation is possible." },
+    southAfricaLegal: "Current South African import, possession, transport and invasive-species status has not been verified.",
+    unresolved: ["True maximum adult size.","Preferred GH, KH and TDS.","Captive lifespan and growth.","Group size and male cave competition.","Clutch size, incubation and fry schedule.","South African legal/import status."],
+    sources: [
+      { label: "ScotCat — Hypancistrus sp. L070 factsheet", url: "https://www.scotcat.com/loricariidae/hypancistrus_sp_l70.htm" },
+      { label: "L-Welse — Hypancistrus sp. L070 profile", url: "https://www.l-welse.com/reviewpost/showproduct.php/product/82" },
+      { label: "Catfish Codex — Hypancistrus sp. L070", url: "https://catfishcodex.com/page-one/hypancistrus/hypancistrus-sp-l70/" }
+    ],
+    feedingNotes: [
+      "Adult feeding frequency: Offer a modest evening meal daily as a practical starting point; adjust to condition and waste.",
+      "Juvenile feeding frequency: Offer small sinking foods daily and prevent competition from faster fish.",
+      "Fry feeding frequency: Male brood care is reported, but no validated fry schedule was found.",
+      "Suitable food types: Frozen brine shrimp, mosquito larvae, mussels and quality sinking foods; some vegetable foods for juveniles.",
+      "Feeding behaviour and method: Shy, mainly nocturnal bottom feeder; offer sinking food near caves after lights dim.",
+      "Portion sizes: No measured ration is published; use small portions that are consumed.",
+      "Feeding access in community aquariums: Provide separate feeding spots near several retreats.",
+      "Leftover food and removal: Remove uneaten meaty foods promptly, including cave residues.",
+      "Signs of underfeeding: Hollow abdomen, sunken eyes or progressive thinning.",
+      "Signs of overfeeding: Persistent residues, bloating, excess waste or declining water quality."
+    ]
+  }),
+  'pleco-l071': createPlecoResearchDraft({
+    id: "pleco-l071",
+    identification: "Peppermint Bristlenose — L071, L181 and L249 are treated as one undescribed *Ancistrus* allocation, not three species. Preserve locality provenance: L071 is associated with Tapajós tributaries, L181 with the Negro region and L249 with Trombetas/Cuminá localities. Distinct from *Ancistrus dolichopterus* (L183).",
+    adultSizeAndFootprint: "Specialist sources report approximately 25–30 cm total length and recommend a tank at least 120 cm long. This is much larger than many common bristlenose catfish; provide a broad footprint and strong filtration.",
+    originAndHabitat: "Middle/lower Amazon tributaries including Tapajós, Tefé, Trombetas and Manacapuru, with locality varying by L-code. Keep provenance attached to specimens.",
+    waterAndStability: "Reported approximately 24–29°C and pH 5.0–7.5. Conductivity limits vary; GH, KH and TDS are not established. Maintain stable, clean, oxygen-rich water.",
+    flowOxygenSubstrate: "Good filtration and oxygenation, wood, secure caves and smooth surfaces. Preserve open floor space for a large adult.",
+    socialBehaviour: "Adult males develop long facial tentacles; females usually have shorter tentacles around the mouth. Juveniles can resemble L183; fin-ray counts and locality help distinguish them. Provide multiple retreats and monitor adult male territoriality.",
+    dietAndHealth: "Omnivorous. Offer vegetable foods, quality sinking tablets/pellets and suitable frozen/live animal foods. Do not rely on algae alone. Check newly imported fish for sunken eyes, hollow abdomen and poor feeding.",
+    lifespanGrowthSourcing: "Captive lifespan and growth curve are not quantified. Juvenile pale fin margins can change with maturity. ScotCat reports L071/L181/L249 as one species; preserve the original code and locality. South African legal/import status is unchecked.",
+    breeding: "Ancistrus are cave spawners: female deposits an egg cluster in a male-selected cave, and the male guards eggs and newly hatched fry. A general yolk-sac period of about 4–7 days is reported for Ancistrus, not a measured L071 average. Exact clutch size remains unknown.",
+    communitySuitability: { verdict: "Conditional", reason: "Can suit a robust community with peaceful, appropriately sized fish, but adult size and cave needs require a long tank, strong filtration and multiple retreats." },
+    southAfricaLegal: "Current South African import, possession, transport and invasive-species status has not been verified.",
+    unresolved: ["Whether all locality forms grouped under L071/L181/L249 are one variable species.","Captive lifespan and growth curve.","Preferred GH, KH and TDS.","Minimum group size and adult male aggression.","L071-specific clutch size and fry development.","South African legal/import status."],
+    sources: [
+      { label: "ScotCat — Ancistrus sp. L071", url: "https://www.scotcat.com/loricariidae/ancistrus_sp_l71.htm" },
+      { label: "Catfish Codex — Ancistrus sp. L071", url: "https://catfishcodex.com/page-one/ancistrus/ancistrus-sp-l71/" },
+      { label: "Ancistrus.at — L071 profile", url: "https://www.ancistrus.at/en/ancistrus/ancistrus-sp-l071/" },
+      { label: "Welsfans — L-number index", url: "https://www.suedamerikafans.de/en/wels-datenbank/l-nummern/" }
+    ],
+    feedingNotes: [
+      "Adult feeding frequency: Provide a varied daily feeding opportunity and adjust to body condition and grazing resources.",
+      "Juvenile feeding frequency: Offer small sinking foods daily and ensure juveniles are not outcompeted.",
+      "Fry feeding frequency: Feed suitable small foods after yolk absorption; L071-specific frequency is not established.",
+      "Suitable food types: Vegetable foods, sinking tablets/pellets and suitable frozen/live animal foods.",
+      "Feeding behaviour and method: Bottom-feeding omnivore; use sinking foods and observe each fish's intake.",
+      "Portion sizes: No measured ration is published; use modest portions and adjust to consumption and waste.",
+      "Feeding access in community aquariums: Feed at several locations so subordinate fish can reach food.",
+      "Leftover food and removal: Remove uneaten vegetables and animal foods, especially from caves.",
+      "Signs of underfeeding: Hollow abdomen, sunken eyes, thinning or failure to grow.",
+      "Signs of overfeeding: Persistent residues, bloating, excess waste or declining water quality."
+    ]
+  }),
+  'pleco-l072': createPlecoResearchDraft({
+    id: "pleco-l072",
+    identification: "Yellow Prince Tiger Pleco — L072, undescribed *Peckoltia* sp. from the Rio Tocantins near Cametá, Pará, Brazil. Do not assign a formal species name.",
+    adultSizeAndFootprint: "Approximately 12 cm total length; specialist guidance recommends around 80 cm aquarium length. Provide open floor area, smooth hardscape and small caves.",
+    originAndHabitat: "Rio Tocantins near Cametá, Pará, Brazil; Welsfans classifies the locality as clear water. Detailed microhabitat measurements are limited.",
+    waterAndStability: "Reported 25–29°C and pH 5.5–7.5; ScotCat gives pH 6.0–7.5. GH, KH and TDS are unknown. Maintain stable, clean, well-oxygenated water.",
+    flowOxygenSubstrate: "Good oxygenation and circulation with sheltered areas; provide smooth rockwork, caves and soft wood as furnishing, not as proof of obligate wood-eating.",
+    socialBehaviour: "Described as non-aggressive and suitable for small groups. Males develop odontodes behind gill covers, on pectoral spines, posterior body and upper caudal rays. Exact group size is unknown.",
+    dietAndHealth: "Omnivorous; accepts frozen/live foods, tablets, pellets and flake foods. Provide a varied sinking diet.",
+    lifespanGrowthSourcing: "Captive lifespan and growth curve are unknown. No reliable sex-specific adult size difference is established. Confirm identity from L072 and locality. South African legal/import status is unchecked.",
+    breeding: "Captive breeding has been reported, but a consistent L072-specific clutch size, incubation or fry schedule is unavailable. Cave spawning and male care are common in Peckoltia but not fully documented for this code.",
+    communitySuitability: { verdict: "Yes", reason: "Specialist accounts describe a peaceful small-group fish suitable for community aquaria when caves, oxygenation and feeding access are provided." },
+    southAfricaLegal: "Current South African import, possession, transport and invasive-species status has not been verified.",
+    unresolved: ["Formal species description.","Natural flow and substrate.","Captive lifespan and growth.","Minimum group size.","Detailed breeding and fry-care information.","South African legal/import status."],
+    sources: [
+      { label: "ScotCat — Peckoltia sp. L072", url: "https://www.scotcat.com/loricariidae/peckoltia_sp_1072.htm" },
+      { label: "Welsfans — Peckoltia sp. L072", url: "https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=160" },
+      { label: "Welsfans — L-number index", url: "https://www.suedamerikafans.de/en/wels-datenbank/l-nummern/" }
+    ],
+    feedingNotes: [
+      "Adult feeding frequency: Provide daily access to a varied diet; no controlled L072 schedule is available.",
+      "Juvenile feeding frequency: Offer small sinking foods daily and monitor growth.",
+      "Fry feeding frequency: No verified L072 fry schedule was found.",
+      "Suitable food types: Frozen/live invertebrates, sinking tablets and pellets, flake foods and vegetable matter.",
+      "Feeding behaviour and method: Bottom-feeding omnivore; place sinking food near shelters.",
+      "Portion sizes: No measured ration is published; start modestly and adjust to intake.",
+      "Feeding access in community aquariums: Spread food across multiple bottom-feeding areas.",
+      "Leftover food and removal: Remove uneaten frozen foods and vegetables promptly.",
+      "Signs of underfeeding: Thinning, hollow abdomen, reduced feeding response or poor growth.",
+      "Signs of overfeeding: Persistent residues, bloating, excess waste or deteriorating water."
+    ]
+  }),
+  'pleco-l076': createPlecoResearchDraft({
+    id: "pleco-l076",
+    identification: "Orange-seam Pleco — L076, undescribed orange-fringed loricariid usually listed as *Peckoltia* sp. Specialist sources treat L099 as a colour form of L076, but AA's separate L099 candidate has not yet been reconciled; do not merge or create a second alias until that inventory change is handled. L265 is a similar form from another locality and remains separate.",
+    adultSizeAndFootprint: "Reported approximately 12–15 cm total length, with some sources giving 15–18 cm. Aquarium guidance ranges from about 80 to 100 cm long. Provide caves and broad bottom space.",
+    originAndHabitat: "Rio do Pará and tributaries in Pará, Brazil; some records mention Rio Anapu/Portel. L265 is associated with the Tapajós/Jamanxim system and must not be merged on appearance alone.",
+    waterAndStability: "Reported around 25–30°C and pH approximately 6.0–7.0. GH, KH and TDS are not established. Maintain warm, stable, clean, oxygen-rich water and good movement.",
+    flowOxygenSubstrate: "Provide circulation, oxygenation, secure rockwork, wood and caves; leave open floor space and avoid sharp decor.",
+    socialBehaviour: "Described as peaceful and often manageable in groups after acclimation. Males develop stronger odontodes along the caudal peduncle. Mainly dusk/night active but may become visible by day. Provide several caves.",
+    dietAndHealth: "Omnivorous grazer; offer varied sinking foods, vegetable matter and suitable frozen invertebrates. Wild-caught imports may need careful acclimation and conditioning.",
+    lifespanGrowthSourcing: "Captive lifespan and growth curve are unknown. Broad dark flank bars and orange fin margins are characteristic; colour intensity varies. L099 may be a colour form of L076; retain the separate AA candidate until formal reconciliation. South African legal/import status is unchecked.",
+    breeding: "Cave spawning with male brood care and captive breeding are reported. Exact clutch size, incubation duration and repeatable fry schedule are not established.",
+    communitySuitability: { verdict: "Yes", reason: "Generally peaceful and suitable for a planned community or small group if caves, water movement and feeding access are adequate. Keep L265 separate because locality and identity differ." },
+    southAfricaLegal: "Current South African import, possession, transport and invasive-species status has not been verified.",
+    unresolved: ["Formal species description and genus placement.","L099 candidate consolidation decision.","Precise locality within Rio do Pará system.","Captive lifespan and growth.","GH, KH and TDS.","Clutch size, incubation and fry schedule.","South African legal/import status."],
+    sources: [
+      { label: "Aquarium Glaser — L076/L099 colour-form interpretation", url: "https://www.aquariumglaser.de/en/fisharchive/peckoltia-sp-l76-2/" },
+      { label: "Catfish Codex — Peckoltia sp. L076/L099", url: "https://catfishcodex.com/page-one/peckoltia/peckoltia-sp-l76-l99/" },
+      { label: "Welsfans — L-number index", url: "https://www.suedamerikafans.de/en/wels-datenbank/l-nummern/" },
+      { label: "ScotCat — L076 factsheet", url: "https://www.scotcat.com/loricariidae/peckoltia_sp_l76.htm" }
+    ],
+    feedingNotes: [
+      "Adult feeding frequency: Provide daily access to a varied omnivore diet and adjust to condition.",
+      "Juvenile feeding frequency: Offer small sinking foods daily and monitor acclimation and intake.",
+      "Fry feeding frequency: Cave breeding is reported, but no validated L076 fry schedule was found.",
+      "Suitable food types: Sinking omnivore foods, vegetable matter and frozen/live invertebrates.",
+      "Feeding behaviour and method: Bottom-foraging grazer; offer sinking foods near caves, especially after lights dim.",
+      "Portion sizes: No measured ration is published; use modest portions and adjust to consumption.",
+      "Feeding access in community aquariums: Provide multiple feeding points and check smaller fish receive food.",
+      "Leftover food and removal: Remove uneaten frozen foods and fresh vegetables promptly.",
+      "Signs of underfeeding: Thinning, hollow abdomen, reduced grazing or poor growth.",
+      "Signs of overfeeding: Persistent residues, bloating, excess waste or declining water quality."
+    ]
+  }),
+  'pleco-l077': createPlecoResearchDraft({
+    id: "pleco-l077",
+    identification: "Bruno Pleco — L077, undescribed *Hypostomus* in the cochliodon group from the Rio Parnaíba basin, Maranhão, Brazil. Sources conflict: some associate L077 with L137/*Hypostomus soniae* from the Tapajós, while other specialist records treat Parnaíba L077 as a separate form. Keep it separate from the existing L137 profile pending resolution.",
+    adultSizeAndFootprint: "Some sources report around 30 cm standard length or more than 30 cm total length. Aquarium guidance ranges from a 120 × 45 cm base to 200 cm tank length. Plan conservatively for a large adult and a long aquarium, around 180–200 cm.",
+    originAndHabitat: "Rio Parnaíba basin in Maranhão/Piauí, north-eastern Brazil, including the Riachão–Balsas area. Associated with flowing water and driftwood in the cochliodon group. Do not substitute the Tapajós locality of L137.",
+    waterAndStability: "Published recommendations conflict: 21–27°C, pH 6.0–7.5 and 3–15°dGH in one account versus 25–30°C and pH 5.5–7.5 in other specialist records. Maintain stable, clean, oxygenated water and avoid extremes.",
+    flowOxygenSubstrate: "Provide a large sandy floor, substantial driftwood for grazing, dimmer lighting, good oxygenation and steady movement.",
+    socialBehaviour: "Species-specific temperament and group size are poorly documented. Provide large territories and visual barriers; monitor rather than assuming peaceful or aggressive behaviour.",
+    dietAndHealth: "Cochliodon-group Hypostomus are wood-grazing specialists. Provide suitable seasoned driftwood plus complete sinking foods and appropriate plant matter; algae wafers alone are not a complete diet.",
+    lifespanGrowthSourcing: "Captive lifespan and growth curve are unknown. Do not confuse standard length with total length. L077/L137 identity conflict and locality differences require specimen-level confirmation. South African legal/import status is unchecked.",
+    breeding: "No reliable L077-specific captive breeding record was found. Mud-bank spawning is suggested for some related forms but is unconfirmed for this allocation.",
+    communitySuitability: { verdict: "Conditional", reason: "Only for a large specialist aquarium with substantial wood, filtration, oxygenation and bottom space. Adult size and uncertain temperament make small communities unsuitable." },
+    southAfricaLegal: "Current South African import, possession, transport and invasive-species status has not been verified.",
+    unresolved: ["Whether Parnaíba L077 is distinct from L137 Hypostomus soniae.","True adult TL versus SL.","Conflicting temperature and hardness recommendations.","Social behaviour and group size.","Diet proportions and captive feeding schedule.","Breeding and fry data.","South African legal/import status."],
+    sources: [
+      { label: "Seriously Fish — Hypostomus sp. L077/137", url: "https://www.seriouslyfish.com/species/hypostomus-sp" },
+      { label: "Welsfans — L077/L078 L-number records", url: "https://www.suedamerikafans.de/en/wels-datenbank/l-nummern/" },
+      { label: "AquaInfo — L-number explanation and L077/L137 interpretation", url: "https://aquainfo.nl/en/l-numbers-and-lda-numbers-the-explanation/" },
+      { label: "ScotCat — Hypostomus soniae/L137", url: "https://www.scotcat.com/loricariidae/hypostomus_soniae.htm" }
+    ],
+    feedingNotes: [
+      "Adult feeding frequency: Maintain access to suitable seasoned wood and offer regular daily complete sinking foods.",
+      "Juvenile feeding frequency: Keep appropriate wood available and offer small sinking foods daily.",
+      "Fry feeding frequency: No verified L077 fry schedule is available.",
+      "Suitable food types: Seasoned driftwood, complete sinking foods and suitable plant matter.",
+      "Feeding behaviour and method: Wood-grazing bottom feeder; maintain accessible wood surfaces and observe grazing.",
+      "Portion sizes: No measured ration is published; adjust prepared food to intake and adult waste load.",
+      "Feeding access in community aquariums: Provide multiple wood surfaces and feeding locations.",
+      "Leftover food and removal: Remove uneaten prepared foods promptly; replace wood only when deteriorating.",
+      "Signs of underfeeding: Hollow abdomen, thinning, reduced grazing or poor growth.",
+      "Signs of overfeeding: Persistent food residues, bloating, excess waste or declining water quality."
+    ]
+  }),
+  'pleco-l078': createPlecoResearchDraft({
+    id: "pleco-l078",
+    identification: "Velhomonge Pleco — L078, *Hypostomus velhomonge*. Specialist L-number databases identify this as a described species, not an unidentified Hypostomus. It belongs to the Parnaíba basin fauna of Maranhão and Piauí, Brazil.",
+    adultSizeAndFootprint: "Specialist records report about 30 cm total length and recommend around 150 cm aquarium length. Provide a broad footprint and strong filtration.",
+    originAndHabitat: "Reported from Rio Balsas, Rio Grajaú, Rio Parnaíba, Arroio Muquém, Rio Corrente, Rio Gurguéia and Rio Uruçuí Vermelho in Maranhão and Piauí. Detailed habitat and flow measurements are limited.",
+    waterAndStability: "Specialist L-number listings report around 25–30°C. Reliable pH, GH, KH and TDS consensus was not found. Maintain stable, clean and well-oxygenated water.",
+    flowOxygenSubstrate: "Provide open bottom space, secure wood and rockwork, strong biological filtration and good oxygenation. Exact substrate and current preferences require better species-specific data.",
+    socialBehaviour: "Reliable species-specific group size and temperament were not established. Provide separate shelters and monitor conspecific interactions.",
+    dietAndHealth: "Specific diet data are limited. Offer a varied complete sinking diet with plant and animal components; do not label it an obligate wood-eater without stronger species-specific evidence.",
+    lifespanGrowthSourcing: "IUCN status is listed as Least Concern in specialist records. Captive lifespan and growth curve are unknown. Keep L078 distinct from L077, another Parnaíba allocation. South African legal/import status is unchecked.",
+    breeding: "No reliable L078 captive spawning, clutch, incubation or fry-care record was located.",
+    communitySuitability: { verdict: "Conditional", reason: "Only in a large aquarium with strong filtration and adequate floor space; adult size and limited behaviour/diet evidence require careful monitoring." },
+    southAfricaLegal: "Current South African import, possession, transport and invasive-species status has not been verified.",
+    unresolved: ["Species-specific pH, GH, KH and TDS.","Natural habitat, flow and substrate.","Detailed diet.","Captive lifespan and growth.","Social behaviour and compatibility.","Breeding and fry care.","South African legal/import status."],
+    sources: [
+      { label: "Welsfans — Hypostomus velhomonge/L078 database", url: "https://www.suedamerikafans.de/en/wels-datenbank/l-nummern/" },
+      { label: "L-Welse — L-number index", url: "https://www.l-welse.com/index.php?page=l1" },
+      { label: "L-Welse forum — L078 identified as Hypostomus velhomonge", url: "https://www.l-welse.com/forum/showthread.php?t=37102" },
+      { label: "AquariumDomain — L078 reference entry", url: "https://www.aquariumdomain.com/blogs/UnderstandingPlecoLNumbersReferenceListPart1.shtml" }
+    ],
+    feedingNotes: [
+      "Adult feeding frequency: Provide regular daily access to a varied sinking diet; exact frequency is not established.",
+      "Juvenile feeding frequency: Offer appropriately sized sinking foods daily and monitor growth.",
+      "Fry feeding frequency: No verified L078 fry schedule is available.",
+      "Suitable food types: Complete sinking foods with plant and animal components; proportions remain unresolved.",
+      "Feeding behaviour and method: Bottom-feeding loricariid; offer sinking foods near shelters.",
+      "Portion sizes: No measured ration is published; adjust to intake and filtration.",
+      "Feeding access in community aquariums: Provide more than one feeding area.",
+      "Leftover food and removal: Remove uneaten food promptly and clean hardscape residues.",
+      "Signs of underfeeding: Thinning, hollow abdomen, reduced feeding or poor growth.",
+      "Signs of overfeeding: Persistent residues, bloating, excess waste or declining water quality."
+    ]
+  }),
+  'pleco-l087': createPlecoResearchDraft({
+    id: "pleco-l087",
+    identification: "Iron-faced Pleco — L087, undescribed *Hypostomus* sp. from the Rio Xingu near Altamira, Pará, Brazil. Retain the code-based identification; no formal species name was confirmed.",
+    adultSizeAndFootprint: "Specialist records report about 25–30 cm total length and recommend at least 150 cm aquarium length. Provide a broad floor area and strong filtration.",
+    originAndHabitat: "Rio Xingu near Altamira, Pará, Brazil; specialist records classify the locality as clear water. Detailed depth and flow data are limited.",
+    waterAndStability: "Reported 26–30°C, pH 5.5–7.5, KH 0–10°dH and GH 0–20°dH. These are broad ranges, not a single ideal target. Maintain stable, clean, oxygenated water.",
+    flowOxygenSubstrate: "Use strong biological filtration and good movement, stable rockwork, wood and several retreats while retaining open bottom space.",
+    socialBehaviour: "Described as lively and generally compatible, but increasingly territorial with age. Small groups are suggested by one specialist database; monitor adult interactions and provide separate retreats.",
+    dietAndHealth: "Reported as omnivorous and accepting frozen foods, prepared dry foods and vegetables. Some aquarium plants may be eaten or disturbed.",
+    lifespanGrowthSourcing: "Captive lifespan and growth curve are unknown. Males may develop longer pectoral and larger pelvic fins; no reliable sex-specific adult body-size difference is established. South African legal/import status is unchecked.",
+    breeding: "Specialist database lists breeding as unknown. Do not present mud-bank spawning as confirmed for L087.",
+    communitySuitability: { verdict: "Conditional", reason: "Potentially suitable with robust community fish only in a very large aquarium; adult size and increasing territoriality require space, filtration and multiple retreats." },
+    southAfricaLegal: "Current South African import, possession, transport and invasive-species status has not been verified.",
+    unresolved: ["Formal species identity.","Exact maximum size and growth curve.","Preferred water chemistry within reported ranges.","Adult territoriality and group size.","Captive lifespan and breeding biology.","South African legal/import status."],
+    sources: [
+      { label: "L-Welse — Hypostomus sp. L087 profile", url: "https://www.l-welse.com/reviewpost/showproduct.php/product/2/cat/2" },
+      { label: "Welsfans — Hypostomus sp. L087 profile", url: "https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=175" },
+      { label: "ScotCat — Hypostomus sp. L087 factsheet", url: "https://www.scotcat.com/loricariidae/hypostomus_sp_l87_1.htm" }
+    ],
+    feedingNotes: [
+      "Adult feeding frequency: Offer a varied daily feeding opportunity; no controlled L087 schedule is available.",
+      "Juvenile feeding frequency: Offer appropriately sized sinking foods daily and monitor growth.",
+      "Fry feeding frequency: No verified L087 fry schedule is available.",
+      "Suitable food types: Quality omnivore sinking foods, frozen foods and suitable vegetables.",
+      "Feeding behaviour and method: Bottom-feeding omnivore; deliver sinking foods where it can feed without competition.",
+      "Portion sizes: No measured ration is published; adjust to consumption and adult bioload.",
+      "Feeding access in community aquariums: Provide multiple feeding areas.",
+      "Leftover food and removal: Remove uneaten frozen foods and vegetables promptly.",
+      "Signs of underfeeding: Thinning, hollow abdomen, reduced feeding or poor growth.",
+      "Signs of overfeeding: Persistent residues, bloating, excess waste or declining water quality."
+    ]
+  }),
+
 };
 
 
