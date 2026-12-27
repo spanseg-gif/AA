@@ -54,7 +54,7 @@ These three species were already present in the GitHub fish publication register
 - A code alone does not prove a specimen's identity. Preserve *sp.*, *cf.* and other uncertainty markers when the species-level assignment is not established.
 - The AquariumDomain page supplied is Part 1 (L001–L100), not a complete list. Do not assume a code absent from that part does not exist.
 - L260 is discussed by Glass & Gill as *Hypancistrus* sp. L260; the record already exists in the app and now retains its code-based identification rather than an invented binomial.
-- L066 and L333 are treated as *Hypancistrus seideli* by the 2025 species-description discussion cited in Glass & Gill. The existing L236 / *H. seideli* record remains the canonical species; do not create separate species records for trade forms without evidence of separate taxa.
+- The 2025 species description assigns L066, L236, L287, L333, L399 and L400 to *Hypancistrus seideli*; the app keeps one canonical L333 record with all six codes as searchable aliases. L470 is deliberately excluded pending separate evidence.
 
 ### References
 
@@ -62,6 +62,9 @@ These three species were already present in the GitHub fish publication register
 - Glass & Gill — What Are L-Numbers? How Pleco Identification Really Works: https://www.glassandgill.co.za/blogs/plecos/what-are-l-numbers; Snowball Plecos: Why the L-Number Matters More Than the Name: https://www.glassandgill.co.za/blogs/plecos/snowball-pleco-l-number-identification
 - Aquarist Atlas — Plecos: https://www.aquaristatlas.com/plecos/
 - AquaInfo — L-Numbers and LDA-numbers? The explanation!: https://aquainfo.nl/en/l-numbers-and-lda-numbers-the-explanation/
+- Neotropical Ichthyology — Two new species of *Hypancistrus* from the rio Xingu (2025): https://www.ni.bio.br/content/v23n1/1982-0224-2024-0080/1982-0224-ni-23-01-e240080.pdf
+- Seriously Fish — *Hypancistrus seideli*: https://www.seriouslyfish.com/species/hypancistrus-seideli
+- ScotCat — *Hypancistrus seideli* factsheet: https://www.scotcat.com/loricariidae/hypancistrus_seideli.htm
 
 ## Additional cross-source identity review — 27 December 2026
 
@@ -81,6 +84,7 @@ The following identities are now connected to existing app records or searchable
 | `pleco-l094` | Cute Pleco — *Aphanotorulus ammophilus* | L094 and L123 |
 | `pleco-l107` | Brilliant Bristlenose — *Ancistrus* sp. | L107 and L184 |
 | `pleco-l260` | Queen Arabesque / Scribble Pleco — *Hypancistrus* sp. | L260 |
+| `hypancistrus-seideli-l333` | King Tiger Pleco — *Hypancistrus seideli* | L066, L236, L287, L333, L399 and L400 are linked to one described species; L470 is not included without separate confirmation |
 | `pleco-l340` | Mega Clown / Red Zebra Pleco — *Hypancistrus* sp. | L340 and LDA19 |
 | `pleco-l102` | Snowball Pleco — *Hypancistrus cf. inspector* | L102; retain the provisional *cf.* distinction |
 | `pleco-l142` | Big White-spot Pleco — *Baryancistrus* sp. | L142, LDA33 and LDA033; one trade identity |
