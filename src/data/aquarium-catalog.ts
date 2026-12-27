@@ -228,6 +228,16 @@ const existingFishRecordById = new Map(
     .map(record => [record.id, record] as const),
 );
 const registeredFishAliasOverrides: Record<string, string[]> = {
+  'pleco-l009': ['Smoky Peckoltia', 'L009'],
+  'pleco-l011': ['Red-fin Thresher Pleco', 'Thresher Pleco', 'L011', 'L035', 'L108', 'L116'],
+  'pleco-l014': ['Goldie Pleco', 'Sunshine Pleco', 'L014'],
+  'pleco-l015': ['Candy Stripe Peckoltia', 'Candy Stripe Pleco', 'L015'],
+  'pleco-l016': ['Blue-spotted Pleco', 'Peppermint Pleco (L016)', 'L016', 'L030', 'L315'],
+  'pleco-l017': ['Wolverine Pleco', 'L017'],
+  'pleco-l019': ['Xingu Baryancistrus', 'L019'],
+  'pleco-l020': ['Polka-dot Pleco', 'L020', 'L354'],
+  'pleco-l024': ['Red-fin Cactus Pleco', 'Flame Pleco', 'L024', 'LDA118'],
+  'pleco-l025': ['Scarlet Cactus Pleco', 'Scarlet Pleco', 'L025'],
   'pleco-l012': ['Gainsboro Pleco', 'Orange-fin Xingu Pleco', 'L012', 'L013'],
   'pleco-l071': ['Peppermint Bristlenose', 'Dotted Bristlenose', 'White-spotted Bristlenose', 'L071', 'L181', 'L249'],
   'pleco-l104': ['Clown Pleco', 'L104', 'L162', 'LDA22'],
