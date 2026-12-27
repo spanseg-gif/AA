@@ -112,7 +112,7 @@ jobs:
           if (!bundle.includes('Photo coming soon')) throw new Error('Published bundle is missing the fish photo placeholder');
           const pending = entries.filter(row => row[4] === 'Water type to confirm').length;
           if (pending !== 54) throw new Error(`Expected 54 water-type-pending fish; found ${pending}`);
-          for (const alias of ['L172', 'L370', 'L485', 'L233', 'L291', 'L161', 'L444', 'L456', 'L457', 'L029', 'L207', 'L241', 'L136c', 'LDA05', 'LDA06', 'LDA84', 'L413', 'L416']) {
+          for (const alias of ['L172', 'L370', 'L485', 'L233', 'L291', 'L161', 'L444', 'L456', 'L457', 'L029', 'L207', 'L241', 'L136c', 'LDA05', 'LDA06', 'LDA84', 'L413', 'L416', 'L071', 'L181', 'L249', 'L012', 'L013']) {
             if (!bundle.includes(alias)) throw new Error(`Published bundle is missing searchable L-number alias ${alias}`);
           }
           console.log('PASS: all 757 fish names and IDs, 54 pending water-type labels and photo placeholder are present in the published bundle.');
