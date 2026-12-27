@@ -742,3 +742,15 @@ Added a dedicated **Outstanding Work** navigation entry and Project Progress pag
 - **Identity distinction:** retain *Poecilia wingei* as the scientific identity inside the profile; keep verified Endler Guppies distinct from Common Guppies, Guppy–Endler hybrids and unverified trade-labelled fish.
 - **Scope:** public navigation label and livebearer directory explanation only. No new canonical fish row or profile was created, no inventory count changed, and no unsupported trade fish was classified as pure *P. wingei*.
 - **Status:** Navigation source updated; build, deployment and live UI verification pending.
+
+
+## 27 December 2026 — Brackish fish profile research batch 02
+
+- Enriched ten existing canonical fish listings without adding catalogue rows or changing the fish inventory count: Green chromide, Orange chromide, Bumblebee goby, Knight goby, Violet goby (dragon goby), Empire gudgeon, African moony, Spotted scat, Figure-eight puffer and Green spotted puffer.
+- Added a separate research module `src/data/brackish-fish-research-batch-02.ts` and connected it to `src/data/fish-research-profiles.ts`. All ten entries use the existing profile type and the shared research checklist.
+- Each profile now has evidence-backed identification, adult-size/footprint notes, habitat and water context, aquarium setup, behaviour, diet, breeding, community assessment, South African legal-status hold, unresolved items and a bottom References list.
+- Added ten distinct Feeding fields to each profile. Where species-specific frequency data are unavailable, the profile explicitly labels daily feeding as a practical starting point, not a species-specific research result.
+- Preserved natural ecology and life-stage distinctions: chromides are euryhaline; Knight goby is more commonly freshwater despite estuarine occurrence; Empire gudgeon juveniles use estuaries; African moony and Spotted scat require adult marine planning; Figure-eight puffer sources conflict on brackish classification and no mandatory 1.005 SG target is asserted.
+- No catalogue rows, aliases, water-type assignments or image allocations were changed. All ten profiles remain research-incomplete; South African legal checks, captive lifespan/health and several breeding/fry details remain unresolved.
+- Source commit for profile integration: `b40c7f2407a8589c47f6ccb5a8c5a0fe3d429ff6`. Follow-up research-queue update: `e491b7ab81c1d3a7da9e130f4f669ff1d8f69a4d`.
+- **Status:** Implemented not yet verified. GitHub Actions workflow #1615 was pending at the time of this checkpoint; the follow-up commit triggers a further deployment workflow. Do not mark batch 02 complete until the latest workflow passes build, regression/catalogue tests, Pages publication, live bundle/inventory/deployed-commit checks and Chromium.
