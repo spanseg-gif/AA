@@ -9,6 +9,7 @@ const catalogue = fs.readFileSync(path.join(root, 'src/data/aquarium-catalog.ts'
 const app = fs.readFileSync(path.join(root, 'src/App.tsx'), 'utf8');
 const data = fs.readFileSync(path.join(root, 'src/data/fish-research-profiles.ts'), 'utf8');
 const brackishBatch02 = fs.readFileSync(path.join(root, 'src/data/brackish-fish-research-batch-02.ts'), 'utf8');
+const brackishBatch03 = fs.readFileSync(path.join(root, 'src/data/brackish-fish-research-batch-03.ts'), 'utf8');
 const css = fs.readFileSync(path.join(root, 'src/styles.css'), 'utf8');
 
 const entryPattern = /^- \*\*(.+?)\*\* — \*(.+?)\* · (.+?) · (Freshwater(?:, Brackish)?(?:, Marine)?|Brackish(?:, Marine)?|Marine|Water type to confirm) · `([^`]+)`$/gm;
@@ -47,7 +48,7 @@ test('760-row historical inventory reconciles to 762 after nine duplicate alloca
 test('water-type assignments and pending identities remain explicit', () => {
   assert.equal(entries.filter(entry => entry.water === 'Water type to confirm').length, 54);
   assert.equal(entries.filter(entry => entry.water.split(', ').includes('Freshwater')).length, 704);
-  assert.equal(entries.filter(entry => entry.water.split(', ').includes('Brackish')).length, 26);
+  assert.equal(entries.filter(entry => entry.water.split(', ').includes('Brackish')).length, 25);
   assert.equal(entries.filter(entry => entry.water.split(', ').includes('Marine')).length, 12);
   assert.match(catalogue, /waterTypeAssignmentPending: entry\.waterTypes\.length === 0/);
   assert.match(app, /record\.mainCategory === 'Fish' && record\.waterTypeAssignmentPending === true && waterType === 'Freshwater'/);
@@ -535,4 +536,20 @@ test('brackish profile batch 02 enriches ten existing listings without duplicate
   assert.ok(namedSourceLines.every(line => line.includes('sources:') || line.includes('label:')), 'Source names must appear only in bottom References entries');
   assert.equal(entries.find(entry => entry.id === 'brachygobius-doriae').water, 'Freshwater, Brackish');
   assert.equal(entries.find(entry => entry.id === 'gobioides-broussonnetii').water, 'Freshwater, Brackish, Marine');
+});
+
+
+test('brackish profile batch 03 reviews six existing fish profiles without adding duplicate catalogue rows', () => {
+  const ids = ['monodactylus-argenteus','selenotoca-multifasciata','sturisoma-panamense','toxotes-jaculatrix','toxotes-microlepis','toxotes-chatareus'];
+  for (const id of ids) {
+    assert.equal(entries.filter(entry => entry.id === id).length, 1, 'Expected one canonical listing for ' + id);
+    assert.ok(brackishBatch03.includes("'" + id + "': profile('" + id + "'"), 'Missing batch 03 profile: ' + id);
+  }
+  assert.ok(data.includes("Object.entries(BRACKISH_FISH_RESEARCH_BATCH_03)"), 'Batch 03 profiles are not connected to the shared profile map');
+  for (const label of ['Adult feeding frequency:','Juvenile feeding frequency:','Fry feeding frequency:','Suitable food types:','Feeding behaviour and method:','Portion sizes:','Feeding access in community aquariums:','Leftover food and removal:','Signs of underfeeding:','Signs of overfeeding:']) {
+    assert.ok(brackishBatch03.includes(label), 'Missing batch 03 feeding field: ' + label);
+  }
+  const namedSourceLines = brackishBatch03.split(/\\r?\\n/).filter(line => /Seriously Fish|FishBase|Australian Museum|SAIAB|Catalog of Fishes|ScotCat|Aquarium of the Pacific|ANGFA/.test(line));
+  assert.ok(namedSourceLines.every(line => line.includes('sources:') || line.includes('label:')), 'Source names must appear only in bottom References entries');
+  assert.equal(entries.find(entry => entry.id === 'sturisoma-panamense').water, 'Freshwater');
 });
