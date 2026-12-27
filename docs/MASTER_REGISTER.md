@@ -1238,10 +1238,19 @@ The required fish information is the user's exact four-section checklist recorde
 - Regression coverage now prevents L172 from being reattached to the L142 record. No new fish record was added and the canonical inventory remains 759.
 
 ## Pleco duplicate-name and identity audit — 27 December 2026
-- **Scope:** reviewed all 535 pleco/suckermouth-catalogue rows in the GitHub fish register, including repeated display names with and without L/LDA codes, and compared candidate identities against specialist L-number and locality references.
+- **Scope:** reviewed all 534 pleco/suckermouth-catalogue rows in the GitHub fish register, including repeated display names with and without L/LDA codes, and compared candidate identities against specialist L-number and locality references.
 - **Canonical merges applied:** L127/L207 are one *Peckoltia lujani* listing; L240/L241 are one Orinoco Vampire Pleco listing, with the reported pattern/locality uncertainty retained in the research notes.
 - **Inventory:** one duplicate L241 row removed; canonical fish inventory is now 758 (freshwater 700, brackish 16, marine 7, water-type pending 54).
 - **Corrections applied:** L043/L045 receive distinct Mana/Cacao names; L136 is labelled Demini Angelicus to distinguish it from L004; L461/L462 retain distinct locality names; L381 corrected to *Cochliodon* sp.; L227/L229 corrected to *Cochliodon* sp.; LDA93 corrected to Purus Bristlenose; L234 separated from *Megalancistrus parananus* L113 and identified provisionally as *Megalancistrus* sp.; repeated Jari, Jatapu, Madeira, Recife, Saucipata and Tapajós display names now include their distinct codes.
 - **Not merged:** L043/L045, L461/L462, L048/L133, L319/L323/L324, L429/L489, L405/L498, LDA11/LDA24, L511/L512, LDA62/LDA87, L213/L309 and L530/LDA93 remain distinct because locality, code, morphology or source evidence does not establish identity. Similar genus-level names alone are not merge evidence.
 - **Research cautions:** L136c remains grouped as a searchable L136 variant but source disagreement is retained; L158 remains separate because similarity is not a confirmed synonym. L240/L241 are consolidated as one trade identity while the reported phenotype distinction remains documented.
 - **Verification required:** run the complete regression suite, type-check, production build, GitHub Pages publication, published-bundle inventory/alias checks and Chromium smoke test before marking deployment complete.
+
+
+### Common-name-first pleco display and L413/L416 identity consolidation — 27 December 2026
+
+- **Display rule applied:** catalogue list rows now show common names only. Scientific names remain visible within each individual fish profile; search still matches scientific names and aliases.
+- **Confirmed identity merge:** L413 and L416 are both associated with *Chaetostoma orientale*. The 2022 species description records the species from the Maicuru and Seiko rivers. AA now uses one canonical record, `pleco-l413`, displayed as **Oriental Rubbernose Pleco**; L413 and L416 both search to that record. Historical locality/provenance is retained in the research notes rather than represented as two species listings.
+- **Inventory change:** 758 → 757 canonical fish listings; pleco/suckermouth rows 534 → 533. Freshwater assignment count 699, brackish 16, marine 7, water-type pending 54 (water-type counts are not mutually exclusive).
+- **No broad genus-level merging:** repeated provisional labels such as *Ancistrus* sp., *Hypancistrus* sp. and *Panaqolus* sp. remain separate where the scientific name does not establish a species-level identity.
+- **Verification:** regression tests, production build, GitHub Pages publication, live inventory/alias checks and Chromium rendering must all pass before this checkpoint is marked Completed & verified.
