@@ -147,3 +147,23 @@ The existing Tiger Pleco record now has a 12-section research draft. L002 and L0
 - Aquarium Glaser — *Panaqolus* sp. L2: https://www.aquariumglaser.de/en/10-catfishes/panaqolus-sp-l2-2/
 - Catfish Codex — *Panaqolus* sp. L2/L74: https://catfishcodex.com/page-one/panaqolus/panaqolus-sp-l2-l74/
 - Tropical Fish Site — Tiger Peckoltia L002: https://www.tropicalfishsite.com/tiger-peckoltia-panaque-sp-l002/
+
+
+## Kieser Pleco L003 — research reconciliation — 27 December 2026
+
+- **Canonical identity:** Kieser Pleco, `Baryancistrus` sp. L003, from the Rio Tocantins drainage near Cametá, Pará, Brazil. Do not assign a binomial or merge with `Baryancistrus niveatus` (L026).
+- **Adult size:** specialist sources report approximately 25 cm and approximately 30 cm total length. AA records the range rather than choosing one as definitive.
+- **Water:** temperature recommendations range from 24–30°C; 26–29°C is a practical overlap. pH reports vary from 5.5–7.5 to 6.5–7.2. GH, KH and TDS remain unverified.
+- **Aquarium:** Welsfans lists 150 cm aquarium length. Treat as a starting reference, not a universal minimum; footprint, filtration, oxygenation and shelter matter.
+- **Behaviour and feeding:** adult Baryancistrus can be highly territorial, especially with other Baryancistrus. L003 diet references describe a predominantly vegetarian grazer; frozen animal foods are supplementary.
+- **Sexing:** mature males are reported to have a broader/longer head and longer pectoral-fin spines. No reliable sex-specific adult body-size difference established.
+- **Breeding and lifespan:** no dependable L003-specific captive breeding details or lifespan figure established in this review.
+- **Legal:** the Brazilian 2012 positive list is historical export context only; it does not determine current South African legal status.
+
+### L003 source list
+
+- ScotCat — Baryancistrus sp. L003: https://www.scotcat.com/loricariidae/baryancistrus_l03.htm
+- Welsfans — Baryancistrus sp. L003: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=82
+- L-Welse — Baryancistrus sp. L003: https://www.l-welse.com/reviewpost/showproduct.php/product/12
+- Brazilian IBAMA — 2012 ornamental freshwater fish positive list: https://www.gov.br/ibama/pt-br/centrais-de-conteudo/arquivos/arquivos-pdf/ini-20mpa-mma-20n01-2012-20-20peixes-20ornamentais-20continentais-pdf
+- Save the Little Fish — Kieser Pleco L003: https://savethelittlefish.org/species/L003/

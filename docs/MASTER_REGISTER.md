@@ -1173,3 +1173,14 @@ The required fish information is the user's exact four-section checklist recorde
 - **References presentation:** Each profile keeps its source list at the bottom only. Source names and citations are not repeated in profile fields or bullets; each source is listed once per profile. The internal cross-reference register records source URLs separately.
 - **Files changed:** `src/data/aquarium-catalog.ts`, `src/data/fish-research-profiles.ts`, `docs/FISH_PROFILE_CLEARANCE_REGISTER_2026-12-26.md`, `research/catalogue/references/pleco-l-number-reference.md`, `verification/fish-catalogue-population.test.cjs`, and `.github/workflows/deploy.yml`.
 - **Verification state — completed & verified:** Source-level inventory reconciliation confirms 760 rows, 760 unique IDs and names, no duplicate profile keys, and the expected water-type counts. GitHub Actions run #1471 for source commit `b1804e935c88e825d8e631a2e2512ebec45d60a7` passed the regression and catalogue-population tests, type-check, production build, GitHub Pages deployment, live-site/bundle/inventory/deployed-commit checks, and Chromium launch of the published app. The verified live app is https://spanseg-gif.github.io/AA/.
+
+
+### Pleco research checkpoint — Kieser Pleco L003 — 27 December 2026
+
+- **Research applied:** Existing canonical listing `pleco-l003` enriched in `src/data/fish-research-profiles.ts`; no new fish row created. Identity remains `Baryancistrus` sp. L003.
+- **Applied profile:** 12 research sections contain notes. Feeding includes ten separately labelled fields for adults, juveniles, fry, food types, method, portions, community access, leftovers, underfeeding and overfeeding.
+- **Evidence and uncertainty:** Adult size sources differ (approximately 25 cm versus 30 cm total length); temperature and pH ranges also vary. A 150 cm tank length is a published starting recommendation, not a universal minimum. Breeding, lifespan, hardness/TDS targets and South African legal status remain unresolved.
+- **Identity safeguard:** L003 is not merged with Baryancistrus niveatus (L026), a separate look-alike.
+- **Catalogue inventory:** remains 760 unique fish IDs and 760 unique common-name listings; no new listing was created.
+- **Status:** Implemented, pending automated build, deployment and live verification.
+- **References:** ScotCat L003; Welsfans L003 database; L-Welse L003; Brazilian IBAMA 2012 ornamental-fish list; Save the Little Fish L003. Source names remain in the profile References list only.

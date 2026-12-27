@@ -355,3 +355,13 @@ test("Adolfo's Cory size and aquarium footprint guidance is concise and not dupl
   assert.ok(!/3\. Aquarium size and environment', notes: \[[^\]]*adultSizeAndFootprint/.test(adolfo), "Aquarium category must not repeat the adult-size summary");
   assert.ok(app.includes("3: isCorydoradinaeProfile ? [] : [['Aquarium size and usable footprint', profile.adultSizeAndFootprint]]"), "Corydoradinae profiles must use their dedicated aquarium-footprint notes rather than repeating adult size");
 });
+
+
+test('Kieser Pleco L003 has a researched 12-section profile and ten distinct feeding fields', () => {
+  assert.match(data, /'pleco-l003': \\{/);
+  assert.match(data, /Kieser Pleco — Baryancistrus sp\\. L003/);
+  for (const label of ['Adult feeding frequency:', 'Juvenile feeding frequency:', 'Fry feeding frequency:', 'Suitable food types:', 'Feeding behaviour and method:', 'Portion sizes:', 'Feeding access in community aquariums:', 'Leftover food and removal:', 'Signs of underfeeding:', 'Signs of overfeeding:']) {
+    assert.ok(data.includes(label), 'Missing L003 feeding field: ' + label);
+  }
+  assert.match(catalogue, /'pleco-l003': \\['Kieser Pleco', 'Kaiser Pleco', 'L003'\\]/);
+});
