@@ -776,5 +776,6 @@ Added a dedicated **Outstanding Work** navigation entry and Project Progress pag
 - [x] Inconspicuous Blue-eye explicitly marked unsuitable for routine community stocking because captive husbandry evidence is inadequate.
 - [x] Updated the canonical register, runtime inventory guard, deployment bundle check and regression test from 762 to 765 rows.
 - [x] Reserved photo slots increased by three; no new image assignments were made because exact-identity reuse rights were not verified.
-- [ ] Build, regression tests, Pages deployment, live inventory/deployed-commit checks and Chromium verification remain pending.
-- Status: **Implemented not yet verified**. Source module: `src/data/brackish-fish-research-batch-05.ts`.
+- [x] Regression tests passed (43/43), TypeScript/Vite build passed, GitHub Pages publication passed, live site/bundle/inventory/deployed-commit checks passed, and Chromium launch verification passed.
+- [x] Deployment verified in [GitHub Actions run #1692](https://github.com/spanseg-gif/AA/actions/runs/52170613598) for source commit `4a2506b92ce36a8b3e5f327a271775ecb807d205`.
+- Status: **Completed & verified**. Source module: `src/data/brackish-fish-research-batch-05.ts`. The 16-item Brackish round remains in progress; three research items are completed so far.
