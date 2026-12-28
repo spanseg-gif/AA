@@ -1853,5 +1853,49 @@
     "imageTargetScientificName": "Toxotes microlepis",
     "imageReviewedAt": "2026-12-28",
     "imageNotes": "Close congener comparison candidate only. The photograph depicts Toxotes jaculatrix, not Toxotes microlepis. Display only with the explicit lookalike-pending-authorisation label; compare diagnostic features and obtain final authorisation before treating it as the species image."
+  },
+  "haludaria-fasciata": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Haludaria_fasciata_by_irvin_calicut_2015.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Haludaria_fasciata_by_irvin_calicut_2015.jpg",
+    "imageCredit": "Irvin calicut",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageStatus": "needs_review",
+    "imageMatchType": "exact",
+    "imageTargetScientificName": "Haludaria fasciata",
+    "imageReviewedAt": "2026-12-28",
+    "imageNotes": "Exact species name is identified in the Commons description and the historical combination Puntius fasciatus is explicitly listed as a synonym. Provisional source candidate; visual review and final authorisation pending. Creator Irvin calicut; CC BY-SA 4.0."
+  },
+  "puntigrus-tetrazona": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Puntius_tetrazona_%28aka%29.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Puntius_tetrazona_(aka).jpg",
+    "imageCredit": "André Karwath (Aka)",
+    "imageLicense": "CC BY-SA 2.5",
+    "imageStatus": "needs_review",
+    "imageMatchType": "exact",
+    "imageTargetScientificName": "Puntigrus tetrazona",
+    "imageReviewedAt": "2026-12-28",
+    "imageNotes": "The source caption identifies Tiger barb as Puntius tetrazona, the former generic combination for the catalogue taxon Puntigrus tetrazona. Provisional exact-taxon candidate subject to taxonomic synonym confirmation and visual review; creator André Karwath (Aka), CC BY-SA 2.5."
+  },
+  "herotilapia-multispinosa": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Herotilapia_multispinosa.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Herotilapia_multispinosa.jpg",
+    "imageCredit": "Klaus Rudloff",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageStatus": "needs_review",
+    "imageMatchType": "exact",
+    "imageTargetScientificName": "Herotilapia multispinosa",
+    "imageReviewedAt": "2026-12-28",
+    "imageNotes": "Commons file description identifies Herotilapia multispinosa. Provisional exact-taxon source candidate; visual review and final authorisation pending. Creator Klaus Rudloff; CC BY-SA 4.0."
+  },
+  "betta-splendens": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bettasplendens.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Bettasplendens.jpg",
+    "imageCredit": "Funfood",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageStatus": "needs_review",
+    "imageMatchType": "exact",
+    "imageTargetScientificName": "Betta splendens",
+    "imageReviewedAt": "2026-12-28",
+    "imageNotes": "Commons file description identifies Betta splendens in a home aquarium. Provisional exact-taxon source candidate; visual review and final authorisation pending. Creator Funfood; CC BY-SA 3.0."
   }
 }
