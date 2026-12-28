@@ -301,7 +301,7 @@ const registeredFishAliasOverrides: Record<string, string[]> = {
   'pleco-l412': ['L412', 'Jauaru Rubbernose Pleco', 'Chaetostoma sp. L412'],
   'pleco-l414': ['L414', 'Curua Rubbernose Pleco', 'Chaetostoma sp. L414'],
   'pleco-l415': ['L415', 'Paru Mountain Pleco', 'Chaetostoma cf. orientale L415'],
-  'pleco-l417': ['L417', 'Oligancistrus sp. L417', 'Oligancistrus cf. punctatissimus']
+  'pleco-l417': ['L417', 'Oligancistrus sp. L417', 'Oligancistrus cf. punctatissimus'],
   'pleco-l413': ['Oriental Rubbernose Pleco', 'Maicuru Rubbernose Pleco', 'Xingu Rubbernose Pleco', 'L413', 'L416'],
   'pleco-l265': ['Orange-fringed Tapajós Peckoltia', 'L265', 'LDA84'],
   'hypancistrus-zebra': ['Zebra Pleco', 'Imperial Pleco', 'L046', 'L098'],
