@@ -1726,5 +1726,5 @@ Research safeguards:
 
 **Inventory effect:** all ten IDs were confirmed as existing entries in the active `Complete fish inventory` section. This is a profile-only update; canonical fish-row count and water-type assignments are unchanged. Image verification remains outstanding for these entries.
 
-**Status:** Implemented; automated regression, build, deployment and live verification pending. Do not mark Completed & verified until the GitHub Actions workflow and deployed application checks pass.
+**Status:** **Completed & verified.** GitHub Actions deployment workflow [#1901](https://github.com/spanseg-gif/AA/actions/runs/52259311878) passed all 62 regression tests, TypeScript/application build, GitHub Pages publication, live inventory and exact deployed-commit verification, and Chromium rendering. Deployed commit: `e43a515dedbff3699cd74ed0428eb1b55a500e92`. The workflow confirmed all 820 canonical fish names and IDs, 737 freshwater assignments, 83 brackish assignments, 51 marine assignments and 54 water-type-pending entries. The ten batch IDs are present in the active inventory and profile integration. No images were cleared; image verification and South African legal checks remain outstanding as stated above.
 
