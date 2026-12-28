@@ -1676,9 +1676,9 @@ All ten profiles use the shared helper, including ten distinct Feeding fields, b
 **Status:** Implemented on the research branch; tests, type-check, production build, deployment and live verification pending.
 
 
-## Pleco research batch — next ten outstanding canonical identities (28 December 2026)
+## Pleco research audit — ten existing canonical identities (28 December 2026)
 
-Ten existing canonical pleco records have received common-name-first research drafts in `src/data/fish-research-profiles.ts`:
+Ten existing catalogue identities were reviewed and updated in `src/data/fish-research-profiles.ts`. Nine had no prior detailed profile draft; L039 already had a researched draft and its profile was revised rather than counted as a new researched identity:
 
 - **Gainsboro Pleco** — L012/L013 — *Ancistomus feldbergae*; L013 remains the juvenile-form alias, while L163 is kept separate.
 - **Common Pleco** — L021/L023 — *Pterygoplichthys pardalis*.
@@ -1695,6 +1695,6 @@ Ten existing canonical pleco records have received common-name-first research dr
 
 All ten drafts contain the 12-section research structure, ten distinct Feeding fields, bottom-only References, community verdicts/reasons, unresolved evidence and unverified South African legal status. Large adult sizes and specialist habitat requirements are stated conservatively. L034 and L031 include conservation cautions. No images were assigned or cleared; no new catalogue rows or water-type assignments were created.
 
-**Inventory:** 520 canonical pleco listings. Before this batch: 223 researched drafts and 297 outstanding. After these ten: **233 researched drafts and 287 outstanding**. These counts exclude placeholder-only records and do not treat alias/queue rows as canonical listings.
+**Inventory:** 520 canonical pleco listings. Before this batch: 223 distinct researched profiles and 297 outstanding. After this batch: **232 distinct researched profiles and 288 outstanding** (net change: +9). L039 was already included in the before count and is not counted twice. These counts exclude placeholder-only records and do not treat alias/queue rows as canonical listings.
 
-**Status:** Implemented not yet verified. Build, regression tests, deployment and live profile checks are pending.
+**Status:** Completed & verified for code build and GitHub Pages publication. Workflow #1879 (`52257907035`) passed build, regression/catalogue tests, publication, live bundle/inventory/deployed-commit verification and Chromium launch. Research-count correction is recorded separately; this does not clear images or establish completion of every unresolved field.
