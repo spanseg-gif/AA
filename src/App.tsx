@@ -1,4 +1,5 @@
 import { createContext, useContext, useEffect, useMemo, useState } from 'react';
+import { GENERATED_CATALOGUE_IMAGES } from './data/generated-catalogue-images';
 import {
   Fish, Leaf, Search, Shell, Waves, ChevronRight, Droplets,
   Menu, X, Sparkles, FlaskConical, AlertCircle, ArrowLeft, HeartPulse,
@@ -121,21 +122,29 @@ type CatalogueImageOverride = {
 };
 
 function withImageOverride(record: CanonicalCatalogueRecord, override?: CatalogueImageOverride): CanonicalCatalogueRecord & { imageNotes?: string; imageStatus?: string } {
-  if (!override) return record as CanonicalCatalogueRecord & { imageNotes?: string; imageStatus?: string };
-  const imageStatus = override.image_kind === 'ai_generated'
-    ? 'generated_ai_pending_visual_review'
-    : override.match_type === 'lookalike'
-      ? 'lookalike_pending_authorisation'
-      : 'needs_review';
-  return {
-    ...record,
-    imageUrl: override.public_url,
-    imageSourceUrl: override.source_url || '',
-    imageCredit: override.attribution,
-    imageLicense: override.licence_name,
-    imageStatus,
-    imageNotes: override.notes || '',
-  } as CanonicalCatalogueRecord & { imageNotes?: string; imageStatus?: string };
+  if (override) {
+    const imageStatus = override.image_kind === 'ai_generated'
+      ? 'generated_ai_pending_visual_review'
+      : override.match_type === 'lookalike'
+        ? 'lookalike_pending_authorisation'
+        : 'needs_review';
+    return {
+      ...record,
+      imageUrl: override.public_url,
+      imageSourceUrl: override.source_url || '',
+      imageCredit: override.attribution,
+      imageLicense: override.licence_name,
+      imageStatus,
+      imageNotes: override.notes || '',
+    } as CanonicalCatalogueRecord & { imageNotes?: string; imageStatus?: string };
+  }
+
+  const generatedImage = GENERATED_CATALOGUE_IMAGES[record.id]
+    || (/^farlowella(?:\s|$)/i.test(record.scientificName || '') ? GENERATED_CATALOGUE_IMAGES['farlowella-genus'] : undefined);
+  if (generatedImage) {
+    return { ...record, ...generatedImage } as CanonicalCatalogueRecord & { imageNotes?: string; imageStatus?: string };
+  }
+  return record as CanonicalCatalogueRecord & { imageNotes?: string; imageStatus?: string };
 }
 
 function FishPhotoSlot({ record, compact = false }: { record: CanonicalCatalogueRecord & { imageNotes?: string; imageStatus?: string }; compact?: boolean }) {
