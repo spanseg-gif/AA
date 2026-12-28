@@ -8530,7 +8530,7 @@ FISH_RESEARCH_PROFILES["pleco-l443"] = createPlecoResearchDraft({
 
 FISH_RESEARCH_PROFILES["pleco-l445"] = createPlecoResearchDraft({
   id: "pleco-l445", reviewedOn: "2026-12-28",
-  identification: "Joropo Rubbernose Pleco — *Chaetostoma joropo* Ballen, Urbano-Bonilla & Maldonado-Ocampo, 2016; L445. Older trade names include Villavicencio I, Río Meta and L187a; the withdrawn/reused L148 label must not be treated as its current identity.",
+  identification: "Joropo Rubbernose Pleco — *Chaetostoma joropo* Ballen, Urbano-Bonilla & Maldonado-Ocampo, 2016; L445. Older trade names include Villavicencio I, Río Meta and L187a; the withdrawn/reused L148 label must not be treated as its current identity. Some specialist databases continue to treat L187a as an undescribed *Chaetostoma* form; AA retains the earlier L445 consolidation, but individual specimens should be checked by locality and diagnostic features.",
   adultSizeAndFootprint: "Size sources differ: specialist records report approximately 20 cm total length with 124.7 mm documented standard length, while other aquarium sources commonly give 12–15 cm. A 120 cm aquarium reference is listed; do not use the smaller trade estimate as a guaranteed maximum.",
   originAndHabitat: "Clearwater tributaries of the Rio Meta basin in Colombia, including the Güejar, Caja, Cusiana, Purare and Tocoragua systems. Rocky, fast-flowing habitat is characteristic of the genus.",
   waterAndStability: "Reported temperature spans 23–30°C and pH 7.0–8.5 in the L-number record; other specialist care sources recommend 23–27°C. Preserve the disagreement and prioritise verified locality and high oxygen.",
