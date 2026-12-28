@@ -2077,16 +2077,6 @@
     "imageIdentityStatus": "unconfirmed",
     "imageNotes": "Wikimedia Commons file description labels this as Brachygobius doriae. The photographer's label is retained as a lead, not treated as proof of species identity. Display provisionally for visual review; compare diagnostic features and move or replace if misidentified."
   },
-  "gobioides-broussonnettii": {
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Dragon_Goby.jpg?width=900",
-    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Dragon_Goby.jpg",
-    "imageCredit": "CartoonFreak666",
-    "imageLicense": "CC BY-SA 3.0",
-    "imageStatus": "needs_review",
-    "imageReviewedAt": "2026-12-28",
-    "imageIdentityStatus": "unconfirmed",
-    "imageNotes": "Wikimedia Commons file description labels this as Gobioides broussonnetii (dragon goby). The supplied label is not independently taxonomically confirmed. Display provisionally for visual review; move or replace if the specimen is misidentified."
-  },
   "monodactylus-sebae": {
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/A_photo_of_an_Monodactylus_sebae.jpg?width=900",
     "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:A_photo_of_an_Monodactylus_sebae.jpg",
@@ -2206,5 +2196,15 @@
     "imageReviewedAt": "2026-12-28",
     "imageIdentityStatus": "unconfirmed",
     "imageNotes": "Wikimedia Commons caption identifies this as Terapon jarbua. The author released the file under CC0 1.0. Retain the caption as a lead, not proof of species identity; display provisionally for visual review."
+  },
+  "gobioides-broussonnetii": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Dragon_Goby.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Dragon_Goby.jpg",
+    "imageCredit": "CartoonFreak666",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-28",
+    "imageIdentityStatus": "unconfirmed",
+    "imageNotes": "Wikimedia Commons file description labels this as Gobioides broussonnetii (dragon goby). The supplied label is not independently taxonomically confirmed. Display provisionally for visual review; move or replace if the specimen is misidentified."
   }
 }
