@@ -1265,23 +1265,7 @@ const CATALOGUE_DETAILED_PROFILES_SOURCE: Record<string, CatalogueDetailedProfil
     imageNotes: 'An exact Border barb photograph is listed on FishBase and credited to J.A. Cambray. FishBase explicitly states that copyright remains with the photographer/institute and reuse requires permission. Do not display or download the image until permission is granted. No sufficiently close reusable lookalike was approved.',
     imageStatus: 'permission_required'},
 
-  'pangio-myersi': {
-    imageUrl: '/AA/images/catalogue/myers-giant-kuhli-loach-magnific.svg',
-    imageSourceUrl: 'https://www.magnific.com/app/creation/IfVqDvltvE',
-    imageCredit: 'AI-generated with Magnific (P-Image Ideogram)',
-    imageLicense: 'AI-generated artwork — Magnific account terms apply; not a documentary photograph',
-    imageStatus: 'generated_ai_pending_visual_review',
-    imageReviewedAt: '2026-12-28',
-    imageNotes: 'User-approved AI-generated illustration created with Magnific on 2026-12-28 using P-Image Ideogram. Intended for Myers\' giant kuhli loach (Pangio myersi). This is artwork, not a real photograph; species identity and fine diagnostic morphology are not independently verified. Keep replaceable and replace with a verified licensed photograph when available.'
-  },
-};
 
-const blankDetailedProfile: FishDetailedProfile = {
-  identification: '', origin: '', habitat: '', aquariumRequirements: '',
-  suitableTankmates: '', incompatibleSpecies: '', commonProblems: '',
-  communitySuitability: { verdict: 'Conditional', reason: '' },
-  reproduction: { breedingConditions: '', eggsOrYoung: '', parentalCare: '' },
-  southAfricaStatus: '', researchStatus: '',
 };
 
 export const CATALOGUE_DETAILED_PROFILES: Record<string, CatalogueDetailedProfile> =
