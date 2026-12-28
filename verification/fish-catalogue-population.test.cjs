@@ -876,3 +876,49 @@ test('Pleco research batch L395–L406 enriches ten existing records with common
   assert.ok(catalogue.includes("'pleco-l406': ['Hystrix Cactus Pleco', 'L406']"), 'L406 searchable aliases missing');
   assert.equal(entries.some(entry => entry.id === 'pleco-l399' || entry.id === 'pleco-l400'), false, 'Do not invent L399 or L400 canonical records');
 });
+
+ 
+test('Pleco research batch L407–L417 enriches ten existing records, preserves L-number identity safeguards and includes all ten feeding fields', () => {
+  const profiles = [
+    ['pleco-l407', 'Giant Hystrix Cactus Pleco'],
+    ['pleco-l408', 'Patía Rubbernose Pleco'],
+    ['pleco-l409', 'Cauca Rubbernose Pleco'],
+    ['pleco-l410', 'Jari Hypancistrus'],
+    ['pleco-l411', 'Monte Dourado Pleco'],
+    ['pleco-l412', 'Jauari Rubbernose Pleco'],
+    ['pleco-l413', 'Oriental Rubbernose Pleco'],
+    ['pleco-l414', 'Curuá Rubbernose Pleco'],
+    ['pleco-l415', 'Paru Rubbernose Pleco'],
+    ['pleco-l417', 'Xingu Spectracanthicus'],
+  ];
+  const feedingFields = [
+    'Adult feeding frequency:',
+    'Juvenile feeding frequency:',
+    'Fry feeding frequency:',
+    'Suitable food types:',
+    'Feeding behaviour and method:',
+    'Portion sizes:',
+    'Feeding access in community aquariums:',
+    'Leftover food and removal:',
+    'Signs of underfeeding:',
+    'Signs of overfeeding:',
+  ];
+  for (const [id, commonName] of profiles) {
+    assert.ok(entries.some(entry => entry.id === id), 'Missing existing canonical pleco record ' + id);
+    const marker = 'FISH_RESEARCH_PROFILES["' + id + '"] = createPlecoResearchDraft(';
+    const start = data.indexOf(marker);
+    assert.notEqual(start, -1, 'Missing researched profile ' + id);
+    const next = data.indexOf('FISH_RESEARCH_PROFILES["', start + marker.length);
+    const profile = data.slice(start, next === -1 ? data.length : next);
+    assert.ok(profile.includes(commonName), 'Profile must lead with common name ' + commonName);
+    for (const field of feedingFields) assert.ok(profile.includes(field), id + ' is missing feeding field ' + field);
+    assert.ok(profile.includes('"southAfricaLegal"') && profile.includes('has not been verified'), id + ' must keep South African legal status explicitly unverified');
+    assert.ok(profile.includes('"sources"'), id + ' must keep source references in its References data');
+  }
+  assert.equal(entries.some(entry => entry.id === 'pleco-l416'), false, 'L416 must remain an alias, not a separate canonical record');
+  assert.ok(catalogue.includes("'pleco-l413': ['Oriental Rubbernose Pleco', 'Maicuru Rubbernose Pleco', 'Xingu Rubbernose Pleco', 'L413', 'L416']"), 'L413/L416 alias group must remain consolidated');
+  assert.ok(catalogue.includes("'pleco-l410': ['L410', 'Jari Hypancistrus (L410)', 'Hypancistrus sp. L410']"), 'L410 search aliases missing');
+  assert.ok(catalogue.includes("'pleco-l411': ['L411', 'Jari Hypancistrus', 'Jari Hypancistrus (L411)', 'Hypancistrus sp. Monte Dourado']"), 'L411/Monte Dourado aliases missing');
+  assert.ok(entries.some(entry => entry.id === 'pleco-l410' && entry.name === 'Jari Hypancistrus'), 'L410 should use common name without L-number in the heading');
+  assert.ok(entries.some(entry => entry.id === 'pleco-l411' && entry.name === 'Monte Dourado Pleco'), 'L411 should use its common trade name');
+});

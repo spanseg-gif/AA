@@ -695,8 +695,8 @@ Sources: [ScotCat — L142/LDA033](https://www.scotcat.com/loricariidae/baryanci
 - **Jari Baryancistrus (L323)** — *Baryancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l323`
 - **Jari Baryancistrus (L324)** — *Baryancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l324`
 - **Jari Cactus Pleco** — *Pseudacanthicus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l343`
-- **Jari Hypancistrus (L410)** — *Hypancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l410`
-- **Jari Hypancistrus (L411)** — *Hypancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l411`
+- **Jari Hypancistrus** — *Hypancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l410`
+- **Monte Dourado Pleco** — *Hypancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l411`
 - **Jari Leporacanthicus** — *Leporacanthicus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l326`
 - **Jari Peckoltia (L493)** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l493`
 - **Jari Zebra Pleco** — *Hypancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l316`

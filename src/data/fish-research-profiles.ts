@@ -6937,3 +6937,560 @@ FISH_RESEARCH_PROFILES["pleco-l406"] = createPlecoResearchDraft({
     "Signs of overfeeding: Persistent leftovers, bloating, excess waste, fouled substrate or deteriorating water quality."
   ]
 });
+
+
+// Pleco research batch L407–L417 (L416 remains an alias of L413).
+FISH_RESEARCH_PROFILES["pleco-l407"] = createPlecoResearchDraft({
+  "id": "pleco-l407",
+  "reviewedOn": "2026-12-28",
+  "identification": "Giant Hystrix Cactus Pleco — *Acanthicus* sp. aff. *hystrix* (L407). This is a provisional trade identification from the Rio Branco/Rio Takutu region. Keep it separate from L406 (*Pseudacanthicus cf. hystrix*) and from named *Acanthicus hystrix* records; similar use of “hystrix” does not establish the same species.",
+  "adultSizeAndFootprint": "Specialist L-number records report up to about 120 cm total length and recommend an aquarium around 300 cm long. Treat this as an exceptionally large loricariid; do not use smaller estimates from related cactus plecos as an adult limit.",
+  "originAndHabitat": "Associated with the Rio Branco near Boa Vista and the Rio Takutu in Roraima, Brazil. The source accounts describe clear-water river habitat. Exact microhabitat and seasonal water chemistry are not established.",
+  "waterAndStability": "A specialist L-number record gives approximately 25–29°C and pH 5.5–7.5. Species-specific GH, KH and TDS limits are not established. Keep water clean, stable and highly oxygenated; these broad reported values are not a substitute for gradual acclimation.",
+  "flowOxygenSubstrate": "Requires a very large footprint, powerful biological filtration, high oxygenation and substantial stable rockwork. Provide large secure caves and open bottom area; all décor must be fixed against the strength and size of an adult fish.",
+  "socialBehaviour": "A very large, powerful fish with potential territorial behaviour around shelters. Specialist records allow individual or small-group keeping, but group housing would require an even larger system. Do not assume it is safe with small fish or invertebrates.",
+  "dietAndHealth": "Reported as omnivorous. Offer substantial plant and animal components rather than treating it as an algae-only grazer. Its eventual size and waste output make measured feeding, strong filtration and regular removal of uneaten food essential.",
+  "lifespanGrowthSourcing": "Reliable captive lifespan and growth-curve data are not established. Trade identity remains provisional and locality-linked. Availability in the aquarium trade does not establish lawful export or South African import permission.",
+  "breeding": "No verified L407-specific captive breeding protocol, clutch size, incubation period or fry-rearing schedule was found. Provide caves only as habitat provision; do not present breeding as established.",
+  "communitySuitability": {
+    "verdict": "No",
+    "reason": "Not suitable for routine community aquariums. Reported adult size reaches about 120 cm and the specialist footprint recommendation is around 300 cm. Its size, strength, bioload and potential predatory behaviour create unacceptable risks for ordinary community fish and invertebrates."
+  },
+  "southAfricaLegal": "Current South African import, possession, transport and invasive-species status has not been verified. Check current requirements before acquisition or movement; never release aquarium fish.",
+  "unresolved": [
+    "Confirm the taxonomic identity of the L407 trade form and its relationship, if any, to *Acanthicus hystrix*.",
+    "Verify the upper adult-size estimate and practical system dimensions from long-term captive records.",
+    "Obtain species-specific GH, KH, TDS, lifespan, growth and breeding evidence.",
+    "Confirm current Brazilian export and South African import requirements."
+  ],
+  "sources": [
+    {
+      "label": "Welsfans — Acanthicus sp. aff. hystrix L407",
+      "url": "https://www.suedamerikafans.de/en/wels-datenbank/wels-datenbank/?mode=show&id=237"
+    },
+    {
+      "label": "Welsfans — Acanthicus habitat overview",
+      "url": "https://www.suedamerikafans.de/en/wels-datenbank/welsgattung-uebersicht-habitate/?gattung_name=Acanthicus"
+    },
+    {
+      "label": "Welsfans — L-number index 401–500",
+      "url": "https://www.suedamerikafans.de/en/wels-datenbank/l-nummern/?db_lnr_bis=500&db_lnr_von=401"
+    },
+    {
+      "label": "L-Welse — L-number index, L407–L420",
+      "url": "https://l-welse.com/index.php?page=l5"
+    }
+  ],
+  "feedingNotes": [
+    "Adult feeding frequency: Start with one measured feeding daily; a second small feed may be appropriate for a large, active adult, but no L407-specific schedule has been established.",
+    "Juvenile feeding frequency: Offer two or three small meals daily during growth and adjust to body condition; a validated L407 juvenile schedule is unavailable.",
+    "Fry feeding frequency: No verified L407 captive fry schedule or first-food protocol was found.",
+    "Suitable food types: Use a varied omnivorous menu of quality sinking foods, vegetable matter and suitable animal foods such as insect larvae or crustacean-based foods.",
+    "Feeding behaviour and method: Place food on the bottom in more than one secure location and observe intake; do not rely on algae or natural biofilm to meet the needs of a fish this large.",
+    "Portion sizes: No measured L407 ration is published. Feed measured portions and adjust to body condition, growth and the substantial adult waste load.",
+    "Feeding access in community aquariums: Routine community stocking is unsuitable. In a specialist system, separate feeding stations are needed if more than one large bottom-dweller is present.",
+    "Leftover food and removal: Remove uneaten animal foods promptly and clear vegetable leftovers before they soften and foul the water.",
+    "Signs of underfeeding: Progressive thinning, a hollow abdomen, poor growth, reduced activity or repeated failure to reach food.",
+    "Signs of overfeeding: Persistent leftovers, bloating, excess faeces, fouled substrate or deteriorating water quality."
+  ]
+});
+
+FISH_RESEARCH_PROFILES["pleco-l408"] = createPlecoResearchDraft({
+  "id": "pleco-l408",
+  "reviewedOn": "2026-12-28",
+  "identification": "Patía Rubbernose Pleco — *Chaetostoma* sp. L408, recorded from the Río Patía in Nariño, Colombia. The described species *Chaetostoma patiae* is also associated with the Patía basin, but the available L-number sources do not confirm that every L408 trade specimen is *C. patiae*. Retain the provisional L408 identity rather than silently assigning that binomial.",
+  "adultSizeAndFootprint": "L-number databases report about 15 cm total length and a recommended aquarium around 100 cm long. *Chaetostoma patiae* from the same basin has been reported to reach about 23 cm total length; because L408 is not confirmed as that species, retain the size uncertainty and plan conservatively.",
+  "originAndHabitat": "The L408 trade form is associated with the Río Patía in Nariño, Colombia. The basin includes fast-flowing rivers and streams with rock and gravel substrates. The locality overlap with *C. patiae* is not, by itself, proof of taxonomic identity.",
+  "waterAndStability": "A dependable L408-specific temperature and pH range was not found. Do not borrow the 26–30°C range published for several Brazilian Chaetostoma L-numbers. Maintain clean, stable, highly oxygenated water and verify the source population before setting narrow targets.",
+  "flowOxygenSubstrate": "Provide strong circulation and high oxygenation, with smooth rocks, rounded gravel and secure crevices. Create both exposed grazing surfaces and sheltered resting areas; avoid sharp rock edges.",
+  "socialBehaviour": "Specialist L-number guidance recommends small groups but notes that individual keeping is possible. Exact minimum group size and conspecific aggression have not been quantified for L408. Provide multiple shelters and feeding surfaces.",
+  "dietAndHealth": "The species-specific diet is poorly documented. Related Chaetostoma are commonly treated as plant-oriented aufwuchs grazers; offer periphyton-like grazing surfaces, algae-based foods and vegetables, with occasional small invertebrate foods. Do not assume the fish will eat live aquarium plants.",
+  "lifespanGrowthSourcing": "Reliable L408 captive lifespan and growth curves are not established. The possible relationship to *C. patiae* remains unresolved; trade labels should retain L408 and locality information until diagnostic identification is available.",
+  "breeding": "No verified L408-specific captive breeding record, clutch size or fry protocol was found. Cave or crevice spawning is a genus-level possibility only and should not be presented as a confirmed L408 breeding method.",
+  "communitySuitability": {
+    "verdict": "Conditional",
+    "reason": "Potentially peaceful with suitable fish, but it needs a mature, strongly oxygenated, fast-flowing aquarium with extensive rockwork and bottom grazing space. The possible larger *C. patiae* identity makes adult size uncertain; avoid small tanks and aggressive bottom competitors."
+  },
+  "southAfricaLegal": "Current South African import, possession, transport and invasive-species status has not been verified. Check current requirements before acquisition or movement; never release aquarium fish.",
+  "unresolved": [
+    "Determine whether L408 is conspecific with *Chaetostoma patiae* or another Patía-basin species.",
+    "Resolve the adult-size uncertainty between the L408 trade estimate and the larger published size of *C. patiae*.",
+    "Obtain reliable L408-specific temperature, pH, hardness, diet and captive breeding observations.",
+    "Confirm current South African import and possession requirements."
+  ],
+  "sources": [
+    {
+      "label": "Welsfans — Chaetostoma sp. L408",
+      "url": "https://www.suedamerikafans.de/en/wels-datenbank/wels-datenbank/?mode=show&id=239"
+    },
+    {
+      "label": "Welsfans — Chaetostoma habitat overview",
+      "url": "https://www.suedamerikafans.de/en/wels-datenbank/welsgattung-uebersicht-habitate/?gattung_name=Chaetostoma"
+    },
+    {
+      "label": "Welsfans — Chaetostoma natural diet overview",
+      "url": "https://www.suedamerikafans.de/en/wels-datenbank/welsgattung-uebersicht-nahrung/?gattung_name=Chaetostoma"
+    },
+    {
+      "label": "FishBase — Chaetostoma patiae",
+      "url": "https://www.fishbase.org/summary/Chaetostoma-patiae"
+    },
+    {
+      "label": "Colombian Andes fish guide — Chaetostoma patiae distribution and ecology",
+      "url": "https://wwflac.awsassets.panda.org/downloads/peces_de_los_andes_de_colombia.pdf#page=148"
+    }
+  ],
+  "feedingNotes": [
+    "Adult feeding frequency: Offer a small plant-oriented meal daily and observe grazing; no L408-specific feeding schedule has been measured.",
+    "Juvenile feeding frequency: Provide two small feeds daily while growing, alongside continuous access to clean grazing surfaces; this is a practical starting point, not a species-specific trial.",
+    "Fry feeding frequency: No L408 captive fry schedule or first-food record was verified.",
+    "Suitable food types: Use algae-based sinking foods, spirulina wafers, blanched courgette or green vegetables and natural periphyton; occasional fine invertebrate foods can add variety.",
+    "Feeding behaviour and method: Provide broad smooth stones with biofilm and place sinking foods in sheltered areas where current does not immediately carry them away.",
+    "Portion sizes: No measured L408 ration is available. Offer small portions that are consumed within a few hours and adjust to body condition.",
+    "Feeding access in community aquariums: Provide several grazing and feeding points so faster or larger bottom fish cannot monopolise food.",
+    "Leftover food and removal: Remove uneaten vegetables before they soften and foul the substrate; siphon food trapped between stones.",
+    "Signs of underfeeding: A hollow abdomen, thinning behind the head, reduced grazing, poor growth or weak attachment to surfaces.",
+    "Signs of overfeeding: Uneaten wafers, swollen abdomen, excess faeces, trapped food decay or deteriorating water quality."
+  ]
+});
+
+FISH_RESEARCH_PROFILES["pleco-l409"] = createPlecoResearchDraft({
+  "id": "pleco-l409",
+  "reviewedOn": "2026-12-28",
+  "identification": "Cauca Rubbernose Pleco — *Chaetostoma* sp. L409, associated with the upper Río Cauca drainage in Colombia. Keep it separate from L408 from the Río Patía; the different L-number allocations and drainages are not evidence of synonymy.",
+  "adultSizeAndFootprint": "Specialist L-number sources report about 10 cm total length and recommend an aquarium around 80 cm long. A 24–29°C range is listed, but a species-specific pH range was not verified.",
+  "originAndHabitat": "Recorded from the upper Río Cauca drainage in Colombia. The genus is associated with flowing, oxygen-rich streams and rocky substrates; detailed L409 microhabitat measurements are limited.",
+  "waterAndStability": "A specialist L-number database gives 24–29°C. A reliable L409-specific pH, GH, KH or TDS range was not found. Maintain stable, clean and strongly oxygenated water rather than inventing a narrow pH target.",
+  "flowOxygenSubstrate": "Use steady to strong circulation, high oxygenation, rounded stones and gravel, and sheltered crevices. Leave open rock surfaces for grazing and avoid sharp décor.",
+  "socialBehaviour": "Small groups are recommended in specialist L-number guidance, while individual keeping is also reported as possible. A compulsory minimum group size and detailed territorial data are not established.",
+  "dietAndHealth": "The exact L409 diet has not been studied in detail. As a Chaetostoma, it is best managed as a likely plant-oriented aufwuchs grazer with algae, diatoms and biofilm foods, supplemented by vegetables and occasional small invertebrates. Do not rely on aquarium algae alone.",
+  "lifespanGrowthSourcing": "Reliable captive lifespan, growth curve and locality-specific sourcing records are limited. Retain the upper Río Cauca locality with the L409 identity and do not merge it with Patía or Brazilian Chaetostoma forms.",
+  "breeding": "No verified L409-specific captive breeding protocol or clutch data was found. Cave or crevice spawning is a genus-level possibility only; the L409 breeding pattern remains unresolved.",
+  "communitySuitability": {
+    "verdict": "Conditional",
+    "reason": "Its reported adult size is modest and it is generally regarded as compatible, but it still requires strong oxygenation, flowing water, rock surfaces and bottom space. Avoid slow-water community setups and aggressive bottom competitors."
+  },
+  "southAfricaLegal": "Current South African import, possession, transport and invasive-species status has not been verified. Check current requirements before acquisition or movement; never release aquarium fish.",
+  "unresolved": [
+    "Confirm the precise collection locality within the upper Río Cauca drainage.",
+    "Obtain a reliable species-specific pH, GH, KH and TDS range.",
+    "Verify detailed L409 diet, captive lifespan and breeding behaviour.",
+    "Confirm current South African import and possession requirements."
+  ],
+  "sources": [
+    {
+      "label": "Welsfans — Chaetostoma sp. L409",
+      "url": "https://www.suedamerikafans.de/en/wels-datenbank/wels-datenbank/?mode=show&id=242"
+    },
+    {
+      "label": "Welsfans — Chaetostoma habitat overview",
+      "url": "https://www.suedamerikafans.de/en/wels-datenbank/welsgattung-uebersicht-habitate/?gattung_name=Chaetostoma"
+    },
+    {
+      "label": "Welsfans — Chaetostoma natural diet overview",
+      "url": "https://www.suedamerikafans.de/en/wels-datenbank/welsgattung-uebersicht-nahrung/?gattung_name=Chaetostoma"
+    },
+    {
+      "label": "L-Welse — L-number index, L407–L420",
+      "url": "https://l-welse.com/index.php?page=l5"
+    }
+  ],
+  "feedingNotes": [
+    "Adult feeding frequency: Offer a measured plant-oriented meal daily; no L409-specific daily schedule has been experimentally established.",
+    "Juvenile feeding frequency: Use two or three small feeds daily during growth and keep clean grazing surfaces available.",
+    "Fry feeding frequency: No verified L409 captive fry schedule or first-food protocol was found.",
+    "Suitable food types: Algae and spirulina wafers, blanched courgette or other suitable vegetables, periphyton and occasional fine insect or crustacean foods.",
+    "Feeding behaviour and method: Place sinking foods on rock or substrate in sheltered current zones and observe actual grazing rather than assuming the fish is feeding on tank algae.",
+    "Portion sizes: No measured L409 ration is published. Start with small portions and adjust to body condition and uneaten food.",
+    "Feeding access in community aquariums: Provide multiple bottom feeding points and ensure the fish is not displaced by larger plecos or territorial catfish.",
+    "Leftover food and removal: Remove uneaten vegetables before decay and siphon food lodged between stones.",
+    "Signs of underfeeding: Hollow abdomen, thinning body, reduced grazing, poor growth or loss of attachment strength.",
+    "Signs of overfeeding: Uneaten wafers, bloating, excess waste, decaying food in crevices or declining water quality."
+  ]
+});
+
+FISH_RESEARCH_PROFILES["pleco-l410"] = createPlecoResearchDraft({
+  "id": "pleco-l410",
+  "reviewedOn": "2026-12-28",
+  "identification": "Jari Hypancistrus — *Hypancistrus* sp. L410 from the Rio Jari, Brazil. Keep L410 distinct from L411: both are Rio Jari Hypancistrus trade allocations, but they have separate L-numbers and no verified synonymy.",
+  "adultSizeAndFootprint": "Specialist L-number sources report about 15 cm total length and recommend an aquarium around 100 cm long. A reported temperature range is 25–29°C and pH 5.5–7.0. These are broad husbandry references, not proven wild tolerance limits.",
+  "originAndHabitat": "Recorded from the Rio Jari in the Amapá/Pará region of Brazil. Specialist accounts describe clear-water habitat. Exact microhabitat, seasonal flow and wild water chemistry are incompletely documented.",
+  "waterAndStability": "A specialist L-number record gives 25–29°C and pH 5.5–7.0. Reliable species-specific GH, KH and TDS targets are not established. Maintain clean, stable, warm and well-oxygenated water.",
+  "flowOxygenSubstrate": "Provide strong biological filtration, high oxygenation and steady circulation with calmer cave refuges. Use smooth stones, secure caves and driftwood; avoid unstable rock piles and trapped debris.",
+  "socialBehaviour": "Specialist guidance recommends small-group keeping and notes that individual keeping is possible. Hypancistrus can be shy and cave-focused; provide more than one retreat and monitor competition. Avoid mixing unverified Hypancistrus forms where hybridisation risk has not been ruled out.",
+  "dietAndHealth": "Hypancistrus are omnivores with a marked animal-protein tendency. Offer quality sinking foods, insect larvae, crustacean-based foods and modest vegetable matter. Juveniles may accept more plant matter than adults; do not treat L410 as an algae-only grazer.",
+  "lifespanGrowthSourcing": "Reliable L410-specific captive lifespan and growth curves are limited. It remains an undescribed L-number trade form from the Rio Jari. Trade availability does not establish legal export or South African import permission.",
+  "breeding": "Captive breeding has been reported for L410, but a detailed, independently verified clutch size, incubation time and fry-rearing protocol was not located. Cave spawning is consistent with Hypancistrus; do not infer a precise breeding schedule from genus-level information.",
+  "communitySuitability": {
+    "verdict": "Conditional",
+    "reason": "Potentially peaceful with appropriately sized fish, but it needs a warm, clean, oxygen-rich clearwater aquarium with caves and bottom feeding access. Its specialist 100 cm footprint recommendation and possible hybridisation concerns make it unsuitable for casual mixed-Hypancistrus stocking."
+  },
+  "southAfricaLegal": "Current South African import, possession, transport and invasive-species status has not been verified. Check current requirements before acquisition or movement; never release aquarium fish.",
+  "unresolved": [
+    "Confirm the diagnostic differences between L410 and L411 and preserve their separate L-number identities.",
+    "Verify the exact wild pH, conductivity and hardness range for the Rio Jari population.",
+    "Obtain detailed, independently verified L410 captive breeding and fry-rearing observations.",
+    "Confirm current South African import and possession requirements."
+  ],
+  "sources": [
+    {
+      "label": "Welsfans — Hypancistrus sp. L410",
+      "url": "https://www.suedamerikafans.de/en/wels-datenbank/wels-datenbank/?mode=show&id=244"
+    },
+    {
+      "label": "Welsfans — L-number index 401–500",
+      "url": "https://www.suedamerikafans.de/en/wels-datenbank/l-nummern/?db_lnr_bis=500&db_lnr_von=401"
+    },
+    {
+      "label": "Welsfans — Hypancistrus feeding overview",
+      "url": "https://www.suedamerikafans.de/en/fuetterung-von-l-welsen/"
+    },
+    {
+      "label": "L-Welse — L-number index, L407–L420",
+      "url": "https://l-welse.com/index.php?page=l5"
+    }
+  ],
+  "feedingNotes": [
+    "Adult feeding frequency: Offer one or two small meals daily, with the larger share of food animal-based; a validated L410-specific schedule is unavailable.",
+    "Juvenile feeding frequency: Provide two or three small feeds daily while growing and observe whether all fish reach the food.",
+    "Fry feeding frequency: Captive breeding is reported, but no reliable L410-specific first-food frequency was verified; use several tiny meals if fry are obtained.",
+    "Suitable food types: Use quality sinking omnivore foods, insect larvae, small crustacean foods and modest vegetable matter; do not rely on algae wafers alone.",
+    "Feeding behaviour and method: Place food near sheltered caves and observe intake after lights dim as well as during daylight; remove dominant fish from feeding spots if necessary.",
+    "Portion sizes: No measured L410 ration is published. Feed small portions that are consumed promptly and adjust to body condition.",
+    "Feeding access in community aquariums: Provide multiple low-flow feeding points so shy fish can feed without competition from larger bottom-dwellers.",
+    "Leftover food and removal: Remove uneaten frozen or animal foods promptly and siphon debris from caves and rockwork.",
+    "Signs of underfeeding: Hollow abdomen, loss of body condition, poor growth, hiding during feeding or repeated failure to reach food.",
+    "Signs of overfeeding: Persistent food remains, bloating, excessive waste, fouled caves or deterioration in water quality."
+  ]
+});
+
+FISH_RESEARCH_PROFILES["pleco-l411"] = createPlecoResearchDraft({
+  "id": "pleco-l411",
+  "reviewedOn": "2026-12-28",
+  "identification": "Monte Dourado Pleco — *Hypancistrus* sp. L411. Before the L-number was assigned, this form was often traded as *Hypancistrus* sp. “Monte Dourado”. It comes from the Rio Jari like L410 but is a separate L-number allocation; do not merge the two.",
+  "adultSizeAndFootprint": "Specialist records report about 15 cm total length and recommend an aquarium around 100 cm long. A general L-number range is 25–29°C and pH 5.5–7.5. One captive breeding report used 28–29°C and pH 7.0–7.2; these are observed breeding conditions, not universal wild limits.",
+  "originAndHabitat": "Recorded from the Rio Jari on the Pará/Amapá border in Brazil. Specialist accounts describe clear-water habitat. The captive breeding report used a strongly filtered, aerated aquarium with caves and stable water.",
+  "waterAndStability": "A specialist range is approximately 25–29°C and pH 5.5–7.5. One breeding group was maintained at 28–29°C and pH 7.0–7.2, GH 4–7 and KH 2–4. Do not treat that single breeding setup as a universal target; maintain clean, stable and highly oxygenated water.",
+  "flowOxygenSubstrate": "Use powerful biological filtration, high oxygenation and steady circulation with sheltered caves. Provide several smooth, secure spawning caves, stable stones and open feeding areas. Maintain excellent water quality during fry rearing.",
+  "socialBehaviour": "Reported as shy and best given secure retreats. Small-group keeping is possible, but exact minimum group size is not established. A specialist breeding report documents hybridisation concerns within Hypancistrus, including L411 × L260; avoid mixing it with other Hypancistrus forms unless identity and breeding risk are understood.",
+  "dietAndHealth": "An omnivore with a strong carnivorous tendency. Captive observations report good acceptance of sinking prepared foods and frozen animal foods, while vegetables were often refused. Young fish may accept more plant matter; maintain dietary variety and remove uneaten animal foods promptly.",
+  "lifespanGrowthSourcing": "Reliable captive lifespan and long-term growth curves are not established. Captive breeding has been documented. A specialist report cites a Brazilian Hypancistrus export restriction dating from 2008; current Brazilian rules and South African import requirements must be checked independently.",
+  "breeding": "Captive breeding is documented from a group of four. Repeated clutches were recorded; one removed clutch contained 36 eggs. Spawning is cave-based. The report documents first foods after yolk-sac depletion, but a universal clutch size and parental-care schedule are not established; male cave guarding is consistent with Hypancistrus breeding biology.",
+  "communitySuitability": {
+    "verdict": "Conditional",
+    "reason": "Can be peaceful with suitable tankmates, but it is shy, cave-dependent and needs warm, clean, highly oxygenated water. Do not mix casually with other Hypancistrus because hybridisation has been documented for L411 with another Hypancistrus form."
+  },
+  "southAfricaLegal": "Current South African import, possession, transport and invasive-species status has not been verified. A specialist source cites a Brazilian Hypancistrus export prohibition introduced in 2008; confirm current Brazilian law and South African requirements before acquisition or movement.",
+  "unresolved": [
+    "Verify the current legal status of Brazilian Hypancistrus exports; the available cited restriction dates from 2008.",
+    "Confirm species-specific minimum group size and long-term captive lifespan.",
+    "Determine whether L411 can be safely housed with any other Hypancistrus forms without hybridisation.",
+    "Confirm South African import and possession requirements."
+  ],
+  "sources": [
+    {
+      "label": "Welsfans — Hypancistrus sp. L411",
+      "url": "https://www.suedamerikafans.de/en/wels-datenbank/wels-datenbank/?mode=show&id=245"
+    },
+    {
+      "label": "Welsfans — Hypancistrus sp. L411: husbandry and breeding report",
+      "url": "https://www.suedamerikafans.de/en/hypancistrus-l411/?s="
+    },
+    {
+      "label": "Welsfans — Hypancistrus feeding overview",
+      "url": "https://www.suedamerikafans.de/en/fuetterung-von-l-welsen/"
+    },
+    {
+      "label": "L-Welse — L-number index, L407–L420",
+      "url": "https://l-welse.com/index.php?page=l5"
+    }
+  ],
+  "feedingNotes": [
+    "Adult feeding frequency: Offer one or two measured meals daily; the documented captive group was fed prepared foods, but no universal L411 ration was established.",
+    "Juvenile feeding frequency: Provide two or three small feeds daily while growing and monitor body condition; avoid allowing dominant fish to monopolise caves and food.",
+    "Fry feeding frequency: The breeding report begins feeding as the yolk sac is depleted and records fine prepared foods; it does not establish one universal daily frequency. Use several tiny feeds and keep water exceptionally clean.",
+    "Suitable food types: Use sinking prepared foods with animal-protein content, fine frozen insect larvae and crustacean foods. Some captive adults refused vegetables, while juveniles may accept more plant matter.",
+    "Feeding behaviour and method: Feed near secure caves and observe the shy fish after lights dim; separate feeding stations can reduce competition.",
+    "Portion sizes: No measured L411 ration is established. Offer small portions and remove leftovers quickly, especially animal foods.",
+    "Feeding access in community aquariums: Avoid mixing with other Hypancistrus forms because hybridisation has been documented; ensure each fish has access to food and a retreat.",
+    "Leftover food and removal: Remove uneaten frozen foods and sinking foods promptly; siphon caves and grow-out containers carefully.",
+    "Signs of underfeeding: Hollow abdomen, progressive thinning, poor juvenile growth, loss of condition or failure to reach food.",
+    "Signs of overfeeding: Uneaten food, bloating, excess faeces, fouled caves, ammonia/nitrite rise or repeated fry losses associated with poor water quality."
+  ]
+});
+
+FISH_RESEARCH_PROFILES["pleco-l412"] = createPlecoResearchDraft({
+  "id": "pleco-l412",
+  "reviewedOn": "2026-12-28",
+  "identification": "Jauari Rubbernose Pleco — *Chaetostoma* sp. L412 from the Rio Jauari (also written Jauaru), Pará, Brazil. Jauari/Jauaru are locality spelling variants for this record, not separate fish identities.",
+  "adultSizeAndFootprint": "Specialist L-number sources report about 12 cm total length and recommend an aquarium around 80 cm long. Reported water values are 26–30°C and pH 6.0–7.5.",
+  "originAndHabitat": "Recorded from the Rio Jauari/Jauaru in Pará, Brazil, in or near rapids over large stones and rocks. Provide a fast-flowing, oxygen-rich rocky environment rather than a still-water community setup.",
+  "waterAndStability": "Specialist guidance gives 26–30°C and pH 6.0–7.5. Species-specific GH, KH and TDS limits are not established. Maintain stable, clean water with high oxygenation.",
+  "flowOxygenSubstrate": "Use strong circulation and oxygenation with large smooth stones, rock faces and secure crevices. Leave grazing surfaces exposed to flow and provide sheltered resting places.",
+  "socialBehaviour": "Small-group keeping is recommended by specialist L-number guidance; individual keeping is possible. Exact group minimum and detailed conspecific aggression data are not established.",
+  "dietAndHealth": "Reported as predominantly herbivorous. Treat it as an aufwuchs grazer; provide algae and diatom-rich grazing surfaces, plant-based sinking foods and suitable vegetables. Specialist records do not indicate that it eats live aquarium plants.",
+  "lifespanGrowthSourcing": "Reliable captive lifespan and growth curves are not established. Keep the Jauari/Jauaru spelling variants attached to the same L412 identity and retain locality data for individual specimens.",
+  "breeding": "Captive breeding is not verified for L412. Caves are listed as typical Chaetostoma retreats, but no L412-specific clutch, incubation or fry-rearing record was found.",
+  "communitySuitability": {
+    "verdict": "Conditional",
+    "reason": "Generally described as peaceful, but it needs a fast-flowing, highly oxygenated aquarium with substantial rock surfaces and bottom space. It is unsuitable for low-flow tanks or aggressive bottom competitors."
+  },
+  "southAfricaLegal": "Current South African import, possession, transport and invasive-species status has not been verified. Check current requirements before acquisition or movement; never release aquarium fish.",
+  "unresolved": [
+    "Verify the exact locality and preferred Jauari/Jauaru spelling against the original collection record.",
+    "Obtain L412-specific captive lifespan, growth and breeding observations.",
+    "Establish species-specific GH, KH and TDS requirements.",
+    "Confirm current South African import and possession requirements."
+  ],
+  "sources": [
+    {
+      "label": "Welsfans — Chaetostoma sp. L412",
+      "url": "https://www.suedamerikafans.de/wels-datenbank/welsart/?art=680"
+    },
+    {
+      "label": "Welsfans — Chaetostoma habitat overview",
+      "url": "https://www.suedamerikafans.de/en/wels-datenbank/welsgattung-uebersicht-habitate/?gattung_name=Chaetostoma"
+    },
+    {
+      "label": "Welsfans — Chaetostoma natural diet overview",
+      "url": "https://www.suedamerikafans.de/en/wels-datenbank/welsgattung-uebersicht-nahrung/?gattung_name=Chaetostoma"
+    },
+    {
+      "label": "L-Welse — L-number index, L407–L420",
+      "url": "https://l-welse.com/index.php?page=l5"
+    }
+  ],
+  "feedingNotes": [
+    "Adult feeding frequency: Provide a small plant-oriented meal daily and maintain clean grazing surfaces; no L412-specific frequency trial is available.",
+    "Juvenile feeding frequency: Offer two small feeds daily while growing, with continuous access to suitable aufwuchs surfaces.",
+    "Fry feeding frequency: No verified L412 captive fry schedule or first-food protocol was found.",
+    "Suitable food types: Use algae and spirulina wafers, diatom-rich biofilm, blanched vegetables and occasional fine invertebrate foods.",
+    "Feeding behaviour and method: Place sinking foods on rock surfaces in the current and provide sheltered feeding spots so food is not swept away.",
+    "Portion sizes: No measured L412 ration is published. Start with small portions and adjust to body condition and remaining food.",
+    "Feeding access in community aquariums: Provide several grazing surfaces and feeding points for all fish in a small group.",
+    "Leftover food and removal: Remove uneaten vegetables before decay and clear food trapped behind rocks.",
+    "Signs of underfeeding: Hollow abdomen, reduced grazing, thinning body, poor growth or weak attachment to rock surfaces.",
+    "Signs of overfeeding: Uneaten wafers, bloating, excess faeces, rotting vegetable matter or declining water quality."
+  ]
+});
+
+FISH_RESEARCH_PROFILES["pleco-l413"] = createPlecoResearchDraft({
+  "id": "pleco-l413",
+  "reviewedOn": "2026-12-28",
+  "identification": "Oriental Rubbernose Pleco — *Chaetostoma orientale* Meza-Vargas, Calegari & Lujan, 2022. L413 and L416 are historical trade allocations for the same described species; keep one canonical profile under L413 and retain L416 as a searchable alias. The L413/L416 locality forms should be recorded separately when specimen provenance is known.",
+  "adultSizeAndFootprint": "A specialist L-number database reports about 21 cm total length and recommends an aquarium around 120 cm long. The formal description reports a 132.4 mm standard-length holotype; that measurement is not a maximum-size estimate and must not be compared directly with total length.",
+  "originAndHabitat": "The species is described from the Maicuru and Seiko rivers in Pará, Brazil, within the Xingu-related drainage region. Specialist habitat records describe clear water, gravel and rocks, and occurrence in or near rapids. L413 and L416 refer to historical locality forms of the same species, not separate species.",
+  "waterAndStability": "Specialist L-number guidance gives approximately 26–30°C and pH 6.0–7.5. Species-specific GH, KH and TDS limits are not established. Maintain stable, clean, highly oxygenated water.",
+  "flowOxygenSubstrate": "Provide strong, steady circulation and high oxygenation with gravel, rounded rocks and broad stone surfaces. Create sheltered crevices while retaining open fast-flowing grazing areas.",
+  "socialBehaviour": "Small-group keeping is recommended in specialist guidance; individual keeping is possible. Exact group minimum and conspecific territoriality are not established. Provide multiple retreats and feeding surfaces.",
+  "dietAndHealth": "Species-specific diet data are limited. Chaetostoma genus records include algae and diatoms; manage it as a likely aufwuchs grazer with plant-based sinking foods and suitable vegetables. Do not assume that it eats live aquarium plants.",
+  "lifespanGrowthSourcing": "The species was formally described in 2022. Specialist databases list it as Least Concern, but that assessment should be checked against the current IUCN record. Reliable captive lifespan, growth curve and breeding data remain limited.",
+  "breeding": "No verified L413/L416 captive breeding protocol, clutch size or fry-rearing schedule was found. Cave or crevice spawning is a genus-level possibility only and is not confirmed for this species.",
+  "communitySuitability": {
+    "verdict": "Conditional",
+    "reason": "Potentially peaceful, but the reported adult size is around 21 cm and it requires a long, strongly flowing, highly oxygenated aquarium with extensive rock surfaces. It is not suitable for small or low-flow community tanks."
+  },
+  "southAfricaLegal": "Current South African import, possession, transport and invasive-species status has not been verified. Check current requirements before acquisition or movement; never release aquarium fish.",
+  "unresolved": [
+    "Confirm current conservation assessment and population trend from the primary IUCN record.",
+    "Obtain reliable captive lifespan, growth and breeding observations.",
+    "Verify species-specific diet and water chemistry beyond the published broad range.",
+    "Retain locality provenance for L413 versus L416 forms without creating a second species record.",
+    "Confirm current South African import and possession requirements."
+  ],
+  "sources": [
+    {
+      "label": "Welsfans — Chaetostoma orientale L413",
+      "url": "https://www.suedamerikafans.de/en/wels-datenbank/wels-datenbank/?mode=show&id=247"
+    },
+    {
+      "label": "Meza-Vargas et al. (2022) — formal description of Chaetostoma orientale",
+      "url": "https://doi.org/10.1643/i2021068"
+    },
+    {
+      "label": "Welsfans — Chaetostoma habitat overview",
+      "url": "https://www.suedamerikafans.de/en/wels-datenbank/welsgattung-uebersicht-habitate/?gattung_name=Chaetostoma"
+    },
+    {
+      "label": "Welsfans — Chaetostoma natural diet overview",
+      "url": "https://www.suedamerikafans.de/en/wels-datenbank/welsgattung-uebersicht-nahrung/?gattung_name=Chaetostoma"
+    }
+  ],
+  "feedingNotes": [
+    "Adult feeding frequency: Offer a small plant-oriented meal daily and maintain clean grazing surfaces; no L413-specific feeding-frequency trial is available.",
+    "Juvenile feeding frequency: Provide two small feeds daily while growing and monitor body condition and grazing activity.",
+    "Fry feeding frequency: No verified L413/L416 captive fry schedule or first-food protocol was found.",
+    "Suitable food types: Use algae and diatom-rich biofilm, spirulina wafers, plant-based sinking foods and suitable blanched vegetables.",
+    "Feeding behaviour and method: Provide flat rock surfaces with natural aufwuchs and place sinking foods in sheltered areas within the current.",
+    "Portion sizes: No measured L413 ration is published. Offer small portions and adjust to body condition and food remaining after feeding.",
+    "Feeding access in community aquariums: Provide several grazing surfaces and feeding points so each fish in a group can feed without competition.",
+    "Leftover food and removal: Remove uneaten vegetables before decay and siphon debris from rock crevices.",
+    "Signs of underfeeding: Hollow abdomen, reduced grazing, loss of body condition, poor growth or weak attachment.",
+    "Signs of overfeeding: Uneaten wafers, bloating, excess waste, decaying vegetables or deteriorating water quality."
+  ]
+});
+
+FISH_RESEARCH_PROFILES["pleco-l414"] = createPlecoResearchDraft({
+  "id": "pleco-l414",
+  "reviewedOn": "2026-12-28",
+  "identification": "Curuá Rubbernose Pleco — *Chaetostoma* sp. L414, primarily associated with the Rio Curuá in Pará, Brazil. One secondary L-number list gives Rio Cuiabá instead; retain the Curuá locality as the primary specialist-database record while preserving the conflict for further checking.",
+  "adultSizeAndFootprint": "Specialist L-number records report about 12 cm total length and recommend an aquarium around 80 cm long. Reported water values are 26–30°C and pH 6.0–7.5.",
+  "originAndHabitat": "The principal specialist L-number records place L414 in the Rio Curuá, Pará, Brazil, in or near rapids over rocky substrate. A secondary list gives Rio Cuiabá; this locality discrepancy is unresolved and should not be silently normalised.",
+  "waterAndStability": "Specialist guidance gives approximately 26–30°C and pH 6.0–7.5. GH, KH and TDS are not established. Maintain stable, clean and highly oxygenated water.",
+  "flowOxygenSubstrate": "Provide fast circulation, strong oxygenation and large smooth rocks with sheltered crevices. Keep broad grazing surfaces exposed to flow and secure all heavy décor.",
+  "socialBehaviour": "Small groups are recommended in specialist guidance; individual keeping is possible. Exact minimum group size and detailed aggression data are not established.",
+  "dietAndHealth": "Reported as predominantly herbivorous. Provide aufwuchs, algae and diatom-rich grazing surfaces, plant-based sinking foods and suitable vegetables. Specialist records do not indicate that this fish eats live aquarium plants.",
+  "lifespanGrowthSourcing": "Reliable captive lifespan and growth curves are not established. The Rio Curuá versus Rio Cuiabá locality discrepancy remains open; retain specimen-level provenance rather than merging locality records.",
+  "breeding": "No verified L414 captive breeding protocol, clutch size or fry-rearing data were found. Cave spawning is a Chaetostoma genus-level possibility only.",
+  "communitySuitability": {
+    "verdict": "Conditional",
+    "reason": "Generally described as peaceful, but it requires a fast-flowing, highly oxygenated rocky aquarium with sufficient bottom space and grazing surfaces. Avoid low-flow tanks and aggressive bottom competitors."
+  },
+  "southAfricaLegal": "Current South African import, possession, transport and invasive-species status has not been verified. Check current requirements before acquisition or movement; never release aquarium fish.",
+  "unresolved": [
+    "Resolve the Rio Curuá versus Rio Cuiabá locality conflict from the original collection and DATZ record.",
+    "Verify long-term captive lifespan, growth and breeding observations.",
+    "Establish species-specific GH, KH and TDS requirements.",
+    "Confirm current South African import and possession requirements."
+  ],
+  "sources": [
+    {
+      "label": "Welsfans — Chaetostoma sp. L414",
+      "url": "https://www.suedamerikafans.de/en/wels-datenbank/wels-datenbank/?mode=show&id=248"
+    },
+    {
+      "label": "Welsfans — Chaetostoma habitat overview",
+      "url": "https://www.suedamerikafans.de/en/wels-datenbank/welsgattung-uebersicht-habitate/?gattung_name=Chaetostoma"
+    },
+    {
+      "label": "Welsfans — Chaetostoma natural diet overview",
+      "url": "https://www.suedamerikafans.de/en/wels-datenbank/welsgattung-uebersicht-nahrung/?gattung_name=Chaetostoma"
+    },
+    {
+      "label": "L-Welse — L-number index, L407–L420",
+      "url": "https://l-welse.com/index.php?page=l5"
+    }
+  ],
+  "feedingNotes": [
+    "Adult feeding frequency: Offer a small plant-oriented meal daily and maintain suitable grazing surfaces; no L414-specific feeding-frequency trial is available.",
+    "Juvenile feeding frequency: Provide two small feeds daily during growth and ensure juveniles can graze between meals.",
+    "Fry feeding frequency: No verified L414 captive fry schedule or first-food protocol was found.",
+    "Suitable food types: Use algae and spirulina wafers, diatom-rich biofilm, blanched vegetables and occasional fine invertebrate foods.",
+    "Feeding behaviour and method: Place sinking foods on rocks in the current and provide sheltered feeding positions.",
+    "Portion sizes: No measured L414 ration is published. Use small portions and adjust to body condition and leftovers.",
+    "Feeding access in community aquariums: Provide several grazing surfaces and feeding points so group members are not excluded.",
+    "Leftover food and removal: Remove uneaten vegetables before decay and clear trapped food from rock crevices.",
+    "Signs of underfeeding: Hollow abdomen, reduced grazing, thinning body, poor growth or weak attachment to rock surfaces.",
+    "Signs of overfeeding: Uneaten food, bloating, excess faeces, decaying vegetables or deteriorating water quality."
+  ]
+});
+
+FISH_RESEARCH_PROFILES["pleco-l415"] = createPlecoResearchDraft({
+  "id": "pleco-l415",
+  "reviewedOn": "2026-12-28",
+  "identification": "Paru Rubbernose Pleco — *Chaetostoma* cf. *orientale* L415 from the Rio Paru, Pará, Brazil. Specialist sources use the provisional “cf. orientale” comparison, but L415 is not confirmed as *C. orientale* L413/L416; retain it as a separate L-number identity.",
+  "adultSizeAndFootprint": "Size reports range from about 13 cm to 15 cm total length, with aquarium recommendations from 80 to 100 cm. Plan conservatively for about 15 cm and a 100 cm aquarium until better long-term measurements are available. Reported water values are 26–30°C and pH 6.0–7.5.",
+  "originAndHabitat": "Recorded from the Rio Paru in Pará, Brazil, in stony rapids. Specialist accounts describe a high-flow, oxygen-rich habitat. Do not substitute the Maicuru/Seiko locality of *C. orientale* L413/L416.",
+  "waterAndStability": "Specialist sources give approximately 26–30°C and pH 6.0–7.5. GH, KH and TDS are not established. Maintain stable, clean and strongly oxygenated water.",
+  "flowOxygenSubstrate": "Provide strong circulation, high oxygenation and a rocky layout with broad grazing surfaces, secure crevices and caves. Keep heavy stones stable and avoid sharp edges.",
+  "socialBehaviour": "Specialist records describe a peaceful fish that is compatible with other aquarium inhabitants; small-group keeping is recommended and individual keeping is possible. Exact minimum group size is not established.",
+  "dietAndHealth": "Reported as predominantly herbivorous. Offer aufwuchs, algae and diatom-rich surfaces, plant-based sinking foods and vegetables. The sources do not indicate that it eats live aquarium plants.",
+  "lifespanGrowthSourcing": "Reliable captive lifespan and growth curves are not established. The “cf. orientale” label is provisional and does not establish conspecificity with L413/L416. Keep Rio Paru locality information attached to L415.",
+  "breeding": "No verified L415-specific captive breeding protocol, clutch size or fry-rearing data were found. Cave or crevice spawning is a genus-level possibility only.",
+  "communitySuitability": {
+    "verdict": "Conditional",
+    "reason": "Described as peaceful, but it requires a strongly flowing, oxygen-rich rocky aquarium and more bottom space than a typical small community tank. Avoid mixing with aggressive bottom fish and provide adequate grazing access."
+  },
+  "southAfricaLegal": "Current South African import, possession, transport and invasive-species status has not been verified. Check current requirements before acquisition or movement; never release aquarium fish.",
+  "unresolved": [
+    "Confirm whether L415 is conspecific with *Chaetostoma orientale* or a distinct related species.",
+    "Resolve the 13 cm versus 15 cm adult-size reports and 80 cm versus 100 cm aquarium recommendations.",
+    "Obtain species-specific captive breeding, lifespan and growth data.",
+    "Confirm current South African import and possession requirements."
+  ],
+  "sources": [
+    {
+      "label": "Welsfans — Chaetostoma sp. L415",
+      "url": "https://www.suedamerikafans.de/en/wels-datenbank/wels-datenbank/?mode=show&id=249"
+    },
+    {
+      "label": "L-Welse — Chaetostoma cf. orientale L415",
+      "url": "https://www.l-welse.com/reviewpost/showproduct.php/product/933"
+    },
+    {
+      "label": "Welsfans — Chaetostoma habitat overview",
+      "url": "https://www.suedamerikafans.de/en/wels-datenbank/welsgattung-uebersicht-habitate/?gattung_name=Chaetostoma"
+    },
+    {
+      "label": "Welsfans — Chaetostoma natural diet overview",
+      "url": "https://www.suedamerikafans.de/en/wels-datenbank/welsgattung-uebersicht-nahrung/?gattung_name=Chaetostoma"
+    }
+  ],
+  "feedingNotes": [
+    "Adult feeding frequency: Offer a small plant-oriented meal daily and keep grazing surfaces available; no L415-specific schedule has been tested.",
+    "Juvenile feeding frequency: Provide two small feeds daily during growth and monitor body condition.",
+    "Fry feeding frequency: No verified L415 captive fry schedule or first-food protocol was found.",
+    "Suitable food types: Use algae and spirulina wafers, periphyton, diatom-rich biofilm, blanched vegetables and occasional fine invertebrate foods.",
+    "Feeding behaviour and method: Place sinking foods on broad rock surfaces within the current and provide sheltered feeding locations.",
+    "Portion sizes: No measured L415 ration is published. Start with small portions and adjust to body condition and uneaten food.",
+    "Feeding access in community aquariums: Provide multiple grazing and feeding points so other bottom fish cannot monopolise food.",
+    "Leftover food and removal: Remove uneaten vegetables before decay and siphon food trapped between rocks.",
+    "Signs of underfeeding: Hollow abdomen, thinning body, reduced grazing, poor growth or weak attachment to surfaces.",
+    "Signs of overfeeding: Uneaten wafers, bloating, excess waste, rotting vegetables or declining water quality."
+  ]
+});
+
+FISH_RESEARCH_PROFILES["pleco-l417"] = createPlecoResearchDraft({
+  "id": "pleco-l417",
+  "reviewedOn": "2026-12-28",
+  "identification": "Xingu Spectracanthicus — *Spectracanthicus* sp. L417 in the current AA register. Specialist L-number sources also use *Oligancistrus* sp. and *Oligancistrus cf. punctatissimus* for L417. The generic placement is unresolved; retain the L417 trade identity and do not merge it with L016/L030/L315 or a confirmed *Spectracanthicus punctatissimus* record.",
+  "adultSizeAndFootprint": "Specialist L-number sources report about 15 cm total length and recommend an aquarium around 100 cm long. Reported water values are approximately 25–29°C and pH 5.5–7.5.",
+  "originAndHabitat": "Recorded from the Rio Xingu in Pará, Brazil. Specialist sources describe clear-water habitat; provide clean, oxygen-rich water and stable rocky retreats. Exact microhabitat measurements and the accepted generic placement remain unresolved.",
+  "waterAndStability": "A specialist L-number record gives about 25–29°C and pH 5.5–7.5. Species-specific GH, KH and TDS targets are not established. Maintain stable, clean and highly oxygenated water.",
+  "flowOxygenSubstrate": "Use strong biological filtration, high oxygenation and steady circulation with smooth rocks, secure crevices and caves. Retain open bottom space and avoid unstable rock piles.",
+  "socialBehaviour": "Specialist guidance recommends small groups and notes that individual keeping is possible. Detailed conspecific aggression and group-size data are limited. Provide multiple shelters and feeding points.",
+  "dietAndHealth": "Specialist records describe an omnivorous diet. Offer quality sinking foods, small invertebrate or insect-based foods and suitable vegetable matter. Do not assume that the unresolved generic placement makes it a dedicated algae grazer.",
+  "lifespanGrowthSourcing": "Reliable captive lifespan and growth curves are not established. The L417 generic placement varies between *Oligancistrus* and *Spectracanthicus* in specialist sources. Preserve the Rio Xingu locality and L417 identity pending taxonomic revision.",
+  "breeding": "No verified L417-specific captive breeding protocol, clutch size or fry-rearing schedule was found. Provide secure caves as habitat, but do not promise breeding based on genus-level assumptions.",
+  "communitySuitability": {
+    "verdict": "Conditional",
+    "reason": "Potentially peaceful with suitable tankmates, but it requires a mature, well-filtered, oxygen-rich aquarium with strong circulation, caves and bottom feeding access. Its unresolved identity and limited long-term care data argue against casual stocking."
+  },
+  "southAfricaLegal": "Current South African import, possession, transport and invasive-species status has not been verified. Check current requirements before acquisition or movement; never release aquarium fish.",
+  "unresolved": [
+    "Resolve whether L417 belongs in *Oligancistrus* or *Spectracanthicus* and whether the cf. *punctatissimus* comparison is valid.",
+    "Confirm adult size, wild habitat parameters and diet from a taxonomic or field study.",
+    "Obtain reliable captive lifespan, growth and breeding observations.",
+    "Confirm current South African import and possession requirements."
+  ],
+  "sources": [
+    {
+      "label": "Welsfans — L417 Xingu catfish profile",
+      "url": "https://www.suedamerikafans.de/en/wels-datenbank/wels-datenbank/?mode=show&id=251"
+    },
+    {
+      "label": "Welsfans — Spectracanthicus habitat overview",
+      "url": "https://www.suedamerikafans.de/en/wels-datenbank/welsgattung-uebersicht-habitate/?gattung_name=Spectracanthicus"
+    },
+    {
+      "label": "Welsfans — Spectracanthicus natural diet overview",
+      "url": "https://www.suedamerikafans.de/en/wels-datenbank/welsgattung-uebersicht-nahrung/?gattung_name=Spectracanthicus"
+    },
+    {
+      "label": "L-Welse — L-number index, L407–L420",
+      "url": "https://l-welse.com/index.php?page=l5"
+    }
+  ],
+  "feedingNotes": [
+    "Adult feeding frequency: Offer one or two measured meals daily; the exact L417 feeding schedule has not been studied.",
+    "Juvenile feeding frequency: Provide two or three small feeds daily during growth and observe body condition.",
+    "Fry feeding frequency: No verified L417 captive fry schedule or first-food protocol was found.",
+    "Suitable food types: Use varied sinking omnivore foods, small insect larvae or crustacean foods and suitable vegetable matter.",
+    "Feeding behaviour and method: Place food on the bottom near secure rockwork and observe intake; do not assume the fish will live on algae alone.",
+    "Portion sizes: No measured L417 ration is published. Feed small portions that are consumed promptly and adjust to body condition.",
+    "Feeding access in community aquariums: Provide multiple feeding points and ensure other bottom fish cannot exclude it from food.",
+    "Leftover food and removal: Remove uneaten animal foods promptly and clear vegetable leftovers before decay.",
+    "Signs of underfeeding: Hollow abdomen, thinning body, poor growth, reduced activity or repeated failure to reach food.",
+    "Signs of overfeeding: Uneaten food, bloating, excess waste, fouled caves or deteriorating water quality."
+  ]
+});
