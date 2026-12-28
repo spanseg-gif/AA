@@ -251,7 +251,7 @@ const registeredFishAliasOverrides: Record<string, string[]> = {
   'sandelia-bainsii': ['Rocky kurper', 'Eastern Province rocky', 'Oos-kaapse kurper'],
   'pterophyllum-scalare': ['Angelfish', 'Common angelfish', 'Freshwater angelfish'],
   'cyphotilapia-gibberosa': ['Blue Zaire Frontosa', 'Tanganyika humphead'],
-  'aulonocara-stuartgranti': ['Grant's peacock', 'Malawi peacock'],
+  'aulonocara-stuartgranti': ["Grant's peacock", 'Malawi peacock'],
   'etroplus-suratensis': ['Pearlspot', 'Green chromide cichlid'],
   'cyphotilapia-frontosa': ['Frontosa', 'Tanganyika humphead'],
   'rocio-octofasciata-trade-archocentrus': ['Jack Dempsey cichlid', 'Cichlasoma octofasciatum', 'Archocentrus octofasciatus'],
