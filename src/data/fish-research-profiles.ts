@@ -8334,3 +8334,294 @@ FISH_RESEARCH_PROFILES["pleco-l437"] = createPlecoResearchDraft({
     "Ensure the fish can graze and reach prepared foods without being displaced by larger bottom-dwellers."
   )
 });
+
+// Pleco research batch L438–L448 (L444 is already an alias on L187b).
+FISH_RESEARCH_PROFILES["pleco-l438"] = createPlecoResearchDraft({
+  id: "pleco-l438", reviewedOn: "2026-12-28",
+  identification: "Rio Branco Pseudancistrus — *Pseudancistrus* sp. L438 from the Rio Branco, Roraima, Brazil. The L-number identity remains undescribed; do not assign a species epithet from appearance alone.",
+  adultSizeAndFootprint: "Reported above 20 cm total length, with a 120 cm aquarium-length reference. Allow substantial floor area and hiding space.",
+  originAndHabitat: "Rio Branco in the Rio Negro–Amazonas drainage, Roraima, Brazil. Detailed collection-site flow, substrate and seasonal conditions are not established.",
+  waterAndStability: "Reported 26–30°C and pH 6.0–7.5. GH, KH and TDS are unverified. Prioritise stable, clean, warm, highly oxygenated water.",
+  flowOxygenSubstrate: "Pseudancistrus husbandry accounts emphasise strong filtration and oxygen saturation. Provide current, clean rockwork, grazing surfaces and secure caves.",
+  socialBehaviour: "Small groups are suggested, while individual housing is also reported as possible. Genus-level male head broadening and odontodes are not proof of a sex-specific size difference.",
+  dietAndHealth: "Reported predominantly herbivorous/aufwuchs-feeding. Supply natural biofilm and varied plant-based foods; exact animal-food proportion and species-specific health sensitivities remain unknown.",
+  lifespanGrowthSourcing: "Captive lifespan, growth rate, disease sensitivities and captive-bred availability are not verified. South African availability is unknown.",
+  breeding: "Captive breeding is listed as unknown. No L438-specific spawning, egg-care or fry-rearing protocol was verified.",
+  communitySuitability: { verdict: "Conditional", reason: "Large adult size and warm, strongly oxygenated water demand a spacious, mature aquarium. Avoid crowded bottom zones and tankmates with incompatible temperature or flow needs." },
+  southAfricaLegal: legalPending,
+  unresolved: ["Confirm species identity and detailed Rio Branco locality.", "Verify adult size and the 120 cm aquarium recommendation.", "Establish GH, KH, TDS and current requirements.", "Find captive breeding and fry-rearing evidence.", "Verify lifespan, health sensitivities and South African legal status."],
+  sources: [
+    { label: "Welsfans — Pseudancistrus sp. L438", url: "https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=977" },
+    { label: "Aquafisher — L-number list", url: "https://aquafisher.org/en/haratsinovyie-ryibki/l-numbers-loricariidae/" },
+    { label: "DATZ 12/2009, northern Brazil loricariids", url: "https://www.suedamerikafans.de/es/datz-122009-wels-presseschau/" }
+  ],
+  feedingNotes: plecoBatchFeeding(
+    "Predominantly herbivorous/aufwuchs-feeding: natural biofilm, algae and suitable plant-based sinking foods.",
+    "No L438-specific schedule is verified; offer modest regular meals while maintaining natural grazing surfaces.",
+    "No juvenile timetable is verified; provide frequent access to suitable plant-based foods during growth.",
+    "No L438 fry first-food or feeding schedule was verified.",
+    "Place foods on clean surfaces near shelter and check that the fish actually grazes.",
+    "Ensure dominant bottom-dwellers do not exclude it from grazing areas or prepared foods."
+  )
+});
+
+FISH_RESEARCH_PROFILES["pleco-l439"] = createPlecoResearchDraft({
+  id: "pleco-l439", reviewedOn: "2026-12-28",
+  identification: "Jauaperi Pseudancistrus — *Pseudancistrus* sp. L439 from the Rio Jauaperi (also rendered Juapiris), Roraima, Brazil. Keep separate from L491: one source suggests they may be identical, but the synonymy is not confirmed.",
+  adultSizeAndFootprint: "Size reports conflict: L-Welse describes specimens around 13 cm, while Welsfans lists over 20 cm as the genus/L-number record. A 120 cm aquarium reference is given by Welsfans; retain the discrepancy rather than selecting a smaller figure.",
+  originAndHabitat: "Rio Jauaperi in the Rio Negro–Amazonas drainage, Roraima, Brazil. Fine-scale habitat data are limited.",
+  waterAndStability: "Reported temperature 26–30°C. A verified L439-specific pH, GH, KH or TDS range is not consistently supplied. Maintain stable, warm, clean, oxygen-rich water.",
+  flowOxygenSubstrate: "Specialist husbandry describes Pseudancistrus as demanding, requiring strong filtration and oxygen saturation. Provide current, clean rock surfaces, natural aufwuchs and secure retreats.",
+  socialBehaviour: "Small-group keeping is suggested, with individual keeping possible. Male odontodes may become prominent, but expression can be dominance-related; do not infer sex-specific adult size.",
+  dietAndHealth: "Aufwuchs grazer with a predominantly plant-based diet; L-Welse also recommends some animal foods as supplementation. Exact proportions and health sensitivities remain unverified.",
+  lifespanGrowthSourcing: "Captive lifespan, growth curve, disease profile and captive-bred proportions are not established. Local South African availability is unknown.",
+  breeding: "Captive breeding is listed as unknown. No verified L439 spawning or fry-rearing account was found.",
+  communitySuitability: { verdict: "Conditional", reason: "Requires warm, oxygen-rich water, strong filtration and ample bottom space. Its eventual adult size is uncertain, so use the conservative larger-space assumption and avoid bottom-zone competition." },
+  southAfricaLegal: legalPending,
+  unresolved: ["Resolve whether L439 and L491 are the same locality form.", "Reconcile 13 cm versus over-20 cm adult-size reports.", "Verify water chemistry, current and oxygen targets.", "Find captive breeding and fry-care records.", "Verify lifespan, health sensitivities and South African legal status."],
+  sources: [
+    { label: "Welsfans — Pseudancistrus sp. L439", url: "https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=978" },
+    { label: "L-Welse — Pseudancistrus sp. L439", url: "https://www.l-welse.com/reviewpost/showproduct.php/product/1503" },
+    { label: "DATZ 12/2009, northern Brazil loricariids", url: "https://www.suedamerikafans.de/es/datz-122009-wels-presseschau/" }
+  ],
+  feedingNotes: plecoBatchFeeding(
+    "Aufwuchs grazer: algae, biofilm and plant-based foods, with suitably small animal foods as occasional supplementation.",
+    "No L439 schedule is verified; provide regular modest meals and continuous grazing opportunities.",
+    "No juvenile schedule is verified; provide frequent suitable foods and monitor body condition.",
+    "No verified L439 fry diet or first-food protocol was found.",
+    "Place food on accessible rock surfaces and confirm that the fish feeds rather than assuming it grazes enough.",
+    "Distribute foods across multiple locations so subordinate fish are not excluded."
+  )
+});
+
+FISH_RESEARCH_PROFILES["pleco-l440"] = createPlecoResearchDraft({
+  id: "pleco-l440", reviewedOn: "2026-12-28",
+  identification: "Jatapu Pseudancistrus — *Pseudancistrus* sp. L440 from the Rio Jatapu below the Balbina reservoir, Brazil. No formal species identity is established.",
+  adultSizeAndFootprint: "Approximately 20 cm total length is reported, with a 120 cm minimum aquarium-length reference. Provide generous bottom area.",
+  originAndHabitat: "Rio Jatapu, Amazonas/Roraima region of Brazil, below the Balbina reservoir. Available descriptions identify the locality but provide limited direct microhabitat measurements.",
+  waterAndStability: "Reported temperature 26–30°C. A reliable L440-specific pH, GH, KH or TDS range was not supplied. Maintain stable, warm, clean, highly oxygenated water.",
+  flowOxygenSubstrate: "Specialist accounts describe Pseudancistrus as demanding, with strong filtration and oxygen saturation important. Provide current, clean rockwork, grazing surfaces and secure caves.",
+  socialBehaviour: "Males may develop pronounced odontodes around the snout during breeding condition; reports suggest this may be most evident in dominant males. Small-group advice is genus-level, not a verified L440 group-size rule.",
+  dietAndHealth: "Reported as an aufwuchs grazer requiring substantial plant-based food, with animal foods as supplementary items. Exact proportions and species-specific disease risks remain unknown.",
+  lifespanGrowthSourcing: "Captive lifespan, growth curve, disease sensitivities and captive-bred availability are not verified. South African availability is unknown.",
+  breeding: "No reliable L440 captive-breeding, egg-care or fry-rearing protocol was verified.",
+  communitySuitability: { verdict: "Conditional", reason: "A large, warm-water, high-oxygen pleco needing strong filtration and extensive bottom space. Choose robust, peaceful tankmates with matching conditions." },
+  southAfricaLegal: legalPending,
+  unresolved: ["Verify species identity and precise collection locality.", "Confirm the 20 cm adult size and 120 cm aquarium reference.", "Establish pH, hardness, conductivity and oxygen requirements.", "Find captive breeding and fry-rearing evidence.", "Verify lifespan, health sensitivities and South African legal status."],
+  sources: [
+    { label: "L-Welse — Pseudancistrus sp. L440", url: "https://www.l-welse.com/reviewpost/showproduct.php/product/1504" },
+    { label: "Welsfans — Pseudancistrus genus listing", url: "https://www.suedamerikafans.de/en/wels-datenbank/welsgattung/?gattung=52" },
+    { label: "DATZ 12/2009, northern Brazil loricariids", url: "https://www.suedamerikafans.de/es/datz-122009-wels-presseschau/" }
+  ],
+  feedingNotes: plecoBatchFeeding(
+    "Aufwuchs and plant-based diet: biofilm, algae and suitable vegetable sinking foods; animal foods are supplementary.",
+    "No L440 schedule is verified; offer regular modest meals and maintain grazing surfaces.",
+    "No juvenile schedule is verified; ensure growing fish have repeated access to plant-based foods.",
+    "No L440 fry first-food or feeding timetable was verified.",
+    "Place food on clean rockwork and observe actual feeding.",
+    "Use more than one feeding point to reduce competition from other bottom-dwellers."
+  )
+});
+
+FISH_RESEARCH_PROFILES["pleco-l441"] = createPlecoResearchDraft({
+  id: "pleco-l441", reviewedOn: "2026-12-28",
+  identification: "Madeira Hypostomus — *Hypostomus* sp. L441 from the Rio Madeira, Amazonas, Brazil. The species is undescribed in the available L-number record.",
+  adultSizeAndFootprint: "Reported above 22 cm total length, with a 150 cm aquarium-length reference. Do not size the aquarium from juvenile appearance.",
+  originAndHabitat: "Rio Madeira, Amazonas, Brazil, in the Amazon system. The locality record classifies the water as whitewater; exact collection microhabitat is not described.",
+  waterAndStability: "Reported 25–29°C and pH 6.0–8.0. GH, KH and TDS are not established. Maintain stable water and effective waste processing for a large fish.",
+  flowOxygenSubstrate: "Provide strong biological filtration, good circulation and high oxygenation. Include robust shelters and open bottom area; remove accumulated waste promptly.",
+  socialBehaviour: "Small groups are suggested, although individual keeping is also listed as possible. Genus-level sexing notes mention longer male fins; no verified sex-specific adult-size difference is established.",
+  dietAndHealth: "Reported omnivorous. Offer a varied sinking diet with vegetable and algae-based foods plus appropriate animal-protein items; exact natural proportions are unknown.",
+  lifespanGrowthSourcing: "Captive lifespan, growth rate, disease sensitivities and captive-bred proportions are not verified. Local South African availability is unknown.",
+  breeding: "Captive breeding is listed as unknown. No L441 spawning, parental-care or fry-rearing protocol was verified.",
+  communitySuitability: { verdict: "Conditional", reason: "Large adult size and substantial waste production require a spacious, mature aquarium with strong filtration. Avoid small tankmates that could be swallowed and avoid bottom-zone overcrowding." },
+  southAfricaLegal: legalPending,
+  unresolved: ["Confirm the formal species identity and collection details.", "Verify adult size and 150 cm aquarium reference.", "Establish GH, KH, TDS and diet proportions.", "Find captive breeding and fry-care evidence.", "Verify lifespan, health sensitivities and South African legal status."],
+  sources: [
+    { label: "Welsfans — Hypostomus sp. L441", url: "https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=1000" },
+    { label: "Lechner — DATZ 2/2010 Rio Madeira loricariid", url: "https://www.suedamerikafans.de/es/datz-022010-wels-presseschau/" },
+    { label: "Aquafisher — L-number list", url: "https://aquafisher.org/en/haratsinovyie-ryibki/l-numbers-loricariidae/" }
+  ],
+  feedingNotes: plecoBatchFeeding(
+    "Omnivorous sinking diet: combine suitable vegetable/algae foods with appropriate animal-protein foods.",
+    "No L441-specific schedule is verified; feed measured portions and remove leftovers.",
+    "No juvenile timetable is verified; offer appropriately sized varied foods during growth.",
+    "No L441 fry diet or first-food protocol was found.",
+    "Place food where the fish can reach it without excessive competition.",
+    "Monitor intake and water quality carefully because a large Hypostomus can produce substantial waste."
+  )
+});
+
+FISH_RESEARCH_PROFILES["pleco-l442"] = createPlecoResearchDraft({
+  id: "pleco-l442", reviewedOn: "2026-12-28",
+  identification: "Fuessli's Stream Pleco — *Dolichancistrus fuesslii* (Steindachner, 1911), L442. Older combinations include *Ancistrus*, *Lasiancistrus* and *Pseudancistrus*; these are taxonomic history, not separate catalogue identities.",
+  adultSizeAndFootprint: "Approximately 16 cm total length is reported; documented standard length is 124.4 mm. A 120 cm aquarium-length reference is listed.",
+  originAndHabitat: "Several Colombian rivers and tributaries in the Meta and Casanare regions, including the Cusiana, Duda, Negro, Susumuco and Cravo Sur systems. Recorded at elevations of roughly 450–2,100 m; local conditions can vary.",
+  waterAndStability: "Reported 24–28°C and pH 6.0–8.0. GH, KH and TDS are not established. The broad elevational range makes precise locality important; avoid assuming every population has identical conditions.",
+  flowOxygenSubstrate: "A stream-associated loricariid; provide strong circulation, high dissolved oxygen, clean rock surfaces and secure crevices. Prevent detritus accumulation.",
+  socialBehaviour: "Species-specific group size and aggression are poorly documented. Provide multiple shelters and avoid assuming it is suitable for crowded bottom communities.",
+  dietAndHealth: "Species-specific dietary proportions are not established in the available record. Provide a varied sinking diet and grazing surfaces while monitoring actual feeding; do not assume it is exclusively herbivorous.",
+  lifespanGrowthSourcing: "The cited conservation assessment is Least Concern, but captive lifespan, growth curve, health sensitivities and South African captive-bred availability remain unverified.",
+  breeding: "No reliable L442-specific captive spawning or fry-rearing protocol was verified.",
+  communitySuitability: { verdict: "Conditional", reason: "Requires well-oxygenated flowing water and substantial bottom space. Suitable tankmates must tolerate similar conditions and leave access to rock surfaces and retreats." },
+  southAfricaLegal: legalPending,
+  unresolved: ["Confirm which source locality applies to the trade L442 fish.", "Verify adult aquarium footprint and group behaviour.", "Establish diet, GH, KH and TDS requirements.", "Find captive breeding and fry-rearing details.", "Verify South African legal and import status."],
+  sources: [
+    { label: "Welsfans — Dolichancistrus fuesslii L442", url: "https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=1170" },
+    { label: "Aquafisher — L-number list", url: "https://aquafisher.org/en/haratsinovyie-ryibki/l-numbers-loricariidae/" },
+    { label: "IUCN Red List assessment, as indexed in Welsfans species record", url: "https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=1170" }
+  ],
+  feedingNotes: plecoBatchFeeding(
+    "Species-specific diet is insufficiently documented; offer varied sinking foods and natural grazing surfaces, then verify acceptance.",
+    "No L442 schedule is verified; begin with modest regular meals and adjust to observed intake.",
+    "No juvenile schedule is verified; use small appropriately sized meals and monitor growth.",
+    "No verified L442 fry first-food protocol was found.",
+    "Place food near stable rock shelters and confirm the fish can reach it.",
+    "Avoid competition from faster bottom feeders; provide separate feeding locations."
+  )
+});
+
+FISH_RESEARCH_PROFILES["pleco-l443"] = createPlecoResearchDraft({
+  id: "pleco-l443", reviewedOn: "2026-12-28",
+  identification: "Meta Dorsale Rubbernose — *Chaetostoma* sp. aff. *dorsale* L443 from the upper Rio Meta basin, Colombia. Some sources identify it as *C. dorsale*, while Welsfans explicitly questions that identification because of locality and drainage differences. Keep the L443 identity provisional and separate from L445 and L447.",
+  adultSizeAndFootprint: "Approximately 10–12 cm total length is reported; Welsfans gives about 11 cm and an 80 cm aquarium reference. A separate hobby account reports around 10 cm.",
+  originAndHabitat: "Upper Rio Meta basin near Villavicencio, Colombia, in the Orinoco drainage. Described from fast-flowing, rocky water with high oxygen demand.",
+  waterAndStability: "Reported 23–27°C. No dependable L443-specific pH, GH, KH or TDS target is established. Maintain stable, clean, oxygen-rich water.",
+  flowOxygenSubstrate: "Provide strong aeration and filtration, current over smooth stones and flat-rock retreats. Keep grazing surfaces clean and avoid stagnant areas.",
+  socialBehaviour: "Small-group keeping is suggested by the L-number record; individual keeping is also possible. Shelter areas may be defended, so provide multiple separated retreats.",
+  dietAndHealth: "Predominantly herbivorous/aufwuchs-feeding in specialist records. Supply natural biofilm and algae with suitable vegetable foods; exact diet proportions are not quantified.",
+  lifespanGrowthSourcing: "Captive lifespan, growth rate and species-specific health sensitivities are not verified. Mixed export lots may contain several similar *Chaetostoma* species, so identity should be checked.",
+  breeding: "Anecdotal reports describe eggs placed in concealed sites among boulders or on glass and some male territoriality, but a verified L443-specific captive breeding protocol is not available.",
+  communitySuitability: { verdict: "Conditional", reason: "A small stream pleco needing high oxygen and current. It may defend its immediate shelter; provide multiple retreats and avoid incompatible low-oxygen or warm-water tankmates." },
+  southAfricaLegal: legalPending,
+  unresolved: ["Resolve *C. dorsale* versus an undescribed aff. *dorsale* identity.", "Verify temperature and pH from the actual collection locality.", "Confirm diet and conspecific aggression.", "Find reliable L443 breeding and fry-care records.", "Verify lifespan, health profile and South African legal status."],
+  sources: [
+    { label: "Welsfans — Chaetostoma sp. aff. dorsale L443", url: "https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=515" },
+    { label: "Catfish Codex — Chaetostoma dorsale L443", url: "https://catfishcodex.com/page-one/chaetostoma-dorsale/" },
+    { label: "Aquarium Glaser — Chaetostoma dorsale and L443 identification discussion", url: "https://www.aquariumglaser.de/en/10-catfishes/chaetostoma-dorsale-l147-l443-2/" }
+  ],
+  feedingNotes: plecoBatchFeeding(
+    "Predominantly aufwuchs-feeding: natural biofilm and algae with appropriate vegetable-based sinking foods.",
+    "No L443-specific ration is verified; provide modest regular meals and natural grazing surfaces.",
+    "No juvenile schedule is verified; ensure small growing fish can graze and access prepared foods.",
+    "No verified L443 fry first-food or feeding schedule was found.",
+    "Place foods on clean rock surfaces near shelter and check actual grazing.",
+    "Provide multiple grazing and feeding locations to reduce territorial exclusion."
+  )
+});
+
+FISH_RESEARCH_PROFILES["pleco-l445"] = createPlecoResearchDraft({
+  id: "pleco-l445", reviewedOn: "2026-12-28",
+  identification: "Joropo Rubbernose Pleco — *Chaetostoma joropo* Ballen, Urbano-Bonilla & Maldonado-Ocampo, 2016; L445. Older trade names include Villavicencio I, Río Meta and L187a; the withdrawn/reused L148 label must not be treated as its current identity.",
+  adultSizeAndFootprint: "Size sources differ: specialist records report approximately 20 cm total length with 124.7 mm documented standard length, while other aquarium sources commonly give 12–15 cm. A 120 cm aquarium reference is listed; do not use the smaller trade estimate as a guaranteed maximum.",
+  originAndHabitat: "Clearwater tributaries of the Rio Meta basin in Colombia, including the Güejar, Caja, Cusiana, Purare and Tocoragua systems. Rocky, fast-flowing habitat is characteristic of the genus.",
+  waterAndStability: "Reported temperature spans 23–30°C and pH 7.0–8.5 in the L-number record; other specialist care sources recommend 23–27°C. Preserve the disagreement and prioritise verified locality and high oxygen.",
+  flowOxygenSubstrate: "Provide strong circulation, high dissolved oxygen, rounded rocks and secure crevices. Maintain clean surfaces and stable water quality.",
+  socialBehaviour: "Shelter competition and local territorial behaviour are possible in *Chaetostoma*. Provide multiple retreats and visual breaks; exact group size is not established.",
+  dietAndHealth: "Predominantly aufwuchs/algae grazing is reported. Offer natural biofilm and suitable plant-based foods; monitor acceptance of prepared foods.",
+  lifespanGrowthSourcing: "Captive lifespan and growth curve are not verified. Juveniles may show a temporary metallic sheen that fades; similar *Chaetostoma* species are frequently confused in trade.",
+  breeding: "Captive breeding details specific to *C. joropo* remain insufficiently documented. Do not transfer breeding claims from L443 or other bulldog plecos.",
+  communitySuitability: { verdict: "Conditional", reason: "Needs a well-oxygenated, flowing-water aquarium with ample rockwork and shelter. Its adult size and shelter defence make it unsuitable for cramped or crowded bottom communities." },
+  southAfricaLegal: legalPending,
+  unresolved: ["Resolve practical adult maximum between 12–15 cm and around 20 cm total length.", "Reconcile the broad 23–30°C record with narrower 23–27°C husbandry advice.", "Verify group size and territorial behaviour.", "Find species-specific captive breeding and fry-rearing evidence.", "Verify lifespan, health sensitivities and South African legal status."],
+  sources: [
+    { label: "Welsfans — Chaetostoma joropo L445", url: "https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=709" },
+    { label: "Aquarium Glaser — Chaetostoma joropo L445", url: "https://www.aquariumglaser.de/en/10-catfishes/chaetostoma-joropo-l445-2/" },
+    { label: "The Scientific Fishkeeper — Chaetostoma care and habitat notes", url: "https://thescientificfishkeeper.co.uk/category/loricariidae-plecos/species-care-guides/" }
+  ],
+  feedingNotes: plecoBatchFeeding(
+    "Aufwuchs and algae grazer: natural biofilm, algae and suitable vegetable-based sinking foods.",
+    "No species-specific schedule is verified; offer modest regular meals and maintain grazing surfaces.",
+    "No juvenile timetable is verified; provide frequent access to appropriate grazing and prepared foods.",
+    "No verified C. joropo fry first-food protocol was found.",
+    "Place foods on clean rockwork and observe grazing rather than assuming algae alone is sufficient.",
+    "Distribute grazing surfaces and food to reduce shelter-related exclusion."
+  )
+});
+
+FISH_RESEARCH_PROFILES["pleco-l446"] = createPlecoResearchDraft({
+  id: "pleco-l446", reviewedOn: "2026-12-28",
+  identification: "Meta Rubbernose Pleco (L446) — *Chaetostoma* sp. L446, also called Villavicencio III, from the Rio Meta basin near Villavicencio, Colombia. Keep separate from L443, L445 and L447; no formal species identity is established.",
+  adultSizeAndFootprint: "Up to approximately 15 cm total length is reported, with a recommended aquarium length of at least 100 cm.",
+  originAndHabitat: "Rio Meta drainage, Meta, Colombia, near Villavicencio. Fine-scale collection-site habitat data are limited.",
+  waterAndStability: "Reported 23–27°C and pH 6.0–8.0. GH, KH and TDS are not verified. Maintain clean, stable, well-oxygenated water.",
+  flowOxygenSubstrate: "Provide strong oxygenation, good filtration and flowing water over rockwork. Include several flat stones and secure shelters.",
+  socialBehaviour: "Described as very peaceful toward other fish. Sexing descriptions mention a broader/longer head and more pronounced snout in males, and a broader abdomen in females; do not infer a sex-specific size difference.",
+  dietAndHealth: "Species-specific dietary proportions are not quantified. Provide algae/aufwuchs and a varied sinking diet, monitoring actual feeding and body condition.",
+  lifespanGrowthSourcing: "Captive lifespan, growth curve and disease sensitivities are not verified. It is a locality-linked Colombian trade form; South African availability is unknown.",
+  breeding: "No reliable L446-specific spawning, egg-care or fry-rearing protocol was verified.",
+  communitySuitability: { verdict: "Conditional", reason: "Peaceful behaviour is reported, but the fish still needs high oxygen, current and adequate floor space. Choose tankmates with matching conditions and avoid shelter competition." },
+  southAfricaLegal: legalPending,
+  unresolved: ["Resolve the formal species identity.", "Confirm adult size and the 100 cm aquarium recommendation.", "Verify diet, flow and oxygen targets.", "Find captive breeding and fry-care evidence.", "Verify lifespan, health sensitivities and South African legal status."],
+  sources: [
+    { label: "L-Welse — Chaetostoma sp. L446", url: "https://www.l-welse.com/reviewpost/showproduct.php/product/1612" },
+    { label: "DATZ 11/2010 — L-numbers from Colombia I (L442–L447)", url: "https://www.suedamerikafans.de/es/datz-112010-wels-presseschau/" }
+  ],
+  feedingNotes: plecoBatchFeeding(
+    "Diet is not quantified for L446; provide natural algae/aufwuchs and suitable sinking foods, then verify acceptance.",
+    "No L446 schedule is verified; offer modest regular meals and monitor condition.",
+    "No juvenile timetable is verified; use appropriately sized foods and monitor growth.",
+    "No verified L446 fry diet or first-food protocol was found.",
+    "Place food on accessible clean surfaces and observe actual feeding.",
+    "Ensure other grazing fish do not monopolise rock surfaces or prepared foods."
+  )
+});
+
+FISH_RESEARCH_PROFILES["pleco-l447"] = createPlecoResearchDraft({
+  id: "pleco-l447", reviewedOn: "2026-12-28",
+  identification: "Meta Rubbernose Pleco (L447) — *Chaetostoma* sp. L447 from the Rio Meta basin, Meta, Colombia. No formal species identity is established; keep separate from L443, L445 and L446.",
+  adultSizeAndFootprint: "Approximately 12 cm is reported, although the source notes that a precise maximum is not established. An 80 cm aquarium reference is given.",
+  originAndHabitat: "Rio Meta basin, Colombia. Exact collection point and microhabitat details are not fully documented.",
+  waterAndStability: "Reported 23–27°C and pH 6.0–8.0. GH, KH and TDS remain unknown. Maintain stable, clean, oxygen-rich water.",
+  flowOxygenSubstrate: "Provide strong aeration and filtration with current across smooth stones and clean grazing surfaces. Include several shelters.",
+  socialBehaviour: "Described as very peaceful and non-predatory toward other fish. Sexing notes describe a broader female abdomen and a broader, longer male head; no size difference is established.",
+  dietAndHealth: "L447-specific diet proportions are not available. Offer natural aufwuchs and a varied sinking diet; observe feeding rather than assuming algae alone is sufficient.",
+  lifespanGrowthSourcing: "Captive lifespan, growth rate and disease sensitivities are not verified. South African availability and captive-bred proportions are unknown.",
+  breeding: "No reliable L447-specific captive spawning or fry-rearing record was verified.",
+  communitySuitability: { verdict: "Conditional", reason: "Reported peaceful, but it needs oxygen-rich flowing water and sufficient rock/shelter area. Avoid low-oxygen systems and crowded bottom zones." },
+  southAfricaLegal: legalPending,
+  unresolved: ["Confirm adult size and collection locality.", "Resolve species identity within the diverse Rio Meta Chaetostoma fauna.", "Verify diet and current requirements.", "Find captive breeding and fry-rearing evidence.", "Verify lifespan, health sensitivities and South African legal status."],
+  sources: [
+    { label: "L-Welse — Chaetostoma sp. L447", url: "https://www.l-welse.com/reviewpost/showproduct.php/product/1614" },
+    { label: "Welsfans — Chaetostoma sp. aff. dorsale L443 (sympatric comparison only)", url: "https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=515" },
+    { label: "DATZ 11/2010 — L-numbers from Colombia I (L442–L447)", url: "https://www.suedamerikafans.de/es/datz-112010-wels-presseschau/" }
+  ],
+  feedingNotes: plecoBatchFeeding(
+    "L447 diet is not quantified; offer natural aufwuchs and suitable sinking foods, confirming actual intake.",
+    "No L447 schedule is verified; provide modest regular meals and monitor condition.",
+    "No juvenile schedule is verified; provide appropriately sized varied foods during growth.",
+    "No verified L447 fry first-food protocol was found.",
+    "Place food on clean surfaces where the fish can graze without disturbance.",
+    "Provide several grazing/feeding locations to reduce competition."
+  )
+});
+
+FISH_RESEARCH_PROFILES["pleco-l448"] = createPlecoResearchDraft({
+  id: "pleco-l448", reviewedOn: "2026-12-28",
+  identification: "Meta Clown Panaqolus — *Panaqolus* sp. aff. *maccus* L448, also allocated as LDA67 and LDA68. Trade names include Clown Pleco and Ringlet Pleco. Do not treat the commonly misapplied *Peckoltia vittata* name as confirmed identity.",
+  adultSizeAndFootprint: "Approximately 6–8 cm total length is reported, with a 60 cm aquarium-length reference. This is a small species, but wood and retreat space still need to be provided.",
+  originAndHabitat: "Upper Rio Meta basin near Villavicencio, Colombia, in the Orinoco drainage.",
+  waterAndStability: "Reported 24–28°C; pH reports range from 5.0–7.5 in L-Welse to 6.0–8.0 in Welsfans. Preserve the disagreement. GH, KH and TDS are not consistently established.",
+  flowOxygenSubstrate: "Provide clean, well-oxygenated water, wood throughout the aquarium and small caves. Avoid relying on a planted layout because wood-eating Panaqolus may damage or consume plants.",
+  socialBehaviour: "Small-group keeping is recommended, with individual keeping also possible. Males may show stronger odontodes and a narrower waist; no sex-specific size difference is established.",
+  dietAndHealth: "A wood-eating Panaqolus: provide suitable aquarium-safe wood as a continuing dietary component, with vegetable foods and appropriate sinking foods. Do not rely on driftwood alone without observing body condition.",
+  lifespanGrowthSourcing: "Captive lifespan, growth curve and species-specific disease sensitivities are not verified. It is widely traded, but trade availability does not establish captive-bred provenance.",
+  breeding: "Captive breeding has been reported for the LDA67/L448 form, but a dependable egg, parental-care and fry-rearing protocol was not established in the reviewed sources.",
+  communitySuitability: { verdict: "Conditional", reason: "Small size and generally peaceful behaviour can suit a calm community with matching warm-water needs, but wood, caves and feeding access are essential. Avoid large predators and food competition." },
+  southAfricaLegal: legalPending,
+  unresolved: ["Confirm the relationship among L448, LDA67 and LDA68.", "Resolve the pH range and establish GH, KH and TDS.", "Verify captive breeding details and fry foods.", "Confirm lifespan and disease sensitivities.", "Verify South African legal and import status."],
+  sources: [
+    { label: "Welsfans — Panaqolus sp. aff. maccus L448 / LDA67", url: "https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=79" },
+    { label: "L-Welse — Panaqolus sp. aff. maccus L448", url: "https://www.l-welse.com/reviewpost/showproduct.php/product/1566" },
+    { label: "ScotCat — Panaqolus sp. LDA067", url: "https://www.scotcat.com/loricariidae/panaqolus_sp_lda67.htm" }
+  ],
+  feedingNotes: plecoBatchFeeding(
+    "Wood-eater: provide suitable aquarium-safe wood continuously, plus vegetable foods and appropriate sinking foods.",
+    "No exact L448 ration is verified; provide regular modest meals and monitor body condition.",
+    "No juvenile timetable is verified; ensure small growing fish have constant access to suitable wood and frequent food.",
+    "No verified L448 fry first-food schedule was found; monitor fry closely and use appropriate small foods.",
+    "Place sinking foods near wood and cave areas so the fish can feed without competition.",
+    "Avoid letting faster fish take all prepared foods; provide several feeding points."
+  )
+});
+
