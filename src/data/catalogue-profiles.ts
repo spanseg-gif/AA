@@ -1,5 +1,25 @@
 import type { FishDetailedProfile } from './fish-preview';
 
+
+const blankDetailedProfile: FishDetailedProfile = {
+  identification: '',
+  origin: '',
+  habitat: '',
+  aquariumRequirements: '',
+  substrate: '',
+  filtration: '',
+  lighting: '',
+  waterParameters: '',
+  temperature: '',
+  feeding: '',
+  suitableTankmates: '',
+  incompatibleSpecies: '',
+  commonProblems: '',
+  communitySuitability: { verdict: 'Conditional', reason: '' },
+  reproduction: { breedingConditions: '', eggsOrYoung: '', parentalCare: '' },
+  southAfricaStatus: '',
+  researchStatus: '',
+};
 export type CatalogueDetailedProfile = {
   imageUrl: string;
   imageSourceUrl: string;
