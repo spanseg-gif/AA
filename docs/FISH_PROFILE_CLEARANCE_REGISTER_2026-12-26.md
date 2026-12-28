@@ -5,7 +5,7 @@
 A GitHub-only audit of the active canonical fish inventory found **93 Brackish-assigned fish**. Before this pass, 11 had attributed photo-candidate records. Fourteen additional candidates were found in the first 50 missing-image search queue and added directly to `src/data/research-image-candidates.json`:
 
 - **Bumblebee goby** — `brachygobius-doriae`
-- **Violet goby (dragon goby)** — `gobioides-broussonnettii`
+- **Violet goby (dragon goby)** — `gobioides-broussonnetii`
 - **African moony** — `monodactylus-sebae`
 - **Spotted scat** — `scatophagus-argus`
 - **Green spotted puffer** — `dichotomyctere-nigroviridis`
