@@ -1535,3 +1535,13 @@ The Beginner Tank guide under My Aquarium now distinguishes Freshwater, Brackish
 - **Scope controls:** No catalogue rows, water-type assignments, image clearances or inventory counts changed. L401's common catalogue name was clarified to Yellow Zebra Pleco and its previous L401 label retained as a searchable alias. L406's common catalogue name was clarified to Lyretail Cactus Pleco, with Hystrix Cactus Pleco and L406 retained as searchable aliases. No images were marked cleared. L406 is marked No for routine community stocking because adult-size sources range from >40 cm to approximately 80–100 cm total length and indicate specialist-scale housing needs.
 - **Status:** **Completed & verified.** GitHub Actions workflow [#1856](https://github.com/spanseg-gif/AA/actions/runs/52234291764) passed regression/catalogue tests, TypeScript check, production build, GitHub Pages publication, live canonical inventory/deployed-commit verification and Chromium rendering. The live check confirmed 821 canonical fish, 738 freshwater, 83 brackish, 51 marine and 54 water-type-pending records. Deployed main commit: `44625566dd6212598b1e23dcaebfca96c984d976`. No catalogue rows, water-type assignments, image clearances or inventory counts changed.
 - **Research references:** FishBase, ScotCat, Welsfans, L-Welse, Catfish Codex, Seriously Fish, Panaqolus.at, Ancistrus.at and formal species descriptions. Exact URLs are consolidated in each profile's References section.
+
+
+## 2026-12-28 — Pleco research batch checkpoint (next ten)
+
+- **Branch:** `pleco-research-batch-next-10-2026-12-28`
+- **Scope applied:** Ten existing canonical pleco profiles added: L481, LDA91, L524, L127/L207, L136 group, L278, LDA49, L510, L509 and L522. Common names remain primary; no new catalogue rows or image clearances.
+- **Identity safeguards:** L509 and L510 retain conflicting source allocations; L127/L207 remains one canonical species; L136 pattern/locality labels are not expanded into unsupported separate species; L522's import label is not treated as a confirmed native locality.
+- **Current GitHub-only inventory:** 821 fish rows; 521 pleco listings; 194 researched pleco drafts after this batch; 327 outstanding. Fourteen placeholder-only pleco entries are not counted as researched.
+- **Research standards:** Ten separate Feeding fields, references only at the bottom of each profile, explicit unknowns, compatibility verdict/reason, and South African legal status unverified. No sex-specific size difference inferred.
+- **Verification state:** **Implemented not yet verified.** Regression tests, type-check, production build, pull-request checks, Pages deployment and live Chromium verification must pass before marking this batch Completed & verified.
