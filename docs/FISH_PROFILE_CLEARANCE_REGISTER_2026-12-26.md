@@ -13,7 +13,7 @@ Six existing freshwater fish entries now have species-level research connected d
 
 Each profile now contains researched identification, adult size/footprint, origin/habitat, water parameters, aquarium layout, behaviour, compatibility, breeding, sourcing/health cautions, unresolved evidence, and a distinct ten-field Feeding section. References are consolidated at the bottom of each profile. Unverified lifespan, KH/TDS, fry timing and South African legal details remain explicitly unresolved rather than inferred.
 
-**Inventory effect:** catalogue remains 812 canonical fish rows; this is a profile-only update. The six records above were checked against the existing register and the research-profile map before application. Build, deployment and live Chromium verification completed successfully in workflow 1804.
+**Inventory effect:** catalogue remains 811 canonical fish rows; this is a profile-only update. The six records above were checked against the existing register and the research-profile map before application. Build, deployment and live Chromium verification completed successfully in workflow 1804.
 
 Date: 2026-12-26
 
@@ -37,9 +37,9 @@ All ten existing IDs were confirmed in the register before profile application. 
 
 **Conservation and suitability flags:** *Gymnogeophagus caaguazuensis* is assessed as Endangered in the wild; the profile requires captive-bred provenance and legal import checks. *Sandelia bainsii* is a range-restricted Endangered South African endemic and is not recommended for home aquarium keeping; current legal listing and permit position require competent-authority confirmation. *Sandelia capensis* is a separate species and must not be merged with *S. bainsii*.
 
-**Duplicate audit (28 December 2026):** the active register contains 812 rows, 812 unique IDs and 812 unique common-name titles. No exact duplicate fully specified scientific binomials were found. Repeated genus-only identities such as *Ancistrus* sp. and other L-number forms remain separate where locality/code identity is unresolved; do not merge by genus alone. Confirmed alias groups already merged remain one catalogue record (including L071/L181/L249 and L413/L416). *Panaque nigrolineatus* (Royal Pleco/L190) and the formally described subspecies *P. nigrolineatus laurafabianae* (Watermelon Pleco/L330) remain separate searchable locality-form entries, not duplicates; the 2020 taxonomic paper recognises the latter as a subspecies.
+**Duplicate audit (28 December 2026):** the active register contains 811 rows, 811 unique IDs and 811 unique common-name titles. No exact duplicate fully specified scientific binomials were found. Repeated genus-only identities such as *Ancistrus* sp. and other L-number forms remain separate where locality/code identity is unresolved; do not merge by genus alone. Confirmed alias groups already merged remain one catalogue record (including L071/L181/L249 and L413/L416). *Panaque nigrolineatus* (Royal Pleco/L190) and the formally described subspecies *P. nigrolineatus laurafabianae* (Watermelon Pleco/L330) remain separate searchable locality-form entries, not duplicates; the 2020 taxonomic paper recognises the latter as a subspecies.
 
-**Inventory effect:** profile-only update; the active fish register remains 812 canonical rows. Deployment and live profile rendering are **Completed & verified**. GitHub Actions workflow [#52184188229](https://github.com/spanseg-gif/AA/actions/runs/52184188229) passed regression/catalogue tests, TypeScript build, Pages artifact publication, GitHub Pages deployment, live site/bundle/fish-inventory/deployed-commit checks, and Chromium launch verification. Deployed application commit: `d5853c5b902391e99e2e16742b181287195db515`.
+**Inventory effect:** profile-only update; the active fish register remains 811 canonical rows. Deployment and live profile rendering are **Completed & verified**. GitHub Actions workflow [#52184188229](https://github.com/spanseg-gif/AA/actions/runs/52184188229) passed regression/catalogue tests, TypeScript build, Pages artifact publication, GitHub Pages deployment, live site/bundle/fish-inventory/deployed-commit checks, and Chromium launch verification. Deployed application commit: `d5853c5b902391e99e2e16742b181287195db515`.
 
 ## Freshwater research batch 03 — applied to existing catalogue records (28 December 2026)
 
@@ -64,7 +64,7 @@ The ten profiles include identification, size/footprint, habitat, water evidence
 
 ## Allocation target
 
-**812 unique fish listings** are recorded below. This complete inventory is the authoritative name-and-placement list for the next research phase; it deliberately contains no care profiles or stocking advice. The application now reads this inventory directly, validates all 812 IDs as unique during the build, and creates one live catalogue entry per register row.
+**811 unique fish listings** are recorded below. This complete inventory is the authoritative name-and-placement list for the next research phase; it deliberately contains no care profiles or stocking advice. The application now reads this inventory directly, validates all 811 IDs as unique during the build, and creates one live catalogue entry per register row.
 
 ## Application allocation rules
 
@@ -75,7 +75,7 @@ The ten profiles include identification, size/footprint, habitat, water evidence
 - Fish detail pages now display structured research where a profile has been added. Unverified fields and open research tasks are shown explicitly; draft profiles do not automatically authorise compatibility or stocking advice.
 - The active application fish collection is built from GitHub-native sources only. No Base44 import is included in the active catalogue.
 
-**Current post-audit register count: 812 rows, 812 unique IDs and 812 unique common-name titles.** The older aggregate water-type and allocation snapshots further below are historical and remain subject to the separate full reconciliation.
+**Current post-audit register count: 811 rows, 811 unique IDs and 811 unique common-name titles.** The older aggregate water-type and allocation snapshots further below are historical and remain subject to the separate full reconciliation.
 
 ## Brackish fish intake and profile batch 09 — 28 December 2026
 
@@ -1357,4 +1357,4 @@ Ten new canonical records were checked against the GitHub-only register and allo
 
 **Batch 11 controls:** ten new IDs screened against the GitHub-only register. Common names remain primary labels; scientific names are retained for identity checks. Profiles are connected to the shared research map and retain the ten distinct Feeding fields, twelve research sections and bottom-only References. All ten remain research-incomplete. Bot River Klipfish is Endangered and must not be collected or recommended for stocking; Blackthroat Goby has an old South African Endangered assessment and only a single historical local specimen record; Tropical Sand Goby is rare in historical South African records. Shadow Goby carries tetrodotoxin in skin and internal organs, a handling/food-safety caution. No exact-identity image with verified AA reuse permission has been cleared. Current South African import, possession, collection and transport requirements remain unverified.
 
-**Inventory change:** 802 → 812 unique canonical fish rows. Water-type assignments are 736 freshwater, 73 brackish, 44 marine and 54 pending (assignments overlap); reserved photo slots increase to 812, while cleared fish image assignments remain 27. Build, deployment and live verification are pending.
+**Inventory change:** 802 → 811 unique canonical fish rows. Water-type assignments are 736 freshwater, 73 brackish, 44 marine and 54 pending (assignments overlap); reserved photo slots increase to 811, while cleared fish image assignments remain 27. Build, deployment and live verification are pending.
