@@ -66,9 +66,9 @@ test('760-row historical inventory reconciles to 762 after nine duplicate alloca
 
 test('water-type assignments and pending identities remain explicit', () => {
   assert.equal(entries.filter(entry => entry.water === 'Water type to confirm').length, 54);
-  assert.equal(entries.filter(entry => entry.water.split(', ').includes('Freshwater')).length, 737);
-  assert.equal(entries.filter(entry => entry.water.split(', ').includes('Brackish')).length, 83);
-  assert.equal(entries.filter(entry => entry.water.split(', ').includes('Marine')).length, 52);
+  assert.equal(entries.filter(entry => entry.water.split(', ').includes('Freshwater')).length, 734);
+  assert.equal(entries.filter(entry => entry.water.split(', ').includes('Brackish')).length, 82);
+  assert.equal(entries.filter(entry => entry.water.split(', ').includes('Marine')).length, 46);
   assert.match(catalogue, /waterTypeAssignmentPending: entry\.waterTypes\.length === 0/);
   assert.match(app, /record\.mainCategory === 'Fish' && record\.waterTypeAssignmentPending === true && waterType === 'Freshwater'/);
 });
@@ -603,8 +603,8 @@ test('brackish profile batch 03 reviews six existing fish profiles without addin
 test('Brackish batch 05 adds three unique canonical entries with connected research profiles and ten feeding fields', () => {
   const expected = [
     ['platystacus-cotylephorus', 'Banded Banjo Catfish', 'Freshwater, Brackish'],
-    ['pseudomugil-cyanodorsalis', 'Neon Blue-eye', 'Freshwater, Brackish, Marine'],
-    ['pseudomugil-inconspicuus', 'Inconspicuous Blue-eye', 'Freshwater, Brackish, Marine'],
+    ['pseudomugil-cyanodorsalis', 'Neon Blue-eye', 'Brackish, Marine'],
+    ['pseudomugil-inconspicuus', 'Inconspicuous Blue-eye', 'Freshwater, Brackish'],
   ];
   for (const [id, name, water] of expected) {
     assert.equal(entries.filter(entry => entry.id === id).length, 1, 'Expected one canonical register row for ' + id);
@@ -624,7 +624,7 @@ test('Brackish batch 05 adds three unique canonical entries with connected resea
 
 test('Brackish batch 06 adds two unique canonical entries with connected research profiles and ten feeding fields', () => {
   const expected = [
-    ['ariopsis-seemanni', 'Colombian Shark Catfish', 'Freshwater, Brackish, Marine'],
+    ['ariopsis-seemanni', 'Colombian Shark Catfish', 'Brackish, Marine'],
     ['polynemus-multifilis', 'Elegant Paradise Fish', 'Freshwater, Brackish'],
   ];
   for (const [id, name, water] of expected) {
@@ -644,9 +644,9 @@ test('Brackish batch 06 adds two unique canonical entries with connected researc
 
 test('Brackish batch 07 adds three unique canonical entries with connected research profiles and ten feeding fields', () => {
   const expected = [
-    ['bostrychus-sinensis', 'Four-eyed Sleeper', 'Freshwater, Brackish, Marine'],
+    ['bostrychus-sinensis', 'Four-eyed Sleeper', 'Freshwater, Brackish'],
     ['butis-butis', 'Duckbill Sleeper', 'Freshwater, Brackish'],
-    ['eleotris-fusca', 'Dusky Sleeper', 'Freshwater, Brackish, Marine'],
+    ['eleotris-fusca', 'Dusky Sleeper', 'Freshwater, Brackish'],
   ];
   for (const [id, name, water] of expected) {
     assert.equal(entries.filter(entry => entry.id === id).length, 1, 'Expected one canonical register row for ' + id);
@@ -667,15 +667,15 @@ test('Brackish batch 07 adds three unique canonical entries with connected resea
 test('Brackish Batch 08 contains ten unique canonical fish with connected twelve-section profiles and ten feeding fields', () => {
   const expected = [
     ['neovespicula-depressifrons', 'Leaf Goblinfish', 'Brackish, Marine'],
-    ['mugilogobius-tigrinus', 'Tiger Dwarf Goby', 'Brackish'],
-    ['mangarinus-waterousi', 'Chiseltooth Goby', 'Freshwater, Brackish, Marine'],
-    ['butis-koilomatodon', 'Mud Sleeper', 'Freshwater, Brackish, Marine'],
-    ['pseudogobius-javanicus', 'Java Fat-nose Goby', 'Brackish'],
-    ['ambassis-gymnocephalus', 'Bald Glassy', 'Freshwater, Brackish, Marine'],
-    ['ambassis-nalua', 'Scalloped Perchlet', 'Freshwater, Brackish, Marine'],
+    ['mugilogobius-tigrinus', 'Tiger Dwarf Goby', 'Freshwater, Brackish'],
+    ['mangarinus-waterousi', 'Chiseltooth Goby', 'Freshwater, Brackish'],
+    ['butis-koilomatodon', 'Mud Sleeper', 'Freshwater, Brackish'],
+    ['pseudogobius-javanicus', 'Java Fat-nose Goby', 'Freshwater, Brackish'],
+    ['ambassis-gymnocephalus', 'Bald Glassy', 'Brackish, Marine'],
+    ['ambassis-nalua', 'Scalloped Perchlet', 'Brackish, Marine'],
     ['ambassis-macracanthus', 'Estuarine Glass Perchlet', 'Freshwater, Brackish, Marine'],
-    ['acentrogobius-viridipunctatus', 'Spotted Green Goby', 'Freshwater, Brackish, Marine'],
-    ['ambassis-natalensis', 'Slender Glassy', 'Freshwater, Brackish, Marine'],
+    ['acentrogobius-viridipunctatus', 'Spotted Green Goby', 'Brackish, Marine'],
+    ['ambassis-natalensis', 'Slender Glassy', 'Freshwater, Brackish'],
   ];
   assert.equal(expected.length, 10);
   for (const [id, name, water] of expected) {
