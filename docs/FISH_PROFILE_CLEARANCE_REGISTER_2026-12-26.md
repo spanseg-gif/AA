@@ -39,7 +39,7 @@ All ten existing IDs were confirmed in the register before profile application. 
 
 **Duplicate audit (28 December 2026):** the active register contains 812 rows, 812 unique IDs and 812 unique common-name titles. No exact duplicate fully specified scientific binomials were found. Repeated genus-only identities such as *Ancistrus* sp. and other L-number forms remain separate where locality/code identity is unresolved; do not merge by genus alone. Confirmed alias groups already merged remain one catalogue record (including L071/L181/L249 and L413/L416). *Panaque nigrolineatus* (Royal Pleco/L190) and the formally described subspecies *P. nigrolineatus laurafabianae* (Watermelon Pleco/L330) remain separate searchable locality-form entries, not duplicates; the 2020 taxonomic paper recognises the latter as a subspecies.
 
-**Inventory effect:** profile-only update; the active fish register remains 812 canonical rows. Deployment and live profile rendering for this batch are pending CI verification.
+**Inventory effect:** profile-only update; the active fish register remains 812 canonical rows. Deployment and live profile rendering are **Completed & verified**. GitHub Actions workflow [#52184188229](https://github.com/spanseg-gif/AA/actions/runs/52184188229) passed regression/catalogue tests, TypeScript build, Pages artifact publication, GitHub Pages deployment, live site/bundle/fish-inventory/deployed-commit checks, and Chromium launch verification. Deployed application commit: `d5853c5b902391e99e2e16742b181287195db515`.
 
 ## Allocation target
 
