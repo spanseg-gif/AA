@@ -1076,7 +1076,7 @@ test('all attributed fish image candidates are included in the catalogue review 
   const brackishCandidates = matched.filter(([id]) => brackish.some(entry => entry.id === id));
   assert.equal(brackish.length, 93, 'Brackish fish inventory must match the active canonical register');
   assert.equal(brackishCandidates.length, 25, 'Brackish image candidates must include the 11 existing plus 14 new candidates');
-  const firstBrackishPhotoBatch = ['brachygobius-doriae','gobioides-broussonnettii','monodactylus-sebae','scatophagus-argus','dichotomyctere-nigroviridis','monodactylus-argenteus','scatophagus-tetracanthus','zenarchopterus-dunckeri','lucania-parva','fundulus-heteroclitus','syngnathus-scovelli','cyprinodon-variegatus','fundulus-grandis','terapon-jarbua'];
+  const firstBrackishPhotoBatch = ['brachygobius-doriae','gobioides-broussonnetii','monodactylus-sebae','scatophagus-argus','dichotomyctere-nigroviridis','monodactylus-argenteus','scatophagus-tetracanthus','zenarchopterus-dunckeri','lucania-parva','fundulus-heteroclitus','syngnathus-scovelli','cyprinodon-variegatus','fundulus-grandis','terapon-jarbua'];
   for (const id of firstBrackishPhotoBatch) {
     const entry = brackish.find(item => item.id === id);
     const image = imageCandidates[id];
