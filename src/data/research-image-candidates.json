@@ -2386,5 +2386,65 @@
     "imageReviewedAt": "2026-12-28",
     "imageIdentityStatus": "unconfirmed",
     "imageNotes": "Wikimedia Commons photograph is credited to AravindManoj and identified on the source page as Mangarinus waterousi; Fish Wiki records the image as CC BY-SA 4.0 via Wikimedia Commons. The original photographer label is retained as a lead, not proof of identity. Display provisionally and visually review."
+  },
+  "syngnathus-temminckii": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Syngnathus_temminckii_at_Outer_photographers_reef.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Syngnathus_temminckii_at_Outer_photographers_reef.jpg",
+    "imageCredit": "Pbsouthwood",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-28",
+    "imageIdentityStatus": "unconfirmed",
+    "imageNotes": "Wikimedia Commons photograph is captioned Syngnathus temminckii at Outer Photographers Reef, 2,048 × 1,536 px, by Pbsouthwood, CC BY-SA 4.0. Retain the uploader's taxon label as provisional; visually review before confirming."
+  },
+  "caffrogobius-nudiceps": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Caffrogobius_nudiceps_at_FBYC.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Caffrogobius_nudiceps_at_FBYC.jpg",
+    "imageCredit": "Pbsouthwood",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-28",
+    "imageIdentityStatus": "unconfirmed",
+    "imageNotes": "Wikimedia Commons photograph is captioned Caffrogobius nudiceps at FBYC and licensed CC BY-SA 4.0. The photographer's label is retained as a lead, not treated as proof; display provisionally for visual review."
+  },
+  "galeichthys-feliceps": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Galeichthys_feliceps_at_Castor_rock_north.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Galeichthys_feliceps_at_Castor_rock_north.jpg",
+    "imageCredit": "Pbsouthwood",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-28",
+    "imageIdentityStatus": "unconfirmed",
+    "imageNotes": "Wikimedia Commons photograph is captioned Galeichthys feliceps at Castor Rock North, 2,048 × 1,536 px, by Pbsouthwood, CC BY-SA 4.0. Display provisionally; verify the photographed catfish visually."
+  },
+  "monodactylus-falciformis": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Monodactylus_falciformis.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Monodactylus_falciformis.jpg",
+    "imageCredit": "Brian Gratwicke",
+    "imageLicense": "CC BY 2.0",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-28",
+    "imageIdentityStatus": "unconfirmed",
+    "imageNotes": "Wikimedia Commons photograph is captioned Monodactylus falciformis from Cape Town, South Africa. Flickr source was reviewed and confirmed CC BY 2.0. Display provisionally pending visual identity review."
+  },
+  "syngnathus-watermeyeri": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Syngnathus_watermeyeri.png?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Syngnathus_watermeyeri.png",
+    "imageCredit": "Tesk0002",
+    "imageLicense": "CC BY-SA 4.0 (also offered under GFDL 1.2+)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-28",
+    "imageIdentityStatus": "unconfirmed",
+    "imageNotes": "Wikimedia Commons image is captioned as the critically endangered estuarine pipefish Syngnathus watermeyeri, endemic to South Africa's south coast. The file is 1,175 × 479 px and licensed CC BY-SA 4.0. Display provisionally; verify the specimen visually."
+  },
+  "hippichthys-heptagonus": {
+    "imageUrl": "https://fishesofaustralia.net.au/images/image/HippichHeptagon2DinhDTran.jpg",
+    "imageSourceUrl": "https://fishesofaustralia.net.au/home/species/1532",
+    "imageCredit": "Dinh D. Tran, FiMSeA",
+    "imageLicense": "CC BY (as stated by Fishes of Australia)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-28",
+    "imageIdentityStatus": "unconfirmed",
+    "imageNotes": "Fishes of Australia labels the photograph as Hippichthys heptagonus and states CC BY Attribution. The page credits Dinh D. Tran, FiMSeA. The source does not specify a version in the displayed licence statement, so preserve the wording exactly and display provisionally."
   }
 }
