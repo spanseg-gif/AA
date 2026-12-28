@@ -1,5 +1,31 @@
 # Aquarium Adventures — fish catalogue allocation register
 
+## Brackish photo batch 01 — 28 December 2026
+
+A GitHub-only audit of the active canonical fish inventory found **93 Brackish-assigned fish**. Before this pass, 11 had attributed photo-candidate records. Fourteen additional candidates were found in the first 50 missing-image search queue and added directly to `src/data/research-image-candidates.json`:
+
+- **Bumblebee goby** — `brachygobius-doriae`
+- **Violet goby (dragon goby)** — `gobioides-broussonnettii`
+- **African moony** — `monodactylus-sebae`
+- **Spotted scat** — `scatophagus-argus`
+- **Green spotted puffer** — `dichotomyctere-nigroviridis`
+- **Silver moony** — `monodactylus-argenteus`
+- **African scat** — `scatophagus-tetracanthus`
+- **Duncker's river garfish** — `zenarchopterus-dunckeri`
+- **Rainwater killifish** — `lucania-parva`
+- **Mummichog** — `fundulus-heteroclitus`
+- **Gulf pipefish** — `syngnathus-scovelli`
+- **Sheepshead minnow** — `cyprinodon-variegatus`
+- **Gulf killifish** — `fundulus-grandis`
+- **Jarbua terapon** — `terapon-jarbua`
+
+All 14 are marked **needs_review**. The Wikimedia Commons file caption/photographer label is retained as a lead, not treated as proof of species identity. Each record includes the image URL, source page, creator attribution, reuse licence and a note requiring visual review. No image was marked as an exact verified match.
+
+**Brackish photo-candidate count:** 11 existing + 14 added = **25 of 93**. **68 Brackish fish still have no attributed image candidate**. Within the first 50 missing-image search queue, 14 candidates were added and 36 remain without candidates. The next pass should continue through those 36 before moving to the remaining 32.
+
+**Status:** Implemented not yet verified. Registry and regression-test updates are committed; deployment and live rendered-image checks are still required. Counts refer to attributed candidates in GitHub, not confirmed live-rendered images.
+
+
 ## Freshwater research batch 01 — applied to existing catalogue records (28 December 2026)
 
 Six existing freshwater fish entries now have species-level research connected directly to their live detail profiles; no new catalogue rows were created and no existing records were duplicated:
