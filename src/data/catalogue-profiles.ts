@@ -396,13 +396,13 @@ const CATALOGUE_DETAILED_PROFILES_SOURCE: Record<string, CatalogueDetailedProfil
     }
   },
   "pangio-myersi": {
-    "imageUrl": "",
-    "imageSourceUrl": "",
-    "imageCredit": "Not assigned",
-    "imageLicense": "Not assigned — reuse licence not verified",
-    "imageStatus": "no_match_found",
-    "imageReviewedAt": "2026-12-20",
-    "imageNotes": "Search results returned Pangio kuhlii and retailer photos, but no clearly identified Pangio myersi image with verified reuse rights. Do not substitute a related species.",
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/8/88/Pangio_semicincta.jpg',
+    imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Pangio_semicincta.jpg',
+    imageCredit: 'AverageWalrus',
+    imageLicense: 'CC BY-SA 4.0',
+    imageStatus: 'lookalike_pending_authorisation',
+    imageReviewedAt: '2026-12-28',
+    imageNotes: 'Lookalike only: Pangio semicincta, same genus and a closely related barred kuhli-loach form, but not P. myersi. CC BY-SA 4.0. User-approved close-lookalike strategy; keep the visible lookalike label and replace when an exact P. myersi photograph is available.',
     "profile": {
       "identification": "Giant kuhli loach, also known as Myer's loach. A barred cobitid with an orange body and usually 8–11 very broad, regular dark bars. A dark submarginal bar or row of spots on the caudal fin helps distinguish it from P. kuhlii and P. semicincta, which have a dark caudal-base blotch only.",
       "origin": "Native to the lower Mekong basin in Laos, Cambodia and Thailand. The type locality is Nong Khor in southeastern Thailand.",
@@ -1041,6 +1041,47 @@ const CATALOGUE_DETAILED_PROFILES_SOURCE: Record<string, CatalogueDetailedProfil
     imageLicense: 'CC BY 4.0',
     imageReviewedAt: '2026-12-28',
     imageNotes: 'Lookalike only: Pseudomugil tenellus, same blue-eye genus but not P. inconspicuus. CC BY 4.0. The image was visually inspected; keep the visible lookalike label and replace when an exact P. inconspicuus photograph is available.',
+    imageStatus: 'lookalike_pending_authorisation'},
+
+  'lacustricola-myaposae': {
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Lacustricola_myaposae_(10.3897-zookeys.923.48420)_Figure_7.jpg',
+    imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Lacustricola_myaposae_(10.3897-zookeys.923.48420)_Figure_7.jpg',
+    imageCredit: 'Bragança PHN, van Zeeventer RM, Bills R, Tweddle D and Chakona A (2020)',
+    imageLicense: 'CC BY 4.0',
+    imageReviewedAt: '2026-12-28',
+    imageNotes: 'Exact-species candidate from the 2020 ZooKeys paper on Lacustricola myaposae. The article and associated Commons media are CC BY 4.0. File preview could not be independently inspected in this check; keep needs_review until the live app confirms rendering and the figure identity.',
+    imageStatus: 'needs_review'},
+  'micropanchax-johnstoni': {
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/e/eb/Lacustricola_johnstoni_%2810.3897-zookeys.923.48420%29_Figure_4.jpg',
+    imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Lacustricola_johnstoni_(10.3897-zookeys.923.48420)_Figure_4.jpg',
+    imageCredit: 'Bragança PHN, van Zeeventer RM, Bills R, Tweddle D and Chakona A (2020)',
+    imageLicense: 'CC BY 4.0',
+    imageReviewedAt: '2026-12-28',
+    imageNotes: 'Exact-species candidate: the paper figure identifies Lacustricola johnstoni, colouration in life. The AA record uses Micropanchax johnstoni; current taxonomic sources differ on the genus combination, so retain needs_review pending identity reconciliation. CC BY 4.0.',
+    imageStatus: 'needs_review'},
+  'platystacus-cotylephorus': {
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Platystacus_cotylephorus_-_Peitschenwels.jpg',
+    imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Platystacus_cotylephorus_-_Peitschenwels.jpg',
+    imageCredit: '5snake5',
+    imageLicense: 'CC0 1.0',
+    imageReviewedAt: '2026-12-28',
+    imageNotes: 'Exact Banded banjo (Platystacus cotylephorus) photograph from Wikimedia Commons, creator 5snake5; reuse status is reported as CC0 1.0. The individual Commons file page did not load during this check, so keep needs_review until live rendering is confirmed.',
+    imageStatus: 'needs_review'},
+  'gastromyzon-punctulatus': {
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/f/f1/Gastromyzon_ctenocephalus_picture2.jpg',
+    imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Gastromyzon_ctenocephalus_picture2.jpg',
+    imageCredit: 'HelinaKa',
+    imageLicense: 'CC BY-SA 4.0',
+    imageReviewedAt: '2026-12-28',
+    imageNotes: 'Lookalike only: Gastromyzon ctenocephalus, same genus and a similar hillstream-loach body form, but not G. punctulatus. CC BY-SA 4.0. Keep the visible lookalike label and replace when an exact G. punctulatus photograph is available.',
+    imageStatus: 'lookalike_pending_authorisation'},
+  'monodactylus-kottelati': {
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/e/ea/Monodactylus_sebae.jpg',
+    imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Monodactylus_sebae.jpg',
+    imageCredit: 'Ltshears',
+    imageLicense: 'CC BY-SA 3.0',
+    imageReviewedAt: '2026-12-28',
+    imageNotes: 'Lookalike only: African moony (Monodactylus sebae), same genus and similar deep-bodied moony form, but not M. kottelati. CC BY-SA 3.0. Keep the visible lookalike label and replace when an exact Kottelat\'s moony photograph is available.',
     imageStatus: 'lookalike_pending_authorisation'},
 
 };
