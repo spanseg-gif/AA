@@ -1018,6 +1018,31 @@ const CATALOGUE_DETAILED_PROFILES_SOURCE: Record<string, CatalogueDetailedProfil
     imageNotes: 'Very close lookalike: exact L181 Ancistrus photograph, a related white-spot bristlenose close to L180, but not the L180 specimen. CC BY 4.0. Keep the visible lookalike label and replace when an exact L180 photograph is available.',
     imageStatus: 'lookalike_pending_authorisation'},
 
+  'allenbatrachus-grunniens': {
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/0/02/Allenbatrachus_grunniens_-_Grunniens_S%C3%BC%C3%9Fwasser_Kr%C3%B6tenfisch.jpg',
+    imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Allenbatrachus_grunniens_-_Grunniens_S%C3%BC%C3%9Fwasser_Kr%C3%B6tenfisch.jpg',
+    imageCredit: '5snake5',
+    imageLicense: 'CC0 1.0',
+    imageReviewedAt: '2026-12-28',
+    imageNotes: 'Exact Grunting toadfish (Allenbatrachus grunniens) aquarium photograph. Commons file page confirms species, creator 5snake5 and CC0 1.0. Original file URL returned an access error during this check, so keep as needs_review until the live app confirms the image renders.',
+    imageStatus: 'needs_review'},
+  'pseudomugil-cyanodorsalis': {
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/8/86/Pseudomugil_signifer_in_habitat.jpg',
+    imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Pseudomugil_signifer_in_habitat.jpg',
+    imageCredit: 'Lek Khauv',
+    imageLicense: 'CC BY 4.0',
+    imageReviewedAt: '2026-12-28',
+    imageNotes: 'Lookalike only: Pacific blue-eye (Pseudomugil signifer), same genus but not P. cyanodorsalis. CC BY 4.0. The file page confirms the species, photographer and licence; keep the visible lookalike label and replace when an exact P. cyanodorsalis photograph is available.',
+    imageStatus: 'lookalike_pending_authorisation'},
+  'pseudomugil-inconspicuus': {
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/5/5d/Pseudomugil_tenellus_-_Tom_Ferguson_-_655859903.jpeg',
+    imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Pseudomugil_tenellus_-_Tom_Ferguson_-_655859903.jpeg',
+    imageCredit: 'Tom Ferguson',
+    imageLicense: 'CC BY 4.0',
+    imageReviewedAt: '2026-12-28',
+    imageNotes: 'Lookalike only: Pseudomugil tenellus, same blue-eye genus but not P. inconspicuus. CC BY 4.0. The image was visually inspected; keep the visible lookalike label and replace when an exact P. inconspicuus photograph is available.',
+    imageStatus: 'lookalike_pending_authorisation'},
+
 };
 
 const blankDetailedProfile: FishDetailedProfile = {
