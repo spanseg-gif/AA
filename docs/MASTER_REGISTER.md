@@ -1602,3 +1602,14 @@ The Beginner Tank guide under My Aquarium now distinguishes Freshwater, Brackish
 - No exact-identity images with verified AA reuse permission were cleared. South African legal/import/collection status remains unverified where not specifically documented.
 - **Inventory:** 820 → 830 canonical fish rows; 743 freshwater, 93 brackish, 58 marine and 54 water-type-pending assignments (overlapping).
 - **Status:** Implemented not yet verified. Regression tests, TypeScript build, GitHub Pages publication, live inventory/deployed-commit checks and Chromium verification are pending.
+
+
+## 28 December 2026 — fish image allocation and catalogue reconciliation
+
+- Canonical fish inventory is 830 rows with 830 unique IDs and common names. Current water-type assignments: 743 freshwater, 93 brackish, 58 marine and 54 pending (overlapping assignments).
+- Every canonical fish receives a reserved photo slot, but a slot is not an allocated photograph. Image assignment is tracked separately.
+- The image candidate registry has 165 records; 34 IDs match the current fish inventory (27 marked `cleared`, 7 `needs_review`). Only 25 satisfy the stricter automatic assignment gate: exact scientific-name match, source URL, creator, licence, cleared status and user-confirmed visual identity. Two other `cleared` records are intentionally withheld pending exact identity confirmation.
+- The canonical catalogue code now applies those 25 exact-confirmed images by stable fish ID; unverified candidates are not substituted for species images. This is a source assignment audit, not proof that every URL loads or renders on the live site.
+- Fish without an approved image retain the honest **Photo coming soon** state. The fish image backlog remains substantial; the previous 550-item queue is a stale snapshot and must be regenerated against the 830-row canonical register before it is used for progress totals.
+- The latest pre-repair deployment run failed on stale 820-row and water-type assertions; the common-name runtime validation has been corrected to 830. Re-run regression tests, build, Pages publication and live image rendering checks before calling the update verified.
+- **Status:** Implemented not yet verified. Image identity/licence clearance and live image rendering remain separate checks.
