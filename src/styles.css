@@ -1176,3 +1176,25 @@
 .beginner-reading-links strong{color:#244d43;font-size:13px}
 .beginner-reading-links a{color:#087d91;font-size:12px;line-height:1.5;text-decoration:underline;text-underline-offset:2px}
 @media(max-width:760px){.beginner-water-type-grid{grid-template-columns:1fr}.beginner-water-types,.beginner-brackish-guide{padding:14px}.beginner-brackish-guide ol{padding-left:20px}}
+
+/* Administrator-only photo replacement */
+.aa-admin-photo-root{position:fixed;right:18px;bottom:18px;z-index:10000;font-family:inherit}
+.aa-admin-photo-launcher{display:flex;align-items:center;gap:9px;border:0;border-radius:999px;padding:13px 18px;background:#087f83;color:#fff;font-weight:700;box-shadow:0 8px 28px #003c3c35;cursor:pointer}
+.aa-admin-photo-panel{position:absolute;right:0;bottom:62px;width:min(440px,calc(100vw - 28px));max-height:min(82vh,820px);overflow:auto;background:var(--surface,#fff);color:var(--text,#183b3b);border:1px solid var(--border,#d8e2df);border-radius:18px;padding:18px;box-shadow:0 18px 60px #102d2d38}
+.aa-admin-photo-header{display:flex;justify-content:space-between;gap:12px;align-items:flex-start;margin-bottom:14px}
+.aa-admin-photo-header h2{font-size:21px;margin:5px 0}
+.aa-admin-photo-header p{display:flex;align-items:center;gap:6px;font-size:12px;margin:0;color:var(--muted,#627776)}
+.aa-admin-photo-close{border:0;background:transparent;padding:7px;cursor:pointer;color:inherit}
+.aa-admin-photo-notice,.aa-admin-photo-existing{display:flex;gap:8px;align-items:flex-start;padding:10px 12px;border-radius:10px;background:#eaf6f4;color:#245b58;font-size:12px;margin:12px 0}
+.aa-admin-photo-panel form{display:grid;gap:11px}
+.aa-admin-photo-panel label{display:grid;gap:5px;font-size:13px;font-weight:650}
+.aa-admin-photo-panel input,.aa-admin-photo-panel select,.aa-admin-photo-panel textarea{box-sizing:border-box;width:100%;min-width:0;border:1px solid var(--border,#ccd9d6);border-radius:9px;padding:10px 11px;background:var(--background,#fff);color:inherit;font:inherit;font-weight:400}
+.aa-admin-photo-panel input[type=file]{font-size:12px;padding:9px}
+.aa-admin-photo-panel label small{font-size:11px;color:var(--muted,#647675);font-weight:400}
+.aa-admin-photo-preview{display:grid;gap:6px;padding:8px;border:1px solid var(--border,#d8e2df);border-radius:12px;font-size:11px;color:var(--muted,#647675)}
+.aa-admin-photo-preview img{display:block;width:100%;max-height:220px;object-fit:contain;border-radius:8px;background:#eef3f1}
+.aa-admin-photo-save{width:100%;display:flex;justify-content:center;align-items:center;gap:8px}
+.aa-admin-photo-restore{display:flex;justify-content:center;align-items:center;gap:7px;border:1px solid var(--border,#ccd9d6);background:transparent;color:inherit;padding:10px;border-radius:9px;cursor:pointer}
+.aa-admin-photo-success{margin-top:12px;padding:10px;border-radius:10px;background:#e9f6ec;color:#205c30;font-size:12px}
+.aa-admin-photo-footnote{display:block;margin-top:12px;color:var(--muted,#647675);font-size:11px;line-height:1.5}
+@media(max-width:520px){.aa-admin-photo-root{right:10px;bottom:10px}.aa-admin-photo-launcher{padding:12px 15px}.aa-admin-photo-panel{right:-2px;bottom:58px;padding:14px;max-height:78vh}}
