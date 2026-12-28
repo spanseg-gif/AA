@@ -55,7 +55,7 @@ A fifth pass added the **Banded Banjo** — `platystacus-cotylephorus`. The Comm
 
 A sixth pass added the **Chiseltooth Goby** — `mangarinus-waterousi`. The Commons photo is credited to AravindManoj and is listed as CC BY-SA 4.0; its original source label remains provisional pending visual review.
 
-**Brackish photo-candidate count:** 11 existing + 52 added = **63 of 93**. **30 Brackish fish still have no attributed image candidate**. Within the first 50 missing-image search queue, 32 candidates were added and 18 remain without candidates. The next pass should continue through those 36 before moving to the remaining 32.
+**Brackish photo-candidate count:** 11 existing + 53 added = **64 of 93**. **29 Brackish fish still have no attributed image candidate**. Within the first 50 missing-image search queue, 32 candidates were added and 18 remain without candidates. The next pass should continue through those 36 before moving to the remaining 32.
 
 **Status:** Implemented not yet verified. Registry and regression-test updates are committed; deployment and live rendered-image checks are still required. Counts refer to attributed candidates in GitHub, not confirmed live-rendered images.
 
@@ -466,6 +466,9 @@ A fifth search pass added three more provisional photographs:
 - **Knysna Seahorse** — `hippocampus-capensis` (Cape Town photograph, CC BY 2.0)
 - **Greenback Mullet** — `planiliza-subviridis` (Fishes of Australia source, CC BY 3.0)
 - **Grey Eel-catfish** — `plotosus-canius` (underwater photograph, CC BY 3.0)
+
+
+A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardsonii`. The Commons file is captioned with the older name *Liza richardsonii* and Southern Mullet; it is a 3,456 × 5,184 px Two Oceans Aquarium photograph by Mike Peel under CC BY-SA 4.0. The original label is retained as provisional.
 
 ## Complete fish inventory
 
