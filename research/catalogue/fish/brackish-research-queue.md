@@ -358,7 +358,7 @@ Updated application source: `src/data/brackish-fish-research-batch-08.ts`. All t
 
 The research applied includes verified southern African distribution/habitat records where available, adult size records with TL/SL distinctions retained, natural salinity ranges explicitly separated from captive targets, feeding and reproduction evidence, and explicit unresolved captive-care requirements. Bot River Klipfish is Endangered and excluded from stocking recommendations; Blackthroat Goby has an old Endangered assessment and only one historical local specimen record; Tropical Sand Goby is rare in historical South African records. Shadow Goby has tetrodotoxin in skin and internal organs, recorded as a handling/food-safety warning. The Eyebrow Goby's local occurrence still needs locality-level confirmation. All ten remain research-incomplete, not stocking approvals. No exact-identity licensed images are cleared; South African legal/import/collection status remains unverified.
 
-**Inventory:** 802 → 812 unique canonical fish records. Water-type assignments: 736 freshwater, 73 brackish, 44 marine and 54 pending (overlapping). Photo slots 812; cleared fish image assignments remain 27.
+**Inventory:** 802 → 812 unique canonical fish records. Water-type assignments: 735 freshwater, 73 brackish, 44 marine and 54 pending (overlapping). Photo slots 812; cleared fish image assignments remain 27.
 
 **GitHub files:** `src/data/brackish-fish-research-batch-11.ts`, `src/data/fish-research-profiles.ts`, `docs/FISH_PROFILE_CLEARANCE_REGISTER_2026-12-26.md`, `src/data/aquarium-catalog.ts`, `verification/fish-catalogue-population.test.cjs` and `.github/workflows/deploy.yml`.
 
@@ -369,4 +369,4 @@ The research applied includes verified southern African distribution/habitat rec
 
 Research notes distinguish estuary nursery use from full-life-cycle brackish residency, and field salinity from captive targets. River Pipefish is Endangered and limited to a few South African estuaries; no collection or stocking recommendation. Large adult fishes are not routine community-aquarium choices. All profiles remain research-incomplete, with ten Feeding fields, twelve research sections, bottom-only References, unresolved captive-care details and no cleared licensed images.
 
-**Inventory:** 811 → 821 unique canonical records; 736 freshwater, 83 brackish, 52 marine and 54 pending water-type assignments (overlapping); photo slots 821; cleared fish image assignments 27.
+**Inventory:** 811 → 821 unique canonical records; 735 freshwater, 83 brackish, 52 marine and 54 pending water-type assignments (overlapping); photo slots 821; cleared fish image assignments 27.

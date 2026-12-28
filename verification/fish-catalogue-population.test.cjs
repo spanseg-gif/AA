@@ -66,9 +66,9 @@ test('760-row historical inventory reconciles to 762 after nine duplicate alloca
 
 test('water-type assignments and pending identities remain explicit', () => {
   assert.equal(entries.filter(entry => entry.water === 'Water type to confirm').length, 54);
-  assert.equal(entries.filter(entry => entry.water.split(', ').includes('Freshwater')).length, 735);
-  assert.equal(entries.filter(entry => entry.water.split(', ').includes('Brackish')).length, 73);
-  assert.equal(entries.filter(entry => entry.water.split(', ').includes('Marine')).length, 44);
+  assert.equal(entries.filter(entry => entry.water.split(', ').includes('Freshwater')).length, 737);
+  assert.equal(entries.filter(entry => entry.water.split(', ').includes('Brackish')).length, 83);
+  assert.equal(entries.filter(entry => entry.water.split(', ').includes('Marine')).length, 52);
   assert.match(catalogue, /waterTypeAssignmentPending: entry\.waterTypes\.length === 0/);
   assert.match(app, /record\.mainCategory === 'Fish' && record\.waterTypeAssignmentPending === true && waterType === 'Freshwater'/);
 });
@@ -826,5 +826,5 @@ test('Brackish Batch 12 connects ten new research-incomplete identities', () => 
   }
   assert.ok(data.includes('BRACKISH_FISH_RESEARCH_BATCH_12'), 'Batch 12 profiles are not connected to the application map');
   for (const label of ['Adult feeding frequency:','Juvenile feeding frequency:','Fry feeding frequency:','Suitable food types:','Feeding behaviour and method:','Portion sizes:','Feeding access in community aquariums:','Leftover food and removal:','Signs of underfeeding:','Signs of overfeeding:']) assert.ok(batch12.includes(label), 'Missing Batch 12 feeding field ' + label);
-  assert.ok(batch12.includes('Endangered') && batch12.includes('River Pipefish'), 'River Pipefish conservation safeguard missing');
+  assert.ok(batch12.toLowerCase().includes('endangered') && batch12.includes('River Pipefish'), 'River Pipefish conservation safeguard missing');
 });

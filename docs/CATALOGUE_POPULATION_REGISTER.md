@@ -472,7 +472,7 @@ Ten fish were added to the canonical GitHub register with research-incomplete pr
 - Connected ten research-incomplete profiles with twelve sections, ten distinct Feeding fields, bottom-only References, species-specific evidence and explicit unresolved captive-care items.
 - Conservation and safety controls: Bot River Klipfish is Endangered and not a stocking recommendation; Blackthroat Goby has a historical Endangered assessment and very limited local records; Tropical Sand Goby is historically rare locally; Shadow Goby has tetrodotoxin in skin and internal organs. Eyebrow Goby South African locality confirmation remains outstanding.
 - No exact-identity licensed images cleared. Current South African legal/import/collection requirements remain unverified.
-- GitHub register: 802 → 812 unique canonical fish records. Water-type assignments: 736 freshwater, 73 brackish, 44 marine and 54 pending (overlapping). Photo slots 812; cleared fish image assignments remain 27.
+- GitHub register: 802 → 812 unique canonical fish records. Water-type assignments: 735 freshwater, 73 brackish, 44 marine and 54 pending (overlapping). Photo slots 812; cleared fish image assignments remain 27.
 - Runtime inventory validation, regression coverage and deployment smoke-test expectations updated to 812. Build, deployment and live verification are pending.
 - Live app: https://spanseg-gif.github.io/AA/.
 
@@ -499,5 +499,5 @@ Ten fish were added to the canonical GitHub register with research-incomplete pr
 - Researched natural distribution, estuary use, life-stage habitat, available adult size, diet and reproduction. Field salinity records remain distinct from captive water targets; unknown captive requirements are explicitly unresolved.
 - River Pipefish is Endangered and confined to a few South African estuaries; no collection or routine stocking recommendation. Large adult species are marked unsuitable for routine community aquariums or not assessed where evidence is insufficient.
 - All ten profiles remain research-incomplete, include twelve sections and ten distinct Feeding fields, and have references consolidated at the bottom. No exact-identity licensed image cleared; South African legal status remains unverified.
-- GitHub-only inventory: **811 → 821** unique canonical fish records. Water-type assignments: **736 freshwater, 83 brackish, 52 marine, 54 pending** (overlapping); photo slots 821; cleared fish image assignments remain 27.
+- GitHub-only inventory: **811 → 821** unique canonical fish records. Water-type assignments: **735 freshwater, 83 brackish, 52 marine, 54 pending** (overlapping); photo slots 821; cleared fish image assignments remain 27.
 - Status: **Implemented not yet verified**. Await build, deployment, live smoke test and visible catalogue check before Batch 13.
