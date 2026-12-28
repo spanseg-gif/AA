@@ -34,7 +34,14 @@ A second search pass added nine more provisional candidates from the same first-
 - **Leaf Goblinfish** — `neovespicula-depressifrons` (the file uses the synonym *Vespicula*)
 - **Colombian Shark Catfish** — `ariopsis-seemanni` (the file uses the synonym *Sciades*)
 
-**Brackish photo-candidate count:** 11 existing + 23 added = **34 of 93**. **59 Brackish fish still have no attributed image candidate**. Within the first 50 missing-image search queue, 23 candidates were added and 27 remain without candidates. The next pass should continue through those 36 before moving to the remaining 32.
+
+A third pass found three more candidates from the first-50 queue:
+
+- **Figure-eight puffer** — `dichotomyctere-ocellatus` (file caption uses the older name *Tetraodon biocellatus*)
+- **New Guinea tiger perch** — `datnioides-campbelli` (small 300 × 440 px source photograph)
+- **Indian ricefish** — `oryzias-dancena` (source photograph has a visible watermark; flagged for replacement if a clean licensed version is found)
+
+**Brackish photo-candidate count:** 11 existing + 26 added = **37 of 93**. **56 Brackish fish still have no attributed image candidate**. Within the first 50 missing-image search queue, 26 candidates were added and 24 remain without candidates. The next pass should continue through those 36 before moving to the remaining 32.
 
 **Status:** Implemented not yet verified. Registry and regression-test updates are committed; deployment and live rendered-image checks are still required. Counts refer to attributed candidates in GitHub, not confirmed live-rendered images.
 
