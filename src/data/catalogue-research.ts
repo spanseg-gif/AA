@@ -320,6 +320,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Corydoras-adolfoi.jpg',
   imageCredit: 'Nicklas Iversen / akvaportalen.no',
   imageLicense: 'CC BY-SA 4.0',
+  imageStatus: 'needs_review',
   batch: 7,
   status: 'Research candidate — not verified for stocking advice'},
 {
@@ -6452,6 +6453,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Corydoras_trilineatus1.jpg',
   imageCredit: 'Soulkeeper',
   imageLicense: 'Public domain (author release)',
+  imageStatus: 'needs_review',
   batch: 1,
   status: 'Research candidate — not verified for stocking advice'},
 {
@@ -6476,6 +6478,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:C.pygmaeus.jpg',
   imageCredit: 'AquaTuer',
   imageLicense: 'CC BY-SA 4.0',
+  imageStatus: 'needs_review',
   batch: 1,
   status: 'Research candidate — not verified for stocking advice'},
 {
