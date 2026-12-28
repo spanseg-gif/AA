@@ -80,7 +80,7 @@ test('water-type assignments and pending identities remain explicit', () => {
   assert.equal(freshwater.length + pending.length, 797, 'Freshwater review directory includes pending entries without treating them as confirmed freshwater');
   assert.equal(brackish.length, 93);
   assert.equal(marine.length, 58);
-  assert.equal(new Set(entries.map(entry => entry.group)).size, 31, 'All canonical fish groups must remain represented');
+  assert.equal(new Set(entries.map(entry => entry.group)).size, 32, 'All canonical fish groups must remain represented');
   assert.equal(entries.filter(entry => entry.group === 'Plecos & suckermouth catfish').length, 528, 'Pleco directory count must match the canonical register');
   assert.match(catalogue, /waterTypeAssignmentPending: entry\.waterTypes\.length === 0/);
   assert.match(app, /record\.mainCategory === 'Fish' && record\.waterTypeAssignmentPending === true && waterType === 'Freshwater'/);
