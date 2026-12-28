@@ -146,7 +146,7 @@ function FishPhotoSlot({ record, compact = false }: { record: CanonicalCatalogue
   const aiGeneratedPending = displayRecord.imageStatus === 'generated_ai_pending_visual_review';
   const hasAttribution = Boolean(displayRecord.imageUrl && displayRecord.imageCredit && displayRecord.imageLicense && (displayRecord.imageSourceUrl || aiGeneratedPending));
   const cleared = displayRecord.imageStatus === 'cleared' && hasAttribution;
-  const licenceRecorded = /^(CC0 1\\.0|CC BY(?:-SA)?(?: \\d+(?:\\.\\d+)?)?|Creative Commons Attribution|Public domain(?:\\s|$))/i.test(displayRecord.imageLicense || '')
+  const licenceRecorded = /^(CC0 1\.0|CC BY(?:-SA)?(?: \d+(?:\.\d+)?)?|Creative Commons Attribution|Public domain(?:\s|$))/i.test(displayRecord.imageLicense || '')
     && !/not established|not yet|pending|to confirm|permission/i.test(displayRecord.imageLicense || '');
   const reviewCandidate = (displayRecord.imageStatus === 'needs_review' || displayRecord.imageStatus === 'lookalike_pending_authorisation') && hasAttribution && licenceRecorded;
   const lookalikeCandidate = displayRecord.imageStatus === 'lookalike_pending_authorisation';
