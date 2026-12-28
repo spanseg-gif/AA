@@ -2783,5 +2783,83 @@
     "imageTargetScientificName": "Gastrodermus elegans",
     "imageReviewedAt": "2026-12-28",
     "imageNotes": "Commons description identifies Elegant Corydoras (Corydoras elegans), the former combination for Gastrodermus elegans. Original 3,198 × 2,142 px; author Kennyannydenny; CC BY-SA 3.0. Direct original opened and visually inspected. Provisional exact-taxon candidate, not cleared."
+  },
+  "geophagus-sveni": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Geophagus_sveni.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Geophagus_sveni.jpg",
+    "imageCredit": "Klaus Rudloff",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageStatus": "needs_review",
+    "imageMatchType": "exact",
+    "imageTargetScientificName": "Geophagus sveni",
+    "imageReviewedAt": "2026-12-28",
+    "imageNotes": "Wikimedia Commons identifies Geophagus sveni; author Klaus Rudloff; CC BY-SA 4.0. Original 1,600 × 1,002 px. Source file page and original dimensions verified. Provisional exact-taxon candidate, not cleared."
+  },
+  "hypsophrys-nicaraguensis": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hypsophrys_nicaraguensis.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Hypsophrys_nicaraguensis.jpg",
+    "imageCredit": "Tomolyka",
+    "imageLicense": "CC BY-SA 3.0 (GFDL 1.2-or-later also offered)",
+    "imageStatus": "needs_review",
+    "imageMatchType": "exact",
+    "imageTargetScientificName": "Hypsophrys nicaraguensis",
+    "imageReviewedAt": "2026-12-28",
+    "imageNotes": "Wikimedia Commons captions identify Moga/Nicaraguan cichlid (Hypsophrys nicaraguensis); author Tomolyka; CC BY-SA 3.0 (GFDL 1.2-or-later also offered). Original only 275 × 160 px. Kept as provisional due to very low resolution; not cleared."
+  },
+  "apistogramma-panduro-trade-pandurini": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Apistogramma_Panduro_male.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Apistogramma_Panduro_male.jpg",
+    "imageCredit": "Cisamarc",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageStatus": "needs_review",
+    "imageMatchType": "exact",
+    "imageTargetScientificName": "Apistogramma panduro",
+    "imageReviewedAt": "2026-12-28",
+    "imageNotes": "Wikimedia Commons identifies a male Apistogramma panduro; author Cisamarc; CC BY-SA 3.0. Original 2,091 × 1,569 px. Canonical entry includes a supplier trade label A. pandurini; candidate is mapped to A. panduro and remains provisional."
+  },
+  "geophagus-heckelii": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Acarichthys_heckelii_-_subadulte_01.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Acarichthys_heckelii_-_subadulte_01.jpg",
+    "imageCredit": "Cedricguppy - Loury Cédric",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageStatus": "needs_review",
+    "imageMatchType": "exact",
+    "imageTargetScientificName": "Acarichthys heckelii",
+    "imageReviewedAt": "2026-12-28",
+    "imageNotes": "Wikimedia Commons caption identifies Acarichthys heckelii (Threadfin acara); author Cedricguppy - Loury Cédric; CC BY-SA 4.0. Original 770 × 501 px. The canonical fish ID is geophagus-heckelii; scientific target is preserved correctly. Provisional, not cleared."
+  },
+  "apistogramma-viejita": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/維吉塔短鯛_Apistogramma_viejita_-_panoramio.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:維吉塔短鯛_Apistogramma_viejita_-_panoramio.jpg",
+    "imageCredit": "lienyuan lee",
+    "imageLicense": "CC BY 3.0",
+    "imageStatus": "needs_review",
+    "imageMatchType": "exact",
+    "imageTargetScientificName": "Apistogramma viejita",
+    "imageReviewedAt": "2026-12-28",
+    "imageNotes": "Wikimedia Commons description identifies Apistogramma viejita; author lienyuan lee; CC BY 3.0. Original 2,423 × 1,725 px. Photograph includes two fish in a container; retained as provisional exact-taxon candidate, not cleared."
+  },
+  "guianacara-owroewefi": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Guianacara_owroewefi_5587337.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Guianacara_owroewefi_5587337.jpg",
+    "imageCredit": "Julien Renoult",
+    "imageLicense": "CC BY 4.0",
+    "imageStatus": "needs_review",
+    "imageMatchType": "exact",
+    "imageTargetScientificName": "Guianacara owroewefi",
+    "imageReviewedAt": "2026-12-28",
+    "imageNotes": "Wikimedia Commons identifies Blue Guianacara (Guianacara owroewefi); source iNaturalist photo 5587337 / observation 4618418; author Julien Renoult; CC BY 4.0. Original 2,048 × 1,536 px. Commons file page, attribution and licence verified. Provisional, not cleared."
+  },
+  "mesoheros-festae": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Oniria_-_Poisson_42.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Oniria_-_Poisson_42.jpg",
+    "imageCredit": "Tylwyth Eldar",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageStatus": "lookalike_pending_authorisation",
+    "imageMatchType": "lookalike",
+    "imageTargetId": "mesoheros-festae",
+    "imageTargetScientificName": "Mesoheros festae",
+    "imageReviewedAt": "2026-12-28",
+    "imageNotes": "Lookalike only, not an exact species photograph. Commons French caption says 'Cichlidé étendard (Mesoheros festae) ?' with an explicit question mark; image shows two cichlids. Author Tylwyth Eldar; CC BY-SA 4.0. Keep visible lookalike warning; do not present as exact or cleared."
   }
 }
