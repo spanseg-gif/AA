@@ -112,7 +112,7 @@ Ten existing canonical Pleco identities now have species- or trade-form research
 - L239 follows the 2026 transfer to *Iriancistrus beggini*. L128 is not automatically renamed because its possible relationship to *Iriancistrus subviridis* remains unconfirmed.
 - L514 is displayed under the specialist common name Bolivian Frog-headed Bristlenose; the former “Blanco Bristlenose” label remains an alias.
 
-**Canonical inventory after duplicate consolidation:** 828 fish listings overall; 525 Pleco listings; 246 Pleco profiles connected; 279 Pleco listings still without a connected profile. Profile presence does not mean every field is complete or that an image is cleared. No image clearance or water-type change was made by this batch. Deployment and live verification are pending.
+**Canonical inventory after duplicate consolidation:** 828 fish listings overall; 525 Pleco listings; 246 Pleco profiles connected; 279 Pleco listings still without a connected profile. Profile presence does not mean every field is complete or that an image is cleared. No image clearance or water-type change was made by this batch. **Status: Completed & verified** in GitHub Actions workflow #1991 (run ID `52271157931`): regression tests, type-check, production build, Pages publication, live inventory/deployed-commit checks and Chromium rendering all passed. Verified deployed commit: `b2db4daa7099f85bc2ea2f49a60ef31caeeac98b`.
 
 ## Allocation target
 

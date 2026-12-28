@@ -1723,5 +1723,5 @@ All three remain `needs_review`. The file pages identify the relevant taxa and p
 - **Taxonomy safeguards:** L320 remains an undescribed *Pseudacanthicus* sp.; L163 remains provisional; the modern L144 label is not assumed to be the original wild identity; L239 follows the 2026 transfer to *Iriancistrus beggini*; L128 is not automatically assigned to *Iriancistrus subviridis*.
 - **Research content:** all ten profiles include the structured care/reproduction/compatibility fields and ten separate Feeding fields. Sources are consolidated at the bottom of each profile. Unverified values remain unresolved.
 - **Images and legal clearance:** no image was assigned or cleared by this batch. South African legal/import status remains unverified where stated.
-- **Status:** **Implemented not yet verified.** Canonical register, alias map, profile data, regression tests and deployment checks have been updated. GitHub Actions build, Pages publication and live verification are pending.
+- **Status:** **Completed & verified.** GitHub Actions workflow [#1991](https://github.com/spanseg-gif/AA/actions/runs/52271157931) passed regression/catalogue tests, TypeScript check, production build, GitHub Pages publication, live inventory and deployed-commit verification, and Chromium rendering. Verified deployed main commit: `b2db4daa7099f85bc2ea2f49a60ef31caeeac98b`.
 
