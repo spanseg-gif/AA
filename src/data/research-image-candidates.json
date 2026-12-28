@@ -1792,5 +1792,38 @@
     "imageStatus": "needs_review",
     "imageReviewedAt": "2026-12-27",
     "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Acentrogobius viridipunctatus. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "nimbochromis-venustus": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Nimbochromis_venustus_by_MKOliver.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Nimbochromis_venustus_by_MKOliver.jpg",
+    "imageCredit": "Dr. Michael K. Oliver",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageStatus": "needs_review",
+    "imageMatchType": "exact",
+    "imageTargetScientificName": "Nimbochromis venustus",
+    "imageReviewedAt": "2026-12-28",
+    "imageNotes": "Exact species caption and source file record identify Nimbochromis venustus. Provisional source candidate; visual review and final authorisation pending. Wikimedia Commons file page records author Dr. Michael K. Oliver and CC BY-SA 3.0."
+  },
+  "toxotes-jaculatrix": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Toxotes_jaculatrix_1.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Toxotes_jaculatrix_1.jpg",
+    "imageCredit": "Haplochromis",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageStatus": "needs_review",
+    "imageMatchType": "exact",
+    "imageTargetScientificName": "Toxotes jaculatrix",
+    "imageReviewedAt": "2026-12-28",
+    "imageNotes": "Exact species description identifies Toxotes jaculatrix. Provisional source candidate; visual review and final authorisation pending. Wikimedia Commons file page records author Haplochromis and CC BY-SA 3.0."
+  },
+  "toxotes-chatareus": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Toxotes_chatareus_95651676.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Toxotes_chatareus_95651676.jpg",
+    "imageCredit": "Abu Hamas",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageStatus": "needs_review",
+    "imageMatchType": "exact",
+    "imageTargetScientificName": "Toxotes chatareus",
+    "imageReviewedAt": "2026-12-28",
+    "imageNotes": "Exact species caption identifies Toxotes chatareus (seven-spot archerfish). Provisional source candidate; visual review and final authorisation pending. Wikimedia Commons records source observation on iNaturalist, author Abu Hamas and CC BY-SA 4.0."
   }
 }
