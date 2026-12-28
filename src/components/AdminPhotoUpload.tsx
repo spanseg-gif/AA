@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState, type ChangeEvent, type FormEvent } from 'react';
 import { ImagePlus, X, Upload, RotateCcw, ShieldCheck, AlertCircle, CheckCircle2 } from 'lucide-react';
 import { useAuth } from '../auth/AuthContext';
-import { supabase, SUPABASE_URL } from '../auth/supabase';
+import { supabase } from '../auth/supabase';
 
 const ADMIN_EMAIL = 'spanseg@gmail.com';
 const BUCKET = 'aa-catalogue-images';
@@ -14,6 +14,7 @@ type ExistingOverride = {
   storage_path: string;
   public_url: string;
   previous_image_url: string | null;
+  previous_storage_path: string | null;
   attribution: string;
   source_url: string | null;
   licence_name: string;
@@ -120,6 +121,7 @@ export default function AdminPhotoUpload() {
         storage_path: uploadedPath,
         public_url: publicData.publicUrl,
         previous_image_url: oldUrl,
+        previous_storage_path: existing?.storage_path || null,
         attribution: attribution.trim(),
         source_url: sourceUrl.trim() || null,
         licence_name: licenceName.trim(),
@@ -150,11 +152,13 @@ export default function AdminPhotoUpload() {
     const { error: restoreError } = await supabase.from('catalogue_image_overrides').update({
       public_url: existing.previous_image_url,
       previous_image_url: existing.public_url,
+      storage_path: existing.previous_storage_path || existing.storage_path,
+      previous_storage_path: existing.storage_path,
       updated_at: new Date().toISOString(),
     }).eq('fish_id', existing.fish_id);
     if (restoreError) setError(restoreError.message);
     else {
-      setExisting({ ...existing, public_url: existing.previous_image_url, previous_image_url: existing.public_url });
+      setExisting({ ...existing, public_url: existing.previous_image_url, previous_image_url: existing.public_url, storage_path: existing.previous_storage_path || existing.storage_path, previous_storage_path: existing.storage_path });
       setMessage('Previous image restored in the saved override record.');
     }
     setBusy(false);
