@@ -6622,10 +6622,6 @@ FISH_RESEARCH_PROFILES["pleco-l398"] = createPlecoResearchDraft({
       "label": "ScotCat — *Panaqolus tankei*",
       "url": "https://www.scotcat.com/loricariidae/panaqolus_tankei.htm"
     },
-    {
-      "label": "Catfish Codex — *Panaqolus tankei* L398",
-      "url": "https://catfishcodex.com/page-one/panaqolus/panaqolus-tankei-l398/"
-    }
   ],
   "feedingNotes": [
     "Adult feeding frequency: Offer a measured daily feeding as a practical starting point, with suitable driftwood continuously available for grazing.",
@@ -6673,6 +6669,10 @@ FISH_RESEARCH_PROFILES["pleco-l401"] = createPlecoResearchDraft({
     {
       "label": "ScotCat — Hypancistrus sp. L401",
       "url": "https://www.scotcat.com/loricariidae/hypancistrus_sp_l401.htm"
+    },
+    {
+      "label": "L-Welse — Hypancistrus sp. L401",
+      "url": "https://www.l-welse.com/reviewpost/showproduct.php/product/416/cat/all"
     },
   ],
   "feedingNotes": [
