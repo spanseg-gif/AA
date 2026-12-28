@@ -1836,5 +1836,17 @@
     "imageTargetScientificName": "Desmopuntius pentazona",
     "imageReviewedAt": "2026-12-28",
     "imageNotes": "Exact caption identifies Desmopuntius pentazona (fiveband barb); direct photograph, credited to Nasser Halaweh. Provisional source candidate; visual review and final authorisation pending. Wikimedia Commons file page records CC BY-SA 4.0."
+  },
+  "toxotes-microlepis": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Toxotes_jaculatrix_1.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Toxotes_jaculatrix_1.jpg",
+    "imageCredit": "Haplochromis",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageStatus": "lookalike_pending_authorisation",
+    "imageMatchType": "lookalike",
+    "imageTargetId": "toxotes-microlepis",
+    "imageTargetScientificName": "Toxotes microlepis",
+    "imageReviewedAt": "2026-12-28",
+    "imageNotes": "Close congener comparison candidate only. The photograph depicts Toxotes jaculatrix, not Toxotes microlepis. Display only with the explicit lookalike-pending-authorisation label; compare diagnostic features and obtain final authorisation before treating it as the species image."
   }
 }
