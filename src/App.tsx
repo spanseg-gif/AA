@@ -74,8 +74,8 @@ function CandidateSpeciesPhoto({ candidate }: { candidate: (typeof CATALOGUE_RES
   const [failed, setFailed] = useState(false);
   const hasImageDetails = Boolean(candidate.imageUrl && candidate.imageSourceUrl && candidate.imageCredit && candidate.imageLicense);
   const cleared = candidate.imageStatus === 'cleared' && hasImageDetails;
-  const licenceRecorded = /^(CC0 1\.0|CC BY(?:-SA)?(?: \d+(?:\.\d+)?)?|Creative Commons Attribution|Public domain(?:\s|$))/i.test(record.imageLicense || '')
-    && !/not established|not yet|pending|to confirm|permission/i.test(record.imageLicense || '');
+  const licenceRecorded = /^(CC0 1\.0|CC BY(?:-SA)?(?: \d+(?:\.\d+)?)?|Creative Commons Attribution|Public domain(?:\s|$))/i.test(candidate.imageLicense || '')
+    && !/not established|not yet|pending|to confirm|permission/i.test(candidate.imageLicense || '');
   const reviewCandidate = candidate.imageStatus === 'needs_review' && hasImageDetails && licenceRecorded;
   const aiGeneratedPending = candidate.imageStatus === 'generated_ai_pending_visual_review' && Boolean(candidate.imageUrl);
   const showImage = cleared || reviewCandidate || aiGeneratedPending;
