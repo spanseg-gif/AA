@@ -645,7 +645,7 @@ Sources: [ScotCat — L142/LDA033](https://www.scotcat.com/loricariidae/baryanci
 - **Hypancistrus Furunculus Pleco** — *Hypancistrus furunculus* · Plecos & suckermouth catfish · Freshwater · `pleco-l199`
 - **Hypancistrus Pleco (L158)** — *Hypancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l158`
 - **Hypancistrus Pleco (L297)** — *Hypancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l297`
-- **Hypancistrus Pleco (L401)** — *Hypancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l401`
+- **Yellow Zebra Pleco** — *Hypancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l401`
 - **Hypostomus Pleco (L054)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l054`
 - **Hypostomus Pleco (L060)** — *Hypostomus cf. nematopterus* · Plecos & suckermouth catfish · Freshwater · `pleco-l060`
 - **Hypostomus Pleco (L078)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l078`
@@ -1384,3 +1384,27 @@ Ten new canonical records were checked against the GitHub-only register and allo
 **Batch 11 controls:** ten new IDs screened against the GitHub-only register. Common names remain primary labels; scientific names are retained for identity checks. Profiles are connected to the shared research map and retain the ten distinct Feeding fields, twelve research sections and bottom-only References. All ten remain research-incomplete. Bot River Klipfish is Endangered and must not be collected or recommended for stocking; Blackthroat Goby has an old South African Endangered assessment and only a single historical local specimen record; Tropical Sand Goby is rare in historical South African records. Shadow Goby carries tetrodotoxin in skin and internal organs, a handling/food-safety caution. No exact-identity image with verified AA reuse permission has been cleared. Current South African import, possession, collection and transport requirements remain unverified.
 
 **Inventory change:** 802 → 811 unique canonical fish rows. Water-type assignments are 736 freshwater, 73 brackish, 44 marine and 54 pending (assignments overlap); reserved photo slots increase to 811, while cleared fish image assignments remain 27. Build, deployment and live verification are pending.
+
+
+## Pleco research batch L395–L406 — 28 December 2026
+
+Ten existing canonical pleco records have received researched profile drafts in `src/data/fish-research-profiles.ts`. The batch follows the next available L-number records; L399 and L400 are not separate entries in the current canonical application register and were not invented.
+
+- **Madeira Panaqolus** — *Panaqolus nix* · `pleco-l395`
+- **Tambopata Ancistrus** — *Ancistrus* sp. · `pleco-l396`
+- **Tangerine Tiger Panaqolus** — *Panaqolus* sp. · `pleco-l397`
+- **Tanke Tiger Pleco** — *Panaqolus tankei* · `pleco-l398`
+- **Yellow Zebra Pleco** — *Hypancistrus* sp. · `pleco-l401`
+- **Zuata Bulldog Pleco** — *Chaetostoma* sp. L402; the register's *cf. joropo* assignment remains unconfirmed · `pleco-l402`
+- **Anapu Panaqolus** — *Panaqolus* sp. · `pleco-l403`
+- **Margarita Pleco** — *Hypancistrus margaritatus* · `pleco-l404`
+- **Madeira Peckoltia (L405)** — *Peckoltia* sp. · `pleco-l405`
+- **Hystrix Cactus Pleco** — *Pseudacanthicus cf. hystrix* · `pleco-l406`
+
+**Identity safeguards:** L397 is not merged with the separate Tangerine Tiger Pleco L387 or Anapu Tiger Pleco L374. L398 is the formally described *Panaqolus tankei*. L401 uses the common catalogue name Yellow Zebra Pleco and remains distinct from L333. L402 retains a conservative genus-level identification because the *cf. joropo* assignment is not established by the L402-specific source. L403 remains separate from L374. L404 is not merged with L136 based on appearance. L405 remains separate from L498. L406 remains separate from L407, which is an *Acanthicus* allocation. L395 retains the *Panaqolus nix* identification with locality-linked trade provenance noted.
+
+**Profile quality:** Each profile has common-name-first identification, the ten distinct Feeding fields, twelve research sections, bottom-only References, a community verdict and reason, unresolved research items, and an explicit statement that current South African legal/import status is unverified. Conflicting size and temperature reports are retained rather than averaged or guessed. L406 is marked **No** for routine community stocking because specialist sources report an adult size exceeding 40 cm and a roughly 200 cm aquarium requirement. No images were marked cleared; no new catalogue rows, water-type assignments, image clearances or inventory counts were changed. The existing L401 record was given the common name Yellow Zebra Pleco, with its former label retained as a searchable alias.
+
+**Status:** Implemented on the working branch; regression, type-check, build, deployment and live verification are pending. Do not count this batch as deployed or verified until those checks pass.
+
+**Research references:** FishBase, ScotCat, Welsfans, L-Welse, Catfish Codex, Seriously Fish, Panaqolus.at, Ancistrus.at, the formal *Panaqolus tankei* and *Hypancistrus margaritatus* descriptions, and the L-number allocation records. Exact source URLs are consolidated at the bottom of each profile.
