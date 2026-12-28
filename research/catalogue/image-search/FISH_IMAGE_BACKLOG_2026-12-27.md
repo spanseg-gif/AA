@@ -620,39 +620,41 @@ The following 30 individual illustration jobs were submitted to Canva. Job submi
 
 | Batch | Fish | Canva generation job ID | Status |
 |---|---|---|---|
-| 1 | Border barb | AaK5TYlN7yvdWzdxlqpW4w | Submitted; result review pending |
-| 1 | Altum angelfish | AaK5TY8kIdJVHB_Fc-2GBg | Submitted; result review pending |
-| 1 | Dwarf angelfish / Leopold's angelfish | AaK5TZTCRCe0Zf2mep9JEQ | Submitted; result review pending |
-| 1 | Eastern Cape kurper | AaK5TZqsKdXwNXSVxxd5jg | Submitted; result review pending |
-| 1 | Lyons cichlid | AaK5TaCXAUPWcAjL3GYnnA | Submitted; result review pending |
-| 1 | Ceará bulldog cory | AaK5TaY3JHM8NaL5Nhle9Q | Submitted; result review pending |
-| 1 | Gold Laser Cory (CW010) | AaK5TawPND-cgRdIyeQrYQ | Submitted; representative genus-level image; review pending |
-| 1 | Orange Stripe Cory (CW023) | AaK5TbGaZAekgJYCYPELsw | Submitted; representative genus-level image; review pending |
-| 1 | Blue licorice gourami | AaK5TbdCQ7Mp3ebXgIAgpQ | Submitted; result review pending |
-| 1 | Linkei licorice gourami | AaK5Tby8OzVNjQM9mFn9rg | Submitted; result review pending |
-| 2 | Honeycomb Bristlenose Pleco (L519) | AaK5Tft7jOscopByrPQKbA | Submitted; representative trade-form image; review pending |
-| 2 | Orange-spotted Bristlenose | AaK5TgFkjZk9MBXoH22MyQ | Submitted; result review pending |
-| 2 | Starlight Bristlenose Catfish | AaK5TggFOh9fXdcgGO9FFw | Submitted; result review pending |
-| 2 | Yanesha Bristlenose | AaK5Tg2A2Dn9Z2o09PUflg | Submitted; result review pending |
-| 2 | Nudiceps Bristlenose | AaK5ThLuTHnTKNKoUYj2Vg | Submitted; result review pending |
-| 2 | Orange-fin Bristlenose | AaK5ThhNdfCsYWSWsKCDfw | Submitted; representative trade-form image; review pending |
-| 2 | Slate Bristlenose | AaK5Th3WdoivNzE8ikRpAA | Submitted; representative trade-form image; review pending |
-| 2 | Inhuçu Bristlenose | AaK5TiQTgFh9LebqgfUaqQ | Submitted; representative trade-form image; review pending |
-| 2 | Portel Bristlenose (L423) | AaK5TimuJtBBfWRFAEfRrQ | Submitted; representative trade-form image; review pending |
-| 2 | Chipiriri Bristlenose | AaK5Tn2eJbVPaJtrxZGOlw | Submitted; representative trade-form image; review pending |
-| 3 | Peppered Cory | AaK5TrI7P4Z_GhEXc_W74Q | Submitted; result review pending |
-| 3 | Julii Cory | AaK5TrgGRXCbTHv83AaPMA | Submitted; result review pending |
-| 3 | Bandit Cory | AaK5Tr2FiSvHBZYmuf1juA | Submitted; result review pending |
-| 3 | Similis Cory | AaK5TsNOwZodJ_Cj1qkghQ | Submitted; result review pending |
-| 3 | Giant Kuhli Loach | AaK5TsjJfRGula2Q3mHE0w | Submitted; result review pending |
-| 3 | Horseface Loach | AaK5Ts62u9Qo-UrQk9AW8A | Submitted; provisional identity; representative image; review pending |
-| 3 | Spotted Borneo Sucker | AaK5TtRCe18zez3zdqJGJA | Submitted; result review pending |
-| 3 | Kottelat's Moony | AaK5Ttko6rbF_eIxI7YNeg | Submitted; result review pending |
-| 3 | Banded Banjo Catfish | AaK5Tt_BfWaLLsLkWecbug | Submitted; result review pending |
-| 3 | Grunting Toadfish | AaK5TuUGB_fFWQmHK5836w | Submitted; result review pending |
+| 1 | Border barb | AaK5TYlN7yvdWzdxlqpW4w | Expired; no recoverable output; regenerate after quota reset |
+| 1 | Altum angelfish | AaK5TY8kIdJVHB_Fc-2GBg | Expired; no recoverable output; regenerate after quota reset |
+| 1 | Dwarf angelfish / Leopold's angelfish | AaK5TZTCRCe0Zf2mep9JEQ | Expired; no recoverable output; regenerate after quota reset |
+| 1 | Eastern Cape kurper | AaK5TZqsKdXwNXSVxxd5jg | Expired; no recoverable output; regenerate after quota reset |
+| 1 | Lyons cichlid | AaK5TaCXAUPWcAjL3GYnnA | Expired; no recoverable output; regenerate after quota reset |
+| 1 | Ceará bulldog cory | AaK5TaY3JHM8NaL5Nhle9Q | Expired; no recoverable output; regenerate after quota reset |
+| 1 | Gold Laser Cory (CW010) | AaK5TawPND-cgRdIyeQrYQ | Expired; no recoverable output; regenerate after quota reset |
+| 1 | Orange Stripe Cory (CW023) | AaK5TbGaZAekgJYCYPELsw | Expired; no recoverable output; regenerate after quota reset |
+| 1 | Blue licorice gourami | AaK5TbdCQ7Mp3ebXgIAgpQ | Expired; no recoverable output; regenerate after quota reset |
+| 1 | Linkei licorice gourami | AaK5Tby8OzVNjQM9mFn9rg | Expired; no recoverable output; regenerate after quota reset |
+| 2 | Honeycomb Bristlenose Pleco (L519) | AaK5Tft7jOscopByrPQKbA | Expired; no recoverable output; regenerate after quota reset |
+| 2 | Orange-spotted Bristlenose | AaK5TgFkjZk9MBXoH22MyQ | Expired; no recoverable output; regenerate after quota reset |
+| 2 | Starlight Bristlenose Catfish | AaK5TggFOh9fXdcgGO9FFw | Expired; no recoverable output; regenerate after quota reset |
+| 2 | Yanesha Bristlenose | AaK5Tg2A2Dn9Z2o09PUflg | Expired; no recoverable output; regenerate after quota reset |
+| 2 | Nudiceps Bristlenose | AaK5ThLuTHnTKNKoUYj2Vg | Expired; no recoverable output; regenerate after quota reset |
+| 2 | Orange-fin Bristlenose | AaK5ThhNdfCsYWSWsKCDfw | Expired; no recoverable output; regenerate after quota reset |
+| 2 | Slate Bristlenose | AaK5Th3WdoivNzE8ikRpAA | Expired; no recoverable output; regenerate after quota reset |
+| 2 | Inhuçu Bristlenose | AaK5TiQTgFh9LebqgfUaqQ | Expired; no recoverable output; regenerate after quota reset |
+| 2 | Portel Bristlenose (L423) | AaK5TimuJtBBfWRFAEfRrQ | Expired; no recoverable output; regenerate after quota reset |
+| 2 | Chipiriri Bristlenose | AaK5Tn2eJbVPaJtrxZGOlw | Completed; media asset recovered; visual review and app assignment pending |
+| 3 | Peppered Cory | AaK5TrI7P4Z_GhEXc_W74Q | Expired; no recoverable output; regenerate after quota reset |
+| 3 | Julii Cory | AaK5TrgGRXCbTHv83AaPMA | Expired; no recoverable output; regenerate after quota reset |
+| 3 | Bandit Cory | AaK5Tr2FiSvHBZYmuf1juA | Expired; no recoverable output; regenerate after quota reset |
+| 3 | Similis Cory | AaK5TsNOwZodJ_Cj1qkghQ | Expired; no recoverable output; regenerate after quota reset |
+| 3 | Giant Kuhli Loach | AaK5TsjJfRGula2Q3mHE0w | Expired; no recoverable output; regenerate after quota reset |
+| 3 | Horseface Loach | AaK5Ts62u9Qo-UrQk9AW8A | Expired; no recoverable output; regenerate after quota reset |
+| 3 | Spotted Borneo Sucker | AaK5TtRCe18zez3zdqJGJA | Expired; no recoverable output; regenerate after quota reset |
+| 3 | Kottelat's Moony | AaK5Ttko6rbF_eIxI7YNeg | Expired; no recoverable output; regenerate after quota reset |
+| 3 | Banded Banjo Catfish | AaK5Tt_BfWaLLsLkWecbug | Expired; no recoverable output; regenerate after quota reset |
+| 3 | Grunting Toadfish | AaK5TuUGB_fFWQmHK5836w | Completed; media asset recovered; visual review and app assignment pending |
 
 **Generation throughput constraint:** Canva returned a limit of 20 image-generation calls per minute. Further batches must be paced accordingly. A later attempted batch hit this limit; no successful job IDs were returned for that batch, so those entries are not counted as submitted.
 
 ## Canva quota warning — 27 December 2026
 
-Latest Canva quota status: **97% used; approximately 3% remaining**. Usage review: https://www.canva.com/settings/billing-and-teams. Reported reset: 2026-12-29 00:00 UTC (02:00 South Africa time). Exact remaining image generations cannot be inferred from this percentage. **Pause additional Canva image-generation submissions until quota reset and review the quota page.** Keep the existing 30 submitted jobs in the queue; check each result before considering it complete. Subscription expiry remains 2026-12-31.
+Latest recorded Canva quota status: **97% used; approximately 3% remaining** (reported 27 December). Usage review: https://www.canva.com/settings/billing-and-teams. Reported reset: 2026-12-29 00:00 UTC (02:00 South Africa time). Exact remaining image generations cannot be inferred from this percentage. **Pause additional Canva image-generation submissions until quota reset and review the quota page.**
+
+**Recovery check — 28 December:** 30 earlier jobs were polled. Two completed and their media assets were recovered: Chipiriri Bristlenose (`MAHe9VfL1Fg`) and Grunting Toadfish (`MAHe9ZatcwE`). Canva reports both assets as successfully imported, 2,496 × 1,664 px. Their thumbnails were not visually inspected in this pass, so neither is assigned to the app yet. The other 28 jobs report that the image job has expired and must be regenerated; they are not counted as completed. Keep the existing 30 submitted jobs in the queue; check each result before considering it complete. Subscription expiry remains 2026-12-31.
