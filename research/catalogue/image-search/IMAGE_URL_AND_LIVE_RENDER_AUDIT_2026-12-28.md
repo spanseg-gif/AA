@@ -64,3 +64,10 @@ A fresh direct parse of the bounded canonical fish inventory (828 unique IDs) an
 - Unique cross-source union: **146 canonical fish IDs**. Remaining without an image URL/source record in these three sources: **682 of 828**.
 
 This corrects the earlier 145/683 total. It does not change the separate URL reachability result (109/109 for the dedicated registry) and does not establish live rendering for the other 35 image-bearing records or catalogue-wide visual identity.
+
+
+## Freshwater photo batch 01 — source-only update, 28 December 2026
+
+Five new provisional exact-taxon candidates have been added to the dedicated registry: Assimilis barb, Jack Dempsey, Malawi eyebiter, Red shoulder peacock and Sphenozona acara. Their source file pages and licences were inspected; image candidates remain `needs_review`. The new source records increase canonical registry matches from 111 to 116 and the cross-source union from 146 to 151, reducing the no-source-record gap from 682 to 677.
+
+**Not yet verified:** direct image URL reachability for these five, app bundle inclusion, live catalogue rendering, final visual suitability, or user authorisation. Do not include them in the previous 109/109 URL-load result or in the Corydoras live-render sample.
