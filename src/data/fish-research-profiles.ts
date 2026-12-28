@@ -8034,7 +8034,7 @@ FISH_RESEARCH_PROFILES["pleco-l427"] = createPlecoResearchDraft({
 
 
 // Ten-field feeding block generator used by the L428–L437 researched profiles.
-function plecoBatchFeeding(diet, adult, juvenile, fry, method, access) {
+function plecoBatchFeeding(diet: string, adult: string, juvenile: string, fry: string, method: string, access: string): string[] {
   return [
     "Adult feeding frequency: " + adult,
     "Juvenile feeding frequency: " + juvenile,
