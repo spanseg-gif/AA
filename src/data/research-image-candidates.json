@@ -1963,5 +1963,38 @@
     "imageTargetScientificName": "Betta splendens",
     "imageReviewedAt": "2026-12-28",
     "imageNotes": "Commons file description identifies Betta splendens in a home aquarium; creator Funfood. The uploader explicitly offers CC0 1.0 as a selectable reuse licence (also CC BY-SA 3.0). Provisional exact-taxon candidate only; visual comparison and final authorisation remain pending."
+  },
+  "aulonocranus-dewindti": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Aulonocranus_dewindti_LT.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Aulonocranus_dewindti_LT.jpg",
+    "imageCredit": "Stephan Koblm",
+    "imageLicense": "CC BY 3.0",
+    "imageStatus": "needs_review",
+    "imageMatchType": "exact",
+    "imageTargetScientificName": "Aulonocranus dewindti",
+    "imageReviewedAt": "2026-12-28",
+    "imageNotes": "Commons file description identifies Aulonocranus dewindti from Tanzania, Kekese; photographer Stephan Koblm; CC BY 3.0. Photo candidate is 640 × 480 pixels. Provisional exact-taxon candidate only; visual comparison and final authorisation remain pending."
+  },
+  "paracyprichromis-nigripinnis": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Paracyprichromis_nigripinnis_A.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Paracyprichromis_nigripinnis_A.jpg",
+    "imageCredit": "Klaus Rudloff",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageStatus": "needs_review",
+    "imageMatchType": "exact",
+    "imageTargetScientificName": "Paracyprichromis nigripinnis",
+    "imageReviewedAt": "2026-12-28",
+    "imageNotes": "Commons caption identifies Paracyprichromis nigripinnis; photographer Klaus Rudloff; CC BY-SA 4.0. The file page records VRT confirmation of the licence. Provisional exact-taxon candidate only; visual comparison and final authorisation remain pending."
+  },
+  "cincelichthys-bocourti": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cichlidae_Cichlasoma_bocourti_1.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Cichlidae_Cichlasoma_bocourti_1.jpg",
+    "imageCredit": "NasserHalaweh",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageStatus": "needs_review",
+    "imageMatchType": "exact",
+    "imageTargetScientificName": "Cincelichthys bocourti",
+    "imageReviewedAt": "2026-12-28",
+    "imageNotes": "Commons file depicts Cichlasoma bocourti (Chisel-tooth Cichlid), an established synonym of the accepted name Cincelichthys bocourti; taxonomy cross-checked against GBIF. Photographer NasserHalaweh; CC BY-SA 4.0. Provisional exact-taxon candidate only; compare the photographed specimen and final authorisation remain pending."
   }
 }
