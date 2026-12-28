@@ -41,6 +41,27 @@ All ten existing IDs were confirmed in the register before profile application. 
 
 **Inventory effect:** profile-only update; the active fish register remains 812 canonical rows. Deployment and live profile rendering are **Completed & verified**. GitHub Actions workflow [#52184188229](https://github.com/spanseg-gif/AA/actions/runs/52184188229) passed regression/catalogue tests, TypeScript build, Pages artifact publication, GitHub Pages deployment, live site/bundle/fish-inventory/deployed-commit checks, and Chromium launch verification. Deployed application commit: `d5853c5b902391e99e2e16742b181287195db515`.
 
+## Freshwater research batch 03 — applied to existing catalogue records (28 December 2026)
+
+Ten existing freshwater cichlid listings now have species-level research connected to their live detail profiles. No new catalogue rows were created:
+
+- **Freshwater angelfish** — *Pterophyllum scalare* · `pterophyllum-scalare`
+- **Gibberosa cichlid** — *Cyphotilapia gibberosa* · `cyphotilapia-gibberosa`
+- **Grant’s peacock** — *Aulonocara stuartgranti* · `aulonocara-stuartgranti`
+- **Green chromide (Pearlspot)** — *Etroplus suratensis* · `etroplus-suratensis`
+- **Humphead cichlid (Frontosa)** — *Cyphotilapia frontosa* · `cyphotilapia-frontosa`
+- **Jack Dempsey** — *Rocio octofasciata* · `rocio-octofasciata-trade-archocentrus`
+- **Kadango cichlid** — *Copadichromis borleyi* · `copadichromis-borleyi`
+- **Kitumba sardine cichlid (locality form)** — *Cyprichromis leptosoma* · `cyprichromis-leptosoma-kitumba`
+- **Lyons’ cichlid** — *Amphilophus lyonsi* · `amphilophus-lyonsi`
+- **Malawi eyebiter** — *Dimidiochromis compressiceps* · `dimidiochromis-compressiceps`
+
+The ten profiles include identification, size/footprint, habitat, water evidence, aquarium layout, behaviour, compatibility, breeding, conservation/sourcing cautions, unresolved evidence, and all ten distinct Feeding fields. References are consolidated at the bottom of each profile. Common names remain the primary catalogue headings; scientific names are retained inside profiles and for identity checks.
+
+**Identity and conservation safeguards:** *Cyphotilapia frontosa* and *C. gibberosa* remain separate species; “Frontosa” is not used as a catch-all identity. Kitumba is retained as a *Cyprichromis leptosoma* locality form, not a new species, and is kept separate from “Jumbo” trade fish and other locality forms. Older Jack Dempsey genus combinations are aliases, not duplicate listings. *Amphilophus lyonsi* is flagged Endangered and is not recommended for routine home aquarium stocking; species-specific captive-care evidence is incomplete. Green chromide is naturally euryhaline, but the profile does not prescribe a generic salt dose.
+
+**Inventory effect:** profile-only update; no catalogue rows added or removed. Deployment and live verification are pending CI. All ten profiles remain research drafts; this does not constitute image clearance or completed care approval.
+
 ## Allocation target
 
 **812 unique fish listings** are recorded below. This complete inventory is the authoritative name-and-placement list for the next research phase; it deliberately contains no care profiles or stocking advice. The application now reads this inventory directly, validates all 812 IDs as unique during the build, and creates one live catalogue entry per register row.
