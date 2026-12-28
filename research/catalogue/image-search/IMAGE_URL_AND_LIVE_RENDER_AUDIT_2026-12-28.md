@@ -27,11 +27,11 @@ Observed:
 - Orange Stripe Cory (CW023) showed the explicit `No reusable image found yet` state. Axelrod’s cory showed `Photo coming soon` and `Water type to confirm`.
 - No broken image element, broken-image icon, or unlabeled blank image frame was observed in this inspected group. Missing-photo states were labelled.
 
-## Reconciliation issue requiring follow-up
+## Counter meaning — discrepancy resolved
 
-The catalogue label reports 44 assigned, while 41 rows in the inspected list contained loaded image elements. The difference of three is unresolved. Do not treat the assigned counter as a verified rendered-image count until the underlying definition and affected rows are identified.
+The apparent 44-versus-41 discrepancy was a category error, not a catalogue defect. In `src/App.tsx`, `fishDirectoryCountLabel()` calculates `assigned` as `records.length - pending`, where `pending` counts only fish with `waterTypeAssignmentPending === true`. The label `50 visible · 44 assigned · 6 to confirm` therefore means 44 fish have a water-type assignment and six still need water-type confirmation. It is not an image assignment or rendered-image count.
 
-The 9 text-only rows should not automatically be called broken images: the inspected UI displayed explicit states rather than failed image elements.
+The independent image observation remains: 41 of the 50 rows had loaded image elements, while nine displayed labelled text-only states. No broken image element was observed in this inspected group. No image-count defect is established by the 44/41 comparison.
 
 ## Limits
 
@@ -48,6 +48,6 @@ The 9 text-only rows should not automatically be called broken images: the inspe
 
 **Catalogue-wide rendered-image verification: Not completed.**
 
-**Assigned-counter versus rendered-image discrepancy: Open.**
+**44 assigned / 6 to confirm counter meaning: Completed & verified; it measures water-type assignment, not image coverage.**
 
-**Next work:** reconcile the 44-assigned/41-rendered discrepancy, then test the remaining image-bearing sources and continue the in-app audit across other fish groups and water types. Preserve the existing exact/provisional/lookalike/permission distinctions.
+**Next work:** test the remaining image-bearing sources and continue the in-app audit across other fish groups and water types. Preserve the existing exact/provisional/lookalike/permission distinctions.
