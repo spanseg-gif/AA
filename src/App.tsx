@@ -161,7 +161,7 @@ function FishPhotoSlot({ record, compact = false }: { record: CanonicalCatalogue
       : lookalikeCandidate
         ? 'Lookalike candidate · compare and authorise before confirmation' + (compact ? '' : (lookalikeDetail ? ' — ' + lookalikeDetail : ''))
         : reviewCandidate
-        ? 'Image candidate · final visual identity check pending'
+        ? 'Image candidate · species identity and photo quality not yet confirmed'
         : '';
 
   const Wrapper = compact ? 'span' : 'div';
