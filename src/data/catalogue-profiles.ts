@@ -707,13 +707,13 @@ const CATALOGUE_DETAILED_PROFILES_SOURCE: Record<string, CatalogueDetailedProfil
     }
   },
   "amphilophus-lyonsi": {
-    "imageUrl": 'https://upload.wikimedia.org/wikipedia/commons/9/96/Amphilophus_labiatum%2C_weiblich.jpg',
-    "imageSourceUrl": 'https://commons.wikimedia.org/wiki/File:Amphilophus_labiatum,_weiblich.jpg',
-    "imageCredit": 'AtelierMonpli',
-    "imageLicense": 'CC BY-SA 3.0',
-    "imageStatus": 'lookalike_pending_authorisation',
+    "imageUrl": '/AA/images/catalogue/lyons-cichlid-magnific.jpg',
+    "imageSourceUrl": 'https://www.magnific.com/app/creation/s7q64cfl8e',
+    "imageCredit": 'AI-generated with Magnific (automatic model routing)',
+    "imageLicense": 'AI-generated artwork — Magnific account terms apply; reuse rights not independently verified',
+    "imageStatus": 'generated_ai_pending_visual_review',
     "imageReviewedAt": '2026-12-28',
-    "imageNotes": 'Lookalike only: female Red Devil cichlid (Amphilophus labiatus), same genus and a natural striped colour form, not A. lyonsi. Small 600 × 292 photograph, CC BY-SA 3.0. Keep the visible lookalike label and replace when an exact Lyons cichlid photograph is available.',
+    "imageNotes": 'AI-generated catalogue artwork, not a documentary photograph. Visually reviewed against published descriptions: olive-green/golden body, dark lateral bars and blotches, turquoise edging and orange-red eye are broadly represented. Exact species identity and fine morphology are not independently confirmed; keep replaceable and do not label as an exact photograph.',
     "profile": {
       "identification": "Lyons' cichlid, a Central American cichlid known from the Pacific slope of Costa Rica and Panama. The 2022 rediscovery paper provides updated morphological and ecological information; do not confuse rediscovery with a formal change in conservation status.",
       "origin": "Known from the Coto River in Costa Rica and the Dupí River in Panama, on the Pacific slope of Central America.",
