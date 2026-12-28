@@ -77,13 +77,14 @@ No image was allocated for **Assimilis barb**, **Border barb**, **Eight-band bar
 - **Brackish:** 93 records have a Brackish assignment.
 - **Marine:** 58 records have a Marine assignment.
 - Water-type assignments overlap where a species has documented occurrence in more than one environment. Do not add the three assignment totals to infer unique fish.
-- **Plecos & suckermouth catfish:** 528 canonical listings. This is a listing count, not a researched-profile completion count. Research completion must be audited separately against canonical IDs.
-- App category and group count labels now distinguish visible records from water-type-confirmed records and pending freshwater review entries. The individual pending records retain the “Water type to confirm” label.
-- No fish IDs, common names, water-type assignments, research profiles or image-clearance states were changed by this UI reconciliation.
-- **Verification:** Completed & verified in GitHub Actions workflow [#1962](https://github.com/spanseg-gif/AA/actions/runs/52267944875). Regression/catalogue tests, TypeScript check, production build, GitHub Pages publication, live fish inventory/deployed-commit checks and Chromium launch all passed.
-- **Deployed commit:** `0e49f9610119b8716935d64d8055d0faf9027873`.
+- **Plecos & suckermouth catfish:** 527 canonical listings after the L062 identity correction. L062 is **Amapá Grande Whiptail** / *Loricaria* sp. and belongs in **Whiptails & twig catfish**, not Plecos. The possible identification as *Loricaria cataphracta* remains disputed; the profile retains genus-level identification. Its Freshwater assignment and stable ID `pleco-l062` are retained to preserve existing profile and candidate links.
+- **Pleco profile-map audit:** 142 of the 527 canonical Pleco IDs have explicit entries in `FISH_RESEARCH_PROFILES`; 385 have no connected profile key. This measures app-connected draft-profile presence, not completion of every research field, image clearance or legal review. Older profile totals in historical checkpoints are superseded for the current app-connected count.
+- App category and group count labels distinguish visible records from water-type-confirmed records and pending freshwater review entries. Individual pending records retain the “Water type to confirm” label.
+- The previous 528 Pleco count included L062 in the wrong group and must not be reused.
+- **Verification:** The water-type count-label implementation passed workflow [#1962](https://github.com/spanseg-gif/AA/actions/runs/52267944875). The L062 reclassification and corrected Pleco/profile counts are implemented but awaiting their own build, deployment and live verification.
+- **Previous deployed count-label commit:** `0e49f9610119b8716935d64d8055d0faf9027873`.
 
-**Next:** resume the paused fish research batches, while keeping research-profile completion, image clearance and South African legal review as separate status measures.
+**Next:** verify the L062 reclassification and corrected counts, then resume ten-profile research batches. Keep research-profile presence, research completeness, image clearance and South African legal review as separate measures.
 
 
 ## GitHub-only image inventory reconciliation — 28 December 2026 (refresh)
