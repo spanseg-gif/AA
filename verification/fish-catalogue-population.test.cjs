@@ -69,12 +69,29 @@ test('760-row historical inventory reconciles to 762 after nine duplicate alloca
 });
 
 test('water-type assignments and pending identities remain explicit', () => {
-  assert.equal(entries.filter(entry => entry.water === 'Water type to confirm').length, 54);
-  assert.equal(entries.filter(entry => entry.water.split(', ').includes('Freshwater')).length, 743);
-  assert.equal(entries.filter(entry => entry.water.split(', ').includes('Brackish')).length, 93);
-  assert.equal(entries.filter(entry => entry.water.split(', ').includes('Marine')).length, 58);
+  const pending = entries.filter(entry => entry.water === 'Water type to confirm');
+  const freshwater = entries.filter(entry => entry.water.split(', ').includes('Freshwater'));
+  const brackish = entries.filter(entry => entry.water.split(', ').includes('Brackish'));
+  const marine = entries.filter(entry => entry.water.split(', ').includes('Marine'));
+  assert.equal(pending.length, 54);
+  assert.equal(freshwater.length, 743);
+  assert.equal(brackish.length, 93);
+  assert.equal(marine.length, 58);
+  assert.equal(freshwater.length + pending.length, 797, 'Freshwater review directory includes pending entries without treating them as confirmed freshwater');
+  assert.equal(brackish.length, 93);
+  assert.equal(marine.length, 58);
+  assert.equal(new Set(entries.map(entry => entry.group)).size, 31, 'All canonical fish groups must remain represented');
+  assert.equal(entries.filter(entry => entry.group === 'Plecos & suckermouth catfish').length, 528, 'Pleco directory count must match the canonical register');
   assert.match(catalogue, /waterTypeAssignmentPending: entry\.waterTypes\.length === 0/);
   assert.match(app, /record\.mainCategory === 'Fish' && record\.waterTypeAssignmentPending === true && waterType === 'Freshwater'/);
+});
+
+test('water-type directory counts distinguish assigned fish from freshwater review entries', () => {
+  assert.match(app, /function fishDirectoryCountLabel\(records: CanonicalCatalogueRecord\[\]\)/);
+  assert.match(app, /const visibleWaterTypeFishRecords = FISH_CATALOGUE_RECORDS\.filter\(/);
+  assert.match(app, /fishDirectoryCountLabel\(visibleWaterTypeFishRecords\)/);
+  assert.match(app, /fishDirectoryCountLabel\(visibleFishGroupRecords\)/);
+  assert.match(app, /Freshwater entries awaiting water-type confirmation are shown separately and marked in each listing/);
 });
 
 test('confirmed duplicate allocations remain searchable aliases on canonical records', () => {
