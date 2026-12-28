@@ -10,9 +10,9 @@
 
 ## Water-type allocation
 
-- Freshwater-assigned: **721**
+- Freshwater-assigned: **738**
 - Brackish-assigned: **83**
-- Marine-assigned: **20**
+- Marine-assigned: **51**
 - Water type pending: **54**
 - Assignments overlap where a species has documented occurrence in multiple water types. Pending entries are not represented as confirmed freshwater fish.
 - New brackish/estuarine additions are assigned Brackish; additional Freshwater or Marine tags are retained only where the register records support them.
