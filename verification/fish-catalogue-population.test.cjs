@@ -230,13 +230,14 @@ test('cleared fish photo assignments are matched to canonical fish IDs and fully
   );
   assert.equal(exactConfirmed.length, 25, 'Only exact-taxon, user-confirmed fish images should be marked cleared');
   assert.ok(!exactConfirmed.some(([id]) => id === 'pleco-l330'), 'The broader Panaque nigrolineatus image must not be assigned to the laurafabianae entry');
-  const exactReviewCandidates = Object.entries(imageCandidates).filter(([id, candidate]) =>
-    fishEntryById.has(id) && candidate.imageStatus === 'needs_review' &&
-    candidate.imageUrl && candidate.imageSourceUrl && candidate.imageCredit && candidate.imageLicense &&
-    (candidate.imageNotes?.includes(`Exact returned observation taxon: ${fishEntryById.get(id).scientificName}.`) ||
-      (candidate.imageMatchType === 'exact' && candidate.imageTargetScientificName === fishEntryById.get(id).scientificName))
-  );
-  assert.equal(exactReviewCandidates.length, 23, 'Twenty-three exact-taxon images should be available as provisional visual-review candidates');
+  const exactReviewCandidates = Object.entries(imageCandidates).filter(([id, candidate]) => {
+    if (!fishEntryById.has(id) || candidate.imageStatus !== 'needs_review' ||
+      !candidate.imageUrl || !candidate.imageSourceUrl || !candidate.imageCredit || !candidate.imageLicense) return false;
+    const canonicalScientificName = (fishEntryById.get(id).scientificName || '').split(' (')[0].trim();
+    return candidate.imageNotes?.includes(`Exact returned observation taxon: ${canonicalScientificName}.`) ||
+      (candidate.imageMatchType === 'exact' && candidate.imageTargetScientificName === canonicalScientificName);
+  });
+  assert.equal(exactReviewCandidates.length, 24, 'Twenty-four exact-taxon images should be available as provisional visual-review candidates');
   assert.match(catalogue, /const exactTaxonMatch = Boolean\([\s\S]*?Exact returned observation taxon/);
   assert.match(catalogue, /const imageCandidateReviewable = Boolean\([\s\S]*?imageStatus === 'needs_review'/);
   assert.match(catalogue, /imageCandidateLookalike[\s\S]*?imageTargetId === entry\.id/);
