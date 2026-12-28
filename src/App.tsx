@@ -170,7 +170,7 @@ function FishPhotoSlot({ record, compact = false }: { record: CanonicalCatalogue
       {showImage && !failed
         ? <>
             <img src={displayRecord.imageUrl} alt={displayRecord.commonName + (reviewLabel ? ' — ' + reviewLabel : '')} loading="lazy" onError={() => setFailed(true)} />
-            {reviewLabel && <small className="fish-photo-review-note">{reviewLabel}</small>}
+            {reviewLabel && !compact && <small className="fish-photo-review-note">{reviewLabel}</small>}
           </>
         : displayRecord.imageStatus === 'permission_required'
           ? <span>Photo permission required</span>
