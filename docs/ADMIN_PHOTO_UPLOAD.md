@@ -1,21 +1,46 @@
-# Administrator photo upload
+# Administrator photo replacement
 
 ## Purpose
-The live AA application includes an administrator-only photo uploader mounted beside the main application shell. It accepts image files selected from a phone or computer, previews them, and saves a versioned object plus an override record.
 
-## Administrator
-The browser control checks the signed-in Supabase Auth email. The database and Storage RLS policies independently enforce the same administrator email. Public visitors can read published image objects and override rows but cannot write them.
+The live Aquarium Adventures app now includes an administrator-only **Replace Photo** panel. It lets the administrator select a fish by common name, preview the current image and a replacement, record the new image's attribution/licence, and save the replacement against the same canonical fish ID.
 
-## Storage
-- Bucket: `aa-catalogue-images` (public read)
+## Fish selection
+
+- The first 50 fish in the image-collection batch are available in a common-name selector.
+- An advanced manual catalogue-ID option is available for other fish.
+- The horseface-loach trade entry is disabled until its identity is taxonomically reconciled.
+
+## Upload and display
+
+- Bucket: `aa-catalogue-images` (public read; administrator-only writes)
 - Accepted MIME types: JPEG, PNG, WebP, AVIF
 - Maximum file size: 10 MiB
-- Each upload receives a new path under the canonical fish ID. Previous files are not overwritten.
-- Override metadata is stored in `public.catalogue_image_overrides`, keyed by `fish_id`.
-- The record stores common name, current and previous image URLs/paths, creator credit, source URL, licence/tool terms, AI/photograph type, exact/lookalike classification and notes.
+- Each upload gets a new timestamped path under the fish ID. Existing files are not overwritten.
+- The override row in `public.catalogue_image_overrides` is read by the catalogue renderer. The replacement is displayed immediately after saving.
+- Exact photographs require a source URL, creator/photographer credit and licence. AI-generated illustrations require a creator/tool credit and terms. Lookalikes are explicitly marked as not being the exact species.
 
-## Important scope boundary
-This is the first upload/storage stage. It does not yet update the existing catalogue profile renderer, and it does not commit image bytes into the GitHub repository. The uploaded image is currently persisted in Supabase Storage. A later integration step must safely connect the override table to catalogue rendering and, if GitHub repository storage remains the desired canonical destination, add a server-side GitHub sync using a secret stored outside the browser. No GitHub credential may be embedded in the public app.
+## Replacement history and restore
 
-## Verification
-The bucket, metadata table, RLS policies and admin-only write restrictions were applied to the existing AA Supabase project and checked by querying the resulting schema and policies. The application build and live browser verification remain pending for this commit.
+The override row stores the previous image URL and storage path plus previous creator credit, source URL, licence/tool terms, image type, exact/lookalike match type and notes. **Restore previous image and metadata** swaps the previous version back into the live catalogue and marks it for GitHub sync.
+
+## GitHub remains canonical
+
+Supabase Storage is a staging layer for the in-app upload. The browser does not contain a GitHub credential and does not write to the repository directly.
+
+After an upload, `sync_status` is set to `pending`. ChatGPT must complete the repository sync:
+1. retrieve the staged image and metadata;
+2. add the image asset to the GitHub repository;
+3. update the existing fish profile on the same canonical ID;
+4. commit and deploy;
+5. verify the live image and deployed commit;
+6. update the override row with the GitHub image URL, commit SHA/path and `sync_status='synced'`.
+
+Until this sync is complete, the app displays the staged Supabase image override. No GitHub credential is exposed in the browser.
+
+## Security and verification
+
+- The bucket is public-read for catalogue images; Storage write policies are administrator-only.
+- The override table is public-read and administrator-only for insert/update/delete.
+- No My Aquarium tank data is stored in this image workflow.
+- The code passed regression/catalogue tests, type-check, production build, GitHub Pages publication, live-site/deployed-commit checks and Chromium launch on commit `b5aa8ffcbb315f2296b94ad8707bed33f2577fe5` (workflow run `52282282732`).
+- The live override table currently has zero rows. The upload/restore path has not yet been exercised with a real replacement image; do not describe that end-to-end action as fully verified until one is tested.

@@ -1,28 +1,49 @@
-# Aquarium Adventures — fish image replacement procedure
+# Aquarium Adventures — fish image replacement workflow
 
-This workflow applies only to image collection and replacement.
+This workflow applies only to fish photo/image collection and replacement. It does not include species-care research.
 
-## Required replacement behaviour
+## In-app replacement
 
-- Replace the image on the existing canonical fish ID; never create a duplicate fish.
-- Prefer an exact-species photograph. A close lookalike may be used when it is clearly identified as a different species and the user accepts it.
-- Never use a photo unless its reuse rights are verified. Record the exact source page, photographer/creator and licence.
-- Preserve whether the image is exact, a lookalike, an illustration or awaiting review.
-- Keep a replacement history through Git commits; do not discard the previous attribution/licence record.
+The administrator-only **Replace Photo** panel is implemented and connected to the catalogue renderer.
 
-## Replacement record fields
+1. Select the fish by common name (first 50 image-batch entries) or use the manual catalogue-ID option.
+2. Review the current image preview.
+3. Choose a replacement file and preview it.
+4. Record the creator/photographer, original source URL, licence/AI terms, and whether it is exact or a lookalike.
+5. Save. The new image appears in the catalogue through the image-override layer.
+6. Use **Restore previous image and metadata** to roll back the last replacement.
 
-Update the existing profile's `imageUrl`, `imageSourceUrl`, `imageCredit`, `imageLicense`, `imageStatus`, `imageReviewedAt` and `imageNotes`. Keep the canonical fish ID and all species/profile data unchanged.
+The horseface-loach trade entry is disabled until its canonical identity is reconciled.
+
+## Provenance and history
+
+Every replacement must preserve:
+- previous image URL and storage path;
+- previous creator/photographer credit and source URL;
+- previous licence/tool terms;
+- previous photograph/AI-generated type and exact/lookalike classification;
+- previous notes.
+
+New uploads use unique storage paths and never overwrite an earlier file. Restoring a previous image swaps the previous metadata back with it.
+
+## GitHub canonical sync
+
+Supabase Storage is only the in-app staging layer. GitHub `spanseg-gif/AA` remains the canonical project and catalogue source.
+
+After an upload or restore, the override is marked `pending`. ChatGPT must sync it into GitHub by committing the image asset and updating the existing fish profile on the same canonical ID. After successful deployment and live image verification, update the override with the GitHub URL, commit SHA/path and `sync_status='synced'`. No GitHub token is placed in browser code.
 
 ## Verification gates
 
-1. Confirm target fish identity and image match type.
-2. Confirm original-source reuse licence and required attribution.
-3. Check the image URL is reachable and returns a usable image.
-4. Run regression/catalogue tests, type-check and production build.
-5. Publish to GitHub Pages.
-6. Confirm the deployed commit and visually verify the image in the live app/browser.
+1. Confirm fish identity and exact-versus-lookalike match.
+2. Confirm the original-source reuse licence and attribution.
+3. Confirm the uploaded image URL is reachable.
+4. Confirm the new image appears in the catalogue.
+5. Confirm previous-image restore also restores its attribution/licence metadata.
+6. Run regression/catalogue tests, type-check and production build.
+7. Publish to GitHub Pages and verify the deployed commit.
+8. Visually verify the image in the live app/browser.
+9. Sync the asset/profile to GitHub and mark the override synced.
 
-## Current app limitation
+## Current verification status
 
-The existing Image Search panel is for discovery and preview; it does not save or replace catalogue images. ChatGPT can currently apply a replacement directly in the GitHub catalogue when the user asks, updating the same fish ID and redeploying. A self-service in-app replacement control remains unimplemented and must not be described as available until it is built and verified.
+The code and live application passed regression/catalogue tests, type-check, production build, Pages publication, live-site/deployed-commit checks and Chromium launch on commit `b5aa8ffcbb315f2296b94ad8707bed33f2577fe5` (run `52282282732`). The override table currently has zero rows, so a real photo upload and restore have not yet been exercised end-to-end.

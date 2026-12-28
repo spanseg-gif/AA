@@ -21,29 +21,23 @@
 ## Outstanding items
 
 - **Border barb (*Amatolacypris trevelyani*):** FishBase lists an exact photograph by J.A. Cambray, but its reuse note says copyright remains with the photographer/institute. Status is `permission_required`; do not use until permission is obtained.
-- **Horseface loach trade identity (*Acantopsis dialuzona* / “choirorhynchos”):** identity rejected pending taxonomic reconciliation. Do not allocate a possibly misidentified image.
+- **Horseface loach trade identity (*Acantopsis dialuzona* / “choirorhynchos”):** identity rejected pending taxonomic reconciliation. Do not allocate a possibly misidentified image. The replacement selector disables this entry until identity is resolved.
 
 ## Replacement workflow
 
-A better photograph replaces the existing image on the **same canonical fish ID**. It must never create a duplicate fish record.
+The administrator-only **Replace Photo** panel is now connected to catalogue rendering:
+- choose a fish by common name or enter another canonical ID manually;
+- preview the current and replacement image;
+- enter source, creator credit, licence/tool terms and exact/lookalike status;
+- save the replacement, which displays immediately in the catalogue;
+- restore the previous image together with its previous attribution/licence metadata.
 
-For every replacement, update and preserve:
-- image URL and original source-page URL;
-- creator/photographer credit and exact licence;
-- exact-species versus lookalike status and target fish ID;
-- review date and concise notes explaining the replacement.
+Each upload is staged in Supabase Storage with a unique path. The browser does not write to GitHub. GitHub remains canonical: after an upload, ChatGPT must sync the image asset and profile metadata into `spanseg-gif/AA`, deploy, verify the live image and mark the override as synced. The in-app override remains marked pending until that step is complete.
 
-Keep the previous record in Git history. Before calling a replacement complete:
-1. verify the new image's identity and reuse rights;
-2. check that the image URL returns a usable image;
-3. run catalogue tests, type-check and production build;
-4. deploy to GitHub Pages;
-5. verify the deployed commit and the image rendered in the live app/browser.
-
-**Current app limitation:** Image Search supports discovery and preview; it does not yet provide a self-service save/replace control. Until that is implemented, ChatGPT can make replacements directly in the GitHub catalogue when asked, using the existing fish ID and the user's supplied image or source URL.
+**End-to-end upload caveat:** The replacement code passed build and Chromium launch checks, but the override table currently contains zero rows. A real upload and restore have not yet been exercised with a replacement photo.
 
 ## Deployment checkpoint
 
-- Verified commit before this checkpoint: `7a66a2605684cdab8249a113ccaefd29173fcdb1`
-- GitHub Actions run: `52279280588`
-- Build, regression/catalogue tests, type-check, GitHub Pages publication, live-site/deployed-commit checks and Chromium launch: **completed successfully**.
+- Verified commit: `b5aa8ffcbb315f2296b94ad8707bed33f2577fe5`
+- GitHub Actions run: `52282282732`
+- Regression/catalogue tests, type-check, production build, GitHub Pages publication, live-site/deployed-commit checks and Chromium launch: **completed successfully**.
