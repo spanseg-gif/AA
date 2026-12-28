@@ -1065,9 +1065,9 @@ test('all attributed fish image candidates are included in the catalogue review 
   const imageCandidates = JSON.parse(fs.readFileSync(path.join(root, 'src/data/research-image-candidates.json'), 'utf8'));
   const fishIds = new Set(entries.map(entry => entry.id));
   const matched = Object.entries(imageCandidates).filter(([id, image]) => fishIds.has(id) && image.imageUrl && image.imageSourceUrl && image.imageCredit && image.imageLicense);
-  assert.equal(matched.length, 104, 'Count only image candidates attached to canonical fish IDs');
+  assert.equal(matched.length, 107, 'Count only image candidates attached to canonical fish IDs');
   assert.equal(matched.filter(([, image]) => image.imageStatus === 'cleared').length, 26);
-  assert.equal(matched.filter(([, image]) => image.imageStatus === 'needs_review').length, 76);
+  assert.equal(matched.filter(([, image]) => image.imageStatus === 'needs_review').length, 79);
   assert.equal(matched.filter(([, image]) => image.imageStatus === 'lookalike_authorised').length, 2);
   for (const [id, image] of matched.filter(([, image]) => image.imageStatus === 'needs_review')) {
     assert.ok(image.imageUrl && image.imageSourceUrl && image.imageCredit && image.imageLicense, 'Provisional image must retain attribution and licence for ' + id);
@@ -1075,7 +1075,7 @@ test('all attributed fish image candidates are included in the catalogue review 
   const brackish = entries.filter(entry => entry.water.split(', ').includes('Brackish'));
   const brackishCandidates = matched.filter(([id]) => brackish.some(entry => entry.id === id));
   assert.equal(brackish.length, 93, 'Brackish fish inventory must match the active canonical register');
-  assert.equal(brackishCandidates.length, 57, 'Brackish image candidates must include the 11 existing plus 46 new candidates');
+  assert.equal(brackishCandidates.length, 60, 'Brackish image candidates must include the 11 existing plus 49 new candidates');
   const firstBrackishPhotoBatch = ['brachygobius-doriae','gobioides-broussonnetii','monodactylus-sebae','scatophagus-argus','dichotomyctere-nigroviridis','monodactylus-argenteus','scatophagus-tetracanthus','zenarchopterus-dunckeri','lucania-parva','fundulus-heteroclitus','syngnathus-scovelli','cyprinodon-variegatus','fundulus-grandis','terapon-jarbua'];
   for (const id of firstBrackishPhotoBatch) {
     const entry = brackish.find(item => item.id === id);
@@ -1085,5 +1085,5 @@ test('all attributed fish image candidates are included in the catalogue review 
     assert.ok(image.imageUrl && image.imageSourceUrl && image.imageCredit && image.imageLicense, 'New brackish photo must retain source and reuse metadata: ' + id);
   }
   assert.ok(app.includes('CC0 1\\.0') && !app.includes('CC0 1\\\\.0'), 'FishPhotoSlot licence matcher must use correctly escaped licence patterns');
-  assert.match(app, /species identity and photo quality not yet confirmed/);
+  assert.match(app, /species identity and photo quality not yet confirmed/);\n  assert.match(app, /No rights reserved/);
 });
