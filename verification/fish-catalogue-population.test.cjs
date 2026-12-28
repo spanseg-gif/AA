@@ -333,7 +333,7 @@ test('mobile navigation menu can scroll to every navigation item', () => {
 test('freshwater fish groups do not show a confusing cross-water All Fish Listings option', () => {
   assert.doesNotMatch(app, /'All Fish Listings'/);
   assert.match(app, /record\.subcategory === activeDirectoryGroup &&\s*isCatalogueRecordVisibleInWaterType\(record, currentWaterType\)/);
-  assert.match(app, /\{visibleFishGroupRecords\.length\} fish listings/);
+  assert.match(app, /fishDirectoryCountLabel\(visibleFishGroupRecords\)/);
   assert.match(app, /const SELECTABLE_CATALOGUE_ORGANISMS = AQUARIUM_CATALOG\.filter/);
 });
 
