@@ -426,7 +426,7 @@ const registeredFishRecords: CanonicalCatalogueRecord[] = fishRegisterEntries.ma
   );
   const imageCandidateLookalike = Boolean(
     imageCandidateHasAttribution &&
-    imageCandidate?.imageStatus === 'lookalike_pending_authorisation' &&
+    (imageCandidate?.imageStatus === 'lookalike_pending_authorisation' || imageCandidate?.imageStatus === 'lookalike_authorised') &&
     imageCandidate.imageMatchType === 'lookalike' &&
     imageCandidate.imageTargetId === entry.id
   );
