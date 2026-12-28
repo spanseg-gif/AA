@@ -2586,5 +2586,15 @@
     "imageReviewedAt": "2026-12-28",
     "imageIdentityStatus": "unconfirmed",
     "imageNotes": "Wikimedia Commons underwater photograph is captioned Plotosus canius, 4,000 × 3,000 px, by Vaikoovery. The file is licensed CC BY 3.0 and GFDL 1.2+; use CC BY 3.0 attribution. Display provisionally pending visual identity review."
+  },
+  "chelon-richardsonii": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Two_Oceans_Aquarium_2018_09.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Two_Oceans_Aquarium_2018_09.jpg",
+    "imageCredit": "Mike Peel",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-28",
+    "imageIdentityStatus": "unconfirmed",
+    "imageNotes": "Wikimedia Commons photograph is captioned Southern Mullet at Two Oceans Aquarium, Cape Town. The Commons category places it under Liza richardsonii, an older combination/synonym for Chelon richardsonii. Mike Peel released the 3,456 × 5,184 px photograph under CC BY-SA 4.0. Retain the original Southern Mullet/Liza label as provisional pending visual review."
   }
 }
