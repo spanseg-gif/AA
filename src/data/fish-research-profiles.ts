@@ -10326,3 +10326,291 @@ FISH_RESEARCH_PROFILES["pleco-l137"] = createPlecoResearchDraft({
     "Remove uneaten foods and siphon waste frequently because this species can produce substantial organic load."
   )
 });
+
+
+// Pleco research batch — next ten canonical identities (28 December 2026).
+FISH_RESEARCH_PROFILES["pleco-l292"] = createPlecoResearchDraft({
+  id: "pleco-l292", reviewedOn: "2026-12-28",
+  identification: "Aripuaña White-spot Bristlenose — undescribed *Ancistrus* sp. L292 from the Rio Aripuanã. A large brown bristlenose with pale spots; younger specimens may show a yellowish seam along the caudal fin. Keep it distinct from L293, which shares the collection region but has its own L-number identity.",
+  adultSizeAndFootprint: "Specialist references report approximately 20–25 cm total length, with some sources stating more than 20 cm. A tank at least 120 cm long is recommended; provide a broad bottom area and several large shelters.",
+  originAndHabitat: "Recorded from the Rio Aripuanã, Amazonas, Brazil, approximately 50 km south of Novo Aripuanã. Detailed seasonal habitat measurements are limited.",
+  waterAndStability: "Ancistrus.at reports 25–29°C, pH 6.0–8.0 and conductivity below 450 µS/cm. L-Welse reports 25–28°C and pH 6.0–7.0. Preserve this difference; GH, KH and TDS targets are not established.",
+  flowOxygenSubstrate: "L-Welse recommends clean, low-organic-load water, good current and high oxygen, with frequent water changes. Use sand or fine gravel, wood, roots and several shaded shelters; avoid stagnant debris pockets.",
+  socialBehaviour: "L-Welse describes the fish as calm toward other aquarium inhabitants and mostly hidden during daylight. It still needs enough floor space and retreats for adult fish; a precise conspecific group size is not established.",
+  dietAndHealth: "L-Welse reports acceptance of dry foods, plant foods and frozen foods, and rasping at roots. Offer a varied omnivore diet and suitable wood for shelter and grazing; do not assume wood is the sole food source.",
+  lifespanGrowthSourcing: "Captive lifespan and growth curve are not verified. The species is uncommon in trade and its large adult size is often underestimated. South African legal and import status is unverified.",
+  breeding: "L-Welse describes L292 as a cave spawner and reports aquarium breeding using soft, acidic water and suitable caves. The male guards the clutch; exact clutch size and incubation time were not consistently documented in the accessible account.",
+  communitySuitability: { verdict: "Conditional", reason: "Potentially calm with unrelated fish, but its 20–25 cm adult size, 120 cm footprint, oxygen demand and large cave requirement exclude it from small or crowded community tanks." },
+  southAfricaLegal: legalPending,
+  unresolved: ["Confirm the upper adult-size limit from measured specimens.", "Resolve the 25–29°C versus 25–28°C source range.", "Verify captive lifespan and repeatable breeding/fry data.", "Check current South African import and possession requirements."],
+  sources: [
+    { label: "Ancistrus.at — Ancistrus sp. L292", url: "https://www.ancistrus.at/en/ancistrus/ancistrus-sp-l292/" },
+    { label: "L-Welse — Ancistrus sp. L292", url: "https://www.l-welse.com/reviewpost/showproduct.php/product/307" },
+    { label: "Welse.net — L-number list 201–300", url: "https://www.welse.net/seiten/l_nummern_liste201bis300.htm" }
+  ],
+  feedingNotes: plecoBatchFeeding(
+    "Offer varied sinking omnivore foods including plant foods and suitable frozen foods; L-Welse reports dry foods are accepted.",
+    "No measured daily ration is published; offer modest regular meals and monitor body condition and water quality.",
+    "Growing fish need regular access to appropriately sized sinking foods; exact juvenile intervals are not established.",
+    "No detailed L292 fry first-food timetable was verified.",
+    "Use more than one feeding point if other bottom-dwellers share the aquarium.",
+    "Remove uneaten frozen foods and plant foods promptly; siphon debris from caves and wood."
+  )
+});
+
+FISH_RESEARCH_PROFILES["pleco-l293"] = createPlecoResearchDraft({
+  id: "pleco-l293", reviewedOn: "2026-12-28",
+  identification: "Aripuanã Bristlenose (L293) — undescribed *Ancistrus* sp. L293 from the Rio Aripuanã in Amazonas, Brazil. It is a separate trade identity from L292 despite sharing the same river system; retain the L293 code in search and identification.",
+  adultSizeAndFootprint: "L-Welse reports more than 15 cm total length and recommends an aquarium at least 100 cm long. Provide a broad bottom area and multiple caves for adult fish.",
+  originAndHabitat: "Recorded from the Rio Aripuanã, approximately 50 km south of Novo Aripuanã, Amazonas, Brazil. Detailed habitat and seasonal chemistry are not published in the accessible record.",
+  waterAndStability: "L-Welse reports 25–28°C and pH 6.0–7.0. GH, KH, TDS and conductivity targets are not established. Maintain stable, clean, well-oxygenated freshwater.",
+  flowOxygenSubstrate: "Use sand or fine gravel, submerged wood and several shaded retreats. Good circulation and oxygenation are recommended for the Rio Aripuanã Ancistrus group; avoid stagnant waste pockets.",
+  socialBehaviour: "Species-specific group-size information is limited. Do not assume it has the same social profile as L292; provide multiple shelters and monitor cave competition.",
+  dietAndHealth: "Detailed L293-specific feeding research is limited. As a provisional omnivore plan, offer varied sinking foods with plant and animal components and monitor acceptance; do not present generic Ancistrus feeding as a measured L293 diet.",
+  lifespanGrowthSourcing: "Captive lifespan, growth curve and reliable commercial availability are not established. The species is rarely encountered in aquarium trade sources. South African legal and import status is unverified.",
+  breeding: "A reliable L293-specific captive spawning, clutch, incubation or fry-rearing report was not verified. Do not copy the L292 breeding protocol without evidence that the two forms share it.",
+  communitySuitability: { verdict: "Conditional", reason: "Potentially manageable with peaceful fish in clean, oxygen-rich freshwater, but adult size, limited social evidence and the need for cave retreats require a spacious, well-filtered aquarium." },
+  southAfricaLegal: legalPending,
+  unresolved: ["Confirm adult size and long-term aquarium footprint.", "Establish species-specific water chemistry and social requirements.", "Verify diet, lifespan and captive breeding data.", "Check current South African import and possession requirements."],
+  sources: [
+    { label: "L-Welse — Ancistrus sp. L293", url: "https://www.l-welse.com/reviewpost/showproduct.php/product/308" },
+    { label: "Welse.net — L-number list 201–300", url: "https://www.welse.net/seiten/l_nummern_liste201bis300.htm" }
+  ],
+  feedingNotes: plecoBatchFeeding(
+    "Use varied sinking omnivore foods with plant and animal components; species-specific diet preferences remain poorly documented.",
+    "No measured L293 daily ration is available; offer modest portions and confirm acceptance.",
+    "Growing fish need appropriately sized sinking foods; exact juvenile feeding intervals are unknown.",
+    "No verified L293 fry first-food schedule was located.",
+    "Provide separate feeding locations if other bottom-dwellers are present.",
+    "Remove uneaten foods promptly and clean caves and substrate."
+  )
+});
+
+FISH_RESEARCH_PROFILES["pleco-l308"] = createPlecoResearchDraft({
+  id: "pleco-l308", reviewedOn: "2026-12-28",
+  identification: "Aripuanã Hypostomus — undescribed *Hypostomus* sp. L308 from the Rio Aripuanã in Amazonas, Brazil. Its L-number history is unusually error-prone: early material was mislabelled L289 and some photographs were assigned to the wrong fish. Do not confuse L308 with the separate Ancistrus sp. L289.",
+  adultSizeAndFootprint: "L-Welse reports more than 30 cm total length and recommends at least 150 cm aquarium length; some reference lists suggest an even larger footprint. Plan for a large adult and a robustly filtered tank.",
+  originAndHabitat: "Recorded from the Rio Aripuanã near Novo Aripuanã, Amazonas, Brazil. L-Welse describes the locality as a clearwater river. Detailed microhabitat and seasonal conditions are limited.",
+  waterAndStability: "L-Welse reports 25–29°C and pH 6.0–7.0. GH, KH and TDS targets are not established. Maintain stable, clean, well-oxygenated freshwater.",
+  flowOxygenSubstrate: "A large river-style aquarium with strong filtration, good circulation, high oxygen and secure rock or wood shelters is appropriate as a cautious holding approach. Exact species-specific substrate preferences are not established.",
+  socialBehaviour: "Species-specific temperament and group-size evidence are sparse. Do not assume it is peaceful or group-compatible solely from its genus; provide substantial space and monitor interactions with other large bottom-dwellers.",
+  dietAndHealth: "A species-specific diet study was not located. Offer a varied sinking omnivore diet provisionally and observe acceptance; do not describe it as a dedicated algae eater or wood-eater without evidence.",
+  lifespanGrowthSourcing: "L308 is rarely available in aquarium trade. Its history includes mislabelled photographs and an earlier erroneous L289 assignment, so provenance and diagnostic photographs matter. Captive lifespan and growth curve are unknown; South African legal status is unverified.",
+  breeding: "No reliable L308-specific captive spawning, clutch, parental-care or fry-rearing record was verified.",
+  communitySuitability: { verdict: "No", reason: "Its reported size above 30 cm and minimum 150 cm tank reference make it unsuitable for ordinary community aquariums. It requires a large specialist setup and careful identity verification." },
+  southAfricaLegal: legalPending,
+  unresolved: ["Verify the correct L308 diagnostic characters against original DATZ material.", "Confirm maximum adult size and minimum long-term footprint.", "Establish species-specific diet, temperament and breeding.", "Check current South African import and possession requirements."],
+  sources: [
+    { label: "L-Welse — Hypostomus sp. L308", url: "https://www.l-welse.com/reviewpost/showproduct.php/product/323/cat/all" },
+    { label: "Welse.net — L-number list 301–400", url: "https://www.welse.net/seiten/l_nummern_liste301bis400.htm" },
+    { label: "AquaInfo — L-number identity and assignment notes", url: "https://aquainfo.nl/en/l-numbers-and-lda-numbers-the-explanation/" }
+  ],
+  feedingNotes: plecoBatchFeeding(
+    "No measured L308 diet is published; begin with varied sinking omnivore foods and adjust only after observing reliable acceptance.",
+    "No measured daily ration is available; offer modest portions and monitor waste output.",
+    "Growing fish need appropriately sized sinking foods; juvenile feeding intervals are not established.",
+    "No L308 fry first-food protocol was verified.",
+    "Use multiple feeding points in a large aquarium if other large bottom fish are present.",
+    "Remove uneaten foods promptly and maintain a clean substrate and filter system."
+  )
+});
+
+FISH_RESEARCH_PROFILES["pleco-l311"] = createPlecoResearchDraft({
+  id: "pleco-l311", reviewedOn: "2026-12-28",
+  identification: "Bahia Hypostomus — undescribed *Hypostomus* sp. L311. Aquarium Glaser has suggested that some fish sold as L311 may be *Hypostomus roseopunctatus*, but explicitly notes that the identification is uncertain because the reported Bahia locality is far north of the described species' southern range. Keep L311 at genus level until locality and diagnostic tooth characters are confirmed.",
+  adultSizeAndFootprint: "L-number lists report a large fish above 30 cm; Aquarium Glaser's *H. roseopunctatus* comparison is approximately 25 cm. Use a provisional 25–30+ cm planning range and a large aquarium of at least 150 cm, pending confirmed identity.",
+  originAndHabitat: "Locality reports conflict: older L-number lists place L311 in the Rio Cuiabá drainage, while Aquarium Glaser describes trade fish exported from Bahia. The true collection locality is not resolved; do not assign a single basin as confirmed.",
+  waterAndStability: "No reliable L311-specific water range was verified. Aquarium Glaser's comparison with *H. roseopunctatus* should not be treated as a species-level prescription for L311. Maintain stable, clean, well-oxygenated freshwater and verify the source population before setting narrow parameters.",
+  flowOxygenSubstrate: "Species-specific habitat data are insufficient. A large, well-filtered aquarium with open bottom area and secure shelter is a cautious interim approach; do not infer exact current or substrate from the uncertain *H. roseopunctatus* comparison.",
+  socialBehaviour: "No dependable L311-specific temperament or group-size record was verified. Aquarium Glaser reports the *H. roseopunctatus* comparison fish as tolerant, but that cannot be assumed for every L311-labelled specimen.",
+  dietAndHealth: "A species-specific diet record was not verified. Offer varied sinking omnivore foods provisionally and observe intake; avoid asserting that L311 is the same as *H. roseopunctatus* without diagnostic confirmation.",
+  lifespanGrowthSourcing: "L311 is rarely imported and the identity of trade specimens is uncertain. Aquarium Glaser notes that maxillary tooth counts help identify *H. roseopunctatus*; locality and diagnostic examination are needed before applying that name. Captive lifespan is unknown; South African legal status is unverified.",
+  breeding: "No reliable L311-specific captive breeding, clutch, parental-care or fry-rearing data were verified.",
+  communitySuitability: { verdict: "No", reason: "The unresolved identity and reported adult size above 25–30 cm make it unsuitable for ordinary community tanks until its adult size and behaviour are confirmed." },
+  southAfricaLegal: legalPending,
+  unresolved: ["Resolve the conflicting Bahia versus Rio Cuiabá locality reports.", "Determine whether any L311 trade fish are truly *Hypostomus roseopunctatus* using diagnostic characters.", "Confirm adult size, water parameters, diet and social behaviour.", "Find species-specific captive breeding and lifespan evidence.", "Check current South African import and possession requirements."],
+  sources: [
+    { label: "ScotCat — Hypostomus sp. L311", url: "https://www.scotcat.com/loricariidae/hypostomus_sp_l311_5.htm" },
+    { label: "Aquarium Glaser — Hypostomus roseopunctatus L311 identity discussion", url: "https://www.aquariumglaser.de/en/author/frank-schaefer/page/11/" },
+    { label: "Welse.net — L-number list 301–400", url: "https://www.welse.net/seiten/l_nummern_liste301bis400.htm" },
+    { label: "FishBase — Hypostomus roseopunctatus", url: "https://www.fishbase.org/summary/SpeciesSummary.php?id=53519&lang=English" }
+  ],
+  feedingNotes: plecoBatchFeeding(
+    "Offer varied sinking omnivore foods provisionally; species-specific L311 diet proportions and the *H. roseopunctatus* identity are unresolved.",
+    "No measured L311 daily ration is available; offer modest portions and monitor intake.",
+    "Growing fish need appropriately sized sinking foods; juvenile feeding intervals are not established.",
+    "No L311 fry first-food protocol was verified.",
+    "Use separate feeding locations if other large bottom-dwellers share the aquarium.",
+    "Remove uneaten foods promptly and maintain strong filtration."
+  )
+});
+
+FISH_RESEARCH_PROFILES["pleco-l515"] = createPlecoResearchDraft({
+  id: "pleco-l515", reviewedOn: "2026-12-28",
+  identification: "Bodoquero Tiger Panaqolus — undescribed *Panaqolus* sp. L515 from the Rio Bodoquero in the Caquetá basin, Colombia. The L-number was introduced in DATZ in 2019. Keep it distinct from other tiger-patterned Panaqolus; a pattern resemblance is not a species identification.",
+  adultSizeAndFootprint: "L-Welse reports approximately 10 cm total length and recommends an aquarium at least 80 cm long. Provide multiple wood retreats and a broad enough bottom area for more than one shelter.",
+  originAndHabitat: "Recorded from the Rio Bodoquero in the Rio Caquetá drainage, Colombia. Detailed habitat measurements and seasonal water chemistry are not available in the accessible account.",
+  waterAndStability: "L-Welse reports 25–29°C and pH 6.0–7.0. GH, KH and TDS targets are not established. Maintain stable, clean, well-oxygenated freshwater.",
+  flowOxygenSubstrate: "Provide abundant driftwood and roots, several caves and good filtration with adequate oxygenation. Keep wood surfaces clean enough for grazing and leave sheltered routes between retreats.",
+  socialBehaviour: "L-Welse describes L515 as relatively calm and compatible with other aquarium inhabitants. Exact conspecific group size is not established; provide multiple caves and avoid competition at shelters.",
+  dietAndHealth: "As a *Panaqolus*, wood is an important dietary component. Offer suitable seasoned wood, wood-associated biofilm and varied sinking foods with vegetable matter; do not rely on wood alone or assume a precise species-specific fibre requirement.",
+  lifespanGrowthSourcing: "Captive lifespan and growth curve are unknown. L515 is rarely available, and the accessible specialist record states that captive breeding has not yet been achieved. South African legal and import status is unverified.",
+  breeding: "L-Welse describes L515 as a cave spawner with the male brooding the clutch, but also reports that captive breeding has not yet succeeded. Do not present a confirmed captive spawning schedule or fry protocol.",
+  communitySuitability: { verdict: "Conditional", reason: "Generally calm and small enough for a peaceful community aquarium with suitable water and wood, provided cave access and bottom feeding are not monopolised by larger catfish." },
+  southAfricaLegal: legalPending,
+  unresolved: ["Verify species-specific wood and dietary fibre requirements.", "Confirm lifespan and long-term growth.", "Update breeding status if verified captive spawning is documented.", "Check current South African import and possession requirements."],
+  sources: [
+    { label: "L-Welse — Panaqolus sp. L515", url: "https://www.l-welse.com/reviewpost/showproduct.php?product=2561" },
+    { label: "DATZ — original L515 introduction, June 2019 (referenced by L-Welse)", url: "https://www.l-welse.com/reviewpost/showproduct.php?product=2561" }
+  ],
+  feedingNotes: plecoBatchFeeding(
+    "Provide suitable seasoned wood and wood-associated biofilm with varied sinking foods containing vegetable matter.",
+    "No measured L515 daily ration is published; offer modest regular meals and monitor body condition.",
+    "Growing fish need continuous access to suitable wood and appropriately sized sinking foods; exact intervals are unknown.",
+    "No successful captive L515 fry first-food schedule was verified.",
+    "Place food near more than one wood retreat if other bottom fish are present.",
+    "Remove uneaten foods and siphon waste while preserving clean, established wood surfaces."
+  )
+});
+
+FISH_RESEARCH_PROFILES["pleco-l146"] = createPlecoResearchDraft({
+  id: "pleco-l146", reviewedOn: "2026-12-28",
+  identification: "Bola Pleco — *Peckoltichthys cf. bachi*, L146, also catalogued with LDA30 and historically associated with L232 and *Peckoltia ucayalensis*. Seriously Fish treats L146 and L232 within *P. bachi*, while Welsfans retains L146/LDA30 as *P. cf. bachi* and questions whether L232 is identical. Keep the current AA alias grouping but preserve the cf. qualification and do not claim every population is proven conspecific.",
+  adultSizeAndFootprint: "L146 references report approximately 13 cm standard length and 14–15 cm total length. Seriously Fish recommends a 120 × 45 cm base; Welsfans lists 100 cm tank length. Prefer the larger footprint for a small group.",
+  originAndHabitat: "L146 is associated with Colombia and the middle Orinoco basin, imported via Puerto Ayacucho in Venezuela. It is recorded from whitewater habitats. The described *P. bachi* has a much broader upper Amazon distribution, so the L146 population should retain its own locality notes.",
+  waterAndStability: "Seriously Fish reports 22–29°C, pH 6.0–8.0 and hardness 2–15 dGH. Welsfans gives 25–29°C and pH 6.0–8.0 for L146/LDA30. Maintain stable, well-oxygenated freshwater; KH and TDS targets are not established.",
+  flowOxygenSubstrate: "Use a flowing-stream layout with variably sized rocks, sand and fine gravel, water-worn boulders and submerged branches or grasses. The pelvic-fin structure helps the fish grasp submerged vegetation and branches; provide secure natural surfaces and broken sight lines.",
+  socialBehaviour: "Seriously Fish rates the species as needing a group and notes territorial behaviour. Welsfans recommends small groups but says individual keeping is possible. Provide a group only where the 120 × 45 cm base and multiple retreats can support it.",
+  dietAndHealth: "Natural diet proportions are not established; Welsfans classifies L146 as omnivorous and says plant consumption is unknown. Offer varied sinking omnivore foods and suitable frozen foods; do not assume it is an algae specialist or a wood-eater.",
+  lifespanGrowthSourcing: "Captive lifespan and growth curve are not established. L146, L232 and LDA30 identity relationships are not fully settled across sources. South African import and possession status is unverified.",
+  breeding: "Seriously Fish describes *Peckoltichthys bachi* as a cave spawner with male brood care. Welsfans lists captive breeding as unknown for the L146 cf. bachi population; do not treat the species-level description as proof of L146 captive breeding.",
+  communitySuitability: { verdict: "Conditional", reason: "Can be considered with robust peaceful fish that tolerate flowing, oxygen-rich water, but it needs a large base, group planning and careful shelter layout. Avoid small aquariums and crowded bottom-dweller communities." },
+  southAfricaLegal: legalPending,
+  unresolved: ["Confirm whether L146/LDA30 and L232 are conspecific with the described *Peckoltichthys bachi*.", "Verify the exact collection locality for L146 and its water chemistry.", "Resolve group-size and territoriality differences between references.", "Find L146-specific captive breeding and fry data.", "Check current South African import and possession requirements."],
+  sources: [
+    { label: "Seriously Fish — Peckoltichthys bachi L146/L232/LDA030", url: "https://www.seriouslyfish.com/species/peckoltichthys-bachi" },
+    { label: "Welsfans — Peckoltichthys cf. bachi L146/LDA30", url: "https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=236" },
+    { label: "ScotCat — Peckoltichthys bachi", url: "https://www.scotcat.com/loricariidae/peckoltichthys_bachi.htm" },
+    { label: "Eschmeyer's Catalog of Fishes — current status of Peckoltichthys bachi", url: "https://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatget.asp?spid=5319" }
+  ],
+  feedingNotes: plecoBatchFeeding(
+    "Offer varied sinking omnivore foods and suitable frozen foods; L146-specific plant consumption and wild diet proportions are unknown.",
+    "No measured daily ration is published; offer modest regular meals and monitor intake.",
+    "Growing fish need appropriately sized sinking foods; exact juvenile intervals are not established.",
+    "No verified L146 fry first-food schedule was located.",
+    "Distribute food among several flowing-water feeding spots so group members can feed without crowding.",
+    "Remove uneaten foods promptly and keep rock and branch surfaces free of trapped waste."
+  )
+});
+
+FISH_RESEARCH_PROFILES["pleco-l461"] = createPlecoResearchDraft({
+  id: "pleco-l461", reviewedOn: "2026-12-28",
+  identification: "El Fuerte Mountain Pleco — undescribed Ancistrini sp. L461 from the Rio El Fuerte near Samaipata, Santa Cruz, Bolivia. It belongs with L462 to a distinctive, still-unnamed lineage described as a possible new genus. Diagnostic features include a forward-projecting keel on the adipose fin, no bristle-like tentacles, and short rounded cheek odontodes.",
+  adultSizeAndFootprint: "Approximately 10 cm total length is reported. L-Welse recommends at least an 80 cm aquarium for a small group. Provide a broad bottom area with several secure resting places.",
+  originAndHabitat: "Collected from the Rio El Fuerte near Samaipata in Santa Cruz, Bolivia, at approximately 1,600 m elevation. The fish inhabits very fast, clear mountain streams.",
+  waterAndStability: "L-Welse reports 18–24°C. Field notes describe water around 18°C during the day when air temperature is approximately 25°C, with possible stronger night and winter cooling; the lower values are estimates, not measured aquarium targets. pH, GH, KH and TDS are unknown.",
+  flowOxygenSubstrate: "Requires very strong flow and high oxygen in clear water. A specialised stream aquarium with robust circulation and secure smooth stones is more appropriate than an ordinary tropical community tank. Do not assume generic warm-water Ancistrus care applies.",
+  socialBehaviour: "L-Welse suggests a small group can be kept in an 80 cm aquarium, but exact social behaviour and conspecific aggression are not established. Monitor interactions and provide multiple resting positions.",
+  dietAndHealth: "Species-specific diet is unknown. Do not label it an algae eater or assign a fixed herbivore diet from its family placement. Offer a varied sinking diet provisionally and observe acceptance while maintaining excellent water quality.",
+  lifespanGrowthSourcing: "The lineage was first collected and photographed in September 2012 and remains undescribed in the cited specialist account. Captive lifespan and growth are unknown. Its unusual cold, fast-flowing habitat makes correct provenance and specialised husbandry important.",
+  breeding: "No reliable captive breeding, clutch, parental-care or fry-rearing record was verified.",
+  communitySuitability: { verdict: "No", reason: "Not suitable for a standard warm tropical community aquarium. Its cold mountain-stream origin, very high current and oxygen needs require a specialist setup." },
+  southAfricaLegal: legalPending,
+  unresolved: ["Determine the formal genus and species identity of the L461/L462 lineage.", "Measure actual seasonal and night-time water temperatures and chemistry.", "Verify diet, lifespan, social behaviour and captive breeding.", "Check current South African import and possession requirements."],
+  sources: [
+    { label: "L-Welse — Ancistrini sp. L461", url: "https://www.l-welse.com/reviewpost/showproduct.php/product/1921" },
+    { label: "Welse.net — L-number list and L461/L462 locality notes", url: "https://www.welse.net/seiten/l_nummern_liste401bis500.htm" }
+  ],
+  feedingNotes: plecoBatchFeeding(
+    "Species-specific food is unknown; provisionally offer varied sinking foods and monitor actual acceptance rather than assuming a herbivore-only diet.",
+    "No measured daily ration is published; use modest portions and maintain excellent water quality.",
+    "Growing fish need appropriately sized foods; juvenile feeding intervals are not established.",
+    "No captive L461 fry first-food protocol was verified.",
+    "Use more than one feeding point in a group and avoid food competition in high current.",
+    "Remove uneaten foods promptly so organic waste does not degrade the clear, oxygen-rich water."
+  )
+});
+
+FISH_RESEARCH_PROFILES["pleco-l462"] = createPlecoResearchDraft({
+  id: "pleco-l462", reviewedOn: "2026-12-28",
+  identification: "Las Cascadas Mountain Pleco — undescribed Ancistrini sp. L462 from the Rio Las Cascadas in Santa Cruz, Bolivia. It belongs to the same unnamed, distinctive lineage as L461 but is retained as a separate locality form and L-number. Unlike L461, the cited account describes L462 as more uniformly brown.",
+  adultSizeAndFootprint: "Approximately 10 cm total length is reported. L-Welse recommends at least an 80 cm aquarium for a small group. Provide a broad bottom area and several secure resting positions.",
+  originAndHabitat: "Collected from the Rio Las Cascadas in Santa Cruz, Bolivia, at approximately 1,300 m elevation. It inhabits very fast, clear Andean streams.",
+  waterAndStability: "L-Welse reports 18–24°C. Field notes describe water around 18°C during the day and suggest possible colder night and winter temperatures, but the lowest values were not measured. pH, GH, KH and TDS are unknown.",
+  flowOxygenSubstrate: "Requires very strong current and high oxygen in clear water. Provide secure smooth stones and sheltered resting points in a specialised stream aquarium. Do not apply generic warm-water pleco parameters.",
+  socialBehaviour: "A small group in an 80 cm aquarium is suggested by L-Welse, but exact group size and territorial thresholds are not established. Provide several resting positions and monitor competition.",
+  dietAndHealth: "Species-specific diet remains unknown. Do not infer a fixed algae or vegetable diet from the Ancistrini placement. Offer varied sinking foods provisionally and observe feeding response.",
+  lifespanGrowthSourcing: "The L461/L462 lineage was first collected and photographed in September 2012 and remains undescribed in the cited specialist account. Captive lifespan and growth are unknown.",
+  breeding: "No reliable L462-specific captive breeding, clutch, parental-care or fry-rearing data were verified.",
+  communitySuitability: { verdict: "No", reason: "Its cool, fast-flowing, highly oxygenated mountain-stream requirements are incompatible with most standard tropical community aquariums." },
+  southAfricaLegal: legalPending,
+  unresolved: ["Determine the formal genus and species identity of the L461/L462 lineage.", "Measure seasonal and night-time water temperatures and chemistry at the Rio Las Cascadas site.", "Verify diet, lifespan, social behaviour and captive breeding.", "Check current South African import and possession requirements."],
+  sources: [
+    { label: "L-Welse — Ancistrini sp. L462", url: "https://www.l-welse.com/reviewpost/showproduct.php/product/1922/cat/96" },
+    { label: "Welse.net — L-number list and L461/L462 locality notes", url: "https://www.welse.net/seiten/l_nummern_liste401bis500.htm" }
+  ],
+  feedingNotes: plecoBatchFeeding(
+    "Species-specific diet is unknown; provisionally offer varied sinking foods and monitor acceptance.",
+    "No measured daily ration is available; use modest portions and maintain clean, highly oxygenated water.",
+    "Growing fish need appropriately sized foods; juvenile intervals are not established.",
+    "No verified L462 fry first-food protocol was located.",
+    "Provide separate feeding positions if kept as a small group.",
+    "Remove uneaten foods promptly and keep stones and substrate free of accumulated waste."
+  )
+});
+
+FISH_RESEARCH_PROFILES["pleco-l472"] = createPlecoResearchDraft({
+  id: "pleco-l472", reviewedOn: "2026-12-28",
+  identification: "Bolivian Sailfin Pleco — *Pterygoplichthys cf. gibbiceps* L472, a provisional Bolivian form. Welsfans lists the genus as *Glyptoperichthys* in its database and *Pterygoplichthys cf. gibbiceps* in the title; retain the cf. identification and do not merge it with the established Sailfin Pleco L165 without confirmation.",
+  adultSizeAndFootprint: "Welsfans reports approximately 60 cm total length and recommends an aquarium around 200 cm long. Plan for a very large, powerful fish with substantial waste output and a broad bottom footprint.",
+  originAndHabitat: "Recorded from several Bolivian river systems and localities including the Guaporé/Iténez, Rio Blanco/Baures, Paragúa, San Martín, Manuripi and Orthon drainages. Welsfans lists both whitewater and blackwater types.",
+  waterAndStability: "Welsfans reports 25–29°C and pH 6.0–7.0. GH, KH and TDS targets are not established. Maintain stable, clean, well-oxygenated freshwater.",
+  flowOxygenSubstrate: "Provide a very large aquarium with powerful filtration, good circulation, secure wood and open swimming space. Habitat types vary across the listed Bolivian drainages; do not assume one current or substrate profile fits every locality.",
+  socialBehaviour: "Welsfans recommends keeping small groups but notes individual keeping is possible. Exact group-size and conspecific aggression thresholds are not quantified; the 200 cm footprint is a minimum planning reference, not a guarantee that a group will fit.",
+  dietAndHealth: "Welsfans classifies the fish as omnivorous, but plant consumption is not confirmed in the species entry. Offer varied sinking foods and suitable vegetable and animal components; monitor waste output and body condition.",
+  lifespanGrowthSourcing: "Captive lifespan and growth curve are not established. The cf. identification and multiple drainage records make locality and diagnostic photos important. South African import, possession and invasive-species status require confirmation before acquisition.",
+  breeding: "Captive breeding is listed as unknown in the specialist record. No reliable clutch, parental-care or fry-rearing protocol was verified.",
+  communitySuitability: { verdict: "No", reason: "A reported 60 cm adult and 200 cm aquarium requirement make this unsuitable for ordinary community tanks. It is a specialist large-aquarium fish with substantial filtration and waste-management needs." },
+  southAfricaLegal: legalPending,
+  unresolved: ["Resolve the relationship to *Pterygoplichthys gibbiceps* L165 and the genus placement.", "Verify adult size and the minimum long-term footprint.", "Confirm locality-specific habitat and diet.", "Check current South African import, possession and invasive-species requirements."],
+  sources: [
+    { label: "Welsfans — Pterygoplichthys cf. gibbiceps L472", url: "https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=1632" },
+    { label: "Welse.net — Bolivian sailfin pleco distribution", url: "https://www.welse.net/seiten/l_nummern_liste401bis500.htm" }
+  ],
+  feedingNotes: plecoBatchFeeding(
+    "Offer varied omnivore sinking foods with suitable vegetable and animal components; species-specific plant consumption is not confirmed.",
+    "No measured daily ration is published; provide modest regular meals and monitor water quality and body condition.",
+    "Growing fish need appropriately sized sinking foods; juvenile intervals are not established.",
+    "No verified L472 fry first-food schedule was located.",
+    "Distribute food across the large bottom area if kept with other large fish.",
+    "Remove uneaten foods promptly and service mechanical filtration frequently because of the adult size and waste load."
+  )
+});
+
+FISH_RESEARCH_PROFILES["pleco-lda41"] = createPlecoResearchDraft({
+  id: "pleco-lda41", reviewedOn: "2026-12-28",
+  identification: "Mato Grosso Bulldog Pleco (LDA41) — a descriptive AA common name for an undescribed *Chaetostoma* sp. LDA41. No widely standardised trade common name or formal species identification was verified. LDA41 is associated with Mato Grosso, Brazil, but the exact locality is uncertain.",
+  adultSizeAndFootprint: "AquaInfo lists approximately 15–20 cm. A species-specific minimum aquarium footprint is not documented; plan for a broad bottom area and confirm adult size from verified specimens before stocking.",
+  originAndHabitat: "LDA41 is listed as *Chaetostoma* sp. from Mato Grosso, Brazil, with the precise locality uncertain. Detailed habitat, water type and microhabitat information were not found.",
+  waterAndStability: "No reliable LDA41-specific temperature, pH, hardness, GH, KH or TDS range was verified. Do not apply exact values from other *Chaetostoma* species. Maintain clean, stable, well-oxygenated freshwater while obtaining locality-specific information.",
+  flowOxygenSubstrate: "The genus contains many river and stream specialists, but LDA41-specific current and substrate needs are not established. A well-filtered, oxygen-rich aquarium is a cautious interim approach, not a verified species prescription.",
+  socialBehaviour: "No LDA41-specific temperament, group-size or conspecific aggression information was verified. Do not assume it is peaceful or group-compatible based solely on genus.",
+  dietAndHealth: "No species-specific diet record was located. Do not automatically label LDA41 an algae specialist. Offer a varied sinking diet provisionally and monitor actual acceptance and body condition.",
+  lifespanGrowthSourcing: "Captive lifespan, growth curve and availability are unknown. The catalogue common name is descriptive because no established common name was found. South African legal and import status is unverified.",
+  breeding: "No reliable LDA41-specific captive spawning, clutch, parental-care or fry-rearing information was verified.",
+  communitySuitability: { verdict: "Conditional", reason: "There is insufficient species-specific evidence to recommend it as a routine community fish. Consider it only after confirming its identity, adult size and water requirements; do not stock it based on generic Chaetostoma assumptions." },
+  southAfricaLegal: legalPending,
+  unresolved: ["Confirm the exact Mato Grosso collection locality and diagnostic identity.", "Verify adult size and minimum aquarium footprint.", "Establish species-specific water parameters, flow, diet and social behaviour.", "Find captive breeding and lifespan records.", "Check current South African import and possession requirements."],
+  sources: [
+    { label: "AquaInfo — LDA-number identity list", url: "https://aquainfo.nl/en/l-numbers-and-lda-numbers-the-explanation/" },
+    { label: "Welse.net — LDA-number list", url: "https://www.welse.net/seiten/ldanumrn.php" }
+  ],
+  feedingNotes: plecoBatchFeeding(
+    "Species-specific diet is unknown; provisionally offer varied sinking foods and confirm acceptance rather than assuming an algae-only diet.",
+    "No measured daily ration is available; offer modest portions and observe body condition.",
+    "Growing fish need appropriately sized sinking foods; juvenile intervals are not established.",
+    "No LDA41 fry first-food schedule was verified.",
+    "Provide more than one feeding position if kept with other bottom-dwellers.",
+    "Remove uneaten foods promptly and maintain clean, oxygen-rich water."
+  )
+});
