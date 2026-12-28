@@ -642,24 +642,24 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Edith's betta** — *Betta edithae* · Other freshwater fish · Freshwater · `betta-edithae`
 - **Emerald dwarf danio** — *Danio erythromicron* · Other freshwater fish · Freshwater · `danio-erythromicron`
 - **Eurasian carp (common carp trade forms)** — *Cyprinus carpio* · Other freshwater fish · Freshwater, Brackish · `cyprinus-carpio`
-- **Flame red betta** — *Betta rutilans* · Other freshwater fish · Water type to confirm · `betta-rutilans`
-- **Flying fox** — *Epalzeorhynchos kalopterum (supplier label: Epalzeorhynchos kalopterus)* · Other freshwater fish · Water type to confirm · `epalzeorhynchos-kalopterum`
-- **Foersch's betta** — *Betta foerschi* · Other freshwater fish · Water type to confirm · `betta-foerschi`
-- **Indonesian tiger datnoid** — *Datnioides microlepis* · Other freshwater fish · Water type to confirm · `datnioides-microlepis`
+- **Flame red betta** — *Betta rutilans* · Other freshwater fish · Freshwater · `betta-rutilans`
+- **Flying fox** — *Epalzeorhynchos kalopterum (supplier label: Epalzeorhynchos kalopterus)* · Other freshwater fish · Freshwater · `epalzeorhynchos-kalopterum`
+- **Foersch's betta** — *Betta foerschi* · Other freshwater fish · Freshwater · `betta-foerschi`
+- **Indonesian tiger datnoid** — *Datnioides microlepis* · Other freshwater fish · Freshwater · `datnioides-microlepis`
 - **Leopard bushfish** — *Ctenopoma acutirostre* · Other freshwater fish · Freshwater · `ctenopoma-acutirostre`
-- **Panda garra** — *Garra flavatra* · Other freshwater fish · Water type to confirm · `garra-flavatra`
+- **Panda garra** — *Garra flavatra* · Other freshwater fish · Freshwater · `garra-flavatra`
 - **Peacock eel** — *Macrognathus siamensis* · Other freshwater fish · Freshwater · `macrognathus-siamensis`
-- **Persephone betta** — *Betta persephone* · Other freshwater fish · Water type to confirm · `betta-persephone`
-- **Red garra (Doctor fish)** — *Garra rufa* · Other freshwater fish · Water type to confirm · `garra-rufa`
-- **Red Sumatran betta** — *Betta rubra* · Other freshwater fish · Water type to confirm · `betta-rubra`
-- **Red-finned sharkminnow (rainbow shark)** — *Epalzeorhynchos frenatum (supplier label: Epalzeorhynchus frenatus)* · Other freshwater fish · Water type to confirm · `epalzeorhynchos-frenatum`
+- **Persephone betta** — *Betta persephone* · Other freshwater fish · Freshwater · `betta-persephone`
+- **Red garra (Doctor fish)** — *Garra rufa* · Other freshwater fish · Freshwater · `garra-rufa`
+- **Red Sumatran betta** — *Betta rubra* · Other freshwater fish · Freshwater · `betta-rubra`
+- **Red-finned sharkminnow (rainbow shark)** — *Epalzeorhynchos frenatum (supplier label: Epalzeorhynchus frenatus)* · Other freshwater fish · Freshwater · `epalzeorhynchos-frenatum`
 - **Red-tail black shark** — *Epalzeorhynchos bicolor* · Other freshwater fish · Freshwater · `epalzeorhynchos-bicolor`
-- **Redflank bloodfin** — *Aphyocharax rathbuni* · Other freshwater fish · Water type to confirm · `aphyocharax-rathbuni`
-- **Scarlet betta** — *Betta coccina* · Other freshwater fish · Water type to confirm · `betta-coccina`
-- **Siamese algae eater (trade identity requires care)** — *Crossocheilus oblongus (supplier label: Epalzeorhynchus siamensis)* · Other freshwater fish · Water type to confirm · `crossocheilus-oblongus`
-- **Simorum betta** — *Betta simorum* · Other freshwater fish · Water type to confirm · `betta-simorum`
-- **Splash tetra** — *Copella arnoldi* · Other freshwater fish · Water type to confirm · `copella-arnoldi`
-- **Spotted blue-eye** — *Pseudomugil gertrudae* · Other freshwater fish · Water type to confirm · `pseudomugil-gertrudae`
+- **Redflank bloodfin** — *Aphyocharax rathbuni* · Other freshwater fish · Freshwater · `aphyocharax-rathbuni`
+- **Scarlet betta** — *Betta coccina* · Other freshwater fish · Freshwater · `betta-coccina`
+- **Siamese algae eater (trade identity requires care)** — *Crossocheilus oblongus (supplier label: Epalzeorhynchus siamensis)* · Other freshwater fish · Freshwater · `crossocheilus-oblongus`
+- **Simorum betta** — *Betta simorum* · Other freshwater fish · Freshwater · `betta-simorum`
+- **Splash tetra** — *Copella arnoldi* · Other freshwater fish · Freshwater · `copella-arnoldi`
+- **Spotted blue-eye** — *Pseudomugil gertrudae* · Other freshwater fish · Freshwater · `pseudomugil-gertrudae`
 - **Spotted headstander** — *Chilodus punctatus* · Other freshwater fish · Water type to confirm · `chilodus-punctatus`
 - **Spotted scat** — *Scatophagus argus* · Other freshwater fish · Freshwater, Brackish, Marine · `scatophagus-argus`
 - **Threadfin rainbowfish** — *Iriatherina werneri* · Other freshwater fish · Water type to confirm · `iriatherina-werneri`
