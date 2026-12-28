@@ -1256,6 +1256,15 @@ const CATALOGUE_DETAILED_PROFILES_SOURCE: Record<string, CatalogueDetailedProfil
     imageNotes: 'Lookalike only: longfin Ancistrus, same genus and bristlenose body form, not confirmed as Jari Spotted Bristlenose L325. CC BY-SA 3.0. Fin shape differs; retain the visible lookalike label and replace when an exact L325 photograph is available.',
     imageStatus: 'lookalike_pending_authorisation'},
 
+  'amatolacypris-trevelyani': {
+    imageUrl: '',
+    imageSourceUrl: 'https://www.fishbase.org/photos/ThumbnailsSummary.php?ID=6099',
+    imageCredit: 'J.A. Cambray',
+    imageLicense: 'Permission required — photographer/institute retains copyright',
+    imageReviewedAt: '2026-12-28',
+    imageNotes: 'An exact Border barb photograph is listed on FishBase and credited to J.A. Cambray. FishBase explicitly states that copyright remains with the photographer/institute and reuse requires permission. Do not display or download the image until permission is granted. No sufficiently close reusable lookalike was approved.',
+    imageStatus: 'permission_required'},
+
 };
 
 const blankDetailedProfile: FishDetailedProfile = {
