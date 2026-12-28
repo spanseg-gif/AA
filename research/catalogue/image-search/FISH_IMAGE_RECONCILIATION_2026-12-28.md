@@ -141,3 +141,24 @@ Twelve new candidates have been committed for canonical IDs previously absent fr
 All twelve media URLs opened successfully in the source inspection. The candidates remain `needs_review`. The Peppered Cory and Similis Cory images are lower-contrast/lower-resolution; the Bearded cory is an extracted transparent cutout; Longnose Corydoras is also low resolution. These caveats remain in the registry.
 
 **Updated source-count reconciliation:** 828 canonical fish IDs; 128 have matching dedicated-registry records; 7 have preview images; 39 have catalogue-research images. The twelve new registry IDs do not overlap the preview or catalogue-research sets. Cross-source union is now **163 canonical fish IDs**, leaving **665** without an image URL/source record in the three audited sources. Registry/preview overlap remains 2; registry/catalogue-research overlap remains 9; preview/catalogue-research overlap remains 0. These are source-record counts, not final image clearance or rendered-image counts.
+
+
+## Freshwater photo batch 03 — 28 December 2026
+
+Six provisional exact-taxon image candidates and one explicit lookalike candidate were added for canonical fish IDs previously absent from all three audited image sources:
+
+| Common name | Canonical ID | Commons file | Creator | Licence | Status |
+|---|---|---|---|---|---|
+| Sveni eartheater | `geophagus-sveni` | [Geophagus sveni.jpg](https://commons.wikimedia.org/wiki/File:Geophagus_sveni.jpg) | Klaus Rudloff | CC BY-SA 4.0 | needs_review |
+| Nicaraguan cichlid | `hypsophrys-nicaraguensis` | [Hypsophrys nicaraguensis.jpg](https://commons.wikimedia.org/wiki/File:Hypsophrys_nicaraguensis.jpg) | Tomolyka | CC BY-SA 3.0 (GFDL also offered) | needs_review |
+| Panduro dwarf cichlid | `apistogramma-panduro-trade-pandurini` | [Apistogramma Panduro male.jpg](https://commons.wikimedia.org/wiki/File:Apistogramma_Panduro_male.jpg) | Cisamarc | CC BY-SA 3.0 | needs_review |
+| Threadfin acara | `geophagus-heckelii` | [Acarichthys heckelii - subadulte 01.jpg](https://commons.wikimedia.org/wiki/File:Acarichthys_heckelii_-_subadulte_01.jpg) | Cedricguppy - Loury Cédric | CC BY-SA 4.0 | needs_review |
+| Viejita dwarf cichlid | `apistogramma-viejita` | [維吉塔短鯛 Apistogramma viejita - panoramio.jpg](https://commons.wikimedia.org/wiki/File:維吉塔短鯛_Apistogramma_viejita_-_panoramio.jpg) | lienyuan lee | CC BY 3.0 | needs_review |
+| Owroewefi acara | `guianacara-owroewefi` | [Guianacara owroewefi 5587337.jpg](https://commons.wikimedia.org/wiki/File:Guianacara_owroewefi_5587337.jpg) | Julien Renoult | CC BY 4.0 | needs_review |
+| Red terror cichlid | `mesoheros-festae` | [Oniria - Poisson 42.jpg](https://commons.wikimedia.org/wiki/File:Oniria_-_Poisson_42.jpg) | Tylwyth Eldar | CC BY-SA 4.0 | lookalike_pending_authorisation |
+
+The Red terror image is not exact: the Commons caption explicitly marks *Mesoheros festae* with a question mark and the image shows two cichlids. It is stored as a lookalike pending comparison and authorisation, with a canonical target ID and no exact-species claim. The Nicaraguan cichlid image is only 275 × 160 px. The other six file pages identify the target taxon and expose the recorded attribution/licence; they remain provisional.
+
+**Updated source-count reconciliation:** 828 canonical fish IDs; 135 have matching dedicated-registry records; 7 have preview images; 39 have catalogue-research images. The seven new IDs do not overlap the preview or catalogue-research sets. Cross-source union is now **170 canonical fish IDs**, leaving **658** without an image URL/source record in the three audited sources. Registry/preview overlap remains 2; registry/catalogue-research overlap remains 9; preview/catalogue-research overlap remains 0. These are source-record counts, not final image clearance or rendered-image counts.
+
+Across the initial 50-fish missing-image queue, **31 candidates have now been attached** (29 exact-taxon provisional candidates and two lookalikes pending authorisation); **19 queue entries still have no candidate from these discovery passes**. This is not completion of the 50-fish batch.

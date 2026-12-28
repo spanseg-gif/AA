@@ -2078,3 +2078,18 @@ Twelve additional provisional exact-taxon candidates were added from Wikimedia C
 - **Elegant Corydoras** — *Gastrodermus elegans* · `gastrodermus-elegans` · Kennyannydenny · CC BY-SA 3.0.
 
 All twelve direct image URLs were opened and visually inspected. Several source captions use older *Corydoras* combinations; those are mapped to the current canonical scientific names above, without changing the catalogue's common-name display. All twelve remain `needs_review`; no candidate is promoted to `cleared` or represented as user-confirmed. Source file URLs, creator credits, licence and caveats are stored in the candidate registry.
+
+
+## Freshwater photo batch 03 — 28 December 2026
+
+Six provisional exact-taxon candidates and one explicitly uncertain lookalike were added from Wikimedia Commons:
+
+- **Sveni eartheater** — *Geophagus sveni* · `geophagus-sveni` · Klaus Rudloff · CC BY-SA 4.0 · 1,600 × 1,002 px.
+- **Nicaraguan cichlid** — *Hypsophrys nicaraguensis* · `hypsophrys-nicaraguensis` · Tomolyka · CC BY-SA 3.0 (GFDL 1.2-or-later also offered). Original 275 × 160 px; retained provisionally with the low-resolution caveat.
+- **Panduro dwarf cichlid** — *Apistogramma panduro* · `apistogramma-panduro-trade-pandurini` · Cisamarc · CC BY-SA 3.0 · 2,091 × 1,569 px.
+- **Threadfin acara** — *Acarichthys heckelii* · `geophagus-heckelii` · Cedricguppy - Loury Cédric · CC BY-SA 4.0 · 770 × 501 px.
+- **Viejita dwarf cichlid** — *Apistogramma viejita* · `apistogramma-viejita` · lienyuan lee · CC BY 3.0 · 2,423 × 1,725 px.
+- **Owroewefi acara** — *Guianacara owroewefi* · `guianacara-owroewefi` · Julien Renoult · CC BY 4.0 · 2,048 × 1,536 px.
+- **Red terror cichlid** — *Mesoheros festae* · `mesoheros-festae` · Tylwyth Eldar · CC BY-SA 4.0. **Lookalike pending comparison and authorisation**, not exact: Commons caption itself marks the identification with a question mark; preserve the lookalike warning.
+
+The six exact candidates remain `needs_review`. The Red terror image is `lookalike_pending_authorisation` with `imageMatchType: lookalike` and its canonical target ID. It must not be treated as an exact photograph or as cleared.
