@@ -14,6 +14,7 @@ import { FRESHWATER_FISH_RESEARCH_BATCH_02 } from './freshwater-fish-research-ba
 import { FRESHWATER_FISH_RESEARCH_BATCH_03 } from './freshwater-fish-research-batch-03';
 import { FRESHWATER_FISH_RESEARCH_BATCH_04 } from './freshwater-fish-research-batch-04';
 import { FRESHWATER_FISH_RESEARCH_BATCH_05 } from './freshwater-fish-research-batch-05';
+import { FRESHWATER_FISH_RESEARCH_BATCH_06 } from './freshwater-fish-research-batch-06';
 export type FishResearchProfile = {
   id: string;
   status: 'researched-draft' | 'research-incomplete';
@@ -6437,6 +6438,12 @@ for (const [id, draft] of Object.entries(FRESHWATER_FISH_RESEARCH_BATCH_04)) {
 for (const [id, draft] of Object.entries(FRESHWATER_FISH_RESEARCH_BATCH_05)) {
   FISH_RESEARCH_PROFILES[id] = { ...createPendingFishResearchProfile(id), ...draft, id };
 }
+
+// Freshwater fish research batch 06 — ten existing canonical freshwater identities, researched 28 December 2026.
+for (const [id, draft] of Object.entries(FRESHWATER_FISH_RESEARCH_BATCH_06)) {
+  FISH_RESEARCH_PROFILES[id] = { ...createPendingFishResearchProfile(id), ...draft, id };
+}
+
 
 
 // Pleco research batch L395–L406 — ten existing canonical identities, researched 28 December 2026.
