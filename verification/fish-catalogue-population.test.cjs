@@ -828,7 +828,7 @@ test('Pleco research batch L395–L406 enriches ten existing records with common
     ['pleco-l403', 'Anapu Panaqolus'],
     ['pleco-l404', 'Margarita Pleco'],
     ['pleco-l405', 'Madeira Peckoltia'],
-    ['pleco-l406', 'Hystrix Cactus Pleco'],
+    ['pleco-l406', 'Lyretail Cactus Pleco'],
   ];
   const feedingFields = [
     'Adult feeding frequency:',
@@ -856,5 +856,6 @@ test('Pleco research batch L395–L406 enriches ten existing records with common
   }
   assert.ok(entries.some(entry => entry.id === 'pleco-l401' && entry.name === 'Yellow Zebra Pleco'), 'L401 should use its verified common name');
   assert.ok(catalogue.includes("'pleco-l401': ['Hypancistrus Pleco (L401)', 'Yellow Zebra', 'L401']"), 'L401 searchable aliases missing');
+  assert.ok(catalogue.includes("'pleco-l406': ['Hystrix Cactus Pleco', 'L406']"), 'L406 searchable aliases missing');
   assert.equal(entries.some(entry => entry.id === 'pleco-l399' || entry.id === 'pleco-l400'), false, 'Do not invent L399 or L400 canonical records');
 });
