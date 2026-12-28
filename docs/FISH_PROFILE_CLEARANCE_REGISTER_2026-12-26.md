@@ -2107,7 +2107,7 @@ Rechecked the active bounded inventory and image-bearing GitHub sources on curre
 - Unique canonical fish IDs with at least one image URL/source record: **170/828**.
 - Canonical fish IDs still without an image URL/source record: **658**.
 
-Agassiz's dwarf cichlid (`apistogramma-agassizii`) is present in the canonical inventory and has a researched-draft application entry, but its image URL is empty and its image status is `no_match_found`. It remains in the missing-image queue and should receive a species-specific candidate; do not substitute another dwarf cichlid as an exact match.
+Agassiz's dwarf cichlid (`apistogramma-agassizii`) already had an attributed exact-taxon candidate in the image registry. Its app-level empty-image override was corrected and deployed in run #2139; the candidate remains `needs_review` and does not change source coverage.
 
 Deployment run **#2133** (`52373567605`) passed the build, regression, Pages publication, live deployed-commit checks and Chromium launch. This is deployment verification, not full image-by-image visual clearance.
 
@@ -2116,7 +2116,7 @@ Deployment run **#2133** (`52373567605`) passed the build, regression, Pages pub
 
 The dedicated registry already contained an exact-taxon provisional image candidate for Agassiz's dwarf cichlid (`apistogramma-agassizii`): Cisamarc's Wikimedia Commons photograph, CC BY-SA 3.0, original 3,483 × 2,613 px. The candidate remains `needs_review`.
 
-The missing app image was caused by the custom entry in `src/App.tsx` hard-coding empty image fields and `no_match_found`, overriding the existing registry candidate. The app entry now reads its image URL, source, creator, licence, status and review notes from the registry. A regression test was added. Deployment run **#2137** must pass before this app correction is marked live. Image coverage totals remain **170/828** because this candidate was already counted in the registry.
+The missing app image was caused by the custom entry in `src/App.tsx` hard-coding empty image fields and `no_match_found`, overriding the existing registry candidate. The app entry now reads its image URL, source, creator, licence, status and review notes from the registry. A regression test was added. Deployment run **#2139** (`52375804002`) passed build, regression, Pages publication and published-app verification for this app correction. Image coverage totals remain **170/828** because this candidate was already counted in the registry.
 
 ## Photo-upload purpose and image-quality scope — 28 December 2026
 
@@ -2127,3 +2127,13 @@ Current reconciled baseline: **828 existing canonical fish records**; **170/828*
 The Agassiz's dwarf cichlid candidate was already present in the registry as an attributed `needs_review` image; the app override was corrected and deployment **#2139** (`52375804002`) passed build, regression, Pages publication and published-app verification for commit `bf501113a2f4fff5966fa1c7da8df4db260f4158`. The image remains provisional pending review. No source-coverage or fish-inventory count changes result from this wiring fix.
 
 **Status:** source counts reconciled; Agassiz app wiring deployed and smoke-verified; catalogue-wide photo quality and rendered-image audit still outstanding.
+
+## Photo-upload implementation and access-control audit — 28 December 2026
+
+The photo-upload tool is an image-only workflow attached to an existing fish detail record. It stores the override against that fish's existing canonical ID and does not create a fish record. It is intended for replacing unclear, blurry, dark, poorly framed, unsuitable or incorrect photographs, and for assigning an image to an existing fish with no usable image. Photo changes do not change the 828-fish inventory.
+
+Read-only checks of the connected Supabase project confirmed that the `catalogue_image_overrides` table has RLS enabled; public SELECT is allowed for shared catalogue display; and INSERT, UPDATE and DELETE are restricted by database policies to the AA administrator JWT email. The public `aa-catalogue-images` bucket also has administrator-only INSERT, UPDATE and DELETE policies. The upload UI independently hides the panel from non-admin users. No policy or data changes were made.
+
+The override table currently contains **0 rows** (0 pending, 0 synced, 0 failed; 0 AI-generated and 0 photograph uploads). No uploaded photo replacements have been recorded yet.
+
+**Sync caveat:** the component writes the image to Supabase Storage and the override table with `sync_status: pending`; its UI says GitHub canonical sync is a separate step. There is no database trigger on the override table, and the separate GitHub-sync mechanism has not yet been verified. A saved photo may therefore appear in the live app from Supabase before its canonical image record is confirmed in GitHub. Treat GitHub reconciliation as incomplete until the upload's sync status and corresponding GitHub record are checked.
