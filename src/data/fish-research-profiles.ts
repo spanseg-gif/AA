@@ -6637,7 +6637,7 @@ FISH_RESEARCH_PROFILES["pleco-l398"] = createPlecoResearchDraft({
 FISH_RESEARCH_PROFILES["pleco-l401"] = createPlecoResearchDraft({
   "id": "pleco-l401",
   "reviewedOn": "2026-12-28",
-  "identification": "Hypancistrus Pleco (L401) — *Hypancistrus* sp. L401, also traded as Yellow Zebra. Specialist accounts associate it with the Rio Curuá near Alenquer, Pará, Brazil. It resembles L333 but is not proven to be the same population or species; keep L401 separate and preserve locality provenance.",
+  "identification": "Yellow Zebra Pleco — *Hypancistrus* sp. L401, also traded under the L401 code. Specialist accounts associate it with the Rio Curuá near Alenquer, Pará, Brazil. It resembles L333 but is not proven to be the same population or species; keep L401 separate and preserve locality provenance.",
   "adultSizeAndFootprint": "Specialist sources report approximately 14–16 cm, with differences in measurement and source. Provide a long aquarium with a broad bottom footprint, multiple caves and strong filtration. No universally agreed minimum footprint was established.",
   "originAndHabitat": "Associated with the Rio Curuá near Alenquer in Pará, Brazil. It is a warm-water riverine Hypancistrus. Some older L-number summaries give inconsistent locality details; the Rio Curuá association is better supported by specialist species accounts.",
   "waterAndStability": "Specialist ranges commonly give 26–30°C and pH 6.0–7.0; another account gives 27–30°C. GH, KH and TDS are not consistently established. Maintain warm, soft to moderately mineralised, stable and highly oxygenated water.",
