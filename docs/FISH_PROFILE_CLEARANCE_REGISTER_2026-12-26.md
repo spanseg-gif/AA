@@ -108,14 +108,14 @@ All ten IDs were confirmed as existing canonical register rows before profile ap
 Ten new canonical fish identities were checked against the GitHub-only register and allocated. The earlier proposed list was not reused because it duplicated Batch 01. The ten Batch 09 records are:
 
 - **Estuarine Roundherring** — *Gilchristella aestuaria* · Other brackish fish · Freshwater, Brackish · `gilchristella-aestuaria`
-- **Cape Silverside** — *Atherina breviceps* · Other brackish fish · Brackish, Marine · `atherina-breviceps`
+- **Cape Silverside** — *Atherina breviceps* · Other brackish fish · Freshwater, Brackish, Marine · `atherina-breviceps`
 - **Commerson’s Glassy** — *Ambassis ambassis* · Other brackish fish · Freshwater, Brackish · `ambassis-ambassis`
-- **Rainwater Killifish** — *Lucania parva* · Killifish · Freshwater, Brackish, Marine · `lucania-parva`
-- **Mummichog** — *Fundulus heteroclitus* · Killifish · Freshwater, Brackish, Marine · `fundulus-heteroclitus`
+- **Rainwater Killifish** — *Lucania parva* · Other brackish fish · Freshwater, Brackish, Marine · `lucania-parva`
+- **Mummichog** — *Fundulus heteroclitus* · Other brackish fish · Freshwater, Brackish, Marine · `fundulus-heteroclitus`
 - **Hogchoker** — *Trinectes maculatus* · Other brackish fish · Freshwater, Brackish, Marine · `trinectes-maculatus`
 - **Gulf Pipefish** — *Syngnathus scovelli* · Other brackish fish · Brackish, Marine · `syngnathus-scovelli`
-- **Sheepshead Minnow** — *Cyprinodon variegatus* · Killifish · Freshwater, Brackish, Marine · `cyprinodon-variegatus`
-- **Diamond Killifish** — *Adinia xenica* · Killifish · Brackish, Marine · `adinia-xenica`
+- **Sheepshead Minnow** — *Cyprinodon variegatus* · Other brackish fish · Freshwater, Brackish, Marine · `cyprinodon-variegatus`
+- **Diamond Killifish** — *Adinia xenica* · Other brackish fish · Brackish · `adinia-xenica`
 - **Estuary Glassfish** — *Ambassis marianus* · Other brackish fish · Freshwater, Brackish · `ambassis-marianus`
 
 The ten profile records are connected through `src/data/fish-research-profiles.ts` and `src/data/brackish-fish-research-batch-09.ts`. Each has the twelve-section research structure, ten distinct Feeding fields, bottom-only References, and explicit unresolved research. Natural habitat records, rather than salt tolerance alone, support brackish assignment. Cross-listing into freshwater or marine reflects documented wild occurrence and is not a captive salinity schedule.
@@ -141,11 +141,11 @@ No exact-identity image with a verified AA reuse licence was cleared for any Bat
 Ten new canonical fish listings were added after checking the GitHub inventory and excluding freshwater-only species that merely tolerate salt. Several are naturally euryhaline; their freshwater or marine occurrence is retained rather than mislabelled as brackish-exclusive. All ten are research-incomplete drafts, not stocking approval. Source links are consolidated in each profile's References section. Deployment is **Completed & verified**: workflow [#52156696934](https://github.com/spanseg-gif/AA/actions/runs/52156696934) passed build, tests, type-check, Pages publication, live bundle/inventory/deployed-commit checks and Chromium. Deployed application commit: `bfe6c3c7105a9c2b66ae219fb17b9adcf152849b`.
 
 - **African scat** — *Scatophagus tetracanthus* · Scats and monos · Freshwater, Brackish, Marine · `scatophagus-tetracanthus`
-- **Duncker's river garfish** — *Zenarchopterus dunckeri* · Halfbeaks · Freshwater, Brackish · `zenarchopterus-dunckeri`
+- **Duncker's river garfish** — *Zenarchopterus dunckeri* · Other brackish fish · Freshwater, Brackish · `zenarchopterus-dunckeri`
 - **Zebra blenny** — *Omobranchus zebra* · Other brackish fish · Brackish, Marine · `omobranchus-zebra`
 - **Javanese ricefish** — *Oryzias javanicus* · Other brackish fish · Freshwater, Brackish · `oryzias-javanicus`
 - **Gulf killifish** — *Fundulus grandis* · Other brackish fish · Freshwater, Brackish · `fundulus-grandis`
-- **Feathered river garfish** — *Zenarchopterus dispar* · Halfbeaks · Freshwater, Brackish · `zenarchopterus-dispar`
+- **Feathered river garfish** — *Zenarchopterus dispar* · Other brackish fish · Freshwater, Brackish · `zenarchopterus-dispar`
 - **Jarbua terapon** — *Terapon jarbua* · Other brackish fish · Freshwater, Brackish, Marine · `terapon-jarbua`
 - **New Guinea tiger perch** — *Datnioides campbelli* · Other brackish fish · Freshwater, Brackish · `datnioides-campbelli`
 - **Paradise threadfin** — *Polynemus paradiseus* · Other brackish fish · Freshwater, Brackish, Marine · `polynemus-paradiseus`
@@ -1277,8 +1277,8 @@ The application parser, build-time guard, regression test and deployment bundle 
 Three new canonical fish listings and research-incomplete profiles were added after checking existing IDs and species-level habitat evidence. These are catalogue entries, not stocking approvals:
 
 - **Banded Banjo Catfish** — *Platystacus cotylephorus* · Other brackish fish · Freshwater, Brackish · `platystacus-cotylephorus`
-- **Neon Blue-eye** — *Pseudomugil cyanodorsalis* · Rainbowfish · Brackish, Marine · `pseudomugil-cyanodorsalis`
-- **Inconspicuous Blue-eye** — *Pseudomugil inconspicuus* · Rainbowfish · Freshwater, Brackish · `pseudomugil-inconspicuus`
+- **Neon Blue-eye** — *Pseudomugil cyanodorsalis* · Other brackish fish · Freshwater, Brackish, Marine · `pseudomugil-cyanodorsalis`
+- **Inconspicuous Blue-eye** — *Pseudomugil inconspicuus* · Other brackish fish · Freshwater, Brackish, Marine · `pseudomugil-inconspicuus`
 
 The Banded Banjo is primarily associated with brackish estuarine habitat but also has freshwater records; salt is not essential in captivity. Both blue-eyes are naturally associated with mangrove and saline creek habitats, but are euryhaline and have freshwater records. Neon Blue-eye has published aquarium-care guidance; Inconspicuous Blue-eye is rare and delicate in captivity and is marked **not suitable for routine community stocking** pending better captive evidence. No exact-identity reusable photographs were cleared; all three retain no-image status. South African legal/import status remains unverified.
 
@@ -1289,7 +1289,7 @@ The previous verified inventory was 762 unique rows. This batch adds three new u
 
 Two additional unique species were added after checking canonical identities and natural habitat evidence:
 
-- **Colombian Shark Catfish** — *Ariopsis seemanni* · Other brackish fish · Brackish, Marine · `ariopsis-seemanni`
+- **Colombian Shark Catfish** — *Ariopsis seemanni* · Other brackish fish · Freshwater, Brackish, Marine · `ariopsis-seemanni`
 - **Elegant Paradise Fish** — *Polynemus multifilis* · Other brackish fish · Freshwater, Brackish · `polynemus-multifilis`
 
 The Colombian Shark Catfish is a large eastern Pacific sea catfish associated with coastal brackish/marine waters and river systems; juveniles move upstream into freshwater while adults return toward coastal habitat. It reaches approximately 44.4 cm TL, requires exceptional facilities and has venomous fin spines. Its suitability verdict is **No** for routine home aquariums.
@@ -1304,9 +1304,9 @@ Both entries include the ten Feeding fields, bottom-only References and unresolv
 
 Three additional unique fish were added after checking the GitHub-only canonical register and confirming natural brackish/estuarine occurrence:
 
-- **Four-eyed Sleeper** — *Bostrychus sinensis* · Gudgeons · Freshwater, Brackish · `bostrychus-sinensis`
+- **Four-eyed Sleeper** — *Bostrychus sinensis* · Other brackish fish · Freshwater, Brackish, Marine · `bostrychus-sinensis`
 - **Duckbill Sleeper** — *Butis butis* · Other brackish fish · Freshwater, Brackish · `butis-butis`
-- **Dusky Sleeper** — *Eleotris fusca* · Gudgeons · Freshwater, Brackish · `eleotris-fusca`
+- **Dusky Sleeper** — *Eleotris fusca* · Other brackish fish · Freshwater, Brackish, Marine · `eleotris-fusca`
 
 The Four-eyed Sleeper is a demersal inshore predator reaching about 22 cm SL; captive water targets and long-term care remain poorly documented. The Duckbill Sleeper is a territorial nocturnal ambush predator reaching about 12 cm SL; brackish water is preferred, with published specialist guidance of 22–27°C, pH 7.0–8.5 and 10–20 dGH. The Dusky Sleeper reaches about 26 cm TL; adults occur in freshwater, lagoons and estuaries, juveniles use more saline mangrove habitat, and larvae have a marine dispersal phase. Wild egg care includes female tending/fanning and brief fry guarding, but a captive breeding protocol is not established.
 
@@ -1330,15 +1330,15 @@ The profile includes all ten Feeding fields, bottom-only References and explicit
 ## Brackish fish intake and profile batch 08 — 27 December 2026
 
 
-- **Tiger Dwarf Goby** — *Mugilogobius tigrinus* · Gobies · Freshwater, Brackish · `mugilogobius-tigrinus`
-- **Chiseltooth Goby** — *Mangarinus waterousi* · Gobies · Freshwater, Brackish · `mangarinus-waterousi`
-- **Mud Sleeper** — *Butis koilomatodon* · Gobies · Freshwater, Brackish · `butis-koilomatodon`
-- **Java Fat-nose Goby** — *Pseudogobius javanicus* · Gobies · Freshwater, Brackish · `pseudogobius-javanicus`
-- **Bald Glassy** — *Ambassis gymnocephalus* · Other brackish fish · Brackish, Marine · `ambassis-gymnocephalus`
-- **Scalloped Perchlet** — *Ambassis nalua* · Other brackish fish · Brackish, Marine · `ambassis-nalua`
+- **Tiger Dwarf Goby** — *Mugilogobius tigrinus* · Other brackish fish · Brackish · `mugilogobius-tigrinus`
+- **Chiseltooth Goby** — *Mangarinus waterousi* · Other brackish fish · Freshwater, Brackish, Marine · `mangarinus-waterousi`
+- **Mud Sleeper** — *Butis koilomatodon* · Other brackish fish · Freshwater, Brackish, Marine · `butis-koilomatodon`
+- **Java Fat-nose Goby** — *Pseudogobius javanicus* · Other brackish fish · Brackish · `pseudogobius-javanicus`
+- **Bald Glassy** — *Ambassis gymnocephalus* · Other brackish fish · Freshwater, Brackish, Marine · `ambassis-gymnocephalus`
+- **Scalloped Perchlet** — *Ambassis nalua* · Other brackish fish · Freshwater, Brackish, Marine · `ambassis-nalua`
 - **Estuarine Glass Perchlet** — *Ambassis macracanthus* · Other brackish fish · Freshwater, Brackish, Marine · `ambassis-macracanthus`
-- **Spotted Green Goby** — *Acentrogobius viridipunctatus* · Gobies · Brackish, Marine · `acentrogobius-viridipunctatus`
-- **Slender Glassy** — *Ambassis natalensis* · Other brackish fish · Freshwater, Brackish · `ambassis-natalensis`
+- **Spotted Green Goby** — *Acentrogobius viridipunctatus* · Other brackish fish · Freshwater, Brackish, Marine · `acentrogobius-viridipunctatus`
+- **Slender Glassy** — *Ambassis natalensis* · Other brackish fish · Freshwater, Brackish, Marine · `ambassis-natalensis`
 
 
 ### Batch 08 final inventory
@@ -1353,15 +1353,15 @@ Batch 08 now contains ten unique canonical fish: Leaf Goblinfish, Tiger Dwarf Go
 Ten new canonical records were checked against the GitHub-only register and allocated. The selection prioritises species with documented natural estuarine use and recorded life-stage movements. Mudskippers were not included because their exposed-land and humid-air requirements fall outside the aquarium-only fish scope.
 
 - **Kappie Blenny** — *Omobranchus woodi* · Other brackish fish · Brackish, Marine · `omobranchus-woodi`
-- **Super Klipfish** — *Clinus superciliosus* · Other marine fish · Marine · `clinus-superciliosus`
+- **Super Klipfish** — *Clinus superciliosus* · Other brackish fish · Brackish, Marine · `clinus-superciliosus`
 - **River Goby** — *Glossogobius callidus* · Other brackish fish · Freshwater, Brackish · `glossogobius-callidus`
 - **Naked Goby** — *Croilia mossambica* · Other brackish fish · Freshwater, Brackish · `croilia-mossambica`
-- **Knysna Sandgoby** — *Psammogobius knysnaensis* · Gobies · Brackish · `psammogobius-knysnaensis`
-- **Cape Halfbeak** — *Hyporhamphus capensis* · Halfbeaks · Brackish, Marine · `hyporhamphus-capensis`
-- **Prison Goby** — *Caffrogobius gilchristi* · Gobies · Brackish, Marine · `caffrogobius-gilchristi`
+- **Knysna Sandgoby** — *Psammogobius knysnaensis* · Other brackish fish · Brackish · `psammogobius-knysnaensis`
+- **Cape Halfbeak** — *Hyporhamphus capensis* · Other brackish fish · Brackish, Marine · `hyporhamphus-capensis`
+- **Prison Goby** — *Caffrogobius gilchristi* · Other brackish fish · Brackish, Marine · `caffrogobius-gilchristi`
 - **Short-tailed Pipefish** — *Microphis brachyurus* · Other brackish fish · Freshwater, Brackish, Marine · `microphis-brachyurus`
 - **Longsnout Pipefish** — *Syngnathus temminckii* · Other brackish fish · Brackish, Marine · `syngnathus-temminckii`
-- **Speartail Goby** — *Oxyurichthys keiensis* · Gobies · Brackish, Marine · `oxyurichthys-keiensis`
+- **Speartail Goby** — *Oxyurichthys keiensis* · Other brackish fish · Brackish, Marine · `oxyurichthys-keiensis`
 
 **Batch 10 controls:** all ten identities are new and unique in the 802-row register. Common names are primary catalogue labels; scientific names are retained for identity and duplicate checks. All ten profiles are connected to the shared research-profile map, contain twelve research sections and the ten distinct Feeding fields, and keep source references in the bottom References section. All remain research-incomplete. No exact-identity image with a verified AA reuse licence has been cleared for any Batch 10 fish. South African import, possession, collection and transport requirements remain unverified; the Naked Goby has an additional historic local collection-permit warning that must be rechecked against current law.
 
@@ -1371,14 +1371,14 @@ Ten new canonical records were checked against the GitHub-only register and allo
 ## Brackish fish research batch 11 — 28 December 2026
 
 - **Bot River Klipfish** — *Clinus spatulatus* · Other brackish fish · Brackish · `clinus-spatulatus`
-- **Baldy** — *Caffrogobius natalensis* · Gobies · Brackish, Marine · `caffrogobius-natalensis`
-- **Barehead Goby** — *Caffrogobius nudiceps* · Gobies · Brackish, Marine · `caffrogobius-nudiceps`
-- **Blackthroat Goby** — *Favonigobius melanobranchus* · Gobies · Brackish, Marine · `favonigobius-melanobranchus`
-- **Tropical Sand Goby** — *Favonigobius reichei* · Gobies · Brackish, Marine · `favonigobius-reichei`
+- **Baldy** — *Caffrogobius natalensis* · Other brackish fish · Brackish, Marine · `caffrogobius-natalensis`
+- **Barehead Goby** — *Caffrogobius nudiceps* · Other brackish fish · Brackish, Marine · `caffrogobius-nudiceps`
+- **Blackthroat Goby** — *Favonigobius melanobranchus* · Other brackish fish · Brackish, Marine · `favonigobius-melanobranchus`
+- **Tropical Sand Goby** — *Favonigobius reichei* · Other brackish fish · Brackish, Marine · `favonigobius-reichei`
 - **Belly Pipefish** — *Hippichthys heptagonus* · Other brackish fish · Freshwater, Brackish · `hippichthys-heptagonus`
-- **Eyebrow Goby** — *Oxyurichthys ophthalmonema* · Gobies · Brackish, Marine · `oxyurichthys-ophthalmonema`
-- **Shadow Goby** — *Yongeichthys nebulosus* · Gobies · Brackish, Marine · `yongeichthys-nebulosus`
-- **Bearded Eelgoby** — *Trypauchenopsis intermedia* · Gobies · Brackish · `trypauchenopsis-intermedia`
+- **Eyebrow Goby** — *Oxyurichthys ophthalmonema* · Other brackish fish · Brackish, Marine · `oxyurichthys-ophthalmonema`
+- **Shadow Goby** — *Yongeichthys nebulosus* · Other brackish fish · Brackish, Marine · `yongeichthys-nebulosus`
+- **Bearded Eelgoby** — *Trypauchenopsis intermedia* · Other brackish fish · Brackish · `trypauchenopsis-intermedia`
 - **Bellybarred Pipefish** — *Hippichthys spicifer* · Other brackish fish · Freshwater, Brackish · `hippichthys-spicifer`
 
 **Batch 11 controls:** ten new IDs screened against the GitHub-only register. Common names remain primary labels; scientific names are retained for identity checks. Profiles are connected to the shared research map and retain the ten distinct Feeding fields, twelve research sections and bottom-only References. All ten remain research-incomplete. Bot River Klipfish is Endangered and must not be collected or recommended for stocking; Blackthroat Goby has an old South African Endangered assessment and only a single historical local specimen record; Tropical Sand Goby is rare in historical South African records. Shadow Goby carries tetrodotoxin in skin and internal organs, a handling/food-safety caution. No exact-identity image with verified AA reuse permission has been cleared. Current South African import, possession, collection and transport requirements remain unverified.
@@ -1389,7 +1389,7 @@ Ten new canonical records were checked against the GitHub-only register and allo
 ## Brackish fish research batch 12 — 28 December 2026
 
 - **River Pipefish** — *Syngnathus watermeyeri* · Other brackish fish · Brackish · `syngnathus-watermeyeri`
-- **Cape Moony** — *Monodactylus falciformis* · Scats and monos · Freshwater, Brackish, Marine · `monodactylus-falciformis`
+- **Cape Moony** — *Monodactylus falciformis* · Other brackish fish · Freshwater, Brackish, Marine · `monodactylus-falciformis`
 - **White Sea Catfish** — *Galeichthys feliceps* · Other brackish fish · Brackish, Marine · `galeichthys-feliceps`
 - **Southern Mullet** — *Chelon richardsonii* · Other brackish fish · Freshwater, Brackish, Marine · `chelon-richardsonii`
 - **Striped Mullet** — *Liza tricuspidens* · Other brackish fish · Brackish, Marine · `liza-tricuspidens`
