@@ -1,0 +1,42 @@
+name: Sync uploaded catalogue photos
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/sync-catalogue-photos.yml"
+      - "scripts/sync-catalogue-photos.mjs"
+      - "src/components/AdminPhotoUpload.tsx"
+      - "src/components/FishPhotoUploadPanel.tsx"
+      - "supabase/functions/aa-photo-sync-status/**"
+      - "verification/catalogue-photo-sync.test.cjs"
+permissions:
+  contents: write
+  actions: write
+  id-token: write
+concurrency:
+  group: aa-catalogue-photo-sync
+  cancel-in-progress: false
+jobs:
+  sync:
+    name: Commit, deploy and verify uploaded fish photos
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Authenticate GitHub CLI
+        env:
+          GH_TOKEN: \${{ github.token }}
+        run: gh auth status
+      - name: Process, commit, deploy and verify pending uploads
+        env:
+          GH_TOKEN: \${{ github.token }}
+        run: node scripts/sync-catalogue-photos.mjs

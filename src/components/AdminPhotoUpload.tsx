@@ -95,11 +95,26 @@ export default function AdminPhotoUpload() {
       const next = data as ExistingOverride | null;
       setExisting(next);
       setCurrentImageUrl(next?.public_url || baseline?.imageUrl || '');
-      if (next?.sync_status === 'pending') setMessage('This replacement is displayed in the catalogue and is waiting for GitHub sync.');
-      else if (next?.sync_status === 'synced') setMessage('This photo has been synced to GitHub.');
+      if (next?.sync_status === 'pending') setMessage('Automatic GitHub deployment and live verification are running.');
+      else if (next?.sync_status === 'synced') setMessage('Verified: committed to GitHub and the published image bytes match this upload.');
+      else if (next?.sync_status === 'failed') setMessage('GitHub processing failed. The uploaded photo is retained for recovery; do not upload it again.');
     }, 300);
     return () => { active = false; window.clearTimeout(timer); };
   }, [fishId, isAdmin, open]);
+
+  useEffect(() => {
+    if (!isAdmin || !existing || existing.sync_status !== 'pending') return;
+    let active = true;
+    const refresh = async () => {
+      const { data, error: refreshError } = await supabase.from('catalogue_image_overrides').select('*').eq('fish_id', existing.fish_id).maybeSingle();
+      if (!active || refreshError || !data) return;
+      const next = data as ExistingOverride; setExisting(next); setCurrentImageUrl(next.public_url);
+      if (next.sync_status === 'synced') setMessage('Verified: committed to GitHub and published image bytes match the upload.');
+      else if (next.sync_status === 'failed') setMessage('GitHub processing failed. The uploaded photo is retained for recovery; do not upload it again.');
+    };
+    const timer = window.setInterval(() => { void refresh(); }, 15000);
+    return () => { active = false; window.clearInterval(timer); };
+  }, [isAdmin, existing?.fish_id, existing?.sync_status]);
 
   if (!isAdmin) return null;
 
@@ -183,7 +198,7 @@ export default function AdminPhotoUpload() {
       setCurrentImageUrl(publicData.publicUrl);
       setFile(null);
       window.dispatchEvent(new Event('aa-image-overrides-changed'));
-      setMessage('Photo saved and now displayed in the catalogue. GitHub sync is pending; ask ChatGPT to commit this replacement to the GitHub repository.');
+      setMessage('Photo saved. Automatic GitHub processing, deployment and live image verification are queued.');
     } catch (err) {
       if (uploadedPath) await supabase.storage.from(BUCKET).remove([uploadedPath]);
       setError(err instanceof Error ? err.message : 'The photo could not be saved.');
@@ -259,7 +274,7 @@ export default function AdminPhotoUpload() {
             <label>Current image URL (if not already in the GitHub profile)<input type="url" value={currentImageUrl} onChange={event => setCurrentImageUrl(event.target.value)} placeholder="https://…"/></label>
           </>}
           {existing && <div className="aa-admin-photo-existing"><CheckCircle2 size={15}/> Saved replacement found for {existing.common_name}. The next upload will preserve this image and its metadata as the previous version.</div>}
-          {existing && <div className="aa-admin-photo-notice">{existing.sync_status === 'synced' ? 'Synced to GitHub' : existing.sync_status === 'failed' ? 'GitHub sync failed — ChatGPT can retry the repository update.' : 'Pending GitHub sync — the uploaded image is already visible in the app.'}</div>}
+          {existing && <div className="aa-admin-photo-notice">{existing.sync_status === 'synced' ? 'GitHub commit and live image verification passed' : existing.sync_status === 'failed' ? 'GitHub processing failed — upload retained for recovery' : 'Automatic GitHub processing and deployment queued'}</div>}
           {currentImageUrl && <div className="aa-admin-photo-preview aa-admin-photo-current"><img src={currentImageUrl} alt={'Current catalogue image for ' + commonName}/><span>Current catalogue image</span></div>}
           <label>Choose replacement image<input type="file" accept="image/jpeg,image/png,image/webp,image/avif" onChange={handleFile} required/><small>JPEG, PNG, WebP or AVIF · maximum 10 MB</small></label>
           {previewUrl && <div className="aa-admin-photo-preview"><img src={previewUrl} alt="Selected replacement preview"/><span>{file?.name}</span></div>}
@@ -275,7 +290,7 @@ export default function AdminPhotoUpload() {
         </form>
         {message && <div className="aa-admin-photo-success" role="status">{message}</div>}
         {error && <div className="auth-error" role="alert">{error}</div>}
-        <small className="aa-admin-photo-footnote">The replacement displays in the catalogue immediately. GitHub remains the canonical catalogue: ask ChatGPT to sync the pending replacement so the image file and profile metadata are committed to the repository.</small>
+        <small className="aa-admin-photo-footnote">The photo displays temporarily while automatic GitHub processing runs. It is marked synced only after the GitHub commit, Pages deployment and live image-byte verification succeed.</small>
       </section>}
     </div>
   );

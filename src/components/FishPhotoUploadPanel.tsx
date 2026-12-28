@@ -96,6 +96,20 @@ export default function FishPhotoUploadPanel({ record }: { record: FishPhotoReco
     return () => URL.revokeObjectURL(url);
   }, [file]);
 
+  useEffect(() => {
+    if (!isAdmin || !stored || stored.sync_status !== 'pending') return;
+    let active = true;
+    const refresh = async () => {
+      const { data, error: refreshError } = await supabase.from('catalogue_image_overrides').select('*').eq('fish_id', record.id).maybeSingle();
+      if (!active || refreshError || !data) return;
+      const next = data as StoredOverride; setStored(next);
+      if (next.sync_status === 'synced') setMessage('Verified: committed to GitHub and published image bytes match the upload.');
+      else if (next.sync_status === 'failed') setMessage('GitHub processing failed. The uploaded photo is retained for recovery; do not upload it again.');
+    };
+    const timer = window.setInterval(() => { void refresh(); }, 15000);
+    return () => { active = false; window.clearInterval(timer); };
+  }, [isAdmin, record.id, stored?.sync_status]);
+
   if (!isAdmin) return null;
 
   const chooseFile = (next: File | null) => {
@@ -169,7 +183,7 @@ export default function FishPhotoUploadPanel({ record }: { record: FishPhotoReco
       window.dispatchEvent(new Event('aa-image-overrides-changed'));
       setFile(null); setCredit(''); setSourceUrl(''); setLicence('User-owned photograph — permission granted for Aquarium Adventures');
       setLicenceUrl(''); setKind('photograph'); setMatch('exact'); setNotes(''); setRightsConfirmed(false);
-      setMessage('Photo saved. It is now shared in the catalogue; GitHub canonical sync is still pending.');
+      setMessage('Photo saved. Automatic GitHub processing, deployment and live image verification are queued.');
     } catch (err) {
       if (uploadedPath) await supabase.storage.from(BUCKET).remove([uploadedPath]);
       setError(err instanceof Error ? err.message : 'The photo could not be saved.');
@@ -245,7 +259,7 @@ export default function FishPhotoUploadPanel({ record }: { record: FishPhotoReco
         <button type="button" className="primary-button" onClick={() => void savePhoto()} disabled={busy || !file}>{busy ? 'Saving photo…' : 'Save photo to catalogue'}</button>
         {stored?.previous_image_url && <button type="button" className="text-button" onClick={() => void restorePrevious()} disabled={busy}>Restore previous photo</button>}
       </div>
-      <small style={{ display: 'block', marginTop: 10 }}>Your upload is stored in Aquarium Adventures shared image storage and shown to everyone. It is not uploaded to GitHub automatically; canonical GitHub sync remains a separate step.</small>
+      <small style={{ display: 'block', marginTop: 10 }}>Your upload displays temporarily while automatic GitHub processing runs. It is marked synced only after the GitHub commit, Pages deployment and live image-byte verification succeed.</small>
     </section>
   );
 }
