@@ -48,6 +48,7 @@ export interface CanonicalCatalogueRecord {
   imageCredit?: string;
   imageLicense?: string;
   imageStatus?: string;
+  imageMatchType?: 'exact' | 'lookalike';
   waterTypeAssignmentPending?: boolean;
   evidenceUrl?: string;
   status: CatalogueReviewStatus;
@@ -478,6 +479,7 @@ const registeredFishRecords: CanonicalCatalogueRecord[] = fishRegisterEntries.ma
     imageCredit: selectedImage?.imageCredit,
     imageLicense: selectedImage?.imageLicense,
     imageStatus: selectedImage?.imageStatus,
+    imageMatchType: selectedImage?.imageMatchType,
     status: existing?.status || 'research-candidate',
     sourceRecord,
     researchProfile: {
