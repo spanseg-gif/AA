@@ -8,14 +8,20 @@
 - The repair restores 68 intake records that had been documented in batch notes but were absent from the active inventory: Batch 01 (10), Batches 05–11 (48), and Batch 12 (10).
 - **Correction — Batch 04 allocation:** the earlier statement that six Batch 04 identities were excluded was incorrect. The freshwater Batch 04 source contains ten profile IDs, and all ten IDs are present in the active `Complete fish inventory` section. They are existing catalogue listings enriched with research profiles; no Batch 04 allocation is blocked.
 
-## Water-type allocation
+## Water-type allocation — current GitHub register audit (28 December 2026)
 
-- Freshwater-assigned: **743**
-- Brackish-assigned: **93**
-- Marine-assigned: **58**
-- Water type pending: **54**
-- Assignments overlap where a species has documented occurrence in multiple water types. Pending entries are not represented as confirmed freshwater fish.
-- New brackish/estuarine additions are assigned Brackish; additional Freshwater or Marine tags are retained only where the register records support them.
+- Canonical fish inventory: **828 rows, 828 unique IDs**.
+- Freshwater-assigned: **795**.
+- Brackish-assigned: **99**.
+- Marine-assigned: **58**.
+- Water type pending: **0**.
+- Counts overlap: 952 total water-type memberships across 828 unique fish records.
+- Exact allocation combinations: **729 Freshwater only; 8 Brackish only; 0 Marine only; 33 Freshwater + Brackish; 25 Brackish + Marine; 33 Freshwater + Brackish + Marine; 0 Freshwater + Marine only**.
+- The earlier **54 pending** figure belongs to a superseded 830-row snapshot and is not the current register state. In the immediately preceding 828-row register snapshot, only **Bumblebee goby (unidentified species)** (`brachygobius-sp`) remained pending; the current register assigns it Freshwater + Brackish. The current pending count is zero.
+- The eight Brackish-only records are Tiger Dwarf Goby, Java Fat-nose Goby, Diamond Killifish, Knysna Sandgoby, Bot River Klipfish, Bearded Eelgoby, River Pipefish and Knysna Seahorse.
+- **Marine coverage warning:** all 58 fish carrying a Marine tag also carry Brackish; there are currently **no Marine-only fish**. This is a marine catalogue coverage gap to address through species discovery and research, not a reason to remove valid estuarine/brackish tags or assign marine status without evidence.
+- The application derives each fish's water tags directly from this bounded register section. Empty water-type arrays are the only records marked pending; pending fish are shown separately in the Freshwater review directory and are not treated as confirmed freshwater.
+- This audit reconciles register IDs, labels and app mapping. It does **not** independently revalidate the ecological evidence for every one of the 952 individual water-type memberships. No biological reassignments were made in this audit.
 
 ## Images and research
 
@@ -69,23 +75,19 @@ No image was allocated for **Assimilis barb**, **Border barb**, **Eight-band bar
 **Status:** two provisional exact-taxon candidates added; neither is cleared. No image-render verification is claimed. The next deploy must pass build, catalogue regression, Pages publication, live commit/bundle checks and image URL/render checks before the changes are marked deployed and verified.
 
 
-## Water-type fish directory reconciliation — 28 December 2026
+## Water-type fish directory reconciliation — refreshed 28 December 2026
 
-- **Canonical inventory:** 830 fish rows, 830 unique IDs and 830 unique common-name titles.
-- **Populated group coverage:** 32 canonical groups overall. The register contains 32 populated groups in the Freshwater view (including entries awaiting water-type confirmation), 8 in Brackish and 5 in Marine. Navigation may also retain empty taxonomy groups for future population.
-- **Freshwater:** 743 records have a confirmed Freshwater assignment. A further 54 have no assigned water type and remain visible only in the Freshwater review directory with the explicit label “Water type to confirm”. Therefore 797 records are visible in that directory, but only 743 are confirmed freshwater.
-- **Brackish:** 93 records have a Brackish assignment.
-- **Marine:** 58 records have a Marine assignment.
-- Water-type assignments overlap where a species has documented occurrence in more than one environment. Do not add the three assignment totals to infer unique fish.
-- **Plecos & suckermouth catfish:** 527 canonical listings after the L062 identity correction. L062 is **Amapá Grande Whiptail** / *Loricaria* sp. and belongs in **Whiptails & twig catfish**, not Plecos. The possible identification as *Loricaria cataphracta* remains disputed; the profile retains genus-level identification. Its Freshwater assignment and stable ID `pleco-l062` are retained to preserve existing profile and candidate links.
-- **Pleco profile-map audit:** 143 of the 527 canonical Pleco IDs have explicit entries in `FISH_RESEARCH_PROFILES`; 384 have no connected profile key. The Whiptails & twig catfish group contains 18 canonical listings, including L062. This measures app-connected draft-profile presence, not completion of every research field, image clearance or legal review. Older profile totals in historical checkpoints are superseded for the current app-connected count.
-- App category and group count labels distinguish visible records from water-type-confirmed records and pending freshwater review entries. Individual pending records retain the “Water type to confirm” label.
-- The previous 528 Pleco count included L062 in the wrong group and must not be reused.
-- **Verification:** The water-type count-label implementation passed workflow [#1962](https://github.com/spanseg-gif/AA/actions/runs/52267944875). The L062 reclassification and corrected Pleco/profile counts are implemented but awaiting their own build, deployment and live verification.
-- **Previous deployed count-label commit:** `0e49f9610119b8716935d64d8055d0faf9027873`.
+- **Canonical inventory:** 828 fish rows, 828 unique IDs and 828 unique common-name titles.
+- **Freshwater:** 795 assigned records; no pending fish.
+- **Brackish:** 99 assigned records.
+- **Marine:** 58 assigned records.
+- These assignments overlap; they represent 952 memberships across 828 unique fish and must not be added as a unique inventory total.
+- **Current allocation gap:** the Marine view has 58 records but none is Marine-only; all are also tagged Brackish. Add genuinely marine-only fish through researched canonical records rather than relabelling existing species without evidence.
+- The previous 54-pending note was a stale 830-row snapshot. The previous 828-row snapshot had one pending identity, Bumblebee goby (unidentified species), and the current register now assigns it Freshwater + Brackish.
+- The canonical application catalogue takes group and water-type placement from the bounded fish register. Regression coverage now checks the exact current totals, overlap combinations, zero-pending state and the Marine-only coverage gap.
+- **Deployment checkpoint:** the current pre-audit application commit `9745a59a3d79c75aa77779a0d58940db4193f919` passed build, regression tests, Pages publication and Chromium app-shell verification in workflow [#](https://github.com/spanseg-gif/AA/actions/runs/52384369298). The water-allocation audit/test update in this commit is awaiting its own deployment verification.
 
-**Next:** verify the L062 reclassification and corrected counts, then resume ten-profile research batches. Keep research-profile presence, research completeness, image clearance and South African legal review as separate measures.
-
+**Next:** research and populate genuinely marine-only fish species, keeping estuarine/migratory life-stage distinctions explicit. Keep habitat occurrence, full-life-cycle habitat, aquarium salinity requirements and stocking suitability as separate fields.
 
 ## GitHub-only image inventory reconciliation — 28 December 2026 (refresh)
 
