@@ -489,14 +489,14 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Smallscale archerfish** — *Toxotes microlepis* · Archerfish · Freshwater, Brackish · `toxotes-microlepis`
 - **Spotted archerfish (seven-spot archerfish)** — *Toxotes chatareus* · Archerfish · Freshwater, Brackish, Marine · `toxotes-chatareus`
 - **African banded barb** — *Enteromius fasciolatus* · Barbs · Freshwater · `enteromius-fasciolatus`
-- **Assimilis barb** — *Dawkinsia assimilis* · Barbs · Water type to confirm · `dawkinsia-assimilis`
+- **Assimilis barb** — *Dawkinsia assimilis* · Barbs · Freshwater · `dawkinsia-assimilis`
 - **Border barb** — *Amatolacypris trevelyani* · Barbs · Freshwater · `amatolacypris-trevelyani`
 - **Cherry barb** — *Puntius titteya* · Barbs · Freshwater · `puntius-titteya`
-- **Eight-band barb (trade identification to verify)** — *Desmopuntius endecanalis* · Barbs · Water type to confirm · `desmopuntius-endecanalis`
-- **Eight-banded false barb** — *Eirmotus octozona* · Barbs · Water type to confirm · `eirmotus-octozona`
-- **Filament barb** — *Dawkinsia filamentosa* · Barbs · Water type to confirm · `dawkinsia-filamentosa`
-- **Five-banded barb** — *Desmopuntius pentazona* · Barbs · Water type to confirm · `desmopuntius-pentazona`
-- **Melon barb** — *Haludaria fasciata (supplier historical labels include Puntius fasciatus)* · Barbs · Water type to confirm · `haludaria-fasciata`
+- **Eight-band barb (trade identification to verify)** — *Desmopuntius endecanalis* · Barbs · Freshwater · `desmopuntius-endecanalis`
+- **Eight-banded false barb** — *Eirmotus octozona* · Barbs · Freshwater · `eirmotus-octozona`
+- **Filament barb** — *Dawkinsia filamentosa* · Barbs · Freshwater, Brackish · `dawkinsia-filamentosa`
+- **Five-banded barb** — *Desmopuntius pentazona* · Barbs · Freshwater · `desmopuntius-pentazona`
+- **Melon barb** — *Haludaria fasciata (supplier historical labels include Puntius fasciatus)* · Barbs · Freshwater · `haludaria-fasciata`
 - **Slender barb** — *Enteromius unitaeniatus* · Barbs · Freshwater · `enteromius-unitaeniatus`
 - **Tiger barb** — *Puntigrus tetrazona* · Barbs · Freshwater · `puntigrus-tetrazona`
 - **Siamese fighting fish (Betta)** — *Betta splendens* · Bettas · Freshwater · `betta-splendens`
@@ -541,27 +541,27 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Winemiller's eartheater** — *Geophagus winemilleri* · Cichlids · Freshwater · `geophagus-winemilleri`
 - **Guppy** — *Poecilia reticulata* · Common Guppy · Freshwater · `poecilia-reticulata`
 - **Adolfo's cory** — *Hoplisoma adolfoi* · Corydoras & Aspidoras · Freshwater · `corydoras-adolfoi`
-- **Axelrod's cory** — *Hoplisoma axelrodi (supplier label: Corydoras axelrodi)* · Corydoras & Aspidoras · Water type to confirm · `hoplisoma-axelrodi`
+- **Axelrod's cory** — *Hoplisoma axelrodi (supplier label: Corydoras axelrodi)* · Corydoras & Aspidoras · Freshwater · `hoplisoma-axelrodi`
 - **Bandit Cory** — *Hoplisoma metae* · Corydoras & Aspidoras · Freshwater · `hoplisoma-metae`
-- **Bearded cory** — *Scleromystax barbatus (supplier label: Corydoras barbatus)* · Corydoras & Aspidoras · Water type to confirm · `scleromystax-barbatus`
+- **Bearded cory** — *Scleromystax barbatus (supplier label: Corydoras barbatus)* · Corydoras & Aspidoras · Freshwater · `scleromystax-barbatus`
 - **Bronze Cory** — *Osteogaster aenea* · Corydoras & Aspidoras · Freshwater · `osteogaster-aenea`
 - **Ceará bulldog cory** — *Aspidoras raimundi* · Corydoras & Aspidoras · Freshwater · `aspidoras-raimundi`
 - **Emerald Cory** — *Brochis splendens* · Corydoras & Aspidoras · Freshwater · `brochis-splendens`
 - **Gold Laser Cory (CW010)** — *Osteogaster sp. CW010* · Corydoras & Aspidoras · Freshwater · `osteogaster-sp-cw010`
 - **Julii Cory** — *Hoplisoma julii* · Corydoras & Aspidoras · Freshwater · `hoplisoma-julii`
-- **Northern cory** — *Corydoras septentrionalis* · Corydoras & Aspidoras · Water type to confirm · `corydoras-septentrionalis`
-- **Oiapoque cory** — *Hoplisoma oiapoquense (supplier label: Corydoras oiapoquensis)* · Corydoras & Aspidoras · Water type to confirm · `hoplisoma-oiapoquense`
+- **Northern cory** — *Corydoras septentrionalis* · Corydoras & Aspidoras · Freshwater · `corydoras-septentrionalis`
+- **Oiapoque cory** — *Hoplisoma oiapoquense (supplier label: Corydoras oiapoquensis)* · Corydoras & Aspidoras · Freshwater · `hoplisoma-oiapoquense`
 - **Orange Stripe Cory (CW023)** — *Osteogaster sp. CW023* · Corydoras & Aspidoras · Freshwater · `osteogaster-cw023`
 - **Panda Cory** — *Hoplisoma panda* · Corydoras & Aspidoras · Freshwater · `hoplisoma-panda`
 - **Peppered Cory** — *Hoplisoma paleatum* · Corydoras & Aspidoras · Freshwater · `hoplisoma-paleatum`
 - **Pygmy cory** — *Gastrodermus pygmaeus* · Corydoras & Aspidoras · Freshwater · `gastrodermus-pygmaeus`
-- **Rabaut's cory** — *Osteogaster rabauti (supplier label: Corydoras rabauti)* · Corydoras & Aspidoras · Water type to confirm · `osteogaster-rabauti`
+- **Rabaut's cory** — *Osteogaster rabauti (supplier label: Corydoras rabauti)* · Corydoras & Aspidoras · Freshwater · `osteogaster-rabauti`
 - **Similis Cory** — *Hoplisoma simile* · Corydoras & Aspidoras · Freshwater · `hoplisoma-simile`
 - **Skunk Cory** — *Brochis arcuata* · Corydoras & Aspidoras · Freshwater · `brochis-arcuata`
 - **Sterbai's cory** — *Hoplisoma sterbai* · Corydoras & Aspidoras · Freshwater · `hoplisoma-sterbai`
 - **Tail-spot Pygmy Cory** — *Gastrodermus hastatus* · Corydoras & Aspidoras · Freshwater · `gastrodermus-hastatus`
 - **Three-lined cory** — *Hoplisoma trilineatum* · Corydoras & Aspidoras · Freshwater · `hoplisoma-trilineatum`
-- **Two-point cory (supplier identity unresolved)** — *Corydoras ellisae (supplier label 'C. elisae'; synonym of Corydoras aurofrenatus)* · Corydoras & Aspidoras · Water type to confirm · `corydoras-elisae`
+- **Two-point cory (supplier identity unresolved)** — *Corydoras ellisae (supplier label 'C. elisae'; synonym of Corydoras aurofrenatus)* · Corydoras & Aspidoras · Freshwater · `corydoras-elisae`
 - **Longnose Corydoras** — *Corydoras acutus* · Corydoras & Aspidoras · Freshwater · `corydoras-acutus`
 - **Agassiz's Corydoras** — *Brochis agassizii* · Corydoras & Aspidoras · Freshwater · `brochis-agassizii`
 - **Armatus Corydoras** — *Hoplisoma armatum* · Corydoras & Aspidoras · Freshwater · `hoplisoma-armatum`
@@ -594,11 +594,11 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Bumblebee goby** — *Brachygobius doriae* · Gobies · Freshwater, Brackish · `brachygobius-doriae`
 - **Bumblebee goby (unidentified species)** — *Brachygobius sp.* · Gobies · Water type to confirm · `brachygobius-sp`
 - **Knight goby** — *Stigmatogobius sadanundio* · Gobies · Freshwater, Brackish · `stigmatogobius-sadanundio`
-- **Snakehead gudgeon** — *Giuris margaritacea* · Gobies · Water type to confirm · `giuris-margaritacea`
+- **Snakehead gudgeon** — *Giuris margaritacea* · Gobies · Freshwater, Brackish · `giuris-margaritacea`
 - **Violet goby (dragon goby)** — *Gobioides broussonnetii* · Gobies · Freshwater, Brackish, Marine · `gobioides-broussonnetii`
 - **Goldfish** — *Carassius auratus* · Goldfish · Freshwater · `carassius-auratus`
 - **Blue licorice gourami** — *Parosphromenus gunawani* · Gouramis · Freshwater · `parosphromenus-gunawani`
-- **Dwarf gourami** — *Trichogaster lalius (supplier label: Colisa lalia)* · Gouramis · Water type to confirm · `trichogaster-lalius`
+- **Dwarf gourami** — *Trichogaster lalius (supplier label: Colisa lalia)* · Gouramis · Freshwater · `trichogaster-lalius`
 - **Kissing gourami** — *Helostoma temminckii* · Gouramis · Freshwater · `helostoma-temminckii`
 - **Linkei licorice gourami** — *Parosphromenus linkei* · Gouramis · Freshwater · `parosphromenus-linkei`
 - **Ornate-tail licorice gourami** — *Parosphromenus ornaticauda* · Gouramis · Freshwater · `parosphromenus-ornaticauda`
