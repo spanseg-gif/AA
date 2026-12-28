@@ -361,3 +361,12 @@ The research applied includes verified southern African distribution/habitat rec
 **Inventory:** 802 → 812 unique canonical fish records. Water-type assignments: 736 freshwater, 73 brackish, 44 marine and 54 pending (overlapping). Photo slots 812; cleared fish image assignments remain 27.
 
 **GitHub files:** `src/data/brackish-fish-research-batch-11.ts`, `src/data/fish-research-profiles.ts`, `docs/FISH_PROFILE_CLEARANCE_REGISTER_2026-12-26.md`, `src/data/aquarium-catalog.ts`, `verification/fish-catalogue-population.test.cjs` and `.github/workflows/deploy.yml`.
+
+
+## Brackish fish research intake — Batch 12 (28 December 2026)
+
+**Status: Implemented in GitHub; deployment verification pending.** Ten new canonical identities: River Pipefish (*Syngnathus watermeyeri*), Cape Moony (*Monodactylus falciformis*), White Sea Catfish (*Galeichthys feliceps*), Southern Mullet (*Chelon richardsonii*), Striped Mullet (*Liza tricuspidens*), Evenfin Pursemouth (*Gerres methueni*), Spotted Grunter (*Pomadasys commersonnii*), Cape Stumpnose (*Rhabdosargus holubi*), River Bream (*Acanthopagrus berda*) and Longspine Glassy (*Ambassis productus*).
+
+Research notes distinguish estuary nursery use from full-life-cycle brackish residency, and field salinity from captive targets. River Pipefish is Endangered and limited to a few South African estuaries; no collection or stocking recommendation. Large adult fishes are not routine community-aquarium choices. All profiles remain research-incomplete, with ten Feeding fields, twelve research sections, bottom-only References, unresolved captive-care details and no cleared licensed images.
+
+**Inventory:** 811 → 821 unique canonical records; 736 freshwater, 83 brackish, 52 marine and 54 pending water-type assignments (overlapping); photo slots 821; cleared fish image assignments 27.

@@ -1384,3 +1384,21 @@ Ten new canonical records were checked against the GitHub-only register and allo
 **Batch 11 controls:** ten new IDs screened against the GitHub-only register. Common names remain primary labels; scientific names are retained for identity checks. Profiles are connected to the shared research map and retain the ten distinct Feeding fields, twelve research sections and bottom-only References. All ten remain research-incomplete. Bot River Klipfish is Endangered and must not be collected or recommended for stocking; Blackthroat Goby has an old South African Endangered assessment and only a single historical local specimen record; Tropical Sand Goby is rare in historical South African records. Shadow Goby carries tetrodotoxin in skin and internal organs, a handling/food-safety caution. No exact-identity image with verified AA reuse permission has been cleared. Current South African import, possession, collection and transport requirements remain unverified.
 
 **Inventory change:** 802 → 811 unique canonical fish rows. Water-type assignments are 736 freshwater, 73 brackish, 44 marine and 54 pending (assignments overlap); reserved photo slots increase to 811, while cleared fish image assignments remain 27. Build, deployment and live verification are pending.
+
+
+## Brackish fish research batch 12 — 28 December 2026
+
+- **River Pipefish** — *Syngnathus watermeyeri* · Other brackish fish · Brackish · `syngnathus-watermeyeri`
+- **Cape Moony** — *Monodactylus falciformis* · Other brackish fish · Freshwater, Brackish, Marine · `monodactylus-falciformis`
+- **White Sea Catfish** — *Galeichthys feliceps* · Other brackish fish · Brackish, Marine · `galeichthys-feliceps`
+- **Southern Mullet** — *Chelon richardsonii* · Other brackish fish · Freshwater, Brackish, Marine · `chelon-richardsonii`
+- **Striped Mullet** — *Liza tricuspidens* · Other brackish fish · Brackish, Marine · `liza-tricuspidens`
+- **Evenfin Pursemouth** — *Gerres methueni* · Other brackish fish · Brackish, Marine · `gerres-methueni`
+- **Spotted Grunter** — *Pomadasys commersonnii* · Other brackish fish · Brackish, Marine · `pomadasys-commersonnii`
+- **Cape Stumpnose** — *Rhabdosargus holubi* · Other brackish fish · Brackish, Marine · `rhabdosargus-holubi`
+- **River Bream** — *Acanthopagrus berda* · Other brackish fish · Brackish, Marine · `acanthopagrus-berda`
+- **Longspine Glassy** — *Ambassis productus* · Other brackish fish · Brackish · `ambassis-productus`
+
+**Batch 12 controls:** ten new identities screened against the GitHub-only canonical register. Common names are the primary labels; scientific names remain in the individual profiles for identity checking. All ten are connected to the research-profile map and carry twelve research sections plus the ten distinct Feeding fields. All remain research-incomplete; no entry is a completed care profile or stocking approval. River Pipefish is assessed as Endangered and restricted to a few South African estuaries; it is explicitly excluded from collection and routine stocking recommendations. Large adult species (White Sea Catfish, Southern Mullet, Spotted Grunter, Cape Stumpnose and River Bream) are not routine community-aquarium recommendations. Natural habitat and field salinity records are not presented as captive targets. No exact-identity licensed images have been cleared; current South African legal/import/collection status remains unverified.
+
+**Inventory change:** 811 → 821 unique canonical fish rows. Water-type assignments: 736 freshwater, 83 brackish, 52 marine and 54 pending (assignments overlap); photo slots 821; cleared fish image assignments remain 27. Build, deployment and live verification are pending.

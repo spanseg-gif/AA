@@ -491,3 +491,13 @@ Ten fish were added to the canonical GitHub register with research-incomplete pr
 - The Madre de Dios (L392) and Las Piedras (L513) locality provenance is retained in the profile and searchable aliases. The separate `pleco-l513` row and duplicate research candidate have been removed; `L513`, `Gold Star Pleco` and `Las Piedras Bristlenose` resolve to `pleco-l392`.
 - Canonical fish inventory: **812 → 811**. Freshwater assignments: **736 → 735**; brackish 73, marine 44 and water-type-pending 54 remain unchanged. Photo slots: **812 → 811**. Cleared fish image assignments remain 27; no image has been newly cleared by this reconciliation.
 - This is a duplicate identity merge, not a deletion of a distinct species. L392 and L513 will not appear as separate listings.
+
+
+## Brackish Fish Batch 12 checkpoint — 28 December 2026
+
+- Added ten new GitHub catalogue identities: River Pipefish, Cape Moony, White Sea Catfish, Southern Mullet, Striped Mullet, Evenfin Pursemouth, Spotted Grunter, Cape Stumpnose, River Bream and Longspine Glassy.
+- Researched natural distribution, estuary use, life-stage habitat, available adult size, diet and reproduction. Field salinity records remain distinct from captive water targets; unknown captive requirements are explicitly unresolved.
+- River Pipefish is Endangered and confined to a few South African estuaries; no collection or routine stocking recommendation. Large adult species are marked unsuitable for routine community aquariums or not assessed where evidence is insufficient.
+- All ten profiles remain research-incomplete, include twelve sections and ten distinct Feeding fields, and have references consolidated at the bottom. No exact-identity licensed image cleared; South African legal status remains unverified.
+- GitHub-only inventory: **811 → 821** unique canonical fish records. Water-type assignments: **736 freshwater, 83 brackish, 52 marine, 54 pending** (overlapping); photo slots 821; cleared fish image assignments remain 27.
+- Status: **Implemented not yet verified**. Await build, deployment, live smoke test and visible catalogue check before Batch 13.

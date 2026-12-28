@@ -31,11 +31,11 @@ const entries = [...register.matchAll(entryPattern)].map(match => ({
   id: match[5],
 }));
 
-test('fish register contains 811 unique canonical listings', () => {
-  assert.equal(entries.length, 811);
-  assert.equal(new Set(entries.map(entry => entry.id)).size, 811);
-  assert.equal(new Set(entries.map(entry => entry.name)).size, 811);
-  assert.ok(catalogue.includes('fishRegisterEntries.length !== 811') && catalogue.includes('expected 811 unique canonical fish listings'), 'Runtime inventory validation must use the same canonical count as the register');
+test('fish register contains 821 unique canonical listings', () => {
+  assert.equal(entries.length, 821);
+  assert.equal(new Set(entries.map(entry => entry.id)).size, 821);
+  assert.equal(new Set(entries.map(entry => entry.name)).size, 821);
+  assert.ok(catalogue.includes('fishRegisterEntries.length !== 821') && catalogue.includes('expected 821 unique canonical fish listings'), 'Runtime inventory validation must use the same canonical count as the register');
 });
 
 test('Brackish Batch 11 connects ten unique research-incomplete profiles', () => {
@@ -814,4 +814,17 @@ test('Freshwater Batch 04 connects ten existing canonical profiles with complete
   }
   assert.ok(batch04.includes("'botia-lohachata': profile('botia-lohachata'") && batch04.includes("'research-incomplete'"), 'Unresolved trade identity must remain explicitly research-incomplete');
   assert.ok(batch04.includes("'betta-mulyadii': profile('betta-mulyadii'") && batch04.includes("'research-incomplete'"), 'Newly described Api-api betta must remain research-incomplete');
+});
+
+
+test('Brackish Batch 12 connects ten new research-incomplete identities', () => {
+  const batch12 = fs.readFileSync(path.join(root, 'src/data/brackish-fish-research-batch-12.ts'), 'utf8');
+  const ids = ["syngnathus-watermeyeri","monodactylus-falciformis","galeichthys-feliceps","chelon-richardsonii","liza-tricuspidens","gerres-methueni","pomadasys-commersonnii","rhabdosargus-holubi","acanthopagrus-berda","ambassis-productus"];
+  for (const id of ids) {
+    assert.ok(entries.some(entry => entry.id === id), 'Missing Batch 12 register row ' + id);
+    assert.ok(batch12.includes("'" + id + "':"), 'Missing Batch 12 profile ' + id);
+  }
+  assert.ok(data.includes('BRACKISH_FISH_RESEARCH_BATCH_12'), 'Batch 12 profiles are not connected to the application map');
+  for (const label of ['Adult feeding frequency:','Juvenile feeding frequency:','Fry feeding frequency:','Suitable food types:','Feeding behaviour and method:','Portion sizes:','Feeding access in community aquariums:','Leftover food and removal:','Signs of underfeeding:','Signs of overfeeding:']) assert.ok(batch12.includes(label), 'Missing Batch 12 feeding field ' + label);
+  assert.ok(batch12.includes('Endangered') && batch12.includes('River Pipefish'), 'River Pipefish conservation safeguard missing');
 });

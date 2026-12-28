@@ -215,9 +215,9 @@ const fishRegisterEntries = fishRegisterMarkdown.split(/\r?\n/).flatMap(line => 
     id: match[5],
   }];
 });
-// 28 Dec 2026: Brackish Batch 11 adds ten estuary-associated identities; the GitHub register now has 811 unique fish.
-if (fishRegisterEntries.length !== 811 || new Set(fishRegisterEntries.map(entry => entry.id)).size !== fishRegisterEntries.length) {
-  throw new Error('Fish register inventory failed validation: expected 811 unique canonical fish listings.');
+// 28 Dec 2026: Brackish Batch 11 adds ten estuary-associated identities; the GitHub register now has 821 unique fish.
+if (fishRegisterEntries.length !== 821 || new Set(fishRegisterEntries.map(entry => entry.id)).size !== fishRegisterEntries.length) {
+  throw new Error('Fish register inventory failed validation: expected 821 unique canonical fish listings.');
 }
 
 // The GitHub fish register is the authoritative publication inventory.
