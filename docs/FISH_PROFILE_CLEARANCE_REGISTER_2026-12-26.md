@@ -90,7 +90,7 @@ All ten IDs were confirmed as existing canonical register rows before profile ap
 
 ## Allocation target
 
-**830 unique fish listings** are recorded below. This complete inventory is the authoritative name-and-placement list for the next research phase; it deliberately contains no care profiles or stocking advice. The application now reads this inventory directly, validates all 821 IDs as unique during the build, and creates one live catalogue entry per register row.
+**830 unique fish listings** are recorded below. This complete inventory is the authoritative name-and-placement list for the next research phase; it deliberately contains no care profiles or stocking advice. The application now reads this inventory directly, validates all 830 IDs and common names as unique during the build, and creates one live catalogue entry per register row.
 
 ## Application allocation rules
 
@@ -132,7 +132,7 @@ Care and suitability cautions:
 
 No exact-identity image with a verified AA reuse licence was cleared for any Batch 09 record. South African import, possession, collection and transport requirements remain unverified; native occurrence is not collection permission. All ten profiles remain **research-incomplete** and are not completed care profiles or stocking approvals.
 
-**Inventory change:** 782 → 792 unique canonical fish rows. Based on the register water tags, assignments now total 729 freshwater, 53 brackish, 33 marine and 54 water-type-pending (assignments overlap). Reserved photo slots increase to 792; cleared fish image assignments remain 27. Deployment and live verification are pending.
+**Inventory change:** 782 → 792 unique canonical fish rows. Based on the register water tags, assignments now total 729 freshwater, 53 brackish, 33 marine and 54 water-type-pending (assignments overlap). Reserved photo slots increase to 792; cleared fish image assignments: 25 exact-taxon, fully attributed and identity-confirmed assignments are connected for automatic display; two additional registry records marked cleared are withheld because exact identity confirmation is absent. Deployment and live verification are pending.
 
 ## Reconciliation
 
@@ -1428,7 +1428,7 @@ The profile includes all ten Feeding fields, bottom-only References and explicit
 
 Batch 08 now contains ten unique canonical fish: Leaf Goblinfish, Tiger Dwarf Goby, Chiseltooth Goby, Mud Sleeper, Java Fat-nose Goby, Bald Glassy, Scalloped Perchlet, Estuarine Glass Perchlet, Spotted Green Goby and Slender Glassy. The nine additional records were checked against the existing GitHub register before allocation. No mudskippers were included because their exposed-land and humid-air requirements fall outside the aquarium-only fish scope.
 
-**Inventory change:** 771 → 780 unique canonical fish rows. Water-type assignments are now 719 freshwater, 43 brackish, 25 marine and 54 pending (assignments overlap). The ten profiles are connected to the shared research-profile map. No exact-identity reusable images were cleared; reserved photo slots increase to 780, while cleared fish image assignments remain 27. All ten remain research-incomplete and are not stocking approvals. Build, deployment and live verification are pending.
+**Inventory change:** 771 → 780 unique canonical fish rows. Water-type assignments are now 719 freshwater, 43 brackish, 25 marine and 54 pending (assignments overlap). The ten profiles are connected to the shared research-profile map. No exact-identity reusable images were cleared; reserved photo slots increase to 780, while cleared fish image assignments: 25 exact-taxon, fully attributed and identity-confirmed assignments are connected for automatic display; two additional registry records marked cleared are withheld because exact identity confirmation is absent. All ten remain research-incomplete and are not stocking approvals. Build, deployment and live verification are pending.
 
 
 ## Brackish fish intake — Batch 10 (28 December 2026)
