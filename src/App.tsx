@@ -74,8 +74,8 @@ function CandidateSpeciesPhoto({ candidate }: { candidate: (typeof CATALOGUE_RES
   const [failed, setFailed] = useState(false);
   const hasImageDetails = Boolean(candidate.imageUrl && candidate.imageSourceUrl && candidate.imageCredit && candidate.imageLicense);
   const cleared = candidate.imageStatus === 'cleared' && hasImageDetails;
-  const licenceRecorded = /^(CC0 1\.0|CC BY(?:-SA)?(?: \d+(?:\.\d+)?)?|Creative Commons Attribution|Public domain(?:\s|$))/i.test(candidate.imageLicense || '')
-    && !/not established|not yet|pending|to confirm|permission/i.test(candidate.imageLicense || '');
+  const licenceRecorded = /^(CC0 1\.0|CC BY(?:-SA)?(?: \d+(?:\.\d+)?)?|Creative Commons Attribution|Public domain(?:\s|$))/i.test(record.imageLicense || '')
+    && !/not established|not yet|pending|to confirm|permission/i.test(record.imageLicense || '');
   const reviewCandidate = candidate.imageStatus === 'needs_review' && hasImageDetails && licenceRecorded;
   const aiGeneratedPending = candidate.imageStatus === 'generated_ai_pending_visual_review' && Boolean(candidate.imageUrl);
   const showImage = cleared || reviewCandidate || aiGeneratedPending;
@@ -148,21 +148,15 @@ function FishPhotoSlot({ record, compact = false }: { record: CanonicalCatalogue
   const lookalikeCandidate = record.imageStatus === 'lookalike_pending_authorisation';
   const showImage = cleared || reviewCandidate || (aiGeneratedPending && hasAttribution);
   const notes = record.imageNotes || '';
-  const lookalikeDetail = notes.split(/[.!?]/)[0].replace(/^(Lookalike only|Close lookalike|Historical illustration lookalike):\\s*/i, '').trim();
+  const lookalikeDetail = notes.split(/[.!?]/)[0].replace(/^(Lookalike only|Close lookalike|Historical illustration lookalike):\s*/i, '').trim();
   const reviewLabel = aiGeneratedPending
     ? 'AI-generated illustration · not a documentary photograph'
     : lookalikeCandidate
-      ? 'Lookalike image · ' + (compact ? 'not the exact species' : (lookalikeDetail || 'different species') + ' · not exact')
+      ? 'Lookalike candidate · compare and authorise before confirmation' + (compact ? '' : (lookalikeDetail ? ' — ' + lookalikeDetail : ''))
       : reviewCandidate
         ? 'Image candidate · final visual identity check pending'
         : '';
-  const placeholder = record.imageStatus === 'permission_required'
-    ? 'Photo permission required'
-    : record.imageStatus === 'no_match_found'
-      ? 'No reusable image found yet'
-      : record.imageStatus === 'rejected_identity'
-        ? 'Identity review required before image assignment'
-        : 'Photo coming soon';
+
   const Wrapper = compact ? 'span' : 'div';
   return (
     <Wrapper className={compact ? 'fish-photo-slot fish-photo-slot-compact' : 'fish-photo-slot'} aria-label={'Photo area for ' + record.commonName + (reviewLabel ? ' — ' + reviewLabel : '')}>
@@ -171,7 +165,13 @@ function FishPhotoSlot({ record, compact = false }: { record: CanonicalCatalogue
             <img src={record.imageUrl} alt={record.commonName + (reviewLabel ? ' — ' + reviewLabel : '')} loading="lazy" onError={() => setFailed(true)} />
             {reviewLabel && <small className="fish-photo-review-note">{reviewLabel}</small>}
           </>
-        : <span>{placeholder}</span>}
+        : record.imageStatus === 'permission_required'
+          ? <span>Photo permission required</span>
+          : record.imageStatus === 'no_match_found'
+            ? <span>No reusable image found yet</span>
+            : record.imageStatus === 'rejected_identity'
+              ? <span>Identity review required before image assignment</span>
+              : <span>Photo coming soon</span>}
     </Wrapper>
   );
 }
