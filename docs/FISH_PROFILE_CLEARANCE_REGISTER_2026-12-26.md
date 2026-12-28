@@ -1541,6 +1541,6 @@ Ten existing catalogue identities now have common-name-first research drafts con
 
 **After applying these ten drafts:** 529 distinct pleco IDs; 181 matching researched profiles; 348 outstanding. The separate Whiptails profile \`pleco-l053\` is excluded from pleco totals.
 
-**Status:** Research drafts implemented; deployment and live verification pending.
+**Status:** **Completed & verified.** GitHub Actions workflow [#1868](https://github.com/spanseg-gif/AA/actions/runs/52238650229) passed all 60 regression tests, TypeScript check, production build, GitHub Pages publication, live inventory/deployed-commit verification and Chromium rendering. Deployed main commit: `7a19bf426e0d13d0e525b57693be9fba4e750bc2`.
 
 **Research references:** Welsfans L-number records for L428–L437; Catfish Codex L429; L-Welse records for L430 and L432–L434; DATZ 11/2008 and 12/2009 press reviews; and the LDA66 allocation record. Exact URLs are consolidated in each profile's References section.
