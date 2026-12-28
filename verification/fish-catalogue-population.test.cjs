@@ -941,7 +941,7 @@ test('Pleco research batch L428–L437 enriches ten existing records with ten fe
   assert.match(data, /LDA66/);
   assert.match(data, /Paralithoxus/);
   assert.match(data, /Ancistomus/);
-  assert.match(catalogue, /id: 'pleco-l430',[\s\S]*?scientificName: 'Ancistomus sp\\.'/);
-  assert.ok(catalogue.includes('aliases: ["L200","L200a","L200 High-fin"]'));
-  assert.ok(!catalogue.includes('aliases: ["L187","L187"]'));
+  assert.match(researchCatalogue, /id: 'pleco-l430',[\s\S]*?scientificName: 'Ancistomus sp\\.'/);
+  assert.ok(researchCatalogue.includes('aliases: ["L200","L200a","L200 High-fin"]'));
+  assert.ok(!researchCatalogue.includes('aliases: ["L187","L187"]'));
 });
