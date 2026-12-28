@@ -2288,7 +2288,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
 {
   id: 'pleco-l146',
   commonName: 'Bola Pleco',
-  scientificName: 'Peckoltichthys bachi',
+  scientificName: 'Peckoltichthys cf. bachi',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
   waterTypes: ['Freshwater'],
@@ -3524,7 +3524,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
 
 {
   id: 'pleco-l292',
-  commonName: 'Ancistrus Pleco (L292)',
+  commonName: 'Aripuaña White-spot Bristlenose',
   scientificName: 'Ancistrus sp.',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
@@ -3534,7 +3534,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l293',
-  commonName: 'Ancistrus Pleco (L293)',
+  commonName: 'Aripuanã Bristlenose',
   scientificName: 'Ancistrus sp.',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
@@ -5070,7 +5070,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l461',
-  commonName: 'El Fuerte Ancistrini (L461)',
+  commonName: 'El Fuerte Mountain Pleco',
   scientificName: 'Ancistrini sp.',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
@@ -5080,7 +5080,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l462',
-  commonName: 'Las Cascadas Ancistrini (L462)',
+  commonName: 'Las Cascadas Mountain Pleco',
   scientificName: 'Ancistrini sp.',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
@@ -5912,7 +5912,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-lda41',
-  commonName: 'Brazilian Chaetostoma (LDA41)',
+  commonName: 'Mato Grosso Bulldog Pleco',
   scientificName: 'Chaetostoma sp.',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
