@@ -894,6 +894,31 @@ const CATALOGUE_DETAILED_PROFILES_SOURCE: Record<string, CatalogueDetailedProfil
     imageStatus: 'needs_review',
     imageNotes: 'Commons file identifies Corydoras similis and records CC BY 3.0. The current accepted name is Hoplisoma simile; visual identity review is still required.'},
 
+  'pterophyllum-altum': {
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/a/a2/Altum_Angel.jpeg',
+    imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Altum_Angel.jpeg',
+    imageCredit: 'Chris Sherlock',
+    imageLicense: 'CC BY-SA 4.0',
+    imageReviewedAt: '2026-12-28',
+    imageNotes: 'Exact Altum angelfish photograph. Commons file page confirms Pterophyllum altum, photographer Chris Sherlock and CC BY-SA 4.0. Original image visually checked; retain attribution and share-alike terms.',
+    imageStatus: 'cleared'},
+  'pterophyllum-leopoldi': {
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/d/d3/Labroidei_-_Pterophyllum_leopoldi_-_1.jpg',
+    imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Labroidei_-_Pterophyllum_leopoldi_-_1.jpg',
+    imageCredit: 'Emőke Dénes',
+    imageLicense: 'CC BY-SA 4.0',
+    imageReviewedAt: '2026-12-28',
+    imageNotes: 'Exact Leopolds angelfish photograph. Commons file page identifies Pterophyllum leopoldi, credits Emőke Dénes and records CC BY-SA 4.0. Original image visually checked; retain attribution and share-alike terms.',
+    imageStatus: 'cleared'},
+  'nothobranchius-rachovii': {
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/a/ac/Nothobranchius_rachovii_Lower_Shire_River_MZMW_09-04_light_background.png',
+    imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Nothobranchius_rachovii_Lower_Shire_River_MZMW_09-04_light_background.png',
+    imageCredit: 'Andrew Bogott',
+    imageLicense: 'CC BY-SA 4.0',
+    imageReviewedAt: '2026-12-28',
+    imageNotes: 'Exact Bluefin notho (Nothobranchius rachovii) male photograph, collection code Lower Shire River MZMW 09-04. Commons file page confirms creator Andrew Bogott and CC BY-SA 4.0. Original image visually checked; retain attribution and share-alike terms.',
+    imageStatus: 'cleared'},
+
 };
 
 const blankDetailedProfile: FishDetailedProfile = {
