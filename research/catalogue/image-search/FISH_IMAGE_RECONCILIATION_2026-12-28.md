@@ -89,10 +89,12 @@ The same follow-up clarified the Corydoras group label: `44 assigned` means wate
 
 ## Attribution and licence metadata check for additional source records — 28 December 2026
 
-A field-by-field pass over the corrected 38 canonical `catalogue-research.ts` image records found that all 38 contain a non-empty image URL, source URL, creator credit and licence field. They split into 23 `cleared` and 15 `needs_review`; there are no duplicate image URLs within these 38 records. Three needs-review licence strings explicitly retain unresolved source-page terms and must not be treated as cleared reuse rights:
+A field-by-field pass over the corrected 38 canonical `catalogue-research.ts` image records found that all 38 contain a non-empty image URL, source URL, creator credit and licence field. They split into 23 `cleared` and 15 `needs_review`; there are no duplicate image URLs within these 38 records. Three needs-review licence strings were checked against their individual Wikimedia Commons file pages and corrected in `src/data/catalogue-research.ts`:
 
-- Black ghost knifefish — `CC BY-SA (version to confirm on source page)`.
-- Reticulate loach (Pakistani loach) — `CC BY-SA (version to confirm on source page)`.
-- Red-tail black shark — `CC BY-SA 4.0 (secondary credit list; source-page verification pending)`.
+- Black ghost knifefish — Commons identifies *Apteronotus albifrons*, author ProjectManhattan, CC BY-SA 4.0, original 2160 × 3840 px. [File page](https://commons.wikimedia.org/wiki/File:Black_Knife_Ghost_Fish.jpg).
+- Reticulate loach (Pakistani loach) — Commons identifies *Botia almorhae* and lists *Botia lohachata* as a synonym, author Lukáš Mižoch, CC BY-SA 2.5, original 1024 × 600 px. [File page](https://commons.wikimedia.org/wiki/File:Botia_almorhae.jpg).
+- Red-tail black shark — Commons identifies *Epalzeorhynchos bicolor*, author Astellar87, dual-licensed CC BY-SA 4.0 and GFDL 1.2-or-later, original 3648 × 2736 px. [File page](https://commons.wikimedia.org/wiki/File:Epalzeorhynchos_bicolor1.jpg).
 
-The five preview-only records are Guppy, Neon tetra, Platy, Zebra danio and Bronze Cory: three needs-review, one permission-required (Zebra danio) and one cleared (Bronze Cory). A permission-required image is not a reusable cleared photograph. The app's `FishPhotoSlot` only displays needs-review images when the licence string passes its recorded-licence check; strings containing `to confirm` or `pending` are withheld and show the photo placeholder. These source statuses and app display rules remain distinct from URL reachability and visual identity review.
+The three source-page licence uncertainties are resolved and the corrected metadata has been committed. Their image status deliberately remains `needs_review`: confirming a licence does not by itself confirm crop quality or final visual suitability. The app can now display them with its provisional species-identity label after the deployment passes.
+
+The five preview-only records are Guppy, Neon tetra, Platy, Zebra danio and Bronze Cory: three needs-review, one permission-required (Zebra danio) and one cleared (Bronze Cory). A permission-required image is not a reusable cleared photograph. The app's `FishPhotoSlot` displays needs-review images only when the licence string passes its recorded-licence check. These source statuses and app display rules remain distinct from URL reachability and visual identity review.
