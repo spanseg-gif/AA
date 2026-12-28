@@ -211,3 +211,22 @@ The previous refresh correctly identified the app profile's blank image fields, 
 The cause of the missing app image was an app-level override: the custom Agassiz's dwarf cichlid entry in `src/App.tsx` hard-coded empty image fields and `no_match_found`, replacing the attributed candidate when the record was assembled. This has now been corrected: the app entry reads the image metadata directly from the candidate registry. A regression test was added to prevent the blank override from returning.
 
 The source-record totals do **not** increase because this candidate was already included in the 135 canonical registry matches and the 170-ID union. Deployment run #2137 is the required verification gate for the app wiring; do not mark the fix live until that run passes.
+
+## Image-upload purpose and quality-reconciliation checkpoint — 28 December 2026
+
+The user clarified the current purpose of the photo-upload feature: it is an **image-only maintenance workflow for existing fish records**, not a workflow for creating catalogue fish or expanding stock. It is intended to let the administrator upload replacement photographs and update image assignments across the existing catalogue. A photograph may be added to an existing fish that has no usable image, or used to replace an image that is unclear, blurry, dark, poorly framed, too small to identify, unsuitable, outdated, or depicts the wrong fish. The existing fish record, canonical ID, research and inventory count must remain unchanged. Creating new fish records is a separate future capability and is not part of the current photo-upload purpose.
+
+For this reconciliation, keep these measures separate:
+- Fish inventory: **828 existing canonical fish records**.
+- Image-source coverage: **170/828** canonical IDs have at least one image URL/source record in the three audited GitHub image sources; **658/828** have no image URL/source record in those sources.
+- Registry matches: **135** canonical IDs; status distribution remains 26 cleared, 106 needs_review, 2 lookalike_authorised and 1 lookalike_pending_authorisation.
+- Image quality/replacement need: **not yet fully audited across all 828 records**. The 170 source-bearing records must still be checked for clarity, framing, subject accuracy, attribution, URL reachability and live rendering. The 658 source gaps also remain to be addressed.
+- Live rendered-image verification: only the specific routes and records covered by recorded browser checks may be described as visually verified. A successful deployment-wide smoke test is not proof that all catalogue images are clear or correct.
+
+Do not use image assignment, upload, replacement, or AI-photo creation to increment the fish inventory. Count a fish only when a distinct canonical fish record is explicitly created through a separate catalogue-entry workflow. Preserve source/creator/licence metadata and AI-generated attribution. Keep provisional identity labels where exact identity is not established; do not silently promote an image to cleared.
+
+### Agassiz's dwarf cichlid correction — deployment verification
+
+The existing registry candidate for **Agassiz's dwarf cichlid** (`apistogramma-agassizii`) was already included in the 135 registry matches and 170-ID union. The app-level hard-coded empty image override was corrected to read the attributed `needs_review` candidate from the registry, and a regression test was added. Deployment **#2139** (run ID `52375804002`) completed successfully for commit `bf501113a2f4fff5966fa1c7da8df4db260f4158`: regression tests, type-check/build, GitHub Pages publication, live bundle/inventory/deployed-commit verification and Chromium app launch all passed. This corrects the app wiring; the candidate remains provisional and the source-coverage totals do not increase.
+
+**Current status:** inventory and source counts are reconciled; Agassiz's app wiring is deployed and smoke-verified. The catalogue-wide image-quality audit, all-record URL/render checks, and replacement of poor or missing photographs are **still outstanding**. The reconciliation is not nearly finished: the remaining work is substantial and is now explicitly quality-led as well as gap-led.
