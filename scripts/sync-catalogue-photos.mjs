@@ -19,7 +19,7 @@ async function oidc(){
  return (await r.json()).value;
 }
 async function setStatus(token,row,outcome,extra={}){
- const r=await fetch(CALLBACK,{method:'POST',headers:{Authorization:'Bearer '+token,'Content-Type':'application/json'},body:JSON.stringify({fishId:row.fish_id,outcome,...extra})});
+ const r=await fetch(CALLBACK,{method:'POST',headers:{apikey:KEY,Authorization:'Bearer '+token,'Content-Type':'application/json'},body:JSON.stringify({fishId:row.fish_id,outcome,...extra})});
  if(!r.ok)throw Error('Could not record '+outcome+' for '+row.fish_id+': '+(await r.text()).slice(0,300));
 }
 function imageType(b){
