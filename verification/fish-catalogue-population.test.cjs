@@ -99,8 +99,8 @@ test('Pleco research-profile map count reconciles to canonical Pleco IDs', () =>
   const plecoEntries = entries.filter(entry => entry.group === 'Plecos & suckermouth catfish');
   const profiledPlecos = plecoEntries.filter(entry => profileIds.has(entry.id));
   assert.equal(plecoEntries.length, 525);
-  assert.equal(profiledPlecos.length, 246, 'Count only explicit profile IDs connected to the current canonical Pleco group');
-  assert.equal(plecoEntries.length - profiledPlecos.length, 279, 'Remaining canonical Pleco records still need a research profile');
+  assert.equal(profiledPlecos.length, 256, 'Count only explicit profile IDs connected to the current canonical Pleco group');
+  assert.equal(plecoEntries.length - profiledPlecos.length, 269, 'Remaining canonical Pleco records still need a research profile');
 });
 
 test('L062 remains an Amapá Grande Whiptail and is excluded from the Pleco group', () => {
