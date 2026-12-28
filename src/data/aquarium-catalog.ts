@@ -402,10 +402,10 @@ const registeredFishRecords: CanonicalCatalogueRecord[] = fishRegisterEntries.ma
     ? existing.sourceRecord as Record<string, unknown>
     : {};
   const imageCandidate = (researchImageCandidates as Record<string, Partial<CatalogueResearchCandidate>>)[entry.id];
-  // Apply exact-taxon, fully attributed candidates to the fish catalogue.
-  // User-confirmed exact matches remain cleared; exact-taxon observations awaiting
-  // visual review are displayed as provisional candidates. Explicit lookalikes may
-  // be added later with imageMatchType='lookalike' and a recorded target ID.
+  // Apply fully attributed candidates to the fish catalogue, including candidates
+  // whose visual species identity is not yet certain. These remain visibly provisional;
+  // only user-confirmed exact matches are marked cleared. The user can query or reject
+  // a questionable photo, so uncertainty alone is not a reason to leave the entry blank.
   const imageCandidateHasAttribution = Boolean(
     imageCandidate?.imageUrl && imageCandidate.imageSourceUrl &&
     imageCandidate.imageCredit && imageCandidate.imageLicense
@@ -422,8 +422,7 @@ const registeredFishRecords: CanonicalCatalogueRecord[] = fishRegisterEntries.ma
   );
   const imageCandidateReviewable = Boolean(
     imageCandidateHasAttribution &&
-    imageCandidate?.imageStatus === 'needs_review' &&
-    exactTaxonMatch
+    imageCandidate?.imageStatus === 'needs_review'
   );
   const imageCandidateLookalike = Boolean(
     imageCandidateHasAttribution &&
