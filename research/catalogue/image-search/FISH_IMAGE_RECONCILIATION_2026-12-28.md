@@ -117,3 +117,27 @@ The Commons file pages identify the target taxa and expose the recorded reuse li
 **Updated source-count reconciliation:** 828 canonical fish IDs; 116 have a matching dedicated-registry record; 7 have a preview image; 39 have a catalogue-research image. The five new registry IDs do not overlap the preview or catalogue-research sets. Cross-source union is now **151 canonical fish IDs**, leaving **677** with no image URL/source record in the three audited sources. Preview/registry overlap remains 2; catalogue-research/registry overlap remains 9; preview/catalogue-research overlap remains 0. These are source-record counts, not URL-load or rendered-image counts.
 
 The remaining first 50 queue is not fully resolved: this pass produced five candidate records, not 50. The next search pass should continue from the same canonical missing-image queue, preserving common names and excluding unresolved identities from exact-match claims.
+
+
+## Freshwater photo batch 02 — 28 December 2026
+
+Twelve new candidates have been committed for canonical IDs previously absent from the three audited image sources:
+
+| Common name | Canonical ID | Commons file | Creator | Licence |
+|---|---|---|---|---|
+| Panda Cory | `hoplisoma-panda` | [Panda Corydoras.jpg](https://commons.wikimedia.org/wiki/File:Panda_Corydoras.jpg) | Chronotopian | CC BY-SA 3.0 |
+| Peppered Cory | `hoplisoma-paleatum` | [Peppered cory 01.jpg](https://commons.wikimedia.org/wiki/File:Peppered_cory_01.jpg) | Gourami Watcher | CC BY-SA 3.0 |
+| Tail-spot Pygmy Cory | `gastrodermus-hastatus` | [Corydoras hastatus.jpg](https://commons.wikimedia.org/wiki/File:Corydoras_hastatus.jpg) | AquariaNR | CC BY-SA 3.0 Germany |
+| Similis Cory | `hoplisoma-simile` | [Corydoras similis.jpg](https://commons.wikimedia.org/wiki/File:Corydoras_similis.jpg) | Sergen Tuncer | CC BY 3.0 |
+| Julii Cory | `hoplisoma-julii` | [Callichthyidae Corydoras julii 1.jpg](https://commons.wikimedia.org/wiki/File:Callichthyidae_Corydoras_julii_1.jpg) | NasserHalaweh | CC BY-SA 4.0 |
+| Emerald Cory | `brochis-splendens` | [Brochis splendens NonstickRon.jpg](https://commons.wikimedia.org/wiki/File:Brochis_splendens_NonstickRon.jpg) | NonstickRon | CC BY-SA 2.0 |
+| Skunk Cory | `brochis-arcuata` | [Corydoras arcuatus PiaH.jpg](https://commons.wikimedia.org/wiki/File:Corydoras_arcuatus_PiaH.jpg) | Pia Helminen | CC BY-SA 3.0 selected |
+| Bearded cory | `scleromystax-barbatus` | [Schleromystax barbatus5015 (clipped).png](https://commons.wikimedia.org/wiki/File:Schleromystax_barbatus5015_(clipped).png) | Birger A (crop; uploaded by -serwacy01-) | CC BY-SA 3.0 |
+| Bandit Cory | `hoplisoma-metae` | [Acuario.jpg](https://commons.wikimedia.org/wiki/File:Acuario.jpg) | Gonzalo Valenzuela | CC BY-SA 2.0 |
+| Longnose Corydoras | `corydoras-acutus` | [Corydoras acutus by Frank M. Greco.jpg](https://commons.wikimedia.org/wiki/File:Corydoras_acutus_by_Frank_M._Greco.jpg) | Frank M. Greco | CC BY 3.0 |
+| Agassiz's Corydoras | `brochis-agassizii` | [Callichthyidae Corydoras agassizii 1.jpg](https://commons.wikimedia.org/wiki/File:Callichthyidae_Corydoras_agassizii_1.jpg) | NasserHalaweh | CC BY-SA 4.0 |
+| Elegant Corydoras | `gastrodermus-elegans` | [Elegant corydoras (Corydoras elegans).JPG](https://commons.wikimedia.org/wiki/File:Elegant_corydoras_(Corydoras_elegans).JPG) | Kennyannydenny | CC BY-SA 3.0 |
+
+All twelve media URLs opened successfully in the source inspection. The candidates remain `needs_review`. The Peppered Cory and Similis Cory images are lower-contrast/lower-resolution; the Bearded cory is an extracted transparent cutout; Longnose Corydoras is also low resolution. These caveats remain in the registry.
+
+**Updated source-count reconciliation:** 828 canonical fish IDs; 128 have matching dedicated-registry records; 7 have preview images; 39 have catalogue-research images. The twelve new registry IDs do not overlap the preview or catalogue-research sets. Cross-source union is now **163 canonical fish IDs**, leaving **665** without an image URL/source record in the three audited sources. Registry/preview overlap remains 2; registry/catalogue-research overlap remains 9; preview/catalogue-research overlap remains 0. These are source-record counts, not final image clearance or rendered-image counts.
