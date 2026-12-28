@@ -2296,5 +2296,35 @@
     "imageReviewedAt": "2026-12-28",
     "imageIdentityStatus": "unconfirmed",
     "imageNotes": "Wikimedia Commons describes the photograph as Sciades seemanni and categorises it under Ariopsis seemanni. Retain the original caption and synonym as a lead, not proof; display provisionally pending visual review."
+  },
+  "dichotomyctere-ocellatus": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Figure8pufferfish.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Figure8pufferfish.jpg",
+    "imageCredit": "ColdmachineUK",
+    "imageLicense": "CC BY-SA 3.0 (also offered under CC BY 2.5 and GFDL 1.2+)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-28",
+    "imageIdentityStatus": "unconfirmed",
+    "imageNotes": "Wikimedia Commons description labels this as Tetraodon biocellatus (Figure Eight Puffer), an older name for Dichotomyctere ocellatus. The file is 566 × 438 px. Display provisionally and retain the original taxon label; verify the pictured specimen visually."
+  },
+  "datnioides-campbelli": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Datnioides_campbelli.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Datnioides_campbelli.jpg",
+    "imageCredit": "Torpido",
+    "imageLicense": "CC BY-SA 3.0 (also offered under GFDL 1.2+)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-28",
+    "imageIdentityStatus": "unconfirmed",
+    "imageNotes": "Wikimedia Commons file description labels this as Datnioides campbelli. The available photograph is small (300 × 440 px), but reusable under CC BY-SA 3.0. Display provisionally for review; replace if a better photo becomes available or the label proves wrong."
+  },
+  "oryzias-dancena": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Adult_male_Oryzias_Dancena.png?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Adult_male_Oryzias_Dancena.png",
+    "imageCredit": "Yusuke Takehana, Kiyoshi Naruse, Mitsuru Sakaizumi and H-J Chen",
+    "imageLicense": "CC BY 2.5",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-28",
+    "imageIdentityStatus": "unconfirmed",
+    "imageNotes": "Wikimedia Commons caption identifies an adult male Oryzias dancena. The image carries a visible watermark/credit overlay; it is still a usable provisional visual candidate, but should be replaced if a clean licensed version is found. Species identity is not independently confirmed."
   }
 }
