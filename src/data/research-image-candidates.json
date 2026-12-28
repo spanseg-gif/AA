@@ -2556,5 +2556,35 @@
     "imageReviewedAt": "2026-12-28",
     "imageIdentityStatus": "unconfirmed",
     "imageNotes": "Wikimedia Commons file is a 640 × 480 direct photograph captioned Lithognathus lithognathus. The BOLD Systems source permission is marked 'No rights reserved'; Commons reviewer Morning Sunshine confirmed the file was available there under that stated permission on 12 July 2012. Retain the photographer's label as provisional."
+  },
+  "hippocampus-capensis": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hippocampus_capensis.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Hippocampus_capensis.jpg",
+    "imageCredit": "Brian Gratwicke",
+    "imageLicense": "CC BY 2.0",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-28",
+    "imageIdentityStatus": "unconfirmed",
+    "imageNotes": "Wikimedia Commons photograph is captioned Hippocampus capensis from Cape Town, South Africa, 5,184 × 3,456 px. FlickrreviewR confirmed CC BY 2.0. Display provisionally; preserve the photographer's label pending visual review."
+  },
+  "planiliza-subviridis": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/LizaSubviridisffish.asia.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:LizaSubviridisffish.asia.jpg",
+    "imageCredit": "Dinh D. Tran, FiMSeA",
+    "imageLicense": "CC BY 3.0",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-28",
+    "imageIdentityStatus": "unconfirmed",
+    "imageNotes": "Wikimedia Commons/Fishes of Australia photograph is captioned Greenback Mullet, Liza subviridis, by Dinh D. Tran, FiMSeA. The source page was reviewed by a Commons reviewer and confirmed under CC BY 3.0. Retain the source's older genus combination and display provisionally."
+  },
+  "plotosus-canius": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Plotosus-canius-under-water.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Plotosus-canius-under-water.jpg",
+    "imageCredit": "Vaikoovery",
+    "imageLicense": "CC BY 3.0 (also offered under GFDL 1.2+)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-28",
+    "imageIdentityStatus": "unconfirmed",
+    "imageNotes": "Wikimedia Commons underwater photograph is captioned Plotosus canius, 4,000 × 3,000 px, by Vaikoovery. The file is licensed CC BY 3.0 and GFDL 1.2+; use CC BY 3.0 attribution. Display provisionally pending visual identity review."
   }
 }
