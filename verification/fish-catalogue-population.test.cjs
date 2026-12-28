@@ -283,7 +283,9 @@ test('cleared fish photo assignments are matched to canonical fish IDs and fully
   });
   assert.ok(exactReviewCandidates.length >= 18, `Expected at least 18 exact-taxon images as provisional visual-review candidates; found ${exactReviewCandidates.length}`);
   assert.match(catalogue, /const exactTaxonMatch = Boolean\([\s\S]*?Exact returned observation taxon/);
-  assert.match(catalogue, /const imageCandidateReviewable = Boolean\([\s\S]*?imageStatus === 'needs_review'/);
+  assert.match(catalogue, /const imageCandidateReviewable = Boolean\([\s\S]*?imageStatus === 'needs_review'\s*\n\s*\);/);
+  assert.doesNotMatch(catalogue.match(/const imageCandidateReviewable = Boolean\([\s\S]*?\);/)?.[0] || '', /exactTaxonMatch/);
+  assert.match(app, /Image candidate · species identity and photo quality not yet confirmed/);
   assert.match(catalogue, /imageCandidateLookalike[\s\S]*?imageTargetId === entry\.id/);
   assert.equal(imageCandidates['toxotes-microlepis'].imageStatus, 'lookalike_authorised');
   assert.equal(imageCandidates['toxotes-microlepis'].imageMatchType, 'lookalike');
