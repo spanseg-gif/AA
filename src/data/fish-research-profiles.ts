@@ -8625,3 +8625,289 @@ FISH_RESEARCH_PROFILES["pleco-l448"] = createPlecoResearchDraft({
   )
 });
 
+// Pleco research batch — next ten existing canonical identities, 28 December 2026.
+// Common names remain the catalogue labels; unresolved L-number conflicts are preserved rather than silently merged.
+
+FISH_RESEARCH_PROFILES["pleco-l481"] = createPlecoResearchDraft({
+  id: "pleco-l481", reviewedOn: "2026-12-28",
+  identification: "Abacaxis Bristlenose — *Ancistrus* sp. L481, an undescribed Ancistrus allocation recorded from the Rio Abacaxis, Amazonas, Brazil. The reported pattern is distinctive: yellow-brown body, black spots on the body and fins, and dark worm-like head markings. Do not assign a formal species name.",
+  adultSizeAndFootprint: "Published aquarium references give approximately 18–20 cm. A 120 cm aquarium length is the specialist planning reference associated with this allocation; allow generous bottom area and retreats.",
+  originAndHabitat: "Recorded from the Rio Abacaxis in the Amazon basin, Amazonas, Brazil. Detailed microhabitat, current, substrate and seasonal conditions are not established in the accessible species account.",
+  waterAndStability: "Reported guidance is 25–29°C and pH 5.5–7.5, with conductivity below 450 µS/cm. Conductivity is not interchangeable with a TDS reading. Species-specific GH, KH and TDS targets are unverified.",
+  flowOxygenSubstrate: "No L481-specific flow or substrate measurements were found. Provide strong biological filtration, clean water, good oxygenation, stable wood/rock structure and multiple secure retreats without assuming a high-current specialist setup.",
+  socialBehaviour: "Species-specific group size, territoriality and sexing evidence are insufficient. Provide more than one retreat and monitor conspecific interactions and feeding access; do not infer a fixed group size from other Ancistrus.",
+  dietAndHealth: "The exact L481 diet proportions and health sensitivities are not established. Offer a varied loricariid diet with suitable plant-based foods and sinking prepared foods, then verify actual intake and body condition rather than treating the fish as an algae-cleaning service.",
+  lifespanGrowthSourcing: "Captive lifespan, growth curve, wild-caught/captive-bred proportions and routine disease sensitivities are not verified. IUCN status is listed as Not Evaluated in the specialist species account; this is not a South African legal assessment.",
+  breeding: "Captive breeding is rated as occurring by the specialist Ancistrus account, but a verified L481-specific spawning, clutch, parental-care and fry-rearing protocol was not available in the accessible summary.",
+  communitySuitability: { verdict: "Conditional", reason: "The reported 18–20 cm adult size and 120 cm tank reference require substantial bottom space. Community suitability depends on compatible water, cave/territory distribution and reliable feeding access; this draft is not stocking approval." },
+  southAfricaLegal: legalPending,
+  unresolved: ["Confirm the adult-size measurement basis and maximum recorded size.", "Verify preferred GH, KH and TDS and the significance of the conductivity reference.", "Find L481-specific current, substrate and oxygen requirements.", "Verify group size, territoriality and detailed breeding/fry care.", "Confirm captive lifespan, health sensitivities and South African legal status."],
+  sources: [
+    { label: "Ancistrus.at — Ancistrus sp. L481", url: "https://www.ancistrus.at/en/ancistrus/ancistrus-sp-l481/" },
+    { label: "Welsfans — L-number allocation list", url: "https://www.suedamerikafans.de/wels-datenbank/l-nummern/" }
+  ],
+  feedingNotes: plecoBatchFeeding(
+    "L481-specific food proportions are not established. Use a varied loricariid diet with suitable vegetable/plant-based foods and quality sinking foods; confirm actual acceptance.",
+    "No L481-specific schedule is verified; offer modest regular meals and adjust to body condition, grazing and water quality.",
+    "No juvenile schedule is verified; growing fish need reliable access to appropriately sized foods and should be monitored for steady condition.",
+    "No L481-specific fry schedule or first-food protocol was verified; do not invent one from another Ancistrus.",
+    "Observe the fish feeding directly; distribute food near retreats and do not assume that algae or biofilm alone is sufficient.",
+    "Check that larger tankmates and dominant plecos do not monopolise food or shelters."
+  )
+});
+
+FISH_RESEARCH_PROFILES["pleco-lda91"] = createPlecoResearchDraft({
+  id: "pleco-lda91", reviewedOn: "2026-12-28",
+  identification: "Amapari Rubbernose Pleco — *Chaetostoma* sp. LDA91, an undescribed locality-linked Chaetostoma from the Rio Amapari, Amapá, Brazil. No formal species identification is established.",
+  adultSizeAndFootprint: "The LDA-number register gives approximately 20 cm and a 130 cm aquarium-length reference. The measurement basis and maximum adult size have not been independently confirmed.",
+  originAndHabitat: "Recorded from the Rio Amapari in Amapá, Brazil. The precise collection site and species-specific microhabitat are not described in the available allocation record.",
+  waterAndStability: "No reliable LDA91-specific temperature, pH, GH, KH, conductivity or TDS range was found. Do not copy numeric values from unrelated Chaetostoma species; maintain stable, clean and well-oxygenated water pending better evidence.",
+  flowOxygenSubstrate: "Chaetostoma as a genus includes stream-adapted fishes, but LDA91-specific current and oxygen requirements are not verified. Treat strong circulation and high oxygenation as a cautious genus-level consideration, not a proven species prescription.",
+  socialBehaviour: "Species-specific temperament, group size, territoriality and sexing features remain unknown. Provide substantial bottom area and multiple refuges; monitor interactions rather than assuming group housing is required.",
+  dietAndHealth: "LDA91-specific diet and health sensitivities are unverified. Grazing/aufwuchs feeding is plausible at genus level but must not be treated as confirmed for this allocation; provide varied sinking foods and observe acceptance.",
+  lifespanGrowthSourcing: "Captive lifespan, growth rate, disease profile and captive-bred availability are unknown. The allocation register lists a 20 cm size and 130 cm aquarium reference but does not provide a species description or conservation assessment.",
+  breeding: "No verified LDA91 spawning, egg, parental-care or fry-rearing information was found.",
+  communitySuitability: { verdict: "Not assessed", reason: "The identity has only a locality-linked genus-level allocation and the reported adult size is substantial. Water requirements, temperament and feeding ecology are too poorly documented to approve community stocking." },
+  southAfricaLegal: legalPending,
+  unresolved: ["Obtain a reliable species-level identification and diagnostic description.", "Verify adult size and the 130 cm aquarium reference.", "Research water parameters, current and oxygen needs from the Rio Amapari population.", "Verify diet, social behaviour and compatibility risks.", "Find captive breeding and fry-rearing evidence.", "Verify lifespan, health sensitivities and South African legal status."],
+  sources: [
+    { label: "Welsfans — LDA-number register (LDA91)", url: "https://www.suedamerikafans.de/en/wels-datenbank/lda-nummern/" },
+    { label: "AquaFisher — LDA number reference list", url: "https://aquafisher.org/loricariidae/lda-nomera-loricariidae/" }
+  ],
+  feedingNotes: plecoBatchFeeding(
+    "LDA91-specific diet is unknown. Aufwuchs grazing is only a genus-level possibility; offer a varied range of suitable sinking foods while documenting accepted foods.",
+    "No feeding schedule is verified; provide small measured meals and confirm actual consumption.",
+    "No juvenile feeding timetable is known; ensure small growing fish can reach suitably sized foods.",
+    "No LDA91 fry diet or first-food protocol is known.",
+    "Watch for grazing and direct food intake; do not assume a stream-dwelling fish is nourished by algae alone.",
+    "Separate feeding points may be needed if larger bottom-dwellers displace this fish."
+  )
+});
+
+FISH_RESEARCH_PROFILES["pleco-l524"] = createPlecoResearchDraft({
+  id: "pleco-l524", reviewedOn: "2026-12-28",
+  identification: "Amaya Bristlenose — *Ancistrus* sp. L524, an undescribed Ancistrus recorded from the Rio Amaya, Loreto, Peru. The reported brown body has large greenish spots on the head and fins, irregular rusty markings along the flanks/back/underside and pale edging to the tail. Do not assign a formal species name.",
+  adultSizeAndFootprint: "Approximately 10–12 cm is reported, with a 60 cm aquarium-length reference. Provide bottom area, wood and secure retreats.",
+  originAndHabitat: "Recorded from the Rio Amaya in Loreto, Peru. Detailed habitat, flow, substrate and seasonal water conditions are not available in the accessible species account.",
+  waterAndStability: "Reported guidance is 23–28°C and pH 4.5–7. Conductivity below 450 µS/cm is listed; it is not a TDS conversion. GH, KH and a species-specific TDS range are unverified.",
+  flowOxygenSubstrate: "No L524-specific current or substrate prescription was found. Use stable, clean, well-filtered water, moderate oxygenation, wood and several appropriately sized retreats.",
+  socialBehaviour: "Specific group size, territoriality and sexing criteria have not been verified. Provide multiple shelters and observe conspecific behaviour; do not infer sex-specific size differences.",
+  dietAndHealth: "L524-specific food proportions and health sensitivities are not documented in the accessible summary. Offer varied sinking foods and suitable vegetable matter while confirming actual intake.",
+  lifespanGrowthSourcing: "Captive lifespan, growth curve, health sensitivities and captive-bred proportions remain unknown. The available species account lists the taxon as Not Evaluated by IUCN; South African legal status is separate and unverified.",
+  breeding: "A specialist Ancistrus account gives a breeding rating, but no detailed L524-specific spawning, parental-care or fry protocol was available. Do not present general Ancistrus cave spawning as confirmed for L524.",
+  communitySuitability: { verdict: "Conditional", reason: "Its modest reported size may suit a carefully planned community aquarium, but bottom-zone competition, cave access, water stability and unverified social needs must be considered." },
+  southAfricaLegal: legalPending,
+  unresolved: ["Verify adult-size measurement basis and maximum size.", "Confirm GH, KH, TDS, current and oxygen requirements.", "Find species-specific diet and health information.", "Verify whether captive breeding is documented and establish egg/fry care.", "Confirm lifespan and South African legal status."],
+  sources: [
+    { label: "Ancistrus.at — Ancistrus sp. L524", url: "https://www.ancistrus.at/ancistrus/ancistrus-sp-l524/" },
+    { label: "Welsfans — L-number allocation list", url: "https://www.suedamerikafans.de/wels-datenbank/l-nummern/" }
+  ],
+  feedingNotes: plecoBatchFeeding(
+    "L524-specific proportions are unknown; offer varied sinking foods and suitable vegetable matter, and record which foods are actually accepted.",
+    "No L524 schedule is verified; offer modest regular meals and monitor body condition.",
+    "No juvenile timetable is verified; provide appropriately sized foods with reliable access during growth.",
+    "No L524-specific fry schedule or first foods were verified.",
+    "Observe feeding directly and ensure the fish can reach food around its shelters.",
+    "Check that faster or larger tankmates do not take all food before this small Ancistrus can feed."
+  )
+});
+
+FISH_RESEARCH_PROFILES["pleco-l127"] = createPlecoResearchDraft({
+  id: "pleco-l127", reviewedOn: "2026-12-28",
+  identification: "Lujan's Peckoltia — *Peckoltia lujani* (Armbruster, Werneke & Tan, 2015), the described species represented by the L127 and L207 codes. Keep both codes as aliases of this one canonical listing; do not create a separate L207 profile.",
+  adultSizeAndFootprint: "Sources report approximately 10–16 cm total length; another specialist account gives about 12 cm. A 60 cm aquarium length is a starting reference for a pair, not a guarantee for a group; provide more floor space and caves for multiple fish.",
+  originAndHabitat: "Upper Orinoco basin, Venezuela, with the species also reported from the Orinoco drainage in Colombia. Keep locality records tied to the described species and do not treat trade pattern variants as separate species without evidence.",
+  waterAndStability: "Reported guidance is 25–29°C and pH 5.5–7.5. Exact GH, KH and TDS values are not consistently documented; maintain stable, clean water and avoid sudden shifts.",
+  flowOxygenSubstrate: "Provide fine sand or smooth fine gravel, wood, structured cover and several caves. Maintain effective filtration and good oxygenation; the sources do not establish a need for extreme current.",
+  socialBehaviour: "Described as calm and generally compatible. Multiple fish need visual barriers and more caves than fish; male odontodes are reported around the gill cover and first pectoral-fin ray. No sex-specific adult-size difference is established.",
+  dietAndHealth: "Mostly plant-leaning omnivore/herbivore in aquarium accounts. Offer vegetable matter, algae/aufwuchs and quality sinking foods; avoid an excessively protein-heavy diet. Confirm that each fish eats rather than relying on its reputation as an algae eater.",
+  lifespanGrowthSourcing: "Captive lifespan, growth curve and disease sensitivities are not well quantified. Trade specimens are commonly exported from the Orinoco region; wild-caught versus captive-bred proportions should be checked for each purchase.",
+  breeding: "Cave spawning is reported, with eggs laid in a tight cave and guarded by the male. Captive breeding is described as uncommon; exact clutch size, incubation and fry schedule remain insufficiently documented.",
+  communitySuitability: { verdict: "Yes", reason: "A relatively peaceful, moderate-sized loricariid can suit a carefully stocked community aquarium when water is stable, caves and bottom space are adequate, and tankmates do not outcompete or injure it. Shrimplets and very small invertebrates should not be assumed safe." },
+  southAfricaLegal: legalPending,
+  unresolved: ["Confirm whether the upper Orinoco localities in Colombia and Venezuela represent one continuous population or distinct trade forms.", "Resolve the 10–16 cm versus approximately 12 cm adult-size reports and measurement basis.", "Verify lifespan, health sensitivities and reliable captive-bred availability.", "Find more detailed clutch, incubation and fry-rearing data.", "Confirm current South African legal status."],
+  sources: [
+    { label: "L-Welse — Peckoltia lujani L127/L207", url: "https://www.l-welse.com/reviewpost/showproduct.php/product/139/si/Ancistrus" },
+    { label: "Catfish Codex — Peckoltia lujani L127/L207", url: "https://catfishcodex.com/page-one/peckoltia/peckoltia-lujani-l127-l207/" },
+    { label: "ScotCat — Peckoltia lujani species account", url: "https://www.scotcat.com/factsheets/peckoltia_lujani.htm" }
+  ],
+  feedingNotes: plecoBatchFeeding(
+    "Mostly plant-leaning omnivorous diet: algae/aufwuchs, vegetable matter and quality sinking foods; avoid a protein-heavy routine.",
+    "Offer modest daily meals as a practical routine; adjust to body condition and the amount of natural grazing available.",
+    "Growing juveniles need reliable daily access to suitably small plant-based and balanced prepared foods.",
+    "No verified species-specific fry frequency or first-food schedule was found; avoid inventing a timetable.",
+    "Feed after lights dim if needed and use several food points so subordinate fish can reach food.",
+    "Check that tankmates do not remove food before the pleco reaches it; remove uneaten food promptly."
+  )
+});
+
+FISH_RESEARCH_PROFILES["pleco-l136"] = createPlecoResearchDraft({
+  id: "pleco-l136", reviewedOn: "2026-12-28",
+  identification: "Demini Angelicus Pleco — undescribed *Hypancistrus* sp. L136 from the Rio Demini/Rio Negro basin, Amazonas, Brazil. The L136a, L136b and L136c pattern forms and LDA05/LDA06 labels are included in the L136 allocation group by specialist accounts. Do not merge L158 or other spotted Hypancistrus without stronger taxonomic evidence.",
+  adultSizeAndFootprint: "Seriously Fish reports 90 mm standard length; other specialist sources report approximately 12 cm total length. These are different measurement bases and should not be collapsed into one number. A 90 × 30 cm base is a published minimum planning reference.",
+  originAndHabitat: "Rio Demini, a tributary of the middle Rio Negro in Amazonas, Brazil. Specialist accounts describe clearwater habitat; detailed seasonal measurements should not be treated as universal aquarium targets.",
+  waterAndStability: "Reported aquarium ranges vary: 23–29°C and pH 5.0–7.0, with hardness 1–12 dGH in one account; another gives 26–29°C and pH 5.5–7.5. Keep water stable, clean and well oxygenated; KH/TDS are not established.",
+  flowOxygenSubstrate: "Use a mature, well-filtered aquarium with good circulation, oxygenation, smooth rockwork and several secure caves. Provide calmer cave/resting zones within the circulating water.",
+  socialBehaviour: "Generally peaceful and cave-oriented. Social/group needs are not firmly established. Male head breadth and stronger odontodes are reported; no sex-specific adult-size difference is established. Avoid housing with other Hypancistrus because hybridisation has been reported.",
+  dietAndHealth: "Listed as omnivorous, but species-specific dietary proportions are not well quantified. Offer a varied balanced sinking diet with appropriate animal and plant components; confirm intake and avoid assuming algae alone is sufficient.",
+  lifespanGrowthSourcing: "Captive lifespan and growth curve are not established. The species is regularly bred in aquaria, but captive-bred status should be confirmed for individual specimens. Keep the undescribed L136 forms distinct in records where pattern/locality evidence matters.",
+  breeding: "A cave-spawning species with male brood care; captive breeding is regularly reported. Exact clutch size, incubation duration and fry first-food schedule vary or are not consistently documented.",
+  communitySuitability: { verdict: "Conditional", reason: "Peaceful temperament can suit a carefully planned community, but stable mature water, cave availability and hybridisation risk with other Hypancistrus are important. Do not combine with other Hypancistrus species if avoiding hybrid offspring." },
+  southAfricaLegal: legalPending,
+  unresolved: ["Resolve standard-length versus total-length reports without treating them as conflicting measurements.", "Clarify the boundaries among L136a/b/c and LDA05/LDA06; do not automatically absorb L158.", "Verify KH/TDS and natural seasonal water conditions.", "Find reliable clutch, incubation and fry first-food data.", "Confirm lifespan and current South African legal status."],
+  sources: [
+    { label: "Seriously Fish — Hypancistrus sp. L136", url: "https://www.seriouslyfish.com/species/hypancistrus-sp-l136" },
+    { label: "ScotCat — Hypancistrus sp. L136", url: "https://www.scotcat.com/loricariidae/hypancistrus_sp_l136.htm" },
+    { label: "Welsfans — Hypancistrus sp. L136/LDA05/LDA06", url: "https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=225" }
+  ],
+  feedingNotes: plecoBatchFeeding(
+    "Omnivorous; provide varied balanced sinking foods with appropriate plant and animal components. Exact natural diet proportions are not established.",
+    "Offer modest regular meals; daily feeding is a practical starting point, adjusted to body condition and water quality.",
+    "Growing juveniles need frequent reliable access to appropriately sized balanced foods.",
+    "No verified L136 fry schedule or first-food protocol was found; use a documented breeder protocol if available.",
+    "Place food near caves and observe direct intake; provide enough feeding points for subordinate fish.",
+    "Ensure food reaches the bottom and is not monopolised by other plecos; remove leftovers promptly."
+  )
+});
+
+FISH_RESEARCH_PROFILES["pleco-l278"] = createPlecoResearchDraft({
+  id: "pleco-l278", reviewedOn: "2026-12-28",
+  identification: "Apure Tiger Pleco — undescribed *Peckoltia* sp. L278 from the Rio Apure/Orinoco drainage in Venezuela. The pattern is variable; retain the L-number as the stable identity and do not assign a formal species name.",
+  adultSizeAndFootprint: "Approximately 12–13 cm total length is reported. Specialist references give an 80 cm aquarium length; provide structured bottom area and multiple retreats, especially for groups.",
+  originAndHabitat: "Rio Apure and middle Orinoco drainage, Venezuela; specialist records place it in whitewater. Exact microhabitat and seasonal measurements are not available.",
+  waterAndStability: "Reported temperature is 25–29°C and pH 6.0–8.0 in one specialist database; another aquarium source gives 24–28°C and pH 6.6–7.6. These are overlapping reports, not a proven tolerance study. GH, KH and TDS remain unverified.",
+  flowOxygenSubstrate: "Use clean, well-filtered water with good oxygenation and circulation, while providing sheltered caves and calm resting areas. Sand or fine gravel and structured wood/rock retreats are recommended in specialist husbandry notes.",
+  socialBehaviour: "Small groups are recommended, while individual keeping is possible. The species is described as relatively peaceful; males may develop stronger odontodes. Provide more caves than fish and monitor competition.",
+  dietAndHealth: "Reported as omnivorous. Aquarium observations include prepared sinking foods, frozen invertebrate foods and vegetables. Avoid a single-food diet and verify actual consumption.",
+  lifespanGrowthSourcing: "Captive lifespan, growth curve and disease sensitivities are not established. Captive breeding has been reported by specialist hobby sources; confirm the provenance of individual stock.",
+  breeding: "Captive breeding is reported, but detailed L278-specific clutch size, incubation, male care and fry first-food schedules were not verified in the accessible accounts.",
+  communitySuitability: { verdict: "Conditional", reason: "Its reported peaceful temperament and moderate size may suit a community, but group housing needs bottom space and multiple caves. Match temperature and water chemistry, and assess shrimp/fry predation risk rather than assuming small invertebrates are safe." },
+  southAfricaLegal: legalPending,
+  unresolved: ["Confirm adult size and measurement basis.", "Resolve the differences between reported temperature/pH ranges and verify hardness/TDS.", "Verify natural current and substrate conditions.", "Find primary captive-breeding and fry-rearing records.", "Confirm lifespan, health sensitivities and South African legal status."],
+  sources: [
+    { label: "Welsfans — Peckoltia sp. L278", url: "https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=369" },
+    { label: "L-Welse — Peckoltia sp. L278", url: "https://www.l-welse.com/reviewpost/showproduct.php?product=293" },
+    { label: "Point Pleco — L278 Apure Tiger Pleco", url: "https://www.pointpleco.com/l-number-plecos/l278-apure-tiger-pleco-13cm" }
+  ],
+  feedingNotes: plecoBatchFeeding(
+    "Omnivorous: varied sinking prepared foods, suitable frozen invertebrate foods and vegetable matter; avoid relying on one food type.",
+    "Offer modest daily meals as a starting routine and adjust to body condition and water quality.",
+    "Growing juveniles need regular small meals and reliable access to both balanced prepared foods and suitable plant matter.",
+    "No verified L278 fry frequency or first-food protocol was found.",
+    "Feed in more than one sheltered location if several fish share the bottom; observe direct intake.",
+    "Remove uneaten frozen/vegetable foods and check that dominant fish do not monopolise feeding sites."
+  )
+});
+
+FISH_RESEARCH_PROFILES["pleco-lda49"] = createPlecoResearchDraft({
+  id: "pleco-lda49", reviewedOn: "2026-12-28",
+  identification: "Aranio Lasiancistrus — undescribed *Lasiancistrus* sp. LDA49, recorded from Aranio/Aranha in Brazil. The locality spelling is inconsistent across secondary references; retain the LDA code and mark the exact locality form unresolved.",
+  adultSizeAndFootprint: "The Welsfans LDA register lists approximately 15 cm and a 100 cm aquarium-length reference. Measurement basis and maximum adult size are not independently confirmed.",
+  originAndHabitat: "Brazil; the specialist LDA register gives Aranio = Aranha? as the locality. The question mark is retained because the place-name equivalence is uncertain. No detailed habitat or drainage description was verified.",
+  waterAndStability: "No reliable LDA49-specific temperature, pH, GH, KH, conductivity or TDS range was found. Do not substitute values from other Lasiancistrus species.",
+  flowOxygenSubstrate: "No species-specific flow or substrate account was found. Provide clean, stable, well-filtered water and suitable shelter; further habitat research is required before prescribing a current level.",
+  socialBehaviour: "Specific temperament, territoriality, group size and sexing features are unknown. Provide more than one retreat and monitor feeding access and interactions.",
+  dietAndHealth: "LDA49-specific diet and health information are not established. Do not assume a particular algae/aufwuchs ratio solely from genus placement; offer varied suitable sinking foods and verify intake.",
+  lifespanGrowthSourcing: "Captive lifespan, growth rate, disease sensitivities and captive-bred availability are unknown. The allocation record is not a conservation assessment.",
+  breeding: "No verified LDA49 captive breeding, egg-care, parental-care or fry-rearing information was found.",
+  communitySuitability: { verdict: "Not assessed", reason: "Only a limited locality-linked genus allocation and approximate size reference are available. Water requirements, diet and temperament are too poorly documented to approve community stocking." },
+  southAfricaLegal: legalPending,
+  unresolved: ["Verify whether Aranio and Aranha refer to the same locality and identify the drainage.", "Confirm adult size and the 100 cm aquarium reference.", "Research species-specific water parameters and habitat flow.", "Establish diet, social behaviour and compatibility risks.", "Find captive breeding and fry-rearing records.", "Verify lifespan, health sensitivities and South African legal status."],
+  sources: [
+    { label: "Welsfans — LDA-number register (LDA49)", url: "https://www.suedamerikafans.de/en/wels-datenbank/lda-nummern/" },
+    { label: "AquaInfo — L-numbers and LDA-numbers", url: "https://aquainfo.nl/en/l-numbers-and-lda-numbers-the-explanation/" }
+  ],
+  feedingNotes: plecoBatchFeeding(
+    "LDA49-specific diet is unknown; do not assume a genus-level grazing pattern is confirmed. Offer a varied suitable sinking diet and observe accepted foods.",
+    "No schedule is established; offer modest measured meals and monitor body condition.",
+    "No juvenile feeding timetable is available; ensure growing fish can reach appropriately sized foods.",
+    "No LDA49 fry schedule or first-food protocol is available.",
+    "Observe direct intake and keep feeding areas accessible around shelters.",
+    "Check that tankmates do not displace this fish from food; remove uneaten food promptly."
+  )
+});
+
+FISH_RESEARCH_PROFILES["pleco-l510"] = createPlecoResearchDraft({
+  id: "pleco-l510", reviewedOn: "2026-12-28",
+  identification: "Araza Bristlenose (L510) — identity conflict retained. Welsfans lists *Ancistrus* sp. L510 from the Rio Araza/Marcapata, Peru. Ancistrus.at instead labels L510 as *Ancistrus greeni* and associates L512 with it. These allocations conflict; do not rename this record as *A. greeni* or merge L512 until the code assignment is resolved.",
+  adultSizeAndFootprint: "The Welsfans L-number list does not give an adult size or aquarium length for its Rio Araza L510 allocation. The conflicting Ancistrus.at *A. greeni* account reports 9–10 cm standard length and a 60 cm aquarium reference. Do not apply those values to the Araza form without identity confirmation.",
+  originAndHabitat: "The L-number allocation list places L510 in the Rio Araza = Rio Marcapata, Inambari drainage, Madre de Dios/Puno, Peru. The competing *A. greeni* assignment has a different taxonomic treatment and cannot be assumed to represent the same population.",
+  waterAndStability: "For the Araza L510 allocation, Welsfans lists 20–23°C. Ancistrus.at gives 18–24°C and pH 7.0–8.5 for *A. greeni*. Because these refer to conflicting identities, retain both as conflicting source claims and do not combine them into one target. GH, KH and TDS remain unknown.",
+  flowOxygenSubstrate: "No verified L510-specific current, oxygen or substrate prescription was found for the Araza allocation. Use clean, stable, well-filtered water while identity and habitat details are investigated.",
+  socialBehaviour: "L510-specific group behaviour, territoriality and sexing remain unresolved. Do not import social or sexing information from *A. greeni* until the L-number conflict is resolved.",
+  dietAndHealth: "Diet and health sensitivities for the Araza L510 allocation are not verified. The competing *A. greeni* account describes an Ancistrus-type omnivorous diet, but that information must not be assumed to apply to the Araza form.",
+  lifespanGrowthSourcing: "Captive lifespan, growth rate and health sensitivities are unknown. The Rio Araza allocation and the *A. greeni* L510 usage may be separate source assignments; provenance must be checked on individual specimens.",
+  breeding: "No confirmed L510 Araza breeding protocol was found. Breeding reports attached to *A. greeni* cannot safely be attributed to this allocation while the identity conflict remains.",
+  communitySuitability: { verdict: "Not assessed", reason: "The L510 identity and adult size are unresolved, and the competing source assignments give different ecological and care information. Do not use this draft as stocking approval." },
+  southAfricaLegal: legalPending,
+  unresolved: ["Resolve the conflict between the Rio Araza L510 allocation and the *Ancistrus greeni* L510 usage.", "Confirm whether L512 is an alias of *A. greeni* or a separate Araza locality allocation.", "Verify adult size, aquarium footprint and water targets for the actual L510 catalogue identity.", "Research diet, social behaviour, health and breeding for the confirmed form.", "Verify South African legal status."],
+  sources: [
+    { label: "Welsfans — L-number allocation list (L509–L512)", url: "https://www.suedamerikafans.de/wels-datenbank/l-nummern/" },
+    { label: "Ancistrus.at — Ancistrus greeni (L510)", url: "https://www.ancistrus.at/en/ancistrus/ancistrus-greeni-l510-isbruecker-2001/" },
+  ],
+  feedingNotes: plecoBatchFeeding(
+    "The Araza L510 diet is unverified. Do not apply the conflicting *A. greeni* diet until the identity is resolved; use a cautious varied sinking diet and monitor acceptance.",
+    "No L510-specific schedule is verified; offer modest meals only while observing body condition and water quality.",
+    "No juvenile timetable is verified for the Araza allocation.",
+    "No L510 Araza fry schedule or first-food protocol is verified.",
+    "Observe actual intake and do not assume the fish has eaten because food was placed in the aquarium.",
+    "Keep feeding sites accessible and remove uneaten foods promptly."
+  )
+});
+
+FISH_RESEARCH_PROFILES["pleco-l509"] = createPlecoResearchDraft({
+  id: "pleco-l509", reviewedOn: "2026-12-28",
+  identification: "Araza Large-mouth Bristlenose (L509) — unresolved identity conflict. Welsfans lists *Ancistrus cf. megalostomus* from the Rio Araza/Marcapata, Inambari drainage. ScotCat states that L509 is now considered *Ancistrus maldonadoi* (described in 2020) from the Madre de Dios and Inambari drainages. The formal description may explain a taxonomic update, but the mapping of the trade code to the described species is not independently settled here. Keep the existing canonical listing and do not silently replace its identity.",
+  adultSizeAndFootprint: "Welsfans gives approximately 17 cm and a 120 cm aquarium-length reference for *Ancistrus cf. megalostomus* L509. ScotCat gives 13 cm for *A. maldonadoi*. These are conflicting identity-linked reports, not a proven sex difference or growth range.",
+  originAndHabitat: "Welsfans records the L509 trade allocation from the Rio Araza = Rio Marcapata, Inambari drainage, Peru. ScotCat's *A. maldonadoi* account records Madre de Dios and Inambari drainages. Preserve both claims until the code-to-species link is confirmed.",
+  waterAndStability: "Welsfans lists 20–23°C for its *A. cf. megalostomus* L509 allocation. ScotCat lists 18–24°C and pH 7.0–8.5 for *A. maldonadoi*. Do not combine these into a single confirmed range while identity is unresolved. GH, KH and TDS are unknown.",
+  flowOxygenSubstrate: "No reliable L509-specific flow, oxygen or substrate profile was verified. Provide clean, stable, well-filtered water and suitable shelter; avoid importing habitat requirements from a different Ancistrus population.",
+  socialBehaviour: "L509-specific social behaviour, group size and territoriality are insufficiently documented. Do not infer a sex-specific size difference. Provide multiple retreats and monitor interactions.",
+  dietAndHealth: "ScotCat's general Ancistrus guidance includes vegetable foods, tablets and meaty foods, but the exact L509 diet proportions are not established. Offer variety and monitor body condition; species-specific health sensitivities remain unknown.",
+  lifespanGrowthSourcing: "Captive lifespan and growth curve are unknown. *A. maldonadoi* is a formally described species, but the L509 trade-code mapping remains disputed between sources. Verify specimen provenance and identification before applying species-specific care.",
+  breeding: "General Ancistrus accounts describe cave-laid egg clusters and male guarding, but an L509-specific breeding record was not confirmed. Do not treat genus-level fry timing as a verified L509 schedule.",
+  communitySuitability: { verdict: "Not assessed", reason: "The identity conflict affects adult size and temperature guidance. Until the catalogue specimen is tied to a verified population, compatibility and stocking advice would be unreliable." },
+  southAfricaLegal: legalPending,
+  unresolved: ["Resolve whether the L509 trade allocation is *Ancistrus cf. megalostomus*, *A. maldonadoi*, or a code used for more than one form.", "Verify adult size and measurement basis for the canonical catalogue identity.", "Confirm the correct locality and water parameters.", "Research L509-specific diet, behaviour, health and breeding.", "Verify South African legal status."],
+  sources: [
+    { label: "ScotCat — Ancistrus maldonadoi (L509)", url: "https://www.scotcat.com/loricariidae/ancistrus_maldonadoi.htm" },
+    { label: "Welsfans — L-number allocation list (L509)", url: "https://www.suedamerikafans.de/wels-datenbank/l-nummern/" },
+  ],
+  feedingNotes: plecoBatchFeeding(
+    "Offer a varied Ancistrus-appropriate diet including vegetable matter and balanced sinking foods; exact L509 proportions remain unverified because the identity is disputed.",
+    "No L509-specific schedule is verified; offer modest meals and monitor condition.",
+    "No L509 juvenile schedule is verified; ensure growing fish can access suitably sized balanced foods.",
+    "No L509-specific fry schedule is verified; do not copy a generic genus timetable as if proven for this allocation.",
+    "Observe direct intake and ensure food reaches the fish without being monopolised by tankmates.",
+    "Remove uneaten food and monitor substrate/cave cleanliness."
+  )
+});
+
+FISH_RESEARCH_PROFILES["pleco-l522"] = createPlecoResearchDraft({
+  id: "pleco-l522", reviewedOn: "2026-12-28",
+  identification: "Argentine Hemiancistrus — *Hemiancistrus* sp. L522, an undescribed trade allocation associated with the name “Argentina”. Specialist literature places it in the *Hemiancistrus chlorostictus* group, but the word Argentina in the trade label is not proof of a verified wild collection locality or formal species identity.",
+  adultSizeAndFootprint: "The L-number register gives approximately 17 cm and a 100 cm aquarium-length reference. Measurement basis and maximum size require confirmation.",
+  originAndHabitat: "The trade allocation is recorded as Argentina, but a precise natural collection site and drainage were not established in the accessible references. Treat the import label as provenance uncertainty, not a confirmed native range.",
+  waterAndStability: "No reliable L522-specific temperature, pH, GH, KH or TDS target was found in the accessible allocation record. Avoid copying values from *Hemiancistrus chlorostictus* or other congeners without a confirmed identity.",
+  flowOxygenSubstrate: "No verified L522 habitat profile was found. Provide clean, stable, well-filtered water, adequate oxygenation and robust retreats; determine current and substrate needs from confirmed collection data before prescribing them.",
+  socialBehaviour: "Species-specific temperament, group size and territoriality are insufficiently documented. Monitor cave competition and feeding access; do not assume that breeding success proves peaceful community behaviour.",
+  dietAndHealth: "L522-specific diet and health sensitivities remain unknown. Offer varied sinking foods appropriate to a loricariid and verify actual intake; do not assume a fixed plant/animal ratio.",
+  lifespanGrowthSourcing: "Captive lifespan and growth rate are not established. Aquarium reproduction has been reported in specialist literature, but specimen identity and source-population provenance should be confirmed.",
+  breeding: "A 2019 specialist breeding report and later L-number allocation literature document captive reproduction of the Hemiancistrus “Argentina” form. Detailed clutch, incubation and fry first-food information was not available in the accessible summary; treat the identity as provisional.",
+  communitySuitability: { verdict: "Conditional", reason: "The reported adult size and unknown water/social requirements call for a mature, spacious aquarium with suitable bottom territory. Compatibility remains provisional until the species identity and husbandry needs are better documented." },
+  southAfricaLegal: legalPending,
+  unresolved: ["Verify the natural collection locality and whether “Argentina” is only an import route.", "Confirm taxonomic placement within the *Hemiancistrus chlorostictus* group.", "Verify adult size, temperature, pH, GH, KH and TDS.", "Find detailed feeding, territoriality and health information.", "Obtain the primary 2019/2023 breeding reports and verify clutch/fry details.", "Verify South African legal status."],
+  sources: [
+    { label: "Welsfans — L-number allocation list (L522)", url: "https://www.suedamerikafans.de/wels-datenbank/l-nummern/" },
+    { label: "Worldfish Wiki — Hemiancistrus sp. Argentina/L522", url: "https://wf-wiki.de/index.php?title=Hemiancistrus_sp._%22L522%22" },
+    { label: "Worldfish Wiki — Hemiancistrus sp. Argentina", url: "https://wf-wiki.de/index.php?title=Hemiancistrus_sp._%22Argentinien%22" }
+  ],
+  feedingNotes: plecoBatchFeeding(
+    "L522-specific diet proportions are unknown; offer a varied balanced sinking diet and confirm acceptance rather than assuming a genus-wide ratio.",
+    "No measured schedule is verified; offer modest regular meals and adjust to condition and water quality.",
+    "No juvenile schedule is verified; growing fish need reliable access to suitably sized foods.",
+    "No L522 fry schedule or first-food protocol was verified in the accessible breeding summaries.",
+    "Place food in accessible bottom-zone locations and observe direct intake.",
+    "Remove uneaten food promptly and monitor cave/substrate cleanliness."
+  )
+});
