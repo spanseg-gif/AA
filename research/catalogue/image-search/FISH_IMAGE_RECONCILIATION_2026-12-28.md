@@ -1,0 +1,80 @@
+# Fish image and inventory reconciliation — 28 December 2026
+
+## Scope and source-of-truth
+
+This audit uses only GitHub-native project files in `spanseg-gif/AA`. It joins image records to the bounded `Complete fish inventory` section in `docs/FISH_PROFILE_CLEARANCE_REGISTER_2026-12-26.md` by canonical fish ID. Non-canonical keys are excluded from all coverage counts. No external legacy catalogue, retailer listing, or non-GitHub project source is used.
+
+Audited main-branch source snapshot:
+- Latest verified deployed commit at audit start: `c2fe675ba9f2f6158dcc5014e727401dcffe56c5`.
+- Canonical inventory file blob: `b887a568587a4f31b24527ab2803327aa4cfeb76`.
+- Image candidate registry blob: `be58cd499939990358c02a6627efdd5f6a3e9cdd`.
+- Fish preview source blob: `d5142ca394d2b873f2c3ebb1231fc9fa3fb17a68`.
+- Catalogue research source blob: `29ce32c22e34309c3e57a835db2061e056a55507`.
+
+## Canonical inventory baseline
+
+A direct parse of the active bounded inventory section returns:
+- **828 rows**
+- **828 unique canonical IDs**
+- **828 unique common-name titles**
+- **741 Freshwater assignments**
+- **93 Brackish assignments**
+- **58 Marine assignments**
+- **54 water-type-pending records**
+
+Water-type assignments overlap. Pending is a separate state and must not be treated as confirmed Freshwater. The older 830-row summary in this document's earlier checkpoint is superseded by the direct 828-row source parse and the correction recorded in `research/catalogue/fish/FRESHWATER_BRACKISH_RESEARCH_AUDIT_2026-12-28.md`. The two-row historical discrepancy remains unresolved; do not invent or restore identities based on the old aggregate.
+
+## Image coverage — canonical ID union
+
+Three GitHub-native image sources were joined to the 828 canonical IDs:
+1. `src/data/research-image-candidates.json`
+2. Image-bearing records in `src/data/fish-preview.ts`
+3. Image-bearing records with a non-empty image URL in `src/data/catalogue-research.ts`
+
+Results:
+- **111** canonical IDs have a matching record in the dedicated image-candidate registry.
+- **7** canonical IDs have an image URL in the fish-preview source; 2 overlap with the dedicated registry, leaving 5 additional IDs.
+- **39** canonical IDs have a non-empty image URL in catalogue-research; 9 overlap with the dedicated registry, leaving 30 additional IDs.
+- The three sources contain **146 unique canonical fish IDs** with at least one image URL/source record.
+- **682 of 828** canonical fish IDs have no image URL/source record in these three audited sources.
+- Within the dedicated image-candidate registry, **717 canonical IDs** have no matching registry entry. This is a registry-only gap, not the full three-source gap; the 30 catalogue-research-only and 5 preview-only IDs explain the difference.
+- Overlaps: 2 preview/registry IDs; 9 catalogue-research/registry IDs; no preview/catalogue-research overlap.
+
+These are source-record coverage counts. They do not prove that URLs currently load, that images render correctly on the live app, or that every candidate is suitable for final display.
+
+## Dedicated image-candidate registry status
+
+Among the **111 canonical IDs** matched to the dedicated registry:
+- **26 cleared**: 25 marked `confirmed_by_user`; 1 marked `source_caption_and_structured_data_confirmed`.
+- **83 needs_review**: all 83 have a non-empty image URL, source URL, creator credit and licence field. Of these, 23 explicitly declare `imageMatchType: exact`; the remaining 60 do not carry that explicit match-type field and must not be silently upgraded to exact.
+- **2 lookalike_authorised**: Smallscale Archerfish and Pleco L330. They retain `imageMatchType: lookalike`, their canonical target IDs, and the persistent label **“Lookalike image · not an exact species photograph.”** They are not exact-species image clearances.
+
+The 83 provisional candidates may be displayed with the app's explicit provisional label. Their presence does not constitute user confirmation or exact identity clearance. Candidates without adequate reuse metadata must remain unassigned.
+
+## Additional image-bearing source records
+
+- The fish-preview source contributes 5 unique canonical IDs beyond the registry: Guppy, Neon tetra, Platy, Zebra danio and Bronze Cory. Their source statuses are 3 needs-review, 1 permission-required and 1 cleared.
+- Catalogue-research contributes 30 unique canonical IDs beyond the registry. Its 39 canonical non-empty image URLs comprise 24 cleared and 15 needs-review records before deduplication against the registry.
+- Records explicitly marked `no_match_found` with empty image URLs and records marked `rejected_identity` with empty image URLs are not counted as image coverage.
+
+## App integration and verification
+
+The current `src/data/aquarium-catalog.ts` implementation applies fully attributed image candidates to canonical fish records:
+- User-confirmed exact candidates can be marked cleared.
+- Attributed `needs_review` candidates can be shown provisionally.
+- Lookalikes require an explicit lookalike status, match type and matching canonical target ID.
+- Existing cleared images are not silently replaced by lower-confidence candidates.
+
+The regression test `verification/fish-catalogue-population.test.cjs` checks image metadata, exact/provisional candidate handling, lookalike labels and canonical target IDs. The latest workflow **#2094** passed build/regression tests, TypeScript/build, Pages publication, live inventory/deployed-commit checks and Chromium app-shell launch. Its live verification does **not** establish that all 146 image URLs load or that every image was visually checked in the rendered catalogue.
+
+## Outstanding work
+
+1. Perform a separate URL-load and rendered-image audit for the 146 canonical image-bearing records; record broken URLs, redirects, wrong subjects, crops and rendering failures without changing identity status automatically.
+2. Review the 83 provisional registry candidates visually. Preserve them as clearly labelled candidates while identity remains uncertain; only promote exact matches after evidence and reuse rights are checked.
+3. Review the 30 catalogue-research-only and 5 preview-only records for attribution, licence terms, identity and display policy. Do not assume that a status in one source automatically overrides another source.
+4. Replace the two authorised lookalikes when suitable exact-taxon photographs become available; retain their labels until replacement.
+5. Discover image sources for the 682 canonical IDs with no image URL/source record.
+6. Keep image coverage, exact identity, reuse permission, rendered verification, research completeness and South African legal review as separate measures.
+7. Resolve the separate 828-versus-830 historical inventory discrepancy from GitHub-native evidence before changing canonical inventory rows.
+
+**Reconciliation status:** Source counts reconciled and recorded. Rendered-image verification remains outstanding. No image count is being presented as a live-render success count.
