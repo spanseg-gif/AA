@@ -1,3 +1,27 @@
+
+
+## Pleco research batch L395–L406 — 28 December 2026
+
+Ten existing canonical pleco records have received researched profile drafts in `src/data/fish-research-profiles.ts`. The batch follows the next available L-number records; L399 and L400 are not separate entries in the current canonical application register and were not invented.
+
+- **Madeira Panaqolus** — *Panaqolus nix* · `pleco-l395`
+- **Tambopata Ancistrus** — *Ancistrus* sp. · `pleco-l396`
+- **Tangerine Tiger Panaqolus** — *Panaqolus* sp. · `pleco-l397`
+- **Tanke Tiger Pleco** — *Panaqolus tankei* · `pleco-l398`
+- **Hypancistrus Pleco (L401)** — *Hypancistrus* sp. · `pleco-l401`
+- **Zuata Bulldog Pleco** — *Chaetostoma* sp. L402; the register's *cf. joropo* assignment remains unconfirmed · `pleco-l402`
+- **Anapu Panaqolus** — *Panaqolus* sp. · `pleco-l403`
+- **Margarita Pleco** — *Hypancistrus margaritatus* · `pleco-l404`
+- **Madeira Peckoltia (L405)** — *Peckoltia* sp. · `pleco-l405`
+- **Hystrix Cactus Pleco** — *Pseudacanthicus cf. hystrix* · `pleco-l406`
+
+**Identity safeguards:** L397 is not merged with the separate Tangerine Tiger Pleco L387 or Anapu Tiger Pleco L374. L398 is the formally described *Panaqolus tankei*. L401 remains distinct from L333. L402 retains a conservative genus-level identification because the *cf. joropo* assignment is not established by the L402-specific source. L403 remains separate from L374. L404 is not merged with L136 based on appearance. L405 remains separate from L498. L406 remains separate from L407, which is an *Acanthicus* allocation. L395 retains the *Panaqolus nix* identification with locality-linked trade provenance noted.
+
+**Profile quality:** Each profile has common-name-first identification, the ten distinct Feeding fields, twelve research sections, bottom-only References, a community verdict and reason, unresolved research items, and an explicit statement that current South African legal/import status is unverified. Conflicting size and temperature reports are retained rather than averaged or guessed. L406 is marked **No** for routine community stocking because specialist sources report an adult size exceeding 40 cm and a roughly 200 cm aquarium requirement. No images were marked cleared; no water-type assignments, catalogue rows, aliases, image clearances or inventory counts were changed.
+
+**Status:** Implemented on the working branch; regression, type-check, build, deployment and live verification are pending. Do not count this batch as deployed or verified until those checks pass.
+
+**Research references:** FishBase, ScotCat, Welsfans, L-Welse, Catfish Codex, Seriously Fish, Panaqolus.at, Ancistrus.at, the formal *Panaqolus tankei* and *Hypancistrus margaritatus* descriptions, and the L-number allocation records. Exact source URLs are consolidated at the bottom of each profile.
 # Aquarium Adventures — fish catalogue allocation register
 
 ## Freshwater research batch 01 — applied to existing catalogue records (28 December 2026)
