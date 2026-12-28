@@ -666,7 +666,7 @@ Sources: [ScotCat — L142/LDA033](https://www.scotcat.com/loricariidae/baryanci
 - **Hypostomus Pleco (L298)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l298`
 - **Hypostomus Pleco (L331)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l331`
 - **Hypostomus Pleco (L356)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l356`
-- **Hystrix Cactus Pleco** — *Pseudacanthicus cf. hystrix* · Plecos & suckermouth catfish · Freshwater · `pleco-l406`
+- **Lyretail Cactus Pleco** — *Pseudacanthicus cf. hystrix* · Plecos & suckermouth catfish · Freshwater · `pleco-l406`
 - **Inambari Bristlenose (L505)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l505`
 - **Inambari Bristlenose (L506)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l506`
 - **Inambari Dwarf Bristlenose** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l508`
@@ -1399,11 +1399,11 @@ Ten existing canonical pleco records have received researched profile drafts in 
 - **Anapu Panaqolus** — *Panaqolus* sp. · `pleco-l403`
 - **Margarita Pleco** — *Hypancistrus margaritatus* · `pleco-l404`
 - **Madeira Peckoltia (L405)** — *Peckoltia* sp. · `pleco-l405`
-- **Hystrix Cactus Pleco** — *Pseudacanthicus cf. hystrix* · `pleco-l406`
+- **Lyretail Cactus Pleco** — *Pseudacanthicus cf. hystrix* · `pleco-l406`
 
-**Identity safeguards:** L397 is not merged with the separate Tangerine Tiger Pleco L387 or Anapu Tiger Pleco L374. L398 is the formally described *Panaqolus tankei*. L401 uses the common catalogue name Yellow Zebra Pleco and remains distinct from L333. L402 retains a conservative genus-level identification because the *cf. joropo* assignment is not established by the L402-specific source. L403 remains separate from L374. L404 is not merged with L136 based on appearance. L405 remains separate from L498. L406 remains separate from L407, which is an *Acanthicus* allocation. L395 retains the *Panaqolus nix* identification with locality-linked trade provenance noted.
+**Identity safeguards:** L397 is not merged with the separate Tangerine Tiger Pleco L387 or Anapu Tiger Pleco L374. L398 is the formally described *Panaqolus tankei*. L401 uses the common catalogue name Yellow Zebra Pleco and remains distinct from L333. L402 retains a conservative genus-level identification because the *cf. joropo* assignment is not established by the L402-specific source. L403 remains separate from L374. L404 is not merged with L136 based on appearance. L405 remains separate from L498. L406 is displayed as Lyretail Cactus Pleco and remains separate from L407, displayed as Lyretail Pleco, which is an *Acanthicus* allocation. L395 retains the *Panaqolus nix* identification with locality-linked trade provenance noted.
 
-**Profile quality:** Each profile has common-name-first identification, the ten distinct Feeding fields, twelve research sections, bottom-only References, a community verdict and reason, unresolved research items, and an explicit statement that current South African legal/import status is unverified. Conflicting size and temperature reports are retained rather than averaged or guessed. L406 is marked **No** for routine community stocking because specialist sources report an adult size exceeding 40 cm and a roughly 200 cm aquarium requirement. No images were marked cleared; no new catalogue rows, water-type assignments, image clearances or inventory counts were changed. The existing L401 record was given the common name Yellow Zebra Pleco, with its former label retained as a searchable alias.
+**Profile quality:** Each profile has common-name-first identification, the ten distinct Feeding fields, twelve research sections, bottom-only References, a community verdict and reason, unresolved research items, and an explicit statement that current South African legal/import status is unverified. Conflicting size and temperature reports are retained rather than averaged or guessed. L406 is marked **No** for routine community stocking because size references range from over 40 cm to approximately 80–100 cm total length, with specialist-scale housing requirements. No images were marked cleared; no new catalogue rows, water-type assignments, image clearances or inventory counts were changed. The existing L401 record was given the common name Yellow Zebra Pleco, with its former label retained as a searchable alias.
 
 **Status:** Implemented on the working branch; regression, type-check, build, deployment and live verification are pending. Do not count this batch as deployed or verified until those checks pass.
 
