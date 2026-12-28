@@ -54,6 +54,7 @@ const FISH_PREVIEW_RECORDS_SOURCE: Pick<FishPreviewRecord, 'id' | 'commonName' |
   imageCredit: 'Holger Krisp',
   imageLicense: 'CC BY 3.0',
 
+  imageStatus: 'needs_review',
   group: 'Livebearers',
   subcategory: 'Common Guppy',
 
@@ -68,6 +69,7 @@ const FISH_PREVIEW_RECORDS_SOURCE: Pick<FishPreviewRecord, 'id' | 'commonName' |
   imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Neonsalmler_Paracheirodon_innesi.jpg',
   imageCredit: 'Holger Krisp',
   imageLicense: 'CC BY 3.0',
+  imageStatus: 'needs_review',
   group: 'Tetras',
   subcategory: 'Tetras',
 
@@ -82,6 +84,7 @@ const FISH_PREVIEW_RECORDS_SOURCE: Pick<FishPreviewRecord, 'id' | 'commonName' |
   imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Bettasplendens.jpg',
   imageCredit: 'Funfood',
   imageLicense: 'CC BY-SA 3.0',
+  imageStatus: 'needs_review',
   group: 'Bettas',
   subcategory: 'Bettas',
 
@@ -97,6 +100,7 @@ const FISH_PREVIEW_RECORDS_SOURCE: Pick<FishPreviewRecord, 'id' | 'commonName' |
   imageCredit: 'Carlosar',
   imageLicense: 'CC BY-SA 3.0',
 
+  imageStatus: 'needs_review',
   group: 'Livebearers',
   subcategory: 'Livebearers',
 
@@ -112,6 +116,7 @@ const FISH_PREVIEW_RECORDS_SOURCE: Pick<FishPreviewRecord, 'id' | 'commonName' |
   imageCredit: 'Azul',
   imageLicense: 'Copyrighted free use (Commons file page)',
 
+  imageStatus: 'permission_required',
   group: 'Danios',
   subcategory: 'Danios',
 
@@ -142,6 +147,7 @@ const FISH_PREVIEW_RECORDS_SOURCE: Pick<FishPreviewRecord, 'id' | 'commonName' |
   imageCredit: 'Jakub Friedl',
   imageLicense: 'CC BY-SA 3.0',
 
+  imageStatus: 'needs_review',
   group: 'Barbs',
   subcategory: 'Barbs',
 
