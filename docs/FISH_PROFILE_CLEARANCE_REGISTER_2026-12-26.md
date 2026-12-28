@@ -660,11 +660,11 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Simorum betta** — *Betta simorum* · Other freshwater fish · Freshwater · `betta-simorum`
 - **Splash tetra** — *Copella arnoldi* · Other freshwater fish · Freshwater · `copella-arnoldi`
 - **Spotted blue-eye** — *Pseudomugil gertrudae* · Other freshwater fish · Freshwater · `pseudomugil-gertrudae`
-- **Spotted headstander** — *Chilodus punctatus* · Other freshwater fish · Water type to confirm · `chilodus-punctatus`
+- **Spotted headstander** — *Chilodus punctatus* · Other freshwater fish · Freshwater · `chilodus-punctatus`
 - **Spotted scat** — *Scatophagus argus* · Other freshwater fish · Freshwater, Brackish, Marine · `scatophagus-argus`
-- **Threadfin rainbowfish** — *Iriatherina werneri* · Other freshwater fish · Water type to confirm · `iriatherina-werneri`
-- **Uberis betta** — *Betta uberis* · Other freshwater fish · Water type to confirm · `betta-uberis`
-- **Yellowfin chalceus** — *Chalceus erythrurus* · Other freshwater fish · Water type to confirm · `chalceus-erythrurus`
+- **Threadfin rainbowfish** — *Iriatherina werneri* · Other freshwater fish · Freshwater · `iriatherina-werneri`
+- **Uberis betta** — *Betta uberis* · Other freshwater fish · Freshwater · `betta-uberis`
+- **Yellowfin chalceus** — *Chalceus erythrurus* · Other freshwater fish · Freshwater · `chalceus-erythrurus`
 - **Yellowtail tetra** — *Alestopetersius caudalis* · Other freshwater fish · Freshwater · `alestopetersius-caudalis`
 - **Abacaxis Bristlenose** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l481`
 - **Adonis pleco** — *Acanthicus adonis* · Plecos & suckermouth catfish · Freshwater · `acanthicus-adonis`
@@ -1198,16 +1198,16 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Dwarf pea puffer** — *Carinotetraodon travancoricus* · Puffers · Freshwater · `carinotetraodon-travancoricus`
 - **Figure-eight puffer** — *Dichotomyctere ocellatus* · Puffers · Freshwater, Brackish · `dichotomyctere-ocellatus`
 - **Green spotted puffer** — *Dichotomyctere nigroviridis* · Puffers · Freshwater, Brackish · `dichotomyctere-nigroviridis`
-- **Red rainbowfish (salmon-red rainbowfish)** — *Glossolepis incisa* · Rainbowfish · Water type to confirm · `glossolepis-incisus`
+- **Red rainbowfish (salmon-red rainbowfish)** — *Glossolepis incisa* · Rainbowfish · Freshwater · `glossolepis-incisus`
 - **Spotted Raphael catfish** — *Agamyxis pectinifrons* · Raphael & talking catfish · Freshwater · `agamyxis-pectinifrons`
-- **Cheeya rasbora** — *Brevibora cheeya* · Rasboras · Water type to confirm · `brevibora-cheeya`
-- **Dwarf rasbora** — *Boraras maculatus* · Rasboras · Water type to confirm · `boraras-maculatus`
+- **Cheeya rasbora** — *Brevibora cheeya* · Rasboras · Freshwater · `brevibora-cheeya`
+- **Dwarf rasbora** — *Boraras maculatus* · Rasboras · Freshwater · `boraras-maculatus`
 - **Lambchop rasbora** — *Trigonostigma espei* · Rasboras · Freshwater · `trigonostigma-espei`
 - **Phoenix rasbora** — *Boraras merah* · Rasboras · Freshwater · `boraras-merah`
 - **Silver moony** — *Monodactylus argenteus* · Scats and monos · Freshwater, Brackish, Marine · `monodactylus-argenteus`
 - **Spotbanded scat** — *Selenotoca multifasciata* · Scats and monos · Brackish, Marine · `selenotoca-multifasciata`
-- **Black skirt tetra** — *Gymnocorymbus ternetzi* · Tetras · Water type to confirm · `gymnocorymbus-ternetzi`
-- **Blue tetra** — *Boehlkea fredcochui* · Tetras · Water type to confirm · `boehlkea-fredcochui`
+- **Black skirt tetra** — *Gymnocorymbus ternetzi* · Tetras · Freshwater · `gymnocorymbus-ternetzi`
+- **Blue tetra** — *Boehlkea fredcochui* · Tetras · Freshwater · `boehlkea-fredcochui`
 - **Buenos Aires tetra** — *Psalidodon anisitsi* · Tetras · Freshwater · `psalidodon-anisitsi`
 - **Colombian tetra** — *Hyphessobrycon columbianus* · Tetras · Freshwater · `hyphessobrycon-columbianus`
 - **Congo tetra** — *Phenacogrammus interruptus* · Tetras · Freshwater · `phenacogrammus-interruptus`
