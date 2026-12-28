@@ -47,7 +47,6 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_06: Record<string, Draft> = {
     unresolved: ['Verify a dependable captive lifespan range.', 'Confirm GH/KH/TDS tolerances beyond the published GH range.', 'Establish long-term adult housing needs for breeding groups.', 'Check current South African import, possession and invasive-species requirements.'],
     sources: [
       { label: 'Seriously Fish — Nimbochromis venustus', url: 'https://www.seriouslyfish.com/species/nimbochromis-venustus' },
-      { label: 'FishBase — Nimbochromis venustus', url: 'https://www.fishbase.se/summary/SpeciesSummary.php?id=7667' }
     ],
     appliedResearchNotes: notes(
       'Giraffe cichlid — Nimbochromis venustus (Boulenger, 1908); Lake Malawi endemic. Also called giraffe hap or venustus. Predatory ambush cichlid; do not confuse with other spotted Malawi haps.',
@@ -145,7 +144,6 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_06: Record<string, Draft> = {
     unresolved: ['Verify a dependable captive lifespan range.', 'Confirm precise fry growth and feeding schedule beyond the initial foods.', 'No universal KH or TDS target is established.', 'Verify current Sri Lankan export rules and South African import requirements for the source stock.'],
     sources: [
       { label: 'Seriously Fish — Puntius titteya', url: 'https://www.seriouslyfish.com/species/puntius-titteya' },
-      { label: 'FishBase — Puntius titteya', url: 'https://www.fishbase.se/summary/Puntius-titteya.html' }
     ],
     appliedResearchNotes: notes(
       'Cherry barb — Puntius titteya Deraniyagala, 1929. Historical names include Barbus titteya and Capoeta titteya. Native to Sri Lanka’s southwestern wet-zone river basins; albino and super-red forms are ornamental strains.',
@@ -209,7 +207,6 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_06: Record<string, Draft> = {
     unresolved: ['Verify a dependable captive lifespan range.', 'Resolve the identity of commercially farmed ornamental forms.', 'Confirm exact captive fry feeding frequency and growth schedule.', 'No universal KH or TDS target is established.', 'Check current South African import and invasive-species requirements.'],
     sources: [
       { label: 'Seriously Fish — Puntigrus tetrazona', url: 'https://www.seriouslyfish.com/species/puntigrus-tetrazona/' },
-      { label: 'FishBase — Puntigrus tetrazona', url: 'https://www.fishbase.se/summary/Puntigrus-tetrazona.html' }
     ],
     appliedResearchNotes: notes(
       'Tiger barb — Puntigrus tetrazona (Bleeker, 1855). Historical names include Barbus tetrazona and Puntius tetrazona. Commercial “tiger barbs” can include strains of uncertain identity.',
@@ -338,7 +335,6 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_06: Record<string, Draft> = {
     unresolved: ['Verify a dependable captive lifespan range.', 'Confirm locality-specific water requirements and captive breeding conditions.', 'Find reliable egg counts, incubation period and fry first-food schedule.', 'No universal KH or TDS target is established.', 'Check current South African import and possession requirements.'],
     sources: [
       { label: 'Seriously Fish — Apistogramma agassizii', url: 'https://www.seriouslyfish.com/species/apistogramma-agassizii/' },
-      { label: 'FishBase — Apistogramma agassizii', url: 'https://www.fishbase.se/summary/Apistogramma-agassizii.html' }
     ],
     appliedResearchNotes: notes(
       'Agassiz’s dwarf cichlid — Apistogramma agassizii (Steindachner, 1875). Historical names include Apistogramma parva and Geophagus agassizii. Locality forms vary; retain collection data and avoid casual mixing.',
