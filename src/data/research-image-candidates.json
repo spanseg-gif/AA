@@ -1941,5 +1941,27 @@
     "imageTargetScientificName": "Pterophyllum altum",
     "imageReviewedAt": "2026-12-28",
     "imageNotes": "Commons description identifies a group of Pterophyllum altum; original Flickr source and Jeff Kubina attribution are recorded. CC BY-SA 2.0. Provisional exact-taxon group photograph; visual comparison and final authorisation remain pending."
+  },
+  "dawkinsia-filamentosa": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Dawkinsia_filamentosa.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Dawkinsia_filamentosa.jpg",
+    "imageCredit": "Sajan. S",
+    "imageLicense": "CC BY 3.0",
+    "imageStatus": "needs_review",
+    "imageMatchType": "exact",
+    "imageTargetScientificName": "Dawkinsia filamentosa",
+    "imageReviewedAt": "2026-12-28",
+    "imageNotes": "Commons file description identifies Dawkinsia filamentosa from India; creator Sajan. S; CC BY 3.0. The current file is 640 × 283 pixels and its file history records a watermark-removal edit. Provisional exact-taxon candidate only; inspect image quality and identity visually before authorisation."
+  },
+  "betta-splendens": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bettasplendens.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Bettasplendens.jpg",
+    "imageCredit": "Funfood",
+    "imageLicense": "CC0 1.0 (also offered under CC BY-SA 3.0)",
+    "imageStatus": "needs_review",
+    "imageMatchType": "exact",
+    "imageTargetScientificName": "Betta splendens",
+    "imageReviewedAt": "2026-12-28",
+    "imageNotes": "Commons file description identifies Betta splendens in a home aquarium; creator Funfood. The uploader explicitly offers CC0 1.0 as a selectable reuse licence (also CC BY-SA 3.0). Provisional exact-taxon candidate only; visual comparison and final authorisation remain pending."
   }
 }

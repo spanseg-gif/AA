@@ -41,3 +41,26 @@
 - Live UI observation from the #1942 Chromium check: the published shell still exposes a `DEVELOPMENT PREVIEW · Work in progress` label and extra Chemistry navigation item. These are separate UI discrepancies and should be corrected in a dedicated UI pass.
 
 **Status:** Image candidates implemented; deployment and rendered-image verification pending.
+
+
+## GitHub-only image inventory reconciliation — 28 December 2026
+
+A fresh canonical-ID reconciliation was run against the bounded `Complete fish inventory` section and the current `src/data/research-image-candidates.json` registry:
+
+- Active canonical fish inventory: **830 unique IDs** and **830 unique common-name titles**.
+- Image-candidate registry: **178 records**; only **47 keys** match an active canonical fish ID. The other **131 unmatched keys** are excluded from current catalogue coverage and must not be counted as allocated fish images.
+- Among the 47 canonical matches: **26 marked cleared**, **19 marked needs_review**, and **2 lookalikes pending individual authorisation**.
+- **783 canonical fish IDs have no matching image-candidate record** in this registry.
+- These are registry-state counts, not proof that image URLs load or that rendered images have passed visual review. The 26 cleared records also retain their existing identity/metadata constraints; no new clearance is implied by this reconciliation.
+
+
+## Image-source discovery batch 03 — 28 December 2026
+
+Two further exact-taxon photo candidates have been added to the GitHub image registry:
+
+- **Filament barb** — *Dawkinsia filamentosa* · `dawkinsia-filamentosa` · Sajan. S · CC BY 3.0 · Wikimedia Commons. Status: `needs_review`. The source file is only 640 × 283 pixels and its file history records a watermark-removal edit; inspect quality and identity before authorisation.
+- **Siamese fighting fish (Betta)** — *Betta splendens* · `betta-splendens` · Funfood · CC0 1.0 selected (the uploader also offers CC BY-SA 3.0) · Wikimedia Commons. Status: `needs_review`. Visual comparison and final authorisation remain pending.
+
+No image was allocated for **Assimilis barb**, **Border barb**, **Eight-band barb**, or **Eight-banded false barb** in this pass. The available Assimilis crop has unknown original authorship; the Border barb FishBase image retains photographer copyright; and the available Eight-banded false barb FishBase images are CC BY-NC 4.0, which is not a safe general-purpose choice for a project with possible future commercial use. The Borneo Convict barb retail image did not expose a verifiable reuse licence. These sources remain research references only, not app image assets.
+
+**Status:** two provisional exact-taxon candidates added; neither is cleared. No image-render verification is claimed. The next deploy must pass build, catalogue regression, Pages publication, live commit/bundle checks and image URL/render checks before the changes are marked deployed and verified.

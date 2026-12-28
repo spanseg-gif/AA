@@ -1793,3 +1793,26 @@ The catalogue now supports an explicit lookalike record using `imageMatchType: l
 Three additional exact-taxon photo candidates have been added to the GitHub image registry: **Melon barb** (*Haludaria fasciata*; Irvin calicut, CC BY-SA 4.0), **Tiger barb** (*Puntigrus tetrazona*; source caption uses the former combination *Puntius tetrazona*; André Karwath, CC BY-SA 2.5), and **Rainbow cichlid** (*Herotilapia multispinosa*; Klaus Rudloff, CC BY-SA 4.0). All three are provisional `needs_review` records and are not cleared. The candidate for **Filament barb** (*Dawkinsia filamentosa*) was rejected because the Commons file history identifies the current image as watermarked. The **Betta** photo was already present in the preview source and was not duplicated in the registry.
 
 **Reconciled image checkpoint:** 88 unique canonical fish IDs have sourced image records: 51 cleared, 34 exact-taxon provisional visual-review candidates, 2 lookalikes pending individual comparison and authorisation, and 1 permission-required. 742 of the 830 canonical fish still have no sourced image candidate. These counts track source assignment, not proof of live loading or user authorisation. The latest image allocation and regression-count correction are awaiting CI and live verification.
+
+
+## GitHub-only image inventory reconciliation — 28 December 2026
+
+A fresh canonical-ID reconciliation was run against the bounded `Complete fish inventory` section and the current `src/data/research-image-candidates.json` registry:
+
+- Active canonical fish inventory: **830 unique IDs** and **830 unique common-name titles**.
+- Image-candidate registry: **178 records**; only **47 keys** match an active canonical fish ID. The other **131 unmatched keys** are excluded from current catalogue coverage and must not be counted as allocated fish images.
+- Among the 47 canonical matches: **26 marked cleared**, **19 marked needs_review**, and **2 lookalikes pending individual authorisation**.
+- **783 canonical fish IDs have no matching image-candidate record** in this registry.
+- These are registry-state counts, not proof that image URLs load or that rendered images have passed visual review. The 26 cleared records also retain their existing identity/metadata constraints; no new clearance is implied by this reconciliation.
+
+
+## Image-source discovery batch 03 — 28 December 2026
+
+Two further exact-taxon photo candidates have been added to the GitHub image registry:
+
+- **Filament barb** — *Dawkinsia filamentosa* · `dawkinsia-filamentosa` · Sajan. S · CC BY 3.0 · Wikimedia Commons. Status: `needs_review`. The source file is only 640 × 283 pixels and its file history records a watermark-removal edit; inspect quality and identity before authorisation.
+- **Siamese fighting fish (Betta)** — *Betta splendens* · `betta-splendens` · Funfood · CC0 1.0 selected (the uploader also offers CC BY-SA 3.0) · Wikimedia Commons. Status: `needs_review`. Visual comparison and final authorisation remain pending.
+
+No image was allocated for **Assimilis barb**, **Border barb**, **Eight-band barb**, or **Eight-banded false barb** in this pass. The available Assimilis crop has unknown original authorship; the Border barb FishBase image retains photographer copyright; and the available Eight-banded false barb FishBase images are CC BY-NC 4.0, which is not a safe general-purpose choice for a project with possible future commercial use. The Borneo Convict barb retail image did not expose a verifiable reuse licence. These sources remain research references only, not app image assets.
+
+**Status:** two provisional exact-taxon candidates added; neither is cleared. No image-render verification is claimed. The next deploy must pass build, catalogue regression, Pages publication, live commit/bundle checks and image URL/render checks before the changes are marked deployed and verified.
