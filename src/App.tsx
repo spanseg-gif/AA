@@ -509,7 +509,7 @@ function App() {
         </button>
         <button className="brand" onClick={() => navigate('Home')} aria-label="Aquarium Adventures home">
           <span className="brand-mark"><img src="/AA/brand/aquarium-adventure-icon.svg" alt="" /></span>
-          <span className="brand-copy"><strong>Aquarium Adventure</strong><small>Your Addiction, Our Solution</small></span>
+          <span className="brand-copy"><strong>Aquarium Adventure</strong><small>Your addiction. Our solution.</small></span>
         </button>
         <span className="topbar-note">DEVELOPMENT PREVIEW · Work in progress</span>
         <button className="topbar-search" onClick={() => navigate('AI Search')}><Search size={16} /> AI Search</button>
@@ -548,7 +548,7 @@ function App() {
                   <span className="eyebrow"><Sparkles size={14} /> A HEALTHIER AQUARIUM STARTS HERE</span>
                   <h1>Make every tank<br /><em>a thriving world.</em></h1>
                   <p>Explore aquatic life, understand its needs, and make more confident choices for your aquarium.</p>
-                  <span className="welcome-slogan">Your Addiction, Our Solution</span>
+                  <span className="welcome-slogan">Your addiction. Our solution.</span>
                   <button className="primary-button" onClick={() => document.getElementById('home-water-section')?.scrollIntoView({ behavior: 'smooth', block: 'start' })}>Explore the catalogue <ChevronRight size={17} /></button>
                 </div>
               </section>
@@ -1445,7 +1445,7 @@ function App() {
 
             </section>
           )}
-          <footer><strong className="footer-brand">Aquarium Adventure</strong><span className="footer-slogan">Your Addiction, Our Solution</span><span className="footer-meta">© Aquarium Adventure <span>•</span> GitHub development preview — catalogue records and personal data are not connected yet.</span></footer>
+          <footer><strong className="footer-brand">Aquarium Adventure</strong><span className="footer-slogan">Your addiction. Our solution.</span><span className="footer-meta">© Aquarium Adventure <span>•</span> GitHub development preview — catalogue records and personal data are not connected yet.</span></footer>
         </main>
       </div>
       {authOpen && <div className="auth-modal-backdrop" role="presentation" onClick={() => setAuthOpen(false)}><div className="auth-modal" role="dialog" aria-modal="true" aria-label="Sign in to Aquarium Adventures" onClick={event => event.stopPropagation()}><AuthPanel onClose={() => setAuthOpen(false)} /></div></div>}
