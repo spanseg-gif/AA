@@ -9,6 +9,7 @@ const catalogue = fs.readFileSync(path.join(root, 'src/data/aquarium-catalog.ts'
 const researchCatalogue = fs.readFileSync(path.join(root, 'src/data/catalogue-research.ts'), 'utf8');
 const app = fs.readFileSync(path.join(root, 'src/App.tsx'), 'utf8');
 const data = fs.readFileSync(path.join(root, 'src/data/fish-research-profiles.ts'), 'utf8');
+const freshwaterBatch03 = fs.readFileSync(path.join(root, 'src/data/freshwater-fish-research-batch-03.ts'), 'utf8');
 const brackishBatch02 = fs.readFileSync(path.join(root, 'src/data/brackish-fish-research-batch-02.ts'), 'utf8');
 const brackishBatch03 = fs.readFileSync(path.join(root, 'src/data/brackish-fish-research-batch-03.ts'), 'utf8');
 const brackishBatch05 = fs.readFileSync(path.join(root, 'src/data/brackish-fish-research-batch-05.ts'), 'utf8');
@@ -558,7 +559,7 @@ test('brackish and estuarine batch 16 contains ten unique research drafts with t
     assert.ok(data.includes("'" + id + "': {"), 'Missing research profile: ' + id);
   }
   for (const label of ['Adult feeding frequency','Juvenile feeding frequency','Fry feeding frequency','Suitable food types','Feeding behaviour and method','Portion sizes','Feeding access in community aquariums','Leftover food and removal','Signs of underfeeding','Signs of overfeeding']) {
-    assert.ok(data.includes(label), 'Missing required feeding field: ' + label);
+    assert.ok(freshwaterBatch03.includes(label), 'Missing required feeding field: ' + label);
   }
 });
 
@@ -787,14 +788,14 @@ test('Freshwater research batch 03 connects ten existing cichlid identities with
   const ids = ['pterophyllum-scalare','cyphotilapia-gibberosa','aulonocara-stuartgranti','etroplus-suratensis','cyphotilapia-frontosa','rocio-octofasciata-trade-archocentrus','copadichromis-borleyi','cyprichromis-leptosoma-kitumba','amphilophus-lyonsi','dimidiochromis-compressiceps'];
   for (const id of ids) {
     assert.ok(entries.some(entry => entry.id === id), 'Missing existing catalogue identity ' + id);
-    assert.ok(data.includes("'" + id + "': profile('" + id + "'"), 'Missing Batch 03 profile ' + id);
+    assert.ok(freshwaterBatch03.includes("'" + id + "': profile('" + id + "'"), 'Missing Batch 03 profile ' + id);
     assert.ok(data.includes("FISH_RESEARCH_PROFILES['" + id + "']") || data.includes("FRESHWATER_FISH_RESEARCH_BATCH_03"), 'Batch 03 is not connected to live profiles');
   }
   for (const label of ['Adult feeding frequency:','Juvenile feeding frequency:','Fry feeding frequency:','Suitable food types:','Feeding behaviour and method:','Portion sizes:','Feeding access in community aquariums:','Leftover food and removal:','Signs of underfeeding:','Signs of overfeeding:']) {
     assert.ok(data.includes(label), 'Missing required feeding field: ' + label);
   }
-  assert.ok(data.includes('Cyphotilapia frontosa') && data.includes('Cyphotilapia gibberosa'), 'Frontosa and Gibberosa must remain distinct');
-  assert.ok(data.includes('Amphilophus lyonsi') && data.includes('Endangered'), 'Lyons’ cichlid conservation safeguard must remain');
+  assert.ok(freshwaterBatch03.includes('Cyphotilapia frontosa') && freshwaterBatch03.includes('Cyphotilapia gibberosa'), 'Frontosa and Gibberosa must remain distinct');
+  assert.ok(freshwaterBatch03.includes('Amphilophus lyonsi') && freshwaterBatch03.includes('Endangered'), 'Lyons’ cichlid conservation safeguard must remain');
   assert.ok(catalogue.includes("'cyprichromis-leptosoma-kitumba': ['Kitumba sardine cichlid', 'Sardine cichlid (Kitumba)']"), 'Kitumba locality aliases missing');
   assert.ok(!catalogue.includes("'cyphotilapia-gibberosa': ['Frontosa'"), 'Do not alias C. gibberosa as a duplicate Frontosa identity');
 });
