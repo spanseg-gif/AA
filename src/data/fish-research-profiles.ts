@@ -6719,10 +6719,6 @@ FISH_RESEARCH_PROFILES["pleco-l402"] = createPlecoResearchDraft({
       "url": "https://www.l-welse.com/reviewpost/showproduct.php/product/706"
     },
     {
-      "label": "Welsfans — L-number database",
-      "url": "https://www.suedamerikafans.de/en/wels-datenbank/"
-    },
-    {
       "label": "AquaInfo — L-number and LDA-number explanation",
       "url": "https://aquainfo.nl/en/l-numbers-and-lda-numbers-the-explanation/"
     }
@@ -6770,14 +6766,6 @@ FISH_RESEARCH_PROFILES["pleco-l403"] = createPlecoResearchDraft({
       "label": "Seriously Fish — Panaqolus sp. L403",
       "url": "https://www.seriouslyfish.com/species/peckoltia-sp-l403/"
     },
-    {
-      "label": "Panaqolus.at — Panaqolus sp. Anapu L403",
-      "url": "https://www.panaqolus.at/fisch/panaqolus-sp-anapu-l-403/"
-    },
-    {
-      "label": "Garnelio — L403 captive-bred husbandry account",
-      "url": "https://www.garnelio.de/en/l403-panoqolus-sp.-dnz-4-5-cm"
-    }
   ],
   "feedingNotes": [
     "Adult feeding frequency: Offer a measured daily feeding as a practical starting point, with continuous access to suitable driftwood.",
@@ -6907,7 +6895,7 @@ FISH_RESEARCH_PROFILES["pleco-l406"] = createPlecoResearchDraft({
   "breeding": "No verified L406-specific captive breeding protocol, clutch size, incubation or fry-rearing schedule was found.",
   "communitySuitability": {
     "verdict": "No",
-    "reason": "Not suitable for routine community aquariums. Its reported adult size above 40 cm, predatory feeding tendency, substantial bioload and specialist-scale footprint create serious risks for smaller fish and invertebrates. Only consider in a purpose-built, very large specialist system after identity and adult requirements are confirmed."
+    "reason": "Not suitable for routine community aquariums. Reported adult sizes range from over 40 cm to approximately 80–100 cm, alongside a predatory feeding tendency, substantial bioload and specialist-scale footprint. These create serious risks for smaller fish and invertebrates. Only consider in a purpose-built, very large specialist system after identity and adult requirements are confirmed."
   },
   "southAfricaLegal": "Current South African import, possession, transport and invasive-species status has not been verified. Check current requirements before acquisition or movement; never release aquarium fish.",
   "unresolved": [
