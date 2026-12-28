@@ -1088,5 +1088,5 @@ test('all attributed fish image candidates are included in the catalogue review 
   assert.match(app, /species identity and photo quality not yet confirmed/);
   assert.match(app, /No rights reserved/);
   assert.match(app, /reviewLabel && !compact/);
-  assert.match(css, /\\.fish-photo-slot-compact img\\{[^}]*height:50px/);
+  assert.match(css, /\.fish-photo-slot-compact img\{[^}]*height:50px/);
 });
