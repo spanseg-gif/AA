@@ -1725,3 +1725,14 @@ All three remain `needs_review`. The file pages identify the relevant taxa and p
 - **Images and legal clearance:** no image was assigned or cleared by this batch. South African legal/import status remains unverified where stated.
 - **Status:** **Completed & verified.** GitHub Actions workflow [#1991](https://github.com/spanseg-gif/AA/actions/runs/52271157931) passed regression/catalogue tests, TypeScript check, production build, GitHub Pages publication, live inventory and deployed-commit verification, and Chromium rendering. Verified deployed main commit: `b2db4daa7099f85bc2ea2f49a60ef31caeeac98b`.
 
+
+
+## 28 December 2026 — Pleco research batch 2 (pending verification)
+
+- **Canonical inventory:** 828 fish rows; freshwater 741, brackish 93, marine 58, and 54 awaiting water-type confirmation (water assignments can overlap).
+- **Pleco inventory:** 525 canonical listings; 256 connected research profiles; 269 without a connected profile.
+- **Ten profiles applied:** L292, L293, L308, L311, L515, L146, L461, L462, L472 and LDA41.
+- **Identity safeguards:** L292/L293 remain distinct; L308 is not confused with L289; L311 is not automatically identified as *Hypostomus roseopunctatus*; L146 remains *Peckoltichthys cf. bachi*; L461/L462 remain separate mountain-stream locality identities; L472 remains separate from L165; LDA41 uses a descriptive common name because no established common name was verified.
+- **Visible progress card:** corrected to the current 828/741/525/256/269 counts and current operational status.
+- **Status:** **Implemented not yet verified.** Regression tests, type-check/build, GitHub Pages publication and live Chromium verification are pending for this second batch.
+
