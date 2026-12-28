@@ -10614,3 +10614,296 @@ FISH_RESEARCH_PROFILES["pleco-lda41"] = createPlecoResearchDraft({
     "Remove uneaten foods promptly and maintain clean, oxygen-rich water."
   )
 });
+
+
+// Pleco research batch — third ten canonical identities (28 December 2026).
+FISH_RESEARCH_PROFILES["pleco-lda78"] = createPlecoResearchDraft({
+  id: "pleco-lda78", reviewedOn: "2026-12-28",
+  identification: "Spotted Peckoltia — *Peckoltia brevis* (La Monte, 1935), LDA78. This is the Brazilian species described from the Purus and Juruá systems and recorded farther west into the upper Ucayali drainage. Do not merge it with L205: L-Welse explicitly distinguishes L205 from *P. brevis* by head spotting and colour pattern, despite some older aquarium sources grouping them.",
+  adultSizeAndFootprint: "ScotCat and Aquarium Glaser report approximately 12 cm total length; some trade care sheets give 13 cm. An 80–100 cm aquarium is a cautious minimum reference, with several caves and a broad bottom area.",
+  originAndHabitat: "Recorded from the Rio Purus and Rio Juruá in Brazil and the middle to upper Ucayali drainage. It spends much of the day in caves, among roots and under leaf litter, and becomes more active at dusk and night.",
+  waterAndStability: "ScotCat reports 22–26°C and pH 6.0–7.2. Some captive-care sources give 25–29°C and pH 6.0–7.4. Preserve the difference; hardness, GH, KH and TDS targets are not established. Maintain stable, clean, well-oxygenated freshwater.",
+  flowOxygenSubstrate: "Provide sand or fine gravel, leaf litter, driftwood and several snug caves. Allow biofilm and aufwuchs to develop on wood and stone. Moderate circulation and clean water are appropriate; exact current requirements vary by source locality.",
+  socialBehaviour: "Generally peaceful toward unrelated fish but territorial around preferred shelters; ScotCat notes that males may spar if caves are limited. Usually best kept singly or as a compatible pair unless a larger footprint and multiple caves are available.",
+  dietAndHealth: "Omnivorous and not an efficient algae-cleaning fish. It grazes biofilm and aufwuchs but needs regular supplementary plant and animal foods, including quality sinking foods and suitable frozen/live invertebrates. Provide leaf litter and wood as habitat and grazing surfaces.",
+  lifespanGrowthSourcing: "Captive lifespan and growth curve are not established. The species is assessed as Least Concern by IUCN 2023, but wild-caught locality should be recorded because populations vary in colour. L205 is a separate trade identity in specialist references. South African legal status is unverified.",
+  breeding: "Peckoltia are cave spawners and LDA78 has been bred in captivity in hobby reports. The male guards eggs in a cave; reliable LDA78-specific clutch size, incubation and fry-rearing intervals were not verified.",
+  communitySuitability: { verdict: "Conditional", reason: "Suitable with peaceful fish in a mature, stable aquarium when caves and bottom feeding are not monopolised. Keep it separate from L205 identity and avoid mixing uncertain Peckoltia forms if maintaining pure locality lines." },
+  southAfricaLegal: legalPending,
+  unresolved: ["Confirm the full western distribution and whether all trade populations are conspecific.", "Resolve the different captive temperature recommendations.", "Verify long-term lifespan and LDA78-specific fry development.", "Check current South African import and possession requirements."],
+  sources: [
+    { label: "ScotCat — Peckoltia brevis / LDA78", url: "https://www.scotcat.com/loricariidae/peckoltia_brevis.htm" },
+    { label: "Aquarium Glaser — Peckoltia brevis / LDA78", url: "https://www.aquariumglaser.de/en/10-catfishes/peckoltia-brevis-lda-78-2/" },
+    { label: "L-Welse — Peckoltia brevis and distinction from L205", url: "https://www.l-welse.com/reviewpost/showproduct.php/product/1563/cat/all" },
+    { label: "My-Fish — Peckoltia brevis care and L205 distinction", url: "https://my-fish.org/my-fishothek/peckoltia-brevis-purus-zwergschilderwels/" }
+  ],
+  feedingNotes: plecoBatchFeeding(
+    "Varied omnivore foods with plant and animal components, including sinking prepared foods and suitable frozen or live invertebrates; provide biofilm and aufwuchs.",
+    "No measured daily ration is published; offer modest regular meals and monitor body condition.",
+    "Growing fish need regular access to appropriately sized sinking foods and biofilm; exact juvenile intervals are not established.",
+    "No precise LDA78 fry first-food schedule was verified.",
+    "Use more than one feeding point if other bottom-dwellers are present; keep shelter access open.",
+    "Remove uneaten foods and siphon debris from leaf litter and caves without stripping all established biofilm."
+  )
+});
+
+FISH_RESEARCH_PROFILES["pleco-l354"] = createPlecoResearchDraft({
+  id: "pleco-l354", reviewedOn: "2026-12-28",
+  identification: "Brick Pleco — *Spectracanthicus zuanoni* (Chamon & Rapp Py-Daniel, 2014), L354. Some specialist databases use the combination *Oligancistrus zuanoni*; aquarium sources describe *Spectracanthicus* and *Oligancistrus* as alternative generic placements. L354 is the same described species as L20, with larger pale markings in the L354 locality form.",
+  adultSizeAndFootprint: "Welsfans reports approximately 20 cm total length and recommends a 150 cm aquarium. This is a large, strong fish; provide a broad base and secure rock shelters.",
+  originAndHabitat: "Recorded from the Rio Iriri and middle Rio Xingu near Altamira in Pará, Brazil. It is associated with clearwater, shallow areas under stones in strong current.",
+  waterAndStability: "Welsfans reports 26–30°C and pH 5.0–7.0. GH, KH and TDS targets are not established. Maintain stable, clean, strongly oxygenated freshwater.",
+  flowOxygenSubstrate: "Needs strong current, high oxygen and excellent water quality. Use smooth, stable rocks and large secure shelters; keep the substrate free of trapped organic waste.",
+  socialBehaviour: "Adult sailfin loricariids can defend preferred rock and cave sites. Reliable L354-specific group-size data are limited; provide separate retreats and avoid crowding it with other territorial bottom-dwellers.",
+  dietAndHealth: "Welsfans classifies the species as omnivorous. Aquarium Glaser warns against a diet excessively rich in protein because long-term overfeeding may cause liver damage. Use varied sinking foods with plant and animal components, not an all-meat diet.",
+  lifespanGrowthSourcing: "Captive lifespan and growth curve are not established. L354 is a described species and should not be treated as an undescribed cf. form; the L20/L354 trade labels represent locality patterns of the same species. South African import and possession status is unverified.",
+  breeding: "No dependable L354-specific captive spawning and fry-rearing protocol was verified. Do not assume the breeding status of the L20 locality form is identical without records.",
+  communitySuitability: { verdict: "No", reason: "Its approximately 20 cm adult size, 150 cm tank reference and strong-flow, high-oxygen requirements make it unsuitable for ordinary community aquariums." },
+  southAfricaLegal: legalPending,
+  unresolved: ["Track current generic placement between *Spectracanthicus* and *Oligancistrus*.", "Verify adult size and long-term tank footprint.", "Establish L354-specific breeding and fry-rearing evidence.", "Check current South African import and possession requirements."],
+  sources: [
+    { label: "Welsfans — Spectracanthicus/Oligancistrus zuanoni L354", url: "https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=445" },
+    { label: "Aquarium Glaser — Spectracanthicus (= Oligancistrus) zuanoni L354", url: "https://www.aquariumglaser.de/en/10-catfishes/spectracanthicus-oligancistrus-zuanoni-l-354-2/" },
+    { label: "Südamerikafans — Xingu rapids fish and L20/L354 records", url: "https://www.suedamerikafans.de/en/wels-datenbank/wels-literatur-quellen-details/?db_link_limit=&meta=&quelle=6999" }
+  ],
+  feedingNotes: plecoBatchFeeding(
+    "Varied omnivore sinking foods with both vegetable and animal components; avoid a diet excessively rich in protein.",
+    "No measured L354 daily ration is published; use modest meals and monitor body condition and waste output.",
+    "Growing fish need regular access to appropriately sized sinking foods; juvenile intervals are not established.",
+    "No verified L354 fry first-food schedule was located.",
+    "Distribute food across separate rock shelters where other bottom-dwellers are present.",
+    "Remove uneaten foods promptly and maintain clean, oxygen-rich water to reduce organic load."
+  )
+});
+
+FISH_RESEARCH_PROFILES["pleco-l238"] = createPlecoResearchDraft({
+  id: "pleco-l238", reviewedOn: "2026-12-28",
+  identification: "Brook Pleco — undescribed *Delturus* sp. L238, also catalogued as LDA040. The genus has a flattened head and a pronounced ridge before the adipose fin; both sexes develop bristles around the snout edge.",
+  adultSizeAndFootprint: "ScotCat reports approximately 16 cm total length. A species-specific minimum tank length is not stated in the source; plan for a broad bottom area and plenty of secure hiding places.",
+  originAndHabitat: "Recorded from the Rio Piancó in the São Francisco river system in Brazil. Detailed seasonal habitat and water chemistry measurements are not available.",
+  waterAndStability: "ScotCat reports 25–29°C and pH 6.0–7.5. GH, KH and TDS targets are not established. Maintain stable, clean freshwater with good oxygenation.",
+  flowOxygenSubstrate: "ScotCat explicitly notes that L238 needs current and plenty of hiding places. Provide a flowing-water layout with stable rocks, wood and sheltered crevices.",
+  socialBehaviour: "Reliable group-size and conspecific aggression data are limited. Provide multiple retreats and monitor interactions around preferred hiding sites.",
+  dietAndHealth: "Omnivorous, with a high vegetable content recommended. Offer varied sinking foods, vegetable foods such as cucumber or spinach, and suitable frozen foods. Do not assume it is an algae-only feeder.",
+  lifespanGrowthSourcing: "Captive lifespan and growth curve are not established. L238 and LDA040 are the same allocation; no separate LDA040 canonical record is needed. South African legal and import status is unverified.",
+  breeding: "No reliable L238-specific captive spawning, clutch, parental-care or fry-rearing protocol was verified.",
+  communitySuitability: { verdict: "Conditional", reason: "Can be considered with peaceful fish that tolerate current and well-oxygenated water, provided adequate hiding places and bottom feeding access are available." },
+  southAfricaLegal: legalPending,
+  unresolved: ["Verify adult size and a practical long-term tank footprint.", "Confirm locality-specific temperature and water chemistry.", "Find L238-specific captive breeding and fry-rearing records.", "Check current South African import and possession requirements."],
+  sources: [
+    { label: "ScotCat — Delturus sp. L238 / LDA040", url: "https://www.scotcat.com/loricariidae/delturus_sp_l238.htm" },
+    { label: "Seidel — Back to Nature Guide to L-Catfishes (cited by ScotCat)", url: "https://www.scotcat.com/loricariidae/delturus_sp_l238.htm" }
+  ],
+  feedingNotes: plecoBatchFeeding(
+    "Vegetable-rich sinking foods, suitable vegetable pieces and varied prepared omnivore foods; frozen foods can supplement the diet.",
+    "No measured daily ration is available; offer modest portions and observe intake.",
+    "Growing fish need regular access to appropriately sized vegetable-rich sinking foods; exact intervals are not established.",
+    "No L238 fry first-food protocol was verified.",
+    "Offer food near more than one hiding place so tankmates do not exclude it.",
+    "Remove uneaten vegetables and frozen foods promptly and siphon debris from rocks and crevices."
+  )
+});
+
+FISH_RESEARCH_PROFILES["pleco-lda20"] = createPlecoResearchDraft({
+  id: "pleco-lda20", reviewedOn: "2026-12-28",
+  identification: "Caenosa Peckoltia — *Peckoltia caenosa* Armbruster, 2008, LDA20; LDA21 is listed as the same species allocation in specialist references. Some older databases use *Ancistomus caenosa*, but the 2026 Peckoltia revision retains *Peckoltia caenosa* among the recognised species.",
+  adultSizeAndFootprint: "Welsfans records approximately 20 cm total length and a 120 cm aquarium reference; other aquarium summaries recommend 150 cm. Plan for a large adult with a broad bottom area and secure shelters.",
+  originAndHabitat: "Native to the Llanos region of Venezuela and Colombia. Records include caño Maraca near Guanarito, the Rio Apure, Arauca, Meta and Guárico systems, and associated tributaries and lagoons.",
+  waterAndStability: "Welsfans reports 25–29°C and pH 6.0–8.0. GH, KH and TDS targets are not established. Maintain stable, clean freshwater.",
+  flowOxygenSubstrate: "Species-specific current and substrate data are limited. Provide a spacious aquarium with caves, wood and stable rockwork; avoid assuming a rapid-water requirement from other Peckoltini.",
+  socialBehaviour: "Reliable LDA20 group-size and conspecific aggression data are limited. Provide separate retreats and monitor cave competition, especially between mature fish.",
+  dietAndHealth: "Welsfans classifies the species as omnivorous. Offer varied sinking foods with plant and animal components; do not treat it as an obligate algae eater or wood-eater.",
+  lifespanGrowthSourcing: "Captive lifespan and growth curve are not established. LDA20 and LDA21 are associated with *P. caenosa*; preserve LDA21 as an alias rather than a separate fish. South African import and possession status is unverified.",
+  breeding: "No reliable LDA20-specific captive breeding, clutch, parental-care or fry-rearing protocol was verified in the accessible sources.",
+  communitySuitability: { verdict: "Conditional", reason: "Potentially suitable with peaceful fish in a spacious, stable freshwater aquarium, but its 20 cm adult size and uncertain social requirements mean it should not be treated as a small community pleco." },
+  southAfricaLegal: legalPending,
+  unresolved: ["Confirm whether all LDA20/LDA21 trade fish belong to the same population of *P. caenosa*.", "Verify adult size and long-term footprint.", "Find species-specific diet, lifespan and captive breeding records.", "Check current South African import and possession requirements."],
+  sources: [
+    { label: "Welsfans — Ancistomus/Peckoltia caenosa LDA20", url: "https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=61" },
+    { label: "Practical Fishkeeping — Peckoltia caenosa and LDA20/LDA21 allocation", url: "https://www.practicalfishkeeping.co.uk/fishkeeping-news/two-l-number-peckoltia-get-named/" },
+    { label: "Neotropical Ichthyology — 2026 Peckoltia revision", url: "https://www.ni.bio.br/a-new-species-of-peckoltia-siluriformes-loricariidae-from-the-rapids-of-rio-trombetas-basin-brazil/" }
+  ],
+  feedingNotes: plecoBatchFeeding(
+    "Varied omnivore sinking foods with plant and animal components; species-specific diet proportions are not published.",
+    "No measured daily ration is available; offer modest portions and monitor body condition.",
+    "Growing fish need regular access to appropriately sized sinking foods; juvenile intervals are unknown.",
+    "No LDA20 fry first-food protocol was verified.",
+    "Use multiple feeding points where other bottom-dwellers share the aquarium.",
+    "Remove uneaten foods promptly and siphon waste from caves and substrate."
+  )
+});
+
+FISH_RESEARCH_PROFILES["pleco-l523"] = createPlecoResearchDraft({
+  id: "pleco-l523", reviewedOn: "2026-12-28",
+  identification: "Catalán Grande Pleco — undescribed *Hemiancistrus* sp. L523 from the Arroyo Catalán Grande / Rio Cuareim in Artigas, Uruguay. It was introduced in DATZ in 2023 as part of a pair of new subtropical Hemiancistrus L-number forms. Do not assign a described species name without diagnostic evidence.",
+  adultSizeAndFootprint: "Welsfans reports approximately 17 cm total length and a 100 cm aquarium reference. Provide a broad bottom area and several retreats.",
+  originAndHabitat: "Recorded from the Arroyo Catalán Grande and Rio Cuareim in Artigas, Uruguay. The 2023 DATZ description includes a photograph, biotope and aquarium observations, but detailed accessible water measurements were not located.",
+  waterAndStability: "No sufficiently reliable numeric temperature, pH, GH, KH or TDS range was verified from the accessible sources. Its subtropical Uruguay origin means generic warm Amazon pleco settings should not be assumed; maintain stable, clean, well-oxygenated water and verify the original DATZ measurements before setting a narrow range.",
+  flowOxygenSubstrate: "The original DATZ article is reported to include biotope observations, but detailed current and substrate measurements were not available in the reviewed public record. Provide a spacious, well-filtered aquarium with stable rock and wood shelters as an interim approach.",
+  socialBehaviour: "Species-specific group size and conspecific territoriality are not established in accessible sources. Provide multiple retreats and monitor interactions rather than assuming it is a peaceful group fish.",
+  dietAndHealth: "Species-specific natural diet proportions are not established. Offer varied sinking omnivore foods provisionally and observe acceptance; do not infer an algae-only or carnivorous diet from genus.",
+  lifespanGrowthSourcing: "L523 remains an undescribed trade identity. Captive lifespan, growth curve and availability are not established. South African legal and import status is unverified.",
+  breeding: "The 2023 DATZ article is cited as including reproduction observations, but the full clutch, parental-care and fry-rearing details were not accessible in the reviewed sources. Do not invent a spawning schedule.",
+  communitySuitability: { verdict: "Conditional", reason: "A 17 cm adult and subtropical origin require a spacious, stable aquarium. Because the exact water and social requirements remain unresolved, use only with peaceful fish after confirming the original DATZ husbandry details." },
+  southAfricaLegal: legalPending,
+  unresolved: ["Retrieve the full 2023 DATZ article and verify temperature, pH, hardness, current and substrate.", "Confirm the taxonomic diagnosis and adult size.", "Establish diet, social behaviour and captive breeding details.", "Check current South African import and possession requirements."],
+  sources: [
+    { label: "WorldFish Wiki — Hemiancistrus sp. L523 locality and DATZ citation", url: "https://wf-wiki.de/index.php?title=Hemiancistrus_sp._%22L523%22" },
+    { label: "Südamerikafans — Rio Cuareim and Catalán Grande records", url: "https://www.suedamerikafans.de/es/wels-datenbank/suedamerikanisches-gewaessersystem/?gewaesser=231" },
+    { label: "Gerwing, 2023 — Neue L-Nummern für zwei Hemiancistrus-Arten aus dem Subtropen, DATZ 64(4):62–66 (bibliographic record)", url: "https://wf-wiki.de/index.php?title=Hemiancistrus_sp._%22L523%22" }
+  ],
+  feedingNotes: plecoBatchFeeding(
+    "Species-specific diet is unknown; offer varied sinking omnivore foods provisionally and confirm actual acceptance.",
+    "No measured L523 daily ration is published; offer modest portions and monitor body condition.",
+    "Growing fish need appropriately sized sinking foods; juvenile feeding intervals are unknown.",
+    "The full DATZ reproduction account was not accessible; no fry first-food schedule is stated.",
+    "Provide separate feeding points if other bottom-dwellers are present.",
+    "Remove uneaten foods promptly and maintain clean, well-oxygenated water."
+  )
+});
+
+FISH_RESEARCH_PROFILES["pleco-l486"] = createPlecoResearchDraft({
+  id: "pleco-l486", reviewedOn: "2026-12-28",
+  identification: "Caura Spotted Bristlenose — undescribed *Ancistrus* sp. L486 from the Rio Caura drainage in Venezuela. It is slender and dark brown with conspicuous yellowish spots; males develop short, fine tentacles on the head and snout margin, while females have few or none. The tentacles are an identification feature, not a size difference.",
+  adultSizeAndFootprint: "Ancistrus.at reports 12–14 cm, while L-Welse reports around 10 cm and ScotCat 14 cm. Aquarium references range from 80 to 100 cm tank length. Use the larger footprint for adult fish.",
+  originAndHabitat: "Recorded from the Rio Caura and its drainage in Venezuela. Detailed seasonal microhabitat data are limited.",
+  waterAndStability: "Ancistrus.at reports 24–29°C, pH 6.0–8.0 and conductivity below 450 µS/cm. L-Welse reports 24–29°C and pH 6.0–7.5; ScotCat gives 25–29°C and pH 6.0–7.5. GH, KH and TDS targets are not established.",
+  flowOxygenSubstrate: "Provide clean, well-oxygenated water, moderate circulation, wood and several caves or crevices. Keep the bottom easy to clean and avoid stagnant waste pockets.",
+  socialBehaviour: "L-Welse describes the species as calm and compatible with other aquarium inhabitants. It may be kept as a pair or small group if there is adequate floor space and cave access; monitor male cave defence.",
+  dietAndHealth: "Omnivorous. Offer varied vegetable foods, quality sinking tablets and suitable meaty or frozen foods. It is not a substitute for a dedicated algae-cleaning crew; monitor body condition and actual food intake.",
+  lifespanGrowthSourcing: "Captive lifespan and growth curve are not established. Ancistrus.at and L-Welse give different adult size and aquarium references; retain the full reported range. South African import and possession status is unverified.",
+  breeding: "Ancistrus are cave spawners; the female deposits a cluster of eggs in a male-selected cave and the male guards the clutch. ScotCat describes a general Ancistrus fry transition after yolk absorption, but exact L486 clutch size and incubation duration remain unverified.",
+  communitySuitability: { verdict: "Conditional", reason: "Generally calm with unrelated peaceful fish in stable, well-filtered freshwater. Adult size, cave territory and bottom feeding access still need to be planned." },
+  southAfricaLegal: legalPending,
+  unresolved: ["Resolve 10 cm versus 12–14 cm adult-size reports and 80 versus 100 cm tank references.", "Confirm whether captive-bred stock is available from reliable sources.", "Verify L486-specific clutch and fry-rearing details.", "Check current South African import and possession requirements."],
+  sources: [
+    { label: "Ancistrus.at — Ancistrus sp. L486 / Caura spotted bristlenose", url: "https://www.ancistrus.at/en/ancistrus/ancistrus-sp-l486/" },
+    { label: "L-Welse — Ancistrus sp. L486", url: "https://www.l-welse.com/reviewpost/showproduct.php/product/2165" },
+    { label: "ScotCat — Ancistrus sp. L486", url: "https://www.scotcat.com/loricariidae/ancistrus_sp_l486.htm" },
+    { label: "Aquarist Atlas — L486 identity and genus-level care distinctions", url: "https://www.aquaristatlas.com/plecos/ancistrus-sp-l486/" }
+  ],
+  feedingNotes: plecoBatchFeeding(
+    "Varied omnivore foods including vegetable foods, quality sinking tablets and suitable frozen or meaty foods.",
+    "No measured L486 daily ration is published; offer modest regular meals and monitor body condition.",
+    "Growing fish need regular access to appropriately sized sinking foods; exact juvenile intervals are not established.",
+    "Ancistrus fry generally need fine foods after yolk absorption; no measured L486-specific timetable was verified.",
+    "Provide more than one feeding location if a pair or small group is kept.",
+    "Remove uneaten foods promptly and siphon waste from caves and substrate."
+  )
+});
+
+FISH_RESEARCH_PROFILES["pleco-l504"] = createPlecoResearchDraft({
+  id: "pleco-l504", reviewedOn: "2026-12-28",
+  identification: "Chaquimayo Mountain Bristlenose — undescribed *Ancistrus* sp. L504 from the Rio Chaquiayo and Rio Avispa in Peru. It is a small, flattened, grey-brown bristlenose with subtle pale spots and dark-banded fins. Mature males develop strong branched tentacles lying close to the snout edge rather than projecting upward.",
+  adultSizeAndFootprint: "Ancistrus.at reports 7–9 cm standard length and a 60 cm aquarium reference; Welsfans lists approximately 7 cm and 60 cm. This is a small Ancistrus, but still needs caves and floor area.",
+  originAndHabitat: "Recorded from the Rio Chaquiayo and Rio Avispa in Peru. Detailed habitat depth and seasonal conditions are not available in the accessible sources.",
+  waterAndStability: "Ancistrus.at reports 22–27°C, pH 5.5–7.5 and conductivity below 450 µS/cm. Welsfans reports 24–26°C. Preserve the temperature difference; GH, KH and TDS targets are not established.",
+  flowOxygenSubstrate: "Ancistrus.at gives a very high flow rating for this form. Provide strong circulation and good oxygenation, with fine substrate, wood and several narrow crevices. Avoid stagnant areas.",
+  socialBehaviour: "Species-specific group-size evidence is limited. Its small size and strong current preference mean it can be outcompeted by larger bottom-dwellers; provide sheltered feeding places and monitor interactions.",
+  dietAndHealth: "Species-specific diet proportions are not established. Offer varied sinking omnivore foods with plant and suitable animal components; do not assume it is an algae-only feeder.",
+  lifespanGrowthSourcing: "Captive lifespan and growth curve are unknown. It is a small, locality-specific undescribed form; retain collection locality when known. South African import and possession status is unverified.",
+  breeding: "Ancistrus.at gives L504 a relatively high captive-breeding rating, but accessible records do not provide a verified clutch size, incubation time or fry schedule. Ancistrus are cave spawners with male egg guarding; mark exact L504 details unresolved.",
+  communitySuitability: { verdict: "Conditional", reason: "Potentially suitable with peaceful fish that tolerate clean, oxygen-rich flowing water. Its small size makes it vulnerable to competition from larger catfish, so feeding and shelter access must be protected." },
+  southAfricaLegal: legalPending,
+  unresolved: ["Resolve 22–27°C versus 24–26°C recommendations with locality-specific data.", "Verify adult total length and whether 60 cm remains suitable for a group.", "Confirm species-specific diet and detailed captive breeding/fry information.", "Check current South African import and possession requirements."],
+  sources: [
+    { label: "Ancistrus.at — Ancistrus sp. L504 / Chaquimayo mountain bristlenose", url: "https://www.ancistrus.at/ancistrus/ancistrus-sp-l504/" },
+    { label: "Welsfans — Ancistrus sp. L504", url: "https://www.suedamerikafans.de/en/wels-datenbank/l-nummern/?db_lnr_von=501" },
+    { label: "Freshwater Fish List — Chaquiayo mountain bristlenose", url: "https://www.academia.edu/146740981/Freshwater_Fish_List_45th_Ed_Jan_2026" }
+  ],
+  feedingNotes: plecoBatchFeeding(
+    "Offer varied small sinking omnivore foods with plant and suitable animal components; species-specific preferences are unknown.",
+    "No measured daily ration is published; use small portions and confirm that the fish can reach the food.",
+    "Growing fish need appropriately sized small sinking foods; exact juvenile intervals are not established.",
+    "No verified L504 fry first-food timetable was located.",
+    "Feed near sheltered wood crevices and use more than one point if other bottom-dwellers are present.",
+    "Remove uneaten food promptly and keep the high-flow aquarium free of accumulated waste."
+  )
+});
+
+FISH_RESEARCH_PROFILES["pleco-l463"] = createPlecoResearchDraft({
+  id: "pleco-l463", reviewedOn: "2026-12-28",
+  identification: "Chipiriri Bristlenose — undescribed *Ancistrus* sp. L463 from a tributary of the Rio Chipiri near San Francisco, Villa Tunari, Cochabamba, Bolivia. It resembles the Rio Marmoré bristlenose but has a lighter base colour and fewer, more yellowish spots. Keep it distinct from L514 and other similar Bolivian Ancistrus.",
+  adultSizeAndFootprint: "Welsfans reports approximately 12 cm total length and an 80 cm aquarium reference. Ancistrus.at reports 14–15 cm and 100 cm. Use a 12–15 cm planning range and prefer the larger footprint for a small group.",
+  originAndHabitat: "Recorded from a tributary of the Rio Chipiri near San Francisco, Villa Tunari, Cochabamba, Bolivia. Source notes say seasonal conditions vary strongly: winter temperatures can fall substantially and summer temperatures rise rapidly.",
+  waterAndStability: "Welsfans reports 20–26°C, pH 6.8–7.5, KH 0–5°dH and GH 0–20°dH. Ancistrus.at reports 21–27°C, pH 6.0–8.5 and conductivity below 450 µS/cm. Preserve these differences; do not flatten them into one narrow value.",
+  flowOxygenSubstrate: "Provide clean, well-oxygenated water with moderate-to-strong circulation, stable stones, wood and several shelters. Seasonal temperature variation is part of the source habitat; avoid abrupt changes in a captive aquarium.",
+  socialBehaviour: "Welsfans describes the fish as peaceful and active and recommends small groups, while individual keeping is possible. Provide enough floor area and multiple shelters for a small group.",
+  dietAndHealth: "Welsfans classifies it as omnivorous but says plant consumption is unknown. Offer varied sinking omnivore foods and observe acceptance; do not assume it is a dedicated algae eater.",
+  lifespanGrowthSourcing: "Captive lifespan and growth curve are not established. Ancistrus.at and Welsfans differ on adult size and water values; retain both source ranges. South African import and possession status is unverified.",
+  breeding: "No reliable L463-specific captive breeding or fry-rearing record was verified. The genus is generally cave-spawning with male egg guarding, but do not present that as confirmed L463 breeding data.",
+  communitySuitability: { verdict: "Conditional", reason: "Potentially suitable with peaceful fish in clean, oxygen-rich freshwater, provided seasonal temperature needs and group floor space are respected. Avoid mixing it with larger aggressive bottom-dwellers." },
+  southAfricaLegal: legalPending,
+  unresolved: ["Resolve the 12 cm versus 14–15 cm adult-size reports.", "Reconcile temperature, pH and hardness differences across sources.", "Verify L463-specific diet and captive breeding.", "Check current South African import and possession requirements."],
+  sources: [
+    { label: "L-Welse — Ancistrus sp. L463", url: "https://www.l-welse.com/reviewpost/showproduct.php/product/1919/cat/44" },
+    { label: "Welsfans — Ancistrus sp. L463", url: "https://www.suedamerikafans.de/en/wels-datenbank/ru/wels-datenbank/вид-сома/?art=1615" },
+    { label: "Ancistrus.at — Ancistrus sp. L463 / Marmoré white-spot bristlenose", url: "https://www.ancistrus.at/ancistrus/ancistrus-sp-l463/" }
+  ],
+  feedingNotes: plecoBatchFeeding(
+    "Varied sinking omnivore foods; vegetable foods can be offered, but L463-specific plant consumption is not confirmed.",
+    "No measured daily ration is available; offer modest portions and monitor body condition.",
+    "Growing fish need appropriately sized sinking foods; juvenile intervals are not established.",
+    "No verified L463 fry first-food schedule was located.",
+    "Distribute food among several sheltered areas if kept in a small group.",
+    "Remove uneaten foods promptly and keep substrate and shelters free of waste."
+  )
+});
+
+FISH_RESEARCH_PROFILES["pleco-l270"] = createPlecoResearchDraft({
+  id: "pleco-l270", reviewedOn: "2026-12-28",
+  identification: "Chocolate Zebra Pleco — undescribed *Hypancistrus* sp. L270 from the Rio Curuá Una in Pará, Brazil. L307 and LDA076/LDA76 are aliases for the same population; L307 arose after a separate L-number was mistakenly assigned to the same fish. It has cream or yellow bands on a dark brown body and is distinct from other Hypancistrus zebra-patterned species.",
+  adultSizeAndFootprint: "ScotCat reports 10–12 cm total length; L-Welse and other references give 10–14 cm. Aquarium references range from 80 to 100 cm long. Provide the larger footprint for a group and multiple appropriately sized caves.",
+  originAndHabitat: "Native to the Rio Curuá Una in Pará, Brazil. Welse.net describes rocky rapids below a hydroelectric dam as a preferred habitat. Early shipments were incorrectly assumed to come from the Rio Tapajós because Itaituba was the export collection point.",
+  waterAndStability: "ScotCat reports 26–30°C and pH 6.0–7.2; L-Welse reports 26–30°C and pH 5.0–7.5. Maintain warm, soft-to-moderately soft, clean and highly oxygenated water. GH, KH and TDS targets are not consistently established.",
+  flowOxygenSubstrate: "Provide strong filtration, good current and high oxygen, with smooth rocks, wood and several caves. Keep water exceptionally clean and avoid stagnant waste pockets.",
+  socialBehaviour: "L-Welse describes a calm, compatible species that can be kept in a small group from 80 cm. Males may quarrel over caves. ScotCat cautions against keeping multiple Hypancistrus species together because hybridisation has been reported; maintain one Hypancistrus species per tank if preserving lineage purity.",
+  dietAndHealth: "Hypancistrus are mainly carnivorous/omnivorous. Offer quality sinking foods with crustaceans, insect larvae and suitable frozen foods, plus prepared foods containing some vegetable matter. Juveniles may accept more vegetable foods than adults.",
+  lifespanGrowthSourcing: "Captive lifespan is reported up to about 15 years by one aquarium source, but this is not a controlled species-specific estimate. L270 is bred in captivity; some sources report reduced wild export availability. South African legal and import status is unverified.",
+  breeding: "Cave spawning is documented in captivity. The male guards and fans the clutch; provide caves matched to the fish's size. Females can be injured during cave entry if the cave is too small or the male is overly aggressive. Exact clutch size and incubation times vary and were not consistently verified.",
+  communitySuitability: { verdict: "Conditional", reason: "A manageable-sized, generally peaceful pleco for a mature warm-water aquarium, but it needs high oxygen, current, multiple caves and carefully selected tankmates. Avoid mixing with other Hypancistrus species if hybridisation is a concern." },
+  southAfricaLegal: legalPending,
+  unresolved: ["Resolve the 10–12 cm versus 10–14 cm adult-size reports.", "Confirm long-term captive lifespan from documented records.", "Verify L270-specific clutch and fry development data.", "Check current South African import and possession requirements."],
+  sources: [
+    { label: "ScotCat — Hypancistrus sp. L270", url: "https://www.scotcat.com/loricariidae/hypancistrus_sp_l270.htm" },
+    { label: "Catfish Codex — Hypancistrus sp. L270", url: "https://catfishcodex.com/page-one/hypancistrus/hypancistrus-sp-l270/" },
+    { label: "L-Welse — L307 = L270 identity history", url: "https://www.l-welse.com/reviewpost/showproduct.php/product/322" },
+    { label: "Welse.net — L270 collection locality and L307 history", url: "https://www.welse.net/seiten/l_270.php" }
+  ],
+  feedingNotes: plecoBatchFeeding(
+    "Mostly carnivorous sinking foods including crustaceans, insect larvae and suitable frozen foods, with prepared foods containing some vegetable matter.",
+    "No measured daily ration is published; offer modest meals and monitor body condition and waste output.",
+    "Growing fish need regular access to appropriately sized high-quality sinking foods; juvenile vegetable acceptance may be higher.",
+    "Fry are raised on suitable fine prepared and frozen foods in captive-breeding reports; exact first-food intervals are not standardised.",
+    "Use multiple caves and feeding points so group members do not monopolise shelter or food.",
+    "Remove uneaten meaty foods promptly and maintain strong filtration and high oxygen."
+  )
+});
+
+FISH_RESEARCH_PROFILES["pleco-l474"] = createPlecoResearchDraft({
+  id: "pleco-l474", reviewedOn: "2026-12-28",
+  identification: "Cinaruco Debilittera Pleco — *Hypancistrus cf. debilittera* L474 from the Rio Cinaruco/Sinaruco in Venezuela. Catfish Codex treats it as one of several geographically separated forms of *H. debilittera*. L129, L340, L454 and L474 are considered likely members of the same species complex but represent different populations; keep their lineages separate and do not merge the catalogue entries.",
+  adultSizeAndFootprint: "Catfish Codex reports a maximum of approximately 9 cm total length. A species-specific minimum tank size is not firmly established; provide a mature aquarium with multiple small caves and good filtration.",
+  originAndHabitat: "Recorded from the Rio Cinaruco/Sinaruco in Venezuela, within the Orinoco system. Detailed microhabitat measurements are limited in the accessible sources.",
+  waterAndStability: "A reliable L474-specific water table was not found in the reviewed specialist account. Warm, clean, well-oxygenated water is a cautious Hypancistrus holding approach, but exact temperature, pH, GH, KH and TDS should remain unconfirmed until locality-specific data are available.",
+  flowOxygenSubstrate: "Provide strong filtration, high oxygen, stable rocks and small caves. Do not infer exact current or substrate from other *H. debilittera* populations without locality evidence.",
+  socialBehaviour: "L474 is newly established in the hobby and rarely kept outside specialist collections. Exact social and conspecific aggression thresholds are unknown; provide several caves and separate feeding positions.",
+  dietAndHealth: "Hypancistrus are generally carnivorous/omnivorous, but L474-specific diet proportions are not documented. Offer varied quality sinking foods and suitable frozen or live invertebrates; observe actual acceptance.",
+  lifespanGrowthSourcing: "L474 was first imported into the aquarium trade in 2014 and remains uncommon. Captive lifespan and growth are unknown. Preserve population identity when breeding or trading; crossbreeding with related forms may compromise locality lines. South African legal and import status is unverified.",
+  breeding: "No reliable L474-specific captive breeding or fry-rearing protocol was verified. Cave spawning is common in Hypancistrus, but do not claim that L474 has been successfully bred without a documented report.",
+  communitySuitability: { verdict: "Conditional", reason: "Its small size may suit a specialist community aquarium with peaceful fish, but the population is rare and its exact water and social needs are poorly documented. Maintain a single locality line and avoid mixing with related Hypancistrus forms." },
+  southAfricaLegal: legalPending,
+  unresolved: ["Verify exact L474 water parameters and natural habitat.", "Confirm whether all L474 populations are conspecific with *H. debilittera* and how they differ from L129/L340/L454.", "Find documented captive breeding, lifespan and fry-rearing evidence.", "Check current South African import and possession requirements."],
+  sources: [
+    { label: "Catfish Codex — Hypancistrus cf. debilittera L474", url: "https://catfishcodex.com/page-one/hypancistrus/hypancistrus-cf-debilittera-l474/" },
+    { label: "Catfish Codex — Hypancistrus genus and population forms", url: "https://catfishcodex.com/page-one/hypancistrus/" }
+  ],
+  feedingNotes: plecoBatchFeeding(
+    "Offer quality sinking Hypancistrus foods with suitable frozen or live invertebrates; L474-specific diet proportions are not documented.",
+    "No measured daily ration is available; offer modest meals and monitor actual intake.",
+    "Growing fish need appropriately sized sinking foods; juvenile feeding intervals are unknown.",
+    "No L474 fry first-food schedule was verified.",
+    "Provide several small feeding points so timid fish can feed without competition.",
+    "Remove uneaten meaty foods promptly and keep caves and substrate clean."
+  )
+});
