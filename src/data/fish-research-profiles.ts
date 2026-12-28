@@ -10,6 +10,7 @@ import { BRACKISH_FISH_RESEARCH_BATCH_10 } from './brackish-fish-research-batch-
 import { BRACKISH_FISH_RESEARCH_BATCH_11 } from './brackish-fish-research-batch-11';
 import { FRESHWATER_FISH_RESEARCH_BATCH_01 } from './freshwater-fish-research-batch-01';
 import { FRESHWATER_FISH_RESEARCH_BATCH_02 } from './freshwater-fish-research-batch-02';
+import { FRESHWATER_FISH_RESEARCH_BATCH_03 } from './freshwater-fish-research-batch-03';
 export type FishResearchProfile = {
   id: string;
   status: 'researched-draft' | 'research-incomplete';
@@ -6410,5 +6411,11 @@ for (const [id, draft] of Object.entries(FRESHWATER_FISH_RESEARCH_BATCH_01)) {
 
 // Freshwater fish research batch 02 — ten existing canonical cichlid identities, researched 28 December 2026.
 for (const [id, draft] of Object.entries(FRESHWATER_FISH_RESEARCH_BATCH_02)) {
+  FISH_RESEARCH_PROFILES[id] = { ...createPendingFishResearchProfile(id), ...draft, id };
+}
+
+
+// Freshwater fish research batch 03 — ten existing cichlid identities, researched 28 December 2026.
+for (const [id, draft] of Object.entries(FRESHWATER_FISH_RESEARCH_BATCH_03)) {
   FISH_RESEARCH_PROFILES[id] = { ...createPendingFishResearchProfile(id), ...draft, id };
 }
