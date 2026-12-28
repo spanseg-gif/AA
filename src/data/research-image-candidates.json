@@ -2598,7 +2598,7 @@
     "imageNotes": "Wikimedia Commons photograph is captioned Southern Mullet at Two Oceans Aquarium, Cape Town. The Commons category places it under Liza richardsonii, an older combination/synonym for Chelon richardsonii. Mike Peel released the 3,456 × 5,184 px photograph under CC BY-SA 4.0. Retain the original Southern Mullet/Liza label as provisional pending visual review."
   },
   "dawkinsia-assimilis": {
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Puntius_assimilis.png?width=900",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Puntius_assimilis.png",
     "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Puntius_assimilis.png",
     "imageCredit": "Haplochromis (derivative crop; original image author not identified on file page)",
     "imageLicense": "CC BY-SA 3.0",
@@ -2609,18 +2609,18 @@
     "imageNotes": "Wikimedia Commons file caption identifies Dawkinsia assimilis. The file is a crop from a combined scientific comparison figure and shows the D. assimilis specimen labelled B. Provisional exact-taxon candidate; review crop suitability and final display before clearance. Commons records derivative author Haplochromis and CC BY-SA 3.0; original figure author is not identified."
   },
   "rocio-octofasciata-trade-archocentrus": {
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rocio_octofasciata_40147442.jpg?width=900",
-    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Rocio_octofasciata_40147442.jpg",
-    "imageCredit": "Christine Loew",
-    "imageLicense": "CC BY 4.0",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Rocio_octofasciata.jpg",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Rocio_octofasciata.jpg",
+    "imageCredit": "Tomolyka",
+    "imageLicense": "CC BY-SA 3.0 (GFDL 1.2-or-later also offered)",
     "imageStatus": "needs_review",
     "imageMatchType": "exact",
     "imageTargetScientificName": "Rocio octofasciata",
     "imageReviewedAt": "2026-12-28",
-    "imageNotes": "Wikimedia Commons description identifies Jack Dempsey (Rocio octofasciata); source is iNaturalist photo 40147442 and Commons records Christine Loew as author under CC BY 4.0. Original is 600 × 418 px. Provisional exact-taxon candidate; visual suitability and final authorisation remain pending."
+    "imageNotes": "Wikimedia Commons caption identifies Jack Dempsey (Rocio octofasciata). Author Tomolyka; CC BY-SA 3.0 (GFDL 1.2-or-later also offered). Original is only 275 × 224 px. Provisional exact-taxon candidate; visual suitability and final authorisation remain pending."
   },
   "dimidiochromis-compressiceps": {
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cichlidae_-_Dimidiochromis_compressiceps.JPG?width=900",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/68/Cichlidae_-_Dimidiochromis_compressiceps.JPG",
     "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Cichlidae_-_Dimidiochromis_compressiceps.JPG",
     "imageCredit": "Hectonichus",
     "imageLicense": "CC BY-SA 3.0",
@@ -2631,7 +2631,7 @@
     "imageNotes": "Wikimedia Commons file caption identifies Dimidiochromis compressiceps photographed at the Aquarium of Genoa. Author Hectonichus; CC BY-SA 3.0 (GFDL also offered); original 2,079 × 1,557 px. Provisional exact-taxon candidate; visual suitability and final authorisation remain pending."
   },
   "aulonocara-hansbaenschi": {
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Aulonocara_hansbaenschi.jpg?width=900",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Aulonocara_hansbaenschi.jpg",
     "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Aulonocara_hansbaenschi.jpg",
     "imageCredit": "Georgebonbon",
     "imageLicense": "CC BY-SA 4.0",
@@ -2642,7 +2642,7 @@
     "imageNotes": "Wikimedia Commons description identifies a yellow male Aulonocara hansbaenschi. Author Georgebonbon; CC BY-SA 4.0. Original is only 320 × 215 px, so retain as a provisional candidate pending quality review and final authorisation; do not mark cleared."
   },
   "guianacara-sphenozona": {
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Guianacara_sphenozona_%286260217551%29.jpg?width=900",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/77/Guianacara_sphenozona_%286260217551%29.jpg",
     "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Guianacara_sphenozona_(6260217551).jpg",
     "imageCredit": "Jonathan (Jon) Armbruster",
     "imageLicense": "CC BY 2.0",
