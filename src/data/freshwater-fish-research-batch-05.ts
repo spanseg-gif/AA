@@ -188,8 +188,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_05: Record<string, Draft> = {
       'Avoid sharp substrate and maintain oxygenation. Confirm the fish identity before applying any species-specific treatment or compatibility advice.',
       'Keep the supplier name and scientific assignment provisional. FishBase notes historical Acantopsis identity problems outside the accepted A. dialuzona range.'
     ),
-    'research-incomplete'
-  }),
+  }, 'research-incomplete'),
   'agamyxis-pectinifrons': profile('agamyxis-pectinifrons', {
     reviewedOn: '2026-12-28',
     identification: 'Spotted Raphael catfish — Agamyxis pectinifrons (Cope, 1870), family Doradidae. Also known as the whitebarred or spotted talking catfish. Native to the Amazon basin. It can be confused with A. albomaculatus; trade names and pale spot patterns alone are not sufficient to separate every specimen.',
