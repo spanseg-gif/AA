@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="190 30 820 820" role="img" aria-labelledby="title desc">
-<title id="title">Aquarium Adventure — Your Addiction, Our Solution</title>
+<title id="title">Aquarium Adventure — Your addiction. Our solution.</title>
 <desc id="desc">A navy, blue and teal circular underwater emblem with an AA monogram, a flowing betta fish, bubbles, aquatic plants and waves, above the Aquarium Adventure name and slogan.</desc>
 <defs>
   <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#102B4E"/><stop offset=".48" stop-color="#087BC2"/><stop offset="1" stop-color="#12B8AC"/></linearGradient>
@@ -36,6 +36,6 @@
   <g fill="#E7FFFF" opacity=".8"><circle cx="325" cy="585" r="9"/><circle cx="350" cy="630" r="6"/><circle cx="880" cy="610" r="8"/><circle cx="905" cy="655" r="5"/></g>
 </g>
 <text x="600" y="955" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="76" font-weight="800" letter-spacing="1.5" fill="#102B4E">AQUARIUM <tspan fill="#0FA6A6">ADVENTURE</tspan></text>
-<text x="600" y="1030" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="43" font-style="italic" font-weight="600" fill="#173A60">Your Addiction, Our Solution</text>
+<text x="600" y="1030" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="43" font-style="italic" font-weight="600" fill="#173A60">Your addiction. Our solution.</text>
 <path d="M255 1080 Q440 1120 600 1080 T945 1080" fill="none" stroke="url(#rim)" stroke-width="12" stroke-linecap="round"/>
 </svg>
