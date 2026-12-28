@@ -145,3 +145,20 @@ The prior audit's batch-level work-item totals remain descriptive only; they are
 5. **Completion is not profile presence:** all draft profiles require field-by-field research review; image and South African legal clearance remain separate.
 
 **Audit state:** Reconciliation in progress. No new research batch should start until the active 828-row inventory is reconciled to the summary and all direct/imported profile keys are deduplicated by canonical ID. No Base44 material or prohibited legacy files were accessed.
+
+
+## Reconciliation correction — direct profile map and category counts (28 December 2026)
+
+A second parser pass inspected the active inventory section and the actual top-level profile map structure rather than counting nested profile fields as map keys:
+
+- The active `Complete fish inventory` section contains **828 rows, 828 unique canonical IDs and 828 unique common-name titles**.
+- Current inventory water-type assignments are **741 Freshwater**, **93 Brackish**, **58 Marine** and **54 water-type-pending**. Assignments overlap; pending is separate.
+- The active category field contains **525 Plecos & suckermouth catfish** and **18 Whiptails & twig catfish**. L062 / Amapá Grande Whiptail is in the Whiptails group, not Plecos. This corrects both the earlier 523 Pleco count in this audit and the 527 summary count; neither older number should be reused.
+- The direct `FISH_RESEARCH_PROFILES` map contains **49 top-level object keys** and **130 direct assignment statements representing 129 unique IDs**. Two IDs occur in both forms, giving **176 unique direct profile IDs**. All 176 match active canonical inventory IDs: **145 Pleco-group IDs** and **31 non-Pleco IDs**.
+- This corrects the earlier static-key statement of 300 direct keys (265 Pleco / 35 non-Pleco), which was an overcount caused by a broad text match. Do not use that 300 figure.
+- The profile file imports **18 research batch modules** (six Freshwater and twelve Brackish). Their keys are additional to the direct map and must be unioned and deduplicated by canonical ID before reporting the full connected-profile total. This correction does **not** certify the full profile total or research completeness.
+- The **two-row discrepancy** between the 828-row active inventory and the 830-row reconciliation summary remains unresolved. The missing identities have not yet been established from an authoritative GitHub source. Do not invent or restore rows based only on historical counts.
+
+The source snapshot inspected was main commit `18561cba49fab41ad0b92259bb8de03ebd0e6ac6`. Its GitHub Actions deployment workflow **#2035** completed successfully, including regression/catalogue tests, type-check/build, Pages publication, live inventory/deployed-commit checks and Chromium launch. This verifies the published application build; it does not resolve the two missing inventory identities or certify the imported-module profile union.
+
+**Next:** complete the imported-module canonical-ID union, then identify and resolve the two missing inventory rows from GitHub-only evidence. Keep research completeness, image clearance, live rendering and South African legal review separate. No new research batch is authorised until this reconciliation is complete.
