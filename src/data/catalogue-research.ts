@@ -1957,7 +1957,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
   waterTypes: ['Freshwater'],
-  aliases: ["L107","L184"],
+  aliases: ["L107","L184","LDA003","Black-and-white Bristlenose"],
   batch: 23,
   status: 'Research candidate — not verified for stocking advice'},
 {
@@ -2587,16 +2587,6 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   batch: 27,
   status: 'Research candidate — not verified for stocking advice'},
 {
-  id: 'pleco-l187-a',
-  commonName: 'Black-finned Rubbernose Pleco',
-  scientificName: 'Chaetostoma dorsale',
-  category: 'Fish',
-  subcategory: 'Plecos & suckermouth catfish',
-  waterTypes: ['Freshwater'],
-  aliases: ["L187"],
-  batch: 27,
-  status: 'Research candidate — not verified for stocking advice'},
-{
   id: 'pleco-l187-b',
   commonName: "Pears' Rubbernose Pleco",
   scientificName: 'Chaetostoma pearsei',
@@ -3081,7 +3071,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
 {
   id: 'pleco-l239',
   commonName: 'Blue Panaque',
-  scientificName: 'Baryancistrus beggini',
+  scientificName: 'Iriancistrus beggini',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
   waterTypes: ['Freshwater'],
@@ -5582,12 +5572,12 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
 
 {
   id: 'pleco-l514',
-  commonName: 'Blanco Bristlenose',
+  commonName: 'Bolivian Frog-headed Bristlenose',
   scientificName: 'Ancistrus sp.',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
   waterTypes: ['Freshwater'],
-  aliases: ["L514"],
+  aliases: ["L514","Blanco Bristlenose"],
   batch: 43,
   status: 'Research candidate — not verified for stocking advice'},
 {
@@ -5759,16 +5749,6 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   waterTypes: ['Freshwater'],
   aliases: ["L532"],
   batch: 44,
-  status: 'Research candidate — not verified for stocking advice'},
-{
-  id: 'pleco-lda03',
-  commonName: 'Black-and-white Bristlenose',
-  scientificName: 'Ancistrus sp.',
-  category: 'Fish',
-  subcategory: 'Plecos & suckermouth catfish',
-  waterTypes: ['Freshwater'],
-  aliases: ["LDA03"],
-  batch: 45,
   status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-lda08',
