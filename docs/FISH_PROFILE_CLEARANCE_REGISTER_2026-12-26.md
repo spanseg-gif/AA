@@ -2137,3 +2137,27 @@ Read-only checks of the connected Supabase project confirmed that the `catalogue
 The override table currently contains **0 rows** (0 pending, 0 synced, 0 failed; 0 AI-generated and 0 photograph uploads). No uploaded photo replacements have been recorded yet.
 
 **Sync caveat:** the component writes the image to Supabase Storage and the override table with `sync_status: pending`; its UI says GitHub canonical sync is a separate step. There is no database trigger on the override table, and the separate GitHub-sync mechanism has not yet been verified. A saved photo may therefore appear in the live app from Supabase before its canonical image record is confirmed in GitHub. Treat GitHub reconciliation as incomplete until the upload's sync status and corresponding GitHub record are checked.
+
+## Automatic photo-to-GitHub deployment pipeline — 28 December 2026
+
+The former manual Supabase-only hand-off has been replaced with an automated GitHub Actions processing path. The workflow checks the administrator photo-upload queue every five minutes and can also be manually dispatched. The upload interfaces now poll for completion and report success only after deployment and live verification.
+
+Processing sequence:
+1. Read pending image overrides from the public-read-only catalogue image override table.
+2. Validate that each fish ID is already in the bounded canonical inventory; photo processing cannot create fish records.
+3. Retrieve the image from the AA public image bucket, verify supported image-file signatures and size, and retain creator/photographer credit, rights/licence, image type, match type and notes.
+4. Commit the image under `public/images/catalogue/user-uploads/` and update the GitHub image candidate registry.
+5. Trigger the GitHub Pages deployment and wait for that exact commit's deployment workflow to pass.
+6. Retrieve the live published image and compare its SHA-256 hash byte-for-byte with the uploaded file.
+7. Only after the Pages deployment and byte comparison succeed, use the secured Supabase callback to update the override to `synced`, store its GitHub commit/path and change its public URL to the GitHub Pages image. Failed validation/deployment is recorded as `failed`; the upload is retained for recovery rather than falsely marked complete.
+
+The callback is the active Supabase Edge Function `aa-photo-sync-status`. It verifies the GitHub Actions OIDC signature and restricts accepted tokens to the `spanseg-gif/AA` main-branch photo-sync workflow before using the server-side Supabase service role to update the matching pending row. No GitHub personal access token or service-role key is exposed in the browser.
+
+### Verification and current queue
+
+- Supabase Edge Function `aa-photo-sync-status`: deployed and active (version 1).
+- Photo-sync workflow run **#3** (`52379593214`): completed successfully after the GitHub token-expression correction; it reported **no pending photo uploads**.
+- Latest GitHub Pages deployment run **#2147** (`52379698860`) for commit `c25af260a8f9fc68b215f78fa8e0a3575ac165bc`: build, regression tests, type-check, Pages publish, live site/bundle/deployed-commit check and Chromium launch all passed.
+- Current override table: **0 total, 0 pending, 0 synced, 0 failed**.
+
+The no-pending workflow path and current app deployment are verified. There are no uploaded images in the queue to process today, so the complete image-upload-to-GitHub-to-live-image callback has not yet been exercised with a real uploaded photo. The first real upload will be the end-to-end acceptance test. Fish inventory remains **828**; photo processing does not add fish records.
