@@ -1065,12 +1065,24 @@ test('all attributed fish image candidates are included in the catalogue review 
   const imageCandidates = JSON.parse(fs.readFileSync(path.join(root, 'src/data/research-image-candidates.json'), 'utf8'));
   const fishIds = new Set(entries.map(entry => entry.id));
   const matched = Object.entries(imageCandidates).filter(([id, image]) => fishIds.has(id) && image.imageUrl && image.imageSourceUrl && image.imageCredit && image.imageLicense);
-  assert.equal(matched.length, 58, 'Count only image candidates attached to canonical fish IDs');
+  assert.equal(matched.length, 72, 'Count only image candidates attached to canonical fish IDs');
   assert.equal(matched.filter(([, image]) => image.imageStatus === 'cleared').length, 26);
-  assert.equal(matched.filter(([, image]) => image.imageStatus === 'needs_review').length, 30);
+  assert.equal(matched.filter(([, image]) => image.imageStatus === 'needs_review').length, 44);
   assert.equal(matched.filter(([, image]) => image.imageStatus === 'lookalike_authorised').length, 2);
   for (const [id, image] of matched.filter(([, image]) => image.imageStatus === 'needs_review')) {
     assert.ok(image.imageUrl && image.imageSourceUrl && image.imageCredit && image.imageLicense, 'Provisional image must retain attribution and licence for ' + id);
+  }
+  const brackish = entries.filter(entry => entry.water.split(', ').includes('Brackish'));
+  const brackishCandidates = matched.filter(([id]) => brackish.some(entry => entry.id === id));
+  assert.equal(brackish.length, 93, 'Brackish fish inventory must match the active canonical register');
+  assert.equal(brackishCandidates.length, 25, 'Brackish image candidates must include the 11 existing plus 14 new candidates');
+  const firstBrackishPhotoBatch = ['brachygobius-doriae','gobioides-broussonnettii','monodactylus-sebae','scatophagus-argus','dichotomyctere-nigroviridis','monodactylus-argenteus','scatophagus-tetracanthus','zenarchopterus-dunckeri','lucania-parva','fundulus-heteroclitus','syngnathus-scovelli','cyprinodon-variegatus','fundulus-grandis','terapon-jarbua'];
+  for (const id of firstBrackishPhotoBatch) {
+    const entry = brackish.find(item => item.id === id);
+    const image = imageCandidates[id];
+    assert.ok(entry, 'Brackish photo batch ID missing from canonical register: ' + id);
+    assert.equal(image.imageStatus, 'needs_review', 'New brackish photo must remain provisional: ' + id);
+    assert.ok(image.imageUrl && image.imageSourceUrl && image.imageCredit && image.imageLicense, 'New brackish photo must retain source and reuse metadata: ' + id);
   }
   assert.ok(app.includes('CC0 1\\.0') && !app.includes('CC0 1\\\\.0'), 'FishPhotoSlot licence matcher must use correctly escaped licence patterns');
   assert.match(app, /species identity and photo quality not yet confirmed/);
