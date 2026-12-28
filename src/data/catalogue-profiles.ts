@@ -1133,6 +1133,63 @@ const CATALOGUE_DETAILED_PROFILES_SOURCE: Record<string, CatalogueDetailedProfil
     imageNotes: 'Lookalike only: Parosphromenus deissneri male with spawn, same genus but not P. filamentosus. Photo shows the fish in its spawning cave; CC BY-SA 4.0. Keep the visible lookalike label and replace when an exact P. filamentosus photo is available.',
     imageStatus: 'lookalike_pending_authorisation'},
 
+  'galaxias-zebratus': {
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Cape_zebra_(Galaxias_zebratus)_8.jpg',
+    imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Cape_zebra_(Galaxias_zebratus)_8.jpg',
+    imageCredit: 'olvr_a',
+    imageLicense: 'CC0 1.0',
+    imageReviewedAt: '2026-12-28',
+    imageNotes: 'Exact Cape zebra (Galaxias zebratus) photograph from Wikimedia Commons/iNaturalist, released under CC0 1.0. The file page preview was not independently accessible during this check; keep needs_review until live rendering is confirmed.',
+    imageStatus: 'needs_review'},
+  'pleco-l125': {
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Ancistrus.jpg',
+    imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Ancistrus.jpg',
+    imageCredit: 'Dake',
+    imageLicense: 'CC BY-SA 2.5',
+    imageReviewedAt: '2026-12-28',
+    imageNotes: 'Lookalike only: unidentified Ancistrus genus aquarium photograph, not confirmed as Silver-spot Bristlenose L125. CC BY-SA 2.5. Keep the visible lookalike label and replace when an exact L125 photograph is available.',
+    imageStatus: 'lookalike_pending_authorisation'},
+  'pleco-l148': {
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/c/c7/20230702_125239_Original.jpg',
+    imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:20230702_125239_Original.jpg',
+    imageCredit: 'Romawxckt',
+    imageLicense: 'CC BY 4.0',
+    imageReviewedAt: '2026-12-28',
+    imageNotes: 'Lookalike only: generic Ancistrus aquarium photograph, not confirmed as Manacapuru Bristlenose L148. CC BY 4.0. Keep the visible lookalike label and replace when an exact L148 photograph is available.',
+    imageStatus: 'lookalike_pending_authorisation'},
+  'pleco-l149': {
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/7/7e/Ancistrus_sp._--_NOT_dolichopterus_%282%29.jpg',
+    imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Ancistrus_sp._--_NOT_dolichopterus_(2).jpg',
+    imageCredit: 'Billyhill',
+    imageLicense: 'CC BY-SA 3.0',
+    imageReviewedAt: '2026-12-28',
+    imageNotes: 'Lookalike only: male Ancistrus dolichopterus with hatchlings, not confirmed as Rusty-edged Bristlenose L149. Same genus, different identity. CC BY-SA 3.0. Keep the visible lookalike label and replace when an exact L149 photo is available.',
+    imageStatus: 'lookalike_pending_authorisation'},
+  'pleco-l208': {
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/3/36/Ancistrus_multispinis%2C_Tingu%C3%A1%2C_Nova_Igua%C3%A7u_-_RJ,_Brasil_imported_from_iNaturalist_photo_45705947.jpg',
+    imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Ancistrus_multispinis,_Tingu%C3%A1,_Nova_Igua%C3%A7u_-_RJ,_Brasil_imported_from_iNaturalist_photo_45705947.jpg',
+    imageCredit: 'Diogo Luiz',
+    imageLicense: 'CC BY-SA 4.0',
+    imageReviewedAt: '2026-12-28',
+    imageNotes: 'Lookalike only: Ancistrus multispinis, a related Ancistrini member, not confirmed as L208. CC BY-SA 4.0; the iNaturalist observation and species identity are recorded on the Commons page. Keep the visible lookalike label and replace when an exact L208 image is available.',
+    imageStatus: 'lookalike_pending_authorisation'},
+  'pleco-l210': {
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Ancistrus_dolichopterus_(Wroclaw_zoo).JPG',
+    imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Ancistrus_dolichopterus_(Wroclaw_zoo).JPG',
+    imageCredit: 'Guérin Nicolas',
+    imageLicense: 'CC BY-SA 3.0',
+    imageReviewedAt: '2026-12-28',
+    imageNotes: 'Lookalike only: Ancistrus dolichopterus photographed at Wrocław Zoo, related Ancistrini representative, not confirmed as L210. CC BY-SA 3.0. Keep the visible lookalike label and replace when an exact L210 image is available.',
+    imageStatus: 'lookalike_pending_authorisation'},
+  'pleco-l373': {
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Spectracanthicus_punctatissimus.jpg',
+    imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Spectracanthicus_punctatissimus.jpg',
+    imageCredit: 'Gabriel Lelis Togni',
+    imageLicense: 'CC BY 3.0',
+    imageReviewedAt: '2026-12-28',
+    imageNotes: 'Close lookalike: Spectracanthicus punctatissimus, formerly classified as Oligancistrus punctatissimus, the type species of Oligancistrus. It is not confirmed as Anapu Oligancistrus L373, so retain the visible lookalike label. CC BY 3.0.',
+    imageStatus: 'lookalike_pending_authorisation'},
+
 };
 
 const blankDetailedProfile: FishDetailedProfile = {
