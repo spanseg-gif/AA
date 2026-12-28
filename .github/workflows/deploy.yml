@@ -122,7 +122,7 @@ jobs:
           if (freshwater !== 741 || brackish !== 93 || marine !== 58) {
             throw new Error(`Water-type allocation mismatch: freshwater ${freshwater}, brackish ${brackish}, marine ${marine}`);
           }
-          for (const alias of ['L172', 'L370', 'L485', 'L233', 'L291', 'L161', 'L444', 'L456', 'L457', 'L029', 'L207', 'L241', 'L136c', 'LDA05', 'LDA06', 'LDA84', 'L413', 'L416', 'L071', 'L181', 'L249', 'L012', 'L013', 'L028', 'L073', 'LDA61', 'LDA62', 'L295', 'L247', 'L223', 'L492', 'L513', 'LDA26', 'L182', 'L215', 'L216', 'L162', 'L233', 'LDA09', 'L187a', 'LDA003', 'LDA68', 'L456', 'L457']) {
+          for (const alias of ['L172', 'L370', 'L485', 'L233', 'L291', 'L161', 'L444', 'L456', 'L457', 'L029', 'L207', 'L241', 'L136c', 'LDA05', 'LDA06', 'LDA84', 'L413', 'L416', 'L071', 'L181', 'L249', 'L012', 'L013', 'L028', 'L073', 'LDA61', 'LDA62', 'L295', 'L247', 'L223', 'L492', 'L513', 'LDA26', 'L182', 'L215', 'L216', 'L162', 'L233', 'LDA09', 'L187a', 'LDA003', 'LDA68', 'L232', 'LDA30', 'L292', 'L293', 'L308', 'L311', 'L515', 'L461', 'L462', 'L472', 'LDA41', 'L456', 'L457']) {
             if (!bundle.includes(alias)) throw new Error(`Published bundle is missing searchable L-number alias ${alias}`);
           }
           console.log('PASS: all 828 canonical fish names and IDs, 741 freshwater, 93 brackish, 58 marine, 54 pending labels and photo placeholder are present in the published bundle.');
