@@ -85,3 +85,14 @@ The regression test `verification/fish-catalogue-population.test.cjs` checks ima
 A fresh ID-bounded parse of the current `main` versions of `src/data/fish-preview.ts`, `src/data/catalogue-research.ts`, and `src/data/research-image-candidates.json` was run against all 828 IDs in the bounded canonical fish register. It confirms 7 preview IDs (5 beyond the registry), 38 catalogue-research IDs (9 overlapping the registry, 29 additional), and 111 dedicated-registry IDs. There are no preview/catalogue-research overlaps. The corrected unique union is **145**, not 146; therefore **683**, not 682, canonical fish IDs have no image URL in these three sources. The 38 catalogue-research records comprise 23 cleared and 15 needs-review entries. The earlier one-record overcount is superseded. This remains source coverage only, not URL-load or rendered-image verification.
 
 The same follow-up clarified the Corydoras group label: `44 assigned` means water-type assigned, not image assigned. See `IMAGE_URL_AND_LIVE_RENDER_AUDIT_2026-12-28.md` for the corrected interpretation and the 41/50 live image observation.
+
+
+## Attribution and licence metadata check for additional source records — 28 December 2026
+
+A field-by-field pass over the corrected 38 canonical `catalogue-research.ts` image records found that all 38 contain a non-empty image URL, source URL, creator credit and licence field. They split into 23 `cleared` and 15 `needs_review`; there are no duplicate image URLs within these 38 records. Three needs-review licence strings explicitly retain unresolved source-page terms and must not be treated as cleared reuse rights:
+
+- Black ghost knifefish — `CC BY-SA (version to confirm on source page)`.
+- Reticulate loach (Pakistani loach) — `CC BY-SA (version to confirm on source page)`.
+- Red-tail black shark — `CC BY-SA 4.0 (secondary credit list; source-page verification pending)`.
+
+The five preview-only records are Guppy, Neon tetra, Platy, Zebra danio and Bronze Cory: three needs-review, one permission-required (Zebra danio) and one cleared (Bronze Cory). A permission-required image is not a reusable cleared photograph. The app's `FishPhotoSlot` only displays needs-review images when the licence string passes its recorded-licence check; strings containing `to confirm` or `pending` are withheld and show the photo placeholder. These source statuses and app display rules remain distinct from URL reachability and visual identity review.
