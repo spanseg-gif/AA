@@ -1065,9 +1065,9 @@ test('all attributed fish image candidates are included in the catalogue review 
   const imageCandidates = JSON.parse(fs.readFileSync(path.join(root, 'src/data/research-image-candidates.json'), 'utf8'));
   const fishIds = new Set(entries.map(entry => entry.id));
   const matched = Object.entries(imageCandidates).filter(([id, image]) => fishIds.has(id) && image.imageUrl && image.imageSourceUrl && image.imageCredit && image.imageLicense);
-  assert.equal(matched.length, 116, 'Count only image candidates attached to canonical fish IDs');
+  assert.equal(matched.length, 128, 'Count only image candidates attached to canonical fish IDs');
   assert.equal(matched.filter(([, image]) => image.imageStatus === 'cleared').length, 26);
-  assert.equal(matched.filter(([, image]) => image.imageStatus === 'needs_review').length, 88);
+  assert.equal(matched.filter(([, image]) => image.imageStatus === 'needs_review').length, 100);
   assert.equal(matched.filter(([, image]) => image.imageStatus === 'lookalike_authorised').length, 2);
   const freshwaterPhotoBatch01 = ['dawkinsia-assimilis','rocio-octofasciata-trade-archocentrus','dimidiochromis-compressiceps','aulonocara-hansbaenschi','guianacara-sphenozona'];
   for (const id of freshwaterPhotoBatch01) {
@@ -1077,6 +1077,15 @@ test('all attributed fish image candidates are included in the catalogue review 
     assert.equal(image.imageMatchType, 'exact', 'Freshwater candidate must retain exact-taxon target metadata: ' + id);
     assert.ok(image.imageTargetScientificName && image.imageUrl.startsWith('https://upload.wikimedia.org/'), 'Freshwater candidate must use a recorded direct Commons image URL: ' + id);
     assert.ok(image.imageSourceUrl && image.imageCredit && image.imageLicense, 'Freshwater candidate must retain source, creator and licence: ' + id);
+  }
+  const freshwaterPhotoBatch02 = ['hoplisoma-panda','hoplisoma-paleatum','gastrodermus-hastatus','hoplisoma-simile','hoplisoma-julii','brochis-splendens','brochis-arcuata','scleromystax-barbatus','hoplisoma-metae','corydoras-acutus','brochis-agassizii','gastrodermus-elegans'];
+  for (const id of freshwaterPhotoBatch02) {
+    const image = imageCandidates[id];
+    assert.ok(fishIds.has(id), 'Freshwater photo batch 02 ID must match a canonical fish: ' + id);
+    assert.equal(image.imageStatus, 'needs_review', 'Freshwater batch 02 candidate must remain provisional: ' + id);
+    assert.equal(image.imageMatchType, 'exact', 'Freshwater batch 02 candidate must retain exact-taxon target metadata: ' + id);
+    assert.ok(image.imageTargetScientificName && image.imageUrl.startsWith('https://upload.wikimedia.org/'), 'Freshwater batch 02 candidate must use a recorded direct Commons image URL: ' + id);
+    assert.ok(image.imageSourceUrl && image.imageCredit && image.imageLicense, 'Freshwater batch 02 candidate must retain source, creator and licence: ' + id);
   }
   for (const [id, image] of matched.filter(([, image]) => image.imageStatus === 'needs_review')) {
     assert.ok(image.imageUrl && image.imageSourceUrl && image.imageCredit && image.imageLicense, 'Provisional image must retain attribution and licence for ' + id);
