@@ -1759,3 +1759,18 @@ Research safeguards:
 **Research controls:** water-type tags record natural occurrence and life-stage use, not universal captive salinity targets. White Steenbras and Knysna Seahorse are conservation-sensitive; no wild collection or routine stocking is recommended. Both Plotosus species have venomous spines and are marked No for routine community aquariums. Large predators are not presented as ordinary home-tank choices. All ten remain research-incomplete. No exact-identity licensed images were cleared; current South African legal/import status remains unverified except where conservation cautions are stated.
 
 **Inventory change:** 820 → 830 unique canonical fish rows. Water-type assignments: 743 freshwater, 93 brackish, 58 marine and 54 pending (assignments overlap). Photo slots 830; cleared fish image assignments remain 27.
+
+
+## Image-source reconciliation and provisional candidate policy — 28 December 2026
+
+The GitHub-only re-audit compared the 830 canonical fish IDs against `src/data/fish-preview.ts`, fish entries in `src/data/catalogue-research.ts`, and `src/data/research-image-candidates.json`. Non-canonical legacy IDs were excluded from the count.
+
+- **46 unique canonical fish IDs** have a sourced image record across those sources.
+- **25** exact-taxon, user-confirmed images are eligible for cleared assignment.
+- **20** attributed image records are now classified as provisional visual-review candidates, including exact-taxon observations awaiting comparison. They may display with an explicit review label, not as cleared images.
+- **1** existing image is held as permission-required because its recorded reuse statement is not a standard open licence.
+- **784** canonical fish still have no sourced image candidate in these audited sources.
+
+The catalogue now supports an explicit lookalike record using `imageMatchType: lookalike`, the exact canonical `imageTargetId`, and complete source, creator and licence metadata. The image is labelled as a lookalike awaiting comparison and authorisation. It is not counted as an exact match or cleared until authorised. This addendum supersedes the previous image totals for the current checkpoint only; earlier batch notes remain historical snapshots.
+
+**Status:** Implemented not yet verified. A successful build, deployment, and live image-load audit are still required.
