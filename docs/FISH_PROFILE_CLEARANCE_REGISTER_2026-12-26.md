@@ -1674,3 +1674,27 @@ All ten profiles use the shared helper, including ten distinct Feeding fields, b
 **Inventory before this batch:** 520 canonical pleco listings, 213 researched drafts and 307 outstanding. **Expected after merge:** 223 researched drafts and 297 outstanding, subject to latest-main reconciliation.
 
 **Status:** Implemented on the research branch; tests, type-check, production build, deployment and live verification pending.
+
+
+## Pleco research batch — next ten outstanding canonical identities (28 December 2026)
+
+Ten existing canonical pleco records have received common-name-first research drafts in `src/data/fish-research-profiles.ts`:
+
+- **Gainsboro Pleco** — L012/L013 — *Ancistomus feldbergae*; L013 remains the juvenile-form alias, while L163 is kept separate.
+- **Common Pleco** — L021/L023 — *Pterygoplichthys pardalis*.
+- **Royal Pleco** — L027 locality group — Tapajós *Panaque armbrusteri* and other locality forms retained as provisional *cf.* identities.
+- **Peppermint Pleco** — L031/L176/LDA04 — *Parancistrus nudiventris*; L300/LDA48 assignment conflict retained.
+- **Lasiancistrus Pleco** — L033 — undescribed *Lasiancistrus* sp.
+- **Medusa Pleco** — L034 — *Ancistrus ranunculus*, Near Threatened in the 2018 assessment.
+- **Spilomma Pleco** — L036 — *Ancistomus spilomma* (historical combination *Hemiancistrus spilomma*).
+- **Honeycomb Pleco** — L037/L161 — *Hypostomus faveolus*; L037a is not an alias and remains separate.
+- **Prince Tiger Pleco** — L038 — undescribed *Peckoltia* sp.
+- **Black Guyana Pleco** — L039 — *Guyanancistrus niger*.
+
+**Identity safeguards:** L012/L013 remain one species and L163 remains separate; L021/L023 are one *Pterygoplichthys pardalis* listing; L027 locality forms are not all asserted to be the formally described Tapajós species; the L031 L300/LDA48 conflict is documented rather than silently resolved; L034/L255 remain separate; L036 retains the older *Hemiancistrus* combination as taxonomic history; L037/L161 are one species while L037a is excluded from its aliases.
+
+All ten drafts contain the 12-section research structure, ten distinct Feeding fields, bottom-only References, community verdicts/reasons, unresolved evidence and unverified South African legal status. Large adult sizes and specialist habitat requirements are stated conservatively. L034 and L031 include conservation cautions. No images were assigned or cleared; no new catalogue rows or water-type assignments were created.
+
+**Inventory:** 520 canonical pleco listings. Before this batch: 223 researched drafts and 297 outstanding. After these ten: **233 researched drafts and 287 outstanding**. These counts exclude placeholder-only records and do not treat alias/queue rows as canonical listings.
+
+**Status:** Implemented not yet verified. Build, regression tests, deployment and live profile checks are pending.
