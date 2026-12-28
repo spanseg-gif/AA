@@ -10030,3 +10030,299 @@ FISH_RESEARCH_PROFILES["pleco-l039"] = createPlecoResearchDraft({
     "Remove uneaten prepared foods promptly and siphon waste from crevices and the substrate."
   )
 });
+
+
+// Pleco research batch — ten canonical identities (28 December 2026).
+FISH_RESEARCH_PROFILES["pleco-l163"] = createPlecoResearchDraft({
+  id: "pleco-l163", reviewedOn: "2026-12-28",
+  identification: "Big-spot Peckoltia — L163, an undescribed or provisionally identified *Ancistomus* form. Seriously Fish treats L163 as an undescribed species; some specialist hobby references consider it close to *Ancistomus feldbergae*. Retain the provisional cf. identity and do not silently merge it with L012/L013.",
+  adultSizeAndFootprint: "Seriously Fish records approximately 110 mm standard length; ScotCat and other aquarium references report around 15 cm total length. A 75 × 30 cm base is cited for one or two specimens, but a larger footprint is preferable where other bottom-dwellers are present.",
+  originAndHabitat: "Recorded from the Rio Pará in the Brazilian Amazon, including the Portel area in Pará. Detailed species-specific microhabitat measurements are unavailable.",
+  waterAndStability: "Seriously Fish reports 23–26°C, pH 6.5–7.2 and hardness 5–12 dGH. ScotCat gives a warmer 26–30°C range. Preserve this source disagreement; avoid abrupt temperature changes and maintain clean, well-oxygenated freshwater.",
+  flowOxygenSubstrate: "A stream-style aquarium with sand or fine gravel, rounded stones, water-worn wood and good flow is recommended. Provide stable rockwork and shaded crevices without creating stagnant waste traps.",
+  socialBehaviour: "Published accounts disagree or provide limited detail: one specialist account describes the fish as non-aggressive in groups, while reliable group-size and breeding-territory thresholds are not established. Provide multiple retreats and monitor cave competition.",
+  dietAndHealth: "Species-specific natural diet proportions remain unknown. Aquarium accounts describe acceptance of varied omnivore foods, including prepared sinking foods and frozen or live items. Do not label it a dedicated algae eater; check newly imported fish for a rounded abdomen and non-sunken eyes.",
+  lifespanGrowthSourcing: "Captive lifespan and growth curve are not verified. L163 is often confused with L013; pattern retention as the fish matures and verified collection locality are useful, but a photograph alone may not settle identity. South African import and possession status is unverified.",
+  breeding: "No sufficiently detailed L163-specific captive spawning, clutch, incubation or fry-rearing protocol was verified. Do not copy a breeding schedule from *A. feldbergae* without confirming the identity.",
+  communitySuitability: { verdict: "Conditional", reason: "Potentially suitable with peaceful fish that tolerate the same stable, well-oxygenated conditions, but the provisional identity, limited social evidence and cave requirements make it a specialist rather than an automatic community choice." },
+  southAfricaLegal: legalPending,
+  unresolved: ["Resolve whether L163 is a distinct undescribed *Ancistomus* or a locality form close to *A. feldbergae*.", "Reconcile 23–26°C with warmer 26–30°C aquarium recommendations.", "Confirm total adult length, long-term footprint and social requirements.", "Verify species-specific diet, lifespan and captive breeding.", "Check current South African legal and import requirements."],
+  sources: [
+    { label: "Seriously Fish — Ancistomus sp. L163", url: "https://www.seriouslyfish.com/species/ancistomus-sp-l163" },
+    { label: "Catfish Codex — Ancistomus feldbergae L12/L13/L163 discussion", url: "https://catfishcodex.com/page-one/ancistomus/ancistomus-feldbergae/" },
+    { label: "ScotCat — Ancistomus sp. L163", url: "https://www.scotcat.com/loricariidae/ancistomus_sp_l163.htm" }
+  ],
+  feedingNotes: plecoBatchFeeding(
+    "Offer varied sinking omnivore foods and suitable frozen or live invertebrate foods; exact L163 wild diet proportions are unknown.",
+    "No measured daily schedule is published; offer modest regular meals and check actual intake and body condition.",
+    "Growing fish need regular access to appropriately sized sinking foods; juvenile-specific intervals are not established.",
+    "No verified L163 fry first-food schedule was located.",
+    "Feed near more than one sheltered bottom area where other loricariids are present; do not assume all individuals will share one cave.",
+    "Remove uneaten frozen foods and prepared foods promptly and siphon debris from rocks and crevices."
+  )
+});
+
+FISH_RESEARCH_PROFILES["pleco-l320"] = createPlecoResearchDraft({
+  id: "pleco-l320", reviewedOn: "2026-12-28",
+  identification: "Black Cactus Pleco — *Pseudacanthicus* sp. L320, an undescribed Rio Jari trade identity. A 2015 L-number review tentatively associated L320 with *Pseudacanthicus fordi*, but specialist species accounts continue to treat the aquarium L320 as *Pseudacanthicus* sp.; do not apply the formal species name without specimen-level confirmation.",
+  adultSizeAndFootprint: "Specialist L-number records report more than 40 cm total length. ScotCat recommends an aquarium at least 150 cm long; Welsfans lists a 200 cm reference. Plan for a very large adult and a broad, robustly filtered base rather than relying on volume alone.",
+  originAndHabitat: "Associated with the Rio Jari in the Pará/Amapá region of Brazil. The L-number was introduced from aquarium trade material; exact collection locality and microhabitat detail remain limited.",
+  waterAndStability: "Specialist references report approximately 25–29°C and pH 6.0–7.5. GH, KH and TDS targets are not established. Maintain stable, clean, strongly oxygenated freshwater.",
+  flowOxygenSubstrate: "Provide powerful filtration, good circulation, secure heavy rockwork and large caves. Keep hardscape stable because a large cactus pleco can displace objects; leave enough open bottom for turning and movement.",
+  socialBehaviour: "Adult *Pseudacanthicus* can be highly territorial, especially around caves and other bottom-dwellers. A single specimen is the safer default; multiple large fish require substantial space, separate shelters and sight-line barriers.",
+  dietAndHealth: "The genus is carnivorous. Offer quality sinking carnivore foods and varied frozen or thawed invertebrate foods such as shrimp, mysis and suitable insect larvae. Avoid treating it as an algae-cleaning fish; remove uneaten meaty foods promptly.",
+  lifespanGrowthSourcing: "Captive lifespan and L320-specific growth data are not verified. The possible association with *P. fordi* remains uncertain, and that named species has a disputed provenance and possible synonymy with *P. serratus*. South African legal and import status is unverified.",
+  breeding: "The genus is cavity-spawning and males are reported to guard eggs, but a reliable L320-specific captive spawning and fry-rearing protocol was not verified.",
+  communitySuitability: { verdict: "No", reason: "Not suitable for ordinary community aquariums or modest tanks. Its very large reported adult size, territorial behaviour and meaty feeding needs require a specialist, very large aquarium." },
+  southAfricaLegal: legalPending,
+  unresolved: ["Resolve the proposed L320/*Pseudacanthicus fordi* association and its conflicting taxonomic evidence.", "Verify maximum adult size and the practical minimum aquarium footprint.", "Find L320-specific diet, lifespan and captive breeding records.", "Confirm current South African import, possession and invasive-species requirements."],
+  sources: [
+    { label: "ScotCat — Pseudacanthicus sp. L320", url: "https://www.scotcat.com/loricariidae/pseudacanthicus_sp_l320.htm" },
+    { label: "Welsfans — Pseudacanthicus genus and L-number records", url: "https://www.suedamerikafans.de/en/wels-datenbank/welsgattung/?gattung=51" },
+    { label: "Journal of the Catfish Study Group — Pseudacanthicus L-number review", url: "https://catfishstudygroup.org/pdf/journal/2015_4.pdf#page=20" }
+  ],
+  feedingNotes: plecoBatchFeeding(
+    "Carnivorous sinking foods with varied frozen or thawed shrimp, mysis and suitable insect larvae; include quality prepared carnivore pellets or tablets.",
+    "No measured L320 schedule is published; offer modest meals and adjust to body condition and water quality.",
+    "Growing fish need appropriately sized high-protein sinking foods; juvenile-specific frequency is not established.",
+    "No verified L320 fry first-food protocol was located.",
+    "Use separate feeding points if other large bottom fish are present; do not allow cave defence to block food access.",
+    "Remove uneaten meaty foods promptly and clean caves and substrate to prevent organic waste accumulation."
+  )
+});
+
+FISH_RESEARCH_PROFILES["pleco-l107"] = createPlecoResearchDraft({
+  id: "pleco-l107", reviewedOn: "2026-12-28",
+  identification: "Brilliant Bristlenose — undescribed *Ancistrus* sp. L107, also traded as L184 and LDA003. The large pale spots on a dark body and the extended upper and lower caudal-fin filaments are useful identification features. LDA003 is a juvenile/locality trade designation within this same allocation, not a second canonical fish.",
+  adultSizeAndFootprint: "Wild-size references reach approximately 15–18 cm total length, while aquarium specimens are often reported around 10–12 cm. A 100 cm aquarium length is a specialist reference; provide a broad bottom area with multiple caves and root cover.",
+  originAndHabitat: "Associated with the Rio Negro and Rio Demini in Brazil. Blackwater origin is reported; detailed microhabitat and seasonal chemistry vary by collection locality.",
+  waterAndStability: "Ancistrus.at reports 25–29°C, pH 4.5–7.0 and conductivity below 450 µS/cm. GH, KH and TDS targets are not established. Maintain stable, soft, acidic water where the fish's verified locality supports it; avoid abrupt chemistry changes.",
+  flowOxygenSubstrate: "Provide clean, well-oxygenated water, driftwood and root structure, several snug caves and shaded retreats. Maintain gentle-to-moderate circulation while avoiding stagnant areas beneath wood.",
+  socialBehaviour: "Captive reports describe successful breeding and keeping, but reliable group-size thresholds are not quantified. Adult males may defend caves; provide several suitable shelters and more than one feeding point. Do not infer sex-specific body-size differences.",
+  dietAndHealth: "The species is an omnivore, but specialist keepers differ on how readily it accepts vegetable foods. Offer varied sinking foods with both plant and animal components and observe actual preference; do not rely on algae alone.",
+  lifespanGrowthSourcing: "Captive lifespan and growth curve are not established. L107, L184 and LDA003 are treated as one allocation in specialist references. Responsible captive-bred provenance is especially important where wild collection or export restrictions apply; South African legal status is unverified.",
+  breeding: "Captive breeding is reported. Ancistrus are cave spawners and males typically guard the clutch, but reliable L107-specific clutch size, incubation duration and fry first-food schedules were not verified.",
+  communitySuitability: { verdict: "Conditional", reason: "Generally manageable with peaceful fish in stable, soft, well-oxygenated freshwater, provided adult cave territories and bottom-feeding access are planned. Avoid crowding it with competing territorial loricariids." },
+  southAfricaLegal: legalPending,
+  unresolved: ["Confirm current export and conservation controls for the source population.", "Verify whether all trade fish sold as L107/L184/LDA003 share one locality identity.", "Establish captive lifespan and a measured adult feeding schedule.", "Verify L107-specific clutch, incubation and fry-rearing data.", "Check current South African import and possession requirements."],
+  sources: [
+    { label: "Ancistrus.at — Ancistrus sp. L107", url: "https://www.ancistrus.at/en/ancistrus/ancistrus-sp-l107/" },
+    { label: "Catfish Codex — Ancistrus sp. L107", url: "https://catfishcodex.com/page-one/ancistrus/ancistrus-sp-l107/" },
+    { label: "Ancistrus.at — LDA003/L184 Brilliant Bristlenose identity", url: "https://www.ancistrus.at/en/ancistrus/ancistrus-sp-lda003/" }
+  ],
+  feedingNotes: plecoBatchFeeding(
+    "Varied sinking omnivore foods with both vegetable and animal components; use suitable prepared foods and frozen/live invertebrates while observing individual acceptance.",
+    "No measured L107 daily ration is published; provide modest regular meals and monitor body condition.",
+    "Growing fish need regular access to appropriately sized sinking foods; exact juvenile intervals are not established.",
+    "No reliable L107 fry first-food timetable was verified; use appropriately fine foods only after yolk-sac absorption and confirm acceptance.",
+    "Spread foods across the bottom and provide multiple feeding points if other catfish share the aquarium.",
+    "Remove uneaten foods promptly and siphon organic debris from roots, caves and substrate."
+  )
+});
+
+FISH_RESEARCH_PROFILES["pleco-l144"] = createPlecoResearchDraft({
+  id: "pleco-l144", reviewedOn: "2026-12-28",
+  identification: "Black-eyed Yellow Bristlenose — a yellow captive-bred *Ancistrus* form commonly sold under the L144 label. The label is used inconsistently: the original wild-caught L144 was a yellow individual from Paraguay with an uncertain species identity, while many modern aquarium fish sold as L144 are yellow forms of the common bristlenose strain. This profile describes the black-eyed yellow aquarium form and does not claim it is the original wild L144.",
+  adultSizeAndFootprint: "Specialist captive-form references report approximately 12–15 cm total length; another L144 account gives 13–14 cm. An aquarium of at least 80 cm length is commonly recommended; provide caves and adequate bottom area for adult males.",
+  originAndHabitat: "The modern yellow-black-eyed form is an aquarium-bred colour strain with no confirmed wild distribution. The historical L144 designation was associated with a single yellow wild-caught Ancistrus from Paraguay, but the original taxonomic identity remains uncertain.",
+  waterAndStability: "Specialist references give approximately 20–28°C and pH 6.0–8.5, with conductivity below 900 µS/cm in one profile. These are broad captive-form references, not a precise wild-species prescription. Maintain stable, clean freshwater.",
+  flowOxygenSubstrate: "Provide efficient biological filtration, good oxygenation, driftwood or roots, and several caves or crevices. Keep the substrate easy to clean and avoid overcrowding cave entrances.",
+  socialBehaviour: "Usually peaceful with other fish, but mature males can defend caves and breeding sites. Provide more than one shelter and watch for persistent exclusion of other bottom-dwellers.",
+  dietAndHealth: "Omnivorous with a strong need for varied plant-containing foods. Offer vegetable-rich sinking foods alongside suitable prepared and frozen foods; do not feed only algae wafers or vegetables.",
+  lifespanGrowthSourcing: "Captive lifespan and line-specific growth data are not established. Yellow, lemon, black-eyed and blue-eyed labels are used inconsistently in trade; eye colour and breeder lineage should be recorded separately rather than inferred from a sales name. South African legal status is unverified.",
+  breeding: "Bristlenose catfish are cave spawners; the male typically selects and guards the cave and eggs. The yellow strain is bred in captivity, but exact L144-line clutch size, incubation and fry-rearing schedules are not consistently documented.",
+  communitySuitability: { verdict: "Conditional", reason: "Generally suitable with peaceful community fish in a mature, well-filtered aquarium, provided there is sufficient floor space, wood and separate cave access. Avoid mixing unidentified breeding lines if maintaining a particular colour strain matters." },
+  southAfricaLegal: legalPending,
+  unresolved: ["Establish the lineage and identity of the original wild L144 separately from current captive yellow strains.", "Confirm whether the local stock is black-eyed yellow, blue-eyed lemon or another yellow line.", "Verify line-specific adult size, lifespan and fry development.", "Check current South African import and possession requirements."],
+  sources: [
+    { label: "Ancistrus.at — L144 yellow bristlenose profile", url: "https://www.ancistrus.at/en/ancistrus/ancistrus-sp-l144/" },
+    { label: "Ancistrus.at — Yellow-black-eyed captive form and L144 confusion", url: "https://www.ancistrus.at/en/ancistrus/ancistrus-yellow-black-eyed/" },
+    { label: "ScotCat — Ancistrus sp. L144", url: "https://www.scotcat.com/loricariidae/ancistrus_sp_l144.htm" },
+    { label: "Catfish Study Group — L144 identity history", url: "https://www.catfishstudygroup.org/pdf/journal/2020_4.pdf#page=20" },
+    { label: "Fauna Tropica — Ancistrus Yellow Black Eye", url: "https://www.faunatropica.eu/animals/fish/loricariidae/ancistrus-sp-yellow-black-eye/" }
+  ],
+  feedingNotes: plecoBatchFeeding(
+    "Vegetable-rich sinking foods and prepared omnivore foods, with suitable frozen or live invertebrate foods in rotation.",
+    "No measured daily ration is published; offer modest regular meals and monitor body condition and leftovers.",
+    "Growing fish need regular access to appropriately sized sinking foods; exact juvenile intervals are not established.",
+    "No reliable L144-strain fry first-food schedule was verified.",
+    "Place food near more than one retreat so tankmates do not monopolise the bottom.",
+    "Remove uneaten vegetables and frozen foods promptly and siphon waste from caves and substrate."
+  )
+});
+
+FISH_RESEARCH_PROFILES["pleco-lda12"] = createPlecoResearchDraft({
+  id: "pleco-lda12", reviewedOn: "2026-12-28",
+  identification: "Black-spotted Hypostomus — *Hypostomus nigromaculatus* (Schubart, 1964), LDA12. The species has dark spots on the body and is distinct from similar *Hypostomus cf. nigromaculatus* populations reported from the same broader basin.",
+  adultSizeAndFootprint: "Specialist records report approximately 12–15 cm total length. An aquarium length of at least 80 cm is cited; provide a broad bottom area and effective filtration.",
+  originAndHabitat: "Native to the upper Paraná drainage in São Paulo State, Brazil, including the Rio Mogi Guaçu and records from the Ribeirão Atlântico and nearby tributaries.",
+  waterAndStability: "Welsfans and L-Welse report approximately 18–24°C and pH 6.0–8.0. GH, KH and TDS targets are not established. This is a cooler-water Hypostomus; do not substitute generic warm tropical pleco temperatures.",
+  flowOxygenSubstrate: "Provide clean, well-oxygenated water with stable rockwork, open bottom space and wood or other secure shelter. Avoid excessive heat and poor water circulation.",
+  socialBehaviour: "Welsfans recommends keeping this species in small groups and describes it as relatively calm for its genus. Exact group size and captive conspecific aggression thresholds are not quantified; provide sufficient floor area and multiple retreats.",
+  dietAndHealth: "Classified as omnivorous. Offer varied sinking foods with plant matter and suitable animal foods; individual acceptance of vegetables varies. Do not assume it is an obligate wood-eater.",
+  lifespanGrowthSourcing: "Captive lifespan and growth curve are not established. Identification should distinguish *H. nigromaculatus* from the similar *H. cf. nigromaculatus* population using diagnostic characters and provenance. South African legal and import status is unverified.",
+  breeding: "Aquarium breeding is reported in specialist literature, but a reliable accessible species-specific clutch, incubation, parental-care and fry-feeding protocol was not verified.",
+  communitySuitability: { verdict: "Conditional", reason: "Potentially suitable with peaceful fish that prefer cooler, stable freshwater. Its lower temperature range must be respected, and group housing requires adequate floor area and feeding access." },
+  southAfricaLegal: legalPending,
+  unresolved: ["Verify current taxonomic separation from the similar *H. cf. nigromaculatus* population.", "Confirm long-term captive lifespan and growth.", "Retrieve the detailed LDA12 captive breeding account and fry protocol.", "Check current South African import and possession requirements."],
+  sources: [
+    { label: "Welsfans — Hypostomus nigromaculatus LDA12", url: "https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=57" },
+    { label: "L-Welse — Hypostomus nigromaculatus", url: "https://www.l-welse.com/reviewpost/showproduct.php/product/811" },
+    { label: "Südamerikafans — LDA12 literature record", url: "https://www.suedamerikafans.de/en/wels-datenbank/wels-literatur-quellen-details/?db_link_limit=&meta=&quelle=594" }
+  ],
+  feedingNotes: plecoBatchFeeding(
+    "Varied omnivore foods including quality sinking pellets or tablets, plant matter and suitable frozen or live invertebrate foods.",
+    "No measured daily ration is available; provide modest regular meals and observe body condition and water quality.",
+    "Growing fish need regular access to appropriately sized sinking foods; exact juvenile frequency is not established.",
+    "A species-specific fry first-food schedule was not verified.",
+    "If kept in a group, distribute food across the bottom so all fish can feed without competing at one point.",
+    "Remove uneaten foods promptly and siphon waste from rocks and substrate."
+  )
+});
+
+FISH_RESEARCH_PROFILES["pleco-l514"] = createPlecoResearchDraft({
+  id: "pleco-l514", reviewedOn: "2026-12-28",
+  identification: "Bolivian Frog-headed Bristlenose — undescribed *Ancistrus* sp. L514, documented from the Rio Blanco region of Bolivia. Its broad, frog-like head, short fins, oval sucker mouth and fine reticulated body pattern distinguish it from many other bristlenoses. Keep the old catalogue label Blanco Bristlenose as a searchable trade alias.",
+  adultSizeAndFootprint: "Approximately 8–10 cm standard length and about 10 cm total length are reported. Specialist sources recommend 60–80 cm aquarium length; use the larger footprint where possible and provide several narrow wood crevices.",
+  originAndHabitat: "Recorded from the Rio Baures and Rio Iténez in Bolivia. Collected in flowing near-bank sections and associated with narrow cracks and crevices in submerged wood.",
+  waterAndStability: "Ancistrus.at reports 23–28°C, pH 5.5–7.5 and conductivity below 450 µS/cm; L-Welse reports 24–30°C. Preserve the temperature difference and provide stable, clean, oxygen-rich water. GH, KH and TDS targets are not established.",
+  flowOxygenSubstrate: "Provide strong circulation and high oxygenation, with submerged wood, narrow crevices and stable shelter. Avoid stagnant areas and ensure the fish can access food without being displaced by larger catfish.",
+  socialBehaviour: "Species-specific group size and conspecific aggression are not established. Do not assume it should be kept in a group; provide separate retreats and monitor interactions.",
+  dietAndHealth: "Species-specific diet proportions are not established. Offer varied sinking omnivore foods with vegetable and suitable invertebrate components. Its specialised head and mouth shape are identification features, not evidence that it is an algae-only feeder.",
+  lifespanGrowthSourcing: "Captive lifespan, growth curve and routine health sensitivities are not established. L514 was documented from the 2018 Bolivia expedition and presented in 2019. South African legal and import status is unverified.",
+  breeding: "Ancistrus.at reports captive breeding for L514, but a reliable species-specific clutch size, incubation period, parental-care description and fry first-food protocol were not available in the reviewed sources.",
+  communitySuitability: { verdict: "Conditional", reason: "Potentially suitable with peaceful fish that tolerate warm, oxygen-rich flowing water. Provide secure wood crevices and ensure the small bristlenose is not outcompeted at feeding sites." },
+  southAfricaLegal: legalPending,
+  unresolved: ["Confirm detailed seasonal habitat and water chemistry for the Rio Baures/Rio Iténez populations.", "Verify exact adult total length and long-term aquarium footprint.", "Find species-specific diet proportions and full captive breeding/fry data.", "Check current South African import and possession requirements."],
+  sources: [
+    { label: "Ancistrus.at — Ancistrus sp. L514", url: "https://www.ancistrus.at/en/ancistrus/ancistrus-sp-l514/" },
+    { label: "L-Welse — Ancistrus sp. L514, Rio Baures and Rio Iténez", url: "https://www.l-welse.com/reviewpost/showproduct.php/product/2560/cat/44" },
+    { label: "ScotCat — Ancistrus sp. L514", url: "https://www.scotcat.com/loricariidae/ancistrus_sp_l514_2.htm" }
+  ],
+  feedingNotes: plecoBatchFeeding(
+    "Varied sinking omnivore foods with vegetable matter and suitable frozen or live invertebrate foods; exact L514 diet proportions are unknown.",
+    "No measured daily schedule is published; offer modest regular meals and observe intake.",
+    "Growing fish need appropriately sized sinking foods; juvenile-specific intervals are not established.",
+    "No verified L514 fry first-food schedule was located.",
+    "Place food near wood retreats and use more than one feeding point if other bottom fish are present.",
+    "Remove uneaten prepared and frozen foods promptly and clean debris from wood crevices."
+  )
+});
+
+FISH_RESEARCH_PROFILES["pleco-l276"] = createPlecoResearchDraft({
+  id: "pleco-l276", reviewedOn: "2026-12-28",
+  identification: "Bloodfin Bulldog Pleco — *Chaetostoma lineopunctatum* (Regan, 1904), L276. The orange-red dorsal and caudal fin edges are a variable feature and are not a sex marker; some specimens show less red.",
+  adultSizeAndFootprint: "Specialist sources report up to approximately 15 cm total length. A species-specific minimum aquarium footprint is not established; provide a broad bottom area, strong filtration and secure rock shelters.",
+  originAndHabitat: "Recorded from the Rio San Alejandro and Rio Huacamayo in Peru. Unlike many high-Andean *Chaetostoma*, L276 is associated with warmer lowland fast-flowing river sections.",
+  waterAndStability: "Catfish Codex reports approximately 27–31°C for the Rio San Alejandro population. Reliable species-specific pH, hardness, GH, KH and TDS targets were not verified. Maintain clean, warm, highly oxygenated freshwater.",
+  flowOxygenSubstrate: "Provide strong current, high oxygenation, smooth rocks and gravel, and secure resting surfaces. Avoid stagnant water and excessive organic waste; protect delicate plants because grazing may damage broad leaves.",
+  socialBehaviour: "The genus is generally peaceful toward unrelated fish, but territorial interactions can occur around rocks and feeding sites. Exact L276 group size and conspecific aggression thresholds are not established.",
+  dietAndHealth: "Vegetable and aufwuchs foods are important; suitable frozen or live invertebrates can be offered as part of a varied diet. Do not assume every individual accepts prepared foods readily; observe intake.",
+  lifespanGrowthSourcing: "Captive lifespan and growth curve are not established. The species is uncommon in trade and detailed captive-care reports remain limited. South African import and possession status is unverified.",
+  breeding: "No reliable L276-specific captive breeding protocol was verified. Some *Chaetostoma* species spawn in protected rock or cave sites with male guarding, but this should not be presented as confirmed L276 behaviour.",
+  communitySuitability: { verdict: "Conditional", reason: "Can be considered with peaceful fish that tolerate warm, fast-flowing, oxygen-rich water. Avoid slow-water tankmates and competing territorial bottom-dwellers; the specialised current requirement is the main constraint." },
+  southAfricaLegal: legalPending,
+  unresolved: ["Verify the temperature range across the full natural distribution.", "Confirm adult size, practical tank footprint and prepared-food acceptance.", "Find L276-specific captive spawning and fry-rearing records.", "Check current South African import and possession requirements."],
+  sources: [
+    { label: "Catfish Codex — Chaetostoma lineopunctatum L276", url: "https://catfishcodex.com/page-one/chaetostoma/chaetostoma-lineopunctatum/" },
+    { label: "ScotCat — Chaetostoma lineopunctatum", url: "https://www.scotcat.com/loricariidae/chaetostoma_lineopunctatum.htm" }
+  ],
+  feedingNotes: plecoBatchFeeding(
+    "Vegetable-rich sinking foods and natural aufwuchs, with suitable frozen or live invertebrates in rotation; exact dietary proportions are not established.",
+    "No measured L276 schedule is published; offer modest portions and verify that prepared foods are accepted.",
+    "Growing fish need regular access to appropriately sized vegetable-rich and sinking foods; exact intervals are unknown.",
+    "No L276 fry first-food protocol was verified.",
+    "Feed on several rock surfaces or at separate points so other bottom-dwellers do not exclude it.",
+    "Remove uneaten frozen foods and vegetables promptly and siphon debris from gravel and rockwork."
+  )
+});
+
+FISH_RESEARCH_PROFILES["pleco-l239"] = createPlecoResearchDraft({
+  id: "pleco-l239", reviewedOn: "2026-12-28",
+  identification: "Blue Panaque — *Iriancistrus beggini* (Lujan, Arce & Armbruster, 2009), L239. The 2026 multilocus revision transferred this species from *Baryancistrus* to the newly established genus *Iriancistrus*. Older sources and aquarium literature may still use *Baryancistrus beggini*.",
+  adultSizeAndFootprint: "The 2026 taxonomic paper records a maximum of 86.5 mm standard length; aquarium references commonly report approximately 10–12 cm total length. Seriously Fish gives an 80 × 30 cm base reference. Provide a mature, well-filtered aquarium with a broad bottom and multiple rock crevices.",
+  originAndHabitat: "Known from the upper Orinoco and lower tributaries, including the Ventuari and Orinoco confluence in Venezuela and the lower Guaviare in Colombia. It occupies shallow, fast-flowing rocky areas and crevices among boulders.",
+  waterAndStability: "Seriously Fish reports 26–30°C, pH 5.5–7.5 and hardness 1–10 dGH; ScotCat reports 24–28°C and pH 6.5–7.2. Keep the difference visible and prioritise stable, clean, oxygen-rich water. KH and TDS targets are not established.",
+  flowOxygenSubstrate: "Use a flowing-river layout with rounded rocks, boulders and narrow crevices, strong circulation and high oxygen. Keep water exceptionally clean; this species is sensitive to organic waste and unstable conditions.",
+  socialBehaviour: "Territorial toward conspecifics, especially around shelters. It is not recommended as a routine general-community pleco; provide separate retreats and avoid crowding it with other cave-defending loricariids.",
+  dietAndHealth: "Wild feeding is based on periphyton and associated microfauna growing on rocks. Allow biofilm to develop and supplement with quality sinking foods, vegetable-containing foods and suitable frozen/live invertebrates. Newly imported fish may be undernourished and need careful quarantine and acclimatisation.",
+  lifespanGrowthSourcing: "IUCN assessed the species as Vulnerable in 2023; habitat degradation from gold mining and ornamental-fish collection are concerns. Captive lifespan is unknown. Confirm legal, responsible provenance and avoid purchasing emaciated fish with sunken eyes.",
+  breeding: "Cave spawning is reported; the male guards eggs. Captive breeding has occurred but is uncommon, and fry survival can be difficult. Exact clutch size and a dependable fry-rearing schedule remain unresolved.",
+  communitySuitability: { verdict: "No", reason: "Not recommended for the general community aquarium. Its need for a mature, clean, oxygen-rich flowing-water setup, territorial behaviour and conservation-sensitive sourcing require specialist planning." },
+  southAfricaLegal: legalPending,
+  unresolved: ["Monitor any subsequent taxonomic changes after the 2026 transfer to *Iriancistrus*.", "Resolve conflicting temperature and pH recommendations with locality-specific evidence.", "Verify long-term captive lifespan and a repeatable fry-rearing protocol.", "Confirm current South African import, possession and conservation requirements."],
+  sources: [
+    { label: "Neotropical Ichthyology — 2026 Hemiancistrus revision and Iriancistrus description", url: "https://www.ni.bio.br/1982-0224-2026-0004/" },
+    { label: "ScotCat — Iriancistrus beggini", url: "https://www.scotcat.com/factsheets/iriancistrus_beggini.htm" },
+    { label: "Seriously Fish — Baryancistrus beggini L239 (older combination)", url: "https://www.seriouslyfish.com/species/baryancistrus-beggini" },
+    { label: "Practical Fishkeeping — L239 species description", url: "https://www.practicalfishkeeping.co.uk/fishkeeping-news/l239-named-baryancistrus-beggini/" }
+  ],
+  feedingNotes: plecoBatchFeeding(
+    "Periphyton and biofilm supplemented with quality sinking foods, vegetable-containing foods and suitable frozen or live invertebrates.",
+    "Newly imported fish may require several small meals daily during acclimatisation; once settled, adjust to observed intake and body condition.",
+    "Growing fish need frequent access to fine, appropriately sized foods and established biofilm; exact fry intervals are not established.",
+    "Fry survival is reported as difficult; no dependable L239 first-food schedule was verified.",
+    "Provide multiple grazing surfaces and feeding points so territorial fish do not exclude one another.",
+    "Remove uneaten prepared and frozen foods promptly and keep rock crevices free of accumulated waste."
+  )
+});
+
+FISH_RESEARCH_PROFILES["pleco-l128"] = createPlecoResearchDraft({
+  id: "pleco-l128", reviewedOn: "2026-12-28",
+  identification: "Blue Phantom Pleco — L128, an undescribed Orinoco loricariid traditionally sold as *Hemiancistrus* sp. The generic placement is tentative. The 2026 revision moved *Hemiancistrus subviridis* to *Iriancistrus*, but it did not establish that L128 is the same species; retain L128 as an unresolved trade identity.",
+  adultSizeAndFootprint: "Seriously Fish records 180 mm standard length; other aquarium references report approximately 20–30 cm total length. A base around 120 × 30 cm is a specialist reference. Provide more floor area for a large adult and multiple secure retreats.",
+  originAndHabitat: "Known from the northern Rio Orinoco drainage in Venezuela. It inhabits flowing water over rocky substrates and large boulders; exact collection locality should be retained when known.",
+  waterAndStability: "Seriously Fish reports 25–30°C, pH 6.0–7.0 and hardness 2–12 dGH. Other aquarium accounts give pH up to 7.5. Maintain stable, clean, strongly oxygenated water; KH and TDS targets are not established.",
+  flowOxygenSubstrate: "Provide strong circulation, high oxygen, smooth boulders and shaded rock crevices. A mature, well-filtered river-style aquarium is preferable; avoid stagnant areas and organic waste accumulation.",
+  socialBehaviour: "Can be territorial toward other plecos, especially conspecifics and cave competitors. Provide separate shelters and visual breaks. Newly imported fish can be delicate and should be assessed for a rounded abdomen and clear, non-sunken eyes.",
+  dietAndHealth: "Omnivorous, browsing algae and aufwuchs while accepting vegetable foods and suitable animal foods. Offer varied sinking foods and monitor intake; newly imported or emaciated individuals may need careful acclimatisation.",
+  lifespanGrowthSourcing: "Captive lifespan and growth curve are not established. L128 is sometimes confused with *Iriancistrus subviridis* (formerly *Hemiancistrus subviridis*, L200), but the relationship remains unconfirmed. South African legal and import status is unverified.",
+  breeding: "Cave spawning is reported for Blue Phantom Plecos in aquarium accounts, but a consistent L128-specific clutch, incubation and fry-rearing protocol was not established from the reviewed evidence.",
+  communitySuitability: { verdict: "Conditional", reason: "May be kept with robust peaceful fish that tolerate warm, oxygen-rich flowing water, but its adult size, territorial behaviour and delicate import condition make it unsuitable for small or lightly filtered community tanks." },
+  southAfricaLegal: legalPending,
+  unresolved: ["Confirm whether L128 represents a distinct species or a colour/locality form related to *Iriancistrus subviridis*.", "Reconcile 18 cm standard length with larger total-length reports.", "Verify L128-specific social and captive breeding requirements.", "Check current South African import and possession requirements."],
+  sources: [
+    { label: "Seriously Fish — Hemiancistrus sp. L128", url: "https://www.seriouslyfish.com/species/hemiancistrus-sp/" },
+    { label: "Practical Fishkeeping — Blue Phantom Plec care", url: "https://www.practicalfishkeeping.co.uk/features/keeping-phantom-plecs-at-home/" },
+    { label: "Fauna Tropica — Hemiancistrus sp. L128", url: "https://www.faunatropica.eu/animals/fish/loricariidae/hemiancistrus-sp-l128/" },
+    { label: "Neotropical Ichthyology — 2026 Hemiancistrus revision", url: "https://www.ni.bio.br/1982-0224-2026-0004/" }
+  ],
+  feedingNotes: plecoBatchFeeding(
+    "Varied omnivore foods including natural aufwuchs, vegetable-rich sinking foods and suitable frozen or live invertebrates.",
+    "No measured L128 daily ration is published; newly imported or thin fish may need several small meals while acclimatising.",
+    "Growing fish need regular access to appropriately sized sinking foods; juvenile frequency is not established.",
+    "No reliable L128 fry first-food schedule was verified.",
+    "Use separate feeding locations and shelters where other loricariids share the aquarium.",
+    "Remove uneaten frozen foods and prepared foods promptly and clean waste from rock crevices."
+  )
+});
+
+FISH_RESEARCH_PROFILES["pleco-l137"] = createPlecoResearchDraft({
+  id: "pleco-l137", reviewedOn: "2026-12-28",
+  identification: "Blue-eyed Red-fin Pleco — *Hypostomus soniae* Hollanda Carvalho & Weber, 2005, L137. Blue eyes distinguish it from many other *Hypostomus*; fin colour varies from brown to orange-red. Do not merge it with the separate L077 Bruno trade record merely because older lists sometimes repeat the code.",
+  adultSizeAndFootprint: "FishBase records 16.37 cm standard length; aquarium and specialist sources report approximately 20–30 cm total length. A 120 cm aquarium length is recommended in specialist care accounts; provide substantial bottom area and strong filtration.",
+  originAndHabitat: "Endemic to the Rio Tapajós in Pará, Brazil. The type locality includes temporary pools along river margins; habitat use is not limited to fast current throughout the year.",
+  waterAndStability: "Specialist references report approximately 24–30°C and pH 5.5–7.5, with some aquarium accounts narrowing the range to 24–28°C. GH, KH and TDS targets are not established. Maintain stable, clean water and avoid excess heat.",
+  flowOxygenSubstrate: "Provide a large footprint, secure wood and caves, effective filtration and open bottom routes. The species belongs to the wood-eating *Hypostomus cochliodon* group; wood is an important part of the habitat and diet.",
+  socialBehaviour: "Generally calm toward many midwater fish but can be intolerant of other loricariids and competing bottom-dwellers. Provide adequate floor space and separate shelters; do not assume it is suitable for a crowded pleco community.",
+  dietAndHealth: "A wood-associated grazer with spoon-shaped teeth. Provide suitable seasoned wood and varied vegetable-rich sinking foods; occasional suitable animal foods may be offered, but do not rely on algae alone. It produces substantial waste and needs strong filtration.",
+  lifespanGrowthSourcing: "IUCN assessed *H. soniae* as Least Concern in 2022. Captive lifespan and growth curve are not established. The species is confined to the Tapajós basin; confirm provenance and do not confuse its variable red fins with unrelated Hypostomus forms.",
+  breeding: "Reliable species-specific captive breeding and fry-rearing reports were not verified. Do not assume that the breeding behaviour of other wood-eating Hypostomus applies unchanged.",
+  communitySuitability: { verdict: "Conditional", reason: "Can suit a large aquarium with peaceful midwater fish, but adult size, wood-eating needs, waste output and intolerance of other loricariids limit its use in small or crowded community tanks." },
+  southAfricaLegal: legalPending,
+  unresolved: ["Resolve the 16.37 cm standard-length record versus larger total-length aquarium reports.", "Confirm a practical long-term tank footprint and wood provision requirements.", "Find species-specific captive lifespan and breeding/fry evidence.", "Check current South African import and possession requirements."],
+  sources: [
+    { label: "FishBase — Hypostomus soniae field guide", url: "https://www.fishbase.se/Fieldguide/FieldGuideSummary.php?c_code=076&genusname=Hypostomus&speciesname=soniae" },
+    { label: "ScotCat — Hypostomus soniae", url: "https://www.scotcat.com/loricariidae/hypostomus_soniae.htm" },
+    { label: "Aquarium Glaser — L137 Hypostomus soniae", url: "https://www.aquariumglaser.de/en/10-catfishes/10b-catfishes-suckermouths-plecos-and-l-numbers/l137_hypostomus_soniae_cochliodon_soniae_en/" },
+    { label: "Catfish Codex — Hypostomus soniae L137", url: "https://catfishcodex.com/page-one/hypostomus/hypostomus-soniae-l137/" }
+  ],
+  feedingNotes: plecoBatchFeeding(
+    "Provide seasoned suitable wood, vegetable-rich sinking foods and varied prepared foods; occasional suitable invertebrate foods can supplement the diet.",
+    "No measured L137 daily ration is established; offer modest regular meals and monitor body condition and waste output.",
+    "Growing fish need regular access to wood and appropriately sized sinking foods; exact juvenile intervals are unknown.",
+    "No reliable L137 fry first-food schedule was verified.",
+    "Provide several bottom feeding locations so other loricariids cannot exclude it from food and wood.",
+    "Remove uneaten foods and siphon waste frequently because this species can produce substantial organic load."
+  )
+});
