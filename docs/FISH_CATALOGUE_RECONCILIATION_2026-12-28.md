@@ -106,3 +106,22 @@ Three additional photo candidates have been added to the GitHub image registry:
 - **Grant's peacock** — *Aulonocara stuartgranti* · `aulonocara-stuartgranti` · Riftreef · CC BY 2.5 selected · Wikimedia Commons. Status: `needs_review`. Important filename mismatch: the source filename says `Aulonocara jacobfreigi.jpg`, but its Commons description identifies the subject as *A. stuartgranti* (Riftreef). Verify the photographed phenotype/variant before authorisation.
 
 All three are provisional exact-taxon candidates, not cleared photographs. No image-render verification or final user authorisation is claimed.
+
+
+## Image-source discovery batch 05 — 28 December 2026
+
+Three additional exact-taxon photo candidates were identified and added to the GitHub image registry:
+
+- **Copadichromis borleyi** — *Copadichromis borleyi* · `copadichromis-borleyi` · NasserHalaweh · CC BY-SA 4.0 · Wikimedia Commons. Provisional exact-taxon candidate.
+- **Frontosa** — *Cyphotilapia frontosa* · `cyphotilapia-frontosa` · Hectonichus · CC BY-SA 3.0 selected (GFDL also offered) · Wikimedia Commons. Provisional exact-taxon candidate.
+- **Green chromide** — *Etroplus suratensis* · `etroplus-suratensis` · Peter Corbett · CC BY 2.0 · Wikimedia Commons; Flickr source licence reviewed on Commons. Provisional exact-taxon candidate.
+
+All three remain `needs_review`. The file pages identify the relevant taxa and provide reuse licences, but visual specimen comparison, rendered-image checks and final authorisation remain outstanding. No image is marked cleared.
+
+## GitHub-only image inventory reconciliation — 28 December 2026 (batch 05)
+
+- Active canonical fish inventory: **830 unique IDs**.
+- Image-candidate registry: **189 records**; **58 keys** match active canonical fish IDs. The remaining **131 unmatched keys** are excluded from current catalogue coverage.
+- Canonical matches: **26 marked cleared**, **30 marked needs_review**, and **2 lookalikes pending individual authorisation**.
+- **772 canonical fish IDs** have no matching image-candidate record.
+- These are registry metadata counts only; they do not establish that each image URL loads, that each image is visually verified in the app, or that pending candidates are authorised for final display.

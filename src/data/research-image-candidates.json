@@ -2029,5 +2029,38 @@
     "imageTargetScientificName": "Aulonocara stuartgranti",
     "imageReviewedAt": "2026-12-28",
     "imageNotes": "Commons description explicitly identifies the photographed subject as Aulonocara stuartgranti, Riftreef. The filename Aulonocara jacobfreigi.jpg is misleading and must not be used as the taxonomic identification. Photographer/author Riftreef; CC BY 2.5 is selectable (other offered licences include GFDL and CC BY-SA 3.0). Provisional exact-taxon candidate; verify phenotype/variant against the Grant's peacock catalogue entry and obtain final authorisation before display."
+  },
+  "copadichromis-borleyi": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cichlidae_Copadichromis_borleyi_1.jpg?width=1000",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Cichlidae_Copadichromis_borleyi_1.jpg",
+    "imageCredit": "NasserHalaweh",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageStatus": "needs_review",
+    "imageMatchType": "exact",
+    "imageTargetScientificName": "Copadichromis borleyi",
+    "imageReviewedAt": "2026-12-28",
+    "imageNotes": "Commons caption and description identify Copadichromis borleyi; photograph at Wilhelma Zoological-Botanical Garden Stuttgart. Author NasserHalaweh; CC BY-SA 4.0. Provisional exact-taxon candidate; visual inspection and final authorisation remain pending."
+  },
+  "cyphotilapia-frontosa": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cichlidae_-_Cyphotilapia_frontosa.JPG?width=1000",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Cichlidae_-_Cyphotilapia_frontosa.JPG",
+    "imageCredit": "Hectonichus",
+    "imageLicense": "CC BY-SA 3.0 (GFDL also offered)",
+    "imageStatus": "needs_review",
+    "imageMatchType": "exact",
+    "imageTargetScientificName": "Cyphotilapia frontosa",
+    "imageReviewedAt": "2026-12-28",
+    "imageNotes": "Commons description identifies Cyphotilapia frontosa on display at the Museo di Storia Naturale e del Territorio, Calci, Italy. Photographer Hectonichus; CC BY-SA 3.0 selected (GFDL also offered). Provisional exact-taxon candidate; visual inspection and final authorisation remain pending."
+  },
+  "etroplus-suratensis": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Etroplus_suratensis.jpg?width=1000",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Etroplus_suratensis.jpg",
+    "imageCredit": "Peter Corbett",
+    "imageLicense": "CC BY 2.0",
+    "imageStatus": "needs_review",
+    "imageMatchType": "exact",
+    "imageTargetScientificName": "Etroplus suratensis",
+    "imageReviewedAt": "2026-12-28",
+    "imageNotes": "Commons caption identifies Green chromide (Etroplus suratensis); source is Peter Corbett's Flickr photograph, licence reviewed on Commons and confirmed as CC BY 2.0. Provisional exact-taxon candidate; visual inspection and final authorisation remain pending."
   }
 }
