@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react';
+import { createContext, useContext, useEffect, useMemo, useState } from 'react';
 import {
   Fish, Leaf, Search, Shell, Waves, ChevronRight, Droplets,
   Menu, X, Sparkles, FlaskConical, AlertCircle, ArrowLeft, HeartPulse,
@@ -104,6 +104,8 @@ function fishDirectoryCountLabel(records: CanonicalCatalogueRecord[]) {
     : `${records.length} fish listings`;
 }
 
+const CatalogueImageOverridesContext = createContext<Record<string, CatalogueImageOverride>>({});
+
 type CatalogueImageOverride = {
   fish_id: string;
   common_name: string;
@@ -137,17 +139,19 @@ function withImageOverride(record: CanonicalCatalogueRecord, override?: Catalogu
 }
 
 function FishPhotoSlot({ record, compact = false }: { record: CanonicalCatalogueRecord & { imageNotes?: string; imageStatus?: string }; compact?: boolean }) {
+  const imageOverrides = useContext(CatalogueImageOverridesContext);
+  const displayRecord = withImageOverride(record, imageOverrides[record.id]);
   const [failed, setFailed] = useState(false);
-  useEffect(() => setFailed(false), [record.imageUrl]);
-  const aiGeneratedPending = record.imageStatus === 'generated_ai_pending_visual_review';
-  const hasAttribution = Boolean(record.imageUrl && record.imageCredit && record.imageLicense && (record.imageSourceUrl || aiGeneratedPending));
-  const cleared = record.imageStatus === 'cleared' && hasAttribution;
-  const licenceRecorded = /^(CC0 1\\.0|CC BY(?:-SA)?(?: \\d+(?:\\.\\d+)?)?|Creative Commons Attribution|Public domain(?:\\s|$))/i.test(record.imageLicense || '')
-    && !/not established|not yet|pending|to confirm|permission/i.test(record.imageLicense || '');
-  const reviewCandidate = (record.imageStatus === 'needs_review' || record.imageStatus === 'lookalike_pending_authorisation') && hasAttribution && licenceRecorded;
-  const lookalikeCandidate = record.imageStatus === 'lookalike_pending_authorisation';
+  useEffect(() => setFailed(false), [displayRecord.imageUrl]);
+  const aiGeneratedPending = displayRecord.imageStatus === 'generated_ai_pending_visual_review';
+  const hasAttribution = Boolean(displayRecord.imageUrl && displayRecord.imageCredit && displayRecord.imageLicense && (displayRecord.imageSourceUrl || aiGeneratedPending));
+  const cleared = displayRecord.imageStatus === 'cleared' && hasAttribution;
+  const licenceRecorded = /^(CC0 1\\.0|CC BY(?:-SA)?(?: \\d+(?:\\.\\d+)?)?|Creative Commons Attribution|Public domain(?:\\s|$))/i.test(displayRecord.imageLicense || '')
+    && !/not established|not yet|pending|to confirm|permission/i.test(displayRecord.imageLicense || '');
+  const reviewCandidate = (displayRecord.imageStatus === 'needs_review' || displayRecord.imageStatus === 'lookalike_pending_authorisation') && hasAttribution && licenceRecorded;
+  const lookalikeCandidate = displayRecord.imageStatus === 'lookalike_pending_authorisation';
   const showImage = cleared || reviewCandidate || (aiGeneratedPending && hasAttribution);
-  const notes = record.imageNotes || '';
+  const notes = displayRecord.imageNotes || '';
   const lookalikeDetail = notes.split(/[.!?]/)[0].replace(/^(Lookalike only|Close lookalike|Historical illustration lookalike):\s*/i, '').trim();
   const reviewLabel = aiGeneratedPending
     ? 'AI-generated illustration · not a documentary photograph'
@@ -159,17 +163,17 @@ function FishPhotoSlot({ record, compact = false }: { record: CanonicalCatalogue
 
   const Wrapper = compact ? 'span' : 'div';
   return (
-    <Wrapper className={compact ? 'fish-photo-slot fish-photo-slot-compact' : 'fish-photo-slot'} aria-label={'Photo area for ' + record.commonName + (reviewLabel ? ' — ' + reviewLabel : '')}>
+    <Wrapper className={compact ? 'fish-photo-slot fish-photo-slot-compact' : 'fish-photo-slot'} aria-label={'Photo area for ' + displayRecord.commonName + (reviewLabel ? ' — ' + reviewLabel : '')}>
       {showImage && !failed
         ? <>
-            <img src={record.imageUrl} alt={record.commonName + (reviewLabel ? ' — ' + reviewLabel : '')} loading="lazy" onError={() => setFailed(true)} />
+            <img src={displayRecord.imageUrl} alt={displayRecord.commonName + (reviewLabel ? ' — ' + reviewLabel : '')} loading="lazy" onError={() => setFailed(true)} />
             {reviewLabel && <small className="fish-photo-review-note">{reviewLabel}</small>}
           </>
-        : record.imageStatus === 'permission_required'
+        : displayRecord.imageStatus === 'permission_required'
           ? <span>Photo permission required</span>
-          : record.imageStatus === 'no_match_found'
+          : displayRecord.imageStatus === 'no_match_found'
             ? <span>No reusable image found yet</span>
-            : record.imageStatus === 'rejected_identity'
+            : displayRecord.imageStatus === 'rejected_identity'
               ? <span>Identity review required before image assignment</span>
               : <span>Photo coming soon</span>}
     </Wrapper>
@@ -485,6 +489,7 @@ function App() {
   };
 
   return (
+    <CatalogueImageOverridesContext.Provider value={imageOverrides}>
     <div className="app-shell">
       <header className="topbar">
         <button className="icon-button mobile-menu" aria-label={menuOpen ? 'Close navigation' : 'Open navigation'} onClick={() => setMenuOpen(!menuOpen)}>
@@ -717,10 +722,10 @@ function App() {
                               return record.domain === 'Organisms' && record.status !== 'legal-review' && categoryMatch && record.subcategory === activeDirectoryGroup && waterMatch && (!selectedOrganism || (selectedOrganism.kind === 'catalogue' && selectedOrganism.id === record.id)) && searchText.includes(directorySearch.toLowerCase());
                             }).map(record => !selectedOrganism ? (
                                 <button type="button" className="organism-card-open organism-list-row" key={record.id} onClick={() => setSelectedOrganism({ kind: 'catalogue', id: record.id })}>
-                                  {currentCategory.id === 'fish' && <FishPhotoSlot record={withImageOverride(record, imageOverrides[record.id])} compact />}
+                                  {currentCategory.id === 'fish' && <FishPhotoSlot record={record} compact />}
                                   <span className="organism-list-copy"><strong>{record.commonName}</strong>{record.mainCategory === 'Fish' && record.waterTypeAssignmentPending && <small className="water-type-pending">Water type to confirm</small>}</span><ChevronRight size={18}/>
                                 </button>
-                              ) : (currentCategory.id === 'fish' ? <div className="fish-detail-blank"><FishPhotoSlot record={withImageOverride(record, imageOverrides[record.id])} /></div> : <div className="fish-detail-blank" style={{ minHeight: '65vh', background: '#fff', width: '100%' }} aria-label="Blank organism profile" />)
+                              ) : (currentCategory.id === 'fish' ? <div className="fish-detail-blank"><FishPhotoSlot record={record} /></div> : <div className="fish-detail-blank" style={{ minHeight: '65vh', background: '#fff', width: '100%' }} aria-label="Blank organism profile" />)
                             )}
                           </div>
 
@@ -781,7 +786,7 @@ function App() {
                             {displayedFishGroupRecords.map(record => selectedOrganism?.kind === 'catalogue' ? (
                               <article className="candidate-research-card organism-directory-card fish-research-profile" key={record.id}>
                                 <button type="button" className="back-button" onClick={() => setSelectedOrganism(null)}><ArrowLeft size={15}/> Back to {activeDirectoryGroup}</button>
-                                <FishPhotoSlot record={withImageOverride(record, imageOverrides[record.id])} />
+                                <FishPhotoSlot record={record} />
                                 <h3>{record.commonName}</h3>
                                 {record.scientificName && <em className="fish-detail-scientific-name">{record.scientificName}</em>}
                                 {record.researchProfile ? (
@@ -1067,7 +1072,7 @@ function App() {
                               </article>
                             ) : (
                               <button type="button" className="organism-card-open organism-list-row" key={record.id} onClick={() => setSelectedOrganism({ kind: 'catalogue', id: record.id })}>
-                                <FishPhotoSlot record={withImageOverride(record, imageOverrides[record.id])} compact />
+                                <FishPhotoSlot record={record} compact />
                                 <span className="organism-list-copy"><strong>{record.commonName}</strong>{record.waterTypeAssignmentPending && <small className="water-type-pending">Water type to confirm</small>}</span>
                                 <ChevronRight size={18}/>
                               </button>
@@ -1434,6 +1439,7 @@ function App() {
       {authOpen && <div className="auth-modal-backdrop" role="presentation" onClick={() => setAuthOpen(false)}><div className="auth-modal" role="dialog" aria-modal="true" aria-label="Sign in to Aquarium Adventures" onClick={event => event.stopPropagation()}><AuthPanel onClose={() => setAuthOpen(false)} /></div></div>}
       {menuOpen && <button className="scrim" aria-label="Close navigation" onClick={() => setMenuOpen(false)} />}
     </div>
+    </CatalogueImageOverridesContext.Provider>
   );
 }
 
