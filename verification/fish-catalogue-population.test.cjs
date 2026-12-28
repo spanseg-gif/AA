@@ -817,7 +817,7 @@ test('Freshwater Batch 04 connects ten existing canonical profiles with complete
 });
 
 
-test('Brackish Batch 12 connects ten new research-incomplete identities', () => {
+test('Brackish Batch 12 connects ten canonical research-incomplete identities and validates the corrected inventory', () => {
   const batch12 = fs.readFileSync(path.join(root, 'src/data/brackish-fish-research-batch-12.ts'), 'utf8');
   const ids = ["syngnathus-watermeyeri","monodactylus-falciformis","galeichthys-feliceps","chelon-richardsonii","liza-tricuspidens","gerres-methueni","pomadasys-commersonnii","rhabdosargus-holubi","acanthopagrus-berda","ambassis-productus"];
   for (const id of ids) {
