@@ -34,9 +34,9 @@ Three GitHub-native image sources were joined to the 828 canonical IDs:
 Results:
 - **111** canonical IDs have a matching record in the dedicated image-candidate registry.
 - **7** canonical IDs have an image URL in the fish-preview source; 2 overlap with the dedicated registry, leaving 5 additional IDs.
-- **38** canonical IDs have a non-empty image URL in catalogue-research; 9 overlap with the dedicated registry, leaving 29 additional IDs.
-- The three sources contain **145 unique canonical fish IDs** with at least one image URL/source record.
-- **683 of 828** canonical fish IDs have no image URL/source record in these three audited sources.
+- **39** canonical IDs have a non-empty image URL in catalogue-research; 9 overlap with the dedicated registry, leaving 30 additional IDs.
+- The three sources contain **146 unique canonical fish IDs** with at least one image URL/source record.
+- **682 of 828** canonical fish IDs have no image URL/source record in these three audited sources.
 - Within the dedicated image-candidate registry, **717 canonical IDs** have no matching registry entry. This is a registry-only gap, not the full three-source gap; the 29 catalogue-research-only and 5 preview-only IDs explain the difference.
 - Overlaps: 2 preview/registry IDs; 9 catalogue-research/registry IDs; no preview/catalogue-research overlap.
 
@@ -54,7 +54,7 @@ The 83 provisional candidates may be displayed with the app's explicit provision
 ## Additional image-bearing source records
 
 - The fish-preview source contributes 5 unique canonical IDs beyond the registry: Guppy, Neon tetra, Platy, Zebra danio and Bronze Cory. Their source statuses are 3 needs-review, 1 permission-required and 1 cleared.
-- Catalogue-research contributes 29 unique canonical IDs beyond the registry. Its 38 canonical non-empty image URLs comprise 23 cleared and 15 needs-review records before deduplication against the registry.
+- Catalogue-research contributes 30 unique canonical IDs beyond the registry. Its 39 canonical non-empty image URLs comprise 24 cleared and 15 needs-review records before deduplication against the registry.
 - Records explicitly marked `no_match_found` with empty image URLs and records marked `rejected_identity` with empty image URLs are not counted as image coverage.
 
 ## App integration and verification
@@ -65,7 +65,7 @@ The current `src/data/aquarium-catalog.ts` implementation applies fully attribut
 - Lookalikes require an explicit lookalike status, match type and matching canonical target ID.
 - Existing cleared images are not silently replaced by lower-confidence candidates.
 
-The regression test `verification/fish-catalogue-population.test.cjs` checks image metadata, exact/provisional candidate handling, lookalike labels and canonical target IDs. The latest workflow **#2094** passed build/regression tests, TypeScript/build, Pages publication, live inventory/deployed-commit checks and Chromium app-shell launch. Its live verification does **not** establish that all 146 image URLs load or that every image was visually checked in the rendered catalogue.
+The regression test `verification/fish-catalogue-population.test.cjs` checks image metadata, exact/provisional candidate handling, lookalike labels and canonical target IDs. The latest deployment workflow **#2114** passed regression tests, type-check/build, Pages publication, live inventory/deployed-commit checks and Chromium app launch for deployed commit `42ec271b2be7e53db7b884c138e7f5aa36e65572`. Its live verification does **not** establish that all 146 image-bearing records load or that every image was visually checked in the rendered catalogue.
 
 ## Outstanding work
 
@@ -82,14 +82,14 @@ The regression test `verification/fish-catalogue-population.test.cjs` checks ima
 
 ## Superseding source-count correction — 28 December 2026
 
-A fresh ID-bounded parse of the current `main` versions of `src/data/fish-preview.ts`, `src/data/catalogue-research.ts`, and `src/data/research-image-candidates.json` was run against all 828 IDs in the bounded canonical fish register. It confirms 7 preview IDs (5 beyond the registry), 38 catalogue-research IDs (9 overlapping the registry, 29 additional), and 111 dedicated-registry IDs. There are no preview/catalogue-research overlaps. The corrected unique union is **145**, not 146; therefore **683**, not 682, canonical fish IDs have no image URL in these three sources. The 38 catalogue-research records comprise 23 cleared and 15 needs-review entries. The earlier one-record overcount is superseded. This remains source coverage only, not URL-load or rendered-image verification.
+A fresh ID-bounded parse of the current `main` versions of `src/data/fish-preview.ts`, `src/data/catalogue-research.ts`, and `src/data/research-image-candidates.json` was run against all 828 IDs in the bounded canonical fish register. It confirms 7 preview IDs (5 beyond the registry), 39 catalogue-research IDs (9 overlapping the registry, 30 additional), and 111 dedicated-registry IDs. There are no preview/catalogue-research overlaps. The corrected unique union is **146**, and **682**, not 683, canonical fish IDs have no image URL/source record in these three sources. The 39 catalogue-research records comprise 24 cleared and 15 needs-review entries. This supersedes the earlier 145/683 and 38/23 totals. All 39 canonical catalogue-research records have non-empty image URL, source URL, creator credit and licence fields; their image URLs are unique within this 39-record subset. This remains source coverage only, not URL-load or rendered-image verification.
 
 The same follow-up clarified the Corydoras group label: `44 assigned` means water-type assigned, not image assigned. See `IMAGE_URL_AND_LIVE_RENDER_AUDIT_2026-12-28.md` for the corrected interpretation and the 41/50 live image observation.
 
 
 ## Attribution and licence metadata check for additional source records — 28 December 2026
 
-A field-by-field pass over the corrected 38 canonical `catalogue-research.ts` image records found that all 38 contain a non-empty image URL, source URL, creator credit and licence field. They split into 23 `cleared` and 15 `needs_review`; there are no duplicate image URLs within these 38 records. Three needs-review licence strings were checked against their individual Wikimedia Commons file pages and corrected in `src/data/catalogue-research.ts`:
+A field-by-field pass over the corrected 39 canonical `catalogue-research.ts` image records found that all 39 contain a non-empty image URL, source URL, creator credit and licence field. They split into 24 `cleared` and 15 `needs_review`; there are no duplicate image URLs within these 39 canonical records. Three needs-review licence strings were checked against their individual Wikimedia Commons file pages and corrected in `src/data/catalogue-research.ts`:
 
 - Black ghost knifefish — Commons identifies *Apteronotus albifrons*, author ProjectManhattan, CC BY-SA 4.0, original 2160 × 3840 px. [File page](https://commons.wikimedia.org/wiki/File:Black_Knife_Ghost_Fish.jpg).
 - Reticulate loach (Pakistani loach) — Commons identifies *Botia almorhae* and lists *Botia lohachata* as a synonym, author Lukáš Mižoch, CC BY-SA 2.5, original 1024 × 600 px. [File page](https://commons.wikimedia.org/wiki/File:Botia_almorhae.jpg).

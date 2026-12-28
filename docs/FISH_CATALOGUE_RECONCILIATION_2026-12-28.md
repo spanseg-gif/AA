@@ -186,3 +186,12 @@ The source-level audit is detailed in [`FISH_IMAGE_RECONCILIATION_2026-12-28.md`
 ## Individual Commons licence verification applied — 28 December 2026
 
 The image source pages were checked for Black ghost knifefish (ProjectManhattan, CC BY-SA 4.0), Reticulate loach / *Botia lohachata* synonym (Lukáš Mižoch, CC BY-SA 2.5), and Red-tail black shark (Astellar87, CC BY-SA 4.0; also GFDL 1.2-or-later). Exact licence strings, author credits and source-page notes have been applied to `src/data/catalogue-research.ts`. The images remain `needs_review` pending visual suitability; the update does not mark them cleared. The source update commit is `a0c3f53459dade579b7b7553f4bcafcf009eb13c`; deployment run #2112 is in progress at the time of this checkpoint.
+
+
+## Superseding GitHub-only inventory and image-source reconciliation — 28 December 2026
+
+The active bounded `Complete fish inventory` section in `docs/FISH_PROFILE_CLEARANCE_REGISTER_2026-12-26.md` currently parses to **828 unique canonical fish IDs**. Older addenda in this document record historical 830-row snapshots; those historic totals are not the current active inventory and must not be used to restore identities or calculate current coverage. The two-ID historical discrepancy remains unresolved; the current bounded source is the operational count until GitHub evidence establishes a safe correction.
+
+A direct ID-bounded parse of the current image sources gives **111** dedicated-registry matches, **7** preview IDs (2 overlap the registry), and **39** catalogue-research IDs (9 overlap the registry). There is no preview/catalogue-research overlap. The unique union is **146 canonical fish IDs with image URL/source records**, leaving **682 of 828** without an image URL/source record in these three sources. The 39 catalogue-research records comprise 24 cleared and 15 needs-review entries; all 39 have source URL, creator credit and licence metadata. The five preview-only records remain three needs-review, one permission-required and one cleared. These are source-coverage counts, not URL-load, rendered-image, identity or final-use clearance counts.
+
+The detailed current reconciliation is in `research/catalogue/image-search/FISH_IMAGE_RECONCILIATION_2026-12-28.md`. The dedicated-registry URL audit remains 109/109 reachable; sampled live rendering remains limited to the inspected Corydoras & Aspidoras path. Catalogue-wide visual verification is still outstanding.

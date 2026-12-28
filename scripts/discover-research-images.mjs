@@ -129,7 +129,7 @@ function plainText(value) {
     .replace(/&#039;/g, "'")
     .replace(/&#39;/g, "'")
     .replace(/&nbsp;/g, ' ')
-    .replace(/\\s+/g, ' ')
+    .replace(/\s+/g, ' ')
     .trim();
 }
 
@@ -156,9 +156,9 @@ async function findCommonsCandidate(record) {
     const description = plainText(metadata.ImageDescription?.value);
     const searchable = (title + ' ' + description).toLowerCase();
     if (!searchable.includes(scientificName.toLowerCase())) continue;
-    if (/\\b(map|distribution|range|chart|diagram|sketch|drawing|illustration|x-ray|skeleton)\\b/i.test(title)) continue;
+    if (/\b(map|distribution|range|chart|diagram|sketch|drawing|illustration|x-ray|skeleton)\b/i.test(title)) continue;
     const license = plainText(metadata.LicenseShortName?.value);
-    if (!/^(CC0 1\\.0|CC BY(?:-SA)?(?: \\d+(?:\\.\\d+)?)?|Public domain(?:\\s|$))/i.test(license)) continue;
+    if (!/^(CC0 1\.0|CC BY(?:-SA)?(?: \d+(?:\.\d+)?)?|Public domain(?:\s|$))/i.test(license)) continue;
     const artist = plainText(metadata.Artist?.value);
     const credit = plainText(metadata.Credit?.value);
     const fileName = title.replace(/^File:/, '').replace(/ /g, '_');
@@ -250,8 +250,6 @@ const report = [
   '## Results',
   '',
   '- Catalogue research records scanned: ' + summary.researchRecordsScanned,
-  '- Imported fish records without an image scanned: ' + summary.importedFishScanned,
-  '- Imported crustacean records without an image scanned: ' + summary.importedCrustaceansScanned,
   '- Records eligible for this pass: ' + summary.eligible,
   '- New image candidates attached to the ID-keyed JSON registry: ' + summary.attached,
   '- No licensed exact-taxon iNaturalist observation returned: ' + summary.noLicensedObservation,
@@ -260,7 +258,7 @@ const report = [
   '- Skipped (already has image/candidate, excluded status, or unresolved/non-binomial identity): ' + summary.skippedUnresolvedOrAlreadyCovered,
   '- API errors: ' + summary.errors.length,
   '',
-  'Every result is stored as `needs_review`, with the original iNaturalist observation URL, attribution, and photo licence. No result is automatically promoted to `cleared`.',
+  'Any candidate attached by this process is stored as `needs_review`, with the original observation URL, attribution, and photo licence. No result is automatically promoted to `cleared`.',
   '',
   summary.errors.length ? '## API errors\n\n' + summary.errors.map(error => '- `' + error.id + '`: ' + error.message).join('\n') : '## API errors\n\nNone.'
 ].join('\n') + '\n';

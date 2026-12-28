@@ -36,7 +36,7 @@ The independent image observation remains: 41 of the 50 rows had loaded image el
 ## Limits
 
 - The live UI check covered one Fresh Water group only. It does not verify every freshwater category, Marine, Brackish, plants, invertebrates or chemistry views.
-- The 109 URL checks cover the 111 canonical matches in the dedicated candidate registry only. The other image-bearing records previously found in `src/data/fish-preview.ts` and `src/data/catalogue-research.ts` were not included in this URL batch.
+- The 109 URL checks cover the 111 canonical matches in the dedicated candidate registry only. The 39 canonical image-bearing records in `catalogue-research.ts` and 7 image-bearing IDs in `fish-preview.ts` were not included in this URL batch.
 - The audit did not visually identify every photographed specimen or re-audit licences/credits. Provisional candidates remain provisional; URL success does not promote them to cleared.
 - No catalogue data, image assignment, image status, or application code was changed by this audit.
 
@@ -51,3 +51,16 @@ The independent image observation remains: 41 of the 50 rows had loaded image el
 **44 assigned / 6 to confirm counter meaning: Completed & verified; it measures water-type assignment, not image coverage.**
 
 **Next work:** test the remaining image-bearing sources and continue the in-app audit across other fish groups and water types. Preserve the existing exact/provisional/lookalike/permission distinctions.
+
+
+## Cross-source canonical image-source reconciliation — 28 December 2026
+
+A fresh direct parse of the bounded canonical fish inventory (828 unique IDs) and the three image-bearing sources found:
+
+- Dedicated image-candidate registry: 111 canonical IDs.
+- Fish preview source: 7 canonical IDs; 2 overlap the registry, leaving 5 preview-only IDs.
+- Catalogue research source: 39 canonical IDs with non-empty image URLs; 9 overlap the registry, leaving 30 research-only IDs. All 39 have source URL, creator credit and licence fields; the 39 image URLs are unique within this canonical subset. Statuses: 24 cleared and 15 needs-review.
+- No preview/catalogue-research overlap.
+- Unique cross-source union: **146 canonical fish IDs**. Remaining without an image URL/source record in these three sources: **682 of 828**.
+
+This corrects the earlier 145/683 total. It does not change the separate URL reachability result (109/109 for the dedicated registry) and does not establish live rendering for the other 35 image-bearing records or catalogue-wide visual identity.
