@@ -380,19 +380,36 @@ const registeredFishRecords: CanonicalCatalogueRecord[] = fishRegisterEntries.ma
     ? existing.sourceRecord as Record<string, unknown>
     : {};
   const imageCandidate = (researchImageCandidates as Record<string, Partial<CatalogueResearchCandidate>>)[entry.id];
-  // Attach only a cleared image whose recorded observation taxon exactly matches
-  // the canonical fish register name and whose visual identity was confirmed.
-  // This deliberately avoids genus/lookalike substitutions and unresolved trade forms.
-  const imageCandidateConfirmed = Boolean(
-    imageCandidate?.imageUrl &&
-    imageCandidate.imageSourceUrl &&
-    imageCandidate.imageCredit &&
-    imageCandidate.imageLicense &&
-    imageCandidate.imageStatus === 'cleared' &&
-    imageCandidate.imageIdentityStatus === 'confirmed_by_user' &&
-    imageCandidate.imageNotes?.includes(`Exact returned observation taxon: ${entry.scientificName}.`)
+  // Apply exact-taxon, fully attributed candidates to the fish catalogue.
+  // User-confirmed exact matches remain cleared; exact-taxon observations awaiting
+  // visual review are displayed as provisional candidates. Explicit lookalikes may
+  // be added later with imageMatchType='lookalike' and a recorded target ID.
+  const imageCandidateHasAttribution = Boolean(
+    imageCandidate?.imageUrl && imageCandidate.imageSourceUrl &&
+    imageCandidate.imageCredit && imageCandidate.imageLicense
   );
-  const selectedImage = imageCandidateConfirmed && (!existing?.imageUrl || existing.imageStatus !== 'cleared')
+  const exactTaxonMatch = Boolean(
+    imageCandidate?.imageNotes?.includes(`Exact returned observation taxon: ${entry.scientificName}.`)
+  );
+  const imageCandidateConfirmed = Boolean(
+    imageCandidateHasAttribution &&
+    imageCandidate?.imageStatus === 'cleared' &&
+    imageCandidate.imageIdentityStatus === 'confirmed_by_user' &&
+    exactTaxonMatch
+  );
+  const imageCandidateReviewable = Boolean(
+    imageCandidateHasAttribution &&
+    imageCandidate?.imageStatus === 'needs_review' &&
+    exactTaxonMatch
+  );
+  const imageCandidateLookalike = Boolean(
+    imageCandidateHasAttribution &&
+    imageCandidate?.imageStatus === 'lookalike_pending_authorisation' &&
+    imageCandidate.imageMatchType === 'lookalike' &&
+    imageCandidate.imageTargetId === entry.id
+  );
+  const selectedImage = (imageCandidateConfirmed || imageCandidateReviewable || imageCandidateLookalike)
+    && (!existing?.imageUrl || existing.imageStatus !== 'cleared')
     ? imageCandidate
     : existing;
   const aliases = [...new Set([...(existing?.aliases || (Array.isArray(source.formerNames) ? source.formerNames as string[] : [])), ...(registeredFishAliasOverrides[entry.id] || [])])];
