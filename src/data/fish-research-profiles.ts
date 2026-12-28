@@ -6749,7 +6749,7 @@ FISH_RESEARCH_PROFILES["pleco-l403"] = createPlecoResearchDraft({
   "originAndHabitat": "Known from the Rio Anapu, a tributary of the lower Amazon basin in Pará, Brazil. It is associated with flowing clear-water habitat and structured river bottoms.",
   "waterAndStability": "Published ranges include 24–30°C, pH 6.0–7.0 and GH 2–10 dGH. Keep parameters stable and water well oxygenated. KH and TDS are not established.",
   "flowOxygenSubstrate": "Use a flowing-stream layout with water-worn rocks, sand, fine gravel, driftwood branches and multiple shaded retreats. Driftwood is required as a dietary resource. Provide strong filtration and circulation with sheltered resting areas.",
-  "socialBehaviour": "Species-specific group size and conspecific aggression are incompletely documented. Provide several caves and broken lines of sight; monitor competition around shelters and food.",
+  "socialBehaviour": "Specialist husbandry guidance recommends group keeping, but does not establish a reliable minimum group size. Provide several caves and broken lines of sight; monitor competition around shelters and food.",
   "dietAndHealth": "A xylophagous wood-eater that must have driftwood available continuously. Provide mainly vegetable-based foods and suitable sinking foods; keep meaty foods to a minimum. Monitor digestion, body condition and water quality.",
   "lifespanGrowthSourcing": "The species remains undescribed at species level in the sources reviewed. Captive breeding has been reported, and current trade stock is often captive-bred; do not assume all specimens have verified locality provenance.",
   "breeding": "Captive breeding is reported. Accounts describe egg laying in burrows or caves, with the male tending and fanning the brood. Exact clutch size, incubation period and fry first-food schedule remain unverified.",
@@ -6820,7 +6820,7 @@ FISH_RESEARCH_PROFILES["pleco-l404"] = createPlecoResearchDraft({
   "sources": [
     {
       "label": "Tan & Armbruster (2016) — original description of *Hypancistrus margaritatus*",
-      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4740853/"
+      "url": "https://doi.org/10.3897/zookeys.552.5956"
     },
     {
       "label": "ScotCat — *Hypancistrus margaritatus* / L404",
@@ -6896,14 +6896,14 @@ FISH_RESEARCH_PROFILES["pleco-l405"] = createPlecoResearchDraft({
 FISH_RESEARCH_PROFILES["pleco-l406"] = createPlecoResearchDraft({
   "id": "pleco-l406",
   "reviewedOn": "2026-12-28",
-  "identification": "Hystrix Cactus Pleco — *Pseudacanthicus cf. hystrix* L406, a provisional identification associated with the Rio Branco near Boa Vista in Roraima, Brazil. Keep L406 separate from L407, which is allocated to an *Acanthicus* form; similar names and locality do not make them the same fish.",
-  "adultSizeAndFootprint": "Welsfans reports a total length exceeding 40 cm and recommends an aquarium around 200 cm long. An older L-number database gives an implausible 100 cm size entry; this conflicts with the more detailed specialist record and is not adopted as a verified adult size. Plan for a very large fish and specialist-scale footprint.",
+  "identification": "Lyretail Cactus Pleco — *Pseudacanthicus cf. hystrix* L406, a provisional identification associated with the Rio Branco near Boa Vista in Roraima, Brazil. Keep L406 separate from the Lyretail Pleco L407, which is allocated to an *Acanthicus* form; similar common names and locality do not make them the same fish.",
+  "adultSizeAndFootprint": "A specialist database reports a total length exceeding 40 cm and recommends an aquarium around 200 cm long. Older L-number references report approximately 80–100 cm total length, with one recommending a 400 cm aquarium. These reports conflict, so the maximum adult size remains unresolved. Plan for a very large fish and a specialist-scale footprint; do not assume 40 cm is a confirmed upper limit.",
   "originAndHabitat": "Associated with the Rio Branco near Boa Vista, Roraima, Brazil, in clear-water habitat. Some L-number sources also mention the Rio Takutu; preserve this locality variation rather than treating it as a confirmed continuous range.",
   "waterAndStability": "Specialist guidance gives approximately 25–29°C and pH 5.5–7.5. GH, KH and TDS are not established. Maintain stable, clean and strongly oxygenated water with substantial biological filtration.",
   "flowOxygenSubstrate": "Requires a very large, robust aquarium with a broad bottom area, strong filtration, high oxygenation, secure rockwork and large caves. Use a stable substrate and heavy-duty maintenance planning for the adult bioload.",
   "socialBehaviour": "A large predatory-leaning cactus pleco. A specialist database indicates small-group keeping may be possible, but reliable conspecific social data are limited. Provide separate caves and substantial space; monitor territorial aggression.",
   "dietAndHealth": "Predominantly carnivorous according to specialist records. Offer appropriately sized sinking foods with animal-protein components and avoid assuming an algae-only diet. Feed measured portions and maintain rigorous waste removal.",
-  "lifespanGrowthSourcing": "This is a rare, locality-linked trade form. Reliable captive lifespan, growth curve and breeding data are not established. One older source reports a 100 cm size value, but this conflicts with a specialist record exceeding 40 cm; retain the discrepancy rather than presenting the larger figure as verified.",
+  "lifespanGrowthSourcing": "This is a rare, locality-linked trade form. Reliable captive lifespan, growth curve and breeding data are not established. Published size reports range from over 40 cm to approximately 80–100 cm total length; the maximum remains unresolved, so plan conservatively for a very large adult.",
   "breeding": "No verified L406-specific captive breeding protocol, clutch size, incubation or fry-rearing schedule was found.",
   "communitySuitability": {
     "verdict": "No",
@@ -6911,7 +6911,7 @@ FISH_RESEARCH_PROFILES["pleco-l406"] = createPlecoResearchDraft({
   },
   "southAfricaLegal": "Current South African import, possession, transport and invasive-species status has not been verified. Check current requirements before acquisition or movement; never release aquarium fish.",
   "unresolved": [
-    "Confirm the adult maximum size; one older L-number record reports 100 cm, conflicting with the specialist >40 cm record.",
+    "Resolve the conflicting adult-size reports: over 40 cm in one specialist database versus approximately 80–100 cm in older L-number references.",
     "Confirm whether L406 is correctly identified as *Pseudacanthicus cf. hystrix* and remains distinct from L407.",
     "Verify detailed habitat, flow, GH, KH and TDS requirements.",
     "Obtain captive lifespan, growth and breeding evidence.",
@@ -6927,8 +6927,8 @@ FISH_RESEARCH_PROFILES["pleco-l406"] = createPlecoResearchDraft({
       "url": "https://www.l-welse.com/reviewpost/showproduct.php/product/710"
     },
     {
-      "label": "Welsfans — Pseudacanthicus genus overview",
-      "url": "https://www.suedamerikafans.de/en/wels-datenbank/welsgattung/?gattung=51"
+      "label": "AquaInfo — L-number and LDA-number explanation",
+      "url": "https://aquainfo.nl/en/l-numbers-and-lda-numbers-the-explanation/"
     }
   ],
   "feedingNotes": [
