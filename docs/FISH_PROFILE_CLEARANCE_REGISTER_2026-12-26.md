@@ -49,7 +49,10 @@ A fourth pass added four more licensed photographs from the same queue:
 - **Short-tailed Pipefish** — `microphis-brachyurus` (two specimens, CC BY-SA 4.0)
 - **Hogchoker** — `trinectes-maculatus` (Flickr-origin photograph, CC BY 2.0)
 
-**Brackish photo-candidate count:** 11 existing + 30 added = **41 of 93**. **52 Brackish fish still have no attributed image candidate**. Within the first 50 missing-image search queue, 30 candidates were added and 20 remain without candidates. The next pass should continue through those 36 before moving to the remaining 32.
+
+A fifth pass added the **Banded Banjo** — `platystacus-cotylephorus`. The Commons file is a high-resolution photograph released under CC0 1.0, with the source caption retained as provisional rather than confirmed.
+
+**Brackish photo-candidate count:** 11 existing + 31 added = **42 of 93**. **51 Brackish fish still have no attributed image candidate**. Within the first 50 missing-image search queue, 31 candidates were added and 19 remain without candidates. The next pass should continue through those 36 before moving to the remaining 32.
 
 **Status:** Implemented not yet verified. Registry and regression-test updates are committed; deployment and live rendered-image checks are still required. Counts refer to attributed candidates in GitHub, not confirmed live-rendered images.
 
