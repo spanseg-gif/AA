@@ -2526,5 +2526,35 @@
     "imageReviewedAt": "2026-12-28",
     "imageIdentityStatus": "unconfirmed",
     "imageNotes": "Wikimedia Commons photograph is captioned Mystus gulio from Central Java, Indonesia, 1,067 × 800 px, by Abu Hamas, CC BY-SA 4.0. The photo's source label is retained as a lead, not proof; display provisionally."
+  },
+  "atherina-breviceps": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Atherina_breviceps.JPG?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Atherina_breviceps.JPG",
+    "imageCredit": "Frederick Hermanus Van der Bank, University of Johannesburg",
+    "imageLicense": "No rights reserved (Commons-reviewed BOLD Systems source)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-28",
+    "imageIdentityStatus": "unconfirmed",
+    "imageNotes": "Wikimedia Commons file is a 640 × 480 photograph captioned Atherina breviceps. The BOLD Systems source permission is marked 'No rights reserved'; Commons reviewer Morning Sunshine confirmed the file was available there under that stated permission on 22 April 2012. The photographer's species label remains provisional."
+  },
+  "diplodus-capensis": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Diplodus_capensis.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Diplodus_capensis.jpg",
+    "imageCredit": "Frederick Hermanus Van der Bank, University of Johannesburg",
+    "imageLicense": "No rights reserved (Commons-reviewed BOLD Systems source)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-28",
+    "imageIdentityStatus": "unconfirmed",
+    "imageNotes": "Wikimedia Commons file is a 640 × 480 direct photograph captioned Diplodus capensis. The BOLD Systems source permission is marked 'No rights reserved'; Commons reviewer Morning Sunshine confirmed the file was available there under that stated permission on 12 July 2012. Retain the photographer's label as provisional."
+  },
+  "lithognathus-lithognathus": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lithognathus_lithognathus.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Lithognathus_lithognathus.jpg",
+    "imageCredit": "Frederick Hermanus Van der Bank, University of Johannesburg",
+    "imageLicense": "No rights reserved (Commons-reviewed BOLD Systems source)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-28",
+    "imageIdentityStatus": "unconfirmed",
+    "imageNotes": "Wikimedia Commons file is a 640 × 480 direct photograph captioned Lithognathus lithognathus. The BOLD Systems source permission is marked 'No rights reserved'; Commons reviewer Morning Sunshine confirmed the file was available there under that stated permission on 12 July 2012. Retain the photographer's label as provisional."
   }
 }
