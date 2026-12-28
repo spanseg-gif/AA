@@ -2,7 +2,7 @@
 
 ## Brackish photo batch 01 — 28 December 2026
 
-A GitHub-only audit of the active canonical fish inventory found **93 Brackish-assigned fish**. Before this pass, 11 had attributed photo-candidate records. Fourteen additional candidates were found in the first 50 missing-image search queue and added directly to `src/data/research-image-candidates.json`:
+A GitHub-only audit of the active canonical fish inventory found **93 Brackish-assigned fish**. Before this pass, 11 had attributed photo-candidate records. Twenty-three additional candidates were found in the first 50 missing-image search queue and added directly to `src/data/research-image-candidates.json`:
 
 - **Bumblebee goby** — `brachygobius-doriae`
 - **Violet goby (dragon goby)** — `gobioides-broussonnetii`
@@ -21,7 +21,20 @@ A GitHub-only audit of the active canonical fish inventory found **93 Brackish-a
 
 All 14 are marked **needs_review**. The Wikimedia Commons file caption/photographer label is retained as a lead, not treated as proof of species identity. Each record includes the image URL, source page, creator attribution, reuse licence and a note requiring visual review. No image was marked as an exact verified match.
 
-**Brackish photo-candidate count:** 11 existing + 14 added = **25 of 93**. **68 Brackish fish still have no attributed image candidate**. Within the first 50 missing-image search queue, 14 candidates were added and 36 remain without candidates. The next pass should continue through those 36 before moving to the remaining 32.
+
+A second search pass added nine more provisional candidates from the same first-50 queue:
+
+- **Empire gudgeon** — `hypseleotris-compressa`
+- **Knight goby** — `stigmatogobius-sadanundio`
+- **Javanese ricefish** — `oryzias-javanicus`
+- **Elegant Paradise Fish** — `polynemus-multifilis`
+- **Paradise threadfin** — `polynemus-paradiseus`
+- **Mud Sleeper** — `butis-koilomatodon`
+- **Orange chromide** — `pseudetroplus-maculatus` (the file uses the older genus name *Etroplus*)
+- **Leaf Goblinfish** — `neovespicula-depressifrons` (the file uses the synonym *Vespicula*)
+- **Colombian Shark Catfish** — `ariopsis-seemanni` (the file uses the synonym *Sciades*)
+
+**Brackish photo-candidate count:** 11 existing + 23 added = **34 of 93**. **59 Brackish fish still have no attributed image candidate**. Within the first 50 missing-image search queue, 23 candidates were added and 27 remain without candidates. The next pass should continue through those 36 before moving to the remaining 32.
 
 **Status:** Implemented not yet verified. Registry and regression-test updates are committed; deployment and live rendered-image checks are still required. Counts refer to attributed candidates in GitHub, not confirmed live-rendered images.
 
