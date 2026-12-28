@@ -1,0 +1,34 @@
+# Fish water-type research — Batch 02
+
+Date: 28 December 2026  
+Canonical source: GitHub repository `spanseg-gif/AA`  
+Scope: next 15 unresolved fish in the active canonical fish register.  
+Method: species-level habitat evidence; natural occurrence is separated from aquarium suitability. Common names remain primary. No marine tag is assigned merely because a species' drainage ultimately reaches the sea.
+
+## Results
+
+| Catalogue ID | Common name | Evidence and decision |
+|---|---|---|
+| `trichogaster-labiosa` | Thick-lipped gourami | FishBase lists freshwater, southern Myanmar, river habitat. **Freshwater.** [FishBase](https://www.fishbase.se/FieldGuide/FieldGuideSummary.php?c_code=156A&genusname=Trichogaster&speciesname=labiosa) |
+| `gasteropelecus-sternicla` | Common hatchetfish | FishBase lists freshwater; Amazon/Guianas/Venezuela and slow creeks/swamps. **Freshwater.** [FishBase](https://www.fishbase.se/Fieldguide/FieldGuideSummary.php?c_code=076&genusname=Gasteropelecus&speciesname=sternicla) |
+| `epiplatys-annulatus` | Clown killifish | Occurs mostly in freshwater lowland swamps and slow streams, but documented in slightly brackish localities. **Freshwater + Brackish.** Brackish is a natural-occurrence directory tag, not a claim that all populations require salt. [Seriously Fish](https://www.seriouslyfish.com/species/epiplatys-annulatus), [Faunafri](https://faunafri.africamuseum.be/cloffa/table/taxon2/view/?idtaxon%3Aint=2586) |
+| `eigenmannia-virescens` | Glass knifefish | FishBase lists freshwater across major South American basins; still-water ponds and creeks. **Freshwater.** [FishBase](https://fishbase.se/FieldGuide/FieldGuideSummary.php?c_code=170&genusname=Eigenmannia&speciesname=virescens) |
+| `gymnothorax-polyuranodon` | Freshwater moray | FishBase records freshwater, brackish and marine habitats, but a field study found 81% of Australian Wet Tropics records in freshwater streams, with adults in fresh or mildly brackish water (salinity below 5) and no nearshore marine observations. **Freshwater + Brackish.** Do not list as a marine aquarium fish based solely on a marine-phase elver record; the life cycle remains incompletely understood. [FishBase](https://www.fishbase.se/FieldGuide/FieldGuideSummary.php?c_code=598&genusname=Gymnothorax&speciesname=polyuranodon), [Ebner et al. 2011](https://pubmed.ncbi.nlm.nih.gov/21722111/) |
+| `astyanax-fasciatus` | Banded tetra (identity review) | Supplier label refers to the *Astyanax fasciatus / Psalidodon fasciatus* complex. FishBase's *Psalidodon fasciatus* account lists freshwater streams, rivers and lentic habitats. **Freshwater**, while retaining the identity-review flag; do not treat the supplier label as a fully resolved species identification. [FishBase](https://www.fishbase.se/FieldGuide/FieldGuideSummary.php?c_code=188&genusname=Psalidodon&speciesname=fasciatus) |
+| `nannostomus-beckfordi` | Beckford's pencilfish | FishBase lists freshwater; Guiana/Amazon river systems, small slow rivers and swamps. **Freshwater.** [FishBase](https://www.fishbase.net.br/FieldGuide/FieldGuideSummary.php?GenusName=Nannostomus&SpeciesName=beckfordi) |
+| `melanotaenia-boesemani` | Boeseman's rainbowfish | Restricted to the Ajamaru/Aitinjo lake region; FishBase lists freshwater and Endangered status. **Freshwater.** The lakes drain toward the sea downstream; that does not make the fish brackish or marine. [FishBase](https://fishbase.se/Fieldguide/FieldGuideSummary.php?c_code=360&genusname=Melanotaenia&speciesname=boesemani) |
+| `betta-brownorum` | Brown's betta | FishBase lists freshwater, very shallow peat-swamp habitat; Seriously Fish describes acidic blackwater peat swamps. **Freshwater.** FishBase reports Vulnerable status. [FishBase](https://fishbase.org/FieldGuide/FieldGuideSummary.php?GenusName=Betta&SpeciesName=brownorum), [Seriously Fish](https://www.seriouslyfish.com/species/betta-brownorum) |
+| `gyrinocheilus-aymonieri` | Chinese algae eater (sucking loach) | FishBase lists freshwater in Mekong/Chao Phraya/Meklong systems; flowing rivers and flooded fields. **Freshwater.** Trade names do not imply origin in China or India. [FishBase](https://www.fishbase.org/FieldGuide/FieldGuideSummary.php?GenusName=Gyrinocheilus&SpeciesName=aymonieri) |
+| `barbodes-everetti` | Clown barb | FishBase lists freshwater; forest streams and shallow forest pools in Borneo/Sumatra region. **Freshwater.** [FishBase](https://www.fishbase.org/FieldGuide/FieldGuideSummary.php?GenusName=Barbodes&SpeciesName=everetti), [Seriously Fish](https://www.seriouslyfish.com/species/barbodes-everetti) |
+| `aphyocharax-nattereri-trade-paraguayensis` | Dawn tetra | FishBase lists freshwater Amazon/Paraguay basins. Taxonomy sources treat *A. paraguayensis* as a synonym of accepted *A. nattereri*; retain the existing catalogue ID and alias/trade note rather than create a duplicate. **Freshwater.** [FishBase](https://www.fishbase.se/FieldGuide/FieldGuideSummary.php?c_code=600&genusname=Aphyocharax&speciesname=nattereri), [GBIF](https://www.gbif.org/taxon/FL2B), [ITIS](https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=640352) |
+| `betta-dimidiata` | Dimidiata betta | FishBase lists freshwater; forest streams and swamp forest leaf litter in western Borneo. **Freshwater.** FishBase reports Vulnerable status. [FishBase](https://www.fishbase.se/FieldGuide/FieldGuideSummary.php?GenusName=Betta&SpeciesName=dimidiata), [Seriously Fish](https://www.seriouslyfish.com/species/betta-dimidiata) |
+| `betta-edithae` | Edith's betta | FishBase lists freshwater; recorded across Borneo and nearby Indonesian islands. Seriously Fish describes blackwater streams and modified canals. **Freshwater.** Some population boundaries may need taxonomic review, but that does not alter the water-type evidence. [FishBase](https://www.fishbase.se/FieldGuide/FieldGuideSummary.php?GenusName=Betta&SpeciesName=edithae), [Seriously Fish](https://www.seriouslyfish.com/species/betta-edithae) |
+| `cyprinus-carpio` | Eurasian carp (common carp trade forms) | FishBase records freshwater and brackish environments. **Freshwater + Brackish** as a broad natural-occurrence tag; brackish occurrence does not mean a routine aquarium salt requirement. No marine tag. [FishBase](https://www.fishbase.se/FieldGuide/FieldGuideSummary.php?c_code=356&genusname=Cyprinus&speciesname=carpio) |
+
+## Applied changes
+
+All 15 exact canonical rows were found in the active register and updated in place. No fish records were created, removed, renamed, or merged. Existing identity-review text for Banded tetra was preserved; Dawn tetra retains the current canonical catalogue ID while its synonym/trade-label issue is documented above.
+
+## Status
+
+Source register update: applied. Build, deployment and live app verification are separate and must pass before these changes are marked live.
