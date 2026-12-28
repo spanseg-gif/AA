@@ -1044,73 +1044,73 @@ Sources: [ScotCat — L142/LDA033](https://www.scotcat.com/loricariidae/baryanci
 ### Brackish and estuarine canonical additions — 28 December 2026
 
 - **African scat** — *Scatophagus tetracanthus* · Scats and monos · Freshwater, Brackish, Marine · `scatophagus-tetracanthus`
-- **Duncker's river garfish** — *Zenarchopterus dunckeri* · Other brackish fish · Brackish · `zenarchopterus-dunckeri`
-- **Zebra blenny** — *Omobranchus zebra* · Other brackish fish · Brackish · `omobranchus-zebra`
+- **Duncker's river garfish** — *Zenarchopterus dunckeri* · Other brackish fish · Freshwater, Brackish · `zenarchopterus-dunckeri`
+- **Zebra blenny** — *Omobranchus zebra* · Other brackish fish · Brackish, Marine · `omobranchus-zebra`
 - **Javanese ricefish** — *Oryzias javanicus* · Other brackish fish · Freshwater, Brackish · `oryzias-javanicus`
 - **Gulf killifish** — *Fundulus grandis* · Other brackish fish · Freshwater, Brackish · `fundulus-grandis`
-- **Feathered river garfish** — *Zenarchopterus dispar* · Other brackish fish · Brackish · `zenarchopterus-dispar`
-- **Jarbua terapon** — *Terapon jarbua* · Other brackish fish · Brackish · `terapon-jarbua`
+- **Feathered river garfish** — *Zenarchopterus dispar* · Other brackish fish · Freshwater, Brackish · `zenarchopterus-dispar`
+- **Jarbua terapon** — *Terapon jarbua* · Other brackish fish · Freshwater, Brackish, Marine · `terapon-jarbua`
 - **New Guinea tiger perch** — *Datnioides campbelli* · Other brackish fish · Freshwater, Brackish · `datnioides-campbelli`
 - **Paradise threadfin** — *Polynemus paradiseus* · Other brackish fish · Freshwater, Brackish, Marine · `polynemus-paradiseus`
 - **Indian ricefish** — *Oryzias dancena* · Other brackish fish · Freshwater, Brackish · `oryzias-dancena`
 - **Banded Banjo Catfish** — *Platystacus cotylephorus* · Other brackish fish · Freshwater, Brackish · `platystacus-cotylephorus`
-- **Neon Blue-eye** — *Pseudomugil cyanodorsalis* · Other brackish fish · Brackish · `pseudomugil-cyanodorsalis`
-- **Inconspicuous Blue-eye** — *Pseudomugil inconspicuus* · Other brackish fish · Brackish · `pseudomugil-inconspicuus`
+- **Neon Blue-eye** — *Pseudomugil cyanodorsalis* · Other brackish fish · Freshwater, Brackish, Marine · `pseudomugil-cyanodorsalis`
+- **Inconspicuous Blue-eye** — *Pseudomugil inconspicuus* · Other brackish fish · Freshwater, Brackish, Marine · `pseudomugil-inconspicuus`
 - **Colombian Shark Catfish** — *Ariopsis seemanni* · Other brackish fish · Freshwater, Brackish, Marine · `ariopsis-seemanni`
 - **Elegant Paradise Fish** — *Polynemus multifilis* · Other brackish fish · Freshwater, Brackish · `polynemus-multifilis`
-- **Four-eyed Sleeper** — *Bostrychus sinensis* · Other brackish fish · Brackish · `bostrychus-sinensis`
+- **Four-eyed Sleeper** — *Bostrychus sinensis* · Other brackish fish · Freshwater, Brackish, Marine · `bostrychus-sinensis`
 - **Duckbill Sleeper** — *Butis butis* · Other brackish fish · Freshwater, Brackish · `butis-butis`
 - **Dusky Sleeper** — *Eleotris fusca* · Other brackish fish · Freshwater, Brackish, Marine · `eleotris-fusca`
-- **Leaf Goblinfish** — *Neovespicula depressifrons* · Other brackish fish · Freshwater, Brackish, Marine · `neovespicula-depressifrons`
+- **Leaf Goblinfish** — *Neovespicula depressifrons* · Other brackish fish · Brackish, Marine · `neovespicula-depressifrons`
 - **Tiger Dwarf Goby** — *Mugilogobius tigrinus* · Other brackish fish · Brackish · `mugilogobius-tigrinus`
-- **Chiseltooth Goby** — *Mangarinus waterousi* · Other brackish fish · Brackish · `mangarinus-waterousi`
-- **Mud Sleeper** — *Butis koilomatodon* · Other brackish fish · Brackish · `butis-koilomatodon`
-- **Java Fat-nose Goby** — *Pseudogobius javanicus* · Other brackish fish · Freshwater, Brackish · `pseudogobius-javanicus`
-- **Bald Glassy** — *Ambassis gymnocephalus* · Other brackish fish · Brackish · `ambassis-gymnocephalus`
-- **Scalloped Perchlet** — *Ambassis nalua* · Other brackish fish · Brackish · `ambassis-nalua`
-- **Estuarine Glass Perchlet** — *Ambassis macracanthus* · Other brackish fish · Brackish · `ambassis-macracanthus`
-- **Spotted Green Goby** — *Acentrogobius viridipunctatus* · Other brackish fish · Freshwater, Brackish · `acentrogobius-viridipunctatus`
-- **Slender Glassy** — *Ambassis natalensis* · Other brackish fish · Brackish · `ambassis-natalensis`
+- **Chiseltooth Goby** — *Mangarinus waterousi* · Other brackish fish · Freshwater, Brackish, Marine · `mangarinus-waterousi`
+- **Mud Sleeper** — *Butis koilomatodon* · Other brackish fish · Freshwater, Brackish, Marine · `butis-koilomatodon`
+- **Java Fat-nose Goby** — *Pseudogobius javanicus* · Other brackish fish · Brackish · `pseudogobius-javanicus`
+- **Bald Glassy** — *Ambassis gymnocephalus* · Other brackish fish · Freshwater, Brackish, Marine · `ambassis-gymnocephalus`
+- **Scalloped Perchlet** — *Ambassis nalua* · Other brackish fish · Freshwater, Brackish, Marine · `ambassis-nalua`
+- **Estuarine Glass Perchlet** — *Ambassis macracanthus* · Other brackish fish · Freshwater, Brackish, Marine · `ambassis-macracanthus`
+- **Spotted Green Goby** — *Acentrogobius viridipunctatus* · Other brackish fish · Freshwater, Brackish, Marine · `acentrogobius-viridipunctatus`
+- **Slender Glassy** — *Ambassis natalensis* · Other brackish fish · Freshwater, Brackish, Marine · `ambassis-natalensis`
 - **Estuarine Roundherring** — *Gilchristella aestuaria* · Other brackish fish · Freshwater, Brackish · `gilchristella-aestuaria`
-- **Cape Silverside** — *Atherina breviceps* · Other brackish fish · Brackish · `atherina-breviceps`
-- **Commerson’s Glassy** — *Ambassis ambassis* · Other brackish fish · Brackish · `ambassis-ambassis`
-- **Rainwater Killifish** — *Lucania parva* · Other brackish fish · Freshwater, Brackish · `lucania-parva`
-- **Mummichog** — *Fundulus heteroclitus* · Other brackish fish · Freshwater, Brackish · `fundulus-heteroclitus`
-- **Hogchoker** — *Trinectes maculatus* · Other brackish fish · Brackish · `trinectes-maculatus`
-- **Gulf Pipefish** — *Syngnathus scovelli* · Other brackish fish · Brackish · `syngnathus-scovelli`
-- **Sheepshead Minnow** — *Cyprinodon variegatus* · Other brackish fish · Freshwater, Brackish · `cyprinodon-variegatus`
+- **Cape Silverside** — *Atherina breviceps* · Other brackish fish · Freshwater, Brackish, Marine · `atherina-breviceps`
+- **Commerson’s Glassy** — *Ambassis ambassis* · Other brackish fish · Freshwater, Brackish · `ambassis-ambassis`
+- **Rainwater Killifish** — *Lucania parva* · Other brackish fish · Freshwater, Brackish, Marine · `lucania-parva`
+- **Mummichog** — *Fundulus heteroclitus* · Other brackish fish · Freshwater, Brackish, Marine · `fundulus-heteroclitus`
+- **Hogchoker** — *Trinectes maculatus* · Other brackish fish · Freshwater, Brackish, Marine · `trinectes-maculatus`
+- **Gulf Pipefish** — *Syngnathus scovelli* · Other brackish fish · Brackish, Marine · `syngnathus-scovelli`
+- **Sheepshead Minnow** — *Cyprinodon variegatus* · Other brackish fish · Freshwater, Brackish, Marine · `cyprinodon-variegatus`
 - **Diamond Killifish** — *Adinia xenica* · Other brackish fish · Brackish · `adinia-xenica`
 - **Estuary Glassfish** — *Ambassis marianus* · Other brackish fish · Freshwater, Brackish · `ambassis-marianus`
-- **Kappie Blenny** — *Omobranchus woodi* · Other brackish fish · Brackish · `omobranchus-woodi`
-- **Super Klipfish** — *Clinus superciliosus* · Other brackish fish · Brackish · `clinus-superciliosus`
+- **Kappie Blenny** — *Omobranchus woodi* · Other brackish fish · Brackish, Marine · `omobranchus-woodi`
+- **Super Klipfish** — *Clinus superciliosus* · Other brackish fish · Brackish, Marine · `clinus-superciliosus`
 - **River Goby** — *Glossogobius callidus* · Other brackish fish · Freshwater, Brackish · `glossogobius-callidus`
 - **Naked Goby** — *Croilia mossambica* · Other brackish fish · Freshwater, Brackish · `croilia-mossambica`
 - **Knysna Sandgoby** — *Psammogobius knysnaensis* · Other brackish fish · Brackish · `psammogobius-knysnaensis`
-- **Cape Halfbeak** — *Hyporhamphus capensis* · Other brackish fish · Brackish · `hyporhamphus-capensis`
-- **Prison Goby** — *Caffrogobius gilchristi* · Other brackish fish · Brackish · `caffrogobius-gilchristi`
-- **Short-tailed Pipefish** — *Microphis brachyurus* · Other brackish fish · Brackish · `microphis-brachyurus`
-- **Longsnout Pipefish** — *Syngnathus temminckii* · Other brackish fish · Brackish · `syngnathus-temminckii`
-- **Speartail Goby** — *Oxyurichthys keiensis* · Other brackish fish · Brackish · `oxyurichthys-keiensis`
+- **Cape Halfbeak** — *Hyporhamphus capensis* · Other brackish fish · Brackish, Marine · `hyporhamphus-capensis`
+- **Prison Goby** — *Caffrogobius gilchristi* · Other brackish fish · Brackish, Marine · `caffrogobius-gilchristi`
+- **Short-tailed Pipefish** — *Microphis brachyurus* · Other brackish fish · Freshwater, Brackish, Marine · `microphis-brachyurus`
+- **Longsnout Pipefish** — *Syngnathus temminckii* · Other brackish fish · Brackish, Marine · `syngnathus-temminckii`
+- **Speartail Goby** — *Oxyurichthys keiensis* · Other brackish fish · Brackish, Marine · `oxyurichthys-keiensis`
 - **Bot River Klipfish** — *Clinus spatulatus* · Other brackish fish · Brackish · `clinus-spatulatus`
-- **Baldy** — *Caffrogobius natalensis* · Other brackish fish · Brackish · `caffrogobius-natalensis`
-- **Barehead Goby** — *Caffrogobius nudiceps* · Other brackish fish · Brackish · `caffrogobius-nudiceps`
-- **Blackthroat Goby** — *Favonigobius melanobranchus* · Other brackish fish · Brackish · `favonigobius-melanobranchus`
-- **Tropical Sand Goby** — *Favonigobius reichei* · Other brackish fish · Brackish · `favonigobius-reichei`
+- **Baldy** — *Caffrogobius natalensis* · Other brackish fish · Brackish, Marine · `caffrogobius-natalensis`
+- **Barehead Goby** — *Caffrogobius nudiceps* · Other brackish fish · Brackish, Marine · `caffrogobius-nudiceps`
+- **Blackthroat Goby** — *Favonigobius melanobranchus* · Other brackish fish · Brackish, Marine · `favonigobius-melanobranchus`
+- **Tropical Sand Goby** — *Favonigobius reichei* · Other brackish fish · Brackish, Marine · `favonigobius-reichei`
 - **Belly Pipefish** — *Hippichthys heptagonus* · Other brackish fish · Freshwater, Brackish · `hippichthys-heptagonus`
-- **Eyebrow Goby** — *Oxyurichthys ophthalmonema* · Other brackish fish · Brackish · `oxyurichthys-ophthalmonema`
-- **Shadow Goby** — *Yongeichthys nebulosus* · Other brackish fish · Brackish · `yongeichthys-nebulosus`
+- **Eyebrow Goby** — *Oxyurichthys ophthalmonema* · Other brackish fish · Brackish, Marine · `oxyurichthys-ophthalmonema`
+- **Shadow Goby** — *Yongeichthys nebulosus* · Other brackish fish · Brackish, Marine · `yongeichthys-nebulosus`
 - **Bearded Eelgoby** — *Trypauchenopsis intermedia* · Other brackish fish · Brackish · `trypauchenopsis-intermedia`
-- **Bellybarred Pipefish** — *Hippichthys spicifer* · Other brackish fish · Brackish · `hippichthys-spicifer`
+- **Bellybarred Pipefish** — *Hippichthys spicifer* · Other brackish fish · Freshwater, Brackish · `hippichthys-spicifer`
 - **River Pipefish** — *Syngnathus watermeyeri* · Other brackish fish · Brackish · `syngnathus-watermeyeri`
-- **Cape Moony** — *Monodactylus falciformis* · Scats and monos · Freshwater, Brackish, Marine · `monodactylus-falciformis`
+- **Cape Moony** — *Monodactylus falciformis* · Other brackish fish · Freshwater, Brackish, Marine · `monodactylus-falciformis`
 - **White Sea Catfish** — *Galeichthys feliceps* · Other brackish fish · Brackish, Marine · `galeichthys-feliceps`
 - **Southern Mullet** — *Chelon richardsonii* · Other brackish fish · Freshwater, Brackish, Marine · `chelon-richardsonii`
 - **Striped Mullet** — *Liza tricuspidens* · Other brackish fish · Brackish, Marine · `liza-tricuspidens`
 - **Evenfin Pursemouth** — *Gerres methueni* · Other brackish fish · Brackish, Marine · `gerres-methueni`
 - **Spotted Grunter** — *Pomadasys commersonnii* · Other brackish fish · Brackish, Marine · `pomadasys-commersonnii`
 - **Cape Stumpnose** — *Rhabdosargus holubi* · Other brackish fish · Brackish, Marine · `rhabdosargus-holubi`
-- **River Bream** — *Acanthopagrus berda* · Other brackish fish · Brackish, Marine · `acanthopagrus-berda`
-- **Longspine Glassy** — *Ambassis productus* · Other brackish fish · Brackish · `ambassis-productus`
+- **River Bream** — *Acanthopagrus berda* · Other brackish fish · Freshwater, Brackish, Marine · `acanthopagrus-berda`
+- **Longspine Glassy** — *Ambassis productus* · Other brackish fish · Freshwater, Brackish · `ambassis-productus`
 
 ## Verification status
 
