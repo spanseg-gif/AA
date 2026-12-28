@@ -592,7 +592,7 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Zygata Corydoras** — *Osteogaster zygata* · Corydoras & Aspidoras · Freshwater · `osteogaster-zygata`
 - **Zebra danio** — *Danio rerio* · Danios · Freshwater · `danio-rerio`
 - **Bumblebee goby** — *Brachygobius doriae* · Gobies · Freshwater, Brackish · `brachygobius-doriae`
-- **Bumblebee goby (unidentified species)** — *Brachygobius sp.* · Gobies · Water type to confirm · `brachygobius-sp`
+- **Bumblebee goby (unidentified species)** — *Brachygobius sp.* · Gobies · Freshwater, Brackish · `brachygobius-sp`
 - **Knight goby** — *Stigmatogobius sadanundio* · Gobies · Freshwater, Brackish · `stigmatogobius-sadanundio`
 - **Snakehead gudgeon** — *Giuris margaritacea* · Gobies · Freshwater, Brackish · `giuris-margaritacea`
 - **Violet goby (dragon goby)** — *Gobioides broussonnetii* · Gobies · Freshwater, Brackish, Marine · `gobioides-broussonnetii`
