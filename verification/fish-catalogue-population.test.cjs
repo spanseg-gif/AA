@@ -607,7 +607,7 @@ test('brackish profile batch 03 reviews six existing fish profiles without addin
 test('Brackish batch 05 adds three unique canonical entries with connected research profiles and ten feeding fields', () => {
   const expected = [
     ['platystacus-cotylephorus', 'Banded Banjo Catfish', 'Freshwater, Brackish'],
-    ['pseudomugil-cyanodorsalis', 'Neon Blue-eye', 'Brackish'],
+    ['pseudomugil-cyanodorsalis', 'Neon Blue-eye', 'Freshwater, Brackish, Marine'],
     ['pseudomugil-inconspicuus', 'Inconspicuous Blue-eye', 'Freshwater, Brackish, Marine'],
   ];
   for (const [id, name, water] of expected) {
@@ -648,7 +648,7 @@ test('Brackish batch 06 adds two unique canonical entries with connected researc
 
 test('Brackish batch 07 adds three unique canonical entries with connected research profiles and ten feeding fields', () => {
   const expected = [
-    ['bostrychus-sinensis', 'Four-eyed Sleeper', 'Brackish'],
+    ['bostrychus-sinensis', 'Four-eyed Sleeper', 'Freshwater, Brackish, Marine'],
     ['butis-butis', 'Duckbill Sleeper', 'Freshwater, Brackish'],
     ['eleotris-fusca', 'Dusky Sleeper', 'Freshwater, Brackish, Marine'],
   ];
@@ -670,7 +670,7 @@ test('Brackish batch 07 adds three unique canonical entries with connected resea
 
 test('Brackish Batch 08 contains ten unique canonical fish with connected twelve-section profiles and ten feeding fields', () => {
   const expected = [
-    ['neovespicula-depressifrons', 'Leaf Goblinfish', 'Freshwater, Brackish, Marine'],
+    ['neovespicula-depressifrons', 'Leaf Goblinfish', 'Brackish, Marine'],
     ['mugilogobius-tigrinus', 'Tiger Dwarf Goby', 'Brackish'],
     ['mangarinus-waterousi', 'Chiseltooth Goby', 'Freshwater, Brackish, Marine'],
     ['butis-koilomatodon', 'Mud Sleeper', 'Freshwater, Brackish, Marine'],
