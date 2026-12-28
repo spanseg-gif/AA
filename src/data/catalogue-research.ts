@@ -2589,7 +2589,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
   waterTypes: ['Freshwater'],
-  aliases: ["L187","L187"],
+  aliases: ["L187"],
   batch: 27,
   status: 'Research candidate — not verified for stocking advice'},
 {
@@ -2599,7 +2599,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
   waterTypes: ['Freshwater'],
-  aliases: ["L187","L187"],
+  aliases: ["L187"],
   batch: 27,
   status: 'Research candidate — not verified for stocking advice'},
 {
@@ -2609,7 +2609,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
   waterTypes: ['Freshwater'],
-  aliases: ["L187","L187"],
+  aliases: ["L187"],
   batch: 27,
   status: 'Research candidate — not verified for stocking advice'},
 {
@@ -2729,7 +2729,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
   waterTypes: ['Freshwater'],
-  aliases: ["L200","L200"],
+  aliases: ["L200","L200a","L200 High-fin"],
   batch: 27,
   status: 'Research candidate — not verified for stocking advice'},
 {
@@ -2739,7 +2739,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
   waterTypes: ['Freshwater'],
-  aliases: ["L200","L200","Lemon-spotted Green Pleco"],
+  aliases: ["L200","Lemon-spotted Green Pleco"],
   batch: 27,
   status: 'Research candidate — not verified for stocking advice'},
 {
@@ -4796,11 +4796,11 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
 {
   id: 'pleco-l430',
   commonName: 'Jatapu Peckoltia',
-  scientificName: 'Peckoltia sp.',
+  scientificName: 'Ancistomus sp.',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
   waterTypes: ['Freshwater'],
-  aliases: ["L430","Ancistomus sp."],
+  aliases: ["L430","Peckoltia sp."],
   batch: 39,
   status: 'Research candidate — not verified for stocking advice'},
 {

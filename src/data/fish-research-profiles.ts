@@ -8031,3 +8031,306 @@ FISH_RESEARCH_PROFILES["pleco-l427"] = createPlecoResearchDraft({
     "Signs of overfeeding: Persistent leftovers, bloating, excess waste, fouled substrate or deteriorating water quality."
   ]
 });
+
+
+// Ten-field feeding block generator used by the L428–L437 researched profiles.
+function plecoBatchFeeding(diet, adult, juvenile, fry, method, access) {
+  return [
+    "Adult feeding frequency: " + adult,
+    "Juvenile feeding frequency: " + juvenile,
+    "Fry feeding frequency: " + fry,
+    "Suitable food types: " + diet,
+    "Feeding behaviour and method: " + method,
+    "Portion sizes: No measured ration is established; begin with modest portions, observe consumption and body condition, and adjust without persistent leftovers.",
+    "Feeding access in community aquariums: " + access,
+    "Leftover food and removal: Remove uneaten frozen and prepared foods promptly and siphon trapped organic waste from caves, rocks and substrate.",
+    "Signs of underfeeding: Progressive thinning, hollow abdomen, poor growth, reduced activity or repeated failure to reach food.",
+    "Signs of overfeeding: Persistent leftovers, bloating, excess waste, fouled caves or substrate, or deteriorating water quality."
+  ];
+}
+
+// Pleco research batch L428–L437 — ten existing catalogue identities, researched 28 December 2026.
+FISH_RESEARCH_PROFILES["pleco-l428"] = createPlecoResearchDraft({
+  id: "pleco-l428", reviewedOn: "2026-12-28",
+  identification: "Curuá Hypancistrus — *Hypancistrus* sp. L428, an undescribed locality-linked loricariid from the Rio Curuá. Keep it distinct from L429 and other Curuá Hypancistrus forms.",
+  adultSizeAndFootprint: "Approximately 12 cm total length is reported. An 80 cm aquarium length is a specialist planning reference, not a universal minimum; provide broad bottom area and several caves.",
+  originAndHabitat: "Rio Curuá near Alenquer, Pará, Brazil, in the Amazon drainage; recorded as clearwater. Detailed seasonal microhabitat measurements are unavailable.",
+  waterAndStability: "Reported temperature 26–30°C. A reliable L428-specific pH, GH, KH or TDS range was not verified. Maintain stable, clean, well-oxygenated water.",
+  flowOxygenSubstrate: "Use effective filtration and good circulation with calmer cave and resting areas. Provide smooth rockwork, wood and secure caves; prevent waste accumulation.",
+  socialBehaviour: "Small-group keeping is recommended, while individual keeping is possible. Male head breadth and stronger odontodes are genus-level cues only; no sex-specific adult-size difference is established.",
+  dietAndHealth: "Reported as omnivorous. Offer varied sinking foods and suitable invertebrate foods; exact plant-to-animal proportions are not established.",
+  lifespanGrowthSourcing: "Captive lifespan, growth curve, routine disease profile and captive-bred proportions were not verified. South African availability is unknown.",
+  breeding: "Captive breeding is listed as unknown. No reliable L428-specific spawning, clutch, parental-care or fry first-food protocol was found.",
+  communitySuitability: { verdict: "Conditional", reason: "Warm-water and cave requirements need careful matching. Assess each tankmate, available cave space and feeding access; this draft is not stocking approval." },
+  southAfricaLegal: legalPending,
+  unresolved: ["Verify pH, GH, KH and TDS preferences.", "Confirm adult total length and the long-term suitability of the 80 cm reference.", "Verify group behaviour and cave competition.", "Find captive breeding and fry-rearing records.", "Verify lifespan, health sensitivities and South African legal status."],
+  sources: [
+    { label: "Welsfans — Hypancistrus sp. L428", url: "https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=966" },
+    { label: "Welsfans — L-number allocation list, L401–L500", url: "https://www.suedamerikafans.de/en/wels-datenbank/l-nummern/?db_lnr_bis=500&db_lnr_von=401" }
+  ],
+  feedingNotes: plecoBatchFeeding(
+    "Reported omnivorous diet: varied sinking prepared foods and suitable invertebrate foods; exact proportions are unknown.",
+    "No measured L428 schedule is verified; one small daily meal is a cautious starting routine, adjusted to body condition and water quality.",
+    "No species-specific schedule is verified; offer appropriately sized meals daily during active growth and monitor intake.",
+    "No verified fry schedule or first-food protocol was found; do not borrow a schedule from another Hypancistrus.",
+    "Place food where the fish can reach it around retreats; observe actual intake, especially if faster tankmates are present.",
+    "Check that the fish reaches food at the bottom and is not displaced by larger or more assertive bottom-dwellers."
+  )
+});
+
+FISH_RESEARCH_PROFILES["pleco-l429"] = createPlecoResearchDraft({
+  id: "pleco-l429", reviewedOn: "2026-12-28",
+  identification: "Jatapu Hypancistrus — *Hypancistrus* sp. L429 from the Rio Jatapu, Brazil. Pattern resemblance to other spotted Hypancistrus does not establish synonymy; retain L429 as its own locality identity.",
+  adultSizeAndFootprint: "Approximately 12 cm total length is reported, with an 80 cm aquarium-length reference. Provide broad bottom area and caves sized for adult fish.",
+  originAndHabitat: "Rio Jatapu in the Rio Uatumã system, Brazil. A field account describes fish among rocks in swift current; one observation recorded 29.5°C, pH 7.2 and very low conductivity. These are field observations, not universal aquarium targets.",
+  waterAndStability: "Specialist records give 26–30°C and pH 6.0–7.5. Another aquarium account recommends warm, soft, slightly acidic, oxygen-rich water. Treat this as source variation, not a tolerance study.",
+  flowOxygenSubstrate: "Provide clean, highly oxygenated water with effective filtration and steady circulation. Use rock, wood and secure caves, with calmer resting areas.",
+  socialBehaviour: "Small-group keeping is recommended and individual keeping is possible. One aquarium account warns that males may compete for caves and females can be injured during breeding interactions; provide multiple retreats and monitor behaviour.",
+  dietAndHealth: "Animal-leaning omnivore: reported foods include crustaceans, insect larvae and fish-based foods, alongside quality prepared foods with some vegetable matter.",
+  lifespanGrowthSourcing: "Captive lifespan, growth curve, routine disease profile and captive-bred proportion are not verified. International trade listings do not establish South African availability.",
+  breeding: "Reports conflict: one aquarium account describes cave spawning with male brood care, while the specialist database lists breeding as unknown. Treat cave spawning as a reported observation, not a dependable protocol.",
+  communitySuitability: { verdict: "Conditional", reason: "Warm, oxygen-rich water, cave use and feeding interactions need monitoring. Avoid crowded bottom zones and ensure each fish can reach food and shelter." },
+  southAfricaLegal: legalPending,
+  unresolved: ["Resolve differences in water-chemistry guidance.", "Verify the 12 cm size and 80 cm aquarium reference.", "Establish whether cave competition and female injury are common.", "Confirm captive breeding, clutch and fry details.", "Verify lifespan, health profile and South African legal status."],
+  sources: [
+    { label: "Welsfans — Hypancistrus sp. L429", url: "https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=967" },
+    { label: "Catfish Codex — Hypancistrus sp. L429", url: "https://catfishcodex.com/page-one/hypancistrus/hypancistrus-sp-l429/" }
+  ],
+  feedingNotes: plecoBatchFeeding(
+    "Animal-leaning omnivore diet: suitable crustaceans, insect larvae and quality sinking prepared foods, with some vegetable matter.",
+    "No measured L429 schedule is verified; a small daily meal is a cautious starting routine, adjusted to body condition.",
+    "No species-specific schedule is verified; offer small daily meals during active growth and check feeding access.",
+    "No reliable L429 fry schedule or first-food protocol was found.",
+    "Place food near accessible retreats; observe feeding after lights dim if daytime competition prevents intake, without assuming strict nocturnal behaviour.",
+    "Confirm the fish reaches food before faster tankmates remove it; use separate feeding points in crowded bottom zones."
+  )
+});
+
+FISH_RESEARCH_PROFILES["pleco-l430"] = createPlecoResearchDraft({
+  id: "pleco-l430", reviewedOn: "2026-12-28",
+  identification: "Jatapu Peckoltia — *Ancistomus* sp. L430. Older trade references use *Peckoltia* sp.; retain that former genus label as a search alias while using the current specialist database placement in the scientific-name field.",
+  adultSizeAndFootprint: "Approximately 25 cm total length is reported. A 150 cm aquarium-length reference is given; provide substantial bottom area, robust filtration and large retreats.",
+  originAndHabitat: "Rio Jatapu in the Rio Uatumã system, Brazil. Detailed microhabitat and seasonal field measurements are not established.",
+  waterAndStability: "Reported guidance is 25–29°C and pH 6.0–7.5. GH, KH and TDS targets are not established; maintain stable, clean and well-oxygenated water.",
+  flowOxygenSubstrate: "Use reliable filtration suitable for a large loricariid, good circulation, secure rock or wood structures and large caves. Prevent waste accumulation.",
+  socialBehaviour: "Small-group keeping is recommended, while individual keeping is possible. Adult size and cave use make available footprint and retreat number important.",
+  dietAndHealth: "Reported as omnivorous. Offer varied sinking foods with plant matter and suitable animal foods; species-specific proportions are not established.",
+  lifespanGrowthSourcing: "Captive lifespan, growth curve, disease sensitivities and captive-bred proportion are not verified. South African availability is unknown.",
+  breeding: "Captive breeding is listed as unknown. No L430-specific spawning, parental-care or fry-rearing protocol was verified.",
+  communitySuitability: { verdict: "Conditional", reason: "Its reported adult size and bottom territory require a large, well-filtered aquarium. Assess tankmates individually and provide enough caves and feeding access." },
+  southAfricaLegal: legalPending,
+  unresolved: ["Confirm current generic placement and any formal species description.", "Verify adult size and long-term aquarium footprint.", "Research species-specific diet proportions.", "Find captive breeding and fry-rearing records.", "Verify lifespan, health sensitivities and South African legal status."],
+  sources: [
+    { label: "Welsfans — Ancistomus sp. / Peckoltia sp. L430", url: "https://www.suedamerikafans.de/wels-datenbank/welsart/?art=872" },
+    { label: "Welsfans — L-number allocation list, L401–L500", url: "https://www.suedamerikafans.de/en/wels-datenbank/l-nummern/?db_lnr_bis=500&db_lnr_von=401" }
+  ],
+  feedingNotes: plecoBatchFeeding(
+    "Reported omnivore: quality sinking prepared foods, plant matter and suitable animal foods; exact proportions remain unknown.",
+    "No measured L430 schedule is verified; offer a modest daily meal as a starting point and adjust to body condition.",
+    "No species-specific schedule is verified; offer appropriately sized daily meals during active growth.",
+    "Captive fry feeding frequency and first foods are not established for L430.",
+    "Place sinking food where the fish can reach it without being displaced by larger bottom-dwellers; observe consumption.",
+    "Provide enough feeding points for a large bottom-dweller and check that it is neither excluding nor being excluded from food."
+  )
+});
+
+FISH_RESEARCH_PROFILES["pleco-l431"] = createPlecoResearchDraft({
+  id: "pleco-l431", reviewedOn: "2026-12-28",
+  identification: "Jatapu Lithoxus — *Lithoxus* sp. L431, a small undescribed loricariid from the Rio Jatapu. Keep it separate from the Curuá, Maicuru and Jauaru locality forms.",
+  adultSizeAndFootprint: "Approximately 8 cm total length is reported, with a 60 cm aquarium-length reference. Provide broad bottom area and secure rock crevices.",
+  originAndHabitat: "Rio Jatapu, in the Rio Uatumã system of Brazil. The genus is associated with flowing, oxygen-rich river habitats; exact L431 microhabitat measurements are limited.",
+  waterAndStability: "Reported guidance is 26–30°C and pH 6.0–7.5. GH, KH and TDS are not established. Maintain clean, stable and highly oxygenated water.",
+  flowOxygenSubstrate: "Provide strong circulation and high dissolved oxygen, with smooth rocks and narrow crevices for shelter. Avoid stagnant areas and trapped organic waste.",
+  socialBehaviour: "Small groups are recommended; individual keeping is possible. Exact group size and conspecific aggression are not established.",
+  dietAndHealth: "Reported as predominantly insectivorous. Offer suitably sized insect larvae and other small animal foods; plant feeding is not established.",
+  lifespanGrowthSourcing: "Captive lifespan, growth curve, detailed health sensitivities and captive-bred proportions are not verified. Local availability is unknown.",
+  breeding: "Captive breeding is listed as unknown. No L431-specific spawning, egg-care or fry-rearing protocol was verified.",
+  communitySuitability: { verdict: "Conditional", reason: "This small current-loving insectivore needs warm, oxygen-rich water and reliable feeding access. Choose peaceful tankmates that will not outcompete or harass it." },
+  southAfricaLegal: legalPending,
+  unresolved: ["Verify current velocity and oxygen needs.", "Confirm pH, GH, KH and TDS beyond reported ranges.", "Establish species-specific social behaviour.", "Find captive breeding and fry-rearing records.", "Verify lifespan, health profile and South African legal status."],
+  sources: [
+    { label: "Welsfans — Lithoxus sp. L431", url: "https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=972" },
+    { label: "Welsfans — L-number allocation list, L401–L500", url: "https://www.suedamerikafans.de/en/wels-datenbank/l-nummern/?db_lnr_bis=500&db_lnr_von=401" }
+  ],
+  feedingNotes: plecoBatchFeeding(
+    "Predominantly insectivorous: suitably sized insect larvae and other small animal-based foods.",
+    "No L431 schedule is verified; a small daily offering is a cautious starting point.",
+    "No juvenile timetable is verified; offer small daily meals during active growth and monitor intake.",
+    "No verified L431 fry schedule or first-food protocol was found.",
+    "Deliver small sinking or slowly settling foods near the fish's feeding area and observe actual consumption.",
+    "Ensure faster fish do not take all food before this small bottom-dweller can feed; separate feeding spots may help."
+  )
+});
+
+FISH_RESEARCH_PROFILES["pleco-l432"] = createPlecoResearchDraft({
+  id: "pleco-l432", reviewedOn: "2026-12-28",
+  identification: "Curuá Lithoxus — *Lithoxus* sp. L432 in the current Welsfans L-number listing. A separate aquarium database labels L432 as *Paralithoxus* sp.; the generic placement is not settled across specialist references. Keep L432 as its own locality identity.",
+  adultSizeAndFootprint: "Approximately 8 cm total length is reported, with a 60 cm aquarium-length reference.",
+  originAndHabitat: "Rio Curuá above Cachoeira do Lontra, Pará, Brazil, in the Amazon drainage; associated with flowing clearwater habitat.",
+  waterAndStability: "Reported temperature is 26–30°C and pH 6.0–7.5. Another specialist account describes soft, near-neutral water. GH, KH and TDS are not established.",
+  flowOxygenSubstrate: "A flattened, current-adapted fish requiring strong circulation and oxygen-rich water. Provide smooth stones, crevices and clean hard surfaces.",
+  socialBehaviour: "Small-group keeping is recommended; individual keeping is possible. Exact conspecific aggression and L432-specific group size are not established.",
+  dietAndHealth: "Reported as predominantly insectivorous. Use suitably sized insect larvae and small animal foods; plant feeding is not established.",
+  lifespanGrowthSourcing: "Captive lifespan, growth curve, disease sensitivities and captive-bred proportions are not verified. Local availability is unknown.",
+  breeding: "Captive breeding is listed as unknown. No verified L432 spawning or fry-care protocol was found.",
+  communitySuitability: { verdict: "Conditional", reason: "Requires warm, strongly oxygenated, flowing water and small animal foods. Match with peaceful species that tolerate similar current and temperature." },
+  southAfricaLegal: legalPending,
+  unresolved: ["Resolve *Lithoxus* versus *Paralithoxus* placement.", "Verify pH, GH, KH and TDS requirements.", "Confirm current and oxygen needs.", "Find captive breeding and fry-rearing records.", "Verify lifespan, health profile and South African legal status."],
+  sources: [
+    { label: "Welsfans — L-number allocation list, L401–L500", url: "https://www.suedamerikafans.de/en/wels-datenbank/l-nummern/?db_lnr_bis=500&db_lnr_von=401" },
+    { label: "L-Welse — Paralithoxus sp. L432", url: "https://www.l-welse.com/reviewpost/showproduct.php/product/1470" },
+    { label: "DATZ 12/2009 press review", url: "https://www.suedamerikafans.de/es/datz-122009-wels-presseschau/" }
+  ],
+  feedingNotes: plecoBatchFeeding(
+    "Reported insectivore: small insect larvae and suitable animal-based sinking foods.",
+    "No L432 schedule is verified; offer small daily meals as a cautious routine.",
+    "No juvenile timetable is verified; use small daily meals during active growth.",
+    "No verified L432 fry timetable or first-food protocol was found.",
+    "Place food on accessible clean surfaces or near rock shelters and observe actual feeding.",
+    "Ensure other bottom-dwellers do not monopolise food and that the fish can feed in its preferred current zone."
+  )
+});
+
+FISH_RESEARCH_PROFILES["pleco-l433"] = createPlecoResearchDraft({
+  id: "pleco-l433", reviewedOn: "2026-12-28",
+  identification: "Maicuru Lithoxus — *Lithoxus* sp. L433 in the current Welsfans listing. Some aquarium references use *Paralithoxus* for L433; retain the generic disagreement as unresolved and do not merge this locality with L431, L432 or L434.",
+  adultSizeAndFootprint: "Approximately 8 cm total length is reported, with a 60 cm aquarium-length reference.",
+  originAndHabitat: "Rio Maicuru, Pará, Brazil, in the Amazon drainage. Detailed L433 microhabitat and seasonal water chemistry are unavailable.",
+  waterAndStability: "Reported temperature is 26–30°C and pH 6.0–7.5; other guidance describes soft, near-neutral water. GH, KH and TDS remain unknown.",
+  flowOxygenSubstrate: "Provide strong circulation and high dissolved oxygen with clean rock surfaces, smooth stones and secure crevices. Avoid stagnant areas.",
+  socialBehaviour: "Small-group keeping is recommended; individual keeping is possible. L433-specific group size and territorial behaviour remain unverified.",
+  dietAndHealth: "Reported as predominantly insectivorous. Feed suitably sized insect larvae and other small animal foods; do not classify it as an algae grazer without evidence.",
+  lifespanGrowthSourcing: "Captive lifespan, growth curve, disease sensitivities and captive-bred proportions are not established. South African availability is unknown.",
+  breeding: "Captive breeding is listed as unknown. No verified L433 spawning or fry-rearing details were found.",
+  communitySuitability: { verdict: "Conditional", reason: "Needs warm, oxygen-rich, flowing water and appropriately small animal foods. Tankmates must tolerate similar current and must not outcompete it." },
+  southAfricaLegal: legalPending,
+  unresolved: ["Resolve *Lithoxus* versus *Paralithoxus* placement.", "Verify L433 water chemistry and current requirements.", "Confirm social behaviour and compatibility.", "Find captive breeding and fry-rearing records.", "Verify lifespan, health profile and South African legal status."],
+  sources: [
+    { label: "Welsfans — L-number allocation list, L401–L500", url: "https://www.suedamerikafans.de/en/wels-datenbank/l-nummern/?db_lnr_bis=500&db_lnr_von=401" },
+    { label: "L-Welse — Paralithoxus sp. L433", url: "https://www.l-welse.com/reviewpost/showproduct.php/product/1471" },
+    { label: "DATZ 12/2009 press review", url: "https://www.suedamerikafans.de/es/datz-122009-wels-presseschau/" }
+  ],
+  feedingNotes: plecoBatchFeeding(
+    "Reported insectivore: small insect larvae and other suitable animal-based foods.",
+    "No L433 schedule is verified; a small daily offering is a cautious starting point.",
+    "No juvenile timetable is verified; offer small daily meals during growth and monitor intake.",
+    "No verified L433 fry schedule or first-food protocol was found.",
+    "Place small foods on clean surfaces near shelter and observe actual feeding.",
+    "Ensure other bottom-dwellers do not monopolise food; use separate feeding points if required."
+  )
+});
+
+FISH_RESEARCH_PROFILES["pleco-l434"] = createPlecoResearchDraft({
+  id: "pleco-l434", reviewedOn: "2026-12-28",
+  identification: "Jauaru Lithoxus — *Lithoxus* sp. L434 in the current Welsfans listing. A separate aquarium reference uses *Paralithoxus* sp.; keep the genus placement provisional and retain L434 as its own Rio Jauaru locality identity.",
+  adultSizeAndFootprint: "Approximately 8 cm total length is reported, with a 60 cm aquarium-length reference.",
+  originAndHabitat: "Rio Jauaru in Pará, Brazil; some records spell the locality Jauari. This spelling variation is not evidence for a second fish. Flowing, oxygen-rich habitat is associated with the genus.",
+  waterAndStability: "Reported temperature is 26–30°C and pH 6.0–7.5; other guidance describes soft, near-neutral water. GH, KH and TDS are unknown.",
+  flowOxygenSubstrate: "Maintain strong circulation and high oxygen with clean rock surfaces, smooth stones and secure crevices. Avoid stagnant zones and trapped waste.",
+  socialBehaviour: "Small groups are recommended; individual keeping is possible. Species-specific conspecific aggression and group size remain unresolved.",
+  dietAndHealth: "Reported as predominantly insectivorous. Offer small insect larvae and other suitable animal foods; do not assume it is a dedicated algae eater.",
+  lifespanGrowthSourcing: "Captive lifespan, growth curve, disease sensitivities and captive-bred proportions are not verified. Local availability is unknown.",
+  breeding: "Captive breeding is listed as unknown. No verified L434 spawning, egg-care or fry-rearing protocol was found.",
+  communitySuitability: { verdict: "Conditional", reason: "Requires warm, oxygen-rich, flowing water and appropriately sized animal foods. Choose tankmates that tolerate similar current and will not outcompete it." },
+  southAfricaLegal: legalPending,
+  unresolved: ["Resolve *Lithoxus* versus *Paralithoxus* placement.", "Confirm Rio Jauaru/Jauari locality spelling and reach.", "Verify water chemistry and current requirements.", "Find captive breeding and fry-rearing records.", "Verify lifespan, health profile and South African legal status."],
+  sources: [
+    { label: "Welsfans — L-number allocation list, L401–L500", url: "https://www.suedamerikafans.de/en/wels-datenbank/l-nummern/?db_lnr_bis=500&db_lnr_von=401" },
+    { label: "L-Welse — Paralithoxus sp. L434", url: "https://www.l-welse.com/reviewpost/showproduct.php/product/1472/cat/all" },
+    { label: "DATZ 12/2009 press review", url: "https://www.suedamerikafans.de/es/datz-122009-wels-presseschau/" }
+  ],
+  feedingNotes: plecoBatchFeeding(
+    "Reported insectivore: small insect larvae and suitable animal-based sinking foods.",
+    "No L434 schedule is verified; a small daily offering is a cautious starting point.",
+    "No juvenile schedule is verified; offer small daily meals during active growth.",
+    "No verified L434 fry schedule or first-food protocol was found.",
+    "Place small foods on clean surfaces near shelter and confirm that the fish consumes them.",
+    "Ensure other bottom-dwellers do not monopolise food; use separate feeding spots if necessary."
+  )
+});
+
+FISH_RESEARCH_PROFILES["pleco-l435"] = createPlecoResearchDraft({
+  id: "pleco-l435", reviewedOn: "2026-12-28",
+  identification: "Mazaruni-Rio Branco Paralithoxus — *Paralithoxus cf. raso* L435, also allocated as LDA66. Both codes refer to the same locality-linked fish; retain one canonical profile with both identifiers searchable. The “cf.” identification remains provisional.",
+  adultSizeAndFootprint: "Approximately 7 cm total length is reported, with a 60 cm aquarium-length reference.",
+  originAndHabitat: "Rio Branco in Brazil and the Mazaruni River in Guyana, across the Rio Negro and Essequibo systems. The locality record describes clearwater habitat.",
+  waterAndStability: "Reported temperature is 23–27°C and pH 5.5–7.5. GH, KH and TDS are not established; maintain stable, clean water with strong oxygenation.",
+  flowOxygenSubstrate: "Provide good current and oxygen over clean rockwork, with small crevices for shelter. Avoid stagnant areas and trapped waste.",
+  socialBehaviour: "Small-group keeping is recommended, and individual keeping is possible. A wider female waist is reported as a sexing cue; no sex-specific adult-size range is established.",
+  dietAndHealth: "Reported as predominantly insectivorous. Specialist notes include insect larvae and suitable sinking foods; plant consumption and exact proportions are not established.",
+  lifespanGrowthSourcing: "Captive lifespan, growth curve, routine health sensitivities and captive-bred proportions were not verified. The cross-border locality does not establish South African trade availability.",
+  breeding: "Captive breeding is listed as unknown. No reliable L435 spawning trigger, clutch size, parental-care or fry protocol was found.",
+  communitySuitability: { verdict: "Conditional", reason: "Its small size and flowing-water needs require peaceful tankmates that tolerate similar temperature and current. Ensure larger bottom fish do not monopolise food." },
+  southAfricaLegal: legalPending,
+  unresolved: ["Confirm the provisional relationship to *Paralithoxus raso*.", "Verify chemistry and current needs across the Brazilian and Guyanese localities.", "Confirm L435/LDA66 allocation against primary records.", "Find captive breeding and fry-rearing evidence.", "Verify lifespan, health profile and South African legal status."],
+  sources: [
+    { label: "Welsfans — Paralithoxus cf. raso L435 / LDA66", url: "https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=77" },
+    { label: "Welsfans — L-number allocation list, L401–L500", url: "https://www.suedamerikafans.de/en/wels-datenbank/l-nummern/?db_lnr_bis=500&db_lnr_von=401" }
+  ],
+  feedingNotes: plecoBatchFeeding(
+    "Reported insectivore: suitable insect larvae and small animal-based sinking foods.",
+    "No L435 schedule is verified; offer a small daily meal as a cautious routine.",
+    "No juvenile timetable is verified; provide small, appropriately sized daily meals during growth.",
+    "No verified L435 fry schedule or first-food protocol was found.",
+    "Place small foods on accessible clean surfaces near shelter and confirm consumption.",
+    "Check that larger or faster tankmates do not remove food before this small fish reaches it."
+  )
+});
+
+FISH_RESEARCH_PROFILES["pleco-l436"] = createPlecoResearchDraft({
+  id: "pleco-l436", reviewedOn: "2026-12-28",
+  identification: "Maicuru Pseudancistrus — *Pseudancistrus* sp. L436 from the Rio Maicuru, Pará, Brazil. Keep it distinct from L437 and other Pseudancistrus locality forms.",
+  adultSizeAndFootprint: "More than 20 cm total length is reported, with a 120 cm aquarium-length reference. Provide generous bottom area and robust filtration.",
+  originAndHabitat: "Rio Maicuru, Pará, Brazil, in the Amazon drainage. Detailed microhabitat and seasonal flow conditions are not described in the available record.",
+  waterAndStability: "Reported temperature is 26–30°C. A reliable L436-specific pH, GH, KH or TDS range was not found. Maintain clean, stable, well-oxygenated water.",
+  flowOxygenSubstrate: "Husbandry guidance for this genus emphasises warm, oxygen-saturated water and very good filtration. Provide strong circulation, clean rockwork, wood and large retreats.",
+  socialBehaviour: "Small groups are recommended, while individual keeping is possible. Genus-level accounts describe males developing a broader head and strong head odontodes; no sex-specific adult-size difference is established.",
+  dietAndHealth: "Reported as predominantly vegetarian or aufwuchs-feeding. Provide natural grazing surfaces, vegetable-based prepared foods and plant matter; animal foods may be supplementary.",
+  lifespanGrowthSourcing: "Captive lifespan, growth curve, detailed health sensitivities and captive-bred proportions are not established. South African availability is unknown.",
+  breeding: "Captive breeding is listed as unknown. No L436-specific spawning, parental-care or fry-rearing protocol was verified.",
+  communitySuitability: { verdict: "Conditional", reason: "Its adult size, strong-flow needs and bottom-space requirements restrict suitable tankmates. Use a large, mature aquarium with robust filtration." },
+  southAfricaLegal: legalPending,
+  unresolved: ["Verify pH, GH, KH and TDS.", "Confirm adult size and long-term suitability of the 120 cm reference.", "Research natural and captive diet proportions.", "Find captive breeding and fry-rearing records.", "Verify lifespan, health sensitivities and South African legal status."],
+  sources: [
+    { label: "Welsfans — Pseudancistrus sp. L436", url: "https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=976" },
+    { label: "L-Welse — Pseudancistrus sp. L436", url: "https://www.l-welse.com/reviewpost/showproduct.php/product/1500" },
+    { label: "DATZ 12/2009 press review", url: "https://www.suedamerikafans.de/es/datz-122009-wels-presseschau/" }
+  ],
+  feedingNotes: plecoBatchFeeding(
+    "Predominantly vegetarian/aufwuchs diet: natural periphyton, vegetable matter and plant-based sinking foods; animal foods are supplementary.",
+    "No L436 schedule is verified; provide regular modest meals and natural grazing opportunities.",
+    "No juvenile timetable is verified; ensure growing fish have frequent access to plant-based foods and grazing surfaces.",
+    "No verified L436 fry schedule or first-food protocol was found.",
+    "Maintain clean grazing surfaces and provide prepared foods in more than one place.",
+    "Check that the fish has access to grazing surfaces and prepared food, without being displaced by larger tankmates."
+  )
+});
+
+FISH_RESEARCH_PROFILES["pleco-l437"] = createPlecoResearchDraft({
+  id: "pleco-l437", reviewedOn: "2026-12-28",
+  identification: "Curuá Pseudancistrus — *Pseudancistrus* sp. L437 from the Rio Curuá, Pará, Brazil. Retain it as a separate locality-linked identity from L436; no formal species name is established here.",
+  adultSizeAndFootprint: "More than 20 cm total length is reported, with a 120 cm aquarium-length reference. Provide broad bottom area, strong filtration and substantial retreats.",
+  originAndHabitat: "Rio Curuá, Pará, Brazil, in the Amazon drainage. Detailed microhabitat, seasonal flow and water-chemistry measurements are unavailable.",
+  waterAndStability: "Reported temperature is 26–30°C. A reliable L437-specific pH, GH, KH or TDS range was not established. Maintain stable, clean and highly oxygenated water.",
+  flowOxygenSubstrate: "Genus husbandry guidance emphasises warm, oxygen-saturated water and strong filtration. Provide good circulation, clean rockwork, wood and large retreats.",
+  socialBehaviour: "Small groups are recommended, while individual keeping is possible. Genus-level accounts describe males developing a broader head and stronger head odontodes; no sex-specific adult-size difference is established.",
+  dietAndHealth: "Reported as predominantly vegetarian or aufwuchs-feeding. Provide natural grazing surfaces and plant-based prepared foods; animal foods are supplementary unless better evidence emerges.",
+  lifespanGrowthSourcing: "Captive lifespan, growth curve, disease sensitivities and captive-bred proportions have not been verified. Local South African availability is unknown.",
+  breeding: "Captive breeding is listed as unknown. No verified L437 spawning, parental-care or fry-rearing details were found.",
+  communitySuitability: { verdict: "Conditional", reason: "A large, current-loving bottom-dweller requiring excellent oxygenation, filtration and floor space. Choose tankmates with matching water needs and avoid bottom-zone overcrowding." },
+  southAfricaLegal: legalPending,
+  unresolved: ["Verify pH, GH, KH and TDS.", "Confirm adult size and long-term suitability of the 120 cm reference.", "Research species-specific diet proportions and health sensitivities.", "Find captive breeding and fry-rearing records.", "Verify lifespan and South African legal status."],
+  sources: [
+    { label: "Welsfans — Pseudancistrus sp. L437", url: "https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=980" },
+    { label: "L-Welse — Pseudancistrus sp. L437", url: "https://www.l-welse.com/reviewpost/showproduct.php/product/1501" },
+    { label: "DATZ 12/2009 press review", url: "https://www.suedamerikafans.de/es/datz-122009-wels-presseschau/" }
+  ],
+  feedingNotes: plecoBatchFeeding(
+    "Predominantly vegetarian/aufwuchs diet: natural periphyton, vegetable matter and plant-based sinking foods; animal foods are supplementary.",
+    "No L437 schedule is verified; provide regular modest meals alongside natural grazing.",
+    "No juvenile timetable is verified; ensure growing fish have repeated access to plant-based foods and grazing surfaces.",
+    "No verified L437 fry schedule or first-food protocol was found.",
+    "Keep clean grazing surfaces available and distribute prepared foods so subordinate fish can feed.",
+    "Ensure the fish can graze and reach prepared foods without being displaced by larger bottom-dwellers."
+  )
+});

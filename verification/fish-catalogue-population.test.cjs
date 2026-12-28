@@ -922,3 +922,26 @@ test('Pleco research batch L407–L417 enriches ten existing records, preserves 
   assert.ok(entries.some(entry => entry.id === 'pleco-l410' && entry.name === 'Jari Hypancistrus'), 'L410 should use common name without L-number in the heading');
   assert.ok(entries.some(entry => entry.id === 'pleco-l411' && entry.name === 'Monte Dourado Pleco'), 'L411 should use its common trade name');
 });
+
+
+test('Pleco research batch L428–L437 enriches ten existing records with ten feeding fields and preserves identity conflicts', () => {
+  const ids = ['pleco-l428','pleco-l429','pleco-l430','pleco-l431','pleco-l432','pleco-l433','pleco-l434','pleco-l435','pleco-l436','pleco-l437'];
+  const labels = ['Adult feeding frequency:','Juvenile feeding frequency:','Fry feeding frequency:','Suitable food types:','Feeding behaviour and method:','Portion sizes:','Feeding access in community aquariums:','Leftover food and removal:','Signs of underfeeding:','Signs of overfeeding:'];
+  for (const id of ids) {
+    assert.ok(entries.some(entry => entry.id === id), 'Missing existing canonical listing: ' + id);
+    const marker = 'FISH_RESEARCH_PROFILES["' + id + '"] = createPlecoResearchDraft({';
+    const start = data.indexOf(marker);
+    assert.ok(start >= 0, 'Missing research draft: ' + id);
+    const next = data.indexOf('FISH_RESEARCH_PROFILES["', start + marker.length);
+    const block = data.slice(start, next < 0 ? data.length : next);
+    assert.match(block, /feedingNotes:\s*plecoBatchFeeding\(/, id + ' must connect the ten-field feeding block');
+    assert.match(block, /identification:\s*["'][A-ZÀ-ÿ]/, id + ' should lead with its common name');
+  }
+  for (const label of labels) assert.ok(data.includes(label), 'Missing feeding field label: ' + label);
+  assert.match(data, /LDA66/);
+  assert.match(data, /Paralithoxus/);
+  assert.match(data, /Ancistomus/);
+  assert.match(catalogue, /id: 'pleco-l430',[\s\S]*?scientificName: 'Ancistomus sp\\.'/);
+  assert.ok(catalogue.includes('aliases: ["L200","L200a","L200 High-fin"]'));
+  assert.ok(!catalogue.includes('aliases: ["L187","L187"]'));
+});

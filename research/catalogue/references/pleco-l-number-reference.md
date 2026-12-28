@@ -361,3 +361,46 @@ The existing Tiger Pleco record now has a 12-section research draft. L002 and L0
 - L-Welse forum — Hypostomus velhomonge/L078 identification: https://www.l-welse.com/forum/showthread.php?t=37102
 - Welsfans — Hypostomus sp. L087: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=175
 - L-Welse — Hypostomus sp. L087: https://www.l-welse.com/reviewpost/showproduct.php/product/2/cat/2
+
+
+## Pleco research batch L428–L437 — 28 December 2026
+
+| L-number | Common name | Scientific identification used | Research points |
+|---|---|---|---|
+| L428 | Curuá Hypancistrus | *Hypancistrus* sp. | Rio Curuá near Alenquer; about 12 cm TL; 26–30°C; 80 cm aquarium reference; omnivorous; captive breeding unknown. |
+| L429 | Jatapu Hypancistrus | *Hypancistrus* sp. | Rio Jatapu; about 12 cm TL; 26–30°C; pH 6.0–7.5; cave use; breeding reports conflict. |
+| L430 | Jatapu Peckoltia | *Ancistomus* sp. (older trade label *Peckoltia* sp.) | Rio Jatapu; about 25 cm TL; 25–29°C; 150 cm aquarium reference; omnivorous. |
+| L431 | Jatapu Lithoxus | *Lithoxus* sp. | Rio Jatapu; about 8 cm TL; 26–30°C; insectivorous; strong flow and oxygen. |
+| L432 | Curuá Lithoxus | *Lithoxus* sp. / *Paralithoxus* sp. in conflicting sources | Rio Curuá; about 8 cm TL; 26–30°C; insectivorous; genus unresolved. |
+| L433 | Maicuru Lithoxus | *Lithoxus* sp. / *Paralithoxus* sp. in conflicting sources | Rio Maicuru; about 8 cm TL; 26–30°C; insectivorous; genus unresolved. |
+| L434 | Jauaru Lithoxus | *Lithoxus* sp. / *Paralithoxus* sp. in conflicting sources | Rio Jauaru/Jauari; about 8 cm TL; 26–30°C; insectivorous; genus unresolved. |
+| L435 / LDA66 | Mazaruni-Rio Branco Paralithoxus | *Paralithoxus cf. raso* | Rio Branco and Mazaruni; about 7 cm TL; 23–27°C; pH 5.5–7.5; insectivorous; one identity with two allocation codes. |
+| L436 | Maicuru Pseudancistrus | *Pseudancistrus* sp. | Rio Maicuru; over 20 cm TL; 26–30°C; 120 cm aquarium reference; predominantly aufwuchs/vegetarian. |
+| L437 | Curuá Pseudancistrus | *Pseudancistrus* sp. | Rio Curuá; over 20 cm TL; 26–30°C; 120 cm aquarium reference; predominantly aufwuchs/vegetarian. |
+
+### Identity and alias audit
+
+- L430 is catalogued under *Ancistomus* sp. following the specialist database's current placement; *Peckoltia* sp. remains a legacy search alias.
+- L432–L434 have conflicting generic placements across specialist databases. Keep the existing locality identities separate and expose the uncertainty rather than silently choosing a synonym.
+- L435 and LDA66 identify the same *Paralithoxus cf. raso* allocation.
+- L187 is reused for *Chaetostoma dorsale*, *C. pearsei* and an undescribed Rio Zuata form. They remain separate species-level records.
+- L200 is used for both *Baryancistrus demantoides* (high-fin/L200a) and *Hemiancistrus subviridis*. Keep both species separate and preserve the shared L200 search alias.
+- L413 and L416 refer to *Chaetostoma orientale*; retain L416 as an alias of the L413 canonical listing.
+- L417 remains in the current *Spectracanthicus* generic concept; *Oligancistrus* is treated as a junior synonym of *Spectracanthicus*, not as a separate genus-level catalogue duplicate.
+
+### Sources
+
+- Welsfans L-number database: https://www.suedamerikafans.de/en/wels-datenbank/l-nummern/?db_lnr_bis=500&db_lnr_von=401
+- Welsfans L428: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=966
+- Welsfans L429: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=967
+- Catfish Codex L429: https://catfishcodex.com/page-one/hypancistrus/hypancistrus-sp-l429/
+- Welsfans L430: https://www.suedamerikafans.de/wels-datenbank/welsart/?art=872
+- Welsfans L431: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=972
+- L-Welse L432: https://www.l-welse.com/reviewpost/showproduct.php/product/1470
+- L-Welse L433: https://www.l-welse.com/reviewpost/showproduct.php/product/1471
+- L-Welse L434: https://www.l-welse.com/reviewpost/showproduct.php/product/1472/cat/all
+- Welsfans L435/LDA66: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=77
+- Welsfans L436: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=976
+- Welsfans L437: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=980
+- DATZ 11/2008 press review: https://www.suedamerikafans.de/datz-112008-wels-presseschau/
+- DATZ 12/2009 press review: https://www.suedamerikafans.de/es/datz-122009-wels-presseschau/

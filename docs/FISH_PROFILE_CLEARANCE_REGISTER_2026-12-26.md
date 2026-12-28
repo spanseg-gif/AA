@@ -705,7 +705,7 @@ Sources: [ScotCat — L142/LDA033](https://www.scotcat.com/loricariidae/baryanci
 - **Jatapu Hypancistrus (L489)** — *Hypancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l489`
 - **Jatapu Leopard Cactus Pleco** — *Pseudacanthicus cf. leopardus* · Plecos & suckermouth catfish · Freshwater · `pleco-l427`
 - **Jatapu Lithoxus** — *Lithoxus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l431`
-- **Jatapu Peckoltia** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l430`
+- **Jatapu Peckoltia** — *Ancistomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l430`
 - **Jatapu Pseudancistrus** — *Pseudancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l440`
 - **Jauaperi Pseudancistrus (L439)** — *Pseudancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l439`
 - **Jauaperi Pseudancistrus (L491)** — *Pseudancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l491`
@@ -1520,3 +1520,27 @@ Ten existing canonical pleco listings have species-level research applied direct
 All ten profiles use common-name-first identification, the 12-section research structure, ten separate Feeding fields, and one References section at the bottom. Unknown or conflicting care, breeding, legal and captive-sourcing information remains explicitly unresolved. Adult size and community suitability are conservative research assessments, not stocking approvals. No photographs were cleared by this batch.
 
 **Profile application:** implemented in `src/data/fish-research-profiles.ts`. Build, deployment and live profile verification are pending GitHub Actions.
+
+
+## Pleco research batch L428–L437 — 28 December 2026
+
+Ten existing catalogue identities now have common-name-first research drafts connected in \`src/data/fish-research-profiles.ts\`: Curuá Hypancistrus (L428), Jatapu Hypancistrus (L429), Jatapu Peckoltia (L430), Jatapu Lithoxus (L431), Curuá Lithoxus (L432), Maicuru Lithoxus (L433), Jauaru Lithoxus (L434), Mazaruni-Rio Branco Paralithoxus (L435/LDA66), Maicuru Pseudancistrus (L436), and Curuá Pseudancistrus (L437).
+
+- No new catalogue rows were created; all ten profiles enrich existing IDs.
+- Each profile contains the twelve-section research structure and ten separate feeding fields.
+- Common names remain the catalogue labels; scientific names and provisional generic placements stay inside individual profiles.
+- L430's scientific placement is corrected to *Ancistomus* sp.; the older *Peckoltia* label remains a searchable alias and the familiar common name is retained.
+- L432–L434 remain provisionally listed as *Lithoxus* sp. because Welsfans and L-Welse records disagree with *Paralithoxus* placement. The conflict is stated in each profile; no speculative genus merge was made.
+- L435 keeps LDA66 as an alias of the same L435 identity; no second record is created.
+- L187 remains intentionally ambiguous across three distinct *Chaetostoma* taxa. Repeated copies of the same alias within each record were removed, but the shared L187 code was not used to merge them.
+- L200 remains intentionally shared by *Baryancistrus demantoides* and *Hemiancistrus subviridis*. The high-fin record now also carries the explicit L200a alias; the two species remain separate.
+- L413 retains L416 as a confirmed alias of *Chaetostoma orientale*; no L416 duplicate record is added.
+- No image was assigned or cleared by this research batch. South African legal status remains unverified.
+
+**Inventory checkpoint before this batch:** 529 distinct pleco IDs; 171 matching researched profiles; 358 outstanding.
+
+**After applying these ten drafts:** 529 distinct pleco IDs; 181 matching researched profiles; 348 outstanding. The separate Whiptails profile \`pleco-l053\` is excluded from pleco totals.
+
+**Status:** Research drafts implemented; deployment and live verification pending.
+
+**Research references:** Welsfans L-number records for L428–L437; Catfish Codex L429; L-Welse records for L430 and L432–L434; DATZ 11/2008 and 12/2009 press reviews; and the LDA66 allocation record. Exact URLs are consolidated in each profile's References section.
