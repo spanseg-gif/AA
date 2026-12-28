@@ -1649,3 +1649,28 @@ Identity cautions:
 - L375 is reported to exceed 40 cm and needs a very large footprint.
 
 All ten are researched drafts, not completed care approvals or stocking recommendations. No new photographs or image licences were assigned or cleared. Catalogue count remains 821; this is a profile-only update. Build, deployment and live verification are pending.
+
+
+
+## Pleco research batch — next ten existing canonical identities (28 December 2026)
+
+Ten existing pleco research-candidate records now have species-level research applied directly to their existing profile IDs. No new catalogue records were created.
+
+- **Angelicus Pleco** — *Hypancistrus* sp. L004/L005 · `pleco-l004`
+- **Aripuanã Royal Panaque** — *Panaque cf. armbrusteri* L488 · `pleco-l488`
+- **Atabapo Vampire Pleco** — *Leporacanthicus* sp. L473 · `pleco-l473`
+- **Bahian Pareiorhaphis** — *Pareiorhaphis bahianus* LDA17 · `pleco-lda17`
+- **Baryancistrus Hadrostomus** — *Baryancistrus hadrostomus* L219/L323/L324 · `pleco-l219`
+- **Baryancistrus Pleco (L084)** — *Baryancistrus* sp. L084 · `pleco-l084`
+- **Belém Cactus Pleco** — *Pseudacanthicus* sp. LDA85 · `pleco-lda85`
+- **Belém Hypostomus** — *Hypostomus* sp. LDA83 · `pleco-lda83`
+- **Big White-spot Bulldog Pleco** — *Dolichancistrus setosus* L225 · `pleco-l225`
+- **Big White-spot Pleco** — *Baryancistrus* sp. L142/LDA33 · `pleco-l142`
+
+Identity safeguards: L004/L005 are one Tocantins population; L028 and L073 remain separate locality records. L219/L323/L324 are consolidated under the formally described *Baryancistrus hadrostomus*. L142/LDA33 remain one trade identity. L488 remains provisional (*Panaque cf. armbrusteri*), while LDA83/LDA85 remain undescribed at species level. Conflicting measurements and missing evidence remain explicit.
+
+All ten profiles use the shared helper, including ten distinct Feeding fields, bottom-only References, a community-suitability verdict/reason, unresolved evidence and unverified South African legal status. No images were cleared and no water-type assignments were changed.
+
+**Inventory before this batch:** 520 canonical pleco listings, 213 researched drafts and 307 outstanding. **Expected after merge:** 223 researched drafts and 297 outstanding, subject to latest-main reconciliation.
+
+**Status:** Implemented on the research branch; tests, type-check, production build, deployment and live verification pending.
