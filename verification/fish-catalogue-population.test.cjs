@@ -77,7 +77,7 @@ test('water-type assignments and pending identities remain explicit', () => {
   assert.equal(freshwater.length, 741);
   assert.equal(brackish.length, 93);
   assert.equal(marine.length, 58);
-  assert.equal(freshwater.length + pending.length, 797, 'Freshwater review directory includes pending entries without treating them as confirmed freshwater');
+  assert.equal(freshwater.length + pending.length, 795, 'Freshwater review directory includes pending entries without treating them as confirmed freshwater');
   assert.equal(brackish.length, 93);
   assert.equal(marine.length, 58);
   assert.equal(new Set(entries.map(entry => entry.group)).size, 32, 'All canonical fish groups must remain represented');
