@@ -2326,5 +2326,45 @@
     "imageReviewedAt": "2026-12-28",
     "imageIdentityStatus": "unconfirmed",
     "imageNotes": "Wikimedia Commons caption identifies an adult male Oryzias dancena. The image carries a visible watermark/credit overlay; it is still a usable provisional visual candidate, but should be replaced if a clean licensed version is found. Species identity is not independently confirmed."
+  },
+  "ambassis-marianus": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ambassis_marianus_-_Oscar_Dove_-_398568253.jpeg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Ambassis_marianus_-_Oscar_Dove_-_398568253.jpeg",
+    "imageCredit": "Oscar Dove",
+    "imageLicense": "CC BY 4.0",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-28",
+    "imageIdentityStatus": "unconfirmed",
+    "imageNotes": "Wikimedia Commons file caption identifies Ambassis marianus and links to iNaturalist observation 224848004. The file has been tone-corrected by the Commons uploader; the original iNaturalist version is retained in file history. Display provisionally pending visual identity review."
+  },
+  "clinus-superciliosus": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Clinus_superciliosus_at_Anchor_reef.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Clinus_superciliosus_at_Anchor_reef.jpg",
+    "imageCredit": "Pbsouthwood",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-28",
+    "imageIdentityStatus": "unconfirmed",
+    "imageNotes": "Wikimedia Commons file is captioned Clinus superciliosus at Anchor Reef and licensed CC BY-SA 4.0. Retain the source label as a lead, not proof; display provisionally for visual review."
+  },
+  "microphis-brachyurus": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Microphis_brachyurus.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Microphis_brachyurus.jpg",
+    "imageCredit": "Yuriy Kvach",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-28",
+    "imageIdentityStatus": "unconfirmed",
+    "imageNotes": "Wikimedia Commons file caption identifies two specimens of Microphis brachyurus. The photograph is 3,264 × 2,448 px and licensed CC BY-SA 4.0. Display provisionally; confirm identity visually before promoting."
+  },
+  "trinectes-maculatus": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hogchoker_%28Trinectes_maculatus%29.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Hogchoker_(Trinectes_maculatus).jpg",
+    "imageCredit": "Clinton & Charles Robertson",
+    "imageLicense": "CC BY 2.0",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-28",
+    "imageIdentityStatus": "unconfirmed",
+    "imageNotes": "Wikimedia Commons photograph is captioned Hogchoker (Trinectes maculatus), taken from the Sabine River, Texas. The Flickr source was verified as CC BY 2.0. Display provisionally for visual review."
   }
 }
