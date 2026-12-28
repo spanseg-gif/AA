@@ -55,7 +55,7 @@ A fifth pass added the **Banded Banjo** — `platystacus-cotylephorus`. The Comm
 
 A sixth pass added the **Chiseltooth Goby** — `mangarinus-waterousi`. The Commons photo is credited to AravindManoj and is listed as CC BY-SA 4.0; its original source label remains provisional pending visual review.
 
-**Brackish photo-candidate count:** 11 existing + 46 added = **57 of 93**. **36 Brackish fish still have no attributed image candidate**. Within the first 50 missing-image search queue, 32 candidates were added and 18 remain without candidates. The next pass should continue through those 36 before moving to the remaining 32.
+**Brackish photo-candidate count:** 11 existing + 49 added = **60 of 93**. **33 Brackish fish still have no attributed image candidate**. Within the first 50 missing-image search queue, 32 candidates were added and 18 remain without candidates. The next pass should continue through those 36 before moving to the remaining 32.
 
 **Status:** Implemented not yet verified. Registry and regression-test updates are committed; deployment and live rendered-image checks are still required. Counts refer to attributed candidates in GitHub, not confirmed live-rendered images.
 
@@ -450,6 +450,15 @@ A third search pass in Batch 02 added five more provisional photographs:
 - **Striped Eel Catfish** — `plotosus-lineatus` (CC0 1.0)
 - **Largescale Four-eyes** — `anableps-anableps` (CC BY-SA 2.0)
 - **Long-whiskered Catfish** — `mystus-gulio` (CC BY-SA 4.0)
+
+
+A fourth search pass added three more photographs from the BOLD Systems collection:
+
+- **Cape Silverside** — `atherina-breviceps`
+- **Blacktail** — `diplodus-capensis`
+- **White Steenbras** — `lithognathus-lithognathus`
+
+These Commons files carry a **“No rights reserved”** permission statement, and Commons records reviewer confirmation that each was available under that permission on its stated review date. The app's licence gate now recognises this explicit rights statement. The photographs remain provisional for species identity.
 
 ## Complete fish inventory
 
