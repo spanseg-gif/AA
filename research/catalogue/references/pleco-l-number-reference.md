@@ -404,3 +404,12 @@ The existing Tiger Pleco record now has a 12-section research draft. L002 and L0
 - Welsfans L437: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=980
 - DATZ 11/2008 press review: https://www.suedamerikafans.de/datz-112008-wels-presseschau/
 - DATZ 12/2009 press review: https://www.suedamerikafans.de/es/datz-122009-wels-presseschau/
+
+
+## Allocation alias reconciliation — 28 December 2026
+
+- **L448 / LDA67 / LDA68:** one *Panaqolus* sp. aff. *maccus* locality identity. LDA68 is now a searchable alias on L448; the separate candidate row is removed. L104/L105 remain separate pending stronger evidence.
+- **L445 / L187a / Villavicencio I:** L187a and Villavicencio I are searchable aliases for *Chaetostoma joropo*.
+- **L225 versus L442:** keep separate. Current taxonomy identifies L225 as *Dolichancistrus setosus* and L442 as *Dolichancistrus fuesslii*; an older allocation claim is insufficient to merge them.
+- **L443 versus L187:** keep separate. L443 remains *Chaetostoma* sp. aff. *dorsale* from the upper Rio Meta and is not confirmed as the L187 *C. dorsale* from a different drainage.
+- **L439 versus L491:** possible identity overlap remains unresolved; retain both until diagnostic evidence confirms an equivalence.

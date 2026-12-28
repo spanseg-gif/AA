@@ -767,7 +767,7 @@ Sources: [ScotCat — L142/LDA033](https://www.scotcat.com/loricariidae/baryanci
 - **Meta Clown Panaqolus** — *Panaqolus sp. aff. maccus* · Plecos & suckermouth catfish · Freshwater · `pleco-l448`
 - **Meta Dorsale Rubbernose** — *Chaetostoma sp. aff. dorsale* · Plecos & suckermouth catfish · Freshwater · `pleco-l443`
 - **Meta Hypostomus** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l449`
-- **Meta Panaqolus (LDA68)** — *Panaqolus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda68`
+
 - **Meta Rubbernose Pleco (L446)** — *Chaetostoma sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l446`
 - **Meta Rubbernose Pleco (L447)** — *Chaetostoma sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l447`
 - **Microps Neoplecostomus** — *Neoplecostomus microps* · Plecos & suckermouth catfish · Freshwater · `pleco-lda34`
@@ -1547,7 +1547,7 @@ Ten existing catalogue identities now have common-name-first research drafts con
 
 ## Pleco research batch L438–L443 and L445–L448 — 28 December 2026
 
-Ten existing canonical pleco records have received common-name-first research drafts in `src/data/fish-research-profiles.ts`. No catalogue rows, alias merges, water-type assignments or image clearances were changed.
+Ten existing canonical pleco records have received common-name-first research drafts in `src/data/fish-research-profiles.ts`. LDA68 is consolidated under L448, and L187a plus Villavicencio I are searchable aliases for L445. No water-type assignments or image clearances changed.
 
 - **Rio Branco Pseudancistrus** — L438 — *Pseudancistrus* sp.
 - **Jauaperi Pseudancistrus** — L439 — *Pseudancistrus* sp.
@@ -1564,14 +1564,16 @@ Ten existing canonical pleco records have received common-name-first research dr
 - L444 was deliberately excluded because it is already an alias of the existing Blonde Rubbernose Bulldog Pleco (L187b/L444); no duplicate profile was created.
 - L439 remains separate from L491 because possible identity is suggested but synonymy is not established.
 - L443 retains the *C. dorsale* versus aff. *dorsale* disagreement; the upper Rio Meta locality and specialist records do not support silently asserting a confirmed species.
-- L445 is the formally described *Chaetostoma joropo*. Historical trade labels are retained as aliases/history, not separate fish.
+- L445 is the formally described *Chaetostoma joropo*. L187a and Villavicencio I are searchable aliases of this same species; they are not separate fish.
 - L446 and L447 remain separate undescribed locality forms, not merged with L443 or L445.
-- L448 retains LDA67/LDA68 with its own identity; the common trade misidentification as *Peckoltia vittata* is not accepted as the scientific identity.
+- L448, LDA67 and LDA68 are one *Panaqolus* locality identity. LDA68 is now a searchable alias of L448; no separate LDA68 candidate remains. Keep L104/L105 separate pending confirmation. The common trade misidentification as *Peckoltia vittata* is not accepted as the scientific identity.
 - L438–L440 preserve reported size differences and conservative aquarium footprints. L442's conservation listing and stream habitat are recorded without inventing captive care or breeding facts.
 
 All ten drafts contain the 12-section profile structure and ten distinct Feeding fields. Sources are consolidated in the bottom References section only. Unsupported lifespan, detailed chemistry, fry schedules, South African legal status and other missing data remain unresolved. No photographs were assigned or cleared.
 
-**Inventory effect:** profile-only update. The canonical fish register is unchanged. The previous pleco progress checkpoint was 181 researched profiles out of 529; this batch raises that checkpoint to **191/529**, with **338 outstanding**, assuming the same 529-record pleco denominator remains current. Deployment and live verification are pending CI.
+**Inventory effect:** the research-clearance queue had 529 rows before this alias cleanup; the separate `pleco-lda68` candidate row is now consolidated under `pleco-l448`, leaving 528 queue rows. The canonical GitHub-only inventory remains **521 pleco listings**, with **203 researched drafts** and **318 outstanding** after the subsequent verified batch. Queue-row totals are not the canonical denominator.
+
+**Status:** **Completed & verified.** Workflow [#1871](https://github.com/spanseg-gif/AA/actions/runs/52239585476) passed regression/catalogue tests, TypeScript check, production build, GitHub Pages publication, live inventory/deployed-commit verification and Chromium rendering.
 
 
 ## Pleco research batch — next ten existing canonical identities (28 December 2026)

@@ -1545,3 +1545,13 @@ The Beginner Tank guide under My Aquarium now distinguishes Freshwater, Brackish
 - **Current GitHub-only inventory:** 821 fish rows; 521 pleco listings; 203 canonical researched pleco drafts after this batch; 318 outstanding. Fourteen placeholder-only canonical pleco entries and one non-canonical legacy profile ID are excluded from the researched count.
 - **Research standards:** Ten separate Feeding fields, references only at the bottom of each profile, explicit unknowns, compatibility verdict/reason, and South African legal status unverified. No sex-specific size difference inferred.
 - **Verification state:** **Completed & verified.** Pull-request workflow #1000 passed regression tests, TypeScript check and production build. Deployment workflow #1872 passed regression/catalogue tests, TypeScript check, production build, Pages publication, live inventory/deployed-commit verification and Chromium rendering. Deployed main commit: `2a241950ab4f0f2c1f151cbac3cb055358c01caa`.
+
+
+## 28 December 2026 — Pleco allocation alias reconciliation
+
+- LDA68 is an allocation alias of the existing L448 *Panaqolus* sp. aff. *maccus* identity. The separate LDA68 research-candidate row was removed; LDA68 is searchable under L448.
+- L187a and Villavicencio I are searchable aliases for the formally described *Chaetostoma joropo* L445.
+- L225 (*Dolichancistrus setosus*) and L442 (*Dolichancistrus fuesslii*) remain distinct.
+- L443 (*Chaetostoma* sp. aff. *dorsale*) remains distinct from L187 *C. dorsale* because of the different river systems and unresolved diagnostic evidence.
+- L439 and L491 remain separate pending resolution of the possible identity overlap.
+- **Canonical inventory remains 521 pleco listings, 203 researched drafts and 318 outstanding.** The 528-row clearance queue is a research-tracking list, not the canonical denominator. No images were assigned or cleared by this alias cleanup.

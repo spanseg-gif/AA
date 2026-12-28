@@ -945,3 +945,13 @@ test('Pleco research batch L428–L437 enriches ten existing records with ten fe
   assert.ok(researchCatalogue.includes('aliases: ["L200","L200a","L200 High-fin"]'));
   assert.ok(!researchCatalogue.includes('aliases: ["L187","L187"]'));
 });
+
+
+test('Pleco allocation aliases LDA68 and L187a resolve to canonical records', () => {
+  assert.ok(researchCatalogue.includes("id: 'pleco-l448'"));
+  assert.ok(researchCatalogue.includes('aliases: ["L448","LDA67","LDA68"]'));
+  assert.ok(!researchCatalogue.includes("id: 'pleco-lda68'"), 'LDA68 must not remain a separate candidate');
+  assert.ok(researchCatalogue.includes('aliases: ["L445","L187a","Villavicencio I"]'));
+  assert.ok(researchCatalogue.includes("id: 'pleco-l225'") && researchCatalogue.includes("scientificName: 'Dolichancistrus setosus'"));
+  assert.ok(researchCatalogue.includes("id: 'pleco-l442'") && researchCatalogue.includes("scientificName: 'Dolichancistrus fuesslii'"));
+});

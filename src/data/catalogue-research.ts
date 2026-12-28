@@ -4941,7 +4941,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
   waterTypes: ['Freshwater'],
-  aliases: ["L445"],
+  aliases: ["L445","L187a","Villavicencio I"],
   batch: 40,
   status: 'Research candidate — not verified for stocking advice'},
 {
@@ -4971,7 +4971,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
   waterTypes: ['Freshwater'],
-  aliases: ["L448","LDA67"],
+  aliases: ["L448","LDA67","LDA68"],
   batch: 40,
   status: 'Research candidate — not verified for stocking advice'},
 {
@@ -6057,16 +6057,6 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   batch: 47,
   status: 'Research candidate — not verified for stocking advice'},
 
-{
-  id: 'pleco-lda68',
-  commonName: 'Meta Panaqolus (LDA68)',
-  scientificName: 'Panaqolus sp.',
-  category: 'Fish',
-  subcategory: 'Plecos & suckermouth catfish',
-  waterTypes: ['Freshwater'],
-  aliases: ["LDA68"],
-  batch: 48,
-  status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-lda69',
   commonName: 'Venezuelan Hypancistrus (LDA69)',
