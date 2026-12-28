@@ -1886,5 +1886,60 @@
     "imageTargetScientificName": "Herotilapia multispinosa",
     "imageReviewedAt": "2026-12-28",
     "imageNotes": "Commons file description identifies Herotilapia multispinosa. Provisional exact-taxon source candidate; visual review and final authorisation pending. Creator Klaus Rudloff; CC BY-SA 4.0."
+  },
+  "puntius-titteya": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Puntius_titteya-cherry_barb.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Puntius_titteya-cherry_barb.jpg",
+    "imageCredit": "Uditha Thejan",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageStatus": "needs_review",
+    "imageMatchType": "exact",
+    "imageTargetScientificName": "Puntius titteya",
+    "imageReviewedAt": "2026-12-28",
+    "imageNotes": "Commons caption and file description identify Puntius titteya (Cherry Barb). Creator Uditha Thejan; CC BY-SA 4.0. Provisional exact-taxon candidate only; visual comparison and final authorisation remain pending."
+  },
+  "anomalochromis-thomasi": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Anomalochromis_thomasi.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Anomalochromis_thomasi.jpg",
+    "imageCredit": "Rene Beckmann",
+    "imageLicense": "Public domain (author release)",
+    "imageStatus": "needs_review",
+    "imageMatchType": "exact",
+    "imageTargetScientificName": "Anomalochromis thomasi",
+    "imageReviewedAt": "2026-12-28",
+    "imageNotes": "Commons file description identifies Anomalochromis thomasi. Creator Rene Beckmann released the work into the public domain. Provisional exact-taxon candidate only; visual comparison and final authorisation remain pending."
+  },
+  "apistogramma-agassizii": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Apistogramma_agassizii_in_aquarium.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Apistogramma_agassizii_in_aquarium.jpg",
+    "imageCredit": "Cisamarc",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageStatus": "needs_review",
+    "imageMatchType": "exact",
+    "imageTargetScientificName": "Apistogramma agassizii",
+    "imageReviewedAt": "2026-12-28",
+    "imageNotes": "Commons English and Latin captions identify Apistogramma agassizii; photograph shows a male in an aquarium. Creator Cisamarc; CC BY-SA 3.0. Provisional exact-taxon candidate only; visual comparison and final authorisation remain pending."
+  },
+  "andinoacara-pulcher": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Andinoacara_pulcher_71043969.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Andinoacara_pulcher_71043969.jpg",
+    "imageCredit": "Kristof Zyskowski",
+    "imageLicense": "CC BY 4.0",
+    "imageStatus": "needs_review",
+    "imageMatchType": "exact",
+    "imageTargetScientificName": "Andinoacara pulcher",
+    "imageReviewedAt": "2026-12-28",
+    "imageNotes": "Commons description identifies Blue Acara (Andinoacara pulcher); linked iNaturalist photo record was reviewed and marked CC BY 4.0. Creator Kristof Zyskowski. Provisional exact-taxon candidate only; visual comparison and final authorisation remain pending."
+  },
+  "pterophyllum-altum": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Group_of_Pterophyllum_Altum.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Group_of_Pterophyllum_Altum.jpg",
+    "imageCredit": "Jeff Kubina",
+    "imageLicense": "CC BY-SA 2.0",
+    "imageStatus": "needs_review",
+    "imageMatchType": "exact",
+    "imageTargetScientificName": "Pterophyllum altum",
+    "imageReviewedAt": "2026-12-28",
+    "imageNotes": "Commons description identifies a group of Pterophyllum altum; original Flickr source and Jeff Kubina attribution are recorded. CC BY-SA 2.0. Provisional exact-taxon group photograph; visual comparison and final authorisation remain pending."
   }
 }
