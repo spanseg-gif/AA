@@ -221,10 +221,10 @@ const fishRegisterEntries = canonicalFishRegister.split(/\r?\n/).flatMap(line =>
 });
 // Historical batch notes and prior inventory snapshots elsewhere in the document
 // are not part of the active catalogue and must never be parsed as live entries.
-if (fishRegisterEntries.length !== 830
-  || new Set(fishRegisterEntries.map(entry => entry.id)).size !== 830
-  || new Set(fishRegisterEntries.map(entry => entry.commonName)).size !== 830) {
-  throw new Error('Fish register inventory failed validation: expected 830 unique canonical fish listings and common names.');
+if (fishRegisterEntries.length !== 828
+  || new Set(fishRegisterEntries.map(entry => entry.id)).size !== 828
+  || new Set(fishRegisterEntries.map(entry => entry.commonName)).size !== 828) {
+  throw new Error('Fish register inventory failed validation: expected 828 unique canonical fish listings and common names.');
 }
 
 // The GitHub fish register is the authoritative publication inventory.
@@ -324,7 +324,8 @@ const registeredFishAliasOverrides: Record<string, string[]> = {
   'pleco-l092': ['Woodeating Lasiancistrus', 'L092', 'L194'],
   'pleco-l093': ['Blue-fin Thresher Pleco', 'L093', 'L195'],
   'pleco-l094': ['Cute Pleco', 'L094', 'L123'],
-  'pleco-l107': ['Brilliant Bristlenose', 'L107', 'L184'],
+  'pleco-l107': ['Brilliant Bristlenose', 'L107', 'L184', 'LDA003', 'Black-and-white Bristlenose'],
+  'pleco-l514': ['Bolivian Frog-headed Bristlenose', 'Blanco Bristlenose', 'L514'],
   'pleco-l340': ['Mega Clown Pleco', 'Red Zebra Pleco', 'L340', 'LDA19'],
   'pleco-l142': ['Big White-spot Pleco', 'L142', 'LDA033', 'LDA33'],
   'pleco-l213': ['Ancistrus Pleco (L213)', 'Tapajós Ancistrus (L370)', 'L370'],
