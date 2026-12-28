@@ -1,5 +1,17 @@
 # Aquarium Adventures — fish catalogue allocation register
 
+## Freshwater photo batch 01 — 28 December 2026
+
+Five additional provisional image candidates were added to the GitHub image registry from Wikimedia Commons file pages, matched by canonical fish ID:
+
+- **Assimilis barb** — *Dawkinsia assimilis* · `dawkinsia-assimilis` · Haplochromis (derivative crop; original figure author not identified) · CC BY-SA 3.0. The Commons crop identifies the specimen as *D. assimilis* (label B); visual suitability remains under review.
+- **Jack Dempsey** — *Rocio octofasciata* · `rocio-octofasciata-trade-archocentrus` · Christine Loew · CC BY 4.0.
+- **Malawi eyebiter** — *Dimidiochromis compressiceps* · `dimidiochromis-compressiceps` · Hectonichus · CC BY-SA 3.0 (GFDL also offered).
+- **Red shoulder peacock** — *Aulonocara hansbaenschi* · `aulonocara-hansbaenschi` · Georgebonbon · CC BY-SA 4.0. Original file is 320 × 215 px; retain as a lower-resolution provisional candidate, not a cleared final.
+- **Sphenozona acara** — *Guianacara sphenozona* · `guianacara-sphenozona` · Jonathan (Jon) Armbruster · CC BY 2.0. The photograph shows a specimen held in a hand/container; composition suitability remains under review.
+
+All five records are `needs_review` with explicit exact-taxon target metadata. They are candidates only: no user confirmation, final visual clearance, live app rendering, or promotion to `cleared` is claimed. Source pages and full notes are recorded in `src/data/research-image-candidates.json`.
+
 ## Brackish photo batch 01 — 28 December 2026
 
 A GitHub-only audit of the active canonical fish inventory found **93 Brackish-assigned fish**. Before this pass, 11 had attributed photo-candidate records. Twenty-three additional candidates were found in the first 50 missing-image search queue and added directly to `src/data/research-image-candidates.json`:
