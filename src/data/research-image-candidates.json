@@ -1825,5 +1825,16 @@
     "imageTargetScientificName": "Toxotes chatareus",
     "imageReviewedAt": "2026-12-28",
     "imageNotes": "Exact species caption identifies Toxotes chatareus (seven-spot archerfish). Provisional source candidate; visual review and final authorisation pending. Wikimedia Commons records source observation on iNaturalist, author Abu Hamas and CC BY-SA 4.0."
+  },
+  "desmopuntius-pentazona": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cyprinidae_Desmopuntius_pentazona_1.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Cyprinidae_Desmopuntius_pentazona_1.jpg",
+    "imageCredit": "Nasser Halaweh",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageStatus": "needs_review",
+    "imageMatchType": "exact",
+    "imageTargetScientificName": "Desmopuntius pentazona",
+    "imageReviewedAt": "2026-12-28",
+    "imageNotes": "Exact caption identifies Desmopuntius pentazona (fiveband barb); direct photograph, credited to Nasser Halaweh. Provisional source candidate; visual review and final authorisation pending. Wikimedia Commons file page records CC BY-SA 4.0."
   }
 }
