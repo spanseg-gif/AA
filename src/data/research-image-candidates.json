@@ -2366,5 +2366,15 @@
     "imageReviewedAt": "2026-12-28",
     "imageIdentityStatus": "unconfirmed",
     "imageNotes": "Wikimedia Commons photograph is captioned Hogchoker (Trinectes maculatus), taken from the Sabine River, Texas. The Flickr source was verified as CC BY 2.0. Display provisionally for visual review."
+  },
+  "platystacus-cotylephorus": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Platystacus_cotylephorus_-_Peitschenwels_Portrait.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Platystacus_cotylephorus_-_Peitschenwels_Portrait.jpg",
+    "imageCredit": "5snake5",
+    "imageLicense": "CC0 1.0",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-28",
+    "imageIdentityStatus": "unconfirmed",
+    "imageNotes": "Wikimedia Commons file is captioned Platystacus cotylephorus - Banded Banjo portrait. It is a 2,936 × 2,064 px direct photograph released under CC0 1.0 by the photographer. Display provisionally; verify the photographed specimen visually before confirming."
   }
 }
