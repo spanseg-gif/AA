@@ -5,7 +5,7 @@ export type CatalogueDetailedProfile = {
   imageSourceUrl: string;
   imageCredit: string;
   imageLicense: string;
-  imageStatus?: 'cleared' | 'needs_review' | 'lookalike_pending_authorisation' | 'permission_required' | 'not_reusable' | 'no_match_found' | 'rejected_identity';
+  imageStatus?: 'cleared' | 'needs_review' | 'lookalike_pending_authorisation' | 'permission_required' | 'not_reusable' | 'no_match_found' | 'rejected_identity' | 'generated_ai_pending_visual_review';
   imageReviewedAt?: string;
   imageNotes?: string;
   profile?: FishDetailedProfile;

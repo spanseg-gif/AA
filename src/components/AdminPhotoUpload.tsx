@@ -2,42 +2,59 @@ import { useEffect, useMemo, useState, type ChangeEvent, type FormEvent } from '
 import { ImagePlus, X, Upload, RotateCcw, ShieldCheck, AlertCircle, CheckCircle2 } from 'lucide-react';
 import { useAuth } from '../auth/AuthContext';
 import { supabase } from '../auth/supabase';
+import { CATALOGUE_DETAILED_PROFILES } from '../data/catalogue-profiles';
+import { FISH_IMAGE_REPLACEMENT_OPTIONS } from '../data/fish-image-replacement-options';
 
 const ADMIN_EMAIL = 'spanseg@gmail.com';
 const BUCKET = 'aa-catalogue-images';
 const MAX_BYTES = 10 * 1024 * 1024;
 const ALLOWED_TYPES = ['image/jpeg', 'image/png', 'image/webp', 'image/avif'];
+const BLOCKED_IDENTITY_ID = 'acantopsis-dialuzona-trade-choirorhynchos';
 
+type ImageKind = 'ai_generated' | 'photograph';
+type MatchType = 'exact' | 'lookalike';
 type ExistingOverride = {
   fish_id: string;
   common_name: string;
-  storage_path: string;
+  storage_path: string | null;
   public_url: string;
   previous_image_url: string | null;
   previous_storage_path: string | null;
+  previous_attribution: string | null;
+  previous_source_url: string | null;
+  previous_licence_name: string | null;
+  previous_licence_url: string | null;
+  previous_image_kind: ImageKind | null;
+  previous_match_type: MatchType | null;
+  previous_notes: string | null;
   attribution: string;
   source_url: string | null;
   licence_name: string;
   licence_url: string | null;
-  image_kind: 'ai_generated' | 'photograph';
-  match_type: 'exact' | 'lookalike';
+  image_kind: ImageKind;
+  match_type: MatchType;
   notes: string | null;
   uploaded_by: string;
+  sync_status: 'pending' | 'synced' | 'failed';
+  github_commit_sha: string | null;
+  github_image_path: string | null;
+  synced_at: string | null;
 };
 
 export default function AdminPhotoUpload() {
   const { user } = useAuth();
   const isAdmin = user?.email?.trim().toLowerCase() === ADMIN_EMAIL;
   const [open, setOpen] = useState(false);
+  const [manualIdMode, setManualIdMode] = useState(false);
   const [fishId, setFishId] = useState('');
   const [commonName, setCommonName] = useState('');
   const [currentImageUrl, setCurrentImageUrl] = useState('');
-  const [attribution, setAttribution] = useState('Created by Aquarium Adventures administrator');
+  const [attribution, setAttribution] = useState('');
   const [sourceUrl, setSourceUrl] = useState('');
-  const [licenceName, setLicenceName] = useState('AI-generated image — creator/tool terms apply');
+  const [licenceName, setLicenceName] = useState('');
   const [licenceUrl, setLicenceUrl] = useState('');
-  const [imageKind, setImageKind] = useState<'ai_generated' | 'photograph'>('ai_generated');
-  const [matchType, setMatchType] = useState<'exact' | 'lookalike'>('exact');
+  const [imageKind, setImageKind] = useState<ImageKind>('photograph');
+  const [matchType, setMatchType] = useState<MatchType>('exact');
   const [notes, setNotes] = useState('');
   const [file, setFile] = useState<File | null>(null);
   const [previewUrl, setPreviewUrl] = useState('');
@@ -48,8 +65,10 @@ export default function AdminPhotoUpload() {
 
   const canSubmit = useMemo(() => Boolean(
     fishId.trim() && /^[a-z0-9][a-z0-9-]*$/i.test(fishId.trim()) &&
-    commonName.trim() && file && attribution.trim() && licenceName.trim()
-  ), [fishId, commonName, file, attribution, licenceName]);
+    fishId.trim() !== BLOCKED_IDENTITY_ID &&
+    commonName.trim() && file && attribution.trim() && licenceName.trim() &&
+    (imageKind === 'ai_generated' || sourceUrl.trim())
+  ), [fishId, commonName, file, attribution, licenceName, imageKind, sourceUrl]);
 
   useEffect(() => {
     if (!file) { setPreviewUrl(''); return; }
@@ -61,38 +80,54 @@ export default function AdminPhotoUpload() {
   useEffect(() => {
     if (!isAdmin || !open || !fishId.trim() || !/^[a-z0-9][a-z0-9-]*$/i.test(fishId.trim())) {
       setExisting(null);
+      if (!fishId.trim()) setCurrentImageUrl('');
       return;
     }
     let active = true;
+    setExisting(null);
+    const baseline = CATALOGUE_DETAILED_PROFILES[fishId.trim()];
+    setCurrentImageUrl(baseline?.imageUrl || '');
     const timer = window.setTimeout(async () => {
-      const { data } = await supabase.from('catalogue_image_overrides')
+      const { data, error: lookupError } = await supabase.from('catalogue_image_overrides')
         .select('*').eq('fish_id', fishId.trim()).maybeSingle();
-      if (active) {
-        setExisting(data as ExistingOverride | null);
-        if (data?.public_url) setMessage('An uploaded image already exists for this fish. A new upload will keep its current image as the previous version.');
-      }
-    }, 350);
+      if (!active) return;
+      if (lookupError) { setError(lookupError.message); return; }
+      const next = data as ExistingOverride | null;
+      setExisting(next);
+      setCurrentImageUrl(next?.public_url || baseline?.imageUrl || '');
+      if (next?.sync_status === 'pending') setMessage('This replacement is displayed in the catalogue and is waiting for GitHub sync.');
+      else if (next?.sync_status === 'synced') setMessage('This photo has been synced to GitHub.');
+    }, 300);
     return () => { active = false; window.clearTimeout(timer); };
   }, [fishId, isAdmin, open]);
 
   if (!isAdmin) return null;
 
-  const handleFile = (event: ChangeEvent<HTMLInputElement>) => {
-    const next = event.target.files?.[0] || null;
-    setError('');
-    setMessage('');
-    if (!next) { setFile(null); return; }
-    if (!ALLOWED_TYPES.includes(next.type)) {
-      setFile(null);
-      setError('Choose a JPEG, PNG, WebP or AVIF image.');
-      event.target.value = '';
+  const handleFishSelection = (value: string) => {
+    setMessage(''); setError(''); setFile(null);
+    if (value === '__manual__') {
+      setManualIdMode(true); setFishId(''); setCommonName(''); setCurrentImageUrl(''); setExisting(null);
       return;
     }
+    const option = FISH_IMAGE_REPLACEMENT_OPTIONS.find(item => item.id === value);
+    if (!option || option.disabled) return;
+    setManualIdMode(false);
+    setFishId(option.id);
+    setCommonName(option.commonName);
+    setCurrentImageUrl(CATALOGUE_DETAILED_PROFILES[option.id]?.imageUrl || '');
+    setAttribution(''); setSourceUrl(''); setLicenceName(''); setLicenceUrl('');
+    setImageKind('photograph'); setMatchType('exact'); setNotes('');
+  };
+
+  const handleFile = (event: ChangeEvent<HTMLInputElement>) => {
+    const next = event.target.files?.[0] || null;
+    setError(''); setMessage('');
+    if (!next) { setFile(null); return; }
+    if (!ALLOWED_TYPES.includes(next.type)) {
+      setFile(null); setError('Choose a JPEG, PNG, WebP or AVIF image.'); event.target.value = ''; return;
+    }
     if (next.size > MAX_BYTES) {
-      setFile(null);
-      setError('The image is larger than 10 MB. Please choose a smaller image.');
-      event.target.value = '';
-      return;
+      setFile(null); setError('The image is larger than 10 MB. Please choose a smaller image.'); event.target.value = ''; return;
     }
     setFile(next);
   };
@@ -104,24 +139,30 @@ export default function AdminPhotoUpload() {
     let uploadedPath = '';
     try {
       const id = fishId.trim();
+      const baseline = CATALOGUE_DETAILED_PROFILES[id];
       const extension = file!.type === 'image/jpeg' ? 'jpg' : file!.type.split('/')[1];
       const safeName = file!.name.replace(/[^a-zA-Z0-9._-]/g, '-').slice(-70);
       uploadedPath = id + '/' + Date.now() + '-' + safeName.replace(/\.[^.]+$/, '') + '.' + extension;
       const { error: uploadError } = await supabase.storage.from(BUCKET).upload(uploadedPath, file!, {
-        contentType: file!.type,
-        cacheControl: '31536000',
-        upsert: false,
+        contentType: file!.type, cacheControl: '31536000', upsert: false,
       });
       if (uploadError) throw uploadError;
       const { data: publicData } = supabase.storage.from(BUCKET).getPublicUrl(uploadedPath);
-      const oldUrl = existing?.public_url || currentImageUrl.trim() || null;
+      const previousImageUrl = existing?.public_url || currentImageUrl.trim() || baseline?.imageUrl || null;
       const record = {
         fish_id: id,
         common_name: commonName.trim(),
         storage_path: uploadedPath,
         public_url: publicData.publicUrl,
-        previous_image_url: oldUrl,
+        previous_image_url: previousImageUrl,
         previous_storage_path: existing?.storage_path || null,
+        previous_attribution: existing?.attribution || baseline?.imageCredit || null,
+        previous_source_url: existing?.source_url || baseline?.imageSourceUrl || null,
+        previous_licence_name: existing?.licence_name || baseline?.imageLicense || null,
+        previous_licence_url: existing?.licence_url || null,
+        previous_image_kind: existing?.image_kind || (baseline?.imageNotes?.toLowerCase().includes('ai-generated') ? 'ai_generated' : 'photograph'),
+        previous_match_type: existing?.match_type || (baseline?.imageStatus === 'lookalike_pending_authorisation' ? 'lookalike' : 'exact'),
+        previous_notes: existing?.notes || baseline?.imageNotes || null,
         attribution: attribution.trim(),
         source_url: sourceUrl.trim() || null,
         licence_name: licenceName.trim(),
@@ -130,6 +171,10 @@ export default function AdminPhotoUpload() {
         match_type: matchType,
         notes: notes.trim() || null,
         uploaded_by: user.email.toLowerCase(),
+        sync_status: 'pending',
+        github_commit_sha: null,
+        github_image_path: null,
+        synced_at: null,
         updated_at: new Date().toISOString(),
       };
       const { error: saveError } = await supabase.from('catalogue_image_overrides').upsert(record, { onConflict: 'fish_id' });
@@ -137,7 +182,8 @@ export default function AdminPhotoUpload() {
       setExisting(record as ExistingOverride);
       setCurrentImageUrl(publicData.publicUrl);
       setFile(null);
-      setMessage('Photo uploaded and saved. The image and its attribution are stored against this fish ID. Catalogue display integration and GitHub repository sync are still pending.');
+      window.dispatchEvent(new Event('aa-image-overrides-changed'));
+      setMessage('Photo saved and now displayed in the catalogue. GitHub sync is pending; ask ChatGPT to commit this replacement to the GitHub repository.');
     } catch (err) {
       if (uploadedPath) await supabase.storage.from(BUCKET).remove([uploadedPath]);
       setError(err instanceof Error ? err.message : 'The photo could not be saved.');
@@ -149,17 +195,40 @@ export default function AdminPhotoUpload() {
   const restorePrevious = async () => {
     if (!existing?.previous_image_url || busy) return;
     setBusy(true); setError(''); setMessage('');
-    const { error: restoreError } = await supabase.from('catalogue_image_overrides').update({
+    const baseline = CATALOGUE_DETAILED_PROFILES[existing.fish_id];
+    const restored = {
       public_url: existing.previous_image_url,
       previous_image_url: existing.public_url,
-      storage_path: existing.previous_storage_path || existing.storage_path,
+      storage_path: existing.previous_storage_path,
       previous_storage_path: existing.storage_path,
+      attribution: existing.previous_attribution || baseline?.imageCredit || '',
+      source_url: existing.previous_source_url || baseline?.imageSourceUrl || null,
+      licence_name: existing.previous_licence_name || baseline?.imageLicense || '',
+      licence_url: existing.previous_licence_url || null,
+      image_kind: existing.previous_image_kind || 'photograph',
+      match_type: existing.previous_match_type || 'exact',
+      notes: existing.previous_notes || baseline?.imageNotes || null,
+      previous_attribution: existing.attribution,
+      previous_source_url: existing.source_url,
+      previous_licence_name: existing.licence_name,
+      previous_licence_url: existing.licence_url,
+      previous_image_kind: existing.image_kind,
+      previous_match_type: existing.match_type,
+      previous_notes: existing.notes,
+      sync_status: 'pending',
+      github_commit_sha: null,
+      github_image_path: null,
+      synced_at: null,
       updated_at: new Date().toISOString(),
-    }).eq('fish_id', existing.fish_id);
+    };
+    const { error: restoreError } = await supabase.from('catalogue_image_overrides')
+      .update(restored).eq('fish_id', existing.fish_id);
     if (restoreError) setError(restoreError.message);
     else {
-      setExisting({ ...existing, public_url: existing.previous_image_url, previous_image_url: existing.public_url, storage_path: existing.previous_storage_path || existing.storage_path, previous_storage_path: existing.storage_path });
-      setMessage('Previous image restored in the saved override record.');
+      setExisting({ ...existing, ...restored } as ExistingOverride);
+      setCurrentImageUrl(restored.public_url);
+      window.dispatchEvent(new Event('aa-image-overrides-changed'));
+      setMessage('Previous image and its attribution/licence restored. GitHub sync is pending.');
     }
     setBusy(false);
   };
@@ -174,27 +243,39 @@ export default function AdminPhotoUpload() {
           <div><span className="eyebrow">ADMINISTRATOR ONLY</span><h2>Replace a fish photo</h2><p><ShieldCheck size={14}/> Signed in as {user?.email}</p></div>
           <button type="button" className="aa-admin-photo-close" onClick={() => setOpen(false)} aria-label="Close photo uploader"><X size={18}/></button>
         </header>
-        <div className="aa-admin-photo-notice"><AlertCircle size={16}/> Uploads are restricted to your administrator account. Images are stored as new versions so the previous file is not overwritten.</div>
+        <div className="aa-admin-photo-notice"><AlertCircle size={16}/> Uploads are restricted to your administrator account. Each replacement stores a new file and preserves the previous image's URL, creator, source and licence.</div>
         <form onSubmit={save}>
-          <label>Fish catalogue ID<input value={fishId} onChange={e=>setFishId(e.target.value)} placeholder="e.g. peckoltia-compta" required pattern="[A-Za-z0-9][A-Za-z0-9-]*"/></label>
-          <label>Common name<input value={commonName} onChange={e=>setCommonName(e.target.value)} placeholder="e.g. Leopard Frog Pleco" required/></label>
-          {existing && <div className="aa-admin-photo-existing"><CheckCircle2 size={15}/> Saved image found for {existing.common_name}. A replacement will retain the previous URL.</div>}
-          <label>Choose image from phone or computer<input type="file" accept="image/jpeg,image/png,image/webp,image/avif" onChange={handleFile} required/><small>JPEG, PNG, WebP or AVIF · maximum 10 MB</small></label>
-          {previewUrl && <div className="aa-admin-photo-preview"><img src={previewUrl} alt="Selected photo preview"/><span>{file?.name}</span></div>}
-          <label>Image type<select value={imageKind} onChange={e=>setImageKind(e.target.value as 'ai_generated'|'photograph')}><option value="ai_generated">AI-generated image</option><option value="photograph">Photograph</option></select></label>
-          <label>Species match<select value={matchType} onChange={e=>setMatchType(e.target.value as 'exact'|'lookalike')}><option value="exact">Exact species / form</option><option value="lookalike">Lookalike — clearly labelled</option></select></label>
-          <label>Creator / photographer credit<input value={attribution} onChange={e=>setAttribution(e.target.value)} required/></label>
-          <label>Image rights / AI tool terms<input value={licenceName} onChange={e=>setLicenceName(e.target.value)} required placeholder="Record the applicable licence or AI tool terms"/></label>
-          <label>Licence / terms URL (optional)<input type="url" value={licenceUrl} onChange={e=>setLicenceUrl(e.target.value)} placeholder="https://…"/></label>
-          <label>Original source URL (optional)<input type="url" value={sourceUrl} onChange={e=>setSourceUrl(e.target.value)} placeholder="https://…"/></label>
-          <label>Notes (optional)<textarea value={notes} onChange={e=>setNotes(e.target.value)} rows={2} placeholder="AI tool, prompt notes, exact identity checks…"/></label>
-          <label>Current image URL (only if no saved override exists)<input type="url" value={currentImageUrl} onChange={e=>setCurrentImageUrl(e.target.value)} placeholder="Paste existing image URL if known"/></label>
-          {existing?.previous_image_url && <button className="aa-admin-photo-restore" type="button" onClick={()=>void restorePrevious()} disabled={busy}><RotateCcw size={15}/> Restore previous saved image</button>}
-          <button className="primary-button aa-admin-photo-save" type="submit" disabled={!canSubmit || busy}>{busy ? 'Uploading and saving…' : <><Upload size={16}/> Upload and save photo</>}</button>
+          <label>Choose fish by common name
+            <select value={manualIdMode ? '__manual__' : fishId} onChange={event => handleFishSelection(event.target.value)} required>
+              <option value="">Select a fish…</option>
+              {FISH_IMAGE_REPLACEMENT_OPTIONS.map(option => <option key={option.id} value={option.id} disabled={option.disabled}>{option.commonName}{option.disabled ? ' — identity unresolved' : ''}</option>)}
+              <option value="__manual__">Other fish — enter catalogue ID manually</option>
+            </select>
+          </label>
+          {!manualIdMode && fishId && <div className="aa-admin-photo-existing"><CheckCircle2 size={15}/> {commonName} · catalogue ID <code>{fishId}</code></div>}
+          {manualIdMode && <>
+            <label>Fish catalogue ID<input value={fishId} onChange={event => { const id = event.target.value; setFishId(id); setCurrentImageUrl(CATALOGUE_DETAILED_PROFILES[id.trim()]?.imageUrl || ''); }} placeholder="e.g. peckoltia-compta" required pattern="[A-Za-z0-9][A-Za-z0-9-]*"/></label>
+            <label>Common name<input value={commonName} onChange={event => setCommonName(event.target.value)} placeholder="Common name shown in AA" required/></label>
+            <label>Current image URL (if not already in the GitHub profile)<input type="url" value={currentImageUrl} onChange={event => setCurrentImageUrl(event.target.value)} placeholder="https://…"/></label>
+          </>}
+          {existing && <div className="aa-admin-photo-existing"><CheckCircle2 size={15}/> Saved replacement found for {existing.common_name}. The next upload will preserve this image and its metadata as the previous version.</div>}
+          {existing && <div className="aa-admin-photo-notice">{existing.sync_status === 'synced' ? 'Synced to GitHub' : existing.sync_status === 'failed' ? 'GitHub sync failed — ChatGPT can retry the repository update.' : 'Pending GitHub sync — the uploaded image is already visible in the app.'}</div>}
+          {currentImageUrl && <div className="aa-admin-photo-preview aa-admin-photo-current"><img src={currentImageUrl} alt={'Current catalogue image for ' + commonName}/><span>Current catalogue image</span></div>}
+          <label>Choose replacement image<input type="file" accept="image/jpeg,image/png,image/webp,image/avif" onChange={handleFile} required/><small>JPEG, PNG, WebP or AVIF · maximum 10 MB</small></label>
+          {previewUrl && <div className="aa-admin-photo-preview"><img src={previewUrl} alt="Selected replacement preview"/><span>{file?.name}</span></div>}
+          <label>Image type<select value={imageKind} onChange={event => setImageKind(event.target.value as ImageKind)}><option value="photograph">Photograph</option><option value="ai_generated">AI-generated illustration</option></select></label>
+          <label>Species match<select value={matchType} onChange={event => setMatchType(event.target.value as MatchType)}><option value="exact">Exact species / form</option><option value="lookalike">Close lookalike — clearly labelled</option></select></label>
+          <label>Creator / photographer credit<input value={attribution} onChange={event => setAttribution(event.target.value)} required placeholder="Photographer or AI tool/creator"/></label>
+          <label>Original source URL<input type="url" value={sourceUrl} onChange={event => setSourceUrl(event.target.value)} required={imageKind === 'photograph'} placeholder="https://…"/></label>
+          <label>Licence / AI tool terms<input value={licenceName} onChange={event => setLicenceName(event.target.value)} required placeholder="Exact reuse licence or AI terms"/></label>
+          <label>Licence / terms URL (optional)<input type="url" value={licenceUrl} onChange={event => setLicenceUrl(event.target.value)} placeholder="https://…"/></label>
+          <label>Notes (optional)<textarea value={notes} onChange={event => setNotes(event.target.value)} rows={2} placeholder="Species identity, lookalike source, AI tool/prompt, review notes…"/></label>
+          {existing?.previous_image_url && <button className="aa-admin-photo-restore" type="button" onClick={() => void restorePrevious()} disabled={busy}><RotateCcw size={15}/> Restore previous image and metadata</button>}
+          <button className="primary-button aa-admin-photo-save" type="submit" disabled={!canSubmit || busy}>{busy ? 'Uploading and saving…' : <><Upload size={16}/> Replace photo</>}</button>
         </form>
         {message && <div className="aa-admin-photo-success" role="status">{message}</div>}
         {error && <div className="auth-error" role="alert">{error}</div>}
-        <small className="aa-admin-photo-footnote">This first stage saves the image and its record in AA's secure media store. It does not yet update the fish profile display or commit the image into the GitHub repository.</small>
+        <small className="aa-admin-photo-footnote">The replacement displays in the catalogue immediately. GitHub remains the canonical catalogue: ask ChatGPT to sync the pending replacement so the image file and profile metadata are committed to the repository.</small>
       </section>}
     </div>
   );
