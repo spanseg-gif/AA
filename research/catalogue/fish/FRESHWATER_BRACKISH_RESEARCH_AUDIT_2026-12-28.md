@@ -162,3 +162,31 @@ A second parser pass inspected the active inventory section and the actual top-l
 The source snapshot inspected was main commit `18561cba49fab41ad0b92259bb8de03ebd0e6ac6`. Its GitHub Actions deployment workflow **#2035** completed successfully, including regression/catalogue tests, type-check/build, Pages publication, live inventory/deployed-commit checks and Chromium launch. This verifies the published application build; it does not resolve the two missing inventory identities or certify the imported-module profile union.
 
 **Next:** complete the imported-module canonical-ID union, then identify and resolve the two missing inventory rows from GitHub-only evidence. Keep research completeness, image clearance, live rendering and South African legal review separate. No new research batch is authorised until this reconciliation is complete.
+
+
+## Canonical-ID union — direct profiles and all imported fish research modules (28 December 2026)
+
+The 18 imported modules were joined to the active inventory by canonical ID, then deduplicated against the direct `FISH_RESEARCH_PROFILES` map:
+
+- Direct profile map: **176 unique IDs**, all present in the 828-row active inventory.
+- Imported module keys: **145 unique IDs** across six Freshwater modules and twelve Brackish modules.
+- Of those imported IDs, **140 match active inventory IDs** and **5 are orphan profile keys** absent from the active inventory.
+- **14** of the 140 canonical imported IDs already exist in the direct map. The remaining **126** are additional canonical profile IDs.
+- **Total app-connected profile IDs: 302 unique canonical fish IDs** (176 direct + 126 additional imported-module IDs). This is profile presence only, not a count of fully researched or publication-cleared profiles.
+- The connected set comprises **145 Plecos & suckermouth catfish** and **157 other fish profiles**. The 145 Pleco profiles are direct-map entries; the imported research modules add no additional Pleco-group IDs.
+
+### Orphan module keys requiring disposition
+
+Five identities in `brackish-fish-research-batch-04.ts` do not match an active canonical inventory row:
+
+- `brachirus-panoides`
+- `allenbatrachus-grunniens`
+- `monodactylus-kottelati`
+- `cynoglossus-puncticeps`
+- `datnioides-polota`
+
+Do not count these as app-connected catalogue profiles and do not add them automatically. Each requires a documented identity, aquarium-suitability and canonical-inventory disposition. The sixth Batch 04 key, `polynemus-paradiseus`, is present in the active inventory.
+
+The inventory discrepancy remains separate: the active section has **828 rows**, while the older reconciliation summary says **830**. The five orphan module keys do not prove which two identities, if any, account for that two-row difference.
+
+**Next:** resolve the five orphan profile keys and independently trace the two-row inventory discrepancy to GitHub-only canonical records. Only then resume new fish research batches. Research completeness, image clearance, rendered-image verification and South African legal review remain separate gates.
