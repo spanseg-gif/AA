@@ -2066,5 +2066,145 @@
     "imageTargetScientificName": "Etroplus suratensis",
     "imageReviewedAt": "2026-12-28",
     "imageNotes": "Commons caption identifies Green chromide (Etroplus suratensis); source is Peter Corbett's Flickr photograph, licence reviewed on Commons and confirmed as CC BY 2.0. Provisional exact-taxon candidate; visual inspection and final authorisation remain pending."
+  },
+  "brachygobius-doriae": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Brachygobius_doriae.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Brachygobius_doriae.jpg",
+    "imageCredit": "Dirk Godlinski",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-28",
+    "imageIdentityStatus": "unconfirmed",
+    "imageNotes": "Wikimedia Commons file description labels this as Brachygobius doriae. The photographer's label is retained as a lead, not treated as proof of species identity. Display provisionally for visual review; compare diagnostic features and move or replace if misidentified."
+  },
+  "gobioides-broussonnettii": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Dragon_Goby.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Dragon_Goby.jpg",
+    "imageCredit": "CartoonFreak666",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-28",
+    "imageIdentityStatus": "unconfirmed",
+    "imageNotes": "Wikimedia Commons file description labels this as Gobioides broussonnetii (dragon goby). The supplied label is not independently taxonomically confirmed. Display provisionally for visual review; move or replace if the specimen is misidentified."
+  },
+  "monodactylus-sebae": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/A_photo_of_an_Monodactylus_sebae.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:A_photo_of_an_Monodactylus_sebae.jpg",
+    "imageCredit": "Retro Lenses",
+    "imageLicense": "CC BY 4.0",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-28",
+    "imageIdentityStatus": "unconfirmed",
+    "imageNotes": "Wikimedia Commons caption identifies an African moony as Monodactylus sebae. Photographer-supplied identity is retained as a lead, not treated as proof. Display provisionally for visual review; move or replace if misidentified."
+  },
+  "scatophagus-argus": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Scatophagus_argus.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Scatophagus_argus.jpg",
+    "imageCredit": "Fokko Toelstede",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-28",
+    "imageIdentityStatus": "unconfirmed",
+    "imageNotes": "Wikimedia Commons file description labels this as Scatophagus argus. Retain the supplied label as a lead only; display provisionally for visual review and correct the allocation if the photographed specimen is another scat."
+  },
+  "dichotomyctere-nigroviridis": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Gr%C3%BCner_Kugelfisch.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Gr%C3%BCner_Kugelfisch.jpg",
+    "imageCredit": "Esa Fan",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-28",
+    "imageIdentityStatus": "unconfirmed",
+    "imageNotes": "Wikimedia Commons caption identifies this as Dichotomyctere nigroviridis in an aquarium. The caption is not treated as independent species verification. Display provisionally for visual review; move or replace if misidentified."
+  },
+  "monodactylus-argenteus": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Monodactylus_argenteus.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Monodactylus_argenteus.jpg",
+    "imageCredit": "Ltshears",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-28",
+    "imageIdentityStatus": "unconfirmed",
+    "imageNotes": "Wikimedia Commons file description labels this as Monodactylus argenteus. Retain the file caption as a lead, not proof; display provisionally for visual review and reallocate if the fish is misidentified."
+  },
+  "scatophagus-tetracanthus": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Scatophagus_tetracanthus.png?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Scatophagus_tetracanthus.png",
+    "imageCredit": "Brent Tibbatts",
+    "imageLicense": "CC BY 3.0",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-28",
+    "imageIdentityStatus": "unconfirmed",
+    "imageNotes": "Wikimedia Commons file description labels this as Scatophagus tetracanthus. The photographer/source caption is retained as a lead, not treated as proof of species identity. Display provisionally for visual review."
+  },
+  "zenarchopterus-dunckeri": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Zenarchopterus_dunckeri.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Zenarchopterus_dunckeri.jpg",
+    "imageCredit": "Frank M. Greco",
+    "imageLicense": "CC BY 3.0",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-28",
+    "imageIdentityStatus": "unconfirmed",
+    "imageNotes": "Wikimedia Commons file description identifies aquarium specimens as Zenarchopterus dunckeri. Retain that label as provisional only; display for review and reallocate if the specimen is misidentified."
+  },
+  "lucania-parva": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lucania_parva.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Lucania_parva.jpg",
+    "imageCredit": "Richard A. Ingebrigtsen",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-28",
+    "imageIdentityStatus": "unconfirmed",
+    "imageNotes": "Wikimedia Commons description labels this as Lucania parva (Rainwater Killifish). The supplied identity is not independently confirmed. Display provisionally for visual review and move or replace if necessary."
+  },
+  "fundulus-heteroclitus": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mummichog.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Mummichog.jpg",
+    "imageCredit": "NOAA",
+    "imageLicense": "Public domain (US federal government work)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-28",
+    "imageIdentityStatus": "unconfirmed",
+    "imageNotes": "Wikimedia Commons identifies this NOAA image as Fundulus heteroclitus (Mummichog) and records it as public domain because it originated with a US federal government agency. Display provisionally; verify the pictured fish visually before promoting the match."
+  },
+  "syngnathus-scovelli": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Syngnathus_scovelli.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Syngnathus_scovelli.jpg",
+    "imageCredit": "Caitlynndouglas",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-28",
+    "imageIdentityStatus": "unconfirmed",
+    "imageNotes": "Wikimedia Commons description labels the pictured specimens as Syngnathus scovelli (Gulf Pipefish). Retain the label as a lead, not proof; display provisionally for visual review."
+  },
+  "cyprinodon-variegatus": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cyprinodon_variegatus_184114671.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Cyprinodon_variegatus_184114671.jpg",
+    "imageCredit": "Tia Offner",
+    "imageLicense": "CC BY 4.0",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-28",
+    "imageIdentityStatus": "unconfirmed",
+    "imageNotes": "Wikimedia Commons records this iNaturalist image as Sheepshead Minnow (Cyprinodon variegatus), under CC BY 4.0. The observation label is retained as a lead, not independent confirmation. Display provisionally for visual review."
+  },
+  "fundulus-grandis": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Fundulus_grandis.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Fundulus_grandis.jpg",
+    "imageCredit": "Noel Burkhead",
+    "imageLicense": "CC BY-SA 2.5",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-28",
+    "imageIdentityStatus": "unconfirmed",
+    "imageNotes": "Wikimedia Commons file description labels this as a male Fundulus grandis (Gulf Killifish). Display provisionally; retain the supplied identity as unconfirmed until the specimen is visually reviewed."
+  },
+  "terapon-jarbua": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Terapon_jarbua_mangaluru.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Terapon_jarbua_mangaluru.jpg",
+    "imageCredit": "Hariprasad Shetty10",
+    "imageLicense": "CC0 1.0",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-28",
+    "imageIdentityStatus": "unconfirmed",
+    "imageNotes": "Wikimedia Commons caption identifies this as Terapon jarbua. The author released the file under CC0 1.0. Retain the caption as a lead, not proof of species identity; display provisionally for visual review."
   }
 }
