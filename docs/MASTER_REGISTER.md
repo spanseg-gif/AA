@@ -1554,7 +1554,7 @@ The Beginner Tank guide under My Aquarium now distinguishes Freshwater, Brackish
 - L225 (*Dolichancistrus setosus*) and L442 (*Dolichancistrus fuesslii*) remain distinct.
 - L443 (*Chaetostoma* sp. aff. *dorsale*) remains distinct from L187 *C. dorsale* because of the different river systems and unresolved diagnostic evidence.
 - L439 and L491 remain separate pending resolution of the possible identity overlap.
-- **Canonical inventory is now 520 pleco listings, 203 researched drafts and 317 outstanding.** The 528-row clearance queue is a research-tracking list, not the canonical denominator. LDA68 was merged into L448, reducing the canonical fish inventory from 821 to 820 and freshwater from 738 to 737. No images were assigned or cleared by this alias cleanup. The reconciliation passed full deployment and live verification in [workflow #1878](https://github.com/spanseg-gif/AA/actions/runs/52241625187), deployed commit `5585b2a3ed6222a057e9f44f9189d2adb741fbe0`.
+- **Canonical inventory is now 520 pleco listings, 213 researched drafts and 307 outstanding.** The 528-row clearance queue is a research-tracking list, not the canonical denominator. LDA68 was merged into L448, reducing the canonical fish inventory from 821 to 820 and freshwater from 738 to 737. L456 and L457 are search aliases of the already consolidated L455 register row; removing their separate candidate rows does not change the canonical inventory total. No images were assigned or cleared by these alias corrections. The reconciliation passed full deployment and live verification in [workflow #1878](https://github.com/spanseg-gif/AA/actions/runs/52241625187), deployed commit `5585b2a3ed6222a057e9f44f9189d2adb741fbe0`.
 
 
 ## 28 December 2026 — Pleco batch L449–L460 and Sacramento identity merge
@@ -1563,5 +1563,5 @@ The Beginner Tank guide under My Aquarium now distinguishes Freshwater, Brackish
 - Consolidated L455/L456/L457 as one *Chaetostoma sacramento* record. L456 and L457 remain searchable aliases of L455; their separate catalogue candidates were removed.
 - Kept L458 Peru I and L459 Peru II distinct despite their shared Rio Itaya origin.
 - Kept L454 separate from the other *Hypancistrus debilittera* locality forms to avoid crossbreeding between populations.
-- **Current canonical inventory after the merge:** 818 fish rows, 735 freshwater, 518 pleco listings, 213 researched drafts and 305 outstanding. Brackish, marine and water-type-pending counts are unchanged.
+- **Current canonical inventory after the batch:** 820 fish rows, 737 freshwater, 520 pleco listings, 213 researched drafts and 307 outstanding. L455/L456/L457 were already one row in the canonical register; removing the two duplicate candidate rows changes search/candidate data only, not the canonical inventory total. Brackish, marine and water-type-pending counts are unchanged.
 - No images were assigned or cleared; image verification remains a separate status.

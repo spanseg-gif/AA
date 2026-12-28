@@ -221,10 +221,10 @@ const fishRegisterEntries = canonicalFishRegister.split(/\r?\n/).flatMap(line =>
 });
 // Historical batch notes and prior inventory snapshots elsewhere in the document
 // are not part of the active catalogue and must never be parsed as live entries.
-if (fishRegisterEntries.length !== 818
-  || new Set(fishRegisterEntries.map(entry => entry.id)).size !== 818
-  || new Set(fishRegisterEntries.map(entry => entry.commonName)).size !== 818) {
-  throw new Error('Fish register inventory failed validation: expected 818 unique canonical fish listings and common names.');
+if (fishRegisterEntries.length !== 820
+  || new Set(fishRegisterEntries.map(entry => entry.id)).size !== 820
+  || new Set(fishRegisterEntries.map(entry => entry.commonName)).size !== 820) {
+  throw new Error('Fish register inventory failed validation: expected 820 unique canonical fish listings and common names.');
 }
 
 // The GitHub fish register is the authoritative publication inventory.
@@ -336,7 +336,7 @@ const registeredFishAliasOverrides: Record<string, string[]> = {
 
   'pleco-l037': ['Hypostomus Honeycomb Pleco (L161)', 'L161', 'L037', 'L37'],
   'pleco-l187b': ['Formosa Rubbernose Pleco (L444)', 'L444', 'L187B'],
-  'pleco-l455': ['Sacramento Rubbernose Pleco (L456)', 'Sacramento Rubbernose Pleco (L457)', 'L456', 'L457', 'L455', 'Chaetostoma sp. Tiger', 'Chaetostoma sp. Pisqui', 'Chaetostoma sp. Tingo Red'],
+  'pleco-l455': ['Sacramento Rubbernose Pleco', 'L455', 'L456', 'L457', 'Tiger', 'Pisqui', 'Tingo Red', 'Cuzco', 'Zebra', 'Ornate Rubbernose Pleco', 'Chaetostoma sp. Tiger', 'Chaetostoma sp. Pisqui', 'Chaetostoma sp. Tingo Red'],
   'osteogaster-sp-cw010': ['Gold Laser Cory', 'Orange Laser Cory', 'Orange Laser Corydoras', 'Orange Laser', 'Peru Orange Stripe Cory', 'Peru Orange Stripe', 'CW010'],
   'pleco-l325': ['Jari Spotted Bristlenose', 'Ancistrus sp. Jari I', 'L325'],
   'pleco-l327': ['Brilliant Dwarf Bristlenose', 'Ancistrus sp. Jari II', 'L327'],

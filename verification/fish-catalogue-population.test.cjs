@@ -35,11 +35,11 @@ const entries = [...canonicalRegister.matchAll(entryPattern)].map(match => ({
   id: match[5],
 }));
 
-test('fish register contains 818 unique canonical listings', () => {
-  assert.equal(entries.length, 818);
-  assert.equal(new Set(entries.map(entry => entry.id)).size, 818);
-  assert.equal(new Set(entries.map(entry => entry.name)).size, 818);
-  assert.ok(catalogue.includes('fishRegisterEntries.length !== 818') && catalogue.includes('expected 818 unique canonical fish listings'), 'Runtime inventory validation must use the same canonical count as the register');
+test('fish register contains 820 unique canonical listings', () => {
+  assert.equal(entries.length, 820);
+  assert.equal(new Set(entries.map(entry => entry.id)).size, 820);
+  assert.equal(new Set(entries.map(entry => entry.name)).size, 820);
+  assert.ok(catalogue.includes('fishRegisterEntries.length !== 820') && catalogue.includes('expected 820 unique canonical fish listings'), 'Runtime inventory validation must use the same canonical count as the register');
 });
 
 test('Brackish Batch 11 connects ten unique research-incomplete profiles', () => {
@@ -70,7 +70,7 @@ test('760-row historical inventory reconciles to 762 after nine duplicate alloca
 
 test('water-type assignments and pending identities remain explicit', () => {
   assert.equal(entries.filter(entry => entry.water === 'Water type to confirm').length, 54);
-  assert.equal(entries.filter(entry => entry.water.split(', ').includes('Freshwater')).length, 735);
+  assert.equal(entries.filter(entry => entry.water.split(', ').includes('Freshwater')).length, 737);
   assert.equal(entries.filter(entry => entry.water.split(', ').includes('Brackish')).length, 83);
   assert.equal(entries.filter(entry => entry.water.split(', ').includes('Marine')).length, 51);
   assert.match(catalogue, /waterTypeAssignmentPending: entry\.waterTypes\.length === 0/);
@@ -86,7 +86,7 @@ test('confirmed duplicate allocations remain searchable aliases on canonical rec
     "'pleco-l290': ['Mega Cupu Pleco', 'L290', 'L291']",
     "'pleco-l037': ['Hypostomus Honeycomb Pleco (L161)', 'L161', 'L037', 'L37']",
     "'pleco-l187b': ['Formosa Rubbernose Pleco (L444)', 'L444', 'L187B']",
-    "'pleco-l455': ['Sacramento Rubbernose Pleco (L456)', 'Sacramento Rubbernose Pleco (L457)', 'L456', 'L457', 'L455', 'Chaetostoma sp. Tiger', 'Chaetostoma sp. Pisqui', 'Chaetostoma sp. Tingo Red']",
+    "'pleco-l455': ['Sacramento Rubbernose Pleco', 'L455', 'L456', 'L457', 'Tiger', 'Pisqui', 'Tingo Red', 'Cuzco', 'Zebra', 'Ornate Rubbernose Pleco', 'Chaetostoma sp. Tiger', 'Chaetostoma sp. Pisqui', 'Chaetostoma sp. Tingo Red']",
     "'pleco-l004': ['Angelicus Pleco', 'Tocantins Angelicus Pleco', 'L004', 'L005']",
     "'pleco-l028': ['Guamá Angelicus Pleco', 'L028']",
     "'pleco-l073': ['Portel Angelicus Pleco', 'L073']",
@@ -155,7 +155,7 @@ test('every canonical fish is constructed from the register and receives a photo
   assert.match(app, /<FishPhotoSlot record=\{record\} \/>/);
 });
 
-test('all 818 fish receive the standard 12-category research profile without repeating the field checklist', () => {
+test('all 820 fish receive the standard 12-category research profile without repeating the field checklist', () => {
   const profiles = fs.readFileSync(path.join(root, 'src/data/fish-research-profiles.ts'), 'utf8');
   assert.match(catalogue, /FISH_RESEARCH_PROFILES\[entry\.id\] \|\| \(placement\.subcategory === 'Corydoras & Aspidoras'[\s\S]*?createPendingFishResearchProfile\(entry\.id\)\)/);
   assert.match(catalogue, /researchChecklist: FISH_RESEARCH_CHECKLIST\.map/);
