@@ -196,3 +196,18 @@ Current main commit: `bad3dfeb125d276da828a363dd3a487afeb4c6ba`.
 GitHub Actions deployment run **#2133** (`52373567605`) completed successfully. Build/package, regression tests, type-check/build, Pages publication, live bundle/inventory/deployed-commit checks, and Chromium launch all passed. This confirms the published application build, not a manual visual review of every catalogue image. The full 170-image-bearing-ID set has not yet had a complete live rendered-image audit.
 
 **Reconciliation status:** source counts refreshed and internally consistent at 170/828; 658 image-source gaps remain. Image identity review, URL reachability for every current record, and full live rendered-image verification remain separate outstanding tasks.
+
+
+## Correction — Agassiz's dwarf cichlid image was already in the registry
+
+The previous refresh correctly identified the app profile's blank image fields, but incorrectly stated that no matching dedicated-registry candidate existed. A direct check of `src/data/research-image-candidates.json` confirms that the exact-taxon candidate was already recorded for `apistogramma-agassizii`:
+
+- File: [Apistogramma agassizii in aquarium.jpg](https://commons.wikimedia.org/wiki/File:Apistogramma_agassizii_in_aquarium.jpg)
+- Creator: Cisamarc
+- Licence: CC BY-SA 3.0
+- Original dimensions: 3,483 × 2,613 px
+- Candidate status: `needs_review`, match type `exact`; not cleared.
+
+The cause of the missing app image was an app-level override: the custom Agassiz's dwarf cichlid entry in `src/App.tsx` hard-coded empty image fields and `no_match_found`, replacing the attributed candidate when the record was assembled. This has now been corrected: the app entry reads the image metadata directly from the candidate registry. A regression test was added to prevent the blank override from returning.
+
+The source-record totals do **not** increase because this candidate was already included in the 135 canonical registry matches and the 170-ID union. Deployment run #2137 is the required verification gate for the app wiring; do not mark the fix live until that run passes.
