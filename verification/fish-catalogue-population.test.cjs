@@ -90,10 +90,10 @@ test('water-type assignments and pending identities remain explicit', () => {
 
 test('Pleco research-profile map count reconciles to canonical Pleco IDs', () => {
   const profileObjectStart = data.indexOf('export const FISH_RESEARCH_PROFILES:');
-  const profileObjectEnd = data.indexOf('\\n};', profileObjectStart);
+  const profileObjectEnd = data.indexOf('\n};', profileObjectStart);
   assert.ok(profileObjectStart >= 0 && profileObjectEnd > profileObjectStart, 'Research profile map must be present');
-  const initialProfileIds = [...data.slice(profileObjectStart, profileObjectEnd).matchAll(/^\\s*["']([^"']+)["']\\s*:\\s*\\{/gm)].map(match => match[1]);
-  const assignedProfileIds = [...data.matchAll(/FISH_RESEARCH_PROFILES\\[\\s*["']([^"']+)["']\\s*\\]\\s*=/g)].map(match => match[1]);
+  const initialProfileIds = [...data.slice(profileObjectStart, profileObjectEnd).matchAll(/^\s*["']([^"']+)["']\s*:\s*\{/gm)].map(match => match[1]);
+  const assignedProfileIds = [...data.matchAll(/FISH_RESEARCH_PROFILES\[\s*["']([^"']+)["']\s*\]\s*=/g)].map(match => match[1]);
   const profileIds = new Set([...initialProfileIds, ...assignedProfileIds]);
   const plecoEntries = entries.filter(entry => entry.group === 'Plecos & suckermouth catfish');
   const profiledPlecos = plecoEntries.filter(entry => profileIds.has(entry.id));
