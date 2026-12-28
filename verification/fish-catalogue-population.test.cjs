@@ -1135,3 +1135,19 @@ test('all attributed fish image candidates are included in the catalogue review 
   assert.match(app, /reviewLabel && !compact/);
   assert.match(css, /\.fish-photo-slot-compact img\{[^}]*height:50px/);
 });
+
+
+test('Agassiz dwarf cichlid app entry uses its attributed exact-taxon image candidate', () => {
+  const imageCandidates = JSON.parse(fs.readFileSync(path.join(root, 'src/data/research-image-candidates.json'), 'utf8'));
+  const image = imageCandidates['apistogramma-agassizii'];
+  assert.ok(image, 'Agassiz dwarf cichlid must have a dedicated image candidate');
+  assert.equal(image.imageStatus, 'needs_review', 'Candidate must remain provisional until visual review');
+  assert.equal(image.imageMatchType, 'exact');
+  assert.equal(image.imageTargetScientificName, 'Apistogramma agassizii');
+  assert.ok(image.imageUrl && image.imageSourceUrl && image.imageCredit && image.imageLicense);
+  assert.match(app, /const agassizDwarfCichlidImage = researchImageCandidates\['apistogramma-agassizii'\]/);
+  for (const field of ['imageUrl','imageSourceUrl','imageCredit','imageLicense','imageStatus','imageMatchType','imageTargetScientificName','imageReviewedAt','imageNotes']) {
+    assert.ok(app.includes(field + ': agassizDwarfCichlidImage.' + field), 'App must use registry field ' + field);
+  }
+  assert.ok(!/imageUrl: '',\s*imageSourceUrl: '',\s*imageCredit: '',\s*imageLicense: '',\s*imageStatus: 'no_match_found'/.test(app), 'The app must not overwrite the existing attributed candidate with an empty image');
+});
