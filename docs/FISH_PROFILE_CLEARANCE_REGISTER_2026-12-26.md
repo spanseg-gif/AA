@@ -604,18 +604,18 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Ornate-tail licorice gourami** — *Parosphromenus ornaticauda* · Gouramis · Freshwater · `parosphromenus-ornaticauda`
 - **Parvulus licorice gourami** — *Parosphromenus parvulus* · Gouramis · Freshwater · `parosphromenus-parvulus`
 - **Spiketail licorice gourami** — *Parosphromenus filamentosus* · Gouramis · Freshwater · `parosphromenus-filamentosus`
-- **Thick-lipped gourami** — *Trichogaster labiosa (supplier label: Colisa labiosa)* · Gouramis · Water type to confirm · `trichogaster-labiosa`
+- **Thick-lipped gourami** — *Trichogaster labiosa (supplier label: Colisa labiosa)* · Gouramis · Freshwater · `trichogaster-labiosa`
 - **Empire gudgeon** — *Hypseleotris compressa* · Gudgeons · Freshwater, Brackish · `hypseleotris-compressa`
 - **Tengah halfbeak** — *Hemirhamphodon tengah* · Halfbeaks · Freshwater · `hemirhamphodon-tengah`
 - **African butterflyfish** — *Pantodon buchholzi* · Hatchetfish · Freshwater · `pantodon-buchholzi`
-- **Common hatchetfish** — *Gasteropelecus sternicla* · Hatchetfish · Water type to confirm · `gasteropelecus-sternicla`
+- **Common hatchetfish** — *Gasteropelecus sternicla* · Hatchetfish · Freshwater · `gasteropelecus-sternicla`
 - **Homaloptera river loach** — *Homaloptera orthogoniata* · Hillstream and river loaches · Freshwater · `homaloptera-orthogoniata`
 - **Hoplo catfish** — *Megalechis thoracata* · Hoplo & other armoured catfish · Freshwater · `megalechis-thoracata`
 - **Bluefin notho** — *Nothobranchius rachovii* · Killifish · Freshwater · `nothobranchius-rachovii`
-- **Clown killifish** — *Epiplatys annulatus* · Killifish · Water type to confirm · `epiplatys-annulatus`
+- **Clown killifish** — *Epiplatys annulatus* · Killifish · Freshwater, Brackish · `epiplatys-annulatus`
 - **Johnston's topminnow** — *Micropanchax johnstoni* · Killifish · Freshwater · `micropanchax-johnstoni`
 - **Natal topminnow** — *Lacustricola myaposae* · Killifish · Freshwater · `lacustricola-myaposae`
-- **Glass knifefish** — *Eigenmannia virescens* · Knifefish · Water type to confirm · `eigenmannia-virescens`
+- **Glass knifefish** — *Eigenmannia virescens* · Knifefish · Freshwater · `eigenmannia-virescens`
 - **Common molly** — *Poecilia sphenops* · Livebearers · Freshwater · `poecilia-sphenops`
 - **Platy** — *Xiphophorus maculatus* · Livebearers · Freshwater · `xiphophorus-maculatus`
 - **Swordtail** — *Xiphophorus hellerii* · Livebearers · Freshwater · `xiphophorus-hellerii`
@@ -626,22 +626,22 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Ornate-tail hillstream loach** — *Gastromyzon ornaticauda* · Loaches · Freshwater · `gastromyzon-ornaticauda`
 - **Reticulate loach (Pakistani loach)** — *Botia lohachata* · Loaches · Freshwater · `botia-lohachata`
 - **Spotted Borneo sucker** — *Gastromyzon punctulatus* · Loaches · Freshwater · `gastromyzon-punctulatus`
-- **Freshwater moray** — *Gymnothorax polyuranodon* · Moray eels · Water type to confirm · `gymnothorax-polyuranodon`
+- **Freshwater moray** — *Gymnothorax polyuranodon* · Moray eels · Freshwater, Brackish · `gymnothorax-polyuranodon`
 - **African moony** — *Monodactylus sebae* · Other freshwater fish · Freshwater, Brackish, Marine · `monodactylus-sebae`
 - **Api-api betta** — *Betta mulyadii* · Other freshwater fish · Freshwater · `betta-mulyadii`
-- **Banded tetra (identity review)** — *Astyanax fasciatus / Psalidodon fasciatus complex (supplier label)* · Other freshwater fish · Water type to confirm · `astyanax-fasciatus`
-- **Beckford's pencilfish** — *Nannostomus beckfordi* · Other freshwater fish · Water type to confirm · `nannostomus-beckfordi`
+- **Banded tetra (identity review)** — *Astyanax fasciatus / Psalidodon fasciatus complex (supplier label)* · Other freshwater fish · Freshwater · `astyanax-fasciatus`
+- **Beckford's pencilfish** — *Nannostomus beckfordi* · Other freshwater fish · Freshwater · `nannostomus-beckfordi`
 - **Black ghost knifefish** — *Apteronotus albifrons* · Other freshwater fish · Freshwater · `apteronotus-albifrons`
-- **Boeseman's rainbowfish** — *Melanotaenia boesemani* · Other freshwater fish · Water type to confirm · `melanotaenia-boesemani`
-- **Brown's betta** — *Betta brownorum* · Other freshwater fish · Water type to confirm · `betta-brownorum`
+- **Boeseman's rainbowfish** — *Melanotaenia boesemani* · Other freshwater fish · Freshwater · `melanotaenia-boesemani`
+- **Brown's betta** — *Betta brownorum* · Other freshwater fish · Freshwater · `betta-brownorum`
 - **Cape galaxias** — *Galaxias zebratus* · Other freshwater fish · Freshwater · `galaxias-zebratus`
-- **Chinese algae eater (sucking loach)** — *Gyrinocheilus aymonieri* · Other freshwater fish · Water type to confirm · `gyrinocheilus-aymonieri`
-- **Clown barb** — *Barbodes everetti* · Other freshwater fish · Water type to confirm · `barbodes-everetti`
-- **Dawn tetra** — *Aphyocharax nattereri* · Other freshwater fish · Water type to confirm · `aphyocharax-nattereri-trade-paraguayensis`
-- **Dimidiata betta** — *Betta dimidiata* · Other freshwater fish · Water type to confirm · `betta-dimidiata`
-- **Edith's betta** — *Betta edithae* · Other freshwater fish · Water type to confirm · `betta-edithae`
+- **Chinese algae eater (sucking loach)** — *Gyrinocheilus aymonieri* · Other freshwater fish · Freshwater · `gyrinocheilus-aymonieri`
+- **Clown barb** — *Barbodes everetti* · Other freshwater fish · Freshwater · `barbodes-everetti`
+- **Dawn tetra** — *Aphyocharax nattereri* · Other freshwater fish · Freshwater · `aphyocharax-nattereri-trade-paraguayensis`
+- **Dimidiata betta** — *Betta dimidiata* · Other freshwater fish · Freshwater · `betta-dimidiata`
+- **Edith's betta** — *Betta edithae* · Other freshwater fish · Freshwater · `betta-edithae`
 - **Emerald dwarf danio** — *Danio erythromicron* · Other freshwater fish · Freshwater · `danio-erythromicron`
-- **Eurasian carp (common carp trade forms)** — *Cyprinus carpio* · Other freshwater fish · Water type to confirm · `cyprinus-carpio`
+- **Eurasian carp (common carp trade forms)** — *Cyprinus carpio* · Other freshwater fish · Freshwater, Brackish · `cyprinus-carpio`
 - **Flame red betta** — *Betta rutilans* · Other freshwater fish · Water type to confirm · `betta-rutilans`
 - **Flying fox** — *Epalzeorhynchos kalopterum (supplier label: Epalzeorhynchos kalopterus)* · Other freshwater fish · Water type to confirm · `epalzeorhynchos-kalopterum`
 - **Foersch's betta** — *Betta foerschi* · Other freshwater fish · Water type to confirm · `betta-foerschi`
