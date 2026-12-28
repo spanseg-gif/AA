@@ -81,9 +81,20 @@ test('water-type assignments and pending identities remain explicit', () => {
   assert.equal(brackish.length, 93);
   assert.equal(marine.length, 58);
   assert.equal(new Set(entries.map(entry => entry.group)).size, 32, 'All canonical fish groups must remain represented');
-  assert.equal(entries.filter(entry => entry.group === 'Plecos & suckermouth catfish').length, 528, 'Pleco directory count must match the canonical register');
+  assert.equal(entries.filter(entry => entry.group === 'Plecos & suckermouth catfish').length, 527, 'Pleco directory count must match the canonical register');
+  assert.equal(entries.filter(entry => entry.group === 'Whiptails & twig catfish').length, 17, 'Whiptail directory must include L062');
   assert.match(catalogue, /waterTypeAssignmentPending: entry\.waterTypes\.length === 0/);
   assert.match(app, /record\.mainCategory === 'Fish' && record\.waterTypeAssignmentPending === true && waterType === 'Freshwater'/);
+});
+
+test('L062 remains an Amapá Grande Whiptail and is excluded from the Pleco group', () => {
+  const l062 = entries.find(entry => entry.id === 'pleco-l062');
+  assert.ok(l062, 'L062 canonical record must remain present');
+  assert.equal(l062.name, 'Amapá Grande Whiptail');
+  assert.equal(l062.scientificName, 'Loricaria sp.');
+  assert.equal(l062.group, 'Whiptails & twig catfish');
+  assert.match(researchCatalogue, /id: 'pleco-l062',[\\s\\S]*?commonName: 'Amapá Grande Whiptail',[\\s\\S]*?scientificName: 'Loricaria sp\\.',[\\s\\S]*?subcategory: 'Whiptails & twig catfish'/);
+  assert.match(data, /FISH_RESEARCH_PROFILES\\['pleco-l062'\\] = createPlecoResearchDraft/);
 });
 
 test('water-type directory counts distinguish assigned fish from freshwater review entries', () => {
