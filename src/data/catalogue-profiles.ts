@@ -111,13 +111,13 @@ const CATALOGUE_DETAILED_PROFILES_SOURCE: Record<string, CatalogueDetailedProfil
     imageReviewedAt: '2026-12-20',
     imageNotes: 'Wikimedia Commons file depicts Panaqolus sp. L204 and its structured data identifies P. albivermis; CC0 dedication verified.'},
   'osteogaster-sp-cw010': {
-    imageUrl: '',
-    imageSourceUrl: '',
-    imageCredit: 'Not assigned',
-    imageLicense: 'Not assigned — reuse licence not verified',
-    imageStatus: 'no_match_found',
-    imageReviewedAt: '2026-12-20',
-    imageNotes: 'CW010-labelled photographs were discovered, but no suitable original-source reuse licence was verified. Do not use retailer or hobbyist images without permission.'},
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/7/71/Corydoras_sp._CW010.jpg',
+    imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Corydoras_sp._CW010.jpg',
+    imageCredit: 'Soulkeeper',
+    imageLicense: 'CC BY-SA 3.0 (also CC BY 2.5)',
+    imageStatus: 'needs_review',
+    imageReviewedAt: '2026-12-28',
+    imageNotes: 'Exact-title candidate: Wikimedia file title says Corydoras sp. CW010 and shows three laser-like Corydoras. The page description only says Corydoras sp. and its usage includes C. melanotaenia, so species identity is not fully confirmed. Keep needs_review until the exact CW010 identity is reconciled.'},
   'placidochromis-phenochilus': {
     imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Zoo_K%C3%B6ln_Placidochromis_phenochilus_31122014_2.jpg?width=900',
     imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Zoo_K%C3%B6ln_Placidochromis_phenochilus_31122014_2.jpg',
@@ -687,13 +687,13 @@ const CATALOGUE_DETAILED_PROFILES_SOURCE: Record<string, CatalogueDetailedProfil
     }
   },
   "amphilophus-lyonsi": {
-    "imageUrl": "",
-    "imageSourceUrl": "",
-    "imageCredit": "Not assigned",
-    "imageLicense": "Not assigned — reuse licence not verified",
-    "imageStatus": "no_match_found",
-    "imageReviewedAt": "2026-12-20",
-    "imageNotes": "No suitable image with a verified original-source reuse licence was found in this discovery pass. Do not use aquarium-trade images without rights confirmation.",
+    "imageUrl": 'https://upload.wikimedia.org/wikipedia/commons/9/96/Amphilophus_labiatum%2C_weiblich.jpg',
+    "imageSourceUrl": 'https://commons.wikimedia.org/wiki/File:Amphilophus_labiatum,_weiblich.jpg',
+    "imageCredit": 'AtelierMonpli',
+    "imageLicense": 'CC BY-SA 3.0',
+    "imageStatus": 'lookalike_pending_authorisation',
+    "imageReviewedAt": '2026-12-28',
+    "imageNotes": 'Lookalike only: female Red Devil cichlid (Amphilophus labiatus), same genus and a natural striped colour form, not A. lyonsi. Small 600 × 292 photograph, CC BY-SA 3.0. Keep the visible lookalike label and replace when an exact Lyons cichlid photograph is available.',
     "profile": {
       "identification": "Lyons' cichlid, a Central American cichlid known from the Pacific slope of Costa Rica and Panama. The 2022 rediscovery paper provides updated morphological and ecological information; do not confuse rediscovery with a formal change in conservation status.",
       "origin": "Known from the Coto River in Costa Rica and the Dupí River in Panama, on the Pacific slope of Central America.",
@@ -1215,14 +1215,6 @@ const CATALOGUE_DETAILED_PROFILES_SOURCE: Record<string, CatalogueDetailedProfil
     imageNotes: 'Lookalike only: Ancistrus cirrhosus, a spotted bristlenose in the same genus, not confirmed as Pimental White-spotted Bristlenose L213. CC BY-SA 3.0 DE. Keep the visible lookalike label and replace when an exact L213 photograph is available.',
     imageStatus: 'lookalike_pending_authorisation'},
 
-  'osteogaster-cw010': {
-    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/7/71/Corydoras_sp._CW010.jpg',
-    imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Corydoras_sp._CW010.jpg',
-    imageCredit: 'Soulkeeper',
-    imageLicense: 'CC BY-SA 3.0 (also CC BY 2.5)',
-    imageReviewedAt: '2026-12-28',
-    imageNotes: 'Exact-title candidate: Wikimedia file title says Corydoras sp. CW010 and shows three laser-like Corydoras. The page description only says Corydoras sp. and its usage includes C. melanotaenia, so species identity is not fully confirmed. Keep needs_review until the exact CW010 identity is reconciled.',
-    imageStatus: 'needs_review'},
   'osteogaster-cw023': {
     imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/4/47/Corydoras_aeneus_2.jpg',
     imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Corydoras_aeneus_2.jpg',
