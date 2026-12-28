@@ -96,6 +96,14 @@ function isCatalogueRecordVisibleInWaterType(record: CanonicalCatalogueRecord, w
   return record.mainCategory === 'Fish' && record.waterTypeAssignmentPending === true && waterType === 'Freshwater';
 }
 
+function fishDirectoryCountLabel(records: CanonicalCatalogueRecord[]) {
+  const pending = records.filter(record => record.mainCategory === 'Fish' && record.waterTypeAssignmentPending === true).length;
+  const assigned = records.length - pending;
+  return pending > 0
+    ? `${records.length} visible · ${assigned} assigned · ${pending} to confirm`
+    : `${records.length} fish listings`;
+}
+
 function FishPhotoSlot({ record, compact = false }: { record: CanonicalCatalogueRecord; compact?: boolean }) {
   const [failed, setFailed] = useState(false);
   const hasAttribution = Boolean(record.imageUrl && record.imageSourceUrl && record.imageCredit && record.imageLicense);
@@ -364,6 +372,9 @@ function App() {
   const filteredNestedGroups = useMemo(() => nestedGroups.filter(item => item.toLowerCase().includes(directorySearch.toLowerCase())), [nestedGroups, directorySearch]);
   const activeDirectoryGroup = selectedGroup ?? selectedSubcategory ?? '';
   const directoryCatalogueRecords = currentCategory?.id === 'fish' ? FISH_CATALOGUE_RECORDS : AQUARIUM_CATALOG;
+  const visibleWaterTypeFishRecords = FISH_CATALOGUE_RECORDS.filter(record =>
+    isCatalogueRecordVisibleInWaterType(record, currentWaterType)
+  );
   const visibleFishGroupRecords = FISH_CATALOGUE_RECORDS.filter(record =>
     record.categoryId === 'fish' &&
     record.subcategory === activeDirectoryGroup &&
@@ -572,12 +583,12 @@ function App() {
                   ) : !selectedSubcategory ? (
                     <>
                       <button className="back-button" onClick={() => { setSelectedCategory(null); setSelectedSubcategory(null); setDirectorySearch(''); }}><ArrowLeft size={15} /> All {WATER_TYPE_LABELS[currentWaterType]} categories</button>
-                      <div className="selection-title"><div><h2>{currentCategory.label}</h2><p>Find a group directly — no long scrolling list.</p></div>{currentCategory.id === 'fish' && <span className="catalogue-total-count">{FISH_CATALOGUE_RECORDS.length} unique fish · all water types</span>}</div>
+                      <div className="selection-title"><div><h2>{currentCategory.label}</h2><p>Find a group directly — no long scrolling list.</p></div>{currentCategory.id === 'fish' && <span className="catalogue-total-count">{fishDirectoryCountLabel(visibleWaterTypeFishRecords)}</span>}</div>
                       <label className="directory-search" aria-label="Search organism groups"><Search size={17}/><input value={directorySearch} onChange={event => setDirectorySearch(event.target.value)} placeholder={`Search ${currentCategory.label.toLowerCase()} groups…`} /></label>
                       <div className="group-dashboard">
                         {filteredSubcategories.map((item, index) => (
                           <button className="dashboard-tile" key={item} onClick={() => { setSelectedSubcategory(item); setSelectedGroup(null); setDirectorySearch(''); }}>
-                            <span className="dashboard-number">{String(index + 1).padStart(2, '0')}</span><span><strong>{item}</strong><small>{currentCategory.id === 'fish' ? `${FISH_CATALOGUE_RECORDS.filter(record => (record.subcategory === item || record.parentSubcategory === item) && isCatalogueRecordVisibleInWaterType(record, currentWaterType)).length} fish listings` : currentCategory.id === 'plants' ? `${visiblePlantPreviewRecords.filter(record => record.subcategory === item).length} plants` : (currentCategory.id === 'snails-molluscs' || currentCategory.id === 'molluscs') ? `${CATALOGUE_RESEARCH_CANDIDATES.filter(record => record.category === 'Snails and molluscs' && record.subcategory === item).length} research candidates` : 'Open this group'}</small></span><ChevronRight size={17} />
+                            <span className="dashboard-number">{String(index + 1).padStart(2, '0')}</span><span><strong>{item}</strong><small>{currentCategory.id === 'fish' ? fishDirectoryCountLabel(FISH_CATALOGUE_RECORDS.filter(record => (record.subcategory === item || record.parentSubcategory === item) && isCatalogueRecordVisibleInWaterType(record, currentWaterType))) : currentCategory.id === 'plants' ? `${visiblePlantPreviewRecords.filter(record => record.subcategory === item).length} plants` : (currentCategory.id === 'snails-molluscs' || currentCategory.id === 'molluscs') ? `${CATALOGUE_RESEARCH_CANDIDATES.filter(record => record.category === 'Snails and molluscs' && record.subcategory === item).length} research candidates` : 'Open this group'}</small></span><ChevronRight size={17} />
                           </button>
                         ))}
                       </div>
@@ -595,7 +606,7 @@ function App() {
                           <label className="directory-search" aria-label={`Search ${selectedSubcategory.toLowerCase()} groups`}><Search size={17}/><input value={directorySearch} onChange={event => setDirectorySearch(event.target.value)} placeholder={selectedSubcategory === 'Livebearers' ? 'Find a guppy or livebearer group…' : `Find a ${selectedSubcategory.toLowerCase()} group…`} /></label>
                           {filteredNestedGroups.map((item, index) => (
                             <button className="dashboard-tile" key={item} onClick={() => { setSelectedGroup(item); setDirectorySearch(''); }}>
-                              <span className="dashboard-number">{String(index + 1).padStart(2, '0')}</span><span><strong>{item}</strong><small>{currentCategory.id === 'fish' ? `${FISH_CATALOGUE_RECORDS.filter(record => record.subcategory === item && isCatalogueRecordVisibleInWaterType(record, currentWaterType)).length} fish listings` : 'Open species list'}</small></span><ChevronRight size={17} />
+                              <span className="dashboard-number">{String(index + 1).padStart(2, '0')}</span><span><strong>{item}</strong><small>{currentCategory.id === 'fish' ? fishDirectoryCountLabel(FISH_CATALOGUE_RECORDS.filter(record => record.subcategory === item && isCatalogueRecordVisibleInWaterType(record, currentWaterType))) : 'Open species list'}</small></span><ChevronRight size={17} />
                             </button>
                           ))}
                           {filteredNestedGroups.length === 0 && <div className="directory-next-level"><h3>No matching {selectedSubcategory.toLowerCase()} group</h3><p>Try another group name.</p></div>}
@@ -691,8 +702,8 @@ function App() {
                         ) : currentCategory.id === 'fish' ? (
                         <div className="fish-preview-directory">
                           <div className="fish-directory-heading">
-                            <div><h3>{activeDirectoryGroup}</h3><p>Every fish assigned to this group and water type is listed here. Research remains paused until the full water-type directory is reconciled.</p></div>
-                            <span>{visibleFishGroupRecords.length} fish listings</span>
+                            <div><h3>{activeDirectoryGroup}</h3><p>Every fish assigned to this group and water type is listed here. Freshwater entries awaiting water-type confirmation are shown separately and marked in each listing.</p></div>
+                            <span>{fishDirectoryCountLabel(visibleFishGroupRecords)}</span>
                           </div>
                           <div className={`fish-preview-grid ${selectedOrganism?.kind === "catalogue" ? "fish-preview-grid-detail" : ""}`}>
                             {displayedFishGroupRecords.map(record => selectedOrganism?.kind === 'catalogue' ? (
