@@ -2446,5 +2446,35 @@
     "imageReviewedAt": "2026-12-28",
     "imageIdentityStatus": "unconfirmed",
     "imageNotes": "Fishes of Australia labels the photograph as Hippichthys heptagonus and states CC BY Attribution. The page credits Dinh D. Tran, FiMSeA. The source does not specify a version in the displayed licence statement, so preserve the wording exactly and display provisionally."
+  },
+  "rhabdosargus-holubi": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Two_Oceans_Aquarium_-_2018-07-19_-_Andy_Mabbett_-_Rhabdosargus_holubi.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Two_Oceans_Aquarium_-_2018-07-19_-_Andy_Mabbett_-_Rhabdosargus_holubi.jpg",
+    "imageCredit": "Andy Mabbett (Pigsonthewing)",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-28",
+    "imageIdentityStatus": "unconfirmed",
+    "imageNotes": "Wikimedia Commons photograph identifies Rhabdosargus holubi (Cape Stumpnose) at Two Oceans Aquarium, Cape Town, 2,796 × 1,914 px. Author Andy Mabbett released it under CC BY-SA 4.0. Display provisionally pending visual review."
+  },
+  "pomadasys-commersonnii": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Haemulidae_Pomadasys_commersonnii_1.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Haemulidae_Pomadasys_commersonnii_1.jpg",
+    "imageCredit": "NasserHalaweh",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-28",
+    "imageIdentityStatus": "unconfirmed",
+    "imageNotes": "Wikimedia Commons photograph is captioned Pomadasys commersonnii (Smallspotted Grunter) at Wilhelma Zoological-Botanical Garden Stuttgart. Author NasserHalaweh released it under CC BY-SA 4.0. Display provisionally pending visual review."
+  },
+  "acanthopagrus-berda": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Acanthopagrus_berda_%28Forssk%C3%A5l%2C_1775%29.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Acanthopagrus_berda_(Forsskål,_1775).jpg",
+    "imageCredit": "BEDO (Thailand)",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-28",
+    "imageIdentityStatus": "unconfirmed",
+    "imageNotes": "Wikimedia Commons file is captioned Acanthopagrus berda (Forsskål, 1775), 640 × 426 px, by BEDO (Thailand), CC BY-SA 4.0. Retain the supplied identity as a lead and display provisionally."
   }
 }
