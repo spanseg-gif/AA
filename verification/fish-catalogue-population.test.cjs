@@ -82,7 +82,7 @@ test('water-type assignments and pending identities remain explicit', () => {
   assert.equal(marine.length, 58);
   assert.equal(new Set(entries.map(entry => entry.group)).size, 32, 'All canonical fish groups must remain represented');
   assert.equal(entries.filter(entry => entry.group === 'Plecos & suckermouth catfish').length, 527, 'Pleco directory count must match the canonical register');
-  assert.equal(entries.filter(entry => entry.group === 'Whiptails & twig catfish').length, 17, 'Whiptail directory must include L062');
+  assert.equal(entries.filter(entry => entry.group === 'Whiptails & twig catfish').length, 18, 'Whiptail directory must include L062');
   assert.match(catalogue, /waterTypeAssignmentPending: entry\.waterTypes\.length === 0/);
   assert.match(app, /record\.mainCategory === 'Fish' && record\.waterTypeAssignmentPending === true && waterType === 'Freshwater'/);
 });
@@ -92,14 +92,14 @@ test('Pleco research-profile map count reconciles to canonical Pleco IDs', () =>
   const profileObjectStart = data.indexOf('export const FISH_RESEARCH_PROFILES:');
   const profileObjectEnd = data.indexOf('\n};', profileObjectStart);
   assert.ok(profileObjectStart >= 0 && profileObjectEnd > profileObjectStart, 'Research profile map must be present');
-  const initialProfileIds = [...data.slice(profileObjectStart, profileObjectEnd).matchAll(/^\s*["']([^"']+)["']\s*:\s*\{/gm)].map(match => match[1]);
+  const initialProfileIds = [...data.slice(profileObjectStart, profileObjectEnd).matchAll(/^  ["']([^"']+)["']:\s*/gm)].map(match => match[1]);
   const assignedProfileIds = [...data.matchAll(/FISH_RESEARCH_PROFILES\[\s*["']([^"']+)["']\s*\]\s*=/g)].map(match => match[1]);
   const profileIds = new Set([...initialProfileIds, ...assignedProfileIds]);
   const plecoEntries = entries.filter(entry => entry.group === 'Plecos & suckermouth catfish');
   const profiledPlecos = plecoEntries.filter(entry => profileIds.has(entry.id));
   assert.equal(plecoEntries.length, 527);
-  assert.equal(profiledPlecos.length, 142, 'Count only profile IDs connected to the current canonical Pleco group');
-  assert.equal(plecoEntries.length - profiledPlecos.length, 385, 'Remaining canonical Pleco records still need a research profile');
+  assert.equal(profiledPlecos.length, 143, 'Count only explicit profile IDs connected to the current canonical Pleco group');
+  assert.equal(plecoEntries.length - profiledPlecos.length, 384, 'Remaining canonical Pleco records still need a research profile');
 });
 
 test('L062 remains an Amapá Grande Whiptail and is excluded from the Pleco group', () => {
@@ -109,7 +109,7 @@ test('L062 remains an Amapá Grande Whiptail and is excluded from the Pleco grou
   assert.equal(l062.scientificName, 'Loricaria sp.');
   assert.equal(l062.group, 'Whiptails & twig catfish');
   assert.match(researchCatalogue, /id: 'pleco-l062',[\s\S]*?commonName: 'Amapá Grande Whiptail',[\s\S]*?scientificName: 'Loricaria sp\.',[\s\S]*?subcategory: 'Whiptails & twig catfish'/);
-  assert.match(data, /FISH_RESEARCH_PROFILES\['pleco-l062'\] = createPlecoResearchDraft/);
+  assert.match(data, /^  ['"]pleco-l062['"]:\s*createPlecoResearchDraft/m);
 });
 
 test('water-type directory counts distinguish assigned fish from freshwater review entries', () => {
