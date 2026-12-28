@@ -138,7 +138,7 @@ Identity and evidence safeguards:
 - L472 is not merged with the established Sailfin Pleco L165.
 - LDA41's common name is descriptive; species-specific water, diet, breeding and social data remain unknown.
 
-**Pleco research totals after this batch:** 525 canonical listings; 256 connected research profiles; 269 listings still without a connected profile. These counts measure connected-profile presence, not full research completeness or image clearance. No images were assigned or cleared. This batch is **Implemented not yet verified** pending CI, Pages publication and live app verification.
+**Pleco research totals after this batch:** 525 canonical listings; 256 connected research profiles; 269 listings still without a connected profile. These counts measure connected-profile presence, not full research completeness or image clearance. No images were assigned or cleared. **Status: Completed & verified** in GitHub Actions workflow #2001 (run ID `52272126141`): regression tests, type-check, production build, Pages publication, live inventory/deployed-commit and alias checks, and Chromium rendering all passed. Verified deployed commit: `ceb80ba5cc856a2b7a65b0c843ff147b4c3e3b84`.
 
 ## Allocation target
 
