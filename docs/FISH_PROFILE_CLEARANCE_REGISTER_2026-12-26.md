@@ -2093,3 +2093,20 @@ Six provisional exact-taxon candidates and one explicitly uncertain lookalike we
 - **Red terror cichlid** — *Mesoheros festae* · `mesoheros-festae` · Tylwyth Eldar · CC BY-SA 4.0. **Lookalike pending comparison and authorisation**, not exact: Commons caption itself marks the identification with a question mark; preserve the lookalike warning.
 
 The six exact candidates remain `needs_review`. The Red terror image is `lookalike_pending_authorisation` with `imageMatchType: lookalike` and its canonical target ID. It must not be treated as an exact photograph or as cleared.
+
+
+## Current reconciliation checkpoint — 28 December 2026 (post-deployment #2133)
+
+Rechecked the active bounded inventory and image-bearing GitHub sources on current `main`, commit `bad3dfeb125d276da828a363dd3a487afeb4c6ba`.
+
+- Active canonical fish inventory: **828 unique IDs**.
+- Dedicated image registry: **266 keys total; 135 canonical fish matches**.
+- Canonical registry status: **26 cleared, 106 needs_review, 2 lookalike_authorised, 1 lookalike_pending_authorisation**.
+- Fish-preview image records: **7**; catalogue-research image records: **39**.
+- Cross-source overlaps: registry/preview **2**; registry/catalogue-research **9**; preview/catalogue-research **0**.
+- Unique canonical fish IDs with at least one image URL/source record: **170/828**.
+- Canonical fish IDs still without an image URL/source record: **658**.
+
+Agassiz's dwarf cichlid (`apistogramma-agassizii`) is present in the canonical inventory and has a researched-draft application entry, but its image URL is empty and its image status is `no_match_found`. It remains in the missing-image queue and should receive a species-specific candidate; do not substitute another dwarf cichlid as an exact match.
+
+Deployment run **#2133** (`52373567605`) passed the build, regression, Pages publication, live deployed-commit checks and Chromium launch. This is deployment verification, not full image-by-image visual clearance.
