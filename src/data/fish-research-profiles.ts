@@ -9234,3 +9234,489 @@ FISH_RESEARCH_PROFILES["pleco-l148"] = createPlecoResearchDraft({"id":"pleco-l14
 FISH_RESEARCH_PROFILES["pleco-l149"] = createPlecoResearchDraft({"id":"pleco-l149","reviewedOn":"2026-12-28","identification":"Rusty-edged Bristlenose — Ancistrus sp. L149, small slender undescribed Ancistrus with round pale spots and reddish-brown caudal-fin edge. Retain L149 identity.","adultSizeAndFootprint":"About 10–12 cm. One specialist profile gives 60 cm starting aquarium length; more floor area/caves for multiple fish.","originAndHabitat":"Brazilian origin indicated; precise locality not established. Suggested association with Dekeyseria scaphirhyncha is not confirmed provenance.","waterAndStability":"25–29°C, pH 4.5–7.0; conductivity below 450 µS/cm listed. GH/KH/TDS unknown.","flowOxygenSubstrate":"Sheltered caves, wood, smooth substrate and clean oxygenated water. Natural current/substrate uncertain.","socialBehaviour":"Temperament/group evidence limited; use multiple caves and observe male territoriality.","dietAndHealth":"No detailed feeding study. Varied sinking foods, vegetables and biofilm; ensure slender fish receives enough food.","lifespanGrowthSourcing":"Captive lifespan/growth unknown; IUCN Not Evaluated. Trade name, not formal species name.","breeding":"Some breeding experience indicated, but no detailed L149 protocol. Cave spawning/male care plausible Ancistrus traits, not confirmed for L149.","communitySuitability":{"verdict":"Conditional","reason":"Potentially suitable with peaceful tankmates and caves/feeding access; species-specific compatibility evidence limited."},"southAfricaLegal":"South African import, possession, collection and invasive-species requirements have not yet been checked against current official schedules for this species.","unresolved":["Confirm locality and diagnostic characters.","Verify hardness, footprint and group behaviour.","Find detailed breeding/lifespan/health evidence.","Check South African legal/import status."],"sources":[{"label":"Ancistrus.at — Ancistrus sp. L149","url":"https://www.ancistrus.at/en/ancistrus/ancistrus-sp-l149/"},{"label":"L-Welse — L-number database","url":"https://www.l-welse.com/"}],"feedingNotes":["Adult feeding frequency: No schedule; modest regular meals and body-condition checks.","Juvenile feeding frequency: No juvenile schedule; access to suitably sized sinking foods.","Fry feeding frequency: No fry first-food schedule.","Suitable food types: Sinking catfish foods, vegetables and biofilm; algae alone insufficient.","Feeding behaviour and method: Sheltered bottom feeding; ensure tankmates do not exclude it.","Portions, access and cleanup: Remove uneaten vegetables/prepared foods; keep substrate clean."]});
 
 FISH_RESEARCH_PROFILES["pleco-l156"] = createPlecoResearchDraft({"id":"pleco-l156","reviewedOn":"2026-12-28","identification":"Cametá Bristlenose — Ancistrus sp. L156, undescribed Ancistrus from Rio Tocantins near Cametá, Pará, Brazil; slender brown fish with honeycomb pattern.","adultSizeAndFootprint":"About 12–15 cm. Specialist tank references 80–100 cm; use 100 cm cautiously for adults.","originAndHabitat":"Rio Tocantins near Cametá, Pará, Brazil. Microhabitat/current measurements unavailable.","waterAndStability":"25–29°C, pH 5.5–7.5. GH/KH/TDS and conductivity limits not established.","flowOxygenSubstrate":"Smooth substrate, roots/wood and caves. Described as cave spawner; wild fish may use stone crevices or deadwood hollows.","socialBehaviour":"Described as calm and compatible with other aquarium inhabitants. Group/conspecific territorial limits unknown; provide multiple caves.","dietAndHealth":"Species-specific diet limited. Varied sinking foods, vegetables and biofilm/wood grazing; algae alone insufficient.","lifespanGrowthSourcing":"Captive lifespan/growth unknown; IUCN reported Not Evaluated. Juvenile caudal seam fades with age, not sole ID feature.","breeding":"Cave spawner; specialist notes recommend fitted clay/slate caves and soft acidic water. Male care consistent with Ancistrus; clutch/incubation/fry schedule unknown.","communitySuitability":{"verdict":"Conditional","reason":"Reportedly calm and potentially suitable with peaceful tankmates where caves, wood, stable warm water and bottom access are provided."},"southAfricaLegal":"South African import, possession, collection and invasive-species requirements have not yet been checked against current official schedules for this species.","unresolved":["Verify footprint and sexing features.","Confirm GH/KH/TDS and breeding water.","Find clutch/incubation/fry growth data.","Verify lifespan, health and South African legal status."],"sources":[{"label":"L-Welse — Ancistrus sp. L156","url":"https://www.l-welse.com/reviewpost/showproduct.php/product/170/cat/all"},{"label":"Ancistrus.at — Ancistrus sp. L156","url":"https://www.ancistrus.at/en/ancistrus/ancistrus-sp-l156/"},{"label":"Ancistrus.at — Bristlenose care/breeding overview","url":"https://www.ancistrus.at/en/bristlenose-catfishes-ancistrus-in-the-aquarium-keeping-care-and-breeding/"}],"feedingNotes":["Adult feeding frequency: No schedule; regular modest meals and monitor condition.","Juvenile feeding frequency: Access to small sinking foods and vegetables; intervals unknown.","Fry feeding frequency: No verified L156 fry schedule.","Suitable food types: Sinking catfish foods, vegetables, biofilm and soft wood.","Feeding behaviour and method: Sheltered bottom feeding; multiple points with other bottom-dwellers.","Portions, access and cleanup: Remove spoiled vegetables/leftovers; keep caves and substrate clean."]});
+
+
+// Pleco research batch — next ten existing canonical identities, 28 December 2026.
+FISH_RESEARCH_PROFILES["pleco-l004"] = createPlecoResearchDraft({
+  "id": "pleco-l004",
+  "reviewedOn": "2026-12-28",
+  "identification": "Angelicus Pleco — undescribed Hypancistrus sp. L004/L005 from the Rio Tocantins near Cametá, Pará, Brazil. L005 is the adult trade form of the same population and remains an alias. L028 (Rio Guamá) and L073 (Rio do Pará) are separate locality populations and must not be merged. “Peckoltia angelicus” is an incorrect trade name.",
+  "adultSizeAndFootprint": "About 100 mm standard length or around 12 cm total length; these measurements use different bases. Plan around 10–12 cm total length and at least a 120 × 30 cm base with several caves. No established sex-specific body-length difference.",
+  "originAndHabitat": "Rio Tocantins near Cametá, Pará, northern Brazil. Distinct from L028 and L073 locality populations.",
+  "waterAndStability": "26–30°C; pH 5.5–7.5; GH 1–20 dGH. KH/TDS unknown. Stable, oxygen-rich water; ammonia/nitrite 0 and nitrate low.",
+  "flowOxygenSubstrate": "Strong filtration, steady current and high oxygenation. Sand/fine smooth gravel, stable rocks, wood and shaded caves; maintain calmer resting pockets.",
+  "socialBehaviour": "Generally peaceful but territorial around caves, especially mature males. Multiple caves and feeding points; avoid other Hypancistrus because hybridisation has been reported.",
+  "dietAndHealth": "Omnivorous with substantial animal-food component: quality sinking foods, bloodworm, mosquito larvae, Daphnia and shrimp; some vegetable/spirulina foods for variety.",
+  "lifespanGrowthSourcing": "Captive lifespan/growth unknown. Confirm Tocantins/Cametá provenance. Spot size varies with age. South African legal status unverified.",
+  "breeding": "Cave-spawner; male guards/fans clutch. Captive breeding reported, but reliable L004-specific clutch, incubation and fry schedule not established.",
+  "communitySuitability": {
+    "verdict": "Conditional",
+    "reason": "Peaceful warm-water community possible with adequate floor space, oxygenation and caves; territorial cave defence and hybridisation risk require careful tankmate/locality selection."
+  },
+  "southAfricaLegal": "Current South African import, possession, transport and invasive-species status for pleco-l004 has not been verified. Check current national and provincial requirements before acquisition or movement; trade availability is not proof of legality.",
+  "unresolved": [
+    "Verify maximum adult total length.",
+    "Establish KH/TDS and flow preferences.",
+    "Find L004-specific clutch, incubation and fry records.",
+    "Verify lifespan/growth.",
+    "Verify current South African legal requirements."
+  ],
+  "sources": [
+    {
+      "label": "Seriously Fish — Hypancistrus sp. L004 and locality distinctions",
+      "url": "https://www.seriouslyfish.com/species/hypancistrus-sp-l004"
+    },
+    {
+      "label": "ScotCat — Hypancistrus sp. L004/L005",
+      "url": "https://www.scotcat.com/loricariidae/hypancistrus_sp_l004.htm"
+    },
+    {
+      "label": "Catfish Codex — L004/L005/L028/L073 locality populations",
+      "url": "https://catfishcodex.com/page-one/hypancistrus/hypancistrus-sp-l4-l5-l28-l73/"
+    }
+  ],
+  "feedingNotes": [
+    "Adult feeding frequency: Offer a modest daily feeding as a practical starting routine; species-specific feeding trials are not available.",
+    "Juvenile feeding frequency: Provide small meals daily while growing and verify that each juvenile reaches food; a species-specific schedule is not published.",
+    "Fry feeding frequency: Species-specific fry first foods and feeding intervals are unknown; do not invent a schedule.",
+    "Suitable food types: Omnivorous with substantial animal-food component: quality sinking foods, bloodworm, mosquito larvae, Daphnia and shrimp; some vegetable/spirulina foods for variety.",
+    "Feeding behaviour and method: Feed at the bottom near suitable shelters or grazing surfaces and observe actual intake.",
+    "Portion sizes: No measured species-specific ration is available. Start modestly and adjust to consumption and body condition.",
+    "Feeding access in community aquariums: Use multiple feeding points so subordinate fish can reach food without being excluded by dominant bottom-dwellers.",
+    "Leftover food and removal: Remove uneaten prepared/frozen foods promptly and siphon debris from caves, rocks and substrate.",
+    "Signs of underfeeding: Progressive thinning, hollow abdomen, poor growth, reduced activity or repeated failure to reach food.",
+    "Signs of overfeeding: Persistent leftovers, bloating, excess waste, fouled substrate or deteriorating water quality."
+  ]
+});
+
+FISH_RESEARCH_PROFILES["pleco-l488"] = createPlecoResearchDraft({
+  "id": "pleco-l488",
+  "reviewedOn": "2026-12-28",
+  "identification": "Aripuanã Royal Panaque — Panaque cf. armbrusteri L488, Loricariidae. This is a provisional comparison, not a confirmed identification as the described P. armbrusteri. L488 is recorded from Rio Aripuanã, Amazonas, Brazil; do not merge with other P. armbrusteri-like locality forms.",
+  "adultSizeAndFootprint": "L-number database lists about 60 cm total length and a 200 cm aquarium baseline. This is a very large specialist fish; plan a long, broad system with powerful filtration and substantial robust wood.",
+  "originAndHabitat": "Rio Aripuanã, Amazonas, Brazil. Exact microhabitat and taxonomic status remain incompletely documented.",
+  "waterAndStability": "26–30°C listed for L488. pH, GH, KH and TDS unresolved. Stable warm, oxygen-rich freshwater; ammonia/nitrite 0 and low nitrate.",
+  "flowOxygenSubstrate": "Powerful biological/mechanical filtration, high oxygenation and circulation. Large stable wood structure and open bottom routes; secure heavy décor.",
+  "socialBehaviour": "L488-specific social evidence sparse. Adult size means it can occupy substantial bottom territory; individual housing is the cautious default.",
+  "dietAndHealth": "Panaque are wood-associated grazers, but L488-specific diet is not directly characterised. Provide aquarium-safe driftwood and varied sinking foods; wood alone is not a complete diet.",
+  "lifespanGrowthSourcing": "Captive lifespan, growth and breeding unknown. 60 cm is a specialist listing, not a measured population maximum. South African legal status unverified.",
+  "breeding": "L488-specific spawning, clutch, incubation, parental care and fry diet unknown; do not infer from other Panaque.",
+  "communitySuitability": {
+    "verdict": "No",
+    "reason": "Not suitable for ordinary community aquariums: reported adult size about 60 cm and tank baseline around 200 cm. Specialist-scale system only."
+  },
+  "southAfricaLegal": "Current South African import, possession, transport and invasive-species status for pleco-l488 has not been verified. Check current national and provincial requirements before acquisition or movement; trade availability is not proof of legality.",
+  "unresolved": [
+    "Confirm L488 relationship to Panaque armbrusteri.",
+    "Verify adult maximum and measurement basis.",
+    "Establish L488-specific diet and water chemistry.",
+    "Find captive lifespan/growth/breeding data.",
+    "Verify South African legal requirements."
+  ],
+  "sources": [
+    {
+      "label": "Welsfans — Panaque L-number database, L488 Rio Aripuanã",
+      "url": "https://www.suedamerikafans.de/en/wels-datenbank/welsgattung/?gattung=45"
+    },
+    {
+      "label": "FishBase — Panaque armbrusteri comparison taxon, not proof of L488 identity",
+      "url": "https://www.fishbase.org/summary/65855"
+    }
+  ],
+  "feedingNotes": [
+    "Adult feeding frequency: Offer a modest daily feeding as a practical starting routine; species-specific feeding trials are not available.",
+    "Juvenile feeding frequency: Provide small meals daily while growing and verify that each juvenile reaches food; a species-specific schedule is not published.",
+    "Fry feeding frequency: Species-specific fry first foods and feeding intervals are unknown; do not invent a schedule.",
+    "Suitable food types: Panaque are wood-associated grazers, but L488-specific diet is not directly characterised. Provide aquarium-safe driftwood and varied sinking foods; wood alone is not a complete diet.",
+    "Feeding behaviour and method: Feed at the bottom near suitable shelters or grazing surfaces and observe actual intake.",
+    "Portion sizes: No measured species-specific ration is available. Start modestly and adjust to consumption and body condition.",
+    "Feeding access in community aquariums: Use multiple feeding points so subordinate fish can reach food without being excluded by dominant bottom-dwellers.",
+    "Leftover food and removal: Remove uneaten prepared/frozen foods promptly and siphon debris from caves, rocks and substrate.",
+    "Signs of underfeeding: Progressive thinning, hollow abdomen, poor growth, reduced activity or repeated failure to reach food.",
+    "Signs of overfeeding: Persistent leftovers, bloating, excess waste, fouled substrate or deteriorating water quality."
+  ]
+});
+
+FISH_RESEARCH_PROFILES["pleco-l473"] = createPlecoResearchDraft({
+  "id": "pleco-l473",
+  "reviewedOn": "2026-12-28",
+  "identification": "Atabapo Vampire Pleco — Leporacanthicus sp. L473, Loricariidae, associated with Rio Atabapo in the Colombia/Venezuela border region of the Orinoco basin. Undescribed at species level; do not assign a binomial from appearance.",
+  "adultSizeAndFootprint": "Reliable maximum length is not given in the specialist L473 account. A retailer reports about 8 inches but this is not a primary assessment. Plan generously for a robust medium/large fish; exact adult maximum unresolved.",
+  "originAndHabitat": "Rio Atabapo, Colombia/Venezuela border region, Orinoco drainage. Exact microhabitat not established; rocky flowing habitat is genus-level context only.",
+  "waterAndStability": "26–30°C; pH 5.5–7.0. GH/KH/TDS unknown. Stable, clean, oxygen-rich water and strong filtration.",
+  "flowOxygenSubstrate": "Strong filtration, current and oxygenation; stable rocks, caves and wood with broken sightlines and open bottom routes.",
+  "socialBehaviour": "Leporacanthicus may be territorial toward conspecifics and other bottom-dwellers. Large space and multiple caves; individual housing is safer until group compatibility is demonstrated.",
+  "dietAndHealth": "Varied omnivorous/carnivorous diet, not a strict vegetarian: sinking foods, suitable invertebrates and some vegetable/biofilm foods. Exact proportions unknown.",
+  "lifespanGrowthSourcing": "Captive lifespan/growth unknown; specialist account gives no reliable max length. Pattern variable. South African legal status unverified.",
+  "breeding": "No reliable L473 captive spawning, clutch, incubation or fry-care account confirmed.",
+  "communitySuitability": {
+    "verdict": "Conditional",
+    "reason": "May suit robust peaceful fish in a large oxygen-rich aquarium; territoriality and uncertain adult size make cramped community tanks unsuitable."
+  },
+  "southAfricaLegal": "Current South African import, possession, transport and invasive-species status for pleco-l473 has not been verified. Check current national and provincial requirements before acquisition or movement; trade availability is not proof of legality.",
+  "unresolved": [
+    "Confirm species identity and collection locality.",
+    "Verify adult maximum with measured specimens.",
+    "Establish GH/KH/TDS.",
+    "Find L473 breeding evidence.",
+    "Verify South African legal requirements."
+  ],
+  "sources": [
+    {
+      "label": "ScotCat — Leporacanthicus sp. L473",
+      "url": "https://www.scotcat.com/loricariidae/leporacanthicus_sp_l473.htm"
+    },
+    {
+      "label": "Aqua Imports — L473 trade observations, not taxonomic authority",
+      "url": "https://www.aqua-imports.com/product/l473-black-vampire-pleco-leporacanthicus-sp-l473/"
+    }
+  ],
+  "feedingNotes": [
+    "Adult feeding frequency: Offer a modest daily feeding as a practical starting routine; species-specific feeding trials are not available.",
+    "Juvenile feeding frequency: Provide small meals daily while growing and verify that each juvenile reaches food; a species-specific schedule is not published.",
+    "Fry feeding frequency: Species-specific fry first foods and feeding intervals are unknown; do not invent a schedule.",
+    "Suitable food types: Varied omnivorous/carnivorous diet, not a strict vegetarian: sinking foods, suitable invertebrates and some vegetable/biofilm foods. Exact proportions unknown.",
+    "Feeding behaviour and method: Feed at the bottom near suitable shelters or grazing surfaces and observe actual intake.",
+    "Portion sizes: No measured species-specific ration is available. Start modestly and adjust to consumption and body condition.",
+    "Feeding access in community aquariums: Use multiple feeding points so subordinate fish can reach food without being excluded by dominant bottom-dwellers.",
+    "Leftover food and removal: Remove uneaten prepared/frozen foods promptly and siphon debris from caves, rocks and substrate.",
+    "Signs of underfeeding: Progressive thinning, hollow abdomen, poor growth, reduced activity or repeated failure to reach food.",
+    "Signs of overfeeding: Persistent leftovers, bloating, excess waste, fouled substrate or deteriorating water quality."
+  ]
+});
+
+FISH_RESEARCH_PROFILES["pleco-lda17"] = createPlecoResearchDraft({
+  "id": "pleco-lda17",
+  "reviewedOn": "2026-12-28",
+  "identification": "Bahian Pareiorhaphis — Pareiorhaphis bahianus (Gosline, 1947), Loricariidae. LDA17 is the trade allocation. Older combinations include Corymbophanes bahianus and Hemipsilichthys bahianus. This is a described species.",
+  "adultSizeAndFootprint": "FishBase reports 13.661 cm standard length, while Welsfans lists about 13 cm total length; these values conflict because SL should be shorter than TL. Treat size as unresolved; Welsfans lists an 80 cm tank baseline.",
+  "originAndHabitat": "Small coastal drainages in southern Bahia, Brazil, around Ilhéus, Almada/Una and nearby rivers. Demersal freshwater species; detailed microhabitat and diet poorly documented.",
+  "waterAndStability": "Welsfans lists 20–24°C and pH 6.5–7.5. FishBase pH about 7 and hardness up to 20 dH. KH/TDS unknown; maintain stable, oxygen-rich water.",
+  "flowOxygenSubstrate": "Stream-style layout with steady circulation, high oxygenation, smooth stones and sheltered crevices. Exact flow velocity unknown.",
+  "socialBehaviour": "Species-specific social behaviour/group size poorly documented. Multiple retreats and careful observation; do not assume Ancistrus-like behaviour.",
+  "dietAndHealth": "Natural diet insufficiently described. Offer varied balanced sinking foods and cautiously test biofilm/vegetable/invertebrate components while observing acceptance; no confirmed dietary classification.",
+  "lifespanGrowthSourcing": "Captive lifespan/growth and sex-specific size unknown. FishBase lists IUCN Least Concern (assessed 2018). South African legal status unverified.",
+  "breeding": "Captive breeding, spawning substrate, clutch, incubation, parental care and fry diet unknown.",
+  "communitySuitability": {
+    "verdict": "Conditional",
+    "reason": "Only conditionally suitable with peaceful fish that tolerate cooler 20–24°C, clean oxygen-rich water; avoid combining with warm-water plecos needing 26–30°C."
+  },
+  "southAfricaLegal": "Current South African import, possession, transport and invasive-species status for pleco-lda17 has not been verified. Check current national and provincial requirements before acquisition or movement; trade availability is not proof of legality.",
+  "unresolved": [
+    "Resolve SL/TL conflict.",
+    "Confirm locality and flow conditions.",
+    "Establish natural diet and aquarium feeding.",
+    "Find social/breeding observations.",
+    "Verify South African legal requirements."
+  ],
+  "sources": [
+    {
+      "label": "FishBase — Pareiorhaphis bahianus field guide",
+      "url": "https://www.fishbase.org/FieldGuide/FieldGuideSummary.php?GenusName=Pareiorhaphis&SpeciesName=bahianus&print=&sps="
+    },
+    {
+      "label": "Welsfans — Pareiorhaphis bahianus LDA17",
+      "url": "https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=557"
+    }
+  ],
+  "feedingNotes": [
+    "Adult feeding frequency: Offer a modest daily feeding as a practical starting routine; species-specific feeding trials are not available.",
+    "Juvenile feeding frequency: Provide small meals daily while growing and verify that each juvenile reaches food; a species-specific schedule is not published.",
+    "Fry feeding frequency: Species-specific fry first foods and feeding intervals are unknown; do not invent a schedule.",
+    "Suitable food types: Natural diet insufficiently described. Offer varied balanced sinking foods and cautiously test biofilm/vegetable/invertebrate components while observing acceptance; no confirmed dietary classification.",
+    "Feeding behaviour and method: Feed at the bottom near suitable shelters or grazing surfaces and observe actual intake.",
+    "Portion sizes: No measured species-specific ration is available. Start modestly and adjust to consumption and body condition.",
+    "Feeding access in community aquariums: Use multiple feeding points so subordinate fish can reach food without being excluded by dominant bottom-dwellers.",
+    "Leftover food and removal: Remove uneaten prepared/frozen foods promptly and siphon debris from caves, rocks and substrate.",
+    "Signs of underfeeding: Progressive thinning, hollow abdomen, poor growth, reduced activity or repeated failure to reach food.",
+    "Signs of overfeeding: Persistent leftovers, bloating, excess waste, fouled substrate or deteriorating water quality."
+  ]
+});
+
+FISH_RESEARCH_PROFILES["pleco-l219"] = createPlecoResearchDraft({
+  "id": "pleco-l219",
+  "reviewedOn": "2026-12-28",
+  "identification": "Baryancistrus Hadrostomus — Baryancistrus hadrostomus de Oliveira, Rapp Py-Daniel & Oyakawa, 2019. The 2019 description recognises L219/L323/L324 as the same species from the Jari basin; retain L323/L324 as aliases. Distinguished by a large oral disc and small, widely spaced white points on a dark body.",
+  "adultSizeAndFootprint": "Specialist records report over 25–30 cm total length and a 150 cm aquarium baseline. Broad bottom footprint, strong filtration and several retreats; no reliable sex-specific body-size difference.",
+  "originAndHabitat": "Jari basin and Iratapuru, Paru and Pacanari drainages on Pará/Amapá border, Brazil. Rheophilic, rocky, clear-water habitats.",
+  "waterAndStability": "About 26–30°C and pH 5.0–7.0 listed. GH/KH/TDS unresolved. Warm stable water, high oxygen, ammonia/nitrite 0 and low nitrate.",
+  "flowOxygenSubstrate": "Strong current and oxygenation, robust filtration, stable smooth rockwork and caves; prevent waste accumulation in rocky shelters.",
+  "socialBehaviour": "Baryancistrus can be territorial, especially around caves and toward similar bottom-dwellers. Large system and multiple shelters/feed points.",
+  "dietAndHealth": "Plant/aufwuchs-oriented grazer; biofilm, vegetable-rich sinking foods and varied prepared foods; occasional suitable invertebrates. Not an obligate wood-eater.",
+  "lifespanGrowthSourcing": "Described in 2019; captive lifespan/growth unknown. L219/L323/L324 one species. South African legal status unverified.",
+  "breeding": "Species-specific captive breeding, clutch, incubation and fry protocol not confirmed.",
+  "communitySuitability": {
+    "verdict": "Conditional",
+    "reason": "Only in a large, mature, highly oxygenated aquarium with robust peaceful tankmates and substantial bottom space; not for small/crowded tanks."
+  },
+  "southAfricaLegal": "Current South African import, possession, transport and invasive-species status for pleco-l219 has not been verified. Check current national and provincial requirements before acquisition or movement; trade availability is not proof of legality.",
+  "unresolved": [
+    "Confirm locality scope of historical L-number allocations.",
+    "Verify maximum adult size and footprint.",
+    "Establish diet and captive lifespan.",
+    "Find breeding/fry data.",
+    "Verify South African legal requirements."
+  ],
+  "sources": [
+    {
+      "label": "Oliveira et al. 2019 — original description, DOI 10.1643/CI-19-201",
+      "url": "https://doi.org/10.1643/CI-19-201"
+    },
+    {
+      "label": "Welsfans — Baryancistrus hadrostomus L219/L323/L324",
+      "url": "https://www.suedamerikafans.de/en/wels-datenbank/suedamerikanisches-gewaessersystem/?gewaesser=593"
+    },
+    {
+      "label": "Welsfans — Baryancistrus hadrostomus L324",
+      "url": "https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=415"
+    }
+  ],
+  "feedingNotes": [
+    "Adult feeding frequency: Offer a modest daily feeding as a practical starting routine; species-specific feeding trials are not available.",
+    "Juvenile feeding frequency: Provide small meals daily while growing and verify that each juvenile reaches food; a species-specific schedule is not published.",
+    "Fry feeding frequency: Species-specific fry first foods and feeding intervals are unknown; do not invent a schedule.",
+    "Suitable food types: Plant/aufwuchs-oriented grazer; biofilm, vegetable-rich sinking foods and varied prepared foods; occasional suitable invertebrates. Not an obligate wood-eater.",
+    "Feeding behaviour and method: Feed at the bottom near suitable shelters or grazing surfaces and observe actual intake.",
+    "Portion sizes: No measured species-specific ration is available. Start modestly and adjust to consumption and body condition.",
+    "Feeding access in community aquariums: Use multiple feeding points so subordinate fish can reach food without being excluded by dominant bottom-dwellers.",
+    "Leftover food and removal: Remove uneaten prepared/frozen foods promptly and siphon debris from caves, rocks and substrate.",
+    "Signs of underfeeding: Progressive thinning, hollow abdomen, poor growth, reduced activity or repeated failure to reach food.",
+    "Signs of overfeeding: Persistent leftovers, bloating, excess waste, fouled substrate or deteriorating water quality."
+  ]
+});
+
+FISH_RESEARCH_PROFILES["pleco-l084"] = createPlecoResearchDraft({
+  "id": "pleco-l084",
+  "reviewedOn": "2026-12-28",
+  "identification": "Baryancistrus Pleco (L084) — undescribed Baryancistrus sp., Loricariidae, associated with the Rio Tocantins basin near Nova Marabá, Pará, Brazil. Do not confuse with Gold Nugget L018/L085/L177.",
+  "adultSizeAndFootprint": "Welsfans lists over 40 cm total length and a 250 cm aquarium baseline. Very large specialist fish; long broad floor area, strong filtration and secured décor. No sex-specific length range established.",
+  "originAndHabitat": "Rio Tocantins basin near Nova Marabá, Pará, Brazil; clear-water record. Exact microhabitat requires confirmation.",
+  "waterAndStability": "25–29°C and pH 5.5–7.0. GH/KH/TDS unknown. Stable, clean, oxygen-rich water.",
+  "flowOxygenSubstrate": "Very strong filtration, high oxygenation, steady current, smooth rockwork and broad open bottom; secure heavy décor.",
+  "socialBehaviour": "Small groups may be possible according to specialist database; individual keeping also possible. Large adults need substantial floor space; monitor territoriality.",
+  "dietAndHealth": "Mostly vegetarian per L-number database. Provide biofilm/aufwuchs and varied vegetable-rich sinking foods; algae alone may not be sufficient.",
+  "lifespanGrowthSourcing": "Captive lifespan/growth unknown; reported adult exceeds 40 cm. South African legal status unverified.",
+  "breeding": "Breeding listed unknown; spawning, clutch, incubation, parental care and fry diet unverified.",
+  "communitySuitability": {
+    "verdict": "No",
+    "reason": "Not suitable for ordinary community aquariums: reported size exceeds 40 cm and specialist tank baseline is 250 cm."
+  },
+  "southAfricaLegal": "Current South African import, possession, transport and invasive-species status for pleco-l084 has not been verified. Check current national and provincial requirements before acquisition or movement; trade availability is not proof of legality.",
+  "unresolved": [
+    "Verify maximum size and measurement basis.",
+    "Confirm collection locality and identity boundaries.",
+    "Establish GH/KH/TDS and diet proportions.",
+    "Find captive breeding/lifespan data.",
+    "Verify South African legal requirements."
+  ],
+  "sources": [
+    {
+      "label": "Welsfans — Baryancistrus sp. L084",
+      "url": "https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=171"
+    },
+    {
+      "label": "AquariumDomain — L084 reference",
+      "url": "https://www.aquariumdomain.com/blogs/UnderstandingPlecoLNumbersReferenceListPart1.shtml"
+    }
+  ],
+  "feedingNotes": [
+    "Adult feeding frequency: Offer a modest daily feeding as a practical starting routine; species-specific feeding trials are not available.",
+    "Juvenile feeding frequency: Provide small meals daily while growing and verify that each juvenile reaches food; a species-specific schedule is not published.",
+    "Fry feeding frequency: Species-specific fry first foods and feeding intervals are unknown; do not invent a schedule.",
+    "Suitable food types: Mostly vegetarian per L-number database. Provide biofilm/aufwuchs and varied vegetable-rich sinking foods; algae alone may not be sufficient.",
+    "Feeding behaviour and method: Feed at the bottom near suitable shelters or grazing surfaces and observe actual intake.",
+    "Portion sizes: No measured species-specific ration is available. Start modestly and adjust to consumption and body condition.",
+    "Feeding access in community aquariums: Use multiple feeding points so subordinate fish can reach food without being excluded by dominant bottom-dwellers.",
+    "Leftover food and removal: Remove uneaten prepared/frozen foods promptly and siphon debris from caves, rocks and substrate.",
+    "Signs of underfeeding: Progressive thinning, hollow abdomen, poor growth, reduced activity or repeated failure to reach food.",
+    "Signs of overfeeding: Persistent leftovers, bloating, excess waste, fouled substrate or deteriorating water quality."
+  ]
+});
+
+FISH_RESEARCH_PROFILES["pleco-lda85"] = createPlecoResearchDraft({
+  "id": "pleco-lda85",
+  "reviewedOn": "2026-12-28",
+  "identification": "Belém Cactus Pleco — Pseudacanthicus sp. LDA85, Loricariidae. Undescribed LDA-coded form recorded as exported from Belém, Pará, Brazil. Belém may be an export point, not proven capture locality.",
+  "adultSizeAndFootprint": "About 35 cm total length and 160 cm tank baseline listed. Large powerful fish; broad bottom area, secure caves and robust filtration. No sex-specific body length established.",
+  "originAndHabitat": "Exported from Belém, Pará, Brazil, Rio Pará/Atlantic Northeast drainage association; exact capture locality unresolved.",
+  "waterAndStability": "26–29°C. pH/GH/KH/TDS not established. Stable warm freshwater, high oxygen, ammonia/nitrite 0 and low nitrate.",
+  "flowOxygenSubstrate": "Powerful filtration, strong oxygenation and current; stable rocks, large caves and open bottom routes.",
+  "socialBehaviour": "Species-specific temperament/group size unknown. Treat compatibility with conspecifics and similar bottom-dwellers as conditional; individual housing safest pending evidence.",
+  "dietAndHealth": "Specialist LDA85 database classifies diet as mostly carnivorous. Offer suitable animal-based sinking foods and balanced prepared foods; exact prey/proportions unknown.",
+  "lifespanGrowthSourcing": "Captive lifespan/growth unknown; about 35 cm listed. Confirm Belém export provenance. South African legal status unverified.",
+  "breeding": "Captive breeding listed unknown; reproductive details unverified.",
+  "communitySuitability": {
+    "verdict": "Conditional",
+    "reason": "Only in a large aquarium with robust peaceful tankmates and substantial bottom space; unsuitable for small community aquariums."
+  },
+  "southAfricaLegal": "Current South African import, possession, transport and invasive-species status for pleco-lda85 has not been verified. Check current national and provincial requirements before acquisition or movement; trade availability is not proof of legality.",
+  "unresolved": [
+    "Confirm exact capture locality.",
+    "Verify adult maximum and tank footprint.",
+    "Establish pH/GH/KH/TDS.",
+    "Find diet, temperament and breeding evidence.",
+    "Verify South African legal requirements."
+  ],
+  "sources": [
+    {
+      "label": "Welsfans — Pseudacanthicus LDA85 database",
+      "url": "https://www.suedamerikafans.de/en/wels-datenbank/welsgattung/?gattung_name=Pseudacanthicus"
+    },
+    {
+      "label": "Welsfans — Pseudacanthicus sp. LDA85",
+      "url": "https://www.suedamerikafans.de/pt-br/wels-datenbank/welsart/?art=604"
+    }
+  ],
+  "feedingNotes": [
+    "Adult feeding frequency: Offer a modest daily feeding as a practical starting routine; species-specific feeding trials are not available.",
+    "Juvenile feeding frequency: Provide small meals daily while growing and verify that each juvenile reaches food; a species-specific schedule is not published.",
+    "Fry feeding frequency: Species-specific fry first foods and feeding intervals are unknown; do not invent a schedule.",
+    "Suitable food types: Specialist LDA85 database classifies diet as mostly carnivorous. Offer suitable animal-based sinking foods and balanced prepared foods; exact prey/proportions unknown.",
+    "Feeding behaviour and method: Feed at the bottom near suitable shelters or grazing surfaces and observe actual intake.",
+    "Portion sizes: No measured species-specific ration is available. Start modestly and adjust to consumption and body condition.",
+    "Feeding access in community aquariums: Use multiple feeding points so subordinate fish can reach food without being excluded by dominant bottom-dwellers.",
+    "Leftover food and removal: Remove uneaten prepared/frozen foods promptly and siphon debris from caves, rocks and substrate.",
+    "Signs of underfeeding: Progressive thinning, hollow abdomen, poor growth, reduced activity or repeated failure to reach food.",
+    "Signs of overfeeding: Persistent leftovers, bloating, excess waste, fouled substrate or deteriorating water quality."
+  ]
+});
+
+FISH_RESEARCH_PROFILES["pleco-lda83"] = createPlecoResearchDraft({
+  "id": "pleco-lda83",
+  "reviewedOn": "2026-12-28",
+  "identification": "Belém Hypostomus — Hypostomus sp. LDA83, Loricariidae, undescribed trade identity. Recorded as exported from Belém, Pará; distribution fields also mention Venezuela and are geographically ambiguous. Do not assign a species name from export point alone.",
+  "adultSizeAndFootprint": "More than 35 cm total length and 160 cm tank baseline listed. Large adult requires substantial floor space, strong filtration and secure décor.",
+  "originAndHabitat": "Recorded as exported from Belém, Pará, with Rio Pará association; database distribution also lists Venezuela. Exact capture locality and geographic scope need verification.",
+  "waterAndStability": "No LDA83-specific temperature, pH, GH, KH or TDS values found. Do not invent genus-based numeric limits; maintain stable clean oxygen-rich freshwater.",
+  "flowOxygenSubstrate": "Strong biological filtration, high oxygenation and steady flow; broad open bottom, robust wood/rock structures and shelters; prevent waste traps.",
+  "socialBehaviour": "Small-group keeping is suggested by database with individual keeping also possible, but species-specific evidence is limited. Monitor large-adult competition and provide multiple retreats.",
+  "dietAndHealth": "Mostly omnivorous per LDA83 database. Varied sinking foods with vegetable and suitable invertebrate components; exact natural diet/proportions unknown.",
+  "lifespanGrowthSourcing": "Captive lifespan/growth unknown; reported adult exceeds 35 cm. Export/capture locality unresolved. South African legal status unverified.",
+  "breeding": "Captive breeding listed unknown; reproductive details unverified.",
+  "communitySuitability": {
+    "verdict": "Conditional",
+    "reason": "Only a large, carefully planned community if adult size and water needs are accommodated; >35 cm reported size rules out small/medium tanks."
+  },
+  "southAfricaLegal": "Current South African import, possession, transport and invasive-species status for pleco-lda83 has not been verified. Check current national and provincial requirements before acquisition or movement; trade availability is not proof of legality.",
+  "unresolved": [
+    "Resolve distribution and capture locality.",
+    "Verify maximum adult size.",
+    "Establish temperature/pH/GH/KH/TDS.",
+    "Confirm natural diet, social and breeding behaviour.",
+    "Verify South African legal requirements."
+  ],
+  "sources": [
+    {
+      "label": "Welsfans — LDA-number database, LDA82–LDA85",
+      "url": "https://www.suedamerikafans.de/en/wels-datenbank/lda-nummern/"
+    }
+  ],
+  "feedingNotes": [
+    "Adult feeding frequency: Offer a modest daily feeding as a practical starting routine; species-specific feeding trials are not available.",
+    "Juvenile feeding frequency: Provide small meals daily while growing and verify that each juvenile reaches food; a species-specific schedule is not published.",
+    "Fry feeding frequency: Species-specific fry first foods and feeding intervals are unknown; do not invent a schedule.",
+    "Suitable food types: Mostly omnivorous per LDA83 database. Varied sinking foods with vegetable and suitable invertebrate components; exact natural diet/proportions unknown.",
+    "Feeding behaviour and method: Feed at the bottom near suitable shelters or grazing surfaces and observe actual intake.",
+    "Portion sizes: No measured species-specific ration is available. Start modestly and adjust to consumption and body condition.",
+    "Feeding access in community aquariums: Use multiple feeding points so subordinate fish can reach food without being excluded by dominant bottom-dwellers.",
+    "Leftover food and removal: Remove uneaten prepared/frozen foods promptly and siphon debris from caves, rocks and substrate.",
+    "Signs of underfeeding: Progressive thinning, hollow abdomen, poor growth, reduced activity or repeated failure to reach food.",
+    "Signs of overfeeding: Persistent leftovers, bloating, excess waste, fouled substrate or deteriorating water quality."
+  ]
+});
+
+FISH_RESEARCH_PROFILES["pleco-l225"] = createPlecoResearchDraft({
+  "id": "pleco-l225",
+  "reviewedOn": "2026-12-28",
+  "identification": "Big White-spot Bulldog Pleco — Dolichancistrus setosus (Boulenger, 1887), Loricariidae. L225 is the trade code; historic scientific combinations include Chaetostomus setosus and Lasiancistrus setosus. Keep those as scientific synonyms, not separate fish records.",
+  "adultSizeAndFootprint": "About 12 cm total length and 98.3 mm documented standard length; 60 cm aquarium baseline listed. Broad well-oxygenated bottom area with smooth stones and crevices.",
+  "originAndHabitat": "Río Fundación in Colombia's Magdalena drainage. Flowing freshwater habitat; exact microhabitat and seasonal chemistry incompletely documented.",
+  "waterAndStability": "22–27°C and pH 6.0–8.0. GH/KH/TDS unknown. Clean oxygen-rich water and good circulation.",
+  "flowOxygenSubstrate": "Steady current, high oxygenation, smooth stones, rock crevices and open bottom routes. Fine sand/smooth gravel; secure rockwork.",
+  "socialBehaviour": "Small groups recommended in specialist record; individual keeping possible. Aggression thresholds unknown; provide multiple retreats.",
+  "dietAndHealth": "Mostly vegetarian in L-number database. Offer biofilm/aufwuchs, vegetable-rich sinking foods and balanced prepared foods; avoid assuming algae alone is enough.",
+  "lifespanGrowthSourcing": "Captive lifespan/growth unknown. Males reportedly have longer pectoral fins; no body-size difference established. South African legal status unverified.",
+  "breeding": "Captive spawning, clutch, incubation, parental care and fry diet unknown.",
+  "communitySuitability": {
+    "verdict": "Conditional",
+    "reason": "Potentially suitable with peaceful fish that tolerate cooler flowing-water conditions; avoid pairing with warm-water plecos needing 26–30°C."
+  },
+  "southAfricaLegal": "Current South African import, possession, transport and invasive-species status for pleco-l225 has not been verified. Check current national and provincial requirements before acquisition or movement; trade availability is not proof of legality.",
+  "unresolved": [
+    "Confirm flow and natural diet from species-level studies.",
+    "Verify lifespan and growth.",
+    "Find captive breeding/fry observations.",
+    "Confirm sexing details.",
+    "Verify South African legal requirements."
+  ],
+  "sources": [
+    {
+      "label": "Welsfans — Dolichancistrus setosus L225",
+      "url": "https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=316"
+    }
+  ],
+  "feedingNotes": [
+    "Adult feeding frequency: Offer a modest daily feeding as a practical starting routine; species-specific feeding trials are not available.",
+    "Juvenile feeding frequency: Provide small meals daily while growing and verify that each juvenile reaches food; a species-specific schedule is not published.",
+    "Fry feeding frequency: Species-specific fry first foods and feeding intervals are unknown; do not invent a schedule.",
+    "Suitable food types: Mostly vegetarian in L-number database. Offer biofilm/aufwuchs, vegetable-rich sinking foods and balanced prepared foods; avoid assuming algae alone is enough.",
+    "Feeding behaviour and method: Feed at the bottom near suitable shelters or grazing surfaces and observe actual intake.",
+    "Portion sizes: No measured species-specific ration is available. Start modestly and adjust to consumption and body condition.",
+    "Feeding access in community aquariums: Use multiple feeding points so subordinate fish can reach food without being excluded by dominant bottom-dwellers.",
+    "Leftover food and removal: Remove uneaten prepared/frozen foods promptly and siphon debris from caves, rocks and substrate.",
+    "Signs of underfeeding: Progressive thinning, hollow abdomen, poor growth, reduced activity or repeated failure to reach food.",
+    "Signs of overfeeding: Persistent leftovers, bloating, excess waste, fouled substrate or deteriorating water quality."
+  ]
+});
+
+FISH_RESEARCH_PROFILES["pleco-l142"] = createPlecoResearchDraft({
+  "id": "pleco-l142",
+  "reviewedOn": "2026-12-28",
+  "identification": "Big White-spot Pleco — undescribed Baryancistrus sp. L142, Loricariidae. L142 and LDA33/LDA033 are the same trade identity. Tapajós drainage; not the Snowball Hypancistrus forms L102/L201/L471.",
+  "adultSizeAndFootprint": "About 25 cm standard length in specialist account; other sources report around 25 cm total length. Seriously Fish recommends at least 120 × 45 cm base. Adult suitability must not be judged by juvenile import size.",
+  "originAndHabitat": "Rio Tapajós, Pará, Brazil, apparently restricted to a short stretch between Itaituba and Pimental. Shallow, warm, fast-flowing rocky habitat.",
+  "waterAndStability": "Sources differ: about 25–30°C in some references and 27–32°C in Seriously Fish. pH 6.0–7.5; GH 2–12 dGH reported. KH/TDS unknown; keep warm, stable and oxygen-rich.",
+  "flowOxygenSubstrate": "Strong current, high oxygenation, robust filtration and smooth rocks for aufwuchs; open bottom and caves; careful waste management.",
+  "socialBehaviour": "Mature males can be highly intolerant of conspecifics; territoriality toward other Baryancistrus reported. Individual housing safest unless a very large system supports separated territories.",
+  "dietAndHealth": "Grazer preferring plant material, algae and diatoms, with some small invertebrates. Maintain biofilm/aufwuchs and supplement vegetable-rich sinking foods and suitable frozen invertebrates. Imported fish may arrive malnourished and refuse food.",
+  "lifespanGrowthSourcing": "Captive lifespan/growth unknown. L142/LDA33 one identity. Do not confuse with unrelated Snowball Hypancistrus. South African legal status unverified.",
+  "breeding": "Reliable L142-specific captive breeding and fry protocol not established.",
+  "communitySuitability": {
+    "verdict": "Conditional",
+    "reason": "Only in a large mature warm high-flow aquarium with robust peaceful tankmates; adult size and male territoriality rule out small/crowded tanks."
+  },
+  "southAfricaLegal": "Current South African import, possession, transport and invasive-species status for pleco-l142 has not been verified. Check current national and provincial requirements before acquisition or movement; trade availability is not proof of legality.",
+  "unresolved": [
+    "Resolve 25–30 vs 27–32°C temperature discrepancy.",
+    "Verify adult size and growth.",
+    "Establish GH/KH/TDS/nitrate limits.",
+    "Find breeding/fry evidence.",
+    "Verify South African legal requirements."
+  ],
+  "sources": [
+    {
+      "label": "Seriously Fish — Baryancistrus sp. L142",
+      "url": "https://www.seriouslyfish.com/species/baryancistrus-sp-l142/"
+    },
+    {
+      "label": "ScotCat — Baryancistrus sp. L142/LDA033",
+      "url": "https://www.scotcat.com/loricariidae/baryancistrus_lda33.htm"
+    },
+    {
+      "label": "Fauna Tropica — L142 habitat and diet",
+      "url": "https://www.faunatropica.eu/animals/fish/loricariidae/baryancistrus-sp-l142-lda33/"
+    }
+  ],
+  "feedingNotes": [
+    "Adult feeding frequency: Offer a modest daily feeding as a practical starting routine; species-specific feeding trials are not available.",
+    "Juvenile feeding frequency: Provide small meals daily while growing and verify that each juvenile reaches food; a species-specific schedule is not published.",
+    "Fry feeding frequency: Species-specific fry first foods and feeding intervals are unknown; do not invent a schedule.",
+    "Suitable food types: Grazer preferring plant material, algae and diatoms, with some small invertebrates. Maintain biofilm/aufwuchs and supplement vegetable-rich sinking foods and suitable frozen invertebrates. Imported fish may arrive malnourished and refuse food.",
+    "Feeding behaviour and method: Feed at the bottom near suitable shelters or grazing surfaces and observe actual intake.",
+    "Portion sizes: No measured species-specific ration is available. Start modestly and adjust to consumption and body condition.",
+    "Feeding access in community aquariums: Use multiple feeding points so subordinate fish can reach food without being excluded by dominant bottom-dwellers.",
+    "Leftover food and removal: Remove uneaten prepared/frozen foods promptly and siphon debris from caves, rocks and substrate.",
+    "Signs of underfeeding: Progressive thinning, hollow abdomen, poor growth, reduced activity or repeated failure to reach food.",
+    "Signs of overfeeding: Persistent leftovers, bloating, excess waste, fouled substrate or deteriorating water quality."
+  ]
+});

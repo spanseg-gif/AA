@@ -1077,12 +1077,12 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l004',
-  commonName: 'Angelicus Pleco (L004 / L005 / L028 / L073)',
+  commonName: 'Angelicus Pleco (L004 / L005)',
   scientificName: 'Hypancistrus sp.',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
   waterTypes: ['Freshwater'],
-  aliases: ["L004","L005","L028","L073","Angelicus Pleco"],
+  aliases: ["L004","L005","Angelicus Pleco"],
   batch: 18,
   status: 'Research candidate — not verified for stocking advice'},
 {
@@ -2899,7 +2899,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
   waterTypes: ['Freshwater'],
-  aliases: ["L219"],
+  aliases: ["L219","L323","L324"],
   batch: 28,
   status: 'Research candidate — not verified for stocking advice'},
 {
