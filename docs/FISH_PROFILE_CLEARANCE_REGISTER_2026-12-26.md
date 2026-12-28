@@ -1622,3 +1622,30 @@ Ten canonical identities now have common-name-first research drafts: Meta Hypost
 - Research batch: 10 profiles (L438–L443, L445–L448); L444 remains the existing alias and was not duplicated.
 - Image clearance: none added or claimed.
 
+ 
+## Pleco research batch — next ten outstanding canonical entries (28 December 2026)
+
+Ten existing pleco listings have been researched and connected to their existing catalogue IDs. No catalogue rows were added, removed or renamed:
+
+- **Adonis pleco** — Acanthicus adonis — acanthicus-adonis
+- **Anapu Cactus Pleco** — Pseudacanthicus sp. L375 — pleco-l375
+- **Anapu Oligancistrus** — L373, Oligancistrus/Spectracanthicus sp. — pleco-l373
+- **Anapu Panaqolus** — Panaqolus sp. L403 — pleco-l403
+- **Anapu Tiger Pleco** — Panaqolus sp. L374 — pleco-l374
+- **Orange-fin Pleco (L208)** — Ancistomus sp. — pleco-l208
+- **Ancistomus Pleco (L210)** — provisional Ancistomus/Ancistrini identity — pleco-l210
+- **Manacapuru Bristlenose** — Ancistrus sp. L148 — pleco-l148
+- **Rusty-edged Bristlenose** — Ancistrus sp. L149 — pleco-l149
+- **Cametá Bristlenose** — Ancistrus sp. L156 — pleco-l156
+
+Each profile contains the structured research fields, ten separate Feeding fields and a single References section at the bottom. Common names lead; scientific/provisional identities remain inside profiles. Missing species-specific evidence is marked unresolved rather than replaced with genus-level assumptions.
+
+Identity cautions:
+- L148 is retained as the Ancistrus Manacapuru form; a historical duplicate L148 assignment to a Chaetostoma form was declared invalid.
+- L373 is listed as Oligancistrus or Spectracanthicus in different specialist references; genus placement remains unresolved.
+- L403 and L374 remain separate Anapu Panaqolus identities. Juveniles may be indistinguishable; adult pattern and provenance matter.
+- L208 has a documented captive breeding account. L210 remains a separate L-number identity and must not inherit L208 care or breeding details.
+- Adonis Pleco adult-size sources differ markedly (about 61 cm versus 100 cm standard length); the profile flags the discrepancy and advises against ordinary home aquarium keeping.
+- L375 is reported to exceed 40 cm and needs a very large footprint.
+
+All ten are researched drafts, not completed care approvals or stocking recommendations. No new photographs or image licences were assigned or cleared. Catalogue count remains 821; this is a profile-only update. Build, deployment and live verification are pending.
