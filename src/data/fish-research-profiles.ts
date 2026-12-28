@@ -7494,3 +7494,540 @@ FISH_RESEARCH_PROFILES["pleco-l417"] = createPlecoResearchDraft({
     "Signs of overfeeding: Uneaten food, bloating, excess waste, fouled caves or deteriorating water quality."
   ]
 });
+
+// Pleco research batch L418–L427 — ten existing canonical identities, researched 28 December 2026.
+
+FISH_RESEARCH_PROFILES["pleco-l418"] = createPlecoResearchDraft({
+  "id": "pleco-l418",
+  "reviewedOn": "2026-12-28",
+  "identification": "Huallaga Titan Panaque — *Panaque cf. titan* L418, also traded as Shampupa or Gold Trim Panaque. The L-number form is considered probably conspecific with *Panaque titan*, but Aquarium Glaser and L-Welse retain “cf.” because the match is not fully established. Keep L418 as its own locality-linked catalogue identity.",
+  "adultSizeAndFootprint": "Specialist L-number records report over 40 cm total length and recommend an aquarium at least 200 cm long. *Panaque titan* descriptions report about 40 cm standard length, which is not the same measurement as total length. Plan for a very large, heavy-bodied fish and a substantial footprint; do not treat 40 cm SL as a 40 cm total-length maximum.",
+  "originAndHabitat": "L418 is associated with the Rio Tingo / Shampupa region of Peru in specialist aquarium records; trade literature uses the Huallaga locality. The formally described *P. titan* is known from the Napo drainage of Ecuador. This locality difference is one reason to retain the provisional “cf. titan” identification rather than assume all records are the same population.",
+  "waterAndStability": "Specialist L-number sources report about 24–29°C and pH 6–8. GH, KH and TDS targets are not established for L418. Maintain clean, stable, well-oxygenated water and strong biological filtration; large wood-eating panaques generate substantial waste.",
+  "flowOxygenSubstrate": "Provide a very large aquarium with firmly secured, abundant driftwood, heavy-duty filtration, high oxygenation and robust hardscape. The species is a strong fish and can displace unsecured décor. Exact flow velocity and substrate requirements are not quantified.",
+  "socialBehaviour": "Panaques are generally robust and can be territorial around wood and shelters. L418-specific group size and conspecific tolerance are not established. Do not assume it needs a shoal; provide multiple large retreats and feeding stations if kept with other bottom-dwellers.",
+  "dietAndHealth": "A specialist importer and L-number database identify L418 as a specialised wood-eating Panaque. Supply suitable driftwood continuously, alongside vegetable matter and accepted sinking foods; some animal foods may be used as supplements, not as a replacement for wood. Avoid describing algae wafers alone as a complete diet.",
+  "lifespanGrowthSourcing": "Reported to exceed 40 cm total length in L-number references. Captive lifespan and growth rate are not reliably quantified. L-Welse describes the form as rare in trade and records historic breeding attempts; do not infer current South African availability or captive-bred supply.",
+  "breeding": "L-Welse describes an aquarium spawning report in a large, one-ended clay tube, with wood conditioning and a seasonal-rain simulation suggested. Large males may be rough toward females; a multi-female arrangement is mentioned in that account. This is limited hobby evidence, not a validated routine breeding protocol. Egg and fry survival details remain uncertain.",
+  "communitySuitability": {
+    "verdict": "No",
+    "reason": "Not suitable for ordinary community aquariums: exceptional adult size, very high filtration and footprint demands, wood-dependent feeding and potential territorial behaviour require specialist-scale housing. This is a research assessment, not stocking approval."
+  },
+  "southAfricaLegal": "Current South African import, possession, transport and invasive-species status has not been checked. Verify applicable permits and legal sourcing before acquisition or movement; never release aquarium fish.",
+  "unresolved": [
+    "Verify adult maximum size and aquarium footprint with additional species-specific sources.",
+    "Confirm species-specific GH, KH, TDS and water-stability tolerances; do not substitute genus averages.",
+    "Complete species-specific captive health, quarantine and medication-sensitivity research.",
+    "Verify reproductive mode, breeding triggers, egg/young numbers, incubation, parental care and fry first foods.",
+    "Confirm current South African import, possession, transport and invasive-species requirements.",
+    "Verify source-population identity and captive-bred availability; no image clearance is implied."
+  ],
+  "sources": [
+    {
+      "label": "L-Welse — Panaque cf. titan L418",
+      "url": "https://www.l-welse.com/reviewpost/showproduct.php/product/905/"
+    },
+    {
+      "label": "Aquarium Glaser — Panaque cf. titan Shampupa L418",
+      "url": "https://www.aquariumglaser.de/en/10-catfishes/panaque-cf-titan-shampupa-l418-2/"
+    },
+    {
+      "label": "ScotCat — Panaque titan",
+      "url": "https://www.scotcat.com/loricariidae/panaque_titan.htm"
+    },
+    {
+      "label": "Lujan et al. (2010) — Revision of Panaque",
+      "url": "https://doi.org/10.1643/CI-09-037"
+    }
+  ],
+  "feedingNotes": [
+    "Adult feeding frequency: No measured L-number-specific schedule was verified. Use small measured meals appropriate to the fish's feeding ecology and body condition; adjust to water quality and observed intake.",
+    "Juvenile feeding frequency: No species-specific juvenile schedule was verified. Offer appropriately sized meals more frequently during active growth without leaving persistent leftovers.",
+    "Fry feeding frequency: No verified species-specific fry schedule or first-food protocol was found. Do not invent a feeding timetable.",
+    "Suitable food types: Use the species-specific diet described above. Where diet evidence is genus-level only, label it as such and keep the exact L-number proportions unresolved.",
+    "Feeding behaviour and method: Match food placement and timing to the fish's documented feeding zone and activity. Observe actual intake, especially for shy or nocturnal individuals.",
+    "Portion sizes: No measured ration is established for these L-number forms. Start conservatively, observe consumption and body condition, and adjust without persistent leftovers.",
+    "Feeding access in community aquariums: Check that each fish reaches food. Separate feeding points or species-focused housing may be necessary where larger or territorial bottom-dwellers dominate.",
+    "Leftover food and removal: Remove uneaten frozen and prepared foods promptly; siphon trapped organic waste and maintain filtration appropriate to the species' feeding load.",
+    "Signs of underfeeding: Progressive thinning, hollow abdomen, poor growth, reduced activity or repeated failure to reach food.",
+    "Signs of overfeeding: Persistent leftovers, bloating, excess waste, fouled substrate or deteriorating water quality."
+  ]
+});
+
+
+FISH_RESEARCH_PROFILES["pleco-l419"] = createPlecoResearchDraft({
+  "id": "pleco-l419",
+  "reviewedOn": "2026-12-28",
+  "identification": "Marabá Hypostomus — *Hypostomus* sp. L419, an undescribed L-number form from the lower Rio Tocantins near Marabá, Pará, Brazil. Retain the genus-level identification; no confirmed species name was found.",
+  "adultSizeAndFootprint": "L-Welse reports about 30 cm total length and recommends an aquarium from 150 cm long. Adult body mass and exact footprint are not documented; allow generous floor area and filtration for a large loricariid.",
+  "originAndHabitat": "Recorded from the lower Rio Tocantins around Marabá, Pará, Brazil. Exact microhabitat, substrate composition and seasonal habitat use are not established in the available L-number account.",
+  "waterAndStability": "L-Welse reports 25–29°C, pH 6–7.5, KH 0–5 and GH 0–10. These are specialist husbandry figures, not a complete experimentally established tolerance range. TDS is not reported. Prioritise stability, low nitrogen waste and oxygenation.",
+  "flowOxygenSubstrate": "A large, well-filtered aquarium with stable rockwork, robust shelters and open bottom area is appropriate. Species-specific current speed and substrate preference are not established; do not invent a high-flow requirement solely from its river origin.",
+  "socialBehaviour": "L419-specific group size, territoriality and conspecific behaviour are not adequately documented. Avoid assuming it is peaceful with all bottom-dwellers; provide space and monitor feeding competition as it grows.",
+  "dietAndHealth": "L-Welse describes broad acceptance of live, frozen and dry foods. A varied sinking omnivore diet can include quality prepared foods and suitable vegetable matter; exact wild diet proportions are not documented.",
+  "lifespanGrowthSourcing": "Reported to reach about 30 cm total length and to grow relatively quickly in the L-Welse account. Captive lifespan and reliable sex-specific size differences are not established. The catalogue identity remains *Hypostomus* sp.",
+  "breeding": "No reliable species-specific captive breeding protocol or egg/fry development record was located. Do not copy breeding details from other *Hypostomus* species.",
+  "communitySuitability": {
+    "verdict": "No",
+    "reason": "A fish reaching about 30 cm with a 150 cm recommended aquarium is not appropriate for a typical community tank. Its adult footprint and bioload require a large specialist setup."
+  },
+  "southAfricaLegal": "Current South African import, possession, transport and invasive-species status has not been verified. Check current requirements and provenance before acquisition; never release aquarium fish.",
+  "unresolved": [
+    "Verify adult maximum size and aquarium footprint with additional species-specific sources.",
+    "Confirm species-specific GH, KH, TDS and water-stability tolerances; do not substitute genus averages.",
+    "Complete species-specific captive health, quarantine and medication-sensitivity research.",
+    "Verify reproductive mode, breeding triggers, egg/young numbers, incubation, parental care and fry first foods.",
+    "Confirm current South African import, possession, transport and invasive-species requirements.",
+    "Verify source-population identity and captive-bred availability; no image clearance is implied."
+  ],
+  "sources": [
+    {
+      "label": "L-Welse — Hypostomus sp. L419",
+      "url": "https://www.l-welse.com/reviewpost/showproduct.php/product/1338"
+    },
+    {
+      "label": "DATZ 12/2008 — New L-numbers from the Rio Tocantins",
+      "url": "https://www.suedamerikafans.de/datz-122008-wels-presseschau/"
+    },
+    {
+      "label": "L-number list — Loricariidae",
+      "url": "https://aquafisher.org/en/haratsinovyie-ryibki/l-numbers-loricariidae/"
+    }
+  ],
+  "feedingNotes": [
+    "Adult feeding frequency: No measured L-number-specific schedule was verified. Use small measured meals appropriate to the fish's feeding ecology and body condition; adjust to water quality and observed intake.",
+    "Juvenile feeding frequency: No species-specific juvenile schedule was verified. Offer appropriately sized meals more frequently during active growth without leaving persistent leftovers.",
+    "Fry feeding frequency: No verified species-specific fry schedule or first-food protocol was found. Do not invent a feeding timetable.",
+    "Suitable food types: Use the species-specific diet described above. Where diet evidence is genus-level only, label it as such and keep the exact L-number proportions unresolved.",
+    "Feeding behaviour and method: Match food placement and timing to the fish's documented feeding zone and activity. Observe actual intake, especially for shy or nocturnal individuals.",
+    "Portion sizes: No measured ration is established for these L-number forms. Start conservatively, observe consumption and body condition, and adjust without persistent leftovers.",
+    "Feeding access in community aquariums: Check that each fish reaches food. Separate feeding points or species-focused housing may be necessary where larger or territorial bottom-dwellers dominate.",
+    "Leftover food and removal: Remove uneaten frozen and prepared foods promptly; siphon trapped organic waste and maintain filtration appropriate to the species' feeding load.",
+    "Signs of underfeeding: Progressive thinning, hollow abdomen, poor growth, reduced activity or repeated failure to reach food.",
+    "Signs of overfeeding: Persistent leftovers, bloating, excess waste, fouled substrate or deteriorating water quality."
+  ]
+});
+
+
+FISH_RESEARCH_PROFILES["pleco-l420"] = createPlecoResearchDraft({
+  "id": "pleco-l420",
+  "reviewedOn": "2026-12-28",
+  "identification": "Marabá Cactus Pleco — *Pseudacanthicus* sp. L420, a provisional L-number identity from the Marabá / Tucuruí reservoir area of the lower Rio Tocantins, Pará, Brazil. The original account cautions that the juvenile fish could represent the young form of another *Pseudacanthicus* from the same region. Do not assign a species name or merge it without diagnostic evidence.",
+  "adultSizeAndFootprint": "L-Welse reports approximately 40 cm total length and recommends an aquarium around 200 cm long. Because the original allocation was based on a young specimen and its adult identity has been questioned, treat the size and identity as provisional but plan for a very large fish.",
+  "originAndHabitat": "Associated with the area around Marabá and the Tucuruí reservoir, Pará, Brazil, in the lower Tocantins system. Exact collection microhabitat and the adult identity of the original juvenile are unresolved.",
+  "waterAndStability": "The L-Welse database summary reports approximately 26–30°C. A dependable L420-specific pH, GH, KH and TDS range was not established in the accessible record. Maintain stable, clean, highly oxygenated water; do not fill missing chemistry values from related cactus plecos.",
+  "flowOxygenSubstrate": "Requires a very large, strongly filtered aquarium with robust, stable shelters and open floor space. Species-specific flow speed and substrate are not documented. Large *Pseudacanthicus* should not be housed with fragile décor or cramped cave arrangements.",
+  "socialBehaviour": "Species-specific social data are limited. Large cactus plecos can be territorial; do not assume community compatibility. Provide substantial space and separate shelters, and monitor aggression and feeding access.",
+  "dietAndHealth": "Genus-level guidance supports a meaty, carnivorous diet with suitable frozen invertebrate foods and prepared sinking foods. Exact L420 wild diet and captive nutritional proportions are not established; avoid treating vegetable-only or wood-only diets as suitable.",
+  "lifespanGrowthSourcing": "The reported 40 cm size is a provisional L-number estimate. Adult growth, lifespan, and captive-bred availability are not verified. The L-Welse account says regular imports had ceased at the time of writing; this is not proof of current legal or local availability.",
+  "breeding": "No verified L420-specific captive breeding, egg count, incubation or fry-rearing protocol was found. Do not transfer breeding instructions from other *Pseudacanthicus* species.",
+  "communitySuitability": {
+    "verdict": "No",
+    "reason": "Potentially around 40 cm and requiring a roughly 200 cm aquarium, with uncertain adult identity and likely territorial needs. Not a routine community-aquarium fish."
+  },
+  "southAfricaLegal": "Current South African import, possession, transport and invasive-species status is unverified. Check current permits and lawful provenance before acquisition or movement; never release aquarium fish.",
+  "unresolved": [
+    "Verify adult maximum size and aquarium footprint with additional species-specific sources.",
+    "Confirm species-specific GH, KH, TDS and water-stability tolerances; do not substitute genus averages.",
+    "Complete species-specific captive health, quarantine and medication-sensitivity research.",
+    "Verify reproductive mode, breeding triggers, egg/young numbers, incubation, parental care and fry first foods.",
+    "Confirm current South African import, possession, transport and invasive-species requirements.",
+    "Verify source-population identity and captive-bred availability; no image clearance is implied."
+  ],
+  "sources": [
+    {
+      "label": "L-Welse — Pseudacanthicus sp. L420",
+      "url": "https://www.l-welse.com/reviewpost/showproduct.php/product/1339"
+    },
+    {
+      "label": "DATZ 12/2008 — New L-numbers from the Rio Tocantins",
+      "url": "https://www.suedamerikafans.de/datz-122008-wels-presseschau/"
+    },
+    {
+      "label": "L-number list — Loricariidae",
+      "url": "https://aquafisher.org/en/haratsinovyie-ryibki/l-numbers-loricariidae/"
+    }
+  ],
+  "feedingNotes": [
+    "Adult feeding frequency: No measured L-number-specific schedule was verified. Use small measured meals appropriate to the fish's feeding ecology and body condition; adjust to water quality and observed intake.",
+    "Juvenile feeding frequency: No species-specific juvenile schedule was verified. Offer appropriately sized meals more frequently during active growth without leaving persistent leftovers.",
+    "Fry feeding frequency: No verified species-specific fry schedule or first-food protocol was found. Do not invent a feeding timetable.",
+    "Suitable food types: Use the species-specific diet described above. Where diet evidence is genus-level only, label it as such and keep the exact L-number proportions unresolved.",
+    "Feeding behaviour and method: Match food placement and timing to the fish's documented feeding zone and activity. Observe actual intake, especially for shy or nocturnal individuals.",
+    "Portion sizes: No measured ration is established for these L-number forms. Start conservatively, observe consumption and body condition, and adjust without persistent leftovers.",
+    "Feeding access in community aquariums: Check that each fish reaches food. Separate feeding points or species-focused housing may be necessary where larger or territorial bottom-dwellers dominate.",
+    "Leftover food and removal: Remove uneaten frozen and prepared foods promptly; siphon trapped organic waste and maintain filtration appropriate to the species' feeding load.",
+    "Signs of underfeeding: Progressive thinning, hollow abdomen, poor growth, reduced activity or repeated failure to reach food.",
+    "Signs of overfeeding: Persistent leftovers, bloating, excess waste, fouled substrate or deteriorating water quality."
+  ]
+});
+
+
+FISH_RESEARCH_PROFILES["pleco-l421"] = createPlecoResearchDraft({
+  "id": "pleco-l421",
+  "reviewedOn": "2026-12-28",
+  "identification": "Inhuçu Bristlenose — *Ancistrus* sp. L421, an undescribed bristlenose from the Rio Inhuçu, Ceará, northeastern Brazil. It has a dark grey-brown body with cream spots and a pale underside. Adult males develop relatively long, mostly unbranched head tentacles. Keep L421 distinct from other spotted *Ancistrus* forms.",
+  "adultSizeAndFootprint": "Ancistrus.at reports approximately 10–12 cm; L-Welse gives a less certain 12–15 cm. These estimates conflict, so retain an approximate 10–15 cm planning range rather than presenting a precise maximum. Ancistrus.at suggests a 60 cm aquarium; the more conservative L-Welse recommendation is 80 cm.",
+  "originAndHabitat": "Recorded from the Rio Inhuçu in Ceará, northeastern Brazil. The species-level microhabitat, flow measurements and seasonal conditions are not fully described in the available sources.",
+  "waterAndStability": "Ancistrus.at reports 24–28°C and pH 6–8.5, with conductivity below 450 µS/cm; L-Welse reports 24–28°C and pH 6–7. Treat the narrower overlapping range as a reported husbandry guide, not a laboratory-defined tolerance. GH, KH and TDS remain unverified.",
+  "flowOxygenSubstrate": "Provide clean, oxygenated water, wood and sheltered resting places, with gentle-to-moderate circulation. Exact substrate and flow preferences are not quantified for L421. Use smooth sand or fine gravel and avoid sharp décor around the underside and barbels.",
+  "socialBehaviour": "Specialist accounts describe the fish as generally compatible with other aquarium inhabitants. Species-specific group size and conspecific tolerance are not quantified. Adult males may compete for caves; provide multiple suitable retreats and adequate bottom area.",
+  "dietAndHealth": "As an *Ancistrus*, provide a varied omnivorous diet with vegetable-based sinking foods, biofilm and suitable supplemental frozen/live foods. The L421-specific proportions are not established; do not assume algae alone is sufficient.",
+  "lifespanGrowthSourcing": "IUCN status is listed as Not Evaluated by Ancistrus.at. Captive lifespan and growth curve are not established. Male head tentacles and body form are described, but do not infer sex-specific adult size from appearance.",
+  "breeding": "Species-specific captive breeding detail is limited. *Ancistrus* are generally cave-spawning catfish, but L421 egg number, incubation time, fry first foods and parental-care details were not verified; mark those fields unresolved rather than importing a complete generic protocol.",
+  "communitySuitability": {
+    "verdict": "Conditional",
+    "reason": "Potentially suitable only in a mature, well-maintained freshwater aquarium with adequate floor space, shelter and feeding access. Confirm adult size, cave competition and tankmate compatibility; this draft is not stocking approval."
+  },
+  "southAfricaLegal": "Current South African import, possession, transport and invasive-species status has not been verified. Confirm lawful provenance before acquisition; never release aquarium fish.",
+  "unresolved": [
+    "Verify adult maximum size and aquarium footprint with additional species-specific sources.",
+    "Confirm species-specific GH, KH, TDS and water-stability tolerances; do not substitute genus averages.",
+    "Complete species-specific captive health, quarantine and medication-sensitivity research.",
+    "Verify reproductive mode, breeding triggers, egg/young numbers, incubation, parental care and fry first foods.",
+    "Confirm current South African import, possession, transport and invasive-species requirements.",
+    "Verify source-population identity and captive-bred availability; no image clearance is implied."
+  ],
+  "sources": [
+    {
+      "label": "Ancistrus.at — Ancistrus sp. L421",
+      "url": "https://www.ancistrus.at/en/ancistrus/ancistrus-sp-l421/"
+    },
+    {
+      "label": "L-Welse — Ancistrus sp. L421",
+      "url": "https://www.l-welse.com/reviewpost/showproduct.php/product/1370"
+    },
+    {
+      "label": "L-number list — Loricariidae",
+      "url": "https://aquafisher.org/en/haratsinovyie-ryibki/l-numbers-loricariidae/"
+    }
+  ],
+  "feedingNotes": [
+    "Adult feeding frequency: No measured L-number-specific schedule was verified. Use small measured meals appropriate to the fish's feeding ecology and body condition; adjust to water quality and observed intake.",
+    "Juvenile feeding frequency: No species-specific juvenile schedule was verified. Offer appropriately sized meals more frequently during active growth without leaving persistent leftovers.",
+    "Fry feeding frequency: No verified species-specific fry schedule or first-food protocol was found. Do not invent a feeding timetable.",
+    "Suitable food types: Use the species-specific diet described above. Where diet evidence is genus-level only, label it as such and keep the exact L-number proportions unresolved.",
+    "Feeding behaviour and method: Match food placement and timing to the fish's documented feeding zone and activity. Observe actual intake, especially for shy or nocturnal individuals.",
+    "Portion sizes: No measured ration is established for these L-number forms. Start conservatively, observe consumption and body condition, and adjust without persistent leftovers.",
+    "Feeding access in community aquariums: Check that each fish reaches food. Separate feeding points or species-focused housing may be necessary where larger or territorial bottom-dwellers dominate.",
+    "Leftover food and removal: Remove uneaten frozen and prepared foods promptly; siphon trapped organic waste and maintain filtration appropriate to the species' feeding load.",
+    "Signs of underfeeding: Progressive thinning, hollow abdomen, poor growth, reduced activity or repeated failure to reach food.",
+    "Signs of overfeeding: Persistent leftovers, bloating, excess waste, fouled substrate or deteriorating water quality."
+  ]
+});
+
+
+FISH_RESEARCH_PROFILES["pleco-l422"] = createPlecoResearchDraft({
+  "id": "pleco-l422",
+  "reviewedOn": "2026-12-28",
+  "identification": "Xavante Stream Pleco — *Hopliancistrus xavante*, associated with the L422 trade identity. The 2021 taxonomic revision formally described *H. xavante* as a valid species from tributaries of the upper Rio Xingu basin. It is diagnosed by thick skin covering the nuchal plate, large white spots on the trunk and fins, and five branched anal-fin rays. The historic L422 locality label should not override the published taxonomic treatment.",
+  "adultSizeAndFootprint": "The taxonomic revision includes examined specimens around 11–12 cm standard length; standard length is not total length. A reliable maximum total length and validated aquarium minimum were not established in the sources checked. Provide a roomy, well-oxygenated aquarium with substantial rock surface and refuges; do not convert specimen SL directly to a tank-size claim.",
+  "originAndHabitat": "The formal revision places *H. xavante* in tributaries of the upper Rio Xingu basin. Older L-number listings associate L422 with Rio da Paz, an eastern tributary of the Xingu. These are compatible basin-level records, but exact trade-source locality should still be checked.",
+  "waterAndStability": "No robust species-specific aquarium temperature, pH, GH, KH or TDS target was established from the formal description. Do not present generic Xingu stream conditions as proven captive targets. Maintain stable, clean, oxygen-rich freshwater and avoid abrupt changes.",
+  "flowOxygenSubstrate": "The genus is associated with flowing rocky rivers and rapids. A stream-style setup with high oxygenation, strong circulation, stable rounded stones and protected crevices is a reasonable habitat-based design inference, not a measured L422 flow prescription. Provide secure shelters and prevent rock collapse.",
+  "socialBehaviour": "Species-specific group size, territoriality and conspecific tolerance are not established by the taxonomic paper. Provide multiple retreats and adequate space; observe competition at feeding and shelter sites.",
+  "dietAndHealth": "The formal revision is taxonomic, not a captive feeding study. Species-specific diet composition is unresolved. Offer a varied sinking diet appropriate to a small loricariid and observe acceptance; do not claim it is exclusively algae-eating or wood-eating without evidence.",
+  "lifespanGrowthSourcing": "The species was formally described in 2021. Captive lifespan, growth rate and commercial captive-bred proportion are not established. Conservation status and South African legal status require separate current checks.",
+  "breeding": "No species-specific captive breeding protocol, egg count, incubation period or fry-rearing method was established in the formal taxonomic source. Do not infer cave-spawning details from other loricariids.",
+  "communitySuitability": {
+    "verdict": "Not assessed",
+    "reason": "The formal identity is established, but species-specific captive care, adult maximum size, social requirements and breeding evidence are insufficient to give a responsible community-suitability verdict."
+  },
+  "southAfricaLegal": "Current South African import, possession, transport and invasive-species status has not been verified. Confirm lawful provenance and current requirements before acquisition; never release aquarium fish.",
+  "unresolved": [
+    "Verify adult maximum size and aquarium footprint with additional species-specific sources.",
+    "Confirm species-specific GH, KH, TDS and water-stability tolerances; do not substitute genus averages.",
+    "Complete species-specific captive health, quarantine and medication-sensitivity research.",
+    "Verify reproductive mode, breeding triggers, egg/young numbers, incubation, parental care and fry first foods.",
+    "Confirm current South African import, possession, transport and invasive-species requirements.",
+    "Verify source-population identity and captive-bred availability; no image clearance is implied."
+  ],
+  "sources": [
+    {
+      "label": "de Oliveira et al. (2021) — Taxonomic revision of Hopliancistrus",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7817055/"
+    },
+    {
+      "label": "Aquafisher — L-number list for Loricariidae",
+      "url": "https://aquafisher.org/en/haratsinovyie-ryibki/l-numbers-loricariidae/"
+    }
+  ],
+  "feedingNotes": [
+    "Adult feeding frequency: No measured L-number-specific schedule was verified. Use small measured meals appropriate to the fish's feeding ecology and body condition; adjust to water quality and observed intake.",
+    "Juvenile feeding frequency: No species-specific juvenile schedule was verified. Offer appropriately sized meals more frequently during active growth without leaving persistent leftovers.",
+    "Fry feeding frequency: No verified species-specific fry schedule or first-food protocol was found. Do not invent a feeding timetable.",
+    "Suitable food types: Use the species-specific diet described above. Where diet evidence is genus-level only, label it as such and keep the exact L-number proportions unresolved.",
+    "Feeding behaviour and method: Match food placement and timing to the fish's documented feeding zone and activity. Observe actual intake, especially for shy or nocturnal individuals.",
+    "Portion sizes: No measured ration is established for these L-number forms. Start conservatively, observe consumption and body condition, and adjust without persistent leftovers.",
+    "Feeding access in community aquariums: Check that each fish reaches food. Separate feeding points or species-focused housing may be necessary where larger or territorial bottom-dwellers dominate.",
+    "Leftover food and removal: Remove uneaten frozen and prepared foods promptly; siphon trapped organic waste and maintain filtration appropriate to the species' feeding load.",
+    "Signs of underfeeding: Progressive thinning, hollow abdomen, poor growth, reduced activity or repeated failure to reach food.",
+    "Signs of overfeeding: Persistent leftovers, bloating, excess waste, fouled substrate or deteriorating water quality."
+  ]
+});
+
+
+FISH_RESEARCH_PROFILES["pleco-l423"] = createPlecoResearchDraft({
+  "id": "pleco-l423",
+  "reviewedOn": "2026-12-28",
+  "identification": "Portel Bristlenose — *Ancistrus* sp. L423, an undescribed small bristlenose associated with the Portel / Rio Pará region of Pará, Brazil. Specialist records describe a brown body with small pale spots, slightly greenish head spots and reddish-brown margins on unpaired fins. Retain L423 as a distinct identity from the nearby L421 Inhuçu Bristlenose.",
+  "adultSizeAndFootprint": "Ancistrus.at reports approximately 8–10 cm; L-Welse gives about 10 cm. A 60–80 cm aquarium is suggested across specialist accounts. These are hobby recommendations, not experimentally established minimums.",
+  "originAndHabitat": "Associated with the Portel region of Pará, Brazil. L-number sources also identify the Rio Inhuçu as a collection locality; preserve this locality inconsistency in the profile rather than silently choosing one.",
+  "waterAndStability": "Ancistrus.at reports 25–29°C, pH 5.5–7.5 and conductivity below 450 µS/cm. L-Welse reports 26–29°C and pH 5.5–7.5. GH, KH and TDS are not established. Keep water clean, stable and oxygenated.",
+  "flowOxygenSubstrate": "Provide sheltered bottom areas, wood, caves and clean, oxygenated water. Specialist records indicate a moderate current rating; exact flow speed and substrate particle size are not measured. Avoid sharp substrate and unstable rockwork.",
+  "socialBehaviour": "L-Welse describes L423 as calm and compatible with other aquarium inhabitants. Group size and male-to-male tolerance are not established. Provide more than one cave where multiple bottom-dwellers are present.",
+  "dietAndHealth": "A varied Ancistrus-style omnivorous diet is appropriate as a cautious starting point: vegetable-based sinking foods, biofilm and occasional suitable frozen/live foods. Exact L423 wild diet and nutrient proportions remain unverified.",
+  "lifespanGrowthSourcing": "Reported around 8–10 cm. Ancistrus.at lists the species as Not Evaluated by IUCN. Captive lifespan and growth curve are not verified. Do not infer a male/female size difference from tentacles or body shape.",
+  "breeding": "Species-specific L423 breeding data were not sufficiently verified. Although cave spawning is common in *Ancistrus*, do not claim L423-specific clutch size, incubation or fry care without direct evidence.",
+  "communitySuitability": {
+    "verdict": "Conditional",
+    "reason": "Potentially manageable in a mature freshwater aquarium with adequate shelter, clean water and reliable feeding. Keep conditional until tank size, adult social behaviour and tankmate fit are assessed; this draft is not stocking approval."
+  },
+  "southAfricaLegal": "Current South African import, possession, transport and invasive-species status is unverified. Check legal provenance before acquisition; never release aquarium fish.",
+  "unresolved": [
+    "Verify adult maximum size and aquarium footprint with additional species-specific sources.",
+    "Confirm species-specific GH, KH, TDS and water-stability tolerances; do not substitute genus averages.",
+    "Complete species-specific captive health, quarantine and medication-sensitivity research.",
+    "Verify reproductive mode, breeding triggers, egg/young numbers, incubation, parental care and fry first foods.",
+    "Confirm current South African import, possession, transport and invasive-species requirements.",
+    "Verify source-population identity and captive-bred availability; no image clearance is implied."
+  ],
+  "sources": [
+    {
+      "label": "Ancistrus.at — Ancistrus sp. L423",
+      "url": "https://www.ancistrus.at/ancistrus/ancistrus-sp-l423/"
+    },
+    {
+      "label": "L-Welse — Ancistrus sp. L423",
+      "url": "https://www.l-welse.com/reviewpost/showproduct.php/product/1421"
+    },
+    {
+      "label": "Aquafisher — L-number list for Loricariidae",
+      "url": "https://aquafisher.org/en/haratsinovyie-ryibki/l-numbers-loricariidae/"
+    }
+  ],
+  "feedingNotes": [
+    "Adult feeding frequency: No measured L-number-specific schedule was verified. Use small measured meals appropriate to the fish's feeding ecology and body condition; adjust to water quality and observed intake.",
+    "Juvenile feeding frequency: No species-specific juvenile schedule was verified. Offer appropriately sized meals more frequently during active growth without leaving persistent leftovers.",
+    "Fry feeding frequency: No verified species-specific fry schedule or first-food protocol was found. Do not invent a feeding timetable.",
+    "Suitable food types: Use the species-specific diet described above. Where diet evidence is genus-level only, label it as such and keep the exact L-number proportions unresolved.",
+    "Feeding behaviour and method: Match food placement and timing to the fish's documented feeding zone and activity. Observe actual intake, especially for shy or nocturnal individuals.",
+    "Portion sizes: No measured ration is established for these L-number forms. Start conservatively, observe consumption and body condition, and adjust without persistent leftovers.",
+    "Feeding access in community aquariums: Check that each fish reaches food. Separate feeding points or species-focused housing may be necessary where larger or territorial bottom-dwellers dominate.",
+    "Leftover food and removal: Remove uneaten frozen and prepared foods promptly; siphon trapped organic waste and maintain filtration appropriate to the species' feeding load.",
+    "Signs of underfeeding: Progressive thinning, hollow abdomen, poor growth, reduced activity or repeated failure to reach food.",
+    "Signs of overfeeding: Persistent leftovers, bloating, excess waste, fouled substrate or deteriorating water quality."
+  ]
+});
+
+
+FISH_RESEARCH_PROFILES["pleco-l424"] = createPlecoResearchDraft({
+  "id": "pleco-l424",
+  "reviewedOn": "2026-12-28",
+  "identification": "Portel Peckoltia — *Ancistomus cf. feldbergae* L424. Specialist taxonomy places this L-number in *Ancistomus*; older records used *Peckoltia feldbergae* or *Hemiancistrus*. Keep the “cf.” qualifier because the L-number identity remains conservatively provisional. The specialist common name “Sabaj’s leopard pleco” is an alternative label, not a separate listing.",
+  "adultSizeAndFootprint": "ScotCat and L-Welse report about 20 cm total length; L-Welse recommends an aquarium around 150 cm long. Provide generous bottom area, caves and filtration appropriate to a medium-large loricariid.",
+  "originAndHabitat": "Recorded from the Rio Pará near Portel, Pará, Brazil. The exact microhabitat is not described in detail in the sources checked.",
+  "waterAndStability": "ScotCat reports 25–29°C and pH 6.0–7.5; L-Welse reports 26–30°C and pH 5–7. GH, KH and TDS are not established. These source differences should remain visible; maintain stable, clean, oxygenated water rather than averaging the ranges into a false precision.",
+  "flowOxygenSubstrate": "Provide a roomy aquarium with stable caves, wood and rockwork, moderate-to-good oxygenation and open bottom space. Species-specific current velocity and substrate are not quantified.",
+  "socialBehaviour": "ScotCat describes the fish as peaceful with aquarium inhabitants. L-Welse also describes it as calm. Exact group size and conspecific territoriality are not established; cave competition should still be monitored.",
+  "dietAndHealth": "ScotCat describes it as omnivorous, accepting vegetable foods, tablets and pellets, insect larvae, zooplankton and soft wood. Provide varied sinking foods and suitable plant matter; avoid a single-food diet.",
+  "lifespanGrowthSourcing": "Reported about 20 cm total length. Sex differences are described in specialist accounts: mature males develop stronger odontodes on pectoral spines and body, while females are broader through the abdomen. Do not convert this into a sex-specific size claim.",
+  "breeding": "ScotCat identifies it as a cave spawner. L-Welse describes male guarding of the clutch and use of a suitable cave; a breeding account mentions live/frozen conditioning foods and increased flow/water changes as possible triggers. Exact egg count, incubation and fry survival data remain unverified.",
+  "communitySuitability": {
+    "verdict": "Conditional",
+    "reason": "Its reported peaceful temperament supports possible community housing, but the adult size and 150 cm tank recommendation make it unsuitable for small aquariums. Compatibility depends on adequate floor area, cave access and water conditions."
+  },
+  "southAfricaLegal": "Current South African import, possession, transport and invasive-species status has not been verified. Check current requirements and lawful sourcing before acquisition; never release aquarium fish.",
+  "unresolved": [
+    "Verify adult maximum size and aquarium footprint with additional species-specific sources.",
+    "Confirm species-specific GH, KH, TDS and water-stability tolerances; do not substitute genus averages.",
+    "Complete species-specific captive health, quarantine and medication-sensitivity research.",
+    "Verify reproductive mode, breeding triggers, egg/young numbers, incubation, parental care and fry first foods.",
+    "Confirm current South African import, possession, transport and invasive-species requirements.",
+    "Verify source-population identity and captive-bred availability; no image clearance is implied."
+  ],
+  "sources": [
+    {
+      "label": "ScotCat — Ancistomus sp. L424",
+      "url": "https://www.scotcat.com/loricariidae/ancistomus_sp_l424.htm"
+    },
+    {
+      "label": "L-Welse — Ancistomus cf. feldbergae L424",
+      "url": "https://www.l-welse.com/reviewpost/showproduct.php/product/1422/cat/35"
+    },
+    {
+      "label": "Armbruster et al. (2015) — Ancistomus generic revision",
+      "url": "https://doi.org/10.11646/zootaxa.3986.4.1"
+    }
+  ],
+  "feedingNotes": [
+    "Adult feeding frequency: No measured L-number-specific schedule was verified. Use small measured meals appropriate to the fish's feeding ecology and body condition; adjust to water quality and observed intake.",
+    "Juvenile feeding frequency: No species-specific juvenile schedule was verified. Offer appropriately sized meals more frequently during active growth without leaving persistent leftovers.",
+    "Fry feeding frequency: No verified species-specific fry schedule or first-food protocol was found. Do not invent a feeding timetable.",
+    "Suitable food types: Use the species-specific diet described above. Where diet evidence is genus-level only, label it as such and keep the exact L-number proportions unresolved.",
+    "Feeding behaviour and method: Match food placement and timing to the fish's documented feeding zone and activity. Observe actual intake, especially for shy or nocturnal individuals.",
+    "Portion sizes: No measured ration is established for these L-number forms. Start conservatively, observe consumption and body condition, and adjust without persistent leftovers.",
+    "Feeding access in community aquariums: Check that each fish reaches food. Separate feeding points or species-focused housing may be necessary where larger or territorial bottom-dwellers dominate.",
+    "Leftover food and removal: Remove uneaten frozen and prepared foods promptly; siphon trapped organic waste and maintain filtration appropriate to the species' feeding load.",
+    "Signs of underfeeding: Progressive thinning, hollow abdomen, poor growth, reduced activity or repeated failure to reach food.",
+    "Signs of overfeeding: Persistent leftovers, bloating, excess waste, fouled substrate or deteriorating water quality."
+  ]
+});
+
+
+FISH_RESEARCH_PROFILES["pleco-l425"] = createPlecoResearchDraft({
+  "id": "pleco-l425",
+  "reviewedOn": "2026-12-28",
+  "identification": "Maquía Tiger Panaqolus — *Panaqolus* sp. L425, also called Zebra Pleco Maquía or New Zebra Rio Maquía in hobby references. It is an undescribed L-number form from the Rio Maquía, a tributary of the Rio Ucayali in Peru. Do not assign it to *Panaqolus albomaculatus* or another described species on pattern alone.",
+  "adultSizeAndFootprint": "L-Welse reports about 12 cm and recommends an aquarium around 100 cm long. Provide a substantial bottom footprint, wood and multiple retreats; exact adult maximum and captive growth curve remain uncertain.",
+  "originAndHabitat": "Recorded from the Rio Maquía, a tributary of the Rio Ucayali in Peru. Exact habitat measurements and seasonal chemistry are not available in the source account.",
+  "waterAndStability": "A reliable L425-specific temperature, pH, GH, KH and TDS range was not found in the accessible source. Do not copy a neighbouring L426 or described Panaqolus range. Maintain stable, clean, oxygenated freshwater and monitor the fish closely during acclimation.",
+  "flowOxygenSubstrate": "Provide a well-filtered aquarium with abundant wood, caves and fine substrate. Moderate-to-strong circulation and high oxygenation are reasonable husbandry considerations for a riverine loricariid, but a quantified L425 current requirement is not verified.",
+  "socialBehaviour": "L-Welse describes L425 as territorial toward conspecifics and other catfish, with some keepers reporting stronger aggression than others. Provide multiple separated shelters and do not assume it will tolerate other bottom-dwellers. Group size is not established.",
+  "dietAndHealth": "A Panaqolus-style wood-containing diet is a cautious genus-level starting point, but L425-specific feeding studies are lacking. Supply suitable driftwood, vegetable-based sinking foods and modest supplemental frozen foods; monitor body condition and waste.",
+  "lifespanGrowthSourcing": "Reported around 12 cm. Mature males are described as more compact and robust, with longer interopercular odontodes; females are reportedly smaller. This is a specialist account, not a robust measured sexual-size dataset. Captive lifespan and conservation status are not verified.",
+  "breeding": "No reliable L425 captive breeding protocol was found. L-Welse notes no consistent agreement on aggression; egg laying, cave use, clutch size, incubation and fry care remain unverified for this identity.",
+  "communitySuitability": {
+    "verdict": "Conditional",
+    "reason": "Adult size is moderate, but reported territoriality—especially toward other bottom-dwelling catfish—makes community suitability dependent on a spacious aquarium, cave layout and carefully selected tankmates. Avoid pairing with similarly shaped or competing plecos without a compatibility assessment."
+  },
+  "southAfricaLegal": "Current South African import, possession, transport and invasive-species status is unverified. Confirm lawful provenance and current requirements before acquisition; never release aquarium fish.",
+  "unresolved": [
+    "Verify adult maximum size and aquarium footprint with additional species-specific sources.",
+    "Confirm species-specific GH, KH, TDS and water-stability tolerances; do not substitute genus averages.",
+    "Complete species-specific captive health, quarantine and medication-sensitivity research.",
+    "Verify reproductive mode, breeding triggers, egg/young numbers, incubation, parental care and fry first foods.",
+    "Confirm current South African import, possession, transport and invasive-species requirements.",
+    "Verify source-population identity and captive-bred availability; no image clearance is implied."
+  ],
+  "sources": [
+    {
+      "label": "L-Welse — Panaqolus sp. L425",
+      "url": "https://www.l-welse.com/reviewpost/showproduct.php/product/1397"
+    },
+    {
+      "label": "Aquafisher — L-number list for Loricariidae",
+      "url": "https://aquafisher.org/en/haratsinovyie-ryibki/l-numbers-loricariidae/"
+    }
+  ],
+  "feedingNotes": [
+    "Adult feeding frequency: No measured L-number-specific schedule was verified. Use small measured meals appropriate to the fish's feeding ecology and body condition; adjust to water quality and observed intake.",
+    "Juvenile feeding frequency: No species-specific juvenile schedule was verified. Offer appropriately sized meals more frequently during active growth without leaving persistent leftovers.",
+    "Fry feeding frequency: No verified species-specific fry schedule or first-food protocol was found. Do not invent a feeding timetable.",
+    "Suitable food types: Use the species-specific diet described above. Where diet evidence is genus-level only, label it as such and keep the exact L-number proportions unresolved.",
+    "Feeding behaviour and method: Match food placement and timing to the fish's documented feeding zone and activity. Observe actual intake, especially for shy or nocturnal individuals.",
+    "Portion sizes: No measured ration is established for these L-number forms. Start conservatively, observe consumption and body condition, and adjust without persistent leftovers.",
+    "Feeding access in community aquariums: Check that each fish reaches food. Separate feeding points or species-focused housing may be necessary where larger or territorial bottom-dwellers dominate.",
+    "Leftover food and removal: Remove uneaten frozen and prepared foods promptly; siphon trapped organic waste and maintain filtration appropriate to the species' feeding load.",
+    "Signs of underfeeding: Progressive thinning, hollow abdomen, poor growth, reduced activity or repeated failure to reach food.",
+    "Signs of overfeeding: Persistent leftovers, bloating, excess waste, fouled substrate or deteriorating water quality."
+  ]
+});
+
+
+FISH_RESEARCH_PROFILES["pleco-l426"] = createPlecoResearchDraft({
+  "id": "pleco-l426",
+  "reviewedOn": "2026-12-28",
+  "identification": "Marañón Spotted Panaqolus — *Panaqolus* sp. L426, traded as Pleco Chava. It is recorded from the Rio Maquía / Rio Marañón region of Peru. It resembles *Panaqolus albomaculatus* but is treated as a separate L-number form; sources note smaller spots and a somewhat different head/eye profile. Do not relabel it as the described species.",
+  "adultSizeAndFootprint": "Specialist aquarium references report about 15 cm total length and recommend an aquarium around 90 cm or longer. Another source describes the similar *P. albomaculatus* at 13–15 cm; do not use that species account as proof of L426's exact maximum.",
+  "originAndHabitat": "Reported from the Rio Maquía and Rio Marañón in Peru. Exact collection locality and habitat conditions need further verification; the locality names are not interchangeable without specimen-level provenance.",
+  "waterAndStability": "A specialist aquarium profile reports 25–29°C and pH 6–7.5. GH, KH and TDS are not established. Keep water stable, clean and oxygenated, with strong biological filtration because wood-based feeding increases organic waste.",
+  "flowOxygenSubstrate": "Provide driftwood, fine substrate, caves and multiple hiding places. The specialist profile recommends strong circulation and good filtration; avoid sharp substrate and unstable rocks. Exact current velocity is not quantified.",
+  "socialBehaviour": "Reported as mainly nocturnal and generally peaceful toward other fish, but males may defend territory against other males of the same form. Provide separate retreats and watch for feeding exclusion. Minimum group size is not established.",
+  "dietAndHealth": "The specialist profile describes a wood-eating fish that accepts varied aquarium foods, with a substantial green/vegetable component and some frozen food. Keep suitable wood available; provide varied sinking foods and monitor waste production.",
+  "lifespanGrowthSourcing": "Reported about 15 cm total length. Mature males are described as broader-headed and more heavily covered with odontodes; females are less robust. Captive lifespan and exact growth rate are not verified. IUCN status is listed as Not Assessed in the aquarium profile.",
+  "breeding": "No confirmed captive breeding reports were found in the checked profile. Cave/substrate spawning is presented only as a likely genus-level inference, not a verified L426 protocol. Egg number, incubation, fry first foods and parental care remain unresolved.",
+  "communitySuitability": {
+    "verdict": "Conditional",
+    "reason": "Potentially manageable in a well-filtered freshwater aquarium with wood, caves and enough floor area, but adult size and male territoriality require careful tankmate selection. Do not combine with competing male plecos without adequate separation."
+  },
+  "southAfricaLegal": "Current South African import, possession, transport and invasive-species status has not been verified. Confirm legal sourcing before acquisition or movement; never release aquarium fish.",
+  "unresolved": [
+    "Verify adult maximum size and aquarium footprint with additional species-specific sources.",
+    "Confirm species-specific GH, KH, TDS and water-stability tolerances; do not substitute genus averages.",
+    "Complete species-specific captive health, quarantine and medication-sensitivity research.",
+    "Verify reproductive mode, breeding triggers, egg/young numbers, incubation, parental care and fry first foods.",
+    "Confirm current South African import, possession, transport and invasive-species requirements.",
+    "Verify source-population identity and captive-bred availability; no image clearance is implied."
+  ],
+  "sources": [
+    {
+      "label": "Zoopet — Panaqolus sp. L426",
+      "url": "https://www.zoopet.com/fiskar/fisk.php?NR=1695"
+    },
+    {
+      "label": "Aquafisher — L-number list for Loricariidae",
+      "url": "https://aquafisher.org/en/haratsinovyie-ryibki/l-numbers-loricariidae/"
+    },
+    {
+      "label": "AquaInfo — Panaqolus albomaculatus (comparison only)",
+      "url": "https://aquainfo.nl/en/article/panaqolus-albomaculatus/"
+    }
+  ],
+  "feedingNotes": [
+    "Adult feeding frequency: No measured L-number-specific schedule was verified. Use small measured meals appropriate to the fish's feeding ecology and body condition; adjust to water quality and observed intake.",
+    "Juvenile feeding frequency: No species-specific juvenile schedule was verified. Offer appropriately sized meals more frequently during active growth without leaving persistent leftovers.",
+    "Fry feeding frequency: No verified species-specific fry schedule or first-food protocol was found. Do not invent a feeding timetable.",
+    "Suitable food types: Use the species-specific diet described above. Where diet evidence is genus-level only, label it as such and keep the exact L-number proportions unresolved.",
+    "Feeding behaviour and method: Match food placement and timing to the fish's documented feeding zone and activity. Observe actual intake, especially for shy or nocturnal individuals.",
+    "Portion sizes: No measured ration is established for these L-number forms. Start conservatively, observe consumption and body condition, and adjust without persistent leftovers.",
+    "Feeding access in community aquariums: Check that each fish reaches food. Separate feeding points or species-focused housing may be necessary where larger or territorial bottom-dwellers dominate.",
+    "Leftover food and removal: Remove uneaten frozen and prepared foods promptly; siphon trapped organic waste and maintain filtration appropriate to the species' feeding load.",
+    "Signs of underfeeding: Progressive thinning, hollow abdomen, poor growth, reduced activity or repeated failure to reach food.",
+    "Signs of overfeeding: Persistent leftovers, bloating, excess waste, fouled substrate or deteriorating water quality."
+  ]
+});
+
+
+FISH_RESEARCH_PROFILES["pleco-l427"] = createPlecoResearchDraft({
+  "id": "pleco-l427",
+  "reviewedOn": "2026-12-28",
+  "identification": "Jatapu Leopard Cactus Pleco — *Pseudacanthicus cf. leopardus* L427, a provisional trade identification from the Rio Jatapu / Rio Uatumã region of Brazil. ScotCat notes it resembles *P. leopardus* and L114 but is darker and more robust, with larger head spots. Keep the “cf.” qualifier and do not merge it with *P. leopardus* or L114.",
+  "adultSizeAndFootprint": "ScotCat reports about 40 cm total length and recommends a large aquarium. A 200 cm footprint is a conservative planning assumption for a fish of this size, not a verified L427-specific minimum. Adult size is large enough to require specialist housing.",
+  "originAndHabitat": "Recorded from the Rio Jatapu and Rio Uatumã in Brazil. Exact habitat microstructure and seasonal water measurements are not detailed in the specialist profile.",
+  "waterAndStability": "ScotCat reports 25–29°C and pH 6.0–7.5. GH, KH and TDS are not established. Maintain stable, clean and strongly oxygenated water; do not treat this reported range as a complete tolerance study.",
+  "flowOxygenSubstrate": "Provide a large aquarium with robust filtration, oxygenation, secure caves and stable hardscape. The specialist account does not quantify flow velocity or substrate preference. Ensure shelters are large enough for the adult fish and cannot be displaced.",
+  "socialBehaviour": "ScotCat describes the genus as large and territorial. Do not assume compatibility with other large bottom-dwellers; provide substantial space, multiple retreats and carefully managed feeding stations.",
+  "dietAndHealth": "ScotCat describes *Pseudacanthicus* as carnivorous, accepting frozen Artemia, mosquito larvae, mysis and shrimp, as well as suitable sinking pellets/tablets. Maintain dietary variety and remove leftovers promptly.",
+  "lifespanGrowthSourcing": "ScotCat reports about 40 cm total length and lists the species as Not Evaluated by IUCN. Captive lifespan, growth rate and captive-bred availability are not established. L427 remains a provisional *cf. leopardus* identity.",
+  "breeding": "No reliable L427-specific captive breeding protocol, egg count, incubation or fry care was found. Do not copy breeding details from *P. leopardus* or other cactus plecos without evidence.",
+  "communitySuitability": {
+    "verdict": "No",
+    "reason": "A large, territorial cactus pleco reported around 40 cm is not suitable for ordinary community aquariums. It needs a specialist-scale aquarium and careful management of bottom territory and feeding."
+  },
+  "southAfricaLegal": "Current South African import, possession, transport and invasive-species status has not been verified. Confirm legal sourcing and current requirements before acquisition; never release aquarium fish.",
+  "unresolved": [
+    "Verify adult maximum size and aquarium footprint with additional species-specific sources.",
+    "Confirm species-specific GH, KH, TDS and water-stability tolerances; do not substitute genus averages.",
+    "Complete species-specific captive health, quarantine and medication-sensitivity research.",
+    "Verify reproductive mode, breeding triggers, egg/young numbers, incubation, parental care and fry first foods.",
+    "Confirm current South African import, possession, transport and invasive-species requirements.",
+    "Verify source-population identity and captive-bred availability; no image clearance is implied."
+  ],
+  "sources": [
+    {
+      "label": "ScotCat — Pseudacanthicus sp. L427",
+      "url": "https://www.scotcat.com/loricariidae/pseudacanthicus_sp_l427.htm"
+    },
+    {
+      "label": "Wet Spot Tropical Fish — L427 identity note (trade source)",
+      "url": "https://www.wetspottropicalfish.com/product/pseudacanthicus-cf-leopardus-2/"
+    },
+    {
+      "label": "Aquafisher — L-number list for Loricariidae",
+      "url": "https://aquafisher.org/en/haratsinovyie-ryibki/l-numbers-loricariidae/"
+    }
+  ],
+  "feedingNotes": [
+    "Adult feeding frequency: No measured L-number-specific schedule was verified. Use small measured meals appropriate to the fish's feeding ecology and body condition; adjust to water quality and observed intake.",
+    "Juvenile feeding frequency: No species-specific juvenile schedule was verified. Offer appropriately sized meals more frequently during active growth without leaving persistent leftovers.",
+    "Fry feeding frequency: No verified species-specific fry schedule or first-food protocol was found. Do not invent a feeding timetable.",
+    "Suitable food types: Use the species-specific diet described above. Where diet evidence is genus-level only, label it as such and keep the exact L-number proportions unresolved.",
+    "Feeding behaviour and method: Match food placement and timing to the fish's documented feeding zone and activity. Observe actual intake, especially for shy or nocturnal individuals.",
+    "Portion sizes: No measured ration is established for these L-number forms. Start conservatively, observe consumption and body condition, and adjust without persistent leftovers.",
+    "Feeding access in community aquariums: Check that each fish reaches food. Separate feeding points or species-focused housing may be necessary where larger or territorial bottom-dwellers dominate.",
+    "Leftover food and removal: Remove uneaten frozen and prepared foods promptly; siphon trapped organic waste and maintain filtration appropriate to the species' feeding load.",
+    "Signs of underfeeding: Progressive thinning, hollow abdomen, poor growth, reduced activity or repeated failure to reach food.",
+    "Signs of overfeeding: Persistent leftovers, bloating, excess waste, fouled substrate or deteriorating water quality."
+  ]
+});
