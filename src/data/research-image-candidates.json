@@ -2376,5 +2376,15 @@
     "imageReviewedAt": "2026-12-28",
     "imageIdentityStatus": "unconfirmed",
     "imageNotes": "Wikimedia Commons file is captioned Platystacus cotylephorus - Banded Banjo portrait. It is a 2,936 × 2,064 px direct photograph released under CC0 1.0 by the photographer. Display provisionally; verify the photographed specimen visually before confirming."
+  },
+  "mangarinus-waterousi": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Mangarinus_waterousi_by_AravindManoj....jpg/960px-Mangarinus_waterousi_by_AravindManoj....jpg",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Mangarinus_waterousi_by_AravindManoj....jpg",
+    "imageCredit": "AravindManoj",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-28",
+    "imageIdentityStatus": "unconfirmed",
+    "imageNotes": "Wikimedia Commons photograph is credited to AravindManoj and identified on the source page as Mangarinus waterousi; Fish Wiki records the image as CC BY-SA 4.0 via Wikimedia Commons. The original photographer label is retained as a lead, not proof of identity. Display provisionally and visually review."
   }
 }
