@@ -200,13 +200,17 @@ const researchRecords: CanonicalCatalogueRecord[] = mergeResearchCandidatesByIde
     };
   });
 
-const fishRegisterEntryPattern = /^- \*\*(.+?)\*\* — \*(.+?)\* · (.+?) · (Freshwater(?:, Brackish)?(?:, Marine)?|Brackish(?:, Marine)?|Marine|Water type to confirm) · `([^`]+)`$/;
-const fishRegisterEntries = fishRegisterMarkdown.split(/\r?\n/).flatMap(line => {
+const fishRegisterEntryPattern = /^- \*\*(.+?)\*\* — \*(.+?)\* · (.+?) · (Freshwater(?:, Brackish)?(?:, Marine)?|Brackish(?:, Marine)?|Marine|Water type to confirm) · \`([^\`]+)\`$/;
+const fishRegisterStart = fishRegisterMarkdown.indexOf('## Complete fish inventory');
+const fishRegisterEnd = fishRegisterMarkdown.indexOf('## Verification status', fishRegisterStart);
+if (fishRegisterStart < 0 || fishRegisterEnd < 0) {
+  throw new Error('Fish register is missing its canonical inventory section boundaries.');
+}
+const canonicalFishRegister = fishRegisterMarkdown.slice(fishRegisterStart, fishRegisterEnd);
+const fishRegisterEntries = canonicalFishRegister.split(/\r?\n/).flatMap(line => {
   const match = line.match(fishRegisterEntryPattern);
   if (!match) return [];
-  const waterTypes = match[4] === 'Water type to confirm'
-    ? []
-    : match[4].split(', ').map(value => value === 'Freshwater' ? 'Freshwater' : value);
+  const waterTypes = match[4] === 'Water type to confirm' ? [] : match[4].split(', ');
   return [{
     commonName: match[1],
     scientificName: match[2],
@@ -215,9 +219,12 @@ const fishRegisterEntries = fishRegisterMarkdown.split(/\r?\n/).flatMap(line => 
     id: match[5],
   }];
 });
-// 28 Dec 2026: Brackish Batch 12 adds ten estuary-associated identities; the GitHub register now has 821 unique fish.
-if (fishRegisterEntries.length !== 821 || new Set(fishRegisterEntries.map(entry => entry.id)).size !== fishRegisterEntries.length) {
-  throw new Error('Fish register inventory failed validation: expected 821 unique canonical fish listings.');
+// Historical batch notes and prior inventory snapshots elsewhere in the document
+// are not part of the active catalogue and must never be parsed as live entries.
+if (fishRegisterEntries.length !== 821
+  || new Set(fishRegisterEntries.map(entry => entry.id)).size !== 821
+  || new Set(fishRegisterEntries.map(entry => entry.commonName)).size !== 821) {
+  throw new Error('Fish register inventory failed validation: expected 821 unique canonical fish listings and common names.');
 }
 
 // The GitHub fish register is the authoritative publication inventory.

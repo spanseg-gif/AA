@@ -22,8 +22,12 @@ const brackishBatch11 = fs.readFileSync(path.join(root, 'src/data/brackish-fish-
 const freshwaterBatch02 = fs.readFileSync(path.join(root, 'src/data/freshwater-fish-research-batch-02.ts'), 'utf8');
 const css = fs.readFileSync(path.join(root, 'src/styles.css'), 'utf8');
 
-const entryPattern = /^- \*\*(.+?)\*\* — \*(.+?)\* · (.+?) · (Freshwater(?:, Brackish)?(?:, Marine)?|Brackish(?:, Marine)?|Marine|Water type to confirm) · `([^`]+)`$/gm;
-const entries = [...register.matchAll(entryPattern)].map(match => ({
+const inventoryStart = register.indexOf('## Complete fish inventory');
+const inventoryEnd = register.indexOf('## Verification status', inventoryStart);
+assert.ok(inventoryStart >= 0 && inventoryEnd > inventoryStart, 'Canonical fish inventory section must be present');
+const canonicalRegister = register.slice(inventoryStart, inventoryEnd);
+const entryPattern = /^- \*\*(.+?)\*\* — \*(.+?)\* · (.+?) · (Freshwater(?:, Brackish)?(?:, Marine)?|Brackish(?:, Marine)?|Marine|Water type to confirm) · \`([^\`]+)\`$/gm;
+const entries = [...canonicalRegister.matchAll(entryPattern)].map(match => ({
   name: match[1],
   scientificName: match[2],
   group: match[3],
@@ -66,9 +70,9 @@ test('760-row historical inventory reconciles to 762 after nine duplicate alloca
 
 test('water-type assignments and pending identities remain explicit', () => {
   assert.equal(entries.filter(entry => entry.water === 'Water type to confirm').length, 54);
-  assert.equal(entries.filter(entry => entry.water.split(', ').includes('Freshwater')).length, 737);
+  assert.equal(entries.filter(entry => entry.water.split(', ').includes('Freshwater')).length, 721);
   assert.equal(entries.filter(entry => entry.water.split(', ').includes('Brackish')).length, 83);
-  assert.equal(entries.filter(entry => entry.water.split(', ').includes('Marine')).length, 52);
+  assert.equal(entries.filter(entry => entry.water.split(', ').includes('Marine')).length, 20);
   assert.match(catalogue, /waterTypeAssignmentPending: entry\.waterTypes\.length === 0/);
   assert.match(app, /record\.mainCategory === 'Fish' && record\.waterTypeAssignmentPending === true && waterType === 'Freshwater'/);
 });
@@ -151,7 +155,7 @@ test('every canonical fish is constructed from the register and receives a photo
   assert.match(app, /<FishPhotoSlot record=\{record\} \/>/);
 });
 
-test('all 767 fish receive the standard 12-category research profile without repeating the field checklist', () => {
+test('all 821 fish receive the standard 12-category research profile without repeating the field checklist', () => {
   const profiles = fs.readFileSync(path.join(root, 'src/data/fish-research-profiles.ts'), 'utf8');
   assert.match(catalogue, /FISH_RESEARCH_PROFILES\[entry\.id\] \|\| \(placement\.subcategory === 'Corydoras & Aspidoras'[\s\S]*?createPendingFishResearchProfile\(entry\.id\)\)/);
   assert.match(catalogue, /researchChecklist: FISH_RESEARCH_CHECKLIST\.map/);
