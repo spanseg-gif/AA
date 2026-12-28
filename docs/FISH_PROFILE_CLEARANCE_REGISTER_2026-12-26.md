@@ -1765,7 +1765,7 @@ Research safeguards:
 
 The GitHub-only re-audit compared the 830 canonical fish IDs against `src/data/fish-preview.ts`, fish entries in `src/data/catalogue-research.ts`, and `src/data/research-image-candidates.json`. Non-canonical legacy IDs were excluded from the count.
 
-- **85 unique canonical fish IDs** have a sourced image record across those sources.
+- **88 unique canonical fish IDs** have a sourced image record across those sources.
 - **25** exact-taxon, user-confirmed images are eligible for cleared assignment.
 - **20** attributed image records are now classified as provisional visual-review candidates, including exact-taxon observations awaiting comparison. They may display with an explicit review label, not as cleared images.
 - **1** existing image is held as permission-required because its recorded reuse statement is not a standard open licence.
@@ -1786,3 +1786,10 @@ The catalogue now supports an explicit lookalike record using `imageMatchType: l
 - Live UI observation from the #1942 Chromium check: the published shell still exposes a `DEVELOPMENT PREVIEW · Work in progress` label and extra Chemistry navigation item. These are separate UI discrepancies and should be corrected in a dedicated UI pass.
 
 **Status:** Image candidates implemented; deployment and rendered-image verification pending.
+
+
+## Image-source allocation update — 28 December 2026
+
+Three additional exact-taxon photo candidates have been added to the GitHub image registry: **Melon barb** (*Haludaria fasciata*; Irvin calicut, CC BY-SA 4.0), **Tiger barb** (*Puntigrus tetrazona*; source caption uses the former combination *Puntius tetrazona*; André Karwath, CC BY-SA 2.5), and **Rainbow cichlid** (*Herotilapia multispinosa*; Klaus Rudloff, CC BY-SA 4.0). All three are provisional `needs_review` records and are not cleared. The candidate for **Filament barb** (*Dawkinsia filamentosa*) was rejected because the Commons file history identifies the current image as watermarked. The **Betta** photo was already present in the preview source and was not duplicated in the registry.
+
+**Reconciled image checkpoint:** 88 unique canonical fish IDs have sourced image records: 51 cleared, 34 exact-taxon provisional visual-review candidates, 2 lookalikes pending individual comparison and authorisation, and 1 permission-required. 742 of the 830 canonical fish still have no sourced image candidate. These counts track source assignment, not proof of live loading or user authorisation. The latest image allocation and regression-count correction are awaiting CI and live verification.
