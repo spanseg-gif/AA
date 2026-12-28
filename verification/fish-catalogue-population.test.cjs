@@ -1059,3 +1059,19 @@ test('Brackish Batch 13 connects ten canonical research-incomplete identities', 
   assert.ok(batch13.includes('Knysna Seahorse') && batch13.includes('CITES Appendix II'), 'Knysna Seahorse conservation safeguard missing');
   assert.ok(batch13.includes('venomous') && batch13.includes('White Steenbras'), 'Batch 13 conservation and handling cautions missing');
 });
+
+
+test('all attributed fish image candidates are included in the catalogue review display', () => {
+  const imageCandidates = JSON.parse(fs.readFileSync(path.join(root, 'src/data/research-image-candidates.json'), 'utf8'));
+  const fishIds = new Set(entries.map(entry => entry.id));
+  const matched = Object.entries(imageCandidates).filter(([id, image]) => fishIds.has(id) && image.imageUrl && image.imageSourceUrl && image.imageCredit && image.imageLicense);
+  assert.equal(matched.length, 58, 'Count only image candidates attached to canonical fish IDs');
+  assert.equal(matched.filter(([, image]) => image.imageStatus === 'cleared').length, 26);
+  assert.equal(matched.filter(([, image]) => image.imageStatus === 'needs_review').length, 30);
+  assert.equal(matched.filter(([, image]) => image.imageStatus === 'lookalike_authorised').length, 2);
+  for (const [id, image] of matched.filter(([, image]) => image.imageStatus === 'needs_review')) {
+    assert.ok(image.imageUrl && image.imageSourceUrl && image.imageCredit && image.imageLicense, 'Provisional image must retain attribution and licence for ' + id);
+  }
+  assert.ok(app.includes('CC0 1\\.0') && !app.includes('CC0 1\\\\.0'), 'FishPhotoSlot licence matcher must use correctly escaped licence patterns');
+  assert.match(app, /species identity and photo quality not yet confirmed/);
+});
