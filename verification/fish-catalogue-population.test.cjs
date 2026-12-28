@@ -35,11 +35,11 @@ const entries = [...canonicalRegister.matchAll(entryPattern)].map(match => ({
   id: match[5],
 }));
 
-test('fish register contains 830 unique canonical listings', () => {
-  assert.equal(entries.length, 830);
-  assert.equal(new Set(entries.map(entry => entry.id)).size, 830);
-  assert.equal(new Set(entries.map(entry => entry.name)).size, 830);
-  assert.ok(catalogue.includes('fishRegisterEntries.length !== 830') && catalogue.includes('expected 830 unique canonical fish listings'), 'Runtime inventory validation must use the same canonical count as the register');
+test('fish register contains 828 unique canonical listings', () => {
+  assert.equal(entries.length, 828);
+  assert.equal(new Set(entries.map(entry => entry.id)).size, 828);
+  assert.equal(new Set(entries.map(entry => entry.name)).size, 828);
+  assert.ok(catalogue.includes('fishRegisterEntries.length !== 828') && catalogue.includes('expected 828 unique canonical fish listings'), 'Runtime inventory validation must use the same canonical count as the register');
 });
 
 test('Brackish Batch 11 connects ten unique research-incomplete profiles', () => {
@@ -74,14 +74,14 @@ test('water-type assignments and pending identities remain explicit', () => {
   const brackish = entries.filter(entry => entry.water.split(', ').includes('Brackish'));
   const marine = entries.filter(entry => entry.water.split(', ').includes('Marine'));
   assert.equal(pending.length, 54);
-  assert.equal(freshwater.length, 743);
+  assert.equal(freshwater.length, 741);
   assert.equal(brackish.length, 93);
   assert.equal(marine.length, 58);
   assert.equal(freshwater.length + pending.length, 797, 'Freshwater review directory includes pending entries without treating them as confirmed freshwater');
   assert.equal(brackish.length, 93);
   assert.equal(marine.length, 58);
   assert.equal(new Set(entries.map(entry => entry.group)).size, 32, 'All canonical fish groups must remain represented');
-  assert.equal(entries.filter(entry => entry.group === 'Plecos & suckermouth catfish').length, 527, 'Pleco directory count must match the canonical register');
+  assert.equal(entries.filter(entry => entry.group === 'Plecos & suckermouth catfish').length, 525, 'Pleco directory count must match the canonical register');
   assert.ok(entries.some(entry => entry.id === 'pleco-l062' && entry.group === 'Whiptails & twig catfish'), 'L062 must remain in the Whiptails group');
   assert.equal(entries.filter(entry => entry.group === 'Whiptails & twig catfish').length, 18, 'Whiptail directory must include L062');
   assert.match(catalogue, /waterTypeAssignmentPending: entry\.waterTypes\.length === 0/);
@@ -98,9 +98,9 @@ test('Pleco research-profile map count reconciles to canonical Pleco IDs', () =>
   const profileIds = new Set([...initialProfileIds, ...assignedProfileIds]);
   const plecoEntries = entries.filter(entry => entry.group === 'Plecos & suckermouth catfish');
   const profiledPlecos = plecoEntries.filter(entry => profileIds.has(entry.id));
-  assert.equal(plecoEntries.length, 527);
-  assert.equal(profiledPlecos.length, 236, 'Count only explicit profile IDs connected to the current canonical Pleco group');
-  assert.equal(plecoEntries.length - profiledPlecos.length, 291, 'Remaining canonical Pleco records still need a research profile');
+  assert.equal(plecoEntries.length, 525);
+  assert.equal(profiledPlecos.length, 246, 'Count only explicit profile IDs connected to the current canonical Pleco group');
+  assert.equal(plecoEntries.length - profiledPlecos.length, 279, 'Remaining canonical Pleco records still need a research profile');
 });
 
 test('L062 remains an Amapá Grande Whiptail and is excluded from the Pleco group', () => {
@@ -199,7 +199,7 @@ test('every canonical fish is constructed from the register and receives a photo
   assert.match(app, /<FishPhotoSlot record=\{record\} \/>/);
 });
 
-test('all 830 fish receive the standard 12-category research profile without repeating the field checklist', () => {
+test('all 828 fish receive the standard 12-category research profile without repeating the field checklist', () => {
   const profiles = fs.readFileSync(path.join(root, 'src/data/fish-research-profiles.ts'), 'utf8');
   assert.match(catalogue, /FISH_RESEARCH_PROFILES\[entry\.id\] \|\| \(placement\.subcategory === 'Corydoras & Aspidoras'[\s\S]*?createPendingFishResearchProfile\(entry\.id\)\)/);
   assert.match(catalogue, /researchChecklist: FISH_RESEARCH_CHECKLIST\.map/);
@@ -1009,11 +1009,14 @@ test('Pleco research batch L428–L437 enriches ten existing records with ten fe
 });
 
 
-test('Pleco allocation aliases LDA68 and L187a resolve to canonical records', () => {
+test('Pleco allocation aliases LDA003, LDA68 and L187a resolve to canonical records', () => {
   assert.ok(researchCatalogue.includes("id: 'pleco-l448'"));
   assert.ok(researchCatalogue.includes('aliases: ["L448","LDA67","LDA68"]'));
   assert.ok(!researchCatalogue.includes("id: 'pleco-lda68'"), 'LDA68 must not remain a separate candidate');
   assert.ok(researchCatalogue.includes('aliases: ["L445","L187a","Villavicencio I"]'));
+  assert.ok(researchCatalogue.includes('aliases: ["L107","L184","LDA003","Black-and-white Bristlenose"]'));
+  assert.ok(!researchCatalogue.includes("id: 'pleco-lda03'"), 'LDA003 must not remain a separate candidate');
+  assert.ok(!researchCatalogue.includes("id: 'pleco-l187-a'"), 'L187a must not remain a separate candidate');
   assert.ok(researchCatalogue.includes("id: 'pleco-l225'") && researchCatalogue.includes("scientificName: 'Dolichancistrus setosus'"));
   assert.ok(researchCatalogue.includes("id: 'pleco-l442'") && researchCatalogue.includes("scientificName: 'Dolichancistrus fuesslii'"));
 });
