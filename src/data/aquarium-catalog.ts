@@ -389,7 +389,8 @@ const registeredFishRecords: CanonicalCatalogueRecord[] = fishRegisterEntries.ma
     imageCandidate.imageCredit && imageCandidate.imageLicense
   );
   const exactTaxonMatch = Boolean(
-    imageCandidate?.imageNotes?.includes(`Exact returned observation taxon: ${entry.scientificName}.`)
+    imageCandidate?.imageNotes?.includes(`Exact returned observation taxon: ${entry.scientificName}.`) ||
+    (imageCandidate?.imageMatchType === 'exact' && imageCandidate.imageTargetScientificName === entry.scientificName)
   );
   const imageCandidateConfirmed = Boolean(
     imageCandidateHasAttribution &&
