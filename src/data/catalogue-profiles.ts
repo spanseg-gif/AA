@@ -1109,12 +1109,12 @@ const CATALOGUE_DETAILED_PROFILES_SOURCE: Record<string, CatalogueDetailedProfil
     imageNotes: 'Lookalike only: Parosphromenus deissneri, same genus but not P. gunawani. Live aquarium photograph; CC BY-SA 4.0. Keep the visible lookalike label and replace when an exact P. gunawani photo is available.',
     imageStatus: 'lookalike_pending_authorisation'},
   'parosphromenus-linkei': {
-    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/5/57/Parosphromenus_nagyi.jpg',
-    imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Parosphromenus_nagyi.jpg',
-    imageCredit: 'Zakqary Roy',
-    imageLicense: 'CC BY 4.0',
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Parosphromenus_spec_Langgam_2.jpg',
+    imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Parosphromenus_spec_Langgam_2.jpg',
+    imageCredit: 'Martin Fischer (Parostoteles)',
+    imageLicense: 'CC BY-SA 3.0',
     imageReviewedAt: '2026-12-28',
-    imageNotes: 'Lookalike only: Parosphromenus nagyi, same genus but not P. linkei. Live photograph; CC BY 4.0. Keep the visible lookalike label and replace when an exact P. linkei photo is available.',
+    imageNotes: 'Lookalike only: Parosphromenus spec. Langgam males in aggressive display, same genus but not P. linkei. CC BY-SA 3.0. Keep the visible lookalike label and replace when an exact P. linkei photograph is available.',
     imageStatus: 'lookalike_pending_authorisation'},
   'parosphromenus-ornaticauda': {
     imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/9/9a/Parosphromenus_harveyi_1.jpg',
@@ -1188,6 +1188,31 @@ const CATALOGUE_DETAILED_PROFILES_SOURCE: Record<string, CatalogueDetailedProfil
     imageLicense: 'CC BY 3.0',
     imageReviewedAt: '2026-12-28',
     imageNotes: 'Close lookalike: Spectracanthicus punctatissimus, formerly classified as Oligancistrus punctatissimus, the type species of Oligancistrus. It is not confirmed as Anapu Oligancistrus L373, so retain the visible lookalike label. CC BY 3.0.',
+    imageStatus: 'lookalike_pending_authorisation'},
+
+  'parosphromenus-parvulus': {
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/5/57/Parosphromenus_nagyi.jpg',
+    imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Parosphromenus_nagyi.jpg',
+    imageCredit: 'Zakqary Roy',
+    imageLicense: 'CC BY 4.0',
+    imageReviewedAt: '2026-12-28',
+    imageNotes: 'Close lookalike: Parosphromenus nagyi, same genus; the male breeding colouration is specifically described as nagyi-like in P. parvulus. Not the exact species. CC BY 4.0. Keep the visible lookalike label and replace when an exact P. parvulus photograph is available.',
+    imageStatus: 'lookalike_pending_authorisation'},
+  'pleco-l159': {
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Ancistrus_cirrhosus_3.jpg',
+    imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Ancistrus_cirrhosus_3.jpg',
+    imageCredit: 'Emőke Dénes',
+    imageLicense: 'CC BY-SA 2.5',
+    imageReviewedAt: '2026-12-28',
+    imageNotes: 'Lookalike only: Ancistrus cirrhosus, a spotted bristlenose in the same genus, not confirmed as Aripuanã Bristlenose L159. CC BY-SA 2.5. Keep the visible lookalike label and replace when an exact L159 photograph is available.',
+    imageStatus: 'lookalike_pending_authorisation'},
+  'pleco-l213': {
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Ancistrus_cirrhosus.jpg',
+    imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Ancistrus_cirrhosus.jpg',
+    imageCredit: 'The Last 99',
+    imageLicense: 'CC BY-SA 3.0 DE',
+    imageReviewedAt: '2026-12-28',
+    imageNotes: 'Lookalike only: Ancistrus cirrhosus, a spotted bristlenose in the same genus, not confirmed as Pimental White-spotted Bristlenose L213. CC BY-SA 3.0 DE. Keep the visible lookalike label and replace when an exact L213 photograph is available.',
     imageStatus: 'lookalike_pending_authorisation'},
 
 };
