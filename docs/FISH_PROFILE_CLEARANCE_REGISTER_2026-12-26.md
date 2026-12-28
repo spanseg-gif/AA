@@ -5,7 +5,7 @@
 Five additional provisional image candidates were added to the GitHub image registry from Wikimedia Commons file pages, matched by canonical fish ID:
 
 - **Assimilis barb** — *Dawkinsia assimilis* · `dawkinsia-assimilis` · Haplochromis (derivative crop; original figure author not identified) · CC BY-SA 3.0. The Commons crop identifies the specimen as *D. assimilis* (label B); visual suitability remains under review.
-- **Jack Dempsey** — *Rocio octofasciata* · `rocio-octofasciata-trade-archocentrus` · Christine Loew · CC BY 4.0.
+- **Jack Dempsey** — *Rocio octofasciata* · `rocio-octofasciata-trade-archocentrus` · Tomolyka · CC BY-SA 3.0 (GFDL 1.2-or-later also offered). The verified original is 275 × 224 px.
 - **Malawi eyebiter** — *Dimidiochromis compressiceps* · `dimidiochromis-compressiceps` · Hectonichus · CC BY-SA 3.0 (GFDL also offered).
 - **Red shoulder peacock** — *Aulonocara hansbaenschi* · `aulonocara-hansbaenschi` · Georgebonbon · CC BY-SA 4.0. Original file is 320 × 215 px; retain as a lower-resolution provisional candidate, not a cleared final.
 - **Sphenozona acara** — *Guianacara sphenozona* · `guianacara-sphenozona` · Jonathan (Jon) Armbruster · CC BY 2.0. The photograph shows a specimen held in a hand/container; composition suitability remains under review.
