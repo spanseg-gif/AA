@@ -98,3 +98,22 @@ A field-by-field pass over the corrected 39 canonical `catalogue-research.ts` im
 The three source-page licence uncertainties are resolved and the corrected metadata has been committed. Their image status deliberately remains `needs_review`: confirming a licence does not by itself confirm crop quality or final visual suitability. The app can now display them with its provisional species-identity label after the deployment passes.
 
 The five preview-only records are Guppy, Neon tetra, Platy, Zebra danio and Bronze Cory: three needs-review, one permission-required (Zebra danio) and one cleared (Bronze Cory). A permission-required image is not a reusable cleared photograph. The app's `FishPhotoSlot` displays needs-review images only when the licence string passes its recorded-licence check. These source statuses and app display rules remain distinct from URL reachability and visual identity review.
+
+
+## Freshwater photo batch 01 — 28 December 2026
+
+Five additional image candidates were discovered and committed to `src/data/research-image-candidates.json` for fish that were previously absent from all three audited image sources:
+
+| Common name | Canonical ID | Commons file | Creator | Licence | Status |
+|---|---|---|---|---|---|
+| Assimilis barb | `dawkinsia-assimilis` | [Puntius assimilis.png](https://commons.wikimedia.org/wiki/File:Puntius_assimilis.png) | Haplochromis (derivative crop; original figure author not identified) | CC BY-SA 3.0 | needs_review |
+| Jack Dempsey | `rocio-octofasciata-trade-archocentrus` | [Rocio octofasciata 40147442.jpg](https://commons.wikimedia.org/wiki/File:Rocio_octofasciata_40147442.jpg) | Christine Loew | CC BY 4.0 | needs_review |
+| Malawi eyebiter | `dimidiochromis-compressiceps` | [Cichlidae - Dimidiochromis compressiceps.JPG](https://commons.wikimedia.org/wiki/File:Cichlidae_-_Dimidiochromis_compressiceps.JPG) | Hectonichus | CC BY-SA 3.0 (GFDL also offered) | needs_review |
+| Red shoulder peacock | `aulonocara-hansbaenschi` | [Aulonocara hansbaenschi.jpg](https://commons.wikimedia.org/wiki/File:Aulonocara_hansbaenschi.jpg) | Georgebonbon | CC BY-SA 4.0 | needs_review |
+| Sphenozona acara | `guianacara-sphenozona` | [Guianacara sphenozona (6260217551).jpg](https://commons.wikimedia.org/wiki/File:Guianacara_sphenozona_(6260217551).jpg) | Jonathan (Jon) Armbruster | CC BY 2.0 | needs_review |
+
+The Commons file pages identify the target taxa and expose the recorded reuse licences. The Dawkinsia file is a labelled crop from a combined comparison figure; the Red shoulder peacock image is 320 × 215 px; the Sphenozona acara image shows a hand-held specimen. Those caveats are retained in each candidate record. All five remain provisional; none is cleared or described as user-confirmed.
+
+**Updated source-count reconciliation:** 828 canonical fish IDs; 116 have a matching dedicated-registry record; 7 have a preview image; 39 have a catalogue-research image. The five new registry IDs do not overlap the preview or catalogue-research sets. Cross-source union is now **151 canonical fish IDs**, leaving **677** with no image URL/source record in the three audited sources. Preview/registry overlap remains 2; catalogue-research/registry overlap remains 9; preview/catalogue-research overlap remains 0. These are source-record counts, not URL-load or rendered-image counts.
+
+The remaining first 50 queue is not fully resolved: this pass produced five candidate records, not 50. The next search pass should continue from the same canonical missing-image queue, preserving common names and excluding unresolved identities from exact-match claims.
