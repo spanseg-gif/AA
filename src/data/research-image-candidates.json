@@ -2651,5 +2651,137 @@
     "imageTargetScientificName": "Guianacara sphenozona",
     "imageReviewedAt": "2026-12-28",
     "imageNotes": "Wikimedia Commons file page identifies Guianacara sphenozona; original Flickr photograph by Jonathan (Jon) Armbruster, CC BY 2.0, 1,024 × 768 px. Photograph shows a specimen held in a hand/container. Provisional exact-taxon candidate; composition suitability and final authorisation remain pending."
+  },
+  "hoplisoma-panda": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Panda_Corydoras.jpg",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Panda_Corydoras.jpg",
+    "imageCredit": "Chronotopian",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageStatus": "needs_review",
+    "imageMatchType": "exact",
+    "imageTargetScientificName": "Hoplisoma panda",
+    "imageReviewedAt": "2026-12-28",
+    "imageNotes": "Commons caption identifies Corydoras panda, the former combination for Hoplisoma panda. Original 3,213 × 2,142 px; author Chronotopian; CC BY-SA 3.0. Direct original opened and visually inspected. Provisional exact-taxon candidate, not cleared."
+  },
+  "hoplisoma-paleatum": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/03/Peppered_cory_01.jpg",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Peppered_cory_01.jpg",
+    "imageCredit": "Gourami Watcher",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageStatus": "needs_review",
+    "imageMatchType": "exact",
+    "imageTargetScientificName": "Hoplisoma paleatum",
+    "imageReviewedAt": "2026-12-28",
+    "imageNotes": "Commons caption identifies a plated/peppered cory (Corydoras paleatus), the former combination for Hoplisoma paleatum. Original 908 × 938 px; author Gourami Watcher; CC BY-SA 3.0. The aquarium photograph is dark and lower contrast; retain as a provisional candidate, not cleared."
+  },
+  "gastrodermus-hastatus": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Corydoras_hastatus.jpg",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Corydoras_hastatus.jpg",
+    "imageCredit": "AquariaNR",
+    "imageLicense": "CC BY-SA 3.0 Germany",
+    "imageStatus": "needs_review",
+    "imageMatchType": "exact",
+    "imageTargetScientificName": "Gastrodermus hastatus",
+    "imageReviewedAt": "2026-12-28",
+    "imageNotes": "Commons caption identifies Corydoras hastatus, the former combination for Gastrodermus hastatus. Original 800 × 600 px; author AquariaNR; CC BY-SA 3.0 Germany. Direct original opened and visually inspected. Provisional exact-taxon candidate, not cleared."
+  },
+  "hoplisoma-simile": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/63/Corydoras_similis.jpg",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Corydoras_similis.jpg",
+    "imageCredit": "Sergen Tuncer",
+    "imageLicense": "CC BY 3.0",
+    "imageStatus": "needs_review",
+    "imageMatchType": "exact",
+    "imageTargetScientificName": "Hoplisoma simile",
+    "imageReviewedAt": "2026-12-28",
+    "imageNotes": "Commons file identifies Corydoras similis, the former combination for Hoplisoma simile. Original 437 × 480 px; author Sergen Tuncer; CC BY 3.0. Low-resolution candidate but recognizable; retain as provisional and do not clear."
+  },
+  "hoplisoma-julii": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Callichthyidae_Corydoras_julii_1.jpg",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Callichthyidae_Corydoras_julii_1.jpg",
+    "imageCredit": "NasserHalaweh",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageStatus": "needs_review",
+    "imageMatchType": "exact",
+    "imageTargetScientificName": "Hoplisoma julii",
+    "imageReviewedAt": "2026-12-28",
+    "imageNotes": "Commons caption identifies Corydoras julii (Julii/Leopard Cory), the former combination for Hoplisoma julii. Original 1,505 × 1,128 px; author NasserHalaweh; CC BY-SA 4.0. The photograph includes two fish; exact-taxon candidate, not cleared."
+  },
+  "brochis-splendens": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/97/Brochis_splendens_NonstickRon.jpg",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Brochis_splendens_NonstickRon.jpg",
+    "imageCredit": "NonstickRon",
+    "imageLicense": "CC BY-SA 2.0",
+    "imageStatus": "needs_review",
+    "imageMatchType": "exact",
+    "imageTargetScientificName": "Brochis splendens",
+    "imageReviewedAt": "2026-12-28",
+    "imageNotes": "Commons caption identifies Brochis splendens / Emerald Cory Cat. Original 2,592 × 1,944 px; author NonstickRon; CC BY-SA 2.0. Direct original opened and visually inspected. Provisional exact-taxon candidate, not cleared."
+  },
+  "brochis-arcuata": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Corydoras_arcuatus_PiaH.jpg",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Corydoras_arcuatus_PiaH.jpg",
+    "imageCredit": "Pia Helminen",
+    "imageLicense": "CC BY-SA 3.0 (GFDL 1.2-or-later and CC BY 2.5 also offered)",
+    "imageStatus": "needs_review",
+    "imageMatchType": "exact",
+    "imageTargetScientificName": "Brochis arcuata",
+    "imageReviewedAt": "2026-12-28",
+    "imageNotes": "Commons caption identifies Skunk Cory (Corydoras arcuatus), the former combination for Brochis arcuata. Original 600 × 430 px; author Pia Helminen. Commons offers CC BY-SA 3.0, GFDL 1.2-or-later and CC BY 2.5; CC BY-SA 3.0 is recorded as the selected licence. Provisional exact-taxon candidate, not cleared."
+  },
+  "scleromystax-barbatus": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/64/Schleromystax_barbatus5015_%28clipped%29.png",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Schleromystax_barbatus5015_(clipped).png",
+    "imageCredit": "Birger A (extracted crop; upload credited to -serwacy01-)",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageStatus": "needs_review",
+    "imageMatchType": "exact",
+    "imageTargetScientificName": "Scleromystax barbatus",
+    "imageReviewedAt": "2026-12-28",
+    "imageNotes": "Commons caption identifies a male/female pair of Scleromystax barbatus. Extracted transparent crop from the original file; creator credited as Birger A, crop uploaded by -serwacy01-. Original crop 1,425 × 568 px; CC BY-SA 3.0. It is a cutout with uneven edges; provisional candidate only. The canonical register's water-type assignment remains pending."
+  },
+  "hoplisoma-metae": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Acuario.jpg",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Acuario.jpg",
+    "imageCredit": "Gonzalo Valenzuela",
+    "imageLicense": "CC BY-SA 2.0",
+    "imageStatus": "needs_review",
+    "imageMatchType": "exact",
+    "imageTargetScientificName": "Hoplisoma metae",
+    "imageReviewedAt": "2026-12-28",
+    "imageNotes": "Commons file description identifies Corydoras metae, the former combination for Hoplisoma metae (Bandit Cory). Original 2,592 × 1,944 px; author Gonzalo Valenzuela; CC BY-SA 2.0. Direct original opened and visually inspected. Provisional exact-taxon candidate, not cleared."
+  },
+  "corydoras-acutus": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/22/Corydoras_acutus_by_Frank_M._Greco.jpg",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Corydoras_acutus_by_Frank_M._Greco.jpg",
+    "imageCredit": "Frank M. Greco",
+    "imageLicense": "CC BY 3.0",
+    "imageStatus": "needs_review",
+    "imageMatchType": "exact",
+    "imageTargetScientificName": "Corydoras acutus",
+    "imageReviewedAt": "2026-12-28",
+    "imageNotes": "Commons description identifies Corydoras acutus from the Rio Pará. Original 600 × 297 px; author Frank M. Greco; CC BY 3.0. Licence was verified on Commons; direct original opened and visually inspected. Low-resolution provisional candidate, not cleared."
+  },
+  "brochis-agassizii": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Callichthyidae_Corydoras_agassizii_1.jpg",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Callichthyidae_Corydoras_agassizii_1.jpg",
+    "imageCredit": "NasserHalaweh",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageStatus": "needs_review",
+    "imageMatchType": "exact",
+    "imageTargetScientificName": "Brochis agassizii",
+    "imageReviewedAt": "2026-12-28",
+    "imageNotes": "Commons caption identifies Corydoras agassizii (Agassiz's Corydoras), the former combination for Brochis agassizii. Original 1,425 × 1,068 px; author NasserHalaweh; CC BY-SA 4.0. Direct original opened and visually inspected. Provisional exact-taxon candidate, not cleared."
+  },
+  "gastrodermus-elegans": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Elegant_corydoras_%28Corydoras_elegans%29.JPG",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Elegant_corydoras_(Corydoras_elegans).JPG",
+    "imageCredit": "Kennyannydenny",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageStatus": "needs_review",
+    "imageMatchType": "exact",
+    "imageTargetScientificName": "Gastrodermus elegans",
+    "imageReviewedAt": "2026-12-28",
+    "imageNotes": "Commons description identifies Elegant Corydoras (Corydoras elegans), the former combination for Gastrodermus elegans. Original 3,198 × 2,142 px; author Kennyannydenny; CC BY-SA 3.0. Direct original opened and visually inspected. Provisional exact-taxon candidate, not cleared."
   }
 }

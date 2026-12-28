@@ -2058,3 +2058,23 @@ All three remain `needs_review`. The file pages identify the relevant taxa and p
 - Canonical matches: **26 marked cleared**, **30 marked needs_review**, and **2 lookalikes pending individual authorisation**.
 - **772 canonical fish IDs** have no matching image-candidate record.
 - These are registry metadata counts only; they do not establish that each image URL loads, that each image is visually verified in the app, or that pending candidates are authorised for final display.
+
+
+## Freshwater photo batch 02 — 28 December 2026
+
+Twelve additional provisional exact-taxon candidates were added from Wikimedia Commons to fish that were absent from the previously audited image sources:
+
+- **Panda Cory** — *Hoplisoma panda* · `hoplisoma-panda` · Chronotopian · CC BY-SA 3.0.
+- **Peppered Cory** — *Hoplisoma paleatum* · `hoplisoma-paleatum` · Gourami Watcher · CC BY-SA 3.0. Darker, lower-contrast aquarium photograph; provisional.
+- **Tail-spot Pygmy Cory** — *Gastrodermus hastatus* · `gastrodermus-hastatus` · AquariaNR · CC BY-SA 3.0 Germany.
+- **Similis Cory** — *Hoplisoma simile* · `hoplisoma-simile` · Sergen Tuncer · CC BY 3.0. Low-resolution candidate; provisional.
+- **Julii Cory** — *Hoplisoma julii* · `hoplisoma-julii` · NasserHalaweh · CC BY-SA 4.0.
+- **Emerald Cory** — *Brochis splendens* · `brochis-splendens` · NonstickRon · CC BY-SA 2.0.
+- **Skunk Cory** — *Brochis arcuata* · `brochis-arcuata` · Pia Helminen · CC BY-SA 3.0 selected from the licences offered.
+- **Bearded cory** — *Scleromystax barbatus* · `scleromystax-barbatus` · Birger A (extracted crop; uploaded by -serwacy01-) · CC BY-SA 3.0. Transparent cutout with uneven edges; provisional. Water-type assignment remains pending.
+- **Bandit Cory** — *Hoplisoma metae* · `hoplisoma-metae` · Gonzalo Valenzuela · CC BY-SA 2.0.
+- **Longnose Corydoras** — *Corydoras acutus* · `corydoras-acutus` · Frank M. Greco · CC BY 3.0. Lower-resolution candidate.
+- **Agassiz's Corydoras** — *Brochis agassizii* · `brochis-agassizii` · NasserHalaweh · CC BY-SA 4.0.
+- **Elegant Corydoras** — *Gastrodermus elegans* · `gastrodermus-elegans` · Kennyannydenny · CC BY-SA 3.0.
+
+All twelve direct image URLs were opened and visually inspected. Several source captions use older *Corydoras* combinations; those are mapped to the current canonical scientific names above, without changing the catalogue's common-name display. All twelve remain `needs_review`; no candidate is promoted to `cleared` or represented as user-confirmed. Source file URLs, creator credits, licence and caveats are stored in the candidate registry.
