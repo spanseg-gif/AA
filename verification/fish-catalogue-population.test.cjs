@@ -1065,10 +1065,11 @@ test('all attributed fish image candidates are included in the catalogue review 
   const imageCandidates = JSON.parse(fs.readFileSync(path.join(root, 'src/data/research-image-candidates.json'), 'utf8'));
   const fishIds = new Set(entries.map(entry => entry.id));
   const matched = Object.entries(imageCandidates).filter(([id, image]) => fishIds.has(id) && image.imageUrl && image.imageSourceUrl && image.imageCredit && image.imageLicense);
-  assert.equal(matched.length, 128, 'Count only image candidates attached to canonical fish IDs');
+  assert.equal(matched.length, 135, 'Count only image candidates attached to canonical fish IDs');
   assert.equal(matched.filter(([, image]) => image.imageStatus === 'cleared').length, 26);
-  assert.equal(matched.filter(([, image]) => image.imageStatus === 'needs_review').length, 100);
+  assert.equal(matched.filter(([, image]) => image.imageStatus === 'needs_review').length, 106);
   assert.equal(matched.filter(([, image]) => image.imageStatus === 'lookalike_authorised').length, 2);
+  assert.equal(matched.filter(([, image]) => image.imageStatus === 'lookalike_pending_authorisation').length, 1);
   const freshwaterPhotoBatch01 = ['dawkinsia-assimilis','rocio-octofasciata-trade-archocentrus','dimidiochromis-compressiceps','aulonocara-hansbaenschi','guianacara-sphenozona'];
   for (const id of freshwaterPhotoBatch01) {
     const image = imageCandidates[id];
@@ -1087,6 +1088,21 @@ test('all attributed fish image candidates are included in the catalogue review 
     assert.ok(image.imageTargetScientificName && image.imageUrl.startsWith('https://upload.wikimedia.org/'), 'Freshwater batch 02 candidate must use a recorded direct Commons image URL: ' + id);
     assert.ok(image.imageSourceUrl && image.imageCredit && image.imageLicense, 'Freshwater batch 02 candidate must retain source, creator and licence: ' + id);
   }
+  const freshwaterPhotoBatch03 = ['geophagus-sveni','hypsophrys-nicaraguensis','apistogramma-panduro-trade-pandurini','geophagus-heckelii','apistogramma-viejita','guianacara-owroewefi'];
+  for (const id of freshwaterPhotoBatch03) {
+    const image = imageCandidates[id];
+    assert.ok(fishIds.has(id), 'Freshwater photo batch 03 ID must match a canonical fish: ' + id);
+    assert.equal(image.imageStatus, 'needs_review', 'Freshwater batch 03 candidate must remain provisional: ' + id);
+    assert.equal(image.imageMatchType, 'exact', 'Freshwater batch 03 candidate must retain exact-taxon target metadata: ' + id);
+    assert.ok(image.imageTargetScientificName && image.imageUrl.startsWith('https://commons.wikimedia.org/wiki/Special:FilePath/'), 'Freshwater batch 03 candidate must use a recorded Commons file path: ' + id);
+    assert.ok(image.imageSourceUrl && image.imageCredit && image.imageLicense, 'Freshwater batch 03 candidate must retain source, creator and licence: ' + id);
+  }
+  const festaeLookalike = imageCandidates['mesoheros-festae'];
+  assert.equal(festaeLookalike.imageStatus, 'lookalike_pending_authorisation');
+  assert.equal(festaeLookalike.imageMatchType, 'lookalike');
+  assert.equal(festaeLookalike.imageTargetId, 'mesoheros-festae');
+  assert.ok(festaeLookalike.imageUrl.startsWith('https://commons.wikimedia.org/wiki/Special:FilePath/'));
+  assert.ok(festaeLookalike.imageSourceUrl && festaeLookalike.imageCredit && festaeLookalike.imageLicense);
   for (const [id, image] of matched.filter(([, image]) => image.imageStatus === 'needs_review')) {
     assert.ok(image.imageUrl && image.imageSourceUrl && image.imageCredit && image.imageLicense, 'Provisional image must retain attribution and licence for ' + id);
   }
