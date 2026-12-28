@@ -1765,11 +1765,11 @@ Research safeguards:
 
 The GitHub-only re-audit compared the 830 canonical fish IDs against `src/data/fish-preview.ts`, fish entries in `src/data/catalogue-research.ts`, and `src/data/research-image-candidates.json`. Non-canonical legacy IDs were excluded from the count.
 
-- **46 unique canonical fish IDs** have a sourced image record across those sources.
+- **49 unique canonical fish IDs** have a sourced image record across those sources.
 - **25** exact-taxon, user-confirmed images are eligible for cleared assignment.
 - **20** attributed image records are now classified as provisional visual-review candidates, including exact-taxon observations awaiting comparison. They may display with an explicit review label, not as cleared images.
 - **1** existing image is held as permission-required because its recorded reuse statement is not a standard open licence.
-- **784** canonical fish still have no sourced image candidate in these audited sources.
+- **781** canonical fish still have no sourced image candidate in these audited sources.
 
 The catalogue now supports an explicit lookalike record using `imageMatchType: lookalike`, the exact canonical `imageTargetId`, and complete source, creator and licence metadata. The image is labelled as a lookalike awaiting comparison and authorisation. It is not counted as an exact match or cleared until authorised. This addendum supersedes the previous image totals for the current checkpoint only; earlier batch notes remain historical snapshots.
 
