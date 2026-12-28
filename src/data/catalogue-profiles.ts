@@ -1001,6 +1001,23 @@ const CATALOGUE_DETAILED_PROFILES_SOURCE: Record<string, CatalogueDetailedProfil
     imageNotes: 'Lookalike only: generic Ancistrus photograph from Tennessee Aquarium, not a confirmed L111 specimen. Same genus, different/unknown species. CC BY-SA 3.0. Keep the visible lookalike label and replace when an exact L111 photograph is available.',
     imageStatus: 'lookalike_pending_authorisation'},
 
+  'pleco-l089': {
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/d/d8/Ancistrus_sp._%22wabenmuster%22_or_%22honeycomb%22.png',
+    imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Ancistrus_sp._%22wabenmuster%22_or_%22honeycomb%22.png',
+    imageCredit: 'EnjiBenji',
+    imageLicense: 'CC0 1.0',
+    imageReviewedAt: '2026-12-28',
+    imageNotes: 'Very close lookalike: Commons identifies this as male Ancistrus sp. “wabenmuster” / honeycomb, matching the L089 Honeycomb Patterned Ancistrus trade form, but the L-number is not independently confirmed on the file page. CC0 1.0. Keep the visible lookalike label until exact L089 identity is confirmed.',
+    imageStatus: 'lookalike_pending_authorisation'},
+  'pleco-l180': {
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/7/7a/Ancistrus_L-181.jpg',
+    imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Ancistrus_L-181.jpg',
+    imageCredit: 'Fcbaum',
+    imageLicense: 'CC BY 4.0',
+    imageReviewedAt: '2026-12-28',
+    imageNotes: 'Very close lookalike: exact L181 Ancistrus photograph, a related white-spot bristlenose close to L180, but not the L180 specimen. CC BY 4.0. Keep the visible lookalike label and replace when an exact L180 photograph is available.',
+    imageStatus: 'lookalike_pending_authorisation'},
+
 };
 
 const blankDetailedProfile: FishDetailedProfile = {
