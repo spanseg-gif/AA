@@ -1698,3 +1698,33 @@ All ten drafts contain the 12-section research structure, ten distinct Feeding f
 **Inventory:** 520 canonical pleco listings. Before this batch: 223 distinct researched profiles and 297 outstanding. After this batch: **232 distinct researched profiles and 288 outstanding** (net change: +9). L039 was already included in the before count and is not counted twice. These counts exclude placeholder-only records and do not treat alias/queue rows as canonical listings.
 
 **Status:** Completed & verified for code build and GitHub Pages publication. Workflow #1879 (`52257907035`) passed build, regression/catalogue tests, publication, live bundle/inventory/deployed-commit verification and Chromium launch. Research-count correction is recorded separately; this does not clear images or establish completion of every unresolved field.
+
+
+## Freshwater fish research batch 06 — ten existing canonical identities (28 December 2026)
+
+Ten existing Freshwater-assigned catalogue entries now have common-name-first research drafts in `src/data/freshwater-fish-research-batch-06.ts`, integrated through `src/data/fish-research-profiles.ts`. No new fish rows, aliases, water-type assignments or images were added.
+
+- **Giraffe cichlid** — *Nimbochromis venustus* — `nimbochromis-venustus`
+- **African banded barb** — *Enteromius fasciolatus* — `enteromius-fasciolatus`
+- **Border barb** — *Amatolacypris trevelyani* — `amatolacypris-trevelyani`
+- **Cherry barb** — *Puntius titteya* — `puntius-titteya`
+- **Slender barb** — *Enteromius unitaeniatus* — `enteromius-unitaeniatus`
+- **Tiger barb** — *Puntigrus tetrazona* — `puntigrus-tetrazona`
+- **Siamese fighting fish** — *Betta splendens* — `betta-splendens`
+- **Rainbow cichlid** — *Herotilapia multispinosa* — `herotilapia-multispinosa`
+- **African butterfly cichlid** — *Anomalochromis thomasi* — `anomalochromis-thomasi`
+- **Agassiz’s dwarf cichlid** — *Apistogramma agassizii* — `apistogramma-agassizii`
+
+Research safeguards:
+- Common names lead the catalogue and profile presentation; scientific names remain inside identification details.
+- Each draft includes the 12-section profile structure, ten distinct Feeding fields, community verdict/reason, unresolved evidence and one consolidated References section at the bottom.
+- Border barb is treated as a conservation-sensitive, Endangered South African native fish. Routine community-aquarium acquisition is not recommended; current legal and permit requirements remain unverified.
+- Slender barb has natural-history evidence but insufficient verified aquarium husbandry data. Its community suitability is left Not assessed rather than guessed.
+- Rainbow cichlid references differ between typical captive size and a larger maximum standard-length record; both are retained with their measurement context.
+- Agassiz’s dwarf cichlid male/female size difference is shown only because a species-specific specialist reference reports distinct maxima. The very acidic pH reported for some wild breeding populations is not presented as a universal target for commercial stock.
+- No photograph, image licence or reuse clearance was assigned or claimed. South African legal status remains unverified where noted.
+
+**Inventory effect:** all ten IDs were confirmed as existing entries in the active `Complete fish inventory` section. This is a profile-only update; canonical fish-row count and water-type assignments are unchanged. Image verification remains outstanding for these entries.
+
+**Status:** Implemented; automated regression, build, deployment and live verification pending. Do not mark Completed & verified until the GitHub Actions workflow and deployed application checks pass.
+
