@@ -30,7 +30,7 @@ const applied = (p: any) => [
 ];
 export const BRACKISH_FISH_RESEARCH_BATCH_12: Record<string, FishResearchProfile> = {
   'syngnathus-watermeyeri': (() => {
-    const p = {
+    const p: Omit<FishResearchProfile, 'status'> = {
       id: 'syngnathus-watermeyeri',
       reviewedOn: '2026-12-28',
       identification: "River Pipefish — Syngnathus watermeyeri.",
@@ -50,7 +50,7 @@ export const BRACKISH_FISH_RESEARCH_BATCH_12: Record<string, FishResearchProfile
     return make({ ...p, appliedResearchNotes: applied(p) });
   })(),
   'monodactylus-falciformis': (() => {
-    const p = {
+    const p: Omit<FishResearchProfile, 'status'> = {
       id: 'monodactylus-falciformis',
       reviewedOn: '2026-12-28',
       identification: "Cape Moony — Monodactylus falciformis.",
@@ -70,7 +70,7 @@ export const BRACKISH_FISH_RESEARCH_BATCH_12: Record<string, FishResearchProfile
     return make({ ...p, appliedResearchNotes: applied(p) });
   })(),
   'galeichthys-feliceps': (() => {
-    const p = {
+    const p: Omit<FishResearchProfile, 'status'> = {
       id: 'galeichthys-feliceps',
       reviewedOn: '2026-12-28',
       identification: "White Sea Catfish — Galeichthys feliceps.",
@@ -90,7 +90,7 @@ export const BRACKISH_FISH_RESEARCH_BATCH_12: Record<string, FishResearchProfile
     return make({ ...p, appliedResearchNotes: applied(p) });
   })(),
   'chelon-richardsonii': (() => {
-    const p = {
+    const p: Omit<FishResearchProfile, 'status'> = {
       id: 'chelon-richardsonii',
       reviewedOn: '2026-12-28',
       identification: "Southern Mullet — Chelon richardsonii.",
@@ -110,7 +110,7 @@ export const BRACKISH_FISH_RESEARCH_BATCH_12: Record<string, FishResearchProfile
     return make({ ...p, appliedResearchNotes: applied(p) });
   })(),
   'liza-tricuspidens': (() => {
-    const p = {
+    const p: Omit<FishResearchProfile, 'status'> = {
       id: 'liza-tricuspidens',
       reviewedOn: '2026-12-28',
       identification: "Striped Mullet — Liza tricuspidens.",
@@ -130,7 +130,7 @@ export const BRACKISH_FISH_RESEARCH_BATCH_12: Record<string, FishResearchProfile
     return make({ ...p, appliedResearchNotes: applied(p) });
   })(),
   'gerres-methueni': (() => {
-    const p = {
+    const p: Omit<FishResearchProfile, 'status'> = {
       id: 'gerres-methueni',
       reviewedOn: '2026-12-28',
       identification: "Evenfin Pursemouth — Gerres methueni.",
@@ -150,7 +150,7 @@ export const BRACKISH_FISH_RESEARCH_BATCH_12: Record<string, FishResearchProfile
     return make({ ...p, appliedResearchNotes: applied(p) });
   })(),
   'pomadasys-commersonnii': (() => {
-    const p = {
+    const p: Omit<FishResearchProfile, 'status'> = {
       id: 'pomadasys-commersonnii',
       reviewedOn: '2026-12-28',
       identification: "Spotted Grunter — Pomadasys commersonnii.",
@@ -170,7 +170,7 @@ export const BRACKISH_FISH_RESEARCH_BATCH_12: Record<string, FishResearchProfile
     return make({ ...p, appliedResearchNotes: applied(p) });
   })(),
   'rhabdosargus-holubi': (() => {
-    const p = {
+    const p: Omit<FishResearchProfile, 'status'> = {
       id: 'rhabdosargus-holubi',
       reviewedOn: '2026-12-28',
       identification: "Cape Stumpnose — Rhabdosargus holubi.",
@@ -190,7 +190,7 @@ export const BRACKISH_FISH_RESEARCH_BATCH_12: Record<string, FishResearchProfile
     return make({ ...p, appliedResearchNotes: applied(p) });
   })(),
   'acanthopagrus-berda': (() => {
-    const p = {
+    const p: Omit<FishResearchProfile, 'status'> = {
       id: 'acanthopagrus-berda',
       reviewedOn: '2026-12-28',
       identification: "River Bream — Acanthopagrus berda.",
@@ -210,7 +210,7 @@ export const BRACKISH_FISH_RESEARCH_BATCH_12: Record<string, FishResearchProfile
     return make({ ...p, appliedResearchNotes: applied(p) });
   })(),
   'ambassis-productus': (() => {
-    const p = {
+    const p: Omit<FishResearchProfile, 'status'> = {
       id: 'ambassis-productus',
       reviewedOn: '2026-12-28',
       identification: "Longspine Glassy — Ambassis productus.",
