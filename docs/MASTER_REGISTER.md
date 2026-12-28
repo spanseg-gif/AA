@@ -1744,5 +1744,5 @@ All three remain `needs_review`. The file pages identify the relevant taxa and p
 - **Pleco inventory:** 525 canonical listings; 266 connected research profiles; 259 without a connected profile.
 - **Ten profiles applied:** LDA78, L354, L238, LDA20, L523, L486, L504, L463, L270 and L474.
 - **Identity safeguards:** LDA78 remains separate from L205; L354 is *Spectracanthicus zuanoni* with *Oligancistrus* generic usage noted; L238/LDA040 are one allocation; LDA20/LDA21 are one *P. caenosa* allocation; L270/L307/LDA76 are one population; L474 remains separate from L129/L340/L454 populations.
-- **Status:** **Implemented not yet verified.** Regression tests, type-check/build, Pages publication and live Chromium verification are pending for this third batch.
+- **Status:** **Completed & verified.** GitHub Actions workflow [#2011](https://github.com/spanseg-gif/AA/actions/runs/52273415918) passed regression/catalogue tests, TypeScript check, production build, GitHub Pages publication, live inventory and alias verification, and Chromium rendering. Verified deployed commit: `b8040be2f92941649ea543ce004ce9b263fb6df5`.
 

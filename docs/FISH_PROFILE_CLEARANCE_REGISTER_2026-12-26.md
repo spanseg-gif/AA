@@ -165,7 +165,7 @@ Identity and evidence safeguards:
 - L463 is kept separate from similar Bolivian Ancistrus forms; seasonal temperature variation is noted.
 - L270, L307 and LDA76 are the same Curuá Una Hypancistrus allocation; L474 remains a separate Cinaruco population within the *H. debilittera* complex.
 
-**Pleco research totals after this batch:** 525 canonical listings; 266 connected research profiles; 259 listings still without a connected profile. These counts measure connected-profile presence, not full research completeness or image clearance. No images were assigned or cleared. This batch is **Implemented not yet verified** pending CI, Pages publication and live app verification.
+**Pleco research totals after this batch:** 525 canonical listings; 266 connected research profiles; 259 listings still without a connected profile. These counts measure connected-profile presence, not full research completeness or image clearance. No images were assigned or cleared. **Status: Completed & verified** in GitHub Actions workflow #2011 (run ID `52273415918`): regression tests, type-check, production build, Pages publication, live inventory/deployed-commit and alias checks, and Chromium rendering all passed. Verified deployed commit: `b8040be2f92941649ea543ce004ce9b263fb6df5`.
 
 ## Allocation target
 
