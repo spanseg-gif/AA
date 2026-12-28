@@ -2117,3 +2117,13 @@ Deployment run **#2133** (`52373567605`) passed the build, regression, Pages pub
 The dedicated registry already contained an exact-taxon provisional image candidate for Agassiz's dwarf cichlid (`apistogramma-agassizii`): Cisamarc's Wikimedia Commons photograph, CC BY-SA 3.0, original 3,483 × 2,613 px. The candidate remains `needs_review`.
 
 The missing app image was caused by the custom entry in `src/App.tsx` hard-coding empty image fields and `no_match_found`, overriding the existing registry candidate. The app entry now reads its image URL, source, creator, licence, status and review notes from the registry. A regression test was added. Deployment run **#2137** must pass before this app correction is marked live. Image coverage totals remain **170/828** because this candidate was already counted in the registry.
+
+## Photo-upload purpose and image-quality scope — 28 December 2026
+
+The photo-upload feature is currently for **updating photographs on existing fish records only**. It is not being used to create catalogue fish or add new stock. The administrator can upload a replacement image for an existing fish, add an image where an existing fish has none, or replace a photograph that is blurry, unclear, too dark, poorly framed, too small to identify, outdated, unsuitable, or shows the wrong fish. The fish's canonical record, research and inventory count remain unchanged. New fish creation is a separate future capability and is outside the current photo-upload task.
+
+Current reconciled baseline: **828 existing canonical fish records**; **170/828** have an image URL/source record across the three audited GitHub image sources; **658/828** have no image URL/source record in those sources. The 170 source-bearing records have not all passed a catalogue-wide clarity, framing, subject-accuracy, URL-reachability and live-render audit. Missing-image work and poor-image replacement work must both remain in scope. Image assignments and replacements never increment the fish count.
+
+The Agassiz's dwarf cichlid candidate was already present in the registry as an attributed `needs_review` image; the app override was corrected and deployment **#2139** (`52375804002`) passed build, regression, Pages publication and published-app verification for commit `bf501113a2f4fff5966fa1c7da8df4db260f4158`. The image remains provisional pending review. No source-coverage or fish-inventory count changes result from this wiring fix.
+
+**Status:** source counts reconciled; Agassiz app wiring deployed and smoke-verified; catalogue-wide photo quality and rendered-image audit still outstanding.
