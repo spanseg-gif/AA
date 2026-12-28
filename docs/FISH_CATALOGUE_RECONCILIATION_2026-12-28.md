@@ -165,3 +165,12 @@ The follow-on read-only audit is recorded in [`research/catalogue/image-search/I
 - The live UI inspection covered one freshwater fish group only. The remaining image-bearing records in `fish-preview.ts` and `catalogue-research.ts`, other fish groups, Marine and Brackish views, and full catalogue-wide rendering remain unaudited.
 
 **Status:** Dedicated-registry URL reachability **Completed & verified (109/109)**; sampled Corydoras & Aspidoras app rendering **Completed & verified**; catalogue-wide image rendering **Not completed**; assigned-counter discrepancy **Open**. No app code or catalogue assignments were changed by this audit. No new application deployment was triggered by these documentation-only commits.
+
+
+## Counter clarification — Corydoras & Aspidoras image audit (28 December 2026)
+
+The prior live-render note compared the Corydoras & Aspidoras label `50 visible · 44 assigned · 6 to confirm` with 41 observed rendered images. This was not a valid like-for-like comparison. The `fishDirectoryCountLabel()` implementation in `src/App.tsx` defines `assigned` as `records.length - pending`, where `pending` counts records with `waterTypeAssignmentPending === true`. The 44 assigned / 6 to confirm values refer to water-type assignment, not image assignment.
+
+The independent browser observation remains 41 of 50 rows with loaded image elements and nine explicit text-only image states. No broken image element or unlabeled blank frame was observed in that inspected group. The apparent 44-versus-41 discrepancy is **resolved as a terminology misunderstanding**, not an image-counter defect. The detailed audit was corrected in commit `5685a88feaebff0f4f05b38e28847a2d94182afa`.
+
+Further live inspection of Marine and Brackish groups was attempted but the public browser inspection service returned an insufficient-credits error before navigation. No new claims are made about those groups; their live rendering remains unaudited. Source-level checks can continue without that browser service, but they cannot substitute for in-app rendering verification.
