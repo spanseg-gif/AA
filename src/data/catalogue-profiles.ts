@@ -827,13 +827,13 @@ const CATALOGUE_DETAILED_PROFILES_SOURCE: Record<string, CatalogueDetailedProfil
     }
   },
   "rineloricaria-fallax": {
-    "imageUrl": "",
-    "imageSourceUrl": "",
-    "imageCredit": "Not assigned",
-    "imageLicense": "Not assigned — reuse licence not verified",
-    "imageStatus": "no_match_found",
-    "imageReviewedAt": "2026-12-20",
-    "imageNotes": "Only specialist database images and historical plates with unclear reuse rights were found. Keep image unassigned until original source and licence can be verified.",
+    "imageUrl": "/AA/images/catalogue/rineloricaria-fallax-meta-ai.webp",
+    "imageSourceUrl": "User-provided Meta AI artwork (uploaded to Aquarium Adventures Library)",
+    "imageCredit": "AI-generated with Meta AI (user-provided)",
+    "imageLicense": "AI-generated artwork — Meta AI terms apply; not a documentary photograph",
+    "imageStatus": "generated_ai_pending_visual_review",
+    "imageReviewedAt": "2026-12-28",
+    "imageNotes": "User confirmed this image is the intended Rineloricaria fallax artwork. AI-generated illustration, not a documentary photograph; exact morphology has not been independently validated. Replaceable when a better image is available.",
     "profile": {
       "identification": "Whiptail catfish, Rineloricaria fallax, a slender freshwater loricariid with a long, tapering body and flattened head. Older sources may refer to it as Hemiloricaria fallax, but Rineloricaria is the currently accepted genus.",
       "origin": "Upper Rupununi and Branco River basins in Guyana and Brazil.",
