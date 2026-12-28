@@ -88,9 +88,35 @@ All ten IDs were confirmed as existing canonical register rows before profile ap
 
 **Inventory effect:** profile-only update; the GitHub register remains 811 canonical fish rows. No new records, duplicate IDs or alias merges were introduced. Existing image metadata and clearance states were not changed by this research pass. All ten profiles remain research drafts; this is not image clearance or completed care approval. Deployment and live verification are pending.
 
+## Pleco research batch — ten canonical profiles applied (28 December 2026)
+
+Ten existing canonical Pleco identities now have species- or trade-form research connected directly to their live detail profiles. No new fish identities were created. Research is applied in `src/data/fish-research-profiles.ts`; every profile uses common names as its primary identity, keeps scientific names in profile details, has ten separate Feeding fields, and consolidates sources in the bottom References section.
+
+- **Big-spot Peckoltia** — *Ancistomus cf. feldbergae* · `pleco-l163`
+- **Black Cactus Pleco** — *Pseudacanthicus* sp. L320 · `pleco-l320`
+- **Brilliant Bristlenose** — *Ancistrus* sp. L107/L184/LDA003 · `pleco-l107`
+- **Black-eyed Yellow Bristlenose** — captive-bred *Ancistrus* form; modern L144 trade label · `pleco-l144`
+- **Black-spotted Hypostomus** — *Hypostomus nigromaculatus* · `pleco-lda12`
+- **Bolivian Frog-headed Bristlenose** — *Ancistrus* sp. L514 · `pleco-l514`
+- **Bloodfin Bulldog Pleco** — *Chaetostoma lineopunctatum* · `pleco-l276`
+- **Blue Panaque** — *Iriancistrus beggini* (2026 new combination) · `pleco-l239`
+- **Blue Phantom Pleco** — L128, undescribed loricariid; generic placement unresolved · `pleco-l128`
+- **Blue-eyed Red-fin Pleco** — *Hypostomus soniae* · `pleco-l137`
+
+**Identity corrections applied alongside the research:**
+- LDA003 is consolidated as a searchable alias of Brilliant Bristlenose L107/L184; it is not a separate fish.
+- L187a is removed as a duplicate canonical row and retained as a searchable alias of Joropo Rubbernose Pleco L445, following the earlier AA identity decision.
+- L320 remains *Pseudacanthicus* sp.; the proposed *P. fordi* association is not accepted as proven.
+- L163 remains a provisional *Ancistomus cf. feldbergae* identity; sources disagree on whether it is distinct from the L012/L013 form.
+- The common L144 label is treated as a captive yellow bristlenose form, not automatically as the original wild L144 identity.
+- L239 follows the 2026 transfer to *Iriancistrus beggini*. L128 is not automatically renamed because its possible relationship to *Iriancistrus subviridis* remains unconfirmed.
+- L514 is displayed under the specialist common name Bolivian Frog-headed Bristlenose; the former “Blanco Bristlenose” label remains an alias.
+
+**Canonical inventory after duplicate consolidation:** 828 fish listings overall; 525 Pleco listings; 246 Pleco profiles connected; 279 Pleco listings still without a connected profile. Profile presence does not mean every field is complete or that an image is cleared. No image clearance or water-type change was made by this batch. Deployment and live verification are pending.
+
 ## Allocation target
 
-**830 unique fish listings** are recorded below. This complete inventory is the authoritative name-and-placement list for the next research phase; it deliberately contains no care profiles or stocking advice. The application now reads this inventory directly, validates all 830 IDs and common names as unique during the build, and creates one live catalogue entry per register row.
+**828 unique fish listings** are recorded below. This complete inventory is the authoritative name-and-placement list for the next research phase; it deliberately contains no care profiles or stocking advice. The application now reads this inventory directly, validates all 828 IDs and common names as unique during the build, and creates one live catalogue entry per register row.
 
 ## Application allocation rules
 
@@ -101,7 +127,7 @@ All ten IDs were confirmed as existing canonical register rows before profile ap
 - Fish detail pages now display structured research where a profile has been added. Unverified fields and open research tasks are shown explicitly; draft profiles do not automatically authorise compatibility or stocking advice.
 - The active application fish collection is built from GitHub-native sources only. No Base44 import is included in the active catalogue.
 
-**Current post-audit register count: 830 rows, 830 unique IDs and 830 unique common-name titles.** The older aggregate water-type and allocation snapshots further below are historical and remain subject to the separate full reconciliation.
+**Current post-audit register count: 828 rows, 828 unique IDs and 828 unique common-name titles.** The older aggregate water-type and allocation snapshots further below are historical and remain subject to the separate full reconciliation.
 
 ## Brackish fish intake and profile batch 09 — 28 December 2026
 
@@ -524,15 +550,13 @@ Sources: [ScotCat — L142/LDA033](https://www.scotcat.com/loricariidae/baryanci
 - **Big-spot Peckoltia** — *Ancistomus cf. feldbergae* · Plecos & suckermouth catfish · Freshwater · `pleco-l163`
 - **Black Cactus Pleco** — *Pseudacanthicus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l320`
 - **Black Wing Pleco** — *Guyanancistrus niger* · Plecos & suckermouth catfish · Freshwater · `pleco-l039`
-- **Black-and-white Bristlenose** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda03`
 - **Black-eyed Yellow Bristlenose** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l144`
-- **Black-finned Rubbernose Pleco** — *Chaetostoma dorsale* · Plecos & suckermouth catfish · Freshwater · `pleco-l187-a`
 - **Black-spotted Hypostomus** — *Hypostomus nigromaculatus* · Plecos & suckermouth catfish · Freshwater · `pleco-lda12`
-- **Blanco Bristlenose** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l514`
+- **Bolivian Frog-headed Bristlenose** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l514`
 - **Blizzard Cactus Pleco** — *Pseudacanthicus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l065`
 - **Blonde Rubbernose Bulldog Pleco (L187b / L444)** — *Chaetostoma formosae* · Plecos & suckermouth catfish · Freshwater · `pleco-l187b`
 - **Bloodfin Bulldog Pleco** — *Chaetostoma lineopunctatum* · Plecos & suckermouth catfish · Freshwater · `pleco-l276`
-- **Blue Panaque** — *Baryancistrus beggini* · Plecos & suckermouth catfish · Freshwater · `pleco-l239`
+- **Blue Panaque** — *Iriancistrus beggini* · Plecos & suckermouth catfish · Freshwater · `pleco-l239`
 - **Blue Phantom Pleco** — *Hemiancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l128`
 - **Blue-eyed Red-fin Pleco** — *Hypostomus soniae* · Plecos & suckermouth catfish · Freshwater · `pleco-l137`
 - **Blue-spotted Pleco** — *Spectracanthicus punctatissimus* · Plecos & suckermouth catfish · Freshwater · `pleco-l016`
