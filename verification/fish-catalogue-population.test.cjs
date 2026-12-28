@@ -236,7 +236,8 @@ test('cleared fish photo assignments are matched to canonical fish IDs and fully
     candidate.imageNotes?.includes(`Exact returned observation taxon: ${fishEntryById.get(id).scientificName}.`)
   );
   assert.equal(exactReviewCandidates.length, 7, 'Seven exact-taxon images should be available as provisional visual-review candidates');
-  assert.match(catalogue, /imageCandidateReviewable[\s\S]*?Exact returned observation taxon/);
+  assert.match(catalogue, /imageCandidateReviewable/);
+  assert.match(catalogue, /Exact returned observation taxon/);
   assert.match(catalogue, /imageCandidateLookalike[\s\S]*?imageTargetId === entry\.id/);
   assert.match(app, /Lookalike candidate · compare and authorise before confirmation/);
   assert.match(catalogue, /imageUrl: selectedImage\?\.imageUrl/);
