@@ -466,3 +466,16 @@ The existing Tiger Pleco record now has a 12-section research draft. L002 and L0
 - **Black Cactus Pleco L320:** retain *Pseudacanthicus* sp. L320. A historical proposed association with *P. fordi* is not sufficiently established for a species-level assignment.
 - **Black-eyed Yellow Bristlenose L144:** describe the modern captive yellow form separately from the uncertain historical wild L144 identity; the L144 trade label is used inconsistently.
 
+
+
+## 28 December 2026 — Pleco research batch 2 identity notes
+
+- **L292 and L293:** both are distinct *Ancistrus* sp. identities from the Rio Aripuanã. L292 is the larger white-spotted form; do not merge the L293 allocation into it.
+- **L308:** retain *Hypostomus* sp. L308. Its history includes incorrect photographs and an erroneous earlier L289 label; L289 is a separate Ancistrus allocation.
+- **L311:** keep at *Hypostomus* sp. level. Aquarium Glaser notes that the match to *H. roseopunctatus* is uncertain because the Bahia export locality does not fit the described southern distribution.
+- **L515:** retain *Panaqolus* sp. from the Rio Bodoquero. L-Welse reports a 10 cm fish, 80 cm tank reference and no successful captive breeding at the time of its record.
+- **L146:** retain *Peckoltichthys cf. bachi*. Seriously Fish groups L146/L232 with *P. bachi*; Welsfans treats L146/LDA30 as cf. bachi and questions the L232 match. Keep the existing AA alias grouping but retain the uncertainty in the profile.
+- **L461 and L462:** separate locality forms from the Rio El Fuerte and Rio Las Cascadas, respectively, within an undescribed cold-stream Ancistrini lineage.
+- **L472:** keep *Pterygoplichthys cf. gibbiceps* separate from L165 pending confirmation.
+- **LDA41:** retain *Chaetostoma* sp. LDA41. “Mato Grosso Bulldog Pleco” is a descriptive catalogue common name, not a verified established trade name.
+
