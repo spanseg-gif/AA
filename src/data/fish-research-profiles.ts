@@ -6456,10 +6456,6 @@ FISH_RESEARCH_PROFILES["pleco-l395"] = createPlecoResearchDraft({
       "url": "https://www.scotcat.com/loricariidae/panaqolus_nix.htm"
     },
     {
-      "label": "Cramer & Rapp Py-Daniel (2015) — original species description",
-      "url": "https://www.scielo.br/j/ni/a/"
-    },
-    {
       "label": "Welse.net — L-number list 301–400",
       "url": "https://www.welse.net/seiten/l_nummern_liste301bis400.htm"
     }
@@ -6671,14 +6667,6 @@ FISH_RESEARCH_PROFILES["pleco-l401"] = createPlecoResearchDraft({
       "label": "ScotCat — Hypancistrus sp. L401",
       "url": "https://www.scotcat.com/loricariidae/hypancistrus_sp_l401.htm"
     },
-    {
-      "label": "L-Welse — L401 species record",
-      "url": "https://www.l-welse.com/reviewpost/showproduct.php/product/"
-    },
-    {
-      "label": "Aquarium Glaser — L401 trade identity and husbandry",
-      "url": "https://www.aquariumglaser.de/en/"
-    }
   ],
   "feedingNotes": [
     "Adult feeding frequency: Offer a deliberate daily feeding as a practical starting point; adjust to body condition and observed intake.",
