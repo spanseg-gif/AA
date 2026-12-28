@@ -84,3 +84,25 @@ No image was allocated for **Assimilis barb**, **Border barb**, **Eight-band bar
 - **Deployed commit:** `0e49f9610119b8716935d64d8055d0faf9027873`.
 
 **Next:** resume the paused fish research batches, while keeping research-profile completion, image clearance and South African legal review as separate status measures.
+
+
+## GitHub-only image inventory reconciliation — 28 December 2026 (refresh)
+
+Reconciled the active `Complete fish inventory` section against the current image-candidate registry after discovery batch 04:
+
+- Active canonical fish inventory: **830 unique IDs**.
+- Image-candidate registry: **186 records**; **55 keys** match active canonical fish IDs. The remaining **131 unmatched keys** are excluded from current catalogue coverage.
+- Canonical matches: **26 marked cleared**, **27 marked needs_review**, and **2 lookalikes pending individual authorisation**.
+- **775 canonical fish IDs** have no matching image-candidate record.
+- These are registry metadata counts only. They do not prove every URL loads, that every image has been visually verified in the app, or that pending candidates are authorised for final display.
+
+
+## Image-source discovery batch 04 — 28 December 2026
+
+Three additional photo candidates have been added to the GitHub image registry:
+
+- **Dwarf angelfish (Leopold's angelfish)** — *Pterophyllum leopoldi* · `pterophyllum-leopoldi` · Andrew Bogott (current revision colour-adjusted by Togabi) · CC BY-SA 4.0 · Wikimedia Commons · 2,572 × 2,204 px. Status: `needs_review`.
+- **Gibberosa cichlid** — *Cyphotilapia gibberosa* · `cyphotilapia-gibberosa` · George Berninger (current revision colour-adjusted by Togabi) · CC BY-SA 4.0 · Wikimedia Commons · 1,991 × 1,363 px. Status: `needs_review`.
+- **Grant's peacock** — *Aulonocara stuartgranti* · `aulonocara-stuartgranti` · Riftreef · CC BY 2.5 selected · Wikimedia Commons. Status: `needs_review`. Important filename mismatch: the source filename says `Aulonocara jacobfreigi.jpg`, but its Commons description identifies the subject as *A. stuartgranti* (Riftreef). Verify the photographed phenotype/variant before authorisation.
+
+All three are provisional exact-taxon candidates, not cleared photographs. No image-render verification or final user authorisation is claimed.

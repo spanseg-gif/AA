@@ -1996,5 +1996,38 @@
     "imageTargetScientificName": "Cincelichthys bocourti",
     "imageReviewedAt": "2026-12-28",
     "imageNotes": "Commons file depicts Cichlasoma bocourti (Chisel-tooth Cichlid), an established synonym of the accepted name Cincelichthys bocourti; taxonomy cross-checked against GBIF. Photographer NasserHalaweh; CC BY-SA 4.0. Provisional exact-taxon candidate only; compare the photographed specimen and final authorisation remain pending."
+  },
+  "pterophyllum-leopoldi": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pterophyllum_leopoldi.png?width=1000",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Pterophyllum_leopoldi.png",
+    "imageCredit": "Andrew Bogott (current file revision colour-adjusted by Togabi)",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageStatus": "needs_review",
+    "imageMatchType": "exact",
+    "imageTargetScientificName": "Pterophyllum leopoldi",
+    "imageReviewedAt": "2026-12-28",
+    "imageNotes": "Commons file page identifies Pterophyllum leopoldi; original work by Andrew Bogott, with current colour-adjusted revision by Togabi; CC BY-SA 4.0. 2,572 × 2,204 pixels. Provisional exact-taxon candidate; visually compare fish identity and final authorisation remain pending."
+  },
+  "cyphotilapia-gibberosa": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cyphotilapia_gibberosa_-_GRB.jpg?width=1000",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Cyphotilapia_gibberosa_-_GRB.jpg",
+    "imageCredit": "George Berninger (current file revision colour-adjusted by Togabi)",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageStatus": "needs_review",
+    "imageMatchType": "exact",
+    "imageTargetScientificName": "Cyphotilapia gibberosa",
+    "imageReviewedAt": "2026-12-28",
+    "imageNotes": "Commons file description explicitly identifies Cyphotilapia gibberosa at Tokyo Tower Aquarium; original photograph by George Berninger, with current colour-adjusted revision by Togabi; CC BY-SA 4.0. 1,991 × 1,363 pixels. Provisional exact-taxon candidate; visual comparison and final authorisation remain pending."
+  },
+  "aulonocara-stuartgranti": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Aulonocara_jacobfreigi.jpg?width=1000",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Aulonocara_jacobfreigi.jpg",
+    "imageCredit": "Riftreef",
+    "imageLicense": "CC BY 2.5 (licensor also offers GFDL and CC BY-SA 3.0)",
+    "imageStatus": "needs_review",
+    "imageMatchType": "exact",
+    "imageTargetScientificName": "Aulonocara stuartgranti",
+    "imageReviewedAt": "2026-12-28",
+    "imageNotes": "Commons description explicitly identifies the photographed subject as Aulonocara stuartgranti, Riftreef. The filename Aulonocara jacobfreigi.jpg is misleading and must not be used as the taxonomic identification. Photographer/author Riftreef; CC BY 2.5 is selectable (other offered licences include GFDL and CC BY-SA 3.0). Provisional exact-taxon candidate; verify phenotype/variant against the Grant's peacock catalogue entry and obtain final authorisation before display."
   }
 }
