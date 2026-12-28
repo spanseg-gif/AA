@@ -29,3 +29,15 @@
 - Source and parser repair: implemented. 830-row inventory and water-type counts have been reconciled in regression expectations.
 - Latest pre-repair run failed because regression expectations still used the previous 820-row inventory and water-type counts. Runtime common-name validation has also been corrected from 820 to 830; rerun and live-app verification remain pending.
 - Do not mark Batch 12 completed or begin the next research batch until all checks pass and the deployed app visibly lists the restored entries.
+
+
+## Image-source discovery batch 02 — 28 December 2026
+
+- Added five exact-taxon photograph candidates to `src/data/research-image-candidates.json`: Cherry barb, African butterfly cichlid, Agassiz's dwarf cichlid, Blue acara, and Altum angelfish.
+- All five are `needs_review` exact matches with creator, source-file page, and licence metadata. They are not marked cleared; visual comparison and final authorisation remain outstanding.
+- No suitable source was allocated in this pass for Assimilis barb, Border barb, Eight-band barb, Eight-banded false barb, or Filament barb. Do not substitute an uncertain or watermarked photograph.
+- Latest prior publication checkpoint: workflow #1942 succeeded, including regression tests, type-check/build, Pages publication, live bundle/inventory checks, and Chromium app-shell rendering. This new batch is a subsequent source change and requires its own full verification.
+- Audit caveat: historical image totals are not being carried forward until the source register is reconciled against canonical IDs only. No legacy/non-canonical source identifiers are being used for allocations or totals.
+- Live UI observation from the #1942 Chromium check: the published shell still exposes a `DEVELOPMENT PREVIEW · Work in progress` label and extra Chemistry navigation item. These are separate UI discrepancies and should be corrected in a dedicated UI pass.
+
+**Status:** Image candidates implemented; deployment and rendered-image verification pending.
