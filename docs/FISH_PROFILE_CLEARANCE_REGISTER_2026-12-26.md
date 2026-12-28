@@ -114,6 +114,32 @@ Ten existing canonical Pleco identities now have species- or trade-form research
 
 **Canonical inventory after duplicate consolidation:** 828 fish listings overall; 525 Pleco listings; 246 Pleco profiles connected; 279 Pleco listings still without a connected profile. Profile presence does not mean every field is complete or that an image is cleared. No image clearance or water-type change was made by this batch. **Status: Completed & verified** in GitHub Actions workflow #1991 (run ID `52271157931`): regression tests, type-check, production build, Pages publication, live inventory/deployed-commit checks and Chromium rendering all passed. Verified deployed commit: `b2db4daa7099f85bc2ea2f49a60ef31caeeac98b`.
 
+## Pleco research batch — second ten profiles applied (28 December 2026)
+
+A second set of ten existing Pleco identities now has research connected directly to the live profile data. No new canonical fish rows were created.
+
+- **Aripuaña White-spot Bristlenose** — *Ancistrus* sp. L292 · `pleco-l292`
+- **Aripuanã Bristlenose** — *Ancistrus* sp. L293 · `pleco-l293`
+- **Aripuanã Hypostomus** — *Hypostomus* sp. L308 · `pleco-l308`
+- **Bahia Hypostomus** — *Hypostomus* sp. L311; locality and species identity disputed · `pleco-l311`
+- **Bodoquero Tiger Panaqolus** — *Panaqolus* sp. L515 · `pleco-l515`
+- **Bola Pleco** — *Peckoltichthys cf. bachi* L146/LDA30; L232 association unresolved · `pleco-l146`
+- **El Fuerte Mountain Pleco** — undescribed Ancistrini sp. L461 · `pleco-l461`
+- **Las Cascadas Mountain Pleco** — undescribed Ancistrini sp. L462 · `pleco-l462`
+- **Bolivian Sailfin Pleco** — *Pterygoplichthys cf. gibbiceps* L472 · `pleco-l472`
+- **Mato Grosso Bulldog Pleco** — undescribed *Chaetostoma* sp. LDA41; common name is a descriptive AA label · `pleco-lda41`
+
+Identity and evidence safeguards:
+- L292 and L293 remain separate despite sharing the Rio Aripuanã collection region.
+- L308 remains distinct from Ancistrus L289; historic L-number photographs and labels were misapplied.
+- L311 is not assigned to *Hypostomus roseopunctatus* because locality reports conflict and Aquarium Glaser explicitly questions the match.
+- L146 retains the provisional *Peckoltichthys cf. bachi* identification. L146/LDA30 are grouped in the existing AA alias allocation; the L232 relationship remains disputed in specialist sources.
+- L461 and L462 remain separate locality identities within an undescribed cold-stream Ancistrini lineage.
+- L472 is not merged with the established Sailfin Pleco L165.
+- LDA41's common name is descriptive; species-specific water, diet, breeding and social data remain unknown.
+
+**Pleco research totals after this batch:** 525 canonical listings; 256 connected research profiles; 269 listings still without a connected profile. These counts measure connected-profile presence, not full research completeness or image clearance. No images were assigned or cleared. This batch is **Implemented not yet verified** pending CI, Pages publication and live app verification.
+
 ## Allocation target
 
 **828 unique fish listings** are recorded below. This complete inventory is the authoritative name-and-placement list for the next research phase; it deliberately contains no care profiles or stocking advice. The application now reads this inventory directly, validates all 828 IDs and common names as unique during the build, and creates one live catalogue entry per register row.
@@ -519,8 +545,8 @@ Sources: [ScotCat — L142/LDA033](https://www.scotcat.com/loricariidae/baryanci
 - **Ancistrus Pleco (L159)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l159`
 - **Ancistrus Pleco (L180)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l180`
 - **Tapajós Ancistrus (L213 / L370)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l213`
-- **Ancistrus Pleco (L292)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l292`
-- **Ancistrus Pleco (L293)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l293`
+- **Aripuaña White-spot Bristlenose** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l292`
+- **Aripuanã Bristlenose** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l293`
 - **Jari Spotted Bristlenose** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l325`
 - **Brilliant Dwarf Bristlenose** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l327`
 - **Marajó Bristlenose** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l357`
@@ -561,11 +587,11 @@ Sources: [ScotCat — L142/LDA033](https://www.scotcat.com/loricariidae/baryanci
 - **Blue-eyed Red-fin Pleco** — *Hypostomus soniae* · Plecos & suckermouth catfish · Freshwater · `pleco-l137`
 - **Blue-spotted Pleco** — *Spectracanthicus punctatissimus* · Plecos & suckermouth catfish · Freshwater · `pleco-l016`
 - **Bodoquero Tiger Panaqolus** — *Panaqolus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l515`
-- **Bola Pleco** — *Peckoltichthys bachi* · Plecos & suckermouth catfish · Freshwater · `pleco-l146`
-- **El Fuerte Ancistrini (L461)** — *Ancistrini sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l461`
-- **Las Cascadas Ancistrini (L462)** — *Ancistrini sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l462`
+- **Bola Pleco** — *Peckoltichthys cf. bachi* · Plecos & suckermouth catfish · Freshwater · `pleco-l146`
+- **El Fuerte Mountain Pleco** — *Ancistrini sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l461`
+- **Las Cascadas Mountain Pleco** — *Ancistrini sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l462`
 - **Bolivian Sailfin Pleco** — *Pterygoplichthys cf. gibbiceps* · Plecos & suckermouth catfish · Freshwater · `pleco-l472`
-- **Brazilian Chaetostoma (LDA41)** — *Chaetostoma sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda41`
+- **Mato Grosso Bulldog Pleco** — *Chaetostoma sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda41`
 - **Brevis Peckoltia** — *Peckoltia brevis* · Plecos & suckermouth catfish · Freshwater · `pleco-lda78`
 - **Brick Pleco** — *Spectracanthicus cf. zuanoni* · Plecos & suckermouth catfish · Freshwater · `pleco-l354`
 - **Brilliant Bristlenose** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l107`
