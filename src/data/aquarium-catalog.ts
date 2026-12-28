@@ -354,6 +354,7 @@ const registeredFishAliasOverrides: Record<string, string[]> = {
   'pleco-l393': ['Cheese Creek Bristlenose', 'Ancistrus sp. Cheese Creek', 'L393'],
   'pleco-l394': ['Madre de Dios Hypostominae', 'Cochliodon sp. L394', 'Hypostomus sp. L394', 'L394'],
   'pleco-l401': ['Hypancistrus Pleco (L401)', 'Yellow Zebra', 'L401'],
+  'pleco-l406': ['Hystrix Cactus Pleco', 'L406'],
 };
 
 const registeredFishRecords: CanonicalCatalogueRecord[] = fishRegisterEntries.map(entry => {
