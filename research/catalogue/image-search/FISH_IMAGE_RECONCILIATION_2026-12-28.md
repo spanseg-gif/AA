@@ -34,10 +34,10 @@ Three GitHub-native image sources were joined to the 828 canonical IDs:
 Results:
 - **111** canonical IDs have a matching record in the dedicated image-candidate registry.
 - **7** canonical IDs have an image URL in the fish-preview source; 2 overlap with the dedicated registry, leaving 5 additional IDs.
-- **39** canonical IDs have a non-empty image URL in catalogue-research; 9 overlap with the dedicated registry, leaving 30 additional IDs.
-- The three sources contain **146 unique canonical fish IDs** with at least one image URL/source record.
-- **682 of 828** canonical fish IDs have no image URL/source record in these three audited sources.
-- Within the dedicated image-candidate registry, **717 canonical IDs** have no matching registry entry. This is a registry-only gap, not the full three-source gap; the 30 catalogue-research-only and 5 preview-only IDs explain the difference.
+- **38** canonical IDs have a non-empty image URL in catalogue-research; 9 overlap with the dedicated registry, leaving 29 additional IDs.
+- The three sources contain **145 unique canonical fish IDs** with at least one image URL/source record.
+- **683 of 828** canonical fish IDs have no image URL/source record in these three audited sources.
+- Within the dedicated image-candidate registry, **717 canonical IDs** have no matching registry entry. This is a registry-only gap, not the full three-source gap; the 29 catalogue-research-only and 5 preview-only IDs explain the difference.
 - Overlaps: 2 preview/registry IDs; 9 catalogue-research/registry IDs; no preview/catalogue-research overlap.
 
 These are source-record coverage counts. They do not prove that URLs currently load, that images render correctly on the live app, or that every candidate is suitable for final display.
@@ -54,7 +54,7 @@ The 83 provisional candidates may be displayed with the app's explicit provision
 ## Additional image-bearing source records
 
 - The fish-preview source contributes 5 unique canonical IDs beyond the registry: Guppy, Neon tetra, Platy, Zebra danio and Bronze Cory. Their source statuses are 3 needs-review, 1 permission-required and 1 cleared.
-- Catalogue-research contributes 30 unique canonical IDs beyond the registry. Its 39 canonical non-empty image URLs comprise 24 cleared and 15 needs-review records before deduplication against the registry.
+- Catalogue-research contributes 29 unique canonical IDs beyond the registry. Its 38 canonical non-empty image URLs comprise 23 cleared and 15 needs-review records before deduplication against the registry.
 - Records explicitly marked `no_match_found` with empty image URLs and records marked `rejected_identity` with empty image URLs are not counted as image coverage.
 
 ## App integration and verification
@@ -78,3 +78,10 @@ The regression test `verification/fish-catalogue-population.test.cjs` checks ima
 7. Resolve the separate 828-versus-830 historical inventory discrepancy from GitHub-native evidence before changing canonical inventory rows.
 
 **Reconciliation status:** Source counts reconciled and recorded. Rendered-image verification remains outstanding. No image count is being presented as a live-render success count.
+
+
+## Superseding source-count correction — 28 December 2026
+
+A fresh ID-bounded parse of the current `main` versions of `src/data/fish-preview.ts`, `src/data/catalogue-research.ts`, and `src/data/research-image-candidates.json` was run against all 828 IDs in the bounded canonical fish register. It confirms 7 preview IDs (5 beyond the registry), 38 catalogue-research IDs (9 overlapping the registry, 29 additional), and 111 dedicated-registry IDs. There are no preview/catalogue-research overlaps. The corrected unique union is **145**, not 146; therefore **683**, not 682, canonical fish IDs have no image URL in these three sources. The 38 catalogue-research records comprise 23 cleared and 15 needs-review entries. The earlier one-record overcount is superseded. This remains source coverage only, not URL-load or rendered-image verification.
+
+The same follow-up clarified the Corydoras group label: `44 assigned` means water-type assigned, not image assigned. See `IMAGE_URL_AND_LIVE_RENDER_AUDIT_2026-12-28.md` for the corrected interpretation and the 41/50 live image observation.
