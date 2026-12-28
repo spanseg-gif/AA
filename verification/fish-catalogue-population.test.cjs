@@ -1061,6 +1061,17 @@ test('Brackish Batch 13 connects ten canonical research-incomplete identities', 
 });
 
 
+test('Aquarium Adventures slogan uses the exact approved wording in app and logo assets', () => {
+  assert.ok(app.includes('Your addiction. Our solution.'));
+  assert.ok(app.includes('welcome-slogan'));
+  const icon = fs.readFileSync(path.join(root, 'public/brand/aquarium-adventure-icon.svg'), 'utf8');
+  const logo = fs.readFileSync(path.join(root, 'public/brand/aquarium-adventure-logo.svg'), 'utf8');
+  for (const asset of [icon, logo]) {
+    assert.ok(asset.includes('Your addiction. Our solution.'));
+    assert.ok(!asset.includes('Your Addiction, Our Solution'));
+  }
+});
+
 test('all attributed fish image candidates are included in the catalogue review display', () => {
   const imageCandidates = JSON.parse(fs.readFileSync(path.join(root, 'src/data/research-image-candidates.json'), 'utf8'));
   const fishIds = new Set(entries.map(entry => entry.id));
