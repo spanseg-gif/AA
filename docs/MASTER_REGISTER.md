@@ -1337,7 +1337,7 @@ The required fish information is the user's exact four-section checklist recorde
 - Profile commit: `056c8c2a7516f8cc82a0ce69e7db81aea570d398`; catalogue common-name commit: `989fb7eced734a39c00940118abf52d42eb08034`. Status: Completed & verified. Deployment workflow #52128074920 passed build/tests, Pages publication, live inventory/deployed-commit checks and Chromium launch.
 
 
-## Pleco research checkpoint — L062–L064 — 27 December 2026
+## Catfish research checkpoint — L062–L064 — 27 December 2026
 
 - Corrected existing catalogue identities/names; no new fish rows or image assignments were added. The previous 752-item figure remains a prior audit count, not a new recount.
 - L062 corrected from the incorrect *Ancistrus* sp. label to **Amapá Grande Whiptail** / *Loricaria* sp., Rio Amapá Grande. A modern atlas maps L062 to *Loricaria cataphracta*, but the specialist L-number record says that identification is only a possibility and remains unconfirmed; the AA profile retains the conservative genus-level identity. The catalogue subcategory is now Whiptails & twig catfish.
@@ -1701,3 +1701,14 @@ All three remain `needs_review`. The file pages identify the relevant taxa and p
 - Canonical matches: **26 marked cleared**, **30 marked needs_review**, and **2 lookalikes pending individual authorisation**.
 - **772 canonical fish IDs** have no matching image-candidate record.
 - These are registry metadata counts only; they do not establish that each image URL loads, that each image is visually verified in the app, or that pending candidates are authorised for final display.
+
+
+## 2026-12-28 — Current canonical Pleco and profile-map reconciliation
+
+- **Canonical fish inventory:** 830 unique rows and IDs.
+- **Plecos & suckermouth catfish:** 527 canonical listings. L062 is excluded from this count and retained as **Amapá Grande Whiptail** / *Loricaria* sp. in **Whiptails & twig catfish**. Its possible identification as *Loricaria cataphracta* remains unresolved; keep the conservative genus-level identity.
+- **Whiptails & twig catfish:** 17 canonical listings after L062 is restored to its correct group. L062 retains stable ID `pleco-l062` so the existing candidate and research-profile links are not broken.
+- **App-connected Pleco profile entries:** 142 of 527 canonical Pleco IDs have explicit entries in `src/data/fish-research-profiles.ts`; **385 remain without a connected profile key**. This is a profile-presence count, not a claim that all 142 profiles are complete. Unresolved research, image clearance and South African legal checks remain separate.
+- **Counting method:** exact intersection of canonical IDs in the active `Complete fish inventory` Pleco group with explicit profile-object keys and literal `FISH_RESEARCH_PROFILES[id]` assignments. Default pending-profile fallbacks are not counted.
+- This source-based current count supersedes historical Pleco inventory/profile snapshots elsewhere in this register. In particular, do not use the earlier 528 Pleco listing total or the older 232/288 profile split as current app-connected counts.
+- The L062 correction and the 527/142/385 counts are implemented in GitHub source; regression, build, deployment and live verification are pending.
