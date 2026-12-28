@@ -138,3 +138,16 @@ The user explicitly authorised display of both previously pending lookalike cand
 Both registry records now use `imageStatus: lookalike_authorised`, retain `imageMatchType: lookalike` and their canonical target IDs, and record the authorisation date. The catalogue may display them with a persistent label: **“Lookalike image · not an exact species photograph.”** They are not counted as exact-taxon photographs or as exact-image clearance. Replace them when a suitable exact-taxon photograph becomes available.
 
 **Status:** authorised in source; build, deployment and live rendered-image verification pending.
+
+
+## Superseding source reconciliation — 28 December 2026
+
+The direct GitHub-only source join is now recorded in [`research/catalogue/image-search/FISH_IMAGE_RECONCILIATION_2026-12-28.md`](../research/catalogue/image-search/FISH_IMAGE_RECONCILIATION_2026-12-28.md). It supersedes the earlier 830-row and image-coverage snapshots above where they conflict.
+
+- Active bounded fish inventory: **828 rows / 828 unique IDs / 828 common names**, not 830. The two-row historical discrepancy remains unresolved; no identities are to be invented or restored from aggregate counts.
+- Active water-type counts: **741 Freshwater, 93 Brackish, 58 Marine and 54 pending** (overlapping assignments; pending separate).
+- Three-source image union: **146 unique canonical fish IDs** have an image URL/source record; **682** have none in the audited sources.
+- Dedicated image-candidate registry canonical matches: **111** — 26 cleared, 83 needs-review and 2 authorised lookalikes. These status groups are distinct; authorised lookalikes are not exact-species clearances.
+- The 146 figure is source coverage, not URL-load or live-render verification. Workflow #2094 verified the build, deployment, inventory/deployed commit and Chromium app shell; it did not certify all image URLs or rendered subjects.
+
+**Current status:** Canonical source counts reconciled and documented. Image URL/render audit and the 828-versus-830 historical discrepancy remain open.
