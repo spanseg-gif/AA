@@ -240,6 +240,9 @@ test('cleared fish photo assignments are matched to canonical fish IDs and fully
   assert.match(catalogue, /const exactTaxonMatch = Boolean\([\s\S]*?Exact returned observation taxon/);
   assert.match(catalogue, /const imageCandidateReviewable = Boolean\([\s\S]*?imageStatus === 'needs_review'/);
   assert.match(catalogue, /imageCandidateLookalike[\s\S]*?imageTargetId === entry\.id/);
+  assert.equal(imageCandidates['toxotes-microlepis'].imageStatus, 'lookalike_pending_authorisation');
+  assert.equal(imageCandidates['toxotes-microlepis'].imageMatchType, 'lookalike');
+  assert.equal(imageCandidates['toxotes-microlepis'].imageTargetId, 'toxotes-microlepis');
   assert.match(app, /Lookalike candidate · compare and authorise before confirmation/);
   assert.match(catalogue, /imageUrl: selectedImage\?\.imageUrl/);
   const bronzePreview = fs.readFileSync(path.join(root, 'src/data/fish-preview.ts'), 'utf8');
