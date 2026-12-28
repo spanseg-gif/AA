@@ -1774,3 +1774,15 @@ The GitHub-only re-audit compared the 830 canonical fish IDs against `src/data/f
 The catalogue now supports an explicit lookalike record using `imageMatchType: lookalike`, the exact canonical `imageTargetId`, and complete source, creator and licence metadata. The image is labelled as a lookalike awaiting comparison and authorisation. It is not counted as an exact match or cleared until authorised. This addendum supersedes the previous image totals for the current checkpoint only; earlier batch notes remain historical snapshots.
 
 **Status:** Implemented not yet verified. A successful build, deployment, and live image-load audit are still required.
+
+
+## Image-source discovery batch 02 — 28 December 2026
+
+- Added five exact-taxon photograph candidates to `src/data/research-image-candidates.json`: Cherry barb, African butterfly cichlid, Agassiz's dwarf cichlid, Blue acara, and Altum angelfish.
+- All five are `needs_review` exact matches with creator, source-file page, and licence metadata. They are not marked cleared; visual comparison and final authorisation remain outstanding.
+- No suitable source was allocated in this pass for Assimilis barb, Border barb, Eight-band barb, Eight-banded false barb, or Filament barb. Do not substitute an uncertain or watermarked photograph.
+- Latest prior publication checkpoint: workflow #1942 succeeded, including regression tests, type-check/build, Pages publication, live bundle/inventory checks, and Chromium app-shell rendering. This new batch is a subsequent source change and requires its own full verification.
+- Audit caveat: historical image totals are not being carried forward until the source register is reconciled against canonical IDs only. No legacy/non-canonical source identifiers are being used for allocations or totals.
+- Live UI observation from the #1942 Chromium check: the published shell still exposes a `DEVELOPMENT PREVIEW · Work in progress` label and extra Chemistry navigation item. These are separate UI discrepancies and should be corrected in a dedicated UI pass.
+
+**Status:** Image candidates implemented; deployment and rendered-image verification pending.
