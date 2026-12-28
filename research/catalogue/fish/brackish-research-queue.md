@@ -370,3 +370,22 @@ The research applied includes verified southern African distribution/habitat rec
 Research notes distinguish estuary nursery use from full-life-cycle brackish residency, and field salinity from captive targets. River Pipefish is Endangered and limited to a few South African estuaries; no collection or stocking recommendation. Large adult fishes are not routine community-aquarium choices. All profiles remain research-incomplete, with ten Feeding fields, twelve research sections, bottom-only References, unresolved captive-care details and no cleared licensed images.
 
 **Inventory:** 811 → 821 unique canonical records; 735 freshwater, 83 brackish, 52 marine and 54 pending water-type assignments (overlapping); photo slots 821; cleared fish image assignments 27.
+
+## Brackish fish research intake — Batch 13 (28 December 2026)
+
+Ten new canonical identities were checked against the current GitHub-only inventory and applied as research-incomplete profiles:
+
+- **Greenback Mullet** — *Planiliza subviridis* (planiliza-subviridis): shallow coastal, lagoon and estuary schooling mullet; also enters freshwater to feed; spawning at sea.
+- **Mangrove Red Snapper** — *Lutjanus argentimaculatus* (lutjanus-argentimaculatus): juvenile estuary/mangrove and lower-stream use; adults are marine reef predators; maximum-size reports differ.
+- **Long-whiskered Catfish** — *Mystus gulio* (mystus-gulio): primarily brackish, also freshwater; schools; aquaculture seed production is not a home breeding protocol.
+- **Largescale Four-eyes** — *Anableps anableps* (anableps-anableps): mainly freshwater with brackish mangrove/lagoon records; surface-oriented livebearer; specialist shallow-tank needs.
+- **Blackchin Tilapia** — *Sarotherodon melanotheron* (sarotherodon-melanotheron): West African brackish lagoon and mangrove fish with freshwater and saline records; breeding roles vary by subspecies.
+- **White Steenbras** — *Lithognathus lithognathus* (lithognathus-lithognathus): South African endemic with obligatory estuarine juvenile nursery phase and marine adult migration; Endangered.
+- **Blacktail** — *Diplodus capensis* (diplodus-capensis): southern African endemic; estuary-mouth juveniles and marine adults; hermaphroditism and regional spawning seasons documented.
+- **Knysna Seahorse** — *Hippocampus capensis* (hippocampus-capensis): Endangered South African estuary endemic; male brood pouch; CITES Appendix II.
+- **Striped Eel Catfish** — *Plotosus lineatus* (plotosus-lineatus): coastal brackish/marine fish with highly venomous fin spines.
+- **Grey Eel-catfish** — *Plotosus canius* (plotosus-canius): large estuary/lower-river catfish with venomous fin spines.
+
+All ten profiles have twelve research sections, ten separate Feeding fields, bottom-only References and explicit unresolved items. Water-type assignments follow natural habitat/life-stage evidence; no universal salinity targets are inferred. No exact-identity reusable image licences were cleared. Conservation-sensitive and venomous species are excluded from routine stocking advice. All ten remain research-incomplete pending further husbandry and legal review.
+
+**Inventory after allocation:** 830 unique canonical fish records; 743 freshwater, 93 brackish, 58 marine and 54 pending water-type assignments (overlapping). Build, deployment and live verification pending.

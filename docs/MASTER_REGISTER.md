@@ -1592,3 +1592,13 @@ The Beginner Tank guide under My Aquarium now distinguishes Freshwater, Brackish
 - Conservation caution: L031 has a Brazilian recovery-plan Vulnerable assessment; L034 has a FishBase/IUCN Near Threatened assessment dated 2018. Current global and South African legal status still require checking.
 - Pleco inventory before this batch: 520 canonical listings, 223 distinct researched profiles, 297 outstanding. After this batch: **232 researched profiles and 288 outstanding** (net +9). L039 was already counted before this batch. Placeholder-only records are not counted as researched.
 - **Status:** Code and deployment verified by workflow #1879 (`52257907035`): regression/catalogue tests, type-check/build, GitHub Pages publication, live bundle/inventory/deployed-commit checks and Chromium launch passed. Research completeness and image clearance remain separate.
+
+## 28 December 2026 — Brackish fish research batch 13
+
+- Added ten new canonical fish records and connected individual research-incomplete profiles: Greenback Mullet, Mangrove Red Snapper, Long-whiskered Catfish, Largescale Four-eyes, Blackchin Tilapia, White Steenbras, Blacktail, Knysna Seahorse, Striped Eel Catfish and Grey Eel-catfish.
+- Common names remain catalogue labels; scientific names remain inside profiles for identity checks. No existing record was reused or merged.
+- All ten profiles include twelve research sections, ten distinct Feeding fields, bottom-only References, explicit unknowns and separate community suitability verdicts. Natural salinity and life-stage records are not captive salinity prescriptions.
+- White Steenbras is Endangered; Knysna Seahorse is Endangered and CITES Appendix II; both are excluded from collection and routine stocking advice. Striped Eel Catfish and Grey Eel-catfish have venomous fin spines. Large predators and schooling mullets are not ordinary home-community choices.
+- No exact-identity images with verified AA reuse permission were cleared. South African legal/import/collection status remains unverified where not specifically documented.
+- **Inventory:** 820 → 830 canonical fish rows; 743 freshwater, 93 brackish, 58 marine and 54 water-type-pending assignments (overlapping).
+- **Status:** Implemented not yet verified. Regression tests, TypeScript build, GitHub Pages publication, live inventory/deployed-commit checks and Chromium verification are pending.

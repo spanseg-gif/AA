@@ -976,3 +976,19 @@ test('Pleco batch L449–L460 contains ten canonical profiles and merges Sacrame
   assert.ok(researchCatalogue.includes("commonName: 'Peru I Tiger Panaqolus'"));
   assert.ok(researchCatalogue.includes("commonName: 'Peru II Tiger Panaqolus'"));
 });
+
+ 
+test('Brackish Batch 13 connects ten canonical research-incomplete identities', () => {
+  const batch13 = fs.readFileSync(path.join(root, 'src/data/brackish-fish-research-batch-13.ts'), 'utf8');
+  const ids = ["planiliza-subviridis","lutjanus-argentimaculatus","mystus-gulio","anableps-anableps","sarotherodon-melanotheron","lithognathus-lithognathus","diplodus-capensis","hippocampus-capensis","plotosus-lineatus","plotosus-canius"];
+  for (const id of ids) {
+    assert.ok(entries.some(entry => entry.id === id), 'Missing Batch 13 canonical register row ' + id);
+    assert.ok(batch13.includes("'" + id + "':"), 'Missing Batch 13 profile ' + id);
+  }
+  assert.ok(data.includes('BRACKISH_FISH_RESEARCH_BATCH_13'), 'Batch 13 profiles are not connected to the application map');
+  for (const label of ['Adult feeding frequency:','Juvenile feeding frequency:','Fry feeding frequency:','Suitable food types:','Feeding behaviour and method:','Portion sizes:','Feeding access in community aquariums:','Leftover food and removal:','Signs of underfeeding:','Signs of overfeeding:']) {
+    assert.ok(batch13.includes(label), 'Batch 13 missing feeding field ' + label);
+  }
+  assert.ok(batch13.includes('Knysna Seahorse') && batch13.includes('CITES Appendix II'), 'Knysna Seahorse conservation safeguard missing');
+  assert.ok(batch13.includes('venomous') && batch13.includes('White Steenbras'), 'Batch 13 conservation and handling cautions missing');
+});

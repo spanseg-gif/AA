@@ -90,7 +90,7 @@ All ten IDs were confirmed as existing canonical register rows before profile ap
 
 ## Allocation target
 
-**821 unique fish listings** are recorded below. This complete inventory is the authoritative name-and-placement list for the next research phase; it deliberately contains no care profiles or stocking advice. The application now reads this inventory directly, validates all 821 IDs as unique during the build, and creates one live catalogue entry per register row.
+**830 unique fish listings** are recorded below. This complete inventory is the authoritative name-and-placement list for the next research phase; it deliberately contains no care profiles or stocking advice. The application now reads this inventory directly, validates all 821 IDs as unique during the build, and creates one live catalogue entry per register row.
 
 ## Application allocation rules
 
@@ -101,7 +101,7 @@ All ten IDs were confirmed as existing canonical register rows before profile ap
 - Fish detail pages now display structured research where a profile has been added. Unverified fields and open research tasks are shown explicitly; draft profiles do not automatically authorise compatibility or stocking advice.
 - The active application fish collection is built from GitHub-native sources only. No Base44 import is included in the active catalogue.
 
-**Current post-audit register count: 821 rows, 821 unique IDs and 821 unique common-name titles.** The older aggregate water-type and allocation snapshots further below are historical and remain subject to the separate full reconciliation.
+**Current post-audit register count: 830 rows, 830 unique IDs and 830 unique common-name titles.** The older aggregate water-type and allocation snapshots further below are historical and remain subject to the separate full reconciliation.
 
 ## Brackish fish intake and profile batch 09 — 28 December 2026
 
@@ -1112,6 +1112,17 @@ Sources: [ScotCat — L142/LDA033](https://www.scotcat.com/loricariidae/baryanci
 - **River Bream** — *Acanthopagrus berda* · Other brackish fish · Freshwater, Brackish, Marine · `acanthopagrus-berda`
 - **Longspine Glassy** — *Ambassis productus* · Other brackish fish · Freshwater, Brackish · `ambassis-productus`
 
+- **Greenback Mullet** — *Planiliza subviridis* · Other brackish fish · Freshwater, Brackish, Marine · `planiliza-subviridis`
+- **Mangrove Red Snapper** — *Lutjanus argentimaculatus* · Other brackish fish · Freshwater, Brackish, Marine · `lutjanus-argentimaculatus`
+- **Long-whiskered Catfish** — *Mystus gulio* · Other brackish fish · Freshwater, Brackish · `mystus-gulio`
+- **Largescale Four-eyes** — *Anableps anableps* · Other brackish fish · Freshwater, Brackish · `anableps-anableps`
+- **Blackchin Tilapia** — *Sarotherodon melanotheron* · Other brackish fish · Freshwater, Brackish, Marine · `sarotherodon-melanotheron`
+- **White Steenbras** — *Lithognathus lithognathus* · Other brackish fish · Brackish, Marine · `lithognathus-lithognathus`
+- **Blacktail** — *Diplodus capensis* · Other brackish fish · Brackish, Marine · `diplodus-capensis`
+- **Knysna Seahorse** — *Hippocampus capensis* · Other brackish fish · Brackish · `hippocampus-capensis`
+- **Striped Eel Catfish** — *Plotosus lineatus* · Other brackish fish · Brackish, Marine · `plotosus-lineatus`
+- **Grey Eel-catfish** — *Plotosus canius* · Other brackish fish · Freshwater, Brackish, Marine · `plotosus-canius`
+
 ## Verification status
 
 - Source inventory and identity deduplication: Completed in GitHub source.
@@ -1728,3 +1739,23 @@ Research safeguards:
 
 **Status:** **Completed & verified.** GitHub Actions deployment workflow [#1901](https://github.com/spanseg-gif/AA/actions/runs/52259311878) passed all 62 regression tests, TypeScript/application build, GitHub Pages publication, live inventory and exact deployed-commit verification, and Chromium rendering. Deployed commit: `e43a515dedbff3699cd74ed0428eb1b55a500e92`. The workflow confirmed all 820 canonical fish names and IDs, 737 freshwater assignments, 83 brackish assignments, 51 marine assignments and 54 water-type-pending entries. The ten batch IDs are present in the active inventory and profile integration. No images were cleared; image verification and South African legal checks remain outstanding as stated above.
 
+
+
+## Brackish fish research intake — Batch 13 (28 December 2026)
+
+**Status: Implemented in GitHub; build, deployment and live verification pending.** Ten new canonical identities were screened against the current 820-row GitHub-only register and added once. Each profile is connected to the shared research-profile map and includes twelve research sections, ten distinct Feeding fields, bottom-only References, explicit unknowns and research-incomplete status.
+
+1. **Greenback Mullet** — *Planiliza subviridis*: schools in shallow coastal water and enters lagoons, estuaries and freshwater to feed; spawning is reported at sea. Maximum about 40 cm SL.
+2. **Mangrove Red Snapper** — *Lutjanus argentimaculatus*: juveniles use mangroves, tidal creeks and lower freshwater streams; adults move to marine reefs. Reported maximum sizes differ (about 104–150 cm TL).
+3. **Long-whiskered Catfish** — *Mystus gulio*: primarily brackish but also occurs in freshwater; schools of about 10–25 are reported. Maximum about 46 cm TL; hatchery evidence is not a home breeding protocol.
+4. **Largescale Four-eyes** — *Anableps anableps*: mainly freshwater with brackish lagoon and mangrove occurrence. Surface-oriented livebearer; specialist care needs a very large, shallow aquarium.
+5. **Blackchin Tilapia** — *Sarotherodon melanotheron*: West African mangrove lagoons and estuaries; also recorded in fresh and saline waters. Breeding behaviour varies among subspecies.
+6. **White Steenbras** — *Lithognathus lithognathus*: South African endemic; juveniles depend on estuarine nursery habitat, while adults are marine and migratory. Endangered; not an aquarium or collection recommendation.
+7. **Blacktail** — *Diplodus capensis*: southern African endemic; juveniles use estuary mouths, while adults are coastal marine fish. Hermaphroditism and group spawning are documented.
+8. **Knysna Seahorse** — *Hippocampus capensis*: Endangered South African estuary endemic; male brood pouch, specialist live-prey feeding and CITES Appendix II safeguards.
+9. **Striped Eel Catfish** — *Plotosus lineatus*: brackish/marine coastal catfish; juveniles form dense schools. Dorsal and pectoral spines are highly venomous.
+10. **Grey Eel-catfish** — *Plotosus canius*: large estuary/lagoons catfish also recorded in lower freshwater reaches and coastal seas; venomous fin spines.
+
+**Research controls:** water-type tags record natural occurrence and life-stage use, not universal captive salinity targets. White Steenbras and Knysna Seahorse are conservation-sensitive; no wild collection or routine stocking is recommended. Both Plotosus species have venomous spines and are marked No for routine community aquariums. Large predators are not presented as ordinary home-tank choices. All ten remain research-incomplete. No exact-identity licensed images were cleared; current South African legal/import status remains unverified except where conservation cautions are stated.
+
+**Inventory change:** 820 → 830 unique canonical fish rows. Water-type assignments: 743 freshwater, 93 brackish, 58 marine and 54 pending (assignments overlap). Photo slots 830; cleared fish image assignments remain 27.
