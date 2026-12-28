@@ -150,14 +150,17 @@ function FishPhotoSlot({ record, compact = false }: { record: CanonicalCatalogue
     && !/not established|not yet|pending|to confirm|permission/i.test(displayRecord.imageLicense || '');
   const reviewCandidate = (displayRecord.imageStatus === 'needs_review' || displayRecord.imageStatus === 'lookalike_pending_authorisation') && hasAttribution && licenceRecorded;
   const lookalikeCandidate = displayRecord.imageStatus === 'lookalike_pending_authorisation';
-  const showImage = cleared || reviewCandidate || (aiGeneratedPending && hasAttribution);
+  const lookalikeAuthorised = displayRecord.imageStatus === 'lookalike_authorised' && displayRecord.imageMatchType === 'lookalike';
+  const showImage = cleared || reviewCandidate || lookalikeAuthorised || (aiGeneratedPending && hasAttribution);
   const notes = displayRecord.imageNotes || '';
   const lookalikeDetail = notes.split(/[.!?]/)[0].replace(/^(Lookalike only|Close lookalike|Historical illustration lookalike):\s*/i, '').trim();
   const reviewLabel = aiGeneratedPending
     ? 'AI-generated illustration · not a documentary photograph'
-    : lookalikeCandidate
-      ? 'Lookalike candidate · compare and authorise before confirmation' + (compact ? '' : (lookalikeDetail ? ' — ' + lookalikeDetail : ''))
-      : reviewCandidate
+    : lookalikeAuthorised
+      ? 'Lookalike image · not an exact species photograph' + (compact ? '' : (lookalikeDetail ? ' — ' + lookalikeDetail : ''))
+      : lookalikeCandidate
+        ? 'Lookalike candidate · compare and authorise before confirmation' + (compact ? '' : (lookalikeDetail ? ' — ' + lookalikeDetail : ''))
+        : reviewCandidate
         ? 'Image candidate · final visual identity check pending'
         : '';
 
