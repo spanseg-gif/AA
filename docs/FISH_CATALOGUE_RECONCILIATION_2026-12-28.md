@@ -67,3 +67,20 @@ Five further exact-taxon photo candidates have been added to the GitHub image re
 No image was allocated for **Assimilis barb**, **Border barb**, **Eight-band barb**, or **Eight-banded false barb** in this pass. The available Assimilis crop has unknown original authorship; the Border barb FishBase image retains photographer copyright; and the available Eight-banded false barb FishBase images are CC BY-NC 4.0, which is not a safe general-purpose choice for a project with possible future commercial use. The Borneo Convict barb retail image did not expose a verifiable reuse licence. These sources remain research references only, not app image assets.
 
 **Status:** two provisional exact-taxon candidates added; neither is cleared. No image-render verification is claimed. The next deploy must pass build, catalogue regression, Pages publication, live commit/bundle checks and image URL/render checks before the changes are marked deployed and verified.
+
+
+## Water-type fish directory reconciliation — 28 December 2026
+
+- **Canonical inventory:** 830 fish rows, 830 unique IDs and 830 unique common-name titles.
+- **Populated group coverage:** 32 canonical groups overall. The register contains 32 populated groups in the Freshwater view (including entries awaiting water-type confirmation), 8 in Brackish and 5 in Marine. Navigation may also retain empty taxonomy groups for future population.
+- **Freshwater:** 743 records have a confirmed Freshwater assignment. A further 54 have no assigned water type and remain visible only in the Freshwater review directory with the explicit label “Water type to confirm”. Therefore 797 records are visible in that directory, but only 743 are confirmed freshwater.
+- **Brackish:** 93 records have a Brackish assignment.
+- **Marine:** 58 records have a Marine assignment.
+- Water-type assignments overlap where a species has documented occurrence in more than one environment. Do not add the three assignment totals to infer unique fish.
+- **Plecos & suckermouth catfish:** 528 canonical listings. This is a listing count, not a researched-profile completion count. Research completion must be audited separately against canonical IDs.
+- App category and group count labels now distinguish visible records from water-type-confirmed records and pending freshwater review entries. The individual pending records retain the “Water type to confirm” label.
+- No fish IDs, common names, water-type assignments, research profiles or image-clearance states were changed by this UI reconciliation.
+- **Verification:** Completed & verified in GitHub Actions workflow [#1962](https://github.com/spanseg-gif/AA/actions/runs/52267944875). Regression/catalogue tests, TypeScript check, production build, GitHub Pages publication, live fish inventory/deployed-commit checks and Chromium launch all passed.
+- **Deployed commit:** `0e49f9610119b8716935d64d8055d0faf9027873`.
+
+**Next:** resume the paused fish research batches, while keeping research-profile completion, image clearance and South African legal review as separate status measures.
