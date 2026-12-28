@@ -6,7 +6,7 @@
 - The app and regression tests now parse only that bounded section. Historical batch notes and superseded inventory snapshots elsewhere in the document are excluded.
 - Canonical fish inventory: **821 rows, 821 unique IDs, 821 unique common names**.
 - The repair restores 68 intake records that had been documented in batch notes but were absent from the active inventory: Batch 01 (10), Batches 05–11 (48), and Batch 12 (10).
-- Six Batch 04 profile-only identities were not added because their canonical catalogue allocation is not established. They remain outside the public listing until separately reconciled.
+- **Correction — Batch 04 allocation:** the earlier statement that six Batch 04 identities were excluded was incorrect. The freshwater Batch 04 source contains ten profile IDs, and all ten IDs are present in the active `Complete fish inventory` section. They are existing catalogue listings enriched with research profiles; no Batch 04 allocation is blocked.
 
 ## Water-type allocation
 
