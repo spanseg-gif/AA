@@ -5,7 +5,7 @@ export type CatalogueDetailedProfile = {
   imageSourceUrl: string;
   imageCredit: string;
   imageLicense: string;
-  imageStatus?: 'cleared' | 'needs_review' | 'permission_required' | 'not_reusable' | 'no_match_found' | 'rejected_identity';
+  imageStatus?: 'cleared' | 'needs_review' | 'lookalike_pending_authorisation' | 'permission_required' | 'not_reusable' | 'no_match_found' | 'rejected_identity';
   imageReviewedAt?: string;
   imageNotes?: string;
   profile?: FishDetailedProfile;
@@ -918,6 +918,55 @@ const CATALOGUE_DETAILED_PROFILES_SOURCE: Record<string, CatalogueDetailedProfil
     imageReviewedAt: '2026-12-28',
     imageNotes: 'Exact Bluefin notho (Nothobranchius rachovii) male photograph, collection code Lower Shire River MZMW 09-04. Commons file page confirms creator Andrew Bogott and CC BY-SA 4.0. Original image visually checked; retain attribution and share-alike terms.',
     imageStatus: 'cleared'},
+
+  'pleco-l481': {
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/2/20/Ancistrus_sp._in_aquarium.jpg',
+    imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Ancistrus_sp._in_aquarium.jpg',
+    imageCredit: 'Júlio Reis',
+    imageLicense: 'CC BY-SA 4.0',
+    imageReviewedAt: '2026-12-28',
+    imageNotes: 'Lookalike only: this is an Ancistrus sp. genus-level aquarium photograph, not a confirmed L481 specimen. User-approved close-lookalike strategy; keep the visible lookalike label and replace when an exact L481 photograph is available.',
+    imageStatus: 'lookalike_pending_authorisation'},
+  'pleco-l524': {
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/8/81/Ancitrusas.JPG',
+    imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Ancitrusas.JPG',
+    imageCredit: 'Gasasasas',
+    imageLicense: 'Public domain (author release)',
+    imageReviewedAt: '2026-12-28',
+    imageNotes: 'Lookalike only: Commons identifies an unidentified Ancistrus genus representative, not a confirmed L524 specimen. Author released the photograph to the public domain. Keep the visible lookalike label and replace when an exact L524 photograph is available.',
+    imageStatus: 'lookalike_pending_authorisation'},
+  'pleco-l088': {
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/d/d8/Bristlenose_Pleco_Male_%26_Female.jpg',
+    imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Bristlenose_Pleco_Male_%26_Female.jpg',
+    imageCredit: 'Anthony C',
+    imageLicense: 'CC BY-SA 3.0',
+    imageReviewedAt: '2026-12-28',
+    imageNotes: 'Lookalike only: a generic male/female bristlenose Ancistrus aquarium photograph, not a confirmed L088 specimen. Keep the visible lookalike label and replace when an exact L088 photograph is available.',
+    imageStatus: 'lookalike_pending_authorisation'},
+  'pleco-l375': {
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/3/32/Pseudacanthicus_spec.jpg',
+    imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Pseudacanthicus_spec.jpg',
+    imageCredit: 'JSutton93',
+    imageLicense: 'CC BY-SA 4.0',
+    imageReviewedAt: '2026-12-28',
+    imageNotes: 'Lookalike only: Pseudacanthicus sp. photographed at Berlin Aquarium, same genus as the L375 Anapu Cactus Pleco (Pseudacanthicus cf. spinosus), but not verified as L375. Keep the visible lookalike label and replace when an exact L375 photograph is available.',
+    imageStatus: 'lookalike_pending_authorisation'},
+  'pleco-l403': {
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/0/09/Panaqolus_sp._L204.jpg',
+    imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Panaqolus_sp._L204.jpg',
+    imageCredit: 'Hantanplan',
+    imageLicense: 'CC0 1.0',
+    imageReviewedAt: '2026-12-28',
+    imageNotes: 'Lookalike only: Panaqolus sp. L204, not the Anapu Panaqolus L403. Same genus, different L-number. CC0 1.0; keep the visible lookalike label and replace when an exact L403 photograph is available.',
+    imageStatus: 'lookalike_pending_authorisation'},
+  'pleco-l374': {
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/7/78/Panaqolus_maccus.jpg',
+    imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Panaqolus_maccus.jpg',
+    imageCredit: 'Jarne Colman',
+    imageLicense: 'CC0 1.0',
+    imageReviewedAt: '2026-12-28',
+    imageNotes: 'Lookalike only: exact Panaqolus maccus (clown pleco), same genus as the Anapu Tiger Panaque L374 but not verified as L374. CC0 1.0; keep the visible lookalike label and replace when an exact L374 photograph is available.',
+    imageStatus: 'lookalike_pending_authorisation'},
 
 };
 
