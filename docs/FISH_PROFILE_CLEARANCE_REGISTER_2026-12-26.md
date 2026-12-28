@@ -1498,3 +1498,25 @@ Ten existing canonical pleco records have received researched profile drafts in 
 **Status:** **Completed & verified.** GitHub Actions workflow [#1856](https://github.com/spanseg-gif/AA/actions/runs/52234291764) passed regression/catalogue tests, TypeScript check, production build, GitHub Pages publication, live canonical inventory and deployed-commit verification, and Chromium rendering. The live check confirmed 821 canonical fish, 738 freshwater, 83 brackish, 51 marine and 54 water-type-pending records. Deployed main commit: `44625566dd6212598b1e23dcaebfca96c984d976`. No image clearances were granted.
 
 **Research references:** FishBase, ScotCat, Welsfans, L-Welse, Catfish Codex, Seriously Fish, Panaqolus.at, Ancistrus.at, the formal *Panaqolus tankei* and *Hypancistrus margaritatus* descriptions, and the L-number allocation records. Exact source URLs are consolidated at the bottom of each profile.
+
+
+## Pleco research batch L418–L427 — 28 December 2026
+
+Ten existing canonical pleco listings have species-level research applied directly to their live detail profiles. No catalogue rows, aliases, water-type assignments or image clearances were changed.
+
+- **Huallaga Titan Panaque** — L418 — *Panaque cf. titan*
+- **Marabá Hypostomus** — L419 — *Hypostomus* sp.
+- **Marabá Cactus Pleco** — L420 — *Pseudacanthicus* sp.
+- **Inhuçu Bristlenose** — L421 — *Ancistrus* sp.
+- **Xavante Stream Pleco** — L422 — *Hopliancistrus xavante*
+- **Portel Bristlenose** — L423 — *Ancistrus* sp.
+- **Portel Peckoltia** — L424 — *Ancistomus cf. feldbergae*
+- **Maquía Tiger Panaqolus** — L425 — *Panaqolus* sp.
+- **Marañón Spotted Panaqolus** — L426 — *Panaqolus* sp.
+- **Jatapu Leopard Cactus Pleco** — L427 — *Pseudacanthicus cf. leopardus*
+
+**Identity safeguards:** L418 remains *Panaque cf. titan* because the L-number / described-species match is not fully established. L420 remains provisional because the original juvenile allocation may represent a different adult *Pseudacanthicus*. L422 is connected to the formally described *Hopliancistrus xavante* while retaining its L422 trade identity and locality caveat. L423 remains separate from L421. L424 retains *Ancistomus cf. feldbergae* rather than silently reverting to older generic combinations. L425 and L426 remain distinct; L426 is not merged into *Panaqolus albomaculatus*. L427 remains *Pseudacanthicus cf. leopardus* and is not merged with *P. leopardus* or L114.
+
+All ten profiles use common-name-first identification, the 12-section research structure, ten separate Feeding fields, and one References section at the bottom. Unknown or conflicting care, breeding, legal and captive-sourcing information remains explicitly unresolved. Adult size and community suitability are conservative research assessments, not stocking approvals. No photographs were cleared by this batch.
+
+**Profile application:** implemented in `src/data/fish-research-profiles.ts`. Build, deployment and live profile verification are pending GitHub Actions.
