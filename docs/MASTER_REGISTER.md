@@ -1712,3 +1712,16 @@ All three remain `needs_review`. The file pages identify the relevant taxa and p
 - **Counting method:** exact intersection of canonical IDs in the active `Complete fish inventory` Pleco group with explicit profile-object keys and literal `FISH_RESEARCH_PROFILES[id]` assignments. Default pending-profile fallbacks are not counted.
 - This source-based current count supersedes historical Pleco inventory/profile snapshots elsewhere in this register. In particular, do not use the earlier 528 Pleco listing total or the older 232/288 profile split as current app-connected counts.
 - The L062 correction and the 527/142/385 counts are implemented in GitHub source; regression, build, deployment and live verification are pending.
+
+
+## 28 December 2026 — Pleco research batch and canonical alias reconciliation
+
+- **Current canonical fish inventory:** 828 unique fish rows and IDs. Water-type allocations: 741 freshwater, 93 brackish, 58 marine and 54 pending confirmation (assignments overlap).
+- **Pleco catalogue:** 525 canonical listings after removing two duplicate rows; 246 have connected research profiles and 279 still need profiles. These are profile-presence counts, not a measure of full research completion or image clearance.
+- **Alias consolidations:** LDA003 is now searchable under Brilliant Bristlenose L107/L184; L187a remains a searchable alias under Joropo Rubbernose Pleco L445 in line with the earlier AA identity decision. Both duplicate rows were removed from the canonical inventory.
+- **Ten profiles applied directly in** `src/data/fish-research-profiles.ts`: Big-spot Peckoltia (L163), Black Cactus Pleco (L320), Brilliant Bristlenose (L107), Black-eyed Yellow Bristlenose (L144), Black-spotted Hypostomus (LDA12), Bolivian Frog-headed Bristlenose (L514), Bloodfin Bulldog Pleco (L276), Blue Panaque (L239), Blue Phantom Pleco (L128), and Blue-eyed Red-fin Pleco (L137).
+- **Taxonomy safeguards:** L320 remains an undescribed *Pseudacanthicus* sp.; L163 remains provisional; the modern L144 label is not assumed to be the original wild identity; L239 follows the 2026 transfer to *Iriancistrus beggini*; L128 is not automatically assigned to *Iriancistrus subviridis*.
+- **Research content:** all ten profiles include the structured care/reproduction/compatibility fields and ten separate Feeding fields. Sources are consolidated at the bottom of each profile. Unverified values remain unresolved.
+- **Images and legal clearance:** no image was assigned or cleared by this batch. South African legal/import status remains unverified where stated.
+- **Status:** **Implemented not yet verified.** Canonical register, alias map, profile data, regression tests and deployment checks have been updated. GitHub Actions build, Pages publication and live verification are pending.
+
