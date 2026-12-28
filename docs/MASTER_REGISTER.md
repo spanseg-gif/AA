@@ -1565,3 +1565,6 @@ The Beginner Tank guide under My Aquarium now distinguishes Freshwater, Brackish
 - Kept L454 separate from the other *Hypancistrus debilittera* locality forms to avoid crossbreeding between populations.
 - **Current canonical inventory after the batch:** 820 fish rows, 737 freshwater, 520 pleco listings, 213 researched drafts and 307 outstanding. L455/L456/L457 were already one row in the canonical register; removing the two duplicate candidate rows changes search/candidate data only, not the canonical inventory total. Brackish, marine and water-type-pending counts are unchanged.
 - No images were assigned or cleared; image verification remains a separate status.
+
+
+**Verification checkpoint — batch L449–L460:** workflow [#1881](https://github.com/spanseg-gif/AA/actions/runs/52243135707) passed regression tests, type-check, production build, GitHub Pages deployment, live inventory/alias/deployed-commit checks and Chromium rendering. Deployed commit: \`2da950feef8d6eaabd00ff92b5d663b2cd369078\`. Current pleco progress: **213 researched / 307 outstanding** out of 520 canonical pleco listings.

@@ -1610,4 +1610,4 @@ Ten canonical identities now have common-name-first research drafts: Meta Hypost
 
 **Inventory change:** L455/L456/L457 were already represented as one canonical row in the clearance register. Removing the two duplicate candidate rows and retaining L456/L457 as search aliases does not change canonical row totals. The canonical inventory remains **820 total fish**, **737 freshwater** and **520 pleco listings**. Before this batch: **203 researched drafts**, **317 outstanding**. After these ten profiles: **213 researched drafts**, **307 outstanding**. Brackish, marine and water-type-pending counts are unchanged. The 528-row clearance queue remains a research-tracking list, not the canonical denominator.
 
-**Status:** Research drafts implemented; deployment and live verification pending CI.
+**Status:** **Completed & verified.** Workflow [#1881](https://github.com/spanseg-gif/AA/actions/runs/52243135707) passed regression/catalogue tests, TypeScript check, production build, GitHub Pages publication, live inventory/deployed-commit/alias checks and Chromium rendering. Deployed commit: `2da950feef8d6eaabd00ff92b5d663b2cd369078`.
