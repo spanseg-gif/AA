@@ -781,3 +781,20 @@ test('Pleco research batch L385–L394 adds ten profiles and merges confirmed L3
   assert.ok(data.includes('Cochliodon sp. L394') && data.includes('Hypostomus sp. L394'), 'L394 genus disagreement must remain documented');
   assert.ok(data.includes('Hypostomus peckoltoides') && data.includes('11.07 cm standard length'), 'L390 formal species and standard-length measurement must be retained');
 });
+
+
+test('Freshwater research batch 03 connects ten existing cichlid identities without duplicate listings', () => {
+  const ids = ['pterophyllum-scalare','cyphotilapia-gibberosa','aulonocara-stuartgranti','etroplus-suratensis','cyphotilapia-frontosa','rocio-octofasciata-trade-archocentrus','copadichromis-borleyi','cyprichromis-leptosoma-kitumba','amphilophus-lyonsi','dimidiochromis-compressiceps'];
+  for (const id of ids) {
+    assert.ok(entries.some(entry => entry.id === id), 'Missing existing catalogue identity ' + id);
+    assert.ok(data.includes("'" + id + "': profile('" + id + "'"), 'Missing Batch 03 profile ' + id);
+    assert.ok(data.includes("FISH_RESEARCH_PROFILES['" + id + "']") || data.includes("FRESHWATER_FISH_RESEARCH_BATCH_03"), 'Batch 03 is not connected to live profiles');
+  }
+  for (const label of ['Adult feeding frequency:','Juvenile feeding frequency:','Fry feeding frequency:','Suitable food types:','Feeding behaviour and method:','Portion sizes:','Feeding access in community aquariums:','Leftover food and removal:','Signs of underfeeding:','Signs of overfeeding:']) {
+    assert.ok(data.includes(label), 'Missing required feeding field: ' + label);
+  }
+  assert.ok(data.includes('Cyphotilapia frontosa') && data.includes('Cyphotilapia gibberosa'), 'Frontosa and Gibberosa must remain distinct');
+  assert.ok(data.includes('Amphilophus lyonsi') && data.includes('Endangered'), 'Lyons’ cichlid conservation safeguard must remain');
+  assert.ok(catalogue.includes("'cyprichromis-leptosoma-kitumba': ['Kitumba sardine cichlid', 'Sardine cichlid (Kitumba)']"), 'Kitumba locality aliases missing');
+  assert.ok(!catalogue.includes("'cyphotilapia-gibberosa': ['Frontosa'"), 'Do not alias C. gibberosa as a duplicate Frontosa identity');
+});
