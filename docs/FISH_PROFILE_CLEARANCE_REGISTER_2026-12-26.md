@@ -1611,3 +1611,14 @@ Ten canonical identities now have common-name-first research drafts: Meta Hypost
 **Inventory change:** L455/L456/L457 were already represented as one canonical row in the clearance register. Removing the two duplicate candidate rows and retaining L456/L457 as search aliases does not change canonical row totals. The canonical inventory remains **820 total fish**, **737 freshwater** and **520 pleco listings**. Before this batch: **203 researched drafts**, **317 outstanding**. After these ten profiles: **213 researched drafts**, **307 outstanding**. Brackish, marine and water-type-pending counts are unchanged. The 528-row clearance queue remains a research-tracking list, not the canonical denominator.
 
 **Status:** **Completed & verified.** Workflow [#1881](https://github.com/spanseg-gif/AA/actions/runs/52243135707) passed regression/catalogue tests, TypeScript check, production build, GitHub Pages publication, live inventory/deployed-commit/alias checks and Chromium rendering. Deployed commit: `2da950feef8d6eaabd00ff92b5d663b2cd369078`.
+
+### Post-deployment verification — pleco batch L438–L443 and L445–L448
+
+**Status: Completed & verified.** GitHub Actions run #1871 completed successfully for commit `1a166c80bf52c740bf07e1e22e2dde6242fc9649`. The workflow passed regression and catalogue-population tests, TypeScript/application build, GitHub Pages publication, live-site/bundle/inventory/deployed-commit checks, and Chromium launch of the published app. The preceding profile-data commit was also covered by successful workflow #1870, including the same build, publish and live verification stages.
+
+- Run #1870: https://github.com/spanseg-gif/AA/actions/runs/52239567898
+- Run #1871: https://github.com/spanseg-gif/AA/actions/runs/52239585476
+- Live application: https://spanseg-gif.github.io/AA/
+- Research batch: 10 profiles (L438–L443, L445–L448); L444 remains the existing alias and was not duplicated.
+- Image clearance: none added or claimed.
+
