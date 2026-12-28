@@ -396,13 +396,13 @@ const CATALOGUE_DETAILED_PROFILES_SOURCE: Record<string, CatalogueDetailedProfil
     }
   },
   "pangio-myersi": {
-    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/8/88/Pangio_semicincta.jpg',
-    imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Pangio_semicincta.jpg',
-    imageCredit: 'AverageWalrus',
-    imageLicense: 'CC BY-SA 4.0',
-    imageStatus: 'lookalike_pending_authorisation',
+    imageUrl: '/AA/images/catalogue/myers-giant-kuhli-loach-magnific.svg',
+    imageSourceUrl: 'https://www.magnific.com/app/creation/IfVqDvltvE',
+    imageCredit: 'AI-generated with Magnific (P-Image Ideogram)',
+    imageLicense: 'AI-generated artwork — Magnific account terms apply; not a documentary photograph',
+    imageStatus: 'generated_ai_pending_visual_review',
     imageReviewedAt: '2026-12-28',
-    imageNotes: 'Lookalike only: Pangio semicincta, same genus and a closely related barred kuhli-loach form, but not P. myersi. CC BY-SA 4.0. User-approved close-lookalike strategy; keep the visible lookalike label and replace when an exact P. myersi photograph is available.',
+    imageNotes: 'User-approved AI-generated illustration created with Magnific on 2026-12-28 using P-Image Ideogram. Intended for Myers\' giant kuhli loach (Pangio myersi). This is artwork, not a real photograph; species identity and fine diagnostic morphology are not independently verified. Keep replaceable and replace with a verified licensed photograph when available.',
     "profile": {
       "identification": "Giant kuhli loach, also known as Myer's loach. A barred cobitid with an orange body and usually 8–11 very broad, regular dark bars. A dark submarginal bar or row of spots on the caudal fin helps distinguish it from P. kuhlii and P. semicincta, which have a dark caudal-base blotch only.",
       "origin": "Native to the lower Mekong basin in Laos, Cambodia and Thailand. The type locality is Nong Khor in southeastern Thailand.",
