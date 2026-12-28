@@ -55,7 +55,7 @@ A fifth pass added the **Banded Banjo** — `platystacus-cotylephorus`. The Comm
 
 A sixth pass added the **Chiseltooth Goby** — `mangarinus-waterousi`. The Commons photo is credited to AravindManoj and is listed as CC BY-SA 4.0; its original source label remains provisional pending visual review.
 
-**Brackish photo-candidate count:** 11 existing + 32 added = **43 of 93**. **50 Brackish fish still have no attributed image candidate**. Within the first 50 missing-image search queue, 32 candidates were added and 18 remain without candidates. The next pass should continue through those 36 before moving to the remaining 32.
+**Brackish photo-candidate count:** 11 existing + 38 added = **49 of 93**. **44 Brackish fish still have no attributed image candidate**. Within the first 50 missing-image search queue, 32 candidates were added and 18 remain without candidates. The next pass should continue through those 36 before moving to the remaining 32.
 
 **Status:** Implemented not yet verified. Registry and regression-test updates are committed; deployment and live rendered-image checks are still required. Counts refer to attributed candidates in GitHub, not confirmed live-rendered images.
 
@@ -420,6 +420,20 @@ Sources: [ScotCat — L142/LDA033](https://www.scotcat.com/loricariidae/baryanci
 - **Verification limitation:** this confirms app-shell rendering and absence of startup page errors in Chromium. It does not yet verify every catalogue category visually or test the user's mobile browser.
 - **Workflow update:** `90c6c5bc489e5d095195fc04454edd3b697096b8`.
 - **Build/deploy workflow safeguard:** the legacy export-validation script is no longer invoked or syntax-checked by the build/deploy workflows.
+
+
+## Brackish photo batch 02 — initial search pass
+
+The next 32 fish without candidates were searched. Six reusable photographs were found and added provisionally:
+
+- **Longsnout Pipefish** — `syngnathus-temminckii`
+- **Barehead Goby** — `caffrogobius-nudiceps`
+- **White Sea Catfish** — `galeichthys-feliceps`
+- **Cape Moony** — `monodactylus-falciformis`
+- **River Pipefish** — `syngnathus-watermeyeri`
+- **Belly Pipefish** — `hippichthys-heptagonus`
+
+Each candidate retains its file/source caption, credit and licence wording. The Fishes of Australia pipefish image states CC BY Attribution without a version number; that wording is preserved exactly rather than assuming a version. All six remain provisional.
 
 ## Complete fish inventory
 
