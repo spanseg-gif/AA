@@ -162,3 +162,37 @@ The Red terror image is not exact: the Commons caption explicitly marks *Mesoher
 **Updated source-count reconciliation:** 828 canonical fish IDs; 135 have matching dedicated-registry records; 7 have preview images; 39 have catalogue-research images. The seven new IDs do not overlap the preview or catalogue-research sets. Cross-source union is now **170 canonical fish IDs**, leaving **658** without an image URL/source record in the three audited sources. Registry/preview overlap remains 2; registry/catalogue-research overlap remains 9; preview/catalogue-research overlap remains 0. These are source-record counts, not final image clearance or rendered-image counts.
 
 Across the initial 50-fish missing-image queue, **31 candidates have now been attached** (29 exact-taxon provisional candidates and two lookalikes pending authorisation); **19 queue entries still have no candidate from these discovery passes**. This is not completion of the 50-fish batch.
+
+
+## Main-branch reconciliation refresh — 28 December 2026 (post-deployment #2133)
+
+A fresh parse was run against the current GitHub `main` source files after commit `bad3dfeb125d276da828a363dd3a487afeb4c6ba` ("Correct catfish image assignments and add admin photo replacement"). This refresh does not reuse the earlier 163/665 checkpoint.
+
+### Current canonical source counts
+
+- Active bounded fish inventory: **828 unique canonical fish IDs**.
+- Dedicated image-candidate registry: **266 total keys**, of which **135** match the 828 canonical fish IDs. Non-matching keys are excluded from catalogue coverage.
+- Of the 135 canonical registry matches: **26 cleared**, **106 needs_review**, **2 lookalike_authorised**, and **1 lookalike_pending_authorisation**.
+- Fish-preview source: **7** canonical image-bearing IDs.
+- Catalogue-research source: **39** canonical image-bearing IDs.
+- Overlaps: **2** registry/preview, **9** registry/catalogue-research, and **0** preview/catalogue-research.
+- Unique union across the three canonical fish image sources: **170 of 828**.
+- **658 of 828** canonical fish IDs still have no image URL/source record in those three sources.
+
+These are source-record counts only. They are not counts of images cleared for exact identity, currently reachable URLs, or images visually verified in the live application.
+
+### Generated artwork cross-check
+
+`src/data/generated-catalogue-images.ts` contains three AI-art entries. Two species-level IDs (Common Whiptail Catfish and Whiptail Catfish) are already represented within the 170-ID union through other source records, so they do not increase the unique coverage count. The Farlowella genus-level artwork is not a species-level canonical fish ID and is excluded from the 828-species count. All three retain their AI-generated attribution and pending visual/morphology review status; they are not documentary photographs.
+
+### Agassiz's dwarf cichlid image gap
+
+The canonical inventory includes **Agassiz's dwarf cichlid** (`apistogramma-agassizii`). The current application adds its researched-draft profile, but that app entry has an empty image URL and `no_match_found` status, and there is no matching dedicated-registry candidate. It therefore remains one of the 658 missing-image records and should be prioritised for a species-specific image. Do not substitute another Apistogramma or a lookalike as an exact image.
+
+### Deployment verification
+
+Current main commit: `bad3dfeb125d276da828a363dd3a487afeb4c6ba`.
+
+GitHub Actions deployment run **#2133** (`52373567605`) completed successfully. Build/package, regression tests, type-check/build, Pages publication, live bundle/inventory/deployed-commit checks, and Chromium launch all passed. This confirms the published application build, not a manual visual review of every catalogue image. The full 170-image-bearing-ID set has not yet had a complete live rendered-image audit.
+
+**Reconciliation status:** source counts refreshed and internally consistent at 170/828; 658 image-source gaps remain. Image identity review, URL reachability for every current record, and full live rendered-image verification remain separate outstanding tasks.
