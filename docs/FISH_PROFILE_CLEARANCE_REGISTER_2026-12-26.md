@@ -480,7 +480,7 @@ Sources: [ScotCat — L142/LDA033](https://www.scotcat.com/loricariidae/baryanci
 - **Ancistrus Aguaboensis** — *Ancistrus aguaboensis* · Plecos & suckermouth catfish · Freshwater · `pleco-l032`
 - **Mana Bristlenose (L043)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l043`
 - **Cacao Bristlenose (L045)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l045`
-- **Ancistrus Pleco (L062)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l062`
+- **Amapá Grande Whiptail** — *Loricaria sp.* · Whiptails & twig catfish · Freshwater · `pleco-l062`
 - **Peppermint Bristlenose (L071 / L181 / L249)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l071`
 - **Ancistrus Pleco (L088)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l088`
 - **Ancistrus Pleco (L089)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l089`
@@ -1223,7 +1223,7 @@ Sources: [ScotCat — L142/LDA033](https://www.scotcat.com/loricariidae/baryanci
 - Profile commit: `056c8c2a7516f8cc82a0ce69e7db81aea570d398`; catalogue common-name commit: `989fb7eced734a39c00940118abf52d42eb08034`. Status: Completed & verified. Deployment workflow #52128074920 passed build/tests, Pages publication, live inventory/deployed-commit checks and Chromium launch.
 
 
-## Pleco research checkpoint — L062–L064 — 27 December 2026
+## Catfish research checkpoint — L062–L064 — 27 December 2026
 
 - Corrected existing catalogue identities/names; no new fish rows or image assignments were added. The previous 752-item figure remains a prior audit count, not a new recount.
 - L062 corrected from the incorrect *Ancistrus* sp. label to **Amapá Grande Whiptail** / *Loricaria* sp., Rio Amapá Grande. A modern atlas maps L062 to *Loricaria cataphracta*, but the specialist L-number record says that identification is only a possibility and remains unconfirmed; the AA profile retains the conservative genus-level identity. The catalogue subcategory is now Whiptails & twig catfish.
