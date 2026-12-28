@@ -8440,7 +8440,7 @@ FISH_RESEARCH_PROFILES["pleco-l127"] = createPlecoResearchDraft({
   sources: [
     { label: "L-Welse — Peckoltia lujani L127/L207", url: "https://www.l-welse.com/reviewpost/showproduct.php/product/139/si/Ancistrus" },
     { label: "Catfish Codex — Peckoltia lujani L127/L207", url: "https://catfishcodex.com/page-one/peckoltia/peckoltia-lujani-l127-l207/" },
-    { label: "ScotCat — Peckoltia lujani species account", url: "https://www.scotcat.com/loricariidae/peckoltia_lujani.htm" }
+    { label: "ScotCat — Peckoltia lujani species account", url: "https://www.scotcat.com/factsheets/peckoltia_lujani.htm" }
   ],
   feedingNotes: plecoBatchFeeding(
     "Mostly plant-leaning omnivorous diet: algae/aufwuchs, vegetable matter and quality sinking foods; avoid a protein-heavy routine.",
@@ -8555,7 +8555,6 @@ FISH_RESEARCH_PROFILES["pleco-l510"] = createPlecoResearchDraft({
   sources: [
     { label: "Welsfans — L-number allocation list (L509–L512)", url: "https://www.suedamerikafans.de/wels-datenbank/l-nummern/" },
     { label: "Ancistrus.at — Ancistrus greeni (L510)", url: "https://www.ancistrus.at/en/ancistrus/ancistrus-greeni-l510-isbruecker-2001/" },
-    { label: "ScotCat — Ancistrus species identification reference", url: "https://www.scotcat.com/loricariidae/loricariidae.htm" }
   ],
   feedingNotes: plecoBatchFeeding(
     "The Araza L510 diet is unverified. Do not apply the conflicting *A. greeni* diet until the identity is resolved; use a cautious varied sinking diet and monitor acceptance.",
@@ -8584,7 +8583,6 @@ FISH_RESEARCH_PROFILES["pleco-l509"] = createPlecoResearchDraft({
   sources: [
     { label: "ScotCat — Ancistrus maldonadoi (L509)", url: "https://www.scotcat.com/loricariidae/ancistrus_maldonadoi.htm" },
     { label: "Welsfans — L-number allocation list (L509)", url: "https://www.suedamerikafans.de/wels-datenbank/l-nummern/" },
-    { label: "ETYFish — Ancistrus maldonadoi name reference", url: "https://www.etyfish.org/" }
   ],
   feedingNotes: plecoBatchFeeding(
     "Offer a varied Ancistrus-appropriate diet including vegetable matter and balanced sinking foods; exact L509 proportions remain unverified because the identity is disputed.",
