@@ -109,7 +109,26 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_04: Record<string, Draft> = {
     breeding: 'A seasonal upstream spawning migration is reported for related botiid loaches, but a reliable captive breeding protocol, egg count and fry schedule for B. lohachata were not verified.',
     communitySuitability: { verdict: 'Not assessed', reason: 'The trade identity, group requirements and adult footprint need better confirmation before a responsible community verdict can be assigned. Do not approve this listing for stocking solely from generic Botia care.' },
     southAfricaLegal: legalPending,
-    unresolved: ['Resolve the trade identity of specimens sold as Pakistani/Yoyo/reticulate loaches and distinguish B. lohachata from B. almorhae, Kosi and Teesta forms.', 'Verify species-specific group size, adult footprint and captive lifespan.', 'Confirm breeding biology and captive fry-rearing data.', 'The existing candidate image identifies B. almorhae and must remain unapproved for this B. lohachata listing.', 'Check current South African import and possession requirements.']
+    unresolved: ['Resolve the trade identity of specimens sold as Pakistani/Yoyo/reticulate loaches and distinguish B. lohachata from B. almorhae, Kosi and Teesta forms.', 'Verify species-specific group size, adult footprint and captive lifespan.', 'Confirm breeding biology and captive fry-rearing data.', 'The existing candidate image identifies B. almorhae and must remain unapproved for this B. lohachata listing.', 'Check current South African import and possession requirements.'],
+    sources: [
+      { label: 'FishBase — Botia lohachata', url: 'https://www.fishbase.org/summary/SpeciesSummary.php?id=12253&lang=English' },
+      { label: 'ITIS — Botia lohachata', url: 'https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=640128' },
+      { label: 'Seriously Fish — Botia almorhae species complex and B. lohachata notes', url: 'https://www.seriouslyfish.com/species/botia-almorhae' },
+      { label: 'Aquarium Industries — Reticulate loach care sheet', url: 'https://aquariumindustries.com.au/wp-content/uploads/2015/03/Reticulate-Loach.pdf' }
+    ],
+    appliedResearchNotes: notes(
+      'Common name: Reticulate loach. Scientific name: Botia lohachata Chaudhuri, 1912. Pakistani loach and Y-loach are trade names; Pakistani is a misleading geographic label. Do not merge B. lohachata with B. almorhae, Kosi or Teesta forms.',
+      'FishBase reports about 15.4 cm total length; a trade care sheet gives 10–13 cm. Plan for the larger reported size until better data are available.',
+      'No consistent species-specific minimum footprint was verified. Use a mature, spacious aquarium with secure retreats and account for adult group requirements before stocking.',
+      'FishBase: 24–30°C, pH 6.0–8.0, hardness 5–12 dH. A trade care sheet gives 24–28°C and pH 6.5–7.5. Treat this as provisional.',
+      'Soft sand or smooth fine gravel, rounded stones, wood and secure shelters. Avoid sharp décor and gaps where a fish can become trapped; keep a tight cover.',
+      'Social botiid loach. Generic group recommendations exist, but a species-specific minimum group size is unresolved.',
+      'Not assessed until trade identity, group size and adult footprint are better established.',
+      'A seasonal upstream spawning migration is reported for related botiids, but no dependable B. lohachata captive breeding protocol was found.',
+      feed('Quality sinking foods, bloodworm, Artemia, Tubifex, worms and occasional vegetable matter.', 'Feed varied sinking foods across the bottom and observe actual intake; do not rely on snail predation as a control method.', 'Confirm all loaches reach food; provide multiple feeding points and do not use tankmates to compensate for an undersized group.', 'A species-specific captive fry diet and feeding frequency are not established.'),
+      'The trade identity is often confused with closely related Botia forms and hybrids. The candidate image identifies B. almorhae and is not cleared for this record.',
+      'Preserve the B. lohachata identity and do not silently substitute B. almorhae. The “Pakistani loach” common name does not prove origin in Pakistan.'
+    )
   }, 'research-incomplete'),
   'epalzeorhynchos-bicolor': profile('epalzeorhynchos-bicolor', {
     reviewedOn: '2026-12-28',
