@@ -479,3 +479,18 @@ The existing Tiger Pleco record now has a 12-section research draft. L002 and L0
 - **L472:** keep *Pterygoplichthys cf. gibbiceps* separate from L165 pending confirmation.
 - **LDA41:** retain *Chaetostoma* sp. LDA41. “Mato Grosso Bulldog Pleco” is a descriptive catalogue common name, not a verified established trade name.
 
+
+
+## 28 December 2026 — Pleco research batch 3 identity notes
+
+- **LDA78:** *Peckoltia brevis* is not the same as L205 according to L-Welse; keep the records separate despite older sources that group them.
+- **L354:** the described species is *Spectracanthicus zuanoni*; some specialist databases use *Oligancistrus zuanoni*. L20 is a synonym/locality allocation for the same species.
+- **L238:** *Delturus* sp. L238 and LDA040/LDA40 are one allocation.
+- **LDA20:** *Peckoltia caenosa* is associated with both LDA20 and LDA21; keep one canonical record.
+- **L523:** undescribed *Hemiancistrus* sp. from Uruguay's Rio Cuareim/Arroyo Catalán Grande; detailed DATZ water and breeding data remain to be verified.
+- **L486:** retain conflicting adult-size and tank references (10 cm/100 cm versus 12–14 cm/80 cm); do not average them.
+- **L504:** Chaquimayo mountain bristlenose is a small Peruvian Ancistrus with conflicting 22–27°C and 24–26°C references.
+- **L463:** retain the seasonal temperature variation and different adult-size ranges reported by L-Welse and Ancistrus.at.
+- **L270:** L307 and LDA76/LDA076 are synonyms of the Curuá Una Chocolate Zebra Pleco.
+- **L474:** retain *Hypancistrus cf. debilittera* as a separate Cinaruco population; preserve lineages rather than merging it with L129/L340/L454.
+
