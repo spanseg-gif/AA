@@ -1573,7 +1573,7 @@ All ten drafts contain the 12-section profile structure and ten distinct Feeding
 
 **Inventory effect:** the research-clearance queue had 529 rows before this alias cleanup; the separate `pleco-lda68` candidate row is now consolidated under `pleco-l448`, leaving 528 queue rows. The canonical GitHub-only inventory is now **520 pleco listings**, with **203 researched drafts** and **317 outstanding** after the LDA68/L448 consolidation and subsequent verified batch. Queue-row totals are not the canonical denominator.
 
-**Status:** **Completed & verified.** Workflow [#1871](https://github.com/spanseg-gif/AA/actions/runs/52239585476) passed regression/catalogue tests, TypeScript check, production build, GitHub Pages publication, live inventory/deployed-commit verification and Chromium rendering.
+**Status:** **Completed & verified.** Profile deployment passed in [workflow #1870](https://github.com/spanseg-gif/AA/actions/runs/52239567898); the register checkpoint passed in [workflow #1871](https://github.com/spanseg-gif/AA/actions/runs/52239585476); and the LDA68/L448 alias merge plus corrected 820-row inventory passed regression tests, TypeScript check, production build, Pages publication, live inventory/alias/deployed-commit verification and Chromium rendering in [workflow #1878](https://github.com/spanseg-gif/AA/actions/runs/52241625187). Deployed main commit: `5585b2a3ed6222a057e9f44f9189d2adb741fbe0`.
 
 
 ## Pleco research batch — next ten existing canonical identities (28 December 2026)
