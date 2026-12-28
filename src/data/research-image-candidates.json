@@ -1886,16 +1886,5 @@
     "imageTargetScientificName": "Herotilapia multispinosa",
     "imageReviewedAt": "2026-12-28",
     "imageNotes": "Commons file description identifies Herotilapia multispinosa. Provisional exact-taxon source candidate; visual review and final authorisation pending. Creator Klaus Rudloff; CC BY-SA 4.0."
-  },
-  "betta-splendens": {
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bettasplendens.jpg?width=900",
-    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Bettasplendens.jpg",
-    "imageCredit": "Funfood",
-    "imageLicense": "CC BY-SA 3.0",
-    "imageStatus": "needs_review",
-    "imageMatchType": "exact",
-    "imageTargetScientificName": "Betta splendens",
-    "imageReviewedAt": "2026-12-28",
-    "imageNotes": "Commons file description identifies Betta splendens in a home aquarium. Provisional exact-taxon source candidate; visual review and final authorisation pending. Creator Funfood; CC BY-SA 3.0."
   }
 }
