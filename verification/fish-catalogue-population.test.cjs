@@ -799,3 +799,19 @@ test('Freshwater research batch 03 connects ten existing cichlid identities with
   assert.ok(catalogue.includes("'cyprichromis-leptosoma-kitumba': ['Kitumba sardine cichlid', 'Sardine cichlid (Kitumba)']"), 'Kitumba locality aliases missing');
   assert.ok(!catalogue.includes("'cyphotilapia-gibberosa': ['Frontosa'"), 'Do not alias C. gibberosa as a duplicate Frontosa identity');
 });
+
+
+test('Freshwater Batch 04 connects ten existing canonical profiles with complete feeding fields', () => {
+  const batch04 = fs.readFileSync(path.join(root, 'src/data/freshwater-fish-research-batch-04.ts'), 'utf8');
+  const ids = ['apteronotus-albifrons','astronotus-ocellatus','botia-lohachata','epalzeorhynchos-bicolor','placidochromis-phenochilus','betta-mulyadii','boraras-merah','syncrossus-hymenophysa','ctenopoma-acutirostre','danio-erythromicron'];
+  for (const id of ids) {
+    assert.ok(entries.some(entry => entry.id === id), 'Missing Batch 04 register row ' + id);
+    assert.ok(batch04.includes("'" + id + "': profile('" + id + "'"), 'Missing Batch 04 profile ' + id);
+    assert.ok(data.includes("'" + id + "': {") || data.includes("FRESHWATER_FISH_RESEARCH_BATCH_04"), 'Batch 04 profiles are not connected to the application map');
+  }
+  for (const label of ['Adult feeding frequency:','Juvenile feeding frequency:','Fry feeding frequency:','Suitable food types:','Feeding behaviour and method:','Portion sizes:','Feeding access in community aquariums:','Leftover food and removal:','Signs of underfeeding:','Signs of overfeeding:']) {
+    assert.ok(batch04.includes(label), 'Missing Batch 04 feeding field ' + label);
+  }
+  assert.ok(batch04.includes("'botia-lohachata': profile('botia-lohachata'") && batch04.includes("'research-incomplete'"), 'Unresolved trade identity must remain explicitly research-incomplete');
+  assert.ok(batch04.includes("'betta-mulyadii': profile('betta-mulyadii'") && batch04.includes("'research-incomplete'"), 'Newly described Api-api betta must remain research-incomplete');
+});

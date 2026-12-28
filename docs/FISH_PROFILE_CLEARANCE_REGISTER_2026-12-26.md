@@ -62,6 +62,32 @@ The ten profiles include identification, size/footprint, habitat, water evidence
 
 **Inventory effect:** profile-only update; no catalogue rows added or removed. Deployment and live verification are pending CI. All ten profiles remain research drafts; this does not constitute image clearance or completed care approval.
 
+## Freshwater research batch 04 — applied to ten existing catalogue records (28 December 2026)
+
+Ten existing freshwater fish listings now have species-level research connected directly to their live detail profiles. No catalogue rows were added or removed:
+
+- **Black ghost knifefish** — *Apteronotus albifrons* · `apteronotus-albifrons`
+- **Oscar** — *Astronotus ocellatus* · `astronotus-ocellatus`
+- **Reticulate loach** — *Botia lohachata* · `botia-lohachata`
+- **Red-tail black shark** — *Epalzeorhynchos bicolor* · `epalzeorhynchos-bicolor`
+- **Mdoka white lips cichlid** — *Placidochromis phenochilus* · `placidochromis-phenochilus`
+- **Api-api betta** — *Betta mulyadii* · `betta-mulyadii`
+- **Phoenix rasbora** — *Boraras merah* · `boraras-merah`
+- **Green tiger loach** — *Syncrossus hymenophysa* · `syncrossus-hymenophysa`
+- **Leopard bushfish** — *Ctenopoma acutirostre* · `ctenopoma-acutirostre`
+- **Emerald dwarf danio** — *Danio erythromicron* · `danio-erythromicron`
+
+All ten IDs were confirmed as existing canonical register rows before profile application. Each profile includes the 12-section research structure, all ten separate Feeding fields, common-name-first identification, and a single References section at the bottom. Profiles with insufficient species-specific evidence remain explicitly research-incomplete rather than receiving guessed care values.
+
+**Identity and evidence safeguards:**
+- Reticulate loach is retained as *Botia lohachata*, but trade identity overlaps with *B. almorhae*, Kosi/Teesta forms and hybrids. The existing candidate photograph identifies *B. almorhae* and is not approved as an exact-species image for this record. Compatibility remains Not assessed pending identity and group-size evidence.
+- Api-api betta (*Betta mulyadii*) was formally described in 2025 from a small, disturbed swamp habitat in Riau. Its exact type locality is deliberately withheld by the describing authors. Species-specific water, diet, compatibility and captive breeding requirements remain unresolved; no generic Betta care values were substituted.
+- Red-tail black shark is reported as Critically Endangered in the wild. The profile advises captive-bred provenance and does not treat it as an algae-cleaning service.
+- Black ghost knifefish and Oscar adult size are highlighted because juveniles are frequently much smaller than their eventual adult requirements.
+- Mdoka is retained as a geographic form of *Placidochromis phenochilus*, not a separate species. Phoenix rasbora remains distinct from Chili rasbora; Emerald dwarf danio remains distinct from celestial pearl danio.
+
+**Inventory effect:** profile-only update; the GitHub register remains 811 canonical fish rows. No new records, duplicate IDs or alias merges were introduced. Existing image metadata and clearance states were not changed by this research pass. All ten profiles remain research drafts; this is not image clearance or completed care approval. Deployment and live verification are pending.
+
 ## Allocation target
 
 **811 unique fish listings** are recorded below. This complete inventory is the authoritative name-and-placement list for the next research phase; it deliberately contains no care profiles or stocking advice. The application now reads this inventory directly, validates all 811 IDs as unique during the build, and creates one live catalogue entry per register row.
