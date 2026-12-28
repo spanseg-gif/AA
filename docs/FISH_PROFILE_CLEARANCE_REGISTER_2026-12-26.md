@@ -1571,7 +1571,7 @@ Ten existing canonical pleco records have received common-name-first research dr
 
 All ten drafts contain the 12-section profile structure and ten distinct Feeding fields. Sources are consolidated in the bottom References section only. Unsupported lifespan, detailed chemistry, fry schedules, South African legal status and other missing data remain unresolved. No photographs were assigned or cleared.
 
-**Inventory effect:** the research-clearance queue had 529 rows before this alias cleanup; the separate `pleco-lda68` candidate row is now consolidated under `pleco-l448`, leaving 528 queue rows. The canonical GitHub-only inventory remains **521 pleco listings**, with **203 researched drafts** and **318 outstanding** after the subsequent verified batch. Queue-row totals are not the canonical denominator.
+**Inventory effect:** the research-clearance queue had 529 rows before this alias cleanup; the separate `pleco-lda68` candidate row is now consolidated under `pleco-l448`, leaving 528 queue rows. The canonical GitHub-only inventory is now **520 pleco listings**, with **203 researched drafts** and **317 outstanding** after the LDA68/L448 consolidation and subsequent verified batch. Queue-row totals are not the canonical denominator.
 
 **Status:** **Completed & verified.** Workflow [#1871](https://github.com/spanseg-gif/AA/actions/runs/52239585476) passed regression/catalogue tests, TypeScript check, production build, GitHub Pages publication, live inventory/deployed-commit verification and Chromium rendering.
 
@@ -1587,3 +1587,11 @@ All ten drafts contain the 12-section profile structure and ten distinct Feeding
 - **Inventory effect:** The GitHub register remains **821 fish rows** and **521 canonical pleco listings**. Before this batch, the current source audit found **193 canonical pleco records with researched drafts** and **328 outstanding**. This batch adds ten, bringing the total to **203 canonical researched drafts** and **318 outstanding**. Fourteen other canonical pleco entries have pending placeholders rather than researched drafts and are not counted as researched; one additional legacy profile ID is not present in the current canonical register and is excluded from the count.
 - **Status:** **Completed & verified.** GitHub Actions deployment workflow [#1872](https://github.com/spanseg-gif/AA/actions/runs/52239886134) passed regression/catalogue tests, TypeScript check, production build, GitHub Pages publication, live homepage/bundle/inventory/deployed-commit verification and Chromium rendering. Deployed main commit: `2a241950ab4f0f2c1f151cbac3cb055358c01caa`.
 - **Source links:** Exact source URLs are consolidated in the References section at the bottom of each profile.
+
+
+### Canonical inventory adjustment — LDA68/L448 consolidation (28 December 2026)
+
+- Confirmed LDA68 as an allocation alias of the existing L448 *Panaqolus* identity; the duplicate candidate row was removed and LDA68 retained as a searchable alias.
+- This is an expected, audited reduction of one duplicate freshwater row: **821 → 820 total fish**, **738 → 737 freshwater**, and **521 → 520 canonical pleco listings**.
+- Researched drafts remain **203**; outstanding canonical pleco profiles are now **317**. Brackish, marine and water-type-pending counts are unchanged.
+- The 528-row research-clearance queue is not the canonical denominator. No image clearances were added.
