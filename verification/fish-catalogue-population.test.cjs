@@ -35,11 +35,11 @@ const entries = [...canonicalRegister.matchAll(entryPattern)].map(match => ({
   id: match[5],
 }));
 
-test('fish register contains 820 unique canonical listings', () => {
-  assert.equal(entries.length, 820);
-  assert.equal(new Set(entries.map(entry => entry.id)).size, 820);
-  assert.equal(new Set(entries.map(entry => entry.name)).size, 820);
-  assert.ok(catalogue.includes('fishRegisterEntries.length !== 820') && catalogue.includes('expected 820 unique canonical fish listings'), 'Runtime inventory validation must use the same canonical count as the register');
+test('fish register contains 818 unique canonical listings', () => {
+  assert.equal(entries.length, 818);
+  assert.equal(new Set(entries.map(entry => entry.id)).size, 818);
+  assert.equal(new Set(entries.map(entry => entry.name)).size, 818);
+  assert.ok(catalogue.includes('fishRegisterEntries.length !== 818') && catalogue.includes('expected 818 unique canonical fish listings'), 'Runtime inventory validation must use the same canonical count as the register');
 });
 
 test('Brackish Batch 11 connects ten unique research-incomplete profiles', () => {
@@ -70,7 +70,7 @@ test('760-row historical inventory reconciles to 762 after nine duplicate alloca
 
 test('water-type assignments and pending identities remain explicit', () => {
   assert.equal(entries.filter(entry => entry.water === 'Water type to confirm').length, 54);
-  assert.equal(entries.filter(entry => entry.water.split(', ').includes('Freshwater')).length, 737);
+  assert.equal(entries.filter(entry => entry.water.split(', ').includes('Freshwater')).length, 735);
   assert.equal(entries.filter(entry => entry.water.split(', ').includes('Brackish')).length, 83);
   assert.equal(entries.filter(entry => entry.water.split(', ').includes('Marine')).length, 51);
   assert.match(catalogue, /waterTypeAssignmentPending: entry\.waterTypes\.length === 0/);
@@ -155,7 +155,7 @@ test('every canonical fish is constructed from the register and receives a photo
   assert.match(app, /<FishPhotoSlot record=\{record\} \/>/);
 });
 
-test('all 820 fish receive the standard 12-category research profile without repeating the field checklist', () => {
+test('all 818 fish receive the standard 12-category research profile without repeating the field checklist', () => {
   const profiles = fs.readFileSync(path.join(root, 'src/data/fish-research-profiles.ts'), 'utf8');
   assert.match(catalogue, /FISH_RESEARCH_PROFILES\[entry\.id\] \|\| \(placement\.subcategory === 'Corydoras & Aspidoras'[\s\S]*?createPendingFishResearchProfile\(entry\.id\)\)/);
   assert.match(catalogue, /researchChecklist: FISH_RESEARCH_CHECKLIST\.map/);
@@ -954,4 +954,25 @@ test('Pleco allocation aliases LDA68 and L187a resolve to canonical records', ()
   assert.ok(researchCatalogue.includes('aliases: ["L445","L187a","Villavicencio I"]'));
   assert.ok(researchCatalogue.includes("id: 'pleco-l225'") && researchCatalogue.includes("scientificName: 'Dolichancistrus setosus'"));
   assert.ok(researchCatalogue.includes("id: 'pleco-l442'") && researchCatalogue.includes("scientificName: 'Dolichancistrus fuesslii'"));
+});
+
+
+test('Pleco batch L449–L460 contains ten canonical profiles and merges Sacramento L455/L456/L457', () => {
+  const ids = ['pleco-l449','pleco-l450','pleco-l451','pleco-l452','pleco-l453','pleco-l454','pleco-l455','pleco-l458','pleco-l459','pleco-l460'];
+  for (const id of ids) {
+    assert.ok(researchCatalogue.includes("id: '" + id + "'"), 'Missing candidate ' + id);
+    const marker = 'FISH_RESEARCH_PROFILES["' + id + '"] = createPlecoResearchDraft({';
+    const start = data.indexOf(marker);
+    assert.ok(start >= 0, 'Missing profile ' + id);
+    const next = data.indexOf('FISH_RESEARCH_PROFILES["', start + marker.length);
+    const block = data.slice(start, next < 0 ? data.length : next);
+    assert.match(block, /feedingNotes:\s*plecoBatchFeeding\(/);
+    assert.match(block, /sources:\s*\[/);
+  }
+  assert.ok(researchCatalogue.includes('aliases: ["L455","L456","L457","Tiger","Pisqui","Tingo Red","Cuzco","Zebra","Ornate Rubbernose Pleco"]'));
+  assert.ok(!researchCatalogue.includes("id: 'pleco-l456'"));
+  assert.ok(!researchCatalogue.includes("id: 'pleco-l457'"));
+  assert.ok(researchCatalogue.includes("scientificName: 'Chaetostoma sacramento'"));
+  assert.ok(researchCatalogue.includes("commonName: 'Peru I Tiger Panaqolus'"));
+  assert.ok(researchCatalogue.includes("commonName: 'Peru II Tiger Panaqolus'"));
 });

@@ -8911,3 +8911,299 @@ FISH_RESEARCH_PROFILES["pleco-l522"] = createPlecoResearchDraft({
     "Remove uneaten food promptly and monitor cave/substrate cleanliness."
   )
 });
+
+
+// Pleco research batch L449–L460 — ten canonical identities; L455 represents L455/L456/L457.
+FISH_RESEARCH_PROFILES["pleco-l449"] = createPlecoResearchDraft({
+  id: "pleco-l449", reviewedOn: "2026-12-28",
+  identification: "Meta Hypostomus — *Hypostomus* sp. L449, probably from the Rio Meta drainage in Colombia. The original locality description is uncertain, so do not assign a more precise collection site.",
+  adultSizeAndFootprint: "Up to about 40 cm is reported, but the source marks this estimate as uncertain. A 150 cm aquarium-length reference is given; plan for a very large adult rather than relying on a smaller estimate.",
+  originAndHabitat: "Probably the Rio Meta drainage, Colombia; Rio Ariari and Embalse de San Leandro have also been suggested. The exact locality has not been confirmed.",
+  waterAndStability: "Reported temperature is 25–29°C and pH 6.0–7.0. GH, KH and TDS are not established. Maintain stable, clean water and strong filtration.",
+  flowOxygenSubstrate: "A large Hypostomus with rapid growth is reported. Provide substantial floor area, robust filtration, oxygenation and durable hardscape; avoid sharp décor that can injure the fish.",
+  socialBehaviour: "Species-specific group size and conspecific aggression are not established. Do not assume it is a peaceful community pleco at adult size; provide ample space and monitor interactions.",
+  dietAndHealth: "Reported to accept varied live, frozen and dry foods. Use a varied sinking diet and monitor body condition; a species-specific dietary ratio has not been established.",
+  lifespanGrowthSourcing: "Rapid growth is reported, but captive lifespan, exact growth curve, disease sensitivities and captive-bred proportions are not verified. South African availability is unknown.",
+  breeding: "Captive breeding is listed as unknown. No L449-specific spawning, clutch or fry-rearing protocol was verified.",
+  communitySuitability: { verdict: "Conditional", reason: "Potentially reaches a very large size and grows quickly. Only suitable for a large, strongly filtered aquarium with compatible robust tankmates and adequate floor space." },
+  southAfricaLegal: legalPending,
+  unresolved: ["Confirm the exact collection locality within the Rio Meta region.", "Resolve whether the 40 cm size estimate is reliable.", "Verify group behaviour and adult territoriality.", "Research breeding, lifespan, health sensitivities and South African legal status."],
+  sources: [
+    { label: "L-Welse — Hypostomus sp. L449", url: "https://www.l-welse.com/reviewpost/showproduct.php/product/1610" },
+    { label: "Welsfans — L-number list, L401–L500", url: "https://www.suedamerikafans.de/en/wels-datenbank/l-nummern/?db_lnr_bis=500&db_lnr_von=401" },
+    { label: "L-Welse — L-number overview", url: "https://l-welse.com/index.php?page=l5" }
+  ],
+  feedingNotes: plecoBatchFeeding(
+    "Omnivorous, accepting varied live, frozen and dry foods. Use a varied sinking diet; exact plant-to-animal proportions are not established.",
+    "No L449-specific schedule is documented; offer a measured daily meal and adjust to body condition.",
+    "No juvenile timetable is verified; provide appropriately sized foods and monitor growth and condition.",
+    "No verified L449 fry schedule or first-food protocol was found.",
+    "Use more than one feeding point so a large fish can reach food without monopolising the whole bottom.",
+    "Check that subordinate tankmates can still access food and that the fish is not being overfed."
+  )
+});
+
+FISH_RESEARCH_PROFILES["pleco-l450"] = createPlecoResearchDraft({
+  id: "pleco-l450", reviewedOn: "2026-12-28",
+  identification: "Santarém Hypancistrus — *Hypancistrus* sp. L450 from Santarém, Pará, Brazil, in the Tapajós system. It is a distinct locality-coded Hypancistrus and should not be merged with other Santarém or Tapajós forms without diagnostic evidence.",
+  adultSizeAndFootprint: "Approximately 15 cm total length is reported. Specialist sources give 80–100 cm aquarium references; use 100 cm as the cautious planning footprint.",
+  originAndHabitat: "Santarém, Pará, Brazil, in the Tapajós–Amazonas system. The specialist database classifies the source water as clearwater.",
+  waterAndStability: "Reported temperature is 26–30°C and pH 5.5–7.0. A captive breeding record used 28–31°C and pH 6.0–7.4; treat that as a reported breeding event, not a universal target. GH and KH records are limited.",
+  flowOxygenSubstrate: "Provide clean, well-filtered, oxygen-rich water with caves and sheltered retreats. Moderate circulation is appropriate; keep several suitable caves available.",
+  socialBehaviour: "Very peaceful in specialist records. Small groups are recommended, although individual keeping is possible. Males develop a broader head and stronger odontodes; females have a broader waist. No sex-specific adult-size difference is established.",
+  dietAndHealth: "Omnivorous. Accepts vegetable foods, pleco chips and frozen foods such as mosquito larvae. Offer a varied sinking diet rather than relying on one food type.",
+  lifespanGrowthSourcing: "Captive lifespan, detailed disease sensitivities and captive-bred proportions are not verified. South African availability is unknown.",
+  breeding: "Captive breeding has been reported. One specialist record documents a small group of eight eggs at 28–31°C and pH 6.0–7.4. Treat this as a documented event, not a typical clutch-size guarantee; detailed parental-care and fry protocols remain limited.",
+  communitySuitability: { verdict: "Conditional", reason: "Generally peaceful and suitable for carefully planned community aquariums, but it needs warm, clean water and several caves. Avoid aggressive cave competitors." },
+  southAfricaLegal: legalPending,
+  unresolved: ["Confirm the minimum practical footprint between the 80 and 100 cm references.", "Clarify parental care and fry first-food details from the reported breeding event.", "Verify lifespan, health sensitivities and South African legal status."],
+  sources: [
+    { label: "Welsfans — Hypancistrus sp. L450", url: "https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=512" },
+    { label: "L-Welse — L-number overview", url: "https://l-welse.com/index.php?page=l5" },
+    { label: "DATZ 07/2010 — Neue L-Nummern aus Santarém", url: "https://www.suedamerikafans.de/en/datz-072010-wels-presseschau/" }
+  ],
+  feedingNotes: plecoBatchFeeding(
+    "Omnivorous: vegetable foods, pleco chips and frozen invertebrate foods such as mosquito larvae.",
+    "No fixed adult schedule is documented; offer a modest daily meal and adjust to condition.",
+    "No juvenile timetable is verified; growing fish need reliable access to appropriately sized varied foods.",
+    "No detailed L450 fry first-food schedule was found despite a captive breeding record.",
+    "Place food near sheltered caves and distribute it so subordinate fish can feed.",
+    "Remove uneaten frozen food and check that dominant cave occupants do not exclude others."
+  )
+});
+
+FISH_RESEARCH_PROFILES["pleco-l451"] = createPlecoResearchDraft({
+  id: "pleco-l451", reviewedOn: "2026-12-28",
+  identification: "Santarém Peckoltia — *Peckoltia* sp. L451 from Santarém, Pará, Brazil. The trade synonym “Santarém Peckoltia” refers to this L-number; some imported specimens show an unusual eight soft dorsal rays rather than the more typical seven.",
+  adultSizeAndFootprint: "Approximately 14 cm total length is reported. A minimum 100 cm aquarium is recommended for a pair; a group needs a larger footprint.",
+  originAndHabitat: "Santarém, Pará, Brazil, in the Amazon region. Detailed collection-site and microhabitat data are limited.",
+  waterAndStability: "Reported temperature is 26–30°C, pH 5.5–7.5, GH 0–20 dGH and KH 0–5 dKH. Maintain stable water and strong oxygenation, especially at the upper end of the temperature range.",
+  flowOxygenSubstrate: "Provide good filtration, light current, high oxygen and numerous caves and crevices. Soft roots are important both as shelter and as a supplement to the feeding environment.",
+  socialBehaviour: "Active and conspicuous once settled, especially at feeding time. A pair needs at least the stated 100 cm footprint; groups need more space and several caves per fish. Exact conspecific aggression is not established.",
+  dietAndHealth: "Not a specialist wood-eater, but soft roots are useful in the aquarium. Accepts tablets, granules, frozen foods, flakes and pellets. Provide a varied omnivorous diet.",
+  lifespanGrowthSourcing: "Captive lifespan, detailed growth curve, disease sensitivities and captive-bred proportions are not verified. South African availability is unknown.",
+  breeding: "Captive breeding is listed as unknown. No reliable L451 spawning, clutch or fry-rearing record was verified.",
+  communitySuitability: { verdict: "Conditional", reason: "A moderately sized, active Peckoltia that needs warm, oxygen-rich water, multiple caves and at least 100 cm for a pair. Monitor competition around shelters and food." },
+  southAfricaLegal: legalPending,
+  unresolved: ["Confirm whether the unusual eight-ray specimens represent variation or a separate taxon.", "Verify group size and conspecific behaviour.", "Find captive breeding and fry-rearing records.", "Verify lifespan, health sensitivities and South African legal status."],
+  sources: [
+    { label: "L-Welse — Peckoltia sp. L451", url: "https://www.l-welse.com/reviewpost/showproduct.php/product/1546" },
+    { label: "Welsfans — L-number list, L401–L500", url: "https://www.suedamerikafans.de/en/wels-datenbank/l-nummern/?db_lnr_bis=500&db_lnr_von=401" },
+    { label: "DATZ 07/2010 — Neue L-Nummern aus Santarém", url: "https://www.suedamerikafans.de/en/datz-072010-wels-presseschau/" }
+  ],
+  feedingNotes: plecoBatchFeeding(
+    "Varied omnivorous diet: sinking tablets, granules, frozen invertebrates, flakes and pellets; provide soft roots as part of the habitat.",
+    "No L451 schedule is documented; offer a modest daily meal and monitor body condition.",
+    "No juvenile timetable is verified; provide appropriately sized foods and repeated access during growth.",
+    "No verified L451 fry schedule or first-food protocol was found.",
+    "Use several food stations and sheltered feeding areas; active fish may rush food but subordinate individuals still need access.",
+    "Remove uneaten frozen foods and check that cave occupants do not monopolise feeding sites."
+  )
+});
+
+FISH_RESEARCH_PROFILES["pleco-l452"] = createPlecoResearchDraft({
+  id: "pleco-l452", reviewedOn: "2026-12-28",
+  identification: "Mustang Cactus Pleco — *Pseudacanthicus* sp. L452 from the Rio Tapiche, Peru. It is a Peruvian cactus pleco with a body shape similar to L097 but remains a separate locality identity.",
+  adultSizeAndFootprint: "Up to about 32 cm total length is reported. A large aquarium of at least 150 cm is recommended; provide extensive floor space and robust filtration.",
+  originAndHabitat: "Rio Tapiche and the Ucayali drainage near Requena, Loreto, Peru. It is a rare, locality-specific cactus pleco.",
+  waterAndStability: "Reported temperature is 25–29°C and pH 6.0–7.5. GH, KH and TDS are not established. Maintain stable, clean, oxygen-rich water.",
+  flowOxygenSubstrate: "Use powerful filtration, good oxygenation and secure, spacious caves. Provide sight-line barriers and multiple shelters if more than one large bottom-dweller is kept.",
+  socialBehaviour: "Pseudacanthicus can become highly territorial as adults. Plan for individual keeping unless the aquarium is exceptionally large and has multiple separated shelters; do not assume it will tolerate another adult cactus pleco.",
+  dietAndHealth: "Carnivorous. Offer frozen foods such as shrimp, mysis, Artemia and mosquito larvae, plus suitable sinking pellets or tablets. Do not rely on algae wafers or a vegetarian diet.",
+  lifespanGrowthSourcing: "Captive lifespan, exact growth curve, disease sensitivities and captive-bred proportions are not verified. It is rarely collected and South African availability is unknown.",
+  breeding: "A captive breeding report is referenced by a specialist database, but a reproducible L452-specific spawning, clutch and fry-rearing protocol was not found.",
+  communitySuitability: { verdict: "Conditional", reason: "A large, territorial carnivore requiring a 150 cm or larger aquarium, secure caves and robust filtration. Small fish and other bottom-dwellers may be at risk from its size and territorial behaviour." },
+  southAfricaLegal: legalPending,
+  unresolved: ["Confirm the maximum size and adult growth rate.", "Clarify the reported captive breeding record and fry-care details.", "Verify exact flow, hardness and water-quality requirements.", "Verify lifespan, health sensitivities and South African legal status."],
+  sources: [
+    { label: "ScotCat — Pseudacanthicus sp. L452", url: "https://www.scotcat.com/loricariidae/pseudacanthicus_sp_l452.htm" },
+    { label: "Catfish Codex — Pseudacanthicus sp. L452", url: "https://catfishcodex.com/page-one/pseudacanthicus/pseudacanthicus-sp-l452/" },
+    { label: "Welsfans — L-number list, L401–L500", url: "https://www.suedamerikafans.de/en/wels-datenbank/l-nummern/?db_lnr_bis=500&db_lnr_von=401" }
+  ],
+  feedingNotes: plecoBatchFeeding(
+    "Carnivorous diet: frozen shrimp, mysis, Artemia, mosquito larvae and suitable sinking protein-rich pellets or tablets.",
+    "No L452 schedule is documented; provide a measured daily meal and adjust for adult size and condition.",
+    "No juvenile timetable is verified; growing fish need appropriately sized, protein-rich foods and close condition monitoring.",
+    "No reliable L452 fry first-food schedule was found.",
+    "Feed in a secure area where the fish can reach food without being forced into conflict with other large bottom-dwellers.",
+    "Remove uneaten meaty foods promptly and monitor water quality; overfeeding protein-rich food can degrade water quickly."
+  )
+});
+
+FISH_RESEARCH_PROFILES["pleco-l453"] = createPlecoResearchDraft({
+  id: "pleco-l453", reviewedOn: "2026-12-28",
+  identification: "Moa Pleco — *Panaqolus* sp. L453 from the Rio Moa on the Peru–Brazil border. It is one of the larger Panaqolus forms and should remain distinct from other L-numbered fish collected from the same river.",
+  adultSizeAndFootprint: "Approximately 18 cm total length is reported, with a 120 cm aquarium-length reference. Provide substantial wood, shelter and bottom area.",
+  originAndHabitat: "Rio Moa, near the Peru–Brazil border, in the Ucayali/Acre region. The fish is rarely encountered in the aquarium trade.",
+  waterAndStability: "Reported temperature is 25–27°C. A reliable species-specific pH, GH, KH or TDS range was not verified. Maintain stable, clean, well-oxygenated water.",
+  flowOxygenSubstrate: "Provide abundant driftwood, rockwork and caves. Wood is essential to its feeding ecology and digestion; use sturdy décor that cannot collapse when the fish excavates or shelters.",
+  socialBehaviour: "Generally peaceful, but males may quarrel over territory and food. Provide multiple caves and feeding points, especially when keeping more than one.",
+  dietAndHealth: "Predominantly vegetarian and wood-dependent. Supply suitable driftwood and wood-based foods, with vegetable foods as the main prepared diet. Crustaceans and insect larvae may be occasional supplements; too much protein and too little plant matter can cause digestive trouble.",
+  lifespanGrowthSourcing: "Captive lifespan, exact growth curve, detailed health sensitivities and captive-bred proportions are not verified. It is rare and South African availability is unknown.",
+  breeding: "No reliable L453 captive breeding report was found. Panaqolus typically use caves and males guard the brood, but this genus-level pattern is not confirmation of successful L453 breeding.",
+  communitySuitability: { verdict: "Conditional", reason: "Peaceful with many fish but large for a Panaqolus and dependent on wood. Adult males may defend caves and food; provide a large aquarium and multiple shelters." },
+  southAfricaLegal: legalPending,
+  unresolved: ["Verify pH, GH, KH and TDS.", "Confirm growth rate and lifespan.", "Find L453-specific captive breeding and fry-rearing evidence.", "Verify health sensitivities and South African legal status."],
+  sources: [
+    { label: "Catfish Codex — Panaqolus sp. L453", url: "https://catfishcodex.com/page-one/panaqolus/panaqolus-sp-l453/" },
+    { label: "Welsfans — L-number list, L401–L500", url: "https://www.suedamerikafans.de/en/wels-datenbank/l-nummern/?db_lnr_bis=500&db_lnr_von=401" },
+    { label: "Panaqolus.at — species overview", url: "https://www.panaqolus.at/panaqolus/" }
+  ],
+  feedingNotes: plecoBatchFeeding(
+    "Wood-dependent vegetarian diet: suitable driftwood, wood-based foods and vegetable matter; crustaceans or insect larvae only as occasional supplements.",
+    "No exact L453 schedule is documented; provide regular modest vegetable meals and continuous access to suitable wood.",
+    "No juvenile timetable is verified; growing fish need frequent access to wood and suitable vegetable foods.",
+    "No confirmed L453 fry first-food schedule was found.",
+    "Offer wood and prepared foods at more than one sheltered location to reduce competition.",
+    "Remove spoiled vegetable foods and uneaten animal supplements; check that all fish have access to wood."
+  )
+});
+
+FISH_RESEARCH_PROFILES["pleco-l454"] = createPlecoResearchDraft({
+  id: "pleco-l454", reviewedOn: "2026-12-28",
+  identification: "Atabapo Debilittera Hypancistrus — *Hypancistrus cf. debilittera* L454 from the Rio Atabapo on the Colombia–Venezuela border. It belongs to a group of very similar locality forms, but keep L454 separate from L129, L340 and L474 to preserve population identity and avoid crossbreeding.",
+  adultSizeAndFootprint: "Approximately 13–14 cm total length is reported, with an 80 cm aquarium-length reference.",
+  originAndHabitat: "Rio Atabapo, near the Colombia–Venezuela border, in a blackwater locality upstream toward waterfalls. This is the only member of the *debilittera* group reported from blackwater in the specialist account.",
+  waterAndStability: "Reported temperature is 25–29°C; one account gives a broader pH range of 4.5–7.5. Maintain stable, clean, highly oxygenated water and avoid abrupt chemistry changes.",
+  flowOxygenSubstrate: "Provide strong flow, high oxygen, rocky retreats and secure caves. The upstream locality includes waterfalls, so stagnant or poorly oxygenated conditions are unsuitable.",
+  socialBehaviour: "L454 is described as a distinct geographic population within the *debilittera* group. Exact group size and conspecific aggression are not established; provide multiple caves and keep the locality form separate from related populations.",
+  dietAndHealth: "A carnivorous/omnivorous Hypancistrus. Offer varied frozen invertebrates and suitable sinking foods. Do not assume the same feeding proportions as L129, L340 or L474 without evidence.",
+  lifespanGrowthSourcing: "Captive breeding has been sustained by specialist aquarists, but captive lifespan, detailed disease sensitivities and South African availability are not verified.",
+  breeding: "Cave spawning and captive breeding are documented. Specialist accounts describe clutches of up to about 50 eggs, with the male guarding the cave and brood. The reported number is an upper account, not a typical clutch guarantee.",
+  communitySuitability: { verdict: "Conditional", reason: "Needs strong flow, high oxygen and suitable caves. Keep it distinct from other *debilittera*-group locality forms to avoid mixing populations." },
+  southAfricaLegal: legalPending,
+  unresolved: ["Verify the broad pH tolerance and exact wild water chemistry.", "Confirm typical clutch size and fry first-food requirements.", "Verify lifespan, disease sensitivities and South African legal status."],
+  sources: [
+    { label: "Catfish Codex — Hypancistrus cf. debilittera L454", url: "https://catfishcodex.com/page-one/hypancistrus/hypancistrus-cf-debilittera-l454/" },
+    { label: "Welsfans — L-number list, L401–L500", url: "https://www.suedamerikafans.de/en/wels-datenbank/l-nummern/?db_lnr_bis=500&db_lnr_von=401" },
+    { label: "L-Welse — L-number overview", url: "https://l-welse.com/index.php?page=l5" }
+  ],
+  feedingNotes: plecoBatchFeeding(
+    "Carnivorous/omnivorous diet: varied frozen invertebrates and suitable sinking foods; exact L454 plant-to-animal proportions are not established.",
+    "No fixed adult schedule is documented; offer measured daily meals and adjust to body condition.",
+    "No juvenile timetable is verified; growing fish need repeated access to appropriately sized foods.",
+    "No exact L454 fry first-food schedule was verified; use species-specific breeding notes only when available.",
+    "Feed near sheltered cave areas and ensure subordinate fish can access food without conflict.",
+    "Remove uneaten frozen foods promptly and monitor water quality."
+  )
+});
+
+FISH_RESEARCH_PROFILES["pleco-l455"] = createPlecoResearchDraft({
+  id: "pleco-l455", reviewedOn: "2026-12-28",
+  identification: "Sacramento Rubbernose Pleco — *Chaetostoma sacramento* (L455/L456/L457), formally described in 2024. The three L-numbers represent colour and locality variation now treated as one species in current taxonomic listings; older hobby accounts debated whether the forms were distinct.",
+  adultSizeAndFootprint: "Up to about 15 cm total length is reported in current specialist listings; another aquarium account gives about 8 cm. Plan conservatively for 15 cm and a 100 cm aquarium-length reference.",
+  originAndHabitat: "Ucayali drainage, Peru, including the Rio Negro/Pisqui, Rio Pisqui and Rio Chiu localities associated with the three trade allocations. The species is adapted to oxygen-rich flowing water.",
+  waterAndStability: "Temperature reports conflict: specialist L-number listings give 25–26°C, while a species-focused aquarium account recommends cooler water around 18–24°C. Do not treat either as a universal limit; maintain stable, cool-to-moderate, highly oxygenated conditions. pH and hardness are not considered critical for routine care, while soft, mildly acidic water is suggested for breeding.",
+  flowOxygenSubstrate: "Requires strong current and very high oxygen. It has little capacity for atmospheric-air assistance compared with many other armored catfish, so excellent water quality and circulation are essential.",
+  socialBehaviour: "Peaceful toward other fish and forms a hierarchy with conspecifics. Small groups are recommended; individual keeping is possible. Colour differences may reflect both locality variation and sexual dimorphism, with males more colourful and females plainer. No sex-specific adult-size difference is established.",
+  dietAndHealth: "An aufwuchs and biofilm grazer/filter-feeding type. Provide natural grazing surfaces and suitable algae/vegetable-based foods. Do not assume it can replace regular prepared feeding or that it is a live-plant eater.",
+  lifespanGrowthSourcing: "Captive lifespan, growth curve and detailed health sensitivities are not verified. The species is newly described and trade forms have been sporadic; South African availability is unknown.",
+  breeding: "Cave spawning and male guarding of the clutch until hatching are described. However, hobby sources disagree about how often successful captive breeding has been achieved; treat the breeding record as limited rather than established.",
+  communitySuitability: { verdict: "Conditional", reason: "Peaceful but highly dependent on strong current, high oxygen and excellent water quality. Avoid warm, stagnant or low-oxygen community tanks." },
+  southAfricaLegal: legalPending,
+  unresolved: ["Resolve the 8 cm versus 15 cm size reports.", "Resolve the 18–24°C versus 25–26°C temperature guidance with more captive records.", "Clarify the historic L455/L456/L457 locality and colour differences under the 2024 species description.", "Verify captive breeding success, lifespan, health sensitivities and South African legal status."],
+  sources: [
+    { label: "Meza-Vargas, Ramirez & Lujan (2024) — The ornate rubbernose pleco, *Chaetostoma sacramento*", url: "https://zse.pensoft.net/article/118522/" },
+    { label: "Welsfans — L-number list, L455/L456/L457", url: "https://www.suedamerikafans.de/en/wels-datenbank/l-nummern/?db_lnr_bis=500&db_lnr_von=401" },
+    { label: "Aquarium Glaser — *Chaetostoma sacramento* (L455/L456/L457)", url: "https://www.aquariumglaser.de/en/fisharchive/chaetostoma-sacramento-l455-l456-l457-2/" },
+    { label: "Catfish Codex — *Chaetostoma sacramento* L455/L456/L457", url: "https://catfishcodex.com/page-one/chaetostoma/chaetostoma-sp-l455/" }
+  ],
+  feedingNotes: plecoBatchFeeding(
+    "Aufwuchs/biofilm grazer: natural grazing, algae-based foods and suitable vegetable foods; do not assume it is a plant eater.",
+    "No fixed L455 schedule is documented; provide regular modest meals and maintain grazing surfaces.",
+    "No juvenile timetable is verified; ensure repeated access to suitable grazing and appropriately sized foods.",
+    "No reliable L455 fry first-food schedule was found.",
+    "Place prepared foods on clean surfaces in the current and observe that each fish reaches them.",
+    "Remove uneaten prepared foods promptly; high organic load and low oxygen are especially risky for this species."
+  )
+});
+
+FISH_RESEARCH_PROFILES["pleco-l458"] = createPlecoResearchDraft({
+  id: "pleco-l458", reviewedOn: "2026-12-28",
+  identification: "Peru I Tiger Panaqolus — *Panaqolus* sp. L458, first traded as Peru I, from the Rio Itaya, Loreto, Peru. Keep it separate from L459 (Peru II); both come from the same river but are distinct trade allocations and are not confirmed synonyms.",
+  adultSizeAndFootprint: "Approximately 12 cm total length is reported, with an 80 cm aquarium-length reference.",
+  originAndHabitat: "Rio Itaya, Loreto, Peru, in the Amazon drainage. It was first known in the trade as Peru I before receiving L458.",
+  waterAndStability: "Reported temperature is 26–29°C and pH around 6.0–7.0 in specialist aquarium references. GH, KH and TDS are not established.",
+  flowOxygenSubstrate: "Provide good filtration, stable water and abundant driftwood. Panaqolus use wood as food and habitat; secure the wood so it cannot shift or collapse.",
+  socialBehaviour: "Generally suitable for community aquariums with smaller fish. Exact group size and conspecific aggression are not well documented; provide several wood retreats and feeding points.",
+  dietAndHealth: "A wood-eating Panaqolus. Supply suitable driftwood and wood-based foods with vegetable matter and sinking foods. Do not rely on algae alone.",
+  lifespanGrowthSourcing: "Captive lifespan, detailed growth curve, health sensitivities and captive-bred proportions are not verified. South African availability is unknown.",
+  breeding: "Captive breeding is listed as unknown. No verified L458 spawning, clutch or fry-rearing protocol was found.",
+  communitySuitability: { verdict: "Conditional", reason: "A peaceful, wood-dependent pleco that needs stable warm water and abundant driftwood. It is not suitable for tanks without a reliable wood supply." },
+  southAfricaLegal: legalPending,
+  unresolved: ["Verify the exact relationship between L458 and L459; retain separate profiles pending evidence.", "Verify hardness and detailed diet proportions.", "Find captive breeding and fry-rearing records.", "Verify lifespan, health sensitivities and South African legal status."],
+  sources: [
+    { label: "Panaqolus.at — Panaqolus species overview (Peru I L458)", url: "https://www.panaqolus.at/panaqolus/" },
+    { label: "L-Welse — Panaqolus sp. L458 category entry", url: "https://www.l-welse.com/reviewpost/showcat.php/cat/29/page/3" },
+    { label: "Welsfans — L-number list, L401–L500", url: "https://www.suedamerikafans.de/en/wels-datenbank/l-nummern/?db_lnr_bis=500&db_lnr_von=401" },
+    { label: "DATZ 07/2013 press review", url: "https://www.suedamerikafans.de/en/datz-072013-wels-presseschau/" }
+  ],
+  feedingNotes: plecoBatchFeeding(
+    "Wood-eating diet: suitable driftwood, wood-based sinking foods, vegetable matter and appropriate sinking tablets.",
+    "No exact L458 schedule is documented; provide regular modest meals with continuous access to wood.",
+    "No juvenile timetable is verified; ensure growing fish have repeated access to wood and appropriately sized vegetable foods.",
+    "No verified L458 fry first-food schedule was found.",
+    "Place wood and prepared foods in sheltered areas; provide more than one feeding point in a group.",
+    "Remove spoiled vegetables and uneaten prepared foods; check that each fish can reach wood."
+  )
+});
+
+FISH_RESEARCH_PROFILES["pleco-l459"] = createPlecoResearchDraft({
+  id: "pleco-l459", reviewedOn: "2026-12-28",
+  identification: "Peru II Tiger Panaqolus — *Panaqolus* sp. L459, first traded as Peru II, from the Rio Itaya, Loreto, Peru. Keep it distinct from L458 (Peru I); same river does not prove they are one species.",
+  adultSizeAndFootprint: "Approximately 12 cm total length is reported, with an 80 cm aquarium-length reference.",
+  originAndHabitat: "Rio Itaya, Loreto, Peru, in the Amazon drainage. It first appeared in the trade as Peru II and was later assigned L459.",
+  waterAndStability: "Reported temperature is 26–29°C and pH around 6.0–7.0. GH, KH and TDS are not established.",
+  flowOxygenSubstrate: "Provide good filtration, stable water and abundant driftwood. The species is associated with woody debris in shallow river areas.",
+  socialBehaviour: "Reported as a good community pleco with smaller fish. Exact group size and conspecific aggression are not established; provide multiple wood retreats.",
+  dietAndHealth: "A wood-eating Panaqolus that shreds softened wood and grazes on organisms and algae associated with the wood. Provide suitable driftwood, wood-based foods and vegetable matter.",
+  lifespanGrowthSourcing: "Captive lifespan, growth curve, disease sensitivities and captive-bred proportions are not verified. South African availability is unknown.",
+  breeding: "A breeding report is referenced by specialist records (Plecoplanet), but the accessible summary does not provide a verified clutch size, water conditions or fry protocol.",
+  communitySuitability: { verdict: "Conditional", reason: "Generally suitable with smaller community fish, but needs abundant wood, stable warm water and access to wood-based foods." },
+  southAfricaLegal: legalPending,
+  unresolved: ["Confirm the difference between L458 Peru I and L459 Peru II using diagnostic characters.", "Verify breeding details behind the Plecoplanet report.", "Verify hardness, lifespan, health sensitivities and South African legal status."],
+  sources: [
+    { label: "L-Welse — Panaqolus sp. L459", url: "https://www.l-welse.com/reviewpost/showproduct.php/product/1898" },
+    { label: "Welsfans — L-number list, L401–L500", url: "https://www.suedamerikafans.de/en/wels-datenbank/l-nummern/?db_lnr_bis=500&db_lnr_von=401" },
+    { label: "Panaqolus.at — Panaqolus species overview (Peru II L459)", url: "https://www.panaqolus.at/panaqolus/" },
+    { label: "DATZ 07/2013 press review", url: "https://www.suedamerikafans.de/en/datz-072013-wels-presseschau/" }
+  ],
+  feedingNotes: plecoBatchFeeding(
+    "Wood-eating diet: suitable driftwood, wood-based sinking foods, vegetable matter and sinking tablets.",
+    "No exact L459 schedule is documented; offer regular modest meals with continuous access to wood.",
+    "No juvenile timetable is verified; provide repeated access to wood and suitably sized vegetable foods during growth.",
+    "No verified L459 fry first-food schedule was found despite a breeding report.",
+    "Provide several pieces of wood and more than one feeding area so subordinate fish can feed.",
+    "Remove spoiled vegetable foods and monitor actual wood consumption and body condition."
+  )
+});
+
+FISH_RESEARCH_PROFILES["pleco-l460"] = createPlecoResearchDraft({
+  id: "pleco-l460", reviewedOn: "2026-12-28",
+  identification: "Tigre Panaqolus — *Panaqolus* sp. L460, also known as Rio Tigre Panaqolus, from the Rio Tigre, Loreto, Peru. It is distinct from the two Rio Itaya forms L458 and L459.",
+  adultSizeAndFootprint: "Approximately 12–15 cm total length is reported. Specialist sources give an 80–100 cm aquarium reference; use 100 cm as the cautious planning footprint.",
+  originAndHabitat: "Rio Tigre, Loreto, Peru, within the Marañón–Amazonas drainage.",
+  waterAndStability: "Reported temperature is 25–29°C and pH 6.0–8.0. GH, KH and TDS are not established.",
+  flowOxygenSubstrate: "Provide stable, clean water, good filtration and abundant driftwood. Secure the wood and provide caves and sheltered spaces.",
+  socialBehaviour: "Small-group keeping is recommended; individual keeping is possible. Males develop a slimmer waist and stronger odontodes. No sex-specific adult-size difference is established.",
+  dietAndHealth: "A wood-eating Panaqolus that also consumes plant matter. Provide suitable driftwood, wood-based foods and vegetable matter; do not use a protein-heavy diet.",
+  lifespanGrowthSourcing: "Captive lifespan, exact growth curve, detailed health sensitivities and captive-bred proportions are not verified. South African availability is unknown.",
+  breeding: "Captive breeding is listed as unknown. Caves are standard Panaqolus retreats, but no reliable L460 spawning or fry-rearing record was verified.",
+  communitySuitability: { verdict: "Conditional", reason: "Generally manageable in a suitable community aquarium, but it needs abundant wood and a stable warm-water environment. Provide several retreats if kept in a group." },
+  southAfricaLegal: legalPending,
+  unresolved: ["Verify the minimum practical footprint between 80 and 100 cm.", "Confirm diet proportions and wood requirements.", "Find captive breeding and fry-rearing records.", "Verify lifespan, health sensitivities and South African legal status."],
+  sources: [
+    { label: "Welsfans — Panaqolus sp. L460", url: "https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=49" },
+    { label: "L-Welse — Panaqolus sp. L460", url: "https://www.l-welse.com/reviewpost/showproduct.php/product/859" },
+    { label: "Panaqolus.at — Panaqolus species overview", url: "https://www.panaqolus.at/panaqolus/" },
+    { label: "DATZ 07/2013 press review", url: "https://www.suedamerikafans.de/en/datz-072013-wels-presseschau/" }
+  ],
+  feedingNotes: plecoBatchFeeding(
+    "Wood-eating diet: suitable driftwood, wood-based foods and vegetable matter; avoid a protein-heavy feeding pattern.",
+    "No exact L460 schedule is documented; offer regular modest meals with continuous access to wood.",
+    "No juvenile timetable is verified; ensure growing fish have repeated access to wood and vegetable foods.",
+    "No verified L460 fry first-food schedule was found.",
+    "Provide several pieces of wood and more than one feeding area in a group aquarium.",
+    "Remove spoiled vegetables and uneaten prepared foods; monitor body condition and wood access."
+  )
+});

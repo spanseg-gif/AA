@@ -1595,3 +1595,19 @@ All ten drafts contain the 12-section profile structure and ten distinct Feeding
 - This is an expected, audited reduction of one duplicate freshwater row: **821 → 820 total fish**, **738 → 737 freshwater**, and **521 → 520 canonical pleco listings**.
 - Researched drafts remain **203**; outstanding canonical pleco profiles are now **317**. Brackish, marine and water-type-pending counts are unchanged.
 - The 528-row research-clearance queue is not the canonical denominator. No image clearances were added.
+
+
+## Pleco research batch L449–L460 — 28 December 2026
+
+Ten canonical identities now have common-name-first research drafts: Meta Hypostomus (L449), Santarém Hypancistrus (L450), Santarém Peckoltia (L451), Mustang Cactus Pleco (L452), Moa Pleco (L453), Atabapo Debilittera Hypancistrus (L454), Sacramento Rubbernose Pleco (L455/L456/L457), Peru I Tiger Panaqolus (L458), Peru II Tiger Panaqolus (L459) and Tigre Panaqolus (L460).
+
+- L455, L456 and L457 are consolidated into one *Chaetostoma sacramento* identity. The three codes remain searchable aliases; no separate L456 or L457 catalogue rows remain.
+- L458 Peru I and L459 Peru II are distinct Rio Itaya forms and remain separate.
+- L454 remains a distinct *Hypancistrus cf. debilittera* locality form; keep it separate from L129, L340 and L474 to avoid mixing populations.
+- L449's 40 cm adult-size estimate is explicitly uncertain; use the 150 cm footprint conservatively.
+- L450 has a documented small captive-breeding event; L451 breeding remains unknown. L452 has a breeding reference but insufficient protocol detail. L453 captive breeding remains unconfirmed. L454 cave breeding is documented. L455 sources conflict about captive success. L459 has a breeding report without accessible clutch/fry details. L458 and L460 breeding remain unknown.
+- No images were assigned or cleared. South African legal status remains unverified.
+
+**Inventory change:** merging L456 and L457 into L455 reduces the canonical inventory by two duplicate freshwater rows: **820 → 818 total fish**, **737 → 735 freshwater**, and **520 → 518 canonical pleco listings**. Before this batch: **203 researched drafts**, **315 outstanding**. After these ten profiles: **213 researched drafts**, **305 outstanding**. Brackish, marine and water-type-pending counts are unchanged. The 528-row clearance queue remains a research-tracking list, not the canonical denominator.
+
+**Status:** Research drafts implemented; deployment and live verification pending CI.

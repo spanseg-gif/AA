@@ -413,3 +413,45 @@ The existing Tiger Pleco record now has a 12-section research draft. L002 and L0
 - **L225 versus L442:** keep separate. Current taxonomy identifies L225 as *Dolichancistrus setosus* and L442 as *Dolichancistrus fuesslii*; an older allocation claim is insufficient to merge them.
 - **L443 versus L187:** keep separate. L443 remains *Chaetostoma* sp. aff. *dorsale* from the upper Rio Meta and is not confirmed as the L187 *C. dorsale* from a different drainage.
 - **L439 versus L491:** possible identity overlap remains unresolved; retain both until diagnostic evidence confirms an equivalence.
+
+
+## Pleco research batch L449–L460 — 28 December 2026
+
+| L-number | Common name | Scientific identification | Research notes |
+|---|---|---|---|
+| L449 | Meta Hypostomus | *Hypostomus* sp. | Probably Rio Meta; up to 40 cm is uncertain; 150 cm reference; 25–29°C, pH 6–7. |
+| L450 | Santarém Hypancistrus | *Hypancistrus* sp. | Santarém/Tapajós; about 15 cm; 80–100 cm reference; 26–30°C; peaceful; captive breeding reported. |
+| L451 | Santarém Peckoltia | *Peckoltia* sp. | Santarém; about 14 cm; 100 cm reference; 26–30°C; pH 5.5–7.5; roots and caves; breeding unknown. |
+| L452 | Mustang Cactus Pleco | *Pseudacanthicus* sp. | Rio Tapiche; up to 32 cm; 150 cm reference; 25–29°C; pH 6–7.5; carnivorous and territorial. |
+| L453 | Moa Pleco | *Panaqolus* sp. | Rio Moa; about 18 cm; 120 cm reference; 25–27°C; wood-dependent vegetarian diet; captive breeding unconfirmed. |
+| L454 | Atabapo Debilittera Hypancistrus | *Hypancistrus cf. debilittera* | Rio Atabapo; 13–14 cm; 80 cm reference; 25–29°C; blackwater; cave spawner; keep separate from L129/L340/L474 populations. |
+| L455 / L456 / L457 | Sacramento Rubbernose Pleco | *Chaetostoma sacramento* | Three historical L-numbers for one described species; about 15 cm; 100 cm reference; strong current and high oxygen; temperature sources conflict. |
+| L458 | Peru I Tiger Panaqolus | *Panaqolus* sp. | Rio Itaya; about 12 cm; 80 cm reference; 26–29°C; wood-eater; distinct from L459. |
+| L459 | Peru II Tiger Panaqolus | *Panaqolus* sp. | Rio Itaya; about 12 cm; 80 cm reference; 26–29°C; wood-eater; breeding report exists but details are limited. |
+| L460 | Tigre Panaqolus | *Panaqolus* sp. | Rio Tigre; 12–15 cm; 80–100 cm reference; 25–29°C; pH 6–8; wood-eater. |
+
+### Identity notes
+
+- L455/L456/L457 are treated as one *Chaetostoma sacramento* identity in the 2024 species description and current specialist listings. Older hobby accounts debated whether the colour/locality forms were distinct; retain their trade labels as aliases and note the historical debate.
+- L458 Peru I and L459 Peru II are separate Rio Itaya allocations, not synonyms.
+- L454 is one locality form within the *Hypancistrus debilittera* group; do not merge it with L129, L340 or L474.
+- L453 is distinct from other Rio Moa Panaqolus forms; do not merge based on shared river alone.
+
+### Sources
+
+- L-Welse L449: https://www.l-welse.com/reviewpost/showproduct.php/product/1610
+- Welsfans L-number list: https://www.suedamerikafans.de/en/wels-datenbank/l-nummern/?db_lnr_bis=500&db_lnr_von=401
+- Welsfans L450: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=512
+- L-Welse L451: https://www.l-welse.com/reviewpost/showproduct.php/product/1546
+- ScotCat L452: https://www.scotcat.com/loricariidae/pseudacanthicus_sp_l452.htm
+- Catfish Codex L452: https://catfishcodex.com/page-one/pseudacanthicus/pseudacanthicus-sp-l452/
+- Catfish Codex L453: https://catfishcodex.com/page-one/panaqolus/panaqolus-sp-l453/
+- Catfish Codex L454: https://catfishcodex.com/page-one/hypancistrus/hypancistrus-cf-debilittera-l454/
+- Meza-Vargas, Ramirez & Lujan (2024), *Chaetostoma sacramento*: https://zse.pensoft.net/article/118522/
+- Aquarium Glaser L455/L456/L457: https://www.aquariumglaser.de/en/fisharchive/chaetostoma-sacramento-l455-l456-l457-2/
+- Catfish Codex L455/L456/L457: https://catfishcodex.com/page-one/chaetostoma/chaetostoma-sp-l455/
+- Panaqolus.at: https://www.panaqolus.at/panaqolus/
+- L-Welse L459: https://www.l-welse.com/reviewpost/showproduct.php/product/1898
+- Welsfans L460: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=49
+- L-Welse L460: https://www.l-welse.com/reviewpost/showproduct.php/product/859
+- DATZ 07/2013 press review: https://www.suedamerikafans.de/en/datz-072013-wels-presseschau/
