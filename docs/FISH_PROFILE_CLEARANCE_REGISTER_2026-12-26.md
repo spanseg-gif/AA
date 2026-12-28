@@ -2110,3 +2110,10 @@ Rechecked the active bounded inventory and image-bearing GitHub sources on curre
 Agassiz's dwarf cichlid (`apistogramma-agassizii`) is present in the canonical inventory and has a researched-draft application entry, but its image URL is empty and its image status is `no_match_found`. It remains in the missing-image queue and should receive a species-specific candidate; do not substitute another dwarf cichlid as an exact match.
 
 Deployment run **#2133** (`52373567605`) passed the build, regression, Pages publication, live deployed-commit checks and Chromium launch. This is deployment verification, not full image-by-image visual clearance.
+
+
+## Correction — Agassiz's dwarf cichlid photo wiring
+
+The dedicated registry already contained an exact-taxon provisional image candidate for Agassiz's dwarf cichlid (`apistogramma-agassizii`): Cisamarc's Wikimedia Commons photograph, CC BY-SA 3.0, original 3,483 × 2,613 px. The candidate remains `needs_review`.
+
+The missing app image was caused by the custom entry in `src/App.tsx` hard-coding empty image fields and `no_match_found`, overriding the existing registry candidate. The app entry now reads its image URL, source, creator, licence, status and review notes from the registry. A regression test was added. Deployment run **#2137** must pass before this app correction is marked live. Image coverage totals remain **170/828** because this candidate was already counted in the registry.
