@@ -1085,5 +1085,6 @@ test('all attributed fish image candidates are included in the catalogue review 
     assert.ok(image.imageUrl && image.imageSourceUrl && image.imageCredit && image.imageLicense, 'New brackish photo must retain source and reuse metadata: ' + id);
   }
   assert.ok(app.includes('CC0 1\\.0') && !app.includes('CC0 1\\\\.0'), 'FishPhotoSlot licence matcher must use correctly escaped licence patterns');
-  assert.match(app, /species identity and photo quality not yet confirmed/);\n  assert.match(app, /No rights reserved/);
+  assert.match(app, /species identity and photo quality not yet confirmed/);
+  assert.match(app, /No rights reserved/);
 });
