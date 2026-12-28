@@ -118,3 +118,30 @@ The 84 new identities are the ten in Batch 01, six in Batch 04, three in Batch 0
 - `src/data/brackish-fish-research-batch-02.ts` through `-13.ts` where present
 
 Audit exclusions: no Base44 material, exports, legacy imports, or Base44-derived files were accessed or used.
+
+
+## Reconciliation correction — current source inspection (28 December 2026)
+
+The first audit's 830-row total was taken from the reconciliation summary. A direct parse of the bounded `Complete fish inventory` section in `docs/FISH_PROFILE_CLEARANCE_REGISTER_2026-12-26.md` on the current main branch returns **828 rows and 828 unique IDs**, not 830. This is a material source disagreement and supersedes the 830 figure in the earlier summary until repaired.
+
+Directly parsed current inventory water-type counts:
+- Freshwater: **741** (not 743)
+- Brackish: **93**
+- Marine: **58**
+- Water type pending: **54**
+- Assignments overlap; pending is a separate state.
+
+The current register contains **523 Pleco-group IDs**, while the reconciliation document's current section states 527. The same reconciliation document notes the L062 reclassification, but its 527 total does not match the active inventory section's 523. Do not use 527 as a live register count until the four-row difference is resolved.
+
+A static-key inspection of `src/data/fish-research-profiles.ts` found **300 direct profile keys matching the active inventory** (265 Pleco-group IDs and 35 non-Pleco IDs). This is not the complete app-connected profile total: the file also imports 18 batch modules and merges their entries at runtime. Several module identities overlap with direct entries or cross-water batches, so summing raw module counts would double-count. The full profile count and water-type coverage remain **not yet certified** pending a canonical-ID union of all imported module keys and direct keys.
+
+The prior audit's batch-level work-item totals remain descriptive only; they are not equivalent to unique app-connected profile IDs or research-complete profiles.
+
+### Reconciliation blockers identified
+1. **Two-row inventory discrepancy:** 828 IDs in the active bounded register section versus 830 in the reconciliation summary.
+2. **Freshwater assignment discrepancy:** 741 in the active register section versus 743 in the reconciliation summary.
+3. **Pleco inventory discrepancy:** 523 active Pleco-group IDs versus 527 in the reconciliation summary.
+4. **Profile count discrepancy:** current static keys alone yield 300 canonical matches; historical notes cite 143 Pleco profiles, while the live profile module also merges imported batches. The 143 figure is stale or based on a narrower definition and must not be reused without reproducing its exact query.
+5. **Completion is not profile presence:** all draft profiles require field-by-field research review; image and South African legal clearance remain separate.
+
+**Audit state:** Reconciliation in progress. No new research batch should start until the active 828-row inventory is reconciled to the summary and all direct/imported profile keys are deduplicated by canonical ID. No Base44 material or prohibited legacy files were accessed.
