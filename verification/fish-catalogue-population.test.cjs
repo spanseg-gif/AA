@@ -807,7 +807,7 @@ test('Pleco research batch L395–L406 enriches ten existing records with common
     ['pleco-l396', 'Tambopata Ancistrus'],
     ['pleco-l397', 'Tangerine Tiger Panaqolus'],
     ['pleco-l398', 'Tanke Tiger Pleco'],
-    ['pleco-l401', 'Hypancistrus Pleco'],
+    ['pleco-l401', 'Yellow Zebra Pleco'],
     ['pleco-l402', 'Zuata Bulldog Pleco'],
     ['pleco-l403', 'Anapu Panaqolus'],
     ['pleco-l404', 'Margarita Pleco'],
@@ -838,5 +838,7 @@ test('Pleco research batch L395–L406 enriches ten existing records with common
     assert.ok(profile.includes('"southAfricaLegal"') && profile.includes('has not been verified'), id + ' must keep South African legal status explicitly unverified');
     assert.ok(profile.includes('"sources"'), id + ' must keep source references in its References data');
   }
+  assert.ok(entries.some(entry => entry.id === 'pleco-l401' && entry.name === 'Yellow Zebra Pleco'), 'L401 should use its verified common name');
+  assert.ok(catalogue.includes("'pleco-l401': ['Hypancistrus Pleco (L401)', 'Yellow Zebra', 'L401']"), 'L401 searchable aliases missing');
   assert.equal(entries.some(entry => entry.id === 'pleco-l399' || entry.id === 'pleco-l400'), false, 'Do not invent L399 or L400 canonical records');
 });
