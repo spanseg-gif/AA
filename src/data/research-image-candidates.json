@@ -2476,5 +2476,55 @@
     "imageReviewedAt": "2026-12-28",
     "imageIdentityStatus": "unconfirmed",
     "imageNotes": "Wikimedia Commons file is captioned Acanthopagrus berda (Forsskål, 1775), 640 × 426 px, by BEDO (Thailand), CC BY-SA 4.0. Retain the supplied identity as a lead and display provisionally."
+  },
+  "sarotherodon-melanotheron": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sarotherodon_melanotheron_248878877.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Sarotherodon_melanotheron_248878877.jpg",
+    "imageCredit": "ktakahashi",
+    "imageLicense": "CC BY 4.0",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-28",
+    "imageIdentityStatus": "unconfirmed",
+    "imageNotes": "Wikimedia Commons/iNaturalist photograph is captioned Blackchin Tilapia (Sarotherodon melanotheron), 1,125 × 2,001 px. The iNaturalist Review Bot confirmed CC BY 4.0. Retain the uploader's label as provisional pending visual review."
+  },
+  "lutjanus-argentimaculatus": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lutjanus_argentimaculatus_509022025.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Lutjanus_argentimaculatus_509022025.jpg",
+    "imageCredit": "Matthew Borella",
+    "imageLicense": "CC BY 4.0",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-28",
+    "imageIdentityStatus": "unconfirmed",
+    "imageNotes": "Wikimedia Commons/iNaturalist photograph is captioned Mangrove Red Snapper (Lutjanus argentimaculatus) in Australia, 1,536 × 2,048 px. The iNaturalist Review Bot confirmed CC BY 4.0. Display provisionally; verify the fish visually."
+  },
+  "plotosus-lineatus": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Plotosus_lineatus_-_striped_eel_catfish.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Plotosus_lineatus_-_striped_eel_catfish.jpg",
+    "imageCredit": "Revital9",
+    "imageLicense": "CC0 1.0",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-28",
+    "imageIdentityStatus": "unconfirmed",
+    "imageNotes": "Wikimedia Commons photograph is captioned Plotosus lineatus (Striped Eel Catfish), 1,600 × 1,200 px. The photographer dedicated it under CC0 1.0. Display provisionally pending visual identity review."
+  },
+  "anableps-anableps": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Anableps_anableps_%286337841758%29.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Anableps_anableps_(6337841758).jpg",
+    "imageCredit": "Ruben Undheim",
+    "imageLicense": "CC BY-SA 2.0",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-28",
+    "imageIdentityStatus": "unconfirmed",
+    "imageNotes": "Wikimedia Commons/Flickr photograph is captioned Anableps anableps and credited to Ruben Undheim. FlickreviewR confirmed CC BY-SA 2.0. Original image is 5,184 × 3,456 px. Display provisionally pending visual review."
+  },
+  "mystus-gulio": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mystusgulio_1.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Mystusgulio_1.jpg",
+    "imageCredit": "Abu Hamas",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-28",
+    "imageIdentityStatus": "unconfirmed",
+    "imageNotes": "Wikimedia Commons photograph is captioned Mystus gulio from Central Java, Indonesia, 1,067 × 800 px, by Abu Hamas, CC BY-SA 4.0. The photo's source label is retained as a lead, not proof; display provisionally."
   }
 }
