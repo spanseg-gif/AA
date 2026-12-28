@@ -1579,3 +1579,16 @@ The Beginner Tank guide under My Aquarium now distinguishes Freshwater, Brackish
 - All ten profiles include the shared ten-field Feeding section and bottom-only References. Unknown species-specific information and South African legal status remain unresolved.
 - **Expected pleco inventory:** 520 canonical listings; 223 researched drafts; 297 outstanding after this batch. Reconcile against latest main before merge.
 - **Verification state:** Implemented not yet verified. CI, build, deployment, live inventory and Chromium checks pending.
+
+
+## 2026-12-28 — Pleco research batch checkpoint (next ten outstanding)
+
+- Applied common-name-first research drafts to ten existing canonical profile IDs: `pleco-l012`, `pleco-l021`, `pleco-l027`, `pleco-l031`, `pleco-l033`, `pleco-l034`, `pleco-l036`, `pleco-l037`, `pleco-l038` and `pleco-l039`.
+- No new canonical fish rows, water-type assignments or image clearances were added.
+- Identity corrections: L037/L161 are grouped under *Hypostomus faveolus*; L037a is not an alias. L012/L013 remain one *Ancistomus feldbergae* population; L163 is separate. L034/L255 remain separate.
+- Alias conflicts retained: sources disagree whether L300/LDA48 belong with *Parancistrus nudiventris* L031 or represent a separate trade form. No definitive merge is asserted.
+- Common names are the primary labels. Scientific names and provisional placements remain inside the profiles. References are consolidated at the bottom of each profile only.
+- Each profile has ten distinct feeding fields, a community verdict/reason, explicit unresolved evidence and unverified South African legal status. No unsupported sex-specific adult-size differences were added.
+- Conservation caution: L031 has a Brazilian recovery-plan Vulnerable assessment; L034 has a FishBase/IUCN Near Threatened assessment dated 2018. Current global and South African legal status still require checking.
+- Pleco inventory before this batch: 520 canonical listings, 223 researched drafts, 297 outstanding. After this batch: **233 researched drafts and 287 outstanding**. Placeholder-only records are not counted as researched.
+- **Status:** Implemented not yet verified. Regression, build, Pages publication, live inventory/deployed-commit and Chromium checks pending.
