@@ -1601,7 +1601,7 @@ The Beginner Tank guide under My Aquarium now distinguishes Freshwater, Brackish
 - White Steenbras is Endangered; Knysna Seahorse is Endangered and CITES Appendix II; both are excluded from collection and routine stocking advice. Striped Eel Catfish and Grey Eel-catfish have venomous fin spines. Large predators and schooling mullets are not ordinary home-community choices.
 - No exact-identity images with verified AA reuse permission were cleared. South African legal/import/collection status remains unverified where not specifically documented.
 - **Inventory:** 820 → 830 canonical fish rows; 743 freshwater, 93 brackish, 58 marine and 54 water-type-pending assignments (overlapping).
-- **Status:** Implemented not yet verified. Regression tests, TypeScript build, GitHub Pages publication, live inventory/deployed-commit checks and Chromium verification are pending.
+- **Status:** Batch 13 deployment and live verification **Completed & verified** in [workflow #1919](https://github.com/spanseg-gif/AA/actions/runs/52261545654), deployed commit `81681a5ada3f3da2bdb3652e4cdc9b45024950ff`. Later image-allocation changes are tracked separately. Research completeness, image clearance and South African legal review remain incomplete.
 
 
 ## 28 December 2026 — fish image allocation and catalogue reconciliation

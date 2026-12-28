@@ -1743,7 +1743,7 @@ Research safeguards:
 
 ## Brackish fish research intake — Batch 13 (28 December 2026)
 
-**Status: Implemented in GitHub; build, deployment and live verification pending.** Ten new canonical identities were screened against the current 820-row GitHub-only register and added once. Each profile is connected to the shared research-profile map and includes twelve research sections, ten distinct Feeding fields, bottom-only References, explicit unknowns and research-incomplete status.
+**Status: Batch 13 deployment and live verification — Completed & verified.** Workflow [#1919](https://github.com/spanseg-gif/AA/actions/runs/52261545654) passed regression and catalogue-population tests, TypeScript checks, production build, GitHub Pages publication, live inventory/deployed-commit checks and Chromium rendering. Deployed commit: `81681a5ada3f3da2bdb3652e4cdc9b45024950ff`. A later image-allocation update is tracked separately; research completeness, image clearance and South African legal review remain incomplete. Ten new canonical identities were screened against the current 820-row GitHub-only register and added once. Each profile is connected to the shared research-profile map and includes twelve research sections, ten distinct Feeding fields, bottom-only References, explicit unknowns and research-incomplete status.
 
 1. **Greenback Mullet** — *Planiliza subviridis*: schools in shallow coastal water and enters lagoons, estuaries and freshwater to feed; spawning is reported at sea. Maximum about 40 cm SL.
 2. **Mangrove Red Snapper** — *Lutjanus argentimaculatus*: juveniles use mangroves, tidal creeks and lower freshwater streams; adults move to marine reefs. Reported maximum sizes differ (about 104–150 cm TL).
@@ -1758,7 +1758,7 @@ Research safeguards:
 
 **Research controls:** water-type tags record natural occurrence and life-stage use, not universal captive salinity targets. White Steenbras and Knysna Seahorse are conservation-sensitive; no wild collection or routine stocking is recommended. Both Plotosus species have venomous spines and are marked No for routine community aquariums. Large predators are not presented as ordinary home-tank choices. All ten remain research-incomplete. No exact-identity licensed images were cleared; current South African legal/import status remains unverified except where conservation cautions are stated.
 
-**Inventory change:** 820 → 830 unique canonical fish rows. Water-type assignments: 743 freshwater, 93 brackish, 58 marine and 54 pending (assignments overlap). Photo slots 830; cleared fish image assignments remain 27.
+**Inventory change:** 820 → 830 unique canonical fish rows. Water-type assignments: 743 freshwater, 93 brackish, 58 marine and 54 pending (assignments overlap). Photo slots 830. None of the ten Batch 13 IDs appears in the audited fish image sources, so no Batch 13 image has been assigned or cleared. Catalogue-wide image sourcing and provisional lookalike review are tracked separately.
 
 
 ## Image-source reconciliation and provisional candidate policy — 28 December 2026
