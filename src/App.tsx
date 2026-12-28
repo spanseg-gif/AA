@@ -1,5 +1,7 @@
 import { createContext, useContext, useEffect, useMemo, useState } from 'react';
 import { GENERATED_CATALOGUE_IMAGES } from './data/generated-catalogue-images';
+import { FISH_RESEARCH_PROFILES } from './data/fish-research-profiles';
+import FishPhotoUploadPanel from './components/FishPhotoUploadPanel';
 import {
   Fish, Leaf, Search, Shell, Waves, ChevronRight, Droplets,
   Menu, X, Sparkles, FlaskConical, AlertCircle, ArrowLeft, HeartPulse,
@@ -10,7 +12,7 @@ import {
   WATER_TYPE_CATEGORIES, type WaterType, FISH_PREVIEW_RECORDS,
   CATALOGUE_RESEARCH_CANDIDATES,
   type AquariumProductPreview, type CanonicalCatalogueRecord, TREATMENT_GUIDES, FOOD_GUIDES, FEEDING_GUILDS,
-  LEARNING_SOURCES, getCatalogueRecords, AQUARIUM_CATALOG, FISH_CATALOGUE_RECORDS, PLANT_PREVIEW_RECORDS, PLANT_LEGAL_REVIEW_RECORDS,
+  LEARNING_SOURCES, getCatalogueRecords, AQUARIUM_CATALOG as BASE_AQUARIUM_CATALOG, FISH_CATALOGUE_RECORDS as BASE_FISH_CATALOGUE_RECORDS, PLANT_PREVIEW_RECORDS, PLANT_LEGAL_REVIEW_RECORDS,
 } from './data/aquarium-catalog';
 import MyAquarium from './components/MyAquarium';
 import CompatibilityAssessment from './components/CompatibilityAssessment';
@@ -25,6 +27,37 @@ import batch002Markdown from '../research/catalogue/master-intake/batch-002-orga
 
 type TankFish = { id: string; name: string; quantity: number; group?: string; catalogueId?: string; scientificName?: string; catalogueStatus?: string };
 type Tank = { id: string; name: string; waterType: string; volume: string; length?: string; width?: string; height?: string; fish: TankFish[]; plants?: string; plantEntries?: {id:string;name:string;scientificName?:string;catalogueId?:string;catalogueStatus?:string;quantity?:number;notes?:string}[]; equipment?: string; readings?: string; treatments?: string; history?: string; parameters?:Record<string,string> };
+const agassizDwarfCichlidAddition = {
+  id: 'apistogramma-agassizii',
+  domain: 'Organisms',
+  kind: 'species',
+  mainCategory: 'Fish',
+  categoryId: 'fish',
+  subcategory: 'Cichlids',
+  commonName: "Agassiz's dwarf cichlid",
+  scientificName: 'Apistogramma agassizii',
+  aliases: ['Agassiz dwarf cichlid', 'Geophagus agassizii', 'Apistogramma parva'],
+  waterTypes: ['Freshwater'],
+  waterTypeAssignmentPending: false,
+  imageUrl: '',
+  imageSourceUrl: '',
+  imageCredit: '',
+  imageLicense: '',
+  imageStatus: 'no_match_found',
+  imageNotes: 'Species-specific image still outstanding. Do not assign a lookalike or another dwarf cichlid image as an exact match.',
+  summary: 'Amazon-basin dwarf cichlid associated with slow tributaries, creeks and leaf-litter habitats. Locality forms vary and should retain their provenance.',
+  caution: 'Adult-size references differ by measurement and source. Captive-bred and wild locality forms can have different water requirements; confirm origin before applying a narrow water target.',
+  status: 'researched-draft',
+  researchProfile: FISH_RESEARCH_PROFILES['apistogramma-agassizii'],
+} as unknown as CanonicalCatalogueRecord;
+const AQUARIUM_CATALOG: CanonicalCatalogueRecord[] = [
+  ...BASE_AQUARIUM_CATALOG.filter(record => record.id !== 'apistogramma-agassizii'),
+  agassizDwarfCichlidAddition,
+];
+const FISH_CATALOGUE_RECORDS: CanonicalCatalogueRecord[] = [
+  ...BASE_FISH_CATALOGUE_RECORDS.filter(record => record.id !== 'apistogramma-agassizii'),
+  agassizDwarfCichlidAddition,
+];
 const SELECTABLE_CATALOGUE_ORGANISMS = AQUARIUM_CATALOG.filter(record => record.status !== 'legal-review' && (record.mainCategory !== 'Fish' || record.status === 'published') && (record.kind === 'species' || record.kind === 'research-candidate' || record.kind === 'plant')).sort((a,b) => a.commonName.localeCompare(b.commonName));
 type Page = 'Home' | 'Project Progress' | 'Research Library' | 'Fresh Water' | 'Marine Water' | 'Brackish Water' | 'Chemistry' | 'Food' | 'AI Search' | 'My Aquarium' | 'Beginner Tank' | 'Fault Finding' | 'Plant Health' | 'Compatibility Checker';
 const primaryPages: { name: Page; icon: typeof Fish; description: string }[] = [
@@ -799,6 +832,7 @@ function App() {
                               <article className="candidate-research-card organism-directory-card fish-research-profile" key={record.id}>
                                 <button type="button" className="back-button" onClick={() => setSelectedOrganism(null)}><ArrowLeft size={15}/> Back to {activeDirectoryGroup}</button>
                                 <FishPhotoSlot record={record} />
+                                <FishPhotoUploadPanel record={withImageOverride(record, imageOverrides[record.id])} />
                                 <h3>{record.commonName}</h3>
                                 {record.scientificName && <em className="fish-detail-scientific-name">{record.scientificName}</em>}
                                 {record.researchProfile ? (

@@ -44,6 +44,18 @@ After an upload or restore, the override is marked `pending`. ChatGPT must sync 
 8. Visually verify the image in the live app/browser.
 9. Sync the asset/profile to GitHub and mark the override synced.
 
-## Current verification status
+## Current verification status — 28 December 2026
 
-The code and live application passed regression/catalogue tests, type-check, production build, Pages publication, live-site/deployed-commit checks and Chromium launch on commit `b5aa8ffcbb315f2296b94ad8707bed33f2577fe5` (run `52282282732`). The override table currently has zero rows, so a real photo upload and restore have not yet been exercised end-to-end.
+The earlier document described the replacement panel as implemented, but the live application did not actually expose a working file-upload control. That statement was premature and has been corrected by the implementation recorded in the current GitHub change.
+
+The fish detail view now includes an administrator-only **Replace Photo** panel for the signed-in administrator account. It accepts JPG, PNG, WebP and AVIF files up to 20 MB, resizes to at most 1600 × 1200, converts to WebP and strips embedded metadata through canvas re-encoding. It uploads to the existing public `aa-catalogue-images` Supabase Storage bucket and upserts the existing `catalogue_image_overrides` row. Database and Storage RLS policies restrict writes to the administrator email; public read access is used only so catalogue images can display to visitors.
+
+The panel records photographer/creator credit, source URL, licence/rights, photograph versus AI-generated type, exact versus lookalike match and notes. It preserves the prior image and its metadata and offers a restore action. A successful upload updates the shared live catalogue immediately through the override layer. GitHub canonical sync remains a separate step; the browser does not receive a GitHub token.
+
+Backend checks on 28 December 2026 confirmed:
+- Storage bucket `aa-catalogue-images` exists and is public-read, with a 10 MB stored-file limit and allowed image MIME types.
+- Storage insert/update/delete policies are restricted to the administrator account.
+- `catalogue_image_overrides` has RLS enabled, public read and administrator-only write policies.
+- The overrides table contained zero rows at inspection time, so no previous end-to-end user upload had been completed.
+
+**Verification still required:** run a real photo upload from the live phone/browser, confirm it appears on the selected fish profile for another visitor, restore the previous image and verify all metadata, then sync the chosen image and profile into GitHub and verify the deployed asset. Do not mark the workflow complete until these steps pass.
