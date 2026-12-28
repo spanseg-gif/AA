@@ -78,3 +78,10 @@ Five new provisional exact-taxon candidates have been added to the dedicated reg
 Twelve additional provisional candidates were recorded and mapped to canonical fish IDs. The direct Wikimedia original-file URLs were opened during source inspection. Canonical dedicated-registry matches now total 128 and the three-source union is 163, leaving 665 canonical fish IDs without an image URL/source record. The new twelve remain `needs_review` and are not counted as cleared, user-confirmed, or live-render verified.
 
 **Not yet verified:** app bundle inclusion, live catalogue rendering of these twelve, or final visual suitability. The Peppered Cory, Similis Cory and Longnose Corydoras candidates are lower-resolution or lower-contrast; the Bearded cory image is a cutout with uneven edges. These caveats are preserved in the candidate records.
+
+
+## Freshwater photo batch 03 — source-only update, 28 December 2026
+
+Six additional exact-taxon candidates and one explicitly uncertain lookalike have been recorded. Canonical dedicated-registry matches now total 135; the three-source union is 170, leaving 658 canonical fish IDs without an image URL/source record. Six new candidates remain `needs_review`; the Red terror image remains `lookalike_pending_authorisation` and must retain the persistent lookalike label.
+
+**Not yet verified:** app bundle inclusion, live catalogue rendering of these seven, or final visual suitability. The Nicaraguan cichlid is a very low-resolution 275 × 160 image. All seven source file pages, attribution and licence statements were checked; this does not establish final species identity for the Red terror lookalike.
