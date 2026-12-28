@@ -968,6 +968,39 @@ const CATALOGUE_DETAILED_PROFILES_SOURCE: Record<string, CatalogueDetailedProfil
     imageNotes: 'Lookalike only: exact Panaqolus maccus (clown pleco), same genus as the Anapu Tiger Panaque L374 but not verified as L374. CC0 1.0; keep the visible lookalike label and replace when an exact L374 photograph is available.',
     imageStatus: 'lookalike_pending_authorisation'},
 
+  'pleco-lda91': {
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Chaetostoma_microps,_lateral_view.jpg',
+    imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Chaetostoma_microps,_lateral_view.jpg',
+    imageCredit: 'Geoffrey Hoese',
+    imageLicense: 'CC BY 4.0',
+    imageReviewedAt: '2026-12-28',
+    imageNotes: 'Lookalike only: exact Chaetostoma microps photograph, same genus as the Amapari Rubbernose Pleco LDA91 but not confirmed as that L-number. CC BY 4.0. Keep the visible lookalike label and replace when an exact LDA91 photograph is available.',
+    imageStatus: 'lookalike_pending_authorisation'},
+  'pleco-l032': {
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/0/07/Ancistrus_temminckii_%28Mitaraka_Mountains%2C_French_Guiana%29.png',
+    imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Ancistrus_temminckii_(Mitaraka_Mountains,_French_Guiana).png',
+    imageCredit: 'Fréderic Melki',
+    imageLicense: 'CC0 1.0',
+    imageReviewedAt: '2026-12-28',
+    imageNotes: 'Lookalike only: wild Ancistrus temminckii, not Ancistrus aguaboensis. Same genus, different species. CC0 1.0. Keep the visible lookalike label and replace when an exact Ancistrus aguaboensis photograph is available.',
+    imageStatus: 'lookalike_pending_authorisation'},
+  'pleco-l100': {
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/f/fa/Antennenwels_auf_einer_Kokusnussschale_Ancistrus_dolichopterus_P1010134.JPG',
+    imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Antennenwels_auf_einer_Kokusnussschale_Ancistrus_dolichopterus_P1010134.JPG',
+    imageCredit: 'JanRehschuh',
+    imageLicense: 'CC BY-SA 3.0',
+    imageReviewedAt: '2026-12-28',
+    imageNotes: 'Lookalike only: male Ancistrus dolichopterus, not a confirmed L100 specimen. Same genus, different species/identity. CC BY-SA 3.0. Keep the visible lookalike label and replace when an exact L100 photograph is available.',
+    imageStatus: 'lookalike_pending_authorisation'},
+  'pleco-l111': {
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/1/18/Ancistrus_%28Tennessee_Aquarium%29.jpg',
+    imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Ancistrus_(Tennessee_Aquarium).jpg',
+    imageCredit: 'Sesamehoneytart',
+    imageLicense: 'CC BY-SA 3.0',
+    imageReviewedAt: '2026-12-28',
+    imageNotes: 'Lookalike only: generic Ancistrus photograph from Tennessee Aquarium, not a confirmed L111 specimen. Same genus, different/unknown species. CC BY-SA 3.0. Keep the visible lookalike label and replace when an exact L111 photograph is available.',
+    imageStatus: 'lookalike_pending_authorisation'},
+
 };
 
 const blankDetailedProfile: FishDetailedProfile = {
