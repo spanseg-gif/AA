@@ -126,3 +126,15 @@ All three remain `needs_review`. The file pages identify the relevant taxa and p
 - Canonical matches: **26 marked cleared**, **30 marked needs_review**, and **2 lookalikes pending individual authorisation**.
 - **772 canonical fish IDs** have no matching image-candidate record.
 - These are registry metadata counts only; they do not establish that each image URL loads, that each image is visually verified in the app, or that pending candidates are authorised for final display.
+
+
+## User-authorised lookalike images — 28 December 2026
+
+The user explicitly authorised display of both previously pending lookalike candidates:
+
+- **Smallscale Archerfish** (`toxotes-microlepis`): source photograph depicts *Toxotes jaculatrix*, a close congener, not *Toxotes microlepis*. CC BY-SA 3.0; creator credit retained.
+- **Pleco L330** (`pleco-l330`): source photograph depicts *Panaque nigrolineatus*, not the *Panaque nigrolineatus laurafabianae* subspecies. CC0 1.0; source and licence retained.
+
+Both registry records now use `imageStatus: lookalike_authorised`, retain `imageMatchType: lookalike` and their canonical target IDs, and record the authorisation date. The catalogue may display them with a persistent label: **“Lookalike image · not an exact species photograph.”** They are not counted as exact-taxon photographs or as exact-image clearance. Replace them when a suitable exact-taxon photograph becomes available.
+
+**Status:** authorised in source; build, deployment and live rendered-image verification pending.
