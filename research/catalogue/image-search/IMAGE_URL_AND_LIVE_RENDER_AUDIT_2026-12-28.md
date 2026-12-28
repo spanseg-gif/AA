@@ -71,3 +71,10 @@ This corrects the earlier 145/683 total. It does not change the separate URL rea
 Five new provisional exact-taxon candidates have been added to the dedicated registry: Assimilis barb, Jack Dempsey, Malawi eyebiter, Red shoulder peacock and Sphenozona acara. Their source file pages and licences were inspected; image candidates remain `needs_review`. The new source records increase canonical registry matches from 111 to 116 and the cross-source union from 146 to 151, reducing the no-source-record gap from 682 to 677. All five stored image URLs were switched to their direct Wikimedia original-file URLs after opening the corresponding Commons media links. The selected Jack Dempsey original is 275 × 224 px; the earlier 600 × 418 px candidate URL could not be validated and was not retained.
 
 **Not yet verified:** direct image URL reachability for these five, app bundle inclusion, live catalogue rendering, final visual suitability, or user authorisation. Do not include them in the previous 109/109 URL-load result or in the Corydoras live-render sample.
+
+
+## Freshwater photo batch 02 — source-only update, 28 December 2026
+
+Twelve additional provisional candidates were recorded and mapped to canonical fish IDs. The direct Wikimedia original-file URLs were opened during source inspection. Canonical dedicated-registry matches now total 128 and the three-source union is 163, leaving 665 canonical fish IDs without an image URL/source record. The new twelve remain `needs_review` and are not counted as cleared, user-confirmed, or live-render verified.
+
+**Not yet verified:** app bundle inclusion, live catalogue rendering of these twelve, or final visual suitability. The Peppered Cory, Similis Cory and Longnose Corydoras candidates are lower-resolution or lower-contrast; the Bearded cory image is a cutout with uneven edges. These caveats are preserved in the candidate records.
