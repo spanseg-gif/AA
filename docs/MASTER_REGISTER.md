@@ -1568,3 +1568,14 @@ The Beginner Tank guide under My Aquarium now distinguishes Freshwater, Brackish
 
 
 **Verification checkpoint — batch L449–L460:** workflow [#1881](https://github.com/spanseg-gif/AA/actions/runs/52243135707) passed regression tests, type-check, production build, GitHub Pages deployment, live inventory/alias/deployed-commit checks and Chromium rendering. Deployed commit: \`2da950feef8d6eaabd00ff92b5d663b2cd369078\`. Current pleco progress: **213 researched / 307 outstanding** out of 520 canonical pleco listings.
+
+
+
+## 2026-12-28 — Pleco research batch checkpoint (next ten)
+
+- Added research drafts to ten existing profile IDs: L004/L005, L488, L473, LDA17, L219/L323/L324, L084, LDA85, LDA83, L225 and L142/LDA33.
+- Corrected L004 aliases: L005 remains its alias, while L028 and L073 remain separate locality populations. Added L323/L324 as aliases of *Baryancistrus hadrostomus* L219, based on the 2019 species description.
+- No new catalogue rows or images were added; no water-type assignments changed.
+- All ten profiles include the shared ten-field Feeding section and bottom-only References. Unknown species-specific information and South African legal status remain unresolved.
+- **Expected pleco inventory:** 520 canonical listings; 223 researched drafts; 297 outstanding after this batch. Reconcile against latest main before merge.
+- **Verification state:** Implemented not yet verified. CI, build, deployment, live inventory and Chromium checks pending.
