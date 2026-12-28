@@ -151,3 +151,17 @@ The direct GitHub-only source join is now recorded in [`research/catalogue/image
 - The 146 figure is source coverage, not URL-load or live-render verification. Workflow #2094 verified the build, deployment, inventory/deployed commit and Chromium app shell; it did not certify all image URLs or rendered subjects.
 
 **Current status:** Canonical source counts reconciled and documented. Image URL/render audit and the 828-versus-830 historical discrepancy remain open.
+
+
+## Superseding image URL and live-render audit — 28 December 2026
+
+The follow-on read-only audit is recorded in [`research/catalogue/image-search/IMAGE_URL_AND_LIVE_RENDER_AUDIT_2026-12-28.md`](../research/catalogue/image-search/IMAGE_URL_AND_LIVE_RENDER_AUDIT_2026-12-28.md).
+
+- The 111 canonical records in the dedicated image-candidate registry contain **109 distinct image URLs** after duplicate URLs are collapsed.
+- All **109/109** distinct URLs loaded as visible images in three individual browser-check batches. No error, blocked response or empty image was observed. This confirms URL reachability only; it does not establish specimen identity, licensing, attribution or universal in-app rendering.
+- A read-only inspection of the live app confirmed the three home water-type entry points and successful navigation into Fresh Water → Fish → Catfish → Corydoras & Aspidoras.
+- In that one catalogue group, **41 of 50** rows had loaded image elements; nine rows displayed labelled text-only states. Adolfo’s cory, Bronze Cory and Sterbai’s cory images rendered in detail views. No broken-image element or unlabeled blank frame was observed in the inspected group.
+- **Open discrepancy:** the same group displayed “44 assigned”, but only 41 rows had loaded image elements in the browser inspection. The three-count difference is unresolved and must be reconciled before treating the assigned counter as a rendered-image count.
+- The live UI inspection covered one freshwater fish group only. The remaining image-bearing records in `fish-preview.ts` and `catalogue-research.ts`, other fish groups, Marine and Brackish views, and full catalogue-wide rendering remain unaudited.
+
+**Status:** Dedicated-registry URL reachability **Completed & verified (109/109)**; sampled Corydoras & Aspidoras app rendering **Completed & verified**; catalogue-wide image rendering **Not completed**; assigned-counter discrepancy **Open**. No app code or catalogue assignments were changed by this audit. No new application deployment was triggered by these documentation-only commits.
