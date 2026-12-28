@@ -3065,7 +3065,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
   waterTypes: ['Freshwater'],
-  aliases: ["L238","LDA40"],
+  aliases: ["L238","LDA40","LDA040"],
   batch: 29,
   status: 'Research candidate — not verified for stocking advice'},
 {
@@ -3338,7 +3338,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
   waterTypes: ['Freshwater'],
-  aliases: ["L270","L307","LDA76","Chocolate Zebra Pleco","Tapajós Zebra Pleco"],
+  aliases: ["L270","L307","LDA76","LDA076","Chocolate Zebra Pleco","Tapajós Zebra Pleco"],
   batch: 31,
   status: 'Research candidate — not verified for stocking advice'},
 {
@@ -4047,11 +4047,11 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
 {
   id: 'pleco-l354',
   commonName: 'Brick Pleco',
-  scientificName: 'Spectracanthicus cf. zuanoni',
+  scientificName: 'Spectracanthicus zuanoni',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
   waterTypes: ['Freshwater'],
-  aliases: ["L354","Brick Pleco"],
+  aliases: ["L354","L20","Brick Pleco"],
   batch: 35,
   status: 'Research candidate — not verified for stocking advice'},
 {
@@ -5190,7 +5190,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l474',
-  commonName: 'Cinaruco Debilittera Hypancistrus',
+  commonName: 'Cinaruco Debilittera Pleco',
   scientificName: 'Hypancistrus cf. debilittera',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
@@ -5310,7 +5310,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l486',
-  commonName: 'Caura Bristlenose',
+  commonName: 'Caura Spotted Bristlenose',
   scientificName: 'Ancistrus sp.',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
@@ -5481,7 +5481,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l504',
-  commonName: 'Chaquiayo Bristlenose',
+  commonName: 'Chaquimayo Mountain Bristlenose',
   scientificName: 'Ancistrus sp.',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
@@ -5652,7 +5652,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-l523',
-  commonName: 'Catalán Grande Hemiancistrus',
+  commonName: 'Catalán Grande Pleco',
   scientificName: 'Hemiancistrus sp.',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
@@ -6063,12 +6063,12 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'},
 {
   id: 'pleco-lda78',
-  commonName: 'Brevis Peckoltia',
+  commonName: 'Spotted Peckoltia',
   scientificName: 'Peckoltia brevis',
   category: 'Fish',
   subcategory: 'Plecos & suckermouth catfish',
   waterTypes: ['Freshwater'],
-  aliases: ["LDA78"],
+  aliases: ["LDA78","LDA078"],
   batch: 48,
   status: 'Research candidate — not verified for stocking advice'},
 {
