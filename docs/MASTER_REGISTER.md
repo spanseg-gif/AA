@@ -1622,3 +1622,15 @@ The Beginner Tank guide under My Aquarium now distinguishes Freshwater, Brackish
 - Eleven exact-taxon records (seven iNaturalist and four Wikimedia Commons) are now eligible for provisional display when attribution and licence metadata are complete. Five previously unlabelled Wikimedia Commons fish preview images and three cory image sources were explicitly classified `needs_review`. The Zebra danio Commons file is held as `permission_required` because its recorded reuse statement is not a standard open licence.
 - Catalogue code now supports explicit lookalike assignments only when the candidate record identifies `imageMatchType: lookalike`, the exact canonical `imageTargetId`, and complete source/credit/licence metadata. The UI labels these as lookalikes awaiting comparison and authorisation. No lookalike image is automatically treated as an exact match.
 - Status: **Implemented not yet verified**. The new image-assignment logic, UI labels and regression checks require a successful build/deploy and live image-render audit. Continue source discovery in batches of 10, starting with the largest unfilled fish groups, and use common names as the display headings.
+
+
+## Image-source discovery batch 02 — 28 December 2026
+
+- Added five exact-taxon photograph candidates to `src/data/research-image-candidates.json`: Cherry barb, African butterfly cichlid, Agassiz's dwarf cichlid, Blue acara, and Altum angelfish.
+- All five are `needs_review` exact matches with creator, source-file page, and licence metadata. They are not marked cleared; visual comparison and final authorisation remain outstanding.
+- No suitable source was allocated in this pass for Assimilis barb, Border barb, Eight-band barb, Eight-banded false barb, or Filament barb. Do not substitute an uncertain or watermarked photograph.
+- Latest prior publication checkpoint: workflow #1942 succeeded, including regression tests, type-check/build, Pages publication, live bundle/inventory checks, and Chromium app-shell rendering. This new batch is a subsequent source change and requires its own full verification.
+- Audit caveat: historical image totals are not being carried forward until the source register is reconciled against canonical IDs only. No legacy/non-canonical source identifiers are being used for allocations or totals.
+- Live UI observation from the #1942 Chromium check: the published shell still exposes a `DEVELOPMENT PREVIEW · Work in progress` label and extra Chemistry navigation item. These are separate UI discrepancies and should be corrected in a dedicated UI pass.
+
+**Status:** Image candidates implemented; deployment and rendered-image verification pending.
