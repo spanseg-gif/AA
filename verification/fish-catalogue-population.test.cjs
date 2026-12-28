@@ -228,9 +228,17 @@ test('cleared fish photo assignments are matched to canonical fish IDs and fully
     candidate.imageIdentityStatus === 'confirmed_by_user' &&
     candidate.imageNotes?.includes(`Exact returned observation taxon: ${fishEntryById.get(id).scientificName}.`)
   );
-  assert.equal(exactConfirmed.length, 25, 'Only exact-taxon, user-confirmed fish images should be applied automatically');
+  assert.equal(exactConfirmed.length, 25, 'Only exact-taxon, user-confirmed fish images should be marked cleared');
   assert.ok(!exactConfirmed.some(([id]) => id === 'pleco-l330'), 'The broader Panaque nigrolineatus image must not be assigned to the laurafabianae entry');
-  assert.match(catalogue, /imageCandidateConfirmed[\s\S]*?Exact returned observation taxon/);
+  const exactReviewCandidates = Object.entries(imageCandidates).filter(([id, candidate]) =>
+    fishEntryById.has(id) && candidate.imageStatus === 'needs_review' &&
+    candidate.imageUrl && candidate.imageSourceUrl && candidate.imageCredit && candidate.imageLicense &&
+    candidate.imageNotes?.includes(`Exact returned observation taxon: ${fishEntryById.get(id).scientificName}.`)
+  );
+  assert.equal(exactReviewCandidates.length, 7, 'Seven exact-taxon images should be available as provisional visual-review candidates');
+  assert.match(catalogue, /imageCandidateReviewable[\s\S]*?Exact returned observation taxon/);
+  assert.match(catalogue, /imageCandidateLookalike[\s\S]*?imageTargetId === entry\.id/);
+  assert.match(app, /Lookalike candidate · compare and authorise before confirmation/);
   assert.match(catalogue, /imageUrl: selectedImage\?\.imageUrl/);
   const bronzePreview = fs.readFileSync(path.join(root, 'src/data/fish-preview.ts'), 'utf8');
   assert.match(bronzePreview, /id: 'osteogaster-aenea',[\s\S]*?imageStatus: 'cleared'/);
