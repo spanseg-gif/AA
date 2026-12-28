@@ -455,3 +455,14 @@ The existing Tiger Pleco record now has a 12-section research draft. L002 and L0
 - Welsfans L460: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=49
 - L-Welse L460: https://www.l-welse.com/reviewpost/showproduct.php/product/859
 - DATZ 07/2013 press review: https://www.suedamerikafans.de/en/datz-072013-wels-presseschau/
+
+
+## 28 December 2026 — additional Pleco identity reconciliations
+
+- **Brilliant Bristlenose — L107/L184/LDA003:** specialist Ancistrus references group LDA003 and L184 with L107. Retain one canonical Brilliant Bristlenose record (`pleco-l107`); keep LDA003 and the former Black-and-white Bristlenose label searchable aliases. Sources: Ancistrus.at LDA003 and L107 profiles; Catfish Codex L107.
+- **Joropo Rubbernose Pleco — L445/L187a/Villavicencio I:** retain the existing AA consolidation under `pleco-l445`. Some specialist references continue to treat L187a as an undescribed *Chaetostoma* form, while L-Welse and the prior AA allocation record associate it with *Chaetostoma joropo*. Preserve this disagreement in the profile; verify individual specimens by locality and diagnostic features rather than treating every L187a-labelled fish as proven.
+- **Blue Panaque L239:** use *Iriancistrus beggini* following the 2026 multilocus revision that erected *Iriancistrus* and transferred *Baryancistrus beggini*. Older aquarium references may still use the former combination.
+- **Blue Phantom L128:** retain the provisional trade identity. The 2026 revision's transfer of *Hemiancistrus subviridis* to *Iriancistrus* does not establish that L128 is conspecific.
+- **Black Cactus Pleco L320:** retain *Pseudacanthicus* sp. L320. A historical proposed association with *P. fordi* is not sufficiently established for a species-level assignment.
+- **Black-eyed Yellow Bristlenose L144:** describe the modern captive yellow form separately from the uncertain historical wild L144 identity; the L144 trade label is used inconsistently.
+
