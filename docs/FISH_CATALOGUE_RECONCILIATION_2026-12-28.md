@@ -20,7 +20,7 @@
 ## Images and research
 
 - Reserved fish photo slots: **830**.
-- Strict image assignment audit: **25 exact-taxon fish images** meet the app's automatic assignment gate (URL, original source, creator, licence, `cleared` status, user-confirmed identity, and exact returned taxon match). Two additional registry records marked `cleared` are withheld because the exact-identity confirmation gate is not met. Seven more canonical fish matches are `needs_review`. These are candidate/assignment counts, not a live-render verification.
+- Reconciled image-source audit across fish preview records, catalogue research records and the image-candidate registry: **46 unique canonical fish IDs** have at least one sourced image record; **25 exact-taxon images are cleared**, **20 are provisional visual-review candidates**, and **1 remains permission-required**. The provisional set includes exact-taxon observations awaiting visual review and previously sourced, attributed images now explicitly labelled `needs_review`. The app can also accept a deliberate lookalike candidate when its record includes `imageMatchType: lookalike`, the canonical `imageTargetId`, source, creator and licence; none are counted as confirmed until reviewed and authorised. **784 fish still have no sourced image candidate** in these three audited sources. Counts are unique canonical IDs and exclude non-canonical legacy IDs. These are source/assignment counts, not proof that every URL loads or renders live.
 - Batch 12 profiles remain research-incomplete, not completed care profiles or stocking approvals.
 - South African legal/import/collection status remains unresolved where the species profile says it has not been verified.
 
