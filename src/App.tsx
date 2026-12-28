@@ -1,6 +1,7 @@
 import { createContext, useContext, useEffect, useMemo, useState } from 'react';
 import { GENERATED_CATALOGUE_IMAGES } from './data/generated-catalogue-images';
 import { FISH_RESEARCH_PROFILES } from './data/fish-research-profiles';
+import researchImageCandidates from './data/research-image-candidates.json';
 import FishPhotoUploadPanel from './components/FishPhotoUploadPanel';
 import {
   Fish, Leaf, Search, Shell, Waves, ChevronRight, Droplets,
@@ -27,6 +28,7 @@ import batch002Markdown from '../research/catalogue/master-intake/batch-002-orga
 
 type TankFish = { id: string; name: string; quantity: number; group?: string; catalogueId?: string; scientificName?: string; catalogueStatus?: string };
 type Tank = { id: string; name: string; waterType: string; volume: string; length?: string; width?: string; height?: string; fish: TankFish[]; plants?: string; plantEntries?: {id:string;name:string;scientificName?:string;catalogueId?:string;catalogueStatus?:string;quantity?:number;notes?:string}[]; equipment?: string; readings?: string; treatments?: string; history?: string; parameters?:Record<string,string> };
+const agassizDwarfCichlidImage = researchImageCandidates['apistogramma-agassizii'];
 const agassizDwarfCichlidAddition = {
   id: 'apistogramma-agassizii',
   domain: 'Organisms',
@@ -39,12 +41,15 @@ const agassizDwarfCichlidAddition = {
   aliases: ['Agassiz dwarf cichlid', 'Geophagus agassizii', 'Apistogramma parva'],
   waterTypes: ['Freshwater'],
   waterTypeAssignmentPending: false,
-  imageUrl: '',
-  imageSourceUrl: '',
-  imageCredit: '',
-  imageLicense: '',
-  imageStatus: 'no_match_found',
-  imageNotes: 'Species-specific image still outstanding. Do not assign a lookalike or another dwarf cichlid image as an exact match.',
+  imageUrl: agassizDwarfCichlidImage.imageUrl,
+  imageSourceUrl: agassizDwarfCichlidImage.imageSourceUrl,
+  imageCredit: agassizDwarfCichlidImage.imageCredit,
+  imageLicense: agassizDwarfCichlidImage.imageLicense,
+  imageStatus: agassizDwarfCichlidImage.imageStatus,
+  imageMatchType: agassizDwarfCichlidImage.imageMatchType,
+  imageTargetScientificName: agassizDwarfCichlidImage.imageTargetScientificName,
+  imageReviewedAt: agassizDwarfCichlidImage.imageReviewedAt,
+  imageNotes: agassizDwarfCichlidImage.imageNotes,
   summary: 'Amazon-basin dwarf cichlid associated with slow tributaries, creeks and leaf-litter habitats. Locality forms vary and should retain their provenance.',
   caution: 'Adult-size references differ by measurement and source. Captive-bred and wild locality forms can have different water requirements; confirm origin before applying a narrow water target.',
   status: 'researched-draft',
