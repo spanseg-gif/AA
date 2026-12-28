@@ -1069,6 +1069,15 @@ test('all attributed fish image candidates are included in the catalogue review 
   assert.equal(matched.filter(([, image]) => image.imageStatus === 'cleared').length, 26);
   assert.equal(matched.filter(([, image]) => image.imageStatus === 'needs_review').length, 88);
   assert.equal(matched.filter(([, image]) => image.imageStatus === 'lookalike_authorised').length, 2);
+  const freshwaterPhotoBatch01 = ['dawkinsia-assimilis','rocio-octofasciata-trade-archocentrus','dimidiochromis-compressiceps','aulonocara-hansbaenschi','guianacara-sphenozona'];
+  for (const id of freshwaterPhotoBatch01) {
+    const image = imageCandidates[id];
+    assert.ok(fishIds.has(id), 'Freshwater photo batch ID must match a canonical fish: ' + id);
+    assert.equal(image.imageStatus, 'needs_review', 'Freshwater candidate must remain provisional: ' + id);
+    assert.equal(image.imageMatchType, 'exact', 'Freshwater candidate must retain exact-taxon target metadata: ' + id);
+    assert.ok(image.imageTargetScientificName && image.imageUrl.startsWith('https://upload.wikimedia.org/'), 'Freshwater candidate must use a recorded direct Commons image URL: ' + id);
+    assert.ok(image.imageSourceUrl && image.imageCredit && image.imageLicense, 'Freshwater candidate must retain source, creator and licence: ' + id);
+  }
   for (const [id, image] of matched.filter(([, image]) => image.imageStatus === 'needs_review')) {
     assert.ok(image.imageUrl && image.imageSourceUrl && image.imageCredit && image.imageLicense, 'Provisional image must retain attribution and licence for ' + id);
   }
