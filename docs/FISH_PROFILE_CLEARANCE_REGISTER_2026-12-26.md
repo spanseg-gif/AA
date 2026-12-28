@@ -1544,3 +1544,31 @@ Ten existing catalogue identities now have common-name-first research drafts con
 **Status:** **Completed & verified.** GitHub Actions workflow [#1868](https://github.com/spanseg-gif/AA/actions/runs/52238650229) passed all 60 regression tests, TypeScript check, production build, GitHub Pages publication, live inventory/deployed-commit verification and Chromium rendering. Deployed main commit: `7a19bf426e0d13d0e525b57693be9fba4e750bc2`.
 
 **Research references:** Welsfans L-number records for L428–L437; Catfish Codex L429; L-Welse records for L430 and L432–L434; DATZ 11/2008 and 12/2009 press reviews; and the LDA66 allocation record. Exact URLs are consolidated in each profile's References section.
+
+## Pleco research batch L438–L443 and L445–L448 — 28 December 2026
+
+Ten existing canonical pleco records have received common-name-first research drafts in `src/data/fish-research-profiles.ts`. No catalogue rows, alias merges, water-type assignments or image clearances were changed.
+
+- **Rio Branco Pseudancistrus** — L438 — *Pseudancistrus* sp.
+- **Jauaperi Pseudancistrus** — L439 — *Pseudancistrus* sp.
+- **Jatapu Pseudancistrus** — L440 — *Pseudancistrus* sp.
+- **Madeira Hypostomus** — L441 — *Hypostomus* sp.
+- **Fuessli's Stream Pleco** — L442 — *Dolichancistrus fuesslii*
+- **Meta Dorsale Rubbernose** — L443 — *Chaetostoma* sp. aff. *dorsale*
+- **Joropo Rubbernose Pleco** — L445 — *Chaetostoma joropo*
+- **Meta Rubbernose Pleco (L446)** — L446 — *Chaetostoma* sp.
+- **Meta Rubbernose Pleco (L447)** — L447 — *Chaetostoma* sp.
+- **Meta Clown Panaqolus** — L448 — *Panaqolus* sp. aff. *maccus*
+
+**Identity and evidence safeguards:**
+- L444 was deliberately excluded because it is already an alias of the existing Blonde Rubbernose Bulldog Pleco (L187b/L444); no duplicate profile was created.
+- L439 remains separate from L491 because possible identity is suggested but synonymy is not established.
+- L443 retains the *C. dorsale* versus aff. *dorsale* disagreement; the upper Rio Meta locality and specialist records do not support silently asserting a confirmed species.
+- L445 is the formally described *Chaetostoma joropo*. Historical trade labels are retained as aliases/history, not separate fish.
+- L446 and L447 remain separate undescribed locality forms, not merged with L443 or L445.
+- L448 retains LDA67/LDA68 with its own identity; the common trade misidentification as *Peckoltia vittata* is not accepted as the scientific identity.
+- L438–L440 preserve reported size differences and conservative aquarium footprints. L442's conservation listing and stream habitat are recorded without inventing captive care or breeding facts.
+
+All ten drafts contain the 12-section profile structure and ten distinct Feeding fields. Sources are consolidated in the bottom References section only. Unsupported lifespan, detailed chemistry, fry schedules, South African legal status and other missing data remain unresolved. No photographs were assigned or cleared.
+
+**Inventory effect:** profile-only update. The canonical fish register is unchanged. The previous pleco progress checkpoint was 181 researched profiles out of 529; this batch raises that checkpoint to **191/529**, with **338 outstanding**, assuming the same 529-record pleco denominator remains current. Deployment and live verification are pending CI.
