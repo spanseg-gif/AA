@@ -2206,5 +2206,95 @@
     "imageReviewedAt": "2026-12-28",
     "imageIdentityStatus": "unconfirmed",
     "imageNotes": "Wikimedia Commons file description labels this as Gobioides broussonnetii (dragon goby). The supplied label is not independently taxonomically confirmed. Display provisionally for visual review; move or replace if the specimen is misidentified."
+  },
+  "hypseleotris-compressa": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hypseleotris_compressa.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Hypseleotris_compressa.jpg",
+    "imageCredit": "Frank M. Greco",
+    "imageLicense": "CC BY 3.0",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-28",
+    "imageIdentityStatus": "unconfirmed",
+    "imageNotes": "Wikimedia Commons description labels this as Hypseleotris compressa (Empire Gudgeon), with the source photo credited to Frank M. Greco. Display provisionally; the file caption is not treated as independent species verification."
+  },
+  "stigmatogobius-sadanundio": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Stigmagobius_sadanundio.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Stigmagobius_sadanundio.jpg",
+    "imageCredit": "Sahat Ratmuangkhwang",
+    "imageLicense": "CC BY 3.0",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-28",
+    "imageIdentityStatus": "unconfirmed",
+    "imageNotes": "Wikimedia Commons filename contains a spelling variant, while the description and FishBase source identify Stigmatogobius sadanundio. Keep the source's original spelling and label as evidence, but display only as a provisional Knight Goby candidate pending visual review."
+  },
+  "oryzias-javanicus": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Oryzias_javanicus_2.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Oryzias_javanicus_2.jpg",
+    "imageCredit": "Ahsan A.H",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-28",
+    "imageIdentityStatus": "unconfirmed",
+    "imageNotes": "Wikimedia Commons caption identifies a pair of Oryzias javanicus. Retain the uploader's label as a lead, not proof; display provisionally for visual review."
+  },
+  "polynemus-multifilis": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Polynemus_multifilis_by_OpenCage.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Polynemus_multifilis_by_OpenCage.jpg",
+    "imageCredit": "OpenCage",
+    "imageLicense": "CC BY-SA 2.5",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-28",
+    "imageIdentityStatus": "unconfirmed",
+    "imageNotes": "Wikimedia Commons identifies this photograph as Polynemus multifilis and records it at Suma Aqualife Park. Display provisionally; the file's taxon label is not treated as confirmed identification."
+  },
+  "polynemus-paradiseus": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Polynemus_paradiseus_-_Paradise_threadfin_%28%E0%A6%A4%E0%A6%BE%E0%A6%AA%E0%A6%B8%E0%A6%BF_%E0%A6%AE%E0%A6%BE%E0%A6%9B%29_02.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Polynemus_paradiseus_-_Paradise_threadfin_(তাপসি_মাছ)_02.jpg",
+    "imageCredit": "JIBON / Institute of Marine Sciences Museum, University of Chittagong",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-28",
+    "imageIdentityStatus": "unconfirmed",
+    "imageNotes": "Wikimedia Commons museum collection file is captioned Polynemus paradiseus (Paradise Threadfin), photographed in 2026 and licensed CC BY-SA 4.0. Display provisionally; verify the fish visually before confirming the match."
+  },
+  "butis-koilomatodon": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Butis_koilomatodon_%28Bleeker%2C_1849%29.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Butis_koilomatodon_(Bleeker,_1849).jpg",
+    "imageCredit": "BEDO (Thailand)",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-28",
+    "imageIdentityStatus": "unconfirmed",
+    "imageNotes": "Wikimedia Commons file description labels this as Butis koilomatodon and credits BEDO (Thailand), with a CC BY-SA 4.0 licence. Display provisionally; source identification remains unconfirmed by our visual review."
+  },
+  "pseudetroplus-maculatus": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Etroplus_maculatus_%28Pallathi%29Adat_Ombathumuri_Paadam_Thrissur.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Etroplus_maculatus_(Pallathi)Adat_Ombathumuri_Paadam_Thrissur.jpg",
+    "imageCredit": "Manojk",
+    "imageLicense": "CC BY 3.0",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-28",
+    "imageIdentityStatus": "unconfirmed",
+    "imageNotes": "Wikimedia Commons file is captioned in Malayalam as Pallathi / Orange Chromide and labels the fish Etroplus maculatus, an older genus combination for the Orange Chromide entry. Preserve the original source label and display provisionally; do not treat the synonym/caption as visual confirmation."
+  },
+  "neovespicula-depressifrons": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Vespicula_depressifrons_%28Wroclaw_zoo%29.JPG?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Vespicula_depressifrons_(Wroclaw_zoo).JPG",
+    "imageCredit": "Guérin Nicolas",
+    "imageLicense": "CC BY-SA 3.0 (also offered under GFDL 1.2+)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-28",
+    "imageIdentityStatus": "unconfirmed",
+    "imageNotes": "Wikimedia Commons file describes a Wrocław Zoo photograph as Vespicula depressifrons, a synonym used for Neovespicula depressifrons. The uploader offers CC BY-SA 3.0 and GFDL 1.2+; use CC BY-SA 3.0 attribution. Display provisionally for visual review."
+  },
+  "ariopsis-seemanni": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/MA_Luisenpark_Sciades_seemanni.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:MA_Luisenpark_Sciades_seemanni.jpg",
+    "imageCredit": "Xocolatl",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-28",
+    "imageIdentityStatus": "unconfirmed",
+    "imageNotes": "Wikimedia Commons describes the photograph as Sciades seemanni and categorises it under Ariopsis seemanni. Retain the original caption and synonym as a lead, not proof; display provisionally pending visual review."
   }
 }
