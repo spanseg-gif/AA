@@ -41,7 +41,7 @@ async function prepareWebImage(file: File): Promise<Blob> {
   }
 }
 
-export default function FishAdditionalPhotoGallery({ record }: { record: FishRecord }) {
+export default function FishAdditionalPhotoGallery({ record, hasPrimary = true }: { record: FishRecord; hasPrimary?: boolean }) {
   const { user } = useAuth();
   const isAdmin = (user?.email || '').toLowerCase() === ADMIN_EMAIL;
   const [photos, setPhotos] = useState<AdditionalPhoto[]>([]);
@@ -167,7 +167,7 @@ export default function FishAdditionalPhotoGallery({ record }: { record: FishRec
 
   if (!visiblePhotos.length && !isAdmin) return null;
   return (
-    <section className="fish-additional-gallery" aria-label={'Additional photographs of ' + record.commonName}>
+    <section className={'fish-additional-gallery total-' + (visiblePhotos.length + (hasPrimary ? 1 : 0))} aria-label={'Additional photographs of ' + record.commonName}>
       {message && <p role="status" className="fish-additional-gallery-status">{message}</p>}
       {error && !uploadOpen && <p role="alert" className="fish-additional-gallery-status">{error}</p>}
       {visiblePhotos.length > 0 && (
