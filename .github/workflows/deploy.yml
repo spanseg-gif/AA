@@ -156,7 +156,7 @@ jobs:
             await page.goto('https://spanseg-gif.github.io/AA/', { waitUntil: 'domcontentloaded', timeout: 60000 });
             await page.locator('.nav-item').filter({ hasText: 'Brackish Water' }).first().click();
             await page.locator('.topbar-search').click();
-            const globalSearch = page.locator('.search-box input');
+            const globalSearch = page.locator('.search-box input[placeholder^="Search all fish"]');
             await globalSearch.fill('moray eel');
             const morayResult = page.locator('.organism-list-row').filter({ hasText: 'Freshwater Moray' }).first();
             await morayResult.waitFor({ state: 'visible', timeout: 20000 });
@@ -168,9 +168,9 @@ jobs:
 
             // Common misspelling, alias and scientific-name queries all resolve the same fish.
             await page.locator('.topbar-search').click();
-            await page.locator('.search-box input').fill('Murray eel');
+            await page.locator('.search-box input[placeholder^="Search all fish"]').fill('Murray eel');
             await page.locator('.organism-list-row').filter({ hasText: 'Freshwater Moray' }).first().waitFor({ state: 'visible', timeout: 20000 });
-            await page.locator('.search-box input').fill('Gymnothorax polyuranodon');
+            await page.locator('.search-box input[placeholder^="Search all fish"]').fill('Gymnothorax polyuranodon');
             await page.locator('.organism-list-row').filter({ hasText: 'Freshwater Moray' }).first().waitFor({ state: 'visible', timeout: 20000 });
             console.log('PASS: Moray eel common-name, spelling-variant and scientific-name searches resolve.');
                       for (const check of photoChecks) {
