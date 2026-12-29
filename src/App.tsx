@@ -869,7 +869,6 @@ function App() {
                                 <FishPhotoUploadPanel record={withImageOverride(record, imageOverrides[record.id])} />
                                 <h3>{record.commonName}</h3>
                                 {record.scientificName && <em className="fish-detail-scientific-name">{record.scientificName}</em>}
-                                {record.primaryWaterType === 'Freshwater' && record.waterTypes.includes('Brackish') && <p className="fish-water-compatibility-note">Brackish-water compatible. This is a secondary tolerance, not a separate browsing category.</p>}
                                 {record.researchProfile ? (
                                   <>
                                     
@@ -1148,6 +1147,7 @@ function App() {
                                         </details>;
                                       })}
                                     </section>
+                                    {record.primaryWaterType === 'Freshwater' && record.waterTypes.includes('Brackish') && <p className="fish-water-compatibility-note">Brackish-water compatible.</p>}
                                     <section className="organism-requirements"><h4>References</h4><div className="guide-sources">{record.researchProfile.sources.map(source => <a key={source.url} href={source.url} target="_blank" rel="noreferrer">{source.label} ↗</a>)}</div><small>Reviewed {record.researchProfile.reviewedOn}. This is a research draft, not a stocking approval. Details without reliable supporting information are omitted rather than shown as placeholders.</small></section>
                                   </>
                                 ) : <p>Species-specific research has not yet been added. No care or compatibility recommendation is implied.</p>}
