@@ -107,5 +107,42 @@ export const FISH_APPEARANCE_PROFILES: Record<string, FishAppearanceProfile> = {
       { label: 'Tetra Fishkeeper — Congo Tetra', url: 'https://blog.tetra.net/en-en/congo-tetra-phenacogrammus-interruptus/' },
       { label: 'AquaInfo — Phenacogrammus interruptus', url: 'https://aquainfo.nl/en/article/phenacogrammus-interruptus-congo-tetra/' }
     ]
+  },
+  'apistogramma-agassizii': {
+    primaryImageCaption: 'Male example — the existing image source identifies a male; the catalogue keeps its provisional image-review label.',
+    sexDifferences: 'Mature males are larger (specialist maximum about 7.5 cm standard length), more colourful and develop longer fins. Females are smaller (about 5 cm standard length) and show different breeding colouration. Use the species-specific published size difference; do not generalise these measurements to other Apistogramma species.',
+    notes: [
+      'Colour and pattern vary between locality forms. Preserve collection locality and do not mix uncertain wild-origin forms casually.',
+      'Female brood-care behaviour is documented; a guarding female may become defensive around eggs and fry.'
+    ],
+    photos: [],
+    sources: [
+      { label: 'Seriously Fish — Apistogramma agassizii', url: 'https://www.seriouslyfish.com/species/apistogramma-agassizii/' },
+      { label: 'Aquarium Adventures — verified supplier lookup Batch 06', url: 'https://github.com/spanseg-gif/AA/blob/main/research/catalogue/supplier/verified-lookup-batch-06.md' }
+    ]
+  },
+  'apistogramma-panduro-trade-pandurini': {
+    primaryImageCaption: 'Male example — source identifies the photograph as a male; the image remains a provisional exact-taxon candidate.',
+    sexDifferences: 'Mature males are reported to reach about 7.5 cm standard length, while females reach about 5.5 cm. The male photograph currently assigned to this entry is a provisional candidate; it does not provide a female comparison.',
+    notes: [
+      'The catalogue ID retains the supplier trade label A. pandurini, but the mapped scientific identity is Apistogramma panduro. Keep the identity caveat visible and do not use the photograph to resolve the supplier naming dispute.',
+      'Females guard eggs and fry. Male aggression may require separation after spawning in smaller aquariums.'
+    ],
+    photos: [],
+    sources: [
+      { label: 'Seriously Fish — Apistogramma panduro', url: 'https://www.seriouslyfish.com/species/apistogramma-panduro' },
+      { label: 'Aquarium Adventures — verified lookup Batch 34', url: 'https://github.com/spanseg-gif/AA/blob/main/research/catalogue/supplier/verified-lookup-batch-34.md' }
+    ]
+  },
+  'alestopetersius-caudalis': {
+    sexDifferences: 'Mature males develop elongated median caudal rays and more extended white-tipped fins than females. The difference is a useful adult identification feature, but no separate dependable male/female maximum lengths were established in the current profile.',
+    notes: [
+      'This is Yellowtail Tetra, not Congo Tetra. Do not transfer the appearance or care details of Phenacogrammus interruptus to this separate species.'
+    ],
+    photos: [],
+    sources: [
+      { label: 'Seriously Fish — Alestopetersius caudalis', url: 'https://www.seriouslyfish.com/species/alestopetersius-caudalis' }
+    ]
   }
+
 };
