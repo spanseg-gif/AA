@@ -44,3 +44,52 @@ Purpose: evidence-led candidates for the Brackish Water directory. This is a res
 
 ## Checkpoint
 Status: Research batch 01 completed; catalogue integration and deployment not yet performed.
+
+
+## Final catalogue disposition and app integration — 29 December 2026
+
+The first clearance-register-only duplicate check was incomplete: it did not search the broader research-candidate source and imported profile modules. A second repository-wide identity check found existing research candidate/profile data for four taxa. Those existing records were reused; no duplicate IDs were created.
+
+### Added to the canonical app catalogue
+
+| Common name | Canonical ID | Existing research reused | Water types | Photograph |
+|---|---|---|---|---|
+| Grunting Toadfish | `allenbatrachus-grunniens` | Brackish research batch 04 profile and catalogue-research candidate | Brackish, Marine | Exact aquarium photo; 5snake5; CC0 1.0; provisional until live render check |
+| Indian Tongue Sole | `brachirus-panoides` | Brackish research batch 04 profile and catalogue-research candidate | Freshwater, Brackish | Exact fish photo; Phoebus 28; CC BY-SA 4.0; replaces former Brachirus orientalis lookalike |
+| Four-barred Tigerfish | `datnioides-polota` | Brackish research batch 04 profile and catalogue-research candidate | Freshwater, Brackish | Exact aquarium photo; NasserHalaweh; CC BY-SA 4.0; provisional until live render check |
+
+All three profiles use the existing 12-section fish research structure and the ten distinct Feeding fields. Unknown or unsupported values remain explicitly unresolved. The Grunting Toadfish profile retains its venomous-spine and predator warnings; the Indian Tongue Sole profile retains the slow-feeder, soft-sand and specimen-salinity cautions; the Four-barred Tigerfish profile retains its large adult footprint and predatory-care warnings.
+
+### Not added to the Brackish directory
+
+- **Hairy Sole** (`Brachirus villosus`): freshwater-only according to FishBase; no Brackish assignment. The Atlas grouping is a false positive.
+- **Union Snook** (`Centropomus unionensis`): reaches about 46 cm TL and is a predatory coastal/estuarine fish; no evidence of routine home-aquarium suitability.
+- **Speckled Tonguesole** (`Cynoglossus puncticeps`): reaches about 35 cm standard length; the existing research profile explicitly cautions against ordinary home community aquariums. Keep outside the stocking catalogue pending a credible specialist-aquarium use case.
+- **Japanese Lates** (`Lates japonicus`): reaches about 130 cm TL and is assessed Vulnerable; unsuitable for ordinary home aquariums.
+- **Indo-Pacific Tarpon** (`Megalops cyprinoides`): reaches about 150 cm TL and 18 kg; an existing exclusion was retained, not duplicated.
+- **Corsula** (`Rhinomugil corsula`): reaches about 45 cm TL and is anadromous/pelagic; no ordinary home-aquarium suitability established.
+- **Longfin Surferfish**: the name `Sillaginopsis domina` is treated as a synonym of accepted `Sillaginopsis panijus` in FishBase. It reaches about 44 cm TL and is amphidromous/estuarine; not added as a second species or as a routine aquarium fish.
+
+### Inventory and image checkpoint
+
+- Three new canonical fish records were added; the existing candidate IDs and research profiles were promoted rather than duplicated.
+- Canonical inventory: **831 unique fish records**.
+- Water-type assignments: **797 Freshwater, 102 Brackish, 59 Marine** (overlapping memberships; 958 memberships total).
+- Water-type pending: **0**.
+- Three exact, attributed image candidates are assigned with `needs_review` status so they can appear provisionally. The source/creator/licence details are retained. Final image status depends on successful live URL/render verification.
+- Source edits and regression updates are committed on the integration branch. Build, deployment and live rendered-image verification remain pending until CI and the published app are checked.
+
+### Additional image sources
+
+- Grunting Toadfish: https://commons.wikimedia.org/wiki/File:Allenbatrachus_grunniens_-_Grunniens_S%C3%BC%C3%9Fwasser_Kr%C3%B6tenfisch.jpg
+- Indian Tongue Sole: https://commons.wikimedia.org/wiki/File:Feshwater_sole.jpg
+- Four-barred Tigerfish: https://commons.wikimedia.org/wiki/File:Datnioididae_Datnioides_polota_1.jpg
+
+### Taxonomy and habitat cross-checks
+
+- FishBase, Union Snook: https://www.fishbase.org/summary/Centropomus-unionensis
+- FishBase, Velvety Sole: https://www.fishbase.se/summary/Brachirus_villosus.html
+- FishBase, Japanese Lates: https://www.fishbase.org/summary/Lates-japonicus.html
+- FishBase, Indo-Pacific Tarpon: https://www.fishbase.se/Fieldguide/FieldGuideSummary.php?c_code=585&genusname=Megalops&speciesname=cyprinoides
+- FishBase, Corsula: https://www.fishbase.se/summary/Rhinomugil-corsula
+- FishBase, accepted Flathead Sillago and synonym list: https://www.fishbase.org/summary/Sillaginopsis-panijus.html and https://www.fishbase.org/Nomenclature/SynonymsList.php?GenusName=Sillaginopsis&ID=402&SpeciesName=panijus&SynCode=23248
