@@ -12,6 +12,7 @@ on:
       - "src/components/FishPhotoUploadPanel.tsx"
       - "supabase/functions/aa-photo-sync-status/**"
       - "verification/catalogue-photo-sync.test.cjs"
+      - "docs/PHOTO_UPLOAD_CHECKPOINT_2026-12-29.md"
 permissions:
   contents: write
   actions: write
