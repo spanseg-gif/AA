@@ -19,7 +19,7 @@ permissions:
   id-token: write
 concurrency:
   group: aa-catalogue-photo-sync
-  cancel-in-progress: false
+  cancel-in-progress: true
 jobs:
   sync:
     name: Commit, deploy and verify uploaded fish photos
