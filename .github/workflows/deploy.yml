@@ -150,7 +150,7 @@ jobs:
               { water: 'Brackish Water', group: 'Other brackish fish', name: 'Atlantic Tarpon', lookalike: false },
               { water: 'Brackish Water', group: 'Other brackish fish', name: 'Zebra Blenny', lookalike: true },
               { water: 'Brackish Water', group: 'Other brackish fish', name: 'Bartail Flathead', lookalike: false },
-              { water: 'Fresh Water', group: 'Moray eels', name: 'Freshwater Moray', lookalike: true },
+              { water: 'Fresh Water', group: 'Moray eels', name: 'Freshwater Moray', lookalike: false, illustration: true, ownerConfirmed: true },
             ];
             // Global catalogue search must resolve the Moray from a different water section.
             await page.goto('https://spanseg-gif.github.io/AA/', { waitUntil: 'domcontentloaded', timeout: 60000 });
