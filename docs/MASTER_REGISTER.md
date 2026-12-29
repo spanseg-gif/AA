@@ -1751,3 +1751,15 @@ All three remain `needs_review`. The file pages identify the relevant taxa and p
 - **Identity safeguards:** LDA78 remains separate from L205; L354 is *Spectracanthicus zuanoni* with *Oligancistrus* generic usage noted; L238/LDA040 are one allocation; LDA20/LDA21 are one *P. caenosa* allocation; L270/L307/LDA76 are one population; L474 remains separate from L129/L340/L454 populations.
 - **Status:** **Completed & verified.** GitHub Actions workflow [#2011](https://github.com/spanseg-gif/AA/actions/runs/52273415918) passed regression/catalogue tests, TypeScript check, production build, GitHub Pages publication, live inventory and alias verification, and Chromium rendering. Verified deployed commit: `b8040be2f92941649ea543ce004ce9b263fb6df5`.
 
+
+
+## Aquarium Adventures — Batch 15 research and reconciliation checkpoint — 29 December 2026
+
+- Active source remains GitHub `spanseg-gif/AA`; no Base44 source or records were accessed.
+- Reviewed 15 existing brackish/estuarine catalogue entries. Added 14 research-incomplete profile drafts to existing IDs; no new fish rows were added.
+- Resolved a duplicate taxon: *Ambassis productus* is a junior synonym of *Ambassis ambassis*. Removed the duplicate row and retained “Longspine Glassy” plus “Ambassis productus” as searchable aliases on Commerson’s Glassy.
+- Corrected *Giuris margaritacea* to *Giuris margaritaceus* under the same stable ID.
+- Removed freshwater-primary placement from Cape moony, Southern mullet and River bream; their profiles distinguish marine adults from estuarine juvenile use and do not infer freshwater aquarium suitability from tolerance alone.
+- The unidentified *Brachygobius* genus-level record is explicitly Not assessed for compatibility until the species is identified.
+- Inventory: **836 unique fish rows; 796 freshwater, 105 brackish and 62 marine assignments (963 overlapping memberships); zero pending water classifications.** No new image assets or assignments; image counts unchanged.
+- **Status:** Implemented on branch `research/brackish-fish-batch-15-20261229`; regression tests, TypeScript/Vite build, GitHub Pages deployment and live browser/inventory verification remain pending. Do not mark completed until those checks pass.
