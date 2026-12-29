@@ -17,8 +17,9 @@ Deno.serve(async req=>{
  catch{return json({error:"GitHub Actions identity could not be verified."},401);}
  if(claims.repository!=="spanseg-gif/AA"||claims.ref!=="refs/heads/main"||claims.workflow_ref!==WORKFLOW)return json({error:"Unauthorised workflow."},403);
  let body:Record<string,unknown>;try{body=await req.json();}catch{return json({error:"Invalid JSON."},400);}
- const id=typeof body.fishId==="string"?body.fishId:"",outcome=body.outcome;
+ const id=typeof body.fishId==="string"?body.fishId:"",photoId=typeof body.photoId==="string"?body.photoId:"",outcome=body.outcome;
  if(!/^[a-z0-9][a-z0-9-]*$/i.test(id)||!["synced","failed"].includes(String(outcome)))return json({error:"Invalid sync update."},400);
+ if(photoId&&!/^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i.test(photoId))return json({error:"Invalid additional photo ID."},400);
  const update:Record<string,unknown>={sync_status:outcome,updated_at:new Date().toISOString()};
  if(outcome==="synced"){
   const sha=typeof body.githubCommitSha==="string"?body.githubCommitSha:"";
@@ -28,7 +29,11 @@ Deno.serve(async req=>{
   update.github_commit_sha=sha;update.github_image_path=file;update.public_url=url;update.synced_at=new Date().toISOString();
  }
  const db=createClient(SUPABASE_URL_VALUE,KEY,{auth:{persistSession:false,autoRefreshToken:false}});
- const {data,error}=await db.from("catalogue_image_overrides").update(update).eq("fish_id",id).eq("sync_status","pending").select("fish_id,sync_status,github_commit_sha,github_image_path,synced_at").maybeSingle();
+ const table=photoId?"catalogue_fish_additional_photos":"catalogue_image_overrides";
+ const query=db.from(table).update(update).eq("fish_id",id).eq("sync_status","pending");
+ const {data,error}=photoId
+  ? await query.eq("photo_id",photoId).eq("is_active",true).select("photo_id,fish_id,sync_status,github_commit_sha,github_image_path,synced_at").maybeSingle()
+  : await query.select("fish_id,sync_status,github_commit_sha,github_image_path,synced_at").maybeSingle();
  if(error)return json({error:"Could not update photo sync status."},500);
  if(!data)return json({error:"No pending photo row matched."},409);
  return json({success:true,result:data});
