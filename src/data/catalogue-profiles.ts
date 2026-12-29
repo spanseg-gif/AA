@@ -709,11 +709,11 @@ const CATALOGUE_DETAILED_PROFILES_SOURCE: Record<string, CatalogueDetailedProfil
   "amphilophus-lyonsi": {
     "imageUrl": '/AA/images/catalogue/lyons-cichlid-magnific.jpg',
     "imageSourceUrl": 'https://www.magnific.com/app/creation/s7q64cfl8e',
-    "imageCredit": 'AI-generated with Magnific (automatic model routing)',
-    "imageLicense": 'AI-generated artwork — Magnific account terms apply; reuse rights not independently verified',
+    "imageCredit": 'Aquarium Adventures (AA) — AI-generated artwork (generated with Magnific)',
+    "imageLicense": 'AI-generated artwork; reuse authorised by the Aquarium Adventures project owner for use within Aquarium Adventures. This is not a Creative Commons licence; any applicable AI-provider terms still apply.',
     "imageStatus": 'generated_ai_pending_visual_review',
     "imageReviewedAt": '2026-12-28',
-    "imageNotes": 'AI-generated catalogue artwork, not a documentary photograph. Visually reviewed against published descriptions: olive-green/golden body, dark lateral bars and blotches, turquoise edging and orange-red eye are broadly represented. Exact species identity and fine morphology are not independently confirmed; keep replaceable and do not label as an exact photograph.',
+    "imageNotes": 'AI-generated catalogue artwork created with Magnific, not a documentary photograph. Creator/attribution recorded as Aquarium Adventures (AA) at the project owner’s direction. Reuse is authorised within the AA project; provider terms remain applicable. Visually reviewed against published descriptions: olive-green/golden body, dark lateral bars and blotches, turquoise edging and orange-red eye are broadly represented. Exact species identity and fine morphology are not independently confirmed; keep replaceable and do not label as an exact photograph.',
     "profile": {
       "identification": "Lyons' cichlid, a Central American cichlid known from the Pacific slope of Costa Rica and Panama. The 2022 rediscovery paper provides updated morphological and ecological information; do not confuse rediscovery with a formal change in conservation status.",
       "origin": "Known from the Coto River in Costa Rica and the Dupí River in Panama, on the Pacific slope of Central America.",
