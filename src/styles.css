@@ -1217,3 +1217,26 @@
 .fish-appearance-sources{display:grid;gap:5px;padding-top:8px;border-top:1px solid var(--border,#d8e2df);font-size:12px}
 .fish-appearance-sources strong{font-size:12px}
 @media(max-width:520px){.fish-appearance-panel{padding:13px;margin:14px 0}.fish-appearance-gallery{grid-template-columns:1fr 1fr}}
+
+
+/* Phone-first photo-slot actions: the image itself opens the compact manager. */
+.fish-photo-manager{position:relative;width:100%;max-width:520px}
+.fish-photo-manage-trigger{position:relative;display:block;width:100%;padding:0;border:0;background:transparent;text-align:left;cursor:pointer;border-radius:12px;overflow:hidden}
+.fish-photo-manage-trigger:focus-visible,.fish-photo-add-slot:focus-visible{outline:3px solid #5aa889;outline-offset:3px}
+.fish-photo-manage-trigger .fish-photo-slot{display:block}
+.fish-photo-manage-trigger img{display:block;width:100%;height:auto;max-height:360px;object-fit:contain;border-radius:12px}
+.fish-photo-tap-hint{display:block;padding:7px 10px;color:#648276;font-size:11px;text-align:center;background:#f0f6f2}
+.fish-photo-add-slot{min-height:54px;padding:12px 16px;border:1px dashed #9fcbb4;border-radius:11px;background:#f4faf6;color:#286c57;font:700 13px 'DM Sans';cursor:pointer}
+.fish-photo-dialog-backdrop{position:fixed;inset:0;z-index:40;display:flex;align-items:center;justify-content:center;padding:16px;background:rgba(10,35,31,.58)}
+.fish-photo-action-dialog,.fish-photo-upload-dialog{position:relative;width:min(100%,560px);max-height:min(88dvh,760px);overflow:auto;background:#fff;border:1px solid #dce9e1;border-radius:16px;box-shadow:0 18px 60px rgba(8,35,29,.28)}
+.fish-photo-action-dialog{width:min(100%,360px);padding:24px;display:flex;flex-direction:column;gap:10px}
+.fish-photo-action-dialog h4{margin:0 34px 0 0;color:#20483f;font:750 18px Manrope}
+.fish-photo-action-dialog p{margin:0 0 8px;color:#748b82;font-size:12px;line-height:1.5}
+.fish-photo-action-dialog .primary-button,.fish-photo-action-dialog .secondary-button{width:100%;justify-content:center;margin:0;min-height:44px}
+.fish-photo-dialog-close{border:0;background:transparent;color:#648078;font-size:25px;line-height:1;cursor:pointer;padding:4px 8px}
+.fish-photo-action-dialog>.fish-photo-dialog-close{position:absolute;right:12px;top:10px}
+.fish-photo-upload-dialog{padding:14px}
+.fish-photo-upload-dialog-heading{display:flex;align-items:center;justify-content:space-between;padding:2px 4px 8px;color:#20483f}
+.fish-photo-upload-dialog>section{margin-top:0!important}
+.fish-photo-upload-dialog .eyebrow{display:none}
+@media(max-width:640px){.fish-photo-dialog-backdrop{align-items:flex-end;padding:8px}.fish-photo-action-dialog{margin-bottom:8px;border-radius:16px}.fish-photo-upload-dialog{max-height:90dvh;padding:10px}.fish-photo-upload-dialog>section{padding:12px!important}.fish-photo-upload-dialog .primary-button{width:100%;justify-content:center}}
