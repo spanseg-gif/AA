@@ -501,3 +501,8 @@ Ten fish were added to the canonical GitHub register with research-incomplete pr
 - All ten profiles remain research-incomplete, include twelve sections and ten distinct Feeding fields, and have references consolidated at the bottom. No exact-identity licensed image cleared; South African legal status remains unverified.
 - GitHub-only inventory: **811 → 821** unique canonical fish records. Water-type assignments: **735 freshwater, 83 brackish, 52 marine, 54 pending** (overlapping); photo slots 821; cleared fish image assignments remain 27.
 - Status: **Implemented not yet verified**. Await build, deployment, live smoke test and visible catalogue check before Batch 13.
+
+
+## 29 December 2026 — Brackish profile completion Batch 15
+
+Fourteen research-incomplete profiles were connected to existing canonical fish rows. No new catalogue identities were added. A taxonomic duplicate was resolved: *Ambassis productus* is a junior synonym of *Ambassis ambassis*, so the Longspine Glassy row was removed and both names are searchable aliases on the single Commerson’s Glassy record. The Snakehead gudgeon scientific spelling was corrected to *Giuris margaritaceus* without changing its ID. Cape moony, Southern mullet and River bream no longer receive freshwater-primary placement; estuarine juvenile use and broad salinity tolerance remain described in their research profiles. The genus-level *Brachygobius* placeholder remains Not assessed. Inventory: 836 unique fish, 796 freshwater, 105 brackish and 62 marine assignments; no new images were uploaded or cleared. Build, deployment and live verification pending.
