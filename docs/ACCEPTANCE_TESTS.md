@@ -28,6 +28,8 @@ A test is complete only when its actual result and evidence are recorded. A UI m
 | CAT-007 | Search by common, scientific, synonym and spelling variant | Correct canonical species resolves, common name is primary, scientific name is supporting. | Not implemented |
 | CAT-008 | Review uncertain trade/supplier name | Identity remains unconfirmed until evidence and review support it. | Not implemented |
 | CAT-009 | Browse Batch 001 fish from Fresh Water through Fish category/subcategory; also search by common/scientific name | The 17 Batch 001 fish research records appear in their intended browse groups, remain labelled as preliminary research, open their information, and are not offered as approved profiles or My Aquarium stocking options. | CODE PATH PRESENT + BUILD/DEPLOY SUCCESS on 998cfbce; MANUAL MOBILE/DESKTOP RETEST PENDING |
+| CAT-010 | Search from AI Search while Fresh Water, Brackish Water or Marine Water is active | Instant local catalogue matches search all 837 canonical fish records by common name, scientific name and aliases, independent of active water section; selecting a result opens its primary browse location without creating a duplicate. | CODE FIX COMMITTED — automated and live verification pending |
+| CAT-011 | Search “moray eel”, “eel”, “Murray eel” and “Gymnothorax polyuranodon” | Freshwater Moray resolves as one canonical record and opens under Fresh Water → Fish → Moray eels; it is not repeated in the Brackish Water browse directory, while its secondary brackish habitat remains described in its research profile. | CODE FIX COMMITTED — automated and live verification pending |
 
 ## C. Chemistry
 
