@@ -8,7 +8,7 @@ const styles = fs.readFileSync('src/styles.css', 'utf8');
 
 test('main photo and additional assets are composed into one shared fish detail collage', () => {
   assert.ok(app.includes("import FishAdditionalPhotoGallery from './components/FishAdditionalPhotoGallery'"));
-  assert.ok(app.includes('<FishAdditionalPhotoGallery record={record} />'));
+  assert.ok(app.includes('<FishAdditionalPhotoGallery record={record} hasPrimary={photoAvailable} />'));
   assert.ok(app.includes('className="fish-photo-composite"'));
   assert.ok(app.includes("aa-additional-photo-open"));
 });
