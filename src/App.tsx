@@ -3,6 +3,7 @@ import { GENERATED_CATALOGUE_IMAGES } from './data/generated-catalogue-images';
 import { FISH_RESEARCH_PROFILES } from './data/fish-research-profiles';
 import researchImageCandidates from './data/research-image-candidates.json';
 import FishPhotoUploadPanel from './components/FishPhotoUploadPanel';
+import FishAdditionalPhotoGallery from './components/FishAdditionalPhotoGallery';
 import {
   Fish, Leaf, Search, Shell, Waves, ChevronRight, Droplets,
   Menu, X, Sparkles, FlaskConical, AlertCircle, ArrowLeft, HeartPulse,
@@ -240,9 +241,10 @@ function FishPhotoSlot({ record, compact = false, caption }: { record: Canonical
     return <span className="fish-photo-slot fish-photo-slot-compact" aria-label={'Photo of ' + displayRecord.commonName}>{photoContent}</span>;
   }
 
-  if (!photoAvailable && !canManage) return null;
+  if (!photoAvailable && !canManage) return <FishAdditionalPhotoGallery record={record} />;
 
   return (
+    <>
     <div className="fish-photo-manager">
       {photoAvailable ? (
         canManage
@@ -264,6 +266,7 @@ function FishPhotoSlot({ record, compact = false, caption }: { record: Canonical
             <button type="button" className="primary-button" onClick={() => { setActionsOpen(false); setUploadOpen(true); }}>
               {photoAvailable ? 'Replace photo' : 'Add photo'}
             </button>
+            {photoAvailable && <button type="button" className="secondary-button" onClick={() => { setActionsOpen(false); window.dispatchEvent(new CustomEvent('aa-additional-photo-open', { detail: record.id })); }}>Add another photo</button>}
             <button type="button" className="secondary-button" onClick={() => setActionsOpen(false)}>Cancel</button>
           </section>
         </div>
@@ -281,6 +284,8 @@ function FishPhotoSlot({ record, compact = false, caption }: { record: Canonical
         </div>
       )}
     </div>
+    <FishAdditionalPhotoGallery record={record} />
+    </>
   );
 }
 
