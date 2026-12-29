@@ -74,3 +74,13 @@ After batch 14: **837 unique fish**; **800 Freshwater**, **106 Brackish**, **62 
 The six new fish IDs add two Freshwater-only records, one Brackish-only trade-form record, two Brackish + Marine records, and one all-three-water-types record. Existing identities are enriched without creating duplicates. Water allocations for existing records are unchanged.
 
 **Status:** Research and source integration implemented on branch `brackish-fish-batch-14`. Regression tests, build, deployed live inventory and per-detail-page image rendering must pass before this batch is marked Completed & verified.
+
+## Deployment and Canva image checkpoint — 2026-12-29
+
+- GitHub deployment run [#2250](https://github.com/spanseg-gif/AA/actions/runs/52493676097), run ID `52493676097`, completed with conclusion **success**. Build/regression/type-check, Pages publish, live inventory checks and Chromium published-app verification all passed for merge commit `01f513078b19af49d9dc4a724a0e893356820eb8`.
+- Canva generation completed for two replacement image candidates:
+  - Paraná Freshwater Sole (*Catathyridium jenynsii*): Canva media ID `MAHfGTJZCtc`, generation job `AaLBMQgIvmGL64q1Zi1k-Q`.
+  - Zebra Blenny (*Omobranchus zebra*): Canva media ID `MAHfGS17Oc4`, generation job `AaLBMS5pZxaNqG4nNfIYrQ`.
+- Canva confirms both media imports succeeded (2336 × 1760 px). Full-resolution visual review and transfer into the GitHub catalogue image store have **not** yet been completed. They are not counted as published/cleared catalogue images.
+- The Colombian Toothed Flounder remains blocked: available image is an unidentified flatfish, not confirmed *Cyclopsetta*. No false species match has been assigned.
+- **Deployment status:** research and catalogue code are deployed and live checks passed. **Image-batch status: not complete / not fully verified.** Do not mark Completed & verified until each record's actual rendered image is checked and the remaining unresolved image decisions are recorded.
