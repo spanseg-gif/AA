@@ -236,7 +236,7 @@ export default function FishPhotoUploadPanel({ record }: { record: FishPhotoReco
   return (
     <section style={{ marginTop: 18, padding: 16, border: '1px solid #cbded8', borderRadius: 14, background: '#f8fcfa' }}>
       <span className="eyebrow">ADMIN · CATALOGUE PHOTO</span>
-      <h4 style={{ margin: '6px 0' }}>Replace Photo — {record.commonName}</h4>
+      <h4 style={{ margin: '6px 0' }}>{stored?.public_url || record.imageUrl ? 'Replace Photo' : 'Add Photo'} — {record.commonName}</h4>
       <p style={{ margin: '6px 0 12px' }}>Choose a photo from your phone or computer. Large images are resized to a maximum of 1600 × 1200, converted to WebP and stripped of embedded metadata before upload.</p>
       {stored?.public_url && <p style={{ fontSize: 13 }}>A replacement photo is saved for this fish. <a href={stored.public_url} target="_blank" rel="noreferrer">View saved image</a></p>}
       <label style={{ display: 'block', margin: '10px 0' }}>Choose photo
