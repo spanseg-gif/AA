@@ -880,3 +880,12 @@ Added a dedicated **Outstanding Work** navigation entry and Project Progress pag
 - [ ] The updated worker has not yet passed a GitHub Actions run, and no additional-photo upload has been attempted. Do not upload additional gallery photos until the worker is tested end-to-end.
 - [ ] Build, tests, deployment and live visual verification remain pending. PR #85 must not be merged or described as complete until the full gallery and sync workflow pass.
 - **Status:** Database and gallery UI implemented on the draft branch; database migration and Edge Function deployed; full app build, regression suite, sync-worker end-to-end test and live visual verification are still pending.
+
+
+### Verification checkpoint — 29 December 2026
+
+- GitHub Actions run [#26](https://github.com/spanseg-gif/AA/actions/runs/52490905113) passed all regression tests and the TypeScript/Vite production build on commit `111940de28cec594cbbaa7b647a3c14459010666`.
+- That run included the new multi-photo schema, sync-routing and collage tests. The previous failing appearance-slot test was updated to match the composite gallery fallback.
+- A subsequent refinement corrected the two-photo versus three-to-six-photo layout breakpoints. The latest source commit is `4258e514e0ac2ee486fc154cc5f3f6d7510353a4`; Actions run [#32](https://github.com/spanseg-gif/AA/actions/runs/52491012198) is queued and must pass before merge.
+- The Supabase Edge Function is at version 3. The additional-photo sync path has not yet been exercised with a real upload.
+- **Status:** Tests/build passed on the preceding implementation commit; latest layout refinement pending verification. PR #85 remains draft and unmerged. No live AA deployment is claimed.
