@@ -35,11 +35,11 @@ const entries = [...canonicalRegister.matchAll(entryPattern)].map(match => ({
   id: match[5],
 }));
 
-test('fish register contains 828 unique canonical listings', () => {
-  assert.equal(entries.length, 828);
-  assert.equal(new Set(entries.map(entry => entry.id)).size, 828);
-  assert.equal(new Set(entries.map(entry => entry.name)).size, 828);
-  assert.ok(catalogue.includes('fishRegisterEntries.length !== 828') && catalogue.includes('expected 828 unique canonical fish listings'), 'Runtime inventory validation must use the same canonical count as the register');
+test('fish register contains 831 unique canonical listings', () => {
+  assert.equal(entries.length, 831);
+  assert.equal(new Set(entries.map(entry => entry.id)).size, 831);
+  assert.equal(new Set(entries.map(entry => entry.name)).size, 831);
+  assert.ok(catalogue.includes('fishRegisterEntries.length !== 831') && catalogue.includes('expected 831 unique canonical fish listings'), 'Runtime inventory validation must use the same canonical count as the register');
 });
 
 test('Brackish Batch 11 connects ten unique research-incomplete profiles', () => {
@@ -73,11 +73,11 @@ test('water-type assignments and pending identities remain explicit', () => {
   const freshwater = entries.filter(entry => entry.water.split(', ').includes('Freshwater'));
   const brackish = entries.filter(entry => entry.water.split(', ').includes('Brackish'));
   const marine = entries.filter(entry => entry.water.split(', ').includes('Marine'));
-  assert.equal(pending.length, 54);
-  assert.equal(freshwater.length, 741);
-  assert.equal(brackish.length, 93);
-  assert.equal(marine.length, 58);
-  assert.equal(freshwater.length + pending.length, 795, 'Freshwater review directory includes pending entries without treating them as confirmed freshwater');
+  assert.equal(pending.length, 0);
+  assert.equal(freshwater.length, 797);
+  assert.equal(brackish.length, 102);
+  assert.equal(marine.length, 59);
+  assert.equal(freshwater.length + pending.length, 797, 'Freshwater review directory includes pending entries without treating them as confirmed freshwater');
   assert.equal(brackish.length, 93);
   assert.equal(marine.length, 58);
   assert.equal(new Set(entries.map(entry => entry.group)).size, 32, 'All canonical fish groups must remain represented');
