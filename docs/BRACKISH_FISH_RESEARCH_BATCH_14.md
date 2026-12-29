@@ -35,7 +35,7 @@ Every batch identity has an image candidate record with a source URL, creator cr
 | ID | Image status | Source / attribution | Note |
 |---|---|---|---|
 | `catathyridium-jenynsii` | Exact candidate — needs review | facundo cortondo via iNaturalist; CC BY 4.0 | Exact identity source; photograph shows fish held in a gloved hand, so presentation quality is limited. |
-| `cyclopsetta-sp-colombia` | Lookalike — pending authorisation | Rickard Zerpe; CC BY 2.0 | Unidentified flatfish, not *Cyclopsetta*. Exact Atlas photos are permission-only and were not copied. |
+| `cyclopsetta-sp-colombia` | Lookalike — pending authorisation | Kavana V Nayak; CC BY-SA 4.0 | Photograph is captioned only as an unidentified flatfish, not *Cyclopsetta*. Exact Atlas photos are permission-only and were not copied. |
 | `datnioides-campbelli` | Exact candidate — needs review | Torpido; CC BY-SA 3.0 | Existing small 300 × 440 px photograph retained provisionally. |
 | `datnioides-microlepis` | Exact candidate — needs review | Mattia Nocciola / Natural History Museum University of Pisa; CC BY-SA 4.0 | High-resolution museum photograph. |
 | `datnioides-undecimradiatus` | Exact candidate — needs review | BEDO (Thailand); CC BY-SA 4.0 | Exact file, 640 × 426 px; low-resolution candidate. |
