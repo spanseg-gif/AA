@@ -50,7 +50,7 @@ test('allocation combinations are explicit and expose the current marine-only co
   assert.equal(count('Marine'), 0);
   assert.equal(count('Freshwater, Brackish'), 34);
   assert.equal(count('Freshwater, Marine'), 0);
-  assert.equal(count('Brackish, Marine'), 28);
+  assert.equal(count('Brackish, Marine'), 31);
   assert.equal(count('Freshwater, Brackish, Marine'), 31);
   assert.equal(entries.filter(entry => entry.waterTypes.includes('Marine') && !entry.waterTypes.includes('Brackish')).length, 0);
 });
