@@ -19,3 +19,12 @@ All three rows were still `pending`; none had a GitHub commit SHA, GitHub image 
 
 ## Next verification
 The photo-sync workflow must process the three pending records, commit the images to the canonical GitHub inventory, deploy, and confirm live image bytes before these uploads can be marked completed and verified.
+
+
+## Retry checkpoint — 2026-12-29 08:15 UTC
+
+- Corrected canonical fish-ID extraction: the sync worker now reads backtick IDs embedded in the Markdown inventory rows.
+- Corrected the photo-sync callback URL variable shadowing and deployed Edge Function version 2.
+- Updated the sync worker to wait for the push-triggered deployment instead of launching a second overlapping deployment.
+- Preserved the owner's exact-match confirmation in the registry status and notes; AI-generated attribution remains explicit.
+- Three photo rows reset to pending after the earlier overlapping deployment caused their status callback to mark them failed. The retry will reprocess them and perform live-byte verification.
