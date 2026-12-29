@@ -873,6 +873,8 @@ Added a dedicated **Outstanding Work** navigation entry and Project Progress pag
 - [x] Added regression checks for independent photo identity, metadata retention, the five-additional-photo limit, administrator-only writes and preservation of the existing main-photo table.
 - [x] Added the new regression test to the npm test script.
 - [ ] Responsive 1–6 image collage UI, individual add/replace/remove controls, and mobile layout are not yet implemented.
-- [ ] The GitHub photo-sync worker and sync-status edge function do not yet process additional-photo rows. Do not upload additional gallery photos until that pipeline is implemented and verified.
+- [x] Extended the GitHub photo-sync worker to drain the additional-photo queue, commit each asset under a unique photo-ID filename, and leave the primary image registry untouched for additional images.
+- [x] Extended the sync-status Edge Function to update an additional photo by its UUID while retaining the existing GitHub OIDC repository/ref/workflow checks; deployed compatible function version 3 to Supabase.
+- [ ] The updated worker has not yet passed a GitHub Actions run, and no additional-photo upload has been attempted. Do not upload additional gallery photos until the worker is tested end-to-end.
 - [ ] Build, tests, deployment and live visual verification remain pending. PR #85 must not be merged or described as complete until the full gallery and sync workflow pass.
 - **Status:** Multi-photo database foundation implemented and database-verified; full gallery **not yet implemented**.
