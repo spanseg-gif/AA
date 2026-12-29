@@ -902,3 +902,16 @@ Added a dedicated **Outstanding Work** navigation entry and Project Progress pag
 - [ ] The merged-PR Pages deployment workflow [#2242](https://github.com/spanseg-gif/AA/actions/runs/52491485424) ended in `startup_failure` before creating any jobs. This is not a build or test failure; no live deployment is claimed from that run.
 - [ ] This status-register push requests a fresh main-branch build, Pages deployment and live verification. The additional-photo sync path still needs a real uploaded image tested end-to-end.
 - **Status:** Implemented and merged; PR tests/build passed; live Pages deployment and end-to-end photo-sync verification pending.
+
+## 29 December 2026 — Multi-photo gallery deployment and verification checkpoint
+
+- [x] PR #85 is merged to `main` as `459bfd3064daa5820735c7c7aa52c7a71f57dc8e`. The six-photo maximum, independent additional-photo records, responsive collage and administrator-only management are in the active source.
+- [x] Supabase table `catalogue_fish_additional_photos` is present with RLS enabled. Current row count is **0**; no user photos have been uploaded or altered during this verification session.
+- [x] `aa-photo-sync-status` Edge Function is active at version 3. The database limit test previously accepted five additional rows and rejected a sixth in a rolled-back transaction.
+- [x] Regression coverage now explicitly checks the one-photo layout and total-photo layouts for two through six photos, including the full-width primary photo at three through six. The updated npm test suite passed in Actions run #2245.
+- [x] GitHub Pages deployment completed successfully in Actions run #2245. The live homepage, app bundle, three checked catalogue image assets and exact deployed-commit metadata passed the HTTP smoke checks.
+- [ ] Chromium detail-page image verification is still being corrected. Run #2243 failed because the smoke test targeted stale fish entries; run #2244 failed because it used an outdated group-card selector. The workflow now uses the working global fish search and the current whiptail/twig-catfish image records; run #2246 is queued behind the preceding Pages workflow.
+- [ ] No real additional-photo upload or GitHub image-sync run has been performed. The live 2–6-photo collage still needs a real gallery dataset before it can be visually confirmed end to end.
+- [ ] Neon tetra photo research identified reusable Commons candidates: Holger Krisp (CC BY 3.0; existing preview image), Brandy Dopkins (CC BY-SA 2.0; group photograph), Wojciech J. Płuciennik (CC BY-SA 4.0), and Mariajudyta (public domain). These remain source candidates, not gallery assignments; they have not been imported into Supabase Storage or the GitHub image registry.
+- **Status:** Collage implementation merged and deployed; database structure, limits, automated layout checks and production build verified. Final Chromium verification and real multi-photo upload/sync remain pending. Do not mark the feature fully completed until both pass.
+
