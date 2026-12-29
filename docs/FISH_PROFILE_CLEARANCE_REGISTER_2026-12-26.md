@@ -1324,6 +1324,13 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Indian Tongue Sole** — *Brachirus panoides* · Other brackish fish · Freshwater, Brackish · `brachirus-panoides`
 - **Four-barred Tigerfish** — *Datnioides polota* · Tigerfish & datnoids · Freshwater, Brackish · `datnioides-polota`
 
+- **Paraná Freshwater Sole** — *Catathyridium jenynsii* · Other freshwater fish · Freshwater · `catathyridium-jenynsii`
+- **Colombian Toothed Flounder (trade form)** — *Cyclopsetta sp. "Colombia"* · Other brackish fish · Brackish · `cyclopsetta-sp-colombia`
+- **Mekong Tiger Perch** — *Datnioides undecimradiatus* · Other freshwater fish · Freshwater · `datnioides-undecimradiatus`
+- **Giant Grouper** — *Epinephelus lanceolatus* · Other brackish fish · Brackish, Marine · `epinephelus-lanceolatus`
+- **Atlantic Tarpon** — *Megalops atlanticus* · Other brackish fish · Freshwater, Brackish, Marine · `megalops-atlanticus`
+- **Bartail Flathead** — *Platycephalus indicus* · Other brackish fish · Brackish, Marine · `platycephalus-indicus`
+
 ## Verification status
 
 - Source inventory and identity deduplication: Completed in GitHub source.
