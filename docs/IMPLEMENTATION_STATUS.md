@@ -843,3 +843,12 @@ Added a dedicated **Outstanding Work** navigation entry and Project Progress pag
 - Regression coverage added in `verification/fish-appearance-variety.test.cjs` and included in `npm test`.
 - **Status:** Implemented not yet verified. Type-check, production build, test suite, PR workflow, Pages deployment, live rendering and mobile/desktop checks are still required before marking Completed & verified.
 - Working branch: `fish-appearance-variety-system`.
+
+
+### Verification checkpoint — 29 December 2026
+
+- Appearance/variety implementation merged by PR [#81](https://github.com/spanseg-gif/AA/pull/81), commit `cc35681d4a965a1587400dc13bea9ddce5151d32`.
+- Pull-request workflow run [#1029](https://github.com/spanseg-gif/AA/actions/runs/52485635804) completed successfully: all 31 npm tests passed, TypeScript type-check passed and the Vite production build passed.
+- Added a merged-pull-request deployment trigger in PR [#82](https://github.com/spanseg-gif/AA/pull/82), commit `3b2713c4b25219ea2bf112226f1674e60fb06aff`, because connector-driven API merges did not start the existing push deployment automatically.
+- Deployment workflow run [#2233](https://github.com/spanseg-gif/AA/actions/runs/52485899256) was created but remains **pending with no jobs reported** at this checkpoint. Do not claim the live app is updated.
+- **Current status:** Implemented and merged; automated build/tests passed; Pages publication and live/browser verification remain pending.
