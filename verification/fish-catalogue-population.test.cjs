@@ -39,7 +39,7 @@ const entries = [...canonicalRegister.matchAll(entryPattern)].map(match => ({
 test('fish register contains 837 unique canonical listings', () => {
   assert.equal(entries.length, 837);
   assert.equal(new Set(entries.map(entry => entry.id)).size, 837);
-  assert.equal(new Set(entries.map(entry => entry.name)).size, 831);
+  assert.equal(new Set(entries.map(entry => entry.name)).size, 837);
   assert.ok(catalogue.includes('fishRegisterEntries.length !== 837') && catalogue.includes('expected 837 unique canonical fish listings'), 'Runtime inventory validation must use the same canonical count as the register');
 });
 
@@ -97,8 +97,8 @@ test('water-type assignments and pending identities remain explicit', () => {
   assert.equal(brackish.length, 106);
   assert.equal(marine.length, 62);
   assert.equal(freshwater.length + pending.length, 800, 'Freshwater review directory includes pending entries without treating them as confirmed freshwater');
-  assert.equal(brackish.length, 102);
-  assert.equal(marine.length, 59);
+  assert.equal(brackish.length, 106);
+  assert.equal(marine.length, 62);
   assert.equal(new Set(entries.map(entry => entry.group)).size, 32, 'All canonical fish groups must remain represented');
   assert.equal(entries.filter(entry => entry.group === 'Plecos & suckermouth catfish').length, 525, 'Pleco directory count must match the canonical register');
   assert.ok(entries.some(entry => entry.id === 'pleco-l062' && entry.group === 'Whiptails & twig catfish'), 'L062 must remain in the Whiptails group');
@@ -218,7 +218,7 @@ test('every canonical fish is constructed from the register and receives a photo
   assert.match(app, /<FishPhotoSlot record=\{record\} \/>/);
 });
 
-test('all 831 fish receive the standard 12-category research profile without repeating the field checklist', () => {
+test('all 837 fish receive the standard 12-category research profile without repeating the field checklist', () => {
   const profiles = fs.readFileSync(path.join(root, 'src/data/fish-research-profiles.ts'), 'utf8');
   assert.match(catalogue, /FISH_RESEARCH_PROFILES\[entry\.id\] \|\| \(placement\.subcategory === 'Corydoras & Aspidoras'[\s\S]*?createPendingFishResearchProfile\(entry\.id\)\)/);
   assert.match(catalogue, /researchChecklist: FISH_RESEARCH_CHECKLIST\.map/);
