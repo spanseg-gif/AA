@@ -804,3 +804,14 @@ Added a dedicated **Outstanding Work** navigation entry and Project Progress pag
 - [ ] Build, regression tests, GitHub Pages deployment, live inventory/deployed-commit checks and Chromium verification pending.
 - Special 16-item brackish research round progress: **8/16 researched and added** across Batches 05–07; eight candidates remain.
 - Status: **Implemented not yet verified**. Source module: `src/data/brackish-fish-research-batch-07.ts`.
+
+
+## Brackish fish research batch 14 — 29 December 2026
+
+- **Implemented on branch:** `brackish-fish-batch-14`.
+- Ten fish identities researched and integrated: six new canonical listings and four enriched existing records. Duplicate IDs are checked against the active GitHub register.
+- Ten image candidates assigned with creator, source and licence. Seven are exact-taxon candidates; three are explicitly labelled lookalikes pending authorisation. No candidate is marked user-cleared.
+- Added research-incomplete profiles with all 12 standard sections and ten Feeding subcategories; unknown husbandry details are stated as unverified.
+- Inventory: **837 unique fish**; 800 Freshwater, 106 Brackish, 62 Marine assignments; 968 overlapping memberships; 0 pending water classifications.
+- Regression tests and deployment verification are pending. Do not mark Completed & verified until tests, build, Pages deployment, live inventory and per-fish image rendering pass.
+- Report: `docs/BRACKISH_FISH_RESEARCH_BATCH_14.md`.
