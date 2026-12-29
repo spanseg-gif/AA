@@ -147,10 +147,10 @@ jobs:
             console.log('PASS: Chromium rendered the Aquarium Adventures app shell.');
 
             const photoChecks = [
-              { water: 'Fresh Water', name: 'Freshwater Moray', lookalike: false, illustration: true, ownerConfirmed: true },
-              { water: 'Fresh Water', name: 'Whiptail catfish', lookalike: false, illustration: true, ownerConfirmed: false },
-              { water: 'Fresh Water', name: 'Common whiptail catfish', lookalike: false, illustration: true, ownerConfirmed: false },
-              { water: 'Fresh Water', name: 'Twig catfish (Farlowella group)', lookalike: false, illustration: true, ownerConfirmed: false },
+              { water: 'Fresh Water', searchTerm: 'Gymnothorax polyuranodon', name: 'Freshwater Moray', expectedImage: 'gymnothorax-polyuranodon-20261229081508-828d72fe99.webp', lookalike: false, illustration: true, ownerConfirmed: true },
+              { water: 'Fresh Water', searchTerm: 'Rineloricaria fallax', name: 'Whiptail catfish', expectedImage: 'rineloricaria-fallax-meta-ai.webp', lookalike: false, illustration: true, ownerConfirmed: false },
+              { water: 'Fresh Water', searchTerm: 'Rineloricaria eigenmanni', name: 'Common whiptail catfish', expectedImage: 'common-whiptail-catfish-meta-ai.webp', lookalike: false, illustration: true, ownerConfirmed: false },
+              { water: 'Fresh Water', searchTerm: 'Farlowella spp.', name: 'Twig catfish (Farlowella group)', expectedImage: 'farlowella-twig-catfish-meta-ai.webp', lookalike: false, illustration: true, ownerConfirmed: false },
             ];
             // Global catalogue search must resolve the Moray from a different water section.
             await page.goto('https://spanseg-gif.github.io/AA/', { waitUntil: 'domcontentloaded', timeout: 60000 });
@@ -178,16 +178,18 @@ jobs:
               await page.locator('.nav-item').filter({ hasText: check.water }).first().click();
               await page.locator('.topbar-search').click();
               const search = page.locator('.search-box input[placeholder^="Search all fish"]');
-              await search.fill(check.name);
+              await search.fill(check.searchTerm);
               const row = page.locator('.organism-list-row').filter({ hasText: check.name }).first();
               await row.waitFor({ state: 'visible', timeout: 20000 });
               await row.click();
-              const slot = page.locator('.fish-research-profile .fish-photo-composite').first();
+              const slot = page.locator('.fish-photo-composite .fish-photo-slot').first();
               await slot.waitFor({ state: 'visible', timeout: 20000 });
               const photo = slot.locator('img').first();
               await photo.scrollIntoViewIfNeeded();
               const handle = await photo.elementHandle();
               if (!handle) throw new Error('No photo element for ' + check.name);
+              const imageSrc = await photo.getAttribute('src');
+              if (!imageSrc || !imageSrc.includes(check.expectedImage)) throw new Error('Wrong or missing image mapping for ' + check.name + ': ' + imageSrc);
               await page.waitForFunction(image => image.complete && image.naturalWidth > 0, handle, { timeout: 30000 });
               const note = await slot.locator('.fish-photo-review-note').innerText().catch(() => '');
               if (check.lookalike && !note.includes('Lookalike candidate')) throw new Error('Lookalike warning missing for ' + check.name + ': ' + note);
