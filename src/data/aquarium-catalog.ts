@@ -237,6 +237,16 @@ const existingFishRecordById = new Map(
     .map(record => [record.id, record] as const),
 );
 const registeredFishAliasOverrides: Record<string, string[]> = {
+  'catathyridium-jenynsii': ['Common Freshwater Sole', 'Bearded Paraná Sole', 'Lenguado de Río'],
+  'cyclopsetta-sp-colombia': ['Toothed Flounder', 'Cyclopsetta sp. Colombia'],
+  'datnioides-campbelli': ['New Guinea Datnoid', 'Irian Tigerfish', 'Papua Tigerfish'],
+  'datnioides-microlepis': ['Finescale Tigerfish', 'Indonesian Tigerfish', 'Datnoid'],
+  'datnioides-undecimradiatus': ['Mekong Tigerfish', 'Coius undecimradiatus'],
+  'epinephelus-lanceolatus': ['Queensland Grouper', 'Brindlebass'],
+  'megalops-atlanticus': ['Tarpon', 'Grand-écaille'],
+  'omobranchus-zebra': ['Zebra Oyster-blenny'],
+  'platycephalus-indicus': ['Indian Flathead'],
+  'gymnothorax-polyuranodon': ['Manytoothed Moray', 'Spotted Freshwater Moray'],
   'mugilogobius-tigrinus': ['Tiger Goby', 'Tiger Dwarf Goby'],
   'mangarinus-waterousi': ['Chiseltooth Goby', 'Bia'],
   'butis-koilomatodon': ['Mud Gudgeon'],
