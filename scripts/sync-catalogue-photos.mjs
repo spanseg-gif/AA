@@ -33,7 +33,7 @@ function imageType(b){
 function canonicalIds(md){
  const a=md.indexOf('## Complete fish inventory'),z=md.indexOf('## Verification status',a),tick=String.fromCharCode(96);
  if(a<0||z<=a)throw Error('Canonical inventory section not found.');
- return new Set(md.slice(a,z).split('\n').filter(x=>x.startsWith(tick)&&x.endsWith(tick)).map(x=>x.slice(1,-1)));
+ return new Set([...md.slice(a,z).matchAll(/`([a-z0-9][a-z0-9-]*)`/gi)].map(match=>match[1]));
 }
 async function main(){
  const r=await fetch(URL_BASE+'/rest/v1/catalogue_image_overrides?select=*&sync_status=eq.pending&order=updated_at.asc',{headers:{apikey:KEY,Authorization:'Bearer '+KEY}});
