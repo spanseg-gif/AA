@@ -158,7 +158,7 @@ export const BRACKISH_FISH_RESEARCH_BATCH_15: Record<string, FishResearchProfile
       { label: 'Frontiers — Remaining populations and conservation genetics of the estuarine pipefish', url: 'https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2021.756595/full' },
       { label: 'IUCN Seahorse, Pipefish and Seadragon Specialist Group — South African syngnathid conservation', url: 'https://iucn-seahorse.squarespace.com/s/South-African-Syngnathid-legislation-document-6e2d.pdf' }
     ]
-  }, 'Species-specific live-prey requirements are not adequately established; do not prescribe a generic prepared diet.', 'Pipefishes are visual feeders; food must be small, live and recognised by the individual. A validated captive feeding method is unavailable.', 'No community tankmates or competition advice can make collection/stocking appropriate for this Endangered endemic.')),
+  }, feeding('Species-specific live-prey requirements are not adequately established; do not prescribe a generic prepared diet.', 'Pipefishes are visual feeders; food must be small, live and recognised by the individual. A validated captive feeding method is unavailable.', 'No community tankmates or competition advice can make collection/stocking appropriate for this Endangered endemic.')),
 
   'monodactylus-falciformis': profile({
     id: 'monodactylus-falciformis', reviewedOn: '2026-12-29',
@@ -179,7 +179,7 @@ export const BRACKISH_FISH_RESEARCH_BATCH_15: Record<string, FishResearchProfile
       { label: 'FishBase — Monodactylus falciformis', url: 'https://www.fishbase.se/Fieldguide/FieldGuideSummary.php?c_code=710&genusname=Monodactylus&speciesname=falciformis' },
       { label: 'Two Oceans Aquarium — Cape moony', url: 'https://www.aquarium.co.za/animals/cape-moony-oval-moony' }
     ]
-  }, 'Shrimp and small crabs are documented foods. Captive diet balance and prepared-food acceptance need further research.', 'Offer suitable foods in the water column and observe all shoal members; do not assume a juvenile accepts the same foods as an adult.', 'Small fish and ornamental shrimp may be prey; adult salinity and size requirements make routine mixed-community advice inappropriate.')),
+  }, feeding('Shrimp and small crabs are documented foods. Captive diet balance and prepared-food acceptance need further research.', 'Offer suitable foods in the water column and observe all shoal members; do not assume a juvenile accepts the same foods as an adult.', 'Small fish and ornamental shrimp may be prey; adult salinity and size requirements make routine mixed-community advice inappropriate.')),
 
   'galeichthys-feliceps': profile({
     id: 'galeichthys-feliceps', reviewedOn: '2026-12-29',
@@ -199,7 +199,7 @@ export const BRACKISH_FISH_RESEARCH_BATCH_15: Record<string, FishResearchProfile
       { label: 'FishBase — Galeichthys feliceps', url: 'https://www.fishbase.org/FieldGuide/FieldGuideSummary.php?GenusName=Galeichthys&SpeciesName=feliceps&pda=1&sps=' },
       { label: 'Two Oceans Aquarium — White sea catfish', url: 'https://www.aquarium.co.za/animals/white-sea-catfish' }
     ]
-  }, 'Benthic crustaceans, polychaetes, molluscs and fish are documented prey; juveniles also take amphipods, small crustaceans and insect larvae.', 'Forages over sandy and muddy bottoms; no captive ration or prepared-food acceptance is verified.', 'Large shoaling predator with venomous spines; not appropriate for a community feeding arrangement.')),
+  }, feeding('Benthic crustaceans, polychaetes, molluscs and fish are documented prey; juveniles also take amphipods, small crustaceans and insect larvae.', 'Forages over sandy and muddy bottoms; no captive ration or prepared-food acceptance is verified.', 'Large shoaling predator with venomous spines; not appropriate for a community feeding arrangement.')),
 
   'chelon-richardsonii': profile({
     id: 'chelon-richardsonii', reviewedOn: '2026-12-29',
@@ -239,7 +239,7 @@ export const BRACKISH_FISH_RESEARCH_BATCH_15: Record<string, FishResearchProfile
       { label: 'SANBI Biodiversity Advisor — Liza tricuspidens', url: 'https://biodiversityadvisor.sanbi.org/search/detail/78122' },
       { label: 'FishBase — Liza tricuspidens', url: 'https://biodiversityadvisor.sanbi.org/search/detail/78122' }
     ]
-  }, 'Filamentous algae, macrophyte material, epiphytic diatoms and foraminiferans are documented estuarine foods; marine fish also consume isopods and polychaetes.', 'Feeds on a mix of attached plant/algal material and small invertebrates; a validated captive feeding method is unavailable.', 'Do not add to an ordinary community aquarium; adult size and diet requirements remain unresolved.')),
+  }, feeding('Filamentous algae, macrophyte material, epiphytic diatoms and foraminiferans are documented estuarine foods; marine fish also consume isopods and polychaetes.', 'Feeds on a mix of attached plant/algal material and small invertebrates; a validated captive feeding method is unavailable.', 'Do not add to an ordinary community aquarium; adult size and diet requirements remain unresolved.')),
 
   'gerres-methueni': profile({
     id: 'gerres-methueni', reviewedOn: '2026-12-29',
@@ -260,7 +260,7 @@ export const BRACKISH_FISH_RESEARCH_BATCH_15: Record<string, FishResearchProfile
       { label: 'FishBase — Gerres methueni', url: 'https://www.fishbase.org/FieldGuide/FieldGuideSummary.php?GenusName=Gerres&SpeciesName=methueni&print=&sps=' },
       { label: 'SAIAB — Gerreidae feeding ecology', url: 'https://saiab.ac.za/wp-content/uploads/2024/03/Smithiana-Monograph-No.-4-updated-2024.pdf#page=167' }
     ]
-  }, 'Invertebrates are documented foods; early juveniles mainly consume copepods, while larger fish capture benthic prey with a protrusible jaw.', 'A specialised suction-feeding mechanism is described; captive prepared-food acceptance and ration are unknown.', 'A shoaling estuarine/coastal fish; no safe home-community feeding or tankmate arrangement is established.')),
+  }, feeding('Invertebrates are documented foods; early juveniles mainly consume copepods, while larger fish capture benthic prey with a protrusible jaw.', 'A specialised suction-feeding mechanism is described; captive prepared-food acceptance and ration are unknown.', 'A shoaling estuarine/coastal fish; no safe home-community feeding or tankmate arrangement is established.')),
 
   'pomadasys-commersonnii': profile({
     id: 'pomadasys-commersonnii', reviewedOn: '2026-12-29',
@@ -281,7 +281,7 @@ export const BRACKISH_FISH_RESEARCH_BATCH_15: Record<string, FishResearchProfile
       { label: 'DFFE — Aquaculture Yearbook, spotted grunter life stages and feeding', url: 'https://www.dffe.gov.za/sites/default/files/reports/research/fisheries/aquacultureyearbook2017.pdf#page=99' },
       { label: 'Lower Breede River Conservancy — Spotted grunter and estuary dependence', url: 'https://breede-river.org/2024/06/spotted-grunter/' }
     ]
-  }, 'Fish, crustaceans and molluscs are documented adult prey. Juveniles consume zooplankton, amphipods, sand prawns, bivalve siphons and polychaetes.', 'Feeding position and prey vary with life stage; a validated prepared-food schedule is not established.', 'Predatory diet and adult life cycle make small fish and ornamental invertebrates unsafe tankmates.')),
+  }, feeding('Fish, crustaceans and molluscs are documented adult prey. Juveniles consume zooplankton, amphipods, sand prawns, bivalve siphons and polychaetes.', 'Feeding position and prey vary with life stage; a validated prepared-food schedule is not established.', 'Predatory diet and adult life cycle make small fish and ornamental invertebrates unsafe tankmates.')),
 
   'rhabdosargus-holubi': profile({
     id: 'rhabdosargus-holubi', reviewedOn: '2026-12-29',
@@ -302,7 +302,7 @@ export const BRACKISH_FISH_RESEARCH_BATCH_15: Record<string, FishResearchProfile
       { label: 'FishBase — Rhabdosargus holubi', url: 'https://www.fishbase.org/FieldGuide/FieldGuideSummary.php?GenusName=Rhabdosargus&SpeciesName=holubi&pda=1&sps=' },
       { label: 'Reef Life Survey — Cape stumpnose', url: 'https://reeflife.org/species/rhabdosargus-holubi/' }
     ]
-  }, 'Adults consume echinoderms, crustaceans, molluscs, barnacles, bryozoans and polychaetes. Juvenile grazing involves algae/seagrass surfaces and epiphytic organisms.', 'Benthic feeding is documented; no captive prepared-food balance or ration has been verified.', 'Large adult size and juvenile nursery ecology make routine community stocking inappropriate.')),
+  }, feeding('Adults consume echinoderms, crustaceans, molluscs, barnacles, bryozoans and polychaetes. Juvenile grazing involves algae/seagrass surfaces and epiphytic organisms.', 'Benthic feeding is documented; no captive prepared-food balance or ration has been verified.', 'Large adult size and juvenile nursery ecology make routine community stocking inappropriate.')),
 
   'acanthopagrus-berda': profile({
     id: 'acanthopagrus-berda', reviewedOn: '2026-12-29',
