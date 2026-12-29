@@ -3023,5 +3023,15 @@
     "imageMatchType": "exact",
     "imageReviewedAt": "2026-12-29",
     "imageNotes": "Exact fish match confirmed by the Aquarium Adventures project owner. Exact species match confirmed by the Aquarium Adventures project owner. GitHub file: /AA/images/catalogue/user-uploads/melanotaenia-boesemani-20261229081508-69dcca5f7c.webp"
+  },
+  "phenacogrammus-interruptus": {
+    "imageUrl": "/AA/images/catalogue/user-uploads/phenacogrammus-interruptus-20261229084238-7902e3be72.webp",
+    "imageSourceUrl": "https://spanseg-gif.github.io/AA/images/catalogue/user-uploads/phenacogrammus-interruptus-20261229084238-7902e3be72.webp",
+    "imageCredit": "AA",
+    "imageLicense": "User-owned photograph — permission granted for Aquarium Adventures",
+    "imageStatus": "generated_ai_user_confirmed_exact",
+    "imageMatchType": "exact",
+    "imageReviewedAt": "2026-12-29",
+    "imageNotes": "Exact species match confirmed by the Aquarium Adventures project owner. GitHub file: /AA/images/catalogue/user-uploads/phenacogrammus-interruptus-20261229084238-7902e3be72.webp"
   }
 }
