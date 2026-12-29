@@ -236,7 +236,7 @@ function CandidateResearchCard({ candidate, compact = false, onOpen }: { candida
       <span><strong>{candidate.commonName}</strong></span><ChevronRight size={18}/>
     </button>
   );
-  if (candidate.category === 'Fish') return <div className="fish-detail-blank" style={{ minHeight: '65vh', background: '#fff', width: '100%' }} aria-label="Blank fish profile" />;
+  if (candidate.category === 'Fish') return <div className="fish-detail-blank" style={{ minHeight: '65vh', background: '#fff', width: '100%' }} aria-label={'Fish profile for ' + candidate.commonName}><FishPhotoSlot record={candidate as unknown as CanonicalCatalogueRecord & { imageNotes?: string; imageStatus?: string }} /></div>;
   return (
     <article className="candidate-research-card organism-directory-card">
       <span className="candidate-status">CATALOGUE ENTRY · UNDER REVIEW</span>
