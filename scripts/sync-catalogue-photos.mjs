@@ -63,8 +63,8 @@ async function main(){
    const url=SITE+'images/catalogue/user-uploads/'+name;
    const web='/AA/images/catalogue/user-uploads/'+name;
    const prev=registry[row.fish_id]||{};
-   const status=row.image_kind==='ai_generated'?'generated_ai_pending_visual_review':row.match_type==='lookalike'?'lookalike_pending_authorisation':'needs_review';
-   registry[row.fish_id]={...prev,imageUrl:web,imageSourceUrl:row.source_url||url,imageCredit:row.attribution,imageLicense:row.licence_name,imageStatus:status,imageMatchType:row.match_type,imageReviewedAt:new Date().toISOString().slice(0,10),imageNotes:[row.notes||'','Administrator photo upload; visual identity and clarity review remain provisional.','GitHub file: '+web].filter(Boolean).join(' ')};
+   const status=row.match_type==='exact'?(row.image_kind==='ai_generated'?'generated_ai_user_confirmed_exact':'user_confirmed_exact'):row.image_kind==='ai_generated'?'generated_ai_pending_visual_review':'lookalike_pending_authorisation';
+   registry[row.fish_id]={...prev,imageUrl:web,imageSourceUrl:row.source_url||url,imageCredit:row.attribution,imageLicense:row.licence_name,imageStatus:status,imageMatchType:row.match_type,imageReviewedAt:new Date().toISOString().slice(0,10),imageNotes:[row.notes||'',row.match_type==='exact'?'Exact species match confirmed by the Aquarium Adventures project owner.':'Lookalike image; owner confirmation required before exact-match use.','GitHub file: '+web].filter(Boolean).join(' ')};
    await mkdir(path.dirname(file),{recursive:true});await writeFile(file,bytes);
    ready.push({row,file,url,web,sha});console.log('Prepared '+row.common_name+' ('+row.fish_id+').');
   }catch(e){bad.push({row,error:e.message||String(e)});console.error('Rejected '+row.fish_id+': '+(e.message||e));}
@@ -78,11 +78,11 @@ async function main(){
   run('git',['commit','-m','Sync '+ready.length+' uploaded catalogue photo(s)']);run('git',['push','origin','main']);
  }
  const sha=run('git',['rev-parse','HEAD']);
- run('gh',['workflow','run','deploy.yml','--ref','main']);
+ // The push above already starts the deployment workflow. Do not dispatch a second overlapping deployment.
  let deploy=null;
  for(let i=0;i<180;i++){
-  const runs=JSON.parse(run('gh',['run','list','--workflow','deploy.yml','--branch','main','--json','databaseId,headSha,status,conclusion','--limit','20']));
-  deploy=runs.find(x=>x.headSha===sha);
+  const runs=JSON.parse(run('gh',['run','list','--workflow','deploy.yml','--branch','main','--event','push','--json','databaseId,headSha,status,conclusion,event','--limit','30']));
+  deploy=runs.find(x=>x.headSha===sha&&x.event==='push');
   if(deploy?.status==='completed')break;
   await new Promise(r=>setTimeout(r,10000));
  }
