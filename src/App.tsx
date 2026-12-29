@@ -166,11 +166,9 @@ type CatalogueImageOverride = {
 
 function withImageOverride(record: CanonicalCatalogueRecord, override?: CatalogueImageOverride): CanonicalCatalogueRecord & { imageNotes?: string; imageStatus?: string } {
   if (override) {
-    const imageStatus = override.image_kind === 'ai_generated'
-      ? 'generated_ai_pending_visual_review'
-      : override.match_type === 'lookalike'
-        ? 'lookalike_pending_authorisation'
-        : 'needs_review';
+    const imageStatus = override.match_type === 'exact'
+      ? override.image_kind === 'ai_generated' ? 'generated_ai_user_confirmed_exact' : 'user_confirmed_exact'
+      : override.image_kind === 'ai_generated' ? 'generated_ai_pending_visual_review' : 'lookalike_pending_authorisation';
     return {
       ...record,
       imageUrl: override.public_url,
