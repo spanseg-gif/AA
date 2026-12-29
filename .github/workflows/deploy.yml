@@ -159,7 +159,7 @@ jobs:
             await morayResult.waitFor({ state: 'visible', timeout: 20000 });
             if (!(await morayResult.innerText()).includes('Browse under Freshwater')) throw new Error('Freshwater Moray search result does not show its primary freshwater location.');
             await morayResult.click();
-            await page.locator('.fish-research-profile .fish-photo-slot').waitFor({ state: 'visible', timeout: 20000 });
+            await page.locator('.fish-research-profile').waitFor({ state: 'visible', timeout: 20000 });
             if (!(await page.locator('.nav-item.selected').innerText()).includes('Fresh Water')) throw new Error('Moray search result did not open in Fresh Water.');
             console.log('PASS: Moray eel search from Brackish Water opens the single Fresh Water catalogue entry.');
 
@@ -179,7 +179,7 @@ jobs:
               const row = page.locator('.organism-list-row').filter({ hasText: check.name }).first();
               await row.waitFor({ state: 'visible', timeout: 20000 });
               await row.click();
-              const slot = page.locator('.fish-research-profile .fish-photo-slot').first();
+              const slot = page.locator('.fish-research-profile .fish-photo-composite').first();
               await slot.waitFor({ state: 'visible', timeout: 20000 });
               const photo = slot.locator('img').first();
               await photo.scrollIntoViewIfNeeded();
