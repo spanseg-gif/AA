@@ -891,3 +891,14 @@ Added a dedicated **Outstanding Work** navigation entry and Project Progress pag
 - Ran a rolled-back database guard test: five additional photo rows were accepted and a sixth was rejected; no test rows were retained.
 - The Supabase Edge Function is at version 3. The additional-photo sync path has not yet been exercised with a real upload.
 - **Status:** Database limit, regression suite and production build verified. PR #85 remains draft and unmerged. Live deployment and visual/browser checks are still outstanding.
+
+
+## 29 December 2026 — Fish photo collage merged; push deployment retry
+
+- [x] Merged PR [#85](https://github.com/spanseg-gif/AA/pull/85) to `main` as squash commit `459bfd3064daa5820735c7c7aa52c7a71f57dc8e`.
+- [x] PR verification passed: 44/44 regression tests, TypeScript checking and Vite production build (Actions run [#39](https://github.com/spanseg-gif/AA/actions/runs/52491143934)); the PR's source-validation/build workflow also passed.
+- [x] Supabase additional-photo table and five-additional-photo database guard are deployed; rolled-back limit test confirmed the sixth additional photo is rejected.
+- [x] Sync-status Edge Function version 3 is deployed with GitHub OIDC restrictions retained; sync worker changes are merged to main.
+- [ ] The merged-PR Pages deployment workflow [#2242](https://github.com/spanseg-gif/AA/actions/runs/52491485424) ended in `startup_failure` before creating any jobs. This is not a build or test failure; no live deployment is claimed from that run.
+- [ ] This status-register push requests a fresh main-branch build, Pages deployment and live verification. The additional-photo sync path still needs a real uploaded image tested end-to-end.
+- **Status:** Implemented and merged; PR tests/build passed; live Pages deployment and end-to-end photo-sync verification pending.
