@@ -2915,16 +2915,16 @@
     "imageNotes": "Fish Wiki identifies this iNaturalist photograph as Catathyridium jenynsii and credits facundo cortondo under CC BY 4.0. The photograph shows several specimens held in a gloved hand rather than a natural habitat; retain as an exact-identity provisional candidate, not a final presentation-quality image."
   },
   "cyclopsetta-sp-colombia": {
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Flatfish,_no_id_(47040853344).jpg?width=900",
-    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Flatfish,_no_id_(47040853344).jpg",
-    "imageCredit": "Rickard Zerpe",
-    "imageLicense": "CC BY 2.0",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Flatfish_(82546).jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Flatfish_(82546).jpg",
+    "imageCredit": "Kavana V Nayak",
+    "imageLicense": "CC BY-SA 4.0",
     "imageStatus": "lookalike_pending_authorisation",
     "imageReviewedAt": "2026-12-29",
     "imageMatchType": "lookalike",
     "imageTargetId": "cyclopsetta-sp-colombia",
     "imageTargetScientificName": "Cyclopsetta sp. \"Colombia\"",
-    "imageNotes": "The photograph is an unidentified flatfish from Raja Ampat, not Cyclopsetta sp. \"Colombia\". It is a broad flatfish-form comparison only. Keep the visible lookalike label; do not present it as the target fish. The exact Atlas photographs are copyrighted by Frank Schäfer/Aquarium Glaser and are only used on Atlas with permission, so they were not copied."
+    "imageNotes": "The photograph is captioned only as 'flatfish' and is not identified as Cyclopsetta sp. \"Colombia\". It is a flatfish-form comparison candidate only. Keep the visible lookalike label; do not present it as the target fish. The exact Atlas photographs are copyrighted by Frank Schäfer/Aquarium Glaser and are only used on Atlas with permission, so they were not copied."
   },
   "datnioides-microlepis": {
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Datnioides_microlepis_Natural_History_Museum_University_of_Pisa.jpg?width=900",
