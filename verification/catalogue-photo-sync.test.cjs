@@ -12,5 +12,5 @@ test('upload panels poll and report automatic processing',()=>{assert.match(a,/A
 
 test('photo selector covers the full canonical fish catalogue and excludes Freshwater moray',()=>{const options=fs.readFileSync('src/data/fish-image-replacement-options.ts','utf8');assert.match(options,/FISH_CATALOGUE_RECORDS/);assert.match(options,/record\.mainCategory === 'Fish'/);assert.match(options,/record\.id !== 'gymnothorax-polyuranodon'/);assert.doesNotMatch(options,/slice\(0,\s*50\)/);});
 
-test('stale photo uploads outside the canonical fish inventory are skipped safely',()=>{assert.match(s,/queuedRows\.filter\(row=>ids\.has\(row\.fish_id\)\)/);assert.match(s,/queue records retained/);});
+test('canonical fish IDs are extracted from Markdown inventory rows before queue filtering',()=>{assert.match(s,/matchAll\(\/[`]/);assert.match(s,/queuedRows\.filter\(row=>ids\.has\(row\.fish_id\)\)/);assert.match(s,/queue records retained/);});
 test('fish research detail pages render the attributed photo slot',()=>{assert.match(app,/FishPhotoSlot record=\{candidate as unknown as CanonicalCatalogueRecord/);assert.match(app,/fish-detail-blank/);});
