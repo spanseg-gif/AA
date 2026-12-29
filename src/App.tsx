@@ -914,7 +914,7 @@ function App() {
                             {displayedFishGroupRecords.map(record => selectedOrganism?.kind === 'catalogue' ? (
                               <article className="candidate-research-card organism-directory-card fish-research-profile" key={record.id}>
                                 <button type="button" className="back-button" onClick={() => setSelectedOrganism(null)}><ArrowLeft size={15}/> Back to {activeDirectoryGroup}</button>
-                                <FishPhotoSlot record={record} />
+                                <FishPhotoSlot record={record} caption={FISH_APPEARANCE_PROFILES[record.id]?.primaryImageCaption} />
                                 <FishPhotoUploadPanel record={withImageOverride(record, imageOverrides[record.id])} />
                                 <h3>{record.commonName}</h3>
                                 {record.scientificName && <em className="fish-detail-scientific-name">{record.scientificName}</em>}
