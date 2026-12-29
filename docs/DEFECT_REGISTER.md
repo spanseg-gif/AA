@@ -86,3 +86,6 @@ DEF-020 is therefore not “source mapping unused” anymore. Keep it open pendi
 - Added a narrow-screen flex-column layout for `.add-inhabitant-check`, forcing the label/select and button to full available width and allowing button text to wrap.
 - Acceptance: selector and button align to common content edges and remain fully visible at 320/360/390/430 CSS px; plants editor below remains in bounds; desktop layout remains intact.
 - **Status:** screenshot-specific correction committed; build/deploy/live-browser verification pending.
+
+
+| DEF-021 | Multi-habitat fish can appear in several water-type directories, making the main browsing location unclear; the AI Search page did not provide instant catalogue-wide name lookup and depended on sign-in for AI search. | Add an explicit primary browsing water type where reviewed; retain secondary habitat facts in the species record; add instant local search across all canonical fish records and aliases regardless of the currently open water section; open the matching record directly in its primary directory. | CODE FIX COMMITTED — automated and live verification pending |
