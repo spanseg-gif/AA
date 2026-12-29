@@ -827,3 +827,17 @@ Added a dedicated **Outstanding Work** navigation entry and Project Progress pag
 - The genus-level *Brachygobius* placeholder is explicitly Not assessed and cannot drive species-specific compatibility advice.
 - No images were uploaded or assigned because no exact-identity image with verified reuse permission was cleared in this batch.
 - **Status:** Implemented on branch; regression tests, build, deployment and live verification not yet complete.
+
+
+## 29 December 2026 — Fish appearance, sex and variety catalogue foundation
+
+- Added a reusable species appearance profile structure, separate from the primary species image and from species identity.
+- Applied initial appearance research to Guppy (*Poecilia reticulata*), Zebra Danio (*Danio rerio*) and Congo Tetra (*Phenacogrammus interruptus*).
+- Guppy: added male/female differences, juvenile sexing caution and representative overlapping tail-shape, pattern and colour groups. The existing female example photograph is captioned; no extra guppy variety photographs were invented or added.
+- Zebra Danio: added adult sex differences, juvenile sexing caution, ordinary selectively bred forms and a separate genetically modified fluorescent GloFish® line explanation. No additional variant photos are registered.
+- Congo Tetra: added adult male/female differences, the albino colour form and a new research-incomplete canonical profile with sourced size, water, group, breeding and care information. No Congo Tetra photos are registered.
+- Additional image galleries are data-driven and render only actual assets with source, credit, licence and an allowed display status. No empty image slots, placeholder cards or substitute photos are rendered.
+- Existing species IDs and water-type navigation are unchanged. No new fish species or catalogue rows were added.
+- Regression coverage added in `verification/fish-appearance-variety.test.cjs` and included in `npm test`.
+- **Status:** Implemented not yet verified. Type-check, production build, test suite, PR workflow, Pages deployment, live rendering and mobile/desktop checks are still required before marking Completed & verified.
+- Working branch: `fish-appearance-variety-system`.
