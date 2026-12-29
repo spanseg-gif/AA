@@ -275,3 +275,11 @@ Source inspection confirms the current Fresh Water fish-directory branch renders
 - [ ] Guide warns that species may change salinity requirements with age and that plants/invertebrates/tankmates need individual suitability checks.
 - [ ] Local Wazeer's listing exceptions are explained: Arrowhead Puffer and Dwarf Pea Puffer are identified on the source page as freshwater, despite appearing in its brackish category.
 - [ ] Mobile and desktop layouts keep the three water-type explanations readable and brackish setup steps accessible under My Aquarium → Beginner Tank.
+
+### CAT-012 — Freshwater-first primary browse placement
+
+- For every fish whose authoritative water-type evidence includes Freshwater, Freshwater is its primary browse location.
+- Any supported Brackish or Marine tolerance remains visible in the fish profile/canonical habitat data.
+- Secondary habitat tolerance does not automatically create another directory listing.
+- Fish without supported Freshwater suitability are not moved into Freshwater by assumption; retain evidence-led Brackish/Marine placement or flag uncertain assignment for research.
+- Fish identity and total catalogue inventory remain unchanged by browse-placement changes.
