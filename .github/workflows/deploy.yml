@@ -6,7 +6,9 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
-  pull_request:
+  # Use the trusted base-branch context after a PR merge so the Pages environment
+  # sees refs/heads/main; never check out or execute an unmerged PR head here.
+  pull_request_target:
     types: [closed]
     branches: [main]
 
