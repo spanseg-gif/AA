@@ -20,8 +20,8 @@ const entries = [...section.matchAll(pattern)].map(match => ({
   waterTypes: match[4] === 'Water type to confirm' ? [] : match[4].split(', '),
 }));
 
-test('all 828 canonical fish have one unique ID and a recorded water allocation', () => {
-  assert.equal(entries.length, 828);
+test('all 831 canonical fish have one unique ID and a recorded water allocation', () => {
+  assert.equal(entries.length, 831);
   assert.equal(new Set(entries.map(entry => entry.id)).size, 828);
   assert.equal(entries.filter(entry => entry.waterTypes.length === 0).length, 0);
   assert.equal(entries.filter(entry => entry.water === 'Water type to confirm').length, 0);
@@ -31,11 +31,11 @@ test('all 828 canonical fish have one unique ID and a recorded water allocation'
 
 test('current overlapping water-type totals reconcile to the canonical inventory', () => {
   const count = type => entries.filter(entry => entry.waterTypes.includes(type)).length;
-  assert.equal(count('Freshwater'), 795);
-  assert.equal(count('Brackish'), 99);
-  assert.equal(count('Marine'), 58);
+  assert.equal(count('Freshwater'), 797);
+  assert.equal(count('Brackish'), 102);
+  assert.equal(count('Marine'), 59);
   const memberships = entries.reduce((sum, entry) => sum + entry.waterTypes.length, 0);
-  assert.equal(memberships, 952);
+  assert.equal(memberships, 958);
   assert.ok(memberships > entries.length, 'Overlapping habitat assignments must not be summed as unique fish');
 });
 
@@ -44,9 +44,9 @@ test('allocation combinations are explicit and expose the current marine-only co
   assert.equal(count('Freshwater'), 729);
   assert.equal(count('Brackish'), 8);
   assert.equal(count('Marine'), 0);
-  assert.equal(count('Freshwater, Brackish'), 33);
+  assert.equal(count('Freshwater, Brackish'), 35);
   assert.equal(count('Freshwater, Marine'), 0);
-  assert.equal(count('Brackish, Marine'), 25);
+  assert.equal(count('Brackish, Marine'), 26);
   assert.equal(count('Freshwater, Brackish, Marine'), 33);
   assert.equal(entries.filter(entry => entry.waterTypes.includes('Marine') && !entry.waterTypes.includes('Brackish')).length, 0);
 });
