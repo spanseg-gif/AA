@@ -886,6 +886,8 @@ Added a dedicated **Outstanding Work** navigation entry and Project Progress pag
 
 - GitHub Actions run [#26](https://github.com/spanseg-gif/AA/actions/runs/52490905113) passed all regression tests and the TypeScript/Vite production build on commit `111940de28cec594cbbaa7b647a3c14459010666`.
 - That run included the new multi-photo schema, sync-routing and collage tests. The previous failing appearance-slot test was updated to match the composite gallery fallback.
-- A subsequent refinement corrected the two-photo versus three-to-six-photo layout breakpoints. The latest source commit is `4258e514e0ac2ee486fc154cc5f3f6d7510353a4`; Actions run [#32](https://github.com/spanseg-gif/AA/actions/runs/52491012198) is queued and must pass before merge.
+- Corrected the layout breakpoints so one image is large, two images sit side by side, and three to six images use a large primary image with a compact two-column supporting collage.
+- Latest source checkpoint: `2531dedc5ea984028bb21514d3f8b96e2ee751a7`. GitHub Actions run [#39](https://github.com/spanseg-gif/AA/actions/runs/52491143934) passed **44/44 regression tests**, TypeScript checking and the Vite production build.
+- Ran a rolled-back database guard test: five additional photo rows were accepted and a sixth was rejected; no test rows were retained.
 - The Supabase Edge Function is at version 3. The additional-photo sync path has not yet been exercised with a real upload.
-- **Status:** Tests/build passed on the preceding implementation commit; latest layout refinement pending verification. PR #85 remains draft and unmerged. No live AA deployment is claimed.
+- **Status:** Database limit, regression suite and production build verified. PR #85 remains draft and unmerged. Live deployment and visual/browser checks are still outstanding.
