@@ -25,7 +25,7 @@ const entries = [...section.matchAll(pattern)].map(match => ({
 
 test('all 831 canonical fish have one unique ID and a recorded water allocation', () => {
   assert.equal(entries.length, 831);
-  assert.equal(new Set(entries.map(entry => entry.id)).size, 828);
+  assert.equal(new Set(entries.map(entry => entry.id)).size, 831);
   assert.equal(entries.filter(entry => entry.waterTypes.length === 0).length, 0);
   assert.equal(entries.filter(entry => entry.water === 'Water type to confirm').length, 0);
   assert.match(catalogue, /waterTypes: entry\.waterTypes/);
