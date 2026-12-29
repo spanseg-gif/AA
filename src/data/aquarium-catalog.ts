@@ -42,6 +42,8 @@ export interface CanonicalCatalogueRecord {
   scientificName?: string;
   aliases: string[];
   waterTypes: string[];
+  /** Preferred browsing location; secondary habitat records remain in waterTypes. */
+  primaryWaterType?: string;
   summary: string;
   imageUrl?: string;
   imageSourceUrl?: string;
@@ -246,7 +248,7 @@ const registeredFishAliasOverrides: Record<string, string[]> = {
   'megalops-atlanticus': ['Tarpon', 'Grand-écaille'],
   'omobranchus-zebra': ['Zebra Oyster-blenny'],
   'platycephalus-indicus': ['Indian Flathead'],
-  'gymnothorax-polyuranodon': ['Manytoothed Moray', 'Spotted Freshwater Moray'],
+  'gymnothorax-polyuranodon': ['Manytoothed Moray', 'Spotted Freshwater Moray', 'Moray eel', 'Freshwater moray eel', 'Freshwater eel', 'Murray eel'], 
   'mugilogobius-tigrinus': ['Tiger Goby', 'Tiger Dwarf Goby'],
   'mangarinus-waterousi': ['Chiseltooth Goby', 'Bia'],
   'butis-koilomatodon': ['Mud Gudgeon'],
@@ -481,6 +483,7 @@ const registeredFishRecords: CanonicalCatalogueRecord[] = fishRegisterEntries.ma
     scientificName: entry.scientificName,
     aliases,
     waterTypes: entry.waterTypes,
+    primaryWaterType: entry.id === 'gymnothorax-polyuranodon' ? 'Freshwater' : undefined,
     waterTypeAssignmentPending: entry.waterTypes.length === 0,
     summary: '',
     imageUrl: selectedImage?.imageUrl,
