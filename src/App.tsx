@@ -241,7 +241,7 @@ function FishPhotoSlot({ record, compact = false, caption }: { record: Canonical
     return <span className="fish-photo-slot fish-photo-slot-compact" aria-label={'Photo of ' + displayRecord.commonName}>{photoContent}</span>;
   }
 
-  if (!photoAvailable && !canManage) return <div className="fish-photo-composite"><FishAdditionalPhotoGallery record={record} /></div>;
+  if (!photoAvailable && !canManage) return <div className="fish-photo-composite"><FishAdditionalPhotoGallery record={record} hasPrimary={false} /></div>;
 
   return (
     <div className="fish-photo-composite">
@@ -284,7 +284,7 @@ function FishPhotoSlot({ record, compact = false, caption }: { record: Canonical
         </div>
       )}
     </div>
-    <FishAdditionalPhotoGallery record={record} />
+    <FishAdditionalPhotoGallery record={record} hasPrimary={photoAvailable} />
     </div>
   );
 }
