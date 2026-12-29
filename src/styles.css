@@ -1251,12 +1251,21 @@
   width: 100%;
   align-items: stretch;
 }
-.fish-photo-composite:has(.fish-additional-photo-tile) {
+.fish-photo-composite:has(.fish-additional-gallery.total-2),
+.fish-photo-composite:has(.fish-additional-gallery.total-3),
+.fish-photo-composite:has(.fish-additional-gallery.total-4),
+.fish-photo-composite:has(.fish-additional-gallery.total-5),
+.fish-photo-composite:has(.fish-additional-gallery.total-6) {
   grid-template-columns: repeat(2, minmax(0, 1fr));
 }
-.fish-photo-composite:has(.fish-additional-photo-tile:nth-of-type(2)) .fish-photo-manage-trigger,
-.fish-photo-composite:has(.fish-additional-photo-tile:nth-of-type(2)) .fish-photo-slot,
-.fish-photo-composite:has(.fish-additional-photo-tile:nth-of-type(2)) .fish-photo-add-slot {
+.fish-photo-composite:has(.fish-additional-gallery.total-3) .fish-photo-manage-trigger,
+.fish-photo-composite:has(.fish-additional-gallery.total-3) .fish-photo-slot,
+.fish-photo-composite:has(.fish-additional-gallery.total-4) .fish-photo-manage-trigger,
+.fish-photo-composite:has(.fish-additional-gallery.total-4) .fish-photo-slot,
+.fish-photo-composite:has(.fish-additional-gallery.total-5) .fish-photo-manage-trigger,
+.fish-photo-composite:has(.fish-additional-gallery.total-5) .fish-photo-slot,
+.fish-photo-composite:has(.fish-additional-gallery.total-6) .fish-photo-manage-trigger,
+.fish-photo-composite:has(.fish-additional-gallery.total-6) .fish-photo-slot {
   grid-column: 1 / -1;
 }
 .fish-photo-manager,
