@@ -1240,3 +1240,135 @@
 .fish-photo-upload-dialog>section{margin-top:0!important}
 .fish-photo-upload-dialog .eyebrow{display:none}
 @media(max-width:640px){.fish-photo-dialog-backdrop{align-items:flex-end;padding:8px}.fish-photo-action-dialog{margin-bottom:8px;border-radius:16px}.fish-photo-upload-dialog{max-height:90dvh;padding:10px}.fish-photo-upload-dialog>section{padding:12px!important}.fish-photo-upload-dialog .primary-button{width:100%;justify-content:center}}
+
+
+/* Responsive fish detail photo collage: the main photo stays independent from
+   the catalogue-card thumbnail; additional photos remain separate assets. */
+.fish-photo-composite {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0.65rem;
+  width: 100%;
+  align-items: stretch;
+}
+.fish-photo-composite:has(.fish-additional-photo-tile) {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.fish-photo-composite:has(.fish-additional-photo-tile:nth-of-type(2)) .fish-photo-manage-trigger,
+.fish-photo-composite:has(.fish-additional-photo-tile:nth-of-type(2)) .fish-photo-slot,
+.fish-photo-composite:has(.fish-additional-photo-tile:nth-of-type(2)) .fish-photo-add-slot {
+  grid-column: 1 / -1;
+}
+.fish-photo-manager,
+.fish-additional-gallery,
+.fish-additional-gallery-grid {
+  display: contents;
+}
+.fish-photo-manage-trigger,
+.fish-photo-slot,
+.fish-photo-add-slot,
+.fish-additional-photo-tile {
+  box-sizing: border-box;
+  min-width: 0;
+  width: 100%;
+  margin: 0;
+}
+.fish-photo-manage-trigger,
+.fish-photo-slot,
+.fish-additional-photo-tile {
+  overflow: hidden;
+  border-radius: 14px;
+  background: #eaf3f1;
+}
+.fish-photo-manage-trigger img,
+.fish-photo-slot img,
+.fish-additional-photo-tile img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 132px;
+  max-height: 260px;
+  object-fit: cover;
+}
+.fish-photo-composite:not(:has(.fish-additional-photo-tile)) .fish-photo-manage-trigger img,
+.fish-photo-composite:not(:has(.fish-additional-photo-tile)) .fish-photo-slot img {
+  max-height: 430px;
+}
+.fish-additional-photo-tile {
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  border: 1px solid #d5e4df;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+figure.fish-additional-photo-tile { cursor: default; }
+.fish-additional-photo-tile img { flex: 1; }
+.fish-additional-photo-tile small,
+.fish-additional-photo-tile figcaption {
+  display: block;
+  padding: 6px 8px;
+  font-size: 0.68rem;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+.fish-photo-composite:has(.fish-additional-photo-tile) .fish-photo-manage-trigger img,
+.fish-photo-composite:has(.fish-additional-photo-tile) .fish-photo-slot img {
+  max-height: 320px;
+}
+.fish-additional-gallery-status {
+  grid-column: 1 / -1;
+  margin: 0;
+  font-size: 0.82rem;
+}
+.fish-additional-upload-dialog {
+  width: min(94vw, 560px);
+  max-height: 88vh;
+  overflow-y: auto;
+  padding: 16px;
+  border-radius: 16px;
+  background: #fff;
+  color: #203b35;
+  display: grid;
+  gap: 10px;
+}
+.fish-additional-upload-dialog label {
+  display: grid;
+  gap: 5px;
+  font-size: 0.88rem;
+}
+.fish-additional-upload-dialog input:not([type="checkbox"]),
+.fish-additional-upload-dialog select,
+.fish-additional-upload-dialog textarea {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 40px;
+  padding: 8px;
+  border: 1px solid #cbded8;
+  border-radius: 8px;
+  background: #fff;
+  color: #203b35;
+}
+.fish-additional-upload-dialog input[type="file"] { padding: 6px; }
+.fish-additional-upload-preview {
+  display: block;
+  width: 100%;
+  max-height: 230px;
+  object-fit: contain;
+  border-radius: 10px;
+  background: #edf3f1;
+}
+.fish-additional-rights-confirm {
+  grid-template-columns: auto 1fr !important;
+  align-items: start;
+}
+.fish-additional-rights-confirm input { margin-top: 3px; }
+@media (max-width: 420px) {
+  .fish-photo-composite { gap: 0.45rem; }
+  .fish-additional-photo-tile small,
+  .fish-additional-photo-tile figcaption { font-size: 0.62rem; padding: 5px; }
+  .fish-photo-manage-trigger img,
+  .fish-photo-slot img,
+  .fish-additional-photo-tile img { min-height: 112px; }
+}
