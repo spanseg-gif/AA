@@ -241,7 +241,7 @@ Identity and evidence safeguards:
 
 ## Allocation target
 
-**831 unique fish listings** are recorded below. This complete inventory is the authoritative name-and-placement list for the next research phase; it deliberately contains no care profiles or stocking advice. The application now reads this inventory directly, validates all 831 IDs and common names as unique during the build, and creates one live catalogue entry per register row.
+**837 unique fish listings** are recorded below. This complete inventory is the authoritative name-and-placement list for the research phase; it deliberately separates identity/allocation from the completeness of care profiles. The application reads this inventory directly, validates all 837 IDs and common names as unique during the build, and creates one live catalogue entry per register row.
 
 ## Application allocation rules
 
@@ -252,7 +252,7 @@ Identity and evidence safeguards:
 - Fish detail pages now display structured research where a profile has been added. Unverified fields and open research tasks are shown explicitly; draft profiles do not automatically authorise compatibility or stocking advice.
 - The active application fish collection is built from GitHub-native sources only. No Base44 import is included in the active catalogue.
 
-**Current post-audit register count: 831 rows, 831 unique IDs and 831 unique common-name titles.** The older aggregate water-type and allocation snapshots further below are historical and remain subject to the separate full reconciliation.
+**Current post-audit register count: 837 rows, 837 unique IDs and 837 unique common-name titles.** The older aggregate water-type and allocation snapshots further below are historical and remain subject to the separate full reconciliation.
 
 ## Brackish fish intake and profile batch 09 — 28 December 2026
 
