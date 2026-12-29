@@ -71,6 +71,6 @@ Before batch 14: 831 unique fish; 797 Freshwater, 102 Brackish and 59 Marine ass
 
 After batch 14: **837 unique fish**; **800 Freshwater**, **106 Brackish**, **62 Marine** assignments (**968 overlapping memberships**); **0 pending water classifications**.
 
-The six new fish IDs add three Freshwater-only records, one Brackish-only trade-form record, two Brackish + Marine records, and one all-three-water-types record. Existing identities are enriched without creating duplicates. Water allocations for existing records are unchanged.
+The six new fish IDs add two Freshwater-only records, one Brackish-only trade-form record, two Brackish + Marine records, and one all-three-water-types record. Existing identities are enriched without creating duplicates. Water allocations for existing records are unchanged.
 
 **Status:** Research and source integration implemented on branch `brackish-fish-batch-14`. Regression tests, build, deployed live inventory and per-detail-page image rendering must pass before this batch is marked Completed & verified.
