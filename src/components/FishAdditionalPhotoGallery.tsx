@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useState, type FormEvent } from 'react';
 import { useAuth } from '../auth/AuthContext';
 import { supabase } from '../auth/supabase';
 
@@ -75,7 +75,8 @@ export default function FishAdditionalPhotoGallery({ record }: { record: FishRec
   useEffect(() => {
     const open = (event: Event) => {
       const detail = (event as CustomEvent<string>).detail;
-      if (detail !== record.id || !isAdmin || photos.length >= MAX_ADDITIONAL) return;
+      if (detail !== record.id || !isAdmin) return;
+      if (photos.length >= MAX_ADDITIONAL) { setMessage('This fish already has the maximum of five additional photos.'); return; }
       setActionPhoto(null); setReplacePhoto(null); setUploadOpen(true);
     };
     window.addEventListener('aa-additional-photo-open', open);
@@ -106,7 +107,7 @@ export default function FishAdditionalPhotoGallery({ record }: { record: FishRec
     setFile(next);
   };
 
-  const savePhoto = async (event: React.FormEvent) => {
+  const savePhoto = async (event: FormEvent) => {
     event.preventDefault();
     if (!isAdmin || !user?.email || !file || busy) return;
     if (!credit.trim() || !licence.trim() || !rightsConfirmed) {
@@ -142,8 +143,8 @@ export default function FishAdditionalPhotoGallery({ record }: { record: FishRec
           });
       if (result.error) throw result.error;
       await refresh();
-      setMessage('Photo saved. GitHub processing and live image verification are queued.');
       closeUpload();
+      setMessage('Photo saved. GitHub processing and live image verification are queued.');
     } catch (err) {
       if (uploadedPath) await supabase.storage.from(BUCKET).remove([uploadedPath]);
       setError(err instanceof Error ? err.message : 'The photo could not be saved.');
@@ -167,6 +168,8 @@ export default function FishAdditionalPhotoGallery({ record }: { record: FishRec
   if (!visiblePhotos.length && !isAdmin) return null;
   return (
     <section className="fish-additional-gallery" aria-label={'Additional photographs of ' + record.commonName}>
+      {message && <p role="status" className="fish-additional-gallery-status">{message}</p>}
+      {error && !uploadOpen && <p role="alert" className="fish-additional-gallery-status">{error}</p>}
       {visiblePhotos.length > 0 && (
         <div className={'fish-additional-gallery-grid count-' + visiblePhotos.length}>
           {visiblePhotos.map(photo => (
