@@ -199,68 +199,7 @@ jobs:
               const imageStatus = check.lookalike ? 'lookalike clearly labelled' : check.illustration ? 'AI illustration clearly disclosed' : 'exact-taxon candidate';
               console.log('PASS: ' + check.name + ' detail page rendered its attributed image (' + imageStatus + ').');
             }
-            const batch17Details = [
-  {
-    "name": "Wilson's Mangrovegoby",
-    "scientificName": "Mugilogobius wilsoni"
-  },
-  {
-    "name": "Drain Mangrovegoby",
-    "scientificName": "Mugilogobius rivulus"
-  },
-  {
-    "name": "Beachrock Mangrovegoby",
-    "scientificName": "Mugilogobius littoralis"
-  },
-  {
-    "name": "Blackspot Mangrovegoby",
-    "scientificName": "Mugilogobius stigmaticus"
-  },
-  {
-    "name": "Bluespot Goby",
-    "scientificName": "Pseudogobius olorum"
-  },
-  {
-    "name": "Northern Snubnose Goby",
-    "scientificName": "Pseudogobius aquilonius"
-  },
-  {
-    "name": "Chinstripe Goby",
-    "scientificName": "Stenogobius genivittatus"
-  },
-  {
-    "name": "Speckled Goby",
-    "scientificName": "Redigobius bikolanus"
-  },
-  {
-    "name": "Rhinohorn Goby",
-    "scientificName": "Redigobius balteatus"
-  },
-  {
-    "name": "Spotfin Goby",
-    "scientificName": "Redigobius chrysosoma"
-  },
-  {
-    "name": "Buru Glass Perchlet",
-    "scientificName": "Ambassis buruensis"
-  },
-  {
-    "name": "Banded-tail Glassy Perchlet",
-    "scientificName": "Ambassis urotaenia"
-  },
-  {
-    "name": "Flag-tailed Glass Perchlet",
-    "scientificName": "Ambassis miops"
-  },
-  {
-    "name": "Puntang Goby",
-    "scientificName": "Exyrias puntang"
-  },
-  {
-    "name": "Long-spined Glass Perchlet",
-    "scientificName": "Ambassis interrupta"
-  }
-];
+            const batch17Details = [{"name":"Wilson's Mangrovegoby","scientificName":"Mugilogobius wilsoni"},{"name":"Drain Mangrovegoby","scientificName":"Mugilogobius rivulus"},{"name":"Beachrock Mangrovegoby","scientificName":"Mugilogobius littoralis"},{"name":"Blackspot Mangrovegoby","scientificName":"Mugilogobius stigmaticus"},{"name":"Bluespot Goby","scientificName":"Pseudogobius olorum"},{"name":"Northern Snubnose Goby","scientificName":"Pseudogobius aquilonius"},{"name":"Chinstripe Goby","scientificName":"Stenogobius genivittatus"},{"name":"Speckled Goby","scientificName":"Redigobius bikolanus"},{"name":"Rhinohorn Goby","scientificName":"Redigobius balteatus"},{"name":"Spotfin Goby","scientificName":"Redigobius chrysosoma"},{"name":"Buru Glass Perchlet","scientificName":"Ambassis buruensis"},{"name":"Banded-tail Glassy Perchlet","scientificName":"Ambassis urotaenia"},{"name":"Flag-tailed Glass Perchlet","scientificName":"Ambassis miops"},{"name":"Puntang Goby","scientificName":"Exyrias puntang"},{"name":"Long-spined Glass Perchlet","scientificName":"Ambassis interrupta"}];
             for (const check of batch17Details) {
               await page.goto('https://spanseg-gif.github.io/AA/', { waitUntil: 'domcontentloaded', timeout: 60000 });
               await page.locator('.nav-item').filter({ hasText: 'Brackish Water' }).first().click();
