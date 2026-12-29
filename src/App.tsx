@@ -131,6 +131,9 @@ function CandidateSpeciesPhoto({ candidate }: { candidate: (typeof CATALOGUE_RES
 
 function isCatalogueRecordVisibleInWaterType(record: CanonicalCatalogueRecord, waterType: WaterType | null) {
   if (!waterType) return false;
+  // A fish may have secondary habitat records, but it should have one clear
+  // primary browsing home unless a future reviewed mapping says otherwise.
+  if (record.primaryWaterType) return record.primaryWaterType === waterType;
   if (record.waterTypes.includes(waterType)) return true;
   return record.mainCategory === 'Fish' && record.waterTypeAssignmentPending === true && waterType === 'Freshwater';
 }
@@ -462,6 +465,32 @@ function App() {
     () => categories.filter(item => item.label.toLowerCase().includes(search.toLowerCase())),
     [categories, search],
   );
+  // Catalogue search is local, instant and independent of the currently open
+  // water-type page. It searches every canonical fish record and its aliases.
+  const catalogueSearchResults = useMemo(() => {
+    const query = search.trim().toLocaleLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g, '');
+    if (!query) return [];
+    const tokens = query.split(/\\s+/).filter(Boolean);
+    return FISH_CATALOGUE_RECORDS.filter(record => {
+      const haystack = [record.commonName, record.scientificName || '', ...record.aliases, record.subcategory]
+        .join(' ').toLocaleLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g, '');
+      return tokens.every(token => haystack.includes(token));
+    }).slice(0, 30);
+  }, [search]);
+  const openCatalogueSearchResult = (record: CanonicalCatalogueRecord) => {
+    const targetWaterType = (record.primaryWaterType || record.waterTypes[0] || 'Freshwater') as WaterType;
+    const targetPage: Page = targetWaterType === 'Marine' ? 'Marine Water' : targetWaterType === 'Brackish' ? 'Brackish Water' : 'Fresh Water';
+    setActive(targetPage);
+    setWaterType(null);
+    setSelectedCategory('Fish');
+    setSelectedSubcategory(record.subcategory);
+    setSelectedGroup(null);
+    setSelectedOrganism({ kind: 'catalogue', id: record.id });
+    setSelectedResearchCandidate(null);
+    setDirectorySearch('');
+    setSearch('');
+    setMenuOpen(false);
+  };
   const plantWaterType = currentWaterType === 'Brackish' ? 'Brackish' : 'Freshwater';
   const visiblePlantPreviewRecords = useMemo(() => PLANT_PREVIEW_RECORDS.filter(record => !PLANT_LEGAL_REVIEW_RECORDS.some(flagged => flagged.id === record.id) && record.waterTypes.includes(plantWaterType)), [plantWaterType]);
   const visiblePlantLegalReviewRecords = useMemo(() => PLANT_LEGAL_REVIEW_RECORDS.filter(record => record.waterTypes.includes(plantWaterType)), [plantWaterType]);
@@ -1414,7 +1443,18 @@ function App() {
                 <div className="selection-block">
                   <h2>Search Aquarium Adventures</h2>
                   <p>Common names are primary. Search must also recognise scientific names, synonyms, trade names and spelling variations without creating duplicate species records.</p>
-                  <label className="search-box"><Search size={18} /><input value={search} onChange={event => setSearch(event.target.value)} placeholder="Try a common name, scientific name or aquarium question…" /></label>
+                  <label className="search-box"><Search size={18} /><input value={search} onChange={event => setSearch(event.target.value)} placeholder="Search all fish by common name, scientific name or alias…" /></label>
+                  {search.trim() && <section className="candidate-research-section" aria-live="polite">
+                    <div className="fish-directory-heading"><div><h3>Catalogue matches</h3><p>Search covers every water type. Each fish opens in its primary catalogue location.</p></div><span>{catalogueSearchResults.length} {catalogueSearchResults.length === 1 ? 'match' : 'matches'}</span></div>
+                    <div className="candidate-research-grid">
+                      {catalogueSearchResults.map(record => <button type="button" className="organism-card-open organism-list-row" key={record.id} onClick={() => openCatalogueSearchResult(record)}>
+                        <FishPhotoSlot record={record} compact />
+                        <span className="organism-list-copy"><strong>{record.commonName}</strong><small>{record.scientificName || 'Scientific name not recorded'} · Browse under {record.primaryWaterType || record.waterTypes[0] || 'Water type to confirm'}</small></span>
+                        <ChevronRight size={18}/>
+                      </button>)}
+                      {catalogueSearchResults.length === 0 && <div className="directory-next-level"><h3>No catalogue match</h3><p>Try a common name, scientific name, L-number or known synonym.</p></div>}
+                    </div>
+                  </section>}
                   <div className="ai-search-actions"><button className="primary-button" onClick={() => void runAiSearch()} disabled={aiLoading || !search.trim()}>{aiLoading ? 'Searching…' : 'Search with AI'} <Sparkles size={16}/></button><span>{user ? `Signed in as ${user.email || 'Aquarium Adventures user'}` : 'Sign in to use AI search.'}</span></div>
                   {aiError && <div className="auth-error" role="alert">{aiError}</div>}
                   {aiAnswer && <article className="ai-search-result"><span className="eyebrow">AI-ASSISTED SEARCH · VERIFY BEFORE RELYING</span><p>{aiAnswer}</p>{aiSources.length>0 && <div className="ai-search-sources"><strong>Sources returned by web search</strong>{aiSources.map(source=><a key={source.url} href={source.url} target="_blank" rel="noreferrer">{source.label} ↗</a>)}</div>}</article>}
