@@ -17,7 +17,7 @@ export type FishImageReplacementOption = {
  */
 export const FISH_IMAGE_REPLACEMENT_OPTIONS: FishImageReplacementOption[] =
   FISH_CATALOGUE_RECORDS
-    .filter(record => record.mainCategory === 'Fish')
+    .filter(record => record.mainCategory === 'Fish' && record.id !== 'gymnothorax-polyuranodon')
     .map(record => {
       const category = record.parentSubcategory || record.subcategory;
       const subcategory = record.parentSubcategory ? record.subcategory : '';
