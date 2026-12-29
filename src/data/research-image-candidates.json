@@ -2861,5 +2861,41 @@
     "imageTargetScientificName": "Mesoheros festae",
     "imageReviewedAt": "2026-12-28",
     "imageNotes": "Lookalike only, not an exact species photograph. Commons French caption says 'Cichlidé étendard (Mesoheros festae) ?' with an explicit question mark; image shows two cichlids. Author Tylwyth Eldar; CC BY-SA 4.0. Keep visible lookalike warning; do not present as exact or cleared."
+  },
+  "allenbatrachus-grunniens": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/02/Allenbatrachus_grunniens_-_Grunniens_S%C3%BC%C3%9Fwasser_Kr%C3%B6tenfisch.jpg",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Allenbatrachus_grunniens_-_Grunniens_S%C3%BC%C3%9Fwasser_Kr%C3%B6tenfisch.jpg",
+    "imageCredit": "5snake5",
+    "imageLicense": "CC0 1.0",
+    "imageStatus": "needs_review",
+    "imageMatchType": "exact",
+    "imageTargetId": "allenbatrachus-grunniens",
+    "imageTargetScientificName": "Allenbatrachus grunniens",
+    "imageReviewedAt": "2026-12-29",
+    "imageNotes": "Exact aquarium photograph of Grunting Toadfish (Allenbatrachus grunniens). Wikimedia Commons file page identifies the species, creator 5snake5 and CC0 1.0. Provisional display until the published app confirms that the image URL loads and renders."
+  },
+  "brachirus-panoides": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Feshwater_sole.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Feshwater_sole.jpg",
+    "imageCredit": "Phoebus 28",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageStatus": "needs_review",
+    "imageMatchType": "exact",
+    "imageTargetId": "brachirus-panoides",
+    "imageTargetScientificName": "Brachirus panoides",
+    "imageReviewedAt": "2026-12-29",
+    "imageNotes": "Exact Freshwater Sole photograph; Commons description explicitly identifies Brachirus panoides. Creator Phoebus 28; CC BY-SA 4.0. Replaces the previous Brachirus orientalis lookalike. Provisional display until live rendering is confirmed."
+  },
+  "datnioides-polota": {
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Datnioididae_Datnioides_polota_1.jpg?width=900",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Datnioididae_Datnioides_polota_1.jpg",
+    "imageCredit": "NasserHalaweh",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageStatus": "needs_review",
+    "imageMatchType": "exact",
+    "imageTargetId": "datnioides-polota",
+    "imageTargetScientificName": "Datnioides polota",
+    "imageReviewedAt": "2026-12-29",
+    "imageNotes": "Exact aquarium photograph of Datnioides polota at Sea Life Bangkok Ocean World. Commons file page identifies the species, author NasserHalaweh and CC BY-SA 4.0. Provisional display until live rendering is confirmed."
   }
 }
