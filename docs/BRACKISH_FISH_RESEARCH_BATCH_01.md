@@ -43,7 +43,7 @@ Purpose: evidence-led candidates for the Brackish Water directory. This is a res
 13. FishBase, *Sillaginopsis domina*: https://www.fishbase.se/Fieldguide/FieldGuideSummary.php?c_code=356&genusname=Sillaginopsis&speciesname=domina
 
 ## Checkpoint
-Status: Research batch 01 completed; catalogue integration and deployment not yet performed.
+Status: Research batch 01 research completed; final catalogue integration and deployment status recorded below.
 
 
 ## Final catalogue disposition and app integration — 29 December 2026
@@ -77,7 +77,7 @@ All three profiles use the existing 12-section fish research structure and the t
 - Water-type assignments: **797 Freshwater, 102 Brackish, 59 Marine** (overlapping memberships; 958 memberships total).
 - Water-type pending: **0**.
 - Three exact, attributed image candidates are assigned with `needs_review` status so they can appear provisionally. The source/creator/licence details are retained. Final image status depends on successful live URL/render verification.
-- Source edits and regression updates are committed on the integration branch. Build, deployment and live rendered-image verification remain pending until CI and the published app are checked.
+- Source edits were merged to main in commit `5912c862b0ff6d27a2ccdb5a9fb9e56415c2403a` and deployed in GitHub Actions workflow #2165 (run `52465492688`). Regression tests, TypeScript/Vite build, Pages publication, live homepage/bundle/deployed-commit checks and Chromium app-shell rendering all passed. The three image files were opened and visually inspected at their Commons source URLs. The app's `FishPhotoSlot` supports attributed `needs_review` candidates and will show them provisionally. However, workflow #2165 did not navigate to each new fish detail page to assert its specific image rendered; all three therefore remain `needs_review` until that targeted live-page check is completed.
 
 ### Additional image sources
 
