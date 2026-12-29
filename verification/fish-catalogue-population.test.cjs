@@ -44,6 +44,13 @@ test('fish register contains 837 unique canonical listings', () => {
 });
 
 
+
+test('public fish profiles hide internal research completion labels and show current inventory progress', () => {
+  assert.doesNotMatch(app, /RESEARCH INCOMPLETE · OPEN ITEMS SHOWN|RESEARCHED DRAFT · REVIEW STILL OPEN/);
+  assert.match(app, /837 unique listings across 32 populated groups/);
+  assert.match(app, /Freshwater shows 800, Brackish 106 and Marine 62 assignments/);
+});
+
 test('Brackish Batch 14 connects ten profiles and ten individually attributed image candidates without duplicate IDs', () => {
   const ids = ['catathyridium-jenynsii','cyclopsetta-sp-colombia','datnioides-campbelli','datnioides-microlepis','datnioides-undecimradiatus','epinephelus-lanceolatus','megalops-atlanticus','omobranchus-zebra','platycephalus-indicus','gymnothorax-polyuranodon'];
   for (const id of ids) {
