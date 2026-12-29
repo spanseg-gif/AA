@@ -241,7 +241,7 @@ Identity and evidence safeguards:
 
 ## Allocation target
 
-**837 unique fish listings** are recorded below. This complete inventory is the authoritative name-and-placement list for the research phase; it deliberately separates identity/allocation from the completeness of care profiles. The application reads this inventory directly, validates all 837 IDs and common names as unique during the build, and creates one live catalogue entry per register row.
+**836 unique fish listings** are recorded below. This complete inventory is the authoritative name-and-placement list for the research phase; it deliberately separates identity/allocation from the completeness of care profiles. The application reads this inventory directly, validates all 836 IDs and common names as unique during the build, and creates one live catalogue entry per register row.
 
 ## Application allocation rules
 
@@ -252,7 +252,7 @@ Identity and evidence safeguards:
 - Fish detail pages now display structured research where a profile has been added. Unverified fields and open research tasks are shown explicitly; draft profiles do not automatically authorise compatibility or stocking advice.
 - The active application fish collection is built from GitHub-native sources only. No Base44 import is included in the active catalogue.
 
-**Current post-audit register count: 837 rows, 837 unique IDs and 837 unique common-name titles.** The older aggregate water-type and allocation snapshots further below are historical and remain subject to the separate full reconciliation.
+**Current post-audit register count: 836 rows, 836 unique IDs and 836 unique common-name titles.** The older aggregate water-type and allocation snapshots further below are historical and remain subject to the separate full reconciliation.
 
 ## Brackish fish intake and profile batch 09 — 28 December 2026
 
@@ -594,7 +594,7 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Bumblebee goby** — *Brachygobius doriae* · Gobies · Freshwater, Brackish · `brachygobius-doriae`
 - **Bumblebee goby (unidentified species)** — *Brachygobius sp.* · Gobies · Freshwater, Brackish · `brachygobius-sp`
 - **Knight goby** — *Stigmatogobius sadanundio* · Gobies · Freshwater, Brackish · `stigmatogobius-sadanundio`
-- **Snakehead gudgeon** — *Giuris margaritacea* · Gobies · Freshwater, Brackish · `giuris-margaritacea`
+- **Snakehead gudgeon** — *Giuris margaritaceus* · Gobies · Freshwater, Brackish · `giuris-margaritacea`
 - **Violet goby (dragon goby)** — *Gobioides broussonnetii* · Gobies · Freshwater, Brackish, Marine · `gobioides-broussonnetii`
 - **Goldfish** — *Carassius auratus* · Goldfish · Freshwater · `carassius-auratus`
 - **Blue licorice gourami** — *Parosphromenus gunawani* · Gouramis · Freshwater · `parosphromenus-gunawani`
@@ -1300,15 +1300,14 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Bearded Eelgoby** — *Trypauchenopsis intermedia* · Other brackish fish · Brackish · `trypauchenopsis-intermedia`
 - **Bellybarred Pipefish** — *Hippichthys spicifer* · Other brackish fish · Freshwater, Brackish · `hippichthys-spicifer`
 - **River Pipefish** — *Syngnathus watermeyeri* · Other brackish fish · Brackish · `syngnathus-watermeyeri`
-- **Cape Moony** — *Monodactylus falciformis* · Other brackish fish · Freshwater, Brackish, Marine · `monodactylus-falciformis`
+- **Cape Moony** — *Monodactylus falciformis* · Other brackish fish · Brackish, Marine · `monodactylus-falciformis`
 - **White Sea Catfish** — *Galeichthys feliceps* · Other brackish fish · Brackish, Marine · `galeichthys-feliceps`
-- **Southern Mullet** — *Chelon richardsonii* · Other brackish fish · Freshwater, Brackish, Marine · `chelon-richardsonii`
+- **Southern Mullet** — *Chelon richardsonii* · Other brackish fish · Brackish, Marine · `chelon-richardsonii`
 - **Striped Mullet** — *Liza tricuspidens* · Other brackish fish · Brackish, Marine · `liza-tricuspidens`
 - **Evenfin Pursemouth** — *Gerres methueni* · Other brackish fish · Brackish, Marine · `gerres-methueni`
 - **Spotted Grunter** — *Pomadasys commersonnii* · Other brackish fish · Brackish, Marine · `pomadasys-commersonnii`
 - **Cape Stumpnose** — *Rhabdosargus holubi* · Other brackish fish · Brackish, Marine · `rhabdosargus-holubi`
-- **River Bream** — *Acanthopagrus berda* · Other brackish fish · Freshwater, Brackish, Marine · `acanthopagrus-berda`
-- **Longspine Glassy** — *Ambassis productus* · Other brackish fish · Freshwater, Brackish · `ambassis-productus`
+- **River Bream** — *Acanthopagrus berda* · Other brackish fish · Brackish, Marine · `acanthopagrus-berda`
 
 - **Greenback Mullet** — *Planiliza subviridis* · Other brackish fish · Freshwater, Brackish, Marine · `planiliza-subviridis`
 - **Mangrove Red Snapper** — *Lutjanus argentimaculatus* · Other brackish fish · Freshwater, Brackish, Marine · `lutjanus-argentimaculatus`
@@ -2171,3 +2170,18 @@ The callback is the active Supabase Edge Function `aa-photo-sync-status`. It ver
 - Current override table: **0 total, 0 pending, 0 synced, 0 failed**.
 
 The no-pending workflow path and current app deployment are verified. There are no uploaded images in the queue to process today, so the complete image-upload-to-GitHub-to-live-image callback has not yet been exercised with a real uploaded photo. The first real upload will be the end-to-end acceptance test. Fish inventory remains **828**; photo processing does not add fish records.
+
+
+## Brackish profile completion and duplicate reconciliation — Batch 15 — 29 December 2026
+
+**Status: Implemented in GitHub; build, deployment and live verification pending.**
+
+- Reviewed 15 existing catalogue entries; no new fish identities were added.
+- Added 14 research-incomplete profile records: Filament barb (*Dawkinsia filamentosa*), unidentified Bumblebee goby (*Brachygobius* sp.), Snakehead gudgeon (*Giuris margaritaceus*), Clown killifish (*Epiplatys annulatus*), Common carp (*Cyprinus carpio*), River pipefish (*Syngnathus watermeyeri*), Cape moony (*Monodactylus falciformis*), White sea catfish (*Galeichthys feliceps*), Southern mullet (*Chelon richardsonii*), Striped mullet (*Liza tricuspidens*), Evenfin pursemouth (*Gerres methueni*), Spotted grunter (*Pomadasys commersonnii*), Cape stumpnose (*Rhabdosargus holubi*) and River bream (*Acanthopagrus berda*).
+- The unidentified *Brachygobius* entry remains genus-level and **Not assessed** for compatibility; no species-specific water, diet or breeding advice is inferred.
+- Taxonomy audit found *Ambassis productus* is a junior synonym of *Ambassis ambassis*. Removed the duplicate canonical row `ambassis-productus`; preserved “Longspine Glassy” and “Ambassis productus” as searchable aliases on the single Commerson’s Glassy record `ambassis-ambassis`.
+- Corrected the Snakehead gudgeon spelling to *Giuris margaritaceus* while retaining the former spelling as a search alias.
+- Removed freshwater primary placement from Cape moony, Southern mullet and River bream. Their adult ecology is coastal/marine with estuarine life-stage use; freshwater tolerance or occasional records are not enough to make them freshwater-primary aquarium listings.
+- **Canonical inventory:** 836 unique fish rows, 796 freshwater, 105 brackish and 62 marine assignments (963 overlapping memberships); zero water-type-pending records. No records were added by this batch.
+- **Images:** no image files were uploaded or assigned. No exact-identity image with verified reuse permission was cleared; image counts remain unchanged.
+- **Remaining checks:** confirm current South African legal/trade status, complete captive-care unknowns, run regression tests and TypeScript/Vite build, publish to GitHub Pages, then verify the live inventory and detail-page rendering.
