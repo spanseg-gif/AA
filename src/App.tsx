@@ -935,15 +935,16 @@ function App() {
                                           .filter(Boolean);
                                         const feedingSubcategoryFor = (value: string, sourceLabel = '') => {
                                           const text = (sourceLabel + ' ' + value).toLowerCase();
-                                          if (/fry|yolk sac|newly hatched|first foods|baby brine/.test(text)) return 'Fry feeding frequency and first foods';
+                                          if (/fry|yolk sac|newly hatched|first foods|baby brine/.test(text)) return 'Fry feeding frequency';
                                           if (/juvenile|subadult|growing young/.test(text)) return 'Juvenile feeding frequency';
                                           if (/adult.*feeding frequency|adult maintenance feeding schedule|adult feeding frequency|once daily|once per day|twice daily|feed per day|feeding per day/.test(text)) return 'Adult feeding frequency';
-                                          if (/breeding|conditioning|spawning|recovery feeding/.test(text)) return 'Breeding and recovery feeding';
-                                          if (/portion|underfeed|overfeed|hollow belly|weight loss|thin(?:ner)?|poor growth|missed meals|bloating|body condition|signs of inadequate|signs of excessive/.test(text)) return 'Portion sizes and signs of inadequate or excessive feeding';
-                                          if (/food size|food preparation|prepared staple|prepared food|pellet size|mouth size|particle size|thaw|crush|powdered food/.test(text)) return 'Food size, preparation and suitable prepared foods';
-                                          if (/natural diet|feeding classification|feeding type|dietary classification|wild gut|insect larva|insect larvae|zoobenthos|omnivor|herbivor|carnivor|insectivore|detritivore|feeding adaptation/.test(text)) return 'Natural diet, feeding classification and feeding adaptations';
-                                          if (/feeding behaviour|feeding location|delivery|feeding zone|feeding time|daytime|dusk|night|feeding access|community feeding|leftover|uneaten|food removal|feeding duration|competition|outcompet|monopolis|shy|timid|dominant|species-specific.*caution|feeding difficulty|all fish feed|every fish|spread food/.test(text)) return 'Feeding behaviour, food access and feeding management';
-                                          return 'Food variety, suitable food types, rotation and nutritional balance';
+                                          if (/portion|measured ration|ration size/.test(text)) return 'Portion sizes';
+                                          if (/underfeed|hollow belly|weight loss|thin(?:ner)?|poor growth|missed meals|body condition|signs of inadequate/.test(text)) return 'Signs of underfeeding';
+                                          if (/overfeed|bloating|excessive feeding|signs of excessive/.test(text)) return 'Signs of overfeeding';
+                                          if (/feeding access|community feeding|competition|outcompet|monopolis|shy|timid|dominant|species-specific.*caution|feeding difficulty|all fish feed|every fish|spread food/.test(text)) return 'Feeding access in community aquariums';
+                                          if (/leftover|uneaten|food removal|food waste/.test(text)) return 'Leftover food and removal';
+                                          if (/feeding behaviour|feeding location|delivery|feeding zone|feeding time|daytime|dusk|night|feeding duration/.test(text)) return 'Feeding behaviour and method';
+                                          return 'Suitable food types';
                                         };
                                         const waterParameterLabel = (rawLabel: string) => {
                                           const label = rawLabel.toLowerCase();
@@ -1077,7 +1078,7 @@ function App() {
                                             return groups;
                                           }, [] as { label: string; entries: { key: string; value: string }[] }[]);
                                         const populatedFeedingGroups = categoryNumber === 6 ? groupEntries([...fields, ...noteEntries]) : [];
-                                        // Render all nine approved Feeding fields for every fish profile,
+                                        // Render all ten approved Feeding fields for every fish profile,
                                         // even when a field has not been researched yet. Empty fields remain
                                         // visible as template headings; only evidence-backed text is shown beneath them.
                                         const feedingGroups = categoryNumber === 6
