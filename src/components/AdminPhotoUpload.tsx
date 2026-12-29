@@ -250,12 +250,12 @@ export default function AdminPhotoUpload() {
 
   return (
     <div className="aa-admin-photo-root">
-      <button className="aa-admin-photo-launcher" type="button" onClick={() => setOpen(value => !value)} aria-expanded={open} aria-label="Open administrator photo uploader">
-        <ImagePlus size={19}/><span>Replace Photo</span>
+      <button className="aa-admin-photo-launcher" type="button" onClick={() => setOpen(value => !value)} aria-expanded={open} aria-label="Open administrator add or replace photo uploader">
+        <ImagePlus size={19}/><span>Add / Replace Photo</span>
       </button>
       {open && <section className="aa-admin-photo-panel" aria-label="Administrator photo replacement">
         <header className="aa-admin-photo-header">
-          <div><span className="eyebrow">ADMINISTRATOR ONLY</span><h2>Replace a fish photo</h2><p><ShieldCheck size={14}/> Signed in as {user?.email}</p></div>
+          <div><span className="eyebrow">ADMINISTRATOR ONLY</span><h2>Add or replace a fish photo</h2><p><ShieldCheck size={14}/> Signed in as {user?.email}</p></div>
           <button type="button" className="aa-admin-photo-close" onClick={() => setOpen(false)} aria-label="Close photo uploader"><X size={18}/></button>
         </header>
         <div className="aa-admin-photo-notice"><AlertCircle size={16}/> Uploads are restricted to your administrator account. Each replacement stores a new file and preserves the previous image's URL, creator, source and licence.</div>
@@ -276,7 +276,7 @@ export default function AdminPhotoUpload() {
           {existing && <div className="aa-admin-photo-existing"><CheckCircle2 size={15}/> Saved replacement found for {existing.common_name}. The next upload will preserve this image and its metadata as the previous version.</div>}
           {existing && <div className="aa-admin-photo-notice">{existing.sync_status === 'synced' ? 'GitHub commit and live image verification passed' : existing.sync_status === 'failed' ? 'GitHub processing failed — upload retained for recovery' : 'Automatic GitHub processing and deployment queued'}</div>}
           {currentImageUrl && <div className="aa-admin-photo-preview aa-admin-photo-current"><img src={currentImageUrl} alt={'Current catalogue image for ' + commonName}/><span>Current catalogue image</span></div>}
-          <label>Choose replacement image<input type="file" accept="image/jpeg,image/png,image/webp,image/avif" onChange={handleFile} required/><small>JPEG, PNG, WebP or AVIF · maximum 10 MB</small></label>
+          <label>Choose image to add or replace<input type="file" accept="image/jpeg,image/png,image/webp,image/avif" onChange={handleFile} required/><small>JPEG, PNG, WebP or AVIF · maximum 10 MB</small></label>
           {previewUrl && <div className="aa-admin-photo-preview"><img src={previewUrl} alt="Selected replacement preview"/><span>{file?.name}</span></div>}
           <label>Image type<select value={imageKind} onChange={event => setImageKind(event.target.value as ImageKind)}><option value="photograph">Photograph</option><option value="ai_generated">AI-generated illustration</option></select></label>
           <label>Species match<select value={matchType} onChange={event => setMatchType(event.target.value as MatchType)}><option value="exact">Exact species / form</option><option value="lookalike">Close lookalike — clearly labelled</option></select></label>
@@ -286,7 +286,7 @@ export default function AdminPhotoUpload() {
           <label>Licence / terms URL (optional)<input type="url" value={licenceUrl} onChange={event => setLicenceUrl(event.target.value)} placeholder="https://…"/></label>
           <label>Notes (optional)<textarea value={notes} onChange={event => setNotes(event.target.value)} rows={2} placeholder="Species identity, lookalike source, AI tool/prompt, review notes…"/></label>
           {existing?.previous_image_url && <button className="aa-admin-photo-restore" type="button" onClick={() => void restorePrevious()} disabled={busy}><RotateCcw size={15}/> Restore previous image and metadata</button>}
-          <button className="primary-button aa-admin-photo-save" type="submit" disabled={!canSubmit || busy}>{busy ? 'Uploading and saving…' : <><Upload size={16}/> Replace photo</>}</button>
+          <button className="primary-button aa-admin-photo-save" type="submit" disabled={!canSubmit || busy}>{busy ? 'Uploading and saving…' : <><Upload size={16}/> Save photo</>}</button>
         </form>
         {message && <div className="aa-admin-photo-success" role="status">{message}</div>}
         {error && <div className="auth-error" role="alert">{error}</div>}
