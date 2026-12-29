@@ -827,7 +827,7 @@ The catalogue has two independent classification dimensions:
 1. **Organism/type directory:** Fish, Shrimp, Plants, Snails, Crustaceans, Corals, Anemones, Other Invertebrates, and other approved groups.
 2. **Water environment:** Freshwater, Brackish, Marine/Saltwater, and Pond/Specialist where supported.
 
-A species/item may be discoverable through its organism directory and through every applicable water-environment directory. These are linked views of the same canonical record, not duplicate records. Use many-to-many mapping where needed. Do not force plants or snails into fish-only taxonomy or assume every plant/snail belongs to freshwater.
+A species/item has one clear primary browsing location in the water-type directory by default. The canonical record may retain multiple evidence-supported habitat/tolerance waterTypes, but secondary habitat information belongs in the individual profile and must not automatically create extra directory placements. Cross-list a record in another water-type directory only when there is a clear, evidence-backed practical reason for hobbyists (for example, a genuine life-stage transition or specialist salinity requirement), and explain that reason. Never create duplicate canonical records. The global catalogue search must search all canonical fish records and aliases regardless of the currently selected water type. Do not force plants or snails into fish-only taxonomy or assume every plant/snail belongs to freshwater.
 
 **Freshwater** must support relevant fish, shrimp, crayfish/other crustaceans, snails, aquatic plants, and other freshwater organisms.
 
@@ -853,7 +853,7 @@ All supporting registers must use the same canonical category IDs/labels and wat
 
 ### 26.5 Testing implications
 
-Acceptance testing must verify both directions: selecting a water type shows the correct plants/snails/corals and other applicable organisms; selecting an organism directory shows its correct water-type badges and filters. Verify that one canonical record appears in multiple views without duplicate species records. Test freshwater, brackish and marine edge cases, including organisms with life-stage or salinity-dependent requirements.
+Acceptance testing must verify primary browsing placement, secondary habitat details in the profile, and catalogue-wide search from every water-type page. Search must resolve common names, scientific names, synonyms and recorded spelling variants across all water types. Verify that any deliberately cross-listed record has a documented practical reason and still uses one canonical identity. Test freshwater, brackish and marine edge cases, including organisms with life-stage or salinity-dependent requirements.
 
 ### 26.6 Register integration and change control
 
