@@ -66,6 +66,8 @@ test('Brackish Batch 14 connects ten profiles and ten individually attributed im
     assert.equal(imageCandidates[id].imageStatus, 'lookalike_pending_authorisation');
   }
   for (const label of ['Adult feeding frequency:','Juvenile feeding frequency:','Fry feeding frequency:','Suitable food types:','Feeding behaviour and method:','Portion sizes:','Feeding access in community aquariums:','Leftover food and removal:','Signs of underfeeding:','Signs of overfeeding:']) assert.ok(brackishBatch14.includes(label), 'Missing Batch 14 feeding field ' + label);
+  assert.ok(brackishBatch14.includes('researchChecklist: batch14ResearchChecklist'), 'All batch 14 profiles must render the standard 12-section template');
+  for (const label of ["return 'Adult feeding frequency'", "return 'Juvenile feeding frequency'", "return 'Fry feeding frequency'", "return 'Suitable food types'", "return 'Feeding behaviour and method'", "return 'Portion sizes'", "return 'Feeding access in community aquariums'", "return 'Leftover food and removal'", "return 'Signs of underfeeding'", "return 'Signs of overfeeding'"]) assert.ok(app.includes(label), 'App must route evidence into the visible Feeding field: ' + label);
 });
 
 test('Brackish Batch 11 connects ten unique research-incomplete profiles', () => {
