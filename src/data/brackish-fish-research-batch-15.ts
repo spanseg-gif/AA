@@ -191,7 +191,7 @@ export const BRACKISH_FISH_RESEARCH_BATCH_15: Record<string, FishResearchProfile
     socialBehaviour: 'Often forms large shoals. Captive group size and social compatibility are not established.',
     dietAndHealth: 'Adults consume benthic crustaceans, crabs, polychaetes, molluscs and fish; juveniles forage on amphipods, decapods and insect larvae in estuaries.',
     lifespanGrowthSourcing: 'Maximum reported size is 55 cm TL. Captive lifespan and growth are unknown. Dorsal and pectoral spines are venomous and can cause serious injury.',
-    breeding: 'Spawns on shallow reefs. The female produces a small number of very large eggs; the male mouth-broods the developing young for roughly 75–80 days. A regional source reports an average brood around 49 eggs.',
+    breeding: 'Spawns on shallow reefs. The female produces a small number of very large eggs; the male mouth-broods the developing young for approximately three to four months. Two Oceans Aquarium reports a brood of about 50 eggs.',
     communitySuitability: { verdict: 'No', reason: 'A large shoaling coastal catfish with venomous fin spines and a specialised mouth-brooding life history. It is not suitable for ordinary home aquariums or casual handling.' },
     southAfricaLegal: legal,
     unresolved: ['Verify exact adult footprint and captive group needs.', 'Establish captive salinity, temperature and chemistry targets.', 'Research captive feeding schedule, lifespan and medication sensitivities.', 'Confirm any legal restrictions on capture, transport and trade.', noImage],
