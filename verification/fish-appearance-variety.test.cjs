@@ -9,13 +9,16 @@ const app = fs.readFileSync(path.join(root, 'src/App.tsx'), 'utf8');
 const congoResearch = fs.readFileSync(path.join(root, 'src/data/fish-research-profiles.ts'), 'utf8');
 
 test('appearance profiles cover guppy, zebra danio and Congo tetra without inventing photos', () => {
-  for (const id of ['poecilia-reticulata', 'danio-rerio', 'phenacogrammus-interruptus']) {
+  for (const id of ['poecilia-reticulata', 'danio-rerio', 'phenacogrammus-interruptus', 'apistogramma-agassizii', 'apistogramma-panduro-trade-pandurini', 'alestopetersius-caudalis']) {
     assert.match(appearance, new RegExp("'" + id + "'\\s*:"));
   }
   assert.match(appearance, /Tail shapes/);
   assert.match(appearance, /Mosaic/);
   assert.match(appearance, /GloFish/);
   assert.match(appearance, /Albino Congo Tetra/);
+  assert.match(appearance, /male example — the existing image source identifies a male/i);
+  assert.match(appearance, /7\.5 cm standard length/);
+  assert.match(appearance, /elongated median caudal rays/);
   assert.match(appearance, /photos:\s*\[\]/);
 });
 
