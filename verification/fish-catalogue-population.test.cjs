@@ -49,7 +49,7 @@ test('fish register contains 851 unique canonical listings', () => {
 test('public fish profiles hide internal research completion labels and show current inventory progress', () => {
   assert.doesNotMatch(app, /RESEARCH INCOMPLETE · OPEN ITEMS SHOWN|RESEARCHED DRAFT · REVIEW STILL OPEN/);
   assert.match(app, /851 unique listings across 32 populated groups/);
-  assert.match(app, /Freshwater shows 796, Brackish 105 and Marine 62 assignments/);
+  assert.match(app, /Freshwater shows 807, Brackish 120 and Marine 71 assignments/);
 });
 
 test('Brackish Batch 15 adds fourteen existing-row profiles and merges the Ambassis synonym without a duplicate', () => {
@@ -246,10 +246,11 @@ test('every canonical fish is constructed from the register and receives a photo
 });
 
 test('Batch 17 adds fifteen unique brackish fish with connected research profiles', () => {
+  const batch17 = fs.readFileSync(path.join(root, 'src/data/brackish-fish-research-batch-17.ts'), 'utf8');
   const ids = ['mugilogobius-wilsoni','mugilogobius-rivulus','mugilogobius-littoralis','mugilogobius-stigmaticus','pseudogobius-olorum','pseudogobius-aquilonius','stenogobius-genivittatus','redigobius-bikolanus','redigobius-balteatus','redigobius-chrysosoma','ambassis-buruensis','ambassis-urotaenia','ambassis-miops','exyrias-puntang','ambassis-interrupta'];
   for (const id of ids) {
     assert.ok(entries.some(entry => entry.id === id && entry.water.split(', ').includes('Brackish')), 'Missing Batch 17 brackish canonical entry ' + id);
-    assert.ok(data.includes('BRACKISH_FISH_RESEARCH_BATCH_17') && data.includes("'" + id + "'"), 'Missing Batch 17 profile ' + id);
+    assert.ok(batch17.includes("'" + id + "'") && batch17.includes('status: \'research-incomplete\''), 'Missing Batch 17 profile ' + id);
   }
   assert.equal(new Set(ids).size, 15);
   assert.ok(catalogue.includes('Object.assign(FISH_RESEARCH_PROFILES, BRACKISH_FISH_RESEARCH_BATCH_15, BRACKISH_FISH_RESEARCH_BATCH_17)'), 'Batch 17 profiles must be applied to the live profile map');
@@ -1175,7 +1176,7 @@ test('all attributed fish image candidates are included in the catalogue review 
   }
   const brackish = entries.filter(entry => entry.water.split(', ').includes('Brackish'));
   const brackishCandidates = matched.filter(([id]) => brackish.some(entry => entry.id === id));
-  assert.equal(brackish.length, 105, 'Brackish fish inventory must match the active canonical register');
+  assert.equal(brackish.length, 120, 'Brackish fish inventory must match the active canonical register');
   assert.equal(brackishCandidates.length, 74, 'Brackish image candidates must include the previous 68 plus 6 new batch 14 brackish candidates');
   const firstBrackishPhotoBatch = ['brachygobius-doriae','gobioides-broussonnetii','monodactylus-sebae','scatophagus-argus','dichotomyctere-nigroviridis','monodactylus-argenteus','scatophagus-tetracanthus','zenarchopterus-dunckeri','lucania-parva','fundulus-heteroclitus','syngnathus-scovelli','cyprinodon-variegatus','fundulus-grandis','terapon-jarbua'];
   for (const id of firstBrackishPhotoBatch) {
