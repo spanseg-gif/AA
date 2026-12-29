@@ -852,3 +852,13 @@ Added a dedicated **Outstanding Work** navigation entry and Project Progress pag
 - Added a merged-pull-request deployment trigger in PR [#82](https://github.com/spanseg-gif/AA/pull/82), commit `3b2713c4b25219ea2bf112226f1674e60fb06aff`, because connector-driven API merges did not start the existing push deployment automatically.
 - Deployment workflow run [#2233](https://github.com/spanseg-gif/AA/actions/runs/52485899256) was created but remains **pending with no jobs reported** at this checkpoint. Do not claim the live app is updated.
 - **Current status:** Implemented and merged; automated build/tests passed; Pages publication and live/browser verification remain pending.
+
+
+## 29 December 2026 — Phone-first fish photo actions (PR #84)
+
+- Removed the administrator photo-upload form from the bottom of the fish detail page.
+- The existing main fish photo is now the administrator's tap target. Tapping opens a compact action dialog; an occupied slot offers **Replace photo**, while a fish with no usable main image offers **Add photo**.
+- The upload workflow opens only after that choice, inside a mobile-sized modal. The photo picker, attribution, licence, image type, match declaration, and rights confirmation remain in the existing upload workflow.
+- Non-admin visitors do not see management controls. Existing database and Storage administrator-only write policies are unchanged.
+- **Scope limitation:** the current `catalogue_image_overrides` table is keyed by `fish_id` and supports one managed main image per fish. This UI change does not yet create independent male, female, juvenile, locality or variety photo slots. Those require a separate multi-image data model and GitHub image-sync workflow before they can be safely offered.
+- Status: implemented on branch `feature/phone-photo-slot-actions`; PR #84 opened. Build, automated tests, deployment and phone-browser verification are pending.
