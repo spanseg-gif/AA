@@ -1320,6 +1320,9 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Knysna Seahorse** — *Hippocampus capensis* · Other brackish fish · Brackish · `hippocampus-capensis`
 - **Striped Eel Catfish** — *Plotosus lineatus* · Other brackish fish · Brackish, Marine · `plotosus-lineatus`
 - **Grey Eel-catfish** — *Plotosus canius* · Other brackish fish · Freshwater, Brackish, Marine · `plotosus-canius`
+- **Grunting Toadfish** — *Allenbatrachus grunniens* · Other brackish fish · Brackish, Marine · `allenbatrachus-grunniens`
+- **Indian Tongue Sole** — *Brachirus panoides* · Other brackish fish · Freshwater, Brackish · `brachirus-panoides`
+- **Four-barred Tigerfish** — *Datnioides polota* · Tigerfish & datnoids · Freshwater, Brackish · `datnioides-polota`
 
 ## Verification status
 
