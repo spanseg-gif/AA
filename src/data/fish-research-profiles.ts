@@ -903,6 +903,40 @@ function createPlecoResearchDraft(input: PlecoResearchDraftInput): FishResearchP
 }
 
 export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
+  'phenacogrammus-interruptus': {
+    id: 'phenacogrammus-interruptus',
+    status: 'research-incomplete',
+    reviewedOn: '2026-12-29',
+    identification: 'Congo Tetra — Phenacogrammus interruptus (Boulenger, 1899), family Alestidae. Native to the Congo River Basin. Mature males are generally larger, more vividly iridescent and have more extended dorsal and caudal fin rays; females are usually smaller, less intensely coloured and shorter-finned. These differences should not be used to sex juveniles from uncertain photographs. The albino Congo Tetra is a captive-bred colour form of this species, not a separate species.',
+    adultSizeAndFootprint: 'Maximum reported size is about 8 cm standard length. A long aquarium base around 120 × 30 cm is a published specialist reference for this active shoaling fish. Males are generally larger than females, but separate dependable sex-specific maximum lengths were not established in the sources reviewed.',
+    originAndHabitat: 'Native to the central Congo River Basin in Central Africa. Use the species-level river-basin distribution; more precise population or microhabitat claims require locality-specific evidence.',
+    waterAndStability: 'Published aquarium guidance: 23–28°C, pH 6.0–7.5 and GH 3–18 dGH. These are broad reported ranges, not targets to chase at their extremes. Maintain stable, clean, well-oxygenated freshwater; no universal KH or TDS target was verified.',
+    flowOxygenSubstrate: 'Provide a long aquarium with open swimming space for a group, with plants and wood arranged mainly around the margins. Maintain good filtration and circulation without creating an exhausting current across the whole swimming area. A base around 120 × 30 cm is the specialist reference recorded for this active shoaler.',
+    socialBehaviour: 'Peaceful, active shoaling tetra. Keep a proper group, with six or more as a practical starting point, and provide enough length for coordinated swimming. Mature males display and develop more extended flowing fins; avoid persistent fin-nippers and boisterous tankmates.',
+    dietAndHealth: 'Omnivorous. Offer a varied diet of quality prepared foods with suitable small live or frozen invertebrate foods. Ensure all members of the shoal can feed. Adults may consume eggs; remove or protect eggs during breeding. No unique species-specific disease susceptibility was established in this research pass.',
+    lifespanGrowthSourcing: 'A dependable species-specific captive lifespan range was not confirmed in the sources reviewed. Choose active, well-conditioned fish and quarantine new arrivals. Do not treat albino colour form as a separate species or assume every trade-labelled specimen has verified lineage.',
+    breeding: 'Egg-scattering free spawner. Conditioning and a separate spawning setup with fine-leaved plants or spawning mops are commonly used; protect eggs from adults. Adults provide no parental care and may eat eggs. Exact clutch size, incubation period and a repeatable fry first-food schedule were not verified in this pass.',
+    communitySuitability: { verdict: 'Yes', reason: 'Generally peaceful and suitable for a spacious freshwater community with similarly sized, calm fish and compatible water requirements. Avoid persistent fin-nippers, large predators and tankmates that prevent the shoal from feeding or swimming normally.' },
+    southAfricaLegal: 'Current South African import, possession, transport and invasive-species status has not been verified for this profile. Check current requirements before acquisition or import; never release aquarium fish.',
+    unresolved: [
+      'Verify a dependable captive lifespan range from a species-specific long-term source.',
+      'Confirm whether separate male and female adult size ranges can be supported by primary measurements.',
+      'Find a repeatable captive breeding report with egg incubation and fry first-food details.',
+      'Check current South African import, possession and invasive-species requirements.'
+    ],
+    sources: [
+      { label: 'Seriously Fish — Phenacogrammus interruptus', url: 'https://www.seriouslyfish.com/species/phenacogrammus-interruptus' },
+      { label: 'Tetra Fishkeeper — Congo Tetra', url: 'https://blog.tetra.net/en-en/congo-tetra-phenacogrammus-interruptus/' },
+      { label: 'AquaInfo — Phenacogrammus interruptus', url: 'https://aquainfo.nl/en/article/phenacogrammus-interruptus-congo-tetra/' },
+      { label: 'Aquarium Adventures — verified lookup research Batch 35', url: 'https://github.com/spanseg-gif/AA/blob/main/research/catalogue/supplier/verified-lookup-batch-35.md' }
+    ],
+    appliedResearchNotes: [
+      { section: '1. Fish identification', notes: ['Sexual dimorphism: mature males are generally larger, more vividly iridescent and have longer dorsal and caudal fin rays; females are smaller, less vivid and shorter-finned. Do not use these adult traits to assign sex to uncertain juvenile photographs.', 'Colour form: Albino Congo Tetra is a captive-bred colour form of Phenacogrammus interruptus, not a separate species.'] },
+      { section: '2. Physical characteristics', notes: ['Adult size — male and female: males are generally larger, but separate reliable sex-specific maximum lengths were not established.', 'Sexual differences and reliable sex identification: use the combination of adult body size, colour intensity and extended male fin rays; avoid sex assignment from juvenile or poor-quality images.'] },
+      { section: '7. Behaviour and temperament', notes: ['Social behaviour: peaceful, active shoaling fish; maintain a group and avoid persistent fin-nippers that can damage the extended fins of mature males.'] },
+      { section: '9. Breeding and reproduction', notes: ['Reproductive mode: egg-scattering free spawner; adults do not provide parental care and may consume eggs. Protect eggs and fry from adults.'] }
+    ]
+  },
   'scatophagus-tetracanthus': {
     ...createPendingFishResearchProfile('scatophagus-tetracanthus'),
     reviewedOn: '2026-12-27',
