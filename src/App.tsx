@@ -869,6 +869,7 @@ function App() {
                                 <FishPhotoUploadPanel record={withImageOverride(record, imageOverrides[record.id])} />
                                 <h3>{record.commonName}</h3>
                                 {record.scientificName && <em className="fish-detail-scientific-name">{record.scientificName}</em>}
+                                {record.primaryWaterType === 'Freshwater' && record.waterTypes.includes('Brackish') && <p className="fish-water-compatibility-note">Brackish-water compatible. This is a secondary tolerance, not a separate browsing category.</p>}
                                 {record.researchProfile ? (
                                   <>
                                     
