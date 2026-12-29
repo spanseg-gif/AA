@@ -10,6 +10,7 @@ import { BRACKISH_FISH_RESEARCH_BATCH_10 } from './brackish-fish-research-batch-
 import { BRACKISH_FISH_RESEARCH_BATCH_11 } from './brackish-fish-research-batch-11';
 import { BRACKISH_FISH_RESEARCH_BATCH_12 } from './brackish-fish-research-batch-12';
 import { BRACKISH_FISH_RESEARCH_BATCH_13 } from './brackish-fish-research-batch-13';
+import { BRACKISH_FISH_RESEARCH_BATCH_14 } from './brackish-fish-research-batch-14';
 import { FRESHWATER_FISH_RESEARCH_BATCH_01 } from './freshwater-fish-research-batch-01';
 import { FRESHWATER_FISH_RESEARCH_BATCH_02 } from './freshwater-fish-research-batch-02';
 import { FRESHWATER_FISH_RESEARCH_BATCH_03 } from './freshwater-fish-research-batch-03';
@@ -6221,6 +6222,10 @@ for (const [id, draft] of Object.entries(BRACKISH_FISH_RESEARCH_BATCH_12)) {
 }
 
 for (const [id, draft] of Object.entries(BRACKISH_FISH_RESEARCH_BATCH_13)) {
+  FISH_RESEARCH_PROFILES[id] = { ...createPendingFishResearchProfile(id), ...draft, id };
+}
+
+for (const [id, draft] of Object.entries(BRACKISH_FISH_RESEARCH_BATCH_14)) {
   FISH_RESEARCH_PROFILES[id] = { ...createPendingFishResearchProfile(id), ...draft, id };
 }
 

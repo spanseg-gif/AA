@@ -9,6 +9,7 @@ const catalogue = fs.readFileSync(path.join(root, 'src/data/aquarium-catalog.ts'
 const app = fs.readFileSync(path.join(root, 'src/App.tsx'), 'utf8');
 const imageCandidates = JSON.parse(fs.readFileSync(path.join(root, 'src/data/research-image-candidates.json'), 'utf8'));
 const brackishProfiles = fs.readFileSync(path.join(root, 'src/data/brackish-fish-research-batch-04.ts'), 'utf8');
+const brackishBatch14 = fs.readFileSync(path.join(root, 'src/data/brackish-fish-research-batch-14.ts'), 'utf8');
 const profileAggregator = fs.readFileSync(path.join(root, 'src/data/fish-research-profiles.ts'), 'utf8');
 const start = register.indexOf('## Complete fish inventory');
 const end = register.indexOf('## Verification status', start);
@@ -23,9 +24,9 @@ const entries = [...section.matchAll(pattern)].map(match => ({
   waterTypes: match[4] === 'Water type to confirm' ? [] : match[4].split(', '),
 }));
 
-test('all 831 canonical fish have one unique ID and a recorded water allocation', () => {
-  assert.equal(entries.length, 831);
-  assert.equal(new Set(entries.map(entry => entry.id)).size, 831);
+test('all 837 canonical fish have one unique ID and a recorded water allocation', () => {
+  assert.equal(entries.length, 837);
+  assert.equal(new Set(entries.map(entry => entry.id)).size, 837);
   assert.equal(entries.filter(entry => entry.waterTypes.length === 0).length, 0);
   assert.equal(entries.filter(entry => entry.water === 'Water type to confirm').length, 0);
   assert.match(catalogue, /waterTypes: entry\.waterTypes/);
@@ -34,24 +35,44 @@ test('all 831 canonical fish have one unique ID and a recorded water allocation'
 
 test('current overlapping water-type totals reconcile to the canonical inventory', () => {
   const count = type => entries.filter(entry => entry.waterTypes.includes(type)).length;
-  assert.equal(count('Freshwater'), 797);
-  assert.equal(count('Brackish'), 102);
-  assert.equal(count('Marine'), 59);
+  assert.equal(count('Freshwater'), 800);
+  assert.equal(count('Brackish'), 106);
+  assert.equal(count('Marine'), 62);
   const memberships = entries.reduce((sum, entry) => sum + entry.waterTypes.length, 0);
-  assert.equal(memberships, 958);
+  assert.equal(memberships, 968);
   assert.ok(memberships > entries.length, 'Overlapping habitat assignments must not be summed as unique fish');
 });
 
 test('allocation combinations are explicit and expose the current marine-only coverage gap', () => {
   const count = value => entries.filter(entry => entry.water === value).length;
-  assert.equal(count('Freshwater'), 729);
-  assert.equal(count('Brackish'), 8);
+  assert.equal(count('Freshwater'), 731);
+  assert.equal(count('Brackish'), 9);
   assert.equal(count('Marine'), 0);
   assert.equal(count('Freshwater, Brackish'), 35);
   assert.equal(count('Freshwater, Marine'), 0);
-  assert.equal(count('Brackish, Marine'), 26);
-  assert.equal(count('Freshwater, Brackish, Marine'), 33);
+  assert.equal(count('Brackish, Marine'), 28);
+  assert.equal(count('Freshwater, Brackish, Marine'), 34);
   assert.equal(entries.filter(entry => entry.waterTypes.includes('Marine') && !entry.waterTypes.includes('Brackish')).length, 0);
+});
+
+
+test('Brackish Batch 14 researches ten unique identities, enriches four existing records and assigns attributed image candidates', () => {
+  const ids = ['catathyridium-jenynsii','cyclopsetta-sp-colombia','datnioides-campbelli','datnioides-microlepis','datnioides-undecimradiatus','epinephelus-lanceolatus','megalops-atlanticus','omobranchus-zebra','platycephalus-indicus','gymnothorax-polyuranodon'];
+  for (const id of ids) {
+    assert.equal(entries.filter(entry => entry.id === id).length, 1, id + ' must have exactly one canonical identity');
+    assert.ok(brackishBatch14.includes("'" + id + "': profile({"), id + ' must have a connected research profile');
+    const image = imageCandidates[id];
+    assert.ok(image && image.imageUrl && image.imageSourceUrl && image.imageCredit && image.imageLicense, id + ' must have an attributed image candidate');
+    assert.equal(image.imageTargetId, id);
+  }
+  for (const id of ['cyclopsetta-sp-colombia','omobranchus-zebra','gymnothorax-polyuranodon']) {
+    assert.equal(imageCandidates[id].imageMatchType, 'lookalike', id + ' must be visibly labelled as a lookalike');
+    assert.equal(imageCandidates[id].imageStatus, 'lookalike_pending_authorisation');
+  }
+  assert.equal(entries.find(entry => entry.id === 'catathyridium-jenynsii').water, 'Freshwater');
+  assert.equal(entries.find(entry => entry.id === 'datnioides-undecimradiatus').water, 'Freshwater');
+  assert.equal(entries.find(entry => entry.id === 'gymnothorax-polyuranodon').water, 'Freshwater, Brackish');
+  assert.ok(profileAggregator.includes("import { BRACKISH_FISH_RESEARCH_BATCH_14 }"), 'Batch 14 must be connected to the shared research profile map');
 });
 
 test('pending fish are not silently listed as confirmed freshwater', () => {

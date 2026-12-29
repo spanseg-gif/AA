@@ -222,10 +222,10 @@ const fishRegisterEntries = canonicalFishRegister.split(/\r?\n/).flatMap(line =>
 });
 // Historical batch notes and prior inventory snapshots elsewhere in the document
 // are not part of the active catalogue and must never be parsed as live entries.
-if (fishRegisterEntries.length !== 831
-  || new Set(fishRegisterEntries.map(entry => entry.id)).size !== 831
-  || new Set(fishRegisterEntries.map(entry => entry.commonName)).size !== 831) {
-  throw new Error('Fish register inventory failed validation: expected 831 unique canonical fish listings and common names.');
+if (fishRegisterEntries.length !== 837
+  || new Set(fishRegisterEntries.map(entry => entry.id)).size !== 837
+  || new Set(fishRegisterEntries.map(entry => entry.commonName)).size !== 837) {
+  throw new Error('Fish register inventory failed validation: expected 837 unique canonical fish listings and common names.');
 }
 
 // The GitHub fish register is the authoritative publication inventory.
@@ -237,6 +237,16 @@ const existingFishRecordById = new Map(
     .map(record => [record.id, record] as const),
 );
 const registeredFishAliasOverrides: Record<string, string[]> = {
+  'catathyridium-jenynsii': ['Common Freshwater Sole', 'Bearded Paraná Sole', 'Lenguado de Río'],
+  'cyclopsetta-sp-colombia': ['Toothed Flounder', 'Cyclopsetta sp. Colombia'],
+  'datnioides-campbelli': ['New Guinea Datnoid', 'Irian Tigerfish', 'Papua Tigerfish'],
+  'datnioides-microlepis': ['Finescale Tigerfish', 'Indonesian Tigerfish', 'Datnoid'],
+  'datnioides-undecimradiatus': ['Mekong Tigerfish', 'Coius undecimradiatus'],
+  'epinephelus-lanceolatus': ['Queensland Grouper', 'Brindlebass'],
+  'megalops-atlanticus': ['Tarpon', 'Grand-écaille'],
+  'omobranchus-zebra': ['Zebra Oyster-blenny'],
+  'platycephalus-indicus': ['Indian Flathead'],
+  'gymnothorax-polyuranodon': ['Manytoothed Moray', 'Spotted Freshwater Moray'],
   'mugilogobius-tigrinus': ['Tiger Goby', 'Tiger Dwarf Goby'],
   'mangarinus-waterousi': ['Chiseltooth Goby', 'Bia'],
   'butis-koilomatodon': ['Mud Gudgeon'],

@@ -666,7 +666,7 @@ function App() {
                   </section>
                   <section className="progress-group">
                     <div className="progress-group-heading"><h3>3. Research and species profiles</h3><span>Ongoing</span></div>
-                    <article className="progress-task"><div><strong>Catalogue research integration and reconciliation</strong><span className="progress-status">Completed &amp; verified</span></div><p>The 828-row canonical fish inventory has 32 populated groups. Freshwater shows 741 assigned fish plus 54 water-type-pending review entries (795 visible); Brackish shows 93 and Marine 58. L062 remains correctly listed as Amapá Grande Whiptail / Loricaria sp. in Whiptails &amp; twig catfish. The Plecos &amp; suckermouth catfish group contains 525 canonical listings after LDA003 and L187a alias consolidation. Current source-map audit finds 266 connected Pleco research profiles and 259 canonical Pleco IDs without a connected profile key; this is profile presence, not full research completion. Three ten-profile Pleco research batches are applied directly to profile data. The latest batch covers LDA78, L354, L238, LDA20, L523, L486, L504, L463, L270 and L474 and passed regression tests, type-check, production build, Pages publication, live inventory and alias checks, and Chromium rendering in workflow #2011.</p><small>Next: continue with the next ten canonical unprofiled Pleco identities.</small></article>
+                    <article className="progress-task"><div><strong>Catalogue research integration and reconciliation</strong><span className="progress-status open-status">In progress</span></div><p>The GitHub-only canonical fish inventory now contains 837 unique listings across 32 populated groups. Freshwater shows 800, Brackish 106 and Marine 62 assignments; these water-type totals overlap and must not be added together. There are zero water-type-pending fish. L062 remains correctly listed as Amapá Grande Whiptail / Loricaria sp. in Whiptails &amp; twig catfish. The Plecos &amp; suckermouth catfish group contains 525 canonical listings after LDA003 and L187a alias consolidation. Current source-map audit finds 266 connected Pleco research profiles and 259 canonical Pleco IDs without a connected profile key; this is profile presence, not full research completion. Brackish research batch 14 has ten fish identities applied to the catalogue: six new records and four enriched existing records. All ten have attributed image candidates; seven are exact-taxon candidates and three are visibly labelled lookalikes. Final deployment and individual detail-page image rendering checks remain outstanding.</p><small>Next: verify the batch 14 deployment and each image on its fish detail page, then continue with the next ten researched identities.</small></article>
                     <article className="progress-task"><div><strong>Complete evidence-backed organism profiles</strong><span className="progress-status open-status">Not complete</span></div><p>Research care, habitat, identification, reproduction, breeding conditions, eggs or young, parental care, compatibility, common problems, conservation, South African legal/biosecurity status and image rights as applicable.</p><small>Next: enrich candidates into reviewed profiles. Candidate records are not completed or published profiles.</small></article>
                   </section>
                   <section className="progress-group">
@@ -842,7 +842,7 @@ function App() {
                                 {record.scientificName && <em className="fish-detail-scientific-name">{record.scientificName}</em>}
                                 {record.researchProfile ? (
                                   <>
-                                    <span className="candidate-status">{record.researchProfile.status === 'researched-draft' ? 'RESEARCHED DRAFT · REVIEW STILL OPEN' : 'RESEARCH INCOMPLETE · OPEN ITEMS SHOWN'}</span>
+                                    
                                     <section className="organism-requirements fish-research-checklist">
                                       <h4>Species research — one 12-category profile</h4>
                                       {(record.researchProfile.researchChecklist || []).map(section => {
@@ -935,15 +935,16 @@ function App() {
                                           .filter(Boolean);
                                         const feedingSubcategoryFor = (value: string, sourceLabel = '') => {
                                           const text = (sourceLabel + ' ' + value).toLowerCase();
-                                          if (/fry|yolk sac|newly hatched|first foods|baby brine/.test(text)) return 'Fry feeding frequency and first foods';
+                                          if (/fry|yolk sac|newly hatched|first foods|baby brine/.test(text)) return 'Fry feeding frequency';
                                           if (/juvenile|subadult|growing young/.test(text)) return 'Juvenile feeding frequency';
                                           if (/adult.*feeding frequency|adult maintenance feeding schedule|adult feeding frequency|once daily|once per day|twice daily|feed per day|feeding per day/.test(text)) return 'Adult feeding frequency';
-                                          if (/breeding|conditioning|spawning|recovery feeding/.test(text)) return 'Breeding and recovery feeding';
-                                          if (/portion|underfeed|overfeed|hollow belly|weight loss|thin(?:ner)?|poor growth|missed meals|bloating|body condition|signs of inadequate|signs of excessive/.test(text)) return 'Portion sizes and signs of inadequate or excessive feeding';
-                                          if (/food size|food preparation|prepared staple|prepared food|pellet size|mouth size|particle size|thaw|crush|powdered food/.test(text)) return 'Food size, preparation and suitable prepared foods';
-                                          if (/natural diet|feeding classification|feeding type|dietary classification|wild gut|insect larva|insect larvae|zoobenthos|omnivor|herbivor|carnivor|insectivore|detritivore|feeding adaptation/.test(text)) return 'Natural diet, feeding classification and feeding adaptations';
-                                          if (/feeding behaviour|feeding location|delivery|feeding zone|feeding time|daytime|dusk|night|feeding access|community feeding|leftover|uneaten|food removal|feeding duration|competition|outcompet|monopolis|shy|timid|dominant|species-specific.*caution|feeding difficulty|all fish feed|every fish|spread food/.test(text)) return 'Feeding behaviour, food access and feeding management';
-                                          return 'Food variety, suitable food types, rotation and nutritional balance';
+                                          if (/portion|measured ration|ration size/.test(text)) return 'Portion sizes';
+                                          if (/underfeed|hollow belly|weight loss|thin(?:ner)?|poor growth|missed meals|body condition|signs of inadequate/.test(text)) return 'Signs of underfeeding';
+                                          if (/overfeed|bloating|excessive feeding|signs of excessive/.test(text)) return 'Signs of overfeeding';
+                                          if (/feeding access|community feeding|competition|outcompet|monopolis|shy|timid|dominant|species-specific.*caution|feeding difficulty|all fish feed|every fish|spread food/.test(text)) return 'Feeding access in community aquariums';
+                                          if (/leftover|uneaten|food removal|food waste/.test(text)) return 'Leftover food and removal';
+                                          if (/feeding behaviour|feeding location|delivery|feeding zone|feeding time|daytime|dusk|night|feeding duration/.test(text)) return 'Feeding behaviour and method';
+                                          return 'Suitable food types';
                                         };
                                         const waterParameterLabel = (rawLabel: string) => {
                                           const label = rawLabel.toLowerCase();
@@ -1077,7 +1078,7 @@ function App() {
                                             return groups;
                                           }, [] as { label: string; entries: { key: string; value: string }[] }[]);
                                         const populatedFeedingGroups = categoryNumber === 6 ? groupEntries([...fields, ...noteEntries]) : [];
-                                        // Render all nine approved Feeding fields for every fish profile,
+                                        // Render all ten approved Feeding fields for every fish profile,
                                         // even when a field has not been researched yet. Empty fields remain
                                         // visible as template headings; only evidence-backed text is shown beneath them.
                                         const feedingGroups = categoryNumber === 6

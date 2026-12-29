@@ -19,6 +19,7 @@ const brackishBatch08 = fs.readFileSync(path.join(root, 'src/data/brackish-fish-
 const brackishBatch09 = fs.readFileSync(path.join(root, 'src/data/brackish-fish-research-batch-09.ts'), 'utf8');
 const brackishBatch10 = fs.readFileSync(path.join(root, 'src/data/brackish-fish-research-batch-10.ts'), 'utf8');
 const brackishBatch11 = fs.readFileSync(path.join(root, 'src/data/brackish-fish-research-batch-11.ts'), 'utf8');
+const brackishBatch14 = fs.readFileSync(path.join(root, 'src/data/brackish-fish-research-batch-14.ts'), 'utf8');
 const freshwaterBatch02 = fs.readFileSync(path.join(root, 'src/data/freshwater-fish-research-batch-02.ts'), 'utf8');
 const css = fs.readFileSync(path.join(root, 'src/styles.css'), 'utf8');
 
@@ -35,11 +36,38 @@ const entries = [...canonicalRegister.matchAll(entryPattern)].map(match => ({
   id: match[5],
 }));
 
-test('fish register contains 831 unique canonical listings', () => {
-  assert.equal(entries.length, 831);
-  assert.equal(new Set(entries.map(entry => entry.id)).size, 831);
-  assert.equal(new Set(entries.map(entry => entry.name)).size, 831);
-  assert.ok(catalogue.includes('fishRegisterEntries.length !== 831') && catalogue.includes('expected 831 unique canonical fish listings'), 'Runtime inventory validation must use the same canonical count as the register');
+test('fish register contains 837 unique canonical listings', () => {
+  assert.equal(entries.length, 837);
+  assert.equal(new Set(entries.map(entry => entry.id)).size, 837);
+  assert.equal(new Set(entries.map(entry => entry.name)).size, 837);
+  assert.ok(catalogue.includes('fishRegisterEntries.length !== 837') && catalogue.includes('expected 837 unique canonical fish listings'), 'Runtime inventory validation must use the same canonical count as the register');
+});
+
+
+
+test('public fish profiles hide internal research completion labels and show current inventory progress', () => {
+  assert.doesNotMatch(app, /RESEARCH INCOMPLETE · OPEN ITEMS SHOWN|RESEARCHED DRAFT · REVIEW STILL OPEN/);
+  assert.match(app, /837 unique listings across 32 populated groups/);
+  assert.match(app, /Freshwater shows 800, Brackish 106 and Marine 62 assignments/);
+});
+
+test('Brackish Batch 14 connects ten profiles and ten individually attributed image candidates without duplicate IDs', () => {
+  const ids = ['catathyridium-jenynsii','cyclopsetta-sp-colombia','datnioides-campbelli','datnioides-microlepis','datnioides-undecimradiatus','epinephelus-lanceolatus','megalops-atlanticus','omobranchus-zebra','platycephalus-indicus','gymnothorax-polyuranodon'];
+  for (const id of ids) {
+    assert.equal(entries.filter(entry => entry.id === id).length, 1, 'Exactly one canonical fish row for ' + id);
+    assert.ok(brackishBatch14.includes("'" + id + "': profile({"), 'Missing research profile ' + id);
+    assert.ok(data.includes("import { BRACKISH_FISH_RESEARCH_BATCH_14 }"), 'Batch 14 must be imported into the profile aggregator');
+    const image = imageCandidates[id];
+    assert.ok(image && image.imageUrl && image.imageSourceUrl && image.imageCredit && image.imageLicense, 'Missing image attribution for ' + id);
+    assert.equal(image.imageTargetId, id);
+  }
+  for (const id of ['cyclopsetta-sp-colombia','omobranchus-zebra','gymnothorax-polyuranodon']) {
+    assert.equal(imageCandidates[id].imageMatchType, 'lookalike');
+    assert.equal(imageCandidates[id].imageStatus, 'lookalike_pending_authorisation');
+  }
+  for (const label of ['Adult feeding frequency:','Juvenile feeding frequency:','Fry feeding frequency:','Suitable food types:','Feeding behaviour and method:','Portion sizes:','Feeding access in community aquariums:','Leftover food and removal:','Signs of underfeeding:','Signs of overfeeding:']) assert.ok(brackishBatch14.includes(label), 'Missing Batch 14 feeding field ' + label);
+  assert.ok(brackishBatch14.includes('researchChecklist: batch14ResearchChecklist'), 'All batch 14 profiles must render the standard 12-section template');
+  for (const label of ["return 'Adult feeding frequency'", "return 'Juvenile feeding frequency'", "return 'Fry feeding frequency'", "return 'Suitable food types'", "return 'Feeding behaviour and method'", "return 'Portion sizes'", "return 'Feeding access in community aquariums'", "return 'Leftover food and removal'", "return 'Signs of underfeeding'", "return 'Signs of overfeeding'"]) assert.ok(app.includes(label), 'App must route evidence into the visible Feeding field: ' + label);
 });
 
 test('Brackish Batch 11 connects ten unique research-incomplete profiles', () => {
@@ -74,12 +102,12 @@ test('water-type assignments and pending identities remain explicit', () => {
   const brackish = entries.filter(entry => entry.water.split(', ').includes('Brackish'));
   const marine = entries.filter(entry => entry.water.split(', ').includes('Marine'));
   assert.equal(pending.length, 0);
-  assert.equal(freshwater.length, 797);
-  assert.equal(brackish.length, 102);
-  assert.equal(marine.length, 59);
-  assert.equal(freshwater.length + pending.length, 797, 'Freshwater review directory includes pending entries without treating them as confirmed freshwater');
-  assert.equal(brackish.length, 102);
-  assert.equal(marine.length, 59);
+  assert.equal(freshwater.length, 800);
+  assert.equal(brackish.length, 106);
+  assert.equal(marine.length, 62);
+  assert.equal(freshwater.length + pending.length, 800, 'Freshwater review directory includes pending entries without treating them as confirmed freshwater');
+  assert.equal(brackish.length, 106);
+  assert.equal(marine.length, 62);
   assert.equal(new Set(entries.map(entry => entry.group)).size, 32, 'All canonical fish groups must remain represented');
   assert.equal(entries.filter(entry => entry.group === 'Plecos & suckermouth catfish').length, 525, 'Pleco directory count must match the canonical register');
   assert.ok(entries.some(entry => entry.id === 'pleco-l062' && entry.group === 'Whiptails & twig catfish'), 'L062 must remain in the Whiptails group');
@@ -199,7 +227,7 @@ test('every canonical fish is constructed from the register and receives a photo
   assert.match(app, /<FishPhotoSlot record=\{record\} \/>/);
 });
 
-test('all 831 fish receive the standard 12-category research profile without repeating the field checklist', () => {
+test('all 837 fish receive the standard 12-category research profile without repeating the field checklist', () => {
   const profiles = fs.readFileSync(path.join(root, 'src/data/fish-research-profiles.ts'), 'utf8');
   assert.match(catalogue, /FISH_RESEARCH_PROFILES\[entry\.id\] \|\| \(placement\.subcategory === 'Corydoras & Aspidoras'[\s\S]*?createPendingFishResearchProfile\(entry\.id\)\)/);
   assert.match(catalogue, /researchChecklist: FISH_RESEARCH_CHECKLIST\.map/);
@@ -1076,11 +1104,11 @@ test('all attributed fish image candidates are included in the catalogue review 
   const imageCandidates = JSON.parse(fs.readFileSync(path.join(root, 'src/data/research-image-candidates.json'), 'utf8'));
   const fishIds = new Set(entries.map(entry => entry.id));
   const matched = Object.entries(imageCandidates).filter(([id, image]) => fishIds.has(id) && image.imageUrl && image.imageSourceUrl && image.imageCredit && image.imageLicense);
-  assert.equal(matched.length, 135, 'Count only image candidates attached to canonical fish IDs');
+  assert.equal(matched.length, 147, 'Count only image candidates attached to canonical fish IDs');
   assert.equal(matched.filter(([, image]) => image.imageStatus === 'cleared').length, 26);
-  assert.equal(matched.filter(([, image]) => image.imageStatus === 'needs_review').length, 106);
+  assert.equal(matched.filter(([, image]) => image.imageStatus === 'needs_review').length, 115);
   assert.equal(matched.filter(([, image]) => image.imageStatus === 'lookalike_authorised').length, 2);
-  assert.equal(matched.filter(([, image]) => image.imageStatus === 'lookalike_pending_authorisation').length, 1);
+  assert.equal(matched.filter(([, image]) => image.imageStatus === 'lookalike_pending_authorisation').length, 4);
   const freshwaterPhotoBatch01 = ['dawkinsia-assimilis','rocio-octofasciata-trade-archocentrus','dimidiochromis-compressiceps','aulonocara-hansbaenschi','guianacara-sphenozona'];
   for (const id of freshwaterPhotoBatch01) {
     const image = imageCandidates[id];
@@ -1119,8 +1147,8 @@ test('all attributed fish image candidates are included in the catalogue review 
   }
   const brackish = entries.filter(entry => entry.water.split(', ').includes('Brackish'));
   const brackishCandidates = matched.filter(([id]) => brackish.some(entry => entry.id === id));
-  assert.equal(brackish.length, 102, 'Brackish fish inventory must match the active canonical register');
-  assert.equal(brackishCandidates.length, 64, 'Brackish image candidates must include the 11 existing plus 53 new candidates');
+  assert.equal(brackish.length, 106, 'Brackish fish inventory must match the active canonical register');
+  assert.equal(brackishCandidates.length, 74, 'Brackish image candidates must include the previous 68 plus 6 new batch 14 brackish candidates');
   const firstBrackishPhotoBatch = ['brachygobius-doriae','gobioides-broussonnetii','monodactylus-sebae','scatophagus-argus','dichotomyctere-nigroviridis','monodactylus-argenteus','scatophagus-tetracanthus','zenarchopterus-dunckeri','lucania-parva','fundulus-heteroclitus','syngnathus-scovelli','cyprinodon-variegatus','fundulus-grandis','terapon-jarbua'];
   for (const id of firstBrackishPhotoBatch) {
     const entry = brackish.find(item => item.id === id);

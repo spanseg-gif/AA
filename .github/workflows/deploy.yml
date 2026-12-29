@@ -139,7 +139,42 @@ jobs:
             if (!root.children || !root.text.trim()) throw new Error('The app rendered a blank #root element.');
             if (!root.text.includes('Aquarium Adventure')) throw new Error('The app shell did not render the Aquarium Adventures brand.');
             console.log('PASS: Chromium rendered the Aquarium Adventures app shell.');
-            console.log(root.text.slice(0, 500));
+
+            const photoChecks = [
+              { water: 'Fresh Water', group: 'Other freshwater fish', name: 'Paraná Freshwater Sole', lookalike: false },
+              { water: 'Fresh Water', group: 'Other freshwater fish', name: 'Indonesian Tiger Datnoid', lookalike: false },
+              { water: 'Fresh Water', group: 'Other freshwater fish', name: 'Mekong Tiger Perch', lookalike: false },
+              { water: 'Brackish Water', group: 'Other brackish fish', name: 'Colombian Toothed Flounder (trade form)', lookalike: true },
+              { water: 'Brackish Water', group: 'Other brackish fish', name: 'New Guinea Tiger Perch', lookalike: false },
+              { water: 'Brackish Water', group: 'Other brackish fish', name: 'Giant Grouper', lookalike: false },
+              { water: 'Brackish Water', group: 'Other brackish fish', name: 'Atlantic Tarpon', lookalike: false },
+              { water: 'Brackish Water', group: 'Other brackish fish', name: 'Zebra Blenny', lookalike: true },
+              { water: 'Brackish Water', group: 'Other brackish fish', name: 'Bartail Flathead', lookalike: false },
+              { water: 'Brackish Water', group: 'Other brackish fish', name: 'Freshwater Moray', lookalike: true },
+            ];
+            for (const check of photoChecks) {
+              await page.goto('https://spanseg-gif.github.io/AA/', { waitUntil: 'domcontentloaded', timeout: 60000 });
+              await page.locator('.nav-item').filter({ hasText: check.water }).first().click();
+              await page.locator('.category-card').filter({ hasText: /^Fish/ }).first().click();
+              await page.locator('.dashboard-tile').filter({ hasText: check.group }).first().click();
+              const search = page.getByLabel('Search species in this group');
+              await search.waitFor({ state: 'visible', timeout: 20000 });
+              await search.fill(check.name);
+              const row = page.locator('.organism-list-row').filter({ hasText: check.name }).first();
+              await row.waitFor({ state: 'visible', timeout: 20000 });
+              await row.click();
+              const slot = page.locator('.fish-detail-blank .fish-photo-slot').first();
+              await slot.waitFor({ state: 'visible', timeout: 20000 });
+              const photo = slot.locator('img').first();
+              await photo.scrollIntoViewIfNeeded();
+              const handle = await photo.elementHandle();
+              if (!handle) throw new Error('No photo element for ' + check.name);
+              await page.waitForFunction(image => image.complete && image.naturalWidth > 0, handle, { timeout: 30000 });
+              const note = await slot.locator('.fish-photo-review-note').innerText().catch(() => '');
+              if (check.lookalike && !note.includes('Lookalike candidate')) throw new Error('Lookalike warning missing for ' + check.name + ': ' + note);
+              if (!check.lookalike && !note.includes('Image candidate')) throw new Error('Exact-image review label missing for ' + check.name + ': ' + note);
+              console.log('PASS: ' + check.name + ' detail page rendered its attributed image (' + (check.lookalike ? 'lookalike clearly labelled' : 'exact-taxon candidate') + ').');
+            }
           } finally {
             await browser.close();
           }
