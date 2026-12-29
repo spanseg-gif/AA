@@ -70,6 +70,7 @@ export const BRACKISH_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfile
     unresolved: ['Resolve the species identity using diagnostic morphology or DNA and retain the trade locality label meanwhile.', 'Obtain a measured adult size and life-stage information.', 'Verify the importer-reported 2.5 g/L salinity and establish a safe captive range.', 'Establish diet, prepared-food acceptance, lifespan and growth.', 'Find any species-specific spawning or larval-rearing record.', 'Verify South African import and possession requirements.'],
     sources: [
       { label: 'Aquarist Atlas — Cyclopsetta sp. "Colombia" (trade form)', url: 'https://www.aquaristatlas.com/oddballs/cyclopsetta-sp-colombia/' },
+      { label: 'Aquarium Glaser — Cyclopsetta sp. imported from Colombia', url: 'https://www.aquariumglaser.de/en/26-flatfishes/cyclopsetta-sp/' },
       { label: 'FishBase — Cyclopsetta genus search', url: 'https://www.fishbase.se/summary/Cyclopsetta.html' },
       { label: 'FAO — species and fisheries reference portal', url: 'https://www.fao.org/fishery/en/collection/species' }
     ]
@@ -109,7 +110,7 @@ export const BRACKISH_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfile
     unresolved: ['Verify a complete species-specific captive temperature and chemistry range.', 'Establish minimum adult footprint and group/territorial requirements.', 'Confirm diet balance, prepared-food acceptance and long-term health.', 'Find documented captive spawning and fry-rearing data.', 'Verify South African import and possession requirements.'],
     sources: [
       { label: 'Seriously Fish — Indonesian Tiger Datnoid', url: 'https://www.seriouslyfish.com/species/datnioides-microlepis/' },
-      { label: 'FishBase — Datnioides microlepis', url: 'https://www.fishbase.se/summary/14506' },
+      { label: 'FishBase — Datnioides microlepis', url: 'https://www.fishbase.org/summary/Datnioides-microlepis.html' },
       { label: 'Wikimedia Commons image source — Finescale tigerfish', url: 'https://commons.wikimedia.org/wiki/File:Datnioides_microlepis_Natural_History_Museum_University_of_Pisa.jpg' }
     ]
   }, feeding('Predatory animal foods; precise captive nutritional proportions and acceptance of prepared foods are not established.', 'A large ambush predator; food must be sized appropriately and offered without exposing smaller fish to predation.', 'Small fish and invertebrates may be prey. Do not recommend as a community-safe species.')),
@@ -129,7 +130,7 @@ export const BRACKISH_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfile
     unresolved: ['Verify maximum total length and sex-specific growth.', 'Establish aquarium water parameters and minimum adult footprint.', 'Confirm natural diet and complete captive feeding protocol.', 'Find species-specific breeding and larval data.', 'Check current conservation assessment and responsible captive-bred availability.', 'Verify South African import and possession status.'],
     sources: [
       { label: 'Seriously Fish — Mekong Tiger Perch', url: 'https://www.seriouslyfish.com/species/datnioides-undecimradiatus' },
-      { label: 'FishBase — Datnioides undecimradiatus', url: 'https://www.fishbase.se/summary/16200' },
+      { label: 'FishBase — Datnioides undecimradiatus', url: 'https://www.fishbase.org/summary/Datnioides-undecimradiatus' },
       { label: 'Wikimedia Commons — Datnioides undecimradiatus image', url: 'https://commons.wikimedia.org/wiki/File:Datnioides_undecimradiatus_(Roberts_%26_Kottelat,_1994).jpg' }
     ]
   }, feeding('Predatory foods; species-specific captive dietary ratios and prepared-food acceptance are not established.', 'Offer only appropriate meaty foods in a specialist setting; monitor actual intake and water quality.', 'Small fish and invertebrates are potential prey; no ordinary community compatibility is supported.')),
