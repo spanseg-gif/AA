@@ -147,9 +147,7 @@ jobs:
             console.log('PASS: Chromium rendered the Aquarium Adventures app shell.');
 
             const photoChecks = [
-              { water: 'Fresh Water', group: 'Whiptails & twig catfish', name: 'Whiptail catfish', lookalike: false, illustration: true, ownerConfirmed: false },
-              { water: 'Fresh Water', group: 'Whiptails & twig catfish', name: 'Common whiptail catfish', lookalike: false, illustration: true, ownerConfirmed: false },
-              { water: 'Fresh Water', group: 'Whiptails & twig catfish', name: 'Twig catfish (Farlowella group)', lookalike: false, illustration: true, ownerConfirmed: false },
+              { water: 'Fresh Water', name: 'Freshwater Moray', lookalike: false, illustration: true, ownerConfirmed: true },
             ];
             // Global catalogue search must resolve the Moray from a different water section.
             await page.goto('https://spanseg-gif.github.io/AA/', { waitUntil: 'domcontentloaded', timeout: 60000 });
