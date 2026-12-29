@@ -38,10 +38,13 @@ function canonicalIds(md){
 async function main(){
  const r=await fetch(URL_BASE+'/rest/v1/catalogue_image_overrides?select=*&sync_status=eq.pending&order=updated_at.asc',{headers:{apikey:KEY,Authorization:'Bearer '+KEY}});
  if(!r.ok)throw Error('Could not read pending photo queue: '+r.status);
- const rows=await r.json();
- if(!rows.length){console.log('No pending photo uploads.');return;}
- const token=await oidc();
+ const queuedRows=await r.json();
  const ids=canonicalIds(await readFile(REGISTER,'utf8'));
+ const rows=queuedRows.filter(row=>ids.has(row.fish_id));
+ const skipped=queuedRows.length-rows.length;
+ if(skipped)console.log('Ignored '+skipped+' pending photo upload(s) for fish IDs no longer present in the canonical inventory; queue records retained and no catalogue entry was changed.');
+ if(!rows.length){console.log('No pending uploads for current canonical fish inventory.');return;}
+ const token=await oidc();
  const registry=JSON.parse(await readFile(REG,'utf8'));
  const ready=[],bad=[];
  for(const row of rows){
