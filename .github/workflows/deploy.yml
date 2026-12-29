@@ -141,7 +141,7 @@ jobs:
             console.log('PASS: Chromium rendered the Aquarium Adventures app shell.');
 
             const photoChecks = [
-              { water: 'Fresh Water', group: 'Other freshwater fish', name: 'Paraná Freshwater Sole', lookalike: false },
+              { water: 'Fresh Water', group: 'Other freshwater fish', name: 'Paraná Freshwater Sole', lookalike: false, illustration: true },
               { water: 'Fresh Water', group: 'Other freshwater fish', name: 'Indonesian Tiger Datnoid', lookalike: false },
               { water: 'Fresh Water', group: 'Other freshwater fish', name: 'Mekong Tiger Perch', lookalike: false },
               { water: 'Brackish Water', group: 'Other brackish fish', name: 'Colombian Toothed Flounder (trade form)', lookalike: true },
@@ -193,8 +193,10 @@ jobs:
               await page.waitForFunction(image => image.complete && image.naturalWidth > 0, handle, { timeout: 30000 });
               const note = await slot.locator('.fish-photo-review-note').innerText().catch(() => '');
               if (check.lookalike && !note.includes('Lookalike candidate')) throw new Error('Lookalike warning missing for ' + check.name + ': ' + note);
-              if (!check.lookalike && !note.includes('Image candidate')) throw new Error('Exact-image review label missing for ' + check.name + ': ' + note);
-              console.log('PASS: ' + check.name + ' detail page rendered its attributed image (' + (check.lookalike ? 'lookalike clearly labelled' : 'exact-taxon candidate') + ').');
+              if (check.illustration && (!note.includes('AI-generated illustration') || !note.includes('not a documentary photograph'))) throw new Error('AI illustration disclosure missing for ' + check.name + ': ' + note);
+              if (!check.lookalike && !check.illustration && !note.includes('Image candidate')) throw new Error('Exact-image review label missing for ' + check.name + ': ' + note);
+              const imageStatus = check.lookalike ? 'lookalike clearly labelled' : check.illustration ? 'AI illustration clearly disclosed' : 'exact-taxon candidate';
+              console.log('PASS: ' + check.name + ' detail page rendered its attributed image (' + imageStatus + ').');
             }
           } finally {
             await browser.close();
