@@ -1,9 +1,10 @@
-import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
-import test from 'node:test';
+const assert = require('node:assert/strict');
+const { readFileSync } = require('node:fs');
+const test = require('node:test');
+const path = require('node:path');
 
-const app = readFileSync(new URL('../src/App.tsx', import.meta.url), 'utf8');
-const styles = readFileSync(new URL('../src/styles.css', import.meta.url), 'utf8');
+const app = readFileSync(path.join(__dirname, '../src/App.tsx'), 'utf8');
+const styles = readFileSync(path.join(__dirname, '../src/styles.css'), 'utf8');
 
 test('admin photo management opens from the photo slot instead of a bottom upload panel', () => {
   assert.match(app, /className="fish-photo-manage-trigger"/);
