@@ -28,3 +28,11 @@ The photo-sync workflow must process the three pending records, commit the image
 - Updated the sync worker to wait for the push-triggered deployment instead of launching a second overlapping deployment.
 - Preserved the owner's exact-match confirmation in the registry status and notes; AI-generated attribution remains explicit.
 - Three photo rows reset to pending after the earlier overlapping deployment caused their status callback to mark them failed. The retry will reprocess them and perform live-byte verification.
+
+
+## Final focused retry — 2026-12-29
+
+- Three owner-confirmed exact fish images remain in the GitHub registry and public image folder: Freshwater Moray, Paraná Freshwater Sole (Piranha Sole record), and Boeseman's Rainbowfish.
+- Their attribution and AI-generated artwork rights text are corrected and their status is owner-confirmed exact, not pending species review.
+- The browser verification now focuses on these three uploads to avoid unrelated catalogue-photo checks obscuring this task.
+- The sync rows were reset to pending for one final run after the latest Pages deployment; the worker must record GitHub commit/path and verify the live bytes before completion.
