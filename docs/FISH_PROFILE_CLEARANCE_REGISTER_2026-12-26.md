@@ -2174,7 +2174,7 @@ The no-pending workflow path and current app deployment are verified. There are 
 
 ## Brackish profile completion and duplicate reconciliation — Batch 15 — 29 December 2026
 
-**Status: Implemented in GitHub; build, deployment and live verification pending.**
+**Status: Completed & verified.** GitHub Actions workflow [#52482495579](https://github.com/spanseg-gif/AA/actions/runs/52482495579) passed regression tests, TypeScript/production build, GitHub Pages publication, live-site/bundle/deployed-commit checks and Chromium app-shell verification for deployed commit `47d2d4d3e7a98631ea1deb14f4517b8353e17f12`.
 
 - Reviewed 15 existing catalogue entries; no new fish identities were added.
 - Added 14 research-incomplete profile records: Filament barb (*Dawkinsia filamentosa*), unidentified Bumblebee goby (*Brachygobius* sp.), Snakehead gudgeon (*Giuris margaritaceus*), Clown killifish (*Epiplatys annulatus*), Common carp (*Cyprinus carpio*), River pipefish (*Syngnathus watermeyeri*), Cape moony (*Monodactylus falciformis*), White sea catfish (*Galeichthys feliceps*), Southern mullet (*Chelon richardsonii*), Striped mullet (*Liza tricuspidens*), Evenfin pursemouth (*Gerres methueni*), Spotted grunter (*Pomadasys commersonnii*), Cape stumpnose (*Rhabdosargus holubi*) and River bream (*Acanthopagrus berda*).
@@ -2184,4 +2184,4 @@ The no-pending workflow path and current app deployment are verified. There are 
 - Removed freshwater primary placement from Cape moony, Southern mullet and River bream. Their adult ecology is coastal/marine with estuarine life-stage use; freshwater tolerance or occasional records are not enough to make them freshwater-primary aquarium listings.
 - **Canonical inventory:** 836 unique fish rows, 796 freshwater, 105 brackish and 62 marine assignments (963 overlapping memberships); zero water-type-pending records. No records were added by this batch.
 - **Images:** no image files were uploaded or assigned. No exact-identity image with verified reuse permission was cleared; image counts remain unchanged.
-- **Remaining checks:** confirm current South African legal/trade status, complete captive-care unknowns, run regression tests and TypeScript/Vite build, publish to GitHub Pages, then verify the live inventory and detail-page rendering.
+- **Remaining research:** South African legal/trade checks and species-specific captive-care unknowns remain open. The automated live check verified the app shell, bundle/deployed commit and selected existing detail pages, but did not individually open all 14 Batch 15 fish detail pages. No image assets were cleared or assigned.
