@@ -19,7 +19,7 @@ async function oidc(){
  return (await r.json()).value;
 }
 async function setStatus(token,row,outcome,extra={}){
- const r=await fetch(CALLBACK,{method:'POST',headers:{apikey:KEY,Authorization:'Bearer '+token,'Content-Type':'application/json'},body:JSON.stringify({fishId:row.fish_id,outcome,...extra})});
+ const r=await fetch(CALLBACK,{method:'POST',headers:{apikey:KEY,Authorization:'Bearer '+token,'Content-Type':'application/json'},body:JSON.stringify({fishId:row.fish_id,photoId:row.photo_id||null,outcome,...extra})});
  if(!r.ok)throw Error('Could not record '+outcome+' for '+row.fish_id+': '+(await r.text()).slice(0,300));
 }
 function imageType(b){
@@ -39,9 +39,14 @@ async function main(){
  const r=await fetch(URL_BASE+'/rest/v1/catalogue_image_overrides?select=*&sync_status=eq.pending&order=updated_at.asc',{headers:{apikey:KEY,Authorization:'Bearer '+KEY}});
  if(!r.ok)throw Error('Could not read pending photo queue: '+r.status);
  const queuedRows=await r.json();
+ const additionalResponse=await fetch(URL_BASE+'/rest/v1/catalogue_fish_additional_photos?select=*&is_active=eq.true&sync_status=eq.pending&order=updated_at.asc',{headers:{apikey:KEY,Authorization:'Bearer '+KEY}});
+ if(!additionalResponse.ok)throw Error('Could not read pending additional-photo queue: '+additionalResponse.status);
+ const additionalRows=(await additionalResponse.json()).map(row=>({...row,_additional:true}));
  const ids=canonicalIds(await readFile(REGISTER,'utf8'));
- const rows=queuedRows.filter(row=>ids.has(row.fish_id));
- const skipped=queuedRows.length-rows.length;
+ const primaryRows=queuedRows.filter(row=>ids.has(row.fish_id));
+ const validAdditionalRows=additionalRows.filter(row=>ids.has(row.fish_id));
+ const rows=[...primaryRows,...validAdditionalRows];
+ const skipped=(queuedRows.length-primaryRows.length)+(additionalRows.length-validAdditionalRows.length);
  if(skipped)console.log('Ignored '+skipped+' pending photo upload(s) for fish IDs no longer present in the canonical inventory; queue records retained and no catalogue entry was changed.');
  if(!rows.length){console.log('No pending uploads for current canonical fish inventory.');return;}
  const token=await oidc();
@@ -58,15 +63,17 @@ async function main(){
    const bytes=Buffer.from(await image.arrayBuffer()),ext=imageType(bytes);
    const sha=createHash('sha256').update(bytes).digest('hex');
    const stamp=String(row.updated_at||Date.now()).replace(/[^0-9]/g,'').slice(0,14);
-   const name=row.fish_id+'-'+stamp+'-'+sha.slice(0,10)+'.'+ext;
+   const name=row.fish_id+'-'+(row.photo_id||'main')+'-'+stamp+'-'+sha.slice(0,10)+'.'+ext;
    const file='public/images/catalogue/user-uploads/'+name;
    const url=SITE+'images/catalogue/user-uploads/'+name;
    const web='/AA/images/catalogue/user-uploads/'+name;
-   const prev=registry[row.fish_id]||{};
-   const status=row.match_type==='exact'?(row.image_kind==='ai_generated'?'generated_ai_user_confirmed_exact':'user_confirmed_exact'):row.image_kind==='ai_generated'?'generated_ai_pending_visual_review':'lookalike_pending_authorisation';
-   registry[row.fish_id]={...prev,imageUrl:web,imageSourceUrl:row.source_url||url,imageCredit:row.attribution,imageLicense:row.licence_name,imageStatus:status,imageMatchType:row.match_type,imageReviewedAt:new Date().toISOString().slice(0,10),imageNotes:[row.notes||'',row.match_type==='exact'?'Exact species match confirmed by the Aquarium Adventures project owner.':'Lookalike image; owner confirmation required before exact-match use.','GitHub file: '+web].filter(Boolean).join(' ')};
+   if(!row._additional){
+    const prev=registry[row.fish_id]||{};
+    const status=row.match_type==='exact'?(row.image_kind==='ai_generated'?'generated_ai_user_confirmed_exact':'user_confirmed_exact'):row.image_kind==='ai_generated'?'generated_ai_pending_visual_review':'lookalike_pending_authorisation';
+    registry[row.fish_id]={...prev,imageUrl:web,imageSourceUrl:row.source_url||url,imageCredit:row.attribution,imageLicense:row.licence_name,imageStatus:status,imageMatchType:row.match_type,imageReviewedAt:new Date().toISOString().slice(0,10),imageNotes:[row.notes||'',row.match_type==='exact'?'Exact species match confirmed by the Aquarium Adventures project owner.':'Lookalike image; owner confirmation required before exact-match use.','GitHub file: '+web].filter(Boolean).join(' ')};
+   }
    await mkdir(path.dirname(file),{recursive:true});await writeFile(file,bytes);
-   ready.push({row,file,url,web,sha});console.log('Prepared '+row.common_name+' ('+row.fish_id+').');
+   ready.push({row,file,url,web,sha,additional:!!row._additional});console.log('Prepared '+row.common_name+' ('+row.fish_id+(row.photo_id?' / '+row.photo_id:'')+').');
   }catch(e){bad.push({row,error:e.message||String(e)});console.error('Rejected '+row.fish_id+': '+(e.message||e));}
  }
  for(const x of bad)await setStatus(token,x.row,'failed',{errorMessage:x.error});
