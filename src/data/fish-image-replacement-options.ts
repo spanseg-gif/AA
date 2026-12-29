@@ -25,6 +25,7 @@ export const FISH_IMAGE_REPLACEMENT_OPTIONS: FishImageReplacementOption[] = [
   { id: 'pangio-myersi', commonName: "Myers' giant kuhli loach" },
   { id: 'acantopsis-dialuzona-trade-choirorhynchos', commonName: 'Horseface loach — identity unresolved', disabled: true },
   { id: 'gastromyzon-punctulatus', commonName: 'Spotted Borneo sucker' },
+  { id: 'gymnothorax-polyuranodon', commonName: 'Freshwater moray' },
   { id: 'monodactylus-kottelati', commonName: "Kottelat's moony" },
   { id: 'platystacus-cotylephorus', commonName: 'Banded banjo catfish' },
   { id: 'allenbatrachus-grunniens', commonName: 'Grunting toadfish' },
