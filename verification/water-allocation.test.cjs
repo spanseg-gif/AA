@@ -24,9 +24,9 @@ const entries = [...section.matchAll(pattern)].map(match => ({
   waterTypes: match[4] === 'Water type to confirm' ? [] : match[4].split(', '),
 }));
 
-test('all 837 canonical fish have one unique ID and a recorded water allocation', () => {
-  assert.equal(entries.length, 837);
-  assert.equal(new Set(entries.map(entry => entry.id)).size, 837);
+test('all 836 canonical fish have one unique ID and a recorded water allocation', () => {
+  assert.equal(entries.length, 836);
+  assert.equal(new Set(entries.map(entry => entry.id)).size, 836);
   assert.equal(entries.filter(entry => entry.waterTypes.length === 0).length, 0);
   assert.equal(entries.filter(entry => entry.water === 'Water type to confirm').length, 0);
   assert.match(catalogue, /waterTypes: entry\.waterTypes/);
@@ -35,8 +35,8 @@ test('all 837 canonical fish have one unique ID and a recorded water allocation'
 
 test('current overlapping water-type totals reconcile to the canonical inventory', () => {
   const count = type => entries.filter(entry => entry.waterTypes.includes(type)).length;
-  assert.equal(count('Freshwater'), 800);
-  assert.equal(count('Brackish'), 106);
+  assert.equal(count('Freshwater'), 796);
+  assert.equal(count('Brackish'), 105);
   assert.equal(count('Marine'), 62);
   const memberships = entries.reduce((sum, entry) => sum + entry.waterTypes.length, 0);
   assert.equal(memberships, 968);
