@@ -862,3 +862,32 @@ Added a dedicated **Outstanding Work** navigation entry and Project Progress pag
 - Non-admin visitors do not see management controls. Existing database and Storage administrator-only write policies are unchanged.
 - **Scope limitation:** the current `catalogue_image_overrides` table is keyed by `fish_id` and supports one managed main image per fish. This UI change does not yet create independent male, female, juvenile, locality or variety photo slots. Those require a separate multi-image data model and GitHub image-sync workflow before they can be safely offered.
 - PR #84 merged to `main` as commit `011cfcdf6c97587077882f80cb1a5c5d01755693`. Its first `pull_request_target` deployment run (`52488111960`) ended with `startup_failure` before any jobs were created; this is not a build pass and no live update is claimed. A fresh push-triggered build/deployment is being requested by this status checkpoint.
+
+
+## 29 December 2026 — Multi-photo fish gallery foundation
+
+- [x] Opened draft PR [#85](https://github.com/spanseg-gif/AA/pull/85) from `feature/fish-photo-collage`; it remains unmerged and is not a live deployment.
+- [x] Added an additive Supabase table, `catalogue_fish_additional_photos`, with one UUID per photo and independent source, creator, licence, image-kind, match, storage and GitHub-sync metadata.
+- [x] Applied and verified the additive database migration. The new table has RLS enabled; public users can read active photos, while insert/update/delete are restricted to the AA administrator.
+- [x] Added a transaction-locked database guard allowing up to five additional active photos per fish. The existing main photo remains separate, giving up to six displayed images in total.
+- [x] Added regression checks for independent photo identity, metadata retention, the five-additional-photo limit, administrator-only writes and preservation of the existing main-photo table.
+- [x] Added the new regression test to the npm test script.
+- [x] Connected the additional-photo gallery to the shared fish photo slot used across fish detail profiles; the main photo and up to five additional images are rendered as one responsive collage, while the catalogue-card thumbnail remains separate.
+- [x] Added phone-first tap-to-manage actions on each additional photo: Add another photo, Replace this photo and Remove this photo. Upload metadata and rights confirmation are retained.
+- [ ] Responsive layout, all one-to-six photo counts, add/replace/remove behaviour and mobile rendering have not yet passed automated or live visual verification.
+- [x] Extended the GitHub photo-sync worker to drain the additional-photo queue, commit each asset under a unique photo-ID filename, and leave the primary image registry untouched for additional images.
+- [x] Extended the sync-status Edge Function to update an additional photo by its UUID while retaining the existing GitHub OIDC repository/ref/workflow checks; deployed compatible function version 3 to Supabase.
+- [ ] The updated worker has not yet passed a GitHub Actions run, and no additional-photo upload has been attempted. Do not upload additional gallery photos until the worker is tested end-to-end.
+- [ ] Build, tests, deployment and live visual verification remain pending. PR #85 must not be merged or described as complete until the full gallery and sync workflow pass.
+- **Status:** Database and gallery UI implemented on the draft branch; database migration and Edge Function deployed; full app build, regression suite, sync-worker end-to-end test and live visual verification are still pending.
+
+
+### Verification checkpoint — 29 December 2026
+
+- GitHub Actions run [#26](https://github.com/spanseg-gif/AA/actions/runs/52490905113) passed all regression tests and the TypeScript/Vite production build on commit `111940de28cec594cbbaa7b647a3c14459010666`.
+- That run included the new multi-photo schema, sync-routing and collage tests. The previous failing appearance-slot test was updated to match the composite gallery fallback.
+- Corrected the layout breakpoints so one image is large, two images sit side by side, and three to six images use a large primary image with a compact two-column supporting collage.
+- Latest source checkpoint: `2531dedc5ea984028bb21514d3f8b96e2ee751a7`. GitHub Actions run [#39](https://github.com/spanseg-gif/AA/actions/runs/52491143934) passed **44/44 regression tests**, TypeScript checking and the Vite production build.
+- Ran a rolled-back database guard test: five additional photo rows were accepted and a sixth was rejected; no test rows were retained.
+- The Supabase Edge Function is at version 3. The additional-photo sync path has not yet been exercised with a real upload.
+- **Status:** Database limit, regression suite and production build verified. PR #85 remains draft and unmerged. Live deployment and visual/browser checks are still outstanding.

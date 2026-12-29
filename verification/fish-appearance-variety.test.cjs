@@ -35,7 +35,7 @@ test('fish photo slots do not render empty or unavailable-photo placeholders', (
   const start = app.indexOf('function FishPhotoSlot(');
   const end = app.indexOf('function FishAppearancePhotoCard', start);
   const photoSlot = app.slice(start, end);
-  assert.match(photoSlot, /if \(!showImage \|\| failed \|\| !displayRecord\.imageUrl\) return null/);
+  assert.ok(photoSlot.includes('if (!photoAvailable && !canManage) return <div className="fish-photo-composite"><FishAdditionalPhotoGallery record={record} hasPrimary={false} /></div>;'));
   assert.doesNotMatch(photoSlot, /Photo coming soon|No reusable image found yet|Photo permission required/);
 });
 
