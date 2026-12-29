@@ -20,6 +20,7 @@ import CompatibilityAssessment from './components/CompatibilityAssessment';
 import AquaticPlantHealth from './components/AquaticPlantHealth';
 import FaultFinding from './components/FaultFinding';
 import { useAuth } from './auth/AuthContext';
+import { FISH_APPEARANCE_PROFILES, type FishAppearancePhoto } from './data/fish-appearance-profiles';
 import AuthPanel from './components/AuthPanel';
 import ImageSearchPanel from './components/ImageSearchPanel';
 import { supabase } from './auth/supabase';
@@ -188,7 +189,7 @@ function withImageOverride(record: CanonicalCatalogueRecord, override?: Catalogu
   return record as CanonicalCatalogueRecord & { imageNotes?: string; imageStatus?: string };
 }
 
-function FishPhotoSlot({ record, compact = false }: { record: CanonicalCatalogueRecord & { imageNotes?: string; imageStatus?: string }; compact?: boolean }) {
+function FishPhotoSlot({ record, compact = false, caption }: { record: CanonicalCatalogueRecord & { imageNotes?: string; imageStatus?: string }; compact?: boolean; caption?: string }) {
   const imageOverrides = useContext(CatalogueImageOverridesContext);
   const displayRecord = withImageOverride(record, imageOverrides[record.id]);
   const [failed, setFailed] = useState(false);
@@ -211,31 +212,73 @@ function FishPhotoSlot({ record, compact = false }: { record: CanonicalCatalogue
     : ownerConfirmedExact
       ? 'Exact fish match confirmed by Aquarium Adventures owner'
       : aiGeneratedPending
-    ? 'AI-generated illustration · visual review pending (not a documentary photograph)'
-    : lookalikeAuthorised
-      ? 'Lookalike image · not an exact species photograph' + (compact ? '' : (lookalikeDetail ? ' — ' + lookalikeDetail : ''))
-      : lookalikeCandidate
-        ? 'Lookalike candidate · compare and authorise before confirmation' + (compact ? '' : (lookalikeDetail ? ' — ' + lookalikeDetail : ''))
-        : reviewCandidate
-        ? 'Image candidate · species identity and photo quality not yet confirmed'
-        : '';
+        ? 'AI-generated illustration · visual review pending (not a documentary photograph)'
+        : lookalikeAuthorised
+          ? 'Lookalike image · not an exact species photograph' + (compact ? '' : (lookalikeDetail ? ' — ' + lookalikeDetail : ''))
+          : lookalikeCandidate
+            ? 'Lookalike candidate · compare and authorise before confirmation' + (compact ? '' : (lookalikeDetail ? ' — ' + lookalikeDetail : ''))
+            : reviewCandidate
+              ? 'Image candidate · species identity and photo quality not yet confirmed'
+              : '';
 
+  // No photo slot, placeholder, or empty variant card is rendered without a usable assigned image.
+  if (!showImage || failed || !displayRecord.imageUrl) return null;
   const Wrapper = compact ? 'span' : 'div';
   return (
-    <Wrapper className={compact ? 'fish-photo-slot fish-photo-slot-compact' : 'fish-photo-slot'} aria-label={'Photo area for ' + displayRecord.commonName + (reviewLabel ? ' — ' + reviewLabel : '')}>
-      {showImage && !failed
-        ? <>
-            <img src={displayRecord.imageUrl} alt={displayRecord.commonName + (reviewLabel ? ' — ' + reviewLabel : '')} loading="lazy" onError={() => setFailed(true)} />
-            {reviewLabel && !compact && <small className="fish-photo-review-note">{reviewLabel}</small>}
-          </>
-        : displayRecord.imageStatus === 'permission_required'
-          ? <span>Photo permission required</span>
-          : displayRecord.imageStatus === 'no_match_found'
-            ? <span>No reusable image found yet</span>
-            : displayRecord.imageStatus === 'rejected_identity'
-              ? <span>Identity review required before image assignment</span>
-              : <span>Photo coming soon</span>}
+    <Wrapper className={compact ? 'fish-photo-slot fish-photo-slot-compact' : 'fish-photo-slot'} aria-label={'Photo of ' + displayRecord.commonName + (reviewLabel ? ' — ' + reviewLabel : '')}>
+      <img src={displayRecord.imageUrl} alt={displayRecord.commonName + (caption ? ' — ' + caption : '') + (reviewLabel ? ' — ' + reviewLabel : '')} loading="lazy" onError={() => setFailed(true)} />
+      {!compact && reviewLabel && <small className="fish-photo-review-note">{reviewLabel}</small>}
+      {!compact && caption && <small className="fish-photo-caption">{caption}</small>}
     </Wrapper>
+  );
+}
+
+function FishAppearancePhotoCard({ photo }: { photo: FishAppearancePhoto }) {
+  const [failed, setFailed] = useState(false);
+  if (failed || !photo.url || !photo.sourceUrl || !photo.credit || !photo.license) return null;
+  return (
+    <figure className="fish-appearance-photo">
+      <img src={photo.url} alt={photo.label} loading="lazy" onError={() => setFailed(true)} />
+      <figcaption>{photo.label} · {photo.credit} · {photo.license} · <a href={photo.sourceUrl} target="_blank" rel="noreferrer">Image source</a></figcaption>
+    </figure>
+  );
+}
+
+function FishAppearanceDetails({ recordId }: { recordId: string }) {
+  const profile = FISH_APPEARANCE_PROFILES[recordId];
+  if (!profile) return null;
+  const displayablePhotos = (profile.photos || []).filter(photo =>
+    Boolean(photo.url && photo.sourceUrl && photo.credit && photo.license)
+    && ['cleared', 'user_confirmed_exact', 'generated_ai_user_confirmed_exact', 'lookalike_authorised'].includes(photo.status)
+  );
+  const hasDetails = Boolean(profile.sexDifferences || profile.lifeStageNotes || profile.varietyGroups?.length || profile.specialForms?.length || profile.notes?.length || displayablePhotos.length);
+  if (!hasDetails) return null;
+  return (
+    <section className="fish-appearance-panel">
+      <h4>Appearance, sex and varieties</h4>
+      {profile.sexDifferences && <div className="fish-appearance-fact"><strong>Male and female differences</strong><p>{profile.sexDifferences}</p></div>}
+      {profile.lifeStageNotes && <div className="fish-appearance-fact"><strong>Life-stage identification</strong><p>{profile.lifeStageNotes}</p></div>}
+      {profile.varietyGroups?.map(group => (
+        <div className="fish-appearance-fact" key={group.label}>
+          <strong>{group.label}</strong>
+          <p>{group.examples.join(' · ')}</p>
+          {group.note && <small>{group.note}</small>}
+        </div>
+      ))}
+      {profile.specialForms?.map(form => (
+        <div className="fish-appearance-fact" key={form.label}>
+          <strong>{form.label}</strong>
+          <p>{form.description}</p>
+        </div>
+      ))}
+      {profile.notes?.length ? <ul className="fish-appearance-notes">{profile.notes.map((note, index) => <li key={index}>{note}</li>)}</ul> : null}
+      {displayablePhotos.length > 0 && (
+        <div className="fish-appearance-gallery" aria-label="Available additional photographs">
+          {displayablePhotos.map(photo => <FishAppearancePhotoCard key={photo.id} photo={photo} />)}
+        </div>
+      )}
+      {profile.sources.length > 0 && <div className="fish-appearance-sources"><strong>Appearance references</strong>{profile.sources.map(source => <a key={source.url} href={source.url} target="_blank" rel="noreferrer">{source.label}</a>)}</div>}
+    </section>
   );
 }
 
@@ -810,7 +853,7 @@ function App() {
                                   {currentCategory.id === 'fish' && <FishPhotoSlot record={record} compact />}
                                   <span className="organism-list-copy"><strong>{record.commonName}</strong>{record.mainCategory === 'Fish' && record.waterTypeAssignmentPending && <small className="water-type-pending">Water type to confirm</small>}</span><ChevronRight size={18}/>
                                 </button>
-                              ) : (currentCategory.id === 'fish' ? <div className="fish-detail-blank"><FishPhotoSlot record={record} /></div> : <div className="fish-detail-blank" style={{ minHeight: '65vh', background: '#fff', width: '100%' }} aria-label="Blank organism profile" />)
+                              ) : (currentCategory.id === 'fish' ? <div className="fish-detail-blank"><FishPhotoSlot record={record} caption={FISH_APPEARANCE_PROFILES[record.id]?.primaryImageCaption} /></div> : <div className="fish-detail-blank" style={{ minHeight: '65vh', background: '#fff', width: '100%' }} aria-label="Blank organism profile" />)
                             )}
                           </div>
 
@@ -871,10 +914,11 @@ function App() {
                             {displayedFishGroupRecords.map(record => selectedOrganism?.kind === 'catalogue' ? (
                               <article className="candidate-research-card organism-directory-card fish-research-profile" key={record.id}>
                                 <button type="button" className="back-button" onClick={() => setSelectedOrganism(null)}><ArrowLeft size={15}/> Back to {activeDirectoryGroup}</button>
-                                <FishPhotoSlot record={record} />
+                                <FishPhotoSlot record={record} caption={FISH_APPEARANCE_PROFILES[record.id]?.primaryImageCaption} />
                                 <FishPhotoUploadPanel record={withImageOverride(record, imageOverrides[record.id])} />
                                 <h3>{record.commonName}</h3>
                                 {record.scientificName && <em className="fish-detail-scientific-name">{record.scientificName}</em>}
+                                <FishAppearanceDetails recordId={record.id} />
                                 {record.researchProfile ? (
                                   <>
                                     

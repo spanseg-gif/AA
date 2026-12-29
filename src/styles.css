@@ -1198,3 +1198,22 @@
 .aa-admin-photo-success{margin-top:12px;padding:10px;border-radius:10px;background:#e9f6ec;color:#205c30;font-size:12px}
 .aa-admin-photo-footnote{display:block;margin-top:12px;color:var(--muted,#647675);font-size:11px;line-height:1.5}
 @media(max-width:520px){.aa-admin-photo-root{right:10px;bottom:10px}.aa-admin-photo-launcher{padding:12px 15px}.aa-admin-photo-panel{right:-2px;bottom:58px;padding:14px;max-height:78vh}}
+
+
+/* Species appearance, sex and variety research — images only render when an assigned asset exists. */
+.fish-photo-caption{display:block;margin-top:5px;color:var(--muted,#647675);font-size:12px;line-height:1.45}
+.fish-appearance-panel{display:grid;gap:12px;margin:18px 0;padding:16px;border:1px solid var(--border,#d8e2df);border-radius:14px;background:var(--surface,#fff);color:var(--text,#183b3b)}
+.fish-appearance-panel h4{margin:0;font-size:17px}
+.fish-appearance-fact{display:grid;gap:5px}
+.fish-appearance-fact strong{font-size:13px}
+.fish-appearance-fact p{margin:0;line-height:1.55;font-size:13px}
+.fish-appearance-fact small{color:var(--muted,#647675);font-size:12px;line-height:1.5}
+.fish-appearance-notes{margin:0;padding-left:19px;display:grid;gap:6px;color:var(--muted,#536967);font-size:12px;line-height:1.5}
+.fish-appearance-gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
+.fish-appearance-photo{margin:0;display:grid;gap:6px;min-width:0}
+.fish-appearance-photo img{display:block;width:100%;max-height:240px;object-fit:contain;border-radius:10px;background:var(--background,#f4f7f6)}
+.fish-appearance-photo figcaption{font-size:11px;line-height:1.45;color:var(--muted,#647675)}
+.fish-appearance-photo a,.fish-appearance-sources a{color:var(--link,#087f83);text-decoration:underline}
+.fish-appearance-sources{display:grid;gap:5px;padding-top:8px;border-top:1px solid var(--border,#d8e2df);font-size:12px}
+.fish-appearance-sources strong{font-size:12px}
+@media(max-width:520px){.fish-appearance-panel{padding:13px;margin:14px 0}.fish-appearance-gallery{grid-template-columns:1fr 1fr}}
