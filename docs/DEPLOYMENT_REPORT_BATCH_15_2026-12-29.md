@@ -9,7 +9,7 @@
 
 ## Result
 
-<badge>Completed & verified</badge>
+**Status: Completed & verified**
 
 - Regression tests: passed.
 - TypeScript and production build: passed.
