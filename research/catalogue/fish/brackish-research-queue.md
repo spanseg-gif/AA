@@ -389,3 +389,14 @@ Ten new canonical identities were checked against the current GitHub-only invent
 All ten profiles have twelve research sections, ten separate Feeding fields, bottom-only References and explicit unresolved items. Water-type assignments follow natural habitat/life-stage evidence; no universal salinity targets are inferred. No exact-identity reusable image licences were cleared. Conservation-sensitive and venomous species are excluded from routine stocking advice. All ten remain research-incomplete pending further husbandry and legal review.
 
 **Inventory after allocation:** 830 unique canonical fish records; 743 freshwater, 93 brackish, 58 marine and 54 pending water-type assignments (overlapping). Batch 13 deployment and live verification completed in [workflow #1919](https://github.com/spanseg-gif/AA/actions/runs/52261545654), deployed commit `81681a5ada3f3da2bdb3652e4cdc9b45024950ff`. All ten profiles remain research-incomplete; image and legal checks remain separate.
+
+
+## Brackish profile completion and duplicate reconciliation — Batch 15 (29 December 2026)
+
+**Status: Implemented in GitHub; verification pending.** This batch reviewed 15 existing catalogue entries. Fourteen research-incomplete profiles were added to existing canonical IDs: *Dawkinsia filamentosa*, *Brachygobius* sp. (unidentified genus-level placeholder), *Giuris margaritaceus*, *Epiplatys annulatus*, *Cyprinus carpio*, *Syngnathus watermeyeri*, *Monodactylus falciformis*, *Galeichthys feliceps*, *Chelon richardsonii*, *Liza tricuspidens*, *Gerres methueni*, *Pomadasys commersonnii*, *Rhabdosargus holubi* and *Acanthopagrus berda*.
+
+*Ambassis productus* was confirmed as a junior synonym of *Ambassis ambassis*. The duplicate `ambassis-productus` catalogue row was removed and both “Longspine Glassy” and “Ambassis productus” retained as searchable aliases of the single Commerson’s Glassy record. *Giuris margaritacea* was corrected to *Giuris margaritaceus* under its existing stable ID.
+
+Freshwater-primary placement was removed from Cape moony, Southern mullet and River bream because adult ecology is coastal/marine and estuarine use is life-stage-specific; freshwater tolerance is not sufficient evidence for a freshwater aquarium listing. The genus-level Bumblebee goby record remains Not assessed for compatibility until its exact species is identified. No image assets were uploaded or assigned; exact identity and reuse rights were not cleared for this batch.
+
+**Inventory after reconciliation:** 836 unique canonical fish; 796 freshwater, 105 brackish and 62 marine assignments (963 overlapping memberships); zero pending water classifications. No new fish rows were added. Build, deployment and live verification remain outstanding.
