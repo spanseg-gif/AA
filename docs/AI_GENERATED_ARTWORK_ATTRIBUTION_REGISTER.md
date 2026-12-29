@@ -24,7 +24,9 @@ Standard attribution:
 | Twig Catfish / Farlowella group | Meta AI; user-provided artwork | `src/data/generated-catalogue-images.ts` | Genus/group-level match only; do not imply exact species. |
 | Myers' giant kuhli loach — *Pangio myersi* | Magnific, P-Image Ideogram | `src/data/catalogue-profiles.ts` | User-approved illustration; not a documentary photograph; morphology caveat retained. |
 | Lyons' cichlid — *Amphilophus lyonsi* | Magnific, automatic model routing | `src/data/catalogue-profiles.ts` | AI catalogue illustration; exact species morphology not independently confirmed. |
-| Bronze Cory artwork | Generator/provenance not recorded in the current catalogue data | `images/catalogue/bronze-cory-ai.jpg` and mirrored `public/images/catalogue/bronze-cory-ai.jpg` | Filename indicates AI artwork, but no canonical record currently references it. Do not replace the existing Bronze Cory catalogue image or publish this asset until its intended assignment is confirmed in the project data. |
+| Bronze Cory artwork | Generator/provenance not recorded in the current catalogue data | `images/catalogue/bronze-cory-ai.jpg` and mirrored `public/images/catalogue/bronze-cory-ai.jpg` | Filename indicates AI artwork. AA attribution/reuse wording is documented here, but the asset is not referenced by a canonical record. Do not replace the existing Bronze Cory catalogue image or publish this asset until its intended assignment is confirmed in the project data. |
+| Chipiriri Bristlenose artwork | Canva AI generation; recovered Canva media asset `MAHe9VfL1Fg` | Canva recovery record; export/import still outstanding | AI-generation job completed, but the image has not yet been exported, assigned to a canonical catalogue record or live-render verified. Apply AA attribution and AA-project reuse wording when imported. |
+| Grunting Toadfish artwork | Canva AI generation; recovered Canva media asset `MAHe9ZatcwE` | Canva recovery record; export/import still outstanding | AI-generation job completed, but the image has not yet been exported, assigned to a canonical catalogue record or live-render verified. Apply AA attribution and AA-project reuse wording when imported. |
 
 ## Exclusions / not assumed to be AI-generated
 
@@ -33,6 +35,7 @@ Do not automatically classify files merely because their names contain `user-`, 
 ## Verification status
 
 - AI attribution and AA project-reuse wording updated in the existing Meta AI and Magnific data records.
+- Two completed Canva generations are identified, but their exports/imports and catalogue assignments remain outstanding; their metadata wording is specified above for application at import.
 - Bronze Cory asset identified in the repository but not assigned to a catalogue record.
 - No new CC licence has been invented or applied.
 - Asset integrity, production build, deployment and live image rendering must be verified separately before the artwork batch is called complete.
