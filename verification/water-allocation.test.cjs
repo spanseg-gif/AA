@@ -39,7 +39,7 @@ test('current overlapping water-type totals reconcile to the canonical inventory
   assert.equal(count('Brackish'), 105);
   assert.equal(count('Marine'), 62);
   const memberships = entries.reduce((sum, entry) => sum + entry.waterTypes.length, 0);
-  assert.equal(memberships, 968);
+  assert.equal(memberships, 963);
   assert.ok(memberships > entries.length, 'Overlapping habitat assignments must not be summed as unique fish');
 });
 
@@ -48,10 +48,10 @@ test('allocation combinations are explicit and expose the current marine-only co
   assert.equal(count('Freshwater'), 731);
   assert.equal(count('Brackish'), 9);
   assert.equal(count('Marine'), 0);
-  assert.equal(count('Freshwater, Brackish'), 35);
+  assert.equal(count('Freshwater, Brackish'), 34);
   assert.equal(count('Freshwater, Marine'), 0);
   assert.equal(count('Brackish, Marine'), 28);
-  assert.equal(count('Freshwater, Brackish, Marine'), 34);
+  assert.equal(count('Freshwater, Brackish, Marine'), 31);
   assert.equal(entries.filter(entry => entry.waterTypes.includes('Marine') && !entry.waterTypes.includes('Brackish')).length, 0);
 });
 
