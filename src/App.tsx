@@ -199,14 +199,14 @@ function FishPhotoSlot({ record, compact = false, caption }: { record: Canonical
   const ownerConfirmedExact = displayRecord.imageStatus === 'user_confirmed_exact';
   const hasAttribution = Boolean(displayRecord.imageUrl && displayRecord.imageCredit && displayRecord.imageLicense && (displayRecord.imageSourceUrl || aiGeneratedPending || aiGeneratedConfirmed || ownerConfirmedExact));
   const cleared = displayRecord.imageStatus === 'cleared' && hasAttribution;
-  const licenceRecorded = /^(CC0 1\\.0|CC BY(?:-SA)?(?: \\d+(?:\\.\\d+)?)?|Creative Commons Attribution|Public domain(?:\\s|$)|No rights reserved(?:\\s|$))/i.test(displayRecord.imageLicense || '')
+  const licenceRecorded = /^(CC0 1\.0|CC BY(?:-SA)?(?: \d+(?:\.\d+)?)?|Creative Commons Attribution|Public domain(?:\s|$)|No rights reserved(?:\s|$))/i.test(displayRecord.imageLicense || '')
     && !/not established|not yet|pending|to confirm|permission/i.test(displayRecord.imageLicense || '');
   const reviewCandidate = (displayRecord.imageStatus === 'needs_review' || displayRecord.imageStatus === 'lookalike_pending_authorisation') && hasAttribution && licenceRecorded;
   const lookalikeCandidate = displayRecord.imageStatus === 'lookalike_pending_authorisation';
   const lookalikeAuthorised = displayRecord.imageStatus === 'lookalike_authorised' && displayRecord.imageMatchType === 'lookalike';
   const showImage = cleared || reviewCandidate || lookalikeAuthorised || ((aiGeneratedPending || aiGeneratedConfirmed || ownerConfirmedExact) && hasAttribution);
   const notes = displayRecord.imageNotes || '';
-  const lookalikeDetail = notes.split(/[.!?]/)[0].replace(/^(Lookalike only|Close lookalike|Historical illustration lookalike):\\s*/i, '').trim();
+  const lookalikeDetail = notes.split(/[.!?]/)[0].replace(/^(Lookalike only|Close lookalike|Historical illustration lookalike):\s*/i, '').trim();
   const reviewLabel = aiGeneratedConfirmed
     ? 'AI-generated illustration · exact fish match confirmed by Aquarium Adventures owner'
     : ownerConfirmedExact
