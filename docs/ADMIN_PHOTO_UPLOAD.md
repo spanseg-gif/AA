@@ -6,8 +6,9 @@ The live Aquarium Adventures app now includes an administrator-only **Replace Ph
 
 ## Fish selection
 
-- The first 50 fish in the image-collection batch are available in a common-name selector.
-- An advanced manual catalogue-ID option is available for other fish.
+- The selector is generated directly from the complete canonical GitHub fish catalogue, so every existing fish listing is searchable by common name, scientific name, alias or catalogue ID.
+- Freshwater moray (`gymnothorax-polyuranodon`) is intentionally excluded from the photo-assignment selector at the owner's request; its catalogue record remains intact.
+- An advanced manual catalogue-ID option remains available for other fish records.
 - The horseface-loach trade entry is disabled until its identity is taxonomically reconciled.
 
 ## Upload and display
