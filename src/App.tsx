@@ -483,8 +483,8 @@ function App() {
     setActive(targetPage);
     setWaterType(null);
     setSelectedCategory('Fish');
-    setSelectedSubcategory(record.subcategory);
-    setSelectedGroup(null);
+    setSelectedSubcategory(record.parentSubcategory || record.subcategory);
+    setSelectedGroup(record.parentSubcategory ? record.subcategory : null);
     setSelectedOrganism({ kind: 'catalogue', id: record.id });
     setSelectedResearchCandidate(null);
     setDirectorySearch('');
