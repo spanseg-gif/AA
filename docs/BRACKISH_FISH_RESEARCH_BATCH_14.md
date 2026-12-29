@@ -30,7 +30,7 @@
 
 ## Image assignment and rights
 
-Every batch identity has an image candidate record with a source URL, creator credit and reuse licence. All remain provisional; none is marked user-cleared.
+Every batch identity has an image candidate record with a source URL, creator credit and reuse licence. All remain provisional; none is marked user-cleared. The overall GitHub image inventory increases from 138 to 147 attributed fish image assignments: 26 cleared, 2 lookalike-authorised, 115 needs-review and 4 lookalike-pending-authorisation. Brackish fish with an attributed image candidate now total 74 (previously 68); no image assignment was removed.
 
 | ID | Image status | Source / attribution | Note |
 |---|---|---|---|
