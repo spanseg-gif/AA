@@ -2902,17 +2902,17 @@
     "imageNotes": "Exact aquarium photograph of Datnioides polota at Sea Life Bangkok Ocean World. Commons file page identifies the species, author NasserHalaweh and CC BY-SA 4.0. Provisional display until live rendering is confirmed."
   },
   "catathyridium-jenynsii": {
-    "imageUrl": "/AA/images/catalogue/user-uploads/catathyridium-jenynsii-20261229073732-aca009e196.webp",
-    "imageSourceUrl": "https://spanseg-gif.github.io/AA/images/catalogue/user-uploads/catathyridium-jenynsii-20261229073732-aca009e196.webp",
-    "imageCredit": "AA",
-    "imageLicense": "User-owned photograph — permission granted for Aquarium Adventures",
-    "imageStatus": "generated_ai_pending_visual_review",
+    "imageUrl": "/AA/images/catalogue/user-uploads/catathyridium-jenynsii-20261229081508-aca009e196.webp",
+    "imageSourceUrl": "https://spanseg-gif.github.io/AA/images/catalogue/user-uploads/catathyridium-jenynsii-20261229081508-aca009e196.webp",
+    "imageCredit": "Aquarium Adventures (AA) — AI-generated artwork",
+    "imageLicense": "AI-generated artwork; reuse authorised by the Aquarium Adventures project owner for use within Aquarium Adventures. This is not a Creative Commons licence; any applicable AI-provider terms still apply.",
+    "imageStatus": "generated_ai_user_confirmed_exact",
     "imageReviewedAt": "2026-12-29",
     "imageIdentityStatus": "unconfirmed",
     "imageMatchType": "exact",
     "imageTargetId": "catathyridium-jenynsii",
     "imageTargetScientificName": "Catathyridium jenynsii",
-    "imageNotes": "Administrator photo upload; visual identity and clarity review remain provisional. GitHub file: /AA/images/catalogue/user-uploads/catathyridium-jenynsii-20261229073732-aca009e196.webp"
+    "imageNotes": "Exact fish match confirmed by the Aquarium Adventures project owner. Exact species match confirmed by the Aquarium Adventures project owner. GitHub file: /AA/images/catalogue/user-uploads/catathyridium-jenynsii-20261229081508-aca009e196.webp"
   },
   "cyclopsetta-sp-colombia": {
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Flatfish_(82546).jpg?width=900",
@@ -3004,25 +3004,25 @@
     "imageNotes": "Commons caption identifies Platycephalus indicus; photographer Hariprasad Shetty10 dedicated the photograph under CC0 1.0. High-resolution exact-taxon candidate pending live rendering and visual review."
   },
   "gymnothorax-polyuranodon": {
-    "imageUrl": "/AA/images/catalogue/user-uploads/gymnothorax-polyuranodon-20261229071052-828d72fe99.webp",
-    "imageSourceUrl": "https://spanseg-gif.github.io/AA/images/catalogue/user-uploads/gymnothorax-polyuranodon-20261229071052-828d72fe99.webp",
-    "imageCredit": "AA",
-    "imageLicense": "User-owned photograph — permission granted for Aquarium Adventures",
-    "imageStatus": "generated_ai_pending_visual_review",
+    "imageUrl": "/AA/images/catalogue/user-uploads/gymnothorax-polyuranodon-20261229081508-828d72fe99.webp",
+    "imageSourceUrl": "https://spanseg-gif.github.io/AA/images/catalogue/user-uploads/gymnothorax-polyuranodon-20261229081508-828d72fe99.webp",
+    "imageCredit": "Aquarium Adventures (AA) — AI-generated artwork",
+    "imageLicense": "AI-generated artwork; reuse authorised by the Aquarium Adventures project owner for use within Aquarium Adventures. This is not a Creative Commons licence; any applicable AI-provider terms still apply.",
+    "imageStatus": "generated_ai_user_confirmed_exact",
     "imageReviewedAt": "2026-12-29",
     "imageMatchType": "exact",
     "imageTargetId": "gymnothorax-polyuranodon",
     "imageTargetScientificName": "Gymnothorax polyuranodon",
-    "imageNotes": "Administrator photo upload; visual identity and clarity review remain provisional. GitHub file: /AA/images/catalogue/user-uploads/gymnothorax-polyuranodon-20261229071052-828d72fe99.webp"
+    "imageNotes": "Exact fish match confirmed by the Aquarium Adventures project owner. Exact species match confirmed by the Aquarium Adventures project owner. GitHub file: /AA/images/catalogue/user-uploads/gymnothorax-polyuranodon-20261229081508-828d72fe99.webp"
   },
   "melanotaenia-boesemani": {
-    "imageUrl": "/AA/images/catalogue/user-uploads/melanotaenia-boesemani-20261229074209-69dcca5f7c.webp",
-    "imageSourceUrl": "https://spanseg-gif.github.io/AA/images/catalogue/user-uploads/melanotaenia-boesemani-20261229074209-69dcca5f7c.webp",
-    "imageCredit": "AA",
-    "imageLicense": "User-owned photograph — permission granted for Aquarium Adventures",
-    "imageStatus": "generated_ai_pending_visual_review",
+    "imageUrl": "/AA/images/catalogue/user-uploads/melanotaenia-boesemani-20261229081508-69dcca5f7c.webp",
+    "imageSourceUrl": "https://spanseg-gif.github.io/AA/images/catalogue/user-uploads/melanotaenia-boesemani-20261229081508-69dcca5f7c.webp",
+    "imageCredit": "Aquarium Adventures (AA) — AI-generated artwork",
+    "imageLicense": "AI-generated artwork; reuse authorised by the Aquarium Adventures project owner for use within Aquarium Adventures. This is not a Creative Commons licence; any applicable AI-provider terms still apply.",
+    "imageStatus": "generated_ai_user_confirmed_exact",
     "imageMatchType": "exact",
     "imageReviewedAt": "2026-12-29",
-    "imageNotes": "Administrator photo upload; visual identity and clarity review remain provisional. GitHub file: /AA/images/catalogue/user-uploads/melanotaenia-boesemani-20261229074209-69dcca5f7c.webp"
+    "imageNotes": "Exact fish match confirmed by the Aquarium Adventures project owner. Exact species match confirmed by the Aquarium Adventures project owner. GitHub file: /AA/images/catalogue/user-uploads/melanotaenia-boesemani-20261229081508-69dcca5f7c.webp"
   }
 }
