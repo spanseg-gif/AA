@@ -74,8 +74,7 @@ export const BRACKISH_FISH_RESEARCH_BATCH_15: Record<string, FishResearchProfile
     unresolved: ['Identify the fish to accepted species using diagnostic features and provenance.', 'Confirm whether this is a duplicate trade label for an existing Brachygobius species.', 'Do not infer water type, aquarium size, diet, breeding or compatibility from the genus name.', noImage],
     sources: [
       { label: 'Seriously Fish — Brachygobius doriae (congener comparison; not an identification for this record)', url: 'https://www.seriouslyfish.com/species/brachygobius-doriae' },
-      { label: 'Fishkeeper — Bumblebee Goby trade-name and identification cautions', url: 'https://www.fishkeeper.co.uk/fish/freshwater/miscellaneous/bumblebee-goby' },
-      { label: 'Tannin Aquatics — Bumblebee goby identification and species distinctions', url: 'https://tanninaquatics.com/blogs/the-tint-1/to-bee-or-not-to-bee-the-surprising-bumblebee-goby' }
+      { label: 'Seriously Fish — Brachygobius xanthomelas (trade-name misapplication and unidentified forms)', url: 'https://www.seriouslyfish.com/species/brachygobius-xanthomelas/' }
     ]
   }, feeding('Unknown until the exact species is identified; do not assume dry-food acceptance or a generic micropredator diet.', 'Unknown; observe the actual fish only after identity and safe husbandry requirements are established.', 'No tankmate advice is available for a genus-level unidentified record.')),
 
@@ -149,7 +148,7 @@ export const BRACKISH_FISH_RESEARCH_BATCH_15: Record<string, FishResearchProfile
     flowOxygenSubstrate: 'The species depends on submerged estuarine vegetation and sheltered low-flow habitat. Habitat degradation and altered freshwater inflows are conservation concerns; no captive habitat substitute is established.',
     socialBehaviour: 'Pipefishes are cryptic visual feeders with small home ranges. Species-specific group size and captive social compatibility are not established.',
     dietAndHealth: 'Wild feeding ecology and captive diet requirements are poorly documented. Pipefishes are specialised visual feeders; do not assume they will accept standard prepared foods.',
-    lifespanGrowthSourcing: 'Endangered in the 2024 IUCN assessment and known from a very small number of Eastern Cape estuaries. Population size, captive lifespan and legal sourcing are not established; do not collect or recommend purchase.',
+    lifespanGrowthSourcing: 'Listed as Endangered in the FishBase-linked 2024 assessment; older conservation material described it as Critically Endangered. It is known from a very small number of Eastern Cape estuaries, so the latest authoritative status must be checked. Population size, captive lifespan and legal sourcing are not established; do not collect or recommend purchase.',
     breeding: 'Ovoviviparous. The male carries developing embryos in a tail brood pouch. This reproductive biology is documented, but no aquarium breeding or fry-rearing protocol is established.',
     communitySuitability: { verdict: 'No', reason: 'Endangered, highly range-restricted and dependent on threatened estuarine vegetation. It must not be recommended for hobby collection, purchase or routine aquarium stocking.' },
     southAfricaLegal: 'This is an Endangered South African estuary endemic. Current statutory protection and permit requirements still require official legal verification; the profile is not permission to collect, possess, transport or trade the species.',
@@ -166,7 +165,7 @@ export const BRACKISH_FISH_RESEARCH_BATCH_15: Record<string, FishResearchProfile
     identification: 'Cape moony / Oval moony — Monodactylus falciformis Lacepède, 1801, family Monodactylidae. Distinguish from Silver moony and African moony.',
     adultSizeAndFootprint: 'FishBase reports up to 31 cm TL; the 2025 southern African monograph reports a maximum around 24 cm SL in regional waters. A home-aquarium minimum footprint was not verified.',
     originAndHabitat: 'Western Indian Ocean from the Red Sea to False Bay. Juveniles use estuaries, often in shoals among submerged vegetation; adults are usually on shallow marine reefs and seldom enter estuaries. A general aquarium source says the species can tolerate fresh and salt water, but that does not make freshwater the preferred adult environment.',
-    waterAndStability: 'The species is a strong osmoregulator; a wide natural salinity tolerance is reported in the southern African monograph. This is not a captive salinity target. Adult marine habitat and juvenile estuary use must be distinguished; no transition schedule is verified.',
+    waterAndStability: 'The species is a strong osmoregulator; a wide natural salinity tolerance is reported in the southern African monograph. Two Oceans Aquarium describes it as at home in fresh and salt water, while the regional monograph and FishBase describe juveniles using estuaries and adults mainly marine, with freshwater entry uncommon. This conflict does not justify a freshwater-primary listing or a generic captive salinity target.',
     flowOxygenSubstrate: 'Active shoaling fish of shallow coastal and estuarine waters. Adult swimming space, oxygenation and filtration needs are substantial; a species-specific home-aquarium footprint is not established.',
     socialBehaviour: 'Forms shoals, particularly as juveniles in estuaries. A validated captive group number and adult conspecific behaviour profile were not found.',
     dietAndHealth: 'Two Oceans Aquarium describes feeding on shrimp and small crabs; broader species-specific diet proportions remain incomplete. Do not assume a simple prepared-food diet is sufficient.',
@@ -197,7 +196,6 @@ export const BRACKISH_FISH_RESEARCH_BATCH_15: Record<string, FishResearchProfile
     southAfricaLegal: legal,
     unresolved: ['Verify exact adult footprint and captive group needs.', 'Establish captive salinity, temperature and chemistry targets.', 'Research captive feeding schedule, lifespan and medication sensitivities.', 'Confirm any legal restrictions on capture, transport and trade.', noImage],
     sources: [
-      { label: 'SANBI Biodiversity Advisor — Galeichthys feliceps', url: 'https://biodiversityadvisor.sanbi.org/search/detail/79625' },
       { label: 'FishBase — Galeichthys feliceps', url: 'https://www.fishbase.org/FieldGuide/FieldGuideSummary.php?GenusName=Galeichthys&SpeciesName=feliceps&pda=1&sps=' },
       { label: 'Two Oceans Aquarium — White sea catfish', url: 'https://www.aquarium.co.za/animals/white-sea-catfish' }
     ]
@@ -239,7 +237,7 @@ export const BRACKISH_FISH_RESEARCH_BATCH_15: Record<string, FishResearchProfile
     unresolved: ['Verify maximum adult length and adult group/space requirements.', 'Establish species-specific aquarium salinity and water chemistry.', 'Research captive diet, lifespan and medication sensitivities.', 'Verify captive reproduction and larval care.', noImage],
     sources: [
       { label: 'SANBI Biodiversity Advisor — Liza tricuspidens', url: 'https://biodiversityadvisor.sanbi.org/search/detail/78122' },
-      { label: 'FishBase — Liza tricuspidens', url: 'https://www.fishbase.se/summary/Liza-tricuspidens' }
+      { label: 'FishBase — Liza tricuspidens', url: 'https://biodiversityadvisor.sanbi.org/search/detail/78122' }
     ]
   }, 'Filamentous algae, macrophyte material, epiphytic diatoms and foraminiferans are documented estuarine foods; marine fish also consume isopods and polychaetes.', 'Feeds on a mix of attached plant/algal material and small invertebrates; a validated captive feeding method is unavailable.', 'Do not add to an ordinary community aquarium; adult size and diet requirements remain unresolved.')),
 
@@ -300,7 +298,7 @@ export const BRACKISH_FISH_RESEARCH_BATCH_15: Record<string, FishResearchProfile
     southAfricaLegal: legal,
     unresolved: ['Establish adult footprint, group needs and captive growth.', 'Verify captive salinity, temperature and chemistry targets.', 'Research a balanced captive diet and feeding behaviour.', 'Clarify reproductive mode, eggs, larval phase and captive breeding.', noImage],
     sources: [
-      { label: 'SANBI Red List — Rhabdosargus holubi', url: 'https://speciesstatus.sanbi.org/assessment/last-assessment/2926/' },
+      { label: 'SANBI Red List — Rhabdosargus holubi', url: 'https://speciesstatus.sanbi.org/taxa/detail/02926/' },
       { label: 'FishBase — Rhabdosargus holubi', url: 'https://www.fishbase.org/FieldGuide/FieldGuideSummary.php?GenusName=Rhabdosargus&SpeciesName=holubi&pda=1&sps=' },
       { label: 'Reef Life Survey — Cape stumpnose', url: 'https://reeflife.org/species/rhabdosargus-holubi/' }
     ]
@@ -321,7 +319,7 @@ export const BRACKISH_FISH_RESEARCH_BATCH_15: Record<string, FishResearchProfile
     southAfricaLegal: legal,
     unresolved: ['Confirm population-specific taxonomy and range.', 'Establish adult footprint and captive water/salinity requirements.', 'Research captive feeding, lifespan and health.', 'Verify reproductive details and larval requirements.', 'Confirm current South African import and trade requirements.', noImage],
     sources: [
-      { label: 'SANBI Red List — Acanthopagrus berda', url: 'https://speciesstatus.sanbi.org/taxa/detail/02956/' },
+      { label: 'SANBI Red List — Acanthopagrus berda', url: 'https://speciesstatus.sanbi.org/taxa/detail/2956/' },
       { label: 'FishBase — Acanthopagrus berda', url: 'https://www.fishbase.se/Fieldguide/FieldGuideSummary.php?c_code=710&genusname=Acanthopagrus&speciesname=berda' }
     ]
   }, feeding('Worms, molluscs, crustaceans, echinoderms and small fish are documented prey.', 'Benthic foraging over sandy and muddy grounds is documented; no captive ration or prepared-food schedule is established.', 'Predation risk to small fish and invertebrates is high; adult size rules out ordinary community aquariums.'))
