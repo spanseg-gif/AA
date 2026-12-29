@@ -15,8 +15,27 @@ const feeding = (foods: string, method: string, access: string) => [
   'Signs of underfeeding: Progressive thinning, poor growth, reduced condition or repeated failure to reach food.',
   'Signs of overfeeding: Persistent leftovers, bloating, excess waste or deteriorating water quality.'
 ];
+const batch14ResearchChecklist: { section: string; items: string[] }[] = [
+  { section: '1. Fish identification', items: [] },
+  { section: '2. Physical characteristics', items: [] },
+  { section: '3. Aquarium size and environment', items: [] },
+  { section: '4. Water parameters', items: [] },
+  { section: '5. Substrate and aquarium layout', items: [] },
+  { section: '6. Feeding and nutrition', items: [
+    'Adult feeding frequency', 'Juvenile feeding frequency', 'Fry feeding frequency',
+    'Suitable food types', 'Feeding behaviour and method', 'Portion sizes',
+    'Feeding access in community aquariums', 'Leftover food and removal',
+    'Signs of underfeeding', 'Signs of overfeeding'
+  ] },
+  { section: '7. Behaviour and temperament', items: [] },
+  { section: '8. Tankmates and compatibility', items: [] },
+  { section: '9. Breeding and reproduction', items: [] },
+  { section: '10. Health and common problems', items: [] },
+  { section: '11. Special considerations', items: [] },
+  { section: '12. Overall care assessment', items: [] }
+];
 const profile = (p: Draft, feed: string[]): FishResearchProfile => ({
-  ...p, status: 'research-incomplete',
+  ...p, status: 'research-incomplete', researchChecklist: batch14ResearchChecklist,
   appliedResearchNotes: [
     { section: '1. Fish identification', notes: [p.identification, p.originAndHabitat] },
     { section: '2. Physical characteristics', notes: [p.adultSizeAndFootprint, 'No unsupported sex-specific size difference is shown.'] },
