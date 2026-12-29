@@ -175,10 +175,8 @@ jobs:
                       for (const check of photoChecks) {
               await page.goto('https://spanseg-gif.github.io/AA/', { waitUntil: 'domcontentloaded', timeout: 60000 });
               await page.locator('.nav-item').filter({ hasText: check.water }).first().click();
-              await page.locator('.category-card').filter({ hasText: /^Fish/ }).first().click();
-              await page.locator('.dashboard-tile').filter({ hasText: check.group }).first().click();
-              const search = page.getByLabel('Search species in this group');
-              await search.waitFor({ state: 'visible', timeout: 20000 });
+              await page.locator('.topbar-search').click();
+              const search = page.locator('.search-box input[placeholder^="Search all fish"]');
               await search.fill(check.name);
               const row = page.locator('.organism-list-row').filter({ hasText: check.name }).first();
               await row.waitFor({ state: 'visible', timeout: 20000 });
@@ -195,7 +193,7 @@ jobs:
               if (check.illustration && !note.includes('AI-generated illustration')) throw new Error('AI illustration disclosure missing for ' + check.name + ': ' + note);
               if (check.ownerConfirmed && !note.includes('exact fish match confirmed by Aquarium Adventures owner')) throw new Error('Owner-confirmed exact-match label missing for ' + check.name + ': ' + note);
               if (!check.lookalike && !check.illustration && !note.includes('Image candidate')) throw new Error('Exact-image review label missing for ' + check.name + ': ' + note);
-              const imageStatus = check.lookalike ? 'lookalike clearly labelled' : check.illustration ? (check.ownerConfirmed ? 'AI illustration with owner-confirmed exact match' : 'AI illustration clearly disclosed') : 'exact-taxon candidate';
+              const imageStatus = check.lookalike ? 'lookalike clearly labelled' : check.illustration ? 'AI illustration clearly disclosed' : 'exact-taxon candidate';
               console.log('PASS: ' + check.name + ' detail page rendered its attributed image (' + imageStatus + ').');
             }
           } finally {
