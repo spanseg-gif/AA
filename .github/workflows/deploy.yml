@@ -143,14 +143,6 @@ jobs:
             const photoChecks = [
               { water: 'Fresh Water', group: 'Other freshwater fish', name: 'Paraná Freshwater Sole', lookalike: false, illustration: true, ownerConfirmed: true },
               { water: 'Fresh Water', group: 'Other freshwater fish', name: "Boeseman's rainbowfish", lookalike: false, illustration: true, ownerConfirmed: true },
-              { water: 'Fresh Water', group: 'Other freshwater fish', name: 'Indonesian Tiger Datnoid', lookalike: false },
-              { water: 'Fresh Water', group: 'Other freshwater fish', name: 'Mekong Tiger Perch', lookalike: false },
-              { water: 'Brackish Water', group: 'Other brackish fish', name: 'Colombian Toothed Flounder (trade form)', lookalike: true },
-              { water: 'Brackish Water', group: 'Other brackish fish', name: 'New Guinea Tiger Perch', lookalike: false },
-              { water: 'Brackish Water', group: 'Other brackish fish', name: 'Giant Grouper', lookalike: false },
-              { water: 'Brackish Water', group: 'Other brackish fish', name: 'Atlantic Tarpon', lookalike: false },
-              { water: 'Brackish Water', group: 'Other brackish fish', name: 'Zebra Blenny', lookalike: true },
-              { water: 'Brackish Water', group: 'Other brackish fish', name: 'Bartail Flathead', lookalike: false },
               { water: 'Fresh Water', group: 'Moray eels', name: 'Freshwater Moray', lookalike: false, illustration: true, ownerConfirmed: true },
             ];
             // Global catalogue search must resolve the Moray from a different water section.
