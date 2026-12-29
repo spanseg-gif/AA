@@ -862,3 +862,17 @@ Added a dedicated **Outstanding Work** navigation entry and Project Progress pag
 - Non-admin visitors do not see management controls. Existing database and Storage administrator-only write policies are unchanged.
 - **Scope limitation:** the current `catalogue_image_overrides` table is keyed by `fish_id` and supports one managed main image per fish. This UI change does not yet create independent male, female, juvenile, locality or variety photo slots. Those require a separate multi-image data model and GitHub image-sync workflow before they can be safely offered.
 - PR #84 merged to `main` as commit `011cfcdf6c97587077882f80cb1a5c5d01755693`. Its first `pull_request_target` deployment run (`52488111960`) ended with `startup_failure` before any jobs were created; this is not a build pass and no live update is claimed. A fresh push-triggered build/deployment is being requested by this status checkpoint.
+
+
+## 29 December 2026 — Multi-photo fish gallery foundation
+
+- [x] Opened draft PR [#85](https://github.com/spanseg-gif/AA/pull/85) from `feature/fish-photo-collage`; it remains unmerged and is not a live deployment.
+- [x] Added an additive Supabase table, `catalogue_fish_additional_photos`, with one UUID per photo and independent source, creator, licence, image-kind, match, storage and GitHub-sync metadata.
+- [x] Applied and verified the additive database migration. The new table has RLS enabled; public users can read active photos, while insert/update/delete are restricted to the AA administrator.
+- [x] Added a transaction-locked database guard allowing up to five additional active photos per fish. The existing main photo remains separate, giving up to six displayed images in total.
+- [x] Added regression checks for independent photo identity, metadata retention, the five-additional-photo limit, administrator-only writes and preservation of the existing main-photo table.
+- [x] Added the new regression test to the npm test script.
+- [ ] Responsive 1–6 image collage UI, individual add/replace/remove controls, and mobile layout are not yet implemented.
+- [ ] The GitHub photo-sync worker and sync-status edge function do not yet process additional-photo rows. Do not upload additional gallery photos until that pipeline is implemented and verified.
+- [ ] Build, tests, deployment and live visual verification remain pending. PR #85 must not be merged or described as complete until the full gallery and sync workflow pass.
+- **Status:** Multi-photo database foundation implemented and database-verified; full gallery **not yet implemented**.
