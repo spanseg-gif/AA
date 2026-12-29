@@ -98,6 +98,7 @@ Do not invent a photographer, licence, source URL or permission. If the current 
 
 - Prefer a clear, accurately identified photograph of the organism in a natural or representative form.
 - Use more than one image when it adds identification value (for example male/female, juvenile/adult or a documented morph), but label each form accurately.
+- Display only photographs that actually exist and are assigned to that species/form with required provenance and an allowed status. If a sex, life stage or variety has no available image, do not render an empty image slot, placeholder card or substitute photograph. Research text may still describe the form.
 - Do not treat a genus-level Google result as evidence for a particular species.
 - Do not reuse an image solely because it appears in an AI Overview, search panel, retailer listing or social post.
 - Do not hotlink an image where the source terms prohibit it or where the image may disappear. Prefer a stable, permitted asset copy in the repository when technically and legally appropriate, retaining full attribution and licence metadata.
