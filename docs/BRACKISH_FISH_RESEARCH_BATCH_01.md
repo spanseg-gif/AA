@@ -58,7 +58,7 @@ The first clearance-register-only duplicate check was incomplete: it did not sea
 | Indian Tongue Sole | `brachirus-panoides` | Brackish research batch 04 profile and catalogue-research candidate | Freshwater, Brackish | Exact fish photo; Phoebus 28; CC BY-SA 4.0; replaces former Brachirus orientalis lookalike |
 | Four-barred Tigerfish | `datnioides-polota` | Brackish research batch 04 profile and catalogue-research candidate | Freshwater, Brackish | Exact aquarium photo; NasserHalaweh; CC BY-SA 4.0; provisional until live render check |
 
-All three profiles use the existing 12-section fish research structure and the ten distinct Feeding fields. Unknown or unsupported values remain explicitly unresolved. The Grunting Toadfish profile retains its venomous-spine and predator warnings; the Indian Tongue Sole profile retains the slow-feeder, soft-sand and specimen-salinity cautions; the Four-barred Tigerfish profile retains its large adult footprint and predatory-care warnings.
+All three profiles use the existing 12-section fish research structure and the nine approved Feeding subcategories. Unknown or unsupported values remain explicitly unresolved. The Grunting Toadfish profile retains its venomous-spine and predator warnings; the Indian Tongue Sole profile retains the slow-feeder, soft-sand and specimen-salinity cautions; the Four-barred Tigerfish profile retains its large adult footprint and predatory-care warnings.
 
 ### Not added to the Brackish directory
 
