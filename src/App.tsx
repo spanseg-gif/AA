@@ -117,13 +117,15 @@ function CandidateSpeciesPhoto({ candidate }: { candidate: (typeof CATALOGUE_RES
     && !/not established|not yet|pending|to confirm|permission/i.test(candidate.imageLicense || '');
   const reviewCandidate = candidate.imageStatus === 'needs_review' && hasImageDetails && licenceRecorded;
   const aiGeneratedPending = candidate.imageStatus === 'generated_ai_pending_visual_review' && Boolean(candidate.imageUrl);
-  const showImage = cleared || reviewCandidate || aiGeneratedPending;
+  const aiGeneratedConfirmed = candidate.imageStatus === 'generated_ai_user_confirmed_exact' && Boolean(candidate.imageUrl);
+  const ownerConfirmedExact = candidate.imageStatus === 'user_confirmed_exact' && Boolean(candidate.imageUrl);
+  const showImage = cleared || reviewCandidate || aiGeneratedPending || aiGeneratedConfirmed || ownerConfirmedExact;
   const hasHttpSource = (candidate.imageSourceUrl || '').startsWith('http://') || (candidate.imageSourceUrl || '').startsWith('https://');
 
   return (
     <div className="candidate-research-photo" id={'species-photo-' + candidate.id}>
       {showImage && !failed
-        ? <><img src={candidate.imageUrl} alt={candidate.commonName + ' (' + candidate.scientificName + ')'} loading="lazy" onError={() => setFailed(true)} /><small>{cleared ? 'Image' : aiGeneratedPending ? 'AI-generated image · visual review pending' : 'Image candidate · visual identity review pending'}: {candidate.imageCredit}{!aiGeneratedPending && candidate.imageLicense ? ' · ' + candidate.imageLicense : ''}{hasHttpSource && <> · <a href={candidate.imageSourceUrl} target="_blank" rel="noreferrer">Source and licence</a></>}</small></>
+        ? <><img src={candidate.imageUrl} alt={candidate.commonName + ' (' + candidate.scientificName + ')'} loading="lazy" onError={() => setFailed(true)} /><small>{cleared ? 'Image' : aiGeneratedConfirmed ? 'AI-generated image · exact fish match confirmed by AA owner' : ownerConfirmedExact ? 'Exact fish match confirmed by AA owner' : aiGeneratedPending ? 'AI-generated image · visual review pending' : 'Image candidate · visual identity review pending'}: {candidate.imageCredit}{candidate.imageLicense ? ' · ' + candidate.imageLicense : ''}{hasHttpSource && <> · <a href={candidate.imageSourceUrl} target="_blank" rel="noreferrer">Source and licence</a></>}</small></>
         : <div className="candidate-photo-pending" role="img" aria-label={'No cleared photograph currently available for ' + candidate.commonName}>{failed ? 'Image unavailable' : 'Photo coming soon'}</div>}
     </div>
   );
@@ -194,18 +196,24 @@ function FishPhotoSlot({ record, compact = false }: { record: CanonicalCatalogue
   const [failed, setFailed] = useState(false);
   useEffect(() => setFailed(false), [displayRecord.imageUrl]);
   const aiGeneratedPending = displayRecord.imageStatus === 'generated_ai_pending_visual_review';
-  const hasAttribution = Boolean(displayRecord.imageUrl && displayRecord.imageCredit && displayRecord.imageLicense && (displayRecord.imageSourceUrl || aiGeneratedPending));
+  const aiGeneratedConfirmed = displayRecord.imageStatus === 'generated_ai_user_confirmed_exact';
+  const ownerConfirmedExact = displayRecord.imageStatus === 'user_confirmed_exact';
+  const hasAttribution = Boolean(displayRecord.imageUrl && displayRecord.imageCredit && displayRecord.imageLicense && (displayRecord.imageSourceUrl || aiGeneratedPending || aiGeneratedConfirmed || ownerConfirmedExact));
   const cleared = displayRecord.imageStatus === 'cleared' && hasAttribution;
   const licenceRecorded = /^(CC0 1\.0|CC BY(?:-SA)?(?: \d+(?:\.\d+)?)?|Creative Commons Attribution|Public domain(?:\s|$)|No rights reserved(?:\s|$))/i.test(displayRecord.imageLicense || '')
     && !/not established|not yet|pending|to confirm|permission/i.test(displayRecord.imageLicense || '');
   const reviewCandidate = (displayRecord.imageStatus === 'needs_review' || displayRecord.imageStatus === 'lookalike_pending_authorisation') && hasAttribution && licenceRecorded;
   const lookalikeCandidate = displayRecord.imageStatus === 'lookalike_pending_authorisation';
   const lookalikeAuthorised = displayRecord.imageStatus === 'lookalike_authorised' && displayRecord.imageMatchType === 'lookalike';
-  const showImage = cleared || reviewCandidate || lookalikeAuthorised || (aiGeneratedPending && hasAttribution);
+  const showImage = cleared || reviewCandidate || lookalikeAuthorised || ((aiGeneratedPending || aiGeneratedConfirmed || ownerConfirmedExact) && hasAttribution);
   const notes = displayRecord.imageNotes || '';
   const lookalikeDetail = notes.split(/[.!?]/)[0].replace(/^(Lookalike only|Close lookalike|Historical illustration lookalike):\s*/i, '').trim();
-  const reviewLabel = aiGeneratedPending
-    ? 'AI-generated illustration · not a documentary photograph'
+  const reviewLabel = aiGeneratedConfirmed
+    ? 'AI-generated illustration · exact fish match confirmed by Aquarium Adventures owner'
+    : ownerConfirmedExact
+      ? 'Exact fish match confirmed by Aquarium Adventures owner'
+      : aiGeneratedPending
+    ? 'AI-generated illustration · visual review pending (not a documentary photograph)'
     : lookalikeAuthorised
       ? 'Lookalike image · not an exact species photograph' + (compact ? '' : (lookalikeDetail ? ' — ' + lookalikeDetail : ''))
       : lookalikeCandidate
