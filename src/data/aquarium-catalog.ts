@@ -21,9 +21,10 @@ import { MARINE_PLANT_BATCH_18 } from './marine-plant-catalogue';
 import fishRegisterMarkdown from '../../docs/FISH_PROFILE_CLEARANCE_REGISTER_2026-12-26.md?raw';
 import { FISH_RESEARCH_PROFILES, createPendingFishResearchProfile, createCorydoradinaeResearchProfile, FISH_RESEARCH_CHECKLIST, type FishResearchProfile } from './fish-research-profiles';
 import { BRACKISH_FISH_RESEARCH_BATCH_15 } from './brackish-fish-research-batch-15';
+import { BRACKISH_FISH_RESEARCH_BATCH_17 } from './brackish-fish-research-batch-17';
 
-// Batch 15 profiles enrich existing canonical rows only; it adds no fish identities.
-Object.assign(FISH_RESEARCH_PROFILES, BRACKISH_FISH_RESEARCH_BATCH_15);
+// Batch 15 enriches existing rows; Batch 17 adds new canonical fish profiles.
+Object.assign(FISH_RESEARCH_PROFILES, BRACKISH_FISH_RESEARCH_BATCH_15, BRACKISH_FISH_RESEARCH_BATCH_17);
 
 export { WATER_TYPE_CATEGORIES, WATER_TYPES, WATER_TYPE_LABELS, CHEMISTRY_DIRECTORY };
 export type { WaterType } from '../domain/taxonomy';
@@ -228,10 +229,10 @@ const fishRegisterEntries = canonicalFishRegister.split(/\r?\n/).flatMap(line =>
 });
 // Historical batch notes and prior inventory snapshots elsewhere in the document
 // are not part of the active catalogue and must never be parsed as live entries.
-if (fishRegisterEntries.length !== 836
-  || new Set(fishRegisterEntries.map(entry => entry.id)).size !== 836
-  || new Set(fishRegisterEntries.map(entry => entry.commonName)).size !== 836) {
-  throw new Error('Fish register inventory failed validation: expected 836 unique canonical fish listings and common names.');
+if (fishRegisterEntries.length !== 851
+  || new Set(fishRegisterEntries.map(entry => entry.id)).size !== 851
+  || new Set(fishRegisterEntries.map(entry => entry.commonName)).size !== 851) {
+  throw new Error('Fish register inventory failed validation: expected 851 unique canonical fish listings and common names.');
 }
 
 // The GitHub fish register is the authoritative publication inventory.
