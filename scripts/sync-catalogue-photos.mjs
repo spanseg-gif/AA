@@ -78,11 +78,14 @@ async function main(){
   run('git',['commit','-m','Sync '+ready.length+' uploaded catalogue photo(s)']);run('git',['push','origin','main']);
  }
  const sha=run('git',['rev-parse','HEAD']);
- // The push above already starts the deployment workflow. Do not dispatch a second overlapping deployment.
+ // A normal user push triggers deployment automatically; a GITHUB_TOKEN push from this worker does not.
  let deploy=null;
+ const findDeploy=()=>JSON.parse(run('gh',['run','list','--workflow','deploy.yml','--branch','main','--json','databaseId,headSha,status,conclusion,event','--limit','30']));
+ deploy=findDeploy().find(x=>x.headSha===sha&&(x.event==='push'||x.event==='workflow_dispatch'));
+ if(!deploy){run('gh',['workflow','run','deploy.yml','--ref','main']);}
  for(let i=0;i<180;i++){
-  const runs=JSON.parse(run('gh',['run','list','--workflow','deploy.yml','--branch','main','--event','push','--json','databaseId,headSha,status,conclusion,event','--limit','30']));
-  deploy=runs.find(x=>x.headSha===sha&&x.event==='push');
+  const runs=findDeploy();
+  deploy=runs.find(x=>x.headSha===sha&&(x.event==='push'||x.event==='workflow_dispatch'));
   if(deploy?.status==='completed')break;
   await new Promise(r=>setTimeout(r,10000));
  }
