@@ -37,18 +37,18 @@ const entries = [...canonicalRegister.matchAll(entryPattern)].map(match => ({
   id: match[5],
 }));
 
-test('fish register contains 836 unique canonical listings', () => {
-  assert.equal(entries.length, 836);
-  assert.equal(new Set(entries.map(entry => entry.id)).size, 836);
-  assert.equal(new Set(entries.map(entry => entry.name)).size, 836);
-  assert.ok(catalogue.includes('fishRegisterEntries.length !== 836') && catalogue.includes('expected 836 unique canonical fish listings'), 'Runtime inventory validation must use the same canonical count as the register');
+test('fish register contains 851 unique canonical listings', () => {
+  assert.equal(entries.length, 851);
+  assert.equal(new Set(entries.map(entry => entry.id)).size, 851);
+  assert.equal(new Set(entries.map(entry => entry.name)).size, 851);
+  assert.ok(catalogue.includes('fishRegisterEntries.length !== 851') && catalogue.includes('expected 851 unique canonical fish listings'), 'Runtime inventory validation must use the same canonical count as the register');
 });
 
 
 
 test('public fish profiles hide internal research completion labels and show current inventory progress', () => {
   assert.doesNotMatch(app, /RESEARCH INCOMPLETE · OPEN ITEMS SHOWN|RESEARCHED DRAFT · REVIEW STILL OPEN/);
-  assert.match(app, /836 unique listings across 32 populated groups/);
+  assert.match(app, /851 unique listings across 32 populated groups/);
   assert.match(app, /Freshwater shows 796, Brackish 105 and Marine 62 assignments/);
 });
 
@@ -120,11 +120,11 @@ test('water-type assignments and pending identities remain explicit', () => {
   const brackish = entries.filter(entry => entry.water.split(', ').includes('Brackish'));
   const marine = entries.filter(entry => entry.water.split(', ').includes('Marine'));
   assert.equal(pending.length, 0);
-  assert.equal(freshwater.length, 796);
-  assert.equal(brackish.length, 105);
-  assert.equal(marine.length, 62);
-  assert.equal(freshwater.length + pending.length, 796, 'Freshwater review directory includes pending entries without treating them as confirmed freshwater');
-  assert.equal(brackish.length, 106);
+  assert.equal(freshwater.length, 807);
+  assert.equal(brackish.length, 120);
+  assert.equal(marine.length, 71);
+  assert.equal(freshwater.length + pending.length, 807, 'Freshwater review directory includes pending entries without treating them as confirmed freshwater');
+  assert.equal(brackish.length, 120);
   assert.equal(marine.length, 62);
   assert.equal(new Set(entries.map(entry => entry.group)).size, 32, 'All canonical fish groups must remain represented');
   assert.equal(entries.filter(entry => entry.group === 'Plecos & suckermouth catfish').length, 525, 'Pleco directory count must match the canonical register');
@@ -245,7 +245,17 @@ test('every canonical fish is constructed from the register and receives a photo
   assert.match(app, /<FishPhotoSlot record=\{record\} \/>/);
 });
 
-test('all 836 fish receive the standard 12-category research profile without repeating the field checklist', () => {
+test('Batch 17 adds fifteen unique brackish fish with connected research profiles', () => {
+  const ids = ['mugilogobius-wilsoni','mugilogobius-rivulus','mugilogobius-littoralis','mugilogobius-stigmaticus','pseudogobius-olorum','pseudogobius-aquilonius','stenogobius-genivittatus','redigobius-bikolanus','redigobius-balteatus','redigobius-chrysosoma','ambassis-buruensis','ambassis-urotaenia','ambassis-miops','exyrias-puntang','ambassis-interrupta'];
+  for (const id of ids) {
+    assert.ok(entries.some(entry => entry.id === id && entry.water.split(', ').includes('Brackish')), 'Missing Batch 17 brackish canonical entry ' + id);
+    assert.ok(data.includes('BRACKISH_FISH_RESEARCH_BATCH_17') && data.includes("'" + id + "'"), 'Missing Batch 17 profile ' + id);
+  }
+  assert.equal(new Set(ids).size, 15);
+  assert.ok(catalogue.includes('Object.assign(FISH_RESEARCH_PROFILES, BRACKISH_FISH_RESEARCH_BATCH_15, BRACKISH_FISH_RESEARCH_BATCH_17)'), 'Batch 17 profiles must be applied to the live profile map');
+});
+
+test('all 851 fish receive the standard 12-category research profile without repeating the field checklist', () => {
   const profiles = fs.readFileSync(path.join(root, 'src/data/fish-research-profiles.ts'), 'utf8');
   assert.match(catalogue, /FISH_RESEARCH_PROFILES\[entry\.id\] \|\| \(placement\.subcategory === 'Corydoras & Aspidoras'[\s\S]*?createPendingFishResearchProfile\(entry\.id\)\)/);
   assert.match(catalogue, /researchChecklist: FISH_RESEARCH_CHECKLIST\.map/);
