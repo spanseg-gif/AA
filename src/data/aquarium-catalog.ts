@@ -483,7 +483,9 @@ const registeredFishRecords: CanonicalCatalogueRecord[] = fishRegisterEntries.ma
     scientificName: entry.scientificName,
     aliases,
     waterTypes: entry.waterTypes,
-    primaryWaterType: entry.id === 'gymnothorax-polyuranodon' ? 'Freshwater' : undefined,
+    // Freshwater is the default browsing home whenever the authoritative register
+    // supports freshwater suitability. Retain all secondary habitats in waterTypes.
+    primaryWaterType: entry.waterTypes.includes('Freshwater') ? 'Freshwater' : undefined,
     waterTypeAssignmentPending: entry.waterTypes.length === 0,
     summary: '',
     imageUrl: selectedImage?.imageUrl,
