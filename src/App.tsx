@@ -192,7 +192,11 @@ function withImageOverride(record: CanonicalCatalogueRecord, override?: Catalogu
 function FishPhotoSlot({ record, compact = false, caption }: { record: CanonicalCatalogueRecord & { imageNotes?: string; imageStatus?: string }; compact?: boolean; caption?: string }) {
   const imageOverrides = useContext(CatalogueImageOverridesContext);
   const displayRecord = withImageOverride(record, imageOverrides[record.id]);
+  const { user } = useAuth();
+  const isAdmin = (user?.email || '').toLowerCase() === 'spanseg@gmail.com';
   const [failed, setFailed] = useState(false);
+  const [actionsOpen, setActionsOpen] = useState(false);
+  const [uploadOpen, setUploadOpen] = useState(false);
   useEffect(() => setFailed(false), [displayRecord.imageUrl]);
   const aiGeneratedPending = displayRecord.imageStatus === 'generated_ai_pending_visual_review';
   const aiGeneratedConfirmed = displayRecord.imageStatus === 'generated_ai_user_confirmed_exact';
@@ -220,16 +224,63 @@ function FishPhotoSlot({ record, compact = false, caption }: { record: Canonical
             : reviewCandidate
               ? 'Image candidate · species identity and photo quality not yet confirmed'
               : '';
-
-  // No photo slot, placeholder, or empty variant card is rendered without a usable assigned image.
-  if (!showImage || failed || !displayRecord.imageUrl) return null;
-  const Wrapper = compact ? 'span' : 'div';
-  return (
-    <Wrapper className={compact ? 'fish-photo-slot fish-photo-slot-compact' : 'fish-photo-slot'} aria-label={'Photo of ' + displayRecord.commonName + (reviewLabel ? ' — ' + reviewLabel : '')}>
+  const photoAvailable = showImage && !failed && Boolean(displayRecord.imageUrl);
+  const canManage = isAdmin && !compact;
+  const closeDialogs = () => { setActionsOpen(false); setUploadOpen(false); };
+  const photoContent = photoAvailable ? (
+    <>
       <img src={displayRecord.imageUrl} alt={displayRecord.commonName + (caption ? ' — ' + caption : '') + (reviewLabel ? ' — ' + reviewLabel : '')} loading="lazy" onError={() => setFailed(true)} />
       {!compact && reviewLabel && <small className="fish-photo-review-note">{reviewLabel}</small>}
       {!compact && caption && <small className="fish-photo-caption">{caption}</small>}
-    </Wrapper>
+    </>
+  ) : null;
+
+  if (compact) {
+    if (!photoAvailable) return null;
+    return <span className="fish-photo-slot fish-photo-slot-compact" aria-label={'Photo of ' + displayRecord.commonName}>{photoContent}</span>;
+  }
+
+  if (!photoAvailable && !canManage) return null;
+
+  return (
+    <div className="fish-photo-manager">
+      {photoAvailable ? (
+        canManage
+          ? <button type="button" className="fish-photo-manage-trigger" onClick={() => setActionsOpen(true)} aria-label={'Manage photograph for ' + displayRecord.commonName}>
+              {photoContent}
+              <span className="fish-photo-tap-hint">Tap photo to manage</span>
+            </button>
+          : <div className="fish-photo-slot" aria-label={'Photo of ' + displayRecord.commonName}>{photoContent}</div>
+      ) : (
+        <button type="button" className="fish-photo-add-slot" onClick={() => setActionsOpen(true)}>＋ Add photo</button>
+      )}
+
+      {actionsOpen && (
+        <div className="fish-photo-dialog-backdrop" role="presentation" onClick={() => setActionsOpen(false)}>
+          <section className="fish-photo-action-dialog" role="dialog" aria-modal="true" aria-label={'Photo actions for ' + displayRecord.commonName} onClick={event => event.stopPropagation()}>
+            <button type="button" className="fish-photo-dialog-close" onClick={() => setActionsOpen(false)} aria-label="Close">×</button>
+            <h4>{displayRecord.commonName}</h4>
+            <p>{photoAvailable ? 'What would you like to do with this photo?' : 'Add a photograph to this slot.'}</p>
+            <button type="button" className="primary-button" onClick={() => { setActionsOpen(false); setUploadOpen(true); }}>
+              {photoAvailable ? 'Replace photo' : 'Add photo'}
+            </button>
+            <button type="button" className="secondary-button" onClick={() => setActionsOpen(false)}>Cancel</button>
+          </section>
+        </div>
+      )}
+
+      {uploadOpen && (
+        <div className="fish-photo-dialog-backdrop" role="presentation" onClick={closeDialogs}>
+          <section className="fish-photo-upload-dialog" role="dialog" aria-modal="true" aria-label={'Upload photograph for ' + displayRecord.commonName} onClick={event => event.stopPropagation()}>
+            <div className="fish-photo-upload-dialog-heading">
+              <strong>{photoAvailable ? 'Replace photograph' : 'Add photograph'}</strong>
+              <button type="button" className="fish-photo-dialog-close" onClick={closeDialogs} aria-label="Close">×</button>
+            </div>
+            <FishPhotoUploadPanel record={displayRecord} />
+          </section>
+        </div>
+      )}
+    </div>
   );
 }
 
@@ -915,7 +966,6 @@ function App() {
                               <article className="candidate-research-card organism-directory-card fish-research-profile" key={record.id}>
                                 <button type="button" className="back-button" onClick={() => setSelectedOrganism(null)}><ArrowLeft size={15}/> Back to {activeDirectoryGroup}</button>
                                 <FishPhotoSlot record={record} caption={FISH_APPEARANCE_PROFILES[record.id]?.primaryImageCaption} />
-                                <FishPhotoUploadPanel record={withImageOverride(record, imageOverrides[record.id])} />
                                 <h3>{record.commonName}</h3>
                                 {record.scientificName && <em className="fish-detail-scientific-name">{record.scientificName}</em>}
                                 <FishAppearanceDetails recordId={record.id} />
