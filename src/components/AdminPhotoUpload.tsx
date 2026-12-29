@@ -46,6 +46,9 @@ export default function AdminPhotoUpload() {
   const isAdmin = user?.email?.trim().toLowerCase() === ADMIN_EMAIL;
   const [open, setOpen] = useState(false);
   const [manualIdMode, setManualIdMode] = useState(false);
+  const [categoryFilter, setCategoryFilter] = useState('');
+  const [subcategoryFilter, setSubcategoryFilter] = useState('');
+  const [fishSearch, setFishSearch] = useState('');
   const [fishId, setFishId] = useState('');
   const [commonName, setCommonName] = useState('');
   const [currentImageUrl, setCurrentImageUrl] = useState('');
@@ -62,6 +65,14 @@ export default function AdminPhotoUpload() {
   const [busy, setBusy] = useState(false);
   const [message, setMessage] = useState('');
   const [error, setError] = useState('');
+
+  const fishCategories = useMemo(() => [...new Set(FISH_IMAGE_REPLACEMENT_OPTIONS.map(item => item.category))].sort((a, b) => a.localeCompare(b)), []);
+  const fishSubcategories = useMemo(() => [...new Set(FISH_IMAGE_REPLACEMENT_OPTIONS.filter(item => !categoryFilter || item.category === categoryFilter).map(item => item.subcategory).filter(Boolean))].sort((a, b) => a.localeCompare(b)), [categoryFilter]);
+  const filteredFishOptions = useMemo(() => FISH_IMAGE_REPLACEMENT_OPTIONS.filter(item =>
+    (!categoryFilter || item.category === categoryFilter) &&
+    (!subcategoryFilter || item.subcategory === subcategoryFilter) &&
+    (!fishSearch.trim() || item.searchText.includes(fishSearch.trim().toLocaleLowerCase()))
+  ), [categoryFilter, subcategoryFilter, fishSearch]);
 
   const canSubmit = useMemo(() => Boolean(
     fishId.trim() && /^[a-z0-9][a-z0-9-]*$/i.test(fishId.trim()) &&
@@ -260,10 +271,27 @@ export default function AdminPhotoUpload() {
         </header>
         <div className="aa-admin-photo-notice"><AlertCircle size={16}/> Uploads are restricted to your administrator account. Each replacement stores a new file and preserves the previous image's URL, creator, source and licence.</div>
         <form onSubmit={save}>
-          <label>Choose fish by common name
+          <div className="aa-admin-photo-filters">
+            <label>Fish category
+              <select value={categoryFilter} onChange={event => { setCategoryFilter(event.target.value); setSubcategoryFilter(''); setFishId(''); setCommonName(''); setCurrentImageUrl(''); setExisting(null); setManualIdMode(false); }}>
+                <option value="">All categories</option>
+                {fishCategories.map(category => <option key={category} value={category}>{category}</option>)}
+              </select>
+            </label>
+            <label>Subcategory
+              <select value={subcategoryFilter} onChange={event => { setSubcategoryFilter(event.target.value); setFishId(''); setCommonName(''); setCurrentImageUrl(''); setExisting(null); setManualIdMode(false); }} disabled={!fishSubcategories.length}>
+                <option value="">All subcategories</option>
+                {fishSubcategories.map(subcategory => <option key={subcategory} value={subcategory}>{subcategory}</option>)}
+              </select>
+            </label>
+            <label>Search fish by common name, scientific name or catalogue ID
+              <input type="search" value={fishSearch} onChange={event => setFishSearch(event.target.value)} placeholder="Search the complete fish list…" />
+            </label>
+          </div>
+          <label>Choose fish by common name · {filteredFishOptions.length} matching listings
             <select value={manualIdMode ? '__manual__' : fishId} onChange={event => handleFishSelection(event.target.value)} required>
               <option value="">Select a fish…</option>
-              {FISH_IMAGE_REPLACEMENT_OPTIONS.map(option => <option key={option.id} value={option.id} disabled={option.disabled}>{option.commonName}{option.disabled ? ' — identity unresolved' : ''}</option>)}
+              {filteredFishOptions.map(option => <option key={option.id} value={option.id} disabled={option.disabled}>{option.commonName}{option.disabled ? ' — identity unresolved' : ''}</option>)}
               <option value="__manual__">Other fish — enter catalogue ID manually</option>
             </select>
           </label>
