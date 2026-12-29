@@ -217,7 +217,17 @@ Taxonomic caution: FishBase synonym list (https://www.fishbase.org/Nomenclature/
 - New identities: Paraná Freshwater Sole (*Catathyridium jenynsii*, freshwater only); Colombian Toothed Flounder trade form (*Cyclopsetta* sp. "Colombia", brackish only and taxonomically unresolved); Mekong Tiger Perch (*Datnioides undecimradiatus*, freshwater only); Giant Grouper (*Epinephelus lanceolatus*, brackish + marine); Atlantic Tarpon (*Megalops atlanticus*, freshwater + brackish + marine); Bartail Flathead (*Platycephalus indicus*, brackish + marine).
 - The mixed Aquarist Atlas discovery list was not treated as proof of salinity: *Catathyridium jenynsii* and *Datnioides undecimradiatus* were kept freshwater-only. *Gymnothorax polyuranodon* remains Freshwater + Brackish, not Marine, based on the 2011 field study of adult/juvenile habitat use.
 - All ten batch identities have attributed image candidates. Seven are exact-taxon candidates and three are explicitly labelled lookalikes pending authorisation. None is marked user-cleared. Two generated Canva alternatives are not yet counted as integrated files. The overall attributed fish-image inventory increased from 138 to 147 assignments (26 cleared, 2 lookalike-authorised, 115 needs-review, 4 lookalike-pending-authorisation); Brackish fish with an attributed image candidate increased from 68 to 74, with no image assignment removed.
-- **Inventory after batch 14:** **837 unique fish records**; **800 Freshwater**, **106 Brackish**, **62 Marine** assignments (**968 overlapping memberships**); **0 pending water classifications**.
+- **Inventory after Batch 15 reconciliation:** **836 unique fish records**; **796 Freshwater**, **105 Brackish**, **62 Marine** assignments (**963 overlapping memberships**); **0 pending water classifications**.
 - Research profiles for all ten records are connected through `src/data/brackish-fish-research-batch-14.ts` and the shared profile aggregator. All 12 standard sections and all ten Feeding subcategories are populated; unsupported species-specific facts are explicitly marked unverified.
-- Regression expectations and the runtime inventory guard are updated to 837. Deployment and live per-detail-page image rendering remain pending until CI and the published app are checked.
+- Regression expectations and the runtime inventory guard are updated to 836. Deployment and live per-detail-page image rendering remain pending until CI and the published app are checked.
 - Full source and photo provenance: `docs/BRACKISH_FISH_RESEARCH_BATCH_14.md`.
+
+
+## Batch 15 — profile completion and duplicate reconciliation — 29 December 2026
+
+- Added 14 research-incomplete profiles to existing canonical rows; no new fish rows were created.
+- Merged *Ambassis productus* (Longspine Glassy) into accepted *Ambassis ambassis* (Commerson’s Glassy), preserving both names as searchable aliases. The duplicate canonical ID was removed.
+- Corrected *Giuris margaritacea* to *Giuris margaritaceus* without changing the stable record ID.
+- Corrected freshwater primary placement for Cape moony, Southern mullet and River bream; freshwater tolerance or estuary nursery records do not make these freshwater-primary aquarium fish.
+- Inventory is now 836 unique fish; 796 freshwater, 105 brackish and 62 marine assignments (963 overlapping memberships), zero pending.
+- No image assets or image assignments changed. Build, regression, deployment and live verification are pending.
