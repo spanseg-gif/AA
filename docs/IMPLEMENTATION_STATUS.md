@@ -812,6 +812,18 @@ Added a dedicated **Outstanding Work** navigation entry and Project Progress pag
 - Ten fish identities researched and integrated: six new canonical listings and four enriched existing records. Duplicate IDs are checked against the active GitHub register.
 - Ten image candidates assigned with creator, source and licence. Seven are exact-taxon candidates; three are explicitly labelled lookalikes pending authorisation. No candidate is marked user-cleared.
 - Added research-incomplete profiles with all 12 standard sections and ten Feeding subcategories; unknown husbandry details are stated as unverified.
-- Inventory: **837 unique fish**; 800 Freshwater, 106 Brackish, 62 Marine assignments; 968 overlapping memberships; 0 pending water classifications.
+- Inventory: **836 unique fish**; 796 Freshwater, 105 Brackish, 62 Marine assignments; 963 overlapping memberships; 0 pending water classifications.
 - Regression tests and deployment verification are pending. Do not mark Completed & verified until tests, build, Pages deployment, live inventory and per-fish image rendering pass.
 - Report: `docs/BRACKISH_FISH_RESEARCH_BATCH_14.md`.
+
+
+## 29 December 2026 — Brackish profile completion and canonical identity audit (Batch 15)
+
+- Added 14 research-incomplete profiles to 14 existing catalogue rows. No new fish identities were added.
+- Merged the duplicate *Ambassis productus* row into *Ambassis ambassis*, retaining “Longspine Glassy” and “Ambassis productus” as searchable aliases on Commerson’s Glassy.
+- Corrected the Snakehead gudgeon scientific spelling to *Giuris margaritaceus*; former spelling remains searchable.
+- Removed freshwater primary placement from Cape moony, Southern mullet and River bream; natural juvenile estuary use and salinity tolerance are retained in the profile research but do not make them freshwater-primary aquarium species.
+- Inventory after reconciliation: 836 unique canonical fish; 796 freshwater, 105 brackish and 62 marine assignments; 963 overlapping memberships; zero pending water classifications.
+- The genus-level *Brachygobius* placeholder is explicitly Not assessed and cannot drive species-specific compatibility advice.
+- No images were uploaded or assigned because no exact-identity image with verified reuse permission was cleared in this batch.
+- **Status:** Implemented on branch; regression tests, build, deployment and live verification not yet complete.
