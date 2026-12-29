@@ -68,7 +68,7 @@ All three profiles use the existing 12-section fish research structure and the t
 - **Japanese Lates** (`Lates japonicus`): reaches about 130 cm TL and is assessed Vulnerable; unsuitable for ordinary home aquariums.
 - **Indo-Pacific Tarpon** (`Megalops cyprinoides`): reaches about 150 cm TL and 18 kg; an existing exclusion was retained, not duplicated.
 - **Corsula** (`Rhinomugil corsula`): reaches about 45 cm TL and is anadromous/pelagic; no ordinary home-aquarium suitability established.
-- **Longfin Surferfish**: the name `Sillaginopsis domina` is treated as a synonym of accepted `Sillaginopsis panijus` in FishBase. It reaches about 44 cm TL and is amphidromous/estuarine; not added as a second species or as a routine aquarium fish.
+- **Longfin Surferfish** (`Sillaginopsis domina`): taxonomy is disputed. FishBase lists `S. domina` as a junior synonym of `Sillaginopsis panijus`, while EtyFish's 2025 taxonomic treatment considers `S. domina` distinct and warns it is often incorrectly identified as `S. panijus`. Do not merge the names or create a second catalogue record until this conflict is resolved. The FishBase `S. panijus` account reports up to 44 cm TL and shallow muddy-bay/estuary habitat; ordinary home-aquarium suitability is not established.
 
 ### Inventory and image checkpoint
 
@@ -93,3 +93,10 @@ All three profiles use the existing 12-section fish research structure and the t
 - FishBase, Indo-Pacific Tarpon: https://www.fishbase.se/Fieldguide/FieldGuideSummary.php?c_code=585&genusname=Megalops&speciesname=cyprinoides
 - FishBase, Corsula: https://www.fishbase.se/summary/Rhinomugil-corsula
 - FishBase, accepted Flathead Sillago and synonym list: https://www.fishbase.org/summary/Sillaginopsis-panijus.html and https://www.fishbase.org/Nomenclature/SynonymsList.php?GenusName=Sillaginopsis&ID=402&SpeciesName=panijus&SynCode=23248
+
+
+### Taxonomic disagreement note — Sillaginopsis
+
+FishBase's synonym list treats *Sillaginopsis domina* as a junior synonym of *S. panijus*. EtyFish's 2025 treatment states that *S. domina* is distinct and is often incorrectly identified as *S. panijus*. These sources disagree; the app has neither merged the names nor created a second fish record. Keep this taxon out of the canonical catalogue until the identity and common name are resolved.
+
+Additional source: EtyFish, 2025, *Acanthuriformes (part 3)*: https://etyfish.org/wp-content/uploads/2025/12/ETYFish_Acanthuriformes3.pdf
