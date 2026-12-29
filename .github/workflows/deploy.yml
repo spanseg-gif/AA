@@ -142,6 +142,7 @@ jobs:
 
             const photoChecks = [
               { water: 'Fresh Water', group: 'Other freshwater fish', name: 'Paraná Freshwater Sole', lookalike: false, illustration: true, ownerConfirmed: true },
+              { water: 'Fresh Water', group: 'Other freshwater fish', name: "Boeseman's rainbowfish", lookalike: false, illustration: true, ownerConfirmed: true },
               { water: 'Fresh Water', group: 'Other freshwater fish', name: 'Indonesian Tiger Datnoid', lookalike: false },
               { water: 'Fresh Water', group: 'Other freshwater fish', name: 'Mekong Tiger Perch', lookalike: false },
               { water: 'Brackish Water', group: 'Other brackish fish', name: 'Colombian Toothed Flounder (trade form)', lookalike: true },
