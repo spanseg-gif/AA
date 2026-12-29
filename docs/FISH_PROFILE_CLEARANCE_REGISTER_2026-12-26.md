@@ -241,7 +241,7 @@ Identity and evidence safeguards:
 
 ## Allocation target
 
-**836 unique fish listings** are recorded below. This complete inventory is the authoritative name-and-placement list for the research phase; it deliberately separates identity/allocation from the completeness of care profiles. The application reads this inventory directly, validates all 836 IDs and common names as unique during the build, and creates one live catalogue entry per register row.
+**851 unique fish listings** are recorded below. This complete inventory is the authoritative name-and-placement list for the research phase; it deliberately separates identity/allocation from the completeness of care profiles. The application reads this inventory directly, validates all 851 IDs and common names as unique during the build, and creates one live catalogue entry per register row.
 
 ## Application allocation rules
 
@@ -252,7 +252,7 @@ Identity and evidence safeguards:
 - Fish detail pages now display structured research where a profile has been added. Unverified fields and open research tasks are shown explicitly; draft profiles do not automatically authorise compatibility or stocking advice.
 - The active application fish collection is built from GitHub-native sources only. No Base44 import is included in the active catalogue.
 
-**Current post-audit register count: 836 rows, 836 unique IDs and 836 unique common-name titles.** The older aggregate water-type and allocation snapshots further below are historical and remain subject to the separate full reconciliation.
+**Current post-audit register count: 851 rows, 851 unique IDs and 851 unique common-name titles.** The older aggregate water-type and allocation snapshots further below are historical and remain subject to the separate full reconciliation.
 
 ## Brackish fish intake and profile batch 09 — 28 December 2026
 
@@ -1329,6 +1329,22 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Giant Grouper** — *Epinephelus lanceolatus* · Other brackish fish · Brackish, Marine · `epinephelus-lanceolatus`
 - **Atlantic Tarpon** — *Megalops atlanticus* · Other brackish fish · Freshwater, Brackish, Marine · `megalops-atlanticus`
 - **Bartail Flathead** — *Platycephalus indicus* · Other brackish fish · Brackish, Marine · `platycephalus-indicus`
+
+- **Wilson's Mangrovegoby** — *Mugilogobius wilsoni* · Other brackish fish · Freshwater, Brackish · `mugilogobius-wilsoni`
+- **Drain Mangrovegoby** — *Mugilogobius rivulus* · Other brackish fish · Freshwater, Brackish · `mugilogobius-rivulus`
+- **Beachrock Mangrovegoby** — *Mugilogobius littoralis* · Other brackish fish · Brackish, Marine · `mugilogobius-littoralis`
+- **Blackspot Mangrovegoby** — *Mugilogobius stigmaticus* · Other brackish fish · Brackish · `mugilogobius-stigmaticus`
+- **Bluespot Goby** — *Pseudogobius olorum* · Other brackish fish · Freshwater, Brackish · `pseudogobius-olorum`
+- **Northern Snubnose Goby** — *Pseudogobius aquilonius* · Other brackish fish · Brackish, Marine · `pseudogobius-aquilonius`
+- **Chinstripe Goby** — *Stenogobius genivittatus* · Other brackish fish · Freshwater, Brackish, Marine · `stenogobius-genivittatus`
+- **Speckled Goby** — *Redigobius bikolanus* · Other brackish fish · Freshwater, Brackish, Marine · `redigobius-bikolanus`
+- **Rhinohorn Goby** — *Redigobius balteatus* · Other brackish fish · Freshwater, Brackish, Marine · `redigobius-balteatus`
+- **Spotfin Goby** — *Redigobius chrysosoma* · Other brackish fish · Freshwater, Brackish · `redigobius-chrysosoma`
+- **Buru Glass Perchlet** — *Ambassis buruensis* · Other brackish fish · Freshwater, Brackish · `ambassis-buruensis`
+- **Banded-tail Glassy Perchlet** — *Ambassis urotaenia* · Other brackish fish · Freshwater, Brackish, Marine · `ambassis-urotaenia`
+- **Flag-tailed Glass Perchlet** — *Ambassis miops* · Other brackish fish · Freshwater, Brackish, Marine · `ambassis-miops`
+- **Puntang Goby** — *Exyrias puntang* · Other brackish fish · Brackish, Marine · `exyrias-puntang`
+- **Long-spined Glass Perchlet** — *Ambassis interrupta* · Other brackish fish · Freshwater, Brackish, Marine · `ambassis-interrupta`
 
 ## Verification status
 
