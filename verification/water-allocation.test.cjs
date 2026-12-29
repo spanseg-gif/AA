@@ -65,10 +65,12 @@ test('Brackish Batch 14 researches ten unique identities, enriches four existing
     assert.ok(image && image.imageUrl && image.imageSourceUrl && image.imageCredit && image.imageLicense, id + ' must have an attributed image candidate');
     assert.equal(image.imageTargetId, id);
   }
-  for (const id of ['cyclopsetta-sp-colombia','omobranchus-zebra','gymnothorax-polyuranodon']) {
+  for (const id of ['cyclopsetta-sp-colombia','omobranchus-zebra']) {
     assert.equal(imageCandidates[id].imageMatchType, 'lookalike', id + ' must be visibly labelled as a lookalike');
     assert.equal(imageCandidates[id].imageStatus, 'lookalike_pending_authorisation');
   }
+  assert.equal(imageCandidates['gymnothorax-polyuranodon'].imageMatchType, 'exact', 'owner-uploaded Moray image is an exact match');
+  assert.equal(imageCandidates['gymnothorax-polyuranodon'].imageStatus, 'generated_ai_user_confirmed_exact', 'owner-confirmed Moray image must not remain provisional');
   assert.equal(entries.find(entry => entry.id === 'catathyridium-jenynsii').water, 'Freshwater');
   assert.equal(entries.find(entry => entry.id === 'datnioides-undecimradiatus').water, 'Freshwater');
   assert.equal(entries.find(entry => entry.id === 'gymnothorax-polyuranodon').water, 'Freshwater, Brackish');
