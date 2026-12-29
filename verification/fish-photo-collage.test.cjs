@@ -34,8 +34,21 @@ test('gallery enforces the five-additional-photo limit and retains upload rights
   assert.ok(gallery.includes('aa-catalogue-images'));
 });
 
-test('collage CSS adapts to one or more photos and remains phone responsive', () => {
+test('collage CSS has explicit layouts for one through six photos and remains phone responsive', () => {
   assert.ok(styles.includes('.fish-photo-composite'));
+  assert.ok(styles.includes('.fish-photo-composite:not(:has(.fish-additional-photo-tile))'));
+  for (const count of [2, 3, 4, 5, 6]) {
+    assert.ok(
+      styles.includes(`.fish-photo-composite:has(.fish-additional-gallery.total-${count})`),
+      'missing responsive collage layout for ' + count + ' total photos',
+    );
+  }
+  for (const count of [3, 4, 5, 6]) {
+    assert.ok(
+      styles.includes(`.fish-photo-composite:has(.fish-additional-gallery.total-${count}) .fish-photo-slot`),
+      'main photo should span the collage for ' + count + ' total photos',
+    );
+  }
   assert.ok(styles.includes('grid-template-columns: repeat(2, minmax(0, 1fr))'));
   assert.ok(styles.includes('@media (max-width: 420px)'));
   assert.ok(styles.includes('fish-additional-photo-tile'));
