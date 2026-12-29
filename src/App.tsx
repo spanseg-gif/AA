@@ -468,12 +468,12 @@ function App() {
   // Catalogue search is local, instant and independent of the currently open
   // water-type page. It searches every canonical fish record and its aliases.
   const catalogueSearchResults = useMemo(() => {
-    const query = search.trim().toLocaleLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g, '');
+    const query = search.trim().toLocaleLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
     if (!query) return [];
-    const tokens = query.split(/\\s+/).filter(Boolean);
+    const tokens = query.split(/\s+/).filter(Boolean);
     return FISH_CATALOGUE_RECORDS.filter(record => {
       const haystack = [record.commonName, record.scientificName || '', ...record.aliases, record.subcategory]
-        .join(' ').toLocaleLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g, '');
+        .join(' ').toLocaleLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
       return tokens.every(token => haystack.includes(token));
     }).slice(0, 30);
   }, [search]);
@@ -938,10 +938,10 @@ function App() {
                                         const cleanProfileFact = (value: string) => {
                                           if (!profileSourcePattern) return value;
                                           const sourceNames = new RegExp(profileSourcePattern, 'gi');
-                                          const attribution = new RegExp('\\b(?:according to|as reported by|as described by|as noted by|as stated by|as listed by|as recommended by)\\s+(?:the\\s+)?(?:' + profileSourcePattern + ')\\b[:,]?\\s*', 'gi');
-                                          const sourceVerb = new RegExp('\\b(?:' + profileSourcePattern + ')\\s+(?:also\\s+)?(?:records?|lists?|reports?|recommends?|notes?|states?|indicates?|confirms?|describes?|gives?|shows?|suggests?|says?|estimates?|provides?)\\s+', 'gi');
-                                          const genericSourceVerb = /\b(?:the )?(?:species care guide|species factsheet|species database|species account|aquarium publication|care guide|factsheet|database|reference|source|website|webpage)\\s+(?:also\\s+)?(?:records?|lists?|reports?|recommends?|notes?|states?|indicates?|confirms?|describes?|gives?|shows?|suggests?|says?|estimates?|provides?)\\s+/gi;
-                                          const genericAttribution = /\b(?:according to|as reported in|as described in|as noted in|as stated in|as listed in|as recommended in)\\s+(?:the )?(?:species care guide|species factsheet|species database|species account|aquarium publication|care guide|factsheet|database|reference|source|website|webpage)\\b[:,]?\\s*/gi;
+                                          const attribution = new RegExp('\\b(?:according to|as reported by|as described by|as noted by|as stated by|as listed by|as recommended by)\s+(?:the\s+)?(?:' + profileSourcePattern + ')\\b[:,]?\\s*', 'gi');
+                                          const sourceVerb = new RegExp('\\b(?:' + profileSourcePattern + ')\s+(?:also\s+)?(?:records?|lists?|reports?|recommends?|notes?|states?|indicates?|confirms?|describes?|gives?|shows?|suggests?|says?|estimates?|provides?)\s+', 'gi');
+                                          const genericSourceVerb = /\b(?:the )?(?:species care guide|species factsheet|species database|species account|aquarium publication|care guide|factsheet|database|reference|source|website|webpage)\s+(?:also\s+)?(?:records?|lists?|reports?|recommends?|notes?|states?|indicates?|confirms?|describes?|gives?|shows?|suggests?|says?|estimates?|provides?)\s+/gi;
+                                          const genericAttribution = /\b(?:according to|as reported in|as described in|as noted in|as stated in|as listed in|as recommended in)\s+(?:the )?(?:species care guide|species factsheet|species database|species account|aquarium publication|care guide|factsheet|database|reference|source|website|webpage)\\b[:,]?\\s*/gi;
                                           return value
                                             .replace(attribution, '')
                                             .replace(genericAttribution, '')
