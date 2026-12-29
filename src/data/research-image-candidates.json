@@ -2908,11 +2908,10 @@
     "imageLicense": "AI-generated artwork; reuse authorised by the Aquarium Adventures project owner for use within Aquarium Adventures. This is not a Creative Commons licence; any applicable AI-provider terms still apply.",
     "imageStatus": "generated_ai_user_confirmed_exact",
     "imageReviewedAt": "2026-12-29",
-    "imageIdentityStatus": "unconfirmed",
     "imageMatchType": "exact",
     "imageTargetId": "catathyridium-jenynsii",
     "imageTargetScientificName": "Catathyridium jenynsii",
-    "imageNotes": "Exact fish match confirmed by the Aquarium Adventures project owner. Exact species match confirmed by the Aquarium Adventures project owner. GitHub file: /AA/images/catalogue/user-uploads/catathyridium-jenynsii-20261229081508-aca009e196.webp"
+    "imageNotes": "Exact fish match confirmed by the Aquarium Adventures project owner. AI-generated illustration; not a documentary photograph. Replaceable."
   },
   "cyclopsetta-sp-colombia": {
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Flatfish_(82546).jpg?width=900",
@@ -3013,7 +3012,7 @@
     "imageMatchType": "exact",
     "imageTargetId": "gymnothorax-polyuranodon",
     "imageTargetScientificName": "Gymnothorax polyuranodon",
-    "imageNotes": "Exact fish match confirmed by the Aquarium Adventures project owner. Exact species match confirmed by the Aquarium Adventures project owner. GitHub file: /AA/images/catalogue/user-uploads/gymnothorax-polyuranodon-20261229081508-828d72fe99.webp"
+    "imageNotes": "Exact fish match confirmed by the Aquarium Adventures project owner. AI-generated illustration; not a documentary photograph. Replaceable."
   },
   "melanotaenia-boesemani": {
     "imageUrl": "/AA/images/catalogue/user-uploads/melanotaenia-boesemani-20261229081508-69dcca5f7c.webp",
@@ -3023,6 +3022,6 @@
     "imageStatus": "generated_ai_user_confirmed_exact",
     "imageMatchType": "exact",
     "imageReviewedAt": "2026-12-29",
-    "imageNotes": "Exact fish match confirmed by the Aquarium Adventures project owner. Exact species match confirmed by the Aquarium Adventures project owner. GitHub file: /AA/images/catalogue/user-uploads/melanotaenia-boesemani-20261229081508-69dcca5f7c.webp"
+    "imageNotes": "Exact fish match confirmed by the Aquarium Adventures project owner. AI-generated illustration; not a documentary photograph. Replaceable."
   }
 }
