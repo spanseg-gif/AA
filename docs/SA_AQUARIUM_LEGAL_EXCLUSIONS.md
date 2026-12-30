@@ -535,7 +535,7 @@ The City of Tshwane Health By-laws Relating to the Keeping of Animals, Birds and
 - Section 1 defines “animal” as cattle, sheep, goats, horses, mules, donkeys, pigs, rabbits, cats and dogs. Fish are not included in that list.
 - The by-law defines “pet” as a domestic or other animal that may lawfully be kept, and includes any bird. Fish are not expressly named in this definition.
 - Sections 2–3 set the general application of the by-law. Section 3(3) excludes several premises requirements from residential premises; section 5 deals with the defined animals, poultry and birds, not aquarium fish.
-- The by-law’s home-premises controls apply to its defined animals, poultry and birds; fish are not in the closed definition of “animal”. The broad “pet” definition does not create a fish-specific home-keeping permit or ban in the provisions checked. Ordinary home aquarium fish: **YES at municipal level**, subject to national and provincial species restrictions.
+- The by-law’s home-premises controls apply to its defined animals, poultry and birds; fish are not expressly named in the closed definition of “animal”. The broad “pet” definition does not independently establish that every aquarium fish is lawful or explain whether fish are covered by the by-law. No fish-specific household aquarium permit or ban was identified in the provisions reviewed. **Tshwane home aquarium fish: NOT CHECKED YET** pending written City confirmation. Do not show blanket YES, permit required or prohibited.
 - The separate 2005 Public Amenities By-law applies to municipal parks and facilities, not private homes. Section 4(1) requires compliance with municipal directions before bringing fish into a public amenity; section 18(6) requires approval to feed fish there; section 18(7) requires approval to introduce or release fish into a lake, dam or river in a public amenity.
 - This is a Tshwane-only finding. It does not apply to Ekurhuleni, Johannesburg or other Gauteng municipalities. National and provincial species restrictions still apply.
 
@@ -543,7 +543,7 @@ Sources: City of Tshwane official Promulgated By-Laws register: https://www.tshw
 
 ## eThekwini municipal aquarium-keeping review — 30 December 2026
 
-The eThekwini Municipality’s official by-law register places the Animals By-law 2022 under **Draft By-laws**, not under approved by-laws. The draft must not be treated as current law. The approved Municipal Public Health By-law 2022 applies across the municipality and addresses public-health nuisances and hygiene; the provisions checked did not identify a fish-specific permit or blanket ban for a private home aquarium. The current municipal position for aquarium fish remains **NOT YET CHECKED** until the approved animal-keeping rules and any fish-specific policy are confirmed. National and provincial restrictions still apply.
+The eThekwini Municipality’s official by-law register places the Animals By-law 2022 under **Draft By-laws**, not under approved by-laws. The draft must not be treated as current law. The Public Health By-law PDF located on the municipal website is marked “for public participation”, so it has not been treated as enacted law. The current approved animal-keeping rules and their application to home aquariums have not been confirmed. **eThekwini home aquarium fish: NOT CHECKED YET.** Obtain the current gazetted by-laws and written municipal interpretation before assigning a home-keeping status. National and provincial restrictions still apply.
 
 Sources: eThekwini official by-law register (Animals By-law 2022 listed under Draft By-laws): https://durban.gov.za/public_html/index.php/page/by-laws; Municipal Public Health By-law 2022, Provincial Gazette 2572, 20 July 2023: https://www.durban.gov.za/uploads/0000/6/2025/08/08/public-health-by-law-final-april-2022-for-pp.pdf.
 
@@ -1516,6 +1516,159 @@ Sources:
 - Buffalo City official by-law index, item 10, Aquarium — By-Law Relating to Aquarium, PN 93/2000, 3 April 2000: https://www.buffalocity.gov.za/CM/uploads/documents/8953223440797.pdf.
 - Buffalo City Environmental Health By-law, Provincial Gazette Extraordinary 2459, 22 October 2010: https://www.buffalocity.gov.za/CM/uploads/documents/5465517663397.pdf.
 - Buffalo City Metropolitan Municipality 2025/2026 IDP, table 163, Municipal By-laws (Municipal Health and keeping of animals shown under public participation): https://www.buffalocity.gov.za/CM/uploads/documents/202504070717516186251-AnnexureA-BCMMFINAL2025-26RevisedIDP-28May2025.pdf.
+
+### Sol Plaatje Municipality
+
+The 2006 Keeping of Animals, Poultry and Bees Control By-law defines “pets” as dogs, cats, guinea pigs, hamsters, rabbits, chinchillas, snakes and birds; fish are not named. “Animals” includes listed livestock, indigenous mammals and other wild animals. Section 2 requires written municipal permission for animals other than pets. The by-law does not expressly classify aquarium fish, so it is unclear whether ornamental fish fall under “other wild animals” or outside the control. **Sol Plaatje home aquarium fish: NOT CHECKED YET** pending municipal interpretation. Do not infer a blanket permit requirement or exemption.
+
+Source: Sol Plaatje Municipality Keeping of Animals, Poultry and Bees Control By-law, 2006, definitions and section 2: https://www.solplaatje.org.za/wordpress/wp-content/uploads/2023/09/Animals-poultry-and-bees-control.pdf.
+
+### Polokwane Municipality
+
+The Municipality’s March 2023 Municipal Code index lists the Standard By-law Relating to the Keeping of Animals, Birds and Poultry and Businesses Keeping Animals, Birds, Poultry or Pets (Notice 2208 of 9 October 1985) among existing by-laws in operation. The operative text and amendments have not yet been checked for fish-specific wording. **Polokwane home aquarium fish: NOT CHECKED YET.** Do not infer a ban or exemption from the by-law title alone.
+
+Source: Polokwane Municipality Municipal Code, index updated March 2023: https://www.polokwane.gov.za/wp-content/uploads/2023/11/MUNICIPAL-CODE-2023-INDEX-OF-BY-LAWS-OF-POLOKWANE-MUNICIPALITY-March-2023.pdf.
+
+### City of Mbombela
+
+The City’s official by-law directory lists a Health by-law titled “Keeping of animals, birds and poultry”. A separate 2020 Parks and Public Open Spaces By-law contains a written-permission rule for animals excluding pets, but expressly applies to parks and public open spaces, not private homes. Its definition of “animal” does not expressly name fish. Do not apply the public-park permit rule to home aquariums. The separate private-premises animal-keeping by-law and its fish coverage remain unchecked. **Mbombela home aquarium fish: NOT CHECKED YET.**
+
+Sources: City of Mbombela official Acts and By-laws directory: https://www.mbombela.gov.za/acts-and-by-laws/; Parks and Public Open Spaces By-laws, Provincial Gazette 3220, 18 December 2020: https://www.mbombela.gov.za/wp-content/uploads/2024/11/3220_18-12_mpumalanga.pdf-parks-and-cemetery-by-laws.pdf.
+
+### Msunduzi Municipality
+
+The Municipality’s consolidated 2022 by-law collection includes Public Health By-laws and General By-laws. The provisions reviewed include controls on dangerous or wild animals in public places, but they do not establish a fish-specific household aquarium permit or exemption. Those public-place provisions must not be treated as a blanket ban on private aquariums. A full check of all applicable animal-keeping and public-health instruments remains necessary. **Msunduzi home aquarium fish: NOT CHECKED YET.**
+
+Sources: Msunduzi Municipality consolidated By-laws (2022): https://www.msunduzi.gov.za/site/search/downloadencode/Msunduzi%20Municipality_Bylaws%202022.pdf; official by-laws register: https://www.msunduzi.gov.za/site/bylaws/.
+
+### George Municipality
+
+The Western Cape Provincial Gazette Extraordinary 8794 of 14 July 2023 promulgated the **By-law Relating to the Regulating of the Keeping of Dogs, Cats and Other Animals**. Section 1.1 defines “animal” to include other domestic animals, indigenous animals and other wild or exotic animals, but does not expressly name fish. Section 7.1 says no person may keep an animal or poultry as defined on residential premises without municipal permission. Section 7.2 allows the Municipality to determine which kinds of animals require permits. The text does not settle whether ornamental fish fall within the broad definition of “animal”.
+
+A separate combined nuisance/animal by-law is available on George Municipality’s website, dated 10 July 2025. That copy defines “pet” as a tame animal kept in a household and section 4 requires written permission for animals excluding pets. However, the document states that it commences on publication in the Provincial Gazette, and I have not verified that Gazette publication. It also contains a repeal clause for earlier by-laws relating to matters it covers. Do not treat the 2025 website copy as operative or assume it has replaced the 2023 gazetted by-law until the publication and commencement are verified.
+
+**George home aquarium fish: NOT CHECKED YET.** Obtain the Municipality’s written interpretation of whether ornamental fish fall within the 2023 “animal” definition and whether the 2025 by-law was promulgated and has replaced or amended the 2023 rules. Do not infer a permit requirement or exemption solely from the general definitions.
+
+Sources:
+- George Municipality By-law Relating to the Regulating of the Keeping of Dogs, Cats and Other Animals, Provincial Gazette Extraordinary 8794, 14 July 2023, sections 1.1 and 7.1–7.2: https://www.george.gov.za/wp-content/uploads/2023/07/GM_Community-Safety-Provincial-gazette-Extra-2023-GJ_8794-Extra-George-Notices.pdf.
+- George Municipality official website copy of the combined nuisance/animal by-law, published 10 July 2025: https://www.george.gov.za/wp-content/uploads/2025/07/GM-Bylaw-Prevention-Public-Nuisances-and-Nuisance-from-Keeping-Animals.pdf.
+
+### Inxuba Yethemba Local Municipality
+
+The **By-law Relating to Prevention of Public Nuisances and Public Nuisances Arising from the Keeping of Animals** was published in Eastern Cape Provincial Gazette 5503 on 22 September 2025.
+
+- Section 1 defines “animal” to include other domestic animals or birds, wild animals or reptiles in captivity or under a person’s control, and certain insects, but excludes pets.
+- “Pet” means a tame animal kept in a household. Fish are not expressly named, and the wording does not settle whether ornamental fish are treated as tame household pets or as animals requiring permission.
+- Section 4(1) requires written municipal permission to keep animals, excluding pets, on any premises.
+- Section 31 repeals earlier municipal by-laws insofar as they relate to matters provided for in the 2025 by-law. The 2013 animal-keeping by-law should therefore not be relied on as the current rule without considering this later repeal clause.
+
+**Inxuba Yethemba home aquarium fish: NOT CHECKED YET.** Obtain written municipal interpretation of whether ornamental fish qualify as household pets under the definition and whether the Municipality requires permission for them. Do not infer that all aquarium fish are permit-free or permit-required from the general wording alone.
+
+Sources:
+- Inxuba Yethemba Local Municipality Prevention of Public Nuisances and Public Nuisances Arising from Keeping of Animals By-law, Provincial Gazette 5503, 22 September 2025, sections 1, 4 and 31: https://www.saflii.org/za/gaz/ZAECPrGaz/2025/167.pdf#page=81.
+- Earlier Inxuba Yethemba By-laws Relating to Keeping of Animals, Birds and Poultry, Provincial Gazette 2935, 10 April 2013: https://www.saflii.org/za/gaz/ZAECPrGaz/2013/55.pdf#page=43.
+
+### Rustenburg Local Municipality
+
+Rustenburg’s 2024/2025 annual report lists a **By-law Relating to the Keeping of Animals and Poultry**, promulgated on 6 September 2005 in North West Gazette 6205. Earlier municipal annual reports also list it among the municipality’s by-laws in force.
+
+The full operative by-law text and any later amendments or repeal notices have not yet been obtained. Its definitions, permit rules and application to aquarium fish therefore cannot be confirmed from the available annual-report index.
+
+A separate **Bojanala Platinum District Municipal Health Services Public Health By-law, 2022** (North West Provincial Gazette 8416, Local Authority Notice 261, 20 September 2022) also applies within the district's municipal-health framework. Its section 1 definition of “animal” lists livestock, dogs, cats, other domestic animals, and captive or controlled wild animals or reptiles; fish are not expressly named. Section 20.1(2) restricts keeping an animal other than an approved pet on an erf in a proclaimed township. On the wording reviewed, that district by-law does not expressly classify aquarium fish as animals. This does not resolve the separate Rustenburg 2005 animal-keeping by-law.
+
+**Rustenburg home aquarium fish: NOT CHECKED YET.** Do not infer a home-aquarium ban or exemption from the by-law title alone. Obtain the gazetted text and written municipal interpretation before assigning a status.
+
+Sources: Rustenburg Local Municipality Annual Report 2024/2025, by-law register: https://www.rustenburg.gov.za/Documents/RLM%20ANNUAL%20REPORT%20-%202024-25%20%28FINAL%29.pdf; Rustenburg Local Municipality Annual Report 2022/2023, by-laws stated to be promulgated and in force: https://www.rustenburg.gov.za/Documents/RLM-Annual-Report-2022-2023-Final.pdf. Bojanala Platinum District Municipality Municipal Health Services Public Health By-law, 2022, North West Provincial Gazette 8416, Local Authority Notice 261, sections 1 and 20: https://gpwonline.sharepoint.com/sites/gpw-web/Shared%20Documents/Provincial/2021-2024/8416%2020-9%20NWest.pdf.
+
+### Mahikeng Local Municipality (formerly Mafikeng)
+
+Mafikeng Local Municipality promulgated a **By-law Relating to the Keeping of Animals** in North West Provincial Gazette 6548, Local Authority Notice 464, on 4 November 2008.
+
+- Section 1 defines “animals” to include listed livestock, dogs and cats, “other domestic animals or birds”, and captive or controlled wild animals, wild birds or reptiles. Fish are not expressly named.
+- The separate “pets” definition lists dogs, cats, guinea pigs, hamsters, rabbits, chinchillas and birds not kept for breeding or business purposes. Fish are not listed.
+- Section 2 requires written municipal permission to keep animals excluding pets on premises or property, except land zoned for agricultural purposes.
+- The wording does not settle whether ornamental aquarium fish are included as “other domestic animals”. If they are, the written-permission rule may apply; the by-law text alone does not establish that classification.
+- Section 14 repeals earlier animal-keeping by-laws of the municipality and incorporated administrative units. The current Mahikeng Municipality website also lists a separate Animal Pound By-law, but that is not the same instrument and does not establish whether the 2008 household animal-keeping by-law remains unchanged or has been replaced.
+
+**Mahikeng home aquarium fish: NOT CHECKED YET.** Confirm with the Municipality whether the 2008 by-law remains in force and whether ornamental fish are treated as “other domestic animals” requiring written permission. Do not label aquarium fish automatically permitted or prohibited.
+
+Sources:
+- Mafikeng Local Municipality By-law Relating to the Keeping of Animals, North West Provincial Gazette 6548, Local Authority Notice 464, 4 November 2008, sections 1, 2 and 14: https://www.saflii.org/za/gaz/ZANWPrGaz/2008/95.pdf#page=16.
+- Mahikeng Local Municipality official By-laws and Tariffs page: https://www.mahikeng.gov.za/documents/bylawsandtariffs/.
+- Mahikeng Local Municipality Animal Pound By-law, posted 17 May 2021: https://www.mahikeng.gov.za/download/animal-pound-bylaw/.
+
+### Dr Kenneth Kaunda District Municipality
+
+The current **Dr Kenneth Kaunda District Municipality Municipal Health By-law** was published in North West Provincial Gazette 8858 on 1 July 2025. It applies across the district, which comprises **JB Marks, City of Matlosana and Maquassi Hills**.
+
+- Section 3(1)(r) specifically refers to domesticated fish generally regarded as pets when describing a health nuisance caused by the way they are kept.
+- Section 16(1) applies the animal-health nuisance chapter to owners of fish kept for any purpose within the district.
+- Section 18(1) prohibits keeping fish in a manner that creates a municipal health nuisance.
+- Section 19 requires dead fish to be disposed of in the ways set out in that section and prohibits carrying fish carcasses in a way that creates a nuisance.
+- The by-law does **not** create a general permit requirement for an ordinary home aquarium in these fish-specific provisions.
+- The 2025 by-law expressly repeals the district's 2012 Municipal Health By-law. Use the 2025 instrument, not the repealed 2012 text.
+
+**District-level home aquarium fish: no fish-specific permit identified in this by-law; nuisance and carcass-disposal rules apply.** This does not override separate local-municipality rules, national or provincial species restrictions, import requirements, or rules for sale and transport.
+
+Sources:
+- Dr Kenneth Kaunda District Municipality Municipal Health By-law, North West Provincial Gazette 8858, 1 July 2025, sections 3(1)(r), 16, 18, 19 and repeal clause: https://www.saflii.org/za/gaz/ZANWPrGaz/2025/80.pdf#page=39.
+- Dr Kenneth Kaunda District Municipality 2025/26 IDP Review, confirming the three local municipalities: https://www.kaundadistrict.gov.za/documents/idp/2025-26%20IDP%20Review%20Document%20-%20May%202025.pdf.
+
+### Ngaka Modiri Molema District Municipality
+
+The District Municipality's official by-law register currently lists **Municipal Health Services Draft By-Laws**, first posted on 28 August 2024 and last updated on 3 September 2024. The document is expressly labelled **Draft**. It must not be treated as enacted law.
+
+The District Municipality provides municipal health services across the district, which includes Mahikeng, Ditsobotla, Ramotshere Moiloa, Ratlou and Tswaing. However, the official register reviewed does not identify a promulgated district Municipal Health Services By-law that settles the keeping of aquarium fish.
+
+**Ngaka Modiri Molema district home aquarium fish: NOT CHECKED YET.** Obtain the current enacted district by-law or written confirmation from the District Municipality. Do not apply the 2024 draft as if it were law. Separate local municipal by-laws may also apply; Mahikeng's 2008 animal-keeping by-law is recorded separately above.
+
+Sources:
+- Ngaka Modiri Molema District Municipality official by-law register: https://www.nmmdm.gov.za/bylaws/.
+- Municipal Health Services Draft By-Laws page, posted 28 August 2024 and updated 3 September 2024: https://www.nmmdm.gov.za/download/municipal-health-services-draft-by-laws/.
+- District Municipality official website listing its local municipalities: https://www.nmmdm.gov.za/.
+
+### Ramotshere Moiloa Local Municipality
+
+Ramotshere Moiloa Local Municipality promulgated a **By-law Relating to the Keeping of Animals** as Local Authority Notice 107 of 2015 in North West Provincial Gazette 7511 on 3 August 2015. The Gazette index and legislative bulletins confirm the publication.
+
+The full operative text has not yet been obtained for review. The Municipality's current online by-law page lists only its Credit Control By-law and Spatial Planning By-law. That incomplete web list does not prove that the 2015 animal-keeping by-law was repealed. The Municipality's 2014/2015 annual report described animal licensing/control and public-nuisance control as local responsibilities, while later competency information needs reconciliation.
+
+**Ramotshere Moiloa home aquarium fish: NOT CHECKED YET.** The definitions, fish/pet classification, permit provisions, later amendments and current division of responsibility have not been confirmed. Obtain the full 2015 Gazette text and written municipal confirmation before assigning a home-keeping status.
+
+Sources:
+- Ramotshere Moiloa Local Municipality By-law Relating to the Keeping of Animals, Local Authority Notice 107 of 2015, North West Provincial Gazette 7511, 3 August 2015: https://archive.opengazettes.org.za/archive/ZA-NW/2015/provincial-gazette-ZA-NW-vol-258-no-7511-dated-2015-08-03.pdf.
+- Ramotshere Moiloa Local Municipality official by-laws page: https://ramotshere.gov.za/documents/laws.
+- Ramotshere Moiloa Local Municipality 2025 IDP: https://www.ramotshere.gov.za/sites/default/files/2025-05/IDP%202025.docx%202.pdf.
+
+### Ditsobotla Local Municipality
+
+Ditsobotla's official 2023/2024 public notice invited comments on draft by-laws covering property rates, credit control/debt management and tariffs. That notice did not list an animal-keeping by-law. The Municipality's Financial Recovery Plan states that most by-laws were still at draft stage and enforcement was weak. This does not establish whether an older animal-keeping by-law remains in force.
+
+**Ditsobotla home aquarium fish: NOT CHECKED YET.** The current full by-law register and any operative animal/pet rules have not been confirmed. Obtain the current gazetted by-laws and written municipal confirmation before assigning a home-aquarium status.
+
+Sources:
+- Ditsobotla Local Municipality official public notice calling for comments on draft by-laws, 2023/2024: https://ditsobotla.gov.za/index.php/notices/public-notices?download=35%3Acall-for-comments-on-draft-by-laws-and-draft-policies-2023-2024.
+- Ditsobotla Local Municipality Financial Recovery Plan: https://www.ditsobotla.gov.za/index.php/mfma-documents/59-institutional-strategies-and-planning/60-financial-recovery-plan?download=9%3Adraft-frp-report.
+
+### Ratlou Local Municipality
+
+Ratlou's 2023/2024 Annual Report states that animal licensing/control and control of public nuisances are not local-municipality functions under the Municipal Structures Act. It identifies the provincial Department of Rural, Environment and Agricultural Development as responsible for animal licensing/control, and the Ngaka Modiri Molema District Municipality as responsible for district services. This does not establish whether a separate local animal-keeping by-law remains in force or whether district/provincial rules apply to private aquariums. The District Municipality's 2024 Municipal Health Services instrument is listed as a draft only, not enacted law.
+
+**Ratlou home aquarium fish: NOT CHECKED YET.** Obtain written confirmation of the current authority and operative rules before assigning a home-keeping status.
+
+Sources:
+- Ratlou Local Municipality Annual Report 2023/2024, section 3.22: https://www.ratlou.gov.za/uploads/2025/02/Ratlou%20Annual%20Report%202023-2024.pdf.
+- Ratlou Local Municipality official website: https://ratlou.gov.za/.
+
+### Tswaing Local Municipality
+
+Tswaing's adopted 2025/2026 IDP describes local community-services, public-safety/licensing and environmental-service functions, but the material reviewed does not identify an enacted animal-keeping by-law or settle whether fish are treated as pets or animals for household purposes. The Ngaka Modiri Molema District Municipality's 2024 Municipal Health Services instrument is listed as a draft only and is not treated as enacted law.
+
+**Tswaing home aquarium fish: NOT CHECKED YET.** Obtain Tswaing's current gazetted by-law register and written confirmation of the applicable local, district and provincial rules before assigning a home-aquarium status.
+
+Sources:
+- Tswaing Local Municipality Adopted IDP 2025/2026: https://lg.treasury.gov.za/supportingdocs/NW382/NW382_IDP%20Final_2025_Y_20250619T112603Z_spelele2506.pdf.
+- Tswaing Local Municipality Community Services page: https://tswaing.gov.za/index.php/departments/community-services.
 
 ### Municipal audit control
 
