@@ -1,4 +1,5 @@
 import type { FishDetailedProfile } from './fish-preview';
+import { FRESHWATER_FISH_RESEARCH_CANDIDATES_84 } from './freshwater-fish-research-candidates-84';
 import { CATALOGUE_DETAILED_PROFILES } from './catalogue-profiles';
 import batch001Markdown from '../../research/catalogue/master-intake/batch-001-organism-information.md?raw';
 import batch002Markdown from '../../research/catalogue/master-intake/batch-002-organism-information.md?raw';
@@ -3147,4 +3148,4 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = [
     return { ...candidate, caution: [existingCaution, citesInvertebrateNote, limpopoNote, freeStateNote, ekurhuleniMunicipalNote, easternWesternCapeInvertebrateNote, kwaZuluNatalInvertebrateNote, mpumalangaInvertebrateNote, gautengNorthWestInvertebrateNote, northernCapeInvertebrateNote, marineInvertebratePermitNote].filter(Boolean).join(' ') };
   }
   return candidate;
-}).filter(candidate => candidate.id !== 'cambarellus-diminutus') as CatalogueResearchCandidate[];
+}).filter(candidate => candidate.id !== 'cambarellus-diminutus').concat(FRESHWATER_FISH_RESEARCH_CANDIDATES_84) as CatalogueResearchCandidate[];
