@@ -896,6 +896,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   category: 'Fish',
   subcategory: "Barbs",
   waterTypes: ['Freshwater'],
+  caution: "EASTERN CAPE — POSSESSION PERMIT REQUIRED: Amatolacypris trevelyani is listed in Schedule 1 of the Eastern Cape Environmental Conservation Act 13 of 2003 under the former name Barbus trevelyani. Section 103 requires a permit to catch or possess this listed fish. Section 108 controls buying/selling, and section 109 requires a permit to import, transport or export live indigenous fish. It may remain listed for care and identification, but do not imply permit-free possession or movement in the Eastern Cape. Check the rules of the province where the aquarium is kept; other provinces have separate requirements.",
   batch: 16,
   status: 'Research candidate — not verified for stocking advice'},
 {
@@ -950,6 +951,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   category: 'Fish',
   subcategory: "Cichlids",
   waterTypes: ['Freshwater'],
+  caution: "EASTERN CAPE — POSSESSION PERMIT REQUIRED: Sandelia capensis is listed in Schedule 1 of the Eastern Cape Environmental Conservation Act 13 of 2003. Section 103 requires a permit to catch or possess this listed fish. Section 108 controls buying/selling, and section 109 requires a permit to import, transport or export live indigenous fish. It may remain listed for care and identification, but do not imply permit-free possession or movement in the Eastern Cape. Check the rules of the province where the aquarium is kept; other provinces have separate requirements.",
   batch: 16,
   status: 'Research candidate — not verified for stocking advice'},
 {
@@ -959,6 +961,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   category: 'Fish',
   subcategory: "Cichlids",
   waterTypes: ['Freshwater'],
+  caution: "EASTERN CAPE — POSSESSION PERMIT REQUIRED: Sandelia bainsii is listed in Schedule 1 of the Eastern Cape Environmental Conservation Act 13 of 2003. Section 103 requires a permit to catch or possess this listed fish. Section 108 controls buying/selling, and section 109 requires a permit to import, transport or export live indigenous fish. It may remain listed for care and identification, but do not imply permit-free possession or movement in the Eastern Cape. Check the rules of the province where the aquarium is kept; other provinces have separate requirements.",
   batch: 16,
   status: 'Research candidate — not verified for stocking advice'},
 {
@@ -968,6 +971,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   category: 'Fish',
   subcategory: "Other freshwater fish",
   waterTypes: ['Freshwater'],
+  caution: "EASTERN CAPE — POSSESSION PERMIT REQUIRED: Galaxias zebratus is listed in Schedule 1 of the Eastern Cape Environmental Conservation Act 13 of 2003. Section 103 requires a permit to catch or possess this listed fish. Section 108 controls buying/selling, and section 109 requires a permit to import, transport or export live indigenous fish. It may remain listed for care and identification, but do not imply permit-free possession or movement in the Eastern Cape. Check the rules of the province where the aquarium is kept; other provinces have separate requirements.",
   batch: 16,
   status: 'Research candidate — not verified for stocking advice'},
 {
