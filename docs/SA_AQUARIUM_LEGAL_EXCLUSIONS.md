@@ -1690,6 +1690,22 @@ Sources:
 - Tswaing Local Municipality Adopted IDP 2025/2026: https://lg.treasury.gov.za/supportingdocs/NW382/NW382_IDP%20Final_2025_Y_20250619T112603Z_spelele2506.pdf.
 - Tswaing Local Municipality Community Services page: https://tswaing.gov.za/index.php/departments/community-services.
 
+
+### Nelson Mandela Bay Metropolitan Municipality
+
+The Municipality's **By-law Relating to Prevention of Public Nuisances and Public Nuisances Arising from the Keeping of Animals** was promulgated in Eastern Cape Provincial Gazette Extraordinary 2322, Local Authority Notice 38, on 24 March 2010. The Municipality's approved 2025/26 Integrated Development Plan still lists it as a gazetted by-law.
+
+- Section 1 defines “animal” to include other domestic animals and captive or controlled wild animals, but excludes pets. “Pet” means a tame animal kept in a household. Fish are not expressly named in either definition.
+- Section 4(1) requires written municipal permission to keep animals, excluding pets, on premises. It is therefore important not to assume that aquarium fish are automatically exempt or automatically require a permit; the by-law does not expressly classify ornamental fish.
+- The Municipal Health By-law fine schedule separately refers to fish and crustaceans kept in a manner that constitutes a municipal health nuisance. That is a nuisance-control rule, not a clear general household aquarium permit requirement.
+
+**Nelson Mandela Bay home aquarium fish: NOT CHECKED YET.** Obtain written municipal confirmation on whether ornamental fish qualify as household pets under the 2010 definition and whether any current permit or registration process applies. Keep nuisance controls and species-specific national/provincial rules separate.
+
+Sources:
+- Nelson Mandela Bay animal-keeping by-law, Provincial Gazette Extraordinary 2322, Local Authority Notice 38, 24 March 2010, sections 1 and 4: https://www.nelsonmandelabay.gov.za/datarepository/documents/qzRgT_Prevention%20of%20public%20nuisances%20and%20public%20nuisances%20arising%20from%20keeping%20animals%20Bay-Law%20-%20Public%20Health.pdf.
+- Nelson Mandela Bay approved 2025/26 Integrated Development Plan, Edition IV, table 3.4: https://nmbm.co.za/DataRepository/Documents/approved-2025-26-idp-edition-4-with-annexures_p6UdK.pdf.
+- Nelson Mandela Bay Municipal Health By-law schedule of offences, section 7(1): https://www.nelsonmandelabay.gov.za/datarepository/documents/kha3H_Municipal%20Health%20By-Law%20part%20A%20FINE%20SCHEDULES.pdf.
+
 ### Municipal audit control
 
 These findings are municipal-level screening results only. They do not override national or provincial species restrictions. Keep each municipal home-keeping status **NOT CHECKED YET** until the ambiguity or missing primary by-law is resolved. In particular, do not convert the existence of a general animal by-law into a claim that all aquarium fish are prohibited or permit-required.
