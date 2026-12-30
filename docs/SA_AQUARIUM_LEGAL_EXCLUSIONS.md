@@ -1953,3 +1953,13 @@ Sources:
 - Marine Living Resources Act 18 of 1998, section 1 definition of “fish” and section 3(3): https://www.gov.za/sites/default/files/gcis_document/201610/a18-98.pdf
 - Free State Nature Conservation Regulations, regulation 12 and its 1996 amendment note: https://invasives.org.za/wp-content/uploads/Ordinance-Free-State_Nature-Conservation-Regulations-1983.pdf
 - ITIS taxonomic report for *Enoplometopus*: https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=97727
+
+
+## Marine mollusc intake — Batch 73 — 30 December 2026
+
+- Added one new marine gastropod research candidate: Polished Nerite (*Nerita polita*), with the accepted name and GBIF/WoRMS synonym set retained as searchable aliases under one canonical record.
+- Pre-add duplicate screen checked the accepted name, synonyms and common name against the current research-candidate source and canonical aquarium catalogue. No *Nerita polita* record or alias collision was found. Existing *Nerita albicilla* and *Nerita textilis* are distinct accepted species and were not merged.
+- Pre-add legal screen checked the AA exclusion register, NEMBA 2020 List 10, MLRA Regulations Annexure 9 and Marine TOPS Notice 476/2017. No exact accepted-name/synonym match or applicable Neritidae/Gastropoda higher-taxon listing was identified. Annexure 9 names specified prohibited groups; it does not list Neritidae or Gastropoda. The DFFE-hosted Marine TOPS notice contains no Nerita or Neritidae entry. SeaLifeBase reports CITES status **Not Evaluated**; this is not a CITES clearance.
+- MLRA Regulation 55(1) permit hold remains. Home keeping/possession is **NOT CHECKED YET** pending written DFFE clarification. Collection, import, domestic trade and provincial/municipal movement remain separate checks.
+- Aquarium references describe a nocturnal algae grazer from rocky intertidal habitats, with reported maximum shell length around 4 cm. Aquarium minimum-volume guidance varies, so no fixed minimum is published. Secure lid, adequate algae/biofilm, supplemental marine algae food if needed and stable marine water chemistry are cautions; captive breeding is not established as routine.
+- Research-only; no image or stocking approval was assigned. Full report: `research/catalogue/invertebrates/marine-mollusc-batch-73.md`.
