@@ -17,7 +17,7 @@ const blankDetailedProfile: FishDetailedProfile = {
   commonProblems: '',
   communitySuitability: { verdict: 'Conditional', reason: '' },
   reproduction: { breedingConditions: '', eggsOrYoung: '', parentalCare: '' },
-  southAfricaStatus: '',
+  southAfricaStatus: 'YES — No South African home-keeping restriction has been identified in the checks completed so far. This is a provisional answer; separate rules may still apply to importing, moving, buying, selling, breeding or releasing the species.',
   researchStatus: '',
 };
 export type CatalogueDetailedProfile = {
