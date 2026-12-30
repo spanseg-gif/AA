@@ -1902,3 +1902,10 @@ Catalogue entries 151–180 have undergone an initial Feeding evidence inventory
 - No exact species or applicable higher-taxon match was found. Strombus mutabilis is not the listed queen conch Strombus gigas; the Strombidae heading does not list the entire family.
 - No CITES-specific exclusion or warning was added. The 28 Marine-tagged candidates remain under the separate MLRA Regulation 55(1) permit clarification hold.
 - Full comparison and limitations are recorded in docs/SA_AQUARIUM_LEGAL_EXCLUSIONS.md, section “CITES 2026 — aquarium invertebrate candidate reconciliation”.
+
+
+## Legal audit continuation — CITES 2026 marine macroalgae — 30 December 2026
+
+- Checked all four Marine Plant Batch 18 identities against CITES Appendices I, II and III valid from 5 March 2026; no exact listed-taxon match was found.
+- Applied the result to all four application regulatory notes alongside the completed NEMBA List 2 screen. The records remain research previews and are not legally cleared for availability.
+- Full evidence is recorded in docs/SA_AQUARIUM_LEGAL_EXCLUSIONS.md, section “CITES 2026 — marine macroalgae candidates”.
