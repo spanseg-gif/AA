@@ -1593,9 +1593,27 @@ The full operative by-law text and any later amendments or repeal notices have n
 
 Sources: Rustenburg Local Municipality Annual Report 2024/2025, by-law register: https://www.rustenburg.gov.za/Documents/RLM%20ANNUAL%20REPORT%20-%202024-25%20%28FINAL%29.pdf; Rustenburg Local Municipality Annual Report 2022/2023, by-laws stated to be promulgated and in force: https://www.rustenburg.gov.za/Documents/RLM-Annual-Report-2022-2023-Final.pdf.
 
+
+### Mahikeng Local Municipality (formerly Mafikeng)
+
+Mafikeng Local Municipality promulgated a **By-law Relating to the Keeping of Animals** in North West Provincial Gazette 6548, Local Authority Notice 464, on 4 November 2008.
+
+- Section 1 defines “animals” to include listed livestock, dogs and cats, “other domestic animals or birds”, and captive or controlled wild animals, wild birds or reptiles. Fish are not expressly named.
+- The separate “pets” definition lists dogs, cats, guinea pigs, hamsters, rabbits, chinchillas and birds not kept for breeding or business purposes. Fish are not listed.
+- Section 2 requires written municipal permission to keep animals excluding pets on premises or property, except land zoned for agricultural purposes.
+- The wording does not settle whether ornamental aquarium fish are included as “other domestic animals”. If they are, the written-permission rule may apply; the by-law text alone does not establish that classification.
+- Section 14 repeals earlier animal-keeping by-laws of the municipality and incorporated administrative units. The current Mahikeng Municipality website also lists a separate Animal Pound By-law, but that is not the same instrument and does not establish whether the 2008 household animal-keeping by-law remains unchanged or has been replaced.
+
+**Mahikeng home aquarium fish: NOT CHECKED YET.** Confirm with the Municipality whether the 2008 by-law remains in force and whether ornamental fish are treated as “other domestic animals” requiring written permission. Do not label aquarium fish automatically permitted or prohibited.
+
+Sources:
+- Mafikeng Local Municipality By-law Relating to the Keeping of Animals, North West Provincial Gazette 6548, Local Authority Notice 464, 4 November 2008, sections 1, 2 and 14: https://www.saflii.org/za/gaz/ZANWPrGaz/2008/95.pdf#page=16.
+- Mahikeng Local Municipality official By-laws and Tariffs page: https://www.mahikeng.gov.za/documents/bylawsandtariffs/.
+- Mahikeng Local Municipality Animal Pound By-law, posted 17 May 2021: https://www.mahikeng.gov.za/download/animal-pound-bylaw/.
+
 ### Municipal audit control
 
-These three findings are municipal-level screening results only. They do not override national or provincial species restrictions. Keep each municipal home-keeping status **NOT CHECKED YET** until the ambiguity or missing primary by-law is resolved. In particular, do not convert the existence of a general animal by-law into a claim that all aquarium fish are prohibited or permit-required.
+These findings are municipal-level screening results only. They do not override national or provincial species restrictions. Keep each municipal home-keeping status **NOT CHECKED YET** until the ambiguity or missing primary by-law is resolved. In particular, do not convert the existence of a general animal by-law into a claim that all aquarium fish are prohibited or permit-required.
 
 
 ## NEMBA List 10 / MLRA / Marine TOPS / CITES screen — marine crustacean batch 02 — 30 December 2026
