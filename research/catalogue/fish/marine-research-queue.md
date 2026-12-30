@@ -123,3 +123,13 @@ Do not add a candidate first and check legal restrictions later. Each section re
 - WoRMS and ITIS recognise the species as extant/valid. Species size records are around 13–20 mm. Genus-level research supports diatom/microalgae and detritus grazing, but species-specific aquarium feeding rates and minimum tank size remain unverified.
 - Research-only; do not market it as a guaranteed algae-cleanup snail or publish unsupported care/compatibility values.
 - Full report: `research/catalogue/invertebrates/marine-mollusc-batch-70.md`.
+
+## Marine mollusc intake — Batch 71 — 30 December 2026
+
+- Added one new marine nassariid research candidate: Tongan Nassarius Snail (*Nassarius distortus*), with the accepted name and cross-checked synonyms retained as searchable aliases under one record.
+- Pre-add duplicate check found no existing accepted-name or alias collision. Existing *Nassarius vibex*, *Nassarius gaudiosus* and held *Nassarius arcularius plicatus* remain separate.
+- Pre-add prohibited-list screen found no exact NEMBA 2020 List 10, MLRA Annexure 9 or Marine TOPS match. SeaLifeBase reports CITES status **Not Evaluated**; do not describe the species as CITES-cleared.
+- MLRA Regulation 55(1) permit hold remains. Home keeping/possession is **NOT CHECKED YET** pending written DFFE clarification. Collection, import, domestic trade and provincial/municipal movement remain separate checks.
+- Species-specific aquarium evidence supports a sand-burrowing scavenger that consumes meaty leftovers; it is not an algae eater. No fixed feeding frequency or minimum aquarium size is published in this intake.
+- Full report: `research/catalogue/invertebrates/marine-mollusc-batch-71.md`.
+
