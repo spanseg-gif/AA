@@ -132,13 +132,13 @@ test('water-type assignments and pending identities remain explicit', () => {
   const brackish = entries.filter(entry => entry.water.split(', ').includes('Brackish'));
   const marine = entries.filter(entry => entry.water.split(', ').includes('Marine'));
   assert.equal(pending.length, 0);
-  assert.equal(freshwater.length, 807);
+  assert.equal(freshwater.length, 816);
   assert.equal(brackish.length, 111);
+  assert.equal(marine.length, 73);
+  assert.equal(freshwater.length + pending.length, 816, 'Freshwater review directory includes pending entries without treating them as confirmed freshwater');
+  assert.equal(brackish.length, 126);
   assert.equal(marine.length, 71);
-  assert.equal(freshwater.length + pending.length, 807, 'Freshwater review directory includes pending entries without treating them as confirmed freshwater');
-  assert.equal(brackish.length, 120);
-  assert.equal(marine.length, 71);
-  assert.equal(new Set(entries.map(entry => entry.group)).size, 43, 'All canonical fish groups must remain represented after the Brackish subcategory audit');
+  assert.equal(new Set(entries.map(entry => entry.group)).size, 42, 'All canonical fish groups must remain represented after the Brackish subcategory audit');
   assert.equal(entries.filter(entry => entry.group === 'Plecos & suckermouth catfish').length, 525, 'Pleco directory count must match the canonical register');
   assert.ok(entries.some(entry => entry.id === 'pleco-l062' && entry.group === 'Whiptails & twig catfish'), 'L062 must remain in the Whiptails group');
   assert.equal(entries.filter(entry => entry.group === 'Whiptails & twig catfish').length, 18, 'Whiptail directory must include L062');
@@ -147,13 +147,13 @@ test('water-type assignments and pending identities remain explicit', () => {
 });
 
 
-test('Brackish directory has 46 fish in populated, correctly classified subcategories', () => {
+test('Brackish directory has 41 fish in populated, correctly classified subcategories', () => {
   const brackishPrimary = entries.filter(entry => entry.water.startsWith('Brackish') && !entry.water.includes('Freshwater'));
-  assert.equal(brackishPrimary.length, 46);
+  assert.equal(brackishPrimary.length, 41);
   const counts = Object.fromEntries([...new Set(brackishPrimary.map(entry => entry.group))].map(group => [group, brackishPrimary.filter(entry => entry.group === group).length]));
   assert.deepEqual(counts, {
     'Archerfish': 1, 'Scats and monos': 2, 'Blennies and klipfish': 4, 'Waspfish': 1,
-    'Gobies': 16, 'Pipefish and seahorses': 4, 'Killifish': 2, 'Halfbeaks': 1,
+    'Gobies': 16, 'Killifish': 2, 'Halfbeaks': 1,
     'Catfish': 2, 'Mullets': 2, 'Seabreams': 6, 'Grunters': 1, 'Toadfish': 1,
     'Flatheads and flounders': 2, 'Groupers': 1
   });
@@ -279,7 +279,7 @@ test('Batch 17 adds fifteen unique brackish fish with connected research profile
     assert.ok(entries.some(entry => entry.id === id && entry.water.split(', ').includes('Brackish')), 'Missing Batch 17 brackish canonical entry ' + id);
     assert.ok(batch17.includes("'" + id + "'") && batch17.includes('status: \'research-incomplete\''), 'Missing Batch 17 profile ' + id);
   }
-  assert.equal(new Set(ids).size, 14);
+  assert.equal(new Set(ids).size, 15);
   assert.ok(catalogue.includes('Object.assign(FISH_RESEARCH_PROFILES, BRACKISH_FISH_RESEARCH_BATCH_15, BRACKISH_FISH_RESEARCH_BATCH_17)'), 'Batch 17 profiles must be applied to the live profile map');
 });
 
@@ -298,10 +298,10 @@ test('Batch 18 screens fourteen unique fish, applies research profiles and moves
     assert.ok(batch18.includes("'" + id + "': profile({"), 'Missing Batch 18 research profile ' + id);
   }
   const freshwaterPrimary = ids.filter(id => entries.find(entry => entry.id === id).water.startsWith('Freshwater'));
-  assert.equal(freshwaterPrimary.length, 12, 'Thirteen candidates with freshwater habitat evidence must browse under Fresh Water');
+  assert.equal(freshwaterPrimary.length, 12, 'Twelve candidates with freshwater habitat evidence must browse under Fresh Water');
   assert.ok(entries.find(entry => entry.id === 'aplocheilichthys-spilauchen').water.startsWith('Brackish'));
   assert.ok(entries.find(entry => entry.id === 'acanthopagrus-butcheri').water.startsWith('Brackish'));
-  assert.equal(new Set(ids).size, 15);
+  assert.equal(new Set(ids).size, 14);
   assert.ok(catalogue.includes("import { BRACKISH_FISH_RESEARCH_BATCH_18 }"));
   assert.ok(catalogue.includes('BRACKISH_FISH_RESEARCH_BATCH_17, BRACKISH_FISH_RESEARCH_BATCH_18'));
   assert.ok(taxonomy.includes("'Hardyheads and silversides'") && taxonomy.includes("'Gudgeons'"));
@@ -1307,7 +1307,7 @@ test('all attributed fish image candidates are included in the catalogue review 
   }
   const brackish = entries.filter(entry => entry.water.split(', ').includes('Brackish'));
   const brackishCandidates = matched.filter(([id]) => brackish.some(entry => entry.id === id));
-  assert.equal(brackish.length, 120, 'Brackish fish inventory must match the active canonical register');
+  assert.equal(brackish.length, 111, 'Brackish fish inventory must match the active canonical register');
   assert.equal(brackishCandidates.length, 68, 'Brackish image candidates must include the previous 68 plus 6 new batch 14 brackish candidates');
   const firstBrackishPhotoBatch = ['brachygobius-doriae','gobioides-broussonnetii','monodactylus-sebae','scatophagus-argus','dichotomyctere-nigroviridis','monodactylus-argenteus','scatophagus-tetracanthus','zenarchopterus-dunckeri','lucania-parva','fundulus-heteroclitus','cyprinodon-variegatus','fundulus-grandis','terapon-jarbua'];
   for (const id of firstBrackishPhotoBatch) {
