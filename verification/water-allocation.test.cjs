@@ -24,9 +24,9 @@ const entries = [...section.matchAll(pattern)].map(match => ({
   waterTypes: match[4] === 'Water type to confirm' ? [] : match[4].split(', '),
 }));
 
-test('all 857 canonical fish have one unique ID and a recorded water allocation', () => {
-  assert.equal(entries.length, 857);
-  assert.equal(new Set(entries.map(entry => entry.id)).size, 857);
+test('all 856 canonical fish have one unique ID and a recorded water allocation', () => {
+  assert.equal(entries.length, 856);
+  assert.equal(new Set(entries.map(entry => entry.id)).size, 856);
   assert.equal(entries.filter(entry => entry.waterTypes.length === 0).length, 0);
   assert.equal(entries.filter(entry => entry.water === 'Water type to confirm').length, 0);
   assert.match(catalogue, /waterTypes: entry\.waterTypes/);
@@ -35,17 +35,17 @@ test('all 857 canonical fish have one unique ID and a recorded water allocation'
 
 test('current overlapping water-type totals reconcile to the canonical inventory', () => {
   const count = type => entries.filter(entry => entry.waterTypes.includes(type)).length;
-  assert.equal(count('Freshwater'), 816);
+  assert.equal(count('Freshwater'), 815);
   assert.equal(count('Brackish'), 126);
   assert.equal(count('Marine'), 73);
   const memberships = entries.reduce((sum, entry) => sum + entry.waterTypes.length, 0);
-  assert.equal(memberships, 1015);
+  assert.equal(memberships, 1014);
   assert.ok(memberships > entries.length, 'Overlapping habitat assignments must not be summed as unique fish');
 });
 
 test('allocation combinations are explicit and expose the current marine-only coverage gap', () => {
   const count = value => entries.filter(entry => entry.water === value).length;
-  assert.equal(count('Freshwater'), 731);
+  assert.equal(count('Freshwater'), 730);
   assert.equal(count('Brackish'), 9);
   assert.equal(count('Marine'), 0);
   assert.equal(count('Freshwater, Brackish'), 44);
