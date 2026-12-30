@@ -388,10 +388,6 @@ const johannesburgBylawsInterpretationSource = {
   label: 'City of Johannesburg Public Health By-laws — sections 117–118, 139 and 144',
   url: 'https://joburg.org.za/documents_/Documents/By-Laws/prom%20health%20by-laws.pdf',
 };
-const ethekwiniBylawsRegisterSource = {
-  label: 'eThekwini Municipality official by-law register — approved and draft by-laws',
-  url: 'https://durban.gov.za/public_html/index.php/page/by-laws',
-};
 const ethekwiniMunicipalFishNote = 'ETHEKWINI — HOME AQUARIUM FISH: NOT CHECKED YET. The Municipality’s official by-law register lists the Animals By-law 2022 under Draft By-laws, not approved by-laws; do not treat that draft as current law. The Public Health By-law PDF located on the municipal site is marked “for public participation”, so it has not been treated as enacted law. The current approved animal-keeping rules and their application to home aquariums have not been confirmed. Obtain the current gazetted by-laws and written municipal interpretation before assigning a home-keeping status. National and provincial species restrictions still apply.';
 const ethekwiniBylawsRegisterSource = {
   label: 'eThekwini Municipality official by-law register — approved and draft by-laws',
