@@ -13,6 +13,10 @@ const BLOCKED_IDENTITY_ID = 'acantopsis-dialuzona-trade-choirorhynchos';
 
 type ImageKind = 'ai_generated' | 'photograph';
 type MatchType = 'exact' | 'lookalike';
+type UploadMode = 'additional' | 'replace';
+const MAX_ADDITIONAL_PHOTOS = 5;
+const AI_CREDIT = 'Aquarium Adventures (AI-generated)';
+const AI_PERMISSION = 'Reuse permission granted by Aquarium Adventures for sharing, adaptation and commercial use.';
 type ExistingOverride = {
   fish_id: string;
   common_name: string;
@@ -50,13 +54,14 @@ export default function AdminPhotoUpload() {
   const [subcategoryFilter, setSubcategoryFilter] = useState('');
   const [fishSearch, setFishSearch] = useState('');
   const [fishId, setFishId] = useState('');
+  const [uploadMode, setUploadMode] = useState<UploadMode>('additional');
   const [commonName, setCommonName] = useState('');
   const [currentImageUrl, setCurrentImageUrl] = useState('');
-  const [attribution, setAttribution] = useState('');
+  const [attribution, setAttribution] = useState(AI_CREDIT);
   const [sourceUrl, setSourceUrl] = useState('');
-  const [licenceName, setLicenceName] = useState('');
+  const [licenceName, setLicenceName] = useState(AI_PERMISSION);
   const [licenceUrl, setLicenceUrl] = useState('');
-  const [imageKind, setImageKind] = useState<ImageKind>('photograph');
+  const [imageKind, setImageKind] = useState<ImageKind>('ai_generated');
   const [matchType, setMatchType] = useState<MatchType>('exact');
   const [notes, setNotes] = useState('');
   const [file, setFile] = useState<File | null>(null);
@@ -141,8 +146,8 @@ export default function AdminPhotoUpload() {
     setFishId(option.id);
     setCommonName(option.commonName);
     setCurrentImageUrl(CATALOGUE_DETAILED_PROFILES[option.id]?.imageUrl || '');
-    setAttribution(''); setSourceUrl(''); setLicenceName(''); setLicenceUrl('');
-    setImageKind('photograph'); setMatchType('exact'); setNotes('');
+    setAttribution(AI_CREDIT); setSourceUrl(''); setLicenceName(AI_PERMISSION); setLicenceUrl('');
+    setImageKind('ai_generated'); setMatchType('exact'); setNotes('AI-generated image; reuse permission granted by Aquarium Adventures.');
   };
 
   const handleFile = (event: ChangeEvent<HTMLInputElement>) => {
@@ -165,10 +170,18 @@ export default function AdminPhotoUpload() {
     let uploadedPath = '';
     try {
       const id = fishId.trim();
+      if (uploadMode === 'additional') {
+        const { count, error: countError } = await supabase.from('catalogue_fish_additional_photos')
+          .select('photo_id', { count: 'exact', head: true }).eq('fish_id', id).eq('is_active', true);
+        if (countError) throw countError;
+        if ((count || 0) >= MAX_ADDITIONAL_PHOTOS) throw new Error('This fish already has five additional photos. Remove one before adding another.');
+      }
       const baseline = CATALOGUE_DETAILED_PROFILES[id];
       const extension = file!.type === 'image/jpeg' ? 'jpg' : file!.type.split('/')[1];
       const safeName = file!.name.replace(/[^a-zA-Z0-9._-]/g, '-').slice(-70);
-      uploadedPath = id + '/' + Date.now() + '-' + safeName.replace(/\.[^.]+$/, '') + '.' + extension;
+      uploadedPath = uploadMode === 'additional'
+        ? user!.id + '/' + id + '/additional-' + crypto.randomUUID() + '.webp'
+        : id + '/' + Date.now() + '-' + safeName.replace(/\.[^.]+$/, '') + '.' + extension;
       const { error: uploadError } = await supabase.storage.from(BUCKET).upload(uploadedPath, file!, {
         contentType: file!.type, cacheControl: '31536000', upsert: false,
       });
@@ -203,13 +216,28 @@ export default function AdminPhotoUpload() {
         synced_at: null,
         updated_at: new Date().toISOString(),
       };
-      const { error: saveError } = await supabase.from('catalogue_image_overrides').upsert(record, { onConflict: 'fish_id' });
-      if (saveError) throw saveError;
-      setExisting(record as ExistingOverride);
-      setCurrentImageUrl(publicData.publicUrl);
+      if (uploadMode === 'additional') {
+        const { count } = await supabase.from('catalogue_fish_additional_photos')
+          .select('photo_id', { count: 'exact', head: true }).eq('fish_id', id).eq('is_active', true);
+        const { error: saveError } = await supabase.from('catalogue_fish_additional_photos').insert({
+          fish_id: id, common_name: commonName.trim(), storage_path: uploadedPath, public_url: publicData.publicUrl,
+          attribution: attribution.trim(), source_url: sourceUrl.trim() || null, licence_name: licenceName.trim(),
+          licence_url: licenceUrl.trim() || null, image_kind: imageKind, match_type: matchType,
+          notes: notes.trim() || null, uploaded_by: user!.email!.toLowerCase(),
+          sort_order: count || 0, is_active: true, sync_status: 'pending', github_commit_sha: null,
+          github_image_path: null, synced_at: null, updated_at: new Date().toISOString(),
+        });
+        if (saveError) throw saveError;
+        setMessage('Additional photo saved. GitHub processing, deployment and live image verification are queued. The main photo has not been changed.');
+      } else {
+        const { error: saveError } = await supabase.from('catalogue_image_overrides').upsert(record, { onConflict: 'fish_id' });
+        if (saveError) throw saveError;
+        setExisting(record as ExistingOverride);
+        setCurrentImageUrl(publicData.publicUrl);
+        window.dispatchEvent(new Event('aa-image-overrides-changed'));
+        setMessage('Main photo replacement saved. Automatic GitHub processing, deployment and live image verification are queued.');
+      }
       setFile(null);
-      window.dispatchEvent(new Event('aa-image-overrides-changed'));
-      setMessage('Photo saved. Automatic GitHub processing, deployment and live image verification are queued.');
     } catch (err) {
       if (uploadedPath) await supabase.storage.from(BUCKET).remove([uploadedPath]);
       setError(err instanceof Error ? err.message : 'The photo could not be saved.');
@@ -301,20 +329,22 @@ export default function AdminPhotoUpload() {
             <label>Common name<input value={commonName} onChange={event => setCommonName(event.target.value)} placeholder="Common name shown in AA" required/></label>
             <label>Current image URL (if not already in the GitHub profile)<input type="url" value={currentImageUrl} onChange={event => setCurrentImageUrl(event.target.value)} placeholder="https://…"/></label>
           </>}
-          {existing && <div className="aa-admin-photo-existing"><CheckCircle2 size={15}/> Saved replacement found for {existing.common_name}. The next upload will preserve this image and its metadata as the previous version.</div>}
+          <fieldset className="aa-admin-photo-mode"><legend>What do you want to do?</legend><label><input type="radio" name="aa-photo-mode" checked={uploadMode === 'additional'} onChange={() => setUploadMode('additional')}/> Add another photo (keep the current main photo)</label><label><input type="radio" name="aa-photo-mode" checked={uploadMode === 'replace'} onChange={() => setUploadMode('replace')}/> Replace the main photo</label></fieldset>
+          {uploadMode === 'replace' && existing && <div className="aa-admin-photo-existing"><CheckCircle2 size={15}/> Saved replacement found for {existing.common_name}. The next upload will preserve this image and its metadata as the previous version.</div>}
           {existing && <div className="aa-admin-photo-notice">{existing.sync_status === 'synced' ? 'GitHub commit and live image verification passed' : existing.sync_status === 'failed' ? 'GitHub processing failed — upload retained for recovery' : 'Automatic GitHub processing and deployment queued'}</div>}
           {currentImageUrl && <div className="aa-admin-photo-preview aa-admin-photo-current"><img src={currentImageUrl} alt={'Current catalogue image for ' + commonName}/><span>Current catalogue image</span></div>}
-          <label>Choose image to add or replace<input type="file" accept="image/jpeg,image/png,image/webp,image/avif" onChange={handleFile} required/><small>JPEG, PNG, WebP or AVIF · maximum 10 MB</small></label>
+          <label>{uploadMode === 'additional' ? 'Choose additional image' : 'Choose replacement image'}<input type="file' accept="image/jpeg,image/png,image/webp,image/avif" onChange={handleFile} required/><small>JPEG, PNG, WebP or AVIF · maximum 10 MB</small></label>
           {previewUrl && <div className="aa-admin-photo-preview"><img src={previewUrl} alt="Selected replacement preview"/><span>{file?.name}</span></div>}
-          <label>Image type<select value={imageKind} onChange={event => setImageKind(event.target.value as ImageKind)}><option value="photograph">Photograph</option><option value="ai_generated">AI-generated illustration</option></select></label>
+          <label>Image type<select value={imageKind} onChange={event => { const next = event.target.value as ImageKind; setImageKind(next); if (next === 'ai_generated') { setAttribution(AI_CREDIT); setLicenceName(AI_PERMISSION); setSourceUrl(''); setNotes('AI-generated image; reuse permission granted by Aquarium Adventures.'); } else { setAttribution(''); setLicenceName(''); setSourceUrl(''); setNotes(''); } }}><option value="photograph">Photograph</option><option value="ai_generated">AI-generated illustration</option></select></label>
           <label>Species match<select value={matchType} onChange={event => setMatchType(event.target.value as MatchType)}><option value="exact">Exact species / form</option><option value="lookalike">Close lookalike — clearly labelled</option></select></label>
           <label>Creator / photographer credit<input value={attribution} onChange={event => setAttribution(event.target.value)} required placeholder="Photographer or AI tool/creator"/></label>
+          {imageKind === 'ai_generated' && <small>Pre-filled using the reuse permission you gave Aquarium Adventures. You can edit the wording if needed.</small>}
           <label>Original source URL<input type="url" value={sourceUrl} onChange={event => setSourceUrl(event.target.value)} required={imageKind === 'photograph'} placeholder="https://…"/></label>
           <label>Licence / AI tool terms<input value={licenceName} onChange={event => setLicenceName(event.target.value)} required placeholder="Exact reuse licence or AI terms"/></label>
           <label>Licence / terms URL (optional)<input type="url" value={licenceUrl} onChange={event => setLicenceUrl(event.target.value)} placeholder="https://…"/></label>
           <label>Notes (optional)<textarea value={notes} onChange={event => setNotes(event.target.value)} rows={2} placeholder="Species identity, lookalike source, AI tool/prompt, review notes…"/></label>
           {existing?.previous_image_url && <button className="aa-admin-photo-restore" type="button" onClick={() => void restorePrevious()} disabled={busy}><RotateCcw size={15}/> Restore previous image and metadata</button>}
-          <button className="primary-button aa-admin-photo-save" type="submit" disabled={!canSubmit || busy}>{busy ? 'Uploading and saving…' : <><Upload size={16}/> Save photo</>}</button>
+          <button className="primary-button aa-admin-photo-save" type="submit" disabled={!canSubmit || busy}>{busy ? 'Uploading and saving…' : <><Upload size={16}/> {uploadMode === 'additional' ? 'Add additional photo' : 'Replace main photo'}</>}</button>
         </form>
         {message && <div className="aa-admin-photo-success" role="status">{message}</div>}
         {error && <div className="auth-error" role="alert">{error}</div>}
