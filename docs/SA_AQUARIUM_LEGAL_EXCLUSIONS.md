@@ -1009,3 +1009,38 @@ Sources:
 - Mpumalanga Nature Conservation Act 10 of 1998, sections 34–35 and 68, Schedules 6, 7 and 10: https://media.lawlibrary.org.za/media/legislation/2717/source_file/c34d382815a8285c/1998-10.pdf
 - Natal Nature Conservation Ordinance 15 of 1974, sections 102 and 104A: https://sahunters.co.za/wp-content/uploads/2023/02/KwaZuluNatal-Nature-Conservation-Ordinance-15-of-1974.pdf
 - North West Nature Conservation Ordinance 12 of 1983, sections 44–45, Schedules 6–7: https://laws.ewt.org.za/wp-content/uploads/2023/10/North-West_Nature_Conservation_Ordinanance-12-of-1983.pdf
+
+
+## Northern Cape provincial legal audit — 30 December 2026
+
+The Northern Cape Nature Conservation Act 9 of 2009 commenced on 1 January 2012. The consolidated version used here includes amendments through 15 September 2025. It repeals the 1974 Nature and Environmental Conservation Ordinance for the Northern Cape.
+
+### Axolotl (*Ambystoma mexicanum*)
+
+Schedule 5 expressly lists all exotic newts and salamanders, including the axolotl, as **pet species**. Section 17(1) normally requires a permit to keep a wild animal in captivity, but section 17(2) says that captivity-permit requirement does not apply to a pet species.
+
+**Northern Cape home keeping: YES**, as a listed pet species under Schedule 5, subject to lawful source and other applicable national rules. This is not a blanket permission to move or release it. Section 18(1) requires a permit to import, transport or release an exotic wild animal in the Province, and section 26(1) separately requires a permit to import, export or transport any wild animal in the Province. CITES Appendix II paperwork and South African import authorisation remain separate for international trade.
+
+### Aquarium invertebrates — snails, molluscs, shrimp and crayfish
+
+Section 1 defines a wild animal as any live vertebrate or invertebrate, indigenous or exotic, including animals kept or born in captivity, excluding domestic animals. Section 17(1) requires a permit to keep any wild animal in captivity unless it is a pet species. The Schedule 5 pet-species list reviewed contains no aquarium mollusc or crustacean species.
+
+**Northern Cape home keeping of non-domestic aquarium molluscs and crustaceans: PERMIT NEEDED.** Section 26(1) also requires a permit to import, export or transport a wild animal in the Province. Section 41 requires a permit to release any live fish or other animal into an aquatic system. Section 44(b) separately requires a permit to buy or sell live exotic invertebrate freshwater fauna. Section 45 applies to aquatic invertebrates caught in an aquatic system for use as bait; it is not the ordinary pet-trade rule.
+
+This provincial captivity requirement applies to freshwater and marine non-domestic invertebrates. For marine invertebrates, the separate national Marine Living Resources Act Regulation 55(1) concern remains unresolved for private possession of retail-sourced, imported or captive-bred specimens. A national NEMBA possession exemption does not remove the separate Northern Cape provincial captivity-permit requirement.
+
+### Northern Cape aquatic plants
+
+Section 48 prohibits importing, exporting, transporting, possessing, placing in an aquatic system, cultivating, propagating, trading in or acquiring a noxious aquatic growth. The Act defines a noxious aquatic growth by reference to Schedule 6 and applicable Conservation of Agricultural Resources Act schedules. Exact-name searches of Schedule 6 found no entries for *Azolla*, *Egeria densa*, *Myriophyllum*, *Salvinia*, *Pistia stratiotes* or *Eichhornia*. This is not a complete clearance because the incorporated CARA schedules still require a separate comparison. Section 55 separately prohibits possession/trade of Schedule 6 invasive species, cultivation of invasive plants, and keeping/breeding invasive animals.
+
+### Northern Cape summary for the app
+
+- Axolotl: home keeping **YES** as a Schedule 5 pet species; permit needed for import, transport and release.
+- Non-domestic aquarium snails/molluscs/shrimp/crayfish: home keeping **PERMIT NEEDED** under section 17(1); permit also needed for import/export/transport under section 26(1), and release under section 41.
+- Marine invertebrates: retain the separate MLRA Regulation 55(1) DFFE clarification warning in addition to the Northern Cape permit warning.
+- Aquatic plants: no exact match in Northern Cape Schedule 6 for the six searched genera/taxa; CARA schedule incorporation remains unchecked, so do not mark cleared.
+
+Sources:
+- Northern Cape Nature Conservation Act 9 of 2009, current consolidated version checked 15 September 2025: https://media.lawlibrary.org.za/media/legislation/2656/source_file/dba9d6cdaf95a533/2009-9.pdf
+- Commencement information: https://bingo.ddyn.com/Portal/updates/documents/P06
+- CITES Secretariat, Appendices valid from 5 March 2026: https://cites.org/eng/app/appendices.php

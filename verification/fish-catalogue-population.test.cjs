@@ -1537,4 +1537,7 @@ test('South African possession and cultivation exclusions stay out of the active
     assert.match(plantSource.slice(start, end), /regulatoryFlag.*PROHIBITED/, 'Prohibited Myriophyllum must carry a legal-review flag: ' + id);
     assert.ok(!catalogue.includes("'" + id + "',"), 'Provincial Myriophyllum should remain in source data and be hidden by its legal-review status: ' + id);
   }
+  assert.ok(researchCatalogue.includes('const northernCapeInvertebrateNote = /NORTHERN CAPE/i.test(existingCaution)'), 'Northern Cape captivity permit note must be generated for aquarium invertebrates');
+  assert.ok(researchCatalogue.includes('Section 17(1) requires a permit to keep a wild animal in captivity'), 'Northern Cape section 17 invertebrate captivity permit must be stated');
+
 });

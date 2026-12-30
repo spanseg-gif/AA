@@ -1958,3 +1958,13 @@ Catalogue entries 151–180 have undergone an initial Feeding evidence inventory
 - Corrected the Eastern Cape Salvinia and Myriophyllum plant records from “permit required” to **PROHIBITED** under section 60 / Schedule 5 of Nature and Environmental Conservation Ordinance 19 of 1974. Added the genus-wide Eastern Cape / Western Cape *Eichhornia* noxious-growth prohibition to the Water Hyacinth record.
 - Added Eastern Cape / Western Cape section 60 / Schedule 5 holds to the remaining Salvinia research candidates (*Salvinia minima* and the taxonomically unresolved *S. cucullata* form).
 - Fixed the canonical plant-status gate in src/data/aquarium-catalog.ts: a legal hold/prohibition now takes precedence over a permit-only preview. This prevents a record with a permit note from being treated as a public research preview when it also has a prohibition or other legal hold. The public selectors already exclude legal-review records.
+
+
+## Northern Cape provincial legal audit — 30 December 2026
+
+- Northern Cape Nature Conservation Act 9 of 2009 commenced 1 January 2012; reviewed consolidated version includes amendments through 15 September 2025.
+- Axolotl (*Ambystoma mexicanum*) is expressly included in Schedule 5 as a pet species. Section 17(2) exempts pet species from the general captivity permit in section 17(1). Northern Cape home keeping recorded **YES** as a listed pet species; permit required to import, transport or release an exotic wild animal under section 18(1), and import/export/transport under section 26(1). CITES Appendix II international trade remains separate.
+- Section 1 defines wild animal to include live vertebrate or invertebrate animals, indigenous or exotic, including captive-bred specimens. Section 17(1) therefore requires a captivity permit for non-domestic aquarium molluscs and crustaceans not listed as Schedule 5 pet species. Section 26(1) requires import/export/transport permits; section 41 requires a permit to release live fish or other animals into aquatic systems. Section 44(b) separately covers sale/purchase of live exotic invertebrate freshwater fauna.
+- Added a Northern Cape permit warning to all Crustaceans and Snails and molluscs candidates in src/data/catalogue-research.ts. Existing marine MLRA Regulation 55(1) caution remains separate.
+- Northern Cape Schedule 6 exact-name check found no entries for Azolla, Egeria densa, Myriophyllum, Salvinia, Pistia stratiotes or Eichhornia; section 48 also incorporates applicable CARA schedules, which remain to be compared. No plant clearance claimed.
+- Full findings and source/version caveats are recorded in docs/SA_AQUARIUM_LEGAL_EXCLUSIONS.md, section “Northern Cape provincial legal audit”.

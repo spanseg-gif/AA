@@ -1510,10 +1510,13 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = [
     const freeStateNote = /FREE STATE/i.test(existingCaution)
       ? ''
       : 'FREE STATE — AQUATIC ANIMAL OTHER THAN FISH: Regulation 14 requires a permit to import this aquatic animal into the Province, sell it alive or place/release it in any waters. Regulation 14 does not list simple home possession as a separate activity; other national and provincial rules still apply.';
+    const northernCapeInvertebrateNote = /NORTHERN CAPE/i.test(existingCaution)
+      ? ''
+      : 'NORTHERN CAPE — WILD INVERTEBRATE HOME KEEPING: PERMIT REQUIRED. Section 1 of the Northern Cape Nature Conservation Act 9 of 2009 defines a wild animal to include any live vertebrate or invertebrate, indigenous or exotic, including animals born or kept in captivity. Section 17(1) requires a permit to keep a wild animal in captivity. Schedule 5 pet species does not list aquarium molluscs or crustaceans. Section 26(1) separately requires a permit to import, export or transport a wild animal in the Province, and section 41 requires a permit to release a live fish or other animal into an aquatic system. A national possession exemption does not remove this separate provincial captivity-permit rule.';
     const marineInvertebratePermitNote = candidate.waterTypes?.includes('Marine') && !/MARINE LIVING RESOURCES ACT/i.test(existingCaution)
       ? 'SOUTH AFRICA — MARINE INVERTEBRATE PERMIT CHECK: The Marine Living Resources Act defines “fish” to include marine molluscs, crustaceans, corals, sponges and echinoderms. Regulation 55(1) requires a permit to fish for, collect, disturb, keep, control, sell or possess any invertebrate fish. For this Marine-tagged candidate, ordinary home keeping/possession is NOT CHECKED YET until DFFE confirms how the rule applies to imported, retail-sourced and captive-bred aquarium specimens and which permit authorises private home keeping. Regulation 55(1) does not itself use the words buying or importing; those activities need separate checks. Do not collect it from the sea or assume shop availability authorises possession.'
       : '';
-    return { ...candidate, caution: [existingCaution, limpopoNote, freeStateNote, marineInvertebratePermitNote].filter(Boolean).join(' ') };
+    return { ...candidate, caution: [existingCaution, limpopoNote, freeStateNote, northernCapeInvertebrateNote, marineInvertebratePermitNote].filter(Boolean).join(' ') };
   }
   return candidate;
 }) as CatalogueResearchCandidate[];
