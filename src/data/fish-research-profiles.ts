@@ -39,17 +39,68 @@ export type FishResearchProfile = {
 };
 
 export const FISH_FEEDING_SUBCATEGORIES = [
-  { id: 'adult-frequency', label: 'Adult feeding frequency', matches: ['adult feeding frequency', 'adult maintenance feeding schedule', 'adult feeding schedule'] },
-  { id: 'juvenile-frequency', label: 'Juvenile feeding frequency', matches: ['juvenile feeding frequency', 'juvenile feeding schedule', 'subadult feeding'] },
-  { id: 'fry-frequency', label: 'Fry feeding frequency', matches: ['fry feeding frequency', 'fry feeding schedule', 'first foods', 'yolk sac'] },
-  { id: 'suitable-foods', label: 'Suitable food types', matches: ['suitable food types', 'suitable live foods', 'suitable frozen foods', 'vegetable and plant matter', 'food variety', 'prepared staple foods'] },
-  { id: 'feeding-method', label: 'Feeding behaviour and method', matches: ['feeding behaviour and method', 'feeding behaviour', 'feeding location', 'feeding time', 'natural feeding adaptations'] },
-  { id: 'portion-sizes', label: 'Portion sizes', matches: ['portion sizes', 'portion size', 'measured portions'] },
-  { id: 'feeding-access', label: 'Feeding access in community aquariums', matches: ['feeding access in community aquariums', 'feeding access', 'community feeding', 'food access'] },
-  { id: 'leftovers', label: 'Leftover food and removal', matches: ['leftover food and removal', 'leftovers', 'uneaten food', 'food removal'] },
-  { id: 'underfeeding', label: 'Signs of underfeeding', matches: ['signs of underfeeding', 'underfeeding', 'hollow belly', 'sunken abdomen'] },
-  { id: 'overfeeding', label: 'Signs of overfeeding', matches: ['signs of overfeeding', 'overfeeding', 'excessive feeding'] }
-] as const;
+  {
+    id: 'natural-diet-foods',
+    label: 'Natural diet and suitable foods',
+    items: [
+      'Natural diet and feeding ecology in the wild',
+      'Suitable prepared staple foods and species-specific acceptance',
+      'Suitable live foods and prey',
+      'Suitable frozen foods',
+      'Vegetable, algae and other plant matter where appropriate',
+      'Food types to avoid and species-specific dietary cautions'
+    ],
+    matches: ['natural diet', 'suitable food types', 'suitable foods', 'live foods', 'live prey', 'frozen foods', 'frozen prey', 'prepared foods', 'prepared staple foods', 'vegetable and plant matter', 'plant matter', 'algae', 'dietary cautions']
+  },
+  {
+    id: 'adult-frequency',
+    label: 'Adult feeding frequency',
+    items: ['Species-specific adult feeds per day or week', 'Meal timing and day, dusk or night feeding pattern'],
+    matches: ['adult feeding frequency', 'adult maintenance feeding schedule', 'adult feeding schedule', 'adult feeds per day']
+  },
+  {
+    id: 'juvenile-frequency',
+    label: 'Juvenile feeding frequency',
+    items: ['Species-specific juvenile and subadult feeding frequency', 'How feeding changes with growth and body condition'],
+    matches: ['juvenile feeding frequency', 'juvenile feeding schedule', 'subadult feeding', 'growing young']
+  },
+  {
+    id: 'fry-frequency',
+    label: 'Fry feeding frequency and first foods',
+    items: ['Fry feeding frequency by developmental stage', 'First foods and appropriate food particle size', 'Transition from first foods to juvenile diet'],
+    matches: ['fry feeding frequency', 'fry feeding schedule', 'first foods', 'yolk sac', 'newly hatched', 'baby brine']
+  },
+  {
+    id: 'breeding-recovery',
+    label: 'Breeding and recovery feeding',
+    items: ['Conditioning diet before breeding', 'Feeding during breeding, spawning or parental care', 'Post-spawning, recovery and depleted-fish feeding'],
+    matches: ['breeding feeding', 'conditioning diet', 'breeding diet', 'recovery feeding', 'post-spawning', 'parental care feeding']
+  },
+  {
+    id: 'portion-condition',
+    label: 'Portion sizes and signs of underfeeding or overfeeding',
+    items: ['Practical portion size and measured ration where supported', 'How much food is consumed during a meal', 'Signs of underfeeding and poor body condition', 'Signs of overfeeding and excess food or waste'],
+    matches: ['portion sizes', 'portion size', 'measured portions', 'measured ration', 'underfeeding', 'underfed', 'hollow belly', 'sunken abdomen', 'poor body condition', 'overfeeding', 'overfed', 'excessive feeding', 'bloating', 'weight loss']
+  },
+  {
+    id: 'food-size-preparation',
+    label: 'Food size and preparation',
+    items: ['Food dimensions relative to mouth and gape', 'Floating, suspended or sinking food presentation', 'Preparation such as soaking, chopping, softening or removing shells where relevant'],
+    matches: ['food size', 'particle size', 'mouth gape', 'food preparation', 'prepared food size', 'soaking', 'chopping', 'softening', 'sinking food', 'floating food']
+  },
+  {
+    id: 'variety-balance',
+    label: 'Food variety and nutritional balance',
+    items: ['Suitable food rotation and variety', 'Nutritional balance and completeness', 'Species-specific need for animal, plant or mixed diet', 'Supplements only where supported by species-specific evidence'],
+    matches: ['food variety', 'variety and rotation', 'nutritional balance', 'balanced diet', 'dietary variety', 'supplement']
+  },
+  {
+    id: 'feeding-management',
+    label: 'Feeding behaviour, timing, access and management',
+    items: ['Natural feeding behaviour and feeding location', 'How and where food should be delivered', 'Feeding duration and removal of leftovers', 'Competition, temperament and access in community aquariums', 'How to ensure every fish receives food', 'Species-specific feeding difficulties and cautions'],
+    matches: ['feeding behaviour', 'feeding location', 'feeding time', 'feeding duration', 'feeding access', 'community feeding', 'food access', 'competition', 'outcompete', 'leftovers', 'uneaten food', 'food removal', 'every fish', 'all fish feed', 'feeding difficulty', 'feeding method', 'delivery', 'natural feeding adaptations']
+  }
+] as const;;
 
 export const FISH_RESEARCH_CHECKLIST = [
   { section: '1. Fish identification', items: [
@@ -109,16 +160,15 @@ export const FISH_RESEARCH_CHECKLIST = [
     'Natural habitat simulation and aquascape'
   ]},
   { section: '6. Feeding and nutrition', items: [
+    'Natural diet and suitable foods',
     'Adult feeding frequency',
     'Juvenile feeding frequency',
-    'Fry feeding frequency',
-    'Suitable food types',
-    'Feeding behaviour and method',
-    'Portion sizes',
-    'Feeding access in community aquariums',
-    'Leftover food and removal',
-    'Signs of underfeeding',
-    'Signs of overfeeding'
+    'Fry feeding frequency and first foods',
+    'Breeding and recovery feeding',
+    'Portion sizes and signs of underfeeding or overfeeding',
+    'Food size and preparation',
+    'Food variety and nutritional balance',
+    'Feeding behaviour, timing, access and management'
   ]},
   { section: '7. Behaviour and temperament', items: [
     'Temperament',
