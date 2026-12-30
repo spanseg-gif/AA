@@ -387,3 +387,15 @@ The app now displays the marine-permit clarification warning on all 73 Marine-ta
 - DFFE, Marine Living Resources Regulations, GNR.1111 of 1998, consolidated text with amendments through 6 December 2024: https://www.dffe.gov.za/sites/default/files/legislations/mlra_regulations_g1111.pdf
 - FishBase synonym record for *Diplodus sargus capensis* accepted as *Diplodus capensis*: https://fishbase.se/Nomenclature/SynonymSummary.php?Author=%28Smith%2C+1844%29&Combination=new+combination&GSID=&GenusName=Diplodus&ID=25947&Misspelling=0&SpeciesName=sargus+capensis&Status=synonym&SynonymsRef=3198&Synonymy=senior+synonym
 - DFFE TOPS permit guidance, for separate threatened/protected species permit checks: https://www.dffe.gov.za/bc_permit_tops
+
+
+### Limpopo live aquatic biota — section 57
+
+Limpopo Environmental Management Act 7 of 2003, section 57(1)(c), requires a permit to import into Limpopo, move live aquatic biota within the Province, buy or sell it, donate it or receive it as a gift, **unless the exact species is covered by a list published by the MEC in the Provincial Gazette**. Section 57(2) separately controls carrying live aquatic biota through the Province, with the same species-list exception.
+
+- **Home possession:** section 57(1)(c) does not list simple possession or keeping at home as a restricted activity. Do not turn this into a blanket Limpopo home-keeping ban.
+- **Buying, selling, gifts, bringing into Limpopo and moving within Limpopo:** a permit is needed unless the exact species is covered by the current MEC exemption list. The current species list was not located in the Gazette and official sources searched for this review. That does not prove no exemption notice exists; the exact status remains **NOT CHECKED YET**.
+- **Releasing:** section 57(1)(b) requires a permit to release live aquatic biota into an aquatic system, except where a person returns it alive to the same aquatic system where it was caught. Never release aquarium fish into natural waters.
+- The app now shows this province-specific note on all 856 fish profiles. It does not replace any stricter species-specific rule elsewhere in this register.
+
+Sources: Limpopo Environmental Management Act 7 of 2003, section 57 (https://media.lawlibrary.org.za/media/legislation/3004/source_file/dd415d28d0aa360b/2003-7.pdf); Government Printing Works Provincial Gazettes portal (https://www.gpw.gov.za/Provincial-Gazettes/).
