@@ -65,7 +65,7 @@ const FISH_CATALOGUE_RECORDS: CanonicalCatalogueRecord[] = [
   ...BASE_FISH_CATALOGUE_RECORDS.filter(record => record.id !== 'apistogramma-agassizii'),
   agassizDwarfCichlidAddition,
 ];
-const SELECTABLE_CATALOGUE_ORGANISMS = AQUARIUM_CATALOG.filter(record => record.status !== 'legal-review' && getHomeKeepingLegalSummary(record.researchProfile?.southAfricaLegal) !== 'No' && (record.mainCategory !== 'Fish' || record.status === 'published') && (record.kind === 'species' || record.kind === 'research-candidate' || record.kind === 'plant')).sort((a,b) => a.commonName.localeCompare(b.commonName));
+const SELECTABLE_CATALOGUE_ORGANISMS = AQUARIUM_CATALOG.filter(record => record.status !== 'legal-review' && getHomeKeepingLegalSummary(record.researchProfile?.southAfricaLegal || (record.sourceRecord as any)?.profile?.southAfricaStatus || (record.sourceRecord as any)?.southAfricaRegulatoryReview) !== 'No' && (record.mainCategory !== 'Fish' || record.status === 'published') && (record.kind === 'species' || record.kind === 'research-candidate' || record.kind === 'plant')).sort((a,b) => a.commonName.localeCompare(b.commonName));
 type Page = 'Home' | 'Project Progress' | 'Research Library' | 'Fresh Water' | 'Marine Water' | 'Brackish Water' | 'Chemistry' | 'Food' | 'AI Search' | 'My Aquarium' | 'Beginner Tank' | 'Fault Finding' | 'Plant Health' | 'Compatibility Checker';
 const primaryPages: { name: Page; icon: typeof Fish; description: string }[] = [
   { name: 'Fresh Water', icon: Waves, description: 'Explore freshwater fish, crustaceans, snails, plants and other life.' },
