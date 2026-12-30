@@ -301,6 +301,8 @@ test('L062 remains an Amapá Grande Whiptail and is excluded from the Pleco grou
   assert.equal(l062.name, 'Amapá Grande Whiptail');
   assert.equal(l062.scientificName, 'Loricaria sp.');
   assert.equal(l062.group, 'Whiptails & twig catfish');
+  assert.match(researchCatalogue, /CITES 2026 — the current 34-candidate invertebrate set/);
+  assert.match(researchCatalogue, /No exact CITES match was found/);
   assert.match(researchCatalogue, /id: 'pleco-l062',[\s\S]*?commonName: 'Amapá Grande Whiptail',[\s\S]*?scientificName: 'Loricaria sp\.',[\s\S]*?subcategory: 'Whiptails & twig catfish'/);
   assert.match(data, /^  ['"]pleco-l062['"]:\s*createPlecoResearchDraft/m);
 });
