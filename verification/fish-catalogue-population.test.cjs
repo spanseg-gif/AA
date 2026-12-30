@@ -1673,5 +1673,8 @@ test('South African possession and cultivation exclusions stay out of the active
   const helanthiumStart = plantSource.indexOf("id: 'helanthium-tenellum'");
   const helanthiumEnd = plantSource.indexOf('\n  {', helanthiumStart + 1);
   assert.match(plantSource.slice(helanthiumStart, helanthiumEnd), /NATIONAL — NEMBA 2020 LIST 1 CATEGORY 1b/);
+  assert.match(plantSource.slice(helanthiumStart, helanthiumEnd), /Kew POWO confirms Echinodorus tenellus is a synonym/);
+  assert.match(plantSource.slice(helanthiumStart, helanthiumEnd), /NEMBA 2020 List 1 Category 1b — confirmed taxonomic match/);
+  assert.doesNotMatch(plantSource.slice(helanthiumStart, helanthiumEnd), /Potential match to Echinodorus tenellus/);
 
 });
