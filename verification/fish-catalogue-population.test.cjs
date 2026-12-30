@@ -1643,8 +1643,9 @@ test('South African possession and cultivation exclusions stay out of the active
     assert.ok(catalogue.includes("'" + id + "',"), 'NEMBA Category 1a plant must remain excluded: ' + id);
   }
   for (const id of nembaCategory1bPlantIds) {
-    const start = plantSource.indexOf('makePlant({"id":"' + id + '"');
-    const end = plantSource.indexOf('\n  makePlant({', start + 1);
+    const isHelanthium = id === 'helanthium-tenellum';
+    const start = isHelanthium ? plantSource.indexOf("id: 'helanthium-tenellum'") : plantSource.indexOf('makePlant({"id":"' + id + '"');
+    const end = plantSource.indexOf(isHelanthium ? '\n  {' : '\n  makePlant({', start + 1);
     assert.ok(start >= 0 && end > start, 'NEMBA Category 1b plant record missing: ' + id);
     const record = plantSource.slice(start, end);
     assert.match(record, /NATIONAL — NEMBA 2020 LIST 1 CATEGORY 1b/);
