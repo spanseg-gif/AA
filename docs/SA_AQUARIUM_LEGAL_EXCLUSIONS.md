@@ -36,20 +36,30 @@ Also removed:
 
 - Smooth Marron — *Cherax cainii* — `cherax-cainii`. Listed as Category 2 in the national freshwater invertebrate invasive-species schedule; possession is permit-required and no general private-possession exemption is specified.
 
-### NEMBA List 9 match check — 34 pre-screen aquarium invertebrate candidates
+### NEMBA List 9 match check — freshwater candidates
 
-The 34 candidates present at the start of this review (24 molluscs and 10 crustaceans) were compared against all 12 taxa in NEMBA 2020 List 9. Four matched and have now been **removed from the active aquarium research-candidate list**:
+The initial 34-candidate snapshot (24 molluscs and 10 crustaceans) was compared against all 12 taxa in NEMBA 2020 List 9. Four matches were removed from the active aquarium candidate list:
 
-- Common Yabby — *Cherax destructor* — Category 1a. Possession is exempted from the NEMBA section 71(3) restriction, but import, breeding/propagation, movement, sale, purchase and other acquisition activities remain prohibited. Catch-and-release is prohibited.
-- Redclaw Crayfish — *Cherax quadricarinatus* — Category 1b. Possession is exempted, but import, breeding/propagation, movement, sale, purchase and other acquisition activities remain prohibited. Catch-and-release is prohibited.
-- Spiny-cheek Crayfish — *Faxonius limosus* (listed as *Orconectes limosus*) — Category 1a. Possession is exempted, but import, breeding/propagation, movement, sale, purchase and other acquisition activities remain prohibited. Release is prohibited.
-- Quilted Melania Snail — *Tarebia granifera* — Category 1b. Possession is exempted, but import, breeding/propagation, movement, sale, purchase and other acquisition activities remain prohibited.
+- Common Yabby — *Cherax destructor* — Category 1a.
+- Redclaw Crayfish — *Cherax quadricarinatus* — Category 1b.
+- Spiny-cheek Crayfish — *Faxonius limosus* (listed as *Orconectes limosus*) — Category 1a.
+- Quilted Melania Snail — *Tarebia granifera* — Category 1b.
 
-The remaining 30 pre-screen candidates did not match a List 9 taxon. Smooth Marron — *Cherax cainii* — remains separately excluded because it is Category 2 and possession is permit-controlled. The four List 9 matches remain documented here for legal audit history only; they are no longer aquarium research candidates.
+For these four, national possession exemptions for already-held specimens do not authorise import, breeding/propagation, movement, sale, purchase or other acquisition. Their names remain in this legal register for audit history only; they are not active aquarium candidates.
 
-**Important distinction:** a national possession exemption for an already-held specimen is not permission to acquire, import, move, breed, sell or trade it. Removal from the aquarium candidate list does not mean that an existing owner should release or abandon a specimen; never release aquarium livestock into natural waters.
+Smooth Marron — *Cherax cainii* — remains separately excluded because it is Category 2 and possession is permit-controlled. The current active invertebrate candidate set is now 59 records: 24 molluscs, 34 marine crustaceans and one provisional freshwater crayfish (*Cambarellus diminutus*).
 
-The common carp entry is treated separately because List 7 assigns categories by waterbody/catchment rather than one universal category. Its special ornamental-koi wording is a permit exemption and is not treated here as a blanket override of prohibited activities or provincial law.
+### Marine crustaceans — 34-candidate legal screen
+
+All 34 marine crustacean candidates listed in `research/catalogue/marine-crustaceans-queue.md` were checked against the current NEMBA List 10, MLRA Annexure 9, Marine TOPS Notice 476/2017 and current CITES Appendices valid from 5 March 2026.
+
+- NEMBA List 10: no exact species match. The marine list's named invasive species include *Carcinus maenas*, *Balanus glandula*, *Boccardia proboscidea*, *Ciona intestinalis* and *Crassostrea gigas*; none is an alias for a candidate.
+- MLRA Annexure 9: no exact or family-level match. “Rock lobsters” means family Palinuridae; *Enoplometopus* reef lobsters are Enoplometopidae and are not within that family entry.
+- Marine TOPS Notice 476/2017: no exact-name match across the 34 candidates.
+- CITES 2026: no exact species or applicable higher-taxon match was identified in the current Appendix review. Export-country requirements and shipment documentation remain separate checks.
+- Marine Living Resources Act Regulation 55(1): ordinary home keeping remains **NOT CHECKED YET** pending written DFFE clarification for imported, retail-sourced and captive-bred specimens.
+
+These negative schedule matches do not amount to general legal clearance. Collection, import, domestic trade, transport, provincial/municipal possession and release remain separate checks. Never release aquarium livestock into natural waters.
 
 ## Live aquarium plants excluded
 
