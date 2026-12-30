@@ -43,7 +43,6 @@ The current profile states that a species-specific wild diet and captive feeding
 125. Common hatchetfish — `gasteropelecus-sternicla`  
 126. Homaloptera river loach — `homaloptera-orthogoniata`  
 127. Hoplo catfish — `megalechis-thoracata`  
-128. Bluefin notho — `nothobranchius-rachovii`  
 130. Johnston's topminnow — `micropanchax-johnstoni`  
 131. Natal topminnow — `lacustricola-myaposae`  
 132. Glass knifefish — `eigenmannia-virescens`  
