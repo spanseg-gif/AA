@@ -97,6 +97,15 @@ The user’s rule is to remove species where ordinary possession is prohibited, 
 - Eastern Cape’s Environmental Conservation Act 13 of 2003, section 103(a), prohibits possession without a permit of fish listed as endangered wild animals. Schedule 1 includes **Sandelia capensis** and **Galaxias zebratus**. These two catalogue records are therefore province-specific permit cases. They remain in the active catalogue temporarily pending the decision on whether permit-only species should be retained with regional warnings or excluded.
 - Northern Cape’s Nature Conservation Act 9 of 2009, section 43, appears to require a permit to possess live fish unless the fish is listed in Schedule 6. Schedule 5 separately lists “all exotic aquarium fish” as pet species. The interaction between those provisions is not clear from the text checked. No species has been removed solely on this unresolved provincial interpretation.
 
+## Additional Eastern Cape permit cases awaiting the catalogue policy decision
+
+Eastern Cape Environmental Conservation Act 13 of 2003:
+
+- Section 103(a) requires a permit to possess any fish listed as an endangered wild animal. Schedule 1 includes *Sandelia capensis* and *Galaxias zebratus*. These records remain active only pending the decision on whether province-specific permit-only species should be retained with warnings or excluded.
+- Section 110 requires a permit to cultivate, possess, transport, sell, donate, buy or otherwise acquire/import a noxious aquatic growth. Schedule 6 lists *Eichhornia* all species, *Myriophyllum* all species and *Salvinia* all species.
+- The catalogue’s *Eichhornia crassipes* and all *Salvinia* records are already filtered out above. *Myriophyllum aquaticum* and *M. spicatum* are also already filtered out under the national list.
+- Seven additional *Myriophyllum* records are province-specific permit cases and are awaiting the same policy decision: *M. mattogrossense*, *M. tuberculatum*, *M. mattogrossense* ‘Red’, *M. propinquum*, *M. heterophyllum*, *M. verticillatum*, *M. alterniflorum* and *M. brasiliense*.
+
 ## Remaining work
 
-This pass removes confirmed national possession-prohibited or permit-required organisms and excludes live plants whose aquarium cultivation is prohibited. It does not certify every remaining species against every provincial conservation rule, municipal by-law, CITES listing, import condition or permit-specific restriction. In particular, the Northern Cape live-fish possession rule needs authoritative clarification before AA can make a nationwide, permit-free claim.
+This pass removes confirmed national possession-prohibited or permit-required organisms and excludes live plants whose aquarium cultivation is prohibited. It does not certify every remaining species against every provincial conservation rule, municipal by-law, CITES listing, import condition or permit-specific restriction. In particular, the Northern Cape live-fish possession rule needs authoritative clarification before AA can make a nationwide, permit-free claim. The Eastern Cape fish and Myriophyllum permit cases above are also awaiting the user's decision on permit-only entries.
