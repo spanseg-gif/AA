@@ -58,7 +58,23 @@ test('pending fish show a provisional South African home-keeping answer until a 
 test('public fish profiles hide internal research completion labels and show current inventory progress', () => {
   assert.doesNotMatch(app, /RESEARCH INCOMPLETE · OPEN ITEMS SHOWN|RESEARCHED DRAFT · REVIEW STILL OPEN/);
   assert.match(app, /856 unique listings across 42 populated groups/);
-  assert.match(app, /Freshwater has 815 assignments, Brackish has 126 habitat tags but only 40 Brackish-primary fish in its directory, and Marine has 73 assignments/);
+  assert.match(app, /Freshwater has 815 assignments, Brackish has 126 habitat tags but 41 Brackish-primary fish across 13 populated groups, and Marine has 73 assignments/);
+});
+
+test('marine aquarium permit uncertainty and Annexure 10 size limits are visible in affected fish profiles', () => {
+  const marineEntries = entries.filter(entry => entry.water.split(', ').includes('Marine'));
+  assert.equal(marineEntries.length, 73, 'All Marine-tagged fish must be counted for the regulation 24 review');
+  assert.ok(catalogue.includes("entry.waterTypes.includes('Marine') ? marineAquariumLegalNotice : ''"), 'Marine-tagged fish must receive the regulation 24 legal note');
+  assert.ok(catalogue.includes('written DFFE clarification is still needed'), 'Unresolved captive-bred and retail-stock scope must not be presented as settled');
+  const sizeLimitedIds = [
+    'rhabdosargus-holubi','diplodus-capensis','pomadasys-commersonnii','acanthopagrus-berda',
+    'lutjanus-argentimaculatus','lithognathus-lithognathus','ambassis-gymnocephalus',
+    'ambassis-nalua','ambassis-macracanthus','ambassis-natalensis','ambassis-ambassis',
+    'ambassis-marianus','ambassis-buruensis','ambassis-urotaenia','ambassis-miops','ambassis-interrupta'
+  ];
+  for (const id of sizeLimitedIds) assert.ok(catalogue.includes("'" + id + "':"), 'Annexure 10 minimum-size note missing for ' + id);
+  assert.ok(legalExclusions.includes('73 active fish records carrying a Marine habitat tag show **NOT YET CHECKED**'), 'Legal register must preserve unresolved marine home-keeping scope');
+  assert.ok(legalExclusions.includes('following 16 active AA fish records match Annexure 10'), 'Legal register must document all Annexure 10 matches');
 });
 
 test('Brackish Batch 15 adds thirteen existing-row profiles and merges the Ambassis synonym without a duplicate', () => {
