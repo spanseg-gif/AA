@@ -2192,3 +2192,22 @@ The no-pending workflow path and current app deployment are verified. There are 
 - **Canonical inventory:** 836 unique fish rows, 796 freshwater, 105 brackish and 62 marine assignments (963 overlapping memberships); zero water-type-pending records. No records were added by this batch.
 - **Images:** no image files were uploaded or assigned. No exact-identity image with verified reuse permission was cleared; image counts remain unchanged.
 - **Remaining research:** South African legal/trade checks and species-specific captive-care unknowns remain open. The automated live check verified the app shell, bundle/deployed commit and selected existing detail pages, but did not individually open all 14 Batch 15 fish detail pages. No image assets were cleared or assigned.
+
+
+## South African legal audit — first national freshwater-fish screening batch (30 December 2026)
+
+### Scope and method
+The current inventory section was parsed from this register and yielded 855 listed fish rows. A separate summary elsewhere in this file reports 836 canonical fish rows; these figures are not yet reconciled. Do not treat either count as a completed legal-audit count until duplicate, alias, and canonical-record handling is reconciled.
+
+The 855-row inventory was compared against List 7 (National List of Invasive Fresh-water Fish Species) in Government Gazette 43726, Notice 1003 of 18 September 2020. The Gazette states that the lists took effect 30 days after publication and replaced the 2016 lists. The category matrix distinguishes possession from import, breeding, movement, sale/acquisition and release.
+
+### Exact catalogue match
+- **Eurasian carp / Common Carp — *Cyprinus carpio* — `cyprinus-carpio`:** appears in List 7. This is not a blanket national ban on keeping one at home. The entry sets area/catchment-based controls on release and transfer, and a specific exemption for ornamental koi from restricted activities except release. Retain the catalogue record with a plain-language warning: do not release it; do not move or transfer it between catchments; check provincial rules before buying, selling or moving live fish. Do not describe all common carp forms as freely tradable or universally legal.
+
+### Potential name-only hits rejected as false matches
+Three records contain historical supplier labels beginning with “Cichlasoma”: *Cincelichthys bocourti*, *Hypsophrys nicaraguensis* and *Mesoheros festae*. These are not matches to the Gazette's *Cichla* (peacock cichlid/bass) genus. Do not remove them on that mistaken text match.
+
+### Result of this batch
+No exact List 7 freshwater-fish match was found that establishes a nationwide ordinary-home-possession ban and therefore requires removal under the user's rule. This is only the List 7 freshwater-fish screen. It does not clear the 855 fish against national TOPS, CITES, provincial laws, municipal by-laws, marine lists, or other organism schedules. Continue the remaining screens before marking any species fully cleared.
+
+Source: Government Gazette 43726 (18 September 2020), Notice 1 category/activity matrix and Notice 3 List 7, especially pages 33–35 and 67–70: https://www.dffe.gov.za/sites/default/files/legislations/nemba_invasivespecieslist_g43726gon1003.pdf
