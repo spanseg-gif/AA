@@ -1155,7 +1155,7 @@ const CATALOGUE_DETAILED_PROFILES_SOURCE: Record<string, CatalogueDetailedProfil
     imageStatus: 'needs_review',
     profile: {
       ...blankDetailedProfile,
-      southAfricaStatus: 'EASTERN CAPE — REGIONAL PERMIT WARNING: Galaxias zebratus is listed in Schedule 1 of the Eastern Cape Environmental Conservation Act 13 of 2003 as an endangered wild animal. Section 103 requires a permit to catch or possess a listed fish; sections 108–109 regulate buying/selling and importing, exporting or transporting listed fish. Keep this entry for identification and care information, but do not imply ordinary permit-free possession or movement in the Eastern Cape. Verify current requirements with the provincial authority before keeping or moving it.'
+      southAfricaStatus: "EASTERN CAPE — POSSESSION PERMIT REQUIRED: Galaxias zebratus is listed in Schedule 1 of the Eastern Cape Environmental Conservation Act 13 of 2003. Section 103 requires a permit to catch or possess this listed fish. Section 108 controls buying/selling of listed endangered fish; section 109 requires a permit to import, transport or export live indigenous fish into, through or out of the Province. This record remains for care and identification, but do not imply permit-free possession or movement in the Eastern Cape. Check the rules of the province where the aquarium is kept; other provinces have separate requirements."
     }},
   'sandelia-capensis': {
     imageUrl: '',
@@ -1165,7 +1165,7 @@ const CATALOGUE_DETAILED_PROFILES_SOURCE: Record<string, CatalogueDetailedProfil
     imageStatus: 'no_match_found',
     profile: {
       ...blankDetailedProfile,
-      southAfricaStatus: 'EASTERN CAPE — REGIONAL PERMIT WARNING: Sandelia capensis is listed in Schedule 1 of the Eastern Cape Environmental Conservation Act 13 of 2003 as an endangered wild animal. Section 103 requires a permit to catch or possess a listed fish; sections 108–109 regulate buying/selling and importing, exporting or transporting listed fish. Keep this entry for identification and care information, but do not imply ordinary permit-free possession or movement in the Eastern Cape. Verify current requirements with the provincial authority before keeping or moving it.'
+      southAfricaStatus: "EASTERN CAPE — POSSESSION PERMIT REQUIRED: Sandelia capensis is listed in Schedule 1 of the Eastern Cape Environmental Conservation Act 13 of 2003. Section 103 requires a permit to catch or possess this listed fish. Section 108 controls buying/selling of listed endangered fish; section 109 requires a permit to import, transport or export live indigenous fish into, through or out of the Province. This record remains for care and identification, but do not imply permit-free possession or movement in the Eastern Cape. Check the rules of the province where the aquarium is kept; other provinces have separate requirements."
     }},
   'pleco-l125': {
     imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Ancistrus.jpg',
@@ -1282,6 +1282,17 @@ const CATALOGUE_DETAILED_PROFILES_SOURCE: Record<string, CatalogueDetailedProfil
     imageNotes: 'Lookalike only: longfin Ancistrus, same genus and bristlenose body form, not confirmed as Jari Spotted Bristlenose L325. CC BY-SA 3.0. Fin shape differs; retain the visible lookalike label and replace when an exact L325 photograph is available.',
     imageStatus: 'lookalike_pending_authorisation'},
 
+  'sandelia-bainsii': {
+    imageUrl: '',
+    imageSourceUrl: '',
+    imageCredit: '',
+    imageLicense: '',
+    imageStatus: 'no_match_found',
+    profile: {
+      ...blankDetailedProfile,
+      southAfricaStatus: "EASTERN CAPE — POSSESSION PERMIT REQUIRED: Sandelia bainsii is listed in Schedule 1 of the Eastern Cape Environmental Conservation Act 13 of 2003. Section 103 requires a permit to catch or possess this listed fish. Section 108 controls buying/selling of listed endangered fish; section 109 requires a permit to import, transport or export live indigenous fish into, through or out of the Province. This record remains for care and identification, but do not imply permit-free possession or movement in the Eastern Cape. Check the rules of the province where the aquarium is kept; other provinces have separate requirements.",
+      researchStatus: 'Research candidate; full species-specific aquarium care profile is not yet completed.'
+    }},
   'amatolacypris-trevelyani': {
     imageUrl: '',
     imageSourceUrl: 'https://www.fishbase.org/photos/ThumbnailsSummary.php?ID=6099',
@@ -1289,7 +1300,8 @@ const CATALOGUE_DETAILED_PROFILES_SOURCE: Record<string, CatalogueDetailedProfil
     imageLicense: 'Permission required — photographer/institute retains copyright',
     imageReviewedAt: '2026-12-28',
     imageNotes: 'An exact Border barb photograph is listed on FishBase and credited to J.A. Cambray. FishBase explicitly states that copyright remains with the photographer/institute and reuse requires permission. Do not display or download the image until permission is granted. No sufficiently close reusable lookalike was approved.',
-    imageStatus: 'permission_required'},
+    imageStatus: 'permission_required',
+    profile: { ...blankDetailedProfile, southAfricaStatus: "EASTERN CAPE — POSSESSION PERMIT REQUIRED: Amatolacypris trevelyani is listed in Schedule 1 of the Eastern Cape Environmental Conservation Act 13 of 2003. Section 103 requires a permit to catch or possess this listed fish. Section 108 controls buying/selling of listed endangered fish; section 109 requires a permit to import, transport or export live indigenous fish into, through or out of the Province. This record remains for care and identification, but do not imply permit-free possession or movement in the Eastern Cape. Check the rules of the province where the aquarium is kept; other provinces have separate requirements." }},
 
 
 };
@@ -1297,5 +1309,5 @@ const CATALOGUE_DETAILED_PROFILES_SOURCE: Record<string, CatalogueDetailedProfil
 export const CATALOGUE_DETAILED_PROFILES: Record<string, CatalogueDetailedProfile> =
   Object.fromEntries(Object.entries(CATALOGUE_DETAILED_PROFILES_SOURCE).map(([id, entry]) => [
     id,
-    { ...entry, profile: blankDetailedProfile },
+    { ...entry, profile: { ...blankDetailedProfile, ...(entry.profile || {}) } },
   ]));
