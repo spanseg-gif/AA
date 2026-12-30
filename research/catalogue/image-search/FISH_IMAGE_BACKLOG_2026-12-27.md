@@ -20,11 +20,10 @@ A record with a URL is not automatically visually verified, identity-confirmed o
 
 - [ ] **Border barb** — `amatolacypris-trevelyani` — Amatolacypris trevelyani
 
-### Cichlids (4)
+### Cichlids (3)
 
 - [ ] **Altum angelfish** — `pterophyllum-altum` — Pterophyllum altum
 - [ ] **Dwarf angelfish (Leopold** — `pterophyllum-leopoldi` — Pterophyllum leopoldi
-- [ ] **Eastern Cape kurper** — `sandelia-bainsii` — Sandelia bainsii
 - [ ] **Lyons** — `amphilophus-lyonsi` — Amphilophus lyonsi
 
 ### Corydoras & Aspidoras (3)
