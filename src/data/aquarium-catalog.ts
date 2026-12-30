@@ -316,6 +316,19 @@ const ekurhuleniBylawsDirectorySource = {
   label: 'City of Ekurhuleni official by-laws directory — current Public Health By-law listing',
   url: 'https://www.ekurhuleni.gov.za/my-council/by-laws-policies/by-laws/',
 };
+const tshwaneMunicipalFishNote = 'CITY OF TSHWANE — HOME AQUARIUM FISH: NOT CHECKED YET. The 2017 Health By-laws define “animal” as a closed list of livestock, rabbits, cats and dogs; fish are not named. “Pet” includes any domestic or other animal that may lawfully be kept, but that wording does not independently establish that every aquarium fish is lawful or explain whether fish are covered by the by-law. Section 5 regulates the defined animals, poultry and birds, not fish. The 2018 correction changed section 3(3) and the poultry/rabbit/bird and dog/cat limits in section 5; it did not add fish to the definition. No fish-specific household aquarium permit or ban was identified in the provisions reviewed. Because the by-law’s coverage is not explicit, do not show blanket YES, permit required or prohibited. Obtain written City confirmation before treating the municipal status as cleared. This does not affect national or provincial species restrictions.';
+const tshwaneAnimalKeepingBylawSource = {
+  label: 'City of Tshwane Health By-laws Relating to Keeping of Animals, Birds and Poultry, LAN 1539 of 2017, as corrected by LAN 1457 of 2018',
+  url: 'https://www.tshwane.gov.za/wp-admin/admin-ajax.php?wpfd_category_id=66&wpfd_file_id=40973',
+};
+const tshwaneCorrectionNoticeSource = {
+  label: 'Gauteng Provincial Gazette Extraordinary 251, 31 August 2018, LAN 1457 — Tshwane correction notice',
+  url: 'https://www.saflii.org/za/gaz/ZAGPPrGaz/2018/251.pdf',
+};
+const tshwanePromulgatedBylawsRegisterSource = {
+  label: 'City of Tshwane official Promulgated By-Laws register',
+  url: 'https://www.tshwane.gov.za/?page_id=7469',
+};
 const gautengLiveFishRulesNotice = 'GAUTENG — Home keeping: sections 79–81 of the Nature Conservation Ordinance 12 of 1983 do not create a general permit requirement to keep a lawfully sourced aquarium fish at home. Section 83 is a sourcing rule: do not receive or possess fish knowing, suspecting or lacking reasonable cause to believe it was caught lawfully; keep the seller receipt and source details, especially for wild-caught fish. Importing live fish into Gauteng requires a permit under section 81. Selling live freshwater fish requires a seller permit under section 80. Releasing live fish into waters requires a permit under section 79, except for returning a fish alive to the same waters where it was caught. No general within-Gauteng movement permit is stated in sections 79–83. Other species-specific and municipal rules may still apply.';
 const dffeImportAuthorisationSource = {
   label: 'DFFE import and export authorisation requirements — Animal Diseases Act and ornamental fish imports',
@@ -657,10 +670,10 @@ const registeredFishRecords: CanonicalCatalogueRecord[] = fishRegisterEntries.ma
   const provincialFreshwaterRulesNote = entry.waterTypes.includes('Freshwater') ? [kwaZuluNatalFishRulesNotice, mpumalangaFishRulesNotice, northWestFishRulesNotice].join(' ') : '';
   const isMarineOnlyFish = entry.waterTypes.includes('Marine') && !entry.waterTypes.includes('Freshwater') && !entry.waterTypes.includes('Brackish');
   const legalNoteText = (isMarineOnlyFish
-    ? [baseResearchProfile.southAfricaLegal, nationalVeterinaryImportNotice, marineOrnamentalImportNote, marineScopeNote, 'PROVINCIAL AND MUNICIPAL RULES — NOT YET CHECKED for this marine-only fish. Do not assume freshwater-specific provincial controls apply; confirm local home-keeping, movement and trade requirements separately.']
-    : [baseResearchProfile.southAfricaLegal, gautengLiveFishRulesNotice, freeStateFishRulesNotice, limpopoLiveAquaticBiotaNotice, provincialFreshwaterRulesNote, northernCapeNote, nationalCommonCarpNote, historicalNembaNote, easternCapeFishActivityNote, easternCapeSchedule1Note, westernCapeGeneralNote, westernCapeReleaseNote, westernCapeSchedule1Note, westernCapeTradeNote, ekurhuleniMunicipalFishNote, nationalVeterinaryImportNotice, freshwaterImportWhitelistNote, marineOrnamentalImportNote, brackishImportClassificationNote, marineScopeNote, minimumSizeNote]).filter(Boolean).join(' ');
+    ? [baseResearchProfile.southAfricaLegal, tshwaneMunicipalFishNote, nationalVeterinaryImportNotice, marineOrnamentalImportNote, marineScopeNote, 'OTHER PROVINCIAL AND MUNICIPAL RULES — NOT YET CHECKED for this marine-only fish. Do not assume freshwater-specific provincial controls apply; confirm local home-keeping, movement and trade requirements separately.']
+    : [baseResearchProfile.southAfricaLegal, gautengLiveFishRulesNotice, freeStateFishRulesNotice, limpopoLiveAquaticBiotaNotice, provincialFreshwaterRulesNote, northernCapeNote, nationalCommonCarpNote, historicalNembaNote, easternCapeFishActivityNote, easternCapeSchedule1Note, westernCapeGeneralNote, westernCapeReleaseNote, westernCapeSchedule1Note, westernCapeTradeNote, ekurhuleniMunicipalFishNote, tshwaneMunicipalFishNote, nationalVeterinaryImportNotice, freshwaterImportWhitelistNote, marineOrnamentalImportNote, brackishImportClassificationNote, marineScopeNote, minimumSizeNote]).filter(Boolean).join(' ');
   const legalSources = isMarineOnlyFish
-    ? [...baseResearchProfile.sources, dffeImportAuthorisationSource, ...(marineOrnamentalImportNote ? [dffeMarineOrnamentalImportGuideSource] : []), ...(marineScopeNote ? [marineRegulationsSource, dffeMarineAquariumPermitGuideSource] : [])]
+    ? [...baseResearchProfile.sources, tshwaneAnimalKeepingBylawSource, tshwaneCorrectionNoticeSource, tshwanePromulgatedBylawsRegisterSource, dffeImportAuthorisationSource, ...(marineOrnamentalImportNote ? [dffeMarineOrnamentalImportGuideSource] : []), ...(marineScopeNote ? [marineRegulationsSource, dffeMarineAquariumPermitGuideSource] : [])]
     : [
     ...baseResearchProfile.sources,
     ...(!baseResearchProfile.sources.some(source => source.url === dffeImportAuthorisationSource.url) ? [dffeImportAuthorisationSource] : []),
@@ -679,6 +692,9 @@ const registeredFishRecords: CanonicalCatalogueRecord[] = fishRegisterEntries.ma
     ...(!baseResearchProfile.sources.some(source => source.url === ekurhuleniPublicHealthBylawSource.url) ? [ekurhuleniPublicHealthBylawSource] : []),
     ...(!baseResearchProfile.sources.some(source => source.url === ekurhuleniLivestockPolicySource.url) ? [ekurhuleniLivestockPolicySource] : []),
     ...(!baseResearchProfile.sources.some(source => source.url === ekurhuleniBylawsDirectorySource.url) ? [ekurhuleniBylawsDirectorySource] : []),
+    ...(!baseResearchProfile.sources.some(source => source.url === tshwaneAnimalKeepingBylawSource.url) ? [tshwaneAnimalKeepingBylawSource] : []),
+    ...(!baseResearchProfile.sources.some(source => source.url === tshwaneCorrectionNoticeSource.url) ? [tshwaneCorrectionNoticeSource] : []),
+    ...(!baseResearchProfile.sources.some(source => source.url === tshwanePromulgatedBylawsRegisterSource.url) ? [tshwanePromulgatedBylawsRegisterSource] : []),
     ...(entry.id === 'cyprinus-carpio' && !baseResearchProfile.sources.some(source => source.url === nembaAlienAndInvasiveSpeciesListSource.url) ? [nembaAlienAndInvasiveSpeciesListSource] : []),
     ...(historicalNembaNote && !baseResearchProfile.sources.some(source => source.url === nembaAlienAndInvasiveSpeciesListSource.url) ? [nembaAlienAndInvasiveSpeciesListSource] : []),
     ...(historicalNembaNote && !baseResearchProfile.sources.some(source => source.url === sanbiAlienTaxaDatasetSource.url) ? [sanbiAlienTaxaDatasetSource] : []),
