@@ -225,3 +225,20 @@ A 2024 peer-reviewed study recorded 312 ornamental fish species across 77 famili
 ## Next action
 
 Research Priority Batch 01 in depth. Existing preview species must be upgraded from test data using the full dossier; new candidates must not be treated as published profiles. Expand the register by family and trade relevance after the first batch, retaining a visible candidate inventory and never interpreting this initial queue as exhaustive.
+
+
+## Freshwater research batch 86 — five new research candidates (31 December 2026)
+
+Added to the canonical catalogue research read model as research candidates only; these are not completed profiles or stocking recommendations:
+
+| Common name | Scientific name | Canonical ID | Status |
+|---|---|---|---|
+| Cardinal tetra | *Paracheirodon axelrodi* | `paracheirodon-axelrodi` | Research candidate |
+| Harlequin rasbora | *Trigonostigma heteromorpha* | `trigonostigma-heteromorpha` | Research candidate |
+| Honey gourami | *Trichogaster chuna* | `trichogaster-chuna` | Research candidate |
+| Pearl gourami | *Trichopodus leerii* | `trichopodus-leerii` | Research candidate |
+| Ember tetra | *Hyphessobrycon amandae* | `hyphessobrycon-amandae` | Research candidate |
+
+Accepted names and aliases were reconciled and the five IDs were checked against the existing candidate map before insertion. NEMBA 2020 List 7 and the operative 2007 TOPS fish list were checked; no exact match was found. This is not blanket legal clearance. Gauteng permits are required for provincial import and sale of live freshwater fish; home-keeping status is not expressly decided by those sections. Other provincial and import checks remain outstanding.
+
+Full evidence and screening notes: `research/catalogue/fish/freshwater-research-batch-86.md`.
