@@ -38,6 +38,7 @@ const unresolvedStatuses = [
   'Rustenburg home aquarium fish: NOT CHECKED YET',
   'Mahikeng home aquarium fish: NOT CHECKED YET',
   'Ngaka Modiri Molema district home aquarium fish: NOT CHECKED YET',
+  'Ramotshere Moiloa home aquarium fish: NOT CHECKED YET',
 ];
 
 test('all municipal aquarium legal holds are defined and applied to fish profiles', () => {
@@ -85,6 +86,15 @@ test('George and Inxuba Yethemba commencement, definitions and permit uncertaint
 test('Rustenburg is held unresolved until the 2005 animal by-law text is obtained', () => {
   assert.ok(catalogue.includes('Gazette 6205') && catalogue.includes('6 September 2005'));
   assert.ok(legalExclusions.includes('Rustenburg home aquarium fish: NOT CHECKED YET'));
+});
+
+test('Ramotshere Moiloa 2015 animal-keeping by-law remains unresolved pending full text', () => {
+  assert.ok(catalogue.includes('const ramotshereMunicipalFishNote ='));
+  assert.ok(catalogue.includes('ramotshereMunicipalFishNote'));
+  assert.ok(catalogue.includes('Local Authority Notice 107 of 2015'));
+  assert.ok(catalogue.includes('North West Provincial Gazette 7511'));
+  assert.ok(legalExclusions.includes('Ramotshere Moiloa home aquarium fish: NOT CHECKED YET'));
+  assert.ok(legalExclusions.includes('The full operative text has not yet been obtained for review'));
 });
 
 test('Ngaka Modiri Molema draft health by-law is not treated as enacted law', () => {
