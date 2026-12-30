@@ -1589,9 +1589,11 @@ Rustenburg’s 2024/2025 annual report lists a **By-law Relating to the Keeping 
 
 The full operative by-law text and any later amendments or repeal notices have not yet been obtained. Its definitions, permit rules and application to aquarium fish therefore cannot be confirmed from the available annual-report index.
 
+A separate **Bojanala Platinum District Municipal Health Services Public Health By-law, 2022** (North West Provincial Gazette 8416, Local Authority Notice 261, 20 September 2022) also applies within the district's municipal-health framework. Its section 1 definition of “animal” lists livestock, dogs, cats, other domestic animals, and captive or controlled wild animals or reptiles; fish are not expressly named. Section 20.1(2) restricts keeping an animal other than an approved pet on an erf in a proclaimed township. On the wording reviewed, that district by-law does not expressly classify aquarium fish as animals. This does not resolve the separate Rustenburg 2005 animal-keeping by-law.
+
 **Rustenburg home aquarium fish: NOT CHECKED YET.** Do not infer a home-aquarium ban or exemption from the by-law title alone. Obtain the gazetted text and written municipal interpretation before assigning a status.
 
-Sources: Rustenburg Local Municipality Annual Report 2024/2025, by-law register: https://www.rustenburg.gov.za/Documents/RLM%20ANNUAL%20REPORT%20-%202024-25%20%28FINAL%29.pdf; Rustenburg Local Municipality Annual Report 2022/2023, by-laws stated to be promulgated and in force: https://www.rustenburg.gov.za/Documents/RLM-Annual-Report-2022-2023-Final.pdf.
+Sources: Rustenburg Local Municipality Annual Report 2024/2025, by-law register: https://www.rustenburg.gov.za/Documents/RLM%20ANNUAL%20REPORT%20-%202024-25%20%28FINAL%29.pdf; Rustenburg Local Municipality Annual Report 2022/2023, by-laws stated to be promulgated and in force: https://www.rustenburg.gov.za/Documents/RLM-Annual-Report-2022-2023-Final.pdf. Bojanala Platinum District Municipality Municipal Health Services Public Health By-law, 2022, North West Provincial Gazette 8416, Local Authority Notice 261, sections 1 and 20: https://gpwonline.sharepoint.com/sites/gpw-web/Shared%20Documents/Provincial/2021-2024/8416%2020-9%20NWest.pdf.
 
 
 ### Mahikeng Local Municipality (formerly Mafikeng)
