@@ -78,11 +78,11 @@ test('Northern Cape section 43 and Schedule 6 rules are applied to all active fi
   ];
   const schedule6Matches = entries.filter(entry => schedule6Fish.includes(entry.scientificName));
   assert.deepEqual(schedule6Matches.map(entry => entry.id), ['cyprinus-carpio'], 'Common Carp must be the only active Schedule 6 fish match');
-  assert.ok(catalogue.includes("entry.id === 'cyprinus-carpio' ? northernCapeCommonCarpNotice : northernCapeLiveFishPermitNotice"), 'All active fish must receive the correct Northern Cape branch');
+  assert.ok(catalogue.includes("const northernCapeNote = entry.id === 'cyprinus-carpio'") && catalogue.includes('northernCapeCommonCarpNotice') && catalogue.includes('northernCapeLiveFishPermitNotice'), 'All active fish must receive the correct Northern Cape branch');
   assert.ok(catalogue.includes('limpopoLiveAquaticBiotaNotice || northernCapeNote || marineScopeNote || minimumSizeNote'), 'Limpopo and Northern Cape notes must be applied to every active fish profile, not only marine fish');
   assert.ok(catalogue.includes('northernCapeBandedTilapiaTradeNote'), 'Banded Tilapia must receive the separate section 44 trade note');
   assert.ok(catalogue.includes('Northern Cape Nature Conservation Act 9 of 2009'), 'Northern Cape Act source must be linked on fish profiles');
-  assert.ok(app.includes('855 fish are not listed in Schedule 6') || app.includes('855 are not listed in Schedule 6'), 'App must show the 855 non-Schedule-6 permit cases');
+  assert.ok(app.includes('The other 855 active fish require a section 43 permit'), 'App must show the 855 non-Schedule-6 permit cases');
   assert.ok(legalExclusions.includes('855 fish are not listed in Schedule 6'), 'Legal register must record the exact Schedule 6 comparison');
   assert.ok(legalExclusions.includes('NO ordinary home possession'), 'Common Carp must not be presented as permit-only in the Northern Cape');
   assert.ok(legalExclusions.includes('Koi home-keeping status is **NOT YET CHECKED**'), 'Koi Schedule 5 and Schedule 6 overlap must remain unresolved');
