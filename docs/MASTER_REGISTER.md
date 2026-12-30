@@ -2225,3 +2225,12 @@ Catalogue entries 151–180 have undergone an initial Feeding evidence inventory
 - Removed Cambarellus diminutus from active research candidates and retained it in the legal hold register pending evidence of a section 65 permit or Notice 2 exemption.
 - Corrected the active invertebrate count to 63: 23 molluscs and 40 marine crustaceans. The separate freshwater crayfish is not included.
 - Evidence: DFFE 2020 Alien and Invasive Species Lists, Notice 1 and Notice 2; NEMBA section 65. Detailed correction in docs/SA_AQUARIUM_LEGAL_EXCLUSIONS.md and research/catalogue/marine-crustaceans-queue.md.
+
+
+## Buffalo City aquarium by-law status hold applied — 30 December 2026
+
+- Verified the Municipality’s official by-law index entry for the dedicated By-Law Relating to Aquarium, Provincial Notice 93 of 2000, dated 3 April 2000, marked as a copy available and territorially applicable to Greater East London.
+- The index legend marks older by-laws for review; that status is not evidence of repeal. The full PN 93/2000 text and current legal status have not yet been obtained, so home keeping remains NOT CHECKED YET.
+- Added a Buffalo City caution to fish legal profiles, including marine-only profiles, and linked the official index plus the 2010 Environmental Health By-law. Added regression coverage and clarified the legal exclusion register.
+- No fish species were added or removed. This is a legal-note correction only. Tests, merge, deployment and live verification remain pending.
+- Sources: https://www.buffalocity.gov.za/CM/uploads/documents/8953223440797.pdf; https://media.lawlibrary.org.za/media/legislation/273125/source_file/e41664da5e4af42b/2010-environmental-health.pdf.
