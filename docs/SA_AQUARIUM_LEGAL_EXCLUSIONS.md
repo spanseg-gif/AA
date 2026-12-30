@@ -1239,3 +1239,32 @@ The new standards include:
 **App decision:** no blanket private-home permit warning added from this standard. Keep the Ekurhuleni fish-keeping question **NOT CHECKED YET** pending written City interpretation. If the app later covers commercial breeding or public-facing aquarium facilities, add a separate premises-permit notice rather than mixing it with ordinary home-keeping status.
 
 Source: National Department of Health, National Environmental Health Norms and Standards, Government Gazette 55152, GN 7779, 7 August 2026, Chapter 1 section 2.2, Chapter 3 sections 19.1–19.2 and Definitions (Breeding): https://www.health.gov.za/wp-content/uploads/2026/09/Replacement-Gazetted-National-EH-Norms-and-Standards-GN-7779-Aug-2026.pdf
+
+
+## National CARA Regulation 15 — aquarium-plant crosswalk — 30 December 2026
+
+The current Table 3 under the Conservation of Agricultural Resources Act 43 of 1983 lists these AA aquatic-plant records as Category 1 weeds:
+- Red Water Fern — *Azolla filiculoides*
+- Dense Waterweed — *Egeria densa*
+- Water Hyacinth — *Eichhornia crassipes* (catalogue accepted name *Pontederia crassipes*)
+- Canadian Waterweed — *Elodea canadensis*
+- Parrot’s Feather — *Myriophyllum aquaticum*
+- Eurasian Watermilfoil — *Myriophyllum spicatum*
+- Water Lettuce — *Pistia stratiotes*
+- All catalogue *Salvinia* records: Table 3 lists *Salvinia molesta* and other species of family Salviniaceae as Category 1.
+
+The family-level Salviniaceae entry matches all eight *Salvinia* records in the AA plant source, including records whose exact species identity or synonymy is still under review. It does not extend the *Azolla filiculoides* entry to every *Azolla* species.
+
+Table 3 also lists Pickerelweed — *Pontederia cordata* — as a Category 3 invader.
+
+**Category 1 activity rules:** Regulation 15A(1) says these plants may not occur on any land or inland water surface outside a biological-control reserve. Regulation 15A(3) prohibits establishing, planting, maintaining, multiplying, propagating, importing, selling or acquiring the plants or their propagating material, except in or for a biological-control reserve.
+
+**Category 3 activity rules:** Regulation 15C(1) similarly restricts occurrence outside biological-control reserves. Regulation 15C(2) has a limited exception for plants already existing when the Regulations commenced on 30 March 2001; regulation 15C(4) separately restricts planting, establishing, maintaining, multiplying, propagating, importing, selling or acquiring plants or propagating material. Regulation 15C(5) allows a written exemption.
+
+**Home aquarium status:** the Regulations do not expressly explain whether a sealed indoor aquarium counts as an “inland water surface” for simple possession. The app therefore records **CLOSED-AQUARIUM HOME KEEPING: NOT CHECKED YET** for these records. This does not weaken the explicit national restrictions on sourcing, acquisition, planting, propagation and trade. Keep all 16 matched records out of ordinary aquarium recommendations pending written authority clarification; do not describe them as generally permitted.
+
+The 15 Category 1 records and one Category 3 record now carry the national CARA activity warning in their source records. Their existing provincial and NEMBA restrictions remain separate and still apply.
+
+Sources:
+- Conservation of Agricultural Resources Regulations, GN R1048 of 1984, as amended including GN R280 of 2001 and GN R1737 of 2022, regulations 15A and 15C: https://laws.ewt.org.za/wp-content/uploads/2023/03/Conservation-of-Agricultural-Resources-Regulations.pdf
+- CARA Regulation 15, Table 3 — declared weeds and invader plants: https://www.acts.co.za/conservation-of-agricultural-resources-act-1983/r1048_table_3__declared_weeds

@@ -2052,3 +2052,11 @@ Catalogue entries 151–180 have undergone an initial Feeding evidence inventory
 - Chapter 1 section 2.2 limits Chapter 3 premises standards to facilities providing specific services to the public. “Breeding” is defined as controlled reproduction for commercial sale.
 - Do not apply this as a blanket permit requirement to an ordinary private home aquarium. Commercial breeding facilities, pet shops and public aquaria need separate local-authority scope confirmation.
 - Ekurhuleni aquarium-fish home status remains **NOT CHECKED YET** pending written City interpretation; no new blanket restriction was applied.
+
+
+## National CARA Regulation 15 aquatic-plant crosswalk — 30 December 2026
+
+- Matched 15 AA plant records to Category 1 entries in Table 3: *Azolla filiculoides*, *Egeria densa*, *Eichhornia crassipes* / *Pontederia crassipes*, *Elodea canadensis*, *Myriophyllum aquaticum*, *Myriophyllum spicatum*, *Pistia stratiotes* and eight *Salvinia* records covered by the family-level Salviniaceae entry.
+- Matched Pickerelweed (*Pontederia cordata*) to the Category 3 entry.
+- Added Regulation 15A / 15C activity restrictions to all 16 plant source records and regression checks. Closed-indoor-aquarium simple possession remains **NOT CHECKED YET** because the Regulations do not expressly address that scenario.
+- All 16 records remain held out of ordinary aquarium recommendations. No blanket home-possession ban or permission is inferred.

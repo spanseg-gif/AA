@@ -1611,4 +1611,24 @@ test('South African possession and cultivation exclusions stay out of the active
   assert.ok(catalogue.includes('0303C_KeepingLivestock.pdf') && catalogue.includes('01_PublicHealth.pdf'), 'Both Ekurhuleni municipal sources must accompany the warning');
   assert.ok(legalExclusions.includes("The fish profile's regional legal notice now carries an Ekurhuleni-specific **NOT CHECKED YET** warning"), 'The legal register must match the fish-profile implementation');
 
+  const caraCategory1PlantIds = ["azolla-filiculoides","egeria-densa","eichhornia-crassipes","elodea-canadensis","myriophyllum-aquaticum","myriophyllum-spicatum","pistia-stratiotes","salvinia-minima","salvinia-natans","salvinia-molesta","salvinia-cucullata","salvinia-auriculata","salvinia-oblongifolia","salvinia-rotundifolia","salvinia-cucullata-var"];
+  for (const id of caraCategory1PlantIds) {
+    const start = plantSource.indexOf('makePlant({"id":"' + id + '"');
+    const end = plantSource.indexOf('\n  makePlant({', start + 1);
+    assert.ok(start >= 0 && end > start, 'CARA Category 1 plant record missing: ' + id);
+    const record = plantSource.slice(start, end);
+    assert.match(record, /NATIONAL — CARA CATEGORY 1/);
+    assert.match(record, /Regulation 15A\(3\) prohibits establishing, planting, maintaining, multiplying, propagating, importing, selling or acquiring/);
+    assert.match(record, /CLOSED-AQUARIUM HOME KEEPING: NOT CHECKED YET/);
+    assert.ok(!catalogue.includes("'" + id + "',"), 'CARA Category 1 plant must remain hidden from ordinary recommendations: ' + id);
+  }
+  const caraCategory3Start = plantSource.indexOf('makePlant({"id":"pontederia-cordata"');
+  const caraCategory3End = plantSource.indexOf('\n  makePlant({', caraCategory3Start + 1);
+  assert.ok(caraCategory3Start >= 0 && caraCategory3End > caraCategory3Start, 'CARA Category 3 plant record missing');
+  const caraCategory3Record = plantSource.slice(caraCategory3Start, caraCategory3End);
+  assert.match(caraCategory3Record, /NATIONAL — CARA CATEGORY 3/);
+  assert.match(caraCategory3Record, /Regulation 15C\(4\) separately prohibits planting/);
+  assert.match(caraCategory3Record, /CLOSED-AQUARIUM HOME KEEPING: NOT CHECKED YET/);
+  assert.ok(!catalogue.includes("'pontederia-cordata',"), 'CARA Category 3 plant must remain hidden from ordinary recommendations');
+
 });
