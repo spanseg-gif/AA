@@ -28,7 +28,6 @@ The following eight pipefish and seahorse records belong to family Syngnathidae.
 Also removed:
 
 - Giant Grouper — *Epinephelus lanceolatus* — `epinephelus-lanceolatus`. The 2017 marine TOPS schedule prohibits ordinary private possession; its exceptions are limited to specified scientific, conservation, management, rehabilitation and facility purposes.
-- Eastern Cape Kurper — *Sandelia bainsii* — `sandelia-bainsii`. The 2023 freshwater threatened/protected species schedule restricts possession, with exceptions that do not cover an ordinary home aquarium.
 
 ## Other animal removed
 
@@ -95,14 +94,15 @@ The user’s rule is to remove species where ordinary possession is prohibited, 
 - Eastern Cape’s Environmental Conservation Act 13 of 2003, section 103, requires a permit to catch or possess fish listed as endangered wild animals. Schedule 1 includes **Amatolacypris trevelyani** (listed under the former name *Barbus trevelyani*), **Galaxias zebratus** and **Sandelia capensis**. These three active catalogue records remain, each with an Eastern Cape-specific permit warning. Sections 108–109 also restrict sale/buying and movement/import/export of specified fish.
 - Northern Cape’s Nature Conservation Act 9 of 2009, section 43, requires a permit to possess, import, export or transport live fish unless the species is listed in Schedule 6. Schedule 5 separately lists domesticated ornamental koi and exotic aquarium fish as pet species, but that list is not the section 43 exemption. Schedule 6 contains a separate list of invasive fish; a Schedule 6 match is not a general endorsement of keeping the species because national invasive-species rules still apply. The app therefore displays a Northern Cape permit warning on fish profiles and requires exact-taxon checking.
 
-## Additional Eastern Cape permit cases awaiting the catalogue policy decision
+## Eastern Cape permit-only fish retained with warnings
 
 Eastern Cape Environmental Conservation Act 13 of 2003:
 
-- Section 103(a) requires a permit to possess any fish listed as an endangered wild animal. Schedule 1 includes *Sandelia capensis* and *Galaxias zebratus*. These records remain active only pending the decision on whether province-specific permit-only species should be retained with warnings or excluded.
+- Section 103(a) requires a permit to catch or possess any fish listed as an endangered wild animal. Schedule 1 includes *Amatolacypris trevelyani* (listed under the former name *Barbus trevelyani*), *Galaxias zebratus*, *Sandelia bainsii* and *Sandelia capensis*. These records are retained for care and identification with individual Eastern Cape permit warnings. The requirement is provincial; check the law in the province where the aquarium is kept.
+- The 2023 national freshwater TOPS species list was withdrawn on 31 March 2023. It is not used here as a current national possession prohibition for *Sandelia bainsii*. The national 2007 TOPS list was also checked and does not list this species.
 - Section 110 requires a permit to cultivate, possess, transport, sell, donate, buy or otherwise acquire/import a noxious aquatic growth. Schedule 6 lists *Eichhornia* all species, *Myriophyllum* all species and *Salvinia* all species.
 - The catalogue’s *Eichhornia crassipes* and all *Salvinia* records are already filtered out above. *Myriophyllum aquaticum* and *M. spicatum* are also already filtered out under the national list.
-- Eight additional *Myriophyllum* records are province-specific permit cases and are awaiting the same policy decision: *M. mattogrossense*, *M. tuberculatum*, *M. mattogrossense* ‘Red’, *M. propinquum*, *M. heterophyllum*, *M. verticillatum*, *M. alterniflorum* and *M. brasiliense*.
+- Eight additional *Myriophyllum* records are province-specific permit cases to retain with individual warnings: *M. mattogrossense*, *M. tuberculatum*, *M. mattogrossense* ‘Red’, *M. propinquum*, *M. heterophyllum*, *M. verticillatum*, *M. alterniflorum* and *M. brasiliense*.
 
 ### Provincial permit-only plants retained
 
