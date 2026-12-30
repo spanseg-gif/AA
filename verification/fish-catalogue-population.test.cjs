@@ -176,6 +176,14 @@ test('Buffalo City and additional municipalities retain unresolved home-aquarium
   }
 });
 
+test('George Municipality aquarium fish status remains unresolved pending by-law interpretation', () => {
+  assert.ok(catalogue.includes('const georgeMunicipalFishNote ='), 'George municipal legal hold must be defined');
+  assert.ok(catalogue.includes('georgeMunicipalFishNote'), 'George legal hold must be included in fish profiles');
+  assert.ok(catalogue.includes('Provincial Gazette Extraordinary 8794') && catalogue.includes('section 7.1'), 'George 2023 gazetted animal-keeping provisions must be identified');
+  assert.ok(catalogue.includes('Gazette publication has not been verified'), 'Unverified 2025 by-law commencement must not be presented as law');
+  assert.ok(legalExclusions.includes('George home aquarium fish: NOT CHECKED YET'), 'Legal register must retain George unresolved status');
+});
+
 test('Northern Cape section 43 and Schedule 6 rules are applied to all active fish', () => {
   const schedule6Fish = [
     'Clarias batrachus','Ctenopharyngodon idella','Cyprinus carpio','Gambusia affinis',
