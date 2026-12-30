@@ -1,6 +1,6 @@
 import type { CatalogueResearchCandidate } from './catalogue-research';
 
-const legal = 'South African national pre-add screen: the AA fish exclusion register, NEMBA 2020 List 7 and the operative 2007 freshwater TOPS schedule (including the 14 December 2007 amendment) were checked by accepted name, recorded synonyms and genus; no match was identified for these 15 taxa. This is not legal clearance. NEMBA Notice 2 timing/provenance conditions, provincial possession and movement rules, Gauteng import/sale permits, the Northern Cape live-fish permit rule, the unresolved Free State incorporated list, Limpopo section 57 species-list requirements, veterinary import permits, the current freshwater aquarium import whitelist and source-country documents remain separate checks. Home keeping for an individual specimen is NOT YET CHECKED until lawful provenance and province-specific rules are confirmed. Never release aquarium fish or aquarium water.';
+const legal = 'South African national pre-add screen: the AA fish exclusion register, NEMBA 2020 List 7 and the operative 2007 freshwater TOPS schedule (including the 14 December 2007 amendment) were checked by accepted name, recorded synonyms and genus; no match was identified for these 15 taxa. This is not legal clearance. CITES international-trade status was not certified in this batch. NEMBA Notice 2 timing/provenance conditions, provincial possession and movement rules, Gauteng import/sale permits, the Northern Cape live-fish permit rule, the unresolved Free State incorporated list, Limpopo section 57 species-list requirements, veterinary import permits, the current freshwater aquarium import whitelist and source-country documents remain separate checks. Home keeping for an individual specimen is NOT YET CHECKED until lawful provenance and province-specific rules are confirmed. Never release aquarium fish or aquarium water.';
 
 export const FRESHWATER_FISH_RESEARCH_CANDIDATES_91: CatalogueResearchCandidate[] = [
   {
@@ -117,7 +117,7 @@ export const FRESHWATER_FISH_RESEARCH_CANDIDATES_91: CatalogueResearchCandidate[
     category: 'Fish',
     subcategory: 'Cichlids',
     waterTypes: ['Freshwater'],
-    aliases: ['Electric Yellow Cichlid', 'Yellow Lab', 'Caeruleus', 'Labidochromis tanganyicae (historical trade misidentification)'],
+    aliases: ['Electric Yellow Cichlid', 'Yellow Lab', 'Caeruleus'],
     batch: 91,
     reviewedOn: '2026-12-31',
     status: 'Research candidate — not verified for stocking advice',
@@ -314,7 +314,6 @@ export const FRESHWATER_FISH_RESEARCH_CANDIDATES_91: CatalogueResearchCandidate[
     category: 'Fish',
     subcategory: 'Other freshwater fish',
     waterTypes: ['Freshwater'],
-    aliases: ['Red Wolffish', 'Aimara (trade-name caution only)'],
     batch: 91,
     reviewedOn: '2026-12-31',
     status: 'Research candidate — not verified for stocking advice',
