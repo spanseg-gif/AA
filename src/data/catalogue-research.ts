@@ -14,7 +14,7 @@ export type CatalogueResearchCandidate = {
   summary?: string;
   caution?: string;
   sourceUrl?: string;
-  batch?: 1 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60 | 61 | 62 | 63;
+  batch?: 1 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60 | 61 | 62 | 63 | 64;
   aliases?: string[];
   references?: string[];
   researchNotes?: string[];
@@ -1901,6 +1901,60 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
     aliases: ["Acropora coral crab"], summary: "Small coral-associated crab that lives among branching stony corals, particularly Acropora colonies.", caution: "Do not add as a standalone general-purpose crab. Its coral host association and the legal status of the host coral must be checked separately; hard corals are prohibited under MLRA Annexure 9.",
     sourceUrl: "https://reefs.com/magazine/aquarium-invertebrates-crabs-in-the-marine-aquarium/", batch: 63, references: ["https://reefs.com/magazine/aquarium-invertebrates-crabs-in-the-marine-aquarium/"],
     researchNotes: ['Pre-add screen compared this taxon against the AA exclusion register, MLRA Annexure 9, NEMBA 2020 List 10 and current CITES/TOPS taxon schedules. No exact listed-taxon match was identified. This is not legal clearance for collection, import, possession, trade or transport.'],
+    reviewedOn: '2026-12-30', status: 'Research candidate — not verified for stocking advice'
+  }
+  {
+    id: 'za-marine-turbo-fluctuosus', commonName: "Mexican turbo snail", scientificName: 'Turbo fluctuosus',
+    category: 'Snails and molluscs', subcategory: "Grazing snails", waterTypes: ['Marine'],
+    aliases: ["Mexican turbo","Turbo grazer","Chevron snail"], summary: "Large marine herbivorous grazer that consumes algae on rock surfaces. It needs a mature aquarium with enough natural algae and can dislodge unsecured rockwork or delicate decorations.",
+    caution: 'Research-only candidate. Marine mollusc possession and keeping remain subject to South African Marine Living Resources Act Regulation 55(1) and written DFFE clarification. Do not collect from the sea or assume retail availability authorises home possession.',
+    sourceUrl: "https://www.saltcorner.com/LMAM/ShowChapter.php?ChapterID=23", batch: 64, references: ["https://www.saltcorner.com/LMAM/ShowChapter.php?ChapterID=23"],
+    researchNotes: ['Pre-add screen compared accepted scientific name and recorded aliases against AA exclusion register, MLRA Annexure 9, NEMBA 2020 List 10, Marine TOPS Notice 476/2017 and CITES Appendices valid from 5 March 2026. No exact listed-taxon or applicable higher-taxon match was identified. Giant clams (Tridacnidae), abalone (Haliotis) and queen conch (Strombus gigas) remain excluded and were not added. Negative screen is not legal clearance.'],
+    reviewedOn: '2026-12-30', status: 'Research candidate — not verified for stocking advice'
+  },
+  {
+    id: 'za-marine-astraea-tecta', commonName: "Astraea star snail", scientificName: 'Astraea tecta',
+    category: 'Snails and molluscs', subcategory: "Grazing snails", waterTypes: ['Marine'],
+    aliases: ["Astraea turbo snail","Star snail","Conehead snail"], summary: "Small marine herbivorous snail that grazes algae from established live rock and aquarium surfaces. It may struggle to right itself if overturned, so monitor its position.",
+    caution: 'Research-only candidate. Marine mollusc possession and keeping remain subject to South African Marine Living Resources Act Regulation 55(1) and written DFFE clarification. Do not collect from the sea or assume retail availability authorises home possession.',
+    sourceUrl: "https://www.liveaquaria.com/products/astraea-turbo-snail", batch: 64, references: ["https://www.liveaquaria.com/products/astraea-turbo-snail"],
+    researchNotes: ['Pre-add screen compared accepted scientific name and recorded aliases against AA exclusion register, MLRA Annexure 9, NEMBA 2020 List 10, Marine TOPS Notice 476/2017 and CITES Appendices valid from 5 March 2026. No exact listed-taxon or applicable higher-taxon match was identified. Giant clams (Tridacnidae), abalone (Haliotis) and queen conch (Strombus gigas) remain excluded and were not added. Negative screen is not legal clearance.'],
+    reviewedOn: '2026-12-30', status: 'Research candidate — not verified for stocking advice'
+  },
+  {
+    id: 'za-marine-tectus-fenestratus', commonName: "Turban snail", scientificName: 'Tectus fenestratus',
+    category: 'Snails and molluscs', subcategory: "Grazing snails", waterTypes: ['Marine'],
+    aliases: ["Windowed turban snail"], summary: "Marine algae-grazing snail found in the aquarium trade. It grazes film algae and diatoms on rock and glass and can right itself more readily than some Astraea snails.",
+    caution: 'Research-only candidate. Marine mollusc possession and keeping remain subject to South African Marine Living Resources Act Regulation 55(1) and written DFFE clarification. Do not collect from the sea or assume retail availability authorises home possession.',
+    sourceUrl: "https://www.reef2reef.com/ams/choosing-cleanup-crew-critters.107/", batch: 64, references: ["https://www.reef2reef.com/ams/choosing-cleanup-crew-critters.107/"],
+    researchNotes: ['Pre-add screen compared accepted scientific name and recorded aliases against AA exclusion register, MLRA Annexure 9, NEMBA 2020 List 10, Marine TOPS Notice 476/2017 and CITES Appendices valid from 5 March 2026. No exact listed-taxon or applicable higher-taxon match was identified. Giant clams (Tridacnidae), abalone (Haliotis) and queen conch (Strombus gigas) remain excluded and were not added. Negative screen is not legal clearance.'],
+    reviewedOn: '2026-12-30', status: 'Research candidate — not verified for stocking advice'
+  },
+  {
+    id: 'za-marine-trochus-histrio', commonName: "Banded trochus snail", scientificName: 'Trochus histrio',
+    category: 'Snails and molluscs', subcategory: "Grazing snails", waterTypes: ['Marine'],
+    aliases: ["Histrio trochus"], summary: "Indo-Pacific marine grazing snail offered for reef aquaria. Trochus snails graze algae and may reproduce in established home aquaria; confirm the exact species because trade labels often use Trochus sp.",
+    caution: 'Research-only candidate. Marine mollusc possession and keeping remain subject to South African Marine Living Resources Act Regulation 55(1) and written DFFE clarification. Do not collect from the sea or assume retail availability authorises home possession.',
+    sourceUrl: "https://www.practicalfishkeeping.co.uk/features/keeping-turbo-and-friends/", batch: 64, references: ["https://www.practicalfishkeeping.co.uk/features/keeping-turbo-and-friends/"],
+    researchNotes: ['Pre-add screen compared accepted scientific name and recorded aliases against AA exclusion register, MLRA Annexure 9, NEMBA 2020 List 10, Marine TOPS Notice 476/2017 and CITES Appendices valid from 5 March 2026. No exact listed-taxon or applicable higher-taxon match was identified. Giant clams (Tridacnidae), abalone (Haliotis) and queen conch (Strombus gigas) remain excluded and were not added. Negative screen is not legal clearance.'],
+    reviewedOn: '2026-12-30', status: 'Research candidate — not verified for stocking advice'
+  },
+  {
+    id: 'za-marine-turbo-castanea', commonName: "Chestnut turbo snail", scientificName: 'Turbo castanea',
+    category: 'Snails and molluscs', subcategory: "Grazing snails", waterTypes: ['Marine'],
+    aliases: ["Chestnut turban snail","Orange turbo snail"], summary: "Marine grazing snail that consumes film algae and detritus. It is smaller than some commonly traded Turbo species and may be less likely to disturb aquascaping.",
+    caution: 'Research-only candidate. Marine mollusc possession and keeping remain subject to South African Marine Living Resources Act Regulation 55(1) and written DFFE clarification. Do not collect from the sea or assume retail availability authorises home possession.',
+    sourceUrl: "https://www.qualitymarine.com/news/the-scoop-on-snails/", batch: 64, references: ["https://www.qualitymarine.com/news/the-scoop-on-snails/"],
+    researchNotes: ['Pre-add screen compared accepted scientific name and recorded aliases against AA exclusion register, MLRA Annexure 9, NEMBA 2020 List 10, Marine TOPS Notice 476/2017 and CITES Appendices valid from 5 March 2026. No exact listed-taxon or applicable higher-taxon match was identified. Giant clams (Tridacnidae), abalone (Haliotis) and queen conch (Strombus gigas) remain excluded and were not added. Negative screen is not legal clearance.'],
+    reviewedOn: '2026-12-30', status: 'Research candidate — not verified for stocking advice'
+  },
+  {
+    id: 'za-marine-cerithium-litteratum', commonName: "Lettered cerith snail", scientificName: 'Cerithium litteratum',
+    category: 'Snails and molluscs', subcategory: "Sand and detritus snails", waterTypes: ['Marine'],
+    aliases: ["Lettered cerith","Cerith snail"], summary: "Marine cerith snail that grazes films and detritus and may burrow through sandy substrate. Exact identification matters because cerith snails differ in adult size and feeding habits.",
+    caution: 'Research-only candidate. Marine mollusc possession and keeping remain subject to South African Marine Living Resources Act Regulation 55(1) and written DFFE clarification. Do not collect from the sea or assume retail availability authorises home possession.',
+    sourceUrl: "https://www.practicalfishkeeping.co.uk/features/keeping-turbo-and-friends/", batch: 64, references: ["https://www.practicalfishkeeping.co.uk/features/keeping-turbo-and-friends/"],
+    researchNotes: ['Pre-add screen compared accepted scientific name and recorded aliases against AA exclusion register, MLRA Annexure 9, NEMBA 2020 List 10, Marine TOPS Notice 476/2017 and CITES Appendices valid from 5 March 2026. No exact listed-taxon or applicable higher-taxon match was identified. Giant clams (Tridacnidae), abalone (Haliotis) and queen conch (Strombus gigas) remain excluded and were not added. Negative screen is not legal clearance.'],
     reviewedOn: '2026-12-30', status: 'Research candidate — not verified for stocking advice'
   }
 ];
