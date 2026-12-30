@@ -2225,3 +2225,14 @@ Catalogue entries 151–180 have undergone an initial Feeding evidence inventory
 - Removed Cambarellus diminutus from active research candidates and retained it in the legal hold register pending evidence of a section 65 permit or Notice 2 exemption.
 - Corrected the active invertebrate count to 63: 23 molluscs and 40 marine crustaceans. The separate freshwater crayfish is not included.
 - Evidence: DFFE 2020 Alien and Invasive Species Lists, Notice 1 and Notice 2; NEMBA section 65. Detailed correction in docs/SA_AQUARIUM_LEGAL_EXCLUSIONS.md and research/catalogue/marine-crustaceans-queue.md.
+
+
+## Tshwane aquarium-fish municipal status correction — 30 December 2026
+
+- Rechecked the City of Tshwane’s 2017 Health By-laws (LAN 1539) and the 2018 correction notice (LAN 1457) against the City’s current promulgated-by-laws register.
+- Section 1 defines “animal” using a closed list that does not name fish. “Pet” includes a domestic or other animal that may lawfully be kept, but this wording does not independently settle the legal status of aquarium fish.
+- The 2018 correction changes section 3(3) and section 5(c)–(d) limits for poultry, rabbits, birds, dogs and cats; it does not add fish to the definition.
+- Corrected the earlier legal-register conclusion from YES to NOT CHECKED YET pending written City confirmation. Applied the caution and official sources to freshwater, brackish and marine fish legal profiles. Added regression assertions.
+- No species were added or removed. No prohibited-list screening batch was run because this is a legal-note correction only.
+- Change is in PR to be opened from branch audit/tshwane-aquarium-status-2026-12-30. Tests, merge, deployment and live verification remain pending.
+- Sources: https://www.tshwane.gov.za/?page_id=7469; https://www.tshwane.gov.za/wp-admin/admin-ajax.php?wpfd_category_id=66&wpfd_file_id=40973; https://www.saflii.org/za/gaz/ZAGPPrGaz/2018/251.pdf.
