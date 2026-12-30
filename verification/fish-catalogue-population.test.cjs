@@ -56,6 +56,17 @@ test('unreviewed fish do not receive an assumed South African home-keeping clear
   assert.match(catalogueProfiles, /southAfricaStatus: 'NOT YET CHECKED/);
 });
 
+test('Limnophila sessiliflora is not mislabelled as a current NEMBA listing while import remains unverified', () => {
+  const plantSource = fs.readFileSync(path.join(root, 'src/data/plant-catalogue.ts'), 'utf8');
+  const start = plantSource.indexOf("id: 'limnophila-sessiliflora'");
+  const end = plantSource.indexOf("\n  },", start);
+  const record = plantSource.slice(start, end);
+  assert.match(record, /current 2020 NEMBA lists do not name Limnophila sessiliflora or its synonym Hottonia sessiliflora/);
+  assert.match(record, /NOT YET CHECKED — ADMIN-ONLY IMPORT \/ BIOSECURITY HOLD/);
+  assert.match(record, /not a current 2020 NEMBA listing/);
+  assert.ok(legalExclusions.includes('Import status: NOT YET CHECKED'));
+});
+
 test('all 40 freshwater plant records carry the completed 2026 CITES screen without clearing other laws', () => {
   const plantSource = fs.readFileSync(path.join(root, 'src/data/plant-catalogue.ts'), 'utf8');
   assert.equal((plantSource.match(/CITES Appendices I–III valid from 5 March 2026 were also checked/g) || []).length, 40);
