@@ -25,3 +25,20 @@ test('sync callback keeps GitHub OIDC restrictions and updates the correct photo
   assert.ok(edge.includes('.eq("photo_id",photoId)'));
   assert.ok(edge.includes('catalogue_image_overrides'));
 });
+
+
+test('admin catalogue uploader can add additional photos without replacing the main photo', () => {
+  const admin = fs.readFileSync('src/components/AdminPhotoUpload.tsx', 'utf8');
+  assert.ok(admin.includes("type UploadMode = 'additional' | 'replace'"));
+  assert.ok(admin.includes("setUploadMode('additional')"));
+  assert.ok(admin.includes("from('catalogue_fish_additional_photos').insert"));
+  assert.ok(admin.includes('The main photo has not been changed.'));
+  assert.ok(admin.includes('MAX_ADDITIONAL_PHOTOS = 5'));
+});
+
+test('AI-generated image uploads are prefilled with the owner-approved reuse permission', () => {
+  const admin = fs.readFileSync('src/components/AdminPhotoUpload.tsx', 'utf8');
+  assert.ok(admin.includes("Aquarium Adventures (AI-generated)"));
+  assert.ok(admin.includes('Reuse permission granted by Aquarium Adventures'));
+  assert.ok(admin.includes("setImageKind('ai_generated')"));
+});
