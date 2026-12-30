@@ -408,6 +408,19 @@ Source: City of Johannesburg Public Health By-laws, 2004, as amended by Notices 
 
 ## Municipal rules and unresolved provincial work
 
+## City of Cape Town municipal aquarium-keeping review — 30 December 2026
+
+The City of Cape Town Animal Keeping By-law, 2021 was promulgated in Provincial Gazette Extraordinary 8527 on 9 December 2021. It expressly includes fish and other aquatic animals in the definition of “animal”. It defines a “wild animal” as a live vertebrate or invertebrate of a non-domestic species, including an animal kept or born in captivity.
+
+- Section 28(1) says wild animals may not be kept on residential premises without prior approval from the relevant nature-conservation authorities and/or a permit from the City. On the wording of the by-law, a non-domestic aquarium fish may therefore need a permit even if it was bred in captivity.
+- Section 23 says a person may keep animals only if they can provide basic species-specific care and have the required conservation permits.
+- Section 29(1) uses broad wording requiring premises used in connection with keeping animals and poultry to operate under a City permit. Section 29(2) lists specific residential animals requiring permits but does not name fish. The City’s published animal-permit application page lists dogs, cats, poultry, horses and livestock, but does not explain an aquarium-fish application route.
+- The City’s pet guidance lists fish among pets and says pets must be registered. However, the published registration/application instructions do not explain how fish are registered. Do not state that aquarium-fish registration is either definitely required or definitely unnecessary until the City confirms the process.
+
+**Working result:** for non-domestic aquarium fish on residential premises, show **PERMIT NEEDED — CITY CONFIRMATION REQUIRED** based on section 28(1). Keep the exact scope open for domesticated fish and for the section 29 premises-permit wording. Registration status remains **NOT YET CHECKED**. Do not interpret the City’s general “fish are pets” guidance as overriding section 28.
+
+Sources: City of Cape Town Animal Keeping By-law, 2021, Provincial Gazette Extraordinary 8527, definitions and sections 23, 28–29: https://www.capetown.gov.za/media/iqiecw0i/animals-by-law-2010.pdf; City pet guidance: https://www.capetown.gov.za/family-and-home/safety-in-the-home/animal-safety-in-the-home/pet-health-and-safety-in-the-home; City animal permit guidance: https://www.capetown.gov.za/city-connect/apply/licences-and-permits/business-and-trade/apply-to-keep-animals/.
+
 ## City of Tshwane municipal aquarium-keeping review — 30 December 2026
 
 The City of Tshwane Health By-laws Relating to the Keeping of Animals, Birds and Poultry (LAN 1539, 4 October 2017) were checked against private aquarium keeping.
@@ -419,6 +432,12 @@ The City of Tshwane Health By-laws Relating to the Keeping of Animals, Birds and
 - This is a Tshwane-only finding. It does not apply to Ekurhuleni, Johannesburg or other Gauteng municipalities. National and provincial species restrictions still apply.
 
 Source: City of Tshwane Health By-laws Relating to the Keeping of Animals, Birds and Poultry, LAN 1539, 4 October 2017, sections 1–3 and 5: https://www.tshwane.gov.za/wp-admin/admin-ajax.php?wpfd_category_id=66&wpfd_file_id=40973.
+
+## eThekwini municipal aquarium-keeping review — 30 December 2026
+
+The eThekwini Municipality’s official by-law register places the Animals By-law 2022 under **Draft By-laws**, not under approved by-laws. The draft must not be treated as current law. The approved Municipal Public Health By-law 2022 applies across the municipality and addresses public-health nuisances and hygiene; the provisions checked did not identify a fish-specific permit or blanket ban for a private home aquarium. The current municipal position for aquarium fish remains **NOT YET CHECKED** until the approved animal-keeping rules and any fish-specific policy are confirmed. National and provincial restrictions still apply.
+
+Sources: eThekwini official by-law register (Animals By-law 2022 listed under Draft By-laws): https://durban.gov.za/public_html/index.php/page/by-laws; Municipal Public Health By-law 2022, Provincial Gazette 2572, 20 July 2023: https://www.durban.gov.za/uploads/0000/6/2025/08/08/public-health-by-law-final-april-2022-for-pp.pdf.
 
 The City of Ekurhuleni’s Public Health By-laws and Police Services By-laws contain controls for animal keeping and certain wild or dangerous animals. The City’s Keeping Livestock policy defines “wild animal” as excluding fish. The reviewed municipal texts do not establish a blanket ban on ordinary aquarium fish in Germiston, so no such ban has been inferred. Aquatic amphibians are included in the legal-audit scope. The axolotl (*Ambystoma mexicanum*) is specifically retained as an audit candidate and must not be excluded merely because a permit may be required. No axolotl record was found in the current repository catalogue search, so this is not a claim that it has already been added to the active catalogue.
 
