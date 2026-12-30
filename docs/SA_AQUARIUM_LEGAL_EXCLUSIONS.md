@@ -1,0 +1,86 @@
+# South African aquarium legal exclusions
+
+Last reviewed: 30 December 2026
+
+This register records organisms excluded from the **active Aquarium Adventures catalogue** after screening against the official South African national schedules checked for this review. It is an implementation record, not a legal opinion. Provincial and municipal rules, permit conditions, CITES requirements and future Gazette amendments may add restrictions.
+
+## Decision rule
+
+- For listed invasive animals, retain a record when the applicable national schedule expressly exempts **possession**, even if buying, selling, moving, breeding or release is prohibited. Do not imply that the other restricted activities are lawful.
+- Remove Category 2 invasive animals where possession requires a permit and no relevant general possession exemption applies.
+- Remove TOPS species where possession is prohibited for ordinary private keeping and the stated exceptions are limited to scientific, conservation, management, rehabilitation, sanctuary or registered exhibition purposes.
+- For live aquarium plants, possession exemptions do not authorise growing, breeding or propagation. A plant intended to be grown in an aquarium is therefore excluded when those activities are prohibited.
+- Where a broad taxonomic name or subspecies does not map securely to the legal listing, hold the record out of the active catalogue rather than assert that it is cleared.
+
+## Fish removed
+
+The following eight pipefish and seahorse records belong to family Syngnathidae. The marine TOPS schedule prohibits possession or physical control except for its specified scientific, conservation, management, rehabilitation and facility exceptions. Ordinary private aquarium possession is not one of those exceptions.
+
+- Gulf Pipefish — *Syngnathus scovelli* — `syngnathus-scovelli`
+- Short-tailed Pipefish — *Microphis brachyurus* — `microphis-brachyurus`
+- Longsnout Pipefish — *Syngnathus temminckii* — `syngnathus-temminckii`
+- Belly Pipefish — *Hippichthys heptagonus* — `hippichthys-heptagonus`
+- Bellybarred Pipefish — *Hippichthys spicifer* — `hippichthys-spicifer`
+- River Pipefish — *Syngnathus watermeyeri* — `syngnathus-watermeyeri`
+- Knysna Seahorse — *Hippocampus capensis* — `hippocampus-capensis`
+- Beady Pipefish — *Hippichthys penicillus* — `hippichthys-penicillus`
+
+Also removed:
+
+- Giant Grouper — *Epinephelus lanceolatus* — `epinephelus-lanceolatus`. The 2017 marine TOPS schedule prohibits ordinary private possession; its exceptions are limited to specified scientific, conservation, management, rehabilitation and facility purposes.
+- Eastern Cape Kurper — *Sandelia bainsii* — `sandelia-bainsii`. The 2023 freshwater threatened/protected species schedule restricts possession, with exceptions that do not cover an ordinary home aquarium.
+
+## Other animal removed
+
+- Smooth Marron — *Cherax cainii* — `cherax-cainii`. Listed as Category 2 in the national freshwater invertebrate invasive-species schedule; possession is permit-required and no general private-possession exemption is specified.
+
+Other listed crayfish for which possession is expressly exempted were **not** removed solely because trade, movement, breeding or release is restricted. Their profiles must not imply those other activities are lawful.
+
+## Live aquarium plants excluded
+
+The following records are excluded from the active plant catalogue because the national invasive-species schedule prohibits growing or propagating the listed plants. Some catalogue names are synonyms of the Gazette names.
+
+### Listed taxa and synonym-mapped records
+
+- Fanwort — *Cabomba caroliniana* — `cabomba-caroliniana`
+- Dense Waterweed — *Egeria densa* (listed as *Elodea densa*) — `egeria-densa`
+- Water Hyacinth — *Pontederia crassipes* (listed as *Eichhornia crassipes*) — `eichhornia-crassipes`
+- Canadian Waterweed — *Elodea canadensis* — `elodea-canadensis`
+- Pygmy Chain Sword — *Helanthium tenellum* (listed under the former name *Echinodorus tenellus*) — `helanthium-tenellum`
+- Hydrilla — *Hydrilla verticillata* — `hydrilla-verticillata`
+- Parrot’s Feather — *Myriophyllum aquaticum* — `myriophyllum-aquaticum`
+- Eurasian Watermilfoil — *Myriophyllum spicatum* — `myriophyllum-spicatum`
+- Yellow Water-lily — *Nuphar lutea* — `nuphar-lutea`
+- Mexican Water Lily — *Nymphaea mexicana* — `nymphaea-mexicana`
+- Floating Heart — *Nymphoides peltata* — `nymphoides-peltata`
+- Water Lettuce — *Pistia stratiotes* — `pistia-stratiotes`
+- Pickerelweed — *Pontederia cordata* — `pontederia-cordata`
+- Delta Arrowhead — *Sagittaria platyphylla* — `sagittaria-platyphylla`
+- Water Fern — *Azolla filiculoides* — `azolla-filiculoides`
+- Feathered Mosquito Fern — *Azolla pinnata* — `azolla-pinnata`
+- Water Spangles — *Salvinia minima* — `salvinia-minima`
+
+### Conservative taxonomic/legal holds
+
+These records are also withheld, but are **not individually asserted to be prohibited**. The Gazette lists particular *Azolla* taxa/subspecies and uses a broad Salvinaceae/Salvinia common-name description. The catalogue records do not resolve those identities precisely enough to publish them as legally cleared.
+
+- Carolina Mosquito Fern — *Azolla caroliniana* — `azolla-caroliniana`
+- Mexican Mosquito Fern — *Azolla mexicana* — `azolla-mexicana`
+- Floating Watermoss — *Salvinia natans* — `salvinia-natans`
+- Giant Salvinia — *Salvinia molesta* — `salvinia-molesta`
+- Cupped Salvinia — *Salvinia cucullata* — `salvinia-cucullata`
+- Eared Salvinia — *Salvinia auriculata* — `salvinia-auriculata`
+- Oblong Salvinia — *Salvinia oblongifolia* — `salvinia-oblongifolia`
+- Round-leaved Salvinia — *Salvinia rotundifolia* — `salvinia-rotundifolia`
+- Cupped Salvinia form — *Salvinia cucullata* — `salvinia-cucullata-var`
+
+## Sources checked
+
+- NEMBA Alien and Invasive Species Lists, Government Gazette 43726 (18 September 2020), including the category/permit matrix, invasive freshwater fish and invertebrate lists, and invasive plant list: https://www.dffe.gov.za/sites/default/files/legislations/nemba_invasivespecieslist_g43726gon1003.pdf
+- NEMBA list of terrestrial and freshwater threatened/protected species, Government Gazette 47984 (3 February 2023): https://www.dffe.gov.za/sites/default/files/legislation/2023-09/nemba_topsregulationsfreshwaterspecieslist_g47984gon3012.pdf
+- NEMBA marine threatened/protected species list, Government Gazette 40875 (30 May 2017): https://www.dffe.gov.za/sites/default/files/legislations/nemba_tops.listofmarinespecies_g40875gon476.pdf
+- DFFE TOPS permit guidance: https://www.dffe.gov.za/bc_permit_tops
+
+## Remaining work
+
+This is a targeted removal pass against the national invasive-species and TOPS schedules above. It does not certify every remaining species against every provincial conservation rule, municipal by-law, CITES listing, import condition or permit-specific restriction. The remaining catalogue still requires a full cross-check against those additional rules before it can be described as completely legally cleared.
