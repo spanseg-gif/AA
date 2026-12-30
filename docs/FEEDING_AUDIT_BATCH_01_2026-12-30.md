@@ -33,7 +33,11 @@ The first 30 catalogue entries contain **19 connected species-specific diet/feed
 | 19 | Agassiz's dwarf cichlid — `apistogramma-agassizii` | Carnivorous, feeding mainly on benthic invertebrates; Artemia, Daphnia, chironomid larvae and suitable sinking prepared foods. | Natural diet and suitable foods present; frequency, portions, food preparation, breeding/recovery and access remain open. |
 | 20 | Altum angelfish — `pterophyllum-altum` | Wild-caught fish may initially need live foods before transition to frozen/prepared foods. | Feeding-transition note present; natural diet detail, frequency, portions, food variety and management need further evidence. |
 
-### No species-specific Feeding notes located (11)
+### Orphaned Feeding profile — identity mapping issue (1)
+
+- Banded archerfish — catalogue inventory ID `toxotes-jaculator`; researched profile key `toxotes-jaculatrix`. The profile contains species-specific feeding evidence but is not connected to the canonical inventory row. Resolve the key mismatch before marking this fish audited.
+
+### No species-specific Feeding notes located (10)
 
 These records retain the nine-heading template, but the initial research-profile source scan found no species-specific Feeding note under their canonical inventory IDs. They remain unresolved; this is not evidence that the fish do not eat or that a generic diet is appropriate.
 
