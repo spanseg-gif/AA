@@ -1385,6 +1385,8 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Sparkling Gourami** — *Trichopsis pumila* · Gouramis · Freshwater · `trichopsis-pumila`
 - **Keyhole Cichlid** — *Cleithracara maronii* · Cichlids · Freshwater · `cleithracara-maronii`
 
+- **Gold Ring Danio** — *Danio tinwini* · Danios · Freshwater · `danio-tinwini`
+
 ## Verification status
 
 - Source inventory and identity deduplication: Completed in GitHub source.

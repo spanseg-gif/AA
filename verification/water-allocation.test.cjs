@@ -14,6 +14,7 @@ const marineBatch02 = fs.readFileSync(path.join(root, 'src/data/marine-fish-rese
 const profileAggregator = fs.readFileSync(path.join(root, 'src/data/fish-research-profiles.ts'), 'utf8');
 const catalogueResearch = fs.readFileSync(path.join(root, 'src/data/catalogue-research.ts'), 'utf8');
 const freshwaterFishBatch84 = fs.readFileSync(path.join(root, 'src/data/freshwater-fish-research-candidates-84.ts'), 'utf8');
+const freshwaterFishBatch90 = fs.readFileSync(path.join(root, 'src/data/freshwater-fish-research-candidates-90.ts'), 'utf8');
 const taxonomy = fs.readFileSync(path.join(root, 'src/domain/taxonomy.ts'), 'utf8');
 const legalExclusions = fs.readFileSync(path.join(root, 'docs/SA_AQUARIUM_LEGAL_EXCLUSIONS.md'), 'utf8');
 const marineQueue = fs.readFileSync(path.join(root, 'research/catalogue/marine-crustaceans-queue.md'), 'utf8');
@@ -32,28 +33,28 @@ const entries = [...section.matchAll(pattern)].map(match => ({
   waterTypes: match[4] === 'Water type to confirm' ? [] : match[4].split(', '),
 }));
 
-test('all 897 canonical fish have one unique ID and a recorded water allocation', () => {
-  assert.equal(entries.length, 897);
-  assert.equal(new Set(entries.map(entry => entry.id)).size, 897);
+test('all 898 canonical fish have one unique ID and a recorded water allocation', () => {
+  assert.equal(entries.length, 898);
+  assert.equal(new Set(entries.map(entry => entry.id)).size, 898);
   assert.equal(entries.filter(entry => entry.waterTypes.length === 0).length, 0);
   assert.equal(entries.filter(entry => entry.water === 'Water type to confirm').length, 0);
   assert.match(catalogue, /waterTypes: entry\.waterTypes/);
   assert.match(catalogue, /waterTypeAssignmentPending: entry\.waterTypes\.length === 0/);
 });
 
-test('current overlapping water-type totals reconcile to the 897-fish inventory', () => {
+test('current overlapping water-type totals reconcile to the 898-fish inventory', () => {
   const count = type => entries.filter(entry => entry.waterTypes.includes(type)).length;
-  assert.equal(count('Freshwater'), 826);
+  assert.equal(count('Freshwater'), 827);
   assert.equal(count('Brackish'), 127);
   assert.equal(count('Marine'), 103);
   const memberships = entries.reduce((sum, entry) => sum + entry.waterTypes.length, 0);
-  assert.equal(memberships, 1056);
+  assert.equal(memberships, 1057);
   assert.ok(memberships > entries.length, 'Overlapping habitat assignments must not be summed as unique fish');
 });
 
 test('allocation combinations include 29 marine-only fish after Marine Batch 02', () => {
   const count = value => entries.filter(entry => entry.water === value).length;
-  assert.equal(count('Freshwater'), 741);
+  assert.equal(count('Freshwater'), 742);
   assert.equal(count('Brackish'), 9);
   assert.equal(count('Marine'), 29);
   assert.equal(count('Freshwater, Brackish'), 44);
@@ -83,6 +84,18 @@ test('Freshwater research batches 84, 87 and 88 are registered once as Freshwate
   }
   assert.match(freshwaterFishBatch84, /List 7/);
   assert.match(freshwaterFishBatch84, /Notice 2/);
+});
+
+
+test('Freshwater Gold Ring Danio batch 90 is one screened Freshwater research candidate', () => {
+  const id = 'danio-tinwini';
+  assert.equal(entries.filter(entry => entry.id === id).length, 1, 'Gold Ring Danio must have exactly one canonical fish row');
+  assert.equal(entries.find(entry => entry.id === id).water, 'Freshwater', 'Gold Ring Danio must be Freshwater-only');
+  assert.ok(freshwaterFishBatch90.includes("id:'" + id + "'"), 'Batch 90 source record must be present');
+  assert.ok(catalogueResearch.includes("FRESHWATER_FISH_RESEARCH_CANDIDATES_90"), 'Batch 90 must be connected to the active research-candidate read model');
+  assert.match(freshwaterFishBatch90, /NEMBA 2020 List 7/);
+  assert.match(freshwaterFishBatch90, /2007 TOPS/);
+  assert.match(freshwaterFishBatch90, /NOT YET CHECKED/);
 });
 
 test('Brackish Batch 14 researches nine unique identities, enriches four existing records and assigns attributed image candidates', () => {
