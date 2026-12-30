@@ -1601,4 +1601,4 @@ Six additional marine crustacean candidates were screened before insertion: *Cal
 - **Marine ornamental imports:** DFFE's current guidance requires a Fisheries Management import permit for marine ornamental specimens intended for aquarium display, including hobbyist aquaria. Any CITES or TOPS permit is additional if a species is listed.
 - **Home keeping:** remains NOT CHECKED YET pending written DFFE clarification of MLRA Regulation 55(1) for marine invertebrates. Collection, domestic trade, provincial movement, municipal rules and lawful source remain separate checks.
 
-Full evidence: `research/catalogue/marine-crustaceans-batch-04.md`.
+Full evidence: `research/catalogue/marine-crustaceans-batch-04.md`. Official DFFE import guidance: https://www.dffe.gov.za/fim_rightspermit_importsexports.
