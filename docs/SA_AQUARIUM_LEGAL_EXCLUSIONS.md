@@ -47,7 +47,7 @@ The initial 34-candidate snapshot (24 molluscs and 10 crustaceans) was compared 
 
 For these four, national possession exemptions for already-held specimens do not authorise import, breeding/propagation, movement, sale, purchase or other acquisition. Their names remain in this legal register for audit history only; they are not active aquarium candidates.
 
-Smooth Marron — *Cherax cainii* — remains separately excluded because it is Category 2 and possession is permit-controlled. The current active invertebrate candidate set is now 59 records: 24 molluscs, 34 marine crustaceans and one provisional freshwater crayfish (*Cambarellus diminutus*).
+Smooth Marron — *Cherax cainii* — remains separately excluded because it is Category 2 and possession is permit-controlled. The current active invertebrate candidate set is now 58 records: 23 molluscs, 34 marine crustaceans and one provisional freshwater crayfish (*Cambarellus diminutus*).
 
 ### Marine crustaceans — 34-candidate legal screen
 
