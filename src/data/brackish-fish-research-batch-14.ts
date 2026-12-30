@@ -183,26 +183,6 @@ export const BRACKISH_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfile
       { label: 'Wikimedia Commons — Datnioides undecimradiatus image', url: 'https://commons.wikimedia.org/wiki/File:Datnioides_undecimradiatus_(Roberts_%26_Kottelat,_1994).jpg' }
     ]
   }, feeding('Predatory foods; species-specific captive dietary ratios and prepared-food acceptance are not established.', 'Offer only appropriate meaty foods in a specialist setting; monitor actual intake and water quality.', 'Small fish and invertebrates are potential prey; no ordinary community compatibility is supported.')),
-  'epinephelus-lanceolatus': profile({
-    id: 'epinephelus-lanceolatus', reviewedOn: '2026-12-29',
-    identification: 'Giant Grouper — Epinephelus lanceolatus (Bloch, 1790), family Epinephelidae. Also known as Queensland groper. This is a valid species, not a generic grouper trade label.',
-    adultSizeAndFootprint: 'FishBase records up to 270 cm total length and 400 kg. This is a very large, long-lived marine predator; no home-aquarium minimum can be responsibly recommended.',
-    originAndHabitat: 'Indo-Pacific from the Red Sea to Algoa Bay, South Africa, and eastward into the Pacific. Reef-associated, recorded in marine and brackish environments from shallow water to deep reef habitats. Juveniles use coastal and estuarine areas; adults are associated with reefs.',
-    waterAndStability: 'Marine and brackish natural occurrence is recorded. This does not mean a juvenile should be maintained in arbitrary low salinity. A captive salinity-transition protocol and species-specific aquarium chemistry range were not verified.',
-    flowOxygenSubstrate: 'Large reef-associated fish needing extraordinary volume, strong life-support filtration, high oxygen and secure open swimming space. No ordinary domestic aquarium footprint is suitable for adult growth.',
-    socialBehaviour: 'Large ambush predator; adult size and prey capacity make small tankmates unsafe. Captive conspecific social arrangements are not appropriate for ordinary home aquariums.',
-    dietAndHealth: 'FishBase records prey including spiny lobsters, fishes (including small sharks and rays), juvenile sea turtles and other crustaceans. In South African estuaries, mud crab (Scylla serrata) is reported as a main prey item. Large individuals may be ciguatoxic; this is a human food-safety warning, not an aquarium disease.',
-    lifespanGrowthSourcing: 'Maximum size up to 270 cm TL, common length about 190 cm and maximum published weight 400 kg. FishBase lists the global IUCN category as Data Deficient (assessed 18 November 2016) and reports very high fishing vulnerability. Captive lifespan and growth curves are not established; verify sourcing and conservation rules.',
-    breeding: 'Oviparous with pelagic spawning in marine habitats; detailed species-specific captive egg, larval and juvenile protocols were not verified for aquarium hobby use.',
-    communitySuitability: { verdict: 'No', reason: 'The adult can reach 2.7 m and 400 kg. It is wholly unsuitable for a home aquarium or ordinary community stocking. The estuarine/brackish juvenile phase must not be mistaken for a small brackish aquarium fish.' },
-    southAfricaLegal: legal,
-    unresolved: ['Verify current IUCN conservation assessment and population trend.', 'Confirm life-stage-specific use of estuaries and freshwater reaches.', 'No realistic home-aquarium footprint or captive growth plan exists.', 'Verify sourcing, trade controls and South African legal requirements.', 'Find detailed captive breeding and larval-rearing evidence.'],
-    sources: [
-      { label: 'FishBase Field Guide — Giant Grouper', url: 'https://www.fishbase.org/FieldGuide/FieldGuideSummary.php?c_code=608&genusname=Epinephelus&pda=1&print=&speciesname=lanceolatus' },
-      { label: 'FishBase species summary — Giant Grouper', url: 'https://www.fishbase.org/summary/Epinephelus-lanceolatus' },
-      { label: 'Wikimedia Commons — Giant Grouper photograph', url: 'https://commons.wikimedia.org/wiki/File:Epinephelus-lanceolatus.jpg' }
-    ]
-  }, feeding('Fish and larger invertebrates are natural prey. Captive feeding is not appropriate to specify for a home aquarium.', 'Large ambush predator; do not offer small ornamental fish as tankmates or feeder fish as an unbalanced staple.', 'Small fish and crustaceans are prey. No community aquarium arrangement is suitable.')),
   'megalops-atlanticus': profile({
     id: 'megalops-atlanticus', reviewedOn: '2026-12-29',
     identification: 'Atlantic Tarpon — Megalops atlanticus Valenciennes, 1847, family Megalopidae. Also called Tarpon or Grand-écaille. Do not confuse it with Indo-Pacific Tarpon (Megalops cyprinoides), a separate species already researched in Batch 01.',
