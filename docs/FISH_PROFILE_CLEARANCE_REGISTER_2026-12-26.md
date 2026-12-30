@@ -101,7 +101,6 @@ Ten existing freshwater cichlid entries now have species-level research connecte
 - **Dacrya acara** — *Guianacara dacrya* · `guianacara-dacrya`
 - **Dewindti cichlid** — *Aulonocranus dewindti* · `aulonocranus-dewindti`
 - **Roman-nose angelfish** — *Pterophyllum leopoldi* · `pterophyllum-leopoldi`
-- **Eastern Cape kurper** — *Sandelia bainsii* · `sandelia-bainsii`
 
 All ten existing IDs were confirmed in the register before profile application. Each profile contains identity, adult size, distribution/habitat, researched water information, aquarium layout, behaviour, compatibility assessment, breeding, health/sourcing cautions, unresolved questions and the ten distinct Feeding fields. References are consolidated at the bottom of each profile. Where evidence is limited, numeric values and compatibility remain explicitly unresolved rather than inferred.
 
@@ -506,7 +505,6 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Dacrya acara** — *Guianacara dacrya* · Cichlids · Freshwater · `guianacara-dacrya`
 - **Dewindti cichlid** — *Aulonocranus dewindti* · Cichlids · Freshwater · `aulonocranus-dewindti`
 - **Dwarf angelfish (Leopold's angelfish)** — *Pterophyllum leopoldi* · Cichlids · Freshwater · `pterophyllum-leopoldi`
-- **Eastern Cape kurper** — *Sandelia bainsii* · Cichlids · Freshwater · `sandelia-bainsii`
 - **Freshwater angelfish** — *Pterophyllum scalare* · Cichlids · Freshwater · `pterophyllum-scalare`
 - **Gibberosa cichlid** — *Cyphotilapia gibberosa* · Cichlids · Freshwater · `cyphotilapia-gibberosa`
 - **Grant's peacock** — *Aulonocara stuartgranti* · Cichlids · Freshwater · `aulonocara-stuartgranti`
