@@ -252,6 +252,15 @@ const northernCapeNatureConservationActSource = {
   label: 'Northern Cape Nature Conservation Act 9 of 2009 — sections 41, 43–44, 55, 60, 72 and Schedules 5–6',
   url: 'https://media.lawlibrary.org.za/media/legislation/2656/source_file/ea991ff592566e7a/2009-9.pdf',
 };
+const freeStateFishRulesNotice = 'FREE STATE — Home keeping: NOT YET CHECKED against Regulation 12 of the Nature Conservation Regulations. If this exact fish is on the Department of Agriculture’s “Consolidated List for Freshwater Fish”, a permit is required to keep it in captivity, import it, sell it alive or release it. The original list was not located, and it has not been confirmed to be identical to current national NEMBA List 7. Section 28 separately requires a permit to import any live fish into the Province, sell live freshwater fish or release live fish into waters. Do not release aquarium fish.';
+const freeStateNatureConservationOrdinanceSource = {
+  label: 'Free State Nature Conservation Ordinance 8 of 1969 — section 28',
+  url: 'https://www.ekurhuleni.gov.za/wp-content/uploads/2021/10/blaw_emm_publichealth.pdf',
+};
+const freeStateNatureConservationRegulationsSource = {
+  label: 'Free State Nature Conservation Regulations — regulation 12',
+  url: 'https://invasives.org.za/wp-content/uploads/Ordinance-Free-State_Nature-Conservation-Regulations-1983.pdf',
+};
 const gautengLiveFishRulesNotice = 'GAUTENG — Home keeping: sections 79–81 of the Nature Conservation Ordinance 12 of 1983 do not create a general permit requirement to keep a lawfully sourced aquarium fish at home. Section 83 is a sourcing rule: do not receive or possess fish knowing, suspecting or lacking reasonable cause to believe it was caught lawfully; keep the seller receipt and source details, especially for wild-caught fish. Importing live fish into Gauteng requires a permit under section 81. Selling live freshwater fish requires a seller permit under section 80. Releasing live fish into waters requires a permit under section 79, except for returning a fish alive to the same waters where it was caught. No general within-Gauteng movement permit is stated in sections 79–83. Other species-specific and municipal rules may still apply.';
 const gautengNatureConservationOrdinanceSource = {
   label: 'Gauteng Nature Conservation Ordinance 12 of 1983 — sections 79–83',
@@ -532,10 +541,12 @@ const registeredFishRecords: CanonicalCatalogueRecord[] = fishRegisterEntries.ma
     ? northernCapeCommonCarpNotice
     : [northernCapeLiveFishPermitNotice, entry.scientificName === 'Tilapia sparrmanii' ? northernCapeBandedTilapiaTradeNote : ''].filter(Boolean).join(' ');
   const minimumSizeNote = marineMinimumSizeNotes[entry.id] || '';
-  const legalNoteText = [baseResearchProfile.southAfricaLegal, gautengLiveFishRulesNotice, limpopoLiveAquaticBiotaNotice, northernCapeNote, marineScopeNote, minimumSizeNote].filter(Boolean).join(' ');
+  const legalNoteText = [baseResearchProfile.southAfricaLegal, gautengLiveFishRulesNotice, freeStateFishRulesNotice, limpopoLiveAquaticBiotaNotice, northernCapeNote, marineScopeNote, minimumSizeNote].filter(Boolean).join(' ');
   const legalSources = [
     ...baseResearchProfile.sources,
     ...(!baseResearchProfile.sources.some(source => source.url === gautengNatureConservationOrdinanceSource.url) ? [gautengNatureConservationOrdinanceSource] : []),
+    ...(!baseResearchProfile.sources.some(source => source.url === freeStateNatureConservationOrdinanceSource.url) ? [freeStateNatureConservationOrdinanceSource] : []),
+    ...(!baseResearchProfile.sources.some(source => source.url === freeStateNatureConservationRegulationsSource.url) ? [freeStateNatureConservationRegulationsSource] : []),
     ...(!baseResearchProfile.sources.some(source => source.url === limpopoEnvironmentalManagementActSource.url) ? [limpopoEnvironmentalManagementActSource] : []),
     ...(!baseResearchProfile.sources.some(source => source.url === northernCapeNatureConservationActSource.url) ? [northernCapeNatureConservationActSource] : []),
     ...((marineScopeNote || minimumSizeNote) && !baseResearchProfile.sources.some(source => source.url === marineRegulationsSource.url) ? [marineRegulationsSource] : []),
