@@ -56,6 +56,13 @@ test('unreviewed fish do not receive an assumed South African home-keeping clear
   assert.match(catalogueProfiles, /southAfricaStatus: 'NOT YET CHECKED/);
 });
 
+test('Axolotl national invasive-list status is separate from its CITES and provincial permit rules', () => {
+  assert.ok(legalExclusions.includes('2020 NEMBA List 6 (National List of Invasive Amphibian Species)'));
+  assert.ok(legalExclusions.includes('no exact listing was found'));
+  assert.ok(legalExclusions.includes('*Ambystoma mexicanum* is listed in CITES Appendix II'));
+  assert.ok(legalExclusions.includes('No commencement notice was found in the accessible Gazette searches through 30 December 2026'));
+});
+
 test('Limnophila sessiliflora is not mislabelled as a current NEMBA listing while import remains unverified', () => {
   const plantSource = fs.readFileSync(path.join(root, 'src/data/plant-catalogue.ts'), 'utf8');
   const start = plantSource.indexOf("id: 'limnophila-sessiliflora'");
