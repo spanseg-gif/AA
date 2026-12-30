@@ -7,7 +7,7 @@
 
 ## Findings
 
-The first 30 catalogue entries contain **19 connected species-specific diet/feeding summaries**, **one orphaned Banded Archerfish profile under a mismatched ID**, and **10 entries with no species-specific Feeding notes found under their canonical inventory IDs**. The 19 connected summaries mostly describe natural diet and broad suitable food types. They do not, by themselves, establish all nine categories. These older `dietAndHealth` summaries were previously routed as Health text rather than Feeding content; the new app fallback now separates feeding sentences from health cautions, with live verification still pending. Adult/juvenile/fry frequency, breeding/recovery feeding, measured portions, food-size/preparation, nutritional rotation, and community feeding management remain incomplete or unverified for most of this group.
+The first 30 catalogue entries contain **20 connected species-specific diet/feeding summaries** and **10 entries with no species-specific Feeding notes found under their canonical inventory IDs**. The 19 connected summaries mostly describe natural diet and broad suitable food types. They do not, by themselves, establish all nine categories. These older `dietAndHealth` summaries were previously routed as Health text rather than Feeding content; the new app fallback now separates feeding sentences from health cautions, with live verification still pending. Adult/juvenile/fry frequency, breeding/recovery feeding, measured portions, food-size/preparation, nutritional rotation, and community feeding management remain incomplete or unverified for most of this group.
 
 ### Existing feeding evidence located (19)
 
@@ -32,10 +32,6 @@ The first 30 catalogue entries contain **19 connected species-specific diet/feed
 | 18 | African butterfly cichlid — `anomalochromis-thomasi` | Accepts quality cichlid pellets and varied live/frozen foods; natural feeding guild remains insufficiently researched. | Food types present; natural diet, frequency, portions and feeding management remain open. |
 | 19 | Agassiz's dwarf cichlid — `apistogramma-agassizii` | Carnivorous, feeding mainly on benthic invertebrates; Artemia, Daphnia, chironomid larvae and suitable sinking prepared foods. | Natural diet and suitable foods present; frequency, portions, food preparation, breeding/recovery and access remain open. |
 | 20 | Altum angelfish — `pterophyllum-altum` | Wild-caught fish may initially need live foods before transition to frozen/prepared foods. | Feeding-transition note present; natural diet detail, frequency, portions, food variety and management need further evidence. |
-
-### Orphaned Feeding profile — identity mapping issue (1)
-
-- Banded archerfish — catalogue inventory ID `toxotes-jaculator`; researched profile key `toxotes-jaculatrix`. The profile contains species-specific feeding evidence but is not connected to the canonical inventory row. Resolve the key mismatch before marking this fish audited.
 
 ### No species-specific Feeding notes located (10)
 
