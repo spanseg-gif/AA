@@ -1,8 +1,8 @@
 # Marine crustaceans research queue
 
-**Status — 30 December 2026:** 26 research-only marine crustacean entries have been reviewed across three passes. None is a completed care profile or legally cleared for private home keeping.
+**Status — 30 December 2026:** the repository now contains 13 marine crustacean records from batch 61, in addition to the six shrimp records enriched in batch 01 and the ten screened additions in batch 02. Three of the batch 61 records were added in this latest pass after legal screening; ten were already present and have now been retrospectively checked. All remain research candidates, not completed care profiles or legal clearance for private home keeping.
 
-## Batch 01 — six existing shrimp entries enriched
+## Batch 01 — existing marine shrimp enriched
 - Pacific cleaner shrimp — *Lysmata amboinensis*
 - Fire / blood shrimp — *Lysmata debelius*
 - Banded coral shrimp — *Stenopus hispidus*
@@ -26,30 +26,29 @@ Details: research/catalogue/marine-crustaceans-batch-01.md.
 
 Details and legal screening: research/catalogue/marine-crustaceans-batch-02.md.
 
-## Batch 03 — ten additional candidates screened before insertion
+## Batch 61 — thirteen marine candidates
+
+Existing records retrospectively checked; three additions were screened before insertion:
 - Electric blue hermit crab — *Calcinus elegans*
 - Debelius' reef lobster — *Enoplometopus debelius*
 - Red Hawaiian reef lobster — *Enoplometopus occidentalis*
 - Atlantic cleaner shrimp — *Lysmata grabhami*
-- Kuekenthal's cleaner shrimp — *Lysmata kuekenthali*
+- Kuekenthali cleaner shrimp — *Lysmata kuekenthali*
 - Pederson's cleaner shrimp — *Ancylomenes pedersoni*
 - Harlequin shrimp — *Hymenocera picta*
 - Durban dancing shrimp — *Rhynchocinetes durbanensis*
 - Common marble shrimp — *Saron marmoratus*
 - Blue boxer shrimp — *Stenopus tenuirostris*
+- Giant spotted hermit crab — *Dardanus megistos*
+- Anemone hermit crab — *Dardanus pedunculatus*
+- Golden coral shrimp — *Stenopus scutellatus*
 
-Details and legal screening: research/catalogue/marine-crustaceans-batch-03.md.
-
-## Held outside active catalogue
-
-- *Stenopus zanzibaricus*: taxonomic name accepted, but aquarium trade identification is confused with *Stenopus cf. zanzibaricus* and reliable species-specific captive evidence is inconsistent. Do not add until the exact identity can be verified.
+Details and legal reconciliation: research/catalogue/marine-crustaceans-batch-03.md.
 
 ## Legal status
 
-NEMBA List 10, MLRA Annexure 9, Marine TOPS Notice 476/2017 and current CITES Appendices were screened before batches 02 and 03 insertion. No exact prohibited-list or current CITES match was found for these candidates. This does not clear all other permits or municipal/provincial requirements.
-
-The MLRA Regulation 55(1) question remains open for marine invertebrates. Home keeping remains NOT CHECKED YET pending written DFFE clarification. Import, collection, domestic trade, provincial movement and municipal by-laws remain separate checks.
+NEMBA List 10, MLRA Annexure 9, Marine TOPS Notice 476/2017 and current CITES Appendices were checked for the 13 batch 61 names. No exact match was found. DFFE separately requires an import permit for marine ornamental specimens intended for aquarium display. Home keeping remains NOT CHECKED YET pending written DFFE clarification on MLRA Regulation 55(1).
 
 ## Next work
 
-Continue the remaining crustacean audit: other aquarium-relevant hermit crabs, reef lobsters outside Family Palinuridae, shrimp and stomatopods. Check duplicates and synonyms against all 26 current entries. Every new identity must pass extant-status, NEMBA List 10, Annexure 9, Marine TOPS, CITES and other applicable legal checks before insertion. Avoid Family Palinuridae rock lobsters, which are named in Annexure 9.
+Continue the marine crustacean inventory audit for other aquarium-relevant hermit crabs, crabs, shrimp, lobsters and stomatopods. Every new identity must pass duplicate, extant-status, NEMBA List 10, Annexure 9, Marine TOPS, CITES and other applicable legal checks before insertion. Avoid rock lobsters in Family Palinuridae, which are named in Annexure 9.
