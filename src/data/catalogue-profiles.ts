@@ -1152,7 +1152,21 @@ const CATALOGUE_DETAILED_PROFILES_SOURCE: Record<string, CatalogueDetailedProfil
     imageLicense: 'CC0 1.0',
     imageReviewedAt: '2026-12-28',
     imageNotes: 'Exact Cape zebra (Galaxias zebratus) photograph from Wikimedia Commons/iNaturalist, released under CC0 1.0. The file page preview was not independently accessible during this check; keep needs_review until live rendering is confirmed.',
-    imageStatus: 'needs_review'},
+    imageStatus: 'needs_review',
+    profile: {
+      ...blankDetailedProfile,
+      southAfricaStatus: 'EASTERN CAPE — REGIONAL PERMIT WARNING: Galaxias zebratus is listed in Schedule 1 of the Eastern Cape Environmental Conservation Act 13 of 2003 as an endangered wild animal. Section 103 requires a permit to catch or possess a listed fish; sections 108–109 regulate buying/selling and importing, exporting or transporting listed fish. Keep this entry for identification and care information, but do not imply ordinary permit-free possession or movement in the Eastern Cape. Verify current requirements with the provincial authority before keeping or moving it.'
+    }},
+  'sandelia-capensis': {
+    imageUrl: '',
+    imageSourceUrl: '',
+    imageCredit: '',
+    imageLicense: '',
+    imageStatus: 'no_match_found',
+    profile: {
+      ...blankDetailedProfile,
+      southAfricaStatus: 'EASTERN CAPE — REGIONAL PERMIT WARNING: Sandelia capensis is listed in Schedule 1 of the Eastern Cape Environmental Conservation Act 13 of 2003 as an endangered wild animal. Section 103 requires a permit to catch or possess a listed fish; sections 108–109 regulate buying/selling and importing, exporting or transporting listed fish. Keep this entry for identification and care information, but do not imply ordinary permit-free possession or movement in the Eastern Cape. Verify current requirements with the provincial authority before keeping or moving it.'
+    }},
   'pleco-l125': {
     imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Ancistrus.jpg',
     imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Ancistrus.jpg',
