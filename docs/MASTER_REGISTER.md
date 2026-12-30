@@ -2130,3 +2130,11 @@ Catalogue entries 151–180 have undergone an initial Feeding evidence inventory
 - Retained the MLRA Regulation 55(1) legal hold: ordinary home keeping remains NOT CHECKED YET pending DFFE clarification for imported, retail-sourced and captive-bred specimens.
 - Full evidence and unresolved fields: research/catalogue/marine-crustaceans-batch-01.md.
 - Next: pre-screen the remaining marine crustacean candidates (hermit crabs, other crabs, pistol shrimp and mantis shrimp) before adding any new catalogue identity.
+
+
+## Municipal aquarium-keeping audit expansion — 30 December 2026
+
+- Reviewed Mangaung's 2019 Keeping of Animals, Poultry and Bees By-law. Broad animal/pet definitions do not expressly classify fish; home-keeping status remains NOT CHECKED YET pending municipal interpretation.
+- Reviewed Nelson Mandela Bay's 2010 animal-keeping/public-nuisance by-law. Section 4 requires permission for animals excluding pets; “pet” means a tame household animal, but fish are not named. Home-keeping status remains NOT CHECKED YET pending classification.
+- Found a critical Buffalo City primary-law lead: the municipality's official by-law index lists a dedicated By-Law Relating to Aquarium, PN 93/2000, dated 3 April 2000, marked copy available for Greater East London. The text and current status/territorial application still need verification. The 2025/2026 IDP shows the proposed consolidated Municipal Health and Keeping of Animals by-law is still in public participation and is not treated as enacted.
+- No municipal status was upgraded to YES, NO or PERMIT NEEDED from ambiguous definitions. Detailed evidence and sources: docs/SA_AQUARIUM_LEGAL_EXCLUSIONS.md, “Additional municipal aquarium-keeping audits”.
