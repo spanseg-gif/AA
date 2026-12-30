@@ -185,7 +185,7 @@ The following eight other watermilfoils have an **Eastern Cape permit warning** 
 Other province-wide fish rules checked:
 - **Northern Cape:** a permit is needed to possess, import, export or transport live fish unless the exact species is in Schedule 6. A Schedule 6 fish is not automatically permitted: section 55 separately prohibits invasive species. The exact Schedule 6 status must be checked for each fish.
 - **Limpopo:** a permit or written exemption may be needed to bring in, move, buy, sell or give away live aquatic animals. This rule is not a general ban on keeping every fish at home. The current exemption list still needs an exact-species check.
-- **Free State:** rules cover bringing in live fish, selling live freshwater fish and releasing fish into waters. The provision checked is not a general ban on keeping an ordinary aquarium fish at home.
+- **Free State:** section 28 controls importing live fish, selling live freshwater fish and releasing fish into waters. Regulation 12 separately requires a permit to keep in captivity any prohibited fish on the Department of Agriculture’s Consolidated List for Freshwater Fish. The exact list was not located, so Free State home-keeping status remains **NOT YET CHECKED** for each fish until the list is verified.
 - **KwaZulu-Natal:** rules cover bringing in or taking out live fish and putting fish into natural waters. These rules do not, by themselves, prove that keeping every aquarium fish at home is banned.
 - **Gauteng and North West:** the fish provisions regulate importing live fish, selling live freshwater fish and releasing fish into waters; they do not create a general home-possession permit for lawfully sourced aquarium fish. Gauteng section 83 separately requires a reasonable basis to believe fish were caught lawfully. **Mpumalanga:** sections 62–64 similarly regulate release, sale and import, while its possession provision addresses fish suspected of unlawful capture.
 - **Western Cape:** buying, selling and moving some named live fish are restricted. Separate permit rules apply to certain protected local fish.
@@ -307,7 +307,7 @@ The North West Nature Conservation Ordinance 12 of 1983 has the same Schedule 10
 
 ## Other confirmed provincial fish rules
 
-- Free State: section 28 of Nature Conservation Ordinance 8 of 1969 requires permits to import live fish, sell live freshwater fish and release fish into waters. It does not create a general possession ban on ordinary aquarium fish.
+- Free State: section 28 of Nature Conservation Ordinance 8 of 1969 requires permits to import live fish, sell live freshwater fish and release fish into waters. Regulation 12 also requires a permit to keep in captivity any fish on the Department of Agriculture’s Consolidated List for Freshwater Fish. That exact list has not been located or confirmed to be the same as current national NEMBA List 7, so the Free State captivity status remains **NOT YET CHECKED** pending exact species matching.
 - Limpopo: section 57 of Environmental Management Act 7 of 2003 requires permits to import, convey within the Province, buy, sell, donate or receive live aquatic biota unless the taxon is on the MEC’s current exemption list. This is not a general possession ban on live fish; the current exemption notice must be checked for the exact taxon.
 - KwaZulu-Natal: section 139 of Nature Conservation Ordinance 15 of 1974 requires approval before stocking waters; section 151 requires a permit to import/export live fish and separately controls trout sales. Section 213C and Schedule 12A require permits to import/export listed fauna and flora.
 - Gauteng: sections 79–81 of Ordinance 12 of 1983 require permits to release live fish, sell live freshwater fish and import live fish. Section 83 addresses fish suspected of unlawful capture; it is not a blanket possession ban on lawfully held aquarium fish.
@@ -553,3 +553,33 @@ The Gauteng Nature Conservation Ordinance 12 of 1983, in the consolidated copy u
 The profile note now gives this distinction on all active fish profiles. The Ordinance copy located is updated through January 2006; later Gazette amendments or species-specific notices should still be checked before describing the entire Gauteng legal position as complete.
 
 Sources: Gauteng Nature Conservation Ordinance 12 of 1983, sections 79–83, consolidated copy updated through Provincial Gazette No. 22 dated 26 January 2006: https://laws.ewt.org.za/wp-content/uploads/2023/10/Gauteng_Nature_Conservation_Ordinance_12-of-1983.pdf; DFFE, Review of legislation governing aquaculture in South Africa (2013), Gauteng section: https://www.dffe.gov.za/sites/default/files/reports/research/fisheries/reviewlegislation_governingaquaculture2013.pdf.
+
+
+## Free State: prohibited fish list and aquatic-animal regulations — 30 December 2026
+
+The Free State Nature Conservation Ordinance 8 of 1969 and its Nature Conservation Regulations were checked together. This corrects the earlier incomplete note that looked only at section 28.
+
+### Regulation 12 — keeping prohibited fish in captivity
+
+Regulation 12 says that, without a permit, no person may import into the Province, keep in captivity, sell alive or release in any waters a prohibited fish species listed in the Department of Agriculture’s “Consolidated List for Freshwater Fish” (Directorate of Plant and Quality Control).
+
+- This means some fish may need a permit to be kept at home in the Free State, not only to be imported, sold or released.
+- The exact Department of Agriculture consolidated list referred to in Regulation 12 was not located in the public sources checked. The current national NEMBA List 7 is available, but we have not confirmed that it is identical to the older Department of Agriculture list.
+- The 856 active AA fish were checked against the current national NEMBA List 7; only Common Carp (*Cyprinus carpio*) matched. That does **not** clear the other fish under Regulation 12 until the Department of Agriculture list is confirmed.
+- Therefore, Free State home-keeping status under Regulation 12 is **NOT YET CHECKED** for every active fish until the exact referenced list is obtained or the provincial authority confirms that the current NEMBA list is the relevant list.
+
+### Section 28 — import, sale and release of live fish
+
+Section 28 separately requires a permit to import any live fish into the Free State, sell live freshwater fish or place/release live fish in any waters. It does not, by itself, create a general home-possession permit for fish that are not on the Regulation 12 prohibited list. The exception is for immediately returning a fish alive to the same waters where it was caught.
+
+### Regulation 14 — aquatic animals other than fish
+
+Regulation 14 requires a permit to import into the Province, sell alive or place/release in any waters an aquatic animal other than a fish. It does not list simple home possession as a separate activity. This applies to the aquarium invertebrate candidates as aquatic animals, while other national and provincial restrictions still need to be checked.
+
+### App changes
+
+- All 856 fish profiles now state that Free State captivity status is **NOT YET CHECKED** against the Regulation 12 list, and separately explain the section 28 import, seller and release permits.
+- Aquarium invertebrate research profiles carry the Regulation 14 import, sale and release warning.
+- Aquatic plants remain covered by the separate section 29 and Schedule 5 review already recorded above.
+
+Sources: Free State Nature Conservation Ordinance 8 of 1969, section 28: https://laws.ewt.org.za/wp-content/uploads/2023/10/Free-State-Nature-Conservation-Ordinance-8-of-1969.pdf; Free State Nature Conservation Regulations, regulation 12 and regulation 14: https://invasives.org.za/wp-content/uploads/Ordinance-Free-State_Nature-Conservation-Regulations-1983.pdf; national NEMBA List 7 (2020), for comparison only: https://www.dffe.gov.za/sites/default/files/gazetted_notices/nemba_invasivespecieslist_g43726gon1003.pdf.
