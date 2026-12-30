@@ -1841,3 +1841,8 @@ Catalogue entries 61–90 (Corydoradinae/Corydoras group) have been checked. All
 ## Feeding audit restart — Batch 04 coverage scan — 30 December 2026
 
 Catalogue entries 91–120 have undergone an initial Feeding evidence inventory: 16 Corydoradinae have shared group guidance only, five fish have species-specific Feeding evidence, one unidentified Brachygobius has an intentionally unresolved diet, and eight entries have no species-specific Feeding profile located. None is declared fully audited. Details: `docs/FEEDING_AUDIT_BATCH_04_2026-12-30.md`. Continue with entries 121–150.
+
+
+## Feeding audit restart — Batch 05 coverage scan — 30 December 2026
+
+Catalogue entries 121–150 have undergone an initial Feeding evidence inventory: 12 profiles contain species-specific feeding information, one Api-api betta has an explicitly unresolved diet, and 17 have no species-specific Feeding profile located. None is declared fully audited. Details: `docs/FEEDING_AUDIT_BATCH_05_2026-12-30.md`. Continue with entries 151–180.
