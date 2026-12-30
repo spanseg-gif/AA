@@ -317,6 +317,21 @@ const easternCapeEnvironmentalConservationActSource = {
   label: 'Eastern Cape Environmental Conservation Act 13 of 2003 — sections 101, 103, 108–110 and Schedule 1',
   url: 'https://docs.eclegislature.gov.za/documents/provincial_acts/Eastern_Cape_Environmental_Conservation_Act.pdf',
 };
+const kwaZuluNatalNatureConservationOrdinanceSource = {
+  label: 'KwaZulu-Natal Nature Conservation Ordinance 15 of 1974 — sections 139 and 151',
+  url: 'https://invasives.org.za/wp-content/uploads/KwaZulu-Natal_Conservation_Ordinance_17_June_1994.pdf',
+};
+const mpumalangaNatureConservationActSource = {
+  label: 'Mpumalanga Nature Conservation Act 10 of 1998 — sections 62–66',
+  url: 'https://media.lawlibrary.org.za/media/legislation/2717/source_file/bb937bedfbf1d1a9/1998-10.pdf',
+};
+const northWestNatureConservationOrdinanceSource = {
+  label: 'North West Nature Conservation Ordinance 12 of 1983 — sections 79–83',
+  url: 'https://laws.ewt.org.za/wp-content/uploads/2023/10/North-West_Nature_Conservation_Ordinanance-12-of-1983.pdf',
+};
+const kwaZuluNatalFishRulesNotice = 'KWAZULU-NATAL — Home keeping: sections 139 and 151 do not create a general permit requirement to keep a lawfully sourced aquarium fish at home. Section 139 requires prior Board approval before introducing fish into any waters. Section 151(1)(b) requires a permit to import live fish into or export live fish from the Province. Section 151(1)(c) separately requires a licence or permit to sell trout. These are stocking, border-movement and trade rules, not a blanket home-possession ban.';
+const mpumalangaFishRulesNotice = 'MPUMALANGA — Home keeping: sections 62–64 of the Nature Conservation Act 10 of 1998 do not create a general permit requirement to keep a lawfully sourced aquarium fish at home. Section 62 requires a permit before placing or releasing live fish into waters, except for returning a fish alive to the same waters where it was caught. Section 63 requires a permit to sell live freshwater fish. Section 64 requires a permit to import live fish into the Province. Section 66 is a sourcing rule: do not receive or possess fish knowing or reasonably suspecting it was caught unlawfully; keep the seller receipt and source details.';
+const northWestFishRulesNotice = 'NORTH WEST — Home keeping: sections 79–81 of Nature Conservation Ordinance 12 of 1983 do not create a general permit requirement to keep a lawfully sourced aquarium fish at home. Section 79 requires a permit before placing or releasing live fish into waters, except for returning a fish alive to the same waters where it was caught. Section 80 requires a permit to sell live freshwater fish. Section 81 requires a permit to import live fish into the Province. Section 83 is a sourcing rule: keep proof that the fish was obtained lawfully.';
 const gautengNatureConservationOrdinanceSource = {
   label: 'Gauteng Nature Conservation Ordinance 12 of 1983 — sections 79–83',
   url: 'https://laws.ewt.org.za/wp-content/uploads/2023/10/Gauteng_Nature_Conservation_Ordinance_12-of-1983.pdf',
@@ -619,7 +634,7 @@ const registeredFishRecords: CanonicalCatalogueRecord[] = fishRegisterEntries.ma
       : isHistoricalJordanella
         ? 'HISTORICAL NEMBA NOTE — FLAGFISH: Jordanella floridae appeared in the 2016 prohibited freshwater-fish list. The 2020 NEMBA lists replaced and repealed the 2016 lists and do not include this species. Do not apply the old prohibition as a current national NEMBA rule; provincial rules still need checking.'
         : '';
-  const legalNoteText = [baseResearchProfile.southAfricaLegal, gautengLiveFishRulesNotice, freeStateFishRulesNotice, limpopoLiveAquaticBiotaNotice, northernCapeNote, nationalCommonCarpNote, historicalNembaNote, easternCapeFishActivityNote, easternCapeSchedule1Note, westernCapeGeneralNote, westernCapeReleaseNote, westernCapeSchedule1Note, westernCapeTradeNote, nationalVeterinaryImportNotice, freshwaterImportWhitelistNote, marineOrnamentalImportNote, brackishImportClassificationNote, marineScopeNote, minimumSizeNote].filter(Boolean).join(' ');
+  const legalNoteText = [baseResearchProfile.southAfricaLegal, gautengLiveFishRulesNotice, freeStateFishRulesNotice, limpopoLiveAquaticBiotaNotice, kwaZuluNatalFishRulesNotice, mpumalangaFishRulesNotice, northWestFishRulesNotice, northernCapeNote, nationalCommonCarpNote, historicalNembaNote, easternCapeFishActivityNote, easternCapeSchedule1Note, westernCapeGeneralNote, westernCapeReleaseNote, westernCapeSchedule1Note, westernCapeTradeNote, nationalVeterinaryImportNotice, freshwaterImportWhitelistNote, marineOrnamentalImportNote, brackishImportClassificationNote, marineScopeNote, minimumSizeNote].filter(Boolean).join(' ');
   const legalSources = [
     ...baseResearchProfile.sources,
     ...(!baseResearchProfile.sources.some(source => source.url === dffeImportAuthorisationSource.url) ? [dffeImportAuthorisationSource] : []),
@@ -627,6 +642,9 @@ const registeredFishRecords: CanonicalCatalogueRecord[] = fishRegisterEntries.ma
     ...(marineOrnamentalImportNote && !baseResearchProfile.sources.some(source => source.url === dffeMarineOrnamentalImportGuideSource.url) ? [dffeMarineOrnamentalImportGuideSource] : []),
     ...((easternCapeFishActivityNote || easternCapeSchedule1Note) && !baseResearchProfile.sources.some(source => source.url === easternCapeEnvironmentalConservationActSource.url) ? [easternCapeEnvironmentalConservationActSource] : []),
     ...(!baseResearchProfile.sources.some(source => source.url === gautengNatureConservationOrdinanceSource.url) ? [gautengNatureConservationOrdinanceSource] : []),
+    ...(!baseResearchProfile.sources.some(source => source.url === kwaZuluNatalNatureConservationOrdinanceSource.url) ? [kwaZuluNatalNatureConservationOrdinanceSource] : []),
+    ...(!baseResearchProfile.sources.some(source => source.url === mpumalangaNatureConservationActSource.url) ? [mpumalangaNatureConservationActSource] : []),
+    ...(!baseResearchProfile.sources.some(source => source.url === northWestNatureConservationOrdinanceSource.url) ? [northWestNatureConservationOrdinanceSource] : []),
     ...(!baseResearchProfile.sources.some(source => source.url === freeStateNatureConservationOrdinanceSource.url) ? [freeStateNatureConservationOrdinanceSource] : []),
     ...(!baseResearchProfile.sources.some(source => source.url === freeStateNatureConservationRegulationsSource.url) ? [freeStateNatureConservationRegulationsSource] : []),
     ...(!baseResearchProfile.sources.some(source => source.url === limpopoEnvironmentalManagementActSource.url) ? [limpopoEnvironmentalManagementActSource] : []),
