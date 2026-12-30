@@ -392,7 +392,11 @@ export function createPendingFishResearchProfile(id: string): FishResearchProfil
     dietAndHealth: pending, lifespanGrowthSourcing: pending, breeding: pending,
     communitySuitability: { verdict: 'Not assessed', reason: 'Compatibility has not yet been researched; do not treat this listing as stocking approval.' },
     southAfricaLegal: pending,
-    unresolved: FISH_RESEARCH_CHECKLIST.flatMap(section => section.items),
+    unresolved: FISH_RESEARCH_CHECKLIST.flatMap(section =>
+      section.section === '6. Feeding and nutrition'
+        ? FISH_FEEDING_SUBCATEGORIES.flatMap(category => [category.label, ...category.items])
+        : section.items
+    ),
     sources: [],
     researchChecklist: FISH_RESEARCH_CHECKLIST.map(section => ({ section: section.section, items: [...section.items] }))
   };
