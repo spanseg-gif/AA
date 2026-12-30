@@ -204,6 +204,23 @@ Other province-wide fish rules checked:
 
 A **YES** answer must only be used after the national rules, the relevant province and any known local rules have been checked for that exact species. If the law is unclear, show **NOT CHECKED YET** and tell the keeper not to acquire the animal until the authority confirms the answer. A permit for one activity does not automatically allow a different activity.
 
+## New legal and species-list sources found in the 30 December 2026 review
+
+These sources must be used in the full catalogue cross-check. They have different legal weight and must not be mixed up.
+
+- **National TOPS — no replacement freshwater/terrestrial list found in force.** DFFE's current permit page still identifies the operative TOPS lists as the 14 December 2007 national list and the 31 May 2017 marine list. The 2023 freshwater/terrestrial replacement was withdrawn before it took effect. The 12 October 2023 republication was for public comment, not a new law. Keep the 2007 and 2017 lists as the national TOPS checks unless a later final Gazette is found.
+- **CITES — use the current appendices, valid from 5 March 2026.** This is an international trade list, not a general South African home-keeping list. Check every matching AA species for import/export paperwork and any trade limits. The current list includes the Axolotl (*Ambystoma mexicanum*) in Appendix II and the Zebra Pleco (*Hypancistrus zebra*) in Appendix II. The Zebra Pleco entry has a zero export quota for wild specimens for commercial purposes. This does not by itself mean that ordinary domestic possession is banned, and it must not be described as a blanket ban on captive-bred fish.
+- **SANBI List of Alien Species in South Africa 2025 — use as a discovery/checking list, not as law.** SANBI published this checklist on 12 September 2025. It contains 1,092 records and includes species that are, were, or were proposed to be regulated, as well as other alien taxa. Its source data run only up to 31 December 2022. A name appearing there does not prove that the species is currently legally listed or prohibited. Compare AA taxa against it, then verify any possible match against the actual current Gazette and provincial law before changing an animal's status.
+- **Eastern Cape Environmental Management Act 2 of 2024 — monitor, but do not apply as current law yet.** The latest legal text located says the Act has not commenced. It provides for future provincial protected-species lists that may be amended by Gazette notice. Until a commencement notice and any new species lists are in force, continue to assess the current Eastern Cape legislation and existing valid schedules; do not apply the uncommenced Act as if it already bans or permits a species.
+
+### Confirmed catalogue match from the current CITES check
+
+- Zebra Pleco — *Hypancistrus zebra* — `hypancistrus-zebra`: **CITES Appendix II.** International trade is controlled. The current Appendix entry carries a zero export quota for wild specimens for commercial purposes. This is not, by itself, a ban on keeping a legally sourced fish at home in South Africa. The AA species profile and sourcing guidance need this CITES note; do not remove the fish solely because it appears in Appendix II.
+
+### Full comparison still required
+
+The current review has not yet compared every AA fish, plant, snail, shrimp, crayfish, coral, marine invertebrate and aquatic amphibian against the complete 2026 CITES appendices and the SANBI 2025 alien-species checklist. It has also not completed every provincial schedule and later Gazette notice. Until that work is done, do not mark the full catalogue legally cleared.
+
 ## Sources checked
 
 - NEMBA Alien and Invasive Species Lists, Government Gazette 43726 (18 September 2020), including the category/permit matrix, invasive freshwater fish and invertebrate lists, and invasive plant list: https://www.dffe.gov.za/sites/default/files/legislations/nemba_invasivespecieslist_g43726gon1003.pdf
@@ -220,6 +237,11 @@ A **YES** answer must only be used after the national rules, the relevant provin
 - DFFE 2023 republication of draft freshwater TOPS regulations for comment: https://www.dffe.gov.za/index.php/mediareleases/creecy_republished.tops.draftregulations2023
 - NEMBA Alien and Invasive Species Lists, Government Gazette 43726 (18 September 2020), List 6: National List of Invasive Amphibian Species: https://www.dffe.gov.za/sites/default/files/legislations/nemba_invasivespecieslist_g43726gon1003.pdf
 - DFFE parliamentary response on the national TOPS list, confirming that the operative 2007 list does not currently include non-indigenous species: https://www.dffe.gov.za/sites/default/files/parliamentary-questions/pq408_%20nationallistofTOPS.pdf
+- Current CITES Appendices I, II and III, valid from 5 March 2026: https://cites.org/eng/app/appendices.php
+- CITES appendices published in Government Gazette 49774 (28 November 2023), including *Ambystoma mexicanum* in Appendix II: https://www.gov.za/sites/default/files/gcis_document/202311/49774gon4116.pdf
+- SANBI List of Alien Species in South Africa 2025 (discovery/checking list; not itself a legal schedule): https://ipt.sanbi.org.za/resource?r=alienplantssa2025
+- Eastern Cape Environmental Management Act 2 of 2024 (not commenced in the latest version located): https://media.lawlibrary.org.za/media/legislation/292211/source_file/3aa3bda37014c1f6/2024-2.pdf
+- DFFE current TOPS permit guidance, identifying the 2007 national TOPS list and 2017 marine TOPS list: https://www.dffe.gov.za/bc_permit_tops
 - CITES Appendices I, II and III as amended in Government Gazette 43643 (24 August 2020), listing *Ambystoma mexicanum* in Appendix II: https://www.dffe.gov.za/sites/default/files/legislation/2020-08/nemba_citesappendix1and2amendment_g43643gon919.pdf
 - KwaZulu-Natal Nature Conservation Ordinance 15 of 1974, section 104A (permit required to import exotic amphibians into the Province): https://sahunters.co.za/wp-content/uploads/2023/02/KwaZuluNatal-Nature-Conservation-Ordinance-15-of-1974.pdf
 - Mpumalanga Nature Conservation Act 10 of 1998, section 34 and Schedule 6 (all exotic Urodela/newts and salamanders): https://media.lawlibrary.org.za/media/legislation/2717/source_file/b590f0461ff779ed/1998-10.pdf
