@@ -242,6 +242,27 @@ jobs:
             if (!ocellarisText.includes('NOT YET CHECKED')) throw new Error('Marine Batch 02 legal hold is missing from the rendered Ocellaris profile.');
             console.log('PASS: all 15 Marine Batch 02 fish are searchable in Marine Water; Ocellaris profile renders identity and legal hold.');
             
+            // Marine mollusc batch 71: confirm the newly added Tongan Nassarius Snail is searchable and its individual research card renders.
+            await page.goto('https://spanseg-gif.github.io/AA/', { waitUntil: 'domcontentloaded', timeout: 60000 });
+            await page.locator('.nav-item').filter({ hasText: 'Marine Water' }).first().click();
+            await page.locator('.category-card').filter({ hasText: 'Snails and molluscs' }).first().click();
+            await page.locator('.dashboard-tile').filter({ hasText: 'Sand and detritus snails' }).first().click();
+            const nassariusSearch = page.locator('.directory-search input').last();
+            await nassariusSearch.fill('Tongan Nassarius Snail');
+            const nassariusGrid = page.locator('.candidate-research-grid:visible').last();
+            const nassariusRow = nassariusGrid.locator('[aria-label="Open Tongan Nassarius Snail individual entry"]');
+            await nassariusRow.waitFor({ state: 'visible', timeout: 20000 });
+            await nassariusRow.click();
+            await nassariusGrid.locator('.back-button').waitFor({ state: 'visible', timeout: 20000 });
+            const nassariusCard = nassariusGrid.locator('.candidate-research-card:visible').filter({ hasText: 'Tongan Nassarius Snail' }).first();
+            await nassariusCard.waitFor({ state: 'visible', timeout: 20000 });
+            await nassariusCard.locator('details summary').click();
+            const nassariusText = await nassariusCard.innerText();
+            if (!nassariusText.includes('Nassarius distortus')) throw new Error('Batch 71 Tongan Nassarius Snail is missing its scientific identity.');
+            if (!nassariusText.includes('References:')) throw new Error('Batch 71 Tongan Nassarius Snail is missing its compact references line.');
+            if (!nassariusText.includes('Research candidate')) throw new Error('Batch 71 Tongan Nassarius Snail review status is missing.');
+            console.log('PASS: Marine Batch 71 Tongan Nassarius Snail is searchable in Marine Water and its research profile renders identity, review status and references.');
+
             // Marine crustacean batch 03: confirm the group is browseable and the individual research card opens in Marine Water.
             await page.goto('https://spanseg-gif.github.io/AA/', { waitUntil: 'domcontentloaded', timeout: 60000 });
             await page.locator('.nav-item').filter({ hasText: 'Marine Water' }).first().click();
