@@ -3283,5 +3283,14 @@
     "imageStatus": "needs_review",
     "imageReviewedAt": "2026-12-30",
     "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Elysia crispata. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "za-marine-cerithium-lutosum": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/507112485/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/282264900",
+    "imageCredit": "(c) Jacob Weston, some rights reserved (CC BY)",
+    "imageLicense": "CC BY (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-30",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Cerithium lutosum. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
   }
 }
