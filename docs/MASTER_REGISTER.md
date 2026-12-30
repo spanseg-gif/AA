@@ -1815,7 +1815,7 @@ The initial 16-goby-only correction was expanded into a full classification pass
 - Nine fish were then removed: the eight Syngnathidae pipefish/seahorse entries and Giant Grouper. Two further entries, Bluefin notho and White Steenbras, were removed during the first national TOPS pass. White Steenbras was later restored after checking the 14 December 2007 amendment, which deleted it from national TOPS.
 - The net current exclusions are therefore ten fish: the eight Syngnathidae entries, Giant Grouper and Bluefin notho. White Steenbras remains active. Eastern Cape rocky (*Sandelia bainsii*) also remains active with its province-specific permit warning.
 - Reconciled count: 866 − 9 − 2 + 1 = **856 current fish listings**. The live canonical inventory has **856 unique IDs and 856 unique common-name titles**, with no duplicate IDs or duplicate titles.
-- Current overlapping water assignments are **815 Freshwater**, **126 Brackish habitat tags** and **73 Marine**. The current Brackish-primary directory contains **40 fish** across its populated groups; water-type totals must not be added together.
+- Current overlapping water assignments are **815 Freshwater**, **126 Brackish habitat tags** and **73 Marine**. The current Brackish-primary directory contains **41 fish** across its populated groups; water-type totals must not be added together.
 - The 836, 851, 855, 857 and 866 figures elsewhere in this register are dated historical checkpoints, not the current active fish total.
 
 
