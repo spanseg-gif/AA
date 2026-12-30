@@ -239,8 +239,8 @@ jobs:
             await marineProfile.waitFor({ state: 'visible', timeout: 20000 });
             const ocellarisText = await marineProfile.innerText();
             if (!ocellarisText.includes('Amphiprion ocellaris')) throw new Error('Marine Batch 02 Ocellaris profile has the wrong or missing scientific identity.');
-            if (!/Can I keep it at home\??\s*Yes/i.test(ocellarisText)) throw new Error('Marine Batch 02 Ocellaris profile does not render the concise default home-keeping answer.');
-            console.log('PASS: all 15 Marine Batch 02 fish are searchable in Marine Water; Ocellaris profile renders identity and concise home-keeping answer.');
+            if (!/Can I keep it at home\??\s*Need a permit/i.test(ocellarisText)) throw new Error('Marine Batch 02 Ocellaris profile does not render the concise permit-required home-keeping answer.');
+            console.log('PASS: all 15 Marine Batch 02 fish are searchable in Marine Water; Ocellaris profile renders identity and concise permit-required home-keeping answer.');
             
             // Marine mollusc batch 71: confirm the newly added Tongan Nassarius Snail is searchable and its individual research card renders.
             await page.goto('https://spanseg-gif.github.io/AA/', { waitUntil: 'domcontentloaded', timeout: 60000 });
