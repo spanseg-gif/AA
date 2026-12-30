@@ -1343,6 +1343,21 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Flathead Gudgeon** — *Philypnodon grandiceps* · Gudgeons · Freshwater, Brackish · `philypnodon-grandiceps`
 - **Wrestling Halfbeak** — *Dermogenys pusilla* · Other freshwater fish · Freshwater, Brackish · `dermogenys-pusilla`
 - **Flagfish** — *Jordanella floridae* · Killifish · Freshwater, Brackish · `jordanella-floridae`
+- **Blue-green chromis** — *Chromis viridis* · Damselfish · Marine · `blue-green-chromis`
+- **Banggai cardinalfish** — *Pterapogon kauderni* · Other marine fish · Marine · `pterapogon-kauderni`
+- **Pajama cardinalfish** — *Sphaeramia nematoptera* · Other marine fish · Marine · `sphaeramia-nematoptera`
+- **Royal gramma** — *Gramma loreto* · Reef fish · Marine · `gramma-loreto`
+- **Firefish** — *Nemateleotris magnifica* · Reef fish · Marine · `nemateleotris-magnifica`
+- **Yellow watchman goby** — *Cryptocentrus cinctus* · Gobies · Marine · `cryptocentrus-cinctus`
+- **Yellow tang** — *Zebrasoma flavescens* · Tangs and surgeonfish · Marine · `zebrasoma-flavescens`
+- **Blue tang** — *Paracanthurus hepatus* · Tangs and surgeonfish · Marine · `paracanthurus-hepatus`
+- **Lawnmower blenny** — *Salarias fasciatus* · Other marine fish · Marine · `salarias-fasciatus`
+- **Bicolor blenny** — *Ecsenius bicolor* · Other marine fish · Marine · `ecsenius-bicolor`
+- **Sixline wrasse** — *Pseudocheilinus hexataenia* · Wrasses · Marine · `pseudocheilinus-hexataenia`
+- **Foxface rabbitfish** — *Siganus vulpinus* · Other marine fish · Marine · `siganus-vulpinus`
+- **Coral beauty angelfish** — *Centropyge bispinosa* · Reef fish · Marine · `centropyge-bispinosa`
+- **Zebra dartfish** — *Ptereleotris zebra* · Reef fish · Marine · `ptereleotris-zebra`
+- **Mandarinfish** — *Synchiropus splendidus* · Other marine fish · Marine · `synchiropus-splendidus`
 
 ## Verification status
 
