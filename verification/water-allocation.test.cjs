@@ -325,8 +325,8 @@ test('Freshwater Batch 93 adds 15 unique freshwater-only candidates after legal 
  assert.match(catalogueResearch,/FRESHWATER_FISH_RESEARCH_CANDIDATES_93/);
  assert.match(freshwaterFishBatch93,/AA aquarium legal-exclusion register/);
  assert.match(freshwaterFishBatch93,/NEMBA 2020 List 7/);
- assert.match(freshwaterFishBatch93,/R\\.151 of 2007/);
- assert.match(freshwaterFishBatch93,/Notice 2 paragraph 1\\(e\\)/);
+ assert.match(freshwaterFishBatch93,/R\.151 of 2007/);
+ assert.match(freshwaterFishBatch93,/Notice 2 paragraph 1\(e\)/);
  assert.match(freshwaterFishBatch93,/Makunaima pittieri/);
  assert.match(freshwaterFishBatch93,/Dawkinsia denisonii/);
  assert.match(freshwaterFishBatch93,/Pangio semicincta/);
