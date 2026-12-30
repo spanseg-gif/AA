@@ -135,7 +135,7 @@ export default function AdminPhotoUpload() {
   if (!isAdmin) return null;
 
   const handleFishSelection = (value: string) => {
-    setMessage(''); setError(''); setFile(null);
+    setMessage(''); setError(''); setFile(null); setUploadMode('additional');
     if (value === '__manual__') {
       setManualIdMode(true); setFishId(''); setCommonName(''); setCurrentImageUrl(''); setExisting(null);
       return;
