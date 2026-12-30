@@ -1886,3 +1886,11 @@ Catalogue entries 151–180 have undergone an initial Feeding evidence inventory
 - Applied an explicit NOT CHECKED YET / DFFE clarification caution to all 28 Marine-tagged invertebrate research candidates. Freshwater-only invertebrate candidates were not given this marine-specific caution.
 - The rule's treatment of imported, retail-sourced and captive-bred aquarium invertebrates, and the permit type available to private keepers, remains unresolved. Do not describe these candidates as legally cleared or automatically prohibited.
 - Full analysis and DFFE clarification questions are recorded in docs/SA_AQUARIUM_LEGAL_EXCLUSIONS.md, section “Marine invertebrate possession — Marine Living Resources Act regulation 55(1)”.
+
+
+## Legal audit continuation — MLRA Annexure 9 marine invertebrates — 30 December 2026
+
+- Compared the 34 active aquarium invertebrate candidates, including all 28 Marine-tagged candidates, against each invertebrate group in Annexure 9: hard corals, sea fans, sea pens, sand dollars, giant clams, abalone and rock lobsters.
+- No current candidate matched a prohibited Annexure 9 group; no new exclusion was required.
+- This does not clear the separate Regulation 55(1) marine-invertebrate possession/permit question or Regulation 56 collection/disturbance controls. New candidates from any listed group must be held for legal review.
+- Full scope and sources are recorded in docs/SA_AQUARIUM_LEGAL_EXCLUSIONS.md, section “Marine aquarium Annexure 9 — invertebrate-group reconciliation”.
