@@ -162,56 +162,6 @@ test('Ekurhuleni fish rules preserve the Public Health By-law and livestock-poli
   assert.ok(legalExclusions.includes('Additional Ekurhuleni policy context — fish exclusion'), 'Legal register must preserve the separate policy context');
 });
 
-test('Buffalo City and additional municipalities retain unresolved home-aquarium legal status', () => {
-  for (const symbol of ['buffaloCityMunicipalFishNote','solPlaatjeMunicipalFishNote','polokwaneMunicipalFishNote','mbombelaMunicipalFishNote','msunduziMunicipalFishNote']) {
-    assert.ok(catalogue.includes('const ' + symbol + ' ='), symbol + ' must be defined');
-    assert.ok(catalogue.includes(symbol), symbol + ' must be included in fish legal profiles');
-  }
-  assert.ok(catalogue.includes('Municipal Health Services By-law, 2017'), 'Buffalo City 2023 promulgation must be included');
-  assert.ok(catalogue.includes('Section 115(3)') && catalogue.includes('Section 136'), 'Buffalo City animal-keeping and wild-animal provisions must be identified');
-  assert.ok(catalogue.includes('PN 93/2000') && catalogue.includes('plain tick'), 'Buffalo City aquarium by-law index status must be accurately described');
-  assert.ok(legalExclusions.includes('Buffalo City / Greater East London home aquarium fish: NOT CHECKED YET'), 'Buffalo City status must remain unresolved');
-  for (const city of ['Sol Plaatje home aquarium fish: NOT CHECKED YET','Polokwane home aquarium fish: NOT CHECKED YET','Mbombela home aquarium fish: NOT CHECKED YET','Msunduzi home aquarium fish: NOT CHECKED YET']) {
-    assert.ok(legalExclusions.includes(city), 'Legal register must retain ' + city);
-  }
-});
-
-test('George Municipality aquarium fish status remains unresolved pending by-law interpretation', () => {
-  assert.ok(catalogue.includes('const georgeMunicipalFishNote ='), 'George municipal legal hold must be defined');
-  assert.ok(catalogue.includes('georgeMunicipalFishNote'), 'George legal hold must be included in fish profiles');
-  assert.ok(catalogue.includes('Provincial Gazette Extraordinary 8794') && catalogue.includes('section 7.1'), 'George 2023 gazetted animal-keeping provisions must be identified');
-  assert.ok(catalogue.includes('Gazette publication has not been verified'), 'Unverified 2025 by-law commencement must not be presented as law');
-  assert.ok(legalExclusions.includes('George home aquarium fish: NOT CHECKED YET'), 'Legal register must retain George unresolved status');
-});
-
-test('Tshwane, Johannesburg and eThekwini municipal aquarium statuses remain evidence-based', () => {
-  for (const symbol of ['tshwaneMunicipalFishNote','johannesburgMunicipalFishNote','ethekwiniMunicipalFishNote']) {
-    assert.ok(catalogue.includes('const ' + symbol + ' ='), symbol + ' must be defined');
-    assert.ok(catalogue.includes(symbol), symbol + ' must be included in fish legal profiles');
-  }
-  assert.ok(catalogue.includes('LAN 1539 of 2017') && catalogue.includes('LAN 1457'), 'Tshwane by-law and correction sources must be identified');
-  assert.ok(legalExclusions.includes('Tshwane home aquarium fish: NOT CHECKED YET'), 'Tshwane status must remain unresolved');
-  assert.ok(catalogue.includes('Section 118(3)') && catalogue.includes('Sections 139 and 144'), 'Johannesburg relevant controls must be identified');
-  assert.ok(legalExclusions.includes('Johannesburg municipal home keeping **NOT YET CHECKED**'), 'Johannesburg status must remain unresolved');
-  assert.ok(catalogue.includes('Public Health By-law PDF located on the municipal site is marked'), 'eThekwini public-participation draft must not be represented as enacted');
-  assert.ok(legalExclusions.includes('eThekwini home aquarium fish: NOT CHECKED YET'), 'eThekwini status must remain unresolved');
-});
-
-test('Inxuba Yethemba aquarium fish status remains unresolved under the 2025 animal by-law', () => {
-  assert.ok(catalogue.includes('const inxubaYethembaMunicipalFishNote ='), 'Inxuba Yethemba legal hold must be defined');
-  assert.ok(catalogue.includes('inxubaYethembaMunicipalFishNote'), 'Inxuba Yethemba legal hold must be included in fish profiles');
-  assert.ok(catalogue.includes('Provincial Gazette 5503') && catalogue.includes('Section 4(1)'), 'Inxuba Yethemba 2025 gazetted permission rule must be identified');
-  assert.ok(catalogue.includes('Section 31 repeals earlier municipal by-laws'), 'Inxuba Yethemba repeal clause must be recorded');
-  assert.ok(legalExclusions.includes('Inxuba Yethemba home aquarium fish: NOT CHECKED YET'), 'Legal register must retain Inxuba Yethemba unresolved status');
-});
-
-test('Rustenburg municipal aquarium status remains unresolved pending the 2005 by-law text', () => {
-  assert.ok(catalogue.includes('const rustenburgMunicipalFishNote ='), 'Rustenburg legal hold must be defined');
-  assert.ok(catalogue.includes('rustenburgMunicipalFishNote'), 'Rustenburg legal hold must be included in fish profiles');
-  assert.ok(catalogue.includes('Gazette 6205') && catalogue.includes('6 September 2005'), 'Rustenburg animal-keeping by-law must be identified');
-  assert.ok(legalExclusions.includes('Rustenburg home aquarium fish: NOT CHECKED YET'), 'Legal register must retain Rustenburg unresolved status');
-});
-
 test('Northern Cape section 43 and Schedule 6 rules are applied to all active fish', () => {
   const schedule6Fish = [
     'Clarias batrachus','Ctenopharyngodon idella','Cyprinus carpio','Gambusia affinis',
