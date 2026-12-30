@@ -14,7 +14,7 @@ export type CatalogueResearchCandidate = {
   summary?: string;
   caution?: string;
   sourceUrl?: string;
-  batch?: 1 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60 | 61 | 62 | 63 | 64 | 65 | 66 | 67 | 68 | 69 | 70 | 71 | 72 | 73 | 74 | 75 | 76 | 77 | 78;
+  batch?: 1 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60 | 61 | 62 | 63 | 64 | 65 | 66 | 67 | 68 | 69 | 70 | 71 | 72 | 73 | 74 | 75 | 76 | 77 | 78 | 79;
   aliases?: string[];
   references?: string[];
   researchNotes?: string[];
@@ -2859,6 +2859,42 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = [
       'Saltcorner describes it as an algae grazer consuming filamentous algae, cyanobacteria, diatoms and film algae, and reports occasional aquarium trade use. It may crawl above the waterline, so a secure cover is prudent. It is sensitive to salinity changes and requires gradual acclimation. Supplementary dried seaweed or algae-based food is suggested if natural algae are insufficient.',
       'Saltcorner reports a 20 US gallon minimum and 20–26°C range, but these are single-source aquarium figures and are not adopted as definitive AA requirements. No feeding frequency is available; do not invent one. Treat the aquarium suitability information as limited rather than a universal guarantee.',
       'Pre-add legal screen: checked the AA prohibited/excluded register and compared the accepted name and recorded synonyms with NEMBA List 10, MLRA Regulations Annexure 9, Marine TOPS Notice 476/2017 and CITES Appendices. No exact accepted-name/synonym match or applicable Neritidae/Nerita higher-taxon match was identified in the schedules reviewed. This is a narrow schedule comparison, not blanket legal clearance; IUCN and CITES status are Not Evaluated in the consulted species records.',
+      'Marine molluscs remain subject to the MLRA Regulation 55(1) permit hold. Home keeping/possession is NOT CHECKED YET pending written DFFE clarification for imported, retailer-sourced and captive-bred specimens. Collection, import, domestic trade, provincial movement and municipal rules require separate checks.'
+    ],
+    reviewedOn: '2026-12-30',
+    status: 'Research candidate — not verified for stocking advice'
+  },
+  {
+    id: 'za-marine-nerita-tessellata',
+    commonName: 'Checkered Nerite',
+    scientificName: 'Nerita tessellata',
+    category: 'Snails and molluscs',
+    subcategory: 'Reef-associated snails',
+    waterTypes: ['Marine'],
+    aliases: ['Nerita tesselata', 'Nerita angulata', 'Nerita exarata', 'Nerita varia'],
+    summary: 'A small western Atlantic marine nerite associated with shallow rocky shores, tidepools and reef habitats. It grazes algae and organic films on hard surfaces.',
+    caution: 'Research-only candidate; not verified for routine long-term aquarium keeping. SeaLifeBase reports a maximum size around 2.5 cm and a shallow depth range of 0–3 m. Saltcorner describes occasional aquarium-trade use and algae grazing, but Meerwasser-Lexikon reports that reliable long-term aquarium maintenance has not been documented. These sources conflict on practical suitability, so do not treat this as an approved cleanup snail. It is sensitive to salinity changes; acclimate slowly and provide natural algae-bearing hard surfaces. It may crawl above the waterline, so use a secure cover. No fixed minimum aquarium volume or feeding frequency is assigned. MLRA Regulation 55(1) permit hold remains; home keeping/possession is NOT CHECKED YET pending written DFFE clarification.',
+    sourceUrl: 'https://www.gbif.org/taxon/475MG',
+    batch: 79,
+    references: [
+      'https://www.gbif.org/taxon/475MG',
+      'https://itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=70168',
+      'https://www.sealifebase.org/summary/Nerita-tessellata.html',
+      'https://www.sealifebase.org/Ecology/SpeciesEcologySummary.php?GenusName=Nerita&SpeciesName=tessellata&StockCode=26174',
+      'https://www.saltcorner.com/AquariumLibrary/browsespecies.php?CritterID=3856&filter=0',
+      'https://meerwasser-lexikon.de/tiere/6059_Nerita_tessellata.htm',
+      'https://www.bagniliggia.it/WMSD/PDFFamily/NERITIDAE.pdf',
+      'https://www.dffe.gov.za/sites/default/files/legislations/nemba_invasivespecieslist_g43726gon1003.pdf',
+      'https://www.dffe.gov.za/sites/default/files/legislations/mlra_regulations_gnr1111.pdf',
+      'https://www.dffe.gov.za/sites/default/files/legislations/nemba_tops.listofmarinespecies_g40875gon476.pdf',
+      'https://cites.org/eng/app/appendices.php'
+    ],
+    researchNotes: [
+      'GBIF recognises Nerita tessellata Gmelin, 1791 as an accepted species and lists Nerita angulata, N. exarata and N. varia as synonyms. ITIS independently records the accepted species and common name Checkered Nerite. WMSDB records the spelling Nerita tesselata as a synonym spelling. These are recorded as aliases, not separate species. The current AA canonical catalogue, research-candidate source and legal exclusions register were checked for the accepted name and aliases before insertion; no exact-name or alias collision was found.',
+      'SeaLifeBase records the species in the Western Atlantic and Antarctic Atlantic, with a reef-associated shallow depth range of 0–3 m and maximum size around 2.5 cm. Its ecology summary describes supratidal, intertidal and subtidal reef, rocky and sandy habitats. The species is associated with algae and detritus feeding.',
+      'Saltcorner describes occasional aquarium-trade use, algae grazing and sensitivity to salinity changes, and notes that it may crawl above the waterline. In contrast, Meerwasser-Lexikon states that reports of successful long-term aquarium keeping are lacking. Because the available aquarium sources disagree, this record remains research-only and is not a stocking recommendation.',
+      'No fixed minimum aquarium volume, definitive temperature range or feeding frequency is assigned. Gradual acclimation, a secure cover and naturally algae-bearing hard surfaces are cautious observations, not a guarantee of captive suitability.',
+      'Pre-add legal screen: checked the AA prohibited/excluded register and compared the accepted name and recorded synonyms with NEMBA List 10, MLRA Regulations Annexure 9, Marine TOPS Notice 476/2017 and CITES Appendices. No exact name/synonym match or applicable Neritidae/Nerita higher-taxon match was identified in the schedules reviewed. This is a narrow schedule comparison, not blanket legal clearance; consulted species records show IUCN and CITES status Not Evaluated.',
       'Marine molluscs remain subject to the MLRA Regulation 55(1) permit hold. Home keeping/possession is NOT CHECKED YET pending written DFFE clarification for imported, retailer-sourced and captive-bred specimens. Collection, import, domestic trade, provincial movement and municipal rules require separate checks.'
     ],
     reviewedOn: '2026-12-30',
