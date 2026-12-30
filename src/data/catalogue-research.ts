@@ -1491,6 +1491,9 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = [
   ...CORYDORAS_RESEARCH_ADDITIONS.map(candidate => ({ ...candidate, summary: '', caution: '', sourceUrl: '' })),
 ].map(candidate => {
   const existingCaution = candidate.caution || '';
+  const limpopoNote = /LIMPOPO/i.test(existingCaution)
+    ? ''
+    : 'LIMPOPO — Section 57 applies to live aquatic biota, including fish, invertebrates and aquatic plants. Importing, conveying within the Province, buying, selling, donating or receiving as a gift requires a permit unless the exact species is on the MEC Gazette exemption list; that list has not been located, so transaction and movement status is NOT YET CHECKED. Simple home possession is not listed in section 57(1)(c), but Schedule 9 aquatic growths have separate possession and cultivation controls. Releasing into an aquatic system requires a permit except for return to the same system where caught. Managed breeding or production may need an aquaculture permit.';
   if (candidate.category === 'Fish') {
     const gautengNote = /GAUTENG/i.test(existingCaution)
       ? ''
@@ -1501,13 +1504,13 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = [
     const freeStateNote = /FREE STATE/i.test(existingCaution)
       ? ''
       : 'FREE STATE — Home keeping: NOT YET CHECKED against Regulation 12 of the Nature Conservation Regulations. If this exact fish is on the Department of Agriculture’s Consolidated List for Freshwater Fish, a permit is required to keep it in captivity, import it, sell it alive or release it. The exact list was not located. Section 28 separately requires a permit to import live fish, sell live freshwater fish or release live fish into waters.';
-    return { ...candidate, caution: [existingCaution, gautengNote, northernCapeNote, freeStateNote].filter(Boolean).join(' ') };
+    return { ...candidate, caution: [existingCaution, gautengNote, limpopoNote, northernCapeNote, freeStateNote].filter(Boolean).join(' ') };
   }
   if (candidate.category === 'Crustaceans' || candidate.category === 'Snails and molluscs') {
     const freeStateNote = /FREE STATE/i.test(existingCaution)
       ? ''
       : 'FREE STATE — AQUATIC ANIMAL OTHER THAN FISH: Regulation 14 requires a permit to import this aquatic animal into the Province, sell it alive or place/release it in any waters. Regulation 14 does not list simple home possession as a separate activity; other national and provincial rules still apply.';
-    return { ...candidate, caution: [existingCaution, freeStateNote].filter(Boolean).join(' ') };
+    return { ...candidate, caution: [existingCaution, limpopoNote, freeStateNote].filter(Boolean).join(' ') };
   }
   return candidate;
 }) as CatalogueResearchCandidate[];
