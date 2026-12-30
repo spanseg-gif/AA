@@ -1831,3 +1831,8 @@ The first 30 canonical fish entries have undergone an initial Feeding evidence i
 ## Feeding audit restart — Batch 02 coverage scan — 30 December 2026
 
 Catalogue entries 31–60 have undergone an initial Feeding evidence inventory: four Corydoradinae profiles have shared nine-category Feeding guidance and 26 fish have no species-specific Feeding notes under their canonical IDs. The Adolfo's Cory profile's lost group Feeding section was restored. None of the 30 is declared fully species-audited. Details: `docs/FEEDING_AUDIT_BATCH_02_2026-12-30.md`. Continue with entries 61–90.
+
+
+## Feeding audit restart — Batch 03 coverage scan — 30 December 2026
+
+Catalogue entries 61–90 (Corydoradinae/Corydoras group) have been checked. All 30 receive the shared nine-category Feeding profile; 16 have separate species-specific Feeding additions, two have species research but no separate Feeding supplement, and 12 have group guidance only. None is declared fully species-audited. Details: `docs/FEEDING_AUDIT_BATCH_03_2026-12-30.md`. Continue with entries 91–120.
