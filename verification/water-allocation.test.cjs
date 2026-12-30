@@ -109,7 +109,7 @@ test('Freshwater Batch 91 adds 15 unique, pre-screened Freshwater-only research 
   }
   assert.ok(catalogueResearch.includes('FRESHWATER_FISH_RESEARCH_CANDIDATES_91'), 'Batch 91 must be connected to the active research-candidate read model');
   assert.match(freshwaterFishBatch91, /NEMBA 2020 List 7/);
-  assert.match(freshwaterFishBatch91, /TOPS schedule \\(2007/);
+  assert.match(freshwaterFishBatch91, /TOPS schedule \(2007/);
   assert.match(freshwaterFishBatch91, /NOT YET CHECKED/);
   assert.match(freshwaterFishBatch91, /species complex/);
 });
