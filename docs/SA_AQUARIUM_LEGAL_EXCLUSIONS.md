@@ -100,7 +100,6 @@ For the following fish, the national protected-species rules checked do not allo
 - Beady Pipefish — *Hippichthys penicillus* — **NO**
 - Giant Grouper — *Epinephelus lanceolatus* — **NO**
 - Bluefin notho — *Nothobranchius rachovii* — **NO**
-- White Steenbras — *Lithognathus lithognathus* — **NO**
 
 These are not ordinary private-aquarium permit cases. Do not buy, keep or trade them as home aquarium animals.
 
@@ -314,7 +313,7 @@ The North West Nature Conservation Ordinance 12 of 1983 has the same Schedule 10
 - North West: sections 79–81 of Ordinance 12 of 1983 regulate release, sale of live freshwater fish and import of live fish; possession provisions address fish suspected of unlawful capture.
 - Western Cape: section 57(b) of Ordinance 19 of 1974 prohibits selling, buying, transporting or removing live *Cyprinus carpio* (Common Carp) and *Tilapia sparrmanii* (Banded Tilapia), among other named fish. That clause does not itself prohibit possession, so both remain listed with a trade/transport warning. Section 58 controls import/export/transport, and section 52(a) applies to endangered fish in Schedule 1.
 - Eastern Cape: sections 103, 108 and 109 of Act 13 of 2003 regulate possession/capture of listed endangered fish, buying/selling of specified fish and import/export/transport of live indigenous or listed fish.
-- Northern Cape: section 43(1) of Act 9 of 2009 requires a permit to possess, import, export or transport any live fish or spawn unless the exact taxon is listed in Schedule 6. Schedule 3 includes active AA records *Clinus* spp. (including *C. superciliosus*), *Pseudocrenilabrus philander* and *Tilapia sparrmanii*; these remain listed with individual Northern Cape permit notes. *Lithognathus lithognathus* and *Nothobranchius rachovii* are removed from the active catalogue because they are nationally TOPS-listed. The general Northern Cape warning applies to all live fish records.
+- Northern Cape: section 43(1) of Act 9 of 2009 requires a permit to possess, import, export or transport any live fish or spawn unless the exact taxon is listed in Schedule 6. Schedule 3 includes active AA records *Clinus* spp. (including *C. superciliosus*), *Pseudocrenilabrus philander* and *Tilapia sparrmanii*; these remain listed with individual Northern Cape permit notes. *Nothobranchius rachovii* is removed from the active catalogue because it is nationally TOPS-listed. White Steenbras (*Lithognathus lithognathus*) is not on the current national TOPS list; the Northern Cape's general live-fish permit rule still needs to be applied separately. The general Northern Cape warning applies to all live fish records.
 
 ## Municipal rules and unresolved provincial work
 
