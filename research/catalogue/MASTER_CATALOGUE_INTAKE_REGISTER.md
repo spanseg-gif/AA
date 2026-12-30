@@ -479,7 +479,7 @@ The source-order intake streams now recorded are:
 - Twenty consecutive labels after *Symphysodon aequifasciata* reviewed.
 - One new CatalogueEntry created: *Trigonopoma pauciperforatum* (Glowlight/Redstripe Rasbora).
 - Thirteen existing canonical records reused/enriched, including four Synodontis, Tateurndina, Tatia, Thayeria, Thiara, Toxotes, Trichopodus and Trigonostigma.
-- *Tarebia lineata* mapped to *Tarebia granifera* and excluded because it is an invasive alien snail in South Africa (Category 1b).
+- *Tarebia lineata* mapped to *Tarebia granifera*; retained as a Category 1b possession-exempt research candidate with explicit warnings against import, acquisition, trade, movement and breeding/propagation.
 - Five other labels held out: Synodontis ‘Alberon’, ‘Irregularis’ hybrid and ‘Valentiana’ trade labels; *Tanichthys albonubes* wild-conservation concern; and Vulnerable *Marosatherina ladigesi*.
 - Duplicate *Trigonopoma pauciperforatum* row merged into the canonical record.
 - Batch details and evidence references: `research/catalogue/supplier/verified-lookup-batch-22.md`.
@@ -630,7 +630,7 @@ The source-order intake streams now recorded are:
 - Source labels 281–300 in the Aqua-only section reviewed.
 - No new CatalogueEntry records needed; 14 existing canonical records reused/enriched, including Tateurndina, Tatia, Thayeria, Thiara, Toxotes, Trichopodus, Trigonopoma, Trigonostigma, Uaru and Vieja.
 - Six labels held out: Vulnerable *Marosatherina ladigesi*, Endangered *Xenotoca eiseni*, genus-only *Tropheus* sp and *Tylomelania* sp, plus unresolved *Tylomelania marwoto* and *T. ziemais*.
-- Existing excluded records retained: invasive *Tarebia granifera* (South African Category 1b) and Near Threatened *Tropheus moorii*.
+- *Tarebia granifera* remains a possession-exempt Category 1b research candidate with no sourcing, acquisition, movement or breeding advice; Near Threatened *Tropheus moorii* remains held from stocking recommendations.
 - Supplier names mapped: *Tarebia lineata* → *Tarebia granifera*; *Toxotes jaculator* → *T. jaculatrix*; *Trichogaster leeri* → *Trichopodus leerii*; *Trichogaster trichopterus* → *T. trichopterus*; *Trigonopoma pauciperforata* → *T. pauciperforatum*.
 - Batch record: `research/catalogue/master-intake/verified-batch-15.md`.
 
