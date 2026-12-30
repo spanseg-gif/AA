@@ -77,11 +77,11 @@ test('the 15 marine-only Batch 01 profiles carry the national no-match screen an
   assert.ok(marineProfiles.includes('separate veterinary import permit'));
 });
 
-test('Axolotl national invasive-list status is separate from its CITES and provincial permit rules', () => {
-  assert.ok(legalExclusions.includes('2020 NEMBA List 6 (National List of Invasive Amphibian Species)'));
-  assert.ok(legalExclusions.includes('no exact listing was found'));
-  assert.ok(legalExclusions.includes('*Ambystoma mexicanum* is listed in CITES Appendix II'));
-  assert.ok(legalExclusions.includes('No commencement notice was found in the accessible Gazette searches through 30 December 2026'));
+test('Current legal audit remains aquarium-only and excludes amphibians and spiders', () => {
+  assert.ok(legalExclusions.includes('This legal audit covers aquarium fish, aquarium invertebrates and aquarium plants only'));
+  assert.ok(legalExclusions.includes('Amphibians (including axolotls), spiders and other non-aquarium organisms are out of scope'));
+  assert.ok(legalExclusions.includes('historical carry-over'));
+  assert.ok(!researchCatalogue.includes('Ambystoma mexicanum'), 'Axolotl must not enter the active aquarium research catalogue');
 });
 
 test('Limnophila sessiliflora is not mislabelled as a current NEMBA listing while import remains unverified', () => {
