@@ -1813,3 +1813,7 @@ The initial 16-goby-only correction was expanded into a full classification pass
 ### Feeding-template reconciliation item — 30 December 2026
 
 The current shared repository checklist contains ten Feeding fields, while a later user instruction specified a nine-field structure. The exact approved nine labels / the field to remove are not established by the current source files. Batch 18 did not change the shared Feeding template; do not treat its field count as final until this is resolved.
+
+## Feeding checklist repair and full-profile audit reset — 30 December 2026
+
+The controlling detailed record is `docs/FEEDING_CHECKLIST_REPAIR_AUDIT_2026-12-30.md`. The previous ten-heading Feeding rendering was incorrect. The approved nine categories and expanded prompts have been restored in GitHub source. The full audit of all active fish profiles is restarted; prior Feeding completeness claims are superseded until the new audit is finished.
