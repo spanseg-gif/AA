@@ -1,15 +1,15 @@
 # Aquarium Adventures — Freshwater fish research batch 91
 
 **Date:** 31 December 2026  
-**Target size:** 15 unique fish identities  
+**Target size:** 15 unique fish identities (reconciled with existing Glowlight Danio record)  
 **Status:** Added to the canonical catalogue as research candidates only. These are not completed care profiles, legal approvals or stocking recommendations.
 
 ## Batch additions
 
 | Common name | Accepted name | Canonical ID | Main evidence / caution |
 |---|---|---|---|
+| Glowlight Danio | *Danio choprae* | `danio-choprae` | 30 mm SL; group of 8–10; 16–26°C; tight lid; taxonomic aliases and legal note retained in candidate record. |
 | Three-spot Gourami | *Trichopodus trichopterus* | `trichopodus-trichopterus` | Large labyrinth fish; source reports up to 150 mm SL and a 90 × 30 cm base. Colour forms are not separate species. |
-| Croaking Gourami | *Trichopsis vittata* | `trichopsis-vittata` | 70 mm SL; audible croaking; group size remains unverified. Some island records may represent another taxon. |
 | Bolivian Ram | *Mikrogeophagus altispinosus* | `mikrogeophagus-altispinosus` | 80 mm SL; pristine water and a spacious group setup; poor competitor. |
 | Cockatoo Cichlid | *Apistogramma cacatuoides* | `apistogramma-cacatuoides` | Male/female size differs; source range is acidic, 22–29°C, pH 5.0–6.0, 0–15 dGH. |
 | Discus | *Symphysodon aequifasciatus* | `symphysodon-aequifasciatus` | Soft-water, high-temperature, stable mature aquarium; do not assign this species identity to every hybrid trade strain. |
@@ -24,12 +24,12 @@
 | Checkered Barb | *Oliotius oligolepis* | `oliotius-oligolepis` | Peaceful group fish; former *Puntius* and *Capoeta* combinations merged as aliases. |
 | Red Wolf Fish | *Erythrinus erythrinus* | `erythrinus-erythrinus` | Specialist predator; species-complex warning, conspecific intolerance and secure-lid requirement. |
 
-All 15 are Freshwater-only in this batch. Estuary or brackish tolerance was not inferred from family, trade name or unrelated species.
+All 15 are Freshwater-only in this batch. Glowlight Danio was already present as the first Batch 91 candidate on main; the 14 additional fish complete the 15-item target. Croaking Gourami was held out rather than creating a conflicting second Batch 91 set. Estuary or brackish tolerance was not inferred from family, trade name or unrelated species.
 
 ## Duplicate and identity reconciliation
 
-- The active canonical fish register contained 898 unique IDs before this batch.
-- All 15 new IDs and accepted scientific names were checked against the active canonical register and current catalogue-research source before insertion; no exact identity or alias collision was found.
+- The active canonical fish register contained 899 unique IDs before the 14 additional entries; the existing Glowlight Danio is included in the reconciled 15-item batch.
+- All 14 additional IDs and accepted scientific names were checked against the active canonical register and current catalogue-research source before insertion; no exact identity or alias collision was found.
 - Two otherwise plausible freshwater candidates were deliberately not added because their identities were already present in the research read model: Dwarf Gourami (*Trichogaster lalius*) and Paradise Fish (*Macropodus opercularis*). Existing records are reused; no second candidate was created.
 - *Trichopodus trichopterus* colour forms (Blue, Opaline, Gold) remain one species.
 - *Aplocheilus lineatus* Golden Wonder is a selectively bred colour form, not a separate species.
@@ -52,7 +52,7 @@ The accepted names, recorded former combinations and relevant genera were checke
 2. NEMBA 2020 List 7 — National List of Invasive Fresh-water Fish Species.
 3. The operative national freshwater TOPS list (2007), including the 14 December 2007 amendment.
 
-No exact accepted-name, recorded former-combination or relevant genus match was identified for the 15 candidates in those checked schedules. The 2023 replacement freshwater TOPS notice was withdrawn before it came into force; it was not used as the operative schedule.
+No exact accepted-name, recorded former-combination or relevant genus match was identified for the 14 additional candidates in those checked schedules. The 2023 replacement freshwater TOPS notice was withdrawn before it came into force; it was not used as the operative schedule.
 
 **This is not blanket legal clearance.** CITES international-trade status was not certified in this batch. NEMBA Notice 2 timing and specimen-provenance conditions, provincial rules, the current freshwater aquarium import whitelist, veterinary import permits, source-country export documents and the legal status of each individual specimen remain separate checks. The app's shared freshwater-fish legal note continues to show Gauteng, Northern Cape, Free State and Limpopo requirements separately. Home keeping for an individual specimen remains NOT YET CHECKED where provenance or provincial requirements are unresolved.
 
@@ -63,7 +63,6 @@ Seriously Fish species profiles were used for the reported adult sizes, aquarium
 ## References
 
 - Seriously Fish — [Three-spot Gourami](https://www.seriouslyfish.com/species/trichopodus-trichopterus/)
-- Seriously Fish — [Croaking Gourami](https://www.seriouslyfish.com/species/trichopsis-vittata/)
 - Seriously Fish — [Bolivian Ram](https://www.seriouslyfish.com/species/mikrogeophagus-altispinosus/)
 - Seriously Fish — [Cockatoo Cichlid](https://www.seriouslyfish.com/species/apistogramma-cacatuoides/)
 - Seriously Fish — [Discus](https://www.seriouslyfish.com/species/symphysodon-aequifasciatus/)
@@ -84,8 +83,8 @@ Seriously Fish species profiles were used for the reported adult sizes, aquarium
 
 ## Inventory checkpoint
 
-- Before Batch 91: 898 unique canonical fish records.
-- Added: 15 unique Freshwater-only research candidates.
+- Before the 14 additions: 899 unique canonical fish records.
+- Added: 14 new Freshwater-only research candidates alongside the existing Glowlight Danio record (15 items total in Batch 91).
 - After Batch 91: **913 unique canonical fish records**.
 - Freshwater assignments: **842**; Brackish assignments: **127**; Marine assignments: **103**.
 - Total overlapping water memberships: **1,072**.
