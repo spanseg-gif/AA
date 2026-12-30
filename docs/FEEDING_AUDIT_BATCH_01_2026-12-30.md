@@ -7,7 +7,7 @@
 
 ## Findings
 
-The first 30 catalogue entries contain **19 existing species-specific diet/feeding summaries** in the active research-profile source and **11 entries with no species-specific Feeding notes found in that source**. The 19 existing summaries mostly describe natural diet and broad suitable food types. They do not, by themselves, establish all nine categories. Adult/juvenile/fry frequency, breeding/recovery feeding, measured portions, food-size/preparation, nutritional rotation, and community feeding management remain incomplete or unverified for most of this group.
+The first 30 catalogue entries contain **19 connected species-specific diet/feeding summaries**, **one orphaned Banded Archerfish profile under a mismatched ID**, and **10 entries with no species-specific Feeding notes found under their canonical inventory IDs**. The 19 connected summaries mostly describe natural diet and broad suitable food types. They do not, by themselves, establish all nine categories. These older `dietAndHealth` summaries were previously routed as Health text rather than Feeding content; the new app fallback now separates feeding sentences from health cautions, with live verification still pending. Adult/juvenile/fry frequency, breeding/recovery feeding, measured portions, food-size/preparation, nutritional rotation, and community feeding management remain incomplete or unverified for most of this group.
 
 ### Existing feeding evidence located (19)
 
@@ -35,9 +35,9 @@ The first 30 catalogue entries contain **19 existing species-specific diet/feedi
 
 ### No species-specific Feeding notes located (11)
 
-These records retain the nine-heading template, but the initial research-profile source scan found no species-specific Feeding note for them. They remain unresolved; this is not evidence that the fish do not eat or that a generic diet is appropriate.
+These records retain the nine-heading template, but the initial research-profile source scan found no species-specific Feeding note under their canonical inventory IDs. They remain unresolved; this is not evidence that the fish do not eat or that a generic diet is appropriate.
 
-2. Banded archerfish — `toxotes-jaculator`  
+2. Banded archerfish — inventory ID `toxotes-jaculator`; a researched profile exists as `toxotes-jaculatrix` but is not connected under the inventory ID. Resolve the identity-key mismatch before marking its Feeding audit passed.  
 21. Banded tilapia — `tilapia-sparrmanii`  
 22. Blue acara — `andinoacara-pulcher`  
 23. Blue neon cichlid — `paracyprichromis-nigripinnis`  
