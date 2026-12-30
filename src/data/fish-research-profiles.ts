@@ -40,67 +40,204 @@ export type FishResearchProfile = {
 
 export const FISH_FEEDING_SUBCATEGORIES = [
   {
-    id: 'natural-diet-foods',
-    label: 'Natural diet and suitable foods',
-    items: [
-      'Natural diet and feeding ecology in the wild',
-      'Suitable prepared staple foods and species-specific acceptance',
-      'Suitable live foods and prey',
-      'Suitable frozen foods',
-      'Vegetable, algae and other plant matter where appropriate',
-      'Food types to avoid and species-specific dietary cautions'
+    "id": "adult-frequency",
+    "label": "Adult feeding frequency",
+    "items": [
+      "Species-specific adult feeding frequency and feeds per day or week",
+      "Meal timing and natural day, dusk or night feeding pattern"
     ],
-    matches: ['natural diet', 'suitable food types', 'suitable foods', 'live foods', 'live prey', 'frozen foods', 'frozen prey', 'prepared foods', 'prepared staple foods', 'vegetable and plant matter', 'plant matter', 'algae', 'dietary cautions']
+    "matches": [
+      "adult feeding frequency",
+      "adult maintenance feeding schedule",
+      "adult feeding schedule",
+      "adult feeds per day"
+    ]
   },
   {
-    id: 'adult-frequency',
-    label: 'Adult feeding frequency',
-    items: ['Species-specific adult feeds per day or week', 'Meal timing and day, dusk or night feeding pattern'],
-    matches: ['adult feeding frequency', 'adult maintenance feeding schedule', 'adult feeding schedule', 'adult feeds per day']
+    "id": "juvenile-frequency",
+    "label": "Juvenile feeding frequency",
+    "items": [
+      "Species-specific juvenile and subadult feeding frequency",
+      "How feeding frequency changes with growth and body condition"
+    ],
+    "matches": [
+      "juvenile feeding frequency",
+      "juvenile feeding schedule",
+      "subadult feeding",
+      "growing young"
+    ]
   },
   {
-    id: 'juvenile-frequency',
-    label: 'Juvenile feeding frequency',
-    items: ['Species-specific juvenile and subadult feeding frequency', 'How feeding changes with growth and body condition'],
-    matches: ['juvenile feeding frequency', 'juvenile feeding schedule', 'subadult feeding', 'growing young']
+    "id": "fry-frequency",
+    "label": "Fry feeding frequency and first foods",
+    "items": [
+      "Fry feeding frequency by developmental stage",
+      "First foods, yolk-sac stage and suitable food particle size",
+      "Transition from first foods to juvenile diet"
+    ],
+    "matches": [
+      "fry feeding frequency",
+      "fry feeding schedule",
+      "first foods",
+      "yolk sac",
+      "newly hatched",
+      "baby brine"
+    ]
   },
   {
-    id: 'fry-frequency',
-    label: 'Fry feeding frequency and first foods',
-    items: ['Fry feeding frequency by developmental stage', 'First foods and appropriate food particle size', 'Transition from first foods to juvenile diet'],
-    matches: ['fry feeding frequency', 'fry feeding schedule', 'first foods', 'yolk sac', 'newly hatched', 'baby brine']
+    "id": "breeding-recovery",
+    "label": "Breeding and recovery feeding",
+    "items": [
+      "Conditioning diet before breeding",
+      "Feeding during spawning, breeding or parental care",
+      "Post-spawning, recovery and depleted-fish feeding"
+    ],
+    "matches": [
+      "breeding feeding",
+      "conditioning diet",
+      "breeding diet",
+      "recovery feeding",
+      "post-spawning",
+      "parental care feeding"
+    ]
   },
   {
-    id: 'breeding-recovery',
-    label: 'Breeding and recovery feeding',
-    items: ['Conditioning diet before breeding', 'Feeding during breeding, spawning or parental care', 'Post-spawning, recovery and depleted-fish feeding'],
-    matches: ['breeding feeding', 'conditioning diet', 'breeding diet', 'recovery feeding', 'post-spawning', 'parental care feeding']
+    "id": "portion-condition",
+    "label": "Portion sizes and signs of inadequate or excessive feeding",
+    "items": [
+      "Practical portion size and measured ration where supported",
+      "How much food is consumed during a meal",
+      "Signs of underfeeding, inadequate intake and poor body condition",
+      "Signs of overfeeding, excess food and waste"
+    ],
+    "matches": [
+      "portion sizes",
+      "portion size",
+      "measured portions",
+      "measured ration",
+      "underfeeding",
+      "underfed",
+      "hollow belly",
+      "sunken abdomen",
+      "poor body condition",
+      "overfeeding",
+      "overfed",
+      "excessive feeding",
+      "bloating",
+      "weight loss"
+    ]
   },
   {
-    id: 'portion-condition',
-    label: 'Portion sizes and signs of underfeeding or overfeeding',
-    items: ['Practical portion size and measured ration where supported', 'How much food is consumed during a meal', 'Signs of underfeeding and poor body condition', 'Signs of overfeeding and excess food or waste'],
-    matches: ['portion sizes', 'portion size', 'measured portions', 'measured ration', 'underfeeding', 'underfed', 'hollow belly', 'sunken abdomen', 'poor body condition', 'overfeeding', 'overfed', 'excessive feeding', 'bloating', 'weight loss']
+    "id": "variety-balance",
+    "label": "Food variety, suitable food types, rotation and nutritional balance",
+    "items": [
+      "Suitable staple and supplementary food types",
+      "Suitable live and frozen foods",
+      "Vegetable, algae and other plant matter where appropriate",
+      "Food rotation, variety and nutritional completeness",
+      "Species-specific foods to avoid and dietary cautions"
+    ],
+    "matches": [
+      "suitable food types",
+      "suitable foods",
+      "live foods",
+      "live prey",
+      "frozen foods",
+      "frozen prey",
+      "prepared staple foods",
+      "vegetable and plant matter",
+      "plant matter",
+      "algae",
+      "food variety",
+      "variety and rotation",
+      "nutritional balance",
+      "balanced diet",
+      "dietary variety",
+      "supplement"
+    ]
   },
   {
-    id: 'food-size-preparation',
-    label: 'Food size and preparation',
-    items: ['Food dimensions relative to mouth and gape', 'Floating, suspended or sinking food presentation', 'Preparation such as soaking, chopping, softening or removing shells where relevant'],
-    matches: ['food size', 'particle size', 'mouth gape', 'food preparation', 'prepared food size', 'soaking', 'chopping', 'softening', 'sinking food', 'floating food']
+    "id": "food-size-preparation",
+    "label": "Food size, preparation and suitable prepared foods",
+    "items": [
+      "Food dimensions relative to mouth size and gape",
+      "Floating, suspended or sinking food presentation",
+      "Preparation such as soaking, chopping, softening or removing shells where relevant",
+      "Suitability and preparation of commercial or prepared foods"
+    ],
+    "matches": [
+      "food size",
+      "particle size",
+      "mouth gape",
+      "food preparation",
+      "prepared food size",
+      "prepared foods",
+      "soaking",
+      "chopping",
+      "softening",
+      "sinking food",
+      "floating food"
+    ]
   },
   {
-    id: 'variety-balance',
-    label: 'Food variety and nutritional balance',
-    items: ['Suitable food rotation and variety', 'Nutritional balance and completeness', 'Species-specific need for animal, plant or mixed diet', 'Supplements only where supported by species-specific evidence'],
-    matches: ['food variety', 'variety and rotation', 'nutritional balance', 'balanced diet', 'dietary variety', 'supplement']
+    "id": "natural-diet",
+    "label": "Natural diet, feeding classification and feeding adaptations",
+    "items": [
+      "Natural diet and feeding ecology in the wild",
+      "Herbivore, omnivore, carnivore, insectivore, detritivore or specialist feeding classification where supported",
+      "Natural foraging and feeding adaptations",
+      "How wild feeding ecology informs—but does not automatically dictate—captive feeding"
+    ],
+    "matches": [
+      "natural diet",
+      "feeding classification",
+      "feeding adaptations",
+      "natural feeding adaptations",
+      "wild diet",
+      "foraging ecology",
+      "herbivore",
+      "omnivore",
+      "carnivore",
+      "insectivore",
+      "detritivore"
+    ]
   },
   {
-    id: 'feeding-management',
-    label: 'Feeding behaviour, timing, access and management',
-    items: ['Natural feeding behaviour and feeding location', 'How and where food should be delivered', 'Feeding duration and removal of leftovers', 'Competition, temperament and access in community aquariums', 'How to ensure every fish receives food', 'Species-specific feeding difficulties and cautions'],
-    matches: ['feeding behaviour', 'feeding location', 'feeding time', 'feeding duration', 'feeding access', 'community feeding', 'food access', 'competition', 'outcompete', 'leftovers', 'uneaten food', 'food removal', 'every fish', 'all fish feed', 'feeding difficulty', 'feeding method', 'delivery', 'natural feeding adaptations']
+    "id": "feeding-management",
+    "label": "Feeding behaviour, food access and feeding management",
+    "items": [
+      "Feeding behaviour, preferred feeding location and food delivery",
+      "Feeding timing, duration and practical meal management",
+      "Competition, temperament and access in community aquariums",
+      "How to ensure every fish receives food",
+      "Leftover food, removal and preventing waste accumulation",
+      "Species-specific feeding difficulties and cautions"
+    ],
+    "matches": [
+      "feeding behaviour",
+      "feeding location",
+      "feeding time",
+      "feeding duration",
+      "feeding access",
+      "community feeding",
+      "food access",
+      "competition",
+      "outcompete",
+      "leftovers",
+      "uneaten food",
+      "food removal",
+      "every fish",
+      "all fish feed",
+      "feeding difficulty",
+      "feeding method",
+      "delivery",
+      "feeding zone",
+      "daytime",
+      "dusk",
+      "night"
+    ]
   }
-] as const;;
+] as const;;;
 
 export const FISH_RESEARCH_CHECKLIST = [
   { section: '1. Fish identification', items: [
@@ -160,15 +297,15 @@ export const FISH_RESEARCH_CHECKLIST = [
     'Natural habitat simulation and aquascape'
   ]},
   { section: '6. Feeding and nutrition', items: [
-    'Natural diet and suitable foods',
     'Adult feeding frequency',
     'Juvenile feeding frequency',
     'Fry feeding frequency and first foods',
     'Breeding and recovery feeding',
-    'Portion sizes and signs of underfeeding or overfeeding',
-    'Food size and preparation',
-    'Food variety and nutritional balance',
-    'Feeding behaviour, timing, access and management'
+    'Portion sizes and signs of inadequate or excessive feeding',
+    'Food variety, suitable food types, rotation and nutritional balance',
+    'Food size, preparation and suitable prepared foods',
+    'Natural diet, feeding classification and feeding adaptations',
+    'Feeding behaviour, food access and feeding management'
   ]},
   { section: '7. Behaviour and temperament', items: [
     'Temperament',
