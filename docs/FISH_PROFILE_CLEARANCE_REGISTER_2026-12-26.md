@@ -104,7 +104,7 @@ Ten existing freshwater cichlid entries now have species-level research connecte
 
 All ten existing IDs were confirmed in the register before profile application. Each profile contains identity, adult size, distribution/habitat, researched water information, aquarium layout, behaviour, compatibility assessment, breeding, health/sourcing cautions, unresolved questions and the ten distinct Feeding fields. References are consolidated at the bottom of each profile. Where evidence is limited, numeric values and compatibility remain explicitly unresolved rather than inferred.
 
-**Conservation and suitability flags:** *Gymnogeophagus caaguazuensis* is assessed as Endangered in the wild; the profile requires captive-bred provenance and legal import checks. *Sandelia bainsii* is a range-restricted Endangered South African endemic. It remains in the catalogue for care and identification, with an Eastern Cape possession/capture permit warning; do not recommend wild collection or casual acquisition. *Sandelia capensis* is a separate species and must not be merged with *S. bainsii*.
+**Conservation and suitability flags:** *Gymnogeophagus caaguazuensis* is assessed as Endangered in the wild; the profile requires captive-bred provenance and legal import checks. *Sandelia bainsii* is a range-restricted Endangered South African endemic. It is excluded from the active catalogue because the 2013 national TOPS list requires a permit for possession, with exceptions limited to conservation purposes and educational display. *Sandelia capensis* is a separate species and must not be merged with *S. bainsii*.
 
 **Duplicate audit (28 December 2026):** the active register contains 811 rows, 811 unique IDs and 811 unique common-name titles. No exact duplicate fully specified scientific binomials were found. Repeated genus-only identities such as *Ancistrus* sp. and other L-number forms remain separate where locality/code identity is unresolved; do not merge by genus alone. Confirmed alias groups already merged remain one catalogue record (including L071/L181/L249 and L413/L416). *Panaque nigrolineatus* (Royal Pleco/L190) and the formally described subspecies *P. nigrolineatus laurafabianae* (Watermelon Pleco/L330) remain separate searchable locality-form entries, not duplicates; the 2020 taxonomic paper recognises the latter as a subspecies.
 
@@ -625,7 +625,6 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Boeseman's rainbowfish** — *Melanotaenia boesemani* · Other freshwater fish · Freshwater · `melanotaenia-boesemani`
 - **Brown's betta** — *Betta brownorum* · Other freshwater fish · Freshwater · `betta-brownorum`
 - **Cape galaxias** — *Galaxias zebratus* · Other freshwater fish · Freshwater · `galaxias-zebratus`
-- **Eastern Cape rocky** — *Sandelia bainsii* · Other freshwater fish · Freshwater · `sandelia-bainsii`
 - **Cape kurper** — *Sandelia capensis* · Other freshwater fish · Freshwater · `sandelia-capensis`
 - **Chinese algae eater (sucking loach)** — *Gyrinocheilus aymonieri* · Other freshwater fish · Freshwater · `gyrinocheilus-aymonieri`
 - **Clown barb** — *Barbodes everetti* · Other freshwater fish · Freshwater · `barbodes-everetti`
