@@ -1552,7 +1552,8 @@ test('South African possession and cultivation exclusions stay out of the active
 
   assert.ok(researchCatalogue.includes('EASTERN CAPE AND WESTERN CAPE — HOME KEEPING: PERMIT NEEDED'), 'Eastern Cape / Western Cape invertebrate captivity permit must be stated');
   assert.ok(researchCatalogue.includes('KWAZULU-NATAL — EXOTIC INVERTEBRATES: PERMIT REQUIRED'), 'KwaZulu-Natal exotic invertebrate import permit must be stated');
-  assert.ok(researchCatalogue.includes('MPUMALANGA — EXOTIC CRUSTACEANS: PERMIT NEEDED'), 'Mpumalanga exotic crustacean permit must be stated');
+  assert.ok(researchCatalogue.includes('MPUMALANGA — EXOTIC CRUSTACEANS: NOT CHECKED YET'), 'Mpumalanga Schedule 6 / section 34 interpretation uncertainty must be stated');
+  assert.ok(researchCatalogue.includes('section 1 defines as a live vertebrate excluding fish'), 'Mpumalanga exotic-animal definition conflict must be stated');
   assert.ok(researchCatalogue.includes('GAUTENG AND NORTH WEST — Sections 44–45'), 'Gauteng / North West invertebrate schedule scope must be stated');
 
   const provincialPlantNotes = [

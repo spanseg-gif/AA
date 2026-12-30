@@ -1522,7 +1522,7 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = [
     const mpumalangaInvertebrateNote = /MPUMALANGA/i.test(existingCaution)
       ? ''
       : candidate.category === 'Crustaceans'
-        ? 'MPUMALANGA — EXOTIC CRUSTACEANS: PERMIT NEEDED to keep, possess, sell, buy, donate, receive or convey any exotic crustacean under section 34(1)(b) and Schedule 6. A permit is also required to import any live exotic animal under section 34(1)(a). This Schedule 6 rule applies to exotic crustaceans; indigenous species need a separate protected-status check.'
+        ? 'MPUMALANGA — EXOTIC CRUSTACEANS: NOT CHECKED YET. Schedule 6 lists all exotic crustacean species, but section 34 applies to an “exotic animal”, which section 1 defines as a live vertebrate excluding fish; crustaceans are invertebrates. Section 35 and Schedule 7 apply only to the listed invertebrates (specified baboon spiders). The Schedule 6 wording and statutory definition do not align clearly, so do not state that section 34 conclusively requires a permit for ornamental shrimp or crayfish, and do not assume they are unrestricted. Written clarification from Mpumalanga Tourism and Parks Agency is needed before advising on home keeping, import or trade.'
         : 'MPUMALANGA — MOLLUSCS: Section 35 and Schedule 7 require permits for listed invertebrates; Schedule 7 lists specified baboon spiders, not the current aquarium mollusc candidates. No general home-possession permit was identified for these mollusc candidates under sections 34–35; this is not a full clearance and other rules still apply.';
     const gautengNorthWestInvertebrateNote = /GAUTENG|NORTH WEST/i.test(existingCaution)
       ? ''
