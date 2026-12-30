@@ -2292,3 +2292,8 @@ Catalogue entries 151–180 have undergone an initial Feeding evidence inventory
 - The 2010 by-law's general health-nuisance provisions still apply, but do not establish a fish-specific permit. The 2025/2026 consolidated municipal health/animal-keeping proposal remains public-participation material, not enacted law.
 - **Buffalo City / Greater East London aquarium home keeping: NOT CHECKED YET.** Do not infer a ban, permit requirement or exemption. Obtain PN 93/2000 and written municipal confirmation of territorial reach and interaction with the 2010 by-law.
 - Sources: official Buffalo City by-law index item 10 (PN 93/2000): https://www.buffalocity.gov.za/CM/uploads/documents/8953223440797.pdf; Environmental Health By-law, Gazette 2459, 22 October 2010: https://www.saflii.org/za/gaz/ZAECPrGaz/2010/183.pdf.
+
+
+### Provincial aquarium-law audit — 30 December 2026
+
+A nine-province legal research snapshot has been added at \`research/legal/SA_PROVINCIAL_AQUARIUM_LEGAL_AUDIT_2026-12-30.md\`. It separates possession from import, transport, buying, selling and release; records the Free State and Limpopo missing Gazette lists, the Mpumalanga crustacean definition conflict, the Northern Cape Schedule 5/section 43 interaction, and outstanding amendment/municipal checks. This is a research register, not legal clearance. Keep affected species at **NOT CHECKED YET** until the relevant species, schedule and activity are reconciled.
