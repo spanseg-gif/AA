@@ -14,7 +14,7 @@ export type CatalogueResearchCandidate = {
   summary?: string;
   caution?: string;
   sourceUrl?: string;
-  batch?: 1 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60 | 61 | 62 | 63 | 64 | 65;
+  batch?: 1 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60 | 61 | 62 | 63 | 64 | 65 | 66;
   aliases?: string[];
   references?: string[];
   researchNotes?: string[];
@@ -1894,6 +1894,18 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
     researchNotes: ['Pre-add screen compared accepted scientific name and recorded aliases against AA exclusion register, MLRA Annexure 9, NEMBA 2020 List 10, Marine TOPS Notice 476/2017 and CITES Appendices valid from 5 March 2026. No exact listed-taxon or applicable higher-taxon match was identified. Giant clams (Tridacnidae), abalone (Haliotis) and queen conch (Strombus gigas) remain excluded and were not added. Negative screen is not legal clearance.'],
     reviewedOn: '2026-12-30', status: 'Research candidate — not verified for stocking advice'
   }
+
+  {
+    id: 'za-marine-berghia-stephanieae', commonName: 'Berghia nudibranch', scientificName: 'Berghia stephanieae',
+    category: 'Snails and molluscs', subcategory: 'Other marine gastropods', waterTypes: ['Marine'],
+    aliases: ['Aiptasia-eating nudibranch', 'Aeolidiella stephanieae'],
+    summary: 'A small specialist sea slug used to control Aiptasia glass anemones in marine aquariums. It feeds on Aiptasia rather than ordinary prepared foods; once the prey population is exhausted, it can starve. It is delicate and vulnerable to pumps, filter intakes and predatory tank mates.',
+    caution: 'Specialist-only research candidate, not a general cleanup-crew animal. Do not add it unless the aquarium has a sustained Aiptasia food source and equipment/predator risks have been addressed. Marine mollusc possession and keeping remain subject to South African Marine Living Resources Act Regulation 55(1) and written DFFE clarification; do not collect from the sea or assume retail availability authorises home possession.',
+    sourceUrl: 'https://www.practicalfishkeeping.co.uk/features/marine-hitchhikers-natural-pest-control-for-reef-tanks', batch: 66,
+    references: ['https://www.practicalfishkeeping.co.uk/features/marine-hitchhikers-natural-pest-control-for-reef-tanks', 'https://www.sciencedirect.com/science/article/pii/S2352513426002760', 'https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1287507'],
+    researchNotes: ['Pre-add legal screen checked accepted name Berghia stephanieae and synonym Aeolidiella stephanieae against AA legal exclusion register, NEMBA 2020 List 10, MLRA Annexure 9 and Regulation 55, Marine TOPS Notice 476/2017, and CITES Appendices valid from 5 March 2026. No exact NEMBA List 10 or Marine TOPS match was found; no MLRA Annexure 9 named group applies. CITES checklist search did not return this species; this is not a legal clearance. Regulation 55(1) remains a permit hold for possession/keeping of marine invertebrates.'],
+    reviewedOn: '2026-12-30', status: 'Research candidate — not verified for stocking advice'
+  },
   {
     id: 'za-marine-cerithium-caeruleum', commonName: "East African cerith snail", scientificName: 'Cerithium caeruleum',
     category: 'Snails and molluscs', subcategory: "Sand and detritus snails", waterTypes: ['Marine'],
