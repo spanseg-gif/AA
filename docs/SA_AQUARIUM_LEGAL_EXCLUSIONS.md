@@ -306,11 +306,13 @@ The Western Cape Biodiversity Act 6 of 2021 is only partly in force. CapeNature�
 
 Sources: CapeNature Western Cape Biodiversity Act implementation page https://www.capenature.co.za/western-cape-biodiversity-act-2; draft consultation notice dated 11 September 2026 https://www.cesnet.co.za/draft-regulations-and-species-lists-for-stakeholder-comment-w-cape-biodiversityact6of2021; Ordinance 19 of 1974, sections 50, 52, 57–58 and Schedule 1 https://d7.westerncape.gov.za/eadp/sites/eadp.westerncape.gov.za/files/atoms/files/Nature_and_Environmental_Conservation_Ordinance_And_Regulations%2C_1974.pdf.
 
-## KwaZulu-Natal, Mpumalanga and North West — activity-specific rules
+## KwaZulu-Natal, Mpumalanga and North West — activity-specific freshwater rules
 
-- **KwaZulu-Natal:** section 139 requires prior Board approval before introducing fish into any waters. Section 151(1)(b) requires a permit to import live fish into or export live fish from the Province. Section 151(1)(c) separately controls the sale of trout. These provisions do not create a general permit requirement for ordinary home keeping of lawfully sourced aquarium fish.
+The following Chapter 5/Chapter IX fisheries provisions are applied to freshwater fish profiles; they are not used as blanket rules for marine aquarium fish.
+
+- **KwaZulu-Natal:** section 139 requires prior Board approval before introducing fish into any waters. Section 151(1)(b) requires a permit to import live fish into or export live fish from the Province. Section 151(1)(c) separately controls the sale of trout. These provisions do not create a general permit requirement for ordinary home keeping of lawfully sourced freshwater aquarium fish.
 - **Mpumalanga:** sections 62–64 require permits to release live fish into waters, sell live freshwater fish and import live fish into the Province. Section 66 is a sourcing rule for fish that may have been caught unlawfully; it is not a blanket possession permit for aquarium fish. Ordinary home keeping of lawfully sourced fish is not prohibited by these provisions alone.
-- **North West:** sections 79–81 require permits to release live fish into waters, sell live freshwater fish and import live fish into the Province. Section 83 addresses fish received or possessed without a reasonable basis to believe they were caught lawfully. It does not create a general permit requirement for ordinary home keeping of lawfully sourced aquarium fish.
+- **North West:** sections 79–81 require permits to release live fish into waters, sell live freshwater fish and import live fish into the Province. Section 83 addresses fish received or possessed without a reasonable basis to believe they were caught lawfully. It does not create a general permit requirement for ordinary home keeping of lawfully sourced freshwater aquarium fish.
 
 The app now displays these activity-specific notes on fish profiles. They keep home possession separate from import, sale, release and lawful-source requirements.
 
