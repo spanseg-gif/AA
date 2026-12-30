@@ -38,6 +38,7 @@ Other listed animals for which possession is expressly exempted were **not** rem
 - Common Yabby — *Cherax destructor* — possession exemption applies; do not infer that breeding, transfer, sale, purchase or release is permitted.
 - Redclaw Crayfish — *Cherax quadricarinatus* — possession exemption applies; do not infer that breeding, transfer, sale, purchase or release is permitted.
 - Spiny-cheek Crayfish — *Faxonius limosus* (listed under the synonym *Orconectes limosus*) — possession exemption applies; do not infer that breeding, transfer, sale, purchase or release is permitted.
+- Quilted Melania Snail — *Tarebia granifera* — Category 1b; possession is exempted, but import, breeding/propagation, movement, sale, purchase and other acquisition activities remain prohibited. Retained as an existing-owner research candidate with a legal warning, not a sourcing recommendation.
 - Common Carp — *Cyprinus carpio* — the national schedule applies area-specific restrictions and explicitly exempts ornamental koi from all restricted activities except release. The catalogue record remains; release/transfer rules still apply.
 
 The possession exemption is not a statement that a specimen may lawfully be acquired or traded.
