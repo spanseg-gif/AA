@@ -22,7 +22,7 @@ export const MARINE_FISH_RESEARCH_BATCH_02: Record<string, FishResearchProfile> 
       dietAndHealth: 'Omnivorous reef fish. Feed a varied marine diet with suitable meaty and plant-based components; a measured captive feeding schedule and ration still need species-specific research.',
       lifespanGrowthSourcing: 'Wild distribution and adult size are recorded in the linked species sources. A reliable species-specific captive lifespan, growth curve, health profile and wild-caught versus captive-bred trade breakdown have not yet been reconciled.',
       breeding: 'Eggs are demersal and attached to a surface; the male guards and aerates them. Captive rearing has been documented.',
-      communitySuitability: { verdict: 'Conditional', reason: 'A relatively small marine fish with a well-established aquarium history, but marine water stability, pair aggression, anemone compatibility and legal permission must be addressed. This draft is not stocking approval.' },
+      communitySuitability: { verdict: 'Conditional' as const, reason: 'A relatively small marine fish with a well-established aquarium history, but marine water stability, pair aggression, anemone compatibility and legal permission must be addressed. This draft is not stocking approval.' },
       southAfricaLegal: legalPending,
       unresolved: [
         'Verify captive temperature, salinity/SG, pH, alkalinity, calcium and magnesium from at least two reliable species-specific sources.',
@@ -56,7 +56,7 @@ export const MARINE_FISH_RESEARCH_BATCH_02: Record<string, FishResearchProfile> 
       dietAndHealth: 'Omnivorous reef fish. Exact captive diet balance, feeding frequency and portion guidance require further species-specific research.',
       lifespanGrowthSourcing: 'Wild distribution and adult size are recorded in the linked species sources. A reliable species-specific captive lifespan, growth curve, health profile and wild-caught versus captive-bred trade breakdown have not yet been reconciled.',
       breeding: 'Demersal eggs are attached to a surface and guarded by the male; species-specific captive rearing evidence needs fuller review.',
-      communitySuitability: { verdict: 'Conditional', reason: 'Suitable only where marine water quality, pair behaviour and correct identification are managed. Do not confuse with A. ocellaris or infer identical care in every detail.' },
+      communitySuitability: { verdict: 'Conditional' as const, reason: 'Suitable only where marine water quality, pair behaviour and correct identification are managed. Do not confuse with A. ocellaris or infer identical care in every detail.' },
       southAfricaLegal: legalPending,
       unresolved: [
         'Verify captive temperature, salinity/SG, pH, alkalinity, calcium and magnesium from at least two reliable species-specific sources.',
@@ -90,7 +90,7 @@ export const MARINE_FISH_RESEARCH_BATCH_02: Record<string, FishResearchProfile> 
       dietAndHealth: 'Omnivorous. Captive diet proportions, frequency and measured portions require further research; offer varied marine foods and monitor actual intake.',
       lifespanGrowthSourcing: 'Wild distribution and adult size are recorded in the linked species sources. A reliable species-specific captive lifespan, growth curve, health profile and wild-caught versus captive-bred trade breakdown have not yet been reconciled.',
       breeding: 'Oviparous; eggs attach to a surface and males guard and aerate them. Captive rearing has been reported.',
-      communitySuitability: { verdict: 'Conditional', reason: 'Can be territorial and larger than some common clownfish. Pairing, tank footprint and tankmate selection need a species-specific plan.' },
+      communitySuitability: { verdict: 'Conditional' as const, reason: 'Can be territorial and larger than some common clownfish. Pairing, tank footprint and tankmate selection need a species-specific plan.' },
       southAfricaLegal: legalPending,
       unresolved: [
         'Verify captive temperature, salinity/SG, pH, alkalinity, calcium and magnesium from at least two reliable species-specific sources.',
@@ -124,7 +124,7 @@ export const MARINE_FISH_RESEARCH_BATCH_02: Record<string, FishResearchProfile> 
       dietAndHealth: 'Wild foods include algae, pelagic tunicates and copepods. Captive feeding should reflect this mixed diet; exact portions and frequency remain to be researched.',
       lifespanGrowthSourcing: 'Wild distribution and adult size are recorded in the linked species sources. A reliable species-specific captive lifespan, growth curve, health profile and wild-caught versus captive-bred trade breakdown have not yet been reconciled.',
       breeding: 'Oviparous; demersal eggs adhere to a surface and males guard and aerate them.',
-      communitySuitability: { verdict: 'Conditional', reason: 'Small but territorial. Provide suitable marine conditions, hiding places and careful tankmate selection; do not label it universally peaceful.' },
+      communitySuitability: { verdict: 'Conditional' as const, reason: 'Small but territorial. Provide suitable marine conditions, hiding places and careful tankmate selection; do not label it universally peaceful.' },
       southAfricaLegal: legalPending,
       unresolved: [
         'Verify captive temperature, salinity/SG, pH, alkalinity, calcium and magnesium from at least two reliable species-specific sources.',
@@ -157,7 +157,7 @@ export const MARINE_FISH_RESEARCH_BATCH_02: Record<string, FishResearchProfile> 
       dietAndHealth: 'Omnivorous/planktivorous reef feeder; reported foods include zooplankton, benthic invertebrates and algae. Captive feeding frequency and ration remain unresolved.',
       lifespanGrowthSourcing: 'Wild distribution and adult size are recorded in the linked species sources. A reliable species-specific captive lifespan, growth curve, health profile and wild-caught versus captive-bred trade breakdown have not yet been reconciled.',
       breeding: 'Oviparous; eggs are laid in nests and guarded by males. Hatching has been reported within several days, followed by planktonic larvae.',
-      communitySuitability: { verdict: 'Conditional', reason: 'Territorial breeding behaviour can cause persistent aggression. Needs careful group and tankmate planning and a stable marine system.' },
+      communitySuitability: { verdict: 'Conditional' as const, reason: 'Territorial breeding behaviour can cause persistent aggression. Needs careful group and tankmate planning and a stable marine system.' },
       southAfricaLegal: legalPending,
       unresolved: [
         'Verify captive temperature, salinity/SG, pH, alkalinity, calcium and magnesium from at least two reliable species-specific sources.',
@@ -191,7 +191,7 @@ export const MARINE_FISH_RESEARCH_BATCH_02: Record<string, FishResearchProfile> 
       dietAndHealth: 'Feeds on zooplankton in the water column. Use appropriately sized marine foods; detailed captive diet balance and frequency still need verification.',
       lifespanGrowthSourcing: 'Wild distribution and adult size are recorded in the linked species sources. A reliable species-specific captive lifespan, growth curve, health profile and wild-caught versus captive-bred trade breakdown have not yet been reconciled.',
       breeding: 'Oviparous; eggs adhere to a surface and males guard and aerate them.',
-      communitySuitability: { verdict: 'Conditional', reason: 'Often regarded as less aggressive than some damselfishes, but it is still territorial and requires compatible tankmates and a stable marine system.' },
+      communitySuitability: { verdict: 'Conditional' as const, reason: 'Often regarded as less aggressive than some damselfishes, but it is still territorial and requires compatible tankmates and a stable marine system.' },
       southAfricaLegal: legalPending,
       unresolved: [
         'Verify captive temperature, salinity/SG, pH, alkalinity, calcium and magnesium from at least two reliable species-specific sources.',
@@ -226,7 +226,7 @@ export const MARINE_FISH_RESEARCH_BATCH_02: Record<string, FishResearchProfile> 
       dietAndHealth: 'Browses microalgae and detritus and also takes marine invertebrate foods. A varied diet is needed; exact daily ration and feeding frequency require further research.',
       lifespanGrowthSourcing: 'Wild distribution and adult size are recorded in the linked species sources. A reliable species-specific captive lifespan, growth curve, health profile and wild-caught versus captive-bred trade breakdown have not yet been reconciled.',
       breeding: 'Sex change and pelagic spawning are described for the genus; species-specific captive breeding success and larval protocol remain unresolved.',
-      communitySuitability: { verdict: 'Conditional', reason: 'Requires stable marine water and a mature grazing environment; some individuals nip corals and sessile invertebrates. Reef compatibility is individual, not guaranteed.' },
+      communitySuitability: { verdict: 'Conditional' as const, reason: 'Requires stable marine water and a mature grazing environment; some individuals nip corals and sessile invertebrates. Reef compatibility is individual, not guaranteed.' },
       southAfricaLegal: legalPending,
       unresolved: [
         'Verify captive temperature, salinity/SG, pH, alkalinity, calcium and magnesium from at least two reliable species-specific sources.',
@@ -261,7 +261,7 @@ export const MARINE_FISH_RESEARCH_BATCH_02: Record<string, FishResearchProfile> 
       dietAndHealth: 'Feeds on sponges and other encrusting organisms, including tunicates. Its specialist natural diet makes routine captive feeding a significant challenge.',
       lifespanGrowthSourcing: 'Wild distribution and adult size are recorded in the linked species sources. A reliable species-specific captive lifespan, growth curve, health profile and wild-caught versus captive-bred trade breakdown have not yet been reconciled.',
       breeding: 'Pair formation is reported. Species-specific captive spawning, egg incubation and larval rearing need further research.',
-      communitySuitability: { verdict: 'No', reason: 'Not recommended for ordinary home aquariums because of its very large adult size, specialist diet and space needs.' },
+      communitySuitability: { verdict: 'No' as const, reason: 'Not recommended for ordinary home aquariums because of its very large adult size, specialist diet and space needs.' },
       southAfricaLegal: legalPending,
       unresolved: [
         'Verify captive temperature, salinity/SG, pH, alkalinity, calcium and magnesium from at least two reliable species-specific sources.',
@@ -295,7 +295,7 @@ export const MARINE_FISH_RESEARCH_BATCH_02: Record<string, FishResearchProfile> 
       dietAndHealth: 'Uses its elongated snout to take benthic invertebrates. Wild diet includes small invertebrate prey; reliable captive food acceptance and feeding schedule vary and require close monitoring.',
       lifespanGrowthSourcing: 'Wild distribution and adult size are recorded in the linked species sources. A reliable species-specific captive lifespan, growth curve, health profile and wild-caught versus captive-bred trade breakdown have not yet been reconciled.',
       breeding: 'Oviparous; species-specific captive breeding and larval rearing details remain incomplete.',
-      communitySuitability: { verdict: 'Conditional', reason: 'A specialist feeder that may fail to thrive if it does not accept prepared foods. Not a beginner recommendation; brackish habitat records are retained alongside marine.' },
+      communitySuitability: { verdict: 'Conditional' as const, reason: 'A specialist feeder that may fail to thrive if it does not accept prepared foods. Not a beginner recommendation; brackish habitat records are retained alongside marine.' },
       southAfricaLegal: legalPending,
       unresolved: [
         'Verify captive temperature, salinity/SG, pH, alkalinity, calcium and magnesium from at least two reliable species-specific sources.',
@@ -329,7 +329,7 @@ export const MARINE_FISH_RESEARCH_BATCH_02: Record<string, FishResearchProfile> 
       dietAndHealth: 'Adults feed on nudibranchs, tubeworm tentacles and other benthic invertebrates, as well as algae and coral polyps. This diet means it is not reliably reef-safe.',
       lifespanGrowthSourcing: 'Wild distribution and adult size are recorded in the linked species sources. A reliable species-specific captive lifespan, growth curve, health profile and wild-caught versus captive-bred trade breakdown have not yet been reconciled.',
       breeding: 'Oviparous; pairs form during breeding. Captive larval and rearing requirements need further research.',
-      communitySuitability: { verdict: 'Conditional', reason: 'A specialised feeder that may consume coral polyps and other reef invertebrates. Consider only a suitable fish-only or carefully planned specialist system.' },
+      communitySuitability: { verdict: 'Conditional' as const, reason: 'A specialised feeder that may consume coral polyps and other reef invertebrates. Consider only a suitable fish-only or carefully planned specialist system.' },
       southAfricaLegal: legalPending,
       unresolved: [
         'Verify captive temperature, salinity/SG, pH, alkalinity, calcium and magnesium from at least two reliable species-specific sources.',
@@ -364,7 +364,7 @@ export const MARINE_FISH_RESEARCH_BATCH_02: Record<string, FishResearchProfile> 
       dietAndHealth: 'Feeds mainly on zooplankton in the water column. Captive care requires frequent access to appropriately sized planktonic foods; precise portions and schedule need further verification.',
       lifespanGrowthSourcing: 'Wild distribution and adult size are recorded in the linked species sources. A reliable species-specific captive lifespan, growth curve, health profile and wild-caught versus captive-bred trade breakdown have not yet been reconciled.',
       breeding: 'Protogynous hermaphrodite with pelagic spawning. Captive larval rearing details remain to be researched.',
-      communitySuitability: { verdict: 'Conditional', reason: 'Needs a group/harem structure, open swimming space and reliable frequent feeding. Not suitable where its feeding needs cannot be met.' },
+      communitySuitability: { verdict: 'Conditional' as const, reason: 'Needs a group/harem structure, open swimming space and reliable frequent feeding. Not suitable where its feeding needs cannot be met.' },
       southAfricaLegal: legalPending,
       unresolved: [
         'Verify captive temperature, salinity/SG, pH, alkalinity, calcium and magnesium from at least two reliable species-specific sources.',
@@ -399,7 +399,7 @@ export const MARINE_FISH_RESEARCH_BATCH_02: Record<string, FishResearchProfile> 
       dietAndHealth: 'Adults feed on small crustaceans. Provide suitable meaty marine foods and verify feeding response; exact feeding frequency and ration need research.',
       lifespanGrowthSourcing: 'Wild distribution and adult size are recorded in the linked species sources. A reliable species-specific captive lifespan, growth curve, health profile and wild-caught versus captive-bred trade breakdown have not yet been reconciled.',
       breeding: 'Oviparous and monogamous according to FishBase; captive breeding details are incomplete.',
-      communitySuitability: { verdict: 'Conditional', reason: 'May prey on small ornamental crustaceans and needs secure perches and oxygenated water. Do not assume shrimp-safe compatibility.' },
+      communitySuitability: { verdict: 'Conditional' as const, reason: 'May prey on small ornamental crustaceans and needs secure perches and oxygenated water. Do not assume shrimp-safe compatibility.' },
       southAfricaLegal: legalPending,
       unresolved: [
         'Verify captive temperature, salinity/SG, pH, alkalinity, calcium and magnesium from at least two reliable species-specific sources.',
@@ -432,7 +432,7 @@ export const MARINE_FISH_RESEARCH_BATCH_02: Record<string, FishResearchProfile> 
       dietAndHealth: 'A wrasse with a natural invertebrate-feeding ecology. Exact prey range, captive diet balance and feeding frequency require species-specific confirmation.',
       lifespanGrowthSourcing: 'Wild distribution and adult size are recorded in the linked species sources. A reliable species-specific captive lifespan, growth curve, health profile and wild-caught versus captive-bred trade breakdown have not yet been reconciled.',
       breeding: 'Distinct pairing during breeding is reported; captive egg and larval care remain unresolved.',
-      communitySuitability: { verdict: 'Conditional', reason: 'Requires suitable sand habitat and compatible tankmates. Invertebrate predation and species-identification issues need to be considered.' },
+      communitySuitability: { verdict: 'Conditional' as const, reason: 'Requires suitable sand habitat and compatible tankmates. Invertebrate predation and species-identification issues need to be considered.' },
       southAfricaLegal: legalPending,
       unresolved: [
         'Verify captive temperature, salinity/SG, pH, alkalinity, calcium and magnesium from at least two reliable species-specific sources.',
@@ -466,7 +466,7 @@ export const MARINE_FISH_RESEARCH_BATCH_02: Record<string, FishResearchProfile> 
       dietAndHealth: 'Puffer with a beak-like dental structure and an invertebrate-based natural feeding ecology. Exact captive diet composition, hard-food requirements and feeding schedule require further research.',
       lifespanGrowthSourcing: 'Wild distribution and adult size are recorded in the linked species sources. A reliable species-specific captive lifespan, growth curve, health profile and wild-caught versus captive-bred trade breakdown have not yet been reconciled.',
       breeding: 'Species-specific captive breeding and larval rearing details remain unresolved.',
-      communitySuitability: { verdict: 'Conditional', reason: 'Not reliably reef-safe; assess coral and invertebrate risk and ensure an appropriate long-term diet before considering it.' },
+      communitySuitability: { verdict: 'Conditional' as const, reason: 'Not reliably reef-safe; assess coral and invertebrate risk and ensure an appropriate long-term diet before considering it.' },
       southAfricaLegal: legalPending,
       unresolved: [
         'Verify captive temperature, salinity/SG, pH, alkalinity, calcium and magnesium from at least two reliable species-specific sources.',
@@ -500,7 +500,7 @@ export const MARINE_FISH_RESEARCH_BATCH_02: Record<string, FishResearchProfile> 
       dietAndHealth: 'Algae-grazing surgeonfish. Provide a consistent marine algae/vegetable component alongside an appropriate varied diet; measured captive rations and frequency require further research.',
       lifespanGrowthSourcing: 'Wild distribution and adult size are recorded in the linked species sources. A reliable species-specific captive lifespan, growth curve, health profile and wild-caught versus captive-bred trade breakdown have not yet been reconciled.',
       breeding: 'Species-specific captive breeding and larval rearing requirements remain unresolved.',
-      communitySuitability: { verdict: 'Conditional', reason: 'Adult size and activity require a large, mature marine system. Territoriality and diet must be considered; this is not a small-tank fish.' },
+      communitySuitability: { verdict: 'Conditional' as const, reason: 'Adult size and activity require a large, mature marine system. Territoriality and diet must be considered; this is not a small-tank fish.' },
       southAfricaLegal: legalPending,
       unresolved: [
         'Verify captive temperature, salinity/SG, pH, alkalinity, calcium and magnesium from at least two reliable species-specific sources.',
