@@ -193,3 +193,12 @@ Do not add a candidate first and check legal restrictions later. Each section re
 - Pre-add screen checked the AA exclusion register, NEMBA 2020 List 10, MLRA Annexure 9, official Marine TOPS Notice 476/2017 and current CITES Checklist exact-name results. No exact species/synonym or relevant higher-taxon listing was identified in the reviewed material. This is a narrow schedule comparison, not blanket legal clearance.
 - MLRA Regulation 55(1) permit hold remains. Home keeping/possession is **NOT CHECKED YET** pending written DFFE clarification. Collection, import, domestic trade, provincial movement and source-country export rules remain separate checks.
 - No fixed minimum tank size, stocking ratio, breeding claim or guaranteed reef-safety claim assigned. Full report: `research/catalogue/invertebrates/marine-mollusc-batch-83.md`.
+
+
+## Marine mollusc candidate triage — Batch 84 — 30 December 2026
+
+- No new catalogue records added; two tropical abalone candidates were held.
+- Variable Abalone (*Haliotis varia*): shallow Indo-West Pacific algae grazer, about 6–8 cm. Hatchery spawning/larval-rearing research exists, but specialist aquarium references report no successful aquarium keeping or captive-bred aquarium availability. Hatchery success is not evidence of long-term display-aquarium suitability.
+- Donkey's Ear Abalone (*Haliotis asinina*): about 9–12 cm. One retailer markets it for marine aquaria, but a specialist aquarium profile reports no successful aquarium keeping records. Aquaculture broodstock/hatchery success does not resolve this conflict.
+- Both accepted names/common names were checked against the active catalogue source; neither is already recorded. Neither passed the aquarium suitability gate, so no pre-add legal clearance is claimed. If reconsidered, run the full prohibited-list and legal screen before insertion.
+- Full review: `research/catalogue/invertebrates/marine-mollusc-batch-84.md`.
