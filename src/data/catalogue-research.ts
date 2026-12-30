@@ -1651,8 +1651,7 @@ const MARINE_CRUSTACEAN_RESEARCH_NOTES: Record<string, Pick<CatalogueResearchCan
       'Reported diet is carnivorous and detritivorous. It may consume host mucus and, if food is insufficient, nip host tentacles; a complete captive feeding schedule is not established.',
       'Do not infer compatibility with every anemone or coral from the general host association. Exact host matching, long-term captive survival and breeding outcomes remain open.'
     ]
-  }
-
+  },
   'clibanarius-tricolor': {
     reviewedOn: '2026-12-30',
     references: ['https://www.saltcorner.com/LMAM/ShowChapter.php?ChapterID=23', 'https://itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=98191'],
