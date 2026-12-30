@@ -1803,8 +1803,13 @@ The initial 16-goby-only correction was expanded into a full classification pass
 ## Aquarium Adventures — Brackish Fish Batch 18 checkpoint — 30 December 2026
 
 - Fifteen new canonical fish identities screened against the GitHub-only inventory and added once each; no duplicate IDs or common-name titles.
-- Fifteen research-incomplete profiles applied in `src/data/brackish-fish-research-batch-18.ts`, connected through the canonical profile map, with the standard twelve research categories, ten Feeding fields and bottom-only references.
+- Fifteen research-incomplete profiles applied in `src/data/brackish-fish-research-batch-18.ts`, connected through the canonical profile map, with twelve research sections, the current shared Feeding template and bottom-only references.
 - Water-type reconciliation: 13 Freshwater-primary fish retain secondary Brackish habitat tags; only Banded Lampeye (*Aplocheilichthys spilauchen*) and Black Bream (*Acanthopagrus butcheri*) are Brackish-primary. Smallmouth Hardyhead is Freshwater-primary because freshwater use is documented, despite its estuarine preference and broad salinity tolerance.
 - Active inventory after allocation: **866 unique fish**, **820 Freshwater**, **135 Brackish**, and **78 Marine** assignments (overlapping); **46 Brackish-primary directory fish**; **44 populated fish groups**.
 - Added appropriate freshwater group labels for Gudgeons, Halfbeaks, Pipefish and seahorses, and Hardyheads and silversides. No image assets or assignments changed.
-- **Status:** Implemented in GitHub; automated regression, type-check, build, Pages publication and live browser verification pending.
+- **Status: Completed & verified.** GitHub Actions workflow [#52700993134](https://github.com/spanseg-gif/AA/actions/runs/52700993134) passed safe regression tests, TypeScript checking, production build, Pages publication, live homepage/bundle/deployed-commit checks and Chromium rendering. Chromium opened all 15 Batch 18 detail pages and verified scientific identity, Feeding content and the Freshwater brackish-compatibility note where applicable. Verified deployed main commit: `733a6a93724a75b14e80c284e139d6a5741d1260`.
+
+
+### Feeding-template reconciliation item — 30 December 2026
+
+The current shared repository checklist contains ten Feeding fields, while a later user instruction specified a nine-field structure. The exact approved nine labels / the field to remove are not established by the current source files. Batch 18 did not change the shared Feeding template; do not treat its field count as final until this is resolved.
