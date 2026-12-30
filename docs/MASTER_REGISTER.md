@@ -2255,3 +2255,13 @@ Catalogue entries 151–180 have undergone an initial Feeding evidence inventory
 - eThekwini: applied NOT CHECKED YET. The official register lists the Animals By-law 2022 under Draft By-laws. The Public Health By-law PDF located is marked for public participation and is not treated as enacted. Obtain the current gazetted animal-keeping rules.
 - Added these three notices and source links to freshwater/brackish and marine-only fish legal profiles. Corrected the legal exclusion register and added regression tests.
 - No species were added or removed. Tests, merge, deployment and live verification remain pending.
+
+
+## Inxuba Yethemba municipal aquarium legal hold — 30 December 2026
+
+- Verified the Prevention of Public Nuisances and Public Nuisances Arising from Keeping of Animals By-law in Eastern Cape Provincial Gazette 5503, 22 September 2025.
+- Section 1 defines “animal” to include domestic animals, wild animals, reptiles and certain insects, but excludes pets; “pet” means a tame animal kept in a household. Fish are not expressly named.
+- Section 4(1) requires written municipal permission for animals excluding pets. Whether ornamental fish qualify as household pets or fall under the animal definition remains unresolved; status applied as NOT CHECKED YET.
+- Section 31 repeals earlier municipal by-laws insofar as they relate to matters provided for in the 2025 by-law. The 2013 animal-keeping by-law is not treated as the current rule without considering this clause.
+- Added legal notes and source links to freshwater/brackish and marine-only profiles, updated the legal register and added regression coverage. No species were added or removed.
+- Sources: https://www.saflii.org/za/gaz/ZAECPrGaz/2025/167.pdf#page=81; https://www.saflii.org/za/gaz/ZAECPrGaz/2013/55.pdf#page=43.
