@@ -491,7 +491,7 @@ This is a municipal-text review, not written confirmation from the City. The Eku
 
 ## Limpopo section 57 clarification — fish definition and action-by-action status
 
-A further check of the definitions in the Limpopo Environmental Management Act 7 of 2003 confirms that “aquatic biota” means any organism that depends on an aquatic environment for survival. Aquarium fish therefore fall within this definition; the section 57 control is not limited to wild-caught fish or aquaculture stock.
+A further check of the definitions in the Limpopo Environmental Management Act 7 of 2003 confirms that “aquatic biota” means any organism that depends on an aquatic environment for survival. This includes aquarium fish, aquatic invertebrates and aquatic plants; section 57 is not limited to wild-caught fish or commercial aquaculture stock.
 
 For every fish profile, keep these activities separate:
 
@@ -500,6 +500,12 @@ For every fish profile, keep these activities separate:
 - **Moving a fish within Limpopo:** section 57(1)(c) requires a permit unless the exact species is on that Gazette exemption list.
 - **Carrying a fish through Limpopo:** section 57(2) separately requires a permit unless the exact species is on the same kind of Gazette list.
 - **Releasing a fish into an aquatic system:** section 57(1)(b) requires a permit, except for a person returning the fish alive to the same aquatic system where it was caught. This is not permission to release aquarium fish into rivers, dams or wetlands.
+
+- **Aquaculture:** section 57(1)(a) requires a permit to establish or operate an aquaculture process. The Act defines aquaculture broadly around managed production, including interventions in breeding, stocking, feeding or predator control. A small home breeding or plant-production setup may need a provincial interpretation; do not automatically treat all ordinary display aquariums as aquaculture.
+- **Schedule 9 aquatic growths:** section 57(1)(d) separately controls possession, cultivation, sale, purchase, donation, receiving as a gift, import, conveyance and placement in water of listed aquatic growths. This is why the home-possession answer under section 57(1)(c) must not be applied to Schedule 9 plants.
+- **Invertebrates:** section 61 adds separate controls for Schedule 10 invertebrates and alien invertebrates. Section 57 still applies to their live aquatic-biota transactions and movement; the section 61 rules are additional, not a replacement.
+- **Current exemption list:** no current MEC species exemption list was located in the accessible sources checked. The official Limpopo Gazette index shows a 20 May 2026 issue (No. 3816), but the accessible listing has no downloadable file for that issue, so its contents could not be checked. This does not prove that no exemption notice exists.
+- **App application:** the general section 57 warning is now shown on all fish and aquatic-plant profiles and on the snail/crustacean research candidates. Schedule 9 plants and Schedule 10 invertebrates retain their separate species-specific warnings.
 
 The exact current MEC Gazette exemption list has not yet been located or verified. Therefore the permit status for buying, selling, gifting, receiving, importing or moving each particular fish in Limpopo remains **NOT CHECKED YET** until that exact taxon is checked against the current list. Do not mark those activities permit-free merely because the fish is commonly sold in shops.
 
