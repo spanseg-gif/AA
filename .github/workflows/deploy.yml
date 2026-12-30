@@ -245,7 +245,7 @@ jobs:
             // Marine crustacean batch 03: confirm the group is browseable and the individual research card opens in Marine Water.
             await page.goto('https://spanseg-gif.github.io/AA/', { waitUntil: 'domcontentloaded', timeout: 60000 });
             await page.locator('.nav-item').filter({ hasText: 'Marine Water' }).first().click();
-            await page.locator('.dashboard-tile').filter({ hasText: 'Shrimp and other crustaceans' }).first().click();
+            await page.locator('.category-card').filter({ hasText: 'Shrimp and other crustaceans' }).first().click();
             await page.locator('.dashboard-tile').filter({ hasText: 'Hermit crabs' }).first().click();
             const crustaceanSearch = page.locator('.directory-search input').last();
             await crustaceanSearch.fill('Electric blue hermit crab');
@@ -264,7 +264,7 @@ jobs:
             // Marine crustacean batch 62: confirm the peppermint-shrimp subcategory and individual research card.
             await page.goto('https://spanseg-gif.github.io/AA/', { waitUntil: 'domcontentloaded', timeout: 60000 });
             await page.locator('.nav-item').filter({ hasText: 'Marine Water' }).first().click();
-            await page.locator('.dashboard-tile').filter({ hasText: 'Shrimp and other crustaceans' }).first().click();
+            await page.locator('.category-card').filter({ hasText: 'Shrimp and other crustaceans' }).first().click();
             await page.locator('.dashboard-tile').filter({ hasText: 'Peppermint shrimp' }).first().click();
             const peppermintSearch = page.locator('.directory-search input').last();
             await peppermintSearch.fill('Florida peppermint shrimp');
