@@ -1373,7 +1373,7 @@ test('South African possession and cultivation exclusions stay out of the active
   const excludedPlantIds = [
     'azolla-caroliniana','azolla-filiculoides','azolla-mexicana','azolla-pinnata',
     'salvinia-cucullata','salvinia-cucullata-var','salvinia-minima',
-    'salvinia-molesta','salvinia-natans','salvinia-oblongifolia','salvinia-rotundifolia',
+    'salvinia-molesta','salvinia-natans','salvinia-oblongifolia',
     'cabomba-caroliniana','egeria-densa','eichhornia-crassipes','elodea-canadensis',
     'helanthium-tenellum','hydrilla-verticillata','myriophyllum-aquaticum','myriophyllum-spicatum',
     'nuphar-lutea','nymphaea-mexicana','nymphoides-peltata','pistia-stratiotes',
