@@ -16,7 +16,7 @@ type MatchType = 'exact' | 'lookalike';
 type UploadMode = 'additional' | 'replace';
 const MAX_ADDITIONAL_PHOTOS = 5;
 const AI_CREDIT = 'Aquarium Adventures (AI-generated)';
-const AI_PERMISSION = 'Reuse permission granted by Aquarium Adventures for sharing, adaptation and commercial use.';
+const AI_PERMISSION = 'Reuse permission granted by Aquarium Adventures — may be reused anywhere, at any time.';
 type ExistingOverride = {
   fish_id: string;
   common_name: string;
@@ -331,7 +331,7 @@ export default function AdminPhotoUpload() {
           </>}
           <fieldset className="aa-admin-photo-mode"><legend>What do you want to do?</legend><label><input type="radio" name="aa-photo-mode" checked={uploadMode === 'additional'} onChange={() => setUploadMode('additional')}/> Add another photo (keep the current main photo)</label><label><input type="radio" name="aa-photo-mode" checked={uploadMode === 'replace'} onChange={() => setUploadMode('replace')}/> Replace the main photo</label></fieldset>
           {uploadMode === 'replace' && existing && <div className="aa-admin-photo-existing"><CheckCircle2 size={15}/> Saved replacement found for {existing.common_name}. The next upload will preserve this image and its metadata as the previous version.</div>}
-          {existing && <div className="aa-admin-photo-notice">{existing.sync_status === 'synced' ? 'GitHub commit and live image verification passed' : existing.sync_status === 'failed' ? 'GitHub processing failed — upload retained for recovery' : 'Automatic GitHub processing and deployment queued'}</div>}
+          {uploadMode === 'replace' && existing && <div className="aa-admin-photo-notice">{existing.sync_status === 'synced' ? 'GitHub commit and live image verification passed' : existing.sync_status === 'failed' ? 'GitHub processing failed — upload retained for recovery' : 'Automatic GitHub processing and deployment queued'}</div>}
           {currentImageUrl && <div className="aa-admin-photo-preview aa-admin-photo-current"><img src={currentImageUrl} alt={'Current catalogue image for ' + commonName}/><span>Current catalogue image</span></div>}
           <label>{uploadMode === 'additional' ? 'Choose additional image' : 'Choose replacement image'}<input type="file" accept="image/jpeg,image/png,image/webp,image/avif" onChange={handleFile} required/><small>JPEG, PNG, WebP or AVIF · maximum 10 MB</small></label>
           {previewUrl && <div className="aa-admin-photo-preview"><img src={previewUrl} alt="Selected replacement preview"/><span>{file?.name}</span></div>}
