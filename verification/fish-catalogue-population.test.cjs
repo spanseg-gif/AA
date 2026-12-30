@@ -23,6 +23,7 @@ const brackishBatch09 = fs.readFileSync(path.join(root, 'src/data/brackish-fish-
 const brackishBatch10 = fs.readFileSync(path.join(root, 'src/data/brackish-fish-research-batch-10.ts'), 'utf8');
 const brackishBatch11 = fs.readFileSync(path.join(root, 'src/data/brackish-fish-research-batch-11.ts'), 'utf8');
 const brackishBatch14 = fs.readFileSync(path.join(root, 'src/data/brackish-fish-research-batch-14.ts'), 'utf8');
+const brackishBatch13 = fs.readFileSync(path.join(root, 'src/data/brackish-fish-research-batch-13.ts'), 'utf8');
 const brackishBatch15 = fs.readFileSync(path.join(root, 'src/data/brackish-fish-research-batch-15.ts'), 'utf8');
 const freshwaterBatch02 = fs.readFileSync(path.join(root, 'src/data/freshwater-fish-research-batch-02.ts'), 'utf8');
 const css = fs.readFileSync(path.join(root, 'src/styles.css'), 'utf8');
@@ -1374,6 +1375,16 @@ test('South African possession and cultivation exclusions stay out of the active
     assert.ok(catalogueProfiles.slice(start, start + 1400).includes('southAfricaStatus: "EASTERN CAPE — POSSESSION PERMIT REQUIRED: ' + species), 'Missing visible candidate legal status for ' + species);
   }
   assert.ok(catalogueProfiles.includes('...(entry.profile || {})'), 'Catalogue profile export must preserve species-specific legal notes instead of replacing them with blank profile data');
+  for (const id of ['pseudocrenilabrus-philander','nothobranchius-rachovii']) {
+    const start = researchCatalogue.indexOf('id: "' + id + '"');
+    assert.ok(start >= 0, 'Missing Northern Cape Schedule 3 candidate: ' + id);
+    assert.ok(researchCatalogue.slice(start, start + 1000).includes('NORTHERN CAPE — LIVE FISH POSSESSION PERMIT'), 'Missing Northern Cape possession permit note: ' + id);
+  }
+  assert.ok(researchCatalogue.includes('caution: candidate.caution && /(EASTERN CAPE|NORTHERN CAPE|WESTERN CAPE|NEMBA)/i.test(candidate.caution) ? candidate.caution : \'\''), 'Fish candidate mapping must retain provincial and national legal cautions');
+  assert.ok(researchCatalogue.includes('WESTERN CAPE — LIVE CARP TRADE/TRANSPORT RESTRICTION') && researchCatalogue.includes('NORTHERN CAPE — LIVE FISH POSSESSION PERMIT'), 'Common carp must show Western Cape trade and Northern Cape possession rules');
+  assert.ok(freshwaterBatch02.includes('NORTHERN CAPE — LIVE FISH POSSESSION PERMIT: Tilapia sparrmanii') && freshwaterBatch02.includes('WESTERN CAPE — TRADE/TRANSPORT RESTRICTION'), 'Banded tilapia must show Northern Cape possession and Western Cape trade restrictions');
+  assert.ok(brackishBatch10.includes('NORTHERN CAPE — LIVE FISH POSSESSION PERMIT: Clinus spp.'), 'Clinus profile must show the Northern Cape permit requirement');
+  assert.ok(brackishBatch13.includes('NORTHERN CAPE — LIVE FISH POSSESSION PERMIT: Lithognathus lithognathus'), 'White Steenbras profile must show the Northern Cape permit requirement');
   assert.ok(researchCatalogue.includes("caution: candidate.caution?.startsWith('EASTERN CAPE — POSSESSION PERMIT REQUIRED:') ? candidate.caution : ''"), 'Fish research cards must retain specific Eastern Cape permit warnings without promoting incomplete candidates to completed profiles');
   const imageCandidates = JSON.parse(fs.readFileSync(path.join(root, 'src/data/research-image-candidates.json'), 'utf8'));
   for (const id of removedFishIds) assert.equal(imageCandidates[id], undefined, 'Prohibited fish image candidate remains: ' + id);
