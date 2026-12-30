@@ -241,11 +241,12 @@ These sources must be used in the full catalogue cross-check. They have differen
 
 ### Full comparison still required
 
-The current review has not yet compared every AA fish, plant, snail, shrimp, crayfish, coral, marine invertebrate and aquatic amphibian against the complete 2026 CITES appendices and the SANBI 2025 alien-species checklist. It has also not completed every provincial schedule and later Gazette notice. Until that work is done, do not mark the full catalogue legally cleared.
+The 856 active fish have now been compared against the complete 2026 CITES appendices, the operative 2020 NEMBA List 7 and the SANBI/CIB 2026 alien-taxa dataset. The SANBI dataset is a biodiversity screening source, not a legal instrument, and its authors caution that taxa in captivity or cultivation are not comprehensively covered. The comparison of all aquarium plants, snails, shrimp, crayfish, corals, marine invertebrates and aquatic amphibians against the complete 2026 CITES appendices and the SANBI dataset remains open. Every provincial schedule and later Gazette notice has also not yet been completed. Until those checks are done, do not mark the full catalogue legally cleared.
 
 ## Sources checked
 
 - NEMBA Alien and Invasive Species Lists, Government Gazette 43726 (18 September 2020), including the category/permit matrix, invasive freshwater fish and invertebrate lists, and invasive plant list: https://www.dffe.gov.za/sites/default/files/legislations/nemba_invasivespecieslist_g43726gon1003.pdf
+- SANBI/CIB, “A list of alien taxa for South Africa”, version v20260512 (12 May 2026), 6,376 taxon rows; supplementary biodiversity screening only: https://zenodo.org/records/20201087
 - Notice 115 of 2021, Government Gazette 44182 (24 February 2021), confirming the 1 March 2021 commencement date of the 2020 NEMBA lists and excluding rainbow and brown trout from List 7: https://www.gov.za/documents/notices/national-environmental-management-biodiversity-act-alien-and-invasive-species-4
 - NEMBA list of terrestrial and freshwater threatened/protected species, Government Gazette 47984 (3 February 2023): https://www.dffe.gov.za/sites/default/files/legislation/2023-09/nemba_topsregulationsfreshwaterspecieslist_g47984gon3012.pdf
 - DFFE notice withdrawing the 2023 freshwater TOPS regulations and species list, Government Gazette 48349 / Notice 3238 (31 March 2023): https://www.dffe.gov.za/mediarelease/creecy_withdrawalgovernmentnotices
