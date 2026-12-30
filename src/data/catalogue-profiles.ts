@@ -930,15 +930,6 @@ const CATALOGUE_DETAILED_PROFILES_SOURCE: Record<string, CatalogueDetailedProfil
     imageReviewedAt: '2026-12-28',
     imageNotes: 'Exact Leopolds angelfish photograph. Commons file page identifies Pterophyllum leopoldi, credits Emőke Dénes and records CC BY-SA 4.0. Original image visually checked; retain attribution and share-alike terms.',
     imageStatus: 'cleared'},
-  'nothobranchius-rachovii': {
-    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/a/ac/Nothobranchius_rachovii_Lower_Shire_River_MZMW_09-04_light_background.png',
-    imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Nothobranchius_rachovii_Lower_Shire_River_MZMW_09-04_light_background.png',
-    imageCredit: 'Andrew Bogott',
-    imageLicense: 'CC BY-SA 4.0',
-    imageReviewedAt: '2026-12-28',
-    imageNotes: 'Exact Bluefin notho (Nothobranchius rachovii) male photograph, collection code Lower Shire River MZMW 09-04. Commons file page confirms creator Andrew Bogott and CC BY-SA 4.0. Original image visually checked; retain attribution and share-alike terms.',
-    imageStatus: 'cleared'},
-
   'pleco-l481': {
     imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/2/20/Ancistrus_sp._in_aquarium.jpg',
     imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Ancistrus_sp._in_aquarium.jpg',
