@@ -1,8 +1,8 @@
 # Marine crustaceans research queue
 
-**Status — 30 December 2026:** ten additional marine crustacean records have been screened and added as research-only catalogue entries. Combined with the six shrimp records enriched in batch 01, there are now 16 marine crustacean research entries from these two passes. None is a completed care profile or legally cleared for private home keeping.
+**Status — 30 December 2026:** 26 research-only marine crustacean entries have been reviewed across three passes. None is a completed care profile or legally cleared for private home keeping.
 
-## Batch 01 — existing marine shrimp enriched
+## Batch 01 — six existing shrimp entries enriched
 - Pacific cleaner shrimp — *Lysmata amboinensis*
 - Fire / blood shrimp — *Lysmata debelius*
 - Banded coral shrimp — *Stenopus hispidus*
@@ -26,12 +26,30 @@ Details: research/catalogue/marine-crustaceans-batch-01.md.
 
 Details and legal screening: research/catalogue/marine-crustaceans-batch-02.md.
 
+## Batch 03 — ten additional candidates screened before insertion
+- Electric blue hermit crab — *Calcinus elegans*
+- Debelius' reef lobster — *Enoplometopus debelius*
+- Red Hawaiian reef lobster — *Enoplometopus occidentalis*
+- Atlantic cleaner shrimp — *Lysmata grabhami*
+- Kuekenthal's cleaner shrimp — *Lysmata kuekenthali*
+- Pederson's cleaner shrimp — *Ancylomenes pedersoni*
+- Harlequin shrimp — *Hymenocera picta*
+- Durban dancing shrimp — *Rhynchocinetes durbanensis*
+- Common marble shrimp — *Saron marmoratus*
+- Blue boxer shrimp — *Stenopus tenuirostris*
+
+Details and legal screening: research/catalogue/marine-crustaceans-batch-03.md.
+
+## Held outside active catalogue
+
+- *Stenopus zanzibaricus*: taxonomic name accepted, but aquarium trade identification is confused with *Stenopus cf. zanzibaricus* and reliable species-specific captive evidence is inconsistent. Do not add until the exact identity can be verified.
+
 ## Legal status
 
-NEMBA List 10, MLRA Annexure 9, Marine TOPS Notice 476/2017 and the current CITES Appendices were screened before batch 02 insertion. No exact South African prohibited-list or current CITES match was found for these ten names. This does not clear all other permits or municipal/provincial requirements.
+NEMBA List 10, MLRA Annexure 9, Marine TOPS Notice 476/2017 and current CITES Appendices were screened before batches 02 and 03 insertion. No exact prohibited-list or current CITES match was found for these candidates. This does not clear all other permits or municipal/provincial requirements.
 
-The MLRA Regulation 55(1) question remains open for marine invertebrates. Home keeping remains NOT CHECKED YET pending written DFFE clarification.
+The MLRA Regulation 55(1) question remains open for marine invertebrates. Home keeping remains NOT CHECKED YET pending written DFFE clarification. Import, collection, domestic trade, provincial movement and municipal by-laws remain separate checks.
 
 ## Next work
 
-Continue the full crustacean inventory audit for other aquarium-relevant hermit crabs, crabs, shrimp, lobsters and stomatopods. Every new identity must pass duplicate, extant-status, NEMBA List 10, Annexure 9, Marine TOPS, CITES and other applicable legal checks before insertion. Avoid rock lobsters in Family Palinuridae, which are named in Annexure 9.
+Continue the remaining crustacean audit: other aquarium-relevant hermit crabs, reef lobsters outside Family Palinuridae, shrimp and stomatopods. Check duplicates and synonyms against all 26 current entries. Every new identity must pass extant-status, NEMBA List 10, Annexure 9, Marine TOPS, CITES and other applicable legal checks before insertion. Avoid Family Palinuridae rock lobsters, which are named in Annexure 9.
