@@ -2052,3 +2052,15 @@ Sources:
 ## Provincial aquarium-law research — 30 December 2026
 
 The province-by-province research record is maintained in `research/legal/SA_PROVINCIAL_AQUARIUM_LEGAL_AUDIT_2026-12-30.md`. It separates home keeping, import, transport, purchase, sale, donation/receipt, release and aquatic-plant controls for all nine provinces. It records unresolved Gazette lists and legal interpretation questions. It is not blanket species clearance. Affected species must remain **NOT CHECKED YET** until the relevant provincial schedule and activity are verified.
+
+
+### Marine mollusc Batch 81 — *Rochia nilotica* — 30 December 2026
+
+- Accepted name checked: *Rochia nilotica*. Former combinations checked: *Trochus niloticus* and *Tectus niloticus*. No exact name or synonym match was found in the current AA exclusion register.
+- NEMBA 2020 List 10: no exact species or synonym match.
+- MLRA Annexure 9: no match to the listed prohibited aquarium groups.
+- Marine TOPS Notice 476/2017: official Gazette PDF inspected; no gastropod, mollusc or Tegulidae listing was found.
+- CITES: no current Appendix listing was identified in the available search. Confirm the current CITES Species+ record and source-country export restrictions before any trade or import advice.
+- MLRA Regulation 55(1) remains a separate issue. The Act definition of “fish” includes marine molluscs, and Regulation 55(1) covers keeping and possession of invertebrate fish without a permit. Written DFFE clarification is still required for imported, retailer-sourced and captive-bred home aquarium specimens. Do not label ordinary home keeping as cleared.
+- This negative schedule screen is not legal clearance. Import, lawful source, collection, domestic trade, movement and municipal rules remain separate.
+- Detailed record: `research/catalogue/invertebrates/marine-mollusc-batch-81.md`.
