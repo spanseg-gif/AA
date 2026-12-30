@@ -14,7 +14,7 @@ export type CatalogueResearchCandidate = {
   summary?: string;
   caution?: string;
   sourceUrl?: string;
-  batch?: 1 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60 | 61 | 62 | 63 | 64 | 65 | 66 | 67 | 68 | 69 | 70 | 71 | 72 | 73;
+  batch?: 1 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60 | 61 | 62 | 63 | 64 | 65 | 66 | 67 | 68 | 69 | 70 | 71 | 72 | 73 | 74;
   aliases?: string[];
   references?: string[];
   researchNotes?: string[];
@@ -2030,6 +2030,43 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
       'CITES: SeaLifeBase reports CITES status Not Evaluated. Do not call the species CITES-cleared; check current CITES listings and specimen-origin documentation before any international movement.',
       'Pre-add prohibited-list screen: accepted name and recorded synonyms were compared against the AA legal-exclusion register, NEMBA 2020 List 10, MLRA Regulations Annexure 9 and Marine TOPS Notice 476/2017. No exact name/synonym or applicable Neritidae/Gastropoda higher-taxon listing was identified. Annexure 9 lists specific prohibited groups including hard corals, sea fans, sea pens, sand dollars, giant clams, abalone, rock lobsters and Syngnathidae; it does not list Neritidae or Gastropoda. The DFFE-hosted Marine TOPS notice contains no Nerita or Neritidae entry. This is a narrow schedule screen, not blanket legal clearance.',
       'Legal limitation: marine molluscs remain subject to MLRA Regulation 55(1). Home keeping/possession remains NOT CHECKED YET pending written DFFE clarification for imported, retail-sourced and captive-bred specimens. Collection, import, domestic trade, provincial movement and municipal rules require separate checks.'
+    ],
+    reviewedOn: '2026-12-30',
+    status: 'Research candidate — not verified for stocking advice'
+  },
+
+  {
+    id: 'za-marine-stomatella-auricula',
+    commonName: 'Stomatella Snail',
+    scientificName: 'Stomatella auricula',
+    category: 'Snails and molluscs',
+    subcategory: 'Reef-associated snails',
+    waterTypes: ['Marine'],
+    aliases: ['Ear-shell', 'False ear shell', 'Stomatella varia', 'Gena varia', 'Stomatella auriculata'],
+    summary: 'A small Indo-Pacific marine gastropod with a low, partly concealed shell. Aquarium references describe nocturnal grazing on microalgae and fine organic material.',
+    caution: 'Research-only candidate; not verified for stocking advice or ordinary home keeping. Reported size is about 1–2.5 cm. Keep only in a mature marine aquarium with established microalgae/biofilm; do not assume it will control nuisance algae or survive in a very clean system. It may be eaten by predatory crabs, shrimp or fish. Acclimate carefully to salinity changes. MLRA Regulation 55(1) permit hold remains; home keeping/possession is NOT CHECKED YET pending written DFFE clarification.',
+    sourceUrl: 'https://www.marinespecies.org/aphia.php?id=527557&p=taxdetails',
+    batch: 74,
+    references: [
+      'https://www.marinespecies.org/aphia.php?id=527557&p=taxdetails',
+      'https://www.marinespecies.org/aphia.php?id=215214&p=taxdetails',
+      'https://www.saltcorner.com/LMAM/ShowChapter.php?ChapterID=23',
+      'https://www.reeflex.net/tiere/741_Stomatella_varia.htm',
+      'https://www.aquaticcommunity.com/SwSnails/Stomatella.php',
+      'https://www.dffe.gov.za/sites/default/files/legislations/nemba_invasivespecieslist_g43726gon1003.pdf',
+      'https://www.dffe.gov.za/sites/default/files/legislations/mlra_regulations_gnr1111.pdf',
+      'https://www.dffe.gov.za/sites/default/files/legislations/nemba_tops.listofmarinespecies_g40875gon476.pdf',
+      'https://cites.org/eng/app/appendices.php'
+    ],
+    researchNotes: [
+      'Pre-add duplicate check: the accepted name Stomatella auricula, aquarium-trade name Stomatella varia and aliases were checked against the current catalogue-research source and canonical aquarium catalogue. No accepted-name or alias collision was found. Existing Stomatella rosacea is a distinct accepted species and remains separate.',
+      'Taxonomy: WoRMS accepts Stomatella auricula Lamarck, 1816. WoRMS treats Stomatella varia (A. Adams, 1850) as an unaccepted dubious synonym of S. auricula; Gena varia is the original name for that synonym. Aquarium references frequently continue to use “Stomatella varia”. Stomatella auriculata is reported as a misspelling, not a separate record. Keep all trade-name matches under this single accepted-name record.',
+      'Identity and distribution: WoRMS classifies the species as marine. Aquarium references and regional mollusc literature describe an Indo-Pacific distribution. A South African taxonomic review records Stomatella auricula in the regional fauna; this supports regional occurrence, not proof that any aquarium specimen was locally collected.',
+      'Size and feeding: aquarium references report approximately 1–2.5 cm. Saltcorner describes grazing on microalgae and small particulate matter; other aquarium references describe it as mainly nocturnal and feeding on algae. This is a general grazing role, not a guarantee of nuisance-algae removal. A mature system with natural biofilm is preferable; no measured feeding frequency or fixed minimum tank volume is established here.',
+      'Behaviour and compatibility: the small snail may be vulnerable to predatory shrimp, crabs including hermit crabs, and fish. Reef safety is described positively by aquarium sources, but do not treat this as a guarantee for every tank or individual. It can occur as a live-rock hitchhiker, making exact species identification of unlabelled specimens uncertain.',
+      'Taxonomic caution: aquarium and regional literature have historically used Stomatella varia for specimens now assigned to Stomatella auricula. WoRMS marks S. varia as a dubious synonym, and a regional taxonomic review notes historical disagreement over Indo-Pacific Stomatella identifications. The profile therefore uses the accepted WoRMS name and flags old trade usage rather than creating a second species entry.',
+      'Pre-add prohibited-list screen: accepted name, trade synonym and aliases were checked against the AA legal-exclusion register, NEMBA 2020 List 10, MLRA Regulations Annexure 9 and Marine TOPS Notice 476/2017. No exact name match or applicable Stomatellinae/Trochidae/Gastropoda higher-taxon match was identified. CITES source checked; no species-level Stomatella listing was identified in the appendices reviewed. This narrow schedule comparison is not blanket legal clearance.',
+      'Legal limitation: MLRA Regulation 55(1) remains applicable to marine invertebrate fish. Home keeping/possession remains NOT CHECKED YET pending written DFFE clarification. Collection, import, domestic trade, provincial movement and municipal requirements need separate checks.'
     ],
     reviewedOn: '2026-12-30',
     status: 'Research candidate — not verified for stocking advice'
