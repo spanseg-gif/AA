@@ -169,6 +169,16 @@ test('Buffalo City aquarium by-law status is held unresolved pending the full in
   assert.ok(legalExclusions.includes('Buffalo City / Greater East London aquarium home keeping: NOT CHECKED YET'), 'Legal register must preserve Buffalo City unresolved status');
 });
 
+test('Additional municipal aquarium statuses remain unresolved where fish coverage is unclear', () => {
+  for (const symbol of ['solPlaatjeMunicipalFishNote','polokwaneMunicipalFishNote','mbombelaMunicipalFishNote','msunduziMunicipalFishNote']) {
+    assert.ok(catalogue.includes(`const ${symbol} =`), `${symbol} must be defined`);
+    assert.match(catalogue, new RegExp(`const legalNoteText = \\(\\s*[\\s\\S]*${symbol}`), `${symbol} must be included in fish legal profiles`);
+  }
+  for (const city of ['Sol Plaatje home aquarium fish: NOT CHECKED YET','Polokwane home aquarium fish: NOT CHECKED YET','Mbombela home aquarium fish: NOT CHECKED YET','Msunduzi home aquarium fish: NOT CHECKED YET']) {
+    assert.ok(legalExclusions.includes(city), `Legal register must retain ${city}`);
+  }
+});
+
 test('Northern Cape section 43 and Schedule 6 rules are applied to all active fish', () => {
   const schedule6Fish = [
     'Clarias batrachus','Ctenopharyngodon idella','Cyprinus carpio','Gambusia affinis',
