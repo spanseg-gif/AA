@@ -36,6 +36,19 @@ Also removed:
 
 - Smooth Marron — *Cherax cainii* — `cherax-cainii`. Listed as Category 2 in the national freshwater invertebrate invasive-species schedule; possession is permit-required and no general private-possession exemption is specified.
 
+
+### Unlisted alien freshwater crayfish — *Cambarellus diminutus*
+
+- The species is not named in NEMBA 2020 List 9 (freshwater invasive invertebrates) or List 10 (marine invasive invertebrates). That is not an exemption from the separate alien-species controls.
+- NEMBA section 65(1) requires a permit for restricted activities involving a specimen of an alien species unless a section 66 exemption applies.
+- Notice 2 of the 2020 NEMBA Lists exempts certain alien species already legally introduced before the Notice commenced. For later imports, the Notice 2 exemption is limited to species that have passed a risk assessment, been authorised for import and been entered in the SANBI register of alien species legally imported into the Republic.
+- No evidence was found in the AA records that Cambarellus diminutus qualifies for either exemption or has a section 65 permit. Therefore import, possession, breeding, movement, sale, purchase or other acquisition must not be represented as permitted. Home keeping/acquisition status: PERMIT REQUIRED unless the applicable Notice 2 exemption is documented.
+- The species is removed from the active aquarium research candidates and held outside the catalogue until lawful status is evidenced. This is a precautionary hold, not a claim that the species is specifically named on an invasive-species list.
+- Provincial and municipal requirements remain separate checks. Never release the animal or aquarium water into natural waterways.
+
+Sources: NEMBA section 65; 2020 Alien and Invasive Species Lists, Notice 2; DFFE official Gazette. https://www.dffe.gov.za/sites/default/files/gazetted_notices/nemba_invasivespecieslist_g43726gon1003.pdf
+
+
 ### NEMBA List 9 match check — freshwater candidates
 
 The initial 34-candidate snapshot (24 molluscs and 10 crustaceans) was compared against all 12 taxa in NEMBA 2020 List 9. Four matches were removed from the active aquarium candidate list:
@@ -47,11 +60,11 @@ The initial 34-candidate snapshot (24 molluscs and 10 crustaceans) was compared 
 
 For these four, national possession exemptions for already-held specimens do not authorise import, breeding/propagation, movement, sale, purchase or other acquisition. Their names remain in this legal register for audit history only; they are not active aquarium candidates.
 
-Smooth Marron — *Cherax cainii* — remains separately excluded because it is Category 2 and possession is permit-controlled. The current active invertebrate candidate set is now 58 records: 23 molluscs, 34 marine crustaceans and one provisional freshwater crayfish (*Cambarellus diminutus*).
+Smooth Marron — *Cherax cainii* — remains separately excluded because it is Category 2 and possession is permit-controlled. The current active invertebrate candidate set is now 63 records: 23 molluscs and 40 marine crustaceans. *Cambarellus diminutus* is held outside the active catalogue pending evidence of a NEMBA section 65 permit or a qualifying Notice 2 exemption.
 
-### Marine crustaceans — 34-candidate legal screen
+### Marine crustaceans — 40-candidate legal screen
 
-All 34 marine crustacean candidates listed in `research/catalogue/marine-crustaceans-queue.md` were checked against the current NEMBA List 10, MLRA Annexure 9, Marine TOPS Notice 476/2017 and current CITES Appendices valid from 5 March 2026.
+All 40 active marine crustacean candidates listed in `research/catalogue/marine-crustaceans-queue.md` were checked against the current NEMBA List 10, MLRA Annexure 9, Marine TOPS Notice 476/2017 and current CITES Appendices valid from 5 March 2026.
 
 - NEMBA List 10: no exact species match. The marine list's named invasive species include *Carcinus maenas*, *Balanus glandula*, *Boccardia proboscidea*, *Ciona intestinalis* and *Crassostrea gigas*; none is an alias for a candidate.
 - MLRA Annexure 9: no exact or family-level match. “Rock lobsters” means family Palinuridae; *Enoplometopus* reef lobsters are Enoplometopidae and are not within that family entry.
