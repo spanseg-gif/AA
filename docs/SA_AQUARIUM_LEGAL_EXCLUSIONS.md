@@ -1338,3 +1338,15 @@ Sources:
 - Free State Nature Conservation Regulations, Administrator's Notice 184 of 12 August 1983, regulation 12 (including amendment note for PN 61 of 4 April 1996): https://invasives.org.za/wp-content/uploads/Ordinance-Free-State_Nature-Conservation-Regulations-1983.pdf
 - NEMBA 2014 Alien and Invasive Species List, List 7: https://www.gov.za/sites/default/files/gcis_document/201409/37886gon599a.pdf
 - NEMBA 2020 Alien and Invasive Species Lists, List 7: https://www.dffe.gov.za/sites/default/files/gazetted_notices/nemba_invasivespecieslist_g43726gon1003.pdf
+
+
+## Current terrestrial/freshwater TOPS status — 30 December 2026
+
+The 2007 Threatened or Protected Species (TOPS) Regulations and associated species list remain in force. The revised terrestrial/freshwater TOPS Regulations and species list published in Government Gazette 47984 on 3 February 2023 (including Notice 3012 of 2023) were withdrawn by Government Notice 3238 in Government Gazette 48349 on 31 March 2023, before their stated commencement date of 1 April 2023. The Department of Forestry, Fisheries and the Environment expressly states that the 2007 TOPS Regulations remain in effect.
+
+**Aquarium Adventures decision:** retain the Bluefin notho / Rainbow Killifish (*Nothobranchius rachovii*) exclusion based on the 2007 list. Do not use the withdrawn February 2023 terrestrial/freshwater list as the current replacement. This confirmation does not alter the separate 2017 marine TOPS schedule or the current NEMBA invasive-species lists.
+
+Sources:
+- DFFE, “Withdrawal of government notices published in terms of NEMBA”, 5 April 2023: https://www.dffe.gov.za/mediarelease/creecy_withdrawalgovernmentnotices
+- Government Notice 3238, Government Gazette 48349, 31 March 2023 (withdrawal notice): https://www.gov.za/documents/national-environmental-management-biodiversity-act%C2%A0alien%C2%A0invasive%C2%A0endangered-vulnerable
+- DFFE, draft TOPS republication notice confirming the 2007 TOPS Regulations remain in effect after the withdrawal: https://www.dffe.gov.za/index.php/mediareleases/creecy_republished.tops.draftregulations2023
