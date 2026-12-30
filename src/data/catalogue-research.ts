@@ -14,7 +14,7 @@ export type CatalogueResearchCandidate = {
   summary?: string;
   caution?: string;
   sourceUrl?: string;
-  batch?: 1 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60 | 61 | 62 | 63 | 64 | 65 | 66 | 67 | 68 | 69 | 70 | 71 | 72 | 73 | 74 | 75 | 76 | 77 | 78 | 79 | 80 | 81 | 83 | 86;
+  batch?: 1 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60 | 61 | 62 | 63 | 64 | 65 | 66 | 67 | 68 | 69 | 70 | 71 | 72 | 73 | 74 | 75 | 76 | 77 | 78 | 79 | 80 | 81 | 83 | 86 | 87;
   aliases?: string[];
   references?: string[];
   researchNotes?: string[];
@@ -2160,7 +2160,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
     sourceUrl: 'https://www.seriouslyfish.com/species/paracheirodon-axelrodi',
     references: ['https://www.fishbase.org/summary/Paracheirodon-axelrodi.html', 'https://www.seriouslyfish.com/species/paracheirodon-axelrodi'],
     researchNotes: ['Freshwater; upper Orinoco and Negro River basins.', 'Seriously Fish reports up to 35 mm standard length and a 60 × 30 cm aquarium base; FishBase reports up to 30 mm standard length.', 'Wild Negro populations inhabit shaded forest streams with leaf litter, roots and low-mineral, acidic water; Orinoco populations may occur in clearer morichal habitats.', 'Generally peaceful and social; group maintenance is recommended.', 'NEMBA 2020 List 7 checked against accepted name, recorded synonyms and common name: no match. TOPS 2007 fish list checked: no match. Gauteng Ordinance 12 of 1983 sections 80–81 require permits for selling live freshwater fish and importing live fish into the Province; those sections do not expressly decide ordinary home keeping. Other provincial, veterinary import and source-country requirements remain to be checked.'],
-    reviewedOn: '2026-12-31', batch: 86, status: 'Research candidate — not verified for stocking advice'
+    reviewedOn: '2026-12-31', batch: 87, status: 'Research candidate — not verified for stocking advice'
   },
   {
     id: 'trigonostigma-heteromorpha',
@@ -2173,7 +2173,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
     sourceUrl: 'https://www.seriouslyfish.com/species/trigonostigma-heteromorpha',
     references: ['https://www.seriouslyfish.com/species/trigonostigma-heteromorpha', 'https://fluvalaquatics.com/us/wp-content/uploads/2024/01/Species-Spotlight_Harlequin-Rasbora_EN.pdf'],
     researchNotes: ['Freshwater; Southeast Asia, including southern Thailand, Malaysia, Sumatra and Singapore.', 'Seriously Fish reports up to 45 mm standard length and recommends a base around 60 × 30 cm for a group.', 'Natural habitat includes gently flowing forest streams with submerged aquatic plants, leaf litter and soft, weakly acidic to neutral water.', 'Fluval recommends a group of at least six and gives 24–28°C, pH 5.5–7.5 and hardness 1–10 dH; these are source values, not universal guarantees.', 'NEMBA 2020 List 7 checked against accepted name, former combination and common name: no match. TOPS 2007 fish list checked: no match. Gauteng Ordinance 12 of 1983 sections 80–81 require permits for selling live freshwater fish and importing live fish into the Province; those sections do not expressly decide ordinary home keeping. Other provincial, veterinary import and source-country requirements remain to be checked.'],
-    reviewedOn: '2026-12-31', batch: 86, status: 'Research candidate — not verified for stocking advice'
+    reviewedOn: '2026-12-31', batch: 87, status: 'Research candidate — not verified for stocking advice'
   },
   {
     id: 'trichogaster-chuna',
@@ -2186,7 +2186,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
     sourceUrl: 'https://www.fishbase.org/summary/Trichogaster_chuna.html',
     references: ['https://www.fishbase.org/summary/Trichogaster_chuna.html', 'https://www.fishbase.se/Country/CountrySpeciesSummary.php?c_code=356&id=11201'],
     researchNotes: ['Freshwater; native to the Gangetic system and Assam, India.', 'FishBase confirms accepted name Trichogaster chuna and freshwater occurrence; species-specific aquarium size and husbandry values require further reconciliation.', 'The aquarium trade can confuse honey gourami with other small Trichogaster species; do not transfer their profile data without identification.', 'NEMBA 2020 List 7 checked against accepted name, recorded former combinations and common name: no match. TOPS 2007 fish list checked: no match. Gauteng Ordinance 12 of 1983 sections 80–81 require permits for selling live freshwater fish and importing live fish into the Province; those sections do not expressly decide ordinary home keeping. Other provincial, veterinary import and source-country requirements remain to be checked.'],
-    reviewedOn: '2026-12-31', batch: 86, status: 'Research candidate — not verified for stocking advice'
+    reviewedOn: '2026-12-31', batch: 87, status: 'Research candidate — not verified for stocking advice'
   },
   {
     id: 'trichopodus-leerii',
@@ -2199,7 +2199,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
     sourceUrl: 'https://www.zoo-frankfurt.de/en/tiere-von-a-z-detailansicht/animal/tiere-von-a-z-detailansicht/fadenfisch-mosaik',
     references: ['https://www.zoo-frankfurt.de/en/tiere-von-a-z-detailansicht/animal/tiere-von-a-z-detailansicht/fadenfisch-mosaik'],
     researchNotes: ['Freshwater; Malaysia, Sumatra and Borneo.', 'Zoo Frankfurt records shallow, slow or stagnant water habitat and describes the filamentous pelvic fins used to feel for food and conspecifics.', 'The older genus combination Trichogaster leerii is retained as a searchable alias; the catalogue uses Trichopodus leerii.', 'Species-specific water ranges, adult size and captive care need further corroboration before a full profile is produced.', 'NEMBA 2020 List 7 checked against accepted name, former combination and common name: no match. TOPS 2007 fish list checked: no match. Gauteng Ordinance 12 of 1983 sections 80–81 require permits for selling live freshwater fish and importing live fish into the Province; those sections do not expressly decide ordinary home keeping. Other provincial, veterinary import and source-country requirements remain to be checked.'],
-    reviewedOn: '2026-12-31', batch: 86, status: 'Research candidate — not verified for stocking advice'
+    reviewedOn: '2026-12-31', batch: 87, status: 'Research candidate — not verified for stocking advice'
   },
   {
     id: 'hyphessobrycon-amandae',
@@ -2212,7 +2212,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
     sourceUrl: 'https://www.seriouslyfish.com/species/hyphessobrycon-amandae',
     references: ['https://www.seriouslyfish.com/species/hyphessobrycon-amandae', 'https://fishbase.org/Summary/hyphessobrycon-amandae'],
     researchNotes: ['Freshwater; Araguaia drainage, Brazil.', 'Seriously Fish reports approximately 20 mm standard length and suggests an aquarium base of at least 45 × 30 cm.', 'Available habitat description is limited; small tributaries, backwaters and oxbow lakes are suggested, not a complete species-specific habitat study.', 'A planted aquarium, gentle filtration and appropriately small foods are research directions, not a complete care prescription.', 'NEMBA 2020 List 7 checked against accepted name and common name: no match. TOPS 2007 fish list checked: no match. Gauteng Ordinance 12 of 1983 sections 80–81 require permits for selling live freshwater fish and importing live fish into the Province; those sections do not expressly decide ordinary home keeping. Other provincial, veterinary import and source-country requirements remain to be checked.'],
-    reviewedOn: '2026-12-31', batch: 86, status: 'Research candidate — not verified for stocking advice'
+    reviewedOn: '2026-12-31', batch: 87, status: 'Research candidate — not verified for stocking advice'
   },
 ,
 
@@ -2227,7 +2227,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
     sourceUrl: 'https://www.seriouslyfish.com/species/boraras-brigittae',
     references: ['https://www.seriouslyfish.com/species/boraras-brigittae', 'https://www.dffe.gov.za/sites/default/files/legislations/nemba_invasivespecieslist_g43726gon1003.pdf', 'https://laws.ewt.org.za/wp-content/uploads/2023/10/Gauteng_Nature_Conservation_Ordinance_12-of-1983.pdf'],
     researchNotes: ['Accepted name: Boraras brigittae (Vogt, 1978); historical combination Rasbora urophthalma brigittae.', 'Seriously Fish reports about 20 mm standard length, 20–28°C, pH 4.0–7.0 and 1–10 dGH.', 'A well-established, stable aquarium is important; keep a group and offer suitably tiny foods. The species is sometimes confused with B. merah and B. urophthalmoides.', 'Legal screen: no List 7 or operative 2007 freshwater TOPS match found. Gauteng release, sale and provincial import rules remain separate.'],
-    reviewedOn: '2026-12-31', batch: 86, status: 'Research candidate — not verified for stocking advice'
+    reviewedOn: '2026-12-31', batch: 87, status: 'Research candidate — not verified for stocking advice'
   },
   {
     id: 'danio-albolineatus',
@@ -2240,7 +2240,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
     sourceUrl: 'https://www.seriouslyfish.com/species/danio-albolineatus',
     references: ['https://www.seriouslyfish.com/species/danio-albolineatus', 'https://www.dffe.gov.za/sites/default/files/legislations/nemba_invasivespecieslist_g43726gon1003.pdf', 'https://laws.ewt.org.za/wp-content/uploads/2023/10/Gauteng_Nature_Conservation_Ordinance_12-of-1983.pdf'],
     researchNotes: ['Accepted name: Danio albolineatus; former combinations include Nuria albolineata, Danio stoliczkae, Danio tweediei and Brachydanio albolineata.', 'Seriously Fish reports up to about 55 mm standard length, 16–25°C, pH 6.0–8.0 and 1–20 dGH; its cited footprint is 90 × 30 cm.', 'Locality forms may represent a species complex and some trade fish may be hybrids with Danio roseus. Preserve identification uncertainty.', 'Legal screen: no List 7 or operative 2007 freshwater TOPS match found. Gauteng release, sale and provincial import rules remain separate.'],
-    reviewedOn: '2026-12-31', batch: 86, status: 'Research candidate — not verified for stocking advice'
+    reviewedOn: '2026-12-31', batch: 87, status: 'Research candidate — not verified for stocking advice'
   },
 ];
 
