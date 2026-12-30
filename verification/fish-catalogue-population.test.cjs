@@ -9,6 +9,7 @@ const catalogue = fs.readFileSync(path.join(root, 'src/data/aquarium-catalog.ts'
 const researchCatalogue = fs.readFileSync(path.join(root, 'src/data/catalogue-research.ts'), 'utf8');
 const app = fs.readFileSync(path.join(root, 'src/App.tsx'), 'utf8');
 const taxonomy = fs.readFileSync(path.join(root, 'src/domain/taxonomy.ts'), 'utf8');
+const deploy = fs.readFileSync(path.join(root, '.github/workflows/deploy.yml'), 'utf8');
 const data = fs.readFileSync(path.join(root, 'src/data/fish-research-profiles.ts'), 'utf8');
 const freshwaterBatch03 = fs.readFileSync(path.join(root, 'src/data/freshwater-fish-research-batch-03.ts'), 'utf8');
 const brackishBatch02 = fs.readFileSync(path.join(root, 'src/data/brackish-fish-research-batch-02.ts'), 'utf8');
@@ -294,6 +295,9 @@ test('Batch 18 screens fifteen unique fish, applies research profiles and moves 
   assert.ok(catalogue.includes("import { BRACKISH_FISH_RESEARCH_BATCH_18 }"));
   assert.ok(catalogue.includes('BRACKISH_FISH_RESEARCH_BATCH_17, BRACKISH_FISH_RESEARCH_BATCH_18'));
   assert.ok(taxonomy.includes("'Hardyheads and silversides'") && taxonomy.includes("'Gudgeons'"));
+  assert.match(deploy, /const batch18Details = \[/);
+  assert.match(deploy, /Brackish-water compatible/);
+  assert.ok(app.includes('Brackish Batches 17–18 add 30 distinct estuarine fish identities'));
 });
 
 test('all 866 fish receive the standard 12-category research profile without repeating the field checklist', () => {
