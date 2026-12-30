@@ -437,7 +437,8 @@ test('Freshwater research batch 02 connects nine existing cichlid listings witho
   }
   for (const label of ['Adult feeding frequency:','Juvenile feeding frequency:','Fry feeding frequency:','Suitable food types:','Feeding behaviour and method:','Portion sizes:','Feeding access in community aquariums:','Leftover food and removal:','Signs of underfeeding:','Signs of overfeeding:']) assert.ok(freshwaterBatch02.includes(label), 'Missing Batch 02 feeding field ' + label);
   assert.ok(data.includes("FRESHWATER_FISH_RESEARCH_BATCH_02"), 'Batch 02 must be connected to the live research profile map');
-  assert.ok(!freshwaterBatch02.includes('Sandelia bainsii') && !entries.some(entry => entry.id === 'sandelia-bainsii'), 'Possession-restricted Eastern Cape kurper must be absent from the active catalogue and research profile');
+  assert.ok(!freshwaterBatch02.includes('Sandelia bainsii') && !entries.some(entry => entry.id === 'sandelia-bainsii'), 'Eastern Cape kurper remains a permit-flagged research candidate until its full care profile is completed, not a completed fish-profile/register entry');
+  assert.ok(researchCatalogue.includes('"id":"sandelia-bainsii"') && researchCatalogue.includes('EASTERN CAPE — POSSESSION PERMIT REQUIRED'), 'Eastern Cape kurper must remain as a research candidate with its provincial possession-permit warning');
 });
 
 test('Corydoras profile information is rendered as readable bullet points', () => {
@@ -1344,8 +1345,7 @@ test('South African possession and cultivation exclusions stay out of the active
   const removedFishIds = [
     'syngnathus-scovelli','microphis-brachyurus','syngnathus-temminckii',
     'hippichthys-heptagonus','hippichthys-spicifer','syngnathus-watermeyeri',
-    'hippocampus-capensis','hippichthys-penicillus','epinephelus-lanceolatus',
-    'sandelia-bainsii'
+    'hippocampus-capensis','hippichthys-penicillus','epinephelus-lanceolatus'
   ];
   for (const id of removedFishIds) {
     assert.ok(!register.includes('`' + id + '`'), 'Protected fish remains in canonical register: ' + id);
