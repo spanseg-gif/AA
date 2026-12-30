@@ -1724,6 +1724,23 @@ Sources:
 - Kouga official website copy of Keeping of Animals By-law, 2025, expressly marked DRAFT: https://www.kouga.gov.za/download/6410.
 - Kouga Keeping of Animals By-Law Notice 140/2025, public participation notice: https://www.kouga.gov.za/notice/keeping-of-animals-by-law-notice-140-2025.
 
+
+### Ndlambe Local Municipality
+
+Ndlambe Municipality currently lists its **Public Nuisance and Keeping Animals By-law** on the official municipal by-law page.
+
+- Section 1 defines “animal” to include other domestic animals and captive or controlled wild animals or reptiles, but excludes pets.
+- “Pet” means a tame animal kept in a household for companionship or amusement. Fish are not expressly named in either definition.
+- Section 4(1) requires written municipal permission to keep animals excluding pets on premises.
+- The Eastern Cape High Court in *Agri Eastern Cape and Others v Ndlambe Municipality and Others* [2021] ZAECGHC 116 discussed the by-law and explained that the permission requirement applies to animals other than pets on premises, distinct from commonage controls. The judgment does not decide whether ornamental fish qualify as pets.
+
+**Ndlambe home aquarium fish: NOT CHECKED YET.** Obtain written municipal confirmation of fish classification before assigning a permit exemption or requirement. National and provincial species restrictions still apply.
+
+Sources:
+- Ndlambe Local Municipality Public Nuisance and Keeping Animals By-law, sections 1, 2 and 4: https://www.ndlambe.gov.za/wp-content/uploads/2025/06/Public_Nuisance-and-Keeping-Animals.pdf.
+- Ndlambe official by-laws page: https://www.ndlambe.gov.za/bylaws/.
+- *Agri Eastern Cape and Others v Ndlambe Municipality and Others* [2021] ZAECGHC 116: https://www3.saflii.org/za/cases/ZAECGHC/2021/116.html.
+
 ### Municipal audit control
 
 These findings are municipal-level screening results only. They do not override national or provincial species restrictions. Keep each municipal home-keeping status **NOT CHECKED YET** until the ambiguity or missing primary by-law is resolved. In particular, do not convert the existence of a general animal by-law into a claim that all aquarium fish are prohibited or permit-required.
