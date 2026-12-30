@@ -108,6 +108,8 @@ Eastern Cape Environmental Conservation Act 13 of 2003:
 
 ## Confirmed regional plant restrictions
 
+Free State’s Nature Conservation Ordinance 8 of 1969, section 29 and Schedule 5, and Limpopo’s Environmental Management Act 7 of 2003, section 57(1)(d) and Schedule 9, prohibit possession/cultivation and other specified activities involving listed aquatic growths without a permit. Both schedules include Azolla spp., *Egeria densa*, *Myriophyllum* (Free State lists *M. spicatum*; Limpopo lists *M. aquaticum*), *Salvinia* (Free State lists *S. auriculata*; Limpopo lists *S. molesta*), *Pistia stratiotes* and *Eichhornia crassipes*. These taxa are already excluded or held out of the active plant catalogue.
+
 Gauteng’s Nature Conservation Ordinance 12 of 1983, section 85 and Schedule 10, and Mpumalanga’s Nature Conservation Act 10 of 1998, section 68 and Schedule 10, prohibit possession, acquisition, sale, conveyance, import and cultivation of the listed aquatic growths without a permit. Their schedules include:
 
 - *Azolla* spp. — all catalogue Azolla entries are excluded or held out pending taxonomic resolution.
@@ -121,6 +123,9 @@ The North West Nature Conservation Ordinance 12 of 1983 has the same Schedule 10
 
 ## Other confirmed provincial fish rules
 
+- Free State: section 28 of Nature Conservation Ordinance 8 of 1969 requires permits to import live fish, sell live freshwater fish and release fish into waters. It does not create a general possession ban on ordinary aquarium fish.
+- Limpopo: section 57 of Environmental Management Act 7 of 2003 requires permits to import, convey within the Province, buy, sell, donate or receive live aquatic biota unless the taxon is on the MEC’s current exemption list. This is not a general possession ban on live fish; the current exemption notice must be checked for the exact taxon.
+- KwaZulu-Natal: section 139 of Nature Conservation Ordinance 15 of 1974 requires approval before stocking waters; section 151 requires a permit to import/export live fish and separately controls trout sales. Section 213C and Schedule 12A require permits to import/export listed fauna and flora.
 - Gauteng: sections 79–81 of Ordinance 12 of 1983 require permits to release live fish, sell live freshwater fish and import live fish. Section 83 addresses fish suspected of unlawful capture; it is not a blanket possession ban on lawfully held aquarium fish.
 - Mpumalanga: sections 62–64 of Act 10 of 1998 regulate release, sale of live freshwater fish and import of live fish. Section 66 addresses fish suspected of unlawful capture.
 - North West: sections 79–81 of Ordinance 12 of 1983 regulate release, sale of live freshwater fish and import of live fish; possession provisions address fish suspected of unlawful capture.
@@ -132,4 +137,18 @@ The North West Nature Conservation Ordinance 12 of 1983 has the same Schedule 10
 
 The City of Ekurhuleni’s Public Health By-laws include controls on keeping wild animals and requirements for premises/approval in certain circumstances. The text reviewed does not establish a blanket ban on ordinary aquarium fish in Germiston, so no such ban has been inferred. Municipal rules must be checked by municipality and by the species/organism concerned.
 
-Free State, KwaZulu-Natal and Limpopo provincial schedules still require a complete species-by-species check. This review also does not certify every remaining species against all municipal by-laws, CITES listings, import conditions or permit-specific requirements. The catalogue must not be labelled universally permit-free or legally cleared until those checks are completed. The Eastern Cape fish and Myriophyllum permit cases above are also awaiting the user's decision on permit-only entries.
+The exact current Limpopo exemption list under section 57 and any later provincial notices still require species-by-species verification. The KwaZulu-Natal Schedule 12A fish entries were checked against the current AA fish register; no active AA fish record matched the listed fish taxa in that schedule. This review also does not certify every remaining species against all municipal by-laws, CITES listings, import conditions or permit-specific requirements. The catalogue must not be labelled universally permit-free or legally cleared until those checks are completed. The Eastern Cape fish and Myriophyllum permit cases above are also awaiting the user's decision on permit-only entries.
+
+
+### KwaZulu-Natal water-lily import/export note
+
+Section 213C and Schedule 12A of the Natal Nature Conservation Ordinance 15 of 1974 require a permit to import into or export from KwaZulu-Natal the listed fauna and flora. Schedule 12A includes all non-South African Nymphaeaceae (water lilies). The following non-South African water-lily catalogue entries remain in the plant catalogue with an individual KwaZulu-Natal import/export warning; this schedule does not itself prohibit ordinary possession within the province:
+
+- *Nuphar japonica* — Japanese Spatterdock — `nuphar-japonica`
+- *Nymphaea pubescens* — Hairy Water Lily — `nymphaea-pubescens`
+- *Nymphaea micrantha* — Small-flowered Water Lily — `nymphaea-micrantha`
+- *Nymphaea thermarum* — Thermal Water Lily — `nymphaea-thermarum`
+- *Nymphaea odorata* — Fragrant Water Lily — `nymphaea-odorata`
+- *Nymphaea rubra* — Red Water Lily — `nymphaea-rubra`
+
+The native South African Blue Water Lily (*Nymphaea nouchali* var. *caerulea*) is not included in this non-South-African family wording. The KZN schedule also lists other protected non-South-African taxa, but those do not currently match active aquarium plant records.
