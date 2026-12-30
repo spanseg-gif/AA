@@ -247,6 +247,11 @@ if (fishRegisterEntries.length !== 856
 // identity, group and water-type placement are taken from the register.
 const northernCapeLiveFishPermitNotice = 'NORTHERN CAPE — LIVE FISH POSSESSION PERMIT REQUIRED: Section 43(1) of the Northern Cape Nature Conservation Act 9 of 2009 requires a permit to possess live fish or spawn and to import, export or transport live fish in the Province unless the exact species is listed in Schedule 6. This fish was not found in Schedule 6, so the section 43 permit requirement applies. Section 41 separately requires a permit to release live fish into an aquatic system, except for immediate return of an indigenous fish to the same system. Section 44 adds buying/selling permit controls for live carp, bluegill, trout, black bass and banded tilapia.';
 const northernCapeCommonCarpNotice = 'NORTHERN CAPE — COMMON CARP: NO ordinary home possession for common carp. Cyprinus carpio is listed as an invasive species in Schedule 6. Section 43(2) only removes the section 43 permit rule for Schedule 6 fish; it does not make them lawful to keep. Section 55 separately prohibits possession, import, export, transport and trade in invasive species, and prohibits breeding or keeping invasive animal specimens. Schedule 5 lists domesticated ornamental koi as a pet species, but the Act does not expressly say that this pet listing overrides section 55. Koi home-keeping status is NOT YET CHECKED; obtain written Northern Cape guidance before possession, purchase or movement. Section 72(2) allows written exemptions only for research or nature conservators.';
+const nationalCommonCarpNembaNotice = 'COMMON CARP — NATIONAL NEMBA LIST 7: Cyprinus carpio is listed, but its category depends on the waterbody and catchment: Category 1b in protected areas; Category 2 for release into a dam in a catchment where common carp does not already occur; Category 3 in rivers, wetlands, natural lakes and estuaries where it occurs. The Gazette says it is not listed for dams within catchments where it already occurs. Release into rivers, wetlands, natural lakes and estuaries, and transfer between catchments or across barriers, are prohibited. This is not a blanket national ban on every home aquarium specimen; provincial laws can be stricter. The special ornamental-koi wording exempts koi from needing a permit for listed restricted activities except release, but does not clearly remove outright prohibitions or provincial restrictions. Do not treat it as blanket permission to buy, sell, move or keep koi in every province. Never release common carp or koi into natural waters.';
+const nembaAlienAndInvasiveSpeciesListSource = {
+  label: 'NEMBA Alien and Invasive Species Lists, 2020 — List 7, Common Carp (Cyprinus carpio)',
+  url: 'https://www.dffe.gov.za/sites/default/files/legislations/nemba_invasivespecieslist_g43726gon1003.pdf',
+};
 const northernCapeBandedTilapiaTradeNote = 'Additional Northern Cape trade rule — Section 44 requires a permit to buy or sell live Banded Tilapia (Tilapia sparrmanii), in addition to the section 43 possession, import, export and transport permit.';
 const northernCapeNatureConservationActSource = {
   label: 'Northern Cape Nature Conservation Act 9 of 2009 — sections 41, 43–44, 55, 60, 72 and Schedules 5–6',
@@ -541,7 +546,8 @@ const registeredFishRecords: CanonicalCatalogueRecord[] = fishRegisterEntries.ma
     ? northernCapeCommonCarpNotice
     : [northernCapeLiveFishPermitNotice, entry.scientificName === 'Tilapia sparrmanii' ? northernCapeBandedTilapiaTradeNote : ''].filter(Boolean).join(' ');
   const minimumSizeNote = marineMinimumSizeNotes[entry.id] || '';
-  const legalNoteText = [baseResearchProfile.southAfricaLegal, gautengLiveFishRulesNotice, freeStateFishRulesNotice, limpopoLiveAquaticBiotaNotice, northernCapeNote, marineScopeNote, minimumSizeNote].filter(Boolean).join(' ');
+  const nationalCommonCarpNote = entry.id === 'cyprinus-carpio' ? nationalCommonCarpNembaNotice : '';
+  const legalNoteText = [baseResearchProfile.southAfricaLegal, gautengLiveFishRulesNotice, freeStateFishRulesNotice, limpopoLiveAquaticBiotaNotice, northernCapeNote, nationalCommonCarpNote, marineScopeNote, minimumSizeNote].filter(Boolean).join(' ');
   const legalSources = [
     ...baseResearchProfile.sources,
     ...(!baseResearchProfile.sources.some(source => source.url === gautengNatureConservationOrdinanceSource.url) ? [gautengNatureConservationOrdinanceSource] : []),
@@ -549,6 +555,7 @@ const registeredFishRecords: CanonicalCatalogueRecord[] = fishRegisterEntries.ma
     ...(!baseResearchProfile.sources.some(source => source.url === freeStateNatureConservationRegulationsSource.url) ? [freeStateNatureConservationRegulationsSource] : []),
     ...(!baseResearchProfile.sources.some(source => source.url === limpopoEnvironmentalManagementActSource.url) ? [limpopoEnvironmentalManagementActSource] : []),
     ...(!baseResearchProfile.sources.some(source => source.url === northernCapeNatureConservationActSource.url) ? [northernCapeNatureConservationActSource] : []),
+    ...(entry.id === 'cyprinus-carpio' && !baseResearchProfile.sources.some(source => source.url === nembaAlienAndInvasiveSpeciesListSource.url) ? [nembaAlienAndInvasiveSpeciesListSource] : []),
     ...((marineScopeNote || minimumSizeNote) && !baseResearchProfile.sources.some(source => source.url === marineRegulationsSource.url) ? [marineRegulationsSource] : []),
   ];
   return {
