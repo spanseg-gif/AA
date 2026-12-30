@@ -1,6 +1,6 @@
 # Marine fish research queue
 
-**Status:** no marine fish records approved for the GitHub preview as of 2026-12-18.
+**Status:** 30 marine fish research scaffolds are connected to the GitHub preview (30 December 2026). None is legally approved for ordinary home keeping; all remain research-incomplete.
 
 Research coverage should include clownfish/damselfish, tangs/surgeonfish, wrasses, gobies/blennies, cardinalfish, angelfish/butterflyfish, anthias, hawkfish, rabbitfish/foxfaces, puffers, triggers and other specialist or large species where catalogue scope supports them.
 
@@ -13,3 +13,27 @@ Each record must address adult size and tank footprint, social structure, feedin
 - Pre-publication screening of Batch 01 against the repository exclusion register, Marine Living Resources Regulations Annexure 9 and Marine TOPS Notice 476/2017 found no exact prohibited-species match. This does not clear the fish for home keeping: MLRA Regulation 24(1)(a) has a broad aquarium-keeping permit clause whose application to imported, retail and captive-bred fish needs written DFFE clarification.
 - Corrected the batch legal note: NEMBA 2020 List 7 is explicitly the freshwater-fish list; it is not a marine-fish clearance. The 15 remain research-only and must not be promoted to care/stocking-approved status. Full profiles, DFFE clarification, species-specific import/provincial checks and image-rights checks remain open.
 - Continue with the next marine fish batch while separately building the marine crustacean, mollusc, coral, anemone, marine plant/algae and other-invertebrate queues.
+
+
+## Intake progress — Marine Batch 02 — 30 December 2026
+
+- Added 15 further marine fish to the active canonical inventory: Ocellaris clownfish, Percula clownfish, Tomato clownfish, Sapphire devil damselfish, Humbug dascyllus, Yellowtail damselfish, Flame angelfish, Emperor angelfish, Copperband butterflyfish, Raccoon butterflyfish, Sea goldie, Flame hawkfish, Canary wrasse, Valentini sharpnose puffer and Yellowtail tang.
+- Each ID, scientific name and common-name title was checked against the current canonical inventory before addition. All 15 were new unique identities.
+- The pre-add screen compared all 15 names with the AA legal-exclusion register, MLRA Annexure 9, Marine TOPS Notice 476/2017 and CITES Appendices valid from 5 March 2026. No exact prohibited-list or applicable family-level match was identified. NEMBA List 7 is freshwater-fish-only and is not treated as a marine clearance.
+- Fourteen entries are Marine-only; Copperband butterflyfish is Brackish + Marine because FishBase records both environments.
+- Profiles are connected in `src/data/aquarium-catalog.ts` and remain research-incomplete. The profile data includes known size, habitat, social behaviour, diet and breeding notes where supported, with remaining evidence gaps listed explicitly.
+- The legal hold remains: MLRA Regulation 24(1)(a) requires DFFE clarification before any of these are described as permitted for ordinary home keeping. Import, domestic trade, provincial/municipal movement and source-country checks remain separate.
+- Current fish inventory: **886 unique rows**. Marine-tagged fish: **103**. No new photos have been marked cleared.
+
+## Remaining marine catalogue sections
+
+The marine work is not complete after the fish batches. Continue with the same pre-add exclusion screen and evidence standards for:
+
+1. Shrimp and other crustaceans
+2. Snails and molluscs
+3. Corals — screen Annexure 9 and CITES higher-taxon listings before candidate intake; prohibited hard coral orders must not be added.
+4. Anemones
+5. Marine plants and algae
+6. Other marine invertebrates
+
+Do not add a candidate first and check legal restrictions later. Each section requires its own identity, aquarium-suitability, legal and image-rights decisions.
