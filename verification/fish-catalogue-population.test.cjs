@@ -87,7 +87,17 @@ test('Brackish Batch 14 connects ten profiles and ten individually attributed im
   }
   for (const label of ['Adult feeding frequency:','Juvenile feeding frequency:','Fry feeding frequency:','Suitable food types:','Feeding behaviour and method:','Portion sizes:','Feeding access in community aquariums:','Leftover food and removal:','Signs of underfeeding:','Signs of overfeeding:']) assert.ok(brackishBatch14.includes(label), 'Missing Batch 14 feeding field ' + label);
   assert.ok(brackishBatch14.includes('researchChecklist: batch14ResearchChecklist'), 'All batch 14 profiles must render the standard 12-section template');
-  for (const label of ["return 'Adult feeding frequency'", "return 'Juvenile feeding frequency'", "return 'Fry feeding frequency'", "return 'Suitable food types'", "return 'Feeding behaviour and method'", "return 'Portion sizes'", "return 'Feeding access in community aquariums'", "return 'Leftover food and removal'", "return 'Signs of underfeeding'", "return 'Signs of overfeeding'"]) assert.ok(app.includes(label), 'App must route evidence into the visible Feeding field: ' + label);
+  for (const label of [
+    "return 'Adult feeding frequency'",
+    "return 'Juvenile feeding frequency'",
+    "return 'Fry feeding frequency and first foods'",
+    "return 'Breeding and recovery feeding'",
+    "return 'Portion sizes and signs of inadequate or excessive feeding'",
+    "return 'Food variety, suitable food types, rotation and nutritional balance'",
+    "return 'Food size, preparation and suitable prepared foods'",
+    "return 'Natural diet, feeding classification and feeding adaptations'",
+    "return 'Feeding behaviour, food access and feeding management'"
+  ]) assert.ok(app.includes(label), 'App must route evidence into an approved Feeding category: ' + label);
 });
 
 test('Brackish Batch 11 connects ten unique research-incomplete profiles', () => {
@@ -505,6 +515,39 @@ test('28 approved Corydoradinae additions are present as research candidates wit
     assert.ok(additions.includes(`"id": "${id}"`), `Missing research candidate source: ${id}`);
   }
   assert.match(additions, /No photograph is assigned pending that review/);
+});
+
+test('Feeding checklist has exactly nine approved categories and retains the expanded research prompts', () => {
+  const start = data.indexOf('export const FISH_FEEDING_SUBCATEGORIES = [');
+  const end = data.indexOf('] as const;', start);
+  assert.ok(start >= 0 && end > start, 'Expanded Feeding prompt structure must exist');
+  const expanded = data.slice(start, end);
+  const labels = [
+    'Adult feeding frequency',
+    'Juvenile feeding frequency',
+    'Fry feeding frequency and first foods',
+    'Breeding and recovery feeding',
+    'Portion sizes and signs of inadequate or excessive feeding',
+    'Food variety, suitable food types, rotation and nutritional balance',
+    'Food size, preparation and suitable prepared foods',
+    'Natural diet, feeding classification and feeding adaptations',
+    'Feeding behaviour, food access and feeding management'
+  ];
+  assert.equal((expanded.match(/\\bid:/g) || []).length, 9, 'Exactly nine top-level Feeding categories are allowed');
+  for (const label of labels) assert.ok(expanded.includes('label: "' + label + '"'), 'Missing approved Feeding category: ' + label);
+  const promptLines = expanded.split(/\\r?\\n/).filter(line => /^\\s+"[^"]+",?$/.test(line));
+  assert.ok(promptLines.length >= 30, 'The nine categories must retain the expanded multi-item research checklist');
+  const checklistStart = data.indexOf("{ section: '6. Feeding and nutrition'");
+  const checklistEnd = data.indexOf("  { section: '7. Behaviour and temperament'", checklistStart);
+  const visibleChecklist = data.slice(checklistStart, checklistEnd);
+  assert.equal((visibleChecklist.match(/^    '/gm) || []).length, 9, 'Each fish profile must render exactly nine Feeding headings');
+  for (const label of labels) assert.ok(visibleChecklist.includes("'" + label + "'"), 'Missing visible Feeding heading: ' + label);
+  assert.ok(app.includes('// Render all nine approved Feeding categories for every fish profile'));
+  assert.ok(app.includes('const feedingGroups = categoryNumber === 6'));
+  assert.ok(app.includes('const resolvedLabel = feedingSubcategoryFor(part, rawLabel)'));
+  for (const legacy of ['Suitable food types','Feeding behaviour and method','Portion sizes','Feeding access in community aquariums','Leftover food and removal','Signs of underfeeding','Signs of overfeeding']) {
+    assert.ok(app.includes(legacy), 'Legacy source evidence must still be recognised and routed: ' + legacy);
+  }
 });
 
 test('expanded fish profiles render readable one-answer-per-entry blocks without clipping, with consistent capitalisation and structured feeding subcategories', () => {
