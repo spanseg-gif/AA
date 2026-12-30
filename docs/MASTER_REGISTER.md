@@ -2088,3 +2088,5 @@ Catalogue entries 151–180 have undergone an initial Feeding evidence inventory
 - This does not change the separate 2017 marine TOPS schedule or NEMBA invasive-species schedules.
 
 - **Legal default-status correction (30 December 2026):** unreviewed fish profiles now display **NOT YET CHECKED**, not a provisional YES. Species-specific verified legal notices remain authoritative; absence of a recorded restriction is not treated as proof of permission.
+
+- **CITES 2026 freshwater plant screen (30 December 2026):** all 40 active freshwater aquarium-plant research records were compared against the current Appendices I–III at species/genus and higher-taxon scope. No exact CITES-listed species or genus match was found. This is an international-trade result only; existing NEMBA/CARA/provincial holds remain.
