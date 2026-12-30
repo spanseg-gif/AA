@@ -1493,3 +1493,10 @@ Sources:
 ### Municipal audit control
 
 These three findings are municipal-level screening results only. They do not override national or provincial species restrictions. Keep each municipal home-keeping status **NOT CHECKED YET** until the ambiguity or missing primary by-law is resolved. In particular, do not convert the existence of a general animal by-law into a claim that all aquarium fish are prohibited or permit-required.
+
+
+### Buffalo City PN 93/2000 — source-status correction and next evidence step — 30 December 2026
+
+The official Buffalo City by-law index has now been opened and checked directly. Its entry 10 identifies “By-Law Relating to Aquarium”, PN 93/2000, dated 3 April 2000, with the locality “Greater East London”. The status symbol is a plain tick, and the index legend defines a tick as “Copy available”. Unlike several older by-laws in the same index, entry 10 does not carry the separate dot symbol used for “Old By-Laws that still have to be reviewed and updated”. This is stronger evidence than the earlier summary suggested: the Municipality's index says a copy is available, and the entry is not marked with the old-by-law review symbol. However, the index is not the by-law text itself. The actual PN 93/2000 wording, any amendments/repeal, and its current territorial application have not yet been inspected. **Buffalo City / Greater East London home aquarium status therefore remains NOT CHECKED YET.** The next action is to obtain the actual copy from the Municipality's records/by-law office and verify the Gazette text and any subsequent notices; do not infer a fish ban or permission from the title alone.
+
+Primary source checked: Buffalo City Metropolitan Municipality, *Index for Buffalo City Metropolitan Municipality By-Laws*, p. 2, entry 10 and legend: https://www.buffalocity.gov.za/CM/uploads/documents/8953223440797.pdf#page=2.
