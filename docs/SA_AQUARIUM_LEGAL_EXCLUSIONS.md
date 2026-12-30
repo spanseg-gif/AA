@@ -104,7 +104,7 @@ Eastern Cape Environmental Conservation Act 13 of 2003:
 - Section 103(a) requires a permit to possess any fish listed as an endangered wild animal. Schedule 1 includes *Sandelia capensis* and *Galaxias zebratus*. These records remain active only pending the decision on whether province-specific permit-only species should be retained with warnings or excluded.
 - Section 110 requires a permit to cultivate, possess, transport, sell, donate, buy or otherwise acquire/import a noxious aquatic growth. Schedule 6 lists *Eichhornia* all species, *Myriophyllum* all species and *Salvinia* all species.
 - The catalogue’s *Eichhornia crassipes* and all *Salvinia* records are already filtered out above. *Myriophyllum aquaticum* and *M. spicatum* are also already filtered out under the national list.
-- Seven additional *Myriophyllum* records are province-specific permit cases and are awaiting the same policy decision: *M. mattogrossense*, *M. tuberculatum*, *M. mattogrossense* ‘Red’, *M. propinquum*, *M. heterophyllum*, *M. verticillatum*, *M. alterniflorum* and *M. brasiliense*.
+- Eight additional *Myriophyllum* records are province-specific permit cases and are awaiting the same policy decision: *M. mattogrossense*, *M. tuberculatum*, *M. mattogrossense* ‘Red’, *M. propinquum*, *M. heterophyllum*, *M. verticillatum*, *M. alterniflorum* and *M. brasiliense*.
 
 ## Remaining work
 
