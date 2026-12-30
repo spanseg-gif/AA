@@ -440,7 +440,7 @@ test('Freshwater research batch 02 connects nine existing cichlid listings witho
   assert.ok(data.includes("FRESHWATER_FISH_RESEARCH_BATCH_02"), 'Batch 02 must be connected to the live research profile map');
   assert.ok(entries.some(entry => entry.id === 'sandelia-bainsii'), 'Eastern Cape rocky must remain in the active register as a provincial permit-only species');
   assert.ok(data.includes('FISH_RESEARCH_PROFILES["sandelia-bainsii"]') && data.includes('Section 103(a) requires a permit to catch or possess it'), 'Eastern Cape rocky must have a care profile and an explicit Eastern Cape possession-permit warning');
-  assert.ok(researchCatalogue.includes('id: "sandelia-bainsii"') && researchCatalogue.includes('caution: "EASTERN CAPE — POSSESSION PERMIT REQUIRED: Sandelia bainsii'), 'Eastern Cape kurper must remain as a research candidate with its provincial possession-permit warning');
+  assert.ok(researchCatalogue.includes('id: "sandelia-bainsii"') && researchCatalogue.includes('caution: "EASTERN CAPE — PERMIT REQUIRED: Sandelia bainsii'), 'Eastern Cape kurper must remain as a research candidate with its provincial possession-permit warning');
 });
 
 test('Corydoras profile information is rendered as readable bullet points', () => {
@@ -1357,7 +1357,7 @@ test('South African possession and cultivation exclusions stay out of the active
     const start = researchCatalogue.indexOf('id: "' + id + '"');
     assert.ok(start >= 0, 'Missing permit-flagged research candidate: ' + species);
     const record = researchCatalogue.slice(start, start + 1600);
-    assert.ok(record.includes('caution: "EASTERN CAPE — POSSESSION PERMIT REQUIRED: ' + species), 'Missing Eastern Cape permit note for ' + species);
+    assert.ok(record.includes('caution: "EASTERN CAPE — PERMIT REQUIRED: ' + species), 'Missing Eastern Cape permit note for ' + species);
   }
   for (const [id, species] of [['amatolacypris-trevelyani','Amatolacypris trevelyani'],['sandelia-capensis','Sandelia capensis'],['galaxias-zebratus','Galaxias zebratus']]) {
     const start = catalogueProfiles.indexOf("'" + id + "': {");
