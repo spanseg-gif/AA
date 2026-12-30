@@ -509,3 +509,22 @@ Sources:
 - Limpopo Environmental Management Act 7 of 2003, section 1 definition of “aquatic biota” and section 57: https://media.lawlibrary.org.za/media/legislation/3004/source_file/3fa7f5a3aadf9c1a/2003-7.pdf
 - Limpopo Environmental Management Act 7 of 2003, consolidated PDF showing the same definition and section 57 text: https://thecustodians.co.za/wp-content/uploads/2025/04/Limpopo_Ord-1.pdf
 - DFFE aquaculture legal guide, which identifies Limpopo permits for introduction, sale, import and transport of aquatic biota unless covered by the MEC exemption list: https://www.dffe.gov.za/sites/default/files/Pdf-Files/guidelines-and-policies/firstedition2013september_legalguidefor_aquaculturesectorinsouthafrica.pdf
+
+
+## Limpopo invertebrates — separate section 61 review
+
+Section 61 of the Limpopo Environmental Management Act 7 of 2003 is not the same as the fish rules in section 57. It regulates invertebrates separately:
+
+- **Schedule 10 species:** section 61(1)(a) requires a permit to collect, catch, kill, keep, move, buy, sell, donate, receive as a gift, import or remove from Limpopo an invertebrate listed in Schedule 10. Section 61(2) also requires a permit to carry a Schedule 10 invertebrate through the Province.
+- **Protected areas:** section 61(1)(b) and (e) restrict specified collection, catching and killing of invertebrates in listed protected areas.
+- **Alien invertebrates:** section 61(1)(c) controls importing or conveying alien invertebrates in or through Limpopo for entomology, commercial or collection purposes.
+- **Other invertebrates:** section 61(1)(d) controls collecting, catching, keeping, importing, conveying, exporting or removing other invertebrates for entomology, commercial or collection purposes.
+- The wording does not create a blanket permit requirement for every ordinary private aquarium keeper simply because an invertebrate is kept as a pet. However, the purpose of an import or movement, commercial supply, collection activity and exact Schedule 10 identity can change the answer. Do not treat a commercial import or distribution as automatically covered by the private-pet position.
+
+Schedule 10 currently names baboon spiders in the genera *Ceratogyrus*, *Harpactira* and *Pterinochilus*, *Alaena margaritacea*, *Ericssonia acraeina* and *Lepidochrysops lotana*, plus specified protected areas. It does not list aquarium snails or crustaceans by name. The 24 mollusc research candidates in the current research-candidate source file were checked against the Schedule 10 taxon names and none is an exact listed match. The crustacean records still require a separate complete inventory comparison before a catalogue-wide conclusion is made.
+
+**Aquarium Adventures decision:** do not label every Limpopo aquarium invertebrate “permit required”. For an ordinary privately kept specimen, record that section 61 does not establish a blanket pet-possession permit rule unless the species is in Schedule 10 or another listed condition applies. Keep commercial import/distribution, collection, movement and protected-area restrictions separate. The full crustacean list and current Gazette amendments remain open checks.
+
+Section 60(f) separately empowers the MEC to make regulations controlling possession or keeping of aquatic biota and its movement. That regulation-making power is not itself proof that a possession regulation has been made. Check current regulations and Gazette notices before closing the Limpopo invertebrate audit.
+
+Source: Limpopo Environmental Management Act 7 of 2003, sections 1, 57, 60–61 and Schedule 10: https://sahunters.co.za/wp-content/uploads/2023/02/Limpopo-Ordinance.pdf
