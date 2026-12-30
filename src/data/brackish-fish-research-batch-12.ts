@@ -29,26 +29,6 @@ const applied = (p: any) => [
   { section: '12. Overall care assessment', notes: ['Research-incomplete educational record; not a completed care profile or stocking approval.', p.communitySuitability.reason] }
 ];
 export const BRACKISH_FISH_RESEARCH_BATCH_12: Record<string, FishResearchProfile> = {
-  'syngnathus-watermeyeri': (() => {
-    const p: Omit<FishResearchProfile, 'status'> = {
-      id: 'syngnathus-watermeyeri',
-      reviewedOn: '2026-12-28',
-      identification: "River Pipefish — Syngnathus watermeyeri.",
-      adultSizeAndFootprint: "About 13 cm TL.",
-      originAndHabitat: "Known only from tidal reaches of the Kariega, Kasouga and Bushmans estuaries; associated with submerged macrophytes, especially Zostera capensis.",
-      waterAndStability: "Brackish estuarine specialist; captive numeric targets are unknown.",
-      flowOxygenSubstrate: 'Natural habitat is recorded; species-specific aquarium substrate, flow, oxygen and footprint prescriptions are not verified.',
-      socialBehaviour: 'Captive social structure, territoriality and group-size requirements are not established.',
-      dietAndHealth: "Specialised pipefish feeding; prey and captive protocol require further study.",
-      lifespanGrowthSourcing: 'Captive lifespan, growth rate and reliable captive-bred availability are unverified. Do not assume wild-caught availability is lawful.',
-      breeding: "Ovoviviparous; male carries eggs in a brood pouch beneath the tail.",
-      communitySuitability: { verdict: 'No', reason: "Critically endangered and confined to a few South African estuaries. Do not collect or recommend routine stocking." },
-      southAfricaLegal: legal,
-      unresolved: ['Verify captive water targets and acclimation requirements; field observations are not aquarium targets.','Establish aquarium footprint, substrate, flow and oxygen needs.','Verify captive diet, food acceptance and feeding schedule.','Confirm lifespan, growth and captive breeding feasibility.','Assess tankmate, conspecific and invertebrate compatibility.','Verify current South African legal and sourcing requirements.','No exact-identity image with verified AA reuse permission has been cleared.'],
-      sources: [{"label":"Reference 1","url":"https://www.fishbase.se/Fieldguide/FieldGuideSummary.php?c_code=710&genusname=Syngnathus&speciesname=watermeyeri"},{"label":"Reference 2","url":"https://www.sciencedirect.com/science/article/pii/S0006320716305298"}]
-    };
-    return make({ ...p, appliedResearchNotes: applied(p) });
-  })(),
   'monodactylus-falciformis': (() => {
     const p: Omit<FishResearchProfile, 'status'> = {
       id: 'monodactylus-falciformis',
