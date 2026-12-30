@@ -23,9 +23,10 @@ import { FISH_RESEARCH_PROFILES, createPendingFishResearchProfile, createCorydor
 import { BRACKISH_FISH_RESEARCH_BATCH_15 } from './brackish-fish-research-batch-15';
 import { BRACKISH_FISH_RESEARCH_BATCH_17 } from './brackish-fish-research-batch-17';
 import { BRACKISH_FISH_RESEARCH_BATCH_18 } from './brackish-fish-research-batch-18';
+import { MARINE_FISH_RESEARCH_BATCH_01 } from './marine-fish-research-batch-01';
 
 // Batch 15 enriches existing rows; Batches 17 and 18 add new canonical fish profiles.
-Object.assign(FISH_RESEARCH_PROFILES, BRACKISH_FISH_RESEARCH_BATCH_15, BRACKISH_FISH_RESEARCH_BATCH_17, BRACKISH_FISH_RESEARCH_BATCH_18);
+Object.assign(FISH_RESEARCH_PROFILES, BRACKISH_FISH_RESEARCH_BATCH_15, BRACKISH_FISH_RESEARCH_BATCH_17, BRACKISH_FISH_RESEARCH_BATCH_18, MARINE_FISH_RESEARCH_BATCH_01);
 
 export { WATER_TYPE_CATEGORIES, WATER_TYPES, WATER_TYPE_LABELS, CHEMISTRY_DIRECTORY };
 export type { WaterType } from '../domain/taxonomy';
@@ -232,11 +233,11 @@ const fishRegisterEntries = canonicalFishRegister.split(/\r?\n/).flatMap(line =>
 // are not part of the active catalogue and must never be parsed as live entries.
 const fishRegisterUniqueIdCount = new Set(fishRegisterEntries.map(entry => entry.id)).size;
 const fishRegisterUniqueNameCount = new Set(fishRegisterEntries.map(entry => entry.commonName)).size;
-if (fishRegisterEntries.length !== 856
-  || fishRegisterUniqueIdCount !== 856
-  || fishRegisterUniqueNameCount !== 856) {
+if (fishRegisterEntries.length !== 871
+  || fishRegisterUniqueIdCount !== 871
+  || fishRegisterUniqueNameCount !== 871) {
   throw new Error(
-    'Fish register inventory failed validation: expected 856 unique canonical fish listings and common names; received '
+    'Fish register inventory failed validation: expected 871 unique canonical fish listings and common names; received '
     + fishRegisterEntries.length + ' entries, ' + fishRegisterUniqueIdCount
     + ' unique IDs and ' + fishRegisterUniqueNameCount + ' unique common names.'
   );
@@ -648,8 +649,13 @@ const registeredFishRecords: CanonicalCatalogueRecord[] = fishRegisterEntries.ma
         ? 'HISTORICAL NEMBA NOTE — FLAGFISH: Jordanella floridae appeared in the 2016 prohibited freshwater-fish list. The 2020 NEMBA lists replaced and repealed the 2016 lists and do not include this species. Do not apply the old prohibition as a current national NEMBA rule; provincial rules still need checking.'
         : '';
   const provincialFreshwaterRulesNote = entry.waterTypes.includes('Freshwater') ? [kwaZuluNatalFishRulesNotice, mpumalangaFishRulesNotice, northWestFishRulesNotice].join(' ') : '';
-  const legalNoteText = [baseResearchProfile.southAfricaLegal, gautengLiveFishRulesNotice, freeStateFishRulesNotice, limpopoLiveAquaticBiotaNotice, provincialFreshwaterRulesNote, northernCapeNote, nationalCommonCarpNote, historicalNembaNote, easternCapeFishActivityNote, easternCapeSchedule1Note, westernCapeGeneralNote, westernCapeReleaseNote, westernCapeSchedule1Note, westernCapeTradeNote, ekurhuleniMunicipalFishNote, nationalVeterinaryImportNotice, freshwaterImportWhitelistNote, marineOrnamentalImportNote, brackishImportClassificationNote, marineScopeNote, minimumSizeNote].filter(Boolean).join(' ');
-  const legalSources = [
+  const isMarineOnlyFish = entry.waterTypes.includes('Marine') && !entry.waterTypes.includes('Freshwater') && !entry.waterTypes.includes('Brackish');
+  const legalNoteText = (isMarineOnlyFish
+    ? [baseResearchProfile.southAfricaLegal, nationalVeterinaryImportNotice, marineOrnamentalImportNote, marineScopeNote, 'PROVINCIAL AND MUNICIPAL RULES — NOT YET CHECKED for this marine-only fish. Do not assume freshwater-specific provincial controls apply; confirm local home-keeping, movement and trade requirements separately.']
+    : [baseResearchProfile.southAfricaLegal, gautengLiveFishRulesNotice, freeStateFishRulesNotice, limpopoLiveAquaticBiotaNotice, provincialFreshwaterRulesNote, northernCapeNote, nationalCommonCarpNote, historicalNembaNote, easternCapeFishActivityNote, easternCapeSchedule1Note, westernCapeGeneralNote, westernCapeReleaseNote, westernCapeSchedule1Note, westernCapeTradeNote, ekurhuleniMunicipalFishNote, nationalVeterinaryImportNotice, freshwaterImportWhitelistNote, marineOrnamentalImportNote, brackishImportClassificationNote, marineScopeNote, minimumSizeNote]).filter(Boolean).join(' ');
+  const legalSources = isMarineOnlyFish
+    ? [...baseResearchProfile.sources, dffeImportAuthorisationSource, ...(marineOrnamentalImportNote ? [dffeMarineOrnamentalImportGuideSource] : []), ...(marineScopeNote ? [marineRegulationsSource] : [])]
+    : [
     ...baseResearchProfile.sources,
     ...(!baseResearchProfile.sources.some(source => source.url === dffeImportAuthorisationSource.url) ? [dffeImportAuthorisationSource] : []),
     ...(freshwaterImportWhitelistNote && !baseResearchProfile.sources.some(source => source.url === ornamentalFishTradeStudySource.url) ? [ornamentalFishTradeStudySource] : []),
