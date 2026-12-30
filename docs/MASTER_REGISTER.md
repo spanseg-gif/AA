@@ -1796,7 +1796,7 @@ The initial 16-goby-only correction was expanded into a full classification pass
 - **Status: Completed & verified.** The user's visual confirmation establishes that the updated Brackish Water directory and subcategory layout are visible in the published app.
 - GitHub Actions workflow [#52698269443](https://github.com/spanseg-gif/AA/actions/runs/52698269443) completed successfully on commit `7a57fe8aac7beb4f98f8d62b0b69d3821a2ee964`.
 - The workflow passed safe regression tests, TypeScript checking, production build, Pages artifact upload, GitHub Pages publication, live-site/deployed-commit/bundle checks, and Chromium launch/render verification.
-- At this historical taxonomy checkpoint, the Brackish-primary directory contained 44 fish across 15 populated subcategories. After subsequent national TOPS exclusions, the current active directory contains 41 fish. The 120 Brackish habitat tags recorded at that checkpoint have since increased to 126; habitat tags are a broader overlapping membership count, not the Brackish-primary directory count.
+- At this historical taxonomy checkpoint, the Brackish-primary directory contained 44 fish across 15 populated subcategories. After subsequent national TOPS exclusions, the current active directory contains 41 fish across 13 populated subcategories. The 120 Brackish habitat tags recorded at that checkpoint have since increased to 126; habitat tags are a broader overlapping membership count, not the Brackish-primary directory count.
 - No fish identities or water-type assignments were changed in this category-only correction. No images were added, replaced or cleared.
 
 
@@ -1815,7 +1815,7 @@ The initial 16-goby-only correction was expanded into a full classification pass
 - Nine fish were then removed: the eight Syngnathidae pipefish/seahorse entries and Giant Grouper. Two further entries, Bluefin notho and White Steenbras, were removed during the first national TOPS pass. White Steenbras was later restored after checking the 14 December 2007 amendment, which deleted it from national TOPS.
 - The net current exclusions are therefore ten fish: the eight Syngnathidae entries, Giant Grouper and Bluefin notho. White Steenbras remains active. Eastern Cape rocky (*Sandelia bainsii*) also remains active with its province-specific permit warning.
 - Reconciled count: 866 − 9 − 2 + 1 = **856 current fish listings**. The live canonical inventory has **856 unique IDs and 856 unique common-name titles**, with no duplicate IDs or duplicate titles.
-- Current overlapping water assignments are **815 Freshwater**, **126 Brackish habitat tags** and **73 Marine**. The current Brackish-primary directory contains **41 fish** across its populated groups; water-type totals must not be added together.
+- Current overlapping water assignments are **815 Freshwater**, **126 Brackish habitat tags** and **73 Marine**. The current Brackish-primary directory contains **41 fish across 13 populated subcategories**; water-type totals must not be added together.
 - The 836, 851, 855, 857 and 866 figures elsewhere in this register are dated historical checkpoints, not the current active fish total.
 
 
