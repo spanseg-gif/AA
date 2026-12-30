@@ -3112,5 +3112,32 @@
     "imageStatus": "needs_review",
     "imageReviewedAt": "2026-12-30",
     "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Stenopus tenuirostris. Photo licence code: cc-by-sa. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "dardanus-megistos": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/772232884/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/419072543",
+    "imageCredit": "no rights reserved",
+    "imageLicense": "CC0 1.0",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-30",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Dardanus megistos. Photo licence code: cc0. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "dardanus-pedunculatus": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/769901047/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/417922466",
+    "imageCredit": "(c) Gregor Bailar, some rights reserved (CC BY)",
+    "imageLicense": "CC BY (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-30",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Dardanus pedunculatus. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "stenopus-scutellatus": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/767242399/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/416597504",
+    "imageCredit": "(c) Matteo Bellucci, some rights reserved (CC BY)",
+    "imageLicense": "CC BY (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-30",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Stenopus scutellatus. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
   }
 }
