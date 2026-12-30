@@ -1489,4 +1489,25 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = [
     status: 'Research candidate — not verified for stocking advice'
   },
   ...CORYDORAS_RESEARCH_ADDITIONS.map(candidate => ({ ...candidate, summary: '', caution: '', sourceUrl: '' })),
-];
+].map(candidate => {
+  const existingCaution = candidate.caution || '';
+  if (candidate.category === 'Fish') {
+    const gautengNote = /GAUTENG/i.test(existingCaution)
+      ? ''
+      : 'GAUTENG — Sections 79–81 of Ordinance 12 of 1983 do not create a general permit requirement to keep a lawfully sourced aquarium fish at home. Section 83 requires reasonable cause to believe a fish was caught lawfully; keep source proof. Import into Gauteng requires a permit, selling live freshwater fish requires the seller to hold a permit, and releasing live fish into waters requires a permit except return to the same waters where caught.';
+    const northernCapeNote = candidate.scientificName === 'Cyprinus carpio' || /NORTHERN CAPE/i.test(existingCaution)
+      ? ''
+      : 'NORTHERN CAPE — LIVE FISH POSSESSION PERMIT REQUIRED: Section 43(1) of the Northern Cape Nature Conservation Act 9 of 2009 requires a permit to possess, import, export or transport this live fish or spawn because it is not listed in Schedule 6. Section 41 separately requires a permit to release live fish into an aquatic system.';
+    const freeStateNote = /FREE STATE/i.test(existingCaution)
+      ? ''
+      : 'FREE STATE — Home keeping: NOT YET CHECKED against Regulation 12 of the Nature Conservation Regulations. If this exact fish is on the Department of Agriculture’s Consolidated List for Freshwater Fish, a permit is required to keep it in captivity, import it, sell it alive or release it. The exact list was not located. Section 28 separately requires a permit to import live fish, sell live freshwater fish or release live fish into waters.';
+    return { ...candidate, caution: [existingCaution, gautengNote, northernCapeNote, freeStateNote].filter(Boolean).join(' ') };
+  }
+  if (candidate.category === 'Crustaceans' || candidate.category === 'Snails and molluscs') {
+    const freeStateNote = /FREE STATE/i.test(existingCaution)
+      ? ''
+      : 'FREE STATE — AQUATIC ANIMAL OTHER THAN FISH: Regulation 14 requires a permit to import this aquatic animal into the Province, sell it alive or place/release it in any waters. Regulation 14 does not list simple home possession as a separate activity; other national and provincial rules still apply.';
+    return { ...candidate, caution: [existingCaution, freeStateNote].filter(Boolean).join(' ') };
+  }
+  return candidate;
+});
