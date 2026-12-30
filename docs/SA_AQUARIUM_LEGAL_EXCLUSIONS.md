@@ -294,7 +294,7 @@ The user’s rule is to remove species where ordinary possession is prohibited, 
 
 ## Eastern Cape fish activity rules — separate from home keeping
 
-The Eastern Cape Environmental Conservation Act 13 of 2003, Chapter 11, applies to fish in inland waters. The Act defines “fish” broadly as aquatic fauna (excluding amphibians, reptiles, birds and mammals), and “inland waters” as waters that do not permanently or at any time during the year form part of the sea.
+The Eastern Cape Environmental Conservation Act 13 of 2003, Chapter 11, applies to fish in inland waters. The Act defines “fish” broadly as aquatic fauna (excluding amphibians, reptiles, birds and mammals), and “inland waters” as waters that do not permanently or at any time during the year form part of the sea. It defines “exotic” as a species that occurs naturally outside South Africa, including introduced and naturalised species; “indigenous” includes species that occur or historically occurred naturally anywhere within South Africa. A fish native to another South African province is therefore not “exotic” merely because it is not native to the Eastern Cape.
 
 - **Release/placing live fish:** section 101 requires a permit before placing or introducing any live fish or aquatic growth into inland waters. The only exception is a fish returned immediately to the same waters from which it was caught. Do not release aquarium fish or plants into rivers, dams, lakes or other inland waters.
 - **Buying or selling endangered fish:** section 108(a) requires a permit to buy or sell a fish listed as an endangered wild animal, or its carcass or spawn.
