@@ -205,6 +205,13 @@ test('Inxuba Yethemba aquarium fish status remains unresolved under the 2025 ani
   assert.ok(legalExclusions.includes('Inxuba Yethemba home aquarium fish: NOT CHECKED YET'), 'Legal register must retain Inxuba Yethemba unresolved status');
 });
 
+test('Rustenburg municipal aquarium status remains unresolved pending the 2005 by-law text', () => {
+  assert.ok(catalogue.includes('const rustenburgMunicipalFishNote ='), 'Rustenburg legal hold must be defined');
+  assert.ok(catalogue.includes('rustenburgMunicipalFishNote'), 'Rustenburg legal hold must be included in fish profiles');
+  assert.ok(catalogue.includes('Gazette 6205') && catalogue.includes('6 September 2005'), 'Rustenburg animal-keeping by-law must be identified');
+  assert.ok(legalExclusions.includes('Rustenburg home aquarium fish: NOT CHECKED YET'), 'Legal register must retain Rustenburg unresolved status');
+});
+
 test('Northern Cape section 43 and Schedule 6 rules are applied to all active fish', () => {
   const schedule6Fish = [
     'Clarias batrachus','Ctenopharyngodon idella','Cyprinus carpio','Gambusia affinis',
