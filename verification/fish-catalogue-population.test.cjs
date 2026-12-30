@@ -162,6 +162,13 @@ test('Ekurhuleni fish rules preserve the Public Health By-law and livestock-poli
   assert.ok(legalExclusions.includes('Additional Ekurhuleni policy context — fish exclusion'), 'Legal register must preserve the separate policy context');
 });
 
+test('Buffalo City aquarium by-law status is held unresolved pending the full instrument', () => {
+  assert.ok(catalogue.includes('const buffaloCityMunicipalFishNote ='), 'Buffalo City aquarium-specific legal hold must be defined');
+  assert.match(catalogue, /const legalNoteText = \([\s\S]*buffaloCityMunicipalFishNote/, 'Buffalo City legal hold must appear in fish legal profiles');
+  assert.ok(catalogue.includes('By-Law Relating to Aquarium') && catalogue.includes('PN 93/2000'), 'Buffalo City aquarium by-law must be identified in the notice');
+  assert.ok(legalExclusions.includes('Buffalo City / Greater East London aquarium home keeping: NOT CHECKED YET'), 'Legal register must preserve Buffalo City unresolved status');
+});
+
 test('Northern Cape section 43 and Schedule 6 rules are applied to all active fish', () => {
   const schedule6Fish = [
     'Clarias batrachus','Ctenopharyngodon idella','Cyprinus carpio','Gambusia affinis',
