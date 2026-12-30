@@ -1582,6 +1582,17 @@ Sources:
 - Inxuba Yethemba Local Municipality Prevention of Public Nuisances and Public Nuisances Arising from Keeping of Animals By-law, Provincial Gazette 5503, 22 September 2025, sections 1, 4 and 31: https://www.saflii.org/za/gaz/ZAECPrGaz/2025/167.pdf#page=81.
 - Earlier Inxuba Yethemba By-laws Relating to Keeping of Animals, Birds and Poultry, Provincial Gazette 2935, 10 April 2013: https://www.saflii.org/za/gaz/ZAECPrGaz/2013/55.pdf#page=43.
 
+
+### Rustenburg Local Municipality
+
+Rustenburg’s 2024/2025 annual report lists a **By-law Relating to the Keeping of Animals and Poultry**, promulgated on 6 September 2005 in North West Gazette 6205. Earlier municipal annual reports also list it among the municipality’s by-laws in force.
+
+The full operative by-law text and any later amendments or repeal notices have not yet been obtained. Its definitions, permit rules and application to aquarium fish therefore cannot be confirmed from the available annual-report index.
+
+**Rustenburg home aquarium fish: NOT CHECKED YET.** Do not infer a home-aquarium ban or exemption from the by-law title alone. Obtain the gazetted text and written municipal interpretation before assigning a status.
+
+Sources: Rustenburg Local Municipality Annual Report 2024/2025, by-law register: https://www.rustenburg.gov.za/Documents/RLM%20ANNUAL%20REPORT%20-%202024-25%20%28FINAL%29.pdf; Rustenburg Local Municipality Annual Report 2022/2023, by-laws stated to be promulgated and in force: https://www.rustenburg.gov.za/Documents/RLM-Annual-Report-2022-2023-Final.pdf.
+
 ### Municipal audit control
 
 These three findings are municipal-level screening results only. They do not override national or provincial species restrictions. Keep each municipal home-keeping status **NOT CHECKED YET** until the ambiguity or missing primary by-law is resolved. In particular, do not convert the existence of a general animal by-law into a claim that all aquarium fish are prohibited or permit-required.
