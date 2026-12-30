@@ -1746,3 +1746,21 @@ One candidate was screened before insertion: Variable cerith snail, *Cerithium l
 - **Continuing legal hold:** MLRA Regulation 55(1) remains a permit hold for marine invertebrates. Home keeping/possession is **NOT CHECKED YET** pending written DFFE clarification. Collection, import, trade, movement and provincial/municipal rules are separate. Do not infer that a retail sale authorises private possession.
 
 Full intake report: `research/catalogue/invertebrates/marine-mollusc-batch-70.md`.
+
+
+### Buffalo City — 2023 Municipal Health Services By-law review — 30 December 2026
+
+The earlier note that the 2023 municipal health by-law PDF could not be accessed is superseded. The Municipal Health Services By-law, 2017 was promulgated in Eastern Cape Provincial Gazette 4949, Notice 101, on 10 July 2023. Its official Gazette copy is available through the Government Printing Works; the text was also checked against a law-library transcription marked as verified against that official copy.
+
+Relevant provisions:
+- **Section 11 (repeal):** other by-laws are repealed only insofar as they conflict with this by-law in the specific area where this by-law operates. This is not an express blanket repeal of every earlier by-law. The effect on Aquarium By-law PN 93/2000 therefore depends on its actual provisions and whether any conflict exists.
+- **Section 114 (definitions):** for the animal-keeping chapter, “animal” lists cattle, sheep, goats, horses, mules, donkeys, pigs, rabbits, reptiles, insects and wild animals. “Pet” lists a domestic animal, reptile, insect, bird or poultry kept in a household for companionship or amusement. Fish are not expressly named in either definition. “Wild animal” means an animal of a species not generally domesticated and includes South African indigenous animals. The wording does not conclusively classify ordinary ornamental aquarium fish.
+- **Section 115(3):** no person may keep an animal other than an approved pet on an erf in a proclaimed township, subject to the stated exception in section 227, and provided keeping the pet does not cause a nuisance. Whether aquarium fish fall within “animal”, “wild animal” or “approved pet” is not answered expressly.
+- Sections 134–135 regulate pet-shop/pet-parlour premises and duties; they do not by themselves settle ordinary household fish keeping.
+
+**Current decision:** Buffalo City / Greater East London ordinary home aquarium fish remain **NOT CHECKED YET**. Do not label them YES, NO or PERMIT NEEDED on the basis of these general definitions alone. The dedicated Aquarium By-law PN 93/2000 remains the key missing primary text. The municipal index marks a copy available for Greater East London, but the actual text and any later amendment have not yet been obtained. Request that copy and confirm its current territorial application; then compare it with the 2023 section 11 conflict-only repeal clause. Also check any later Gazette amendments.
+
+Sources:
+- Eastern Cape Provincial Gazette 4949, Notice 101, 10 July 2023, Buffalo City Municipal Health Services By-law, 2017, sections 11, 114–115: https://gpwonline.sharepoint.com/sites/gpw-web/Shared%20Documents/Provincial/2021-2024/4949%2010-07%20ECape.pdf.
+- Verified section transcription: https://getlawed.co.za/law/bylaws/buffalo-city-metropolitan-municipality-municipal-health-services-by-law-2017/.
+- Buffalo City official by-law index, p. 2, item 10: PN 93/2000, 3 April 2000, Greater East London: https://www.buffalocity.gov.za/CM/uploads/documents/8953223440797.pdf#page=2.
