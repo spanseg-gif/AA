@@ -278,6 +278,8 @@ jobs:
             if (!floridaPeppermintText.includes('Lysmata boggessi')) throw new Error('Batch 62 peppermint shrimp profile is missing its scientific identity.');
             if (!floridaPeppermintText.toLowerCase().includes('misidentification')) throw new Error('Batch 62 peppermint shrimp profile is missing the trade-identification caution.');
             if (!floridaPeppermintText.includes('References:')) throw new Error('Batch 62 peppermint shrimp profile is missing its references line.');
+            if (!floridaPeppermintText.includes('NOT CHECKED YET')) throw new Error('Crustacean card is missing the home-keeping legal hold.');
+            if (!floridaPeppermintText.toLowerCase().includes('import permit')) throw new Error('Crustacean card is missing the marine ornamental import permit notice.');
             console.log('PASS: Batch 62 Florida peppermint shrimp is searchable under Marine Water and its individual research card renders identity, caution and references.');
 
 
