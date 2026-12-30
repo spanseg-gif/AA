@@ -209,3 +209,12 @@ Do not add a candidate first and check legal restrictions later. Each section re
 - The existing Batch 64 *Tectus fenestratus* entry was not duplicated. Its caution was updated after a peer-reviewed 53-day trial recorded only 2 survivors from 20 specimens; unstable water quality in the study is disclosed as an important limitation.
 - Neither held candidate passed the aquarium-suitability gate, so no pre-add legal clearance is claimed. Re-screen accepted names, synonyms and relevant higher taxa if either is reconsidered.
 - Detailed review: `research/catalogue/invertebrates/marine-mollusc-batch-85.md`.
+
+
+## Marine mollusc candidate triage — Batch 86 — 30 December 2026
+
+- No new catalogue record added. Indian Babylon / Babylon snail (*Babylonia zeylanica*) was held because aquarium trade labels are inconsistent and species-specific predation risk is unresolved.
+- WoRMS accepts *Babylonia zeylanica*; GBIF records *Buccinum zeylanicum*, *Babylonia bengalensis* and *Buccinum giratum* as synonyms/combinations. A retailer's label linking it to *Buccinulum corneum* is not accepted: WoRMS treats *Buccinulum corneum* as *Euthria cornea*, a different taxon.
+- Aquarium sources describe a sand-burrowing carnivore/scavenger, but warn that Babylonian snails may prey on smaller gastropods and bivalves. Do not promote it as a harmless cleanup or reef-safe snail.
+- No species-specific minimum tank size, feeding frequency, captive longevity or breeding evidence was established. No legal clearance is claimed because it did not pass the aquarium-suitability gate; if reconsidered, run the complete pre-add exclusion/legal screen.
+- Detailed review: `research/catalogue/invertebrates/marine-mollusc-batch-86.md`.
