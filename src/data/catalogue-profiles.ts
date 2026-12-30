@@ -1104,14 +1104,6 @@ const CATALOGUE_DETAILED_PROFILES_SOURCE: Record<string, CatalogueDetailedProfil
     imageNotes: 'Lookalike only: African moony (Monodactylus sebae), same genus and similar deep-bodied moony form, but not M. kottelati. CC BY-SA 3.0. Keep the visible lookalike label and replace when an exact Kottelat\'s moony photograph is available.',
     imageStatus: 'lookalike_pending_authorisation'},
 
-  'sandelia-bainsii': {
-    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/7/75/Sandelia_capensis.jpg',
-    imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Sandelia_capensis.jpg',
-    imageCredit: 'Brian Gratwicke',
-    imageLicense: 'CC BY 2.0',
-    imageReviewedAt: '2026-12-28',
-    imageNotes: 'Lookalike only: Cape kurper (Sandelia capensis), same genus as Rocky kurper (Sandelia bainsii) but a different species. High-resolution live fish photo, CC BY 2.0. Keep the visible lookalike label and replace when an exact S. bainsii photo is available.',
-    imageStatus: 'lookalike_pending_authorisation'},
   'brachirus-panoides': {
     imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Brachirus_orientalis.jpg',
     imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Brachirus_orientalis.jpg',
