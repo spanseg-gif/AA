@@ -122,6 +122,8 @@ test('Marine crustacean batch 03 has ten unique screened identities connected to
     assert.ok(taxonomy.includes("'" + group + "'"), group + ' must be a visible Marine Water subcategory');
   }
   assert.match(app, /currentCategory\.id === 'crustaceans'/, 'Crustaceans must use the candidate detail renderer');
+  assert.match(app, /Home keeping: NOT CHECKED YET pending written DFFE clarification/, 'Every crustacean card must show the private home-keeping legal hold');
+  assert.match(app, /DFFE Fisheries Management import permit/, 'Every crustacean card must show the marine ornamental import permit requirement');
   assert.match(app, /candidate\.category === activeResearchCandidateCategory/, 'The research renderer must filter the correct organism category');
   assert.match(legalExclusions, /marine crustacean batch 03/i, 'The pre-add legal screen must be recorded');
   assert.match(legalExclusions, /Stenopus zanzibaricus/, 'The uncertain trade lookalike must remain documented as held');
