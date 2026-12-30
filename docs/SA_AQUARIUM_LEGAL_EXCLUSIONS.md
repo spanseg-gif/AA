@@ -1398,14 +1398,30 @@ Sources: South African Government, Apply for a plant import permit: https://www.
 
 The section 57(1)(c) species-list issue is now displayed in the app for fish, invertebrates and all 340 freshwater/brackish plant records. The app distinguishes the species list published by the MEC under section 57(1)(c) from section 102 annual notices about exemptions granted to specific people. The latter do not prove that a species is on the section 57 list. Until the species list is located and each taxon is matched, import, movement within Limpopo, buying, selling, donating and receiving live aquatic biota as a gift remain **NOT YET CHECKED**. Simple home possession is not listed in section 57(1)(c), but Schedule 9 aquatic growths have separate controls.
 
-## Marine fish research batch 01 — legal pre-screen — 30 December 2026
+## Marine fish batch 01 — legal screen and catalogue status — 30 December 2026
 
-The 15 fish in `research/catalogue/fish/marine-batch-01.md` have been screened against the current 2026 CITES Appendices, NEMBA 2020 List 7, Marine TOPS Notice 476 of 2017, and Marine Living Resources Regulations Annexures 9 and 10. No exact species-list match was found for these 15 candidates. This does **not** clear them for home keeping: Regulation 24(1)(a) has broad wording about keeping any fish in an aquarium, and DFFE clarification is required for imported, retail-purchased and captive-bred marine fish. DFFE marine ornamental import authorisation and a separate veterinary import permit are required for imports. The batch remains research-only pending the home-keeping and species-specific import answers.
+The 15 marine fish from `research/catalogue/fish/marine-batch-01.md` are now included in the canonical fish inventory as **Marine-only research-scaffold profiles**. Their presence in the app is not legal clearance or an acquisition recommendation.
 
+### National species-list checks
 
-### Marine fish Batch 01 — prohibited-species gate (30 December 2026)
+- **CITES 2026 Appendices:** no exact species or genus match found for any of the 15 names.
+- **NEMBA 2020 List 7:** no exact match found for any of the 15 names.
+- **Marine TOPS, Government Gazette 40875, Notice 476 of 2017:** no exact match found for any of the 15 names.
+- **Marine Living Resources Regulations, Annexure 9 (Prohibited Aquarium Fish):** no exact match found.
+- **Marine Living Resources Regulations, Annexure 10 (minimum size/mass list):** no exact match found.
+- No exact match was found in the current AA national ordinary-home-aquarium exclusion register.
 
-The following 15 additions were checked by accepted scientific name and common-name label against the current AA national exclusion register, the 2017 NEMBA marine TOPS species schedule, and the Marine Living Resources Regulations' Aquarium Fish prohibited-species list (Annexure 9). **No exact species, genus or family-level prohibited-list match was found in this batch. None of these 15 fish is on the current AA ordinary-home-aquarium exclusion list.** This is a required pre-addition gate, not a substitute for province-by-province or import/trade clearance.
+### Home keeping, import and other activities
+
+**Can you keep them at home? NOT YET CHECKED — DFFE written clarification required.** Regulation 24(1)(a) has broad wording about keeping any fish in an aquarium. The accessible text does not clearly explain whether the permit requirement applies to imported, retail-purchased or captive-bred marine fish that were not collected by the keeper. Do not mark these species YES or permit-free until DFFE confirms the position in writing.
+
+- **Wild collection:** a marine-aquarium fishing permit is required. A permit holder may not collect an Annexure 9 prohibited species and may not exceed five fish per species per day (or the lower Annexure 7 limit). Fish collected under permit must be moved to a suitable saltwater aquarium/holding facility and recorded in a logbook.
+- **Import:** marine ornamental fish intended for aquarium display require DFFE import authorisation, plus a separate veterinary import permit under section 6 of the Animal Diseases Act. Exact species/export-country approval and health conditions remain to be confirmed. The 2024 Department of Agriculture directive does not require Animal Improvement Act authorisation for fish.
+- **Buying and selling in South Africa:** NOT YET CHECKED as a separate activity. A DFFE import permit does not, by itself, prove that every later domestic sale or transfer is lawful.
+- **Moving between provinces:** check the destination province's live-fish import/conveyance rules before transport. Species-list checks do not replace provincial permits.
+- **Release:** do not release aquarium fish into the sea, rivers, dams, estuaries or other natural waters.
+
+### Candidate list and conservation note
 
 - Blue-green chromis — *Chromis viridis*
 - Banggai cardinalfish — *Pterapogon kauderni*
@@ -1423,10 +1439,11 @@ The following 15 additions were checked by accepted scientific name and common-n
 - Zebra dartfish — *Ptereleotris zebra*
 - Mandarinfish — *Synchiropus splendidus*
 
-Important distinction: the Banggai cardinalfish is assessed as Endangered in the IUCN record, but the CITES Secretariat's published review states that *Pterapogon kauderni* is not listed in the CITES Appendices. Endangered conservation status is not itself proof of a South African ordinary-possession prohibition. Keep its wild/captive-bred sourcing and conservation risks as a separate research gate.
+The Banggai cardinalfish is assessed as Endangered by the IUCN, but it is not listed in the current CITES Appendices. Its wild/captive-bred sourcing and conservation risks remain a separate research gate; Endangered status is not itself proof of a South African ordinary-possession prohibition.
 
-**Gate result:** 15 screened; 0 matches to the current prohibited/excluded list; 15 may remain as research candidates. Do not mark them legally cleared. Check the prohibited list again for every future batch before adding any records.
+**Decision:** keep all 15 visible as research scaffolds, with home keeping **NOT YET CHECKED**. Do not present them as approved for purchase, import, collection, sale or home keeping until DFFE and destination-province requirements are confirmed.
 
+Sources: CITES Appendices 2026; NEMBA 2020 List 7: https://www.dffe.gov.za/sites/default/files/legislations/nemba_invasivespecieslist_g43726gon1003.pdf; Marine TOPS Notice 476 of 2017, Gazette 40875: https://www.gov.za/sites/default/files/gcis_document/201705/40875gon476.pdf; Marine Living Resources Regulations GNR 1111 of 1998 (Regulation 24, Regulation 22(18)–(19), Annexures 9–10): https://www.dffe.gov.za/sites/default/files/legislations/mlra_regulations_gnr1111.pdf; DFFE marine ornamental import guidance: https://www.dffe.gov.za/index.php/fim_rightspermit_importsexports; Department of Agriculture veterinary import permit tariffs 2026: https://www.nda.gov.za/images/Branches/AgricProducHealthFoodSafety/animal-health/importexport/import/veterinary-import-permit-tariffs-2026-2027-financial-year.pdf.
 
 ## Provincial Gazette archive recheck — Limpopo section 57 exemption list — 30 December 2026
 
