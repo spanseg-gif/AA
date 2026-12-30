@@ -2234,3 +2234,12 @@ Catalogue entries 151–180 have undergone an initial Feeding evidence inventory
 - Added a Buffalo City caution to fish legal profiles, including marine-only profiles, and linked the official index plus the 2010 Environmental Health By-law. Added regression coverage and clarified the legal exclusion register.
 - No fish species were added or removed. This is a legal-note correction only. Tests, merge, deployment and live verification remain pending.
 - Sources: https://www.buffalocity.gov.za/CM/uploads/documents/8953223440797.pdf; https://media.lawlibrary.org.za/media/legislation/273125/source_file/e41664da5e4af42b/2010-environmental-health.pdf.
+
+
+## Additional municipal aquarium legal holds applied — 30 December 2026
+
+- Sol Plaatje: applied NOT CHECKED YET because the 2006 by-law does not expressly classify aquarium fish; fish are absent from its listed pet definition and section 2 applies written permission to animals excluding pets.
+- Polokwane: applied NOT CHECKED YET because the current available municipal code index lists an existing animal-keeping by-law (Notice 2208/1985), but the operative text/amendments have not yet been reviewed for aquarium fish.
+- Mbombela: applied NOT CHECKED YET. Kept the 2020 parks/public-open-spaces animal permit rule within its actual public-space scope; did not apply it to private homes. The separate private-premises animal by-law still needs review.
+- Msunduzi: applied NOT CHECKED YET. The 2022 consolidated by-law provisions reviewed do not establish a fish-specific home-aquarium permit or exemption; public-place wild-animal controls are not treated as private-home bans.
+- Added notices and official source links to fish legal profiles, the legal exclusion register, and regression tests. No species were added or removed. Automated validation, merge, deployment and live verification remain pending.
