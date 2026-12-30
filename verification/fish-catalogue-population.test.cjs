@@ -440,6 +440,11 @@ test('Freshwater research batch 02 connects nine existing cichlid listings witho
   assert.ok(data.includes("FRESHWATER_FISH_RESEARCH_BATCH_02"), 'Batch 02 must be connected to the live research profile map');
   assert.ok(entries.some(entry => entry.id === 'sandelia-bainsii'), 'Eastern Cape rocky must remain in the active register as a provincial permit-only species');
   assert.ok(data.includes('FISH_RESEARCH_PROFILES["sandelia-bainsii"]') && data.includes('Section 103(a) requires a permit to catch or possess it'), 'Eastern Cape rocky must have a care profile and an explicit Eastern Cape possession-permit warning');
+  for (const id of ['amatolacypris-trevelyani','sandelia-capensis','sandelia-bainsii','galaxias-zebratus']) {
+    const start = data.indexOf(id);
+    assert.ok(start >= 0, 'Missing Eastern Cape fish profile key: ' + id);
+    assert.match(data.slice(start, start + 5000), /southAfricaLegal:\s*["']EASTERN CAPE/, 'Missing per-species Eastern Cape permit note in research profile: ' + id);
+  }
   assert.ok(researchCatalogue.includes('id: "sandelia-bainsii"') && researchCatalogue.includes('caution: "EASTERN CAPE — PERMIT REQUIRED: Sandelia bainsii'), 'Eastern Cape kurper must remain as a research candidate with its provincial possession-permit warning');
 });
 
