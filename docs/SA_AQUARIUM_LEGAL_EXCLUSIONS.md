@@ -604,7 +604,7 @@ Sources: Limpopo Environmental Management Act 7 of 2003, section 57 (https://med
 
 ## CITES fish-list reconciliation — 30 December 2026
 
-The official CITES Appendices valid from **5 March 2026** were checked against all 856 active AA fish scientific names. The official fish sections include species-specific listings and higher-taxon listings (including some shark and ray families, sturgeons, seahorses and other groups).
+The official CITES Appendices valid from **5 March 2026** were checked against all 871 active AA fish scientific names, including the 15 Marine Batch 01 additions, which produced no exact CITES match. The official fish sections include species-specific listings and higher-taxon listings (including some shark and ray families, sturgeons, seahorses and other groups).
 
 - **One active AA fish matched:** Zebra Pleco — *Hypancistrus zebra* — Appendix II, annotation A20. A20 sets a zero export quota for wild specimens traded for commercial purposes. The profile now states the current annotation and links directly to the 2026 official PDF.
 - CITES regulates international trade. The Appendix II listing does not by itself create a blanket ban on ordinary domestic home possession of a legally sourced specimen. Cross-border trade must follow the applicable CITES documents and South African import/export rules.
