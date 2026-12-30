@@ -72,27 +72,3 @@ The MLRA Regulation 55(1) question remains open for marine invertebrates. Home k
 ## Next work
 
 Continue the remaining crustacean audit: other aquarium-relevant hermit crabs, reef lobsters outside Family Palinuridae, shrimp and stomatopods. Check duplicates and synonyms against all 34 active entries. Every new identity must pass extant-status, NEMBA List 10, Annexure 9, Marine TOPS, CITES and other applicable legal checks before insertion. Avoid Family Palinuridae rock lobsters, which are named in Annexure 9.
-
-## Pre-add legal screen — next marine crustacean intake
-
-Ten discovery leads were checked against the current NEMBA 2020 List 10 (marine invasive invertebrates), MLRA Annexure 9, Marine TOPS Notice 476/2017 and current CITES species listings before any insertion.
-
-- NEMBA List 10 names five taxa in the extracted Gazette table and additional species on the complete list; none of the ten candidate names matched the marine list. List 9 is freshwater invertebrates and is not substituted for List 10.
-- MLRA Annexure 9 lists hard corals, sea fans, sea pens, sand dollars, giant clams, abalone, rock lobsters (family Palinuridae), seahorses/pipefish (family Syngnathidae), named fish and marine mammals. None of the ten crustacean candidates falls within those listed taxa.
-- Exact-name searches in Marine TOPS Notice 476/2017 returned no match for any of the ten. The notice's listed marine species table is not a blanket exemption from other permit laws.
-- No exact CITES listing was identified for the ten candidates in the current species-list searches. Recheck higher-taxon and trade-country rules before any future import advice.
-- Marine Living Resources Act Regulation 55(1) remains a separate unresolved home-possession permit issue for marine invertebrates; no candidate receives legal clearance from these negative list checks.
-
-**Identity / suitability caution:** the queue is still discovery only. The following need taxonomic and husbandry verification before they can be admitted:
-- Clibanarius tricolor — blue-legged hermit.
-- Paguristes cadenati — scarlet reef hermit.
-- Ciliopagurus strigatus — striped/Halloween hermit; sources warn it can displace small objects and prey on small shrimp or worms.
-- Mithraculus sculptus — emerald crab; omnivorous, may prey on small animals if underfed or large.
-- Lybia tessellata — pom-pom crab; carries anemones in its claws.
-- Stenorhynchus seticornis — arrow crab; may prey on small shrimp.
-- Neopetrolisthes maculatus — anemone-associated filter-feeding porcelain crab; needs a suitable host and suspended food.
-- Alpheus bellulus — tiger pistol shrimp; commonly pairs with gobies and excavates burrows.
-- Alpheus randalli — Randall's pistol shrimp; goby association requires species-specific compatibility verification.
-- Odontodactylus scyllarus — peacock mantis shrimp; solitary predator requiring a dedicated, escape-proof setup. Not a community aquarium animal.
-
-No new identities were added in this legal-screen pass. Full species research is to be applied only after the candidate passes duplicate, extant-status, aquarium-suitability and legal review.
