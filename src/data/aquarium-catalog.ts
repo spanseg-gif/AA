@@ -318,7 +318,7 @@ const easternCapeEnvironmentalConservationActSource = {
   url: 'https://docs.eclegislature.gov.za/documents/provincial_acts/Eastern_Cape_Environmental_Conservation_Act.pdf',
 };
 const kwaZuluNatalNatureConservationOrdinanceSource = {
-  label: 'KwaZulu-Natal Nature Conservation Ordinance 15 of 1974 — sections 139 and 151',
+  label: 'KwaZulu-Natal Nature Conservation Ordinance 15 of 1974 — sections 139, 151, 213C and Schedule 12A',
   url: 'https://invasives.org.za/wp-content/uploads/KwaZulu-Natal_Conservation_Ordinance_17_June_1994.pdf',
 };
 const mpumalangaNatureConservationActSource = {
