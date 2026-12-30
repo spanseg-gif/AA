@@ -2300,3 +2300,13 @@ Catalogue entries 151–180 have undergone an initial Feeding evidence inventory
 - This district by-law does not expressly classify aquarium fish as animals. It therefore does not establish a fish-specific permit requirement on the wording reviewed, but it does not resolve the separate Rustenburg 2005 animal-keeping by-law, which remains NOT CHECKED YET.
 - Applied the scope distinction to Rustenburg’s fish legal notice and source list. No species were added or removed.
 - Official Gazette: https://gpwonline.sharepoint.com/sites/gpw-web/Shared%20Documents/Provincial/2021-2024/8416%2020-9%20NWest.pdf.
+
+
+## Dr Kenneth Kaunda District fish health by-law correction — 30 December 2026
+
+- Replaced reliance on the 2012 district Municipal Health By-law with the current **Dr Kenneth Kaunda District Municipality Municipal Health By-law**, North West Provincial Gazette 8858, 1 July 2025. The 2025 by-law expressly repeals the 2012 municipal health by-law.
+- The district comprises JB Marks, City of Matlosana and Maquassi Hills.
+- Section 3(1)(r) specifically mentions domesticated fish generally regarded as pets when describing a health nuisance. Sections 16(1) and 18(1) apply nuisance controls to fish kept for any purpose and prohibit keeping fish in a manner that creates a municipal health nuisance. Section 19 sets rules for disposing of dead fish and transporting carcasses.
+- No general permit requirement for an ordinary home aquarium was identified in these fish-specific provisions. This does not override separate local-municipality rules or national/provincial species, import, sale and transport requirements.
+- Applied the current district-level notice and sources to freshwater/brackish and marine-only fish profiles, legal register and regression tests. No species were added or removed.
+- Sources: https://www.saflii.org/za/gaz/ZANWPrGaz/2025/80.pdf#page=39; https://www.kaundadistrict.gov.za/documents/idp/2025-26%20IDP%20Review%20Document%20-%20May%202025.pdf.
