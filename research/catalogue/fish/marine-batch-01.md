@@ -63,9 +63,10 @@ This is the first marine fish intake batch. These are species-level candidates, 
 ### National species-list checks
 
 - **CITES 2026 Appendices I–III (valid from 5 March 2026):** no exact species or genus match found for any of the 15 listed scientific names.
-- **NEMBA 2020 List 7 (freshwater and marine invasive fish):** no exact match found for any of the 15 names.
+- **NEMBA 2020 List 7:** the operative 2020 Gazette section is headed “National List of Invasive Fresh-water Fish Species”; it does not provide a marine-fish schedule in the published List 7 table. Therefore List 7 cannot be cited as a marine-fish clearance, and no conclusion about a separate marine invasive-fish schedule is made from it.
 - **Marine TOPS, Government Gazette 40875, Notice 476 of 2017:** no exact match found for any of the 15 names.
 - **Marine Living Resources Regulations, Annexure 9 (Prohibited Aquarium Fish):** no exact match found for any of the 15 names. None is a listed coral, seahorse/pipefish, shark, ray, grouper or other Annexure 9 taxon.
+- **Repository exclusion register (`docs/SA_AQUARIUM_LEGAL_EXCLUSIONS.md`):** no exact species or genus/family exclusion match for any of these 15 fish. The listed marine exclusions include Syngnathidae (seahorses and pipefish) and named protected species such as Giant Grouper; none of Batch 01 belongs to those taxa.
 - **Marine Living Resources Regulations, Annexure 10 (minimum size/mass list):** no exact match found for any of the 15 names.
 
 These are species-list results only. They do not remove the general marine aquarium permit requirements or provincial rules.
