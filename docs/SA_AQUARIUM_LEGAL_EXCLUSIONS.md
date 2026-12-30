@@ -1401,3 +1401,28 @@ The section 57(1)(c) species-list issue is now displayed in the app for fish, in
 ## Marine fish research batch 01 — legal pre-screen — 30 December 2026
 
 The 15 fish in `research/catalogue/fish/marine-batch-01.md` have been screened against the current 2026 CITES Appendices, NEMBA 2020 List 7, Marine TOPS Notice 476 of 2017, and Marine Living Resources Regulations Annexures 9 and 10. No exact species-list match was found for these 15 candidates. This does **not** clear them for home keeping: Regulation 24(1)(a) has broad wording about keeping any fish in an aquarium, and DFFE clarification is required for imported, retail-purchased and captive-bred marine fish. DFFE marine ornamental import authorisation and a separate veterinary import permit are required for imports. The batch remains research-only pending the home-keeping and species-specific import answers.
+
+
+### Marine fish Batch 01 — prohibited-species gate (30 December 2026)
+
+The following 15 additions were checked by accepted scientific name and common-name label against the current AA national exclusion register, the 2017 NEMBA marine TOPS species schedule, and the Marine Living Resources Regulations' Aquarium Fish prohibited-species list (Annexure 9). **No exact species, genus or family-level prohibited-list match was found in this batch. None of these 15 fish is on the current AA ordinary-home-aquarium exclusion list.** This is a required pre-addition gate, not a substitute for province-by-province or import/trade clearance.
+
+- Blue-green chromis — *Chromis viridis*
+- Banggai cardinalfish — *Pterapogon kauderni*
+- Pajama cardinalfish — *Sphaeramia nematoptera*
+- Royal gramma — *Gramma loreto*
+- Firefish — *Nemateleotris magnifica*
+- Yellow watchman goby — *Cryptocentrus cinctus*
+- Yellow tang — *Zebrasoma flavescens*
+- Blue tang — *Paracanthurus hepatus*
+- Lawnmower blenny — *Salarias fasciatus*
+- Bicolor blenny — *Ecsenius bicolor*
+- Sixline wrasse — *Pseudocheilinus hexataenia*
+- Foxface rabbitfish — *Siganus vulpinus*
+- Coral beauty angelfish — *Centropyge bispinosa*
+- Zebra dartfish — *Ptereleotris zebra*
+- Mandarinfish — *Synchiropus splendidus*
+
+Important distinction: the Banggai cardinalfish is assessed as Endangered in the IUCN record, but the CITES Secretariat's published review states that *Pterapogon kauderni* is not listed in the CITES Appendices. Endangered conservation status is not itself proof of a South African ordinary-possession prohibition. Keep its wild/captive-bred sourcing and conservation risks as a separate research gate.
+
+**Gate result:** 15 screened; 0 matches to the current prohibited/excluded list; 15 may remain as research candidates. Do not mark them legally cleared. Check the prohibited list again for every future batch before adding any records.
