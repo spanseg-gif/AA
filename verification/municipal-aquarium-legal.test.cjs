@@ -23,6 +23,7 @@ const municipalNotes = [
   'rustenburgMunicipalFishNote',
   'mahikengMunicipalFishNote',
   'nelsonMandelaBayMunicipalFishNote',
+  'kougaMunicipalFishNote',
 ];
 
 const unresolvedStatuses = [
@@ -39,6 +40,7 @@ const unresolvedStatuses = [
   'Rustenburg home aquarium fish: NOT CHECKED YET',
   'Mahikeng home aquarium fish: NOT CHECKED YET',
   'Nelson Mandela Bay home aquarium fish: NOT CHECKED YET',
+  'Kouga home aquarium fish: NOT CHECKED YET',
   'Ngaka Modiri Molema district home aquarium fish: NOT CHECKED YET',
   'Ramotshere Moiloa home aquarium fish: NOT CHECKED YET',
   'Ditsobotla home aquarium fish: NOT CHECKED YET',
@@ -161,6 +163,16 @@ test('Nelson Mandela Bay aquarium fish status remains unresolved under the 2010 
   assert.ok(catalogue.includes('Municipal Health By-law schedule of offences'), 'Separate fish nuisance-control schedule must be distinguished from household permit rules');
   assert.ok(legalExclusions.includes('Nelson Mandela Bay home aquarium fish: NOT CHECKED YET'), 'Legal register must retain unresolved home-keeping status');
   assert.ok(legalExclusions.includes('Municipality\'s approved 2025/26 Integrated Development Plan'), 'Current municipal IDP listing must be recorded');
+});
+
+test('Kouga draft animal by-law is not treated as enacted and aquarium fish status remains unresolved', () => {
+  assert.ok(catalogue.includes('const kougaMunicipalFishNote ='), 'Kouga legal hold must be defined');
+  assert.ok(catalogue.includes('kougaMunicipalFishNote'), 'Kouga legal hold must be applied to both fish profile paths');
+  assert.ok(catalogue.includes('Gazette 1678') && catalogue.includes('28 February 2007'), 'Existing 2007 gazetted by-law must be identified');
+  assert.ok(catalogue.includes('current document-library copy is explicitly labelled DRAFT'), '2025 draft must not be represented as enacted law');
+  assert.ok(catalogue.includes('Council approval date') && catalogue.includes('Gazette number'), 'Missing draft approval and Gazette details must remain visible');
+  assert.ok(legalExclusions.includes('Kouga home aquarium fish: NOT CHECKED YET'), 'Legal register must retain unresolved status');
+  assert.ok(legalExclusions.includes('July 2025 public notice is a request for comments'), 'Public participation notice must not be treated as promulgation');
 });
 
 test('the focused municipal legal regression suite is included in npm test', () => {
