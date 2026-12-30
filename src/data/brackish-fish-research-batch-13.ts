@@ -132,27 +132,6 @@ export const BRACKISH_FISH_RESEARCH_BATCH_13: Record<string, FishResearchProfile
       { label: 'Seriously Fish — Sarotherodon melanotheron melanotheron', url: 'https://www.seriouslyfish.com/species/sarotherodon-melanotheron-melanotheron' }
     ]
   }, feeding('Aufwuchs, detritus, bivalves and zooplankton are documented foods. Offer varied omnivore foods with vegetable, algal and invertebrate components.', 'Picks up and swallows bites from surfaces and substrate; spread food across the aquarium.', 'Breeding adults become territorial and small fish may be eaten; use multiple feeding points and avoid small tankmates.')),
-  'lithognathus-lithognathus': profile({
-    id: 'lithognathus-lithognathus', reviewedOn: '2026-12-28',
-    identification: 'White Steenbras — Lithognathus lithognathus (Cuvier, 1829), family Sparidae. South African endemic with a strongly life-stage-dependent estuary and marine distribution.',
-    adultSizeAndFootprint: 'Large, slow-growing fish. Aquarium and regional sources report around 1 m TL; one FishBase field-guide entry gives a higher 2 m TL maximum, so the published maximum-size conflict remains unresolved.',
-    originAndHabitat: 'Endemic to South Africa from the Orange River mouth to KwaZulu-Natal. Small juveniles depend on estuarine nursery grounds; older juveniles use surf-zone habitat, while subadults and adults occupy inshore marine waters and migrate seasonally.',
-    waterAndStability: 'Brackish estuary use is important during the juvenile nursery phase; adults are marine. Field salinity records are not a captive salinity schedule. Aquarium temperature, pH and hardness targets were not verified.',
-    flowOxygenSubstrate: 'Uses sandy and mixed sand/rock shorelines, estuary nurseries and surf zones. Powerful and mobile, requiring exceptional open-water space and oxygenation; a home-aquarium footprint is not established.',
-    socialBehaviour: 'Often relatively solitary outside seasonal movements; adults can aggregate during migration and spawning. Captive social needs are unknown.',
-    dietAndHealth: 'Benthic invertebrate feeder; reported prey include worms, crabs, shrimp and molluscs.',
-    lifespanGrowthSourcing: 'Slow-growing and long-lived, with late maturity. South African and global sources assess the species as Endangered; captive lifespan and sustainable aquarium sourcing are not established.',
-    breeding: 'Spawns at sea, with a localised late-winter period reported along the Transkei and Eastern Cape coasts. Small juveniles enter estuarine nurseries mainly in spring; no captive spawning protocol verified.',
-    communitySuitability: { verdict: 'No', reason: 'An Endangered South African fish that grows very large, migrates between estuaries and sea, and has obligatory estuarine juvenile habitat. Not a home-aquarium or routine community species.' },
-    southAfricaLegal: "NORTHERN CAPE — LIVE FISH POSSESSION PERMIT: Lithognathus lithognathus (White Steenbras) is listed in Schedule 3 of the Northern Cape Nature Conservation Act 9 of 2009 as a common indigenous fish. Section 43(1) requires a permit to possess, import, export or transport any live fish or spawn unless the taxon is listed in Schedule 6; this species is not a Schedule 6 exemption. Marine aquarium fish collected from the wild for display are also subject to the permit controls in regulation 24 of the Marine Living Resources Regulations. Do not collect wild specimens; verify lawful captive-bred/imported provenance and local rules.",
-    unresolved: ['Resolve the 1 m versus 2 m maximum-length discrepancy.', 'Verify adult marine and juvenile estuarine temperature and salinity.', 'Establish lawful captive-bred supply; do not assume wild specimens are available.', 'Confirm captive diet, lifespan and disease sensitivities.', 'No captive egg incubation or larval-rearing protocol verified.', 'Confirm current South African legal protections and permits.', noImage],
-    sources: [
-      { label: 'SANBI Red List assessment — White Steenbras', url: 'https://speciesstatus.sanbi.org/assessment/last-assessment/2896/' },
-      { label: 'FishBase Field Guide — Lithognathus lithognathus', url: 'https://www.fishbase.se/Fieldguide/FieldGuideSummary.php?c_code=516&genusname=Lithognathus&speciesname=lithognathus' },
-      { label: 'Two Oceans Aquarium — White Steenbras', url: 'https://www.aquarium.co.za/animals/white-steenbras' },
-      { label: 'Bennett 1993 — White Steenbras life history', url: 'https://www.tandfonline.com/doi/abs/10.2989/025776193784287257' }
-    ]
-  }, feeding('Worms, crabs, shrimp and molluscs are documented benthic prey. Captive diet and prepared-food acceptance are not established.', 'Bottom-feeding predator; no aquarium feeding method or schedule is validated.', 'Small fish and invertebrates may be prey; not suitable for a routine community aquarium.')),
   'diplodus-capensis': profile({
     id: 'diplodus-capensis', reviewedOn: '2026-12-28',
     identification: 'Blacktail — Diplodus capensis (Smith, 1844), family Sparidae. Regional common names include Dassie, Kolstert and Ntimla.',
