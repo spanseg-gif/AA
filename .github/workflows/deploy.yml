@@ -289,10 +289,12 @@ jobs:
             await page.locator('.dashboard-tile').filter({ hasText: 'Other marine shrimp' }).first().click();
             const bumblebeeSearch = page.locator('.directory-search input').last();
             await bumblebeeSearch.fill('Bumblebee shrimp');
-            const bumblebeeRow = page.locator('.organism-list-row').filter({ hasText: 'Bumblebee shrimp' }).first();
+            const bumblebeeGrid = page.locator('.candidate-research-grid').last();
+            const bumblebeeRow = bumblebeeGrid.locator('[aria-label="Open Bumblebee shrimp individual entry"]');
             await bumblebeeRow.waitFor({ state: 'visible', timeout: 20000 });
             await bumblebeeRow.click();
-            const bumblebeeCard = page.locator('.candidate-research-card').filter({ hasText: 'Bumblebee shrimp' }).first();
+            await bumblebeeGrid.locator('.back-button').waitFor({ state: 'visible', timeout: 20000 });
+            const bumblebeeCard = bumblebeeGrid.locator('.candidate-research-card').first();
             await bumblebeeCard.waitFor({ state: 'visible', timeout: 20000 });
             await bumblebeeCard.locator('details summary').click();
             const bumblebeeText = await bumblebeeCard.innerText();
