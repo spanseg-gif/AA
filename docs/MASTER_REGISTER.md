@@ -2225,3 +2225,14 @@ Catalogue entries 151–180 have undergone an initial Feeding evidence inventory
 - Removed Cambarellus diminutus from active research candidates and retained it in the legal hold register pending evidence of a section 65 permit or Notice 2 exemption.
 - Corrected the active invertebrate count to 63: 23 molluscs and 40 marine crustaceans. The separate freshwater crayfish is not included.
 - Evidence: DFFE 2020 Alien and Invasive Species Lists, Notice 1 and Notice 2; NEMBA section 65. Detailed correction in docs/SA_AQUARIUM_LEGAL_EXCLUSIONS.md and research/catalogue/marine-crustaceans-queue.md.
+
+
+## City of Cape Town aquarium-fish municipal correction — 30 December 2026
+
+- Rechecked the council-approved final Animal Keeping By-law, 2021 in Provincial Gazette Extraordinary 8527, not the earlier draft.
+- The by-law expressly includes fish in “animal”; non-domestic fish remain “wild animals” even when kept or born in captivity. Section 28(1) requires prior nature-conservation approval and/or a City permit for keeping wild animals on residential premises.
+- Section 29(1) broadly requires premises used in connection with keeping animals and poultry to operate under a City permit. The City has not published a clear household-aquarium application route.
+- The City’s current pet guidance expressly includes fish and says pet registration is legally required. The registration obligation is therefore recorded as required; only the aquarium-specific procedure remains unresolved.
+- Applied the Cape Town municipal notice and its three official sources to freshwater, brackish and marine fish profile legal notes. Updated the legal exclusion register and added regression assertions.
+- Change is in PR #90 (branch audit/cape-town-fish-registration-2026-12-30). Automated validation, merge, deployment and live verification are still pending; do not describe this change as live.
+- Sources: https://www.capetown.gov.za/media/iqiecw0i/animals-by-law-2010.pdf; https://www.capetown.gov.za/family-and-home/safety-in-the-home/animal-safety-in-the-home/pet-health-and-safety-in-the-home; https://www.capetown.gov.za/city-connect/apply/licences-and-permits/business-and-trade/apply-to-keep-animals/.
