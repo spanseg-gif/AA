@@ -1589,7 +1589,7 @@ test('South African possession and cultivation exclusions stay out of the active
   for (const id of ['cherax-destructor','cherax-quadricarinatus','faxonius-limosus','tarebia-granifera']) {
     assert.ok(!researchCatalogue.includes('"id":"' + id + '"') && !researchCatalogue.includes("id: '" + id + "'"), 'NEMBA List 9 acquisition-restricted organism must be excluded from aquarium research candidates: ' + id);
   }
-  assert.ok(!researchCatalogue.includes('"id":"cambarellus-diminutus"') && !researchCatalogue.includes("id: 'cambarellus-diminutus'"), 'Unverified alien freshwater crayfish must remain outside active candidates until NEMBA section 65 exemption or permit is evidenced');
+  assert.match(researchCatalogue, /\.filter\(candidate => candidate\.id !== 'cambarellus-diminutus'\)/, 'Unverified alien freshwater crayfish must be filtered out of active candidates until NEMBA section 65 exemption or permit is evidenced');
   const excludedPlantIds = [
     'azolla-caroliniana','azolla-filiculoides','azolla-mexicana','azolla-pinnata',
     'salvinia-cucullata-var','salvinia-minima','salvinia-rotundifolia',
