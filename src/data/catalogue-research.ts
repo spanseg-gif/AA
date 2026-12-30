@@ -2900,6 +2900,45 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = [
     reviewedOn: '2026-12-30',
     status: 'Research candidate — not verified for stocking advice'
   },
+  {
+    id: 'za-marine-engina-mendicaria',
+    commonName: 'Bumblebee Snail',
+    scientificName: 'Engina mendicaria',
+    category: 'Snails and molluscs',
+    subcategory: 'Other marine gastropods',
+    waterTypes: ['Marine'],
+    aliases: ['Columbella mendicaria', 'Pusiostoma mendicaria', 'Voluta mendicaria', 'Striped Engina', 'Bumble bee snail'],
+    summary: 'A small Indo-West Pacific predatory marine snail found on shallow rocky shores and reef-associated hard bottoms.',
+    caution: 'Specialist/predatory research candidate, not a general cleanup snail. Species-specific diet studies are limited. Aquarium references describe it as a carnivorous scavenger and warn it may prey on small snails, clams, tube worms, feather dusters and some corals when other food is scarce. Do not label reef-safe or recommend it for mixed-invertebrate aquaria. It is nocturnal and sensitive to salinity changes. No fixed minimum aquarium volume, definitive temperature range or feeding frequency is assigned. MLRA Regulation 55(1) permit hold remains; home keeping/possession is NOT CHECKED YET pending written DFFE clarification.',
+    sourceUrl: 'https://www.marinespecies.org/aphia.php?id=212164&p=taxdetails',
+    batch: 80,
+    references: [
+      'https://www.marinespecies.org/aphia.php?id=212164&p=taxdetails',
+      'https://www.gbif.org/taxon/39T6B',
+      'https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=128475',
+      'https://www.sealifebase.ca/summary/Engina-mendicaria.html',
+      'https://www.sealifebase.ca/Ecology/SpeciesEcologySummary.php?GenusName=Engina&SpeciesName=mendicaria&StockCode=59567',
+      'https://www.conchology.be/?family=PISANIIDAE&fullspecies=Engina+mendicaria&shellID=3210&t=263',
+      'https://www.saltcorner.com/AquariumLibrary/browsespecies.php?CritterID=2795&filter=0',
+      'https://www.reefcleaners.org/bumble-bee-snails',
+      'https://www.dffe.gov.za/sites/default/files/legislations/nemba_invasivespecieslist_g43726gon1003.pdf',
+      'https://www.dffe.gov.za/sites/default/files/legislations/mlra_regulations_gnr1111.pdf',
+      'https://www.dffe.gov.za/sites/default/files/legislations/nemba_tops.listofmarinespecies_g40875gon476.pdf',
+      'https://cites.org/eng/app/appendices.php'
+    ],
+    researchNotes: [
+      'WoRMS accepts Engina mendicaria (Linnaeus, 1758), AphiaID 212164. It records Columbella mendicaria and Pusiostoma mendicaria as superseded combinations and Voluta mendicaria as the original name/synonym. GBIF and NCBI independently recognise the species. These names are searchable aliases, not separate catalogue entries.',
+      'WoRMS places the species in Pisaniidae. Some older or secondary sources retain it in Buccinidae; SeaLifeBase uses that older family placement. This classification difference is recorded rather than silently harmonised.',
+      'SeaLifeBase gives a tropical benthic species at approximately 2–4 m. Hardy’s Internet Guide records a 10–20 mm shell size and Indo-West Pacific locality. BallingMania reports the wider range includes East Africa, Mozambique, Tanzania, Mauritius and the western Indian Ocean. The species is associated with rocky shores and hard bottoms.',
+      'A species-specific diet study was not located. SeaLifeBase only notes that most snails formerly grouped in Buccinidae are carnivores and scavengers; this is not proof of the exact diet of this species. Aquarium references describe it as a carnivorous scavenger and warn of predation on small snails, clams, worms, feather dusters and some corals, especially when meaty food is scarce. Treat these as aquarium-source risk reports, not a quantified natural diet.',
+      'Aquarium sources conflict on reef suitability. Saltcorner describes occasional aquarium-trade use and warns of predation on ornamental invertebrates; Quality Marine explicitly says it is not reef safe. It must not be presented as a general algae grazer, cleanup snail or reef-safe animal.',
+      'No fixed minimum aquarium volume, temperature range, or feeding frequency is assigned because the sources do not provide a sufficiently consistent species-specific basis. No image is assigned in this batch.',
+      'Pre-add legal screen: the AA exclusion register and candidate source were searched for the accepted name, aliases, common names and family terms; no collision or prohibited entry was identified. The accepted name and aliases were compared with NEMBA 2020 List 10, MLRA Regulations Annexure 9, Marine TOPS Notice 476/2017 and CITES Appendices. No exact name/synonym match or applicable Pisaniidae/Buccinoidea higher-taxon match was identified in the schedules reviewed. This is a narrow schedule comparison, not blanket legal clearance.',
+      'Marine molluscs remain subject to the MLRA Regulation 55(1) permit hold. Home keeping/possession is NOT CHECKED YET pending written DFFE clarification. Collection, import, domestic trade, provincial movement, municipal requirements and lawful sourcing remain separate checks.'
+    ],
+    reviewedOn: '2026-12-30',
+    status: 'Research candidate — not verified for stocking advice'
+  },
   ].map(candidate => {
   const existingCaution = candidate.caution || '';
   const limpopoNote = /LIMPOPO/i.test(existingCaution)
