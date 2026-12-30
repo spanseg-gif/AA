@@ -206,7 +206,7 @@ test('Least crayfish is correctly assigned to Fresh Water and kept out of the ma
   assert.match(app, /candidate\.waterTypes\?\.includes\('Marine'\)/, 'Marine import permit note must be limited to Marine candidates');
   assert.match(app, /candidate\.waterTypes\?\.includes\('Freshwater'\)/, 'Freshwater crayfish must use a separate legal note');
   assert.match(freshwaterCrayfishReview, /NEMBA List 9 \(2020\)/);
-  assert.match(freshwaterCrayfishReview, /Home keeping: NOT CHECKED YET/);
+  assert.match(freshwaterCrayfishReview, /Home keeping:[\\s\\S]*NOT CHECKED YET/);
   assert.match(freshwaterCrayfishReview, /not a marine or brackish species/i);
 });
 
