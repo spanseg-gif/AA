@@ -1773,3 +1773,12 @@ All three remain `needs_review`. The file pages identify the relevant taxa and p
 - **Build and deploy:** Workflow #2265 succeeded; app-data commit `d057d733e3db33b9444b6f8da557014dd968f2f7` deployed to GitHub Pages.
 - **Live verification:** Workflow #2267 succeeded on `89bedc89c51c6301bfb3eb364ccba1995b723d35`. Live homepage, JS bundle, deployed commit, catalogue image checks and Chromium app rendering passed. Chromium opened all 15 new detail pages and confirmed the matching scientific identity and Feeding section on every page.
 - **Images:** No image candidates were assigned or replaced. Existing approved user images remain untouched.
+
+
+## Brackish directory taxonomy correction — 30 December 2026
+
+**Status: Implemented in GitHub; deployment and live verification pending.** The active canonical inventory was parsed from the bounded `Complete fish inventory` section. It contains 44 Brackish-primary fish records. The previously quoted 113 was not a valid count of the current Brackish directory; it was carried forward from a historical/inconsistent snapshot and must not be used. Brackish water-type membership can include secondary habitat tags on freshwater-primary fish, so it is not interchangeable with the directory listing count.
+
+Sixteen goby-family records previously assigned to `Other brackish fish` were reclassified to `Gobies` in the active inventory. The records are Tiger Dwarf Goby, Java Fat-nose Goby, Knysna Sandgoby, Prison Goby, Speartail Goby, Barehead Goby, Blackthroat Goby, Tropical Sand Goby, Eyebrow Goby, Shadow Goby, Bearded Eelgoby, Baldy, Beachrock Mangrovegoby, Blackspot Mangrovegoby, Northern Snubnose Goby and Puntang Goby. No pufferfish is present among the 44 current Brackish-primary fish, so the empty `Puffers` subcategory was removed from the Brackish taxonomy.
+
+The app's fish-subcategory navigation now derives visible groups from actual water-type-visible catalogue records. Static empty fish groups are hidden; a group becomes visible automatically when a correctly assigned fish record exists. The 44-record Brackish-primary inventory total is unchanged by these category-only edits. This checkpoint does not certify image coverage, care-profile completeness or the broader 120 Brackish habitat-membership count.
