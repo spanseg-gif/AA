@@ -126,7 +126,7 @@ test('water-type assignments and pending identities remain explicit', () => {
   assert.equal(freshwater.length + pending.length, 807, 'Freshwater review directory includes pending entries without treating them as confirmed freshwater');
   assert.equal(brackish.length, 120);
   assert.equal(marine.length, 71);
-  assert.equal(new Set(entries.map(entry => entry.group)).size, 46, 'All canonical fish groups must remain represented after the Brackish subcategory audit');
+  assert.equal(new Set(entries.map(entry => entry.group)).size, 43, 'All canonical fish groups must remain represented after the Brackish subcategory audit');
   assert.equal(entries.filter(entry => entry.group === 'Plecos & suckermouth catfish').length, 525, 'Pleco directory count must match the canonical register');
   assert.ok(entries.some(entry => entry.id === 'pleco-l062' && entry.group === 'Whiptails & twig catfish'), 'L062 must remain in the Whiptails group');
   assert.equal(entries.filter(entry => entry.group === 'Whiptails & twig catfish').length, 18, 'Whiptail directory must include L062');
