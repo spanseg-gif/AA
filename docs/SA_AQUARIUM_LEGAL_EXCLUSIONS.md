@@ -36,18 +36,18 @@ Also removed:
 
 - Smooth Marron — *Cherax cainii* — `cherax-cainii`. Listed as Category 2 in the national freshwater invertebrate invasive-species schedule; possession is permit-required and no general private-possession exemption is specified.
 
-### NEMBA List 9 match check — 34 aquarium invertebrate candidates
+### NEMBA List 9 match check — 34 pre-screen aquarium invertebrate candidates
 
-All 34 active aquarium invertebrate research candidates (24 molluscs and 10 crustaceans) were compared against all 12 taxa in NEMBA 2020 List 9. Four current candidates match the list:
+The 34 candidates present at the start of this review (24 molluscs and 10 crustaceans) were compared against all 12 taxa in NEMBA 2020 List 9. Four matched and have now been **removed from the active aquarium research-candidate list**:
 
-- Common Yabby — *Cherax destructor* — Category 1a; possession is exempted, but import, breeding/propagation, movement, sale, purchase and other acquisition activities remain prohibited. Catch-and-release is prohibited.
-- Redclaw Crayfish — *Cherax quadricarinatus* — Category 1b; possession is exempted, but import, breeding/propagation, movement, sale, purchase and other acquisition activities remain prohibited. Catch-and-release is prohibited.
-- Spiny-cheek Crayfish — *Faxonius limosus* (listed as *Orconectes limosus*) — Category 1a; possession is exempted, but import, breeding/propagation, movement, sale, purchase and other acquisition activities remain prohibited. Release is prohibited.
-- Quilted Melania Snail — *Tarebia granifera* — Category 1b; possession is exempted, but import, breeding/propagation, movement, sale, purchase and other acquisition activities remain prohibited.
+- Common Yabby — *Cherax destructor* — Category 1a. Possession is exempted from the NEMBA section 71(3) restriction, but import, breeding/propagation, movement, sale, purchase and other acquisition activities remain prohibited. Catch-and-release is prohibited.
+- Redclaw Crayfish — *Cherax quadricarinatus* — Category 1b. Possession is exempted, but import, breeding/propagation, movement, sale, purchase and other acquisition activities remain prohibited. Catch-and-release is prohibited.
+- Spiny-cheek Crayfish — *Faxonius limosus* (listed as *Orconectes limosus*) — Category 1a. Possession is exempted, but import, breeding/propagation, movement, sale, purchase and other acquisition activities remain prohibited. Release is prohibited.
+- Quilted Melania Snail — *Tarebia granifera* — Category 1b. Possession is exempted, but import, breeding/propagation, movement, sale, purchase and other acquisition activities remain prohibited.
 
-The other 30 active candidates did not match a List 9 taxon. Smooth Marron — *Cherax cainii* — is not an active candidate; it remains excluded because it is Category 2 and possession is permit-controlled. The four retained candidates carry identification/existing-owner warnings, not acquisition recommendations.
+The remaining 30 pre-screen candidates did not match a List 9 taxon. Smooth Marron — *Cherax cainii* — remains separately excluded because it is Category 2 and possession is permit-controlled. The four List 9 matches remain documented here for legal audit history only; they are no longer aquarium research candidates.
 
-The possession exemption is not a statement that a specimen may lawfully be acquired or traded.
+**Important distinction:** a national possession exemption for an already-held specimen is not permission to acquire, import, move, breed, sell or trade it. Removal from the aquarium candidate list does not mean that an existing owner should release or abandon a specimen; never release aquarium livestock into natural waters.
 
 The common carp entry is treated separately because List 7 assigns categories by waterbody/catchment rather than one universal category. Its special ornamental-koi wording is a permit exemption and is not treated here as a blanket override of prohibited activities or provincial law.
 
