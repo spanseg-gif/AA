@@ -820,3 +820,26 @@ Sources:
 - Marine Living Resources Act 18 of 1998, section 1 definition of “fish”: https://www.gov.za/sites/default/files/gcis_document/201610/a18-98.pdf
 - Marine Living Resources Regulations, regulation 55(1): https://www.dffe.gov.za/sites/default/files/legislations/mlra_regulations_g1111.pdf
 - DFFE, Applying for import and export permits — marine ornamental imports: https://www.dffe.gov.za/fim_rightspermit_importsexports
+
+
+## Marine aquarium Annexure 9 — invertebrate-group reconciliation — 30 December 2026
+
+The prohibited-species list in Annexure 9 of the Marine Living Resources Regulations was compared with the 34 active aquarium invertebrate research candidates (24 molluscs and 10 crustaceans), including all 28 Marine-tagged candidates. Annexure 9 includes these invertebrate groups:
+
+- Hard corals — Order *Scleractinia*.
+- Sea fans — Order *Gorgonacea*.
+- Sea pens — Order *Pennatulacea*.
+- Sand dollars — *Echinodiscus* spp.
+- Giant clams — *Tridacna* spp.
+- Abalone — *Haliotis midae*.
+- Rock lobsters — Family Palinuridae.
+
+No current candidate matched any of these listed groups or taxa. No Annexure 9 exclusion was added to the 34 candidate records.
+
+**Scope and legal effect:** Annexure 9 is the prohibited-species list for marine aquarium fishing under regulation 22. A no-match result does not remove the separate Regulation 55(1) permit concern for marine invertebrate possession, nor the Regulation 56 controls on coral, sand-dollar, sea-fan and sea-pen collection or disturbance. It also does not clear CITES, TOPS, NEMBA, provincial, fisheries, import or municipal requirements. The absence of a current coral, sea-fan, sea-pen, sand-dollar, giant-clam, abalone or rock-lobster candidate is not permission to add one without a new legal screen.
+
+**Application decision:** no Annexure 9 removal was required among the current 34 invertebrate candidates. Keep the 28 Marine-tagged candidates under the separate Regulation 55(1) NOT CHECKED YET caution pending DFFE clarification. Any new coral, sea fan, sea pen, sand dollar, giant clam, abalone or rock lobster candidate must be held for legal review before it can appear as an ordinary aquarium candidate.
+
+Sources:
+- DFFE, Marine Living Resources Regulations, Annexure 9 (Aquarium Fish — Prohibited Species List): https://www.dffe.gov.za/sites/default/files/legislations/mlra_regulations_g1111.pdf#page=45
+- DFFE, Marine Living Resources Regulations, regulation 56(6)–(8), coral, pansy shell, sea fan and sea pen controls: https://www.dffe.gov.za/sites/default/files/legislations/mlra_regulations_g1111.pdf#page=25
