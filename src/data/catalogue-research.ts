@@ -14,7 +14,7 @@ export type CatalogueResearchCandidate = {
   summary?: string;
   caution?: string;
   sourceUrl?: string;
-  batch?: 1 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60 | 61 | 62 | 63 | 64;
+  batch?: 1 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60 | 61 | 62 | 63 | 64 | 65;
   aliases?: string[];
   references?: string[];
   researchNotes?: string[];
@@ -1957,6 +1957,33 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
     researchNotes: ['Pre-add screen compared accepted scientific name and recorded aliases against AA exclusion register, MLRA Annexure 9, NEMBA 2020 List 10, Marine TOPS Notice 476/2017 and CITES Appendices valid from 5 March 2026. No exact listed-taxon or applicable higher-taxon match was identified. Giant clams (Tridacnidae), abalone (Haliotis) and queen conch (Strombus gigas) remain excluded and were not added. Negative screen is not legal clearance.'],
     reviewedOn: '2026-12-30', status: 'Research candidate — not verified for stocking advice'
   }
+  {
+    id: 'za-marine-cerithium-caeruleum', commonName: "East African cerith snail", scientificName: 'Cerithium caeruleum',
+    category: 'Snails and molluscs', subcategory: "Sand and detritus snails", waterTypes: ['Marine'],
+    aliases: ["Cerith sand snail","Blue cerith"], summary: "Small marine cerith snail that forages over substrate and rock for algal growth, biofilm and available organic material. Needs an established aquarium with a natural food supply; it should not be treated as a substitute for targeted water-quality and nutrient control.",
+    caution: 'Research-only candidate. Marine mollusc possession and keeping remain subject to South African Marine Living Resources Act Regulation 55(1) and written DFFE clarification. Do not collect from the sea or assume retail availability authorises home possession.',
+    sourceUrl: "https://www.korallenland.de/wirbellosen-lexikon/cerithium-caeruleum/", batch: 65, references: ["https://www.korallenland.de/wirbellosen-lexikon/cerithium-caeruleum/"],
+    researchNotes: ['Pre-add legal screen compared accepted scientific name, synonyms and common-name aliases against AA legal exclusion register, MLRA Annexure 9, NEMBA 2020 List 10, Marine TOPS Notice 476/2017 and CITES Appendices valid from 5 March 2026. No exact listed-taxon or applicable higher-taxon match was identified. Queen Conch (Strombus gigas) is a distinct CITES-listed species; this record is Strombus alatus. This negative screen is not legal clearance.'],
+    reviewedOn: '2026-12-30', status: 'Research candidate — not verified for stocking advice'
+  },
+  {
+    id: 'za-marine-nassarius-vibex', commonName: "Common Nassarius snail", scientificName: 'Nassarius vibex',
+    category: 'Snails and molluscs', subcategory: "Sand and detritus snails", waterTypes: ['Marine'],
+    aliases: ["Nassarius snail","Small Nassarius"], summary: "Marine sand-dwelling scavenger that emerges in response to food and consumes meaty leftovers. It is not an algae eater and should not be added to a tank that cannot provide enough appropriate food.",
+    caution: 'Research-only candidate. Marine mollusc possession and keeping remain subject to South African Marine Living Resources Act Regulation 55(1) and written DFFE clarification. Do not collect from the sea or assume retail availability authorises home possession.',
+    sourceUrl: "https://www.aquaticcommunity.com/SwSnails/", batch: 65, references: ["https://www.aquaticcommunity.com/SwSnails/"],
+    researchNotes: ['Pre-add legal screen compared accepted scientific name, synonyms and common-name aliases against AA legal exclusion register, MLRA Annexure 9, NEMBA 2020 List 10, Marine TOPS Notice 476/2017 and CITES Appendices valid from 5 March 2026. No exact listed-taxon or applicable higher-taxon match was identified. Queen Conch (Strombus gigas) is a distinct CITES-listed species; this record is Strombus alatus. This negative screen is not legal clearance.'],
+    reviewedOn: '2026-12-30', status: 'Research candidate — not verified for stocking advice'
+  },
+  {
+    id: 'za-marine-strombus-alatus', commonName: "Florida fighting conch", scientificName: 'Strombus alatus',
+    category: 'Snails and molluscs', subcategory: "Sand and detritus snails", waterTypes: ['Marine'],
+    aliases: ["Fighting conch","Florida fighting conch"], summary: "Marine sand-bed gastropod that grazes algae and feeds on detritus. It grows substantially larger than small cleanup snails and needs open sand for foraging; males may be territorial. Do not apply Queen Conch (Strombus gigas) restrictions or husbandry assumptions to this distinct species.",
+    caution: 'Research-only candidate. Marine mollusc possession and keeping remain subject to South African Marine Living Resources Act Regulation 55(1) and written DFFE clarification. Do not collect from the sea or assume retail availability authorises home possession.',
+    sourceUrl: "https://sustainableaquatics.com/si-invertebrates/fighting-conch/", batch: 65, references: ["https://sustainableaquatics.com/si-invertebrates/fighting-conch/"],
+    researchNotes: ['Pre-add legal screen compared accepted scientific name, synonyms and common-name aliases against AA legal exclusion register, MLRA Annexure 9, NEMBA 2020 List 10, Marine TOPS Notice 476/2017 and CITES Appendices valid from 5 March 2026. No exact listed-taxon or applicable higher-taxon match was identified. Queen Conch (Strombus gigas) is a distinct CITES-listed species; this record is Strombus alatus. This negative screen is not legal clearance.'],
+    reviewedOn: '2026-12-30', status: 'Research candidate — not verified for stocking advice'
+  }
 ];
 
 // Supplier lookup Batch 14 (20 reviewed labels): 17 unflagged candidates added as batch 52; 3 flagged labels intentionally excluded.
@@ -2528,9 +2555,9 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = [
     const northernCapeInvertebrateNote = /NORTHERN CAPE/i.test(existingCaution)
       ? ''
       : 'NORTHERN CAPE — WILD INVERTEBRATE HOME KEEPING: PERMIT REQUIRED. Section 1 of the Northern Cape Nature Conservation Act 9 of 2009 defines a wild animal to include any live vertebrate or invertebrate, indigenous or exotic, including animals born or kept in captivity. Section 17(1) requires a permit to keep a wild animal in captivity. Schedule 5 pet species does not list aquarium molluscs or crustaceans. Section 26(1) separately requires a permit to import, export or transport a wild animal in the Province, and section 41 requires a permit to release a live fish or other animal into an aquatic system. A national possession exemption does not remove this separate provincial captivity-permit rule.';
-    const citesInvertebrateNote = /CITES 2026 — the current 34-candidate invertebrate set/i.test(existingCaution)
+    const citesInvertebrateNote = /CITES 2026 — the current invertebrate research-candidate set/i.test(existingCaution)
       ? ''
-      : 'CITES 2026 — the current 58-candidate invertebrate set (23 molluscs, 34 marine crustaceans and one provisional freshwater crayfish), including recorded synonyms and relevant higher taxa, was compared against Appendices I, II and III valid from 5 March 2026. No exact species or applicable higher-taxon match was identified in this review. CITES controls international trade; check the specimen's source country, export documentation and South African import requirements separately.';
+      : 'CITES 2026 — the current invertebrate research-candidate set, including recorded synonyms and relevant higher taxa, was compared against Appendices I, II and III valid from 5 March 2026 in the dated batch-specific legal-screen reports. No exact species or applicable higher-taxon match was identified for this candidate in the recorded review. CITES controls international trade; check the specimen's source country, export documentation and South African import requirements separately.';
     const marineInvertebratePermitNote = candidate.waterTypes?.includes('Marine') && !/MARINE LIVING RESOURCES ACT/i.test(existingCaution)
       ? 'SOUTH AFRICA — MARINE INVERTEBRATE PERMIT CHECK: The Marine Living Resources Act defines “fish” to include marine molluscs, crustaceans, corals, sponges and echinoderms. Regulation 55(1) requires a permit to fish for, collect, disturb, keep, control, sell or possess any invertebrate fish. For this Marine-tagged candidate, ordinary home keeping/possession is NOT CHECKED YET until DFFE confirms how the rule applies to imported, retail-sourced and captive-bred aquarium specimens and which permit authorises private home keeping. Regulation 55(1) does not itself use the words buying or importing; those activities need separate checks. Do not collect it from the sea or assume shop availability authorises possession.'
       : '';
