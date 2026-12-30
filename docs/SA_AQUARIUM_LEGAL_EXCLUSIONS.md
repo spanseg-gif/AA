@@ -1624,3 +1624,15 @@ Six new gastropod candidates were screened before insertion: *Turbo fluctuosus*,
 - **Continuing legal hold:** marine molluscs fall within the Marine Living Resources Act definition of invertebrate fish. Regulation 55(1) creates a permit concern for keeping/possessing; home keeping remains **NOT CHECKED YET** pending written DFFE clarification. Collection, import, trade, provincial movement and municipal rules remain separate checks.
 
 Full intake record: `research/catalogue/invertebrates/marine-mollusc-batch-64.md`.
+
+## Marine mollusc batch 65 — pre-add legal screen — 30 December 2026
+
+Three gastropod candidates were screened before insertion: *Cerithium caeruleum*, *Nassarius vibex* and *Strombus alatus*.
+
+- **NEMBA List 10 (2020):** no exact match or synonym match. The list includes named taxa such as *Ciona intestinalis*, *Crassostrea gigas*, *Ostrea edulis*, *Mytilus galloprovincialis* and *Semimytilus algosus*; none is a synonym of these three candidates.
+- **MLRA Annexure 9:** no match to its listed invertebrate groups: hard corals, sea fans, sea pens, sand dollars, giant clams, abalone or rock lobsters.
+- **Marine TOPS Notice 476/2017:** no exact species or applicable higher-taxon match identified for these accepted names in this screening pass.
+- **CITES Appendices valid from 5 March 2026:** no exact species or applicable higher-taxon match identified. Queen Conch (*Strombus gigas*) is listed specifically; *Strombus alatus* is a distinct species and was not treated as a Queen Conch synonym.
+- **Continuing legal hold:** Regulation 55(1) creates a permit concern for marine invertebrate keeping/possession. Home keeping remains **NOT CHECKED YET** pending written DFFE clarification. Collection, import, domestic trade, provincial movement and municipal requirements remain separate.
+
+Full intake record: `research/catalogue/invertebrates/marine-mollusc-batch-65.md`.
