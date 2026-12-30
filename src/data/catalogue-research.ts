@@ -2214,7 +2214,33 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
     researchNotes: ['Freshwater; Araguaia drainage, Brazil.', 'Seriously Fish reports approximately 20 mm standard length and suggests an aquarium base of at least 45 × 30 cm.', 'Available habitat description is limited; small tributaries, backwaters and oxbow lakes are suggested, not a complete species-specific habitat study.', 'A planted aquarium, gentle filtration and appropriately small foods are research directions, not a complete care prescription.', 'NEMBA 2020 List 7 checked against accepted name and common name: no match. TOPS 2007 fish list checked: no match. Gauteng Ordinance 12 of 1983 sections 80–81 require permits for selling live freshwater fish and importing live fish into the Province; those sections do not expressly decide ordinary home keeping. Other provincial, veterinary import and source-country requirements remain to be checked.'],
     reviewedOn: '2026-12-31', batch: 86, status: 'Research candidate — not verified for stocking advice'
   },
+,
 
+  {
+    id: 'boraras-brigittae',
+    commonName: 'Chili rasbora',
+    scientificName: 'Boraras brigittae',
+    aliases: ['Mosquito rasbora', 'Rasbora urophthalma brigittae'],
+    category: 'Fish', subcategory: 'Rasboras', waterTypes: ['Freshwater'],
+    summary: 'A miniature blackwater cyprinid from southwestern Borneo. It inhabits peat-swamp streams and pools and needs a mature, stable aquarium, very small foods and a group.',
+    caution: 'Research candidate only. Do not confuse it with Boraras merah or B. urophthalmoides; trade identification must be checked before care advice is applied. South African legal screen: no match for the accepted name, recorded former combination or Boraras genus in NEMBA 2020 List 7 or the operative 2007 freshwater TOPS list checked for this batch. Notice 2 of the 2020 Alien and Invasive Species Lists conditionally exempts alien freshwater fish already in the Republic when the Notice took effect, except release into rivers, wetlands, natural lakes and estuaries; later imports require risk assessment, authorisation and SANBI register entry. Gauteng Ordinance 12 of 1983 sections 79–81 separately restrict release, live-fish sale and import into the Province without permits. Home-possession status for an individual specimen remains NOT CHECKED YET pending lawful provenance and provincial interpretation. No import, sale or release permission is implied.',
+    sourceUrl: 'https://www.seriouslyfish.com/species/boraras-brigittae',
+    references: ['https://www.seriouslyfish.com/species/boraras-brigittae', 'https://www.dffe.gov.za/sites/default/files/legislations/nemba_invasivespecieslist_g43726gon1003.pdf', 'https://laws.ewt.org.za/wp-content/uploads/2023/10/Gauteng_Nature_Conservation_Ordinance_12-of-1983.pdf'],
+    researchNotes: ['Accepted name: Boraras brigittae (Vogt, 1978); historical combination Rasbora urophthalma brigittae.', 'Seriously Fish reports about 20 mm standard length, 20–28°C, pH 4.0–7.0 and 1–10 dGH.', 'A well-established, stable aquarium is important; keep a group and offer suitably tiny foods. The species is sometimes confused with B. merah and B. urophthalmoides.', 'Legal screen: no List 7 or operative 2007 freshwater TOPS match found. Gauteng release, sale and provincial import rules remain separate.'],
+    reviewedOn: '2026-12-31', batch: 86, status: 'Research candidate — not verified for stocking advice'
+  },
+  {
+    id: 'danio-albolineatus',
+    commonName: 'Pearl danio',
+    scientificName: 'Danio albolineatus',
+    aliases: ['Nuria albolineata', 'Danio stoliczkae', 'Danio tweediei', 'Brachydanio albolineata'],
+    category: 'Fish', subcategory: 'Danios', waterTypes: ['Freshwater'],
+    summary: 'An active, peaceful shoaling danio from South and Southeast Asian river basins. It needs a longer swimming footprint, a secure lid and consideration of its cooler temperature range.',
+    caution: 'Research candidate only. This active jumper needs a tight-fitting cover; do not treat it as a warm-water-only tropical fish. South African legal screen: no match for the accepted name, recorded combinations or Danio genus in NEMBA 2020 List 7 or the operative 2007 freshwater TOPS list checked for this batch. Notice 2 of the 2020 Alien and Invasive Species Lists conditionally exempts alien freshwater fish already in the Republic when the Notice took effect, except release into rivers, wetlands, natural lakes and estuaries; later imports require risk assessment, authorisation and SANBI register entry. Gauteng Ordinance 12 of 1983 sections 79–81 separately restrict release, live-fish sale and import into the Province without permits. Home-possession status for an individual specimen remains NOT CHECKED YET pending lawful provenance and provincial interpretation. No import, sale or release permission is implied.',
+    sourceUrl: 'https://www.seriouslyfish.com/species/danio-albolineatus',
+    references: ['https://www.seriouslyfish.com/species/danio-albolineatus', 'https://www.dffe.gov.za/sites/default/files/legislations/nemba_invasivespecieslist_g43726gon1003.pdf', 'https://laws.ewt.org.za/wp-content/uploads/2023/10/Gauteng_Nature_Conservation_Ordinance_12-of-1983.pdf'],
+    researchNotes: ['Accepted name: Danio albolineatus; former combinations include Nuria albolineata, Danio stoliczkae, Danio tweediei and Brachydanio albolineata.', 'Seriously Fish reports up to about 55 mm standard length, 16–25°C, pH 6.0–8.0 and 1–20 dGH; its cited footprint is 90 × 30 cm.', 'Locality forms may represent a species complex and some trade fish may be hybrids with Danio roseus. Preserve identification uncertainty.', 'Legal screen: no List 7 or operative 2007 freshwater TOPS match found. Gauteng release, sale and provincial import rules remain separate.'],
+    reviewedOn: '2026-12-31', batch: 86, status: 'Research candidate — not verified for stocking advice'
   },
 ];
 
