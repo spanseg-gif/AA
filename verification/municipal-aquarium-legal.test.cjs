@@ -1,0 +1,89 @@
+const test = require('node:test');
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const path = require('node:path');
+
+const root = process.cwd();
+const catalogue = fs.readFileSync(path.join(root, 'src/data/aquarium-catalog.ts'), 'utf8');
+const legalExclusions = fs.readFileSync(path.join(root, 'docs/SA_AQUARIUM_LEGAL_EXCLUSIONS.md'), 'utf8');
+const masterRegister = fs.readFileSync(path.join(root, 'docs/MASTER_REGISTER.md'), 'utf8');
+const packageJson = JSON.parse(fs.readFileSync(path.join(root, 'package.json'), 'utf8'));
+
+const municipalNotes = [
+  'buffaloCityMunicipalFishNote',
+  'solPlaatjeMunicipalFishNote',
+  'polokwaneMunicipalFishNote',
+  'mbombelaMunicipalFishNote',
+  'msunduziMunicipalFishNote',
+  'georgeMunicipalFishNote',
+  'tshwaneMunicipalFishNote',
+  'johannesburgMunicipalFishNote',
+  'ethekwiniMunicipalFishNote',
+  'inxubaYethembaMunicipalFishNote',
+  'rustenburgMunicipalFishNote',
+];
+
+const unresolvedStatuses = [
+  'Buffalo City / Greater East London home aquarium fish: NOT CHECKED YET',
+  'Sol Plaatje home aquarium fish: NOT CHECKED YET',
+  'Polokwane home aquarium fish: NOT CHECKED YET',
+  'Mbombela home aquarium fish: NOT CHECKED YET',
+  'Msunduzi home aquarium fish: NOT CHECKED YET',
+  'George home aquarium fish: NOT CHECKED YET',
+  'Tshwane home aquarium fish: NOT CHECKED YET',
+  'Johannesburg municipal home keeping **NOT YET CHECKED**',
+  'eThekwini home aquarium fish: NOT CHECKED YET',
+  'Inxuba Yethemba home aquarium fish: NOT CHECKED YET',
+  'Rustenburg home aquarium fish: NOT CHECKED YET',
+];
+
+test('all municipal aquarium legal holds are defined and applied to fish profiles', () => {
+  for (const symbol of municipalNotes) {
+    assert.ok(catalogue.includes('const ' + symbol + ' ='), symbol + ' must be defined');
+    assert.ok(catalogue.includes(symbol), symbol + ' must be referenced by the legal profile builder');
+    const occurrences = catalogue.split(symbol).length - 1;
+    assert.ok(occurrences >= 3, symbol + ' must be applied to both freshwater/brackish and marine-only profile paths');
+  }
+});
+
+test('all unresolved municipal home-keeping statuses remain explicit in the legal register', () => {
+  for (const status of unresolvedStatuses) {
+    assert.ok(legalExclusions.includes(status), 'Missing legal status: ' + status);
+  }
+  assert.ok(masterRegister.includes('Municipal aquarium-law corrections'), 'Master register must record the municipal audit work');
+});
+
+test('Buffalo City index and current municipal animal rules are described accurately', () => {
+  assert.ok(catalogue.includes('PN 93/2000') && catalogue.includes('plain tick meaning'));
+  assert.ok(catalogue.includes('Municipal Health Services By-law, 2017'));
+  assert.ok(catalogue.includes('Section 115(3)') && catalogue.includes('Section 136'));
+  assert.ok(catalogue.includes('section 86 repeal clause') || catalogue.includes('section 86'));
+  assert.ok(legalExclusions.includes('plain tick, which the index legend defines as “Copy available”'));
+  assert.ok(legalExclusions.includes('Buffalo City / Greater East London home aquarium fish: NOT CHECKED YET'));
+});
+
+test('Tshwane is not incorrectly shown as automatically permitted and eThekwini drafts are not treated as law', () => {
+  assert.ok(catalogue.includes('CITY OF TSHWANE — HOME AQUARIUM FISH: NOT CHECKED YET'));
+  assert.ok(!legalExclusions.includes('Ordinary home aquarium fish: **YES at municipal level**'));
+  assert.ok(catalogue.includes('Public Health By-law PDF located on the municipal site is marked “for public participation”'));
+  assert.ok(legalExclusions.includes('The Public Health By-law PDF located on the municipal website is marked “for public participation”'));
+});
+
+test('George and Inxuba Yethemba commencement, definitions and permit uncertainties are preserved', () => {
+  assert.ok(catalogue.includes('Provincial Gazette Extraordinary 8794'));
+  assert.ok(catalogue.includes('Gazette publication has not been verified'));
+  assert.ok(catalogue.includes('Provincial Gazette 5503'));
+  assert.ok(catalogue.includes('Section 4(1) requires written municipal permission'));
+  assert.ok(catalogue.includes('Section 31 repeals earlier municipal by-laws'));
+  assert.ok(legalExclusions.includes('George home aquarium fish: NOT CHECKED YET'));
+  assert.ok(legalExclusions.includes('Inxuba Yethemba home aquarium fish: NOT CHECKED YET'));
+});
+
+test('Rustenburg is held unresolved until the 2005 animal by-law text is obtained', () => {
+  assert.ok(catalogue.includes('Gazette 6205') && catalogue.includes('6 September 2005'));
+  assert.ok(legalExclusions.includes('Rustenburg home aquarium fish: NOT CHECKED YET'));
+});
+
+test('the focused municipal legal regression suite is included in npm test', () => {
+  assert.ok(packageJson.scripts.test.includes('verification/municipal-aquarium-legal.test.cjs'));
+});
