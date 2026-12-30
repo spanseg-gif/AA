@@ -10,6 +10,7 @@ const app = fs.readFileSync(path.join(root, 'src/App.tsx'), 'utf8');
 const imageCandidates = JSON.parse(fs.readFileSync(path.join(root, 'src/data/research-image-candidates.json'), 'utf8'));
 const brackishProfiles = fs.readFileSync(path.join(root, 'src/data/brackish-fish-research-batch-04.ts'), 'utf8');
 const brackishBatch14 = fs.readFileSync(path.join(root, 'src/data/brackish-fish-research-batch-14.ts'), 'utf8');
+const marineBatch02 = fs.readFileSync(path.join(root, 'src/data/marine-fish-research-batch-02.ts'), 'utf8');
 const profileAggregator = fs.readFileSync(path.join(root, 'src/data/fish-research-profiles.ts'), 'utf8');
 const start = register.indexOf('## Complete fish inventory');
 const end = register.indexOf('## Verification status', start);
@@ -24,26 +25,26 @@ const entries = [...section.matchAll(pattern)].map(match => ({
   waterTypes: match[4] === 'Water type to confirm' ? [] : match[4].split(', '),
 }));
 
-test('all 871 canonical fish have one unique ID and a recorded water allocation', () => {
-  assert.equal(entries.length, 871);
-  assert.equal(new Set(entries.map(entry => entry.id)).size, 871);
+test('all 1036 canonical fish have one unique ID and a recorded water allocation', () => {
+  assert.equal(entries.length, 1036);
+  assert.equal(new Set(entries.map(entry => entry.id)).size, 1036);
   assert.equal(entries.filter(entry => entry.waterTypes.length === 0).length, 0);
   assert.equal(entries.filter(entry => entry.water === 'Water type to confirm').length, 0);
   assert.match(catalogue, /waterTypes: entry\.waterTypes/);
   assert.match(catalogue, /waterTypeAssignmentPending: entry\.waterTypes\.length === 0/);
 });
 
-test('current overlapping water-type totals reconcile to the 871-fish inventory', () => {
+test('current overlapping water-type totals reconcile to the 1036-fish inventory', () => {
   const count = type => entries.filter(entry => entry.waterTypes.includes(type)).length;
   assert.equal(count('Freshwater'), 815);
-  assert.equal(count('Brackish'), 126);
-  assert.equal(count('Marine'), 88);
+  assert.equal(count('Brackish'), 127);
+  assert.equal(count('Marine'), 103);
   const memberships = entries.reduce((sum, entry) => sum + entry.waterTypes.length, 0);
-  assert.equal(memberships, 1029);
+  assert.equal(memberships, 1045);
   assert.ok(memberships > entries.length, 'Overlapping habitat assignments must not be summed as unique fish');
 });
 
-test('allocation combinations include the new 15 marine-only fish', () => {
+test('allocation combinations include 29 marine-only fish after Marine Batch 02', () => {
   const count = value => entries.filter(entry => entry.water === value).length;
   assert.equal(count('Freshwater'), 730);
   assert.equal(count('Brackish'), 9);
@@ -53,7 +54,7 @@ test('allocation combinations include the new 15 marine-only fish', () => {
   assert.equal(count('Brackish, Marine'), 32);
   assert.equal(count('Freshwater, Brackish, Marine'), 41);
   assert.equal(entries.filter(entry => entry.waterTypes.includes('Marine') && !entry.waterTypes.includes('Brackish')).length, 15);
-  const marineOnlyIds = ['blue-green-chromis','pterapogon-kauderni','sphaeramia-nematoptera','gramma-loreto','nemateleotris-magnifica','cryptocentrus-cinctus','zebrasoma-flavescens','paracanthurus-hepatus','salarias-fasciatus','ecsenius-bicolor','pseudocheilinus-hexataenia','siganus-vulpinus','centropyge-bispinosa','ptereleotris-zebra','synchiropus-splendidus'];
+  const marineOnlyIds = ['blue-green-chromis','pterapogon-kauderni','sphaeramia-nematoptera','gramma-loreto','nemateleotris-magnifica','cryptocentrus-cinctus','zebrasoma-flavescens','paracanthurus-hepatus','salarias-fasciatus','ecsenius-bicolor','pseudocheilinus-hexataenia','siganus-vulpinus','centropyge-bispinosa','ptereleotris-zebra','synchiropus-splendidus','amphiprion-ocellaris','amphiprion-percula','amphiprion-frenatus','chrysiptera-cyanea','dascyllus-aruanus','chrysiptera-parasema','centropyge-loriculus','pomacanthus-imperator','chaetodon-lunula','pseudanthias-squamipinnis','neocirrhites-armatus','halichoeres-chrysus','canthigaster-valentini','zebrasoma-xanthurum'];
   for (const id of marineOnlyIds) assert.equal(entries.find(entry => entry.id === id)?.water, 'Marine', id + ' must remain marine-only');
 });
 
@@ -77,6 +78,20 @@ test('Brackish Batch 14 researches nine unique identities, enriches four existin
   assert.equal(entries.find(entry => entry.id === 'datnioides-undecimradiatus').water, 'Freshwater');
   assert.equal(entries.find(entry => entry.id === 'gymnothorax-polyuranodon').water, 'Freshwater, Brackish');
   assert.ok(profileAggregator.includes("import { BRACKISH_FISH_RESEARCH_BATCH_14 }"), 'Batch 14 must be connected to the shared research profile map');
+});
+
+
+test('Marine Batch 02 adds 15 unique screened identities with connected incomplete profiles', () => {
+  const ids = ['amphiprion-ocellaris','amphiprion-percula','amphiprion-frenatus','chrysiptera-cyanea','dascyllus-aruanus','chrysiptera-parasema','centropyge-loriculus','pomacanthus-imperator','chelmon-rostratus','chaetodon-lunula','pseudanthias-squamipinnis','neocirrhites-armatus','halichoeres-chrysus','canthigaster-valentini','zebrasoma-xanthurum'];
+  for (const id of ids) {
+    assert.equal(entries.filter(entry => entry.id === id).length, 1, id + ' must have one canonical row');
+    assert.ok(marineBatch02.includes("'" + id + "': (() => {"), id + ' must have a research profile');
+    assert.match(marineBatch02, /NOT YET CHECKED/);
+  }
+  assert.ok(profileAggregator.includes("import { MARINE_FISH_RESEARCH_BATCH_02 }"), 'Marine Batch 02 must be connected to the shared profile map');
+  assert.ok(catalogue.includes('MARINE_FISH_RESEARCH_BATCH_02);'), 'Marine Batch 02 must be merged into the catalogue profile map');
+  assert.equal(entries.find(entry => entry.id === 'chelmon-rostratus')?.water, 'Brackish, Marine', 'Copperband retains documented brackish habitat as well as marine');
+  assert.equal(entries.find(entry => entry.id === 'pomacanthus-imperator')?.water, 'Marine');
 });
 
 test('pending fish are not silently listed as confirmed freshwater', () => {
