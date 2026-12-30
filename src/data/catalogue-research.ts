@@ -14,7 +14,7 @@ export type CatalogueResearchCandidate = {
   summary?: string;
   caution?: string;
   sourceUrl?: string;
-  batch?: 1 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60 | 61 | 62 | 63 | 64 | 65 | 66 | 67 | 68 | 69 | 70 | 71 | 72 | 73 | 74 | 75 | 76 | 77 | 78 | 79;
+  batch?: 1 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60 | 61 | 62 | 63 | 64 | 65 | 66 | 67 | 68 | 69 | 70 | 71 | 72 | 73 | 74 | 75 | 76 | 77 | 78 | 79 | 80 | 81;
   aliases?: string[];
   references?: string[];
   researchNotes?: string[];
@@ -2084,6 +2084,40 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
     reviewedOn: '2026-12-30', status: 'Research candidate — not verified for stocking advice'
   },
 
+  {
+    id: 'za-marine-rochia-nilotica',
+    commonName: 'Nile topsnail',
+    scientificName: 'Rochia nilotica',
+    category: 'Snails and molluscs',
+    subcategory: 'Grazing snails',
+    waterTypes: ['Marine'],
+    aliases: ['Trochus niloticus', 'Tectus niloticus', 'Nile trochus', 'Commercial topshell', 'Top shell snail'],
+    summary: 'A large Indo-West Pacific marine topshell that grazes algae on reef flats and hard surfaces. It is used in marine aquariums, but its adult size makes it unsuitable for small tanks.',
+    caution: 'Research-only candidate. Sources report adult shell sizes from about 10 cm to 15 cm. It is a strong algae grazer but may become heavy and dislodge unsecured rock or coral frags. Do not assign a generic minimum tank size or recommend it for small aquariums. South African marine invertebrate possession/keeping remains NOT CHECKED YET pending written DFFE clarification of MLRA Regulation 55(1) for imported, retail-sourced and captive-bred specimens. Source-country harvest/export restrictions must also be checked.',
+    sourceUrl: 'https://www.fao.org/fishery/docs/CDrom/aquaculture/a0845t/volume2/docrep/field/009/ag150e/AG150E03.htm',
+    batch: 81,
+    aliases: ['Trochus niloticus', 'Tectus niloticus', 'Nile trochus', 'Commercial topshell', 'Top shell snail'],
+    references: [
+      'https://www.gbif.org/dataset/2d59e5db-57ad-41ff-97d6-11f5fb264527/taxon/urn:lsid:marinespecies.org:taxname:1251282',
+      'https://www.cmar.csiro.au/data/caab/taxon_report.cfm?caab_code=24046001',
+      'https://www.saltcorner.com/AquariumLibrary/browsespecies.php?CritterID=2766',
+      'https://www.orafarm.com/product/trochus-snail/',
+      'https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2020.00223/full',
+      'https://www.dffe.gov.za/sites/default/files/legislations/mlra_regulations_gnr1111.pdf',
+      'https://www.gov.za/sites/default/files/gcis_document/201705/40875gon476.pdf'
+    ],
+    researchNotes: [
+      'GBIF/WoRMS-linked records accept Rochia nilotica (Linnaeus, 1767); Trochus niloticus and Tectus niloticus are earlier combinations. NCBI taxonomy independently records Tectus niloticus as a homotypic synonym and Trochus niloticus as the basionym.',
+      'CAAB/CSIRO lists the accepted name Rochia nilotica and both former combinations. Do not treat Trochus maximus as a synonym without a taxonomic source; it is sometimes mentioned as a historical confusion/misidentification.',
+      'The species is a marine herbivore associated with shallow reef flats and hard substrates. FAO aquaculture material and aquarium references describe grazing on algal turf, microalgae and diatoms.',
+      'Adult size sources vary: Saltcorner gives about 10 cm, while FAO and peer-reviewed literature report up to about 13–15 cm. Preserve the larger range and do not infer a small-tank recommendation.',
+      'ORA describes captive-raised specimens and notes the species can right itself when overturned. Saltcorner warns that large specimens can disturb unsecured frags and rockwork.',
+      'Pre-add screening: no match was found in the AA exclusion register, NEMBA 2020 List 10, MLRA Annexure 9 or the official 2017 Marine TOPS list after checking accepted name, previous combinations and Tegulidae. The Marine TOPS PDF contained no gastropod, mollusc or Tegulidae listing. CITES listing was not identified in the available current-list search; recheck source-country and export requirements before any acquisition/import advice.',
+      'MLRA Regulation 55(1) and the Act definition of fish require a permit for specified activities involving invertebrate fish; DFFE clarification is still needed for imported, retail-sourced and captive-bred home aquarium specimens. No legal home-keeping clearance is implied.'
+    ],
+    reviewedOn: '2026-12-30',
+    status: 'Research candidate — not verified for stocking advice'
+  },
 ];
 
 // Supplier lookup Batch 14 (20 reviewed labels): 17 unflagged candidates added as batch 52; 3 flagged labels intentionally excluded.
