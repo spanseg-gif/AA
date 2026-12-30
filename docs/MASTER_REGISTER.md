@@ -1894,3 +1894,11 @@ Catalogue entries 151–180 have undergone an initial Feeding evidence inventory
 - No current candidate matched a prohibited Annexure 9 group; no new exclusion was required.
 - This does not clear the separate Regulation 55(1) marine-invertebrate possession/permit question or Regulation 56 collection/disturbance controls. New candidates from any listed group must be held for legal review.
 - Full scope and sources are recorded in docs/SA_AQUARIUM_LEGAL_EXCLUSIONS.md, section “Marine aquarium Annexure 9 — invertebrate-group reconciliation”.
+
+
+## Legal audit continuation — CITES 2026 invertebrate candidates — 30 December 2026
+
+- Compared all 34 active invertebrate research candidates against relevant Mollusca and Cnidaria entries and higher-taxon listings in the CITES Appendices valid from 5 March 2026.
+- No exact species or applicable higher-taxon match was found. Strombus mutabilis is not the listed queen conch Strombus gigas; the Strombidae heading does not list the entire family.
+- No CITES-specific exclusion or warning was added. The 28 Marine-tagged candidates remain under the separate MLRA Regulation 55(1) permit clarification hold.
+- Full comparison and limitations are recorded in docs/SA_AQUARIUM_LEGAL_EXCLUSIONS.md, section “CITES 2026 — aquarium invertebrate candidate reconciliation”.
