@@ -34,12 +34,20 @@ Also removed:
 
 - Smooth Marron — *Cherax cainii* — `cherax-cainii`. Listed as Category 2 in the national freshwater invertebrate invasive-species schedule; possession is permit-required and no general private-possession exemption is specified.
 
-Other listed animals for which possession is expressly exempted were **not** removed solely because other restricted activities apply. These include the current catalogue records:
+### NEMBA List 9 match check — 34 aquarium invertebrate candidates
+
+All 34 active aquarium invertebrate research candidates (24 molluscs and 10 crustaceans) were compared against the 12 taxa in NEMBA 2020 List 9. Four current candidates match the list:
 
 - Common Yabby — *Cherax destructor* — Category 1a; possession is exempted, but import, breeding/propagation, movement, sale, purchase and other acquisition activities remain prohibited. Catch-and-release is prohibited.
 - Redclaw Crayfish — *Cherax quadricarinatus* — Category 1b; possession is exempted, but import, breeding/propagation, movement, sale, purchase and other acquisition activities remain prohibited. Catch-and-release is prohibited.
 - Spiny-cheek Crayfish — *Faxonius limosus* (listed as *Orconectes limosus*) — Category 1a; possession is exempted, but import, breeding/propagation, movement, sale, purchase and other acquisition activities remain prohibited. Release is prohibited.
-- Quilted Melania Snail — *Tarebia granifera* — Category 1b; possession is exempted, but import, breeding/propagation, movement, sale, purchase and other acquisition activities remain prohibited. Retained as an existing-owner research candidate with a legal warning, not a sourcing recommendation.
+- Quilted Melania Snail — *Tarebia granifera* — Category 1b; possession is exempted, but import, breeding/propagation, movement, sale, purchase and other acquisition activities remain prohibited.
+
+The other 30 active candidates did not match a List 9 taxon. Smooth Marron — *Cherax cainii* — is not an active candidate; it remains excluded because it is Category 2 and possession is permit-controlled. The four retained candidates carry identification/existing-owner warnings, not acquisition recommendations.
+
+- Common Yabby — *Cherax destructor* — Category 1a; possession is exempted, but import, breeding/propagation, movement, sale, purchase and other acquisition activities remain prohibited. Catch-and-release is prohibited.
+- Redclaw Crayfish — *Cherax quadricarinatus* — Category 1b; possession is exempted, but import, breeding/propagation, movement, sale, purchase and other acquisition activities remain prohibited. Catch-and-release is prohibited.
+- Spiny-cheek Crayfish — *Faxonius limosus* (listed as *Orconectes limosus*) — Category 1a; possession is exempted, but import, breeding/propagation, movement, sale, purchase and other acquisition activities remain prohibited. Release is prohibited.
 The common carp entry is treated separately because List 7 assigns categories by waterbody/catchment rather than one universal category. Its special ornamental-koi wording is a permit exemption and is not treated here as a blanket override of prohibited activities or provincial law.
 
 The possession exemption is not a statement that a specimen may lawfully be acquired or traded.
@@ -532,6 +540,10 @@ Schedule 10 currently names baboon spiders in the genera *Ceratogyrus*, *Harpact
 **Aquarium Adventures decision:** do not label every Limpopo aquarium invertebrate “permit required”. No Schedule 10 match was found among the 34 aquarium invertebrate candidates. Section 61(1)(c) and (d) still control certain alien invertebrate imports, conveyance and keeping for entomology, commercial or collection purposes. The Act does not define “collection purposes” clearly enough to decide whether a private multi-species aquarium collection is covered; that interpretation remains **NOT YET CHECKED**. Section 57 also applies to live aquatic-biota transactions and movement unless the exact species is on the MEC exemption list, which remains unlocated.
 
 Section 60(f) separately empowers the MEC to make regulations controlling possession or keeping of aquatic biota and its movement. That regulation-making power is not itself proof that a possession regulation has been made. Check current regulations and Gazette notices before closing the Limpopo invertebrate audit.
+
+A further Gazette search checked the 2025 and 2026 Limpopo provincial-gazette indexes and targeted notices under the Act. The 2025 and 2026 results located included open-season notices for hunting/catching wild and alien animals, not an aquatic-biota species exemption list. Sections 102–104 provide for person-specific exemptions, with annual Gazette publication of prescribed exemption information; section 105 allows general exclusions by Gazette notice. The species list referred to in section 57(1)(c) and section 57(2) remains **NOT LOCATED** in the material checked. This is not proof that no notice exists: the Gazette archive has not yet been exhaustively reviewed page by page.
+
+Sources: 2025 Limpopo Gazette index https://www3.saflii.org/za/gaz/ZALMPrGaz/2025/; 2026 Limpopo Gazette index https://www3.saflii.org/za/gaz/ZALMPrGaz/2026/; Limpopo Provincial Notice 1036 of 2025 (open hunting/catching season, Gazette 3652) https://www.pansalb.org/wp-content/uploads/3652-14-3-2025-Limpopo.pdf; Limpopo Provincial Notice 1274 of 2026 (open hunting/catching season, Gazette 3787) https://www3.saflii.org/za/gaz/ZALMPrGaz/2026/20.pdf; Act sections 102–106.
 
 Source: Limpopo Environmental Management Act 7 of 2003, sections 1, 57, 60–61 and Schedule 10: https://sahunters.co.za/wp-content/uploads/2023/02/Limpopo-Ordinance.pdf
 
