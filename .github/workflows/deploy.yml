@@ -306,6 +306,29 @@ jobs:
             if (!polishedNeriteText.includes('References:')) throw new Error('Batch 73 Polished Nerite is missing its compact references line.');
             if (!polishedNeriteText.includes('NOT CHECKED YET')) throw new Error('Batch 73 Polished Nerite legal hold is missing.');
             console.log('PASS: Marine Batch 73 Polished Nerite is searchable in Marine Water and its research profile renders identity, review status, references and legal hold.');
+            
+            // Marine mollusc batch 88: verify Pyramid Top Snail is searchable and its research card renders the accepted name, image and legal hold.
+            await page.goto('https://spanseg-gif.github.io/AA/', { waitUntil: 'domcontentloaded', timeout: 60000 });
+            await page.locator('.nav-item').filter({ hasText: 'Marine Water' }).first().click();
+            await page.locator('.category-card').filter({ hasText: 'Snails and molluscs' }).first().click();
+            await page.locator('.dashboard-tile').filter({ hasText: 'Grazing snails' }).first().click();
+            const pyramidSearch = page.locator('.directory-search input').last();
+            await pyramidSearch.fill('Pyramid Top Snail');
+            const pyramidGrid = page.locator('.candidate-research-grid:visible').last();
+            const pyramidRow = pyramidGrid.locator('[aria-label="Open Pyramid Top Snail individual entry"]');
+            await pyramidRow.waitFor({ state: 'visible', timeout: 20000 });
+            await pyramidRow.click();
+            const pyramidCard = page.locator('.candidate-research-card:visible').filter({ hasText: 'Pyramid Top Snail' }).first();
+            await pyramidCard.waitFor({ state: 'visible', timeout: 20000 });
+            await pyramidCard.locator('details summary').click();
+            const pyramidText = await pyramidCard.innerText();
+            if (!pyramidText.includes('Tectus pyramis')) throw new Error('Batch 88 Pyramid Top Snail is missing its accepted scientific identity.');
+            if (!pyramidText.includes('Research candidate')) throw new Error('Batch 88 Pyramid Top Snail review status is missing.');
+            if (!pyramidText.includes('References:')) throw new Error('Batch 88 Pyramid Top Snail is missing its compact references line.');
+            if (!pyramidText.includes('NOT CHECKED YET')) throw new Error('Batch 88 Pyramid Top Snail legal hold is missing.');
+            await pyramidCard.locator('img').first().waitFor({ state: 'visible', timeout: 20000 });
+            console.log('PASS: Marine Batch 88 Pyramid Top Snail is searchable in Marine Water and its research card renders identity, provisional exact-species image, references and legal hold.');
+
 
             // Marine crustacean batch 03: confirm the group is browseable and the individual research card opens in Marine Water.
             await page.goto('https://spanseg-gif.github.io/AA/', { waitUntil: 'domcontentloaded', timeout: 60000 });
