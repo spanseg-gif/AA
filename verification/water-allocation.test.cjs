@@ -128,6 +128,33 @@ test('Marine crustacean batch 03 has ten unique screened identities connected to
   assert.doesNotMatch(catalogueResearch, /id: 'stenopus-zanzibaricus'/, 'The uncertain Stenopus trade identity must not be added as an active record');
 });
 
+
+test('Marine crustacean batch 62 has six unique screened identities and excludes non-trade lookalikes', () => {
+  const ids = [
+    'calcinus-tibicen','enoplometopus-daumi','stenopus-pyrsonotus',
+    'stenopus-cyanoscelis','lysmata-boggessi','lysmata-seticaudata'
+  ];
+  const overlayStart = catalogueResearch.indexOf('const MARINE_CRUSTACEAN_RESEARCH_NOTES');
+  for (const id of ids) {
+    assert.equal((catalogueResearch.match(new RegExp("id: '" + id + "'", 'g')) || []).length, 1, id + ' must have one candidate identity');
+    const recordStart = catalogueResearch.indexOf("id: '" + id + "'");
+    const recordEnd = catalogueResearch.indexOf("status: 'Research candidate", recordStart);
+    const record = catalogueResearch.slice(recordStart, recordEnd);
+    assert.match(record, /category: 'Crustaceans'/, id + ' must remain in Crustaceans');
+    assert.match(record, /waterTypes: \['Marine'\]/, id + ' must remain Marine Water');
+    assert.match(record, /batch: 62/, id + ' must be recorded in batch 62');
+    const notesStart = catalogueResearch.indexOf("'" + id + "': {", overlayStart);
+    assert.ok(notesStart > overlayStart, id + ' must have individual applied research notes');
+    const notesEnd = catalogueResearch.indexOf('\n  },', notesStart);
+    assert.match(catalogueResearch.slice(notesStart, notesEnd), /researchNotes:/, id + ' must expose research notes');
+  }
+  assert.doesNotMatch(catalogueResearch, /id: 'dardanus-pedunculatus'/, 'Dardanus pedunculatus must remain held outside the active aquarium catalogue');
+  assert.match(catalogueResearch, /'Hymenocera elegans'/, 'Hymenocera elegans must be merged as an alias of Hymenocera picta');
+  assert.match(legalExclusions, /marine crustacean batch 62/i, 'Batch 62 must have a pre-add legal record');
+  assert.match(legalExclusions, /import permit/i, 'Marine ornamental import permit requirements must be visible');
+  assert.match(app, /currentCategory\.id === 'crustaceans'/, 'Marine crustacean candidates must use the shared browse/detail renderer');
+});
+
 test('pending fish are not silently listed as confirmed freshwater', () => {
   assert.match(app, /record\.mainCategory === 'Fish' && record\.waterTypeAssignmentPending === true && waterType === 'Freshwater'/);
   assert.match(app, /Freshwater entries awaiting water-type confirmation are shown separately and marked in each listing/);
