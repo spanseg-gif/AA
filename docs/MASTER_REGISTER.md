@@ -2225,3 +2225,14 @@ Catalogue entries 151–180 have undergone an initial Feeding evidence inventory
 - Removed Cambarellus diminutus from active research candidates and retained it in the legal hold register pending evidence of a section 65 permit or Notice 2 exemption.
 - Corrected the active invertebrate count to 66: 26 molluscs and 40 marine crustaceans. The later mollusc additions already recorded in the repository are *Dolabella auricularia* (Batch 67), *Aplysia juliana* (Batch 68) and *Elysia crispata* (Batch 69). The separate freshwater crayfish remains held outside the active catalogue.
 - Evidence: DFFE 2020 Alien and Invasive Species Lists, Notice 1 and Notice 2; NEMBA section 65. Detailed correction in docs/SA_AQUARIUM_LEGAL_EXCLUSIONS.md and research/catalogue/marine-crustaceans-queue.md.
+
+
+## Buffalo City municipal aquarium audit — 2023 by-law text now reviewed — 30 December 2026
+
+- Corrected the earlier evidence gap: the Buffalo City Municipal Health Services By-law, 2017 was promulgated in Eastern Cape Provincial Gazette 4949, Notice 101, on 10 July 2023; its official Gazette text has now been reviewed.
+- Section 11 repeals other by-laws only insofar as they conflict with this by-law in its area of operation. It does not expressly repeal every earlier by-law. Whether it affects the dedicated Aquarium By-law PN 93/2000 cannot be decided without that by-law's text.
+- Section 114 defines “animal” by listing livestock, rabbits, reptiles, insects and wild animals; “pet” includes domestic animals, reptiles, insects, birds and poultry. Fish are not expressly named. “Wild animal” covers species not generally domesticated, including indigenous South African animals, leaving uncertainty for ornamental aquarium fish.
+- Section 115(3) restricts keeping an animal other than an approved pet on an erf in a proclaimed township, subject to its wording and exceptions. It does not expressly classify aquarium fish.
+- **Buffalo City / Greater East London home aquarium status remains NOT CHECKED YET.** Do not infer YES, NO or PERMIT NEEDED from the definitions. The next required evidence is the actual Aquarium By-law PN 93/2000, its amendments and territorial application, followed by comparison with the 2023 conflict-only repeal provision.
+- Full analysis and sources: docs/SA_AQUARIUM_LEGAL_EXCLUSIONS.md, “Buffalo City — 2023 Municipal Health Services By-law review”.
+- Primary Gazette: https://gpwonline.sharepoint.com/sites/gpw-web/Shared%20Documents/Provincial/2021-2024/4949%2010-07%20ECape.pdf. Verified transcription: https://getlawed.co.za/law/bylaws/buffalo-city-metropolitan-municipality-municipal-health-services-by-law-2017/.
