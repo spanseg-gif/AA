@@ -2291,3 +2291,12 @@ Catalogue entries 151–180 have undergone an initial Feeding evidence inventory
 - Added the notice and primary Gazette/current municipal sources to freshwater/brackish and marine-only fish legal profiles, legal register and regression tests. No fish species were added or removed.
 - Sources: https://www.saflii.org/za/gaz/ZANWPrGaz/2008/95.pdf#page=16; https://www.mahikeng.gov.za/documents/bylawsandtariffs/; https://www.mahikeng.gov.za/download/animal-pound-bylaw/.
 - Automated tests, merge, deployment and live verification remain pending.
+
+
+## Bojanala District health by-law scope check — Rustenburg aquarium audit — 30 December 2026
+
+- Reviewed the Bojanala Platinum District Municipal Health Services Public Health By-law, 2022, North West Provincial Gazette 8416, Local Authority Notice 261.
+- Section 1 defines “animal” to include specified livestock, dogs, cats, other domestic animals, and captive/controlled wild animals or reptiles; fish are not expressly named. Section 20.1(2) restricts keeping an animal other than an approved pet on an erf in a proclaimed township.
+- This district by-law does not expressly classify aquarium fish as animals. It therefore does not establish a fish-specific permit requirement on the wording reviewed, but it does not resolve the separate Rustenburg 2005 animal-keeping by-law, which remains NOT CHECKED YET.
+- Applied the scope distinction to Rustenburg’s fish legal notice and source list. No species were added or removed.
+- Official Gazette: https://gpwonline.sharepoint.com/sites/gpw-web/Shared%20Documents/Provincial/2021-2024/8416%2020-9%20NWest.pdf.
