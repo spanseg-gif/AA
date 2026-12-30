@@ -32,7 +32,7 @@ The name *Tectus noduliferus* was not added as an alias because its treatment is
 - Indo-West Pacific marine species associated with shallow rocky shores, reef flats and coral reefs.
 - Natural-history sources place it from the intertidal into shallow subtidal habitat; Reeflex reports a depth range of about 0–10 m.
 - Reported adult size varies. The Lizard Island Field Guide gives up to about 8 cm shell height, while SeaLifeBase and Reeflex report up to about 15 cm. Use the larger size for planning.
-- Reeflex/M eerwasser-Lexikon reports algae and deposit feeding, 23–28°C and an approximate 100 L aquarium. Treat the volume as a single-source guide, not a universal minimum.
+- Reeflex/Meerwasser-Lexikon reports algae and deposit feeding, 23–28°C and an approximate 100 L aquarium. Treat the volume as a single-source guide, not a universal minimum.
 - Marubis gives genus-level Tectus guidance for algae and detritus grazing. Do not transfer genus-level group or breeding statements to *T. pyramis* as proven species-specific facts.
 - No reliable species-specific feeding frequency, stocking ratio, captive lifespan or successful captive-breeding record was established. No fixed feeding schedule or guaranteed reef-safe claim has been added.
 
