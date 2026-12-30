@@ -14,7 +14,7 @@ export type CatalogueResearchCandidate = {
   summary?: string;
   caution?: string;
   sourceUrl?: string;
-  batch?: 1 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60 | 61 | 62 | 63 | 64 | 65 | 66 | 67 | 68 | 69 | 70 | 71 | 72 | 73 | 74;
+  batch?: 1 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60 | 61 | 62 | 63 | 64 | 65 | 66 | 67 | 68 | 69 | 70 | 71 | 72 | 73 | 74 | 75;
   aliases?: string[];
   references?: string[];
   researchNotes?: string[];
@@ -2723,7 +2723,43 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = [
   waterTypeReviewBatch: candidate.waterTypeReviewBatch,
 }) : candidate),
   ...CORYDORAS_RESEARCH_ADDITIONS.map(candidate => ({ ...candidate, summary: '', caution: '', sourceUrl: '' })),
-].map(candidate => {
+  {
+    id: 'za-marine-trochus-maculatus',
+    commonName: 'Maculated Top Shell',
+    scientificName: 'Trochus maculatus',
+    category: 'Snails and molluscs',
+    subcategory: 'Reef-associated snails',
+    waterTypes: ['Marine'],
+    aliases: ['Maculated top', 'Mottled topsnail', 'Red-spotted topshell', 'Tectus maculatus', 'Trochus verrucosus', 'Trochus smaragdus', 'Polydonta gibberula', 'Trochus grandinatus'],
+    summary: 'An Indo-West Pacific rocky-shore and reef-associated top shell. Aquarium references describe it as a grazing snail that feeds on algal films and other algae on rock and glass.',
+    caution: 'Research-only candidate; not verified for stocking advice or ordinary home keeping. SeaLifeBase reports a maximum shell height around 7 cm and common length around 5 cm. Provide a mature marine aquarium with sufficient natural algae and biofilm; supplement with suitable herbivore food if grazing is insufficient. It may be unable to right itself easily after being overturned during introduction, so check and assist if needed. Do not treat retailer tank-size figures or reef-safe labels as universal guarantees. MLRA Regulation 55(1) permit hold remains; home keeping/possession is NOT CHECKED YET pending written DFFE clarification.',
+    sourceUrl: 'https://www.gbif.org/taxon/5987T',
+    batch: 75,
+    references: [
+      'https://www.gbif.org/taxon/5987T',
+      'https://www.marinespecies.org/aphia.php?p=taxlist&tName=Trochus+maculatus',
+      'https://www.sealifebase.org/summary/Trochus-maculatus.html',
+      'https://www.liveaquaria.com/products/maculated-top-shell-snail',
+      'https://www.reefcleaners.org/red-sea-trochus',
+      'https://lkcnhm.nus.edu.sg/wp-content/uploads/sites/10/2022/07/NIS-2022-0084.pdf',
+      'https://www.dffe.gov.za/sites/default/files/legislations/nemba_invasivespecieslist_g43726gon1003.pdf',
+      'https://www.dffe.gov.za/sites/default/files/legislations/mlra_regulations_gnr1111.pdf',
+      'https://www.dffe.gov.za/sites/default/files/legislations/nemba_tops.listofmarinespecies_g40875gon476.pdf',
+      'https://cites.org/eng/app/appendices.php'
+    ],
+    researchNotes: [
+      'GBIF recognises Trochus maculatus Linnaeus, 1758 as an accepted species. Recorded synonym combinations include Tectus maculatus, Trochus verrucosus, Trochus smaragdus, Polydonta gibberula and Trochus grandinatus. The accepted name and these aliases were checked against the current research-candidate source and canonical aquarium catalogue before insertion; no exact-name or alias collision was found.',
+      'SeaLifeBase reports a tropical Indo-West Pacific distribution from East Africa to Melanesia, with a depth range of 0–10 m, rocky-shore and reef-associated habitat, maximum shell height around 7 cm and common length around 5 cm.',
+      'LiveAquaria describes herbivorous grazing on green, brown and red algae and diatoms and recommends supplemental herbivore foods. Reef Cleaners notes that the Red Sea/East African form can have difficulty righting itself after introduction. These are husbandry sources, not controlled feeding trials.',
+      'A Singapore ex-situ spawning record documents an individual releasing sperm in filtered seawater at approximately 31 psu and 29°C. SeaLifeBase describes trochid reproduction as generally gonochoric with broadcast spawning and planktonic larval stages. Do not promise routine captive breeding.',
+      'No fixed minimum aquarium volume or feeding frequency is assigned because available numerical recommendations are trade guidance rather than a species-specific standard.',
+      'Pre-add legal screen: no exact accepted-name or synonym match was identified in NEMBA List 10, MLRA Annexure 9, Marine TOPS Notice 476/2017 or the current CITES Appendices valid from 5 March 2026. No Trochidae or Trochus higher-taxon listing applicable to this species was identified. This is a narrow schedule comparison, not blanket legal clearance.',
+      'Marine molluscs remain subject to the MLRA Regulation 55(1) permit hold. Home keeping/possession is NOT CHECKED YET pending written DFFE clarification for imported, retailer-sourced and captive-bred specimens. Collection, import, domestic trade, provincial movement and municipal rules require separate checks.'
+    ],
+    reviewedOn: '2026-12-30',
+    status: 'Research candidate — not verified for stocking advice'
+  },
+  ].map(candidate => {
   const existingCaution = candidate.caution || '';
   const limpopoNote = /LIMPOPO/i.test(existingCaution)
     ? ''
