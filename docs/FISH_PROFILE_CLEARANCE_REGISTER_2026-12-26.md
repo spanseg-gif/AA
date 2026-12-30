@@ -1387,8 +1387,8 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 
 - **Gold Ring Danio** — *Danio tinwini* · Danios · Freshwater · `danio-tinwini`
 
+- **Glowlight Danio** — *Danio choprae* · Danios · Freshwater · `danio-choprae`
 - **Three-spot Gourami** — *Trichopodus trichopterus* · Gouramis · Freshwater · `trichopodus-trichopterus`
-- **Croaking Gourami** — *Trichopsis vittata* · Gouramis · Freshwater · `trichopsis-vittata`
 - **Bolivian Ram** — *Mikrogeophagus altispinosus* · Cichlids · Freshwater · `mikrogeophagus-altispinosus`
 - **Cockatoo Cichlid** — *Apistogramma cacatuoides* · Cichlids · Freshwater · `apistogramma-cacatuoides`
 - **Discus** — *Symphysodon aequifasciatus* · Cichlids · Freshwater · `symphysodon-aequifasciatus`
@@ -1402,6 +1402,8 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Odessa Barb** — *Pethia padamya* · Barbs · Freshwater · `pethia-padamya`
 - **Checkered Barb** — *Oliotius oligolepis* · Barbs · Freshwater · `oliotius-oligolepis`
 - **Red Wolf Fish** — *Erythrinus erythrinus* · Other freshwater fish · Freshwater · `erythrinus-erythrinus`
+
+- **Green Neon Tetra** — *Paracheirodon simulans* · Tetras · Freshwater · `paracheirodon-simulans`
 
 ## Verification status
 
