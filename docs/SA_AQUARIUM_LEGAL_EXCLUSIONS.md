@@ -1465,3 +1465,31 @@ The current canonical inventory now contains **886 unique fish records**, includ
 **Legal hold remains:** MLRA Regulation 24(1)(a) broadly requires a permit to keep fish in an aquarium. No Marine Batch 02 species is marked as legally approved for ordinary home keeping. DFFE written clarification, import permits, provincial/municipal movement rules and domestic trade requirements remain separate outstanding checks. Never release aquarium livestock.
 
 Sources: DFFE Marine Living Resources Regulations (Regulation 24 and Annexure 9): https://www.dffe.gov.za/sites/default/files/legislations/mlra_regulations_g1111.pdf; Marine TOPS Notice 476/2017: https://www.gov.za/sites/default/files/gcis_document/201705/40875gon476.pdf; CITES Appendices valid from 5 March 2026: https://cites.org/eng/app/appendices.php; NEMBA 2020 List 7 (freshwater fish only): https://www.dffe.gov.za/sites/default/files/legislations/nemba_invasivespecieslist_g43726gon1003.pdf.
+
+
+## Additional municipal aquarium-keeping audits — Mangaung, Nelson Mandela Bay and Buffalo City — 30 December 2026
+
+### Mangaung Metropolitan Municipality
+
+The Keeping of Animals, Poultry and Bees By-law was promulgated as Provincial Notice 48 of 2019 and states that it applies throughout the Mangaung Metropolitan Municipality. Its definition of “animal” includes “other domestic animal, indigenous animal and other wild or exotic animal”; its definition of “pet” includes any domesticated or other animal that may lawfully be kept as a pet, and expressly names birds and non-poisonous reptiles but not fish. The general scope clause applies to persons keeping animals, poultry and bees. The provisions checked do not expressly name aquarium fish or create a fish-specific home-keeping permit. The broad definitions leave uncertainty over whether ornamental fish are treated as pets or as other wild/exotic animals. **Mangaung ordinary home aquarium fish: NOT CHECKED YET** pending municipal interpretation. Do not infer a blanket ban or a blanket exemption from the dog, poultry or other species-specific clauses.
+
+Source: Mangaung Metropolitan Municipality, Keeping of Animals, Poultry and Bees By-law, Provincial Gazette No. 38, Provincial Notice 48 of 2019, 19 July 2019, definitions and scope, sections 1, 3 and 5: https://www.mangaung.co.za/wp-content/uploads/2020/02/Prov-Gazette-No.38-19-July-2019-MMM-Rationalized-By-laws-Vol-1-003.pdf.
+
+### Nelson Mandela Bay Metropolitan Municipality
+
+The By-law Relating to Prevention of Public Nuisances and Public Nuisances Arising from the Keeping of Animals was promulgated in Provincial Gazette Extraordinary 2322 on 24 March 2010. Its definition of “animal” includes domestic animals, wild animals, reptiles and insects, but excludes pets. “Pet” is defined as a tame animal kept in a household. Section 4(1) requires written municipal permission to keep animals **excluding pets**. Fish are not expressly named, and the by-law does not say whether aquarium fish qualify as tame household pets or fall within its wild-animal wording. **Nelson Mandela Bay ordinary home aquarium fish: NOT CHECKED YET** pending confirmation of that classification. If the City confirms they are pets, section 4(1)'s animal-permission requirement would not apply on its wording; if not, the permit rule may apply. No final classification is inferred.
+
+Source: Nelson Mandela Bay Metropolitan Municipality, By-law Relating to Prevention of Public Nuisances and Public Nuisances Arising from the Keeping of Animals, Provincial Gazette Extraordinary 2322, 24 March 2010, section 1 and sections 2(3), 4: https://www.nelsonmandelabay.gov.za/datarepository/documents/qzRgT_Prevention%20of%20public%20nuisances%20and%20public%20nuisances%20arising%20from%20keeping%20animals%20Bay-Law%20-%20Public%20Health.pdf.
+
+### Buffalo City Metropolitan Municipality
+
+A municipal by-law index hosted on Buffalo City's official website lists a specific **By-Law Relating to Aquarium**, Provincial Notice 93 of 2000, dated 3 April 2000, with a copy marked available and the territorial note “Greater East London”. This is a critical aquarium-specific instrument and must be obtained and read before any home-keeping status is assigned in the area it covers. The same index separately lists older area-specific animal-keeping by-laws. Buffalo City's Environmental Health By-law, Provincial Gazette Extraordinary 2459 of 22 October 2010, contains a chapter on keeping animals, poultry and bees. Buffalo City's 2025/2026 IDP lists a consolidated “Municipal Health and keeping of animals” by-law as still in public participation, so that proposed text must not be treated as enacted law. **Buffalo City / Greater East London aquarium home keeping: NOT CHECKED YET** until PN 93/2000 and its current status/territorial application are verified. Do not assume the 2010 Environmental Health By-law repealed the dedicated aquarium by-law, and do not apply the pending consolidated draft as current law.
+
+Sources:
+- Buffalo City official by-law index, item 10, Aquarium — By-Law Relating to Aquarium, PN 93/2000, 3 April 2000: https://www.buffalocity.gov.za/CM/uploads/documents/8953223440797.pdf.
+- Buffalo City Environmental Health By-law, Provincial Gazette Extraordinary 2459, 22 October 2010: https://www.buffalocity.gov.za/CM/uploads/documents/5465517663397.pdf.
+- Buffalo City Metropolitan Municipality 2025/2026 IDP, table 163, Municipal By-laws (Municipal Health and keeping of animals shown under public participation): https://www.buffalocity.gov.za/CM/uploads/documents/202504070717516186251-AnnexureA-BCMMFINAL2025-26RevisedIDP-28May2025.pdf.
+
+### Municipal audit control
+
+These three findings are municipal-level screening results only. They do not override national or provincial species restrictions. Keep each municipal home-keeping status **NOT CHECKED YET** until the ambiguity or missing primary by-law is resolved. In particular, do not convert the existence of a general animal by-law into a claim that all aquarium fish are prohibited or permit-required.
