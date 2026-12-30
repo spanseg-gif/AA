@@ -1543,3 +1543,34 @@ Ten new marine crustacean research candidates were checked before insertion into
 **Important continuing legal hold:** Regulation 55(1) of the Marine Living Resources Act remains unresolved for private aquarium keeping of marine invertebrates. For all ten, home keeping remains **NOT CHECKED YET** pending written DFFE clarification. Import, collection, domestic sale/purchase, provincial movement, municipal rules and release are separate legal questions. Do not advise release into natural waters.
 
 Full species notes and references: `research/catalogue/marine-crustaceans-batch-02.md`.
+
+## NEMBA List 10 / MLRA / Marine TOPS / CITES screen — marine crustacean batch 03 — 30 December 2026
+
+Ten additional marine crustacean candidates were checked before catalogue insertion:
+
+- *Calcinus elegans* — electric blue hermit crab.
+- *Enoplometopus debelius* — Debelius' reef lobster.
+- *Enoplometopus occidentalis* — red Hawaiian reef lobster.
+- *Lysmata grabhami* — Atlantic cleaner shrimp.
+- *Lysmata kuekenthali* — Kuekenthal's cleaner shrimp.
+- *Ancylomenes pedersoni* — Pederson's cleaner shrimp.
+- *Hymenocera picta* — harlequin shrimp.
+- *Rhynchocinetes durbanensis* — Durban dancing shrimp.
+- *Saron marmoratus* — common marble shrimp.
+- *Stenopus tenuirostris* — blue boxer shrimp.
+
+**NEMBA List 10:** no exact listed-taxon match among these ten accepted names or their recorded aliases. The schedule includes *Carcinus maenas*, *Fenneropenaeus indicus*, *Litopenaeus vannamei* and *Penaeus monodon*; none is an alias for these ten. *Carcinus maenas* remains excluded.
+
+**NEMBA List 9:** freshwater-invertebrate schedule; it is not treated as a marine clearance. Existing freshwater invasive-species restrictions remain unchanged.
+
+**MLRA Annexure 9:** no candidate matches a named prohibited group. The rock-lobster entry is Family Palinuridae. *Enoplometopus* is in Family Enoplometopidae and is not the listed Palinuridae family. Do not generalise the rock-lobster restriction to every crustacean.
+
+**Marine TOPS Notice 476/2017:** exact-name checks found no match among these ten accepted names.
+
+**CITES:** no exact candidate-name match or crustacean higher-taxon listing was found in the current Appendices I, II and III valid from 5 March 2026. A CITES-hosted working paper reproducing a Florida state marine-life regulation is not a CITES listing and is not South African law; it was not used for this screen.
+
+**Identity hold:** *Stenopus zanzibaricus* was deliberately not added. Although the taxon is accepted, specialist aquarium identification sources warn of *Stenopus cf. zanzibaricus* lookalikes in the trade and species-specific captive evidence is inconsistent. Keep it outside the active catalogue until the exact identity is verifiable.
+
+**Continuing legal hold:** MLRA Regulation 55(1) remains unresolved for private aquarium keeping of marine invertebrates. Home keeping for all ten remains **NOT CHECKED YET** pending written DFFE clarification. Import, collection, domestic sale/purchase, provincial movement, municipal rules and release are separate legal questions. Do not advise release into natural waters.
+
+Full species notes and sources: `research/catalogue/marine-crustaceans-batch-03.md`.
