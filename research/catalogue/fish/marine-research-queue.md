@@ -173,3 +173,13 @@ Do not add a candidate first and check legal restrictions later. Each section re
 - No generic minimum tank size or stocking ratio is assigned. The entry remains research-only.
 - South African marine invertebrate home possession remains **NOT CHECKED YET** pending written DFFE clarification of MLRA Regulation 55(1) for imported, retail-sourced and captive-bred aquarium specimens.
 - Detailed evidence: `research/catalogue/invertebrates/marine-mollusc-batch-81.md`.
+
+
+## Marine mollusc candidate triage — Batch 82 — 30 December 2026
+
+- No new catalogue records added; all three candidates were held.
+- *Cerithium caeruleum* — aquarium retailers describe algae/detritus grazing, but Reeflex reports no reliable long-term captive history and CIESM records confusion/misidentification with *Clypeomorus bifasciata*. Species identity and husbandry evidence are insufficient.
+- *Euplica scripta* — marine intertidal ecology is documented, but Reeflex reports no successful captive-keeping records; generic Euplica trade claims do not establish species-specific captive success.
+- *Clypeomorus bifasciata* — taxonomy and natural history are supported, but species-specific aquarium husbandry was not established.
+- No legal clearance or pre-add legal screen is claimed because none passed the aquarium suitability gate. Re-screen accepted names, synonyms and higher taxa if any candidate is reconsidered.
+- Detailed review: `research/catalogue/invertebrates/marine-mollusc-batch-82.md`.
