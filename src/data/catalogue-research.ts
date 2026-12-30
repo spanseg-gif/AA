@@ -1421,6 +1421,98 @@ for (const [key, value] of [...extractOriginalResearch(batch001Markdown), ...ext
 
 // Enrich candidate records by stable ID and the matching original research.
 // Source URLs stay in the internal research data, not as public item links.
+
+const MARINE_CRUSTACEAN_RESEARCH_NOTES: Record<string, Pick<CatalogueResearchCandidate, 'references' | 'researchNotes' | 'reviewedOn'>> = {
+  'lysmata-amboinensis': {
+    reviewedOn: '2026-12-30',
+    references: [
+      'https://www.aquariumofpacific.org/onlinelearningcenter/species/pacific_cleaner_shrimp',
+      'https://pubmed.ncbi.nlm.nih.gov/35391399/',
+      'https://onlinelibrary.wiley.com/doi/10.1002/9781119169147.ch22a'
+    ],
+    researchNotes: [
+      'Indo-Pacific and Red Sea reef shrimp; the Aquarium of the Pacific records it from caves and rock ledges at about 4–40 m.',
+      'Uses cleaning stations and removes dead tissue and parasites from visiting fishes. This does not guarantee parasite control or replace fish quarantine.',
+      'Published larval work describes ten zoeal stages followed by a decapodite stage; spawning does not mean that raising larvae is simple.',
+      'Exact group size, long-term captive lifespan, complete feeding schedule and local captive-bred supply remain unresolved.'
+    ]
+  },
+  'lysmata-debelius': {
+    reviewedOn: '2026-12-30',
+    references: [
+      'https://academic.oup.com/jcb/article-abstract/21/2/388/2679816',
+      'https://www.marinespecies.org/aphia.php?id=515365&p=taxdetails',
+      'https://onlinelibrary.wiley.com/doi/10.1002/9781119169147.ch22a'
+    ],
+    researchNotes: [
+      'Accepted Indo-Pacific reef shrimp identity is retained as Lysmata debelius; do not transfer all care assumptions from L. amboinensis.',
+      'A peer-reviewed 2001 study describes this species as territorial and forming long-term pair bonds. Disturbance of an established pair can result in lethal aggression.',
+      'The same study reported that commercial-scale captive production was not established at that time; current local captive-bred availability remains unverified.',
+      'Species-specific adult footprint, full diet, water targets, feeding frequency and health sensitivities still need further review.'
+    ]
+  },
+  'stenopus-hispidus': {
+    reviewedOn: '2026-12-30',
+    references: [
+      'https://reefbuilders.com/2014/10/13/stenopus-hispidus-a-look-at-a-popular-boxer-shrimp/',
+      'https://www.saltcorner.com/AquariumLibrary/browsespecies.php?CritterID=2658',
+      'https://www.aqwa.com.au/wp-content/uploads/2025/09/AQWA-Fact-Sheet-Banded-Coral-Shrimp.pdf'
+    ],
+    researchNotes: [
+      'Reef-associated species that uses caves, holes and rocky ledges; reviewed sources report an adult length close to 9–10 cm.',
+      'Provide secure crevices and a stable, mature marine system; slow acclimation is advised because abrupt water-chemistry changes can be harmful.',
+      'Predatory/scavenging diet includes meaty foods. Confirm actual intake and do not assume its cleaning-station behaviour makes it a reliable fish parasite treatment.',
+      'Can be aggressive toward other shrimp and small crustaceans. Keep singly unless a genuine established pair is confirmed.',
+      'Reef compatibility is conditional: some aquarium reports describe damage to fleshy corals or anemones, particularly where food is inadequate. Monitor rather than applying a universal reef-safe label.'
+    ]
+  },
+  'thor-amboinensis': {
+    reviewedOn: '2026-12-30',
+    references: [
+      'https://www.tfhmagazine.com/articles/saltwater/thor-amboinensis',
+      'https://www.bluezooaquatics.com/articles/thor-amboinensis-sexy-shrimp',
+      'https://www.was.org/Meeting/Program/PaperDetail/165861'
+    ],
+    researchNotes: [
+      'Very small marine shrimp commonly found in groups among anemone tentacles; aquarium observations also report associations with some corals and zoanthids.',
+      'Reported as non-aggressive toward its own species and capable of group living, but exact minimum group size is not established.',
+      'Small body size makes it vulnerable to predatory fish and larger invertebrates; host access and safe tankmate selection are important.',
+      'It may take meaty scraps and may feed from coral mucus or trapped organisms, but the exact feeding mechanism is unresolved. Do not invent a fixed feeding schedule.',
+      'A 2025 aquaculture meeting abstract identifies larval culture and population-sustainability information as research gaps; commercial captive-bred supply is not confirmed.'
+    ]
+  },
+  'lysmata-wurdemanni': {
+    reviewedOn: '2026-12-30',
+    references: [
+      'https://txmarspecies.tamug.edu/invertdetails.cfm?scinameID=Lysmata+wurdemanni',
+      'https://www.practicalfishkeeping.co.uk/features/why-dont-my-peppermint-shrimp-eat-aiptasia/',
+      'https://pubmed.ncbi.nlm.nih.gov/33056444/'
+    ],
+    researchNotes: [
+      'The Texas A&M University at Galveston species account reports a maximum size of about 5.5 cm and provides diagnostic characters for identification.',
+      'The peppermint-shrimp trade name is applied to similar Lysmata species. Confirm the animal against diagnostic features rather than relying on the shop label or colour alone.',
+      'Aiptasia consumption is not guaranteed: even correctly identified L. wurdemanni may ignore larger anemones, and lookalike species may be sold under the same trade name.',
+      'A 2020 taxonomic revision discusses identification characters in the genus Lysmata and supports retaining species-level distinctions.',
+      'Do not market this shrimp as guaranteed pest control; its full captive diet, feeding schedule and compatibility remain specimen- and system-dependent.'
+    ]
+  },
+  'ancylocaris-brevicarpalis': {
+    reviewedOn: '2026-12-30',
+    references: [
+      'https://www.sciencedirect.com/org/science/article/pii/S1313298917004128',
+      'https://doris.ffessm.fr/Especes/Ancylocaris-brevicarpalis-Crevette-queue-de-paon-942',
+      'https://lifg.australian.museum/Group.html?groupId=FKliuEbE&hierarchyId='
+    ],
+    researchNotes: [
+      'Use the accepted combination Ancylocaris brevicarpalis; Periclimenes brevicarpalis is a widely used older combination and should remain a searchable synonym, not a second record.',
+      'Adults are obligately associated with sea anemones; juveniles may also occur on soft and hard corals. A suitable host is a core husbandry requirement, not an optional decoration.',
+      'Species accounts report a maximum length of about 4 cm and a western/central Indo-Pacific and Red Sea distribution.',
+      'Reported diet is carnivorous and detritivorous. It may consume host mucus and, if food is insufficient, nip host tentacles; a complete captive feeding schedule is not established.',
+      'Do not infer compatibility with every anemone or coral from the general host association. Exact host matching, long-term captive survival and breeding outcomes remain open.'
+    ]
+  }
+};
+
 export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = [
   ...CATALOGUE_RESEARCH_CANDIDATES_BASE.map(candidate => ({
   ...candidate,
@@ -1429,6 +1521,7 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = [
   ...(ORIGINAL_RESEARCH_BY_SPECIES.get(normaliseScientificName(candidate.scientificName))
     ? { originalResearch: ORIGINAL_RESEARCH_BY_SPECIES.get(normaliseScientificName(candidate.scientificName)) }
     : {}),
+  ...(MARINE_CRUSTACEAN_RESEARCH_NOTES[candidate.id] || {}),
 })).map(candidate => candidate.category === 'Fish' ? ({
   id: candidate.id,
   commonName: candidate.commonName,
