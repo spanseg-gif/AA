@@ -2071,3 +2071,11 @@ Catalogue entries 151–180 have undergone an initial Feeding evidence inventory
 - Kept *Azolla pinnata* subspecies scope unresolved; did not apply the subsp. *asiatica* listing to the entire species. *Azolla caroliniana* is a distinct accepted species and is not an exact List 1 match.
 - Corrected the false Northern Cape CARA Table 3 claim for *Cabomba caroliniana*; it is NEMBA Category 1a, but no CARA Table 3 match was found.
 - Updated all 17 matched plant source records and regression checks. Existing CARA and provincial restrictions remain separate.
+
+
+## Legal source-version verification — Ekurhuleni and Free State — 30 December 2026
+
+- Checked the City of Ekurhuleni's official Public Health By-law document page, displayed with a 29 September 2026 page date. The linked PDF still identifies Council Resolution A-ET (01-2009), commenced 27 November 2009. The page date is not an enactment/amendment date; no replacement text or amending instrument was identified in the material checked. Existing Ekurhuleni/Germiston aquarium home-keeping status remains **NOT CHECKED YET** pending written City interpretation. No ban or permission has been inferred.
+- Rechecked Free State Nature Conservation Regulations regulation 12. The provision was replaced by PN 61 of 4 April 1996 and points to the Department of Agriculture Directorate of Plant and Quality Control's “Consolidated List for Freshwater Fish”. That exact referenced list was not located.
+- The 2014 NEMBA List 7 prohibited freshwater-fish schedule and the 2020 NEMBA List 7 invasive freshwater-species schedule are not proven to be the exact external list referenced by Free State regulation 12. Do not substitute either list or infer that the provincial reference was automatically amended/repealed.
+- App decision remains unchanged: Free State home keeping is **NOT CHECKED YET** against regulation 12 for each fish; section 28 import, live-sale and release permit rules remain separately displayed. Existing Ekurhuleni and Free State cautions are already applied in the application and covered by regression tests.
