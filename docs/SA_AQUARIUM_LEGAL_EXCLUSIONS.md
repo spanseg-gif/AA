@@ -34,7 +34,14 @@ Also removed:
 
 - Smooth Marron — *Cherax cainii* — `cherax-cainii`. Listed as Category 2 in the national freshwater invertebrate invasive-species schedule; possession is permit-required and no general private-possession exemption is specified.
 
-Other listed crayfish for which possession is expressly exempted were **not** removed solely because trade, movement, breeding or release is restricted. Their profiles must not imply those other activities are lawful.
+Other listed animals for which possession is expressly exempted were **not** removed solely because other restricted activities apply. These include the current catalogue records:
+
+- Common Yabby — *Cherax destructor* — possession exemption applies; do not infer that breeding, transfer, sale, purchase or release is permitted.
+- Redclaw Crayfish — *Cherax quadricarinatus* — possession exemption applies; do not infer that breeding, transfer, sale, purchase or release is permitted.
+- Spiny-cheek Crayfish — *Faxonius limosus* (listed under the synonym *Orconectes limosus*) — possession exemption applies; do not infer that breeding, transfer, sale, purchase or release is permitted.
+- Common Carp — *Cyprinus carpio* — the national schedule applies area-specific restrictions and explicitly exempts ornamental koi from all restricted activities except release. The catalogue record remains; release/transfer rules still apply.
+
+The possession exemption is not a statement that a specimen may lawfully be acquired or traded.
 
 ## Live aquarium plants excluded
 
