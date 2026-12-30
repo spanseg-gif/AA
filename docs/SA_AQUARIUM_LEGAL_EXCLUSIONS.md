@@ -1631,6 +1631,20 @@ Sources:
 - Dr Kenneth Kaunda District Municipality Municipal Health By-law, North West Provincial Gazette 8858, 1 July 2025, sections 3(1)(r), 16, 18, 19 and repeal clause: https://www.saflii.org/za/gaz/ZANWPrGaz/2025/80.pdf#page=39.
 - Dr Kenneth Kaunda District Municipality 2025/26 IDP Review, confirming the three local municipalities: https://www.kaundadistrict.gov.za/documents/idp/2025-26%20IDP%20Review%20Document%20-%20May%202025.pdf.
 
+
+### Ngaka Modiri Molema District Municipality
+
+The District Municipality's official by-law register currently lists **Municipal Health Services Draft By-Laws**, first posted on 28 August 2024 and last updated on 3 September 2024. The document is expressly labelled **Draft**. It must not be treated as enacted law.
+
+The District Municipality provides municipal health services across the district, which includes Mahikeng, Ditsobotla, Ramotshere Moiloa, Ratlou and Tswaing. However, the official register reviewed does not identify a promulgated district Municipal Health Services By-law that settles the keeping of aquarium fish.
+
+**Ngaka Modiri Molema district home aquarium fish: NOT CHECKED YET.** Obtain the current enacted district by-law or written confirmation from the District Municipality. Do not apply the 2024 draft as if it were law. Separate local municipal by-laws may also apply; Mahikeng's 2008 animal-keeping by-law is recorded separately above.
+
+Sources:
+- Ngaka Modiri Molema District Municipality official by-law register: https://www.nmmdm.gov.za/bylaws/.
+- Municipal Health Services Draft By-Laws page, posted 28 August 2024 and updated 3 September 2024: https://www.nmmdm.gov.za/download/municipal-health-services-draft-by-laws/.
+- District Municipality official website listing its local municipalities: https://www.nmmdm.gov.za/.
+
 ### Municipal audit control
 
 These findings are municipal-level screening results only. They do not override national or provincial species restrictions. Keep each municipal home-keeping status **NOT CHECKED YET** until the ambiguity or missing primary by-law is resolved. In particular, do not convert the existence of a general animal by-law into a claim that all aquarium fish are prohibited or permit-required.
