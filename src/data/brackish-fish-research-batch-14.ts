@@ -22,10 +22,15 @@ const batch14ResearchChecklist: { section: string; items: string[] }[] = [
   { section: '4. Water parameters', items: [] },
   { section: '5. Substrate and aquarium layout', items: [] },
   { section: '6. Feeding and nutrition', items: [
-    'Adult feeding frequency', 'Juvenile feeding frequency', 'Fry feeding frequency',
-    'Suitable food types', 'Feeding behaviour and method', 'Portion sizes',
-    'Feeding access in community aquariums', 'Leftover food and removal',
-    'Signs of underfeeding', 'Signs of overfeeding'
+    'Adult feeding frequency',
+    'Juvenile feeding frequency',
+    'Fry feeding frequency and first foods',
+    'Breeding and recovery feeding',
+    'Portion sizes and signs of inadequate or excessive feeding',
+    'Food variety, suitable food types, rotation and nutritional balance',
+    'Food size, preparation and suitable prepared foods',
+    'Natural diet, feeding classification and feeding adaptations',
+    'Feeding behaviour, food access and feeding management'
   ] },
   { section: '7. Behaviour and temperament', items: [] },
   { section: '8. Tankmates and compatibility', items: [] },
