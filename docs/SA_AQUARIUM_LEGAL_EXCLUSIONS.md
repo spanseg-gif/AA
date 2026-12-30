@@ -1892,3 +1892,16 @@ Sources checked:
 - DFFE consolidated Marine Living Resources Regulations, amendment history and text of Regulations 24 and 55: https://www.dffe.gov.za/sites/default/files/legislations/mlra_regulations_gnr1111.pdf.
 - DFFE gazetted-notices index (2025–2026): https://www.dffe.gov.za/legislation/gazetted_notices.
 - DFFE marine ornamental import guidance: https://www.dffe.gov.za/fim_rightspermit_importsexports.
+
+
+## Marine mollusc batch 71 — pre-add legal screen — 30 December 2026
+
+The Tongan Nassarius Snail (*Nassarius distortus*) and recorded synonym/combinations (*Nassarius (Niotha) distortus*, *Nassa distorta*, *Niotha distorta*, *Nassarius monile/monilis*, *Nassa monile*, *Buccinum monile*, *Buccinum coronatum* and *Nassa lachrymosa*) were checked before insertion.
+
+- **AA exclusion register:** no exact accepted-name or synonym match.
+- **NEMBA 2020 List 10:** no exact match; no Nassariidae or marine Gastropoda higher-taxon listing applies.
+- **MLRA Annexure 9:** no match; the named prohibited marine invertebrate groups do not include Nassariidae/Gastropoda.
+- **Marine TOPS Notice 476/2017:** no exact accepted-name/synonym match or applicable higher-taxon match identified.
+- **CITES Appendices valid from 5 March 2026:** SeaLifeBase reports *Nassarius distortus* as **Not Evaluated**. Do not call it CITES-cleared; verify source-country documentation and current import requirements separately.
+
+**Decision:** no exact NEMBA List 10, MLRA Annexure 9 or Marine TOPS match was identified. This is not blanket legal clearance. MLRA Regulation 55(1) remains a permit hold for marine invertebrates; private home keeping remains **NOT CHECKED YET** pending written DFFE clarification. See `research/catalogue/invertebrates/marine-mollusc-batch-71.md`.
