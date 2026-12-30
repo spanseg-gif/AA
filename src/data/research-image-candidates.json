@@ -2340,16 +2340,6 @@
     "imageIdentityStatus": "unconfirmed",
     "imageNotes": "Wikimedia Commons file is captioned Clinus superciliosus at Anchor Reef and licensed CC BY-SA 4.0. Retain the source label as a lead, not proof; display provisionally for visual review."
   },
-  "microphis-brachyurus": {
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Microphis_brachyurus.jpg?width=900",
-    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Microphis_brachyurus.jpg",
-    "imageCredit": "Yuriy Kvach",
-    "imageLicense": "CC BY-SA 4.0",
-    "imageStatus": "needs_review",
-    "imageReviewedAt": "2026-12-28",
-    "imageIdentityStatus": "unconfirmed",
-    "imageNotes": "Wikimedia Commons file caption identifies two specimens of Microphis brachyurus. The photograph is 3,264 × 2,448 px and licensed CC BY-SA 4.0. Display provisionally; confirm identity visually before promoting."
-  },
   "trinectes-maculatus": {
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hogchoker_%28Trinectes_maculatus%29.jpg?width=900",
     "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Hogchoker_(Trinectes_maculatus).jpg",
@@ -2380,16 +2370,6 @@
     "imageIdentityStatus": "unconfirmed",
     "imageNotes": "Wikimedia Commons photograph is credited to AravindManoj and identified on the source page as Mangarinus waterousi; Fish Wiki records the image as CC BY-SA 4.0 via Wikimedia Commons. The original photographer label is retained as a lead, not proof of identity. Display provisionally and visually review."
   },
-  "syngnathus-temminckii": {
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Syngnathus_temminckii_at_Outer_photographers_reef.jpg?width=900",
-    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Syngnathus_temminckii_at_Outer_photographers_reef.jpg",
-    "imageCredit": "Pbsouthwood",
-    "imageLicense": "CC BY-SA 4.0",
-    "imageStatus": "needs_review",
-    "imageReviewedAt": "2026-12-28",
-    "imageIdentityStatus": "unconfirmed",
-    "imageNotes": "Wikimedia Commons photograph is captioned Syngnathus temminckii at Outer Photographers Reef, 2,048 × 1,536 px, by Pbsouthwood, CC BY-SA 4.0. Retain the uploader's taxon label as provisional; visually review before confirming."
-  },
   "caffrogobius-nudiceps": {
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Caffrogobius_nudiceps_at_FBYC.jpg?width=900",
     "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Caffrogobius_nudiceps_at_FBYC.jpg",
@@ -2419,26 +2399,6 @@
     "imageReviewedAt": "2026-12-28",
     "imageIdentityStatus": "unconfirmed",
     "imageNotes": "Wikimedia Commons photograph is captioned Monodactylus falciformis from Cape Town, South Africa. Flickr source was reviewed and confirmed CC BY 2.0. Display provisionally pending visual identity review."
-  },
-  "syngnathus-watermeyeri": {
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Syngnathus_watermeyeri.png?width=900",
-    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Syngnathus_watermeyeri.png",
-    "imageCredit": "Tesk0002",
-    "imageLicense": "CC BY-SA 4.0 (also offered under GFDL 1.2+)",
-    "imageStatus": "needs_review",
-    "imageReviewedAt": "2026-12-28",
-    "imageIdentityStatus": "unconfirmed",
-    "imageNotes": "Wikimedia Commons image is captioned as the critically endangered estuarine pipefish Syngnathus watermeyeri, endemic to South Africa's south coast. The file is 1,175 × 479 px and licensed CC BY-SA 4.0. Display provisionally; verify the specimen visually."
-  },
-  "hippichthys-heptagonus": {
-    "imageUrl": "https://fishesofaustralia.net.au/images/image/HippichHeptagon2DinhDTran.jpg",
-    "imageSourceUrl": "https://fishesofaustralia.net.au/home/species/1532",
-    "imageCredit": "Dinh D. Tran, FiMSeA",
-    "imageLicense": "CC BY (as stated by Fishes of Australia)",
-    "imageStatus": "needs_review",
-    "imageReviewedAt": "2026-12-28",
-    "imageIdentityStatus": "unconfirmed",
-    "imageNotes": "Fishes of Australia labels the photograph as Hippichthys heptagonus and states CC BY Attribution. The page credits Dinh D. Tran, FiMSeA. The source does not specify a version in the displayed licence statement, so preserve the wording exactly and display provisionally."
   },
   "rhabdosargus-holubi": {
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Two_Oceans_Aquarium_-_2018-07-19_-_Andy_Mabbett_-_Rhabdosargus_holubi.jpg?width=900",
@@ -2549,16 +2509,6 @@
     "imageReviewedAt": "2026-12-28",
     "imageIdentityStatus": "unconfirmed",
     "imageNotes": "Wikimedia Commons file is a 640 × 480 direct photograph captioned Lithognathus lithognathus. The BOLD Systems source permission is marked 'No rights reserved'; Commons reviewer Morning Sunshine confirmed the file was available there under that stated permission on 12 July 2012. Retain the photographer's label as provisional."
-  },
-  "hippocampus-capensis": {
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hippocampus_capensis.jpg?width=900",
-    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Hippocampus_capensis.jpg",
-    "imageCredit": "Brian Gratwicke",
-    "imageLicense": "CC BY 2.0",
-    "imageStatus": "needs_review",
-    "imageReviewedAt": "2026-12-28",
-    "imageIdentityStatus": "unconfirmed",
-    "imageNotes": "Wikimedia Commons photograph is captioned Hippocampus capensis from Cape Town, South Africa, 5,184 × 3,456 px. FlickrreviewR confirmed CC BY 2.0. Display provisionally; preserve the photographer's label pending visual review."
   },
   "planiliza-subviridis": {
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/LizaSubviridisffish.asia.jpg?width=900",
@@ -2940,19 +2890,6 @@
     "imageTargetId": "datnioides-undecimradiatus",
     "imageTargetScientificName": "Datnioides undecimradiatus",
     "imageNotes": "Commons file is titled and described as Datnioides undecimradiatus. Photographer/uploader BEDO (Thailand); CC BY-SA 4.0. Original file is 640 × 426 px, so retain as a lower-resolution exact candidate pending live rendering and visual review."
-  },
-  "epinephelus-lanceolatus": {
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Epinephelus-lanceolatus.jpg?width=900",
-    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Epinephelus-lanceolatus.jpg",
-    "imageCredit": "Christo.j.brown",
-    "imageLicense": "CC0 1.0",
-    "imageStatus": "needs_review",
-    "imageReviewedAt": "2026-12-29",
-    "imageIdentityStatus": "unconfirmed",
-    "imageMatchType": "exact",
-    "imageTargetId": "epinephelus-lanceolatus",
-    "imageTargetScientificName": "Epinephelus lanceolatus",
-    "imageNotes": "Commons caption identifies an underwater Queensland grouper, Epinephelus lanceolatus. Creator dedicated the image under CC0 1.0. Exact-taxon candidate pending live rendering and visual review."
   },
   "megalops-atlanticus": {
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Atlantic_Tarpon_Megalops_Atlanticus_(251803267).jpeg?width=900",
