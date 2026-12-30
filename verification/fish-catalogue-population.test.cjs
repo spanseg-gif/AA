@@ -184,6 +184,19 @@ test('George Municipality aquarium fish status remains unresolved pending by-law
   assert.ok(legalExclusions.includes('George home aquarium fish: NOT CHECKED YET'), 'Legal register must retain George unresolved status');
 });
 
+test('Tshwane, Johannesburg and eThekwini municipal aquarium statuses remain evidence-based', () => {
+  for (const symbol of ['tshwaneMunicipalFishNote','johannesburgMunicipalFishNote','ethekwiniMunicipalFishNote']) {
+    assert.ok(catalogue.includes('const ' + symbol + ' ='), symbol + ' must be defined');
+    assert.ok(catalogue.includes(symbol), symbol + ' must be included in fish legal profiles');
+  }
+  assert.ok(catalogue.includes('LAN 1539 of 2017') && catalogue.includes('LAN 1457 of 2018'), 'Tshwane by-law and correction sources must be identified');
+  assert.ok(legalExclusions.includes('Tshwane home aquarium fish: NOT CHECKED YET'), 'Tshwane status must remain unresolved');
+  assert.ok(catalogue.includes('Section 118(3)') && catalogue.includes('Sections 139 and 144'), 'Johannesburg relevant controls must be identified');
+  assert.ok(legalExclusions.includes('Johannesburg municipal home keeping **NOT YET CHECKED**'), 'Johannesburg status must remain unresolved');
+  assert.ok(catalogue.includes('Public Health By-law PDF located on the municipal site is marked'), 'eThekwini public-participation draft must not be represented as enacted');
+  assert.ok(legalExclusions.includes('eThekwini home aquarium fish: NOT CHECKED YET'), 'eThekwini status must remain unresolved');
+});
+
 test('Northern Cape section 43 and Schedule 6 rules are applied to all active fish', () => {
   const schedule6Fish = [
     'Clarias batrachus','Ctenopharyngodon idella','Cyprinus carpio','Gambusia affinis',
