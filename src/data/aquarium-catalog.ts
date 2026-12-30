@@ -236,11 +236,11 @@ const fishRegisterEntries = canonicalFishRegister.split(/\r?\n/).flatMap(line =>
 // are not part of the active catalogue and must never be parsed as live entries.
 const fishRegisterUniqueIdCount = new Set(fishRegisterEntries.map(entry => entry.id)).size;
 const fishRegisterUniqueNameCount = new Set(fishRegisterEntries.map(entry => entry.commonName)).size;
-if (fishRegisterEntries.length !== 899
-  || fishRegisterUniqueIdCount !== 899
-  || fishRegisterUniqueNameCount !== 899) {
+if (fishRegisterEntries.length !== 900
+  || fishRegisterUniqueIdCount !== 900
+  || fishRegisterUniqueNameCount !== 900) {
   throw new Error(
-    'Fish register inventory failed validation: expected 899 unique canonical fish listings and common names; received '
+    'Fish register inventory failed validation: expected 900 unique canonical fish listings and common names; received '
     + fishRegisterEntries.length + ' entries, ' + fishRegisterUniqueIdCount
     + ' unique IDs and ' + fishRegisterUniqueNameCount + ' unique common names.'
   );

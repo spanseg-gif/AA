@@ -1389,6 +1389,8 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 
 - **Glowlight Danio** — *Danio choprae* · Danios · Freshwater · `danio-choprae`
 
+- **Green Neon Tetra** — *Paracheirodon simulans* · Tetras · Freshwater · `paracheirodon-simulans`
+
 ## Verification status
 
 - Source inventory and identity deduplication: Completed in GitHub source.
