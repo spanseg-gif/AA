@@ -61,6 +61,13 @@ test('public fish profiles hide internal research completion labels and show cur
   assert.match(app, /Freshwater has 815 assignments, Brackish has 126 habitat tags but 41 Brackish-primary fish across 13 populated groups, and Marine has 73 assignments/);
 });
 
+test('Limpopo live aquatic biota controls are shown without turning them into a home-possession ban', () => {
+  assert.ok(catalogue.includes('LIMPOPO — Home keeping: section 57(1)(c) does not list simple possession as a restricted activity'), 'Limpopo possession must be distinguished from buying and movement');
+  assert.ok(catalogue.includes('limpopoLiveAquaticBiotaNotice'), 'Limpopo transaction and release restrictions must be applied to fish profiles');
+  assert.ok(catalogue.includes('limpopoEnvironmentalManagementActSource'), 'The Limpopo Act must be included as a profile source');
+  assert.ok(legalExclusions.includes('The current species list was not located in the Gazette and official sources searched'), 'Unverified MEC exemptions must remain explicitly unresolved');
+});
+
 test('marine aquarium permit uncertainty and Annexure 10 size limits are visible in affected fish profiles', () => {
   const marineEntries = entries.filter(entry => entry.water.split(', ').includes('Marine'));
   assert.equal(marineEntries.length, 73, 'All Marine-tagged fish must be counted for the regulation 24 review');
