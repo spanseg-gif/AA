@@ -316,6 +316,15 @@ const ekurhuleniBylawsDirectorySource = {
   label: 'City of Ekurhuleni official by-laws directory — current Public Health By-law listing',
   url: 'https://www.ekurhuleni.gov.za/my-council/by-laws-policies/by-laws/',
 };
+const buffaloCityMunicipalFishNote = 'BUFFALO CITY — GREATER EAST LONDON: HOME AQUARIUM FISH NOT CHECKED YET. The Municipality’s own by-law index lists a separate By-Law Relating to Aquarium, Provincial Notice 93 of 2000 dated 3 April 2000, marked as a copy available and applying to Greater East London. The index legend marks older by-laws for review, but that does not itself repeal them. The text of PN 93/2000 and its current legal status have not yet been obtained and verified, so no home-keeping permission, permit requirement or ban can safely be stated. The 2010 Environmental Health By-law separately defines “animal” to include reptiles, indigenous animals and other wild or exotic animals, while its “pet” definition names domestic animals, birds and poultry but not fish. Its sections 20 and 24 may affect non-pet animal keeping in proclaimed townships, but do not replace the aquarium-specific by-law. Obtain written municipal confirmation and the full PN 93/2000 text before marking aquarium keeping as cleared. This does not replace national or provincial species restrictions.';
+const buffaloCityBylawsIndexSource = {
+  label: 'Buffalo City Metropolitan Municipality official by-law index — Aquarium By-law PN 93/2000, Greater East London',
+  url: 'https://www.buffalocity.gov.za/CM/uploads/documents/8953223440797.pdf',
+};
+const buffaloCityEnvironmentalHealthBylawSource = {
+  label: 'Buffalo City Environmental Health By-law, 2010 — Chapter 3, sections 19–25',
+  url: 'https://media.lawlibrary.org.za/media/legislation/273125/source_file/e41664da5e4af42b/2010-environmental-health.pdf',
+};
 const gautengLiveFishRulesNotice = 'GAUTENG — Home keeping: sections 79–81 of the Nature Conservation Ordinance 12 of 1983 do not create a general permit requirement to keep a lawfully sourced aquarium fish at home. Section 83 is a sourcing rule: do not receive or possess fish knowing, suspecting or lacking reasonable cause to believe it was caught lawfully; keep the seller receipt and source details, especially for wild-caught fish. Importing live fish into Gauteng requires a permit under section 81. Selling live freshwater fish requires a seller permit under section 80. Releasing live fish into waters requires a permit under section 79, except for returning a fish alive to the same waters where it was caught. No general within-Gauteng movement permit is stated in sections 79–83. Other species-specific and municipal rules may still apply.';
 const dffeImportAuthorisationSource = {
   label: 'DFFE import and export authorisation requirements — Animal Diseases Act and ornamental fish imports',
@@ -657,10 +666,10 @@ const registeredFishRecords: CanonicalCatalogueRecord[] = fishRegisterEntries.ma
   const provincialFreshwaterRulesNote = entry.waterTypes.includes('Freshwater') ? [kwaZuluNatalFishRulesNotice, mpumalangaFishRulesNotice, northWestFishRulesNotice].join(' ') : '';
   const isMarineOnlyFish = entry.waterTypes.includes('Marine') && !entry.waterTypes.includes('Freshwater') && !entry.waterTypes.includes('Brackish');
   const legalNoteText = (isMarineOnlyFish
-    ? [baseResearchProfile.southAfricaLegal, nationalVeterinaryImportNotice, marineOrnamentalImportNote, marineScopeNote, 'PROVINCIAL AND MUNICIPAL RULES — NOT YET CHECKED for this marine-only fish. Do not assume freshwater-specific provincial controls apply; confirm local home-keeping, movement and trade requirements separately.']
-    : [baseResearchProfile.southAfricaLegal, gautengLiveFishRulesNotice, freeStateFishRulesNotice, limpopoLiveAquaticBiotaNotice, provincialFreshwaterRulesNote, northernCapeNote, nationalCommonCarpNote, historicalNembaNote, easternCapeFishActivityNote, easternCapeSchedule1Note, westernCapeGeneralNote, westernCapeReleaseNote, westernCapeSchedule1Note, westernCapeTradeNote, ekurhuleniMunicipalFishNote, nationalVeterinaryImportNotice, freshwaterImportWhitelistNote, marineOrnamentalImportNote, brackishImportClassificationNote, marineScopeNote, minimumSizeNote]).filter(Boolean).join(' ');
+    ? [baseResearchProfile.southAfricaLegal, buffaloCityMunicipalFishNote, nationalVeterinaryImportNotice, marineOrnamentalImportNote, marineScopeNote, 'PROVINCIAL AND MUNICIPAL RULES — NOT YET CHECKED for this marine-only fish. Do not assume freshwater-specific provincial controls apply; confirm local home-keeping, movement and trade requirements separately.']
+    : [baseResearchProfile.southAfricaLegal, gautengLiveFishRulesNotice, freeStateFishRulesNotice, limpopoLiveAquaticBiotaNotice, provincialFreshwaterRulesNote, northernCapeNote, nationalCommonCarpNote, historicalNembaNote, easternCapeFishActivityNote, easternCapeSchedule1Note, westernCapeGeneralNote, westernCapeReleaseNote, westernCapeSchedule1Note, westernCapeTradeNote, ekurhuleniMunicipalFishNote, buffaloCityMunicipalFishNote, nationalVeterinaryImportNotice, freshwaterImportWhitelistNote, marineOrnamentalImportNote, brackishImportClassificationNote, marineScopeNote, minimumSizeNote]).filter(Boolean).join(' ');
   const legalSources = isMarineOnlyFish
-    ? [...baseResearchProfile.sources, dffeImportAuthorisationSource, ...(marineOrnamentalImportNote ? [dffeMarineOrnamentalImportGuideSource] : []), ...(marineScopeNote ? [marineRegulationsSource, dffeMarineAquariumPermitGuideSource] : [])]
+    ? [...baseResearchProfile.sources, buffaloCityBylawsIndexSource, buffaloCityEnvironmentalHealthBylawSource, dffeImportAuthorisationSource, ...(marineOrnamentalImportNote ? [dffeMarineOrnamentalImportGuideSource] : []), ...(marineScopeNote ? [marineRegulationsSource, dffeMarineAquariumPermitGuideSource] : [])]
     : [
     ...baseResearchProfile.sources,
     ...(!baseResearchProfile.sources.some(source => source.url === dffeImportAuthorisationSource.url) ? [dffeImportAuthorisationSource] : []),
@@ -679,6 +688,8 @@ const registeredFishRecords: CanonicalCatalogueRecord[] = fishRegisterEntries.ma
     ...(!baseResearchProfile.sources.some(source => source.url === ekurhuleniPublicHealthBylawSource.url) ? [ekurhuleniPublicHealthBylawSource] : []),
     ...(!baseResearchProfile.sources.some(source => source.url === ekurhuleniLivestockPolicySource.url) ? [ekurhuleniLivestockPolicySource] : []),
     ...(!baseResearchProfile.sources.some(source => source.url === ekurhuleniBylawsDirectorySource.url) ? [ekurhuleniBylawsDirectorySource] : []),
+    ...(!baseResearchProfile.sources.some(source => source.url === buffaloCityBylawsIndexSource.url) ? [buffaloCityBylawsIndexSource] : []),
+    ...(!baseResearchProfile.sources.some(source => source.url === buffaloCityEnvironmentalHealthBylawSource.url) ? [buffaloCityEnvironmentalHealthBylawSource] : []),
     ...(entry.id === 'cyprinus-carpio' && !baseResearchProfile.sources.some(source => source.url === nembaAlienAndInvasiveSpeciesListSource.url) ? [nembaAlienAndInvasiveSpeciesListSource] : []),
     ...(historicalNembaNote && !baseResearchProfile.sources.some(source => source.url === nembaAlienAndInvasiveSpeciesListSource.url) ? [nembaAlienAndInvasiveSpeciesListSource] : []),
     ...(historicalNembaNote && !baseResearchProfile.sources.some(source => source.url === sanbiAlienTaxaDatasetSource.url) ? [sanbiAlienTaxaDatasetSource] : []),
