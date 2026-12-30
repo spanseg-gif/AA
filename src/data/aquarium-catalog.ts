@@ -300,6 +300,19 @@ const freeStateNatureConservationRegulationsSource = {
   label: 'Free State Nature Conservation Regulations — regulation 12',
   url: 'https://invasives.org.za/wp-content/uploads/Ordinance-Free-State_Nature-Conservation-Regulations-1983.pdf',
 };
+const ekurhuleniMunicipalFishNote = 'EKURHULENI (INCLUDING GERMISTON) — HOME KEEPING: NOT CHECKED YET for aquarium fish kept on an erf in a proclaimed township. Public Health By-law sections 95 and 96(3) create an interpretation question: the “pet” definition lists domestic animals, reptiles, insects, birds and poultry but does not expressly name fish; “wild animal” is defined broadly, and section 96(3) restricts animals other than approved pets. The by-law does not say whether ordinary aquarium fish count as approved pets or provide a specific aquarium exemption. The City’s separate Policy for the Keeping of Livestock expressly excludes fish from its own “wild animal” definition, but that policy does not amend the Public Health By-law. Section 117 may add premises approval and enclosure requirements if a fish is treated as a wild animal. This is not proof of a blanket ban or permission. Obtain written City confirmation before assuming ordinary aquarium fish may be kept there.';
+const ekurhuleniPublicHealthBylawSource = {
+  label: 'City of Ekurhuleni Public Health By-laws — sections 95–96 and 117',
+  url: 'https://www.ekurhuleni.gov.za/wp-content/uploads/2023/06/01_PublicHealth.pdf',
+};
+const ekurhuleniLivestockPolicySource = {
+  label: 'City of Ekurhuleni Policy for the Keeping of Livestock — definition of wild animal',
+  url: 'https://www.ekurhuleni.gov.za/wp-content/uploads/2023/07/0303C_KeepingLivestock.pdf',
+};
+const ekurhuleniBylawsDirectorySource = {
+  label: 'City of Ekurhuleni official by-laws directory — current Public Health By-law listing',
+  url: 'https://www.ekurhuleni.gov.za/my-council/by-laws-policies/by-laws/',
+};
 const gautengLiveFishRulesNotice = 'GAUTENG — Home keeping: sections 79–81 of the Nature Conservation Ordinance 12 of 1983 do not create a general permit requirement to keep a lawfully sourced aquarium fish at home. Section 83 is a sourcing rule: do not receive or possess fish knowing, suspecting or lacking reasonable cause to believe it was caught lawfully; keep the seller receipt and source details, especially for wild-caught fish. Importing live fish into Gauteng requires a permit under section 81. Selling live freshwater fish requires a seller permit under section 80. Releasing live fish into waters requires a permit under section 79, except for returning a fish alive to the same waters where it was caught. No general within-Gauteng movement permit is stated in sections 79–83. Other species-specific and municipal rules may still apply.';
 const dffeImportAuthorisationSource = {
   label: 'DFFE import and export authorisation requirements — Animal Diseases Act and ornamental fish imports',
@@ -635,7 +648,7 @@ const registeredFishRecords: CanonicalCatalogueRecord[] = fishRegisterEntries.ma
         ? 'HISTORICAL NEMBA NOTE — FLAGFISH: Jordanella floridae appeared in the 2016 prohibited freshwater-fish list. The 2020 NEMBA lists replaced and repealed the 2016 lists and do not include this species. Do not apply the old prohibition as a current national NEMBA rule; provincial rules still need checking.'
         : '';
   const provincialFreshwaterRulesNote = entry.waterTypes.includes('Freshwater') ? [kwaZuluNatalFishRulesNotice, mpumalangaFishRulesNotice, northWestFishRulesNotice].join(' ') : '';
-  const legalNoteText = [baseResearchProfile.southAfricaLegal, gautengLiveFishRulesNotice, freeStateFishRulesNotice, limpopoLiveAquaticBiotaNotice, provincialFreshwaterRulesNote, northernCapeNote, nationalCommonCarpNote, historicalNembaNote, easternCapeFishActivityNote, easternCapeSchedule1Note, westernCapeGeneralNote, westernCapeReleaseNote, westernCapeSchedule1Note, westernCapeTradeNote, nationalVeterinaryImportNotice, freshwaterImportWhitelistNote, marineOrnamentalImportNote, brackishImportClassificationNote, marineScopeNote, minimumSizeNote].filter(Boolean).join(' ');
+  const legalNoteText = [baseResearchProfile.southAfricaLegal, gautengLiveFishRulesNotice, freeStateFishRulesNotice, limpopoLiveAquaticBiotaNotice, provincialFreshwaterRulesNote, northernCapeNote, nationalCommonCarpNote, historicalNembaNote, easternCapeFishActivityNote, easternCapeSchedule1Note, westernCapeGeneralNote, westernCapeReleaseNote, westernCapeSchedule1Note, westernCapeTradeNote, ekurhuleniMunicipalFishNote, nationalVeterinaryImportNotice, freshwaterImportWhitelistNote, marineOrnamentalImportNote, brackishImportClassificationNote, marineScopeNote, minimumSizeNote].filter(Boolean).join(' ');
   const legalSources = [
     ...baseResearchProfile.sources,
     ...(!baseResearchProfile.sources.some(source => source.url === dffeImportAuthorisationSource.url) ? [dffeImportAuthorisationSource] : []),
@@ -651,6 +664,9 @@ const registeredFishRecords: CanonicalCatalogueRecord[] = fishRegisterEntries.ma
     ...(!baseResearchProfile.sources.some(source => source.url === limpopoEnvironmentalManagementActSource.url) ? [limpopoEnvironmentalManagementActSource] : []),
     ...(!baseResearchProfile.sources.some(source => source.url === northernCapeNatureConservationActSource.url) ? [northernCapeNatureConservationActSource] : []),
     ...(!baseResearchProfile.sources.some(source => source.url === westernCapeNatureConservationOrdinanceSource.url) ? [westernCapeNatureConservationOrdinanceSource] : []),
+    ...(!baseResearchProfile.sources.some(source => source.url === ekurhuleniPublicHealthBylawSource.url) ? [ekurhuleniPublicHealthBylawSource] : []),
+    ...(!baseResearchProfile.sources.some(source => source.url === ekurhuleniLivestockPolicySource.url) ? [ekurhuleniLivestockPolicySource] : []),
+    ...(!baseResearchProfile.sources.some(source => source.url === ekurhuleniBylawsDirectorySource.url) ? [ekurhuleniBylawsDirectorySource] : []),
     ...(entry.id === 'cyprinus-carpio' && !baseResearchProfile.sources.some(source => source.url === nembaAlienAndInvasiveSpeciesListSource.url) ? [nembaAlienAndInvasiveSpeciesListSource] : []),
     ...(historicalNembaNote && !baseResearchProfile.sources.some(source => source.url === nembaAlienAndInvasiveSpeciesListSource.url) ? [nembaAlienAndInvasiveSpeciesListSource] : []),
     ...(historicalNembaNote && !baseResearchProfile.sources.some(source => source.url === sanbiAlienTaxaDatasetSource.url) ? [sanbiAlienTaxaDatasetSource] : []),

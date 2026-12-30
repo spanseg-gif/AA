@@ -2035,3 +2035,11 @@ Catalogue entries 151–180 have undergone an initial Feeding evidence inventory
 - Matched nine plant source records to Schedule 10: four *Azolla* taxa, *Egeria densa*, *Myriophyllum aquaticum*, *Salvinia molesta*, *Pistia stratiotes* and *Pontederia crassipes* (listed in the Act as *Eichhornia crassipes*). Their source records now state the section 68(1) permit requirement for possession, sale, purchase, donation/receipt, conveyance, provincial import, cultivation and placing in waters.
 - Sections 62–64 of the Mpumalanga Act separately cover placing/releasing live fish in waters, sale of live freshwater fish and importing live fish into the Province. Section 66 concerns fish believed to have been caught unlawfully; it is not phrased as a blanket home-possession ban for lawfully sourced aquarium fish.
 - Schedule 6's “all exotic species of crustacean” entry conflicts with the Act's definition of “exotic animal” as a live vertebrate excluding fish, while section 35 applies to Schedule 7 invertebrates only. Crustacean home-keeping status remains **NOT CHECKED YET** pending written provincial interpretation; no categorical permit warning has been invented.
+
+
+## Ekurhuleni / Germiston municipal fish warning — 30 December 2026
+
+- Added an Ekurhuleni-specific **HOME KEEPING: NOT CHECKED YET** warning to every fish profile for residential erven in proclaimed townships.
+- The warning explains that the Public Health By-law's pet definition does not expressly name fish, its wild-animal wording is broad, and section 96(3) restricts animals other than approved pets. The separate livestock policy excludes fish from its own wild-animal definition but does not amend the by-law.
+- No blanket ban or automatic permission is inferred. Written City confirmation remains necessary.
+- Added regression checks and the official Public Health By-law, livestock policy and municipal by-law directory references.

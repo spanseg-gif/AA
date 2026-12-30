@@ -1605,4 +1605,10 @@ test('South African possession and cultivation exclusions stay out of the active
     assert.match(record, /Section 68\(1\) requires a permit to possess/);
   }
 
+  assert.ok(catalogue.includes('const ekurhuleniMunicipalFishNote ='), 'Ekurhuleni municipal aquarium-fish warning must be defined');
+  assert.match(catalogue, /const legalNoteText = \[[^\]]*ekurhuleniMunicipalFishNote/s, 'Ekurhuleni municipal warning must be included in every fish legal profile');
+  assert.ok(catalogue.includes('EKURHULENI (INCLUDING GERMISTON) — HOME KEEPING: NOT CHECKED YET'));
+  assert.ok(catalogue.includes('0303C_KeepingLivestock.pdf') && catalogue.includes('01_PublicHealth.pdf'), 'Both Ekurhuleni municipal sources must accompany the warning');
+  assert.ok(legalExclusions.includes("The fish profile's regional legal notice now carries an Ekurhuleni-specific **NOT CHECKED YET** warning"), 'The legal register must match the fish-profile implementation');
+
 });
