@@ -61,6 +61,14 @@ test('public fish profiles hide internal research completion labels and show cur
   assert.match(app, /Freshwater has 815 assignments, Brackish has 126 habitat tags but 41 Brackish-primary fish across 13 populated groups, and Marine has 73 assignments/);
 });
 
+test('current CITES fish appendices match only the active Zebra Pleco record', () => {
+  const citesFishMatches = entries.filter(entry => entry.scientificName === 'Hypancistrus zebra');
+  assert.deepEqual(citesFishMatches.map(entry => entry.id), ['hypancistrus-zebra']);
+  assert.ok(data.includes('CITES Appendix II, annotation A20'), 'Zebra Pleco must show current CITES Appendix II annotation A20');
+  assert.ok(legalExclusions.includes('One active AA fish matched'), 'CITES fish audit must record the exact match count');
+  assert.ok(legalExclusions.includes('valid from **5 March 2026**'), 'CITES review must identify the current appendices version');
+});
+
 test('Limpopo live aquatic biota controls are shown without turning them into a home-possession ban', () => {
   assert.ok(catalogue.includes('LIMPOPO — Home keeping: section 57(1)(c) does not list simple possession as a restricted activity'), 'Limpopo possession must be distinguished from buying and movement');
   assert.ok(catalogue.includes('limpopoLiveAquaticBiotaNotice'), 'Limpopo transaction and release restrictions must be applied to fish profiles');
