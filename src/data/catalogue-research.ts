@@ -2794,6 +2794,41 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = [
     reviewedOn: '2026-12-30',
     status: 'Research candidate — not verified for stocking advice'
   },
+  {
+    id: 'za-marine-cerithium-echinatum',
+    commonName: 'Spinose Cerith',
+    scientificName: 'Cerithium echinatum',
+    category: 'Snails and molluscs',
+    subcategory: 'Sand and detritus snails',
+    waterTypes: ['Marine'],
+    aliases: ['Prickly Horn Snail', 'Spiny Cerith', 'Tower Cerith', 'Cerithium mutatum', 'Cerithium rubus', 'Cerithium tuberculiferum', 'Cerithium album', 'Murex serratus', 'Cerithium adansonii'],
+    summary: 'A large Indo-Pacific cerith snail recorded from algae-covered rock, reef flats and shallow reef habitats. Aquarium literature describes it as an algae and diatom grazer, but also notes that it is rarely encountered in the home-aquarium trade.',
+    caution: 'Research-only candidate; not verified for routine aquarium stocking. SeaLifeBase reports a maximum shell length around 8 cm and a benthic depth range of about 10–30 m. It is described from algae-covered rock and reef flats. Saltcorner notes that it is rarely seen in the aquarium trade and may be collected more often for its shell; its suggested aquarium care is partly extrapolated from another Cerithium species and must not be treated as validated species-specific husbandry. Do not assign a fixed tank size or feeding frequency. MLRA Regulation 55(1) permit hold remains; home keeping/possession is NOT CHECKED YET pending written DFFE clarification.',
+    sourceUrl: 'https://www.gbif.org/taxon/SZ6D',
+    batch: 77,
+    references: [
+      'https://www.gbif.org/taxon/SZ6D',
+      'https://science.mnhn.fr/taxon/species/cerithium/echinatum',
+      'https://www.sealifebase.ca/summary/86847',
+      'https://www.sealifebase.org/Nomenclature/SynonymsList.php?GenusName=Cerithium&ID=86847&SpeciesName=echinatum&SynCode=92987',
+      'https://www.saltcorner.com/AquariumLibrary/browsespecies.php?CritterID=3852',
+      'https://repository.si.edu/bitstream/handle/10088/5554/SCtZ-0510-Lo_res.pdf?isAllowed=y&sequence=1',
+      'https://www.dffe.gov.za/sites/default/files/legislations/nemba_invasivespecieslist_g43726gon1003.pdf',
+      'https://www.dffe.gov.za/sites/default/files/legislations/mlra_regulations_gnr1111.pdf',
+      'https://www.dffe.gov.za/sites/default/files/legislations/nemba_tops.listofmarinespecies_g40875gon476.pdf',
+      'https://cites.org/eng/app/appendices.php'
+    ],
+    researchNotes: [
+      'GBIF recognises Cerithium echinatum Lamarck, 1822 as an accepted species and lists synonym combinations including Cerithium mutatum, C. adansonii, C. album, C. rubus, C. tuberculiferum and Murex serratus. SeaLifeBase lists C. mutatum, C. rubus and C. tuberculiferum as synonyms. The current AA canonical catalogue and research-candidate source were checked for the accepted name and aliases before insertion; no exact-name or alias collision was found.',
+      'SeaLifeBase reports a benthic marine species in the Indo-Pacific, with a depth range of approximately 10–30 m and maximum shell length around 8 cm. Habitat records include algae-covered rock and coral reef flats. Smithsonian research on the genus supports the taxonomic synonymy of C. mutatum with C. echinatum.',
+      'Saltcorner describes the species as an algae and diatom grazer but notes it is rarely seen in the home aquarium trade and is probably more commonly collected for its shell. Its suggested temperature guidance is partly borrowed from Cerithium atratum, so it is not adopted as a validated species-specific range.',
+      'No fixed minimum aquarium volume or feeding frequency is assigned. The species should not be presented as a proven beginner clean-up-crew animal or as routinely available to aquarists.',
+      'Pre-add legal screen: checked the AA prohibited/excluded register and compared the accepted name and recorded synonyms with NEMBA List 10, MLRA Regulations Annexure 9, Marine TOPS Notice 476/2017 and CITES Appendices valid from 5 March 2026. No exact accepted-name/synonym match or applicable Cerithiidae/Cerithium higher-taxon match was identified in the schedules reviewed. This is a narrow schedule comparison, not blanket legal clearance; SeaLifeBase reports IUCN status Not Evaluated.',
+      'Marine molluscs remain subject to the MLRA Regulation 55(1) permit hold. Home keeping/possession is NOT CHECKED YET pending written DFFE clarification for imported, retailer-sourced and captive-bred specimens. Collection, import, domestic trade, provincial movement and municipal rules require separate checks.'
+    ],
+    reviewedOn: '2026-12-30',
+    status: 'Research candidate — not verified for stocking advice'
+  },
   ].map(candidate => {
   const existingCaution = candidate.caution || '';
   const limpopoNote = /LIMPOPO/i.test(existingCaution)
