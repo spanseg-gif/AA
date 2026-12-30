@@ -1789,3 +1789,12 @@ The app's fish-subcategory navigation now derives visible groups from actual wat
 The initial 16-goby-only correction was expanded into a full classification pass across all 44 Brackish-primary fish. Every record now has a populated, evidence-based fish subcategory; there are no remaining fish under `Other brackish fish`. Counts: Gobies 16; Archerfish 1; Scats and monos 2; Pipefish and seahorses 4; Blennies and klipfish 4; Killifish 1; Halfbeaks 1; Mullets 2; Catfish 2; Toadfish 1; Flatheads and flounders 2; Groupers 1; Grunters 1; Seabreams 5; Waspfish 1. Total: 44. The empty Puffers and Other brackish fish categories have been removed from the Brackish fish taxonomy. The UI filters fish subcategories against currently visible records, so empty static fish categories do not render and newly populated categories can appear when records are assigned. The earlier 16-goby correction is superseded by this complete 44-record classification.
 
 **Implementation status:** active inventory and taxonomy edits committed to `main`; automated deployment and live mobile rendering verification are pending. No fish identities or water-type assignments were added or removed in this category-only pass.
+
+
+## Brackish directory taxonomy correction — final verification — 30 December 2026
+
+- **Status: Completed & verified.** The user's visual confirmation establishes that the updated Brackish Water directory and subcategory layout are visible in the published app.
+- GitHub Actions workflow [#52698269443](https://github.com/spanseg-gif/AA/actions/runs/52698269443) completed successfully on commit `7a57fe8aac7beb4f98f8d62b0b69d3821a2ee964`.
+- The workflow passed safe regression tests, TypeScript checking, production build, Pages artifact upload, GitHub Pages publication, live-site/deployed-commit/bundle checks, and Chromium launch/render verification.
+- Brackish-primary directory remains 44 fish across 15 populated subcategories. The 120 Brackish habitat tags are a broader overlapping membership count, not the Brackish-primary directory count.
+- No fish identities or water-type assignments were changed in this category-only correction. No images were added, replaced or cleared.
