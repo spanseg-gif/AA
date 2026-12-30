@@ -230,10 +230,10 @@ const fishRegisterEntries = canonicalFishRegister.split(/\r?\n/).flatMap(line =>
 });
 // Historical batch notes and prior inventory snapshots elsewhere in the document
 // are not part of the active catalogue and must never be parsed as live entries.
-if (fishRegisterEntries.length !== 866
+if (fishRegisterEntries.length !== 857
   || new Set(fishRegisterEntries.map(entry => entry.id)).size !== 866
   || new Set(fishRegisterEntries.map(entry => entry.commonName)).size !== 866) {
-  throw new Error('Fish register inventory failed validation: expected 866 unique canonical fish listings and common names.');
+  throw new Error('Fish register inventory failed validation: expected 857 unique canonical fish listings and common names.');
 }
 
 // The GitHub fish register is the authoritative publication inventory.
@@ -252,7 +252,6 @@ const registeredFishAliasOverrides: Record<string, string[]> = {
   'datnioides-campbelli': ['New Guinea Datnoid', 'Irian Tigerfish', 'Papua Tigerfish'],
   'datnioides-microlepis': ['Finescale Tigerfish', 'Indonesian Tigerfish', 'Datnoid'],
   'datnioides-undecimradiatus': ['Mekong Tigerfish', 'Coius undecimradiatus'],
-  'epinephelus-lanceolatus': ['Queensland Grouper', 'Brindlebass'],
   'megalops-atlanticus': ['Tarpon', 'Grand-écaille'],
   'omobranchus-zebra': ['Zebra Oyster-blenny'],
   'platycephalus-indicus': ['Indian Flathead'],
@@ -516,6 +515,33 @@ const plantRecords: CanonicalCatalogueRecord[] = [...FRESHWATER_PLANT_BATCH_01, 
   // or emersed growth, not reliable permanent submerged aquarium culture.
   .filter(record => ![
     // Pond, wetland-margin or emergent-only plants without established aquarium use.
+    // NEMBA invasive aquatic plants: aquarium cultivation is a restricted activity.
+    'azolla-caroliniana',
+    'azolla-filiculoides',
+    'azolla-mexicana',
+    'azolla-pinnata',
+    'salvinia-auriculata',
+    'salvinia-cucullata',
+    'salvinia-cucullata-var',
+    'salvinia-minima',
+    'salvinia-molesta',
+    'salvinia-natans',
+    'salvinia-oblongifolia',
+    'salvinia-rotundifolia',
+    'cabomba-caroliniana',
+    'egeria-densa',
+    'eichhornia-crassipes',
+    'elodea-canadensis',
+    'helanthium-tenellum',
+    'hydrilla-verticillata',
+    'myriophyllum-aquaticum',
+    'myriophyllum-spicatum',
+    'nuphar-lutea',
+    'nymphaea-mexicana',
+    'nymphoides-peltata',
+    'pistia-stratiotes',
+    'pontederia-cordata',
+    'sagittaria-platyphylla',
     'aponogeton-distachyos',
     'samolus-valerandi',
     'cyperus-papyrus',
