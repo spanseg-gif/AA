@@ -84,6 +84,18 @@ These records are also withheld, but are **not individually asserted to be prohi
 - NEMBA marine threatened/protected species list, Government Gazette 40875 (30 May 2017): https://www.dffe.gov.za/sites/default/files/legislations/nemba_tops.listofmarinespecies_g40875gon476.pdf
 - DFFE TOPS permit guidance: https://www.dffe.gov.za/bc_permit_tops
 
+### Provincial legislation consulted
+
+- Eastern Cape Environmental Conservation Act 13 of 2003 (Schedule 1 fish, sections 103, 108–110, Schedule 6): https://docs.eclegislature.gov.za/documents/provincial_acts/Eastern_Cape_Environmental_Conservation_Act.pdf
+- Gauteng / North West Nature Conservation Ordinance 12 of 1983 (fish provisions and Schedule 10): https://cer.org.za/wp-content/uploads/2016/03/12-83-Nature-Conservation-Ordinance.pdf
+- Mpumalanga Nature Conservation Act 10 of 1998 (fish provisions and Schedule 10): https://media.lawlibrary.org.za/media/legislation/2717/source_file/bb937bedfbf1d1a9/1998-10.pdf
+- Free State Nature Conservation Ordinance 8 of 1969 (sections 28–29 and Schedule 5): https://cer.org.za/wp-content/uploads/2016/03/8-of-1969-Nature-Conservation-Ordinance-Free-State.pdf
+- Limpopo Environmental Management Act 7 of 2003 (section 57 and Schedule 9): https://media.lawlibrary.org.za/media/legislation/3004/source_file/998a42d2e3154527/2003-7.pdf
+- KwaZulu-Natal Nature Conservation Ordinance 15 of 1974 (sections 139, 151 and 213C / Schedule 12A): https://sherloc.unodc.org/cld/en/legislation/zaf/nature_conservation_ordinance_15_of_1974_kwazulu-natal_province_/chapter_ix/chapter_ix.html and https://sherloc.unodc.org/cld/zh/legislation/zaf/nature_conservation_ordinance_15_of_1974_kwazulu-natal_province_/chapter_xii/chapter_xii.html
+- Western Cape Nature and Environmental Conservation Ordinance 19 of 1974 (fish-specific provisions): https://d7.westerncape.gov.za/eadp/sites/eadp.westerncape.gov.za/files/atoms/files/Nature_and_Environmental_Conservation_Ordinance_And_Regulations%2C_1974.pdf
+- Northern Cape Nature Conservation Act 9 of 2009 (sections 43–48 and Schedule 6): https://media.lawlibrary.org.za/media/legislation/2656/source_file/dba9d6cdaf95a533/2009-9.pdf
+- City of Ekurhuleni Public Health By-laws and Police Services By-laws (municipal animal-keeping controls): https://www.ekurhuleni.gov.za/wp-content/uploads/2023/06/01_PublicHealth.pdf and https://www.ekurhuleni.gov.za/wp-content/uploads/2026/09/01_PoliceServicesByLaws.pdf
+
 ## Provincial possession versus trade restrictions
 
 The user’s rule is to remove species where ordinary possession is prohibited, but retain species where the law restricts only buying, selling, transport or release.
@@ -145,7 +157,7 @@ The North West Nature Conservation Ordinance 12 of 1983 has the same Schedule 10
 
 ## Municipal rules and unresolved provincial work
 
-The City of Ekurhuleni’s Public Health By-laws include controls on keeping wild animals and requirements for premises/approval in certain circumstances. The text reviewed does not establish a blanket ban on ordinary aquarium fish in Germiston, so no such ban has been inferred. Municipal rules must be checked by municipality and by the species/organism concerned.
+The City of Ekurhuleni’s Public Health By-laws and Police Services By-laws contain controls for animal keeping and certain wild or dangerous animals. The City’s Keeping Livestock policy defines “wild animal” as excluding fish. The reviewed municipal texts do not establish a blanket ban on ordinary aquarium fish in Germiston, so no such ban has been inferred. The axolotl example is an amphibian, not a fish or plant, and is outside AA’s catalogue scope; its exact local legal status has not been verified here. Municipal rules must be checked by municipality and by the species/organism concerned.
 
 The exact current Limpopo exemption list under section 57 and any later provincial notices still require species-by-species verification. The KwaZulu-Natal Schedule 12A fish entries were checked against the current AA fish register; no active AA fish record matched the listed fish taxa in that schedule. This review also does not certify every remaining species against all municipal by-laws, CITES listings, import conditions or permit-specific requirements. The catalogue must not be labelled universally permit-free or legally cleared until those checks are completed. The Eastern Cape fish remain in the catalogue with individual permit warnings, as requested. Nationally restricted aquatic plants remain excluded; provincial permit-only Salvinia records are retained with Eastern Cape and, where applicable, Free State/Gauteng/Mpumalanga/North West/Limpopo notes.
 
