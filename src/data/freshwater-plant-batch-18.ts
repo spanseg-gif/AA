@@ -1,14 +1,14 @@
 import type { PlantCatalogueRecord } from './plant-catalogue';
 
-const legal = 'PRECAUTIONARY LEGAL HOLD — these non-indigenous taxa were checked by accepted name and genus against the searchable text of the official 2020 NEMBA Alien and Invasive Species Lists; no match was found. Absence from the lists is not permission. Notice 2 only exempts qualifying alien species legally introduced before commencement, or later imports risk-assessed, authorised and entered in SANBI’s legal-import register. No specimen-specific evidence of either route is recorded. Do not imply lawful import, possession, growing, propagation, movement, purchase or sale. Confirm permit/exemption evidence and phytosanitary requirements first.';
-
-const record = (p: Omit<PlantCatalogueRecord,'batch'|'status'|'evidenceLevel'|'imageStatus'|'waterTypes'>): PlantCatalogueRecord => ({
- ...p, batch:18, status:'Research preview — not yet a completed care profile',
- evidenceLevel:'Moderate', imageStatus:'Not cleared — no image displayed', waterTypes:['Freshwater'],
- regulatoryFlag:'PRECAUTIONARY LEGAL HOLD — permit/exemption evidence not established.'
-});
-
-export const FRESHWATER_PLANT_BATCH_18: PlantCatalogueRecord[] = [
- record({id:'limnophila-aquatica',commonName:'Giant Ambulia',scientificName:'Limnophila aquatica (Roxb.) Alston',aliases:['Cyrilla aquatica Roxb.','Diceros aquaticus (Roxb.) Moon','Limnophila racemosa Benth.','Ambulia racemosa'],subcategory:'Stem plants',summary:'A fast-growing South Asian stem plant with finely divided foliage; grows tall and bushy under suitable conditions.',care:{growthForm:'Stem plant',placement:'Background; plant stems in a group with room for side shoots',growthRate:'Fast',lightDemand:'Medium',co2Demand:'Low (Tropica rating)',typicalHeight:'About 25–50 cm',plantingOrAttachment:'Plant stems separately in nutrient-supportive substrate.',propagation:'Trim and replant healthy stem tops; side shoots may also develop.',notes:['Tropica describes fast growth and 25–50 cm stems.','Kew accepts Limnophila aquatica (Roxb.) Alston; a different authority citation, Limnophila aquatica (Willd.) Santapau, is treated as a synonym of L. polystachya. Keep that homonym distinction.']},evidenceUrl:'https://tropica.com/products/limnophila-aquatica-046',evidenceLabel:'Tropica aquarium profile and Kew Plants of the World Online taxonomic records.',southAfricaRegulatoryReview:legal+' Kew accepts Limnophila aquatica (Roxb.) Alston; recorded synonyms include Cyrilla aquatica and Diceros aquaticus.'}),
- record({id:'pogostemon-stellatus',commonName:'Pogostemon Stellatus',scientificName:'Pogostemon stellatus (Lour.) Kuntze',aliases:['Pogostemon stellata'],subcategory:'Stem plants',summary:'A demanding Asian and northern Australian stem plant requiring strong light and added CO₂ for reliable aquarium growth.',care:{growthForm:'Stem plant',placement:'Background',growthRate:'Medium',lightDemand:'High',co2Demand:'High',typicalHeight:'About 15–30+ cm',plantingOrAttachment:'Plant stems individually in nutrient-rich substrate and allow room for whorled foliage.',propagation:'Stem cuttings; replant healthy tops.',notes:['Tropica rates it advanced and describes strong light and CO₂ requirements.','Kew POWO accepts Pogostemon stellatus (Lour.) Kuntze.']},evidenceUrl:'https://tropica.com/products/pogostemon-stellatus',evidenceLabel:'Tropica aquarium profile and Kew Plants of the World Online taxonomic record.',southAfricaRegulatoryReview:legal+' Kew accepts Pogostemon stellatus (Lour.) Kuntze; native range tropical/subtropical Asia to northern Australia.'}),
-];
+/**
+ * Batch 18 intake audit: all four proposed taxa were already present in earlier
+ * freshwater plant batches. Keep this exported batch empty so the canonical
+ * catalogue cannot duplicate those existing plant records.
+ *
+ * Existing records retained in their original batches:
+ * - Bacopa australis — Batch 10
+ * - Limnophila aquatica — Batch 15
+ * - Pogostemon stellatus — Batch 10
+ * - Aponogeton boivinianus — Batch 09
+ */
+export const FRESHWATER_PLANT_BATCH_18: PlantCatalogueRecord[] = [];
