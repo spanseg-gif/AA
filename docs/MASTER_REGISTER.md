@@ -2108,3 +2108,11 @@ Catalogue entries 151–180 have undergone an initial Feeding evidence inventory
 - **Limpopo plant-profile implementation (30 December 2026):** the section 57(1)(c) species-list warning now appears on all 340 freshwater/brackish plant records, and distinguishes that species list from section 102 person-specific exemptions. The exact species list remains unlocated, so import, internal movement and transactions remain NOT YET CHECKED pending exact-taxonomy matching.
 
 - **Marine ornamental fish batch 01 legal screen (30 December 2026):** 15 Marine-only research-scaffold profiles are now included in the 871-fish canonical inventory (88 Marine-tagged records total). The 15 have no exact CITES, NEMBA List 7, marine TOPS 2017, MLRA Annexure 9 or Annexure 10 match. MLRA Regulation 24(1)(a) leaves ordinary home keeping NOT YET CHECKED pending DFFE clarification. Imports require DFFE marine ornamental authorisation plus a veterinary import permit. Their catalogue presence is not legal clearance or an acquisition recommendation.
+
+
+## Limpopo section 57 species-exemption Gazette recheck — 30 December 2026
+
+- Checked the official CoGHSTA 2025/2026 Gazette index: Gazette 3816 dated 20 May 2026 is listed, but its File field is blank and no downloadable issue is exposed there.
+- Retrieved Gazette 3811 dated 7 May 2026 separately; it is a Musina valuation-roll notice, not the missing 3816 issue and not an aquatic-biota exemption list.
+- The exact MEC species exemption list under Limpopo Environmental Management Act section 57(1)(c) remains NOT LOCATED / NOT CHECKED YET. Do not mark fish transactions or movement exempt without the actual Gazette notice and exact species match. Home possession remains a separate question under section 57(1)(c).
+- Sources: official CoGHSTA Gazette index and GPW archive; detailed audit note in docs/SA_AQUARIUM_LEGAL_EXCLUSIONS.md.
