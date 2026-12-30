@@ -304,7 +304,6 @@ Updated application source: `src/data/brackish-fish-research-batch-08.ts`. All t
    - Resident salt-marsh/tidal-creek killifish with occasional freshwater use. Intertidal behaviour and population-specific aerial egg incubation make it unsuitable for routine community recommendations.
 6. **Hogchoker** — *Trinectes maculatus* (trinectes-maculatus)
    - Western Atlantic coastal/estuarine flatfish that enters freshwater and migrates downstream to spawn. Benthic invertebrate feeder requiring soft substrate; routine community stocking not recommended.
-7. **Gulf Pipefish** — *Syngnathus scovelli* (syngnathus-scovelli)
    - Western Atlantic bay/estuary pipefish among vegetation; male broods embryos in a tail pouch. Specialised feeding and incomplete captive husbandry; No for ordinary community aquariums.
 8. **Sheepshead Minnow** — *Cyprinodon variegatus* (cyprinodon-variegatus)
    - Euryhaline coastal pupfish of estuaries, salt marshes and lagoons; captive maintenance and breeding reported. Conditional species-focused housing because breeding males can be territorial.
@@ -422,7 +421,7 @@ Freshwater-primary placement was removed from Cape moony, Southern mullet and Ri
 14. Wrestling Halfbeak — *Dermogenys pusilla*; freshwater surface fish with occasional semi-brackish occurrence; Freshwater primary.
 15. Flagfish — *Jordanella floridae*; freshwater pupfish that may enter brackish water; Freshwater primary.
 
-**Classification outcome:** 13 of the 15 are Freshwater-primary and retain Brackish as a secondary habitat tag; only Banded Lampeye and Black Bream are Brackish-primary. This follows the Freshwater-first rule rather than treating every euryhaline fish as a Brackish listing. New inventory: **866 unique fish**, **820 Freshwater**, **135 Brackish habitat tags**, **78 Marine assignments** (overlapping), and **46 Brackish-primary directory fish**. The new freshwater taxonomy labels include Gudgeons, Halfbeaks, Pipefish and seahorses, and Hardyheads and silversides. No images were added or cleared. Large, venomous, short-lived or specialist species are not routine stocking recommendations.
+**Classification outcome:** 13 of the 15 are Freshwater-primary and retain Brackish as a secondary habitat tag; only Banded Lampeye and Black Bream are Brackish-primary. This follows the Freshwater-first rule rather than treating every euryhaline fish as a Brackish listing. New inventory: **857 unique fish**, **816 Freshwater**, **126 Brackish habitat tags**, **73 Marine assignments** (overlapping), and **41 Brackish-primary directory fish**. The new freshwater taxonomy labels include Gudgeons, Halfbeaks, and Hardyheads and silversides. No images were added or cleared. Large, venomous, short-lived or specialist species are not routine stocking recommendations.
 
 
 ## Batch 18 final verification note — 30 December 2026
