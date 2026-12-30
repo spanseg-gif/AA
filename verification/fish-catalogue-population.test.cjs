@@ -458,8 +458,8 @@ test('Corydoras adult size is shown once and never repeated in physical-characte
 
 
 test('Corydoradinae beginner feeding guidance appears once under Feeding, not Health cautions', () => {
-  assert.match(app, /6: categoryNumber === 6 && profile\.dietAndHealth\.startsWith\('Beginner food suggestions only'\) \? \[\['Feeding guidance', profile\.dietAndHealth\.replace/);
-  assert.match(app, /10: profile\.dietAndHealth\.startsWith\('Beginner food suggestions only'\) \? \[\] : \[\['Health, handling and husbandry cautions', profile\.dietAndHealth\]\]/);
+  assert.match(app, /6: categoryNumber === 6 && legacyFeedingText \? \[\['Feeding guidance', legacyFeedingText\]\] : \[\]/);
+  assert.match(app, /10: categoryNumber === 10 && legacyHealthText \? \[\['Health, handling and husbandry cautions', legacyHealthText\]\] : \[\]/);
   assert.match(app, /<ul className="fish-profile-bullets">\{readableParts\(field\.value\)\.map/);
   assert.match(data, /Beginner food suggestions only: offer appropriately sized sinking prepared foods as a staple, with suitable small live or frozen invertebrate foods for variety\. These are food types, not required products or brands\. Ensure every fish gets food/);
 });
@@ -653,7 +653,7 @@ test('expanded fish profiles render readable one-answer-per-entry blocks without
   assert.ok(data.includes('const retainedBaseNotes = (base.appliedResearchNotes || [])') && data.includes(".filter(note => note.section !== '4. Water parameters')"), 'Species-specific water values must not be mixed with generic group placeholders');
   assert.ok(app.includes('Ideal breeding temperature|Breeding temperature|Spawning temperature'), 'Breeding-temperature values must share the Water temperature heading');
   assert.ok(data.includes("if (review.aquariumSize) appendSection('3. Aquarium size and environment', ['Species-specific aquarium size: '+review.aquariumSize])"), 'Species-specific aquarium guidance must be placed in the aquarium category');
-  assert.ok(app.includes("categoryNumber === 6 && profile.dietAndHealth.startsWith('Beginner food suggestions only')"), 'Generic diet summaries must not repeat detailed feeding guidance');
+  assert.ok(app.includes('const legacyFeedingText = legacyDietHealthParts.filter(isFeedingStatement)') && app.includes('const legacyHealthText = legacyDietHealthParts.filter(part => !isFeedingStatement(part))'), 'Legacy combined diet/health text must be split into Feeding and Health without dropping either');
 
   assert.ok(data.includes('ScotCat — Hoplisoma axelrodi factsheet: sex-specific size and water range'), 'Axelrod sex-specific measurements must have a bottom reference');
   assert.ok(data.includes('AquaInfo — Axelrod’s Cory aquarium care and tank length') && data.includes('Fishipedia — Axelrod’s Cory aquarium recommendations'), 'Conflicting aquarium-size references must remain available at the bottom');
