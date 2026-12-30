@@ -220,7 +220,6 @@ jobs:
             const batch18Details = [
               { name: 'Sleepy Goby', scientificName: 'Psammogobius biocellatus', water: 'Fresh Water', brackishCompatible: true },
               { name: 'Banded Lampeye', scientificName: 'Aplocheilichthys spilauchen', water: 'Brackish Water', brackishCompatible: false },
-              { name: 'Beady Pipefish', scientificName: 'Hippichthys penicillus', water: 'Fresh Water', brackishCompatible: true },
               { name: 'Smallmouth Hardyhead', scientificName: 'Atherinosoma microstoma', water: 'Fresh Water', brackishCompatible: true },
               { name: 'Black Bream', scientificName: 'Acanthopagrus butcheri', water: 'Brackish Water', brackishCompatible: false },
               { name: 'Pacific Blue-eye', scientificName: 'Pseudomugil signifer', water: 'Fresh Water', brackishCompatible: true },
