@@ -46,3 +46,12 @@ Do not add a candidate first and check legal restrictions later. Each section re
 - The live GitHub Pages URL could not be independently retrieved during this validation pass. Therefore public deployment and live rendering remain **NOT VERIFIED**.
 - The latest repository commit at validation time is an image-candidate update, not a marine catalogue release. No additional marine species were added by that commit.
 - Do not describe the 30 fish or marine algae module as live until a fresh deployment run succeeds and the live pages are checked. Continue pre-add prohibited-list screening for every new marine batch.
+
+## Marine crustacean intake — Batch 63 — 30 December 2026
+
+- Added 15 new unique research candidates to `src/data/catalogue-research.ts`: Lysmata amboinensis, L. debelius, Stenopus hispidus, Thor amboinensis, Periclimenes brevicarpalis, Gnathophyllum americanum, Urocaridella antonbruunii, Alpheus armatus, A. soror, A. rubromaculatus, A. ochrostriatus, A. immaculatus, Neopetrolisthes ohshimai, Petrolisthes galathinus and Tetralia nigrolineata.
+- Pre-add screen performed against the AA exclusion register, MLRA Annexure 9, NEMBA 2020 List 10, current CITES appendices and marine TOPS schedules. No exact prohibited/listed taxon match was identified. NEMBA 2020 List 10 contains 17 invasive marine invertebrate taxa and replaces/repeals the 2016 lists.
+- Legal hold: MLRA Regulation 55(1) applies to invertebrate fish, including marine crustaceans. Home possession, keeping, control, sale and possession remain permit-required / DFFE clarification required. Do not state these are legal for ordinary home keeping.
+- *Tetralia nigrolineata* is coral-associated; hard coral host taxa remain excluded under Annexure 9 and are not included in this batch.
+- Full profile research, exact captive husbandry, image-rights checks and live rendering validation remain outstanding. All 15 are research-only.
+- Detail and source record: `research/catalogue/invertebrates/marine-crustacean-batch-63.md`.
