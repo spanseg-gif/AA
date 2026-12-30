@@ -541,6 +541,21 @@ test('Every fish profile uses the shared nine-category Feeding template, includi
   }
 });
 
+test('Corydoradinae profiles retain the expanded shared Feeding section when species-specific notes override the other sections', () => {
+  assert.ok(data.includes("...createCorydoradinaeResearchProfile('corydoras-adolfoi').appliedResearchNotes.filter(section => section.section === '6. Feeding and nutrition')"), 'Adolfo’s Cory must keep the group Feeding section alongside its species-specific profile notes');
+  for (const label of [
+    'Adult feeding frequency:',
+    'Juvenile feeding frequency:',
+    'Fry feeding frequency and first foods:',
+    'Breeding and recovery feeding:',
+    'Portion sizes and signs of inadequate or excessive feeding:',
+    'Food variety, suitable food types, rotation and nutritional balance:',
+    'Food size, preparation and suitable prepared foods:',
+    'Natural diet, feeding classification and feeding adaptations:',
+    'Feeding behaviour, food access and feeding management:'
+  ]) assert.ok(data.includes(label), 'Shared Corydoradinae Feeding research is missing ' + label);
+});
+
 test('Feeding checklist has exactly nine approved categories and retains the expanded research prompts', () => {
   const start = data.indexOf('export const FISH_FEEDING_SUBCATEGORIES = [');
   const end = data.indexOf('] as const;', start);
