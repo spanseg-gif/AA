@@ -1246,9 +1246,9 @@ test('Pleco batch L449–L460 contains ten canonical profiles and merges Sacrame
 });
 
  
-test('Brackish Batch 13 connects nine canonical research-incomplete identities', () => {
+test('Brackish Batch 13 connects eight canonical research-incomplete identities', () => {
   const batch13 = fs.readFileSync(path.join(root, 'src/data/brackish-fish-research-batch-13.ts'), 'utf8');
-  const ids = ["planiliza-subviridis","lutjanus-argentimaculatus","mystus-gulio","anableps-anableps","sarotherodon-melanotheron","lithognathus-lithognathus","diplodus-capensis","plotosus-lineatus","plotosus-canius"];
+  const ids = ["planiliza-subviridis","lutjanus-argentimaculatus","mystus-gulio","anableps-anableps","sarotherodon-melanotheron","diplodus-capensis","plotosus-lineatus","plotosus-canius"];
   for (const id of ids) {
     assert.ok(entries.some(entry => entry.id === id), 'Missing Batch 13 canonical register row ' + id);
     assert.ok(batch13.includes("'" + id + "':"), 'Missing Batch 13 profile ' + id);
@@ -1258,7 +1258,7 @@ test('Brackish Batch 13 connects nine canonical research-incomplete identities',
     assert.ok(batch13.includes(label), 'Batch 13 missing feeding field ' + label);
   }
   assert.ok(!batch13.includes('Knysna Seahorse'), 'Knysna Seahorse must be absent from the active research profile');
-  assert.ok(batch13.includes('venomous') && batch13.includes('White Steenbras'), 'Batch 13 conservation and handling cautions missing');
+  assert.ok(batch13.includes('venomous') && !batch13.includes('White Steenbras') && !batch13.includes('lithognathus-lithognathus'), 'Batch 13 must retain handling cautions and exclude nationally TOPS-listed White Steenbras');
 });
 
 
@@ -1384,7 +1384,7 @@ test('South African possession and cultivation exclusions stay out of the active
   assert.ok(researchCatalogue.includes('WESTERN CAPE — LIVE CARP TRADE/TRANSPORT RESTRICTION') && researchCatalogue.includes('NORTHERN CAPE — LIVE FISH POSSESSION PERMIT'), 'Common carp must show Western Cape trade and Northern Cape possession rules');
   assert.ok(freshwaterBatch02.includes('NORTHERN CAPE — LIVE FISH POSSESSION PERMIT: Tilapia sparrmanii') && freshwaterBatch02.includes('WESTERN CAPE — TRADE/TRANSPORT RESTRICTION'), 'Banded tilapia must show Northern Cape possession and Western Cape trade restrictions');
   assert.ok(brackishBatch10.includes('NORTHERN CAPE — LIVE FISH POSSESSION PERMIT: Clinus spp.'), 'Clinus profile must show the Northern Cape permit requirement');
-  assert.ok(brackishBatch13.includes('NORTHERN CAPE — LIVE FISH POSSESSION PERMIT: Lithognathus lithognathus'), 'White Steenbras profile must show the Northern Cape permit requirement');
+  assert.ok(!brackishBatch13.includes('lithognathus-lithognathus'), 'White Steenbras must be absent from active brackish profiles after national TOPS review');
   const imageCandidates = JSON.parse(fs.readFileSync(path.join(root, 'src/data/research-image-candidates.json'), 'utf8'));
   for (const id of removedFishIds) assert.equal(imageCandidates[id], undefined, 'Prohibited fish image candidate remains: ' + id);
   const researchFiles = [
