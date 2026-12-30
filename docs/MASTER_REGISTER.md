@@ -2265,3 +2265,10 @@ Catalogue entries 151–180 have undergone an initial Feeding evidence inventory
 - Section 31 repeals earlier municipal by-laws insofar as they relate to matters provided for in the 2025 by-law. The 2013 animal-keeping by-law is not treated as the current rule without considering this clause.
 - Added legal notes and source links to freshwater/brackish and marine-only profiles, updated the legal register and added regression coverage. No species were added or removed.
 - Sources: https://www.saflii.org/za/gaz/ZAECPrGaz/2025/167.pdf#page=81; https://www.saflii.org/za/gaz/ZAECPrGaz/2013/55.pdf#page=43.
+
+
+## Test wiring correction — 30 December 2026
+
+- The npm test script did not include verification/fish-catalogue-population.test.cjs, despite that file containing catalogue and legal regression assertions.
+- Added the file to the normal npm test command so the new municipal legal checks are included in the standard test suite.
+- The latest branch test suite could not be executed in this environment because the GitHub repository could not be cloned (network DNS unavailable) and no GitHub workflow run is recorded. Do not claim tests passed.
