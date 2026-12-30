@@ -2254,3 +2254,12 @@ Catalogue entries 151–180 have undergone an initial Feeding evidence inventory
 - **Nelson Mandela Bay:** Cross-checked the 2010 animal-keeping by-law against the separate 2010 Municipal Health By-law. Section 4(1) of the animal-keeping by-law requires written permission for animals excluding pets; “pet” means a tame household animal and does not expressly name fish. The Municipal Health By-law sections 6–7 expressly cover fish and crustaceans and prohibit keeping them in a way that creates a municipal health nuisance, but do not settle the section 4 pet/permit classification. **Home aquarium status: NOT CHECKED YET for permit classification; nuisance controls apply.**
 - No unsupported YES/NO/PERMIT NEEDED classification assigned. Written municipal interpretations remain the next evidence step.
 - Full clauses, caveats and official source links: docs/SA_AQUARIUM_LEGAL_EXCLUSIONS.md, “Mangaung — 2019 operative animal-keeping by-law…” and “Nelson Mandela Bay — cross-check…”.
+
+
+## Mpumalanga exotic aquarium crustaceans — statutory conflict recorded — 30 December 2026
+
+- Rechecked Act 10 of 1998, section 1, sections 34–35 and Schedules 6–7.
+- Schedule 6 names all exotic crustacean species under section 34, but section 34's “exotic animal” trigger is defined as a live vertebrate excluding fish. The Act's “fish” definition includes aquatic fauna generally, excluding mammals and birds, which may include aquatic crustaceans.
+- Section 35/Schedule 7 applies to listed invertebrates; Schedule 7 lists specified baboon spiders, not crustaceans.
+- This creates an unresolved statutory mismatch. **Mpumalanga exotic aquarium crustacean home keeping: NOT CHECKED YET.** Written interpretation required; do not mark permit-needed or exempt from the text alone.
+- Full reasoning and source links: docs/SA_AQUARIUM_LEGAL_EXCLUSIONS.md, “Mpumalanga — exotic crustaceans: statutory definition conflict isolated”.
