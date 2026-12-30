@@ -2633,4 +2633,4 @@ const FRESHWATER_CRUSTACEAN_RESEARCH_NOTES: Record<string, Pick<CatalogueResearc
     return { ...candidate, caution: [existingCaution, citesInvertebrateNote, limpopoNote, freeStateNote, ekurhuleniMunicipalNote, easternWesternCapeInvertebrateNote, kwaZuluNatalInvertebrateNote, mpumalangaInvertebrateNote, gautengNorthWestInvertebrateNote, northernCapeInvertebrateNote, marineInvertebratePermitNote].filter(Boolean).join(' ') };
   }
   return candidate;
-}) as CatalogueResearchCandidate[];
+}).filter(candidate => candidate.id !== 'cambarellus-diminutus') as CatalogueResearchCandidate[];
