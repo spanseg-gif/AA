@@ -322,6 +322,18 @@ The North West Nature Conservation Ordinance 12 of 1983 has the same Schedule 10
 - Eastern Cape: sections 103, 108 and 109 of Act 13 of 2003 regulate possession/capture of listed endangered fish, buying/selling of specified fish and import/export/transport of live indigenous or listed fish.
 - Northern Cape: section 43(1) of Act 9 of 2009 applies to all live fish or spawn unless the exact species is listed in Schedule 6. Section 55 separately prohibits Schedule 6 invasive species. The current active AA fish register has 856 records; 855 are not in Schedule 6 and need a section 43 permit for possession, import, export or transport in the Province. The only exact Schedule 6 match is *Cyprinus carpio* (Common Carp), which is subject to the section 55 invasive-species prohibition. *Nothobranchius rachovii* remains excluded under national TOPS. White Steenbras (*Lithognathus lithognathus*) is not on the current national TOPS list but still needs the Northern Cape section 43 permit because it is not a Schedule 6 fish.
 
+## City of Johannesburg municipal aquarium-keeping review — 30 December 2026
+
+The City of Johannesburg Public Health By-laws (published in 2004 and amended in 2007, 2008 and 2011) contain wording that could affect private aquarium keeping, but the application to fish is not explicit.
+
+- Chapter 15, section 117 defines “animal” to include cattle, sheep, goats, horses, mules, donkeys, pigs, rabbits and wild animals. “Wild animal” means an animal of a species that is not generally domesticated and includes all indigenous animals. “Pet” means a domestic animal, bird or poultry kept in a household for companionship or amusement; fish are not named.
+- Section 118(3) says a person may not keep an animal other than an approved pet on an erf in a proclaimed township, subject to section 121.
+- Section 139 sets enclosure and housing requirements for wild animals, including 50-metre separation from boundaries, dwellings and specified other places. Section 144 separately requires a permit for keeping a wild animal of a species dangerous to humans.
+- Aquarium fish could fall within the broad “wild animal” wording, but the by-law does not expressly say whether fish are covered or whether aquarium fish can be treated as approved pets. This may materially affect home keeping in proclaimed townships. Mark Johannesburg municipal home keeping **NOT YET CHECKED** pending written City interpretation. Do not tell keepers that all aquarium fish are banned or automatically permit-free.
+- This finding applies only to the City of Johannesburg and does not replace national or provincial species restrictions.
+
+Source: City of Johannesburg Public Health By-laws, 2004, as amended by Notices 5319 (2007), 1454 (2008) and 2076 (2011), Chapter 15 sections 117–118, 139 and 144: https://joburg.org.za/documents_/Documents/By-Laws/prom%20health%20by-laws%20as%20amended%202007%202008%202011.pdf.
+
 ## Municipal rules and unresolved provincial work
 
 ## City of Tshwane municipal aquarium-keeping review — 30 December 2026
