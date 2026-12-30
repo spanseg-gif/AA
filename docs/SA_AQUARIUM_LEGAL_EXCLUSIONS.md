@@ -1350,3 +1350,7 @@ Sources:
 - DFFE, “Withdrawal of government notices published in terms of NEMBA”, 5 April 2023: https://www.dffe.gov.za/mediarelease/creecy_withdrawalgovernmentnotices
 - Government Notice 3238, Government Gazette 48349, 31 March 2023 (withdrawal notice): https://www.gov.za/documents/national-environmental-management-biodiversity-act%C2%A0alien%C2%A0invasive%C2%A0endangered-vulnerable
 - DFFE, draft TOPS republication notice confirming the 2007 TOPS Regulations remain in effect after the withdrawal: https://www.dffe.gov.za/index.php/mediareleases/creecy_republished.tops.draftregulations2023
+
+## Unreviewed fish default-status correction — 30 December 2026
+
+The blank detailed-profile fallback previously displayed a provisional **YES** for home keeping whenever no species-specific legal text had been added. That wording could be read as legal clearance even though provincial, municipal, import, movement and activity checks were incomplete. The fallback now displays **NOT YET CHECKED** and explicitly says not to assume permission. Verified species-specific legal statuses continue to override the fallback. This is a safety correction to the app's default display; it does not change any species-specific legal conclusion or catalogue inclusion decision.
