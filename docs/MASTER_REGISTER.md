@@ -2200,3 +2200,13 @@ Catalogue entries 151–180 have undergone an initial Feeding evidence inventory
 - Retained the MLRA Regulation 55(1) home-possession legal hold for marine invertebrates: NOT CHECKED YET pending DFFE clarification.
 - Corrected the research queue to show the actual 34 existing marine crustacean candidates and moved the next review to the 24 existing marine mollusc candidates.
 - Full screen and candidate list: research/catalogue/marine-crustaceans-queue.md.
+
+## Marine crustacean supplier batch 63 — deduplication and species research — 30 December 2026
+
+- Retained six distinct, accepted aquarium-relevant marine crustaceans after species-level review: *Gnathophyllum americanum*, *Urocaridella antonbruunii*, *Alpheus armatus*, *Alpheus soror*, *Alpheus immaculatus* and *Petrolisthes galathinus*.
+- Applied individual research notes covering echinoderm feeding and conflicting captive reports, cleaner-shrimp identity and diet, anemone-associated pistol shrimp, variable goby associations, and porcelain-crab filter feeding.
+- Removed duplicate records for *Lysmata amboinensis*, *Lysmata debelius*, *Stenopus hispidus* and *Thor amboinensis*. Merged *Periclimenes brevicarpalis* into *Ancylocaris brevicarpalis* and *Neopetrolisthes ohshimai* into *Neopetrolisthes maculatus*.
+- Held *Alpheus rubromaculatus* (not collected for home aquarium trade), *Alpheus ochrostriatus* (unaccepted/nomen nudum trade label) and *Tetralia nigrolineata* (obligate *Acropora* hard-coral host, listed under MLRA Annexure 9) outside the active catalogue.
+- Reconciled the active marine crustacean count to 40 unique records. One *Cambarellus diminutus* freshwater candidate remains separate with water-type and legal review pending.
+- DFFE marine ornamental imports require a Fisheries Management import permit for aquarium display, including hobbyist aquaria. Home keeping remains NOT CHECKED YET pending Regulation 55(1) clarification.
+- Full evidence: research/catalogue/marine-crustaceans-batch-05.md; queue: research/catalogue/marine-crustaceans-queue.md.
