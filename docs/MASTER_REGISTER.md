@@ -2246,3 +2246,11 @@ Catalogue entries 151–180 have undergone an initial Feeding evidence inventory
 - **Home aquarium status remains NOT CHECKED YET.** No ban, permit requirement or exemption is inferred.
 - Next evidence step: request the complete PN 93/2000, amendments/repeal notices and current territorial application from Buffalo City. Official route: customercare@buffalocity.gov.za; Environmental Health Services East London 043 705 2901 / 2907; customer care 043 722 0660 / 086 111 3017.
 - Full retrieval record and source links: docs/SA_AQUARIUM_LEGAL_EXCLUSIONS.md, “Buffalo City PN 93/2000 — public-source retrieval attempt”.
+
+
+## Municipal aquarium audit — Mangaung and Nelson Mandela Bay primary-text recheck — 30 December 2026
+
+- **Mangaung:** Rechecked the official 2019 rationalised Keeping of Animals, Poultry and Bees By-law (Provincial Notice 48 of 2019). It amended the 2016 version and is applicable throughout Mangaung. “Animal” includes other wild or exotic animals; “pet” includes a domesticated or other animal lawfully kept as a pet, but fish are not expressly named. Section 73(3) restricts keeping animals other than approved pets on proclaimed-township erven and limits pets to three; section 54 governs permits required elsewhere in the by-law. No fish-specific permit provision was found. The classification of aquarium fish as approved pets versus wild/exotic animals remains unresolved. **Home aquarium status: NOT CHECKED YET.**
+- **Nelson Mandela Bay:** Cross-checked the 2010 animal-keeping by-law against the separate 2010 Municipal Health By-law. Section 4(1) of the animal-keeping by-law requires written permission for animals excluding pets; “pet” means a tame household animal and does not expressly name fish. The Municipal Health By-law sections 6–7 expressly cover fish and crustaceans and prohibit keeping them in a way that creates a municipal health nuisance, but do not settle the section 4 pet/permit classification. **Home aquarium status: NOT CHECKED YET for permit classification; nuisance controls apply.**
+- No unsupported YES/NO/PERMIT NEEDED classification assigned. Written municipal interpretations remain the next evidence step.
+- Full clauses, caveats and official source links: docs/SA_AQUARIUM_LEGAL_EXCLUSIONS.md, “Mangaung — 2019 operative animal-keeping by-law…” and “Nelson Mandela Bay — cross-check…”.
