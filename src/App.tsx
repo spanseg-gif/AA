@@ -338,12 +338,18 @@ function FishAppearanceDetails({ recordId }: { recordId: string }) {
   );
 }
 
+function candidateReferenceLabel(reference: string) {
+  try { return new URL(reference).hostname.replace(/^www\./, ''); }
+  catch { return reference; }
+}
+
 function CandidateResearchCard({ candidate, compact = false, onOpen }: { candidate: (typeof CATALOGUE_RESEARCH_CANDIDATES)[number]; compact?: boolean; onOpen?: () => void }) {
   if (compact) return (
     <button type="button" className="organism-card-open organism-list-row" onClick={onOpen} aria-label={`Open ${candidate.commonName} individual entry`}>
       <span><strong>{candidate.commonName}</strong></span><ChevronRight size={18}/>
     </button>
   );
+  const referenceLabels = Array.from(new Set((candidate.references || []).map(candidateReferenceLabel)));
   if (candidate.category === 'Fish') return <div className="fish-detail-blank" style={{ minHeight: '65vh', background: '#fff', width: '100%' }} aria-label={'Fish profile for ' + candidate.commonName}><FishPhotoSlot record={candidate as unknown as CanonicalCatalogueRecord & { imageNotes?: string; imageStatus?: string }} /></div>;
   return (
     <article className="candidate-research-card organism-directory-card">
@@ -363,7 +369,7 @@ function CandidateResearchCard({ candidate, compact = false, onOpen }: { candida
         ].map(([label, value]) => <div className="organism-requirement-row" key={label}><strong>{label}</strong><span>{value || 'Not yet verified — no confirmed species-specific information recorded.'}</span></div>)}
       </div></section>}
       {candidate.originalResearch && <div className="candidate-original-research">{displayOriginalResearch(candidate.originalResearch)}</div>}
-      {(candidate.researchNotes?.length ?? 0) > 0 && <ul>{candidate.researchNotes?.map((note, index) => <li key={index}>{note}</li>)}</ul>}</details>
+      {(candidate.researchNotes?.length ?? 0) > 0 && <ul>{candidate.researchNotes?.map((note, index) => <li key={index}>{note}</li>)}</ul>}{referenceLabels.length > 0 && <p className="candidate-references"><strong>References:</strong> {referenceLabels.join(' · ')}</p>}</details>
     </article>
   );
 }
