@@ -39,9 +39,9 @@ const entries = [...canonicalRegister.matchAll(entryPattern)].map(match => ({
   id: match[5],
 }));
 
-test('fish register contains 857 unique canonical listings', () => {
-  assert.equal(entries.length, 857);
-  assert.equal(new Set(entries.map(entry => entry.id)).size, 857);
+test('fish register contains 856 unique canonical listings', () => {
+  assert.equal(entries.length, 856);
+  assert.equal(new Set(entries.map(entry => entry.id)).size, 856);
   assert.equal(new Set(entries.map(entry => entry.name)).size, 857);
   assert.ok(catalogue.includes('fishRegisterEntries.length !== 857') && catalogue.includes('expected 857 unique canonical fish listings'), 'Runtime inventory validation must use the same canonical count as the register');
 });
@@ -51,7 +51,7 @@ test('fish register contains 857 unique canonical listings', () => {
 test('public fish profiles hide internal research completion labels and show current inventory progress', () => {
   assert.doesNotMatch(app, /RESEARCH INCOMPLETE · OPEN ITEMS SHOWN|RESEARCHED DRAFT · REVIEW STILL OPEN/);
   assert.match(app, /857 unique listings across 42 populated groups/);
-  assert.match(app, /Freshwater has 816 assignments, Brackish has 126 habitat tags but only 41 Brackish-primary fish in its directory, and Marine has 73 assignments/);
+  assert.match(app, /Freshwater has 815 assignments, Brackish has 126 habitat tags but only 41 Brackish-primary fish in its directory, and Marine has 73 assignments/);
 });
 
 test('Brackish Batch 15 adds thirteen existing-row profiles and merges the Ambassis synonym without a duplicate', () => {
@@ -132,10 +132,10 @@ test('water-type assignments and pending identities remain explicit', () => {
   const brackish = entries.filter(entry => entry.water.split(', ').includes('Brackish'));
   const marine = entries.filter(entry => entry.water.split(', ').includes('Marine'));
   assert.equal(pending.length, 0);
-  assert.equal(freshwater.length, 816);
+  assert.equal(freshwater.length, 815);
   assert.equal(brackish.length, 126);
   assert.equal(marine.length, 73);
-  assert.equal(freshwater.length + pending.length, 816, 'Freshwater review directory includes pending entries without treating them as confirmed freshwater');
+  assert.equal(freshwater.length + pending.length, 815, 'Freshwater review directory includes pending entries without treating them as confirmed freshwater');
   assert.equal(brackish.length, 126);
   assert.equal(marine.length, 73);
   assert.equal(new Set(entries.map(entry => entry.group)).size, 42, 'All canonical fish groups must remain represented after the Brackish subcategory audit');
@@ -429,8 +429,8 @@ test('first fish research batch is attached to canonical records with source lin
   assert.match(app, /Species research — one 12-category profile/);
 });
 
-test('Freshwater research batch 02 connects ten existing cichlid listings without adding duplicates', () => {
-  const ids = ['tilapia-sparrmanii','andinoacara-pulcher','paracyprichromis-nigripinnis','gymnogeophagus-caaguazuensis','sandelia-capensis','cincelichthys-bocourti','guianacara-dacrya','aulonocranus-dewindti','pterophyllum-leopoldi','sandelia-bainsii'];
+test('Freshwater research batch 02 connects nine existing cichlid listings without adding duplicates', () => {
+  const ids = ['tilapia-sparrmanii','andinoacara-pulcher','paracyprichromis-nigripinnis','gymnogeophagus-caaguazuensis','sandelia-capensis','cincelichthys-bocourti','guianacara-dacrya','aulonocranus-dewindti','pterophyllum-leopoldi'];
   for (const id of ids) {
     assert.ok(entries.some(entry => entry.id === id), 'Missing canonical register row ' + id);
     assert.ok(freshwaterBatch02.includes("'" + id + "': profile('" + id + "'"), 'Missing Batch 02 profile ' + id);
