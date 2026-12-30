@@ -627,7 +627,6 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Cape galaxias** — *Galaxias zebratus* · Other freshwater fish · Freshwater · `galaxias-zebratus`
 - **Eastern Cape rocky** — *Sandelia bainsii* · Other freshwater fish · Freshwater · `sandelia-bainsii`
 - **Cape kurper** — *Sandelia capensis* · Other freshwater fish · Freshwater · `sandelia-capensis`
-- **Cape kurper** — *Sandelia capensis* · Other freshwater fish · Freshwater · `sandelia-capensis`
 - **Chinese algae eater (sucking loach)** — *Gyrinocheilus aymonieri* · Other freshwater fish · Freshwater · `gyrinocheilus-aymonieri`
 - **Clown barb** — *Barbodes everetti* · Other freshwater fish · Freshwater · `barbodes-everetti`
 - **Dawn tetra** — *Aphyocharax nattereri* · Other freshwater fish · Freshwater · `aphyocharax-nattereri-trade-paraguayensis`
