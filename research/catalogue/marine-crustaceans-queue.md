@@ -1,23 +1,37 @@
 # Marine crustaceans research queue
 
-**Status — 30 December 2026:** six existing marine shrimp research candidates have been enriched in the app. No new crustacean identities were added in this pass. All remain under review and the marine invertebrate home-keeping permit question remains unresolved.
+**Status — 30 December 2026:** ten additional marine crustacean records have been screened and added as research-only catalogue entries. Combined with the six shrimp records enriched in batch 01, there are now 16 marine crustacean research entries from these two passes. None is a completed care profile or legally cleared for private home keeping.
 
-## Completed in this pass
+## Batch 01 — existing marine shrimp enriched
+- Pacific cleaner shrimp — *Lysmata amboinensis*
+- Fire / blood shrimp — *Lysmata debelius*
+- Banded coral shrimp — *Stenopus hispidus*
+- Sexy shrimp — *Thor amboinensis*
+- Peppermint shrimp — *Lysmata wurdemanni*
+- Eggshell shrimp — *Ancylocaris brevicarpalis*
 
-- Retrospective legal reconciliation of the six existing marine shrimp candidates against NEMBA List 10, MLRA Annexure 9 and Marine TOPS Notice 476/2017.
-- Applied species-specific evidence notes and compact source labels to Pacific cleaner shrimp, fire/blood shrimp, banded coral shrimp, sexy shrimp, peppermint shrimp and eggshell/anemone shrimp.
-- Retained the existing CITES crosswalk result for the 34-candidate invertebrate set: no exact species or applicable higher-taxon match recorded.
-- Retained the MLRA Regulation 55(1) legal hold. Home keeping remains NOT CHECKED YET pending DFFE clarification.
+Details: research/catalogue/marine-crustaceans-batch-01.md.
 
-Full details: research/catalogue/marine-crustaceans-batch-01.md.
+## Batch 02 — ten candidates screened before insertion
+- Blue-legged hermit crab — *Clibanarius tricolor*
+- Scarlet reef hermit crab — *Paguristes cadenati*
+- Halloween hermit crab — *Ciliopagurus strigatus*
+- Emerald crab — *Mithraculus sculptus*
+- Boxer crab — *Lybia tessellata*
+- Yellowline arrow crab — *Stenorhynchus seticornis*
+- Anemone porcelain crab — *Neopetrolisthes maculatus*
+- Tiger pistol shrimp — *Alpheus bellulus*
+- Randall's pistol shrimp — *Alpheus randalli*
+- Peacock mantis shrimp — *Odontodactylus scyllarus*
 
-## Next intake — candidates to identify and screen
+Details and legal screening: research/catalogue/marine-crustaceans-batch-02.md.
 
-The following are discovery leads, not approved additions. Confirm accepted identity, extant status, aquarium relevance, duplicate/alias status and legal restrictions before any catalogue insertion:
+## Legal status
 
-- Small hermit crabs: Clibanarius tricolor, Paguristes cadenati and Ciliopagurus strigatus.
-- Other crabs: Mithraculus sculptus, Lybia tessellata, Stenorhynchus seticornis and Neopetrolisthes maculatus.
-- Pistol shrimp: Alpheus bellulus and Alpheus randalli.
-- Mantis shrimp: Odontodactylus scyllarus.
+NEMBA List 10, MLRA Annexure 9, Marine TOPS Notice 476/2017 and the current CITES Appendices were screened before batch 02 insertion. No exact South African prohibited-list or current CITES match was found for these ten names. This does not clear all other permits or municipal/provincial requirements.
 
-Before adding any of these, check the complete current NEMBA List 10, Annexure 9, Marine TOPS, CITES Appendices and relevant provincial/municipal rules. Hold any unresolved identity or legal match outside the active catalogue. Do not infer care parameters from a related species.
+The MLRA Regulation 55(1) question remains open for marine invertebrates. Home keeping remains NOT CHECKED YET pending written DFFE clarification.
+
+## Next work
+
+Continue the full crustacean inventory audit for other aquarium-relevant hermit crabs, crabs, shrimp, lobsters and stomatopods. Every new identity must pass duplicate, extant-status, NEMBA List 10, Annexure 9, Marine TOPS, CITES and other applicable legal checks before insertion. Avoid rock lobsters in Family Palinuridae, which are named in Annexure 9.
