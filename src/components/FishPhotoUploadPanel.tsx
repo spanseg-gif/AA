@@ -41,6 +41,8 @@ type StoredOverride = {
 const ADMIN_EMAIL = 'spanseg@gmail.com';
 const BUCKET = 'aa-catalogue-images';
 const MAX_ORIGINAL_BYTES = 20 * 1024 * 1024;
+const AI_CREDIT = 'Aquarium Adventures (AI-generated)';
+const AI_PERMISSION = 'Reuse permission granted by Aquarium Adventures — may be reused anywhere, at any time.';
 
 async function prepareWebImage(file: File): Promise<Blob> {
   const bitmap = await createImageBitmap(file);
@@ -69,11 +71,11 @@ export default function FishPhotoUploadPanel({ record }: { record: FishPhotoReco
   const [stored, setStored] = useState<StoredOverride | null>(null);
   const [file, setFile] = useState<File | null>(null);
   const [preview, setPreview] = useState('');
-  const [credit, setCredit] = useState('');
+  const [credit, setCredit] = useState(AI_CREDIT);
   const [sourceUrl, setSourceUrl] = useState('');
-  const [licence, setLicence] = useState('User-owned photograph — permission granted for Aquarium Adventures');
+  const [licence, setLicence] = useState(AI_PERMISSION);
   const [licenceUrl, setLicenceUrl] = useState('');
-  const [kind, setKind] = useState<'photograph' | 'ai_generated'>('photograph');
+  const [kind, setKind] = useState<'photograph' | 'ai_generated'>('ai_generated');
   const [match, setMatch] = useState<'exact' | 'lookalike'>('exact');
   const [notes, setNotes] = useState('');
   const [rightsConfirmed, setRightsConfirmed] = useState(false);
@@ -181,8 +183,8 @@ export default function FishPhotoUploadPanel({ record }: { record: FishPhotoReco
       const { data: savedRow } = await supabase.from('catalogue_image_overrides').select('*').eq('fish_id', record.id).maybeSingle();
       setStored((savedRow || row) as StoredOverride);
       window.dispatchEvent(new Event('aa-image-overrides-changed'));
-      setFile(null); setCredit(''); setSourceUrl(''); setLicence('User-owned photograph — permission granted for Aquarium Adventures');
-      setLicenceUrl(''); setKind('photograph'); setMatch('exact'); setNotes(''); setRightsConfirmed(false);
+      setFile(null); setCredit(AI_CREDIT); setSourceUrl(''); setLicence(AI_PERMISSION);
+      setLicenceUrl(''); setKind('ai_generated'); setMatch('exact'); setNotes('AI-generated image; reuse permission granted by Aquarium Adventures.'); setRightsConfirmed(false);
       setMessage('Photo saved. Automatic GitHub processing, deployment and live image verification are queued.');
     } catch (err) {
       if (uploadedPath) await supabase.storage.from(BUCKET).remove([uploadedPath]);
@@ -248,7 +250,7 @@ export default function FishPhotoUploadPanel({ record }: { record: FishPhotoReco
         <label>Original source URL (optional)<input value={sourceUrl} onChange={e => setSourceUrl(e.target.value)} placeholder="https://…" style={{ display: 'block', width: '100%' }}/></label>
         <label>Image rights / licence<input value={licence} onChange={e => setLicence(e.target.value)} style={{ display: 'block', width: '100%' }}/></label>
         <label>Licence URL (optional)<input value={licenceUrl} onChange={e => setLicenceUrl(e.target.value)} placeholder="https://…" style={{ display: 'block', width: '100%' }}/></label>
-        <label>Image type<select value={kind} onChange={e => setKind(e.target.value as 'photograph' | 'ai_generated')} style={{ display: 'block', width: '100%' }}><option value="photograph">Photograph</option><option value="ai_generated">AI-generated artwork</option></select></label>
+        <label>Image type<select value={kind} onChange={e => { const next = e.target.value as 'photograph' | 'ai_generated'; setKind(next); if (next === 'ai_generated') { setCredit(AI_CREDIT); setLicence(AI_PERMISSION); setSourceUrl(''); setNotes('AI-generated image; reuse permission granted by Aquarium Adventures.'); } else { setCredit(''); setLicence(''); setSourceUrl(''); setNotes(''); } }} style={{ display: 'block', width: '100%' }}><option value="photograph">Photograph</option><option value="ai_generated">AI-generated artwork</option></select></label>
         <label>Species match<select value={match} onChange={e => setMatch(e.target.value as 'exact' | 'lookalike')} style={{ display: 'block', width: '100%' }}><option value="exact">Exact species</option><option value="lookalike">Lookalike — label as such</option></select></label>
       </div>
       <label style={{ display: 'block', marginTop: 10 }}>Notes (optional)<textarea value={notes} onChange={e => setNotes(e.target.value)} rows={2} style={{ display: 'block', width: '100%' }}/></label>
