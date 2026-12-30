@@ -245,6 +245,11 @@ if (fishRegisterEntries.length !== 856
 // The GitHub fish register is the authoritative publication inventory.
 // Source records contribute only their already-recorded image/alias metadata;
 // identity, group and water-type placement are taken from the register.
+const limpopoLiveAquaticBiotaNotice = 'LIMPOPO — Home keeping: section 57(1)(c) does not list simple possession as a restricted activity. Buying, selling, donating, receiving, importing or moving live aquatic biota in the province requires a permit unless the exact species is covered by a current MEC Gazette exemption. That exemption has not yet been confirmed for this fish; check with the Limpopo authority before buying or moving it. Releasing live aquatic biota into an aquatic system also requires a permit unless it is returned alive to the same system where it was caught.';
+const limpopoEnvironmentalManagementActSource = {
+  label: 'Limpopo Environmental Management Act 7 of 2003 — section 57',
+  url: 'https://media.lawlibrary.org.za/media/legislation/3004/source_file/dd415d28d0aa360b/2003-7.pdf',
+};
 const marineAquariumLegalNotice = 'NOT YET CHECKED — South Africa’s Marine Living Resources Regulations define aquarium fish as fish caught or collected for display. Regulation 24 requires a permit for marine aquarium fishing or collecting, and also says a person may not keep in any aquarium any fish for any purpose without a permit. The exact reach of that keeping clause for captive-bred or ordinary retail stock is not clear from the text. Do not collect this fish from marine waters for aquarium display without the relevant permit; written DFFE clarification is still needed before ordinary retail or captive-bred home keeping can be marked YES.';
 const marineMinimumSizeNotes: Record<string, string> = {
   'rhabdosargus-holubi': 'Separate size rule — Regulation 25 and Annexure 10 set a 20 cm minimum length for Cape Stumpnose. A specimen below 20 cm may not be caught, kept, controlled or possessed without a permit.',
@@ -512,11 +517,12 @@ const registeredFishRecords: CanonicalCatalogueRecord[] = fishRegisterEntries.ma
       : createPendingFishResearchProfile(entry.id));
   const marineScopeNote = entry.waterTypes.includes('Marine') ? marineAquariumLegalNotice : '';
   const minimumSizeNote = marineMinimumSizeNotes[entry.id] || '';
-  const legalNoteText = [baseResearchProfile.southAfricaLegal, marineScopeNote, minimumSizeNote].filter(Boolean).join(' ');
-  const legalSources = (marineScopeNote || minimumSizeNote)
-    && !baseResearchProfile.sources.some(source => source.url === marineRegulationsSource.url)
-    ? [...baseResearchProfile.sources, marineRegulationsSource]
-    : baseResearchProfile.sources;
+  const legalNoteText = [baseResearchProfile.southAfricaLegal, limpopoLiveAquaticBiotaNotice, marineScopeNote, minimumSizeNote].filter(Boolean).join(' ');
+  const legalSources = [
+    ...baseResearchProfile.sources,
+    ...(!baseResearchProfile.sources.some(source => source.url === limpopoEnvironmentalManagementActSource.url) ? [limpopoEnvironmentalManagementActSource] : []),
+    ...((marineScopeNote || minimumSizeNote) && !baseResearchProfile.sources.some(source => source.url === marineRegulationsSource.url) ? [marineRegulationsSource] : []),
+  ];
   return {
     id: entry.id,
     kind: existing?.kind || 'research-candidate',
