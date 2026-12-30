@@ -2037,3 +2037,13 @@ Sources:
 - Pre-add legal screen compared the accepted name and aliases with NEMBA List 10, MLRA Regulations Annexure 9, Marine TOPS Notice 476/2017 and CITES Appendices. No exact name/synonym match or applicable Neritidae/*Nerita* higher-taxon match was identified in the schedules reviewed. This is a narrow schedule comparison, not blanket legal clearance; species records show IUCN/CITES status Not Evaluated.
 - MLRA Regulation 55(1) permit hold remains. Home keeping/possession is **NOT CHECKED YET** pending written DFFE clarification for imported, retailer-sourced and captive-bred specimens. Collection, import, domestic trade, provincial/municipal movement remain separate checks.
 - Research-only; no image, definitive tank volume, temperature range, feeding frequency or stocking approval assigned. Full report: `research/catalogue/invertebrates/marine-mollusc-batch-79.md`.
+
+
+## Marine mollusc intake — Batch 80 — 30 December 2026
+
+- Added one research-only candidate: Bumblebee Snail / Striped Engina (*Engina mendicaria*), canonical ID `za-marine-engina-mendicaria`.
+- Pre-add duplicate and exclusion checks compared the accepted name, *Columbella mendicaria*, *Pusiostoma mendicaria*, *Voluta mendicaria*, common names and family terms against the current AA catalogue and exclusion register; no collision or prohibited entry was identified.
+- The accepted name and aliases were compared with NEMBA 2020 List 10, MLRA Regulations Annexure 9, Marine TOPS Notice 476/2017 and CITES Appendices. No exact name/synonym match or applicable Pisaniidae/Buccinoidea higher-taxon match was identified in the schedules reviewed. This is not blanket legal clearance.
+- The aquarium risk is explicit: this is a predatory/carnivorous scavenger, not an algae grazer. Aquarium sources warn of predation on small molluscs, worms, feather dusters and some corals; Quality Marine explicitly says it is not reef safe. It is not promoted as a routine cleanup animal.
+- MLRA Regulation 55(1) permit hold remains. Home keeping/possession is **NOT CHECKED YET** pending written DFFE clarification. Collection, import, domestic trade, provincial movement, municipal requirements and lawful source remain separate checks.
+- Full research record: `research/catalogue/invertebrates/marine-mollusc-batch-80.md`.
