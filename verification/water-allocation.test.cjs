@@ -201,8 +201,9 @@ test('Marine crustacean batch 03 has ten unique screened identities connected to
     assert.ok(taxonomy.includes("'" + group + "'"), group + ' must be a visible Marine Water subcategory');
   }
   assert.match(app, /currentCategory\.id === 'crustaceans'/, 'Crustaceans must use the candidate detail renderer');
-  assert.match(app, /Home keeping: NOT CHECKED YET pending written DFFE clarification/, 'Every crustacean card must show the private home-keeping legal hold');
-  assert.match(app, /DFFE Fisheries Management import permit/, 'Every crustacean card must show the marine ornamental import permit requirement');
+  assert.match(catalogueResearch, /Home keeping: NOT CHECKED YET pending written DFFE clarification/, 'The private home-keeping legal hold must remain in internal research');
+  assert.match(catalogueResearch, /DFFE Fisheries Management import permit/, 'The marine ornamental import permit detail must remain in internal research');
+  assert.match(app, /getHomeKeepingLegalSummary\(candidate\.profile\?\.southAfricaStatus\)/, 'The app must show only the short home-keeping answer');
   assert.match(app, /candidate\.category === activeResearchCandidateCategory/, 'The research renderer must filter the correct organism category');
   assert.match(legalExclusions, /marine crustacean batch 03/i, 'The pre-add legal screen must be recorded');
   assert.match(legalExclusions, /Stenopus zanzibaricus/, 'The uncertain trade lookalike must remain documented as held');
@@ -279,8 +280,8 @@ test('Least crayfish is classified as Fresh Water but held outside active candid
   assert.match(record, /Cambarellus diminitus \(supplier misspelling\)/);
   assert.match(record, /"sourceUrl":"https:\/\/www.gbif.org\/taxon\/7RTTK"/);
   assert.match(catalogueResearch, /'cambarellus-diminutus': \{[\s\S]*?researchNotes:/);
-  assert.match(app, /candidate\.waterTypes\?\.includes\('Marine'\)/, 'Marine import permit note must be limited to Marine candidates');
-  assert.match(app, /candidate\.waterTypes\?\.includes\('Freshwater'\)/, 'Freshwater crayfish must use a separate legal note');
+  assert.match(freshwaterCrayfishReview, /Home keeping \/ acquisition:[\s\S]*PERMIT REQUIRED unless a qualifying Notice 2 exemption is documented/);
+  assert.match(app, /getHomeKeepingLegalSummary\(candidate\.profile\?\.southAfricaStatus\)/, 'Freshwater and marine candidate cards must use the concise home-keeping status');
   assert.match(freshwaterCrayfishReview, /NEMBA List 9 \(2020\)/);
   assert.match(freshwaterCrayfishReview, /Home keeping \/ acquisition:[\s\S]*PERMIT REQUIRED unless a qualifying Notice 2 exemption is documented/);
   assert.match(catalogueResearch, /\.filter\(candidate => candidate\.id !== 'cambarellus-diminutus'\)/, 'Least crayfish must not appear in the active aquarium candidate list without legal clearance');
