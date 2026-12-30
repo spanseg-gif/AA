@@ -644,6 +644,18 @@ The City of Ekurhuleni's official by-law directory lists a Public Health By-Law 
 
 **Decision for Aquarium Adventures: Ekurhuleni home-keeping status is NOT CHECKED YET.** Do not mark ordinary aquarium fish as prohibited, permit-required, or automatically lawful under this municipal by-law until the City confirms in writing whether fish kept in domestic aquariums are covered by sections 95, 96(3), 117 and 121, and whether any approval or enclosure requirements apply.
 
+### Amphibians and invertebrates in Ekurhuleni
+
+The same Public Health By-Law issue may affect more than fish:
+- The axolotl is an amphibian. Amphibians are not expressly named in the by-law's definition of “pet”.
+- Non-domestic aquarium snails, molluscs, shrimp and crayfish are not expressly named in the “pet” definition either. The broad “wild animal” wording may include them.
+- Section 96(3) applies to animals other than approved pets on erven in proclaimed townships. The by-law does not define “approved pet” or provide an aquarium-specific exemption in the text reviewed.
+- Section 117 also sets conditions for premises where wild animals are kept. It does not explain how its enclosure and separation rules apply to indoor aquariums.
+
+**Ekurhuleni / Germiston home keeping:** axolotl, ordinary aquarium fish and non-domestic aquarium invertebrates remain **NOT CHECKED YET** pending written City clarification. This is not a finding that they are banned. The separate Keeping Livestock policy definition that excludes fish is not treated as an amendment to the Public Health By-Law; it is a different municipal policy.
+
+No temperature-based prohibition was found in the Public Health By-Law text reviewed. The unresolved issue is the meaning of “approved pet” and how sections 95, 96(3), 117 and 121 apply to contained aquarium animals.
+
 ### Police Services By-Law: dangerous species require separate assessment
 
 The current Police Services By-Law includes a section 28 control on keeping wild or dangerous animals, reptiles or insects where they have an inherent propensity to attack people or animals, or their keeping is likely to cause a nuisance, health injury or danger. This is not evidence of a blanket restriction on all aquarium fish. If a catalogue species is unusually dangerous, venomous or otherwise presents a credible risk, assess that species separately and obtain written municipal guidance; do not apply the clause to every fish by default.

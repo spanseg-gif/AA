@@ -1572,4 +1572,6 @@ test('South African possession and cultivation exclusions stay out of the active
     assert.match(plantSource.slice(start, end), pattern, 'Province-specific aquatic-plant legal note missing: ' + id);
   }
 
+  assert.ok(researchCatalogue.includes('EKURHULENI (INCLUDING GERMISTON) — HOME KEEPING: NOT CHECKED YET'), 'Ekurhuleni municipal uncertainty must be shown for aquarium invertebrates');
+
 });

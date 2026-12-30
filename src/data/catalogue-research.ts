@@ -1510,6 +1510,9 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = [
     const freeStateNote = /FREE STATE/i.test(existingCaution)
       ? ''
       : 'FREE STATE — AQUATIC ANIMAL OTHER THAN FISH: PERMIT REQUIRED to import this aquatic animal into the Province, sell it alive or place/release it in any waters under Regulation 14. Home keeping: NOT CHECKED YET; Regulation 14 does not list simple home possession as a separate activity. Other national and provincial rules still apply.';
+    const ekurhuleniMunicipalNote = /EKURHULENI/i.test(existingCaution)
+      ? ''
+      : 'EKURHULENI (INCLUDING GERMISTON) — HOME KEEPING: NOT CHECKED YET for non-domestic aquarium invertebrates. Public Health By-law sections 95 and 96(3) use broad animal/wild-animal wording and restrict animals other than approved pets on erven in proclaimed townships. The by-law pet definition does not expressly include fish, amphibians, molluscs or crustaceans, and no aquarium exemption or approved-pet list was located. Section 117 may add premises approval and enclosure requirements. This is not proof of a ban; obtain written City clarification before assuming home keeping is permitted.';
     const easternWesternCapeInvertebrateNote = /EASTERN CAPE|WESTERN CAPE/i.test(existingCaution)
       ? ''
       : 'EASTERN CAPE AND WESTERN CAPE — HOME KEEPING: PERMIT NEEDED. Section 31 of the Nature and Environmental Conservation Ordinance 19 of 1974 requires a permit to keep a non-domestic wild animal in captivity. The definition of wild animal includes live invertebrates, including captive-bred specimens. Section 44(1)(a) separately requires a permit to import, export or transport a wild animal in or through either Province.';
@@ -1530,7 +1533,7 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = [
     const marineInvertebratePermitNote = candidate.waterTypes?.includes('Marine') && !/MARINE LIVING RESOURCES ACT/i.test(existingCaution)
       ? 'SOUTH AFRICA — MARINE INVERTEBRATE PERMIT CHECK: The Marine Living Resources Act defines “fish” to include marine molluscs, crustaceans, corals, sponges and echinoderms. Regulation 55(1) requires a permit to fish for, collect, disturb, keep, control, sell or possess any invertebrate fish. For this Marine-tagged candidate, ordinary home keeping/possession is NOT CHECKED YET until DFFE confirms how the rule applies to imported, retail-sourced and captive-bred aquarium specimens and which permit authorises private home keeping. Regulation 55(1) does not itself use the words buying or importing; those activities need separate checks. Do not collect it from the sea or assume shop availability authorises possession.'
       : '';
-    return { ...candidate, caution: [existingCaution, limpopoNote, freeStateNote, easternWesternCapeInvertebrateNote, kwaZuluNatalInvertebrateNote, mpumalangaInvertebrateNote, gautengNorthWestInvertebrateNote, northernCapeInvertebrateNote, marineInvertebratePermitNote].filter(Boolean).join(' ') };
+    return { ...candidate, caution: [existingCaution, limpopoNote, freeStateNote, ekurhuleniMunicipalNote, easternWesternCapeInvertebrateNote, kwaZuluNatalInvertebrateNote, mpumalangaInvertebrateNote, gautengNorthWestInvertebrateNote, northernCapeInvertebrateNote, marineInvertebratePermitNote].filter(Boolean).join(' ') };
   }
   return candidate;
 }) as CatalogueResearchCandidate[];

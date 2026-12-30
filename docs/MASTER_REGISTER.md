@@ -1998,3 +1998,11 @@ Catalogue entries 151–180 have undergone an initial Feeding evidence inventory
 - Added province-specific permit/prohibition text to the corresponding Azolla, Egeria, Eichhornia, Elodea, Myriophyllum, Pistia and Salvinia source records. Exact species scope is preserved; genus-wide schedule entries are not applied to unrelated species without a taxonomic match.
 - Corrected the legal register's earlier Eastern Cape “permit required” wording to the section 60 / Schedule 5 prohibition; added Free State and Limpopo schedule matches; recorded the Northern Cape CARA cross-reference.
 - Public catalogue legal-review records remain excluded from selection pending a province-aware status display. Source records remain available for audit and existing-owner care/legal research.
+
+
+## Ekurhuleni municipal aquarium-keeping clarification — 30 December 2026
+
+- Expanded the existing Ekurhuleni Public Health By-Law review beyond fish: axolotl (amphibian) and non-domestic aquarium molluscs/crustaceans may also fall within the broad “wild animal” wording, while the defined “pet” list does not expressly include fish, amphibians, molluscs or crustaceans.
+- Section 96(3) restricts animals other than approved pets on erven in proclaimed townships; the by-law does not define “approved pet” or provide an aquarium-specific exemption. Section 117 may add premises approval/enclosure requirements.
+- Ekurhuleni / Germiston home keeping for aquarium fish, axolotl and non-domestic aquarium invertebrates remains **NOT CHECKED YET** pending written municipal clarification. This is not a confirmed ban. No temperature-based rule was found in the by-law text reviewed.
+- Added the municipal caution to all Snails and molluscs / Crustaceans research-candidate notes. Existing fish profiles already carry the Ekurhuleni-specific NOT CHECKED YET warning. Axolotl remains an audit candidate and must receive the same municipal note if added.
