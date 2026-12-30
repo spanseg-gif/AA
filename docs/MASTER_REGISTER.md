@@ -2089,7 +2089,7 @@ Catalogue entries 151–180 have undergone an initial Feeding evidence inventory
 
 - **Legal default-status correction (30 December 2026):** unreviewed fish profiles now display **NOT YET CHECKED**, not a provisional YES. Species-specific verified legal notices remain authoritative; absence of a recorded restriction is not treated as proof of permission.
 
-- **CITES 2026 freshwater plant screen (30 December 2026):** all 340 freshwater/brackish plant records (40 detailed profiles and 300 research-preview records) were compared against the current Appendices I–III at species/genus scope across 106 unique genera. No exact CITES-listed species or genus match was found. This is an international-trade result only; existing NEMBA/CARA/provincial holds remain.
+- **CITES 2026 freshwater plant screen (30 December 2026):** all 340 freshwater/brackish plant records (40 detailed profiles and 300 research-preview records) were compared against the current Appendices I–III at species/genus and recorded-synonym scope across 111 unique genera/synonym genera. No exact CITES-listed species or genus match was found. This is an international-trade result only; existing NEMBA/CARA/provincial holds remain.
 
 - **Helanthium tenellum correction (30 December 2026):** Kew confirms *Echinodorus tenellus* is a synonym of *Helanthium tenellum*. The AA plant is a confirmed NEMBA 2020 List 1 Category 1b match. Possession is exempted nationally, but import, growing/propagation, movement, trade/acquisition, spread and release are prohibited. The plant remains hidden under legal review pending provincial/municipal reconciliation.
 
