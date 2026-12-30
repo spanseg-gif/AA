@@ -7356,5 +7356,28 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = [
   batch: candidate.batch,
   waterTypeReviewBatch: candidate.waterTypeReviewBatch,
 }) : candidate),
+  {
+    id: 'tarebia-granifera',
+    commonName: 'Quilted melania snail',
+    scientificName: 'Tarebia granifera',
+    category: 'Snails and molluscs',
+    subcategory: 'Other freshwater molluscs',
+    waterTypes: ['Freshwater'],
+    aliases: ['Tarebia lineata', 'Quilted melania', 'Quilted melania snail'],
+    summary: 'Freshwater thiarid snail listed as an invasive species in South Africa. Retained as a research candidate for identification and existing-owner care information because possession is exempted under the national Category 1b rules.',
+    caution: 'SOUTH AFRICA — CATEGORY 1b INVASIVE SPECIES: NEMBA 2020 List 9 lists Tarebia granifera as Category 1b. Possession is exempted from the section 71(3) restriction, but importation, growing/breeding/propagating, moving/translocating, selling/trading, buying, receiving, giving, donating and otherwise acquiring remain prohibited under the Category 1b activity rules. Do not release it or recommend acquisition, transfer or breeding. This record is retained for lawful existing possession and care/identification only.',
+    sourceUrl: 'https://www.dffe.gov.za/sites/default/files/gazetted_notices/nemba_invasivespecieslist_g43726gon1003.pdf',
+    references: [
+      'https://www.dffe.gov.za/sites/default/files/gazetted_notices/nemba_invasivespecieslist_g43726gon1003.pdf',
+      'https://api.acts.co.za/national-environmental-management-biodiversity-act-2004/n1003_notice_1__notice_in_resp.php'
+    ],
+    researchNotes: [
+      'The DFFE 2020 NEMBA List 9 lists Tarebia granifera as a Category 1b invasive freshwater invertebrate.',
+      'The Category 1b activity matrix exempts possession but prohibits other listed restricted activities, including breeding/propagation, movement, sale, purchase and acquisition.',
+      'Aquarium-care requirements and species-specific feeding, breeding and compatibility information require further research; do not turn this candidate into a stocking recommendation.'
+    ],
+    batch: 15,
+    status: 'Research candidate — not verified for stocking advice'
+  },
   ...CORYDORAS_RESEARCH_ADDITIONS.map(candidate => ({ ...candidate, summary: '', caution: '', sourceUrl: '' })),
 ];
