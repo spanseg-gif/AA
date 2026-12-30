@@ -162,3 +162,14 @@ Do not add a candidate first and check legal restrictions later. Each section re
 - MLRA Regulation 55(1) permit hold remains. Home keeping/possession is **NOT CHECKED YET** pending written DFFE clarification.
 - Aquarium references describe a small nocturnal microalgae grazer, usually around 1–2.5 cm. It may be vulnerable to predatory fish, crabs and shrimp; no fixed minimum tank size or feeding frequency is published.
 - Full report: `research/catalogue/invertebrates/marine-mollusc-batch-74.md`.
+
+
+## Marine mollusc intake — Batch 81 — 30 December 2026
+
+- Added one new unique marine topshell research candidate: Nile topsnail, *Rochia nilotica*, under canonical ID `za-marine-rochia-nilotica`.
+- Accepted name and earlier combinations (*Trochus niloticus*, *Tectus niloticus*) were checked against the current canonical research source. No duplicate record was found. *Trochus maximus* was not added as a synonym because sources indicate historical confusion rather than confirmed synonymy.
+- Pre-add screening checked the AA exclusion register, NEMBA 2020 List 10, MLRA Annexure 9 and the official Marine TOPS Notice 476/2017 PDF. No exact species, synonym or applicable higher-taxon match was found. CITES listing was not identified in the available search; source-country and export rules remain to be confirmed.
+- Aquarium sources describe a strong algae grazer used in marine aquaria, but adult size reports range approximately 10–15 cm. It is not suitable for small tanks and may dislodge unsecured rockwork or coral frags.
+- No generic minimum tank size or stocking ratio is assigned. The entry remains research-only.
+- South African marine invertebrate home possession remains **NOT CHECKED YET** pending written DFFE clarification of MLRA Regulation 55(1) for imported, retail-sourced and captive-bred aquarium specimens.
+- Detailed evidence: `research/catalogue/invertebrates/marine-mollusc-batch-81.md`.
