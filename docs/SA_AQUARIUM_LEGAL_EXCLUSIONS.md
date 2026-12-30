@@ -1199,3 +1199,26 @@ Section 32 requires a permit to angle and not immediately release, catch, import
 Sources:
 - Northern Cape Nature Conservation Act 9 of 2009, section 32 and Schedule 1: https://kimvet.co.za/wp-content/uploads/2024/07/Northern-Cape-Nature-Conservation-Act-2009.pdf
 - Schedule 1 extract showing the three scientific names: https://phasa.co.za/uploads/Northern%20Cape%20Conservation%20Schedule%201%20%E2%80%93%20Specially%20Protected%20species.pdf
+
+
+## Mpumalanga Schedule 10 — prohibited aquatic growths — 30 December 2026
+
+Schedule 10 of the Mpumalanga Nature Conservation Act 10 of 1998 lists the following aquatic growths:
+- Azolla — *Azolla* spp.
+- Dense Waterweed — *Egeria densa*
+- Parrot’s Feather — *Myriophyllum aquaticum*
+- Kariba Weed — *Salvinia molesta*
+- Water Lettuce — *Pistia stratiotes*
+- Water Hyacinth — *Eichhornia crassipes* (accepted name *Pontederia crassipes*)
+
+Section 68(1) requires a permit to possess, sell, purchase, donate or receive as a donation, convey, import into Mpumalanga, cultivate or place any listed aquatic growth in waters. For an aquarium keeper, the Act expressly includes **possession and cultivation**; do not treat these as ordinary unrestricted aquarium plants in Mpumalanga.
+
+The nine matching AA plant source records (four *Azolla* taxa plus the five other listed taxa) now carry this exact province-specific warning. Their existing national/provincial restrictions and legal holds remain in place; this update does not clear them for other provinces.
+
+**Separate fish rules in Mpumalanga:** sections 63 and 64 require permits to sell live freshwater fish and to import live fish into the Province. Section 62 requires a permit to place or release live fish in waters. Section 66 addresses fish known or reasonably suspected to have been caught unlawfully; it is not written as a general private-home-possession ban for lawfully sourced aquarium fish. The Act's definition of “fish” is broad, so the exact scope of “live freshwater fish” for ornamental retail and the interaction with private aquarium trade should be confirmed with Mpumalanga Tourism and Parks Agency before presenting a buyer-facing rule. Do not convert the seller's permit requirement into a statement that every hobbyist needs a home-keeping permit.
+
+**Schedule 6 crustacean wording — interpretation hold:** Schedule 6 includes “all exotic species of crustacean”, but section 34 applies to “exotic animals” and section 1 defines an exotic animal as a live vertebrate excluding fish. Section 35's separate invertebrate permit rule applies only to the Schedule 7 invertebrates (baboon spiders). Because the statutory definitions and Schedule 6 wording do not align cleanly, do not claim that section 34 conclusively requires permits for every ornamental shrimp or crayfish. Keep Mpumalanga crustacean home status **NOT CHECKED YET** pending written provincial clarification.
+
+Sources:
+- Mpumalanga Nature Conservation Act 10 of 1998, sections 1, 34–35, 62–68 and Schedules 6, 7 and 10: https://media.lawlibrary.org.za/media/legislation/2717/source_file/bb937bedaf95a533/1998-10.pdf
+- DFFE freshwater aquaculture permit guidance (stocking and moving selected species are handled by provincial authorities): https://www.dffe.gov.za/index.php/fim_rightspermit_freshwateraquaculture

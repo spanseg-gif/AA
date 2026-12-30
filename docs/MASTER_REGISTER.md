@@ -2028,3 +2028,10 @@ Catalogue entries 151–180 have undergone an initial Feeding evidence inventory
 - Found three active fish inventory matches in Northern Cape Schedule 1: *Galaxias zebratus*, *Sandelia bainsii* and *Sandelia capensis*.
 - Section 32 requires a permit to keep, possess, import, export, transport, breed or trade specially protected fish. Section 43(1) also requires a permit to possess live fish unless Schedule 6 applies; these three are not Schedule 6 exemptions.
 - Updated all three individual fish profile/research legal notices to **Northern Cape — PERMIT NEEDED**. This is provincial, not a national TOPS listing.
+
+
+## Mpumalanga Schedule 10 aquatic-growth and freshwater-fish clarification — 30 December 2026
+
+- Matched nine plant source records to Schedule 10: four *Azolla* taxa, *Egeria densa*, *Myriophyllum aquaticum*, *Salvinia molesta*, *Pistia stratiotes* and *Pontederia crassipes* (listed in the Act as *Eichhornia crassipes*). Their source records now state the section 68(1) permit requirement for possession, sale, purchase, donation/receipt, conveyance, provincial import, cultivation and placing in waters.
+- Sections 62–64 of the Mpumalanga Act separately cover placing/releasing live fish in waters, sale of live freshwater fish and importing live fish into the Province. Section 66 concerns fish believed to have been caught unlawfully; it is not phrased as a blanket home-possession ban for lawfully sourced aquarium fish.
+- Schedule 6's “all exotic species of crustacean” entry conflicts with the Act's definition of “exotic animal” as a live vertebrate excluding fish, while section 35 applies to Schedule 7 invertebrates only. Crustacean home-keeping status remains **NOT CHECKED YET** pending written provincial interpretation; no categorical permit warning has been invented.

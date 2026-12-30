@@ -1591,4 +1591,17 @@ test('South African possession and cultivation exclusions stay out of the active
     assert.ok(chunk.includes('Section 32 requires a permit to keep, possess, import, export, transport, breed or trade'));
   }
 
+  const mpumalangaSchedule10PlantIds = [
+    'azolla-filiculoides','azolla-pinnata','azolla-mexicana','azolla-caroliniana',
+    'egeria-densa','myriophyllum-aquaticum','salvinia-molesta','pistia-stratiotes','eichhornia-crassipes'
+  ];
+  for (const id of mpumalangaSchedule10PlantIds) {
+    const start = plantSource.indexOf('makePlant({"id":"' + id + '"');
+    const end = plantSource.indexOf('\n  makePlant({', start + 1);
+    assert.ok(start >= 0 && end > start, 'Mpumalanga Schedule 10 plant source record missing: ' + id);
+    const record = plantSource.slice(start, end);
+    assert.match(record, /MPUMALANGA — PERMIT NEEDED: Schedule 10/);
+    assert.match(record, /Section 68\(1\) requires a permit to possess/);
+  }
+
 });
