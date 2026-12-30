@@ -2328,3 +2328,12 @@ Catalogue entries 151–180 have undergone an initial Feeding evidence inventory
 - The 2014/2015 annual report described animal licensing/control and public-nuisance control as local responsibilities; later competency information needs reconciliation. The fish/pet definitions and any household permit rule remain NOT CHECKED YET.
 - Applied the unresolved notice and sources to freshwater/brackish and marine-only fish profiles, legal register and regression tests. No fish species were added or removed.
 - Sources: https://archive.opengazettes.org.za/archive/ZA-NW/2015/provincial-gazette-ZA-NW-vol-258-no-7511-dated-2015-08-03.pdf; https://ramotshere.gov.za/documents/laws; https://www.ramotshere.gov.za/sites/default/files/2025-05/IDP%202025.docx%202.pdf.
+
+
+## Ditsobotla, Ratlou and Tswaing municipal legal holds — 30 December 2026
+
+- **Ditsobotla:** the official 2023/2024 draft-by-law notice lists property rates, credit control/debt management and tariffs, not animal keeping. The Financial Recovery Plan says most by-laws were at draft stage and enforcement was weak. This does not prove an older animal by-law was repealed; home aquarium fish remain NOT CHECKED YET.
+- **Ratlou:** the 2023/2024 Annual Report says animal licensing/control and public-nuisance control are not local-municipality functions, identifies the provincial Department of Rural, Environment and Agricultural Development as responsible for animal licensing/control, and identifies the district municipality as responsible for district services. Current operative fish-specific rules remain NOT CHECKED YET.
+- **Tswaing:** the 2025/2026 IDP and Community Services material do not identify an enacted animal-keeping by-law or settle household fish classification. District health by-laws remain draft on the official Ngaka Modiri Molema register. Home aquarium fish remain NOT CHECKED YET.
+- Applied all three notices and source links to freshwater/brackish and marine-only fish profiles, legal register and regression tests. No fish species were added or removed.
+- Sources: https://ditsobotla.gov.za/index.php/notices/public-notices?download=35%3Acall-for-comments-on-draft-by-laws-and-draft-policies-2023-2024; https://www.ditsobotla.gov.za/index.php/mfma-documents/59-institutional-strategies-and-planning/60-financial-recovery-plan?download=9%3Adraft-frp-report; https://www.ratlou.gov.za/uploads/2025/02/Ratlou%20Annual%20Report%202023-2024.pdf; https://lg.treasury.gov.za/supportingdocs/NW382/NW382_IDP%20Final_2025_Y_20250619T112603Z_spelele2506.pdf.
