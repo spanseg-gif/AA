@@ -115,7 +115,7 @@ These are not ordinary private-aquarium permit cases. Do not buy, keep or trade 
 
 ### Common Carp
 
-- Common Carp — *Cyprinus carpio*: **It depends on the form and where it is kept.** Ornamental koi have a national exemption for most listed activities, but release is still not allowed. Other common carp have area-specific rules. In the Western Cape, buying, selling and moving live common carp are also restricted. Check the exact fish and province before acquiring or moving it.
+- Common Carp — *Cyprinus carpio*: **It depends on the form and where it is kept.** National NEMBA exempts ornamental koi from most listed activities, but not release. In the Western Cape, buying, selling and moving live common carp are restricted. In the Northern Cape, common carp is listed in Schedule 6 and section 55 prohibits ordinary possession, transport, trade, breeding and keeping. The Northern Cape Act separately lists domesticated ornamental koi as a pet species, but does not expressly say this overrides section 55; koi home-keeping status there is **NOT YET CHECKED** pending written provincial guidance.
 
 ### Aquarium plants that must not be grown in a home aquarium
 
