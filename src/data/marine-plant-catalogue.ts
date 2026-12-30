@@ -39,7 +39,7 @@ export const MARINE_PLANT_BATCH_18: PlantCatalogueRecord[] = [
     imageLicense: 'GNU Free Documentation License 1.2 or later',
     imageLicenseUrl: 'https://www.gnu.org/licenses/old-licenses/fdl-1.2.html',
     imageNote: 'Genus-level photograph of green Chaetomorpha algae in a reef-tank refugium; it does not establish the exact species. The file page offers GFDL 1.2 or later.',
-    southAfricaRegulatoryReview: 'Checked against NEMBA 2020 List 2 (National List of Invasive Marine Plant Species) and the CITES Appendices valid from 5 March 2026: no exact listed-taxon match found for this catalogue identity. This is not full legal clearance; current import, collection, possession, trade, provincial and municipal requirements still need separate verification before any availability guidance.',
+    southAfricaRegulatoryReview: 'Checked against NEMBA 2020 List 2 (National List of Invasive Marine Plant Species) and the CITES Appendices valid from 5 March 2026: no exact listed-taxon match found for this catalogue identity. The Marine Living Resources Act defines aquatic plants to include algae found in the sea or on the seashore. Regulation 57 prohibits fishing for, collecting or removing an aquatic plant without a permit; it does not itself state that simple home possession of a legally sourced specimen is prohibited. Import, trade, provincial and municipal requirements still need separate verification before any availability guidance. Do not collect wild marine algae without the required permit.',
     batch: 18,
     status: 'Research preview — not yet a completed care profile'
   },
@@ -76,7 +76,7 @@ export const MARINE_PLANT_BATCH_18: PlantCatalogueRecord[] = [
     imageLicense: 'CC BY-SA 4.0',
     imageLicenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/',
     imageNote: 'Commons caption identifies Gracilaria parvispora growing in a planted marine tank; uploader offers CC BY-SA 4.0.',
-    southAfricaRegulatoryReview: 'Checked against NEMBA 2020 List 2 (National List of Invasive Marine Plant Species) and the CITES Appendices valid from 5 March 2026: no exact listed-taxon match found for this catalogue identity. This is not full legal clearance; current import, collection, possession, trade, provincial and municipal requirements still need separate verification before any availability guidance.',
+    southAfricaRegulatoryReview: 'Checked against NEMBA 2020 List 2 (National List of Invasive Marine Plant Species) and the CITES Appendices valid from 5 March 2026: no exact listed-taxon match found for this catalogue identity. The Marine Living Resources Act defines aquatic plants to include algae found in the sea or on the seashore. Regulation 57 prohibits fishing for, collecting or removing an aquatic plant without a permit; it does not itself state that simple home possession of a legally sourced specimen is prohibited. Import, trade, provincial and municipal requirements still need separate verification before any availability guidance. Do not collect wild marine algae without the required permit.',
     batch: 18,
     status: 'Research preview — not yet a completed care profile'
   },
@@ -113,7 +113,7 @@ export const MARINE_PLANT_BATCH_18: PlantCatalogueRecord[] = [
     imageLicense: 'CC BY-SA 4.0',
     imageLicenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/',
     imageNote: 'Commons caption identifies Halimeda opuntia in a personal planted marine aquarium; uploader offers CC BY-SA 4.0.',
-    southAfricaRegulatoryReview: 'Checked against NEMBA 2020 List 2 (National List of Invasive Marine Plant Species) and the CITES Appendices valid from 5 March 2026: no exact listed-taxon match found for this catalogue identity. This is not full legal clearance; current import, collection, possession, trade, provincial and municipal requirements still need separate verification before any availability guidance.',
+    southAfricaRegulatoryReview: 'Checked against NEMBA 2020 List 2 (National List of Invasive Marine Plant Species) and the CITES Appendices valid from 5 March 2026: no exact listed-taxon match found for this catalogue identity. The Marine Living Resources Act defines aquatic plants to include algae found in the sea or on the seashore. Regulation 57 prohibits fishing for, collecting or removing an aquatic plant without a permit; it does not itself state that simple home possession of a legally sourced specimen is prohibited. Import, trade, provincial and municipal requirements still need separate verification before any availability guidance. Do not collect wild marine algae without the required permit.',
     batch: 18,
     status: 'Research preview — not yet a completed care profile'
   },
@@ -150,7 +150,7 @@ export const MARINE_PLANT_BATCH_18: PlantCatalogueRecord[] = [
     imageLicense: 'CC0 1.0 Universal',
     imageLicenseUrl: 'https://creativecommons.org/publicdomain/zero/1.0/',
     imageNote: 'Commons caption identifies Ulva lactuca growing on a marine quay; uploader dedicated the image to CC0 1.0.',
-    southAfricaRegulatoryReview: 'Checked against NEMBA 2020 List 2 (National List of Invasive Marine Plant Species) and the CITES Appendices valid from 5 March 2026: no exact listed-taxon match found for this catalogue identity. This is not full legal clearance; current import, collection, possession, trade, provincial and municipal requirements still need separate verification before any availability guidance.',
+    southAfricaRegulatoryReview: 'Checked against NEMBA 2020 List 2 (National List of Invasive Marine Plant Species) and the CITES Appendices valid from 5 March 2026: no exact listed-taxon match found for this catalogue identity. The Marine Living Resources Act defines aquatic plants to include algae found in the sea or on the seashore. Regulation 57 prohibits fishing for, collecting or removing an aquatic plant without a permit; it does not itself state that simple home possession of a legally sourced specimen is prohibited. Import, trade, provincial and municipal requirements still need separate verification before any availability guidance. Do not collect wild marine algae without the required permit.',
     batch: 18,
     status: 'Research preview — not yet a completed care profile'
   }
