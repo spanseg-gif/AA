@@ -217,6 +217,31 @@ jobs:
               console.log('PASS: Batch 17 detail page rendered the correct identity and research profile: ' + check.name + ' (' + check.scientificName + ').');
             }
 
+            // Marine Batch 02: all 15 new records must be searchable in Marine Water.
+            await page.goto('https://spanseg-gif.github.io/AA/', { waitUntil: 'domcontentloaded', timeout: 60000 });
+            await page.locator('.nav-item').filter({ hasText: 'Marine Water' }).first().click();
+            await page.locator('.topbar-search').click();
+            const marineSearch = page.locator('.search-box input[placeholder^="Search all fish"]');
+            const marineBatch02Names = [
+              'Ocellaris clownfish','Percula clownfish','Tomato clownfish','Sapphire devil damselfish',
+              'Humbug dascyllus','Yellowtail damselfish','Flame angelfish','Emperor angelfish',
+              'Copperband butterflyfish','Raccoon butterflyfish','Sea goldie','Flame hawkfish',
+              'Canary wrasse','Valentini sharpnose puffer','Yellowtail tang'
+            ];
+            for (const name of marineBatch02Names) {
+              await marineSearch.fill(name);
+              await page.locator('.organism-list-row').filter({ hasText: name }).first().waitFor({ state: 'visible', timeout: 20000 });
+            }
+            await marineSearch.fill('Ocellaris clownfish');
+            const ocellarisRow = page.locator('.organism-list-row').filter({ hasText: 'Ocellaris clownfish' }).first();
+            await ocellarisRow.click();
+            const marineProfile = page.locator('.fish-research-profile');
+            await marineProfile.waitFor({ state: 'visible', timeout: 20000 });
+            const ocellarisText = await marineProfile.innerText();
+            if (!ocellarisText.includes('Amphiprion ocellaris')) throw new Error('Marine Batch 02 Ocellaris profile has the wrong or missing scientific identity.');
+            if (!ocellarisText.includes('NOT YET CHECKED')) throw new Error('Marine Batch 02 legal hold is missing from the rendered Ocellaris profile.');
+            console.log('PASS: all 15 Marine Batch 02 fish are searchable in Marine Water; Ocellaris profile renders identity and legal hold.');
+
             const batch18Details = [
               { name: 'Sleepy Goby', scientificName: 'Psammogobius biocellatus', water: 'Fresh Water', brackishCompatible: true },
               { name: 'Banded Lampeye', scientificName: 'Aplocheilichthys spilauchen', water: 'Brackish Water', brackishCompatible: false },
