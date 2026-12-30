@@ -88,6 +88,14 @@ These records are also withheld, but are **not individually asserted to be prohi
 - NEMBA marine threatened/protected species list, Government Gazette 40875 (30 May 2017): https://www.dffe.gov.za/sites/default/files/legislations/nemba_tops.listofmarinespecies_g40875gon476.pdf
 - DFFE TOPS permit guidance: https://www.dffe.gov.za/bc_permit_tops
 
+## Provincial possession versus trade restrictions
+
+The user’s rule is to remove species where ordinary possession is prohibited, but retain species where the law restricts only buying, selling, transport or release.
+
+- Gauteng’s Nature Conservation Ordinance has separate fish provisions regulating release, sale of live freshwater fish and import into the province. Its possession provision is directed at fish suspected of having been caught unlawfully; it is not a blanket ban on home-aquarium possession.
+- Western Cape’s Nature Conservation Ordinance has fish-specific provisions that regulate sale/buying and import/export/transport of certain fish. A provincial listing that restricts sale or purchase alone is not treated as a possession ban. **Sandelia capensis** therefore remains; it must not be confused with **Sandelia bainsii**, which is nationally possession-restricted under TOPS.
+- Northern Cape’s Nature Conservation Act 9 of 2009, section 43, appears to require a permit to possess live fish unless the fish is listed in Schedule 6. Schedule 5 separately lists “all exotic aquarium fish” as pet species. The interaction between those provisions is not clear from the text checked. No species has been removed solely on this unresolved provincial interpretation.
+
 ## Remaining work
 
-This is a targeted removal pass against the national invasive-species and TOPS schedules above. It does not certify every remaining species against every provincial conservation rule, municipal by-law, CITES listing, import condition or permit-specific restriction. The remaining catalogue still requires a full cross-check against those additional rules before it can be described as completely legally cleared.
+This pass removes confirmed national possession-prohibited or permit-required organisms and excludes live plants whose aquarium cultivation is prohibited. It does not certify every remaining species against every provincial conservation rule, municipal by-law, CITES listing, import condition or permit-specific restriction. In particular, the Northern Cape live-fish possession rule needs authoritative clarification before AA can make a nationwide, permit-free claim.
