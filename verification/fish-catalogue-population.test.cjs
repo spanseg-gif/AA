@@ -56,6 +56,10 @@ test('unreviewed fish do not receive an assumed South African home-keeping clear
   assert.match(catalogueProfiles, /southAfricaStatus: 'NOT YET CHECKED/);
 });
 
+test('Excluded Knysna Seahorse records its separate CITES Appendix II trade control', () => {
+  assert.ok(legalExclusions.includes('The **Knysna Seahorse** (*Hippocampus capensis*) is also covered by the current CITES Appendix II listing for *Hippocampus* spp.'));
+});
+
 test('Axolotl national invasive-list status is separate from its CITES and provincial permit rules', () => {
   assert.ok(legalExclusions.includes('2020 NEMBA List 6 (National List of Invasive Amphibian Species)'));
   assert.ok(legalExclusions.includes('no exact listing was found'));
