@@ -1577,7 +1577,7 @@ Full species notes and sources: `research/catalogue/marine-crustaceans-batch-03.
 
 ## Marine crustacean batch 61 — retrospective legal reconciliation and three pre-add additions — 30 December 2026
 
-The following 13 marine crustacean identities were checked: *Calcinus elegans*, *Enoplometopus debelius*, *Enoplometopus occidentalis*, *Lysmata grabhami*, *Lysmata kuekenthali*, *Ancylomenes pedersoni*, *Hymenocera picta*, *Rhynchocinetes durbanensis*, *Saron marmoratus*, *Stenopus tenuirostris*, *Dardanus megistos*, *Dardanus pedunculatus* and *Stenopus scutellatus*. Ten records were already present when the audit resumed; their check is retrospective. The last three were screened before insertion.
+The following 12 active marine crustacean identities were checked: *Calcinus elegans*, *Enoplometopus debelius*, *Enoplometopus occidentalis*, *Lysmata grabhami*, *Lysmata kuekenthali*, *Ancylomenes pedersoni*, *Hymenocera picta*, *Rhynchocinetes durbanensis*, *Saron marmoratus*, *Stenopus tenuirostris*, *Dardanus megistos*, *Dardanus pedunculatus* and *Stenopus scutellatus*. Ten records were already present when the audit resumed; their check is retrospective. Two further species were screened and inserted; *Dardanus pedunculatus* was screened but held outside the active aquarium catalogue because specialist aquarium references say it is not collected for the home aquarium trade.
 
 - **NEMBA List 10:** no exact listed-taxon match among the 13 names. List 10 includes other named taxa such as *Carcinus maenas*, *Fenneropenaeus indicus*, *Litopenaeus vannamei* and *Penaeus monodon*; these are not synonyms of the records reviewed here.
 - **NEMBA List 9:** freshwater-invertebrate schedule; not used as a marine clearance. Existing freshwater crayfish restrictions remain unchanged.
@@ -1588,3 +1588,17 @@ The following 13 marine crustacean identities were checked: *Calcinus elegans*, 
 - **Important continuing legal hold:** Regulation 55(1) of the Marine Living Resources Act remains unresolved for private aquarium keeping of marine invertebrates. Home keeping remains **NOT CHECKED YET** pending written DFFE clarification. Collection, domestic trade, provincial movement, municipal rules and lawful source remain separate checks. Do not advise release into natural waters.
 
 Full notes: `research/catalogue/marine-crustaceans-batch-03.md`.
+
+## Marine crustacean batch 62 — pre-add legal screen — 30 December 2026
+
+Six additional marine crustacean candidates were screened before insertion: *Calcinus tibicen*, *Enoplometopus daumi*, *Stenopus pyrsonotus*, *Stenopus cyanoscelis*, *Lysmata boggessi* and *Lysmata seticaudata*.
+
+- **NEMBA List 10 (2020):** no exact listed-taxon match among the six names or their recorded synonyms. The list's named marine invasive crustaceans include other taxa such as *Carcinus maenas*, *Fenneropenaeus indicus*, *Litopenaeus vannamei* and *Penaeus monodon*; none is an alias for these candidates.
+- **NEMBA List 9:** freshwater-invertebrate schedule; not used as a marine clearance.
+- **MLRA Annexure 9:** no candidate matches a named prohibited group. *Enoplometopus* belongs to Family Enoplometopidae, not the listed rock-lobster Family Palinuridae. *Calcinus* is a hermit-crab genus; *Stenopus* and *Lysmata* are shrimp genera outside the named groups.
+- **Marine TOPS Notice 476/2017:** exact-name/genus checks returned no match for the six accepted names.
+- **CITES Appendices I, II and III valid from 5 March 2026:** no exact-name match or crustacean higher-taxon listing found.
+- **Marine ornamental imports:** DFFE's current guidance requires a Fisheries Management import permit for marine ornamental specimens intended for aquarium display, including hobbyist aquaria. Any CITES or TOPS permit is additional if a species is listed.
+- **Home keeping:** remains NOT CHECKED YET pending written DFFE clarification of MLRA Regulation 55(1) for marine invertebrates. Collection, domestic trade, provincial movement, municipal rules and lawful source remain separate checks.
+
+Full evidence: `research/catalogue/marine-crustaceans-batch-04.md`.
