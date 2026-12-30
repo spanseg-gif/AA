@@ -65,7 +65,7 @@ const FISH_CATALOGUE_RECORDS: CanonicalCatalogueRecord[] = [
   ...BASE_FISH_CATALOGUE_RECORDS.filter(record => record.id !== 'apistogramma-agassizii'),
   agassizDwarfCichlidAddition,
 ];
-const SELECTABLE_CATALOGUE_ORGANISMS = AQUARIUM_CATALOG.filter(record => record.status !== 'legal-review' && (record.mainCategory !== 'Fish' || record.status === 'published') && (record.kind === 'species' || record.kind === 'research-candidate' || record.kind === 'plant')).sort((a,b) => a.commonName.localeCompare(b.commonName));
+const SELECTABLE_CATALOGUE_ORGANISMS = AQUARIUM_CATALOG.filter(record => record.status !== 'legal-review' && getHomeKeepingLegalSummary(record.researchProfile?.southAfricaLegal) !== 'No' && (record.mainCategory !== 'Fish' || record.status === 'published') && (record.kind === 'species' || record.kind === 'research-candidate' || record.kind === 'plant')).sort((a,b) => a.commonName.localeCompare(b.commonName));
 type Page = 'Home' | 'Project Progress' | 'Research Library' | 'Fresh Water' | 'Marine Water' | 'Brackish Water' | 'Chemistry' | 'Food' | 'AI Search' | 'My Aquarium' | 'Beginner Tank' | 'Fault Finding' | 'Plant Health' | 'Compatibility Checker';
 const primaryPages: { name: Page; icon: typeof Fish; description: string }[] = [
   { name: 'Fresh Water', icon: Waves, description: 'Explore freshwater fish, crustaceans, snails, plants and other life.' },
@@ -343,19 +343,19 @@ function candidateReferenceLabel(reference: string) {
   catch { return reference; }
 }
 
-const getHomeKeepingLegalSummary = (value?: string) => {
+function getHomeKeepingLegalSummary(value?: string) {
   const legal = (value || '').toLowerCase();
   // Keep the app focused on the single question: may this be kept at home?
   // Import, buying, selling, transport, collection and release are separate.
   if (/\b(no ordinary home[- ]possession|home keeping:\s*no|home[- ]keeping\s*[:=]\s*no|must not be kept|not allowed to keep|home possession.{0,50}(?:prohibited|not allowed)|prohibited.{0,50}(?:home possession|keeping at home|private possession))\b/.test(legal)) {
     return 'No';
   }
-  if (/\b(home keeping|home possession|keep in any aquarium).{0,120}(?:permit needed|permit required|requires? a permit|without a permit)|(?:permit needed|required)\s+(?:to keep|for home keeping|for home possession)|requires? a permit to (?:keep|possess)|permit to possess any live fish|permit required for ordinary home possession)\b/.test(legal)) {
+  if (/\b(home keeping|home possession|keep in any aquarium).{0,120}(?:permit needed|permit required|requires? a permit|without a permit)|(?:permit needed|required)\s+(?:to keep|for home keeping|for home possession)|requires? a permit to (?:keep|possess)|possession permit required|permit to possess any live fish|permit required for ordinary home possession)\b/.test(legal)) {
     return 'Need a permit';
   }
   // Default to Yes where no home-keeping prohibition or permit rule is identified.
   return 'Yes';
-};
+}
 
 function CandidateResearchCard({ candidate, compact = false, onOpen }: { candidate: (typeof CATALOGUE_RESEARCH_CANDIDATES)[number]; compact?: boolean; onOpen?: () => void }) {
   if (compact) return (
@@ -665,9 +665,10 @@ function App() {
       ? 'Crustaceans'
       : 'Snails and molluscs';
   const visibleWaterTypeFishRecords = FISH_CATALOGUE_RECORDS.filter(record =>
-    isCatalogueRecordVisibleInWaterType(record, currentWaterType)
+    getHomeKeepingLegalSummary(record.researchProfile?.southAfricaLegal) !== 'No' && isCatalogueRecordVisibleInWaterType(record, currentWaterType)
   );
   const visibleFishGroupRecords = FISH_CATALOGUE_RECORDS.filter(record =>
+    getHomeKeepingLegalSummary(record.researchProfile?.southAfricaLegal) !== 'No' &&
     record.categoryId === 'fish' &&
     record.subcategory === activeDirectoryGroup &&
     isCatalogueRecordVisibleInWaterType(record, currentWaterType)
@@ -925,9 +926,9 @@ function App() {
                         </div>
                       ) : (currentCategory.id === 'shrimp' || currentCategory.id === 'crustaceans' || currentCategory.id === 'shrimp-crustaceans' || currentCategory.id === 'snails-molluscs' || currentCategory.id === 'molluscs' || currentCategory.id === 'invertebrates') ? (
                         <section className="candidate-research-section">
-                          <div className="fish-directory-heading"><div><h3>{activeDirectoryGroup}</h3><p>{activeResearchCandidateCategory === 'Crustaceans' ? 'Marine crustacean' : 'Snail and mollusc'} catalogue candidates. Each entry is individually listed; uncertain taxonomy, water type or husbandry remains flagged for review.</p></div><span>{CATALOGUE_RESEARCH_CANDIDATES.filter(candidate => candidate.category === activeResearchCandidateCategory && candidate.subcategory === activeDirectoryGroup && (candidate.waterTypes?.includes(currentWaterType as WaterType) === true)).length} entries</span></div>
+                          <div className="fish-directory-heading"><div><h3>{activeDirectoryGroup}</h3><p>{activeResearchCandidateCategory === 'Crustaceans' ? 'Marine crustacean' : 'Snail and mollusc'} catalogue candidates. Each entry is individually listed; uncertain taxonomy, water type or husbandry remains flagged for review.</p></div><span>{CATALOGUE_RESEARCH_CANDIDATES.filter(candidate => getHomeKeepingLegalSummary(candidate.profile?.southAfricaStatus) !== 'No' && candidate.category === activeResearchCandidateCategory && candidate.subcategory === activeDirectoryGroup && (candidate.waterTypes?.includes(currentWaterType as WaterType) === true)).length} entries</span></div>
                           <div className="candidate-research-grid">
-                            {selectedResearchCandidate ? <><button type="button" className="back-button" onClick={() => setSelectedResearchCandidate(null)}><ArrowLeft size={15}/> Back to {activeDirectoryGroup}</button><CandidateResearchCard candidate={CATALOGUE_RESEARCH_CANDIDATES.find(candidate => candidate.id === selectedResearchCandidate)!} /></> : CATALOGUE_RESEARCH_CANDIDATES.filter(candidate => candidate.category === activeResearchCandidateCategory && candidate.subcategory === activeDirectoryGroup && (candidate.waterTypes?.includes(currentWaterType as WaterType) === true) && (candidate.commonName + ' ' + candidate.scientificName + ' ' + (candidate.aliases || []).join(' ')).toLowerCase().includes(directorySearch.toLowerCase())).map(candidate => <button type="button" className="organism-card-open organism-list-row" key={candidate.id} aria-label={`Open ${candidate.commonName} individual entry`} onClick={() => setSelectedResearchCandidate(candidate.id)}><span><strong>{candidate.commonName}</strong></span><ChevronRight size={18}/></button>)}
+                            {selectedResearchCandidate ? <><button type="button" className="back-button" onClick={() => setSelectedResearchCandidate(null)}><ArrowLeft size={15}/> Back to {activeDirectoryGroup}</button><CandidateResearchCard candidate={CATALOGUE_RESEARCH_CANDIDATES.find(candidate => candidate.id === selectedResearchCandidate)!} /></> : CATALOGUE_RESEARCH_CANDIDATES.filter(candidate => getHomeKeepingLegalSummary(candidate.profile?.southAfricaStatus) !== 'No' && candidate.category === activeResearchCandidateCategory && candidate.subcategory === activeDirectoryGroup && (candidate.waterTypes?.includes(currentWaterType as WaterType) === true) && (candidate.commonName + ' ' + candidate.scientificName + ' ' + (candidate.aliases || []).join(' ')).toLowerCase().includes(directorySearch.toLowerCase())).map(candidate => <button type="button" className="organism-card-open organism-list-row" key={candidate.id} aria-label={`Open ${candidate.commonName} individual entry`} onClick={() => setSelectedResearchCandidate(candidate.id)}><span><strong>{candidate.commonName}</strong></span><ChevronRight size={18}/></button>)}
                           </div>
                           {CATALOGUE_RESEARCH_CANDIDATES.filter(candidate => candidate.category === activeResearchCandidateCategory && candidate.subcategory === activeDirectoryGroup && (candidate.waterTypes?.includes(currentWaterType as WaterType) === true)).length === 0 && <div className="directory-next-level"><h3>No entries assigned to this group yet</h3><p>Other candidates remain under their researched subcategories.</p></div>}
                         </section>
@@ -956,9 +957,9 @@ function App() {
                          </div>
                        ) : currentCategory.id === 'plants-algae' ? (
                          <div className="candidate-research-section">
-                           <div className="fish-directory-heading"><div><h3>{selectedOrganism ? AQUARIUM_CATALOG.find(record => record.id === selectedOrganism.id)?.commonName || 'Marine plant profile' : activeDirectoryGroup}</h3><p>{selectedOrganism ? 'Marine plant or macroalgae research profile and recorded care requirements.' : 'Marine macroalgae and seagrasses are listed separately from freshwater plants. Each entry includes its own image and source information where verified.'}</p></div>{!selectedOrganism && <span>{AQUARIUM_CATALOG.filter(record => record.domain === 'Organisms' && record.kind === 'plant' && record.categoryId === 'plants-algae' && record.status !== 'legal-review' && record.subcategory === activeDirectoryGroup && record.waterTypes.includes('Marine')).length} entries</span>}</div>
+                           <div className="fish-directory-heading"><div><h3>{selectedOrganism ? AQUARIUM_CATALOG.find(record => record.id === selectedOrganism.id)?.commonName || 'Marine plant profile' : activeDirectoryGroup}</h3><p>{selectedOrganism ? 'Marine plant or macroalgae research profile and recorded care requirements.' : 'Marine macroalgae and seagrasses are listed separately from freshwater plants. Each entry includes its own image and source information where verified.'}</p></div>{!selectedOrganism && <span>{AQUARIUM_CATALOG.filter(record => record.domain === 'Organisms' && record.kind === 'plant' && record.categoryId === 'plants-algae' && record.status !== 'legal-review' && getHomeKeepingLegalSummary((record.sourceRecord as any)?.southAfricaRegulatoryReview) !== 'No' && record.subcategory === activeDirectoryGroup && record.waterTypes.includes('Marine')).length} entries</span>}</div>
                            <div className="candidate-research-grid">
-                             {AQUARIUM_CATALOG.filter(record => record.domain === 'Organisms' && record.kind === 'plant' && record.categoryId === 'plants-algae' && record.status !== 'legal-review' && record.subcategory === activeDirectoryGroup && record.waterTypes.includes('Marine') && (!selectedOrganism || selectedOrganism.id === record.id) && [record.commonName, record.scientificName || '', ...record.aliases].join(' ').toLowerCase().includes(directorySearch.toLowerCase())).map(record => !selectedOrganism ? (
+                             {AQUARIUM_CATALOG.filter(record => record.domain === 'Organisms' && record.kind === 'plant' && record.categoryId === 'plants-algae' && record.status !== 'legal-review' && getHomeKeepingLegalSummary((record.sourceRecord as any)?.southAfricaRegulatoryReview) !== 'No' && record.subcategory === activeDirectoryGroup && record.waterTypes.includes('Marine') && (!selectedOrganism || selectedOrganism.id === record.id) && [record.commonName, record.scientificName || '', ...record.aliases].join(' ').toLowerCase().includes(directorySearch.toLowerCase())).map(record => !selectedOrganism ? (
                                <button type="button" className="organism-card-open organism-list-row" key={record.id} onClick={() => setSelectedOrganism({ kind: 'catalogue', id: record.id })}><span><strong>{record.commonName}</strong></span><ChevronRight size={18}/></button>
                              ) : (
                                <article className="candidate-research-card organism-directory-card" key={record.id}>
