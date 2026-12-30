@@ -26,7 +26,6 @@ A GitHub-only audit of the active canonical fish inventory found **93 Brackish-a
 - **Duncker's river garfish** — `zenarchopterus-dunckeri`
 - **Rainwater killifish** — `lucania-parva`
 - **Mummichog** — `fundulus-heteroclitus`
-- **Gulf pipefish** — `syngnathus-scovelli`
 - **Sheepshead minnow** — `cyprinodon-variegatus`
 - **Gulf killifish** — `fundulus-grandis`
 - **Jarbua terapon** — `terapon-jarbua`
@@ -58,7 +57,6 @@ A fourth pass added four more licensed photographs from the same queue:
 
 - **Estuary Glassfish** — `ambassis-marianus` (iNaturalist/Commons photo, CC BY 4.0; retouched version noted)
 - **Super Klipfish** — `clinus-superciliosus` (South African reef photograph, CC BY-SA 4.0)
-- **Short-tailed Pipefish** — `microphis-brachyurus` (two specimens, CC BY-SA 4.0)
 - **Hogchoker** — `trinectes-maculatus` (Flickr-origin photograph, CC BY 2.0)
 
 
@@ -264,7 +262,6 @@ Ten new canonical fish identities were checked against the GitHub-only register 
 - **Rainwater Killifish** — *Lucania parva* · Other brackish fish · Freshwater, Brackish, Marine · `lucania-parva`
 - **Mummichog** — *Fundulus heteroclitus* · Other brackish fish · Freshwater, Brackish, Marine · `fundulus-heteroclitus`
 - **Hogchoker** — *Trinectes maculatus* · Other brackish fish · Freshwater, Brackish, Marine · `trinectes-maculatus`
-- **Gulf Pipefish** — *Syngnathus scovelli* · Other brackish fish · Brackish, Marine · `syngnathus-scovelli`
 - **Sheepshead Minnow** — *Cyprinodon variegatus* · Other brackish fish · Freshwater, Brackish, Marine · `cyprinodon-variegatus`
 - **Diamond Killifish** — *Adinia xenica* · Other brackish fish · Brackish · `adinia-xenica`
 - **Estuary Glassfish** — *Ambassis marianus* · Other brackish fish · Freshwater, Brackish · `ambassis-marianus`
@@ -438,12 +435,9 @@ Sources: [ScotCat — L142/LDA033](https://www.scotcat.com/loricariidae/baryanci
 
 The next 32 fish without candidates were searched. Six reusable photographs were found and added provisionally:
 
-- **Longsnout Pipefish** — `syngnathus-temminckii`
 - **Barehead Goby** — `caffrogobius-nudiceps`
 - **White Sea Catfish** — `galeichthys-feliceps`
 - **Cape Moony** — `monodactylus-falciformis`
-- **River Pipefish** — `syngnathus-watermeyeri`
-- **Belly Pipefish** — `hippichthys-heptagonus`
 
 Each candidate retains its file/source caption, credit and licence wording. The Fishes of Australia pipefish image states CC BY Attribution without a version number; that wording is preserved exactly rather than assuming a version. All six remain provisional.
 
@@ -475,7 +469,6 @@ These Commons files carry a **“No rights reserved”** permission statement, a
 
 A fifth search pass added three more provisional photographs:
 
-- **Knysna Seahorse** — `hippocampus-capensis` (Cape Town photograph, CC BY 2.0)
 - **Greenback Mullet** — `planiliza-subviridis` (Fishes of Australia source, CC BY 3.0)
 - **Grey Eel-catfish** — `plotosus-canius` (underwater photograph, CC BY 3.0)
 
@@ -1275,7 +1268,6 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Rainwater Killifish** — *Lucania parva* · Other brackish fish · Freshwater, Brackish, Marine · `lucania-parva`
 - **Mummichog** — *Fundulus heteroclitus* · Other brackish fish · Freshwater, Brackish, Marine · `fundulus-heteroclitus`
 - **Hogchoker** — *Trinectes maculatus* · Other brackish fish · Freshwater, Brackish, Marine · `trinectes-maculatus`
-- **Gulf Pipefish** — *Syngnathus scovelli* · Pipefish and seahorses · Brackish, Marine · `syngnathus-scovelli`
 - **Sheepshead Minnow** — *Cyprinodon variegatus* · Other brackish fish · Freshwater, Brackish, Marine · `cyprinodon-variegatus`
 - **Diamond Killifish** — *Adinia xenica* · Killifish · Brackish · `adinia-xenica`
 - **Estuary Glassfish** — *Ambassis marianus* · Other brackish fish · Freshwater, Brackish · `ambassis-marianus`
@@ -1286,20 +1278,15 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Knysna Sandgoby** — *Psammogobius knysnaensis* · Gobies · Brackish · `psammogobius-knysnaensis`
 - **Cape Halfbeak** — *Hyporhamphus capensis* · Halfbeaks · Brackish, Marine · `hyporhamphus-capensis`
 - **Prison Goby** — *Caffrogobius gilchristi* · Gobies · Brackish, Marine · `caffrogobius-gilchristi`
-- **Short-tailed Pipefish** — *Microphis brachyurus* · Other brackish fish · Freshwater, Brackish, Marine · `microphis-brachyurus`
-- **Longsnout Pipefish** — *Syngnathus temminckii* · Pipefish and seahorses · Brackish, Marine · `syngnathus-temminckii`
 - **Speartail Goby** — *Oxyurichthys keiensis* · Gobies · Brackish, Marine · `oxyurichthys-keiensis`
 - **Bot River Klipfish** — *Clinus spatulatus* · Blennies and klipfish · Brackish · `clinus-spatulatus`
 - **Baldy** — *Caffrogobius natalensis* · Gobies · Brackish, Marine · `caffrogobius-natalensis`
 - **Barehead Goby** — *Caffrogobius nudiceps* · Gobies · Brackish, Marine · `caffrogobius-nudiceps`
 - **Blackthroat Goby** — *Favonigobius melanobranchus* · Gobies · Brackish, Marine · `favonigobius-melanobranchus`
 - **Tropical Sand Goby** — *Favonigobius reichei* · Gobies · Brackish, Marine · `favonigobius-reichei`
-- **Belly Pipefish** — *Hippichthys heptagonus* · Other brackish fish · Freshwater, Brackish · `hippichthys-heptagonus`
 - **Eyebrow Goby** — *Oxyurichthys ophthalmonema* · Gobies · Brackish, Marine · `oxyurichthys-ophthalmonema`
 - **Shadow Goby** — *Yongeichthys nebulosus* · Gobies · Brackish, Marine · `yongeichthys-nebulosus`
 - **Bearded Eelgoby** — *Trypauchenopsis intermedia* · Gobies · Brackish · `trypauchenopsis-intermedia`
-- **Bellybarred Pipefish** — *Hippichthys spicifer* · Other brackish fish · Freshwater, Brackish · `hippichthys-spicifer`
-- **River Pipefish** — *Syngnathus watermeyeri* · Pipefish and seahorses · Brackish · `syngnathus-watermeyeri`
 - **Cape Moony** — *Monodactylus falciformis* · Scats and monos · Brackish, Marine · `monodactylus-falciformis`
 - **White Sea Catfish** — *Galeichthys feliceps* · Catfish · Brackish, Marine · `galeichthys-feliceps`
 - **Southern Mullet** — *Chelon richardsonii* · Mullets · Brackish, Marine · `chelon-richardsonii`
@@ -1316,7 +1303,6 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Blackchin Tilapia** — *Sarotherodon melanotheron* · Other brackish fish · Freshwater, Brackish, Marine · `sarotherodon-melanotheron`
 - **White Steenbras** — *Lithognathus lithognathus* · Seabreams · Brackish, Marine · `lithognathus-lithognathus`
 - **Blacktail** — *Diplodus capensis* · Seabreams · Brackish, Marine · `diplodus-capensis`
-- **Knysna Seahorse** — *Hippocampus capensis* · Pipefish and seahorses · Brackish · `hippocampus-capensis`
 - **Striped Eel Catfish** — *Plotosus lineatus* · Catfish · Brackish, Marine · `plotosus-lineatus`
 - **Grey Eel-catfish** — *Plotosus canius* · Other brackish fish · Freshwater, Brackish, Marine · `plotosus-canius`
 - **Grunting Toadfish** — *Allenbatrachus grunniens* · Toadfish · Brackish, Marine · `allenbatrachus-grunniens`
@@ -1326,7 +1312,6 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Paraná Freshwater Sole** — *Catathyridium jenynsii* · Other freshwater fish · Freshwater · `catathyridium-jenynsii`
 - **Colombian Toothed Flounder (trade form)** — *Cyclopsetta sp. "Colombia"* · Flatheads and flounders · Brackish · `cyclopsetta-sp-colombia`
 - **Mekong Tiger Perch** — *Datnioides undecimradiatus* · Other freshwater fish · Freshwater · `datnioides-undecimradiatus`
-- **Giant Grouper** — *Epinephelus lanceolatus* · Groupers · Brackish, Marine · `epinephelus-lanceolatus`
 - **Atlantic Tarpon** — *Megalops atlanticus* · Other brackish fish · Freshwater, Brackish, Marine · `megalops-atlanticus`
 - **Bartail Flathead** — *Platycephalus indicus* · Flatheads and flounders · Brackish, Marine · `platycephalus-indicus`
 
@@ -1349,7 +1334,6 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 
 - **Sleepy Goby** — *Psammogobius biocellatus* · Gobies · Freshwater, Brackish, Marine · `psammogobius-biocellatus`
 - **Banded Lampeye** — *Aplocheilichthys spilauchen* · Killifish · Brackish · `aplocheilichthys-spilauchen`
-- **Beady Pipefish** — *Hippichthys penicillus* · Pipefish and seahorses · Freshwater, Brackish, Marine · `hippichthys-penicillus`
 - **Smallmouth Hardyhead** — *Atherinosoma microstoma* · Hardyheads and silversides · Freshwater, Brackish, Marine · `atherinosoma-microstoma`
 - **Black Bream** — *Acanthopagrus butcheri* · Seabreams · Brackish, Marine · `acanthopagrus-butcheri`
 - **Pacific Blue-eye** — *Pseudomugil signifer* · Other freshwater fish · Freshwater, Brackish, Marine · `pseudomugil-signifer`
@@ -1682,8 +1666,6 @@ Ten new canonical records were checked against the GitHub-only register and allo
 - **Knysna Sandgoby** — *Psammogobius knysnaensis* · Other brackish fish · Brackish · `psammogobius-knysnaensis`
 - **Cape Halfbeak** — *Hyporhamphus capensis* · Other brackish fish · Brackish, Marine · `hyporhamphus-capensis`
 - **Prison Goby** — *Caffrogobius gilchristi* · Other brackish fish · Brackish, Marine · `caffrogobius-gilchristi`
-- **Short-tailed Pipefish** — *Microphis brachyurus* · Other brackish fish · Freshwater, Brackish, Marine · `microphis-brachyurus`
-- **Longsnout Pipefish** — *Syngnathus temminckii* · Other brackish fish · Brackish, Marine · `syngnathus-temminckii`
 - **Speartail Goby** — *Oxyurichthys keiensis* · Other brackish fish · Brackish, Marine · `oxyurichthys-keiensis`
 
 **Batch 10 controls:** all ten identities are new and unique in the 802-row register. Common names are primary catalogue labels; scientific names are retained for identity and duplicate checks. All ten profiles are connected to the shared research-profile map, contain twelve research sections and the ten distinct Feeding fields, and keep source references in the bottom References section. All remain research-incomplete. No exact-identity image with a verified AA reuse licence has been cleared for any Batch 10 fish. South African import, possession, collection and transport requirements remain unverified; the Naked Goby has an additional historic local collection-permit warning that must be rechecked against current law.
@@ -1698,11 +1680,9 @@ Ten new canonical records were checked against the GitHub-only register and allo
 - **Barehead Goby** — *Caffrogobius nudiceps* · Other brackish fish · Brackish, Marine · `caffrogobius-nudiceps`
 - **Blackthroat Goby** — *Favonigobius melanobranchus* · Other brackish fish · Brackish, Marine · `favonigobius-melanobranchus`
 - **Tropical Sand Goby** — *Favonigobius reichei* · Other brackish fish · Brackish, Marine · `favonigobius-reichei`
-- **Belly Pipefish** — *Hippichthys heptagonus* · Other brackish fish · Freshwater, Brackish · `hippichthys-heptagonus`
 - **Eyebrow Goby** — *Oxyurichthys ophthalmonema* · Other brackish fish · Brackish, Marine · `oxyurichthys-ophthalmonema`
 - **Shadow Goby** — *Yongeichthys nebulosus* · Other brackish fish · Brackish, Marine · `yongeichthys-nebulosus`
 - **Bearded Eelgoby** — *Trypauchenopsis intermedia* · Other brackish fish · Brackish · `trypauchenopsis-intermedia`
-- **Bellybarred Pipefish** — *Hippichthys spicifer* · Other brackish fish · Freshwater, Brackish · `hippichthys-spicifer`
 
 **Batch 11 controls:** ten new IDs screened against the GitHub-only register. Common names remain primary labels; scientific names are retained for identity checks. Profiles are connected to the shared research map and retain the ten distinct Feeding fields, twelve research sections and bottom-only References. All ten remain research-incomplete. Bot River Klipfish is Endangered and must not be collected or recommended for stocking; Blackthroat Goby has an old South African Endangered assessment and only a single historical local specimen record; Tropical Sand Goby is rare in historical South African records. Shadow Goby carries tetrodotoxin in skin and internal organs, a handling/food-safety caution. No exact-identity image with verified AA reuse permission has been cleared. Current South African import, possession, collection and transport requirements remain unverified.
 
@@ -1711,7 +1691,6 @@ Ten new canonical records were checked against the GitHub-only register and allo
 
 ## Brackish fish research batch 12 — 28 December 2026
 
-- **River Pipefish** — *Syngnathus watermeyeri* · Other brackish fish · Brackish · `syngnathus-watermeyeri`
 - **Cape Moony** — *Monodactylus falciformis* · Other brackish fish · Freshwater, Brackish, Marine · `monodactylus-falciformis`
 - **White Sea Catfish** — *Galeichthys feliceps* · Other brackish fish · Brackish, Marine · `galeichthys-feliceps`
 - **Southern Mullet** — *Chelon richardsonii* · Other brackish fish · Freshwater, Brackish, Marine · `chelon-richardsonii`
