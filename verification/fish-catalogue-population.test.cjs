@@ -52,8 +52,8 @@ test('fish register contains 856 unique canonical listings', () => {
 
 
 test('unreviewed fish do not receive an assumed South African home-keeping clearance', () => {
-  assert.match(data, /southAfricaLegal: 'NOT YET CHECKED — no species-specific South African home-keeping decision has been verified/);
-  assert.match(data, /southAfricaLegal: 'NOT YET CHECKED/);
+  assert.match(catalogueProfiles, /southAfricaStatus: 'NOT YET CHECKED — no species-specific South African home-keeping decision has been verified/);
+  assert.match(catalogueProfiles, /southAfricaStatus: 'NOT YET CHECKED/);
 });
 
 test('public fish profiles hide internal research completion labels and show current inventory progress', () => {
