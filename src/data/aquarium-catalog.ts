@@ -562,6 +562,8 @@ const plantRecords: CanonicalCatalogueRecord[] = [...FRESHWATER_PLANT_BATCH_01, 
     'azolla-mexicana',
     'azolla-pinnata',
     'salvinia-cucullata-var',
+    // Taxonomic synonym merged into salvinia-auriculata and retained as a searchable alias.
+    'salvinia-rotundifolia',
   ].includes(record.id))
 .map(record => ({
   id: record.id,
