@@ -22,6 +22,8 @@ type AdditionalPhoto = {
 const ADMIN_EMAIL = 'spanseg@gmail.com';
 const BUCKET = 'aa-catalogue-images';
 const MAX_ADDITIONAL = 5;
+const AI_CREDIT = 'Aquarium Adventures (AI-generated)';
+const AI_PERMISSION = 'Reuse permission granted by Aquarium Adventures — may be reused anywhere, at any time.';
 
 async function prepareWebImage(file: File): Promise<Blob> {
   const bitmap = await createImageBitmap(file);
@@ -51,11 +53,11 @@ export default function FishAdditionalPhotoGallery({ record, hasPrimary = true }
   const [replacePhoto, setReplacePhoto] = useState<AdditionalPhoto | null>(null);
   const [file, setFile] = useState<File | null>(null);
   const [preview, setPreview] = useState('');
-  const [credit, setCredit] = useState('');
+  const [credit, setCredit] = useState(AI_CREDIT);
   const [sourceUrl, setSourceUrl] = useState('');
-  const [licence, setLicence] = useState('User-owned photograph — permission granted for Aquarium Adventures');
+  const [licence, setLicence] = useState(AI_PERMISSION);
   const [licenceUrl, setLicenceUrl] = useState('');
-  const [kind, setKind] = useState<'photograph' | 'ai_generated'>('photograph');
+  const [kind, setKind] = useState<'photograph' | 'ai_generated'>('ai_generated');
   const [match, setMatch] = useState<'exact' | 'lookalike'>('exact');
   const [notes, setNotes] = useState('');
   const [rightsConfirmed, setRightsConfirmed] = useState(false);
@@ -92,8 +94,8 @@ export default function FishAdditionalPhotoGallery({ record, hasPrimary = true }
 
   const closeUpload = () => {
     setUploadOpen(false); setReplacePhoto(null); setFile(null); setPreview('');
-    setCredit(''); setSourceUrl(''); setLicence('User-owned photograph — permission granted for Aquarium Adventures');
-    setLicenceUrl(''); setKind('photograph'); setMatch('exact'); setNotes(''); setRightsConfirmed(false);
+    setCredit(AI_CREDIT); setSourceUrl(''); setLicence(AI_PERMISSION);
+    setLicenceUrl(''); setKind('ai_generated'); setMatch('exact'); setNotes('AI-generated image; reuse permission granted by Aquarium Adventures.'); setRightsConfirmed(false);
     setError(''); setMessage('');
   };
 
@@ -215,7 +217,7 @@ export default function FishAdditionalPhotoGallery({ record, hasPrimary = true }
             <label>Original source URL (optional)<input type="url" value={sourceUrl} onChange={event => setSourceUrl(event.target.value)}/></label>
             <label>Image rights / licence<input value={licence} onChange={event => setLicence(event.target.value)} required/></label>
             <label>Licence URL (optional)<input type="url" value={licenceUrl} onChange={event => setLicenceUrl(event.target.value)}/></label>
-            <label>Image type<select value={kind} onChange={event => setKind(event.target.value as 'photograph' | 'ai_generated')}><option value="photograph">Photograph</option><option value="ai_generated">AI-generated artwork</option></select></label>
+            <label>Image type<select value={kind} onChange={event => { const next = event.target.value as 'photograph' | 'ai_generated'; setKind(next); if (next === 'ai_generated') { setCredit(AI_CREDIT); setLicence(AI_PERMISSION); setSourceUrl(''); setNotes('AI-generated image; reuse permission granted by Aquarium Adventures.'); } else { setCredit(''); setLicence(''); setSourceUrl(''); setNotes(''); } }}><option value="photograph">Photograph</option><option value="ai_generated">AI-generated artwork</option></select></label>
             <label>Species match<select value={match} onChange={event => setMatch(event.target.value as 'exact' | 'lookalike')}><option value="exact">Exact species</option><option value="lookalike">Lookalike — label as such</option></select></label>
             <label>Notes (optional)<textarea value={notes} onChange={event => setNotes(event.target.value)} rows={2}/></label>
             <label className="fish-additional-rights-confirm"><input type="checkbox" checked={rightsConfirmed} onChange={event => setRightsConfirmed(event.target.checked)}/> I own this image or have permission to use it in Aquarium Adventures, and the selected species match is accurate to the best of my knowledge.</label>
