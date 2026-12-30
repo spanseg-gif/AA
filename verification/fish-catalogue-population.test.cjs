@@ -1707,6 +1707,12 @@ test('South African possession and cultivation exclusions stay out of the active
   assert.ok(catalogue.includes('CITY OF TSHWANE — HOME AQUARIUM FISH: NOT CHECKED YET'), 'Tshwane fish status must remain unresolved pending City confirmation');
   assert.ok(catalogue.includes('LAN 1539 of 2017') && catalogue.includes('LAN 1457 of 2018'), 'Tshwane by-law and correction sources must accompany the caution');
   assert.ok(legalExclusions.includes('ordinary home aquarium fish: **NOT CHECKED YET** at municipal level'), 'Legal register must not overstate Tshwane home-keeping clearance');
+  assert.ok(catalogue.includes('const johannesburgMunicipalFishNote ='), 'Johannesburg aquarium-fish municipal caution must be defined');
+  assert.ok(catalogue.includes('const ethekwiniMunicipalFishNote ='), 'eThekwini aquarium-fish municipal caution must be defined');
+  assert.match(catalogue, /const legalNoteText = \([\s\S]*johannesburgMunicipalFishNote[\s\S]*ethekwiniMunicipalFishNote/, 'Johannesburg and eThekwini cautions must be included in fish legal profiles');
+  assert.ok(catalogue.includes('prom-health-by-laws-as-amended-2007-2008-2011') && catalogue.includes('public-health-by-law-final-april-2022-for-pp.pdf'), 'Johannesburg and eThekwini municipal sources must accompany the cautions');
+  assert.ok(legalExclusions.includes('Johannesburg municipal home keeping **NOT YET CHECKED**'), 'Legal register must preserve Johannesburg uncertainty');
+  assert.ok(legalExclusions.includes('current municipal position for aquarium fish remains **NOT YET CHECKED**'), 'Legal register must preserve eThekwini uncertainty');
 
   const caraCategory1PlantIds = ["azolla-filiculoides","egeria-densa","eichhornia-crassipes","elodea-canadensis","myriophyllum-aquaticum","myriophyllum-spicatum","pistia-stratiotes","salvinia-minima","salvinia-natans","salvinia-molesta","salvinia-cucullata","salvinia-auriculata","salvinia-oblongifolia","salvinia-rotundifolia","salvinia-cucullata-var"];
   for (const id of caraCategory1PlantIds) {
