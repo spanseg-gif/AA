@@ -514,7 +514,8 @@ const plantRecords: CanonicalCatalogueRecord[] = [...FRESHWATER_PLANT_BATCH_01, 
   // or emersed growth, not reliable permanent submerged aquarium culture.
   .filter(record => ![
     // Pond, wetland-margin or emergent-only plants without established aquarium use.
-    // NEMBA invasive aquatic plants: aquarium cultivation is a restricted activity.
+    // Confirmed NEMBA-listed aquatic plants and taxonomic synonyms are excluded: possession exemptions do not authorise growing or propagating them in an aquarium.
+    // Other Azolla and Salvinia records are conservatively withheld where the listed subspecies/family wording does not resolve the catalogue identity.
     'azolla-caroliniana',
     'azolla-filiculoides',
     'azolla-mexicana',
