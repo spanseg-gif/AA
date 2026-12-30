@@ -1956,6 +1956,19 @@ The 51 candidates were rechecked against all 17 taxa in NEMBA List 10 with accep
 
 The Free State Nature Conservation Regulations confirm that Regulation 12 was replaced by Provincial Notice 61 of 4 April 1996 and refers to the Department of Agriculture's “Consolidated List for Freshwater Fish” (Directorate of Plant and Quality Control). I found the regulation text but not the separate incorporated list. The 2020 national NEMBA List 7 is not a proven substitute. Free State home-keeping status therefore remains **NOT CHECKED YET** for each fish until the exact list or written provincial confirmation is obtained.
 
+### Free State Regulation 14 — aquarium invertebrate import and live sale
+
+The Free State Nature Conservation Regulations published under Administrator's Notice 184 of 12 August 1983 place regulations 10–14 under Part 3, “Fish and Other Aquatic Animals”. Regulation 14 says a permit is required to import into the Province, sell alive, or place/release in any waters any aquatic animal other than a fish.
+
+This is separate from Regulation 12:
+- Regulation 12 applies to prohibited fish on the Department of Agriculture's missing Consolidated List and expressly includes keeping those listed fish in captivity.
+- Regulation 14 does **not** expressly list buying or private home keeping as restricted activities. Do not turn it into a blanket home-possession ban.
+- “Aquatic animal” is not defined in the regulation text. Its broad wording may include aquarium invertebrates such as shrimp, crabs and snails, but the Free State authority should confirm its application, especially to marine aquarium invertebrates.
+
+**Provisional AA treatment:** for aquarium invertebrates, flag a permit concern for importing them into the Free State and for selling them alive within the Province; do not state that purchase or ordinary home possession is prohibited by Regulation 14 alone. Placement or release into waters is also permit-controlled. Keep the exact scope of “aquatic animal” **NOT YET CONFIRMED** pending written provincial clarification.
+
+The DFFE freshwater-aquaculture guidance currently lists Leon Barkhuizen at the Free State Department of Economic, Small Business Development, Tourism and Environmental Affairs as a contact for freshwater-aquaculture species authorisations (083 256 9446; barkhuizenl@detea.fs.gov.za). This is a route to ask for the current consolidated fish list and the Regulation 14 interpretation; it is not evidence that the contact has already confirmed either point.
+
 Sources:
 - NEMBA Alien and Invasive Species Lists, Government Gazette 43726 (18 September 2020), including Notice 1, Notice 2 and List 7: https://www.dffe.gov.za/sites/default/files/legislations/nemba_invasivespecieslist_g43726gon1003.pdf
 - NEMBA commencement Notice 115, Government Gazette 44182 (24 February 2021): https://www.dffe.gov.za/sites/default/files/legislations/nemba_alieninvasivespeciesregulationcommencement_g44182gon115_0.pdf
