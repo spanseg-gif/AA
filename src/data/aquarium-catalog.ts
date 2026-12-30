@@ -555,18 +555,16 @@ const plantRecords: CanonicalCatalogueRecord[] = [...FRESHWATER_PLANT_BATCH_01, 
     'pistia-stratiotes',
     'pontederia-cordata',
     'sagittaria-platyphylla',
-    // Conservative taxonomic/legal holds: the Gazette's listed subspecies or
-    // Salvinaceae wording does not resolve these catalogue identities precisely.
+    // Conservative national taxonomic/legal holds: the Gazette's listed Azolla
+    // subspecies and Salvinia wording do not resolve these catalogue identities precisely.
     'azolla-caroliniana',
     'azolla-mexicana',
     'azolla-pinnata',
-    'salvinia-auriculata',
     'salvinia-cucullata',
     'salvinia-cucullata-var',
     'salvinia-molesta',
     'salvinia-natans',
     'salvinia-oblongifolia',
-    'salvinia-rotundifolia',
   ].includes(record.id))
 .map(record => ({
   id: record.id,
