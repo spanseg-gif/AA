@@ -1431,7 +1431,7 @@ const MARINE_CRUSTACEAN_RESEARCH_NOTES: Record<string, Pick<CatalogueResearchCan
       'https://onlinelibrary.wiley.com/doi/10.1002/9781119169147.ch22a'
     ],
     researchNotes: [
-      'Indo-Pacific and Red Sea reef shrimp; the Aquarium of the Pacific records it from caves and rock ledges at about 4–40 m.',
+      'Indo-Pacific and Red Sea reef shrimp; it uses caves and crevices among reef structure. A universal depth range was not established in this review.',
       'Uses cleaning stations and removes dead tissue and parasites from visiting fishes. This does not guarantee parasite control or replace fish quarantine.',
       'Published larval work describes ten zoeal stages followed by a decapodite stage; spawning does not mean that raising larvae is simple.',
       'Exact group size, long-term captive lifespan, complete feeding schedule and local captive-bred supply remain unresolved.'
