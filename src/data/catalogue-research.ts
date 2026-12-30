@@ -7340,7 +7340,7 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = [
   subcategory: candidate.subcategory,
   waterTypes: candidate.waterTypes,
   summary: '',
-  caution: '',
+  caution: candidate.caution?.startsWith('EASTERN CAPE — POSSESSION PERMIT REQUIRED:') ? candidate.caution : '',
   sourceUrl: '',
   aliases: candidate.aliases,
   imageUrl: candidate.imageUrl,
