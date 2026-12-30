@@ -2210,3 +2210,10 @@ Catalogue entries 151–180 have undergone an initial Feeding evidence inventory
 - Reconciled the active marine crustacean count to 40 unique records. One *Cambarellus diminutus* freshwater candidate remains separate with water-type and legal review pending.
 - DFFE marine ornamental imports require a Fisheries Management import permit for aquarium display, including hobbyist aquaria. Home keeping remains NOT CHECKED YET pending Regulation 55(1) clarification.
 - Full evidence: research/catalogue/marine-crustaceans-batch-05.md; queue: research/catalogue/marine-crustaceans-queue.md.
+
+## Freshwater crayfish water-type and legal review — 30 December 2026
+
+- Corrected the supplier typo “Cambarellus diminitus” to accepted *Cambarellus diminutus* and assigned Fresh Water. It is not included in the 40-species marine crustacean count.
+- NEMBA List 9 (2020) exact-name screen found no match; current CITES Appendices found no exact name match. This does not establish private possession or import permission.
+- Home keeping, import, provincial and municipal requirements remain NOT CHECKED YET. Do not release the crayfish or aquarium water into natural waterways.
+- Full evidence: research/catalogue/freshwater-crustacean-review-01.md.
