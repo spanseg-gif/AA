@@ -1312,3 +1312,29 @@ Sources:
 - Alien and Invasive Species Regulations, 2020, GN R1020, regulations 2, 3 and 7: https://laws.ewt.org.za/wp-content/uploads/2023/01/NEMBA_Alien-and-Invasive-Species-Regulations.pdf
 - Kew Plants of the World Online — *Azolla mexicana* synonym: https://powo.science.kew.org/taxon/77209477-1
 - Kew Plants of the World Online — *Echinodorus tenellus* synonym: https://powo.science.kew.org/taxon/58383-1
+
+
+## Source-version verification — Ekurhuleni and Free State — 30 December 2026
+
+### Ekurhuleni Public Health By-law — current-version check
+
+The City of Ekurhuleni's official document page for the Public Health By-law is currently displayed with a page date of 29 September 2026. The linked Public Health By-laws PDF reviewed for this audit still identifies Council Resolution A-ET (01-2009), dated 23 September 2009, and commencement on 27 November 2009. Its animal-keeping provisions retain the same relevant wording: section 95 defines “pet” without expressly naming fish, amphibians, molluscs or crustaceans; “wild animal” is broadly defined; section 96(3) restricts animals other than approved pets on erven in proclaimed townships; and section 117 sets premises conditions for wild animals.
+
+The web page date is not itself an enactment or amendment date. No replacement text or amending instrument was identified in the official page material checked. Do not treat the 2026 page date as proof that the 2009 by-law was replaced or amended. The existing app warning remains appropriate: **Ekurhuleni / Germiston home keeping: NOT CHECKED YET** pending written City interpretation. This is not a finding that aquarium fish or invertebrates are banned.
+
+Sources:
+- City of Ekurhuleni official Public Health By-law document page: https://www.ekurhuleni.gov.za/document/public-health-by-law/
+- Linked Public Health By-laws PDF, Council Resolution A-ET (01-2009), commenced 27 November 2009: https://www.ekurhuleni.gov.za/wp-content/uploads/2023/06/01_PublicHealth.pdf
+
+### Free State Regulation 12 — referenced freshwater-fish list check
+
+The accessible Free State Nature Conservation Regulations, Administrator's Notice 184 of 12 August 1983, show that regulation 12 was replaced by Provincial Notice 61 of 4 April 1996. The operative wording refers to the Department of Agriculture's “Consolidated List for Freshwater Fish” and requires a permit to import, keep in captivity, sell alive or release a fish that appears on that referenced list.
+
+The specific Consolidated List named in regulation 12 was not located in the official/public material searched. The national 2014 NEMBA List 7 titled “Prohibited Fresh-water Fish” is a separate published schedule; the later 2020 NEMBA List 7 is the current national invasive freshwater-species schedule. Neither source, by itself, proves that it is the exact Department of Agriculture Consolidated List incorporated by reference in Free State regulation 12, nor that the provincial regulation's reference was formally updated or repealed. Do not substitute either national schedule for the missing referenced list without confirmation from the Free State authority.
+
+**App decision unchanged:** Free State fish home keeping remains **NOT CHECKED YET** against regulation 12 for each fish. Keep the separate section 28 import, live-sale and release permit notes visible. Do not label every fish prohibited, and do not mark the fish cleared, until the exact referenced list or written provincial confirmation is obtained.
+
+Sources:
+- Free State Nature Conservation Regulations, Administrator's Notice 184 of 12 August 1983, regulation 12 (including amendment note for PN 61 of 4 April 1996): https://invasives.org.za/wp-content/uploads/Ordinance-Free-State_Nature-Conservation-Regulations-1983.pdf
+- NEMBA 2014 Alien and Invasive Species List, List 7: https://www.gov.za/sites/default/files/gcis_document/201409/37886gon599a.pdf
+- NEMBA 2020 Alien and Invasive Species Lists, List 7: https://www.dffe.gov.za/sites/default/files/gazetted_notices/nemba_invasivespecieslist_g43726gon1003.pdf
