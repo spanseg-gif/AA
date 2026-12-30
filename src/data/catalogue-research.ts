@@ -14,7 +14,7 @@ export type CatalogueResearchCandidate = {
   summary?: string;
   caution?: string;
   sourceUrl?: string;
-  batch?: 1 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59;
+  batch?: 1 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60;
   aliases?: string[];
   references?: string[];
   researchNotes?: string[];
@@ -1388,6 +1388,147 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'
 },
 
+{
+  id: 'clibanarius-tricolor',
+  commonName: 'Blue-legged hermit crab',
+  scientificName: 'Clibanarius tricolor',
+  category: 'Crustaceans',
+  subcategory: 'Hermit crabs',
+  waterTypes: ['Marine'],
+  aliases: ['Tricolor hermit crab', 'Blue-leg hermit crab', 'Blue-knee hermit crab'],
+  summary: 'Small western Atlantic hermit crab that scavenges algae and detritus on shallow reefs and rocky habitats.',
+  caution: 'Requires suitable empty shells as it grows. Hermit crabs may kill or displace snails to obtain shells; do not label universally reef-safe or harmless to other small invertebrates.',
+  sourceUrl: 'https://www.saltcorner.com/LMAM/ShowChapter.php?ChapterID=23',
+  batch: 60,
+  status: 'Research candidate — not verified for stocking advice'
+},
+{
+  id: 'paguristes-cadenati',
+  commonName: 'Scarlet reef hermit crab',
+  scientificName: 'Paguristes cadenati',
+  category: 'Crustaceans',
+  subcategory: 'Hermit crabs',
+  waterTypes: ['Marine'],
+  aliases: ['Scarlet leg hermit crab', 'Red-legged hermit crab', 'Red reef hermit crab'],
+  summary: 'Small western Atlantic reef hermit crab and scavenger that feeds on detritus and algae.',
+  caution: 'Needs a range of appropriately sized empty shells. Some aquarium sources report attacks on snails or other hermits for shells; compatibility varies and should not be assumed.',
+  sourceUrl: 'https://www.aquarium.org/animals/red-reef-hermit-crab/',
+  batch: 60,
+  status: 'Research candidate — not verified for stocking advice'
+},
+{
+  id: 'ciliopagurus-strigatus',
+  commonName: 'Halloween hermit crab',
+  scientificName: 'Ciliopagurus strigatus',
+  category: 'Crustaceans',
+  subcategory: 'Hermit crabs',
+  waterTypes: ['Marine'],
+  aliases: ['Striped hermit crab', 'Orange-legged hermit crab', 'Trizopagurus strigatus', 'Triptopagurus strigatus'],
+  summary: 'Tropical Indo-Pacific hermit crab associated with reef and coral-rubble habitats; recognised by strong red and yellow banding.',
+  caution: 'Provide suitable empty shells with narrow apertures and more than one size. A taxonomic species-complex has been described; confirm identity from diagnostic features rather than colour alone.',
+  sourceUrl: 'https://www.surg.org.au/species/ciliopagurus-strigatus-herbst-1804/',
+  batch: 60,
+  status: 'Research candidate — not verified for stocking advice'
+},
+{
+  id: 'mithraculus-sculptus',
+  commonName: 'Emerald crab',
+  scientificName: 'Mithraculus sculptus',
+  category: 'Crustaceans',
+  subcategory: 'Other crabs',
+  waterTypes: ['Marine'],
+  aliases: ['Green clinging crab', 'Mithrax crab', 'Jade crab'],
+  summary: 'Western Atlantic crab found on algae-covered rock and rubble; consumes algae but is omnivorous.',
+  caution: 'Not reliably herbivorous or universally reef-safe. Larger individuals may prey on small fish or other aquarium animals, especially when natural food is scarce.',
+  sourceUrl: 'https://www.tfhmagazine.com/articles/saltwater/mithraculus-mithrax-sculptus',
+  batch: 60,
+  status: 'Research candidate — not verified for stocking advice'
+},
+{
+  id: 'lybia-tessellata',
+  commonName: 'Boxer crab',
+  scientificName: 'Lybia tessellata',
+  category: 'Crustaceans',
+  subcategory: 'Other crabs',
+  waterTypes: ['Marine'],
+  aliases: ['Mosaic boxer crab', 'Pom-pom crab'],
+  summary: 'Small tropical Indo-Pacific crab that carries small sea anemones in its claws and uses them while foraging and defending itself.',
+  caution: 'Its anemone association is central to its natural behaviour. Do not assume it can be kept without suitable host access or that an arbitrary anemone species is interchangeable.',
+  sourceUrl: 'https://www.surg.org.au/species/lybia-tessellata-latreille-1812/',
+  batch: 60,
+  status: 'Research candidate — not verified for stocking advice'
+},
+{
+  id: 'stenorhynchus-seticornis',
+  commonName: 'Yellowline arrow crab',
+  scientificName: 'Stenorhynchus seticornis',
+  category: 'Crustaceans',
+  subcategory: 'Other crabs',
+  waterTypes: ['Marine'],
+  aliases: ['Arrow crab', 'Yellowline arrow crab'],
+  summary: 'Caribbean reef crab with a narrow triangular body and very long, slender legs.',
+  caution: 'Predatory behaviour and compatibility with small shrimp, worms and other invertebrates need species-specific verification. Do not describe it as a harmless clean-up crab.',
+  sourceUrl: 'https://caribbean-diving.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?epi=7&id=6440',
+  batch: 60,
+  status: 'Research candidate — not verified for stocking advice'
+},
+{
+  id: 'neopetrolisthes-maculatus',
+  commonName: 'Anemone porcelain crab',
+  scientificName: 'Neopetrolisthes maculatus',
+  category: 'Crustaceans',
+  subcategory: 'Other crabs',
+  waterTypes: ['Marine'],
+  aliases: ['Spotted porcelain crab', 'Anemone crab'],
+  summary: 'Porcelain crab that lives on or around large sea anemones and filter-feeds by sweeping suspended particles from the water.',
+  caution: 'Host-anemone association and territorial behaviour are important. A source reports a single pair per host; do not assume it can be maintained as a free-living scavenger or in groups.',
+  sourceUrl: 'https://museum.wa.gov.au/explore/blogs/andrew-hosie/creature-feature-neopetrolisthes-maculatus/index.html',
+  batch: 60,
+  status: 'Research candidate — not verified for stocking advice'
+},
+{
+  id: 'alpheus-bellulus',
+  commonName: 'Tiger pistol shrimp',
+  scientificName: 'Alpheus bellulus',
+  category: 'Crustaceans',
+  subcategory: 'Pistol shrimp',
+  waterTypes: ['Marine'],
+  aliases: ['Tiger snapping shrimp', 'Pretty snapping shrimp'],
+  summary: 'Indo-Pacific burrowing snapping shrimp that forms associations with certain gobies; documented from Sodwana Bay, South Africa.',
+  caution: 'Gobies are not interchangeable partners: pairing is species-specific and not guaranteed. Provide a secure burrowing substrate and avoid assuming every Alpheus species is goby-symbiotic.',
+  sourceUrl: 'https://www.tfhmagazine.com/articles/saltwater/pistol-shrimps-and-gobies-perfect-partners-full-article',
+  batch: 60,
+  status: 'Research candidate — not verified for stocking advice'
+},
+{
+  id: 'alpheus-randalli',
+  commonName: "Randall's pistol shrimp",
+  scientificName: 'Alpheus randalli',
+  category: 'Crustaceans',
+  subcategory: 'Pistol shrimp',
+  waterTypes: ['Marine'],
+  aliases: ['Randall pistol shrimp', 'Red-banded pistol shrimp'],
+  summary: 'Small Indo-Pacific snapping shrimp known for burrow-sharing associations with selected watchman and shrimp-goby species.',
+  caution: 'Do not assume it will pair with every goby. Research the exact goby species and provide a stable burrowing area; some Alpheus species are not fish symbionts.',
+  sourceUrl: 'https://www.practicalfishkeeping.co.uk/features/special-relationships-keeping-pistol-shrimps-and-gobies/',
+  batch: 60,
+  status: 'Research candidate — not verified for stocking advice'
+},
+{
+  id: 'odontodactylus-scyllarus',
+  commonName: 'Peacock mantis shrimp',
+  scientificName: 'Odontodactylus scyllarus',
+  category: 'Crustaceans',
+  subcategory: 'Mantis shrimp',
+  waterTypes: ['Marine'],
+  aliases: ['Harlequin mantis shrimp', 'Peacock mantis'],
+  summary: 'Large Indo-Pacific reef-associated stomatopod that excavates a burrow and hunts hard-shelled prey.',
+  caution: 'Solitary, territorial predator that can kill fish and invertebrates. Requires a dedicated, secure species-specific system; do not recommend mixed community stocking. Use caution during tank maintenance.',
+  sourceUrl: 'https://www.montereybayaquarium.org/animals/the-ocean/animals-a-to-z/peacock-mantis-shrimp',
+  batch: 60,
+  status: 'Research candidate — not verified for stocking advice'
+},
+
 ];
 
 // Supplier lookup Batch 14 (20 reviewed labels): 17 unflagged candidates added as batch 52; 3 flagged labels intentionally excluded.
@@ -1511,6 +1652,109 @@ const MARINE_CRUSTACEAN_RESEARCH_NOTES: Record<string, Pick<CatalogueResearchCan
       'Do not infer compatibility with every anemone or coral from the general host association. Exact host matching, long-term captive survival and breeding outcomes remain open.'
     ]
   }
+
+  'clibanarius-tricolor': {
+    reviewedOn: '2026-12-30',
+    references: ['https://www.saltcorner.com/LMAM/ShowChapter.php?ChapterID=23', 'https://itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=98191'],
+    researchNotes: [
+      'Valid western Atlantic species found around the Caribbean and Gulf of Mexico; ITIS records Clibanarius tricolor as a valid species.',
+      'Feeds on detritus, microalgae and other available organic material on reef surfaces.',
+      'Hermit crabs change shells as they grow. Provide a selection of clean, appropriately sized empty shells; shell competition can result in snails being killed or displaced.',
+      'A fixed stocking ratio, lifespan and complete feeding schedule were not established in this review.'
+    ]
+  },
+  'paguristes-cadenati': {
+    reviewedOn: '2026-12-30',
+    references: ['https://www.aquarium.org/animals/red-reef-hermit-crab/', 'https://www.saltcorner.com/AquariumLibrary/browsespecies.php?CritterID=2698'],
+    researchNotes: [
+      'Western Atlantic and Caribbean reef hermit crab; the Oregon Coast Aquarium describes it as a shallow-reef detritivore.',
+      'Aquarium sources describe scavenging of detritus and algae; supplement food only where the available natural food is insufficient.',
+      'Offer varied empty shells as it grows. Some aquarium sources report shell-related attacks on snails and other hermits, so do not treat reef-safe as an unconditional guarantee.',
+      'Published sources differ on adult-size estimates; no single maximum size is used here pending a stronger species-specific consensus.'
+    ]
+  },
+  'ciliopagurus-strigatus': {
+    reviewedOn: '2026-12-30',
+    references: ['https://www.surg.org.au/species/ciliopagurus-strigatus-herbst-1804/', 'https://www.cmar.csiro.au/caab/taxon_report.cfm?caab_code=28827015', 'https://doi.org/10.5252/z2009n2a1'],
+    researchNotes: [
+      'Accepted name is Ciliopagurus strigatus; CAAB/WoRMS records the name as accepted and lists older generic combinations as synonyms.',
+      'Occurs on tropical Indo-Pacific reef and coral-bottom habitats. A field account reports feeding on live and dead organisms, algae and detritus.',
+      'Reported maximum total length is about 40 mm. Its flattened body and claws allow it to occupy shells with narrow apertures.',
+      'A taxonomic paper describes a Ciliopagurus strigatus species-complex; confirm identity using diagnostic features rather than colour pattern alone.',
+      'Provide suitable empty shells; the exact preferred shell range and captive group size remain unresolved.'
+    ]
+  },
+  'mithraculus-sculptus': {
+    reviewedOn: '2026-12-30',
+    references: ['https://www.tfhmagazine.com/articles/saltwater/mithraculus-mithrax-sculptus'],
+    researchNotes: [
+      'Western Atlantic species associated with algae-covered rocky shores, rubble and seagrass habitats.',
+      'Consumes algae, including bubble algae, but is omnivorous rather than a dedicated algae-only feeder.',
+      'Larger individuals may prey on small fish and other aquarium animals, particularly when natural food is scarce; reef compatibility is conditional.',
+      'Do not treat it as guaranteed bubble-algae control. Monitor feeding and any changes in behaviour toward tankmates.'
+    ]
+  },
+  'lybia-tessellata': {
+    reviewedOn: '2026-12-30',
+    references: ['https://www.surg.org.au/species/lybia-tessellata-latreille-1812/'],
+    researchNotes: [
+      'Small tropical Indo-Pacific crab associated with shallow rocky and coral reefs; a field account reports a carapace width around 20 mm.',
+      'Carries small sea anemones in its claws, commonly reported as Bunodeopsis or Triactis, and uses the anemones while defending itself and gathering food.',
+      'Its host association is a major part of its natural history. Exact host availability and long-term aquarium outcomes require further evidence.',
+      'Do not assume that an arbitrary anemone species can replace its natural host or that the crab can be maintained without suitable host access.'
+    ]
+  },
+  'stenorhynchus-seticornis': {
+    reviewedOn: '2026-12-30',
+    references: ['https://science.mnhn.fr/taxon/species/stenorhynchus/seticornis', 'https://caribbean-diving.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?epi=7&id=6440'],
+    researchNotes: [
+      'Accepted species name is Stenorhynchus seticornis; museum taxonomy records it in the family Inachoididae.',
+      'Caribbean reef crab with a narrow triangular body and very long, slender legs; documented on algae-covered rocks and reef habitats.',
+      'A reliable species-specific aquarium diet and safe-tankmate list were not established in this review.',
+      'Do not label it a harmless clean-up crab. Hold compatibility advice for small shrimp, worms and other invertebrates pending stronger species-specific evidence.'
+    ]
+  },
+  'neopetrolisthes-maculatus': {
+    reviewedOn: '2026-12-30',
+    references: ['https://museum.wa.gov.au/explore/blogs/andrew-hosie/creature-feature-neopetrolisthes-maculatus/index.html'],
+    researchNotes: [
+      'Western Australian Museum records this porcelain crab living on or around large sea anemones on tropical reefs.',
+      'It is a filter feeder: fine setae on its mouthparts sweep small suspended organisms and particles from the water.',
+      'The museum account reports that a single pair occupies and defends each host anemone; this should not be converted into a general group-housing recommendation.',
+      'A suitable host anemone and adequate suspended food are central husbandry considerations. Exact host compatibility and feeding frequency remain unresolved.'
+    ]
+  },
+  'alpheus-bellulus': {
+    reviewedOn: '2026-12-30',
+    references: ['https://www.tfhmagazine.com/articles/saltwater/pistol-shrimps-and-gobies-perfect-partners-full-article', 'https://scispace.com/pdf/additions-to-the-marine-decapod-crustacea-decapoda-fauna-of-2o1q0r3v.pdf'],
+    researchNotes: [
+      'Indo-Pacific snapping shrimp documented in a 2022 South African marine-decapod paper from 9 Mile Reef, Sodwana Bay, KwaZulu-Natal.',
+      'Lives in burrows and may form mutualistic associations with particular gobies. Published aquarium accounts name several possible partner species, but pairings are not interchangeable.',
+      'Provide a stable burrowing area and avoid assuming that any watchman goby will pair with this shrimp.',
+      'The snapping behaviour is natural; exact aquarium feeding frequency, lifespan and breeding protocol remain unresolved.'
+    ]
+  },
+  'alpheus-randalli': {
+    reviewedOn: '2026-12-30',
+    references: ['https://www.practicalfishkeeping.co.uk/features/special-relationships-keeping-pistol-shrimps-and-gobies/', 'https://www.tfhmagazine.com/articles/saltwater/pistol-shrimps-and-gobies-perfect-partners-full-article'],
+    researchNotes: [
+      'Small Indo-Pacific pistol shrimp known for burrow-sharing with selected shrimp-goby species.',
+      'Aquarium literature reports associations with Stonogobiops, Cryptocentrus and Amblyeleotris gobies; confirm compatibility for the exact goby species.',
+      'Not every Alpheus species is goby-symbiotic. Trade labels such as “pistol shrimp” are not enough to establish behaviour or pairing.',
+      'Provide a stable burrowing area. A complete species-specific feeding schedule, lifespan and captive-breeding method remain unresolved.'
+    ]
+  },
+  'odontodactylus-scyllarus': {
+    reviewedOn: '2026-12-30',
+    references: ['https://www.montereybayaquarium.org/animals/the-ocean/animals-a-to-z/peacock-mantis-shrimp', 'https://decapoda.nhm.org/pdfs/14509/14509-001.pdf', 'https://www.aqwa.com.au/creature-features/aqwa-facts-peacock-mantis-shrimp/'],
+    researchNotes: [
+      'Indo-Pacific reef-associated stomatopod that lives in a burrow in sandy, gravelly or rocky reef habitat; a taxonomic account reports a maximum total length around 17 cm.',
+      'Predatory diet includes hard-shelled animals such as snails, crabs and molluscs. It is not a community-safe invertebrate.',
+      'Solitary and territorial; aquarium specialists recommend a dedicated secure system with a suitable burrow and careful tank maintenance.',
+      'Do not house with fish, shrimp, crabs, snails or other invertebrates as a general community recommendation. Exact tank dimensions and water targets require further species-specific verification.'
+    ]
+  },
+
 };
 
 export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = [
