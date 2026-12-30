@@ -680,7 +680,7 @@ const foodRecords: CanonicalCatalogueRecord[] = SOURCE_FOOD_PRODUCTS.map(record 
     imageSourceUrl: record.imageSourceUrl,
     evidenceUrl: record.evidenceUrl,
     status: 'product-reference',
-    sourceRecord: { ...record, southAfricaRegulatoryReview: [record.southAfricaRegulatoryReview, limpopoLiveAquaticBiotaNotice].filter(Boolean).join(' ') },
+    sourceRecord: record,
   };
 });
 
