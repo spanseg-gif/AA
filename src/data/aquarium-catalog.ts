@@ -245,6 +245,30 @@ if (fishRegisterEntries.length !== 856
 // The GitHub fish register is the authoritative publication inventory.
 // Source records contribute only their already-recorded image/alias metadata;
 // identity, group and water-type placement are taken from the register.
+const marineAquariumLegalNotice = 'NOT YET CHECKED — South Africa’s Marine Living Resources Regulations define aquarium fish as fish caught or collected for display. Regulation 24 requires a permit for marine aquarium fishing or collecting, and also says a person may not keep in any aquarium any fish for any purpose without a permit. The exact reach of that keeping clause for captive-bred or ordinary retail stock is not clear from the text. Do not collect this fish from marine waters for aquarium display without the relevant permit; written DFFE clarification is still needed before ordinary retail or captive-bred home keeping can be marked YES.';
+const marineMinimumSizeNotes: Record<string, string> = {
+  'rhabdosargus-holubi': 'Separate size rule — Regulation 25 and Annexure 10 set a 20 cm minimum length for Cape Stumpnose. A specimen below 20 cm may not be caught, kept, controlled or possessed without a permit.',
+  'diplodus-capensis': 'Separate size rule — Regulation 25 and Annexure 10 set a 20 cm minimum length for Blacktail. The legal schedule uses the older name Diplodus sargus capensis, which is a synonym of the current accepted name Diplodus capensis. A specimen below 20 cm may not be caught, kept, controlled or possessed without a permit.',
+  'pomadasys-commersonnii': 'Separate size rule — Regulation 25 and Annexure 10 set a 40 cm minimum length for Spotted Grunter. A specimen below 40 cm may not be caught, kept, controlled or possessed without a permit.',
+  'acanthopagrus-berda': 'Separate size rule — Regulation 25 and Annexure 10 set a 25 cm minimum length for River Bream. A specimen below 25 cm may not be caught, kept, controlled or possessed without a permit.',
+  'lutjanus-argentimaculatus': 'Separate size rule — Regulation 25 and Annexure 10 set a 40 cm minimum length for River Snapper (the same species listed in AA as Mangrove Red Snapper). A specimen below 40 cm may not be caught, kept, controlled or possessed without a permit.',
+  'lithognathus-lithognathus': 'Separate size rule — Regulation 25 and Annexure 10 set a 60 cm minimum length for White Steenbras. A specimen below 60 cm may not be caught, kept, controlled or possessed without a permit. This is a size restriction, not a national TOPS home-keeping ban.',
+  'ambassis-gymnocephalus': 'Separate size rule — Regulation 25 and Annexure 10 set a 2.5 cm minimum length for Glassies (Ambassis species). A specimen below 2.5 cm may not be caught, kept, controlled or possessed without a permit.',
+  'ambassis-nalua': 'Separate size rule — Regulation 25 and Annexure 10 set a 2.5 cm minimum length for Glassies (Ambassis species). A specimen below 2.5 cm may not be caught, kept, controlled or possessed without a permit.',
+  'ambassis-macracanthus': 'Separate size rule — Regulation 25 and Annexure 10 set a 2.5 cm minimum length for Glassies (Ambassis species). A specimen below 2.5 cm may not be caught, kept, controlled or possessed without a permit.',
+  'ambassis-natalensis': 'Separate size rule — Regulation 25 and Annexure 10 set a 2.5 cm minimum length for Glassies (Ambassis species). A specimen below 2.5 cm may not be caught, kept, controlled or possessed without a permit.',
+  'ambassis-ambassis': 'Separate size rule — Regulation 25 and Annexure 10 set a 2.5 cm minimum length for Glassies (Ambassis species). A specimen below 2.5 cm may not be caught, kept, controlled or possessed without a permit.',
+  'ambassis-marianus': 'Separate size rule — Regulation 25 and Annexure 10 set a 2.5 cm minimum length for Glassies (Ambassis species). A specimen below 2.5 cm may not be caught, kept, controlled or possessed without a permit.',
+  'ambassis-buruensis': 'Separate size rule — Regulation 25 and Annexure 10 set a 2.5 cm minimum length for Glassies (Ambassis species). A specimen below 2.5 cm may not be caught, kept, controlled or possessed without a permit.',
+  'ambassis-urotaenia': 'Separate size rule — Regulation 25 and Annexure 10 set a 2.5 cm minimum length for Glassies (Ambassis species). A specimen below 2.5 cm may not be caught, kept, controlled or possessed without a permit.',
+  'ambassis-miops': 'Separate size rule — Regulation 25 and Annexure 10 set a 2.5 cm minimum length for Glassies (Ambassis species). A specimen below 2.5 cm may not be caught, kept, controlled or possessed without a permit.',
+  'ambassis-interrupta': 'Separate size rule — Regulation 25 and Annexure 10 set a 2.5 cm minimum length for Glassies (Ambassis species). A specimen below 2.5 cm may not be caught, kept, controlled or possessed without a permit.',
+};
+const marineRegulationsSource = {
+  label: 'DFFE — Marine Living Resources Regulations (consolidated text)',
+  url: 'https://www.dffe.gov.za/sites/default/files/legislations/mlra_regulations_g1111.pdf',
+};
+
 const existingFishRecordById = new Map(
   [...speciesRecords, ...researchRecords]
     .filter(record => record.mainCategory === 'Fish')
@@ -482,6 +506,17 @@ const registeredFishRecords: CanonicalCatalogueRecord[] = fishRegisterEntries.ma
     caution: '',
     sourceUrl: '',
   };
+  const baseResearchProfile = FISH_RESEARCH_PROFILES[entry.id]
+    || (placement.subcategory === 'Corydoras & Aspidoras' && !entry.scientificName?.startsWith('Aspidoras')
+      ? createCorydoradinaeResearchProfile(entry.id)
+      : createPendingFishResearchProfile(entry.id));
+  const marineScopeNote = entry.waterTypes.includes('Marine') ? marineAquariumLegalNotice : '';
+  const minimumSizeNote = marineMinimumSizeNotes[entry.id] || '';
+  const legalNoteText = [baseResearchProfile.southAfricaLegal, marineScopeNote, minimumSizeNote].filter(Boolean).join(' ');
+  const legalSources = (marineScopeNote || minimumSizeNote)
+    && !baseResearchProfile.sources.some(source => source.url === marineRegulationsSource.url)
+    ? [...baseResearchProfile.sources, marineRegulationsSource]
+    : baseResearchProfile.sources;
   return {
     id: entry.id,
     kind: existing?.kind || 'research-candidate',
@@ -510,7 +545,8 @@ const registeredFishRecords: CanonicalCatalogueRecord[] = fishRegisterEntries.ma
     status: existing?.status || 'research-candidate',
     sourceRecord,
     researchProfile: {
-      ...(FISH_RESEARCH_PROFILES[entry.id] || (placement.subcategory === 'Corydoras & Aspidoras' && !entry.scientificName?.startsWith('Aspidoras') ? createCorydoradinaeResearchProfile(entry.id) : createPendingFishResearchProfile(entry.id))),
+      ...baseResearchProfile,
+      ...((marineScopeNote || minimumSizeNote) ? { southAfricaLegal: legalNoteText, sources: legalSources } : {}),
       researchChecklist: FISH_RESEARCH_CHECKLIST.map(section => ({ section: section.section, items: [...section.items] })),
     },
   };
