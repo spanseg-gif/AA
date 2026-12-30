@@ -1924,3 +1924,17 @@ Catalogue entries 151–180 have undergone an initial Feeding evidence inventory
 - International import/export requires applicable CITES documents and any separate South African authorisation. CITES Appendix II alone does not create a blanket domestic home-possession ban.
 - The axolotl remains an audit candidate, not an active catalogue record. Home-keeping status remains NOT CHECKED YET pending provincial and municipal review; do not exclude it solely because a trade permit may be needed.
 - Full notes are recorded in docs/SA_AQUARIUM_LEGAL_EXCLUSIONS.md, section “Axolotl — CITES Appendix II”.
+
+
+## Legal audit continuation — provincial axolotl restrictions — 30 December 2026
+
+- Found the axolotl (*Ambystoma mexicanum*) expressly included in Limpopo Environmental Management Act 7 of 2003, Schedule 7, as an alien salamander under Order *Urodela*. Section 41(1)(a) requires a permit for acquiring, possessing, keeping, conveying, buying, selling, donating or receiving listed animals. Limpopo home keeping is therefore recorded as **PERMIT NEEDED**, subject to confirmation of later amendments and exemptions.
+- Gauteng Nature Conservation Ordinance 12 of 1983, section 44 and Schedule 6, includes exotic amphibians and requires a permit for import into the province and for listed keeping, possession, conveyance and trade activities. Gauteng axolotl home keeping is recorded as **PERMIT NEEDED**, subject to confirmation of later amendments and exemptions.
+- Axolotl remains an audit candidate, not an active catalogue record. CITES Appendix II international trade paperwork remains separate from provincial domestic possession rules. Other provinces remain NOT CHECKED YET.
+- Full findings and source/version caveats are recorded in docs/SA_AQUARIUM_LEGAL_EXCLUSIONS.md, section “Provincial axolotl restrictions — Gauteng and Limpopo”.
+
+## Legal audit continuation — Gauteng and Limpopo invertebrate schedule comparison — 30 December 2026
+
+- Compared Gauteng Nature Conservation Ordinance 12 of 1983, Schedule 7, and Limpopo Environmental Management Act 7 of 2003, Schedule 10, against the current 34 aquarium invertebrate research candidates.
+- Gauteng Schedule 7 lists baboon spiders (*Ceratogyrus* and *Harpactira* spp.), golden copper butterfly, emperor butterflies (*Charaxes* spp.) and scarce copper butterfly. Limpopo Schedule 10 lists specified baboon spiders and butterfly taxa. No current mollusc or crustacean candidate matched either provincial schedule.
+- This is a no-match only for the current 34 candidates and the accessible schedule texts. It does not clear the separate MLRA Regulation 55(1) concern for 28 Marine-tagged candidates, collection from protected areas, or other provincial/municipal/import rules. Check later provincial amendments before claiming final clearance.

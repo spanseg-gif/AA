@@ -918,3 +918,31 @@ Sources:
 - CITES, 2026 Appendices PDF, page 51: https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf
 - CITES Secretariat, CITES species checklist: https://checklist.cites.org/
 - DFFE, applying for import and export permits: https://www.dffe.gov.za/fim_rightspermit_importsexports
+
+
+## Provincial axolotl restrictions — Gauteng and Limpopo — 30 December 2026
+
+The provincial check changes the earlier generic axolotl status. The axolotl remains an audit candidate and is not removed solely because permits may be required, but ordinary home possession must not be shown as unrestricted.
+
+### Limpopo
+
+The Limpopo Environmental Management Act 7 of 2003, Schedule 7, expressly includes all alien species of newts or salamanders, including the axolotl (*Ambystoma mexicanum*), under Order *Urodela*. Section 41(1)(a) requires a permit to acquire, possess, convey, keep, sell, purchase, donate or receive as a gift any non-indigenous wild animal listed in Schedule 7 or 8.
+
+**Limpopo home keeping: PERMIT NEEDED.** Do not acquire, keep, move or trade an axolotl in Limpopo without the required provincial permit. This is a provincial restriction; it is not a national blanket ban. The accessible consolidated Act text is stated to be current to 30 April 2004, and its collection update check is dated 7 November 2025. Later amendments, exemptions and permit practice must be confirmed with the Limpopo authority before a definitive public legal clearance.
+
+### Gauteng
+
+Nature Conservation Ordinance 12 of 1983, section 44(1)(a), requires a permit to import a live exotic animal into Gauteng. Section 44(1)(b) requires a permit to convey, keep, possess, sell, purchase, donate or receive as a donation a live exotic animal listed in Schedule 6. Schedule 6 includes all exotic species of amphibians (subject to the wording and exclusions in the schedule). The axolotl is an alien amphibian/salamander and therefore falls within that class on the face of the schedule.
+
+**Gauteng home keeping: PERMIT NEEDED.** A permit is also required for entry into Gauteng and for the other listed activities. The Ordinance text available for this review is consolidated to Provincial Gazette 22 dated 26 January 2006; later amendments or exemptions must be checked with the Gauteng authority before treating this as final clearance.
+
+### National and international distinction
+
+The axolotl is listed in CITES Appendix II. CITES documentation and South African import authorisation apply to relevant international trade. CITES Appendix II itself is not the source of the Gauteng or Limpopo domestic-possession permit rule. Each province must be checked separately; no inference is made here about provinces not yet reviewed.
+
+**Application decision:** keep the axolotl as an audit candidate, not an active catalogue record. If it is added, show **PERMIT NEEDED** for Gauteng and Limpopo, show **NOT CHECKED YET** for other provinces until reviewed, and keep international import/export paperwork separate from domestic possession, province entry, buying, selling, breeding and release.
+
+Sources:
+- Limpopo Environmental Management Act 7 of 2003, section 41 and Schedule 7: https://media.lawlibrary.org.za/media/legislation/3004/source_file/dd415d28d0aa360b/2003-7.pdf
+- Gauteng Nature Conservation Ordinance 12 of 1983, sections 44–45 and Schedule 6: https://laws.ewt.org.za/wp-content/uploads/2023/10/Gauteng_Nature_Conservation_Ordinance_12-of-1983.pdf
+- CITES Secretariat, Appendices I, II and III valid from 5 March 2026: https://cites.org/eng/app/appendices.php
