@@ -84,6 +84,10 @@ These records are also withheld, but are **not individually asserted to be prohi
 - National TOPS list and restricted-activities table, Government Gazette 36375 (16 April 2013), listing *Sandelia bainsii* as Endangered and requiring a permit for possession except for conservation/educational display: https://cisp.cachefly.net/assets/articles/attachments/44309_n389.pdf
 - NEMBA marine threatened/protected species list, Government Gazette 40875 (30 May 2017): https://www.dffe.gov.za/sites/default/files/legislations/nemba_tops.listofmarinespecies_g40875gon476.pdf
 - DFFE TOPS permit guidance: https://www.dffe.gov.za/bc_permit_tops
+- NEMBA Alien and Invasive Species Lists, Government Gazette 43726 (18 September 2020), List 6: National List of Invasive Amphibian Species: https://www.dffe.gov.za/sites/default/files/legislations/nemba_invasivespecieslist_g43726gon1003.pdf
+- DFFE parliamentary response on the national TOPS list, confirming that the operative 2007 list does not currently include non-indigenous species: https://www.dffe.gov.za/sites/default/files/parliamentary-questions/pq408_%20nationallistofTOPS.pdf
+- CITES Appendices I, II and III as amended in Government Gazette 43643 (24 August 2020), listing *Ambystoma mexicanum* in Appendix II: https://www.dffe.gov.za/sites/default/files/legislation/2020-08/nemba_citesappendix1and2amendment_g43643gon919.pdf
+- KwaZulu-Natal Nature Conservation Ordinance 15 of 1974, section 104A (permit required to import exotic amphibians into the Province): https://sahunters.co.za/wp-content/uploads/2023/02/KwaZuluNatal-Nature-Conservation-Ordinance-15-of-1974.pdf
 
 ### Provincial legislation consulted
 
