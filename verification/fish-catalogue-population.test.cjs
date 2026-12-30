@@ -7,6 +7,7 @@ const root = process.cwd();
 const register = fs.readFileSync(path.join(root, 'docs/FISH_PROFILE_CLEARANCE_REGISTER_2026-12-26.md'), 'utf8');
 const catalogue = fs.readFileSync(path.join(root, 'src/data/aquarium-catalog.ts'), 'utf8');
 const researchCatalogue = fs.readFileSync(path.join(root, 'src/data/catalogue-research.ts'), 'utf8');
+const catalogueProfiles = fs.readFileSync(path.join(root, 'src/data/catalogue-profiles.ts'), 'utf8');
 const app = fs.readFileSync(path.join(root, 'src/App.tsx'), 'utf8');
 const taxonomy = fs.readFileSync(path.join(root, 'src/domain/taxonomy.ts'), 'utf8');
 const deploy = fs.readFileSync(path.join(root, '.github/workflows/deploy.yml'), 'utf8');
@@ -1357,6 +1358,12 @@ test('South African possession and cultivation exclusions stay out of the active
     const record = researchCatalogue.slice(start, start + 1600);
     assert.ok(record.includes('caution: "EASTERN CAPE — POSSESSION PERMIT REQUIRED: ' + species), 'Missing Eastern Cape permit note for ' + species);
   }
+  for (const [id, species] of [['amatolacypris-trevelyani','Amatolacypris trevelyani'],['sandelia-capensis','Sandelia capensis'],['sandelia-bainsii','Sandelia bainsii'],['galaxias-zebratus','Galaxias zebratus']]) {
+    const start = catalogueProfiles.indexOf("'" + id + "': {");
+    assert.ok(start >= 0, 'Missing candidate profile for ' + species);
+    assert.ok(catalogueProfiles.slice(start, start + 1400).includes('southAfricaStatus: "EASTERN CAPE — POSSESSION PERMIT REQUIRED: ' + species), 'Missing visible candidate legal status for ' + species);
+  }
+  assert.ok(catalogueProfiles.includes('...(entry.profile || {})'), 'Catalogue profile export must preserve species-specific legal notes instead of replacing them with blank profile data');
   const imageCandidates = JSON.parse(fs.readFileSync(path.join(root, 'src/data/research-image-candidates.json'), 'utf8'));
   for (const id of removedFishIds) assert.equal(imageCandidates[id], undefined, 'Prohibited fish image candidate remains: ' + id);
   const researchFiles = [
