@@ -1439,6 +1439,9 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = [
   summary: '',
   caution: [
     candidate.caution && /(EASTERN CAPE|NORTHERN CAPE|WESTERN CAPE|NEMBA)/i.test(candidate.caution) ? candidate.caution : '',
+    /GAUTENG/i.test(candidate.caution || '')
+      ? ''
+      : 'GAUTENG — Sections 79–81 of Ordinance 12 of 1983 do not create a general permit requirement to keep a lawfully sourced aquarium fish at home. Section 83 requires reasonable cause to believe a fish was caught lawfully; keep source proof. Import into Gauteng requires a permit, selling live freshwater fish requires the seller to hold a permit, and releasing live fish into waters requires a permit except return to the same waters where caught.',
     candidate.scientificName === 'Cyprinus carpio' || /NORTHERN CAPE/i.test(candidate.caution || '')
       ? ''
       : 'NORTHERN CAPE — LIVE FISH POSSESSION PERMIT REQUIRED: Section 43(1) of the Northern Cape Nature Conservation Act 9 of 2009 requires a permit to possess, import, export or transport this live fish or spawn because it is not listed in Schedule 6. Section 41 separately requires a permit to release live fish into an aquatic system.',
