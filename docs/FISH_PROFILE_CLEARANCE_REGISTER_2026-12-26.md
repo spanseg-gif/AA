@@ -2213,9 +2213,9 @@ The no-pending workflow path and current app deployment are verified. There are 
 ## South African legal audit — first national freshwater-fish screening batch (30 December 2026)
 
 ### Scope and method
-The current canonical inventory section now contains 856 fish rows, with 856 unique IDs and 856 unique common-name titles. The 836 figure elsewhere in this historical register is an earlier Batch 16 checkpoint; 855 was an intermediate legal-screening snapshot before White Steenbras was restored. Neither is the current catalogue total.
+The current canonical inventory section now contains 871 fish rows, with 871 unique IDs and 871 unique common-name titles. The 15 Marine Batch 01 additions are included as marine-only research-scaffold profiles. The 836 figure elsewhere in this historical register is an earlier Batch 16 checkpoint; 855 was an intermediate legal-screening snapshot before White Steenbras was restored. Neither is the current catalogue total.
 
-The current 856-row inventory was compared against List 7 (National List of Invasive Fresh-water Fish Species) in Government Gazette 43726, Notice 1003 of 18 September 2020. The Gazette states that the lists took effect 30 days after publication and replaced the 2016 lists. The category matrix distinguishes possession from import, breeding, movement, sale/acquisition and release.
+The current 871-row inventory was compared against List 7 (National List of Invasive Fresh-water Fish Species) in Government Gazette 43726, Notice 1003 of 18 September 2020. The Gazette states that the lists took effect 30 days after publication and replaced the 2016 lists. The category matrix distinguishes possession from import, breeding, movement, sale/acquisition and release.
 
 ### Exact catalogue match
 - **Eurasian carp / Common Carp — *Cyprinus carpio* — `cyprinus-carpio`:** appears in List 7. This is not a blanket national ban on keeping one at home. The entry sets area/catchment-based controls on release and transfer, and a specific exemption for ornamental koi from restricted activities except release. Retain the catalogue record with a plain-language warning: do not release it; do not move or transfer it between catchments; check provincial rules before buying, selling or moving live fish. Do not describe all common carp forms as freely tradable or universally legal.
@@ -2224,7 +2224,7 @@ The current 856-row inventory was compared against List 7 (National List of Inva
 Three records contain historical supplier labels beginning with “Cichlasoma”: *Cincelichthys bocourti*, *Hypsophrys nicaraguensis* and *Mesoheros festae*. These are not matches to the Gazette's *Cichla* (peacock cichlid/bass) genus. Do not remove them on that mistaken text match.
 
 ### Result of this batch
-No exact List 7 freshwater-fish match was found that establishes a nationwide ordinary-home-possession ban and therefore requires removal under the user's rule. This is only the List 7 freshwater-fish screen. It does not clear the 856 fish against national TOPS, CITES, provincial laws, municipal by-laws, marine lists, or other organism schedules. Continue the remaining screens before marking any species fully cleared.
+No exact List 7 freshwater-fish match was found that establishes a nationwide ordinary-home-possession ban and therefore requires removal under the user's rule. This is only the List 7 freshwater-fish screen. It does not clear the 871 fish against national TOPS, CITES, provincial laws, municipal by-laws, marine lists, or other organism schedules. Continue the remaining screens before marking any species fully cleared.
 
 Source: Government Gazette 43726 (18 September 2020), Notice 1 category/activity matrix and Notice 3 List 7, especially pages 33–35 and 67–70: https://www.dffe.gov.za/sites/default/files/legislations/nemba_invasivespecieslist_g43726gon1003.pdf
 
@@ -2249,14 +2249,14 @@ This screen does not constitute full national or provincial legal clearance of t
 
 The previous legal-exclusion list incorrectly marked **White Steenbras** (*Lithognathus lithognathus*) as prohibited for ordinary home keeping. The 14 December 2007 amendment deleted this species from the national TOPS schedule. It is therefore retained in the active catalogue; do not remove it on the basis of the superseded February 2007 schedule. Separate provincial and fisheries rules for catching, landing, buying, selling or transport still require their own checks and must not be confused with a national home-possession ban.
 
-The current canonical fish inventory section contains **856 entries, 856 unique IDs and 856 unique common-name titles**. White Steenbras is one of those entries under `lithognathus-lithognathus`. The application validates this count directly from the canonical inventory section. This current count supersedes older 836, 851 and 855 checkpoint totals elsewhere in this historical register.
+The current canonical fish inventory section contains **871 entries, 871 unique IDs and 871 unique common-name titles**. White Steenbras is one of those entries under `lithognathus-lithognathus`. The application validates this count directly from the canonical inventory section. This current count supersedes older 836, 851 and 855 checkpoint totals elsewhere in this historical register.
 
 
 ## 2017 Marine TOPS crosswalk — current marine-tagged fish — 30 December 2026
 
-- Compared every marine-tagged fish row in the current 856-fish inventory (73 marine-tagged records) against the marine species list published under NEMBA in Government Gazette 40875, Government Notice 476, 30 May 2017.
-- Exact scientific-name searches across all 73 marine-tagged fish returned no matches in the 2017 Marine TOPS schedule.
-- The schedule includes listed marine species such as *Latimeria chalumnae*, species in family Pristidae, *Haploblepharus kistnasamyi*, *Epinephelus lanceolatus*, *Rhynchobatus djiddensis*, *Rhincodon typus* and *Cetorhinus maximus*. None matched the current 73 marine-tagged inventory.
+- Compared every marine-tagged fish row in the current 871-fish inventory (88 marine-tagged records) against the marine species list published under NEMBA in Government Gazette 40875, Government Notice 476, 30 May 2017.
+- Exact scientific-name searches across all 88 marine-tagged fish returned no matches in the 2017 Marine TOPS schedule.
+- The schedule includes listed marine species such as *Latimeria chalumnae*, species in family Pristidae, *Haploblepharus kistnasamyi*, *Epinephelus lanceolatus*, *Rhynchobatus djiddensis*, *Rhincodon typus* and *Cetorhinus maximus*. None matched the current 88 marine-tagged inventory.
 - Separate research-only / held candidates already recorded in the legal register, including Brindle Bass (*Epinephelus lanceolatus*) and pipefish/seahorse taxa, remain excluded or on legal hold; they are not counted as active marine-tagged inventory matches.
 - This is an exact-name screen of the 73 active inventory rows. It is not a complete synonym or historical-name crosswalk, and it does not clear import/export, CITES, MLRA marine-aquarium permits, provincial rules or municipal rules.
 
@@ -2265,7 +2265,7 @@ Source: Government Gazette 40875, GoN 476, 30 May 2017, “Lists of marine speci
 
 ## Northern Cape Schedule 1 specially protected fish — 30 December 2026
 
-A cross-check of the current 856-fish inventory against Northern Cape Nature Conservation Act 9 of 2009 Schedule 1 found three active inventory matches:
+A cross-check of the current 871-fish inventory against Northern Cape Nature Conservation Act 9 of 2009 Schedule 1 found three active inventory matches:
 - *Galaxias zebratus* — Cape galaxias
 - *Sandelia bainsii* — Eastern Province rocky
 - *Sandelia capensis* — Cape kurper
