@@ -1732,3 +1732,17 @@ One lettuce sea slug was screened before insertion: *Elysia crispata* Mörch, 18
 - **Care caution:** sacoglossan that feeds on suitable living macroalgae, not a guaranteed nuisance-hair-algae cleaner. Published sources report short captive lifespan and handling/shipping mortality. A 2026 laboratory rearing protocol is not proof of routine home-aquarium suitability.
 
 Full intake record: `research/catalogue/invertebrates/marine-mollusc-batch-69.md`.
+
+
+## Marine mollusc batch 70 — pre-add legal screen — 30 December 2026
+
+One candidate was screened before insertion: Variable cerith snail, *Cerithium lutosum* Menke, 1828. The synonym review included *C. variabile*, *C. bermudae*, *C. biminiense*, *C. eriense*, *C. ferrugineum*, *C. mutabile*, *C. rissoide*, *C. sagre*, *C. thomasiae*, *C. versicolor*, *C. alabastrum* and *C. megasoma*. Taxonomic databases do not all expose identical synonym sets; the candidate record retains the names cross-checked across WoRMS, ITIS and regional taxonomic sources.
+
+- **AA prohibited/excluded register and catalogue:** checked accepted name and aliases before addition; no existing record or alias collision found.
+- **NEMBA List 10 (2020):** no exact accepted-name or recorded-synonym match identified in the published list of invasive marine invertebrates.
+- **Marine TOPS Notice 476/2017:** no exact accepted-name or synonym match identified in the Gazette list search.
+- **MLRA Annexure 9:** no applicable named group match identified; the listed aquarium-prohibited groups include hard corals, sea fans, sea pens, sand dollars, giant clams, abalone, rock lobsters, seahorses/pipefish and coelacanth.
+- **CITES:** the current Appendices are valid from 5 March 2026. No exact species or applicable genus/family-level listing was identified in the recorded review; do not treat a web search result alone as a formal CITES determination. Check the live CITES-listed species database and source-country paperwork before any import.
+- **Continuing legal hold:** MLRA Regulation 55(1) remains a permit hold for marine invertebrates. Home keeping/possession is **NOT CHECKED YET** pending written DFFE clarification. Collection, import, trade, movement and provincial/municipal rules are separate. Do not infer that a retail sale authorises private possession.
+
+Full intake report: `research/catalogue/invertebrates/marine-mollusc-batch-70.md`.
