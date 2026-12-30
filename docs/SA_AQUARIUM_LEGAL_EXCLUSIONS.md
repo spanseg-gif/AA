@@ -77,6 +77,133 @@ These records are also withheld, but are **not individually asserted to be prohi
 - Mexican Mosquito Fern — *Azolla mexicana* — `azolla-mexicana`
 - Cupped Salvinia form — *Salvinia cucullata* — `salvinia-cucullata-var`
 
+## Plain-language guide for aquarium keepers
+
+This section gives the practical answer in everyday English. It separates **keeping an animal at home** from bringing it into a province, moving it, buying or selling it, breeding it, or releasing it. A rule about moving or selling an animal does not automatically mean that keeping it at home is banned.
+
+Use these four answers:
+- **YES** — the rules checked do not stop ordinary home keeping. This is not a promise that every local rule has been checked.
+- **NO** — ordinary private home keeping is not allowed under the rule listed.
+- **PERMIT NEEDED** — ask the named authority for a permit before keeping it.
+- **NOT CHECKED YET** — there is not enough verified information to give a safe yes or no. Do not treat this as permission.
+
+### Fish that must not be kept in an ordinary home aquarium
+
+For the following fish, the national protected-species rules checked do not allow ordinary private home keeping:
+
+- Gulf Pipefish — *Syngnathus scovelli* — **NO**
+- Short-tailed Pipefish — *Microphis brachyurus* — **NO**
+- Longsnout Pipefish — *Syngnathus temminckii* — **NO**
+- Belly Pipefish — *Hippichthys heptagonus* — **NO**
+- Bellybarred Pipefish — *Hippichthys spicifer* — **NO**
+- River Pipefish — *Syngnathus watermeyeri* — **NO**
+- Knysna Seahorse — *Hippocampus capensis* — **NO**
+- Beady Pipefish — *Hippichthys penicillus* — **NO**
+- Giant Grouper — *Epinephelus lanceolatus* — **NO**
+- Bluefin notho — *Nothobranchius rachovii* — **NO**
+- White Steenbras — *Lithognathus lithognathus* — **NO**
+
+These are not ordinary private-aquarium permit cases. Do not buy, keep or trade them as home aquarium animals.
+
+### Crayfish and snail with special national rules
+
+- Common Yabby — *Cherax destructor*: **Keeping one you already have: possession is exempt under the national list. Buying, selling, giving away, receiving, moving or breeding it: NOT ALLOWED under the listed restrictions. Do not treat this as permission to buy one.**
+- Redclaw Crayfish — *Cherax quadricarinatus*: **Keeping one you already have: possession is exempt. Buying, selling, giving away, receiving, moving or breeding it: NOT ALLOWED under the listed restrictions.**
+- Spiny-cheek Crayfish — *Faxonius limosus*: **Keeping one already in your care: possession is exempt. Buying, selling, giving away, receiving, moving or breeding it: NOT ALLOWED under the listed restrictions. Releasing it is not allowed.**
+- Quilted Melania Snail — *Tarebia granifera*: **Keeping one already in your care: possession is exempt. Buying, selling, giving away, receiving, moving or breeding it: NOT ALLOWED under the listed restrictions. This is not a recommendation to keep or spread it.**
+- Smooth Marron — *Cherax cainii*: **NOT CHECKED YET.** It is listed as Category 2, where permits are normally needed for restricted activities. The sources checked do not settle whether an ordinary private aquarium keeper can get permission to keep it. Do not acquire it unless the responsible authority confirms the position in writing.
+
+### Common Carp
+
+- Common Carp — *Cyprinus carpio*: **It depends on the form and where it is kept.** Ornamental koi have a national exemption for most listed activities, but release is still not allowed. Other common carp have area-specific rules. In the Western Cape, buying, selling and moving live common carp are also restricted. Check the exact fish and province before acquiring or moving it.
+
+### Aquarium plants that must not be grown in a home aquarium
+
+For the following listed invasive plants, the national rules checked prohibit growing or propagating them. Because growing them is the normal purpose of an aquarium plant, they are **NO for ordinary aquarium planting**:
+
+- Fanwort — *Cabomba caroliniana*
+- Dense Waterweed — *Egeria densa*
+- Water Hyacinth — *Pontederia crassipes* (listed under *Eichhornia crassipes*)
+- Canadian Waterweed — *Elodea canadensis*
+- Pygmy Chain Sword — *Helanthium tenellum*
+- Hydrilla — *Hydrilla verticillata*
+- Parrot’s Feather — *Myriophyllum aquaticum*
+- Eurasian Watermilfoil — *Myriophyllum spicatum*
+- Yellow Water-lily — *Nuphar lutea*
+- Mexican Water Lily — *Nymphaea mexicana*
+- Floating Heart — *Nymphoides peltata*
+- Water Lettuce — *Pistia stratiotes*
+- Pickerelweed — *Pontederia cordata*
+- Delta Arrowhead — *Sagittaria platyphylla*
+- Water Fern — *Azolla filiculoides*
+- Water Spangles — *Salvinia minima*
+
+This is a growing/planting warning. It should not be rewritten as a claim that every form of possession is separately banned.
+
+### Plants that are on hold because the exact legal match is not clear
+
+These are **NOT CHECKED YET**. They are held back because the catalogue name does not match the legal wording closely enough to give a safe answer:
+
+- Feathered Mosquito Fern — *Azolla pinnata*
+- Carolina Mosquito Fern — *Azolla caroliniana*
+- Mexican Mosquito Fern — *Azolla mexicana*
+- Cupped Salvinia form — *Salvinia cucullata* (form record)
+
+Do not show these as legally approved until the exact plant identity and legal listing have been checked.
+
+### Plants with province-specific permit warnings
+
+- Eared Salvinia — *Salvinia auriculata*: **PERMIT NEEDED** for the listed activities in the Eastern Cape and Free State.
+- Floating Watermoss — *Salvinia natans*: **PERMIT NEEDED** for the listed activities in the Eastern Cape.
+- Cupped Salvinia — *Salvinia cucullata*: **PERMIT NEEDED** for the listed activities in the Eastern Cape.
+- Oblong Salvinia — *Salvinia oblongifolia*: **PERMIT NEEDED** for the listed activities in the Eastern Cape.
+- Giant Salvinia — *Salvinia molesta*: **PERMIT NEEDED** for the listed activities in the Eastern Cape, Gauteng, Mpumalanga, North West and Limpopo.
+
+The national wording for the wider Salvinia group also needs written clarification from DFFE. Do not label these plants permit-free. The exact activity and province must be shown on the plant record.
+
+The following eight other watermilfoils have an **Eastern Cape permit warning** for growing, keeping and the other activities covered by that province's aquatic-plant rule. This warning does not mean they are banned throughout South Africa:
+
+- *Myriophyllum mattogrossense*
+- *Myriophyllum tuberculatum*
+- *Myriophyllum mattogrossense* ‘Red’
+- *Myriophyllum propinquum*
+- *Myriophyllum heterophyllum*
+- *Myriophyllum verticillatum*
+- *Myriophyllum alterniflorum*
+- *Myriophyllum brasiliense*
+
+### South African fish with province-specific rules
+
+- Amatolacypris / Treur River barb — *Amatolacypris trevelyani*: **PERMIT NEEDED** to catch or keep in the Eastern Cape and Western Cape. The Northern Cape also has a general live-fish permit rule unless the exact fish is covered by its stated exception.
+- Galaxias zebratus — **PERMIT NEEDED** to catch or keep in the Eastern Cape.
+- Cape kurper — *Sandelia capensis*: **PERMIT NEEDED** to catch or keep in the Eastern Cape and Western Cape.
+- Eastern Cape Rocky / Eastern Cape Kurper — *Sandelia bainsii*: **PERMIT NEEDED** to catch or keep in the Eastern Cape. It is not listed on the operative national 2007 TOPS list; do not call it a nationwide TOPS ban.
+- Super Klipfish — *Clinus superciliosus*: the Northern Cape's general live-fish permit rule applies unless the exact fish is covered by the Act's exception.
+- Southern Mouthbrooder — *Pseudocrenilabrus philander*: the Northern Cape's general live-fish permit rule applies unless the exact fish is covered by the Act's exception.
+- Banded Tilapia — *Tilapia sparrmanii*: the Northern Cape's general live-fish permit rule applies unless the exact fish is covered by the Act's exception. In the Western Cape, buying, selling and moving live fish are restricted; that rule alone does not ban keeping one at home.
+
+Other province-wide fish rules checked:
+- **Northern Cape:** a permit is generally needed to keep, bring in, take out or move a live fish, unless the exact fish is covered by the Act's listed exception. A pet-fish label in a different schedule does not automatically remove this permit rule.
+- **Limpopo:** a permit or written exemption may be needed to bring in, move, buy, sell or give away live aquatic animals. This rule is not a general ban on keeping every fish at home. The current exemption list still needs an exact-species check.
+- **Free State:** rules cover bringing in live fish, selling live freshwater fish and releasing fish into waters. The provision checked is not a general ban on keeping an ordinary aquarium fish at home.
+- **KwaZulu-Natal:** rules cover bringing in or taking out live fish and putting fish into natural waters. These rules do not, by themselves, prove that keeping every aquarium fish at home is banned.
+- **Gauteng, Mpumalanga and North West:** rules cover bringing in, releasing and selling certain live fish. The provisions checked do not create a blanket ban on keeping ordinary aquarium fish that were lawfully obtained.
+- **Western Cape:** buying, selling and moving some named live fish are restricted. Separate permit rules apply to certain protected local fish.
+- **Eastern Cape:** some named local fish need a permit to catch or keep. Separate rules also control moving, buying and selling certain fish.
+
+### Axolotl
+
+- Axolotl — *Ambystoma mexicanum*:
+  - **Gauteng: PERMIT NEEDED** to keep one at home. Bringing it into Gauteng or moving it there is separately restricted; do not assume a keeping permit also allows transport.
+  - **Mpumalanga: PERMIT NEEDED** to keep one at home. Bringing it into Mpumalanga or moving it there is separately restricted; get written direction before doing so.
+  - **KwaZulu-Natal: PERMIT NEEDED** to bring one into the province. The import rule checked does not by itself prove that keeping one already lawfully there is banned.
+  - **Other provinces: NOT CHECKED YET.** Do not treat the lack of a confirmed rule as permission.
+  - CITES controls international trade. That does not by itself mean that keeping an axolotl already in South Africa is banned.
+
+### Important reminder
+
+A **YES** answer must only be used after the national rules, the relevant province and any known local rules have been checked for that exact species. If the law is unclear, show **NOT CHECKED YET** and tell the keeper not to acquire the animal until the authority confirms the answer. A permit for one activity does not automatically allow a different activity.
+
 ## Sources checked
 
 - NEMBA Alien and Invasive Species Lists, Government Gazette 43726 (18 September 2020), including the category/permit matrix, invasive freshwater fish and invertebrate lists, and invasive plant list: https://www.dffe.gov.za/sites/default/files/legislations/nemba_invasivespecieslist_g43726gon1003.pdf
