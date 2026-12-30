@@ -137,7 +137,7 @@ The historical flags need careful legal interpretation:
 
 - *Hypostomus* species appeared in the proposed 2018 GN 115 amendment. The High Court declared GN 115 invalid and of no force in *Federation of South African Fly Fisheries v Minister of Environmental Affairs* [2021] ZAGPPHC 575. The current 2020 NEMBA List 7 does not include *Hypostomus*. Do not treat the SANBI “was listed” flag as proof of a past operative prohibition.
 - *Pseudorinelepis* species and *Jordanella floridae* appeared in the 2016 prohibited freshwater-fish list. The 2020 NEMBA lists expressly replaced and repealed the 2016 lists and do not include either taxon. Do not apply the 2016 prohibition as a current national NEMBA rule.
-- A full match against all exact species and genus-level entries in current 2020 List 7 still identifies only Common Carp among the 886 active AA fish. The 15 marine Batch 01 additions were separately checked and produced no List 7 match. The historical entries above are not current List 7 matches. Provincial and municipal restrictions remain separate.
+- A full match against all exact species and genus-level entries in current 2020 List 7 still identifies only Common Carp among the 886 active AA fish. The 30 Marine Batch 01 and 02 additions were separately checked and produced no List 7 match. The historical entries above are not current List 7 matches. Provincial and municipal restrictions remain separate.
 
 Sources: SANBI/CIB 2026 alien-taxa dataset https://zenodo.org/records/20201087; 2016 NEMBA lists https://cisp.cachefly.net/assets/articles/attachments/62840_40166_gon864.pdf; 2018 proposed GN 115 https://www.gov.za/sites/default/files/gcis_document/201802/41445gon115.pdf; High Court judgment https://cer.org.za/virtual-library/judgments/high-courts/federation-of-south-african-fly-fisheries-v-minister-of-environmental-affairs-10-september-2021; operative 2020 NEMBA lists https://www.dffe.gov.za/sites/default/files/legislations/nemba_invasivespecieslist_g43726gon1003.pdf.
 
@@ -334,7 +334,7 @@ These sources must be used in the full catalogue cross-check. They have differen
 
 ### Full comparison still required
 
-The 886 active fish have now been compared against the complete 2026 CITES appendices and the operative 2020 NEMBA List 7. The SANBI/CIB 2026 alien-taxa comparison covers the original 856 fish only; the 15 marine Batch 01 additions have not yet been screened against that biodiversity dataset. The SANBI dataset is a biodiversity screening source, not a legal instrument, and its authors caution that taxa in captivity or cultivation are not comprehensively covered. The current 2026 CITES comparison is now complete for the 886 active fish, 34 non-fish invertebrate candidates, 340 freshwater/brackish plant records, four marine macroalgae records and the Axolotl audit candidate. Corals and other marine invertebrates not present in the current candidate source have not been screened and must be checked before any future addition. The SANBI/CIB 2026 alien-taxa dataset comparison remains open for non-fish organisms; only the original 856 fish have been compared against that dataset; the 30 marine fish additions remain NOT YET CHECKED against SANBI. Every provincial schedule and later Gazette notice has also not yet been completed. Until those checks are done, do not mark the full catalogue legally cleared.
+The 886 active fish have now been compared against the complete 2026 CITES appendices and the operative 2020 NEMBA List 7. The SANBI/CIB 2026 alien-taxa comparison covers the original 856 fish only; the 30 marine Batch 01 and 02 additions have not yet been screened against that biodiversity dataset. The SANBI dataset is a biodiversity screening source, not a legal instrument, and its authors caution that taxa in captivity or cultivation are not comprehensively covered. The current 2026 CITES comparison is now complete for the 886 active fish, 34 non-fish invertebrate candidates, 340 freshwater/brackish plant records, four marine macroalgae records and the Axolotl audit candidate. Corals and other marine invertebrates not present in the current candidate source have not been screened and must be checked before any future addition. The SANBI/CIB 2026 alien-taxa dataset comparison remains open for non-fish organisms; only the original 856 fish have been compared against that dataset; the 30 marine fish additions remain NOT YET CHECKED against SANBI. Every provincial schedule and later Gazette notice has also not yet been completed. Until those checks are done, do not mark the full catalogue legally cleared.
 
 ## Sources checked
 
@@ -604,7 +604,7 @@ Sources: Limpopo Environmental Management Act 7 of 2003, section 57 (https://med
 
 ## CITES fish-list reconciliation — 30 December 2026
 
-The official CITES Appendices valid from **5 March 2026** were checked against all 886 active AA fish scientific names, including the 15 Marine Batch 01 additions, which produced no exact CITES match. The official fish sections include species-specific listings and higher-taxon listings (including some shark and ray families, sturgeons, seahorses and other groups).
+The official CITES Appendices valid from **5 March 2026** were checked against all 886 active AA fish scientific names, including the 30 Marine Batch 01 and 02 additions, which produced no exact CITES match. The official fish sections include species-specific listings and higher-taxon listings (including some shark and ray families, sturgeons, seahorses and other groups).
 
 - **One active AA fish matched:** Zebra Pleco — *Hypancistrus zebra* — Appendix II, annotation A20. A20 sets a zero export quota for wild specimens traded for commercial purposes. The profile now states the current annotation and links directly to the 2026 official PDF.
 - CITES regulates international trade. The Appendix II listing does not by itself create a blanket ban on ordinary domestic home possession of a legally sourced specimen. Cross-border trade must follow the applicable CITES documents and South African import/export rules.
@@ -622,7 +622,7 @@ The Northern Cape Nature Conservation Act 9 of 2009 was checked in the LawLibrar
 
 Section 43(1) says a person may not, without a permit, import live fish into the Province, export it from the Province, transport it within the Province, or possess any live fish or spawn. Section 43(2) says this section does not apply to fish listed in Schedule 6.
 
-The 886 active AA fish scientific names were checked against the Schedule 6 fish list. **870 fish are not listed in Schedule 6 and therefore require a section 43 permit for home possession, import, export or transport in the Northern Cape.** This is a provincial rule; it does not mean the same fish is prohibited in every other province.
+The 886 active AA fish scientific names were checked against the Schedule 6 fish list. **885 fish are not listed in Schedule 6 and therefore require a section 43 permit for home possession, import, export or transport in the Northern Cape.** This is a provincial rule; it does not mean the same fish is prohibited in every other province.
 
 ### Schedule 6 is not a safe-harbour list
 
