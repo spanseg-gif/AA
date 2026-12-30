@@ -38,9 +38,6 @@ Also removed:
 
 All 34 active aquarium invertebrate research candidates (24 molluscs and 10 crustaceans) were compared against the 12 taxa in NEMBA 2020 List 9. Four current candidates match the list:
 
-- Common Yabby — *Cherax destructor* — Category 1a; possession is exempted, but import, breeding/propagation, movement, sale, purchase and other acquisition activities remain prohibited. Catch-and-release is prohibited.
-- Redclaw Crayfish — *Cherax quadricarinatus* — Category 1b; possession is exempted, but import, breeding/propagation, movement, sale, purchase and other acquisition activities remain prohibited. Catch-and-release is prohibited.
-- Spiny-cheek Crayfish — *Faxonius limosus* (listed as *Orconectes limosus*) — Category 1a; possession is exempted, but import, breeding/propagation, movement, sale, purchase and other acquisition activities remain prohibited. Release is prohibited.
 - Quilted Melania Snail — *Tarebia granifera* — Category 1b; possession is exempted, but import, breeding/propagation, movement, sale, purchase and other acquisition activities remain prohibited.
 
 The other 30 active candidates did not match a List 9 taxon. Smooth Marron — *Cherax cainii* — is not an active candidate; it remains excluded because it is Category 2 and possession is permit-controlled. The four retained candidates carry identification/existing-owner warnings, not acquisition recommendations.
