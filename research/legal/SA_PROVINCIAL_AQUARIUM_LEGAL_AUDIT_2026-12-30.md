@@ -223,3 +223,12 @@ The existing AA fish-profile logic already applies the Limpopo aquatic-biota not
 **Primary sources:**
 - Northern Cape Nature Conservation Act 9 of 2009, consolidated through 2 March 2026: https://media.lawlibrary.org.za/media/legislation/2656/source_file/f807dadc9f5f3bf9/2009-9.pdf
 - Limpopo Environmental Management Act 7 of 2003, consolidated through 7 November 2025: https://media.lawlibrary.org.za/media/legislation/3004/source_file/dd415d28d0aa360b/2003-7.pdf
+
+
+## Build and deployment verification — 30 December 2026
+
+The temporary TypeScript failure caused by the new Batch 83 candidate was fixed by adding batch number 83 to the declared batch-number union in `src/data/catalogue-research.ts`.
+
+The resulting main-branch build at commit `6d3204940e6bec38c8f44e096035c551bbfd87a3` passed all 51 safe regression tests, TypeScript checking and Vite production build. GitHub Pages artifact upload and publish both succeeded. The live-site/deployed-commit check and Chromium browser launch both succeeded in workflow run 52846174060.
+
+A subsequent automated licensed-image discovery commit advanced main to `8a7eefcd91207f6f83e8b4b48e9301fd20dc377a`. The verification commit that appends this note is intended to trigger a fresh build against that latest main state, so the final deployment check covers both the Batch 83 type fix and the subsequent image-candidate files.
