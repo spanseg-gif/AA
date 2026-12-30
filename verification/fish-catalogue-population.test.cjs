@@ -1388,4 +1388,11 @@ test('South African possession and cultivation exclusions stay out of the active
     assert.match(plantSource.slice(start, end), /FREE STATE — PERMIT REQUIRED/, 'Provincial permit note missing: ' + id);
     assert.ok(!catalogue.includes("'" + id + "',"), 'Provincial permit-only plant should not be filtered out: ' + id);
   }
+  for (const id of ['myriophyllum-mattogrossense','myriophyllum-tuberculatum','myriophyllum-mattogrossense-red','myriophyllum-propinquum','myriophyllum-heterophyllum','myriophyllum-verticillatum','myriophyllum-alterniflorum','myriophyllum-brasiliense']) {
+    const start = plantSource.indexOf('"id":"' + id + '"');
+    assert.ok(start >= 0, 'Eastern Cape permit-only Myriophyllum should remain in the source catalogue: ' + id);
+    const end = plantSource.indexOf('),', start);
+    assert.match(plantSource.slice(start, end), /EASTERN CAPE — PERMIT REQUIRED/, 'Eastern Cape permit note missing: ' + id);
+    assert.ok(!catalogue.includes("'" + id + "',"), 'Provincial permit-only Myriophyllum should not be filtered out: ' + id);
+  }
 });
