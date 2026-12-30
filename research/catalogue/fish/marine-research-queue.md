@@ -218,3 +218,11 @@ Do not add a candidate first and check legal restrictions later. Each section re
 - Aquarium sources describe a sand-burrowing carnivore/scavenger, but warn that Babylonian snails may prey on smaller gastropods and bivalves. Do not promote it as a harmless cleanup or reef-safe snail.
 - No species-specific minimum tank size, feeding frequency, captive longevity or breeding evidence was established. No legal clearance is claimed because it did not pass the aquarium-suitability gate; if reconsidered, run the complete pre-add exclusion/legal screen.
 - Detailed review: `research/catalogue/invertebrates/marine-mollusc-batch-86.md`.
+
+## Marine mollusc research batch 89 — Pyramid Top Snail — 30 December 2026
+
+- Added one research-only marine snail candidate: Pyramid Top Snail (*Tectus pyramis*), canonical ID `za-marine-tectus-pyramis`.
+- WoRMS accepts the species and lists the searchable former combinations recorded in the batch report. No exact accepted-name or alias collision was found in the canonical catalogue.
+- Pre-add screen completed against the AA legal-exclusion register, NEMBA 2020 List 10, MLRA Regulations Annexure 9, Marine TOPS Notice 476/2017 and CITES Appendices. No exact species/synonym or applicable higher-taxon match was identified. This is not blanket legal clearance; CITES status is Not Evaluated and MLRA Regulation 55(1) home-possession status remains NOT CHECKED YET.
+- A CC0 exact-species museum shell image is attached provisionally and marked needs_review because it is a preserved shell, not a live-animal photograph.
+- Detailed review: `research/catalogue/invertebrates/marine-mollusc-batch-89.md`.

@@ -15,7 +15,7 @@ export type CatalogueResearchCandidate = {
   summary?: string;
   caution?: string;
   sourceUrl?: string;
-  batch?: 1 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60 | 61 | 62 | 63 | 64 | 65 | 66 | 67 | 68 | 69 | 70 | 71 | 72 | 73 | 74 | 75 | 76 | 77 | 78 | 79 | 80 | 81 | 83 | 84 | 86 | 87 | 88;
+  batch?: 1 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60 | 61 | 62 | 63 | 64 | 65 | 66 | 67 | 68 | 69 | 70 | 71 | 72 | 73 | 74 | 75 | 76 | 77 | 78 | 79 | 80 | 81 | 83 | 84 | 86 | 87 | 88 | 89;
   aliases?: string[];
   references?: string[];
   researchNotes?: string[];
@@ -3083,7 +3083,67 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATAL
     reviewedOn: '2026-12-30',
     status: 'Research candidate — not verified for stocking advice'
   },
-  ].map(candidate => {
+    {
+      "id": "za-marine-tectus-pyramis",
+      "commonName": "Pyramid Top Snail",
+      "scientificName": "Tectus pyramis",
+      "category": "Snails and molluscs",
+      "subcategory": "Grazing snails",
+      "waterTypes": [
+        "Marine"
+      ],
+      "aliases": [
+        "Pyramid top shell",
+        "Pyramid topsnail",
+        "Pyramid trochus",
+        "Green top shell",
+        "Pyramis viridis",
+        "Tectus tabidus",
+        "Trochus acutus",
+        "Trochus caerulescens",
+        "Trochus obeliscus",
+        "Trochus pyramis",
+        "Trochus tabidus"
+      ],
+      "summary": "A large Indo-Pacific marine top-shell associated with shallow rocky shores and coral reefs. It grazes algae and organic deposits; adult shell size is reported at about 8–15 cm.",
+      "caution": "Research-only candidate, not a stocking approval. Plan for a large adult snail: species sources report about 8–15 cm. One specialist aquarium database suggests around 100 L and 23–28°C, but this is a single-source guide rather than a universal minimum. It grazes algae and deposits; no reliable species-specific feeding frequency or stocking ratio was established. Keep only where mature natural grazing is available and supplement algae if needed. Do not promise reef safety for every tankmate or treat it as a guaranteed algae-control solution. South African marine invertebrate home keeping remains NOT CHECKED YET pending written DFFE clarification of MLRA Regulation 55(1).",
+      "sourceUrl": "https://www.marinespecies.org/aphia.php?id=216328&p=taxdetails",
+      "batch": 89,
+      "references": [
+        "https://www.marinespecies.org/aphia.php?id=216328&p=taxdetails",
+        "https://www.sealifebase.ca/FieldGuide/FieldGuideSummary.php?GenusName=Tectus&SpeciesName=pyramis&print=&sps=",
+        "https://www.reeflex.net/tiere/3054_Tectus_pyramis.htm",
+        "https://www.marubis.de/wissen/tectus/",
+        "https://lifg.australian.museum/Group.html?groupId=VhkQacF1&hierarchyId=",
+        "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.MOL.142931_-_Tectus_pyramis_(Von_Born,_1778)_-_Turbinidae_-_Mollusc_shell.jpeg",
+        "https://www.dffe.gov.za/sites/default/files/legislations/nemba_invasivespecieslist_g43726gon1003.pdf",
+        "https://www.dffe.gov.za/sites/default/files/legislations/mlra_regulations_gnr1111.pdf",
+        "https://www.gov.za/sites/default/files/gcis_document/201705/40875gon476.pdf",
+        "https://cites.org/eng/app/appendices.php",
+        "https://www.dffe.gov.za/fim_rightspermit_importsexports"
+      ],
+      "researchNotes": [
+        "WoRMS accepts Tectus pyramis (Born, 1778), AphiaID 216328, as a living marine species. WoRMS records Pyramis viridis, Tectus tabidus, Trochus acutus, Trochus caerulescens, Trochus obeliscus, Trochus pyramis and Trochus tabidus as synonymised names or former combinations. Tectus noduliferus is not added as an alias because its treatment is inconsistent across secondary sources. Do not merge this species with Tectus fenestratus or Rochia nilotica.",
+        "The species occurs across the Indo-West Pacific in shallow coastal waters, rocky shores and coral-reef habitats, from the intertidal to shallow subtidal zones. Reeflex reports 0–10 m; other natural-history records extend the habitat description to about 15 m.",
+        "Adult size varies by source. The Lizard Island Field Guide reports up to about 8 cm shell height; SeaLifeBase and Reeflex report up to about 15 cm. Use the larger reported size for planning and do not describe it as a small snail.",
+        "Species-specific aquarium guidance from Reeflex/Meerwasser-Lexikon reports algae and deposit feeding, 23–28°C, an approximate 100 L aquarium and easy difficulty. These are specialist database recommendations, not independently validated minimums. Marubis describes Tectus at genus level as an algae and detritus grazer; do not transfer its genus-level group or breeding claims to this species as proven species-level facts.",
+        "No dependable species-specific feeding frequency, stocking ratio, captive lifespan or successful captive-breeding record was established in this review. Provide mature algae-bearing hard surfaces; supplemental algae foods may be needed if natural grazing is insufficient, but no fixed schedule is assigned.",
+        "Pre-add duplicate check: the accepted name, recorded WoRMS synonyms and common-name aliases were checked against the current canonical catalogue and research-candidate source. No exact name or alias collision was found. Trochus maculatus and Tectus fenestratus are distinct taxa and were not merged.",
+        "Pre-add prohibited-list screen: the AA legal-exclusion register was checked. NEMBA 2020 List 10 was checked by accepted name, recorded synonyms and Tegulidae/Gastropoda higher taxa; no match was identified. MLRA Regulations Annexure 9 was checked; its listed prohibited aquarium groups do not include Tegulidae or Gastropoda. Marine TOPS Notice 476/2017 was checked by accepted name, synonyms and applicable higher taxa; no match was identified. No exact Tectus pyramis or Tegulidae listing was identified in the CITES Appendices checked. SeaLifeBase reports CITES status Not Evaluated; do not describe the species as CITES-cleared. This is a narrow schedule comparison, not blanket legal clearance.",
+        "The Marine Living Resources Act Regulation 55(1) permit question remains unresolved for marine invertebrates. Home keeping/possession is NOT CHECKED YET pending written DFFE clarification for imported, retail-sourced and captive-bred aquarium specimens. DFFE marine ornamental import authorisation, source-country export documents, provincial movement/import rules, municipal requirements and lawful sourcing remain separate checks. Never release aquarium livestock into natural waters.",
+        "Image candidate: exact-species Naturalis museum shell specimen RMNH.MOL.142931 on Wikimedia Commons, CC0 1.0. It is a preserved shell, not a live-animal photograph; image is marked needs_review until a suitable live specimen image is available. Commons metadata uses the family Turbinidae, while current WoRMS places Tectus pyramis in Tegulidae; preserve that taxonomy distinction."
+      ],
+      "reviewedOn": "2026-12-30",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/85/Naturalis_Biodiversity_Center_-_RMNH.MOL.142931_-_Tectus_pyramis_%28Von_Born%2C_1778%29_-_Turbinidae_-_Mollusc_shell.jpeg",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.MOL.142931_-_Tectus_pyramis_(Von_Born,_1778)_-_Turbinidae_-_Mollusc_shell.jpeg",
+      "imageCredit": "Naturalis Biodiversity Center (Wikimedia Commons uploader: Hansmuller)",
+      "imageLicense": "CC0 1.0",
+      "imageStatus": "needs_review",
+      "imageMatchType": "exact",
+      "imageNotes": "Exact-species preserved shell specimen with its Naturalis museum label, collection RMNH.MOL.142931; the label uses Trochus obeliscus, a recorded synonym of Tectus pyramis. This is not a live-animal photograph. The source metadata uses Turbinidae/Trochidae; current WoRMS classification places the species in Tegulidae. Retained as a provisional identification image pending a suitable live-specimen image.",
+      "status": "Research candidate — not verified for stocking advice"
+    },
+  ).map(candidate => {
   const existingCaution = candidate.caution || '';
   const limpopoNote = /LIMPOPO/i.test(existingCaution)
     ? ''
