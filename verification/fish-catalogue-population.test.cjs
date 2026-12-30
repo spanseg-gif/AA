@@ -126,7 +126,7 @@ test('water-type assignments and pending identities remain explicit', () => {
   assert.equal(freshwater.length + pending.length, 807, 'Freshwater review directory includes pending entries without treating them as confirmed freshwater');
   assert.equal(brackish.length, 120);
   assert.equal(marine.length, 71);
-  assert.equal(new Set(entries.map(entry => entry.group)).size, 32, 'All canonical fish groups must remain represented');
+  assert.equal(new Set(entries.map(entry => entry.group)).size, 46, 'All canonical fish groups must remain represented after the Brackish subcategory audit');
   assert.equal(entries.filter(entry => entry.group === 'Plecos & suckermouth catfish').length, 525, 'Pleco directory count must match the canonical register');
   assert.ok(entries.some(entry => entry.id === 'pleco-l062' && entry.group === 'Whiptails & twig catfish'), 'L062 must remain in the Whiptails group');
   assert.equal(entries.filter(entry => entry.group === 'Whiptails & twig catfish').length, 18, 'Whiptail directory must include L062');
@@ -134,6 +134,21 @@ test('water-type assignments and pending identities remain explicit', () => {
   assert.match(app, /record\.mainCategory === 'Fish' && record\.waterTypeAssignmentPending === true && waterType === 'Freshwater'/);
 });
 
+
+test('Brackish directory has 44 fish in populated, correctly classified subcategories', () => {
+  const brackishPrimary = entries.filter(entry => entry.water.startsWith('Brackish') && !entry.water.includes('Freshwater'));
+  assert.equal(brackishPrimary.length, 44);
+  const counts = Object.fromEntries([...new Set(brackishPrimary.map(entry => entry.group))].map(group => [group, brackishPrimary.filter(entry => entry.group === group).length]));
+  assert.deepEqual(counts, {
+    'Archerfish': 1, 'Scats and monos': 2, 'Blennies and klipfish': 4, 'Waspfish': 1,
+    'Gobies': 16, 'Pipefish and seahorses': 4, 'Killifish': 1, 'Halfbeaks': 1,
+    'Catfish': 2, 'Mullets': 2, 'Seabreams': 5, 'Grunters': 1, 'Toadfish': 1,
+    'Flatheads and flounders': 2, 'Groupers': 1
+  });
+  assert.ok(!canonicalRegister.includes(' · Puffers · '), 'Empty Puffers subcategory must be removed');
+  assert.ok(!canonicalRegister.includes(' · Other brackish fish · '), 'Empty Other brackish fish subcategory must be removed');
+  assert.match(app, /populatedFishGroups/);
+});
 
 test('Pleco research-profile map count reconciles to canonical Pleco IDs', () => {
   const profileObjectStart = data.indexOf('export const FISH_RESEARCH_PROFILES:');
