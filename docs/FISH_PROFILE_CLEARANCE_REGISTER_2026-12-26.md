@@ -1299,6 +1299,7 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Largescale Four-eyes** — *Anableps anableps* · Other brackish fish · Freshwater, Brackish · `anableps-anableps`
 - **Blackchin Tilapia** — *Sarotherodon melanotheron* · Other brackish fish · Freshwater, Brackish, Marine · `sarotherodon-melanotheron`
 - **Blacktail** — *Diplodus capensis* · Seabreams · Brackish, Marine · `diplodus-capensis`
+- **White Steenbras** — *Lithognathus lithognathus* · Seabreams · Brackish, Marine · `lithognathus-lithognathus`
 - **Striped Eel Catfish** — *Plotosus lineatus* · Catfish · Brackish, Marine · `plotosus-lineatus`
 - **Grey Eel-catfish** — *Plotosus canius* · Other brackish fish · Freshwater, Brackish, Marine · `plotosus-canius`
 - **Grunting Toadfish** — *Allenbatrachus grunniens* · Toadfish · Brackish, Marine · `allenbatrachus-grunniens`
