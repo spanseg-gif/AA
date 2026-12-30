@@ -645,6 +645,10 @@ const plantRecords: CanonicalCatalogueRecord[] = [...FRESHWATER_PLANT_BATCH_01, 
 .map(record => {
   const permitOnlyPlant = /PERMIT REQUIRED|Regional permit warning/i.test(`${record.southAfricaRegulatoryReview || ''} ${record.regulatoryFlag || ''}`);
   const legalHold = Boolean(record.regulatoryFlag) || /HIGH-PRIORITY|PRECAUTIONARY|CONSERVATION HOLD/i.test(record.southAfricaRegulatoryReview);
+  const plantSourceRecord = {
+    ...record,
+    southAfricaRegulatoryReview: [record.southAfricaRegulatoryReview, limpopoLiveAquaticBiotaNotice].filter(Boolean).join(' '),
+  };
   return {
   id: record.id,
   kind: 'plant',
@@ -665,7 +669,7 @@ const plantRecords: CanonicalCatalogueRecord[] = [...FRESHWATER_PLANT_BATCH_01, 
   imageStatus: record.imageStatus,
   evidenceUrl: record.evidenceUrl,
   status: permitOnlyPlant ? 'research-preview' : legalHold ? 'legal-review' : 'research-preview',
-  sourceRecord: record,
+  sourceRecord: plantSourceRecord,
   };
 });
 
