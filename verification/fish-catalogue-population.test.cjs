@@ -5,6 +5,7 @@ const path = require('node:path');
 
 const root = process.cwd();
 const register = fs.readFileSync(path.join(root, 'docs/FISH_PROFILE_CLEARANCE_REGISTER_2026-12-26.md'), 'utf8');
+const legalExclusions = fs.readFileSync(path.join(root, 'docs/SA_AQUARIUM_LEGAL_EXCLUSIONS.md'), 'utf8');
 const catalogue = fs.readFileSync(path.join(root, 'src/data/aquarium-catalog.ts'), 'utf8');
 const researchCatalogue = fs.readFileSync(path.join(root, 'src/data/catalogue-research.ts'), 'utf8');
 const catalogueProfiles = fs.readFileSync(path.join(root, 'src/data/catalogue-profiles.ts'), 'utf8');
@@ -1364,6 +1365,9 @@ test('South African possession and cultivation exclusions stay out of the active
     assert.ok(!register.includes('`' + id + '`'), 'Protected fish remains in canonical register: ' + id);
     assert.ok(!catalogue.includes("'" + id + "':"), 'Protected fish alias remains in canonical catalogue: ' + id);
   }
+  assert.ok(entries.some(entry => entry.id === 'lithognathus-lithognathus' && entry.name === 'White Steenbras'), 'White Steenbras remains active after its deletion from the 2007 national TOPS schedule');
+  assert.doesNotMatch(legalExclusions, /White Steenbras[^\n]*\*\*NO\*\*/);
+  assert.match(legalExclusions, /14 December 2007 amendment deleted it from the national TOPS schedule/);
   for (const [id, species] of [['amatolacypris-trevelyani','Amatolacypris trevelyani'],['sandelia-capensis','Sandelia capensis'],['galaxias-zebratus','Galaxias zebratus']]) {
     const start = researchCatalogue.indexOf('id: "' + id + '"');
     assert.ok(start >= 0, 'Missing permit-flagged research candidate: ' + species);
