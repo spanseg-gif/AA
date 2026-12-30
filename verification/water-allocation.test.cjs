@@ -15,6 +15,8 @@ const profileAggregator = fs.readFileSync(path.join(root, 'src/data/fish-researc
 const catalogueResearch = fs.readFileSync(path.join(root, 'src/data/catalogue-research.ts'), 'utf8');
 const taxonomy = fs.readFileSync(path.join(root, 'src/domain/taxonomy.ts'), 'utf8');
 const legalExclusions = fs.readFileSync(path.join(root, 'docs/SA_AQUARIUM_LEGAL_EXCLUSIONS.md'), 'utf8');
+const marineQueue = fs.readFileSync(path.join(root, 'research/catalogue/marine-crustaceans-queue.md'), 'utf8');
+const marineBatch05 = fs.readFileSync(path.join(root, 'research/catalogue/marine-crustaceans-batch-05.md'), 'utf8');
 const start = register.indexOf('## Complete fish inventory');
 const end = register.indexOf('## Verification status', start);
 assert.ok(start >= 0 && end > start, 'Canonical fish inventory boundaries must exist');
@@ -155,6 +157,38 @@ test('Marine crustacean batch 62 has six unique screened identities and excludes
   assert.match(legalExclusions, /marine crustacean batch 62/i, 'Batch 62 must have a pre-add legal record');
   assert.match(legalExclusions, /import permit/i, 'Marine ornamental import permit requirements must be visible');
   assert.match(app, /currentCategory\.id === 'crustaceans'/, 'Marine crustacean candidates must use the shared browse/detail renderer');
+});
+
+
+test('Marine crustacean batch 63 is deduplicated and six retained candidates have applied research', () => {
+  const ids = [
+    'gnathophyllum-americanum','urocaridella-antonbruunii','alpheus-armatus',
+    'alpheus-soror','alpheus-immaculatus','petrolisthes-galathinus'
+  ];
+  const overlayStart = catalogueResearch.indexOf('const MARINE_CRUSTACEAN_RESEARCH_NOTES');
+  for (const id of ids) {
+    const recordCount = (catalogueResearch.match(new RegExp('["\\']?id["\\']?\\s*:\\s*["\\']' + id + '["\\']', 'g')) || []).length;
+    assert.equal(recordCount, 1, id + ' must have one canonical candidate record');
+    const notesStart = catalogueResearch.indexOf("'" + id + "': {", overlayStart);
+    assert.ok(notesStart > overlayStart, id + ' must have applied research notes');
+    const notesEnd = catalogueResearch.indexOf('\n  },', notesStart);
+    assert.match(catalogueResearch.slice(notesStart, notesEnd), /researchNotes:/, id + ' must expose its research notes');
+  }
+  for (const id of ['lysmata-amboinensis','lysmata-debelius','stenopus-hispidus','thor-amboinensis']) {
+    const count = (catalogueResearch.match(new RegExp('["\\']?id["\\']?\\s*:\\s*["\\']' + id + '["\\']', 'g')) || []).length;
+    assert.equal(count, 1, id + ' must not have duplicate supplier-batch records');
+  }
+  for (const heldOrMerged of ['periclimenes-brevicarpalis','neopetrolisthes-ohshimai','alpheus-rubromaculatus','alpheus-ochrostriatus','tetralia-nigrolineata']) {
+    assert.doesNotMatch(catalogueResearch, new RegExp('["\\']?id["\\']?\\s*:\\s*["\\']' + heldOrMerged + '["\\']'), heldOrMerged + ' must not remain a separate active candidate');
+  }
+  assert.match(catalogueResearch, /Periclimenes brevicarpalis/, 'Old eggshell-shrimp name must be searchable as an alias');
+  assert.match(catalogueResearch, /Neopetrolisthes ohshimai/, 'Porcelain-crab synonym must be searchable as an alias');
+  assert.match(catalogueResearch, /Hymenocera elegans/, 'Harlequin-shrimp synonym must remain searchable as an alias');
+  assert.match(taxonomy, /'Boxer shrimp'/, 'Boxer shrimp must have a browse group');
+  assert.match(taxonomy, /'Porcelain crabs'/, 'Porcelain crabs must have a browse group');
+  assert.match(marineQueue, /40 unique active marine crustacean/, 'Marine crustacean queue count must be reconciled');
+  assert.match(marineBatch05, /40 unique marine crustacean/, 'Batch 63 audit must record the reconciled count');
+  assert.match(legalExclusions, /supplier research batch 63/i, 'Batch 63 legal audit must be recorded');
 });
 
 test('pending fish are not silently listed as confirmed freshwater', () => {
