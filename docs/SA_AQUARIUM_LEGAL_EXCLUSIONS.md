@@ -1665,3 +1665,16 @@ One specialist sea slug was screened before insertion: *Berghia stephanieae*, wi
 - **Care exclusion:** the species is an Aiptasia-specialist predator and should not be promoted as a general cleanup-crew animal. It may starve after its prey is exhausted and is vulnerable to pumps and predators.
 
 Full intake record: `research/catalogue/invertebrates/marine-mollusc-batch-66.md`.
+
+## Marine mollusc batch 67 — pre-add legal screen — 30 December 2026
+
+One large sea hare was screened before insertion: *Dolabella auricularia*, including recorded WoRMS synonyms *Patella auricularia*, *Aplysia ecaudata*, *Aplysia gigas*, *Aplysia hasseltii*, *Aplysia teremidi*, *Aplysia truncata*, *Dolabella andersoni*, *Dolabella callosa*, *Dolabella cheni*, *Dolabella ecaudata*, *Dolabella gigas*, *Dolabella hasseltii*, *Dolabella rumphii* and *Dolabella variegata*.
+
+- **NEMBA List 10 (2020):** no exact match found for *Dolabella auricularia* or *Aplysia ecaudata*; remaining recorded synonyms were compared against the list text.
+- **MLRA Annexure 9:** no named prohibited group applies. **Regulation 55(1) still applies as a permit concern** for keeping/possessing marine invertebrates.
+- **Marine TOPS Notice 476/2017:** no exact match found for *Dolabella* or *Aplysia ecaudata* in the official marine species notice; recorded synonyms were compared as well.
+- **CITES Appendices valid from 5 March 2026:** exact-name search for *Dolabella auricularia* returned no result in the CITES site search used for this intake. This is not a formal CITES ruling.
+- **Continuing legal hold:** home keeping/possession remains **NOT CHECKED YET** pending written DFFE clarification of Regulation 55(1). Collection, import, domestic trade, provincial movement and municipal rules remain separate.
+- **Care exclusion:** this is a large, specialist herbivore that can starve without a continuous suitable algae supply and may release purple ink/defensive secretions. Do not recommend it as routine cleanup crew.
+
+Full intake record: `research/catalogue/invertebrates/marine-mollusc-batch-67.md`.
