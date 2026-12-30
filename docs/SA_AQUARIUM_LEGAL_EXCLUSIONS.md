@@ -361,7 +361,7 @@ The North West Nature Conservation Ordinance 12 of 1983 has the same Schedule 10
 The City of Johannesburg Public Health By-laws (published in 2004 and amended in 2007, 2008 and 2011) contain wording that could affect private aquarium keeping, but the application to fish is not explicit.
 
 - Chapter 15, section 117 defines “animal” to include cattle, sheep, goats, horses, mules, donkeys, pigs, rabbits and wild animals. “Wild animal” means an animal of a species that is not generally domesticated and includes all indigenous animals. “Pet” means a domestic animal, bird or poultry kept in a household for companionship or amusement; fish are not named.
-- Section 118(3) says a person may not keep an animal other than an approved pet on an erf in a proclaimed township, subject to section 121.
+- Section 118(3) says a person may not keep an animal other than an approved pet on a residential plot (called an erf) in a formally declared township, subject to section 121.
 - Section 139 sets enclosure and housing requirements for wild animals, including 50-metre separation from boundaries, dwellings and specified other places. Section 144 separately requires a permit for keeping a wild animal of a species dangerous to humans.
 - Aquarium fish could fall within the broad “wild animal” wording, but the by-law does not expressly say whether fish are covered or whether aquarium fish can be treated as approved pets. This may materially affect home keeping in proclaimed townships. Mark Johannesburg municipal home keeping **NOT YET CHECKED** pending written City interpretation. Do not tell keepers that all aquarium fish are banned or automatically permit-free.
 - This finding applies only to the City of Johannesburg and does not replace national or provincial species restrictions.
@@ -528,7 +528,7 @@ The City of Ekurhuleni's official by-law directory lists a Public Health By-Law 
 - Section 95 defines “animal” as cattle, sheep, goats, horses, mules, donkeys, pigs, rabbits, reptiles, insects and wild animals. It does not name fish separately.
 - Section 95 defines “pet” as a domestic animal, reptile, insect, bird or poultry kept in a household for companionship or amusement. Fish are not expressly named in this definition.
 - “Wild animal” is defined broadly as an animal of a species that is not generally domesticated and includes all animals indigenous to South Africa other than domesticated guinea-fowls. The wording does not expressly exclude fish.
-- Section 96(3) restricts keeping an animal other than an approved pet on an erf in a proclaimed township, subject to section 121.
+- Section 96(3) restricts keeping an animal other than an approved pet on a residential plot (called an erf) in a formally declared township, subject to section 121.
 - Section 117 regulates premises where wild animals are kept. It refers to approval by the relevant nature-conservation authorities and specifies enclosure/housing conditions, including a 50-metre separation requirement from premises boundaries, dwellings and certain other features. The text does not explain how this is intended to apply to fish kept in indoor aquariums.
 - The by-law therefore creates a genuine interpretation question: ordinary aquarium fish are not named in the pet definition, but some or all non-domesticated fish might arguably fall within the broad wild-animal wording. The text alone does not safely settle that question.
 
