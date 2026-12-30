@@ -454,3 +454,36 @@ The Northern Cape note is now attached to all 856 active fish profiles:
 - Banded Tilapia carries the additional section 44 buy/sell permit note.
 
 Source: Northern Cape Nature Conservation Act 9 of 2009, sections 41, 43–44, 55, 60, 72 and Schedules 5–6. The consolidated copy states that amendments published up to 15 December 2025 have been applied: https://media.lawlibrary.org.za/media/legislation/2656/source_file/ea991ff592566e7a/2009-9.pdf.
+
+
+## Ekurhuleni municipal aquarium-keeping review — 30 December 2026
+
+The City of Ekurhuleni's official by-law directory lists a Public Health By-Law published on 29 September 2026. The downloadable PDF is titled “Ekurhuleni Metropolitan Municipality Public Health By-Laws”, records Council Resolution A-ET (01-2009), and states a commencement date of 27 November 2009. The current municipal download therefore reproduces the 2009 by-law text; the 2026 upload date is not a new commencement date.
+
+### Public Health By-Law: fish coverage is unclear
+
+- Section 95 defines “animal” as cattle, sheep, goats, horses, mules, donkeys, pigs, rabbits, reptiles, insects and wild animals. It does not name fish separately.
+- Section 95 defines “pet” as a domestic animal, reptile, insect, bird or poultry kept in a household for companionship or amusement. Fish are not expressly named in this definition.
+- “Wild animal” is defined broadly as an animal of a species that is not generally domesticated and includes all animals indigenous to South Africa other than domesticated guinea-fowls. The wording does not expressly exclude fish.
+- Section 96(3) restricts keeping an animal other than an approved pet on an erf in a proclaimed township, subject to section 121.
+- Section 117 regulates premises where wild animals are kept. It refers to approval by the relevant nature-conservation authorities and specifies enclosure/housing conditions, including a 50-metre separation requirement from premises boundaries, dwellings and certain other features. The text does not explain how this is intended to apply to fish kept in indoor aquariums.
+- The by-law therefore creates a genuine interpretation question: ordinary aquarium fish are not named in the pet definition, but some or all non-domesticated fish might arguably fall within the broad wild-animal wording. The text alone does not safely settle that question.
+
+**Decision for Aquarium Adventures: Ekurhuleni home-keeping status is NOT CHECKED YET.** Do not mark ordinary aquarium fish as prohibited, permit-required, or automatically lawful under this municipal by-law until the City confirms in writing whether fish kept in domestic aquariums are covered by sections 95, 96(3), 117 and 121, and whether any approval or enclosure requirements apply.
+
+### Police Services By-Law: dangerous species require separate assessment
+
+The current Police Services By-Law includes a section 28 control on keeping wild or dangerous animals, reptiles or insects where they have an inherent propensity to attack people or animals, or their keeping is likely to cause a nuisance, health injury or danger. This is not evidence of a blanket restriction on all aquarium fish. If a catalogue species is unusually dangerous, venomous or otherwise presents a credible risk, assess that species separately and obtain written municipal guidance; do not apply the clause to every fish by default.
+
+### App implementation
+
+The fish profile's regional legal notice now carries an Ekurhuleni-specific **NOT CHECKED YET** warning. It explains the uncertainty in the definitions and directs users to obtain written City confirmation. It does not state that all aquarium fish are banned or that all are permit-free.
+
+### Official municipal sources
+
+- City of Ekurhuleni, Public Health By-Law directory entry (published 29 September 2026): https://www.ekurhuleni.gov.za/document/public-health-by-law/
+- Current municipal Public Health By-Law download: https://www.ekurhuleni.gov.za/wp-content/uploads/2026/09/01_PublicHealth.pdf
+- City of Ekurhuleni, By-Laws directory: https://www.ekurhuleni.gov.za/my-council/by-laws-policies/by-laws/
+- City of Ekurhuleni, Police Services By-Law download: https://www.ekurhuleni.gov.za/wp-content/uploads/2026/09/01_PoliceServicesByLaws.pdf
+
+This is a municipal-text review, not written confirmation from the City. The Ekurhuleni question remains open until the responsible municipal authority responds.
