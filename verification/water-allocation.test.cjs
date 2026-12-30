@@ -94,7 +94,7 @@ test('Freshwater Gold Ring Danio batch 90 is one screened Freshwater research ca
   assert.ok(freshwaterFishBatch90.includes("id: '" + id + "'"), 'Batch 90 source record must be present');
   assert.ok(catalogueResearch.includes("FRESHWATER_FISH_RESEARCH_CANDIDATES_90"), 'Batch 90 must be connected to the active research-candidate read model');
   assert.match(freshwaterFishBatch90, /NEMBA 2020 List 7/);
-  assert.match(freshwaterFishBatch90, /2007 TOPS/);
+  assert.match(freshwaterFishBatch90, /TOPS schedule \(2007/);
   assert.match(freshwaterFishBatch90, /NOT YET CHECKED/);
 });
 
