@@ -2759,6 +2759,41 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = [
     reviewedOn: '2026-12-30',
     status: 'Research candidate — not verified for stocking advice'
   },
+  {
+    id: 'za-marine-cerithium-egenum',
+    commonName: 'Needle Snail',
+    scientificName: 'Cerithium egenum',
+    category: 'Snails and molluscs',
+    subcategory: 'Reef-associated snails',
+    waterTypes: ['Marine'],
+    aliases: ['Needle cerith', 'Cerithium (Cerithium) egenum', 'Cerithium bavayi', 'Cerithium bavayi var. denticulata', 'Cerithium rarimaculatum', 'Cerithium strictum'],
+    summary: 'A small Indo-Pacific cerith snail found in intertidal and very shallow rocky pools, including sand pockets around rock and coral. Aquarium references describe grazing on algae and consuming detritus.',
+    caution: 'Research-only candidate; not verified for stocking advice or ordinary home keeping. Reported shell size is approximately 12–20 mm in a regional species account; another aquarium database gives up to about 2 cm. Provide a mature marine aquarium with natural algae and biofilm; supplement suitable marine algae-based food if grazing is insufficient. Do not assign a fixed minimum aquarium volume or feeding frequency from the limited sources. Acclimate gradually and avoid copper-based medication, as general marine-mollusc precautions. MLRA Regulation 55(1) permit hold remains; home keeping/possession is NOT CHECKED YET pending written DFFE clarification.',
+    sourceUrl: 'https://www.marinespecies.org/aphia.php?p=taxdetails&id=180921',
+    batch: 76,
+    references: [
+      'https://www.marinespecies.org/aphia.php?p=taxdetails&id=180921',
+      'https://www.sealifebase.org/summary/90145',
+      'https://www.sealifebase.org/FieldGuide/FieldGuideSummary.php?GenusName=Cerithium&SpeciesName=egenum&print=&sps=',
+      'https://www.ciesm.org/atlas/Cerithiumegenum.html',
+      'https://en.reeflex.net/tiere/3946_Cerithium_egenum.htm',
+      'https://www.conchology.be/?family=CERITHIIDAE&fullspecies=Cerithium+egenum&shellID=6859&t=263',
+      'https://www.dffe.gov.za/sites/default/files/legislations/nemba_invasivespecieslist_g43726gon1003.pdf',
+      'https://www.dffe.gov.za/sites/default/files/legislations/mlra_regulations_gnr1111.pdf',
+      'https://www.dffe.gov.za/sites/default/files/legislations/nemba_tops.listofmarinespecies_g40875gon476.pdf',
+      'https://cites.org/eng/app/appendices.php'
+    ],
+    researchNotes: [
+      'WoRMS recognises Cerithium egenum A. Gould, 1849 as an accepted name (AphiaID 180921). Recorded synonyms include Cerithium bavayi, C. bavayi var. denticulata, C. rarimaculatum and C. strictum. The current AA catalogue and research-candidate source were checked for the accepted name and recorded synonyms before insertion; no exact-name or alias collision was found.',
+      'SeaLifeBase describes the species as benthic and marine, distributed in the Indo-Pacific, with records from intertidal areas under rocks and shallow sandy bottoms near rock and coral. CIESM describes sand pockets in intertidal and very shallow rocky pools and reports a common size of 12–20 mm.',
+      'Aquarium references identify it as an algae and detritus feeder. The available aquarium guidance is limited and does not establish a reliable species-specific feeding frequency or minimum tank volume; neither has been invented.',
+      'The synonym list and accepted-name status were cross-checked against WoRMS-linked taxonomy sources. Some databases show differing historical synonym combinations; retain only the documented aliases listed here and review any future taxonomic change before merging.',
+      'Pre-add legal screen: checked the AA prohibited/excluded register and compared the accepted name and recorded synonyms with the named marine invertebrate controls reviewed for NEMBA List 10, MLRA Regulations Annexure 9, Marine TOPS Notice 476/2017 and CITES Appendices valid from 5 March 2026. No exact accepted-name or recorded-synonym match, or applicable Cerithiidae/Cerithium higher-taxon match, was identified in those schedules. This is a narrow schedule comparison, not blanket legal clearance; the CITES status is Not Evaluated in the aquarium database and must not be described as CITES approval.',
+      'Marine invertebrates remain subject to the MLRA Regulation 55(1) permit hold. Home keeping/possession is NOT CHECKED YET pending written DFFE clarification for imported, retailer-sourced and captive-bred specimens. Collection, import, domestic trade and provincial/municipal movement require separate checks.'
+    ],
+    reviewedOn: '2026-12-30',
+    status: 'Research candidate — not verified for stocking advice'
+  },
   ].map(candidate => {
   const existingCaution = candidate.caution || '';
   const limpopoNote = /LIMPOPO/i.test(existingCaution)
