@@ -2231,7 +2231,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
     ],
     "reviewedOn": "2026-12-30",
     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/85/Naturalis_Biodiversity_Center_-_RMNH.MOL.142931_-_Tectus_pyramis_%28Von_Born%2C_1778%29_-_Turbinidae_-_Mollusc_shell.jpeg",
-    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.MOL.142931_1_-_Tectus_pyramis_(Von_Born,_1778)_-_Turbinidae_-_Mollusc_shell.jpeg",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.MOL.142931_-_Tectus_pyramis_(Von_Born,_1778)_-_Turbinidae_-_Mollusc_shell.jpeg",
     "imageCredit": "Naturalis Biodiversity Center (Wikimedia Commons uploader: Hansmuller)",
     "imageLicense": "CC0 1.0",
     "imageStatus": "needs_review",
