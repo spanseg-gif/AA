@@ -2246,3 +2246,12 @@ Catalogue entries 151–180 have undergone an initial Feeding evidence inventory
 - Applied George status NOT CHECKED YET to freshwater/brackish and marine-only fish legal profiles; added source links, legal-register detail and regression coverage.
 - No fish species were added or removed. Tests, merge, deployment and live verification remain pending.
 - Sources: https://www.george.gov.za/wp-content/uploads/2023/07/GM_Community-Safety-Provincial-gazette-Extra-2023-GJ_8794-Extra-George-Notices.pdf; https://www.george.gov.za/wp-content/uploads/2025/07/GM-Bylaw-Prevention-Public-Nuisances-and-Nuisance-from-Keeping-Animals.pdf.
+
+
+## Tshwane, Johannesburg and eThekwini municipal aquarium legal corrections — 30 December 2026
+
+- Tshwane: corrected the prior “YES at municipal level” wording to NOT CHECKED YET. The 2017 by-law’s defined animal list does not name fish, and its broad pet definition does not independently settle aquarium-fish status. The 2018 correction did not add fish. Obtain written City confirmation.
+- Johannesburg: applied NOT CHECKED YET. The Public Health By-law defines animal/wild animal and pet without expressly naming fish; sections 118(3), 139 and 144 could affect fish if classified as wild animals. Do not infer a blanket ban or exemption.
+- eThekwini: applied NOT CHECKED YET. The official register lists the Animals By-law 2022 under Draft By-laws. The Public Health By-law PDF located is marked for public participation and is not treated as enacted. Obtain the current gazetted animal-keeping rules.
+- Added these three notices and source links to freshwater/brackish and marine-only fish legal profiles. Corrected the legal exclusion register and added regression tests.
+- No species were added or removed. Tests, merge, deployment and live verification remain pending.
