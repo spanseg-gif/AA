@@ -102,7 +102,7 @@ export const BRACKISH_FISH_RESEARCH_BATCH_18: Record<string, FishResearchProfile
     unresolved: [...unknowns, 'Confirm species-specific size, brood-pouch structure, prey size and captive breeding from primary taxonomic and husbandry sources.'],
     sources: [
       { label: 'Fishes of Australia — Beady Pipefish', url: 'https://fishesofaustralia.net.au/home/species/3192' },
-      { label: 'FishBase — Hippichthys penicillus', url: 'https://www.fishbase.se/summary/5496' }
+      { label: 'FishBase — Hippichthys penicillus', url: 'https://www.fishbase.org/summary/7729' }
     ]
   }, 'Tiny live zooplankton and small crustaceans are cautious trial foods; confirm prey-size requirements before acquisition.', 'Offer small live prey in low-flow feeding areas and observe actual capture.', 'Do not combine with fast feeders or animals that may outcompete or injure a delicate pipefish.'),
   'atherinosoma-microstoma': profile({
@@ -125,7 +125,7 @@ export const BRACKISH_FISH_RESEARCH_BATCH_18: Record<string, FishResearchProfile
       { label: 'Museums Victoria — Atherinosoma microstoma', url: 'https://collections.museumsvictoria.com.au/species/15200' }
     ]
   }, 'Tiny crustaceans and insect larvae reflect the documented wild diet; captive staple foods remain unverified.', 'A schooling midwater feeder; distribute small foods across the group and monitor all individuals.', 'A shoaling species should not be kept singly; do not add it to mixed communities without a proven compatible salinity and feeding plan.'),
-  'acanthoPagrus-butcheri': profile({
+  'acanthopagrus-butcheri': profile({
     id: 'acanthopagrus-butcheri', reviewedOn: '2026-12-30',
     identification: 'Black Bream — Acanthopagrus butcheri (Munro, 1949), family Sparidae. Silvery olive to golden-brown body with dusky fins; can be confused with Yellowfin Bream and hybridises with it in parts of its range.',
     adultSizeAndFootprint: 'FishBase reports up to 60 cm TL and 4 kg. This is a large, long-lived fish requiring a very large system; no practical home-aquarium minimum was verified.',
