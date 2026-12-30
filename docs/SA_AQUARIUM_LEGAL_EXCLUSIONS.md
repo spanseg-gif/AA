@@ -82,6 +82,8 @@ These records are also withheld, but are **not individually asserted to be prohi
 
 - NEMBA Alien and Invasive Species Lists, Government Gazette 43726 (18 September 2020), including the category/permit matrix, invasive freshwater fish and invertebrate lists, and invasive plant list: https://www.dffe.gov.za/sites/default/files/legislations/nemba_invasivespecieslist_g43726gon1003.pdf
 - NEMBA list of terrestrial and freshwater threatened/protected species, Government Gazette 47984 (3 February 2023): https://www.dffe.gov.za/sites/default/files/legislation/2023-09/nemba_topsregulationsfreshwaterspecieslist_g47984gon3012.pdf
+- DFFE notice withdrawing the 2023 freshwater TOPS regulations and species list, Government Gazette 48349 / Notice 3238 (31 March 2023): https://www.dffe.gov.za/mediarelease/creecy_withdrawalgovernmentnotices
+- National TOPS species list, Government Gazette 29657 (23 February 2007), still in force after withdrawal of the 2023 replacement; *Sandelia bainsii* is not listed: https://www.gov.za/sites/default/files/gcis_document/201409/29657a.pdf
 - NEMBA marine threatened/protected species list, Government Gazette 40875 (30 May 2017): https://www.dffe.gov.za/sites/default/files/legislations/nemba_tops.listofmarinespecies_g40875gon476.pdf
 - DFFE TOPS permit guidance: https://www.dffe.gov.za/bc_permit_tops
 
