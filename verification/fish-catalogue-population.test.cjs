@@ -43,7 +43,7 @@ test('fish register contains 856 unique canonical listings', () => {
   assert.equal(entries.length, 856);
   assert.equal(new Set(entries.map(entry => entry.id)).size, 856);
   assert.equal(new Set(entries.map(entry => entry.name)).size, 856);
-  assert.ok(catalogue.includes('fishRegisterEntries.length !== 856') && catalogue.includes('expected 856 unique canonical fish listings'), 'Runtime inventory validation must use the same canonical count as the register');
+  assert.ok(catalogue.includes('fishRegisterEntries.length !== 856') && catalogue.includes('fishRegisterUniqueIdCount !== 856') && catalogue.includes('fishRegisterUniqueNameCount !== 856') && catalogue.includes('expected 856 unique canonical fish listings'), 'Runtime inventory validation must use the same canonical count as the register');
 });
 
 
