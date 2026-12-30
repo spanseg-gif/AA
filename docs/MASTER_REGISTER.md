@@ -2191,3 +2191,12 @@ Catalogue entries 151–180 have undergone an initial Feeding evidence inventory
 
 - DFFE's current import and export guidance states that marine ornamental specimens intended for display in hobbyist or commercial aquaria require an import permit from Fisheries Management. CITES/TOPS permits are additional where applicable. This import requirement does not settle private home possession or domestic sale.
 - Official guidance: https://www.dffe.gov.za/fim_rightspermit_importsexports.
+
+## Marine crustacean legal reconciliation — 30 December 2026
+
+- Confirmed that all 34 marine crustacean identities were already present in the authorised catalogue; no duplicate rows were added.
+- Screened the 34 against NEMBA 2020 List 10, MLRA Annexure 9, Marine TOPS Notice 476/2017 and the current CITES Appendices (valid from 5 March 2026). No exact NEMBA List 10, Annexure 9, Marine TOPS or CITES species match was identified. No applicable higher-taxon match was identified in the CITES review.
+- Clarified that MLRA Annexure 9's rock-lobster prohibition is family Palinuridae; the catalogue's *Enoplometopus* reef lobsters are family Enoplometopidae and are not covered by that specific family entry.
+- Retained the MLRA Regulation 55(1) home-possession legal hold for marine invertebrates: NOT CHECKED YET pending DFFE clarification.
+- Corrected the research queue to show the actual 34 existing marine crustacean candidates and moved the next review to the 24 existing marine mollusc candidates.
+- Full screen and candidate list: research/catalogue/marine-crustaceans-queue.md.
