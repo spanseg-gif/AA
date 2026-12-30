@@ -1339,3 +1339,45 @@ test('Agassiz dwarf cichlid app entry uses its attributed exact-taxon image cand
   }
   assert.ok(!/imageUrl: '',\s*imageSourceUrl: '',\s*imageCredit: '',\s*imageLicense: '',\s*imageStatus: 'no_match_found'/.test(app), 'The app must not overwrite the existing attributed candidate with an empty image');
 });
+
+test('South African possession and cultivation exclusions stay out of the active catalogue', () => {
+  const removedFishIds = [
+    'syngnathus-scovelli','microphis-brachyurus','syngnathus-temminckii',
+    'hippichthys-heptagonus','hippichthys-spicifer','syngnathus-watermeyeri',
+    'hippocampus-capensis','hippichthys-penicillus','epinephelus-lanceolatus',
+    'sandelia-bainsii'
+  ];
+  for (const id of removedFishIds) {
+    assert.ok(!register.includes('`' + id + '`'), 'Protected fish remains in canonical register: ' + id);
+    assert.ok(!catalogue.includes("'" + id + "':"), 'Protected fish alias remains in canonical catalogue: ' + id);
+  }
+  const imageCandidates = JSON.parse(fs.readFileSync(path.join(root, 'src/data/research-image-candidates.json'), 'utf8'));
+  for (const id of removedFishIds) assert.equal(imageCandidates[id], undefined, 'Prohibited fish image candidate remains: ' + id);
+  const researchFiles = [
+    'src/data/brackish-fish-research-batch-09.ts',
+    'src/data/brackish-fish-research-batch-10.ts',
+    'src/data/brackish-fish-research-batch-11.ts',
+    'src/data/brackish-fish-research-batch-12.ts',
+    'src/data/brackish-fish-research-batch-13.ts',
+    'src/data/brackish-fish-research-batch-14.ts',
+    'src/data/brackish-fish-research-batch-15.ts',
+    'src/data/brackish-fish-research-batch-18.ts',
+    'src/data/freshwater-fish-research-batch-02.ts',
+    'src/data/catalogue-profiles.ts'
+  ].map(file => fs.readFileSync(path.join(root, file), 'utf8')).join('\n');
+  for (const id of removedFishIds) assert.ok(!researchFiles.includes("'" + id + "':"), 'Protected fish profile remains: ' + id);
+  assert.ok(!researchCatalogue.includes('"id":"cherax-cainii"'), 'Permit-required Smooth Marron remains in research candidates');
+  for (const id of ['cherax-destructor','cherax-quadricarinatus','faxonius-limosus']) {
+    assert.ok(researchCatalogue.includes('"id":"' + id + '"'), 'Possession-exempt invasive crayfish should remain: ' + id);
+  }
+  const excludedPlantIds = [
+    'azolla-caroliniana','azolla-filiculoides','azolla-mexicana','azolla-pinnata',
+    'salvinia-auriculata','salvinia-cucullata','salvinia-cucullata-var','salvinia-minima',
+    'salvinia-molesta','salvinia-natans','salvinia-oblongifolia','salvinia-rotundifolia',
+    'cabomba-caroliniana','egeria-densa','eichhornia-crassipes','elodea-canadensis',
+    'helanthium-tenellum','hydrilla-verticillata','myriophyllum-aquaticum','myriophyllum-spicatum',
+    'nuphar-lutea','nymphaea-mexicana','nymphoides-peltata','pistia-stratiotes',
+    'pontederia-cordata','sagittaria-platyphylla'
+  ];
+  for (const id of excludedPlantIds) assert.ok(catalogue.includes("'" + id + "',"), 'Restricted or unresolved aquatic plant not excluded: ' + id);
+});
