@@ -232,11 +232,11 @@ const fishRegisterEntries = canonicalFishRegister.split(/\r?\n/).flatMap(line =>
 // are not part of the active catalogue and must never be parsed as live entries.
 const fishRegisterUniqueIdCount = new Set(fishRegisterEntries.map(entry => entry.id)).size;
 const fishRegisterUniqueNameCount = new Set(fishRegisterEntries.map(entry => entry.commonName)).size;
-if (fishRegisterEntries.length !== 856
-  || fishRegisterUniqueIdCount !== 856
-  || fishRegisterUniqueNameCount !== 856) {
+if (fishRegisterEntries.length !== 857
+  || fishRegisterUniqueIdCount !== 857
+  || fishRegisterUniqueNameCount !== 857) {
   throw new Error(
-    'Fish register inventory failed validation: expected 856 unique canonical fish listings and common names; received '
+    'Fish register inventory failed validation: expected 857 unique canonical fish listings and common names; received '
     + fishRegisterEntries.length + ' entries, ' + fishRegisterUniqueIdCount
     + ' unique IDs and ' + fishRegisterUniqueNameCount + ' unique common names.'
   );
@@ -277,6 +277,7 @@ const registeredFishAliasOverrides: Record<string, string[]> = {
   'paracyprichromis-nigripinnis': ['Blue neon'],
   'gymnogeophagus-caaguazuensis': ['Caaguazu eartheater'],
   'sandelia-capensis': ['Kaapse kurper'],
+  'sandelia-bainsii': ['Rocky kurper', 'Eastern Province rocky', 'Oos-kaapse kurper'],
   'cincelichthys-bocourti': ['Theraps bocourti', 'Cichlasoma bocourti'],
   'guianacara-dacrya': ['Dacrya acara'],
   'aulonocranus-dewindti': ['Featherfin cichlid'],
