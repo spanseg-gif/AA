@@ -12,6 +12,9 @@ const brackishProfiles = fs.readFileSync(path.join(root, 'src/data/brackish-fish
 const brackishBatch14 = fs.readFileSync(path.join(root, 'src/data/brackish-fish-research-batch-14.ts'), 'utf8');
 const marineBatch02 = fs.readFileSync(path.join(root, 'src/data/marine-fish-research-batch-02.ts'), 'utf8');
 const profileAggregator = fs.readFileSync(path.join(root, 'src/data/fish-research-profiles.ts'), 'utf8');
+const catalogueResearch = fs.readFileSync(path.join(root, 'src/data/catalogue-research.ts'), 'utf8');
+const taxonomy = fs.readFileSync(path.join(root, 'src/domain/taxonomy.ts'), 'utf8');
+const legalExclusions = fs.readFileSync(path.join(root, 'docs/SA_AQUARIUM_LEGAL_EXCLUSIONS.md'), 'utf8');
 const start = register.indexOf('## Complete fish inventory');
 const end = register.indexOf('## Verification status', start);
 assert.ok(start >= 0 && end > start, 'Canonical fish inventory boundaries must exist');
@@ -92,6 +95,37 @@ test('Marine Batch 02 adds 15 unique screened identities with connected incomple
   assert.ok(catalogue.includes('MARINE_FISH_RESEARCH_BATCH_02);'), 'Marine Batch 02 must be merged into the catalogue profile map');
   assert.equal(entries.find(entry => entry.id === 'chelmon-rostratus')?.water, 'Brackish, Marine', 'Copperband retains documented brackish habitat as well as marine');
   assert.equal(entries.find(entry => entry.id === 'pomacanthus-imperator')?.water, 'Marine');
+});
+
+
+test('Marine crustacean batch 03 has ten unique screened identities connected to the Marine Water browse view', () => {
+  const ids = [
+    'calcinus-elegans','enoplometopus-debelius','enoplometopus-occidentalis','lysmata-grabhami',
+    'lysmata-kuekenthali','ancylomenes-pedersoni','hymenocera-picta','rhynchocinetes-durbanensis',
+    'saron-marmoratus','stenopus-tenuirostris'
+  ];
+  const overlayStart = catalogueResearch.indexOf('const MARINE_CRUSTACEAN_RESEARCH_NOTES');
+  assert.ok(overlayStart >= 0, 'Marine crustacean research notes must be connected to catalogue candidates');
+  for (const id of ids) {
+    assert.equal((catalogueResearch.match(new RegExp("id: '" + id + "'", 'g')) || []).length, 1, id + ' must have one candidate identity');
+    const recordStart = catalogueResearch.indexOf("id: '" + id + "'");
+    const recordEnd = catalogueResearch.indexOf("status: 'Research candidate", recordStart);
+    const record = catalogueResearch.slice(recordStart, recordEnd);
+    assert.match(record, /category: 'Crustaceans'/, id + ' must remain in the crustacean category');
+    assert.match(record, /waterTypes: \['Marine'\]/, id + ' must be assigned to Marine Water');
+    const notesStart = catalogueResearch.indexOf("'" + id + "': {", overlayStart);
+    assert.ok(notesStart > overlayStart, id + ' must have individual research notes');
+    const notesEnd = catalogueResearch.indexOf('\n  },', notesStart);
+    assert.match(catalogueResearch.slice(notesStart, notesEnd), /researchNotes:/, id + ' must expose its research notes');
+  }
+  for (const group of ['Pistol shrimp','Reef lobsters','Mantis shrimp','Marine crabs','Hermit crabs','Cleaner shrimp','Other marine shrimp']) {
+    assert.ok(taxonomy.includes("'" + group + "'"), group + ' must be a visible Marine Water subcategory');
+  }
+  assert.match(app, /currentCategory\.id === 'crustaceans'/, 'Crustaceans must use the candidate detail renderer');
+  assert.match(app, /candidate\.category === activeResearchCandidateCategory/, 'The research renderer must filter the correct organism category');
+  assert.match(legalExclusions, /marine crustacean batch 03/i, 'The pre-add legal screen must be recorded');
+  assert.match(legalExclusions, /Stenopus zanzibaricus/, 'The uncertain trade lookalike must remain documented as held');
+  assert.doesNotMatch(catalogueResearch, /id: 'stenopus-zanzibaricus'/, 'The uncertain Stenopus trade identity must not be added as an active record');
 });
 
 test('pending fish are not silently listed as confirmed freshwater', () => {
