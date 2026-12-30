@@ -1358,6 +1358,21 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Coral beauty angelfish** — *Centropyge bispinosa* · Reef fish · Marine · `centropyge-bispinosa`
 - **Zebra dartfish** — *Ptereleotris zebra* · Reef fish · Marine · `ptereleotris-zebra`
 - **Mandarinfish** — *Synchiropus splendidus* · Other marine fish · Marine · `synchiropus-splendidus`
+- **Ocellaris clownfish** — *Amphiprion ocellaris* · Damselfish · Marine · `amphiprion-ocellaris`
+- **Percula clownfish** — *Amphiprion percula* · Damselfish · Marine · `amphiprion-percula`
+- **Tomato clownfish** — *Amphiprion frenatus* · Damselfish · Marine · `amphiprion-frenatus`
+- **Sapphire devil damselfish** — *Chrysiptera cyanea* · Damselfish · Marine · `chrysiptera-cyanea`
+- **Humbug dascyllus** — *Dascyllus aruanus* · Damselfish · Marine · `dascyllus-aruanus`
+- **Yellowtail damselfish** — *Chrysiptera parasema* · Damselfish · Marine · `chrysiptera-parasema`
+- **Flame angelfish** — *Centropyge loriculus* · Reef fish · Marine · `centropyge-loriculus`
+- **Emperor angelfish** — *Pomacanthus imperator* · Reef fish · Marine · `pomacanthus-imperator`
+- **Copperband butterflyfish** — *Chelmon rostratus* · Reef fish · Brackish, Marine · `chelmon-rostratus`
+- **Raccoon butterflyfish** — *Chaetodon lunula* · Reef fish · Marine · `chaetodon-lunula`
+- **Sea goldie** — *Pseudanthias squamipinnis* · Other marine fish · Marine · `pseudanthias-squamipinnis`
+- **Flame hawkfish** — *Neocirrhites armatus* · Reef fish · Marine · `neocirrhites-armatus`
+- **Canary wrasse** — *Halichoeres chrysus* · Wrasses · Marine · `halichoeres-chrysus`
+- **Valentini sharpnose puffer** — *Canthigaster valentini* · Puffers · Marine · `canthigaster-valentini`
+- **Yellowtail tang** — *Zebrasoma xanthurum* · Tangs and surgeonfish · Marine · `zebrasoma-xanthurum`
 
 ## Verification status
 
