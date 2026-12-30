@@ -299,7 +299,7 @@ The Eastern Cape Environmental Conservation Act 13 of 2003, Chapter 11, applies 
 - **Release/placing live fish:** section 101 requires a permit before placing or introducing any live fish or aquatic growth into inland waters. The only exception is a fish returned immediately to the same waters from which it was caught. Do not release aquarium fish or plants into rivers, dams, lakes or other inland waters.
 - **Buying or selling endangered fish:** section 108(a) requires a permit to buy or sell a fish listed as an endangered wild animal, or its carcass or spawn.
 - **Buying, selling or transporting live fish:** section 108(b) requires a permit for live exotic freshwater fish and separately for live carp, bluegill sunfish, trout, black bass and banded tilapia. It also covers fish subject to control measures under other applicable legislation.
-- **Moving indigenous fish:** section 109(a) requires a permit to import, transport through or export live indigenous fish, and to move spawn into, through or out of the Province.
+- **Moving indigenous fish:** section 109(a) requires a permit to import, transport or export live indigenous fish, and to move the spawn of any fish into, through or out of the Province.
 - **Moving endangered or protected fish:** section 109(b) requires a permit to import or export, or transport within the Province, any endangered or protected fish.
 - **Home keeping:** sections 101, 108 and 109 regulate release, trade and movement; they do not create a general permit requirement for simply keeping every aquarium fish at home. Section 103(a) is different: it requires a permit to catch or possess a Schedule 1 endangered fish. Four active AA fish match Schedule 1 and have individual warnings below.
 
