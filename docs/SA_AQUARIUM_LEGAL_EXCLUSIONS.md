@@ -1613,6 +1613,24 @@ Sources:
 - Mahikeng Local Municipality official By-laws and Tariffs page: https://www.mahikeng.gov.za/documents/bylawsandtariffs/.
 - Mahikeng Local Municipality Animal Pound By-law, posted 17 May 2021: https://www.mahikeng.gov.za/download/animal-pound-bylaw/.
 
+
+### Dr Kenneth Kaunda District Municipality
+
+The current **Dr Kenneth Kaunda District Municipality Municipal Health By-law** was published in North West Provincial Gazette 8858 on 1 July 2025. It applies across the district, which comprises **JB Marks, City of Matlosana and Maquassi Hills**.
+
+- Section 3(1)(r) specifically refers to domesticated fish generally regarded as pets when describing a health nuisance caused by the way they are kept.
+- Section 16(1) applies the animal-health nuisance chapter to owners of fish kept for any purpose within the district.
+- Section 18(1) prohibits keeping fish in a manner that creates a municipal health nuisance.
+- Section 19 requires dead fish to be disposed of in the ways set out in that section and prohibits carrying fish carcasses in a way that creates a nuisance.
+- The by-law does **not** create a general permit requirement for an ordinary home aquarium in these fish-specific provisions.
+- The 2025 by-law expressly repeals the district's 2012 Municipal Health By-law. Use the 2025 instrument, not the repealed 2012 text.
+
+**District-level home aquarium fish: no fish-specific permit identified in this by-law; nuisance and carcass-disposal rules apply.** This does not override separate local-municipality rules, national or provincial species restrictions, import requirements, or rules for sale and transport.
+
+Sources:
+- Dr Kenneth Kaunda District Municipality Municipal Health By-law, North West Provincial Gazette 8858, 1 July 2025, sections 3(1)(r), 16, 18, 19 and repeal clause: https://www.saflii.org/za/gaz/ZANWPrGaz/2025/80.pdf#page=39.
+- Dr Kenneth Kaunda District Municipality 2025/26 IDP Review, confirming the three local municipalities: https://www.kaundadistrict.gov.za/documents/idp/2025-26%20IDP%20Review%20Document%20-%20May%202025.pdf.
+
 ### Municipal audit control
 
 These findings are municipal-level screening results only. They do not override national or provincial species restrictions. Keep each municipal home-keeping status **NOT CHECKED YET** until the ambiguity or missing primary by-law is resolved. In particular, do not convert the existence of a general animal by-law into a claim that all aquarium fish are prohibited or permit-required.
