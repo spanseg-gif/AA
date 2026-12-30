@@ -1566,6 +1566,22 @@ Sources:
 - George Municipality By-law Relating to the Regulating of the Keeping of Dogs, Cats and Other Animals, Provincial Gazette Extraordinary 8794, 14 July 2023, sections 1.1 and 7.1–7.2: https://www.george.gov.za/wp-content/uploads/2023/07/GM_Community-Safety-Provincial-gazette-Extra-2023-GJ_8794-Extra-George-Notices.pdf.
 - George Municipality official website copy of the combined nuisance/animal by-law, published 10 July 2025: https://www.george.gov.za/wp-content/uploads/2025/07/GM-Bylaw-Prevention-Public-Nuisances-and-Nuisance-from-Keeping-Animals.pdf.
 
+
+### Inxuba Yethemba Local Municipality
+
+The **By-law Relating to Prevention of Public Nuisances and Public Nuisances Arising from the Keeping of Animals** was published in Eastern Cape Provincial Gazette 5503 on 22 September 2025.
+
+- Section 1 defines “animal” to include other domestic animals or birds, wild animals or reptiles in captivity or under a person’s control, and certain insects, but excludes pets.
+- “Pet” means a tame animal kept in a household. Fish are not expressly named, and the wording does not settle whether ornamental fish are treated as tame household pets or as animals requiring permission.
+- Section 4(1) requires written municipal permission to keep animals, excluding pets, on any premises.
+- Section 31 repeals earlier municipal by-laws insofar as they relate to matters provided for in the 2025 by-law. The 2013 animal-keeping by-law should therefore not be relied on as the current rule without considering this later repeal clause.
+
+**Inxuba Yethemba home aquarium fish: NOT CHECKED YET.** Obtain written municipal interpretation of whether ornamental fish qualify as household pets under the definition and whether the Municipality requires permission for them. Do not infer that all aquarium fish are permit-free or permit-required from the general wording alone.
+
+Sources:
+- Inxuba Yethemba Local Municipality Prevention of Public Nuisances and Public Nuisances Arising from Keeping of Animals By-law, Provincial Gazette 5503, 22 September 2025, sections 1, 4 and 31: https://www.saflii.org/za/gaz/ZAECPrGaz/2025/167.pdf#page=81.
+- Earlier Inxuba Yethemba By-laws Relating to Keeping of Animals, Birds and Poultry, Provincial Gazette 2935, 10 April 2013: https://www.saflii.org/za/gaz/ZAECPrGaz/2013/55.pdf#page=43.
+
 ### Municipal audit control
 
 These three findings are municipal-level screening results only. They do not override national or provincial species restrictions. Keep each municipal home-keeping status **NOT CHECKED YET** until the ambiguity or missing primary by-law is resolved. In particular, do not convert the existence of a general animal by-law into a claim that all aquarium fish are prohibited or permit-required.
