@@ -11138,3 +11138,36 @@ FISH_RESEARCH_PROFILES["pleco-l474"] = createPlecoResearchDraft({
     "Remove uneaten meaty foods promptly and keep caves and substrate clean."
   )
 });
+
+
+FISH_RESEARCH_PROFILES["sandelia-bainsii"] = {
+  ...createPendingFishResearchProfile("sandelia-bainsii"),
+  status: "research-incomplete",
+  reviewedOn: "2026-12-30",
+  identification: "Eastern Cape rocky (also called Rocky kurper or Eastern Province rocky) — *Sandelia bainsii*, family Anabantidae. A large-bodied, predatory South African endemic with a restricted Eastern Cape range. Do not confuse it with the separate Cape kurper, *Sandelia capensis*. Adult males are reported to be more brightly coloured than females; no reliable sex-specific size difference was verified.",
+  adultSizeAndFootprint: "FishBase reports a maximum of 26 cm standard length and 130 g. Seriously Fish reports 32.5 cm standard length, so published maximum-size figures conflict. Seriously Fish recommends a tank base of about 180 × 60 cm (roughly 648 L at 60 cm depth). Use a large, mature, species-only aquarium and treat that footprint as conservative specialist guidance rather than a rigorously tested minimum.",
+  originAndHabitat: "Endemic to the Eastern Cape river systems, including the Kowie, Great Fish, Buffalo, Keiskamma and Nahoon systems; recent research also records the Igoda and Gxulu systems. It inhabits rocky streams, especially marginal areas with slower current, clear water and relatively silt-free substrate, often near rocks or overhangs.",
+  waterAndStability: "Published aquarium and field-guide values converge on 18–22 °C, pH 6.8–8.0 and GH 10–30 dGH. No dependable species-specific KH or TDS range was verified. Keep water clean, well oxygenated and stable; do not invent KH/TDS targets.",
+  flowOxygenSubstrate: "Provide strong biological filtration and high oxygenation with a directional current, while retaining calmer marginal zones. Use sand or fine rounded substrate with smooth, water-worn rocks, crevices and secure cover. Avoid sharp stone and accumulated fine silt.",
+  socialBehaviour: "A predatory, territorial fish rather than a shoaling community species. Specialist aquarium guidance recommends keeping it alone because of conservation concerns and risks from aggression, disease transfer and predation. No evidence-based group minimum is available. Males may defend spawning sites aggressively.",
+  dietAndHealth: "Natural prey includes aquatic insects and larvae, crustaceans/crabs and small fish. Captive accounts report acceptance of dead meaty foods. Suitable options include earthworms, insect larvae, bloodworm, prawn and mussel, offered in appropriately sized pieces. Species-specific feeding frequency and measured portions are not published; as a cautious starting point, offer adults 2–3 small meals per week and adjust to body condition and actual intake. Growing fish may need smaller, more frequent meals. Remove uneaten food promptly and monitor for a sunken abdomen, declining condition, persistent leftovers, bloating and deteriorating water quality. No distinctive disease profile was verified.",
+  lifespanGrowthSourcing: "Wild status is Endangered (IUCN assessment dated 2017) and populations are fragmented and threatened by habitat alteration, pollution, water extraction and introduced predators. Captive lifespan and growth rate are not established. Do not collect wild fish. Any existing specimen should have documented lawful origin; use only traceable captive-bred stock where legally authorised, and do not mix distinct river-system lineages.",
+  breeding: "Breeding occurs in summer. Eggs are adhesive and deposited on the substrate. Sources conflict about parental care: FishBase and specialist aquarium accounts describe male guarding of eggs/larvae, while a CSIR-hosted research report summarising Mayekiso's field work says the species was not observed to nest- or brood-guard. Captive breeding has been reported at the Albany Museum, but a reliable home-aquarium protocol and fry schedule were not verified. Treat male guarding as uncertain.",
+  communitySuitability: { verdict: "No", reason: "A large predator with a restricted, Endangered native range. Keep as a dedicated species aquarium if lawfully held; small fish and invertebrates may be prey, and community mixing creates avoidable conservation and welfare risks." },
+  southAfricaLegal: "EASTERN CAPE — PERMIT REQUIRED: *Sandelia bainsii* is listed in Schedule 1 of the Eastern Cape Environmental Conservation Act 13 of 2003 as an endangered wild animal. Section 103(a) requires a permit to catch or possess it; section 108 controls buying/selling and section 109 controls import, export and transport of listed fish. Keep this catalogue entry for identification and care, but do not imply permit-free possession or movement in the Eastern Cape. Outside the Eastern Cape, no current national TOPS possession listing for this species was identified in the national list checked; provincial and municipal rules, lawful provenance and any applicable import/CITES conditions still need checking. This is not permission to acquire or trade the fish.",
+  unresolved: [
+    "Resolve the 26 cm versus 32.5 cm standard-length maximum-size reports.",
+    "Confirm sexing characters and whether any size difference is reliable.",
+    "Find a published captive feeding schedule and measured ration.",
+    "Resolve conflicting field reports about male guarding of eggs and larvae.",
+    "Confirm captive lifespan, growth rate and a home-aquarium breeding protocol.",
+    "Verify the current Eastern Cape permit application and any municipal requirements for the keeper's location."
+  ],
+  sources: [
+    { label: "FishBase — Sandelia bainsii", url: "https://www.fishbase.se/Fieldguide/FieldGuideSummary.php?c_code=710&genusname=Sandelia&speciesname=bainsii" },
+    { label: "Seriously Fish — Sandelia bainsii", url: "https://www.seriouslyfish.com/species/sandelia-bainsii/" },
+    { label: "FaunaFri / Royal Museum for Central Africa — Sandelia bainsii", url: "https://faunafri.africamuseum.be/cloffa/table/taxon2/view?idtaxon%3Aint=4136" },
+    { label: "CSIR ResearchSpace — South African freshwater fish research report", url: "https://researchspace.csir.co.za/bitstreams/825d0f86-6b6b-4379-b289-33ff48516b9c/download" },
+    { label: "Eastern Cape Environmental Conservation Act 13 of 2003, Schedule 1 and sections 103, 108–110", url: "https://docs.eclegislature.gov.za/documents/provincial_acts/Eastern_Cape_Environmental_Conservation_Act.pdf" }
+  ]
+};
