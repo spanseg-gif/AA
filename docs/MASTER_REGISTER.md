@@ -1870,3 +1870,11 @@ Catalogue entries 151–180 have undergone an initial Feeding evidence inventory
 - This does not clear corals or other marine invertebrates outside the 34-candidate set, nor does it replace TOPS, CITES, provincial, fisheries, collection or municipal checks.
 - Full evidence and the complete 17-taxon comparison are recorded in docs/SA_AQUARIUM_LEGAL_EXCLUSIONS.md, section “NEMBA List 10 — marine invertebrate candidate reconciliation”.
 - Next: identify and screen the remaining marine organism records, then continue the unresolved provincial legal checks.
+
+
+## Legal audit continuation — NEMBA List 2 marine macroalgae — 30 December 2026
+
+- Screened the four Marine Plant Batch 18 records against all four taxa in NEMBA 2020 List 2; no exact listed-taxon match was found, including for the genus-level Chaetomorpha record.
+- Applied the result to all four marine macroalgae regulatory notes in the application. They remain research previews and are not legally cleared for acquisition or availability.
+- Full comparison and limitations are recorded in docs/SA_AQUARIUM_LEGAL_EXCLUSIONS.md, section “NEMBA List 2 — marine macroalgae candidate reconciliation”.
+- Continue with remaining marine organisms and unresolved provincial checks.
