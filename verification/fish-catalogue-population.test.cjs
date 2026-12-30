@@ -41,19 +41,19 @@ const entries = [...canonicalRegister.matchAll(entryPattern)].map(match => ({
   id: match[5],
 }));
 
-test('fish register contains 855 unique canonical listings', () => {
-  assert.equal(entries.length, 855);
-  assert.equal(new Set(entries.map(entry => entry.id)).size, 855);
-  assert.equal(new Set(entries.map(entry => entry.name)).size, 855);
-  assert.ok(catalogue.includes('fishRegisterEntries.length !== 855') && catalogue.includes('fishRegisterUniqueIdCount !== 855') && catalogue.includes('fishRegisterUniqueNameCount !== 855') && catalogue.includes('expected 855 unique canonical fish listings'), 'Runtime inventory validation must use the same canonical count as the register');
+test('fish register contains 856 unique canonical listings', () => {
+  assert.equal(entries.length, 856);
+  assert.equal(new Set(entries.map(entry => entry.id)).size, 856);
+  assert.equal(new Set(entries.map(entry => entry.name)).size, 856);
+  assert.ok(catalogue.includes('fishRegisterEntries.length !== 856') && catalogue.includes('fishRegisterUniqueIdCount !== 856') && catalogue.includes('fishRegisterUniqueNameCount !== 856') && catalogue.includes('expected 856 unique canonical fish listings'), 'Runtime inventory validation must use the same canonical count as the register');
 });
 
 
 
 test('public fish profiles hide internal research completion labels and show current inventory progress', () => {
   assert.doesNotMatch(app, /RESEARCH INCOMPLETE · OPEN ITEMS SHOWN|RESEARCHED DRAFT · REVIEW STILL OPEN/);
-  assert.match(app, /855 unique listings across 42 populated groups/);
-  assert.match(app, /Freshwater has 815 assignments, Brackish has 125 habitat tags but only 40 Brackish-primary fish in its directory, and Marine has 72 assignments/);
+  assert.match(app, /856 unique listings across 42 populated groups/);
+  assert.match(app, /Freshwater has 815 assignments, Brackish has 126 habitat tags but only 40 Brackish-primary fish in its directory, and Marine has 73 assignments/);
 });
 
 test('Brackish Batch 15 adds thirteen existing-row profiles and merges the Ambassis synonym without a duplicate', () => {
@@ -1357,7 +1357,7 @@ test('South African possession and cultivation exclusions stay out of the active
   const removedFishIds = [
     'syngnathus-scovelli','microphis-brachyurus','syngnathus-temminckii',
     'hippichthys-heptagonus','hippichthys-spicifer','syngnathus-watermeyeri',
-    'hippocampus-capensis','hippichthys-penicillus','epinephelus-lanceolatus','nothobranchius-rachovii','lithognathus-lithognathus'
+    'hippocampus-capensis','hippichthys-penicillus','epinephelus-lanceolatus' ,'nothobranchius-rachovii'
   ];
   for (const id of removedFishIds) {
     assert.ok(!register.includes('`' + id + '`'), 'Protected fish remains in canonical register: ' + id);
@@ -1384,7 +1384,7 @@ test('South African possession and cultivation exclusions stay out of the active
   assert.ok(researchCatalogue.includes('WESTERN CAPE — LIVE CARP TRADE/TRANSPORT RESTRICTION') && researchCatalogue.includes('NORTHERN CAPE — LIVE FISH POSSESSION PERMIT'), 'Common carp must show Western Cape trade and Northern Cape possession rules');
   assert.ok(freshwaterBatch02.includes('NORTHERN CAPE — LIVE FISH POSSESSION PERMIT: Tilapia sparrmanii') && freshwaterBatch02.includes('WESTERN CAPE — TRADE/TRANSPORT RESTRICTION'), 'Banded tilapia must show Northern Cape possession and Western Cape trade restrictions');
   assert.ok(brackishBatch10.includes('NORTHERN CAPE — LIVE FISH POSSESSION PERMIT: Clinus spp.'), 'Clinus profile must show the Northern Cape permit requirement');
-  assert.ok(!brackishBatch13.includes('lithognathus-lithognathus'), 'White Steenbras must be absent from active brackish profiles after national TOPS review');
+  assert.ok(entries.some(entry => entry.id === 'lithognathus-lithognathus' && entry.name === 'White Steenbras'), 'White Steenbras must remain in the active canonical inventory after the 2007 TOPS amendment correction');
   const imageCandidates = JSON.parse(fs.readFileSync(path.join(root, 'src/data/research-image-candidates.json'), 'utf8'));
   for (const id of removedFishIds) assert.equal(imageCandidates[id], undefined, 'Prohibited fish image candidate remains: ' + id);
   const researchFiles = [
