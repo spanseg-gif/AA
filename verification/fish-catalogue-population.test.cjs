@@ -1555,4 +1555,21 @@ test('South African possession and cultivation exclusions stay out of the active
   assert.ok(researchCatalogue.includes('MPUMALANGA — EXOTIC CRUSTACEANS: PERMIT NEEDED'), 'Mpumalanga exotic crustacean permit must be stated');
   assert.ok(researchCatalogue.includes('GAUTENG AND NORTH WEST — Sections 44–45'), 'Gauteng / North West invertebrate schedule scope must be stated');
 
+  const provincialPlantNotes = [
+    ['azolla-caroliniana', /FREE STATE, GAUTENG, NORTH WEST, MPUMALANGA AND LIMPOPO/],
+    ['egeria-densa', /FREE STATE, GAUTENG, NORTH WEST, MPUMALANGA AND LIMPOPO/],
+    ['eichhornia-crassipes', /EASTERN CAPE, WESTERN CAPE AND NORTHERN CAPE/],
+    ['myriophyllum-aquaticum', /GAUTENG, NORTH WEST, MPUMALANGA AND LIMPOPO/],
+    ['myriophyllum-spicatum', /FREE STATE — PERMIT REQUIRED/],
+    ['pistia-stratiotes', /FREE STATE, GAUTENG, NORTH WEST, MPUMALANGA AND LIMPOPO/],
+    ['salvinia-molesta', /GAUTENG, NORTH WEST, MPUMALANGA AND LIMPOPO/],
+    ['salvinia-auriculata', /FREE STATE — PERMIT REQUIRED/]
+  ];
+  for (const [id, pattern] of provincialPlantNotes) {
+    const start = plantSource.indexOf('{"id":"' + id + '"');
+    const end = plantSource.indexOf('),', start);
+    assert.ok(start >= 0 && end > start, 'Provincial aquatic plant record missing: ' + id);
+    assert.match(plantSource.slice(start, end), pattern, 'Province-specific aquatic-plant legal note missing: ' + id);
+  }
+
 });

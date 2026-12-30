@@ -1990,3 +1990,11 @@ Catalogue entries 151–180 have undergone an initial Feeding evidence inventory
 - Limpopo: s57(1)(c) requires permit for import, conveyance, purchase, sale, donation or receipt of live aquatic biota unless MEC exemption list applies; list not located. s61 applies to Schedule10 baboon spiders and other invertebrates only for specified collection/commercial/entomology purposes. Simple home possession is not stated in s57(1)(c).
 - Gauteng / North West: Ordinance 12 of 1983 sections 44–45 and Schedule7 do not match current aquarium mollusc/crustacean candidates; no general home-possession permit identified under those provisions. Marine MLRA Reg55 remains separate.
 - Full source references and caveats are recorded in docs/SA_AQUARIUM_LEGAL_EXCLUSIONS.md, section “Invertebrate provincial activity reconciliation”.
+
+
+## Provincial aquatic-plant schedule reconciliation — 30 December 2026
+
+- Reconciled current plant records against Gauteng / North West Ordinance 12 of 1983 Schedule 10, Mpumalanga Act 10 of 1998 Schedule 10, Limpopo Act 7 of 2003 Schedule 9, Free State Ordinance 8 of 1969 Schedule 5, Eastern Cape / Western Cape Ordinance 19 of 1974 Schedule 5, and Northern Cape Act 9 of 2009 section 48 plus CARA Table 3.
+- Added province-specific permit/prohibition text to the corresponding Azolla, Egeria, Eichhornia, Elodea, Myriophyllum, Pistia and Salvinia source records. Exact species scope is preserved; genus-wide schedule entries are not applied to unrelated species without a taxonomic match.
+- Corrected the legal register's earlier Eastern Cape “permit required” wording to the section 60 / Schedule 5 prohibition; added Free State and Limpopo schedule matches; recorded the Northern Cape CARA cross-reference.
+- Public catalogue legal-review records remain excluded from selection pending a province-aware status display. Source records remain available for audit and existing-owner care/legal research.

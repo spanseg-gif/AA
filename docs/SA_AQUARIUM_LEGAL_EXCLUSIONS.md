@@ -173,43 +173,75 @@ These are **NOT CHECKED YET**. They are held back because the catalogue name doe
 
 Do not show these as legally approved until the exact plant identity and legal listing have been checked.
 
-### Gauteng, Mpumalanga and North West Schedule 10 aquatic growths
+### Provincial aquatic-growth schedules — Gauteng, North West, Mpumalanga, Limpopo and Free State
 
-Mpumalanga Nature Conservation Act 10 of 1998, section 68(1) and Schedule 10, and Nature Conservation Ordinance 12 of 1983, section 85(1) and Schedule 10, list the same aquatic growths. Ordinance 12 applies in Gauteng and in North West except the former Bophuthatswana area; do not apply it automatically to that excluded area. A permit is required to possess, sell, purchase, donate or receive as a donation, convey, import into the Province, cultivate or place a listed growth in waters:
+Several provinces list the same aquarium-plant taxa, but the exact activities and permit rules differ. A Schedule headed “prohibited aquatic growths” is not automatically an absolute ban where the section itself allows a permit.
 
-- Azolla — *Azolla* spp.
-- Pond weed — *Egeria densa*
-- Parrot’s Feather — *Myriophyllum aquaticum*
-- Kariba weed / Giant Salvinia — *Salvinia molesta*
-- Water Lettuce — *Pistia stratiotes*
-- Water Hyacinth — *Eichhornia crassipes* (currently accepted as *Pontederia crassipes* in the plant record).
+**Gauteng and North West:** Nature Conservation Ordinance 12 of 1983, section 85(1) and Schedule 10, requires a permit to possess, sell, purchase, donate, receive, convey, import, cultivate or place a listed aquatic growth in waters. The Ordinance applies in Gauteng and North West except the former Bophuthatswana area. Schedule 10 lists:
+- *Azolla* spp.
+- *Egeria densa*
+- *Myriophyllum aquaticum*
+- *Salvinia molesta*
+- *Pistia stratiotes*
+- *Eichhornia crassipes* (now often treated as *Pontederia crassipes*).
 
-Section 68(3) of the Mpumalanga Act also requires an owner or occupier of land where water is artificially retained to eradicate or destroy Schedule 10 aquatic growths. The text does not make clear whether this applies to a small, contained home aquarium; do not assume either that it does or that it does not. Written clarification from the provincial conservation authority is still needed.
+**Mpumalanga:** Nature Conservation Act 10 of 1998, section 68 and Schedule 10, requires a permit for the same listed activities involving:
+- *Azolla* spp.
+- *Egeria densa*
+- *Myriophyllum aquaticum*
+- *Salvinia molesta*
+- *Pistia stratiotes*
+- *Eichhornia crassipes*.
 
-Of these Schedule 10 taxa, Giant Salvinia is the active AA plant record retained for identification and permit-warning purposes. The other listed taxa remain outside the active plant catalogue under existing national invasive-plant legal holds or unresolved identity checks; the provincial schedule does not make them unrestricted or suitable for aquarium cultivation.
+Section 68(3) also requires an owner or occupier of land where water is artificially retained to eradicate or destroy Schedule 10 aquatic growths. Whether this applies to a small, contained home aquarium needs written clarification; do not assume either way.
 
-Sources: Mpumalanga Nature Conservation Act 10 of 1998, section 68 and Schedule 10 https://media.lawlibrary.org.za/media/legislation/2717/source_file/bb937bedfbf1d1a9/1998-10.pdf; Nature Conservation Ordinance 12 of 1983 (Gauteng and North West, excluding former Bophuthatswana), section 85 and Schedule 10 https://laws.ewt.org.za/wp-content/uploads/2023/10/North-West_Nature_Conservation_Ordinanance-12-of-1983.pdf.
+**Limpopo:** Environmental Management Act 7 of 2003, section 57(1)(d) and Schedule 9, requires a permit to possess, sell, purchase, donate, receive, import, convey, cultivate or place a listed aquatic growth in an aquatic system. Schedule 9 lists:
+- *Azolla* spp.
+- *Egeria densa*
+- *Myriophyllum aquaticum*
+- *Salvinia molesta*
+- *Pistia stratiotes*
+- *Eichhornia crassipes*.
 
-### Plants with province-specific permit warnings
+Section 57(2) separately requires a permit to convey a listed growth through the Province.
 
-- Eared Salvinia — *Salvinia auriculata*: **PERMIT NEEDED** for the listed activities in the Eastern Cape and Free State.
-- Floating Watermoss — *Salvinia natans*: **PERMIT NEEDED** for the listed activities in the Eastern Cape.
-- Cupped Salvinia — *Salvinia cucullata*: **PERMIT NEEDED** for the listed activities in the Eastern Cape.
-- Oblong Salvinia — *Salvinia oblongifolia*: **PERMIT NEEDED** for the listed activities in the Eastern Cape.
-- Giant Salvinia — *Salvinia molesta*: **PERMIT NEEDED** for the listed activities in the Eastern Cape, Gauteng, Mpumalanga, North West and Limpopo.
+**Free State:** Nature Conservation Ordinance 8 of 1969, section 29 and Schedule 5, requires a permit to cultivate, possess, convey, import, sell or otherwise dispose of, purchase or otherwise acquire listed aquatic growths. Schedule 5 lists:
+- *Azolla* spp.
+- *Egeria densa*
+- *Myriophyllum spicatum*
+- *Salvinia auriculata*
+- *Pistia stratiotes*
+- *Eichhornia crassipes*.
 
-The national wording for the wider Salvinia group also needs written clarification from DFFE. Do not label these plants permit-free. The exact activity and province must be shown on the plant record.
+### Eastern Cape, Western Cape and Northern Cape — provincial prohibitions
 
-The following eight other watermilfoils have an **Eastern Cape permit warning** for growing, keeping and the other activities covered by that province's aquatic-plant rule. This warning does not mean they are banned throughout South Africa:
+- **Eastern Cape and Western Cape:** Nature and Environmental Conservation Ordinance 19 of 1974, section 60 and Schedule 5, prohibits cultivating, possessing, transporting, selling, donating, buying, otherwise acquiring or importing *Eichhornia* spp., *Myriophyllum* spp. and *Salvinia* spp. This is not a permit-only warning.
+- **Northern Cape:** Nature Conservation Act 9 of 2009, section 48, includes applicable CARA Table 3 aquatic plants as noxious aquatic growths. It prohibits importing, exporting, transporting, possessing, placing in an aquatic system, cultivating, propagating, trading in or acquiring the listed plants. The current matches are *Azolla filiculoides*, *Egeria densa*, *Eichhornia crassipes*, *Elodea canadensis*, *Myriophyllum aquaticum*, *Myriophyllum spicatum*, *Pistia stratiotes*, and *Salvinia molesta* plus other Salviniaceae.
 
-- *Myriophyllum mattogrossense*
-- *Myriophyllum tuberculatum*
-- *Myriophyllum mattogrossense* ‘Red’
-- *Myriophyllum propinquum*
-- *Myriophyllum heterophyllum*
-- *Myriophyllum verticillatum*
-- *Myriophyllum alterniflorum*
-- *Myriophyllum brasiliense*
+### Species-by-species province summary
+
+- *Azolla* spp.: permit required in Free State, Gauteng, North West, Mpumalanga and Limpopo. *Azolla filiculoides* is additionally prohibited in Northern Cape; no exact Northern Cape CARA match was found for the other *Azolla* candidates.
+- *Egeria densa*: permit required in Free State, Gauteng, North West, Mpumalanga and Limpopo; prohibited in Northern Cape.
+- *Eichhornia crassipes* / *Pontederia crassipes*: permit required in Free State, Gauteng, North West, Mpumalanga and Limpopo; prohibited in Eastern Cape, Western Cape and Northern Cape.
+- *Elodea canadensis*: prohibited in Northern Cape under section 48 / CARA Table 3; no other province-specific schedule match confirmed in this pass.
+- *Myriophyllum aquaticum*: permit required in Gauteng, North West, Mpumalanga and Limpopo; prohibited in Eastern Cape, Western Cape and Northern Cape.
+- *Myriophyllum spicatum*: permit required in Free State; prohibited in Eastern Cape, Western Cape and Northern Cape.
+- Other *Myriophyllum* species: prohibited in Eastern Cape and Western Cape under the genus-wide Schedule 5 entry; no other exact provincial schedule match confirmed in this pass.
+- *Pistia stratiotes*: permit required in Free State, Gauteng, North West, Mpumalanga and Limpopo; prohibited in Northern Cape.
+- *Salvinia auriculata*: permit required in Free State; prohibited in Eastern Cape, Western Cape and Northern Cape.
+- *Salvinia molesta*: permit required in Gauteng, North West, Mpumalanga and Limpopo; prohibited in Eastern Cape, Western Cape and Northern Cape.
+- Other *Salvinia* records: prohibited in Eastern Cape, Western Cape and Northern Cape under the genus/family-wide entries. Do not apply the Free State *S. auriculata* or the Gauteng/North West, Mpumalanga and Limpopo *S. molesta* schedules to another species without a taxonomic match.
+
+These regional restrictions do not mean the plants are unrestricted elsewhere. The public catalogue keeps legal-review records out of selection while the app's province-specific status display remains under development. All matching plant source records are retained for audit and existing-owner legal/care research.
+
+Sources:
+- Gauteng / North West Nature Conservation Ordinance 12 of 1983, section 85 and Schedule 10: https://laws.ewt.org.za/wp-content/uploads/2023/10/North-West_Nature_Conservation_Ordinanance-12-of-1983.pdf
+- Mpumalanga Nature Conservation Act 10 of 1998, section 68 and Schedule 10: https://media.lawlibrary.org.za/media/legislation/2717/source_file/bb937bedfbf1d1a9/1998-10.pdf
+- Limpopo Environmental Management Act 7 of 2003, section 57 and Schedule 9: https://media.lawlibrary.org.za/media/legislation/3004/source_file/998a42d2e3154527/2003-7.pdf
+- Free State Nature Conservation Ordinance 8 of 1969, section 29 and Schedule 5: https://laws.ewt.org.za/wp-content/uploads/2023/10/Free-State-Nature-Conservation-Ordinance-8-of-1969.pdf
+- Nature and Environmental Conservation Ordinance 19 of 1974, section 60 and Schedule 5: https://faolex.fao.org/docs/pdf/saf93358.pdf
+- Northern Cape Nature Conservation Act 9 of 2009, section 48 and CARA Table 3 cross-reference: https://media.lawlibrary.org.za/media/legislation/2656/source_file/dba9d6cdaf95a533/2009-9.pdf
+- CARA Regulation 15, Table 3: https://www.acts.co.za/conservation-of-agricultural-resources-act-1983/r1048_table_3__declared_weeds
 
 ### South African fish with province-specific rules
 
@@ -999,7 +1031,7 @@ Section 44(1)(a) requires a permit to import a live exotic animal into North Wes
 
 ### Remaining province work
 
-Northern Cape is still NOT CHECKED YET for the axolotl, invertebrates and the current aquatic-plant list. Provincial gazette amendments, municipal bylaws and written authority clarification remain outstanding where stated above.
+The nine-province axolotl and invertebrate review is now recorded, and the Northern Cape CARA aquatic-plant cross-reference has been completed for the current matched taxa. Outstanding work remains: DFFE clarification for marine invertebrate possession, provincial exemption lists and later gazette amendments, full CARA / municipal bylaw reconciliation, and written authority confirmation where explicitly noted.
 
 Sources:
 - Nature and Environmental Conservation Ordinance 19 of 1974, definition of wild animal, sections 25A, 31, 44 and 60, Schedule 5: https://faolex.fao.org/docs/pdf/saf93358.pdf
