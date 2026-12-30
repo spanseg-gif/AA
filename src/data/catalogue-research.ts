@@ -14,7 +14,7 @@ export type CatalogueResearchCandidate = {
   summary?: string;
   caution?: string;
   sourceUrl?: string;
-  batch?: 1 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60 | 61 | 62 | 63 | 64 | 65 | 66 | 67 | 68 | 69 | 70 | 71 | 72 | 73 | 74 | 75 | 76 | 77;
+  batch?: 1 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60 | 61 | 62 | 63 | 64 | 65 | 66 | 67 | 68 | 69 | 70 | 71 | 72 | 73 | 74 | 75 | 76 | 77 | 78;
   aliases?: string[];
   references?: string[];
   researchNotes?: string[];
@@ -2824,6 +2824,41 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = [
       'Saltcorner describes the species as an algae and diatom grazer but notes it is rarely seen in the home aquarium trade and is probably more commonly collected for its shell. Its suggested temperature guidance is partly borrowed from Cerithium atratum, so it is not adopted as a validated species-specific range.',
       'No fixed minimum aquarium volume or feeding frequency is assigned. The species should not be presented as a proven beginner clean-up-crew animal or as routinely available to aquarists.',
       'Pre-add legal screen: checked the AA prohibited/excluded register and compared the accepted name and recorded synonyms with NEMBA List 10, MLRA Regulations Annexure 9, Marine TOPS Notice 476/2017 and CITES Appendices valid from 5 March 2026. No exact accepted-name/synonym match or applicable Cerithiidae/Cerithium higher-taxon match was identified in the schedules reviewed. This is a narrow schedule comparison, not blanket legal clearance; SeaLifeBase reports IUCN status Not Evaluated.',
+      'Marine molluscs remain subject to the MLRA Regulation 55(1) permit hold. Home keeping/possession is NOT CHECKED YET pending written DFFE clarification for imported, retailer-sourced and captive-bred specimens. Collection, import, domestic trade, provincial movement and municipal rules require separate checks.'
+    ],
+    reviewedOn: '2026-12-30',
+    status: 'Research candidate — not verified for stocking advice'
+  },
+  {
+    id: 'za-marine-nerita-funiculata',
+    commonName: 'Funiculate Nerite',
+    scientificName: 'Nerita funiculata',
+    category: 'Snails and molluscs',
+    subcategory: 'Reef-associated snails',
+    waterTypes: ['Marine'],
+    aliases: ['Nerita bernhardi', 'Nerita cerostoma', 'Nerita excavata', 'Nerita genuana', 'Nerita granulata', 'Nerita regalis'],
+    summary: 'A small eastern Pacific nerite from shallow rocky intertidal shores. It grazes algae and biofilm on rock and other hard surfaces; aquarium literature reports occasional use in marine reef and fish-only systems.',
+    caution: 'Research-only candidate; not independently validated as a routine stocking recommendation. Reported size is around 1.5–2.5 cm. Saltcorner describes it as a shallow-intertidal grazer that can crawl above the waterline and may escape from aquaria; use a secure cover and provide accessible hard surfaces with natural algae. Supplement with suitable dried seaweed or algae-based food if natural grazing is insufficient. It is sensitive to salinity changes and needs gradual acclimation. Saltcorner gives a 20 US gallon minimum and 20–26°C range, but these are single-source aquarium figures and are not adopted as definitive AA requirements. Feeding frequency is not established. MLRA Regulation 55(1) permit hold remains; home keeping/possession is NOT CHECKED YET pending written DFFE clarification.',
+    sourceUrl: 'https://www.gbif.org/taxon/7494Q',
+    batch: 78,
+    references: [
+      'https://www.gbif.org/taxon/7494Q',
+      'https://www.marinespecies.org/aphia.php?p=taxlist&tName=Nerita+funiculata',
+      'https://www.saltcorner.com/AquariumLibrary/browsespecies.php?CritterID=2758',
+      'https://www.conchology.be/?CODsp=5088000080&Genus=Nerita&species=funiculata&t=2204&variety=',
+      'https://datazone.darwinfoundation.org/en/checklist/?species=9703',
+      'https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=70173',
+      'https://www.dffe.gov.za/sites/default/files/legislations/nemba_invasivespecieslist_g43726gon1003.pdf',
+      'https://www.dffe.gov.za/sites/default/files/legislations/mlra_regulations_gnr1111.pdf',
+      'https://www.dffe.gov.za/sites/default/files/legislations/nemba_tops.listofmarinespecies_g40875gon476.pdf',
+      'https://cites.org/eng/app/appendices.php'
+    ],
+    researchNotes: [
+      'GBIF and ITIS recognise Nerita funiculata Menke, 1851 as a valid accepted species. GBIF and WMSDB record Nerita bernhardi, N. cerostoma, N. excavata, N. genuana, N. granulata and N. regalis as synonym names; the Galapagos Species Database independently records N. bernhardi. The current AA catalogue and research-candidate source were checked for the accepted name and these aliases before insertion; no exact-name or alias collision was found.',
+      'The species occurs in the eastern Pacific from Baja California and the Gulf of California south to Peru and Ecuador, including the Galapagos. Records describe a shallow intertidal and rocky-shore species, often found attached to or beneath rocks. Reported shell size varies among sources, roughly 1.5–2.5 cm.',
+      'Saltcorner describes it as an algae grazer consuming filamentous algae, cyanobacteria, diatoms and film algae, and reports occasional aquarium trade use. It may crawl above the waterline, so a secure cover is prudent. It is sensitive to salinity changes and requires gradual acclimation. Supplementary dried seaweed or algae-based food is suggested if natural algae are insufficient.',
+      'Saltcorner reports a 20 US gallon minimum and 20–26°C range, but these are single-source aquarium figures and are not adopted as definitive AA requirements. No feeding frequency is available; do not invent one. Treat the aquarium suitability information as limited rather than a universal guarantee.',
+      'Pre-add legal screen: checked the AA prohibited/excluded register and compared the accepted name and recorded synonyms with NEMBA List 10, MLRA Regulations Annexure 9, Marine TOPS Notice 476/2017 and CITES Appendices. No exact accepted-name/synonym match or applicable Neritidae/Nerita higher-taxon match was identified in the schedules reviewed. This is a narrow schedule comparison, not blanket legal clearance; IUCN and CITES status are Not Evaluated in the consulted species records.',
       'Marine molluscs remain subject to the MLRA Regulation 55(1) permit hold. Home keeping/possession is NOT CHECKED YET pending written DFFE clarification for imported, retailer-sourced and captive-bred specimens. Collection, import, domestic trade, provincial movement and municipal rules require separate checks.'
     ],
     reviewedOn: '2026-12-30',
