@@ -1372,7 +1372,7 @@ test('South African possession and cultivation exclusions stay out of the active
   }
   const excludedPlantIds = [
     'azolla-caroliniana','azolla-filiculoides','azolla-mexicana','azolla-pinnata',
-    'salvinia-auriculata','salvinia-cucullata','salvinia-cucullata-var','salvinia-minima',
+    'salvinia-cucullata','salvinia-cucullata-var','salvinia-minima',
     'salvinia-molesta','salvinia-natans','salvinia-oblongifolia','salvinia-rotundifolia',
     'cabomba-caroliniana','egeria-densa','eichhornia-crassipes','elodea-canadensis',
     'helanthium-tenellum','hydrilla-verticillata','myriophyllum-aquaticum','myriophyllum-spicatum',
@@ -1380,4 +1380,12 @@ test('South African possession and cultivation exclusions stay out of the active
     'pontederia-cordata','sagittaria-platyphylla'
   ];
   for (const id of excludedPlantIds) assert.ok(catalogue.includes("'" + id + "',"), 'Restricted or unresolved aquatic plant not excluded: ' + id);
+  const plantSource = fs.readFileSync(path.join(root, 'src/data/plant-catalogue.ts'), 'utf8');
+  for (const id of ['salvinia-auriculata','salvinia-rotundifolia']) {
+    const start = plantSource.indexOf('"id":"' + id + '"');
+    assert.ok(start >= 0, 'Provincial permit-only plant should remain in the source catalogue: ' + id);
+    const end = plantSource.indexOf('),', start);
+    assert.match(plantSource.slice(start, end), /FREE STATE — PERMIT REQUIRED/, 'Provincial permit note missing: ' + id);
+    assert.ok(!catalogue.includes("'" + id + "',"), 'Provincial permit-only plant should not be filtered out: ' + id);
+  }
 });
