@@ -37,6 +37,7 @@ const unresolvedStatuses = [
   'Inxuba Yethemba home aquarium fish: NOT CHECKED YET',
   'Rustenburg home aquarium fish: NOT CHECKED YET',
   'Mahikeng home aquarium fish: NOT CHECKED YET',
+  'Ngaka Modiri Molema district home aquarium fish: NOT CHECKED YET',
 ];
 
 test('all municipal aquarium legal holds are defined and applied to fish profiles', () => {
@@ -84,6 +85,15 @@ test('George and Inxuba Yethemba commencement, definitions and permit uncertaint
 test('Rustenburg is held unresolved until the 2005 animal by-law text is obtained', () => {
   assert.ok(catalogue.includes('Gazette 6205') && catalogue.includes('6 September 2005'));
   assert.ok(legalExclusions.includes('Rustenburg home aquarium fish: NOT CHECKED YET'));
+});
+
+test('Ngaka Modiri Molema draft health by-law is not treated as enacted law', () => {
+  assert.ok(catalogue.includes('const ngakaModiriMolemaDistrictFishNote ='));
+  assert.ok(catalogue.includes('ngakaModiriMolemaDistrictFishNote'));
+  assert.ok(catalogue.includes('expressly labelled “Draft”'));
+  assert.ok(catalogue.includes('Municipal Health Services Draft By-Laws'));
+  assert.ok(legalExclusions.includes('Ngaka Modiri Molema district home aquarium fish: NOT CHECKED YET'));
+  assert.ok(legalExclusions.includes('The document is expressly labelled **Draft**'));
 });
 
 test('Current Dr Kenneth Kaunda district by-law is applied to fish without inventing a permit', () => {
