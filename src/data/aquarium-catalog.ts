@@ -747,9 +747,10 @@ const plantRecords: CanonicalCatalogueRecord[] = [...FRESHWATER_PLANT_BATCH_01, 
   const legalHold = Boolean(record.regulatoryFlag) || /HIGH-PRIORITY|PRECAUTIONARY|CONSERVATION HOLD/i.test(record.southAfricaRegulatoryReview);
   const hasLimpopoAquaticBiotaTransactionNote = /section 57\(1\)\(c\)|live aquatic biota/i.test(record.southAfricaRegulatoryReview || '');
   const hasEasternCapePlantPlacementNote = /section 101/i.test(record.southAfricaRegulatoryReview || '');
+  const northWestMpumalangaSalviniaNote = record.id === 'salvinia-molesta' ? 'GAUTENG AND NORTH WEST — PERMIT REQUIRED: Section 85(1) and Schedule 10 of Nature Conservation Ordinance 12 of 1983 require a permit to possess, sell, purchase, donate or receive as a donation, convey, import into the Province, cultivate or place Salvinia molesta in waters. MPUMALANGA — PERMIT REQUIRED: Section 68(1) and Schedule 10 of Nature Conservation Act 10 of 1998 impose the same permit requirements. Section 68(3) also requires owners or occupiers of land where water is artificially retained to eradicate or destroy Schedule 10 aquatic growths. Whether this eradication duty applies to a contained home aquarium is not clear from the text checked; obtain written provincial clarification.' : '';
   const plantSourceRecord = {
     ...record,
-    southAfricaRegulatoryReview: [record.southAfricaRegulatoryReview, hasLimpopoAquaticBiotaTransactionNote ? '' : limpopoLiveAquaticBiotaNotice, hasEasternCapePlantPlacementNote ? '' : easternCapeAquaticPlantIntroNotice].filter(Boolean).join(' '),
+    southAfricaRegulatoryReview: [record.southAfricaRegulatoryReview, hasLimpopoAquaticBiotaTransactionNote ? '' : limpopoLiveAquaticBiotaNotice, hasEasternCapePlantPlacementNote ? '' : easternCapeAquaticPlantIntroNotice, northWestMpumalangaSalviniaNote].filter(Boolean).join(' '),
   };
   return {
   id: record.id,
@@ -770,6 +771,7 @@ const plantRecords: CanonicalCatalogueRecord[] = [...FRESHWATER_PLANT_BATCH_01, 
   imageLicense: record.imageLicense,
   imageStatus: record.imageStatus,
   evidenceUrl: record.evidenceUrl,
+  additionalSources: record.id === 'salvinia-molesta' ? [mpumalangaNatureConservationActSource, northWestNatureConservationOrdinanceSource] : [],
   status: permitOnlyPlant ? 'research-preview' : legalHold ? 'legal-review' : 'research-preview',
   sourceRecord: plantSourceRecord,
   };
