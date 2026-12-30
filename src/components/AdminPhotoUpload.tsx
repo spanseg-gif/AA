@@ -180,7 +180,7 @@ export default function AdminPhotoUpload() {
       const extension = file!.type === 'image/jpeg' ? 'jpg' : file!.type.split('/')[1];
       const safeName = file!.name.replace(/[^a-zA-Z0-9._-]/g, '-').slice(-70);
       uploadedPath = uploadMode === 'additional'
-        ? user!.id + '/' + id + '/additional-' + crypto.randomUUID() + '.webp'
+        ? user!.id + '/' + id + '/additional-' + crypto.randomUUID() + '.' + extension
         : id + '/' + Date.now() + '-' + safeName.replace(/\.[^.]+$/, '') + '.' + extension;
       const { error: uploadError } = await supabase.storage.from(BUCKET).upload(uploadedPath, file!, {
         contentType: file!.type, cacheControl: '31536000', upsert: false,
@@ -333,7 +333,7 @@ export default function AdminPhotoUpload() {
           {uploadMode === 'replace' && existing && <div className="aa-admin-photo-existing"><CheckCircle2 size={15}/> Saved replacement found for {existing.common_name}. The next upload will preserve this image and its metadata as the previous version.</div>}
           {existing && <div className="aa-admin-photo-notice">{existing.sync_status === 'synced' ? 'GitHub commit and live image verification passed' : existing.sync_status === 'failed' ? 'GitHub processing failed — upload retained for recovery' : 'Automatic GitHub processing and deployment queued'}</div>}
           {currentImageUrl && <div className="aa-admin-photo-preview aa-admin-photo-current"><img src={currentImageUrl} alt={'Current catalogue image for ' + commonName}/><span>Current catalogue image</span></div>}
-          <label>{uploadMode === 'additional' ? 'Choose additional image' : 'Choose replacement image'}<input type="file' accept="image/jpeg,image/png,image/webp,image/avif" onChange={handleFile} required/><small>JPEG, PNG, WebP or AVIF · maximum 10 MB</small></label>
+          <label>{uploadMode === 'additional' ? 'Choose additional image' : 'Choose replacement image'}<input type="file" accept="image/jpeg,image/png,image/webp,image/avif" onChange={handleFile} required/><small>JPEG, PNG, WebP or AVIF · maximum 10 MB</small></label>
           {previewUrl && <div className="aa-admin-photo-preview"><img src={previewUrl} alt="Selected replacement preview"/><span>{file?.name}</span></div>}
           <label>Image type<select value={imageKind} onChange={event => { const next = event.target.value as ImageKind; setImageKind(next); if (next === 'ai_generated') { setAttribution(AI_CREDIT); setLicenceName(AI_PERMISSION); setSourceUrl(''); setNotes('AI-generated image; reuse permission granted by Aquarium Adventures.'); } else { setAttribution(''); setLicenceName(''); setSourceUrl(''); setNotes(''); } }}><option value="photograph">Photograph</option><option value="ai_generated">AI-generated illustration</option></select></label>
           <label>Species match<select value={matchType} onChange={event => setMatchType(event.target.value as MatchType)}><option value="exact">Exact species / form</option><option value="lookalike">Close lookalike — clearly labelled</option></select></label>
