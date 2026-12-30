@@ -1,15 +1,18 @@
 # Marine crustaceans research queue
 
-**Status — 30 December 2026:** the authorised GitHub catalogue already contains **34 marine crustacean research candidates** across the existing shrimp, hermit crab, crab, porcelain crab, pistol shrimp and reef-lobster/mantis-shrimp entries. They have species-specific research notes in the app source. This pass is a retrospective legal-list validation; it does not add duplicate rows.
+**Status — 30 December 2026:** 40 unique active marine crustacean research candidates remain after duplicate and synonym cleanup. None is a completed care profile or legally cleared for private home keeping.
 
-## Existing marine crustacean records covered by the legal screen
-
+## Batch 01 — six shrimp entries researched
 - Pacific cleaner shrimp — *Lysmata amboinensis*
 - Fire / blood shrimp — *Lysmata debelius*
 - Banded coral shrimp — *Stenopus hispidus*
 - Sexy shrimp — *Thor amboinensis*
 - Peppermint shrimp — *Lysmata wurdemanni*
 - Eggshell shrimp — *Ancylocaris brevicarpalis*
+
+Details: research/catalogue/marine-crustaceans-batch-01.md.
+
+## Batch 02 — ten candidates screened before insertion
 - Blue-legged hermit crab — *Clibanarius tricolor*
 - Scarlet reef hermit crab — *Paguristes cadenati*
 - Halloween hermit crab — *Ciliopagurus strigatus*
@@ -20,11 +23,15 @@
 - Tiger pistol shrimp — *Alpheus bellulus*
 - Randall's pistol shrimp — *Alpheus randalli*
 - Peacock mantis shrimp — *Odontodactylus scyllarus*
+
+Details and legal screening: research/catalogue/marine-crustaceans-batch-02.md.
+
+## Batch 61 — 12 active candidates
 - Electric blue hermit crab — *Calcinus elegans*
 - Debelius' reef lobster — *Enoplometopus debelius*
 - Red Hawaiian reef lobster — *Enoplometopus occidentalis*
 - Atlantic cleaner shrimp — *Lysmata grabhami*
-- *Lysmata kuekenthali*
+- Kuekenthal's cleaner shrimp — *Lysmata kuekenthali*
 - Pederson's cleaner shrimp — *Ancylomenes pedersoni*
 - Harlequin shrimp — *Hymenocera picta*
 - Durban dancing shrimp — *Rhynchocinetes durbanensis*
@@ -32,6 +39,10 @@
 - Blue boxer shrimp — *Stenopus tenuirostris*
 - Giant spotted hermit crab — *Dardanus megistos*
 - Golden coral shrimp — *Stenopus scutellatus*
+
+Details and legal reconciliation: research/catalogue/marine-crustaceans-batch-03.md.
+
+## Batch 62 — six further candidates screened before insertion
 - Orange-claw hermit crab — *Calcinus tibicen*
 - Daum's reef lobster — *Enoplometopus daumi*
 - Ghost boxer shrimp — *Stenopus pyrsonotus*
@@ -39,30 +50,37 @@
 - Florida peppermint shrimp — *Lysmata boggessi*
 - Mediterranean cleaner shrimp — *Lysmata seticaudata*
 
-## South African prohibited-list screen
+Details and legal screening: research/catalogue/marine-crustaceans-batch-04.md.
 
-The complete candidate set was checked before any further additions:
+## Batch 63 — six unique candidates retained after duplicate and legal audit
+- Bumblebee shrimp — *Gnathophyllum americanum*
+- Bruun's cleaner shrimp — *Urocaridella antonbruunii*
+- Anemone pistol shrimp — *Alpheus armatus*
+- Bullseye pistol shrimp — *Alpheus soror*
+- Spotless snapping shrimp — *Alpheus immaculatus*
+- Spotted porcelain crab — *Petrolisthes galathinus*
 
-- **NEMBA 2020 List 10 — invasive marine invertebrates:** no exact candidate species match. The Gazette's marine list includes taxa such as *Carcinus maenas* (European shore crab), *Balanus glandula*, *Boccardia proboscidea*, *Ciona intestinalis* and *Crassostrea gigas*; none is an alias for these 34 candidates.
-- **NEMBA 2020 List 9 — invasive freshwater invertebrates:** not used as a marine clearance. The separate freshwater candidates Common Yabby (*Cherax destructor*), Redclaw Crayfish (*Cherax quadricarinatus*), Spiny-cheek Crayfish (*Faxonius limosus* / *Orconectes limosus*) and Quilted Melania Snail (*Tarebia granifera*) have been removed from the active candidate list.
-- **MLRA Annexure 9:** no exact match and no family-level match. Its “rock lobsters” entry is specifically family Palinuridae. The reef lobsters in this catalogue are genus *Enoplometopus*, family Enoplometopidae, and are not Palinuridae. The listed coral, sea-fan, sea-pen, sand-dollar, giant-clam, abalone, seahorse/pipefish, named fish and marine-mammal groups do not match these candidates.
-- **Marine TOPS Notice 476/2017:** exact-name searches across all 34 scientific names returned no match. This is not a blanket exemption from other fisheries, import or provincial requirements.
-- **CITES Appendices I, II and III valid from 5 March 2026:** no exact species or applicable higher-taxon match was identified for these candidates in the current list review. International trade requirements and the export country's rules must still be checked for each actual specimen and shipment.
-- **Marine Living Resources Act Regulation 55(1):** the unresolved permit question remains. Ordinary home keeping/possession for marine invertebrates is **NOT CHECKED YET** until DFFE clarifies how the provision applies to imported, retail-sourced and captive-bred aquarium specimens.
+Details and legal and synonym reconciliation: research/catalogue/marine-crustaceans-batch-05.md.
 
-## Research and husbandry cautions already applied
+## Held outside the active marine catalogue
 
-The 34 individual catalogue entries already contain research notes and source references. Important cautions include:
-- Do not assume every cleaner shrimp or pistol shrimp will pair with any fish; partner compatibility is species-specific.
-- *Hymenocera picta* is a specialist starfish predator; its food supply is a serious long-term care constraint.
-- Large hermits and arrow crabs can prey on smaller animals and should not be sold as harmless clean-up crew.
-- *Mithraculus sculptus* is an omnivore; bubble-algae consumption is not guaranteed and large or underfed animals may prey on other livestock.
-- *Neopetrolisthes maculatus* is a suspension feeder with an anemone association, not a generic scavenger.
-- *Odontodactylus scyllarus* is a solitary predator requiring a dedicated, secure species-specific system.
-- *Enoplometopus* reef lobsters are distinct from Palinuridae rock lobsters; they still need individual compatibility checks.
+- *Alpheus rubromaculatus*: not collected for the home aquarium trade.
+- *Alpheus ochrostriatus*: nomen nudum / unaccepted; the “golden pistol shrimp” trade label is not a verified species.
+- *Tetralia nigrolineata*: obligate *Acropora* hard-coral associate; no lawful, verified captive host arrangement established.
+- *Dardanus pedunculatus*: not collected for the home aquarium trade.
+- *Stenopus zanzibaricus*: trade identity confused with *Stenopus cf. zanzibaricus* lookalikes.
+- *Dardanus lagopodes*, *Periclimenes yucatanicus* and *Lysmata ankeri*: not collected for the home aquarium trade.
+- *Lysmata californica*: cold-water species, not included in the tropical marine candidate set.
+- Synonyms merged, not separate entries: *Periclimenes brevicarpalis* → *Ancylocaris brevicarpalis*; *Neopetrolisthes ohshimai* → *Neopetrolisthes maculatus*; *Hymenocera elegans* → *Hymenocera picta*.
 
-No new marine crustacean identities were added in this pass. All remain research candidates, not completed care profiles, stocking recommendations or legal approval.
+A separate *Cambarellus diminutus* freshwater crayfish candidate is outside the marine count. Its water-type and South African freshwater-invertebrate legal review remain pending.
 
-## Next section
+## Legal status
 
-Move to the **24 existing marine snail and mollusc research candidates**. Check their accepted identities, aliases, extant status, aquarium suitability, NEMBA List 10, MLRA Annexure 9, Marine TOPS, CITES and any applicable provincial restrictions before adding or enriching records. Keep every prohibited or unresolved identity out of the selectable aquarium candidate list.
+NEMBA List 10, MLRA Annexure 9, Marine TOPS Notice 476/2017 and current CITES Appendices were screened before batches 02, 62 and the batch 63 retention decision. No exact prohibited-list or current CITES match was found for the retained candidates. DFFE requires an import permit for marine ornamental specimens intended for aquarium display, including hobbyist aquaria. This does not clear private home keeping.
+
+The MLRA Regulation 55(1) question remains open for marine invertebrates. Home keeping remains NOT CHECKED YET pending written DFFE clarification. Collection, domestic trade, provincial movement, municipal by-laws and release remain separate checks.
+
+## Next work
+
+Continue the remaining crustacean inventory audit and then the next marine invertebrate sections. Check duplicates and synonyms against all 40 active marine candidates. Every new identity must pass extant-status, NEMBA List 10, Annexure 9, Marine TOPS, CITES and other applicable legal checks before insertion. Avoid Family Palinuridae rock lobsters, which are named in Annexure 9.
