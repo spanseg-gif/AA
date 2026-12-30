@@ -12,7 +12,7 @@ Date: 31 December 2026. Authorised project source: GitHub repository only.
 
 All five IDs and scientific names were checked against the canonical catalogue and existing research-candidate set before addition. Species-specific notes use Seriously Fish profiles for identity, habitat, adult size, water ranges, group needs and compatibility cautions. The entries are marked **Research candidate — not verified for stocking advice**; they are not complete care profiles.
 
-**National legal screen:** the AA exclusion register and NEMBA 2020 List 7 were checked by accepted name, recorded synonyms and genus; no matches were found. NEMBA 2020 Notice 2 paragraph 1(e) exempts alien freshwater fish already within the Republic when the Notice took effect from section 65(1), except release into rivers, wetlands, natural lakes and estuaries. Later imports require risk assessment, import authorisation and SANBI register entry. Provincial possession, import, movement and trade rules remain separate; no general legal clearance is claimed. Never release aquarium fish or aquarium water.
+**National legal screen:** the AA exclusion register, NEMBA 2020 List 7 and the operative freshwater TOPS list (2007, as amended) were checked by accepted name, recorded synonyms and genus; no matches were found. The 2023 replacement freshwater TOPS list was withdrawn before coming into force. NEMBA 2020 Notice 2 paragraph 1(e) exempts alien freshwater fish already within the Republic when the Notice took effect from section 65(1), except release into rivers, wetlands, natural lakes and estuaries. For later imports, the exemption requires risk assessment, import authorisation and entry in SANBI’s register of alien species legally imported into the Republic. Provincial possession, import, movement and trade rules, veterinary import permits and the freshwater aquarium import whitelist remain separate checks; home-possession status for an individual specimen is NOT YET CHECKED. Never release aquarium fish or aquarium water.
 
 ## Freshwater plants — batch 18 intake rejected as duplicates
 
@@ -64,3 +64,10 @@ Invertebrate taxonomy / aquarium evidence:
 - https://www.marinespecies.org/aphia.php?id=586329&p=taxdetails
 - https://www.fws.gov/media/ecological-risk-screening-summary-bamboo-shrimp-atyopsis-moluccensis-uncertain-risk
 - https://www.practicalfishkeeping.co.uk/features/fans-of-flow-keeping-bamboo-shrimp/
+
+
+## Canonical inventory integration — 31 December 2026
+
+The five Batch 84 fish plus the two Batch 87 fish and four Batch 88 fish were added to the canonical fish inventory as **research candidates**, not completed profiles or stocking recommendations. All 11 are Freshwater-only and have unique IDs and common names. The canonical inventory now contains **897 unique fish entries** (897 unique IDs and 897 unique common-name titles). The application count validation and water-allocation regression test were updated to the new total; freshwater membership increases by 11, while brackish and marine memberships remain unchanged.
+
+Batch 87 and Batch 88 have separate research reports recording their individual taxonomic, List 7, TOPS and Gauteng checks. Batch 84's five species were also checked against the operative 2007 TOPS list; no exact name or genus match was found. These checks do not clear provincial requirements outside the documented Gauteng review, import whitelist, veterinary permit, source-country export rules or individual specimen provenance.
