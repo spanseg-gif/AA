@@ -1222,3 +1222,20 @@ The nine matching AA plant source records (four *Azolla* taxa plus the five othe
 Sources:
 - Mpumalanga Nature Conservation Act 10 of 1998, sections 1, 34–35, 62–68 and Schedules 6, 7 and 10: https://media.lawlibrary.org.za/media/legislation/2717/source_file/bb937bedfbf1d1a9/1998-10.pdf
 - DFFE freshwater aquaculture permit guidance (stocking and moving selected species are handled by provincial authorities): https://www.dffe.gov.za/index.php/fim_rightspermit_freshwateraquaculture
+
+
+## National Environmental Health Norms and Standards — animal premises and commercial breeding — 30 December 2026
+
+Government Gazette 55152, Government Notice 7779, dated 7 August 2026, replaces the National Environmental Health Norms and Standards published under Government Notice 6740 on 17 October 2025.
+
+The new standards include:
+- **Chapter 3, section 19.1:** premises used in connection with keeping and breeding animals must operate under a permit issued by the relevant local authority.
+- **Section 19.2(l):** wild animals may not be kept on residential premises without prior approval from the relevant nature-conservation authority and/or a permit from the local authority.
+- **Definition of “breeding”:** controlled reproduction intended to produce offspring for commercial sale.
+- **Chapter 1, section 2.2:** the Chapter 3 premises standards apply to facilities that provide specific services to the public.
+
+**Aquarium interpretation:** do not turn section 19.1 into a blanket permit requirement for every person keeping a private home aquarium. The Chapter 3 scope is public-facing facilities, and the defined “breeding” activity is commercial reproduction for sale. A pet shop, public aquarium or commercial breeding facility may fall within the permit rules; the exact treatment of a home-based commercial breeder should be confirmed with the relevant local authority. The standard does not settle whether aquarium fish count as “wild animals” under Ekurhuleni's separate Public Health By-law.
+
+**App decision:** no blanket private-home permit warning added from this standard. Keep the Ekurhuleni fish-keeping question **NOT CHECKED YET** pending written City interpretation. If the app later covers commercial breeding or public-facing aquarium facilities, add a separate premises-permit notice rather than mixing it with ordinary home-keeping status.
+
+Source: National Department of Health, National Environmental Health Norms and Standards, Government Gazette 55152, GN 7779, 7 August 2026, Chapter 1 section 2.2, Chapter 3 sections 19.1–19.2 and Definitions (Breeding): https://www.health.gov.za/wp-content/uploads/2026/09/Replacement-Gazetted-National-EH-Norms-and-Standards-GN-7779-Aug-2026.pdf

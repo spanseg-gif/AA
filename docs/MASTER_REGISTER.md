@@ -2043,3 +2043,12 @@ Catalogue entries 151–180 have undergone an initial Feeding evidence inventory
 - The warning explains that the Public Health By-law's pet definition does not expressly name fish, its wild-animal wording is broad, and section 96(3) restricts animals other than approved pets. The separate livestock policy excludes fish from its own wild-animal definition but does not amend the by-law.
 - No blanket ban or automatic permission is inferred. Written City confirmation remains necessary.
 - Added regression checks and the official Public Health By-law, livestock policy and municipal by-law directory references.
+
+
+## 2026 National Environmental Health Norms and Standards — 30 December 2026
+
+- Recorded Government Gazette 55152, GN 7779 (7 August 2026), which replaces GN 6740 (17 October 2025).
+- Section 19.1 requires a local-authority permit for premises used in connection with keeping and breeding animals; section 19.2(l) adds a rule for wild animals on residential premises.
+- Chapter 1 section 2.2 limits Chapter 3 premises standards to facilities providing specific services to the public. “Breeding” is defined as controlled reproduction for commercial sale.
+- Do not apply this as a blanket permit requirement to an ordinary private home aquarium. Commercial breeding facilities, pet shops and public aquaria need separate local-authority scope confirmation.
+- Ekurhuleni aquarium-fish home status remains **NOT CHECKED YET** pending written City interpretation; no new blanket restriction was applied.
