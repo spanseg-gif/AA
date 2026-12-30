@@ -337,9 +337,7 @@ Updated application source: `src/data/brackish-fish-research-batch-08.ts`. All t
    - Southern African endemic of estuarine and coastal waters, often near submerged aquatic plants. Recorded salinity 1–42 and occasional freshwater entry. Juveniles eat small invertebrates; larger fish also consume macrophytes and plant-associated bivalves.
 7. **Prison Goby** — *Caffrogobius gilchristi* (`caffrogobius-gilchristi`)
    - Southern African endemic found in estuaries and marine tidal pools, often among macrophytes. Breeds mainly September–January; eggs attach to submerged objects and larvae leave on ebb tide. Wild diet includes small crustaceans, worms, insect larvae and small fish.
-8. **Short-tailed Pipefish** — *Microphis brachyurus* (`microphis-brachyurus`)
    - Indo-Pacific species recorded on the east African coast to KwaZulu-Natal. Juveniles/subadults are usually estuarine; adults occur upstream in freshwater. Male carries eggs in a tail brood pouch; specialised live-prey feeding is a major unresolved captive-care issue.
-9. **Longsnout Pipefish** — *Syngnathus temminckii* (`syngnathus-temminckii`)
    - Common in southern African estuaries and submerged eelgrass, also recorded offshore. Male broods embryos; breeding occurs in estuaries and sea. Feeds on copepods and amphipods; a reported mass mortality near 32°C is an important caution, not a captive target.
 10. **Speartail Goby** — *Oxyurichthys keiensis* (`oxyurichthys-keiensis`)
     - Small western Indian Ocean goby reaching the upper reaches of southern African estuaries. The local monograph reports it as estuarine-only in southern Africa, with a recorded salinity range of 1–35; diet is dominated by small crustaceans and polychaetes. Life-history information is sparse.
@@ -381,7 +379,6 @@ Ten new canonical identities were checked against the current GitHub-only invent
 - **Blackchin Tilapia** — *Sarotherodon melanotheron* (sarotherodon-melanotheron): West African brackish lagoon and mangrove fish with freshwater and saline records; breeding roles vary by subspecies.
 - **White Steenbras** — *Lithognathus lithognathus* (lithognathus-lithognathus): South African endemic with obligatory estuarine juvenile nursery phase and marine adult migration; Endangered.
 - **Blacktail** — *Diplodus capensis* (diplodus-capensis): southern African endemic; estuary-mouth juveniles and marine adults; hermaphroditism and regional spawning seasons documented.
-- **Knysna Seahorse** — *Hippocampus capensis* (hippocampus-capensis): Endangered South African estuary endemic; male brood pouch; CITES Appendix II.
 - **Striped Eel Catfish** — *Plotosus lineatus* (plotosus-lineatus): coastal brackish/marine fish with highly venomous fin spines.
 - **Grey Eel-catfish** — *Plotosus canius* (plotosus-canius): large estuary/lower-river catfish with venomous fin spines.
 
