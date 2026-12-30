@@ -3328,5 +3328,41 @@
     "imageStatus": "needs_review",
     "imageReviewedAt": "2026-12-30",
     "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Turbo bruneus. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "danio-albolineatus": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/774787508/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/420318653",
+    "imageCredit": "(c) Павлик Лисицын, some rights reserved (CC BY)",
+    "imageLicense": "CC BY (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-30",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Danio albolineatus. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "tanichthys-albonubes": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/776790555/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/421303872",
+    "imageCredit": "(c) Royce, some rights reserved (CC BY)",
+    "imageLicense": "CC BY (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-30",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Tanichthys albonubes. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "trichopsis-pumila": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/771263651/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/418597456",
+    "imageCredit": "(c) James-LaFontaine, some rights reserved (CC BY)",
+    "imageLicense": "CC BY (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-30",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Trichopsis pumila. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "cleithracara-maronii": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/429187319/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/240863518",
+    "imageCredit": "(c) Thibaud Aronson, some rights reserved (CC BY-SA)",
+    "imageLicense": "CC BY-SA (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-30",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Cleithracara maronii. Photo licence code: cc-by-sa. Review the visible specimen against the species diagnosis before promoting to cleared."
   }
 }
