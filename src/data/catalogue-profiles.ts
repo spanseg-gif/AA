@@ -1282,17 +1282,6 @@ const CATALOGUE_DETAILED_PROFILES_SOURCE: Record<string, CatalogueDetailedProfil
     imageNotes: 'Lookalike only: longfin Ancistrus, same genus and bristlenose body form, not confirmed as Jari Spotted Bristlenose L325. CC BY-SA 3.0. Fin shape differs; retain the visible lookalike label and replace when an exact L325 photograph is available.',
     imageStatus: 'lookalike_pending_authorisation'},
 
-  'sandelia-bainsii': {
-    imageUrl: '',
-    imageSourceUrl: '',
-    imageCredit: '',
-    imageLicense: '',
-    imageStatus: 'no_match_found',
-    profile: {
-      ...blankDetailedProfile,
-      southAfricaStatus: "EASTERN CAPE — POSSESSION PERMIT REQUIRED: Sandelia bainsii is listed in Schedule 1 of the Eastern Cape Environmental Conservation Act 13 of 2003. Section 103 requires a permit to catch or possess this listed fish. Section 108 controls buying/selling of listed endangered fish; section 109 requires a permit to import, transport or export live indigenous fish into, through or out of the Province. This record remains for care and identification, but do not imply permit-free possession or movement in the Eastern Cape. Check the rules of the province where the aquarium is kept; other provinces have separate requirements.",
-      researchStatus: 'Research candidate; full species-specific aquarium care profile is not yet completed.'
-    }},
   'amatolacypris-trevelyani': {
     imageUrl: '',
     imageSourceUrl: 'https://www.fishbase.org/photos/ThumbnailsSummary.php?ID=6099',
