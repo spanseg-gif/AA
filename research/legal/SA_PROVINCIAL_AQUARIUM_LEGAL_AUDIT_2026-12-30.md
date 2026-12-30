@@ -232,3 +232,24 @@ The temporary TypeScript failure caused by the new Batch 83 candidate was fixed 
 The resulting main-branch build at commit `6d3204940e6bec38c8f44e096035c551bbfd87a3` passed all 51 safe regression tests, TypeScript checking and Vite production build. GitHub Pages artifact upload and publish both succeeded. The live-site/deployed-commit check and Chromium browser launch both succeeded in workflow run 52846174060.
 
 A subsequent automated licensed-image discovery commit advanced main to `8a7eefcd91207f6f83e8b4b48e9301fd20dc377a`. The verification commit that appends this note is intended to trigger a fresh build against that latest main state, so the final deployment check covers both the Batch 83 type fix and the subsequent image-candidate files.
+
+
+## Marine-only fish — provincial import coverage applied (30 December 2026)
+
+A code review found that the marine-only fish branch displayed the national veterinary and DFFE marine-ornamental import notes, but replaced the province-specific notice set with a generic “not yet checked” warning. This omitted several provincial statutes that use the broad wording “live fish” rather than “live freshwater fish”. The app now shows the following provincial entry-permit rules on marine-only fish profiles:
+
+- Gauteng: section 81, Nature Conservation Ordinance 12 of 1983 — permit to import live fish into the Province.
+- Free State: section 28, Nature Conservation Ordinance 8 of 1969 — permit to import any live fish into the Province.
+- KwaZulu-Natal: section 151(1)(b), Nature Conservation Ordinance 15 of 1974 — permit to import live fish into the Province.
+- Mpumalanga: section 64, Nature Conservation Act 10 of 1998 — permit to import live fish into the Province.
+- North West (excluding the former Bophuthatswana area): section 81, Nature Conservation Ordinance 12 of 1983 — permit to import live fish into the Province.
+- Northern Cape: section 43(1), Nature Conservation Act 9 of 2009 — permit to import, export, transport or possess live fish, subject to the section 43(2)/section 55 Schedule 6 interaction already described above.
+- Western Cape: section 58(a), Nature and Environmental Conservation Ordinance 19 of 1974 — permit to import any live fish or fish spawn into the Province.
+- Limpopo: section 57 applies to aquatic biota, including marine fish; its transaction and movement rule remains on the profile.
+- Eastern Cape: section 109(a) applies to live indigenous fish and section 109(b) to endangered or protected fish. The profile therefore presents this as conditional on the marine species being indigenous to South Africa or having a protected/endangered designation, not as a blanket permit requirement for all exotic marine fish.
+
+These are provincial import/entry rules, not general home-keeping bans. The app keeps the national veterinary import permit and DFFE marine ornamental import permit separate. Municipal bylaws and exact species-specific protected/invasive schedule checks remain open and are explicitly labelled NOT YET CHECKED. The statutory wording “live fish” is not silently narrowed to freshwater fish; however, where a province's definition or geographic scope needs confirmation, the user-facing note must preserve that uncertainty.
+
+**Sources checked:** the provincial Acts/Ordinances listed in the source index above; the DFFE import and export authorisation page (updated 5 December 2025), which states that DFFE's Aquaculture Development and Freshwater Fisheries directorate issues permits for marine ornamentals intended for display and that a veterinary import permit is required under section 6 of the Animal Diseases Act. The 2013 DFFE aquaculture legal guide was used as corroboration for the provincial freshwater aquaculture permit framework, not as a substitute for the statutory text.
+
+**Implementation:** marine-only fish profiles now display the seven general provincial live-fish import provisions, Limpopo's aquatic-biota rule, the conditional Eastern Cape indigenous/protected-fish import rule, the Northern Cape possession rule, and the existing national/DFFE marine import requirements. The generic statement that provincial rules were wholly unchecked outside Limpopo has been removed. No province is described as having a blanket home-possession permit merely because it requires a permit to import live fish.
