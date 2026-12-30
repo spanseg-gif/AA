@@ -117,12 +117,11 @@ Eastern Cape Environmental Conservation Act 13 of 2003:
 
 ### Provincial permit-only plants retained
 
-These six records remain active because the reviewed laws impose provincial permit requirements rather than a confirmed nationwide possession ban. Each has an individual legal note in its plant profile.
+These five canonical records remain active because the reviewed laws impose provincial permit requirements rather than a confirmed nationwide possession ban. Each has an individual legal note in its plant profile. Synonym and form names are searchable aliases, not separate catalogue entries.
 
-- Eared Salvinia — *Salvinia auriculata* — `salvinia-auriculata` — Eastern Cape section 110 / Schedule 6 and Free State section 29 / Schedule 5 permits required for cultivation, possession and other listed activities.
-- Round-leaved Salvinia — *Salvinia rotundifolia* (synonym of *Salvinia auriculata*) — `salvinia-rotundifolia` — the same Eastern Cape and Free State permit requirements apply.
+- Eared Salvinia — *Salvinia auriculata* — `salvinia-auriculata` — Eastern Cape section 110 / Schedule 6 and Free State section 29 / Schedule 5 permits required for cultivation, possession and other listed activities; *Salvinia rotundifolia* / “Round-leaved Salvinia” is a searchable synonym, not a second entry.
 - Floating Watermoss — *Salvinia natans* — `salvinia-natans` — Eastern Cape section 110 / Schedule 6 permit required.
-- Cupped Salvinia — *Salvinia cucullata* — `salvinia-cucullata` — Eastern Cape section 110 / Schedule 6 permit required.
+- Cupped Salvinia — *Salvinia cucullata* — `salvinia-cucullata` — Eastern Cape section 110 / Schedule 6 permit required; the “Cupped Salvinia form” is an alias, not a second entry.
 - Oblong Salvinia — *Salvinia oblongifolia* — `salvinia-oblongifolia` — Eastern Cape section 110 / Schedule 6 permit required.
 - Giant Salvinia — *Salvinia molesta* — `salvinia-molesta` — Eastern Cape section 110 / Schedule 6, Gauteng, Mpumalanga, North West and Limpopo aquatic-growth schedules require provincial permits for listed activities.
 
