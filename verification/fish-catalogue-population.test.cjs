@@ -69,6 +69,14 @@ test('current CITES fish appendices match only the active Zebra Pleco record', (
   assert.ok(legalExclusions.includes('valid from **5 March 2026**'), 'CITES review must identify the current appendices version');
 });
 
+test('Ekurhuleni fish rules preserve the Public Health By-law and livestock-policy distinction', () => {
+  assert.ok(app.includes('The definition of pet does not list fish'), 'Ekurhuleni pet definition must not be treated as expressly including fish');
+  assert.ok(app.includes('A separate Ekurhuleni Policy for the Keeping of Livestock defines wild animal to exclude fish'), 'The livestock policy fish exclusion must be disclosed separately');
+  assert.ok(app.includes('The two municipal documents therefore leave the treatment of aquarium fish unclear'), 'Municipal interpretation must remain unresolved');
+  assert.ok(app.includes('Mark Ekurhuleni as NOT YET CHECKED'), 'Do not label aquarium fish permitted or prohibited without City confirmation');
+  assert.ok(legalExclusions.includes('Additional Ekurhuleni policy context — fish exclusion'), 'Legal register must preserve the separate policy context');
+});
+
 test('Northern Cape section 43 and Schedule 6 rules are applied to all active fish', () => {
   const schedule6Fish = [
     'Clarias batrachus','Ctenopharyngodon idella','Cyprinus carpio','Gambusia affinis',
