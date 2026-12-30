@@ -880,12 +880,12 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
 {"id":"stigmatogobius-sadanundio","commonName":"Knight goby","scientificName":"Stigmatogobius sadanundio","category":"Fish","subcategory":"Gobies","waterTypes":["Freshwater","Brackish"],"summary":"Knight goby, a small freshwater/brackish goby recorded from South and Southeast Asia to Fiji. It inhabits estuaries but is more often found in freshwater; aquarium sources report it may be more active in mildly brackish water, while successful hard alkaline freshwater maintenance is also documented.","caution":"Can reach about 9 cm standard length. It is territorial, especially around the bottom, and may eat small fish or nip long fins. A base around 75 × 30 cm is cited; provide soft sand, caves and hiding places. Salinity reports conflict: some sources recommend SG around 1.005, while others report good results in hard alkaline freshwater. Do not make brackish water an absolute requirement.","sourceUrl":"https://www.seriouslyfish.com/species/stigmatogobius-sadanundio", references: ["https://www.seriouslyfish.com/species/stigmatogobius-sadanundio"], researchNotes: ["Water types: freshwater and brackish; Pakistan, India, Bangladesh, Sri Lanka, Thailand, Cambodia, Malaysia, Singapore, Indonesia and Fiji.","Maximum 9 cm standard length; base 75 × 30 cm.","More often found in freshwater than brackish estuaries; aquarium sources disagree on salinity preference. Some recommend SG ~1.005; others report successful hard alkaline freshwater.","Soft sand, caves and crevices; territorial bottom-dweller, may eat small fish and nip slow/long fins.","Can be kept in groups with ample hiding places but conspecific territoriality remains.","Avoid pairing with other territorial bottom fish; choose hardy tankmates occupying different levels."], reviewedOn: '2026-12-19', "batch":15,"status":"Research candidate — not verified for stocking advice"},
 {"id":"dichotomyctere-ocellatus","commonName":"Figure-eight puffer","scientificName":"Dichotomyctere ocellatus","category":"Fish","subcategory":"Puffers","waterTypes":["Freshwater","Brackish"],"aliases":["Tetraodon biocellatus"],"summary":"Figure-eight puffer, a small freshwater/brackish puffer from Cambodia, Malaysia and Indonesia. It occurs in rivers and coastal waters, most often in freshwater but also frequently in brackish conditions; it is not a marine puffer.","caution":"Reaches about 8 cm standard length and needs a mature, clean aquarium (base around 75 × 30 cm). It is sensitive to deteriorating water quality and nips fins of slow or long-finned fish. Single specimens usually live longer in captivity than groups. It eats shellfish, snails, worms and other invertebrates; provide hard-shelled foods to wear down continuously growing teeth. Some aquarium sources report longer lifespan around SG 1.005, but freshwater maintenance is also possible.","sourceUrl":"https://www.seriouslyfish.com/species/dichotomyctere-ocellatus/", references: ["https://www.seriouslyfish.com/species/dichotomyctere-ocellatus/"], researchNotes: ["Water types: freshwater and brackish; Cambodia, Malaysia and Indonesia; rivers and coastal waters.","Maximum 80 mm standard length; base 75 × 30 cm; 22–26 °C, pH 6.5–7.5, hardness 5–12 dGH.","Most often freshwater but frequent brackish occurrence; can be maintained in freshwater, though SG ~1.005 is reported to improve longevity in captivity.","Active puffer; sandy substrate, plants, roots, branches and open swimming space; very sensitive to poor water quality.","Diet includes shellfish, snails, worms and frozen/live invertebrates; hard foods help wear down teeth.","Fin-nips slow/long-finned fish; single fish often outlive groups. Former trade name Tetraodon biocellatus."], reviewedOn: '2026-12-19', "batch":15,"status":"Research candidate — not verified for stocking advice"},
 {"id":"gobioides-broussonnetii","commonName":"Violet goby (dragon goby)","scientificName":"Gobioides broussonnetii","category":"Fish","subcategory":"Gobies","waterTypes":["Brackish","Marine"],"summary":"Violet goby or dragon goby, a large eel-like goby from estuaries and coastal rivers around the southern United States, Central America, Caribbean and northeastern South America. It is often found over muddy substrates and may also enter freshwater and offshore waters near estuaries.","caution":"Can reach 62.5 cm standard length; even a 120 × 60 cm aquarium may be inadequate for a full-grown specimen. Seriously Fish recommends brackish water at least one-quarter marine strength, preferably SG 1.005–1.015. It is peaceful but not suitable for a general community tank; it is easily outcompeted for food and can be territorial toward conspecifics. Feed a varied diet including vegetable matter as well as live/frozen foods.","sourceUrl":"https://www.seriouslyfish.com/species/gobioides-broussonnetii/", references: ["https://www.seriouslyfish.com/species/gobioides-broussonnetii/"], researchNotes: ["Water types: brackish primary; records in estuaries, freshwater and open water off estuaries. Range southern USA, Central America, Caribbean and NE South America.","Maximum 62.5 cm standard length; Seriously Fish says 120 × 60 cm is a minimum but may still be inadequate for a full adult.","Estuarine, muddy substrates; burrowing and benthic feeding.","Brackish water at least 1/4 marine strength, preferably SG 1.005–1.015; high oxygen and clean water required.","Peaceful but not a general community fish; easily outcompeted at feeding time and somewhat belligerent toward conspecifics.","Diet: frozen/live bloodworm, brine shrimp, tubifex plus algae wafers, nori or spirulina; vegetable matter essential long term."], reviewedOn: '2026-12-19', "batch":15,"status":"Research candidate — not verified for stocking advice"},
-{"id":"lysmata-amboinensis","commonName":"Pacific cleaner shrimp","scientificName":"Lysmata amboinensis","category":"Crustaceans","subcategory":"Cleaner shrimp","waterTypes":["Marine"],"aliases":["Skunk cleaner shrimp","Scarlet cleaner shrimp"],"summary":"Indo-Pacific reef shrimp that establishes cleaning stations and removes ectoparasites and dead tissue from visiting fishes; a commonly traded marine ornamental.","caution":"Cleaner behaviour does not guarantee parasite control or replace fish quarantine. Most aquarium-traded specimens have historically been wild collected; verify sourcing and compatibility with predatory fish.","sourceUrl":"https://www.aquariumofpacific.org/onlinelearningcenter/species/pacific_cleaner_shrimp","batch":15,"status":"Research candidate — not verified for stocking advice"},
-{"id":"lysmata-debelius","commonName":"Fire / blood shrimp","scientificName":"Lysmata debelius","category":"Crustaceans","subcategory":"Other marine shrimp","waterTypes":["Marine"],"aliases":["Blood red fire shrimp"],"summary":"Accepted Indo-Pacific marine shrimp species in the genus Lysmata; recognised in the ornamental trade as a strongly coloured reef-associated shrimp.","caution":"Taxonomic identity is supported by WoRMS, but detailed aquarium care, social behaviour, diet and collection pressure need dedicated species-level research. Do not infer identical behaviour to L. amboinensis.","sourceUrl":"https://www.marinespecies.org/aphia.php?id=515365&p=taxdetails","batch":15,"status":"Research candidate — not verified for stocking advice"},
-{"id":"stenopus-hispidus","commonName":"Banded coral shrimp","scientificName":"Stenopus hispidus","category":"Crustaceans","subcategory":"Other marine shrimp","waterTypes":["Marine"],"aliases":["Banded boxing shrimp","Banded cleaner shrimp"],"summary":"Accepted marine stenopodidean shrimp found on reef-associated hard bottoms; known for conspicuous banding and cleaning-station behaviour.","caution":"Can be territorial and aggressive toward other shrimp, especially in confined aquaria. Do not assume it is compatible with small ornamental shrimp or peaceful group housing.","sourceUrl":"https://www.marinespecies.org/aphia.php?id=210370&p=taxdetails","batch":15,"status":"Research candidate — not verified for stocking advice"},
+{"id":"lysmata-amboinensis","commonName":"Pacific cleaner shrimp","scientificName":"Lysmata amboinensis","category":"Crustaceans","subcategory":"Cleaner shrimp","waterTypes":["Marine"],"aliases":['Skunk cleaner shrimp', 'Scarlet cleaner shrimp'],"summary":"Indo-Pacific reef shrimp that establishes cleaning stations and removes ectoparasites and dead tissue from visiting fishes; a commonly traded marine ornamental.","caution":"Cleaner behaviour does not guarantee parasite control or replace fish quarantine. Most aquarium-traded specimens have historically been wild collected; verify sourcing and compatibility with predatory fish.","sourceUrl":"https://www.aquariumofpacific.org/onlinelearningcenter/species/pacific_cleaner_shrimp","batch":15,"status":"Research candidate — not verified for stocking advice"},
+{"id":"lysmata-debelius","commonName":"Fire / blood shrimp","scientificName":"Lysmata debelius","category":"Crustaceans","subcategory":"Other marine shrimp","waterTypes":["Marine"],"aliases":['Blood red fire shrimp', 'Blood-red fire shrimp'],"summary":"Accepted Indo-Pacific marine shrimp species in the genus Lysmata; recognised in the ornamental trade as a strongly coloured reef-associated shrimp.","caution":"Taxonomic identity is supported by WoRMS, but detailed aquarium care, social behaviour, diet and collection pressure need dedicated species-level research. Do not infer identical behaviour to L. amboinensis.","sourceUrl":"https://www.marinespecies.org/aphia.php?id=515365&p=taxdetails","batch":15,"status":"Research candidate — not verified for stocking advice"},
+{"id":"stenopus-hispidus","commonName":"Banded coral shrimp","scientificName":"Stenopus hispidus","category":"Crustaceans","subcategory":'Boxer shrimp',"waterTypes":["Marine"],"aliases":["Banded boxing shrimp","Banded cleaner shrimp"],"summary":"Accepted marine stenopodidean shrimp found on reef-associated hard bottoms; known for conspicuous banding and cleaning-station behaviour.","caution":"Can be territorial and aggressive toward other shrimp, especially in confined aquaria. Do not assume it is compatible with small ornamental shrimp or peaceful group housing.","sourceUrl":"https://www.marinespecies.org/aphia.php?id=210370&p=taxdetails","batch":15,"status":"Research candidate — not verified for stocking advice"},
 {"id":"thor-amboinensis","commonName":"Sexy shrimp","scientificName":"Thor amboinensis","category":"Crustaceans","subcategory":"Other marine shrimp","waterTypes":["Marine"],"summary":"Tiny marine shrimp often associated with corals and anemones; known for its characteristic raised-tail swaying behaviour and captive breeding at public aquaria.","caution":"Small size makes it vulnerable to predation and strong-flow intakes. Host associations and safe coral/anemone pairings need species- and system-specific evidence.","sourceUrl":"https://www.aquariumofpacific.org/exhibits/coralreefs/coral_animals","batch":15,"status":"Research candidate — not verified for stocking advice"},
-{"id":"lysmata-wurdemanni","commonName":"Peppermint shrimp","scientificName":"Lysmata wurdemanni","category":"Crustaceans","subcategory":"Other marine shrimp","waterTypes":["Marine"],"aliases":["Hippolyte wurdemanni","Hippolysmata wurdemanni"],"summary":"Accepted western Atlantic Lysmata species; the name peppermint shrimp is also applied loosely to other similar Lysmata species in the aquarium trade.","caution":"Verify species identity: the peppermint-shrimp trade includes a species complex and lookalikes. Aiptasia consumption is not guaranteed and feeding behaviour varies; do not promise pest control.","sourceUrl":"https://www.marinespecies.org/aphia.php?id=158365&p=taxdetails","batch":15,"status":"Research candidate — not verified for stocking advice"},
-{"id":"ancylocaris-brevicarpalis","commonName":"Eggshell shrimp","scientificName":"Ancylocaris brevicarpalis","category":"Crustaceans","subcategory":"Other marine shrimp","waterTypes":["Marine"],"aliases":["Periclimenes brevicarpalis","Periclimenes hermitensis"],"summary":"Marine palaemonid shrimp with an accepted current combination Ancylocaris brevicarpalis; older aquarium and taxonomic references may use Periclimenes brevicarpalis.","caution":"Host association, adult size, diet and reef compatibility require focused research. Keep the older combination as a searchable synonym, not a duplicate species record.","sourceUrl":"https://www.marinespecies.org/aphia.php?id=210601&p=taxdetails","batch":15,"status":"Research candidate — not verified for stocking advice"},
+{"id":"lysmata-wurdemanni","commonName":"Peppermint shrimp","scientificName":"Lysmata wurdemanni","category":"Crustaceans","subcategory":'Peppermint shrimp',"waterTypes":["Marine"],"aliases":["Hippolyte wurdemanni","Hippolysmata wurdemanni"],"summary":"Accepted western Atlantic Lysmata species; the name peppermint shrimp is also applied loosely to other similar Lysmata species in the aquarium trade.","caution":"Verify species identity: the peppermint-shrimp trade includes a species complex and lookalikes. Aiptasia consumption is not guaranteed and feeding behaviour varies; do not promise pest control.","sourceUrl":"https://www.marinespecies.org/aphia.php?id=158365&p=taxdetails","batch":15,"status":"Research candidate — not verified for stocking advice"},
+{"id":"ancylocaris-brevicarpalis","commonName":"Eggshell shrimp","scientificName":"Ancylocaris brevicarpalis","category":"Crustaceans","subcategory":"Other marine shrimp","waterTypes":["Marine"],"aliases":['Periclimenes brevicarpalis', 'Periclimenes hermitensis', 'Palaemonella aberrans', 'Palaemonella amboinensis', 'Harpilius latirostris', 'Ancylocaris hermitensis', 'Periclimenes potina', 'Anemone shrimp', 'Glass anemone shrimp', 'White-patched anemone shrimp'],"summary":"Marine palaemonid shrimp with an accepted current combination Ancylocaris brevicarpalis; older aquarium and taxonomic references may use Periclimenes brevicarpalis.","caution":"Host association, adult size, diet and reef compatibility require focused research. Keep the older combination as a searchable synonym, not a duplicate species record.","sourceUrl":"https://www.marinespecies.org/aphia.php?id=210601&p=taxdetails","batch":15,"status":"Research candidate — not verified for stocking advice"},
 {
   id: "amatolacypris-trevelyani",
   commonName: "Border barb",
@@ -1474,9 +1474,9 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   commonName: 'Anemone porcelain crab',
   scientificName: 'Neopetrolisthes maculatus',
   category: 'Crustaceans',
-  subcategory: 'Marine crabs',
+  subcategory: 'Porcelain crabs',
   waterTypes: ['Marine'],
-  aliases: ['Spotted porcelain crab', 'Anemone crab'],
+  aliases: ['Spotted porcelain crab', 'Anemone crab', 'Neopetrolisthes ohshimai', 'Porcelain anemone crab', 'Spotted anemone crab'],
   summary: 'Porcelain crab that lives on or around large sea anemones and filter-feeds by sweeping suspended particles from the water.',
   caution: 'Host-anemone association and territorial behaviour are important. A source reports a single pair per host; do not assume it can be maintained as a free-living scavenger or in groups.',
   sourceUrl: 'https://museum.wa.gov.au/explore/blogs/andrew-hosie/creature-feature-neopetrolisthes-maculatus/index.html',
@@ -1658,7 +1658,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
     commonName: 'Blue boxer shrimp',
     scientificName: 'Stenopus tenuirostris',
     category: 'Crustaceans',
-    subcategory: 'Other marine shrimp',
+    subcategory: 'Boxer shrimp',
     waterTypes: ['Marine'],
     aliases: ['Blue-banded boxer shrimp', 'Blue-banded coral shrimp'],
     summary: 'Small Indo-Pacific boxer shrimp with distinctive blue-violet colouring and banded markings; a less frequently encountered relative of the banded coral shrimp.',
@@ -1687,7 +1687,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   commonName: 'Golden coral shrimp',
   scientificName: 'Stenopus scutellatus',
   category: 'Crustaceans',
-  subcategory: 'Other marine shrimp',
+  subcategory: 'Boxer shrimp',
   waterTypes: ['Marine'],
   aliases: ['Yellowbanded coral shrimp', 'Caribbean boxer shrimp'],
   summary: 'Small western Atlantic cleaner shrimp that shelters in reef crevices and advertises cleaning services with long antennae.',
@@ -1731,7 +1731,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
     commonName: 'Ghost boxer shrimp',
     scientificName: 'Stenopus pyrsonotus',
     category: 'Crustaceans',
-    subcategory: 'Other marine shrimp',
+    subcategory: 'Boxer shrimp',
     waterTypes: ['Marine'],
     aliases: ['Ghost boxing shrimp', 'Cave shrimp'],
     summary: 'Shy Indo-West Pacific boxer shrimp with pale arms, usually found in deeper reef caves and rock crevices; occasionally encountered in the aquarium trade.',
@@ -1745,7 +1745,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
     commonName: 'Yellow-banded coral shrimp',
     scientificName: 'Stenopus cyanoscelis',
     category: 'Crustaceans',
-    subcategory: 'Other marine shrimp',
+    subcategory: 'Boxer shrimp',
     waterTypes: ['Marine'],
     aliases: ['Blue-leg gold-banded coral shrimp', 'Yellow banded boxer shrimp'],
     summary: 'Small, shy Indo-West Pacific boxer shrimp that shelters in caves and deeper rock crevices; occasionally seen in the aquarium trade.',
@@ -1783,57 +1783,22 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
     status: 'Research candidate — not verified for stocking advice'
   },
 
-  {
-    id: 'lysmata-amboinensis', commonName: "Skunk cleaner shrimp", scientificName: 'Lysmata amboinensis',
-    category: 'Crustaceans', subcategory: "Cleaner shrimp", waterTypes: ['Marine'],
-    aliases: ["Indo-Pacific cleaner shrimp","White-striped cleaner shrimp"], summary: "Indo-Pacific cleaner shrimp known for cleaning-station behaviour and commonly kept in marine aquaria.", caution: "Cleaning behaviour varies and does not replace quarantine or disease treatment. Verify compatibility with predatory fish and avoid abrupt water changes.",
-    sourceUrl: "https://onlinelibrary.wiley.com/doi/10.1002/9781119169147.ch22a", batch: 63, references: ["https://onlinelibrary.wiley.com/doi/10.1002/9781119169147.ch22a"],
-    researchNotes: ['Pre-add screen compared this taxon against the AA exclusion register, MLRA Annexure 9, NEMBA 2020 List 10 and current CITES/TOPS taxon schedules. No exact listed-taxon match was identified. This is not legal clearance for collection, import, possession, trade or transport.'],
-    reviewedOn: '2026-12-30', status: 'Research candidate — not verified for stocking advice'
-  },
-  {
-    id: 'lysmata-debelius', commonName: "Blood-red fire shrimp", scientificName: 'Lysmata debelius',
-    category: 'Crustaceans', subcategory: "Cleaner shrimp", waterTypes: ['Marine'],
-    aliases: ["Fire shrimp","Scarlet cleaner shrimp","Blood shrimp"], summary: "Bright red Indo-Pacific cleaner shrimp widely traded for marine aquaria.", caution: "Cleaner behaviour is not guaranteed. Provide hiding places and suitable meaty foods; do not assume all Lysmata species share identical social requirements.",
-    sourceUrl: "https://onlinelibrary.wiley.com/doi/10.1002/9781119169147.ch22a", batch: 63, references: ["https://onlinelibrary.wiley.com/doi/10.1002/9781119169147.ch22a"],
-    researchNotes: ['Pre-add screen compared this taxon against the AA exclusion register, MLRA Annexure 9, NEMBA 2020 List 10 and current CITES/TOPS taxon schedules. No exact listed-taxon match was identified. This is not legal clearance for collection, import, possession, trade or transport.'],
-    reviewedOn: '2026-12-30', status: 'Research candidate — not verified for stocking advice'
-  },
-  {
-    id: 'stenopus-hispidus', commonName: "Banded coral shrimp", scientificName: 'Stenopus hispidus',
-    category: 'Crustaceans', subcategory: "Boxer shrimp", waterTypes: ['Marine'],
-    aliases: ["Banded boxer shrimp","Coral banded shrimp","Barber-pole shrimp"], summary: "Tropical marine shrimp with red-and-white bands and enlarged front claws; a common ornamental species.", caution: "Can be territorial and may attack other shrimp or small crustaceans. Do not promise reliable fish-cleaning behaviour or universal compatibility.",
-    sourceUrl: "https://reefbuilders.com/2014/10/13/stenopus-hispidus-a-look-at-a-popular-boxer-shrimp/", batch: 63, references: ["https://reefbuilders.com/2014/10/13/stenopus-hispidus-a-look-at-a-popular-boxer-shrimp/"],
-    researchNotes: ['Pre-add screen compared this taxon against the AA exclusion register, MLRA Annexure 9, NEMBA 2020 List 10 and current CITES/TOPS taxon schedules. No exact listed-taxon match was identified. This is not legal clearance for collection, import, possession, trade or transport.'],
-    reviewedOn: '2026-12-30', status: 'Research candidate — not verified for stocking advice'
-  },
-  {
-    id: 'thor-amboinensis', commonName: "Sexy shrimp", scientificName: 'Thor amboinensis',
-    category: 'Crustaceans', subcategory: "Other marine shrimp", waterTypes: ['Marine'],
-    aliases: ["Squat anemone shrimp","Dancing shrimp"], summary: "Very small marine shrimp associated with anemones, corals and other sessile invertebrates; often kept in groups in suitable systems.", caution: "Small size makes it vulnerable to predation. Provide suitable host structure and avoid animals that readily eat small shrimp.",
-    sourceUrl: "https://www.tropicalmarinecentre.com/de/downloads/files/instructions/The%20Next%20Wave%2060/NW_60_85_INSTRUCTION_WEB_V07.pdf", batch: 63, references: ["https://www.tropicalmarinecentre.com/de/downloads/files/instructions/The%20Next%20Wave%2060/NW_60_85_INSTRUCTION_WEB_V07.pdf"],
-    researchNotes: ['Pre-add screen compared this taxon against the AA exclusion register, MLRA Annexure 9, NEMBA 2020 List 10 and current CITES/TOPS taxon schedules. No exact listed-taxon match was identified. This is not legal clearance for collection, import, possession, trade or transport.'],
-    reviewedOn: '2026-12-30', status: 'Research candidate — not verified for stocking advice'
-  },
-  {
-    id: 'periclimenes-brevicarpalis', commonName: "Anemone shrimp", scientificName: 'Periclimenes brevicarpalis',
-    category: 'Crustaceans', subcategory: "Other marine shrimp", waterTypes: ['Marine'],
-    aliases: ["Glass anemone shrimp","White-patched anemone shrimp"], summary: "Small commensal shrimp associated with sea anemones and other reef invertebrates; recognised in the marine ornamental trade.", caution: "Host association is important. Do not assume any anemone is suitable or that this shrimp can be maintained as a free-living cleaner.",
-    sourceUrl: "https://cdn.marinelife.com/en/reef-cleaners/shrimp/", batch: 63, references: ["https://cdn.marinelife.com/en/reef-cleaners/shrimp/"],
-    researchNotes: ['Pre-add screen compared this taxon against the AA exclusion register, MLRA Annexure 9, NEMBA 2020 List 10 and current CITES/TOPS taxon schedules. No exact listed-taxon match was identified. This is not legal clearance for collection, import, possession, trade or transport.'],
-    reviewedOn: '2026-12-30', status: 'Research candidate — not verified for stocking advice'
-  },
+  
+  
+  
+  
+  
   {
     id: 'gnathophyllum-americanum', commonName: "Bumblebee shrimp", scientificName: 'Gnathophyllum americanum',
-    category: 'Crustaceans', subcategory: "Other marine shrimp", waterTypes: ['Marine'],
+    category: 'Crustaceans', subcategory: 'Other marine shrimp', waterTypes: ['Marine'],
     aliases: ["Striped bumblebee shrimp"], summary: "Small marine shrimp included in specialist marine-aquarium invertebrate selections.", caution: "Species-specific long-term diet and captive-care evidence is limited. Do not assign generic cleaner-shrimp feeding or reef-safety claims.",
     sourceUrl: "https://www.tropicalmarinecentre.com/de/downloads/files/instructions/The%20Next%20Wave%2060/NW_60_85_INSTRUCTION_WEB_V07.pdf", batch: 63, references: ["https://www.tropicalmarinecentre.com/de/downloads/files/instructions/The%20Next%20Wave%2060/NW_60_85_INSTRUCTION_WEB_V07.pdf"],
     researchNotes: ['Pre-add screen compared this taxon against the AA exclusion register, MLRA Annexure 9, NEMBA 2020 List 10 and current CITES/TOPS taxon schedules. No exact listed-taxon match was identified. This is not legal clearance for collection, import, possession, trade or transport.'],
     reviewedOn: '2026-12-30', status: 'Research candidate — not verified for stocking advice'
   },
   {
-    id: 'urocaridella-antonbruunii', commonName: "Hinge-beak shrimp", scientificName: 'Urocaridella antonbruunii',
-    category: 'Crustaceans', subcategory: "Other marine shrimp", waterTypes: ['Marine'],
+    id: 'urocaridella-antonbruunii', commonName: 'Bruun\'s cleaner shrimp', scientificName: 'Urocaridella antonbruunii',
+    category: 'Crustaceans', subcategory: 'Cleaner shrimp', waterTypes: ['Marine'],
     aliases: ["Glass shrimp"], summary: "Small commensal marine shrimp associated with reef invertebrates and encountered in specialist ornamental selections.", caution: "Exact host association and species-level aquarium husbandry require further verification; do not copy care data from unrelated Urocaridella species.",
     sourceUrl: "https://www.tropicalmarinecentre.com/de/downloads/files/instructions/The%20Next%20Wave%2060/NW_60_85_INSTRUCTION_WEB_V07.pdf", batch: 63, references: ["https://www.tropicalmarinecentre.com/de/downloads/files/instructions/The%20Next%20Wave%2060/NW_60_85_INSTRUCTION_WEB_V07.pdf"],
     researchNotes: ['Pre-add screen compared this taxon against the AA exclusion register, MLRA Annexure 9, NEMBA 2020 List 10 and current CITES/TOPS taxon schedules. No exact listed-taxon match was identified. This is not legal clearance for collection, import, possession, trade or transport.'],
@@ -1841,68 +1806,40 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   },
   {
     id: 'alpheus-armatus', commonName: "Anemone pistol shrimp", scientificName: 'Alpheus armatus',
-    category: 'Crustaceans', subcategory: "Pistol shrimp", waterTypes: ['Marine'],
+    category: 'Crustaceans', subcategory: 'Pistol shrimp', waterTypes: ['Marine'],
     aliases: ["Curlycue pistol shrimp"], summary: "Western Atlantic snapping shrimp associated with the curlycue sea anemone Bartholomea annulata.", caution: "Its anemone association is species-specific. Do not assume it will pair with an arbitrary goby or thrive without its documented host relationship.",
     sourceUrl: "https://www.liveaquaria.com/blogs/stocking-your-aquarium/marine-shrimps-an-introduction", batch: 63, references: ["https://www.liveaquaria.com/blogs/stocking-your-aquarium/marine-shrimps-an-introduction"],
     researchNotes: ['Pre-add screen compared this taxon against the AA exclusion register, MLRA Annexure 9, NEMBA 2020 List 10 and current CITES/TOPS taxon schedules. No exact listed-taxon match was identified. This is not legal clearance for collection, import, possession, trade or transport.'],
     reviewedOn: '2026-12-30', status: 'Research candidate — not verified for stocking advice'
   },
   {
-    id: 'alpheus-soror', commonName: "Clown pistol shrimp", scientificName: 'Alpheus soror',
-    category: 'Crustaceans', subcategory: "Pistol shrimp", waterTypes: ['Marine'],
+    id: 'alpheus-soror', commonName: 'Bullseye pistol shrimp', scientificName: 'Alpheus soror',
+    category: 'Crustaceans', subcategory: 'Pistol shrimp', waterTypes: ['Marine'],
     aliases: ["Bullseye snapping shrimp"], summary: "Marine snapping shrimp recognised in specialist aquarium references as an ornamental Alpheus species.", caution: "Species-specific host and feeding requirements need further study. Do not label it a goby partner without evidence for the exact pairing.",
     sourceUrl: "https://www.saltcorner.com/AquariumLibrary/browsegroupspecies.php?GroupID=151&filter=0", batch: 63, references: ["https://www.saltcorner.com/AquariumLibrary/browsegroupspecies.php?GroupID=151&filter=0"],
     researchNotes: ['Pre-add screen compared this taxon against the AA exclusion register, MLRA Annexure 9, NEMBA 2020 List 10 and current CITES/TOPS taxon schedules. No exact listed-taxon match was identified. This is not legal clearance for collection, import, possession, trade or transport.'],
     reviewedOn: '2026-12-30', status: 'Research candidate — not verified for stocking advice'
   },
+  
+  
   {
-    id: 'alpheus-rubromaculatus', commonName: "Red-spotted snapping shrimp", scientificName: 'Alpheus rubromaculatus',
-    category: 'Crustaceans', subcategory: "Pistol shrimp", waterTypes: ['Marine'],
-    aliases: ["Red spotted pistol shrimp"], summary: "Marine snapping shrimp included among Alpheus species encountered in marine aquarium references.", caution: "Reliable species-specific captive-care evidence is limited. Confirm identity and do not infer a goby partnership from genus membership alone.",
-    sourceUrl: "https://www.saltcorner.com/AquariumLibrary/browsegroupspecies.php?GroupID=151&filter=0", batch: 63, references: ["https://www.saltcorner.com/AquariumLibrary/browsegroupspecies.php?GroupID=151&filter=0"],
-    researchNotes: ['Pre-add screen compared this taxon against the AA exclusion register, MLRA Annexure 9, NEMBA 2020 List 10 and current CITES/TOPS taxon schedules. No exact listed-taxon match was identified. This is not legal clearance for collection, import, possession, trade or transport.'],
-    reviewedOn: '2026-12-30', status: 'Research candidate — not verified for stocking advice'
-  },
-  {
-    id: 'alpheus-ochrostriatus', commonName: "Fine-striped snapping shrimp", scientificName: 'Alpheus ochrostriatus',
-    category: 'Crustaceans', subcategory: "Pistol shrimp", waterTypes: ['Marine'],
-    aliases: ["Fine striped pistol shrimp"], summary: "Marine snapping shrimp recorded in specialist aquarium references among Alpheus species.", caution: "Species-specific aquarium husbandry and symbiotic partners are not sufficiently established here; keep research-only until confirmed.",
-    sourceUrl: "https://www.saltcorner.com/AquariumLibrary/browsegroupspecies.php?GroupID=151&filter=0", batch: 63, references: ["https://www.saltcorner.com/AquariumLibrary/browsegroupspecies.php?GroupID=151&filter=0"],
-    researchNotes: ['Pre-add screen compared this taxon against the AA exclusion register, MLRA Annexure 9, NEMBA 2020 List 10 and current CITES/TOPS taxon schedules. No exact listed-taxon match was identified. This is not legal clearance for collection, import, possession, trade or transport.'],
-    reviewedOn: '2026-12-30', status: 'Research candidate — not verified for stocking advice'
-  },
-  {
-    id: 'alpheus-immaculatus', commonName: "Anemone pistol shrimp", scientificName: 'Alpheus immaculatus',
-    category: 'Crustaceans', subcategory: "Pistol shrimp", waterTypes: ['Marine'],
+    id: 'alpheus-immaculatus', commonName: 'Spotless snapping shrimp', scientificName: 'Alpheus immaculatus',
+    category: 'Crustaceans', subcategory: 'Pistol shrimp', waterTypes: ['Marine'],
     aliases: ["Immaculate snapping shrimp"], summary: "Marine snapping shrimp identified in specialist aquarium references as an anemone-associated Alpheus species.", caution: "Do not infer host requirements from Alpheus armatus; confirm the correct anemone association and captive diet before stocking guidance.",
     sourceUrl: "https://www.saltcorner.com/AquariumLibrary/browsegroupspecies.php?GroupID=151&filter=0", batch: 63, references: ["https://www.saltcorner.com/AquariumLibrary/browsegroupspecies.php?GroupID=151&filter=0"],
     researchNotes: ['Pre-add screen compared this taxon against the AA exclusion register, MLRA Annexure 9, NEMBA 2020 List 10 and current CITES/TOPS taxon schedules. No exact listed-taxon match was identified. This is not legal clearance for collection, import, possession, trade or transport.'],
     reviewedOn: '2026-12-30', status: 'Research candidate — not verified for stocking advice'
   },
-  {
-    id: 'neopetrolisthes-ohshimai', commonName: "Porcelain anemone crab", scientificName: 'Neopetrolisthes ohshimai',
-    category: 'Crustaceans', subcategory: "Porcelain crabs", waterTypes: ['Marine'],
-    aliases: ["Anemone porcelain crab","Spotted anemone crab"], summary: "Small filter-feeding porcelain crab that lives in close association with large sea anemones, often as a pair.", caution: "Host-anemone access is central to its natural history. It filter-feeds and consumes host mucus; do not treat it as a free-ranging scavenger.",
-    sourceUrl: "https://www.saltcorner.com/AquariumLibrary/browsespecies.php?CritterID=2714&filter=0", batch: 63, references: ["https://www.saltcorner.com/AquariumLibrary/browsespecies.php?CritterID=2714&filter=0"],
-    researchNotes: ['Pre-add screen compared this taxon against the AA exclusion register, MLRA Annexure 9, NEMBA 2020 List 10 and current CITES/TOPS taxon schedules. No exact listed-taxon match was identified. This is not legal clearance for collection, import, possession, trade or transport.'],
-    reviewedOn: '2026-12-30', status: 'Research candidate — not verified for stocking advice'
-  },
+  
   {
     id: 'petrolisthes-galathinus', commonName: "Spotted porcelain crab", scientificName: 'Petrolisthes galathinus',
-    category: 'Crustaceans', subcategory: "Porcelain crabs", waterTypes: ['Marine'],
+    category: 'Crustaceans', subcategory: 'Porcelain crabs', waterTypes: ['Marine'],
     aliases: ["Porcelain crab"], summary: "Small marine porcelain crab that filter-feeds by sweeping suspended food particles from the water.", caution: "Provide suitable suspended foods and stable rockwork. Do not assume every porcelain crab has the same host requirements as anemone-associated Neopetrolisthes.",
     sourceUrl: "https://reefs.com/magazine/aquarium-invertebrates-crabs-in-the-marine-aquarium/", batch: 63, references: ["https://reefs.com/magazine/aquarium-invertebrates-crabs-in-the-marine-aquarium/"],
     researchNotes: ['Pre-add screen compared this taxon against the AA exclusion register, MLRA Annexure 9, NEMBA 2020 List 10 and current CITES/TOPS taxon schedules. No exact listed-taxon match was identified. This is not legal clearance for collection, import, possession, trade or transport.'],
     reviewedOn: '2026-12-30', status: 'Research candidate — not verified for stocking advice'
   },
-  {
-    id: 'tetralia-nigrolineata', commonName: "Black-lined coral crab", scientificName: 'Tetralia nigrolineata',
-    category: 'Crustaceans', subcategory: "Coral crabs", waterTypes: ['Marine'],
-    aliases: ["Acropora coral crab"], summary: "Small coral-associated crab that lives among branching stony corals, particularly Acropora colonies.", caution: "Do not add as a standalone general-purpose crab. Its coral host association and the legal status of the host coral must be checked separately; hard corals are prohibited under MLRA Annexure 9.",
-    sourceUrl: "https://reefs.com/magazine/aquarium-invertebrates-crabs-in-the-marine-aquarium/", batch: 63, references: ["https://reefs.com/magazine/aquarium-invertebrates-crabs-in-the-marine-aquarium/"],
-    researchNotes: ['Pre-add screen compared this taxon against the AA exclusion register, MLRA Annexure 9, NEMBA 2020 List 10 and current CITES/TOPS taxon schedules. No exact listed-taxon match was identified. This is not legal clearance for collection, import, possession, trade or transport.'],
-    reviewedOn: '2026-12-30', status: 'Research candidate — not verified for stocking advice'
-  }
+  
   {
     id: 'za-marine-turbo-fluctuosus', commonName: "Mexican turbo snail", scientificName: 'Turbo fluctuosus',
     category: 'Snails and molluscs', subcategory: "Grazing snails", waterTypes: ['Marine'],
