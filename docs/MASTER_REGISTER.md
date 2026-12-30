@@ -2272,3 +2272,13 @@ Catalogue entries 151–180 have undergone an initial Feeding evidence inventory
 - Section 14(1) concerns “wild animals”; the Ordinance's definition excludes species whose habitat is outside South Africa, so it does not appear to govern the exotic axolotl.
 - Provincial result: import permit needed; no separate section 19 captivity permit identified for an axolotl already lawfully in the province. This does not clear NEMBA, lawful source, municipal rules or later Gazette changes. Overall home keeping remains NOT CHECKED YET pending those separate checks.
 - Full analysis: docs/SA_AQUARIUM_LEGAL_EXCLUSIONS.md, “Free State — axolotl provincial permit distinction clarified”.
+
+
+## Aquarium-only legal audit boundary and stopping point — 30 December 2026
+
+- Scope is now explicitly limited to aquarium fish, aquarium invertebrates (shrimp, crayfish, crabs, snails and other molluscs), and aquatic plants. Amphibians, spiders and other non-aquarium animals are excluded from the remaining audit and must not delay additions.
+- Latest public-source recheck found no later amendment to MLRA Regulations 24 or 55 in the DFFE material reviewed. Regulation 24(1)(a) retains broad aquarium-fish permit wording; applicability to ordinary retail/captive-bred marine fish remains NOT CHECKED YET pending DFFE interpretation. Regulation 55(1) retains broad marine-invertebrate possession wording; private aquarium permit route remains NOT CHECKED YET.
+- Marine ornamental imports for aquarium display require DFFE Fisheries Management import authorisation, including hobbyist aquaria; this does not by itself settle home possession or domestic sale.
+- Public-source work is stopped at the current evidence limit. Outstanding aquarium-only blockers: Buffalo City PN 93/2000 actual text; written municipal classification answers (Mangaung, Nelson Mandela Bay, Buffalo City and Ekurhuleni); Free State Regulation 12 incorporated freshwater-fish list; Limpopo section 57(1)(c) species list; Mpumalanga Schedule 6 crustacean interpretation; DFFE interpretations of MLRA Regulations 24(1)(a) and 55(1).
+- Resume catalogue additions now, screening every batch against prohibited/excluded lists before insertion. Keep unresolved taxa on hold; do not delay unrelated aquarium additions for amphibian/spider checks.
+- Full details and sources: docs/SA_AQUARIUM_LEGAL_EXCLUSIONS.md, “Aquarium-only legal audit boundary and final public-source recheck”.
