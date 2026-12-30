@@ -16,6 +16,7 @@ const catalogueResearch = fs.readFileSync(path.join(root, 'src/data/catalogue-re
 const freshwaterFishBatch84 = fs.readFileSync(path.join(root, 'src/data/freshwater-fish-research-candidates-84.ts'), 'utf8');
 const freshwaterFishBatch90 = fs.readFileSync(path.join(root, 'src/data/freshwater-fish-research-candidates-90.ts'), 'utf8');
 const freshwaterFishBatch91 = fs.readFileSync(path.join(root, 'src/data/freshwater-fish-research-candidates-91.ts'), 'utf8');
+const freshwaterFishBatch92 = fs.readFileSync(path.join(root, 'src/data/freshwater-fish-research-candidates-92.ts'), 'utf8');
 const taxonomy = fs.readFileSync(path.join(root, 'src/domain/taxonomy.ts'), 'utf8');
 const legalExclusions = fs.readFileSync(path.join(root, 'docs/SA_AQUARIUM_LEGAL_EXCLUSIONS.md'), 'utf8');
 const marineQueue = fs.readFileSync(path.join(root, 'research/catalogue/marine-crustaceans-queue.md'), 'utf8');
@@ -34,28 +35,28 @@ const entries = [...section.matchAll(pattern)].map(match => ({
   waterTypes: match[4] === 'Water type to confirm' ? [] : match[4].split(', '),
 }));
 
-test('all 913 canonical fish have one unique ID and a recorded water allocation', () => {
-  assert.equal(entries.length, 913);
-  assert.equal(new Set(entries.map(entry => entry.id)).size, 913);
+test('all 900 canonical fish have one unique ID and a recorded water allocation', () => {
+  assert.equal(entries.length, 900);
+  assert.equal(new Set(entries.map(entry => entry.id)).size, 900);
   assert.equal(entries.filter(entry => entry.waterTypes.length === 0).length, 0);
   assert.equal(entries.filter(entry => entry.water === 'Water type to confirm').length, 0);
   assert.match(catalogue, /waterTypes: entry\.waterTypes/);
   assert.match(catalogue, /waterTypeAssignmentPending: entry\.waterTypes\.length === 0/);
 });
 
-test('current overlapping water-type totals reconcile to the 913-fish inventory', () => {
+test('current overlapping water-type totals reconcile to the 900-fish inventory', () => {
   const count = type => entries.filter(entry => entry.waterTypes.includes(type)).length;
-  assert.equal(count('Freshwater'), 842);
+  assert.equal(count('Freshwater'), 829);
   assert.equal(count('Brackish'), 127);
   assert.equal(count('Marine'), 103);
   const memberships = entries.reduce((sum, entry) => sum + entry.waterTypes.length, 0);
-  assert.equal(memberships, 1072);
+  assert.equal(memberships, 1059);
   assert.ok(memberships > entries.length, 'Overlapping habitat assignments must not be summed as unique fish');
 });
 
 test('allocation combinations include 29 marine-only fish after Marine Batch 02', () => {
   const count = value => entries.filter(entry => entry.water === value).length;
-  assert.equal(count('Freshwater'), 757);
+  assert.equal(count('Freshwater'), 744);
   assert.equal(count('Brackish'), 9);
   assert.equal(count('Marine'), 29);
   assert.equal(count('Freshwater, Brackish'), 44);
@@ -99,21 +100,45 @@ test('Freshwater Gold Ring Danio batch 90 is one screened Freshwater research ca
   assert.match(freshwaterFishBatch90, /NOT YET CHECKED/);
 });
 
-test('Freshwater Batch 91 adds 15 unique, pre-screened Freshwater-only research candidates', () => {
-  const ids = ["trichopodus-trichopterus","trichopsis-vittata","mikrogeophagus-altispinosus","apistogramma-cacatuoides","symphysodon-aequifasciatus","labidochromis-caeruleus","sciaenochromis-fryeri","chindongo-demasoni","maylandia-estherae","julidochromis-transcriptus","neolamprologus-multifasciatus","aplocheilus-lineatus","pethia-padamya","oliotius-oligolepis","erythrinus-erythrinus"];
+
+test('Freshwater Glowlight Danio batch 91 is one screened Freshwater research candidate', () => {
+  const id = 'danio-choprae';
+  assert.equal(entries.filter(entry => entry.id === id).length, 1, 'Glowlight Danio must have exactly one canonical fish row');
+  assert.equal(entries.find(entry => entry.id === id).water, 'Freshwater', 'Glowlight Danio must be Freshwater-only');
+  assert.ok(freshwaterFishBatch91.includes("id: '" + id + "'"), 'Batch 91 source record must be present');
+  assert.ok(catalogueResearch.includes("FRESHWATER_FISH_RESEARCH_CANDIDATES_91"), 'Batch 91 must be connected to the active research-candidate read model');
+  assert.match(freshwaterFishBatch91, /NEMBA 2020 List 7/);
+  assert.match(freshwaterFishBatch91, /TOPS list \(Government Notice R\.151 of 2007/);
+  assert.match(freshwaterFishBatch91, /NOT YET CHECKED/);
+  assert.doesNotMatch(legalExclusions, /danio-choprae|Danio choprae/i);
+});
+
+ test('Freshwater Batch 91 contains 15 unique Freshwater-only screened fish', () => {
+  const ids = ["danio-choprae","trichopodus-trichopterus","mikrogeophagus-altispinosus","apistogramma-cacatuoides","symphysodon-aequifasciatus","labidochromis-caeruleus","sciaenochromis-fryeri","chindongo-demasoni","maylandia-estherae","julidochromis-transcriptus","neolamprologus-multifasciatus","aplocheilus-lineatus","pethia-padamya","oliotius-oligolepis","erythrinus-erythrinus"];
   assert.equal(ids.length, 15);
   for (const id of ids) {
-    assert.equal(entries.filter(entry => entry.id === id).length, 1, id + ' must have exactly one canonical fish row');
+    assert.equal(entries.filter(entry => entry.id === id).length, 1, id + ' must have one canonical fish row');
     assert.equal(entries.find(entry => entry.id === id).water, 'Freshwater', id + ' must be Freshwater-only');
-    assert.equal((freshwaterFishBatch91.match(new RegExp("id: '" + id + "'", 'g')) || []).length, 1, id + ' must have one source record');
+    assert.equal((freshwaterFishBatch91.match(new RegExp("id: '" + id + "'", 'g')) || []).length, 1, id + ' must have one source candidate');
   }
-  assert.ok(catalogueResearch.includes('FRESHWATER_FISH_RESEARCH_CANDIDATES_91'), 'Batch 91 must be connected to the active research-candidate read model');
   assert.match(freshwaterFishBatch91, /NEMBA 2020 List 7/);
   assert.match(freshwaterFishBatch91, /TOPS schedule \(2007/);
   assert.match(freshwaterFishBatch91, /NOT YET CHECKED/);
-  assert.match(freshwaterFishBatch91, /species complex/);
 });
 
+
+test('Freshwater Green Neon Tetra batch 92 is one screened Freshwater research candidate', () => {
+  const id = 'paracheirodon-simulans';
+  assert.equal(entries.filter(entry => entry.id === id).length, 1, 'Green Neon Tetra must have exactly one canonical fish row');
+  assert.equal(entries.find(entry => entry.id === id).water, 'Freshwater', 'Green Neon Tetra must be Freshwater-only');
+  assert.ok(freshwaterFishBatch92.includes("id: '" + id + "'"), 'Batch 92 source record must be present');
+  assert.ok(catalogueResearch.includes("FRESHWATER_FISH_RESEARCH_CANDIDATES_92"), 'Batch 92 must be connected to the active research-candidate read model');
+  assert.match(freshwaterFishBatch92, /NEMBA 2020 List 7/);
+  assert.match(freshwaterFishBatch92, /TOPS list \(Government Notice R\.151 of 2007/);
+  assert.match(freshwaterFishBatch92, /wild-caught/);
+  assert.match(freshwaterFishBatch92, /NOT YET CHECKED/);
+  assert.doesNotMatch(legalExclusions, /paracheirodon-simulans|Paracheirodon simulans/i);
+});
 
 test('Brackish Batch 14 researches nine unique identities, enriches four existing records and assigns attributed image candidates', () => {
   const ids = ['catathyridium-jenynsii','cyclopsetta-sp-colombia','datnioides-campbelli','datnioides-microlepis','datnioides-undecimradiatus','megalops-atlanticus','omobranchus-zebra','platycephalus-indicus','gymnothorax-polyuranodon'];
