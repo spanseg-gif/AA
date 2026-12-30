@@ -167,7 +167,7 @@ test('Marine crustacean batch 63 is deduplicated and six retained candidates hav
   ];
   const overlayStart = catalogueResearch.indexOf('const MARINE_CRUSTACEAN_RESEARCH_NOTES');
   for (const id of ids) {
-    const recordCount = (catalogueResearch.match(new RegExp('["\\']?id["\\']?\\s*:\\s*["\\']' + id + '["\\']', 'g')) || []).length;
+    const recordCount = (catalogueResearch.match(new RegExp(`[\"']?id[\"']?\\s*:\\s*[\"']${id}[\"']`, 'g')) || []).length;
     assert.equal(recordCount, 1, id + ' must have one canonical candidate record');
     const notesStart = catalogueResearch.indexOf("'" + id + "': {", overlayStart);
     assert.ok(notesStart > overlayStart, id + ' must have applied research notes');
@@ -175,11 +175,11 @@ test('Marine crustacean batch 63 is deduplicated and six retained candidates hav
     assert.match(catalogueResearch.slice(notesStart, notesEnd), /researchNotes:/, id + ' must expose its research notes');
   }
   for (const id of ['lysmata-amboinensis','lysmata-debelius','stenopus-hispidus','thor-amboinensis']) {
-    const count = (catalogueResearch.match(new RegExp('["\\']?id["\\']?\\s*:\\s*["\\']' + id + '["\\']', 'g')) || []).length;
+    const count = (catalogueResearch.match(new RegExp(`[\"']?id[\"']?\\s*:\\s*[\"']${id}[\"']`, 'g')) || []).length;
     assert.equal(count, 1, id + ' must not have duplicate supplier-batch records');
   }
   for (const heldOrMerged of ['periclimenes-brevicarpalis','neopetrolisthes-ohshimai','alpheus-rubromaculatus','alpheus-ochrostriatus','tetralia-nigrolineata']) {
-    assert.doesNotMatch(catalogueResearch, new RegExp('["\\']?id["\\']?\\s*:\\s*["\\']' + heldOrMerged + '["\\']'), heldOrMerged + ' must not remain a separate active candidate');
+    assert.doesNotMatch(catalogueResearch, new RegExp(`[\"']?id[\"']?\\s*:\\s*[\"']${heldOrMerged}[\"']`), heldOrMerged + ' must not remain a separate active candidate');
   }
   assert.match(catalogueResearch, /Periclimenes brevicarpalis/, 'Old eggshell-shrimp name must be searchable as an alias');
   assert.match(catalogueResearch, /Neopetrolisthes ohshimai/, 'Porcelain-crab synonym must be searchable as an alias');
