@@ -1659,6 +1659,37 @@ Sources:
 - Ramotshere Moiloa Local Municipality official by-laws page: https://ramotshere.gov.za/documents/laws.
 - Ramotshere Moiloa Local Municipality 2025 IDP: https://www.ramotshere.gov.za/sites/default/files/2025-05/IDP%202025.docx%202.pdf.
 
+
+### Ditsobotla Local Municipality
+
+Ditsobotla's official 2023/2024 public notice invited comments on draft by-laws covering property rates, credit control/debt management and tariffs. That notice did not list an animal-keeping by-law. The Municipality's Financial Recovery Plan states that most by-laws were still at draft stage and enforcement was weak. This does not establish whether an older animal-keeping by-law remains in force.
+
+**Ditsobotla home aquarium fish: NOT CHECKED YET.** The current full by-law register and any operative animal/pet rules have not been confirmed. Obtain the current gazetted by-laws and written municipal confirmation before assigning a home-aquarium status.
+
+Sources:
+- Ditsobotla Local Municipality official public notice calling for comments on draft by-laws, 2023/2024: https://ditsobotla.gov.za/index.php/notices/public-notices?download=35%3Acall-for-comments-on-draft-by-laws-and-draft-policies-2023-2024.
+- Ditsobotla Local Municipality Financial Recovery Plan: https://www.ditsobotla.gov.za/index.php/mfma-documents/59-institutional-strategies-and-planning/60-financial-recovery-plan?download=9%3Adraft-frp-report.
+
+### Ratlou Local Municipality
+
+Ratlou's 2023/2024 Annual Report states that animal licensing/control and control of public nuisances are not local-municipality functions under the Municipal Structures Act. It identifies the provincial Department of Rural, Environment and Agricultural Development as responsible for animal licensing/control, and the Ngaka Modiri Molema District Municipality as responsible for district services. This does not establish whether a separate local animal-keeping by-law remains in force or whether district/provincial rules apply to private aquariums. The District Municipality's 2024 Municipal Health Services instrument is listed as a draft only, not enacted law.
+
+**Ratlou home aquarium fish: NOT CHECKED YET.** Obtain written confirmation of the current authority and operative rules before assigning a home-keeping status.
+
+Sources:
+- Ratlou Local Municipality Annual Report 2023/2024, section 3.22: https://www.ratlou.gov.za/uploads/2025/02/Ratlou%20Annual%20Report%202023-2024.pdf.
+- Ratlou Local Municipality official website: https://ratlou.gov.za/.
+
+### Tswaing Local Municipality
+
+Tswaing's adopted 2025/2026 IDP describes local community-services, public-safety/licensing and environmental-service functions, but the material reviewed does not identify an enacted animal-keeping by-law or settle whether fish are treated as pets or animals for household purposes. The Ngaka Modiri Molema District Municipality's 2024 Municipal Health Services instrument is listed as a draft only and is not treated as enacted law.
+
+**Tswaing home aquarium fish: NOT CHECKED YET.** Obtain Tswaing's current gazetted by-law register and written confirmation of the applicable local, district and provincial rules before assigning a home-aquarium status.
+
+Sources:
+- Tswaing Local Municipality Adopted IDP 2025/2026: https://lg.treasury.gov.za/supportingdocs/NW382/NW382_IDP%20Final_2025_Y_20250619T112603Z_spelele2506.pdf.
+- Tswaing Local Municipality Community Services page: https://tswaing.gov.za/index.php/departments/community-services.
+
 ### Municipal audit control
 
 These findings are municipal-level screening results only. They do not override national or provincial species restrictions. Keep each municipal home-keeping status **NOT CHECKED YET** until the ambiguity or missing primary by-law is resolved. In particular, do not convert the existence of a general animal by-law into a claim that all aquarium fish are prohibited or permit-required.
