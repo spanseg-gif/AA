@@ -2064,3 +2064,17 @@ The province-by-province research record is maintained in `research/legal/SA_PRO
 - MLRA Regulation 55(1) remains a separate issue. The Act definition of “fish” includes marine molluscs, and Regulation 55(1) covers keeping and possession of invertebrate fish without a permit. Written DFFE clarification is still required for imported, retailer-sourced and captive-bred home aquarium specimens. Do not label ordinary home keeping as cleared.
 - This negative schedule screen is not legal clearance. Import, lawful source, collection, domestic trade, movement and municipal rules remain separate.
 - Detailed record: `research/catalogue/invertebrates/marine-mollusc-batch-81.md`.
+
+
+## Marine mollusc batch 83 — pre-add legal screen — 30 December 2026
+
+One new research candidate was screened before insertion: Brown Pacific Turban (*Turbo bruneus*), including recorded combinations *Lunatica brunea*, *Lunatica squamosa*, *Turbo brunneus* (misspelling), *Turbo squamosus* and *Turbo ticaonicus* (possible synonym).
+
+- **AA exclusion register:** no accepted-name, recorded-combination, Turbinidae or marine Gastropoda match found.
+- **NEMBA 2020 List 10:** official Gazette list of invasive marine invertebrates checked; no exact species or recorded-combination match and no Turbinidae/Gastropoda group listing found.
+- **MLRA Annexure 9:** no match; listed prohibited aquarium groups do not include Turbinidae or marine gastropods.
+- **Marine TOPS Notice 476/2017:** official Gazette PDF searched for *Turbo bruneus* and Turbinidae; no matching text found.
+- **CITES:** exact-name searches of the current CITES Checklist for the accepted name and principal combinations returned no listed record. This is not blanket clearance; source-country export requirements and documentation remain separate.
+- **Continuing legal hold:** MLRA Regulation 55(1) applies to invertebrate fish and the Act definition includes marine molluscs. Home keeping/possession remains **NOT CHECKED YET** pending written DFFE clarification for imported, retailer-sourced and captive-bred aquarium specimens. Collection, import, purchase, sale and transport are not authorised by this screen.
+
+Full intake record: `research/catalogue/invertebrates/marine-mollusc-batch-83.md`.
