@@ -1258,7 +1258,8 @@ test('Brackish Batch 13 connects eight canonical research-incomplete identities'
     assert.ok(batch13.includes(label), 'Batch 13 missing feeding field ' + label);
   }
   assert.ok(!batch13.includes('Knysna Seahorse'), 'Knysna Seahorse must be absent from the active research profile');
-  assert.ok(batch13.includes('venomous') && !batch13.includes('White Steenbras') && !batch13.includes('lithognathus-lithognathus'), 'Batch 13 must retain handling cautions and exclude nationally TOPS-listed White Steenbras');
+  assert.ok(batch13.includes('venomous'), 'Batch 13 must retain the documented venomous-catfish handling cautions');
+  assert.ok(entries.some(entry => entry.id === 'lithognathus-lithognathus' && entry.name === 'White Steenbras'), 'White Steenbras must remain in the active inventory after the 2007 TOPS amendment correction');
 });
 
 
