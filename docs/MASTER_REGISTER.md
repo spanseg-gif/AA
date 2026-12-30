@@ -2310,3 +2310,12 @@ Catalogue entries 151–180 have undergone an initial Feeding evidence inventory
 - No general permit requirement for an ordinary home aquarium was identified in these fish-specific provisions. This does not override separate local-municipality rules or national/provincial species, import, sale and transport requirements.
 - Applied the current district-level notice and sources to freshwater/brackish and marine-only fish profiles, legal register and regression tests. No species were added or removed.
 - Sources: https://www.saflii.org/za/gaz/ZANWPrGaz/2025/80.pdf#page=39; https://www.kaundadistrict.gov.za/documents/idp/2025-26%20IDP%20Review%20Document%20-%20May%202025.pdf.
+
+
+## Ngaka Modiri Molema District draft by-law status — 30 December 2026
+
+- Checked the District Municipality's official by-law register and Municipal Health Services page. The register currently lists the Municipal Health Services By-Laws posted on 28 August 2024 and updated 3 September 2024 as **Draft**.
+- The draft has not been treated as enacted law. No promulgated district Municipal Health Services By-law settling aquarium fish was identified in the official register reviewed.
+- The District Municipality provides municipal health services across Mahikeng, Ditsobotla, Ramotshere Moiloa, Ratlou and Tswaing. District-level aquarium-fish status remains NOT CHECKED YET pending the enacted instrument or written confirmation. Mahikeng's 2008 local animal-keeping by-law remains a separate unresolved item.
+- Applied the district notice and official source links to freshwater/brackish and marine-only fish profiles, legal register and regression tests. No fish species were added or removed.
+- Sources: https://www.nmmdm.gov.za/bylaws/; https://www.nmmdm.gov.za/download/municipal-health-services-draft-by-laws/; https://www.nmmdm.gov.za/.
