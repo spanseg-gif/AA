@@ -183,7 +183,7 @@ The following eight other watermilfoils have an **Eastern Cape permit warning** 
 - Banded Tilapia — *Tilapia sparrmanii*: the Northern Cape's general live-fish permit rule applies unless the exact fish is covered by the Act's exception. In the Western Cape, buying, selling and moving live fish are restricted; that rule alone does not ban keeping one at home.
 
 Other province-wide fish rules checked:
-- **Northern Cape:** a permit is generally needed to keep, bring in, take out or move a live fish, unless the exact fish is covered by the Act's listed exception. A pet-fish label in a different schedule does not automatically remove this permit rule.
+- **Northern Cape:** a permit is needed to possess, import, export or transport live fish unless the exact species is in Schedule 6. A Schedule 6 fish is not automatically permitted: section 55 separately prohibits invasive species. The exact Schedule 6 status must be checked for each fish.
 - **Limpopo:** a permit or written exemption may be needed to bring in, move, buy, sell or give away live aquatic animals. This rule is not a general ban on keeping every fish at home. The current exemption list still needs an exact-species check.
 - **Free State:** rules cover bringing in live fish, selling live freshwater fish and releasing fish into waters. The provision checked is not a general ban on keeping an ordinary aquarium fish at home.
 - **KwaZulu-Natal:** rules cover bringing in or taking out live fish and putting fish into natural waters. These rules do not, by themselves, prove that keeping every aquarium fish at home is banned.
@@ -266,7 +266,7 @@ The user’s rule is to remove species where ordinary possession is prohibited, 
 - Gauteng’s Nature Conservation Ordinance has separate fish provisions regulating release, sale of live freshwater fish and import into the province. Its possession provision is directed at fish suspected of having been caught unlawfully; it is not a blanket ban on home-aquarium possession.
 - Western Cape’s Nature Conservation Ordinance 19 of 1974 has fish-specific provisions: section 52(a) requires a permit to catch or possess fish listed as an endangered wild animal; section 57(a) controls sale/buying of those fish; section 58(b) controls import/export/transport. Schedule 1 includes *Amatolacypris trevelyani* (listed as *Barbus trevelyani*) and *Sandelia capensis*. Both remain in the catalogue with individual Western Cape permit notes. No Western Cape Schedule 1 match was found for *Sandelia bainsii* or *Galaxias zebratus* in the schedule checked.
 - Eastern Cape’s Environmental Conservation Act 13 of 2003, section 103, requires a permit to catch or possess fish listed as endangered wild animals. Schedule 1 includes **Amatolacypris trevelyani** (listed under the former name *Barbus trevelyani*), **Galaxias zebratus**, **Sandelia bainsii** and **Sandelia capensis**. All four active records—*Amatolacypris trevelyani*, *Galaxias zebratus*, *Sandelia bainsii* and *Sandelia capensis*—carry individual Eastern Cape permit warnings. Sections 108–109 also restrict sale/buying and movement/import/export of specified fish.
-- Northern Cape’s Nature Conservation Act 9 of 2009, section 43(1), requires a permit to possess, import, export or transport any live fish or spawn unless the species is listed in Schedule 6. Schedule 5 separately lists domesticated ornamental koi and exotic aquarium fish as pet species, but that list is not the section 43 exemption. Schedule 3 includes active AA taxa *Clinus* spp. (including *Clinus superciliosus*), *Pseudocrenilabrus philander* and *Tilapia sparrmanii*; these remain listed with individual Northern Cape permit notes. *Lithognathus lithognathus* (White Steenbras) and *Nothobranchius rachovii* also appear in Schedule 3, but their national status is different: White Steenbras was deleted from the national TOPS schedule by the 14 December 2007 amendment and remains in the AA catalogue, while Bluefin notho (*Nothobranchius rachovii*) remains excluded because it is nationally TOPS-listed. White Steenbras is still subject to the Northern Cape general live-fish permit rule and any other applicable provincial or fisheries controls. A Schedule 6 match is not a general endorsement of keeping a species because national invasive-species rules still apply.
+- Northern Cape’s Nature Conservation Act 9 of 2009, section 43(1), requires a permit to possess, import, export or transport any live fish or spawn unless the species is listed in Schedule 6. Schedule 5 separately lists domesticated ornamental koi and exotic aquarium fish as pet species, but that list is not the section 43 exemption. Schedule 3 includes active AA taxa *Clinus* spp. (including *Clinus superciliosus*), *Pseudocrenilabrus philander* and *Tilapia sparrmanii*; these remain listed with individual Northern Cape permit notes. *Lithognathus lithognathus* (White Steenbras) and *Nothobranchius rachovii* also appear in Schedule 3, but their national status is different: White Steenbras was deleted from the national TOPS schedule by the 14 December 2007 amendment and remains in the AA catalogue, while Bluefin notho (*Nothobranchius rachovii*) remains excluded because it is nationally TOPS-listed. White Steenbras is still subject to the Northern Cape general live-fish permit rule and any other applicable provincial or fisheries controls. A Schedule 6 match is not a permission. Section 43(2) removes the section 43 permit rule for Schedule 6 fish, but section 55 separately prohibits possession, import, export, transport and trade in invasive species, and prohibits breeding or keeping invasive animal specimens. The Northern Cape section 55 rule must be checked separately from national NEMBA exemptions.
 
 ## Eastern Cape permit-only fish retained with warnings
 
@@ -315,7 +315,7 @@ The North West Nature Conservation Ordinance 12 of 1983 has the same Schedule 10
 - North West: sections 79–81 of Ordinance 12 of 1983 regulate release, sale of live freshwater fish and import of live fish; possession provisions address fish suspected of unlawful capture.
 - Western Cape: section 57(b) of Ordinance 19 of 1974 prohibits selling, buying, transporting or removing live *Cyprinus carpio* (Common Carp) and *Tilapia sparrmanii* (Banded Tilapia), among other named fish. That clause does not itself prohibit possession, so both remain listed with a trade/transport warning. Section 58 controls import/export/transport, and section 52(a) applies to endangered fish in Schedule 1.
 - Eastern Cape: sections 103, 108 and 109 of Act 13 of 2003 regulate possession/capture of listed endangered fish, buying/selling of specified fish and import/export/transport of live indigenous or listed fish.
-- Northern Cape: section 43(1) of Act 9 of 2009 requires a permit to possess, import, export or transport any live fish or spawn unless the exact taxon is listed in Schedule 6. Schedule 3 includes active AA records *Clinus* spp. (including *C. superciliosus*), *Pseudocrenilabrus philander* and *Tilapia sparrmanii*; these remain listed with individual Northern Cape permit notes. *Nothobranchius rachovii* is removed from the active catalogue because it is nationally TOPS-listed. White Steenbras (*Lithognathus lithognathus*) is not on the current national TOPS list; the Northern Cape's general live-fish permit rule still needs to be applied separately. The general Northern Cape warning applies to all live fish records.
+- Northern Cape: section 43(1) of Act 9 of 2009 applies to all live fish or spawn unless the exact species is listed in Schedule 6. Section 55 separately prohibits Schedule 6 invasive species. The current active AA fish register has 856 records; 855 are not in Schedule 6 and need a section 43 permit for possession, import, export or transport in the Province. The only exact Schedule 6 match is *Cyprinus carpio* (Common Carp), which is subject to the section 55 invasive-species prohibition. *Nothobranchius rachovii* remains excluded under national TOPS. White Steenbras (*Lithognathus lithognathus*) is not on the current national TOPS list but still needs the Northern Cape section 43 permit because it is not a Schedule 6 fish.
 
 ## Municipal rules and unresolved provincial work
 
@@ -411,3 +411,46 @@ The official CITES Appendices valid from **5 March 2026** were checked against a
 - The current CITES entry is species-specific: it names *Hypancistrus zebra*, not the whole genus *Hypancistrus*. Other Hypancistrus L-number records must not be labelled CITES-listed solely because they share that genus. This fish check also confirms that the active register contains no current *Hippocampus* record; the pipefish/seahorse exclusions are maintained under the separate South African TOPS rule.\n\nA wider source-catalogue screen was also completed: **34 non-fish research candidates** (24 snails/molluscs and 10 crustaceans) and **300 aquatic plant source records** were compared with the current CITES species and genus-level entries. No exact species or genus-level match was found. The CITES higher-taxon groups for giant clams (*Tridacnidae*), stony corals (*Scleractinia*), black corals (*Antipatharia*), sea cucumbers (*Thelenota*) and chambered nautiluses (*Nautilidae*) have no matching current AA source record. This is a current-catalogue comparison, not blanket clearance for future additions or for trade in parts and derivatives.
 
 Source: CITES, Appendices I, II and III, valid from 5 March 2026, fish listings and annotation A20: https://cites.org/sites/default/files/eng/app/2026/E-Appendices-2026-03-05.pdf. CITES explains that Appendix listings regulate international trade and that the Checklist/Species+ database provides current listing and synonym information: https://cites.org/eng/disc/species.php and https://checklist.cites.org/.
+
+
+## Northern Cape: full live-fish permit and Schedule 6 reconciliation — 30 December 2026
+
+The Northern Cape Nature Conservation Act 9 of 2009 was checked in the LawLibrary consolidated copy, which states that amendments published up to 15 December 2025 have been applied. This review corrects an earlier incomplete interpretation that only a few Schedule 3 fish needed a Northern Cape possession permit.
+
+### Section 43 applies to all live fish unless Schedule 6 names the exact species
+
+Section 43(1) says a person may not, without a permit, import live fish into the Province, export it from the Province, transport it within the Province, or possess any live fish or spawn. Section 43(2) says this section does not apply to fish listed in Schedule 6.
+
+The 856 active AA fish scientific names were checked against the Schedule 6 fish list. **855 fish are not listed in Schedule 6 and therefore require a section 43 permit for home possession, import, export or transport in the Northern Cape.** This is a provincial rule; it does not mean the same fish is prohibited in every other province.
+
+### Schedule 6 is not a safe-harbour list
+
+Schedule 6 is headed “Invasive species”. Section 55(1) separately prohibits importing, exporting, transporting, possessing or trading in an invasive species, and prohibits breeding or keeping an invasive animal specimen. The section 43(2) exception only removes the section 43 permit rule; it does not make a Schedule 6 invasive fish lawful to keep.
+
+Schedule 6 lists these 16 fish: *Clarias batrachus*, *Ctenopharyngodon idella*, *Cyprinus carpio*, *Gambusia affinis*, *Hypophthalmichthys molitrix*, *Lates niloticus*, *Lepomis macrochirus*, *Micropterus dolomieu*, *Micropterus salmoides*, *Oncorhynchus mykiss*, *Oreochromis aureus*, *Oreochromis mossambicus*, *Perca fluviatilis*, *Salmo trutta*, *Salvelinus fontinalis* and *Tinca tinca*.
+
+Only one active AA fish matches: **Common Carp — *Cyprinus carpio*.**
+
+- **Common carp form:** **NO ordinary home possession** in the Northern Cape under section 55. The section prohibits possession, import, export, transport, trade, breeding and keeping of the invasive species.
+- **Domesticated ornamental koi form:** **NOT YET CHECKED.** Schedule 5 lists domesticated ornamental koi as a pet species, but section 17(2) only exempts pet species from the separate section 17 captivity rule. The Act does not expressly say that Schedule 5 overrides section 55. The national NEMBA koi exemption does not automatically settle this separate provincial-law question. Obtain written Northern Cape guidance before treating koi as lawful to possess or move there.
+- Section 72(2) allows a written exemption only for a person doing research or a nature conservator; no general home-aquarium exemption was found.
+
+### Section 44 adds buying and selling controls
+
+Section 44 requires a permit to buy or sell live carp, bluegill sunfish, trout, black bass or banded tilapia, as well as a specially protected fish or a fish caught unlawfully.
+
+- **Banded Tilapia — *Tilapia sparrmanii*:** section 43 permit required for possession, import, export and transport; section 44 also requires a permit to buy or sell live fish.
+- **Common Carp — *Cyprinus carpio*:** section 55's invasive-species prohibition applies; do not reduce this to a section 44 trade permit.
+
+### Section 41 controls release
+
+Section 41 requires a permit to place or introduce a live fish or other animal into an aquatic system. The exception is for an indigenous fish returned immediately to the same system where it was caught. This is not permission to release aquarium fish into rivers, dams or wetlands.
+
+### App changes
+
+The Northern Cape note is now attached to all 856 active fish profiles:
+- 855 fish show the section 43 permit requirement for possession, import, export and transport.
+- Common Carp has a separate section 55 invasive-species warning; the koi form is explicitly left unresolved pending written provincial guidance.
+- Banded Tilapia carries the additional section 44 buy/sell permit note.
+
+Source: Northern Cape Nature Conservation Act 9 of 2009, sections 41, 43–44, 55, 60, 72 and Schedules 5–6. The consolidated copy states that amendments published up to 15 December 2025 have been applied: https://media.lawlibrary.org.za/media/legislation/2656/source_file/ea991ff592566e7a/2009-9.pdf.
