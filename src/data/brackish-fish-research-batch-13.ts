@@ -172,27 +172,6 @@ export const BRACKISH_FISH_RESEARCH_BATCH_13: Record<string, FishResearchProfile
       { label: 'SAAMBR ORI Fish Fact Sheet — Blacktail', url: 'https://saambr.org.za/wp-content/uploads/2023/03/ORI-Fish-Fact-Sheet-Blacktail.pdf' }
     ]
   }, feeding('Adults consume algae and marine invertebrates; juveniles take small crustaceans and polychaetes. Captive diet proportions are unknown.', 'Forages over rock and hard substrate; provide varied food and do not rely on algae growth alone.', 'No safe community combination is established; juveniles and adults have different habitat and prey requirements.')),
-  'hippocampus-capensis': profile({
-    id: 'hippocampus-capensis', reviewedOn: '2026-12-28',
-    identification: 'Knysna Seahorse — Hippocampus capensis Boulenger, 1900, family Syngnathidae. South African endemic and the only known seahorse species wholly dependent on estuarine habitat.',
-    adultSizeAndFootprint: 'Maximum reported height about 12.1 cm; seahorse size is measured as height, not standard or total fish length. Adult height commonly reported around 5.3–11.2 cm.',
-    originAndHabitat: 'Known from a very small number of Southern Cape estuaries, including Knysna, Swartvlei and Keurbooms. Lives among submerged vegetation, especially eelgrass, in shallow shoreline habitat.',
-    waterAndStability: 'Reported salinity tolerance spans about 1–59 ppt, a broad physiological range rather than a recommended aquarium target. Estuarine-dependent; temperature stability is important, and mass mortality has been associated with water approaching 32°C.',
-    flowOxygenSubstrate: 'Requires suitable holdfasts and submerged vegetation or equivalent stable structures. Provide gentle, oxygenated flow and safe attachment points; exact aquarium dimensions and filtration are not validated.',
-    socialBehaviour: 'Slow-moving, camouflage-dependent seahorse. Captive social pairing, group size and tankmate compatibility require specialist management; avoid fast or aggressive tankmates.',
-    dietAndHealth: 'Juveniles feed on very small zooplankton; adults take small crustaceans and fish larvae from plant surfaces and the water column. Suction feeding requires appropriately sized prey and frequent access.',
-    lifespanGrowthSourcing: 'Endemic to a restricted South African range and assessed as Endangered. Listed in CITES Appendix II. Captive lifespan and sustainable captive-bred supply are not established.',
-    breeding: 'Ovoviviparous. The male carries embryos in a brood pouch and gives birth to live young. Aquarium breeding has been reported, but this does not establish a safe or sustainable home-keeping protocol.',
-    communitySuitability: { verdict: 'No', reason: 'An Endangered, range-restricted South African endemic with specialised live-prey feeding and sensitive estuarine habitat needs. Do not collect or recommend routine stocking.' },
-    southAfricaLegal: 'Endangered and listed in CITES Appendix II. Historical South African sources describe permit-controlled protection; current national and provincial requirements must be confirmed before possession or movement. Do not collect or buy wild specimens.',
-    unresolved: ['Verify current national and provincial protection and permit requirements.', 'Confirm lawful captive-bred sourcing and traceability.', 'Establish species-specific temperature range and safe salinity target.', 'Verify live-prey culture, feeding frequency and juvenile first foods.', 'Confirm aquarium dimensions, holdfast density, flow and oxygen needs.', 'Research captive disease risks and lifespan.', noImage],
-    sources: [
-      { label: 'SANBI — Knysna Seahorse', url: 'https://www.sanbi.org/animal-of-the-week/knysna-seahorse/' },
-      { label: 'FishBase Field Guide — Hippocampus capensis', url: 'https://www.fishbase.se/Fieldguide/FieldGuideSummary.php?c_code=710&genusname=Hippocampus&speciesname=capensis' },
-      { label: 'IUCN Seahorse, Pipefish and Seadragon Specialist Group — Knysna Seahorse', url: 'https://www.iucn-seahorse.org/knysna' },
-      { label: 'IUCN Seahorse Specialist Group — South African syngnathid legislation', url: 'https://iucn-seahorse.squarespace.com/s/South-African-Syngnathid-legislation-document-6e2d.pdf' }
-    ]
-  }, feeding('Tiny zooplankton for juveniles; adults consume small crustaceans and fish larvae. Live-prey availability and enrichment are critical; captive protocols need confirmation.', 'Suction-feeds from plant surfaces and the water column; deliver suitably small prey near holdfasts.', 'Avoid fast feeders and predators that outcompete or stress a slow, specialised live-prey feeder.')),
   'plotosus-lineatus': profile({
     id: 'plotosus-lineatus', reviewedOn: '2026-12-28',
     identification: 'Striped Eel Catfish — Plotosus lineatus (Thunberg, 1787), family Plotosidae. Also called Striped Catfish or Marine Catfish; distinct from Grey Eel-catfish, Plotosus canius.',
