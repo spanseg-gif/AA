@@ -3292,5 +3292,14 @@
     "imageStatus": "needs_review",
     "imageReviewedAt": "2026-12-30",
     "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Cerithium lutosum. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "za-marine-conomurex-luhuanus": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/775537926/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/420697856",
+    "imageCredit": "(c) Debra Baker, some rights reserved (CC BY)",
+    "imageLicense": "CC BY (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-30",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Conomurex luhuanus. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
   }
 }
