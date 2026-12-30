@@ -1510,4 +1510,4 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = [
     return { ...candidate, caution: [existingCaution, freeStateNote].filter(Boolean).join(' ') };
   }
   return candidate;
-});
+}) as CatalogueResearchCandidate[];
