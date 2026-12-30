@@ -1826,3 +1826,8 @@ The controlling detailed record is `docs/FEEDING_CHECKLIST_REPAIR_AUDIT_2026-12-
 ## Feeding audit restart — Batch 01 coverage scan — 30 December 2026
 
 The first 30 canonical fish entries have undergone an initial Feeding evidence inventory: 20 have connected species-specific diet notes and ten have no species-specific Feeding notes under their canonical IDs. The legacy diet/health split has also been corrected in the app. None of the 30 is declared fully audited. Detailed per-fish findings and the gaps are in `docs/FEEDING_AUDIT_BATCH_01_2026-12-30.md`. Continue with entries 31–60; do not mark the full audit complete until all fish profiles have been checked and repaired.
+
+
+## Feeding audit restart — Batch 02 coverage scan — 30 December 2026
+
+Catalogue entries 31–60 have undergone an initial Feeding evidence inventory: four Corydoradinae profiles have shared nine-category Feeding guidance and 26 fish have no species-specific Feeding notes under their canonical IDs. The Adolfo's Cory profile's lost group Feeding section was restored. None of the 30 is declared fully species-audited. Details: `docs/FEEDING_AUDIT_BATCH_02_2026-12-30.md`. Continue with entries 61–90.
