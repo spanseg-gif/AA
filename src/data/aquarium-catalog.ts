@@ -583,7 +583,9 @@ const plantRecords: CanonicalCatalogueRecord[] = [...FRESHWATER_PLANT_BATCH_01, 
   imageLicense: record.imageLicense,
   imageStatus: record.imageStatus,
   evidenceUrl: record.evidenceUrl,
-  status: record.regulatoryFlag || /HIGH-PRIORITY|PRECAUTIONARY|CONSERVATION HOLD/i.test(record.southAfricaRegulatoryReview) ? 'legal-review' : 'research-preview',
+  const permitOnlyPlant = /PERMIT REQUIRED|Regional permit warning/i.test(`${record.southAfricaRegulatoryReview || ''} ${record.regulatoryFlag || ''}`);
+  const legalHold = Boolean(record.regulatoryFlag) || /HIGH-PRIORITY|PRECAUTIONARY|CONSERVATION HOLD/i.test(record.southAfricaRegulatoryReview);
+  status: permitOnlyPlant ? 'research-preview' : legalHold ? 'legal-review' : 'research-preview',
   sourceRecord: record,
 }));
 
