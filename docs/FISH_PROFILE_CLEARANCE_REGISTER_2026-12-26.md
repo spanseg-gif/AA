@@ -2211,3 +2211,19 @@ Three records contain historical supplier labels beginning with “Cichlasoma”
 No exact List 7 freshwater-fish match was found that establishes a nationwide ordinary-home-possession ban and therefore requires removal under the user's rule. This is only the List 7 freshwater-fish screen. It does not clear the 855 fish against national TOPS, CITES, provincial laws, municipal by-laws, marine lists, or other organism schedules. Continue the remaining screens before marking any species fully cleared.
 
 Source: Government Gazette 43726 (18 September 2020), Notice 1 category/activity matrix and Notice 3 List 7, especially pages 33–35 and 67–70: https://www.dffe.gov.za/sites/default/files/legislations/nemba_invasivespecieslist_g43726gon1003.pdf
+
+
+## South African legal audit — national freshwater TOPS fish screen (30 December 2026)
+
+The 855 rows in the inventory section were checked by scientific-name text against the fish taxa visible in the operative 2007 national TOPS schedule and its 14 December 2007 amendment. No exact scientific-name match was found in those 855 rows.
+
+This is a name-level first pass, not a synonym-complete clearance. The 2007 TOPS schedule includes protected freshwater and marine fish, and the 2017 marine TOPS schedule includes *Epinephelus lanceolatus* (Brindle Bass) and all species in family Syngnathidae (seahorses and pipefish), among others. Exact-name or family-level matches must remain excluded from ordinary private aquarium use where the operative schedule prohibits possession; the already documented pipefish/seahorse exclusions remain applicable. Do not infer that a species is legal merely because it is absent from the 2007 freshwater fish rows: marine TOPS, CITES, provincial rules and the Marine Living Resources Act aquarium-fish prohibitions are separate checks.
+
+A specific correction is required when maintaining the TOPS crosswalk: the 14 December 2007 amendment deleted *Lithognathus lithognathus* (White Steenbras) from the national TOPS protected list. It must not be described as a current national TOPS species on the basis of the unamended February 2007 Gazette. Other fisheries restrictions may still apply to catching, landing, sale or transport, but those must not be misrepresented as a home-aquarium possession ban.
+
+Sources:
+- Operative 2007 TOPS schedule and amendment: https://www.gov.za/sites/default/files/gcis_document/201409/29657a.pdf and https://www.gov.za/sites/default/files/gcis_document/201409/305681187.pdf
+- 2017 marine TOPS schedule, including *Epinephelus lanceolatus* and Syngnathidae: https://www.dffe.gov.za/sites/default/files/legislations/nemba_tops.listofmarinespecies_g40875gon476.pdf
+- Marine Living Resources Act aquarium fish prohibited list, Government Gazette 27453 (6 April 2005): https://www.gov.za/sites/default/files/gcis_document/201409/27453.pdf
+
+This screen does not constitute full national or provincial legal clearance of the 855 fish rows.
