@@ -3310,5 +3310,14 @@
     "imageStatus": "needs_review",
     "imageReviewedAt": "2026-12-30",
     "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Nerita polita. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "za-marine-rochia-nilotica": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/768369663/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/417152547",
+    "imageCredit": "(c) Lisa Bennett, some rights reserved (CC BY)",
+    "imageLicense": "CC BY (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-30",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Rochia nilotica. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
   }
 }
