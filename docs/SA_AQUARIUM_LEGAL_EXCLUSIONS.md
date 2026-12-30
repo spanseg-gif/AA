@@ -62,6 +62,10 @@ For these four, national possession exemptions for already-held specimens do not
 
 Smooth Marron — *Cherax cainii* — remains separately excluded because it is Category 2 and possession is permit-controlled. The current active invertebrate candidate set is now 63 records: 23 molluscs and 40 marine crustaceans. *Cambarellus diminutus* is held outside the active catalogue pending evidence of a NEMBA section 65 permit or a qualifying Notice 2 exemption.
 
+**Full current-source recheck — 30 December 2026:** all 12 scientific names in List 9 were checked against the current research-candidate source and the canonical fish and plant catalogues. None is present as an active aquarium catalogue entry. This includes the four historical matches above and the remaining List 9 taxa: *Aedes albopictus*, *Aplexa marmorata*, *Astacus leptodactylus*, *Cherax cainii*, *Cherax tenuimanus*, *Lymnaea columella*, *Orconectes rusticus* and *Pacifastacus leniusculus*. Their absence from the active catalogue is intentional.
+
+For the Category 1a and 1b taxa, the 2020 Notice 1 table exempts possession as a distinct activity; that does **not** authorise importing, breeding/propagating, moving, selling, buying, receiving, gifting, donating, acquiring or releasing them. Category 2 *Cherax cainii* requires a permit for possession and other restricted activities. Do not describe the possession exemption as permission to acquire or trade these organisms.
+
 ### Marine crustaceans — 40-candidate legal screen
 
 All 40 active marine crustacean candidates listed in `research/catalogue/marine-crustaceans-queue.md` were checked against the current NEMBA List 10, MLRA Annexure 9, Marine TOPS Notice 476/2017 and current CITES Appendices valid from 5 March 2026.
