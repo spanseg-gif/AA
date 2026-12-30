@@ -11171,3 +11171,18 @@ FISH_RESEARCH_PROFILES["sandelia-bainsii"] = {
     { label: "Eastern Cape Environmental Conservation Act 13 of 2003, Schedule 1 and sections 103, 108–110", url: "https://docs.eclegislature.gov.za/documents/provincial_acts/Eastern_Cape_Environmental_Conservation_Act.pdf" }
   ]
 };
+
+
+FISH_RESEARCH_PROFILES["sandelia-capensis"] = {
+  ...createPendingFishResearchProfile("sandelia-capensis"),
+  status: "research-incomplete",
+  reviewedOn: "2026-12-30",
+  southAfricaLegal: "EASTERN CAPE — PERMIT REQUIRED: *Sandelia capensis* is listed in Schedule 1 of the Eastern Cape Environmental Conservation Act 13 of 2003 as an endangered wild animal. Section 103(a) requires a permit to catch or possess it; section 108 controls buying/selling and section 109 controls import, export and transport of listed fish. Keep the species in the catalogue for identification and care, but do not imply permit-free possession or movement in the Eastern Cape. Elsewhere, check the relevant province and municipality and retain proof of lawful origin."
+};
+
+FISH_RESEARCH_PROFILES["galaxias-zebratus"] = {
+  ...createPendingFishResearchProfile("galaxias-zebratus"),
+  status: "research-incomplete",
+  reviewedOn: "2026-12-30",
+  southAfricaLegal: "EASTERN CAPE — PERMIT REQUIRED: *Galaxias zebratus* is listed in Schedule 1 of the Eastern Cape Environmental Conservation Act 13 of 2003 as an endangered wild animal. Section 103(a) requires a permit to catch or possess it; section 108 controls buying/selling and section 109 controls import, export and transport of listed fish. Keep the species in the catalogue for identification and care, but do not imply permit-free possession or movement in the Eastern Cape. Elsewhere, check the relevant province and municipality and retain proof of lawful origin."
+};
