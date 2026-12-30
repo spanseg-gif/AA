@@ -39,6 +39,9 @@ const unresolvedStatuses = [
   'Mahikeng home aquarium fish: NOT CHECKED YET',
   'Ngaka Modiri Molema district home aquarium fish: NOT CHECKED YET',
   'Ramotshere Moiloa home aquarium fish: NOT CHECKED YET',
+  'Ditsobotla home aquarium fish: NOT CHECKED YET',
+  'Ratlou home aquarium fish: NOT CHECKED YET',
+  'Tswaing home aquarium fish: NOT CHECKED YET',
 ];
 
 test('all municipal aquarium legal holds are defined and applied to fish profiles', () => {
@@ -86,6 +89,19 @@ test('George and Inxuba Yethemba commencement, definitions and permit uncertaint
 test('Rustenburg is held unresolved until the 2005 animal by-law text is obtained', () => {
   assert.ok(catalogue.includes('Gazette 6205') && catalogue.includes('6 September 2005'));
   assert.ok(legalExclusions.includes('Rustenburg home aquarium fish: NOT CHECKED YET'));
+});
+
+test('Ditsobotla Ratlou and Tswaing local aquarium legal statuses remain unresolved', () => {
+  for (const symbol of ['ditsobotlaMunicipalFishNote','ratlouMunicipalFishNote','tswaingMunicipalFishNote']) {
+    assert.ok(catalogue.includes('const ' + symbol + ' ='), symbol + ' must be defined');
+    assert.ok(catalogue.includes(symbol), symbol + ' must be applied to fish profiles');
+  }
+  assert.ok(catalogue.includes('2023/2024 public notice'));
+  assert.ok(catalogue.includes('Ratlou’s 2023/2024 Annual Report'));
+  assert.ok(catalogue.includes('Tswaing’s official 2025/2026 IDP'));
+  for (const status of ['Ditsobotla home aquarium fish: NOT CHECKED YET','Ratlou home aquarium fish: NOT CHECKED YET','Tswaing home aquarium fish: NOT CHECKED YET']) {
+    assert.ok(legalExclusions.includes(status), status + ' must remain unresolved');
+  }
 });
 
 test('Ramotshere Moiloa 2015 animal-keeping by-law remains unresolved pending full text', () => {
