@@ -2357,3 +2357,12 @@ Catalogue entries 151–180 have undergone an initial Feeding evidence inventory
 - Applied Kouga status NOT CHECKED YET to freshwater/brackish and marine-only fish legal profiles, added official sources, legal-register detail and regression coverage.
 - No fish species were added or removed. Automated tests, merge, deployment and live verification remain pending.
 - Sources: https://www.kouga.co.za/download/6107; https://www.kouga.gov.za/download/5806; https://www.kouga.gov.za/download/6249; https://www.kouga.gov.za/download/6410; https://www.kouga.gov.za/notice/keeping-of-animals-by-law-notice-140-2025.
+
+
+## Ndlambe municipal aquarium legal hold — 30 December 2026
+
+- Reviewed the current animal-keeping by-law listed on Ndlambe Municipality's official by-law page. Section 1 defines “animal” to include other domestic animals and captive/controlled wild animals or reptiles but excludes pets; “pet” means a tame animal kept in a household for companionship or amusement. Fish are not expressly named.
+- Section 4(1) requires written permission for animals excluding pets on premises. The 2021 Eastern Cape High Court judgment in *Agri Eastern Cape and Others v Ndlambe Municipality and Others* explains the distinction between premises permits and commonage controls but does not decide whether ornamental fish qualify as pets.
+- Applied Ndlambe status NOT CHECKED YET to freshwater/brackish and marine-only fish profiles, added source links, legal-register detail and regression coverage.
+- No fish species were added or removed. Automated tests, merge, deployment and live verification remain pending.
+- Sources: https://www.ndlambe.gov.za/wp-content/uploads/2025/06/Public_Nuisance-and-Keeping-Animals.pdf; https://www.ndlambe.gov.za/bylaws/; https://www3.saflii.org/za/cases/ZAECGHC/2021/116.html.
