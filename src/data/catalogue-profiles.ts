@@ -17,7 +17,7 @@ const blankDetailedProfile: FishDetailedProfile = {
   commonProblems: '',
   communitySuitability: { verdict: 'Conditional', reason: '' },
   reproduction: { breedingConditions: '', eggsOrYoung: '', parentalCare: '' },
-  southAfricaStatus: 'YES — No South African home-keeping restriction has been identified in the checks completed so far. This is a provisional answer; separate rules may still apply to importing, moving, buying, selling, breeding or releasing the species.',
+  southAfricaStatus: 'NOT YET CHECKED — no species-specific South African home-keeping decision has been verified for this profile. Do not assume that keeping, importing, moving, buying, selling, breeding or releasing the species is permitted; check the national, provincial and municipal rules that apply to the exact species and location.',
   researchStatus: '',
 };
 export type CatalogueDetailedProfile = {
