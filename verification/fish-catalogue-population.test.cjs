@@ -557,10 +557,12 @@ test('Feeding checklist has exactly nine approved categories and retains the exp
     'Natural diet, feeding classification and feeding adaptations',
     'Feeding behaviour, food access and feeding management'
   ];
-  assert.equal((expanded.match(/\\bid:/g) || []).length, 9, 'Exactly nine top-level Feeding categories are allowed');
-  for (const label of labels) assert.ok(expanded.includes('label: "' + label + '"'), 'Missing approved Feeding category: ' + label);
-  const promptLines = expanded.split(/\\r?\\n/).filter(line => /^\\s+"[^"]+",?$/.test(line));
-  assert.ok(promptLines.length >= 30, 'The nine categories must retain the expanded multi-item research checklist');
+  assert.equal((expanded.match(/"id":/g) || []).length, 9, 'Exactly nine top-level Feeding categories are allowed');
+  for (const label of labels) assert.ok(expanded.includes('"label": "' + label + '"'), 'Missing approved Feeding category: ' + label);
+  const promptArrays = [...expanded.matchAll(/"items": \[([\s\S]*?)\]/g)];
+  assert.equal(promptArrays.length, 9, 'Every approved category must retain its own expanded prompt list');
+  const promptCount = promptArrays.reduce((sum, match) => sum + (match[1].match(/^\s+"[^"]+"/gm) || []).length, 0);
+  assert.equal(promptCount, 33, 'All 33 detailed Feeding research prompts must remain available within the nine categories');
   const checklistStart = data.indexOf("{ section: '6. Feeding and nutrition'");
   const checklistEnd = data.indexOf("  { section: '7. Behaviour and temperament'", checklistStart);
   const visibleChecklist = data.slice(checklistStart, checklistEnd);
