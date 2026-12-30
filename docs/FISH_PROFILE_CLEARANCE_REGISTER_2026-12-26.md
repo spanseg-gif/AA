@@ -1387,6 +1387,8 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 
 - **Gold Ring Danio** — *Danio tinwini* · Danios · Freshwater · `danio-tinwini`
 
+- **Glowlight Danio** — *Danio choprae* · Danios · Freshwater · `danio-choprae`
+
 ## Verification status
 
 - Source inventory and identity deduplication: Completed in GitHub source.
