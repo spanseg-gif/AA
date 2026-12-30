@@ -315,7 +315,7 @@ test('Brackish Batch 01 promotes three existing researched identities with exact
 });
 
 test('Freshwater Batch 93 adds 15 unique freshwater-only candidates after legal screening', () => {
- const ids=["hyphessobrycon-herbertaxelrodi","petitella-bleheri","makunaima-pittieri","hyphessobrycon-eques","dawkinsia-denisonii","pethia-conchonius","chromobotia-macracanthus","pangio-semicincta","pelvicachromis-pulcher","melanotaenia-praecox","botia-striata","nematobrycon-palmeri","pristella-maxillaris","thoracocharax-stellatus","fundulopanchax-gardneri"];
+ const ids=["hyphessobrycon-herbertaxelrodi","petitella-bleheri","aphyocharax-anisitsi","hyphessobrycon-eques","bario-sanctaefilomenae","pethia-conchonius","chromobotia-macracanthus","pangio-semicincta","pelvicachromis-pulcher","melanotaenia-praecox","botia-striata","nematobrycon-palmeri","pristella-maxillaris","thoracocharax-stellatus","fundulopanchax-gardneri"];
  assert.equal((freshwaterFishBatch93.match(/"batch": 93/g)||[]).length,15);
  for(const id of ids){
   assert.equal(entries.filter(entry=>entry.id===id).length,1,id+' must have exactly one canonical inventory row');
@@ -327,8 +327,9 @@ test('Freshwater Batch 93 adds 15 unique freshwater-only candidates after legal 
  assert.match(freshwaterFishBatch93,/NEMBA 2020 List 7/);
  assert.match(freshwaterFishBatch93,/R\.151 of 2007/);
  assert.match(freshwaterFishBatch93,/Notice 2 paragraph 1\(e\)/);
- assert.match(freshwaterFishBatch93,/Makunaima pittieri/);
- assert.match(freshwaterFishBatch93,/Dawkinsia denisonii/);
+ assert.match(freshwaterFishBatch93,/Aphyocharax anisitsi/);
+ assert.match(freshwaterFishBatch93,/Bario sanctaefilomenae/);
  assert.match(freshwaterFishBatch93,/Pangio semicincta/);
+ assert.doesNotMatch(freshwaterFishBatch93,/Dawkinsia denisonii|Makunaima pittieri/);
  assert.match(freshwaterFishBatch93,/brackish-compatibility note/);
 });

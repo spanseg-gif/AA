@@ -6,15 +6,15 @@ Date: 31 December 2026. Authorised source: `spanseg-gif/AA` GitHub repository on
 
 ## Pre-add identity and exclusion screen
 
-The current 914-fish canonical inventory, fish preview, research-candidate read model, connected fish-profile map and AA legal-exclusion register were checked before insertion. All 15 IDs were absent. Four tempting alternatives (Glowlight Tetra, Lemon Tetra, Odessa Barb and Bolivian Ram) were already present and were excluded to avoid duplicates.
+The current 914-fish canonical inventory, fish preview, research-candidate read model, connected fish-profile map and AA legal-exclusion register were checked before insertion. All 15 IDs were absent. The previously held Endangered Denison Barb (*Dawkinsia denisonii*) was not added; the Endangered Diamond Tetra (*Makunaima pittieri*) was also held out pending credible captive-bred sourcing. The general Rummy-nose alias was removed from Firehead Tetra because *Petitella rhodostomus* already exists as Rummy-nose Tetra. Four tempting alternatives (Glowlight Tetra, Lemon Tetra, Odessa Barb and Bolivian Ram) were already present and were excluded to avoid duplicates.
 
 | Common name | Accepted scientific name | Canonical ID |
 |---|---|---|
 | Black Neon Tetra | *Hyphessobrycon herbertaxelrodi* | `hyphessobrycon-herbertaxelrodi` |
 | Firehead Tetra | *Petitella bleheri* | `petitella-bleheri` |
-| Diamond Tetra | *Makunaima pittieri* | `makunaima-pittieri` |
+| Bloodfin Tetra | *Aphyocharax anisitsi* | `aphyocharax-anisitsi` |
 | Serpae Tetra | *Hyphessobrycon eques* | `hyphessobrycon-eques` |
-| Denison Barb | *Dawkinsia denisonii* | `dawkinsia-denisonii` |
+| Red-eye Tetra | *Bario sanctaefilomenae* | `bario-sanctaefilomenae` |
 | Rosy Barb | *Pethia conchonius* | `pethia-conchonius` |
 | Clown Loach | *Chromobotia macracanthus* | `chromobotia-macracanthus` |
 | Kuhli Loach | *Pangio semicincta* | `pangio-semicincta` |
@@ -28,9 +28,7 @@ The current 914-fish canonical inventory, fish preview, research-candidate read 
 
 ## Taxonomy and conservation cautions
 
-- *Petitella bleheri* is the current name used by Seriously Fish; *Hemigrammus bleheri* is a common former combination. Related species are also sold as rummy-nose tetras, so trade names alone do not confirm identity.
-- Eschmeyer’s Catalog of Fishes (updated 13 August 2026) recognises *Makunaima pittieri* as valid; *Moenkhausia pittieri* is the familiar former combination. FishBase records it as IUCN Endangered and restricted to Venezuela’s Lake Valencia basin. Do not encourage wild collection; verify captive-bred provenance.
-- GBIF / Catalogue of Life recognises *Dawkinsia denisonii*; *Sahyadria denisonii* and other older combinations remain searchable aliases. It is IUCN Endangered. Use documented captive-bred stock and distinguish it from *Dawkinsia chalakkudiensis*.
+- *Petitella bleheri* is the current name used by Seriously Fish; *Hemigrammus bleheri* is a common former combination. It is listed as Firehead Tetra to distinguish it from the separate Rummy-nose Tetra (*Petitella rhodostomus*) already in the catalogue.
 - Many aquarium “Kuhli Loaches” are *Pangio semicincta* or an unidentified relative. True *Pangio kuhlii* is considered Java-endemic and may not be represented in the aquarium trade. “Pangio kuhlii” is stored as a trade misidentification, not asserted as a synonym.
 - Some *Pelvicachromis pulcher* populations occur in brackish conditions. It remains Freshwater with a brackish-compatibility note, not a duplicate Brackish entry.
 
@@ -40,9 +38,9 @@ All ranges and cautions are stored in the candidate module. Key facts include:
 
 - Black Neon Tetra: ~35 mm SL; 80 × 30 cm base; 20–28°C; pH 5.0–7.5; 1–12 dGH; group 8–10+.
 - Firehead Tetra: ~50 mm SL; 23–26°C; pH 5.5–7.0; 2–15 dGH; group 6–10+. No reliable minimum footprint found.
-- Diamond Tetra: ~60 mm SL; group 5+; about 24–28°C; pH 5.5–7.0; 5–12 dGH; provenance caution due to Endangered status.
+- Bloodfin Tetra: ~55 mm SL; 60 × 30 cm base; 18–28°C; pH 6.0–8.0; 3–25 dGH; group 6+; tight lid and fin-nipping caution.
 - Serpae Tetra: ~40 mm SL; 22–28°C; group 8–10+; fin-nipping risk requires careful tankmate choice.
-- Denison Barb: ~110 mm SL; 120 × 45 cm base; 15–25°C; pH 6.5–7.8; 5–25 dGH; group 6–10+; high oxygen and clean water.
+- Red-eye Tetra: ~70 mm SL; 90 × 38 cm base; 22–26°C; pH 6.0–8.0; 3–20 dGH; group 6+; active and somewhat boisterous.
 - Rosy Barb: ~100 mm SL; 100 × 30 cm base; 16–24°C; pH 6.0–8.0; 5–20 dGH.
 - Clown Loach: up to ~400 mm SL; group base 180 × 60 cm; 24–30°C; pH 5.0–7.0; 1–12 dGH; group 5–6 minimum, preferably 10+; unsuitable for small aquaria.
 - Kuhli Loach: ~100 mm SL; 60 × 30 cm base; 21–26°C; pH 3.5–7.0; 0–8 dGH; group 6+; soft sand, protected intakes and secure lid.
@@ -76,9 +74,8 @@ Completed before insertion:
 
 - Seriously Fish — all species profiles.
 - Eschmeyer’s Catalog of Fishes — *Makunaima pittieri* taxonomic status.
-- GBIF / Catalogue of Life — *Dawkinsia denisonii* accepted name and synonyms.
-- FishBase — *Makunaima pittieri* conservation status.
-- U.S. Fish and Wildlife Service — *Hyphessobrycon eques* ecological screening.
+- GBIF / Catalogue of Life — *Aphyocharax anisitsi* accepted name and conservation status.
+- Eschmeyer’s Catalog of Fishes — current combination *Bario sanctaefilomenae*.
 - U.S. Geological Survey — *Pangio kuhlii* taxonomic caveat.
 - DFFE — NEMBA 2020 List 7 and freshwater import guidance.
 - South African Government Gazette — TOPS R.151 of 2007.

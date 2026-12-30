@@ -37,8 +37,7 @@ export const FRESHWATER_FISH_RESEARCH_CANDIDATES_93: CatalogueResearchCandidate[
       "Freshwater"
     ],
     "aliases": [
-      "Brilliant Rummy-nose Tetra",
-      "Rummy-nose Tetra",
+      "Bleher’s Rummy-nose Tetra",
       "Hemigrammus bleheri"
     ],
     "batch": 93,
@@ -54,34 +53,6 @@ export const FRESHWATER_FISH_RESEARCH_CANDIDATES_93: CatalogueResearchCandidate[
     "researchNotes": [
       "Hemigrammus bleheri remains common in aquarium literature but is a former combination, not a separate fish.",
       "Several related Petitella species are sold as rummy-nose tetras; trade names alone do not confirm identity."
-    ]
-  },
-  {
-    "id": "makunaima-pittieri",
-    "commonName": "Diamond Tetra",
-    "scientificName": "Makunaima pittieri",
-    "category": "Fish",
-    "subcategory": "Tetras",
-    "waterTypes": [
-      "Freshwater"
-    ],
-    "aliases": [
-      "Moenkhausia pittieri"
-    ],
-    "batch": 93,
-    "reviewedOn": "2026-12-31",
-    "status": "Research candidate — not verified for stocking advice",
-    "summary": "Venezuelan tetra endemic to the Lake Valencia basin.",
-    "caution": "About 60 mm SL; groups of 5+; around 24–28°C; pH 5.5–7.0; about 5–12 dGH. IUCN Endangered and restricted to Lake Valencia basin: do not collect wild fish; verify captive-bred provenance. Confirm footprint before stocking. Pre-add South African national screen: the AA aquarium legal-exclusion register was checked by accepted name and recorded common/trade aliases; no excluded-taxon match was found. NEMBA 2020 List 7 (National List of Invasive Fresh-water Fish Species) was checked by accepted name, recorded taxonomic combinations and relevant genus; no match was found. The operative freshwater TOPS list, Government Notice R.151 of 2007 as amended by R.1187 of 14 December 2007, was checked by accepted name, recorded combinations and relevant genus; no match was found. The 2023 replacement list was withdrawn before taking effect. These negative schedule checks are not full legal clearance. NEMBA Notice 2 paragraph 1(e) gives a limited section 65(1) exemption for alien freshwater fish already within South Africa when the Notice took effect, except release into rivers, wetlands, natural lakes and estuaries. Later imports require risk assessment, import authorisation and entry in SANBI's register of alien species legally imported into the Republic. The current freshwater aquarium import whitelist, veterinary import permit, exporting-country rules, specimen provenance and province-specific possession/movement requirements remain separate checks. Never release aquarium fish or aquarium water. Pre-add South African national screen: the AA aquarium legal-exclusion register was checked by accepted name and recorded common/trade aliases; no excluded-taxon match was found. NEMBA 2020 List 7 (National List of Invasive Fresh-water Fish Species) was checked by accepted name, recorded taxonomic combinations and relevant genus; no match was found. The operative freshwater TOPS list, Government Notice R.151 of 2007 as amended by R.1187 of 14 December 2007, was checked by accepted name, recorded combinations and relevant genus; no match was found. The 2023 replacement list was withdrawn before taking effect. These negative schedule checks are not full legal clearance. NEMBA Notice 2 paragraph 1(e) gives a limited section 65(1) exemption for alien freshwater fish already within South Africa when the Notice took effect, except release into rivers, wetlands, natural lakes and estuaries. Later imports require risk assessment, import authorisation and entry in SANBI's register of alien species legally imported into the Republic. The current freshwater aquarium import whitelist, veterinary import permit, exporting-country rules, specimen provenance and province-specific possession/movement requirements remain separate checks. Never release aquarium fish or aquarium water.",
-    "sourceUrl": "https://www.seriouslyfish.com/species/makunaima-pittieri/",
-    "references": [
-      "https://www.seriouslyfish.com/species/makunaima-pittieri/",
-      "https://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatget.asp?spid=29216",
-      "https://www.fishbase.org/Fieldguide/FieldGuideSummary.php?GenusName=Makunaima&SpeciesName=pittieri&pda=1&sps="
-    ],
-    "researchNotes": [
-      "Eschmeyer’s Catalog of Fishes updated 13 August 2026 recognises Makunaima pittieri as valid; Moenkhausia pittieri is the former combination.",
-      "FishBase records IUCN Endangered, assessed 29 November 2022."
     ]
   },
   {
@@ -110,41 +81,6 @@ export const FRESHWATER_FISH_RESEARCH_CANDIDATES_93: CatalogueResearchCandidate[
     "researchNotes": [
       "Accepted name Hyphessobrycon eques (Steindachner, 1882).",
       "U.S. Fish and Wildlife Service ecological screening records a freshwater South American species."
-    ]
-  },
-  {
-    "id": "dawkinsia-denisonii",
-    "commonName": "Denison Barb",
-    "scientificName": "Dawkinsia denisonii",
-    "category": "Fish",
-    "subcategory": "Barbs",
-    "waterTypes": [
-      "Freshwater"
-    ],
-    "aliases": [
-      "Sahyadria denisonii",
-      "Labeo denisonii",
-      "Barbus denisonii",
-      "Crossocheilus denisonii",
-      "Puntius denisonii",
-      "Red-line Torpedo Barb",
-      "Roseline Shark",
-      "Miss Kerala"
-    ],
-    "batch": 93,
-    "reviewedOn": "2026-12-31",
-    "status": "Research candidate — not verified for stocking advice",
-    "summary": "Active schooling cyprinid endemic to clear, oxygen-rich streams in Kerala and Karnataka, southern India.",
-    "caution": "About 110 mm SL; 120 × 45 cm base (about 243 L); 15–25°C; pH 6.5–7.8; 5–25 dGH; group 6–10+. Needs clean, oxygen-rich water and moderate flow. IUCN Endangered; wild collection has contributed to decline. Choose documented captive-bred stock and distinguish from D. chalakkudiensis. Pre-add South African national screen: the AA aquarium legal-exclusion register was checked by accepted name and recorded common/trade aliases; no excluded-taxon match was found. NEMBA 2020 List 7 (National List of Invasive Fresh-water Fish Species) was checked by accepted name, recorded taxonomic combinations and relevant genus; no match was found. The operative freshwater TOPS list, Government Notice R.151 of 2007 as amended by R.1187 of 14 December 2007, was checked by accepted name, recorded combinations and relevant genus; no match was found. The 2023 replacement list was withdrawn before taking effect. These negative schedule checks are not full legal clearance. NEMBA Notice 2 paragraph 1(e) gives a limited section 65(1) exemption for alien freshwater fish already within South Africa when the Notice took effect, except release into rivers, wetlands, natural lakes and estuaries. Later imports require risk assessment, import authorisation and entry in SANBI's register of alien species legally imported into the Republic. The current freshwater aquarium import whitelist, veterinary import permit, exporting-country rules, specimen provenance and province-specific possession/movement requirements remain separate checks. Never release aquarium fish or aquarium water. Pre-add South African national screen: the AA aquarium legal-exclusion register was checked by accepted name and recorded common/trade aliases; no excluded-taxon match was found. NEMBA 2020 List 7 (National List of Invasive Fresh-water Fish Species) was checked by accepted name, recorded taxonomic combinations and relevant genus; no match was found. The operative freshwater TOPS list, Government Notice R.151 of 2007 as amended by R.1187 of 14 December 2007, was checked by accepted name, recorded combinations and relevant genus; no match was found. The 2023 replacement list was withdrawn before taking effect. These negative schedule checks are not full legal clearance. NEMBA Notice 2 paragraph 1(e) gives a limited section 65(1) exemption for alien freshwater fish already within South Africa when the Notice took effect, except release into rivers, wetlands, natural lakes and estuaries. Later imports require risk assessment, import authorisation and entry in SANBI's register of alien species legally imported into the Republic. The current freshwater aquarium import whitelist, veterinary import permit, exporting-country rules, specimen provenance and province-specific possession/movement requirements remain separate checks. Never release aquarium fish or aquarium water.",
-    "sourceUrl": "https://www.seriouslyfish.com/species/dawkinsia-denisonii/",
-    "references": [
-      "https://www.seriouslyfish.com/species/dawkinsia-denisonii/",
-      "https://www.gbif.org/taxon/D5F3M",
-      "https://www.fishbase.se/Nomenclature/SynonymSummary.php?GSID=46829&GenusName=Sahyadria&ID=169022&SpecCode=24148&SpeciesName=denisonii&SynonymsRef=94494"
-    ],
-    "researchNotes": [
-      "GBIF / Catalogue of Life accepts Dawkinsia denisonii and lists Sahyadria denisonii among its synonyms.",
-      "Seriously Fish reports Endangered status and captive production; confirm specimen origin."
     ]
   },
   {
@@ -424,6 +360,69 @@ export const FRESHWATER_FISH_RESEARCH_CANDIDATES_93: CatalogueResearchCandidate[
     "researchNotes": [
       "Fundulopanchax gardneri is accepted; older combinations include Fundulus gardneri and Aphyosemion gardneri.",
       "Seriously Fish notes this species is not suitable for the general community aquarium."
+    ]
+  },
+  {
+    "id": "aphyocharax-anisitsi",
+    "commonName": "Bloodfin Tetra",
+    "scientificName": "Aphyocharax anisitsi",
+    "category": "Fish",
+    "subcategory": "Tetras",
+    "waterTypes": [
+      "Freshwater"
+    ],
+    "aliases": [
+      "Argentine Bloodfin",
+      "Aphyocharax affinis",
+      "Aphyocharax ipacarayensis",
+      "Aphyocharax rubropinnis",
+      "Phoxinopsis typicus"
+    ],
+    "batch": 93,
+    "reviewedOn": "2026-12-31",
+    "status": "Research candidate — not verified for stocking advice",
+    "summary": "Hardy, peaceful but quick characin endemic to the Paraná River drainage in Brazil, Paraguay and Argentina.",
+    "caution": "About 55 mm SL; 60 × 30 cm base (about 54 L); 18–28°C; pH 6.0–8.0; 3–25 dGH; keep at least 6, preferably 10+. May nip long-finned or slow-moving tankmates. Jumps, so fit a very tight lid. Accepts most dried, frozen and live foods; captive specimens over ten years old are reported. Pre-add South African national screen: the AA aquarium legal-exclusion register was checked by accepted name and recorded common/trade aliases; no excluded-taxon match was found. NEMBA 2020 List 7 (National List of Invasive Fresh-water Fish Species) was checked by accepted name, recorded taxonomic combinations and relevant genus; no match was found. The operative freshwater TOPS list, Government Notice R.151 of 2007 as amended by R.1187 of 14 December 2007, was checked by accepted name, recorded combinations and relevant genus; no match was found. The 2023 replacement list was withdrawn before taking effect. These negative schedule checks are not full legal clearance. NEMBA Notice 2 paragraph 1(e) gives a limited section 65(1) exemption for alien freshwater fish already within South Africa when the Notice took effect, except release into rivers, wetlands, natural lakes and estuaries. Later imports require risk assessment, import authorisation and entry in SANBI's register of alien species legally imported into the Republic. The current freshwater aquarium import whitelist, veterinary import permit, exporting-country rules, specimen provenance and province-specific possession/movement requirements remain separate checks. Never release aquarium fish or aquarium water.",
+    "sourceUrl": "https://www.seriouslyfish.com/species/aphyocharax-anisitsi",
+    "references": [
+      "https://www.seriouslyfish.com/species/aphyocharax-anisitsi",
+      "https://www.gbif.org/taxon/FKZX",
+      "https://nas.er.usgs.gov/queries/FactSheet.aspx?SpeciesID=416"
+    ],
+    "researchNotes": [
+      "GBIF / Catalogue of Life recognises Aphyocharax anisitsi as accepted and records IUCN Least Concern.",
+      "Former combinations and synonyms include A. affinis, A. ipacarayensis, A. rubropinnis and Phoxinopsis typicus."
+    ]
+  },
+  {
+    "id": "bario-sanctaefilomenae",
+    "commonName": "Red-eye Tetra",
+    "scientificName": "Bario sanctaefilomenae",
+    "category": "Fish",
+    "subcategory": "Tetras",
+    "waterTypes": [
+      "Freshwater"
+    ],
+    "aliases": [
+      "Moenkhausia sanctaefilomenae",
+      "Tetragonopterus sanctaefilomenae",
+      "Yellow-banded Moenkhausia",
+      "Saint Filomena Tetra"
+    ],
+    "batch": 93,
+    "reviewedOn": "2026-12-31",
+    "status": "Research candidate — not verified for stocking advice",
+    "summary": "Active South American characin from river systems in Brazil, Paraguay and Argentina.",
+    "caution": "About 70 mm SL; minimum base 90 × 38 cm; 22–26°C; pH 6.0–8.0; 3–20 dGH. Keep a group of at least 6. Somewhat boisterous and best with similarly active, similarly sized fish; it may intimidate sedate gouramis or dwarf cichlids. Aquarium-trade fish are captive-bred in large numbers and are adaptable to water chemistry and diet. Pre-add South African national screen: the AA aquarium legal-exclusion register was checked by accepted name and recorded common/trade aliases; no excluded-taxon match was found. NEMBA 2020 List 7 (National List of Invasive Fresh-water Fish Species) was checked by accepted name, recorded taxonomic combinations and relevant genus; no match was found. The operative freshwater TOPS list, Government Notice R.151 of 2007 as amended by R.1187 of 14 December 2007, was checked by accepted name, recorded combinations and relevant genus; no match was found. The 2023 replacement list was withdrawn before taking effect. These negative schedule checks are not full legal clearance. NEMBA Notice 2 paragraph 1(e) gives a limited section 65(1) exemption for alien freshwater fish already within South Africa when the Notice took effect, except release into rivers, wetlands, natural lakes and estuaries. Later imports require risk assessment, import authorisation and entry in SANBI's register of alien species legally imported into the Republic. The current freshwater aquarium import whitelist, veterinary import permit, exporting-country rules, specimen provenance and province-specific possession/movement requirements remain separate checks. Never release aquarium fish or aquarium water.",
+    "sourceUrl": "https://www.seriouslyfish.com/species/bario-sanctaefilomenae/",
+    "references": [
+      "https://www.seriouslyfish.com/species/bario-sanctaefilomenae/",
+      "https://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatget.asp?spid=29217",
+      "https://www.gbif.org/taxon/73MYW"
+    ],
+    "researchNotes": [
+      "Eschmeyer’s Catalog of Fishes (updated 13 August 2026) recognises Bario sanctaefilomenae as valid; Moenkhausia sanctaefilomenae is the familiar former combination.",
+      "GBIF still displays Moenkhausia sanctaefilomenae as accepted, so the taxonomic databases are not fully synchronised. The app uses the newer Eschmeyer / Seriously Fish combination and retains the former name as a searchable alias."
     ]
   }
 ];

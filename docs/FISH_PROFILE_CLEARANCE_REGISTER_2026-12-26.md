@@ -1407,9 +1407,7 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 
 - **Black Neon Tetra** — *Hyphessobrycon herbertaxelrodi* · Tetras · Freshwater · `hyphessobrycon-herbertaxelrodi`
 - **Firehead Tetra** — *Petitella bleheri* · Tetras · Freshwater · `petitella-bleheri`
-- **Diamond Tetra** — *Makunaima pittieri* · Tetras · Freshwater · `makunaima-pittieri`
 - **Serpae Tetra** — *Hyphessobrycon eques* · Tetras · Freshwater · `hyphessobrycon-eques`
-- **Denison Barb** — *Dawkinsia denisonii* · Barbs · Freshwater · `dawkinsia-denisonii`
 - **Rosy Barb** — *Pethia conchonius* · Barbs · Freshwater · `pethia-conchonius`
 - **Clown Loach** — *Chromobotia macracanthus* · Loaches · Freshwater · `chromobotia-macracanthus`
 - **Kuhli Loach** — *Pangio semicincta* · Loaches · Freshwater · `pangio-semicincta`
@@ -1420,6 +1418,9 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **X-ray Tetra** — *Pristella maxillaris* · Tetras · Freshwater · `pristella-maxillaris`
 - **Spotfin Hatchetfish** — *Thoracocharax stellatus* · Hatchetfish · Freshwater · `thoracocharax-stellatus`
 - **Steel-blue Killifish** — *Fundulopanchax gardneri* · Killifish · Freshwater · `fundulopanchax-gardneri`
+
+- **Bloodfin Tetra** — *Aphyocharax anisitsi* · Tetras · Freshwater · `aphyocharax-anisitsi`
+- **Red-eye Tetra** — *Bario sanctaefilomenae* · Tetras · Freshwater · `bario-sanctaefilomenae`
 
 ## Verification status
 
