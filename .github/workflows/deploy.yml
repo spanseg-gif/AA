@@ -274,8 +274,11 @@ jobs:
             const electricBlueHermitRow = hermitCrabGrid.locator('.organism-list-row').filter({ hasText: 'Electric blue hermit crab' }).first();
             await electricBlueHermitRow.waitFor({ state: 'visible', timeout: 20000 });
             await electricBlueHermitRow.click();
-            await hermitCrabGrid.locator('.back-button').waitFor({ state: 'visible', timeout: 20000 });
-            const electricBlueHermitCard = hermitCrabGrid.locator('.candidate-research-card:visible').filter({ hasText: 'Electric blue hermit crab' }).first();
+            // Resolve the detail state from the page, not the pre-click grid locator:
+            // React replaces the grid contents when the selected candidate changes.
+            const hermitCrabBackButton = page.getByRole('button', { name: 'Back to Hermit crabs' });
+            await hermitCrabBackButton.waitFor({ state: 'visible', timeout: 20000 });
+            const electricBlueHermitCard = page.locator('.candidate-research-card:visible').filter({ hasText: 'Electric blue hermit crab' }).first();
             await electricBlueHermitCard.waitFor({ state: 'visible', timeout: 20000 });
             await electricBlueHermitCard.locator('details summary').click();
             const electricBlueHermitText = await electricBlueHermitCard.innerText();
