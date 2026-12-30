@@ -11153,3 +11153,18 @@ FISH_RESEARCH_PROFILES["galaxias-zebratus"] = {
   reviewedOn: "2026-12-30",
   southAfricaLegal: "EASTERN CAPE — PERMIT REQUIRED: *Galaxias zebratus* is listed in Schedule 1 of the Eastern Cape Environmental Conservation Act 13 of 2003 as an endangered wild animal. Section 103(a) requires a permit to catch or possess it; section 108 controls buying/selling and section 109 controls import, export and transport of listed fish. Keep the species in the catalogue for identification and care, but do not imply permit-free possession or movement in the Eastern Cape. Elsewhere, check the relevant province and municipality and retain proof of lawful origin."
 };
+
+
+FISH_RESEARCH_PROFILES["sandelia-bainsii"] = {
+  ...createPendingFishResearchProfile("sandelia-bainsii"),
+  status: "research-incomplete",
+  reviewedOn: "2026-12-30",
+  southAfricaLegal: "PROVINCE-SPECIFIC PERMIT REQUIRED: *Sandelia bainsii* is listed as an endangered fish in Schedule 1 of the Eastern Cape Environmental Conservation Act 13 of 2003 and the Western Cape Nature and Environmental Conservation Ordinance 19 of 1974. In the Eastern Cape, section 103(a) requires a permit to catch or possess it; sections 108–109 regulate buying/selling and movement/import/export. In the Western Cape, section 52(a) requires a permit to catch or possess it; sections 57(a)–58 regulate trade and movement. It is not listed in the operative 2007 national TOPS list. The 2013 Gazette 36375 revision was published for public comment and did not come into force; the 2023 freshwater TOPS list was withdrawn. Retain for identification and care, but do not imply permit-free possession or movement in the Eastern or Western Cape. Elsewhere, check the relevant province and municipality and retain proof of lawful origin.",
+  sources: [
+    { label: "Eastern Cape Environmental Conservation Act 13 of 2003 — Schedule 1 and sections 103, 108–110", url: "https://docs.eclegislature.gov.za/documents/provincial_acts/Eastern_Cape_Environmental_Conservation_Act.pdf" },
+    { label: "Western Cape Nature and Environmental Conservation Ordinance 19 of 1974", url: "https://d7.westerncape.gov.za/eadp/sites/eadp.westerncape.gov.za/files/atoms/files/Nature_and_Environmental_Conservation_Ordinance_And_Regulations%2C_1974.pdf" },
+    { label: "Operative national TOPS list — Government Gazette 29657 (2007)", url: "https://www.gov.za/sites/default/files/gcis_document/201409/29657a.pdf" },
+    { label: "2013 proposed TOPS revision — published for public comment, not brought into force", url: "https://www.gov.za/sites/default/files/gcis_document/201409/36375gen389.pdf" },
+    { label: "DFFE notice withdrawing the 2023 freshwater TOPS list", url: "https://www.dffe.gov.za/mediarelease/creecy_withdrawalgovernmentnotices" }
+  ]
+};
