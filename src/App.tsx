@@ -652,7 +652,6 @@ function App() {
     currentCategory?.id === 'crustaceans' || currentCategory?.id === 'shrimp-crustaceans' || currentCategory?.id === 'shrimp'
       ? 'Crustaceans'
       : 'Snails and molluscs';
-  const directoryCatalogueRecords = currentCategory?.id === 'fish' ? FISH_CATALOGUE_RECORDS : AQUARIUM_CATALOG;
   const visibleWaterTypeFishRecords = FISH_CATALOGUE_RECORDS.filter(record =>
     isCatalogueRecordVisibleInWaterType(record, currentWaterType)
   );
