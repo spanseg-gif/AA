@@ -1373,6 +1373,17 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Canary wrasse** — *Halichoeres chrysus* · Wrasses · Marine · `halichoeres-chrysus`
 - **Valentini sharpnose puffer** — *Canthigaster valentini* · Puffers · Marine · `canthigaster-valentini`
 - **Yellowtail tang** — *Zebrasoma xanthurum* · Tangs and surgeonfish · Marine · `zebrasoma-xanthurum`
+- **Cardinal Tetra** — *Paracheirodon axelrodi* · Tetras · Freshwater · `paracheirodon-axelrodi`
+- **Harlequin Rasbora** — *Trigonostigma heteromorpha* · Rasboras · Freshwater · `trigonostigma-heteromorpha`
+- **Ember Tetra** — *Hyphessobrycon amandae* · Tetras · Freshwater · `hyphessobrycon-amandae`
+- **Honey Gourami** — *Trichogaster chuna* · Gouramis · Freshwater · `trichogaster-chuna`
+- **Pearl Gourami** — *Trichopodus leerii* · Gouramis · Freshwater · `trichopodus-leerii`
+- **Chili Rasbora** — *Boraras brigittae* · Rasboras · Freshwater · `boraras-brigittae`
+- **Pearl Danio** — *Danio albolineatus* · Danios · Freshwater · `danio-albolineatus`
+- **Celestial Pearl Danio** — *Danio margaritatus* · Danios · Freshwater · `danio-margaritatus`
+- **White Cloud Mountain Minnow** — *Tanichthys albonubes* · Danios · Freshwater · `tanichthys-albonubes`
+- **Sparkling Gourami** — *Trichopsis pumila* · Gouramis · Freshwater · `trichopsis-pumila`
+- **Keyhole Cichlid** — *Cleithracara maronii* · Cichlids · Freshwater · `cleithracara-maronii`
 
 ## Verification status
 
