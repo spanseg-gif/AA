@@ -239,3 +239,19 @@ Added to the canonical catalogue research read model as research candidates only
 Accepted names and aliases were reconciled and the two IDs were checked against the existing candidate map before insertion. NEMBA 2020 List 7 and the operative 2007 TOPS fish list were checked; no exact match was found. This is not blanket legal clearance. Gauteng permits are required for provincial import and sale of live freshwater fish; home-keeping status is not expressly decided by those sections. Other provincial and import checks remain outstanding.
 
 Full evidence and screening notes: `research/catalogue/fish/freshwater-research-batch-87.md`.
+
+
+## Freshwater research batch 88 — four additional candidates (31 December 2026)
+
+Added to the canonical catalogue research read model as research candidates only:
+
+| Common name | Scientific name | Canonical ID |
+|---|---|---|
+| Celestial pearl danio | *Danio margaritatus* | `danio-margaritatus` |
+| White cloud mountain minnow | *Tanichthys albonubes* | `tanichthys-albonubes` |
+| Sparkling gourami | *Trichopsis pumila* | `trichopsis-pumila` |
+| Keyhole cichlid | *Cleithracara maronii* | `cleithracara-maronii` |
+
+Accepted names, synonyms and IDs were checked against the existing fish preview and research-candidate map. NEMBA 2020 List 7 and the operative 2007 freshwater TOPS list were checked; no exact or higher-taxon match was found. This is not blanket legal clearance. NEMBA Notice 2 has a timing condition for alien freshwater fish, and provincial sale, import, movement and release requirements remain separate. Home-possession status remains NOT CHECKED YET pending lawful provenance and province-specific review.
+
+Full research and legal screening: `research/catalogue/fish/freshwater-research-batch-88.md`.
