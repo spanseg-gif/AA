@@ -1916,3 +1916,11 @@ Catalogue entries 151–180 have undergone an initial Feeding evidence inventory
 - Applied the Marine Living Resources Act definition of aquatic plant and Regulation 57 to all four Marine Plant Batch 18 records.
 - The app now distinguishes the permit required for wild marine-algae collection/removal from ordinary home possession; Regulation 57 alone does not state a separate simple-possession ban.
 - Import, trade and provincial requirements remain separate checks. Full evidence is in docs/SA_AQUARIUM_LEGAL_EXCLUSIONS.md, section “Marine macroalgae — Marine Living Resources Act regulation 57”.
+
+
+## Legal audit continuation — axolotl CITES status — 30 December 2026
+
+- Confirmed Ambystoma mexicanum is listed in CITES Appendix II in the Appendices valid from 5 March 2026.
+- International import/export requires applicable CITES documents and any separate South African authorisation. CITES Appendix II alone does not create a blanket domestic home-possession ban.
+- The axolotl remains an audit candidate, not an active catalogue record. Home-keeping status remains NOT CHECKED YET pending provincial and municipal review; do not exclude it solely because a trade permit may be needed.
+- Full notes are recorded in docs/SA_AQUARIUM_LEGAL_EXCLUSIONS.md, section “Axolotl — CITES Appendix II”.
