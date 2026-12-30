@@ -2246,3 +2246,103 @@ Catalogue entries 151–180 have undergone an initial Feeding evidence inventory
 - **Home aquarium status remains NOT CHECKED YET.** No ban, permit requirement or exemption is inferred.
 - Next evidence step: request the complete PN 93/2000, amendments/repeal notices and current territorial application from Buffalo City. Official route: customercare@buffalocity.gov.za; Environmental Health Services East London 043 705 2901 / 2907; customer care 043 722 0660 / 086 111 3017.
 - Full retrieval record and source links: docs/SA_AQUARIUM_LEGAL_EXCLUSIONS.md, “Buffalo City PN 93/2000 — public-source retrieval attempt”.
+
+## Municipal aquarium-law corrections — Buffalo City and four additional municipalities — 30 December 2026
+
+- Buffalo City: corrected the official index reading. PN 93/2000 has a plain tick (“Copy available”) and no old-by-law-review dot. Verified the promulgated Municipal Health Services By-law, 2017, published by Proclamation Notice 11 of 2023 on 10 July 2023. Chapter 15 sections 114–115 and 136 leave the classification of ornamental fish unresolved because fish are not expressly named in the animal/pet definitions. Sections 11 (2023) and 86 (2010) contain repeal wording whose application to PN 93/2000 cannot be determined without the 2000 instrument. Home keeping remains NOT CHECKED YET.
+- Sol Plaatje: applied NOT CHECKED YET; the 2006 animal by-law does not expressly classify fish as pets or other animals.
+- Polokwane: applied NOT CHECKED YET; the March 2023 municipal code index lists an existing animal-keeping by-law, but its operative text and amendments still need a fish-specific review.
+- Mbombela: applied NOT CHECKED YET; kept the 2020 parks/public-open-spaces permit rule within its actual public-space scope and did not apply it to private homes. The separate private-premises animal by-law still needs review.
+- Msunduzi: applied NOT CHECKED YET; the 2022 consolidated by-laws reviewed do not establish a fish-specific home-aquarium permit or exemption.
+- Updated fish legal profile notices for freshwater/brackish and marine-only profiles, added source links, updated the legal exclusion register and added regression coverage. No fish species were added or removed.
+- Validation, merge, deployment and live verification remain pending. Do not treat any of these unresolved statuses as permission or prohibition.
+- Key Buffalo City source: https://greatkeilm.gov.za/web/wp-content/uploads/2024/08/GKM-BY-LAWS-TARIFFS-AND-SEC-49-2.pdf; municipal index: https://www.buffalocity.gov.za/CM/uploads/documents/8953223440797.pdf.
+
+## George Municipality aquarium legal hold — 30 December 2026
+
+- Verified the 2023 gazetted By-law Relating to the Regulating of the Keeping of Dogs, Cats and Other Animals, Provincial Gazette Extraordinary 8794 of 14 July 2023. Section 1.1 includes “other domestic animal, indigenous animal and other wild or exotic animal”; fish are not expressly named. Section 7.1 requires municipal permission for animals as defined on residential premises. Whether ornamental fish fall within that definition remains unresolved.
+- Found a separate combined nuisance/animal by-law PDF on the Municipality's website, published 10 July 2025. It defines “pet” as a tame household animal and section 4 requires permission for animals excluding pets, but its own commencement clause requires Provincial Gazette publication. That publication was not verified, so it is not treated as operative or as having superseded the 2023 gazetted by-law.
+- Applied George status NOT CHECKED YET to freshwater/brackish and marine-only fish legal profiles; added source links, legal-register detail and regression coverage.
+- No fish species were added or removed. Tests, merge, deployment and live verification remain pending.
+- Sources: https://www.george.gov.za/wp-content/uploads/2023/07/GM_Community-Safety-Provincial-gazette-Extra-2023-GJ_8794-Extra-George-Notices.pdf; https://www.george.gov.za/wp-content/uploads/2025/07/GM-Bylaw-Prevention-Public-Nuisances-and-Nuisance-from-Keeping-Animals.pdf.
+
+## Tshwane, Johannesburg and eThekwini municipal aquarium legal corrections — 30 December 2026
+
+- Tshwane: corrected the prior “YES at municipal level” wording to NOT CHECKED YET. The 2017 by-law’s defined animal list does not name fish, and its broad pet definition does not independently settle aquarium-fish status. The 2018 correction did not add fish. Obtain written City confirmation.
+- Johannesburg: applied NOT CHECKED YET. The Public Health By-law defines animal/wild animal and pet without expressly naming fish; sections 118(3), 139 and 144 could affect fish if classified as wild animals. Do not infer a blanket ban or exemption.
+- eThekwini: applied NOT CHECKED YET. The official register lists the Animals By-law 2022 under Draft By-laws. The Public Health By-law PDF located is marked for public participation and is not treated as enacted. Obtain the current gazetted animal-keeping rules.
+- Added these three notices and source links to freshwater/brackish and marine-only fish legal profiles. Corrected the legal exclusion register and added regression tests.
+- No species were added or removed. Tests, merge, deployment and live verification remain pending.
+
+## Inxuba Yethemba municipal aquarium legal hold — 30 December 2026
+
+- Verified the Prevention of Public Nuisances and Public Nuisances Arising from Keeping of Animals By-law in Eastern Cape Provincial Gazette 5503, 22 September 2025.
+- Section 1 defines “animal” to include domestic animals, wild animals, reptiles and certain insects, but excludes pets; “pet” means a tame animal kept in a household. Fish are not expressly named.
+- Section 4(1) requires written municipal permission for animals excluding pets. Whether ornamental fish qualify as household pets or fall under the animal definition remains unresolved; status applied as NOT CHECKED YET.
+- Section 31 repeals earlier municipal by-laws insofar as they relate to matters provided for in the 2025 by-law. The 2013 animal-keeping by-law is not treated as the current rule without considering this clause.
+- Added legal notes and source links to freshwater/brackish and marine-only profiles, updated the legal register and added regression coverage. No species were added or removed.
+- Sources: https://www.saflii.org/za/gaz/ZAECPrGaz/2025/167.pdf#page=81; https://www.saflii.org/za/gaz/ZAECPrGaz/2013/55.pdf#page=43.
+
+## Test wiring correction — 30 December 2026
+
+- The npm test script did not include verification/fish-catalogue-population.test.cjs, despite that file containing catalogue and legal regression assertions.
+- Added the file to the normal npm test command so the new municipal legal checks are included in the standard test suite.
+- The latest branch test suite could not be executed in this environment because the GitHub repository could not be cloned (network DNS unavailable) and no GitHub workflow run is recorded. Do not claim tests passed.
+
+## Rustenburg municipal aquarium legal hold — 30 December 2026
+
+- Rustenburg’s 2024/2025 annual report lists a By-law Relating to the Keeping of Animals and Poultry, promulgated 6 September 2005 in Gazette 6205. Earlier municipal annual reports also list it among by-laws in force.
+- The full gazetted text and any later amendments/repeal notices have not yet been obtained. Aquarium fish coverage and any home-keeping permit requirement remain NOT CHECKED YET.
+- Added the unresolved notice and municipal annual-report sources to freshwater/brackish and marine-only fish legal profiles, legal register and regression tests. No species were added or removed.
+- Source: https://www.rustenburg.gov.za/Documents/RLM%20ANNUAL%20REPORT%20-%202024-25%20%28FINAL%29.pdf.
+
+## Mahikeng (formerly Mafikeng) aquarium legal hold — 30 December 2026
+
+- Reviewed Mafikeng Local Municipality's By-law Relating to the Keeping of Animals, North West Provincial Gazette 6548, Local Authority Notice 464, 4 November 2008.
+- Section 1's animal definition includes “other domestic animals or birds” and captive/controlled wild animals, wild birds or reptiles; fish are not expressly named. The separate pets list does not include fish.
+- Section 2 requires written municipal permission for animals excluding pets, with an exception for agricultural-zoned land. Whether ornamental fish count as “other domestic animals” is unresolved, so home aquarium fish remain NOT CHECKED YET.
+- Section 14 repeals earlier animal-keeping by-laws. Mahikeng's current official website lists an Animal Pound By-law, but this does not establish the current status of the 2008 household animal-keeping by-law.
+- Added the notice and primary Gazette/current municipal sources to freshwater/brackish and marine-only fish legal profiles, legal register and regression tests. No fish species were added or removed.
+- Sources: https://www.saflii.org/za/gaz/ZANWPrGaz/2008/95.pdf#page=16; https://www.mahikeng.gov.za/documents/bylawsandtariffs/; https://www.mahikeng.gov.za/download/animal-pound-bylaw/.
+- Automated tests, merge, deployment and live verification remain pending.
+
+## Bojanala District health by-law scope check — Rustenburg aquarium audit — 30 December 2026
+
+- Reviewed the Bojanala Platinum District Municipal Health Services Public Health By-law, 2022, North West Provincial Gazette 8416, Local Authority Notice 261.
+- Section 1 defines “animal” to include specified livestock, dogs, cats, other domestic animals, and captive/controlled wild animals or reptiles; fish are not expressly named. Section 20.1(2) restricts keeping an animal other than an approved pet on an erf in a proclaimed township.
+- This district by-law does not expressly classify aquarium fish as animals. It therefore does not establish a fish-specific permit requirement on the wording reviewed, but it does not resolve the separate Rustenburg 2005 animal-keeping by-law, which remains NOT CHECKED YET.
+- Applied the scope distinction to Rustenburg’s fish legal notice and source list. No species were added or removed.
+- Official Gazette: https://gpwonline.sharepoint.com/sites/gpw-web/Shared%20Documents/Provincial/2021-2024/8416%2020-9%20NWest.pdf.
+
+## Dr Kenneth Kaunda District fish health by-law correction — 30 December 2026
+
+- Replaced reliance on the 2012 district Municipal Health By-law with the current **Dr Kenneth Kaunda District Municipality Municipal Health By-law**, North West Provincial Gazette 8858, 1 July 2025. The 2025 by-law expressly repeals the 2012 municipal health by-law.
+- The district comprises JB Marks, City of Matlosana and Maquassi Hills.
+- Section 3(1)(r) specifically mentions domesticated fish generally regarded as pets when describing a health nuisance. Sections 16(1) and 18(1) apply nuisance controls to fish kept for any purpose and prohibit keeping fish in a manner that creates a municipal health nuisance. Section 19 sets rules for disposing of dead fish and transporting carcasses.
+- No general permit requirement for an ordinary home aquarium was identified in these fish-specific provisions. This does not override separate local-municipality rules or national/provincial species, import, sale and transport requirements.
+- Applied the current district-level notice and sources to freshwater/brackish and marine-only fish profiles, legal register and regression tests. No species were added or removed.
+- Sources: https://www.saflii.org/za/gaz/ZANWPrGaz/2025/80.pdf#page=39; https://www.kaundadistrict.gov.za/documents/idp/2025-26%20IDP%20Review%20Document%20-%20May%202025.pdf.
+
+## Ngaka Modiri Molema District draft by-law status — 30 December 2026
+
+- Checked the District Municipality's official by-law register and Municipal Health Services page. The register currently lists the Municipal Health Services By-Laws posted on 28 August 2024 and updated 3 September 2024 as **Draft**.
+- The draft has not been treated as enacted law. No promulgated district Municipal Health Services By-law settling aquarium fish was identified in the official register reviewed.
+- The District Municipality provides municipal health services across Mahikeng, Ditsobotla, Ramotshere Moiloa, Ratlou and Tswaing. District-level aquarium-fish status remains NOT CHECKED YET pending the enacted instrument or written confirmation. Mahikeng's 2008 local animal-keeping by-law remains a separate unresolved item.
+- Applied the district notice and official source links to freshwater/brackish and marine-only fish profiles, legal register and regression tests. No fish species were added or removed.
+- Sources: https://www.nmmdm.gov.za/bylaws/; https://www.nmmdm.gov.za/download/municipal-health-services-draft-by-laws/; https://www.nmmdm.gov.za/.
+
+## Ramotshere Moiloa animal-keeping by-law legal hold — 30 December 2026
+
+- Confirmed that the **By-law Relating to the Keeping of Animals** was promulgated as Local Authority Notice 107 of 2015 in North West Provincial Gazette 7511 on 3 August 2015.
+- The full operative text has not yet been obtained for review. The Municipality's current online by-law page does not list it, but that incomplete web list is not proof of repeal.
+- The 2014/2015 annual report described animal licensing/control and public-nuisance control as local responsibilities; later competency information needs reconciliation. The fish/pet definitions and any household permit rule remain NOT CHECKED YET.
+- Applied the unresolved notice and sources to freshwater/brackish and marine-only fish profiles, legal register and regression tests. No fish species were added or removed.
+- Sources: https://archive.opengazettes.org.za/archive/ZA-NW/2015/provincial-gazette-ZA-NW-vol-258-no-7511-dated-2015-08-03.pdf; https://ramotshere.gov.za/documents/laws; https://www.ramotshere.gov.za/sites/default/files/2025-05/IDP%202025.docx%202.pdf.
+
+## Ditsobotla, Ratlou and Tswaing municipal legal holds — 30 December 2026
+
+- **Ditsobotla:** the official 2023/2024 draft-by-law notice lists property rates, credit control/debt management and tariffs, not animal keeping. The Financial Recovery Plan says most by-laws were at draft stage and enforcement was weak. This does not prove an older animal by-law was repealed; home aquarium fish remain NOT CHECKED YET.
+- **Ratlou:** the 2023/2024 Annual Report says animal licensing/control and public-nuisance control are not local-municipality functions, identifies the provincial Department of Rural, Environment and Agricultural Development as responsible for animal licensing/control, and identifies the district municipality as responsible for district services. Current operative fish-specific rules remain NOT CHECKED YET.
+- **Tswaing:** the 2025/2026 IDP and Community Services material do not identify an enacted animal-keeping by-law or settle household fish classification. District health by-laws remain draft on the official Ngaka Modiri Molema register. Home aquarium fish remain NOT CHECKED YET.
+- Applied all three notices and source links to freshwater/brackish and marine-only fish profiles, legal register and regression tests. No fish species were added or removed.
+- Sources: https://ditsobotla.gov.za/index.php/notices/public-notices?download=35%3Acall-for-comments-on-draft-by-laws-and-draft-policies-2023-2024; https://www.ditsobotla.gov.za/index.php/mfma-documents/59-institutional-strategies-and-planning/60-financial-recovery-plan?download=9%3Adraft-frp-report; https://www.ratlou.gov.za/uploads/2025/02/Ratlou%20Annual%20Report%202023-2024.pdf; https://lg.treasury.gov.za/supportingdocs/NW382/NW382_IDP%20Final_2025_Y_20250619T112603Z_spelele2506.pdf.
