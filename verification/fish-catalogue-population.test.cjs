@@ -77,6 +77,7 @@ test('all 340 freshwater/brackish plant records carry the completed 2026 CITES s
   const plantSource = fs.readFileSync(path.join(root, 'src/data/plant-catalogue.ts'), 'utf8');
   assert.equal((plantSource.match(/CITES Appendices I–III valid from 5 March 2026 were also checked/g) || []).length, 340);
   assert.ok(legalExclusions.includes('No exact CITES-listed species or genus match was found among the 340 plant records'));
+  assert.ok(legalExclusions.includes('111 unique genera and synonym genera'));
   assert.ok(plantSource.includes('HIGH-PRIORITY LEGAL REVIEW'));
   assert.ok(plantSource.includes('HIGH-RISK REGULATORY HOLD'));
 });
