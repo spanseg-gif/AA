@@ -14,7 +14,7 @@ export type CatalogueResearchCandidate = {
   summary?: string;
   caution?: string;
   sourceUrl?: string;
-  batch?: 1 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60 | 61 | 62 | 63 | 64 | 65 | 66 | 67 | 68 | 69;
+  batch?: 1 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60 | 61 | 62 | 63 | 64 | 65 | 66 | 67 | 68 | 69 | 70;
   aliases?: string[];
   references?: string[];
   researchNotes?: string[];
@@ -2656,3 +2656,16 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = [
   }
   return candidate;
 }).filter(candidate => candidate.id !== 'cambarellus-diminutus') as CatalogueResearchCandidate[];
+
+  ,
+  {
+    id: 'za-marine-cerithium-lutosum', commonName: "Variable cerith snail", scientificName: 'Cerithium lutosum',
+    category: 'Snails and molluscs', subcategory: "Sand and detritus snails", waterTypes: ['Marine'],
+    aliases: ["Dwarf cerith","Variable cerith","Cerithium variabile","Cerithium bermudae","Cerithium biminiense","Cerithium eriense","Cerithium ferrugineum","Cerithium mutabile","Cerithium rissoide","Cerithium sagre","Cerithium thomasiae","Cerithium versicolor","Cerithium alabastrum","Cerithium megasoma"],
+    summary: "Small western Atlantic cerith gastropod found in shallow reef, bay, mangrove and seagrass habitats. Published species records place its shell length at roughly 13–20 mm; do not transfer the larger size claims for unidentified Cerithium trade specimens to this species.",
+    caution: 'Research-only candidate; not approved as a guaranteed algae-control or cleanup snail. Cerithium genus research indicates grazing on diatoms, microalgae and organic detritus, but species-specific home-aquarium feeding rates, minimum tank size and compatibility are not established. Marine mollusc possession and keeping remain subject to South African Marine Living Resources Act Regulation 55(1) and written DFFE clarification. Do not collect from the sea or assume retail availability authorises home possession.',
+    sourceUrl: "https://www.marinespecies.org/aphia.php?id=419522&p=taxdetails", batch: 70,
+    references: ["https://www.marinespecies.org/aphia.php?id=419522&p=taxdetails","https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=72135","https://www.sealifebase.org/summary/Cerithium-lutosum.html","https://panamabiota.org/stri/taxa/index.php?clid=0&taxauthid=1&tid=40184","https://repository.si.edu/bitstream/handle/10088/5554/SCtZ-0510-Lo_res.pdf?isAllowed=y&sequence=1"],
+    researchNotes: ['Pre-add screening: accepted name and recorded synonyms checked against current catalogue and alias strings; no duplicate record or alias collision found. Taxonomic databases recognise Cerithium lutosum Menke, 1828 as accepted; synonym sets differ slightly among WoRMS, ITIS and regional registers, so the alias list records only the cross-checked names.', 'Pre-add legal screen: no exact accepted-name or synonym match identified in NEMBA 2020 List 10, Marine TOPS Notice 476/2017, MLRA Annexure 9 or the AA exclusion register. This negative screen is not blanket legal clearance. CITES status is not asserted as cleared; verify current appendices and source-country export requirements for any specimen.', 'MLRA Regulation 55(1) permit hold remains for marine invertebrates. Home possession remains NOT CHECKED YET pending written DFFE clarification. Collection, import, trade, movement and provincial/municipal requirements are separate.', 'Species is extant and accepted in WoRMS/ITIS. SeaLifeBase reports maximum size about 2 cm; a regional natural-history source reports shell size about 13 mm. Cerithium genus-level anatomical research indicates diatom and microalgae grazing with detritus and sand in gut contents, but this is not species-specific captive feeding proof.', 'No reliable species-specific minimum aquarium size, feeding frequency, lifespan, breeding success or tankmate compatibility was established in this intake. Keep as a research candidate only.'],
+    reviewedOn: '2026-12-30', status: 'Research candidate — not verified for stocking advice'
+  }
