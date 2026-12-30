@@ -51,6 +51,10 @@ test('fish register contains 856 unique canonical listings', () => {
 
 
 
+test('pending fish show a provisional South African home-keeping answer until a species-specific rule is found', () => {
+  assert.match(data, /southAfricaLegal: 'YES — No South African home-keeping restriction has been identified in the checks completed so far/);
+});
+
 test('public fish profiles hide internal research completion labels and show current inventory progress', () => {
   assert.doesNotMatch(app, /RESEARCH INCOMPLETE · OPEN ITEMS SHOWN|RESEARCHED DRAFT · REVIEW STILL OPEN/);
   assert.match(app, /856 unique listings across 42 populated groups/);
