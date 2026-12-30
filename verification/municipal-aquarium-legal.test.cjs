@@ -24,6 +24,7 @@ const municipalNotes = [
   'mahikengMunicipalFishNote',
   'nelsonMandelaBayMunicipalFishNote',
   'kougaMunicipalFishNote',
+  'ndlambeMunicipalFishNote',
 ];
 
 const unresolvedStatuses = [
@@ -41,6 +42,7 @@ const unresolvedStatuses = [
   'Mahikeng home aquarium fish: NOT CHECKED YET',
   'Nelson Mandela Bay home aquarium fish: NOT CHECKED YET',
   'Kouga home aquarium fish: NOT CHECKED YET',
+  'Ndlambe home aquarium fish: NOT CHECKED YET',
   'Ngaka Modiri Molema district home aquarium fish: NOT CHECKED YET',
   'Ramotshere Moiloa home aquarium fish: NOT CHECKED YET',
   'Ditsobotla home aquarium fish: NOT CHECKED YET',
@@ -173,6 +175,14 @@ test('Kouga draft animal by-law is not treated as enacted and aquarium fish stat
   assert.ok(catalogue.includes('no Gazette number/date or Council approval recorded'), 'Missing draft approval and Gazette details must remain visible');
   assert.ok(legalExclusions.includes('Kouga home aquarium fish: NOT CHECKED YET'), 'Legal register must retain unresolved status');
   assert.ok(legalExclusions.includes('July 2025 public notice is a request for comments'), 'Public participation notice must not be treated as promulgation');
+});
+
+test('Ndlambe aquarium fish status remains unresolved under the municipal animal by-law', () => {
+  assert.ok(catalogue.includes('const ndlambeMunicipalFishNote ='), 'Ndlambe legal hold must be defined');
+  assert.ok(catalogue.includes('ndlambeMunicipalFishNote'), 'Ndlambe legal hold must be applied to both fish profile paths');
+  assert.ok(catalogue.includes('Pet” means a tame animal kept in a household for companionship or amusement'), 'Ndlambe pet definition must be recorded');
+  assert.ok(catalogue.includes('Agri Eastern Cape and Others v Ndlambe Municipality and Others [2021] ZAECGHC 116'), 'Relevant High Court interpretation must be cited');
+  assert.ok(legalExclusions.includes('Ndlambe home aquarium fish: NOT CHECKED YET'), 'Legal register must retain unresolved status');
 });
 
 test('the focused municipal legal regression suite is included in npm test', () => {
