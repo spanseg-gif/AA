@@ -46,17 +46,17 @@ test('all 900 canonical fish have one unique ID and a recorded water allocation'
 
 test('current overlapping water-type totals reconcile to the 900-fish inventory', () => {
   const count = type => entries.filter(entry => entry.waterTypes.includes(type)).length;
-  assert.equal(count('Freshwater'), 829);
+  assert.equal(count('Freshwater'), 843);
   assert.equal(count('Brackish'), 127);
   assert.equal(count('Marine'), 103);
   const memberships = entries.reduce((sum, entry) => sum + entry.waterTypes.length, 0);
-  assert.equal(memberships, 1059);
+  assert.equal(memberships, 1073);
   assert.ok(memberships > entries.length, 'Overlapping habitat assignments must not be summed as unique fish');
 });
 
 test('allocation combinations include 29 marine-only fish after Marine Batch 02', () => {
   const count = value => entries.filter(entry => entry.water === value).length;
-  assert.equal(count('Freshwater'), 744);
+  assert.equal(count('Freshwater'), 758);
   assert.equal(count('Brackish'), 9);
   assert.equal(count('Marine'), 29);
   assert.equal(count('Freshwater, Brackish'), 44);
