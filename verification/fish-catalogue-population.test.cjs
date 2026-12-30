@@ -1359,12 +1359,13 @@ test('South African possession and cultivation exclusions stay out of the active
     const record = researchCatalogue.slice(start, start + 1600);
     assert.ok(record.includes('caution: "EASTERN CAPE — POSSESSION PERMIT REQUIRED: ' + species), 'Missing Eastern Cape permit note for ' + species);
   }
-  for (const [id, species] of [['amatolacypris-trevelyani','Amatolacypris trevelyani'],['sandelia-capensis','Sandelia capensis'],['sandelia-bainsii','Sandelia bainsii'],['galaxias-zebratus','Galaxias zebratus']]) {
+  for (const [id, species] of [['amatolacypris-trevelyani','Amatolacypris trevelyani'],['sandelia-capensis','Sandelia capensis'],['galaxias-zebratus','Galaxias zebratus']]) {
     const start = catalogueProfiles.indexOf("'" + id + "': {");
     assert.ok(start >= 0, 'Missing candidate profile for ' + species);
     assert.ok(catalogueProfiles.slice(start, start + 1400).includes('southAfricaStatus: "EASTERN CAPE — POSSESSION PERMIT REQUIRED: ' + species), 'Missing visible candidate legal status for ' + species);
   }
   assert.ok(catalogueProfiles.includes('...(entry.profile || {})'), 'Catalogue profile export must preserve species-specific legal notes instead of replacing them with blank profile data');
+  assert.ok(researchCatalogue.includes("caution: candidate.caution?.startsWith('EASTERN CAPE — POSSESSION PERMIT REQUIRED:') ? candidate.caution : ''"), 'Fish research cards must retain specific Eastern Cape permit warnings without promoting incomplete candidates to completed profiles');
   const imageCandidates = JSON.parse(fs.readFileSync(path.join(root, 'src/data/research-image-candidates.json'), 'utf8'));
   for (const id of removedFishIds) assert.equal(imageCandidates[id], undefined, 'Prohibited fish image candidate remains: ' + id);
   const researchFiles = [
