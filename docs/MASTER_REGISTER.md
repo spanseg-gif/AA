@@ -2347,3 +2347,13 @@ Catalogue entries 151–180 have undergone an initial Feeding evidence inventory
 - Applied the notice and source links to freshwater/brackish and marine-only fish profiles, updated the legal exclusion register and added regression coverage.
 - No fish species were added or removed. Automated tests, merge, deployment and live verification remain pending.
 - Sources: https://www.nelsonmandelabay.gov.za/datarepository/documents/qzRgT_Prevention%20of%20public%20nuisances%20and%20public%20nuisances%20arising%20from%20keeping%20animals%20Bay-Law%20-%20Public%20Health.pdf; https://nmbm.co.za/DataRepository/Documents/approved-2025-26-idp-edition-4-with-annexures_p6UdK.pdf; https://www.nelsonmandelabay.gov.za/datarepository/documents/kha3H_Municipal%20Health%20By-Law%20part%20A%20FINE%20SCHEDULES.pdf.
+
+
+## Kouga municipal aquarium legal hold — 30 December 2026
+
+- The Municipality's official by-law register lists the Prevention of Public Nuisances and Keeping of Animals By-law as gazetted on 28 February 2007, Eastern Cape Provincial Gazette 1678. The complete operative text and amendments have not yet been checked for aquarium fish.
+- Council considered a revised by-law in 2024. The Council report says it would take effect only after Provincial Gazette publication. The 2025/26 Council action sheet still records the revision as with Legal Services and proceeding to public participation.
+- The Municipality's 2025 Keeping of Animals By-law copy is expressly marked DRAFT and contains no Council approval or Gazette details. Notice 140/2025 invited comments; it is not evidence of promulgation. The draft is not treated as operative or as repealing the 2007 by-law.
+- Applied Kouga status NOT CHECKED YET to freshwater/brackish and marine-only fish legal profiles, added official sources, legal-register detail and regression coverage.
+- No fish species were added or removed. Automated tests, merge, deployment and live verification remain pending.
+- Sources: https://www.kouga.co.za/download/6107; https://www.kouga.gov.za/download/5806; https://www.kouga.gov.za/download/6249; https://www.kouga.gov.za/download/6410; https://www.kouga.gov.za/notice/keeping-of-animals-by-law-notice-140-2025.
