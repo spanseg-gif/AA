@@ -1636,3 +1636,19 @@ Three gastropod candidates were screened before insertion: *Cerithium caeruleum*
 - **Continuing legal hold:** Regulation 55(1) creates a permit concern for marine invertebrate keeping/possession. Home keeping remains **NOT CHECKED YET** pending written DFFE clarification. Collection, import, domestic trade, provincial movement and municipal requirements remain separate.
 
 Full intake record: `research/catalogue/invertebrates/marine-mollusc-batch-65.md`.
+
+## Supplier research batch 63 — marine crustacean deduplication and legal audit — 30 December 2026
+
+Six accepted aquarium-relevant species were retained after review: *Gnathophyllum americanum*, *Urocaridella antonbruunii*, *Alpheus armatus*, *Alpheus soror*, *Alpheus immaculatus* and *Petrolisthes galathinus*.
+
+- **NEMBA List 10 (2020):** no exact listed-taxon match among the six retained names or recorded synonyms.
+- **NEMBA List 9:** freshwater-invertebrate schedule; not used as a marine clearance.
+- **MLRA Annexure 9:** no retained candidate matches a named prohibited group. The *Tetralia nigrolineata* crab was held outside the active catalogue because it is obligately associated with *Acropora* hard corals, and Annexure 9 names hard corals (Order Scleractinia) as prohibited aquarium organisms. This is a host-based hold, not a claim that the crab itself is listed.
+- **Marine TOPS Notice 476/2017:** no exact-name match among the six retained candidates.
+- **CITES Appendices I, II and III valid from 5 March 2026:** no exact-name match or crustacean higher-taxon listing found.
+- **Duplicate cleanup:** removed duplicate records for *Lysmata amboinensis*, *Lysmata debelius*, *Stenopus hispidus* and *Thor amboinensis*. Merged *Periclimenes brevicarpalis* into *Ancylocaris brevicarpalis* and *Neopetrolisthes ohshimai* into *Neopetrolisthes maculatus*.
+- **Other holds:** *Alpheus rubromaculatus* is not collected for the home aquarium trade; *Alpheus ochrostriatus* is an unaccepted/nomen-nudum name used for an unidentified golden pistol shrimp trade label. Neither remains active.
+- **Marine ornamental imports:** DFFE requires a Fisheries Management import permit for marine ornamental specimens intended for aquarium display, including hobbyist aquaria. Official guidance: https://www.dffe.gov.za/fim_rightspermit_importsexports.
+- **Home keeping:** remains NOT CHECKED YET pending written DFFE clarification of MLRA Regulation 55(1) for marine invertebrates. Import, collection, domestic trade, provincial movement, municipal rules and lawful source remain separate checks.
+
+Full species evidence and synonym reconciliation: `research/catalogue/marine-crustaceans-batch-05.md`.
