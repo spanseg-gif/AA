@@ -1574,3 +1574,17 @@ Ten additional marine crustacean candidates were checked before catalogue insert
 **Continuing legal hold:** MLRA Regulation 55(1) remains unresolved for private aquarium keeping of marine invertebrates. Home keeping for all ten remains **NOT CHECKED YET** pending written DFFE clarification. Import, collection, domestic sale/purchase, provincial movement, municipal rules and release are separate legal questions. Do not advise release into natural waters.
 
 Full species notes and sources: `research/catalogue/marine-crustaceans-batch-03.md`.
+
+## Marine crustacean batch 61 — retrospective legal reconciliation and three pre-add additions — 30 December 2026
+
+The following 13 marine crustacean identities were checked: *Calcinus elegans*, *Enoplometopus debelius*, *Enoplometopus occidentalis*, *Lysmata grabhami*, *Lysmata kuekenthali*, *Ancylomenes pedersoni*, *Hymenocera picta*, *Rhynchocinetes durbanensis*, *Saron marmoratus*, *Stenopus tenuirostris*, *Dardanus megistos*, *Dardanus pedunculatus* and *Stenopus scutellatus*. Ten records were already present when the audit resumed; their check is retrospective. The last three were screened before insertion.
+
+- **NEMBA List 10:** no exact listed-taxon match among the 13 names. List 10 includes other named taxa such as *Carcinus maenas*, *Fenneropenaeus indicus*, *Litopenaeus vannamei* and *Penaeus monodon*; these are not synonyms of the records reviewed here.
+- **NEMBA List 9:** freshwater-invertebrate schedule; not used as a marine clearance. Existing freshwater crayfish restrictions remain unchanged.
+- **MLRA Annexure 9:** no candidate matches a named prohibited group. *Enoplometopus* reef lobsters belong to Enoplometopidae, not the prohibited rock-lobster family Palinuridae. *Calcinus* and *Dardanus* are hermit crabs in Diogenidae. The shrimp genera are outside the named Annexure 9 groups.
+- **Marine TOPS Notice 476/2017:** exact-name/genus searches for the reviewed candidates returned no match.
+- **CITES:** exact-name searches found no match in the current Appendices I, II and III valid from 5 March 2026. No general Crustacea or Decapoda listing applies. A CITES-hosted working document reproduces a Florida state marine-life rule listing some shrimp and hermit crab groups; this is not a CITES listing and is not South African law.
+- **Marine ornamental imports:** DFFE states that marine ornamental specimens intended for aquarium display, including a hobbyist or commercial aquarium, require an import permit issued by DFFE Fisheries Management. This is separate from CITES/TOPS checks and does not settle domestic possession or sale.
+- **Important continuing legal hold:** Regulation 55(1) of the Marine Living Resources Act remains unresolved for private aquarium keeping of marine invertebrates. Home keeping remains **NOT CHECKED YET** pending written DFFE clarification. Collection, domestic trade, provincial movement, municipal rules and lawful source remain separate checks. Do not advise release into natural waters.
+
+Full notes: `research/catalogue/marine-crustaceans-batch-03.md`.
