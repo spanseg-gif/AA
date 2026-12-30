@@ -36,7 +36,7 @@ export const WATER_TYPE_CATEGORIES: Record<WaterType, OrganismCategory[]> = {
   ],
   Marine: [
     { id: 'fish', label: 'Fish', description: 'Marine fish groups', subcategories: ['Reef fish', 'Damselfish', 'Clownfish', 'Tangs and surgeonfish', 'Wrasses', 'Gobies', 'Other marine fish'] },
-    { id: 'crustaceans', label: 'Shrimp and other crustaceans', description: 'Marine shrimp, crabs and other crustaceans', subcategories: ['Cleaner shrimp', 'Peppermint shrimp', 'Other marine shrimp', 'Marine crabs', 'Hermit crabs', 'Other marine crustaceans'] },
+    { id: 'crustaceans', label: 'Shrimp and other crustaceans', description: 'Marine shrimp, crabs and other crustaceans', subcategories: ['Cleaner shrimp', 'Peppermint shrimp', 'Pistol shrimp', 'Other marine shrimp', 'Marine crabs', 'Hermit crabs', 'Reef lobsters', 'Mantis shrimp', 'Other marine crustaceans'] },
     { id: 'molluscs', label: 'Snails and molluscs', description: 'Marine gastropods and other molluscs', subcategories: ['Reef-associated snails', 'Other marine gastropods', 'Bivalves', 'Other marine molluscs'] },
     { id: 'corals', label: 'Corals', description: 'Coral groups; care varies by species', subcategories: ['Soft corals', 'Large Polyp Stony (LPS) corals', 'Small Polyp Stony (SPS) corals', 'Other recognised coral groups'] },
     { id: 'anemones', label: 'Anemones', description: 'Anemones are separate from corals', subcategories: ['Clownfish-hosting anemones', 'Other sea anemones'] },
