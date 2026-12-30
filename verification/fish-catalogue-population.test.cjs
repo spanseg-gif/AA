@@ -1586,11 +1586,8 @@ test('South African possession and cultivation exclusions stay out of the active
   ].map(file => fs.readFileSync(path.join(root, file), 'utf8')).join('\n');
   for (const id of removedFishIds) assert.ok(!researchFiles.includes("'" + id + "':"), 'Protected fish profile remains: ' + id);
   assert.ok(!researchCatalogue.includes('"id":"cherax-cainii"'), 'Permit-required Smooth Marron remains in research candidates');
-  assert.ok(researchCatalogue.includes("id: 'tarebia-granifera'") && researchCatalogue.includes('SOUTH AFRICA — CATEGORY 1b INVASIVE SPECIES') && researchCatalogue.includes('Possession is exempted from the section 71(3) restriction'), 'Tarebia granifera must remain as a possession-exempt Category 1b research candidate with a warning against other restricted activities');
-  for (const id of ['cherax-destructor','cherax-quadricarinatus','faxonius-limosus']) {
-    const start = researchCatalogue.indexOf('"id":"' + id + '"');
-    assert.ok(start >= 0, 'Possession-exempt invasive crayfish should remain: ' + id);
-    assert.ok(researchCatalogue.slice(start, start + 1000).includes('Possession is exempted from the section 71(3) restriction'), 'The possession exemption and separate activity prohibitions must be stated for ' + id);
+  for (const id of ['cherax-destructor','cherax-quadricarinatus','faxonius-limosus','tarebia-granifera']) {
+    assert.ok(!researchCatalogue.includes('"id":"' + id + '"') && !researchCatalogue.includes("id: '" + id + "'"), 'NEMBA List 9 acquisition-restricted organism must be excluded from aquarium research candidates: ' + id);
   }
   const excludedPlantIds = [
     'azolla-caroliniana','azolla-filiculoides','azolla-mexicana','azolla-pinnata',
