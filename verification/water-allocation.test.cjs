@@ -193,7 +193,7 @@ test('Marine crustacean batch 63 is deduplicated and six retained candidates hav
 });
 
 
-test('Least crayfish is correctly assigned to Fresh Water and kept out of the marine legal branch', () => {
+test('Least crayfish is classified as Fresh Water but held outside active candidates pending NEMBA clearance', () => {
   const p = catalogueResearch.indexOf('"id":"cambarellus-diminutus"');
   assert.ok(p >= 0, 'Least crayfish candidate must exist');
   const e = catalogueResearch.indexOf('},', p);
@@ -206,7 +206,8 @@ test('Least crayfish is correctly assigned to Fresh Water and kept out of the ma
   assert.match(app, /candidate\.waterTypes\?\.includes\('Marine'\)/, 'Marine import permit note must be limited to Marine candidates');
   assert.match(app, /candidate\.waterTypes\?\.includes\('Freshwater'\)/, 'Freshwater crayfish must use a separate legal note');
   assert.match(freshwaterCrayfishReview, /NEMBA List 9 \(2020\)/);
-  assert.match(freshwaterCrayfishReview, /Home keeping:[\\s\\S]*NOT CHECKED YET/);
+  assert.match(freshwaterCrayfishReview, /Home keeping \/ acquisition:[\\s\\S]*PERMIT REQUIRED unless a qualifying Notice 2 exemption is documented/);
+  assert.match(catalogueResearch, /\.filter\(candidate => candidate\.id !== 'cambarellus-diminutus'\)/, 'Least crayfish must not appear in the active aquarium candidate list without legal clearance');
   assert.match(freshwaterCrayfishReview, /not a marine or brackish species/i);
 });
 
