@@ -472,7 +472,7 @@ The North West Nature Conservation Ordinance 12 of 1983 has the same Schedule 10
 - North West: sections 79–81 of Ordinance 12 of 1983 regulate release, sale of live freshwater fish and import of live fish; possession provisions address fish suspected of unlawful capture.
 - Western Cape: the current fish-specific rules remain in the Nature and Environmental Conservation Ordinance 19 of 1974 while the Western Cape Biodiversity Act 6 of 2021 is only partly in force and its implementing species regulations remain in draft. Section 50 requires a permit before placing or introducing live fish or aquatic growth into inland waters. Section 57(b) requires a permit to sell, buy or transport live carp, bluegill sunfish, trout, black bass or banded tilapia; it does not by itself prohibit ordinary home possession. Section 58(a) requires a permit to import any live fish or spawn into the Province. Section 52(a) requires a permit to catch or possess Schedule 1 endangered fish; active AA matches are *Amatolacypris trevelyani* (listed as *Barbus trevelyani*) and *Sandelia capensis*. The app shows the general import note on fish profiles, the release note on freshwater fish, and individual Schedule 1/trade warnings where a species matches.
 - Eastern Cape: sections 103, 108 and 109 of Act 13 of 2003 regulate possession/capture of listed endangered fish, buying/selling of specified fish and import/export/transport of live indigenous or listed fish.
-- Northern Cape: section 43(1) of Act 9 of 2009 applies to all live fish or spawn unless the exact species is listed in Schedule 6. Section 55 separately prohibits Schedule 6 invasive species. The current active AA fish register has 856 records; 870 are not in Schedule 6 and need a section 43 permit for possession, import, export or transport in the Province. The only exact Schedule 6 match is *Cyprinus carpio* (Common Carp), which is subject to the section 55 invasive-species prohibition. *Nothobranchius rachovii* remains excluded under national TOPS. White Steenbras (*Lithognathus lithognathus*) is not on the current national TOPS list but still needs the Northern Cape section 43 permit because it is not a Schedule 6 fish.
+- Northern Cape: section 43(1) of Act 9 of 2009 applies to all live fish or spawn unless the exact species is listed in Schedule 6. Section 55 separately prohibits Schedule 6 invasive species. The current active AA fish register has 871 records; 870 are not in Schedule 6 and need a section 43 permit for possession, import, export or transport in the Province. The only exact Schedule 6 match is *Cyprinus carpio* (Common Carp), which is subject to the section 55 invasive-species prohibition. *Nothobranchius rachovii* remains excluded under national TOPS. White Steenbras (*Lithognathus lithognathus*) is not on the current national TOPS list but still needs the Northern Cape section 43 permit because it is not a Schedule 6 fish.
 
 ## City of Johannesburg municipal aquarium-keeping review — 30 December 2026
 
@@ -650,7 +650,7 @@ Section 41 requires a permit to place or introduce a live fish or other animal i
 ### App changes
 
 The Northern Cape note is now attached to all 871 active fish profiles:
-- 855 fish show the section 43 permit requirement for possession, import, export and transport.
+- 870 fish show the section 43 permit requirement for possession, import, export and transport.
 - Common Carp has a separate section 55 invasive-species warning; the koi form is explicitly left unresolved pending written provincial guidance.
 - Banded Tilapia carries the additional section 44 buy/sell permit note.
 
@@ -788,7 +788,7 @@ Regulation 12 says that, without a permit, no person may import into the Provinc
 
 - This means some fish may need a permit to be kept at home in the Free State, not only to be imported, sold or released.
 - The exact Department of Agriculture consolidated list referred to in Regulation 12 was not located in the public sources checked. The current national NEMBA List 7 is available, but we have not confirmed that it is identical to the older Department of Agriculture list.
-- The 856 active AA fish were checked against the current national NEMBA List 7; only Common Carp (*Cyprinus carpio*) matched. That does **not** clear the other fish under Regulation 12 until the Department of Agriculture list is confirmed.
+- The 871 active AA fish were checked against the current national NEMBA List 7; only Common Carp (*Cyprinus carpio*) matched. That does **not** clear the other fish under Regulation 12 until the Department of Agriculture list is confirmed.
 - Therefore, Free State home-keeping status under Regulation 12 is **NOT YET CHECKED** for every active fish until the exact referenced list is obtained or the provincial authority confirms that the current NEMBA list is the relevant list.
 
 ### Section 28 — import, sale and release of live fish
@@ -801,7 +801,7 @@ Regulation 14 requires a permit to import into the Province, sell alive or place
 
 ### App changes
 
-- All 856 fish profiles now state that Free State captivity status is **NOT YET CHECKED** against the Regulation 12 list, and separately explain the section 28 import, seller and release permits.
+- All 871 fish profiles now display the Free State regional legal status is **NOT YET CHECKED** against the Regulation 12 list, and separately explain the section 28 import, seller and release permits.
 - Aquarium invertebrate research profiles carry the Regulation 14 import, sale and release warning.
 - Aquatic plants remain covered by the separate section 29 and Schedule 5 review already recorded above. The current plant source contains four Azolla entries, Egeria densa, Myriophyllum spicatum, Pistia stratiotes and Salvinia auriculata. The Azolla entries remain held out because the Gazette taxonomy does not resolve the catalogue identities precisely; Egeria densa, Myriophyllum spicatum and Pistia stratiotes remain excluded as national legal holds; Salvinia auriculata remains visible only as a provincial permit-only plant with the Free State and Eastern Cape warnings.
 
