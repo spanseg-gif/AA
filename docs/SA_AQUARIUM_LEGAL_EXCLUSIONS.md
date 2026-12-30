@@ -767,3 +767,21 @@ The 17 taxa named in List 10 are:
 Sources:
 - Government Gazette 43726, 18 September 2020, NEMBA Alien and Invasive Species Lists, Notice 3, List 10, National List of Invasive Marine Invertebrate Species: https://www.dffe.gov.za/sites/default/files/legislations/nemba_invasivespecieslist_g43726gon1003.pdf#page=44
 - Searchable transcription of List 10, including the full category and exemption wording: https://api.acts.co.za/national-environmental-management-biodiversity-act-2004/n1003_list_10_national_list_of.php
+
+
+## NEMBA List 2 — marine macroalgae candidate reconciliation — 30 December 2026
+
+The four current records in Marine Plant Batch 18 were compared with the four taxa in the 2020 NEMBA List 2, “National List of Invasive Marine Plant Species”:
+
+- Spaghetti Algae — *Chaetomorpha* sp.
+- Red Gracilaria — *Gracilaria parvispora*.
+- Cactus Algae — *Halimeda opuntia*.
+- Sea Lettuce — *Ulva lactuca*.
+
+List 2 names *Asparagopsis armata*, *Asparagopsis taxiformis*, *Schimmelmannia elegans* and *Undaria pinnatifida*. No exact listed-taxon match was found among the four current marine macroalgae records. The genus-level *Chaetomorpha* record was also checked; List 2 does not name that genus.
+
+**Application decision:** all four marine macroalgae records now state that they have been screened against NEMBA List 2 with no exact listed-taxon match found. They remain research previews, not completed care profiles or availability recommendations. This result is not a general legal clearance: import, collection, possession, trade, provincial and municipal requirements remain separate checks.
+
+**Scope limitation:** this check covers only the four records in Marine Plant Batch 18. It does not screen every marine alga that may be added later, nor does it close the legal review of freshwater or brackish plants.
+
+Source: Government Gazette 43726, 18 September 2020, NEMBA Alien and Invasive Species Lists, Notice 3, List 2, National List of Invasive Marine Plant Species: https://api.acts.co.za/national-environmental-management-biodiversity-act-2004/n1003_list_2_national_list_of_.php
