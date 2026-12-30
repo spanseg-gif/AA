@@ -1798,3 +1798,13 @@ The initial 16-goby-only correction was expanded into a full classification pass
 - The workflow passed safe regression tests, TypeScript checking, production build, Pages artifact upload, GitHub Pages publication, live-site/deployed-commit/bundle checks, and Chromium launch/render verification.
 - Brackish-primary directory remains 44 fish across 15 populated subcategories. The 120 Brackish habitat tags are a broader overlapping membership count, not the Brackish-primary directory count.
 - No fish identities or water-type assignments were changed in this category-only correction. No images were added, replaced or cleared.
+
+
+## Aquarium Adventures — Brackish Fish Batch 18 checkpoint — 30 December 2026
+
+- Fifteen new canonical fish identities screened against the GitHub-only inventory and added once each; no duplicate IDs or common-name titles.
+- Fifteen research-incomplete profiles applied in `src/data/brackish-fish-research-batch-18.ts`, connected through the canonical profile map, with the standard twelve research categories, ten Feeding fields and bottom-only references.
+- Water-type reconciliation: 13 Freshwater-primary fish retain secondary Brackish habitat tags; only Banded Lampeye (*Aplocheilichthys spilauchen*) and Black Bream (*Acanthopagrus butcheri*) are Brackish-primary. Smallmouth Hardyhead is Freshwater-primary because freshwater use is documented, despite its estuarine preference and broad salinity tolerance.
+- Active inventory after allocation: **866 unique fish**, **820 Freshwater**, **135 Brackish**, and **78 Marine** assignments (overlapping); **46 Brackish-primary directory fish**; **44 populated fish groups**.
+- Added appropriate freshwater group labels for Gudgeons, Halfbeaks, Pipefish and seahorses, and Hardyheads and silversides. No image assets or assignments changed.
+- **Status:** Implemented in GitHub; automated regression, type-check, build, Pages publication and live browser verification pending.
