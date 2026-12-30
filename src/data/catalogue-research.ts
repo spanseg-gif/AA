@@ -14,7 +14,7 @@ export type CatalogueResearchCandidate = {
   summary?: string;
   caution?: string;
   sourceUrl?: string;
-  batch?: 1 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60;
+  batch?: 1 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60 | 61;
   aliases?: string[];
   references?: string[];
   researchNotes?: string[];
@@ -1529,6 +1529,148 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'
 },
 
+
+  {
+    id: 'calcinus-elegans',
+    commonName: 'Electric blue hermit crab',
+    scientificName: 'Calcinus elegans',
+    category: 'Crustaceans',
+    subcategory: 'Hermit crabs',
+    waterTypes: ['Marine'],
+    aliases: ['Blue knuckle hermit crab', 'Blue-kneed hermit crab', 'Electric blue hermit'],
+    summary: 'Indo-Pacific hermit crab recognised by its vivid blue legs and orange antennae; grazes algae and scavenges on reef-associated substrates.',
+    caution: 'Needs appropriately sized spare shells as it grows. It may kill snails or other hermits for shells and can take coral tissue or small animals when food is scarce; do not call it universally reef-safe.',
+    sourceUrl: 'https://www.marinespecies.org/aphia.php?id=208679&p=taxdetails',
+    batch: 61,
+    status: 'Research candidate — not verified for stocking advice'
+  },
+  {
+    id: 'enoplometopus-debelius',
+    commonName: "Debelius' reef lobster",
+    scientificName: 'Enoplometopus debelius',
+    category: 'Crustaceans',
+    subcategory: 'Reef lobsters',
+    waterTypes: ['Marine'],
+    aliases: ['Polka-dot reef lobster', 'Pink-spotted reef lobster', 'Violet-spotted reef lobster'],
+    summary: 'Indo-West Pacific reef lobster that shelters in rocky reef crevices and hunts or scavenges mainly after dark.',
+    caution: 'A territorial carnivore, not a community clean-up animal. It may take small fish and invertebrates; keep singly unless a genuine compatible pair is established and provide a secure cave.',
+    sourceUrl: 'https://www.marinespecies.org/aphia.php?id=382834&p=taxdetails',
+    batch: 61,
+    status: 'Research candidate — not verified for stocking advice'
+  },
+  {
+    id: 'enoplometopus-occidentalis',
+    commonName: 'Red Hawaiian reef lobster',
+    scientificName: 'Enoplometopus occidentalis',
+    category: 'Crustaceans',
+    subcategory: 'Reef lobsters',
+    waterTypes: ['Marine'],
+    aliases: ['Hairy reef lobster', 'Hawaiian reef lobster', 'Red reef lobster'],
+    summary: 'Indo-Pacific reef lobster that uses caves and rocky shelter and is largely nocturnal.',
+    caution: 'May prey on small fish and invertebrates and is territorial toward other reef lobsters. Do not treat it as a peaceful community species; confirm exact identity because reef-lobster trade labels can be broad.',
+    sourceUrl: 'https://www.marinespecies.org/aphia.php?id=210068&p=taxdetails',
+    batch: 61,
+    status: 'Research candidate — not verified for stocking advice'
+  },
+  {
+    id: 'lysmata-grabhami',
+    commonName: 'Atlantic cleaner shrimp',
+    scientificName: 'Lysmata grabhami',
+    category: 'Crustaceans',
+    subcategory: 'Cleaner shrimp',
+    waterTypes: ['Marine'],
+    aliases: ['Candy cane cleaner shrimp', 'Atlantic white-striped cleaner shrimp', 'Red-backed cleaner shrimp'],
+    summary: 'Atlantic reef shrimp that establishes cleaning stations and removes material from visiting fish; closely resembles some other cleaner shrimp in the aquarium trade.',
+    caution: 'Do not confuse it with Lysmata amboinensis or assume identical social behaviour. Cleaning activity does not replace quarantine or disease treatment; exact group size and captive-bred availability remain unverified.',
+    sourceUrl: 'https://www.marinespecies.org/aphia.php?id=107524&p=taxdetails',
+    batch: 61,
+    status: 'Research candidate — not verified for stocking advice'
+  },
+  {
+    id: 'lysmata-kuekenthali',
+    commonName: "Kuekenthal's cleaner shrimp",
+    scientificName: 'Lysmata kuekenthali',
+    category: 'Crustaceans',
+    subcategory: 'Cleaner shrimp',
+    waterTypes: ['Marine'],
+    aliases: ["Kuekenthal's peppermint shrimp", 'Striped cleaner shrimp', 'Red-striped shrimp'],
+    summary: 'Indo-Pacific red-striped cleaner shrimp that scavenges and is reported to consume some Aiptasia anemones.',
+    caution: 'Aiptasia consumption is not guaranteed and should not be promised as pest control. Distinguish it from Lysmata wurdemanni and other peppermint-shrimp trade lookalikes before assigning care or compatibility advice.',
+    sourceUrl: 'https://www.marinespecies.org/aphia.php?id=515372&p=taxdetails',
+    batch: 61,
+    status: 'Research candidate — not verified for stocking advice'
+  },
+  {
+    id: 'ancylomenes-pedersoni',
+    commonName: "Pederson's cleaner shrimp",
+    scientificName: 'Ancylomenes pedersoni',
+    category: 'Crustaceans',
+    subcategory: 'Anemone shrimp',
+    waterTypes: ['Marine'],
+    aliases: ['Pederson anemone shrimp', 'Pederson cleaning shrimp', 'Periclimenes pedersoni', 'Periclimenes anthophilus'],
+    summary: 'Small western Atlantic cleaner shrimp that lives in close association with sea anemones, especially the corkscrew anemone, and services visiting fish.',
+    caution: 'Its anemone relationship is an important part of its natural history. Confirm a suitable host and do not treat its cleaning behaviour as a replacement for fish quarantine or disease treatment.',
+    sourceUrl: 'https://www.marinespecies.org/aphia.php?id=514493&p=taxdetails',
+    batch: 61,
+    status: 'Research candidate — not verified for stocking advice'
+  },
+  {
+    id: 'hymenocera-picta',
+    commonName: 'Harlequin shrimp',
+    scientificName: 'Hymenocera picta',
+    category: 'Crustaceans',
+    subcategory: 'Specialist shrimp',
+    waterTypes: ['Marine'],
+    aliases: ['Painted harlequin shrimp', 'Harlequin prawn'],
+    summary: 'Indo-Pacific ornamental shrimp with a highly specialised diet of sea stars; it is a predator, not a general reef scavenger.',
+    caution: 'Do not add to a mixed reef or community tank without a sustainable, appropriate sea-star food source. It can kill its prey and quickly exhaust a limited supply; long-term feeding needs careful planning.',
+    sourceUrl: 'https://www.marinespecies.org/aphia.php?id=210554&p=taxdetails',
+    batch: 61,
+    status: 'Research candidate — not verified for stocking advice'
+  },
+  {
+    id: 'rhynchocinetes-durbanensis',
+    commonName: 'Durban dancing shrimp',
+    scientificName: 'Rhynchocinetes durbanensis',
+    category: 'Crustaceans',
+    subcategory: 'Hinge-beak shrimp',
+    waterTypes: ['Marine'],
+    aliases: ['Durban hinge-beak shrimp', 'Durban shrimp', 'Camelback shrimp', 'Dancing shrimp'],
+    summary: 'Marine shrimp recorded from Southeast Africa through the Indo-Pacific; nocturnal and commonly shelters in rocky crevices and reef overhangs.',
+    caution: 'Aquarium references report feeding on coral polyps, so it is not a dependable reef-safe cleaner. Verify the individual’s identity and monitor coral and other invertebrates closely.',
+    sourceUrl: 'https://www.marinespecies.org/aphia.php?id=212926&p=taxdetails',
+    batch: 61,
+    status: 'Research candidate — not verified for stocking advice'
+  },
+  {
+    id: 'saron-marmoratus',
+    commonName: 'Common marble shrimp',
+    scientificName: 'Saron marmoratus',
+    category: 'Crustaceans',
+    subcategory: 'Other marine shrimp',
+    waterTypes: ['Marine'],
+    aliases: ['Marble shrimp', 'Common marbled shrimp'],
+    summary: 'Nocturnal Indo-Pacific shrimp that shelters in coral rubble and rocky reef holes and emerges after dark to forage.',
+    caution: 'WoRMS notes a species-complex issue around this name. Aquarium references report coral-polyps in its diet, so it should not be labelled reef-safe; confirm identification and feed appropriately.',
+    sourceUrl: 'https://www.marinespecies.org/aphia.php?id=210450&p=taxdetails',
+    batch: 61,
+    status: 'Research candidate — not verified for stocking advice'
+  },
+  {
+    id: 'stenopus-tenuirostris',
+    commonName: 'Blue boxer shrimp',
+    scientificName: 'Stenopus tenuirostris',
+    category: 'Crustaceans',
+    subcategory: 'Boxer shrimp',
+    waterTypes: ['Marine'],
+    aliases: ['Blue-banded boxer shrimp', 'Blue-banded coral shrimp'],
+    summary: 'Small Indo-Pacific boxer shrimp with distinctive blue-violet colouring and banded markings; a less frequently encountered relative of the banded coral shrimp.',
+    caution: 'Species-specific aquarium evidence is limited. Do not copy all Stenopus hispidus care assumptions; monitor aggression toward other Stenopus and small shrimp, and verify identification from diagnostic features.',
+    sourceUrl: 'https://www.marinespecies.org/aphia.php?id=210368&p=taxdetails',
+    batch: 61,
+    status: 'Research candidate — not verified for stocking advice'
+  },
+
 ];
 
 // Supplier lookup Batch 14 (20 reviewed labels): 17 unflagged candidates added as batch 52; 3 flagged labels intentionally excluded.
@@ -1751,6 +1893,151 @@ const MARINE_CRUSTACEAN_RESEARCH_NOTES: Record<string, Pick<CatalogueResearchCan
       'Predatory diet includes hard-shelled animals such as snails, crabs and molluscs. It is not a community-safe invertebrate.',
       'Solitary and territorial; aquarium specialists recommend a dedicated secure system with a suitable burrow and careful tank maintenance.',
       'Do not house with fish, shrimp, crabs, snails or other invertebrates as a general community recommendation. Exact tank dimensions and water targets require further species-specific verification.'
+    ]
+  },
+
+  'calcinus-elegans': {
+    reviewedOn: '2026-12-30',
+    references: [
+      'https://www.marinespecies.org/aphia.php?id=208679&p=taxdetails',
+      'https://www.practicalfishkeeping.co.uk/features/natures-janitors-marine-tank-algae-eaters/',
+      'https://reefs.com/magazine/aquarium-invertebrates-hermit-crabs/'
+    ],
+    researchNotes: [
+      'WoRMS accepts Calcinus elegans as a marine hermit crab from the Indo-Pacific; the blue-knuckle common name refers to its distinctive blue legs.',
+      'It grazes algae and scavenges available food. Do not rely on it to remove every algae type or use a fixed clean-up-crew stocking ratio.',
+      'Like other hermits, it must move into larger shells as it grows. Provide spare shells of several suitable sizes; aquarium observations document attacks on snails to obtain their shells.',
+      'Reef compatibility is conditional. Reports include damage to snails and occasional coral/invertebrate predation, especially where food or suitable shells are lacking.'
+    ]
+  },
+  'enoplometopus-debelius': {
+    reviewedOn: '2026-12-30',
+    references: [
+      'https://www.marinespecies.org/aphia.php?id=382834&p=taxdetails',
+      'https://www.saltcorner.com/AquariumLibrary/browsespecies.php?CritterID=2675',
+      'https://www.st.nmfs.noaa.gov/nauplius/media/copepedia/taxa/T4011363/'
+    ],
+    researchNotes: [
+      'WoRMS accepts Enoplometopus debelius in the reef-lobster family Enoplometopidae; it is not a spiny rock lobster in Family Palinuridae.',
+      'Reef-aquarium references describe a cave-dwelling, largely nocturnal carnivore that hides during daylight and searches for food after dark.',
+      'It may prey on small fish and other invertebrates. It is territorial toward other reef lobsters; keep singly unless a compatible, established pair is confirmed.',
+      'Provide a secure cave and hiding place, especially after moulting. Copper-based medication is unsafe for this and other marine crustaceans.',
+      'Exact long-term captive lifespan, breeding success and South African captive-bred availability remain unresolved.'
+    ]
+  },
+  'enoplometopus-occidentalis': {
+    reviewedOn: '2026-12-30',
+    references: [
+      'https://www.marinespecies.org/aphia.php?p=taxlist&tName=Enoplometopus+occidentalis',
+      'https://www.cmar.csiro.au/data/caab/taxon_report.cfm?caab_code=28788002',
+      'https://www.liveaquaria.com/products/reef-lobster-red-hawaiian',
+      'https://www.st.nmfs.noaa.gov/nauplius/media/copepedia/taxa/T4011364/'
+    ],
+    researchNotes: [
+      'WoRMS and CAAB accept Enoplometopus occidentalis as a distinct marine reef-lobster species in Family Enoplometopidae.',
+      'Aquarium accounts describe a cave-using, nocturnal animal that hunts and scavenges after dark and needs a secure retreat during moulting.',
+      'It can harm small fish and invertebrates and is territorial toward other reef lobsters. Do not classify it as a peaceful community or clean-up animal.',
+      'The trade may use broad reef-lobster labels. Confirm the exact species rather than transferring photographs or husbandry notes from Enoplometopus debelius or unidentified Enoplometopus sp.'
+    ]
+  },
+  'lysmata-grabhami': {
+    reviewedOn: '2026-12-30',
+    references: [
+      'https://www.marinespecies.org/aphia.php?id=107524&p=taxdetails',
+      'https://www.saltcorner.com/AquariumLibrary/browsespecies.php?CritterID=2589',
+      'https://oaktrust.library.tamu.edu/items/9dd3d705-f894-4542-a255-d86394a0f9f7'
+    ],
+    researchNotes: [
+      'WoRMS accepts Lysmata grabhami; Hippolysmata grabhami is an older combination and should remain a synonym, not a separate catalogue entry.',
+      'Atlantic and eastern Atlantic reef shrimp that establishes cleaning stations. A behavioural study found its cleaning interactions differ from those of Lysmata wurdemanni, so do not merge their behaviour or care notes.',
+      'Aquarium sources report it taking meaty foods such as clam, shrimp, krill and mysis. Cleaning is a natural behaviour, not a substitute for quarantine or disease treatment.',
+      'It resembles Lysmata amboinensis but is a distinct species. Exact group size, long-term captive lifespan and reliable captive-bred supply remain unresolved.'
+    ]
+  },
+  'lysmata-kuekenthali': {
+    reviewedOn: '2026-12-30',
+    references: [
+      'https://www.marinespecies.org/aphia.php?id=515372&p=taxdetails',
+      'https://www.qualitymarine.com/quality-marine/invertebrates/shrimps/lysmata/kuekenthals-peppermint-57532/',
+      'https://www.liveaquaria.com/products/kuekenthal-s-cleaner-shrimp'
+    ],
+    researchNotes: [
+      'WoRMS accepts Lysmata kuekenthali. Older combinations include Hippolyte kükenthali and Hippolysmata kukenthali; retain these as aliases, not separate records.',
+      'Aquarium sources describe a red-striped shrimp that scavenges and may consume Aiptasia. This behaviour is not guaranteed and should not be advertised as certain pest control.',
+      'Some trade sources report group living, but no verified minimum group size is used here. Do not assume it behaves identically to Lysmata wurdemanni or Lysmata amboinensis.',
+      'A full species-specific feeding frequency, long-term lifespan and captive-breeding success remain unresolved.'
+    ]
+  },
+  'ancylomenes-pedersoni': {
+    reviewedOn: '2026-12-30',
+    references: [
+      'https://www.marinespecies.org/aphia.php?id=514493&p=taxdetails',
+      'https://www.sciencedirect.com/science/article/pii/S0022098112000068',
+      'https://doris.ffessm.fr/Especes/Ancylomenes-pedersoni-Crevette-nettoyeuse-de-Pederson-418',
+      'https://www.practicalfishkeeping.co.uk/features/lets-talk-about-marine-shrimp/'
+    ],
+    researchNotes: [
+      'The accepted name is Ancylomenes pedersoni. Periclimenes pedersoni and Ancylomenes anthophilus are synonyms; do not create separate entries for them.',
+      'A peer-reviewed study describes it as an obligate sea-anemone associate, especially with the corkscrew anemone Bartholomea annulata, and an effective cleaner of fish parasites.',
+      'Field identification sources report a small, transparent shrimp with purple/lavender markings, generally around 2–3 cm, living on or close to host anemones.',
+      'Host access is central to its natural history. Cleaning behaviour does not replace fish quarantine; exact aquarium host matching, captive feeding schedule and larval rearing remain open.'
+    ]
+  },
+  'hymenocera-picta': {
+    reviewedOn: '2026-12-30',
+    references: [
+      'https://www.marinespecies.org/aphia.php?id=210554&p=taxdetails',
+      'https://www.micronesica.org/sites/default/files/biology_of_hymenocera_picta_dana-micronesica_vol._9_no.2_dec._1973o.pdf',
+      'https://threatenedtaxa.org/index.php/JoTT/article/view/1519/0',
+      'https://www.ornamentalfish.org/what-we-do/advice-information/care-sheets/caresheets-marine-invertebrates/how-to-look-after-starfish-sea-urchins-and-sea-cucumbers/'
+    ],
+    researchNotes: [
+      'WoRMS accepts Hymenocera picta as an extant Indo-Pacific marine shrimp.',
+      'Peer-reviewed observations report a highly specialised diet consisting of sea stars. It can feed on and kill starfish; OATA also warns that harlequin shrimp predate exclusively on starfish.',
+      'A long-term aquarium must have a sustainable and suitable sea-star food source. A small pest-star population can be exhausted quickly; do not add this shrimp as a general reef scavenger.',
+      'Research reports territorial behaviour and pair associations, but a pair is not required for successful hunting. Exact feeding quantities and a sustainable captive feeding plan remain species- and prey-dependent.'
+    ]
+  },
+  'rhynchocinetes-durbanensis': {
+    reviewedOn: '2026-12-30',
+    references: [
+      'https://www.marinespecies.org/aphia.php?id=212926&p=taxdetails',
+      'https://www.tfhmagazine.com/articles/saltwater/rhynchocinetes-durbanensis',
+      'https://www.saltcorner.com/AquariumLibrary/browsespecies.php?CritterID=2594'
+    ],
+    researchNotes: [
+      'WoRMS accepts Rhynchocinetes durbanensis and records common names including Durban hinge-beak shrimp and Durban dancing shrimp. It occurs from Southeast Africa into the Indo-Pacific.',
+      'A nocturnal shrimp that shelters in reef crevices, caves and rocky overhangs during daylight.',
+      'Aquarium literature warns that it may feed on coral polyps as well as scavenging other foods. Do not call it reef-safe or a harmless clean-up shrimp.',
+      'A complete captive feeding schedule, safe group size and reliable South African captive-bred supply remain unresolved.'
+    ]
+  },
+  'saron-marmoratus': {
+    reviewedOn: '2026-12-30',
+    references: [
+      'https://www.marinespecies.org/aphia.php?id=210450&p=taxdetails',
+      'https://www.surg.org.au/species/saron-marmoratus-oliver-1811/',
+      'https://www.saltcorner.com/AquariumLibrary/browsespecies.php?CritterID=2593'
+    ],
+    researchNotes: [
+      'WoRMS accepts Saron marmoratus but flags a species-complex issue around this name. Verify the exact specimen identity rather than assuming every marbled Saron in trade is the same species.',
+      'Indo-Pacific nocturnal shrimp that hides in coral and rocky rubble by day and emerges after dark; a field account reports a size around 50 mm.',
+      'Aquarium references report coral polyps among its preferred foods, so it is not suitable for an unrestricted reef-safe label.',
+      'It accepts meaty foods in aquarium accounts. Exact feeding frequency, group structure and long-term captive breeding remain incompletely documented.'
+    ]
+  },
+  'stenopus-tenuirostris': {
+    reviewedOn: '2026-12-30',
+    references: [
+      'https://www.marinespecies.org/aphia.php?id=210368&p=taxdetails',
+      'https://www.reefs.com/meet-the-stenopus/',
+      'https://www.cmar.csiro.au/data/caab/taxon_report.cfm?caab_code=28725005'
+    ],
+    researchNotes: [
+      'WoRMS accepts Stenopus tenuirostris as a marine species. Do not confuse it with Stenopus hispidus or the similarly labelled Stenopus cf. zanzibaricus.',
+      'Aquarium references describe it as a smaller boxer shrimp with blue-violet colouring; reports suggest it may be less disruptive than larger Stenopus species, but this should not be generalised to all individuals.',
+      'Avoid housing it with other Stenopus species and monitor interactions with smaller ornamental shrimp.',
+      'Species-specific feeding frequency, minimum space, breeding and long-term captive survival are not well established in the reviewed sources.'
     ]
   },
 
