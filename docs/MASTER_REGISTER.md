@@ -2116,3 +2116,5 @@ Catalogue entries 151–180 have undergone an initial Feeding evidence inventory
 - Retrieved Gazette 3811 dated 7 May 2026 separately; it is a Musina valuation-roll notice, not the missing 3816 issue and not an aquatic-biota exemption list.
 - The exact MEC species exemption list under Limpopo Environmental Management Act section 57(1)(c) remains NOT LOCATED / NOT CHECKED YET. Do not mark fish transactions or movement exempt without the actual Gazette notice and exact species match. Home possession remains a separate question under section 57(1)(c).
 - Sources: official CoGHSTA Gazette index and GPW archive; detailed audit note in docs/SA_AQUARIUM_LEGAL_EXCLUSIONS.md.
+
+- **DFFE marine permit-route clarification (30 December 2026):** the DFFE recreational permit guide lists a Marine Aquarium permit, while the accessible eFishing menu (UAT copy) separately lists a permit to import marine ornamental fish. Neither page clarifies whether import authorisation also satisfies the Regulation 24(1)(a) home-keeping requirement. The 88 Marine-tagged profiles remain NOT YET CHECKED for ordinary home keeping pending DFFE confirmation.
