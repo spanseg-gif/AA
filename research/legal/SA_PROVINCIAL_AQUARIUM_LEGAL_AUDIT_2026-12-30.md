@@ -73,13 +73,14 @@ Source: https://laws.ewt.org.za/wp-content/uploads/2023/10/KwaZulu-Natal_Nature_
 
 ### 5. Limpopo
 
-**Primary text reviewed:** Limpopo Environmental Management Act 7 of 2003.
+**Primary text reviewed:** Limpopo Environmental Management Act 7 of 2003. The current LawLibrary consolidation used for this follow-up includes amendments published up to 7 November 2025 (PDF created 14 November 2025).
 
 - **Home keeping — fish and invertebrates:** section 57(1)(c) does not expressly prohibit simple private possession of live aquatic biota. It does control import into Limpopo, conveyance within the Province, buying, selling, donating and receiving as a gift, unless the species is on the MEC's Gazette list.
 - **Release:** section 57(1)(b) separately requires a permit to place or release live aquatic biota in an aquatic system.
 - **Transit:** section 57(2) separately controls conveying live aquatic biota through Limpopo, subject to the same Gazette list.
 - **Plants:** section 57(1)(d) controls possession, sale, purchase, donation, receipt, import, conveyance, cultivation and placement of aquatic growth listed in Schedule 9.
-- **Still open:** the MEC's current Gazette exemption list has not been located or authenticated. The Schedule 9 aquatic-growth list also needs a species-level crosswalk. Do not tell users that an unlisted species is automatically lawful to buy or transport.
+- **Schedule 9 crosswalk:** the six listed aquatic growths are Azolla spp., *Salvinia molesta*, *Myriophyllum aquaticum*, *Egeria densa*, *Eichhornia crassipes* and *Pistia stratiotes*. None is an exact match among the 43 active AA plant/algae records; the corresponding candidate taxa are excluded from the active catalogue or absent. Section 57(1)(d) controls possession as well as the listed transactions and movement for these Schedule 9 growths.
+- **Still open:** the MEC's current Gazette exemption list under section 57(1)(c) has not been located or authenticated. Do not tell users that an unlisted species is automatically lawful to buy or transport.
 
 Source: https://media.lawlibrary.org.za/media/legislation/3004/source_file/dd415d28d0aa360b/2003-7.pdf
 
@@ -108,7 +109,7 @@ Sources: https://laws.ewt.org.za/wp-content/uploads/2023/10/North-West_Nature_Co
 
 ### 8. Northern Cape
 
-**Primary text reviewed:** Northern Cape Nature Conservation Act 9 of 2009, commenced 1 January 2012 by Proclamation 10 of 2011. The accessible LawLibrary consolidation includes amendments published up to 15 September 2025.
+**Primary text reviewed:** Northern Cape Nature Conservation Act 9 of 2009, commenced 1 January 2012 by Proclamation 10 of 2011. The current LawLibrary consolidation checked for this follow-up includes amendments published up to 2 March 2026 (PDF created 8 March 2026).
 
 - **Home keeping — fish:** section 43(1) requires a permit to import into, export from, transport within the Province or possess any live fish or spawn. Section 43(2) says this subsection does not apply to fish listed in Schedule 6, subject to section 55(1). Section 55(1) prohibits importing, exporting, transporting, possessing or trading in Schedule 6 invasive species and breeding or keeping invasive animal specimens.
 - **Important schedule conflict:** Schedule 5 identifies “all exotic aquarium fish” (subject to listed schedule exceptions) as pet species, but section 43(2) refers to Schedule 6, not Schedule 5. The text does not give a clear general possession exemption for Schedule 5 aquarium fish. The literal section 43 wording is broad; written authority interpretation is essential before AA gives a definitive “permit needed” or “yes” answer for ordinary aquarium fish.
@@ -117,7 +118,7 @@ Sources: https://laws.ewt.org.za/wp-content/uploads/2023/10/North-West_Nature_Co
 - **Plants/invasive species:** section 55 prohibits possession, trade, transport, import/export, cultivation of invasive plants and breeding/keeping invasive animals on Schedule 6.
 - **Still open:** written interpretation of the Schedule 5/section 43 interaction; confirm all later Schedule 5/6 Gazette amendments after the LawLibrary collection date; check aquatic invertebrates and plants against Schedule 6 and other national schedules.
 
-Sources: https://media.lawlibrary.org.za/media/legislation/2656/source_file/dba9d6cdaf95a533/2009-9.pdf ; https://www.saflii.org/za/gaz/ZANCPrGaz/2011/77.pdf
+Sources: https://media.lawlibrary.org.za/media/legislation/2656/source_file/f807dadc9f5f3bf9/2009-9.pdf ; https://www.saflii.org/za/gaz/ZANCPrGaz/2011/77.pdf
 
 ### 9. Western Cape
 
@@ -157,3 +158,68 @@ Until the relevant schedule and activity are verified for a species:
 ## Research source index
 
 The URLs above are the source copies inspected for this report. They are not all official Gazette hosts or current consolidations. The Northern Cape LawLibrary version is the only provincial text in this report with an explicit collection update date through September 2025. The Mpumalanga legal register identifies the 2005 amendment but is not itself a Provincial Gazette. The KZN copy expressly says it is updated only to March 1998. These currency limitations are part of the findings, not hidden assumptions.
+
+
+## Species-level crosswalk — Northern Cape and Limpopo (30 December 2026)
+
+### Northern Cape — fish
+
+The current LawLibrary consolidation of the Northern Cape Nature Conservation Act 9 of 2009 includes amendments published up to 2 March 2026 (PDF created 8 March 2026). The canonical AA fish register contains **886 unique fish records**.
+
+- **Schedule 6:** one exact match among the 886 fish records — Eurasian carp (common carp trade forms), *Cyprinus carpio*. Section 43(2) does not make this fish lawful to keep because the exception is subject to section 55(1), which prohibits invasive-species possession, import, export, transport and trade, and prohibits breeding or keeping invasive animal specimens.
+- **Other Schedule 6 fish:** no exact match was found for the other 15 listed fish taxa: *Clarias batrachus*, *Ctenopharyngodon idella*, *Gambusia affinis*, *Hypophthalmichthys molitrix*, *Lates niloticus*, *Lepomis macrochirus*, *Micropterus dolomieu*, *Micropterus salmoides*, *Oncorhynchus mykiss*, *Oreochromis aureus*, *Oreochromis mossambicus*, *Perca fluviatilis*, *Salmo trutta*, *Salvelinus fontinalis* and *Tinca tinca*.
+- **Schedule 1:** three matches — Cape galaxias (*Galaxias zebratus*), Eastern Cape rocky (*Sandelia bainsii*) and Cape kurper (*Sandelia capensis*). Section 32 adds permit controls.
+- **Schedule 3:** three matches — Super Klipfish (*Clinus superciliosus*, listed under *Clinus* spp.), Southern mouthbrooder (*Pseudocrenilabrus philander*) and Banded tilapia (*Tilapia sparrmanii*, printed with a spelling variant). Section 33 adds permit controls.
+- **Section 44 trade list:** two exact matches — *Cyprinus carpio* and *Tilapia sparrmanii*. The other named trade taxa (bluegill, trout and black bass) did not match the 886-record inventory in this pass.
+- **Section 43:** on its literal wording, a permit is required to possess, import, export or transport live fish or spawn unless the fish is listed in Schedule 6. Schedule 5 pet-species wording is not an express exception in section 43. Section 17(2) only expressly exempts pet species from section 17(1); it does not expressly override the separate fish rule in section 43. The Schedule 5/section 43 interaction remains unresolved pending written provincial interpretation.
+
+### Northern Cape — plants and algae
+
+The canonical AA plant catalogue currently exposes **39 active freshwater plant records and four marine algae records**. No exact match was found to the explicitly named Schedule 6 aquatic plant/algal taxa checked:
+
+- *Oxycaryum cubense*
+- *Spartina anglica*
+- *Undaria pinnatifida*
+- *Acanthophora spicifera*
+- *Codium fragile* spp.
+- *Gracilaria salicornia*
+- *Hypnea musciformis*
+- *Kappaphycus* spp.
+
+This is not clearance. The CARA weed-list and synonym crosswalk, plus protected-plant schedule checks, remain open. The Act defines aquatic systems as inland waters and tidal rivers, so section 48 must not automatically be applied to sea-only marine algae; section 55 still applies to any exact Schedule 6 invasive-species match.
+
+### Northern Cape — invertebrate scope
+
+The Act's definition of fish excludes amphibians, reptiles, insects, molluscs, crustaceans, mammals and birds. Section 43 is therefore not a general aquarium-invertebrate possession rule. Section 44(1)(b) separately controls buying and selling exotic freshwater invertebrate fauna. Section 55 applies to every exact Schedule 6 invasive-species match, regardless of whether it is a fish. Home-keeping decisions for snails, shrimp, crabs and other invertebrates need their own taxonomic and schedule checks.
+
+### Limpopo — Schedule 9 plant crosswalk
+
+The Limpopo Environmental Management Act 7 of 2003 consolidation used for this follow-up includes amendments published up to **7 November 2025** (PDF created 14 November 2025). Schedule 9 lists six prohibited aquatic growths:
+
+- Azolla spp.
+- *Salvinia molesta*
+- *Myriophyllum aquaticum*
+- *Egeria densa*
+- *Eichhornia crassipes*
+- *Pistia stratiotes*
+
+The exact-name crosswalk against AA's **43 active plant/algae records** found no Schedule 9 match. The corresponding candidate records are excluded from the active plant catalogue or absent. Because section 57(1)(d) expressly controls possession as well as sale, purchase, donation, receipt, import, conveyance, cultivation and placement in water, these taxa must remain outside the active aquarium plant catalogue.
+
+### Limpopo — fish and other aquatic biota
+
+The Act defines aquatic biota as any organism that depends on an aquatic environment for survival. Section 57(1)(c) therefore applies to freshwater and marine fish, aquatic invertebrates and aquatic plants: import into Limpopo, conveyance within the Province, buying, selling, donating and receiving as a gift require a permit unless the exact species is on the MEC's Gazette exemption list. Section 57(2) separately controls conveyance through Limpopo. The current exemption list was not located or authenticated in the official and indexed sources checked; no species may be presumed exempt.
+
+Simple private possession is not listed in section 57(1)(c), but this does not remove permit requirements for the listed transactions or movement. Section 57(1)(b) separately controls release or placement of live aquatic biota in an aquatic system. Section 57(1)(a) requires a permit to establish or operate an aquaculture process; the Act's definition includes managed production of fish, invertebrates and aquarium plants, so hobby breeding or production needs careful interpretation before AA labels it permit-free.
+
+The existing AA fish-profile logic already applies the Limpopo aquatic-biota notice to freshwater fish. This follow-up extends that notice to marine-only fish as well, because the statutory definition is not restricted to freshwater. Plant profiles already carry the same transaction and Schedule 9 notice.
+
+### AA implementation
+
+- The fish-profile logic already contains the Northern Cape section 43, Schedule 1, Schedule 3, Common Carp and Banded Tilapia notes. This pass confirmed the exact 886-record matches above.
+- The plant-profile assembly now carries the Northern Cape Schedule 6/CARA warning across all 43 active plant and algae records, while keeping unresolved checks visible.
+- The Limpopo notice now names all six Schedule 9 aquatic growths, records the zero-match result, and is also applied to marine-only fish rather than omitting them.
+- No species is labelled legally cleared solely on the basis of this direct-name crosswalk.
+
+**Primary sources:**
+- Northern Cape Nature Conservation Act 9 of 2009, consolidated through 2 March 2026: https://media.lawlibrary.org.za/media/legislation/2656/source_file/f807dadc9f5f3bf9/2009-9.pdf
+- Limpopo Environmental Management Act 7 of 2003, consolidated through 7 November 2025: https://media.lawlibrary.org.za/media/legislation/3004/source_file/dd415d28d0aa360b/2003-7.pdf
