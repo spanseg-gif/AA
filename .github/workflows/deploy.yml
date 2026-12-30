@@ -257,6 +257,49 @@ jobs:
               }
               console.log('PASS: Batch 18 rendered ' + check.name + ' (' + check.scientificName + ') in ' + check.water + ' with the expected compatibility note.');
             }
+            // Verify the corrected nine-heading Feeding template and the legacy diet/health split.
+            await page.goto('https://spanseg-gif.github.io/AA/', { waitUntil: 'domcontentloaded', timeout: 60000 });
+            await page.locator('.nav-item').filter({ hasText: 'Fresh Water' }).first().click();
+            await page.locator('.topbar-search').click();
+            const feedingAuditSearch = page.locator('.search-box input[placeholder^="Search all fish"]');
+            await feedingAuditSearch.fill('Nimbochromis venustus');
+            const giraffeRow = page.locator('.organism-list-row').filter({ hasText: 'Giraffe cichlid' }).first();
+            await giraffeRow.waitFor({ state: 'visible', timeout: 20000 });
+            await giraffeRow.click();
+            const giraffeProfile = page.locator('.fish-research-profile');
+            await giraffeProfile.waitFor({ state: 'visible', timeout: 20000 });
+            const feedingCategory = giraffeProfile.locator('.fish-research-category').filter({ hasText: '6. Feeding and nutrition' }).first();
+            await feedingCategory.locator('summary').click();
+            const feedingHeadings = await feedingCategory.locator('.fish-field-entry > strong').allTextContents();
+            const expectedFeedingHeadings = [
+              'Adult feeding frequency',
+              'Juvenile feeding frequency',
+              'Fry feeding frequency and first foods',
+              'Breeding and recovery feeding',
+              'Portion sizes and signs of inadequate or excessive feeding',
+              'Food variety, suitable food types, rotation and nutritional balance',
+              'Food size, preparation and suitable prepared foods',
+              'Natural diet, feeding classification and feeding adaptations',
+              'Feeding behaviour, food access and feeding management',
+            ];
+            if (JSON.stringify(feedingHeadings) !== JSON.stringify(expectedFeedingHeadings)) {
+              throw new Error('Live Feeding headings do not match the approved nine-category order: ' + JSON.stringify(feedingHeadings));
+            }
+            const naturalDietGroup = feedingCategory.locator('.fish-field-entry').filter({ hasText: 'Natural diet, feeding classification and feeding adaptations' }).first();
+            if (!(await naturalDietGroup.innerText()).includes('Piscivore in nature')) {
+              throw new Error('Legacy natural-diet statement was not routed to the natural-diet category.');
+            }
+            const feedingText = await feedingCategory.innerText();
+            if (feedingText.includes('Monitor bioload and water quality closely')) {
+              throw new Error('Health caution was incorrectly retained under Feeding.');
+            }
+            const healthCategory = giraffeProfile.locator('.fish-research-category').filter({ hasText: '10. Health and common problems' }).first();
+            await healthCategory.locator('summary').click();
+            if (!(await healthCategory.innerText()).includes('Monitor bioload and water quality closely')) {
+              throw new Error('Legacy health caution was lost instead of being routed to Health.');
+            }
+            console.log('PASS: live Giraffe cichlid profile renders exactly nine approved Feeding headings, routes natural diet to Feeding and retains health cautions under Health.');
+
           } finally {
             await browser.close();
           }
