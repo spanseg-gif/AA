@@ -1558,26 +1558,6 @@ Sources: Msunduzi Municipality consolidated By-laws (2022): https://www.msunduzi
 These three findings are municipal-level screening results only. They do not override national or provincial species restrictions. Keep each municipal home-keeping status **NOT CHECKED YET** until the ambiguity or missing primary by-law is resolved. In particular, do not convert the existence of a general animal by-law into a claim that all aquarium fish are prohibited or permit-required.
 
 
-### Buffalo City PN 93/2000 — source-status correction and next evidence step — 30 December 2026
-
-The official Buffalo City by-law index has now been opened and checked directly. Its entry 10 identifies “By-Law Relating to Aquarium”, PN 93/2000, dated 3 April 2000, with the locality “Greater East London”. The status symbol is a plain tick, and the index legend defines a tick as “Copy available”. Unlike several older by-laws in the same index, entry 10 does not carry the separate dot symbol used for “Old By-Laws that still have to be reviewed and updated”. This is stronger evidence than the earlier summary suggested: the Municipality's index says a copy is available, and the entry is not marked with the old-by-law review symbol. However, the index is not the by-law text itself. The actual PN 93/2000 wording, any amendments/repeal, and its current territorial application have not yet been inspected. **Buffalo City / Greater East London home aquarium status therefore remains NOT CHECKED YET.** The next action is to obtain the actual copy from the Municipality's records/by-law office and verify the Gazette text and any subsequent notices; do not infer a fish ban or permission from the title alone.
-
-Primary source checked: Buffalo City Metropolitan Municipality, *Index for Buffalo City Metropolitan Municipality By-Laws*, p. 2, entry 10 and legend: https://www.buffalocity.gov.za/CM/uploads/documents/8953223440797.pdf#page=2.
-
-
-### Buffalo City — later municipal health by-law and possible repeal interaction — 30 December 2026
-
-A further current-source check found Buffalo City's official document folder listing a “Municipal Health By-Law” dated 31 July 2023 (download entry on the municipal website). FEDHASA also linked to this municipal document in August 2023. The PDF download endpoint was not accessible in this review, so its commencement, repeal clauses and animal/aquarium provisions have not been verified. It must be read before relying on the 2010 Environmental Health By-law as current.
-
-The accessible 2010 Environmental Health By-law, Provincial Gazette 2459, has a Chapter 3 on keeping animals, poultry and bees. Its section 19 definition of “animal” lists reptiles, indigenous animals and other wild or exotic animals, but does not expressly name fish; “pet” is defined as a domestic animal, bird or poultry kept for companionship or amusement. Section 24 requires written permission for an animal other than an approved pet on an erf in a proclaimed township or other area designated by Council. Section 86 repeals any municipal/erstwhile municipal by-law “pertaining to any matter regulated in this by-law”. This creates a material legal question: whether the 2000 Aquarium By-law PN 93/2000 was repealed in whole or in part by section 86, or whether its subject matter is distinct from the 2010 animal-keeping provisions. The exact 2010 wording does not expressly identify aquaria or fish, so no repeal conclusion is made. The later 2023 Municipal Health By-Law may further alter the position.
-
-**Buffalo City / Greater East London aquarium home keeping remains NOT CHECKED YET.** Required evidence: obtain and inspect (1) PN 93/2000 itself, (2) the full 2023 Municipal Health By-Law, and (3) any later amendment/repeal notice; then determine the scope of section 86 and whether fish kept in a domestic aquarium are covered. Do not infer that the 2010 section 24 permit requirement applies to fish, and do not infer PN 93/2000 remains operative solely because the older index lists it.
-
-Sources:
-- Buffalo City official document folder, “Municipal Health By-Law”, published 31 July 2023: https://www.buffalocity.gov.za/folder.php?id=sSWeUsCZg.
-- Buffalo City Environmental Health By-law, Provincial Gazette 2459, 22 October 2010, sections 19, 24 and 86: https://www.saflii.org/za/gaz/ZAECPrGaz/2010/183.pdf.
-- FEDHASA notice linking the municipal 2023 by-law, 10 August 2023: https://fedhasa.co.za/buffalo-city-municipality-health-services-by-law/.
-
 ## NEMBA List 10 / MLRA / Marine TOPS / CITES screen — marine crustacean batch 02 — 30 December 2026
 
 Ten new marine crustacean research candidates were checked before insertion into the catalogue:
