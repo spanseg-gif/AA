@@ -25,6 +25,8 @@ The following eight pipefish and seahorse records belong to family Syngnathidae.
 - Knysna Seahorse — *Hippocampus capensis* — `hippocampus-capensis`
 - Beady Pipefish — *Hippichthys penicillus* — `hippichthys-penicillus`
 
+The **Knysna Seahorse** (*Hippocampus capensis*) is also covered by the current CITES Appendix II listing for *Hippocampus* spp. International trade therefore requires CITES documentation in addition to the South African marine TOPS restrictions. The other seven pipefish entries are not covered by that seahorse genus listing; the marine TOPS restriction still applies to all eight.
+
 Also removed:
 
 - Giant Grouper — *Epinephelus lanceolatus* — `epinephelus-lanceolatus`. The 2017 marine TOPS schedule prohibits ordinary private possession; its exceptions are limited to specified scientific, conservation, management, rehabilitation and facility purposes.
