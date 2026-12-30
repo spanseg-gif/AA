@@ -103,6 +103,8 @@ For the following fish, the national protected-species rules checked do not allo
 
 These are not ordinary private-aquarium permit cases. Do not buy, keep or trade them as home aquarium animals.
 
+**White Steenbras — *Lithognathus lithognathus* is not included in this national home-keeping exclusion.** The 14 December 2007 amendment deleted it from the national TOPS schedule. It remains in the AA fish inventory. Separate provincial or fisheries rules may still restrict catching, landing, buying, selling or transporting it; those rules must not be presented as a national home-possession ban.
+
 ### Crayfish and snail with special national rules
 
 - Common Yabby — *Cherax destructor*: **Keeping one you already have: possession is exempt under the national list. Buying, selling, giving away, receiving, moving or breeding it: NOT ALLOWED under the listed restrictions. Do not treat this as permission to buy one.**
