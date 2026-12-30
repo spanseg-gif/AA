@@ -2169,3 +2169,13 @@ Catalogue entries 151–180 have undergone an initial Feeding evidence inventory
 - DFFE states marine ornamental specimens intended for aquarium display require an import permit from its Fisheries Management branch. This does not settle home possession or domestic sale.
 - Home keeping remains NOT CHECKED YET pending DFFE clarification of MLRA Regulation 55(1) for marine invertebrates.
 - Full species and legal notes: research/catalogue/marine-crustaceans-batch-03.md; updated queue: research/catalogue/marine-crustaceans-queue.md.
+
+## Marine crustacean batch 62 — 30 December 2026
+
+- Added six further marine crustacean research candidates after duplicate, accepted-name, extant-status and South African legal screening: *Calcinus tibicen*, *Enoplometopus daumi*, *Stenopus pyrsonotus*, *Stenopus cyanoscelis*, *Lysmata boggessi* and *Lysmata seticaudata*.
+- Applied individual notes on shell competition, reef-lobster predation, cave use and aggression among boxer shrimp, peppermint-shrimp trade misidentification, Aiptasia feeding uncertainty and Mediterranean-versus-tropical temperature uncertainty.
+- Screened before insertion against NEMBA List 10, MLRA Annexure 9, Marine TOPS Notice 476/2017 and CITES Appendices valid from 5 March 2026; no exact South African prohibited-list or current CITES match was found.
+- Corrected the prior batch 61 list: *Dardanus pedunculatus* was removed from active candidates because specialist aquarium references state it is not collected for the home aquarium trade. *Dardanus megistos* and *Stenopus scutellatus* remain active research candidates.
+- Merged *Hymenocera elegans* as an alias of accepted *Hymenocera picta*, not a separate species.
+- DFFE requires an import permit for marine ornamental specimens intended for aquarium display, including hobbyist aquaria. Home keeping remains NOT CHECKED YET pending DFFE clarification of MLRA Regulation 55(1) for marine invertebrates.
+- The active marine crustacean research queue now contains 34 entries across four passes. Full evidence: research/catalogue/marine-crustaceans-batch-04.md.
