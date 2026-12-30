@@ -197,6 +197,14 @@ test('Tshwane, Johannesburg and eThekwini municipal aquarium statuses remain evi
   assert.ok(legalExclusions.includes('eThekwini home aquarium fish: NOT CHECKED YET'), 'eThekwini status must remain unresolved');
 });
 
+test('Inxuba Yethemba aquarium fish status remains unresolved under the 2025 animal by-law', () => {
+  assert.ok(catalogue.includes('const inxubaYethembaMunicipalFishNote ='), 'Inxuba Yethemba legal hold must be defined');
+  assert.ok(catalogue.includes('inxubaYethembaMunicipalFishNote'), 'Inxuba Yethemba legal hold must be included in fish profiles');
+  assert.ok(catalogue.includes('Provincial Gazette 5503') && catalogue.includes('Section 4(1)'), 'Inxuba Yethemba 2025 gazetted permission rule must be identified');
+  assert.ok(catalogue.includes('Section 31 repeals earlier municipal by-laws'), 'Inxuba Yethemba repeal clause must be recorded');
+  assert.ok(legalExclusions.includes('Inxuba Yethemba home aquarium fish: NOT CHECKED YET'), 'Legal register must retain Inxuba Yethemba unresolved status');
+});
+
 test('Northern Cape section 43 and Schedule 6 rules are applied to all active fish', () => {
   const schedule6Fish = [
     'Clarias batrachus','Ctenopharyngodon idella','Cyprinus carpio','Gambusia affinis',
