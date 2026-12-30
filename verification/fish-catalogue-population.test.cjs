@@ -317,7 +317,7 @@ test('Batch 18 screens fourteen unique fish, applies research profiles and moves
   assert.ok(app.includes('Brackish Batches 17–18 add 30 distinct estuarine fish identities'));
 });
 
-test('all 866 fish receive the standard 12-category research profile without repeating the field checklist', () => {
+test('all 856 fish receive the standard 12-category research profile without repeating the field checklist', () => {
   const profiles = fs.readFileSync(path.join(root, 'src/data/fish-research-profiles.ts'), 'utf8');
   assert.match(catalogue, /FISH_RESEARCH_PROFILES\[entry\.id\] \|\| \(placement\.subcategory === 'Corydoras & Aspidoras'[\s\S]*?createPendingFishResearchProfile\(entry\.id\)\)/);
   assert.match(catalogue, /researchChecklist: FISH_RESEARCH_CHECKLIST\.map/);
