@@ -255,3 +255,29 @@ Added to the canonical catalogue research read model as research candidates only
 Accepted names, synonyms and IDs were checked against the existing fish preview and research-candidate map. NEMBA 2020 List 7 and the operative 2007 freshwater TOPS list were checked; no exact or higher-taxon match was found. This is not blanket legal clearance. NEMBA Notice 2 has a timing condition for alien freshwater fish, and provincial sale, import, movement and release requirements remain separate. Home-possession status remains NOT CHECKED YET pending lawful provenance and province-specific review.
 
 Full research and legal screening: `research/catalogue/fish/freshwater-research-batch-88.md`.
+
+## Freshwater research batch 91 — 15 additional fish (31 December 2026)
+
+Added as Freshwater-only research candidates to the canonical catalogue read model:
+
+| Common name | Accepted scientific name | Canonical ID |
+|---|---|---|
+| Three-spot Gourami | *Trichopodus trichopterus* | `trichopodus-trichopterus` |
+| Croaking Gourami | *Trichopsis vittata* | `trichopsis-vittata` |
+| Bolivian Ram | *Mikrogeophagus altispinosus* | `mikrogeophagus-altispinosus` |
+| Cockatoo Cichlid | *Apistogramma cacatuoides* | `apistogramma-cacatuoides` |
+| Discus | *Symphysodon aequifasciatus* | `symphysodon-aequifasciatus` |
+| Yellow Lab Cichlid | *Labidochromis caeruleus* | `labidochromis-caeruleus` |
+| Electric Blue Hap | *Sciaenochromis fryeri* | `sciaenochromis-fryeri` |
+| Demasoni Cichlid | *Chindongo demasoni* | `chindongo-demasoni` |
+| Red Zebra Cichlid | *Maylandia estherae* | `maylandia-estherae` |
+| Masked Julie | *Julidochromis transcriptus* | `julidochromis-transcriptus` |
+| Multis Shell Dweller Cichlid | *Neolamprologus multifasciatus* | `neolamprologus-multifasciatus` |
+| Golden Wonder Killifish | *Aplocheilus lineatus* | `aplocheilus-lineatus` |
+| Odessa Barb | *Pethia padamya* | `pethia-padamya` |
+| Checkered Barb | *Oliotius oligolepis* | `oliotius-oligolepis` |
+| Red Wolf Fish | *Erythrinus erythrinus* | `erythrinus-erythrinus` |
+
+All 15 IDs were checked against the active canonical register and research-candidate map before insertion. Two additional possibilities — Dwarf Gourami (*Trichogaster lalius*) and Paradise Fish (*Macropodus opercularis*) — were not duplicated because existing research candidates already cover them. Full care evidence, taxonomic cautions and the national pre-add legal screen are recorded in `freshwater-research-batch-91.md`.
+
+**Inventory checkpoint:** 913 unique canonical fish; 842 Freshwater, 127 Brackish and 103 Marine assignments (1,072 overlapping memberships). These are research candidates, not completed profiles or stocking approvals. CITES international-trade status, specimen provenance, provincial legal requirements and images remain separate checks.
