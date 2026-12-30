@@ -560,11 +560,8 @@ const plantRecords: CanonicalCatalogueRecord[] = [...FRESHWATER_PLANT_BATCH_01, 
     'azolla-caroliniana',
     'azolla-mexicana',
     'azolla-pinnata',
-    'salvinia-cucullata',
     'salvinia-cucullata-var',
     'salvinia-molesta',
-    'salvinia-natans',
-    'salvinia-oblongifolia',
   ].includes(record.id))
 .map(record => ({
   id: record.id,
