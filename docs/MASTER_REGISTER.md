@@ -1977,3 +1977,16 @@ Catalogue entries 151–180 have undergone an initial Feeding evidence inventory
 - Added the Northern Cape section 48 prohibition to the corresponding plant source records, including all current Salvinia records covered by the Salviniaceae entry. The legal-hold status gate keeps them out of public catalogue selectors.
 - CARA Regulation 15A also restricts Category 1 plants nationally; do not overstate this as a universal urban home-possession ban outside Northern Cape. The exact provincial section 48 rule is the basis for the Northern Cape prohibition.
 - Full match list and source/version notes are in docs/SA_AQUARIUM_LEGAL_EXCLUSIONS.md, section “Northern Cape CARA cross-reference correction — aquatic plants”.
+
+
+## Invertebrate provincial activity reconciliation — 30 December 2026
+
+- Added activity-specific province notes to all Snails and molluscs / Crustaceans research candidates. Home keeping is kept separate from import, conveyance, sale/purchase, release and wild collection.
+- Eastern Cape / Western Cape: non-domestic invertebrate captivity permit required under Ordinance 19 of 1974 s31; import/export/transport permit under s44(1)(a).
+- Northern Cape: non-domestic invertebrate captivity permit required under Act 9 of 2009 s17(1); transport/import/export under s26(1), release under s41.
+- Mpumalanga: all exotic crustaceans require permit under Act 10 of 1998 s34 / Schedule 6; Schedule 7 s35 applies to specified baboon spiders. No general home-possession permit identified for current mollusc candidates under s34–35.
+- KwaZulu-Natal: exotic invertebrate import permit under Ordinance 15 of 1974 s104A; protected indigenous invertebrate keeping permit under s102; other indigenous invertebrates may be kept without that permit subject to care conditions. Species-specific status still required.
+- Free State: Regulation 14 of 1983 Regulations requires permit to import aquatic animals other than fish, sell alive or place/release in waters; simple home possession is not separately listed.
+- Limpopo: s57(1)(c) requires permit for import, conveyance, purchase, sale, donation or receipt of live aquatic biota unless MEC exemption list applies; list not located. s61 applies to Schedule10 baboon spiders and other invertebrates only for specified collection/commercial/entomology purposes. Simple home possession is not stated in s57(1)(c).
+- Gauteng / North West: Ordinance 12 of 1983 sections 44–45 and Schedule7 do not match current aquarium mollusc/crustacean candidates; no general home-possession permit identified under those provisions. Marine MLRA Reg55 remains separate.
+- Full source references and caveats are recorded in docs/SA_AQUARIUM_LEGAL_EXCLUSIONS.md, section “Invertebrate provincial activity reconciliation”.

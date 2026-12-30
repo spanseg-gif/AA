@@ -1493,7 +1493,7 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = [
   const existingCaution = candidate.caution || '';
   const limpopoNote = /LIMPOPO/i.test(existingCaution)
     ? ''
-    : 'LIMPOPO — Section 57 applies to live aquatic biota, including fish, invertebrates and aquatic plants. Importing, conveying within the Province, buying, selling, donating or receiving as a gift requires a permit unless the exact species is on the MEC Gazette exemption list; that list has not been located, so transaction and movement status is NOT YET CHECKED. Simple home possession is not listed in section 57(1)(c), but Schedule 9 aquatic growths have separate possession and cultivation controls. Releasing into an aquatic system requires a permit except for return to the same system where caught. Managed breeding or production may need an aquaculture permit.';
+    : 'LIMPOPO — Section 57 applies to live aquatic biota, including fish, invertebrates and aquatic plants. Importing, conveying within the Province, buying, selling, donating or receiving as a gift requires a permit unless the exact species is on the MEC Gazette exemption list; that list has not been located, so transaction and movement status is NOT YET CHECKED. Simple home possession is not listed in section 57(1)(c). Section 61 requires permits for the Schedule 10 invertebrates (baboon spiders) and for other invertebrates only for entomology, commercial or collection purposes; this aquarium candidate is not a Schedule 10 spider. Home keeping: NOT CHECKED YET pending the MEC aquatic-biota exemption list and species-specific confirmation. Schedule 9 aquatic growths have separate possession and cultivation controls. Releasing into an aquatic system requires a permit except for return to the same system where caught. Managed breeding or production may need an aquaculture permit.';
   if (candidate.category === 'Fish') {
     const gautengNote = /GAUTENG/i.test(existingCaution)
       ? ''
@@ -1509,14 +1509,28 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = [
   if (candidate.category === 'Crustaceans' || candidate.category === 'Snails and molluscs') {
     const freeStateNote = /FREE STATE/i.test(existingCaution)
       ? ''
-      : 'FREE STATE — AQUATIC ANIMAL OTHER THAN FISH: Regulation 14 requires a permit to import this aquatic animal into the Province, sell it alive or place/release it in any waters. Regulation 14 does not list simple home possession as a separate activity; other national and provincial rules still apply.';
+      : 'FREE STATE — AQUATIC ANIMAL OTHER THAN FISH: PERMIT REQUIRED to import this aquatic animal into the Province, sell it alive or place/release it in any waters under Regulation 14. Home keeping: NOT CHECKED YET; Regulation 14 does not list simple home possession as a separate activity. Other national and provincial rules still apply.';
+    const easternWesternCapeInvertebrateNote = /EASTERN CAPE|WESTERN CAPE/i.test(existingCaution)
+      ? ''
+      : 'EASTERN CAPE AND WESTERN CAPE — HOME KEEPING: PERMIT NEEDED. Section 31 of the Nature and Environmental Conservation Ordinance 19 of 1974 requires a permit to keep a non-domestic wild animal in captivity. The definition of wild animal includes live invertebrates, including captive-bred specimens. Section 44(1)(a) separately requires a permit to import, export or transport a wild animal in or through either Province.';
+    const kwaZuluNatalInvertebrateNote = /KWAZULU-NATAL|KWA-ZULU-NATAL/i.test(existingCaution)
+      ? ''
+      : 'KWAZULU-NATAL — EXOTIC INVERTEBRATES: PERMIT REQUIRED to import an exotic invertebrate into the Province under section 104A. Section 102 requires a permit to keep protected indigenous invertebrates; other indigenous invertebrates may be kept without that permit subject to care conditions. Home keeping: NOT CHECKED YET until this species’ indigenous/protected status and any other applicable rules are confirmed.';
+    const mpumalangaInvertebrateNote = /MPUMALANGA/i.test(existingCaution)
+      ? ''
+      : candidate.category === 'Crustaceans'
+        ? 'MPUMALANGA — EXOTIC CRUSTACEANS: PERMIT NEEDED to keep, possess, sell, buy, donate, receive or convey any exotic crustacean under section 34(1)(b) and Schedule 6. A permit is also required to import any live exotic animal under section 34(1)(a). This Schedule 6 rule applies to exotic crustaceans; indigenous species need a separate protected-status check.'
+        : 'MPUMALANGA — MOLLUSCS: Section 35 and Schedule 7 require permits for listed invertebrates; Schedule 7 lists specified baboon spiders, not the current aquarium mollusc candidates. No general home-possession permit was identified for these mollusc candidates under sections 34–35; this is not a full clearance and other rules still apply.';
+    const gautengNorthWestInvertebrateNote = /GAUTENG|NORTH WEST/i.test(existingCaution)
+      ? ''
+      : 'GAUTENG AND NORTH WEST — Sections 44–45 of Nature Conservation Ordinance 12 of 1983 apply the exotic-animal permit rule to live exotic vertebrates and the invertebrate permit rule to Schedule 7 species (specified baboon spiders and butterflies). The current aquarium mollusc/crustacean candidates do not match Schedule 7. No general home-possession permit was identified for these candidates under those provisions; this is not a complete legal clearance. Marine invertebrates remain subject to the separate Marine Living Resources Act Regulation 55(1) check.';
     const northernCapeInvertebrateNote = /NORTHERN CAPE/i.test(existingCaution)
       ? ''
       : 'NORTHERN CAPE — WILD INVERTEBRATE HOME KEEPING: PERMIT REQUIRED. Section 1 of the Northern Cape Nature Conservation Act 9 of 2009 defines a wild animal to include any live vertebrate or invertebrate, indigenous or exotic, including animals born or kept in captivity. Section 17(1) requires a permit to keep a wild animal in captivity. Schedule 5 pet species does not list aquarium molluscs or crustaceans. Section 26(1) separately requires a permit to import, export or transport a wild animal in the Province, and section 41 requires a permit to release a live fish or other animal into an aquatic system. A national possession exemption does not remove this separate provincial captivity-permit rule.';
     const marineInvertebratePermitNote = candidate.waterTypes?.includes('Marine') && !/MARINE LIVING RESOURCES ACT/i.test(existingCaution)
       ? 'SOUTH AFRICA — MARINE INVERTEBRATE PERMIT CHECK: The Marine Living Resources Act defines “fish” to include marine molluscs, crustaceans, corals, sponges and echinoderms. Regulation 55(1) requires a permit to fish for, collect, disturb, keep, control, sell or possess any invertebrate fish. For this Marine-tagged candidate, ordinary home keeping/possession is NOT CHECKED YET until DFFE confirms how the rule applies to imported, retail-sourced and captive-bred aquarium specimens and which permit authorises private home keeping. Regulation 55(1) does not itself use the words buying or importing; those activities need separate checks. Do not collect it from the sea or assume shop availability authorises possession.'
       : '';
-    return { ...candidate, caution: [existingCaution, limpopoNote, freeStateNote, northernCapeInvertebrateNote, marineInvertebratePermitNote].filter(Boolean).join(' ') };
+    return { ...candidate, caution: [existingCaution, limpopoNote, freeStateNote, easternWesternCapeInvertebrateNote, kwaZuluNatalInvertebrateNote, mpumalangaInvertebrateNote, gautengNorthWestInvertebrateNote, northernCapeInvertebrateNote, marineInvertebratePermitNote].filter(Boolean).join(' ') };
   }
   return candidate;
 }) as CatalogueResearchCandidate[];

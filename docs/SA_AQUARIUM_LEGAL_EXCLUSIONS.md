@@ -1080,3 +1080,28 @@ Sources:
 - CARA Regulation 15, Table 3: https://www.acts.co.za/conservation-of-agricultural-resources-act-1983/r1048_table_3__declared_weeds
 - CARA Regulation 15A: https://source.acts.co.za/conservation-of-agricultural-resources-act-1983/r1048_15a__combating_of_categ.php
 - EWT current CARA overview: https://laws.ewt.org.za/legislation/land-legislation/cara/
+
+
+## Invertebrate provincial activity reconciliation — 30 December 2026
+
+This section separates home keeping from importing, moving, buying/selling and wild collection. A permit for one activity must not be presented as a blanket permit for every activity.
+
+- **Eastern Cape and Western Cape:** Nature and Environmental Conservation Ordinance 19 of 1974 section 31 requires a permit to keep a non-domestic wild animal in captivity. The definition includes live invertebrates, including captive-bred specimens. Section 44(1)(a) separately requires a permit to import, export or transport a wild animal in or through either Province. Home keeping of non-domestic aquarium molluscs and crustaceans is **PERMIT NEEDED**.
+- **Northern Cape:** section 17(1) requires a permit to keep any non-domestic invertebrate in captivity because the Act's definition of wild animal includes live invertebrates. The Schedule 5 pet-species exception does not list aquarium molluscs or crustaceans. Home keeping is **PERMIT NEEDED**.
+- **Mpumalanga:** section 34 and Schedule 6 require a permit to keep, possess, sell, buy, donate, receive or convey all exotic crustaceans; import of any live exotic animal also requires a permit. Section 35 and Schedule 7 apply to specified invertebrates, currently baboon spiders. No general home-possession permit was identified for the current aquarium mollusc candidates under sections 34–35; protected-status and other rules remain to be checked.
+- **KwaZulu-Natal:** section 104A requires a permit to import exotic invertebrates. Section 102 requires a permit to keep protected indigenous invertebrates; other indigenous invertebrates may be kept without that permit subject to acceptable care conditions. Home keeping remains **NOT CHECKED YET** until the species' indigenous/protected status is resolved.
+- **Free State:** Nature Conservation Regulations 1983 regulation 14 requires a permit to import an aquatic animal other than fish, sell it alive or place/release it in waters. Regulation 14 does not list simple home possession as a separate activity. Home keeping is **NOT CHECKED YET** under that regulation; other rules may apply.
+- **Limpopo:** section 57(1)(c) requires a permit to import, convey, buy, sell, donate or receive live aquatic biota unless the exact species is on an MEC Gazette exemption list. The exemption list has not been located. Simple home possession is not listed in section 57(1)(c). Section 61 applies to Schedule 10 invertebrates (baboon spiders) and to other invertebrates only for entomology, commercial or collection purposes. Home keeping of aquarium molluscs/crustaceans is **NOT CHECKED YET** pending the exemption list and species-specific confirmation.
+- **Gauteng and North West:** Ordinance 12 of 1983 sections 44–45 and Schedule 7 apply the exotic-animal permit rule to live exotic vertebrates and the invertebrate permit rule to specified baboon spiders and butterflies. No current aquarium mollusc/crustacean candidate matched Schedule 7, and no general home-possession permit was identified for them under those provisions. This is not full legal clearance; marine invertebrates remain subject to MLRA Regulation 55(1).
+- **Marine invertebrates:** the national MLRA Regulation 55(1) permit question remains separate from each province's activity rules. DFFE clarification is still needed for private possession of imported, retail-sourced and captive-bred specimens.
+
+The invertebrate research-candidate caution text now carries these distinctions for every Snails and molluscs / Crustaceans candidate. No general “home keeping permitted” claim is made where a species-specific exemption or protected status remains unresolved.
+
+Sources:
+- Nature and Environmental Conservation Ordinance 19 of 1974, definition of wild animal, sections 31 and 44: https://faolex.fao.org/docs/pdf/saf93358.pdf
+- Northern Cape Nature Conservation Act 9 of 2009, sections 1, 17, 26 and 41: https://media.lawlibrary.org.za/media/legislation/2656/source_file/dba9d6cdaf95a533/2009-9.pdf
+- Mpumalanga Nature Conservation Act 10 of 1998, sections 34–35, Schedules 6–7: https://media.lawlibrary.org.za/media/legislation/2717/source_file/c34d382815a8285c/1998-10.pdf
+- Natal Nature Conservation Ordinance 15 of 1974, sections 102 and 104A: https://sahunters.co.za/wp-content/uploads/2023/02/KwaZuluNatal-Nature-Conservation-Ordinance-15-of-1974.pdf
+- Free State Nature Conservation Regulations 1983, regulation 14: https://invasives.org.za/wp-content/uploads/Ordinance-Free-State_Nature-Conservation-Regulations-1983.pdf
+- Limpopo Environmental Management Act 7 of 2003, sections 57 and 61, Schedule 10: https://media.lawlibrary.org.za/media/legislation/3004/source_file/998a42d2e3154527/2003-7.pdf
+- North West / Gauteng Nature Conservation Ordinance 12 of 1983, sections 44–45 and Schedule 7: https://laws.ewt.org.za/wp-content/uploads/2023/10/North-West_Nature_Conservation_Ordinanance-12-of-1983.pdf
