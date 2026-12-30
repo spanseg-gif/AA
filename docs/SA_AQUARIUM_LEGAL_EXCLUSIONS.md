@@ -348,3 +348,42 @@ Section 213C and Schedule 12A of the Natal Nature Conservation Ordinance 15 of 1
 - *Nymphaea rubra* — Red Water Lily — `nymphaea-rubra`
 
 The native South African Blue Water Lily (*Nymphaea nouchali* var. *caerulea*) is not included in this non-South-African family wording. The KZN schedule also lists other protected non-South-African taxa, but those do not currently match active aquarium plant records.
+
+
+## Marine aquarium fish: permit scope, prohibited species and minimum sizes — 30 December 2026
+
+The current DFFE consolidated Marine Living Resources Regulations include amendments through 6 December 2024. The marine rules have been checked against the 856 active AA fish titles. This is a separate legal screen from TOPS and the NEMBA invasive-species lists.
+
+### Regulation 24 — marine aquarium permits
+
+- Regulation 1 defines **“aquarium fish”** as fish caught or collected for display in fish tanks or aquariums. It defines **“marine aquarium fishing”** as recreational fishing to obtain fish for live display.
+- Regulation 24(1)(a) says that, without a permit, a person may not fish for or collect marine aquarium fish, or “keep in any aquarium any fish for any purpose”.
+- The wording of the keeping clause is broad. Read with the defined term and the regulation's marine-aquarium context, it is not clear from the text alone whether it applies only to fish obtained through marine aquarium fishing, or also to captive-bred and ordinary retail fish. Do not guess. **DFFE written clarification is required** before AA marks ordinary purchased or captive-bred marine-tagged fish as cleared for home keeping.
+- Until that clarification is received, the 73 active fish records carrying a Marine habitat tag show **NOT YET CHECKED** for this particular home-keeping question. This is not a finding that all 73 are banned, nor a finding that retail availability makes them legal. Do not collect fish from the sea for aquarium display without the relevant permit.
+- Under regulation 22(18), a holder of a recreational permit endorsed for marine aquarium fishing may not collect or possess fish on the Annexure 9 prohibited list and may not exceed five fish per species or the lower Annexure 7 bag limit. Regulation 22(19) requires the permit holder to move collected fish to a suitable saltwater aquarium/holding facility and keep a log of additions (including fish bred or hatched in the aquarium) and losses.
+
+### Annexure 9 — prohibited aquarium species
+
+The Annexure 9 prohibited-species list was checked against all 856 active fish scientific names, including family-level matches. **No active fish record is an exact Annexure 9 match.** The Syngnathidae pipefish/seahorse records and Giant Grouper are already excluded from the active catalogue; Giant Grouper is also covered by the separate marine TOPS exclusion. Other Annexure 9 entries—including Coelacanth, Seventy-four, Potato Bass, Natal Wrasse and Great White Shark—do not match an active AA fish record. This screen does not clear corals, sea fans, sea pens, sand dollars, giant clams, abalone or rock lobsters; those organism groups require their own catalogue-wide check.
+
+### Annexure 10 — minimum legal sizes
+
+Regulation 25 says that, without a permit, a person may not catch, collect, keep, control or possess a fish listed in Annexure 10 if it is smaller than the stated minimum. Length is measured in a straight line from the tip of the snout to the end of the tail. The regulation does not state a captive-bred exemption. These are size restrictions, not blanket bans on keeping legal-size specimens at home.
+
+The following 16 active AA fish records match Annexure 10:
+
+- **Cape Stumpnose — *Rhabdosargus holubi*:** 20 cm minimum.
+- **Blacktail — *Diplodus capensis*:** 20 cm minimum. Annexure 10 uses *Diplodus sargus capensis*; taxonomic sources treat that name as a synonym of *Diplodus capensis*.
+- **Spotted Grunter — *Pomadasys commersonnii*:** 40 cm minimum.
+- **River Bream — *Acanthopagrus berda*:** 25 cm minimum.
+- **Mangrove Red Snapper — *Lutjanus argentimaculatus*:** 40 cm minimum. Annexure 10 calls this species River Snapper.
+- **White Steenbras — *Lithognathus lithognathus*:** 60 cm minimum. This does not restore the old national TOPS exclusion; it is a separate minimum-size rule.
+- **Ten Glassies — *Ambassis* spp.:** 2.5 cm minimum for each active *Ambassis* record: Bald Glassy (*A. gymnocephalus*), Scalloped Perchlet (*A. nalua*), Estuarine Glass Perchlet (*A. macracanthus*), Slender Glassy (*A. natalensis*), Commerson’s Glassy (*A. ambassis*), Estuary Glassfish (*A. marianus*), Buru Glass Perchlet (*A. buruensis*), Banded-tail Glassy Perchlet (*A. urotaenia*), Flag-tailed Glass Perchlet (*A. miops*) and Long-spined Glass Perchlet (*A. interrupta*).
+
+The app now displays the marine-permit clarification warning on all 73 Marine-tagged fish profiles and the exact minimum-size warning on each of these 16 affected fish. The warnings do not remove those records from the catalogue.
+
+### Sources checked
+
+- DFFE, Marine Living Resources Regulations, GNR.1111 of 1998, consolidated text with amendments through 6 December 2024: https://www.dffe.gov.za/sites/default/files/legislations/mlra_regulations_g1111.pdf
+- FishBase synonym record for *Diplodus sargus capensis* accepted as *Diplodus capensis*: https://fishbase.se/Nomenclature/SynonymSummary.php?Author=%28Smith%2C+1844%29&Combination=new+combination&GSID=&GenusName=Diplodus&ID=25947&Misspelling=0&SpeciesName=sargus+capensis&Status=synonym&SynonymsRef=3198&Synonymy=senior+synonym
+- DFFE TOPS permit guidance, for separate threatened/protected species permit checks: https://www.dffe.gov.za/bc_permit_tops
