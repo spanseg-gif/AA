@@ -2297,3 +2297,9 @@ Catalogue entries 151–180 have undergone an initial Feeding evidence inventory
 ### Provincial aquarium-law audit — 30 December 2026
 
 A nine-province legal research snapshot has been added at `research/legal/SA_PROVINCIAL_AQUARIUM_LEGAL_AUDIT_2026-12-30.md`. It separates possession from import, transport, buying, selling and release; records the Free State and Limpopo missing Gazette lists, the Mpumalanga crustacean definition conflict, the Northern Cape Schedule 5/section 43 interaction, and outstanding amendment/municipal checks. This is a research register, not legal clearance. Keep affected species at **NOT CHECKED YET** until the relevant species, schedule and activity are reconciled.
+
+## Research batch-size update — 31 December 2026
+
+The owner has increased the default working batch size to **15 items per batch**, effective immediately for all ongoing and future catalogue expansion work (marine fish, freshwater fish, brackish fish, freshwater invertebrates and aquatic plants). Prepare and process 15 eligible unique candidate identities per batch where 15 remain available. If fewer than 15 eligible items remain, process the remainder and state the actual count.
+
+This is a working batch-size target, not permission to lower research quality or bypass screening. Before any candidate is added, screen it against the current prohibited/excluded-species lists, accepted taxonomy and synonyms, existing catalogue identities/aliases, extant status, aquarium suitability and applicable South African legal schedules. Hold uncertain, prohibited, extinct, duplicate or unsuitable candidates out of additions and record the reason. Never pad a batch with unverified or out-of-scope entries. Existing batches are not to be rewritten merely to reach 15; apply the new size to the next unprocessed batch.
