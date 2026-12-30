@@ -1814,9 +1814,9 @@ The initial 16-goby-only correction was expanded into a full classification pass
 - The 866-fish figure above is a historical snapshot immediately after Batch 18 was added and before the national TOPS exclusions were applied.
 - Nine fish were then removed: the eight Syngnathidae pipefish/seahorse entries and Giant Grouper. Two further entries, Bluefin notho and White Steenbras, were removed during the first national TOPS pass. White Steenbras was later restored after checking the 14 December 2007 amendment, which deleted it from national TOPS.
 - The net current exclusions are therefore ten fish: the eight Syngnathidae entries, Giant Grouper and Bluefin notho. White Steenbras remains active. Eastern Cape rocky (*Sandelia bainsii*) also remains active with its province-specific permit warning.
-- Reconciled count: 866 − 9 − 2 + 1 = **856 current fish listings**. The live canonical inventory has **856 unique IDs and 856 unique common-name titles**, with no duplicate IDs or duplicate titles.
-- Current overlapping water assignments are **815 Freshwater**, **126 Brackish habitat tags** and **73 Marine**. The current Brackish-primary directory contains **41 fish across 13 populated subcategories**; water-type totals must not be added together.
-- The 836, 851, 855, 857 and 866 figures elsewhere in this register are dated historical checkpoints, not the current active fish total.
+- Reconciled count: 866 − 9 − 2 + 1 = 856, plus **15 Marine Batch 01 research-scaffold records**, giving **871 current fish listings**. The live canonical inventory has **856 unique IDs and 856 unique common-name titles**, with no duplicate IDs or duplicate titles.
+- Current overlapping water assignments are **815 Freshwater**, **126 Brackish habitat tags** and **88 Marine**. The current Brackish-primary directory contains **41 fish across 13 populated subcategories**; the new marine intake adds **15 Marine-only** records. Water-type totals must not be added together.
+- The 836, 851, 855, 856, 857 and 866 figures elsewhere in this register are dated historical checkpoints, not the current active fish total.
 
 
 
@@ -2018,7 +2018,7 @@ Catalogue entries 151–180 have undergone an initial Feeding evidence inventory
 
 ## 2017 Marine TOPS crosswalk — 30 December 2026
 
-- Screened all 73 marine-tagged records in the current 856-fish inventory against NEMBA Government Gazette 40875, GoN 476 (30 May 2017). No exact scientific-name match was found.
+- Screened all 88 marine-tagged records in the current 871-fish inventory against NEMBA Government Gazette 40875, GoN 476 (30 May 2017). No exact scientific-name match was found.
 - Family-level listings and named protected marine fish in the Gazette were also reviewed; held research-only Brindle Bass and pipefish/seahorse candidates remain excluded separately.
 - This is an exact-name screen, not a synonym-complete clearance. CITES, MLRA Regulation 24, provincial and municipal controls remain separate.
 
@@ -2107,4 +2107,4 @@ Catalogue entries 151–180 have undergone an initial Feeding evidence inventory
 
 - **Limpopo plant-profile implementation (30 December 2026):** the section 57(1)(c) species-list warning now appears on all 340 freshwater/brackish plant records, and distinguishes that species list from section 102 person-specific exemptions. The exact species list remains unlocated, so import, internal movement and transactions remain NOT YET CHECKED pending exact-taxonomy matching.
 
-- **Marine ornamental fish batch 01 legal screen (30 December 2026):** 15 candidates have no exact CITES, NEMBA List 7, marine TOPS 2017, MLRA Annexure 9 or Annexure 10 match. MLRA Regulation 24(1)(a) still leaves ordinary home keeping NOT YET CHECKED pending DFFE clarification. Imports require DFFE marine ornamental authorisation plus a veterinary import permit. The batch remains research-only.
+- **Marine ornamental fish batch 01 legal screen (30 December 2026):** 15 Marine-only research-scaffold profiles are now included in the 871-fish canonical inventory (88 Marine-tagged records total). The 15 have no exact CITES, NEMBA List 7, marine TOPS 2017, MLRA Annexure 9 or Annexure 10 match. MLRA Regulation 24(1)(a) leaves ordinary home keeping NOT YET CHECKED pending DFFE clarification. Imports require DFFE marine ornamental authorisation plus a veterinary import permit. Their catalogue presence is not legal clearance or an acquisition recommendation.
