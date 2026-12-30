@@ -83,3 +83,12 @@ Do not add a candidate first and check legal restrictions later. Each section re
 - MLRA Regulation 55(1) permit hold remains. Home keeping/possession is **NOT CHECKED YET** pending written DFFE clarification. Import, collection, trade and movement require separate checks.
 - The species is a specialist Aiptasia predator, not a general algae-eating or detritus-eating cleanup snail. It can starve when prey is exhausted and is vulnerable to pumps and predators.
 - Full report: `research/catalogue/invertebrates/marine-mollusc-batch-66.md`.
+
+## Marine mollusc intake — Batch 67 — 30 December 2026
+
+- Added one large sea hare candidate: *Dolabella auricularia* (Wedge Sea Hare), with WoRMS synonyms searchable as aliases under the same record.
+- Accepted name and synonyms were checked against the current source before insertion; no duplicate record or alias collision was found.
+- Pre-add legal screen: no exact match found in NEMBA 2020 List 10 or Marine TOPS Notice 476/2017; no MLRA Annexure 9 named-group match; CITES exact-name search returned no result. This is not blanket legal clearance.
+- MLRA Regulation 55(1) permit hold remains. Home keeping/possession is **NOT CHECKED YET** pending written DFFE clarification. Import, collection, trade and movement require separate checks.
+- Large specialist herbivore; adult-size sources conflict (about 20–50 cm). It needs a continuous suitable algae supply and may release purple ink/defensive secretions. Do not present it as routine cleanup crew.
+- Full report: `research/catalogue/invertebrates/marine-mollusc-batch-67.md`.
