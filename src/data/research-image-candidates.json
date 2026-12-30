@@ -3319,5 +3319,14 @@
     "imageStatus": "needs_review",
     "imageReviewedAt": "2026-12-30",
     "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Rochia nilotica. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "za-marine-turbo-bruneus": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/588876260/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/325264457",
+    "imageCredit": "(c) 🪶🐾☘️Nandan Sreejith🦌🍄🌍, some rights reserved (CC BY)",
+    "imageLicense": "CC BY (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-30",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Turbo bruneus. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
   }
 }
