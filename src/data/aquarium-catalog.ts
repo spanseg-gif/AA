@@ -744,7 +744,8 @@ const plantRecords: CanonicalCatalogueRecord[] = [...FRESHWATER_PLANT_BATCH_01, 
   ].includes(record.id))
 .map(record => {
   const permitOnlyPlant = /PERMIT REQUIRED|Regional permit warning/i.test(`${record.southAfricaRegulatoryReview || ''} ${record.regulatoryFlag || ''}`);
-  const legalHold = Boolean(record.regulatoryFlag) || /HIGH-PRIORITY|PRECAUTIONARY|CONSERVATION HOLD/i.test(record.southAfricaRegulatoryReview);
+  const legalHold = Boolean(record.regulatoryFlag) || /HIGH-PRIORITY|PRECAUTIONARY|CONSERVATION HOLD|PROHIBITED/i.test(record.southAfricaRegulatoryReview);
+  // A prohibition or legal hold always outranks a permit-only research preview.
   const hasLimpopoAquaticBiotaTransactionNote = /section 57\(1\)\(c\)|live aquatic biota/i.test(record.southAfricaRegulatoryReview || '');
   const hasEasternCapePlantPlacementNote = /section 101/i.test(record.southAfricaRegulatoryReview || '');
   const plantSourceRecord = {
@@ -771,7 +772,7 @@ const plantRecords: CanonicalCatalogueRecord[] = [...FRESHWATER_PLANT_BATCH_01, 
   imageStatus: record.imageStatus,
   evidenceUrl: record.evidenceUrl,
   additionalSources: record.id === 'salvinia-molesta' ? [mpumalangaNatureConservationActSource, northWestNatureConservationOrdinanceSource] : [],
-  status: permitOnlyPlant ? 'research-preview' : legalHold ? 'legal-review' : 'research-preview',
+  status: legalHold ? 'legal-review' : permitOnlyPlant ? 'research-preview' : 'research-preview',
   sourceRecord: plantSourceRecord,
   };
 });

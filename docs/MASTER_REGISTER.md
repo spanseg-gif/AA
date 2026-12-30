@@ -1951,3 +1951,10 @@ Catalogue entries 151–180 have undergone an initial Feeding evidence inventory
 - **North West:** section 44(1)(a) requires a permit to import a live exotic animal, convey it in the Province or set it free. Section 44(1)(b) applies possession/keeping/trade permits to Schedule 6 exotic animals; axolotl is not named there. Schedule 7 covers specified spiders and butterflies, not current mollusc candidates. Axolotl entry permit needed; home keeping NOT CHECKED YET.
 - **Northern Cape:** still NOT CHECKED YET. No province-wide clearance claim made.
 - Full sources, schedule scopes and caveats are recorded in docs/SA_AQUARIUM_LEGAL_EXCLUSIONS.md, section “Provincial legal audit continuation — six provinces and aquatic plant schedules”.
+
+
+## Catalogue legal-gate correction — 30 December 2026
+
+- Corrected the Eastern Cape Salvinia and Myriophyllum plant records from “permit required” to **PROHIBITED** under section 60 / Schedule 5 of Nature and Environmental Conservation Ordinance 19 of 1974. Added the genus-wide Eastern Cape / Western Cape *Eichhornia* noxious-growth prohibition to the Water Hyacinth record.
+- Added Eastern Cape / Western Cape section 60 / Schedule 5 holds to the remaining Salvinia research candidates (*Salvinia minima* and the taxonomically unresolved *S. cucullata* form).
+- Fixed the canonical plant-status gate in src/data/aquarium-catalog.ts: a legal hold/prohibition now takes precedence over a permit-only preview. This prevents a record with a permit note from being treated as a public research preview when it also has a prohibition or other legal hold. The public selectors already exclude legal-review records.
