@@ -159,27 +159,6 @@ export const BRACKISH_FISH_RESEARCH_BATCH_09: Record<string, Draft> = {
     ],
     appliedResearchNotes: applied('Trinectes maculatus', 'Maximum about 20 cm TL; commonly 6–15 cm in some records.', 'Coastal bays and estuaries; adults enter freshwater and migrate downstream to spawn.', 'Freshwater, brackish and marine records; no captive SG or parameter range verified.', 'Soft sand/silt bottom and broad floor area; stable filtration and no sharp substrate.', 'Wild benthic diet includes amphipods, clam siphons and nereid worms.', 'Captive group behaviour and social needs unknown.', 'No for routine community stocking; specialised benthic feeding and substrate needs.', 'Estuarine spring spawning documented; one study reports 10–16 ppt and about 20°C; larvae move upstream.', feeding('benthic invertebrates such as amphipods, worms and suitable meaty foods; captive acceptance unverified', 'Target-feed near the substrate and confirm food is actually consumed.', 'Avoid predatory tankmates and fast bottom feeders; no community combination is approved.'))
   }),
-  'syngnathus-scovelli': profile('syngnathus-scovelli', {
-    reviewedOn: '2026-12-28',
-    identification: 'Gulf Pipefish — Syngnathus scovelli (Evermann & Kendall, 1896), family Syngnathidae. A pipefish, not a seahorse; males brood embryos in a ventral tail pouch.',
-    adultSizeAndFootprint: 'Maximum published size is about 18.3 cm standard length. A long, calm, well-vegetated aquarium is needed; a validated captive minimum footprint was not located.',
-    originAndHabitat: 'Western Atlantic, from northeastern Florida and the northern Gulf of Mexico through the Caribbean coast of Central and South America. Common in bays and estuaries, usually among submerged vegetation; also enters freshwater.',
-    waterAndStability: 'Natural environment records include freshwater, brackish and marine waters. No dependable captive temperature, pH, hardness or salinity targets were verified. Match the source population and avoid sudden changes.',
-    flowOxygenSubstrate: 'Demersal among seagrass and other aquatic vegetation in shallow bays and estuaries. Provide dense fine-leaved plants or artificial holdfasts, gentle circulation, excellent water quality and a secure lid.',
-    socialBehaviour: 'Species-specific captive group size, pair bonding and conspecific interactions remain insufficiently documented. Avoid mixing with aggressive or fast-feeding fish.',
-    dietAndHealth: 'Pipefish are specialised suction feeders; the species-specific captive prey spectrum and prepared-food acceptance are not established in the reviewed sources. A reliable supply of suitably small live prey may be necessary; do not promise acceptance of frozen foods.',
-    lifespanGrowthSourcing: 'Maximum about 18.3 cm SL; a maximum reported age of around three years appears in some records. Captive longevity and routine ornamental availability remain uncertain.',
-    breeding: 'Ovoviviparous. The male carries developing embryos in a brood pouch beneath the tail and releases developed young. Captive gestation duration, brood size and fry first-food protocol remain unresolved.',
-    communitySuitability: { verdict: 'No', reason: 'A specialised pipefish with demanding feeding ecology and poor evidence for routine captive husbandry. It should not be recommended for ordinary community aquariums.' },
-    southAfricaLegal: legalPending,
-    unresolved: ['Verify species-specific captive water parameters and salinity.', 'Confirm live prey requirements and whether frozen foods can be trained.', 'Establish aquarium dimensions, social system and compatible tankmates.', 'Research brood size, gestation and fry rearing.', 'Verify South African import and possession requirements.', 'No exact-identity licensed image cleared.'],
-    sources: [
-      { label: 'FishBase Field Guide — Syngnathus scovelli', url: 'https://www.fishbase.se/Fieldguide/FieldGuideSummary.php?c_code=084&genusname=Syngnathus&speciesname=scovelli' },
-      { label: 'FishBase — Syngnathus scovelli', url: 'https://www.fishbase.org/summary/3306' },
-      { label: 'Robins & Ray (1986) — A Field Guide to Atlantic Coast Fishes of North America', url: 'https://www.fishbase.se/Fieldguide/FieldGuideSummary.php?c_code=084&genusname=Syngnathus&speciesname=scovelli' }
-    ],
-    appliedResearchNotes: applied('Syngnathus scovelli', 'Maximum about 18.3 cm SL.', 'Common in western Atlantic bays and estuaries among vegetation; enters freshwater.', 'Freshwater, brackish and marine records; captive numeric targets unknown.', 'Dense fine-leaved vegetation/holdfasts, gentle circulation and excellent water quality.', 'Specialised suction feeder; suitably small live prey may be required; frozen acceptance unknown.', 'Captive social and pair requirements not established.', 'No for ordinary community aquariums; specialised feeding and care needs.', 'Male carries embryos in a brood pouch beneath the tail; fry-rearing protocol unknown.', feeding('suitably small live zooplankton and crustacean prey as a cautious starting point; exact captive prey range unresolved', 'Feed small prey close to vegetation and verify active capture; do not assume flakes or pellets are accepted.', 'Do not combine with fast or aggressive feeders; competition can prevent adequate intake.'))
-  }),
   'cyprinodon-variegatus': profile('cyprinodon-variegatus', {
     reviewedOn: '2026-12-28',
     identification: 'Sheepshead Minnow — Cyprinodon variegatus Lacepède, 1803, family Cyprinodontidae. A coastal pupfish, not a true minnow.',
