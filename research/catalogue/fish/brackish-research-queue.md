@@ -202,52 +202,52 @@ Ten distinct canonical fish records are now allocated to Brackish Batch 08. The 
 
 ### Batch 08 fish
 
-1. **Leaf Goblinfish** — *Neovespicula depressifrons* · neovespicula-depressifrons
+6. **Leaf Goblinfish** — *Neovespicula depressifrons* · neovespicula-depressifrons
    - Coastal brackish/marine waspfish; juveniles have freshwater records, which do not establish long-term freshwater suitability.
    - About 10 cm TL; ambush predator with venomous-spined handling risk. One aquarium report describes 1–2 ppt, while another specialist account recommends brackish or marine water. No universal salinity target is claimed.
    - **Community verdict: No** for routine community stocking.
 
-2. **Tiger Dwarf Goby** — *Mugilogobius tigrinus* · mugilogobius-tigrinus
+7. **Tiger Dwarf Goby** — *Mugilogobius tigrinus* · mugilogobius-tigrinus
    - Tiny mangrove-creek goby, about 2.25 cm SL; natural brackish habitat.
    - Captive hatchery breeding and seed production have been achieved. Substrate spawner with parental care; 500–750 eggs per spawning reported. Local captive reports describe hard alkaline freshwater and low-brackish maintenance, but this is not proof of a natural freshwater population or a universal salinity target.
    - **Community verdict: Conditional** for mature, species-focused nano systems; long-term husbandry still needs confirmation.
 
-3. **Chiseltooth Goby** — *Mangarinus waterousi* · mangarinus-waterousi
+8. **Chiseltooth Goby** — *Mangarinus waterousi* · mangarinus-waterousi
    - About 4.8 cm SL; mangrove type locality and amphidromous life history, with freshwater, brackish and marine records.
    - Captive hatchery breeding achieved; substrate spawner with parental care and 800–1,000 eggs per spawning reported. Home-aquarium water, feeding and social needs remain poorly documented.
    - **Community verdict: Conditional** pending reliable home-aquarium husbandry evidence.
 
-4. **Mud Sleeper** — *Butis koilomatodon* · butis-koilomatodon
+9. **Mud Sleeper** — *Butis koilomatodon* · butis-koilomatodon
    - About 10.7 cm TL; tidal-estuary species with freshwater, brackish and marine records.
    - Predatory and quarrelsome toward conspecifics; small fish and shrimp may be eaten. A specialist source suggests 5–10 g/L salt for long-term care, but this is not a universal requirement.
    - **Community verdict: Conditional** only for specialist housing with robust tankmates; solitary keeping is the cautious default.
 
-5. **Java Fat-nose Goby** — *Pseudogobius javanicus* · pseudogobius-javanicus
+10. **Java Fat-nose Goby** — *Pseudogobius javanicus* · pseudogobius-javanicus
    - Small mangrove and tidal-estuary goby, about 3.4 cm SL in a museum account; another field account reports up to about 6 cm.
    - Wild diet includes small fishes and invertebrates. Captive salinity, group size, feeding and breeding remain unresolved.
    - **Community verdict: Not assessed** due to inadequate captive evidence.
 
-6. **Bald Glassy** — *Ambassis gymnocephalus* · ambassis-gymnocephalus
+11. **Bald Glassy** — *Ambassis gymnocephalus* · ambassis-gymnocephalus
    - About 16 cm TL; shallow estuaries and tidal creeks, with African range extending south to Algoa Bay.
    - Freshwater, brackish and marine records. Freshwater tolerance is reported only within a narrow 23–26°C temperature band. No verified aquarium footprint or complete captive parameter profile.
    - **Community verdict: No** for routine small community aquariums; predatory diet includes crustaceans, small fish, eggs and larvae.
 
-7. **Scalloped Perchlet** — *Ambassis nalua* · ambassis-nalua
+12. **Scalloped Perchlet** — *Ambassis nalua* · ambassis-nalua
    - About 12.5 cm TL; usually in brackish bays and estuaries, entering freshwater and mangrove-lined tidal creeks.
    - Captive water targets, group behaviour, diet and breeding remain unverified.
    - **Community verdict: Not assessed** due to limited captive evidence.
 
-8. **Estuarine Glass Perchlet** — *Ambassis macracanthus* · ambassis-macracanthus
+13. **Estuarine Glass Perchlet** — *Ambassis macracanthus* · ambassis-macracanthus
    - About 10.5 cm SL; brackish estuaries and lower freshwater streams, usually within about 10 km of the sea.
    - Species-specific aquarium parameters, social needs, diet and breeding remain unresolved.
    - **Community verdict: Not assessed** due to limited captive evidence.
 
-9. **Spotted Green Goby** — *Acentrogobius viridipunctatus* · acentrogobius-viridipunctatus
+14. **Spotted Green Goby** — *Acentrogobius viridipunctatus* · acentrogobius-viridipunctatus
    - About 16.5 cm TL; primarily brackish tidal waters, estuaries, lagoons and sandy-mud bays, with freshwater records.
    - Captive diet, footprint, water targets and social behaviour remain poorly documented.
    - **Community verdict: No** for routine community stocking pending captive-care evidence.
 
-10. **Slender Glassy** — *Ambassis natalensis* · ambassis-natalensis
+15. **Slender Glassy** — *Ambassis natalensis* · ambassis-natalensis
     - About 10 cm SL; South African east-coast records from KwaZulu-Natal south to Algoa Bay, with freshwater, brackish and marine records.
     - Local occurrence does not authorise collection. Captive husbandry and South African collection/possession rules remain unverified.
     - **Community verdict: Not assessed** due to limited captive evidence.
@@ -292,24 +292,24 @@ Updated application source: `src/data/brackish-fish-research-batch-08.ts`. All t
 
 **Status: Implemented in GitHub; deployment and live verification pending.** Batch 09 is a new ten-species allocation. The previously proposed ten names were not reused because they were already the Batch 01 allocation. Each Batch 09 identity was checked against the GitHub-only canonical register before allocation; all ten IDs are new and unique.
 
-1. **Estuarine Roundherring** — *Gilchristella aestuaria* (gilchristella-aestuaria)
+16. **Estuarine Roundherring** — *Gilchristella aestuaria* (gilchristella-aestuaria)
    - Southern African estuarine-dependent shoaler; some coastal freshwater lake populations are also documented. Wild plankton diet and spawning ecology are well studied; captive group size, food acceptance and footprint remain unresolved.
-2. **Cape Silverside** — *Atherina breviceps* (atherina-breviceps)
+17. **Cape Silverside** — *Atherina breviceps* (atherina-breviceps)
    - Southern African endemic with estuarine breeding populations and coastal marine/freshwater-lake records. Shoaling, plankton/crustacean diet and plant-attached eggs are documented; captive husbandry remains incomplete.
-3. **Commerson’s Glassy** — *Ambassis ambassis* (ambassis-ambassis)
+18. **Commerson’s Glassy** — *Ambassis ambassis* (ambassis-ambassis)
    - Eastern South African to western Indian Ocean resident estuarine glassfish. Field diet includes planktonic crustaceans, insects and fish fry/larvae; marked No for routine community stocking because small fish may be prey.
-4. **Rainwater Killifish** — *Lucania parva* (lucania-parva)
+19. **Rainwater Killifish** — *Lucania parva* (lucania-parva)
    - Western Atlantic coastal killifish, usually associated with brackish vegetated habitats but also freshwater/marine records. A source reports it is difficult to maintain in aquariums; conditional specialist profile only.
-5. **Mummichog** — *Fundulus heteroclitus* (fundulus-heteroclitus)
+20. **Mummichog** — *Fundulus heteroclitus* (fundulus-heteroclitus)
    - Resident salt-marsh/tidal-creek killifish with occasional freshwater use. Intertidal behaviour and population-specific aerial egg incubation make it unsuitable for routine community recommendations.
-6. **Hogchoker** — *Trinectes maculatus* (trinectes-maculatus)
+21. **Hogchoker** — *Trinectes maculatus* (trinectes-maculatus)
    - Western Atlantic coastal/estuarine flatfish that enters freshwater and migrates downstream to spawn. Benthic invertebrate feeder requiring soft substrate; routine community stocking not recommended.
    - Western Atlantic bay/estuary pipefish among vegetation; male broods embryos in a tail pouch. Specialised feeding and incomplete captive husbandry; No for ordinary community aquariums.
-8. **Sheepshead Minnow** — *Cyprinodon variegatus* (cyprinodon-variegatus)
+22. **Sheepshead Minnow** — *Cyprinodon variegatus* (cyprinodon-variegatus)
    - Euryhaline coastal pupfish of estuaries, salt marshes and lagoons; captive maintenance and breeding reported. Conditional species-focused housing because breeding males can be territorial.
-9. **Diamond Killifish** — *Adinia xenica* (adinia-xenica)
+23. **Diamond Killifish** — *Adinia xenica* (adinia-xenica)
    - Small brackish coastal killifish associated with shallow vegetated lagoons and salt marshes; prolonged freshwater exposure may be harmful. Conditional specialist brackish profile.
-10. **Estuary Glassfish** — *Ambassis marianus* (ambassis-marianus)
+24. **Estuary Glassfish** — *Ambassis marianus* (ambassis-marianus)
     - Eastern Australian endemic associated with brackish mangrove estuaries, tidal creeks and lower freshwater streams; schools in natural habitat. Captive parameters, diet and breeding remain unresolved.
 
 **Research controls:** all ten have twelve research sections, ten distinct Feeding fields, References consolidated at the bottom, common names as primary labels, and explicit unresolved items. Water-type cross-listing reflects documented natural occurrence, not captive salinity schedules. No exact-identity image reuse licence was cleared for any Batch 09 fish. South African import, possession, collection and transport status remains unverified; no local collection permission is implied. All ten remain research-incomplete and are not stocking approvals.
@@ -323,23 +323,23 @@ Updated application source: `src/data/brackish-fish-research-batch-08.ts`. All t
 
 **Status: Implemented in GitHub; build, deployment and live verification pending.** Ten new canonical identities were screened against the GitHub-only 792-row register and added as Batch 10. The selection uses southern African estuary research and life-stage evidence; no mudskippers are included because their exposed-land and humid-air requirements are outside the aquarium-only fish scope.
 
-1. **Kappie Blenny** — *Omobranchus woodi* (`omobranchus-woodi`)
+25. **Kappie Blenny** — *Omobranchus woodi* (`omobranchus-woodi`)
    - Southern African endemic recorded from Mlalazi to the Berg Estuary; especially associated with rocky lower reaches of permanently open estuaries. Shy, burrowing blenny; male guards summer nests. Newly hatched larvae leave on ebb tide and return as postlarvae.
-2. **Super Klipfish** — *Clinus superciliosus* (`clinus-superciliosus`)
+26. **Super Klipfish** — *Clinus superciliosus* (`clinus-superciliosus`)
    - Coastal and estuary-associated clinid found among stones and submerged plants in lower Cape estuaries and tide pools. Viviparous; recorded salinity 8–42. Large adults eat gobies and hermit crabs; not community stock.
-3. **River Goby** — *Glossogobius callidus* (`glossogobius-callidus`)
+27. **River Goby** — *Glossogobius callidus* (`glossogobius-callidus`)
    - Southern African endemic in both freshwater rivers and estuaries. Benthic camouflage, small invertebrate diet and guarded egg nests beneath rocks are documented. Freshwater and brackish listings reflect actual habitat occurrence.
-4. **Naked Goby** — *Croilia mossambica* (`croilia-mossambica`)
+28. **Naked Goby** — *Croilia mossambica* (`croilia-mossambica`)
    - Rare, very small burrowing goby of freshwater coastal lakes and brackish estuaries. Constructs sand burrows and feeds on slow-moving benthic invertebrates. Males guard adhesive eggs; older regional conservation material warns that local collection requires permits and captive breeding potential is poor.
-5. **Knysna Sandgoby** — *Psammogobius knysnaensis* (`psammogobius-knysnaensis`)
+29. **Knysna Sandgoby** — *Psammogobius knysnaensis* (`psammogobius-knysnaensis`)
    - Southern African endemic of sandy estuary-mouth and channel habitats. Spawns in estuaries and marine waters; larvae are exported to sea at nocturnal high tide and later return. Feeds mainly at night on small benthic invertebrates.
-6. **Cape Halfbeak** — *Hyporhamphus capensis* (`hyporhamphus-capensis`)
+30. **Cape Halfbeak** — *Hyporhamphus capensis* (`hyporhamphus-capensis`)
    - Southern African endemic of estuarine and coastal waters, often near submerged aquatic plants. Recorded salinity 1–42 and occasional freshwater entry. Juveniles eat small invertebrates; larger fish also consume macrophytes and plant-associated bivalves.
-7. **Prison Goby** — *Caffrogobius gilchristi* (`caffrogobius-gilchristi`)
+31. **Prison Goby** — *Caffrogobius gilchristi* (`caffrogobius-gilchristi`)
    - Southern African endemic found in estuaries and marine tidal pools, often among macrophytes. Breeds mainly September–January; eggs attach to submerged objects and larvae leave on ebb tide. Wild diet includes small crustaceans, worms, insect larvae and small fish.
    - Indo-Pacific species recorded on the east African coast to KwaZulu-Natal. Juveniles/subadults are usually estuarine; adults occur upstream in freshwater. Male carries eggs in a tail brood pouch; specialised live-prey feeding is a major unresolved captive-care issue.
    - Common in southern African estuaries and submerged eelgrass, also recorded offshore. Male broods embryos; breeding occurs in estuaries and sea. Feeds on copepods and amphipods; a reported mass mortality near 32°C is an important caution, not a captive target.
-10. **Speartail Goby** — *Oxyurichthys keiensis* (`oxyurichthys-keiensis`)
+32. **Speartail Goby** — *Oxyurichthys keiensis* (`oxyurichthys-keiensis`)
     - Small western Indian Ocean goby reaching the upper reaches of southern African estuaries. The local monograph reports it as estuarine-only in southern Africa, with a recorded salinity range of 1–35; diet is dominated by small crustaceans and polychaetes. Life-history information is sparse.
 
 **Research controls:** ten new IDs; common names are primary labels; each profile has twelve research sections, ten distinct Feeding fields, bottom-only References and explicit unknowns. Water tags follow natural habitat/life-stage records, not salt tolerance alone. All ten remain **research-incomplete** and are not completed care profiles or stocking approvals. No exact-identity image reuse licence has been cleared. South African legal/import/collection status remains unverified; the Naked Goby has a historic local permit warning requiring current official confirmation.
@@ -400,23 +400,22 @@ Freshwater-primary placement was removed from Cape moony, Southern mullet and Ri
 
 ## Brackish fish research intake — Batch 18 (30 December 2026)
 
-**Status: Completed & verified.** GitHub Actions workflow [#52700993134](https://github.com/spanseg-gif/AA/actions/runs/52700993134) passed regression tests, type-check, production build, Pages publication and Chromium verification of all 15 new fish detail pages. Fifteen new canonical identities were screened against the active 851-row inventory before allocation. No duplicate IDs or common-name rows were found. Each has a connected research-incomplete profile in `src/data/brackish-fish-research-batch-18.ts`, with twelve research sections, ten distinct Feeding fields, bottom-only References and explicit unresolved care/legal questions.
+**Original intake verification passed for 15 identities.** The subsequent South African legal audit removed Beady Pipefish (*Hippichthys penicillus*) because ordinary private possession of Syngnathidae is prohibited under the marine TOPS schedule. **14 Batch 18 profiles remain active** and are being re-verified after that legal removal. At intake, the 15 candidates were screened against the then-current 851-row inventory; no duplicate IDs or common-name rows were found. Each remaining profile is research-incomplete, with twelve research sections, ten distinct Feeding fields, bottom-only References and explicit unresolved care/legal questions.
 
-1. Sleepy Goby — *Psammogobius biocellatus*; amphidromous estuary/mangrove goby with freshwater river use; Freshwater primary.
-2. Banded Lampeye — *Aplocheilichthys spilauchen*; brackish coastal swamp/estuary species, difficult aquarium maintenance; Brackish primary.
-3. Beady Pipefish — *Hippichthys penicillus*; lower streams, estuarine seagrass and mangrove creeks; Freshwater primary with brackish and marine habitat tags.
-4. Smallmouth Hardyhead — *Atherinosoma microstoma*; wide freshwater-to-hypersaline tolerance, estuarine schooling fish; Freshwater primary. Its annual lifespan and lack of recognised aquarium use are explicit cautions.
-5. Black Bream — *Acanthopagrus butcheri*; southern Australian estuary resident completing its life cycle in estuaries/coastal lakes; Brackish primary.
-6. Pacific Blue-eye — *Pseudomugil signifer*; coastal streams, mangroves and estuaries, euryhaline; Freshwater primary.
-7. Ocellated River Goby — *Awaous ocellaris*; amphidromous river/estuary goby; Freshwater primary.
-8. Freshwater Mangrove Goby — *Mugilogobius notospilus*; small amphidromous goby of estuaries and lower freshwater streams; Freshwater primary.
-9. Spangled Perch — *Leiopotherapon unicolor*; normally freshwater with broad salinity tolerance; Freshwater primary.
-10. Congolli — *Pseudaphritis urvillii*; freshwater adult with estuarine spawning migration; Freshwater primary.
-11. Australian Bass — *Percalates novemaculeatus*; freshwater adult and catadromous estuary spawning; Freshwater primary.
-12. Bullrout — *Notesthes robusta*; normally freshwater, with estuary movements; venomous spines flagged; Freshwater primary.
-13. Flathead Gudgeon — *Philypnodon grandiceps*; common freshwater species with occasional brackish records; Freshwater primary.
-14. Wrestling Halfbeak — *Dermogenys pusilla*; freshwater surface fish with occasional semi-brackish occurrence; Freshwater primary.
-15. Flagfish — *Jordanella floridae*; freshwater pupfish that may enter brackish water; Freshwater primary.
+33. Sleepy Goby — *Psammogobius biocellatus*; amphidromous estuary/mangrove goby with freshwater river use; Freshwater primary.
+34. Banded Lampeye — *Aplocheilichthys spilauchen*; brackish coastal swamp/estuary species, difficult aquarium maintenance; Brackish primary.
+35. Smallmouth Hardyhead — *Atherinosoma microstoma*; wide freshwater-to-hypersaline tolerance, estuarine schooling fish; Freshwater primary. Its annual lifespan and lack of recognised aquarium use are explicit cautions.
+36. Black Bream — *Acanthopagrus butcheri*; southern Australian estuary resident completing its life cycle in estuaries/coastal lakes; Brackish primary.
+37. Pacific Blue-eye — *Pseudomugil signifer*; coastal streams, mangroves and estuaries, euryhaline; Freshwater primary.
+38. Ocellated River Goby — *Awaous ocellaris*; amphidromous river/estuary goby; Freshwater primary.
+39. Freshwater Mangrove Goby — *Mugilogobius notospilus*; small amphidromous goby of estuaries and lower freshwater streams; Freshwater primary.
+40. Spangled Perch — *Leiopotherapon unicolor*; normally freshwater with broad salinity tolerance; Freshwater primary.
+41. Congolli — *Pseudaphritis urvillii*; freshwater adult with estuarine spawning migration; Freshwater primary.
+42. Australian Bass — *Percalates novemaculeatus*; freshwater adult and catadromous estuary spawning; Freshwater primary.
+43. Bullrout — *Notesthes robusta*; normally freshwater, with estuary movements; venomous spines flagged; Freshwater primary.
+44. Flathead Gudgeon — *Philypnodon grandiceps*; common freshwater species with occasional brackish records; Freshwater primary.
+45. Wrestling Halfbeak — *Dermogenys pusilla*; freshwater surface fish with occasional semi-brackish occurrence; Freshwater primary.
+46. Flagfish — *Jordanella floridae*; freshwater pupfish that may enter brackish water; Freshwater primary.
 
 **Classification outcome:** 13 of the 15 are Freshwater-primary and retain Brackish as a secondary habitat tag; only Banded Lampeye and Black Bream are Brackish-primary. This follows the Freshwater-first rule rather than treating every euryhaline fish as a Brackish listing. New inventory: **856 unique fish**, **815 Freshwater**, **126 Brackish habitat tags**, **73 Marine assignments** (overlapping), and **41 Brackish-primary directory fish**. The new freshwater taxonomy labels include Gudgeons, Halfbeaks, and Hardyheads and silversides. No images were added or cleared. Large, venomous, short-lived or specialist species are not routine stocking recommendations.
 
