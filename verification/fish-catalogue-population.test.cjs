@@ -41,19 +41,19 @@ const entries = [...canonicalRegister.matchAll(entryPattern)].map(match => ({
   id: match[5],
 }));
 
-test('fish register contains 857 unique canonical listings', () => {
-  assert.equal(entries.length, 857);
-  assert.equal(new Set(entries.map(entry => entry.id)).size, 857);
-  assert.equal(new Set(entries.map(entry => entry.name)).size, 857);
-  assert.ok(catalogue.includes('fishRegisterEntries.length !== 857') && catalogue.includes('fishRegisterUniqueIdCount !== 857') && catalogue.includes('fishRegisterUniqueNameCount !== 857') && catalogue.includes('expected 857 unique canonical fish listings'), 'Runtime inventory validation must use the same canonical count as the register');
+test('fish register contains 855 unique canonical listings', () => {
+  assert.equal(entries.length, 855);
+  assert.equal(new Set(entries.map(entry => entry.id)).size, 855);
+  assert.equal(new Set(entries.map(entry => entry.name)).size, 855);
+  assert.ok(catalogue.includes('fishRegisterEntries.length !== 855') && catalogue.includes('fishRegisterUniqueIdCount !== 855') && catalogue.includes('fishRegisterUniqueNameCount !== 855') && catalogue.includes('expected 855 unique canonical fish listings'), 'Runtime inventory validation must use the same canonical count as the register');
 });
 
 
 
 test('public fish profiles hide internal research completion labels and show current inventory progress', () => {
   assert.doesNotMatch(app, /RESEARCH INCOMPLETE · OPEN ITEMS SHOWN|RESEARCHED DRAFT · REVIEW STILL OPEN/);
-  assert.match(app, /857 unique listings across 42 populated groups/);
-  assert.match(app, /Freshwater has 816 assignments, Brackish has 126 habitat tags but only 41 Brackish-primary fish in its directory, and Marine has 73 assignments/);
+  assert.match(app, /855 unique listings across 42 populated groups/);
+  assert.match(app, /Freshwater has 815 assignments, Brackish has 125 habitat tags but only 40 Brackish-primary fish in its directory, and Marine has 72 assignments/);
 });
 
 test('Brackish Batch 15 adds thirteen existing-row profiles and merges the Ambassis synonym without a duplicate', () => {
@@ -134,10 +134,10 @@ test('water-type assignments and pending identities remain explicit', () => {
   const brackish = entries.filter(entry => entry.water.split(', ').includes('Brackish'));
   const marine = entries.filter(entry => entry.water.split(', ').includes('Marine'));
   assert.equal(pending.length, 0);
-  assert.equal(freshwater.length, 816);
-  assert.equal(brackish.length, 126);
-  assert.equal(marine.length, 73);
-  assert.equal(freshwater.length + pending.length, 816, 'Freshwater review directory includes pending entries without treating them as confirmed freshwater');
+  assert.equal(freshwater.length, 815);
+  assert.equal(brackish.length, 125);
+  assert.equal(marine.length, 72);
+  assert.equal(freshwater.length + pending.length, 815, 'Freshwater review directory includes pending entries without treating them as confirmed freshwater');
   assert.equal(brackish.length, 126);
   assert.equal(marine.length, 73);
   assert.equal(new Set(entries.map(entry => entry.group)).size, 42, 'All canonical fish groups must remain represented after the Brackish subcategory audit');
@@ -149,9 +149,9 @@ test('water-type assignments and pending identities remain explicit', () => {
 });
 
 
-test('Brackish directory has 41 fish in populated, correctly classified subcategories', () => {
+test('Brackish directory has 40 fish in populated, correctly classified subcategories', () => {
   const brackishPrimary = entries.filter(entry => entry.water.startsWith('Brackish') && !entry.water.includes('Freshwater'));
-  assert.equal(brackishPrimary.length, 41);
+  assert.equal(brackishPrimary.length, 40);
   const counts = Object.fromEntries([...new Set(brackishPrimary.map(entry => entry.group))].map(group => [group, brackishPrimary.filter(entry => entry.group === group).length]));
   assert.deepEqual(counts, {
     'Archerfish': 1, 'Scats and monos': 2, 'Blennies and klipfish': 4, 'Waspfish': 1,
@@ -1357,7 +1357,7 @@ test('South African possession and cultivation exclusions stay out of the active
   const removedFishIds = [
     'syngnathus-scovelli','microphis-brachyurus','syngnathus-temminckii',
     'hippichthys-heptagonus','hippichthys-spicifer','syngnathus-watermeyeri',
-    'hippocampus-capensis','hippichthys-penicillus','epinephelus-lanceolatus'
+    'hippocampus-capensis','hippichthys-penicillus','epinephelus-lanceolatus','nothobranchius-rachovii','lithognathus-lithognathus'
   ];
   for (const id of removedFishIds) {
     assert.ok(!register.includes('`' + id + '`'), 'Protected fish remains in canonical register: ' + id);
