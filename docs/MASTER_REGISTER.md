@@ -2272,3 +2272,11 @@ Catalogue entries 151–180 have undergone an initial Feeding evidence inventory
 - The npm test script did not include verification/fish-catalogue-population.test.cjs, despite that file containing catalogue and legal regression assertions.
 - Added the file to the normal npm test command so the new municipal legal checks are included in the standard test suite.
 - The latest branch test suite could not be executed in this environment because the GitHub repository could not be cloned (network DNS unavailable) and no GitHub workflow run is recorded. Do not claim tests passed.
+
+
+## Rustenburg municipal aquarium legal hold — 30 December 2026
+
+- Rustenburg’s 2024/2025 annual report lists a By-law Relating to the Keeping of Animals and Poultry, promulgated 6 September 2005 in Gazette 6205. Earlier municipal annual reports also list it among by-laws in force.
+- The full gazetted text and any later amendments/repeal notices have not yet been obtained. Aquarium fish coverage and any home-keeping permit requirement remain NOT CHECKED YET.
+- Added the unresolved notice and municipal annual-report sources to freshwater/brackish and marine-only fish legal profiles, legal register and regression tests. No species were added or removed.
+- Source: https://www.rustenburg.gov.za/Documents/RLM%20ANNUAL%20REPORT%20-%202024-25%20%28FINAL%29.pdf.
