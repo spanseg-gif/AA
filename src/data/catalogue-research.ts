@@ -14,7 +14,7 @@ export type CatalogueResearchCandidate = {
   summary?: string;
   caution?: string;
   sourceUrl?: string;
-  batch?: 1 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60 | 61 | 62 | 63 | 64 | 65 | 66 | 67 | 68;
+  batch?: 1 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60 | 61 | 62 | 63 | 64 | 65 | 66 | 67 | 68 | 69;
   aliases?: string[];
   references?: string[];
   researchNotes?: string[];
@@ -1895,6 +1895,17 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
     reviewedOn: '2026-12-30', status: 'Research candidate — not verified for stocking advice'
   },
 
+  {
+    id: 'za-marine-elysia-crispata', commonName: 'Lettuce sea slug', scientificName: 'Elysia crispata',
+    category: 'Snails and molluscs', subcategory: 'Other marine gastropods', waterTypes: ['Marine'],
+    aliases: ['Lettuce slug', 'Common lettuce slug', 'Tridachia crispata', 'Elysia clarki', 'Elysia (Tridachia) schrammi', 'Elysia (Elysiobranchus) verrilli', 'Elysia (Tridachia) crispata var. schiadura'],
+    summary: 'A Caribbean sacoglossan sea slug with ruffled side flaps, often mistaken for a nudibranch. It feeds by piercing algal cells and sucking out their contents; retained chloroplasts can continue photosynthesising inside its tissues (kleptoplasty).',
+    caution: 'Research-only specialist candidate, not a reliable general-purpose algae cleaner. It is polyphagous in nature, but its food is specific living macroalgae such as Bryopsis, Halimeda and Penicillus; do not assume it will eat nuisance hair algae or prepared foods. Aquarium reports describe short captive lifespan and high handling/shipping mortality, and wild collection may contribute to trade pressure. A 2026 laboratory study demonstrates captive rearing under controlled conditions, but that is not evidence that ordinary home aquaria can reproduce the protocol. Sources conflict on maximum size (roughly 5 cm in older field descriptions versus up to 15 cm in some databases). No species-specific minimum tank size, feeding frequency or compatibility recommendation is established here. CITES status is reported as Not Evaluated; do not describe it as CITES-cleared. Marine mollusc possession and keeping remain subject to MLRA Regulation 55(1) and written DFFE clarification; do not collect from the sea or assume retail availability authorises home possession.',
+    sourceUrl: 'https://www.marinespecies.org/aphia.php?p=taxdetails&id=420572', batch: 69,
+    references: ['https://www.marinespecies.org/aphia.php?p=taxlist&tName=Elysia+crispata', 'https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=567533', 'https://www.mdpi.com/2079-7737/15/2/168', 'https://www.seaslugforum.net/find/elyscris', 'https://www.sealifebase.ca/summary/Elysia-crispata.html'],
+    researchNotes: ['Pre-add legal screen compared accepted name Elysia crispata and recorded synonyms against the AA legal exclusion register, NEMBA 2020 List 10, MLRA Regulations Annexure 9 and Regulation 55(1), Marine TOPS Notice 476/2017, and CITES Appendices valid from 5 March 2026. No exact NEMBA List 10, MLRA Annexure 9 or Marine TOPS match was identified. SeaLifeBase reports CITES status as Not Evaluated; the CITES exact-name search did not provide a species listing. This is not legal clearance. Regulation 55(1) remains a permit hold for possession/keeping of marine invertebrates.'],
+    reviewedOn: '2026-12-30', status: 'Research candidate — not verified for stocking advice'
+  },
   {
     id: 'za-marine-aplysia-juliana', commonName: 'Walking sea hare', scientificName: 'Aplysia juliana',
     category: 'Snails and molluscs', subcategory: 'Other marine gastropods', waterTypes: ['Marine'],
