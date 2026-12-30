@@ -294,7 +294,7 @@ jobs:
             if (feedingText.includes('Monitor bioload and water quality closely')) {
               throw new Error('Health caution was incorrectly retained under Feeding: ' + feedingText);
             }
-            if (!naturalDietText.includes('Piscivore in nature')) {
+            if (!naturalDietText.toLowerCase().includes('piscivore in nature')) {
               throw new Error('Legacy natural-diet statement was not routed to the natural-diet category. Feeding content: ' + feedingText);
             }
             const healthCategory = giraffeProfile.locator('.fish-research-category').filter({ hasText: '10. Health and common problems' }).first();
