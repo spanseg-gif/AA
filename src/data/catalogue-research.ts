@@ -15,7 +15,7 @@ export type CatalogueResearchCandidate = {
   summary?: string;
   caution?: string;
   sourceUrl?: string;
-  batch?: 1 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60 | 61 | 62 | 63 | 64 | 65 | 66 | 67 | 68 | 69 | 70 | 71 | 72 | 73 | 74 | 75 | 76 | 77 | 78 | 79 | 80 | 81 | 83 | 84 | 86 | 87 | 88;
+  batch?: 1 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60 | 61 | 62 | 63 | 64 | 65 | 66 | 67 | 68 | 69 | 70 | 71 | 72 | 73 | 74 | 75 | 76 | 77 | 78 | 79 | 80 | 81 | 83 | 84 | 86 | 87 | 88 | 89;
   aliases?: string[];
   references?: string[];
   researchNotes?: string[];
@@ -2203,11 +2203,10 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
     "summary": "A large Indo-Pacific marine top-shell associated with shallow rocky shores and coral reefs. It grazes algae and organic deposits; adult shell size is reported at about 8–15 cm.",
     "caution": "Research-only candidate, not a stocking approval. Plan for a large adult snail: species sources report about 8–15 cm. One specialist aquarium database suggests around 100 L and 23–28°C, but this is a single-source guide rather than a universal minimum. It grazes algae and deposits; no reliable species-specific feeding frequency or stocking ratio was established. Keep only where mature natural grazing is available and supplement algae if needed. Do not promise reef safety for every tankmate or treat it as a guaranteed algae-control solution. South African marine invertebrate home keeping remains NOT CHECKED YET pending written DFFE clarification of MLRA Regulation 55(1).",
     "sourceUrl": "https://www.marinespecies.org/aphia.php?id=216328&p=taxdetails",
-    "batch": 88,
+    "batch": 89,
     "references": [
       "https://www.marinespecies.org/aphia.php?id=216328&p=taxdetails",
-      "https://www.gbif.org/taxon/553QT",
-      "https://www.sealifebase.ca/FieldGuide/FieldGuideSummary.php?GenusName=Tectus&SpeciesName=pyramis&print=&sps=",
+          "https://www.sealifebase.ca/FieldGuide/FieldGuideSummary.php?GenusName=Tectus&SpeciesName=pyramis&print=&sps=",
       "https://www.reeflex.net/tiere/3054_Tectus_pyramis.htm",
       "https://www.marubis.de/wissen/tectus/",
       "https://lifg.australian.museum/Group.html?groupId=VhkQacF1&hierarchyId=",
@@ -3145,4 +3144,6 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = [
     return { ...candidate, caution: [existingCaution, citesInvertebrateNote, limpopoNote, freeStateNote, ekurhuleniMunicipalNote, easternWesternCapeInvertebrateNote, kwaZuluNatalInvertebrateNote, mpumalangaInvertebrateNote, gautengNorthWestInvertebrateNote, northernCapeInvertebrateNote, marineInvertebratePermitNote].filter(Boolean).join(' ') };
   }
   return candidate;
-}).filter(candidate => candidate.id !== 'cambarellus-diminutus').concat(FRESHWATER_FISH_RESEARCH_CANDIDATES_84) as CatalogueResearchCandidate[];
+}).filter(candidate => candidate.id !== 'cambarellus-diminutus'),
+  ...FRESHWATER_FISH_RESEARCH_CANDIDATES_84
+];

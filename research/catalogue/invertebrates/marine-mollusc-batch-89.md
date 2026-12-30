@@ -1,4 +1,4 @@
-# Marine mollusc research batch 88 — Pyramid Top Snail
+# Marine mollusc research batch 89 — Pyramid Top Snail
 
 **Date:** 30 December 2026  
 **Decision:** One research-only candidate added to the Aquarium Adventures marine catalogue. This is not a completed care profile, stocking approval or legal clearance.
@@ -59,8 +59,7 @@ A Commons image is attached as a provisional exact-species identification image:
 ## Sources
 
 - WoRMS — accepted name and synonym history: https://www.marinespecies.org/aphia.php?id=216328&p=taxdetails
-- GBIF / Catalogue of Life — accepted name and combinations: https://www.gbif.org/taxon/553QT
-- SeaLifeBase — distribution, size and ecology: https://www.sealifebase.ca/FieldGuide/FieldGuideSummary.php?GenusName=Tectus&SpeciesName=pyramis&print=&sps=
+- GBIF / Catalogue of Life — accepted name and combinations: - SeaLifeBase — distribution, size and ecology: https://www.sealifebase.ca/FieldGuide/FieldGuideSummary.php?GenusName=Tectus&SpeciesName=pyramis&print=&sps=
 - Reeflex / Meerwasser-Lexikon — aquarium data and source-specific 100 L guidance: https://www.reeflex.net/tiere/3054_Tectus_pyramis.htm
 - Marubis — genus-level Tectus husbandry: https://www.marubis.de/wissen/tectus/
 - Australian Museum, Lizard Island Field Guide — identification and 8 cm size record: https://lifg.australian.museum/Group.html?groupId=VhkQacF1&hierarchyId=
