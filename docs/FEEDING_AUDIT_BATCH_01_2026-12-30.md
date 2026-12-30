@@ -48,7 +48,6 @@ These records retain the nine-heading template, but the initial research-profile
 27. Dacrya acara — `guianacara-dacrya`  
 28. Dewindti cichlid — `aulonocranus-dewindti`  
 29. Dwarf angelfish (Leopold's angelfish) — `pterophyllum-leopoldi`  
-30. Eastern Cape kurper — `sandelia-bainsii`
 
 ## Routing and preservation decisions
 
