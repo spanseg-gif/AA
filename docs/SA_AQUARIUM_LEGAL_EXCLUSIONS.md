@@ -1790,3 +1790,45 @@ Sources:
 - Buffalo City official contact page, Environmental Health Services and customer-care numbers: https://www.buffalocity.gov.za/contactus.php.
 - South African Government Buffalo City directory, customer-care email: https://www.gov.za/nso/about-government/contact-directory/ec-municipalities/buffalo-city-metropolitan-municipality.
 - Eastern Cape Gazette archive search: https://www3.saflii.org/za/gaz/ZAECPrGaz/.
+
+
+### Mangaung — 2019 operative animal-keeping by-law and current ambiguity rechecked — 30 December 2026
+
+The official Mangaung Provincial Gazette No. 38, Provincial Notice 48 of 2019, was reviewed directly. The promulgation notice says the rationalised Keeping of Animals, Poultry and Bees By-law applies and is enforceable throughout Mangaung. It amended the 2016 by-law and repealed earlier animal-keeping by-laws of former councils (sections 58.1–58.2); the 2019 text is therefore the relevant municipal instrument identified in this review.
+
+Relevant wording:
+- Section 1 defines “animal” as horse, pony, mule, donkey, cattle, pig, sheep, goat, camel, reptile, dog, cat, or “other domestic animal, indigenous animal and other wild or exotic animal”. Fish are not expressly named.
+- Section 1 defines “pet” as a domesticated or other animal that may lawfully be kept as a pet, including birds and non-poisonous reptiles. Fish are not expressly named.
+- Section 3 applies the by-law to anyone keeping animals, poultry and bees within the municipal area.
+- Section 5.2 prohibits keeping/harbouring an animal in a way that is or is likely to be injurious to health or a nuisance.
+- Section 73(3) says no person may keep an animal other than an approved pet on an erf in a proclaimed township, and limits the number to three pets, provided the keeping does not create a nuisance. The text does not define aquarium fish as an approved pet.
+- Section 54 provides the application process for permits required under the by-law; species-specific permit provisions identified in the text concern particular animal types (including poultry, rabbits, bees, equines and urban grazing). No fish-specific permit clause was found.
+
+Interpretation: the “other wild or exotic animal” language could potentially include non-domestic or exotic ornamental fish, while the broad pet definition could potentially include aquarium fish lawfully kept as household pets. The by-law does not resolve which classification applies, and section 73(3)'s approved-pet wording makes the distinction material. No written Mangaung interpretation has been found.
+
+**Mangaung ordinary home aquarium fish: NOT CHECKED YET.** Do not state that every aquarium fish requires a permit, or that every aquarium fish is automatically exempt. Ask Mangaung Environmental Health / By-law Enforcement for written confirmation whether ordinary ornamental fish kept in a household aquarium are “pets” or “wild/exotic animals” under sections 1 and 73(3), and whether any permit or numerical limit applies. National/provincial species restrictions remain separate.
+
+Sources:
+- Official Mangaung Provincial Gazette No. 38, Provincial Notice 48 of 2019, 19 July 2019, sections 1, 3, 5, 54, 58–59: https://www.mangaung.co.za/wp-content/uploads/2020/02/Prov-Gazette-No.38-19-July-2019-MMM-Rationalized-By-laws-Vol-1-003.pdf.
+- Mangaung official by-laws index (shows updated and public-comment by-law listings; does not list a later enacted animal-keeping replacement in the current visible index): https://www.mangaung.co.za/By-Laws/.
+
+### Nelson Mandela Bay — cross-check of animal-keeping and Municipal Health by-laws — 30 December 2026
+
+The Municipality's official data repository provides both the 2010 By-law Relating to Prevention of Public Nuisances and Public Nuisances Arising from the Keeping of Animals (Local Authority Notice 38) and the Municipal Health By-law (Local Authority Notice 36), published in Provincial Gazette Extraordinary 2322 on 24 March 2010.
+
+The animal-keeping by-law:
+- Section 1 defines “animal” to include specified domestic animals, wild animals and reptiles in captivity/control, and insects, but excludes pets.
+- “Pet” means a tame animal kept in a household; fish are not expressly named.
+- Section 4(1) requires written municipal permission for animals excluding pets. Therefore the permit question turns on whether the Municipality treats household aquarium fish as “pets” or as animals within the permit rule.
+- Section 29 repeals earlier municipal by-laws only insofar as they relate to matters provided for in this by-law.
+
+The Municipal Health By-law:
+- Section 6(1) expressly applies to owners of animals, birds, poultry, fish and crustaceans kept for any purpose in the municipal area.
+- Section 7(1) prohibits keeping fish or crustaceans on premises in a manner that constitutes a municipal health nuisance. This is a nuisance-control rule; it does not itself create a fish-specific home-aquarium permit or blanket ban.
+- Section 8 separately governs disposal of fish and crustacean carcasses.
+
+**Nelson Mandela Bay ordinary home aquarium fish: NOT CHECKED YET for the section 4 permit classification.** The Municipal Health By-law confirms that household fish are within municipal nuisance controls, but does not settle whether they are “pets” exempt from the separate section 4 animal-keeping permission rule. Obtain written confirmation from the Municipality on that classification and whether ordinary indoor aquariums are treated as household pets. Until then, do not mark YES, NO or PERMIT NEEDED. Keep the nuisance rule as a clear condition: an aquarium must not create a municipal health nuisance.
+
+Sources:
+- Official Nelson Mandela Bay animal-keeping by-law, Provincial Gazette Extraordinary 2322, 24 March 2010, sections 1, 4 and 29: https://www.nelsonmandelabay.gov.za/datarepository/documents/qzRgT_Prevention%20of%20public%20nuisances%20and%20public%20nuisances%20arising%20from%20keeping%20animals%20Bay-Law%20-%20Public%20Health.pdf.
+- Official Nelson Mandela Bay Municipal Health By-law, same Gazette, sections 6–8: https://www.nelsonmandelabay.gov.za/datarepository/documents/fkYJ0_Municipal%20Health%20By-law%20-%20Public%20Health.pdf.
