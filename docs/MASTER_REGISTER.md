@@ -2280,3 +2280,14 @@ Catalogue entries 151–180 have undergone an initial Feeding evidence inventory
 - The full gazetted text and any later amendments/repeal notices have not yet been obtained. Aquarium fish coverage and any home-keeping permit requirement remain NOT CHECKED YET.
 - Added the unresolved notice and municipal annual-report sources to freshwater/brackish and marine-only fish legal profiles, legal register and regression tests. No species were added or removed.
 - Source: https://www.rustenburg.gov.za/Documents/RLM%20ANNUAL%20REPORT%20-%202024-25%20%28FINAL%29.pdf.
+
+
+## Mahikeng (formerly Mafikeng) aquarium legal hold — 30 December 2026
+
+- Reviewed Mafikeng Local Municipality's By-law Relating to the Keeping of Animals, North West Provincial Gazette 6548, Local Authority Notice 464, 4 November 2008.
+- Section 1's animal definition includes “other domestic animals or birds” and captive/controlled wild animals, wild birds or reptiles; fish are not expressly named. The separate pets list does not include fish.
+- Section 2 requires written municipal permission for animals excluding pets, with an exception for agricultural-zoned land. Whether ornamental fish count as “other domestic animals” is unresolved, so home aquarium fish remain NOT CHECKED YET.
+- Section 14 repeals earlier animal-keeping by-laws. Mahikeng's current official website lists an Animal Pound By-law, but this does not establish the current status of the 2008 household animal-keeping by-law.
+- Added the notice and primary Gazette/current municipal sources to freshwater/brackish and marine-only fish legal profiles, legal register and regression tests. No fish species were added or removed.
+- Sources: https://www.saflii.org/za/gaz/ZANWPrGaz/2008/95.pdf#page=16; https://www.mahikeng.gov.za/documents/bylawsandtariffs/; https://www.mahikeng.gov.za/download/animal-pound-bylaw/.
+- Automated tests, merge, deployment and live verification remain pending.
