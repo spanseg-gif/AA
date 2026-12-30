@@ -139,27 +139,6 @@ export const BRACKISH_FISH_RESEARCH_BATCH_15: Record<string, FishResearchProfile
     ]
   }, feeding('Benthic organisms, plant material and insects are documented foods. Use a complete carp/koi diet appropriate to pond conditions; do not infer a precise ration from wild feeding.', 'Feed at suitable points around a pond or very large system and monitor actual intake and water quality.', 'Do not place in a routine community aquarium; adult size and biomass create unacceptable predation, space and waste risks.')),
 
-  'syngnathus-watermeyeri': profile({
-    id: 'syngnathus-watermeyeri', reviewedOn: '2026-12-29',
-    identification: 'River pipefish / Estuarine pipefish — Syngnathus watermeyeri Smith, 1963, family Syngnathidae. A South African estuary endemic with a very restricted known range.',
-    adultSizeAndFootprint: 'FishBase reports a maximum length of about 13 cm TL. No aquarium minimum footprint has been established; the species is not an ordinary aquarium candidate.',
-    originAndHabitat: 'Known from tidal-influence reaches of the Kariega, Kasouga and Bushmans estuaries in the Eastern Cape, associated with submerged aquatic vegetation, especially eelgrass Zostera capensis. It is not a general freshwater pipefish.',
-    waterAndStability: 'Brackish estuarine habitat is documented. No safe captive salinity, temperature or chemistry recipe was verified. Do not infer a target from the salinity of a single estuary sample.',
-    flowOxygenSubstrate: 'The species depends on submerged estuarine vegetation and sheltered low-flow habitat. Habitat degradation and altered freshwater inflows are conservation concerns; no captive habitat substitute is established.',
-    socialBehaviour: 'Pipefishes are cryptic visual feeders with small home ranges. Species-specific group size and captive social compatibility are not established.',
-    dietAndHealth: 'Wild feeding ecology and captive diet requirements are poorly documented. Pipefishes are specialised visual feeders; do not assume they will accept standard prepared foods.',
-    lifespanGrowthSourcing: 'Listed as Endangered in the FishBase-linked 2024 assessment; older conservation material described it as Critically Endangered. It is known from a very small number of Eastern Cape estuaries, so the latest authoritative status must be checked. Population size, captive lifespan and legal sourcing are not established; do not collect or recommend purchase.',
-    breeding: 'Ovoviviparous. The male carries developing embryos in a tail brood pouch. This reproductive biology is documented, but no aquarium breeding or fry-rearing protocol is established.',
-    communitySuitability: { verdict: 'No', reason: 'Endangered, highly range-restricted and dependent on threatened estuarine vegetation. It must not be recommended for hobby collection, purchase or routine aquarium stocking.' },
-    southAfricaLegal: 'This is an Endangered South African estuary endemic. Current statutory protection and permit requirements still require official legal verification; the profile is not permission to collect, possess, transport or trade the species.',
-    unresolved: ['Verify current national and provincial legal protection and permit rules.', 'Confirm the latest extant population locations and conservation status from official sources.', 'Do not attempt hobby sourcing or collection.', 'Captive diet, water targets, lifespan and breeding protocols are not established.', noImage],
-    sources: [
-      { label: 'FishBase — Syngnathus watermeyeri', url: 'https://www.fishbase.se/Fieldguide/FieldGuideSummary.php?c_code=710&genusname=Syngnathus&speciesname=watermeyeri' },
-      { label: 'Frontiers — Remaining populations and conservation genetics of the estuarine pipefish', url: 'https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2021.756595/full' },
-      { label: 'IUCN Seahorse, Pipefish and Seadragon Specialist Group — South African syngnathid conservation', url: 'https://iucn-seahorse.squarespace.com/s/South-African-Syngnathid-legislation-document-6e2d.pdf' }
-    ]
-  }, feeding('Species-specific live-prey requirements are not adequately established; do not prescribe a generic prepared diet.', 'Pipefishes are visual feeders; food must be small, live and recognised by the individual. A validated captive feeding method is unavailable.', 'No community tankmates or competition advice can make collection/stocking appropriate for this Endangered endemic.')),
-
   'monodactylus-falciformis': profile({
     id: 'monodactylus-falciformis', reviewedOn: '2026-12-29',
     identification: 'Cape moony / Oval moony — Monodactylus falciformis Lacepède, 1801, family Monodactylidae. Distinguish from Silver moony and African moony.',
