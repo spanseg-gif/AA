@@ -1846,3 +1846,8 @@ Catalogue entries 91–120 have undergone an initial Feeding evidence inventory:
 ## Feeding audit restart — Batch 05 coverage scan — 30 December 2026
 
 Catalogue entries 121–150 have undergone an initial Feeding evidence inventory: 12 profiles contain species-specific feeding information, one Api-api betta has an explicitly unresolved diet, and 17 have no species-specific Feeding profile located. None is declared fully audited. Details: `docs/FEEDING_AUDIT_BATCH_05_2026-12-30.md`. Continue with entries 151–180.
+
+
+## Feeding audit restart — Batch 06 coverage scan — 30 December 2026
+
+Catalogue entries 151–180 have undergone an initial Feeding evidence inventory: five profiles contain feeding evidence and 25 have no species-specific Feeding profile located. None is declared fully audited. Details: `docs/FEEDING_AUDIT_BATCH_06_2026-12-30.md`. Continue with entries 181–210.
