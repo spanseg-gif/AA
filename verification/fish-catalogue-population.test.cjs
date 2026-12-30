@@ -1586,8 +1586,13 @@ test('South African possession and cultivation exclusions stay out of the active
   ].map(file => fs.readFileSync(path.join(root, file), 'utf8')).join('\n');
   for (const id of removedFishIds) assert.ok(!researchFiles.includes("'" + id + "':"), 'Protected fish profile remains: ' + id);
   assert.ok(!researchCatalogue.includes('"id":"cherax-cainii"'), 'Permit-required Smooth Marron remains in research candidates');
-  for (const id of ['cherax-destructor','cherax-quadricarinatus','faxonius-limosus','tarebia-granifera']) {
-    assert.ok(!researchCatalogue.includes('"id":"' + id + '"') && !researchCatalogue.includes("id: '" + id + "'"), 'NEMBA List 9 acquisition-restricted organism must be excluded from aquarium research candidates: ' + id);
+  const nembaList9Taxa = [
+    'Aedes albopictus','Aplexa marmorata','Astacus leptodactylus','Cherax destructor',
+    'Cherax quadricarinatus','Cherax cainii','Cherax tenuimanus','Lymnaea columella',
+    'Orconectes limosus','Orconectes rusticus','Pacifastacus leniusculus','Tarebia granifera'
+  ];
+  for (const taxon of nembaList9Taxa) {
+    assert.ok(!researchCatalogue.toLowerCase().includes(taxon.toLowerCase()), 'NEMBA List 9 taxon must remain excluded from active aquarium research candidates: ' + taxon);
   }
   assert.match(researchCatalogue, /\.filter\(candidate => candidate\.id !== 'cambarellus-diminutus'\)/, 'Unverified alien freshwater crayfish must be filtered out of active candidates until NEMBA section 65 exemption or permit is evidenced');
   const excludedPlantIds = [
