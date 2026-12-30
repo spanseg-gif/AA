@@ -437,7 +437,7 @@ test('Freshwater research batch 02 connects nine existing cichlid listings witho
   }
   for (const label of ['Adult feeding frequency:','Juvenile feeding frequency:','Fry feeding frequency:','Suitable food types:','Feeding behaviour and method:','Portion sizes:','Feeding access in community aquariums:','Leftover food and removal:','Signs of underfeeding:','Signs of overfeeding:']) assert.ok(freshwaterBatch02.includes(label), 'Missing Batch 02 feeding field ' + label);
   assert.ok(data.includes("FRESHWATER_FISH_RESEARCH_BATCH_02"), 'Batch 02 must be connected to the live research profile map');
-  assert.ok(freshwaterBatch02.includes('Sandelia bainsii') && /not recommended for home aquarium keeping/i.test(freshwaterBatch02), 'Endangered Eastern Cape kurper must retain conservation safeguards');
+  assert.ok(!freshwaterBatch02.includes('Sandelia bainsii') && !entries.some(entry => entry.id === 'sandelia-bainsii'), 'Possession-restricted Eastern Cape kurper must be absent from the active catalogue and research profile');
 });
 
 test('Corydoras profile information is rendered as readable bullet points', () => {
