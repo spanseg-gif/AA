@@ -15,7 +15,7 @@ export type CatalogueResearchCandidate = {
   summary?: string;
   caution?: string;
   sourceUrl?: string;
-  batch?: 1 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60 | 61 | 62 | 63 | 64 | 65 | 66 | 67 | 68 | 69 | 70 | 71 | 72 | 73 | 74 | 75 | 76 | 77 | 78 | 79 | 80 | 81 | 83 | 84 | 86 | 87;
+  batch?: 1 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60 | 61 | 62 | 63 | 64 | 65 | 66 | 67 | 68 | 69 | 70 | 71 | 72 | 73 | 74 | 75 | 76 | 77 | 78 | 79 | 80 | 81 | 83 | 84 | 86 | 87 | 88;
   aliases?: string[];
   references?: string[];
   researchNotes?: string[];
@@ -2174,6 +2174,59 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
     references: ['https://www.seriouslyfish.com/species/danio-albolineatus', 'https://www.dffe.gov.za/sites/default/files/legislations/nemba_invasivespecieslist_g43726gon1003.pdf', 'https://laws.ewt.org.za/wp-content/uploads/2023/10/Gauteng_Nature_Conservation_Ordinance_12-of-1983.pdf'],
     researchNotes: ['Accepted name: Danio albolineatus; former combinations include Nuria albolineata, Danio stoliczkae, Danio tweediei and Brachydanio albolineata.', 'Seriously Fish reports up to about 55 mm standard length, 16–25°C, pH 6.0–8.0 and 1–20 dGH; its cited footprint is 90 × 30 cm.', 'Locality forms may represent a species complex and some trade fish may be hybrids with Danio roseus. Preserve identification uncertainty.', 'Legal screen: no List 7 or operative 2007 freshwater TOPS match found. Gauteng release, sale and provincial import rules remain separate.'],
     reviewedOn: '2026-12-31', batch: 87, status: 'Research candidate — not verified for stocking advice'
+  },
+
+  {
+    id: 'danio-margaritatus',
+    commonName: 'Celestial pearl danio',
+    scientificName: 'Danio margaritatus',
+    aliases: ['Galaxy rasbora', 'Celestichthys margaritatus'],
+    category: 'Fish', subcategory: 'Danios', waterTypes: ['Freshwater'],
+    summary: 'A tiny, shy cyprinid from shallow, plant-rich wetland pools in Myanmar and adjacent northern Thailand. The older genus name remains a searchable alias.',
+    caution: 'Research candidate only. Males may compete and display; provide broken sightlines, a proper group and gentle filtration. Newly imported fish may arrive in poor condition, and commercial strains can show deformities. South African legal screen: no match for the accepted name, former combination or Danio genus in NEMBA 2020 List 7 or the operative 2007 freshwater TOPS list checked for this batch. Notice 2 paragraph 1(e) exempts alien freshwater fish already within the Republic when the Notice took effect from section 65(1), except release into rivers, wetlands, natural lakes and estuaries; later imports require risk assessment, authorisation and SANBI register entry. Gauteng Ordinance 12 of 1983 sections 79–81 separately restrict release, live-fish sale and import into the Province without permits. Home-possession status for an individual specimen remains NOT CHECKED YET pending lawful provenance and province-specific review. No import, sale or release permission is implied.',
+    sourceUrl: 'https://www.seriouslyfish.com/species/danio-margaritatus',
+    references: ['https://www.seriouslyfish.com/species/danio-margaritatus', 'https://www.dffe.gov.za/sites/default/files/legislations/nemba_invasivespecieslist_g43726gon1003.pdf', 'https://laws.ewt.org.za/wp-content/uploads/2023/10/Gauteng_Nature_Conservation_Ordinance_12-of-1983.pdf'],
+    researchNotes: ['Accepted name: Danio margaritatus (Roberts, 2007); former combination Celestichthys margaritatus.', 'Seriously Fish reports about 21 mm standard length, 20–26°C, pH 6.5–7.5 and 5–15 dGH; a 45 × 30 cm base is recommended for a group.', 'Naturally occurs in shallow, permanently flooded grassland pools with dense aquatic vegetation. The source warns against excessive tannins because they are not characteristic of the type locality.', 'Males may spar; plants and broken lines of sight reduce stress. Do not infer compatibility with shrimp without species-specific evidence.', 'Legal screen: no List 7 or operative 2007 freshwater TOPS match found. Gauteng release, sale and provincial import rules remain separate.'],
+    reviewedOn: '2026-12-31', batch: 88, status: 'Research candidate — not verified for stocking advice'
+  },
+  {
+    id: 'tanichthys-albonubes',
+    commonName: 'White cloud mountain minnow',
+    scientificName: 'Tanichthys albonubes',
+    aliases: ['White cloud minnow', 'Aphyocypris pooni'],
+    category: 'Fish', subcategory: 'Other freshwater fish', waterTypes: ['Freshwater'],
+    summary: 'A peaceful, cool-water shoaling cyprinid from southern China. It should not be treated as a conventional warm tropical fish; prolonged warm conditions may shorten its lifespan.',
+    caution: 'Research candidate only. Needs cool, oxygenated water and a group; avoid long-term warm tropical conditions. Seriously Fish notes that wild populations are endangered in China and commercially bred fish can have inbreeding-related health problems. South African legal screen: no match for the accepted name, former combination or Tanichthys genus in NEMBA 2020 List 7 or the operative 2007 freshwater TOPS list checked for this batch. Notice 2 paragraph 1(e) exempts alien freshwater fish already within the Republic when the Notice took effect from section 65(1), except release into rivers, wetlands, natural lakes and estuaries; later imports require risk assessment, authorisation and SANBI register entry. Gauteng Ordinance 12 of 1983 sections 79–81 separately restrict release, live-fish sale and import into the Province without permits. Home-possession status for an individual specimen remains NOT CHECKED YET pending lawful provenance and province-specific review. No import, sale or release permission is implied.',
+    sourceUrl: 'https://www.seriouslyfish.com/species/tanichthys-albonubes',
+    references: ['https://www.seriouslyfish.com/species/tanichthys-albonubes', 'https://www.dffe.gov.za/sites/default/files/legislations/nemba_invasivespecieslist_g43726gon1003.pdf', 'https://laws.ewt.org.za/wp-content/uploads/2023/10/Gauteng_Nature_Conservation_Ordinance_12-of-1983.pdf'],
+    researchNotes: ['Accepted name: Tanichthys albonubes Lin, 1932; former combination Aphyocypris pooni is recorded as a synonym.', 'Seriously Fish reports up to about 40 mm standard length, 14–22°C, pH 6.0–8.5 and 5–20 dGH; a 60 × 30 cm base and a group of 10 or more are recommended.', 'Habitat includes clear, shallow, slow-moving streams with aquatic vegetation, sand, pebbles and leaf litter.', 'Commercial strains may be genetically weak; assess stock condition and provenance. The species is not suitable for a permanently warm aquarium.', 'Legal screen: no List 7 or operative 2007 freshwater TOPS match found. Gauteng release, sale and provincial import rules remain separate.'],
+    reviewedOn: '2026-12-31', batch: 88, status: 'Research candidate — not verified for stocking advice'
+  },
+  {
+    id: 'trichopsis-pumila',
+    commonName: 'Sparkling gourami',
+    scientificName: 'Trichopsis pumila',
+    aliases: ['Pygmy gourami', 'Dwarf croaking gourami', 'Ctenops pumilus', 'Trichopsis pumilus var. siamensis'],
+    category: 'Fish', subcategory: 'Gouramis', waterTypes: ['Freshwater'],
+    summary: 'A small labyrinth fish from the lower Mekong and Thailand, naturally found in still or sluggish, heavily vegetated habitats. Both sexes can produce audible croaking sounds.',
+    caution: 'Research candidate only. Keep with very peaceful, similarly sized fish; larger tankmates can intimidate or outcompete it. It can prey on small freshwater shrimp, so do not assume shrimp-safe compatibility. Provide surface access and a tight-fitting cover because it can jump. South African legal screen: no match for the accepted name, former combinations or Trichopsis genus in NEMBA 2020 List 7 or the operative 2007 freshwater TOPS list checked for this batch. Notice 2 paragraph 1(e) exempts alien freshwater fish already within the Republic when the Notice took effect from section 65(1), except release into rivers, wetlands, natural lakes and estuaries; later imports require risk assessment, authorisation and SANBI register entry. Gauteng Ordinance 12 of 1983 sections 79–81 separately restrict release, live-fish sale and import into the Province without permits. Home-possession status for an individual specimen remains NOT CHECKED YET pending lawful provenance and province-specific review. No import, sale or release permission is implied.',
+    sourceUrl: 'https://www.seriouslyfish.com/species/trichopsis-pumila',
+    references: ['https://www.seriouslyfish.com/species/trichopsis-pumila', 'https://www.dffe.gov.za/sites/default/files/legislations/nemba_invasivespecieslist_g43726gon1003.pdf', 'https://laws.ewt.org.za/wp-content/uploads/2023/10/Gauteng_Nature_Conservation_Ordinance_12-of-1983.pdf'],
+    researchNotes: ['Accepted name: Trichopsis pumila (Arnold, 1936); former combinations include Ctenops pumilus and Trichopsis pumilus var. siamensis.', 'Seriously Fish reports up to about 40 mm standard length, 22–28°C, pH 5.0–7.5 and 1–12 dGH; a 45 × 30 cm base suits a pair or small group.', 'Prefers still or sluggish water with dense aquatic or riparian vegetation; use gentle filtration and surface cover.', 'Both sexes produce croaking sounds. The source reports predation on small Caridina and Neocaridina shrimp.', 'Legal screen: no List 7 or operative 2007 freshwater TOPS match found. Gauteng release, sale and provincial import rules remain separate.'],
+    reviewedOn: '2026-12-31', batch: 88, status: 'Research candidate — not verified for stocking advice'
+  },
+  {
+    id: 'cleithracara-maronii',
+    commonName: 'Keyhole cichlid',
+    scientificName: 'Cleithracara maronii',
+    aliases: ['Acara maronii', 'Aequidens maronii'],
+    category: 'Fish', subcategory: 'Cichlids', waterTypes: ['Freshwater'],
+    summary: 'A shy South American cichlid from slow-moving blackwater streams and tributaries. The keyhole-shaped flank marking is a useful identification feature.',
+    caution: 'Research candidate only. It needs a mature, stable aquarium, adequate adult swimming space and cover. Breeding pairs become territorial; do not treat peaceful non-breeding behaviour as proof that every tankmate is suitable. South African legal screen: no match for the accepted name, former combinations or Cleithracara genus in NEMBA 2020 List 7 or the operative 2007 freshwater TOPS list checked for this batch. Notice 2 paragraph 1(e) exempts alien freshwater fish already within the Republic when the Notice took effect from section 65(1), except release into rivers, wetlands, natural lakes and estuaries; later imports require risk assessment, authorisation and SANBI register entry. Gauteng Ordinance 12 of 1983 sections 79–81 separately restrict release, live-fish sale and import into the Province without permits. Home-possession status for an individual specimen remains NOT CHECKED YET pending lawful provenance and province-specific review. No import, sale or release permission is implied.',
+    sourceUrl: 'https://www.seriouslyfish.com/species/cleithracara-maronii',
+    references: ['https://www.seriouslyfish.com/species/cleithracara-maronii', 'https://www.dffe.gov.za/sites/default/files/legislations/nemba_invasivespecieslist_g43726gon1003.pdf', 'https://laws.ewt.org.za/wp-content/uploads/2023/10/Gauteng_Nature_Conservation_Ordinance_12-of-1983.pdf'],
+    researchNotes: ['Accepted name: Cleithracara maronii (Steindachner, 1881); former combinations include Acara maronii and Aequidens maronii.', 'Seriously Fish reports up to about 110 mm standard length, 21–28°C, pH 4.0–7.5 and 2–15 dGH; a 90 × 30 cm base is the smallest considered.', 'Native range includes French Guiana, Guyana, Suriname, the Orinoco delta region of Venezuela and Trinidad. It inhabits slow-moving or standing blackwater.', 'Naturally shy and sensitive to deteriorating water quality; adequate cover and mature filtration are important.', 'Legal screen: no List 7 or operative 2007 freshwater TOPS match found. Gauteng release, sale and provincial import rules remain separate.'],
+    reviewedOn: '2026-12-31', batch: 88, status: 'Research candidate — not verified for stocking advice'
   },
 ];
 
