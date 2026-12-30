@@ -55,3 +55,31 @@ This is the first marine fish intake batch. These are species-level candidates, 
 | South African legal checks | 0 |
 | Images with verified reuse rights | 0 |
 | Approved for public catalogue | 0 |
+
+## South African legal screen — 30 December 2026
+
+**Scope:** the 15 marine ornamental fish named in this batch only. This is a pre-publication legal screen; it does not approve acquisition, import, sale or home keeping.
+
+### National species-list checks
+
+- **CITES 2026 Appendices I–III (valid from 5 March 2026):** no exact species or genus match found for any of the 15 listed scientific names.
+- **NEMBA 2020 List 7 (freshwater and marine invasive fish):** no exact match found for any of the 15 names.
+- **Marine TOPS, Government Gazette 40875, Notice 476 of 2017:** no exact match found for any of the 15 names.
+- **Marine Living Resources Regulations, Annexure 9 (Prohibited Aquarium Fish):** no exact match found for any of the 15 names. None is a listed coral, seahorse/pipefish, shark, ray, grouper or other Annexure 9 taxon.
+- **Marine Living Resources Regulations, Annexure 10 (minimum size/mass list):** no exact match found for any of the 15 names.
+
+These are species-list results only. They do not remove the general marine aquarium permit requirements or provincial rules.
+
+### Home keeping and collection
+
+**Can you keep it at home? NOT YET CHECKED — DFFE clarification required.** Regulation 24(1)(a) of the Marine Living Resources Regulations says that, without a permit, no person may engage in fishing or collecting marine aquarium fish, or keep in any aquarium any fish for any purpose. The wording is broad. The available text does not clearly explain how it applies to imported, retail-purchased or captive-bred marine fish that were not collected by the keeper. Do not mark these 15 species YES or permit-free until DFFE confirms the position in writing. If a permit is required, the relevant marine-aquarium permit and conditions must be confirmed before the fish is kept.
+
+- **Wild collection:** a marine-aquarium fishing permit is required. A permit holder may not collect an Annexure 9 prohibited species and may not exceed five fish per species per day (or the lower Annexure 7 limit). Fish collected under the permit must be transferred to a suitable saltwater aquarium/holding facility and recorded in a logbook.
+- **Import:** marine ornamental fish intended for aquarium display require a DFFE import permit. A separate veterinary import permit is required under section 6 of the Animal Diseases Act. Fish do not require an Animal Improvement Act authorisation under the Department of Agriculture's 2024 directive. The exact import approval and health conditions must be checked for each species and exporting country. No CITES or TOPS permit was identified for these 15 species from the current schedules checked.
+- **Buying and selling in South Africa:** NOT YET CHECKED as a separate activity. A DFFE import permit is not, by itself, proof that every later domestic sale or transfer is lawful.
+- **Moving between provinces:** check the destination province's live-fish import/conveyance rules before transport. The national species-list screen does not replace provincial permits.
+- **Release:** do not release aquarium fish into the sea, rivers, dams, estuaries or other natural waters. Obtain written authority before any proposed transfer or release.
+
+**Batch decision:** retain all 15 in the research queue only. Do not promote them to the public catalogue or present them as approved for home keeping until DFFE clarifies Regulation 24(1)(a), and species-specific import and provincial requirements have been checked.
+
+Sources: CITES Appendices 2026; NEMBA 2020 invasive species lists: https://www.dffe.gov.za/sites/default/files/legislations/nemba_invasivespecieslist_g43726gon1003.pdf; Marine TOPS Notice 476 of 2017, Gazette 40875: https://www.gov.za/sites/default/files/gcis_document/201705/40875gon476.pdf; Marine Living Resources Regulations GNR 1111 of 1998 (Regulation 24, Regulation 22(18)–(19), Annexures 9–10): https://www.dffe.gov.za/sites/default/files/legislations/mlra_regulations_gnr1111.pdf; DFFE marine ornamental import guidance: https://www.dffe.gov.za/index.php/fim_rightspermit_importsexports; Department of Agriculture veterinary import permit tariffs 2026: https://www.nda.gov.za/images/Branches/AgricProducHealthFoodSafety/animal-health/importexport/import/veterinary-import-permit-tariffs-2026-2027-financial-year.pdf.
