@@ -262,6 +262,28 @@ jobs:
             if (!nassariusText.includes('References:')) throw new Error('Batch 71 Tongan Nassarius Snail is missing its compact references line.');
             if (!nassariusText.includes('Research candidate')) throw new Error('Batch 71 Tongan Nassarius Snail review status is missing.');
             console.log('PASS: Marine Batch 71 Tongan Nassarius Snail is searchable in Marine Water and its research profile renders identity, review status and references.');
+            
+            // Marine mollusc batch 72: verify Strawberry Conch is searchable and its individual research card renders.
+            await page.goto('https://spanseg-gif.github.io/AA/', { waitUntil: 'domcontentloaded', timeout: 60000 });
+            await page.locator('.nav-item').filter({ hasText: 'Marine Water' }).first().click();
+            await page.locator('.category-card').filter({ hasText: 'Snails and molluscs' }).first().click();
+            await page.locator('.dashboard-tile').filter({ hasText: 'Sand and detritus snails' }).first().click();
+            const strawberrySearch = page.locator('.directory-search input').last();
+            await strawberrySearch.fill('Strawberry Conch');
+            const strawberryGrid = page.locator('.candidate-research-grid:visible').last();
+            const strawberryRow = strawberryGrid.locator('[aria-label="Open Strawberry Conch individual entry"]');
+            await strawberryRow.waitFor({ state: 'visible', timeout: 20000 });
+            await strawberryRow.click();
+            const strawberryCard = page.locator('.candidate-research-card:visible').filter({ hasText: 'Strawberry Conch' }).first();
+            await strawberryCard.waitFor({ state: 'visible', timeout: 20000 });
+            await strawberryCard.locator('details summary').click();
+            const strawberryText = await strawberryCard.innerText();
+            if (!strawberryText.includes('Conomurex luhuanus')) throw new Error('Batch 72 Strawberry Conch is missing its accepted scientific identity.');
+            if (!strawberryText.includes('Research candidate')) throw new Error('Batch 72 Strawberry Conch review status is missing.');
+            if (!strawberryText.includes('References:')) throw new Error('Batch 72 Strawberry Conch is missing its compact references line.');
+            if (!strawberryText.includes('NOT CHECKED YET')) throw new Error('Batch 72 Strawberry Conch legal hold is missing.');
+            console.log('PASS: Marine Batch 72 Strawberry Conch is searchable in Marine Water and its research profile renders identity, review status, references and legal hold.');
+
 
             // Marine crustacean batch 03: confirm the group is browseable and the individual research card opens in Marine Water.
             await page.goto('https://spanseg-gif.github.io/AA/', { waitUntil: 'domcontentloaded', timeout: 60000 });
