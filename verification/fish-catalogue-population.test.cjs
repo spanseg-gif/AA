@@ -56,6 +56,14 @@ test('unreviewed fish do not receive an assumed South African home-keeping clear
   assert.match(catalogueProfiles, /southAfricaStatus: 'NOT YET CHECKED/);
 });
 
+test('all 40 freshwater plant records carry the completed 2026 CITES screen without clearing other laws', () => {
+  const plantSource = fs.readFileSync(path.join(root, 'src/data/plant-catalogue.ts'), 'utf8');
+  assert.equal((plantSource.match(/CITES Appendices I–III valid from 5 March 2026 were also checked/g) || []).length, 40);
+  assert.ok(legalExclusions.includes('No exact CITES-listed species or genus match was found among the 40 freshwater plant records'));
+  assert.ok(plantSource.includes('HIGH-PRIORITY LEGAL REVIEW'));
+  assert.ok(plantSource.includes('HIGH-RISK REGULATORY HOLD'));
+});
+
 test('public fish profiles hide internal research completion labels and show current inventory progress', () => {
   assert.doesNotMatch(app, /RESEARCH INCOMPLETE · OPEN ITEMS SHOWN|RESEARCHED DRAFT · REVIEW STILL OPEN/);
   assert.match(app, /856 unique listings across 42 populated groups/);
