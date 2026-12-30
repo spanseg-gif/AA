@@ -2263,3 +2263,12 @@ Catalogue entries 151–180 have undergone an initial Feeding evidence inventory
 - Section 35/Schedule 7 applies to listed invertebrates; Schedule 7 lists specified baboon spiders, not crustaceans.
 - This creates an unresolved statutory mismatch. **Mpumalanga exotic aquarium crustacean home keeping: NOT CHECKED YET.** Written interpretation required; do not mark permit-needed or exempt from the text alone.
 - Full reasoning and source links: docs/SA_AQUARIUM_LEGAL_EXCLUSIONS.md, “Mpumalanga — exotic crustaceans: statutory definition conflict isolated”.
+
+
+## Free State axolotl — provincial import versus home-possession distinction clarified — 30 December 2026
+
+- Section 16 of Nature Conservation Ordinance 8 of 1969 requires a permit to import an exotic animal into the Free State, including an axolotl brought from another province.
+- Section 19(1)(b) applies the captivity/possession and transaction permit requirement only to exotic animals listed in Schedule 4. The Schedule 4 text reviewed does not list newts, salamanders or axolotls.
+- Section 14(1) concerns “wild animals”; the Ordinance's definition excludes species whose habitat is outside South Africa, so it does not appear to govern the exotic axolotl.
+- Provincial result: import permit needed; no separate section 19 captivity permit identified for an axolotl already lawfully in the province. This does not clear NEMBA, lawful source, municipal rules or later Gazette changes. Overall home keeping remains NOT CHECKED YET pending those separate checks.
+- Full analysis: docs/SA_AQUARIUM_LEGAL_EXCLUSIONS.md, “Free State — axolotl provincial permit distinction clarified”.
