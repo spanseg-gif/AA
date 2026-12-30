@@ -1440,7 +1440,8 @@ test('South African possession and cultivation exclusions stay out of the active
     assert.ok(start >= 0, 'Missing Northern Cape Schedule 3 candidate: ' + id);
     assert.ok(researchCatalogue.slice(start, start + 1000).includes('NORTHERN CAPE — LIVE FISH POSSESSION PERMIT'), 'Missing Northern Cape possession permit note: ' + id);
   }
-  assert.ok(researchCatalogue.includes('caution: candidate.caution && /(EASTERN CAPE|NORTHERN CAPE|WESTERN CAPE|NEMBA)/i.test(candidate.caution) ? candidate.caution : \'\''), 'Fish candidate mapping must retain provincial and national legal cautions');
+  assert.ok(researchCatalogue.includes('candidate.caution && /(EASTERN CAPE|NORTHERN CAPE|WESTERN CAPE|NEMBA)/i.test(candidate.caution) ? candidate.caution : \'\''), 'Fish candidate mapping must retain provincial and national legal cautions');
+  assert.ok(researchCatalogue.includes('NORTHERN CAPE — LIVE FISH POSSESSION PERMIT REQUIRED: Section 43(1)'), 'Research-candidate fish must also receive the Northern Cape permit warning');
   assert.ok(researchCatalogue.includes('WESTERN CAPE — LIVE CARP TRADE/TRANSPORT RESTRICTION') && researchCatalogue.includes('NORTHERN CAPE — COMMON CARP: NO ordinary home possession'), 'Common carp must show Western Cape trade controls and the separate Northern Cape invasive-species prohibition');
   assert.ok(freshwaterBatch02.includes('NORTHERN CAPE — LIVE FISH POSSESSION PERMIT: Tilapia sparrmanii') && freshwaterBatch02.includes('Section 44 also requires a permit to buy or sell live Banded Tilapia') && freshwaterBatch02.includes('WESTERN CAPE — TRADE/TRANSPORT RESTRICTION'), 'Banded tilapia must show Northern Cape possession and buy/sell permits plus Western Cape trade restrictions');
   assert.ok(brackishBatch10.includes('NORTHERN CAPE — LIVE FISH POSSESSION PERMIT: Clinus spp.'), 'Clinus profile must show the Northern Cape permit requirement');
