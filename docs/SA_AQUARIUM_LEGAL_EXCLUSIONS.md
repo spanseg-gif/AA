@@ -1426,3 +1426,14 @@ The following 15 additions were checked by accepted scientific name and common-n
 Important distinction: the Banggai cardinalfish is assessed as Endangered in the IUCN record, but the CITES Secretariat's published review states that *Pterapogon kauderni* is not listed in the CITES Appendices. Endangered conservation status is not itself proof of a South African ordinary-possession prohibition. Keep its wild/captive-bred sourcing and conservation risks as a separate research gate.
 
 **Gate result:** 15 screened; 0 matches to the current prohibited/excluded list; 15 may remain as research candidates. Do not mark them legally cleared. Check the prohibited list again for every future batch before adding any records.
+
+
+## Provincial Gazette archive recheck — Limpopo section 57 exemption list — 30 December 2026
+
+A further check was made against the Limpopo Provincial Government's official Department of Cooperative Governance, Human Settlements and Traditional Affairs Gazette index for the 2025/2026 financial year. The index explicitly lists Limpopo Provincial Gazette No. 3816, dated 20 May 2026, uploaded on 26 May 2026, but the row's File field is blank and no downloadable Gazette is exposed on that official page. The Government Printing Works archive also exposes the 2025–2028 provincial-gazette collection, but the accessible page did not provide the individual 3816 document in the material reviewed.
+
+A separate Gazette No. 3811 dated 7 May 2026 was retrieved from a municipal mirror and checked. Its contents concern a Musina municipal valuation-roll notice; it is not Gazette 3816 and contains no section 57 aquatic-biota species list. Do not confuse the two issues.
+
+**Audit outcome unchanged:** the exact MEC species list contemplated by section 57(1)(c) and section 57(2) remains NOT LOCATED / NOT CHECKED YET. This is not evidence that no exemption notice exists. Do not mark buying, selling, gifting, receiving, importing or provincial movement of any fish as exempt until the exact notice and species match are verified. Ordinary home possession remains distinct and is not prohibited by section 57(1)(c) alone.
+
+Sources: Limpopo CoGHSTA official Gazette index (2025/2026): https://www.coghsta.limpopo.gov.za/pages/gazette.php?page=1&year=2025/2026; Government Printing Works provincial-gazette archive: https://gpw.gov.za/provincial-gazettes/; Gazette 3811, 7 May 2026 (checked to distinguish it from 3816): https://www.musina.gov.za/wp-content/uploads/2026/05/Gazette-LimpSeparate.pdf.
