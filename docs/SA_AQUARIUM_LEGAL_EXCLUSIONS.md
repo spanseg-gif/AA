@@ -1725,3 +1725,28 @@ One walking sea hare was screened before insertion: *Aplysia juliana* Quoy & Gai
 - **Care caution:** NIWA documents *Ulva* as food and a white defensive secretion for this species. Do not automatically apply purple-ink claims from other sea hare species. Aquarium-specific long-term husbandry and minimum tank size remain unverified.
 
 Full intake record: `research/catalogue/invertebrates/marine-mollusc-batch-68.md`.
+
+
+### Sol Plaatje Municipality
+
+The 2006 Keeping of Animals, Poultry and Bees Control By-law defines “pets” as dogs, cats, guinea pigs, hamsters, rabbits, chinchillas, snakes and birds; fish are not named. “Animals” includes listed livestock, indigenous mammals and other wild animals. Section 2 requires written municipal permission for animals other than pets. The by-law does not expressly classify aquarium fish, so it is unclear whether ornamental fish fall under “other wild animals” or outside the control. **Sol Plaatje home aquarium fish: NOT CHECKED YET** pending municipal interpretation. Do not infer a blanket permit requirement or exemption.
+
+Source: Sol Plaatje Municipality Keeping of Animals, Poultry and Bees Control By-law, 2006, definitions and section 2: https://www.solplaatje.org.za/wordpress/wp-content/uploads/2023/09/Animals-poultry-and-bees-control.pdf.
+
+### Polokwane Municipality
+
+The Municipality’s March 2023 Municipal Code index lists the Standard By-law Relating to the Keeping of Animals, Birds and Poultry and Businesses Keeping Animals, Birds, Poultry or Pets (Notice 2208 of 9 October 1985) among existing by-laws in operation. The operative text and amendments have not yet been checked for fish-specific wording. **Polokwane home aquarium fish: NOT CHECKED YET.** Do not infer a ban or exemption from the by-law title alone.
+
+Source: Polokwane Municipality Municipal Code, index updated March 2023: https://www.polokwane.gov.za/wp-content/uploads/2023/11/MUNICIPAL-CODE-2023-INDEX-OF-BY-LAWS-OF-POLOKWANE-MUNICIPALITY-March-2023.pdf.
+
+### City of Mbombela
+
+The City’s official by-law directory lists a Health by-law titled “Keeping of animals, birds and poultry”. A separate 2020 Parks and Public Open Spaces By-law contains a written-permission rule for animals excluding pets, but expressly applies to parks and public open spaces, not private homes. Its definition of “animal” includes domestic and wild animals/reptiles in captivity but excludes pets; fish are not expressly named. Do not apply this public-park permit rule to home aquariums. The separate private-premises animal-keeping by-law and its fish coverage remain unchecked. **Mbombela home aquarium fish: NOT CHECKED YET.**
+
+Sources: City of Mbombela official Acts and By-laws directory: https://www.mbombela.gov.za/acts-and-by-laws/; Parks and Public Open Spaces By-laws, Provincial Gazette 3220, 18 December 2020, scope and sections 25.1–25.7: https://www.mbombela.gov.za/wp-content/uploads/2024/11/3220_18-12_mpumalanga.pdf-parks-and-cemetery-by-laws.pdf.
+
+### Msunduzi Municipality
+
+The Municipality’s consolidated 2022 by-law collection includes Public Health By-laws and General By-laws. The provisions reviewed include controls on dangerous or wild animals in public places, but they do not establish a fish-specific household aquarium permit or exemption. Those public-place provisions must not be treated as a blanket ban on private aquariums. A full check of all applicable animal-keeping and public-health instruments remains necessary. **Msunduzi home aquarium fish: NOT CHECKED YET.**
+
+Sources: Msunduzi Municipality consolidated By-laws (2022): https://www.msunduzi.gov.za/site/search/downloadencode/Msunduzi%20Municipality_Bylaws%202022.pdf; official by-laws register: https://www.msunduzi.gov.za/site/bylaws/.
