@@ -252,7 +252,7 @@ jobs:
             const electricBlueHermitRow = page.locator('.organism-list-row').filter({ hasText: 'Electric blue hermit crab' }).first();
             await electricBlueHermitRow.waitFor({ state: 'visible', timeout: 20000 });
             await electricBlueHermitRow.click();
-            const electricBlueHermitCard = page.locator('.candidate-research-card').first();
+            const electricBlueHermitCard = page.locator('.candidate-research-card').filter({ hasText: 'Electric blue hermit crab' }).first();
             await electricBlueHermitCard.waitFor({ state: 'visible', timeout: 20000 });
             await electricBlueHermitCard.locator('details summary').click();
             const electricBlueHermitText = await electricBlueHermitCard.innerText();
@@ -271,7 +271,7 @@ jobs:
             const floridaPeppermintRow = page.locator('.organism-list-row').filter({ hasText: 'Florida peppermint shrimp' }).first();
             await floridaPeppermintRow.waitFor({ state: 'visible', timeout: 20000 });
             await floridaPeppermintRow.click();
-            const floridaPeppermintCard = page.locator('.candidate-research-card').first();
+            const floridaPeppermintCard = page.locator('.candidate-research-card').filter({ hasText: 'Florida peppermint shrimp' }).first();
             await floridaPeppermintCard.waitFor({ state: 'visible', timeout: 20000 });
             await floridaPeppermintCard.locator('details summary').click();
             const floridaPeppermintText = await floridaPeppermintCard.innerText();
@@ -292,7 +292,7 @@ jobs:
             const bumblebeeRow = page.locator('.organism-list-row').filter({ hasText: 'Bumblebee shrimp' }).first();
             await bumblebeeRow.waitFor({ state: 'visible', timeout: 20000 });
             await bumblebeeRow.click();
-            const bumblebeeCard = page.locator('.candidate-research-card').first();
+            const bumblebeeCard = page.locator('.candidate-research-card').filter({ hasText: 'Bumblebee shrimp' }).first();
             await bumblebeeCard.waitFor({ state: 'visible', timeout: 20000 });
             await bumblebeeCard.locator('details summary').click();
             const bumblebeeText = await bumblebeeCard.innerText();
@@ -301,25 +301,16 @@ jobs:
             if (!bumblebeeText.includes('NOT CHECKED YET') || !bumblebeeText.toLowerCase().includes('import permit')) throw new Error('Bumblebee shrimp detail card is missing its South African legal status.');
             console.log('PASS: Batch 63 bumblebee shrimp is searchable under Marine Water with research, references and legal status.');
             
-            // Confirm the freshwater crayfish is shown under Fresh Water, not Marine Water.
+            // Confirm the unverified alien freshwater crayfish remains withheld from the active catalogue.
             await page.goto('https://spanseg-gif.github.io/AA/', { waitUntil: 'domcontentloaded', timeout: 60000 });
             await page.locator('.nav-item').filter({ hasText: 'Fresh Water' }).first().click();
             await page.locator('.dashboard-tile').filter({ hasText: 'Crustaceans' }).first().click();
             await page.locator('.dashboard-tile').filter({ hasText: 'Crayfish' }).first().click();
             const leastCrayfishSearch = page.locator('.directory-search input').last();
             await leastCrayfishSearch.fill('Least crayfish');
-            const leastCrayfishRow = page.locator('.organism-list-row').filter({ hasText: 'Least crayfish' }).first();
-            await leastCrayfishRow.waitFor({ state: 'visible', timeout: 20000 });
-            await leastCrayfishRow.click();
-            const leastCrayfishCard = page.locator('.candidate-research-card').first();
-            await leastCrayfishCard.waitFor({ state: 'visible', timeout: 20000 });
-            await leastCrayfishCard.locator('details summary').click();
-            const leastCrayfishText = await leastCrayfishCard.innerText();
-            if (!leastCrayfishText.includes('Cambarellus diminutus')) throw new Error('Least crayfish detail card is missing its accepted scientific identity.');
-            if (!leastCrayfishText.includes('NEMBA List 9')) throw new Error('Least crayfish detail card is missing its freshwater legal screening note.');
-            if (!leastCrayfishText.includes('NOT CHECKED YET')) throw new Error('Least crayfish detail card is missing its home-keeping legal hold.');
-            if (leastCrayfishText.toLowerCase().includes('marine ornamental import permit')) throw new Error('Freshwater crayfish was incorrectly given the marine import permit note.');
-            console.log('PASS: Least crayfish is searchable under Fresh Water with its accepted name and separate freshwater legal status.');
+            const leastCrayfishRows = page.locator('.organism-list-row').filter({ hasText: 'Least crayfish' });
+            if (await leastCrayfishRows.count() !== 0) throw new Error('Least crayfish must remain outside the active Fresh Water catalogue until NEMBA section 65 permit or Notice 2 exemption evidence is recorded.');
+            console.log('PASS: Least crayfish remains withheld from active Fresh Water candidates pending NEMBA section 65 clearance.');
 
 
 
