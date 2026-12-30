@@ -1910,6 +1910,7 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
     ...createPendingFishResearchProfile('hypancistrus-zebra'),
     reviewedOn: '2026-12-27',
     identification: 'Zebra Pleco — Hypancistrus zebra (Isbrücker & Nijssen, 1991), Loricariidae. The established trade identifier is L046; L098 is recorded as a variant/historical allocation in some L-number lists. Native to the Rio Xingu in Pará, Brazil. Keep the scientific identity and trade codes as separate searchable fields.',
+    southAfricaLegal: 'CITES Appendix II (current appendices valid from 5 March 2026). International trade is controlled, and the current CITES entry sets a zero export quota for wild specimens for commercial purposes. This does not by itself ban keeping a legally sourced Zebra Pleco at home in South Africa. Check CITES documents for any import or export and confirm South African national and provincial rules separately; those domestic rules have not yet been fully checked for this species.',
     sources: [
       { label: 'AquariumDomain — Pleco L-number reference, Part 1', url: 'https://www.aquariumdomain.com/blogs/UnderstandingPlecoLNumbersReferenceListPart1.shtml' },
       { label: 'Glass & Gill — What Are L-Numbers?', url: 'https://www.glassandgill.co.za/blogs/plecos/what-are-l-numbers' },
