@@ -487,3 +487,25 @@ The fish profile's regional legal notice now carries an Ekurhuleni-specific **NO
 - City of Ekurhuleni, Police Services By-Law download: https://www.ekurhuleni.gov.za/wp-content/uploads/2026/09/01_PoliceServicesByLaws.pdf
 
 This is a municipal-text review, not written confirmation from the City. The Ekurhuleni question remains open until the responsible municipal authority responds.
+
+
+## Limpopo section 57 clarification — fish definition and action-by-action status
+
+A further check of the definitions in the Limpopo Environmental Management Act 7 of 2003 confirms that “aquatic biota” means any organism that depends on an aquatic environment for survival. Aquarium fish therefore fall within this definition; the section 57 control is not limited to wild-caught fish or aquaculture stock.
+
+For every fish profile, keep these activities separate:
+
+- **Keeping a fish already lawfully held at home:** section 57(1)(c) does not list simple possession or home keeping as a restricted activity. This is only the answer under this section; other national, provincial or municipal rules may still apply.
+- **Buying, selling, donating, receiving as a gift or importing into Limpopo:** a permit is required unless the exact species is included in the MEC's exemption list published by notice in the Provincial Gazette.
+- **Moving a fish within Limpopo:** section 57(1)(c) requires a permit unless the exact species is on that Gazette exemption list.
+- **Carrying a fish through Limpopo:** section 57(2) separately requires a permit unless the exact species is on the same kind of Gazette list.
+- **Releasing a fish into an aquatic system:** section 57(1)(b) requires a permit, except for a person returning the fish alive to the same aquatic system where it was caught. This is not permission to release aquarium fish into rivers, dams or wetlands.
+
+The exact current MEC Gazette exemption list has not yet been located or verified. Therefore the permit status for buying, selling, gifting, receiving, importing or moving each particular fish in Limpopo remains **NOT CHECKED YET** until that exact taxon is checked against the current list. Do not mark those activities permit-free merely because the fish is commonly sold in shops.
+
+The fish-profile regional notice has been updated to explain the definition, the separate activities and the unresolved species-list check on all fish profiles. It does not label ordinary home possession as prohibited under section 57.
+
+Sources:
+- Limpopo Environmental Management Act 7 of 2003, section 1 definition of “aquatic biota” and section 57: https://media.lawlibrary.org.za/media/legislation/3004/source_file/3fa7f5a3aadf9c1a/2003-7.pdf
+- Limpopo Environmental Management Act 7 of 2003, consolidated PDF showing the same definition and section 57 text: https://thecustodians.co.za/wp-content/uploads/2025/04/Limpopo_Ord-1.pdf
+- DFFE aquaculture legal guide, which identifies Limpopo permits for introduction, sale, import and transport of aquatic biota unless covered by the MEC exemption list: https://www.dffe.gov.za/sites/default/files/Pdf-Files/guidelines-and-policies/firstedition2013september_legalguidefor_aquaculturesectorinsouthafrica.pdf
