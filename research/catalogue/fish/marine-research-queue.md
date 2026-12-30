@@ -133,3 +133,12 @@ Do not add a candidate first and check legal restrictions later. Each section re
 - Species-specific aquarium evidence supports a sand-burrowing scavenger that consumes meaty leftovers; it is not an algae eater. No fixed feeding frequency or minimum aquarium size is published in this intake.
 - Full report: `research/catalogue/invertebrates/marine-mollusc-batch-71.md`.
 
+
+## Marine mollusc intake — Batch 72 — 30 December 2026
+
+- Added one new marine gastropod research candidate: Strawberry Conch (*Conomurex luhuanus*), with former combinations *Strombus luhuanus* and *Strombus (Conomurex) luhuanus* retained as searchable aliases.
+- Pre-add duplicate check found no existing accepted-name record or common-name alias collision. *Conomurex decorus* was not merged.
+- Pre-add legal screening compared accepted name and former combinations with the AA exclusion register, NEMBA 2020 List 10, MLRA Annexure 9, Marine TOPS Notice 476/2017 and CITES material. No exact prohibited/listed match was identified. CITES lists Queen Conch (*Strombus gigas*) specifically; it is a distinct species and not a synonym of *Conomurex luhuanus*.
+- MLRA Regulation 55(1) permit hold remains. Home keeping/possession is **NOT CHECKED YET** pending written DFFE clarification. Collection, import, domestic trade and provincial/municipal movement remain separate checks.
+- Aquarium sources describe a sand-associated grazer of benthic algae, diatoms and detritus; reported maximum shell length is about 8 cm. Minimum tank-size guidance conflicts (about 30 US gallons versus 200 litres), so no fixed minimum is published. Reef-safety claims remain provisional and source-dependent.
+- Research-only; no image or stocking approval was assigned. Full report: `research/catalogue/invertebrates/marine-mollusc-batch-72.md`.
