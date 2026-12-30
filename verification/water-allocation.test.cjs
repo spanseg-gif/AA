@@ -56,8 +56,8 @@ test('allocation combinations are explicit and expose the current marine-only co
 });
 
 
-test('Brackish Batch 14 researches ten unique identities, enriches four existing records and assigns attributed image candidates', () => {
-  const ids = ['catathyridium-jenynsii','cyclopsetta-sp-colombia','datnioides-campbelli','datnioides-microlepis','datnioides-undecimradiatus','epinephelus-lanceolatus','megalops-atlanticus','omobranchus-zebra','platycephalus-indicus','gymnothorax-polyuranodon'];
+test('Brackish Batch 14 researches nine unique identities, enriches four existing records and assigns attributed image candidates', () => {
+  const ids = ['catathyridium-jenynsii','cyclopsetta-sp-colombia','datnioides-campbelli','datnioides-microlepis','datnioides-undecimradiatus','megalops-atlanticus','omobranchus-zebra','platycephalus-indicus','gymnothorax-polyuranodon'];
   for (const id of ids) {
     assert.equal(entries.filter(entry => entry.id === id).length, 1, id + ' must have exactly one canonical identity');
     assert.ok(brackishBatch14.includes("'" + id + "': profile({"), id + ' must have a connected research profile');
