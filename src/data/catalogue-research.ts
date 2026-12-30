@@ -2091,7 +2091,6 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
     category: 'Snails and molluscs',
     subcategory: 'Grazing snails',
     waterTypes: ['Marine'],
-    aliases: ['Trochus niloticus', 'Tectus niloticus', 'Nile trochus', 'Commercial topshell', 'Top shell snail'],
     summary: 'A large Indo-West Pacific marine topshell that grazes algae on reef flats and hard surfaces. It is used in marine aquariums, but its adult size makes it unsuitable for small tanks.',
     caution: 'Research-only candidate. Sources report adult shell sizes from about 10 cm to 15 cm. It is a strong algae grazer but may become heavy and dislodge unsecured rock or coral frags. Do not assign a generic minimum tank size or recommend it for small aquariums. South African marine invertebrate possession/keeping remains NOT CHECKED YET pending written DFFE clarification of MLRA Regulation 55(1) for imported, retail-sourced and captive-bred specimens. Source-country harvest/export restrictions must also be checked.',
     sourceUrl: 'https://www.fao.org/fishery/docs/CDrom/aquaculture/a0845t/volume2/docrep/field/009/ag150e/AG150E03.htm',
