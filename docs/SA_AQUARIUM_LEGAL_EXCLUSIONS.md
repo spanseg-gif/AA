@@ -1652,3 +1652,16 @@ Six accepted aquarium-relevant species were retained after review: *Gnathophyllu
 - **Home keeping:** remains NOT CHECKED YET pending written DFFE clarification of MLRA Regulation 55(1) for marine invertebrates. Import, collection, domestic trade, provincial movement, municipal rules and lawful source remain separate checks.
 
 Full species evidence and synonym reconciliation: `research/catalogue/marine-crustaceans-batch-05.md`.
+
+## Marine mollusc batch 66 — pre-add legal screen — 30 December 2026
+
+One specialist sea slug was screened before insertion: *Berghia stephanieae*, with synonym *Aeolidiella stephanieae*.
+
+- **NEMBA List 10 (2020):** exact-name searches for the accepted name and synonym returned no match.
+- **MLRA Annexure 9:** no named prohibited invertebrate group applies. **Regulation 55(1) still applies as a permit concern** for keeping/possessing marine invertebrates.
+- **Marine TOPS Notice 476/2017:** exact-name searches for the accepted name and synonym returned no match in the official marine species notice.
+- **CITES Appendices valid from 5 March 2026:** the CITES checklist search used for this intake returned no result for the species. This is not a formal CITES ruling.
+- **Continuing legal hold:** home keeping/possession remains **NOT CHECKED YET** pending written DFFE clarification of Regulation 55(1). Collection, import, domestic trade, provincial movement and municipal rules remain separate.
+- **Care exclusion:** the species is an Aiptasia-specialist predator and should not be promoted as a general cleanup-crew animal. It may starve after its prey is exhausted and is vulnerable to pumps and predators.
+
+Full intake record: `research/catalogue/invertebrates/marine-mollusc-batch-66.md`.
