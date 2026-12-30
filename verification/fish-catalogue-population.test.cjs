@@ -67,6 +67,12 @@ test('Limnophila sessiliflora is not mislabelled as a current NEMBA listing whil
   assert.ok(legalExclusions.includes('Import status: NOT YET CHECKED'));
 });
 
+test('all 40 freshwater plant records display the NPPOZA phytosanitary import check', () => {
+  const plantSource = fs.readFileSync(path.join(root, 'src/data/plant-catalogue.ts'), 'utf8');
+  assert.equal((plantSource.match(/INTERNATIONAL IMPORT — Before importing a live plant or plant material into South Africa/g) || []).length, 40);
+  assert.ok(legalExclusions.includes('The general import warning is now attached to all 40 current freshwater aquarium plant records'));
+});
+
 test('all 40 freshwater plant records carry the completed 2026 CITES screen without clearing other laws', () => {
   const plantSource = fs.readFileSync(path.join(root, 'src/data/plant-catalogue.ts'), 'utf8');
   assert.equal((plantSource.match(/CITES Appendices I–III valid from 5 March 2026 were also checked/g) || []).length, 40);
