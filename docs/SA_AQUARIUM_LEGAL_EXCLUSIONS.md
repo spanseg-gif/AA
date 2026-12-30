@@ -586,7 +586,7 @@ The current DFFE consolidated Marine Living Resources Regulations include amendm
 
 - Regulation 1 defines **“aquarium fish”** as fish caught or collected for display in fish tanks or aquariums. It defines **“marine aquarium fishing”** as recreational fishing to obtain fish for live display.
 - Regulation 24(1)(a) says that, without a permit, a person may not fish for or collect marine aquarium fish, or “keep in any aquarium any fish for any purpose”.
-- The wording of the keeping clause is broad. Read with the defined term and the regulation's marine-aquarium context, it is not clear from the text alone whether it applies only to fish obtained through marine aquarium fishing, or also to captive-bred and ordinary retail fish. Do not guess. **DFFE written clarification is required** before AA marks ordinary purchased or captive-bred marine-tagged fish as cleared for home keeping.
+- The Act's section 1 definition limits “fish” to marine living resources of the sea and seashore, and section 3(3) excludes fish found in water that does not at any time form part of the sea. Regulation 24 is therefore not a general permit rule for freshwater aquarium fish in inland waters. For marine fish, the separate keeping limb is broad (“any fish for any purpose”), but the public text alone does not settle the permit route for retail-sourced, imported or captive-bred specimens. Keep marine home-keeping status **NOT YET CHECKED** pending written DFFE clarification.
 - Until that clarification is received, the 88 active fish records carrying a Marine habitat tag show **NOT YET CHECKED** for this particular home-keeping question. This is not a finding that all 88 are banned, nor a finding that retail availability makes them legal. Do not collect fish from the sea for aquarium display without the relevant permit.
 - Under regulation 22(18), a holder of a recreational permit endorsed for marine aquarium fishing may not collect or possess fish on the Annexure 9 prohibited list and may not exceed five fish per species or the lower Annexure 7 bag limit. Regulation 22(19) requires the permit holder to move collected fish to a suitable saltwater aquarium/holding facility and keep a log of additions (including fish bred or hatched in the aquarium) and losses.
 
@@ -837,7 +837,7 @@ Sources: Free State Nature Conservation Ordinance 8 of 1969, section 28: https:/
 
 ## NEMBA List 10 — marine invertebrate candidate reconciliation — 30 December 2026
 
-The 2020 NEMBA List 10, “National List of Invasive Marine Invertebrate Species”, was checked against the 34 active aquarium invertebrate research candidates recorded above (24 molluscs and 10 crustaceans). The comparison included the marine snail and marine shrimp candidates, accepted scientific names and searchable aliases present in the current candidate source. **No exact listed-taxon match was found among those 34 candidates.** No candidate was removed or given a List 10 species restriction on the basis of this comparison.
+The 2020 NEMBA List 10, “National List of Invasive Marine Invertebrate Species”, was rechecked against the **50 current marine invertebrate candidates** in `src/data/catalogue-research.ts` (16 molluscs and 34 crustaceans). Accepted scientific names and recorded aliases were compared with all 17 taxa named in List 10. **No exact listed-taxon or recorded-alias match was found among the 50 candidates.** No candidate was removed or given a List 10 species restriction on the basis of this comparison.
 
 The 17 taxa named in List 10 are:
 
@@ -859,9 +859,9 @@ The 17 taxa named in List 10 are:
 - Pacific mussel — *Semimytilus algosus* — Category 1b.
 - Black sea-urchin — *Tetrapygus niger* — Category 1a.
 
-**Scope limitation:** this is a candidate-to-list comparison, not a clearance of all marine life or of every organism that may later be added. Corals, additional anemones, sea fans, sea pens, echinoderms and other marine invertebrate intake records not included in the 34-candidate set still require exact-identity screening before publication. The absence of a List 10 match does not clear a candidate under TOPS, CITES, other NEMBA schedules, provincial law, fisheries law, collection rules or municipal by-laws. The six marine shrimp candidates remain research candidates, not completed care profiles or stocking recommendations.
+**Scope limitation:** this is a candidate-to-list comparison, not a clearance of all marine life or future additions. Any future marine invertebrate additions, including corals, anemones, sea fans, sea pens and echinoderms, must be screened before publication. The absence of a List 10 match does not clear a candidate under TOPS, CITES, other NEMBA schedules, provincial law, fisheries law, collection rules or municipal by-laws. The 50 current candidates remain research candidates, not completed care profiles or stocking recommendations.
 
-**Application decision:** no List 10 restriction was found for the 34 currently reviewed candidates, so no new List 10 exclusion or species-specific warning was applied in the app. Retain their existing research-candidate status and all other legal/biosecurity checks. Re-run this comparison whenever the invertebrate candidate set changes.
+**Application decision:** no List 10 restriction was found among the 50 current marine invertebrate candidates, so no new List 10 exclusion or species-specific warning was applied in the app. Retain their existing research-candidate status and all other legal/biosecurity checks. Re-run this comparison whenever the invertebrate candidate set changes.
 
 Sources:
 - Government Gazette 43726, 18 September 2020, NEMBA Alien and Invasive Species Lists, Notice 3, List 10, National List of Invasive Marine Invertebrate Species: https://www.dffe.gov.za/sites/default/files/legislations/nemba_invasivespecieslist_g43726gon1003.pdf#page=44
@@ -890,30 +890,30 @@ Source: Government Gazette 43726, 18 September 2020, NEMBA Alien and Invasive Sp
 
 A further check of the Marine Living Resources Act 18 of 1998 and its Regulations identifies a wider permit issue than the species-specific NEMBA lists.
 
-Section 1 of the Act defines “fish” as marine living resources of the sea and seashore. The definition expressly includes marine molluscs, crustaceans, corals, sponges, holothurians and other echinoderms; it is not limited to animals with backbones or to ordinary finfish.
+Section 1 of the Act defines “fish” as marine living resources of the sea and seashore. The definition expressly includes marine molluscs, crustaceans, corals, sponges, holothurians and other echinoderms; it is not limited to animals with backbones or to ordinary finfish. Section 3(3) says the Act does not apply to fish found in water that does not at any time form part of the sea. Regulations 24 and 55 are therefore not general rules for freshwater-only aquarium fish or freshwater invertebrates in inland waters. Do not apply this marine-specific permit hold to freshwater-only records. Brackish and estuarine organisms need habitat-specific review; the Act includes tidal rivers and lagoons within its definition of South African waters.
 
 Regulation 55(1) states that, without a permit, no person may fish for, collect, disturb, keep or control, sell, or possess any invertebrate fish. Its wording is not limited to species named in NEMBA Lists 9 or 10. Regulation 55(1) does not itself use the words “buy” or “import”; those activities must be checked under their own applicable rules.
 
 ### Current candidate impact
 
-The current candidate source contains **28 Marine-tagged invertebrate research candidates**: 22 mollusc records (including the Crown Nerite, which is tagged for freshwater, brackish and marine habitat) and six marine shrimp records. These are research candidates, not completed care profiles.
+The current app source, `src/data/catalogue-research.ts`, contains **50 Marine-tagged invertebrate research candidates**: 16 mollusc records and 34 crustacean records. These are research candidates, not completed care profiles or stocking recommendations.
 
 The regulation's wording creates a permit concern for ordinary possession of these marine invertebrates. The text does not expressly distinguish wild-collected, imported, retail-sourced or captive-bred aquarium specimens. The available sources do not establish which permit, if any, authorises an ordinary private aquarium keeper to possess each such specimen.
 
-**Decision for Aquarium Adventures:** mark ordinary home keeping/possession of these 28 Marine-tagged invertebrate candidates as **NOT CHECKED YET — DFFE clarification required**. Do not state that all are banned, but do not mark them YES or imply that retail availability is permission. Do not collect marine invertebrates from the sea or advise acquisition until the applicable permit position is confirmed in writing. Keep import, purchase, sale, possession, collection and captive breeding as separate legal questions.
+**Decision for Aquarium Adventures:** mark ordinary home keeping/possession of all 50 Marine-tagged invertebrate candidates as **NOT CHECKED YET — DFFE clarification required**. Do not state that all are banned, but do not mark them YES or imply that retail availability is permission. Do not collect marine invertebrates from the sea or advise acquisition until the applicable permit position is confirmed in writing. Keep import, purchase, sale, possession, collection and captive breeding as separate legal questions.
 
 ### Application change
 
-The caution is now applied to all 28 Marine-tagged invertebrate research candidates. It explains the Act's broad definition, the activities named in regulation 55(1), the unresolved treatment of retail/imported/captive-bred specimens, and the need for DFFE confirmation. Freshwater-only candidates are not given this marine-specific caution. The existing Limpopo and Free State notes remain separate.
+The caution is now applied to all 50 Marine-tagged invertebrate research candidates. The 16 mollusc records carry the Regulation 55(1) caution in their candidate text; the 34 marine crustacean records display the South African legal-status warning in the app's crustacean research view. Freshwater-only candidates are not given this marine-specific caution. The existing Limpopo and Free State notes remain separate.
 
 ### DFFE clarification required
 
 Ask DFFE Fisheries Management to confirm in writing:
 
-1. Whether regulation 55(1) applies to private possession in a home aquarium of marine snails and marine shrimp obtained from a lawful retailer or imported through the relevant permit process.
+1. Whether regulation 55(1) applies to private possession in a home aquarium of marine molluscs and marine crustaceans obtained from a lawful retailer or imported through the relevant permit process.
 2. Whether captive-bred marine invertebrates are treated differently from wild-collected specimens for regulation 55(1).
 3. Which permit category authorises private home possession, and whether the marine aquarium permit process covers marine invertebrates as well as finfish.
-4. Whether the provision applies to all marine invertebrate taxa, including marine gastropods, bivalves and ornamental shrimp.
+4. Whether the provision applies to all marine invertebrate taxa, including marine gastropods, bivalves, crabs, lobsters and shrimp.
 
 Sources:
 - Marine Living Resources Act 18 of 1998, section 1 definition of “fish”: https://www.gov.za/sites/default/files/gcis_document/201610/a18-98.pdf
@@ -923,7 +923,7 @@ Sources:
 
 ## Marine aquarium Annexure 9 — invertebrate-group reconciliation — 30 December 2026
 
-The prohibited-species list in Annexure 9 of the Marine Living Resources Regulations was compared with the 34 active aquarium invertebrate research candidates (24 molluscs and 10 crustaceans), including all 28 Marine-tagged candidates. Annexure 9 includes these invertebrate groups:
+The prohibited-species list in Annexure 9 of the Marine Living Resources Regulations was compared with the 50 current aquarium invertebrate research candidates (16 molluscs and 34 crustaceans). Annexure 9 includes these invertebrate groups:
 
 - Hard corals — Order *Scleractinia*.
 - Sea fans — Order *Gorgonacea*.
@@ -933,20 +933,21 @@ The prohibited-species list in Annexure 9 of the Marine Living Resources Regulat
 - Abalone — *Haliotis midae*.
 - Rock lobsters — Family Palinuridae.
 
-No current candidate matched any of these listed groups or taxa. No Annexure 9 exclusion was added to the 34 candidate records.
+No current candidate matched any of these listed groups or taxa. The two reef-lobster candidates in genus `Enoplometopus` belong to family Enoplometopidae, not Family Palinuridae, so the Annexure 9 rock-lobster family entry does not match them. No Annexure 9 exclusion was added to the 50 candidate records.
 
 **Scope and legal effect:** Annexure 9 is the prohibited-species list for marine aquarium fishing under regulation 22. A no-match result does not remove the separate Regulation 55(1) permit concern for marine invertebrate possession, nor the Regulation 56 controls on coral, sand-dollar, sea-fan and sea-pen collection or disturbance. It also does not clear CITES, TOPS, NEMBA, provincial, fisheries, import or municipal requirements. The absence of a current coral, sea-fan, sea-pen, sand-dollar, giant-clam, abalone or rock-lobster candidate is not permission to add one without a new legal screen.
 
-**Application decision:** no Annexure 9 removal was required among the current 34 invertebrate candidates. Keep the 28 Marine-tagged candidates under the separate Regulation 55(1) NOT CHECKED YET caution pending DFFE clarification. Any new coral, sea fan, sea pen, sand dollar, giant clam, abalone or rock lobster candidate must be held for legal review before it can appear as an ordinary aquarium candidate.
+**Application decision:** no Annexure 9 removal was required among the 50 current invertebrate candidates. Keep all 50 Marine-tagged candidates under the separate Regulation 55(1) **NOT CHECKED YET** caution pending DFFE clarification. Any new coral, sea fan, sea pen, sand dollar, giant clam, abalone or rock lobster candidate must be held for legal review before it can appear as an ordinary aquarium candidate.
 
 Sources:
 - DFFE, Marine Living Resources Regulations, Annexure 9 (Aquarium Fish — Prohibited Species List): https://www.dffe.gov.za/sites/default/files/legislations/mlra_regulations_g1111.pdf#page=45
 - DFFE, Marine Living Resources Regulations, regulation 56(6)–(8), coral, pansy shell, sea fan and sea pen controls: https://www.dffe.gov.za/sites/default/files/legislations/mlra_regulations_g1111.pdf#page=25
+- ITIS taxonomic report for `Enoplometopus`, showing family Enoplometopidae: https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=97727
 
 
 ## CITES 2026 — aquarium invertebrate candidate reconciliation — 30 December 2026
 
-The official CITES Appendices I, II and III valid from 5 March 2026 were checked against the 34 active aquarium invertebrate research candidates (24 molluscs and 10 crustaceans), including all 28 Marine-tagged records.
+The official CITES Appendices I, II and III valid from 5 March 2026 were checked against an earlier 34-record invertebrate snapshot (24 molluscs and 10 crustaceans), including the 28 Marine-tagged records present at that time. The current app source now contains 50 Marine-tagged invertebrate candidates (16 molluscs and 34 crustaceans); the 34-record comparison below is historical and is not a full CITES clearance of the current 50-record source. Individual later batch screens are recorded separately; a consolidated 50-record CITES recheck remains open.
 
 The relevant mollusc and cnidarian sections of the current Appendices were checked, including higher-taxon listings and the exact species names:
 
@@ -959,11 +960,11 @@ The relevant mollusc and cnidarian sections of the current Appendices were check
 - Listed coral groups, including *Antipatharia* spp., specified Coralliidae, *Helioporidae* spp., *Scleractinia* spp., *Tubiporidae* spp., *Milleporidae* spp. and *Stylasteridae* spp.
 - The Appendix text contains no crustacean taxon listing relevant to the current shrimp or crayfish candidates.
 
-**No current invertebrate candidate matched a CITES-listed species or higher taxon.** In particular, Variable Stromb — *Strombus mutabilis* — is not the listed Queen Conch, *Strombus gigas*. The CITES document lists the latter species by name under the Strombidae heading; it does not list all Strombidae species. The candidate set contains no *Tridacna*, *Nautilus*, listed coral, listed freshwater mussel or listed terrestrial snail.
+**No candidate in the earlier 34-record snapshot matched a CITES-listed species or higher taxon.** In particular, Variable Stromb — *Strombus mutabilis* — is not the listed Queen Conch, *Strombus gigas*. The CITES document lists the latter species by name under the Strombidae heading; it does not list all Strombidae species. The candidate set contains no *Tridacna*, *Nautilus*, listed coral, listed freshwater mussel or listed terrestrial snail.
 
-**Application decision:** no CITES-specific exclusion or import/export warning was added to the 34 current invertebrate candidates on the basis of this comparison. This does not remove the separate Marine Living Resources Act Regulation 55(1) possession/permit hold on 28 Marine-tagged invertebrates, nor national import, provincial, municipal, NEMBA, fisheries or biosecurity checks. CITES is an international trade control; a no-match result is not a general home-keeping or acquisition clearance.
+**Application decision:** no CITES-specific exclusion or import/export warning was added to the earlier 34-record snapshot on the basis of this comparison. This does not clear the current 50-candidate source: a consolidated CITES recheck is still required. The separate Marine Living Resources Act Regulation 55(1) possession/permit hold remains for all 50 Marine-tagged invertebrates, and national import, provincial, municipal, NEMBA, fisheries or biosecurity checks remain separate. CITES is an international trade control; a no-match result is not a general home-keeping or acquisition clearance.
 
-**Scope limitation:** this comparison closes only the 34 current invertebrate research candidates. Corals, additional marine invertebrates and future candidate additions must be checked against the current Appendices by exact identity and higher-taxon scope before publication.
+**Scope limitation:** this comparison closes only the earlier 34-record snapshot. The current 50-record app source and all future additions must be checked against the current Appendices by exact identity and higher-taxon scope before publication.
 
 Sources:
 - CITES Secretariat, Appendices I, II and III valid from 5 March 2026: https://cites.org/eng/app/appendices.php
@@ -1918,3 +1919,37 @@ The Strawberry Conch (*Conomurex luhuanus*) and former combinations *Strombus lu
 - **CITES:** the CITES material checked lists Queen Conch (*Strombus gigas*) specifically under Strombidae. *Conomurex luhuanus* is a distinct species, not a Queen Conch synonym. Verify the live CITES-listed species database and specimen-origin/export documentation before import.
 
 **Decision:** no exact NEMBA List 10, MLRA Annexure 9 or Marine TOPS prohibited/listed match was identified. This is not blanket legal clearance. MLRA Regulation 55(1) remains a permit hold for marine invertebrates; private home keeping remains **NOT CHECKED YET** pending written DFFE clarification. See `research/catalogue/invertebrates/marine-mollusc-batch-72.md`.
+
+
+## 30 December 2026 continuation — NEMBA and marine-law scope corrections
+
+### NEMBA 2020 List 7 — freshwater fish only; marine schedule gap
+
+Government Gazette 43726 (18 September 2020) replaced the 2016 Alien and Invasive Species Lists. Its List 7 body contains the National List of Invasive Fresh-water Fish Species. The Gazette's index also names a “National List of Invasive Marine Fish Species” beneath the List 7 heading, but the published PDF body contains no separate marine-fish table: the freshwater-fish table ends and the document proceeds to List 8. This is a document gap, not evidence that marine fish are unlisted. Do not use List 7 as a marine-fish clearance; obtain the missing marine schedule or written DFFE confirmation.
+
+The current AA fish-register check identifies only Common Carp (*Cyprinus carpio*) as an exact active-fish match to the 30 freshwater List 7 taxa/groups. Notice 115 of 2021 brought the 2020 Lists into force on 1 March 2021 but expressly excluded Rainbow Trout (*Oncorhynchus mykiss*) and Brown Trout (*Salmo trutta*) from commencement until a further Gazette notice. Do not treat those two trout entries as operative List 7 listings unless a later commencement notice is found.
+
+### NEMBA Notice 2 — alien freshwater fish exemption
+
+Notice 2 of the 2020 Lists says that the specified categories of alien species **within the Republic when the Notice took effect** are exempt from section 65(1). Paragraph 1(e) includes all alien freshwater fish, except release into rivers, wetlands, natural lakes and estuaries. This is a limited section 65(1) exemption for the qualifying freshwater-fish category; it is not a general import approval, does not clear a later introduction into South Africa, and does not override the separate section 71 controls and species-specific provisions for listed invasive species in List 7. It does not apply to marine fish or freshwater invertebrates. Provincial rules, veterinary import requirements and the freshwater aquarium-fish import whitelist remain separate.
+
+### Marine Living Resources Act — freshwater scope boundary
+
+Section 3(3) of the Marine Living Resources Act says that the Act does not apply to fish found in water that does not at any time form part of the sea. This confirms that Regulations 24 and 55 must not be used as blanket rules for freshwater-only aquarium fish or freshwater invertebrates kept in inland waters. Marine fish and marine invertebrates remain subject to the unresolved private-home-keeping questions recorded above. Brackish and estuarine organisms require habitat-specific classification; do not automatically treat every brackish species as outside the Act.
+
+### Current marine invertebrate app coverage
+
+The current `src/data/catalogue-research.ts` source contains 50 Marine-tagged invertebrate candidates: 16 molluscs and 34 crustaceans. The application warning coverage was checked against the current source: the 16 mollusc candidate records carry the Regulation 55(1) caution in their candidate text, and the 34 marine crustacean records receive the South African legal-status warning in the app's crustacean research view. All 50 remain research candidates; ordinary home keeping/possession remains **NOT CHECKED YET** pending written DFFE clarification.
+
+The 50 candidates were rechecked against all 17 taxa in NEMBA List 10 with accepted names and recorded aliases; no exact match was found. The 50 candidates were also checked against the named Annexure 9 prohibited invertebrate groups; no match was found. The CITES comparison remains a separate open item: the earlier 34-record comparison is historical, and the current 50-record source still needs a consolidated CITES recheck.
+
+### Free State Regulation 12 — incorporated list still missing
+
+The Free State Nature Conservation Regulations confirm that Regulation 12 was replaced by Provincial Notice 61 of 4 April 1996 and refers to the Department of Agriculture's “Consolidated List for Freshwater Fish” (Directorate of Plant and Quality Control). I found the regulation text but not the separate incorporated list. The 2020 national NEMBA List 7 is not a proven substitute. Free State home-keeping status therefore remains **NOT CHECKED YET** for each fish until the exact list or written provincial confirmation is obtained.
+
+Sources:
+- NEMBA Alien and Invasive Species Lists, Government Gazette 43726 (18 September 2020), including Notice 1, Notice 2 and List 7: https://www.dffe.gov.za/sites/default/files/legislations/nemba_invasivespecieslist_g43726gon1003.pdf
+- NEMBA commencement Notice 115, Government Gazette 44182 (24 February 2021): https://www.dffe.gov.za/sites/default/files/legislations/nemba_alieninvasivespeciesregulationcommencement_g44182gon115_0.pdf
+- Marine Living Resources Act 18 of 1998, section 1 definition of “fish” and section 3(3): https://www.gov.za/sites/default/files/gcis_document/201610/a18-98.pdf
+- Free State Nature Conservation Regulations, regulation 12 and its 1996 amendment note: https://invasives.org.za/wp-content/uploads/Ordinance-Free-State_Nature-Conservation-Regulations-1983.pdf
+- ITIS taxonomic report for *Enoplometopus*: https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=97727
