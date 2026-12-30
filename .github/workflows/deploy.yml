@@ -250,7 +250,7 @@ jobs:
             const crustaceanSearch = page.locator('.directory-search input').last();
             await crustaceanSearch.fill('Electric blue hermit crab');
             const hermitCrabGrid = page.locator('.candidate-research-grid:visible').last();
-            const electricBlueHermitRow = hermitCrabGrid.locator('[aria-label="Open Electric blue hermit crab individual entry"]');
+            const electricBlueHermitRow = hermitCrabGrid.locator('.organism-list-row').filter({ hasText: 'Electric blue hermit crab' }).first();
             await electricBlueHermitRow.waitFor({ state: 'visible', timeout: 20000 });
             await electricBlueHermitRow.click();
             await hermitCrabGrid.locator('.back-button').waitFor({ state: 'visible', timeout: 20000 });
