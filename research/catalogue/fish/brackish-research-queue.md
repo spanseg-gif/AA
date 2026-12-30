@@ -377,7 +377,6 @@ Ten new canonical identities were checked against the current GitHub-only invent
 - **Long-whiskered Catfish** — *Mystus gulio* (mystus-gulio): primarily brackish, also freshwater; schools; aquaculture seed production is not a home breeding protocol.
 - **Largescale Four-eyes** — *Anableps anableps* (anableps-anableps): mainly freshwater with brackish mangrove/lagoon records; surface-oriented livebearer; specialist shallow-tank needs.
 - **Blackchin Tilapia** — *Sarotherodon melanotheron* (sarotherodon-melanotheron): West African brackish lagoon and mangrove fish with freshwater and saline records; breeding roles vary by subspecies.
-- **White Steenbras** — *Lithognathus lithognathus* (lithognathus-lithognathus): South African endemic with obligatory estuarine juvenile nursery phase and marine adult migration; Endangered.
 - **Blacktail** — *Diplodus capensis* (diplodus-capensis): southern African endemic; estuary-mouth juveniles and marine adults; hermaphroditism and regional spawning seasons documented.
 - **Striped Eel Catfish** — *Plotosus lineatus* (plotosus-lineatus): coastal brackish/marine fish with highly venomous fin spines.
 - **Grey Eel-catfish** — *Plotosus canius* (plotosus-canius): large estuary/lower-river catfish with venomous fin spines.
