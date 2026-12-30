@@ -12,18 +12,18 @@ Date: 31 December 2026. Authorised project source: GitHub repository only.
 
 All five IDs and scientific names were checked against the canonical catalogue and existing research-candidate set before addition. Species-specific notes use Seriously Fish profiles for identity, habitat, adult size, water ranges, group needs and compatibility cautions. The entries are marked **Research candidate — not verified for stocking advice**; they are not complete care profiles.
 
-**National legal screen:** the AA exclusion register and NEMBA 2020 List 7 were checked by accepted name, recorded synonyms and genus; no matches were found. NEMBA 2020 Notice 2 paragraph 1(e) exempts alien freshwater fish from section 65(1), except release into rivers, wetlands, natural lakes and estuaries. Provincial possession, import, movement and trade rules remain separate; no general legal clearance is claimed. Never release aquarium fish or aquarium water.
+**National legal screen:** the AA exclusion register and NEMBA 2020 List 7 were checked by accepted name, recorded synonyms and genus; no matches were found. NEMBA 2020 Notice 2 paragraph 1(e) exempts alien freshwater fish already within the Republic when the Notice took effect from section 65(1), except release into rivers, wetlands, natural lakes and estuaries. Later imports require risk assessment, import authorisation and SANBI register entry. Provincial possession, import, movement and trade rules remain separate; no general legal clearance is claimed. Never release aquarium fish or aquarium water.
 
 ## Freshwater plants — batch 18 added as legal-review previews
 
-- Southern Bacopa — *Bacopa australis* — `bacopa-australis`
+Two unique new plant records are connected to the canonical application catalogue:
+
 - Giant Ambulia — *Limnophila aquatica* (Roxb.) Alston — `limnophila-aquatica`
 - Pogostemon Stellatus — *Pogostemon stellatus* (Lour.) Kuntze — `pogostemon-stellatus`
-- Madagascar Aponogeton — *Aponogeton boivinianus* Baill. ex Jum. — `aponogeton-boivinianus`
 
-Kew POWO was used to check accepted names and native ranges; Tropica provides species-specific aquarium placement and growth information. The Limnophila authority citation is preserved to avoid confusing it with a different homonymous name that POWO treats as a synonym of *L. polystachya*.
+A duplicate audit found that Southern Bacopa (*Bacopa australis*) already exists in plant Batch 10 and Madagascar Aponogeton (*Aponogeton boivinianus*) already exists in plant Batch 09. Those duplicate Batch 18 copies were removed; the existing canonical records were retained unchanged.
 
-The official 2020 NEMBA AIS Lists were searched by accepted names and genera; no matches were found in the searchable Gazette text. This is not a legal exemption. These are non-indigenous taxa and no specimen-specific proof of a qualifying Notice 2 exemption or permit is recorded. All four are marked **PRECAUTIONARY LEGAL HOLD / legal-review**. Do not present import, possession, growing, propagation, movement, purchase or sale as lawful. Phytosanitary and provincial rules remain separate. No images were added or marked cleared.
+Kew POWO was used to check accepted names and native ranges; Tropica provides species-specific aquarium placement and growth information. The official 2020 NEMBA AIS Lists were searched by accepted names and genera; no matches were found in the searchable Gazette text. This is not a legal exemption. These are non-indigenous taxa and no specimen-specific proof of a qualifying Notice 2 exemption or permit is recorded. Both are marked **PRECAUTIONARY LEGAL HOLD / legal-review**. Do not present import, possession, growing, propagation, movement, purchase or sale as lawful. Phytosanitary and provincial rules remain separate. No images were added or marked cleared.
 
 ## Freshwater invertebrates — not added to active app catalogue
 
