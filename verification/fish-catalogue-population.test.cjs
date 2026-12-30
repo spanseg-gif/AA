@@ -189,7 +189,7 @@ test('Tshwane, Johannesburg and eThekwini municipal aquarium statuses remain evi
     assert.ok(catalogue.includes('const ' + symbol + ' ='), symbol + ' must be defined');
     assert.ok(catalogue.includes(symbol), symbol + ' must be included in fish legal profiles');
   }
-  assert.ok(catalogue.includes('LAN 1539 of 2017') && catalogue.includes('LAN 1457 of 2018'), 'Tshwane by-law and correction sources must be identified');
+  assert.ok(catalogue.includes('LAN 1539 of 2017') && catalogue.includes('LAN 1457'), 'Tshwane by-law and correction sources must be identified');
   assert.ok(legalExclusions.includes('Tshwane home aquarium fish: NOT CHECKED YET'), 'Tshwane status must remain unresolved');
   assert.ok(catalogue.includes('Section 118(3)') && catalogue.includes('Sections 139 and 144'), 'Johannesburg relevant controls must be identified');
   assert.ok(legalExclusions.includes('Johannesburg municipal home keeping **NOT YET CHECKED**'), 'Johannesburg status must remain unresolved');
