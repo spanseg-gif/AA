@@ -69,6 +69,15 @@ test('current CITES fish appendices match only the active Zebra Pleco record', (
   assert.ok(legalExclusions.includes('valid from **5 March 2026**'), 'CITES review must identify the current appendices version');
 });
 
+test('Gauteng fish rules distinguish home possession from import, sale and release', () => {
+  assert.ok(catalogue.includes('gautengLiveFishRulesNotice'), 'Gauteng legal note must be applied to active fish profiles');
+  assert.ok(catalogue.includes('gautengNatureConservationOrdinanceSource'), 'Gauteng Ordinance source must be attached to fish profiles');
+  assert.ok(app.includes('do not create a general permit requirement to keep a lawfully sourced aquarium fish at home'), 'Gauteng must not be mislabelled as a general home-possession permit province');
+  assert.ok(app.includes('Section 83 is a sourcing rule'), 'Gauteng unlawful-capture and source-proof rule must be distinguished');
+  assert.ok(researchCatalogue.includes('GAUTENG — Sections 79–81 of Ordinance 12 of 1983'), 'Research-candidate fish must show Gauteng activity rules');
+  assert.ok(legalExclusions.includes('Gauteng: lawful home keeping versus import, sale and release'), 'Legal register must record the Gauteng activity-by-activity audit');
+});
+
 test('Ekurhuleni fish rules preserve the Public Health By-law and livestock-policy distinction', () => {
   assert.ok(app.includes('The definition of pet does not list fish'), 'Ekurhuleni pet definition must not be treated as expressly including fish');
   assert.ok(app.includes('A separate Ekurhuleni Policy for the Keeping of Livestock defines wild animal to exclude fish'), 'The livestock policy fish exclusion must be disclosed separately');
