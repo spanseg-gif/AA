@@ -94,8 +94,8 @@ The user’s rule is to remove species where ordinary possession is prohibited, 
 
 - Gauteng’s Nature Conservation Ordinance has separate fish provisions regulating release, sale of live freshwater fish and import into the province. Its possession provision is directed at fish suspected of having been caught unlawfully; it is not a blanket ban on home-aquarium possession.
 - Western Cape’s Nature Conservation Ordinance has fish-specific provisions that regulate sale/buying and import/export/transport of certain fish. A provincial listing that restricts sale or purchase alone is not treated as a possession ban.
-- Eastern Cape’s Environmental Conservation Act 13 of 2003, section 103(a), prohibits possession without a permit of fish listed as endangered wild animals. Schedule 1 includes **Sandelia capensis** and **Galaxias zebratus**. These two catalogue records are therefore province-specific permit cases. They remain in the active catalogue temporarily pending the decision on whether permit-only species should be retained with regional warnings or excluded.
-- Northern Cape’s Nature Conservation Act 9 of 2009, section 43, appears to require a permit to possess live fish unless the fish is listed in Schedule 6. Schedule 5 separately lists “all exotic aquarium fish” as pet species. The interaction between those provisions is not clear from the text checked. No species has been removed solely on this unresolved provincial interpretation.
+- Eastern Cape’s Environmental Conservation Act 13 of 2003, section 103, requires a permit to catch or possess fish listed as endangered wild animals. Schedule 1 includes **Amatolacypris trevelyani** (listed under the former name *Barbus trevelyani*), **Galaxias zebratus** and **Sandelia capensis**. These three active catalogue records remain, each with an Eastern Cape-specific permit warning. Sections 108–109 also restrict sale/buying and movement/import/export of specified fish.
+- Northern Cape’s Nature Conservation Act 9 of 2009, section 43, requires a permit to possess, import, export or transport live fish unless the species is listed in Schedule 6. Schedule 5 separately lists domesticated ornamental koi and exotic aquarium fish as pet species, but that list is not the section 43 exemption. Schedule 6 contains a separate list of invasive fish; a Schedule 6 match is not a general endorsement of keeping the species because national invasive-species rules still apply. The app therefore displays a Northern Cape permit warning on fish profiles and requires exact-taxon checking.
 
 ## Additional Eastern Cape permit cases awaiting the catalogue policy decision
 
@@ -106,6 +106,30 @@ Eastern Cape Environmental Conservation Act 13 of 2003:
 - The catalogue’s *Eichhornia crassipes* and all *Salvinia* records are already filtered out above. *Myriophyllum aquaticum* and *M. spicatum* are also already filtered out under the national list.
 - Eight additional *Myriophyllum* records are province-specific permit cases and are awaiting the same policy decision: *M. mattogrossense*, *M. tuberculatum*, *M. mattogrossense* ‘Red’, *M. propinquum*, *M. heterophyllum*, *M. verticillatum*, *M. alterniflorum* and *M. brasiliense*.
 
-## Remaining work
+## Confirmed regional plant restrictions
 
-This pass removes confirmed national possession-prohibited or permit-required organisms and excludes live plants whose aquarium cultivation is prohibited. It does not certify every remaining species against every provincial conservation rule, municipal by-law, CITES listing, import condition or permit-specific restriction. In particular, the Northern Cape live-fish possession rule needs authoritative clarification before AA can make a nationwide, permit-free claim. The Eastern Cape fish and Myriophyllum permit cases above are also awaiting the user's decision on permit-only entries.
+Gauteng’s Nature Conservation Ordinance 12 of 1983, section 85 and Schedule 10, and Mpumalanga’s Nature Conservation Act 10 of 1998, section 68 and Schedule 10, prohibit possession, acquisition, sale, conveyance, import and cultivation of the listed aquatic growths without a permit. Their schedules include:
+
+- *Azolla* spp. — all catalogue Azolla entries are excluded or held out pending taxonomic resolution.
+- *Egeria densa* — Dense Waterweed.
+- *Myriophyllum aquaticum* — Parrot’s Feather.
+- *Salvinia molesta* — Giant Salvinia.
+- *Pistia stratiotes* — Water Lettuce.
+- *Eichhornia crassipes* — Water Hyacinth (catalogue synonym *Pontederia crassipes*).
+
+The North West Nature Conservation Ordinance 12 of 1983 has the same Schedule 10 aquatic-growth list and permit rule. These are province-specific controls in addition to the national invasive-species schedule.
+
+## Other confirmed provincial fish rules
+
+- Gauteng: sections 79–81 of Ordinance 12 of 1983 require permits to release live fish, sell live freshwater fish and import live fish. Section 83 addresses fish suspected of unlawful capture; it is not a blanket possession ban on lawfully held aquarium fish.
+- Mpumalanga: sections 62–64 of Act 10 of 1998 regulate release, sale of live freshwater fish and import of live fish. Section 66 addresses fish suspected of unlawful capture.
+- North West: sections 79–81 of Ordinance 12 of 1983 regulate release, sale of live freshwater fish and import of live fish; possession provisions address fish suspected of unlawful capture.
+- Western Cape: section 58 of Ordinance 19 of 1974 requires a permit to import live fish. Section 57 regulates buying/selling and transport of specified fish, including endangered wild fish and named freshwater groups.
+- Eastern Cape: sections 103, 108 and 109 of Act 13 of 2003 regulate possession/capture of listed endangered fish, buying/selling of specified fish and import/export/transport of live indigenous or listed fish.
+- Northern Cape: section 43 requires a permit to possess/import/export/transport live fish unless the exact taxon is listed in Schedule 6.
+
+## Municipal rules and unresolved provincial work
+
+The City of Ekurhuleni’s Public Health By-laws include controls on keeping wild animals and requirements for premises/approval in certain circumstances. The text reviewed does not establish a blanket ban on ordinary aquarium fish in Germiston, so no such ban has been inferred. Municipal rules must be checked by municipality and by the species/organism concerned.
+
+Free State, KwaZulu-Natal and Limpopo provincial schedules still require a complete species-by-species check. This review also does not certify every remaining species against all municipal by-laws, CITES listings, import conditions or permit-specific requirements. The catalogue must not be labelled universally permit-free or legally cleared until those checks are completed. The Eastern Cape fish and Myriophyllum permit cases above are also awaiting the user's decision on permit-only entries.
