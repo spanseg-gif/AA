@@ -14,16 +14,16 @@ All five IDs and scientific names were checked against the canonical catalogue a
 
 **National legal screen:** the AA exclusion register and NEMBA 2020 List 7 were checked by accepted name, recorded synonyms and genus; no matches were found. NEMBA 2020 Notice 2 paragraph 1(e) exempts alien freshwater fish already within the Republic when the Notice took effect from section 65(1), except release into rivers, wetlands, natural lakes and estuaries. Later imports require risk assessment, import authorisation and SANBI register entry. Provincial possession, import, movement and trade rules remain separate; no general legal clearance is claimed. Never release aquarium fish or aquarium water.
 
-## Freshwater plants — batch 18 added as legal-review previews
+## Freshwater plants — batch 18 intake rejected as duplicates
 
-Two unique new plant records are connected to the canonical application catalogue:
+No new plant records were added from this intake. A canonical-ID and scientific-name comparison found that all four proposed plants already exist in earlier freshwater batches:
 
-- Giant Ambulia — *Limnophila aquatica* (Roxb.) Alston — `limnophila-aquatica`
-- Pogostemon Stellatus — *Pogostemon stellatus* (Lour.) Kuntze — `pogostemon-stellatus`
+- Southern Bacopa — *Bacopa australis* — existing Batch 10 record
+- Giant Ambulia — *Limnophila aquatica* — existing Batch 15 record
+- Pogostemon Stellatus — *Pogostemon stellatus* — existing Batch 10 record
+- Madagascar Aponogeton — *Aponogeton boivinianus* — existing Batch 09 record
 
-A duplicate audit found that Southern Bacopa (*Bacopa australis*) already exists in plant Batch 10 and Madagascar Aponogeton (*Aponogeton boivinianus*) already exists in plant Batch 09. Those duplicate Batch 18 copies were removed; the existing canonical records were retained unchanged.
-
-Kew POWO was used to check accepted names and native ranges; Tropica provides species-specific aquarium placement and growth information. The official 2020 NEMBA AIS Lists were searched by accepted names and genera; no matches were found in the searchable Gazette text. This is not a legal exemption. These are non-indigenous taxa and no specimen-specific proof of a qualifying Notice 2 exemption or permit is recorded. Both are marked **PRECAUTIONARY LEGAL HOLD / legal-review**. Do not present import, possession, growing, propagation, movement, purchase or sale as lawful. Phytosanitary and provincial rules remain separate. No images were added or marked cleared.
+The duplicate Batch 18 copies were removed, and the exported Batch 18 array is now empty. The original records were retained unchanged. No duplicate plant entries are added to the canonical catalogue. Their existing research and legal-review states remain authoritative.
 
 ## Freshwater invertebrates — not added to active app catalogue
 
