@@ -359,7 +359,7 @@ function CandidateResearchCard({ candidate, compact = false, onOpen }: { candida
           ['Incompatible species', candidate.profile.incompatibleSpecies], ['Common problems', candidate.profile.commonProblems],
           ['Community suitability', candidate.profile.communitySuitability ? candidate.profile.communitySuitability.verdict + ': ' + candidate.profile.communitySuitability.reason : undefined],
           ['Breeding conditions', candidate.profile.reproduction?.breedingConditions], ['Eggs or young', candidate.profile.reproduction?.eggsOrYoung],
-          ['Parental care', candidate.profile.reproduction?.parentalCare], ['South African legal and sourcing status', candidate.profile.southAfricaStatus], ,
+          ['Parental care', candidate.profile.reproduction?.parentalCare], ['South African legal and sourcing status', candidate.profile.southAfricaStatus],
         ].map(([label, value]) => <div className="organism-requirement-row" key={label}><strong>{label}</strong><span>{value || 'Not yet verified — no confirmed species-specific information recorded.'}</span></div>)}
       </div></section>}
       {candidate.originalResearch && <div className="candidate-original-research">{displayOriginalResearch(candidate.originalResearch)}</div>}
