@@ -1878,3 +1878,11 @@ Catalogue entries 151–180 have undergone an initial Feeding evidence inventory
 - Applied the result to all four marine macroalgae regulatory notes in the application. They remain research previews and are not legally cleared for acquisition or availability.
 - Full comparison and limitations are recorded in docs/SA_AQUARIUM_LEGAL_EXCLUSIONS.md, section “NEMBA List 2 — marine macroalgae candidate reconciliation”.
 - Continue with remaining marine organisms and unresolved provincial checks.
+
+
+## Legal audit continuation — MLRA Regulation 55 marine invertebrates — 30 December 2026
+
+- Identified the broad definition of “fish” in section 1 of the Marine Living Resources Act and the permit requirement in regulation 55(1) for keeping/possessing invertebrate fish.
+- Applied an explicit NOT CHECKED YET / DFFE clarification caution to all 28 Marine-tagged invertebrate research candidates. Freshwater-only invertebrate candidates were not given this marine-specific caution.
+- The rule's treatment of imported, retail-sourced and captive-bred aquarium invertebrates, and the permit type available to private keepers, remains unresolved. Do not describe these candidates as legally cleared or automatically prohibited.
+- Full analysis and DFFE clarification questions are recorded in docs/SA_AQUARIUM_LEGAL_EXCLUSIONS.md, section “Marine invertebrate possession — Marine Living Resources Act regulation 55(1)”.
