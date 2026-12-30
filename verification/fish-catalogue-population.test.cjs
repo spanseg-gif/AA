@@ -1409,6 +1409,7 @@ test('South African possession and cultivation exclusions stay out of the active
     const end = plantSource.indexOf('),', start);
     assert.match(plantSource.slice(start, end), /PERMIT REQUIRED/, 'Provincial permit note missing: ' + id);
     assert.ok(!catalogue.includes("'" + id + "',"), 'Provincial permit-only plant should not be filtered out: ' + id);
+    assert.ok(catalogue.includes("status: permitOnlyPlant ? 'research-preview' : legalHold ? 'legal-review' : 'research-preview'"), 'Permit-only plant must remain visible with its legal warning: ' + id);
   }
   const earedSalviniaStart = plantSource.indexOf('\"id\":\"salvinia-auriculata\"');
   const earedSalviniaEnd = plantSource.indexOf('),', earedSalviniaStart);
