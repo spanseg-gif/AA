@@ -152,3 +152,13 @@ Do not add a candidate first and check legal restrictions later. Each section re
 - MLRA Regulation 55(1) permit hold remains. Home keeping/possession is **NOT CHECKED YET** pending written DFFE clarification. Collection, import, domestic trade and provincial/municipal movement remain separate checks.
 - Species-specific sources support an Indo-Pacific, rocky-intertidal algae grazer with a reported maximum shell length around 4 cm. Aquarium sources describe nocturnal grazing and successful keeping, but minimum-volume guidance differs; no fixed minimum tank size is published. Provide a secure lid and adequate natural/supplemental algae food; do not promise routine captive breeding.
 - Research-only; no image or stocking approval was assigned. Full report: `research/catalogue/invertebrates/marine-mollusc-batch-73.md`.
+
+
+## Marine mollusc intake — Batch 74 — 30 December 2026
+
+- Added one new marine gastropod research candidate: Stomatella Snail (*Stomatella auricula*), with *Stomatella varia* retained as a historical aquarium-trade synonym under one canonical record.
+- Pre-add duplicate check found no accepted-name or alias collision. Existing *Stomatella rosacea* remains a distinct species.
+- Pre-add prohibited-list screen checked the AA exclusion register, NEMBA 2020 List 10, MLRA Annexure 9, Marine TOPS Notice 476/2017 and CITES material. No exact name/synonym or applicable Stomatellinae/Trochidae/Gastropoda higher-taxon match was identified. This is not blanket legal clearance.
+- MLRA Regulation 55(1) permit hold remains. Home keeping/possession is **NOT CHECKED YET** pending written DFFE clarification.
+- Aquarium references describe a small nocturnal microalgae grazer, usually around 1–2.5 cm. It may be vulnerable to predatory fish, crabs and shrimp; no fixed minimum tank size or feeding frequency is published.
+- Full report: `research/catalogue/invertebrates/marine-mollusc-batch-74.md`.
