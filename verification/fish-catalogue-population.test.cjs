@@ -61,6 +61,18 @@ test('Excluded Knysna Seahorse records its separate CITES Appendix II trade cont
   assert.ok(legalExclusions.includes('The **Knysna Seahorse** (*Hippocampus capensis*) is also covered by the current CITES Appendix II listing for *Hippocampus* spp.'));
 });
 
+test('the 15 marine-only Batch 01 profiles carry the national no-match screen and DFFE home-keeping hold', () => {
+  const marineProfiles = fs.readFileSync(path.join(root, 'src/data/marine-fish-research-batch-01.ts'), 'utf8');
+  assert.ok(catalogue.includes('MARINE_FISH_RESEARCH_BATCH_01'), 'Marine Batch 01 profiles must be connected to the canonical fish catalogue');
+  assert.ok(marineProfiles.includes('2026 CITES Appendices'));
+  assert.ok(marineProfiles.includes('2020 NEMBA List 7'));
+  assert.ok(marineProfiles.includes('2017 Marine TOPS schedule'));
+  assert.ok(marineProfiles.includes('Marine Living Resources Regulations Annexures 9–10'));
+  assert.ok(marineProfiles.includes('HOME KEEPING: NOT YET CHECKED'));
+  assert.ok(marineProfiles.includes('Regulation 24(1)(a)'));
+  assert.ok(marineProfiles.includes('separate veterinary import permit'));
+});
+
 test('Axolotl national invasive-list status is separate from its CITES and provincial permit rules', () => {
   assert.ok(legalExclusions.includes('2020 NEMBA List 6 (National List of Invasive Amphibian Species)'));
   assert.ok(legalExclusions.includes('no exact listing was found'));
