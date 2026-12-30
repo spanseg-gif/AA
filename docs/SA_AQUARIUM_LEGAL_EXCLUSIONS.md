@@ -843,3 +843,30 @@ No current candidate matched any of these listed groups or taxa. No Annexure 9 e
 Sources:
 - DFFE, Marine Living Resources Regulations, Annexure 9 (Aquarium Fish — Prohibited Species List): https://www.dffe.gov.za/sites/default/files/legislations/mlra_regulations_g1111.pdf#page=45
 - DFFE, Marine Living Resources Regulations, regulation 56(6)–(8), coral, pansy shell, sea fan and sea pen controls: https://www.dffe.gov.za/sites/default/files/legislations/mlra_regulations_g1111.pdf#page=25
+
+
+## CITES 2026 — aquarium invertebrate candidate reconciliation — 30 December 2026
+
+The official CITES Appendices I, II and III valid from 5 March 2026 were checked against the 34 active aquarium invertebrate research candidates (24 molluscs and 10 crustaceans), including all 28 Marine-tagged records.
+
+The relevant mollusc and cnidarian sections of the current Appendices were checked, including higher-taxon listings and the exact species names:
+
+- *Lithophaga lithophaga* (date mussel).
+- Listed freshwater Unionidae mussels.
+- *Tridacnidae* spp. (all giant clams).
+- *Nautilidae* spp.
+- *Strombus gigas* (queen conch).
+- *Achatinella* spp., *Papustyla pulcherrima* and *Polymita* spp.
+- Listed coral groups, including *Antipatharia* spp., specified Coralliidae, *Helioporidae* spp., *Scleractinia* spp., *Tubiporidae* spp., *Milleporidae* spp. and *Stylasteridae* spp.
+- The Appendix text contains no crustacean taxon listing relevant to the current shrimp or crayfish candidates.
+
+**No current invertebrate candidate matched a CITES-listed species or higher taxon.** In particular, Variable Stromb — *Strombus mutabilis* — is not the listed Queen Conch, *Strombus gigas*. The CITES document lists the latter species by name under the Strombidae heading; it does not list all Strombidae species. The candidate set contains no *Tridacna*, *Nautilus*, listed coral, listed freshwater mussel or listed terrestrial snail.
+
+**Application decision:** no CITES-specific exclusion or import/export warning was added to the 34 current invertebrate candidates on the basis of this comparison. This does not remove the separate Marine Living Resources Act Regulation 55(1) possession/permit hold on 28 Marine-tagged invertebrates, nor national import, provincial, municipal, NEMBA, fisheries or biosecurity checks. CITES is an international trade control; a no-match result is not a general home-keeping or acquisition clearance.
+
+**Scope limitation:** this comparison closes only the 34 current invertebrate research candidates. Corals, additional marine invertebrates and future candidate additions must be checked against the current Appendices by exact identity and higher-taxon scope before publication.
+
+Sources:
+- CITES Secretariat, Appendices I, II and III valid from 5 March 2026: https://cites.org/eng/app/appendices.php
+- Full 5 March 2026 Appendices PDF, Mollusca and Cnidaria sections, pages 58–60: https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf
+- CITES interpretation rules for exact species and higher-taxon listings: same official Appendices, interpretation paragraphs 1–3.
