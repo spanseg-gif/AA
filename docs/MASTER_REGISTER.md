@@ -2337,3 +2337,13 @@ Catalogue entries 151–180 have undergone an initial Feeding evidence inventory
 - **Tswaing:** the 2025/2026 IDP and Community Services material do not identify an enacted animal-keeping by-law or settle household fish classification. District health by-laws remain draft on the official Ngaka Modiri Molema register. Home aquarium fish remain NOT CHECKED YET.
 - Applied all three notices and source links to freshwater/brackish and marine-only fish profiles, legal register and regression tests. No fish species were added or removed.
 - Sources: https://ditsobotla.gov.za/index.php/notices/public-notices?download=35%3Acall-for-comments-on-draft-by-laws-and-draft-policies-2023-2024; https://www.ditsobotla.gov.za/index.php/mfma-documents/59-institutional-strategies-and-planning/60-financial-recovery-plan?download=9%3Adraft-frp-report; https://www.ratlou.gov.za/uploads/2025/02/Ratlou%20Annual%20Report%202023-2024.pdf; https://lg.treasury.gov.za/supportingdocs/NW382/NW382_IDP%20Final_2025_Y_20250619T112603Z_spelele2506.pdf.
+
+
+## Nelson Mandela Bay municipal aquarium legal hold — 30 December 2026
+
+- Reviewed the 2010 animal-keeping by-law, Provincial Gazette Extraordinary 2322, Local Authority Notice 38. Section 1 defines “animal” broadly but excludes “pets”; “pet” means a tame animal kept in a household. Fish are not expressly named in either definition.
+- Section 4(1) requires written municipal permission for animals excluding pets. Whether ornamental aquarium fish qualify as household pets is not expressly settled by the by-law, so the app retains **NOT CHECKED YET** rather than assuming a permit exemption or requirement.
+- The approved 2025/26 IDP continues to list the 2010 animal-keeping by-law as gazetted. A separate Municipal Health By-law fine schedule refers to fish and crustaceans kept in a manner constituting a municipal health nuisance; this is not presented as a general household aquarium permit rule.
+- Applied the notice and source links to freshwater/brackish and marine-only fish profiles, updated the legal exclusion register and added regression coverage.
+- No fish species were added or removed. Automated tests, merge, deployment and live verification remain pending.
+- Sources: https://www.nelsonmandelabay.gov.za/datarepository/documents/qzRgT_Prevention%20of%20public%20nuisances%20and%20public%20nuisances%20arising%20from%20keeping%20animals%20Bay-Law%20-%20Public%20Health.pdf; https://nmbm.co.za/DataRepository/Documents/approved-2025-26-idp-edition-4-with-annexures_p6UdK.pdf; https://www.nelsonmandelabay.gov.za/datarepository/documents/kha3H_Municipal%20Health%20By-Law%20part%20A%20FINE%20SCHEDULES.pdf.
