@@ -29,7 +29,6 @@ Also removed:
 
 - Giant Grouper — *Epinephelus lanceolatus* — `epinephelus-lanceolatus`. The 2017 marine TOPS schedule prohibits ordinary private possession; its exceptions are limited to specified scientific, conservation, management, rehabilitation and facility purposes.
 - Bluefin notho — *Nothobranchius rachovii* — `nothobranchius-rachovii`. Listed as a Protected species in the operative 2007 national TOPS list; ordinary private possession is not an authorised exception.
-- White Steenbras — *Lithognathus lithognathus* — `lithognathus-lithognathus`. Listed as a Protected species in the operative 2007 national TOPS list; ordinary private possession is not an authorised exception.
 
 ## Other animal removed
 
