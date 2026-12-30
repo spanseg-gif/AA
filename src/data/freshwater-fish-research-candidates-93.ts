@@ -418,11 +418,11 @@ export const FRESHWATER_FISH_RESEARCH_CANDIDATES_93: CatalogueResearchCandidate[
     "references": [
       "https://www.seriouslyfish.com/species/bario-sanctaefilomenae/",
       "https://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatget.asp?spid=29217",
-      "https://www.gbif.org/taxon/73MYW"
+      "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=272069&mode=Info"
     ],
     "researchNotes": [
       "Eschmeyer’s Catalog of Fishes (updated 13 August 2026) recognises Bario sanctaefilomenae as valid; Moenkhausia sanctaefilomenae is the familiar former combination.",
-      "GBIF still displays Moenkhausia sanctaefilomenae as accepted, so the taxonomic databases are not fully synchronised. The app uses the newer Eschmeyer / Seriously Fish combination and retains the former name as a searchable alias."
+      "NCBI Taxonomy also recognises Bario sanctaefilomenae and records Moenkhausia sanctaefilomenae as a homotypic synonym; the older combination remains searchable."
     ]
   }
 ];
