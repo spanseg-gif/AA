@@ -1866,3 +1866,29 @@ Source checks:
 - Free State Nature Conservation Ordinance 8 of 1969, sections 1, 14, 16, 19 and Schedule 4: https://laws.ewt.org.za/wp-content/uploads/2023/10/Free-State-Nature-Conservation-Ordinance-8-of-1969.pdf.
 - Centre for Environmental Rights provincial legislation index and listed subordinate instruments: https://cer.org.za/virtual-library/legislation/provincial/free-state.
 - DESTEA ordinances and regulations page: https://www.destea.gov.za/?page_id=1798.
+
+
+## Aquarium-only legal audit boundary and final public-source recheck — 30 December 2026
+
+**Scope correction:** this audit is for Aquarium Adventures only. The remaining legal work covers aquarium fish, aquarium invertebrates (including shrimp, crayfish, crabs, snails and other molluscs), and aquatic plants. Amphibians, spiders and other non-aquarium animals are outside this audit and must not delay aquarium catalogue additions. Their existing notes may remain as historical records, but they are not outstanding tasks for this aquarium-only pass.
+
+**Latest national marine-law recheck:**
+- The current DFFE-hosted consolidated Marine Living Resources Regulations identifies amendments through 6 December 2024. The official DFFE gazetted-notices index was checked for 2025–2026 material. The December 2026 marine amendment surfaced in that index concerns the West Coast rock-lobster fishing season; no later amendment to Regulation 24 or Regulation 55 was identified in the material checked.
+- Regulation 24(1)(a) retains the wording prohibiting, without a permit, keeping fish in any aquarium for any purpose. Because the provision sits in the marine-aquarium-fish part of the regulations and the defined terms are context-specific, the public legal text alone does not settle whether every retail-purchased or captive-bred marine fish is caught by the keeping limb. Keep the marine-fish home-possession question **NOT CHECKED YET** pending a written DFFE interpretation; do not call all marine fish banned or permit-free.
+- Regulation 55(1) retains its broad permit wording for fishing, collecting, disturbing, keeping, controlling, selling or possessing any “invertebrate fish”. The MLRA definition of fish includes marine molluscs, crustaceans, corals, sponges and other listed marine life. This is not restricted to taxa on NEMBA Lists 9 or 10. The permit route for an ordinary privately held aquarium specimen remains **NOT CHECKED YET** pending written DFFE clarification.
+- DFFE's current import guidance separately says marine ornamental specimens intended for aquarium display require Fisheries Management import authorisation, including hobbyist aquaria. Import authorisation does not by itself settle domestic possession, provincial movement, or sale.
+
+**Stopping point for this pass:** the public-source checks have not produced a further reliable answer that clears the outstanding aquarium-only legal holds. The remaining blockers require records not publicly located or written decisions from the relevant authorities:
+- Buffalo City Aquarium By-law PN 93/2000 actual text, amendments and current territorial application.
+- Written fish classification/permit answers from Mangaung, Nelson Mandela Bay and Buffalo City; Ekurhuleni's fish/invertebrate classification also remains unresolved.
+- The exact Department of Agriculture “Consolidated List for Freshwater Fish” incorporated by Free State Regulation 12.
+- The current Limpopo section 57(1)(c) live-aquatic-biota species list / exemption position.
+- Written Mpumalanga interpretation of Schedule 6 exotic crustaceans against the Act's definitions.
+- Written DFFE clarification for MLRA Regulations 24(1)(a) and 55(1).
+
+Do not expand this audit into amphibians, spiders, terrestrial invertebrates or other non-aquarium animals. Resume catalogue additions after this stopping point, applying the mandatory pre-add prohibited-list check to every batch and holding any exact legal match out before insertion.
+
+Sources checked:
+- DFFE consolidated Marine Living Resources Regulations, amendment history and text of Regulations 24 and 55: https://www.dffe.gov.za/sites/default/files/legislations/mlra_regulations_gnr1111.pdf.
+- DFFE gazetted-notices index (2025–2026): https://www.dffe.gov.za/legislation/gazetted_notices.
+- DFFE marine ornamental import guidance: https://www.dffe.gov.za/fim_rightspermit_importsexports.
