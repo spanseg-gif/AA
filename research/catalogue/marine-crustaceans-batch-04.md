@@ -77,7 +77,7 @@ The six accepted names and recorded aliases were checked before they were insert
 - **MLRA Annexure 9:** no candidate matches a named prohibited group. The rock-lobster entry is Family Palinuridae; *Enoplometopus* is in Family Enoplometopidae. The other candidates are hermit crabs or shrimp outside the named groups.
 - **Marine TOPS Notice 476/2017:** exact-name checks found no match for these six accepted names.
 - **CITES Appendices I, II and III valid from 5 March 2026:** no exact name match or crustacean higher-taxon listing was found.
-- **Marine ornamental imports:** DFFE's current guidance requires an import permit from Fisheries Management for marine ornamental specimens intended for aquarium display, including hobbyist aquaria. CITES or TOPS permits are additional if a species is listed.
+- **Marine ornamental imports:** DFFE's current guidance requires an import permit from Fisheries Management for marine ornamental specimens intended for aquarium display, including hobbyist aquaria (official guidance: https://www.dffe.gov.za/fim_rightspermit_importsexports). CITES or TOPS permits are additional if a species is listed.
 - **Home keeping:** remains **NOT CHECKED YET** pending written DFFE clarification of MLRA Regulation 55(1) for marine invertebrates. Import, collection, domestic trade, provincial movement, municipal rules and lawful source are separate checks. Do not release aquarium livestock into natural waters.
 
 ## Remaining work
