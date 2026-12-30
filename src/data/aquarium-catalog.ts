@@ -27,6 +27,7 @@ import { MARINE_FISH_RESEARCH_BATCH_01 } from './marine-fish-research-batch-01';
 import { MARINE_FISH_RESEARCH_BATCH_02 } from './marine-fish-research-batch-02';
 
 // Batch 15 enriches existing rows; Batches 17 and 18 add new canonical fish profiles.
+// Marine fish Batches 01 and 02 add 30 research-incomplete profiles; legal holds remain active.
 Object.assign(FISH_RESEARCH_PROFILES, BRACKISH_FISH_RESEARCH_BATCH_15, BRACKISH_FISH_RESEARCH_BATCH_17, BRACKISH_FISH_RESEARCH_BATCH_18, MARINE_FISH_RESEARCH_BATCH_01, MARINE_FISH_RESEARCH_BATCH_02);
 
 export { WATER_TYPE_CATEGORIES, WATER_TYPES, WATER_TYPE_LABELS, CHEMISTRY_DIRECTORY };
