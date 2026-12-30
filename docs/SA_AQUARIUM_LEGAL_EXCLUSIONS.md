@@ -870,3 +870,19 @@ Sources:
 - CITES Secretariat, Appendices I, II and III valid from 5 March 2026: https://cites.org/eng/app/appendices.php
 - Full 5 March 2026 Appendices PDF, Mollusca and Cnidaria sections, pages 58–60: https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf
 - CITES interpretation rules for exact species and higher-taxon listings: same official Appendices, interpretation paragraphs 1–3.
+
+
+## CITES 2026 — marine macroalgae candidates — 30 December 2026
+
+The four Marine Plant Batch 18 records were checked by exact scientific name against the official CITES Appendices I, II and III valid from 5 March 2026:
+
+- Spaghetti Algae — *Chaetomorpha* sp.
+- Red Gracilaria — *Gracilaria parvispora*.
+- Cactus Algae — *Halimeda opuntia*.
+- Sea Lettuce — *Ulva lactuca*.
+
+No exact match was found for any of the four identities in the current Appendices. No CITES-specific exclusion or import/export warning was added to these four records on the basis of this comparison.
+
+**Application decision:** the four marine macroalgae regulatory notes now record both the NEMBA List 2 and CITES 2026 no-match results. They remain research previews and are not legally cleared for import, collection, possession, trade or aquarium availability. Provincial and municipal requirements, and any later-added algae, must be checked separately.
+
+Source: CITES Secretariat, Appendices I, II and III valid from 5 March 2026: https://cites.org/eng/app/appendices.php; full PDF: https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf.
