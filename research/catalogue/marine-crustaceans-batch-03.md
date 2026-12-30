@@ -126,9 +126,9 @@ The ten accepted names and recorded aliases were checked before catalogue insert
 - Obtain DFFE clarification on private keeping of marine invertebrates and complete municipal/provincial checks.
 - Continue the crustacean inventory audit. Do not add *Stenopus zanzibaricus* until its trade identity is reliably distinguished from lookalikes.
 
-## Additional three identities added after the original ten-entry batch
+## Additional three candidates reviewed after the original ten-entry batch
 
-The following three names were absent from the candidate source when this addendum began. They were screened against the South African schedules before catalogue insertion and added as research-only records.
+The following three names were absent from the candidate source when this addendum began. All three were screened against South African schedules. *Dardanus megistos* and *Stenopus scutellatus* were added as research-only candidates in batch 61. *Dardanus pedunculatus* was removed from the active candidate list and held outside the aquarium catalogue because specialist aquarium references say it is not collected for the home aquarium trade.
 
 ### Giant spotted hermit crab — *Dardanus megistos*
 - Large Indo-West Pacific hermit crab recorded by the Two Oceans Aquarium; a specialist species account reports size up to about 20 cm.
@@ -155,7 +155,7 @@ References: DORIS; Australian Museum Lizard Island Field Guide; SeaLifeBase; pee
 
 References: DORIS; ITIS; Reefs.com.
 
-## Additional legal screen for the three new identities — completed before insertion
+## Additional legal screen for the three reviewed identities — completed before the decision
 
 - **NEMBA List 10 (2020):** no exact listed-taxon match for *Dardanus megistos*, *Dardanus pedunculatus* or *Stenopus scutellatus*.
 - **MLRA Annexure 9:** no match. *Dardanus* are hermit crabs in family Diogenidae, not the prohibited rock-lobster family Palinuridae. *Stenopus* is a shrimp genus and is not in the listed prohibited groups.
@@ -164,4 +164,4 @@ References: DORIS; ITIS; Reefs.com.
 - **Home keeping:** remains NOT CHECKED YET pending written DFFE clarification of Marine Living Resources Act Regulation 55(1) for marine invertebrates.
 - **Imports:** DFFE states that marine ornamental specimens imported for aquarium display, including hobbyist aquaria, require an import permit from DFFE Fisheries Management. This is separate from CITES/TOPS checks and does not itself settle domestic possession or sale.
 
-These three remain research candidates, not complete care profiles or legal clearance. Collection, domestic trade, provincial movement, municipal rules and lawful source remain separate checks.
+Only *Dardanus megistos* and *Stenopus scutellatus* are active research candidates. *Dardanus pedunculatus* remains held outside the active catalogue for lack of home-aquarium trade evidence. None is a completed care profile or legal clearance. Collection, domestic trade, provincial movement, municipal rules and lawful source remain separate checks.
