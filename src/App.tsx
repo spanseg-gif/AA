@@ -992,17 +992,32 @@ function App() {
                                         const categoryNumber = Number((section.section.match(/^\d+/) || ['0'])[0]);
                                         const profile = record.researchProfile!;
                                         const isCorydoradinaeProfile = /^(hoplisoma-|brochis-|gastrodermus-|osteogaster-|corydoras-|aspidoras-|scleromystax-)/.test(profile.id);
+                                        // Older researched profiles stored feeding and health facts together in dietAndHealth.
+                                        // Split that legacy field sentence-by-sentence so food/diet facts appear under Feeding,
+                                        // while actual health cautions remain under Health; never discard either part.
+                                        const existingDietHealth = profile.dietAndHealth.replace(/^Beginner food suggestions only:\s*/i, '').trim();
+                                        const alreadyAppliedText = (profile.appliedResearchNotes || []).flatMap(note => note.notes).join(' ').toLowerCase();
+                                        const legacyDietHealthParts = existingDietHealth
+                                          .split(/(?<=[.!?])\s+|;\s+/)
+                                          .map(part => part.trim())
+                                          .filter(Boolean)
+                                          .filter(part => !alreadyAppliedText.includes(part.toLowerCase()));
+                                        const isFeedingStatement = (part: string) =>
+                                          /\b(feed(?:ing)?|food|diet\w*|prey|invertebrate|insect|omnivor|carnivor|piscivor|herbivor|micropredator|forag|pellet|frozen|live|plant matter|algae|crustacean|worm|zooplankton|bloodworm|artemia|daphnia|chironomid|mollusc|prawn|shrimp|detritus|meat)\b/i.test(part)
+                                          && !/no reliable species-specific diet or health profile|diet and health profile remain insufficiently documented/i.test(part);
+                                        const legacyFeedingText = legacyDietHealthParts.filter(isFeedingStatement).join('. ');
+                                        const legacyHealthText = legacyDietHealthParts.filter(part => !isFeedingStatement(part)).join('. ');
                                         const mappedFields: Record<number, [string, string][]> = {
                                           1: [['Identification and classification', profile.identification], ['Natural range and habitat', profile.originAndHabitat]],
                                           2: [['Adult size and sex differences', profile.adultSizeAndFootprint], ['Lifespan, growth and sourcing', profile.lifespanGrowthSourcing]],
                                           3: isCorydoradinaeProfile ? [] : [['Aquarium size and usable footprint', profile.adultSizeAndFootprint]],
                                           4: [['Water parameters and stability', profile.waterAndStability]],
                                           5: [['Substrate, flow, oxygen and aquarium layout', profile.flowOxygenSubstrate]],
-                                          6: categoryNumber === 6 && profile.dietAndHealth.startsWith('Beginner food suggestions only') ? [['Feeding guidance', profile.dietAndHealth.replace(/^Beginner food suggestions only:\s*/i, '')]] : [],
+                                          6: categoryNumber === 6 && legacyFeedingText ? [['Feeding guidance', legacyFeedingText]] : [],
                                           7: [['Social structure and behaviour', profile.socialBehaviour]],
                                           8: [['Community suitability — ' + profile.communitySuitability.verdict, profile.communitySuitability.reason]],
                                           9: [['Breeding and reproduction', profile.breeding]],
-                                          10: profile.dietAndHealth.startsWith('Beginner food suggestions only') ? [] : [['Health, handling and husbandry cautions', profile.dietAndHealth]],
+                                          10: categoryNumber === 10 && legacyHealthText ? [['Health, handling and husbandry cautions', legacyHealthText]] : [],
                                           11: [['South African legal and collection status', profile.southAfricaLegal]],
                                           12: []
                                         };
