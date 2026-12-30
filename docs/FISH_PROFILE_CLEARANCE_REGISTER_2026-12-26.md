@@ -1387,6 +1387,22 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 
 - **Gold Ring Danio** — *Danio tinwini* · Danios · Freshwater · `danio-tinwini`
 
+- **Three-spot Gourami** — *Trichopodus trichopterus* · Gouramis · Freshwater · `trichopodus-trichopterus`
+- **Croaking Gourami** — *Trichopsis vittata* · Gouramis · Freshwater · `trichopsis-vittata`
+- **Bolivian Ram** — *Mikrogeophagus altispinosus* · Cichlids · Freshwater · `mikrogeophagus-altispinosus`
+- **Cockatoo Cichlid** — *Apistogramma cacatuoides* · Cichlids · Freshwater · `apistogramma-cacatuoides`
+- **Discus** — *Symphysodon aequifasciatus* · Cichlids · Freshwater · `symphysodon-aequifasciatus`
+- **Yellow Lab Cichlid** — *Labidochromis caeruleus* · Cichlids · Freshwater · `labidochromis-caeruleus`
+- **Electric Blue Hap** — *Sciaenochromis fryeri* · Cichlids · Freshwater · `sciaenochromis-fryeri`
+- **Demasoni Cichlid** — *Chindongo demasoni* · Cichlids · Freshwater · `chindongo-demasoni`
+- **Red Zebra Cichlid** — *Maylandia estherae* · Cichlids · Freshwater · `maylandia-estherae`
+- **Masked Julie** — *Julidochromis transcriptus* · Cichlids · Freshwater · `julidochromis-transcriptus`
+- **Multis Shell Dweller Cichlid** — *Neolamprologus multifasciatus* · Cichlids · Freshwater · `neolamprologus-multifasciatus`
+- **Golden Wonder Killifish** — *Aplocheilus lineatus* · Killifish · Freshwater · `aplocheilus-lineatus`
+- **Odessa Barb** — *Pethia padamya* · Barbs · Freshwater · `pethia-padamya`
+- **Checkered Barb** — *Oliotius oligolepis* · Barbs · Freshwater · `oliotius-oligolepis`
+- **Red Wolf Fish** — *Erythrinus erythrinus* · Other freshwater fish · Freshwater · `erythrinus-erythrinus`
+
 ## Verification status
 
 - Source inventory and identity deduplication: Completed in GitHub source.
