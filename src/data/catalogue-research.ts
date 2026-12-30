@@ -14,7 +14,7 @@ export type CatalogueResearchCandidate = {
   summary?: string;
   caution?: string;
   sourceUrl?: string;
-  batch?: 1 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60 | 61 | 62 | 63 | 64 | 65 | 66;
+  batch?: 1 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60 | 61 | 62 | 63 | 64 | 65 | 66 | 67;
   aliases?: string[];
   references?: string[];
   researchNotes?: string[];
@@ -1895,6 +1895,17 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
     reviewedOn: '2026-12-30', status: 'Research candidate — not verified for stocking advice'
   }
 
+  {
+    id: 'za-marine-dolabella-auricularia', commonName: 'Wedge sea hare', scientificName: 'Dolabella auricularia',
+    category: 'Snails and molluscs', subcategory: 'Other marine gastropods', waterTypes: ['Marine'],
+    aliases: ['Donsol sea hare', 'Blunt-end sea hare', 'Anvil sea hare', 'Patella auricularia', 'Aplysia ecaudata', 'Aplysia gigas', 'Aplysia hasseltii', 'Aplysia teremidi', 'Aplysia truncata', 'Dolabella andersoni', 'Dolabella callosa', 'Dolabella cheni', 'Dolabella ecaudata', 'Dolabella gigas', 'Dolabella hasseltii', 'Dolabella rumphii', 'Dolabella variegata'],
+    summary: 'A large marine sea hare that grazes macroalgae and filamentous algae. It needs a dependable supply of suitable algae and open space to forage; it can starve after removing the available algae. When disturbed it may release purple ink and defensive secretions, which can foul aquarium water.',
+    caution: 'Specialist-only research candidate, not a routine cleanup-crew addition. Adult-size estimates differ between sources (roughly 20–50 cm); do not assign a fixed maximum or minimum tank size without further species-specific evidence. Keep away from pump intakes and have an appropriate activated-carbon and water-change response plan for ink release. Marine mollusc possession and keeping remain subject to South African Marine Living Resources Act Regulation 55(1) and written DFFE clarification; do not collect from the sea or assume retail availability authorises home possession.',
+    sourceUrl: 'https://www.qualitymarine.com/quality-marine/invertebrates/nudibranchs/dolabella/dolabella-sea-hare-55025/', batch: 67,
+    references: ['https://www.marinespecies.org/aphia.php?id=208629&p=taxdetails', 'https://www.qualitymarine.com/quality-marine/invertebrates/nudibranchs/dolabella/dolabella-sea-hare-55025/', 'https://www.saltcorner.com/AquariumLibrary/browsespecies.php?CritterID=2828', 'https://reefapp.net/en/encyclopedia/dolabella-auricularia', 'https://link.springer.com/article/10.1007/s00227-024-04483-6'],
+    researchNotes: ['Pre-add legal screen checked the accepted name Dolabella auricularia and recorded synonyms against AA legal exclusion register, NEMBA 2020 List 10, MLRA Annexure 9 and Regulation 55, Marine TOPS Notice 476/2017, and CITES Appendices valid from 5 March 2026. No exact NEMBA List 10 or Marine TOPS match was found; no MLRA Annexure 9 named group applies. CITES exact-name search returned no result. These negative checks are not legal clearance. Regulation 55(1) remains a permit hold for possession/keeping of marine invertebrates.'],
+    reviewedOn: '2026-12-30', status: 'Research candidate — not verified for stocking advice'
+  },
   {
     id: 'za-marine-berghia-stephanieae', commonName: 'Berghia nudibranch', scientificName: 'Berghia stephanieae',
     category: 'Snails and molluscs', subcategory: 'Other marine gastropods', waterTypes: ['Marine'],
