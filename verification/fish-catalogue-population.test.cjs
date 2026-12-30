@@ -69,6 +69,25 @@ test('current CITES fish appendices match only the active Zebra Pleco record', (
   assert.ok(legalExclusions.includes('valid from **5 March 2026**'), 'CITES review must identify the current appendices version');
 });
 
+test('Northern Cape section 43 and Schedule 6 rules are applied to all active fish', () => {
+  const schedule6Fish = [
+    'Clarias batrachus','Ctenopharyngodon idella','Cyprinus carpio','Gambusia affinis',
+    'Hypophthalmichthys molitrix','Lates niloticus','Lepomis macrochirus','Micropterus dolomieu',
+    'Micropterus salmoides','Oncorhynchus mykiss','Oreochromus aureus','Oreochromis mossambicus',
+    'Perca fluviatilis','Salmo trutta','Salvelinus fontinalis','Tinca tinca'
+  ];
+  const schedule6Matches = entries.filter(entry => schedule6Fish.includes(entry.scientificName));
+  assert.deepEqual(schedule6Matches.map(entry => entry.id), ['cyprinus-carpio'], 'Common Carp must be the only active Schedule 6 fish match');
+  assert.ok(catalogue.includes("entry.id === 'cyprinus-carpio' ? northernCapeCommonCarpNotice : northernCapeLiveFishPermitNotice"), 'All active fish must receive the correct Northern Cape branch');
+  assert.ok(catalogue.includes('northernCapeBandedTilapiaTradeNote'), 'Banded Tilapia must receive the separate section 44 trade note');
+  assert.ok(catalogue.includes('Northern Cape Nature Conservation Act 9 of 2009'), 'Northern Cape Act source must be linked on fish profiles');
+  assert.ok(app.includes('855 fish are not listed in Schedule 6') || app.includes('855 are not listed in Schedule 6'), 'App must show the 855 non-Schedule-6 permit cases');
+  assert.ok(legalExclusions.includes('855 fish are not listed in Schedule 6'), 'Legal register must record the exact Schedule 6 comparison');
+  assert.ok(legalExclusions.includes('NO ordinary home possession'), 'Common Carp must not be presented as permit-only in the Northern Cape');
+  assert.ok(legalExclusions.includes('Koi home-keeping status is **NOT YET CHECKED**'), 'Koi Schedule 5 and Schedule 6 overlap must remain unresolved');
+  assert.ok(legalExclusions.includes('Section 44 requires a permit to buy or sell live carp, bluegill sunfish, trout, black bass or banded tilapia'), 'Separate section 44 trade permits must be recorded');
+});
+
 test('Limpopo live aquatic biota controls are shown without turning them into a home-possession ban', () => {
   assert.ok(catalogue.includes('LIMPOPO — Home keeping: section 57(1)(c) does not list simple possession as a restricted activity'), 'Limpopo possession must be distinguished from buying and movement');
   assert.ok(catalogue.includes('limpopoLiveAquaticBiotaNotice'), 'Limpopo transaction and release restrictions must be applied to fish profiles');
@@ -1421,7 +1440,7 @@ test('South African possession and cultivation exclusions stay out of the active
     assert.ok(researchCatalogue.slice(start, start + 1000).includes('NORTHERN CAPE — LIVE FISH POSSESSION PERMIT'), 'Missing Northern Cape possession permit note: ' + id);
   }
   assert.ok(researchCatalogue.includes('caution: candidate.caution && /(EASTERN CAPE|NORTHERN CAPE|WESTERN CAPE|NEMBA)/i.test(candidate.caution) ? candidate.caution : \'\''), 'Fish candidate mapping must retain provincial and national legal cautions');
-  assert.ok(researchCatalogue.includes('WESTERN CAPE — LIVE CARP TRADE/TRANSPORT RESTRICTION') && researchCatalogue.includes('NORTHERN CAPE — LIVE FISH POSSESSION PERMIT'), 'Common carp must show Western Cape trade and Northern Cape possession rules');
+  assert.ok(researchCatalogue.includes('WESTERN CAPE — LIVE CARP TRADE/TRANSPORT RESTRICTION') && researchCatalogue.includes('NORTHERN CAPE — COMMON CARP: NO ordinary home possession'), 'Common carp must show Western Cape trade controls and the separate Northern Cape invasive-species prohibition');
   assert.ok(freshwaterBatch02.includes('NORTHERN CAPE — LIVE FISH POSSESSION PERMIT: Tilapia sparrmanii') && freshwaterBatch02.includes('WESTERN CAPE — TRADE/TRANSPORT RESTRICTION'), 'Banded tilapia must show Northern Cape possession and Western Cape trade restrictions');
   assert.ok(brackishBatch10.includes('NORTHERN CAPE — LIVE FISH POSSESSION PERMIT: Clinus spp.'), 'Clinus profile must show the Northern Cape permit requirement');
   assert.ok(entries.some(entry => entry.id === 'lithognathus-lithognathus' && entry.name === 'White Steenbras'), 'White Steenbras must remain in the active canonical inventory after the 2007 TOPS amendment correction');
