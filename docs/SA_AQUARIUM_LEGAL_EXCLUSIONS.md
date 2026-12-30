@@ -1849,3 +1849,20 @@ A direct recheck of the consolidated Mpumalanga Nature Conservation Act 10 of 19
 Primary legal text reviewed:
 - Mpumalanga Nature Conservation Act 10 of 1998, section 1 definitions, sections 34–35, Schedules 6–7: https://www.digbywells.com/legal_registers/2025/Imerys/registers/MNCA.htm.
 - Consolidated Act PDF and Schedule 6–7: https://media.lawlibrary.org.za/media/legislation/2717/source_file/b590f0461ff779ed/1998-10.pdf.
+
+
+### Free State — axolotl provincial permit distinction clarified — 30 December 2026
+
+A further clause-level review of the Free State Nature Conservation Ordinance 8 of 1969 resolves part of the earlier uncertainty:
+
+- Section 1 defines an “exotic animal” as a live vertebrate (except a fish) of a non-domestic species whose natural habitat is outside South Africa. An axolotl is an exotic salamander and fits this definition.
+- Section 16 requires a provincial permit to import a wild or exotic animal into the Free State. This includes bringing an axolotl into the province from another province; a seller's permit does not automatically authorise the buyer's movement or possession.
+- Section 19(1)(b) requires a permit to keep in captivity, control, sell, donate, acquire or convey only exotic animals listed in Schedule 4. The Schedule 4 list reviewed names exotic tortoises/turtles/terrapins, nutria, bobwhite quail, chukar partridge, mallard duck, exotic primates, exotic carnivores, deer, Barbary sheep and Himalayan tahr. It does not list newts, salamanders or axolotls.
+- Section 14(1)'s captivity-permit rule applies to “wild animals”; the Ordinance's definition of wild animal excludes species whose habitat is outside South Africa, so it does not appear to be the route for an axolotl.
+
+**Provincial result:** the Ordinance clearly requires a permit to bring an axolotl into the Free State. On the Schedule 4 text reviewed, it does not impose a separate section 19 captivity/possession permit on an axolotl already lawfully in the province. This is a narrow provincial-law conclusion only, not a complete home-keeping clearance: NEMBA/alien-species rules, lawful-source requirements, municipal rules and any later Gazette amendment must still be checked. Keep the overall Free State home-keeping status **NOT CHECKED YET** until those separate checks are completed.
+
+Source checks:
+- Free State Nature Conservation Ordinance 8 of 1969, sections 1, 14, 16, 19 and Schedule 4: https://laws.ewt.org.za/wp-content/uploads/2023/10/Free-State-Nature-Conservation-Ordinance-8-of-1969.pdf.
+- Centre for Environmental Rights provincial legislation index and listed subordinate instruments: https://cer.org.za/virtual-library/legislation/provincial/free-state.
+- DESTEA ordinances and regulations page: https://www.destea.gov.za/?page_id=1798.
