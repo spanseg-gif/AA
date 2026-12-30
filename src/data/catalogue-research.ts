@@ -976,6 +976,18 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'
 },
 {
+  id: "sandelia-bainsii",
+  commonName: "Eastern Cape rocky",
+  scientificName: "Sandelia bainsii",
+  category: 'Fish',
+  subcategory: "Other freshwater fish",
+  waterTypes: ['Freshwater'],
+  aliases: ['Rocky kurper', 'Eastern Province rocky', 'Oos-kaapse kurper'],
+  caution: "EASTERN CAPE — POSSESSION PERMIT REQUIRED: Schedule 1 of the Eastern Cape Environmental Conservation Act 13 of 2003 lists *Sandelia bainsii* as an endangered wild animal; section 103(a) requires a permit to catch or possess it. WESTERN CAPE — POSSESSION PERMIT REQUIRED: Schedule 1 of the Western Cape Nature and Environmental Conservation Ordinance 19 of 1974 lists it as an endangered fish; section 52(a) requires a permit to catch or possess it. NORTHERN CAPE — LIVE FISH POSSESSION PERMIT: section 43(1) of the Northern Cape Nature Conservation Act 9 of 2009 appears to require a permit to possess, import, export or transport live fish unless the taxon is listed in Schedule 6; this species is not listed there. The 2013 national TOPS revision was a proposal for public comment and did not come into force; the 2023 freshwater TOPS list was withdrawn, and the operative 2007 national TOPS list does not list this species. Keep for identification and care with these provincial permit warnings; do not imply permit-free possession or movement.",
+  batch: 16,
+  status: 'Research candidate — not verified for stocking advice'
+},
+{
   id: 'monodactylus-kottelati',
   commonName: "Kottelat's Moony",
   scientificName: 'Monodactylus kottelati',
