@@ -1909,3 +1909,10 @@ Catalogue entries 151–180 have undergone an initial Feeding evidence inventory
 - Checked all four Marine Plant Batch 18 identities against CITES Appendices I, II and III valid from 5 March 2026; no exact listed-taxon match was found.
 - Applied the result to all four application regulatory notes alongside the completed NEMBA List 2 screen. The records remain research previews and are not legally cleared for availability.
 - Full evidence is recorded in docs/SA_AQUARIUM_LEGAL_EXCLUSIONS.md, section “CITES 2026 — marine macroalgae candidates”.
+
+
+## Legal audit continuation — MLRA Regulation 57 marine macroalgae — 30 December 2026
+
+- Applied the Marine Living Resources Act definition of aquatic plant and Regulation 57 to all four Marine Plant Batch 18 records.
+- The app now distinguishes the permit required for wild marine-algae collection/removal from ordinary home possession; Regulation 57 alone does not state a separate simple-possession ban.
+- Import, trade and provincial requirements remain separate checks. Full evidence is in docs/SA_AQUARIUM_LEGAL_EXCLUSIONS.md, section “Marine macroalgae — Marine Living Resources Act regulation 57”.
