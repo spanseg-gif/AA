@@ -1821,3 +1821,8 @@ The controlling detailed record is `docs/FEEDING_CHECKLIST_REPAIR_AUDIT_2026-12-
 ## Feeding checklist repair and full-profile audit reset — 30 December 2026
 
 The controlling detailed record is `docs/FEEDING_CHECKLIST_REPAIR_AUDIT_2026-12-30.md`. The previous ten-heading Feeding rendering was incorrect. The approved nine categories and expanded prompts have been restored in GitHub source. The full audit of all active fish profiles is restarted; prior Feeding completeness claims are superseded until the new audit is finished.
+
+
+## Feeding audit restart — Batch 01 coverage scan — 30 December 2026
+
+The first 30 canonical fish entries have undergone an initial Feeding evidence inventory. Nineteen have existing species-specific diet notes and eleven have no Feeding notes located in the active profile source. None is declared fully audited. Detailed per-fish findings and the gaps are in `docs/FEEDING_AUDIT_BATCH_01_2026-12-30.md`. Continue with entries 31–60; do not mark the full audit complete until all fish profiles have been checked and repaired.
