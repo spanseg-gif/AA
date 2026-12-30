@@ -14,7 +14,7 @@ export type CatalogueResearchCandidate = {
   summary?: string;
   caution?: string;
   sourceUrl?: string;
-  batch?: 1 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60 | 61 | 62 | 63 | 64 | 65 | 66 | 67;
+  batch?: 1 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60 | 61 | 62 | 63 | 64 | 65 | 66 | 67 | 68;
   aliases?: string[];
   references?: string[];
   researchNotes?: string[];
@@ -1893,8 +1893,19 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
     sourceUrl: "https://www.practicalfishkeeping.co.uk/features/keeping-turbo-and-friends/", batch: 64, references: ["https://www.practicalfishkeeping.co.uk/features/keeping-turbo-and-friends/"],
     researchNotes: ['Pre-add screen compared accepted scientific name and recorded aliases against AA exclusion register, MLRA Annexure 9, NEMBA 2020 List 10, Marine TOPS Notice 476/2017 and CITES Appendices valid from 5 March 2026. No exact listed-taxon or applicable higher-taxon match was identified. Giant clams (Tridacnidae), abalone (Haliotis) and queen conch (Strombus gigas) remain excluded and were not added. Negative screen is not legal clearance.'],
     reviewedOn: '2026-12-30', status: 'Research candidate — not verified for stocking advice'
-  }
+  },
 
+  {
+    id: 'za-marine-aplysia-juliana', commonName: 'Walking sea hare', scientificName: 'Aplysia juliana',
+    category: 'Snails and molluscs', subcategory: 'Other marine gastropods', waterTypes: ['Marine'],
+    aliases: ['Sucker-foot sea hare', 'Walking seahare', 'Aplysia (Metaplysia) badistes', 'Aplysia brunnea', 'Aplysia hamiltoni', 'Aplysia juliana var. quoyana', 'Aplysia petiti', 'Aplysia rangiana', 'Aplysia sandvichensis', 'Aplysia sibogae', 'Aplysia woodi', 'Syphonota bipes', 'Tethys capensis'],
+    summary: 'A marine sea hare that grazes algae, with Ulva (green sheet algae) documented as an important food for this species. It lives in shallow coastal habitats including tidal pools and seagrass beds. It is a soft-bodied gastropod with a reduced internal shell, not a fish or an ordinary shelled snail.',
+    caution: 'Research-only specialist candidate, not a routine cleanup-crew or beginner recommendation. It needs a dependable supply of suitable algae; do not assume it will eat all nuisance algae or prepared foods. Sources report that this species can release a white defensive secretion when disturbed; do not automatically copy the purple-ink description of other sea hare species. Aquarium-specific long-term care, lifespan, feeding frequency, compatibility and minimum tank size have not been established here. Marine mollusc possession and keeping remain subject to South African Marine Living Resources Act Regulation 55(1) and written DFFE clarification; do not collect from the sea or assume retail availability authorises home possession.',
+    sourceUrl: 'https://niwa.co.nz/coasts/critter-week/critter-of-the-week-all-about-sea-hares', batch: 68,
+    references: ['https://www.marinespecies.org/aphia.php?p=taxdetails&id=138756', 'https://www.gbif.org/taxon/FQ44', 'https://niwa.co.nz/coasts/critter-week/critter-week-all-about-sea-hares', 'https://collections.museumsvictoria.com.au/species/14306', 'https://www.eu-nomen.eu/portal/taxon.php?GUID=urn%3Alsid%3Amarinespecies.org%3Ataxname%3A138756'],
+    researchNotes: ['Pre-add legal screen compared accepted name Aplysia juliana and recorded synonyms against AA legal exclusion register, NEMBA 2020 List 10, MLRA Annexure 9 and Regulation 55, Marine TOPS Notice 476/2017, and CITES Appendices valid from 5 March 2026. No exact NEMBA List 10, Marine TOPS or Annexure 9 match was identified; CITES status is not evaluated in SeaLifeBase and no listing was identified in the recorded appendix comparison. This is not legal clearance. Regulation 55(1) remains a permit hold for possession/keeping of marine invertebrates.'],
+    reviewedOn: '2026-12-30', status: 'Research candidate — not verified for stocking advice'
+  },
   {
     id: 'za-marine-dolabella-auricularia', commonName: 'Wedge sea hare', scientificName: 'Dolabella auricularia',
     category: 'Snails and molluscs', subcategory: 'Other marine gastropods', waterTypes: ['Marine'],
