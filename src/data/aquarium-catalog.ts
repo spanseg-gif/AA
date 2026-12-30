@@ -744,8 +744,10 @@ const plantRecords: CanonicalCatalogueRecord[] = [...FRESHWATER_PLANT_BATCH_01, 
   ].includes(record.id))
 .map(record => {
   const permitOnlyPlant = /PERMIT REQUIRED|Regional permit warning/i.test(`${record.southAfricaRegulatoryReview || ''} ${record.regulatoryFlag || ''}`);
-  const legalHold = Boolean(record.regulatoryFlag) || /HIGH-PRIORITY|PRECAUTIONARY|CONSERVATION HOLD|PROHIBITED/i.test(record.southAfricaRegulatoryReview);
-  // A prohibition or legal hold always outranks a permit-only research preview.
+  const hasProhibition = /PROHIBITED/i.test(`${record.southAfricaRegulatoryReview || ''} ${record.regulatoryFlag || ''}`);
+  const hasExplicitLegalHold = /HIGH-PRIORITY|PRECAUTIONARY|CONSERVATION HOLD/i.test(record.southAfricaRegulatoryReview || '');
+  const legalHold = hasProhibition || hasExplicitLegalHold || (Boolean(record.regulatoryFlag) && !permitOnlyPlant);
+  // A prohibition or explicit legal hold always outranks a permit-only research preview.
   const hasLimpopoAquaticBiotaTransactionNote = /section 57\(1\)\(c\)|live aquatic biota/i.test(record.southAfricaRegulatoryReview || '');
   const hasEasternCapePlantPlacementNote = /section 101/i.test(record.southAfricaRegulatoryReview || '');
   const plantSourceRecord = {

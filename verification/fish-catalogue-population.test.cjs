@@ -1518,9 +1518,10 @@ test('South African possession and cultivation exclusions stay out of the active
     const start = plantSource.indexOf('"id":"' + id + '"');
     assert.ok(start >= 0, 'Provincial permit-only plant should remain in the source catalogue: ' + id);
     const end = plantSource.indexOf('),', start);
-    assert.match(plantSource.slice(start, end), /PERMIT REQUIRED/, 'Provincial permit note missing: ' + id);
-    assert.ok(!catalogue.includes("'" + id + "',"), 'Provincial permit-only plant should not be filtered out: ' + id);
-    assert.ok(catalogue.includes("status: permitOnlyPlant ? 'research-preview' : legalHold ? 'legal-review' : 'research-preview'"), 'Permit-only plant must remain visible with its legal warning: ' + id);
+    assert.match(plantSource.slice(start, end), /EASTERN CAPE — PROHIBITED/, 'Eastern Cape Schedule 5 prohibition missing: ' + id);
+    assert.match(plantSource.slice(start, end), /regulatoryFlag.*PROHIBITED/, 'Prohibited Salvinia must carry a legal-review flag: ' + id);
+    assert.ok(!catalogue.includes("'" + id + "',"), 'Provincial Salvinia should remain in source data and be hidden by its legal-review status: ' + id);
+    assert.ok(catalogue.includes("status: legalHold ? 'legal-review' : permitOnlyPlant ? 'research-preview' : 'research-preview'"), 'Prohibition must take precedence over a permit-only preview: ' + id);
   }
   const earedSalviniaStart = plantSource.indexOf('\"id\":\"salvinia-auriculata\"');
   const earedSalviniaEnd = plantSource.indexOf('),', earedSalviniaStart);
@@ -1532,7 +1533,8 @@ test('South African possession and cultivation exclusions stay out of the active
     const start = plantSource.indexOf('"id":"' + id + '"');
     assert.ok(start >= 0, 'Eastern Cape permit-only Myriophyllum should remain in the source catalogue: ' + id);
     const end = plantSource.indexOf('),', start);
-    assert.match(plantSource.slice(start, end), /EASTERN CAPE — PERMIT REQUIRED/, 'Eastern Cape permit note missing: ' + id);
-    assert.ok(!catalogue.includes("'" + id + "',"), 'Provincial permit-only Myriophyllum should not be filtered out: ' + id);
+    assert.match(plantSource.slice(start, end), /EASTERN CAPE — PROHIBITED/, 'Eastern Cape Schedule 5 prohibition missing: ' + id);
+    assert.match(plantSource.slice(start, end), /regulatoryFlag.*PROHIBITED/, 'Prohibited Myriophyllum must carry a legal-review flag: ' + id);
+    assert.ok(!catalogue.includes("'" + id + "',"), 'Provincial Myriophyllum should remain in source data and be hidden by its legal-review status: ' + id);
   }
 });
