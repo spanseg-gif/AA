@@ -21,6 +21,7 @@ const municipalNotes = [
   'ethekwiniMunicipalFishNote',
   'inxubaYethembaMunicipalFishNote',
   'rustenburgMunicipalFishNote',
+  'mahikengMunicipalFishNote',
 ];
 
 const unresolvedStatuses = [
@@ -35,6 +36,7 @@ const unresolvedStatuses = [
   'eThekwini home aquarium fish: NOT CHECKED YET',
   'Inxuba Yethemba home aquarium fish: NOT CHECKED YET',
   'Rustenburg home aquarium fish: NOT CHECKED YET',
+  'Mahikeng home aquarium fish: NOT CHECKED YET',
 ];
 
 test('all municipal aquarium legal holds are defined and applied to fish profiles', () => {
@@ -82,6 +84,16 @@ test('George and Inxuba Yethemba commencement, definitions and permit uncertaint
 test('Rustenburg is held unresolved until the 2005 animal by-law text is obtained', () => {
   assert.ok(catalogue.includes('Gazette 6205') && catalogue.includes('6 September 2005'));
   assert.ok(legalExclusions.includes('Rustenburg home aquarium fish: NOT CHECKED YET'));
+});
+
+test('Mahikeng animal by-law fish classification and written-permission uncertainty are preserved', () => {
+  assert.ok(catalogue.includes('North West Provincial Gazette 6548'));
+  assert.ok(catalogue.includes('Local Authority Notice 464'));
+  assert.ok(catalogue.includes('Section 2 requires written municipal permission'));
+  assert.ok(catalogue.includes('fish are not expressly named'));
+  assert.ok(catalogue.includes('Animal Pound By-law'));
+  assert.ok(legalExclusions.includes('Mahikeng home aquarium fish: NOT CHECKED YET'));
+  assert.ok(legalExclusions.includes('Mahikeng Local Municipality (formerly Mafikeng)'));
 });
 
 test('the focused municipal legal regression suite is included in npm test', () => {
