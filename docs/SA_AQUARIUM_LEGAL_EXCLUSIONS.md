@@ -1514,3 +1514,32 @@ Sources:
 - Buffalo City official document folder, “Municipal Health By-Law”, published 31 July 2023: https://www.buffalocity.gov.za/folder.php?id=sSWeUsCZg.
 - Buffalo City Environmental Health By-law, Provincial Gazette 2459, 22 October 2010, sections 19, 24 and 86: https://www.saflii.org/za/gaz/ZAECPrGaz/2010/183.pdf.
 - FEDHASA notice linking the municipal 2023 by-law, 10 August 2023: https://fedhasa.co.za/buffalo-city-municipality-health-services-by-law/.
+
+## NEMBA List 10 / MLRA / Marine TOPS / CITES screen — marine crustacean batch 02 — 30 December 2026
+
+Ten new marine crustacean research candidates were checked before insertion into the catalogue:
+
+- *Clibanarius tricolor* — blue-legged hermit crab.
+- *Paguristes cadenati* — scarlet reef hermit crab.
+- *Ciliopagurus strigatus* — Halloween hermit crab.
+- *Mithraculus sculptus* — emerald crab.
+- *Lybia tessellata* — boxer crab.
+- *Stenorhynchus seticornis* — yellowline arrow crab.
+- *Neopetrolisthes maculatus* — anemone porcelain crab.
+- *Alpheus bellulus* — tiger pistol shrimp.
+- *Alpheus randalli* — Randall's pistol shrimp.
+- *Odontodactylus scyllarus* — peacock mantis shrimp.
+
+**NEMBA List 10:** no exact listed-taxon match among these ten accepted names or the aliases recorded in the catalogue. The List 10 marine invertebrate schedule includes 17 named taxa, including *Carcinus maenas*, *Fenneropenaeus indicus*, *Litopenaeus vannamei* and *Penaeus monodon*; none is an alias for these ten candidates.
+
+**NEMBA List 9:** this is the freshwater-invertebrate schedule and is not treated as a marine clearance. Existing List 9 restrictions for *Cherax destructor*, *Cherax quadricarinatus* and *Faxonius limosus* remain unchanged.
+
+**MLRA Annexure 9:** no candidate matches a named prohibited group. The rock-lobster entry is Family Palinuridae; it does not extend to all crustaceans. None of these ten candidates is a rock lobster.
+
+**Marine TOPS Notice 476/2017:** exact-name searches for all ten accepted names returned no match.
+
+**CITES:** exact-name searches found no candidate match in the current Appendices I, II and III valid from 5 March 2026. A CITES-hosted working document includes an annex reproducing a Florida state marine-life rule that lists some shrimp and crabs. That Florida rule is not a CITES listing and is not South African law; it was not used to exclude these candidates.
+
+**Important continuing legal hold:** Regulation 55(1) of the Marine Living Resources Act remains unresolved for private aquarium keeping of marine invertebrates. For all ten, home keeping remains **NOT CHECKED YET** pending written DFFE clarification. Import, collection, domestic sale/purchase, provincial movement, municipal rules and release are separate legal questions. Do not advise release into natural waters.
+
+Full species notes and references: `research/catalogue/marine-crustaceans-batch-02.md`.
