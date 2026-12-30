@@ -2236,3 +2236,13 @@ Catalogue entries 151–180 have undergone an initial Feeding evidence inventory
 - **Buffalo City / Greater East London home aquarium status remains NOT CHECKED YET.** Do not infer YES, NO or PERMIT NEEDED from the definitions. The next required evidence is the actual Aquarium By-law PN 93/2000, its amendments and territorial application, followed by comparison with the 2023 conflict-only repeal provision.
 - Full analysis and sources: docs/SA_AQUARIUM_LEGAL_EXCLUSIONS.md, “Buffalo City — 2023 Municipal Health Services By-law review”.
 - Primary Gazette: https://gpwonline.sharepoint.com/sites/gpw-web/Shared%20Documents/Provincial/2021-2024/4949%2010-07%20ECape.pdf. Verified transcription: https://getlawed.co.za/law/bylaws/buffalo-city-metropolitan-municipality-municipal-health-services-by-law-2017/.
+
+
+## Buffalo City PN 93/2000 — targeted public-source retrieval completed — 30 December 2026
+
+- Searched Buffalo City's official website, public indexed documents and available Eastern Cape Gazette repositories for the exact Aquarium By-law PN 93/2000, dated 3 April 2000.
+- The official municipal index confirms entry 10, “By-Law Relating to Aquarium”, PN 93/2000, territorial note Greater East London, with a tick meaning a copy is available. The actual by-law text was not located in the public search results; the index cannot substitute for the instrument.
+- The 2023 Municipal Health Services By-law section 11 repeals other by-laws only insofar as they conflict. Without PN 93/2000, its continuing force and any conflict cannot be determined.
+- **Home aquarium status remains NOT CHECKED YET.** No ban, permit requirement or exemption is inferred.
+- Next evidence step: request the complete PN 93/2000, amendments/repeal notices and current territorial application from Buffalo City. Official route: customercare@buffalocity.gov.za; Environmental Health Services East London 043 705 2901 / 2907; customer care 043 722 0660 / 086 111 3017.
+- Full retrieval record and source links: docs/SA_AQUARIUM_LEGAL_EXCLUSIONS.md, “Buffalo City PN 93/2000 — public-source retrieval attempt”.
