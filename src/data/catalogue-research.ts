@@ -2148,7 +2148,8 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
       'MLRA Regulation 55(1) remains a separate legal issue because the Act definition of fish includes marine molluscs. Home keeping/possession is NOT CHECKED YET pending written DFFE clarification for imported, retailer-sourced and captive-bred aquarium specimens. No collection, import, purchase, sale or transport permission is implied.'
     ],
     reviewedOn: '2026-12-30',
-    status: 'Research candidate — not verified for stocking advice',
+    status: 'Research candidate — not verified for stocking advice'
+  },
   {
     id: 'boraras-brigittae',
     commonName: 'Chili rasbora',
