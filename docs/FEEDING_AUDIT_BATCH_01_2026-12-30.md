@@ -7,13 +7,14 @@
 
 ## Findings
 
-The first 30 catalogue entries contain **20 connected species-specific diet/feeding summaries** and **10 entries with no species-specific Feeding notes found under their canonical inventory IDs**. The 19 connected summaries mostly describe natural diet and broad suitable food types. They do not, by themselves, establish all nine categories. These older `dietAndHealth` summaries were previously routed as Health text rather than Feeding content; the new app fallback now separates feeding sentences from health cautions, with live verification still pending. Adult/juvenile/fry frequency, breeding/recovery feeding, measured portions, food-size/preparation, nutritional rotation, and community feeding management remain incomplete or unverified for most of this group.
+The first 30 catalogue entries contain **20 connected species-specific diet/feeding summaries** and **10 entries with no species-specific Feeding notes found under their canonical inventory IDs**. The 20 connected summaries mostly describe natural diet and broad suitable food types. They do not, by themselves, establish all nine categories. These older `dietAndHealth` summaries were previously routed as Health text rather than Feeding content; the new app fallback now separates feeding sentences from health cautions, with live verification still pending. Adult/juvenile/fry frequency, breeding/recovery feeding, measured portions, food-size/preparation, nutritional rotation, and community feeding management remain incomplete or unverified for most of this group.
 
-### Existing feeding evidence located (19)
+### Existing feeding evidence located (20)
 
 | # | Fish | Current source evidence | Audit result / missing detail |
 |---:|---|---|---|
 | 1 | Giraffe cichlid — `nimbochromis-venustus` | Piscivore; accepts dead meaty foods such as prawns and fish flesh; live feeder fish are not necessary; avoid mammalian meat. | Natural diet and suitable foods present. Adult/juvenile/fry schedules, breeding/recovery diet, portions, food size/preparation and feeding management remain open. |
+| 2 | Banded archerfish — `toxotes-jaculatrix` | Surface-insect specialist; the existing species profile describes strongly insectivorous surface feeding. Species-specific aquarium diet breadth, vitamin needs and medication sensitivity remain unverified. | Natural feeding classification/adaptation present. Captive foods, frequency, portions, food preparation and feeding management remain open. |
 | 3 | Smallscale archerfish — `toxotes-microlepis` | FishBase-derived summary lists terrestrial insects, zooplankton, crustaceans and aquatic insect larvae. | Natural diet present; captive food acceptance, frequency, portions and delivery/access remain open. |
 | 4 | Spotted archerfish — `toxotes-chatareus` | Surface-feeding on insects and floating material; crustaceans and small fish also recorded. | Natural diet/feeding adaptation present; captive diet breadth, frequency, portions and management remain open. |
 | 5 | African banded barb — `enteromius-fasciolatus` | Omnivorous: small worms, crustaceans, insects and plant matter; feeds from plant surfaces. | Natural diet and broad suitable food types present; schedule, portions, size/preparation and variety need evidence. |
