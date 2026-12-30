@@ -1832,3 +1832,20 @@ The Municipal Health By-law:
 Sources:
 - Official Nelson Mandela Bay animal-keeping by-law, Provincial Gazette Extraordinary 2322, 24 March 2010, sections 1, 4 and 29: https://www.nelsonmandelabay.gov.za/datarepository/documents/qzRgT_Prevention%20of%20public%20nuisances%20and%20public%20nuisances%20arising%20from%20keeping%20animals%20Bay-Law%20-%20Public%20Health.pdf.
 - Official Nelson Mandela Bay Municipal Health By-law, same Gazette, sections 6–8: https://www.nelsonmandelabay.gov.za/datarepository/documents/fkYJ0_Municipal%20Health%20By-law%20-%20Public%20Health.pdf.
+
+
+### Mpumalanga — exotic crustaceans: statutory definition conflict isolated — 30 December 2026
+
+A direct recheck of the consolidated Mpumalanga Nature Conservation Act 10 of 1998 identifies a genuine drafting/interpretation conflict that prevents a safe home-keeping conclusion for exotic aquarium crustaceans.
+
+- Section 34 applies to a live “exotic animal” listed in Schedule 6. Schedule 6 expressly includes “all exotic species of crustacean”.
+- However, section 1 defines “exotic animal” as a live vertebrate, including birds and reptiles, but expressly excluding fish.
+- The same section defines “fish” broadly to include aquatic fauna generally, excluding mammals and birds, whether indigenous or exotic. On the ordinary breadth of that definition, aquatic crustaceans may fall within “fish”.
+- Section 35 applies to invertebrates listed in Schedule 7. Schedule 7 lists specified baboon spiders only; it does not list crustaceans.
+- The result is an apparent mismatch: Schedule 6 names all exotic crustaceans under section 34, but the section 1 definition of “exotic animal” excludes fish, while the Act's “fish” definition is broad enough to include aquatic crustaceans. Section 35/Schedule 7 does not independently resolve the issue.
+
+**Mpumalanga exotic aquarium crustaceans: NOT CHECKED YET.** Do not automatically apply section 34's permit requirement to shrimp/crayfish, and do not claim they are permit-free. Obtain a written interpretation from the Mpumalanga conservation authority on whether Schedule 6's crustacean entry is intended to be controlled by section 34 notwithstanding the definitions of “exotic animal” and “fish”, and whether any separate regulation or Gazette amendment addresses aquatic crustaceans. This is a statutory interpretation hold, not a finding that crustaceans are exempt.
+
+Primary legal text reviewed:
+- Mpumalanga Nature Conservation Act 10 of 1998, section 1 definitions, sections 34–35, Schedules 6–7: https://www.digbywells.com/legal_registers/2025/Imerys/registers/MNCA.htm.
+- Consolidated Act PDF and Schedule 6–7: https://media.lawlibrary.org.za/media/legislation/2717/source_file/b590f0461ff779ed/1998-10.pdf.
