@@ -230,7 +230,7 @@ A 2024 peer-reviewed study of the South African ornamental-fish trade reports th
 
 Source: Vezi, Downs and Zengeya (2024), “Ornamental fish in the South African pet shop trade: potential risk to natural aquatic ecosystems”, *Biological Invasions* 26, 3031–3047, published 19 June 2024: https://doi.org/10.1007/s10530-024-03349-8.
 - **KwaZulu-Natal:** rules cover bringing in or taking out live fish and putting fish into natural waters. These rules do not, by themselves, prove that keeping every aquarium fish at home is banned.
-- **Gauteng and North West:** the fish provisions regulate importing live fish, selling live freshwater fish and releasing fish into waters; they do not create a general home-possession permit for lawfully sourced aquarium fish. Gauteng section 83 separately requires a reasonable basis to believe fish were caught lawfully. **Mpumalanga:** sections 62–64 similarly regulate release, sale and import, while its possession provision addresses fish suspected of unlawful capture.
+- **Gauteng and North West (excluding the former Bophuthatswana area):** the fish provisions of Ordinance 12 of 1983 regulate importing live fish, selling live freshwater fish and releasing fish into waters; they do not create a general home-possession permit for lawfully sourced aquarium fish. Section 83 separately requires a reasonable basis to believe fish were caught lawfully. **Mpumalanga:** sections 62–64 similarly regulate release, sale and import, while its possession provision addresses fish suspected of unlawful capture.
 - **Western Cape:** buying, selling and moving some named live fish are restricted. Separate permit rules apply to certain protected local fish.
 - **Eastern Cape:** some named local fish need a permit to catch or keep. Separate rules also control moving, buying and selling certain fish.
 
@@ -308,7 +308,7 @@ The 856 active fish have now been compared against the complete 2026 CITES appen
 ### Provincial legislation consulted
 
 - Eastern Cape Environmental Conservation Act 13 of 2003 (Schedule 1 fish, sections 103, 108–110, Schedule 6): https://docs.eclegislature.gov.za/documents/provincial_acts/Eastern_Cape_Environmental_Conservation_Act.pdf
-- Gauteng / North West Nature Conservation Ordinance 12 of 1983 (fish provisions and Schedule 10): https://cer.org.za/wp-content/uploads/2016/03/12-83-Nature-Conservation-Ordinance.pdf
+- Gauteng / North West (excluding former Bophuthatswana) Nature Conservation Ordinance 12 of 1983 (fish provisions and Schedule 10): https://cer.org.za/wp-content/uploads/2016/03/12-83-Nature-Conservation-Ordinance.pdf
 - Mpumalanga Nature Conservation Act 10 of 1998 (fish provisions and Schedule 10): https://media.lawlibrary.org.za/media/legislation/2717/source_file/bb937bedfbf1d1a9/1998-10.pdf
 - Free State Nature Conservation Ordinance 8 of 1969 (sections 28–29 and Schedule 5): https://cer.org.za/wp-content/uploads/2016/03/8-of-1969-Nature-Conservation-Ordinance-Free-State.pdf
 - Limpopo Environmental Management Act 7 of 2003 (section 57 and Schedule 9): https://media.lawlibrary.org.za/media/legislation/3004/source_file/998a42d2e3154527/2003-7.pdf
@@ -329,7 +329,7 @@ The following Chapter 5/Chapter IX fisheries provisions are applied to freshwate
 
 - **KwaZulu-Natal:** section 139 requires prior Board approval before introducing fish into any waters. Section 151(1)(b) requires a permit to import live fish into or export live fish from the Province. Section 151(1)(c) separately controls the sale of trout. These provisions do not create a general permit requirement for ordinary home keeping of lawfully sourced freshwater aquarium fish.
 - **Mpumalanga:** sections 62–64 require permits to release live fish into waters, sell live freshwater fish and import live fish into the Province. Section 66 is a sourcing rule for fish that may have been caught unlawfully; it is not a blanket possession permit for aquarium fish. Ordinary home keeping of lawfully sourced fish is not prohibited by these provisions alone.
-- **North West:** sections 79–81 require permits to release live fish into waters, sell live freshwater fish and import live fish into the Province. Section 83 addresses fish received or possessed without a reasonable basis to believe they were caught lawfully. It does not create a general permit requirement for ordinary home keeping of lawfully sourced freshwater aquarium fish.
+- **North West (excluding the former Bophuthatswana area):** sections 79–81 of Ordinance 12 of 1983 require permits to release live fish into waters, sell live freshwater fish and import live fish into the Province. Section 83 addresses fish received or possessed without a reasonable basis to believe they were caught lawfully. It does not create a general permit requirement for ordinary home keeping of lawfully sourced freshwater aquarium fish. The Ordinance does not automatically apply in the former Bophuthatswana area; check the applicable local law there.
 
 The app now displays these activity-specific notes on fish profiles. They keep home possession separate from import, sale, release and lawful-source requirements.
 
@@ -380,7 +380,7 @@ These five canonical records remain active because the reviewed laws impose prov
 - Floating Watermoss — *Salvinia natans* — `salvinia-natans` — Eastern Cape section 110 / Schedule 6 permit required.
 - Cupped Salvinia — *Salvinia cucullata* — `salvinia-cucullata` — Eastern Cape section 110 / Schedule 6 permit required; the “Cupped Salvinia form” is an alias, not a second entry.
 - Oblong Salvinia — *Salvinia oblongifolia* — `salvinia-oblongifolia` — Eastern Cape section 110 / Schedule 6 permit required.
-- Giant Salvinia — *Salvinia molesta* — `salvinia-molesta` — Eastern Cape section 110 / Schedule 6, Gauteng, Mpumalanga, North West and Limpopo aquatic-growth schedules require provincial permits for listed activities.
+- Giant Salvinia — *Salvinia molesta* — `salvinia-molesta` — Eastern Cape section 110 / Schedule 6, Gauteng, Mpumalanga, North West (excluding the former Bophuthatswana area) and Limpopo aquatic-growth schedules require provincial permits for listed activities.
 
 The 2020 NEMBA schedule's scientific-name column lists *Salvinia minima* as Category 1b; its common-name column also uses the phrase “Salvinia species of the Family Salviniaceae”. The active provincial-only records are therefore not presented as permit-free: the national wording is flagged for written DFFE clarification. *Salvinia minima* itself remains excluded.
 
