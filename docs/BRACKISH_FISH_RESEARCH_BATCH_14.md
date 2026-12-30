@@ -39,7 +39,6 @@ Every batch identity has an image candidate record with a source URL, creator cr
 | `datnioides-campbelli` | Exact candidate — needs review | Torpido; CC BY-SA 3.0 | Existing small 300 × 440 px photograph retained provisionally. |
 | `datnioides-microlepis` | Exact candidate — needs review | Mattia Nocciola / Natural History Museum University of Pisa; CC BY-SA 4.0 | High-resolution museum photograph. |
 | `datnioides-undecimradiatus` | Exact candidate — needs review | BEDO (Thailand); CC BY-SA 4.0 | Exact file, 640 × 426 px; low-resolution candidate. |
-| `epinephelus-lanceolatus` | Exact candidate — needs review | Christo.j.brown; CC0 1.0 | Underwater Queensland grouper photograph. |
 | `megalops-atlanticus` | Exact candidate — needs review | Kris Mikael Krister; CC BY 3.0 | Underwater Atlantic Tarpon photograph. |
 | `omobranchus-zebra` | Lookalike — pending authorisation | Totti; CC BY-SA 4.0 | Photograph depicts *Omobranchus punctatus*, not *O. zebra*. Same-genus comparison only. |
 | `platycephalus-indicus` | Exact candidate — needs review | Hariprasad Shetty10; CC0 1.0 | High-resolution exact-taxon photograph. |
