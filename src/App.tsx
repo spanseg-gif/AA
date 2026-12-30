@@ -1078,16 +1078,15 @@ function App() {
                                           .filter(Boolean);
                                         const feedingSubcategoryFor = (value: string, sourceLabel = '') => {
                                           const text = (sourceLabel + ' ' + value).toLowerCase();
-                                          if (/fry|yolk sac|newly hatched|first foods|baby brine/.test(text)) return 'Fry feeding frequency';
+                                          if (/fry|yolk sac|newly hatched|first foods|baby brine/.test(text)) return 'Fry feeding frequency and first foods';
                                           if (/juvenile|subadult|growing young/.test(text)) return 'Juvenile feeding frequency';
                                           if (/adult.*feeding frequency|adult maintenance feeding schedule|adult feeding frequency|once daily|once per day|twice daily|feed per day|feeding per day/.test(text)) return 'Adult feeding frequency';
-                                          if (/portion|measured ration|ration size/.test(text)) return 'Portion sizes';
-                                          if (/underfeed|hollow belly|weight loss|thin(?:ner)?|poor growth|missed meals|body condition|signs of inadequate/.test(text)) return 'Signs of underfeeding';
-                                          if (/overfeed|bloating|excessive feeding|signs of excessive/.test(text)) return 'Signs of overfeeding';
-                                          if (/feeding access|community feeding|competition|outcompet|monopolis|shy|timid|dominant|species-specific.*caution|feeding difficulty|all fish feed|every fish|spread food/.test(text)) return 'Feeding access in community aquariums';
-                                          if (/leftover|uneaten|food removal|food waste/.test(text)) return 'Leftover food and removal';
-                                          if (/feeding behaviour|feeding location|delivery|feeding zone|feeding time|daytime|dusk|night|feeding duration/.test(text)) return 'Feeding behaviour and method';
-                                          return 'Suitable food types';
+                                          if (/breeding|conditioning diet|recovery feeding|post-spawning|parental care feeding/.test(text)) return 'Breeding and recovery feeding';
+                                          if (/portion|measured ration|ration size|underfeed|hollow belly|weight loss|thin(?:ner)?|poor growth|missed meals|body condition|signs of inadequate|overfeed|bloating|excessive feeding|signs of excessive/.test(text)) return 'Portion sizes and signs of underfeeding or overfeeding';
+                                          if (/food size|particle size|mouth gape|food preparation|soaking|chopping|softening|sinking food|floating food/.test(text)) return 'Food size and preparation';
+                                          if (/food variety|variety and rotation|nutritional balance|balanced diet|dietary variety|supplement/.test(text)) return 'Food variety and nutritional balance';
+                                          if (/feeding access|community feeding|competition|outcompet|monopolis|shy|timid|dominant|species-specific.*caution|feeding difficulty|all fish feed|every fish|spread food|leftover|uneaten|food removal|food waste|feeding behaviour|feeding location|delivery|feeding zone|feeding time|feeding duration|daytime|dusk|night|feeding method/.test(text)) return 'Feeding behaviour, timing, access and management';
+                                          return 'Natural diet and suitable foods';
                                         };
                                         const waterParameterLabel = (rawLabel: string) => {
                                           const label = rawLabel.toLowerCase();
@@ -1177,7 +1176,7 @@ function App() {
                                           if (categoryNumber === 6) {
                                             // A combined diet paragraph can contain several distinct kinds of
                                             // feeding guidance. Split it into readable statements first, then
-                                            // route each statement to one of the nine approved Feeding fields.
+                                            // route each statement to one of the nine approved Feeding categories.
                                             // An explicit field label is retained when it identifies a field;
                                             // broad labels such as "Diet and health" do not override the
                                             // sentence-level evidence.
@@ -1221,7 +1220,7 @@ function App() {
                                             return groups;
                                           }, [] as { label: string; entries: { key: string; value: string }[] }[]);
                                         const populatedFeedingGroups = categoryNumber === 6 ? groupEntries([...fields, ...noteEntries]) : [];
-                                        // Render all ten approved Feeding fields for every fish profile,
+                                        // Render all nine approved Feeding categories for every fish profile,
                                         // even when a field has not been researched yet. Empty fields remain
                                         // visible as template headings; only evidence-backed text is shown beneath them.
                                         const feedingGroups = categoryNumber === 6
