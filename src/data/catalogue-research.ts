@@ -1437,7 +1437,15 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = [
   subcategory: candidate.subcategory,
   waterTypes: candidate.waterTypes,
   summary: '',
-  caution: candidate.caution && /(EASTERN CAPE|NORTHERN CAPE|WESTERN CAPE|NEMBA)/i.test(candidate.caution) ? candidate.caution : '',
+  caution: [
+    candidate.caution && /(EASTERN CAPE|NORTHERN CAPE|WESTERN CAPE|NEMBA)/i.test(candidate.caution) ? candidate.caution : '',
+    candidate.scientificName === 'Cyprinus carpio' || /NORTHERN CAPE/i.test(candidate.caution || '')
+      ? ''
+      : 'NORTHERN CAPE — LIVE FISH POSSESSION PERMIT REQUIRED: Section 43(1) of the Northern Cape Nature Conservation Act 9 of 2009 requires a permit to possess, import, export or transport this live fish or spawn because it is not listed in Schedule 6. Section 41 separately requires a permit to release live fish into an aquatic system.',
+    candidate.scientificName === 'Tilapia sparrmanii'
+      ? 'NORTHERN CAPE — SECTION 44: a permit is also required to buy or sell live Banded Tilapia.'
+      : '',
+  ].filter(Boolean).join(' '),
   sourceUrl: '',
   aliases: candidate.aliases,
   imageUrl: candidate.imageUrl,
