@@ -14,7 +14,7 @@ export type CatalogueResearchCandidate = {
   summary?: string;
   caution?: string;
   sourceUrl?: string;
-  batch?: 1 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60 | 61;
+  batch?: 1 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60 | 61 | 62;
   aliases?: string[];
   references?: string[];
   researchNotes?: string[];
@@ -1621,7 +1621,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
     category: 'Crustaceans',
     subcategory: 'Other marine shrimp',
     waterTypes: ['Marine'],
-    aliases: ['Painted harlequin shrimp', 'Harlequin prawn'],
+    aliases: ['Painted harlequin shrimp', 'Harlequin prawn', 'Hymenocera elegans'],
     summary: 'Indo-Pacific ornamental shrimp with a highly specialised diet of sea stars; it is a predator, not a general reef scavenger.',
     caution: 'Do not add to a mixed reef or community tank without a sustainable, appropriate sea-star food source. It can kill its prey and quickly exhaust a limited supply; long-term feeding needs careful planning.',
     sourceUrl: 'https://www.marinespecies.org/aphia.php?id=210554&p=taxdetails',
@@ -1686,20 +1686,6 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'
 },
 {
-  id: 'dardanus-pedunculatus',
-  commonName: 'Anemone hermit crab',
-  scientificName: 'Dardanus pedunculatus',
-  category: 'Crustaceans',
-  subcategory: 'Hermit crabs',
-  waterTypes: ['Marine'],
-  aliases: ['Lumpy-handed hermit crab', 'Green-eyed anemone hermit crab'],
-  summary: 'Indo-Pacific hermit crab that carries sea anemones on its shell; recorded from the western Indian Ocean, including South Africa.',
-  caution: 'Anemone association is part of its natural history. It may eat anemones, snails and other animals; do not assume it is reef-safe or that any anemone can be used as a host.',
-  sourceUrl: 'https://doris.ffessm.fr/Especes/Dardanus-pedunculatus-Bernard-l-ermite-a-yeux-verts-3369',
-  batch: 61,
-  status: 'Research candidate — not verified for stocking advice'
-},
-{
   id: 'stenopus-scutellatus',
   commonName: 'Golden coral shrimp',
   scientificName: 'Stenopus scutellatus',
@@ -1713,6 +1699,92 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   batch: 61,
   status: 'Research candidate — not verified for stocking advice'
 },
+
+
+  {
+    id: 'calcinus-tibicen',
+    commonName: 'Orange-claw hermit crab',
+    scientificName: 'Calcinus tibicen',
+    category: 'Crustaceans',
+    subcategory: 'Hermit crabs',
+    waterTypes: ['Marine'],
+    aliases: ['Orange claw hermit crab', 'Orange-clawed hermit crab', 'Calcinus formosus', 'Calcinus sulcatus', 'Cancer tibicen', 'Pagurus sulcatus'],
+    summary: 'Western Atlantic reef hermit crab with orange antennae and claws; grazes microalgae, macroalgae and decomposing material.',
+    caution: 'Needs spare shells in several suitable sizes. It may fight other hermits for shells and can injure snails; do not assume all clean-up-crew hermits are harmless.',
+    sourceUrl: 'https://www.marinespecies.org/aphia.php?id=367457&p=taxdetails',
+    batch: 62,
+    status: 'Research candidate — not verified for stocking advice'
+  },
+  {
+    id: 'enoplometopus-daumi',
+    commonName: "Daum's reef lobster",
+    scientificName: 'Enoplometopus daumi',
+    category: 'Crustaceans',
+    subcategory: 'Reef lobsters',
+    waterTypes: ['Marine'],
+    aliases: ["Daum's reef lobster", 'Purple reef lobster'],
+    summary: 'Indo-Pacific reef lobster that shelters in rock cavities and is mainly active after dark; a documented marine-aquarium species.',
+    caution: 'Carnivorous and territorial. It may bother small invertebrates and needs a secure hiding place during moulting; copper-based medications are unsafe for crustaceans.',
+    sourceUrl: 'https://www.marinespecies.org/aphia.php?id=382833&p=taxdetails',
+    batch: 62,
+    status: 'Research candidate — not verified for stocking advice'
+  },
+  {
+    id: 'stenopus-pyrsonotus',
+    commonName: 'Ghost boxer shrimp',
+    scientificName: 'Stenopus pyrsonotus',
+    category: 'Crustaceans',
+    subcategory: 'Other marine shrimp',
+    waterTypes: ['Marine'],
+    aliases: ['Ghost boxing shrimp', 'Cave shrimp'],
+    summary: 'Shy Indo-West Pacific boxer shrimp with pale arms, usually found in deeper reef caves and rock crevices; occasionally encountered in the aquarium trade.',
+    caution: 'Can be aggressive toward other shrimp and small crustaceans, including hermits. Keep singly or as a confirmed compatible pair; provide secure cave shelter and do not assume it will tolerate cleaner shrimp.',
+    sourceUrl: 'https://www.marinespecies.org/aphia.php?id=210367&p=taxdetails',
+    batch: 62,
+    status: 'Research candidate — not verified for stocking advice'
+  },
+  {
+    id: 'stenopus-cyanoscelis',
+    commonName: 'Yellow-banded coral shrimp',
+    scientificName: 'Stenopus cyanoscelis',
+    category: 'Crustaceans',
+    subcategory: 'Other marine shrimp',
+    waterTypes: ['Marine'],
+    aliases: ['Blue-leg gold-banded coral shrimp', 'Yellow banded boxer shrimp'],
+    summary: 'Small, shy Indo-West Pacific boxer shrimp that shelters in caves and deeper rock crevices; occasionally seen in the aquarium trade.',
+    caution: 'Aquarium sources warn of aggression toward other ornamental shrimp and hermit crabs. Keep singly or in a genuine mated pair and provide meaty foods; do not mix casually with other shrimp.',
+    sourceUrl: 'https://www.marinespecies.org/aphia.php?id=210365&p=taxdetails',
+    batch: 62,
+    status: 'Research candidate — not verified for stocking advice'
+  },
+  {
+    id: 'lysmata-boggessi',
+    commonName: 'Florida peppermint shrimp',
+    scientificName: 'Lysmata boggessi',
+    category: 'Crustaceans',
+    subcategory: 'Peppermint shrimp',
+    waterTypes: ['Marine'],
+    aliases: ['Peppermint shrimp', 'Caribbean peppermint shrimp'],
+    summary: 'Western Atlantic peppermint shrimp and a major species in the ornamental trade; it is often confused with Lysmata wurdemanni and other similar shrimp.',
+    caution: 'A peer-reviewed market study found substantial species misidentification. Confirm identity before assigning care. Aiptasia consumption is reported but should not be guaranteed, and it does not replace normal feeding or fish quarantine.',
+    sourceUrl: 'https://www.marinespecies.org/aphia.php?id=421779&p=taxdetails',
+    batch: 62,
+    status: 'Research candidate — not verified for stocking advice'
+  },
+  {
+    id: 'lysmata-seticaudata',
+    commonName: 'Mediterranean cleaner shrimp',
+    scientificName: 'Lysmata seticaudata',
+    category: 'Crustaceans',
+    subcategory: 'Cleaner shrimp',
+    waterTypes: ['Marine'],
+    aliases: ['Monaco cleaner shrimp', 'Monaco shrimp', 'Mediterranean rock shrimp', 'Lysmata aberrans'],
+    summary: 'Mediterranean and eastern Atlantic cleaner shrimp that scavenges and is reported to consume Aiptasia; it has been captive-cultured for the ornamental trade.',
+    caution: 'Do not assume tropical cleaner-shrimp temperature requirements. Its Mediterranean origin means temperature suitability needs species-specific confirmation; captive production and availability vary, and Aiptasia control is not guaranteed.',
+    sourceUrl: 'https://www.marinespecies.org/aphia.php?id=107528&p=taxdetails',
+    batch: 62,
+    status: 'Research candidate — not verified for stocking advice'
+  },
 
 ];
 
@@ -2095,17 +2167,6 @@ const MARINE_CRUSTACEAN_RESEARCH_NOTES: Record<string, Pick<CatalogueResearchCan
       'Requires very large appropriately sized shells and substantial secure space. Exact long-term aquarium footprint and feeding ration need further review.'
     ]
   },
-  'dardanus-pedunculatus': {
-    reviewedOn: '2026-12-30',
-    references: ['https://doris.ffessm.fr/Especes/Dardanus-pedunculatus-Bernard-l-ermite-a-yeux-verts-3369', 'https://lifg.australian.museum/Group.html?groupId=LlDn6i6d', 'https://www.sealifebase.ca/FieldGuide/FieldGuideSummary.php?GenusName=Dardanus&SpeciesName=pedunculatus&pda=&sps=', 'https://www.tandfonline.com/doi/abs/10.1080/10236240009387094'],
-    researchNotes: [
-      'Accepted species with a western and central Indo-Pacific range extending from the southern Indian Ocean, including Mozambique and South Africa, to the Pacific.',
-      'Nocturnal hermit crab associated with shallow reefs, sand or mud and seagrass beds; it carries sea anemones on its shell.',
-      'The anemone relationship is not a simple one-way benefit: published work reports that hungry crabs may remove and eat anemones, including their own or a partner’s.',
-      'SeaLifeBase records observations of shell damage to giant clams in aquaria. Do not recommend it for reef systems containing vulnerable clams or small invertebrates.',
-      'Provide replacement shells; host-anemone choice, feeding frequency and long-term captive outcomes remain unresolved.'
-    ]
-  },
   'stenopus-scutellatus': {
     reviewedOn: '2026-12-30',
     references: ['https://doris.ffessm.fr/Especes/Stenopus-scutellatus-Crevette-doree-2929', 'https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=97297', 'https://reefs.com/meet-the-stenopus/'],
@@ -2115,6 +2176,95 @@ const MARINE_CRUSTACEAN_RESEARCH_NOTES: Record<string, Pick<CatalogueResearchCan
       'Acts as a cleaner shrimp, removing parasites and dead skin from small client fish. It usually hides in a crevice with its long antennae exposed and may live in pairs.',
       'Long-term captive-care evidence is limited. Do not apply Stenopus hispidus care parameters automatically.',
       'Exact diet beyond cleaning, group size, lifespan and breeding in home aquaria remain unresolved.'
+    ]
+  },
+
+  'calcinus-tibicen': {
+    reviewedOn: '2026-12-30',
+    references: [
+      'https://www.marinespecies.org/aphia.php?id=367457&p=taxdetails',
+      'https://caribbean-diving.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/nsr_taxon.php?id=6415',
+      'https://www.saltcorner.com/LMAM/ShowChapter.php?ChapterID=23',
+      'https://mexican-crabs.org/orange-claw-hermit-crab/'
+    ],
+    researchNotes: [
+      'WoRMS accepts Calcinus tibicen. Calcinus formosus, Calcinus sulcatus and Cancer tibicen are synonyms or older combinations and remain aliases, not separate records.',
+      'Naturalis describes an orange-clawed hermit crab up to about 3 cm, active by day on reefs and rocky places.',
+      'Saltcorner describes it grazing microalgae, macroalgae and decomposing material. It is not a guaranteed solution for every algae problem.',
+      'Provide spare shells in a range of sizes. Aquarium and field references describe shell selection and competition between hermits; monitor any snail or hermit injuries.'
+    ]
+  },
+  'enoplometopus-daumi': {
+    reviewedOn: '2026-12-30',
+    references: [
+      'https://www.marinespecies.org/aphia.php?id=382833&p=taxdetails',
+      'https://www.liveaquaria.com/products/daums-reef-lobster',
+      'https://www.st.nmfs.noaa.gov/nauplius/media/copepedia/taxa/T4011362/'
+    ],
+    researchNotes: [
+      'WoRMS, CAAB and NOAA COPEPEDIA accept Enoplometopus daumi as a marine reef lobster in Family Enoplometopidae, not the Annexure 9 rock-lobster family Palinuridae.',
+      'Aquarium accounts describe a nocturnal cave-dweller that searches live rock for food after dark and hides in a secure cave during moulting.',
+      'It is carnivorous and may bother small invertebrates. Compatibility with small shrimp and other crustaceans is limited; do not treat it as a peaceful clean-up animal.',
+      'Breeding in captivity is described as extremely difficult. It is sensitive to copper-based medications, which must not be used in a crustacean system.'
+    ]
+  },
+  'stenopus-pyrsonotus': {
+    reviewedOn: '2026-12-30',
+    references: [
+      'https://www.marinespecies.org/aphia.php?id=210367&p=taxdetails',
+      'https://www.saltcorner.com/AquariumLibrary/browsespecies.php?CritterID=2659',
+      'https://www.reefcleaners.org/ghost-cave-shrimp'
+    ],
+    researchNotes: [
+      'WoRMS accepts Stenopus pyrsonotus. It is also known as the ghost boxing shrimp or cave shrimp.',
+      'Saltcorner describes a shy Indo-West Pacific shrimp found in deeper reef caves and crevices and notes that it is only occasionally seen in the home aquarium trade.',
+      'It accepts meaty foods. Saltcorner suggests small pieces of clam, fish or shrimp flesh or live adult brine shrimp, but this is an aquarium-source recommendation rather than a fully validated feeding protocol.',
+      'It can be aggressive toward other shrimp and hermit crabs. Keep singly or as a confirmed mated pair; avoid mixing with cleaner shrimp and other ornamental crustaceans.'
+    ]
+  },
+  'stenopus-cyanoscelis': {
+    reviewedOn: '2026-12-30',
+    references: [
+      'https://www.marinespecies.org/aphia.php?id=210365&p=taxdetails',
+      'https://www.saltcorner.com/AquariumLibrary/browsespecies.php?CritterID=3760',
+      'https://www.liveaquaria.com/products/banded-coral-shrimp-yellow'
+    ],
+    researchNotes: [
+      'WoRMS accepts Stenopus cyanoscelis as a marine Indo-West Pacific species.',
+      'Saltcorner describes it as a small, shy cave-dweller from deeper reef environments and notes that it is only occasionally seen in the aquarium trade.',
+      'Aquarium sources report meaty foods and recommend keeping it singly or in a mated pair. It can be aggressive toward other shrimp and hermit crabs.',
+      'Do not assume the retailer label alone is enough for identification; compare the yellow-banded body and blue-leg markings with reliable species images.'
+    ]
+  },
+  'lysmata-boggessi': {
+    reviewedOn: '2026-12-30',
+    references: [
+      'https://www.marinespecies.org/aphia.php?id=421779&p=taxdetails',
+      'https://pmc.ncbi.nlm.nih.gov/articles/PMC5607919/',
+      'https://www.algaebarn.com/blog/invertebrates/shrimp/peppermint-shrimp-make-a-good-choice/',
+      'https://www.saltcorner.com/AquariumLibrary/browsespecies.php?CritterID=2586'
+    ],
+    researchNotes: [
+      'WoRMS accepts Lysmata boggessi. A peer-reviewed market study found it was the most heavily traded peppermint-shrimp species in the US market, often sold under the wrong species name.',
+      'The same study documents widespread misidentification among similar Lysmata species. Confirm identity from diagnostic characters; do not assume every shop-labelled peppermint shrimp is L. wurdemanni.',
+      'It scavenges and may consume Aiptasia. AlgaeBarn describes it eating pest anemones and leftover foods, but Aiptasia consumption varies and should not be guaranteed.',
+      'Saltcorner describes captive-bred specimens as available but says the species is rarely seen in the home aquarium trade; other sources describe it as widely traded. Availability therefore varies by market and supplier.',
+      'Provide suitable rock crevices and supplementary meaty foods when natural scavenging and pest-anemone food are insufficient.'
+    ]
+  },
+  'lysmata-seticaudata': {
+    reviewedOn: '2026-12-30',
+    references: [
+      'https://www.marinespecies.org/aphia.php?id=107528&p=taxdetails',
+      'https://www.orafarm.com/product/monaco-peppermint-shrimp/',
+      'https://www.rockncritters.co.uk/critters/giant-peppermint-shrimp/rnc-00599',
+      'https://www.st.nmfs.noaa.gov/nauplius/media/copepedia/taxa/T4005497/'
+    ],
+    researchNotes: [
+      'WoRMS and GBIF accept Lysmata seticaudata; Lysmata aberrans is a synonym and should not be a separate catalogue entry.',
+      'Mediterranean and eastern Atlantic cleaner shrimp that scavenges and may consume Aiptasia. ORA describes captive-cultured specimens and reported Aiptasia consumption, but its product page currently says it is not in production.',
+      'The species has a Mediterranean origin. Do not copy tropical cleaner-shrimp temperature values without species-specific evidence; exact preferred captive temperature and long-term tropical survival need further verification.',
+      'Cleaning behaviour does not replace quarantine or disease treatment. Feeding frequency, minimum group size and current captive-bred availability remain unresolved.'
     ]
   },
 
