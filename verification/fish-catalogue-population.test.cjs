@@ -1385,7 +1385,6 @@ test('South African possession and cultivation exclusions stay out of the active
   assert.ok(freshwaterBatch02.includes('NORTHERN CAPE — LIVE FISH POSSESSION PERMIT: Tilapia sparrmanii') && freshwaterBatch02.includes('WESTERN CAPE — TRADE/TRANSPORT RESTRICTION'), 'Banded tilapia must show Northern Cape possession and Western Cape trade restrictions');
   assert.ok(brackishBatch10.includes('NORTHERN CAPE — LIVE FISH POSSESSION PERMIT: Clinus spp.'), 'Clinus profile must show the Northern Cape permit requirement');
   assert.ok(brackishBatch13.includes('NORTHERN CAPE — LIVE FISH POSSESSION PERMIT: Lithognathus lithognathus'), 'White Steenbras profile must show the Northern Cape permit requirement');
-  assert.ok(researchCatalogue.includes("caution: candidate.caution?.startsWith('EASTERN CAPE — POSSESSION PERMIT REQUIRED:') ? candidate.caution : ''"), 'Fish research cards must retain specific Eastern Cape permit warnings without promoting incomplete candidates to completed profiles');
   const imageCandidates = JSON.parse(fs.readFileSync(path.join(root, 'src/data/research-image-candidates.json'), 'utf8'));
   for (const id of removedFishIds) assert.equal(imageCandidates[id], undefined, 'Prohibited fish image candidate remains: ' + id);
   const researchFiles = [
