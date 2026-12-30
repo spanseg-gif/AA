@@ -54,7 +54,7 @@ A Commons image is attached as a provisional exact-species identification image:
 - Naturalis collection specimen RMNH.MOL.142931.
 - Licence: CC0 1.0.
 - It shows a preserved shell, not a live animal. The record is marked `needs_review` pending a suitable live-specimen image.
-- Commons metadata uses Turbinidae; current WoRMS classification places *Tectus pyramis* in Tegulidae.
+- Commons specimen metadata uses Turbinidae/Trochidae; current WoRMS classification places *Tectus pyramis* in Tegulidae.
 
 ## Sources
 
@@ -64,7 +64,7 @@ A Commons image is attached as a provisional exact-species identification image:
 - Reeflex / Meerwasser-Lexikon — aquarium data and source-specific 100 L guidance: https://www.reeflex.net/tiere/3054_Tectus_pyramis.htm
 - Marubis — genus-level Tectus husbandry: https://www.marubis.de/wissen/tectus/
 - Australian Museum, Lizard Island Field Guide — identification and 8 cm size record: https://lifg.australian.museum/Group.html?groupId=VhkQacF1&hierarchyId=
-- Wikimedia Commons — exact-species Naturalis shell specimen, CC0: https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.MOL.142931_1_-_Tectus_pyramis_(Von_Born,_1778)_-_Turbinidae_-_Mollusc_shell.jpeg
+- Wikimedia Commons — exact-species Naturalis shell specimen, CC0: https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.MOL.142931_-_Tectus_pyramis_(Von_Born,_1778)_-_Turbinidae_-_Mollusc_shell.jpeg
 - DFFE — NEMBA 2020 Lists: https://www.dffe.gov.za/sites/default/files/legislations/nemba_invasivespecieslist_g43726gon1003.pdf
 - Marine Living Resources Regulations: https://www.dffe.gov.za/sites/default/files/legislations/mlra_regulations_gnr1111.pdf
 - Marine TOPS Notice 476/2017: https://www.gov.za/sites/default/files/gcis_document/201705/40875gon476.pdf

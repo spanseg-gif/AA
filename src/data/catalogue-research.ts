@@ -2211,7 +2211,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
       "https://www.reeflex.net/tiere/3054_Tectus_pyramis.htm",
       "https://www.marubis.de/wissen/tectus/",
       "https://lifg.australian.museum/Group.html?groupId=VhkQacF1&hierarchyId=",
-      "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.MOL.142931_1_-_Tectus_pyramis_(Von_Born,_1778)_-_Turbinidae_-_Mollusc_shell.jpeg",
+      "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.MOL.142931_-_Tectus_pyramis_(Von_Born,_1778)_-_Turbinidae_-_Mollusc_shell.jpeg",
       "https://www.dffe.gov.za/sites/default/files/legislations/nemba_invasivespecieslist_g43726gon1003.pdf",
       "https://www.dffe.gov.za/sites/default/files/legislations/mlra_regulations_gnr1111.pdf",
       "https://www.gov.za/sites/default/files/gcis_document/201705/40875gon476.pdf",
@@ -2230,13 +2230,13 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
       "Image candidate: exact-species Naturalis museum shell specimen RMNH.MOL.142931 on Wikimedia Commons, CC0 1.0. It is a preserved shell, not a live-animal photograph; image is marked needs_review until a suitable live specimen image is available. Commons metadata uses the family Turbinidae, while current WoRMS places Tectus pyramis in Tegulidae; preserve that taxonomy distinction."
     ],
     "reviewedOn": "2026-12-30",
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Naturalis_Biodiversity_Center_-_RMNH.MOL.142931_1_-_Tectus_pyramis_%28Von_Born%2C_1778%29_-_Turbinidae_-_Mollusc_shell.jpeg?width=900",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/85/Naturalis_Biodiversity_Center_-_RMNH.MOL.142931_-_Tectus_pyramis_%28Von_Born%2C_1778%29_-_Turbinidae_-_Mollusc_shell.jpeg",
     "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.MOL.142931_1_-_Tectus_pyramis_(Von_Born,_1778)_-_Turbinidae_-_Mollusc_shell.jpeg",
     "imageCredit": "Naturalis Biodiversity Center (Wikimedia Commons uploader: Hansmuller)",
     "imageLicense": "CC0 1.0",
     "imageStatus": "needs_review",
     "imageMatchType": "exact",
-    "imageNotes": "Exact-species preserved shell specimen, Naturalis collection RMNH.MOL.142931; this is not a live-animal photograph. The source metadata labels the family Turbinidae; current WoRMS classification places the species in Tegulidae. Retained as a provisional identification image pending a suitable live-specimen image.",
+    "imageNotes": "Exact-species preserved shell specimen with its Naturalis museum label, collection RMNH.MOL.142931; the label uses Trochus obeliscus, a recorded synonym of Tectus pyramis. This is not a live-animal photograph. The source metadata uses Turbinidae/Trochidae; current WoRMS classification places the species in Tegulidae. Retained as a provisional identification image pending a suitable live-specimen image.",
     "status": "Research candidate — not verified for stocking advice"
   }
 
