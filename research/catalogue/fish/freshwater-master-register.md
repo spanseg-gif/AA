@@ -255,3 +255,26 @@ Added to the canonical catalogue research read model as research candidates only
 Accepted names, synonyms and IDs were checked against the existing fish preview and research-candidate map. NEMBA 2020 List 7 and the operative 2007 freshwater TOPS list were checked; no exact or higher-taxon match was found. This is not blanket legal clearance. NEMBA Notice 2 has a timing condition for alien freshwater fish, and provincial sale, import, movement and release requirements remain separate. Home-possession status remains NOT CHECKED YET pending lawful provenance and province-specific review.
 
 Full research and legal screening: `research/catalogue/fish/freshwater-research-batch-88.md`.
+
+
+## Freshwater research batch 91 — reconciled 15-fish batch (31 December 2026)
+
+| Common name | Accepted scientific name | Canonical ID |
+|---|---|---|
+| Glowlight Danio | *Danio choprae* | `danio-choprae` |
+| Three-spot Gourami | *Trichopodus trichopterus* | `trichopodus-trichopterus` |
+| Bolivian Ram | *Mikrogeophagus altispinosus* | `mikrogeophagus-altispinosus` |
+| Cockatoo Cichlid | *Apistogramma cacatuoides* | `apistogramma-cacatuoides` |
+| Discus | *Symphysodon aequifasciatus* | `symphysodon-aequifasciatus` |
+| Yellow Lab Cichlid | *Labidochromis caeruleus* | `labidochromis-caeruleus` |
+| Electric Blue Hap | *Sciaenochromis fryeri* | `sciaenochromis-fryeri` |
+| Demasoni Cichlid | *Chindongo demasoni* | `chindongo-demasoni` |
+| Red Zebra Cichlid | *Maylandia estherae* | `maylandia-estherae` |
+| Masked Julie | *Julidochromis transcriptus* | `julidochromis-transcriptus` |
+| Multis Shell Dweller Cichlid | *Neolamprologus multifasciatus* | `neolamprologus-multifasciatus` |
+| Golden Wonder Killifish | *Aplocheilus lineatus* | `aplocheilus-lineatus` |
+| Odessa Barb | *Pethia padamya* | `pethia-padamya` |
+| Checkered Barb | *Oliotius oligolepis* | `oliotius-oligolepis` |
+| Red Wolf Fish | *Erythrinus erythrinus* | `erythrinus-erythrinus` |
+
+All 15 are Freshwater-only research candidates. Glowlight Danio was already registered on main and is retained; 14 additional identities complete the 15-item target. Croaking Gourami was held out because of the competing Batch 91 collision and unresolved locality-level taxonomic caveat. Green Neon Tetra remains in Batch 92. National schedule screening is recorded in the candidate file; absence from those schedules is not blanket legal clearance. Provincial rules, lawful provenance, CITES, import authorisations, care-profile completion and image review remain outstanding.
