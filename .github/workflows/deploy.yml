@@ -69,7 +69,7 @@ jobs:
     name: Verify published application
     runs-on: ubuntu-latest
     needs: deploy
-    timeout-minutes: 5
+    timeout-minutes: 10
     steps:
       - name: Check out source inventory
         uses: actions/checkout@v4
@@ -215,6 +215,47 @@ jobs:
               if (!profileText.includes(check.scientificName)) throw new Error('Scientific identity missing from rendered research profile: ' + check.name);
               if (!profileText.toLowerCase().includes('feeding')) throw new Error('Feeding section missing from rendered research profile: ' + check.name);
               console.log('PASS: Batch 17 detail page rendered the correct identity and research profile: ' + check.name + ' (' + check.scientificName + ').');
+            }
+
+            const batch18Details = [
+              { name: 'Sleepy Goby', scientificName: 'Psammogobius biocellatus', water: 'Fresh Water', brackishCompatible: true },
+              { name: 'Banded Lampeye', scientificName: 'Aplocheilichthys spilauchen', water: 'Brackish Water', brackishCompatible: false },
+              { name: 'Beady Pipefish', scientificName: 'Hippichthys penicillus', water: 'Fresh Water', brackishCompatible: true },
+              { name: 'Smallmouth Hardyhead', scientificName: 'Atherinosoma microstoma', water: 'Fresh Water', brackishCompatible: true },
+              { name: 'Black Bream', scientificName: 'Acanthopagrus butcheri', water: 'Brackish Water', brackishCompatible: false },
+              { name: 'Pacific Blue-eye', scientificName: 'Pseudomugil signifer', water: 'Fresh Water', brackishCompatible: true },
+              { name: 'Ocellated River Goby', scientificName: 'Awaous ocellaris', water: 'Fresh Water', brackishCompatible: true },
+              { name: 'Freshwater Mangrove Goby', scientificName: 'Mugilogobius notospilus', water: 'Fresh Water', brackishCompatible: true },
+              { name: 'Spangled Perch', scientificName: 'Leiopotherapon unicolor', water: 'Fresh Water', brackishCompatible: true },
+              { name: 'Congolli', scientificName: 'Pseudaphritis urvillii', water: 'Fresh Water', brackishCompatible: true },
+              { name: 'Australian Bass', scientificName: 'Percalates novemaculeatus', water: 'Fresh Water', brackishCompatible: true },
+              { name: 'Bullrout', scientificName: 'Notesthes robusta', water: 'Fresh Water', brackishCompatible: true },
+              { name: 'Flathead Gudgeon', scientificName: 'Philypnodon grandiceps', water: 'Fresh Water', brackishCompatible: true },
+              { name: 'Wrestling Halfbeak', scientificName: 'Dermogenys pusilla', water: 'Fresh Water', brackishCompatible: true },
+              { name: 'Flagfish', scientificName: 'Jordanella floridae', water: 'Fresh Water', brackishCompatible: true },
+            ];
+            for (const check of batch18Details) {
+              await page.goto('https://spanseg-gif.github.io/AA/', { waitUntil: 'domcontentloaded', timeout: 60000 });
+              await page.locator('.nav-item').filter({ hasText: check.water }).first().click();
+              await page.locator('.topbar-search').click();
+              const search = page.locator('.search-box input[placeholder^="Search all fish"]');
+              await search.fill(check.scientificName);
+              const row = page.locator('.organism-list-row').filter({ hasText: check.name }).first();
+              await row.waitFor({ state: 'visible', timeout: 20000 });
+              await row.click();
+              const profile = page.locator('.fish-research-profile');
+              await profile.waitFor({ state: 'visible', timeout: 20000 });
+              const profileText = await profile.innerText();
+              if (!profileText.includes(check.scientificName)) throw new Error('Batch 18 scientific identity missing from rendered profile: ' + check.name);
+              if (!profileText.toLowerCase().includes('feeding')) throw new Error('Batch 18 Feeding section missing from rendered profile: ' + check.name);
+              const compatibilityNote = page.locator('.fish-water-compatibility-note');
+              if (check.brackishCompatible) {
+                await compatibilityNote.waitFor({ state: 'visible', timeout: 10000 });
+                if (!(await compatibilityNote.innerText()).includes('Brackish-water compatible')) throw new Error('Brackish compatibility note missing for Freshwater-primary fish: ' + check.name);
+              } else if (await compatibilityNote.count()) {
+                throw new Error('Brackish-primary fish must not show a Freshwater compatibility note: ' + check.name);
+              }
+              console.log('PASS: Batch 18 rendered ' + check.name + ' (' + check.scientificName + ') in ' + check.water + ' with the expected compatibility note.');
             }
           } finally {
             await browser.close();
