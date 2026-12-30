@@ -1,7 +1,7 @@
 # South African provincial aquarium-law research — 30 December 2026
 
 **Project:** Aquarium Adventures  
-**Authorised implementation source:** \`spanseg-gif/AA\`, branch \`main\`  
+**Authorised implementation source:** `spanseg-gif/AA`, branch `main`  
 **Scope:** Aquarium fish, aquarium invertebrates and aquarium plants only.  
 **Purpose:** Record the provincial legal wording found, distinguish private possession from import, transport, sale and release, and identify the exact matters still requiring authenticated Gazette schedules or written authority interpretation.
 

@@ -2051,4 +2051,4 @@ Sources:
 
 ## Provincial aquarium-law research — 30 December 2026
 
-The province-by-province research record is maintained in \`research/legal/SA_PROVINCIAL_AQUARIUM_LEGAL_AUDIT_2026-12-30.md\`. It separates home keeping, import, transport, purchase, sale, donation/receipt, release and aquatic-plant controls for all nine provinces. It records unresolved Gazette lists and legal interpretation questions. It is not blanket species clearance. Affected species must remain **NOT CHECKED YET** until the relevant provincial schedule and activity are verified.
+The province-by-province research record is maintained in `research/legal/SA_PROVINCIAL_AQUARIUM_LEGAL_AUDIT_2026-12-30.md`. It separates home keeping, import, transport, purchase, sale, donation/receipt, release and aquatic-plant controls for all nine provinces. It records unresolved Gazette lists and legal interpretation questions. It is not blanket species clearance. Affected species must remain **NOT CHECKED YET** until the relevant provincial schedule and activity are verified.

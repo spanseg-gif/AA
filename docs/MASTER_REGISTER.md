@@ -1572,7 +1572,7 @@ The Beginner Tank guide under My Aquarium now distinguishes Freshwater, Brackish
 - No images were assigned or cleared; image verification remains a separate status.
 
 
-**Verification checkpoint — batch L449–L460:** workflow [#1881](https://github.com/spanseg-gif/AA/actions/runs/52243135707) passed regression tests, type-check, production build, GitHub Pages deployment, live inventory/alias/deployed-commit checks and Chromium rendering. Deployed commit: \`2da950feef8d6eaabd00ff92b5d663b2cd369078\`. Current pleco progress: **213 researched / 307 outstanding** out of 520 canonical pleco listings.
+**Verification checkpoint — batch L449–L460:** workflow [#1881](https://github.com/spanseg-gif/AA/actions/runs/52243135707) passed regression tests, type-check, production build, GitHub Pages deployment, live inventory/alias/deployed-commit checks and Chromium rendering. Deployed commit: `2da950feef8d6eaabd00ff92b5d663b2cd369078`. Current pleco progress: **213 researched / 307 outstanding** out of 520 canonical pleco listings.
 
 
 
@@ -2296,4 +2296,4 @@ Catalogue entries 151–180 have undergone an initial Feeding evidence inventory
 
 ### Provincial aquarium-law audit — 30 December 2026
 
-A nine-province legal research snapshot has been added at \`research/legal/SA_PROVINCIAL_AQUARIUM_LEGAL_AUDIT_2026-12-30.md\`. It separates possession from import, transport, buying, selling and release; records the Free State and Limpopo missing Gazette lists, the Mpumalanga crustacean definition conflict, the Northern Cape Schedule 5/section 43 interaction, and outstanding amendment/municipal checks. This is a research register, not legal clearance. Keep affected species at **NOT CHECKED YET** until the relevant species, schedule and activity are reconciled.
+A nine-province legal research snapshot has been added at `research/legal/SA_PROVINCIAL_AQUARIUM_LEGAL_AUDIT_2026-12-30.md`. It separates possession from import, transport, buying, selling and release; records the Free State and Limpopo missing Gazette lists, the Mpumalanga crustacean definition conflict, the Northern Cape Schedule 5/section 43 interaction, and outstanding amendment/municipal checks. This is a research register, not legal clearance. Keep affected species at **NOT CHECKED YET** until the relevant species, schedule and activity are reconciled.
