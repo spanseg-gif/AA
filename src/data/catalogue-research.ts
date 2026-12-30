@@ -2403,6 +2403,96 @@ const MARINE_CRUSTACEAN_RESEARCH_NOTES: Record<string, Pick<CatalogueResearchCan
     ]
   },
 
+  'gnathophyllum-americanum': {
+    reviewedOn: '2026-12-30',
+    references: [
+      'https://www.marinespecies.org/aphia.php?id=107607&p=taxdetails',
+      'https://www.saltcorner.com/AquariumLibrary/browsespecies.php?CritterID=2610',
+      'https://www.practicalfishkeeping.co.uk/features/lets-talk-about-marine-shrimp/',
+      'https://www.liveaquaria.com/products/bumble-bee-shrimp'
+    ],
+    researchNotes: [
+      'WoRMS accepts Gnathophyllum americanum as an extant marine shrimp. Saltcorner reports a small adult size around 2.5 cm; aquarium sources describe a wider circumtropical distribution.',
+      'In nature it is commonly associated with sea stars, urchins and sea cucumbers and feeds on their tube feet. It may injure echinoderms kept in the same aquarium.',
+      'Sources disagree about captive success and feeding: some warn that it is difficult and specialist, while aquarium accounts report that individuals can accept meaty foods such as clam, fish, shrimp, mysis and brine shrimp.',
+      'It is small and shy and can be eaten by larger fish. Do not promise that it will eliminate pest starfish, and do not automatically apply the specialist Harlequin shrimp diet.'
+    ]
+  },
+  'urocaridella-antonbruunii': {
+    reviewedOn: '2026-12-30',
+    references: [
+      'https://www.marinespecies.org/aphia.php?id=220201&p=taxdetails',
+      'https://www.qualitymarine.com/quality-marine/invertebrates/shrimps/urocaridella/bruuns-cleaning-partner-57516/',
+      'https://www.tropicalmarinecentre.com/de/downloads/files/instructions/The%20Next%20Wave%2060/NW_60_85_INSTRUCTION_WEB_V07.pdf'
+    ],
+    researchNotes: [
+      'WoRMS accepts Urocaridella antonbruunii. Periclimenes antonbruunii is a superseded combination and Leandrites longipes is a synonym; do not create separate entries.',
+      'Quality Marine sells it as Bruun’s Cleaner Shrimp and reports a size close to 1 inch. It is not commonly seen in the aquarium trade.',
+      'Aquarium sources describe an omnivorous diet including algae, detritus, small invertebrates and planktonic organisms. They also warn against copper-based medication in invertebrate systems.',
+      'Exact host association, minimum group size and species-specific long-term captive requirements remain uncertain. Do not copy care information from unrelated Urocaridella species.'
+    ]
+  },
+  'alpheus-armatus': {
+    reviewedOn: '2026-12-30',
+    references: [
+      'https://www.marinespecies.org/aphia.php?id=421729&p=taxdetails',
+      'https://www.saltcorner.com/AquariumLibrary/browsespecies.php?CritterID=2597',
+      'https://www.saltwaterfish.com/product-curly-que-pistol-shrimp-64710',
+      'https://www.tfhmagazine.com/articles/saltwater/pistol-shrimps-and-gobies-perfect-partners-full-article'
+    ],
+    researchNotes: [
+      'WoRMS accepts Alpheus armatus as a western Atlantic marine pistol shrimp. Specialist sources report an adult size around 4 cm and association with the curlycue anemone Bartholomea annulata.',
+      'It excavates in rubble and reef structure and produces loud snapping sounds with its enlarged claw. Provide stable rockwork and suitable rubble or sand for shelter.',
+      'Aquarium sources differ on goby pairing: some describe a possible goby partner, while others state that this species is not normally a goby symbiont and emphasise its anemone relationship. Do not promise a goby partnership.',
+      'It accepts meaty foods, but may be rarely available in the home aquarium trade. Its exact host-anemone and captive feeding requirements need confirmation for the individual.'
+    ]
+  },
+  'alpheus-soror': {
+    reviewedOn: '2026-12-30',
+    references: [
+      'https://www.st.nmfs.noaa.gov/nauplius/media/copepedia/taxa/T4133131/',
+      'https://www.saltcorner.com/AquariumLibrary/browsespecies.php?CritterID=2606',
+      'https://www.tfhmagazine.com/articles/saltwater/pistol-shrimps-and-gobies-perfect-partners-full-article',
+      'https://www.liveaquaria.com/products/bullseye-snapping-shrimp'
+    ],
+    researchNotes: [
+      'NOAA COPEPEDIA reports Alpheus soror as an accepted species. Aquarium references call it the bullseye or clown pistol shrimp and report an Indo-West Pacific distribution.',
+      'It lives in rubble-bottom caves and burrows. Unlike many pistol shrimps, it is generally not an obligate goby partner; some observations describe occasional or facultative goby associations.',
+      'It accepts meaty foods and scavenges, but can take small shrimp, snails or tube worms. Provide secure rockwork and a suitable burrow and monitor smaller invertebrates.',
+      'It is rarely available in the home aquarium trade. Do not assign a fixed group size or assume it will pair with an arbitrary goby.'
+    ]
+  },
+  'alpheus-immaculatus': {
+    reviewedOn: '2026-12-30',
+    references: [
+      'https://www.st.nmfs.noaa.gov/nauplius/media/copepedia/taxa/T4009877/',
+      'https://www.gbif.org/taxon/85LJZ',
+      'https://www.saltcorner.com/AquariumLibrary/browsespecies.php?CritterID=2601',
+      'https://doi.org/10.2307/1548488'
+    ],
+    researchNotes: [
+      'NOAA COPEPEDIA and Catalogue of Life recognise Alpheus immaculatus as an accepted marine species; it is also called the spotless snapping shrimp.',
+      'The original species work describes it as a sibling species of Alpheus armatus associated with the Caribbean sea anemone Bartholomea annulata. Keep the two scientific identities separate.',
+      'Saltcorner reports an adult size around 4 cm and says it is rarely available in the home aquarium trade. It hides in rubble by day and may be heard snapping at night.',
+      'Offer suitable meaty foods near its hiding place. Confirm host-anemone compatibility and do not assume a goby partnership or copy all A. armatus details.'
+    ]
+  },
+  'petrolisthes-galathinus': {
+    reviewedOn: '2026-12-30',
+    references: [
+      'https://www.marinespecies.org/aphia.php?id=421875&p=taxdetails',
+      'https://www.saltcorner.com/AquariumLibrary/browsespecies.php?CritterID=2715',
+      'https://www.liveaquaria.com/products/porcelain-crab',
+      'https://www.reefstockonline.co.uk/shop/critters/crabs/porcelain-crab-petrolisthes-galathinus/'
+    ],
+    researchNotes: [
+      'WoRMS accepts Petrolisthes galathinus as a western Atlantic marine porcelain crab. It is distinct from the anemone-associated Neopetrolisthes maculatus.',
+      'Saltcorner reports it from coastal reefs and in association with large barrel sponges, but states that it does not require an anemone host.',
+      'It is a suspension/filter feeder using feather-like mouthparts to collect plankton and particles from the water. Aquarium sources also report scavenging of small meaty foods.',
+      'Provide stable rockwork and places to hide, a steady supply of suitable suspended food and protection from predatory fish. Sources describe it as peaceful and reef-compatible, but it should not be treated as a conventional scavenger.'
+    ]
+  },
+
 };
 
 export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = [
