@@ -57,13 +57,13 @@ The following records are excluded from the active plant catalogue because the n
 - Pickerelweed — *Pontederia cordata* — `pontederia-cordata`
 - Delta Arrowhead — *Sagittaria platyphylla* — `sagittaria-platyphylla`
 - Water Fern — *Azolla filiculoides* — `azolla-filiculoides`
-- Feathered Mosquito Fern — *Azolla pinnata* — `azolla-pinnata`
 - Water Spangles — *Salvinia minima* — `salvinia-minima`
 
 ### Conservative taxonomic/legal holds
 
-These records are also withheld, but are **not individually asserted to be prohibited**. The Gazette lists particular *Azolla* taxa/subspecies and uses a broad Salvinaceae/Salvinia common-name description. The catalogue records do not resolve those identities precisely enough to publish them as legally cleared.
+These records are also withheld, but are **not individually asserted to be prohibited**. The Gazette lists particular *Azolla* taxa/subspecies and uses a broad Salvinaceae/Salvinia common-name description. The catalogue records do not resolve those identities precisely enough to publish them as legally cleared. The generic *Azolla pinnata* entry is also held because the Gazette specifies subsp. *asiatica*, which the catalogue record does not identify.
 
+- Feathered Mosquito Fern — *Azolla pinnata* — `azolla-pinnata`
 - Carolina Mosquito Fern — *Azolla caroliniana* — `azolla-caroliniana`
 - Mexican Mosquito Fern — *Azolla mexicana* — `azolla-mexicana`
 - Floating Watermoss — *Salvinia natans* — `salvinia-natans`
