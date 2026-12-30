@@ -1352,11 +1352,10 @@ test('South African possession and cultivation exclusions stay out of the active
     assert.ok(!catalogue.includes("'" + id + "':"), 'Protected fish alias remains in canonical catalogue: ' + id);
   }
   for (const [id, species] of [['amatolacypris-trevelyani','Amatolacypris trevelyani'],['sandelia-capensis','Sandelia capensis'],['sandelia-bainsii','Sandelia bainsii'],['galaxias-zebratus','Galaxias zebratus']]) {
-    assert.match(researchCatalogue, new RegExp('id: "' + id + '"[\\s\\S]{0,1200}caution: "EASTERN CAPE — POSSESSION PERMIT REQUIRED: ' + species.replace(/[.*+?^${}()|[\\]\\\\]/g, '\\\\  for (const id of removedFishIds) {
-    assert.ok(!register.includes('`' + id + '`'), 'Protected fish remains in canonical register: ' + id);
-    assert.ok(!catalogue.includes("'" + id + "':"), 'Protected fish alias remains in canonical catalogue: ' + id);
-  }
-')), 'Missing Eastern Cape permit note for ' + species);
+    const start = researchCatalogue.indexOf('id: "' + id + '"');
+    assert.ok(start >= 0, 'Missing permit-flagged research candidate: ' + species);
+    const record = researchCatalogue.slice(start, start + 1600);
+    assert.ok(record.includes('caution: "EASTERN CAPE — POSSESSION PERMIT REQUIRED: ' + species), 'Missing Eastern Cape permit note for ' + species);
   }
   const imageCandidates = JSON.parse(fs.readFileSync(path.join(root, 'src/data/research-image-candidates.json'), 'utf8'));
   for (const id of removedFishIds) assert.equal(imageCandidates[id], undefined, 'Prohibited fish image candidate remains: ' + id);
