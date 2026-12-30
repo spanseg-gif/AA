@@ -2217,3 +2217,11 @@ Catalogue entries 151–180 have undergone an initial Feeding evidence inventory
 - NEMBA List 9 (2020) exact-name screen found no match; current CITES Appendices found no exact name match. This does not establish private possession or import permission.
 - Home keeping, import, provincial and municipal requirements remain NOT CHECKED YET. Do not release the crayfish or aquarium water into natural waterways.
 - Full evidence: research/catalogue/freshwater-crustacean-review-01.md.
+
+## Legal audit correction — unlisted alien freshwater crayfish — 30 December 2026
+
+- Confirmed that Cherax destructor, Cherax quadricarinatus, Faxonius limosus (listed as Orconectes limosus) and Tarebia granifera are excluded from active aquarium candidates. For Category 1a/1b taxa, possession is exempted under the general 2020 table, but import, breeding, movement, trade/acquisition and release remain prohibited; the species-specific List 9 wording also prohibits catch-and-release for the named crayfish.
+- Reviewed the separate Cambarellus diminutus freshwater candidate. It is not named in NEMBA List 9 or List 10, but it is an alien invertebrate. NEMBA section 65 and 2020 Notice 2 mean unlisted status alone does not authorise import or other restricted activities. No qualifying exemption or permit evidence is present in AA records.
+- Removed Cambarellus diminutus from active research candidates and retained it in the legal hold register pending evidence of a section 65 permit or Notice 2 exemption.
+- Corrected the active invertebrate count to 63: 23 molluscs and 40 marine crustaceans. The separate freshwater crayfish is not included.
+- Evidence: DFFE 2020 Alien and Invasive Species Lists, Notice 1 and Notice 2; NEMBA section 65. Detailed correction in docs/SA_AQUARIUM_LEGAL_EXCLUSIONS.md and research/catalogue/marine-crustaceans-queue.md.
