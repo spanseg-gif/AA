@@ -2821,7 +2821,7 @@ const FRESHWATER_CRUSTACEAN_RESEARCH_NOTES: Record<string, Pick<CatalogueResearc
     ]
   }
 };
-export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = [...(CATALOGUE_RESEARCH_CANDIDATES_BASE.map(candidate => ({
+export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATALOGUE_RESEARCH_CANDIDATES_BASE.map<CatalogueResearchCandidate>(candidate => ({
   ...candidate,
   ...(CATALOGUE_DETAILED_PROFILES[candidate.id] || {}),
   ...(!candidate.imageUrl ? ((researchImageCandidates as Record<string, Partial<CatalogueResearchCandidate>>)[candidate.id] || {}) : {}),
@@ -2865,7 +2865,7 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = [...(
   status: candidate.status,
   batch: candidate.batch,
   waterTypeReviewBatch: candidate.waterTypeReviewBatch,
-}) : candidate),
+}) : candidate).concat(
   ...CORYDORAS_RESEARCH_ADDITIONS.map(candidate => ({ ...candidate, summary: '', caution: '', sourceUrl: '' })),
   {
     id: 'za-marine-trochus-maculatus',
@@ -3133,4 +3133,4 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = [...(
     return { ...candidate, caution: [existingCaution, citesInvertebrateNote, limpopoNote, freeStateNote, ekurhuleniMunicipalNote, easternWesternCapeInvertebrateNote, kwaZuluNatalInvertebrateNote, mpumalangaInvertebrateNote, gautengNorthWestInvertebrateNote, northernCapeInvertebrateNote, marineInvertebratePermitNote].filter(Boolean).join(' ') };
   }
   return candidate;
-}).filter(candidate => candidate.id !== 'cambarellus-diminutus')), ...FRESHWATER_FISH_RESEARCH_CANDIDATES_84];
+}).filter(candidate => candidate.id !== 'cambarellus-diminutus').concat(FRESHWATER_FISH_RESEARCH_CANDIDATES_84) as CatalogueResearchCandidate[];
