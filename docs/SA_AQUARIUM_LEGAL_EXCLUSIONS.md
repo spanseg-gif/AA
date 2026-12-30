@@ -1031,7 +1031,7 @@ This provincial captivity requirement applies to freshwater and marine non-domes
 
 ### Northern Cape aquatic plants
 
-Section 48 prohibits importing, exporting, transporting, possessing, placing in an aquatic system, cultivating, propagating, trading in or acquiring a noxious aquatic growth. The Act defines a noxious aquatic growth by reference to Schedule 6 and applicable Conservation of Agricultural Resources Act schedules. Exact-name searches of Schedule 6 found no entries for *Azolla*, *Egeria densa*, *Myriophyllum*, *Salvinia*, *Pistia stratiotes* or *Eichhornia*. This is not a complete clearance because the incorporated CARA schedules still require a separate comparison. Section 55 separately prohibits possession/trade of Schedule 6 invasive species, cultivation of invasive plants, and keeping/breeding invasive animals.
+Section 48 prohibits importing, exporting, transporting, possessing, placing in an aquatic system, cultivating, propagating, trading in or acquiring a noxious aquatic growth. The Act defines a noxious aquatic growth by reference to Schedule 6 and the applicable CARA schedules. Schedule 6 itself has no exact-name match for the aquatic plants checked; the incorporated CARA Table 3 cross-reference was subsequently checked and exact Category 1 matches were found. See the later Northern Cape CARA aquatic-plant correction below. Section 55 separately prohibits possession/trade of Schedule 6 invasive species, cultivation of invasive plants, and keeping/breeding invasive animals.
 
 ### Northern Cape summary for the app
 
@@ -1044,3 +1044,39 @@ Sources:
 - Northern Cape Nature Conservation Act 9 of 2009, current consolidated version checked 15 September 2025: https://media.lawlibrary.org.za/media/legislation/2656/source_file/dba9d6cdaf95a533/2009-9.pdf
 - Commencement information: https://bingo.ddyn.com/Portal/updates/documents/P06
 - CITES Secretariat, Appendices valid from 5 March 2026: https://cites.org/eng/app/appendices.php
+
+
+## Northern Cape CARA cross-reference correction — aquatic plants — 30 December 2026
+
+The previous Northern Cape section correctly noted that the Act's own Schedule 6 did not contain exact matches for the aquarium plants searched, but it left the CARA cross-reference unresolved. That was not sufficient to clear the plants. Section 1 defines a noxious aquatic growth to include species defined in applicable CARA schedules. CARA Regulation 15 Table 3 includes the following aquatic plants as Category 1 weeds:
+
+- *Azolla filiculoides*
+- *Egeria densa*
+- *Eichhornia crassipes* (now often treated under the accepted name *Pontederia crassipes*)
+- *Elodea canadensis*
+- *Myriophyllum aquaticum*
+- *Myriophyllum spicatum*
+- *Pistia stratiotes*
+- *Salvinia molesta* and other species of the family Salviniaceae, covering the aquarium-catalogue *Salvinia* species reviewed.
+
+Section 48 of the Northern Cape Nature Conservation Act 9 of 2009 prohibits importing, exporting, transporting, possessing, placing in an aquatic system, cultivating, propagating, trading in or acquiring any noxious aquatic growth. **These matched plants are PROHIBITED in the Northern Cape** for those activities. Section 48 itself does not state a routine permit exception; do not present these plants as lawful aquarium choices in the Province unless the Northern Cape authority confirms a specific written exemption.
+
+CARA Regulation 15A separately states that Category 1 plants may not occur on land or inland water surfaces except in biological control reserves, and prohibits establishing, planting, maintaining, multiplying, propagating, importing or selling Category 1 plants or their propagating material, subject to the stated exception/exemption process. The Northern Cape Act section 48 adds the explicit possession, transport, trade and acquisition restrictions for the listed noxious aquatic growths in that Province.
+
+The following source records are now explicitly flagged **PROHIBITED in the Northern Cape** and remain in legal review, excluded from public catalogue selectors:
+- Azolla filiculoides
+- Dense Waterweed (*Egeria densa*)
+- Water Hyacinth (*Eichhornia crassipes* / *Pontederia crassipes*)
+- Canadian Waterweed (*Elodea canadensis*)
+- Parrot's Feather (*Myriophyllum aquaticum*)
+- Eurasian Watermilfoil (*Myriophyllum spicatum*)
+- Water Lettuce (*Pistia stratiotes*)
+- All current *Salvinia* source records covered by the Salviniaceae entry.
+
+The Schedule 5 axolotl entry remains a pet-species exception for captivity under section 17(2), while import, transport and release permits remain required under sections 18(1) and 26(1). Note that the Schedule 5 text places its Order Urodela entry under a “Class: Reptilia” heading, although it explicitly names *Ambystoma mexicanum* and Urodela; the class heading appears taxonomically inconsistent and should not be used to disregard the species-specific listing.
+
+Sources:
+- Northern Cape Nature Conservation Act 9 of 2009, definition of noxious aquatic growth, sections 17, 18, 26, 48 and 55, Schedule 5: https://media.lawlibrary.org.za/media/legislation/2656/source_file/dba9d6cdaf95a533/2009-9.pdf
+- CARA Regulation 15, Table 3: https://www.acts.co.za/conservation-of-agricultural-resources-act-1983/r1048_table_3__declared_weeds
+- CARA Regulation 15A: https://source.acts.co.za/conservation-of-agricultural-resources-act-1983/r1048_15a__combating_of_categ.php
+- EWT current CARA overview: https://laws.ewt.org.za/legislation/land-legislation/cara/

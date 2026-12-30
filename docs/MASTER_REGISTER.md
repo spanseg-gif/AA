@@ -1968,3 +1968,12 @@ Catalogue entries 151–180 have undergone an initial Feeding evidence inventory
 - Added a Northern Cape permit warning to all Crustaceans and Snails and molluscs candidates in src/data/catalogue-research.ts. Existing marine MLRA Regulation 55(1) caution remains separate.
 - Northern Cape Schedule 6 exact-name check found no entries for Azolla, Egeria densa, Myriophyllum, Salvinia, Pistia stratiotes or Eichhornia; section 48 also incorporates applicable CARA schedules, which remain to be compared. No plant clearance claimed.
 - Full findings and source/version caveats are recorded in docs/SA_AQUARIUM_LEGAL_EXCLUSIONS.md, section “Northern Cape provincial legal audit”.
+
+
+## Northern Cape CARA aquatic-plant cross-reference — 30 December 2026
+
+- Corrected the earlier incomplete Northern Cape plant screen: section 48 incorporates applicable CARA schedules, not only Northern Cape Schedule 6. CARA Regulation 15 Table 3 Category 1 entries match *Azolla filiculoides*, *Egeria densa*, *Eichhornia crassipes* / *Pontederia crassipes*, *Elodea canadensis*, *Myriophyllum aquaticum*, *Myriophyllum spicatum*, *Pistia stratiotes*, and *Salvinia molesta* plus other Salviniaceae.
+- Northern Cape Act section 48 prohibits importing, exporting, transporting, possessing, placing in an aquatic system, cultivating, propagating, trading in or acquiring these noxious aquatic growths. They are **PROHIBITED in Northern Cape**, not permit-only candidates.
+- Added the Northern Cape section 48 prohibition to the corresponding plant source records, including all current Salvinia records covered by the Salviniaceae entry. The legal-hold status gate keeps them out of public catalogue selectors.
+- CARA Regulation 15A also restricts Category 1 plants nationally; do not overstate this as a universal urban home-possession ban outside Northern Cape. The exact provincial section 48 rule is the basis for the Northern Cape prohibition.
+- Full match list and source/version notes are in docs/SA_AQUARIUM_LEGAL_EXCLUSIONS.md, section “Northern Cape CARA cross-reference correction — aquatic plants”.

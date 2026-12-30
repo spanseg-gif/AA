@@ -1540,4 +1540,14 @@ test('South African possession and cultivation exclusions stay out of the active
   assert.ok(researchCatalogue.includes('const northernCapeInvertebrateNote = /NORTHERN CAPE/i.test(existingCaution)'), 'Northern Cape captivity permit note must be generated for aquarium invertebrates');
   assert.ok(researchCatalogue.includes('Section 17(1) requires a permit to keep a wild animal in captivity'), 'Northern Cape section 17 invertebrate captivity permit must be stated');
 
+  const northernCapeNoxiousPlantIds = ["azolla-filiculoides","egeria-densa","eichhornia-crassipes","elodea-canadensis","myriophyllum-aquaticum","myriophyllum-spicatum","pistia-stratiotes","salvinia-auriculata","salvinia-cucullata","salvinia-cucullata-var","salvinia-minima","salvinia-molesta","salvinia-natans","salvinia-oblongifolia","salvinia-rotundifolia"];
+  for (const id of northernCapeNoxiousPlantIds) {
+    const start = plantSource.indexOf('"id":"' + id + '"');
+    const end = plantSource.indexOf('),', start);
+    assert.ok(start >= 0 && end > start, 'Northern Cape noxious aquatic plant source record missing: ' + id);
+    const record = plantSource.slice(start, end);
+    assert.match(record, /NORTHERN CAPE — PROHIBITED/, 'Northern Cape section 48 prohibition missing: ' + id);
+    assert.match(record, /regulatoryFlag.*PROHIBITED/, 'Northern Cape prohibited plant must carry a legal-review flag: ' + id);
+  }
+
 });
