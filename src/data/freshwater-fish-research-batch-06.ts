@@ -58,7 +58,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_06: Record<string, Draft> = {
       'Conditional only with large, robust Lake Malawi species too large to swallow. Small fish and young cichlids are at risk.',
       'Maternal mouthbrooder. Reported brood up to about 120 eggs; female carries for around three weeks, then releases fry that accept Artemia nauplii. Avoid unnecessary disturbance of brooding females.',
       feed('Suitable prepared carnivore/cichlid foods and varied meaty foods such as prawns and appropriate fish/crustacean items; live feeder fish are unnecessary.', 'Feed appropriately sized meaty portions and observe complete consumption; avoid mammal or poultry meat.', 'Small tankmates may be eaten; ensure large tankmates do not monopolise food and that the fish can feed without dangerous conflict.', 'Released fry accept Artemia nauplii; exact daily frequency and grow-out schedule were not verified.'),
-      'Large predatory fish require high-capacity filtration and stable water. Avoid feeder fish as a disease route and do not keep with prey-sized livestock.',
+      'Large predatory fish require high-capacity filtration and stable water. Monitor bioload and water quality closely. Avoid feeder fish as a disease route and do not keep with prey-sized livestock.',
       'Specialist large-cichlid care only. Not a general community fish; verify a permanent adult-sized aquarium before acquisition.'
     )
   }),
