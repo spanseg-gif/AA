@@ -2950,5 +2950,95 @@
     "imageMatchType": "exact",
     "imageReviewedAt": "2026-12-29",
     "imageNotes": "Exact species match confirmed by the Aquarium Adventures project owner. GitHub file: /AA/images/catalogue/user-uploads/phenacogrammus-interruptus-20261229084238-7902e3be72.webp"
+  },
+  "clibanarius-tricolor": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/774999212/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/420432563",
+    "imageCredit": "(c) Robert Webster, some rights reserved (CC BY-SA)",
+    "imageLicense": "CC BY-SA (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-30",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Clibanarius tricolor. Photo licence code: cc-by-sa. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "paguristes-cadenati": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/728648373/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/397320540",
+    "imageCredit": "(c) John Matthew Erickson, some rights reserved (CC BY)",
+    "imageLicense": "CC BY (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-30",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Paguristes cadenati. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "ciliopagurus-strigatus": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/775271930/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/420563497",
+    "imageCredit": "(c) Thomas Irvine, some rights reserved (CC BY)",
+    "imageLicense": "CC BY (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-30",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Ciliopagurus strigatus. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "mithraculus-sculptus": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/777846419/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/421816659",
+    "imageCredit": "(c) Trevor Van Loon, some rights reserved (CC BY)",
+    "imageLicense": "CC BY (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-30",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Mithraculus sculptus. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "lybia-tessellata": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/779042240/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/422402688",
+    "imageCredit": "(c) Jay Paroline, some rights reserved (CC BY)",
+    "imageLicense": "CC BY (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-30",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Lybia tessellata. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "stenorhynchus-seticornis": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/776976025/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/421392969",
+    "imageCredit": "(c) Cos, some rights reserved (CC BY-SA)",
+    "imageLicense": "CC BY-SA (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-30",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Stenorhynchus seticornis. Photo licence code: cc-by-sa. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "neopetrolisthes-maculatus": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/771833342/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/418879787",
+    "imageCredit": "no rights reserved",
+    "imageLicense": "CC0 1.0",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-30",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Neopetrolisthes maculatus. Photo licence code: cc0. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "alpheus-bellulus": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/716526279/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/391065356",
+    "imageCredit": "(c) Ben Costamagna, some rights reserved (CC BY)",
+    "imageLicense": "CC BY (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-30",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Alpheus bellulus. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "alpheus-randalli": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/749923028/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/408016457",
+    "imageCredit": "(c) Paul Winthrop, some rights reserved (CC BY)",
+    "imageLicense": "CC BY (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-30",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Alpheus randalli. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "odontodactylus-scyllarus": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/779342896/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/422553820",
+    "imageCredit": "(c) 呂一起(Lyu yi-chi), some rights reserved (CC BY)",
+    "imageLicense": "CC BY (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-30",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Odontodactylus scyllarus. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
   }
 }

@@ -6,9 +6,9 @@
 
 ## Results
 
-- Catalogue research records scanned: 99
-- Records eligible for this pass: 22
-- New image candidates attached to the ID-keyed JSON registry: 0
+- Catalogue research records scanned: 109
+- Records eligible for this pass: 32
+- New image candidates attached to the ID-keyed JSON registry: 10
 - No licensed exact-taxon iNaturalist observation returned: 22
 - Commons exact-name image candidates attached for human review: 0
 - No matching reusable Commons image found: 22
