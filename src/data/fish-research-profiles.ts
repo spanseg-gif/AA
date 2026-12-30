@@ -1908,15 +1908,15 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
   },
   'hypancistrus-zebra': {
     ...createPendingFishResearchProfile('hypancistrus-zebra'),
-    reviewedOn: '2026-12-27',
+    reviewedOn: '2026-12-30',
     identification: 'Zebra Pleco — Hypancistrus zebra (Isbrücker & Nijssen, 1991), Loricariidae. The established trade identifier is L046; L098 is recorded as a variant/historical allocation in some L-number lists. Native to the Rio Xingu in Pará, Brazil. Keep the scientific identity and trade codes as separate searchable fields.',
-    southAfricaLegal: 'CITES Appendix II (current appendices valid from 5 March 2026). International trade is controlled, and the current CITES entry sets a zero export quota for wild specimens for commercial purposes. This does not by itself ban keeping a legally sourced Zebra Pleco at home in South Africa. Check CITES documents for any import or export and confirm South African national and provincial rules separately; those domestic rules have not yet been fully checked for this species.',
+    southAfricaLegal: 'CITES Appendix II, annotation A20 (Appendices valid from 5 March 2026). International trade is controlled; the current entry sets a zero export quota for wild specimens traded for commercial purposes. CITES does not by itself ban ordinary domestic home possession of a legally sourced Zebra Pleco. Check current CITES documents and South African import/export requirements before any cross-border movement. Provincial rules still need checking beyond the Limpopo warning now shown in this profile.',
     sources: [
       { label: 'AquariumDomain — Pleco L-number reference, Part 1', url: 'https://www.aquariumdomain.com/blogs/UnderstandingPlecoLNumbersReferenceListPart1.shtml' },
       { label: 'Glass & Gill — What Are L-Numbers?', url: 'https://www.glassandgill.co.za/blogs/plecos/what-are-l-numbers' },
       { label: 'Aquarist Atlas — Plecos', url: 'https://www.aquaristatlas.com/plecos/' },
       { label: 'AquaInfo — L-Numbers and LDA-numbers', url: 'https://aquainfo.nl/en/l-numbers-and-lda-numbers-the-explanation/' },
-      { label: 'CITES — Appendices I, II and III (valid from 5 March 2026)', url: 'https://cites.org/eng/app/appendices.php' }
+      { label: 'CITES — Appendices I, II and III (5 March 2026), annotation A20', url: 'https://cites.org/sites/default/files/eng/app/2026/E-Appendices-2026-03-05.pdf' }
     ]
   },
   'pleco-l018': {
