@@ -842,3 +842,12 @@ See `docs/GITHUB_MAIN_AUDIT_2026-12-20.md` for the verified GitHub inventory: 63
 - *Sturisomatichthys panamensis* water-type assignment corrected to Freshwater only after reviewing the accepted Catalog of Fishes habitat account and FishBase country-level salinity records against a broad global environment tag.
 - Profile module: `src/data/brackish-fish-research-batch-03.ts`. Deployment remains pending.
 
+
+
+## Marine mollusc intake — Batch 80 — 30 December 2026
+
+- Added one unique research candidate, Bumblebee Snail / Striped Engina (*Engina mendicaria*), under canonical ID `za-marine-engina-mendicaria`.
+- Accepted name and synonyms were reconciled to WoRMS; superseded combinations are retained as searchable aliases, not separate records. The older Buccinidae versus current Pisaniidae family placement conflict is disclosed.
+- Pre-add duplicate and prohibited-list screening was completed before insertion against the AA exclusion register, NEMBA 2020 List 10, MLRA Annexure 9, Marine TOPS Notice 476/2017 and CITES Appendices. No exact or applicable higher-taxon match was identified in the schedules reviewed; this is not blanket legal clearance.
+- Research status remains incomplete. The species is predatory/carnivorous and is not a reef-safe or general cleanup recommendation. Home keeping/possession remains **NOT CHECKED YET** pending DFFE clarification of MLRA Regulation 55(1).
+- Detailed record: `research/catalogue/invertebrates/marine-mollusc-batch-80.md`.
