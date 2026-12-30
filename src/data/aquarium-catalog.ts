@@ -230,10 +230,10 @@ const fishRegisterEntries = canonicalFishRegister.split(/\r?\n/).flatMap(line =>
 });
 // Historical batch notes and prior inventory snapshots elsewhere in the document
 // are not part of the active catalogue and must never be parsed as live entries.
-if (fishRegisterEntries.length !== 857
+if (fishRegisterEntries.length !== 856
   || new Set(fishRegisterEntries.map(entry => entry.id)).size !== 866
   || new Set(fishRegisterEntries.map(entry => entry.commonName)).size !== 866) {
-  throw new Error('Fish register inventory failed validation: expected 857 unique canonical fish listings and common names.');
+  throw new Error('Fish register inventory failed validation: expected 856 unique canonical fish listings and common names.');
 }
 
 // The GitHub fish register is the authoritative publication inventory.
@@ -275,7 +275,6 @@ const registeredFishAliasOverrides: Record<string, string[]> = {
   'guianacara-dacrya': ['Dacrya acara'],
   'aulonocranus-dewindti': ['Featherfin cichlid'],
   'pterophyllum-leopoldi': ['Roman Nose Angelfish', 'Plataxoides leopoldi'],
-  'sandelia-bainsii': ['Rocky kurper', 'Eastern Province rocky', 'Oos-kaapse kurper'],
   'pterophyllum-scalare': ['Angelfish', 'Common angelfish', 'Freshwater angelfish'],
   'cyphotilapia-gibberosa': ['Blue Zaire Frontosa', 'Tanganyika humphead'],
   'aulonocara-stuartgranti': ["Grant's peacock", 'Malawi peacock'],
