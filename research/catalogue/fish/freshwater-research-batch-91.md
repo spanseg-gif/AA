@@ -28,7 +28,7 @@ All 15 are Freshwater-only in this batch. Glowlight Danio was already present as
 
 ## Duplicate and identity reconciliation
 
-- The active canonical fish register contained 899 unique IDs before the 14 additional entries; the existing Glowlight Danio is included in the reconciled 15-item batch.
+- The active canonical fish register contained 900 unique IDs before the 14 additional entries; the existing Glowlight Danio is included in the reconciled 15-item batch.
 - All 14 additional IDs and accepted scientific names were checked against the active canonical register and current catalogue-research source before insertion; no exact identity or alias collision was found.
 - Two otherwise plausible freshwater candidates were deliberately not added because their identities were already present in the research read model: Dwarf Gourami (*Trichogaster lalius*) and Paradise Fish (*Macropodus opercularis*). Existing records are reused; no second candidate was created.
 - *Trichopodus trichopterus* colour forms (Blue, Opaline, Gold) remain one species.
@@ -85,9 +85,9 @@ Seriously Fish species profiles were used for the reported adult sizes, aquarium
 
 - Before the 14 additions: 899 unique canonical fish records.
 - Added: 14 new Freshwater-only research candidates alongside the existing Glowlight Danio record (15 items total in Batch 91).
-- After Batch 91: **913 unique canonical fish records**.
-- Freshwater assignments: **842**; Brackish assignments: **127**; Marine assignments: **103**.
-- Total overlapping water memberships: **1,072**.
+- After Batch 91: **914 unique canonical fish records**.
+- Freshwater assignments: **843**; Brackish assignments: **127**; Marine assignments: **103**.
+- Total overlapping water memberships: **1,073**.
 - No existing record was removed or reclassified by this batch.
 
 **Status:** Source integration and automated verification are pending. The batch must not be marked deployed or live-verified until regression tests, type-check/build, Pages publication, exact deployed-commit check and Chromium catalogue checks pass.
