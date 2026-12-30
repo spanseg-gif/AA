@@ -734,3 +734,36 @@ Regulation 14 requires a permit to import into the Province, sell alive or place
 - Aquatic plants remain covered by the separate section 29 and Schedule 5 review already recorded above. The current plant source contains four Azolla entries, Egeria densa, Myriophyllum spicatum, Pistia stratiotes and Salvinia auriculata. The Azolla entries remain held out because the Gazette taxonomy does not resolve the catalogue identities precisely; Egeria densa, Myriophyllum spicatum and Pistia stratiotes remain excluded as national legal holds; Salvinia auriculata remains visible only as a provincial permit-only plant with the Free State and Eastern Cape warnings.
 
 Sources: Free State Nature Conservation Ordinance 8 of 1969, section 28: https://laws.ewt.org.za/wp-content/uploads/2023/10/Free-State-Nature-Conservation-Ordinance-8-of-1969.pdf; Free State Nature Conservation Regulations, regulation 12 and regulation 14: https://invasives.org.za/wp-content/uploads/Ordinance-Free-State_Nature-Conservation-Regulations-1983.pdf; national NEMBA List 7 (2020), for comparison only: https://www.dffe.gov.za/sites/default/files/gazetted_notices/nemba_invasivespecieslist_g43726gon1003.pdf.
+
+
+## NEMBA List 10 — marine invertebrate candidate reconciliation — 30 December 2026
+
+The 2020 NEMBA List 10, “National List of Invasive Marine Invertebrate Species”, was checked against the 34 active aquarium invertebrate research candidates recorded above (24 molluscs and 10 crustaceans). The comparison included the marine snail and marine shrimp candidates, accepted scientific names and searchable aliases present in the current candidate source. **No exact listed-taxon match was found among those 34 candidates.** No candidate was removed or given a List 10 species restriction on the basis of this comparison.
+
+The 17 taxa named in List 10 are:
+
+- Pacific barnacle — *Balanus glandula* — Category 3.
+- Shell worm — *Boccardia proboscidea* — Category 1b.
+- European shore crab / Green crab — *Carcinus maenas* — Category 1b.
+- Sea vase / Ascidian — *Ciona intestinalis* — Category 3.
+- Japanese oyster / Pacific oyster — *Crassostrea gigas* — Category 2; the Gazette gives a limited aquaculture-facility exemption and separate exemptions for specified activities.
+- Disc lamp shell — *Discinisca tenuis* — Category 1b.
+- Black coral worm — *Dodecacerea fewkesi* — Category 1b.
+- Indian / White prawn — *Fenneropenaeus indicus* — Category 2 in all provinces except KwaZulu-Natal, where it is indigenous and not listed.
+- Estuarine tube-worm — *Ficopomatus enigmaticus* — Category 1b.
+- White shrimp / Whiteleg shrimp — *Litopenaeus vannamei* — Category 2; the Gazette specifies a limited exemption for existing permitted aquaculture facilities and a discharge-related exemption.
+- Feather-duster anemone / Plumose anemone — *Metridium senile* — Category 3.
+- Mediterranean mussel / Blue mussel — *Mytilus galloprovincialis* — Category 2; the Gazette specifies aquaculture and other limited activity exemptions.
+- European flat oyster — *Ostrea edulis* — Category 3.
+- Giant tiger prawn / Tiger prawn — *Penaeus monodon* — Category 2 outside KwaZulu-Natal, where it is indigenous and not listed; specified aquaculture and other activity exemptions apply.
+- Brooding sea anemone — *Sagartia ornata* — Category 3.
+- Pacific mussel — *Semimytilus algosus* — Category 1b.
+- Black sea-urchin — *Tetrapygus niger* — Category 1a.
+
+**Scope limitation:** this is a candidate-to-list comparison, not a clearance of all marine life or of every organism that may later be added. Corals, additional anemones, sea fans, sea pens, echinoderms and other marine invertebrate intake records not included in the 34-candidate set still require exact-identity screening before publication. The absence of a List 10 match does not clear a candidate under TOPS, CITES, other NEMBA schedules, provincial law, fisheries law, collection rules or municipal by-laws. The six marine shrimp candidates remain research candidates, not completed care profiles or stocking recommendations.
+
+**Application decision:** no List 10 restriction was found for the 34 currently reviewed candidates, so no new List 10 exclusion or species-specific warning was applied in the app. Retain their existing research-candidate status and all other legal/biosecurity checks. Re-run this comparison whenever the invertebrate candidate set changes.
+
+Sources:
+- Government Gazette 43726, 18 September 2020, NEMBA Alien and Invasive Species Lists, Notice 3, List 10, National List of Invasive Marine Invertebrate Species: https://www.dffe.gov.za/sites/default/files/legislations/nemba_invasivespecieslist_g43726gon1003.pdf#page=44
+- Searchable transcription of List 10, including the full category and exemption wording: https://api.acts.co.za/national-environmental-management-biodiversity-act-2004/n1003_list_10_national_list_of.php
