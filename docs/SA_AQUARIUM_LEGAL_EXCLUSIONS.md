@@ -1719,3 +1719,16 @@ One walking sea hare was screened before insertion: *Aplysia juliana* Quoy & Gai
 - **Care caution:** NIWA documents *Ulva* as food and a white defensive secretion for this species. Do not automatically apply purple-ink claims from other sea hare species. Aquarium-specific long-term husbandry and minimum tank size remain unverified.
 
 Full intake record: `research/catalogue/invertebrates/marine-mollusc-batch-68.md`.
+
+## Marine mollusc batch 69 — pre-add legal screen — 30 December 2026
+
+One lettuce sea slug was screened before insertion: *Elysia crispata* Mörch, 1863, including aliases *Tridachia crispata*, *Elysia clarki*, *Elysia (Tridachia) schrammi*, *Elysia (Elysiobranchus) verrilli* and *Elysia (Tridachia) crispata* var. *schiadura*.
+
+- **NEMBA List 10 (2020):** no exact accepted-name or recorded synonym match found in the official list of 17 named marine invertebrate taxa.
+- **MLRA Annexure 9:** no match among the listed hard corals, sea fans, sea pens, sand dollars, giant clams, abalone, rock lobsters, seahorses/pipefish, coelacanth and specified fish groups.
+- **Marine TOPS Notice 476/2017:** official Gazette PDF searched for the accepted name and aliases; no matching text found.
+- **CITES Appendices valid from 5 March 2026:** no exact-name listing was returned in the searches used. SeaLifeBase reports CITES status as **Not Evaluated**. Do not call this species CITES-cleared.
+- **Continuing legal hold:** MLRA Regulation 55(1) covers keeping/possessing invertebrate fish without a permit. Home keeping remains **NOT CHECKED YET** pending written DFFE clarification. Collection, import, trade, provincial movement and municipal rules remain separate.
+- **Care caution:** sacoglossan that feeds on suitable living macroalgae, not a guaranteed nuisance-hair-algae cleaner. Published sources report short captive lifespan and handling/shipping mortality. A 2026 laboratory rearing protocol is not proof of routine home-aquarium suitability.
+
+Full intake record: `research/catalogue/invertebrates/marine-mollusc-batch-69.md`.
