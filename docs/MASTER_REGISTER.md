@@ -2120,3 +2120,12 @@ Catalogue entries 151–180 have undergone an initial Feeding evidence inventory
 - **DFFE marine permit-route clarification (30 December 2026):** the DFFE recreational permit guide lists a Marine Aquarium permit, while the accessible eFishing menu (UAT copy) separately lists a permit to import marine ornamental fish. Neither page clarifies whether import authorisation also satisfies the Regulation 24(1)(a) home-keeping requirement. The 88 Marine-tagged profiles remain NOT YET CHECKED for ordinary home keeping pending DFFE confirmation.
 
 - **Marine aquarium collection cap clarification (30 December 2026):** the DFFE Recreational Permit User Guide states no more than 10 aquarium fish may be collected per day in total. Regulation 22(18) separately caps collection at five per species or the lower Annexure 7 bag limit. Both conditions are now shown in marine fish legal notes.
+
+## Marine shrimp research and legal reconciliation — 30 December 2026
+
+- Audited and enriched the six existing marine shrimp research candidates in place; no duplicate catalogue identities or new marine-crustacean rows were created in this pass.
+- Applied species-specific habitat, behaviour, diet, host-association, identification and compatibility cautions plus bottom-only source labels to the individual app entries.
+- Screened the six accepted names against NEMBA List 10, MLRA Annexure 9 and Marine TOPS Notice 476/2017. No exact prohibited-list match was found. The existing CITES crosswalk for the current 34 invertebrate candidates records no exact or applicable higher-taxon match.
+- Retained the MLRA Regulation 55(1) legal hold: ordinary home keeping remains NOT CHECKED YET pending DFFE clarification for imported, retail-sourced and captive-bred specimens.
+- Full evidence and unresolved fields: research/catalogue/marine-crustaceans-batch-01.md.
+- Next: pre-screen the remaining marine crustacean candidates (hermit crabs, other crabs, pistol shrimp and mantis shrimp) before adding any new catalogue identity.
