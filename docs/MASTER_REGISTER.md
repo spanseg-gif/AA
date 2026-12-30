@@ -2186,3 +2186,8 @@ Catalogue entries 151–180 have undergone an initial Feeding evidence inventory
 - Their legal status remains documented in the exclusion register for audit history. NEMBA possession exemptions for already-held specimens do not authorise import, acquisition, movement, breeding, sale or trade.
 - Updated the regression test so these four identities cannot re-enter the candidate catalogue without deliberate legal review.
 - Source: DFFE 2020 NEMBA List 9, Government Gazette 43726, pages 73–74.
+
+## DFFE marine ornamental import guidance — 30 December 2026
+
+- DFFE's current import and export guidance states that marine ornamental specimens intended for display in hobbyist or commercial aquaria require an import permit from Fisheries Management. CITES/TOPS permits are additional where applicable. This import requirement does not settle private home possession or domestic sale.
+- Official guidance: https://www.dffe.gov.za/fim_rightspermit_importsexports.
