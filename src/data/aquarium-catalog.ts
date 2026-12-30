@@ -255,7 +255,7 @@ const northernCapeNatureConservationActSource = {
 const freeStateFishRulesNotice = 'FREE STATE — Home keeping: NOT YET CHECKED against Regulation 12 of the Nature Conservation Regulations. If this exact fish is on the Department of Agriculture’s “Consolidated List for Freshwater Fish”, a permit is required to keep it in captivity, import it, sell it alive or release it. The original list was not located, and it has not been confirmed to be identical to current national NEMBA List 7. Section 28 separately requires a permit to import any live fish into the Province, sell live freshwater fish or release live fish into waters. Do not release aquarium fish.';
 const freeStateNatureConservationOrdinanceSource = {
   label: 'Free State Nature Conservation Ordinance 8 of 1969 — section 28',
-  url: 'https://www.ekurhuleni.gov.za/wp-content/uploads/2021/10/blaw_emm_publichealth.pdf',
+  url: 'https://laws.ewt.org.za/wp-content/uploads/2023/10/Free-State-Nature-Conservation-Ordinance-8-of-1969.pdf',
 };
 const freeStateNatureConservationRegulationsSource = {
   label: 'Free State Nature Conservation Regulations — regulation 12',
