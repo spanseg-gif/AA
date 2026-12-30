@@ -1922,7 +1922,7 @@ Catalogue entries 151–180 have undergone an initial Feeding evidence inventory
 
 - Confirmed Ambystoma mexicanum is listed in CITES Appendix II in the Appendices valid from 5 March 2026.
 - International import/export requires applicable CITES documents and any separate South African authorisation. CITES Appendix II alone does not create a blanket domestic home-possession ban.
-- The axolotl remains an audit candidate, not an active catalogue record. Home-keeping status remains NOT CHECKED YET pending provincial and municipal review; do not exclude it solely because a trade permit may be needed.
+- Axolotl remains an audit candidate, not an active catalogue record. Provincial home status is now reconciled: PERMIT NEEDED in Gauteng, Limpopo, Mpumalanga, Eastern Cape and Western Cape; YES under the Northern Cape Schedule 5 pet-species exception; NOT CHECKED YET in Free State, KwaZulu-Natal and North West. Ekurhuleni/Germiston municipal home status is NOT CHECKED YET. CITES Appendix II trade documentation remains separate.
 - Full notes are recorded in docs/SA_AQUARIUM_LEGAL_EXCLUSIONS.md, section “Axolotl — CITES Appendix II”.
 
 
@@ -1930,7 +1930,7 @@ Catalogue entries 151–180 have undergone an initial Feeding evidence inventory
 
 - Found the axolotl (*Ambystoma mexicanum*) expressly included in Limpopo Environmental Management Act 7 of 2003, Schedule 7, as an alien salamander under Order *Urodela*. Section 41(1)(a) requires a permit for acquiring, possessing, keeping, conveying, buying, selling, donating or receiving listed animals. Limpopo home keeping is therefore recorded as **PERMIT NEEDED**, subject to confirmation of later amendments and exemptions.
 - Gauteng Nature Conservation Ordinance 12 of 1983, section 44 and Schedule 6, includes exotic amphibians and requires a permit for import into the province and for listed keeping, possession, conveyance and trade activities. Gauteng axolotl home keeping is recorded as **PERMIT NEEDED**, subject to confirmation of later amendments and exemptions.
-- Axolotl remains an audit candidate, not an active catalogue record. CITES Appendix II international trade paperwork remains separate from provincial domestic possession rules. Other provinces remain NOT CHECKED YET.
+- Axolotl remains an audit candidate, not an active catalogue record. CITES Appendix II international trade paperwork remains separate from provincial domestic possession rules. The complete nine-province home-status matrix and Ekurhuleni municipal caveat are recorded in the axolotl section of docs/SA_AQUARIUM_LEGAL_EXCLUSIONS.md.
 - Full findings and source/version caveats are recorded in docs/SA_AQUARIUM_LEGAL_EXCLUSIONS.md, section “Provincial axolotl restrictions — Gauteng and Limpopo”.
 
 ## Legal audit continuation — Gauteng and Limpopo invertebrate schedule comparison — 30 December 2026
@@ -2006,3 +2006,11 @@ Catalogue entries 151–180 have undergone an initial Feeding evidence inventory
 - Section 96(3) restricts animals other than approved pets on erven in proclaimed townships; the by-law does not define “approved pet” or provide an aquarium-specific exemption. Section 117 may add premises approval/enclosure requirements.
 - Ekurhuleni / Germiston home keeping for aquarium fish, axolotl and non-domestic aquarium invertebrates remains **NOT CHECKED YET** pending written municipal clarification. This is not a confirmed ban. No temperature-based rule was found in the by-law text reviewed.
 - Added the municipal caution to all Snails and molluscs / Crustaceans research-candidate notes. Existing fish profiles already carry the Ekurhuleni-specific NOT CHECKED YET warning. Axolotl remains an audit candidate and must receive the same municipal note if added.
+
+
+## Axolotl nine-province home-status reconciliation — 30 December 2026
+
+- Replaced the earlier incomplete “other provinces not checked” statement with a nine-province matrix.
+- Home keeping: **PERMIT NEEDED** in Gauteng, Limpopo, Mpumalanga, Eastern Cape and Western Cape; **YES** under Northern Cape Schedule 5 pet-species exception; **NOT CHECKED YET** in Free State, KwaZulu-Natal and North West. Free State, KwaZulu-Natal and North West entry/import permits are separately recorded.
+- Ekurhuleni / Germiston municipal home keeping remains **NOT CHECKED YET** under the Public Health By-Law “approved pet” ambiguity. No temperature-based rule was found in the by-law text reviewed.
+- CITES Appendix II documentation remains a separate international trade requirement. Axolotl remains an audit candidate, not an active catalogue record.

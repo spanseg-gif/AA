@@ -266,14 +266,37 @@ Source: Vezi, Downs and Zengeya (2024), “Ornamental fish in the South African 
 - **Western Cape:** buying, selling and moving some named live fish are restricted. Separate permit rules apply to certain protected local fish.
 - **Eastern Cape:** some named local fish need a permit to catch or keep. Separate rules also control moving, buying and selling certain fish.
 
-### Axolotl
+### Axolotl — *Ambystoma mexicanum*
 
-- Axolotl — *Ambystoma mexicanum*:
-  - **Gauteng: PERMIT NEEDED** to keep one at home. Bringing it into Gauteng or moving it there is separately restricted; do not assume a keeping permit also allows transport.
-  - **Mpumalanga: PERMIT NEEDED** to keep one at home. Bringing it into Mpumalanga or moving it there is separately restricted; get written direction before doing so.
-  - **KwaZulu-Natal: PERMIT NEEDED** to bring one into the province. The import rule checked does not by itself prove that keeping one already lawfully there is banned.
-  - **Other provinces: NOT CHECKED YET.** Do not treat the lack of a confirmed rule as permission.
-  - CITES controls international trade. That does not by itself mean that keeping an axolotl already in South Africa is banned.
+The axolotl remains an audit candidate, not an active aquarium-catalogue record. It is not excluded merely because some provinces require permits.
+
+**Provincial home-keeping status:**
+- **Gauteng — PERMIT NEEDED.** Nature Conservation Ordinance 12 of 1983, section 44 and Schedule 6, includes exotic amphibians and requires a permit for keeping, possessing and the other listed activities.
+- **Limpopo — PERMIT NEEDED.** Limpopo Environmental Management Act 7 of 2003, section 41(1)(a) and Schedule 7, includes alien salamanders and requires a permit to acquire, possess, keep, convey, buy, sell, donate or receive them.
+- **Mpumalanga — PERMIT NEEDED.** Mpumalanga Nature Conservation Act 10 of 1998, section 34 and Schedule 6, includes all exotic newts and salamanders and requires a permit for keeping, possession and listed activities.
+- **Eastern Cape — PERMIT NEEDED.** Nature and Environmental Conservation Ordinance 19 of 1974, section 31, requires a permit to keep a non-domestic wild animal in captivity. The 2024 Eastern Cape Environmental Management Act was not shown as commenced in the consolidated material checked; verify any later commencement notice before relying on the older Ordinance.
+- **Western Cape — PERMIT NEEDED.** The same Ordinance 19 of 1974 section 31 captivity rule applies to non-domestic wild animals.
+- **Free State — NOT CHECKED YET for home keeping.** Section 16 requires a permit to import an exotic animal into the Province. The Schedule 4 checked for section 19 did not list axolotl or salamanders, so do not convert the entry permit into a home-keeping permit or assume home keeping is allowed.
+- **KwaZulu-Natal — NOT CHECKED YET for home keeping; PERMIT NEEDED to import.** Section 104A requires a permit to import exotic amphibians. Section 102 concerns protected indigenous amphibians and does not by itself settle home keeping of an exotic axolotl.
+- **North West — NOT CHECKED YET for home keeping; PERMIT NEEDED to import, convey or set free.** Nature Conservation Ordinance 12 of 1983, section 44(1)(a), requires a permit for those entry/movement activities. The axolotl was not found in the Schedule 6 exotic-animal list reviewed for the separate possession rule.
+- **Northern Cape — HOME KEEPING YES under the provincial Act.** Schedule 5 expressly lists the axolotl under Order Urodela as a pet species. Section 17(2) exempts pet species from the general captivity permit in section 17(1). A permit is still required to import, transport or release an exotic wild animal under section 18(1), and to import/export/transport under section 26(1). The Schedule 5 text places Order Urodela under a “Class: Reptilia” heading, which appears taxonomically inconsistent, but it explicitly names *Ambystoma mexicanum* and Urodela.
+
+**Municipal caution — Ekurhuleni / Germiston: NOT CHECKED YET.** The Public Health By-Law's definition of “pet” does not expressly include amphibians, and section 96(3) restricts animals other than approved pets on erven in proclaimed townships. The by-law does not define “approved pet” or provide an aquarium-specific exemption in the text reviewed. This is not a confirmed ban; written City clarification is required.
+
+**International trade:** *Ambystoma mexicanum* is listed in CITES Appendix II. Relevant international import/export requires CITES documentation and South African import authorisation. CITES Appendix II is not, by itself, a blanket domestic home-possession ban.
+
+**App decision:** keep axolotl as an audit candidate only. If it is added later, show the province-specific home status above, separate entry/transport/trade/release requirements, and the Ekurhuleni municipal NOT CHECKED YET warning. Do not present one province's status as applying throughout South Africa.
+
+Sources:
+- Limpopo Environmental Management Act 7 of 2003, section 41 and Schedule 7: https://media.lawlibrary.org.za/media/legislation/3004/source_file/dd415d28d0aa360b/2003-7.pdf
+- Gauteng Nature Conservation Ordinance 12 of 1983, section 44 and Schedule 6: https://laws.ewt.org.za/wp-content/uploads/2023/10/Gauteng_Nature_Conservation_Ordinance_12-of-1983.pdf
+- Mpumalanga Nature Conservation Act 10 of 1998, section 34 and Schedule 6: https://media.lawlibrary.org.za/media/legislation/2717/source_file/c34d382815a8285c/1998-10.pdf
+- Eastern Cape / Western Cape Nature and Environmental Conservation Ordinance 19 of 1974, section 31: https://faolex.fao.org/docs/pdf/saf93358.pdf
+- Free State Nature Conservation Ordinance 8 of 1969, section 16 and Schedule 4: https://laws.ewt.org.za/wp-content/uploads/2023/10/Free-State-Nature-Conservation-Ordinance-8-of-1969.pdf
+- KwaZulu-Natal Nature Conservation Ordinance 15 of 1974, section 104A: https://sahunters.co.za/wp-content/uploads/2023/02/KwaZuluNatal-Nature-Conservation-Ordinance-15-of-1974.pdf
+- North West Nature Conservation Ordinance 12 of 1983, section 44: https://laws.ewt.org.za/wp-content/uploads/2023/10/North-West_Nature_Conservation_Ordinanance-12-of-1983.pdf
+- Northern Cape Nature Conservation Act 9 of 2009, sections 17, 18 and 26, Schedule 5: https://media.lawlibrary.org.za/media/legislation/2656/source_file/dba9d6cdaf95a533/2009-9.pdf
+- CITES Secretariat, Appendices valid from 5 March 2026: https://cites.org/eng/app/appendices.php
 
 ### Important reminder
 
