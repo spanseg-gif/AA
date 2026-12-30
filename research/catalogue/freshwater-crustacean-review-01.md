@@ -25,7 +25,7 @@
 - **2020 Notice 2 exemption:** an alien species already in South Africa must have been legally introduced before the Notice commenced to use the existing-specimen exemption. A later import qualifies only if it passed a risk assessment, was authorised for import and was entered in SANBI's register of legally imported alien species. No evidence of either qualifying route or a section 65 permit is present in the AA records.
 - **CITES Appendices I, II and III:** no exact name match found.
 - **MLRA marine invertebrate permit rule:** not applied; this is a freshwater crayfish, not a marine invertebrate.
-- **Home keeping / acquisition:** PERMIT REQUIRED unless a qualifying Notice 2 exemption is documented for the specimen. Do not advise import, purchase, receipt, transfer, breeding or movement without the required permit/exemption evidence. Provincial and municipal rules remain separate checks.
+- Home keeping / acquisition: PERMIT REQUIRED unless a qualifying Notice 2 exemption is documented for the specimen. Do not advise import, purchase, receipt, transfer, breeding or movement without the required permit/exemption evidence. Provincial and municipal rules remain separate checks.
 - Never release the crayfish, offspring or aquarium water into natural waterways.
 
 References: GBIF; ITIS; US Fish and Wildlife Service; NEMBA List 9 (2020); Garnelio.
