@@ -2151,3 +2151,13 @@ Catalogue entries 151–180 have undergone an initial Feeding evidence inventory
 - Home keeping remains NOT CHECKED YET for all ten pending DFFE clarification of MLRA Regulation 55(1) for marine invertebrates.
 - Full notes and screening: research/catalogue/marine-crustaceans-batch-02.md; queue: research/catalogue/marine-crustaceans-queue.md.
 - Continue the full marine crustacean inventory audit; this batch does not exhaust the category.
+
+## Marine crustacean research batch 03 — 30 December 2026
+
+- Added ten further marine crustacean research candidates after duplicate, accepted-name, extant-status and South African legal screening: *Calcinus elegans*, *Enoplometopus debelius*, *Enoplometopus occidentalis*, *Lysmata grabhami*, *Lysmata kuekenthali*, *Ancylomenes pedersoni*, *Hymenocera picta*, *Rhynchocinetes durbanensis*, *Saron marmoratus* and *Stenopus tenuirostris*.
+- Applied species-specific notes to the individual catalogue entries, including shell competition, reef-lobster predation and territoriality, anemone-host dependence, starfish-specialist feeding, coral-polyp predation and species-complex/identification cautions.
+- Screened before insertion against NEMBA List 10, MLRA Annexure 9, Marine TOPS Notice 476/2017 and CITES Appendices valid from 5 March 2026; no exact South African prohibited-list or current CITES match was found.
+- *Stenopus zanzibaricus* was held outside the active catalogue because aquarium-trade identity can be confused with *Stenopus cf. zanzibaricus* and species-specific captive evidence is inconsistent.
+- Home keeping remains NOT CHECKED YET for all ten pending DFFE clarification of MLRA Regulation 55(1) for marine invertebrates. Provincial/municipal and import/collection/trade checks remain separate.
+- Full evidence: research/catalogue/marine-crustaceans-batch-03.md; queue: research/catalogue/marine-crustaceans-queue.md.
+- The marine crustacean research queue now contains 26 active entries across three passes. Continue the remaining category audit; this is not a completed crustacean inventory.
