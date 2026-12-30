@@ -42,15 +42,15 @@ const entries = [...canonicalRegister.matchAll(entryPattern)].map(match => ({
 test('fish register contains 856 unique canonical listings', () => {
   assert.equal(entries.length, 856);
   assert.equal(new Set(entries.map(entry => entry.id)).size, 856);
-  assert.equal(new Set(entries.map(entry => entry.name)).size, 857);
-  assert.ok(catalogue.includes('fishRegisterEntries.length !== 857') && catalogue.includes('expected 857 unique canonical fish listings'), 'Runtime inventory validation must use the same canonical count as the register');
+  assert.equal(new Set(entries.map(entry => entry.name)).size, 856);
+  assert.ok(catalogue.includes('fishRegisterEntries.length !== 856') && catalogue.includes('expected 856 unique canonical fish listings'), 'Runtime inventory validation must use the same canonical count as the register');
 });
 
 
 
 test('public fish profiles hide internal research completion labels and show current inventory progress', () => {
   assert.doesNotMatch(app, /RESEARCH INCOMPLETE · OPEN ITEMS SHOWN|RESEARCHED DRAFT · REVIEW STILL OPEN/);
-  assert.match(app, /857 unique listings across 42 populated groups/);
+  assert.match(app, /856 unique listings across 42 populated groups/);
   assert.match(app, /Freshwater has 815 assignments, Brackish has 126 habitat tags but only 41 Brackish-primary fish in its directory, and Marine has 73 assignments/);
 });
 
@@ -1307,8 +1307,8 @@ test('all attributed fish image candidates are included in the catalogue review 
   }
   const brackish = entries.filter(entry => entry.water.split(', ').includes('Brackish'));
   const brackishCandidates = matched.filter(([id]) => brackish.some(entry => entry.id === id));
-  assert.equal(brackish.length, 111, 'Brackish fish inventory must match the active canonical register');
-  assert.equal(brackishCandidates.length, 68, 'Brackish image candidates must include the previous 68 plus 6 new batch 14 brackish candidates');
+  assert.equal(brackish.length, 126, 'Brackish fish inventory must match the active canonical register');
+  assert.equal(brackishCandidates.length, 68, 'Brackish image candidates must exclude legally removed fish and include only active brackish records');
   const firstBrackishPhotoBatch = ['brachygobius-doriae','gobioides-broussonnetii','monodactylus-sebae','scatophagus-argus','dichotomyctere-nigroviridis','monodactylus-argenteus','scatophagus-tetracanthus','zenarchopterus-dunckeri','lucania-parva','fundulus-heteroclitus','cyprinodon-variegatus','fundulus-grandis','terapon-jarbua'];
   for (const id of firstBrackishPhotoBatch) {
     const entry = brackish.find(item => item.id === id);
