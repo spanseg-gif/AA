@@ -137,7 +137,7 @@ The historical flags need careful legal interpretation:
 
 - *Hypostomus* species appeared in the proposed 2018 GN 115 amendment. The High Court declared GN 115 invalid and of no force in *Federation of South African Fly Fisheries v Minister of Environmental Affairs* [2021] ZAGPPHC 575. The current 2020 NEMBA List 7 does not include *Hypostomus*. Do not treat the SANBI “was listed” flag as proof of a past operative prohibition.
 - *Pseudorinelepis* species and *Jordanella floridae* appeared in the 2016 prohibited freshwater-fish list. The 2020 NEMBA lists expressly replaced and repealed the 2016 lists and do not include either taxon. Do not apply the 2016 prohibition as a current national NEMBA rule.
-- A full match against all exact species and genus-level entries in current 2020 List 7 still identifies only Common Carp among the 871 active AA fish. The 15 marine Batch 01 additions were separately checked and produced no List 7 match. The historical entries above are not current List 7 matches. Provincial and municipal restrictions remain separate.
+- A full match against all exact species and genus-level entries in current 2020 List 7 still identifies only Common Carp among the 886 active AA fish. The 15 marine Batch 01 additions were separately checked and produced no List 7 match. The historical entries above are not current List 7 matches. Provincial and municipal restrictions remain separate.
 
 Sources: SANBI/CIB 2026 alien-taxa dataset https://zenodo.org/records/20201087; 2016 NEMBA lists https://cisp.cachefly.net/assets/articles/attachments/62840_40166_gon864.pdf; 2018 proposed GN 115 https://www.gov.za/sites/default/files/gcis_document/201802/41445gon115.pdf; High Court judgment https://cer.org.za/virtual-library/judgments/high-courts/federation-of-south-african-fly-fisheries-v-minister-of-environmental-affairs-10-september-2021; operative 2020 NEMBA lists https://www.dffe.gov.za/sites/default/files/legislations/nemba_invasivespecieslist_g43726gon1003.pdf.
 
@@ -334,7 +334,7 @@ These sources must be used in the full catalogue cross-check. They have differen
 
 ### Full comparison still required
 
-The 871 active fish have now been compared against the complete 2026 CITES appendices and the operative 2020 NEMBA List 7. The SANBI/CIB 2026 alien-taxa comparison covers the original 856 fish only; the 15 marine Batch 01 additions have not yet been screened against that biodiversity dataset. The SANBI dataset is a biodiversity screening source, not a legal instrument, and its authors caution that taxa in captivity or cultivation are not comprehensively covered. The current 2026 CITES comparison is now complete for the 871 active fish, 34 non-fish invertebrate candidates, 340 freshwater/brackish plant records, four marine macroalgae records and the Axolotl audit candidate. Corals and other marine invertebrates not present in the current candidate source have not been screened and must be checked before any future addition. The SANBI/CIB 2026 alien-taxa dataset comparison remains open for non-fish organisms; only the original 856 fish have been compared against that dataset; the 15 new marine fish remain NOT YET CHECKED against SANBI. Every provincial schedule and later Gazette notice has also not yet been completed. Until those checks are done, do not mark the full catalogue legally cleared.
+The 886 active fish have now been compared against the complete 2026 CITES appendices and the operative 2020 NEMBA List 7. The SANBI/CIB 2026 alien-taxa comparison covers the original 856 fish only; the 15 marine Batch 01 additions have not yet been screened against that biodiversity dataset. The SANBI dataset is a biodiversity screening source, not a legal instrument, and its authors caution that taxa in captivity or cultivation are not comprehensively covered. The current 2026 CITES comparison is now complete for the 886 active fish, 34 non-fish invertebrate candidates, 340 freshwater/brackish plant records, four marine macroalgae records and the Axolotl audit candidate. Corals and other marine invertebrates not present in the current candidate source have not been screened and must be checked before any future addition. The SANBI/CIB 2026 alien-taxa dataset comparison remains open for non-fish organisms; only the original 856 fish have been compared against that dataset; the 30 marine fish additions remain NOT YET CHECKED against SANBI. Every provincial schedule and later Gazette notice has also not yet been completed. Until those checks are done, do not mark the full catalogue legally cleared.
 
 ## Sources checked
 
@@ -421,7 +421,7 @@ The Eastern Cape Environmental Conservation Act 13 of 2003, Chapter 11, applies 
 - **Moving endangered or protected fish:** section 109(b) requires a permit to import or export, or transport within the Province, any endangered or protected fish.
 - **Home keeping:** sections 101, 108 and 109 regulate release, trade and movement; they do not create a general permit requirement for simply keeping every aquarium fish at home. Section 103(a) is different: it requires a permit to catch or possess a Schedule 1 endangered fish. Four active AA fish match Schedule 1 and have individual warnings below.
 
-The Act’s definition of “endangered wild animal” includes certain fish designated as endangered, specially protected wild animals or specially protected game under corresponding laws in other South African provinces. Its definition of “protected wild animal” recognises certain protected wild animal, protected game or game designations from other provinces. This means additional fish may trigger section 103(a) or 109(b) in the Eastern Cape. The four Schedule 1 matches below are confirmed matches, not a complete cross-province clearance; the other provincial schedules still need to be reconciled against all 871 fish. The app displays this conditional Eastern Cape activity note on freshwater fish profiles. It does not label every freshwater fish as exotic or assume that the trade permit applies to indigenous fish.
+The Act’s definition of “endangered wild animal” includes certain fish designated as endangered, specially protected wild animals or specially protected game under corresponding laws in other South African provinces. Its definition of “protected wild animal” recognises certain protected wild animal, protected game or game designations from other provinces. This means additional fish may trigger section 103(a) or 109(b) in the Eastern Cape. The four Schedule 1 matches below are confirmed matches, not a complete cross-province clearance; the other provincial schedules still need to be reconciled against all 886 fish. The app displays this conditional Eastern Cape activity note on freshwater fish profiles. It does not label every freshwater fish as exotic or assume that the trade permit applies to indigenous fish.
 
 Source: Eastern Cape Environmental Conservation Act 13 of 2003, definitions of “fish”, “aquatic fauna” and “inland waters”; sections 101, 103, 108–109 and Schedule 1: https://docs.eclegislature.gov.za/documents/provincial_acts/Eastern_Cape_Environmental_Conservation_Act.pdf.
 
@@ -472,7 +472,7 @@ The North West Nature Conservation Ordinance 12 of 1983 has the same Schedule 10
 - North West: sections 79–81 of Ordinance 12 of 1983 regulate release, sale of live freshwater fish and import of live fish; possession provisions address fish suspected of unlawful capture.
 - Western Cape: the current fish-specific rules remain in the Nature and Environmental Conservation Ordinance 19 of 1974 while the Western Cape Biodiversity Act 6 of 2021 is only partly in force and its implementing species regulations remain in draft. Section 50 requires a permit before placing or introducing live fish or aquatic growth into inland waters. Section 57(b) requires a permit to sell, buy or transport live carp, bluegill sunfish, trout, black bass or banded tilapia; it does not by itself prohibit ordinary home possession. Section 58(a) requires a permit to import any live fish or spawn into the Province. Section 52(a) requires a permit to catch or possess Schedule 1 endangered fish; active AA matches are *Amatolacypris trevelyani* (listed as *Barbus trevelyani*) and *Sandelia capensis*. The app shows the general import note on fish profiles, the release note on freshwater fish, and individual Schedule 1/trade warnings where a species matches.
 - Eastern Cape: sections 103, 108 and 109 of Act 13 of 2003 regulate possession/capture of listed endangered fish, buying/selling of specified fish and import/export/transport of live indigenous or listed fish.
-- Northern Cape: section 43(1) of Act 9 of 2009 applies to all live fish or spawn unless the exact species is listed in Schedule 6. Section 55 separately prohibits Schedule 6 invasive species. The current active AA fish register has 871 records; 870 are not in Schedule 6 and need a section 43 permit for possession, import, export or transport in the Province. The only exact Schedule 6 match is *Cyprinus carpio* (Common Carp), which is subject to the section 55 invasive-species prohibition. *Nothobranchius rachovii* remains excluded under national TOPS. White Steenbras (*Lithognathus lithognathus*) is not on the current national TOPS list but still needs the Northern Cape section 43 permit because it is not a Schedule 6 fish.
+- Northern Cape: section 43(1) of Act 9 of 2009 applies to all live fish or spawn unless the exact species is listed in Schedule 6. Section 55 separately prohibits Schedule 6 invasive species. The current active AA fish register has 886 records; 870 are not in Schedule 6 and need a section 43 permit for possession, import, export or transport in the Province. The only exact Schedule 6 match is *Cyprinus carpio* (Common Carp), which is subject to the section 55 invasive-species prohibition. *Nothobranchius rachovii* remains excluded under national TOPS. White Steenbras (*Lithognathus lithognathus*) is not on the current national TOPS list but still needs the Northern Cape section 43 permit because it is not a Schedule 6 fish.
 
 ## City of Johannesburg municipal aquarium-keeping review — 30 December 2026
 
@@ -553,7 +553,7 @@ The native South African Blue Water Lily (*Nymphaea nouchali* var. *caerulea*) i
 
 ## Marine aquarium fish: permit scope, prohibited species and minimum sizes — 30 December 2026
 
-The current DFFE consolidated Marine Living Resources Regulations include amendments through 6 December 2024. The marine rules have been checked against the 871 active AA fish titles, including the 15 new marine-only research-scaffold records. This is a separate legal screen from TOPS and the NEMBA invasive-species lists.
+The current DFFE consolidated Marine Living Resources Regulations include amendments through 6 December 2024. The marine rules have been checked against the 886 active AA fish titles, including the 30 Marine Batch 01 and 02 research-scaffold records. This is a separate legal screen from TOPS and the NEMBA invasive-species lists.
 
 ### Regulation 24 — marine aquarium permits
 
@@ -597,7 +597,7 @@ Limpopo Environmental Management Act 7 of 2003, section 57(1)(c), requires a per
 - **Home possession:** section 57(1)(c) does not list simple possession or keeping at home as a restricted activity. Do not turn this into a blanket Limpopo home-keeping ban.
 - **Buying, selling, gifts, bringing into Limpopo and moving within Limpopo:** a permit is needed unless the exact species is covered by the current MEC exemption list. The current species list was not located in the Gazette and official sources searched for this review. That does not prove no exemption notice exists; the exact status remains **NOT CHECKED YET**.
 - **Releasing:** section 57(1)(b) requires a permit to release live aquatic biota into an aquatic system, except where a person returns it alive to the same aquatic system where it was caught. Never release aquarium fish into natural waters.
-- The app now shows this province-specific note on all 871 fish profiles. It does not replace any stricter species-specific rule elsewhere in this register.
+- The app now shows this province-specific note on all 886 fish profiles. It does not replace any stricter species-specific rule elsewhere in this register.
 
 Sources: Limpopo Environmental Management Act 7 of 2003, section 57 (https://media.lawlibrary.org.za/media/legislation/3004/source_file/dd415d28d0aa360b/2003-7.pdf); Government Printing Works Provincial Gazettes portal (https://www.gpw.gov.za/Provincial-Gazettes/).
 
@@ -622,7 +622,7 @@ The Northern Cape Nature Conservation Act 9 of 2009 was checked in the LawLibrar
 
 Section 43(1) says a person may not, without a permit, import live fish into the Province, export it from the Province, transport it within the Province, or possess any live fish or spawn. Section 43(2) says this section does not apply to fish listed in Schedule 6.
 
-The 871 active AA fish scientific names were checked against the Schedule 6 fish list. **870 fish are not listed in Schedule 6 and therefore require a section 43 permit for home possession, import, export or transport in the Northern Cape.** This is a provincial rule; it does not mean the same fish is prohibited in every other province.
+The 886 active AA fish scientific names were checked against the Schedule 6 fish list. **870 fish are not listed in Schedule 6 and therefore require a section 43 permit for home possession, import, export or transport in the Northern Cape.** This is a provincial rule; it does not mean the same fish is prohibited in every other province.
 
 ### Schedule 6 is not a safe-harbour list
 
@@ -788,7 +788,7 @@ Regulation 12 says that, without a permit, no person may import into the Provinc
 
 - This means some fish may need a permit to be kept at home in the Free State, not only to be imported, sold or released.
 - The exact Department of Agriculture consolidated list referred to in Regulation 12 was not located in the public sources checked. The current national NEMBA List 7 is available, but we have not confirmed that it is identical to the older Department of Agriculture list.
-- The 871 active AA fish were checked against the current national NEMBA List 7; only Common Carp (*Cyprinus carpio*) matched. That does **not** clear the other fish under Regulation 12 until the Department of Agriculture list is confirmed.
+- The 886 active AA fish were checked against the current national NEMBA List 7; only Common Carp (*Cyprinus carpio*) matched. That does **not** clear the other fish under Regulation 12 until the Department of Agriculture list is confirmed.
 - Therefore, Free State home-keeping status under Regulation 12 is **NOT YET CHECKED** for every active fish until the exact referenced list is obtained or the provincial authority confirms that the current NEMBA list is the relevant list.
 
 ### Section 28 — import, sale and release of live fish
@@ -801,7 +801,7 @@ Regulation 14 requires a permit to import into the Province, sell alive or place
 
 ### App changes
 
-- All 871 fish profiles now display the Free State regional legal status is **NOT YET CHECKED** against the Regulation 12 list, and separately explain the section 28 import, seller and release permits.
+- All 886 fish profiles now display the Free State regional legal status is **NOT YET CHECKED** against the Regulation 12 list, and separately explain the section 28 import, seller and release permits.
 - Aquarium invertebrate research profiles carry the Regulation 14 import, sale and release warning.
 - Aquatic plants remain covered by the separate section 29 and Schedule 5 review already recorded above. The current plant source contains four Azolla entries, Egeria densa, Myriophyllum spicatum, Pistia stratiotes and Salvinia auriculata. The Azolla entries remain held out because the Gazette taxonomy does not resolve the catalogue identities precisely; Egeria densa, Myriophyllum spicatum and Pistia stratiotes remain excluded as national legal holds; Salvinia auriculata remains visible only as a provincial permit-only plant with the Free State and Eastern Cape warnings.
 
@@ -1179,11 +1179,11 @@ Sources:
 - North West / Gauteng Nature Conservation Ordinance 12 of 1983, sections 44–45 and Schedule 7: https://laws.ewt.org.za/wp-content/uploads/2023/10/North-West_Nature_Conservation_Ordinanance-12-of-1983.pdf
 
 
-## 2017 Marine TOPS crosswalk — 88 active marine-tagged fish — 30 December 2026
+## 2017 Marine TOPS crosswalk — 103 active marine-tagged fish — 30 December 2026
 
-The current 886-fish inventory contains 88 marine-tagged fish records. Each of those 88 scientific names was checked against the marine species list in NEMBA Government Gazette 40875, Government Notice 476, 30 May 2017. **No exact-name match was found.**
+The current 886-fish inventory contains 103 marine-tagged fish records. Each of those 103 scientific names was checked against the marine species list in NEMBA Government Gazette 40875, Government Notice 476, 30 May 2017. **No exact-name match was found.**
 
-The 2017 schedule includes marine species and family-level listings such as *Latimeria chalumnae*, all species in family Pristidae, *Haploblepharus kistnasamyi*, *Epinephelus lanceolatus*, *Rhynchobatus djiddensis*, *Rhincodon typus* and *Cetorhinus maximus*. None matched the 73 current marine-tagged catalogue records.
+The 2017 schedule includes marine species and family-level listings such as *Latimeria chalumnae*, all species in family Pristidae, *Haploblepharus kistnasamyi*, *Epinephelus lanceolatus*, *Rhynchobatus djiddensis*, *Rhincodon typus* and *Cetorhinus maximus*. None matched the 103 current marine-tagged catalogue records.
 
 This does not clear species outside the 73-row set or resolve synonyms/historical names. Brindle Bass (*Epinephelus lanceolatus*) and pipefish/seahorse candidates remain held separately and must not be reintroduced as ordinary aquarium candidates. CITES, MLRA Regulation 24 marine aquarium permits, provincial rules and local municipal rules remain separate.
 
@@ -1454,3 +1454,14 @@ A separate Gazette No. 3811 dated 7 May 2026 was retrieved from a municipal mirr
 **Audit outcome unchanged:** the exact MEC species list contemplated by section 57(1)(c) and section 57(2) remains NOT LOCATED / NOT CHECKED YET. This is not evidence that no exemption notice exists. Do not mark buying, selling, gifting, receiving, importing or provincial movement of any fish as exempt until the exact notice and species match are verified. Ordinary home possession remains distinct and is not prohibited by section 57(1)(c) alone.
 
 Sources: Limpopo CoGHSTA official Gazette index (2025/2026): https://www.coghsta.limpopo.gov.za/pages/gazette.php?page=1&year=2025/2026; Government Printing Works provincial-gazette archive: https://gpw.gov.za/provincial-gazettes/; Gazette 3811, 7 May 2026 (checked to distinguish it from 3816): https://www.musina.gov.za/wp-content/uploads/2026/05/Gazette-LimpSeparate.pdf.
+
+
+## Marine Batch 02 prohibited-list reconciliation — 30 December 2026
+
+The 15 Marine Batch 02 scientific names were checked individually against the current Marine TOPS Notice 476/2017, Marine Living Resources Regulations Annexure 9, CITES Appendices valid from 5 March 2026, NEMBA 2020 List 7 and this repository's exclusion register before catalogue insertion. No exact prohibited-list match or applicable family-level match was found. The CITES fish schedule's angelfish entry is specific to *Holacanthus clarionensis*; it does not list the entire angelfish family.
+
+The current canonical inventory now contains **886 unique fish records**, including **103 marine-tagged records**. The 15 new marine fish add 14 Marine-only records and one Brackish + Marine record (*Chelmon rostratus*). The current 2017 Marine TOPS crosswalk therefore covers 103 marine-tagged fish; no exact-name match was found. The crosswalk does not constitute synonym-complete legal clearance.
+
+**Legal hold remains:** MLRA Regulation 24(1)(a) broadly requires a permit to keep fish in an aquarium. No Marine Batch 02 species is marked as legally approved for ordinary home keeping. DFFE written clarification, import permits, provincial/municipal movement rules and domestic trade requirements remain separate outstanding checks. Never release aquarium livestock.
+
+Sources: DFFE Marine Living Resources Regulations (Regulation 24 and Annexure 9): https://www.dffe.gov.za/sites/default/files/legislations/mlra_regulations_g1111.pdf; Marine TOPS Notice 476/2017: https://www.gov.za/sites/default/files/gcis_document/201705/40875gon476.pdf; CITES Appendices valid from 5 March 2026: https://cites.org/eng/app/appendices.php; NEMBA 2020 List 7 (freshwater fish only): https://www.dffe.gov.za/sites/default/files/legislations/nemba_invasivespecieslist_g43726gon1003.pdf.
