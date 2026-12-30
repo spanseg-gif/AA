@@ -93,4 +93,4 @@ References: WoRMS; Saltcorner; LiveAquaria; Reefstock.
 
 ## Current result
 
-After removing duplicate records, merging synonyms and holding out the three unsuitable/uncertain batch-63 labels, the active marine crustacean research set contains **40 unique marine candidates**. A separate freshwater crayfish record remains outside this count pending water-type and legal review.
+After removing duplicate records, merging synonyms and holding out the three unsuitable/uncertain batch-63 labels, the active marine crustacean research set contains **40 unique marine crustacean candidates**. A separate freshwater crayfish record remains outside this count pending water-type and legal review.
