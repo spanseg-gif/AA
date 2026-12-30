@@ -2225,3 +2225,15 @@ Catalogue entries 151–180 have undergone an initial Feeding evidence inventory
 - Removed Cambarellus diminutus from active research candidates and retained it in the legal hold register pending evidence of a section 65 permit or Notice 2 exemption.
 - Corrected the active invertebrate count to 66: 26 molluscs and 40 marine crustaceans. The later mollusc additions already recorded in the repository are *Dolabella auricularia* (Batch 67), *Aplysia juliana* (Batch 68) and *Elysia crispata* (Batch 69). The separate freshwater crayfish remains held outside the active catalogue.
 - Evidence: DFFE 2020 Alien and Invasive Species Lists, Notice 1 and Notice 2; NEMBA section 65. Detailed correction in docs/SA_AQUARIUM_LEGAL_EXCLUSIONS.md and research/catalogue/marine-crustaceans-queue.md.
+
+
+## Municipal aquarium-law corrections — Buffalo City and four additional municipalities — 30 December 2026
+
+- Buffalo City: corrected the official index reading. PN 93/2000 has a plain tick (“Copy available”) and no old-by-law-review dot. Verified the promulgated Municipal Health Services By-law, 2017, published by Proclamation Notice 11 of 2023 on 10 July 2023. Chapter 15 sections 114–115 and 136 leave the classification of ornamental fish unresolved because fish are not expressly named in the animal/pet definitions. Sections 11 (2023) and 86 (2010) contain repeal wording whose application to PN 93/2000 cannot be determined without the 2000 instrument. Home keeping remains NOT CHECKED YET.
+- Sol Plaatje: applied NOT CHECKED YET; the 2006 animal by-law does not expressly classify fish as pets or other animals.
+- Polokwane: applied NOT CHECKED YET; the March 2023 municipal code index lists an existing animal-keeping by-law, but its operative text and amendments still need a fish-specific review.
+- Mbombela: applied NOT CHECKED YET; kept the 2020 parks/public-open-spaces permit rule within its actual public-space scope and did not apply it to private homes. The separate private-premises animal by-law still needs review.
+- Msunduzi: applied NOT CHECKED YET; the 2022 consolidated by-laws reviewed do not establish a fish-specific home-aquarium permit or exemption.
+- Updated fish legal profile notices for freshwater/brackish and marine-only profiles, added source links, updated the legal exclusion register and added regression coverage. No fish species were added or removed.
+- Validation, merge, deployment and live verification remain pending. Do not treat any of these unresolved statuses as permission or prohibition.
+- Key Buffalo City source: https://greatkeilm.gov.za/web/wp-content/uploads/2024/08/GKM-BY-LAWS-TARIFFS-AND-SEC-49-2.pdf; municipal index: https://www.buffalocity.gov.za/CM/uploads/documents/8953223440797.pdf.
