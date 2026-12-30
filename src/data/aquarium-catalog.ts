@@ -559,8 +559,8 @@ const registeredFishRecords: CanonicalCatalogueRecord[] = fishRegisterEntries.ma
     : [northernCapeLiveFishPermitNotice, entry.scientificName === 'Tilapia sparrmanii' ? northernCapeBandedTilapiaTradeNote : ''].filter(Boolean).join(' ');
   const minimumSizeNote = marineMinimumSizeNotes[entry.id] || '';
   const nationalCommonCarpNote = entry.id === 'cyprinus-carpio' ? nationalCommonCarpNembaNotice : '';
-  const isHistoricalHypostomus = /^Hypostomus\\b/i.test(entry.scientificName || '');
-  const isHistoricalPseudorinelepis = /^Pseudorinelepis\\b/i.test(entry.scientificName || '');
+  const isHistoricalHypostomus = /^Hypostomus\b/i.test(entry.scientificName || '');
+  const isHistoricalPseudorinelepis = /^Pseudorinelepis\b/i.test(entry.scientificName || '');
   const isHistoricalJordanella = entry.id === 'jordanella-floridae';
   const historicalNembaNote = isHistoricalHypostomus
     ? 'HISTORICAL NEMBA NOTE — HYPOSTOMUS: The SANBI alien-taxa dataset carries a “not listed: was listed” flag for this genus. The 2018 proposal to add Hypostomus species to the national invasive-fish list was declared invalid and of no force by the High Court in 2021. The operative 2020 NEMBA lists replaced earlier lists and do not include Hypostomus. This is not a current national NEMBA listing. This catalogue record is genus-level; confirm the exact species before applying any other legal rule.'
