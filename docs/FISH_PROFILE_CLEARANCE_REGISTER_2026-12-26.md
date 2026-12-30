@@ -104,7 +104,7 @@ Ten existing freshwater cichlid entries now have species-level research connecte
 
 All ten existing IDs were confirmed in the register before profile application. Each profile contains identity, adult size, distribution/habitat, researched water information, aquarium layout, behaviour, compatibility assessment, breeding, health/sourcing cautions, unresolved questions and the ten distinct Feeding fields. References are consolidated at the bottom of each profile. Where evidence is limited, numeric values and compatibility remain explicitly unresolved rather than inferred.
 
-**Conservation and suitability flags:** *Gymnogeophagus caaguazuensis* is assessed as Endangered in the wild; the profile requires captive-bred provenance and legal import checks. *Sandelia bainsii* is a range-restricted Endangered South African endemic. It is excluded from the active catalogue because the 2013 national TOPS list requires a permit for possession, with exceptions limited to conservation purposes and educational display. *Sandelia capensis* is a separate species and must not be merged with *S. bainsii*.
+**Conservation and suitability flags:** *Gymnogeophagus caaguazuensis* is assessed as Endangered in the wild; the profile requires captive-bred provenance and legal import checks. *Sandelia bainsii* is a range-restricted Endangered South African endemic. It remains in the active catalogue for identification and care with an Eastern Cape permit-to-catch/possess warning. The 2013 national TOPS notice was a draft for comment, the 2023 replacement was withdrawn, and the operative 2007 national list does not name this species. *Sandelia capensis* is a separate species and must not be merged with *S. bainsii*.
 
 **Duplicate audit (28 December 2026):** the active register contains 811 rows, 811 unique IDs and 811 unique common-name titles. No exact duplicate fully specified scientific binomials were found. Repeated genus-only identities such as *Ancistrus* sp. and other L-number forms remain separate where locality/code identity is unresolved; do not merge by genus alone. Confirmed alias groups already merged remain one catalogue record (including L071/L181/L249 and L413/L416). *Panaque nigrolineatus* (Royal Pleco/L190) and the formally described subspecies *P. nigrolineatus laurafabianae* (Watermelon Pleco/L330) remain separate searchable locality-form entries, not duplicates; the 2020 taxonomic paper recognises the latter as a subspecies.
 
@@ -461,7 +461,6 @@ A fourth search pass added three more photographs from the BOLD Systems collecti
 
 - **Cape Silverside** — `atherina-breviceps`
 - **Blacktail** — `diplodus-capensis`
-- **White Steenbras** — `lithognathus-lithognathus`
 
 These Commons files carry a **“No rights reserved”** permission statement, and Commons records reviewer confirmation that each was available under that permission on its stated review date. The app's licence gate now recognises this explicit rights statement. The photographs remain provisional for species identity.
 
@@ -601,7 +600,6 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Common hatchetfish** — *Gasteropelecus sternicla* · Hatchetfish · Freshwater · `gasteropelecus-sternicla`
 - **Homaloptera river loach** — *Homaloptera orthogoniata* · Hillstream and river loaches · Freshwater · `homaloptera-orthogoniata`
 - **Hoplo catfish** — *Megalechis thoracata* · Hoplo & other armoured catfish · Freshwater · `megalechis-thoracata`
-- **Bluefin notho** — *Nothobranchius rachovii* · Killifish · Freshwater · `nothobranchius-rachovii`
 - **Clown killifish** — *Epiplatys annulatus* · Killifish · Freshwater, Brackish · `epiplatys-annulatus`
 - **Johnston's topminnow** — *Micropanchax johnstoni* · Killifish · Freshwater · `micropanchax-johnstoni`
 - **Natal topminnow** — *Lacustricola myaposae* · Killifish · Freshwater · `lacustricola-myaposae`
@@ -1300,7 +1298,6 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Long-whiskered Catfish** — *Mystus gulio* · Other brackish fish · Freshwater, Brackish · `mystus-gulio`
 - **Largescale Four-eyes** — *Anableps anableps* · Other brackish fish · Freshwater, Brackish · `anableps-anableps`
 - **Blackchin Tilapia** — *Sarotherodon melanotheron* · Other brackish fish · Freshwater, Brackish, Marine · `sarotherodon-melanotheron`
-- **White Steenbras** — *Lithognathus lithognathus* · Seabreams · Brackish, Marine · `lithognathus-lithognathus`
 - **Blacktail** — *Diplodus capensis* · Seabreams · Brackish, Marine · `diplodus-capensis`
 - **Striped Eel Catfish** — *Plotosus lineatus* · Catfish · Brackish, Marine · `plotosus-lineatus`
 - **Grey Eel-catfish** — *Plotosus canius* · Other brackish fish · Freshwater, Brackish, Marine · `plotosus-canius`
@@ -1683,7 +1680,7 @@ Ten new canonical records were checked against the GitHub-only register and allo
 - **Shadow Goby** — *Yongeichthys nebulosus* · Other brackish fish · Brackish, Marine · `yongeichthys-nebulosus`
 - **Bearded Eelgoby** — *Trypauchenopsis intermedia* · Other brackish fish · Brackish · `trypauchenopsis-intermedia`
 
-**Batch 11 controls:** ten new IDs screened against the GitHub-only register. Common names remain primary labels; scientific names are retained for identity checks. Profiles are connected to the shared research map and retain the ten distinct Feeding fields, twelve research sections and bottom-only References. All ten remain research-incomplete. Bot River Klipfish is Endangered and must not be collected or recommended for stocking; Blackthroat Goby has an old South African Endangered assessment and only a single historical local specimen record; Tropical Sand Goby is rare in historical South African records. Shadow Goby carries tetrodotoxin in skin and internal organs, a handling/food-safety caution. No exact-identity image with verified AA reuse permission has been cleared. Current South African import, possession, collection and transport requirements remain unverified.
+**Batch 11 controls:** ten new IDs screened against the GitHub-only register. Common names remain primary labels; scientific names are retained for identity checks. Profiles are connected to the shared research map and retain the ten distinct Feeding fields, twelve research sections and bottom-only References. All nine remaining Batch 13 profiles remain research-incomplete. Bot River Klipfish is Endangered and must not be collected or recommended for stocking; Blackthroat Goby has an old South African Endangered assessment and only a single historical local specimen record; Tropical Sand Goby is rare in historical South African records. Shadow Goby carries tetrodotoxin in skin and internal organs, a handling/food-safety caution. No exact-identity image with verified AA reuse permission has been cleared. Current South African import, possession, collection and transport requirements remain unverified.
 
 **Inventory change:** 802 → 811 unique canonical fish rows. Water-type assignments are 735 freshwater, 73 brackish, 44 marine and 54 pending (assignments overlap); reserved photo slots increase to 811, while cleared fish image assignments remain 27. Build, deployment and live verification are pending.
 
@@ -1968,15 +1965,14 @@ Research safeguards:
 3. **Long-whiskered Catfish** — *Mystus gulio*: primarily brackish but also occurs in freshwater; schools of about 10–25 are reported. Maximum about 46 cm TL; hatchery evidence is not a home breeding protocol.
 4. **Largescale Four-eyes** — *Anableps anableps*: mainly freshwater with brackish lagoon and mangrove occurrence. Surface-oriented livebearer; specialist care needs a very large, shallow aquarium.
 5. **Blackchin Tilapia** — *Sarotherodon melanotheron*: West African mangrove lagoons and estuaries; also recorded in fresh and saline waters. Breeding behaviour varies among subspecies.
-6. **White Steenbras** — *Lithognathus lithognathus*: South African endemic; juveniles depend on estuarine nursery habitat, while adults are marine and migratory. Endangered; not an aquarium or collection recommendation.
-7. **Blacktail** — *Diplodus capensis*: southern African endemic; juveniles use estuary mouths, while adults are coastal marine fish. Hermaphroditism and group spawning are documented.
-8. **Knysna Seahorse** — *Hippocampus capensis*: Endangered South African estuary endemic; male brood pouch, specialist live-prey feeding and CITES Appendix II safeguards.
-9. **Striped Eel Catfish** — *Plotosus lineatus*: brackish/marine coastal catfish; juveniles form dense schools. Dorsal and pectoral spines are highly venomous.
-10. **Grey Eel-catfish** — *Plotosus canius*: large estuary/lagoons catfish also recorded in lower freshwater reaches and coastal seas; venomous fin spines.
+6. **Blacktail** — *Diplodus capensis*: southern African endemic; juveniles use estuary mouths, while adults are coastal marine fish. Hermaphroditism and group spawning are documented.
+7. **Knysna Seahorse** — *Hippocampus capensis*: Endangered South African estuary endemic; male brood pouch, specialist live-prey feeding and CITES Appendix II safeguards.
+8. **Striped Eel Catfish** — *Plotosus lineatus*: brackish/marine coastal catfish; juveniles form dense schools. Dorsal and pectoral spines are highly venomous.
+9. **Grey Eel-catfish** — *Plotosus canius*: large estuary/lagoons catfish also recorded in lower freshwater reaches and coastal seas; venomous fin spines.
 
-**Research controls:** water-type tags record natural occurrence and life-stage use, not universal captive salinity targets. White Steenbras and Knysna Seahorse are conservation-sensitive; no wild collection or routine stocking is recommended. Both Plotosus species have venomous spines and are marked No for routine community aquariums. Large predators are not presented as ordinary home-tank choices. All ten remain research-incomplete. No exact-identity licensed images were cleared; current South African legal/import status remains unverified except where conservation cautions are stated.
+**Research controls:** water-type tags record natural occurrence and life-stage use, not universal captive salinity targets. Knysna Seahorse is conservation-sensitive; no wild collection or routine stocking is recommended. White Steenbras was removed from the active catalogue after national TOPS review. Both Plotosus species have venomous spines and are marked No for routine community aquariums. Large predators are not presented as ordinary home-tank choices. All ten remain research-incomplete. No exact-identity licensed images were cleared; current South African legal/import status remains unverified except where conservation cautions are stated.
 
-**Inventory change:** 820 → 830 unique canonical fish rows. Water-type assignments: 743 freshwater, 93 brackish, 58 marine and 54 pending (assignments overlap). Photo slots 830. None of the ten Batch 13 IDs appears in the audited fish image sources, so no Batch 13 image has been assigned or cleared. Catalogue-wide image sourcing and provisional lookalike review are tracked separately.
+**Historical Batch 13 inventory change:** 820 → 829 unique canonical fish rows after excluding White Steenbras from the active set. The pre-removal water-type snapshot was 743 freshwater, 93 brackish, 58 marine and 54 pending (assignments overlap); the active set now has one fewer Brackish and one fewer Marine assignment. Photo slots 829. No Batch 13 image has been assigned or cleared. Catalogue-wide image sourcing and provisional lookalike review are tracked separately.
 
 
 ## Image-source reconciliation and provisional candidate policy — 28 December 2026
