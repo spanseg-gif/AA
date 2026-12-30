@@ -2086,3 +2086,5 @@ Catalogue entries 151–180 have undergone an initial Feeding evidence inventory
 - Checked the DFFE's official explanation of the 2023 TOPS withdrawal. Government Notice 3238 in Gazette 48349 withdrew the February 2023 revised terrestrial/freshwater TOPS Regulations and species list on 31 March 2023, before their stated 1 April 2023 commencement.
 - DFFE confirms the 2007 TOPS Regulations remain in effect. The existing Bluefin notho / Rainbow Killifish (*Nothobranchius rachovii*) exclusion based on the 2007 protected-species list is therefore retained. Do not treat the withdrawn 2023 list as the current replacement.
 - This does not change the separate 2017 marine TOPS schedule or NEMBA invasive-species schedules.
+
+- **Legal default-status correction (30 December 2026):** unreviewed fish profiles now display **NOT YET CHECKED**, not a provisional YES. Species-specific verified legal notices remain authoritative; absence of a recorded restriction is not treated as proof of permission.
