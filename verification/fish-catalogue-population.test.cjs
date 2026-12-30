@@ -672,6 +672,7 @@ test('expanded fish profiles render readable one-answer-per-entry blocks without
   assert.ok(app.includes('Ideal breeding temperature|Breeding temperature|Spawning temperature'), 'Breeding-temperature values must share the Water temperature heading');
   assert.ok(data.includes("if (review.aquariumSize) appendSection('3. Aquarium size and environment', ['Species-specific aquarium size: '+review.aquariumSize])"), 'Species-specific aquarium guidance must be placed in the aquarium category');
   assert.ok(app.includes('const legacyFeedingText = legacyDietHealthParts.filter(isFeedingStatement)') && app.includes('const legacyHealthText = legacyDietHealthParts.filter(part => !isFeedingStatement(part))'), 'Legacy combined diet/health text must be split into Feeding and Health without dropping either');
+  assert.ok(app.includes('piscivor\\w*') && app.includes('omnivor\\w*') && app.includes('feed\\w*') && app.includes('food\\w*'), 'Legacy natural diet and food statements must be recognised across complete word forms');
   assert.ok(app.includes('label: capitaliseEntry(categoryNumber === 6 ? feedingSubcategoryFor(part, label) : label)'), 'Every legacy feeding sentence must be routed into its correct approved Feeding category rather than a generic bucket');
 
   assert.ok(data.includes('ScotCat — Hoplisoma axelrodi factsheet: sex-specific size and water range'), 'Axelrod sex-specific measurements must have a bottom reference');
