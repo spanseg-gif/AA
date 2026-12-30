@@ -125,3 +125,43 @@ The ten accepted names and recorded aliases were checked before catalogue insert
 - Find exact-identity images with reuse rights; no image is cleared by this research-only intake.
 - Obtain DFFE clarification on private keeping of marine invertebrates and complete municipal/provincial checks.
 - Continue the crustacean inventory audit. Do not add *Stenopus zanzibaricus* until its trade identity is reliably distinguished from lookalikes.
+
+## Additional three identities added after the original ten-entry batch
+
+The following three names were absent from the candidate source when this addendum began. They were screened against the South African schedules before catalogue insertion and added as research-only records.
+
+### Giant spotted hermit crab — *Dardanus megistos*
+- Large Indo-West Pacific hermit crab recorded by the Two Oceans Aquarium; a specialist species account reports size up to about 20 cm.
+- Uses shallow lagoons and bays and may carry stinging anemones on its shell.
+- Predatory scavenger that eats small invertebrates; not suitable for reef or peaceful small-invertebrate communities.
+- Requires very large replacement shells and substantial secure space. Exact long-term aquarium footprint and feeding ration need further review.
+
+References: Two Oceans Aquarium; Saltcorner.
+
+### Anemone hermit crab — *Dardanus pedunculatus*
+- Accepted species with a western and central Indo-Pacific range extending from the southern Indian Ocean, including Mozambique and South Africa, to the Pacific.
+- Nocturnal hermit crab associated with shallow reefs, sand or mud and seagrass beds; carries sea anemones on its shell.
+- The anemone relationship is not one-way: published work reports that hungry crabs may remove and eat anemones, including their own or a partner's.
+- SeaLifeBase records observations of shell damage to giant clams in aquaria. Do not recommend it for reef systems containing vulnerable clams or small invertebrates.
+- Provide replacement shells; host-anemone choice and long-term captive outcomes remain unresolved.
+
+References: DORIS; Australian Museum Lizard Island Field Guide; SeaLifeBase; peer-reviewed anemone-predation study.
+
+### Golden coral shrimp — *Stenopus scutellatus*
+- Accepted western Atlantic species; ITIS records it as valid and it is distinct from *Stenopus hispidus*.
+- Small golden shrimp reported up to about 4 cm, inhabiting reef crevices and rocky areas.
+- Acts as a cleaner shrimp, removing parasites and dead skin from small client fish. It usually hides in a crevice with long antennae exposed and may live in pairs.
+- Long-term captive-care evidence is limited. Do not apply *Stenopus hispidus* care parameters automatically.
+
+References: DORIS; ITIS; Reefs.com.
+
+## Additional legal screen for the three new identities — completed before insertion
+
+- **NEMBA List 10 (2020):** no exact listed-taxon match for *Dardanus megistos*, *Dardanus pedunculatus* or *Stenopus scutellatus*.
+- **MLRA Annexure 9:** no match. *Dardanus* are hermit crabs in family Diogenidae, not the prohibited rock-lobster family Palinuridae. *Stenopus* is a shrimp genus and is not in the listed prohibited groups.
+- **Marine TOPS Notice 476/2017:** exact-name searches returned no match for the three names.
+- **CITES Appendices I, II and III:** exact-name searches returned no match in the current appendices valid from 5 March 2026; no general Crustacea or Decapoda listing applies.
+- **Home keeping:** remains NOT CHECKED YET pending written DFFE clarification of Marine Living Resources Act Regulation 55(1) for marine invertebrates.
+- **Imports:** DFFE states that marine ornamental specimens imported for aquarium display, including hobbyist aquaria, require an import permit from DFFE Fisheries Management. This is separate from CITES/TOPS checks and does not itself settle domestic possession or sale.
+
+These three remain research candidates, not complete care profiles or legal clearance. Collection, domestic trade, provincial movement, municipal rules and lawful source remain separate checks.
