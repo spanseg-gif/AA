@@ -170,7 +170,7 @@ test('Kouga draft animal by-law is not treated as enacted and aquarium fish stat
   assert.ok(catalogue.includes('kougaMunicipalFishNote'), 'Kouga legal hold must be applied to both fish profile paths');
   assert.ok(catalogue.includes('Gazette 1678') && catalogue.includes('28 February 2007'), 'Existing 2007 gazetted by-law must be identified');
   assert.ok(catalogue.includes('current document-library copy is explicitly labelled DRAFT'), '2025 draft must not be represented as enacted law');
-  assert.ok(catalogue.includes('Council approval date') && catalogue.includes('Gazette number'), 'Missing draft approval and Gazette details must remain visible');
+  assert.ok(catalogue.includes('no Gazette number/date or Council approval recorded'), 'Missing draft approval and Gazette details must remain visible');
   assert.ok(legalExclusions.includes('Kouga home aquarium fish: NOT CHECKED YET'), 'Legal register must retain unresolved status');
   assert.ok(legalExclusions.includes('July 2025 public notice is a request for comments'), 'Public participation notice must not be treated as promulgation');
 });
