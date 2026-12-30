@@ -14,7 +14,7 @@ export type CatalogueResearchCandidate = {
   summary?: string;
   caution?: string;
   sourceUrl?: string;
-  batch?: 1 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60 | 61 | 62 | 63 | 64 | 65 | 66 | 67 | 68 | 69 | 70 | 71 | 72 | 73 | 74 | 75 | 76 | 77 | 78 | 79 | 80 | 81 | 83;
+  batch?: 1 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60 | 61 | 62 | 63 | 64 | 65 | 66 | 67 | 68 | 69 | 70 | 71 | 72 | 73 | 74 | 75 | 76 | 77 | 78 | 79 | 80 | 81 | 83 | 86;
   aliases?: string[];
   references?: string[];
   researchNotes?: string[];
@@ -2148,6 +2148,73 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
     ],
     reviewedOn: '2026-12-30',
     status: 'Research candidate — not verified for stocking advice'
+
+  {
+    id: 'paracheirodon-axelrodi',
+    commonName: 'Cardinal tetra',
+    scientificName: 'Paracheirodon axelrodi',
+    aliases: ['Cheirodon axelrodi', 'Hyphessobrycon cardinalis'],
+    category: 'Fish', subcategory: 'Tetras', waterTypes: ['Freshwater'],
+    summary: 'A small schooling characin from the upper Orinoco and Negro River systems. Wild populations use forest streams and tributaries; commercially bred and wild-sourced fish both occur in the aquarium trade.',
+    caution: 'Keep in a group and provide stable, clean water. Wild-caught populations may be less tolerant of deteriorating water quality than commercially bred stock. Research candidate only; not a completed care profile or stocking recommendation. South African provincial requirements remain to be confirmed.',
+    sourceUrl: 'https://www.seriouslyfish.com/species/paracheirodon-axelrodi',
+    references: ['https://www.fishbase.org/summary/Paracheirodon-axelrodi.html', 'https://www.seriouslyfish.com/species/paracheirodon-axelrodi'],
+    researchNotes: ['Freshwater; upper Orinoco and Negro River basins.', 'Seriously Fish reports up to 35 mm standard length and a 60 × 30 cm aquarium base; FishBase reports up to 30 mm standard length.', 'Wild Negro populations inhabit shaded forest streams with leaf litter, roots and low-mineral, acidic water; Orinoco populations may occur in clearer morichal habitats.', 'Generally peaceful and social; group maintenance is recommended.', 'NEMBA 2020 List 7 checked against accepted name, recorded synonyms and common name: no match. TOPS 2007 fish list checked: no match. Gauteng Ordinance 12 of 1983 sections 80–81 require permits for selling live freshwater fish and importing live fish into the Province; those sections do not expressly decide ordinary home keeping. Other provincial, veterinary import and source-country requirements remain to be checked.'],
+    reviewedOn: '2026-12-31', batch: 86, status: 'Research candidate — not verified for stocking advice'
+  },
+  {
+    id: 'trigonostigma-heteromorpha',
+    commonName: 'Harlequin rasbora',
+    scientificName: 'Trigonostigma heteromorpha',
+    aliases: ['Rasbora heteromorpha'],
+    category: 'Fish', subcategory: 'Rasboras', waterTypes: ['Freshwater'],
+    summary: 'A Southeast Asian schooling cyprinid associated with gently flowing forest streams and tributaries, often around submerged plants and leaf litter.',
+    caution: 'A social shoaling fish that needs a group and a planted, stable aquarium. Do not treat it as a nano fish solely because of its small adult size. Research candidate only; not a completed care profile or stocking recommendation. Provincial requirements remain to be confirmed.',
+    sourceUrl: 'https://www.seriouslyfish.com/species/trigonostigma-heteromorpha',
+    references: ['https://www.seriouslyfish.com/species/trigonostigma-heteromorpha', 'https://fluvalaquatics.com/us/wp-content/uploads/2024/01/Species-Spotlight_Harlequin-Rasbora_EN.pdf'],
+    researchNotes: ['Freshwater; Southeast Asia, including southern Thailand, Malaysia, Sumatra and Singapore.', 'Seriously Fish reports up to 45 mm standard length and recommends a base around 60 × 30 cm for a group.', 'Natural habitat includes gently flowing forest streams with submerged aquatic plants, leaf litter and soft, weakly acidic to neutral water.', 'Fluval recommends a group of at least six and gives 24–28°C, pH 5.5–7.5 and hardness 1–10 dH; these are source values, not universal guarantees.', 'NEMBA 2020 List 7 checked against accepted name, former combination and common name: no match. TOPS 2007 fish list checked: no match. Gauteng Ordinance 12 of 1983 sections 80–81 require permits for selling live freshwater fish and importing live fish into the Province; those sections do not expressly decide ordinary home keeping. Other provincial, veterinary import and source-country requirements remain to be checked.'],
+    reviewedOn: '2026-12-31', batch: 86, status: 'Research candidate — not verified for stocking advice'
+  },
+  {
+    id: 'trichogaster-chuna',
+    commonName: 'Honey gourami',
+    scientificName: 'Trichogaster chuna',
+    aliases: ['Colisa chuna', 'Colisa sota'],
+    category: 'Fish', subcategory: 'Gouramis', waterTypes: ['Freshwater'],
+    summary: 'A small South Asian labyrinth fish native to the Ganges and Brahmaputra drainage region. FishBase records it as a freshwater species.',
+    caution: 'Do not confuse genuine honey gouramis with colour forms or trade fish sold under similar names, especially thick-lipped gouramis. Research candidate only; species-specific husbandry details need further verification. Provincial requirements remain to be confirmed.',
+    sourceUrl: 'https://www.fishbase.org/summary/Trichogaster_chuna.html',
+    references: ['https://www.fishbase.org/summary/Trichogaster_chuna.html', 'https://www.fishbase.se/Country/CountrySpeciesSummary.php?c_code=356&id=11201'],
+    researchNotes: ['Freshwater; native to the Gangetic system and Assam, India.', 'FishBase confirms accepted name Trichogaster chuna and freshwater occurrence; species-specific aquarium size and husbandry values require further reconciliation.', 'The aquarium trade can confuse honey gourami with other small Trichogaster species; do not transfer their profile data without identification.', 'NEMBA 2020 List 7 checked against accepted name, recorded former combinations and common name: no match. TOPS 2007 fish list checked: no match. Gauteng Ordinance 12 of 1983 sections 80–81 require permits for selling live freshwater fish and importing live fish into the Province; those sections do not expressly decide ordinary home keeping. Other provincial, veterinary import and source-country requirements remain to be checked.'],
+    reviewedOn: '2026-12-31', batch: 86, status: 'Research candidate — not verified for stocking advice'
+  },
+  {
+    id: 'trichopodus-leerii',
+    commonName: 'Pearl gourami',
+    scientificName: 'Trichopodus leerii',
+    aliases: ['Trichogaster leerii'],
+    category: 'Fish', subcategory: 'Gouramis', waterTypes: ['Freshwater'],
+    summary: 'A Southeast Asian freshwater labyrinth fish from Malaysia, Sumatra and Borneo, associated with shallow, slow-moving or still waters.',
+    caution: 'Allow for adult body size, surface access and calm tank conditions. Sex differences and breeding behaviour need reliable species-specific evidence. Research candidate only; not a completed care profile or stocking recommendation. Provincial requirements remain to be confirmed.',
+    sourceUrl: 'https://www.zoo-frankfurt.de/en/tiere-von-a-z-detailansicht/animal/tiere-von-a-z-detailansicht/fadenfisch-mosaik',
+    references: ['https://www.zoo-frankfurt.de/en/tiere-von-a-z-detailansicht/animal/tiere-von-a-z-detailansicht/fadenfisch-mosaik'],
+    researchNotes: ['Freshwater; Malaysia, Sumatra and Borneo.', 'Zoo Frankfurt records shallow, slow or stagnant water habitat and describes the filamentous pelvic fins used to feel for food and conspecifics.', 'The older genus combination Trichogaster leerii is retained as a searchable alias; the catalogue uses Trichopodus leerii.', 'Species-specific water ranges, adult size and captive care need further corroboration before a full profile is produced.', 'NEMBA 2020 List 7 checked against accepted name, former combination and common name: no match. TOPS 2007 fish list checked: no match. Gauteng Ordinance 12 of 1983 sections 80–81 require permits for selling live freshwater fish and importing live fish into the Province; those sections do not expressly decide ordinary home keeping. Other provincial, veterinary import and source-country requirements remain to be checked.'],
+    reviewedOn: '2026-12-31', batch: 86, status: 'Research candidate — not verified for stocking advice'
+  },
+  {
+    id: 'hyphessobrycon-amandae',
+    commonName: 'Ember tetra',
+    scientificName: 'Hyphessobrycon amandae',
+    aliases: [],
+    category: 'Fish', subcategory: 'Tetras', waterTypes: ['Freshwater'],
+    summary: 'A very small South American characin associated with minor tributaries, backwaters and oxbow lakes in the Araguaia drainage.',
+    caution: 'Its tiny adult size does not remove the need for a stable, mature aquarium, a social group and suitably small foods. Research candidate only; not a completed care profile or stocking recommendation. Provincial requirements remain to be confirmed.',
+    sourceUrl: 'https://www.seriouslyfish.com/species/hyphessobrycon-amandae',
+    references: ['https://www.seriouslyfish.com/species/hyphessobrycon-amandae', 'https://fishbase.org/Summary/hyphessobrycon-amandae'],
+    researchNotes: ['Freshwater; Araguaia drainage, Brazil.', 'Seriously Fish reports approximately 20 mm standard length and suggests an aquarium base of at least 45 × 30 cm.', 'Available habitat description is limited; small tributaries, backwaters and oxbow lakes are suggested, not a complete species-specific habitat study.', 'A planted aquarium, gentle filtration and appropriately small foods are research directions, not a complete care prescription.', 'NEMBA 2020 List 7 checked against accepted name and common name: no match. TOPS 2007 fish list checked: no match. Gauteng Ordinance 12 of 1983 sections 80–81 require permits for selling live freshwater fish and importing live fish into the Province; those sections do not expressly decide ordinary home keeping. Other provincial, veterinary import and source-country requirements remain to be checked.'],
+    reviewedOn: '2026-12-31', batch: 86, status: 'Research candidate — not verified for stocking advice'
+  },
+
   },
 ];
 
