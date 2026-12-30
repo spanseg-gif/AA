@@ -1861,3 +1861,12 @@ Catalogue entries 121–150 have undergone an initial Feeding evidence inventory
 ## Feeding audit restart — Batch 06 coverage scan — 30 December 2026
 
 Catalogue entries 151–180 have undergone an initial Feeding evidence inventory: five profiles contain feeding evidence and 25 have no species-specific Feeding profile located. None is declared fully audited. Details: `docs/FEEDING_AUDIT_BATCH_06_2026-12-30.md`. Continue with entries 181–210.
+
+
+## Legal audit continuation — NEMBA List 10 marine invertebrates — 30 December 2026
+
+- Compared all 17 taxa in the operative 2020 NEMBA List 10 against the 34 active aquarium invertebrate research candidates (24 molluscs and 10 crustaceans), including marine snail and shrimp candidates; no exact listed-taxon match was found.
+- No List 10 exclusions or new species-specific List 10 warnings were applied. Existing candidate status and all other legal checks remain in force.
+- This does not clear corals or other marine invertebrates outside the 34-candidate set, nor does it replace TOPS, CITES, provincial, fisheries, collection or municipal checks.
+- Full evidence and the complete 17-taxon comparison are recorded in docs/SA_AQUARIUM_LEGAL_EXCLUSIONS.md, section “NEMBA List 10 — marine invertebrate candidate reconciliation”.
+- Next: identify and screen the remaining marine organism records, then continue the unresolved provincial legal checks.
