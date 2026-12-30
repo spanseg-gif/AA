@@ -2237,3 +2237,12 @@ Catalogue entries 151–180 have undergone an initial Feeding evidence inventory
 - Updated fish legal profile notices for freshwater/brackish and marine-only profiles, added source links, updated the legal exclusion register and added regression coverage. No fish species were added or removed.
 - Validation, merge, deployment and live verification remain pending. Do not treat any of these unresolved statuses as permission or prohibition.
 - Key Buffalo City source: https://greatkeilm.gov.za/web/wp-content/uploads/2024/08/GKM-BY-LAWS-TARIFFS-AND-SEC-49-2.pdf; municipal index: https://www.buffalocity.gov.za/CM/uploads/documents/8953223440797.pdf.
+
+
+## George Municipality aquarium legal hold — 30 December 2026
+
+- Verified the 2023 gazetted By-law Relating to the Regulating of the Keeping of Dogs, Cats and Other Animals, Provincial Gazette Extraordinary 8794 of 14 July 2023. Section 1.1 includes “other domestic animal, indigenous animal and other wild or exotic animal”; fish are not expressly named. Section 7.1 requires municipal permission for animals as defined on residential premises. Whether ornamental fish fall within that definition remains unresolved.
+- Found a separate combined nuisance/animal by-law PDF on the Municipality's website, published 10 July 2025. It defines “pet” as a tame household animal and section 4 requires permission for animals excluding pets, but its own commencement clause requires Provincial Gazette publication. That publication was not verified, so it is not treated as operative or as having superseded the 2023 gazetted by-law.
+- Applied George status NOT CHECKED YET to freshwater/brackish and marine-only fish legal profiles; added source links, legal-register detail and regression coverage.
+- No fish species were added or removed. Tests, merge, deployment and live verification remain pending.
+- Sources: https://www.george.gov.za/wp-content/uploads/2023/07/GM_Community-Safety-Provincial-gazette-Extra-2023-GJ_8794-Extra-George-Notices.pdf; https://www.george.gov.za/wp-content/uploads/2025/07/GM-Bylaw-Prevention-Public-Nuisances-and-Nuisance-from-Keeping-Animals.pdf.
