@@ -2014,3 +2014,10 @@ Catalogue entries 151–180 have undergone an initial Feeding evidence inventory
 - Home keeping: **PERMIT NEEDED** in Gauteng, Limpopo, Mpumalanga, Eastern Cape and Western Cape; **YES** under Northern Cape Schedule 5 pet-species exception; **NOT CHECKED YET** in Free State, KwaZulu-Natal and North West. Free State, KwaZulu-Natal and North West entry/import permits are separately recorded.
 - Ekurhuleni / Germiston municipal home keeping remains **NOT CHECKED YET** under the Public Health By-Law “approved pet” ambiguity. No temperature-based rule was found in the by-law text reviewed.
 - CITES Appendix II documentation remains a separate international trade requirement. Axolotl remains an audit candidate, not an active catalogue record.
+
+
+## 2017 Marine TOPS crosswalk — 30 December 2026
+
+- Screened all 73 marine-tagged records in the current 856-fish inventory against NEMBA Government Gazette 40875, GoN 476 (30 May 2017). No exact scientific-name match was found.
+- Family-level listings and named protected marine fish in the Gazette were also reviewed; held research-only Brindle Bass and pipefish/seahorse candidates remain excluded separately.
+- This is an exact-name screen, not a synonym-complete clearance. CITES, MLRA Regulation 24, provincial and municipal controls remain separate.

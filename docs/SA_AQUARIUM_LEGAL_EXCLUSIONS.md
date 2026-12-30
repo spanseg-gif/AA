@@ -1172,3 +1172,14 @@ Sources:
 - Free State Nature Conservation Regulations 1983, regulation 14: https://invasives.org.za/wp-content/uploads/Ordinance-Free-State_Nature-Conservation-Regulations-1983.pdf
 - Limpopo Environmental Management Act 7 of 2003, sections 57 and 61, Schedule 10: https://media.lawlibrary.org.za/media/legislation/3004/source_file/998a42d2e3154527/2003-7.pdf
 - North West / Gauteng Nature Conservation Ordinance 12 of 1983, sections 44–45 and Schedule 7: https://laws.ewt.org.za/wp-content/uploads/2023/10/North-West_Nature_Conservation_Ordinanance-12-of-1983.pdf
+
+
+## 2017 Marine TOPS crosswalk — 73 active marine-tagged fish — 30 December 2026
+
+The current 856-fish inventory contains 73 marine-tagged fish records. Each of those 73 scientific names was checked against the marine species list in NEMBA Government Gazette 40875, Government Notice 476, 30 May 2017. **No exact-name match was found.**
+
+The 2017 schedule includes marine species and family-level listings such as *Latimeria chalumnae*, all species in family Pristidae, *Haploblepharus kistnasamyi*, *Epinephelus lanceolatus*, *Rhynchobatus djiddensis*, *Rhincodon typus* and *Cetorhinus maximus*. None matched the 73 current marine-tagged catalogue records.
+
+This does not clear species outside the 73-row set or resolve synonyms/historical names. Brindle Bass (*Epinephelus lanceolatus*) and pipefish/seahorse candidates remain held separately and must not be reintroduced as ordinary aquarium candidates. CITES, MLRA Regulation 24 marine aquarium permits, provincial rules and local municipal rules remain separate.
+
+Source: Government Gazette 40875, GoN 476, 30 May 2017: https://elearning.environment.gov.za/wp-content/uploads/2024/03/NEMBA-MARINE-TOPS-LISTS-GN-476.pdf
