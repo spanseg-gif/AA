@@ -3175,5 +3175,104 @@
     "imageStatus": "needs_review",
     "imageReviewedAt": "2026-12-30",
     "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Lysmata seticaudata. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "gnathophyllum-americanum": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/749769995/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/407942134",
+    "imageCredit": "(c) Patrick Connolly, some rights reserved (CC BY)",
+    "imageLicense": "CC BY (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-30",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Gnathophyllum americanum. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "urocaridella-antonbruunii": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/609416584/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/335459815",
+    "imageCredit": "no rights reserved",
+    "imageLicense": "CC0 1.0",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-30",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Urocaridella antonbruunii. Photo licence code: cc0. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "alpheus-armatus": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/759513520/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/412736413",
+    "imageCredit": "(c) Matteo Bellucci, some rights reserved (CC BY)",
+    "imageLicense": "CC BY (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-30",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Alpheus armatus. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "alpheus-immaculatus": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/759513544/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/412736414",
+    "imageCredit": "(c) Matteo Bellucci, some rights reserved (CC BY)",
+    "imageLicense": "CC BY (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-30",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Alpheus immaculatus. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "petrolisthes-galathinus": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/767206982/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/416573396",
+    "imageCredit": "no rights reserved",
+    "imageLicense": "CC0 1.0",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-30",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Petrolisthes galathinus. Photo licence code: cc0. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "za-marine-turbo-fluctuosus": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/470394228/medium.jpeg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/261793711",
+    "imageCredit": "(c) Alberto Alcalá, some rights reserved (CC BY)",
+    "imageLicense": "CC BY (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-30",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Turbo fluctuosus. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "za-marine-tectus-fenestratus": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/60534292/medium.jpeg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/38117024",
+    "imageCredit": "(c) Thomas Mesaglio, some rights reserved (CC BY)",
+    "imageLicense": "CC BY (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-30",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Tectus fenestratus. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "za-marine-turbo-castanea": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/777785676/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/421786151",
+    "imageCredit": "(c) chelseabequia, some rights reserved (CC BY)",
+    "imageLicense": "CC BY (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-30",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Turbo castanea. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "za-marine-cerithium-litteratum": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/777917107/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/421852913",
+    "imageCredit": "(c) carbapple, some rights reserved (CC BY)",
+    "imageLicense": "CC BY (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-30",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Cerithium litteratum. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "za-marine-aplysia-juliana": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/768040616/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/416992000",
+    "imageCredit": "(c) Sofia Zvolanek, some rights reserved (CC BY)",
+    "imageLicense": "CC BY (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-30",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Aplysia juliana. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "za-marine-dolabella-auricularia": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/776900759/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/421357858",
+    "imageCredit": "(c) Ewout Knoester, some rights reserved (CC BY-SA)",
+    "imageLicense": "CC BY-SA (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-30",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Dolabella auricularia. Photo licence code: cc-by-sa. Review the visible specimen against the species diagnosis before promoting to cleared."
   }
 }

@@ -6,13 +6,13 @@
 
 ## Results
 
-- Catalogue research records scanned: 127
-- Records eligible for this pass: 30
-- New image candidates attached to the ID-keyed JSON registry: 4
-- No licensed exact-taxon iNaturalist observation returned: 26
+- Catalogue research records scanned: 145
+- Records eligible for this pass: 44
+- New image candidates attached to the ID-keyed JSON registry: 11
+- No licensed exact-taxon iNaturalist observation returned: 33
 - Commons exact-name image candidates attached for human review: 0
-- No matching reusable Commons image found: 26
-- Skipped (already has image/candidate, excluded status, or unresolved/non-binomial identity): 97
+- No matching reusable Commons image found: 33
+- Skipped (already has image/candidate, excluded status, or unresolved/non-binomial identity): 101
 - API errors: 0
 
 Any candidate attached by this process is stored as `needs_review`, with the original observation URL, attribution, and photo licence. No result is automatically promoted to `cleared`.
