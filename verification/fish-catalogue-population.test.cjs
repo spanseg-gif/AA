@@ -70,6 +70,8 @@ test('the 15 marine-only Batch 01 profiles carry the national no-match screen an
   assert.ok(marineProfiles.includes('Marine Living Resources Regulations Annexures 9–10'));
   assert.ok(marineProfiles.includes('HOME KEEPING: NOT YET CHECKED'));
   assert.ok(marineProfiles.includes('Regulation 24(1)(a)'));
+  assert.ok(marineProfiles.includes('accessible eFishing permit menu (UAT copy)'));
+  assert.ok(marineProfiles.includes('DFFE recreational permit guide lists a Marine Aquarium permit'));
   assert.ok(marineProfiles.includes('separate veterinary import permit'));
 });
 
