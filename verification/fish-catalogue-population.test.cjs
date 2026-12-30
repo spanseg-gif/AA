@@ -487,6 +487,9 @@ test('fish directory exposes all records and selected profiles render their rese
   assert.match(app, /record\.commonName, record\.scientificName \|\| '', \.\.\.record\.aliases/);
   assert.match(app, /profile\.adultSizeAndFootprint/);
   assert.match(app, /profile\.communitySuitability\.verdict/);
+  assert.match(app, /Ordinary home aquarium fish: YES under this municipal animal-keeping by-law/);
+  assert.match(app, /A separate 2005 Public Amenities By-law applies in municipal parks and facilities/);
+  assert.doesNotMatch(app, /mark the municipal home-keeping answer NOT YET CHECKED/);
   assert.match(app, /profile\.southAfricaLegal/);
 });
 
