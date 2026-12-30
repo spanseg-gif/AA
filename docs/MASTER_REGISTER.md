@@ -2021,3 +2021,10 @@ Catalogue entries 151–180 have undergone an initial Feeding evidence inventory
 - Screened all 73 marine-tagged records in the current 856-fish inventory against NEMBA Government Gazette 40875, GoN 476 (30 May 2017). No exact scientific-name match was found.
 - Family-level listings and named protected marine fish in the Gazette were also reviewed; held research-only Brindle Bass and pipefish/seahorse candidates remain excluded separately.
 - This is an exact-name screen, not a synonym-complete clearance. CITES, MLRA Regulation 24, provincial and municipal controls remain separate.
+
+
+## Northern Cape Schedule 1 fish matches — 30 December 2026
+
+- Found three active fish inventory matches in Northern Cape Schedule 1: *Galaxias zebratus*, *Sandelia bainsii* and *Sandelia capensis*.
+- Section 32 requires a permit to keep, possess, import, export, transport, breed or trade specially protected fish. Section 43(1) also requires a permit to possess live fish unless Schedule 6 applies; these three are not Schedule 6 exemptions.
+- Updated all three individual fish profile/research legal notices to **Northern Cape — PERMIT NEEDED**. This is provincial, not a national TOPS listing.

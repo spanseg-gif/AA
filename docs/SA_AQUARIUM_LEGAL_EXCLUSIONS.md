@@ -1183,3 +1183,19 @@ The 2017 schedule includes marine species and family-level listings such as *Lat
 This does not clear species outside the 73-row set or resolve synonyms/historical names. Brindle Bass (*Epinephelus lanceolatus*) and pipefish/seahorse candidates remain held separately and must not be reintroduced as ordinary aquarium candidates. CITES, MLRA Regulation 24 marine aquarium permits, provincial rules and local municipal rules remain separate.
 
 Source: Government Gazette 40875, GoN 476, 30 May 2017: https://elearning.environment.gov.za/wp-content/uploads/2024/03/NEMBA-MARINE-TOPS-LISTS-GN-476.pdf
+
+
+## Northern Cape Schedule 1 — specially protected aquarium fish — 30 December 2026
+
+The Northern Cape Nature Conservation Act 9 of 2009 Schedule 1 expressly lists three fish that are present in the current AA fish inventory:
+- Cape galaxias — *Galaxias zebratus*
+- Eastern Province rocky — *Sandelia bainsii*
+- Cape kurper — *Sandelia capensis*
+
+Section 32 requires a permit to angle and not immediately release, catch, import, export, transport, keep, possess, breed or trade in any specially protected fish. Section 43(1) separately requires a permit to import, export, transport or possess live fish or spawn unless the species is listed in Schedule 6; these three are not Schedule 6 exemptions.
+
+**Northern Cape home keeping for all three: PERMIT NEEDED.** This is a provincial protected-fish rule, not a national TOPS listing. The three individual fish profile/research notes now state the Schedule 1 / section 32 rule explicitly instead of relying only on the general live-fish possession warning.
+
+Sources:
+- Northern Cape Nature Conservation Act 9 of 2009, section 32 and Schedule 1: https://kimvet.co.za/wp-content/uploads/2024/07/Northern-Cape-Nature-Conservation-Act-2009.pdf
+- Schedule 1 extract showing the three scientific names: https://phasa.co.za/uploads/Northern%20Cape%20Conservation%20Schedule%201%20%E2%80%93%20Specially%20Protected%20species.pdf

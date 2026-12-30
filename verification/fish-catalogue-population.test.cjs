@@ -1574,4 +1574,21 @@ test('South African possession and cultivation exclusions stay out of the active
 
   assert.ok(researchCatalogue.includes('EKURHULENI (INCLUDING GERMISTON) — HOME KEEPING: NOT CHECKED YET'), 'Ekurhuleni municipal uncertainty must be shown for aquarium invertebrates');
 
+  for (const id of ['galaxias-zebratus', 'sandelia-capensis']) {
+    const start = catalogueProfiles.indexOf("'" + id + "': {");
+    const end = catalogueProfiles.indexOf("\n  '", start + 5);
+    assert.ok(start >= 0 && end > start, 'Northern Cape protected fish profile missing: ' + id);
+    const chunk = catalogueProfiles.slice(start, end);
+    assert.ok(chunk.includes('NORTHERN CAPE — SPECIALLY PROTECTED FISH'));
+    assert.ok(chunk.includes('Section 32 requires a permit to keep, possess, import, export, transport, breed or trade'));
+  }
+  for (const id of ['sandelia-capensis', 'sandelia-bainsii']) {
+    const start = researchCatalogue.indexOf('id: "' + id + '"');
+    const end = researchCatalogue.indexOf('\n},', start);
+    assert.ok(start >= 0 && end > start, 'Northern Cape protected fish candidate missing: ' + id);
+    const chunk = researchCatalogue.slice(start, end);
+    assert.ok(chunk.includes('NORTHERN CAPE — SPECIALLY PROTECTED FISH'));
+    assert.ok(chunk.includes('Section 32 requires a permit to keep, possess, import, export, transport, breed or trade'));
+  }
+
 });

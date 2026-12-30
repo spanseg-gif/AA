@@ -2246,3 +2246,15 @@ The current canonical fish inventory section contains **856 entries, 856 unique 
 - This is an exact-name screen of the 73 active inventory rows. It is not a complete synonym or historical-name crosswalk, and it does not clear import/export, CITES, MLRA marine-aquarium permits, provincial rules or municipal rules.
 
 Source: Government Gazette 40875, GoN 476, 30 May 2017, “Lists of marine species that are threatened or protected, restricted activities that are prohibited and exemption from restriction”: https://elearning.environment.gov.za/wp-content/uploads/2024/03/NEMBA-MARINE-TOPS-LISTS-GN-476.pdf
+
+
+## Northern Cape Schedule 1 specially protected fish — 30 December 2026
+
+A cross-check of the current 856-fish inventory against Northern Cape Nature Conservation Act 9 of 2009 Schedule 1 found three active inventory matches:
+- *Galaxias zebratus* — Cape galaxias
+- *Sandelia bainsii* — Eastern Province rocky
+- *Sandelia capensis* — Cape kurper
+
+Section 32 requires a permit to keep, possess, import, export, transport, breed or trade in these specially protected fish. Section 43(1) also requires a permit to possess live fish or spawn unless listed in Schedule 6; none of the three is a Schedule 6 exemption. The national 2007 TOPS screen remains a separate check; this is a Northern Cape provincial listing.
+
+The three species-specific profile/research legal notes have been updated to state **Northern Cape — PERMIT NEEDED** under Schedule 1 / section 32.
