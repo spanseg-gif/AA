@@ -17,6 +17,7 @@ const taxonomy = fs.readFileSync(path.join(root, 'src/domain/taxonomy.ts'), 'utf
 const legalExclusions = fs.readFileSync(path.join(root, 'docs/SA_AQUARIUM_LEGAL_EXCLUSIONS.md'), 'utf8');
 const marineQueue = fs.readFileSync(path.join(root, 'research/catalogue/marine-crustaceans-queue.md'), 'utf8');
 const marineBatch05 = fs.readFileSync(path.join(root, 'research/catalogue/marine-crustaceans-batch-05.md'), 'utf8');
+const freshwaterCrayfishReview = fs.readFileSync(path.join(root, 'research/catalogue/freshwater-crustacean-review-01.md'), 'utf8');
 const start = register.indexOf('## Complete fish inventory');
 const end = register.indexOf('## Verification status', start);
 assert.ok(start >= 0 && end > start, 'Canonical fish inventory boundaries must exist');
@@ -189,6 +190,24 @@ test('Marine crustacean batch 63 is deduplicated and six retained candidates hav
   assert.match(marineQueue, /40 unique active marine crustacean/, 'Marine crustacean queue count must be reconciled');
   assert.match(marineBatch05, /40 unique marine crustacean/, 'Batch 63 audit must record the reconciled count');
   assert.match(legalExclusions, /supplier research batch 63/i, 'Batch 63 legal audit must be recorded');
+});
+
+
+test('Least crayfish is correctly assigned to Fresh Water and kept out of the marine legal branch', () => {
+  const p = catalogueResearch.indexOf('"id":"cambarellus-diminutus"');
+  assert.ok(p >= 0, 'Least crayfish candidate must exist');
+  const e = catalogueResearch.indexOf('},', p);
+  const record = catalogueResearch.slice(p, e);
+  assert.match(record, /"scientificName":"Cambarellus diminutus"/);
+  assert.match(record, /"waterTypes":\["Freshwater"\]/);
+  assert.match(record, /Cambarellus diminitus \(supplier misspelling\)/);
+  assert.match(record, /"sourceUrl":"https:\/\/www.gbif.org\/taxon\/7RTTK"/);
+  assert.match(catalogueResearch, /'cambarellus-diminutus': \{[\s\S]*?researchNotes:/);
+  assert.match(app, /candidate\.waterTypes\?\.includes\('Marine'\)/, 'Marine import permit note must be limited to Marine candidates');
+  assert.match(app, /candidate\.waterTypes\?\.includes\('Freshwater'\)/, 'Freshwater crayfish must use a separate legal note');
+  assert.match(freshwaterCrayfishReview, /NEMBA List 9 \(2020\)/);
+  assert.match(freshwaterCrayfishReview, /Home keeping: NOT CHECKED YET/);
+  assert.match(freshwaterCrayfishReview, /not a marine or brackish species/i);
 });
 
 test('pending fish are not silently listed as confirmed freshwater', () => {
