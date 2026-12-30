@@ -64,3 +64,13 @@ Do not add a candidate first and check legal restrictions later. Each section re
 - Marine mollusc possession/keeping remains **NOT CHECKED YET** pending written DFFE clarification of MLRA Regulation 55(1). Collection requires a permit; import, domestic trade, provincial transport and municipal rules remain separate checks.
 - All six remain research-only. Species-specific adult size, feeding and complete husbandry profiles, image rights and live rendering are not yet cleared.
 - Detailed record: `research/catalogue/invertebrates/marine-mollusc-batch-64.md`.
+
+## Marine mollusc intake — Batch 65 — 30 December 2026
+
+- Added three new gastropod research candidates: *Cerithium caeruleum*, *Nassarius vibex* and *Strombus alatus*.
+- Accepted scientific names and aliases were checked against the current source before insertion; no duplicate record was found.
+- Pre-add legal screening compared these names and synonyms against the AA exclusion register, MLRA Annexure 9, NEMBA 2020 List 10, Marine TOPS Notice 476/2017 and CITES Appendices valid from 5 March 2026. No exact prohibited/listed taxon or applicable higher-taxon match was identified. Queen Conch (*Strombus gigas*) remains distinct from *Strombus alatus*.
+- Home keeping/possession remains **NOT CHECKED YET** pending DFFE clarification of MLRA Regulation 55(1). Collection, import, domestic trade, provincial movement and municipal rules remain separate checks.
+- All three remain research-only. Complete care profiles, compatibility, image rights and live rendering remain outstanding.
+- The hard-coded CITES candidate count in the source was stale and has been replaced with a dated batch-report reference rather than a misleading fixed count.
+- Full report: `research/catalogue/invertebrates/marine-mollusc-batch-65.md`.
