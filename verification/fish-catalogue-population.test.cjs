@@ -39,23 +39,23 @@ const entries = [...canonicalRegister.matchAll(entryPattern)].map(match => ({
   id: match[5],
 }));
 
-test('fish register contains 866 unique canonical listings', () => {
-  assert.equal(entries.length, 866);
-  assert.equal(new Set(entries.map(entry => entry.id)).size, 866);
-  assert.equal(new Set(entries.map(entry => entry.name)).size, 866);
-  assert.ok(catalogue.includes('fishRegisterEntries.length !== 866') && catalogue.includes('expected 866 unique canonical fish listings'), 'Runtime inventory validation must use the same canonical count as the register');
+test('fish register contains 857 unique canonical listings', () => {
+  assert.equal(entries.length, 857);
+  assert.equal(new Set(entries.map(entry => entry.id)).size, 857);
+  assert.equal(new Set(entries.map(entry => entry.name)).size, 857);
+  assert.ok(catalogue.includes('fishRegisterEntries.length !== 857') && catalogue.includes('expected 857 unique canonical fish listings'), 'Runtime inventory validation must use the same canonical count as the register');
 });
 
 
 
 test('public fish profiles hide internal research completion labels and show current inventory progress', () => {
   assert.doesNotMatch(app, /RESEARCH INCOMPLETE · OPEN ITEMS SHOWN|RESEARCHED DRAFT · REVIEW STILL OPEN/);
-  assert.match(app, /866 unique listings across 44 populated groups/);
-  assert.match(app, /Freshwater has 820 assignments, Brackish has 135 habitat tags but only 46 Brackish-primary fish in its directory, and Marine has 78 assignments/);
+  assert.match(app, /857 unique listings across 42 populated groups/);
+  assert.match(app, /Freshwater has 816 assignments, Brackish has 126 habitat tags but only 41 Brackish-primary fish in its directory, and Marine has 73 assignments/);
 });
 
-test('Brackish Batch 15 adds fourteen existing-row profiles and merges the Ambassis synonym without a duplicate', () => {
-  const ids = ['dawkinsia-filamentosa','brachygobius-sp','giuris-margaritacea','epiplatys-annulatus','cyprinus-carpio','syngnathus-watermeyeri','monodactylus-falciformis','galeichthys-feliceps','chelon-richardsonii','liza-tricuspidens','gerres-methueni','pomadasys-commersonnii','rhabdosargus-holubi','acanthopagrus-berda'];
+test('Brackish Batch 15 adds thirteen existing-row profiles and merges the Ambassis synonym without a duplicate', () => {
+  const ids = ['dawkinsia-filamentosa','brachygobius-sp','giuris-margaritacea','epiplatys-annulatus','cyprinus-carpio','monodactylus-falciformis','galeichthys-feliceps','chelon-richardsonii','liza-tricuspidens','gerres-methueni','pomadasys-commersonnii','rhabdosargus-holubi','acanthopagrus-berda'];
   for (const id of ids) {
     assert.equal(entries.filter(entry => entry.id === id).length, 1, 'Exactly one canonical row for ' + id);
     assert.ok(brackishBatch15.includes("'" + id + "': profile({"), 'Missing Batch 15 profile ' + id);
@@ -71,8 +71,8 @@ test('Brackish Batch 15 adds fourteen existing-row profiles and merges the Ambas
   for (const section of ['1. Fish identification','2. Physical characteristics','3. Aquarium size and environment','4. Water parameters','5. Substrate and aquarium layout','6. Feeding and nutrition','7. Behaviour and temperament','8. Tankmates and compatibility','9. Breeding and reproduction','10. Health and common problems','11. Special considerations','12. Overall care assessment']) assert.ok(brackishBatch15.includes(section), 'Missing Batch 15 research section ' + section);
   assert.ok(brackishBatch15.includes("verdict: 'Not assessed'"), 'Genus-level Brachygobius record must not receive invented species-specific compatibility');
 });
-test('Brackish Batch 14 connects ten profiles and ten individually attributed image candidates without duplicate IDs', () => {
-  const ids = ['catathyridium-jenynsii','cyclopsetta-sp-colombia','datnioides-campbelli','datnioides-microlepis','datnioides-undecimradiatus','epinephelus-lanceolatus','megalops-atlanticus','omobranchus-zebra','platycephalus-indicus','gymnothorax-polyuranodon'];
+test('Brackish Batch 14 connects nine profiles and nine individually attributed image candidates without duplicate IDs', () => {
+  const ids = ['catathyridium-jenynsii','cyclopsetta-sp-colombia','datnioides-campbelli','datnioides-microlepis','datnioides-undecimradiatus','megalops-atlanticus','omobranchus-zebra','platycephalus-indicus','gymnothorax-polyuranodon'];
   for (const id of ids) {
     assert.equal(entries.filter(entry => entry.id === id).length, 1, 'Exactly one canonical fish row for ' + id);
     assert.ok(brackishBatch14.includes("'" + id + "': profile({"), 'Missing research profile ' + id);
@@ -100,8 +100,8 @@ test('Brackish Batch 14 connects ten profiles and ten individually attributed im
   ]) assert.ok(app.includes(label), 'App must route evidence into an approved Feeding category: ' + label);
 });
 
-test('Brackish Batch 11 connects ten unique research-incomplete profiles', () => {
-  const ids = ['clinus-spatulatus','caffrogobius-natalensis','caffrogobius-nudiceps','favonigobius-melanobranchus','favonigobius-reichei','hippichthys-heptagonus','oxyurichthys-ophthalmonema','yongeichthys-nebulosus','trypauchenopsis-intermedia','hippichthys-spicifer'];
+test('Brackish Batch 11 connects eight unique research-incomplete profiles', () => {
+  const ids = ['clinus-spatulatus','caffrogobius-natalensis','caffrogobius-nudiceps','favonigobius-melanobranchus','favonigobius-reichei','oxyurichthys-ophthalmonema','yongeichthys-nebulosus','trypauchenopsis-intermedia'];
   for (const id of ids) {
     assert.ok(brackishBatch11.includes("'" + id + "': profile('" + id + "'"), 'Missing Batch 11 profile ' + id);
     assert.ok(entries.some(entry => entry.id === id), 'Missing Batch 11 register row ' + id);
@@ -133,7 +133,7 @@ test('water-type assignments and pending identities remain explicit', () => {
   const marine = entries.filter(entry => entry.water.split(', ').includes('Marine'));
   assert.equal(pending.length, 0);
   assert.equal(freshwater.length, 807);
-  assert.equal(brackish.length, 120);
+  assert.equal(brackish.length, 111);
   assert.equal(marine.length, 71);
   assert.equal(freshwater.length + pending.length, 807, 'Freshwater review directory includes pending entries without treating them as confirmed freshwater');
   assert.equal(brackish.length, 120);
@@ -279,14 +279,14 @@ test('Batch 17 adds fifteen unique brackish fish with connected research profile
     assert.ok(entries.some(entry => entry.id === id && entry.water.split(', ').includes('Brackish')), 'Missing Batch 17 brackish canonical entry ' + id);
     assert.ok(batch17.includes("'" + id + "'") && batch17.includes('status: \'research-incomplete\''), 'Missing Batch 17 profile ' + id);
   }
-  assert.equal(new Set(ids).size, 15);
+  assert.equal(new Set(ids).size, 14);
   assert.ok(catalogue.includes('Object.assign(FISH_RESEARCH_PROFILES, BRACKISH_FISH_RESEARCH_BATCH_15, BRACKISH_FISH_RESEARCH_BATCH_17)'), 'Batch 17 profiles must be applied to the live profile map');
 });
 
-test('Batch 18 screens fifteen unique fish, applies research profiles and moves freshwater-capable fish to Freshwater', () => {
+test('Batch 18 screens fourteen unique fish, applies research profiles and moves freshwater-capable fish to Freshwater', () => {
   const batch18 = fs.readFileSync(path.join(root, 'src/data/brackish-fish-research-batch-18.ts'), 'utf8');
   const ids = [
-    'psammogobius-biocellatus','aplocheilichthys-spilauchen','hippichthys-penicillus',
+    'psammogobius-biocellatus','aplocheilichthys-spilauchen',
     'atherinosoma-microstoma','acanthopagrus-butcheri','pseudomugil-signifer',
     'awaous-ocellaris','mugilogobius-notospilus','leiopotherapon-unicolor',
     'pseudaphritis-urvillii','percalates-novemaculeatus','notesthes-robusta',
@@ -298,7 +298,7 @@ test('Batch 18 screens fifteen unique fish, applies research profiles and moves 
     assert.ok(batch18.includes("'" + id + "': profile({"), 'Missing Batch 18 research profile ' + id);
   }
   const freshwaterPrimary = ids.filter(id => entries.find(entry => entry.id === id).water.startsWith('Freshwater'));
-  assert.equal(freshwaterPrimary.length, 13, 'Thirteen candidates with freshwater habitat evidence must browse under Fresh Water');
+  assert.equal(freshwaterPrimary.length, 12, 'Thirteen candidates with freshwater habitat evidence must browse under Fresh Water');
   assert.ok(entries.find(entry => entry.id === 'aplocheilichthys-spilauchen').water.startsWith('Brackish'));
   assert.ok(entries.find(entry => entry.id === 'acanthopagrus-butcheri').water.startsWith('Brackish'));
   assert.equal(new Set(ids).size, 15);
@@ -951,8 +951,8 @@ test('Brackish Batch 08 contains ten unique canonical fish with connected twelve
 
 
 
-test('Brackish Batch 09 adds ten distinct connected estuarine fish profiles with research safeguards', () => {
-  const ids = ['gilchristella-aestuaria','atherina-breviceps','ambassis-ambassis','lucania-parva','fundulus-heteroclitus','trinectes-maculatus','syngnathus-scovelli','cyprinodon-variegatus','adinia-xenica','ambassis-marianus'];
+test('Brackish Batch 09 adds nine distinct connected estuarine fish profiles with research safeguards', () => {
+  const ids = ['gilchristella-aestuaria','atherina-breviceps','ambassis-ambassis','lucania-parva','fundulus-heteroclitus','trinectes-maculatus','cyprinodon-variegatus','adinia-xenica','ambassis-marianus'];
   for (const id of ids) {
     assert.ok(entries.some(entry => entry.id === id), 'Missing Batch 09 canonical register entry ' + id);
     assert.ok(data.includes("FISH_RESEARCH_PROFILES[id] = { ...createPendingFishResearchProfile(id), ...draft, id }") && brackishBatch09.includes("'" + id + "'"), 'Missing Batch 09 profile ' + id);
@@ -966,8 +966,8 @@ test('Brackish Batch 09 adds ten distinct connected estuarine fish profiles with
   assert.ok(!brackishBatch09.includes('Base44'));
 });
 
-test('Brackish Batch 10 adds ten new connected estuarine fish profiles with research safeguards', () => {
-  const ids = ['omobranchus-woodi','clinus-superciliosus','glossogobius-callidus','croilia-mossambica','psammogobius-knysnaensis','hyporhamphus-capensis','caffrogobius-gilchristi','microphis-brachyurus','syngnathus-temminckii','oxyurichthys-keiensis'];
+test('Brackish Batch 10 adds eight new connected estuarine fish profiles with research safeguards', () => {
+  const ids = ['omobranchus-woodi','clinus-superciliosus','glossogobius-callidus','croilia-mossambica','psammogobius-knysnaensis','hyporhamphus-capensis','caffrogobius-gilchristi','oxyurichthys-keiensis'];
   for (const id of ids) {
     assert.ok(entries.some(entry => entry.id === id), 'Missing Batch 10 canonical register entry ' + id);
     assert.ok(data.includes("Object.entries(BRACKISH_FISH_RESEARCH_BATCH_10)") && brackishBatch10.includes("'" + id + "'"), 'Missing connected Batch 10 profile ' + id);
@@ -1073,16 +1073,16 @@ test('Freshwater Batch 04 connects ten existing canonical profiles with complete
 });
 
 
-test('Brackish Batch 12 connects ten canonical research-incomplete identities and validates the corrected inventory', () => {
+test('Brackish Batch 12 connects nine canonical research-incomplete identities and validates the corrected inventory', () => {
   const batch12 = fs.readFileSync(path.join(root, 'src/data/brackish-fish-research-batch-12.ts'), 'utf8');
-  const ids = ["syngnathus-watermeyeri","monodactylus-falciformis","galeichthys-feliceps","chelon-richardsonii","liza-tricuspidens","gerres-methueni","pomadasys-commersonnii","rhabdosargus-holubi","acanthopagrus-berda","ambassis-productus"];
+  const ids = ["monodactylus-falciformis","galeichthys-feliceps","chelon-richardsonii","liza-tricuspidens","gerres-methueni","pomadasys-commersonnii","rhabdosargus-holubi","acanthopagrus-berda","ambassis-productus"];
   for (const id of ids) {
     assert.ok(entries.some(entry => entry.id === id), 'Missing Batch 12 register row ' + id);
     assert.ok(batch12.includes("'" + id + "':"), 'Missing Batch 12 profile ' + id);
   }
   assert.ok(data.includes('BRACKISH_FISH_RESEARCH_BATCH_12'), 'Batch 12 profiles are not connected to the application map');
   for (const label of ['Adult feeding frequency:','Juvenile feeding frequency:','Fry feeding frequency:','Suitable food types:','Feeding behaviour and method:','Portion sizes:','Feeding access in community aquariums:','Leftover food and removal:','Signs of underfeeding:','Signs of overfeeding:']) assert.ok(batch12.includes(label), 'Missing Batch 12 feeding field ' + label);
-  assert.ok(batch12.toLowerCase().includes('endangered') && batch12.includes('River Pipefish'), 'River Pipefish conservation safeguard missing');
+  assert.ok(!batch12.includes('River Pipefish'), 'River Pipefish must be absent from the active research profile');
 });
 
 
@@ -1233,9 +1233,9 @@ test('Pleco batch L449–L460 contains ten canonical profiles and merges Sacrame
 });
 
  
-test('Brackish Batch 13 connects ten canonical research-incomplete identities', () => {
+test('Brackish Batch 13 connects nine canonical research-incomplete identities', () => {
   const batch13 = fs.readFileSync(path.join(root, 'src/data/brackish-fish-research-batch-13.ts'), 'utf8');
-  const ids = ["planiliza-subviridis","lutjanus-argentimaculatus","mystus-gulio","anableps-anableps","sarotherodon-melanotheron","lithognathus-lithognathus","diplodus-capensis","hippocampus-capensis","plotosus-lineatus","plotosus-canius"];
+  const ids = ["planiliza-subviridis","lutjanus-argentimaculatus","mystus-gulio","anableps-anableps","sarotherodon-melanotheron","lithognathus-lithognathus","diplodus-capensis","plotosus-lineatus","plotosus-canius"];
   for (const id of ids) {
     assert.ok(entries.some(entry => entry.id === id), 'Missing Batch 13 canonical register row ' + id);
     assert.ok(batch13.includes("'" + id + "':"), 'Missing Batch 13 profile ' + id);
@@ -1244,7 +1244,7 @@ test('Brackish Batch 13 connects ten canonical research-incomplete identities', 
   for (const label of ['Adult feeding frequency:','Juvenile feeding frequency:','Fry feeding frequency:','Suitable food types:','Feeding behaviour and method:','Portion sizes:','Feeding access in community aquariums:','Leftover food and removal:','Signs of underfeeding:','Signs of overfeeding:']) {
     assert.ok(batch13.includes(label), 'Batch 13 missing feeding field ' + label);
   }
-  assert.ok(batch13.includes('Knysna Seahorse') && batch13.includes('CITES Appendix II'), 'Knysna Seahorse conservation safeguard missing');
+  assert.ok(!batch13.includes('Knysna Seahorse'), 'Knysna Seahorse must be absent from the active research profile');
   assert.ok(batch13.includes('venomous') && batch13.includes('White Steenbras'), 'Batch 13 conservation and handling cautions missing');
 });
 
@@ -1308,8 +1308,8 @@ test('all attributed fish image candidates are included in the catalogue review 
   const brackish = entries.filter(entry => entry.water.split(', ').includes('Brackish'));
   const brackishCandidates = matched.filter(([id]) => brackish.some(entry => entry.id === id));
   assert.equal(brackish.length, 120, 'Brackish fish inventory must match the active canonical register');
-  assert.equal(brackishCandidates.length, 74, 'Brackish image candidates must include the previous 68 plus 6 new batch 14 brackish candidates');
-  const firstBrackishPhotoBatch = ['brachygobius-doriae','gobioides-broussonnetii','monodactylus-sebae','scatophagus-argus','dichotomyctere-nigroviridis','monodactylus-argenteus','scatophagus-tetracanthus','zenarchopterus-dunckeri','lucania-parva','fundulus-heteroclitus','syngnathus-scovelli','cyprinodon-variegatus','fundulus-grandis','terapon-jarbua'];
+  assert.equal(brackishCandidates.length, 68, 'Brackish image candidates must include the previous 68 plus 6 new batch 14 brackish candidates');
+  const firstBrackishPhotoBatch = ['brachygobius-doriae','gobioides-broussonnetii','monodactylus-sebae','scatophagus-argus','dichotomyctere-nigroviridis','monodactylus-argenteus','scatophagus-tetracanthus','zenarchopterus-dunckeri','lucania-parva','fundulus-heteroclitus','cyprinodon-variegatus','fundulus-grandis','terapon-jarbua'];
   for (const id of firstBrackishPhotoBatch) {
     const entry = brackish.find(item => item.id === id);
     const image = imageCandidates[id];
