@@ -249,12 +249,12 @@ jobs:
             await page.locator('.dashboard-tile').filter({ hasText: 'Hermit crabs' }).first().click();
             const crustaceanSearch = page.locator('.directory-search input').last();
             await crustaceanSearch.fill('Electric blue hermit crab');
-            const hermitCrabGrid = page.locator('.candidate-research-grid').last();
+            const hermitCrabGrid = page.locator('.candidate-research-grid:visible').last();
             const electricBlueHermitRow = hermitCrabGrid.locator('[aria-label="Open Electric blue hermit crab individual entry"]');
             await electricBlueHermitRow.waitFor({ state: 'visible', timeout: 20000 });
             await electricBlueHermitRow.click();
             await hermitCrabGrid.locator('.back-button').waitFor({ state: 'visible', timeout: 20000 });
-            const electricBlueHermitCard = hermitCrabGrid.locator('.candidate-research-card').first();
+            const electricBlueHermitCard = hermitCrabGrid.locator('.candidate-research-card:visible').filter({ hasText: 'Electric blue hermit crab' }).first();
             await electricBlueHermitCard.waitFor({ state: 'visible', timeout: 20000 });
             await electricBlueHermitCard.locator('details summary').click();
             const electricBlueHermitText = await electricBlueHermitCard.innerText();
@@ -270,12 +270,12 @@ jobs:
             await page.locator('.dashboard-tile').filter({ hasText: 'Peppermint shrimp' }).first().click();
             const peppermintSearch = page.locator('.directory-search input').last();
             await peppermintSearch.fill('Florida peppermint shrimp');
-            const peppermintGrid = page.locator('.candidate-research-grid').last();
+            const peppermintGrid = page.locator('.candidate-research-grid:visible').last();
             const floridaPeppermintRow = peppermintGrid.locator('[aria-label="Open Florida peppermint shrimp individual entry"]');
             await floridaPeppermintRow.waitFor({ state: 'visible', timeout: 20000 });
             await floridaPeppermintRow.click();
             await peppermintGrid.locator('.back-button').waitFor({ state: 'visible', timeout: 20000 });
-            const floridaPeppermintCard = peppermintGrid.locator('.candidate-research-card').first();
+            const floridaPeppermintCard = peppermintGrid.locator('.candidate-research-card:visible').filter({ hasText: 'Florida peppermint shrimp' }).first();
             await floridaPeppermintCard.waitFor({ state: 'visible', timeout: 20000 });
             await floridaPeppermintCard.locator('details summary').click();
             const floridaPeppermintText = await floridaPeppermintCard.innerText();
@@ -293,7 +293,7 @@ jobs:
             await page.locator('.dashboard-tile').filter({ hasText: 'Other marine shrimp' }).first().click();
             const bumblebeeSearch = page.locator('.directory-search input').last();
             await bumblebeeSearch.fill('Bumblebee shrimp');
-            const bumblebeeGrid = page.locator('.candidate-research-grid').last();
+            const bumblebeeGrid = page.locator('.candidate-research-grid:visible').last();
             const bumblebeeRow = bumblebeeGrid.locator('[aria-label="Open Bumblebee shrimp individual entry"]');
             await bumblebeeRow.waitFor({ state: 'visible', timeout: 20000 });
             await bumblebeeRow.click();
