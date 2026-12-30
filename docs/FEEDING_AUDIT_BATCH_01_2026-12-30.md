@@ -38,7 +38,7 @@ The first 30 catalogue entries contain **20 connected species-specific diet/feed
 
 These records retain the nine-heading template, but the initial research-profile source scan found no species-specific Feeding note under their canonical inventory IDs. They remain unresolved; this is not evidence that the fish do not eat or that a generic diet is appropriate.
 
-2. Banded archerfish — inventory ID `toxotes-jaculator`; a researched profile exists as `toxotes-jaculatrix` but is not connected under the inventory ID. Resolve the identity-key mismatch before marking its Feeding audit passed.  
+
 21. Banded tilapia — `tilapia-sparrmanii`  
 22. Blue acara — `andinoacara-pulcher`  
 23. Blue neon cichlid — `paracyprichromis-nigripinnis`  
