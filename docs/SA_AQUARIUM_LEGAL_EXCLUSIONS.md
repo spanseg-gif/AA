@@ -1575,11 +1575,11 @@ Ten additional marine crustacean candidates were checked before catalogue insert
 
 Full species notes and sources: `research/catalogue/marine-crustaceans-batch-03.md`.
 
-## Marine crustacean batch 61 — retrospective legal reconciliation and three pre-add additions — 30 December 2026
+## Marine crustacean batch 61 — retrospective legal reconciliation and two active additions — 30 December 2026
 
-The following 12 active marine crustacean identities were checked: *Calcinus elegans*, *Enoplometopus debelius*, *Enoplometopus occidentalis*, *Lysmata grabhami*, *Lysmata kuekenthali*, *Ancylomenes pedersoni*, *Hymenocera picta*, *Rhynchocinetes durbanensis*, *Saron marmoratus*, *Stenopus tenuirostris*, *Dardanus megistos*, *Dardanus pedunculatus* and *Stenopus scutellatus*. Ten records were already present when the audit resumed; their check is retrospective. Two further species were screened and inserted; *Dardanus pedunculatus* was screened but held outside the active aquarium catalogue because specialist aquarium references say it is not collected for the home aquarium trade.
+The following 12 active marine crustacean identities were checked: *Calcinus elegans*, *Enoplometopus debelius*, *Enoplometopus occidentalis*, *Lysmata grabhami*, *Lysmata kuekenthali*, *Ancylomenes pedersoni*, *Hymenocera picta*, *Rhynchocinetes durbanensis*, *Saron marmoratus*, *Stenopus tenuirostris*, *Dardanus megistos* and *Stenopus scutellatus*. Ten records were already present when the audit resumed; their check is retrospective. Two further species were screened and inserted. *Dardanus pedunculatus* was also screened but held outside the active aquarium catalogue because specialist aquarium references say it is not collected for the home aquarium trade.
 
-- **NEMBA List 10:** no exact listed-taxon match among the 13 names. List 10 includes other named taxa such as *Carcinus maenas*, *Fenneropenaeus indicus*, *Litopenaeus vannamei* and *Penaeus monodon*; these are not synonyms of the records reviewed here.
+- **NEMBA List 10:** no exact listed-taxon match among the 12 active names or the separately screened *Dardanus pedunculatus*. List 10 includes other named taxa such as *Carcinus maenas*, *Fenneropenaeus indicus*, *Litopenaeus vannamei* and *Penaeus monodon*; these are not synonyms of the records reviewed here.
 - **NEMBA List 9:** freshwater-invertebrate schedule; not used as a marine clearance. Existing freshwater crayfish restrictions remain unchanged.
 - **MLRA Annexure 9:** no candidate matches a named prohibited group. *Enoplometopus* reef lobsters belong to Enoplometopidae, not the prohibited rock-lobster family Palinuridae. *Calcinus* and *Dardanus* are hermit crabs in Diogenidae. The shrimp genera are outside the named Annexure 9 groups.
 - **Marine TOPS Notice 476/2017:** exact-name/genus searches for the reviewed candidates returned no match.
