@@ -517,6 +517,30 @@ test('28 approved Corydoradinae additions are present as research candidates wit
   assert.match(additions, /No photograph is assigned pending that review/);
 });
 
+test('Every fish profile uses the shared nine-category Feeding template, including custom Batch 14 profiles', () => {
+  const expected = [
+    'Adult feeding frequency',
+    'Juvenile feeding frequency',
+    'Fry feeding frequency and first foods',
+    'Breeding and recovery feeding',
+    'Portion sizes and signs of inadequate or excessive feeding',
+    'Food variety, suitable food types, rotation and nutritional balance',
+    'Food size, preparation and suitable prepared foods',
+    'Natural diet, feeding classification and feeding adaptations',
+    'Feeding behaviour, food access and feeding management'
+  ];
+  const sharedStart = data.indexOf("{ section: '6. Feeding and nutrition'");
+  const sharedEnd = data.indexOf("  { section: '7. Behaviour and temperament'", sharedStart);
+  const shared = data.slice(sharedStart, sharedEnd);
+  const customStart = brackishBatch14.indexOf("const batch14ResearchChecklist");
+  const customEnd = brackishBatch14.indexOf("const profile =", customStart);
+  const custom = brackishBatch14.slice(customStart, customEnd);
+  for (const [label, source] of [['shared checklist', shared], ['Batch 14 custom checklist', custom]]) {
+    assert.equal((source.match(/^    '/gm) || []).length, 9, label + ' must expose exactly nine Feeding headings');
+    for (const heading of expected) assert.ok(source.includes("'" + heading + "'"), label + ' missing ' + heading);
+  }
+});
+
 test('Feeding checklist has exactly nine approved categories and retains the expanded research prompts', () => {
   const start = data.indexOf('export const FISH_FEEDING_SUBCATEGORIES = [');
   const end = data.indexOf('] as const;', start);
@@ -673,7 +697,7 @@ test("Adolfo's Cory size and aquarium footprint guidance is concise and not dupl
 });
 
 
-test('Kieser Pleco L003 has a researched 12-section profile and ten distinct feeding fields', () => {
+test('Kieser Pleco L003 has a researched 12-section profile and legacy feeding evidence labels', () => {
   assert.ok(data.includes("'pleco-l003': {"));
   assert.ok(data.includes('Kieser Pleco — Baryancistrus sp. L003'));
   for (const label of ['Adult feeding frequency:', 'Juvenile feeding frequency:', 'Fry feeding frequency:', 'Suitable food types:', 'Feeding behaviour and method:', 'Portion sizes:', 'Feeding access in community aquariums:', 'Leftover food and removal:', 'Signs of underfeeding:', 'Signs of overfeeding:']) {
@@ -683,7 +707,7 @@ test('Kieser Pleco L003 has a researched 12-section profile and ten distinct fee
 });
 
 
-test('Pleco L004/L005, L006, L007 and L008 research profiles contain all twelve sections and ten feeding fields', () => {
+test('Pleco L004/L005, L006, L007 and L008 research profiles contain all twelve sections and legacy feeding evidence labels', () => {
   for (const id of ['pleco-l004', 'pleco-l006', 'pleco-l007', 'pleco-l008', 'pleco-l028', 'pleco-l073']) {
     assert.ok(data.includes("'" + id + "': {"), 'Missing research profile ' + id);
     for (const section of ['1. Fish identification', '2. Physical characteristics', '3. Aquarium size and environment', '4. Water parameters', '5. Substrate and aquarium layout', '6. Feeding and nutrition', '7. Behaviour and temperament', '8. Tankmates and compatibility', '9. Breeding and reproduction', '10. Health and common problems', '11. Special considerations', '12. Overall care assessment']) {
@@ -751,7 +775,7 @@ test('Pleco duplicate identity audit: confirmed aliases resolve to one canonical
 });
 
 
-test('next pleco batch has ten profiles and ten distinct feeding fields', () => {
+test('next pleco batch has ten profiles and legacy feeding evidence labels', () => {
   const ids = ['pleco-l009','pleco-l011','pleco-l014','pleco-l015','pleco-l016','pleco-l017','pleco-l019','pleco-l020','pleco-l024','pleco-l025'];
   for (const id of ids) {
     assert.ok(entries.some(entry => entry.id === id), 'Missing canonical register entry: ' + id);
@@ -764,7 +788,7 @@ test('next pleco batch has ten profiles and ten distinct feeding fields', () => 
 });
 
 
-test('brackish and estuarine batch 16 contains ten unique research drafts with ten feeding subfields', () => {
+test('brackish and estuarine batch 16 contains ten unique research drafts with legacy feeding evidence labels', () => {
   const ids = ['scatophagus-tetracanthus','zenarchopterus-dunckeri','omobranchus-zebra','oryzias-javanicus','fundulus-grandis','zenarchopterus-dispar','terapon-jarbua','datnioides-campbelli','polynemus-paradiseus','oryzias-dancena'];
   for (const id of ids) {
     assert.ok(entries.some(entry => entry.id === id), 'Missing brackish batch listing: ' + id);
@@ -812,7 +836,7 @@ test('brackish profile batch 03 reviews six existing fish profiles without addin
 });
 
 
-test('Brackish batch 05 adds three unique canonical entries with connected research profiles and ten feeding fields', () => {
+test('Brackish batch 05 adds three unique canonical entries with connected research profiles and legacy feeding evidence labels', () => {
   const expected = [
     ['platystacus-cotylephorus', 'Banded Banjo Catfish', 'Freshwater, Brackish'],
     ['pseudomugil-cyanodorsalis', 'Neon Blue-eye', 'Freshwater, Brackish, Marine'],
@@ -834,7 +858,7 @@ test('Brackish batch 05 adds three unique canonical entries with connected resea
 });
 
 
-test('Brackish batch 06 adds two unique canonical entries with connected research profiles and ten feeding fields', () => {
+test('Brackish batch 06 adds two unique canonical entries with connected research profiles and legacy feeding evidence labels', () => {
   const expected = [
     ['ariopsis-seemanni', 'Colombian Shark Catfish', 'Freshwater, Brackish, Marine'],
     ['polynemus-multifilis', 'Elegant Paradise Fish', 'Freshwater, Brackish'],
@@ -854,7 +878,7 @@ test('Brackish batch 06 adds two unique canonical entries with connected researc
   assert.ok(namedSourceLines.every(line => line.includes('sources:') || line.includes('label:')), 'Source names must appear only in bottom References entries');
 });
 
-test('Brackish batch 07 adds three unique canonical entries with connected research profiles and ten feeding fields', () => {
+test('Brackish batch 07 adds three unique canonical entries with connected research profiles and legacy feeding evidence labels', () => {
   const expected = [
     ['bostrychus-sinensis', 'Four-eyed Sleeper', 'Freshwater, Brackish, Marine'],
     ['butis-butis', 'Duckbill Sleeper', 'Freshwater, Brackish'],
@@ -876,7 +900,7 @@ test('Brackish batch 07 adds three unique canonical entries with connected resea
 });
 
 
-test('Brackish Batch 08 contains ten unique canonical fish with connected twelve-section profiles and ten feeding fields', () => {
+test('Brackish Batch 08 contains ten unique canonical fish with connected twelve-section profiles and legacy feeding evidence labels', () => {
   const expected = [
     ['neovespicula-depressifrons', 'Leaf Goblinfish', 'Brackish, Marine'],
     ['mugilogobius-tigrinus', 'Tiger Dwarf Goby', 'Brackish'],
@@ -913,7 +937,7 @@ test('Brackish Batch 09 adds ten distinct connected estuarine fish profiles with
     assert.ok(entries.some(entry => entry.id === id), 'Missing Batch 09 canonical register entry ' + id);
     assert.ok(data.includes("FISH_RESEARCH_PROFILES[id] = { ...createPendingFishResearchProfile(id), ...draft, id }") && brackishBatch09.includes("'" + id + "'"), 'Missing Batch 09 profile ' + id);
   }
-  assert.equal((brackishBatch09.match(/Adult feeding frequency:/g) || []).length, 1, 'Batch 09 must define the shared ten-field feeding template');
+  assert.equal((brackishBatch09.match(/Adult feeding frequency:/g) || []).length, 1, 'Batch 09 must define the shared adult-frequency evidence field');
   for (const label of ['Adult feeding frequency:','Juvenile feeding frequency:','Fry feeding frequency:','Suitable food types:','Feeding behaviour and method:','Portion sizes:','Feeding access in community aquariums:','Leftover food and removal:','Signs of underfeeding:','Signs of overfeeding:']) {
     assert.ok(brackishBatch09.includes(label), 'Batch 09 missing feeding field ' + label);
   }
@@ -936,7 +960,7 @@ test('Brackish Batch 10 adds ten new connected estuarine fish profiles with rese
   assert.ok(!brackishBatch10.includes('Base44'));
 });
 
-test('Pleco research batch L211–L290 adds ten connected canonical profiles with all ten feeding fields', () => {
+test('Pleco research batch L211–L290 adds ten connected canonical profiles with all legacy feeding evidence labels', () => {
   const ids = ['pleco-l211','pleco-l213','pleco-l218','pleco-l221','pleco-l224','pleco-l233','pleco-l240','pleco-l265','pleco-l289','pleco-l290'];
   for (const id of ids) {
     assert.ok(data.includes("FISH_RESEARCH_PROFILES['" + id + "']"), 'Missing connected pleco profile ' + id);
@@ -1042,7 +1066,7 @@ test('Brackish Batch 12 connects ten canonical research-incomplete identities an
 });
 
 
-test('Pleco research batch L395–L406 enriches ten existing records with common-name-first profiles and all ten feeding fields', () => {
+test('Pleco research batch L395–L406 enriches ten existing records with common-name-first profiles and all legacy feeding evidence labels', () => {
   const profiles = [
     ['pleco-l395', 'Madeira Panaqolus'],
     ['pleco-l396', 'Tambopata Ancistrus'],
@@ -1086,7 +1110,7 @@ test('Pleco research batch L395–L406 enriches ten existing records with common
 });
 
  
-test('Pleco research batch L407–L417 enriches ten existing records, preserves L-number identity safeguards and includes all ten feeding fields', () => {
+test('Pleco research batch L407–L417 enriches ten existing records, preserves L-number identity safeguards and includes all legacy feeding evidence labels', () => {
   const profiles = [
     ['pleco-l407', 'Giant Hystrix Cactus Pleco'],
     ['pleco-l408', 'Patía Rubbernose Pleco'],
@@ -1132,7 +1156,7 @@ test('Pleco research batch L407–L417 enriches ten existing records, preserves 
 });
 
 
-test('Pleco research batch L428–L437 enriches ten existing records with ten feeding fields and preserves identity conflicts', () => {
+test('Pleco research batch L428–L437 enriches ten existing records with legacy feeding evidence labels and preserves identity conflicts', () => {
   const ids = ['pleco-l428','pleco-l429','pleco-l430','pleco-l431','pleco-l432','pleco-l433','pleco-l434','pleco-l435','pleco-l436','pleco-l437'];
   const labels = ['Adult feeding frequency:','Juvenile feeding frequency:','Fry feeding frequency:','Suitable food types:','Feeding behaviour and method:','Portion sizes:','Feeding access in community aquariums:','Leftover food and removal:','Signs of underfeeding:','Signs of overfeeding:'];
   for (const id of ids) {
