@@ -201,8 +201,8 @@ test('Marine crustacean batch 03 has ten unique screened identities connected to
     assert.ok(taxonomy.includes("'" + group + "'"), group + ' must be a visible Marine Water subcategory');
   }
   assert.match(app, /currentCategory\.id === 'crustaceans'/, 'Crustaceans must use the candidate detail renderer');
-  assert.match(catalogueResearch, /Home keeping: NOT CHECKED YET pending written DFFE clarification/, 'The private home-keeping legal hold must remain in internal research');
-  assert.match(catalogueResearch, /DFFE Fisheries Management import permit/, 'The marine ornamental import permit detail must remain in internal research');
+  assert.match(catalogueResearch, /Home keeping\/possession remains NOT CHECKED YET pending written DFFE clarification/, 'The private home-keeping legal question must remain in internal research');
+  assert.match(marineBatch05, /DFFE requires a Fisheries Management import permit for marine ornamental specimens intended for aquarium display/, 'The marine ornamental import permit detail must remain in internal research');
   assert.match(app, /getHomeKeepingLegalSummary\(candidate\.profile\?\.southAfricaStatus\)/, 'The app must show only the short home-keeping answer');
   assert.match(app, /candidate\.category === activeResearchCandidateCategory/, 'The research renderer must filter the correct organism category');
   assert.match(legalExclusions, /marine crustacean batch 03/i, 'The pre-add legal screen must be recorded');
