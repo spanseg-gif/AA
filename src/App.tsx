@@ -1003,7 +1003,7 @@ function App() {
                                           .filter(Boolean)
                                           .filter(part => !alreadyAppliedText.includes(part.toLowerCase()));
                                         const isFeedingStatement = (part: string) =>
-                                          /\b(feed(?:ing)?|food|diet\w*|prey|invertebrate|insect|omnivor|carnivor|piscivor|herbivor|micropredator|forag|pellet|frozen|live|plant matter|algae|crustacean|worm|zooplankton|bloodworm|artemia|daphnia|chironomid|mollusc|prawn|shrimp|detritus|meat)\b/i.test(part)
+                                          /\b(feed\w*|food\w*|diet\w*|prey|invertebrate\w*|insect\w*|omnivor\w*|carnivor\w*|piscivor\w*|herbivor\w*|micropredator|forag\w*|pellet\w*|frozen|live|plant matter|algae|crustacean\w*|worm\w*|zooplankton|bloodworm|artemia|daphnia|chironomid|mollusc|prawn\w*|shrimp\w*|detritus|meat|meaty)\b/i.test(part)
                                           && !/no reliable species-specific diet or health profile|diet and health profile remain insufficiently documented/i.test(part);
                                         const legacyFeedingText = legacyDietHealthParts.filter(isFeedingStatement).join('. ');
                                         const legacyHealthText = legacyDietHealthParts.filter(part => !isFeedingStatement(part)).join('. ');
