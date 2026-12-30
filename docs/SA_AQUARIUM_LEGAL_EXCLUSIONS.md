@@ -785,3 +785,38 @@ List 2 names *Asparagopsis armata*, *Asparagopsis taxiformis*, *Schimmelmannia e
 **Scope limitation:** this check covers only the four records in Marine Plant Batch 18. It does not screen every marine alga that may be added later, nor does it close the legal review of freshwater or brackish plants.
 
 Source: Government Gazette 43726, 18 September 2020, NEMBA Alien and Invasive Species Lists, Notice 3, List 2, National List of Invasive Marine Plant Species: https://api.acts.co.za/national-environmental-management-biodiversity-act-2004/n1003_list_2_national_list_of_.php
+
+
+## Marine invertebrate possession — Marine Living Resources Act regulation 55(1) — 30 December 2026
+
+A further check of the Marine Living Resources Act 18 of 1998 and its Regulations identifies a wider permit issue than the species-specific NEMBA lists.
+
+Section 1 of the Act defines “fish” as marine living resources of the sea and seashore. The definition expressly includes marine molluscs, crustaceans, corals, sponges, holothurians and other echinoderms; it is not limited to animals with backbones or to ordinary finfish.
+
+Regulation 55(1) states that, without a permit, no person may fish for, collect, disturb, keep or control, sell, or possess any invertebrate fish. Its wording is not limited to species named in NEMBA Lists 9 or 10. Regulation 55(1) does not itself use the words “buy” or “import”; those activities must be checked under their own applicable rules.
+
+### Current candidate impact
+
+The current candidate source contains **28 Marine-tagged invertebrate research candidates**: 22 mollusc records (including the Crown Nerite, which is tagged for freshwater, brackish and marine habitat) and six marine shrimp records. These are research candidates, not completed care profiles.
+
+The regulation's wording creates a permit concern for ordinary possession of these marine invertebrates. The text does not expressly distinguish wild-collected, imported, retail-sourced or captive-bred aquarium specimens. The available sources do not establish which permit, if any, authorises an ordinary private aquarium keeper to possess each such specimen.
+
+**Decision for Aquarium Adventures:** mark ordinary home keeping/possession of these 28 Marine-tagged invertebrate candidates as **NOT CHECKED YET — DFFE clarification required**. Do not state that all are banned, but do not mark them YES or imply that retail availability is permission. Do not collect marine invertebrates from the sea or advise acquisition until the applicable permit position is confirmed in writing. Keep import, purchase, sale, possession, collection and captive breeding as separate legal questions.
+
+### Application change
+
+The caution is now applied to all 28 Marine-tagged invertebrate research candidates. It explains the Act's broad definition, the activities named in regulation 55(1), the unresolved treatment of retail/imported/captive-bred specimens, and the need for DFFE confirmation. Freshwater-only candidates are not given this marine-specific caution. The existing Limpopo and Free State notes remain separate.
+
+### DFFE clarification required
+
+Ask DFFE Fisheries Management to confirm in writing:
+
+1. Whether regulation 55(1) applies to private possession in a home aquarium of marine snails and marine shrimp obtained from a lawful retailer or imported through the relevant permit process.
+2. Whether captive-bred marine invertebrates are treated differently from wild-collected specimens for regulation 55(1).
+3. Which permit category authorises private home possession, and whether the marine aquarium permit process covers marine invertebrates as well as finfish.
+4. Whether the provision applies to all marine invertebrate taxa, including marine gastropods, bivalves and ornamental shrimp.
+
+Sources:
+- Marine Living Resources Act 18 of 1998, section 1 definition of “fish”: https://www.gov.za/sites/default/files/gcis_document/201610/a18-98.pdf
+- Marine Living Resources Regulations, regulation 55(1): https://www.dffe.gov.za/sites/default/files/legislations/mlra_regulations_g1111.pdf
+- DFFE, Applying for import and export permits — marine ornamental imports: https://www.dffe.gov.za/fim_rightspermit_importsexports
