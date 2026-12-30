@@ -7,7 +7,7 @@
 
 | # | Supplier label | Decision | App handling / reason |
 |---:|---|---|---|
-| 281 | *Tarebia lineata* | Existing *Tarebia granifera* reused — excluded | Current accepted name *Tarebia granifera*; supplier label is a synonym. Invasive alien freshwater snail in South Africa (Category 1b), excluded from candidate/sourcing guidance. |
+| 281 | *Tarebia lineata* | Existing *Tarebia granifera* reused — retained with possession warning | Current accepted name *Tarebia granifera*; supplier label is a synonym. NEMBA Category 1b exempts possession but prohibits import, breeding/propagation, movement, sale, purchase and other acquisition activities. Retain for existing-owner care/identification only; no sourcing advice. |
 | 282 | *Tateurndina ocellicauda* | Existing candidate enriched | Peacock Gudgeon, 7.5 cm SL; low-flow planted setup, caves, tight lid and cave-spawning. |
 | 283 | *Tatia galaxias* | Existing candidate enriched — needs review | Galaxy Woodcat, about 12 cm; nocturnal, secretive Orinoco woodcat; distinguish from T. intermedia. |
 | 284 | *Telmatherina ladigesi* | Flagged — not added | Current name *Marosatherina ladigesi*, Vulnerable (IUCN assessment 2019), restricted to southern Sulawesi; most aquarium stocks reported wild-caught. |
@@ -33,13 +33,13 @@
 - 20 consecutive Aqua-only source labels reviewed.
 - No new canonical CatalogueEntry records were needed; 14 existing records were reused/enriched: *Tarebia granifera*, *Tateurndina ocellicauda*, *Tatia galaxias*, *Thayeria boehlkei*, *Thiara cancellata*, *Toxotes jaculatrix*, *Trichopodus leerii*, *T. trichopterus*, *T. pectoralis*, *Trigonopoma pauciperforatum*, *Trigonostigma hengeli*, *Tropheus moorii*, *Uaru amphiacanthoides* and *Vieja regani*.
 - 6 labels held out: Vulnerable *Marosatherina ladigesi*, Endangered *Xenotoca eiseni*, genus-only *Tropheus* sp and *Tylomelania* sp, plus unresolved *Tylomelania marwoto* and *T. ziemais*.
-- Existing excluded records retained: invasive *Tarebia granifera* (South African Category 1b) and Near Threatened *Tropheus moorii*.
+- *Tarebia granifera* is retained as a Category 1b possession-exempt research candidate with a warning; no sourcing, acquisition, movement or breeding advice. Near Threatened *Tropheus moorii* remains held from stocking recommendations.
 - Supplier combinations mapped: *Tarebia lineata* → *Tarebia granifera*; *Toxotes jaculator* → *Toxotes jaculatrix*; *Trichogaster leeri* → *Trichopodus leerii*; *Trichogaster trichopterus* → *Trichopodus trichopterus*; *Trigonopoma pauciperforata* → *T. pauciperforatum*.
 - No duplicate canonical species records created.
 
 ## Important conservation, taxonomy and welfare notes
 
-- *Tarebia granifera* is an invasive alien freshwater invertebrate listed in South Africa as Category 1b; do not promote or provide sourcing recommendations.
+- *Tarebia granifera* is an invasive alien freshwater invertebrate listed as Category 1b. Possession is exempted, but import, breeding/propagation, movement, sale, purchase and other acquisition activities remain prohibited. Retain for existing-owner care/identification only; do not provide sourcing recommendations.
 - *Marosatherina ladigesi* is Vulnerable and restricted to southern Sulawesi; aquarium stock is often wild-caught. No sourcing recommendation.
 - *Xenotoca eiseni* is Endangered and endemic to Mexico; no wild sourcing recommendation.
 - *Tropheus moorii* is Near Threatened; preserve locality variants and avoid wild collection.
@@ -50,7 +50,7 @@
 
 ## Evidence references
 
-- *Tarebia granifera*: [GBIF/CoL](https://www.gbif.org/taxon/54X82); [South African invasive species list](https://treekeeperscapetown.org.za/wp-content/uploads/2021/10/South-Africa-Listed-Invasive-Species-A5-Booklet.pdf#page=34).
+- *Tarebia granifera*: [GBIF/CoL](https://www.gbif.org/taxon/54X82); [DFFE 2020 NEMBA List 9](https://www.dffe.gov.za/sites/default/files/gazetted_notices/nemba_invasivespecieslist_g43726gon1003.pdf).
 - *Tateurndina ocellicauda*: [Seriously Fish](https://www.seriouslyfish.com/species/tateurndina-ocellicauda).
 - *Tatia galaxias*: [Aquarium Glaser](https://www.aquariumglaser.de/en/10-catfishes/tatia-galaxias-2/).
 - *Marosatherina ladigesi*: [FishBase](https://www.fishbase.se/FieldGuide/FieldGuideSummary.php?c_code=360&genusname=Marosatherina&speciesname=ladigesi).
