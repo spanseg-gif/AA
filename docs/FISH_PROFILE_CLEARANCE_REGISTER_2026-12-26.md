@@ -1971,9 +1971,9 @@ Research safeguards:
 8. **Striped Eel Catfish** — *Plotosus lineatus*: brackish/marine coastal catfish; juveniles form dense schools. Dorsal and pectoral spines are highly venomous.
 9. **Grey Eel-catfish** — *Plotosus canius*: large estuary/lagoons catfish also recorded in lower freshwater reaches and coastal seas; venomous fin spines.
 
-**Research controls:** water-type tags record natural occurrence and life-stage use, not universal captive salinity targets. Knysna Seahorse is conservation-sensitive; no wild collection or routine stocking is recommended. White Steenbras was removed from the active catalogue after national TOPS review. Both Plotosus species have venomous spines and are marked No for routine community aquariums. Large predators are not presented as ordinary home-tank choices. All ten remain research-incomplete. No exact-identity licensed images were cleared; current South African legal/import status remains unverified except where conservation cautions are stated.
+**Research controls:** water-type tags record natural occurrence and life-stage use, not universal captive salinity targets. Knysna Seahorse is conservation-sensitive; no wild collection or routine stocking is recommended. White Steenbras was temporarily removed in this historical batch after an incorrect reading of the unamended TOPS schedule. The 14 December 2007 amendment had deleted it from national TOPS; it has since been restored to the active inventory and must not be marked as nationally prohibited for home keeping. Provincial and fisheries restrictions remain a separate check. Both Plotosus species have venomous spines and are marked No for routine community aquariums. Large predators are not presented as ordinary home-tank choices. All ten remain research-incomplete. No exact-identity licensed images were cleared; current South African legal/import status remains unverified except where conservation cautions are stated.
 
-**Historical Batch 13 inventory change:** 820 → 829 unique canonical fish rows after excluding White Steenbras from the active set. The pre-removal water-type snapshot was 743 freshwater, 93 brackish, 58 marine and 54 pending (assignments overlap); the active set now has one fewer Brackish and one fewer Marine assignment. Photo slots 829. No Batch 13 image has been assigned or cleared. Catalogue-wide image sourcing and provisional lookalike review are tracked separately.
+**Historical Batch 13 inventory change:** 820 → 829 unique canonical fish rows at that checkpoint after temporarily excluding White Steenbras. This was later corrected: White Steenbras is present in the current canonical inventory. The historical water-type snapshot was 743 freshwater, 93 brackish, 58 marine and 54 pending (assignments overlap); those figures are not current totals. Photo slots were 829 at that checkpoint. No Batch 13 image had been assigned or cleared. Catalogue-wide image sourcing and provisional lookalike review are tracked separately.
 
 
 ## Image-source reconciliation and provisional candidate policy — 28 December 2026
@@ -2228,3 +2228,10 @@ Sources:
 - Marine Living Resources Act aquarium fish prohibited list, Government Gazette 27453 (6 April 2005): https://www.gov.za/sites/default/files/gcis_document/201409/27453.pdf
 
 This screen does not constitute full national or provincial legal clearance of the 855 fish rows.
+
+
+## White Steenbras legal correction and current inventory confirmation — 30 December 2026
+
+The previous legal-exclusion list incorrectly marked **White Steenbras** (*Lithognathus lithognathus*) as prohibited for ordinary home keeping. The 14 December 2007 amendment deleted this species from the national TOPS schedule. It is therefore retained in the active catalogue; do not remove it on the basis of the superseded February 2007 schedule. Separate provincial and fisheries rules for catching, landing, buying, selling or transport still require their own checks and must not be confused with a national home-possession ban.
+
+The current canonical fish inventory section contains **856 entries, 856 unique IDs and 856 unique common-name titles**. White Steenbras is one of those entries under `lithognathus-lithognathus`. The application validates this count directly from the canonical inventory section. This current count supersedes older 836, 851 and 855 checkpoint totals elsewhere in this historical register.
