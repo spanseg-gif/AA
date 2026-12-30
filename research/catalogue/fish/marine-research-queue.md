@@ -74,3 +74,12 @@ Do not add a candidate first and check legal restrictions later. Each section re
 - All three remain research-only. Complete care profiles, compatibility, image rights and live rendering remain outstanding.
 - The hard-coded CITES candidate count in the source was stale and has been replaced with a dated batch-report reference rather than a misleading fixed count.
 - Full report: `research/catalogue/invertebrates/marine-mollusc-batch-65.md`.
+
+## Marine mollusc intake — Batch 66 — 30 December 2026
+
+- Added one specialist nudibranch research candidate: *Berghia stephanieae* (search synonym: *Aeolidiella stephanieae*).
+- Accepted name and synonym were checked against the current catalogue source before insertion; no duplicate record or alias was found.
+- Pre-add legal screen: no exact match in NEMBA 2020 List 10 or Marine TOPS Notice 476/2017; no MLRA Annexure 9 named-group match; CITES checklist search returned no result. This is not blanket legal clearance.
+- MLRA Regulation 55(1) permit hold remains. Home keeping/possession is **NOT CHECKED YET** pending written DFFE clarification. Import, collection, trade and movement require separate checks.
+- The species is a specialist Aiptasia predator, not a general algae-eating or detritus-eating cleanup snail. It can starve when prey is exhausted and is vulnerable to pumps and predators.
+- Full report: `research/catalogue/invertebrates/marine-mollusc-batch-66.md`.
