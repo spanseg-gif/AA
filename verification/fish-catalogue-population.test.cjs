@@ -1702,6 +1702,11 @@ test('South African possession and cultivation exclusions stay out of the active
   assert.ok(catalogue.includes('EKURHULENI (INCLUDING GERMISTON) — HOME KEEPING: NOT CHECKED YET'));
   assert.ok(catalogue.includes('0303C_KeepingLivestock.pdf') && catalogue.includes('01_PublicHealth.pdf'), 'Both Ekurhuleni municipal sources must accompany the warning');
   assert.ok(legalExclusions.includes("The fish profile's regional legal notice now carries an Ekurhuleni-specific **NOT CHECKED YET** warning"), 'The legal register must match the fish-profile implementation');
+  assert.ok(catalogue.includes('const tshwaneMunicipalFishNote ='), 'Tshwane municipal aquarium-fish caution must be defined');
+  assert.match(catalogue, /const legalNoteText = \([\s\S]*tshwaneMunicipalFishNote/, 'Tshwane caution must be included in all fish legal profiles');
+  assert.ok(catalogue.includes('CITY OF TSHWANE — HOME AQUARIUM FISH: NOT CHECKED YET'), 'Tshwane fish status must remain unresolved pending City confirmation');
+  assert.ok(catalogue.includes('LAN 1539 of 2017') && catalogue.includes('LAN 1457 of 2018'), 'Tshwane by-law and correction sources must accompany the caution');
+  assert.ok(legalExclusions.includes('ordinary home aquarium fish: **NOT CHECKED YET** at municipal level'), 'Legal register must not overstate Tshwane home-keeping clearance');
 
   const caraCategory1PlantIds = ["azolla-filiculoides","egeria-densa","eichhornia-crassipes","elodea-canadensis","myriophyllum-aquaticum","myriophyllum-spicatum","pistia-stratiotes","salvinia-minima","salvinia-natans","salvinia-molesta","salvinia-cucullata","salvinia-auriculata","salvinia-oblongifolia","salvinia-rotundifolia","salvinia-cucullata-var"];
   for (const id of caraCategory1PlantIds) {
