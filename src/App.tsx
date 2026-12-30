@@ -626,7 +626,16 @@ function App() {
       : currentCategory.id === 'fish'
         ? [...new Set([...currentCategory.subcategories, ...discoveredGroups, ...fishPreviewGroups])]
         : [...new Set([...currentCategory.subcategories, ...discoveredGroups, ...fishPreviewGroups])];
-    return labels.filter(item => item.toLowerCase().includes(directorySearch.toLowerCase()));
+    const populatedFishGroups = currentCategory.id === 'fish' && dynamicMainCategory === 'Fish'
+      ? new Set(FISH_CATALOGUE_RECORDS
+          .filter(record => record.categoryId === currentCategory.id && record.mainCategory === 'Fish' && isCatalogueRecordVisibleInWaterType(record, currentWaterType))
+          .flatMap(record => [record.subcategory, record.parentSubcategory || ''])
+          .map(normaliseGroupLabel))
+      : null;
+    return labels.filter(item =>
+      (!populatedFishGroups || populatedFishGroups.has(normaliseGroupLabel(item))) &&
+      item.toLowerCase().includes(directorySearch.toLowerCase())
+    );
   }, [currentCategory, currentWaterType, directorySearch, visiblePlantPreviewRecords, visiblePlantLegalReviewRecords]);
   const nestedGroups = selectedSubcategory ? currentCategory?.nestedSubcategories?.[selectedSubcategory] ?? [] : [];
   const filteredNestedGroups = useMemo(() => nestedGroups.filter(item => item.toLowerCase().includes(directorySearch.toLowerCase())), [nestedGroups, directorySearch]);
