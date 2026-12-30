@@ -3040,5 +3040,77 @@
     "imageStatus": "needs_review",
     "imageReviewedAt": "2026-12-30",
     "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Odontodactylus scyllarus. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "calcinus-elegans": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/725760826/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/395793243",
+    "imageCredit": "(c) Lisa Bennett, some rights reserved (CC BY)",
+    "imageLicense": "CC BY (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-30",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Calcinus elegans. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "enoplometopus-occidentalis": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/576200899/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/318793229",
+    "imageCredit": "(c) Robin White, some rights reserved (CC BY)",
+    "imageLicense": "CC BY (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-30",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Enoplometopus occidentalis. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "lysmata-grabhami": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/772268239/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/419089176",
+    "imageCredit": "(c) Tony Gilbert, some rights reserved (CC BY-SA)",
+    "imageLicense": "CC BY-SA (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-30",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Lysmata grabhami. Photo licence code: cc-by-sa. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "ancylomenes-pedersoni": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/776336092/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/421088113",
+    "imageCredit": "(c) Cos, some rights reserved (CC BY-SA)",
+    "imageLicense": "CC BY-SA (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-30",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Ancylomenes pedersoni. Photo licence code: cc-by-sa. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "hymenocera-picta": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/776265955/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/421055949",
+    "imageCredit": "(c) Gregor Bailar, some rights reserved (CC BY)",
+    "imageLicense": "CC BY (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-30",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Hymenocera picta. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "rhynchocinetes-durbanensis": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/771667536/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/418800090",
+    "imageCredit": "(c) Gregor Bailar, some rights reserved (CC BY)",
+    "imageLicense": "CC BY (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-30",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Rhynchocinetes durbanensis. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "saron-marmoratus": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/776265898/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/421055944",
+    "imageCredit": "(c) Gregor Bailar, some rights reserved (CC BY)",
+    "imageLicense": "CC BY (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-30",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Saron marmoratus. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "stenopus-tenuirostris": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/512243606/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/284999252",
+    "imageCredit": "(c) Georgina Jones, some rights reserved (CC BY-SA)",
+    "imageLicense": "CC BY-SA (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-30",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Stenopus tenuirostris. Photo licence code: cc-by-sa. Review the visible specimen against the species diagnosis before promoting to cleared."
   }
 }
