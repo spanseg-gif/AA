@@ -1346,6 +1346,23 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Puntang Goby** — *Exyrias puntang* · Gobies · Brackish, Marine · `exyrias-puntang`
 - **Long-spined Glass Perchlet** — *Ambassis interrupta* · Other brackish fish · Freshwater, Brackish, Marine · `ambassis-interrupta`
 
+
+- **Sleepy Goby** — *Psammogobius biocellatus* · Gobies · Freshwater, Brackish, Marine · `psammogobius-biocellatus`
+- **Banded Lampeye** — *Aplocheilichthys spilauchen* · Killifish · Brackish · `aplocheilichthys-spilauchen`
+- **Beady Pipefish** — *Hippichthys penicillus* · Pipefish and seahorses · Freshwater, Brackish, Marine · `hippichthys-penicillus`
+- **Smallmouth Hardyhead** — *Atherinosoma microstoma* · Hardyheads and silversides · Brackish, Marine · `atherinosoma-microstoma`
+- **Black Bream** — *Acanthopagrus butcheri* · Seabreams · Brackish, Marine · `acanthopagrus-butcheri`
+- **Pacific Blue-eye** — *Pseudomugil signifer* · Other freshwater fish · Freshwater, Brackish, Marine · `pseudomugil-signifer`
+- **Ocellated River Goby** — *Awaous ocellaris* · Gobies · Freshwater, Brackish, Marine · `awaous-ocellaris`
+- **Freshwater Mangrove Goby** — *Mugilogobius notospilus* · Gobies · Freshwater, Brackish, Marine · `mugilogobius-notospilus`
+- **Spangled Perch** — *Leiopotherapon unicolor* · Other freshwater fish · Freshwater, Brackish · `leiopotherapon-unicolor`
+- **Congolli** — *Pseudaphritis urvillii* · Other freshwater fish · Freshwater, Brackish · `pseudaphritis-urvillii`
+- **Australian Bass** — *Percalates novemaculeatus* · Other freshwater fish · Freshwater, Brackish · `percalates-novemaculeatus`
+- **Bullrout** — *Notesthes robusta* · Other freshwater fish · Freshwater, Brackish · `notesthes-robusta`
+- **Flathead Gudgeon** — *Philypnodon grandiceps* · Gudgeons · Freshwater, Brackish · `philypnodon-grandiceps`
+- **Wrestling Halfbeak** — *Dermogenys pusilla* · Other freshwater fish · Freshwater, Brackish · `dermogenys-pusilla`
+- **Flagfish** — *Jordanella floridae* · Killifish · Freshwater, Brackish · `jordanella-floridae`
+
 ## Verification status
 
 - Source inventory and identity deduplication: Completed in GitHub source.
