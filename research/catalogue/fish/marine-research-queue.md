@@ -112,3 +112,14 @@ Do not add a candidate first and check legal restrictions later. Each section re
 - Specialist sacoglossan; consumes suitable living macroalgae and should not be promoted as a guaranteed nuisance-hair-algae cleaner. The 2026 lab rearing protocol is not routine home-care evidence. No minimum tank size or feeding frequency published in this intake.
 - Prior deployment build and publish succeeded, but Chromium verification failed at the existing marine hermit-crab research-card test. The app shell and earlier fish checks passed; the candidate-card failure is unresolved.
 - Full report: `research/catalogue/invertebrates/marine-mollusc-batch-69.md`.
+
+
+## Marine mollusc intake — Batch 70 — 30 December 2026
+
+- Added one variable cerith snail: *Cerithium lutosum* (accepted name), with cross-checked synonyms retained as searchable aliases under one canonical record.
+- Pre-add duplicate screen checked accepted name and aliases against the current catalogue; no collision found.
+- Pre-add legal screen checked the AA exclusion register, NEMBA 2020 List 10, Marine TOPS Notice 476/2017 and MLRA Annexure 9. No exact name or applicable higher-taxon match was identified. CITES status is not claimed as cleared; verify against the live CITES-listed species database and source-country documents before import.
+- MLRA Regulation 55(1) permit hold remains. Home keeping/possession is **NOT CHECKED YET** pending written DFFE clarification. Collection, import, trade and movement remain separate checks.
+- WoRMS and ITIS recognise the species as extant/valid. Species size records are around 13–20 mm. Genus-level research supports diatom/microalgae and detritus grazing, but species-specific aquarium feeding rates and minimum tank size remain unverified.
+- Research-only; do not market it as a guaranteed algae-cleanup snail or publish unsupported care/compatibility values.
+- Full report: `research/catalogue/invertebrates/marine-mollusc-batch-70.md`.
