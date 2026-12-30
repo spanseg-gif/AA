@@ -7347,6 +7347,7 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = [
   imageIdentityConfirmedAt: candidate.imageIdentityConfirmedAt,
   imageReviewedAt: candidate.imageReviewedAt,
   imageNotes: candidate.imageNotes,
+  profile: candidate.profile,
   status: candidate.status,
   batch: candidate.batch,
   waterTypeReviewBatch: candidate.waterTypeReviewBatch,
