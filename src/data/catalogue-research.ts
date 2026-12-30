@@ -2821,7 +2821,7 @@ const FRESHWATER_CRUSTACEAN_RESEARCH_NOTES: Record<string, Pick<CatalogueResearc
     ]
   }
 };
-export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = [...(CATALOGUE_RESEARCH_CANDIDATES_BASE.map(candidate => {
+export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = [...(CATALOGUE_RESEARCH_CANDIDATES_BASE.map(candidate => ({
   ...candidate,
   ...(CATALOGUE_DETAILED_PROFILES[candidate.id] || {}),
   ...(!candidate.imageUrl ? ((researchImageCandidates as Record<string, Partial<CatalogueResearchCandidate>>)[candidate.id] || {}) : {}),
