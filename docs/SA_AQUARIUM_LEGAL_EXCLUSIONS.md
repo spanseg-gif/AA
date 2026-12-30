@@ -1702,3 +1702,16 @@ Full intake record: `research/catalogue/invertebrates/marine-mollusc-batch-67.md
 - **Home keeping:** NOT CHECKED YET. A NEMBA List 9 non-match is not a blanket permission; import, provincial and municipal requirements and lawful source remain separate checks.
 - Do not release the crayfish, offspring or aquarium water into natural waterways.
 - Full review: `research/catalogue/freshwater-crustacean-review-01.md`.
+
+## Marine mollusc batch 68 — pre-add legal screen — 30 December 2026
+
+One walking sea hare was screened before insertion: *Aplysia juliana* Quoy & Gaimard, 1832, including synonyms *Aplysia (Metaplysia) badistes*, *Aplysia brunnea*, *Aplysia hamiltoni*, *Aplysia juliana* var. *quoyana*, *Aplysia petiti*, *Aplysia rangiana*, *Aplysia sandvichensis*, *Aplysia sibogae*, *Aplysia woodi*, *Syphonota bipes* and *Tethys capensis*.
+
+- **NEMBA List 10 (2020):** the official list contains 17 named marine invertebrate taxa; no accepted-name or synonym match was found.
+- **MLRA Annexure 9:** no listed group applies to Aplysiidae/Gastropoda. The list separately names hard corals, sea fans, sea pens, sand dollars, giant clams, abalone, rock lobsters, seahorses/pipefish, coelacanth and specified fish/mammal groups.
+- **Marine TOPS Notice 476/2017:** the official Gazette PDF was searched for “Aplysia”; no matching text was found. Synonyms were also compared against the listed marine species names.
+- **CITES Appendices valid from 5 March 2026:** no listing was identified in the recorded appendix comparison. SeaLifeBase reports CITES status as “Not Evaluated”; this is not a CITES clearance.
+- **Continuing legal hold:** MLRA Regulation 55(1) covers keeping/possessing invertebrate fish without a permit. Home keeping remains **NOT CHECKED YET** pending written DFFE clarification. Collection, import, trade, provincial movement and municipal rules remain separate.
+- **Care caution:** NIWA documents *Ulva* as food and a white defensive secretion for this species. Do not automatically apply purple-ink claims from other sea hare species. Aquarium-specific long-term husbandry and minimum tank size remain unverified.
+
+Full intake record: `research/catalogue/invertebrates/marine-mollusc-batch-68.md`.
