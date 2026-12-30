@@ -1905,3 +1905,16 @@ The Tongan Nassarius Snail (*Nassarius distortus*) and recorded synonym/combinat
 - **CITES Appendices valid from 5 March 2026:** SeaLifeBase reports *Nassarius distortus* as **Not Evaluated**. Do not call it CITES-cleared; verify source-country documentation and current import requirements separately.
 
 **Decision:** no exact NEMBA List 10, MLRA Annexure 9 or Marine TOPS match was identified. This is not blanket legal clearance. MLRA Regulation 55(1) remains a permit hold for marine invertebrates; private home keeping remains **NOT CHECKED YET** pending written DFFE clarification. See `research/catalogue/invertebrates/marine-mollusc-batch-71.md`.
+
+
+## Marine mollusc batch 72 — pre-add legal screen — 30 December 2026
+
+The Strawberry Conch (*Conomurex luhuanus*) and former combinations *Strombus luhuanus* and *Strombus (Conomurex) luhuanus* were checked before insertion.
+
+- **AA exclusion register:** no exact accepted-name, former-combination or common-name match.
+- **NEMBA 2020 List 10:** no exact match; no Strombidae or marine Gastropoda higher-taxon listing identified.
+- **MLRA Annexure 9:** no match; the prohibited list does not name Strombidae or Gastropoda as a group.
+- **Marine TOPS Notice 476/2017:** no exact accepted-name/former-combination match or applicable higher-taxon match identified.
+- **CITES:** the CITES material checked lists Queen Conch (*Strombus gigas*) specifically under Strombidae. *Conomurex luhuanus* is a distinct species, not a Queen Conch synonym. Verify the live CITES-listed species database and specimen-origin/export documentation before import.
+
+**Decision:** no exact NEMBA List 10, MLRA Annexure 9 or Marine TOPS prohibited/listed match was identified. This is not blanket legal clearance. MLRA Regulation 55(1) remains a permit hold for marine invertebrates; private home keeping remains **NOT CHECKED YET** pending written DFFE clarification. See `research/catalogue/invertebrates/marine-mollusc-batch-72.md`.
