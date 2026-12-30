@@ -2158,14 +2158,15 @@
     "imageNotes": "Wikimedia Commons identifies this NOAA image as Fundulus heteroclitus (Mummichog) and records it as public domain because it originated with a US federal government agency. Display provisionally; verify the pictured fish visually before promoting the match."
   },
   "syngnathus-scovelli": {
-    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Syngnathus_scovelli.jpg?width=900",
-    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Syngnathus_scovelli.jpg",
-    "imageCredit": "Caitlynndouglas",
-    "imageLicense": "CC BY-SA 4.0",
-    "imageStatus": "needs_review",
-    "imageReviewedAt": "2026-12-28",
+    "imageUrl": "/AA/images/catalogue/user-uploads/syngnathus-scovelli-main-20261230071409-48e11aacf2.webp",
+    "imageSourceUrl": "https://spanseg-gif.github.io/AA/images/catalogue/user-uploads/syngnathus-scovelli-main-20261230071409-48e11aacf2.webp",
+    "imageCredit": "AA",
+    "imageLicense": "Reusable",
+    "imageStatus": "generated_ai_user_confirmed_exact",
+    "imageReviewedAt": "2026-12-30",
     "imageIdentityStatus": "unconfirmed",
-    "imageNotes": "Wikimedia Commons description labels the pictured specimens as Syngnathus scovelli (Gulf Pipefish). Retain the label as a lead, not proof; display provisionally for visual review."
+    "imageNotes": "Exact species match confirmed by the Aquarium Adventures project owner. GitHub file: /AA/images/catalogue/user-uploads/syngnathus-scovelli-main-20261230071409-48e11aacf2.webp",
+    "imageMatchType": "exact"
   },
   "cyprinodon-variegatus": {
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cyprinodon_variegatus_184114671.jpg?width=900",
