@@ -404,7 +404,7 @@ Freshwater-primary placement was removed from Cape moony, Southern mullet and Ri
 
 ## Brackish fish research intake — Batch 18 (30 December 2026)
 
-**Status: Applied to GitHub; regression, build, Pages deployment and live verification pending.** Fifteen new canonical identities were screened against the active 851-row inventory before allocation. No duplicate IDs or common-name rows were found. Each has a connected research-incomplete profile in `src/data/brackish-fish-research-batch-18.ts`, with twelve research sections, ten distinct Feeding fields, bottom-only References and explicit unresolved care/legal questions.
+**Status: Completed & verified.** GitHub Actions workflow [#52700993134](https://github.com/spanseg-gif/AA/actions/runs/52700993134) passed regression tests, type-check, production build, Pages publication and Chromium verification of all 15 new fish detail pages. Fifteen new canonical identities were screened against the active 851-row inventory before allocation. No duplicate IDs or common-name rows were found. Each has a connected research-incomplete profile in `src/data/brackish-fish-research-batch-18.ts`, with twelve research sections, ten distinct Feeding fields, bottom-only References and explicit unresolved care/legal questions.
 
 1. Sleepy Goby — *Psammogobius biocellatus*; amphidromous estuary/mangrove goby with freshwater river use; Freshwater primary.
 2. Banded Lampeye — *Aplocheilichthys spilauchen*; brackish coastal swamp/estuary species, difficult aquarium maintenance; Brackish primary.
@@ -423,3 +423,8 @@ Freshwater-primary placement was removed from Cape moony, Southern mullet and Ri
 15. Flagfish — *Jordanella floridae*; freshwater pupfish that may enter brackish water; Freshwater primary.
 
 **Classification outcome:** 13 of the 15 are Freshwater-primary and retain Brackish as a secondary habitat tag; only Banded Lampeye and Black Bream are Brackish-primary. This follows the Freshwater-first rule rather than treating every euryhaline fish as a Brackish listing. New inventory: **866 unique fish**, **820 Freshwater**, **135 Brackish habitat tags**, **78 Marine assignments** (overlapping), and **46 Brackish-primary directory fish**. The new freshwater taxonomy labels include Gudgeons, Halfbeaks, Pipefish and seahorses, and Hardyheads and silversides. No images were added or cleared. Large, venomous, short-lived or specialist species are not routine stocking recommendations.
+
+
+## Batch 18 final verification note — 30 December 2026
+
+All fifteen profiles rendered in Chromium on the published Pages site with matching scientific identities and Feeding sections. The thirteen Freshwater-primary fish showed the Brackish-water compatible note; Banded Lampeye and Black Bream opened in Brackish Water without that note. The shared Feeding checklist still has ten fields; reconcile this with the later nine-field user requirement before changing the shared template.
