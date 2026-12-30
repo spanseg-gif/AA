@@ -22,6 +22,7 @@ const municipalNotes = [
   'inxubaYethembaMunicipalFishNote',
   'rustenburgMunicipalFishNote',
   'mahikengMunicipalFishNote',
+  'nelsonMandelaBayMunicipalFishNote',
 ];
 
 const unresolvedStatuses = [
@@ -37,6 +38,7 @@ const unresolvedStatuses = [
   'Inxuba Yethemba home aquarium fish: NOT CHECKED YET',
   'Rustenburg home aquarium fish: NOT CHECKED YET',
   'Mahikeng home aquarium fish: NOT CHECKED YET',
+  'Nelson Mandela Bay home aquarium fish: NOT CHECKED YET',
   'Ngaka Modiri Molema district home aquarium fish: NOT CHECKED YET',
   'Ramotshere Moiloa home aquarium fish: NOT CHECKED YET',
   'Ditsobotla home aquarium fish: NOT CHECKED YET',
@@ -149,6 +151,16 @@ test('Mahikeng animal by-law fish classification and written-permission uncertai
   assert.ok(catalogue.includes('Animal Pound By-law'));
   assert.ok(legalExclusions.includes('Mahikeng home aquarium fish: NOT CHECKED YET'));
   assert.ok(legalExclusions.includes('Mahikeng Local Municipality (formerly Mafikeng)'));
+});
+
+test('Nelson Mandela Bay aquarium fish status remains unresolved under the 2010 animal-keeping by-law', () => {
+  assert.ok(catalogue.includes('const nelsonMandelaBayMunicipalFishNote ='), 'Nelson Mandela Bay legal hold must be defined');
+  assert.ok(catalogue.includes('nelsonMandelaBayMunicipalFishNote'), 'Nelson Mandela Bay legal hold must be applied to both fish profile paths');
+  assert.ok(catalogue.includes('Provincial Gazette Extraordinary 2322') && catalogue.includes('Local Authority Notice 38'), '2010 gazetted animal-keeping by-law must be identified');
+  assert.ok(catalogue.includes('fish are not expressly named in either definition'), 'Fish classification must remain accurately described as unresolved');
+  assert.ok(catalogue.includes('Municipal Health By-law schedule of offences'), 'Separate fish nuisance-control schedule must be distinguished from household permit rules');
+  assert.ok(legalExclusions.includes('Nelson Mandela Bay home aquarium fish: NOT CHECKED YET'), 'Legal register must retain unresolved home-keeping status');
+  assert.ok(legalExclusions.includes('Municipality\'s approved 2025/26 Integrated Development Plan'), 'Current municipal IDP listing must be recorded');
 });
 
 test('the focused municipal legal regression suite is included in npm test', () => {
