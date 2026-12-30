@@ -8,6 +8,7 @@ const register = fs.readFileSync(path.join(root, 'docs/FISH_PROFILE_CLEARANCE_RE
 const catalogue = fs.readFileSync(path.join(root, 'src/data/aquarium-catalog.ts'), 'utf8');
 const researchCatalogue = fs.readFileSync(path.join(root, 'src/data/catalogue-research.ts'), 'utf8');
 const app = fs.readFileSync(path.join(root, 'src/App.tsx'), 'utf8');
+const taxonomy = fs.readFileSync(path.join(root, 'src/domain/taxonomy.ts'), 'utf8');
 const data = fs.readFileSync(path.join(root, 'src/data/fish-research-profiles.ts'), 'utf8');
 const freshwaterBatch03 = fs.readFileSync(path.join(root, 'src/data/freshwater-fish-research-batch-03.ts'), 'utf8');
 const brackishBatch02 = fs.readFileSync(path.join(root, 'src/data/brackish-fish-research-batch-02.ts'), 'utf8');
@@ -48,7 +49,7 @@ test('fish register contains 866 unique canonical listings', () => {
 
 test('public fish profiles hide internal research completion labels and show current inventory progress', () => {
   assert.doesNotMatch(app, /RESEARCH INCOMPLETE · OPEN ITEMS SHOWN|RESEARCHED DRAFT · REVIEW STILL OPEN/);
-  assert.match(app, /866 unique listings across 32 populated groups/);
+  assert.match(app, /866 unique listings across 44 populated groups/);
   assert.match(app, /Freshwater has 820 assignments, Brackish has 135 habitat tags but only 46 Brackish-primary fish in its directory, and Marine has 78 assignments/);
 });
 
