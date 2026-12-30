@@ -69,6 +69,17 @@ test('current CITES fish appendices match only the active Zebra Pleco record', (
   assert.ok(legalExclusions.includes('valid from **5 March 2026**'), 'CITES review must identify the current appendices version');
 });
 
+test('Free State Regulation 12 captivity list and Regulation 14 aquatic-animal rules remain visible', () => {
+  assert.ok(catalogue.includes('freeStateFishRulesNotice'), 'All active fish profiles must show the unresolved Regulation 12 list check');
+  assert.ok(catalogue.includes('freeStateNatureConservationRegulationsSource'), 'Free State regulations must be linked on fish profiles');
+  assert.ok(app.includes('Regulation 12 also requires a permit to keep in captivity'), 'Free State captivity restrictions must not be omitted');
+  assert.ok(app.includes('The exact list was not located'), 'The old Department of Agriculture list must remain explicitly unresolved');
+  assert.ok(app.includes('Regulation 14 separately requires a permit to import, sell alive or release aquatic animals other than fish'), 'Free State aquatic-animal rules must be distinguished from fish rules');
+  assert.ok(researchCatalogue.includes('FREE STATE — Home keeping: NOT YET CHECKED'), 'Research fish candidates must show unresolved Regulation 12 status');
+  assert.ok(researchCatalogue.includes('FREE STATE — AQUATIC ANIMAL OTHER THAN FISH'), 'Invertebrate research candidates must show Regulation 14 activity permits');
+  assert.ok(legalExclusions.includes('Free State: prohibited fish list and aquatic-animal regulations'), 'Legal register must record the Free State list and aquatic-animal audit');
+});
+
 test('Gauteng fish rules distinguish home possession from import, sale and release', () => {
   assert.ok(catalogue.includes('gautengLiveFishRulesNotice'), 'Gauteng legal note must be applied to active fish profiles');
   assert.ok(catalogue.includes('gautengNatureConservationOrdinanceSource'), 'Gauteng Ordinance source must be attached to fish profiles');
