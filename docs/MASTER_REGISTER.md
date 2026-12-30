@@ -2179,3 +2179,10 @@ Catalogue entries 151–180 have undergone an initial Feeding evidence inventory
 - Merged *Hymenocera elegans* as an alias of accepted *Hymenocera picta*, not a separate species.
 - DFFE requires an import permit for marine ornamental specimens intended for aquarium display, including hobbyist aquaria. Home keeping remains NOT CHECKED YET pending DFFE clarification of MLRA Regulation 55(1) for marine invertebrates.
 - The active marine crustacean research queue now contains 34 entries across four passes. Full evidence: research/catalogue/marine-crustaceans-batch-04.md.
+
+## NEMBA List 9 candidate-list correction — 30 December 2026
+
+- Removed Common Yabby (*Cherax destructor*, Category 1a), Redclaw Crayfish (*Cherax quadricarinatus*, Category 1b), Spiny-cheek Crayfish (*Faxonius limosus*, listed as *Orconectes limosus*, Category 1a), and Quilted Melania Snail (*Tarebia granifera*, Category 1b) from the active aquarium research-candidate list.
+- Their legal status remains documented in the exclusion register for audit history. NEMBA possession exemptions for already-held specimens do not authorise import, acquisition, movement, breeding, sale or trade.
+- Updated the regression test so these four identities cannot re-enter the candidate catalogue without deliberate legal review.
+- Source: DFFE 2020 NEMBA List 9, Government Gazette 43726, pages 73–74.
