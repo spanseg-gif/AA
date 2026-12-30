@@ -350,7 +350,7 @@ function getHomeKeepingLegalSummary(value?: string) {
   if (/\b(no ordinary home[- ]possession|home keeping:\s*no|home[- ]keeping\s*[:=]\s*no|must not be kept|not allowed to keep|home possession.{0,50}(?:prohibited|not allowed)|prohibited.{0,50}(?:home possession|keeping at home|private possession))\b/.test(legal)) {
     return 'No';
   }
-  if (/\b(home keeping|home possession|keep in any aquarium).{0,120}(?:permit needed|permit required|requires? a permit|without a permit)|(?:permit needed|required)\s+(?:to keep|for home keeping|for home possession)|requires? a permit to (?:keep|possess)|possession permit required|permit to possess any live fish|permit required for ordinary home possession)\b/.test(legal)) {
+  if (/\b(?:home keeping|home possession|keep in any aquarium).{0,120}(?:permit needed|permit required|requires? a permit|without a permit)\b|\b(?:permit needed|required)\s+(?:to keep|for home keeping|for home possession)\b|\brequires? a permit to (?:keep|possess)\b|\bpossession permit required\b|\bpermit to possess any live fish\b|\bpermit required for ordinary home possession\b/.test(legal)) {
     return 'Need a permit';
   }
   // Default to Yes where no home-keeping prohibition or permit rule is identified.
