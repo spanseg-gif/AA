@@ -88,7 +88,7 @@ test('Marine Batch 02 adds 15 unique screened identities with connected incomple
     assert.ok(marineBatch02.includes("'" + id + "': (() => {"), id + ' must have a research profile');
     assert.match(marineBatch02, /NOT YET CHECKED/);
   }
-  assert.ok(profileAggregator.includes("import { MARINE_FISH_RESEARCH_BATCH_02 }"), 'Marine Batch 02 must be connected to the shared profile map');
+  assert.ok(catalogue.includes("import { MARINE_FISH_RESEARCH_BATCH_02 }"), 'Marine Batch 02 must be imported by the canonical catalogue');
   assert.ok(catalogue.includes('MARINE_FISH_RESEARCH_BATCH_02);'), 'Marine Batch 02 must be merged into the catalogue profile map');
   assert.equal(entries.find(entry => entry.id === 'chelmon-rostratus')?.water, 'Brackish, Marine', 'Copperband retains documented brackish habitat as well as marine');
   assert.equal(entries.find(entry => entry.id === 'pomacanthus-imperator')?.water, 'Marine');
