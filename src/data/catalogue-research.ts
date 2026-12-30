@@ -2116,6 +2116,38 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
     ],
     reviewedOn: '2026-12-30',
     status: 'Research candidate — not verified for stocking advice'
+  },,
+  {
+    id: 'za-marine-turbo-bruneus',
+    commonName: 'Brown Pacific Turban',
+    scientificName: 'Turbo bruneus',
+    category: 'Snails and molluscs',
+    subcategory: 'Grazing snails',
+    waterTypes: ['Marine'],
+    summary: 'An Indo-West Pacific marine turban snail that grazes algae and vegetable detritus on rocky and shallow reef habitats. A controlled aquarium study found strong short-term survival and grazing performance.',
+    caution: 'Research-only candidate, not a stocking approval. The strongest captive evidence is a 53-day study, not a long-term lifespan trial. Accurate identification matters because traded turban snails are often confused. Keep only in a mature marine aquarium with adequate natural algae; supplement if grazing surfaces are insufficient. South African marine invertebrate home possession remains NOT CHECKED YET pending written DFFE clarification of MLRA Regulation 55(1). Collection, import, trade, provincial movement and source-country rules are separate checks.',
+    sourceUrl: 'https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0199516',
+    batch: 83,
+    aliases: ['Brown dwarf turban', 'Turbo brunneus', 'Turbo squamosus', 'Turbo ticaonicus', 'Lunatica brunea', 'Lunatica squamosa'],
+    references: [
+      'https://www.marinespecies.org/aphia.php?p=taxdetails&id=413428',
+      'https://www.sealifebase.org/FieldGuide/FieldGuideSummary.php?GenusName=Turbo&SpeciesName=bruneus&print=&sps=',
+      'https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0199516',
+      'https://www.dffe.gov.za/sites/default/files/gazetted_notices/nemba_invasivespecieslist_g43726gon1003.pdf',
+      'https://www.dffe.gov.za/sites/default/files/legislations/mlra_regulations_gnr1111.pdf',
+      'https://elearning.environment.gov.za/wp-content/uploads/2024/03/NEMBA-MARINE-TOPS-LISTS-GN-476.pdf',
+      'https://checklist.cites.org/'
+    ],
+    researchNotes: [
+      'WoRMS accepts Turbo bruneus (Röding, 1798), AphiaID 413428. Recorded synonym/combinations include Lunatica brunea, Lunatica squamosa, Turbo brunneus (misspelling), Turbo squamosus and Turbo ticaonicus (possible synonym). The accepted name and recorded combinations were checked against the active catalogue source; no accepted-name or alias collision was found.',
+      'SeaLifeBase reports a marine benthic Indo-West Pacific species reaching about 6 cm shell height, occurring on intertidal rocks and shallow subtidal habitats. Family-level turbinid biology describes herbivory on small epibenthic algae and vegetable detritus.',
+      'Watson et al. (2018), a peer-reviewed PLOS ONE study, tested 20 individuals in controlled aquarium tanks at approximately 25°C. All Turbo bruneus survived the 53-day trial; individuals gained an average 34% body weight and grazed significantly more algal-coated substrate than the other two tested species. This supports short-term captive suitability, not a proven multi-year lifespan or universal tank requirement.',
+      'The same study found very high mortality in Tectus fenestratus and explicitly stresses accurate species identification. Do not transfer generic “turbo snail” trade claims to this species without identification.',
+      'Pre-add screening: current AA exclusion register checked; no match for Turbo bruneus, recorded combinations, Turbinidae or marine Gastropoda. NEMBA 2020 List 10 (official Gazette) lists 17 named marine invasive invertebrates; no Turbo bruneus or recorded combination is among them, and no Turbinidae/Gastropoda group listing was found. MLRA Annexure 9 was checked; its prohibited aquarium groups do not include Turbinidae or marine gastropods. Official Marine TOPS Notice 476/2017 PDF exact-name and Turbinidae searches returned no match. CITES Checklist exact-name searches for the accepted name and main combinations returned no listed record; do not describe this as blanket CITES clearance, and recheck the source country and export documentation before trade/import.',
+      'MLRA Regulation 55(1) remains a separate legal issue because the Act definition of fish includes marine molluscs. Home keeping/possession is NOT CHECKED YET pending written DFFE clarification for imported, retailer-sourced and captive-bred aquarium specimens. No collection, import, purchase, sale or transport permission is implied.'
+    ],
+    reviewedOn: '2026-12-30',
+    status: 'Research candidate — not verified for stocking advice'
   },
 ];
 
