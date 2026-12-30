@@ -30,13 +30,14 @@ export const MARINE_FISH_RESEARCH_BATCH_01: Record<string, FishResearchProfile> 
     return [id, {
       ...pending,
       reviewedOn: '2026-12-30',
-      southAfricaLegal: 'PRE-SCREENED — No exact match was found for this species in the current 2026 CITES Appendices, 2020 NEMBA List 7, 2017 Marine TOPS schedule, Marine Living Resources Regulations Annexures 9–10, or the AA national exclusion register. This is not legal clearance. HOME KEEPING: NOT YET CHECKED — DFFE clarification is required on Regulation 24(1)(a), including imported, retail-purchased and captive-bred fish. IMPORT: species- and country-specific DFFE marine ornamental authorisation and a separate veterinary import permit must be confirmed. Domestic sale/transfer and provincial movement requirements remain NOT YET CHECKED. Do not collect, import, buy, sell, move or keep on the assumption that this species-list screen grants permission.',
+      southAfricaLegal: 'PRE-SCREENED — No exact match was found for this species in the current 2026 CITES Appendices, 2020 NEMBA List 7, 2017 Marine TOPS schedule, Marine Living Resources Regulations Annexures 9–10, or the AA national exclusion register. This is not legal clearance. HOME KEEPING: NOT YET CHECKED — DFFE clarification is required on Regulation 24(1)(a), including imported, retail-purchased and captive-bred fish. The DFFE recreational permit guide lists a Marine Aquarium permit under recreational fishing, while the accessible eFishing permit menu (UAT copy) separately lists a permit to import marine ornamental fish; neither page explains whether import authorisation also covers home keeping. IMPORT: species- and country-specific DFFE marine ornamental authorisation and a separate veterinary import permit must be confirmed. Domestic sale/transfer and provincial movement requirements remain NOT YET CHECKED. Do not collect, import, buy, sell, move or keep on the assumption that this species-list screen grants permission.',
       sources: [
         ...pending.sources,
         { label: 'CITES Appendices — current 2026 schedules', url: 'https://cites.org/eng/app/appendices.php' },
         { label: 'NEMBA Alien and Invasive Species Lists, 2020 — List 7', url: 'https://www.dffe.gov.za/sites/default/files/legislations/nemba_invasivespecieslist_g43726gon1003.pdf' },
         { label: 'Marine TOPS Notice 476 of 2017, Government Gazette 40875', url: 'https://www.gov.za/sites/default/files/gcis_document/201705/40875gon476.pdf' },
-        { label: 'Marine Living Resources Regulations — Regulation 24 and Annexures 9–10', url: 'https://www.dffe.gov.za/sites/default/files/legislations/mlra_regulations_gnr1111.pdf' }
+        { label: 'Marine Living Resources Regulations — Regulation 24 and Annexures 9–10', url: 'https://www.dffe.gov.za/sites/default/files/legislations/mlra_regulations_gnr1111.pdf' },
+        { label: 'DFFE Recreational Permit User Guide — Marine Aquarium permit', url: 'https://www.dffe.gov.za/sites/default/files/docs/licensesandpermits/fishingpermit_e.guideline.pdf' }
       ],
       unresolved: [
         ...pending.unresolved,
