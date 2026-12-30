@@ -886,3 +886,16 @@ No exact match was found for any of the four identities in the current Appendice
 **Application decision:** the four marine macroalgae regulatory notes now record both the NEMBA List 2 and CITES 2026 no-match results. They remain research previews and are not legally cleared for import, collection, possession, trade or aquarium availability. Provincial and municipal requirements, and any later-added algae, must be checked separately.
 
 Source: CITES Secretariat, Appendices I, II and III valid from 5 March 2026: https://cites.org/eng/app/appendices.php; full PDF: https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf.
+
+
+## Marine macroalgae — Marine Living Resources Act regulation 57 — 30 December 2026
+
+Section 1 of the Marine Living Resources Act defines an “aquatic plant” to include any plant, algae or other plant organism found in the sea or in/on the seashore. Regulation 57 states that no person may, without a permit, fish for, collect or remove an aquatic plant.
+
+This applies to wild marine macroalgae collection. It does **not**, by its wording alone, create a separate simple home-possession ban for a legally sourced aquarium specimen. Import, sale/trade, cultivation, provincial rules and other legal requirements remain separate checks; this section alone is not a full YES for home keeping.
+
+**Application decision:** all four Marine Plant Batch 18 records now state the Regulation 57 wild-collection permit rule and distinguish it from ordinary home possession. Do not advise users to collect marine algae from the sea or seashore without the required permit.
+
+Sources:
+- Marine Living Resources Act 18 of 1998, section 1 definition of “aquatic plant”: https://www.gov.za/sites/default/files/gcis_document/201610/a18-98.pdf
+- Marine Living Resources Regulations, regulation 57: https://www.dffe.gov.za/sites/default/files/legislations/mlra_regulations_g1111.pdf#page=25
