@@ -645,9 +645,10 @@ const plantRecords: CanonicalCatalogueRecord[] = [...FRESHWATER_PLANT_BATCH_01, 
 .map(record => {
   const permitOnlyPlant = /PERMIT REQUIRED|Regional permit warning/i.test(`${record.southAfricaRegulatoryReview || ''} ${record.regulatoryFlag || ''}`);
   const legalHold = Boolean(record.regulatoryFlag) || /HIGH-PRIORITY|PRECAUTIONARY|CONSERVATION HOLD/i.test(record.southAfricaRegulatoryReview);
+  const hasLimpopoAquaticBiotaTransactionNote = /section 57\(1\)\(c\)|live aquatic biota/i.test(record.southAfricaRegulatoryReview || '');
   const plantSourceRecord = {
     ...record,
-    southAfricaRegulatoryReview: [record.southAfricaRegulatoryReview, limpopoLiveAquaticBiotaNotice].filter(Boolean).join(' '),
+    southAfricaRegulatoryReview: [record.southAfricaRegulatoryReview, hasLimpopoAquaticBiotaTransactionNote ? '' : limpopoLiveAquaticBiotaNotice].filter(Boolean).join(' '),
   };
   return {
   id: record.id,
