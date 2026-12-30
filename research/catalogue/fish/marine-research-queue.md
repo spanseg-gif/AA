@@ -202,3 +202,10 @@ Do not add a candidate first and check legal restrictions later. Each section re
 - Donkey's Ear Abalone (*Haliotis asinina*): about 9–12 cm. One retailer markets it for marine aquaria, but a specialist aquarium profile reports no successful aquarium keeping records. Aquaculture broodstock/hatchery success does not resolve this conflict.
 - Both accepted names/common names were checked against the active catalogue source; neither is already recorded. Neither passed the aquarium suitability gate, so no pre-add legal clearance is claimed. If reconsidered, run the full prohibited-list and legal screen before insertion.
 - Full review: `research/catalogue/invertebrates/marine-mollusc-batch-84.md`.
+
+## Marine mollusc candidate triage — Batch 85 — 30 December 2026
+
+- No new catalogue records added. Two candidates were held: *Agathistoma eiseni* (formerly *Tegula eiseni*) due cooler-water ecology and limited long-term aquarium evidence; and *Turbo marmoratus* due very large adult size and lack of species-specific ornamental-aquarium evidence. Hatchery production for *T. marmoratus* is not treated as proof of display-aquarium suitability.
+- The existing Batch 64 *Tectus fenestratus* entry was not duplicated. Its caution was updated after a peer-reviewed 53-day trial recorded only 2 survivors from 20 specimens; unstable water quality in the study is disclosed as an important limitation.
+- Neither held candidate passed the aquarium-suitability gate, so no pre-add legal clearance is claimed. Re-screen accepted names, synonyms and relevant higher taxa if either is reconsidered.
+- Detailed review: `research/catalogue/invertebrates/marine-mollusc-batch-85.md`.
