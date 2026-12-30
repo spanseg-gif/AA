@@ -2116,7 +2116,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
     ],
     reviewedOn: '2026-12-30',
     status: 'Research candidate — not verified for stocking advice'
-  },,
+  },
   {
     id: 'za-marine-turbo-bruneus',
     commonName: 'Brown Pacific Turban',
