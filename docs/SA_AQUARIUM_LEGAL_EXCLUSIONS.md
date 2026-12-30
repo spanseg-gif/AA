@@ -73,10 +73,6 @@ These records are also withheld, but are **not individually asserted to be prohi
 - Feathered Mosquito Fern — *Azolla pinnata* — `azolla-pinnata`
 - Carolina Mosquito Fern — *Azolla caroliniana* — `azolla-caroliniana`
 - Mexican Mosquito Fern — *Azolla mexicana* — `azolla-mexicana`
-- Floating Watermoss — *Salvinia natans* — `salvinia-natans`
-- Giant Salvinia — *Salvinia molesta* — `salvinia-molesta`
-- Cupped Salvinia — *Salvinia cucullata* — `salvinia-cucullata`
-- Oblong Salvinia — *Salvinia oblongifolia* — `salvinia-oblongifolia`
 - Cupped Salvinia form — *Salvinia cucullata* — `salvinia-cucullata-var`
 
 ## Sources checked
@@ -104,28 +100,32 @@ Eastern Cape Environmental Conservation Act 13 of 2003:
 - Section 103(a) requires a permit to catch or possess any fish listed as an endangered wild animal. Schedule 1 includes *Amatolacypris trevelyani* (listed under the former name *Barbus trevelyani*), *Galaxias zebratus*, *Sandelia bainsii* and *Sandelia capensis*. These records are retained for care and identification with individual Eastern Cape permit warnings. The requirement is provincial; check the law in the province where the aquarium is kept.
 - The 2023 national freshwater TOPS species list was withdrawn on 31 March 2023. It is not used here as a current national possession prohibition for *Sandelia bainsii*. The national 2007 TOPS list was also checked and does not list this species.
 - Section 110 requires a permit to cultivate, possess, transport, sell, donate, buy or otherwise acquire/import a noxious aquatic growth. Schedule 6 lists *Eichhornia* all species, *Myriophyllum* all species and *Salvinia* all species.
-- The catalogue’s *Eichhornia crassipes* and all *Salvinia* records are already filtered out above. *Myriophyllum aquaticum* and *M. spicatum* are also already filtered out under the national list.
+- The catalogue’s *Eichhornia crassipes*, *Salvinia minima*, *Myriophyllum aquaticum* and *M. spicatum* remain excluded under the national list. Other *Salvinia* species are retained with individual provincial permit warnings; the duplicate/uncertain *S. cucullata* form remains held.
 - Eight additional *Myriophyllum* records are province-specific permit cases to retain with individual warnings: *M. mattogrossense*, *M. tuberculatum*, *M. mattogrossense* ‘Red’, *M. propinquum*, *M. heterophyllum*, *M. verticillatum*, *M. alterniflorum* and *M. brasiliense*.
 
 ### Provincial permit-only plants retained
 
-These two records remain in the active plant catalogue because the identified possession restriction is provincial, not a confirmed nationwide ban. Each has an individual warning in its plant profile.
+These six records remain active because the reviewed laws impose provincial permit requirements rather than a confirmed nationwide possession ban. Each has an individual legal note in its plant profile.
 
-- Eared Salvinia — *Salvinia auriculata* — `salvinia-auriculata` — Free State section 29 / Schedule 5 permit required for cultivation, possession, conveyance, import, sale, purchase and acquisition.
-- Round-leaved Salvinia — *Salvinia rotundifolia* (accepted as a synonym of *Salvinia auriculata*) — `salvinia-rotundifolia` — the same Free State permit requirement applies.
+- Eared Salvinia — *Salvinia auriculata* — `salvinia-auriculata` — Eastern Cape section 110 / Schedule 6 and Free State section 29 / Schedule 5 permits required for cultivation, possession and other listed activities.
+- Round-leaved Salvinia — *Salvinia rotundifolia* (synonym of *Salvinia auriculata*) — `salvinia-rotundifolia` — the same Eastern Cape and Free State permit requirements apply.
+- Floating Watermoss — *Salvinia natans* — `salvinia-natans` — Eastern Cape section 110 / Schedule 6 permit required.
+- Cupped Salvinia — *Salvinia cucullata* — `salvinia-cucullata` — Eastern Cape section 110 / Schedule 6 permit required.
+- Oblong Salvinia — *Salvinia oblongifolia* — `salvinia-oblongifolia` — Eastern Cape section 110 / Schedule 6 permit required.
+- Giant Salvinia — *Salvinia molesta* — `salvinia-molesta` — Eastern Cape section 110 / Schedule 6, Gauteng, Mpumalanga, North West and Limpopo aquatic-growth schedules require provincial permits for listed activities.
 
-The NEMBA 2020 Salvinia entry names *Salvinia minima* and includes a broad Salvinia common-name phrase. The app does not state that these two records are permit-free; the scope of that phrase remains flagged for DFFE confirmation.
+The 2020 NEMBA schedule's scientific-name column lists *Salvinia minima* as Category 1b; its common-name column also uses the phrase “Salvinia species of the Family Salviniaceae”. The active provincial-only records are therefore not presented as permit-free: the national wording is flagged for written DFFE clarification. *Salvinia minima* itself remains excluded.
 
 ## Confirmed regional plant restrictions
 
-Free State’s Nature Conservation Ordinance 8 of 1969, section 29 and Schedule 5, and Limpopo’s Environmental Management Act 7 of 2003, section 57(1)(d) and Schedule 9, prohibit possession/cultivation and other specified activities involving listed aquatic growths without a permit. Both schedules include Azolla spp., *Egeria densa*, *Myriophyllum* (Free State lists *M. spicatum*; Limpopo lists *M. aquaticum*), *Salvinia* (Free State lists *S. auriculata*; Limpopo lists *S. molesta*), *Pistia stratiotes* and *Eichhornia crassipes*. These taxa are already excluded or held out of the active plant catalogue.
+Free State’s Nature Conservation Ordinance 8 of 1969, section 29 and Schedule 5, and Limpopo’s Environmental Management Act 7 of 2003, section 57(1)(d) and Schedule 9, prohibit possession/cultivation and other specified activities involving listed aquatic growths without a permit. Both schedules include Azolla spp., *Egeria densa*, *Myriophyllum* (Free State lists *M. spicatum*; Limpopo lists *M. aquaticum*), *Salvinia* (Free State lists *S. auriculata*; Limpopo lists *S. molesta*), *Pistia stratiotes* and *Eichhornia crassipes*. Nationally listed taxa remain excluded; province-only Salvinia taxa are retained with the relevant province warnings.
 
 Gauteng’s Nature Conservation Ordinance 12 of 1983, section 85 and Schedule 10, and Mpumalanga’s Nature Conservation Act 10 of 1998, section 68 and Schedule 10, prohibit possession, acquisition, sale, conveyance, import and cultivation of the listed aquatic growths without a permit. Their schedules include:
 
 - *Azolla* spp. — all catalogue Azolla entries are excluded or held out pending taxonomic resolution.
 - *Egeria densa* — Dense Waterweed.
 - *Myriophyllum aquaticum* — Parrot’s Feather.
-- *Salvinia molesta* — Giant Salvinia.
+- *Salvinia molesta* — Giant Salvinia (the regional schedules list this species; it is retained with permit warnings).
 - *Pistia stratiotes* — Water Lettuce.
 - *Eichhornia crassipes* — Water Hyacinth (catalogue synonym *Pontederia crassipes*).
 
@@ -147,7 +147,7 @@ The North West Nature Conservation Ordinance 12 of 1983 has the same Schedule 10
 
 The City of Ekurhuleni’s Public Health By-laws include controls on keeping wild animals and requirements for premises/approval in certain circumstances. The text reviewed does not establish a blanket ban on ordinary aquarium fish in Germiston, so no such ban has been inferred. Municipal rules must be checked by municipality and by the species/organism concerned.
 
-The exact current Limpopo exemption list under section 57 and any later provincial notices still require species-by-species verification. The KwaZulu-Natal Schedule 12A fish entries were checked against the current AA fish register; no active AA fish record matched the listed fish taxa in that schedule. This review also does not certify every remaining species against all municipal by-laws, CITES listings, import conditions or permit-specific requirements. The catalogue must not be labelled universally permit-free or legally cleared until those checks are completed. The Eastern Cape fish remain in the catalogue with individual permit warnings, as requested. Nationally restricted aquatic plants remain excluded; provincial permit-only Salvinia records are retained with specific Free State notes.
+The exact current Limpopo exemption list under section 57 and any later provincial notices still require species-by-species verification. The KwaZulu-Natal Schedule 12A fish entries were checked against the current AA fish register; no active AA fish record matched the listed fish taxa in that schedule. This review also does not certify every remaining species against all municipal by-laws, CITES listings, import conditions or permit-specific requirements. The catalogue must not be labelled universally permit-free or legally cleared until those checks are completed. The Eastern Cape fish remain in the catalogue with individual permit warnings, as requested. Nationally restricted aquatic plants remain excluded; provincial permit-only Salvinia records are retained with Eastern Cape and, where applicable, Free State/Gauteng/Mpumalanga/North West/Limpopo notes.
 
 
 ### KwaZulu-Natal water-lily import/export note
