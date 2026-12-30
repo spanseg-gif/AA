@@ -1697,6 +1697,11 @@ test('South African possession and cultivation exclusions stay out of the active
   assert.ok(catalogue.includes('EKURHULENI (INCLUDING GERMISTON) — HOME KEEPING: NOT CHECKED YET'));
   assert.ok(catalogue.includes('0303C_KeepingLivestock.pdf') && catalogue.includes('01_PublicHealth.pdf'), 'Both Ekurhuleni municipal sources must accompany the warning');
   assert.ok(legalExclusions.includes("The fish profile's regional legal notice now carries an Ekurhuleni-specific **NOT CHECKED YET** warning"), 'The legal register must match the fish-profile implementation');
+  assert.ok(catalogue.includes('const capeTownMunicipalFishNote ='), 'Cape Town aquarium-fish permit and registration warning must be defined');
+  assert.match(catalogue, /const legalNoteText = \([\s\S]*capeTownMunicipalFishNote/, 'Cape Town municipal warning must be applied to fish legal profiles');
+  assert.ok(catalogue.includes('PET REGISTRATION REQUIRED') && catalogue.includes('section 29(1)'), 'Cape Town note must distinguish fish registration and premises permit requirements');
+  assert.ok(catalogue.includes('capeTownAnimalKeepingBylawSource') && catalogue.includes('capeTownPetRegistrationSource') && catalogue.includes('capeTownAnimalPermitGuidanceSource'), 'Cape Town legal sources must accompany the warning');
+  assert.ok(legalExclusions.includes('PET REGISTRATION REQUIRED') && legalExclusions.includes('CITY CONFIRMATION REQUIRED'), 'Legal register must distinguish registration obligation from unresolved aquarium application procedure');
 
   const caraCategory1PlantIds = ["azolla-filiculoides","egeria-densa","eichhornia-crassipes","elodea-canadensis","myriophyllum-aquaticum","myriophyllum-spicatum","pistia-stratiotes","salvinia-minima","salvinia-natans","salvinia-molesta","salvinia-cucullata","salvinia-auriculata","salvinia-oblongifolia","salvinia-rotundifolia","salvinia-cucullata-var"];
   for (const id of caraCategory1PlantIds) {
