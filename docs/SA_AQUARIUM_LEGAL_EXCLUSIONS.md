@@ -230,6 +230,19 @@ Source: Vezi, Downs and Zengeya (2024), “Ornamental fish in the South African 
 
 A **YES** answer must only be used after the national rules, the relevant province and any known local rules have been checked for that exact species. If the law is unclear, show **NOT CHECKED YET** and tell the keeper not to acquire the animal until the authority confirms the answer. A permit for one activity does not automatically allow a different activity.
 
+## International import of live aquarium fish into South Africa — separate from provincial movement
+
+DFFE’s current import-authorisation guidance, updated 5 December 2025, confirms that these are separate import routes:
+
+- **All live fish imports:** section 6 of the Animal Diseases Act 35 of 1984 requires a veterinary import permit from the Department of Agriculture before an animal is imported into or moved in transit through South Africa. This is an international border requirement, not permission to keep a fish at home or move it between provinces.
+- **Freshwater aquarium fish:** DFFE identifies a freshwater aquarium-fish whitelist of species allowed to be imported. The current complete list was not located publicly. A 2024 peer-reviewed study reports that 77 species in 57 genera were on the whitelist, but says the researchers could not obtain the prohibited-species blacklist. The study does not supply a complete current list. Therefore, international import approval is **NOT YET CHECKED** for each freshwater species until the current whitelist and veterinary conditions are confirmed. Absence from NEMBA List 7 is not proof of import approval.
+- **Marine ornamental fish:** DFFE states that an import permit is required for marine ornamental fish intended for aquarium display. The species list must be screened for CITES, invasive-species and threatened/protected-species requirements before the application. The veterinary import permit is a separate requirement.
+- **Brackish-only fish:** the published guidance distinguishes freshwater aquarium fish from marine ornamentals. The correct import route for a brackish-only species has not been confirmed; obtain written DFFE/Department of Agriculture classification before importing.
+
+These are international import rules. Domestic transport, bringing fish into a province, buying, selling, home keeping and releasing fish remain separate legal questions.
+
+Sources: DFFE, Applying for import and export permits (page updated 5 December 2025): https://www.dffe.gov.za/fim_rightspermit_importsexports; DFFE, Requirements for import permits for marine aquaculture fish and fish products, including ornamentals: https://www.dffe.gov.za/sites/default/files/docs/forms/fisheries/permitrequirements_marineaquacultureimport.pdf; Vezi, Downs and Zengeya (2024), *Biological Invasions* 26, 3031–3047: https://doi.org/10.1007/s10530-024-03349-8.
+
 ## New legal and species-list sources found in the 30 December 2026 review
 
 These sources must be used in the full catalogue cross-check. They have different legal weight and must not be mixed up.
