@@ -542,7 +542,7 @@ test('Every fish profile uses the shared nine-category Feeding template, includi
 });
 
 test('Corydoradinae profiles retain the expanded shared Feeding section when species-specific notes override the other sections', () => {
-  assert.ok(data.includes("...createCorydoradinaeResearchProfile('corydoras-adolfoi').appliedResearchNotes.filter(section => section.section === '6. Feeding and nutrition')"), 'Adolfo’s Cory must keep the group Feeding section alongside its species-specific profile notes');
+  assert.ok(data.includes("...(createCorydoradinaeResearchProfile('corydoras-adolfoi').appliedResearchNotes || []).filter(section => section.section === '6. Feeding and nutrition')"), 'Adolfo’s Cory must keep the group Feeding section alongside its species-specific profile notes');
   for (const label of [
     'Adult feeding frequency:',
     'Juvenile feeding frequency:',
