@@ -26,6 +26,7 @@ const brackishBatch11 = fs.readFileSync(path.join(root, 'src/data/brackish-fish-
 const brackishBatch14 = fs.readFileSync(path.join(root, 'src/data/brackish-fish-research-batch-14.ts'), 'utf8');
 const brackishBatch13 = fs.readFileSync(path.join(root, 'src/data/brackish-fish-research-batch-13.ts'), 'utf8');
 const brackishBatch15 = fs.readFileSync(path.join(root, 'src/data/brackish-fish-research-batch-15.ts'), 'utf8');
+const marineBatch01 = fs.readFileSync(path.join(root, 'research/catalogue/fish/marine-batch-01.md'), 'utf8');
 const freshwaterBatch02 = fs.readFileSync(path.join(root, 'src/data/freshwater-fish-research-batch-02.ts'), 'utf8');
 const css = fs.readFileSync(path.join(root, 'src/styles.css'), 'utf8');
 
@@ -180,7 +181,7 @@ test('Limpopo live aquatic biota controls are shown without turning them into a 
 
 test('marine aquarium permit uncertainty and Annexure 10 size limits are visible in affected fish profiles', () => {
   const marineEntries = entries.filter(entry => entry.water.split(', ').includes('Marine'));
-  assert.equal(marineEntries.length, 73, 'All Marine-tagged fish must be counted for the regulation 24 review');
+  assert.equal(marineEntries.length, 88, 'All Marine-tagged fish must be counted for the regulation 24 review');
   assert.ok(catalogue.includes("entry.waterTypes.includes('Marine') ? marineAquariumLegalNotice : ''"), 'Marine-tagged fish must receive the regulation 24 legal note');
   assert.ok(catalogue.includes('written DFFE clarification is still needed'), 'Unresolved captive-bred and retail-stock scope must not be presented as settled');
   const sizeLimitedIds = [
@@ -190,8 +191,27 @@ test('marine aquarium permit uncertainty and Annexure 10 size limits are visible
     'ambassis-marianus','ambassis-buruensis','ambassis-urotaenia','ambassis-miops','ambassis-interrupta'
   ];
   for (const id of sizeLimitedIds) assert.ok(catalogue.includes("'" + id + "':"), 'Annexure 10 minimum-size note missing for ' + id);
-  assert.ok(legalExclusions.includes('73 active fish records carrying a Marine habitat tag show **NOT YET CHECKED**'), 'Legal register must preserve unresolved marine home-keeping scope');
+  assert.ok(legalExclusions.includes('88 active fish records carrying a Marine habitat tag show **NOT YET CHECKED**'), 'Legal register must preserve unresolved marine home-keeping scope');
   assert.ok(legalExclusions.includes('following 16 active AA fish records match Annexure 10'), 'Legal register must document all Annexure 10 matches');
+});
+
+test('Marine Batch 01 is screened against prohibited-species records before catalogue integration', () => {
+  const candidates = [...marineBatch01.matchAll(/^\\|\\s*\\d+\\s*\\|\\s*([^|]+)\\s*\\|\\s*\\*([^*]+)\\*\\s*\\|/gm)]
+    .map(match => ({ name: match[1].trim(), scientificName: match[2].trim() }));
+  assert.equal(candidates.length, 15, 'Marine Batch 01 must contain exactly fifteen candidate species');
+  assert.ok(marineBatch01.includes('Marine Living Resources Regulations, Annexure 9'), 'Batch must record the official prohibited aquarium fish list check');
+  assert.ok(marineBatch01.includes('Marine TOPS, Government Gazette 40875'), 'Batch must record the marine TOPS species-list check');
+  assert.ok(marineBatch01.includes('CITES 2026 Appendices I–III'), 'Batch must record the current CITES appendices check');
+  assert.ok(marineBatch01.includes('Repository exclusion register'), 'Batch must be compared with AA’s prohibited/excluded-species register');
+  for (const candidate of candidates) {
+    assert.equal(entries.filter(entry => entry.scientificName === candidate.scientificName).length, 1, 'Exactly one canonical row for ' + candidate.name);
+    assert.ok(!legalExclusions.toLowerCase().includes(candidate.scientificName.toLowerCase()), candidate.name + ' appears in the AA legal-exclusion register');
+  }
+  for (const id of ['blue-green-chromis','pterapogon-kauderni','sphaeramia-nematoptera','gramma-loreto','nemateleotris-magnifica','cryptocentrus-cinctus','zebrasoma-flavescens','paracanthurus-hepatus','salarias-fasciatus','ecsenius-bicolor','pseudocheilinus-hexataenia','siganus-vulpinus','centropyge-bispinosa','ptereleotris-zebra','synchiropus-splendidus']) {
+    assert.equal(entries.filter(entry => entry.id === id).length, 1, 'Marine Batch 01 canonical ID must occur once: ' + id);
+  }
+  assert.ok(catalogue.includes("import { MARINE_FISH_RESEARCH_BATCH_01 }"), 'Marine Batch 01 profiles must be wired into the canonical catalogue');
+  assert.ok(catalogue.includes('MARINE_FISH_RESEARCH_BATCH_01);'), 'Marine Batch 01 profiles must be applied to the shared profile map');
 });
 
 test('Brackish Batch 15 adds thirteen existing-row profiles and merges the Ambassis synonym without a duplicate', () => {
