@@ -326,12 +326,12 @@ const mpumalangaNatureConservationActSource = {
   url: 'https://media.lawlibrary.org.za/media/legislation/2717/source_file/bb937bedfbf1d1a9/1998-10.pdf',
 };
 const northWestNatureConservationOrdinanceSource = {
-  label: 'North West Nature Conservation Ordinance 12 of 1983 — sections 79–83',
+  label: 'Gauteng and North West (excluding former Bophuthatswana) Nature Conservation Ordinance 12 of 1983 — sections 79–85',
   url: 'https://laws.ewt.org.za/wp-content/uploads/2023/10/North-West_Nature_Conservation_Ordinanance-12-of-1983.pdf',
 };
 const kwaZuluNatalFishRulesNotice = 'KWAZULU-NATAL — Home keeping: sections 139 and 151 do not create a general permit requirement to keep a lawfully sourced aquarium fish at home. Section 139 requires prior Board approval before introducing fish into any waters. Section 151(1)(b) requires a permit to import live fish into or export live fish from the Province. Section 151(1)(c) separately requires a licence or permit to sell trout. These are stocking, border-movement and trade rules, not a blanket home-possession ban.';
 const mpumalangaFishRulesNotice = 'MPUMALANGA — Home keeping: sections 62–64 of the Nature Conservation Act 10 of 1998 do not create a general permit requirement to keep a lawfully sourced aquarium fish at home. Section 62 requires a permit before placing or releasing live fish into waters, except for returning a fish alive to the same waters where it was caught. Section 63 requires a permit to sell live freshwater fish. Section 64 requires a permit to import live fish into the Province. Section 66 is a sourcing rule: do not receive or possess fish knowing or reasonably suspecting it was caught unlawfully; keep the seller receipt and source details.';
-const northWestFishRulesNotice = 'NORTH WEST — Home keeping: sections 79–81 of Nature Conservation Ordinance 12 of 1983 do not create a general permit requirement to keep a lawfully sourced aquarium fish at home. Section 79 requires a permit before placing or releasing live fish into waters, except for returning a fish alive to the same waters where it was caught. Section 80 requires a permit to sell live freshwater fish. Section 81 requires a permit to import live fish into the Province. Section 83 is a sourcing rule: keep proof that the fish was obtained lawfully.';
+const northWestFishRulesNotice = 'NORTH WEST (excluding former Bophuthatswana) — Home keeping: sections 79–81 of Nature Conservation Ordinance 12 of 1983 do not create a general permit requirement to keep a lawfully sourced aquarium fish at home. Section 79 requires a permit before placing or releasing live fish into waters, except for returning a fish alive to the same waters where it was caught. Section 80 requires a permit to sell live freshwater fish. Section 81 requires a permit to import live fish into the Province. Section 83 is a sourcing rule: keep proof that the fish was obtained lawfully.';
 const gautengNatureConservationOrdinanceSource = {
   label: 'Gauteng Nature Conservation Ordinance 12 of 1983 — sections 79–83',
   url: 'https://laws.ewt.org.za/wp-content/uploads/2023/10/Gauteng_Nature_Conservation_Ordinance_12-of-1983.pdf',
@@ -747,10 +747,9 @@ const plantRecords: CanonicalCatalogueRecord[] = [...FRESHWATER_PLANT_BATCH_01, 
   const legalHold = Boolean(record.regulatoryFlag) || /HIGH-PRIORITY|PRECAUTIONARY|CONSERVATION HOLD/i.test(record.southAfricaRegulatoryReview);
   const hasLimpopoAquaticBiotaTransactionNote = /section 57\(1\)\(c\)|live aquatic biota/i.test(record.southAfricaRegulatoryReview || '');
   const hasEasternCapePlantPlacementNote = /section 101/i.test(record.southAfricaRegulatoryReview || '');
-  const northWestMpumalangaSalviniaNote = record.id === 'salvinia-molesta' ? 'GAUTENG AND NORTH WEST — PERMIT REQUIRED: Section 85(1) and Schedule 10 of Nature Conservation Ordinance 12 of 1983 require a permit to possess, sell, purchase, donate or receive as a donation, convey, import into the Province, cultivate or place Salvinia molesta in waters. MPUMALANGA — PERMIT REQUIRED: Section 68(1) and Schedule 10 of Nature Conservation Act 10 of 1998 impose the same permit requirements. Section 68(3) also requires owners or occupiers of land where water is artificially retained to eradicate or destroy Schedule 10 aquatic growths. Whether this eradication duty applies to a contained home aquarium is not clear from the text checked; obtain written provincial clarification.' : '';
   const plantSourceRecord = {
     ...record,
-    southAfricaRegulatoryReview: [record.southAfricaRegulatoryReview, hasLimpopoAquaticBiotaTransactionNote ? '' : limpopoLiveAquaticBiotaNotice, hasEasternCapePlantPlacementNote ? '' : easternCapeAquaticPlantIntroNotice, northWestMpumalangaSalviniaNote].filter(Boolean).join(' '),
+    southAfricaRegulatoryReview: [record.southAfricaRegulatoryReview, hasLimpopoAquaticBiotaTransactionNote ? '' : limpopoLiveAquaticBiotaNotice, hasEasternCapePlantPlacementNote ? '' : easternCapeAquaticPlantIntroNotice].filter(Boolean).join(' '),
   };
   return {
   id: record.id,
