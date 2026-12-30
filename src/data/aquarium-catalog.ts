@@ -316,6 +316,162 @@ const ekurhuleniBylawsDirectorySource = {
   label: 'City of Ekurhuleni official by-laws directory — current Public Health By-law listing',
   url: 'https://www.ekurhuleni.gov.za/my-council/by-laws-policies/by-laws/',
 };
+const ekurhuleniMunicipalCode2026Source = {
+  label: 'City of Ekurhuleni 2026 Municipal Code (August 2026) — confirms Public Health By-law remains listed',
+  url: 'https://www.ekurhuleni.gov.za/document/municipal-code-august-2026/',
+};
+const buffaloCityMunicipalFishNote = 'BUFFALO CITY — GREATER EAST LONDON: HOME AQUARIUM FISH NOT CHECKED YET. The Municipality’s official by-law index lists the dedicated By-Law Relating to Aquarium, Provincial Notice 93 of 2000, dated 3 April 2000, for Greater East London. Its symbol is a plain tick meaning “Copy available”; it does not carry the separate dot used to flag older by-laws awaiting review. The current Municipal Health Services By-law, 2017, was promulgated on 10 July 2023 and applies across the municipal area. Chapter 15 defines “animal” to include cattle, sheep, goats, horses, mules, donkeys, pigs, rabbits, reptiles, insects and wild animals; “pet” includes a domestic animal, reptile, insect, bird or poultry kept in a household, but fish are not expressly named. Section 115(3) restricts keeping an animal other than an approved pet on an erf in a proclaimed township. Section 136 requires approval from the relevant nature conservation authorities to keep wild animals and sets enclosure conditions. The wording does not settle whether aquarium fish are domestic pets, wild animals or outside these definitions. The 2023 by-law also repeals other by-laws insofar as they conflict; the 2010 Environmental Health By-law contains a further broad repeal clause for earlier by-laws pertaining to matters it regulates. Without the text of PN 93/2000 and a determination of how these repeal clauses apply, do not infer that the aquarium by-law remains fully operative or has been wholly repealed. Home keeping remains NOT CHECKED YET pending the full PN 93/2000 text and written municipal interpretation. National and provincial species restrictions still apply.';
+const buffaloIndexSource = {
+  label: 'Buffalo City official by-law index — Aquarium By-law PN 93/2000, 3 April 2000, Greater East London',
+  url: 'https://www.buffalocity.gov.za/CM/uploads/documents/8953223440797.pdf#page=2',
+};
+const buffaloHealthServicesBylawSource = {
+  label: 'Buffalo City Municipal Health Services By-law, 2017 — Proclamation Notice 11 of 2023, Provincial Gazette 4949, 10 July 2023',
+  url: 'https://greatkeilm.gov.za/web/wp-content/uploads/2024/08/GKM-BY-LAWS-TARIFFS-AND-SEC-49-2.pdf',
+};
+const buffaloEnvironmentalHealthBylawSource = {
+  label: 'Buffalo City Environmental Health By-law, 2010 — Chapter 3 and section 86 repeal clause',
+  url: 'https://www.buffalocity.gov.za/CM/uploads/documents/5465517663397.pdf',
+};
+const solPlaatjeMunicipalFishNote = 'SOL PLAATJE — HOME AQUARIUM FISH: NOT CHECKED YET. The 2006 Keeping of Animals, Poultry and Bees Control By-law defines “pets” as dogs, cats, guinea pigs, hamsters, rabbits, chinchillas, snakes and birds; fish are not named. “Animals” includes listed livestock, indigenous mammals and other wild animals. Section 2 requires written municipal permission for animals other than pets. The by-law does not expressly classify aquarium fish, so it is not safe to say whether ornamental fish fall under “other wild animals” or are outside this control. Do not assume either a blanket permit requirement or exemption; obtain municipal confirmation. National and provincial species restrictions still apply.';
+const solPlaatjeAnimalBylawSource = {
+  label: 'Sol Plaatje Municipality Keeping of Animals, Poultry and Bees Control By-law, 2006 — definitions and section 2',
+  url: 'https://www.solplaatje.org.za/wordpress/wp-content/uploads/2023/09/Animals-poultry-and-bees-control.pdf',
+};
+const polokwaneMunicipalFishNote = 'POLOKWANE — HOME AQUARIUM FISH: NOT CHECKED YET. The Municipality’s March 2023 Municipal Code index lists the Standard By-law Relating to the Keeping of Animals, Birds and Poultry and Businesses Keeping Animals, Birds, Poultry or Pets (Notice 2208 of 9 October 1985) among existing by-laws in operation. The full current text and any amendments have not yet been checked for fish-specific wording. Do not infer a home-aquarium ban or exemption from the title alone. Obtain the operative text and municipal interpretation before assigning a status. National and provincial species restrictions still apply.';
+const polokwaneMunicipalCodeSource = {
+  label: 'Polokwane Municipality Municipal Code — index updated March 2023, existing animal-keeping by-law',
+  url: 'https://www.polokwane.gov.za/wp-content/uploads/2023/11/MUNICIPAL-CODE-2023-INDEX-OF-BY-LAWS-OF-POLOKWANE-MUNICIPALITY-March-2023.pdf',
+};
+const mbombelaMunicipalFishNote = 'CITY OF MBOMBELA — HOME AQUARIUM FISH: NOT CHECKED YET. The City’s official by-law directory lists a Health by-law titled “Keeping of animals, birds and poultry”. A separate 2020 Parks and Public Open Spaces By-law contains a written-permission rule for animals excluding pets, but that by-law expressly applies to parks and public open spaces, not private homes. Its definitions do not name fish. Do not apply the public-park permit rule to a home aquarium. The separate private-premises animal-keeping by-law and its fish coverage still need to be checked. National and provincial species restrictions still apply.';
+const mbombelaBylawsDirectorySource = {
+  label: 'City of Mbombela official Acts and By-laws directory — Health, Keeping of animals, birds and poultry',
+  url: 'https://www.mbombela.gov.za/acts-and-by-laws/',
+};
+const mbombelaParksBylawSource = {
+  label: 'City of Mbombela Parks and Public Open Spaces By-laws, Provincial Gazette 3220, 18 December 2020 — scope and sections 25.1–25.7',
+  url: 'https://www.mbombela.gov.za/wp-content/uploads/2024/11/3220_18-12_mpumalanga.pdf-parks-and-cemetery-by-laws.pdf',
+};
+const msunduziMunicipalFishNote = 'MSUNDUZI — HOME AQUARIUM FISH: NOT CHECKED YET. The Municipality’s consolidated 2022 by-law collection includes Public Health By-laws and General By-laws, but the provisions reviewed do not establish a fish-specific household aquarium permit or exemption. The General By-laws include controls on dangerous or wild animals in public places; those provisions must not be turned into a blanket ban on private aquariums. The City’s online by-law register lists a separate current-by-laws collection, and a full check of all applicable animal-keeping and public-health instruments is still required. Obtain municipal confirmation before treating home aquarium keeping as cleared. National and provincial species restrictions still apply.';
+const msunduziBylawsSource = {
+  label: 'Msunduzi Municipality consolidated By-laws (2022) — Public Health and General By-laws',
+  url: 'https://www.msunduzi.gov.za/site/search/downloadencode/Msunduzi%20Municipality_Bylaws%202022.pdf',
+};
+const msunduziBylawsRegisterSource = {
+  label: 'Msunduzi Municipality official by-laws register',
+  url: 'https://www.msunduzi.gov.za/site/bylaws/',
+};
+const georgeMunicipalFishNote = 'GEORGE MUNICIPALITY — HOME AQUARIUM FISH: NOT CHECKED YET. The Western Cape Provincial Gazette Extraordinary 8794 of 14 July 2023 promulgated the By-law Relating to the Regulating of the Keeping of Dogs, Cats and Other Animals. Its section 1.1 definition of “animal” includes other domestic animals, indigenous animals and other wild or exotic animals, but does not expressly name fish. Section 7.1 says no person may keep an animal or poultry as defined on residential premises without municipal permission; section 7.2 allows the Municipality to determine which kinds require permits. Whether ornamental fish fall within the broad animal definition is not settled by the wording reviewed. A separate 2025 combined nuisance/animal by-law is available on the Municipality’s website and defines “pet” as a tame animal kept in a household, but the PDF says it commences on publication in the Provincial Gazette and that Gazette publication has not been verified. Do not treat the 2025 web copy as operative or assume it has replaced the 2023 gazetted rules. Obtain written municipal interpretation of fish classification and verify the 2025 promulgation before assigning a home-keeping status. National and provincial species restrictions still apply.';
+const georgeAnimalBylawGazetteSource = {
+  label: 'George Municipality By-law Relating to the Regulating of the Keeping of Dogs, Cats and Other Animals, Provincial Gazette Extraordinary 8794, 14 July 2023 — sections 1.1 and 7.1–7.2',
+  url: 'https://www.george.gov.za/wp-content/uploads/2023/07/GM_Community-Safety-Provincial-gazette-Extra-2023-GJ_8794-Extra-George-Notices.pdf',
+};
+const george2025AnimalBylawSource = {
+  label: 'George Municipality official website copy of Prevention of Public Nuisances and Nuisances Arising from Keeping Animals By-law — published 10 July 2025; Gazette commencement not verified',
+  url: 'https://www.george.gov.za/wp-content/uploads/2025/07/GM-Bylaw-Prevention-Public-Nuisances-and-Nuisance-from-Keeping-Animals.pdf',
+};
+const tshwaneMunicipalFishNote = 'CITY OF TSHWANE — HOME AQUARIUM FISH: NOT CHECKED YET. The 2017 Health By-laws define “animal” as a closed list of livestock, rabbits, cats and dogs; fish are not named. “Pet” includes any domestic or other animal that may lawfully be kept, but that wording does not independently establish that every aquarium fish is lawful or explain whether fish are covered by the by-law. Section 5 regulates the defined animals, poultry and birds, not fish. The 2018 correction changed section 3(3) and the poultry/rabbit/bird and dog/cat limits in section 5; it did not add fish to the definition. No fish-specific household aquarium permit or ban was identified in the provisions reviewed. Because the by-law’s coverage is not explicit, do not show blanket YES, permit required or prohibited. Obtain written City confirmation before treating the municipal status as cleared. This does not affect national or provincial species restrictions.';
+const tshwaneAnimalKeepingBylawSource = {
+  label: 'City of Tshwane Health By-laws Relating to Keeping of Animals, Birds and Poultry, LAN 1539 of 2017, as corrected by LAN 1457 of 2018',
+  url: 'https://www.tshwane.gov.za/wp-admin/admin-ajax.php?wpfd_category_id=66&wpfd_file_id=40973',
+};
+const tshwaneCorrectionNoticeSource = {
+  label: 'Gauteng Provincial Gazette Extraordinary 251, 31 August 2018, LAN 1457 — Tshwane correction notice',
+  url: 'https://www.saflii.org/za/gaz/ZAGPPrGaz/2018/251.pdf',
+};
+const tshwanePromulgatedBylawsRegisterSource = {
+  label: 'City of Tshwane official Promulgated By-Laws register',
+  url: 'https://www.tshwane.gov.za/?page_id=7469',
+};
+const johannesburgMunicipalFishNote = 'CITY OF JOHANNESBURG — HOME AQUARIUM FISH: NOT CHECKED YET. The current municipal Public Health By-law text available from the City (2004, amended in 2007, 2008 and 2011) defines “animal” to include wild animals; “wild animal” means a species not generally domesticated and includes indigenous animals. “Pet” is defined as a domestic animal, bird or poultry kept for companionship; fish are not named. Section 118(3) restricts keeping an animal other than an approved pet on an erf in a proclaimed township. Sections 139 and 144 add wild-animal premises and dangerous-wild-animal controls. The text does not expressly settle whether aquarium fish are covered or may be treated as approved pets. Do not claim a blanket ban or automatic permission; obtain written City interpretation. This does not replace national or provincial species restrictions.';
+const johannesburgPublicHealthBylawSource = {
+  label: 'City of Johannesburg Public Health By-law, 2003, current consolidated text with amendments through 2011',
+  url: 'https://joburg.org.za/wpfd_file/prom-health-by-laws-as-amended-2007-2008-2011/',
+};
+const johannesburgBylawsInterpretationSource = {
+  label: 'City of Johannesburg Public Health By-laws — sections 117–118, 139 and 144',
+  url: 'https://joburg.org.za/documents_/Documents/By-Laws/prom%20health%20by-laws.pdf',
+};
+const ethekwiniMunicipalFishNote = 'ETHEKWINI — HOME AQUARIUM FISH: NOT CHECKED YET. The Municipality’s official by-law register lists the Animals By-law 2022 under Draft By-laws, not approved by-laws; do not treat that draft as current law. The Public Health By-law PDF located on the municipal site is marked “for public participation”, so it has not been treated as enacted law. The current approved animal-keeping rules and their application to home aquariums have not been confirmed. Obtain the current gazetted by-laws and written municipal interpretation before assigning a home-keeping status. National and provincial species restrictions still apply.';
+const ethekwiniBylawsRegisterSource = {
+  label: 'eThekwini Municipality official by-law register — approved and draft by-laws',
+  url: 'https://durban.gov.za/public_html/index.php/page/by-laws',
+};
+const ethekwiniPublicHealthBylawSource = {
+  label: 'eThekwini Municipal Public Health By-law PDF — file marked for public participation; not treated as enacted law',
+  url: 'https://www.durban.gov.za/uploads/0000/6/2025/08/08/public-health-by-law-final-april-2022-for-pp.pdf',
+};
+const inxubaYethembaMunicipalFishNote = 'INXUBA YETHEMBA — HOME AQUARIUM FISH: NOT CHECKED YET. The Prevention of Public Nuisances and Public Nuisances Arising from the Keeping of Animals By-law was promulgated in Eastern Cape Provincial Gazette 5503 on 22 September 2025. Its section 1 defines “animal” to include other domestic animals or birds, wild animals or reptiles in captivity or under a person’s control, and certain insects, but excludes pets. “Pet” means a tame animal kept in a household. Fish are not expressly named, and the wording does not settle whether ornamental fish are treated as tame household pets or as animals requiring permission. Section 4(1) requires written municipal permission to keep animals excluding pets on any premises. Section 31 repeals earlier municipal by-laws insofar as they relate to matters provided for in this by-law, so the 2013 animal-keeping by-law should not be relied on as the current rule without considering that clause. Obtain written municipal interpretation of the fish classification before assigning a home-keeping status. National and provincial species restrictions still apply.';
+const inxubaYethembaAnimalBylawSource = {
+  label: 'Inxuba Yethemba Local Municipality Prevention of Public Nuisances and Public Nuisances Arising from Keeping of Animals By-law, Provincial Gazette 5503, 22 September 2025 — sections 1, 4 and 31',
+  url: 'https://www.saflii.org/za/gaz/ZAECPrGaz/2025/167.pdf#page=81',
+};
+const inxubaYethembaEarlierAnimalBylawSource = {
+  label: 'Inxuba Yethemba 2013 By-laws Relating to Keeping of Animals, Birds and Poultry — earlier instrument affected by 2025 repeal clause',
+  url: 'https://www.saflii.org/za/gaz/ZAECPrGaz/2013/55.pdf#page=43',
+};
+const ramotshereMunicipalFishNote = 'RAMOTSHERE MOILOA — HOME AQUARIUM FISH: NOT CHECKED YET. Ramotshere Moiloa Local Municipality promulgated a By-law Relating to the Keeping of Animals as Local Authority Notice 107 of 2015 in North West Provincial Gazette 7511 on 3 August 2015. The Gazette index and legislative bulletins confirm the by-law was published, but the full operative text has not yet been obtained for review. The Municipality’s current online by-law page lists only its Credit Control By-law and Spatial Planning By-law; that incomplete web list does not prove the 2015 animal-keeping by-law was repealed. The Municipality’s 2014/2015 annual report stated that animal licensing and control and public-nuisance control were local responsibilities, while later competency information requires reconciliation. Until the 2015 text, amendments and current responsibility are confirmed, the definition of fish/pets and any household permit requirement remain unresolved. Obtain the gazetted by-law and written municipal confirmation. National and provincial species restrictions still apply.';
+const ramotshereAnimalKeepingBylawGazetteSource = {
+  label: 'Ramotshere Moiloa Local Municipality By-law Relating to the Keeping of Animals, Local Authority Notice 107 of 2015, North West Provincial Gazette 7511, 3 August 2015',
+  url: 'https://archive.opengazettes.org.za/archive/ZA-NW/2015/provincial-gazette-ZA-NW-vol-258-no-7511-dated-2015-08-03.pdf',
+};
+const ramotshereCurrentBylawsPageSource = {
+  label: 'Ramotshere Moiloa Local Municipality official by-laws page — current published list',
+  url: 'https://ramotshere.gov.za/documents/laws',
+};
+const ramotshereIDP2025Source = {
+  label: 'Ramotshere Moiloa Local Municipality 2025 IDP — municipal competency information relevant to animal accommodation/care/burial and dog licensing',
+  url: 'https://www.ramotshere.gov.za/sites/default/files/2025-05/IDP%202025.docx%202.pdf',
+};
+const ngakaModiriMolemaDistrictFishNote = 'NGAKA MODIRI MOLEMA DISTRICT (MAHIKENG, DITSOBOTLA, RAMOTSHERE MOILOA, RATLOU AND TSWAING) — DISTRICT HOME-AQUARIUM RULES: NOT CHECKED YET. The District Municipality’s official by-law register currently lists Municipal Health Services Draft By-Laws dated 28 August 2024, last updated 3 September 2024; the document is expressly labelled “Draft” and must not be treated as enacted law. The official register does not identify a promulgated district Municipal Health Services By-law in the material reviewed. The District Municipality does provide municipal health services across its area, but the current operative district rules specifically covering aquarium fish have not been confirmed. Keep the district-level fish status NOT CHECKED YET until the enacted by-law or a written municipal confirmation is obtained. Separate local municipal by-laws may also apply; Mahikeng’s 2008 animal-keeping by-law is recorded separately. National and provincial species restrictions still apply.';
+const ngakaModiriMolemaDistrictBylawsPageSource = {
+  label: 'Ngaka Modiri Molema District Municipality official by-law register — currently lists Municipal Health Services Draft By-Laws',
+  url: 'https://www.nmmdm.gov.za/bylaws/',
+};
+const ngakaModiriMolemaDraftHealthBylawSource = {
+  label: 'Ngaka Modiri Molema District Municipality Municipal Health Services Draft By-Laws, published 28 August 2024 and updated 3 September 2024 — draft only',
+  url: 'https://www.nmmdm.gov.za/download/municipal-health-services-draft-by-laws/',
+};
+const ngakaModiriMolemaLocalMunicipalitiesSource = {
+  label: 'Ngaka Modiri Molema District Municipality official website — lists Mahikeng, Ramotshere Moiloa, Ditsobotla, Tswaing and Ratlou as local municipalities',
+  url: 'https://www.nmmdm.gov.za/',
+};
+const drKennethKaundaDistrictFishNote = 'DR KENNETH KAUNDA DISTRICT (JB MARKS, CITY OF MATLOSANA AND MAQUASSI HILLS) — FISH HOME KEEPING: NO FISH-SPECIFIC PERMIT IDENTIFIED IN THE DISTRICT MUNICIPAL HEALTH BY-LAW, BUT HEALTH RULES APPLY. The current Municipal Health By-law was published in North West Provincial Gazette 8858 on 1 July 2025 and replaced the 2012 district Municipal Health By-law. Section 3(1)(r) specifically names domesticated fish generally regarded as pets when describing a health nuisance caused by the way they are kept. Sections 16(1) and 18(1) apply the animal-health nuisance chapter to fish kept for any purpose and prohibit keeping fish in a manner that creates a municipal health nuisance. Section 19 requires dead fish to be disposed of as set out in that section and prohibits transport of carcasses in a way that creates a nuisance. These provisions do not create a general permit requirement for an ordinary home aquarium. This district-level finding does not override any separate local-municipality rule, provincial or national species restriction, import requirement, or rules for sale and transport.';
+const drKennethKaundaMunicipalHealthBylawSource = {
+  label: 'Dr Kenneth Kaunda District Municipality Municipal Health By-law, North West Provincial Gazette 8858, 1 July 2025 — sections 3(1)(r), 16, 18, 19 and repeal of 2012 by-law',
+  url: 'https://www.saflii.org/za/gaz/ZANWPrGaz/2025/80.pdf#page=39',
+};
+const drKennethKaundaDistrictCompositionSource = {
+  label: 'Dr Kenneth Kaunda District Municipality 2025/26 Integrated Development Plan Review — confirms district comprises JB Marks, City of Matlosana and Maquassi Hills',
+  url: 'https://www.kaundadistrict.gov.za/documents/idp/2025-26%20IDP%20Review%20Document%20-%20May%202025.pdf',
+};
+const mahikengMunicipalFishNote = 'MAHIKENG (FORMERLY MAFIKENG) — HOME AQUARIUM FISH: NOT CHECKED YET. Mafikeng Local Municipality promulgated a By-law Relating to the Keeping of Animals in North West Provincial Gazette 6548, Local Authority Notice 464, on 4 November 2008. The definition of “animals” includes listed livestock and pets plus “other domestic animals or birds” and captive or controlled wild animals, wild birds or reptiles; fish are not expressly named. The separate “pets” definition lists dogs, cats, small mammals and birds, but not fish. Section 2 requires written municipal permission to keep animals excluding pets on premises or property, except land zoned for agriculture. It is not settled by the wording reviewed whether ornamental fish fall within “other domestic animals” and are therefore subject to that permission rule, or whether the by-law applies to aquarium fish at all. The by-law repeals earlier animal-keeping by-laws, but the current Mahikeng Municipality’s website also lists a separate Animal Pound By-law and does not establish whether the 2008 instrument remains unchanged or has been replaced. Obtain current municipal confirmation and written interpretation before assigning a home-keeping status. National and provincial species restrictions still apply.';
+const mahikengAnimalKeepingBylawSource = {
+  label: 'Mafikeng Local Municipality By-law Relating to the Keeping of Animals, North West Provincial Gazette 6548, Local Authority Notice 464, 4 November 2008 — sections 1, 2 and 14',
+  url: 'https://www.saflii.org/za/gaz/ZANWPrGaz/2008/95.pdf#page=16',
+};
+const mahikengCurrentBylawsPageSource = {
+  label: 'Mahikeng Local Municipality official By-laws and Tariffs page — current posted by-law documents, including Animal Pound By-law',
+  url: 'https://www.mahikeng.gov.za/documents/bylawsandtariffs/',
+};
+const mahikengAnimalPoundBylawSource = {
+  label: 'Mahikeng Local Municipality Animal Pound By-law — posted 17 May 2021; distinct from the household animal-keeping by-law',
+  url: 'https://www.mahikeng.gov.za/download/animal-pound-bylaw/',
+};
+const rustenburgMunicipalFishNote = 'RUSTENBURG — HOME AQUARIUM FISH: NOT CHECKED YET. Rustenburg Municipality’s 2024/2025 annual report lists a By-law Relating to the Keeping of Animals and Poultry, promulgated on 6 September 2005 in North West Gazette 6205. Earlier municipal annual reports also list it among by-laws in force. The full operative by-law text and any later amendments or repeal notices have not yet been obtained, so its definitions, permit rules and application to aquarium fish cannot be confirmed. A separate Bojanala Platinum District Municipal Health Services Public Health By-law, 2022 (North West Gazette 8416, LAN 261) defines “animal” as specified livestock, dogs, cats, other domestic animals, and captive or controlled wild animals or reptiles; fish are not expressly named. Its section 20.1(2) restricts keeping an animal other than an approved pet on an erf in a proclaimed township, but the district by-law’s animal definition does not expressly include fish. This does not settle the separate Rustenburg 2005 by-law. Do not infer a home-aquarium ban or exemption from either title alone. Obtain the 2005 gazetted text and written municipal interpretation before assigning a status. National and provincial species restrictions still apply.';
+const rustenburgAnnualReportSource = {
+  label: 'Rustenburg Local Municipality Annual Report 2024/2025 — by-law register listing the Keeping of Animals and Poultry By-law, Gazette 6205, 6 September 2005',
+  url: 'https://www.rustenburg.gov.za/Documents/RLM%20ANNUAL%20REPORT%20-%202024-25%20%28FINAL%29.pdf',
+};
+const rustenburgBylawStatusSource = {
+  label: 'Rustenburg Local Municipality Annual Report 2022/2023 — identifies promulgated by-laws still in force',
+  url: 'https://www.rustenburg.gov.za/Documents/RLM-Annual-Report-2022-2023-Final.pdf',
+};
+const bojanalaPublicHealthBylawSource = {
+  label: 'Bojanala Platinum District Municipality Municipal Health Services Public Health By-law, 2022, North West Provincial Gazette 8416, Local Authority Notice 261, 20 September 2022 — sections 1 and 20',
+  url: 'https://gpwonline.sharepoint.com/sites/gpw-web/Shared%20Documents/Provincial/2021-2024/8416%2020-9%20NWest.pdf',
+};
+
 const gautengLiveFishRulesNotice = 'GAUTENG — Home keeping: sections 79–81 of the Nature Conservation Ordinance 12 of 1983 do not create a general permit requirement to keep a lawfully sourced aquarium fish at home. Section 83 is a sourcing rule: do not receive or possess fish knowing, suspecting or lacking reasonable cause to believe it was caught lawfully; keep the seller receipt and source details, especially for wild-caught fish. Importing live fish into Gauteng requires a permit under section 81. Selling live freshwater fish requires a seller permit under section 80. Releasing live fish into waters requires a permit under section 79, except for returning a fish alive to the same waters where it was caught. No general within-Gauteng movement permit is stated in sections 79–83. Other species-specific and municipal rules may still apply.';
 const dffeImportAuthorisationSource = {
   label: 'DFFE import and export authorisation requirements — Animal Diseases Act and ornamental fish imports',
@@ -657,10 +813,10 @@ const registeredFishRecords: CanonicalCatalogueRecord[] = fishRegisterEntries.ma
   const provincialFreshwaterRulesNote = entry.waterTypes.includes('Freshwater') ? [kwaZuluNatalFishRulesNotice, mpumalangaFishRulesNotice, northWestFishRulesNotice].join(' ') : '';
   const isMarineOnlyFish = entry.waterTypes.includes('Marine') && !entry.waterTypes.includes('Freshwater') && !entry.waterTypes.includes('Brackish');
   const legalNoteText = (isMarineOnlyFish
-    ? [baseResearchProfile.southAfricaLegal, nationalVeterinaryImportNotice, marineOrnamentalImportNote, marineScopeNote, 'PROVINCIAL AND MUNICIPAL RULES — NOT YET CHECKED for this marine-only fish. Do not assume freshwater-specific provincial controls apply; confirm local home-keeping, movement and trade requirements separately.']
-    : [baseResearchProfile.southAfricaLegal, gautengLiveFishRulesNotice, freeStateFishRulesNotice, limpopoLiveAquaticBiotaNotice, provincialFreshwaterRulesNote, northernCapeNote, nationalCommonCarpNote, historicalNembaNote, easternCapeFishActivityNote, easternCapeSchedule1Note, westernCapeGeneralNote, westernCapeReleaseNote, westernCapeSchedule1Note, westernCapeTradeNote, ekurhuleniMunicipalFishNote, nationalVeterinaryImportNotice, freshwaterImportWhitelistNote, marineOrnamentalImportNote, brackishImportClassificationNote, marineScopeNote, minimumSizeNote]).filter(Boolean).join(' ');
+    ? [baseResearchProfile.southAfricaLegal, buffaloCityMunicipalFishNote, solPlaatjeMunicipalFishNote, polokwaneMunicipalFishNote, mbombelaMunicipalFishNote, msunduziMunicipalFishNote, georgeMunicipalFishNote, tshwaneMunicipalFishNote, johannesburgMunicipalFishNote, ethekwiniMunicipalFishNote, inxubaYethembaMunicipalFishNote, rustenburgMunicipalFishNote, mahikengMunicipalFishNote, drKennethKaundaDistrictFishNote, ngakaModiriMolemaDistrictFishNote, ramotshereMunicipalFishNote, nationalVeterinaryImportNotice, marineOrnamentalImportNote, marineScopeNote, 'PROVINCIAL AND MUNICIPAL RULES — NOT YET CHECKED for this marine-only fish. Do not assume freshwater-specific provincial controls apply; confirm local home-keeping, movement and trade requirements separately.']
+    : [baseResearchProfile.southAfricaLegal, gautengLiveFishRulesNotice, freeStateFishRulesNotice, limpopoLiveAquaticBiotaNotice, provincialFreshwaterRulesNote, northernCapeNote, nationalCommonCarpNote, historicalNembaNote, easternCapeFishActivityNote, easternCapeSchedule1Note, westernCapeGeneralNote, westernCapeReleaseNote, westernCapeSchedule1Note, westernCapeTradeNote, ekurhuleniMunicipalFishNote, buffaloCityMunicipalFishNote, solPlaatjeMunicipalFishNote, polokwaneMunicipalFishNote, mbombelaMunicipalFishNote, msunduziMunicipalFishNote, georgeMunicipalFishNote, tshwaneMunicipalFishNote, johannesburgMunicipalFishNote, ethekwiniMunicipalFishNote, inxubaYethembaMunicipalFishNote, rustenburgMunicipalFishNote, mahikengMunicipalFishNote, drKennethKaundaDistrictFishNote, ngakaModiriMolemaDistrictFishNote, ramotshereMunicipalFishNote, nationalVeterinaryImportNotice, freshwaterImportWhitelistNote, marineOrnamentalImportNote, brackishImportClassificationNote, marineScopeNote, minimumSizeNote]).filter(Boolean).join(' ');
   const legalSources = isMarineOnlyFish
-    ? [...baseResearchProfile.sources, dffeImportAuthorisationSource, ...(marineOrnamentalImportNote ? [dffeMarineOrnamentalImportGuideSource] : []), ...(marineScopeNote ? [marineRegulationsSource, dffeMarineAquariumPermitGuideSource] : [])]
+    ? [...baseResearchProfile.sources, buffaloIndexSource, buffaloHealthServicesBylawSource, buffaloEnvironmentalHealthBylawSource, solPlaatjeAnimalBylawSource, polokwaneMunicipalCodeSource, mbombelaBylawsDirectorySource, mbombelaParksBylawSource, msunduziBylawsSource, msunduziBylawsRegisterSource, georgeAnimalBylawGazetteSource, george2025AnimalBylawSource, tshwaneAnimalKeepingBylawSource, tshwaneCorrectionNoticeSource, tshwanePromulgatedBylawsRegisterSource, johannesburgPublicHealthBylawSource, johannesburgBylawsInterpretationSource, ethekwiniBylawsRegisterSource, ethekwiniPublicHealthBylawSource, ekurhuleniMunicipalCode2026Source, inxubaYethembaAnimalBylawSource, inxubaYethembaEarlierAnimalBylawSource, rustenburgAnnualReportSource, rustenburgBylawStatusSource, bojanalaPublicHealthBylawSource, mahikengAnimalKeepingBylawSource, mahikengCurrentBylawsPageSource, mahikengAnimalPoundBylawSource, drKennethKaundaMunicipalHealthBylawSource, drKennethKaundaDistrictCompositionSource, ngakaModiriMolemaDistrictBylawsPageSource, ngakaModiriMolemaDraftHealthBylawSource, ngakaModiriMolemaLocalMunicipalitiesSource, ramotshereAnimalKeepingBylawGazetteSource, ramotshereCurrentBylawsPageSource, ramotshereIDP2025Source, dffeImportAuthorisationSource, ...(marineOrnamentalImportNote ? [dffeMarineOrnamentalImportGuideSource] : []), ...(marineScopeNote ? [marineRegulationsSource, dffeMarineAquariumPermitGuideSource] : [])]
     : [
     ...baseResearchProfile.sources,
     ...(!baseResearchProfile.sources.some(source => source.url === dffeImportAuthorisationSource.url) ? [dffeImportAuthorisationSource] : []),
@@ -679,6 +835,41 @@ const registeredFishRecords: CanonicalCatalogueRecord[] = fishRegisterEntries.ma
     ...(!baseResearchProfile.sources.some(source => source.url === ekurhuleniPublicHealthBylawSource.url) ? [ekurhuleniPublicHealthBylawSource] : []),
     ...(!baseResearchProfile.sources.some(source => source.url === ekurhuleniLivestockPolicySource.url) ? [ekurhuleniLivestockPolicySource] : []),
     ...(!baseResearchProfile.sources.some(source => source.url === ekurhuleniBylawsDirectorySource.url) ? [ekurhuleniBylawsDirectorySource] : []),
+    ...(!baseResearchProfile.sources.some(source => source.url === ekurhuleniMunicipalCode2026Source.url) ? [ekurhuleniMunicipalCode2026Source] : []),
+    ...(!baseResearchProfile.sources.some(source => source.url === buffaloIndexSource.url) ? [buffaloIndexSource] : []),
+    ...(!baseResearchProfile.sources.some(source => source.url === buffaloHealthServicesBylawSource.url) ? [buffaloHealthServicesBylawSource] : []),
+    ...(!baseResearchProfile.sources.some(source => source.url === buffaloEnvironmentalHealthBylawSource.url) ? [buffaloEnvironmentalHealthBylawSource] : []),
+    ...(!baseResearchProfile.sources.some(source => source.url === solPlaatjeAnimalBylawSource.url) ? [solPlaatjeAnimalBylawSource] : []),
+    ...(!baseResearchProfile.sources.some(source => source.url === polokwaneMunicipalCodeSource.url) ? [polokwaneMunicipalCodeSource] : []),
+    ...(!baseResearchProfile.sources.some(source => source.url === mbombelaBylawsDirectorySource.url) ? [mbombelaBylawsDirectorySource] : []),
+    ...(!baseResearchProfile.sources.some(source => source.url === mbombelaParksBylawSource.url) ? [mbombelaParksBylawSource] : []),
+    ...(!baseResearchProfile.sources.some(source => source.url === msunduziBylawsSource.url) ? [msunduziBylawsSource] : []),
+    ...(!baseResearchProfile.sources.some(source => source.url === msunduziBylawsRegisterSource.url) ? [msunduziBylawsRegisterSource] : []),
+    ...(!baseResearchProfile.sources.some(source => source.url === georgeAnimalBylawGazetteSource.url) ? [georgeAnimalBylawGazetteSource] : []),
+    ...(!baseResearchProfile.sources.some(source => source.url === george2025AnimalBylawSource.url) ? [george2025AnimalBylawSource] : []),
+    ...(!baseResearchProfile.sources.some(source => source.url === tshwaneAnimalKeepingBylawSource.url) ? [tshwaneAnimalKeepingBylawSource] : []),
+    ...(!baseResearchProfile.sources.some(source => source.url === tshwaneCorrectionNoticeSource.url) ? [tshwaneCorrectionNoticeSource] : []),
+    ...(!baseResearchProfile.sources.some(source => source.url === tshwanePromulgatedBylawsRegisterSource.url) ? [tshwanePromulgatedBylawsRegisterSource] : []),
+    ...(!baseResearchProfile.sources.some(source => source.url === johannesburgPublicHealthBylawSource.url) ? [johannesburgPublicHealthBylawSource] : []),
+    ...(!baseResearchProfile.sources.some(source => source.url === johannesburgBylawsInterpretationSource.url) ? [johannesburgBylawsInterpretationSource] : []),
+    ...(!baseResearchProfile.sources.some(source => source.url === ethekwiniBylawsRegisterSource.url) ? [ethekwiniBylawsRegisterSource] : []),
+    ...(!baseResearchProfile.sources.some(source => source.url === ethekwiniPublicHealthBylawSource.url) ? [ethekwiniPublicHealthBylawSource] : []),
+    ...(!baseResearchProfile.sources.some(source => source.url === inxubaYethembaAnimalBylawSource.url) ? [inxubaYethembaAnimalBylawSource] : []),
+    ...(!baseResearchProfile.sources.some(source => source.url === inxubaYethembaEarlierAnimalBylawSource.url) ? [inxubaYethembaEarlierAnimalBylawSource] : []),
+    ...(!baseResearchProfile.sources.some(source => source.url === rustenburgAnnualReportSource.url) ? [rustenburgAnnualReportSource] : []),
+    ...(!baseResearchProfile.sources.some(source => source.url === rustenburgBylawStatusSource.url) ? [rustenburgBylawStatusSource] : []),
+    ...(!baseResearchProfile.sources.some(source => source.url === bojanalaPublicHealthBylawSource.url) ? [bojanalaPublicHealthBylawSource] : []),
+    ...(!baseResearchProfile.sources.some(source => source.url === mahikengAnimalKeepingBylawSource.url) ? [mahikengAnimalKeepingBylawSource] : []),
+    ...(!baseResearchProfile.sources.some(source => source.url === mahikengCurrentBylawsPageSource.url) ? [mahikengCurrentBylawsPageSource] : []),
+    ...(!baseResearchProfile.sources.some(source => source.url === mahikengAnimalPoundBylawSource.url) ? [mahikengAnimalPoundBylawSource] : []),
+    ...(!baseResearchProfile.sources.some(source => source.url === drKennethKaundaMunicipalHealthBylawSource.url) ? [drKennethKaundaMunicipalHealthBylawSource] : []),
+    ...(!baseResearchProfile.sources.some(source => source.url === drKennethKaundaDistrictCompositionSource.url) ? [drKennethKaundaDistrictCompositionSource] : []),
+    ...(!baseResearchProfile.sources.some(source => source.url === ngakaModiriMolemaDistrictBylawsPageSource.url) ? [ngakaModiriMolemaDistrictBylawsPageSource] : []),
+    ...(!baseResearchProfile.sources.some(source => source.url === ngakaModiriMolemaDraftHealthBylawSource.url) ? [ngakaModiriMolemaDraftHealthBylawSource] : []),
+    ...(!baseResearchProfile.sources.some(source => source.url === ngakaModiriMolemaLocalMunicipalitiesSource.url) ? [ngakaModiriMolemaLocalMunicipalitiesSource] : []),
+    ...(!baseResearchProfile.sources.some(source => source.url === ramotshereAnimalKeepingBylawGazetteSource.url) ? [ramotshereAnimalKeepingBylawGazetteSource] : []),
+    ...(!baseResearchProfile.sources.some(source => source.url === ramotshereCurrentBylawsPageSource.url) ? [ramotshereCurrentBylawsPageSource] : []),
+    ...(!baseResearchProfile.sources.some(source => source.url === ramotshereIDP2025Source.url) ? [ramotshereIDP2025Source] : []),
     ...(entry.id === 'cyprinus-carpio' && !baseResearchProfile.sources.some(source => source.url === nembaAlienAndInvasiveSpeciesListSource.url) ? [nembaAlienAndInvasiveSpeciesListSource] : []),
     ...(historicalNembaNote && !baseResearchProfile.sources.some(source => source.url === nembaAlienAndInvasiveSpeciesListSource.url) ? [nembaAlienAndInvasiveSpeciesListSource] : []),
     ...(historicalNembaNote && !baseResearchProfile.sources.some(source => source.url === sanbiAlienTaxaDatasetSource.url) ? [sanbiAlienTaxaDatasetSource] : []),
