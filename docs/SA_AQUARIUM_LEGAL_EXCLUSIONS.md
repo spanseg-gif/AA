@@ -1612,3 +1612,15 @@ Six additional marine crustacean candidates were screened before insertion: *Cal
 - **Home keeping:** remains NOT CHECKED YET pending written DFFE clarification of MLRA Regulation 55(1) for marine invertebrates. Collection, domestic trade, provincial movement, municipal rules and lawful source remain separate checks.
 
 Full evidence: `research/catalogue/marine-crustaceans-batch-04.md`. Official DFFE import guidance: https://www.dffe.gov.za/fim_rightspermit_importsexports.
+
+## Marine mollusc batch 64 — pre-add legal screen — 30 December 2026
+
+Six new gastropod candidates were screened before insertion: *Turbo fluctuosus*, *Astraea tecta*, *Tectus fenestratus*, *Trochus histrio*, *Turbo castanea* and *Cerithium litteratum*.
+
+- **NEMBA List 10 (2020):** no exact match or recorded synonym match. The marine invasive schedule includes named taxa such as *Ciona intestinalis*, *Crassostrea gigas*, *Ostrea edulis* and *Semimytilus algosus*; none is an alias for these six snails.
+- **MLRA Annexure 9:** no match to the prohibited groups of hard corals, sea fans, sea pens, sand dollars, giant clams, abalone or rock lobsters.
+- **Marine TOPS Notice 476/2017:** no exact species or applicable higher-taxon match identified for these six accepted names in this screening pass.
+- **CITES Appendices valid from 5 March 2026:** no exact species or applicable higher-taxon match. Giant clams (Tridacnidae) and Queen Conch (*Strombus gigas*) remain distinct listed taxa and were not added.
+- **Continuing legal hold:** marine molluscs fall within the Marine Living Resources Act definition of invertebrate fish. Regulation 55(1) creates a permit concern for keeping/possessing; home keeping remains **NOT CHECKED YET** pending written DFFE clarification. Collection, import, trade, provincial movement and municipal rules remain separate checks.
+
+Full intake record: `research/catalogue/invertebrates/marine-mollusc-batch-64.md`.
