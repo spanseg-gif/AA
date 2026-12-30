@@ -86,6 +86,14 @@ test('Rustenburg is held unresolved until the 2005 animal by-law text is obtaine
   assert.ok(legalExclusions.includes('Rustenburg home aquarium fish: NOT CHECKED YET'));
 });
 
+test('Rustenburg district public-health by-law is not overstated as a fish permit rule', () => {
+  assert.ok(catalogue.includes('Bojanala Platinum District Municipal Health Services Public Health By-law, 2022'));
+  assert.ok(catalogue.includes('North West Gazette 8416'));
+  assert.ok(catalogue.includes('fish are not expressly named'));
+  assert.ok(legalExclusions.includes('Bojanala Platinum District Municipal Health Services Public Health By-law, 2022'));
+  assert.ok(legalExclusions.includes('Rustenburg home aquarium fish: NOT CHECKED YET'));
+});
+
 test('Mahikeng animal by-law fish classification and written-permission uncertainty are preserved', () => {
   assert.ok(catalogue.includes('North West Provincial Gazette 6548'));
   assert.ok(catalogue.includes('Local Authority Notice 464'));
