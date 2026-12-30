@@ -946,3 +946,66 @@ Sources:
 - Limpopo Environmental Management Act 7 of 2003, section 41 and Schedule 7: https://media.lawlibrary.org.za/media/legislation/3004/source_file/dd415d28d0aa360b/2003-7.pdf
 - Gauteng Nature Conservation Ordinance 12 of 1983, sections 44–45 and Schedule 6: https://laws.ewt.org.za/wp-content/uploads/2023/10/Gauteng_Nature_Conservation_Ordinance_12-of-1983.pdf
 - CITES Secretariat, Appendices I, II and III valid from 5 March 2026: https://cites.org/eng/app/appendices.php
+
+
+## Provincial legal audit continuation — six provinces and aquatic plant schedules — 30 December 2026
+
+### Eastern Cape and Western Cape — Nature and Environmental Conservation Ordinance 19 of 1974
+
+The current consolidated Ordinance defines a “wild animal” to include any live vertebrate or invertebrate of a non-domestic species, including an animal born or kept in captivity. Chapter IV expressly excludes fish, but not amphibians or invertebrates. Section 31 requires a permit to keep a wild animal in captivity. Section 44(1)(a) requires a permit to import, export or transport a wild animal in or through the Province.
+
+**Eastern Cape and Western Cape home keeping:** a permit is required for a non-domestic amphibian such as the axolotl and for non-domestic invertebrates such as aquarium snails and shrimp, subject to the exact animal identity and any valid exemption. This is not a fish rule; fish are regulated in a separate chapter. CapeNature’s current public permit guidance independently says any wild animal other than unprotected birds requires a captivity permit in the Western Cape.
+
+The Eastern Cape Environmental Management Act 2 of 2024 is still marked “not commenced” in the latest consolidated version located for this review (amendments through 31 October 2025); its commencement clause requires a Premier’s Gazette notice. Until a commencement notice is verified, the Ordinance remains the basis used here. The Constitutional Court has also confirmed the Ordinance’s application across the Eastern Cape.
+
+### Eastern Cape and Western Cape — correction to the aquatic-plant legal reference
+
+A source error in several existing plant records is corrected in this commit. The applicable law is **not** an “Eastern Cape Environmental Conservation Act 13 of 2003”, and the relevant schedule is **not Schedule 6**. The correct law is the Nature and Environmental Conservation Ordinance 19 of 1974. Its **Schedule 5** lists noxious aquatic growths: *Eichhornia* spp., *Myriophyllum* spp. and *Salvinia* spp. Section 60 says no person may cultivate, possess, transport, sell, donate, buy, otherwise acquire or import a noxious aquatic growth. The section does not provide a routine permit exception.
+
+**Application status:** all catalogue records identified as *Salvinia* spp. or *Myriophyllum* spp. are now marked **PROHIBITED in the Eastern Cape** and routed to legal review, not shown as merely permit-required. *Eichhornia* spp. records must receive the same hold if not already excluded. This prohibition is provincial, not a nationwide ban. Do not present these plants as aquarium choices in the Eastern Cape.
+
+### Free State — Nature Conservation Ordinance 8 of 1969
+
+Section 16 requires a permit to import a wild or exotic animal into the Free State. Section 19(1)(b) restricts keeping, controlling, selling, donating, acquiring or conveying exotic animals listed in Schedule 4; the Schedule 4 text reviewed does not list newts/salamanders or crustaceans. The reviewed sections therefore establish an **import permit requirement** for an axolotl entering the Free State, but do not establish a Schedule 4 home-possession permit for it. **Axolotl home keeping: NOT CHECKED YET** pending confirmation of any later provincial notices, other regulations and municipal rules. Do not label it permitted.
+
+Schedule 5 lists aquatic growths including *Azolla* spp., *Egeria densa*, *Myriophyllum spicatum*, *Salvinia auriculata*, *Pistia stratiotes* and *Eichhornia crassipes*. Section 29 prohibits cultivating, possessing, conveying, importing, selling, disposing of, purchasing or otherwise acquiring those listed growths without a provincial permit. The exact identity must be checked against the schedule; do not generalise *Salvinia auriculata* to every *Salvinia* species under this Free State schedule.
+
+### Mpumalanga — Nature Conservation Act 10 of 1998
+
+Section 34(1)(a) requires a permit to import a live exotic animal into Mpumalanga, or to convey or set it free in the Province. Section 34(1)(b) requires a permit to convey, keep, possess, sell, purchase, donate or receive a live exotic animal listed in Schedule 6. Schedule 6 expressly includes all exotic newts and salamanders and all exotic crustacean species.
+
+**Axolotl home keeping in Mpumalanga: PERMIT NEEDED.** The same Schedule 6 wording means exotic aquarium shrimp, crayfish and other crustaceans fall within the permit rule if they are non-indigenous/exotic species. No current crustacean profile is cleared by this schedule review; future crustacean candidates must be checked before publication. Schedule 7 lists specified baboon spiders, not the current mollusc candidates.
+
+Schedule 10 also lists prohibited aquatic growths: *Azolla* spp., *Egeria densa*, *Myriophyllum aquaticum*, *Salvinia molesta*, *Pistia stratiotes* and *Eichhornia crassipes*. Section 68 requires a permit for possessing, selling, purchasing, donating, receiving, conveying, importing, cultivating or placing these listed growths in waters.
+
+### KwaZulu-Natal — Natal Nature Conservation Ordinance 15 of 1974
+
+Section 102 requires a permit to keep protected indigenous amphibians, invertebrates and reptiles; it expressly allows other indigenous amphibians, invertebrates and reptiles to be kept without that permit, subject to acceptable care conditions. Section 104A separately requires a permit to import any exotic amphibian, invertebrate or reptile into KwaZulu-Natal.
+
+**Axolotl:** an import permit is required to bring it into KwaZulu-Natal. Section 102 is written for protected indigenous animals and does not itself establish a blanket home-possession permit for an exotic axolotl. **Home keeping: NOT CHECKED YET** pending any other applicable rules and confirmation from Ezemvelo KZN Wildlife. Do not infer that import permission alone clears possession, sale or breeding.
+
+### North West — Nature Conservation Ordinance 12 of 1983
+
+Section 44(1)(a) requires a permit to import a live exotic animal into North West, convey it in the Province or set it free there. Section 44(1)(b) requires a permit for keeping, possessing, selling, purchasing, donating, receiving or conveying only exotic animals named in Schedule 6. Schedule 6 reviewed does not list exotic salamanders or crustaceans. Schedule 7 lists specified baboon spiders and butterflies; no current mollusc candidate matched those entries.
+
+**Axolotl:** permit needed for entry into North West; the schedule reviewed does not establish a blanket home-possession permit for axolotl after lawful entry. **Home keeping: NOT CHECKED YET** pending confirmation of any later amendments, notices and municipal rules. Do not infer permission.
+
+### Current catalogue plant cross-check
+
+- Eastern Cape Schedule 5 uses genus-wide entries for *Salvinia* spp. and *Myriophyllum* spp.; these are treated as prohibitions under section 60, not permit-only warnings. It also lists *Eichhornia* spp.; every corresponding catalogue record must remain on legal hold.
+- Free State Schedule 5 has the specific entries listed above, including *Salvinia auriculata*.
+- Mpumalanga Schedule 10 has the specific entries listed above, including *Salvinia molesta* and *Myriophyllum aquaticum*.
+- These provincial plant restrictions are separate from national NEMBA/CITES checks, waterbody introduction controls, municipal bylaws and the Marine Living Resources Act.
+
+### Remaining province work
+
+Northern Cape is still NOT CHECKED YET for the axolotl, invertebrates and the current aquatic-plant list. Provincial gazette amendments, municipal bylaws and written authority clarification remain outstanding where stated above.
+
+Sources:
+- Nature and Environmental Conservation Ordinance 19 of 1974, definition of wild animal, sections 25A, 31, 44 and 60, Schedule 5: https://faolex.fao.org/docs/pdf/saf93358.pdf
+- CapeNature, wild animals in captivity and transport permits: https://www.capenature.co.za/permits/wild-animals-in-captivity
+- Eastern Cape Environmental Management Act 2 of 2024, sections 87–89 and commencement status: https://media.lawlibrary.org.za/media/legislation/292211/source_file/347c711b4bbc3cee/2024-2.pdf
+- Free State Nature Conservation Ordinance 8 of 1969, sections 14, 16, 19, 29 and Schedule 5: https://laws.ewt.org.za/wp-content/uploads/2023/10/Free-State-Nature-Conservation-Ordinance-8-of-1969.pdf
+- Mpumalanga Nature Conservation Act 10 of 1998, sections 34–35 and 68, Schedules 6, 7 and 10: https://media.lawlibrary.org.za/media/legislation/2717/source_file/c34d382815a8285c/1998-10.pdf
+- Natal Nature Conservation Ordinance 15 of 1974, sections 102 and 104A: https://sahunters.co.za/wp-content/uploads/2023/02/KwaZuluNatal-Nature-Conservation-Ordinance-15-of-1974.pdf
+- North West Nature Conservation Ordinance 12 of 1983, sections 44–45, Schedules 6–7: https://laws.ewt.org.za/wp-content/uploads/2023/10/North-West_Nature_Conservation_Ordinanance-12-of-1983.pdf
