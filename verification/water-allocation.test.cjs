@@ -17,6 +17,7 @@ const freshwaterFishBatch84 = fs.readFileSync(path.join(root, 'src/data/freshwat
 const freshwaterFishBatch90 = fs.readFileSync(path.join(root, 'src/data/freshwater-fish-research-candidates-90.ts'), 'utf8');
 const freshwaterFishBatch91 = fs.readFileSync(path.join(root, 'src/data/freshwater-fish-research-candidates-91.ts'), 'utf8');
 const freshwaterFishBatch92 = fs.readFileSync(path.join(root, 'src/data/freshwater-fish-research-candidates-92.ts'), 'utf8');
+const freshwaterFishBatch93 = fs.readFileSync(path.join(root, 'src/data/freshwater-fish-research-candidates-93.ts'), 'utf8');
 const taxonomy = fs.readFileSync(path.join(root, 'src/domain/taxonomy.ts'), 'utf8');
 const legalExclusions = fs.readFileSync(path.join(root, 'docs/SA_AQUARIUM_LEGAL_EXCLUSIONS.md'), 'utf8');
 const marineQueue = fs.readFileSync(path.join(root, 'research/catalogue/marine-crustaceans-queue.md'), 'utf8');
@@ -35,28 +36,28 @@ const entries = [...section.matchAll(pattern)].map(match => ({
   waterTypes: match[4] === 'Water type to confirm' ? [] : match[4].split(', '),
 }));
 
-test('all 914 canonical fish have one unique ID and a recorded water allocation', () => {
-  assert.equal(entries.length, 914);
-  assert.equal(new Set(entries.map(entry => entry.id)).size, 914);
+test('all 929 canonical fish have one unique ID and a recorded water allocation', () => {
+  assert.equal(entries.length, 929);
+  assert.equal(new Set(entries.map(entry => entry.id)).size, 929);
   assert.equal(entries.filter(entry => entry.waterTypes.length === 0).length, 0);
   assert.equal(entries.filter(entry => entry.water === 'Water type to confirm').length, 0);
   assert.match(catalogue, /waterTypes: entry\.waterTypes/);
   assert.match(catalogue, /waterTypeAssignmentPending: entry\.waterTypes\.length === 0/);
 });
 
-test('current overlapping water-type totals reconcile to the 914-fish inventory', () => {
+test('current overlapping water-type totals reconcile to the 929-fish inventory', () => {
   const count = type => entries.filter(entry => entry.waterTypes.includes(type)).length;
-  assert.equal(count('Freshwater'), 843);
+  assert.equal(count('Freshwater'), 858);
   assert.equal(count('Brackish'), 127);
   assert.equal(count('Marine'), 103);
   const memberships = entries.reduce((sum, entry) => sum + entry.waterTypes.length, 0);
-  assert.equal(memberships, 1073);
+  assert.equal(memberships, 1088);
   assert.ok(memberships > entries.length, 'Overlapping habitat assignments must not be summed as unique fish');
 });
 
 test('allocation combinations include 29 marine-only fish after Marine Batch 02', () => {
   const count = value => entries.filter(entry => entry.water === value).length;
-  assert.equal(count('Freshwater'), 758);
+  assert.equal(count('Freshwater'), 773);
   assert.equal(count('Brackish'), 9);
   assert.equal(count('Marine'), 29);
   assert.equal(count('Freshwater, Brackish'), 44);
@@ -311,4 +312,23 @@ test('Brackish Batch 01 promotes three existing researched identities with exact
     assert.ok(image.imageUrl && image.imageSourceUrl && image.imageCredit, id + ' image must retain source, creator and URL');
   }
   assert.ok(profileAggregator.includes("import { BRACKISH_FISH_RESEARCH_BATCH_04 }"), 'Batch 04 profiles must be connected to the shared profile map');
+});
+
+test('Freshwater Batch 93 adds 15 unique freshwater-only candidates after legal screening', () => {
+ const ids=["hyphessobrycon-herbertaxelrodi","petitella-bleheri","makunaima-pittieri","hyphessobrycon-eques","dawkinsia-denisonii","pethia-conchonius","chromobotia-macracanthus","pangio-semicincta","pelvicachromis-pulcher","melanotaenia-praecox","botia-striata","nematobrycon-palmeri","pristella-maxillaris","thoracocharax-stellatus","fundulopanchax-gardneri"];
+ assert.equal((freshwaterFishBatch93.match(/"batch": 93/g)||[]).length,15);
+ for(const id of ids){
+  assert.equal(entries.filter(entry=>entry.id===id).length,1,id+' must have exactly one canonical inventory row');
+  assert.equal(entries.find(entry=>entry.id===id).water,'Freshwater',id+' must be Freshwater-only');
+  assert.ok(freshwaterFishBatch93.includes('"id": "'+id+'"'),id+' must be in Batch 93');
+ }
+ assert.match(catalogueResearch,/FRESHWATER_FISH_RESEARCH_CANDIDATES_93/);
+ assert.match(freshwaterFishBatch93,/AA aquarium legal-exclusion register/);
+ assert.match(freshwaterFishBatch93,/NEMBA 2020 List 7/);
+ assert.match(freshwaterFishBatch93,/R\\.151 of 2007/);
+ assert.match(freshwaterFishBatch93,/Notice 2 paragraph 1\\(e\\)/);
+ assert.match(freshwaterFishBatch93,/Makunaima pittieri/);
+ assert.match(freshwaterFishBatch93,/Dawkinsia denisonii/);
+ assert.match(freshwaterFishBatch93,/Pangio semicincta/);
+ assert.match(freshwaterFishBatch93,/brackish-compatibility note/);
 });

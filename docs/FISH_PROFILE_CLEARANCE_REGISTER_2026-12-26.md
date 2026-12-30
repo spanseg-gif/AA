@@ -1405,6 +1405,22 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 
 - **Green Neon Tetra** — *Paracheirodon simulans* · Tetras · Freshwater · `paracheirodon-simulans`
 
+- **Black Neon Tetra** — *Hyphessobrycon herbertaxelrodi* · Tetras · Freshwater · `hyphessobrycon-herbertaxelrodi`
+- **Firehead Tetra** — *Petitella bleheri* · Tetras · Freshwater · `petitella-bleheri`
+- **Diamond Tetra** — *Makunaima pittieri* · Tetras · Freshwater · `makunaima-pittieri`
+- **Serpae Tetra** — *Hyphessobrycon eques* · Tetras · Freshwater · `hyphessobrycon-eques`
+- **Denison Barb** — *Dawkinsia denisonii* · Barbs · Freshwater · `dawkinsia-denisonii`
+- **Rosy Barb** — *Pethia conchonius* · Barbs · Freshwater · `pethia-conchonius`
+- **Clown Loach** — *Chromobotia macracanthus* · Loaches · Freshwater · `chromobotia-macracanthus`
+- **Kuhli Loach** — *Pangio semicincta* · Loaches · Freshwater · `pangio-semicincta`
+- **Kribensis** — *Pelvicachromis pulcher* · Cichlids · Freshwater · `pelvicachromis-pulcher`
+- **Neon Dwarf Rainbowfish** — *Melanotaenia praecox* · Rainbowfish · Freshwater · `melanotaenia-praecox`
+- **Zebra Loach** — *Botia striata* · Loaches · Freshwater · `botia-striata`
+- **Emperor Tetra** — *Nematobrycon palmeri* · Tetras · Freshwater · `nematobrycon-palmeri`
+- **X-ray Tetra** — *Pristella maxillaris* · Tetras · Freshwater · `pristella-maxillaris`
+- **Spotfin Hatchetfish** — *Thoracocharax stellatus* · Hatchetfish · Freshwater · `thoracocharax-stellatus`
+- **Steel-blue Killifish** — *Fundulopanchax gardneri* · Killifish · Freshwater · `fundulopanchax-gardneri`
+
 ## Verification status
 
 - Source inventory and identity deduplication: Completed in GitHub source.
