@@ -358,6 +358,7 @@ function CandidateResearchCard({ candidate, compact = false, onOpen }: { candida
       <h3>{candidate.commonName}</h3>
       <p>{candidate.summary}</p>
       <details className="fish-dossier-details"><summary>Research and identification</summary><p><strong>Scientific name:</strong> <em>{candidate.scientificName}</em></p><small><b>Important:</b> {candidate.caution}</small>
+      {candidate.category === 'Crustaceans' && <small><b>South African legal status:</b> Home keeping: NOT CHECKED YET pending written DFFE clarification of Marine Living Resources Act Regulation 55(1). Importing marine ornamentals for aquarium display, including hobbyist aquaria, requires a DFFE Fisheries Management import permit. <a href="https://www.dffe.gov.za/fim_rightspermit_importsexports" target="_blank" rel="noreferrer">DFFE import guidance</a>.</small>}
       {candidate.profile && <section className="organism-requirements"><h4>Care and compatibility</h4><div className="organism-requirement-list">
         {[
           ['Identification', candidate.profile.identification], ['Origin', candidate.profile.origin], ['Natural habitat', candidate.profile.habitat],
