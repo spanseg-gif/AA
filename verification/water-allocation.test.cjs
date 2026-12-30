@@ -91,7 +91,7 @@ test('Freshwater Gold Ring Danio batch 90 is one screened Freshwater research ca
   const id = 'danio-tinwini';
   assert.equal(entries.filter(entry => entry.id === id).length, 1, 'Gold Ring Danio must have exactly one canonical fish row');
   assert.equal(entries.find(entry => entry.id === id).water, 'Freshwater', 'Gold Ring Danio must be Freshwater-only');
-  assert.ok(freshwaterFishBatch90.includes("id:'" + id + "'"), 'Batch 90 source record must be present');
+  assert.ok(freshwaterFishBatch90.includes("id: '" + id + "'"), 'Batch 90 source record must be present');
   assert.ok(catalogueResearch.includes("FRESHWATER_FISH_RESEARCH_CANDIDATES_90"), 'Batch 90 must be connected to the active research-candidate read model');
   assert.match(freshwaterFishBatch90, /NEMBA 2020 List 7/);
   assert.match(freshwaterFishBatch90, /2007 TOPS/);
