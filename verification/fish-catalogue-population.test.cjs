@@ -1390,7 +1390,7 @@ test('South African possession and cultivation exclusions stay out of the active
   }
   const excludedPlantIds = [
     'azolla-caroliniana','azolla-filiculoides','azolla-mexicana','azolla-pinnata',
-    'salvinia-cucullata-var','salvinia-minima',
+    'salvinia-cucullata-var','salvinia-minima','salvinia-rotundifolia',
     'cabomba-caroliniana','egeria-densa','eichhornia-crassipes','elodea-canadensis',
     'helanthium-tenellum','hydrilla-verticillata','myriophyllum-aquaticum','myriophyllum-spicatum',
     'nuphar-lutea','nymphaea-mexicana','nymphoides-peltata','pistia-stratiotes',
@@ -1398,13 +1398,20 @@ test('South African possession and cultivation exclusions stay out of the active
   ];
   for (const id of excludedPlantIds) assert.ok(catalogue.includes("'" + id + "',"), 'Restricted or unresolved aquatic plant not excluded: ' + id);
   const plantSource = fs.readFileSync(path.join(root, 'src/data/plant-catalogue.ts'), 'utf8');
-  for (const id of ['salvinia-auriculata','salvinia-rotundifolia','salvinia-natans','salvinia-cucullata','salvinia-oblongifolia','salvinia-molesta']) {
+  for (const id of ['salvinia-auriculata','salvinia-natans','salvinia-cucullata','salvinia-oblongifolia','salvinia-molesta']) {
+
     const start = plantSource.indexOf('"id":"' + id + '"');
     assert.ok(start >= 0, 'Provincial permit-only plant should remain in the source catalogue: ' + id);
     const end = plantSource.indexOf('),', start);
     assert.match(plantSource.slice(start, end), /PERMIT REQUIRED/, 'Provincial permit note missing: ' + id);
     assert.ok(!catalogue.includes("'" + id + "',"), 'Provincial permit-only plant should not be filtered out: ' + id);
   }
+  const earedSalviniaStart = plantSource.indexOf('\"id\":\"salvinia-auriculata\"');
+  const earedSalviniaEnd = plantSource.indexOf('),', earedSalviniaStart);
+  assert.ok(plantSource.slice(earedSalviniaStart, earedSalviniaEnd).includes('Salvinia rotundifolia'), 'Salvinia rotundifolia must be searchable as an alias of Salvinia auriculata');
+  const cuppedSalviniaStart = plantSource.indexOf('\"id\":\"salvinia-cucullata\"');
+  const cuppedSalviniaEnd = plantSource.indexOf('),', cuppedSalviniaStart);
+  assert.ok(plantSource.slice(cuppedSalviniaStart, cuppedSalviniaEnd).includes('Cupped Salvinia form'), 'Variant name must be merged as an alias of canonical Salvinia cucullata');
   for (const id of ['myriophyllum-mattogrossense','myriophyllum-tuberculatum','myriophyllum-mattogrossense-red','myriophyllum-propinquum','myriophyllum-heterophyllum','myriophyllum-verticillatum','myriophyllum-alterniflorum','myriophyllum-brasiliense']) {
     const start = plantSource.indexOf('"id":"' + id + '"');
     assert.ok(start >= 0, 'Eastern Cape permit-only Myriophyllum should remain in the source catalogue: ' + id);
