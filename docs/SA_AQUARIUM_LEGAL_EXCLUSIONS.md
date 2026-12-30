@@ -528,3 +528,12 @@ Schedule 10 currently names baboon spiders in the genera *Ceratogyrus*, *Harpact
 Section 60(f) separately empowers the MEC to make regulations controlling possession or keeping of aquatic biota and its movement. That regulation-making power is not itself proof that a possession regulation has been made. Check current regulations and Gazette notices before closing the Limpopo invertebrate audit.
 
 Source: Limpopo Environmental Management Act 7 of 2003, sections 1, 57, 60–61 and Schedule 10: https://sahunters.co.za/wp-content/uploads/2023/02/Limpopo-Ordinance.pdf
+
+
+### Additional Ekurhuleni policy context — fish exclusion
+
+The City's separate **Policy for the Keeping of Livestock** defines “wild animal” as a non-domestic vertebrate with a natural habitat in South Africa, but expressly excludes fish. This is useful evidence of how the City has defined the term in its livestock-policy context. It does not automatically amend or control the Public Health By-Law's Chapter 14, which uses its own, broader definition of “wild animal” and does not expressly exclude fish. The policy therefore strengthens the case against assuming that ordinary aquarium fish are regulated as wild animals, but it does not conclusively resolve the different by-law wording or the application of sections 96(3) and 117 to domestic aquariums.
+
+**Updated decision remains NOT CHECKED YET pending written City confirmation**, but the app must disclose both pieces of evidence rather than present only the broad by-law definition.
+
+Source: City of Ekurhuleni, Policy for the Keeping of Livestock, Definitions, “wild animal”: https://www.ekurhuleni.gov.za/wp-content/uploads/2023/07/0303C_KeepingLivestock.pdf
