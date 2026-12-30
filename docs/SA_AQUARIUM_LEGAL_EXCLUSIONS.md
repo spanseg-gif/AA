@@ -1553,6 +1553,19 @@ The Municipality’s consolidated 2022 by-law collection includes Public Health 
 
 Sources: Msunduzi Municipality consolidated By-laws (2022): https://www.msunduzi.gov.za/site/search/downloadencode/Msunduzi%20Municipality_Bylaws%202022.pdf; official by-laws register: https://www.msunduzi.gov.za/site/bylaws/.
 
+
+### George Municipality
+
+The Western Cape Provincial Gazette Extraordinary 8794 of 14 July 2023 promulgated the **By-law Relating to the Regulating of the Keeping of Dogs, Cats and Other Animals**. Section 1.1 defines “animal” to include other domestic animals, indigenous animals and other wild or exotic animals, but does not expressly name fish. Section 7.1 says no person may keep an animal or poultry as defined on residential premises without municipal permission. Section 7.2 allows the Municipality to determine which kinds of animals require permits. The text does not settle whether ornamental fish fall within the broad definition of “animal”.
+
+A separate combined nuisance/animal by-law is available on George Municipality’s website, dated 10 July 2025. That copy defines “pet” as a tame animal kept in a household and section 4 requires written permission for animals excluding pets. However, the document states that it commences on publication in the Provincial Gazette, and I have not verified that Gazette publication. It also contains a repeal clause for earlier by-laws relating to matters it covers. Do not treat the 2025 website copy as operative or assume it has replaced the 2023 gazetted by-law until the publication and commencement are verified.
+
+**George home aquarium fish: NOT CHECKED YET.** Obtain the Municipality’s written interpretation of whether ornamental fish fall within the 2023 “animal” definition and whether the 2025 by-law was promulgated and has replaced or amended the 2023 rules. Do not infer a permit requirement or exemption solely from the general definitions.
+
+Sources:
+- George Municipality By-law Relating to the Regulating of the Keeping of Dogs, Cats and Other Animals, Provincial Gazette Extraordinary 8794, 14 July 2023, sections 1.1 and 7.1–7.2: https://www.george.gov.za/wp-content/uploads/2023/07/GM_Community-Safety-Provincial-gazette-Extra-2023-GJ_8794-Extra-George-Notices.pdf.
+- George Municipality official website copy of the combined nuisance/animal by-law, published 10 July 2025: https://www.george.gov.za/wp-content/uploads/2025/07/GM-Bylaw-Prevention-Public-Nuisances-and-Nuisance-from-Keeping-Animals.pdf.
+
 ### Municipal audit control
 
 These three findings are municipal-level screening results only. They do not override national or provincial species restrictions. Keep each municipal home-keeping status **NOT CHECKED YET** until the ambiguity or missing primary by-law is resolved. In particular, do not convert the existence of a general animal by-law into a claim that all aquarium fish are prohibited or permit-required.
