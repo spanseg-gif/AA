@@ -14,7 +14,7 @@ export type CatalogueResearchCandidate = {
   summary?: string;
   caution?: string;
   sourceUrl?: string;
-  batch?: 1 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60 | 61 | 62 | 63 | 64 | 65 | 66 | 67 | 68 | 69 | 70 | 71 | 72;
+  batch?: 1 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60 | 61 | 62 | 63 | 64 | 65 | 66 | 67 | 68 | 69 | 70 | 71 | 72 | 73;
   aliases?: string[];
   references?: string[];
   researchNotes?: string[];
@@ -1995,6 +1995,44 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
       'Legal limitation: no exact prohibited/listed match in the schedules reviewed is not blanket legal clearance. Marine molluscs remain subject to MLRA Regulation 55(1); private home possession remains NOT CHECKED YET pending written DFFE clarification.'
     ],
     reviewedOn: '2026-12-30', status: 'Research candidate — not verified for stocking advice'
+  },
+  {
+    id: 'za-marine-nerita-polita',
+    commonName: 'Polished Nerite',
+    scientificName: 'Nerita polita',
+    category: 'Snails and molluscs',
+    subcategory: 'Reef-associated snails',
+    waterTypes: ['Marine'],
+    aliases: ['Nerita polita', 'Nerita (Linnerita) polita', 'Nerita arriaca', 'Nerita bidens', 'Nerita bifasciata', 'Nerita flava', 'Nerita flavescens', 'Nerita lineolata', 'Nerita opaca', 'Nerita picta', 'Polished nerite'],
+    summary: 'A tropical Indo-Pacific marine nerite recorded from South Africa. It grazes algae on rocky surfaces and is reported in aquarium literature as a nocturnal grazer of film and hair algae.',
+    caution: 'Research-only candidate; not verified for stocking advice or ordinary home keeping. Adult shell length is reported up to about 4 cm. Aquarium sources differ on minimum tank size, so no fixed minimum is published. Provide mature algae-bearing rockwork, supplement with marine algae-based food if grazing is insufficient, use a secure lid because nerites may leave the water, and avoid copper exposure. Stable marine water chemistry and pH around or above 8 are advised by aquarium sources. Larvae are planktonic and captive breeding is not established as routine. MLRA Regulation 55(1) permit hold remains; home keeping/possession is NOT CHECKED YET pending written DFFE clarification.',
+    sourceUrl: 'https://www.marinespecies.org/aphia.php?p=taxlist&tName=Nerita+polita',
+    batch: 73,
+    references: [
+      'https://www.marinespecies.org/aphia.php?p=taxlist&tName=Nerita+polita',
+      'https://www.gbif.org/taxon/475KD',
+      'https://sealifebase.ca/summary/Nerita-polita.html',
+      'https://www.aquariumglaser.de/en/31-crayfishes-shrimps-crabs-snails-mussels/nerita-polita-2/',
+      'https://eng.reeflex.net/tiere/3053_Nerita_polita.htm',
+      'https://coastalpets.co.za/products/nerita-polita',
+      'https://www.dffe.gov.za/sites/default/files/legislations/nemba_invasivespecieslist_g43726gon1003.pdf',
+      'https://www.dffe.gov.za/sites/default/files/legislations/mlra_regulations_gnr1111.pdf',
+      'https://www.dffe.gov.za/sites/default/files/legislations/nemba_tops.listofmarinespecies_g40875gon476.pdf',
+      'https://cites.org/eng/app/appendices.php'
+    ],
+    researchNotes: [
+      'Pre-add duplicate check: accepted name, GBIF/WoRMS synonym list and common name Polished Nerite were checked against the current catalogue-research source and canonical aquarium catalogue. No Nerita polita record or alias collision was found. Nerita albicilla and Nerita textilis are separate accepted species and were not merged.',
+      'Taxonomy: WoRMS and GBIF recognise Nerita polita Linnaeus, 1758 as an accepted marine gastropod. Recorded synonyms include Nerita (Linnerita) polita, Nerita arriaca, Nerita bidens, Nerita bifasciata, Nerita flava, Nerita flavescens, Nerita lineolata, Nerita opaca and Nerita picta.',
+      'Distribution and ecology: SeaLifeBase reports an Indo-Pacific range extending from East Africa to South Africa, Australia and the Pacific, with benthic habitat to 20 m. Historical South African marine-shell literature records N. polita on the Natal coast and at Port Elizabeth. Aquarium Glaser describes an upper-shore intertidal nerite that grazes algae and can experience both seawater and freshwater exposure during tidal/rain events; do not interpret this as evidence that it is a freshwater aquarium species.',
+      'Size: SeaLifeBase reports maximum shell length around 4 cm and common length around 3 cm. Aquarium trade references describe smaller typical specimens, so use 4 cm as the reported upper size rather than a guaranteed adult size.',
+      'Aquarium evidence: Aquarium Glaser reports successful aquarium keeping and nocturnal grazing; Reeflex rates the species as easy and lists 50 L as its minimum, while a South African aquarium retailer also lists 50 L. Other retailer guidance differs. No consensus minimum is assigned. Aquarium sources advise a tight cover because intertidal nerites can leave the water, stable marine chemistry and pH not persistently below 8. Supplement algae-based foods if natural grazing becomes scarce; algae grazers can starve in clean tanks.',
+      'Reproduction: nerites have separate sexes and a planktonic larval stage. Aquarium Glaser reports no known routine successful captive breeding for this species; do not promise captive propagation.',
+      'CITES: SeaLifeBase reports CITES status Not Evaluated. Do not call the species CITES-cleared; check current CITES listings and specimen-origin documentation before any international movement.',
+      'Pre-add prohibited-list screen: accepted name and recorded synonyms were compared against the AA legal-exclusion register, NEMBA 2020 List 10, MLRA Regulations Annexure 9 and Marine TOPS Notice 476/2017. No exact name/synonym or applicable Neritidae/Gastropoda higher-taxon listing was identified. Annexure 9 lists specific prohibited groups including hard corals, sea fans, sea pens, sand dollars, giant clams, abalone, rock lobsters and Syngnathidae; it does not list Neritidae or Gastropoda. The DFFE-hosted Marine TOPS notice contains no Nerita or Neritidae entry. This is a narrow schedule screen, not blanket legal clearance.',
+      'Legal limitation: marine molluscs remain subject to MLRA Regulation 55(1). Home keeping/possession remains NOT CHECKED YET pending written DFFE clarification for imported, retail-sourced and captive-bred specimens. Collection, import, domestic trade, provincial movement and municipal rules require separate checks.'
+    ],
+    reviewedOn: '2026-12-30',
+    status: 'Research candidate — not verified for stocking advice'
   },
 
   {
