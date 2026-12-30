@@ -67,16 +67,16 @@ test('Limnophila sessiliflora is not mislabelled as a current NEMBA listing whil
   assert.ok(legalExclusions.includes('Import status: NOT YET CHECKED'));
 });
 
-test('all 40 freshwater plant records display the NPPOZA phytosanitary import check', () => {
+test('all 340 freshwater/brackish plant records display the NPPOZA phytosanitary import check', () => {
   const plantSource = fs.readFileSync(path.join(root, 'src/data/plant-catalogue.ts'), 'utf8');
-  assert.equal((plantSource.match(/INTERNATIONAL IMPORT — Before importing a live plant or plant material into South Africa/g) || []).length, 40);
-  assert.ok(legalExclusions.includes('The general import warning is now attached to all 40 current freshwater aquarium plant records'));
+  assert.equal((plantSource.match(/INTERNATIONAL IMPORT — Before importing a live plant or plant material into South Africa/g) || []).length, 340);
+  assert.ok(legalExclusions.includes('The general import warning is now attached to all 340 freshwater/brackish plant records'));
 });
 
-test('all 40 freshwater plant records carry the completed 2026 CITES screen without clearing other laws', () => {
+test('all 340 freshwater/brackish plant records carry the completed 2026 CITES screen without clearing other laws', () => {
   const plantSource = fs.readFileSync(path.join(root, 'src/data/plant-catalogue.ts'), 'utf8');
-  assert.equal((plantSource.match(/CITES Appendices I–III valid from 5 March 2026 were also checked/g) || []).length, 40);
-  assert.ok(legalExclusions.includes('No exact CITES-listed species or genus match was found among the 40 freshwater plant records'));
+  assert.equal((plantSource.match(/CITES Appendices I–III valid from 5 March 2026 were also checked/g) || []).length, 340);
+  assert.ok(legalExclusions.includes('No exact CITES-listed species or genus match was found among the 340 plant records'));
   assert.ok(plantSource.includes('HIGH-PRIORITY LEGAL REVIEW'));
   assert.ok(plantSource.includes('HIGH-RISK REGULATORY HOLD'));
 });
