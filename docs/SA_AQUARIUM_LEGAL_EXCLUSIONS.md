@@ -899,3 +899,22 @@ This applies to wild marine macroalgae collection. It does **not**, by its wordi
 Sources:
 - Marine Living Resources Act 18 of 1998, section 1 definition of “aquatic plant”: https://www.gov.za/sites/default/files/gcis_document/201610/a18-98.pdf
 - Marine Living Resources Regulations, regulation 57: https://www.dffe.gov.za/sites/default/files/legislations/mlra_regulations_g1111.pdf#page=25
+
+
+## Axolotl — CITES Appendix II — 30 December 2026
+
+The axolotl (*Ambystoma mexicanum*) is listed in CITES Appendix II in the Appendices valid from 5 March 2026. This is an international trade control. A live specimen imported or exported internationally requires the applicable CITES documents and any separate South African import authorisation. Captive-bred origin does not automatically remove CITES requirements.
+
+**Home keeping:** CITES Appendix II does not, by itself, create a blanket domestic home-possession ban. The axolotl remains an audit candidate and must not be removed from consideration merely because international trade permits may be required. Its exact South African provincial and municipal home-keeping position remains NOT CHECKED YET until those rules are verified.
+
+**Application decision:** no active axolotl catalogue record was found in the repository search, so no application entry was created or altered. If the species is added later, its record must separately state:
+- International import/export: CITES Appendix II documents and any South African import authorisation required.
+- Home possession: NOT CHECKED YET pending provincial and municipal review.
+- Wild collection: not authorised by a CITES listing; collection law and source legality must be checked separately.
+- Buying, selling, breeding, moving and releasing: separate legal checks; do not infer permission from CITES Appendix II status.
+
+Sources:
+- CITES Secretariat, Appendices I, II and III valid from 5 March 2026, Class Amphibia / Caudata / Ambystomatidae, *Ambystoma mexicanum*: https://cites.org/eng/app/appendices.php
+- CITES, 2026 Appendices PDF, page 51: https://vnforest.gov.vn/wp-content/uploads/2026/04/E-Appendices-2026-03-05.pdf
+- CITES Secretariat, CITES species checklist: https://checklist.cites.org/
+- DFFE, applying for import and export permits: https://www.dffe.gov.za/fim_rightspermit_importsexports
