@@ -73,7 +73,7 @@ Details and legal and synonym reconciliation: research/catalogue/marine-crustace
 - *Lysmata californica*: cold-water species, not included in the tropical marine candidate set.
 - Synonyms merged, not separate entries: *Periclimenes brevicarpalis* → *Ancylocaris brevicarpalis*; *Neopetrolisthes ohshimai* → *Neopetrolisthes maculatus*; *Hymenocera elegans* → *Hymenocera picta*.
 
-A separate *Cambarellus diminutus* freshwater crayfish candidate is outside the marine count. Its water-type and South African freshwater-invertebrate legal review remain pending.
+A separate *Cambarellus diminutus* freshwater crayfish candidate is assigned to Fresh Water and remains outside the marine count. NEMBA List 9 (2020) has no exact match, but home keeping, import and provincial/municipal requirements remain NOT CHECKED YET. Details: research/catalogue/freshwater-crustacean-review-01.md.
 
 ## Legal status
 
