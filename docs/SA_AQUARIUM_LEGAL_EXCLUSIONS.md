@@ -1678,3 +1678,14 @@ One large sea hare was screened before insertion: *Dolabella auricularia*, inclu
 - **Care exclusion:** this is a large, specialist herbivore that can starve without a continuous suitable algae supply and may release purple ink/defensive secretions. Do not recommend it as routine cleanup crew.
 
 Full intake record: `research/catalogue/invertebrates/marine-mollusc-batch-67.md`.
+
+## Freshwater crayfish — *Cambarellus diminutus* — 30 December 2026
+
+- Accepted name verified through GBIF and ITIS; supplier spelling “Cambarellus diminitus” is a misspelling and is retained only as a searchable label alias.
+- Environment: Fresh Water; not a marine or brackish candidate.
+- **NEMBA List 9 (2020):** no exact match for *Cambarellus diminutus*. The listed crayfish include *Astacus leptodactylus*, *Cherax destructor*, *Cherax quadricarinatus*, *Cherax cainii*, *Cherax tenuimanus*, *Orconectes limosus*, *Orconectes rusticus* and *Pacifastacus leniusculus*; none is an alias for this species.
+- **CITES Appendices I, II and III:** no exact name match found.
+- **MLRA marine invertebrate permit rule:** not applied; this is a freshwater species.
+- **Home keeping:** NOT CHECKED YET. A NEMBA List 9 non-match is not a blanket permission; import, provincial and municipal requirements and lawful source remain separate checks.
+- Do not release the crayfish, offspring or aquarium water into natural waterways.
+- Full review: `research/catalogue/freshwater-crustacean-review-01.md`.
