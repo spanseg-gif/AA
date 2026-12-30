@@ -1645,6 +1645,20 @@ Sources:
 - Municipal Health Services Draft By-Laws page, posted 28 August 2024 and updated 3 September 2024: https://www.nmmdm.gov.za/download/municipal-health-services-draft-by-laws/.
 - District Municipality official website listing its local municipalities: https://www.nmmdm.gov.za/.
 
+
+### Ramotshere Moiloa Local Municipality
+
+Ramotshere Moiloa Local Municipality promulgated a **By-law Relating to the Keeping of Animals** as Local Authority Notice 107 of 2015 in North West Provincial Gazette 7511 on 3 August 2015. The Gazette index and legislative bulletins confirm the publication.
+
+The full operative text has not yet been obtained for review. The Municipality's current online by-law page lists only its Credit Control By-law and Spatial Planning By-law. That incomplete web list does not prove that the 2015 animal-keeping by-law was repealed. The Municipality's 2014/2015 annual report described animal licensing/control and public-nuisance control as local responsibilities, while later competency information needs reconciliation.
+
+**Ramotshere Moiloa home aquarium fish: NOT CHECKED YET.** The definitions, fish/pet classification, permit provisions, later amendments and current division of responsibility have not been confirmed. Obtain the full 2015 Gazette text and written municipal confirmation before assigning a home-keeping status.
+
+Sources:
+- Ramotshere Moiloa Local Municipality By-law Relating to the Keeping of Animals, Local Authority Notice 107 of 2015, North West Provincial Gazette 7511, 3 August 2015: https://archive.opengazettes.org.za/archive/ZA-NW/2015/provincial-gazette-ZA-NW-vol-258-no-7511-dated-2015-08-03.pdf.
+- Ramotshere Moiloa Local Municipality official by-laws page: https://ramotshere.gov.za/documents/laws.
+- Ramotshere Moiloa Local Municipality 2025 IDP: https://www.ramotshere.gov.za/sites/default/files/2025-05/IDP%202025.docx%202.pdf.
+
 ### Municipal audit control
 
 These findings are municipal-level screening results only. They do not override national or provincial species restrictions. Keep each municipal home-keeping status **NOT CHECKED YET** until the ambiguity or missing primary by-law is resolved. In particular, do not convert the existence of a general animal by-law into a claim that all aquarium fish are prohibited or permit-required.
