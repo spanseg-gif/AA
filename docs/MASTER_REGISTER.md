@@ -2160,11 +2160,11 @@ Catalogue entries 151–180 have undergone an initial Feeding evidence inventory
 - *Stenopus zanzibaricus* was held outside the active catalogue because aquarium-trade identity can be confused with *Stenopus cf. zanzibaricus* and species-specific captive evidence is inconsistent.
 - Home keeping remains NOT CHECKED YET for all ten pending DFFE clarification of MLRA Regulation 55(1) for marine invertebrates. Provincial/municipal and import/collection/trade checks remain separate.
 - Full evidence: research/catalogue/marine-crustaceans-batch-03.md; queue: research/catalogue/marine-crustaceans-queue.md.
-- The marine crustacean research queue now contains 26 active entries across three passes. Continue the remaining category audit; this is not a completed crustacean inventory.
+- The marine crustacean research queue now contains 34 active entries across four passes. Continue the remaining category audit; this is not a completed crustacean inventory.
 
 ## Marine crustacean batch 61 legal reconciliation — 30 December 2026
 
-- Reconciled 13 marine crustacean candidates: ten already in the repository were retrospectively checked; three further species were screened before insertion.
+- Reconciled 12 active marine crustacean candidates: ten already in the repository were retrospectively checked; two further species were screened before insertion. *Dardanus pedunculatus* was screened but held outside the active catalogue because specialist aquarium references state it is not collected for the home aquarium trade.
 - No exact NEMBA List 10, MLRA Annexure 9, Marine TOPS Notice 476/2017 or current CITES Appendix match was found. Reef lobsters in family Enoplometopidae are not the rock lobsters in the Annexure 9 family Palinuridae.
 - DFFE states marine ornamental specimens intended for aquarium display require an import permit from its Fisheries Management branch. This does not settle home possession or domestic sale.
 - Home keeping remains NOT CHECKED YET pending DFFE clarification of MLRA Regulation 55(1) for marine invertebrates.
