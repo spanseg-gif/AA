@@ -93,16 +93,16 @@ export const BRACKISH_FISH_RESEARCH_BATCH_18: Record<string, FishResearchProfile
     originAndHabitat: 'Indo-West Pacific, including northern and eastern Australia. Found in lower stream and river reaches, estuarine seagrass beds and shallow inshore habitats.',
     waterAndStability: 'Natural habitat includes both lower freshwater reaches and estuarine seagrass. Freshwater is the primary browse home, with brackish compatibility retained. No validated captive salinity, temperature or mineral target was verified.',
     flowOxygenSubstrate: 'Provide gentle flow, stable vegetation or fine branching structure for anchoring, clean oxygenated water and calm feeding areas. Avoid strong currents that prevent station-holding.',
-    socialBehaviour: 'A specialised pipefish; social grouping and conspecific compatibility in aquaria are insufficiently documented. Do not infer a group size from other syngnathids.',
+    socialBehaviour: 'FishBase describes monogamous, home-ranging pairs that do not defend an exclusive territory. This wild social observation does not establish a captive group size or guarantee pair compatibility.',
     dietAndHealth: 'Pipefish commonly require small live prey, but a complete species-specific captive diet and prepared-food acceptance for H. penicillus were not verified. Live-prey dependence is a significant husbandry risk.',
     lifespanGrowthSourcing: 'Captive lifespan, growth and reliable captive-bred availability are unknown. Do not assume the species is readily available in the ornamental trade.',
-    breeding: 'As a syngnathid, the male carries developing young in a brood pouch; species-specific captive courtship, brood duration and larval rearing details were not confirmed in the sources reviewed.',
+    breeding: 'The male incubates and guards eggs in a brood pouch. Species-specific captive courtship, brood duration, larval rearing and first-food details were not confirmed in the sources reviewed.',
     communitySuitability: { verdict: 'Not assessed', reason: 'Specialised feeding and unresolved captive water, social and breeding requirements make routine community placement unsupported.' },
     southAfricaLegal: legal,
     unresolved: [...unknowns, 'Confirm species-specific size, brood-pouch structure, prey size and captive breeding from primary taxonomic and husbandry sources.'],
     sources: [
       { label: 'Fishes of Australia — Beady Pipefish', url: 'https://fishesofaustralia.net.au/home/species/3192' },
-      { label: 'FishBase — Hippichthys penicillus', url: 'https://www.fishbase.org/summary/7729' }
+      { label: 'FishBase — Hippichthys penicillus', url: 'https://www.fishbase.se/summary/7729' }
     ]
   }, 'Tiny live zooplankton and small crustaceans are cautious trial foods; confirm prey-size requirements before acquisition.', 'Offer small live prey in low-flow feeding areas and observe actual capture.', 'Do not combine with fast feeders or animals that may outcompete or injure a delicate pipefish.'),
   'atherinosoma-microstoma': profile({
