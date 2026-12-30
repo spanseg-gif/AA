@@ -1220,5 +1220,5 @@ The nine matching AA plant source records (four *Azolla* taxa plus the five othe
 **Schedule 6 crustacean wording — interpretation hold:** Schedule 6 includes “all exotic species of crustacean”, but section 34 applies to “exotic animals” and section 1 defines an exotic animal as a live vertebrate excluding fish. Section 35's separate invertebrate permit rule applies only to the Schedule 7 invertebrates (baboon spiders). Because the statutory definitions and Schedule 6 wording do not align cleanly, do not claim that section 34 conclusively requires permits for every ornamental shrimp or crayfish. Keep Mpumalanga crustacean home status **NOT CHECKED YET** pending written provincial clarification.
 
 Sources:
-- Mpumalanga Nature Conservation Act 10 of 1998, sections 1, 34–35, 62–68 and Schedules 6, 7 and 10: https://media.lawlibrary.org.za/media/legislation/2717/source_file/bb937bedaf95a533/1998-10.pdf
+- Mpumalanga Nature Conservation Act 10 of 1998, sections 1, 34–35, 62–68 and Schedules 6, 7 and 10: https://media.lawlibrary.org.za/media/legislation/2717/source_file/bb937bedfbf1d1a9/1998-10.pdf
 - DFFE freshwater aquaculture permit guidance (stocking and moving selected species are handled by provincial authorities): https://www.dffe.gov.za/index.php/fim_rightspermit_freshwateraquaculture
