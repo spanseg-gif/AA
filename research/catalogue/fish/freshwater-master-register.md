@@ -256,14 +256,13 @@ Accepted names, synonyms and IDs were checked against the existing fish preview 
 
 Full research and legal screening: `research/catalogue/fish/freshwater-research-batch-88.md`.
 
-## Freshwater research batch 91 — 15 additional fish (31 December 2026)
 
-Added as Freshwater-only research candidates to the canonical catalogue read model:
+## Freshwater research batch 91 — reconciled 15-fish batch (31 December 2026)
 
 | Common name | Accepted scientific name | Canonical ID |
 |---|---|---|
+| Glowlight Danio | *Danio choprae* | `danio-choprae` |
 | Three-spot Gourami | *Trichopodus trichopterus* | `trichopodus-trichopterus` |
-| Croaking Gourami | *Trichopsis vittata* | `trichopsis-vittata` |
 | Bolivian Ram | *Mikrogeophagus altispinosus* | `mikrogeophagus-altispinosus` |
 | Cockatoo Cichlid | *Apistogramma cacatuoides* | `apistogramma-cacatuoides` |
 | Discus | *Symphysodon aequifasciatus* | `symphysodon-aequifasciatus` |
@@ -278,6 +277,4 @@ Added as Freshwater-only research candidates to the canonical catalogue read mod
 | Checkered Barb | *Oliotius oligolepis* | `oliotius-oligolepis` |
 | Red Wolf Fish | *Erythrinus erythrinus* | `erythrinus-erythrinus` |
 
-All 15 IDs were checked against the active canonical register and research-candidate map before insertion. Two additional possibilities — Dwarf Gourami (*Trichogaster lalius*) and Paradise Fish (*Macropodus opercularis*) — were not duplicated because existing research candidates already cover them. Full care evidence, taxonomic cautions and the national pre-add legal screen are recorded in `freshwater-research-batch-91.md`.
-
-**Inventory checkpoint:** 913 unique canonical fish; 842 Freshwater, 127 Brackish and 103 Marine assignments (1,072 overlapping memberships). These are research candidates, not completed profiles or stocking approvals. CITES international-trade status, specimen provenance, provincial legal requirements and images remain separate checks.
+All 15 are Freshwater-only research candidates. Glowlight Danio was already registered on main and is retained; 14 additional identities were added in this reconciliation. Croaking Gourami was held out of this batch due to the competing Batch 91 collision and unresolved locality-level taxonomic caveat. Existing aliases and colour forms remain merged into their accepted species. National schedule screening is recorded in the candidate file; absence from those schedules is not blanket legal clearance. Provincial rules, lawful provenance, CITES, import authorisations, care-profile completion and image review remain outstanding.
