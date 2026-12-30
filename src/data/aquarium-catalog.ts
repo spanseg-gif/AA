@@ -563,7 +563,7 @@ const registeredFishRecords: CanonicalCatalogueRecord[] = fishRegisterEntries.ma
     sourceRecord,
     researchProfile: {
       ...baseResearchProfile,
-      ...((marineScopeNote || minimumSizeNote) ? { southAfricaLegal: legalNoteText, sources: legalSources } : {}),
+      ...((limpopoLiveAquaticBiotaNotice || northernCapeNote || marineScopeNote || minimumSizeNote) ? { southAfricaLegal: legalNoteText, sources: legalSources } : {}),
       researchChecklist: FISH_RESEARCH_CHECKLIST.map(section => ({ section: section.section, items: [...section.items] })),
     },
   };
