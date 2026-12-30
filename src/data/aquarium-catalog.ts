@@ -564,7 +564,10 @@ const plantRecords: CanonicalCatalogueRecord[] = [...FRESHWATER_PLANT_BATCH_01, 
     // Taxonomic synonym merged into salvinia-auriculata and retained as a searchable alias.
     'salvinia-rotundifolia',
   ].includes(record.id))
-.map(record => ({
+.map(record => {
+  const permitOnlyPlant = /PERMIT REQUIRED|Regional permit warning/i.test(`${record.southAfricaRegulatoryReview || ''} ${record.regulatoryFlag || ''}`);
+  const legalHold = Boolean(record.regulatoryFlag) || /HIGH-PRIORITY|PRECAUTIONARY|CONSERVATION HOLD/i.test(record.southAfricaRegulatoryReview);
+  return {
   id: record.id,
   kind: 'plant',
   domain: 'Organisms',
@@ -583,11 +586,10 @@ const plantRecords: CanonicalCatalogueRecord[] = [...FRESHWATER_PLANT_BATCH_01, 
   imageLicense: record.imageLicense,
   imageStatus: record.imageStatus,
   evidenceUrl: record.evidenceUrl,
-  const permitOnlyPlant = /PERMIT REQUIRED|Regional permit warning/i.test(`${record.southAfricaRegulatoryReview || ''} ${record.regulatoryFlag || ''}`);
-  const legalHold = Boolean(record.regulatoryFlag) || /HIGH-PRIORITY|PRECAUTIONARY|CONSERVATION HOLD/i.test(record.southAfricaRegulatoryReview);
   status: permitOnlyPlant ? 'research-preview' : legalHold ? 'legal-review' : 'research-preview',
   sourceRecord: record,
-}));
+  };
+});
 
 const foodRecords: CanonicalCatalogueRecord[] = SOURCE_FOOD_PRODUCTS.map(record => {
   const placement = foodSubcategoryById[record.id];
