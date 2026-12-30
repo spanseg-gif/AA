@@ -438,7 +438,7 @@ test('Freshwater research batch 02 connects nine existing cichlid listings witho
   for (const label of ['Adult feeding frequency:','Juvenile feeding frequency:','Fry feeding frequency:','Suitable food types:','Feeding behaviour and method:','Portion sizes:','Feeding access in community aquariums:','Leftover food and removal:','Signs of underfeeding:','Signs of overfeeding:']) assert.ok(freshwaterBatch02.includes(label), 'Missing Batch 02 feeding field ' + label);
   assert.ok(data.includes("FRESHWATER_FISH_RESEARCH_BATCH_02"), 'Batch 02 must be connected to the live research profile map');
   assert.ok(!freshwaterBatch02.includes('Sandelia bainsii') && !entries.some(entry => entry.id === 'sandelia-bainsii'), 'Eastern Cape kurper remains a permit-flagged research candidate until its full care profile is completed, not a completed fish-profile/register entry');
-  assert.ok(researchCatalogue.includes('"id":"sandelia-bainsii"') && researchCatalogue.includes('EASTERN CAPE — POSSESSION PERMIT REQUIRED'), 'Eastern Cape kurper must remain as a research candidate with its provincial possession-permit warning');
+  assert.ok(researchCatalogue.includes('id: "sandelia-bainsii"') && researchCatalogue.includes('caution: "EASTERN CAPE — POSSESSION PERMIT REQUIRED: Sandelia bainsii'), 'Eastern Cape kurper must remain as a research candidate with its provincial possession-permit warning');
 });
 
 test('Corydoras profile information is rendered as readable bullet points', () => {
@@ -1350,6 +1350,13 @@ test('South African possession and cultivation exclusions stay out of the active
   for (const id of removedFishIds) {
     assert.ok(!register.includes('`' + id + '`'), 'Protected fish remains in canonical register: ' + id);
     assert.ok(!catalogue.includes("'" + id + "':"), 'Protected fish alias remains in canonical catalogue: ' + id);
+  }
+  for (const [id, species] of [['amatolacypris-trevelyani','Amatolacypris trevelyani'],['sandelia-capensis','Sandelia capensis'],['sandelia-bainsii','Sandelia bainsii'],['galaxias-zebratus','Galaxias zebratus']]) {
+    assert.match(researchCatalogue, new RegExp('id: "' + id + '"[\\s\\S]{0,1200}caution: "EASTERN CAPE — POSSESSION PERMIT REQUIRED: ' + species.replace(/[.*+?^${}()|[\\]\\\\]/g, '\\\\  for (const id of removedFishIds) {
+    assert.ok(!register.includes('`' + id + '`'), 'Protected fish remains in canonical register: ' + id);
+    assert.ok(!catalogue.includes("'" + id + "':"), 'Protected fish alias remains in canonical catalogue: ' + id);
+  }
+')), 'Missing Eastern Cape permit note for ' + species);
   }
   const imageCandidates = JSON.parse(fs.readFileSync(path.join(root, 'src/data/research-image-candidates.json'), 'utf8'));
   for (const id of removedFishIds) assert.equal(imageCandidates[id], undefined, 'Prohibited fish image candidate remains: ' + id);
