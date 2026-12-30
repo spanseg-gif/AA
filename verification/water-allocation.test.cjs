@@ -13,6 +13,7 @@ const brackishBatch14 = fs.readFileSync(path.join(root, 'src/data/brackish-fish-
 const marineBatch02 = fs.readFileSync(path.join(root, 'src/data/marine-fish-research-batch-02.ts'), 'utf8');
 const profileAggregator = fs.readFileSync(path.join(root, 'src/data/fish-research-profiles.ts'), 'utf8');
 const catalogueResearch = fs.readFileSync(path.join(root, 'src/data/catalogue-research.ts'), 'utf8');
+const freshwaterFishBatch84 = fs.readFileSync(path.join(root, 'src/data/freshwater-fish-research-candidates-84.ts'), 'utf8');
 const taxonomy = fs.readFileSync(path.join(root, 'src/domain/taxonomy.ts'), 'utf8');
 const legalExclusions = fs.readFileSync(path.join(root, 'docs/SA_AQUARIUM_LEGAL_EXCLUSIONS.md'), 'utf8');
 const marineQueue = fs.readFileSync(path.join(root, 'research/catalogue/marine-crustaceans-queue.md'), 'utf8');
@@ -64,6 +65,25 @@ test('allocation combinations include 29 marine-only fish after Marine Batch 02'
   for (const id of marineOnlyIds) assert.equal(entries.find(entry => entry.id === id)?.water, 'Marine', id + ' must remain marine-only');
 });
 
+
+test('Freshwater research batches 84, 87 and 88 are registered once as Freshwater candidates', () => {
+  const ids = [
+    'paracheirodon-axelrodi','trigonostigma-heteromorpha','hyphessobrycon-amandae','trichogaster-chuna','trichopodus-leerii',
+    'boraras-brigittae','danio-albolineatus','danio-margaritatus','tanichthys-albonubes','trichopsis-pumila','cleithracara-maronii'
+  ];
+  for (const id of ids) {
+    assert.equal(entries.filter(entry => entry.id === id).length, 1, id + ' must have exactly one canonical fish row');
+    assert.equal(entries.find(entry => entry.id === id).water, 'Freshwater', id + ' must be Freshwater-only');
+  }
+  for (const id of ids.slice(5)) {
+    assert.ok(catalogueResearch.includes("id: '" + id + "'"), id + ' must have an applied research candidate record');
+  }
+  for (const id of ids.slice(0, 5)) {
+    assert.ok(freshwaterFishBatch84.includes("id:'" + id + "'"), id + ' must have a Batch 84 research candidate record');
+  }
+  assert.match(freshwaterFishBatch84, /List 7/);
+  assert.match(freshwaterFishBatch84, /Notice 2/);
+});
 
 test('Brackish Batch 14 researches nine unique identities, enriches four existing records and assigns attributed image candidates', () => {
   const ids = ['catathyridium-jenynsii','cyclopsetta-sp-colombia','datnioides-campbelli','datnioides-microlepis','datnioides-undecimradiatus','megalops-atlanticus','omobranchus-zebra','platycephalus-indicus','gymnothorax-polyuranodon'];
