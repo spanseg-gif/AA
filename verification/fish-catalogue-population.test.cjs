@@ -42,11 +42,11 @@ const entries = [...canonicalRegister.matchAll(entryPattern)].map(match => ({
   id: match[5],
 }));
 
-test('fish register contains 856 unique canonical listings', () => {
-  assert.equal(entries.length, 856);
-  assert.equal(new Set(entries.map(entry => entry.id)).size, 856);
-  assert.equal(new Set(entries.map(entry => entry.name)).size, 856);
-  assert.ok(catalogue.includes('fishRegisterEntries.length !== 856') && catalogue.includes('fishRegisterUniqueIdCount !== 856') && catalogue.includes('fishRegisterUniqueNameCount !== 856') && catalogue.includes('expected 856 unique canonical fish listings'), 'Runtime inventory validation must use the same canonical count as the register');
+test('fish register contains 871 unique canonical listings', () => {
+  assert.equal(entries.length, 871);
+  assert.equal(new Set(entries.map(entry => entry.id)).size, 871);
+  assert.equal(new Set(entries.map(entry => entry.name)).size, 871);
+  assert.ok(catalogue.includes('fishRegisterEntries.length !== 871') && catalogue.includes('fishRegisterUniqueIdCount !== 871') && catalogue.includes('fishRegisterUniqueNameCount !== 871') && catalogue.includes('expected 871 unique canonical fish listings'), 'Runtime inventory validation must use the same canonical count as the register');
 });
 
 
@@ -105,8 +105,8 @@ test('all 340 freshwater/brackish plant records carry the completed 2026 CITES s
 
 test('public fish profiles hide internal research completion labels and show current inventory progress', () => {
   assert.doesNotMatch(app, /RESEARCH INCOMPLETE · OPEN ITEMS SHOWN|RESEARCHED DRAFT · REVIEW STILL OPEN/);
-  assert.match(app, /856 unique listings across 42 populated groups/);
-  assert.match(app, /Freshwater has 815 assignments, Brackish has 126 habitat tags but 41 Brackish-primary fish across 13 populated groups, and Marine has 73 assignments/);
+  assert.match(app, /871 unique listings across 47 populated groups/);
+  assert.match(app, /Freshwater has 815 assignments, Brackish has 126 habitat tags but 41 Brackish-primary fish across 13 populated groups, and Marine has 88 assignments/);
 });
 
 test('current CITES fish appendices match only the active Zebra Pleco record', () => {
@@ -158,8 +158,8 @@ test('Northern Cape section 43 and Schedule 6 rules are applied to all active fi
   assert.ok(catalogue.includes('limpopoLiveAquaticBiotaNotice || northernCapeNote || marineScopeNote || minimumSizeNote'), 'Limpopo and Northern Cape notes must be applied to every active fish profile, not only marine fish');
   assert.ok(catalogue.includes('northernCapeBandedTilapiaTradeNote'), 'Banded Tilapia must receive the separate section 44 trade note');
   assert.ok(catalogue.includes('Northern Cape Nature Conservation Act 9 of 2009'), 'Northern Cape Act source must be linked on fish profiles');
-  assert.ok(app.includes('The other 855 active fish require a section 43 permit'), 'App must show the 855 non-Schedule-6 permit cases');
-  assert.ok(legalExclusions.includes('855 fish are not listed in Schedule 6'), 'Legal register must record the exact Schedule 6 comparison');
+  assert.ok(app.includes('The other 870 active fish require a section 43 permit'), 'App must show the 855 non-Schedule-6 permit cases');
+  assert.ok(legalExclusions.includes('870 fish are not listed in Schedule 6'), 'Legal register must record the exact Schedule 6 comparison');
   assert.ok(legalExclusions.includes('NO ordinary home possession'), 'Common Carp must not be presented as permit-only in the Northern Cape');
   assert.ok(legalExclusions.includes('Koi home-keeping status is **NOT YET CHECKED**'), 'Koi Schedule 5 and Schedule 6 overlap must remain unresolved');
   assert.ok(legalExclusions.includes('Section 44 requires a permit to buy or sell live carp, bluegill sunfish, trout, black bass or banded tilapia'), 'Separate section 44 trade permits must be recorded');
@@ -452,7 +452,7 @@ test('Batch 18 screens fourteen unique fish, applies research profiles and moves
   assert.ok(app.includes('Brackish Batches 17–18 add 30 distinct estuarine fish identities'));
 });
 
-test('all 856 fish receive the standard 12-category research profile without repeating the field checklist', () => {
+test('all 871 fish receive the standard 12-category research profile without repeating the field checklist', () => {
   const profiles = fs.readFileSync(path.join(root, 'src/data/fish-research-profiles.ts'), 'utf8');
   assert.match(catalogue, /FISH_RESEARCH_PROFILES\[entry\.id\] \|\| \(placement\.subcategory === 'Corydoras & Aspidoras'[\s\S]*?createPendingFishResearchProfile\(entry\.id\)\)/);
   assert.match(catalogue, /researchChecklist: FISH_RESEARCH_CHECKLIST\.map/);
