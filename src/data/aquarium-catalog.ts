@@ -252,6 +252,10 @@ const nembaAlienAndInvasiveSpeciesListSource = {
   label: 'NEMBA Alien and Invasive Species Lists, 2020 — current national invasive-species schedules',
   url: 'https://www.dffe.gov.za/sites/default/files/legislations/nemba_invasivespecieslist_g43726gon1003.pdf',
 };
+const sanbiAlienTaxaDatasetSource = {
+  label: 'SANBI/CIB A list of alien taxa for South Africa, version v20260512',
+  url: 'https://zenodo.org/records/20201087',
+};
 const nemba2016HistoricalListSource = {
   label: 'NEMBA Alien and Invasive Species Lists, 2016 — repealed by the 2020 lists',
   url: 'https://cisp.cachefly.net/assets/articles/attachments/62840_40166_gon864.pdf',
@@ -579,6 +583,7 @@ const registeredFishRecords: CanonicalCatalogueRecord[] = fishRegisterEntries.ma
     ...(!baseResearchProfile.sources.some(source => source.url === northernCapeNatureConservationActSource.url) ? [northernCapeNatureConservationActSource] : []),
     ...(entry.id === 'cyprinus-carpio' && !baseResearchProfile.sources.some(source => source.url === nembaAlienAndInvasiveSpeciesListSource.url) ? [nembaAlienAndInvasiveSpeciesListSource] : []),
     ...(historicalNembaNote && !baseResearchProfile.sources.some(source => source.url === nembaAlienAndInvasiveSpeciesListSource.url) ? [nembaAlienAndInvasiveSpeciesListSource] : []),
+    ...(historicalNembaNote && !baseResearchProfile.sources.some(source => source.url === sanbiAlienTaxaDatasetSource.url) ? [sanbiAlienTaxaDatasetSource] : []),
     ...(isHistoricalHypostomus ? [nemba2018DraftListSource, fosafJudgmentSource] : []),
     ...((isHistoricalPseudorinelepis || isHistoricalJordanella) ? [nemba2016HistoricalListSource] : []),
     ...((marineScopeNote || minimumSizeNote) && !baseResearchProfile.sources.some(source => source.url === marineRegulationsSource.url) ? [marineRegulationsSource] : []),
