@@ -183,3 +183,13 @@ Do not add a candidate first and check legal restrictions later. Each section re
 - *Clypeomorus bifasciata* — taxonomy and natural history are supported, but species-specific aquarium husbandry was not established.
 - No legal clearance or pre-add legal screen is claimed because none passed the aquarium suitability gate. Re-screen accepted names, synonyms and higher taxa if any candidate is reconsidered.
 - Detailed review: `research/catalogue/invertebrates/marine-mollusc-batch-82.md`.
+
+
+## Marine mollusc intake — Batch 83 — 30 December 2026
+
+- Added one research-only marine gastropod candidate: Brown Pacific Turban (*Turbo bruneus*), canonical ID `za-marine-turbo-bruneus`.
+- WoRMS accepted name and recorded combinations were checked against the current canonical catalogue source; no accepted-name or alias collision was found.
+- A peer-reviewed 53-day aquarium trial found 100% survival, average weight gain and stronger algal grazing for *T. bruneus* than the other tested topshell species. This is short-term species-specific evidence, not proof of multi-year survival.
+- Pre-add screen checked the AA exclusion register, NEMBA 2020 List 10, MLRA Annexure 9, official Marine TOPS Notice 476/2017 and current CITES Checklist exact-name results. No exact species/synonym or relevant higher-taxon listing was identified in the reviewed material. This is a narrow schedule comparison, not blanket legal clearance.
+- MLRA Regulation 55(1) permit hold remains. Home keeping/possession is **NOT CHECKED YET** pending written DFFE clarification. Collection, import, domestic trade, provincial movement and source-country export rules remain separate checks.
+- No fixed minimum tank size, stocking ratio, breeding claim or guaranteed reef-safety claim assigned. Full report: `research/catalogue/invertebrates/marine-mollusc-batch-83.md`.
