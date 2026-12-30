@@ -1218,9 +1218,9 @@ function App() {
                                         // Keep the summary when no detailed note exists, so useful profile information is never lost.
                                         const fields = (mappedFields[categoryNumber] || [])
                                           .filter(([, value]) => !([1, 2, 3, 4, 5, 7, 9].includes(categoryNumber) && notes.length > 0 && Boolean(value.trim()) && !(isCorydoradinaeProfile && categoryNumber === 2)))
-                                          .flatMap(([label, value], index) => ((isCorydoradinaeProfile && categoryNumber === 6) ? [capitaliseEntry(value)] : readableParts(value)).map((part, partIndex) => ({
+                                          .flatMap(([label, value], index) => readableParts(value).map((part, partIndex) => ({
                                             key: 'profile-' + categoryNumber + '-' + index + '-' + partIndex,
-                                            label: capitaliseEntry(label),
+                                            label: capitaliseEntry(categoryNumber === 6 ? feedingSubcategoryFor(part, label) : label),
                                             value: capitaliseEntry(part)
                                           })))
                                           .filter(field => Boolean(field.value.trim()))
