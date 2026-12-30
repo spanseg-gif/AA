@@ -1,9 +1,36 @@
 import type { CatalogueResearchCandidate } from './catalogue-research';
 
-const legal = 'South African national pre-add screen: the AA fish exclusion register, NEMBA 2020 List 7 and the operative 2007 freshwater TOPS schedule (including the 14 December 2007 amendment) were checked by accepted name, recorded synonyms and genus; no match was identified for these 15 taxa. This is not legal clearance. CITES international-trade status was not certified in this batch. NEMBA Notice 2 timing/provenance conditions, provincial possession and movement rules, Gauteng import/sale permits, the Northern Cape live-fish permit rule, the unresolved Free State incorporated list, Limpopo section 57 species-list requirements, veterinary import permits, the current freshwater aquarium import whitelist and source-country documents remain separate checks. Home keeping for an individual specimen is NOT YET CHECKED until lawful provenance and province-specific rules are confirmed. Never release aquarium fish or aquarium water.';
+const legal = 'South African national pre-add screen: the AA fish exclusion register, NEMBA 2020 List 7 and the operative 2007 freshwater TOPS schedule (including the 14 December 2007 amendment) were checked by accepted name, recorded synonyms and genus; no match was identified for the 14 additional taxa. This is not legal clearance. CITES international-trade status was not certified in this batch. NEMBA Notice 2 timing/provenance conditions, provincial possession and movement rules, Gauteng import/sale permits, the Northern Cape live-fish permit rule, the unresolved Free State incorporated list, Limpopo section 57 species-list requirements, veterinary import permits, the current freshwater aquarium import whitelist and source-country documents remain separate checks. Home keeping for an individual specimen is NOT YET CHECKED until lawful provenance and province-specific rules are confirmed. Never release aquarium fish or aquarium water.';
 
 export const FRESHWATER_FISH_RESEARCH_CANDIDATES_91: CatalogueResearchCandidate[] = [
-  {
+{
+    id: 'danio-choprae',
+    commonName: 'Glowlight Danio',
+    scientificName: 'Danio choprae',
+    category: 'Fish',
+    subcategory: 'Danios',
+    waterTypes: ['Freshwater'],
+    aliases: ['Celestichthys choprae', 'Brachydanio choprai', 'Danio choprai'],
+    batch: 91,
+    status: 'Research candidate — not verified for stocking advice',
+    summary: 'A small, active schooling danio from rocky streams in northern Myanmar.',
+    caution: 'Research candidate only, not a stocking recommendation. Seriously Fish gives an adult standard length of about 30 mm, a minimum base footprint of 80 × 30 cm (about 72 L), 16–26°C, pH 6.0–8.0 and hardness 1–12 dGH. Keep a group of at least 8–10 and use a tightly fitting lid: danios are accomplished jumpers. Males may spar and establish a hierarchy; occasional fin-nipping can occur between group members, so avoid too-small groups and monitor individuals. A quality small-pellet or flake staple can be supplemented with suitably sized frozen or live foods. ' + legal,
+    sourceUrl: 'https://www.seriouslyfish.com/species/danio-choprae',
+    references: [
+      'https://www.seriouslyfish.com/species/danio-choprae',
+      'https://www.gbif.org/taxon/343ZT',
+      'https://www.fishbase.se/summary/24366',
+      'https://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatget.asp?spid=52801'
+    ],
+    researchNotes: [
+      'GBIF / Catalogue of Life and the California Academy of Sciences Catalog of Fishes recognise Danio choprae Hora, 1928 as the accepted name.',
+      'Celestichthys choprae is a former generic placement. Brachydanio choprai and Danio choprai are older combinations or incorrect subsequent spellings; they are searchable aliases, not separate species.',
+      'Do not confuse Glowlight Danio with Glowlight Tetra. Danio choprae is a small Asian cypriniform fish, not a South American characin.',
+      'It closely resembles Danio flagrans; reliable identification should use the diagnostic features described in the taxonomic literature rather than colour alone.',
+      'FishBase reports freshwater habitat, upper Irrawaddy drainage in Myanmar, and maximum length around 3.1 cm standard length. Its IUCN status is recorded as Least Concern in the available FishBase summary.'
+    ]
+  },
+{
     id: 'trichopodus-trichopterus',
     commonName: 'Three-spot Gourami',
     scientificName: 'Trichopodus trichopterus',
@@ -24,28 +51,7 @@ export const FRESHWATER_FISH_RESEARCH_CANDIDATES_91: CatalogueResearchCandidate[
       'The profile includes distribution, maintenance, diet, behaviour and breeding sections; the full feeding frequency and community compatibility still require field-by-field AA review.'
     ]
   },
-  {
-    id: 'trichopsis-vittata',
-    commonName: 'Croaking Gourami',
-    scientificName: 'Trichopsis vittata',
-    category: 'Fish',
-    subcategory: 'Gouramis',
-    waterTypes: ['Freshwater'],
-    aliases: ['Osphromenus vittatus', 'Trichopus striatus', 'Trichopsis harrisi'],
-    batch: 91,
-    reviewedOn: '2026-12-31',
-    status: 'Research candidate — not verified for stocking advice',
-    summary: 'A small Southeast Asian labyrinth fish known for producing audible croaking sounds.',
-    caution: 'Research candidate only. Seriously Fish reports up to 70 mm SL, a 60 × 30 cm base, 22–28°C, pH 5.0–7.5 and 1–15 dGH. The source does not establish a reliable minimum group size; do not invent one. Some island records may represent a different species. ' + legal,
-    sourceUrl: 'https://www.seriouslyfish.com/species/trichopsis-vittata/',
-    references: ['https://www.seriouslyfish.com/species/trichopsis-vittata/'],
-    researchNotes: [
-      'Seriously Fish records the former combinations Osphromenus vittatus, Trichopus striatus and Trichopsis harrisi.',
-      'The species is described from much of Indochina, Peninsular Malaysia and Singapore. Records from Borneo, Sumatra and Java may refer to a distinct species and need taxonomic investigation.',
-      'The profile reports 70 mm SL, 60 × 30 cm base, 22–28°C, pH 5.0–7.5 and 1–15 dGH. Social group size and full captive feeding details remain unresolved.'
-    ]
-  },
-  {
+{
     id: 'mikrogeophagus-altispinosus',
     commonName: 'Bolivian Ram',
     scientificName: 'Mikrogeophagus altispinosus',
@@ -67,7 +73,7 @@ export const FRESHWATER_FISH_RESEARCH_CANDIDATES_91: CatalogueResearchCandidate[
       'Seriously Fish cautions that this fish needs pristine water, competes poorly and is not a routine general-community choice. Group recommendations require a spacious aquarium.'
     ]
   },
-  {
+{
     id: 'apistogramma-cacatuoides',
     commonName: 'Cockatoo Cichlid',
     scientificName: 'Apistogramma cacatuoides',
@@ -88,7 +94,7 @@ export const FRESHWATER_FISH_RESEARCH_CANDIDATES_91: CatalogueResearchCandidate[
       'The source flags stable acidic water as a care requirement. Social structure, territory and compatibility must be checked against the intended tank layout rather than assumed from the dwarf-cichlid label.'
     ]
   },
-  {
+{
     id: 'symphysodon-aequifasciatus',
     commonName: 'Discus',
     scientificName: 'Symphysodon aequifasciatus',
@@ -110,7 +116,7 @@ export const FRESHWATER_FISH_RESEARCH_CANDIDATES_91: CatalogueResearchCandidate[
       'Captive discus trade includes hybrids and selected colour strains. Do not label every trade discus as this wild species without identity evidence.'
     ]
   },
-  {
+{
     id: 'labidochromis-caeruleus',
     commonName: 'Yellow Lab Cichlid',
     scientificName: 'Labidochromis caeruleus',
@@ -132,7 +138,7 @@ export const FRESHWATER_FISH_RESEARCH_CANDIDATES_91: CatalogueResearchCandidate[
       'The source records the historical import label Labidochromis tanganyicae as a misidentification, not a separate accepted species.'
     ]
   },
-  {
+{
     id: 'sciaenochromis-fryeri',
     commonName: 'Electric Blue Hap',
     scientificName: 'Sciaenochromis fryeri',
@@ -154,7 +160,7 @@ export const FRESHWATER_FISH_RESEARCH_CANDIDATES_91: CatalogueResearchCandidate[
       'Older literature and trade labels sometimes misapply the name Sciaenochromis ahli to this fish. Do not merge it with true S. ahli without taxonomic evidence.'
     ]
   },
-  {
+{
     id: 'chindongo-demasoni',
     commonName: 'Demasoni Cichlid',
     scientificName: 'Chindongo demasoni',
@@ -176,7 +182,7 @@ export const FRESHWATER_FISH_RESEARCH_CANDIDATES_91: CatalogueResearchCandidate[
       'The source describes it as exceptionally territorial and aggressive, capable of attacking much larger fish. It is not a beginner fish and its dietary guidance excludes meaty foods.'
     ]
   },
-  {
+{
     id: 'maylandia-estherae',
     commonName: 'Red Zebra Cichlid',
     scientificName: 'Maylandia estherae',
@@ -198,7 +204,7 @@ export const FRESHWATER_FISH_RESEARCH_CANDIDATES_91: CatalogueResearchCandidate[
       'Colour varies by locality and sex; the source warns that forms can hybridise and recommends a male with several females. It advises against meaty foods.'
     ]
   },
-  {
+{
     id: 'julidochromis-transcriptus',
     commonName: 'Masked Julie',
     scientificName: 'Julidochromis transcriptus',
@@ -219,7 +225,7 @@ export const FRESHWATER_FISH_RESEARCH_CANDIDATES_91: CatalogueResearchCandidate[
       'This candidate remains intentionally incomplete until a second reliable species-specific husbandry source is found. Do not transfer values from J. marlieri, J. ornatus or J. regani.'
     ]
   },
-  {
+{
     id: 'neolamprologus-multifasciatus',
     commonName: 'Multis Shell Dweller Cichlid',
     scientificName: 'Neolamprologus multifasciatus',
@@ -241,7 +247,7 @@ export const FRESHWATER_FISH_RESEARCH_CANDIDATES_91: CatalogueResearchCandidate[
       'The source recommends open sandy areas, a substrate depth of at least 5 cm and more shells than fish. Do not use a generic community compatibility assumption.'
     ]
   },
-  {
+{
     id: 'aplocheilus-lineatus',
     commonName: 'Golden Wonder Killifish',
     scientificName: 'Aplocheilus lineatus',
@@ -263,7 +269,7 @@ export const FRESHWATER_FISH_RESEARCH_CANDIDATES_91: CatalogueResearchCandidate[
       'It is predatory, may eat smaller fish and requires a tightly fitting cover because it jumps readily.'
     ]
   },
-  {
+{
     id: 'pethia-padamya',
     commonName: 'Odessa Barb',
     scientificName: 'Pethia padamya',
@@ -285,7 +291,7 @@ export const FRESHWATER_FISH_RESEARCH_CANDIDATES_91: CatalogueResearchCandidate[
       'A field habitat report records unusually alkaline water at the type locality; do not convert that isolated observation into a captive target or override the specialist aquarium range.'
     ]
   },
-  {
+{
     id: 'oliotius-oligolepis',
     commonName: 'Checkered Barb',
     scientificName: 'Oliotius oligolepis',
@@ -307,7 +313,7 @@ export const FRESHWATER_FISH_RESEARCH_CANDIDATES_91: CatalogueResearchCandidate[
       'It is described as peaceful and group-dependent. Natural diet is probably omnivorous, with aquatic invertebrates, plant material and detritus; captive foods include small live/frozen foods and quality dried foods.'
     ]
   },
-  {
+{
     id: 'erythrinus-erythrinus',
     commonName: 'Red Wolf Fish',
     scientificName: 'Erythrinus erythrinus',
