@@ -142,3 +142,13 @@ Do not add a candidate first and check legal restrictions later. Each section re
 - MLRA Regulation 55(1) permit hold remains. Home keeping/possession is **NOT CHECKED YET** pending written DFFE clarification. Collection, import, domestic trade and provincial/municipal movement remain separate checks.
 - Aquarium sources describe a sand-associated grazer of benthic algae, diatoms and detritus; reported maximum shell length is about 8 cm. Minimum tank-size guidance conflicts (about 30 US gallons versus 200 litres), so no fixed minimum is published. Reef-safety claims remain provisional and source-dependent.
 - Research-only; no image or stocking approval was assigned. Full report: `research/catalogue/invertebrates/marine-mollusc-batch-72.md`.
+
+
+## Marine mollusc intake — Batch 73 — 30 December 2026
+
+- Added one new marine nerite research candidate: Polished Nerite (*Nerita polita*), with the accepted name and recorded synonyms retained as searchable aliases under one canonical record.
+- Pre-add duplicate check found no accepted-name or alias collision. Existing *Nerita albicilla* and *Nerita textilis* remain separate accepted species.
+- Pre-add prohibited-list screen checked the AA exclusion register, NEMBA 2020 List 10, MLRA Annexure 9 and Marine TOPS Notice 476/2017. No exact name/synonym or applicable Neritidae/Gastropoda higher-taxon match was identified. SeaLifeBase reports CITES status Not Evaluated; do not describe the species as CITES-cleared.
+- MLRA Regulation 55(1) permit hold remains. Home keeping/possession is **NOT CHECKED YET** pending written DFFE clarification. Collection, import, domestic trade and provincial/municipal movement remain separate checks.
+- Species-specific sources support an Indo-Pacific, rocky-intertidal algae grazer with a reported maximum shell length around 4 cm. Aquarium sources describe nocturnal grazing and successful keeping, but minimum-volume guidance differs; no fixed minimum tank size is published. Provide a secure lid and adequate natural/supplemental algae food; do not promise routine captive breeding.
+- Research-only; no image or stocking approval was assigned. Full report: `research/catalogue/invertebrates/marine-mollusc-batch-73.md`.
