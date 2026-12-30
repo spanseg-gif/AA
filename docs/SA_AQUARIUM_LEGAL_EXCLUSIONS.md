@@ -399,3 +399,15 @@ Limpopo Environmental Management Act 7 of 2003, section 57(1)(c), requires a per
 - The app now shows this province-specific note on all 856 fish profiles. It does not replace any stricter species-specific rule elsewhere in this register.
 
 Sources: Limpopo Environmental Management Act 7 of 2003, section 57 (https://media.lawlibrary.org.za/media/legislation/3004/source_file/dd415d28d0aa360b/2003-7.pdf); Government Printing Works Provincial Gazettes portal (https://www.gpw.gov.za/Provincial-Gazettes/).
+
+
+## CITES fish-list reconciliation — 30 December 2026
+
+The official CITES Appendices valid from **5 March 2026** were checked against all 856 active AA fish scientific names. The official fish sections include species-specific listings and higher-taxon listings (including some shark and ray families, sturgeons, seahorses and other groups).
+
+- **One active AA fish matched:** Zebra Pleco — *Hypancistrus zebra* — Appendix II, annotation A20. A20 sets a zero export quota for wild specimens traded for commercial purposes. The profile now states the current annotation and links directly to the 2026 official PDF.
+- CITES regulates international trade. The Appendix II listing does not by itself create a blanket ban on ordinary domestic home possession of a legally sourced specimen. Cross-border trade must follow the applicable CITES documents and South African import/export rules.
+- No other active AA fish title matched the species-specific fish entries or the relevant higher-taxon fish listings in the current appendices. The eight pipefish/seahorse titles remain excluded under the separate South African marine TOPS rule. The CITES fish list names *Hippocampus* spp.; it does not list every member of family Syngnathidae.
+- This is a fish-only CITES reconciliation. It does **not** clear aquarium corals, giant clams, sea cucumbers, nautiluses, other molluscs, invertebrates, amphibians or aquatic plants. Those organism groups still need their own exact-name, synonym and higher-taxon checks.
+
+Source: CITES, Appendices I, II and III, valid from 5 March 2026, fish listings and annotation A20: https://cites.org/sites/default/files/eng/app/2026/E-Appendices-2026-03-05.pdf. CITES explains that Appendix listings regulate international trade and that the Checklist/Species+ database provides current listing and synonym information: https://cites.org/eng/disc/species.php and https://checklist.cites.org/.
