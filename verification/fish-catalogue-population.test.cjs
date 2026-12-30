@@ -78,6 +78,16 @@ test('Limnophila sessiliflora is not mislabelled as a current NEMBA listing whil
   assert.ok(legalExclusions.includes('Import status: NOT YET CHECKED'));
 });
 
+test('all 340 plant records show the Limpopo section 57 species-list uncertainty', () => {
+  const plantSource = fs.readFileSync(path.join(root, 'src/data/plant-catalogue.ts'), 'utf8');
+  const appSource = fs.readFileSync(path.join(root, 'src/App.tsx'), 'utf8');
+  const researchSource = fs.readFileSync(path.join(root, 'src/data/catalogue-research.ts'), 'utf8');
+  assert.equal((plantSource.match(/LIMPOPO — Section 57\(1\)\(c\) of the Limpopo Environmental Management Act/g) || []).length, 340);
+  assert.ok(appSource.includes('Section 102 annual Gazette notices concern exemptions granted to specific people'));
+  assert.ok(researchSource.includes('Section 102 annual Gazette notices concern person-specific exemptions'));
+  assert.ok(legalExclusions.includes('The section 57(1)(c) species-list issue is now displayed in the app for fish, invertebrates and all 340 freshwater/brackish plant records'));
+});
+
 test('all 340 freshwater/brackish plant records display the NPPOZA phytosanitary import check', () => {
   const plantSource = fs.readFileSync(path.join(root, 'src/data/plant-catalogue.ts'), 'utf8');
   assert.equal((plantSource.match(/INTERNATIONAL IMPORT — Before importing a live plant or plant material into South Africa/g) || []).length, 340);
