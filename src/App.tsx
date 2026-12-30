@@ -343,6 +343,17 @@ function candidateReferenceLabel(reference: string) {
   catch { return reference; }
 }
 
+const getHomeKeepingLegalSummary = (value?: string) => {
+  const legal = (value || '').toLowerCase();
+  if (/\b(no ordinary home[- ]possession|home keeping:\s*no|home[- ]keeping\s*[:=]\s*no|must not be kept|not allowed to keep)\b/.test(legal)) {
+    return 'NO — You cannot keep this at home.';
+  }
+  if (/\b(possession permit required|permit required to (?:keep|possess)|permit needed to (?:keep|possess)|requires? a permit to (?:keep|possess))\b/.test(legal)) {
+    return 'PERMIT NEEDED — You need a permit to keep this at home.';
+  }
+  return '';
+};
+
 function CandidateResearchCard({ candidate, compact = false, onOpen }: { candidate: (typeof CATALOGUE_RESEARCH_CANDIDATES)[number]; compact?: boolean; onOpen?: () => void }) {
   if (compact) return (
     <button type="button" className="organism-card-open organism-list-row" onClick={onOpen} aria-label={`Open ${candidate.commonName} individual entry`}>
@@ -365,7 +376,7 @@ function CandidateResearchCard({ candidate, compact = false, onOpen }: { candida
           ['Incompatible species', candidate.profile.incompatibleSpecies], ['Common problems', candidate.profile.commonProblems],
           ['Community suitability', candidate.profile.communitySuitability ? candidate.profile.communitySuitability.verdict + ': ' + candidate.profile.communitySuitability.reason : undefined],
           ['Breeding conditions', candidate.profile.reproduction?.breedingConditions], ['Eggs or young', candidate.profile.reproduction?.eggsOrYoung],
-          ['Parental care', candidate.profile.reproduction?.parentalCare], ['Can you keep it at home?', candidate.profile.southAfricaStatus],
+          ['Parental care', candidate.profile.reproduction?.parentalCare], ...(getHomeKeepingLegalSummary(candidate.profile.southAfricaStatus) ? [['Can you keep it at home?', getHomeKeepingLegalSummary(candidate.profile.southAfricaStatus)]] : []),
         ].map(([label, value]) => <div className="organism-requirement-row" key={label}><strong>{label}</strong><span>{value || 'Not yet verified — no confirmed species-specific information recorded.'}</span></div>)}
       </div></section>}
       {candidate.originalResearch && <div className="candidate-original-research">{displayOriginalResearch(candidate.originalResearch)}</div>}
@@ -997,18 +1008,6 @@ function App() {
                                           && !/no reliable species-specific diet or health profile|diet and health profile remain insufficiently documented/i.test(part);
                                         const legacyFeedingText = legacyDietHealthParts.filter(isFeedingStatement).join('. ');
                                         const legacyHealthText = legacyDietHealthParts.filter(part => !isFeedingStatement(part)).join('. ');
-                                        // Only show a confirmed restriction on keeping this species at home.
-                                        // Import, transport, trade, collection and release rules are not home-possession rules.
-                                        const homeKeepingLegalSummary = (value: string) => {
-                                          const legal = value.toLowerCase();
-                                          if (/\b(no ordinary home[- ]possession|home keeping:\s*no|home[- ]keeping\s*[:=]\s*no|must not be kept|not allowed to keep)\b/.test(legal)) {
-                                            return 'NO — You cannot keep this at home.';
-                                          }
-                                          if (/\b(possession permit required|permit required to (?:keep|possess)|permit needed to (?:keep|possess)|requires? a permit to (?:keep|possess))\b/.test(legal)) {
-                                            return 'PERMIT NEEDED — You need a permit to keep this at home.';
-                                          }
-                                          return '';
-                                        };
                                         const mappedFields: Record<number, [string, string][]> = {
                                           1: [['Identification and classification', profile.identification], ['Natural range and habitat', profile.originAndHabitat]],
                                           2: [['Adult size and sex differences', profile.adultSizeAndFootprint], ['Lifespan, growth and sourcing', profile.lifespanGrowthSourcing]],
@@ -1020,7 +1019,7 @@ function App() {
                                           8: [['Community suitability — ' + profile.communitySuitability.verdict, profile.communitySuitability.reason]],
                                           9: [['Breeding and reproduction', profile.breeding]],
                                           10: categoryNumber === 10 && legacyHealthText ? [['Health, handling and husbandry cautions', legacyHealthText]] : [],
-                                          11: homeKeepingLegalSummary(profile.southAfricaLegal) ? [['Can I keep it at home?', homeKeepingLegalSummary(profile.southAfricaLegal)]] : [],
+                                          11: getHomeKeepingLegalSummary(profile.southAfricaLegal) ? [['Can I keep it at home?', homeKeepingLegalSummary(profile.southAfricaLegal)]] : [],
                                           12: []
                                         };
                                         const researchCategoryForLabel = (rawLabel: string, fallbackSection: string) => {
