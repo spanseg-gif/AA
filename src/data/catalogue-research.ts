@@ -1671,6 +1671,49 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
     status: 'Research candidate — not verified for stocking advice'
   },
 
+{
+  id: 'dardanus-megistos',
+  commonName: 'Giant spotted hermit crab',
+  scientificName: 'Dardanus megistos',
+  category: 'Crustaceans',
+  subcategory: 'Hermit crabs',
+  waterTypes: ['Marine'],
+  aliases: ['White-spot hermit crab', 'White-spotted hermit crab'],
+  summary: 'Large Indo-West Pacific hermit crab recorded in shallow lagoons and bays; may carry stinging anemones on its shell.',
+  caution: 'Predatory and unsuitable for reef or small-invertebrate communities. Requires a very large secure system and appropriately sized shells; not a routine community-stocking animal.',
+  sourceUrl: 'https://www.aquarium.co.za/animals/giant-spotted-hermit-crab',
+  batch: 61,
+  status: 'Research candidate — not verified for stocking advice'
+},
+{
+  id: 'dardanus-pedunculatus',
+  commonName: 'Anemone hermit crab',
+  scientificName: 'Dardanus pedunculatus',
+  category: 'Crustaceans',
+  subcategory: 'Hermit crabs',
+  waterTypes: ['Marine'],
+  aliases: ['Lumpy-handed hermit crab', 'Green-eyed anemone hermit crab'],
+  summary: 'Indo-Pacific hermit crab that carries sea anemones on its shell; recorded from the western Indian Ocean, including South Africa.',
+  caution: 'Anemone association is part of its natural history. It may eat anemones, snails and other animals; do not assume it is reef-safe or that any anemone can be used as a host.',
+  sourceUrl: 'https://doris.ffessm.fr/Especes/Dardanus-pedunculatus-Bernard-l-ermite-a-yeux-verts-3369',
+  batch: 61,
+  status: 'Research candidate — not verified for stocking advice'
+},
+{
+  id: 'stenopus-scutellatus',
+  commonName: 'Golden coral shrimp',
+  scientificName: 'Stenopus scutellatus',
+  category: 'Crustaceans',
+  subcategory: 'Other marine shrimp',
+  waterTypes: ['Marine'],
+  aliases: ['Yellowbanded coral shrimp', 'Caribbean boxer shrimp'],
+  summary: 'Small western Atlantic cleaner shrimp that shelters in reef crevices and advertises cleaning services with long antennae.',
+  caution: 'Do not transfer all care details from Stenopus hispidus. Long-term captive husbandry evidence is limited and sources differ on its suitability for home aquaria.',
+  sourceUrl: 'https://doris.ffessm.fr/Especes/Stenopus-scutellatus-Crevette-doree-2929',
+  batch: 61,
+  status: 'Research candidate — not verified for stocking advice'
+},
+
 ];
 
 // Supplier lookup Batch 14 (20 reviewed labels): 17 unflagged candidates added as batch 52; 3 flagged labels intentionally excluded.
@@ -2038,6 +2081,40 @@ const MARINE_CRUSTACEAN_RESEARCH_NOTES: Record<string, Pick<CatalogueResearchCan
       'Aquarium references describe it as a smaller boxer shrimp with blue-violet colouring; reports suggest it may be less disruptive than larger Stenopus species, but this should not be generalised to all individuals.',
       'Avoid housing it with other Stenopus species and monitor interactions with smaller ornamental shrimp.',
       'Species-specific feeding frequency, minimum space, breeding and long-term captive survival are not well established in the reviewed sources.'
+    ]
+  },
+
+
+  'dardanus-megistos': {
+    reviewedOn: '2026-12-30',
+    references: ['https://www.aquarium.co.za/animals/giant-spotted-hermit-crab', 'https://www.saltcorner.com/AquariumLibrary/browsespecies.php?CritterID=2696'],
+    researchNotes: [
+      'Large Indo-West Pacific hermit crab recorded by the Two Oceans Aquarium; a specialist species account reports size up to about 20 cm.',
+      'Uses shallow lagoons and bays and may carry stinging anemones on its shell.',
+      'Predatory scavenger that eats small invertebrates and is not suitable for reef or peaceful small-invertebrate communities.',
+      'Requires very large appropriately sized shells and substantial secure space. Exact long-term aquarium footprint and feeding ration need further review.'
+    ]
+  },
+  'dardanus-pedunculatus': {
+    reviewedOn: '2026-12-30',
+    references: ['https://doris.ffessm.fr/Especes/Dardanus-pedunculatus-Bernard-l-ermite-a-yeux-verts-3369', 'https://lifg.australian.museum/Group.html?groupId=LlDn6i6d', 'https://www.sealifebase.ca/FieldGuide/FieldGuideSummary.php?GenusName=Dardanus&SpeciesName=pedunculatus&pda=&sps=', 'https://www.tandfonline.com/doi/abs/10.1080/10236240009387094'],
+    researchNotes: [
+      'Accepted species with a western and central Indo-Pacific range extending from the southern Indian Ocean, including Mozambique and South Africa, to the Pacific.',
+      'Nocturnal hermit crab associated with shallow reefs, sand or mud and seagrass beds; it carries sea anemones on its shell.',
+      'The anemone relationship is not a simple one-way benefit: published work reports that hungry crabs may remove and eat anemones, including their own or a partner’s.',
+      'SeaLifeBase records observations of shell damage to giant clams in aquaria. Do not recommend it for reef systems containing vulnerable clams or small invertebrates.',
+      'Provide replacement shells; host-anemone choice, feeding frequency and long-term captive outcomes remain unresolved.'
+    ]
+  },
+  'stenopus-scutellatus': {
+    reviewedOn: '2026-12-30',
+    references: ['https://doris.ffessm.fr/Especes/Stenopus-scutellatus-Crevette-doree-2929', 'https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=97297', 'https://reefs.com/meet-the-stenopus/'],
+    researchNotes: [
+      'Accepted western Atlantic species; ITIS records Stenopus scutellatus as valid. It is distinct from the larger, red-and-white banded Stenopus hispidus.',
+      'Small golden shrimp, reported up to about 4 cm, inhabiting reef crevices and rocky areas.',
+      'Acts as a cleaner shrimp, removing parasites and dead skin from small client fish. It usually hides in a crevice with its long antennae exposed and may live in pairs.',
+      'Long-term captive-care evidence is limited. Do not apply Stenopus hispidus care parameters automatically.',
+      'Exact diet beyond cleaning, group size, lifespan and breeding in home aquaria remain unresolved.'
     ]
   },
 
