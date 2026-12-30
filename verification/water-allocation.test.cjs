@@ -24,9 +24,9 @@ const entries = [...section.matchAll(pattern)].map(match => ({
   waterTypes: match[4] === 'Water type to confirm' ? [] : match[4].split(', '),
 }));
 
-test('all 851 canonical fish have one unique ID and a recorded water allocation', () => {
-  assert.equal(entries.length, 851);
-  assert.equal(new Set(entries.map(entry => entry.id)).size, 851);
+test('all 866 canonical fish have one unique ID and a recorded water allocation', () => {
+  assert.equal(entries.length, 866);
+  assert.equal(new Set(entries.map(entry => entry.id)).size, 866);
   assert.equal(entries.filter(entry => entry.waterTypes.length === 0).length, 0);
   assert.equal(entries.filter(entry => entry.water === 'Water type to confirm').length, 0);
   assert.match(catalogue, /waterTypes: entry\.waterTypes/);
@@ -35,23 +35,23 @@ test('all 851 canonical fish have one unique ID and a recorded water allocation'
 
 test('current overlapping water-type totals reconcile to the canonical inventory', () => {
   const count = type => entries.filter(entry => entry.waterTypes.includes(type)).length;
-  assert.equal(count('Freshwater'), 807);
-  assert.equal(count('Brackish'), 120);
-  assert.equal(count('Marine'), 71);
+  assert.equal(count('Freshwater'), 820);
+  assert.equal(count('Brackish'), 135);
+  assert.equal(count('Marine'), 78);
   const memberships = entries.reduce((sum, entry) => sum + entry.waterTypes.length, 0);
-  assert.equal(memberships, 998);
+  assert.equal(memberships, 1033);
   assert.ok(memberships > entries.length, 'Overlapping habitat assignments must not be summed as unique fish');
 });
 
 test('allocation combinations are explicit and expose the current marine-only coverage gap', () => {
   const count = value => entries.filter(entry => entry.water === value).length;
   assert.equal(count('Freshwater'), 731);
-  assert.equal(count('Brackish'), 10);
+  assert.equal(count('Brackish'), 11);
   assert.equal(count('Marine'), 0);
-  assert.equal(count('Freshwater, Brackish'), 39);
+  assert.equal(count('Freshwater, Brackish'), 46);
   assert.equal(count('Freshwater, Marine'), 0);
-  assert.equal(count('Brackish, Marine'), 34);
-  assert.equal(count('Freshwater, Brackish, Marine'), 37);
+  assert.equal(count('Brackish, Marine'), 35);
+  assert.equal(count('Freshwater, Brackish, Marine'), 43);
   assert.equal(entries.filter(entry => entry.waterTypes.includes('Marine') && !entry.waterTypes.includes('Brackish')).length, 0);
 });
 
