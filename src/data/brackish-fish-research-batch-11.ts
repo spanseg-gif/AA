@@ -135,27 +135,6 @@ export const BRACKISH_FISH_RESEARCH_BATCH_11: Record<string, Draft> = {
     ],
     appliedResearchNotes: applied('Favonigobius reichei', 'Maximum about 65 mm SL in southern African waters; some guides report about 8 cm.', 'Rare in KwaZulu-Natal estuaries; sandy/muddy shallows and mangrove/vegetated margins.', 'Recorded local salinity about 3–28‰; not a captive target.', 'Fine silt to muddy sand; exact burrowing and substrate depth unknown.', 'Natural prey composition and captive diet acceptance need research.', 'Small groups observed in some field accounts; captive social behaviour unknown.', 'No routine stocking recommendation due rarity and poor captive evidence.', 'Breeding and parental care unknown.', feeding('Species-specific prey composition unknown.', 'Provide suitable tiny benthic foods only after prey-size research; monitor intake.', 'No community recommendation until feeding and social requirements are known.'))
   }),
-  'hippichthys-heptagonus': profile('hippichthys-heptagonus', {
-    reviewedOn: '2026-12-28',
-    identification: 'Belly Pipefish — Hippichthys heptagonus Bleeker, 1849, family Syngnathidae; also called Madura Pipefish.',
-    adultSizeAndFootprint: 'Maximum recorded southern African size about 15 cm SL. It is elongated and needs structured habitat with room to manoeuvre; a validated aquarium minimum is unavailable.',
-    originAndHabitat: 'Indo-West Pacific species recorded in South African estuaries. Common in lower rivers, streams, mangrove estuaries and tidal creeks; shelters among Zostera capensis and Halodule uninervis.',
-    waterAndStability: 'Recorded estuary salinity range about 1–38‰. This is a field range only. Captive temperature, pH, GH, KH and TDS targets need species-specific confirmation.',
-    flowOxygenSubstrate: 'Uses submerged seagrass and other vegetation for shelter. A planted, calm-to-moderate flow environment is a habitat-based inference, not a validated captive recipe.',
-    socialBehaviour: 'Cryptic pipefish; captive social grouping and conspecific interactions are not sufficiently documented.',
-    dietAndHealth: 'Wild diet dominated by zooplankton, especially copepods and amphipods. Continuous access to suitably small live prey may be required; prepared-food acceptance is unverified.',
-    lifespanGrowthSourcing: 'Maximum about 15 cm SL. Captive lifespan, growth and sustainable captive-bred availability are not established.',
-    breeding: 'Male carries developing embryos in a brood pouch beneath the tail. Male maturity reported around 75–80 mm SL. Captive courtship, brood size and fry feeding remain unresolved.',
-    communitySuitability: { verdict: 'No', reason: 'Specialised live-prey feeding and delicate feeding access make routine community keeping unsuitable on current evidence.' },
-    southAfricaLegal: legalPending,
-    unresolved: ['Verify exact live-prey size range and continuous feeding needs.', 'Establish captive temperature and salinity schedule.', 'Determine minimum planted footprint and flow.', 'Verify prepared-food acceptance and long-term nutrition.', 'Research captive brood size, fry survival and first foods.', 'Confirm South African collection/import requirements.', 'No exact-identity licensed image cleared.'],
-    sources: [
-      { label: 'Biology and ecology of fishes in Southern African estuaries — Hippichthys heptagonus', url: 'https://file.iflora.cn/fastdfs/group3/M00/00/FC/wKhnrV3Hu4CAam97AYd3slpvUP0528.pdf#page=128' },
-      { label: 'FishBase Field Guide — Hippichthys heptagonus', url: 'https://www.fishbase.org/FieldGuide/FieldGuideSummary.php?GenusName=Hippichthys&SpeciesName=heptagonus&print=&sps=' },
-      { label: 'Fishes of Australia — Madura Pipefish', url: 'https://fishesofaustralia.net.au/home/species/1532' }
-    ],
-    appliedResearchNotes: applied('Hippichthys heptagonus', 'Maximum about 15 cm SL; male maturity reported around 75–80 mm SL.', 'Lower rivers, streams, mangrove estuaries and tidal creeks; shelters in seagrass beds.', 'Recorded field salinity about 1–38‰; captive targets unknown.', 'Vegetation and seagrass shelter are documented; exact aquarium footprint and flow unknown.', 'Wild diet dominated by copepods and amphipods.', 'Cryptic pipefish; captive social requirements unknown.', 'No routine community recommendation; specialised live-prey needs.', 'Male carries embryos in a brood pouch beneath the tail.', feeding('Copepods, amphipods and other appropriately sized zooplankton.', 'Offer small live prey among vegetation and verify repeated successful feeding.', 'Fast or aggressive tankmates may outcompete it; routine community stocking not recommended.'))
-  }),
   'oxyurichthys-ophthalmonema': profile('oxyurichthys-ophthalmonema', {
     reviewedOn: '2026-12-28',
     identification: 'Eyebrow Goby — Oxyurichthys ophthalmonema (Bleeker, 1857), family Gobiidae; also called Tentacle Goby.',
@@ -218,25 +197,4 @@ export const BRACKISH_FISH_RESEARCH_BATCH_11: Record<string, Draft> = {
     ],
     appliedResearchNotes: applied('Trypauchenopsis intermedia', 'South African literature reports about 11 cm SL; some databases give 9.5 cm TL.', 'Burrows in soft mud in lower open estuaries and mangroves; recorded from Maputo Bay to Mthatha River.', 'Field habitat record 0–28‰ and 16–27°C; not captive targets.', 'Specialised fine soft mud burrowing; recreating anaerobic conditions is unsafe without a validated protocol.', 'Diet and captive prey needs remain unknown.', 'Cryptic burrower; social behaviour unknown.', 'No; habitat and feeding requirements are too poorly established.', 'Detailed reproduction and parental care unknown.', feeding('Species-specific diet unknown; investigate benthic prey before any feeding recommendation.', 'Do not assume it accepts pellets or standard frozen foods.', 'No routine community recommendation; specialised burrowing and feeding requirements.'))
   }),
-  'hippichthys-spicifer': profile('hippichthys-spicifer', {
-    reviewedOn: '2026-12-28',
-    identification: 'Bellybarred Pipefish — Hippichthys spicifer (Rüppell, 1838), family Syngnathidae; also called Blue-spotted Pipefish.',
-    adultSizeAndFootprint: 'Maximum reported size about 175 mm SL in Fauna Africana and 18 cm TL in FishBase; measurement bases differ.',
-    originAndHabitat: 'Indo-Pacific species occurring in shallow coastal and estuarine waters, mangroves, tidal creeks and lower river reaches. Regional references include the east African coast.',
-    waterAndStability: 'Recorded across marine, brackish and freshwater environments. A FishBase summary lists pH 7.5–8.2 and hardness 20–30 dH, but these are database ranges and not validated captive targets.',
-    flowOxygenSubstrate: 'Uses shallow vegetated coastal and estuarine habitat. Captive vegetation, flow, substrate and oxygen needs are not established.',
-    socialBehaviour: 'Captive social grouping, conspecific behaviour and tankmate tolerance are unknown.',
-    dietAndHealth: 'Pipefish generally require small live prey; species-specific diet and prepared-food acceptance have not been confirmed for this record.',
-    lifespanGrowthSourcing: 'Maximum reported size around 175 mm SL. Captive lifespan, growth and sustainable captive-bred supply are unknown.',
-    breeding: 'Male carries eggs in a brood pouch beneath the tail. Brooding males are reported at about 9.8 cm SL; captive brood size and fry care remain unknown.',
-    communitySuitability: { verdict: 'No', reason: 'Specialised feeding and poor captive husbandry evidence make routine community keeping unsuitable.' },
-    southAfricaLegal: legalPending,
-    unresolved: ['Verify the South African distribution and whether local records refer to this species or a related pipefish.', 'Confirm exact prey types and prey size.', 'Establish captive water parameters and vegetation requirements.', 'Verify prepared-food acceptance and continuous feeding needs.', 'Research brood size, fry survival and first foods.', 'Verify legal sourcing.', 'No exact-identity licensed image cleared.'],
-    sources: [
-      { label: 'Fauna Africana — Hippichthys spicifer', url: 'https://faunafri.africamuseum.be/cloffa/table/taxon2/view?idtaxon%3Aint=7904' },
-      { label: 'FishBase Field Guide — Hippichthys spicifer', url: 'https://fishbase.org/FieldGuide/FieldGuideSummary.php?GenusName=Hippichthys&SpeciesName=spicifer&print=&sps=' },
-      { label: 'Whitfield (2023), Life cycles and challenges for fish species that breed in South African estuaries', url: 'https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/jfb.15618' }
-    ],
-    appliedResearchNotes: applied('Hippichthys spicifer', 'About 175 mm SL or 18 cm TL in references; measurement bases differ.', 'Shallow coastal and estuarine waters, mangroves, tidal creeks and lower rivers.', 'Marine, brackish and freshwater occurrence reported; captive schedule unknown.', 'Vegetated shallow habitat; exact aquarium layout and flow unknown.', 'Species-specific diet unresolved; small live prey may be necessary.', 'Captive social behaviour unknown.', 'No routine community recommendation; specialised feeding concerns.', 'Male carries eggs in a tail brood pouch.', feeding('Species-specific prey not verified; small live prey likely requires testing.', 'Offer suitably small live prey and verify repeated feeding before considering any captive care.', 'Fast or aggressive tankmates may outcompete it; not a routine community fish.'))
-  })
 };
