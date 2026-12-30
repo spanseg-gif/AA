@@ -278,6 +278,15 @@ const fosafJudgmentSource = {
   url: 'https://cer.org.za/virtual-library/judgments/high-courts/federation-of-south-african-fly-fisheries-v-minister-of-environmental-affairs-10-september-2021',
 };
 const northernCapeBandedTilapiaTradeNote = 'Additional Northern Cape trade rule — Section 44 requires a permit to buy or sell live Banded Tilapia (Tilapia sparrmanii), in addition to the section 43 possession, import, export and transport permit.';
+const westernCapeNatureConservationOrdinanceSource = {
+  label: 'Western Cape Nature and Environmental Conservation Ordinance 19 of 1974 — sections 50, 52, 57–58 and Schedule 1',
+  url: 'https://d7.westerncape.gov.za/eadp/sites/eadp.westerncape.gov.za/files/atoms/files/Nature_and_Environmental_Conservation_Ordinance_And_Regulations%2C_1974.pdf',
+};
+const westernCapeGeneralFishImportNotice = 'WESTERN CAPE — IMPORT: Section 58(a) of the Nature and Environmental Conservation Ordinance 19 of 1974 requires a permit before any live fish or fish spawn is imported into the Province. This is an import rule; it does not by itself prohibit ordinary home keeping of a lawfully held fish within the Province.';
+const westernCapeFreshwaterReleaseNotice = 'WESTERN CAPE — RELEASE: Section 50 requires a permit before placing or introducing live fish or aquatic growth into inland waters. Do not release aquarium fish or plants into rivers, dams, lakes, wetlands or other inland waters.';
+const westernCapeSchedule1FishIds = new Set(['amatolacypris-trevelyani', 'sandelia-capensis']);
+const westernCapeSchedule1Notice = 'WESTERN CAPE SCHEDULE 1 — ENDANGERED FISH: Section 52(a) requires a permit to catch or possess this fish. Sections 57(a) and 58(b) separately control buying, selling, importing, exporting or transporting it.';
+const westernCapeTradeFishNotice = 'WESTERN CAPE — RESTRICTED FISH TRADE AND TRANSPORT: Section 57(b) requires a permit to sell, buy or transport live carp, bluegill sunfish, trout, black bass or banded tilapia. This is not, by itself, a general home-possession ban.';
 const northernCapeNatureConservationActSource = {
   label: 'Northern Cape Nature Conservation Act 9 of 2009 — sections 41, 43–44, 55, 60, 72 and Schedules 5–6',
   url: 'https://media.lawlibrary.org.za/media/legislation/2656/source_file/ea991ff592566e7a/2009-9.pdf',
@@ -595,6 +604,10 @@ const registeredFishRecords: CanonicalCatalogueRecord[] = fishRegisterEntries.ma
   const minimumSizeNote = marineMinimumSizeNotes[entry.id] || '';
   const nationalCommonCarpNote = entry.id === 'cyprinus-carpio' ? nationalCommonCarpNembaNotice : '';
   const easternCapeFishActivityNote = entry.waterTypes.includes('Freshwater') ? easternCapeFishActivityNotice : '';
+  const westernCapeGeneralNote = westernCapeGeneralFishImportNotice;
+  const westernCapeReleaseNote = entry.waterTypes.includes('Freshwater') ? westernCapeFreshwaterReleaseNotice : '';
+  const westernCapeSchedule1Note = westernCapeSchedule1FishIds.has(entry.id) ? westernCapeSchedule1Notice : '';
+  const westernCapeTradeNote = /^(Cyprinus carpio|Lepomis macrochirus|Oncorhynchus mykiss|Salmo trutta|Salvelinus fontinalis|Micropterus(?:\\s|$)|Tilapia sparrmanii)$/i.test(entry.scientificName || '') ? westernCapeTradeFishNotice : '';
   const easternCapeSchedule1Note = easternCapeSchedule1Ids.has(entry.id) ? 'EASTERN CAPE SCHEDULE 1: This species is listed as an endangered wild animal. Section 103(a) requires a permit to catch or possess it; section 109(b) also requires a permit to import, export or transport it within the Province.' : '';
   const isHistoricalHypostomus = /^Hypostomus\b/i.test(entry.scientificName || '');
   const isHistoricalPseudorinelepis = /^Pseudorinelepis\b/i.test(entry.scientificName || '');
@@ -606,7 +619,7 @@ const registeredFishRecords: CanonicalCatalogueRecord[] = fishRegisterEntries.ma
       : isHistoricalJordanella
         ? 'HISTORICAL NEMBA NOTE — FLAGFISH: Jordanella floridae appeared in the 2016 prohibited freshwater-fish list. The 2020 NEMBA lists replaced and repealed the 2016 lists and do not include this species. Do not apply the old prohibition as a current national NEMBA rule; provincial rules still need checking.'
         : '';
-  const legalNoteText = [baseResearchProfile.southAfricaLegal, gautengLiveFishRulesNotice, freeStateFishRulesNotice, limpopoLiveAquaticBiotaNotice, northernCapeNote, nationalCommonCarpNote, historicalNembaNote, easternCapeFishActivityNote, easternCapeSchedule1Note, nationalVeterinaryImportNotice, freshwaterImportWhitelistNote, marineOrnamentalImportNote, brackishImportClassificationNote, marineScopeNote, minimumSizeNote].filter(Boolean).join(' ');
+  const legalNoteText = [baseResearchProfile.southAfricaLegal, gautengLiveFishRulesNotice, freeStateFishRulesNotice, limpopoLiveAquaticBiotaNotice, northernCapeNote, nationalCommonCarpNote, historicalNembaNote, easternCapeFishActivityNote, easternCapeSchedule1Note, westernCapeGeneralNote, westernCapeReleaseNote, westernCapeSchedule1Note, westernCapeTradeNote, nationalVeterinaryImportNotice, freshwaterImportWhitelistNote, marineOrnamentalImportNote, brackishImportClassificationNote, marineScopeNote, minimumSizeNote].filter(Boolean).join(' ');
   const legalSources = [
     ...baseResearchProfile.sources,
     ...(!baseResearchProfile.sources.some(source => source.url === dffeImportAuthorisationSource.url) ? [dffeImportAuthorisationSource] : []),
@@ -618,6 +631,7 @@ const registeredFishRecords: CanonicalCatalogueRecord[] = fishRegisterEntries.ma
     ...(!baseResearchProfile.sources.some(source => source.url === freeStateNatureConservationRegulationsSource.url) ? [freeStateNatureConservationRegulationsSource] : []),
     ...(!baseResearchProfile.sources.some(source => source.url === limpopoEnvironmentalManagementActSource.url) ? [limpopoEnvironmentalManagementActSource] : []),
     ...(!baseResearchProfile.sources.some(source => source.url === northernCapeNatureConservationActSource.url) ? [northernCapeNatureConservationActSource] : []),
+    ...(!baseResearchProfile.sources.some(source => source.url === westernCapeNatureConservationOrdinanceSource.url) ? [westernCapeNatureConservationOrdinanceSource] : []),
     ...(entry.id === 'cyprinus-carpio' && !baseResearchProfile.sources.some(source => source.url === nembaAlienAndInvasiveSpeciesListSource.url) ? [nembaAlienAndInvasiveSpeciesListSource] : []),
     ...(historicalNembaNote && !baseResearchProfile.sources.some(source => source.url === nembaAlienAndInvasiveSpeciesListSource.url) ? [nembaAlienAndInvasiveSpeciesListSource] : []),
     ...(historicalNembaNote && !baseResearchProfile.sources.some(source => source.url === sanbiAlienTaxaDatasetSource.url) ? [sanbiAlienTaxaDatasetSource] : []),
