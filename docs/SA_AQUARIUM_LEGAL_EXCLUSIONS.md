@@ -1706,6 +1706,24 @@ Sources:
 - Nelson Mandela Bay approved 2025/26 Integrated Development Plan, Edition IV, table 3.4: https://nmbm.co.za/DataRepository/Documents/approved-2025-26-idp-edition-4-with-annexures_p6UdK.pdf.
 - Nelson Mandela Bay Municipal Health By-law schedule of offences, section 7(1): https://www.nelsonmandelabay.gov.za/datarepository/documents/kha3H_Municipal%20Health%20By-Law%20part%20A%20FINE%20SCHEDULES.pdf.
 
+
+### Kouga Local Municipality
+
+Kouga's official by-law register lists the **Prevention of Public Nuisances and Keeping of Animals By-law** as gazetted on 28 February 2007 in Eastern Cape Provincial Gazette 1678. The full operative 2007 text and any amendments have not yet been reviewed for aquarium-fish classification.
+
+A revised animal-keeping by-law was considered by Council in 2024. The Council report states that it would only take effect after publication in the Provincial Gazette. The Municipality's 2025/26 Council action sheet still records the revision as with the Legal Department and proceeding to public participation. The current document-library copy is expressly marked **DRAFT**, with no Council approval date, resolution number, Gazette number or Gazette date recorded. The July 2025 public notice is a request for comments, not proof of promulgation.
+
+The draft's definition of “animal” does not expressly name fish. Its “pet” definition in the copy reviewed is internally inconsistent, and section 4 would require written permission for animals/exotic pets excluding household pets. Because this is a draft, those provisions cannot be treated as the operative rule or used to infer the current treatment of aquarium fish.
+
+**Kouga home aquarium fish: NOT CHECKED YET.** Obtain the current gazetted 2007 by-law text, confirm whether a replacement by-law has since been published in the Provincial Gazette, and obtain written municipal interpretation of fish classification before assigning a home-keeping status.
+
+Sources:
+- Kouga official by-law register in the municipal IDP, listing the 2007 animal-keeping by-law and Gazette 1678: https://www.kouga.co.za/download/6107.
+- Kouga Ordinary Council meeting report, 28 June 2024, item 24/06/CSS1: https://www.kouga.gov.za/download/5806.
+- Kouga Ordinary Council agenda/action sheet, 30 April 2025: https://www.kouga.gov.za/download/6249.
+- Kouga official website copy of Keeping of Animals By-law, 2025, expressly marked DRAFT: https://www.kouga.gov.za/download/6410.
+- Kouga Keeping of Animals By-Law Notice 140/2025, public participation notice: https://www.kouga.gov.za/notice/keeping-of-animals-by-law-notice-140-2025.
+
 ### Municipal audit control
 
 These findings are municipal-level screening results only. They do not override national or provincial species restrictions. Keep each municipal home-keeping status **NOT CHECKED YET** until the ambiguity or missing primary by-law is resolved. In particular, do not convert the existence of a general animal by-law into a claim that all aquarium fish are prohibited or permit-required.
