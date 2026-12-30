@@ -55,3 +55,12 @@ Do not add a candidate first and check legal restrictions later. Each section re
 - *Tetralia nigrolineata* is coral-associated; hard coral host taxa remain excluded under Annexure 9 and are not included in this batch.
 - Full profile research, exact captive husbandry, image-rights checks and live rendering validation remain outstanding. All 15 are research-only.
 - Detail and source record: `research/catalogue/invertebrates/marine-crustacean-batch-63.md`.
+
+## Marine mollusc intake — Batch 64 — 30 December 2026
+
+- Added six new unique gastropod research candidates: *Turbo fluctuosus*, *Astraea tecta*, *Tectus fenestratus*, *Trochus histrio*, *Turbo castanea* and *Cerithium litteratum*.
+- Each scientific name was checked against the current candidate source before insertion; no duplicate scientific-name record was found.
+- Pre-add screening compared the accepted names and recorded aliases against the AA exclusion register, MLRA Annexure 9, NEMBA 2020 List 10, Marine TOPS Notice 476/2017 and CITES Appendices valid from 5 March 2026. No exact prohibited/listed taxon or applicable higher-taxon match was identified. Giant clams, abalone and Queen Conch remain excluded and were not added.
+- Marine mollusc possession/keeping remains **NOT CHECKED YET** pending written DFFE clarification of MLRA Regulation 55(1). Collection requires a permit; import, domestic trade, provincial transport and municipal rules remain separate checks.
+- All six remain research-only. Species-specific adult size, feeding and complete husbandry profiles, image rights and live rendering are not yet cleared.
+- Detailed record: `research/catalogue/invertebrates/marine-mollusc-batch-64.md`.
