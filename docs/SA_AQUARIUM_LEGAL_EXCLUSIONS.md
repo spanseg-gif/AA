@@ -1991,3 +1991,13 @@ Sources:
 - MLRA Regulation 55(1) permit hold remains. Home keeping/possession is **NOT CHECKED YET** pending written DFFE clarification. Collection, import, domestic trade and provincial/municipal movement remain separate checks.
 - Aquarium references describe a nocturnal algae grazer from rocky intertidal habitats, with reported maximum shell length around 4 cm. Aquarium minimum-volume guidance varies, so no fixed minimum is published. Secure lid, adequate algae/biofilm, supplemental marine algae food if needed and stable marine water chemistry are cautions; captive breeding is not established as routine.
 - Research-only; no image or stocking approval was assigned. Full report: `research/catalogue/invertebrates/marine-mollusc-batch-73.md`.
+
+
+
+## Marine mollusc intake — Batch 75 — 30 December 2026
+
+- Added one marine gastropod research candidate: Maculated Top Shell (*Trochus maculatus*), canonical ID `za-marine-trochus-maculatus`. Accepted name and recorded synonyms (*Tectus maculatus*, *Trochus verrucosus*, *Trochus smaragdus*, *Polydonta gibberula* and *Trochus grandinatus*) were checked against the current research-candidate source and canonical aquarium catalogue before insertion. No accepted-name or alias collision was found.
+- Taxonomy, tropical Indo-West Pacific distribution, rocky-shore/reef habitat and reported size were checked against GBIF, WoRMS and SeaLifeBase. Aquarium sources describe herbivorous grazing on algae and diatoms; no fixed minimum aquarium volume or feeding frequency was invented.
+- Pre-add legal screen checked the AA exclusion register, NEMBA 2020 List 10, MLRA Regulations Annexure 9, Marine TOPS Notice 476/2017 and CITES Appendices valid from 5 March 2026. No exact accepted-name/synonym match or applicable Trochidae/*Trochus* higher-taxon match was identified in the schedules reviewed. Annexure 9 names specified prohibited groups including Order Scleractinia, *Tridacna* spp., *Haliotis midae*, Palinuridae and Syngnathidae; it does not list Trochidae. SeaLifeBase records CITES status **Not Evaluated**; do not call this CITES-cleared.
+- MLRA Regulation 55(1) permit hold remains. Home keeping/possession is **NOT CHECKED YET** pending written DFFE clarification for imported, retailer-sourced and captive-bred specimens. Collection, import, domestic trade, provincial/municipal movement remain separate checks.
+- Research-only; no image, stocking approval, fixed minimum volume or guaranteed reef-safety claim was assigned. Full report: `research/catalogue/invertebrates/marine-mollusc-batch-75.md`.
