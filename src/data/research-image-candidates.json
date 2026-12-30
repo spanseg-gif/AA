@@ -3301,5 +3301,14 @@
     "imageStatus": "needs_review",
     "imageReviewedAt": "2026-12-30",
     "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Conomurex luhuanus. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "za-marine-nerita-polita": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/779512026/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/422634942",
+    "imageCredit": "(c) Jens, some rights reserved (CC BY)",
+    "imageLicense": "CC BY (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-30",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Nerita polita. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
   }
 }
