@@ -1,5 +1,7 @@
 # South African aquarium legal exclusions
 
+**Current scope boundary:** This legal audit covers aquarium fish, aquarium invertebrates and aquarium plants only. Amphibians (including axolotls), spiders and other non-aquarium organisms are out of scope. Any amphibian material retained below is historical carry-over only; it must not be used as active catalogue guidance, legal clearance or current research allocation.
+
 Last reviewed: 30 December 2026
 
 This register records organisms excluded from the **active Aquarium Adventures catalogue** after screening against the official South African national schedules checked for this review. It is an implementation record, not a legal opinion. Provincial and municipal rules, permit conditions, CITES requirements and future Gazette amendments may add restrictions.
@@ -547,7 +549,7 @@ The eThekwini Municipality’s official by-law register places the Animals By-la
 
 Sources: eThekwini official by-law register (Animals By-law 2022 listed under Draft By-laws): https://durban.gov.za/public_html/index.php/page/by-laws; Municipal Public Health By-law 2022, Provincial Gazette 2572, 20 July 2023: https://www.durban.gov.za/uploads/0000/6/2025/08/08/public-health-by-law-final-april-2022-for-pp.pdf.
 
-The City of Ekurhuleni’s Public Health By-laws and Police Services By-laws contain controls for animal keeping and certain wild or dangerous animals. The City’s Keeping Livestock policy defines “wild animal” as excluding fish. The reviewed municipal texts do not establish a blanket ban on ordinary aquarium fish in Germiston, so no such ban has been inferred. Aquatic amphibians are included in the legal-audit scope. The axolotl (*Ambystoma mexicanum*) is specifically retained as an audit candidate and must not be excluded merely because a permit may be required. No axolotl record was found in the current repository catalogue search, so this is not a claim that it has already been added to the active catalogue.
+The City of Ekurhuleni’s Public Health By-laws and Police Services By-laws contain controls for animal keeping and certain wild or dangerous animals. The City’s Keeping Livestock policy defines “wild animal” as excluding fish. The reviewed municipal texts do not establish a blanket ban on ordinary aquarium fish in Germiston, so no such ban has been inferred. Amphibians are outside Aquarium Adventures’ current aquarium-only audit scope. The axolotl material below is retained solely as historical carry-over; it is not an active candidate, app guidance, legal clearance or part of the current audit.
 
 - The 2020 NEMBA Alien and Invasive Species List 6 (invasive amphibians) does not name *Ambystoma mexicanum*. It does list other amphibian taxa, including Dendrobatidae species as Category 2 and *Pelophylax* species and *Triturus carnifex* as Category 1b. Those are separate taxa and must not be confused with the axolotl.
 - DFFE confirms that the 2023 revised terrestrial/freshwater TOPS list was withdrawn and that the 2007 TOPS framework remained in effect. DFFE parliamentary material states that the operative national TOPS list did not include non-indigenous species; this supports no national TOPS possession prohibition being identified for the axolotl in the sources checked, but does not resolve provincial laws.
