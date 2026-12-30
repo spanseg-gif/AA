@@ -2079,3 +2079,10 @@ Catalogue entries 151–180 have undergone an initial Feeding evidence inventory
 - Rechecked Free State Nature Conservation Regulations regulation 12. The provision was replaced by PN 61 of 4 April 1996 and points to the Department of Agriculture Directorate of Plant and Quality Control's “Consolidated List for Freshwater Fish”. That exact referenced list was not located.
 - The 2014 NEMBA List 7 prohibited freshwater-fish schedule and the 2020 NEMBA List 7 invasive freshwater-species schedule are not proven to be the exact external list referenced by Free State regulation 12. Do not substitute either list or infer that the provincial reference was automatically amended/repealed.
 - App decision remains unchanged: Free State home keeping is **NOT CHECKED YET** against regulation 12 for each fish; section 28 import, live-sale and release permit rules remain separately displayed. Existing Ekurhuleni and Free State cautions are already applied in the application and covered by regression tests.
+
+
+## Current terrestrial/freshwater TOPS status verified — 30 December 2026
+
+- Checked the DFFE's official explanation of the 2023 TOPS withdrawal. Government Notice 3238 in Gazette 48349 withdrew the February 2023 revised terrestrial/freshwater TOPS Regulations and species list on 31 March 2023, before their stated 1 April 2023 commencement.
+- DFFE confirms the 2007 TOPS Regulations remain in effect. The existing Bluefin notho / Rainbow Killifish (*Nothobranchius rachovii*) exclusion based on the 2007 protected-species list is therefore retained. Do not treat the withdrawn 2023 list as the current replacement.
+- This does not change the separate 2017 marine TOPS schedule or NEMBA invasive-species schedules.
