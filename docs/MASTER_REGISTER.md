@@ -2236,3 +2236,11 @@ Catalogue entries 151–180 have undergone an initial Feeding evidence inventory
 - No species were added or removed. No prohibited-list screening batch was run because this is a legal-note correction only.
 - Change is in PR to be opened from branch audit/tshwane-aquarium-status-2026-12-30. Tests, merge, deployment and live verification remain pending.
 - Sources: https://www.tshwane.gov.za/?page_id=7469; https://www.tshwane.gov.za/wp-admin/admin-ajax.php?wpfd_category_id=66&wpfd_file_id=40973; https://www.saflii.org/za/gaz/ZAGPPrGaz/2018/251.pdf.
+
+
+## Johannesburg and eThekwini municipal fish notices applied — 30 December 2026
+
+- Applied the existing Johannesburg Public Health By-law interpretation hold (fish are not expressly named in the pet definition; wild-animal scope is unresolved) to fish legal profiles.
+- Applied the eThekwini status hold: the Animals By-law 2022 remains listed under Draft By-laws on the official municipal register; do not treat it as enacted law. The approved Public Health By-law did not establish a fish-specific home-aquarium permit or blanket ban in the provisions checked.
+- Added the municipal source links to freshwater, brackish and marine fish legal profiles and added regression assertions. The legal exclusion register already contained the underlying Johannesburg and eThekwini research; no unsupported clearance was introduced.
+- This is a profile legal-note correction only. No fish species were added or removed. Automated tests, merge, deployment and live verification remain pending.
