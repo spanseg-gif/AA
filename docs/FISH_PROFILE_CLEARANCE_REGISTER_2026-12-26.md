@@ -1350,7 +1350,7 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Sleepy Goby** — *Psammogobius biocellatus* · Gobies · Freshwater, Brackish, Marine · `psammogobius-biocellatus`
 - **Banded Lampeye** — *Aplocheilichthys spilauchen* · Killifish · Brackish · `aplocheilichthys-spilauchen`
 - **Beady Pipefish** — *Hippichthys penicillus* · Pipefish and seahorses · Freshwater, Brackish, Marine · `hippichthys-penicillus`
-- **Smallmouth Hardyhead** — *Atherinosoma microstoma* · Hardyheads and silversides · Brackish, Marine · `atherinosoma-microstoma`
+- **Smallmouth Hardyhead** — *Atherinosoma microstoma* · Hardyheads and silversides · Freshwater, Brackish, Marine · `atherinosoma-microstoma`
 - **Black Bream** — *Acanthopagrus butcheri* · Seabreams · Brackish, Marine · `acanthopagrus-butcheri`
 - **Pacific Blue-eye** — *Pseudomugil signifer* · Other freshwater fish · Freshwater, Brackish, Marine · `pseudomugil-signifer`
 - **Ocellated River Goby** — *Awaous ocellaris* · Gobies · Freshwater, Brackish, Marine · `awaous-ocellaris`
