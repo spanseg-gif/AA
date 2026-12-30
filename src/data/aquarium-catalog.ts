@@ -236,11 +236,11 @@ const fishRegisterEntries = canonicalFishRegister.split(/\r?\n/).flatMap(line =>
 // are not part of the active catalogue and must never be parsed as live entries.
 const fishRegisterUniqueIdCount = new Set(fishRegisterEntries.map(entry => entry.id)).size;
 const fishRegisterUniqueNameCount = new Set(fishRegisterEntries.map(entry => entry.commonName)).size;
-if (fishRegisterEntries.length !== 886
-  || fishRegisterUniqueIdCount !== 886
-  || fishRegisterUniqueNameCount !== 886) {
+if (fishRegisterEntries.length !== 897
+  || fishRegisterUniqueIdCount !== 897
+  || fishRegisterUniqueNameCount !== 897) {
   throw new Error(
-    'Fish register inventory failed validation: expected 886 unique canonical fish listings and common names; received '
+    'Fish register inventory failed validation: expected 897 unique canonical fish listings and common names; received '
     + fishRegisterEntries.length + ' entries, ' + fishRegisterUniqueIdCount
     + ' unique IDs and ' + fishRegisterUniqueNameCount + ' unique common names.'
   );
@@ -249,7 +249,7 @@ if (fishRegisterEntries.length !== 886
 // The GitHub fish register is the authoritative publication inventory.
 // Source records contribute only their already-recorded image/alias metadata;
 // identity, group and water-type placement are taken from the register.
-const northernCapeLiveFishPermitNotice = 'NORTHERN CAPE — LIVE FISH POSSESSION: Section 43(1) of the Northern Cape Nature Conservation Act 9 of 2009 says a permit is needed to possess live fish or spawn, and to import, export or transport live fish in the Province, unless the exact fish is listed in Schedule 6. Of the 886 active AA fish records, only Common Carp (*Cyprinus carpio*) matches the Schedule 6 fish list; its separate invasive-species prohibition is shown on its own profile. On the wording of section 43, a permit is therefore required for other live fish. Schedule 5 separately calls domesticated ornamental koi and most exotic aquarium fish “pet species”, but section 43 does not expressly give those pets an exemption. The overlap needs written confirmation from the Northern Cape conservation authority; do not assume the pet listing cancels section 43. Section 41 separately requires a permit before releasing live fish into an aquatic system, except for immediate return of an indigenous fish to the same system. Section 44 adds buying/selling permit controls for live carp, bluegill, trout, black bass and banded tilapia.';
+const northernCapeLiveFishPermitNotice = 'NORTHERN CAPE — LIVE FISH POSSESSION: Section 43(1) of the Northern Cape Nature Conservation Act 9 of 2009 says a permit is needed to possess live fish or spawn, and to import, export or transport live fish in the Province, unless the exact fish is listed in Schedule 6. Among the active AA fish records, only Common Carp (*Cyprinus carpio*) matches the Schedule 6 fish list; its separate invasive-species prohibition is shown on its own profile. On the wording of section 43, a permit is therefore required for other live fish. Schedule 5 separately calls domesticated ornamental koi and most exotic aquarium fish “pet species”, but section 43 does not expressly give those pets an exemption. The overlap needs written confirmation from the Northern Cape conservation authority; do not assume the pet listing cancels section 43. Section 41 separately requires a permit before releasing live fish into an aquatic system, except for immediate return of an indigenous fish to the same system. Section 44 adds buying/selling permit controls for live carp, bluegill, trout, black bass and banded tilapia.';
 const northernCapeSchedule1FishIds = new Set(['galaxias-zebratus', 'sandelia-bainsii', 'sandelia-capensis']);
 const northernCapeSchedule3FishIds = new Set(['clinus-superciliosus', 'pseudocrenilabrus-philander', 'tilapia-sparrmanii']);
 const northernCapeCommonCarpNotice = 'NORTHERN CAPE — COMMON CARP: NO ordinary home possession for common carp. Cyprinus carpio is listed as an invasive species in Schedule 6. Section 43(2) only removes the section 43 permit rule for Schedule 6 fish; it does not make them lawful to keep. Section 55 separately prohibits possession, import, export, transport and trade in invasive species, and prohibits breeding or keeping invasive animal specimens. Schedule 5 lists domesticated ornamental koi as a pet species, but the Act does not expressly say that this pet listing overrides section 55. Koi home-keeping status is NOT YET CHECKED; obtain written Northern Cape guidance before possession, purchase or movement. Section 72(2) allows written exemptions only for research or nature conservators.';
