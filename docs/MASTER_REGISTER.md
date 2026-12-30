@@ -2142,3 +2142,12 @@ Catalogue entries 151–180 have undergone an initial Feeding evidence inventory
 - Buffalo City source-status correction: official by-law index entry 10 lists Aquarium By-law PN 93/2000 (3 April 2000), Greater East London, with a tick meaning “Copy available”; it does not carry the index's separate old-by-law-review dot. The actual by-law text and subsequent amendments/repeal/current application have not yet been inspected. Keep home-keeping status NOT CHECKED YET. Obtain the actual PN 93/2000 copy from the Municipality and verify it against the Gazette. Evidence recorded in docs/SA_AQUARIUM_LEGAL_EXCLUSIONS.md.
 
 - Buffalo City follow-up: official document folder lists a Municipal Health By-Law dated 31 July 2023, but its PDF could not be accessed for review. The 2010 Environmental Health By-law has sections 19, 24 and 86 relevant to animal keeping and repeal; section 86 may affect PN 93/2000, but its application cannot be determined without both texts. Buffalo City fish/aquarium home status remains NOT CHECKED YET. Obtain PN 93/2000 and the complete 2023 Municipal Health By-Law, check amendments/repeal, and interpret whether aquarium fish are covered. Full analysis in docs/SA_AQUARIUM_LEGAL_EXCLUSIONS.md.
+
+## Marine crustacean research batch 02 — 30 December 2026
+
+- Added ten new research-only marine crustacean entries after screening accepted names and aliases against NEMBA List 10, MLRA Annexure 9, Marine TOPS Notice 476/2017 and current CITES Appendices.
+- Batch contains three hermit crabs, four other crabs, two pistol shrimp and one mantis shrimp. No exact prohibited-list or current CITES match was found for these ten names.
+- Applied species-specific research notes and caveats to the individual catalogue entries, including shell needs, anemone-host dependence, conditional reef compatibility, goby-symbiosis limits and the predatory nature of the peacock mantis shrimp.
+- Home keeping remains NOT CHECKED YET for all ten pending DFFE clarification of MLRA Regulation 55(1) for marine invertebrates.
+- Full notes and screening: research/catalogue/marine-crustaceans-batch-02.md; queue: research/catalogue/marine-crustaceans-queue.md.
+- Continue the full marine crustacean inventory audit; this batch does not exhaust the category.
