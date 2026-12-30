@@ -324,6 +324,18 @@ The North West Nature Conservation Ordinance 12 of 1983 has the same Schedule 10
 
 ## Municipal rules and unresolved provincial work
 
+## City of Tshwane municipal aquarium-keeping review — 30 December 2026
+
+The City of Tshwane Health By-laws Relating to the Keeping of Animals, Birds and Poultry (LAN 1539, 4 October 2017) were checked against private aquarium keeping.
+
+- Section 1 defines “animal” as cattle, sheep, goats, horses, mules, donkeys, pigs, rabbits, cats and dogs. Fish are not included in that list.
+- The by-law defines “pet” as a domestic or other animal that may lawfully be kept, and includes any bird. Fish are not expressly named in this definition.
+- Sections 2–3 set the general application of the by-law. Section 3(3) excludes several premises requirements from residential premises; section 5 deals with the defined animals, poultry and birds, not aquarium fish.
+- No fish-specific private-home aquarium permit or blanket ban was identified in this by-law. However, because the “pet” definition includes other animals that may lawfully be kept, the by-law does not conclusively settle whether aquarium fish are covered as pets. Mark Tshwane municipal home keeping **NOT YET CHECKED** pending written municipal interpretation; do not infer either a ban or automatic permission.
+- This is a Tshwane-only finding. It does not apply to Ekurhuleni, Johannesburg or other Gauteng municipalities. National and provincial species restrictions still apply.
+
+Source: City of Tshwane Health By-laws Relating to the Keeping of Animals, Birds and Poultry, LAN 1539, 4 October 2017, sections 1–3 and 5: https://www.tshwane.gov.za/wp-admin/admin-ajax.php?wpfd_category_id=66&wpfd_file_id=40973.
+
 The City of Ekurhuleni’s Public Health By-laws and Police Services By-laws contain controls for animal keeping and certain wild or dangerous animals. The City’s Keeping Livestock policy defines “wild animal” as excluding fish. The reviewed municipal texts do not establish a blanket ban on ordinary aquarium fish in Germiston, so no such ban has been inferred. Aquatic amphibians are included in the legal-audit scope. The axolotl (*Ambystoma mexicanum*) is specifically retained as an audit candidate and must not be excluded merely because a permit may be required. No axolotl record was found in the current repository catalogue search, so this is not a claim that it has already been added to the active catalogue.
 
 - The 2020 NEMBA Alien and Invasive Species List 6 (invasive amphibians) does not name *Ambystoma mexicanum*. It does list other amphibian taxa, including Dendrobatidae species as Category 2 and *Pelophylax* species and *Triturus carnifex* as Category 1b. Those are separate taxa and must not be confused with the axolotl.
