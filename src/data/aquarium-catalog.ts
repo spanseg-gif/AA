@@ -266,7 +266,7 @@ const gautengNatureConservationOrdinanceSource = {
   label: 'Gauteng Nature Conservation Ordinance 12 of 1983 — sections 79–83',
   url: 'https://laws.ewt.org.za/wp-content/uploads/2023/10/Gauteng_Nature_Conservation_Ordinance_12-of-1983.pdf',
 };
-const limpopoLiveAquaticBiotaNotice = 'LIMPOPO — Home keeping: section 57(1)(c) does not list simple possession as a restricted activity. Buying, selling, donating, receiving, importing or moving live aquatic biota in the province requires a permit unless the exact species is covered by a current MEC Gazette exemption. That exemption has not yet been confirmed for this fish; check with the Limpopo authority before buying or moving it. Releasing live aquatic biota into an aquatic system also requires a permit unless it is returned alive to the same system where it was caught.';
+const limpopoLiveAquaticBiotaNotice = 'LIMPOPO — Home keeping: section 57(1)(c) does not list simple possession as a restricted activity. It applies to live aquatic biota, including fish, invertebrates and aquatic plants: importing, conveying within the Province, buying, selling, donating or receiving as a gift requires a permit unless the exact species is on the MEC Gazette exemption list. That list has not been located, so transaction and movement status is NOT YET CHECKED; do not assume an aquarium species is exempt. Section 57(2) also controls carrying live aquatic biota through the Province. Section 57(1)(b) requires a permit to release live aquatic biota into an aquatic system, except for returning it alive to the same system where it was caught. Section 57(1)(d) separately controls possession, cultivation, sale, purchase, donation, receipt as a gift, import, conveyance and placement in water of aquatic growths listed in Schedule 9. Section 57(1)(a) requires a permit to establish or operate an aquaculture process; managed breeding or production may fall within the Act’s broad definition, so obtain provincial guidance before breeding or producing aquatic biota.';
 const limpopoEnvironmentalManagementActSource = {
   label: 'Limpopo Environmental Management Act 7 of 2003 — section 57',
   url: 'https://media.lawlibrary.org.za/media/legislation/3004/source_file/dd415d28d0aa360b/2003-7.pdf',
@@ -680,7 +680,7 @@ const foodRecords: CanonicalCatalogueRecord[] = SOURCE_FOOD_PRODUCTS.map(record 
     imageSourceUrl: record.imageSourceUrl,
     evidenceUrl: record.evidenceUrl,
     status: 'product-reference',
-    sourceRecord: record,
+    sourceRecord: { ...record, southAfricaRegulatoryReview: [record.southAfricaRegulatoryReview, limpopoLiveAquaticBiotaNotice].filter(Boolean).join(' ') },
   };
 });
 
