@@ -345,13 +345,16 @@ function candidateReferenceLabel(reference: string) {
 
 const getHomeKeepingLegalSummary = (value?: string) => {
   const legal = (value || '').toLowerCase();
-  if (/\b(no ordinary home[- ]possession|home keeping:\s*no|home[- ]keeping\s*[:=]\s*no|must not be kept|not allowed to keep)\b/.test(legal)) {
-    return 'NO — You cannot keep this at home.';
+  // Keep the app focused on the single question: may this be kept at home?
+  // Import, buying, selling, transport, collection and release are separate.
+  if (/\b(no ordinary home[- ]possession|home keeping:\s*no|home[- ]keeping\s*[:=]\s*no|must not be kept|not allowed to keep|home possession.{0,50}(?:prohibited|not allowed)|prohibited.{0,50}(?:home possession|keeping at home|private possession))\b/.test(legal)) {
+    return 'No';
   }
-  if (/\b(possession permit required|permit required to (?:keep|possess)|permit needed to (?:keep|possess)|requires? a permit to (?:keep|possess))\b/.test(legal)) {
-    return 'PERMIT NEEDED — You need a permit to keep this at home.';
+  if (/\b(home keeping|home possession|keep in any aquarium).{0,120}(?:permit needed|permit required|requires? a permit|without a permit)|(?:permit needed|required)\s+(?:to keep|for home keeping|for home possession)|requires? a permit to (?:keep|possess)|permit to possess any live fish|permit required for ordinary home possession)\b/.test(legal)) {
+    return 'Need a permit';
   }
-  return '';
+  // Default to Yes where no home-keeping prohibition or permit rule is identified.
+  return 'Yes';
 };
 
 function CandidateResearchCard({ candidate, compact = false, onOpen }: { candidate: (typeof CATALOGUE_RESEARCH_CANDIDATES)[number]; compact?: boolean; onOpen?: () => void }) {
@@ -943,7 +946,7 @@ function App() {
                                  <p>{plant.summary}</p>
                                  <small><b>Growth form:</b> {plant.care.growthForm} · <b>Placement:</b> {plant.care.placement}</small>
                                  <small><b>Evidence:</b> {plant.evidenceLevel}.</small>
-                                 {selectedOrganism?.kind === 'plant' && selectedOrganism.id === plant.id && <section className="organism-requirements"><h4>Plant care requirements</h4><p>These are the recorded care details for this plant. Unrecorded requirements are identified rather than guessed.</p><div className="organism-requirement-list">{[['Growth form',plant.care.growthForm],['Aquarium placement',plant.care.placement],['Growth rate',plant.care.growthRate],['Lighting',plant.care.lightDemand],['CO₂ requirement',plant.care.co2Demand],['Typical height',plant.care.typicalHeight],['Planting or attachment',plant.care.plantingOrAttachment],['Propagation',plant.care.propagation],['Care notes',plant.care.notes.join(' ')],].map(([label,value])=><div className="organism-requirement-row" key={label}><strong>{label}</strong><span>{value || 'Not yet verified — no confirmed requirement recorded.'}</span></div>)}</div></section>}
+                                 {selectedOrganism?.kind === 'plant' && selectedOrganism.id === plant.id && <section className="organism-requirements"><h4>Plant care requirements</h4><p>These are the recorded care details for this plant. Unrecorded requirements are identified rather than guessed.</p><div className="organism-requirement-list">{[['Growth form',plant.care.growthForm],['Aquarium placement',plant.care.placement],['Growth rate',plant.care.growthRate],['Lighting',plant.care.lightDemand],['CO₂ requirement',plant.care.co2Demand],['Typical height',plant.care.typicalHeight],['Planting or attachment',plant.care.plantingOrAttachment],['Propagation',plant.care.propagation],['Care notes',plant.care.notes.join(' ')],['Can you keep it at home?',getHomeKeepingLegalSummary(plant.southAfricaRegulatoryReview)],].map(([label,value])=><div className="organism-requirement-row" key={label}><strong>{label}</strong><span>{value || 'Not yet verified — no confirmed requirement recorded.'}</span></div>)}</div></section>}
                                </article>
                              ))}
                            </div>
@@ -963,7 +966,7 @@ function App() {
                                  <h3>{record.commonName}</h3>
                                  <details className="fish-dossier-details"><summary>Research and identification</summary>{record.scientificName && <p><strong>Scientific name:</strong> <em>{record.scientificName}</em></p>}</details>
                                  <p>{record.summary}</p>
-                                 {(() => { const plant = record.sourceRecord as any; const care = plant?.care; return care ? <><small><b>Growth form:</b> {care.growthForm} · <b>Placement:</b> {care.placement}</small><small><b>Evidence:</b> {plant.evidenceLevel || 'Not yet rated'}.</small><section className="organism-requirements"><h4>Marine plant care requirements</h4><p>These are the recorded care details for this entry. Unverified requirements are not guessed.</p><div className="organism-requirement-list">{[['Growth form',care.growthForm],['Aquarium placement',care.placement],['Growth rate',care.growthRate],['Lighting',care.lightDemand],['CO₂ requirement',care.co2Demand],['Typical height',care.typicalHeight],['Planting or attachment',care.plantingOrAttachment],['Propagation',care.propagation],['Care notes',(care.notes || []).join(' ')],].map(([label,value])=><div className="organism-requirement-row" key={label}><strong>{label}</strong><span>{value || 'Not yet verified — no confirmed requirement recorded.'}</span></div>)}</div></section></> : <><small>Detailed species-specific care research is still required.</small></>; })()}
+                                 {(() => { const plant = record.sourceRecord as any; const care = plant?.care; return care ? <><small><b>Growth form:</b> {care.growthForm} · <b>Placement:</b> {care.placement}</small><small><b>Evidence:</b> {plant.evidenceLevel || 'Not yet rated'}.</small><section className="organism-requirements"><h4>Marine plant care requirements</h4><p>These are the recorded care details for this entry. Unverified requirements are not guessed.</p><div className="organism-requirement-list">{[['Growth form',care.growthForm],['Aquarium placement',care.placement],['Growth rate',care.growthRate],['Lighting',care.lightDemand],['CO₂ requirement',care.co2Demand],['Typical height',care.typicalHeight],['Planting or attachment',care.plantingOrAttachment],['Propagation',care.propagation],['Care notes',(care.notes || []).join(' ')],['Can you keep it at home?',getHomeKeepingLegalSummary(plant.southAfricaRegulatoryReview)],].map(([label,value])=><div className="organism-requirement-row" key={label}><strong>{label}</strong><span>{value || 'Not yet verified — no confirmed requirement recorded.'}</span></div>)}</div></section></> : <><small>Detailed species-specific care research is still required.</small></>; })()}
                                </article>
                              ))}
                            </div>
@@ -1019,7 +1022,7 @@ function App() {
                                           8: [['Community suitability — ' + profile.communitySuitability.verdict, profile.communitySuitability.reason]],
                                           9: [['Breeding and reproduction', profile.breeding]],
                                           10: categoryNumber === 10 && legacyHealthText ? [['Health, handling and husbandry cautions', legacyHealthText]] : [],
-                                          11: getHomeKeepingLegalSummary(profile.southAfricaLegal) ? [['Can I keep it at home?', homeKeepingLegalSummary(profile.southAfricaLegal)]] : [],
+                                          11: [['Can I keep it at home?', getHomeKeepingLegalSummary(profile.southAfricaLegal)]],
                                           12: []
                                         };
                                         const researchCategoryForLabel = (rawLabel: string, fallbackSection: string) => {
@@ -1039,7 +1042,7 @@ function App() {
                                           const fallback = Number((fallbackSection.match(/^\d+/) || ['0'])[0]);
                                           return fallback;
                                         };
-                                        const notes = (profile.appliedResearchNotes || []).flatMap(note => {
+                                        const notes = categoryNumber === 11 ? [] : (profile.appliedResearchNotes || []).flatMap(note => {
                                           const routedItems = note.notes.filter(item => {
                                             const colon = item.indexOf(':');
                                             const rawLabel = colon > 0 && colon < 90 ? item.slice(0, colon).trim() : '';
