@@ -245,6 +245,13 @@ if (fishRegisterEntries.length !== 856
 // The GitHub fish register is the authoritative publication inventory.
 // Source records contribute only their already-recorded image/alias metadata;
 // identity, group and water-type placement are taken from the register.
+const northernCapeLiveFishPermitNotice = 'NORTHERN CAPE — LIVE FISH POSSESSION PERMIT REQUIRED: Section 43(1) of the Northern Cape Nature Conservation Act 9 of 2009 requires a permit to possess live fish or spawn and to import, export or transport live fish in the Province unless the exact species is listed in Schedule 6. This fish was not found in Schedule 6, so the section 43 permit requirement applies. Section 41 separately requires a permit to release live fish into an aquatic system, except for immediate return of an indigenous fish to the same system. Section 44 adds buying/selling permit controls for live carp, bluegill, trout, black bass and banded tilapia.';
+const northernCapeCommonCarpNotice = 'NORTHERN CAPE — COMMON CARP: NO ordinary home possession for common carp. Cyprinus carpio is listed as an invasive species in Schedule 6. Section 43(2) only removes the section 43 permit rule for Schedule 6 fish; it does not make them lawful to keep. Section 55 separately prohibits possession, import, export, transport and trade in invasive species, and prohibits breeding or keeping invasive animal specimens. Schedule 5 lists domesticated ornamental koi as a pet species, but the Act does not expressly say that this pet listing overrides section 55. Koi home-keeping status is NOT YET CHECKED; obtain written Northern Cape guidance before possession, purchase or movement. Section 72(2) allows written exemptions only for research or nature conservators.';
+const northernCapeBandedTilapiaTradeNote = 'Additional Northern Cape trade rule — Section 44 requires a permit to buy or sell live Banded Tilapia (Tilapia sparrmanii), in addition to the section 43 possession, import, export and transport permit.';
+const northernCapeNatureConservationActSource = {
+  label: 'Northern Cape Nature Conservation Act 9 of 2009 — sections 41, 43–44, 55, 60, 72 and Schedules 5–6',
+  url: 'https://media.lawlibrary.org.za/media/legislation/2656/source_file/ea991ff592566e7a/2009-9.pdf',
+};
 const limpopoLiveAquaticBiotaNotice = 'LIMPOPO — Home keeping: section 57(1)(c) does not list simple possession as a restricted activity. Buying, selling, donating, receiving, importing or moving live aquatic biota in the province requires a permit unless the exact species is covered by a current MEC Gazette exemption. That exemption has not yet been confirmed for this fish; check with the Limpopo authority before buying or moving it. Releasing live aquatic biota into an aquatic system also requires a permit unless it is returned alive to the same system where it was caught.';
 const limpopoEnvironmentalManagementActSource = {
   label: 'Limpopo Environmental Management Act 7 of 2003 — section 57',
@@ -516,11 +523,15 @@ const registeredFishRecords: CanonicalCatalogueRecord[] = fishRegisterEntries.ma
       ? createCorydoradinaeResearchProfile(entry.id)
       : createPendingFishResearchProfile(entry.id));
   const marineScopeNote = entry.waterTypes.includes('Marine') ? marineAquariumLegalNotice : '';
+  const northernCapeNote = entry.id === 'cyprinus-carpio'
+    ? northernCapeCommonCarpNotice
+    : [northernCapeLiveFishPermitNotice, entry.scientificName === 'Tilapia sparrmanii' ? northernCapeBandedTilapiaTradeNote : ''].filter(Boolean).join(' ');
   const minimumSizeNote = marineMinimumSizeNotes[entry.id] || '';
-  const legalNoteText = [baseResearchProfile.southAfricaLegal, limpopoLiveAquaticBiotaNotice, marineScopeNote, minimumSizeNote].filter(Boolean).join(' ');
+  const legalNoteText = [baseResearchProfile.southAfricaLegal, limpopoLiveAquaticBiotaNotice, northernCapeNote, marineScopeNote, minimumSizeNote].filter(Boolean).join(' ');
   const legalSources = [
     ...baseResearchProfile.sources,
     ...(!baseResearchProfile.sources.some(source => source.url === limpopoEnvironmentalManagementActSource.url) ? [limpopoEnvironmentalManagementActSource] : []),
+    ...(!baseResearchProfile.sources.some(source => source.url === northernCapeNatureConservationActSource.url) ? [northernCapeNatureConservationActSource] : []),
     ...((marineScopeNote || minimumSizeNote) && !baseResearchProfile.sources.some(source => source.url === marineRegulationsSource.url) ? [marineRegulationsSource] : []),
   ];
   return {
