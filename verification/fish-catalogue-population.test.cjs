@@ -40,19 +40,19 @@ const entries = [...canonicalRegister.matchAll(entryPattern)].map(match => ({
   id: match[5],
 }));
 
-test('fish register contains 857 unique canonical listings', () => {
-  assert.equal(entries.length, 857);
-  assert.equal(new Set(entries.map(entry => entry.id)).size, 857);
-  assert.equal(new Set(entries.map(entry => entry.name)).size, 857);
-  assert.ok(catalogue.includes('fishRegisterEntries.length !== 857') && catalogue.includes('fishRegisterUniqueIdCount !== 857') && catalogue.includes('fishRegisterUniqueNameCount !== 857') && catalogue.includes('expected 857 unique canonical fish listings'), 'Runtime inventory validation must use the same canonical count as the register');
+test('fish register contains 856 unique canonical listings', () => {
+  assert.equal(entries.length, 856);
+  assert.equal(new Set(entries.map(entry => entry.id)).size, 856);
+  assert.equal(new Set(entries.map(entry => entry.name)).size, 856);
+  assert.ok(catalogue.includes('fishRegisterEntries.length !== 856') && catalogue.includes('fishRegisterUniqueIdCount !== 856') && catalogue.includes('fishRegisterUniqueNameCount !== 856') && catalogue.includes('expected 856 unique canonical fish listings'), 'Runtime inventory validation must use the same canonical count as the register');
 });
 
 
 
 test('public fish profiles hide internal research completion labels and show current inventory progress', () => {
   assert.doesNotMatch(app, /RESEARCH INCOMPLETE · OPEN ITEMS SHOWN|RESEARCHED DRAFT · REVIEW STILL OPEN/);
-  assert.match(app, /857 unique listings across 42 populated groups/);
-  assert.match(app, /Freshwater has 816 assignments, Brackish has 126 habitat tags but only 41 Brackish-primary fish in its directory, and Marine has 73 assignments/);
+  assert.match(app, /856 unique listings across 42 populated groups/);
+  assert.match(app, /Freshwater has 815 assignments, Brackish has 126 habitat tags but only 41 Brackish-primary fish in its directory, and Marine has 73 assignments/);
 });
 
 test('Brackish Batch 15 adds thirteen existing-row profiles and merges the Ambassis synonym without a duplicate', () => {
@@ -133,10 +133,10 @@ test('water-type assignments and pending identities remain explicit', () => {
   const brackish = entries.filter(entry => entry.water.split(', ').includes('Brackish'));
   const marine = entries.filter(entry => entry.water.split(', ').includes('Marine'));
   assert.equal(pending.length, 0);
-  assert.equal(freshwater.length, 816);
+  assert.equal(freshwater.length, 815);
   assert.equal(brackish.length, 126);
   assert.equal(marine.length, 73);
-  assert.equal(freshwater.length + pending.length, 816, 'Freshwater review directory includes pending entries without treating them as confirmed freshwater');
+  assert.equal(freshwater.length + pending.length, 815, 'Freshwater review directory includes pending entries without treating them as confirmed freshwater');
   assert.equal(brackish.length, 126);
   assert.equal(marine.length, 73);
   assert.equal(new Set(entries.map(entry => entry.group)).size, 42, 'All canonical fish groups must remain represented after the Brackish subcategory audit');
@@ -438,9 +438,8 @@ test('Freshwater research batch 02 connects nine existing cichlid listings witho
   }
   for (const label of ['Adult feeding frequency:','Juvenile feeding frequency:','Fry feeding frequency:','Suitable food types:','Feeding behaviour and method:','Portion sizes:','Feeding access in community aquariums:','Leftover food and removal:','Signs of underfeeding:','Signs of overfeeding:']) assert.ok(freshwaterBatch02.includes(label), 'Missing Batch 02 feeding field ' + label);
   assert.ok(data.includes("FRESHWATER_FISH_RESEARCH_BATCH_02"), 'Batch 02 must be connected to the live research profile map');
-  assert.ok(entries.some(entry => entry.id === 'sandelia-bainsii'), 'Eastern Cape rocky must remain in the active register as a provincial permit-only species');
-  assert.ok(data.includes('FISH_RESEARCH_PROFILES["sandelia-bainsii"]') && data.includes('Section 103(a) requires a permit to catch or possess it'), 'Eastern Cape rocky must have a care profile and an explicit Eastern Cape possession-permit warning');
-  for (const id of ['amatolacypris-trevelyani','sandelia-capensis','sandelia-bainsii','galaxias-zebratus']) {
+  assert.ok(!entries.some(entry => entry.id === 'sandelia-bainsii') && !data.includes('FISH_RESEARCH_PROFILES["sandelia-bainsii"]') && !researchCatalogue.includes('sandelia-bainsii'), 'Eastern Cape rocky must be excluded from the active catalogue and research candidates because national TOPS requires a possession permit, except for conservation/educational display');
+  for (const id of ['amatolacypris-trevelyani','sandelia-capensis','galaxias-zebratus']) {
     const start = data.indexOf(id);
     assert.ok(start >= 0, 'Missing Eastern Cape fish profile key: ' + id);
     assert.match(data.slice(start, start + 5000), /southAfricaLegal:\s*["']EASTERN CAPE/, 'Missing per-species Eastern Cape permit note in research profile: ' + id);
@@ -1351,7 +1350,7 @@ test('South African possession and cultivation exclusions stay out of the active
   const removedFishIds = [
     'syngnathus-scovelli','microphis-brachyurus','syngnathus-temminckii',
     'hippichthys-heptagonus','hippichthys-spicifer','syngnathus-watermeyeri',
-    'hippocampus-capensis','hippichthys-penicillus','epinephelus-lanceolatus'
+    'hippocampus-capensis','hippichthys-penicillus','epinephelus-lanceolatus','sandelia-bainsii'
   ];
   for (const id of removedFishIds) {
     assert.ok(!register.includes('`' + id + '`'), 'Protected fish remains in canonical register: ' + id);
@@ -1382,6 +1381,7 @@ test('South African possession and cultivation exclusions stay out of the active
     'src/data/brackish-fish-research-batch-15.ts',
     'src/data/brackish-fish-research-batch-18.ts',
     'src/data/freshwater-fish-research-batch-02.ts',
+    'src/data/fish-research-profiles.ts',
     'src/data/catalogue-profiles.ts'
   ].map(file => fs.readFileSync(path.join(root, file), 'utf8')).join('\n');
   for (const id of removedFishIds) assert.ok(!researchFiles.includes("'" + id + "':"), 'Protected fish profile remains: ' + id);
