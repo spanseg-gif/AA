@@ -42,7 +42,6 @@ A record with a URL is not automatically visually verified, identity-confirmed o
 
 ### Killifish (3)
 
-- [ ] **Bluefin notho** — `nothobranchius-rachovii` — Nothobranchius rachovii
 - [ ] **Johnston** — `micropanchax-johnstoni` — Micropanchax johnstoni
 - [ ] **Natal topminnow** — `lacustricola-myaposae` — Lacustricola myaposae
 
