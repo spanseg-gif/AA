@@ -187,7 +187,7 @@ Other province-wide fish rules checked:
 - **Limpopo:** a permit or written exemption may be needed to bring in, move, buy, sell or give away live aquatic animals. This rule is not a general ban on keeping every fish at home. The current exemption list still needs an exact-species check.
 - **Free State:** rules cover bringing in live fish, selling live freshwater fish and releasing fish into waters. The provision checked is not a general ban on keeping an ordinary aquarium fish at home.
 - **KwaZulu-Natal:** rules cover bringing in or taking out live fish and putting fish into natural waters. These rules do not, by themselves, prove that keeping every aquarium fish at home is banned.
-- **Gauteng, Mpumalanga and North West:** rules cover bringing in, releasing and selling certain live fish. The provisions checked do not create a blanket ban on keeping ordinary aquarium fish that were lawfully obtained.
+- **Gauteng and North West:** the fish provisions regulate importing live fish, selling live freshwater fish and releasing fish into waters; they do not create a general home-possession permit for lawfully sourced aquarium fish. Gauteng section 83 separately requires a reasonable basis to believe fish were caught lawfully. **Mpumalanga:** sections 62–64 similarly regulate release, sale and import, while its possession provision addresses fish suspected of unlawful capture.
 - **Western Cape:** buying, selling and moving some named live fish are restricted. Separate permit rules apply to certain protected local fish.
 - **Eastern Cape:** some named local fish need a permit to catch or keep. Separate rules also control moving, buying and selling certain fish.
 
@@ -537,3 +537,19 @@ The City's separate **Policy for the Keeping of Livestock** defines “wild anim
 **Updated decision remains NOT CHECKED YET pending written City confirmation**, but the app must disclose both pieces of evidence rather than present only the broad by-law definition.
 
 Source: City of Ekurhuleni, Policy for the Keeping of Livestock, Definitions, “wild animal”: https://www.ekurhuleni.gov.za/wp-content/uploads/2023/07/0303C_KeepingLivestock.pdf
+
+
+## Gauteng: lawful home keeping versus import, sale and release — 30 December 2026
+
+The Gauteng Nature Conservation Ordinance 12 of 1983, in the consolidated copy updated through Provincial Gazette No. 22 of 26 January 2006, separates ordinary home possession from other fish activities.
+
+- **Home keeping:** sections 79–81 do not create a general permit requirement for a person to keep a lawfully sourced aquarium fish at home. Section 83 is a sourcing and proof rule, not a blanket possession permit: a person may not receive fish knowing it was caught unlawfully, possess fish where there is reasonable suspicion of unlawful capture and no satisfactory account, or acquire/receive/handle fish without reasonable cause to believe it was caught lawfully.
+- **Importing live fish into Gauteng:** section 81 requires a permit for the person importing the fish into the Province.
+- **Selling live freshwater fish:** section 80 requires the seller to hold a permit. It does not make the buyer obtain a permit under that section.
+- **Releasing live fish into waters:** section 79 requires a permit. The exception is for a fish returned alive to the same waters where it was caught. Do not release aquarium fish into rivers, dams or wetlands.
+- **Moving fish within Gauteng:** no general within-Province movement permit appears in sections 79–83. This is not a clearance from other provincial schedules, national laws or municipal by-laws.
+- **Practical proof:** keep the shop receipt and supplier/source details. For wild-caught fish, keep the information needed to show that the fish was caught lawfully.
+
+The profile note now gives this distinction on all active fish profiles. The Ordinance copy located is updated through January 2006; later Gazette amendments or species-specific notices should still be checked before describing the entire Gauteng legal position as complete.
+
+Sources: Gauteng Nature Conservation Ordinance 12 of 1983, sections 79–83, consolidated copy updated through Provincial Gazette No. 22 dated 26 January 2006: https://laws.ewt.org.za/wp-content/uploads/2023/10/Gauteng_Nature_Conservation_Ordinance_12-of-1983.pdf; DFFE, Review of legislation governing aquaculture in South Africa (2013), Gauteng section: https://www.dffe.gov.za/sites/default/files/reports/research/fisheries/reviewlegislation_governingaquaculture2013.pdf.
