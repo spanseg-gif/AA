@@ -73,7 +73,7 @@ test('Northern Cape section 43 and Schedule 6 rules are applied to all active fi
   const schedule6Fish = [
     'Clarias batrachus','Ctenopharyngodon idella','Cyprinus carpio','Gambusia affinis',
     'Hypophthalmichthys molitrix','Lates niloticus','Lepomis macrochirus','Micropterus dolomieu',
-    'Micropterus salmoides','Oncorhynchus mykiss','Oreochromus aureus','Oreochromis mossambicus',
+    'Micropterus salmoides','Oncorhynchus mykiss','Oreochromis aureus','Oreochromis mossambicus',
     'Perca fluviatilis','Salmo trutta','Salvelinus fontinalis','Tinca tinca'
   ];
   const schedule6Matches = entries.filter(entry => schedule6Fish.includes(entry.scientificName));
