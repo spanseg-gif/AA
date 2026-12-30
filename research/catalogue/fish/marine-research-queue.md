@@ -92,3 +92,13 @@ Do not add a candidate first and check legal restrictions later. Each section re
 - MLRA Regulation 55(1) permit hold remains. Home keeping/possession is **NOT CHECKED YET** pending written DFFE clarification. Import, collection, trade and movement require separate checks.
 - Large specialist herbivore; adult-size sources conflict (about 20–50 cm). It needs a continuous suitable algae supply and may release purple ink/defensive secretions. Do not present it as routine cleanup crew.
 - Full report: `research/catalogue/invertebrates/marine-mollusc-batch-67.md`.
+
+## Marine mollusc intake — Batch 68 — 30 December 2026
+
+- Added one walking sea hare: *Aplysia juliana* (accepted name), with its recorded synonyms including *Tethys capensis* retained as aliases under one record.
+- The accepted name and synonyms were checked against the live catalogue source before insertion; no name or alias collision was found.
+- Pre-add legal screen: no match in NEMBA 2020 List 10, MLRA Annexure 9 or Marine TOPS Notice 476/2017. CITES status is reported as not evaluated; do not call this a CITES clearance. This is not blanket legal clearance.
+- MLRA Regulation 55(1) permit hold remains. Home keeping/possession is **NOT CHECKED YET** pending written DFFE clarification. Collection, import, trade and movement require separate checks.
+- Species-specific sources document grazing on *Ulva* and a white defensive secretion when disturbed. Do not apply purple-ink claims from other sea hare species. Aquarium-specific long-term husbandry, compatibility, lifespan and minimum tank size remain unverified.
+- A missing comma separator immediately before the previous *Dolabella auricularia* record was corrected in the source; the catalogue file should now parse normally.
+- Full report: `research/catalogue/invertebrates/marine-mollusc-batch-68.md`.
