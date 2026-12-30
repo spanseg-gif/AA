@@ -173,6 +173,23 @@ These are **NOT CHECKED YET**. They are held back because the catalogue name doe
 
 Do not show these as legally approved until the exact plant identity and legal listing have been checked.
 
+### Mpumalanga and North West Schedule 10 aquatic growths
+
+Mpumalanga Nature Conservation Act 10 of 1998, section 68(1) and Schedule 10, and North West Nature Conservation Ordinance 12 of 1983, section 85(1) and Schedule 10, list the same aquatic growths. A permit is required to possess, sell, purchase, donate or receive as a donation, convey, import into the Province, cultivate or place a listed growth in waters:
+
+- Azolla — *Azolla* spp.
+- Pond weed — *Egeria densa*
+- Parrot’s Feather — *Myriophyllum aquaticum*
+- Kariba weed / Giant Salvinia — *Salvinia molesta*
+- Water Lettuce — *Pistia stratiotes*
+- Water Hyacinth — *Eichhornia crassipes* (currently accepted as *Pontederia crassipes* in the plant record).
+
+Section 68(3) of the Mpumalanga Act also requires an owner or occupier of land where water is artificially retained to eradicate or destroy Schedule 10 aquatic growths. The text does not make clear whether this applies to a small, contained home aquarium; do not assume either that it does or that it does not. Written clarification from the provincial conservation authority is still needed.
+
+Of these Schedule 10 taxa, Giant Salvinia is the active AA plant record retained for identification and permit-warning purposes. The other listed taxa remain outside the active plant catalogue under the existing national invasive-plant legal holds; the provincial schedule does not make them unrestricted or suitable for aquarium cultivation.
+
+Sources: Mpumalanga Nature Conservation Act 10 of 1998, section 68 and Schedule 10 https://media.lawlibrary.org.za/media/legislation/2717/source_file/bb937bedfbf1d1a9/1998-10.pdf; North West Nature Conservation Ordinance 12 of 1983, section 85 and Schedule 10 https://laws.ewt.org.za/wp-content/uploads/2023/10/North-West_Nature_Conservation_Ordinanance-12-of-1983.pdf.
+
 ### Plants with province-specific permit warnings
 
 - Eared Salvinia — *Salvinia auriculata*: **PERMIT NEEDED** for the listed activities in the Eastern Cape and Free State.
