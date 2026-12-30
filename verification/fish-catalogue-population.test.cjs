@@ -1631,4 +1631,37 @@ test('South African possession and cultivation exclusions stay out of the active
   assert.match(caraCategory3Record, /CLOSED-AQUARIUM HOME KEEPING: NOT CHECKED YET/);
   assert.ok(!catalogue.includes("'pontederia-cordata',"), 'CARA Category 3 plant must remain hidden from ordinary recommendations');
 
+  const nembaCategory1aPlantIds = ["cabomba-caroliniana","hydrilla-verticillata","nuphar-lutea","nymphoides-peltata","sagittaria-platyphylla"];
+  const nembaCategory1bPlantIds = ["azolla-filiculoides","azolla-mexicana","egeria-densa","eichhornia-crassipes","elodea-canadensis","myriophyllum-aquaticum","myriophyllum-spicatum","nymphaea-mexicana","pistia-stratiotes","pontederia-cordata","salvinia-minima","helanthium-tenellum"];
+  for (const id of nembaCategory1aPlantIds) {
+    const start = plantSource.indexOf('makePlant({"id":"' + id + '"');
+    const end = plantSource.indexOf('\n  makePlant({', start + 1);
+    assert.ok(start >= 0 && end > start, 'NEMBA Category 1a plant record missing: ' + id);
+    const record = plantSource.slice(start, end);
+    assert.match(record, /NATIONAL — NEMBA 2020 LIST 1 CATEGORY 1a/);
+    assert.match(record, /Regulation 2 requires the person in control to immediately combat or eradicate/);
+    assert.ok(catalogue.includes("'" + id + "',"), 'NEMBA Category 1a plant must remain excluded: ' + id);
+  }
+  for (const id of nembaCategory1bPlantIds) {
+    const start = plantSource.indexOf('makePlant({"id":"' + id + '"');
+    const end = plantSource.indexOf('\n  makePlant({', start + 1);
+    assert.ok(start >= 0 && end > start, 'NEMBA Category 1b plant record missing: ' + id);
+    const record = plantSource.slice(start, end);
+    assert.match(record, /NATIONAL — NEMBA 2020 LIST 1 CATEGORY 1b/);
+    assert.match(record, /Notice 1 exempts possession as a restricted activity/);
+    assert.match(record, /Regulation 7 requires prevention of escape and spread/);
+    assert.ok(catalogue.includes("'" + id + "',"), 'NEMBA Category 1b plant must remain excluded: ' + id);
+  }
+  const cabombaStart = plantSource.indexOf('makePlant({"id":"cabomba-caroliniana"');
+  const cabombaEnd = plantSource.indexOf('\n  makePlant({', cabombaStart + 1);
+  const cabombaRecord = plantSource.slice(cabombaStart, cabombaEnd);
+  assert.doesNotMatch(cabombaRecord, /Northern Cape under section 48[^"]*CARA Table 3/);
+  assert.match(cabombaRecord, /No matching CARA Regulation 15 Table 3 entry was found/);
+  const azollaPinnataStart = plantSource.indexOf('makePlant({"id":"azolla-pinnata"');
+  const azollaPinnataEnd = plantSource.indexOf('\n  makePlant({', azollaPinnataStart + 1);
+  assert.match(plantSource.slice(azollaPinnataStart, azollaPinnataEnd), /NEMBA 2020 List 1 names Azolla pinnata subsp\. asiatica/);
+  const helanthiumStart = plantSource.indexOf("id: 'helanthium-tenellum'");
+  const helanthiumEnd = plantSource.indexOf('\n  {', helanthiumStart + 1);
+  assert.match(plantSource.slice(helanthiumStart, helanthiumEnd), /NATIONAL — NEMBA 2020 LIST 1 CATEGORY 1b/);
+
 });

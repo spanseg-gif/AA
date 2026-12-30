@@ -2060,3 +2060,14 @@ Catalogue entries 151–180 have undergone an initial Feeding evidence inventory
 - Matched Pickerelweed (*Pontederia cordata*) to the Category 3 entry.
 - Added Regulation 15A / 15C activity restrictions to all 16 plant source records and regression checks. Closed-indoor-aquarium simple possession remains **NOT CHECKED YET** because the Regulations do not expressly address that scenario.
 - All 16 records remain held out of ordinary aquarium recommendations. No blanket home-possession ban or permission is inferred.
+
+
+## NEMBA 2020 List 1 aquatic-plant crosswalk — 30 December 2026
+
+- Corrected the plant list reference: terrestrial and freshwater invasive plants are in **NEMBA List 1**; List 9 is freshwater invertebrates.
+- Matched five Category 1a plant records requiring combat/eradication and twelve Category 1b records requiring control.
+- Applied the Notice 1 distinction: possession is exempted for Category 1a/1b, but import, propagation, movement, sale/acquisition, spread and release are prohibited; Category 1a must be eradicated and Category 1b controlled.
+- Confirmed Kew synonym matches for *Azolla mexicana* / *Azolla filiculoides* subsp. *cristata* and *Echinodorus tenellus* / *Helanthium tenellum*.
+- Kept *Azolla pinnata* subspecies scope unresolved; did not apply the subsp. *asiatica* listing to the entire species. *Azolla caroliniana* is a distinct accepted species and is not an exact List 1 match.
+- Corrected the false Northern Cape CARA Table 3 claim for *Cabomba caroliniana*; it is NEMBA Category 1a, but no CARA Table 3 match was found.
+- Updated all 17 matched plant source records and regression checks. Existing CARA and provincial restrictions remain separate.

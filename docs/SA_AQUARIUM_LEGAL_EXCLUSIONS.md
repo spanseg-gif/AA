@@ -1268,3 +1268,47 @@ The 15 Category 1 records and one Category 3 record now carry the national CARA 
 Sources:
 - Conservation of Agricultural Resources Regulations, GN R1048 of 1984, as amended including GN R280 of 2001 and GN R1737 of 2022, regulations 15A and 15C: https://laws.ewt.org.za/wp-content/uploads/2023/03/Conservation-of-Agricultural-Resources-Regulations.pdf
 - CARA Regulation 15, Table 3 — declared weeds and invader plants: https://www.acts.co.za/conservation-of-agricultural-resources-act-1983/r1048_table_3__declared_weeds
+
+
+## NEMBA 2020 List 1 — aquatic-plant crosswalk — 30 December 2026
+
+The correct plant schedule in Government Gazette 43726 is **List 1: National List of Invasive Terrestrial and Fresh-water Plant Species**. List 9 is the freshwater-invertebrate list; it is not the plant list.
+
+**Category 1a matches in the current AA plant source (five records):**
+- Fanwort — *Cabomba caroliniana*
+- Hydrilla — *Hydrilla verticillata*
+- Yellow Water-lily — *Nuphar lutea*
+- Floating Heart — *Nymphoides peltata*
+- Delta Arrowhead — *Sagittaria platyphylla*
+
+Regulation 2 of the 2020 Alien and Invasive Species Regulations requires a person in control of a Category 1a plant to immediately combat or eradicate it. Notice 1 exempts possession as a restricted activity, but does not authorise import, propagation, movement, sale/acquisition, spread or release. **Home keeping: NO — combat or eradicate.** The possession exemption is not a right to retain a Category 1a aquarium plant.
+
+**Category 1b matches in the current AA plant source (twelve records):**
+- Red Water Fern — *Azolla filiculoides*
+- Mexican Mosquito Fern — *Azolla mexicana* (Kew synonym of listed *Azolla filiculoides* subsp. *cristata*)
+- Dense Waterweed — *Egeria densa* (Gazette synonym *Elodea densa*)
+- Water Hyacinth — *Eichhornia crassipes* (catalogue accepted name *Pontederia crassipes*)
+- Canadian Waterweed — *Elodea canadensis*
+- Parrot’s Feather — *Myriophyllum aquaticum*
+- Eurasian Watermilfoil — *Myriophyllum spicatum*
+- Mexican Water Lily — *Nymphaea mexicana*
+- Water Lettuce — *Pistia stratiotes*
+- Pickerelweed — *Pontederia cordata*
+- Water Spangles — *Salvinia minima*
+- Pygmy Chain Sword — *Helanthium tenellum* (Kew confirms the listed name *Echinodorus tenellus* is its synonym)
+
+Regulation 3 requires a person in control of a Category 1b plant to control it. Notice 1 exempts possession as a restricted activity, but prohibits import, propagation, movement, sale/acquisition, spread and release. Regulation 7 requires preventing escape and spread and controlling any escaped specimen. Existing possession does not authorise buying, importing, propagating, moving, selling or releasing a specimen. **Overall home status remains NOT CHECKED YET where provincial or CARA rules may be stricter.** For *Nymphaea mexicana* and *Helanthium tenellum*, province-specific schedules still need a complete cross-check.
+
+**Taxonomic scope holds:**
+- The List 1 entry is *Azolla pinnata* subsp. *asiatica* (synonym *Azolla imbricata*), not the whole species *Azolla pinnata*. The AA record is at species level; do not apply Category 1b to every *A. pinnata* specimen without subspecies identification.
+- *Azolla caroliniana* is accepted by Kew POWO as a distinct species and is not an exact List 1 match. Do not automatically apply the *A. cristata* / *A. filiculoides* subsp. *cristata* Category 1b entry.
+- The Gazette scientific-name column lists *Salvinia minima* as Category 1b. Its common-name field also refers to “Salvinia species of family Salviniaceae”; the wider family-level scope remains flagged for written DFFE clarification. CARA Table 3 separately lists *Salvinia molesta* and other Salviniaceae as Category 1.
+- *Cabomba caroliniana* is Category 1a under NEMBA List 1, but it is not listed in CARA Regulation 15 Table 3. The earlier plant-source claim that it matched a Northern Cape CARA Table 3 prohibition has been removed.
+
+The 17 matching plant records now carry the NEMBA List 1 category and activity warning in their source records. All remain excluded from ordinary aquarium recommendations. CARA Table 3 and provincial plant schedules are separate legal controls and remain in force where applicable.
+
+Sources:
+- Government Gazette 43726, GN 1003, 18 September 2020, Notice 1 and Notice 3, List 1: https://www.dffe.gov.za/sites/default/files/gazetted_notices/nemba_invasivespecieslist_g43726gon1003.pdf
+- Alien and Invasive Species Regulations, 2020, GN R1020, regulations 2, 3 and 7: https://laws.ewt.org.za/wp-content/uploads/2023/01/NEMBA_Alien-and-Invasive-Species-Regulations.pdf
+- Kew Plants of the World Online — *Azolla mexicana* synonym: https://powo.science.kew.org/taxon/77209477-1
+- Kew Plants of the World Online — *Echinodorus tenellus* synonym: https://powo.science.kew.org/taxon/58383-1
