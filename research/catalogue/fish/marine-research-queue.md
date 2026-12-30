@@ -37,3 +37,12 @@ The marine work is not complete after the fish batches. Continue with the same p
 6. Other marine invertebrates
 
 Do not add a candidate first and check legal restrictions later. Each section requires its own identity, aquarium-suitability, legal and image-rights decisions.
+
+## Deployment validation correction — 30 December 2026
+
+- Source validation confirms that Marine Fish Batches 01 and 02 are imported into `src/data/aquarium-catalog.ts`; the two batch modules contain 30 research-incomplete marine fish profiles in total.
+- The GitHub Actions push deployment run for the Batch 02 catalogue wiring commit `fe0e41e4df4c759ef10ba1e6a0b5e5b891d8e39d` (run 2820) completed with conclusion **cancelled**. The run returned no jobs, so there is no successful build or deployment evidence for that commit.
+- The marine plant/algae UI commit `1283c56e982031bfb1a7698b78a8a3f27b451050` (run 965) also has conclusion **cancelled** and no job results.
+- The live GitHub Pages URL could not be independently retrieved during this validation pass. Therefore public deployment and live rendering remain **NOT VERIFIED**.
+- The latest repository commit at validation time is an image-candidate update, not a marine catalogue release. No additional marine species were added by that commit.
+- Do not describe the 30 fish or marine algae module as live until a fresh deployment run succeeds and the live pages are checked. Continue pre-add prohibited-list screening for every new marine batch.
