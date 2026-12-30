@@ -252,6 +252,18 @@ const nembaAlienAndInvasiveSpeciesListSource = {
   label: 'NEMBA Alien and Invasive Species Lists, 2020 — List 7, Common Carp (Cyprinus carpio)',
   url: 'https://www.dffe.gov.za/sites/default/files/legislations/nemba_invasivespecieslist_g43726gon1003.pdf',
 };
+const nemba2016HistoricalListSource = {
+  label: 'NEMBA Alien and Invasive Species Lists, 2016 — repealed by the 2020 lists',
+  url: 'https://cisp.cachefly.net/assets/articles/attachments/62840_40166_gon864.pdf',
+};
+const nemba2018DraftListSource = {
+  label: 'Proposed 2018 NEMBA list amendment, GN 115 — declared invalid by the High Court',
+  url: 'https://www.gov.za/sites/default/files/gcis_document/201802/41445gon115.pdf',
+};
+const fosafJudgmentSource = {
+  label: 'Federation of South African Fly Fisheries v Minister of Environmental Affairs [2021] ZAGPPHC 575',
+  url: 'https://cer.org.za/virtual-library/judgments/high-courts/federation-of-south-african-fly-fisheries-v-minister-of-environmental-affairs-10-september-2021',
+};
 const northernCapeBandedTilapiaTradeNote = 'Additional Northern Cape trade rule — Section 44 requires a permit to buy or sell live Banded Tilapia (Tilapia sparrmanii), in addition to the section 43 possession, import, export and transport permit.';
 const northernCapeNatureConservationActSource = {
   label: 'Northern Cape Nature Conservation Act 9 of 2009 — sections 41, 43–44, 55, 60, 72 and Schedules 5–6',
@@ -547,7 +559,17 @@ const registeredFishRecords: CanonicalCatalogueRecord[] = fishRegisterEntries.ma
     : [northernCapeLiveFishPermitNotice, entry.scientificName === 'Tilapia sparrmanii' ? northernCapeBandedTilapiaTradeNote : ''].filter(Boolean).join(' ');
   const minimumSizeNote = marineMinimumSizeNotes[entry.id] || '';
   const nationalCommonCarpNote = entry.id === 'cyprinus-carpio' ? nationalCommonCarpNembaNotice : '';
-  const legalNoteText = [baseResearchProfile.southAfricaLegal, gautengLiveFishRulesNotice, freeStateFishRulesNotice, limpopoLiveAquaticBiotaNotice, northernCapeNote, nationalCommonCarpNote, marineScopeNote, minimumSizeNote].filter(Boolean).join(' ');
+  const isHistoricalHypostomus = /^Hypostomus\\b/i.test(entry.scientificName || '');
+  const isHistoricalPseudorinelepis = /^Pseudorinelepis\\b/i.test(entry.scientificName || '');
+  const isHistoricalJordanella = entry.id === 'jordanella-floridae';
+  const historicalNembaNote = isHistoricalHypostomus
+    ? 'HISTORICAL NEMBA NOTE — HYPOSTOMUS: The SANBI alien-taxa dataset carries a “not listed: was listed” flag for this genus. The 2018 proposal to add Hypostomus species to the national invasive-fish list was declared invalid and of no force by the High Court in 2021. The operative 2020 NEMBA lists replaced earlier lists and do not include Hypostomus. This is not a current national NEMBA listing. This catalogue record is genus-level; confirm the exact species before applying any other legal rule.'
+    : isHistoricalPseudorinelepis
+      ? 'HISTORICAL NEMBA NOTE — PSEUDORINELEPIS: This genus appeared in the 2016 prohibited freshwater-fish list. The 2020 NEMBA lists replaced and repealed the 2016 lists and do not include Pseudorinelepis. Do not apply the old prohibition as a current national NEMBA rule. This catalogue record is genus-level; provincial rules still need checking.'
+      : isHistoricalJordanella
+        ? 'HISTORICAL NEMBA NOTE — FLAGFISH: Jordanella floridae appeared in the 2016 prohibited freshwater-fish list. The 2020 NEMBA lists replaced and repealed the 2016 lists and do not include this species. Do not apply the old prohibition as a current national NEMBA rule; provincial rules still need checking.'
+        : '';
+  const legalNoteText = [baseResearchProfile.southAfricaLegal, gautengLiveFishRulesNotice, freeStateFishRulesNotice, limpopoLiveAquaticBiotaNotice, northernCapeNote, nationalCommonCarpNote, historicalNembaNote, marineScopeNote, minimumSizeNote].filter(Boolean).join(' ');
   const legalSources = [
     ...baseResearchProfile.sources,
     ...(!baseResearchProfile.sources.some(source => source.url === gautengNatureConservationOrdinanceSource.url) ? [gautengNatureConservationOrdinanceSource] : []),
@@ -556,6 +578,9 @@ const registeredFishRecords: CanonicalCatalogueRecord[] = fishRegisterEntries.ma
     ...(!baseResearchProfile.sources.some(source => source.url === limpopoEnvironmentalManagementActSource.url) ? [limpopoEnvironmentalManagementActSource] : []),
     ...(!baseResearchProfile.sources.some(source => source.url === northernCapeNatureConservationActSource.url) ? [northernCapeNatureConservationActSource] : []),
     ...(entry.id === 'cyprinus-carpio' && !baseResearchProfile.sources.some(source => source.url === nembaAlienAndInvasiveSpeciesListSource.url) ? [nembaAlienAndInvasiveSpeciesListSource] : []),
+    ...(historicalNembaNote && !baseResearchProfile.sources.some(source => source.url === nembaAlienAndInvasiveSpeciesListSource.url) ? [nembaAlienAndInvasiveSpeciesListSource] : []),
+    ...(isHistoricalHypostomus ? [nemba2018DraftListSource, fosafJudgmentSource] : []),
+    ...((isHistoricalPseudorinelepis || isHistoricalJordanella) ? [nemba2016HistoricalListSource] : []),
     ...((marineScopeNote || minimumSizeNote) && !baseResearchProfile.sources.some(source => source.url === marineRegulationsSource.url) ? [marineRegulationsSource] : []),
   ];
   return {
