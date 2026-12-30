@@ -1764,3 +1764,29 @@ Sources:
 - Eastern Cape Provincial Gazette 4949, Notice 101, 10 July 2023, Buffalo City Municipal Health Services By-law, 2017, sections 11, 114–115: https://gpwonline.sharepoint.com/sites/gpw-web/Shared%20Documents/Provincial/2021-2024/4949%2010-07%20ECape.pdf.
 - Verified section transcription: https://getlawed.co.za/law/bylaws/buffalo-city-metropolitan-municipality-municipal-health-services-by-law-2017/.
 - Buffalo City official by-law index, p. 2, item 10: PN 93/2000, 3 April 2000, Greater East London: https://www.buffalocity.gov.za/CM/uploads/documents/8953223440797.pdf#page=2.
+
+
+### Buffalo City PN 93/2000 — public-source retrieval attempt — 30 December 2026
+
+A targeted search of the Buffalo City municipal website, indexed public documents and available Eastern Cape Gazette repositories was completed for the exact title and reference “By-Law Relating to Aquarium”, PN 93/2000, dated 3 April 2000.
+
+What the search established:
+- Buffalo City's official by-law index identifies the instrument as entry 10, Aquarium, PN 93/2000, dated 3 April 2000, territorial note “Greater East London”. Its tick means “Copy available”; it is not marked with the index's separate old-by-law-review dot.
+- A separately hosted copy of the same index confirms the same details. It is still only an index, not the by-law's operative clauses.
+- Searches of public web-indexed sources did not surface the actual PN 93/2000 text or a Gazette scan containing it. No clause-level conclusion can responsibly be drawn from the title or index entry.
+- The 2023 Municipal Health Services By-law, 2017 remains relevant: section 11 is a conflict-only repeal provision. Without PN 93/2000, it is not possible to determine whether any provisions conflict or remain operative.
+
+**Status unchanged: NOT CHECKED YET.** Do not infer a home-aquarium ban, permit requirement or exemption. The missing instrument must be requested directly from Buffalo City.
+
+Official request route located:
+- Buffalo City Customer Care: customercare@buffalocity.gov.za; telephone 043 722 0660 or 086 111 3017.
+- Environmental Health Services, East London: 043 705 2901 / 2907.
+- Municipal postal address: PO Box 134, East London, 5200.
+
+Request the complete certified or official copy of PN 93/2000 as promulgated, every amendment or repeal notice, and confirmation whether it remains in force and applies to Greater East London. Also ask for the complete 2023 Municipal Health Services By-law if the municipality maintains a consolidated current version. Keep the legal status open until those records or a written municipal interpretation are received.
+
+Sources:
+- Buffalo City official by-law index, p. 2, item 10 and symbol legend: https://www.buffalocity.gov.za/CM/uploads/documents/8953223440797.pdf#page=2.
+- Buffalo City official contact page, Environmental Health Services and customer-care numbers: https://www.buffalocity.gov.za/contactus.php.
+- South African Government Buffalo City directory, customer-care email: https://www.gov.za/nso/about-government/contact-directory/ec-municipalities/buffalo-city-metropolitan-municipality.
+- Eastern Cape Gazette archive search: https://www3.saflii.org/za/gaz/ZAECPrGaz/.
