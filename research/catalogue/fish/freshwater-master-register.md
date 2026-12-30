@@ -233,14 +233,9 @@ Added to the canonical catalogue research read model as research candidates only
 
 | Common name | Scientific name | Canonical ID | Status |
 |---|---|---|---|
-| Cardinal tetra | *Paracheirodon axelrodi* | `paracheirodon-axelrodi` | Research candidate |
-| Harlequin rasbora | *Trigonostigma heteromorpha* | `trigonostigma-heteromorpha` | Research candidate |
-| Honey gourami | *Trichogaster chuna* | `trichogaster-chuna` | Research candidate |
-| Pearl gourami | *Trichopodus leerii* | `trichopodus-leerii` | Research candidate |
-| Ember tetra | *Hyphessobrycon amandae* | `hyphessobrycon-amandae` | Research candidate |
 | Chili rasbora | *Boraras brigittae* | `boraras-brigittae` | Research candidate |
 | Pearl danio | *Danio albolineatus* | `danio-albolineatus` | Research candidate |
 
-Accepted names and aliases were reconciled and the seven IDs were checked against the existing candidate map before insertion. NEMBA 2020 List 7 and the operative 2007 TOPS fish list were checked; no exact match was found. This is not blanket legal clearance. Gauteng permits are required for provincial import and sale of live freshwater fish; home-keeping status is not expressly decided by those sections. Other provincial and import checks remain outstanding.
+Accepted names and aliases were reconciled and the two IDs were checked against the existing candidate map before insertion. NEMBA 2020 List 7 and the operative 2007 TOPS fish list were checked; no exact match was found. This is not blanket legal clearance. Gauteng permits are required for provincial import and sale of live freshwater fish; home-keeping status is not expressly decided by those sections. Other provincial and import checks remain outstanding.
 
 Full evidence and screening notes: `research/catalogue/fish/freshwater-research-batch-87.md`.
