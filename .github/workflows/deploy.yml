@@ -285,6 +285,28 @@ jobs:
             console.log('PASS: Marine Batch 72 Strawberry Conch is searchable in Marine Water and its research profile renders identity, review status, references and legal hold.');
 
 
+
+            // Marine mollusc batch 73: verify Polished Nerite search and research profile.
+            await page.goto('https://spanseg-gif.github.io/AA/', { waitUntil: 'domcontentloaded', timeout: 60000 });
+            await page.locator('.nav-item').filter({ hasText: 'Marine Water' }).first().click();
+            await page.locator('.category-card').filter({ hasText: 'Snails and molluscs' }).first().click();
+            await page.locator('.dashboard-tile').filter({ hasText: 'Reef-associated snails' }).first().click();
+            const polishedNeriteSearch = page.locator('.directory-search input').last();
+            await polishedNeriteSearch.fill('Polished Nerite');
+            const polishedNeriteGrid = page.locator('.candidate-research-grid:visible').last();
+            const polishedNeriteRow = polishedNeriteGrid.locator('[aria-label="Open Polished Nerite individual entry"]');
+            await polishedNeriteRow.waitFor({ state: 'visible', timeout: 20000 });
+            await polishedNeriteRow.click();
+            const polishedNeriteCard = page.locator('.candidate-research-card:visible').filter({ hasText: 'Polished Nerite' }).first();
+            await polishedNeriteCard.waitFor({ state: 'visible', timeout: 20000 });
+            await polishedNeriteCard.locator('details summary').click();
+            const polishedNeriteText = await polishedNeriteCard.innerText();
+            if (!polishedNeriteText.includes('Nerita polita')) throw new Error('Batch 73 Polished Nerite is missing its accepted scientific identity.');
+            if (!polishedNeriteText.includes('Research candidate')) throw new Error('Batch 73 Polished Nerite review status is missing.');
+            if (!polishedNeriteText.includes('References:')) throw new Error('Batch 73 Polished Nerite is missing its compact references line.');
+            if (!polishedNeriteText.includes('NOT CHECKED YET')) throw new Error('Batch 73 Polished Nerite legal hold is missing.');
+            console.log('PASS: Marine Batch 73 Polished Nerite is searchable in Marine Water and its research profile renders identity, review status, references and legal hold.');
+
             // Marine crustacean batch 03: confirm the group is browseable and the individual research card opens in Marine Water.
             await page.goto('https://spanseg-gif.github.io/AA/', { waitUntil: 'domcontentloaded', timeout: 60000 });
             await page.locator('.nav-item').filter({ hasText: 'Marine Water' }).first().click();
