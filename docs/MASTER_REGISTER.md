@@ -2319,3 +2319,12 @@ Catalogue entries 151–180 have undergone an initial Feeding evidence inventory
 - The District Municipality provides municipal health services across Mahikeng, Ditsobotla, Ramotshere Moiloa, Ratlou and Tswaing. District-level aquarium-fish status remains NOT CHECKED YET pending the enacted instrument or written confirmation. Mahikeng's 2008 local animal-keeping by-law remains a separate unresolved item.
 - Applied the district notice and official source links to freshwater/brackish and marine-only fish profiles, legal register and regression tests. No fish species were added or removed.
 - Sources: https://www.nmmdm.gov.za/bylaws/; https://www.nmmdm.gov.za/download/municipal-health-services-draft-by-laws/; https://www.nmmdm.gov.za/.
+
+
+## Ramotshere Moiloa animal-keeping by-law legal hold — 30 December 2026
+
+- Confirmed that the **By-law Relating to the Keeping of Animals** was promulgated as Local Authority Notice 107 of 2015 in North West Provincial Gazette 7511 on 3 August 2015.
+- The full operative text has not yet been obtained for review. The Municipality's current online by-law page does not list it, but that incomplete web list is not proof of repeal.
+- The 2014/2015 annual report described animal licensing/control and public-nuisance control as local responsibilities; later competency information needs reconciliation. The fish/pet definitions and any household permit rule remain NOT CHECKED YET.
+- Applied the unresolved notice and sources to freshwater/brackish and marine-only fish profiles, legal register and regression tests. No fish species were added or removed.
+- Sources: https://archive.opengazettes.org.za/archive/ZA-NW/2015/provincial-gazette-ZA-NW-vol-258-no-7511-dated-2015-08-03.pdf; https://ramotshere.gov.za/documents/laws; https://www.ramotshere.gov.za/sites/default/files/2025-05/IDP%202025.docx%202.pdf.
