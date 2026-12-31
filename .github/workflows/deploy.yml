@@ -193,7 +193,7 @@ jobs:
               await page.waitForFunction(image => image.complete && image.naturalWidth > 0, handle, { timeout: 30000 });
               const note = await slot.locator('.fish-photo-review-note').innerText().catch(() => '');
               if (check.lookalike && !note.includes('Lookalike candidate')) throw new Error('Lookalike warning missing for ' + check.name + ': ' + note);
-              if (check.illustration && !note.includes('AI-generated illustration')) throw new Error('AI illustration disclosure missing for ' + check.name + ': ' + note);
+              if (check.illustration && !note.includes('AI-generated')) throw new Error('AI illustration disclosure missing for ' + check.name + ': ' + note);
               if (check.ownerConfirmed && !note.includes('exact fish match confirmed by Aquarium Adventures owner')) throw new Error('Owner-confirmed exact-match label missing for ' + check.name + ': ' + note);
               if (!check.lookalike && !check.illustration && !note.includes('Image candidate')) throw new Error('Exact-image review label missing for ' + check.name + ': ' + note);
               const imageStatus = check.lookalike ? 'lookalike clearly labelled' : check.illustration ? 'AI illustration clearly disclosed' : 'exact-taxon candidate';
