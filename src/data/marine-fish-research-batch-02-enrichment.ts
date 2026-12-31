@@ -200,7 +200,7 @@ export const MARINE_FISH_RESEARCH_BATCH_02_ENRICHMENT: Record<string, Partial<Fi
       { label: 'Blue Zoo Aquatics — Yellow Coris Wrasse sand-bed and feeding notes', url: 'https://www.bluezooaquatics.com/products/000889/yellow-coris-wrasse' },
       { label: 'Aquagroup — Yellow Wrasse habitat and reef cautions', url: 'https://aquagroup.co.uk/products/yellow-wrasse-coral-sea' }
     ]
-  }
+  },
   'blue-green-chromis': {
     adultSizeAndFootprint: 'Adults reach about 9–10 cm. Fluval recommends at least 120 L (30 US gallons) and notes that this active shoaling fish benefits from larger volumes. OATA recommends at least 200 L for a group of chromis/damselfish; treat that as a group-level starting guide, not a validated minimum for every layout. Provide open midwater swimming space and branching rock or coral-like shelter.',
     originAndHabitat: 'Indo-Pacific, from the east coast of Africa through the central Pacific. Naturally forms shoals around branching hard corals in lagoons and reef areas where current carries planktonic food.',
