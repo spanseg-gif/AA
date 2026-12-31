@@ -113,17 +113,24 @@ function parseCandidate(object) {
 }
 
 async function fetchJson(url, attempt = 0) {
-  const response = await fetch(url, {
-    headers: { 'User-Agent': 'AquariumAdventures/1.0 (catalogue image discovery; contact via GitHub repository)' },
-    signal: AbortSignal.timeout(20000)
-  });
-  if (response.status === 429 || response.status >= 500) {
-    if (attempt >= 5) throw new Error('iNaturalist API returned ' + response.status);
-    const retryAfter = Number(response.headers.get('retry-after') || 0);
-    await delay(Math.max(retryAfter * 1000, 1500 * (attempt + 1)));
+  let response;
+  try {
+    response = await fetch(url, {
+      headers: { 'User-Agent': 'AquariumAdventures/1.0 (catalogue image discovery; contact via GitHub repository)' },
+      signal: AbortSignal.timeout(12000)
+    });
+  } catch (error) {
+    if (attempt >= 2) throw error;
+    await delay(750 * (attempt + 1));
     return fetchJson(url, attempt + 1);
   }
-  if (!response.ok) throw new Error('iNaturalist API returned ' + response.status + ' for ' + url);
+  if (response.status === 429 || response.status >= 500) {
+    if (attempt >= 2) throw new Error('Image source API returned ' + response.status);
+    const retryAfter = Number(response.headers.get('retry-after') || 0);
+    await delay(Math.min(Math.max(retryAfter * 1000, 750 * (attempt + 1)), 5000));
+    return fetchJson(url, attempt + 1);
+  }
+  if (!response.ok) throw new Error('Image source API returned ' + response.status + ' for ' + url);
   return response.json();
 }
 
@@ -177,7 +184,7 @@ async function findCommonsCandidate(record) {
     url.searchParams.set('list', 'search');
     url.searchParams.set('srsearch', 'filetype:bitmap "' + term.replace(/"/g, '') + '"');
     url.searchParams.set('srnamespace', '6');
-    url.searchParams.set('srlimit', '12');
+    url.searchParams.set('srlimit', '8');
     url.searchParams.set('format', 'json');
     url.searchParams.set('formatversion', '2');
     const payload = await fetchJson(url);
@@ -291,15 +298,20 @@ const summary = {
   skippedUnresolvedOrAlreadyCovered: discoveryPool.length - eligible.length,
   errors: []
 };
-for (let index = 0; index < eligible.length; index++) {
-  const record = eligible[index];
+let nextIndex = 0;
+async function processRecord(record, index) {
+  let inaturalistCandidate = null;
   try {
-    const inaturalistCandidate = await findINaturalistCandidate(record);
-    if (inaturalistCandidate) {
-      existing[record.id] = inaturalistCandidate;
-      summary.attached++;
-    } else {
-      summary.noLicensedObservation++;
+    inaturalistCandidate = await findINaturalistCandidate(record);
+  } catch (error) {
+    summary.errors.push({ id: record.id, source: 'iNaturalist', message: String(error?.message || error) });
+  }
+  if (inaturalistCandidate) {
+    existing[record.id] = inaturalistCandidate;
+    summary.attached++;
+  } else {
+    summary.noLicensedObservation++;
+    try {
       const commonsCandidate = await findCommonsCandidate(record);
       if (commonsCandidate) {
         existing[record.id] = commonsCandidate;
@@ -307,15 +319,19 @@ for (let index = 0; index < eligible.length; index++) {
       } else {
         summary.commonsNoMatch++;
       }
+    } catch (error) {
+      summary.errors.push({ id: record.id, source: 'Wikimedia Commons', message: String(error?.message || error) });
     }
-  } catch (error) {
-    summary.errors.push({ id: record.id, message: String(error?.message || error) });
   }
-  if ((index + 1) % 10 === 0) {
-    console.log('Processed ' + (index + 1) + '/' + eligible.length + '; attached ' + (summary.attached + summary.commonsAttached));
-  }
-  await delay(500);
+  console.log('Processed ' + (index + 1) + '/' + eligible.length + ' (' + record.commonName + '); attached ' + (summary.attached + summary.commonsAttached));
 }
+const concurrency = 3;
+await Promise.all(Array.from({ length: Math.min(concurrency, eligible.length) }, async () => {
+  while (nextIndex < eligible.length) {
+    const index = nextIndex++;
+    await processRecord(eligible[index], index);
+  }
+}));
 
 fs.mkdirSync(path.dirname(outputPath), { recursive: true });
 fs.writeFileSync(outputPath, JSON.stringify(existing, null, 2) + '\n');
