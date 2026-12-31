@@ -114,6 +114,8 @@ function parseCandidate(object) {
 
 async function fetchJson(url, attempt = 0) {
   let response;
+  // Keep requests gentle for public biodiversity APIs; this script runs across many taxa.
+  await delay(1500);
   try {
     response = await fetch(url, {
       headers: { 'User-Agent': 'AquariumAdventures/1.0 (catalogue image discovery; contact via GitHub repository)' },
@@ -121,13 +123,18 @@ async function fetchJson(url, attempt = 0) {
     });
   } catch (error) {
     if (attempt >= 2) throw error;
-    await delay(750 * (attempt + 1));
+    await delay(2000 * (attempt + 1));
     return fetchJson(url, attempt + 1);
   }
   if (response.status === 429 || response.status >= 500) {
     if (attempt >= 2) throw new Error('Image source API returned ' + response.status);
-    const retryAfter = Number(response.headers.get('retry-after') || 0);
-    await delay(Math.min(Math.max(retryAfter * 1000, 750 * (attempt + 1)), 5000));
+    const retryHeader = response.headers.get('retry-after') || '';
+    const retrySeconds = Number(retryHeader);
+    const retryDateMs = Date.parse(retryHeader) - Date.now();
+    const retryMs = Number.isFinite(retrySeconds) && retrySeconds > 0
+      ? retrySeconds * 1000
+      : (Number.isFinite(retryDateMs) && retryDateMs > 0 ? retryDateMs : 15000 * (attempt + 1));
+    await delay(Math.min(Math.max(retryMs, 15000), 120000));
     return fetchJson(url, attempt + 1);
   }
   if (!response.ok) throw new Error('Image source API returned ' + response.status + ' for ' + url);
@@ -325,7 +332,7 @@ async function processRecord(record, index) {
   }
   console.log('Processed ' + (index + 1) + '/' + eligible.length + ' (' + record.commonName + '); attached ' + (summary.attached + summary.commonsAttached));
 }
-const concurrency = 3;
+const concurrency = 1;
 await Promise.all(Array.from({ length: Math.min(concurrency, eligible.length) }, async () => {
   while (nextIndex < eligible.length) {
     const index = nextIndex++;
