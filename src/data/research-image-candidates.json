@@ -4276,5 +4276,17 @@
     "imageTargetScientificName": "Petitella bleheri",
     "imageReviewedAt": "2026-12-31",
     "imageNotes": "Scientific-name match found through an individual Wikimedia Commons file search. Licence metadata was present; human visual identity review is still required."
+  },
+  "caridina-caerulea": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/45/Caridina_caerulea_%2810.3897-zookeys.1009.54303%29_Figure_2_%28cropped-C%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Caridina_caerulea_(10.3897-zookeys.1009.54303)_Figure_2_(cropped-C).jpg",
+    "imageCredit": "Klotz W, von Rintelen T, Wowor D, Lukhaup C, von Rintelen K (2021) Lake Poso's shrimp fauna revisited: the description of five new species of the genus Caridina (Crustacea, Decapoda, Atyidae) more than doubles the number of endemic lacustrine species. ZooKeys 1009: 81-122.",
+    "imageLicense": "CC BY 4.0",
+    "imageStatus": "needs_review",
+    "imageMatchType": "exact",
+    "imageTargetId": "caridina-caerulea",
+    "imageTargetScientificName": "Caridina caerulea von Rintelen & Cai, 2009",
+    "imageReviewedAt": "2026-12-31",
+    "imageNotes": "Scientific-name match found through an individual Wikimedia Commons file search. Licence metadata was present; human visual identity review is still required."
   }
 }
