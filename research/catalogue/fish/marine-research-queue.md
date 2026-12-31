@@ -249,3 +249,15 @@ Do not add a candidate first and check legal restrictions later. Each section re
 - No image attached; no exact live-specimen image with verified reuse rights was cleared in this batch.
 - Detailed review: `research/catalogue/invertebrates/marine-mollusc-batch-91.md`.
 
+
+## Marine mollusc research batch 92 — Oxpalate Nerite evidence update — 31 December 2026
+
+- **No new catalogue identity added.** Oxpalate Nerite (*Nerita albicilla*) already exists as `za-marine-nerita-albicilla` from Batch 14. Batch 92 enriches that exact record only; no duplicate entry or alias record was created.
+- WoRMS recognises *Nerita albicilla* Linnaeus, 1758 (AphiaID 216254); *Nerita (Theliostyla) albicilla* is an alternate representation. Other historical names are retained only as taxonomic search aliases where supported.
+- Field sources place it on shallow rocky shores, platforms, pools and crevices in the Indo-West Pacific. The Solitary Islands Underwater Research Group reports common shell height around 16 mm and maximum 24 mm; Reeflex gives 2–2.5 cm, while Saltcorner reports 4 cm. The 4 cm value is retained as a conflicting upper report, not typical size.
+- Aquarium references describe grazing on film algae, diatoms, filamentous algae and cyanobacteria. Saltcorner warns that it is sensitive to salinity changes and suggests seaweed/nori or vegetable-based tablets if natural algae is inadequate. SeaLifeBase records a broader feeding category; do not claim it is exclusively algivorous.
+- A single-source 50 L aquarium recommendation is not adopted as a universal minimum. No blanket reef-safe or tropical suitability claim is made.
+- Pre-update duplicate check matched the accepted name and alternate representation to the existing canonical record. No new record was created.
+- The AA legal-exclusion register and official Marine TOPS Notice 476/2017 text were checked for the name; no exact Nerita listing was found in the Gazette text. This is not blanket legal clearance. MLRA Regulation 55(1) and DFFE marine-invertebrate home-possession interpretation remain unresolved. Home keeping stays NOT CHECKED YET. No wild collection/trade permission is implied.
+- Full evidence and source details: `research/catalogue/invertebrates/marine-mollusc-batch-92.md`.
+
