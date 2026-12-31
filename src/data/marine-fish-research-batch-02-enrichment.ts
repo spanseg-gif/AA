@@ -201,4 +201,43 @@ export const MARINE_FISH_RESEARCH_BATCH_02_ENRICHMENT: Record<string, Partial<Fi
       { label: 'Aquagroup — Yellow Wrasse habitat and reef cautions', url: 'https://aquagroup.co.uk/products/yellow-wrasse-coral-sea' }
     ]
   }
+  'blue-green-chromis': {
+    adultSizeAndFootprint: 'Adults reach about 9–10 cm. Fluval recommends at least 120 L (30 US gallons) and notes that this active shoaling fish benefits from larger volumes. OATA recommends at least 200 L for a group of chromis/damselfish; treat that as a group-level starting guide, not a validated minimum for every layout. Provide open midwater swimming space and branching rock or coral-like shelter.',
+    originAndHabitat: 'Indo-Pacific, from the east coast of Africa through the central Pacific. Naturally forms shoals around branching hard corals in lagoons and reef areas where current carries planktonic food.',
+    waterAndStability: 'Fishkeeper reports 23–27°C, specific gravity 1.020–1.025 and pH 8.1–8.4; Fluval gives 22–27°C, pH 8.1–8.4 and salinity 1.020–1.025. OATA group guidance overlaps at 24–26°C, SG 1.020–1.025, pH 7.9–8.3 and 8–12 dKH. Keep salinity and temperature stable and ammonia and nitrite at zero.',
+    socialBehaviour: 'A peaceful, active shoaling damselfish. OATA recommends groups of at least five and Fishkeeper recommends six or more; keeping a proper group reduces the risk of one individual being persistently targeted. A larger group needs more swimming room and mature filtration. Do not confuse its peaceful shoaling behaviour with the territorial behaviour of many other damselfishes.',
+    dietAndHealth: 'Omnivorous plankton feeder. Offer small marine pellets or quality flakes supplemented with frozen mysis, enriched brine shrimp and other small planktonic foods. OATA recommends feeding twice daily, only what is eaten within a few minutes. Ensure all fish feed, remove leftovers and avoid adding a large shoal to a system that cannot process the increased waste.',
+    communitySuitability: { verdict: 'Conditional' as const, reason: 'Generally peaceful and reef-compatible when kept in an appropriate group, but requires open swimming space, stable water and enough group members to distribute social pressure. Avoid aggressive tankmates that can outcompete or intimidate it.' },
+    sources: [
+      { label: 'OATA — Chromis and damselfish care, group size, feeding and water values', url: 'https://ornamentalfish.org/what-we-do/advice-information/care-sheets/caresheets-marine-fish/how-to-look-after-chromis-damselfish/' },
+      { label: 'Fishkeeper — Green Chromis species profile and shoaling needs', url: 'https://www.fishkeeper.co.uk/fish/marine/damselfish/green-chromis-' },
+      { label: 'Fluval — Green Chromis species spotlight and minimum aquarium guidance', url: 'https://fluvalaquatics.com/uk/wp-content/uploads/2022/02/Species-Spotlight_Green-Chromis_EN.pdf' }
+    ]
+  },
+  'pterapogon-kauderni': {
+    adultSizeAndFootprint: 'Adults reach about 8 cm. A published husbandry paper recommends a footprint of about 100 × 50 cm for three adults and stresses the need for shelter; this is a study-specific husbandry example, not a universal minimum. Provide shaded crevices, rock or artificial seagrass, and enough bottom area for individuals to establish space.',
+    originAndHabitat: 'Endemic to the Banggai Islands of Indonesia, with a naturally restricted distribution. It shelters among branching corals, sea urchins and seagrass-like structure in shallow coastal habitats. Do not assume it is naturally widespread across the Indo-Pacific.',
+    waterAndStability: 'Aquarium Industries gives 24–26°C, pH 8.0–8.4 and specific gravity 1.020–1.025. Maintain stable marine salinity, good filtration and gentle-to-moderate flow around sheltered resting areas; keep ammonia and nitrite at zero.',
+    socialBehaviour: 'A paternal mouthbrooder. Adults can be kept singly or as a compatible pair; groups may be maintained in sufficiently large, structured aquariums, but aggression can increase when pairs form and defend space. Provide multiple shelters and monitor for chasing, fin damage and food exclusion.',
+    dietAndHealth: 'Carnivorous. Offer varied small meaty foods such as live or frozen brine shrimp, mysis, chopped shrimp, krill and other appropriately sized crustaceans. A published husbandry paper reports adult feeding one to three times daily with varied foods. Some individuals initially refuse dry foods; begin with accepted live or frozen foods and only transition gradually if the fish feeds reliably. Remove uneaten food.',
+    communitySuitability: { verdict: 'Conditional' as const, reason: 'A relatively peaceful, reef-compatible cardinalfish, but it needs sheltered habitat and careful social planning. Avoid boisterous tankmates and do not assume several adults will remain harmonious once pairs form.' },
+    sources: [
+      { label: 'Aquarium Industries — Banggai Cardinalfish care sheet, water values and mouthbrooding', url: 'https://www.aquariumindustries.com.au/wp-content/uploads/2015/03/Banggai-Cardinal.pdf' },
+      { label: 'Banggai Cardinalfish husbandry paper — group housing and adult feeding', url: 'https://abwak.org/wp-content/uploads/2020/06/Banggai-Cardinalfish-2008.pdf' },
+      { label: 'Saltwaterfish.com — captive-bred availability and acclimation to prepared foods', url: 'https://www.saltwaterfish.com/content-banggai-cardinalfish-care-facts' }
+    ]
+  },
+  'sphaeramia-nematoptera': {
+    adultSizeAndFootprint: 'Adults reach about 8–9 cm. Coralife lists 20 US gallons (about 76 L) as a starting minimum, while LiveAquaria recommends 30 US gallons (about 114 L) for a small group. Use the larger figure when keeping a group and provide sheltered swimming space rather than relying on volume alone.',
+    originAndHabitat: 'Western Pacific. By day it shelters in shaded reef crevices, branching coral and seagrass-like cover in sheltered bays and lagoons; it is more active feeding after dark.',
+    waterAndStability: 'Fishkeeper gives 22–28°C, specific gravity 1.023–1.025 and pH 8.1–8.4. Coralife lists 23–27°C, SG 1.020–1.025 and pH 8.0–8.4. These sources overlap around 23–27°C, SG 1.023–1.025 and pH 8.1–8.4; keep the aquarium stable and well filtered.',
+    socialBehaviour: 'A peaceful, slow-moving cardinalfish. Group guidance differs: Fishkeeper recommends groups of eight or more, while Coralife notes that individuals can be kept singly and that dominance hierarchies may develop in groups. If kept in a group, use a suitably larger aquarium, add similar-sized fish together and provide many shaded retreats. Avoid boisterous tankmates.',
+    dietAndHealth: 'Carnivorous and often initially reluctant to accept dry food. Offer small meaty foods such as mysis, enriched brine shrimp, small crustaceans and appropriate frozen preparations; gradually introduce quality pellets or flakes only after it is feeding well. It may feed more readily in low light or after dark. Feed measured portions and remove leftovers.',
+    communitySuitability: { verdict: 'Suitable with care' as const, reason: 'Generally peaceful and reef-compatible, but slow to feed and easily outcompeted by boisterous fish. Provide shaded cover and choose either a single specimen or a properly sized group; do not place it with predators or aggressive feeders.' },
+    sources: [
+      { label: 'Coralife — Pajama Cardinalfish care guide and paternal mouthbrooding', url: 'https://www.coralifeproducts.com/-/media/Project/OneWeb/Coralife/Files/Care-Guide-PDFS/CL_CareGuide_PajamaCardinalFish_Feb24.pdf' },
+      { label: 'Fishkeeper — Pyjama Cardinalfish habitat, group size and water values', url: 'https://www.fishkeeper.co.uk/fish/marine/miscellaneous-fish/pyjama-cardinalfish-' },
+      { label: 'LiveAquaria — Pajama Cardinalfish group, diet and aquarium guidance', url: 'https://www.liveaquaria.com/products/pajama-cardinalfish?variant=48508759900403' }
+    ]
+  },
 };
