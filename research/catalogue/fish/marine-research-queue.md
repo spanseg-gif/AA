@@ -237,3 +237,15 @@ Do not add a candidate first and check legal restrictions later. Each section re
 - No image is attached because no exact live-animal image with verified reuse rights was cleared in this batch.
 - Detailed review: `research/catalogue/invertebrates/marine-mollusc-batch-90.md`.
 
+
+## Marine mollusc research batch 91 — Dotted Dove Shell — 31 December 2026
+
+- Added one research-only marine gastropod candidate: Dotted Dove Shell (*Euplica scripta*), canonical ID `za-marine-euplica-scripta`.
+- Current WoRMS and CSIRO CAAB taxonomy recognise *Euplica scripta*; *Euplica versicolor*, *Columbella versicolor* and *Pyrene versicolor* are retained as searchable synonyms/trade aliases. An older BISMAL record reverses the accepted-name relationship, so the discrepancy is documented.
+- Pre-add screen checked the AA legal-exclusion register, NEMBA 2020 List 10, NEMBA 2016 List 11, MLRA Regulations Annexure 9, Marine TOPS Notice 476/2017 and CITES appendices. No exact name/synonym or applicable higher-taxon listing was identified. This is not blanket legal clearance.
+- Reported adult size is approximately 1–2 cm. Aquarium references describe detritus/biofilm scavenging, but AquaPortail cautions that its small size makes it ineffective as a meaningful algae-control animal. Do not market it as an algae cleaner.
+- Species-specific long-term care, feeding frequency, minimum tank size and reliable captive breeding are not established. It remains research-only.
+- MLRA Regulation 55(1) home-possession status remains NOT CHECKED YET pending written DFFE clarification.
+- No image attached; no exact live-specimen image with verified reuse rights was cleared in this batch.
+- Detailed review: `research/catalogue/invertebrates/marine-mollusc-batch-91.md`.
+
