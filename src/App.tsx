@@ -887,7 +887,7 @@ function App() {
                       <article className="catalogue-progress-tile"><strong>{CATALOGUE_COUNTS.fishResearchOutstanding}</strong><span>no research content yet</span></article>
                       <article className="catalogue-progress-tile"><strong>{CATALOGUE_COUNTS.completedProfiles}</strong><span>fully completed profiles</span></article>
                     </div>
-                    <p>Partially filled profiles are counted as research started, not outstanding. A profile is outstanding here only when its research fields and applied notes contain no substantive information.</p>
+                    <p>Partially filled profiles are counted as research started, not outstanding. A profile is outstanding only when all nine research fields, its community-suitability explanation and its applied research notes contain no substantive information. Fully complete means all nine fields and the suitability explanation are substantive, at least one source is recorded, and no unresolved items remain.</p>
                     <div className="catalogue-water-counts"><span>Freshwater: <strong>{CATALOGUE_COUNTS.fishFreshwater}</strong></span><span>Brackish: <strong>{CATALOGUE_COUNTS.fishBrackish}</strong></span><span>Marine: <strong>{CATALOGUE_COUNTS.fishMarine}</strong></span><span>Unassigned: <strong>{CATALOGUE_COUNTS.fishWaterTypeUnassigned}</strong></span></div>
                     <small>Water-type counts can overlap for species with more than one evidenced habitat; they are not added together to calculate unique fish.</small>
                   </section>
