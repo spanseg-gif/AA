@@ -11,9 +11,9 @@ All 15 IDs, scientific names and common-name titles were checked against the bou
 
 | Common name | Scientific name | AA category | Water assignment | Canonical ID |
 |---|---|---|---|---|
-| Ocellaris clownfish | *Amphiprion ocellaris* | Damselfish | Marine | `amphiprion-ocellaris` |
-| Percula clownfish | *Amphiprion percula* | Damselfish | Marine | `amphiprion-percula` |
-| Tomato clownfish | *Amphiprion frenatus* | Damselfish | Marine | `amphiprion-frenatus` |
+| Ocellaris clownfish | *Amphiprion ocellaris* | Clownfish | Marine | `amphiprion-ocellaris` |
+| Percula clownfish | *Amphiprion percula* | Clownfish | Marine | `amphiprion-percula` |
+| Tomato clownfish | *Amphiprion frenatus* | Clownfish | Marine | `amphiprion-frenatus` |
 | Sapphire devil damselfish | *Chrysiptera cyanea* | Damselfish | Marine | `chrysiptera-cyanea` |
 | Humbug dascyllus | *Dascyllus aruanus* | Damselfish | Marine | `dascyllus-aruanus` |
 | Yellowtail damselfish | *Chrysiptera parasema* | Damselfish | Marine | `chrysiptera-parasema` |
