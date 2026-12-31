@@ -332,7 +332,7 @@ async function findINaturalistCandidate(record) {
 }
 
 const baseCandidates = extractObjects(source, 'CATALOGUE_RESEARCH_CANDIDATES_BASE').map(parseCandidate);
-const candidateModuleImports = [...source.matchAll(/import\\s+\\{\\s*([A-Z0-9_]+)\\s*\\}\\s+from\\s+['"]\\.\\/([^'"]+)['"]/g)]
+const candidateModuleImports = [...source.matchAll(/import\s+\{\s*([A-Z0-9_]+)\s*\}\s+from\s+['"]\.\/([^'"]+)['"]/g)]
   .filter(match => match[1].includes('RESEARCH_CANDIDATES_'));
 const importedCandidates = candidateModuleImports.flatMap(([ , declarationName, moduleName ]) => {
   const modulePath = path.join('src/data', moduleName + '.ts');
