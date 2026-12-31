@@ -3411,7 +3411,7 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATAL
     subcategory: 'Nerite-type snails',
     waterTypes: ['Freshwater'],
     summary: 'A dark-shelled nerite recorded from shallow coastal streams in KwaZulu-Natal and Mozambique. South African aquarium sellers list it by species name.',
-    caution: 'Research-only candidate, not a stocking approval. The Water Research Commission records it from shallow coastal streams and reports a shell size up to about 30 mm. Nerites graze algae and biofilm; do not assume a clean aquarium will provide enough natural food. Species-specific captive breeding and larval salinity requirements remain insufficiently established. Brackish compatibility may occur during the life cycle, but the adult aquarium placement remains Freshwater. South African home keeping is not yet fully checked across all provinces; do not collect wild specimens or release aquarium livestock.',
+    caution: 'Research-only candidate, not a stocking approval. It is recorded from shallow coastal streams and reaches a shell size of about 30 mm. Nerites graze algae and biofilm; do not assume a clean aquarium will provide enough natural food. Species-specific captive breeding and larval salinity requirements remain insufficiently established. Brackish compatibility may occur during the life cycle, but the adult aquarium placement remains Freshwater. South African home keeping is not yet fully checked across all provinces; do not collect wild specimens or release aquarium livestock.',
     sourceUrl: 'https://www.wrc.org.za/wp-content/uploads/mdocs/TT-182-02.pdf#page=79',
     batch: 96,
     imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Neritina_pulligera.jpg?width=900',
@@ -3425,7 +3425,9 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATAL
       'https://www.wrc.org.za/wp-content/uploads/mdocs/TT-182-02.pdf#page=79',
       'https://www.fishi-pedia.com/molluscs/neritina-pulligera',
       'https://commons.wikimedia.org/wiki/File:Neritina_pulligera.jpg',
-      'https://www.dffe.gov.za/sites/default/files/gazetted_notices/nemba_invasivespecieslist_g43726gon1003.pdf#page=43'
+      'https://www.dffe.gov.za/sites/default/files/gazetted_notices/nemba_invasivespecieslist_g43726gon1003.pdf#page=43',
+      'https://cites.org/eng/app/appendices.php',
+      'https://checklist.cites.org/'
     ],
     researchNotes: [
       'The species is recorded from shallow coastal streams along Mozambique and KwaZulu-Natal as far south as Durban. Its shell is dark with a usually orange inner aperture band; reported size reaches about 22.5 × 29.9 mm.',
@@ -3459,7 +3461,9 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATAL
       'https://www.wrc.org.za/wp-content/uploads/mdocs/TT-182-02.pdf#page=79',
       'https://www.aquainfo.nl/en/article/vittina-natalensis-zebra-nerite-snail/',
       'https://commons.wikimedia.org/wiki/File:Neritina_natalensis.jpg',
-      'https://www.dffe.gov.za/sites/default/files/gazetted_notices/nemba_invasivespecieslist_g43726gon1003.pdf#page=43'
+      'https://www.dffe.gov.za/sites/default/files/gazetted_notices/nemba_invasivespecieslist_g43726gon1003.pdf#page=43',
+      'https://cites.org/eng/app/appendices.php',
+      'https://checklist.cites.org/'
     ],
     researchNotes: [
       'The former combination Neritina natalensis is recorded from coastal lowlands of Mozambique and KwaZulu-Natal southwards to the Umzimkulu River. Current taxonomic usage is Vittina natalensis; Neritina natalensis is retained as a searchable former combination.',
@@ -3493,7 +3497,9 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATAL
       'https://www.wrc.org.za/wp-content/uploads/mdocs/TT-182-02.pdf#page=83',
       'https://www.fws.gov/sites/default/files/documents/2025-04/ecological-risk-screening-summary-spike-topped-applesnail.pdf#page=5',
       'https://www.dffe.gov.za/sites/default/files/gazetted_notices/nemba_invasivespecieslist_g43726gon1003.pdf#page=43',
-      'https://commons.wikimedia.org/wiki/File:Pomacea_diffusa_(2).JPG'
+      'https://commons.wikimedia.org/wiki/File:Pomacea_diffusa_(2).JPG',
+      'https://cites.org/eng/app/appendices.php',
+      'https://checklist.cites.org/'
     ],
     researchNotes: [
       'A South African shop lists Assorted Apple Snails under Pomacea diffusa and reports an adult size of 5–7 cm, temperature 18–28°C, pH 7–8 and egg laying above the waterline. The page was out of stock when checked; it is evidence of a South African shop listing, not current stock.',
