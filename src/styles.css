@@ -1545,3 +1545,6 @@ figure.fish-additional-photo-tile { cursor: default; }
     max-height: 92px;
   }
 }
+
+/* Mobile category-page heading: keep the Home control and breadcrumb on separate, readable lines. */
+@media(max-width:640px){.section-page>.back-button{display:flex;width:max-content;max-width:100%;position:relative;clear:both;margin:0 0 14px;line-height:1.4}.section-page>.eyebrow{display:block;position:relative;clear:both;margin:0 0 8px;line-height:1.5;overflow-wrap:anywhere}.section-page>h1{clear:both;margin-top:8px}}
