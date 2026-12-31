@@ -19,6 +19,12 @@ export const FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_101: CatalogueResearchCandida
       'It grazes algae and biofilm and accepts small prepared, frozen and vegetable foods. Avoid claiming that it will eliminate hair algae in every aquarium.',
       'Larvae require brackish/marine rearing conditions; routine freshwater-only breeding is not expected.',
     ]
+      imageUrl: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Amano_Shrimp.jpg/960px-Amano_Shrimp.jpg",
+    imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Amano_Shrimp.jpg",
+    imageCredit: "Atulbhats",
+    imageLicense: "CC BY-SA 4.0",
+    imageStatus: "cleared",
+    imageMatchType: "exact",
   },
   {
     id: 'atyopsis-moluccensis',
@@ -38,6 +44,12 @@ export const FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_101: CatalogueResearchCandida
       'Filter-feeding fans capture fine suspended particles. Target-feed powdered foods or fine suspended foods into the current; do not rely on ordinary sinking pellets or algae grazing.',
       'Do not transfer a generic filter-shrimp care sheet to Atya gabonensis; they are separate genera and species.',
     ]
+      imageUrl: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Atyopsis_moluccensis.jpg/960px-Atyopsis_moluccensis.jpg",
+    imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Atyopsis_moluccensis.jpg",
+    imageCredit: "Kacper Aleksander",
+    imageLicense: "CC BY-SA 4.0",
+    imageStatus: "cleared",
+    imageMatchType: "exact",
   },
   {
     id: 'atya-gabonensis',
@@ -57,6 +69,12 @@ export const FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_101: CatalogueResearchCandida
       'It is a filter feeder. Provide a current-facing perch and supplemental fine food; do not assume tank detritus or algae will provide enough nutrition.',
       'Captive reproduction is difficult because larval development uses brackish or marine water before juveniles return to freshwater.',
     ]
+      imageUrl: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Atya_gabonensis_trio.jpg/960px-Atya_gabonensis_trio.jpg",
+    imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Atya_gabonensis_trio.jpg",
+    imageCredit: "Ursus sapien",
+    imageLicense: "CC BY-SA 3.0",
+    imageStatus: "cleared",
+    imageMatchType: "exact",
   },
   {
     id: 'palaemon-paludosus',
@@ -76,6 +94,13 @@ export const FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_101: CatalogueResearchCandida
       'Omnivorous nocturnal feeder consuming algae, aquatic insects and plant/animal detritus. Exact captive feeding frequency and long-term aquarium lifespan need further species-specific evidence.',
       'The USGS account documents a free-swimming larval stage and a short annual life cycle in some populations; do not assume it behaves like Neocaridina.',
     ]
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Palaemon_paludosus_%28I1689%29_0992_%2825496984387%29.jpg/800px-Palaemon_paludosus_%28I1689%29_0992_%2825496984387%29.jpg",
+    imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Palaemon_paludosus_(I1689)_0992_(25496984387).jpg",
+    imageCredit: "Smithsonian Environmental Research Center",
+    imageLicense: "CC BY 2.0",
+    imageStatus: "cleared",
+    imageMatchType: "exact",
+    imageNotes: "Exact species photograph; the specimen was photographed after preservation in ethanol, so it is not a live aquarium view.",
   },
   {
     id: 'caridina-babaulti',
@@ -94,6 +119,13 @@ export const FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_101: CatalogueResearchCandida
       'Sources give different captive ranges: one specialist retailer reports pH 6.5–8, GH 4–14 and 24–28°C; another suggests aquarium salt or light brackish conditions. This conflict is unresolved and must not be converted into a published consensus range.',
       'Like other dwarf shrimp it grazes microscopic food and biofilm; exact captive diet, adult size, lifespan and breeding protocol require more reliable species-specific sources.',
     ]
+      imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Caridina-cf-babaulti-green.jpg/960px-Caridina-cf-babaulti-green.jpg",
+    imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Caridina-cf-babaulti-green.jpg",
+    imageCredit: "DirkBlankenhaus",
+    imageLicense: "CC BY-SA 3.0",
+    imageStatus: "lookalike_authorised",
+    imageMatchType: "lookalike",
+    imageNotes: "Provisional lookalike: the photograph is identified as Caridina cf. babaulti “Green”; exact species-level identification is not confirmed.",
   },
   {
     id: 'caridina-dennerli',
@@ -113,6 +145,12 @@ export const FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_101: CatalogueResearchCandida
       'Native only to Lake Matano, Sulawesi. Lake water is unusually warm and alkaline; Practical Fishkeeping reports temperatures above 27°C and pH around 8.5. Do not copy ordinary bee-shrimp soft-acidic parameters.',
       'Keep this as a conservation-sensitive research candidate only. Do not recommend wild-caught stock. Captive-bred origin, captive breeding success and any South African captive availability have not been verified.',
     ]
+      imageUrl: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Caridina-dennerli.jpg/960px-Caridina-dennerli.jpg",
+    imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Caridina-dennerli.jpg",
+    imageCredit: "DirkBlankenhaus",
+    imageLicense: "CC BY-SA 3.0",
+    imageStatus: "cleared",
+    imageMatchType: "exact",
   }
 ] as CatalogueResearchCandidate[]).map((candidate): CatalogueResearchCandidate => ({
   ...candidate,
