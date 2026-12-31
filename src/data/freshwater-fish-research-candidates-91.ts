@@ -108,12 +108,23 @@ export const FRESHWATER_FISH_RESEARCH_CANDIDATES_91: CatalogueResearchCandidate[
     summary: 'A tall-bodied Amazonian schooling cichlid associated with sheltered, slow-moving tributaries and forest pools.',
     caution: 'Research candidate only. Seriously Fish reports up to 140 mm SL, 26–30°C, pH 5.0–7.0 and 0–5 dGH; it requires soft water, stable temperature, a mature aquarium and a group. The source suggests about 120 × 45 × 45 cm for a few juveniles or a breeding pair. Do not apply this species identity to every captive discus hybrid or colour strain. ' + legal,
     sourceUrl: 'https://www.seriouslyfish.com/species/symphysodon-aequifasciatus/',
-    references: ['https://www.seriouslyfish.com/species/symphysodon-aequifasciatus/'],
+    references: [
+      'https://www.seriouslyfish.com/species/symphysodon-aequifasciatus/',
+      'https://ornamentalfish.org/what-we-do/advice-information/care-sheets/caresheets-tropical-freshwater-fish/how-to-look-after-discus/',
+      'https://ask.ifas.ufl.edu/publication/FA166',
+      'https://www.fishbase.se/summary/Symphysodon-aequifasciatus',
+      'https://silverst.co.za/',
+      'https://stradisaquatics.com/'
+    ],
     researchNotes: [
       'Seriously Fish accepts Symphysodon aequifasciatus (Pellegrin, 1904). Historical names include Symphysodon aequifasciata axelrodi and S. aequifasciata haraldi; do not create separate records from those forms.',
       'The species is reported from the Amazon basin in Colombia, Peru and Brazil, favouring slow tributaries and forest pools with sheltered water around roots and rocks.',
       'The specialist source reports up to 140 mm SL, 26–30°C, pH 5.0–7.0 and 0–5 dGH. It recommends a well-established aquarium, stable temperature, soft water and a group.',
-      'Captive discus trade includes hybrids and selected colour strains. Do not label every trade discus as this wild species without identity evidence.'
+      'Captive discus trade includes hybrids and selected colour strains. Do not label every trade discus as this wild species without identity evidence.',
+      'OATA recommends groups of at least five, warm stable water and small meals two to three times daily. Its tank-bred parameter guidance is broader than the very soft-water range in the Seriously Fish wild-species profile; retain that distinction.',
+      'Breeding pairs lay adhesive eggs on a vertical surface. Both parents guard and fan the eggs; eggs hatch in about 3–4 days. Free-swimming fry feed on parental skin mucus, then can be offered suitable supplementary fry food as they develop.',
+      'University of Florida IFAS describes bare-bottom grow-out tanks as common in discus aquaculture and explains that reverse osmosis is often used for soft, low-alkalinity broodstock water, while also noting discus can be grown in neutral, buffered water.',
+      'Current South African supplier/breeder pages document locally bred and imported discus, including operations in Pretoria and Durban. Availability and strain provenance vary; these commercial statements are not legal clearance.'
     ]
   },
 {
