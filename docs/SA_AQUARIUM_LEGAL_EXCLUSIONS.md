@@ -2146,3 +2146,10 @@ Six freshwater shrimp candidates were screened before insertion into the AA rese
 - **Status decision:** no candidate is declared legally permitted for ordinary home keeping. Legal-status fields remain blank/unchecked. These candidates remain research-only and must not be promoted to active stocking profiles without further lawful-provenance and provincial checks.
 
 Identity caveats: “Ghost shrimp” is an ambiguous trade name; use *Palaemon paludosus* only for verified stock. Green Babaulti is held as *Caridina cf. babaulti* pending specimen confirmation. *Caridina dennerli* is extant but Critically Endangered; later 2024–2026 field reports confirm surviving wild populations, and wild collection must not be encouraged.
+
+
+## Freshwater shrimp batch 102 — pre-add prohibited-species screen — 31 December 2026
+
+Five Sulawesi freshwater shrimp candidates were screened before insertion: *Caridina caerulea*, *C. woltereckae*, *C. spinata*, *C. striata* and *C. parvula*. Their accepted names and aliases were compared with the AA exclusion register and NEMBA 2020 List 9; no exact match was identified. Absence from List 9 is not legal permission.
+
+All five are non-domestic alien freshwater crustaceans in South Africa. NEMBA section 65 / section 66 and the conditional 2020 Notice 2 exemption remain relevant. Specimen provenance, lawful import history, any SANBI register entry and province-specific permission have not been verified. Legal home-keeping status remains blank/unchecked. No wild collection is recommended; several are assessed as threatened, including Critically Endangered species. Never release shrimp, offspring or aquarium water into natural waters.
