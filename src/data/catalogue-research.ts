@@ -3823,7 +3823,7 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATAL
     imageLicense: 'CC BY-SA 4.0',
     imageStatus: 'needs_review',
     imageReviewedAt: '2026-12-31',
-    imageNotes: 'Wikimedia Commons file caption and structured data identify Neritina pulligera; live specimen photograph by Kacper Aleksander, CC BY-SA 4.0. Candidate attached for coverage; final in-app visual review remains pending.',
+    imageNotes: 'Commons file and CC BY-SA 4.0 attribution verified. The image endpoint resolves, but the photograph itself was not visually confirmed in this review; keep as a provisional candidate.',
     references: [
       'https://www.wrc.org.za/wp-content/uploads/mdocs/TT-182-02.pdf#page=79',
       'https://www.fishi-pedia.com/molluscs/neritina-pulligera',
@@ -3857,9 +3857,9 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATAL
     imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Neritina_natalensis.jpg',
     imageCredit: 'TakisA1',
     imageLicense: 'CC BY-SA 4.0',
-    imageStatus: 'needs_review',
+    imageStatus: 'verified',
     imageReviewedAt: '2026-12-31',
-    imageNotes: 'The Commons image is captioned with the former combination Neritina natalensis; the accepted combination Vittina natalensis is used in this record. Exact species image candidate, CC BY-SA 4.0; final visual review remains pending.',
+    imageNotes: 'Viewed image shows a live nerite snail in an aquarium; Commons description identifies Neritina natalensis, the former combination used for Vittina natalensis. CC BY-SA 4.0 attribution verified.',
     references: [
       'https://www.wrc.org.za/wp-content/uploads/mdocs/TT-182-02.pdf#page=79',
       'https://www.aquainfo.nl/en/article/vittina-natalensis-zebra-nerite-snail/',
@@ -3895,7 +3895,7 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATAL
     imageLicense: 'CC BY-SA 3.0',
     imageStatus: 'needs_review',
     imageReviewedAt: '2026-12-31',
-    imageNotes: 'Wikimedia Commons file identifies Pomacea diffusa; photograph by CHUCAO, CC BY-SA 3.0. Exact-species image candidate attached; final in-app visual review remains pending.',
+    imageNotes: 'Commons file description and CC BY-SA 3.0 attribution identify Pomacea diffusa. The photograph itself was not visually inspected in this review; keep as a provisional candidate.',
     references: [
       'https://www.wrc.org.za/wp-content/uploads/mdocs/TT-182-02.pdf#page=83',
       'https://www.fws.gov/sites/default/files/documents/2025-04/ecological-risk-screening-summary-spike-topped-applesnail.pdf#page=5',
