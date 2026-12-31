@@ -51,8 +51,7 @@ The accepted names and recorded former combinations for the three new candidates
 
 1. The AA South African aquarium legal-exclusion register.
 2. NEMBA 2020 List 9 — National List of Invasive Fresh-water Invertebrate Species.
-3. Relevant provincial invertebrate rules already recorded in the AA legal audit.
-4. CITES appendices valid from 5 March 2026 for the image/taxon research record.
+3. Relevant province-specific invertebrate provisions already recorded in the AA legal audit.
 
 No exact match for *Neritina pulligera*, *Vittina natalensis* or *Pomacea diffusa* was found in NEMBA List 9. The 12 listed taxa include *Aplexa marmorata*, *Lymnaea columella* and *Tarebia granifera*; none of the three candidates is one of those listed species. Absence from List 9 is not blanket legal permission.
 
