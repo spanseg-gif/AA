@@ -17,6 +17,7 @@ import { FRESHWATER_FISH_RESEARCH_BATCH_03 } from './freshwater-fish-research-ba
 import { FRESHWATER_FISH_RESEARCH_BATCH_04 } from './freshwater-fish-research-batch-04';
 import { FRESHWATER_FISH_RESEARCH_BATCH_05 } from './freshwater-fish-research-batch-05';
 import { FRESHWATER_FISH_RESEARCH_BATCH_06 } from './freshwater-fish-research-batch-06';
+import { FRESHWATER_FISH_RESEARCH_BATCH_10 } from './freshwater-fish-research-batch-10';
 export type FishResearchProfile = {
   id: string;
   status: 'researched-draft' | 'research-incomplete';
@@ -11630,3 +11631,4 @@ FISH_RESEARCH_PROFILES["sandelia-bainsii"] = {
 
 // Apply current individual freshwater reviews after all legacy research batches.
 Object.assign(FISH_RESEARCH_PROFILES, VERIFIED_FRESHWATER_PROFILE_OVERRIDES);
+Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_10);
