@@ -26,6 +26,7 @@ import { BRACKISH_FISH_RESEARCH_BATCH_17 } from './brackish-fish-research-batch-
 import { BRACKISH_FISH_RESEARCH_BATCH_18 } from './brackish-fish-research-batch-18';
 import { MARINE_FISH_RESEARCH_BATCH_01 } from './marine-fish-research-batch-01';
 import { MARINE_FISH_RESEARCH_BATCH_02 } from './marine-fish-research-batch-02';
+import { MARINE_FISH_RESEARCH_BATCH_02_ENRICHMENT } from './marine-fish-research-batch-02-enrichment';
 import { FRESHWATER_FISH_RESEARCH_BATCH_07 } from './freshwater-fish-research-batch-07';
 import { FRESHWATER_FISH_RESEARCH_BATCH_08 } from './freshwater-fish-research-batch-08';
 
@@ -33,6 +34,16 @@ import { FRESHWATER_FISH_RESEARCH_BATCH_08 } from './freshwater-fish-research-ba
 // Marine fish Batches 01 and 02 add 30 research-incomplete profiles; legal holds remain active.
 Object.assign(FISH_RESEARCH_PROFILES, BRACKISH_FISH_RESEARCH_BATCH_15, BRACKISH_FISH_RESEARCH_BATCH_17, BRACKISH_FISH_RESEARCH_BATCH_18, MARINE_FISH_RESEARCH_BATCH_01);
 Object.assign(FISH_RESEARCH_PROFILES, MARINE_FISH_RESEARCH_BATCH_02);
+for (const [id, update] of Object.entries(MARINE_FISH_RESEARCH_BATCH_02_ENRICHMENT)) {
+  const current = FISH_RESEARCH_PROFILES[id];
+  if (!current) continue;
+  FISH_RESEARCH_PROFILES[id] = {
+    ...current,
+    ...update,
+    sources: [...(current.sources || []), ...(update.sources || [])],
+    unresolved: current.unresolved,
+  };
+}
 Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_07, FRESHWATER_FISH_RESEARCH_BATCH_08);
 
 export { WATER_TYPE_CATEGORIES, WATER_TYPES, WATER_TYPE_LABELS, CHEMISTRY_DIRECTORY };
