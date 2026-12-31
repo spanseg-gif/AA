@@ -20,7 +20,7 @@ export type CatalogueResearchCandidate = {
   summary?: string;
   caution?: string;
   sourceUrl?: string;
-  batch?: 1 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60 | 61 | 62 | 63 | 64 | 65 | 66 | 67 | 68 | 69 | 70 | 71 | 72 | 73 | 74 | 75 | 76 | 77 | 78 | 79 | 80 | 81 | 83 | 84 | 86 | 87 | 88 | 89 | 90 | 91 | 92 | 93 | 94 | 95;
+  batch?: 1 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60 | 61 | 62 | 63 | 64 | 65 | 66 | 67 | 68 | 69 | 70 | 71 | 72 | 73 | 74 | 75 | 76 | 77 | 78 | 79 | 80 | 81 | 83 | 84 | 86 | 87 | 88 | 89 | 90 | 91 | 92 | 93 | 94 | 95 | 96;
   aliases?: string[];
   references?: string[];
   researchNotes?: string[];
@@ -136,8 +136,8 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
 
   batch: 4,
   status: 'Research candidate — not verified for stocking advice'},
-{ id: 'clithon-corona', commonName: 'Crown nerite', scientificName: 'Clithon corona', waterTypes: ['Freshwater', 'Brackish', 'Marine'], waterTypeReviewBatch: 56, waterTypeReferences: ['https://www.zobodat.at/pdf/ANNA_86B_0145-0204.pdf#page=13', 'https://www.sealifebase.ca/Ecology/SpeciesEcologySummary.php?GenusName=Clithon&SpeciesName=corona&StockCode=40042', 'https://www.researchgate.net/publication/332603564_Kerr_A_M_2013_Annotated_checklist_of_the_aquatic_snails_of_the_Mariana_Islands_Micronesia_University_of_Guam_Marine_Laboratory_Technical_Report_147_1-16'], category: 'Snails and molluscs', subcategory: 'Nerite-type snails', summary: 'Neritid snail with taxonomic and life-cycle details requiring species-specific confirmation.', caution: 'Do not assume freshwater-only suitability or freshwater breeding; salinity and larval development remain unresolved.', sourceUrl: 'https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=537759', imageUrl: "https://commons.wikimedia.org/wiki/Special:FilePath/Clithon_corona,_Horned_nerite_snail_from_the_Philippines_01.jpg?width=900", imageStatus: 'needs_review', imageReviewedAt: '2026-12-21', imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Clithon_corona,_Horned_nerite_snail_from_the_Philippines_01.jpg", imageCredit: "Obsidian Soul", imageLicense: "CC0 1.0 Universal", imageNotes: "Photograph caption identifies Clithon corona; candidate attached immediately. Rights are marked CC0 on the Commons file page; final visual suitability review remains pending.", batch: 4, references: ['https://mczbase.mcz.harvard.edu/name/Clithon%20corona', 'https://www.zobodat.at/pdf/ANNA_86B_0145-0204.pdf#page=13', 'https://www.sealifebase.ca/Ecology/SpeciesEcologySummary.php?GenusName=Clithon&SpeciesName=corona&StockCode=40042', 'https://keys.lucidcentral.org/keys/v3/freshwater_molluscs/key/australian_freshwater_molluscs/Media/Html/entities/clithon_spp.htm', 'https://www.azaqua.nl/en/snails/clithon-corona-antler-snail'], researchNotes: ['Harvard MCZbase, using WoRMS authority data, records Clithon corona (Linnaeus, 1758) as a Neritidae species occurring in brackish and freshwater habitats.', 'The ecological study cited in the Batch 56 water-type review reports Clithon corona in lower coastal streams and at stream mouths, including observations in seawater; this is habitat occurrence evidence, not proof of a complete marine life cycle.', 'A freshwater-mollusc field key describes Clithon nerites generally in lower reaches of tidal streams, with small oval egg capsules; it explicitly warns that species identification in the genus can be problematic. Treat genus-level biology as contextual, not as species-specific proof.', 'An aquarium specialist states that Clithon corona does not reproduce in freshwater and that larval development requires brackish conditions; this is a secondary husbandry source and should not be used to set a precise salinity target.', 'The broad Freshwater/Brackish/Marine habitat classification remains a record of reported occurrence, not a recommendation to transfer or maintain this species across all three salinities.'], reviewedOn: '2026-12-20', status: 'Research candidate — not verified for stocking advice' },
-{ id: 'faunus-ater', commonName: 'Black devil snail', scientificName: 'Faunus ater', aliases: ['Faunus ater', 'Black devil snail', 'Lava snail'], waterTypes: ['Freshwater', 'Brackish'], waterTypeReviewBatch: 56, waterTypeReferences: ['https://www.aquariumglaser.de/en/31-crayfishes-shrimps-crabs-snails-mussels/faunus_ater_en/', 'https://nopr.niscpr.res.in/bitstream/123456789/45162/1/IJMS%2047%2810%29%202002-2007.pdf'], category: 'Snails and molluscs', subcategory: 'Other freshwater molluscs', summary: 'Tropical coastal and estuarine snail sold in the aquarium trade as a black lava or devil snail.', caution: 'Freshwater/brackish placement, salinity tolerance, adult size and reproduction need malacological source verification.', sourceUrl: 'https://www.marinespecies.org/', imageUrl: "https://commons.wikimedia.org/wiki/Special:FilePath/Faunus_aterr.jpg?width=900", imageStatus: 'needs_review', imageReviewedAt: '2026-12-21', imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Faunus_aterr.jpg", imageCredit: "-serwacy01-", imageLicense: "CC BY-SA 4.0", imageNotes: "Commons caption identifies Faunus ater. Attribution and ShareAlike terms recorded; final visual suitability review remains pending.", batch: 4, references: ['https://lkcnhm.nus.edu.sg/wp-content/uploads/sites/11/app/uploads/2017/06/2011nis115-121.pdf#page=1', 'https://www.aquariumglaser.de/en/31-crayfishes-shrimps-crabs-snails-mussels/faunus_ater_en/', 'https://nopr.niscpr.res.in/bitstream/123456789/45162/1/IJMS%2047%2810%29%202002-2007.pdf', 'https://mcmerwe.co.za/shop/black-devil-snail-faunus-ater/'], researchNotes: ['A Singapore natural-history study reports Faunus ater from mouths and lower reaches of freshwater streams and rivers with brackish influence, including estuaries, lagoons and tidal mudflats; freshwater and slightly brackish records are documented.', 'The same study says the species is oviparous, but its reproductive biology is largely unknown; its wide range suggests an extended free-swimming larval stage. Do not present captive breeding details as established.', 'Aquarium Glaser reports adults around 6 cm, egg laying, larvae requiring a marine environment, and feeding on silt, mud and detrital material rather than functioning as a dedicated algae eater.', 'The scientific study describes coarse-substrate grazing morphology but states that ecology remains poorly known; this and aquarium-trade descriptions should be distinguished rather than collapsed into a definitive diet claim.', 'South African retailer listings demonstrate local trade availability only, not local nativeness or proof of long-term compatibility with every freshwater or brackish aquarium.'], reviewedOn: '2026-12-20', status: 'Research candidate — not verified for stocking advice' },
+{ id: 'clithon-corona', commonName: 'Crown nerite', scientificName: 'Clithon corona', waterTypes: ['Freshwater'], waterTypeReviewBatch: 56, waterTypeReferences: ['https://www.zobodat.at/pdf/ANNA_86B_0145-0204.pdf#page=13', 'https://www.sealifebase.ca/Ecology/SpeciesEcologySummary.php?GenusName=Clithon&SpeciesName=corona&StockCode=40042', 'https://www.researchgate.net/publication/332603564_Kerr_A_M_2013_Annotated_checklist_of_the_aquatic_snails_of_the_Mariana_Islands_Micronesia_University_of_Guam_Marine_Laboratory_Technical_Report_147_1-16'], category: 'Snails and molluscs', subcategory: 'Nerite-type snails', summary: 'Neritid snail with taxonomic and life-cycle details requiring species-specific confirmation.', caution: 'Freshwater adults are recorded; brackish compatibility is reported. Marine occurrences at stream mouths do not establish marine-aquarium suitability. Larval salinity and development remain unresolved.', sourceUrl: 'https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=537759', imageUrl: "https://commons.wikimedia.org/wiki/Special:FilePath/Clithon_corona,_Horned_nerite_snail_from_the_Philippines_01.jpg?width=900", imageStatus: 'needs_review', imageReviewedAt: '2026-12-21', imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Clithon_corona,_Horned_nerite_snail_from_the_Philippines_01.jpg", imageCredit: "Obsidian Soul", imageLicense: "CC0 1.0 Universal", imageNotes: "Photograph caption identifies Clithon corona; candidate attached immediately. Rights are marked CC0 on the Commons file page; final visual suitability review remains pending.", batch: 4, references: ['https://mczbase.mcz.harvard.edu/name/Clithon%20corona', 'https://www.zobodat.at/pdf/ANNA_86B_0145-0204.pdf#page=13', 'https://www.sealifebase.ca/Ecology/SpeciesEcologySummary.php?GenusName=Clithon&SpeciesName=corona&StockCode=40042', 'https://keys.lucidcentral.org/keys/v3/freshwater_molluscs/key/australian_freshwater_molluscs/Media/Html/entities/clithon_spp.htm', 'https://www.azaqua.nl/en/snails/clithon-corona-antler-snail'], researchNotes: ['Harvard MCZbase, using WoRMS authority data, records Clithon corona (Linnaeus, 1758) as a Neritidae species occurring in brackish and freshwater habitats.', 'The ecological study cited in the Batch 56 water-type review reports Clithon corona in lower coastal streams and at stream mouths, including observations in seawater; this is habitat occurrence evidence, not proof of a complete marine life cycle.', 'A freshwater-mollusc field key describes Clithon nerites generally in lower reaches of tidal streams, with small oval egg capsules; it explicitly warns that species identification in the genus can be problematic. Treat genus-level biology as contextual, not as species-specific proof.', 'An aquarium specialist states that Clithon corona does not reproduce in freshwater and that larval development requires brackish conditions; this is a secondary husbandry source and should not be used to set a precise salinity target.', 'The broad Freshwater/Brackish/Marine habitat classification remains a record of reported occurrence, not a recommendation to transfer or maintain this species across all three salinities.'], reviewedOn: '2026-12-20', status: 'Research candidate — not verified for stocking advice' },
+{ id: 'faunus-ater', commonName: 'Black devil snail', scientificName: 'Faunus ater', aliases: ['Faunus ater', 'Black devil snail', 'Lava snail'], waterTypes: ['Freshwater'], waterTypeReviewBatch: 56, waterTypeReferences: ['https://www.aquariumglaser.de/en/31-crayfishes-shrimps-crabs-snails-mussels/faunus_ater_en/', 'https://nopr.niscpr.res.in/bitstream/123456789/45162/1/IJMS%2047%2810%29%202002-2007.pdf'], category: 'Snails and molluscs', subcategory: 'Other freshwater molluscs', summary: 'Tropical coastal and estuarine snail sold in the aquarium trade as a black lava or devil snail.', caution: 'Freshwater adults are recorded; brackish compatibility is reported. Larval development and exact salinity needs remain unresolved; do not assume it breeds in freshwater.', sourceUrl: 'https://www.marinespecies.org/', imageUrl: "https://commons.wikimedia.org/wiki/Special:FilePath/Faunus_aterr.jpg?width=900", imageStatus: 'needs_review', imageReviewedAt: '2026-12-21', imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Faunus_aterr.jpg", imageCredit: "-serwacy01-", imageLicense: "CC BY-SA 4.0", imageNotes: "Commons caption identifies Faunus ater. Attribution and ShareAlike terms recorded; final visual suitability review remains pending.", batch: 4, references: ['https://lkcnhm.nus.edu.sg/wp-content/uploads/sites/11/app/uploads/2017/06/2011nis115-121.pdf#page=1', 'https://www.aquariumglaser.de/en/31-crayfishes-shrimps-crabs-snails-mussels/faunus_ater_en/', 'https://nopr.niscpr.res.in/bitstream/123456789/45162/1/IJMS%2047%2810%29%202002-2007.pdf', 'https://mcmerwe.co.za/shop/black-devil-snail-faunus-ater/'], researchNotes: ['A Singapore natural-history study reports Faunus ater from mouths and lower reaches of freshwater streams and rivers with brackish influence, including estuaries, lagoons and tidal mudflats; freshwater and slightly brackish records are documented.', 'The same study says the species is oviparous, but its reproductive biology is largely unknown; its wide range suggests an extended free-swimming larval stage. Do not present captive breeding details as established.', 'Aquarium Glaser reports adults around 6 cm, egg laying, larvae requiring a marine environment, and feeding on silt, mud and detrital material rather than functioning as a dedicated algae eater.', 'The scientific study describes coarse-substrate grazing morphology but states that ecology remains poorly known; this and aquarium-trade descriptions should be distinguished rather than collapsed into a definitive diet claim.', 'South African retailer listings demonstrate local trade availability only, not local nativeness or proof of long-term compatibility with every freshwater or brackish aquarium.'], reviewedOn: '2026-12-20', status: 'Research candidate — not verified for stocking advice' },
 {
   id: 'peckoltia-compta',
   commonName: "Leopard frog pleco (L134)",
@@ -3400,6 +3400,115 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATAL
       reviewedOn: '2026-12-31',
       status: 'Research candidate — not verified for stocking advice'
     },
+
+
+  {
+    id: 'neritina-pulligera',
+    commonName: 'Military Helmet Nerite',
+    scientificName: 'Neritina pulligera',
+    aliases: ['Military Helmet Nerite Snail', 'Dusky Nerite', 'Black Nerite', 'Steel Helmet Snail'],
+    category: 'Snails and molluscs',
+    subcategory: 'Nerite-type snails',
+    waterTypes: ['Freshwater'],
+    summary: 'A dark-shelled nerite recorded from shallow coastal streams in KwaZulu-Natal and Mozambique. South African aquarium sellers list it by species name.',
+    caution: 'Research-only candidate, not a stocking approval. The Water Research Commission records it from shallow coastal streams and reports a shell size up to about 30 mm. Nerites graze algae and biofilm; do not assume a clean aquarium will provide enough natural food. Species-specific captive breeding and larval salinity requirements remain insufficiently established. Brackish compatibility may occur during the life cycle, but the adult aquarium placement remains Freshwater. South African home keeping is not yet fully checked across all provinces; do not collect wild specimens or release aquarium livestock.',
+    sourceUrl: 'https://mcmerwe.co.za/shop/military-helmet-nerite-snail-neritina-pulligera/',
+    batch: 96,
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Neritina_pulligera.jpg?width=900',
+    imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Neritina_pulligera.jpg',
+    imageCredit: 'Kacper Aleksander',
+    imageLicense: 'CC BY-SA 4.0',
+    imageStatus: 'needs_review',
+    imageReviewedAt: '2026-12-31',
+    imageNotes: 'Wikimedia Commons file caption and structured data identify Neritina pulligera; live specimen photograph by Kacper Aleksander, CC BY-SA 4.0. Candidate attached for coverage; final in-app visual review remains pending.',
+    references: [
+      'https://www.wrc.org.za/wp-content/uploads/mdocs/TT-182-02.pdf#page=79',
+      'https://www.fishi-pedia.com/molluscs/neritina-pulligera',
+      'https://mcmerwe.co.za/shop/military-helmet-nerite-snail-neritina-pulligera/',
+      'https://www.commons.wikimedia.org/wiki/File:Neritina_pulligera.jpg',
+      'https://www.dffe.gov.za/sites/default/files/gazetted_notices/nemba_invasivespecieslist_g43726gon1003.pdf#page=43'
+    ],
+    researchNotes: [
+      'The Water Research Commission Freshwater Invertebrate Guide 6 records Neritina pulligera from shallow coastal streams along Mozambique and KwaZulu-Natal as far south as Durban. It describes a dark shell with a usually orange inner aperture band and a size up to 22.5 × 29.9 mm.',
+      'Fishipedia reports a peaceful algae-grazing nerite and gives broad captive ranges of 18–30°C and pH 6.8–7.2. These values are from one secondary aquarium source and are not presented as a multi-source consensus.',
+      'McMerwe lists Military Helmet Nerite Snail under the exact scientific name Neritina pulligera and showed it as available during this review. This supports South African trade availability, not captive breeding or legal permission.',
+      'The 2020 NEMBA List 9 of invasive freshwater invertebrates was checked by accepted scientific name; Neritina pulligera is not one of the 12 listed taxa. Absence from this list is not blanket legal clearance.',
+      'Neritid larvae may have a free-swimming phase and require conditions different from adult freshwater habitat. Species-specific larval salinity and captive breeding are not established here.'
+    ],
+    reviewedOn: '2026-12-31',
+    status: 'Research candidate — not verified for stocking advice'
+  },
+  {
+    id: 'vittina-natalensis',
+    commonName: 'Zebra Nerite',
+    scientificName: 'Vittina natalensis',
+    aliases: ['Spotted Nerite', 'Zebra / Spotted Nerite', 'Neritina natalensis', 'Naritina natalensis'],
+    category: 'Snails and molluscs',
+    subcategory: 'Nerite-type snails',
+    waterTypes: ['Freshwater'],
+    summary: 'A nerite recorded from coastal lowland streams in Mozambique and KwaZulu-Natal. Older sources and shop labels may use Neritina natalensis.',
+    caution: 'Research-only candidate, not a stocking approval. Species-specific long-term aquarium care and larval development remain poorly documented. A South African mixed nerite listing does not confirm that each snail is this species; keep exact supplier identification provisional. Freshwater adult habitat is documented; do not assume a complete freshwater breeding cycle.',
+    batch: 96,
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Neritina_natalensis.jpg?width=900',
+    imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Neritina_natalensis.jpg',
+    imageCredit: 'TakisA1',
+    imageLicense: 'CC BY-SA 4.0',
+    imageStatus: 'needs_review',
+    imageReviewedAt: '2026-12-31',
+    imageNotes: 'The Commons image is captioned with the former combination Neritina natalensis; the accepted combination Vittina natalensis is used in this record. Exact species image candidate, CC BY-SA 4.0; final visual review remains pending.',
+    references: [
+      'https://www.wrc.org.za/wp-content/uploads/mdocs/TT-182-02.pdf#page=79',
+      'https://www.aquainfo.nl/en/article/vittina-natalensis-zebra-nerite-snail/',
+      'https://commons.wikimedia.org/wiki/File:Neritina_natalensis.jpg',
+      'https://saturnshrimp.co.za/shop/livestock/freshwater-snails/nerite-snail-mix/',
+      'https://mcmerwe.co.za/shop/assorted-nerite-snail/',
+      'https://www.dffe.gov.za/sites/default/files/gazetted_notices/nemba_invasivespecieslist_g43726gon1003.pdf#page=43'
+    ],
+    researchNotes: [
+      'The Water Research Commission Freshwater Invertebrate Guide 6 records Neritina natalensis from coastal lowlands of Mozambique and KwaZulu-Natal southwards to the Umzimkulu River. Current taxonomic usage is Vittina natalensis; Neritina natalensis is retained as a searchable former combination.',
+      'AquaInfo gives cautious aquarium guidance of approximately 2–3 cm, 22–26°C and pH 7–8, but explicitly notes that reliable species-specific long-term care and breeding information is limited and that some guidance is extrapolated from related nerites.',
+      'South African suppliers list mixed nerite assortments that may include zebra or spotted patterns. These listings demonstrate local nerite availability but do not establish that the exact species Vittina natalensis is present in every shipment.',
+      'The 2020 NEMBA List 9 of invasive freshwater invertebrates was checked by accepted name and former combination; neither is listed. This is not blanket legal clearance.'
+    ],
+    reviewedOn: '2026-12-31',
+    status: 'Research candidate — not verified for stocking advice'
+  },
+  {
+    id: 'pomacea-diffusa',
+    commonName: 'Mystery Snail',
+    scientificName: 'Pomacea diffusa',
+    aliases: ['Spike-topped Apple Snail', 'Mystery Snail'],
+    category: 'Snails and molluscs',
+    subcategory: 'Other freshwater molluscs',
+    waterTypes: ['Freshwater'],
+    summary: 'A South American apple snail sold in the aquarium trade as a mystery or spike-topped apple snail. It lays egg clutches above the waterline.',
+    caution: 'Research-only candidate, not a stocking approval. McMerwe reports adults around 5–7 cm, 18–28°C and pH 7–8; these are single-retailer care values, not a multi-source consensus. South African freshwater mollusc research reports Pomacea species imported through the aquarium trade and warns of potential invasion risk if they reach natural waters. A 2025 USFWS risk screen reports P. diffusa as introduced but not invasive in South Africa; that species-specific report does not remove the genus-level containment concern. Prevent escape and never release or dump eggs, snails or aquarium water into natural waters. South African home keeping remains NOT YET CHECKED across all provinces.',
+    sourceUrl: 'https://mcmerwe.co.za/shop/golden-apple-snails/',
+    batch: 96,
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Pomacea_diffusa_%282%29.JPG?width=900',
+    imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Pomacea_diffusa_(2).JPG',
+    imageCredit: 'CHUCAO',
+    imageLicense: 'CC BY-SA 3.0',
+    imageStatus: 'needs_review',
+    imageReviewedAt: '2026-12-31',
+    imageNotes: 'Wikimedia Commons file identifies Pomacea diffusa; photograph by CHUCAO, CC BY-SA 3.0. Exact-species image candidate attached; final in-app visual review remains pending.',
+    references: [
+      'https://mcmerwe.co.za/shop/golden-apple-snails/',
+      'https://www.wrc.org.za/wp-content/uploads/mdocs/TT-182-02.pdf#page=83',
+      'https://www.fws.gov/sites/default/files/documents/2025-04/ecological-risk-screening-summary-spike-topped-applesnail.pdf#page=5',
+      'https://www.dffe.gov.za/sites/default/files/gazetted_notices/nemba_invasivespecieslist_g43726gon1003.pdf#page=43',
+      'https://commons.wikimedia.org/wiki/File:Pomacea_diffusa_(2).JPG'
+    ],
+    researchNotes: [
+      'McMerwe lists Assorted Apple Snails under Pomacea diffusa and reports an adult size of 5–7 cm, temperature 18–28°C, pH 7–8 and egg laying above the waterline. The page was out of stock when checked; it is evidence of a South African shop listing, not current stock.',
+      'The Water Research Commission Freshwater Invertebrate Guide 6 says Pomacea and Marisa were imported into South Africa through the aquarium trade. It notes that the genera were then confined to artificial environments but had potential to invade natural waters in southern Africa.',
+      'The 2025 USFWS ecological risk screening summary cites Appleton and Miranda (2015) for Pomacea diffusa as introduced but not invasive in South Africa. This species-specific report is not the same as a legal clearance and does not negate the WRC genus-level warning.',
+      'The official NEMBA 2020 List 9 of invasive freshwater invertebrates was checked; Pomacea diffusa is not among the 12 listed taxa. The absence of a listing does not prove that import, trade or home keeping is permitted.',
+      'Do not confuse Pomacea diffusa with other apple snails, including invasive Pomacea species. Shop stock must be identified at species level; generic Golden Apple Snail labels are not sufficient.'
+    ],
+    reviewedOn: '2026-12-31',
+    status: 'Research candidate — not verified for stocking advice'
+  },
 
   ).map(candidate => {
   const existingCaution = candidate.caution || '';
