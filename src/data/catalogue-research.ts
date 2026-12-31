@@ -2264,7 +2264,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
     references: ['https://www.glassandgill.co.za/products/rili-red-shrimp', 'https://www.glassandgill.co.za/collections/neocaridina-shrimp', 'https://ask.ifas.ufl.edu/publication/in1301'],
     researchNotes: ['Red Rili is a pattern-selected Neocaridina davidi trade line with red and translucent body sections.', 'Rili is a pattern class; it is not a separate species and should not be used as a species-level taxonomic name.', 'Separate catalogue listing from solid Red Cherry because the appearance, grading and commercial selection are different.', 'Use the shared Neocaridina davidi care profile; no separate variety-specific water parameters are established.', 'Legal status: not yet checked for ordinary home keeping in every South African province.'],
     reviewedOn: '2026-12-31', batch: 99, status: 'Research candidate — not verified for stocking advice'
-  },,
+  },
 
   // Caridina trade varieties: separate searchable entries, but not separate species by default.
   // Bee/Taiwan Bee colour lines are grouped cautiously around the ornamental C. cantonensis lineage;
