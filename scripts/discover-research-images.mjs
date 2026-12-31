@@ -89,7 +89,7 @@ function commonsLicence(metadata) {
 }
 function commonsSearchTerms(record) {
   const values = [record.scientificName, record.commonName, ...arrayStringField(record.rawObject || '', 'aliases')];
-  return [...new Set(values.map(value => String(value || '').replace(/\\s*\\([^)]*\\)\\s*/g, ' ').replace(/\\s+/g, ' ').trim()).filter(value => value.length >= 6 && !/\\b(sp|spp|unresolved|provisional)\\b/i.test(value)))].slice(0, 5);
+  return [...new Set(values.map(value => String(value || '').replace(/\\s*\\([^)]*\\)\\s*/g, ' ').replace(/\\s+/g, ' ').trim()).filter(value => value.length >= 6 && !/\\b(sp|spp|unresolved|provisional)\\b/i.test(value)))].slice(0, 2);
 }
 
 function queryScientificName(value) {
@@ -112,31 +112,25 @@ function parseCandidate(object) {
   };
 }
 
-async function fetchJson(url, attempt = 0) {
-  let response;
-  // Keep requests gentle for public biodiversity APIs; this script runs across many taxa.
+const rateLimitedHosts = new Set();
+async function fetchJson(url) {
+  const host = new URL(url).host;
+  if (rateLimitedHosts.has(host)) throw new Error('Discovery paused for ' + host + ' after an HTTP 429 rate limit');
   await delay(1500);
+  let response;
   try {
     response = await fetch(url, {
       headers: { 'User-Agent': 'AquariumAdventures/1.0 (catalogue image discovery; contact via GitHub repository)' },
-      signal: AbortSignal.timeout(12000)
+      signal: AbortSignal.timeout(10000)
     });
   } catch (error) {
-    if (attempt >= 2) throw error;
-    await delay(2000 * (attempt + 1));
-    return fetchJson(url, attempt + 1);
+    throw new Error('Request failed for ' + host + ': ' + String(error?.message || error));
   }
-  if (response.status === 429 || response.status >= 500) {
-    if (attempt >= 2) throw new Error('Image source API returned ' + response.status);
-    const retryHeader = response.headers.get('retry-after') || '';
-    const retrySeconds = Number(retryHeader);
-    const retryDateMs = Date.parse(retryHeader) - Date.now();
-    const retryMs = Number.isFinite(retrySeconds) && retrySeconds > 0
-      ? retrySeconds * 1000
-      : (Number.isFinite(retryDateMs) && retryDateMs > 0 ? retryDateMs : 15000 * (attempt + 1));
-    await delay(Math.min(Math.max(retryMs, 15000), 120000));
-    return fetchJson(url, attempt + 1);
+  if (response.status === 429) {
+    rateLimitedHosts.add(host);
+    throw new Error('HTTP 429 from ' + host + '; further requests to this source are paused for this run');
   }
+  if (response.status >= 500) throw new Error('Image source API returned ' + response.status + ' for ' + host);
   if (!response.ok) throw new Error('Image source API returned ' + response.status + ' for ' + url);
   return response.json();
 }
@@ -191,7 +185,7 @@ async function findCommonsCandidate(record) {
     url.searchParams.set('list', 'search');
     url.searchParams.set('srsearch', 'filetype:bitmap "' + term.replace(/"/g, '') + '"');
     url.searchParams.set('srnamespace', '6');
-    url.searchParams.set('srlimit', '8');
+    url.searchParams.set('srlimit', '4');
     url.searchParams.set('format', 'json');
     url.searchParams.set('formatversion', '2');
     const payload = await fetchJson(url);
@@ -202,7 +196,7 @@ async function findCommonsCandidate(record) {
     await delay(200);
   }
 
-  const titles = [...pagesByTitle.keys()].slice(0, 50);
+  const titles = [...pagesByTitle.keys()].slice(0, 20);
   if (!titles.length) return null;
   const infoUrl = new URL('https://commons.wikimedia.org/w/api.php');
   infoUrl.searchParams.set('action', 'query');
