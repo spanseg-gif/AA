@@ -68,9 +68,9 @@ Smooth Marron — *Cherax cainii* — remains separately excluded because it is 
 
 For the Category 1a and 1b taxa, the 2020 Notice 1 table exempts possession as a distinct activity; that does **not** authorise importing, breeding/propagating, moving, selling, buying, receiving, gifting, donating, acquiring or releasing them. Category 2 *Cherax cainii* requires a permit for possession and other restricted activities. Do not describe the possession exemption as permission to acquire or trade these organisms.
 
-### Marine crustaceans — 40-candidate legal screen
+### Marine crustaceans — 42-candidate legal screen
 
-All 40 active marine crustacean candidates listed in `research/catalogue/marine-crustaceans-queue.md` were checked against the current NEMBA List 10, MLRA Annexure 9, Marine TOPS Notice 476/2017 and current CITES Appendices valid from 5 March 2026.
+All 42 active marine crustacean candidates listed in `research/catalogue/marine-crustaceans-queue.md` have batch-specific pre-add checks recorded against the current NEMBA List 10, MLRA Annexure 9, Marine TOPS and CITES Appendices. The two additions in Batch 64 are *Clibanarius digueti* and *Phimochirus operculatus*; their exact-name and family-level checks are recorded in `research/catalogue/marine-crustaceans-batch-06.md`.
 
 - NEMBA List 10: no exact species match. The marine list's named invasive species include *Carcinus maenas*, *Balanus glandula*, *Boccardia proboscidea*, *Ciona intestinalis* and *Crassostrea gigas*; none is an alias for a candidate.
 - MLRA Annexure 9: no exact or family-level match. “Rock lobsters” means family Palinuridae; *Enoplometopus* reef lobsters are Enoplometopidae and are not within that family entry.
@@ -2122,3 +2122,13 @@ The app retains province-specific caution text. Home keeping is not represented 
 *Filopaludina martensi* was screened before addition to the freshwater research catalogue. No exact match was identified in NEMBA 2020 List 9 or the AA legal-exclusion register. The CITES Appendices valid from 5 March 2026 and the official CITES Checklist were searched for the accepted species name and family Viviparidae; no exact species or applicable higher-taxon listing was identified.
 
 This is not blanket permission to keep, import, move or sell the snail. Province-specific exotic-invertebrate rules and lawful source requirements remain separate. The app retains its existing province-specific caution text and does not mark home keeping as universally permitted.
+
+
+### Batch 64 addendum — 31 December 2026
+
+- Added *Clibanarius digueti* and *Phimochirus operculatus* as marine research candidates only after checking the existing queue, synonyms and legal schedules.
+- Neither is an exact match for NEMBA List 10, Marine TOPS or CITES in the targeted checks. Their families (Diogenidae and Paguridae) are distinct from the Family Palinuridae rock-lobster group named in MLRA Annexure 9.
+- DFFE marine ornamental import permits remain required. Private home keeping remains NOT CHECKED YET pending written DFFE clarification of MLRA Regulation 55(1). These candidates are not legally cleared for ordinary home keeping.
+- *Phimochirus holthuisi* was held outside the active candidate set because successful aquarium-keeping evidence was not established.
+
+Details: `research/catalogue/marine-crustaceans-batch-06.md`.
