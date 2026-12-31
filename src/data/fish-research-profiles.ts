@@ -1094,6 +1094,29 @@ function createPlecoResearchDraft(input: PlecoResearchDraftInput): FishResearchP
 }
 
 export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
+  'paracheirodon-innesi': {
+    id: 'paracheirodon-innesi',
+    status: 'researched-draft',
+    reviewedOn: '2026-12-31',
+    identification: 'Neon tetra — Paracheirodon innesi (Myers, 1936), a small characid. The blue-green iridescent stripe runs along the side and the red band covers the rear portion of the body; this helps distinguish it from the Cardinal tetra, whose red band extends much farther forward. Do not confuse it with the Green neon tetra, Paracheirodon simulans.',
+    adultSizeAndFootprint: 'Usually about 3–4 cm total length; Seriously Fish records around 30 mm standard length. A base of at least 60 × 30 cm is the specialist reference. Keep a proper shoal rather than using a tiny tank simply because the fish are small.',
+    originAndHabitat: 'Native to the upper Amazon and Solimões drainage in Peru, Colombia and Brazil. Occurs in forest streams and smaller tributaries, including both blackwater and clearwater habitats. Many wild habitats are soft, acidic and low in dissolved minerals, with leaf litter, submerged roots and branches.',
+    waterAndStability: 'Specialist aquarium guidance gives 21–25°C, pH 4.0–7.5 and GH 1–12 dGH. FishBase describes natural freshwater conditions around pH 5–7 and very low hardness. For ordinary captive-bred stock, prioritise a stable, clean temperature and chemistry rather than trying to force extreme blackwater values. KH/TDS do not have a sufficiently consistent aquarium consensus here. Ammonia and nitrite must remain at zero; keep nitrate low.',
+    flowOxygenSubstrate: 'Use a mature, well-filtered aquarium with gentle to moderate circulation, shaded areas, plants, driftwood and leaf litter if desired. Dim or filtered lighting helps the fish feel secure and displays their colour well. Leave open midwater swimming space. Avoid sudden temperature or chemistry changes and do not use wild peat collection as an aquarium shortcut.',
+    socialBehaviour: 'A peaceful shoaling fish. Keep at least 8–10 together where space allows; larger groups generally show more natural, confident behaviour. It can suit a calm community of similarly sized fish with compatible cooler-to-moderate temperatures and soft-to-moderately mineralised water. Avoid large predators, aggressive cichlids, boisterous feeders and fin-nippers.',
+    dietAndHealth: 'An omnivore that takes small worms, insects, crustaceans and some plant material in nature. In the aquarium offer appropriately sized quality micro-pellets or fine flakes, rotated with small frozen or live foods such as Daphnia, brine shrimp and mosquito larvae. Keep portions small enough to be eaten promptly and ensure all fish can feed. Commercial strains can have health and body defects associated with poor breeding practices; select active, well-formed fish and quarantine new arrivals.',
+    lifespanGrowthSourcing: 'Most aquarium stock is commercially bred, and captive-bred fish may be more adaptable than wild specimens. Seriously Fish warns that poor commercial breeding has been associated with defects and ill-health. A reliable species-specific captive lifespan range was not established in the sources reviewed; avoid publishing a precise number until better evidence is found.',
+    breeding: 'Egg-scattering spawner with no parental care. A dedicated, dimly lit breeding aquarium with very soft, acidic water and fine-leaved plants or a mesh egg barrier is described by specialist sources. Adults may eat eggs, so remove them after spawning or protect them from the adults. Exact incubation and first-food schedules need a further species-specific review before being presented as a complete breeding guide.',
+    communitySuitability: { verdict: 'Conditional', reason: 'A peaceful community fish when kept in a proper shoal with calm, similarly sized tankmates and compatible water conditions. It is not a good match for large predators, aggressive fish, fin-nippers or very hard-water specialists. Use mature, stable aquariums and avoid mixing with fish that need substantially warmer conditions.' },
+    southAfricaLegal: '',
+    unresolved: ['Verify current South African home-keeping, import, provincial movement and sale requirements from official sources; keep the app legal answer blank until verified.', 'Confirm a defensible captive lifespan range from primary or specialist evidence.', 'Expand the breeding record with verified incubation time, fry first foods and feeding frequency.', 'Confirm KH/TDS guidance only if independent sources support a useful species-specific range.', 'Review current local captive-bred availability separately from legal permission and conservation status.'],
+    sources: [
+      {label:'Seriously Fish — Paracheirodon innesi (revised 2026)',url:'https://www.seriouslyfish.com/species/paracheirodon-innesi'},
+      {label:'FishBase — Paracheirodon innesi',url:'https://www.fishbase.org/summary/10691'},
+      {label:'U.S. Fish and Wildlife Service — Ecological Risk Screening Summary: Neon Tetra',url:'https://www.fws.gov/sites/default/files/documents/Ecological-Risk-Screening-Summary-Neon-Tetra.pdf'},
+      {label:'Embrapa — Amazonian ornamental fish, captive handling and biology',url:'https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1177428/1/AmazonianOrnamentalFish.pdf'}
+    ]
+  },
   'poecilia-reticulata': {
     id: 'poecilia-reticulata',
     status: 'researched-draft',
