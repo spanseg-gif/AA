@@ -2336,3 +2336,11 @@ A cross-check of the current 886-fish inventory against Northern Cape Nature Con
 Section 32 requires a permit to keep, possess, import, export, transport, breed or trade in these specially protected fish. Section 43(1) also requires a permit to possess live fish or spawn unless listed in Schedule 6; none of the three is a Schedule 6 exemption. The national 2007 TOPS screen remains a separate check; this is a Northern Cape provincial listing.
 
 The three species-specific profile/research legal notes have been updated to state **Northern Cape — PERMIT NEEDED** under Schedule 1 / section 32.
+
+
+## Freshwater South American ram cichlids — 31 December 2026
+
+- Added a researched-draft profile for **Ram cichlid / German blue ram** (*Mikrogeophagus ramirezi*), including the distinction between wild fish and captive colour strains.
+- Added a separate researched-draft profile for **Bolivian ram** (*Mikrogeophagus altispinosus*). Do not merge its broader care range with *M. ramirezi*.
+- Both remain Fresh Water → Cichlids → South American Cichlids. No colour strain is a separate species record.
+- South African legal status remains blank pending provincial verification. Image review remains outstanding.
