@@ -3676,5 +3676,17 @@
     "imageTargetScientificName": "Diloma tabularis",
     "imageReviewedAt": "2026-12-31",
     "imageNotes": "Provisional common-name or alias match. Treat as a lookalike candidate only and confirm the species visually before use."
+  },
+  "amatolacypris-trevelyani": {
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Turkish-Armenian_border_barb_wire_fence_near_Yereruyk.jpg/1280px-Turkish-Armenian_border_barb_wire_fence_near_Yereruyk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Turkish-Armenian_border_barb_wire_fence_near_Yereruyk.jpg",
+    "imageCredit": "Yerevantsi",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageStatus": "needs_review",
+    "imageMatchType": "lookalike",
+    "imageTargetId": "amatolacypris-trevelyani",
+    "imageTargetScientificName": "Amatolacypris trevelyani",
+    "imageReviewedAt": "2026-12-31",
+    "imageNotes": "Provisional common-name or alias match. Treat as a lookalike candidate only and confirm the species visually before use."
   }
 }
