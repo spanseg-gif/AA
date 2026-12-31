@@ -1059,7 +1059,7 @@ const isSubstantiveResearchText = (value: unknown): boolean => {
   if (typeof value !== 'string') return false;
   const text = value.trim();
   if (!text) return false;
-  return !/^(?:not yet (?:reviewed|researched|verified)|not assessed|unknown|pending|n\/?a|not applicable)[.! ]*$/i.test(text);
+  return !/^(?:not yet (?:reviewed|researched|verified)|not assessed|unknown|pending|n\/?a|not applicable|no recommendation(?: (?:yet|found|recorded))?|research pending)[.! ]*$/i.test(text);
 };
 
 const fishResearchContentFields = (profile: FishResearchProfile) => [
