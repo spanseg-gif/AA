@@ -2113,3 +2113,12 @@ No exact match for these candidates was identified in NEMBA 2020 List 9. No exac
 For *Pomacea diffusa*, South African freshwater research warns of potential invasion risk at the *Pomacea* genus level, while a 2025 species-specific ecological risk screen reports *P. diffusa* as introduced but not invasive in South Africa. Retain the containment warning and never release snails, eggs or aquarium water into natural waters.
 
 The app retains province-specific caution text. Home keeping is not represented as universally permitted; collection, import, movement, buying, selling and release remain separate legal questions.
+
+
+---
+
+## White Wizard Snail screen — 31 December 2026
+
+*Filopaludina martensi* was screened before addition to the freshwater research catalogue. No exact match was identified in NEMBA 2020 List 9 or the AA legal-exclusion register. The CITES Appendices valid from 5 March 2026 and the official CITES Checklist were searched for the accepted species name and family Viviparidae; no exact species or applicable higher-taxon listing was identified.
+
+This is not blanket permission to keep, import, move or sell the snail. Province-specific exotic-invertebrate rules and lawful source requirements remain separate. The app retains its existing province-specific caution text and does not mark home keeping as universally permitted.
