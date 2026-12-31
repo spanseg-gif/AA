@@ -2157,7 +2157,7 @@ All five are non-domestic alien freshwater crustaceans in South Africa. NEMBA se
 
 ## Freshwater shrimp batch 103 — pre-add prohibited-species screen — 31 December 2026
 
-Three freshwater shrimp candidates were screened before insertion: *Paratya australiensis*, *Palaemon kadiakensis* (including superseded combination *Palaemonetes kadiakensis*) and *Caridina serratirostris* (including recorded synonyms *Marosina serratirostris* and *Caridina celebensis*).
+Three freshwater shrimp candidates were screened before insertion: *Paratya australiensis*, *Palaemon kadiakensis* (including superseded combination *Palaemonetes kadiakensis*) and *Marosina serratirostris* (including former combination *Caridina serratirostris*).
 
 - **AA exclusion register:** no exact accepted-name, recorded-synonym or common-name match was identified.
 - **NEMBA List 9 (2020):** the official List 9 schedule names 12 invasive freshwater invertebrate taxa. No exact match was identified for these three shrimp candidates or their recorded synonyms.
@@ -2166,4 +2166,4 @@ Three freshwater shrimp candidates were screened before insertion: *Paratya aust
 - **CITES:** species-specific CITES status and international trade documentation were not fully assessed in this batch. No CITES clearance is claimed.
 - **Status decision:** South African home keeping remains NOT CHECKED YET. No “Yes” status is assigned. These entries remain research-only pending lawful specimen provenance and province-specific checks.
 
-Identity notes: WoRMS treats *Palaemonetes kadiakensis* as a superseded combination of *Palaemon kadiakensis*. GBIF accepts *Caridina serratirostris* and records *Marosina serratirostris* and *Caridina celebensis* as synonyms. “Ghost shrimp”, “glass shrimp” and “grass shrimp” are ambiguous trade names and must not be used to identify stock without species confirmation.
+Identity notes: WoRMS treats *Palaemonetes kadiakensis* as a superseded combination of *Palaemon kadiakensis*. WoRMS accepts *Marosina serratirostris* following the 2026 systematic revision; *Caridina serratirostris* is its former combination. *Marosina celebensis* is a distinct species and is not an alias. GBIF’s accessible Catalogue of Life record still shows the older combination, so the taxonomy-source disagreement is recorded. “Ghost shrimp”, “glass shrimp” and “grass shrimp” are ambiguous trade names and must not be used to identify stock without species confirmation.
