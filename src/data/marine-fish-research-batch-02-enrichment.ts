@@ -53,25 +53,31 @@ export const MARINE_FISH_RESEARCH_BATCH_02_ENRICHMENT: Record<string, Partial<Fi
     ]
   },
   'centropyge-loriculus': {
-    adultSizeAndFootprint: 'Fluval reports up to about 10 cm and a 200 L minimum recommendation; other specialist retailers recommend larger systems. Treat 200 L as a published lower-end recommendation, not a universal safe minimum.',
-    originAndHabitat: 'Pacific Ocean, across Oceania from the western Pacific to Hawaii and the Marquesas, including reef habitats with abundant rockwork and grazing surfaces.',
-    waterAndStability: 'Fluval reports 23–27°C, pH 8.1–8.4 and salinity 1.021–1.026. Quality Marine gives a similar pH and alkalinity range. Maintain stable marine conditions.',
-    socialBehaviour: 'Sequential hermaphrodite: individuals begin female and a dominant fish can become male. Territorial toward similar dwarf angelfish; provide ample rockwork and avoid assuming multiple individuals will coexist.',
-    dietAndHealth: 'Omnivore and active grazer. Offer algae and marine vegetable foods alongside mysis, shrimp and other varied frozen/prepared foods several times daily. Some individuals nip corals and sessile invertebrates; reef safety is not guaranteed.',
+    adultSizeAndFootprint: 'Adults reach about 9–10 cm. Published aquarium recommendations range from 50 US gallons (about 189 L) in Fluval guidance to 70 gallons (about 265 L) from Quality Marine and Reefs.com. The larger figure is a cautious planning choice for an active fish with territorial behaviour; provide plenty of swimming room and established rockwork.',
+    originAndHabitat: 'Central and western Pacific, across Oceania from the western Pacific to Hawaii and the Marquesas and south to the Great Barrier Reef. It inhabits coral-rich lagoon patch reefs and outer reef slopes, staying close to rocky crevices.',
+    waterAndStability: 'Fluval gives 23–27°C, pH 8.1–8.4 and specific gravity 1.021–1.026; Quality Marine lists 22–26°C, specific gravity 1.020–1.025, pH 8.1–8.4 and 8–12 dKH. These recommendations overlap; maintain stable temperature and salinity rather than chasing endpoints.',
+    socialBehaviour: 'A protogynous hermaphrodite: individuals begin female and a dominant fish may become male. It can be territorial toward similar dwarf angelfish, especially in smaller aquariums. Provide caves, crevices and grazing surfaces; avoid keeping multiple similar-shaped angels unless the system is exceptionally spacious and the fish are introduced together.',
+    dietAndHealth: 'Omnivorous grazer. Offer algae and spirulina-based foods alongside mysis, enriched brine shrimp, other suitable frozen foods and quality marine pellets or flakes. Feed multiple small portions daily and maintain natural grazing surfaces on mature live rock. It may nip corals, clam mantles and other sessile invertebrates, so monitor reef specimens closely.',
+    communitySuitability: { verdict: 'Conditional' as const, reason: 'A relatively small but active dwarf angelfish. It can work in some reef aquariums, but individual coral-nipping behaviour is unpredictable and it may be territorial toward similar angels. Introduce only to a mature, stable marine system.' },
     sources: [
-      { label: 'Fluval Flame Angelfish species spotlight', url: 'https://fluvalaquatics.com/ca/wp-content/uploads/2022/02/Species-Spotlight_Flame-Angelfish_EN.pdf' },
-      { label: 'Quality Marine Flame Angelfish care', url: 'https://www.qualitymarine.com/quality-marine/fish/angels/centropyge/flame-loriculus-10042/' }
+      { label: 'Fluval — Flame Angelfish species spotlight and water parameters', url: 'https://fluvalaquatics.com/ca/wp-content/uploads/2022/02/Species-Spotlight_Flame-Angelfish_EN.pdf' },
+      { label: 'Quality Marine — Flame Angelfish aquarium, diet and water values', url: 'https://www.qualitymarine.com/quality-marine/fish/angels/centropyge/flame-loriculus-10042/' },
+      { label: 'Saltcorner — Flame Angelfish natural range and grazing', url: 'https://www.saltcorner.com/AquariumLibrary/browsespecies.php?CritterID=61' },
+      { label: 'Frank Baensch — Pygmy angelfish captive care and reef caveats', url: 'https://www.frankbaensch.com/marine-aquarium-fish-culture/my-research/pygmy-angelfishes/captive-care/' }
     ]
   },
   'pomacanthus-imperator': {
-    adultSizeAndFootprint: 'Can reach about 40 cm. Practical Fishkeeping recommends an adult aquarium at least about 215 cm long; LiveAquaria lists a 220 US gallon minimum. This is a very large, active fish and is unsuitable for ordinary small home aquariums.',
-    originAndHabitat: 'Indo-Pacific, from the Red Sea to Hawaii. Juveniles use reef ledges and holes; adults inhabit coral-rich seaward reefs and lagoons.',
-    waterAndStability: 'LiveAquaria reports 22–26°C, specific gravity 1.020–1.025 and pH 8.1–8.4. Keep marine chemistry stable and filtration robust.',
-    socialBehaviour: 'Can be territorial and aggressive. Keep with robust, appropriately sized tankmates and do not assume compatibility with other large angelfish.',
-    dietAndHealth: 'Omnivorous reef grazer. Provide varied marine foods including sponge-based angelfish preparations, marine algae, nori, mysis and other marine-origin foods. It is not reef safe: it may eat corals, sponges, clam mantles and ornamental invertebrates.',
+    adultSizeAndFootprint: 'Adults reach about 38–40 cm. Practical Fishkeeping recommends an adult aquarium longer than 2 m; a specialist care profile gives about 215 × 70 × 60 cm as a minimum planning footprint. This is a very large, active fish and should not be selected for an ordinary home aquarium simply because a juvenile is small.',
+    originAndHabitat: 'Indian and western-central Pacific, from East Africa and the Red Sea eastwards through the Indo-Pacific. Juveniles use sheltered shallow reef ledges and holes; adults occupy caves, ledges, reef channels and coral-rich reef walls.',
+    waterAndStability: 'Published aquarium sources overlap around 22–28°C, specific gravity 1.020–1.026 and pH 8.0–8.5; alkalinity is commonly given as 8–12 dKH. Keep water stable, well filtered and highly oxygenated, with mature rockwork for grazing. Do not use the broader reported range as permission for rapid parameter changes.',
+    socialBehaviour: 'Juveniles have a striking blue-and-white ring pattern that changes gradually into adult blue-and-yellow striping; the transition often begins around 12–15 cm but timing varies. Adults can be territorial and are best planned as the only large Pomacanthus angelfish in most home systems. Provide large caves and overhangs while preserving a long, unobstructed swimming lane.',
+    dietAndHealth: 'An omnivorous benthic grazer. Offer a varied diet including sponge-based angelfish preparations, marine algae or nori, spirulina, mysis, shrimp and other marine-origin foods. Feed two or three small meals daily and allow natural grazing on mature rockwork. Poor diet can contribute to loss of colour and condition. Handle carefully because the gill-cover cheek spines can snag in nets.',
+    communitySuitability: { verdict: 'Conditional' as const, reason: 'Requires an exceptionally large, mature aquarium and robust tankmates. Adults are not reef-safe: they may nip or consume sponges, tunicates, clam mantles, soft corals, LPS corals, tube worms and other sessile invertebrates. Juvenile appearance does not predict adult space needs.' },
     sources: [
-      { label: 'Practical Fishkeeping Emperor Angelfish care', url: 'https://www.practicalfishkeeping.co.uk/features/how-to-care-for-an-emperor-angelfish/' },
-      { label: 'LiveAquaria Emperor Angelfish profile', url: 'https://www.liveaquaria.com/products/emperor-angelfish' }
+      { label: 'Practical Fishkeeping — Emperor Angelfish adult size, transition and aquarium needs', url: 'https://www.practicalfishkeeping.co.uk/features/how-to-care-for-an-emperor-angelfish/' },
+      { label: 'Saltcorner — Emperor Angelfish habitat, diet and adult biology', url: 'https://www.saltcorner.com/AquariumLibrary/browsespecies.php?CritterID=107&filter=0' },
+      { label: 'Aqua Group — Emperor Angelfish adult aquarium and feeding guidance', url: 'https://aquagroup.co.uk/products/emperor-angel-a' },
+      { label: 'Sydney Discus World — Emperor Angelfish diet and water values', url: 'https://www.sydneydiscusworld.com/emperor-angelfish-pomacanthus-imperator/' }
     ]
   },
   'chelmon-rostratus': {
@@ -144,15 +150,16 @@ export const MARINE_FISH_RESEARCH_BATCH_02_ENRICHMENT: Record<string, Partial<Fi
     ]
   },
   'zebrasoma-xanthurum': {
-    adultSizeAndFootprint: 'Can reach about 25 cm. Current specialist care guidance recommends around 100 US gallons or more; other retailers recommend 130 gallons. Provide a long, open swimming area and robust filtration.',
-    originAndHabitat: 'Western Indian Ocean, including the Red Sea and Persian Gulf. Naturally grazes algae on coral-rich outer reefs.',
-    waterAndStability: 'LiveAquaria reports 22–26°C, specific gravity 1.020–1.025 and pH 8.1–8.4. Maintain stable salinity, strong circulation and high water quality.',
-    socialBehaviour: 'Semi-aggressive and territorial, particularly toward other tangs and similar body shapes. Usually best kept singly in a spacious aquarium; introduce with a considered stocking plan.',
-    dietAndHealth: 'Primarily herbivorous. Marine algae and seaweed should form the diet base, supported by spirulina and herbivore preparations; meaty foods are supplementary. Offer algae frequently and monitor body condition.',
+    adultSizeAndFootprint: 'Adults can reach about 22–25 cm. Blue Zoo recommends at least 100 US gallons (about 379 L) for a single established fish; LiveAquaria lists 130 US gallons (about 492 L). Plan for the larger figure where possible, with a long open swimming lane, mature rockwork and strong circulation.',
+    originAndHabitat: 'Red Sea and adjacent western Indian Ocean, extending into the Arabian Sea and nearby waters. It is usually encountered singly, although groups occur in some areas.',
+    waterAndStability: 'Aquarium sources overlap around 23–27°C, specific gravity 1.020–1.026 and pH 8.0–8.4; alkalinity is commonly listed at 8–12 dKH. Bulk Reef Supply recommends stable salinity and temperature, undetectable ammonia and nitrite, and controlled nitrate. Strong turbulent flow and high oxygenation suit this active tang.',
+    socialBehaviour: 'One of the more territorial Zebrasoma tangs. In ordinary home aquariums, keep one and avoid combining it with similarly shaped tangs in limited space. Multiple tangs require very large systems and careful introduction; even then, aggression is not guaranteed to resolve. Introducing it after less assertive fish can reduce, but does not eliminate, territorial conflict.',
+    dietAndHealth: 'Primarily herbivorous, grazing filamentous algae. Provide marine algae sheets such as nori and spirulina-based foods daily, with quality herbivore preparations; juveniles may also take mysis and other mixed foods. Offer several small grazing opportunities rather than relying on occasional large meals. Mature live rock supports natural browsing.',
+    communitySuitability: { verdict: 'Conditional' as const, reason: 'A large, active and territorial tang that needs a mature, spacious marine aquarium and a regular algae-rich diet. Generally reef-compatible, but some individuals may nip fleshy large-polyp corals. Avoid cramped tang combinations.' },
     sources: [
-      { label: 'Bulk Reef Supply Purple Tang care guide', url: 'https://www.bulkreefsupply.com/content/post/purple-tang-care-guide' },
-      { label: 'Blue Zoo Aquatics Purple Tang profile', url: 'https://www.bluezooaquatics.com/articles/zebrasoma-xanthurum-purple-tang' },
-      { label: 'LiveAquaria Purple Tang profile', url: 'https://www.liveaquaria.com/products/purple-tang' }
+      { label: 'Blue Zoo Aquatics — Purple Tang adult size, temperament and diet', url: 'https://www.bluezooaquatics.com/articles/zebrasoma-xanthurum-purple-tang' },
+      { label: 'Bulk Reef Supply — Purple Tang care and water stability', url: 'https://www.bulkreefsupply.com/content/post/purple-tang-care-guide' },
+      { label: 'LiveAquaria — Purple Tang water values and adult size', url: 'https://www.liveaquaria.com/products/purple-tang' }
     ]
   },
   'amphiprion-percula': {
@@ -168,14 +175,16 @@ export const MARINE_FISH_RESEARCH_BATCH_02_ENRICHMENT: Record<string, Partial<Fi
     ]
   },
   'chrysiptera-cyanea': {
-    adultSizeAndFootprint: 'LiveAquaria reports up to about 7.5 cm and a 30 US gallon minimum recommendation. Larger groups or multiple territories require more space.',
-    originAndHabitat: 'Indo-West Pacific sheltered lagoons, rubble areas and shallow reef flats. Uses crevices as territorial retreats.',
-    waterAndStability: 'LiveAquaria reports 22–26°C, specific gravity 1.020–1.025 and pH 8.1–8.4. Maintain stable salinity and good filtration.',
-    socialBehaviour: 'Males develop an orange tail while females remain blue. Territorial aggression can be substantial, particularly toward peaceful gobies, cardinalfish, blennies and firefish. Multiple hiding places help divide territories but do not guarantee peace.',
-    dietAndHealth: 'Omnivore. Feed varied flake and frozen foods with both protein-rich and algae-based preparations. Ensure all fish can reach food.',
+    adultSizeAndFootprint: 'Adults reach about 7–8 cm. LiveAquaria recommends at least 30 US gallons (about 114 L), but the tank must also provide multiple retreats and enough space to separate territories. A larger aquarium is preferable in a mixed community or where more than one damselfish is kept.',
+    originAndHabitat: 'Indo-Pacific coral reefs. It uses holes and crevices in reef structure as shelter and defends a small local territory.',
+    waterAndStability: 'LiveAquaria lists 22–26°C, specific gravity 1.020–1.025, pH 8.1–8.4 and alkalinity 8–12 dKH. Maintain stable marine salinity, strong filtration and oxygenation; keep ammonia and nitrite at zero.',
+    socialBehaviour: 'A territorial damselfish rather than a reliably peaceful community fish. It may defend a small territory aggressively, especially as it matures, and may harass fish added later. Provide multiple rockwork retreats and avoid combining with timid, slow or similarly shaped fish in restricted space. Males may show an orange tail while females are blue, but confirm sex from reliable diagnostic features rather than colour alone.',
+    dietAndHealth: 'Omnivorous. Offer a varied marine diet of quality flakes or small pellets, frozen meaty foods and algae-based or herbivore preparations. Feed small portions once or twice daily according to body condition, ensure subordinate fish get access and remove uneaten food.',
+    communitySuitability: { verdict: 'Conditional' as const, reason: 'Hardy but territorial. It can be kept in some reef aquariums, yet may bully later additions and smaller or timid tankmates. Plan stocking order and hiding places rather than treating it as a peaceful beginner fish.' },
     sources: [
-      { label: 'LiveAquaria Blue Damselfish profile', url: 'https://www.liveaquaria.com/products/blue-damselfish-3?pcatid=111' },
-      { label: 'Saltcorner Chrysiptera cyanea profile', url: 'https://www.saltcorner.com/AquariumLibrary/browsespecies.php?CritterID=753' }
+      { label: 'LiveAquaria — Blue Damselfish care, behaviour and water values', url: 'https://www.liveaquaria.com/products/blue-damselfish-3?pcatid=111' },
+      { label: 'OATA — Chromis and damselfish group care guidance', url: 'https://ornamentalfish.org/what-we-do/advice-information/care-sheets/caresheets-marine-fish/how-to-look-after-chromis-damselfish/' },
+      { label: 'Fishkeeper — marine fish and damselfish husbandry context', url: 'https://www.fishkeeper.co.uk/stories/caring-for-your-marine-fish-and-invertebrates' }
     ]
   },
   'halichoeres-chrysus': {
