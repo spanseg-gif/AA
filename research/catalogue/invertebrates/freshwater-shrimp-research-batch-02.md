@@ -6,7 +6,7 @@
 
 ## Batch decision
 
-Six candidate labels were reviewed. The taxonomic and aquarium findings are recorded below. **All six remain outside the active Aquarium Adventures catalogue** because the current records do not establish a lawful South African route for the specific specimen. The existing Batch 101 screen found no exact match in the AA exclusion register or NEMBA List 9, but all six are non-domestic alien freshwater crustaceans. Absence from List 9 is not permission: NEMBA section 65 and the applicable section 66 / 2020 Notice 2 conditions still require evidence of a lawful exemption or permit route.
+Six candidate labels were reviewed. The taxonomic and aquarium findings are recorded below. The six now appear in Aquarium Adventures as **research-only candidate records**, not as completed species-care profiles or active stocking recommendations. The legal-status field remains unchecked because the current records do not establish a lawful South African route for the specific specimen. The Batch 101 screen found no exact match in the AA exclusion register or NEMBA List 9, but all six are non-domestic alien freshwater crustaceans. Absence from List 9 is not permission: NEMBA section 65 and the applicable section 66 / 2020 Notice 2 conditions still require evidence of a lawful exemption or permit route.
 
 Do not fill the app's legal-status field with “Yes” or “With a permit” based only on this research. Leave it unchecked until the specimen and applicable provincial rules are verified.
 
@@ -68,7 +68,7 @@ Do not fill the app's legal-status field with “Yes” or “With a permit” b
 - **Conservation:** The IUCN assessment published in 2018 classified it as Critically Endangered and Possibly Extinct in the Wild after surveys in 2017–2018 failed to find it at previously known sites. This does not mean the species is extinct: the assessment noted captive-bred animals remained in the aquarium trade. A 2024 Sulawesi Keepers field report documents a small surviving wild locality. Keep the species classified as extant, but critically threatened; do not recommend wild collection.
 - **Aquarium suitability:** It is a specialist lake shrimp, not a routine beginner shrimp. Its narrow natural habitat and warm, alkaline lake conditions mean generic Caridina care advice must not be copied across. No single universal aquarium parameter set or minimum tank size is adopted in this review.
 - **Feeding / breeding:** Needs stable water and established grazing surfaces. Do not infer breeding success or a captive-bred source from a retailer listing alone; ask for documented captive-bred provenance.
-- **South African decision:** Research only; held outside the active app pending proof of lawful import / exemption, captive-bred provenance and provincial permission. Conservation status does not remove the separate legal requirements.
+- **South African decision:** Research-only app candidate; not an approved stocking profile. Keep legal status unchecked pending proof of lawful import / exemption, captive-bred provenance and provincial permission. Conservation status does not remove the separate legal requirements.
 
 ## 7. Candidates deliberately not promoted
 
