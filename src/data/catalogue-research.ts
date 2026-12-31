@@ -3412,7 +3412,7 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATAL
     waterTypes: ['Freshwater'],
     summary: 'A dark-shelled nerite recorded from shallow coastal streams in KwaZulu-Natal and Mozambique. South African aquarium sellers list it by species name.',
     caution: 'Research-only candidate, not a stocking approval. The Water Research Commission records it from shallow coastal streams and reports a shell size up to about 30 mm. Nerites graze algae and biofilm; do not assume a clean aquarium will provide enough natural food. Species-specific captive breeding and larval salinity requirements remain insufficiently established. Brackish compatibility may occur during the life cycle, but the adult aquarium placement remains Freshwater. South African home keeping is not yet fully checked across all provinces; do not collect wild specimens or release aquarium livestock.',
-    sourceUrl: 'https://mcmerwe.co.za/shop/military-helmet-nerite-snail-neritina-pulligera/',
+    sourceUrl: 'https://mcmerwe.co.za/product-category/livestock/freshwater-livestock/algae-eater-livestock/',
     batch: 96,
     imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Neritina_pulligera.jpg?width=900',
     imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Neritina_pulligera.jpg',
@@ -3425,7 +3425,7 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATAL
       'https://www.wrc.org.za/wp-content/uploads/mdocs/TT-182-02.pdf#page=79',
       'https://www.fishi-pedia.com/molluscs/neritina-pulligera',
       'https://mcmerwe.co.za/shop/military-helmet-nerite-snail-neritina-pulligera/',
-      'https://www.commons.wikimedia.org/wiki/File:Neritina_pulligera.jpg',
+      'https://commons.wikimedia.org/wiki/File:Neritina_pulligera.jpg',
       'https://www.dffe.gov.za/sites/default/files/gazetted_notices/nemba_invasivespecieslist_g43726gon1003.pdf#page=43'
     ],
     researchNotes: [
@@ -3447,7 +3447,7 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATAL
     subcategory: 'Nerite-type snails',
     waterTypes: ['Freshwater'],
     summary: 'A nerite recorded from coastal lowland streams in Mozambique and KwaZulu-Natal. Older sources and shop labels may use Neritina natalensis.',
-    caution: 'Research-only candidate, not a stocking approval. Species-specific long-term aquarium care and larval development remain poorly documented. A South African mixed nerite listing does not confirm that each snail is this species; keep exact supplier identification provisional. Freshwater adult habitat is documented; do not assume a complete freshwater breeding cycle.',
+    caution: 'Research-only candidate, not a stocking approval. Species-specific long-term aquarium care and larval development remain poorly documented. McMerwe lists Zebra Nerite under the former combination Neritina natalensis, consistent with the accepted name Vittina natalensis. Other assorted nerite mixes remain unidentified and must not be assigned to this species. Freshwater adult habitat is documented; do not assume a complete freshwater breeding cycle.',
     batch: 96,
     imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Neritina_natalensis.jpg?width=900',
     imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Neritina_natalensis.jpg',
@@ -3460,14 +3460,15 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATAL
       'https://www.wrc.org.za/wp-content/uploads/mdocs/TT-182-02.pdf#page=79',
       'https://www.aquainfo.nl/en/article/vittina-natalensis-zebra-nerite-snail/',
       'https://commons.wikimedia.org/wiki/File:Neritina_natalensis.jpg',
+      'https://mcmerwe.co.za/product-category/livestock/browse-livestock-by-use/algae-eater-livestock/?per_page=35',
       'https://saturnshrimp.co.za/shop/livestock/freshwater-snails/nerite-snail-mix/',
-      'https://mcmerwe.co.za/shop/assorted-nerite-snail/',
+      'https://mcmerwe.co.za/shop/assorted-nerite-snail/', 
       'https://www.dffe.gov.za/sites/default/files/gazetted_notices/nemba_invasivespecieslist_g43726gon1003.pdf#page=43'
     ],
     researchNotes: [
       'The Water Research Commission Freshwater Invertebrate Guide 6 records Neritina natalensis from coastal lowlands of Mozambique and KwaZulu-Natal southwards to the Umzimkulu River. Current taxonomic usage is Vittina natalensis; Neritina natalensis is retained as a searchable former combination.',
       'AquaInfo gives cautious aquarium guidance of approximately 2–3 cm, 22–26°C and pH 7–8, but explicitly notes that reliable species-specific long-term care and breeding information is limited and that some guidance is extrapolated from related nerites.',
-      'South African suppliers list mixed nerite assortments that may include zebra or spotted patterns. These listings demonstrate local nerite availability but do not establish that the exact species Vittina natalensis is present in every shipment.',
+      'McMerwe lists Zebra Nerite under the former name Neritina natalensis, matching the accepted combination Vittina natalensis. Separate assorted nerite products from McMerwe and Saturn Shrimp are mixed-species listings and must not be used as proof of a particular taxon.',
       'The 2020 NEMBA List 9 of invasive freshwater invertebrates was checked by accepted name and former combination; neither is listed. This is not blanket legal clearance.'
     ],
     reviewedOn: '2026-12-31',
@@ -3477,7 +3478,7 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATAL
     id: 'pomacea-diffusa',
     commonName: 'Mystery Snail',
     scientificName: 'Pomacea diffusa',
-    aliases: ['Spike-topped Apple Snail', 'Mystery Snail'],
+    aliases: ['Spike-topped Apple Snail'],
     category: 'Snails and molluscs',
     subcategory: 'Other freshwater molluscs',
     waterTypes: ['Freshwater'],
