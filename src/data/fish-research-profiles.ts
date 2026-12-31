@@ -1094,6 +1094,30 @@ function createPlecoResearchDraft(input: PlecoResearchDraftInput): FishResearchP
 }
 
 export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
+  'poecilia-reticulata': {
+    id: 'poecilia-reticulata',
+    status: 'researched-draft',
+    reviewedOn: '2026-12-31',
+    identification: 'Guppy — Poecilia reticulata Peters, 1859, family Poeciliidae. The species has extensive selectively bred colour and finnage varieties; these are strains of the same species, not separate species. Wild-type and ornamental strains should not be assumed to have identical health or body condition.',
+    adultSizeAndFootprint: 'Adult females may reach about 5–6 cm standard length; males are smaller and more slender. Seriously Fish gives a minimum base of 45 × 30 cm, while FishBase aquarium guidance uses a longer aquarium of about 60 cm and groups of five or more. Use a longer, well-filtered aquarium for a group, especially where females may produce repeated broods; do not use the smallest footprint as a stocking target.',
+    originAndHabitat: 'Native to northeastern South America and the southern Caribbean, including Venezuela, Guyana, Suriname, French Guiana and several Caribbean islands. Wild populations occupy varied freshwater habitats, including warm springs, small streams, vegetated lakes, ponds, ditches and canals. Some populations occur in brackish conditions, but ordinary aquarium care should be planned as freshwater.',
+    waterAndStability: 'A practical freshwater range supported across specialist and trade-care sources is about 20–28°C, pH 7.0–8.0, and GH roughly 8–19 dGH. Seriously Fish gives a wider pH range to 8.5 and GH 8–30 dGH; treat these as tolerance guidance rather than a reason to chase extremes. KH and TDS do not have a sufficiently consistent species-specific consensus here. Keep water clean and stable; ammonia and nitrite must remain at zero and nitrate should be kept low.',
+    flowOxygenSubstrate: 'Use a mature, biologically filtered aquarium with gentle to moderate circulation, good surface oxygen exchange, plants and some open swimming space. Floating plants and fine-leaved cover provide shelter for fry. Avoid persistent strong current, particularly for long-finned strains. Substrate choice is flexible; keep it clean and avoid sharp décor that can damage flowing fins.',
+    socialBehaviour: 'A peaceful, active livebearer that should be kept with its own kind in a group. FishBase and specialist aquarium guidance support groups of about five or more; OATA recommends companionship and a mixed-sex ratio of at least two females per male. A practical ratio is one male to two or three females to reduce persistent courtship pressure. An all-male group avoids fry but still needs enough space and monitoring for chasing.',
+    dietAndHealth: 'Wild guppies feed mainly on small insects, insect larvae, zooplankton and detritus. In aquariums offer a varied omnivorous diet of quality small flakes or micro-pellets plus suitable frozen or live foods such as brine shrimp and small insect larvae. Feed small portions that are eaten promptly, make sure slower or subordinate fish get access, and remove uneaten food. Commercially bred strains can be affected by poor breeding practices and inbreeding; choose alert fish with intact fins, normal swimming and good body condition, and quarantine new arrivals.',
+    lifespanGrowthSourcing: 'Captive guppies commonly live around two to three years, but reliable strain-specific lifespan data are limited and poor breeding quality can shorten survival. Most ornamental guppies are captive-bred and have been selected for colour and finnage. Prefer healthy, well-conditioned captive-bred stock; do not treat shop availability as proof of responsible sourcing or legal permission.',
+    breeding: 'Guppies are livebearers: fertilisation is internal and females give birth to free-swimming fry rather than laying eggs. Females can store sperm and may produce more than one brood after mating, so mixed-sex groups can multiply quickly. Adults may eat fry. Dense plant cover improves hiding opportunities, but do not assume all fry will survive. If breeding is not wanted, keep a single-sex group; avoid repeatedly isolating pregnant females without a welfare reason.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Generally peaceful and suitable for a carefully planned freshwater community with similarly sized, non-aggressive fish that accept moderately hard water. Avoid fin-nippers, aggressive fish and tankmates large enough to eat guppies. Long-finned strains may be slower and more vulnerable. Shrimp and very small fry may be eaten.' },
+    southAfricaLegal: '',
+    unresolved: ['Confirm current South African home-keeping, import, provincial movement and sale requirements from official sources; leave the app legal answer blank until verified.', 'Find stronger species-specific evidence for lifespan across ornamental strains.', 'Confirm whether a useful KH or TDS range can be supported by independent sources; do not invent one.', 'Expand the feeding section with evidence-based adult, juvenile and fry frequencies and practical portion guidance.', 'Review local captive-bred availability separately from legal permission and responsible sourcing.'],
+    sources: [
+      {label:'Seriously Fish — Poecilia reticulata (revised 2026)',url:'https://www.seriouslyfish.com/species/poecilia-reticulata'},
+      {label:'FishBase — Poecilia reticulata',url:'https://www.fishbase.se/Summary/Poecilia-reticulata.html'},
+      {label:'OATA — How to care for guppies and mollies (September 2022)',url:'https://ornamentalfish.org/wp-content/uploads/Guppies-and-mollies-Sept-2022.pdf'},
+      {label:'Fluval — Guppy Species Spotlight',url:'https://fluvalaquatics.com/uk/wp-content/uploads/2022/02/Species-Spotlight_Guppy_EN.pdf'},
+      {label:'AquaInfo — Guppy care and water parameters',url:'https://aquainfo.nl/en/article/poecilia-reticulata-guppy/'}
+    ]
+  },
   'phenacogrammus-interruptus': {
     id: 'phenacogrammus-interruptus',
     status: 'research-incomplete',
