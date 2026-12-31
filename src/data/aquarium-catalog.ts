@@ -1042,8 +1042,36 @@ export const CHEMISTRY_TOPICS = AQUARIUM_CATALOG.filter(record => record.kind ==
 export const FISH_CATALOGUE_RECORDS: CanonicalCatalogueRecord[] = registeredFishRecords;
 export { FISH_RESEARCH_PROFILES, FISH_RESEARCH_BATCH_001_IDS } from './fish-research-profiles';
 
+const isSubstantiveResearchText = (value: unknown): boolean => {
+  if (typeof value !== 'string') return false;
+  const text = value.trim();
+  if (!text) return false;
+  return !/^(?:not yet (?:reviewed|researched|verified)|not assessed|unknown|pending|n\/?a|not applicable)[.! ]*$/i.test(text);
+};
+
+const fishProfilesWithAnyResearch = FISH_CATALOGUE_RECORDS.filter(record => {
+  const profile = record.researchProfile;
+  if (!profile) return false;
+  const researchedFields = [
+    profile.identification, profile.adultSizeAndFootprint, profile.originAndHabitat,
+    profile.waterAndStability, profile.flowOxygenSubstrate, profile.socialBehaviour,
+    profile.dietAndHealth, profile.lifespanGrowthSourcing, profile.breeding,
+  ];
+  return researchedFields.some(isSubstantiveResearchText) ||
+    (profile.appliedResearchNotes || []).some(section => section.notes.some(isSubstantiveResearchText));
+});
+
 export const CATALOGUE_COUNTS = {
   speciesPreviews: registeredFishRecords.filter(record => record.kind === 'species').length,
+  fishResearchStarted: fishProfilesWithAnyResearch.length,
+  fishResearchOutstanding: FISH_CATALOGUE_RECORDS.length - fishProfilesWithAnyResearch.length,
+  fishResearchPartiallyFilled: fishProfilesWithAnyResearch.filter(record => record.researchProfile?.status === 'research-incomplete').length,
+  fishResearchDraftProfiles: FISH_CATALOGUE_RECORDS.filter(record => record.researchProfile?.status === 'researched-draft').length,
+  fishFreshwater: FISH_CATALOGUE_RECORDS.filter(record => record.waterTypes.includes('Freshwater')).length,
+  fishBrackish: FISH_CATALOGUE_RECORDS.filter(record => record.waterTypes.includes('Brackish')).length,
+  fishMarine: FISH_CATALOGUE_RECORDS.filter(record => record.waterTypes.includes('Marine')).length,
+  fishMultiWater: FISH_CATALOGUE_RECORDS.filter(record => record.waterTypes.length > 1).length,
+  fishWaterTypeUnassigned: FISH_CATALOGUE_RECORDS.filter(record => record.waterTypes.length === 0).length,
   completedProfiles: 0,
   researchedDraftFishProfiles: FISH_CATALOGUE_RECORDS.filter(record => record.researchProfile?.status === 'researched-draft').length,
   incompleteFishResearchProfiles: FISH_CATALOGUE_RECORDS.filter(record => record.researchProfile?.status === 'research-incomplete').length,
