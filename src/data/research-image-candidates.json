@@ -3718,5 +3718,68 @@
     "imageMatchType": "exact",
     "imageReviewedAt": "2026-12-31",
     "imageNotes": "Exact species match confirmed by the Aquarium Adventures project owner. GitHub file: /AA/images/catalogue/user-uploads/aspidoras-raimundi-main-20261231143354-4c3c8df1ad.webp"
+  },
+  "neocaridina-red-cherry": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/774522740/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/420190492",
+    "imageCredit": "(c) underthesea, some rights reserved (CC BY)",
+    "imageLicense": "CC BY (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-31",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Neocaridina davidi. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "neocaridina-blue-dream": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/774522740/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/420190492",
+    "imageCredit": "(c) underthesea, some rights reserved (CC BY)",
+    "imageLicense": "CC BY (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-31",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Neocaridina davidi. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "neocaridina-yellow": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/774522740/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/420190492",
+    "imageCredit": "(c) underthesea, some rights reserved (CC BY)",
+    "imageLicense": "CC BY (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-31",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Neocaridina davidi. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "neocaridina-black": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/774522740/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/420190492",
+    "imageCredit": "(c) underthesea, some rights reserved (CC BY)",
+    "imageLicense": "CC BY (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-31",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Neocaridina davidi. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "neocaridina-bloody-mary": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/774522740/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/420190492",
+    "imageCredit": "(c) underthesea, some rights reserved (CC BY)",
+    "imageLicense": "CC BY (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-31",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Neocaridina davidi. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "neocaridina-red-rili": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/774522740/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/420190492",
+    "imageCredit": "(c) underthesea, some rights reserved (CC BY)",
+    "imageLicense": "CC BY (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-31",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Neocaridina davidi. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "caridina-tangerine-tiger": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/405995210/medium.jpeg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/228761456",
+    "imageCredit": "no rights reserved",
+    "imageLicense": "CC0 1.0",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-31",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Caridina cantonensis. Photo licence code: cc0. Review the visible specimen against the species diagnosis before promoting to cleared."
   }
 }
