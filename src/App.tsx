@@ -651,7 +651,7 @@ function App() {
     return labels.filter(item =>
       (!populatedFishGroups || populatedFishGroups.has(normaliseGroupLabel(item))) &&
       item.toLowerCase().includes(directorySearch.toLowerCase())
-    );
+    ).sort((a, b) => a.localeCompare(b, undefined, { sensitivity: 'base', numeric: true }));
   }, [currentCategory, currentWaterType, directorySearch, visiblePlantPreviewRecords, visiblePlantLegalReviewRecords]);
   const nestedGroups = selectedSubcategory ? currentCategory?.nestedSubcategories?.[selectedSubcategory] ?? [] : [];
   const filteredNestedGroups = useMemo(() => nestedGroups.filter(item => item.toLowerCase().includes(directorySearch.toLowerCase())), [nestedGroups, directorySearch]);
@@ -669,7 +669,9 @@ function App() {
     record.subcategory === activeDirectoryGroup &&
     isCatalogueRecordVisibleInWaterType(record, currentWaterType)
   );
-  const filteredFishGroupRecords = visibleFishGroupRecords.filter(record => [record.commonName, record.scientificName || '', ...record.aliases].join(' ').toLowerCase().includes(directorySearch.toLowerCase()));
+  const filteredFishGroupRecords = visibleFishGroupRecords
+    .filter(record => [record.commonName, record.scientificName || '', ...record.aliases].join(' ').toLowerCase().includes(directorySearch.toLowerCase()))
+    .sort((a, b) => a.commonName.localeCompare(b.commonName, undefined, { sensitivity: 'base', numeric: true }));
   const displayedFishGroupRecords = selectedOrganism?.kind === 'catalogue' ? filteredFishGroupRecords.filter(record => record.id === selectedOrganism.id) : filteredFishGroupRecords;
   const selectedTreatmentGuide = TREATMENT_GUIDES.find(item => item.id === treatmentTopic) ?? TREATMENT_GUIDES[0];
   const selectedFoodGuide = FOOD_GUIDES.find(item => item.id === foodTopic) ?? FOOD_GUIDES[0];
