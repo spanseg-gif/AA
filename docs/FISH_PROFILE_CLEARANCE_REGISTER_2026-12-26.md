@@ -1358,9 +1358,9 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Coral beauty angelfish** — *Centropyge bispinosa* · Reef fish · Marine · `centropyge-bispinosa`
 - **Zebra dartfish** — *Ptereleotris zebra* · Reef fish · Marine · `ptereleotris-zebra`
 - **Mandarinfish** — *Synchiropus splendidus* · Other marine fish · Marine · `synchiropus-splendidus`
-- **Ocellaris clownfish** — *Amphiprion ocellaris* · Damselfish · Marine · `amphiprion-ocellaris`
-- **Percula clownfish** — *Amphiprion percula* · Damselfish · Marine · `amphiprion-percula`
-- **Tomato clownfish** — *Amphiprion frenatus* · Damselfish · Marine · `amphiprion-frenatus`
+- **Ocellaris clownfish** — *Amphiprion ocellaris* · Clownfish · Marine · `amphiprion-ocellaris`
+- **Percula clownfish** — *Amphiprion percula* · Clownfish · Marine · `amphiprion-percula`
+- **Tomato clownfish** — *Amphiprion frenatus* · Clownfish · Marine · `amphiprion-frenatus`
 - **Sapphire devil damselfish** — *Chrysiptera cyanea* · Damselfish · Marine · `chrysiptera-cyanea`
 - **Humbug dascyllus** — *Dascyllus aruanus* · Damselfish · Marine · `dascyllus-aruanus`
 - **Yellowtail damselfish** — *Chrysiptera parasema* · Damselfish · Marine · `chrysiptera-parasema`
