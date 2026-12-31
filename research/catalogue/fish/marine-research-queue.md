@@ -261,3 +261,13 @@ Do not add a candidate first and check legal restrictions later. Each section re
 - The AA legal-exclusion register and official Marine TOPS Notice 476/2017 text were checked for the name; no exact Nerita listing was found in the Gazette text. This is not blanket legal clearance. MLRA Regulation 55(1) and DFFE marine-invertebrate home-possession interpretation remain unresolved. Home keeping stays NOT CHECKED YET. No wild collection/trade permission is implied.
 - Full evidence and source details: `research/catalogue/invertebrates/marine-mollusc-batch-92.md`.
 
+
+
+## Marine mollusc follow-up — Batch 95 — 31 December 2026
+
+- Reopened the Pearl Nassarius candidate from Batch 94 and resolved the working accepted name as *Nassarius margaritifer* using the current WoRMS treatment; *N. margaritiferus* and supported former combinations are aliases, not separate records.
+- Added one research-only record, canonical ID `za-marine-nassarius-margaritifer`, to the application catalogue research source.
+- Species-specific evidence supports a sand-burrowing scavenger that consumes detritus and leftover meaty food, not an algae grazer. Adult shell-size reports span approximately 20–35 mm.
+- Exact-species local South African availability remains unverified; generic Nassarius shop listings were not treated as proof of this species.
+- The candidate remains research-only; no exact live-animal image with verified reuse rights was cleared.
+- Full research: `research/catalogue/invertebrates/marine-mollusc-batch-95.md`.
