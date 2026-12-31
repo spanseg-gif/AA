@@ -20,7 +20,7 @@ export type CatalogueResearchCandidate = {
   summary?: string;
   caution?: string;
   sourceUrl?: string;
-  batch?: 1 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60 | 61 | 62 | 63 | 64 | 65 | 66 | 67 | 68 | 69 | 70 | 71 | 72 | 73 | 74 | 75 | 76 | 77 | 78 | 79 | 80 | 81 | 83 | 84 | 86 | 87 | 88 | 89 | 90 | 91 | 92 | 93 | 94 | 95 | 96 | 97;
+  batch?: 1 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60 | 61 | 62 | 63 | 64 | 65 | 66 | 67 | 68 | 69 | 70 | 71 | 72 | 73 | 74 | 75 | 76 | 77 | 78 | 79 | 80 | 81 | 83 | 84 | 86 | 87 | 88 | 89 | 90 | 91 | 92 | 93 | 94 | 95 | 96 | 97 | 98;
   aliases?: string[];
   references?: string[];
   researchNotes?: string[];
@@ -3549,6 +3549,50 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATAL
       'A South African hobbyist breeder lists the exact scientific name Melanoides tuberculata and showed 290 available on the review date; collection-only terms were displayed. This confirms a local breeder listing, not the origin of broodstock or a permanent stock guarantee.',
       'Pre-add legal screen: the AA legal-exclusion register and NEMBA 2020 List 9 were checked. Melanoides tuberculata is not among the 12 List 9 taxa; Quilted Melania, Tarebia granifera, is listed separately and must not be confused with this species. Absence from List 9 is not blanket legal clearance.',
       'The current CITES Appendices (valid from 5 March 2026) and the official CITES Checklist were searched for Melanoides tuberculata, the older spelling Melanoides tuberculatus and the family Thiaridae. No exact species or applicable higher-taxon listing was identified. CITES is an international-trade screen, not South African home-keeping permission.'
+    ],
+    reviewedOn: '2026-12-31',
+    status: 'Research candidate — not verified for stocking advice'
+  },
+
+
+  {
+    id: 'filopaludina-martensi',
+    commonName: 'White Wizard Snail',
+    scientificName: 'Filopaludina martensi',
+    aliases: ['White Wonder Snail'],
+    category: 'Snails and molluscs',
+    subcategory: 'Other freshwater molluscs',
+    waterTypes: ['Freshwater'],
+    summary: 'A large, live-bearing freshwater snail from Southeast Asia. It grazes surfaces and can filter-feed, so it needs a mature aquarium with a steady supply of fine food.',
+    caution: 'Research-only candidate, not a stocking approval. Adult size is reported around 4–6 cm. Aquarium guidance centres on about 20–28°C and neutral to alkaline, mineral-rich water; some sources allow a wider pH range. It grazes surfaces and can filter-feed, so very clean aquaria may not provide enough suspended food and fine supplementary foods may be needed. It is not a fast algae-cleaner and should not be placed in a sterile or food-poor tank. It is live-bearing and does not lay egg clutches. Freshwater only; no marine category. South African home keeping remains NOT YET CHECKED across all provinces.',
+    sourceUrl: 'https://www.gbif.org/species/7711008',
+    batch: 98,
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Filopaludina_martensi_shell.png?width=900',
+    imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Filopaludina_martensi_shell.png',
+    imageCredit: 'Wilhelm Kobelt',
+    imageLicense: 'Public Domain',
+    imageStatus: 'needs_review',
+    imageReviewedAt: '2026-12-31',
+    imageNotes: 'Exact-species public-domain shell illustration from 1909, not a photograph of a live snail. A Canva live-animal image job has been started separately; no generated image is marked as complete until the result is available and reviewed.',
+    references: [
+      'https://www.gbif.org/species/7711008',
+      'https://marinespecies.org/aphia.php?p=taxlist&tName=Filopaludina+martensi',
+      'https://e-journal.unair.ac.id/JIPK/article/view/30243',
+      'https://thescientificfishkeeper.co.uk/2023/09/17/introducing-aquarium-snails/',
+      'https://www.azaqua.nl/en/snails/filopaludina-martensi-white-wonder-snail',
+      'https://commons.wikimedia.org/wiki/File:Filopaludina_martensi_shell.png',
+      'https://www.dffe.gov.za/sites/default/files/gazetted_notices/nemba_invasivespecieslist_g43726gon1003.pdf#page=43',
+      'https://cites.org/eng/app/appendices.php',
+      'https://checklist.cites.org/'
+    ],
+    researchNotes: [
+      'The accepted species is Filopaludina martensi (von Frauenfeld, 1864). Taxonomic databases also recognize subspecies, but South African shop listings identify the snail only to species; no subspecies is assigned in this record.',
+      'The species is native to Southeast Asian inland freshwater habitats, including canals, ponds, rivers, streams and creeks. It is an introduced aquarium-trade animal in South Africa, not a South African native snail.',
+      'South African trade listings identify White Wizard Snail as Filopaludina martensi. A current comparison listing showed one seller in stock and another sold out; a separate local breeder also displayed it among available in-store livestock. Availability changes and is not a legal clearance.',
+      'Adult size reports vary from about 4 cm to about 6 cm. Aquarium guidance generally falls around 20–28°C and neutral to alkaline water; published pH ranges differ. Do not present a single minimum tank volume as a species-wide rule.',
+      'This species can graze surfaces and filter-feed. It needs access to fine suspended food, biofilm and detritus; a very clean aquarium may not provide enough food. Some aquarium keepers report difficulty maintaining it long term when the available food is insufficient.',
+      'It is viviparous: young develop within the parent and are born alive. Reproduction is slower than that of common pest snails, but exact birth intervals should not be promised.',
+      'Pre-add screen: no exact match was found in NEMBA 2020 List 9 or the AA legal-exclusion register. The official CITES Checklist was searched for Filopaludina martensi and the family Viviparidae; no exact species or applicable higher-taxon listing was identified. These screens do not grant blanket home-keeping or import permission.'
     ],
     reviewedOn: '2026-12-31',
     status: 'Research candidate — not verified for stocking advice'
