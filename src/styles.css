@@ -1438,3 +1438,28 @@ figure.fish-additional-photo-tile { cursor: default; }
     padding: 9px 10px;
   }
 }
+
+
+/* Full-size catalogue profile photos must show the entire uploaded image. */
+.fish-photo-composite>.fish-photo-manage-trigger img,
+.fish-photo-composite>.fish-photo-slot img {
+  display:block;
+  width:100%;
+  height:auto;
+  min-height:0;
+  max-height:min(70vh, 640px);
+  object-fit:contain;
+  object-position:center;
+  background:#f7faf9;
+}
+.fish-photo-composite>.fish-photo-manage-trigger {
+  height:auto;
+  max-height:none;
+  background:#f7faf9;
+}
+.fish-photo-composite>.fish-photo-slot {
+  height:auto;
+  min-height:0;
+  max-height:none;
+  background:#f7faf9;
+}
