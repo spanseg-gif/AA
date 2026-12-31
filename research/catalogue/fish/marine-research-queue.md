@@ -226,3 +226,14 @@ Do not add a candidate first and check legal restrictions later. Each section re
 - Pre-add screen completed against the AA legal-exclusion register, NEMBA 2020 List 10, MLRA Regulations Annexure 9, Marine TOPS Notice 476/2017 and CITES Appendices. No exact species/synonym or applicable higher-taxon match was identified. This is not blanket legal clearance; CITES status is Not Evaluated and MLRA Regulation 55(1) home-possession status remains NOT CHECKED YET.
 - A CC0 exact-species museum shell image is attached provisionally and marked needs_review because it is a preserved shell, not a live-animal photograph.
 - Detailed review: `research/catalogue/invertebrates/marine-mollusc-batch-89.md`.
+
+## Marine mollusc research batch 90 — Tapestry Turban Snail — 31 December 2026
+
+- Added one research-only marine gastropod candidate: Tapestry Turban Snail (*Turbo petholatus*), canonical ID `za-marine-turbo-petholatus`.
+- WoRMS accepts *Turbo petholatus* (AphiaID 216382). The accepted name, common names and recorded synonyms were checked against the active catalogue before insertion; no accepted-name, alias or ID collision was found. *Turbo petholatus thanus* was not merged as a synonym.
+- Pre-add screen checked the AA legal-exclusion register, NEMBA 2020 List 10, MLRA Regulations Annexure 9, Marine TOPS Notice 476/2017 and CITES appendix material. No exact prohibited/listed match or relevant higher-taxon match was identified in the reviewed schedules. Reeflex reports CITES status Not Evaluated; do not describe the species as CITES-cleared. This is not blanket legal clearance.
+- Aquarium evidence supports algae grazing but warns the species is less tolerant of unstable water conditions than some other Turbo snails. Adult size sources cluster around 6–9 cm. No fixed minimum aquarium size, feeding frequency, stocking ratio or blanket reef-safe claim is assigned.
+- MLRA Regulation 55(1) home-possession status remains NOT CHECKED YET pending written DFFE clarification. Import, collection, domestic trade, provincial movement, municipal requirements and source-country export rules remain separate checks.
+- No image is attached because no exact live-animal image with verified reuse rights was cleared in this batch.
+- Detailed review: `research/catalogue/invertebrates/marine-mollusc-batch-90.md`.
+
