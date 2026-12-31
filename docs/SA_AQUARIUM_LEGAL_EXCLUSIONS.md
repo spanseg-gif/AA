@@ -62,7 +62,7 @@ The initial 34-candidate snapshot (24 molluscs and 10 crustaceans) was compared 
 
 For these four, national possession exemptions for already-held specimens do not authorise import, breeding/propagation, movement, sale, purchase or other acquisition. Their names remain in this legal register for audit history only; they are not active aquarium candidates.
 
-Smooth Marron — *Cherax cainii* — remains separately excluded because it is Category 2 and possession is permit-controlled. The current active invertebrate candidate set is now 67 records: 27 molluscs and 40 marine crustaceans. Since the earlier 63-record checkpoint, the repository added *Dolabella auricularia* (Batch 67), *Aplysia juliana* (Batch 68) and *Elysia crispata* (Batch 69); their separate pre-add legal screens are recorded below. *Cambarellus diminutus* remains held outside the active catalogue pending evidence of a NEMBA section 65 permit or a qualifying Notice 2 exemption.
+Smooth Marron — *Cherax cainii* — remains separately excluded because it is Category 2 and possession is permit-controlled. The current active invertebrate candidate set is now 68 records: 28 molluscs and 40 marine crustaceans. Since the earlier 63-record checkpoint, the repository added *Dolabella auricularia* (Batch 67), *Aplysia juliana* (Batch 68) and *Elysia crispata* (Batch 69); their separate pre-add legal screens are recorded below. *Cambarellus diminutus* remains held outside the active catalogue pending evidence of a NEMBA section 65 permit or a qualifying Notice 2 exemption.
 
 **Full current-source recheck — 30 December 2026:** all 12 scientific names in List 9 were checked against the current research-candidate source and the canonical fish and plant catalogues. None is present as an active aquarium catalogue entry. This includes the four historical matches above and the remaining List 9 taxa: *Aedes albopictus*, *Aplexa marmorata*, *Astacus leptodactylus*, *Cherax cainii*, *Cherax tenuimanus*, *Lymnaea columella*, *Orconectes rusticus* and *Pacifastacus leniusculus*. Their absence from the active catalogue is intentional.
 
@@ -2078,3 +2078,18 @@ One new research candidate was screened before insertion: Brown Pacific Turban (
 - **Continuing legal hold:** MLRA Regulation 55(1) applies to invertebrate fish and the Act definition includes marine molluscs. Home keeping/possession remains **NOT CHECKED YET** pending written DFFE clarification for imported, retailer-sourced and captive-bred aquarium specimens. Collection, import, purchase, sale and transport are not authorised by this screen.
 
 Full intake record: `research/catalogue/invertebrates/marine-mollusc-batch-83.md`.
+
+
+## Marine mollusc batch 91 — pre-add legal screen — 31 December 2026
+
+One small marine dove snail was screened before insertion: Dotted Dove Shell, *Euplica scripta* (Lamarck, 1822), including the aquarium-trade name and recorded synonyms *Euplica versicolor*, *Columbella versicolor* and *Pyrene versicolor*.
+
+- **AA legal-exclusion register:** no exact accepted-name or synonym match was found.
+- **NEMBA 2020 List 10 — National List of Invasive Marine Invertebrate Species:** no exact accepted-name or synonym match was found in the 17 named marine-invertebrate entries. No applicable Columbellidae/Gastropoda higher-taxon listing was identified.
+- **NEMBA 2016 List 11 — Prohibited Marine Invertebrates:** no exact accepted-name or synonym match was found in the seven named entries.
+- **MLRA Regulations Annexure 9:** no listing was identified for *Euplica*, Columbellidae or Gastropoda.
+- **Marine TOPS Notice 476/2017:** no exact accepted-name or synonym listing was identified.
+- **CITES Appendices I, II and III:** no *Euplica scripta* or recorded synonym listing was identified in the reviewed appendices. This is not a CITES clearance certificate.
+- **Continuing legal hold:** MLRA Regulation 55(1) applies a permit requirement to keeping/possessing marine invertebrate fish. Home keeping remains **NOT CHECKED YET** pending written DFFE clarification for imported, retail-sourced and captive-bred aquarium specimens. Import, collection, domestic trade, provincial movement and municipal rules remain separate.
+
+The schedule comparison is a narrow pre-add screen, not blanket legal clearance. The species was retained as a research-only candidate, not an approval to keep it.
