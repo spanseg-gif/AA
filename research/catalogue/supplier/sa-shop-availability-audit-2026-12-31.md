@@ -48,3 +48,9 @@ A shop listing does not by itself prove correct identification, captive-bred ori
 - **McMerwe — Assorted Apple Snails (*Pomacea diffusa*):** exact scientific name shown; listing was out of stock during this review. South African listing evidence, not current availability.
 - **Judy's Planted Tanks / FishHub SA — Crown / Horned Nerite (*Clithon corona*):** species-specific listings found; FishHub showed 4M Fish Benoni and Aqua Empire Randburg in stock during the search, while other sellers were sold out. Availability changes and must be reconfirmed.
 - **Mixed nerite listings:** Saturn Shrimp and McMerwe stock mixed species; these are not species-level evidence for zebra, tiger, horned or spotted nerites unless the individual animal is identified.
+
+
+## Exact-species Malaysian Trumpet Snail check — 31 December 2026
+
+- **Baby Fins — Malaysian Trumpet Snail (*Melanoides tuberculata*):** exact scientific name shown; the listing displayed 290 in stock and identified the seller as a hobbyist breeder. Collection only. This is a dated listing, not a guarantee of future stock or proof of broodstock origin.
+- **Art's Fish Room — Malaysian Trumpet Snail:** trade-name listing only; no scientific name shown, so do not use it as independent species-level confirmation.
