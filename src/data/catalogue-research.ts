@@ -2696,7 +2696,9 @@ const MARINE_CRUSTACEAN_RESEARCH_NOTES: Record<string, Pick<CatalogueResearchCan
       'The same study documents widespread misidentification among similar Lysmata species. Confirm identity from diagnostic characters; do not assume every shop-labelled peppermint shrimp is L. wurdemanni.',
       'It scavenges and may consume Aiptasia. AlgaeBarn describes it eating pest anemones and leftover foods, but Aiptasia consumption varies and should not be guaranteed.',
       'Saltcorner describes captive-bred specimens as available but says the species is rarely seen in the home aquarium trade; other sources describe it as widely traded. Availability therefore varies by market and supplier.',
-      'Provide suitable rock crevices and supplementary meaty foods when natural scavenging and pest-anemone food are insufficient.'
+      'Provide suitable rock crevices and supplementary meaty foods when natural scavenging and pest-anemone food are insufficient.',
+      'HOME KEEPING: NOT CHECKED YET — Exact South African possession and aquarium-keeping requirements for this marine shrimp have not yet been reconciled against current national and provincial schedules. Absence from a checked list is not legal clearance.',
+      'IMPORT: NOT CHECKED YET — Confirm whether DFFE marine ornamental import authorisation and veterinary import requirements apply to live marine ornamental crustaceans. Do not assume provisions written for fish automatically apply to shrimp.'
     ]
   },
   'lysmata-seticaudata': {
