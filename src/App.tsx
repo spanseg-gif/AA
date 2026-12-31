@@ -634,9 +634,15 @@ function App() {
         ? 'Snails and molluscs'
         : ['shrimp', 'crustaceans', 'shrimp-crustaceans'].includes(currentCategory.id)
           ? 'Crustaceans'
-          : currentCategory.id === 'invertebrates'
-            ? (currentWaterType === 'Marine' ? 'Other marine invertebrates' : 'Other freshwater invertebrates')
-            : null;
+          : currentCategory.id === 'corals'
+            ? 'Corals'
+            : currentCategory.id === 'anemones'
+              ? 'Anemones'
+              : currentCategory.id === 'plants-algae'
+                ? 'Marine plants and algae'
+                : currentCategory.id === 'invertebrates'
+                  ? currentCategory.label
+                  : null;
     const normaliseGroupLabel = (value: string) => value.trim().toLocaleLowerCase().replace(/[’']/g, "'");
     const nestedLabels = new Set(Object.values(currentCategory.nestedSubcategories || {}).flat().map(normaliseGroupLabel));
     const discoveredGroups = dynamicMainCategory
@@ -662,15 +668,25 @@ function App() {
     return labels.filter(item =>
       (!populatedFishGroups || populatedFishGroups.has(normaliseGroupLabel(item))) &&
       item.toLowerCase().includes(directorySearch.toLowerCase())
-    ).sort((a, b) => a.localeCompare(b, undefined, { sensitivity: 'base', numeric: true }));
+    );
   }, [currentCategory, currentWaterType, directorySearch, visiblePlantPreviewRecords, visiblePlantLegalReviewRecords]);
   const nestedGroups = selectedSubcategory ? currentCategory?.nestedSubcategories?.[selectedSubcategory] ?? [] : [];
-  const filteredNestedGroups = useMemo(() => nestedGroups.filter(item => item.toLowerCase().includes(directorySearch.toLowerCase())).sort((a, b) => a.localeCompare(b, undefined, { sensitivity: 'base', numeric: true })), [nestedGroups, directorySearch]);
+  const filteredNestedGroups = useMemo(() => nestedGroups.filter(item => item.toLowerCase().includes(directorySearch.toLowerCase())), [nestedGroups, directorySearch]);
   const activeDirectoryGroup = selectedGroup ?? selectedSubcategory ?? '';
   const activeResearchCandidateCategory =
     currentCategory?.id === 'crustaceans' || currentCategory?.id === 'shrimp-crustaceans' || currentCategory?.id === 'shrimp'
       ? 'Crustaceans'
-      : 'Snails and molluscs';
+      : currentCategory?.id === 'snails-molluscs' || currentCategory?.id === 'molluscs'
+        ? 'Snails and molluscs'
+        : currentCategory?.id === 'corals'
+          ? 'Corals'
+          : currentCategory?.id === 'anemones'
+            ? 'Anemones'
+            : currentCategory?.id === 'plants-algae'
+              ? 'Marine plants and algae'
+              : currentCategory?.id === 'invertebrates'
+                ? currentCategory.label
+                : currentCategory?.label || '';
   const visibleWaterTypeFishRecords = FISH_CATALOGUE_RECORDS.filter(record =>
     getHomeKeepingLegalSummary(record.researchProfile?.southAfricaLegal) !== 'No' && isCatalogueRecordVisibleInWaterType(record, currentWaterType)
   );
@@ -935,7 +951,7 @@ function App() {
                         </div>
                       ) : (currentCategory.id === 'shrimp' || currentCategory.id === 'crustaceans' || currentCategory.id === 'shrimp-crustaceans' || currentCategory.id === 'snails-molluscs' || currentCategory.id === 'molluscs' || currentCategory.id === 'invertebrates') ? (
                         <section className="candidate-research-section">
-                          <div className="fish-directory-heading"><div><h3>{activeDirectoryGroup}</h3><p>{activeResearchCandidateCategory === 'Crustaceans' ? 'Marine crustacean' : 'Snail and mollusc'} catalogue candidates. Each entry is individually listed; uncertain taxonomy, water type or husbandry remains flagged for review.</p></div><span>{ACTIVE_CATALOGUE_RESEARCH_CANDIDATES.filter(candidate => getHomeKeepingLegalSummary(candidate.profile?.southAfricaStatus) !== 'No' && candidate.category === activeResearchCandidateCategory && candidate.subcategory === activeDirectoryGroup && (candidate.waterTypes?.includes(currentWaterType as WaterType) === true)).length} entries</span></div>
+                          <div className="fish-directory-heading"><div><h3>{activeDirectoryGroup}</h3><p>{activeResearchCandidateCategory} catalogue candidates. Each entry is individually listed; uncertain taxonomy, water type or husbandry remains flagged for review.</p></div><span>{ACTIVE_CATALOGUE_RESEARCH_CANDIDATES.filter(candidate => getHomeKeepingLegalSummary(candidate.profile?.southAfricaStatus) !== 'No' && candidate.category === activeResearchCandidateCategory && candidate.subcategory === activeDirectoryGroup && (candidate.waterTypes?.includes(currentWaterType as WaterType) === true)).length} entries</span></div>
                           <div className="candidate-research-grid">
                             {selectedResearchCandidate ? <><button type="button" className="back-button" onClick={() => setSelectedResearchCandidate(null)}><ArrowLeft size={15}/> Back to {activeDirectoryGroup}</button><CandidateResearchCard candidate={ACTIVE_CATALOGUE_RESEARCH_CANDIDATES.find(candidate => candidate.id === selectedResearchCandidate)!} /></> : ACTIVE_CATALOGUE_RESEARCH_CANDIDATES.filter(candidate => getHomeKeepingLegalSummary(candidate.profile?.southAfricaStatus) !== 'No' && candidate.category === activeResearchCandidateCategory && candidate.subcategory === activeDirectoryGroup && (candidate.waterTypes?.includes(currentWaterType as WaterType) === true) && (candidate.commonName + ' ' + candidate.scientificName + ' ' + (candidate.aliases || []).join(' ')).toLowerCase().includes(directorySearch.toLowerCase())).sort((a, b) => a.commonName.localeCompare(b.commonName, undefined, { sensitivity: 'base', numeric: true })).map(candidate => <button type="button" className="organism-card-open organism-list-row" key={candidate.id} aria-label={`Open ${candidate.commonName} individual entry`} onClick={() => setSelectedResearchCandidate(candidate.id)}><FishPhotoSlot record={candidate as unknown as CanonicalCatalogueRecord & { imageNotes?: string; imageStatus?: string }} compact /><span className="organism-list-copy"><strong>{candidate.commonName}</strong></span><ChevronRight size={18}/></button>)}
                           </div>
@@ -1307,9 +1323,9 @@ function App() {
                           {displayedFishGroupRecords.length === 0 && <div className="directory-next-level"><h3>{directorySearch ? 'No matching fish' : 'No fish assigned to this group yet'}</h3><p>Every fish record is retained in the GitHub catalogue. Unassigned water types are shown in the freshwater review directory until they can be classified accurately.</p></div>}
                           <div className="cross-note"><AlertCircle size={16}/> Photo slots are ready for all fish. Unassigned photographs show “Photo coming soon”; no care, compatibility or stocking recommendation is implied by a catalogue listing.</div>
                         </div>
-                      ) : currentCategory.id === 'snails-molluscs' || currentCategory.id === 'molluscs' || currentCategory.id === 'crustaceans' || currentCategory.id === 'shrimp-crustaceans' || currentCategory.id === 'shrimp' ? (
+                      ) : currentCategory.id === 'snails-molluscs' || currentCategory.id === 'molluscs' || currentCategory.id === 'crustaceans' || currentCategory.id === 'shrimp-crustaceans' || currentCategory.id === 'shrimp' || currentCategory.id === 'corals' || currentCategory.id === 'anemones' || currentCategory.id === 'invertebrates' ? (
                         <section className="candidate-research-section">
-                          <div className="fish-directory-heading"><div><h3>{activeDirectoryGroup}</h3><p>{activeResearchCandidateCategory === 'Crustaceans' ? 'Marine crustacean' : 'Snail and mollusc'} catalogue candidates. Each entry is individually listed; uncertain taxonomy, water type or husbandry remains flagged for review.</p></div><span>{ACTIVE_CATALOGUE_RESEARCH_CANDIDATES.filter(candidate => getHomeKeepingLegalSummary(candidate.profile?.southAfricaStatus) !== 'No' && candidate.category === activeResearchCandidateCategory && candidate.subcategory === activeDirectoryGroup && (candidate.waterTypes?.includes(currentWaterType as WaterType) === true)).length} entries</span></div>
+                          <div className="fish-directory-heading"><div><h3>{activeDirectoryGroup}</h3><p>{activeResearchCandidateCategory} catalogue candidates. Each entry is individually listed; uncertain taxonomy, water type or husbandry remains flagged for review.</p></div><span>{ACTIVE_CATALOGUE_RESEARCH_CANDIDATES.filter(candidate => getHomeKeepingLegalSummary(candidate.profile?.southAfricaStatus) !== 'No' && candidate.category === activeResearchCandidateCategory && candidate.subcategory === activeDirectoryGroup && (candidate.waterTypes?.includes(currentWaterType as WaterType) === true)).length} entries</span></div>
                           <div className="candidate-research-grid">
                             {selectedResearchCandidate ? <><button type="button" className="back-button" onClick={() => setSelectedResearchCandidate(null)}><ArrowLeft size={15}/> Back to {activeDirectoryGroup}</button><CandidateResearchCard candidate={ACTIVE_CATALOGUE_RESEARCH_CANDIDATES.find(candidate => candidate.id === selectedResearchCandidate)!} /></> : ACTIVE_CATALOGUE_RESEARCH_CANDIDATES.filter(candidate => getHomeKeepingLegalSummary(candidate.profile?.southAfricaStatus) !== 'No' && candidate.category === activeResearchCandidateCategory && candidate.subcategory === activeDirectoryGroup && (candidate.waterTypes?.includes(currentWaterType as WaterType) === true) && (candidate.commonName + ' ' + candidate.scientificName + ' ' + (candidate.aliases || []).join(' ')).toLowerCase().includes(directorySearch.toLowerCase())).map(candidate => <button type="button" className="organism-card-open organism-list-row" key={candidate.id} aria-label={`Open ${candidate.commonName} individual entry`} onClick={() => { setSelectedResearchCandidate(candidate.id); }}><span><strong>{candidate.commonName}</strong></span><ChevronRight size={18}/></button>)}
                           </div>
