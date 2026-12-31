@@ -3857,7 +3857,7 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATAL
     imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Neritina_natalensis.jpg',
     imageCredit: 'TakisA1',
     imageLicense: 'CC BY-SA 4.0',
-    imageStatus: 'verified',
+    imageStatus: 'cleared',
     imageReviewedAt: '2026-12-31',
     imageNotes: 'Viewed image shows a live nerite snail in an aquarium; Commons description identifies Neritina natalensis, the former combination used for Vittina natalensis. CC BY-SA 4.0 attribution verified.',
     references: [
