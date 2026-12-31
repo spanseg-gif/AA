@@ -142,5 +142,42 @@ export const MARINE_FISH_RESEARCH_BATCH_02_ENRICHMENT: Record<string, Partial<Fi
       { label: 'Blue Zoo Aquatics Purple Tang profile', url: 'https://www.bluezooaquatics.com/articles/zebrasoma-xanthurum-purple-tang' },
       { label: 'LiveAquaria Purple Tang profile', url: 'https://www.liveaquaria.com/products/purple-tang' }
     ]
+  },
+  'amphiprion-percula': {
+    adultSizeAndFootprint: 'LiveAquaria reports up to about 7.5 cm and a 30 US gallon minimum; Biota lists 20 US gallons. These recommendations conflict, so do not present either as a proven universal minimum. Provide a stable, mature marine aquarium with shelter and swimming room.',
+    originAndHabitat: 'Western Pacific and Oceania, including the Great Barrier Reef. Naturally associates with host anemones; captive-bred individuals are available and do not require an anemone to survive in a furnished aquarium.',
+    waterAndStability: 'Biota and LiveAquaria overlap at 22–26°C, specific gravity 1.020–1.025 and pH 8.1–8.4. OATA gives broader group guidance; maintain stable marine water.',
+    socialBehaviour: 'Usually found singly, in pairs or in small groups around a host anemone. Avoid mixing clownfish species and manage pair formation and territorial behaviour.',
+    dietAndHealth: 'Omnivore. Accepts prepared marine pellets and varied frozen foods including mysis and enriched brine shrimp; provide a nutritionally varied diet and monitor each fish feeding.',
+    sources: [
+      { label: 'Biota True Percula Clownfish profile', url: 'https://shop.thebiotagroup.com/collections/all/products/percula-clownfish' },
+      { label: 'LiveAquaria captive-bred True Percula profile', url: 'https://www.liveaquaria.com/products/true-percula-clownfish-captive-bred' },
+      { label: 'OATA clownfish care guidance', url: 'https://ornamentalfish.org/what-we-do/advice-information/care-sheets/caresheets-marine-fish/how-to-look-after-clown-fish/' }
+    ]
+  },
+  'chrysiptera-cyanea': {
+    adultSizeAndFootprint: 'LiveAquaria reports up to about 7.5 cm and a 30 US gallon minimum recommendation. Larger groups or multiple territories require more space.',
+    originAndHabitat: 'Indo-West Pacific sheltered lagoons, rubble areas and shallow reef flats. Uses crevices as territorial retreats.',
+    waterAndStability: 'LiveAquaria reports 22–26°C, specific gravity 1.020–1.025 and pH 8.1–8.4. Maintain stable salinity and good filtration.',
+    socialBehaviour: 'Males develop an orange tail while females remain blue. Territorial aggression can be substantial, particularly toward peaceful gobies, cardinalfish, blennies and firefish. Multiple hiding places help divide territories but do not guarantee peace.',
+    dietAndHealth: 'Omnivore. Feed varied flake and frozen foods with both protein-rich and algae-based preparations. Ensure all fish can reach food.',
+    sources: [
+      { label: 'LiveAquaria Blue Damselfish profile', url: 'https://www.liveaquaria.com/products/blue-damselfish-3?pcatid=111' },
+      { label: 'Saltcorner Chrysiptera cyanea profile', url: 'https://www.saltcorner.com/AquariumLibrary/browsespecies.php?CritterID=753' }
+    ]
+  },
+  'halichoeres-chrysus': {
+    adultSizeAndFootprint: 'Reported at about 12–13 cm. Quality Marine and LiveAquaria recommend around 50 US gallons or larger; provide a secure lid and a suitable sand bed.',
+    originAndHabitat: 'Indo-Pacific reef rubble slopes and sandy reef edges. Sleeps and hides by burying itself in sand.',
+    waterAndStability: 'Quality Marine reports 22–26°C, specific gravity 1.020–1.025, pH 8.1–8.4 and alkalinity 8–12 dKH. Maintain stable marine conditions.',
+    flowOxygenSubstrate: 'Provide a soft, fine sand bed deep enough for the fish to bury itself, plus live rock and open swimming space. A tight-fitting lid is essential because wrasses can jump.',
+    socialBehaviour: 'Sex changes from juvenile/female to male. A harem may work when introduced together, but individuals can become territorial, especially when added separately.',
+    dietAndHealth: 'Carnivore. Offer small, varied meaty foods such as mysis, brine shrimp, calanus and other marine invertebrate foods in multiple small meals. It may eat small shrimp, snails, worms and other mobile invertebrates.',
+    communitySuitability: { verdict: 'Conditional' as const, reason: 'Generally compatible with many peaceful marine fish, but it needs a sand bed and secure lid and may consume small ornamental invertebrates.' },
+    sources: [
+      { label: 'Quality Marine Yellow Chrysus Wrasse care', url: 'https://www.qualitymarine.com/quality-marine/fish/wrasses/halichoeres/yellow-chrysus-33599/' },
+      { label: 'Saltcorner Halichoeres chrysus profile', url: 'https://m.saltcorner.com/AquariumLibrary/browsespecies.php?CritterID=1872&filter=0' },
+      { label: 'Blue Zoo Yellow Coris Wrasse profile', url: 'https://www.bluezooaquatics.com/products/000889/yellow-coris-wrasse' }
+    ]
   }
 };
