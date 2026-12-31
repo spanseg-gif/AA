@@ -8,7 +8,7 @@
 
 - Catalogue research records scanned: 159
 - Records eligible for this pass: 35
-- New image candidates attached to the ID-keyed JSON registry: 0
+- New image candidates attached to the ID-keyed JSON registry: 21
 - No licensed exact-taxon iNaturalist observation returned: 35
 - GBIF taxon and occurrence API requests: 63
 - Exact-species GBIF image candidates attached for human review: 21
