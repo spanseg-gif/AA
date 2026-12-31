@@ -237,6 +237,8 @@ jobs:
             await ocellarisRow.click();
             const marineProfile = page.locator('.fish-research-profile');
             await marineProfile.waitFor({ state: 'visible', timeout: 20000 });
+            // The 12 profile categories are collapsed by default; expand category 11 before checking its contents.
+            await marineProfile.locator('.fish-research-category').nth(10).locator('summary').click();
             const ocellarisText = await marineProfile.innerText();
             if (!ocellarisText.includes('Amphiprion ocellaris')) throw new Error('Marine Batch 02 Ocellaris profile has the wrong or missing scientific identity.');
             if (!/Can I keep it at home\??\s*Need a permit/i.test(ocellarisText)) throw new Error('Marine Batch 02 Ocellaris profile does not render the concise permit-required home-keeping answer.');
