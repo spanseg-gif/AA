@@ -6811,6 +6811,30 @@ FISH_RESEARCH_PROFILES['pleco-l210'] = createPlecoResearchDraft({
 });
 
 
+// Snapshot the individually researched freshwater profiles before older batch records merge.
+const VERIFIED_FRESHWATER_PROFILE_OVERRIDES = Object.fromEntries(
+  [
+  "poecilia-reticulata",
+  "paracheirodon-innesi",
+  "xiphophorus-maculatus",
+  "danio-rerio",
+  "tilapia-sparrmanii",
+  "andinoacara-pulcher",
+  "paracyprichromis-nigripinnis",
+  "cincelichthys-bocourti",
+  "gymnogeophagus-caaguazuensis",
+  "guianacara-dacrya",
+  "aulonocranus-dewindti",
+  "pterophyllum-leopoldi",
+  "pterophyllum-scalare",
+  "cyphotilapia-gibberosa",
+  "aulonocara-stuartgranti",
+  "etroplus-suratensis",
+  "cyphotilapia-frontosa",
+  "rocio-octofasciata-trade-archocentrus"
+].map(id => [id, FISH_RESEARCH_PROFILES[id]])
+) as Record<string, FishResearchProfile>;
+
 for (const [id, draft] of Object.entries(BRACKISH_FISH_RESEARCH_BATCH_02)) {
   FISH_RESEARCH_PROFILES[id] = { ...createPendingFishResearchProfile(id), ...draft, id };
 }
@@ -11602,3 +11626,7 @@ FISH_RESEARCH_PROFILES["sandelia-bainsii"] = {
 
 
 
+
+
+// Apply current individual freshwater reviews after all legacy research batches.
+Object.assign(FISH_RESEARCH_PROFILES, VERIFIED_FRESHWATER_PROFILE_OVERRIDES);
