@@ -241,7 +241,7 @@ jobs:
             await marineProfile.locator('.fish-research-category').nth(10).locator('summary').click();
             const ocellarisText = await marineProfile.innerText();
             if (!ocellarisText.includes('Amphiprion ocellaris')) throw new Error('Marine Batch 02 Ocellaris profile has the wrong or missing scientific identity.');
-            if (!/Can I keep it at home\??\s*Need a permit/i.test(ocellarisText)) throw new Error('Marine Batch 02 Ocellaris profile does not render the concise permit-required home-keeping answer.');
+            if (!/Can I keep it in my aquarium\??\s*With a permit/i.test(ocellarisText)) throw new Error('Marine Batch 02 Ocellaris profile does not render the concise permit-required aquarium-keeping answer.');
             console.log('PASS: all 15 Marine Batch 02 fish are searchable in Marine Water; Ocellaris profile renders identity and concise permit-required home-keeping answer.');
             
             // Marine mollusc batch 71: confirm the newly added Tongan Nassarius Snail is searchable and its individual research card renders.
