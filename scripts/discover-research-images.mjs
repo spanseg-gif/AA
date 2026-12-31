@@ -82,12 +82,11 @@ function commonsLicence(metadata) {
   const shortName = plainText(metadata.LicenseShortName?.value);
   const terms = plainText(metadata.UsageTerms?.value);
   const combined = (shortName + ' ' + terms).toLowerCase();
-  if (/\\bcc0\\b|public domain|no known copyright restrictions|pd-old|pd-us/.test(combined)) return shortName || 'Public domain (Commons metadata)';
-  if (/\\bcc by-sa(?:\\s|$|-)/.test(combined)) return shortName || 'CC BY-SA (Commons metadata)';
-  if (/\\bcc by(?:\\s|$|-)/.test(combined)) return shortName || 'CC BY (Commons metadata)';
+  if (/\bcc0\b|public domain|no known copyright restrictions|pd-old|pd-us/.test(combined)) return shortName || 'Public domain (Commons metadata)';
+  if (/\bcc by-sa(?:\s|$|-)/.test(combined)) return shortName || 'CC BY-SA (Commons metadata)';
+  if (/\bcc by(?:\s|$|-)/.test(combined)) return shortName || 'CC BY (Commons metadata)';
   return '';
 }
-
 function commonsSearchTerms(record) {
   const values = [record.scientificName, record.commonName, ...arrayStringField(record.rawObject || '', 'aliases')];
   return [...new Set(values.map(value => String(value || '').replace(/\\s*\\([^)]*\\)\\s*/g, ' ').replace(/\\s+/g, ' ').trim()).filter(value => value.length >= 6 && !/\\b(sp|spp|unresolved|provisional)\\b/i.test(value)))].slice(0, 5);
