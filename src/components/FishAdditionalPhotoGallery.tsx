@@ -180,7 +180,7 @@ export default function FishAdditionalPhotoGallery({ record, hasPrimary = true }
                   onClick={() => setActionPhoto(photo)} aria-label={'Manage additional photo for ' + record.commonName}>
                   <img src={photo.public_url} alt={record.commonName + ' — additional view'} loading="lazy"
                     onError={() => setFailed(current => [...current, photo.photo_id])}/>
-                  <small>{photo.attribution} · {photo.licence_name}</small>
+                  <small>{photo.image_kind === 'ai_generated' ? 'AI-generated' : photo.attribution + ' · ' + photo.licence_name}</small>
                 </button>
               : <figure className="fish-additional-photo-tile" key={photo.photo_id}>
                   <img src={photo.public_url} alt={record.commonName + ' — additional view'} loading="lazy"
