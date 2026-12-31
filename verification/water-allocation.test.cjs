@@ -274,7 +274,7 @@ test('Marine crustacean batch 63 is deduplicated and six retained candidates hav
 
 test('Marine crustacean batch 64 adds two unique screened hermit crabs and holds the unsupported lookalike', () => {
   for (const id of ['clibanarius-digueti', 'phimochirus-operculatus']) {
-    const count = (catalogueResearch.match(new RegExp(`[\\"']?id[\\"']?\\\\s*:\\\\s*[\\"']${id}[\\"']`, 'g')) || []).length;
+    const count = (catalogueResearch.match(new RegExp(`id: ['\"]${id}['\"]`, 'g')) || []).length;
     assert.equal(count, 1, id + ' must have one canonical candidate record');
     assert.match(catalogueResearch, new RegExp(`id: ['"]${id}['"][\\s\\S]*?researchNotes:`), id + ' must have applied species-specific research');
   }
