@@ -1059,30 +1059,43 @@ const isSubstantiveResearchText = (value: unknown): boolean => {
   return !/^(?:not yet (?:reviewed|researched|verified)|not assessed|unknown|pending|n\/?a|not applicable)[.! ]*$/i.test(text);
 };
 
+const fishResearchContentFields = (profile: FishResearchProfile) => [
+  profile.identification, profile.adultSizeAndFootprint, profile.originAndHabitat,
+  profile.waterAndStability, profile.flowOxygenSubstrate, profile.socialBehaviour,
+  profile.dietAndHealth, profile.lifespanGrowthSourcing, profile.breeding,
+];
 const fishProfilesWithAnyResearch = FISH_CATALOGUE_RECORDS.filter(record => {
   const profile = record.researchProfile;
   if (!profile) return false;
-  const researchedFields = [
-    profile.identification, profile.adultSizeAndFootprint, profile.originAndHabitat,
-    profile.waterAndStability, profile.flowOxygenSubstrate, profile.socialBehaviour,
-    profile.dietAndHealth, profile.lifespanGrowthSourcing, profile.breeding,
-  ];
-  return researchedFields.some(isSubstantiveResearchText) ||
-    (profile.appliedResearchNotes || []).some(section => section.notes.some(isSubstantiveResearchText));
+  return fishResearchContentFields(profile).some(isSubstantiveResearchText)
+    || isSubstantiveResearchText(profile.communitySuitability?.reason)
+    || (profile.appliedResearchNotes || []).some(section => Array.isArray(section.notes) && section.notes.some(isSubstantiveResearchText));
 });
+const fishProfilesFullyCompleted = FISH_CATALOGUE_RECORDS.filter(record => {
+  const profile = record.researchProfile;
+  if (!profile) return false;
+  return fishResearchContentFields(profile).every(isSubstantiveResearchText)
+    && isSubstantiveResearchText(profile.communitySuitability?.reason)
+    && (profile.sources || []).length > 0
+    && (profile.unresolved || []).length === 0;
+});
+const fishResearchOutstanding = FISH_CATALOGUE_RECORDS.length - fishProfilesWithAnyResearch.length;
+if (fishProfilesWithAnyResearch.length + fishResearchOutstanding !== FISH_CATALOGUE_RECORDS.length) {
+  throw new Error('Fish research started and outstanding totals do not balance against the active fish catalogue.');
+}
 
 export const CATALOGUE_COUNTS = {
   speciesPreviews: registeredFishRecords.filter(record => record.kind === 'species').length,
   fishResearchStarted: fishProfilesWithAnyResearch.length,
-  fishResearchOutstanding: FISH_CATALOGUE_RECORDS.length - fishProfilesWithAnyResearch.length,
-  fishResearchPartiallyFilled: fishProfilesWithAnyResearch.filter(record => record.researchProfile?.status === 'research-incomplete').length,
+  fishResearchOutstanding,
+  fishResearchPartiallyFilled: fishProfilesWithAnyResearch.length - fishProfilesFullyCompleted.length,
   fishResearchDraftProfiles: FISH_CATALOGUE_RECORDS.filter(record => record.researchProfile?.status === 'researched-draft').length,
   fishFreshwater: FISH_CATALOGUE_RECORDS.filter(record => record.waterTypes.includes('Freshwater')).length,
   fishBrackish: FISH_CATALOGUE_RECORDS.filter(record => record.waterTypes.includes('Brackish')).length,
   fishMarine: FISH_CATALOGUE_RECORDS.filter(record => record.waterTypes.includes('Marine')).length,
   fishMultiWater: FISH_CATALOGUE_RECORDS.filter(record => record.waterTypes.length > 1).length,
   fishWaterTypeUnassigned: FISH_CATALOGUE_RECORDS.filter(record => record.waterTypes.length === 0).length,
-  completedProfiles: 0,
+  completedProfiles: fishProfilesFullyCompleted.length,
   researchedDraftFishProfiles: FISH_CATALOGUE_RECORDS.filter(record => record.researchProfile?.status === 'researched-draft').length,
   incompleteFishResearchProfiles: FISH_CATALOGUE_RECORDS.filter(record => record.researchProfile?.status === 'research-incomplete').length,
   fishListings: FISH_CATALOGUE_RECORDS.length,
