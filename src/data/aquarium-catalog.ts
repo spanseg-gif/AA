@@ -322,7 +322,6 @@ const freeStateNatureConservationRegulationsSource = {
   label: 'Free State Nature Conservation Regulations — regulation 12',
   url: 'https://invasives.org.za/wp-content/uploads/Ordinance-Free-State_Nature-Conservation-Regulations-1983.pdf',
 };
-const ekurhuleniMunicipalFishNote = 'EKURHULENI (INCLUDING GERMISTON) — HOME KEEPING: NOT CHECKED YET for aquarium fish kept on an erf in a proclaimed township. Public Health By-law sections 95 and 96(3) create an interpretation question: the “pet” definition lists domestic animals, reptiles, insects, birds and poultry but does not expressly name fish; “wild animal” is defined broadly, and section 96(3) restricts animals other than approved pets. The by-law does not say whether ordinary aquarium fish count as approved pets or provide a specific aquarium exemption. The City’s separate Policy for the Keeping of Livestock expressly excludes fish from its own “wild animal” definition, but that policy does not amend the Public Health By-law. Section 117 may add premises approval and enclosure requirements if a fish is treated as a wild animal. This is not proof of a blanket ban or permission. Obtain written City confirmation before assuming ordinary aquarium fish may be kept there.';
 const ekurhuleniPublicHealthBylawSource = {
   label: 'City of Ekurhuleni Public Health By-laws — sections 95–96 and 117',
   url: 'https://www.ekurhuleni.gov.za/wp-content/uploads/2023/06/01_PublicHealth.pdf',
