@@ -287,3 +287,11 @@ All 15 are Freshwater-only research candidates. Glowlight Danio was already regi
 - South African national name-list screening found no exact match in the reviewed freshwater exclusion/TOPS schedules. This is not legal clearance. Province-specific possession, import, movement, breeding and trade requirements remain unresolved; the app legal-status field stays blank.
 - **Freshwater angelfish — *Pterophyllum scalare*** already has a research-draft profile. No duplicate entry was created.
 - Discus profile status: researched draft; not yet cleared for publication or stocking approval. Image identity and reuse-rights review remains outstanding.
+
+
+## Research update — 31 December 2026
+
+- **German blue ram / Ram cichlid — *Mikrogeophagus ramirezi*** remains one Fresh Water → Cichlids → South American Cichlids species record. German blue, electric blue, gold, long-fin and balloon forms are not separate species. Research profile added; specialist warm-water, soft-water and pristine-water requirements are distinguished from farm-bred tolerance.
+- **Bolivian ram — *Mikrogeophagus altispinosus*** remains a separate species under the same freshwater cichlid category. Its larger size and broader water tolerance are not merged with *M. ramirezi*. Research profile added.
+- Both profiles retain blank South African legal-status fields pending province-specific possession, breeding, movement, import and trade checks. Image identity and reuse-rights review remains outstanding.
+- Pre-add screening checked the GitHub legal-exclusion register and existing candidate/profile records. No exact taxon match was found in the reviewed exclusion register. This is not legal clearance.
