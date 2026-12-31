@@ -1,0 +1,178 @@
+import { createPendingFishResearchProfile, type FishResearchProfile } from './fish-research-profiles';
+
+const make = (id: string, data: Partial<Omit<FishResearchProfile, 'id' | 'status'>>): FishResearchProfile => ({
+  ...createPendingFishResearchProfile(id), ...data, id, status: 'research-incomplete',
+  reviewedOn: '2026-12-31', southAfricaLegal: ''
+});
+
+/** Enriches existing freshwater fish IDs; it does not create catalogue rows. */
+export const FRESHWATER_FISH_RESEARCH_BATCH_07: Record<string, FishResearchProfile> = {
+  'copadichromis-borleyi': make('copadichromis-borleyi', {
+    identification: 'Kadango cichlid — Copadichromis borleyi, a Lake Malawi Utaka cichlid. “Red Kadango” is a trade label; confirm locality form and do not treat colour forms as separate species.',
+    adultSizeAndFootprint: 'Maximum about 20 cm standard length. Specialist guidance recommends a base around 150 × 45 cm for this active open-water fish; this is a husbandry recommendation, not a universal scientific minimum.',
+    originAndHabitat: 'Endemic to Lake Malawi. Shoals in open water above rocky areas and isolated boulders, often at 5–20 m.',
+    waterAndStability: 'Specialist aquarium guidance: 25–29°C, pH 7.5–8.5 and GH 10–25 dGH. Maintain stable hard, alkaline water.',
+    flowOxygenSubstrate: 'Provide long open swimming space, sand and rock piles for shelter and display territories. Maintain efficient filtration and good oxygenation without exhausting current.',
+    socialBehaviour: 'Naturally shoaling. A common arrangement is one male with at least three females; rival males need more room and additional females. Males are larger and more colourful.',
+    dietAndHealth: 'A zooplankton feeder in nature. Offer small live/frozen planktonic foods such as Artemia, suitable prepared foods and some Spirulina/vegetable matter.',
+    lifespanGrowthSourcing: 'Captive lifespan and growth curve were not verified. Confirm locality and avoid mixing other Copadichromis species because hybridisation is possible.',
+    breeding: 'Maternal mouthbrooder. Males display and defend spawning areas; females incubate eggs and young in the mouth.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Best with peaceful Lake Malawi open-water cichlids of similar size. Avoid Mbuna, aggressive tankmates and other Copadichromis that may hybridise.' },
+    unresolved: ['Verify feeding frequency, portions and signs of under-/overfeeding.', 'Verify captive lifespan and health sensitivities.', 'Complete South African provincial, import, provenance and home-keeping legal checks.'],
+    sources: [{label:'Seriously Fish',url:'https://www.seriouslyfish.com/species/copadichromis-borleyi'},{label:'Greater Chicago Cichlid Association',url:'https://www.gcca.net/art-pics/cichlid-profiles-list/malawi-cichlids/57-copadichromis-borleyi.html'}]
+  }),
+  'cyprichromis-leptosoma-kitumba': make('cyprichromis-leptosoma-kitumba', {
+    identification: 'Kitumba sardine cichlid — a locality form of Cyprichromis leptosoma from Lake Tanganyika. Keep Kitumba as a locality/trade form, not a separate species.',
+    adultSizeAndFootprint: 'C. leptosoma reaches about 12.5 cm standard length. Specialist guidance recommends a base around 120 × 45 cm; open swimming length and group size are important.',
+    originAndHabitat: 'Lake Tanganyika endemic. Open-water shoaler associated with intermediate zones, scattered rocks and sandy bottoms.',
+    waterAndStability: 'Specialist guidance for C. leptosoma: 24–27°C, pH 7.8–9.0 and GH 10–25 dGH. Maintain stable hard, alkaline water; Kitumba-specific differences are not established.',
+    flowOxygenSubstrate: 'Prioritise long open swimming space, with rock piles mainly near the substrate. Fit a secure cover because males may jump during displays.',
+    socialBehaviour: 'A schooling open-water cichlid. Keep a proper group rather than a pair; provide enough females and space for male displays.',
+    dietAndHealth: 'Planktivore feeding in the water column. Offer small particle foods, small pellets and appropriately sized frozen/live zooplankton such as baby brine shrimp.',
+    lifespanGrowthSourcing: 'Captive lifespan and locality-specific growth data remain unverified. Buy from a source able to identify the Kitumba locality form.',
+    breeding: 'Cyprichromis are maternal mouthbrooders with pelagic spawning behaviour. Kitumba-specific captive fry-rearing details need verification.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Use with peaceful Lake Tanganyika species sharing hard alkaline water and occupying different zones. Avoid aggressive fish and mixing locality forms if preserving breeding lines.' },
+    unresolved: ['Confirm Kitumba-specific size, sex ratio and breeding details.', 'Verify feeding schedule and portions.', 'Complete South African legal and provenance checks.'],
+    sources: [{label:'Seriously Fish',url:'https://www.seriouslyfish.com/species/cyprichromis-leptosoma'},{label:'Imperial Tropicals — Kitumba',url:'https://imperialtropicals.com/products/cyprichromis-leptosoma-kitumba'}]
+  }),
+  'hypsophrys-nicaraguensis': make('hypsophrys-nicaraguensis', {
+    identification: 'Nicaraguan cichlid — Hypsophrys nicaraguensis. Older supplier labels may use Cichlasoma nicaraguense; retain that as a synonym, not a second fish.',
+    adultSizeAndFootprint: 'Large cichlid reaching roughly 20–25 cm total length in published accounts. Specialist guidance recommends a base around 120 × 45 cm for an adult or pair; larger quarters are preferable.',
+    originAndHabitat: 'Native to Nicaragua and Costa Rica, including Lake Nicaragua and Atlantic-slope drainages. Occurs in lakes and slow-moving river sections.',
+    waterAndStability: 'FishBase reports freshwater habitat, pH 7–8 and hardness 9–20 dH. Maintain stable, clean water; confirm a full captive temperature range before publishing one.',
+    flowOxygenSubstrate: 'Provide open swimming space, rock and wood cover, and caves. Sand or fine gravel suits a digging fish; protect or avoid delicate rooted plants.',
+    socialBehaviour: 'Relatively peaceful for its size outside breeding, but territorial. Best maintained as a compatible pair; do not force an incompatible pair.',
+    dietAndHealth: 'Natural foods include aquatic insects, detritus, seeds, leaves and molluscs. Feed a varied omnivorous cichlid diet with suitable prepared and invertebrate foods.',
+    lifespanGrowthSourcing: 'Captive lifespan and growth rate were not reconciled. Confirm adult size before purchase; this is not a small community fish.',
+    breeding: 'Cave-spawning substrate breeder. Provide a secure cave and allow the pair to establish a territory; fry-feeding schedule needs further research.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Only with robust, similarly sized fish in a spacious aquarium. Small fish may be eaten and breeding pairs can become territorial.' },
+    unresolved: ['Reconcile maximum size and sex differences.', 'Verify captive temperature and feeding frequency.', 'Complete South African legal and provenance checks.'],
+    sources: [{label:'Seriously Fish',url:'https://www.seriouslyfish.com/species/hypsophrys-nicaraguensis'},{label:'FishBase',url:'https://www.fishbase.se/Fieldguide/FieldGuideSummary.php?c_code=558&genusname=Hypsophrys&speciesname=nicaraguensis'}]
+  }),
+  'pseudetroplus-maculatus': make('pseudetroplus-maculatus', {
+    identification: 'Orange chromide — Pseudetroplus maculatus. Do not confuse it with the much larger green chromide, Etroplus suratensis.',
+    adultSizeAndFootprint: 'Usually around 8–10 cm in aquarium references. Specialist guidance recommends a broad base around 120 × 60 cm for a group; this is not a scientifically validated minimum.',
+    originAndHabitat: 'Native to India and Sri Lanka. Occurs in coastal lagoons, estuaries, rivers and streams and can move between freshwater and brackish conditions.',
+    waterAndStability: 'Specialist guidance: 20–28°C, pH 7.0–8.5 and GH 10–20 dGH. It can be kept in freshwater or brackish water; avoid acidic conditions. Do not add salt automatically in freshwater.',
+    flowOxygenSubstrate: 'Use sand with rock and driftwood structure. Keep water clean and stable; the species is intolerant of accumulated organic pollution.',
+    socialBehaviour: 'Gregarious and best kept in a group. Territorial behaviour increases around breeding; provide floor area and visual breaks.',
+    dietAndHealth: 'Omnivorous grazer taking aufwuchs and filamentous algae as well as small animal foods. Offer quality prepared foods, Spirulina/vegetable matter and varied small live or frozen invertebrates.',
+    lifespanGrowthSourcing: 'Captive lifespan and detailed growth data remain unverified. Confirm the identity as orange chromide rather than green chromide.',
+    breeding: 'Substrate spawner. Pairs prepare and defend a spawning site; incubation and fry-rearing details need further research.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Can suit a species-focused group or a planned community with peaceful fish tolerating the same water. Avoid small prey-sized tankmates and monitor spawning aggression.' },
+    unresolved: ['Confirm group size and minimum floor area from another specialist source.', 'Verify feeding frequency, portions and fry foods.', 'Complete South African legal and provenance checks.'],
+    sources: [{label:'Seriously Fish',url:'https://www.seriouslyfish.com/species/pseudetroplus-maculatus'},{label:'Practical Fishkeeping',url:'https://www.practicalfishkeeping.co.uk/features/meet-two-of-the-hobbys-most-unusual-cichlids'}]
+  }),
+  'astronotus-ocellatus': make('astronotus-ocellatus', {
+    identification: 'Oscar — Astronotus ocellatus, a large South American cichlid. Aquarium colour forms are widespread; distinguish the species from other Astronotus forms and hybrids.',
+    adultSizeAndFootprint: 'Can reach about 35 cm standard length. Specialist guidance recommends a base of 150 × 60 cm (about 540 L) for one adult; a pair or group needs more space.',
+    originAndHabitat: 'Widely distributed in the Amazon region and neighbouring South American drainages. Often inhabits shallow, slow or still water with submerged roots and marginal vegetation.',
+    waterAndStability: 'Specialist aquarium guidance gives approximately 20–28°C. Verify the complete species-specific pH and hardness range from another source before publishing numeric values.',
+    flowOxygenSubstrate: 'Provide a large open swimming area, robust filtration, secure heavy décor and shelter. Oscars dig and may rearrange décor; avoid fragile layouts and unsecured rocks.',
+    socialBehaviour: 'Large, intelligent and territorial, particularly when paired or breeding. Individuals may be kept alone; compatible pairs need substantially more room.',
+    dietAndHealth: 'Omnivorous with a strong preference for animal foods. Use a quality cichlid pellet as a staple with suitable earthworms, prawns and insects. Avoid mammal/bird meat and routine feeder fish due to nutritional and disease risks.',
+    lifespanGrowthSourcing: 'Seriously Fish reports a typical lifespan of about 10–20 years. Most trade fish are commercially bred; plan for adult size rather than juvenile size.',
+    breeding: 'Substrate-spawning cichlid that lays eggs on a cleaned surface and provides parental care. Pair compatibility and breeding aggression need planning.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Only with similarly large, robust fish in a very large aquarium. Smaller fish and invertebrates may be eaten; avoid delicate tankmates.' },
+    unresolved: ['Verify pH and hardness from a second specialist source.', 'Complete feeding schedule, measured portions and overfeeding signs.', 'Complete South African legal, import and provenance checks.'],
+    sources: [{label:'Seriously Fish',url:'https://www.seriouslyfish.com/species/astronotus-ocellatus'},{label:'DFFE ornamental fish feasibility study',url:'https://www.dffe.gov.za/sites/default/files/reports/research/fisheries/feasibilitystudy_marineornamentalfish2018.pdf'}]
+  }),
+  'apistogramma-panduro-trade-pandurini': make('apistogramma-panduro-trade-pandurini', {
+    identification: 'Panduro dwarf cichlid — Apistogramma panduro. “Pandurini” occurs as a supplier/trade label; do not treat it as a separate accepted species without specimen evidence.',
+    adultSizeAndFootprint: 'A small dwarf cichlid. Species-specific adult maximum and minimum footprint were not confirmed in this pass; provide a mature, structured aquarium with floor area for territories.',
+    originAndHabitat: 'Peruvian Amazon region. Apistogramma inhabit shallow margins and slow water with leaf litter, roots and submerged cover; confirm locality for actual stock.',
+    waterAndStability: 'Wild-type fish are associated with soft, acidic water, while captive-bred fish may tolerate broader conditions. Match the target to stock origin and avoid abrupt changes; numeric targets need a second species-specific source.',
+    flowOxygenSubstrate: 'Use fine sand, leaf litter, roots and small caves. Keep filtration gentle to moderate and maintain stable, mature water with low organic waste.',
+    socialBehaviour: 'Can be aggressive toward conspecifics. Formed pairs may remain monogamous; a harem is not automatically required. Wild fish are best in species-focused setups or with small, non-threatening dither fish.',
+    dietAndHealth: 'Chiefly carnivorous, feeding on benthic invertebrates. Offer small live/frozen foods such as Artemia, Daphnia and chironomid larvae; many accept quality small pellets.',
+    lifespanGrowthSourcing: 'Captive lifespan and growth data need confirmation. Captive-bred stock is preferable for general community aquaria; confirm trade identity because Apistogramma labels are often confused.',
+    breeding: 'Cave-spawning substrate breeder with female-led brood care. Fry protocol and exact breeding water conditions need further verification.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Only with small, peaceful fish sharing its water conditions and where it can establish territory. Avoid mixing Apistogramma species.' },
+    unresolved: ['Verify temperature, pH and hardness with a second source.', 'Confirm adult size, footprint and sex ratio.', 'Complete feeding frequency, portions and fry-first-food guidance.', 'Complete South African legal and provenance checks.'],
+    sources: [{label:'Seriously Fish',url:'https://www.seriouslyfish.com/species/apistogramma-panduro'}]
+  }),
+  'pseudocrenilabrus-philander': make('pseudocrenilabrus-philander', {
+    identification: 'Southern mouthbrooder — Pseudocrenilabrus philander, a southern African freshwater cichlid. Several geographic subspecies have been described; do not assign one without locality evidence.',
+    adultSizeAndFootprint: 'FishBase reports up to about 13 cm total length and maximum reported age around five years. Adult males are generally larger and more colourful; verify population-specific size.',
+    originAndHabitat: 'Occurs widely in southern Africa, from the Orange River system and KwaZulu-Natal northwards through regional drainages. Often inhabits vegetated margins, lakes, flowing waters and isolated pools.',
+    waterAndStability: 'FishBase records freshwater habitat and pH around 7; this does not establish a complete captive range. Match conditions to local stock and maintain stable, clean water.',
+    flowOxygenSubstrate: 'Provide vegetated or sheltered margins, open swimming space and secure retreats. Avoid excessive current where fish use still or slow vegetated habitat.',
+    socialBehaviour: 'Males establish territories and display to females. Provide visual barriers and monitor persistent male harassment.',
+    dietAndHealth: 'Natural foods include insects, shrimps and small fish. Feed varied invertebrate foods and quality prepared foods of suitable size.',
+    lifespanGrowthSourcing: 'FishBase reports a maximum age around five years. Captive growth and lifespan vary; confirm source locality because this is a widespread regional species.',
+    breeding: 'Maternal mouthbrooder. Females incubate eggs and early young in the mouth and may shelter fry after release; a FishBase account reports mouth incubation around 12–14 days at 26°C.',
+    communitySuitability: { verdict: 'Conditional', reason: 'May be territorial and can eat small fish or shrimplets. Use robust tankmates and cover; do not assume it is a peaceful nano community fish.' },
+    unresolved: ['Verify temperature and hardness from a specialist aquarium source.', 'Confirm captive group structure and feeding schedule.', 'Complete South African provincial and national legal/provenance checks.'],
+    sources: [{label:'FishBase',url:'https://www.fishbase.org/summary/6891'},{label:'FishBase field guide',url:'https://fishbase.org/FieldGuide/FieldGuideSummary.php?GenusName=Pseudocrenilabrus&SpeciesName=philander&print=&sps='}]
+  }),
+  'dimidiochromis-compressiceps': make('dimidiochromis-compressiceps', {
+    identification: 'Malawi eyebiter — Dimidiochromis compressiceps, a predatory Lake Malawi cichlid. Despite its common name, it mainly hunts small fish; eye-eating is not normal aquarium feeding behaviour.',
+    adultSizeAndFootprint: 'Can reach about 25 cm standard length. Specialist guidance recommends a base around 150 × 38 cm; a larger footprint is preferable.',
+    originAndHabitat: 'Endemic to Lake Malawi. Usually occurs in shallow water around submerged vegetation, especially Vallisneria beds.',
+    waterAndStability: 'Specialist guidance: 23–28°C, pH 7.5–8.8 and GH 10–25 dGH. Maintain stable hard, alkaline water.',
+    flowOxygenSubstrate: 'Use sand, rock piles and broad open swimming space. Dense Vallisneria patches can recreate its ambush habitat. Avoid strong current.',
+    socialBehaviour: 'Predatory and may eat fish small enough to swallow. Males become territorial during spawning; a breeding group needs several females per male.',
+    dietAndHealth: 'Piscivore by nature. Can learn to accept dead foods; offer suitable prawns, mussels, cockles and fish foods. Pellets should not be the only diet.',
+    lifespanGrowthSourcing: 'Captive lifespan and growth curve were not confirmed. Plan for a large predator and verify identity rather than relying only on the common name.',
+    breeding: 'Polygamous maternal mouthbrooder. Breeding needs a large aquarium, spawning surfaces and multiple females to reduce pressure on any one female.',
+    communitySuitability: { verdict: 'No', reason: 'Not suitable for an ordinary small-fish community. It will prey on fish small enough to swallow; only consider with robust, similarly sized Lake Malawi species in a large specialist aquarium.' },
+    unresolved: ['Verify lifespan and disease sensitivities.', 'Complete feeding frequency, portions and food-size guidance.', 'Complete South African legal and provenance checks.'],
+    sources: [{label:'Seriously Fish',url:'https://www.seriouslyfish.com/species/dimidiochromis-compressiceps'}]
+  }),
+  'aristochromis-christyi': make('aristochromis-christyi', {
+    identification: 'Malawi hawk cichlid — Aristochromis christyi, a large predatory cichlid endemic to Lake Malawi.',
+    adultSizeAndFootprint: 'May reach about 30 cm standard length. Specialist guidance states a base of at least 180 × 60 cm should be considered necessary for long-term care.',
+    originAndHabitat: 'Endemic to Lake Malawi, especially intermediate zones where rocky shores transition to open sand.',
+    waterAndStability: 'Specialist guidance: 24–26°C, pH 7.5–9.0 and GH 10–30 dGH. Keep temperature particularly stable and maintain hard, alkaline water.',
+    flowOxygenSubstrate: 'Provide a very large open swimming area, sandy substrate and rock piles for shelter. Use oversized, efficient filtration because large predators produce substantial waste.',
+    socialBehaviour: 'A large predator that may eat smaller fish. It can be kept alone; choose tankmates carefully and do not assume similar-sized cichlids will be compatible.',
+    dietAndHealth: 'Piscivorous in nature. Can be trained to accept dead foods; offer appropriately sized prawns, mussels, cockles and fish foods. Pellets should not be the only diet.',
+    lifespanGrowthSourcing: 'Captive lifespan and growth rate were not confirmed. This species is uncommon in the hobby and needs specialist-scale housing.',
+    breeding: 'Captive breeding details were not fully verified; do not assume a routine home breeding protocol.',
+    communitySuitability: { verdict: 'No', reason: 'Not suitable for an ordinary community aquarium. Adult size, predatory behaviour and specialist space needs rule out typical community stocking.' },
+    unresolved: ['Verify lifespan and health risks.', 'Confirm breeding behaviour and captive protocol.', 'Complete South African legal and provenance checks.'],
+    sources: [{label:'Seriously Fish',url:'https://www.seriouslyfish.com/species/aristochromis-christyi'}]
+  }),
+  'apistogramma-viejita': make('apistogramma-viejita', {
+    identification: 'Viejita dwarf cichlid / red-edge apisto — Apistogramma viejita. Frequently confused with A. macmasteri in the trade; check diagnostic features before confirming a specimen.',
+    adultSizeAndFootprint: 'Specialist guidance reports males around 5 cm and females around 8 cm standard length. A base around 60 × 30 cm is recommended for a pair.',
+    originAndHabitat: 'Upper Meta basin of the Orinoco system in Colombia. Inhabits shallow, slow shoreline water with abundant riparian and emergent vegetation.',
+    waterAndStability: 'Specialist guidance: 22–28°C, pH 4.5–6.5, GH 0–2 dGH and conductivity 10–80 µS/cm for wild-type conditions. Captive-bred fish may tolerate broader conditions; keep water stable and clean.',
+    flowOxygenSubstrate: 'Use sand, leaf litter, roots and small caves with gentle filtration. Needs a mature, biologically stable aquarium and is sensitive to deteriorating water quality.',
+    socialBehaviour: 'Territorial around breeding. Avoid mixing with other Apistogramma; provide retreats and visual barriers.',
+    dietAndHealth: 'Chiefly carnivorous, feeding on benthic invertebrates. Offer small live/frozen foods such as Artemia, Daphnia, Moina and chironomid larvae; many accept quality small pellets.',
+    lifespanGrowthSourcing: 'Captive lifespan was not confirmed. Wild imports are rare; confirm source and distinguish this species from A. macmasteri.',
+    breeding: 'Can breed readily when kept well; detailed fry-first-food and brood-care schedule needs further verification.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Best in a species-focused setup or with small, peaceful fish that do not compete for bottom territory. Avoid other Apistogramma and boisterous tankmates.' },
+    unresolved: ['Confirm captive-bred water tolerance with a second source.', 'Verify feeding frequency and portions.', 'Complete South African legal and provenance checks.'],
+    sources: [{label:'Seriously Fish',url:'https://www.seriouslyfish.com/species/apistogramma-viejita'}]
+  }),
+  'acarichthys-heckelii': make('acarichthys-heckelii', {
+    identification: 'Threadfin acara — Acarichthys heckelii, the only recognised species in its genus. Historical names include Acara heckelii and Geophagus thayeri.',
+    adultSizeAndFootprint: 'Reaches about 20 cm standard length. Specialist source does not record a minimum footprint; allow a spacious, mature aquarium and do not infer a small-tank requirement.',
+    originAndHabitat: 'Northern Amazon basin in Colombia, Peru and Brazil, and the Essequibo system in Guyana. Spends much time in midwater.',
+    waterAndStability: 'Specialist guidance: 24–30°C, pH 6.0–8.0 and GH 1–12 dGH, preferably towards the upper end of the temperature range. Stable water and strong biological filtration are important.',
+    flowOxygenSubstrate: 'Provide open swimming space and stable cover. Avoid excessive flow; protect mechanical filtration from sand stirred into the water.',
+    socialBehaviour: 'Generally peaceful towards other species, but adults can show sudden severe aggression toward conspecifics. Larger aquariums and adequate territory reduce but do not eliminate risk.',
+    dietAndHealth: 'Accepts varied foods. Offer live, frozen and prepared foods with some vegetable matter such as Spirulina; it is not a specialist sand-sifting feeder.',
+    lifespanGrowthSourcing: 'Captive lifespan and detailed growth curve remain unresolved. This is a large, active fish needing a mature, well-filtered aquarium.',
+    breeding: 'Captive reproduction and larval rearing require further species-specific research; no detailed protocol is asserted.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Can suit a spacious community with peaceful fish of compatible size and water needs. Avoid aggressive fin-nippers and monitor conspecific aggression.' },
+    unresolved: ['Obtain a specialist minimum-footprint recommendation.', 'Verify lifespan, breeding and juvenile growth.', 'Complete feeding frequency and ration guidance.', 'Complete South African legal and provenance checks.'],
+    sources: [{label:'Seriously Fish',url:'https://www.seriouslyfish.com/species/acarichthys-heckelii'}]
+  }),
+  'mesoheros-festae': make('mesoheros-festae', {
+    identification: 'Red terror — Mesoheros festae. Older aquarium literature and supplier labels may use Cichlasoma festae.',
+    adultSizeAndFootprint: 'Very large cichlid. Specialist references report males reaching about 50 cm standard length and females around 30 cm; a base around 210 × 60 cm is recommended.',
+    originAndHabitat: 'Native to the Rio Esmeraldas in Ecuador and Rio Tumbes in Peru. Occurs in rivers and tributaries.',
+    waterAndStability: 'Specialist guidance: 25–29°C, pH 6.0–8.0 and GH 4–18 dGH. Keep temperature stable and filtration strong.',
+    flowOxygenSubstrate: 'Needs a very large swimming area with stable rock and wood cover. It digs heavily; delicate rooted plants are unlikely to survive. Secure heavy décor.',
+    socialBehaviour: 'Highly territorial. Pairing can be difficult and an incompatible partner may be killed. Anything small enough to fit in its mouth may be prey.',
+    dietAndHealth: 'Large omnivorous/predatory cichlid. Offer varied, species-appropriate large cichlid foods and suitable animal foods; avoid mammal/bird meat and routine feeder fish.',
+    lifespanGrowthSourcing: 'Captive lifespan and growth data were not confirmed. A specialist-scale setup must be available before acquisition.',
+    breeding: 'Pair compatibility is a major challenge. A pair is best established carefully from juveniles under specialist conditions.',
+    communitySuitability: { verdict: 'No', reason: 'Not suitable for an ordinary community aquarium. Adult size, territorial aggression and predatory risk require a specialist-scale setup.' },
+    unresolved: ['Verify sex-specific maximum sizes with a second source.', 'Complete feeding schedule and adult ration.', 'Verify captive lifespan and health risks.', 'Complete South African legal and provenance checks.'],
+    sources: [{label:'Seriously Fish',url:'https://www.seriouslyfish.com/species/mesoheros-festae'}]
+  })
+};
