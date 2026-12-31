@@ -5,31 +5,15 @@ const path = require('node:path');
 
 const app = fs.readFileSync(path.join(__dirname, '..', 'src', 'App.tsx'), 'utf8');
 
-test('home-keeping answer is explicit and blank when unverified', () => {
-  const start = app.indexOf('function getHomeKeepingLegalSummary');
-  const end = app.indexOf('function CandidateResearchCard', start);
-  assert.ok(start >= 0 && end > start, 'home-keeping summary helper exists');
-  const helper = app.slice(start, end);
-  assert.match(helper, /return 'No'/);
-  assert.match(helper, /return 'With a permit'/);
-  assert.match(helper, /return 'Yes'/);
-  assert.match(helper, /return ''/);
-  assert.match(helper, /function isHomeKeepingProhibited/);
-  assert.doesNotMatch(helper, /regulation/);
+test('public fish profiles do not display home-keeping permit status or legal references', () => {
+  assert.match(app, /11: \[\], \/\/ Home-keeping permit labels are omitted from fish profiles/);
+  assert.doesNotMatch(app, /\['Can I keep it in my aquarium\?',\s*getHomeKeepingLegalSummary\(profile\.southAfricaLegal\)\]/);
+  assert.doesNotMatch(app, /researchProfile\.sources\.map\(source =>/);
+  assert.doesNotMatch(app, /<h4>References<\/h4>/);
 });
 
-test('confirmed home-keeping prohibitions are removed from active catalogues', () => {
+test('internal prohibited-species safeguards remain active without public legal labels', () => {
   assert.ok(app.includes('.filter(record => !isHomeKeepingProhibited('));
   assert.ok(app.includes('BASE_CATALOGUE_RESEARCH_CANDIDATES.filter(candidate => !isHomeKeepingProhibited('));
-});
-
-test('long legal prose is not rendered in the fish legal category', () => {
-  assert.match(app, /const notes = categoryNumber === 11 \? \[\] :/);
-  assert.match(app, /11: \[\['Can I keep it in my aquarium\?', getHomeKeepingLegalSummary\(profile\.southAfricaLegal\)\]\]/);
-});
-
-test('items marked No are excluded from public catalogue and selection lists', () => {
-  assert.match(app, /getHomeKeepingLegalSummary\(record\.researchProfile\?\.southAfricaLegal\) !== 'No'/);
-  assert.match(app, /getHomeKeepingLegalSummary\(candidate\.profile\?\.southAfricaStatus\) !== 'No'/);
-  assert.match(app, /getHomeKeepingLegalSummary\(record\.southAfricaRegulatoryReview\) !== 'No'/);
+  assert.ok(app.includes('function isHomeKeepingProhibited'));
 });
