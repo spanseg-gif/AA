@@ -175,4 +175,89 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_08: Record<string, FishResearchProfi
     unresolved: ['Verify adult size and minimum footprint.', 'Verify breeding/fry protocol and lifespan.', 'Complete feeding frequency and portions.', 'Complete South African legal and provenance checks.'],
     sources: [{label:'Seriously Fish',url:'https://www.seriouslyfish.com/species/osteogaster-melanotaenia'}]
   })
+
+  'brochis-delphax': make('brochis-delphax', {
+    identification: 'Delphax Cory — Brochis delphax, formerly Corydoras delphax. Trade identity is often confused with similar Brochis species.',
+    adultSizeAndFootprint: 'Up to about 6 cm standard length; specialist recommendation is a base around 90 × 30 cm.',
+    originAndHabitat: 'Río Inírida and upper Orinoco basin in western Colombia.',
+    waterAndStability: '22–27°C, pH 5.5–7.5 and GH 2–12 dGH; maintain stable, clean water.',
+    flowOxygenSubstrate: 'Fine sand or clean rounded gravel, cover and good oxygenation. Keep the substrate clean to protect barbels.',
+    socialBehaviour: 'Peaceful and gregarious; keep at least four, preferably six or more of the same species.',
+    dietAndHealth: 'Foraging omnivore; offer sinking prepared foods and small live/frozen foods such as bloodworm and Tubifex. Do not rely on leftovers.',
+    lifespanGrowthSourcing: 'Captive lifespan is unconfirmed; similar congeners are often mislabelled in trade.',
+    breeding: 'Can be bred similarly to other Corydoradinae; cooler water changes and increased oxygenation are used to condition spawning. Fry need tiny live foods after yolk absorption.',
+    communitySuitability: {verdict:'Conditional',reason:'Peaceful with small, calm fish sharing its water range; avoid large predators and aggressive bottom-dwellers.'},
+    unresolved: ['Verify captive lifespan and fry protocol.','Complete feeding frequency and portions.','Complete South African legal and provenance checks.'],
+    sources: [{label:'Seriously Fish',url:'https://www.seriouslyfish.com/species/brochis-delphax'}]
+  }),
+  'hoplisoma-griseum': make('hoplisoma-griseum', {
+    identification: 'Grey Corydoras — Hoplisoma griseum, formerly Corydoras griseus; Corydoras griseus deweyeri is an older synonym.',
+    adultSizeAndFootprint: 'Up to about 5 cm standard length; specialist guidance recommends a base around 90 × 30 cm.',
+    originAndHabitat: 'Native to Guyana, possibly restricted to the Potaro River in the Essequibo watershed. Historical aquarium-specimen locality was corrected.',
+    waterAndStability: '20–26°C, pH 6.0–7.5 and GH 2–12 dGH; maintain stable, clean water.',
+    flowOxygenSubstrate: 'Fine sand or clean rounded gravel with cover; maintain good oxygenation and a clean substrate.',
+    socialBehaviour: 'Peaceful social bottom-dweller; keep at least four, preferably six or more of the same species.',
+    dietAndHealth: 'Foraging omnivore; offer complete sinking foods and small live/frozen invertebrates. It must not survive on leftovers.',
+    lifespanGrowthSourcing: 'Captive lifespan and source-population trade data remain unresolved.',
+    breeding: 'Species-specific captive breeding and fry protocol need verification.',
+    communitySuitability: {verdict:'Conditional',reason:'Suitable with peaceful, similarly sized fish sharing its water range; avoid predators and aggressive bottom-dwellers.'},
+    unresolved: ['Verify captive lifespan and breeding.','Complete feeding frequency and portions.','Complete South African legal and provenance checks.'],
+    sources: [{label:'Seriously Fish',url:'https://www.seriouslyfish.com/species/hoplisoma-griseum'}]
+  }),
+  'brochis-leopardus': make('brochis-leopardus', {
+    identification: 'Leopard Cory — Brochis leopardus, formerly Corydoras leopardus. Resembles Hoplisoma julii and H. trilineatum but has a longer, pointed snout.',
+    adultSizeAndFootprint: 'Up to about 6.1 cm standard length; specialist guidance recommends a base around 60 × 38 cm for a group.',
+    originAndHabitat: 'Western Amazon basin in Peru, Ecuador, Bolivia and Brazil; collected from oxbow lakes, lagoons, backwaters and forest streams.',
+    waterAndStability: '20–25°C, pH 6.0–7.2 and GH 2–12 dGH; keep conditions stable and clean.',
+    flowOxygenSubstrate: 'Fine sand for sifting, smooth rocks and driftwood for cover, some planting or floating shade, and good surface oxygenation.',
+    socialBehaviour: 'Peaceful; more confident in groups. Specialist guidance recommends ten or more where space allows; six is a sensible minimum group.',
+    dietAndHealth: 'Bottom-foraging omnivore; feed sinking pellets/tablets and small live/frozen foods such as bloodworm, Daphnia and Artemia. Ensure food reaches the bottom.',
+    lifespanGrowthSourcing: 'Captive lifespan is unresolved; avoid confusing it with julii- or trilineatus-patterned Hoplisoma.',
+    breeding: 'Species-specific captive breeding details need further research.',
+    communitySuitability: {verdict:'Conditional',reason:'Suitable with small peaceful fish sharing its cooler water range; avoid large or aggressive tankmates.'},
+    unresolved: ['Verify lifespan and reproduction.','Complete feeding schedule and fry guidance.','Complete South African legal and provenance checks.'],
+    sources: [{label:'Seriously Fish',url:'https://www.seriouslyfish.com/species/brochis-leopardus'},{label:'FishBase',url:'https://www.fishbase.org/summary/46101'}]
+  }),
+  'hoplisoma-melini': make('hoplisoma-melini', {
+    identification: 'False Bandit Cory — Hoplisoma melini, formerly Corydoras melini. Confirm carefully against other banded Corydoradinae.',
+    adultSizeAndFootprint: 'Up to about 5 cm standard length; specialist guidance recommends a base around 80 × 30 cm.',
+    originAndHabitat: 'South American freshwater Corydoradinae; exact collection locality and habitat need further confirmation.',
+    waterAndStability: '20–26°C, pH 4.0–7.0 and GH 1–5 dGH; wild fish may prefer softer, more acidic conditions.',
+    flowOxygenSubstrate: 'Fine sand or clean rounded gravel, driftwood and leaf litter; gentle filtration with good oxygenation and a clean bottom.',
+    socialBehaviour: 'Peaceful and social; keep at least four, preferably six or more of the same species.',
+    dietAndHealth: 'Foraging omnivore; offer sinking prepared foods and small live/frozen foods. Do not rely on leftovers.',
+    lifespanGrowthSourcing: 'Captive lifespan and trade sourcing remain unresolved.',
+    breeding: 'Species-specific spawning and fry-rearing details need verification.',
+    communitySuitability: {verdict:'Conditional',reason:'Suitable with small, peaceful soft-water fish; avoid aggressive tankmates and species needing substantially warmer water.'},
+    unresolved: ['Confirm natural range and adult sex differences.','Verify lifespan and breeding.','Complete feeding schedule and portions.','Complete South African legal and provenance checks.'],
+    sources: [{label:'Seriously Fish',url:'https://www.seriouslyfish.com/species/hoplisoma-melini'}]
+  }),
+  'gastrodermus-napoensis': make('gastrodermus-napoensis', {
+    identification: 'Napo Cory — Gastrodermus napoensis, formerly Corydoras napoensis. It belongs to the elegans group and is easily confused with G. elegans, especially females.',
+    adultSizeAndFootprint: 'Up to about 5 cm standard length; specialist guidance says a 45 × 30 cm base can house a small group.',
+    originAndHabitat: 'Upper Amazon in Ecuador and Peru, including Rio Napo, Rio Aguarico and Rio Nanay; found in creeks, flooded forest and sand banks.',
+    waterAndStability: '22–26°C, pH 6.0–7.4 and GH 1–12 dGH; maintain stable, clean water.',
+    flowOxygenSubstrate: 'River sand, driftwood, roots and leaf litter; planted tanks are also suitable. Keep substrate clean, avoid undergravel filtration and maintain good oxygenation.',
+    socialBehaviour: 'Very peaceful and social; keep at least four, preferably six or more of the same species.',
+    dietAndHealth: 'Omnivorous; use a quality sinking pellet or tablet and supplement with Daphnia, Artemia and bloodworm.',
+    lifespanGrowthSourcing: 'Captive lifespan is unconfirmed. Mixed shipments with G. elegans occur; males’ dorsal-fin markings aid identification.',
+    breeding: 'Can be bred similarly to other Corydoradinae; condition with varied foods and cooler water changes. Use gentle sponge filtration and small fry foods.',
+    communitySuitability: {verdict:'Conditional',reason:'Very peaceful with small characins, cyprinids, anabantoids, dwarf cichlids and calm catfish; avoid large or aggressive fish.'},
+    unresolved: ['Verify lifespan and detailed fry growth schedule.','Complete measured feeding portions.','Complete South African legal and provenance checks.'],
+    sources: [{label:'Seriously Fish',url:'https://www.seriouslyfish.com/species/gastrodermus-napoensis'}]
+  }),
+  'hoplisoma-schwartzi': make('hoplisoma-schwartzi', {
+    identification: 'Schwartz’s Cory — Hoplisoma schwartzi, formerly Corydoras schwartzi; endemic Rio Purus species.',
+    adultSizeAndFootprint: 'Specialist guidance records up to about 7 cm standard length and recommends a base around 60 × 38 cm for a small group.',
+    originAndHabitat: 'Rio Purus drainage in Brazil; occurs in small tributaries, creeks, flooded forest and sand-bank habitats.',
+    waterAndStability: '22–24°C, pH 6.0–7.5 and GH 1–15 dGH; keep temperature stable and water clean.',
+    flowOxygenSubstrate: 'Use river sand, roots and driftwood with shaded cover. Well-planted setups are possible; keep substrate clean and well oxygenated.',
+    socialBehaviour: 'Very peaceful; keep a group of at least six. Females are rounder and broader-bodied and may be larger than males.',
+    dietAndHealth: 'Omnivorous; use sinking pellets/tablets and supplement with Daphnia, Artemia and bloodworm. Do not rely on leftovers.',
+    lifespanGrowthSourcing: 'Captive lifespan is uncertain; some secondary sources report 5–8 years, which needs stronger confirmation.',
+    breeding: 'Can be spawned like other Corydoradinae, but inducing spawning may be difficult. Eggs are attached to surfaces and adults may eat them.',
+    communitySuitability: {verdict:'Conditional',reason:'Peaceful with small characins, cyprinids, anabantoids, dwarf cichlids and calm catfish; avoid large or aggressive tankmates.'},
+    unresolved: ['Reconcile adult size and captive lifespan.','Verify fry first foods.','Complete feeding frequency and portions.','Complete South African legal and provenance checks.'],
+    sources: [{label:'Seriously Fish',url:'https://www.seriouslyfish.com/species/hoplisoma-schwartzi'},{label:'FishBase',url:'https://www.fishbase.org/summary/Hoplisoma_schwartzi.html'}]
+  })
 };
