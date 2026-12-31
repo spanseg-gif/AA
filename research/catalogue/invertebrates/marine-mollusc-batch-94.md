@@ -1,0 +1,75 @@
+# Marine mollusc research batch 94 — 15-candidate screen — 31 December 2026
+
+## Scope and result
+
+Fifteen marine gastropod candidates were screened for identity, duplicate status, aquarium relevance and South African legal-list matches before catalogue insertion.
+
+**Result: two new research-only candidates added to the catalogue source; four existing identities reused rather than duplicated; nine candidates held outside the active catalogue.** Neither new record is a complete care profile, stocking approval or legal clearance.
+
+## Added to the catalogue
+
+1. **Radiate Top Shell Snail — *Trochus radiatus*** — added as a research-only marine grazer. LiveAquaria identifies the aquarium-trade species and reports a maximum size around 3.8 cm, algae/detritus grazing and nocturnal feeding. Supplemental herbivore food may be needed where natural growth is inadequate. Do not promise algae control or infer a universal tank minimum.
+2. **Common Dove Snail — *Columbella mercatoria*** — added as a research-only marine grazer. Reef Cleaners reports a maximum size around 2 cm and feeding on film algae, diatoms, fine hair algae and algal detritus. Captive reproduction is reported, but not guaranteed.
+
+Both new records are in `src/data/catalogue-research.ts`, carry Marine water type, and remain marked **Research candidate — not verified for stocking advice**. Both retain the South African marine-invertebrate home-possession status **NOT CHECKED YET** pending written DFFE clarification of MLRA Regulation 55(1).
+
+## Reused — no duplicate record
+
+3. **Pillar Creeper — *Cerithium columna*** — an existing AA scientific-name entry was found. No new ID or record created. Taxonomic literature also flags homonymy/combination complexity, so the name should not be expanded into multiple trade-name records.
+4. **Pyramid Top Shell — *Tectus pyramis*** — existing AA entry reused.
+5. **Brown Turbo Snail — *Turbo bruneus*** — existing AA entry reused.
+6. **Windowed Turban Snail — *Tectus fenestratus*** — existing AA entry reused.
+
+## Held — no new catalogue record
+
+7. **Pearl Nassarius — *Nassarius margaritifer*** — held pending taxonomic reconciliation. WoRMS presents *Nassarius margaritifer* as accepted, while BISMAL maps *N. margaritifer* to *N. margaritiferus*. Do not create a new record until the accepted-name conflict and any existing alias are reconciled.
+8. **Spotted Stromb — *Maculastrombus maculatus*** — held. Reeflex reports a shallow intertidal habitat and explicitly says successful long-term aquarium keeping has not been reported.
+9. **Giant Green Turban — *Turbo marmoratus*** — held. Reported shell length is approximately 10–24 cm; available retail results were shell-only rather than evidence of suitable aquarium husbandry.
+10. **Chameleon Nerite — *Nerita chamaeleon*** — held. Taxonomic identity is supported, but evidence reviewed describes a rocky-shore/intertidal species and does not establish dependable long-term aquarium suitability.
+11. **Four-tooth Nerite — *Nerita versicolor*** — held. Accepted marine name identified, but no dependable species-specific aquarium-care evidence established in this pass.
+12. **Tiger Cowrie — *Cypraea tigris*** — held. Aquarium sources report adult predation on sponges, anemones and soft corals, and larger adult size; not suitable as a general clean-up snail or an unqualified reef-safe choice.
+13. **Flamingo Tongue — *Cyphoma gibbosum*** — held outside the active aquarium candidate set. It feeds on gorgonian/sea-whip tissue and polyps; Saltcorner says it is not collected for the home aquarium trade.
+14. **Common Keyhole Limpet — *Diodora graeca*** — held. The reviewed natural-history evidence describes a temperate eastern Atlantic/Mediterranean species that feeds on sponges; no tropical aquarium suitability established.
+15. **Radiate Top Shell lookalike trade labels** — not added as separate species. Unidentified “Trochus”, “Turbo”, “Zebra” and “Cat's Eye” retail labels cannot be promoted to species records without diagnostic identity evidence.
+
+## Mandatory South African legal screen completed before insertion
+
+The accepted names and available aliases of the 15 screened candidates were compared with:
+
+- AA legal-exclusion register.
+- NEMBA 2020 List 10 — National List of Invasive Marine Invertebrate Species.
+- MLRA Regulations Annexure 9 — prohibited aquarium taxa/groups.
+- Marine TOPS Notice 476/2017.
+- Current CITES appendices.
+
+No exact NEMBA List 10, Annexure 9 or Marine TOPS match, and no applicable higher-taxon match, was identified for the two new candidates or the other retained-for-review names. The CITES mollusc listings checked include Tridacnidae spp. (giant clams) and *Strombus gigas* (Queen Conch); neither new candidate belongs to those listed taxa. This is a narrow schedule screen, not blanket legal clearance. Abalone (*Haliotis midae*), giant clams (*Tridacnidae* spp.) and Queen Conch remain excluded/controlled and were not added.
+
+**Home keeping/possession remains NOT CHECKED YET.** MLRA Regulation 55(1) controls collecting, keeping, controlling, selling and possessing invertebrate fish. Written DFFE clarification is still required for imported, retail-sourced and captive-bred aquarium specimens. DFFE marine ornamental import authorisation and source-country export documents are separate requirements. Collection, buying, selling, provincial movement, municipal rules and lawful source remain separate checks. Do not collect marine livestock or release aquarium animals or water into natural waters.
+
+## Implementation
+
+- Added two unique candidate records to `src/data/catalogue-research.ts` as Batch 94.
+- Existing four AA records were reused; no duplicate IDs were created for them.
+- Nine held candidates were not inserted.
+- No images were substituted or invented. Any later image must retain source/creator/licence metadata and be marked exact only when the pictured species is verified.
+- Existing user-approved images were not changed.
+
+## Sources
+
+- WoRMS — *Nassarius margaritifer*: https://www.marinespecies.org/aphia.php?p=taxlist&tName=Nassarius+margaritifer
+- BISMAL — *Nassarius margaritiferus*: https://www.godac.jamstec.go.jp/bismal/e/view/9051622
+- LiveAquaria — Radiate Top Shell Snail (*Trochus radiatus*): https://www.liveaquaria.com/products/radiate-top-shell-snail
+- Reef Cleaners — Common Dove Snail (*Columbella mercatoria*): https://www.reefcleaners.org/dove-snail-detail
+- Coralaxy — *Columbella mercatoria*: https://coralaxy.de/en/products/columbella-mercatoria-1
+- Reeflex — Spotted Stromb (*Maculastrombus maculatus*): https://reeflex.net/tiere/13082_Maculastrombus_maculatus.htm
+- Smithsonian / Invasions SI — *Turbo marmoratus*: https://invasions.si.edu/nemesis/species_summary/-189
+- Wild Singapore — Chameleon Nerite: https://www.wildsingapore.com/wildfacts/mollusca/gastropoda/neritidae/chamaeleon.htm
+- MCZbase / WoRMS — *Nerita versicolor*: https://mczbase.mcz.harvard.edu/name/Nerita%2Bversicolor
+- LiveAquaria — Tiger Cowrie: https://www.liveaquaria.com/products/cowrie-tiger
+- Saltcorner — *Cyphoma gibbosum* and cowrie feeding cautions: https://www.saltcorner.com/AquariumLibrary/browsespecies.php?CritterID=2787
+- MarLIN — Common Keyhole Limpet: https://www.marlin.ac.uk/species/detail/31
+- South African NEMBA 2020 List 10: https://www.dffe.gov.za/sites/default/files/legislations/nemba_invasivespecieslist_g43726gon1003.pdf
+- MLRA Regulations: https://www.dffe.gov.za/sites/default/files/legislations/mlra_regulations_gnr1111.pdf
+- Marine TOPS Notice 476/2017: https://www.gov.za/sites/default/files/gcis_document/201705/40875gon476.pdf
+- CITES current appendices: https://cites.org/eng/app/appendices.php
+- DFFE marine ornamental import guidance: https://www.dffe.gov.za/fim_rightspermit_importsexports
