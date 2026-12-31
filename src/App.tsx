@@ -1035,7 +1035,7 @@ function App() {
                                           8: [['Community suitability — ' + profile.communitySuitability.verdict, profile.communitySuitability.reason]],
                                           9: [['Breeding and reproduction', profile.breeding]],
                                           10: categoryNumber === 10 && legacyHealthText ? [['Health, handling and husbandry cautions', legacyHealthText]] : [],
-                                          11: [['Can I keep it in my aquarium?', getHomeKeepingLegalSummary(profile.southAfricaLegal)]],
+                                          11: [], // Home-keeping permit labels are omitted from fish profiles until verified species by species.
                                           12: []
                                         };
                                         const researchCategoryForLabel = (rawLabel: string, fallbackSection: string) => {
