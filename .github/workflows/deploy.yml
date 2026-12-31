@@ -395,7 +395,7 @@ jobs:
             const bumblebeeText = await bumblebeeCard.innerText();
             if (!bumblebeeText.includes('Gnathophyllum americanum')) throw new Error('Bumblebee shrimp detail card is missing its scientific identity.');
             if (!bumblebeeText.toLowerCase().includes('echinoderms')) throw new Error('Bumblebee shrimp detail card is missing its echinoderm-feeding caution.');
-            if (!bumblebeeText.includes('NOT CHECKED YET') || !bumblebeeText.toLowerCase().includes('import permit')) throw new Error('Bumblebee shrimp detail card is missing its South African legal status.');
+            if (!bumblebeeText.includes('NOT CHECKED YET') || !bumblebeeText.includes('IMPORT: NOT CHECKED YET')) throw new Error('Bumblebee shrimp detail card is missing its explicit pending South African home-keeping and import checks.');
             console.log('PASS: Batch 63 bumblebee shrimp is searchable under Marine Water with research, references and legal status.');
             
             // Confirm the unverified alien freshwater crayfish remains withheld from the active catalogue.
