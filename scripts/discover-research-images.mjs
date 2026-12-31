@@ -68,6 +68,31 @@ function stringField(object, field) {
   return value.replace(/\\(['"\\])/g, '$1');
 }
 
+function arrayStringField(object, field) {
+  const match = object.match(new RegExp('(?:^|[,\\s])' + field + '\\s*:\\s*\\[([^\\]]*)\\]', 's'));
+  if (!match) return [];
+  return [...match[1].matchAll(/["']([^"']+)["']/g)].map(item => item[1].trim()).filter(Boolean);
+}
+
+function normalise(value) {
+  return plainText(value).toLowerCase().normalize('NFKD').replace(/[^a-z0-9]+/g, ' ').trim();
+}
+
+function commonsLicence(metadata) {
+  const shortName = plainText(metadata.LicenseShortName?.value);
+  const terms = plainText(metadata.UsageTerms?.value);
+  const combined = (shortName + ' ' + terms).toLowerCase();
+  if (/\\bcc0\\b|public domain|no known copyright restrictions|pd-old|pd-us/.test(combined)) return shortName || 'Public domain (Commons metadata)';
+  if (/\\bcc by-sa(?:\\s|$|-)/.test(combined)) return shortName || 'CC BY-SA (Commons metadata)';
+  if (/\\bcc by(?:\\s|$|-)/.test(combined)) return shortName || 'CC BY (Commons metadata)';
+  return '';
+}
+
+function commonsSearchTerms(record) {
+  const values = [record.scientificName, record.commonName, ...arrayStringField(record.rawObject || '', 'aliases')];
+  return [...new Set(values.map(value => String(value || '').replace(/\\s*\\([^)]*\\)\\s*/g, ' ').replace(/\\s+/g, ' ').trim()).filter(value => value.length >= 6 && !/\\b(sp|spp|unresolved|provisional)\\b/i.test(value)))].slice(0, 5);
+}
+
 function queryScientificName(value) {
   const match = String(value || '').match(/^([A-Z][a-z-]+) ([a-z][a-z-]+)/);
   if (!match || ['sp', 'spp', 'cf', 'aff', 'nr'].includes(match[2].toLowerCase())) return '';
@@ -83,7 +108,8 @@ function parseCandidate(object) {
     scientificName: stringField(object, 'scientificName'),
     category: stringField(object, 'category'),
     imageUrl: stringField(object, 'imageUrl'),
-    imageStatus: stringField(object, 'imageStatus')
+    imageStatus: stringField(object, 'imageStatus'),
+    rawObject: object
   };
 }
 
@@ -135,44 +161,66 @@ function plainText(value) {
 
 async function findCommonsCandidate(record) {
   const scientificName = queryScientificName(record.scientificName);
-  if (!scientificName) return null;
-  const url = new URL('https://commons.wikimedia.org/w/api.php');
-  url.searchParams.set('action', 'query');
-  url.searchParams.set('generator', 'search');
-  url.searchParams.set('gsrsearch', 'filetype:bitmap "' + scientificName + '"');
-  url.searchParams.set('gsrnamespace', '6');
-  url.searchParams.set('gsrlimit', '8');
-  url.searchParams.set('prop', 'imageinfo');
-  url.searchParams.set('iiprop', 'url|extmetadata');
-  url.searchParams.set('iiurlwidth', '900');
-  url.searchParams.set('format', 'json');
-  const payload = await fetchJson(url);
-  const pages = Object.values(payload.query?.pages || {});
-  for (const page of pages) {
-    const info = page.imageinfo?.[0];
-    if (!info || !/^image\/(jpeg|png|webp)$/i.test(info.mime || '')) continue;
-    const title = String(page.title || '');
-    const metadata = info.extmetadata || {};
-    const description = plainText(metadata.ImageDescription?.value);
-    const searchable = (title + ' ' + description).toLowerCase();
-    if (!searchable.includes(scientificName.toLowerCase())) continue;
-    if (/\b(map|distribution|range|chart|diagram|sketch|drawing|illustration|x-ray|skeleton)\b/i.test(title)) continue;
-    const license = plainText(metadata.LicenseShortName?.value);
-    if (!/^(CC0 1\.0|CC BY(?:-SA)?(?: \d+(?:\.\d+)?)?|Public domain(?:\s|$))/i.test(license)) continue;
-    const artist = plainText(metadata.Artist?.value);
-    const credit = plainText(metadata.Credit?.value);
-    const fileName = title.replace(/^File:/, '').replace(/ /g, '_');
-    return {
-      imageUrl: info.thumburl || info.url,
-      imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:' + encodeURIComponent(fileName),
-      imageCredit: artist || credit || 'Wikimedia Commons contributor; attribution needs confirmation',
-      imageLicense: license,
-      imageStatus: 'needs_review',
-      imageReviewedAt: new Date().toISOString().slice(0, 10),
-      imageNotes: 'Discovered through Wikimedia Commons API using the exact scientific name in the file title or description. Licence metadata was present; visual specimen identity and attribution formatting still require human review before clearance.'
-    };
+  const terms = [record.scientificName, record.commonName, ...arrayStringField(record.rawObject || '', 'aliases')]
+    .map(value => String(value || '').replace(/\s*\([^)]*\)\s*/g, ' ').replace(/\s+/g, ' ').trim())
+    .filter(value => value.length >= 6 && !/\b(sp|spp|unresolved|provisional)\b/i.test(value));
+  const queries = [...new Set(terms)].slice(0, 5);
+  const seen = new Set();
+  const ranked = [];
+  for (const term of queries) {
+    const url = new URL('https://commons.wikimedia.org/w/api.php');
+    url.searchParams.set('action', 'query');
+    url.searchParams.set('generator', 'search');
+    url.searchParams.set('gsrsearch', 'filetype:bitmap "' + term + '"');
+    url.searchParams.set('gsrnamespace', '6');
+    url.searchParams.set('gsrlimit', '20');
+    url.searchParams.set('prop', 'imageinfo');
+    url.searchParams.set('iiprop', 'url|mime|extmetadata');
+    url.searchParams.set('iiurlwidth', '1000');
+    url.searchParams.set('format', 'json');
+    const payload = await fetchJson(url);
+    summary.commonsQueries++;
+    for (const page of Object.values(payload.query?.pages || {})) {
+      if (seen.has(page.pageid)) continue;
+      seen.add(page.pageid);
+      const info = page.imageinfo?.[0];
+      if (!info || !/^image\/(jpeg|png|webp)$/i.test(info.mime || '')) continue;
+      const title = String(page.title || '');
+      const metadata = info.extmetadata || {};
+      const description = plainText(metadata.ImageDescription?.value);
+      const searchable = normalise(title + ' ' + description);
+      if (/\b(map|distribution|range chart|diagram|sketch|drawing|illustration|x ray|skeleton|logo|icon)\b/i.test(searchable)) continue;
+      const licence = commonsLicence(metadata);
+      if (!licence) continue;
+      const exactScientificMatch = Boolean(scientificName && searchable.includes(normalise(scientificName)));
+      const commonTerms = [record.commonName, ...arrayStringField(record.rawObject || '', 'aliases')].map(normalise).filter(value => value.length >= 6);
+      const commonNameMatch = commonTerms.some(value => searchable.includes(value));
+      const epithetMatch = Boolean(scientificName && searchable.includes(normalise(scientificName.split(' ')[1])));
+      if (!exactScientificMatch && !commonNameMatch && !epithetMatch) continue;
+      ranked.push({ page, info, metadata, title, licence, rank: exactScientificMatch ? 3 : commonNameMatch ? 2 : 1, exactScientificMatch });
+    }
+    await delay(350);
   }
-  return null;
+  ranked.sort((a, b) => b.rank - a.rank || a.title.localeCompare(b.title));
+  const selected = ranked[0];
+  if (!selected) return null;
+  const artist = plainText(selected.metadata.Artist?.value);
+  const credit = plainText(selected.metadata.Credit?.value);
+  const fileName = selected.title.replace(/^File:/, '').replace(/ /g, '_');
+  return {
+    imageUrl: selected.info.thumburl || selected.info.url,
+    imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:' + encodeURIComponent(fileName),
+    imageCredit: artist || credit || 'Wikimedia Commons contributor; attribution needs confirmation',
+    imageLicense: selected.licence,
+    imageStatus: 'needs_review',
+    imageMatchType: selected.exactScientificMatch ? 'exact' : 'lookalike',
+    imageTargetId: record.id,
+    imageTargetScientificName: record.scientificName,
+    imageReviewedAt: new Date().toISOString().slice(0, 10),
+    imageNotes: selected.exactScientificMatch
+      ? 'Scientific-name match found through Wikimedia Commons. Licence metadata was present; human visual identity review is still required.'
+      : 'Provisional common-name, alias or partial-name match. Treat as a lookalike candidate only and confirm the species visually before use.'
+  };
 }
 
 const candidates = extractObjects(source).map(parseCandidate).filter(record => record.id && record.scientificName && record.category);
@@ -190,6 +238,7 @@ const summary = {
   eligible: eligible.length,
   attached: 0,
   noLicensedObservation: 0,
+  commonsQueries: 0,
   commonsAttached: 0,
   commonsNoMatch: 0,
   skippedUnresolvedOrAlreadyCovered: discoveryPool.length - eligible.length,
@@ -241,10 +290,10 @@ fs.writeFileSync(outputPath, JSON.stringify(existing, null, 2) + '\n');
 fs.mkdirSync(reportDir, { recursive: true });
 const date = new Date().toISOString().slice(0, 10);
 const report = [
-  '# Automated iNaturalist image discovery',
+  '# Automated aquarium image discovery',
   '',
   '**Run date:** ' + date,
-  '**Source:** iNaturalist public API; research-grade observations only.',
+  '**Sources:** iNaturalist public API and Wikimedia Commons API.',
   '**Photo licences requested:** CC0, CC BY, CC BY-SA.',
   '',
   '## Results',
@@ -253,12 +302,13 @@ const report = [
   '- Records eligible for this pass: ' + summary.eligible,
   '- New image candidates attached to the ID-keyed JSON registry: ' + summary.attached,
   '- No licensed exact-taxon iNaturalist observation returned: ' + summary.noLicensedObservation,
-  '- Commons exact-name image candidates attached for human review: ' + summary.commonsAttached,
+  '- Wikimedia Commons query terms attempted: ' + summary.commonsQueries,
+  '- Commons candidates attached for human review: ' + summary.commonsAttached,
   '- No matching reusable Commons image found: ' + summary.commonsNoMatch,
   '- Skipped (already has image/candidate, excluded status, or unresolved/non-binomial identity): ' + summary.skippedUnresolvedOrAlreadyCovered,
   '- API errors: ' + summary.errors.length,
   '',
-  'Any candidate attached by this process is stored as `needs_review`, with the original observation URL, attribution, and photo licence. No result is automatically promoted to `cleared`.',
+  'All candidates remain needs_review. Commons discovery searches scientific names, common names and recorded aliases; common-name/partial matches are marked as lookalikes. No candidate is automatically approved and existing images are not overwritten.',
   '',
   summary.errors.length ? '## API errors\n\n' + summary.errors.map(error => '- `' + error.id + '`: ' + error.message).join('\n') : '## API errors\n\nNone.'
 ].join('\n') + '\n';
