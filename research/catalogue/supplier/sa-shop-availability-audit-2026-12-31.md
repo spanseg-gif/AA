@@ -62,3 +62,11 @@ A shop listing does not by itself prove correct identification, captive-bred ori
 - **Fin-Credible Fish:** listed White Wizard Snail under the exact name *Filopaludina martensi* among available in-store livestock.
 - **HeldeReef Aquatics:** species-specific product page exists but showed out of stock.
 - These are dated availability signals; supplier stock changes and is not legal permission or proof of subspecies.
+
+
+## Ramshorn Snail — exact-species supplier check (31 December 2026)
+
+- **Nathab — Ramshorn Snail (*Planorbella duryi*):** exact scientific name shown on the product page; stock was displayed during review. Species-level South African trade evidence.
+- **Valley Aquariums — Ramshorn Snail:** 10 in stock during the search, described as freshwater Planorbidae, but not identified to species. Do not use this listing alone to assign *Planorbella duryi*.
+- **Saturn Shrimp — Ramshorn Snails (red, brown, spotted):** 19 in stock on the collection page; no scientific name shown. General trade availability only.
+- **Baby Fins — Ramshorn Snail:** 189 in stock at the time of search; listing identifies Planorbidae sp., not *Planorbella duryi*. Collection-only listing in Durbanville.
