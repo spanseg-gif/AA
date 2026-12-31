@@ -1984,24 +1984,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
     reviewedOn: '2026-12-30', status: 'Research candidate — not verified for stocking advice'
   },
 
-  {
-    id: 'za-marine-conomurex-luhuanus', commonName: 'Strawberry Conch', scientificName: 'Conomurex luhuanus',
-    category: 'Snails and molluscs', subcategory: 'Sand and detritus snails', waterTypes: ['Marine'],
-    aliases: ['Orange Lip Conch', 'Red-mouth Stromb', 'Blood-mouth Conch', 'Strombus luhuanus', 'Strombus (Conomurex) luhuanus'],
-    summary: 'A tropical Indo-Pacific strombid that lives on sandy and seagrass-associated bottoms and grazes benthic algae and organic material. Aquarium sources describe active movement across the sand and consumption of film algae, diatoms and detritus.',
-    caution: 'Research-only candidate; not verified for stocking advice or ordinary home keeping. Provide a suitable established sand bed and monitor its food supply; supplement with appropriate marine algae-based foods if natural grazing is insufficient. It can move loose items on the substrate. Reported adult shell length reaches about 8 cm. Aquarium sources disagree on minimum tank size (roughly 30 US gallons to 200 litres), so no fixed minimum is published here. Reef-compatibility claims are trade-source reports and should not be treated as a guarantee for every coral or invertebrate setup. Avoid copper exposure and maintain good water quality; do not assume shop availability authorises possession under South African law. MLRA Regulation 55(1) permit hold remains; home keeping/possession is NOT CHECKED YET pending written DFFE clarification.',
-    sourceUrl: 'https://www.marinespecies.org/aphia.php?p=taxlist&tName=Strombus+luhuanus', batch: 72,
-    references: ['https://www.marinespecies.org/aphia.php?p=taxlist&tName=Strombus+luhuanus', 'https://sealifebase.org/summary/86878', 'https://researchonline.jcu.edu.au/60797/11/JCU_ulm_etal_2019_jasr_acceptedversion.pdf', 'https://www.liveaquaria.com/products/orange-lip-conch', 'https://www.reefcleaners.org/tank-cleaners/tiger-conch', 'https://en.reeflex.net/tiere/2388_Conomurex_luhuanus.htm', 'https://www.dffe.gov.za/sites/default/files/legislations/nemba_invasivespecieslist_g43726gon1003.pdf', 'https://www.dffe.gov.za/sites/default/files/legislations/mlra_regulations_gnr1111.pdf', 'https://www.dffe.gov.za/sites/default/files/legislations/nemba_tops.listofmarinespecies_g40875gon476.pdf', 'https://cites.org/eng/app/appendices.php'],
-    researchNotes: [
-      'Pre-add duplicate check: accepted name, taxonomic combinations and common/trade names were checked against the current catalogue-research source and canonical inventory. No existing Conomurex luhuanus record or alias collision was found. Conomurex decorus is not merged; a retailer listing that combines names is not treated as proof that the species are synonyms.',
-      'Identity: WoRMS resolves Strombus luhuanus and Strombus (Conomurex) luhuanus to accepted Conomurex luhuanus (Linnaeus, 1758). NCBI Taxonomy independently records Conomurex luhuanus as current name and Strombus luhuanus as basionym.',
-      'Ecology: SeaLifeBase and a peer-reviewed Great Barrier Reef archaeological/ecological study describe a benthic Indo-Pacific species associated with sandy bottoms, seagrass and reef rubble; reported maximum shell length is about 8 cm. SeaLifeBase records benthic algae/plant-detritus feeding. Aquarium trade references describe grazing on film algae, diatoms and detritus.',
-      'Aquarium limitations: trade sources differ on minimum tank size and reef compatibility. No consensus minimum tank volume or guaranteed reef-safe status is assigned. An established sand bed, adequate natural/supplemental food and stable marine water quality are practical considerations; this is not a guaranteed cleanup solution. The trade label Tiger Conch is ambiguous: some listings include both Conomurex luhuanus and Conomurex decorus. The generic label is not retained as a searchable species alias; use it only when specimen identity is verified. Conomurex decorus is not a synonym of C. luhuanus and must remain separate.',
-      'Pre-add prohibited-list screen: accepted name and recorded synonyms were compared against the AA exclusion register, NEMBA 2020 List 10, MLRA Annexure 9 and Marine TOPS Notice 476/2017. No exact accepted-name/synonym match or applicable higher-taxon listing was identified. CITES lists Queen Conch (Strombus gigas) specifically under Strombidae; Conomurex luhuanus is a distinct species and is not treated as a Queen Conch synonym. Confirm current CITES database and source-country paperwork before import.',
-      'Legal limitation: no exact prohibited/listed match in the schedules reviewed is not blanket legal clearance. Marine molluscs remain subject to MLRA Regulation 55(1); private home possession remains NOT CHECKED YET pending written DFFE clarification.'
-    ],
-    reviewedOn: '2026-12-30', status: 'Research candidate — not verified for stocking advice'
-  },
+
   {
     id: 'za-marine-nerita-polita',
     commonName: 'Polished Nerite',
