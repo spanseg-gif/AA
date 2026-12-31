@@ -18,7 +18,7 @@ export const FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_101: CatalogueResearchCandida
       'Fluval gives a broad captive reference range of 20–27°C, pH 6.5–7.5 and 3–18 dH, and a maximum length around 5 cm. Treat these as a source-specific starting range, not a final multi-source consensus profile.',
       'It grazes algae and biofilm and accepts small prepared, frozen and vegetable foods. Avoid claiming that it will eliminate hair algae in every aquarium.',
       'Larvae require brackish/marine rearing conditions; routine freshwater-only breeding is not expected.',
-    ]
+    ],
       imageUrl: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Amano_Shrimp.jpg/960px-Amano_Shrimp.jpg",
     imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Amano_Shrimp.jpg",
     imageCredit: "Atulbhats",
@@ -43,7 +43,7 @@ export const FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_101: CatalogueResearchCandida
       'Practical Fishkeeping reports adults usually up to about 8 cm, 23–29°C, pH 6.5–7.5 and hardness around 6–15°H. A South African hobby care sheet reports larger maxima and a cooler range; size and temperature need reconciliation before a complete profile is published.',
       'Filter-feeding fans capture fine suspended particles. Target-feed powdered foods or fine suspended foods into the current; do not rely on ordinary sinking pellets or algae grazing.',
       'Do not transfer a generic filter-shrimp care sheet to Atya gabonensis; they are separate genera and species.',
-    ]
+    ],
       imageUrl: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Atyopsis_moluccensis.jpg/960px-Atyopsis_moluccensis.jpg",
     imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Atyopsis_moluccensis.jpg",
     imageCredit: "Kacper Aleksander",
@@ -68,7 +68,7 @@ export const FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_101: CatalogueResearchCandida
       'Native to West/Central African freshwater systems. Species-specific aquarium evidence is thinner than for Amano and bamboo shrimp; no final minimum tank dimensions or parameter consensus is approved in this candidate.',
       'It is a filter feeder. Provide a current-facing perch and supplemental fine food; do not assume tank detritus or algae will provide enough nutrition.',
       'Captive reproduction is difficult because larval development uses brackish or marine water before juveniles return to freshwater.',
-    ]
+    ],
       imageUrl: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Atya_gabonensis_trio.jpg/960px-Atya_gabonensis_trio.jpg",
     imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Atya_gabonensis_trio.jpg",
     imageCredit: "Ursus sapien",
@@ -93,7 +93,7 @@ export const FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_101: CatalogueResearchCandida
       'USGS reports primarily freshwater low-gradient habitats and tolerance of brackish salinity from 0–10 ppt; laboratory survival at higher salinity does not establish a normal marine water type.',
       'Omnivorous nocturnal feeder consuming algae, aquatic insects and plant/animal detritus. Exact captive feeding frequency and long-term aquarium lifespan need further species-specific evidence.',
       'The USGS account documents a free-swimming larval stage and a short annual life cycle in some populations; do not assume it behaves like Neocaridina.',
-    ]
+    ],
       imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Palaemon_paludosus_%28I1689%29_0992_%2825496984387%29.jpg/800px-Palaemon_paludosus_%28I1689%29_0992_%2825496984387%29.jpg",
     imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Palaemon_paludosus_(I1689)_0992_(25496984387).jpg",
     imageCredit: "Smithsonian Environmental Research Center",
@@ -118,7 +118,7 @@ export const FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_101: CatalogueResearchCandida
       'Trade references describe the green form as originating in freshwater habitats in India. The green colour is not evidence of a separate species.',
       'Sources give different captive ranges: one specialist retailer reports pH 6.5–8, GH 4–14 and 24–28°C; another suggests aquarium salt or light brackish conditions. This conflict is unresolved and must not be converted into a published consensus range.',
       'Like other dwarf shrimp it grazes microscopic food and biofilm; exact captive diet, adult size, lifespan and breeding protocol require more reliable species-specific sources.',
-    ]
+    ],
       imageUrl: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Caridina-cf-babaulti-green.jpg/960px-Caridina-cf-babaulti-green.jpg",
     imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Caridina-cf-babaulti-green.jpg",
     imageCredit: "DirkBlankenhaus",
@@ -144,7 +144,7 @@ export const FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_101: CatalogueResearchCandida
       'Subsequent evidence changes the extinction question: Sulawesi Keepers reported surviving individuals in 2024, and a 2025–2026 field survey by TARSIUS reported detections in 12 of 24 Lake Matano localities. The species remains critically threatened.',
       'Native only to Lake Matano, Sulawesi. Lake water is unusually warm and alkaline; Practical Fishkeeping reports temperatures above 27°C and pH around 8.5. Do not copy ordinary bee-shrimp soft-acidic parameters.',
       'Keep this as a conservation-sensitive research candidate only. Do not recommend wild-caught stock. Captive-bred origin, captive breeding success and any South African captive availability have not been verified.',
-    ]
+    ],
       imageUrl: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Caridina-dennerli.jpg/960px-Caridina-dennerli.jpg",
     imageSourceUrl: "https://commons.wikimedia.org/wiki/File:Caridina-dennerli.jpg",
     imageCredit: "DirkBlankenhaus",
@@ -152,8 +152,4 @@ export const FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_101: CatalogueResearchCandida
     imageStatus: "cleared",
     imageMatchType: "exact",
   }
-] as CatalogueResearchCandidate[]).map((candidate): CatalogueResearchCandidate => ({
-  ...candidate,
-  category: candidate.category as CatalogueResearchCandidate['category'],
-  caution: `${candidate.caution} South African home keeping, import, collection, possession, provincial movement, purchase, sale and lawful specimen provenance are NOT YET CHECKED. These are non-domestic alien freshwater crustaceans. NEMBA section 65 controls restricted activities involving alien species unless a valid section 66 exemption applies. The 2020 Notice 2 exemption is conditional on lawful pre-commencement presence or a later risk-assessed, authorised import entered in SANBI’s register. Absence from NEMBA List 9 is not legal clearance. Never release shrimp, offspring or aquarium water into natural waters.`,
-}));
+] as CatalogueResearchCandidate[];
