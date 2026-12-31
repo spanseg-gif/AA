@@ -39,3 +39,12 @@ A shop listing does not by itself prove correct identification, captive-bred ori
 - Nathab, Ramshorn Snail (*Planorbella duryi*): https://nathab.co.za/product/ramshorn-snail/
 
 **Status:** supplier discovery and availability audit only. No new species records have been inserted by this report. Each candidate still requires exact taxonomy, duplicate check, prohibited/excluded-species screen, South African legal review and species-appropriate husbandry research before addition.
+
+
+## Exact-species freshwater nerite and apple-snail check — 31 December 2026
+
+- **McMerwe — Military Helmet Nerite Snail (*Neritina pulligera*):** exact scientific name shown on the shop listing; listed with Add to Basket. Species-level local trade evidence.
+- **McMerwe — Zebra Nerite (*Neritina natalensis*):** exact former scientific combination shown on the shop listing; accepted name *Vittina natalensis*. Species-level local trade evidence after taxonomic normalization.
+- **McMerwe — Assorted Apple Snails (*Pomacea diffusa*):** exact scientific name shown; listing was out of stock during this review. South African listing evidence, not current availability.
+- **Judy's Planted Tanks / FishHub SA — Crown / Horned Nerite (*Clithon corona*):** species-specific listings found; FishHub showed 4M Fish Benoni and Aqua Empire Randburg in stock during the search, while other sellers were sold out. Availability changes and must be reconfirmed.
+- **Mixed nerite listings:** Saturn Shrimp and McMerwe stock mixed species; these are not species-level evidence for zebra, tiger, horned or spotted nerites unless the individual animal is identified.
