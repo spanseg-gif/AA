@@ -1094,6 +1094,29 @@ function createPlecoResearchDraft(input: PlecoResearchDraftInput): FishResearchP
 }
 
 export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
+  'xiphophorus-maculatus': {
+    id: 'xiphophorus-maculatus',
+    status: 'researched-draft',
+    reviewedOn: '2026-12-31',
+    identification: 'Platy — Xiphophorus maculatus (Günther, 1866), family Poeciliidae. A short-bodied livebearer with a wide range of captive-bred colour and fin varieties. Some commercial strains have mixed ancestry with other Xiphophorus species, so a colour name alone does not prove pure X. maculatus identity.',
+    adultSizeAndFootprint: 'Adults commonly reach about 4–5 cm standard length; females can be larger. Seriously Fish recommends a base of 60 × 30 cm (about 54 L at its example height). Choose a larger tank if keeping a group with other livebearers or allowing repeated broods to grow.',
+    originAndHabitat: 'Native to the Atlantic coastal plain of Mexico, Guatemala, Belize and Nicaragua. Wild fish occur in streams and rivers; related habitat accounts describe warm, slow-moving waters with vegetation. Most ornamental fish are captive-bred colour varieties rather than wild-type specimens.',
+    waterAndStability: 'A practical range supported by specialist references is 20–26°C, pH 7.0–8.2 and GH 10–30 dGH. This species needs moderately hard to hard water and is not a good long-term choice for very soft, acidic aquariums. KH/TDS guidance varies and is not included as a species-specific target. Keep ammonia and nitrite at zero and maintain low nitrate with regular maintenance.',
+    flowOxygenSubstrate: 'Provide a mature, filtered freshwater aquarium with gentle to moderate circulation, plants and open swimming space. Platies explore all levels of the tank. Use a secure cover, especially during acclimation, and avoid sharp décor that can damage fins. Maintain good oxygen exchange and stable water quality.',
+    socialBehaviour: 'Generally peaceful and active. Keep a small group rather than a solitary fish. In mixed-sex groups, aim for at least two or three females per male to spread courtship pressure; an all-male group can avoid unwanted fry, although observe for persistent chasing. Males have a gonopodium (modified anal fin); females retain a fan-shaped anal fin.',
+    dietAndHealth: 'An omnivore that consumes plant matter, algae, small crustaceans and insects. Offer quality flakes or small pellets, algae- or vegetable-based foods, and suitable frozen/live foods such as Daphnia and brine shrimp. Feed modest portions and remove uneaten food; ensure all fish can reach food. Poorly bred commercial strains may be less hardy and prone to defects or disease, so select active fish with intact fins and normal body shape and quarantine new arrivals.',
+    lifespanGrowthSourcing: 'Wild fish are rarely seen in the aquarium trade; most available platies are selectively bred. Some named varieties may include ancestry from other Xiphophorus species, so avoid treating every colour strain as genetically identical. Reliable lifespan figures vary between sources; a South African government feasibility report cites about 2–3 years, but a broader strain-specific range needs stronger evidence.',
+    breeding: 'A livebearer with internal fertilisation; females give birth to free-swimming fry and can store sperm, so broods may continue after separation from males. Adults may eat some young, although specialist sources differ on how often this occurs. Fine-leaved plants provide cover. Do not use cramped breeding traps as a routine solution. Newly born fry can take suitably sized foods such as powdered flake and newly hatched brine shrimp; specialist guidance reports feeding growing fry several times daily, with careful water-quality control.',
+    communitySuitability: { verdict: 'Conditional', reason: 'A peaceful beginner-friendly fish for established freshwater communities where tankmates accept moderately hard, neutral-to-alkaline water. Avoid large predators, aggressive fish and persistent fin-nippers. It is a poor match for soft-water species that need acidic conditions.' },
+    southAfricaLegal: '',
+    unresolved: ['Verify current South African home-keeping, import, provincial movement and sale requirements from official sources; leave the app legal answer blank until verified.', 'Confirm captive lifespan and growth across ornamental strains.', 'Clarify how often adult platies consume fry; specialist accounts differ.', 'Confirm a defensible KH/TDS range only if supported by independent evidence.', 'Separate pure X. maculatus from hybrid or mixed-ancestry trade strains where the supplier provides evidence.'],
+    sources: [
+      {label:'Seriously Fish — Xiphophorus maculatus (revised 2026)',url:'https://www.seriouslyfish.com/species/xiphophorus-maculatus/'},
+      {label:'Fluval — Platy Species Spotlight',url:'https://fluvalaquatics.com/ca/wp-content/uploads/2024/01/Species-Spotlight_Platy_EN.pdf'},
+      {label:'Fishkeeper — Platy care profile',url:'https://www.fishkeeper.co.uk/fish/freshwater/livebearers/platy-'},
+      {label:'South African DFFE — Marine and Freshwater Ornamental Fish Feasibility Study (2018)',url:'https://www.dffe.gov.za/sites/default/files/reports/research/fisheries/feasibilitystudy_marineornamentalfish2018.pdf'}
+    ]
+  },
   'paracheirodon-innesi': {
     id: 'paracheirodon-innesi',
     status: 'researched-draft',
