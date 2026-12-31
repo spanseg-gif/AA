@@ -2431,7 +2431,7 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
     communitySuitability: { verdict: 'Conditional', reason: 'A specialist, surface-feeding fish with substantial adult size and possible salinity needs. Community choices must be assessed for adult size, water regime and competition at the surface; a generic community verdict would be unsafe.' },
     southAfricaLegal: legalPending,
     unresolved: ["Verify salinity and full water-chemistry targets from a primary husbandry source.","Confirm aquarium height, total volume and filtration requirements beyond the published 120 × 60 cm base.","Verify a complete captive feeding and nutritional protocol.","Confirm lifespan, disease profile and medication sensitivities.","Verify South African import and possession requirements."],
-    sources: [{label:'FishBase — Toxotes jaculatrix',url:'https://www.fishbase.se/summary/8229'}]
+    sources: [{label:'FishBase — Toxotes jaculatrix',url:'https://www.fishbase.se/summary/8229'},{label:'Seriously Fish — Toxotes jaculatrix',url:'https://www.seriouslyfish.com/species/toxotes-jaculatrix'}]
   },
   'toxotes-microlepis': {
     id: 'toxotes-microlepis', status: 'research-incomplete', reviewedOn: "2026-12-31",
@@ -2482,7 +2482,7 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
     communitySuitability: { verdict: 'Conditional', reason: 'Potentially suitable with peaceful, similarly sized freshwater fish where oxygenation, cover and water conditions match. Its shy nature and activity pattern make boisterous competitors a concern; group requirement needs confirmation.' },
     southAfricaLegal: 'A southern African native species. Current collection, possession, transport and sale rules must be checked for the relevant province and catchment; do not collect from the wild without confirming permits and conservation rules.',
     unresolved: ['Minimum tank footprint and group size', 'Temperature, KH/TDS and swing tolerance', 'Detailed substrate/flow preferences', 'Lifespan and health sensitivities', 'Breeding and fry-rearing details', 'Provincial collection and possession rules'],
-    sources: [{label:'FishBase — Enteromius fasciolatus',url:'https://www.fishbase.se/FieldGuide/FieldGuideSummary.php?c_code=516&genusname=Enteromius&speciesname=fasciolatus'}]
+    sources: [{label:'FishBase — Enteromius fasciolatus',url:'https://www.fishbase.se/FieldGuide/FieldGuideSummary.php?c_code=516&genusname=Enteromius&speciesname=fasciolatus'},{label:'Seriously Fish — Enteromius fasciolatus',url:'https://www.seriouslyfish.com/species/enteromius-fasciolatus/'}]
   },
   'dawkinsia-assimilis': {
     id: 'dawkinsia-assimilis', status: 'research-incomplete', reviewedOn: "2026-12-31",
