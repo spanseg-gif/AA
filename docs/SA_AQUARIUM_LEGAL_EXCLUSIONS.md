@@ -2132,3 +2132,17 @@ This is not blanket permission to keep, import, move or sell the snail. Province
 - *Phimochirus holthuisi* was held outside the active candidate set because successful aquarium-keeping evidence was not established.
 
 Details: `research/catalogue/marine-crustaceans-batch-06.md`.
+
+
+## Freshwater shrimp batch 101 — pre-add prohibited-species screen — 31 December 2026
+
+Six freshwater shrimp candidates were screened before insertion into the AA research-candidate source: *Caridina multidentata* (including synonym *C. japonica*), *Atyopsis moluccensis*, *Atya gabonensis*, *Palaemon paludosus* (including former combination *Palaemonetes paludosus*), *Caridina cf. babaulti* and *Caridina dennerli*.
+
+- **AA exclusion register:** no exact accepted-name, recorded-synonym or common-name match was found.
+- **NEMBA List 9 (2020):** no candidate matches any of the 12 named invasive freshwater invertebrate taxa. The list includes specific crayfish and snail taxa, but none of these shrimp species or their recorded synonyms.
+- **NEMBA section 65 / section 66:** all six are non-domestic alien freshwater crustaceans in South Africa. Absence from List 9 does not exempt an alien species from section 65. A specimen-specific section 66 / 2020 Notice 2 exemption or other lawful permit route must be evidenced; no such evidence is available in this batch.
+- **CITES Appendices I–III valid from 5 March 2026:** no exact species or applicable crustacean higher-taxon listing was identified for these six candidates in the reviewed appendices.
+- **Provincial controls:** retain the current province-specific invertebrate cautions. Eastern Cape, Western Cape and Northern Cape home-keeping permit requirements remain applicable as described in the legal notes; Mpumalanga crustacean interpretation remains unresolved; Limpopo and Free State transaction/import requirements and KwaZulu-Natal exotic-invertebrate import controls remain separate checks.
+- **Status decision:** no candidate is declared legally permitted for ordinary home keeping. Legal-status fields remain blank/unchecked. These candidates remain research-only and must not be promoted to active stocking profiles without further lawful-provenance and provincial checks.
+
+Identity caveats: “Ghost shrimp” is an ambiguous trade name; use *Palaemon paludosus* only for verified stock. Green Babaulti is held as *Caridina cf. babaulti* pending specimen confirmation. *Caridina dennerli* is extant but Critically Endangered; later 2024–2026 field reports confirm surviving wild populations, and wild collection must not be encouraged.
