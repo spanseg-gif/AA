@@ -73,6 +73,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   id: 'astronotus-ocellatus',
   commonName: "Oscar",
   scientificName: 'Astronotus ocellatus',
+  aliases: ['Tiger Oscar'],
   category: 'Fish',
   subcategory: 'Cichlids',
   waterTypes: ['Freshwater'],
