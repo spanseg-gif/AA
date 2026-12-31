@@ -3158,6 +3158,67 @@ const MARINE_MOLLUSC_RESEARCH_CANDIDATES_94: CatalogueResearchCandidate[] = [
     ],
     reviewedOn: '2026-12-31',
     status: 'Research candidate — not verified for stocking advice'
+  },
+  {
+    id: 'za-marine-lithopoma-phoebium',
+    commonName: 'Spiny Star Snail',
+    scientificName: 'Lithopoma phoebium',
+    category: 'Snails and molluscs',
+    subcategory: 'Reef-associated snails',
+    waterTypes: ['Marine'],
+    aliases: ['Astraea phoebia', 'Astralium phoebium', 'Spiny Star Astraea', 'Ninja Star Snail'],
+    summary: 'A small western Atlantic marine snail that grazes algae and biofilm from rock and other hard surfaces.',
+    caution: 'Research-only candidate, not a stocking approval. Aquarium sources describe it as a useful small algae grazer, especially for film algae and diatoms. Reported adult shell size is around 2.5 cm. Keep it in a mature marine aquarium with natural grazing growth; supplement with suitable marine algae food if the available growth is insufficient. It is sensitive to sudden salinity changes and may crawl above the waterline, so use a secure cover and check exposed surfaces. Retailer temperature and water values are single-source guides, not a multi-source species consensus. No universal minimum aquarium size, feeding frequency or stocking ratio is assigned. Avoid snail-eating fish and invertebrates.',
+    sourceUrl: 'https://www.marinespecies.org/aphia.php?id=413409&p=taxdetails',
+    batch: 96,
+    references: [
+      'https://www.marinespecies.org/aphia.php?id=413409&p=taxdetails',
+      'https://www.saltcorner.com/AquariumLibrary/browsespecies.php?CritterID=2768',
+      'https://www.liveaquaria.com/products/spiny-star-astraea',
+      'https://www.abyssaquatics.co.uk/product/spiny-star-snail/'
+    ],
+    researchNotes: [
+      'Taxonomy: WoRMS accepts Lithopoma phoebium (Röding, 1798). Astraea phoebia is the original combination and is retained as a searchable alias, not used as the current scientific name.',
+      'Range and habitat: the available species accounts place it in the western Atlantic, including Florida through the Caribbean and toward Brazil, on shallow rocky and intertidal surfaces with algae and diatom growth.',
+      'Size and feeding: Saltcorner reports about 2.5 cm and describes grazing on green microalgae, turf algae and brown diatoms. LiveAquaria also describes it as a small herbivorous grazer. Do not promise that it will control every nuisance algae or survive in a tank with little natural food.',
+      'Aquarium behaviour: specialist aquarium sources report occasional trade use and warn that shallow-intertidal nerite/turban-type snails can be sensitive to salinity changes. A secure lid is a prudent precaution where snails may climb above the waterline.',
+      'Duplicate check: the accepted name Lithopoma phoebium, original combination Astraea phoebia and listed aliases were checked against the current AA catalogue-research source. No matching species record or alias collision was found.'
+    ],
+    reviewedOn: '2026-12-31',
+    status: 'Research candidate — not verified for stocking advice'
+  },
+  {
+    id: 'za-marine-babylonia-formosae',
+    commonName: 'Orange Marble Snail',
+    scientificName: 'Babylonia formosae',
+    category: 'Snails and molluscs',
+    subcategory: 'Sand and detritus snails',
+    waterTypes: ['Marine'],
+    aliases: ['Formosan Ivory Shell', 'Babylon Snail', 'Orange Marble Babylon'],
+    summary: 'A tropical marine whelk that buries in sand and searches for meaty food and organic material.',
+    caution: 'Specialist research candidate, not a general algae-cleanup snail. Aquarium sources describe it as a carnivorous scavenger that needs access to meaty marine foods; do not rely on algae or detritus alone as its diet. Adult size reports vary: shell references give about 3.5–6 cm, while aquarium sellers report up to about 8 cm, so plan for the larger animal. It may prey on smaller snails and bivalves; do not describe it as universally reef-safe or harmless to other molluscs. Provide suitable sand for burrowing and monitor feeding so uneaten food is removed. Retailer water values and minimum-volume claims are not established as a multi-source consensus.',
+    sourceUrl: 'https://www.marinespecies.org/aphia.php?p=taxlist&tName=Babylonia',
+    batch: 96,
+    references: [
+      'https://www.marinespecies.org/aphia.php?p=taxlist&tName=Babylonia',
+      'https://www.conchology.be/?family=BABYLONIIDAE&fullspecies=Babylonia+formosae+formosae&shellID=330&t=263',
+      'https://www.abyssaquatics.co.uk/product/orange-marble-snail/',
+      'https://aquagroup.co.uk/products/orange-marble-babylonia-formosae',
+      'https://www.coralreefaquatics.co.uk/store/product/186_livestock/212_marine/208_marine-inverts-and-snails/252_snails/2473_orange-marble-snail/',
+      'https://www.aquaorinoco.com/product/babylonia-formosae-caracol-babilonia'
+    ],
+    researchNotes: [
+      'Taxonomy: WoRMS lists Babylonia formosae (G. B. Sowerby II, 1866) as a current species. The subspecies name B. formosae habei is treated separately as B. habei; it is not merged into this record.',
+      'Identity distinction: this is not Babylonia zeylanica. The existing AA Babylonian snail candidate remains a separate taxon and must not be merged on the basis of the shared Babylon/Babylonia trade wording.',
+      'Adult size: Hardy’s Internet Guide records 35–60 mm for B. formosae formosae. Aquarium retailers report maximum sizes up to about 8 cm. The larger value is retained as a cautious planning figure because trade specimens and subspecies identification may vary.',
+      'Habitat and feeding: aquarium sellers describe a sand-associated burrowing snail that emerges to scavenge. Multiple retailer descriptions identify it as carnivorous or meaty-food scavenging rather than a dependable algae grazer. Feed controlled portions of suitable marine meaty foods when natural leftovers are insufficient and remove uneaten food.',
+      'Compatibility: sources warn that Babylonian snails may prey on smaller snails and bivalves. Other retailer claims of “reef safe” are not treated as a guarantee. Avoid housing it with valuable small molluscs or other vulnerable sessile invertebrates unless the actual risk is understood.',
+      'Aquarium evidence: several specialist retailers list the exact species, but their water values and minimum tank volumes differ. No universal minimum tank size, feeding frequency, lifespan or home-breeding protocol is established by the evidence reviewed.',
+      'South African availability: the local shop listings reviewed for this batch did not identify B. formosae by exact scientific name. Local availability remains unverified; a generic Babylonian snail or Nassarius trade label is not enough to confirm this species.',
+      'Duplicate check: Babylonia formosae and its exact name were compared with the current AA catalogue-research source. No matching species record or alias collision was found; B. zeylanica remains distinct.'
+    ],
+    reviewedOn: '2026-12-31',
+    status: 'Research candidate — not verified for stocking advice'
   }
 ];
 
@@ -3975,7 +4036,7 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATAL
 
   ).map(candidate => {
   const existingCaution = candidate.caution || '';
-  if (candidate.id === 'za-marine-nassarius-margaritifer') return candidate;
+  if (['za-marine-nassarius-margaritifer', 'za-marine-lithopoma-phoebium', 'za-marine-babylonia-formosae'].includes(candidate.id)) return candidate;
   const limpopoNote = /LIMPOPO/i.test(existingCaution)
     ? ''
     : 'LIMPOPO — Section 57 applies to live aquatic biota, including fish, invertebrates and aquatic plants. Importing, conveying within the Province, buying, selling, donating or receiving as a gift requires a permit unless the exact species is on the MEC Gazette species list under section 57(1)(c); that list has not been located, so transaction and movement status is NOT YET CHECKED. Section 102 annual Gazette notices concern person-specific exemptions and are separate from the species list. Simple home possession is not listed in section 57(1)(c). Section 61 requires permits for the Schedule 10 invertebrates (baboon spiders) and for other invertebrates only for entomology, commercial or collection purposes; this aquarium candidate is not a Schedule 10 spider. Home keeping: NOT CHECKED YET pending the MEC aquatic-biota exemption list and species-specific confirmation. Schedule 9 aquatic growths have separate possession and cultivation controls. Releasing into an aquatic system requires a permit except for return to the same system where caught. Managed breeding or production may need an aquaculture permit.';
