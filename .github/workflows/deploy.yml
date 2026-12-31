@@ -502,13 +502,16 @@ jobs:
 
             // Final live checks for the reconciled category structure, image coverage and owner-facing totals.
             await page.goto('https://spanseg-gif.github.io/AA/', { waitUntil: 'domcontentloaded', timeout: 60000 });
-            await page.setViewportSize({ width: 390, height: 844 });
+            await page.setViewportSize({ width: 1280, height: 900 });
             await page.locator('.nav-item').filter({ hasText: 'Marine Water' }).first().click();
+            await page.setViewportSize({ width: 390, height: 844 });
+            await page.waitForFunction(() => window.innerWidth === 390);
             const homeButtonBox = await page.locator('.section-page > .back-button').boundingBox();
             const breadcrumbBox = await page.locator('.section-page > .eyebrow').boundingBox();
             if (!homeButtonBox || !breadcrumbBox || homeButtonBox.y + homeButtonBox.height > breadcrumbBox.y + 1) {
               throw new Error('Mobile Home control and water-type breadcrumb overlap.');
             }
+            await page.setViewportSize({ width: 1280, height: 900 });
             const marineAnemoneCategory = page.locator('.category-card').filter({ hasText: 'Anemones' }).first();
             await marineAnemoneCategory.waitFor({ state: 'visible', timeout: 15000 });
             await marineAnemoneCategory.click();
