@@ -152,7 +152,7 @@ const freshwaterGroupNames = new Set(['Cichlids', 'Loaches', 'Puffers']);
 const waterTypeAssignmentErrors = researchUnique
   .filter(r => r.category === 'Fish' && freshwaterGroupNames.has(r.subcategory))
   .filter(r => {
-    const brackishTolerant = new Set(['dichotomyctere-nigroviridis', 'dichotomyctere-ocellatus', 'pseudetroplus-maculatus', 'etroplus-suratensis']);
+    const brackishTolerant = new Set(['dichotomyctere-nigroviridis', 'dichotomyctere-ocellatus', 'pseudetroplus-maculatus']);
     const expected = brackishTolerant.has(r.id) ? ['Freshwater', 'Brackish'] : ['Freshwater'];
     return JSON.stringify(r.waterTypes || []) !== JSON.stringify(expected);
   })
