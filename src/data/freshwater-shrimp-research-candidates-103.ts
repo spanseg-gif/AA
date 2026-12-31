@@ -1,6 +1,5 @@
 import type { CatalogueResearchCandidate } from './catalogue-research';
 
-const legal = "SOUTH AFRICAN LEGAL STATUS NOT CHECKED. These are non-domestic alien freshwater crustaceans. NEMBA section 65 controls restricted activities involving alien species unless a valid section 66 exemption applies. The 2020 Notice 2 exemption is conditional; absence from List 9 is not legal clearance. Lawful specimen provenance, import history and province-specific permissions remain unverified. Never release shrimp, offspring or aquarium water into natural waters.";
 
 export const FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_103: CatalogueResearchCandidate[] = [
   {
@@ -10,7 +9,7 @@ export const FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_103: CatalogueResearchCandida
     category: 'Crustaceans', subcategory: 'Ghost and glass shrimp', waterTypes: ['Freshwater'],
     aliases: ['Australian Freshwater Shrimp', 'Glass Shrimp'],
     summary: 'A small, translucent eastern Australian freshwater shrimp that grazes algae, biofilm and fine organic particles among aquatic plants.',
-    caution: 'A peaceful prey species that needs a mature, clean, well-oxygenated aquarium with plant cover. Do not confuse it with trade-labelled “ghost shrimp” from other genera. Some populations occur near estuaries, but its usual habitat and aquarium water type are Freshwater. ' + legal,
+    caution: 'A peaceful prey species that needs a mature, clean, well-oxygenated aquarium with plant cover. Do not confuse it with trade-labelled “ghost shrimp” from other genera. Some populations occur near estuaries, but its usual habitat and aquarium water type are Freshwater. ',
     sourceUrl: 'https://www.aquariumindustries.com.au/product/shrimp-freshwater-glass/',
     batch: 103, reviewedOn: '2026-12-31', status: 'Research candidate — not verified for stocking advice',
     references: ['https://australian.museum/learn/animals/crustaceans/freshwater-shrimp/','https://collections.museumsvictoria.com.au/species/8469','https://www.aquariumindustries.com.au/wp-content/uploads/2015/03/Shrimp-Freshwater-Glass.pdf'],
@@ -30,7 +29,7 @@ export const FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_103: CatalogueResearchCandida
     category: 'Crustaceans', subcategory: 'Ghost and glass shrimp', waterTypes: ['Freshwater'],
     aliases: ['Palaemonetes kadiakensis', 'Ghost Shrimp', 'Glass Shrimp', 'Glass Prawn', 'Popcorn Shrimp'],
     summary: 'A small translucent North American freshwater shrimp. Its older name Palaemonetes kadiakensis remains common in older aquarium and field references.',
-    caution: '“Ghost shrimp” and “glass shrimp” are ambiguous trade names used for several species; do not apply this profile to unidentified stock. The accepted combination is Palaemon kadiakensis, not a separate Palaemonetes species. It is an omnivorous prey animal and should not be assumed safe with fish that can eat small shrimp. ' + legal,
+    caution: '“Ghost shrimp” and “glass shrimp” are ambiguous trade names used for several species; do not apply this profile to unidentified stock. The accepted combination is Palaemon kadiakensis, not a separate Palaemonetes species. It is an omnivorous prey animal and should not be assumed safe with fish that can eat small shrimp. ',
     sourceUrl: 'https://nas.er.usgs.gov/queries/FactSheet.aspx?SpeciesID=2620',
     batch: 103, reviewedOn: '2026-12-31', status: 'Research candidate — not verified for stocking advice',
     references: ['https://www.marinespecies.org/aphia.php?id=587730&p=taxdetails','https://nas.er.usgs.gov/queries/FactSheet.aspx?SpeciesID=2620','https://mdc.mo.gov/discover-nature/field-guide/mississippi-grass-shrimp','https://explorer.natureserve.org/Search?sn=Palaemonetes+kadiakensis'],
@@ -50,7 +49,7 @@ export const FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_103: CatalogueResearchCandida
     category: 'Crustaceans', subcategory: 'Caridina shrimp', waterTypes: ['Freshwater'],
     aliases: ['Spiny-beaked Shrimp', 'Chevaquine', 'Caridina serratirostris'],
     summary: 'A small Indo-Pacific atyid shrimp found in freshwater reaches of coastal rivers. Its amphidromous life cycle makes routine captive breeding difficult.',
-    caution: 'Although adults inhabit freshwater river reaches, larvae develop in downstream saline conditions. Keep this species under Freshwater for adult aquarium habitat; do not promise a self-sustaining freshwater-only breeding colony. Very small shrimp are vulnerable to predation and require fine cover. ' + legal,
+    caution: 'Although adults inhabit freshwater river reaches, larvae develop in downstream saline conditions. Keep this species under Freshwater for adult aquarium habitat; do not promise a self-sustaining freshwater-only breeding colony. Very small shrimp are vulnerable to predation and require fine cover. ',
     sourceUrl: 'https://www.fws.gov/media/ecological-risk-screening-summary-ninja-shrimp-caridina-serratirostris-uncertain-risk',
     batch: 103, reviewedOn: '2026-12-31', status: 'Research candidate — not verified for stocking advice',
     references: ['https://www.gbif.org/taxon/8VKDZ','https://www.cmar.csiro.au/data/caab/taxon_report.cfm?caab_code=28736012','https://www.fws.gov/sites/default/files/documents/Ecological-Risk-Screening-Summary-Ninja-Shrimp.pdf','https://www.aquagreen.com.au/plant_data/Caridina_serratirostris.html'],
@@ -59,7 +58,6 @@ export const FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_103: CatalogueResearchCandida
       'The species occurs across the Indo-West Pacific, including coastal rivers and lower reaches of streams in Asia and Oceania. CSIRO records it as freshwater habitat.',
       'The US Fish and Wildlife Service describes an amphidromous life cycle: adults occupy freshwater river systems, while larvae move downstream and develop in saline water. This makes captive breeding difficult and means a freshwater-only breeding claim is not supported.',
       'Aquagreen reports it as a very small scavenging omnivore that grazes periphyton and leaf litter and accepts flake foods. Keep with small or no fish because it is vulnerable to predation.',
-      'GBIF’s accessible record reports Least Concern under the older combination; this global assessment is not a South African legal status or import clearance.',
       'Some older sources use broad “freshwater shrimp” labels without explaining the larval stage. Use the explicit amphidromous warning in any future care profile.',
     ]
   }
