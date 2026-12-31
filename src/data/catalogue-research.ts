@@ -3200,6 +3200,50 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATAL
       reviewedOn: '2026-12-31',
       status: 'Research candidate — not verified for stocking advice'
     },
+    {
+      id: 'za-marine-euplica-scripta',
+      commonName: 'Dotted Dove Shell',
+      scientificName: 'Euplica scripta',
+      category: 'Snails and molluscs',
+      subcategory: 'Small scavenging snails',
+      waterTypes: ['Marine'],
+      aliases: [
+        'Euplica versicolor',
+        'Columbella versicolor',
+        'Pyrene versicolor',
+        'Dotted Dove Snail',
+        'Lettered Dove Shell',
+        'Dove Snail'
+      ],
+      summary: 'A very small Indo-Pacific dove snail reported in the marine aquarium trade. Aquarium references describe it as a nocturnal scavenger of detritus and biofilm rather than a dependable algae-control animal.',
+      caution: 'Research-only candidate, not a stocking approval. Its small size and scavenging behaviour do not make it a substitute for suitable feeding or aquarium maintenance. Do not buy it as a guaranteed algae eater or assume it will consume every type of leftover food. Keep only in a mature, stable marine aquarium with suitable natural food and refuges; protect it from fish and invertebrates that eat small snails. Species-specific long-term care, lifespan, breeding success, feeding frequency and minimum aquarium size are not established. South African marine invertebrate home keeping remains NOT CHECKED YET pending written DFFE clarification of MLRA Regulation 55(1).',
+      sourceUrl: 'https://www.marinespecies.org/aphia.php?p=taxdetails&id=511780',
+      batch: 91,
+      aliasesNote: 'The aquarium trade commonly uses Euplica versicolor, but the current WoRMS listing treats Euplica versicolor as a synonym of Euplica scripta (AphiaID 511780). Some older databases reverse the accepted-name relationship; retain Euplica scripta as the accepted name for this record and keep Euplica versicolor searchable.',
+      references: [
+        'https://www.marinespecies.org/aphia.php?p=taxdetails&id=511780',
+        'https://www.cmar.csiro.au/data/caab/taxon_report.cfm?caab_code=24203051',
+        'https://reeflings.com/species/euplica-scripta',
+        'https://www.aquaportail.com/especies/ficha/invertebrado/1243/euplica-versicolor',
+        'https://www.godac.jamstec.go.jp/bismal/e/view/9016820',
+        'https://www.dffe.gov.za/sites/default/files/gazetted_notices/nemba_invasivespecieslist_g43726gon1003.pdf',
+        'https://www.dffe.gov.za/sites/default/files/legislations/mlra_regulations_gnr1111.pdf',
+        'https://www.gov.za/sites/default/files/gcis_document/201705/40875gon476.pdf',
+        'https://cites.org/eng/app/appendices.php'
+      ],
+      researchNotes: [
+        'Current WoRMS search results recognise Euplica scripta (Lamarck, 1822) and list Euplica versicolor (G. B. Sowerby I, 1832) as a synonym. CSIRO CAAB independently records Euplica scripta as accepted and lists Euplica versicolor, Columbella versicolor and Pyrene versicolor among its synonyms. An older BISMAL record reverses the relationship, showing the nomenclatural history is not uniform across databases. For AA, use the current WoRMS accepted name and retain the former trade name as a searchable alias.',
+        'Reeflings describes the Dotted Dove Shell as a small marine gastropod in family Columbellidae and gives an estimated average size of 1.5 cm. AquaPortail reports 1–2 cm. Use approximately 1–2 cm as a provisional size range; no verified maximum adult size was established.',
+        'Aquarium sources describe this species as a detritus/biofilm scavenger and report that it may consume leftover food particles. AquaPortail explicitly cautions that its small size means it should not be expected to make a meaningful contribution to algae control. Do not market it as a dedicated algae-eating cleaner.',
+        'Reeflings reports a mature, stable marine aquarium, hiding/foraging areas in live rock or substrate, and vulnerability to aggressive tankmates that prey on small invertebrates. Its specific minimum-volume and water-parameter figures are single-source husbandry claims and are not adopted as AA requirements.',
+        'No dependable species-specific evidence was found for lifespan, routine captive breeding, precise feeding frequency, feeding portions, or a minimum aquarium footprint. The reported larval development is planktonic; do not present casual home breeding as established.',
+        'Duplicate screen completed before insertion: accepted name Euplica scripta, aliases Euplica versicolor, Columbella versicolor, Pyrene versicolor, Dotted Dove Shell, Dotted Dove Snail, Lettered Dove Shell and Dove Snail were searched in the active catalogue research source. No accepted-name, alias or ID collision was found.',
+        'Pre-add prohibited-list screen: the AA legal-exclusion register, NEMBA 2020 List 10 and the 2016 prohibited marine invertebrate List 11 were checked by accepted name, recorded synonyms and relevant family/order/class names. No exact listing or applicable higher-taxon match was identified. MLRA Regulations Annexure 9 and Marine TOPS Notice 476/2017 were checked by accepted name, aliases and Columbellidae/Gastropoda; no relevant listing was identified. CITES appendices were checked by species name and relevant taxon; no listing was identified in the reviewed appendix material. This is a narrow schedule comparison, not blanket legal clearance.',
+        'The Marine Living Resources Act Regulation 55(1) permit question remains unresolved for marine molluscs. Home keeping/possession is NOT CHECKED YET pending written DFFE clarification for imported, retail-sourced and captive-bred aquarium specimens. Import, collection, domestic trade, provincial movement, municipal requirements and source-country export rules remain separate checks. Do not collect it from the sea or release aquarium livestock into natural waters.'
+      ],
+      reviewedOn: '2026-12-31',
+      status: 'Research candidate — not verified for stocking advice'
+    },
   ).map(candidate => {
   const existingCaution = candidate.caution || '';
   const limpopoNote = /LIMPOPO/i.test(existingCaution)
