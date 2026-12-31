@@ -8,14 +8,14 @@
 |---|---|---|
 | Australian Glass Shrimp | *Paratya australiensis* Kemp, 1917 | Freshwater Australian atyid; typical adult size around 3–4 cm in museum records; algae/biofilm and fine-particle grazer. |
 | Mississippi Grass Shrimp | *Palaemon kadiakensis* (Rathbun, 1902) | Freshwater North American palaemonid; older combination *Palaemonetes kadiakensis* is retained as a search alias. |
-| Ninja Shrimp | *Caridina serratirostris* De Man, 1892 | Freshwater adult habitat in coastal rivers, but amphidromous larval development uses saline downstream conditions. |
+| Ninja Shrimp | *Marosina serratirostris* (De Man, 1892) | Freshwater adult habitat in coastal rivers, but amphidromous larval development uses saline downstream conditions. |
 
 ## Identity and care cautions
 
 - “Ghost shrimp”, “glass shrimp” and “grass shrimp” are ambiguous trade names. Use the accepted scientific identity, not a shop label alone.
 - *Paratya australiensis*: museum evidence describes a small transparent shrimp; aquarium supplier ranges are provisional, not a multi-source consensus.
 - *Palaemon kadiakensis*: WoRMS treats *Palaemonetes kadiakensis* as a superseded combination. Do not create two records.
-- *Caridina serratirostris*: GBIF accepts the species; synonyms include *Marosina serratirostris* and *Caridina celebensis*. Its amphidromous life cycle means no freshwater-only breeding promise.
+- *Marosina serratirostris*: WoRMS and the 2026 systematic revision place the species in *Marosina*; *Caridina serratirostris* is the former combination. GBIF's accessible Catalogue of Life record still shows the older placement. *Marosina celebensis* is a distinct species, not an alias for the Ninja Shrimp. Its amphidromous life cycle means no freshwater-only breeding promise.
 - All three are assigned to Freshwater based on adult habitat. Larval salinity requirements are stated separately and do not create duplicate Brackish entries.
 
 ## Pre-add prohibited-species screen
@@ -33,7 +33,7 @@ CITES status and species-specific international trade documentation have not bee
 - Australian Museum, *Paratya australiensis*: https://australian.museum/learn/animals/crustaceans/freshwater-shrimp/
 - Museums Victoria, *Paratya australiensis*: https://collections.museumsvictoria.com.au/species/8469
 - Aquarium Industries, Australian Glass Shrimp: https://www.aquariumindustries.com.au/product/shrimp-freshwater-glass/
-- GBIF, *Caridina serratirostris*: https://www.gbif.org/taxon/8VKDZ
+- WoRMS, former *Caridina serratirostris* now accepted as *Marosina serratirostris*: https://www.marinespecies.org/aphia.php?p=taxlist&tName=Caridina+serratirostris\n- 2026 systematic revision of the *Caridina serratirostris* species group and genus *Marosina*: https://www.mdpi.com/2073-4441/18/3/387\n- GBIF, older Catalogue of Life placement (shows the conflicting older combination): https://www.gbif.org/taxon/8VKDZ
 - US Fish and Wildlife Service, Ninja Shrimp ecological risk summary: https://www.fws.gov/media/ecological-risk-screening-summary-ninja-shrimp-caridina-serratirostris-uncertain-risk
 - CSIRO CAAB, *Caridina serratirostris*: https://www.cmar.csiro.au/data/caab/taxon_report.cfm?caab_code=28736012
 - DFFE, NEMBA 2020 invasive species lists, List 9: https://www.dffe.gov.za/sites/default/files/legislations/nemba_invasivespecieslist_g43726gon1003.pdf
