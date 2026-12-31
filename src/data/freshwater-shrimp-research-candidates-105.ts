@@ -11,7 +11,7 @@ export const FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_105: CatalogueResearchCandida
     commonName: 'Tiger Shrimp',
     scientificName: 'Caridina mariae Klotz & von Rintelen, 2014',
     category: 'Crustaceans',
-    subcategory: 'Freshwater shrimp',
+    subcategory: 'Caridina shrimp',
     waterTypes: ['Freshwater'],
     aliases: [
       'Orange Eye Red Tiger Shrimp',
