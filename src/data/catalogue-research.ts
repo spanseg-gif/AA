@@ -21,12 +21,12 @@ export type CatalogueResearchCandidate = {
   id: string;
   commonName: string;
   scientificName: string;
-  category: 'Fish' | 'Snails and molluscs' | 'Crustaceans';
+  category: 'Fish' | 'Snails and molluscs' | 'Crustaceans' | 'Anemones' | 'Corals' | 'Other marine invertebrates' | 'Other freshwater invertebrates' | 'Marine plants and algae' | 'Other verified brackish organisms';
   subcategory: string;
   summary?: string;
   caution?: string;
   sourceUrl?: string;
-  batch?: 1 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60 | 61 | 62 | 63 | 64 | 65 | 66 | 67 | 68 | 69 | 70 | 71 | 72 | 73 | 74 | 75 | 76 | 77 | 78 | 79 | 80 | 81 | 83 | 84 | 86 | 87 | 88 | 89 | 90 | 91 | 92 | 93 | 94 | 95 | 96 | 97 | 98 | 99 | 100 | 101 | 102 | 103 | 104 | 105;
+  batch?: 1 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60 | 61 | 62 | 63 | 64 | 65 | 66 | 67 | 68 | 69 | 70 | 71 | 72 | 73 | 74 | 75 | 76 | 77 | 78 | 79 | 80 | 81 | 83 | 84 | 86 | 87 | 88 | 89 | 90 | 91 | 92 | 93 | 94 | 95 | 96 | 97 | 98 | 99 | 100 | 101 | 102 | 103 | 104 | 105 | 106;
   aliases?: string[];
   references?: string[];
   researchNotes?: string[];
@@ -3224,6 +3224,167 @@ const MARINE_MOLLUSC_RESEARCH_CANDIDATES_94: CatalogueResearchCandidate[] = [
   }
 ];
 
+const MARINE_ANEMONE_RESEARCH_CANDIDATES_106: CatalogueResearchCandidate[] = [
+  {
+    id: 'entacmaea-quadricolor', commonName: 'Bubble-tip anemone', scientificName: 'Entacmaea quadricolor',
+    category: 'Anemones', subcategory: 'Clownfish-hosting anemones', waterTypes: ['Marine'],
+    aliases: ['Bubble tip anemone', 'Rose bubble-tip anemone', 'BTA'],
+    summary: 'Indo-Pacific and Red Sea host anemone with a distinctive bulbous-tipped tentacle form; commonly kept with clownfish and capable of splitting in aquariums.',
+    caution: 'More adaptable than many host anemones, but still needs a mature, stable marine aquarium. It can move and sting neighbouring corals; protect pump and overflow intakes. Captive-propagated specimens are generally a safer choice than stressed wild-collected stock.',
+    sourceUrl: 'https://reefbuilders.com/2023/02/08/the-indomitable-red-bubble-tip-anemone/',
+    references: ['Reef Builders — The indomitable Red Bubble Tip Anemone', 'Practical Fishkeeping — Keeping anemones in the reef aquarium', 'Nausicaá — Bubble-tip anemone species profile'],
+    researchNotes: [
+      'Identification and range: Entacmaea quadricolor is an Indo-Pacific and Red Sea sea anemone. The swollen tentacle tips are variable and may be absent in aquarium specimens; do not identify it by bulb tips alone.',
+      'Adult size: Reef aquarium sources report a disc approaching about 30 cm (12 in); allow for further growth and movement rather than planning around the purchase size.',
+      'Placement and water movement: It anchors its foot deep in a rock crevice or protected cavity while extending its oral disc into the light. Provide suitable moderate-to-strong reef lighting and enough circulation without directing a harsh jet at the animal.',
+      'Feeding: It receives much of its energy from symbiotic algae. Offer small marine meaty foods occasionally; avoid oversized meals and remove uneaten food.',
+      'Compatibility and breeding: It is a natural host for several clownfish species, but hosting is not guaranteed. It may reproduce by splitting (binary fission) in aquariums. Keep space between it and corals because it can sting and move.'
+    ],
+    reviewedOn: '2026-12-31', batch: 106,
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Entacmaea_Quadricolor.jpg?width=900',
+    imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Entacmaea_Quadricolor.jpg',
+    imageCredit: 'NOAA — Coral Kingdom Collection', imageLicense: 'Public domain (NOAA)',
+    imageStatus: 'cleared', imageMatchType: 'exact',
+    imageNotes: 'Commons file description identifies Entacmaea quadricolor and credits the NOAA Coral Kingdom Collection; marked public domain.',
+    status: 'Research candidate — not verified for stocking advice'
+  },
+  {
+    id: 'heteractis-crispa', commonName: 'Sebae anemone', scientificName: 'Heteractis crispa',
+    category: 'Anemones', subcategory: 'Clownfish-hosting anemones', waterTypes: ['Marine'],
+    aliases: ['Leathery sea anemone', 'Purple-tip anemone'],
+    summary: 'Indo-West Pacific host anemone that anchors to rock, rubble or a deep sand bed and may associate with several clownfish species.',
+    caution: 'Difficult to establish and often suffers after poor collection or transport. Needs strong lighting, a mature stable marine aquarium and generous space. Its sting can damage corals and small animals.',
+    sourceUrl: 'https://www.saltcorner.com/AquariumLibrary/browsespecies.php?CritterID=2283',
+    references: ['Saltcorner — Heteractis crispa species profile', 'LiveAquaria — Sebae Anemone care profile', 'Practical Fishkeeping — Keeping anemones in the reef aquarium'],
+    researchNotes: [
+      'Identification and range: Heteractis crispa is also called the Leathery Sea Anemone. It occurs across the Indo-West Pacific, from the Red Sea toward the central Pacific.',
+      'Adult size: Specialist aquarium references report an oral disc around 30 cm (12 in), with larger individuals possible. Plan for the mature footprint rather than the small size often sold.',
+      'Placement and substrate: It may attach in a protected rock or rubble crevice or bury its foot in sand. One specialist reference recommends a sand bed around 10 cm deep when it chooses a buried position.',
+      'Lighting and feeding: Provide strong reef lighting and moderate water movement. It is photosynthetic but also takes small marine meaty foods; sources differ on feeding frequency, so use small portions and monitor body condition and water quality.',
+      'Compatibility and breeding: It can host several clownfish species, but compatibility depends on the exact clownfish species and is not guaranteed. Keep it away from corals and vulnerable invertebrates because of its sting and possible movement. Species-specific captive breeding details remain incomplete.'
+    ],
+    reviewedOn: '2026-12-31', batch: 106,
+    imageUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Heteractis_crispa.jpg/960px-Heteractis_crispa.jpg',
+    imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Heteractis_crispa.jpg',
+    imageCredit: 'DR WALLACE', imageLicense: 'CC BY-SA 2.0',
+    imageStatus: 'cleared', imageMatchType: 'exact',
+    imageNotes: 'Commons file page identifies Heteractis crispa; credited to DR WALLACE and licensed CC BY-SA 2.0.',
+    status: 'Research candidate — not verified for stocking advice'
+  },
+  {
+    id: 'macrodactyla-doreensis', commonName: 'Long-tentacle anemone', scientificName: 'Macrodactyla doreensis',
+    category: 'Anemones', subcategory: 'Clownfish-hosting anemones', waterTypes: ['Marine'],
+    aliases: ['Corkscrew anemone', 'Sand anemone', 'Red-base anemone'],
+    summary: 'Indo-Pacific host anemone with widely spaced long tentacles; usually settles with its foot buried in sand or rubble.',
+    caution: 'Requires a mature marine aquarium and a deep, suitable sand or rubble bed. It can grow to about 50 cm (20 in), move while settling and sting nearby animals. Do not assume it will host every clownfish.',
+    sourceUrl: 'https://www.liveaquaria.com/products/long-tentacle-anemone',
+    references: ['LiveAquaria — Long Tentacle Anemone care profile', 'Tropical Fish Hobbyist — Anemones and Clownfishes: 3 Symbiotic Pairs', 'Quality Marine — Macrodactyla doreensis species and care notes'],
+    researchNotes: [
+      'Identification and habitat: Macrodactyla doreensis is also called the Corkscrew or Sand Anemone. It is an Indo-Pacific species with long, spaced tentacles and commonly a red-orange base.',
+      'Adult size: Aquarium references report a possible oral-disc diameter near 50 cm (20 in). It needs a broad footprint and a stable place to anchor.',
+      'Placement and substrate: Provide a deep bed of fine sand or suitable rubble, commonly around 10 cm or more, so the foot can bury securely. Some individuals may attach to a protected rock crevice instead.',
+      'Lighting and flow: Care sources recommend moderate to high lighting and medium or moderate water movement. It needs a mature, stable marine system.',
+      'Feeding and compatibility: It uses photosynthetic symbionts and accepts small marine meaty foods. It naturally hosts particular clownfish, including Clarkii and Pink Skunk clownfish; other aquarium pairings are variable and should not be assumed.'
+    ],
+    reviewedOn: '2026-12-31', batch: 106,
+    imageStatus: 'no_match_found', imageMatchType: 'exact',
+    imageNotes: 'No exact reusable image for Macrodactyla doreensis was confirmed in this image pass. Keep the photo slot open for a species-matched image rather than substitute another anemone.',
+    status: 'Research candidate — not verified for stocking advice'
+  },
+  {
+    id: 'heteractis-magnifica', commonName: 'Magnificent sea anemone', scientificName: 'Heteractis magnifica',
+    category: 'Anemones', subcategory: 'Clownfish-hosting anemones', waterTypes: ['Marine'],
+    aliases: ['Ritteri anemone', 'Magnificent anemone', 'Purple-base anemone'],
+    summary: 'Large Indo-West Pacific host anemone from shallow reefs and lagoons, where it anchors to exposed rock in strong water movement.',
+    caution: 'Expert-only. It needs intense lighting, strong flow and very stable marine conditions, and can grow extremely large. It is not a suitable first anemone or a casual addition to a mixed reef.',
+    sourceUrl: 'https://www.liveaquaria.com/products/ritteri-anemone-expert-only',
+    references: ['LiveAquaria — Ritteri / Magnificent Anemone care profile', 'Saltcorner — Heteractis magnifica species profile', 'OATA — Tropical Marine Invertebrates: How to care for anemones'],
+    researchNotes: [
+      'Identification and range: Heteractis magnifica is also known as the Ritteri Anemone. It occurs across the Indo-West Pacific, including the Red Sea and Pacific island reefs.',
+      'Adult size: Saltcorner records a possible diameter around 90 cm (36 in) in the wild. Aquarium specimens may remain smaller, but a very large adult footprint must be planned for.',
+      'Placement and lighting: It usually attaches its foot to exposed rock in open water, often high on the reef. It needs intense lighting and strong water movement; weak light or poor flow can lead to persistent expansion, movement or decline.',
+      'Feeding: It is photosynthetic and also captures animal prey. Offer suitable marine meaty foods in controlled portions; avoid using heavy feeding as a substitute for adequate light.',
+      'Compatibility: It naturally hosts many clownfish species but has a powerful sting and can injure nearby corals and animals. LiveAquaria classifies it as expert-only; it is not recommended for a new marine keeper.'
+    ],
+    reviewedOn: '2026-12-31', batch: 106,
+    imageUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Heteractis_magnifica%2C_Amphiprion_nigripes.jpg/960px-Heteractis_magnifica%2C_Amphiprion_nigripes.jpg',
+    imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Heteractis_magnifica,_Amphiprion_nigripes.jpg',
+    imageCredit: 'Neville Wootton', imageLicense: 'CC BY 2.0',
+    imageStatus: 'cleared', imageMatchType: 'exact',
+    imageNotes: 'Commons file page identifies Heteractis magnifica with Amphiprion nigripes; credited to Neville Wootton and licensed CC BY 2.0.',
+    status: 'Research candidate — not verified for stocking advice'
+  },
+  {
+    id: 'stichodactyla-haddoni', commonName: 'Saddle carpet anemone', scientificName: 'Stichodactyla haddoni',
+    category: 'Anemones', subcategory: 'Clownfish-hosting anemones', waterTypes: ['Marine'],
+    aliases: ['Haddon’s carpet anemone', 'Haddon’s sea anemone'],
+    summary: 'Large Indo-Pacific carpet anemone associated with sandy reef habitats and several clownfish species.',
+    caution: 'Large and strongly stinging; it can capture fish, crabs and other invertebrates. Needs a suitable sand bed and substantial clear space. Do not assume a clownfish or small tankmate is safe simply because the anemone is a host species.',
+    sourceUrl: 'https://aquarium.org/animals/carpet-anemone/',
+    references: ['Oregon Coast Aquarium — Carpet Anemone species profile', 'Tropical Fish Hobbyist — Carpet Anemone Care', 'National University of Singapore — Prey capture by Stichodactyla haddoni'],
+    researchNotes: [
+      'Identification and habitat: Stichodactyla haddoni is commonly called Haddon’s Carpet Anemone. It lives mainly on soft sand in Indo-Pacific reef habitats, with its column buried and oral disc spread over the substrate.',
+      'Adult size: Oregon Coast Aquarium reports a usual diameter around 50 cm, with some individuals reaching about 95 cm. This is a large animal and needs a dedicated footprint.',
+      'Placement: Provide a broad, stable sand area so the column and foot can bury. Do not force the foot onto rock if the animal is adapted to a sandy position.',
+      'Feeding and predation: It gains energy from symbiotic algae and captures small invertebrates and juvenile fish. A published observation records it consuming a hermit crab; treat small fish and invertebrates as potential prey.',
+      'Compatibility and breeding: It associates with some clownfish, including Saddleback and Clarkii clownfish, but its sting and predatory feeding still pose a risk to tankmates. Oregon Coast Aquarium records broadcast spawning.'
+    ],
+    reviewedOn: '2026-12-31', batch: 106,
+    imageUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Stichodactyla_haddoni_01_by_Line1.JPG/960px-Stichodactyla_haddoni_01_by_Line1.JPG',
+    imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Stichodactyla_haddoni_01_by_Line1.JPG',
+    imageCredit: 'Liné1', imageLicense: 'CC BY-SA 3.0',
+    imageStatus: 'cleared', imageMatchType: 'exact',
+    imageNotes: 'Commons file page identifies Stichodactyla haddoni in the Aquarium de La Rochelle; credited to Liné1 and licensed CC BY-SA 3.0.',
+    status: 'Research candidate — not verified for stocking advice'
+  },
+  {
+    id: 'stichodactyla-gigantea', commonName: 'Giant carpet anemone', scientificName: 'Stichodactyla gigantea',
+    category: 'Anemones', subcategory: 'Clownfish-hosting anemones', waterTypes: ['Marine'],
+    aliases: ['Gigantea carpet anemone'],
+    summary: 'Very large Indo-Pacific carpet anemone associated with shallow reef habitats and some clownfish species.',
+    caution: 'Demanding and unsuitable for small or immature aquariums. Practical Fishkeeping gives a minimum of about 500 L and a deep sand bed; it can capture fish and invertebrates, including clownfish, so plan the tank around the anemone rather than assuming it is harmless to its hosts.',
+    sourceUrl: 'https://www.practicalfishkeeping.co.uk/features/keeping-anemones-in-the-reef-aquarium/',
+    references: ['Practical Fishkeeping — Keeping anemones in the reef aquarium', 'Tropical Fish Hobbyist — Carpet Anemone Care', 'Wikimedia Commons — Stichodactyla gigantea, Koh Phangan'],
+    researchNotes: [
+      'Identification and habitat: Stichodactyla gigantea is one of the carpet anemones. It has a broad oral disc covered in short tentacles and is found on Indo-Pacific reefs.',
+      'Adult size and aquarium footprint: It can grow beyond 1 m in diameter. Practical Fishkeeping recommends a minimum aquarium volume around 500 L and a sand bed at least 10 cm deep for a suitable burrowing position.',
+      'Lighting and flow: It requires strong reef lighting and suitable, well-distributed water movement. It should only be considered for a mature, stable marine system.',
+      'Feeding and predation: It is photosynthetic but also captures animal prey. It can consume a wide range of fish and invertebrates; even clownfish are not automatically safe.',
+      'Compatibility: It can host some clownfish and other symbionts, but the tank must be designed around its size and predatory risk. Keep it away from vulnerable fish and invertebrates.'
+    ],
+    reviewedOn: '2026-12-31', batch: 106,
+    imageUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Stichodactyla_gigantea%2C_Koh_Phangan.jpg/960px-Stichodactyla_gigantea%2C_Koh_Phangan.jpg',
+    imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Stichodactyla_gigantea,_Koh_Phangan.jpg',
+    imageCredit: 'Chalokum Diving', imageLicense: 'CC BY 3.0',
+    imageStatus: 'cleared', imageMatchType: 'exact',
+    imageNotes: 'Commons file page identifies Stichodactyla gigantea at Koh Phangan; credited to Chalokum Diving and licensed CC BY 3.0.',
+    status: 'Research candidate — not verified for stocking advice'
+  },
+  {
+    id: 'phymanthus-crucifer', commonName: 'Rock flower anemone', scientificName: 'Phymanthus crucifer',
+    category: 'Anemones', subcategory: 'Other sea anemones', waterTypes: ['Marine'],
+    aliases: ['Rock anemone', 'Beaded anemone', 'Red beaded anemone', 'Speckled anemone'],
+    summary: 'Caribbean sea anemone with a patterned oral disc and beaded tentacles; generally does not form a natural clownfish-host relationship.',
+    caution: 'Hardier than many host anemones, but it still needs a stable marine aquarium and space from neighbouring corals. It can sting and may move before settling. Do not buy it expecting it to host clownfish.',
+    sourceUrl: 'https://reefbuilders.com/2020/03/04/the-flower-anemone-a-hardy-caribbean-beauty/',
+    references: ['Reef Builders — The Flower Anemone: A Hardy Caribbean Beauty', 'Saltcorner — Phymanthus crucifer species profile', 'University of the West Indies — Phymanthus crucifer ecology guide'],
+    researchNotes: [
+      'Identification and range: Phymanthus crucifer is also called the Rock Flower, Beaded or Red Beaded Anemone. It is native to the western Atlantic, Gulf of Mexico and Caribbean.',
+      'Placement: It often buries its foot in sand or attaches to a rock at the sand boundary. It usually moves less than large host anemones once settled, but movement is still possible.',
+      'Lighting and flow: It tolerates a wider range of light than many host anemones; moderate lighting and gentle-to-moderate flow are a practical starting point. Maintain stable marine water rather than treating it as a low-maintenance ornament.',
+      'Feeding: It is photosynthetic and carnivorous. Offer small marine meaty foods such as mysis or chopped seafood once or twice a week, and remove uneaten food.',
+      'Compatibility and breeding: It is not a natural clownfish host, although occasional aquarium pairings are reported. It can sting neighbouring corals. Saltcorner records spawning in aquaria, but a reliable home-breeding protocol is not established.'
+    ],
+    reviewedOn: '2026-12-31', batch: 106,
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Rock_Flower_Anemone.jpg?width=900',
+    imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Rock_Flower_Anemone.jpg',
+    imageCredit: 'RevolverOcelot', imageLicense: 'CC BY-SA 3.0',
+    imageStatus: 'cleared', imageMatchType: 'exact',
+    imageNotes: 'Commons file page identifies a Rock Flower Anemone (Phymanthus crucifer) photographed in an aquarium; the photographer permits reuse and the file is CC BY-SA 3.0.',
+    status: 'Research candidate — not verified for stocking advice'
+  }
+];
+
 export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATALOGUE_RESEARCH_CANDIDATES_BASE.map<CatalogueResearchCandidate>(candidate => ({
   ...candidate,
   ...(CATALOGUE_DETAILED_PROFILES[candidate.id] || {}),
@@ -4037,6 +4198,7 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATAL
   },
 
   ).map(candidate => {
+  if (['Anemones', 'Corals', 'Other marine invertebrates', 'Other freshwater invertebrates', 'Marine plants and algae', 'Other verified brackish organisms'].includes(candidate.category)) return candidate;
   const existingCaution = candidate.caution || '';
   if (['za-marine-nassarius-margaritifer', 'za-marine-lithopoma-phoebium', 'za-marine-babylonia-formosae'].includes(candidate.id)) return candidate;
   const limpopoNote = /LIMPOPO/i.test(existingCaution)
@@ -4087,4 +4249,4 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATAL
     return { ...candidate, caution: [existingCaution, citesInvertebrateNote, limpopoNote, freeStateNote, ekurhuleniMunicipalNote, easternWesternCapeInvertebrateNote, kwaZuluNatalInvertebrateNote, mpumalangaInvertebrateNote, gautengNorthWestInvertebrateNote, northernCapeInvertebrateNote, marineInvertebratePermitNote].filter(Boolean).join(' ') };
   }
   return candidate;
-}).filter(candidate => candidate.id !== 'cambarellus-diminutus').concat(FRESHWATER_FISH_RESEARCH_CANDIDATES_84, FRESHWATER_FISH_RESEARCH_CANDIDATES_90, FRESHWATER_FISH_RESEARCH_CANDIDATES_91, FRESHWATER_FISH_RESEARCH_CANDIDATES_92, FRESHWATER_FISH_RESEARCH_CANDIDATES_93, FRESHWATER_FISH_RESEARCH_CANDIDATES_95, FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_97, FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_101, FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_102, FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_103, FRESHWATER_MOLLUSC_RESEARCH_CANDIDATES_104, FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_105, ...MARINE_MOLLUSC_RESEARCH_CANDIDATES_94) as CatalogueResearchCandidate[];
+}).filter(candidate => candidate.id !== 'cambarellus-diminutus').concat(FRESHWATER_FISH_RESEARCH_CANDIDATES_84, FRESHWATER_FISH_RESEARCH_CANDIDATES_90, FRESHWATER_FISH_RESEARCH_CANDIDATES_91, FRESHWATER_FISH_RESEARCH_CANDIDATES_92, FRESHWATER_FISH_RESEARCH_CANDIDATES_93, FRESHWATER_FISH_RESEARCH_CANDIDATES_95, FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_97, FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_101, FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_102, FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_103, FRESHWATER_MOLLUSC_RESEARCH_CANDIDATES_104, FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_105, ...MARINE_MOLLUSC_RESEARCH_CANDIDATES_94, ...MARINE_ANEMONE_RESEARCH_CANDIDATES_106) as CatalogueResearchCandidate[];
