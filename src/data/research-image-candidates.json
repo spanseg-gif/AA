@@ -4252,5 +4252,29 @@
     "imageStatus": "needs_review",
     "imageReviewedAt": "2026-12-31",
     "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Marosina serratirostris. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "julidochromis-transcriptus": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/13/Julidochromis_transcriptus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Julidochromis_transcriptus.jpg",
+    "imageCredit": "Przemysław Malkowski",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageStatus": "needs_review",
+    "imageMatchType": "exact",
+    "imageTargetId": "julidochromis-transcriptus",
+    "imageTargetScientificName": "Julidochromis transcriptus",
+    "imageReviewedAt": "2026-12-31",
+    "imageNotes": "Scientific-name match found through an individual Wikimedia Commons file search. Licence metadata was present; human visual identity review is still required."
+  },
+  "petitella-bleheri": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Brilliant_rummy_nose_-_Petitella_bleheri.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Brilliant_rummy_nose_-_Petitella_bleheri.jpg",
+    "imageCredit": "User:Lerdsuwa",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageStatus": "needs_review",
+    "imageMatchType": "exact",
+    "imageTargetId": "petitella-bleheri",
+    "imageTargetScientificName": "Petitella bleheri",
+    "imageReviewedAt": "2026-12-31",
+    "imageNotes": "Scientific-name match found through an individual Wikimedia Commons file search. Licence metadata was present; human visual identity review is still required."
   }
 }
