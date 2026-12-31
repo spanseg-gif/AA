@@ -56,7 +56,7 @@ export const FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_102: CatalogueResearchCandida
       'Lake temperatures in the Malili system are reported around 27–31°C. This is habitat context, not a complete aquarium care range; do not publish an invented pH, GH, KH or tank-size recommendation.',
       'Practical Fishkeeping describes variable deep-red, orange and yellow cross-stripe/dot colouration and notes its hard-substrate/wood-dwelling habits.',
       'Some trade references use Yellow-cheek or Goldflake for this species. Keep those as aliases only where the source explicitly identifies C. spinata; do not treat colour as definitive specimen identification.',
-      'Captive breeding, current conservation category and South African captive-bred provenance were not confirmed in this review; keep legal and conservation status fields blank pending verification.'
+      'Captive breeding, current conservation category and South African captive-bred provenance were not confirmed in this review; do not imply captive-bred availability.'
     ]
   },
   {
