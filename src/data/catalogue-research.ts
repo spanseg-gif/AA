@@ -32,6 +32,7 @@ export type CatalogueResearchCandidate = {
   researchNotes?: string[];
   reviewedOn?: string;
   waterTypes?: ('Freshwater' | 'Brackish' | 'Marine')[];
+  primaryWaterType?: 'Freshwater' | 'Brackish' | 'Marine';
   imageUrl?: string;
   imageSourceUrl?: string;
   imageCredit?: string;
