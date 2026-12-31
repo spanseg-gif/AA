@@ -3647,10 +3647,10 @@
     "imageCredit": "H. Zell",
     "imageLicense": "CC BY-SA 3.0",
     "imageStatus": "needs_review",
-    "imageMatchType": "lookalike",
+    "imageMatchType": "exact",
     "imageTargetId": "za-marine-turbo-coronatus",
-    "imageTargetScientificName": "Turbo coronatus",
+    "imageTargetScientificName": "Turbo coronatus (accepted name: Lunella coronata)",
     "imageReviewedAt": "2026-12-31",
-    "imageNotes": "Provisional common-name or alias match. Treat as a lookalike candidate only and confirm the species visually before use."
+    "imageNotes": "Exact species match. Wikimedia Commons identifies the pictured shell as Lunella coronata (Gmelin, 1791), the accepted name for Turbo coronatus. Shell-only image; review suitability for the catalogue display."
   }
 }
