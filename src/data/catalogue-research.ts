@@ -3124,6 +3124,41 @@ const MARINE_MOLLUSC_RESEARCH_CANDIDATES_94: CatalogueResearchCandidate[] = [
     reviewedOn: '2026-12-31',
     status: 'Research candidate — not verified for stocking advice'
   },
+  {
+    id: 'za-marine-nassarius-margaritifer',
+    commonName: 'Margarite Nassarius',
+    scientificName: 'Nassarius margaritifer',
+    category: 'Snails and molluscs',
+    subcategory: 'Sand and detritus snails',
+    waterTypes: ['Marine'],
+    aliases: ['Pearl Nassarius', 'Margarite Nassa', 'Margarite Nassa Mud Snail', 'Nassarius margaritiferus', 'Nassarius (Zeuxis) margaritifer', 'Nassarius (Zeuxis) margaritiferus', 'Nassarius margaritifera', 'Nassa costellifera', 'Nassa quoyii', 'Buccinum margaritiferum', 'Zeuxis margaritifer'],
+    summary: 'A small Indo-Pacific marine snail that buries itself in sand and emerges to scavenge leftover meaty food and organic matter.',
+    caution: 'Research-only candidate, not a stocking approval. This is a scavenger, not an algae eater. Provide suitable sand for burrowing and offer controlled portions of marine meaty foods when natural leftovers are insufficient; remove uneaten food. Published shell records range about 20–35 mm, so allow for an adult around 3.5 cm. A specialist aquarium profile gives 23–28°C, but a multi-source consensus for temperature and other water parameters has not been established. Do not adopt the single-source 30 L minimum as a universal tank rule. Exact-species South African shop availability has not been verified; local Nassarius listings are not identified to species.',
+    sourceUrl: 'https://www.marinespecies.org/aphia.php?p=taxlist&tName=Nassarius+margaritifer',
+    batch: 95,
+    references: [
+      'https://www.marinespecies.org/aphia.php?p=taxlist&tName=Nassarius+margaritifer',
+      'https://www.godac.jamstec.go.jp/bismal/e/view/9051622',
+      'https://www.reeflex.net/tiere/3932_Nassarius_margaritifer.htm',
+      'https://www.reefcleaners.org/nassarius-margaritifer',
+      'https://www.sealifebase.org/summary/SpeciesSummary.php?id=91947&lang=English',
+      'https://conchology.be/?family=NASSARIIDAE+NASSARIINAE&fullspecies=Nassarius+%28Zeuxis%29++margaritifer&shellID=3313&t=263',
+      'https://thecoralbar.co.za/',
+      'https://www.heldereef.co.za/marine-shrimp-snails/'
+    ],
+    researchNotes: [
+      'Taxonomy: current WoRMS results accept Nassarius margaritifer (Dunker, 1847). WoRMS also maps Nassarius (Zeuxis) margaritiferus, N. (Zeuxis) margaritifer, N. margaritifera and Nassa costellifera to the accepted N. margaritifer. BISMAL displays N. margaritiferus as accepted and treats N. margaritifer as a synonym; its record was last modified in 2018. The newer WoRMS treatment is used as the working accepted name, with N. margaritiferus retained as a searchable synonym rather than a second record.',
+      'Range and adult size: Hardy’s Internet Guide records the species from KwaZulu-Natal through East Africa to the Philippines and gives a 20–35 mm shell-size range. Conchology specimen records include Mozambique and multiple Indo-Pacific localities, with many specimens around 22–27 mm. Use about 3.5 cm as a cautious upper planning figure, not a universal measured maximum.',
+      'Habitat and feeding: aquarium references describe a sand-burrowing substrate dweller that emerges when it detects food. Reef Cleaners identifies detritus and leftover fish food as its foods and notes that the larger species is suited to larger meaty food pieces than the smaller N. vibex. It is a scavenger, not an algae grazer; do not market it as an algae-control snail or as a replacement for aquarium maintenance.',
+      'Aquarium conditions: Reeflex gives 23–28°C and a 30 L aquarium suggestion. These are specialist secondary-source figures, not a multi-source consensus or a validated universal minimum. No dependable species-specific pH, GH, KH, TDS, salinity tolerance limits, feeding frequency, portion size or lifespan were established in this review.',
+      'Behaviour and compatibility: the species buries in available sand and emerges to feed. A precise group requirement is not established. General Nassarius compatibility claims should not be treated as guarantees for every fish, hermit crab or predatory invertebrate; assess actual tankmates and adult size.',
+      'Breeding: SeaLifeBase classifies the species as a non-broadcast spawner. Reeflex reports captive breeding and offspring in trade, but detailed species-specific egg placement, development time, larval/juvenile rearing, first foods and reliable home-breeding instructions were not established. Do not invent an incubation or feeding schedule.',
+      'Trade availability: Reeflex and Reef Cleaners list the exact species, although Reef Cleaners currently shows no stock and describes availability as irregular. South African shops list generic Nassarius snails, but the retrieved local listings do not identify them as N. margaritifer; exact local availability remains unverified and must not be inferred from a genus-level trade label.',
+      'Duplicate check: the current AA catalogue and catalogue-research source were searched for Nassarius margaritifer, N. margaritiferus and the recorded aliases. No existing species record or alias collision was found. Existing Nassarius arcularia remains a separate species.'
+    ],
+    reviewedOn: '2026-12-31',
+    status: 'Research candidate — not verified for stocking advice'
+  }
 ];
 
 export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATALOGUE_RESEARCH_CANDIDATES_BASE.map<CatalogueResearchCandidate>(candidate => ({
@@ -3940,6 +3975,7 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATAL
 
   ).map(candidate => {
   const existingCaution = candidate.caution || '';
+  if (candidate.id === 'za-marine-nassarius-margaritifer') return candidate;
   const limpopoNote = /LIMPOPO/i.test(existingCaution)
     ? ''
     : 'LIMPOPO — Section 57 applies to live aquatic biota, including fish, invertebrates and aquatic plants. Importing, conveying within the Province, buying, selling, donating or receiving as a gift requires a permit unless the exact species is on the MEC Gazette species list under section 57(1)(c); that list has not been located, so transaction and movement status is NOT YET CHECKED. Section 102 annual Gazette notices concern person-specific exemptions and are separate from the species list. Simple home possession is not listed in section 57(1)(c). Section 61 requires permits for the Schedule 10 invertebrates (baboon spiders) and for other invertebrates only for entomology, commercial or collection purposes; this aquarium candidate is not a Schedule 10 spider. Home keeping: NOT CHECKED YET pending the MEC aquatic-biota exemption list and species-specific confirmation. Schedule 9 aquatic growths have separate possession and cultivation controls. Releasing into an aquatic system requires a permit except for return to the same system where caught. Managed breeding or production may need an aquaculture permit.';
