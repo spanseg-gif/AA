@@ -1023,7 +1023,7 @@ function App() {
                                           8: [['Community suitability — ' + profile.communitySuitability.verdict, profile.communitySuitability.reason]],
                                           9: [['Breeding and reproduction', profile.breeding]],
                                           10: categoryNumber === 10 && legacyHealthText ? [['Health, handling and husbandry cautions', legacyHealthText]] : [],
-                                          11: [['Can I keep it at home?', getHomeKeepingLegalSummary(profile.southAfricaLegal || (record.waterTypes.includes('Marine') ? 'Regulation 24(1)(a)' : undefined))]],
+                                          11: [['Can I keep it at home?', getHomeKeepingLegalSummary(record.waterTypes.some(water => /marine/i.test(water)) ? 'HOME KEEPING: NEED A PERMIT — Regulation 24(1)(a)' : profile.southAfricaLegal)]],
                                           12: []
                                         };
                                         const researchCategoryForLabel = (rawLabel: string, fallbackSection: string) => {
