@@ -116,26 +116,31 @@ export const MARINE_FISH_RESEARCH_BATCH_02_ENRICHMENT: Record<string, Partial<Fi
     ]
   },
   'neocirrhites-armatus': {
-    adultSizeAndFootprint: 'Coralife reports about 10 cm and a 30 US gallon minimum recommendation. Provide rockwork and elevated perches; secure a tight-fitting lid.',
-    originAndHabitat: 'Western Pacific reef fronts, commonly among branching corals and rocky promontories.',
-    waterAndStability: 'Coralife reports 74–80°F (about 23–27°C), specific gravity 1.020–1.025 and pH 8.0–8.4. Maintain good circulation and stable marine water.',
-    socialBehaviour: 'A perch-and-ambush fish that defends a preferred den or lookout. May harass small gobies and blennies and can prey on small ornamental shrimp and other invertebrates.',
-    dietAndHealth: 'Carnivore. Offer varied marine meaty foods, including mysis and appropriately sized crustacean foods. New arrivals may need encouragement to accept prepared foods.',
+    adultSizeAndFootprint: 'Adults reach about 9–10 cm. Coralife recommends at least 30 US gallons (about 114 L); this is a published starting recommendation, not a guarantee that every community layout is suitable. Provide stable rockwork with several perches, ledges and hiding places. A tight-fitting lid is essential because hawkfish can jump.',
+    originAndHabitat: 'Western Pacific, including coral-rich reef fronts and surge-swept shallow reefs. It commonly perches among branching corals and rocky outcrops, using its pectoral fins to brace itself while watching for prey.',
+    waterAndStability: 'Coralife gives 23–27°C, specific gravity 1.020–1.025, pH 8.0–8.4 and 8–12 dKH. Maintain stable, well-filtered, oxygenated marine water and keep ammonia and nitrite at zero.',
+    socialBehaviour: 'A perch-oriented predator that defends a preferred home area. It is often peaceful toward fish that occupy different areas, but may harass similarly shaped or bottom-dwelling gobies and blennies. Avoid small ornamental shrimp and other small mobile crustaceans; provide a lid to prevent escape.',
+    dietAndHealth: 'Carnivorous. Offer varied marine meaty foods such as mysis, krill, chopped crustacean or mollusc flesh and suitable frozen preparations once or twice daily. New arrivals may need encouragement to accept prepared foods; confirm feeding before purchase and remove leftovers. It may accept pellets or flakes after acclimation, but do not rely on them as the only food.',
+    communitySuitability: { verdict: 'Conditional' as const, reason: 'Can suit a mature reef or fish-only aquarium with robust tankmates, but small shrimp and crabs may be eaten, and small bottom-dwelling fish may be harassed. It needs secure rock perches and a tight lid.' },
     sources: [
-      { label: 'Coralife Flame Hawkfish care guide', url: 'https://www.coralifeproducts.com/care-guides/flame-hawkfish' },
-      { label: 'Saltcorner Flame Hawkfish profile', url: 'https://www.saltcorner.com/AquariumLibrary/browsespecies.php?CritterID=1338&filter=0' }
+      { label: 'Coralife — Flame Hawkfish care guide and water parameters', url: 'https://www.coralifeproducts.com/care-guides/flame-hawkfish' },
+      { label: 'Saltcorner — Flame Hawkfish natural range and habitat', url: 'https://www.saltcorner.com/AquariumLibrary/browsespecies.php?CritterID=1338&filter=0' },
+      { label: 'AquariumDomain — Flame Hawkfish feeding and compatibility', url: 'https://www.aquariumdomain.com/SpeciesProfiles/MarineFish/FlameHawkfish.shtml' },
+      { label: 'Reef Builders — Flame Hawkfish behaviour and feeding', url: 'https://reefbuilders.com/2015/01/14/the-flame-hawkfish-a-vision-in-red/' }
     ]
   },
   'canthigaster-valentini': {
-    adultSizeAndFootprint: 'Reported at about 11 cm. Saltcorner lists a 50 US gallon minimum recommendation; provide open swimming space and mature rockwork with browsing crevices.',
-    originAndHabitat: 'Indo-West Pacific, including the Red Sea to Durban and east across the Pacific. Occurs around coral heads, rocky lagoons and reef slopes.',
-    waterAndStability: 'Saltcorner reports 21–27°C, specific gravity 1.020–1.026 and pH 8.0–8.5. Maintain stable marine conditions.',
-    socialBehaviour: 'Generally best kept singly unless a compatible pair is established. Slow-moving and can be outcompeted or harassed by aggressive tankmates.',
-    dietAndHealth: 'Omnivore that eats benthic invertebrates and some algae. Offer varied marine foods including mollusc and crustacean foods plus suitable vegetable matter; Saltcorner recommends at least three small daily feedings. It may eat ornamental shrimp, crabs, snails and tubeworms and may nip corals.',
-    communitySuitability: { verdict: 'Conditional' as const, reason: 'Not suitable for an invertebrate-focused reef aquarium. Avoid small ornamental crustaceans and delicate invertebrates.' },
+    adultSizeAndFootprint: 'Adults reach about 10–11 cm. Aquarium minimum recommendations vary from 30 US gallons (about 114 L) to 55 gallons (about 208 L). Because it is an active forager with a strong beak and may nip tankmates or invertebrates, use the larger figure as a cautious planning target for a mixed aquarium rather than treating the smaller published figure as universally suitable.',
+    originAndHabitat: 'Indo-West Pacific, from the Red Sea and East Africa to the western and central Pacific. Found around coral heads, rocky lagoons and seaward reefs, where it browses benthic invertebrates and some algae.',
+    waterAndStability: 'Aquarium sources overlap at 22–26°C, specific gravity 1.020–1.025, pH 8.1–8.4 and alkalinity 8–12 dKH. Maintain stable salinity, good oxygenation and strong biological filtration; keep ammonia and nitrite at zero.',
+    socialBehaviour: 'Usually best kept as a single specimen. It may be peaceful toward many fish but can be intolerant of other Valentini puffers and other sharpnose puffers, especially in restricted space. It may inflate when frightened; never deliberately startle it or handle it roughly. Use a submerged container rather than a net when transferring it where possible.',
+    dietAndHealth: 'Omnivorous benthic feeder. Provide a varied diet including mysis, krill, chopped clam, mussel, cockle, prawn and suitable marine pellets or algae-based foods. Include appropriate hard-shelled foods regularly to help wear down its continuously growing beak-like teeth. Do not let it rely only on soft foods. Remove uneaten food and monitor teeth and feeding condition.',
+    communitySuitability: { verdict: 'Conditional' as const, reason: 'Best treated as fish-only or reef-with-caution. It may nip corals, tube worms, clams, snails, shrimp, crabs and other invertebrates. It should not be kept with other Valentini puffers in an ordinary home aquarium. Puffer flesh can be toxic if eaten.' },
     sources: [
-      { label: 'Saltcorner Valentini Sharpnose Puffer profile', url: 'https://www.saltcorner.com/AquariumLibrary/browsespecies.php?CritterID=1492' },
-      { label: 'Nick’s Aquarium species information', url: 'https://nicksaquariumoceanariumterrarium.com.au/products/valentini-pufferfish-canthigaster-valentini' }
+      { label: 'Saltcorner — Valentini Sharpnose Puffer natural range and diet', url: 'https://mobile.saltcorner.com/AquariumLibrary/browsespecies.php?CritterID=1492&filter=0' },
+      { label: 'LiveAquaria — Saddle Valentini Puffer diet, water values and handling', url: 'https://www.liveaquaria.com/products/saddle-valentini-puffer-1' },
+      { label: 'Aquagroup — Valentini Puffer hard-food needs and reef cautions', url: 'https://aquagroup.co.uk/products/puffer-valentini' },
+      { label: 'Aquatics Unlimited — Valentini Puffer solitary housing and handling', url: 'https://aquaticsunlimited.com/product/puffer-valentini-canthigaster-valentini/' }
     ]
   },
   'zebrasoma-xanthurum': {
@@ -174,17 +179,17 @@ export const MARINE_FISH_RESEARCH_BATCH_02_ENRICHMENT: Record<string, Partial<Fi
     ]
   },
   'halichoeres-chrysus': {
-    adultSizeAndFootprint: 'Reported at about 12–13 cm. Quality Marine and LiveAquaria recommend around 50 US gallons or larger; provide a secure lid and a suitable sand bed.',
-    originAndHabitat: 'Indo-Pacific reef rubble slopes and sandy reef edges. Sleeps and hides by burying itself in sand.',
-    waterAndStability: 'Quality Marine reports 22–26°C, specific gravity 1.020–1.025, pH 8.1–8.4 and alkalinity 8–12 dKH. Maintain stable marine conditions.',
-    flowOxygenSubstrate: 'Provide a soft, fine sand bed deep enough for the fish to bury itself, plus live rock and open swimming space. A tight-fitting lid is essential because wrasses can jump.',
-    socialBehaviour: 'Sex changes from juvenile/female to male. A harem may work when introduced together, but individuals can become territorial, especially when added separately.',
-    dietAndHealth: 'Carnivore. Offer small, varied meaty foods such as mysis, brine shrimp, calanus and other marine invertebrate foods in multiple small meals. It may eat small shrimp, snails, worms and other mobile invertebrates.',
-    communitySuitability: { verdict: 'Conditional' as const, reason: 'Generally compatible with many peaceful marine fish, but it needs a sand bed and secure lid and may consume small ornamental invertebrates.' },
+    adultSizeAndFootprint: 'Adults reach about 12–13 cm. Quality Marine and LiveAquaria both list 50 US gallons (about 189 L) as a minimum recommendation. Provide a mature aquarium with open swimming space, rockwork for foraging and a soft fine-sand bed deep enough for the fish to bury itself completely.',
+    originAndHabitat: 'Indo-West Pacific, including the eastern Indian Ocean and western Pacific. It inhabits reef slopes and rubble areas where it hunts small benthic invertebrates.',
+    waterAndStability: 'Quality Marine and LiveAquaria overlap at 22–26°C, specific gravity 1.020–1.025, pH 8.1–8.4 and alkalinity 8–12 dKH. Maintain stable marine conditions and good filtration. A clean, fine sand bed is a key habitat requirement, not merely decoration.',
+    socialBehaviour: 'A wrasse that sleeps and hides by burying in sand; it may disappear overnight or when frightened. It can jump, so use a secure lid. A male with females may coexist in a spacious aquarium when introduced together, but separately introduced individuals may become territorial. It is not a true Coris wrasse despite the common trade name Yellow Coris Wrasse.',
+    dietAndHealth: 'Carnivorous forager. Offer varied meaty marine foods such as mysis, enriched brine shrimp, small pieces of seafood and suitable marine pellets or flakes. It naturally hunts small worms, snails and crustaceans; it may eat fireworms and pyramidellid snails but can also consume fan worms, ornamental shrimp and other desirable invertebrates. Feed regularly and ensure it has settled into the sand bed safely.',
+    communitySuitability: { verdict: 'Conditional' as const, reason: 'Generally compatible with many peaceful reef fish and corals, but its natural foraging can put small shrimp, snails, fan worms and other mobile invertebrates at risk. A fine sand bed and secure lid are essential.' },
     sources: [
-      { label: 'Quality Marine Yellow Chrysus Wrasse care', url: 'https://www.qualitymarine.com/quality-marine/fish/wrasses/halichoeres/yellow-chrysus-33599/' },
-      { label: 'Saltcorner Halichoeres chrysus profile', url: 'https://m.saltcorner.com/AquariumLibrary/browsespecies.php?CritterID=1872&filter=0' },
-      { label: 'Blue Zoo Yellow Coris Wrasse profile', url: 'https://www.bluezooaquatics.com/products/000889/yellow-coris-wrasse' }
+      { label: 'Quality Marine — Yellow Chrysus Wrasse care, social behaviour and water values', url: 'https://www.qualitymarine.com/quality-marine/fish/wrasses/halichoeres/yellow-chrysus-33599/' },
+      { label: 'LiveAquaria — Yellow Wrasse care and aquarium guidance', url: 'https://www.liveaquaria.com/products/yellow-wrasse' },
+      { label: 'Blue Zoo Aquatics — Yellow Coris Wrasse sand-bed and feeding notes', url: 'https://www.bluezooaquatics.com/products/000889/yellow-coris-wrasse' },
+      { label: 'Aquagroup — Yellow Wrasse habitat and reef cautions', url: 'https://aquagroup.co.uk/products/yellow-wrasse-coral-sea' }
     ]
   }
 };
