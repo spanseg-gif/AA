@@ -1094,6 +1094,30 @@ function createPlecoResearchDraft(input: PlecoResearchDraftInput): FishResearchP
 }
 
 export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
+  'danio-rerio': {
+    id: 'danio-rerio',
+    status: 'researched-draft',
+    reviewedOn: '2026-12-31',
+    identification: 'Zebra danio — Danio rerio (Hamilton, 1822), family Danionidae (historically placed in Cyprinidae). The wild-type fish has horizontal dark and pale stripes. Leopard danio is a spotted form/mutation associated with this species; long-fin and golden forms are captive-bred varieties, not separate species. Fluorescent genetically modified trade lines require a separate legal and provenance check and must not be assumed to have the same status as ordinary D. rerio.',
+    adultSizeAndFootprint: 'Adults commonly reach about 4–5 cm standard length; larger maximum figures are reported in some sources. Seriously Fish recommends a long base of 90 × 30 cm even for a small group because the fish are active swimmers. Provide a secure lid; danios can jump.',
+    originAndHabitat: 'Native to South Asia, particularly India and Bangladesh, with current distribution understood to be more restricted than older broad records. It occurs in slow or still pools, ditches, marginal waters and mature rice paddies, often among aquatic vegetation. Older records from a much wider region may be erroneous.',
+    waterAndStability: 'Specialist aquarium guidance gives 18–25°C, pH 6.0–8.0 and GH 5–20 dGH. Other aquarium guidance supports a similar pH and hardness range. This species can be maintained in cooler tropical or unheated aquariums when room conditions remain stable; do not force a warm tropical temperature simply because it is sold as a tropical fish. KH/TDS do not have a reliable species-specific consensus. Keep ammonia and nitrite at zero and nitrate low.',
+    flowOxygenSubstrate: 'Use a mature, filtered aquarium with good oxygen exchange and some water movement. Provide a long, open swimming lane with plants and floating cover around the edges; dark substrate can improve the display. The fish is active, so avoid cluttering the whole swimming area. Fit a secure lid and close gaps around equipment.',
+    socialBehaviour: 'A peaceful but very active schooling fish. Keep at least 8–10 together where the aquarium footprint allows; small groups can become nervous and may direct attention toward tankmates. It can be boisterous and may outpace or stress slow, long-finned fish. Choose similarly active, peaceful tankmates with compatible temperature needs.',
+    dietAndHealth: 'A micropredator in nature, feeding on small aquatic crustaceans and other invertebrates. In aquariums it accepts quality flakes or small pellets plus appropriately sized live or frozen foods such as Daphnia, Artemia and bloodworm. Feed small portions once or twice daily, adjusting to actual intake and body condition; remove leftovers. Mass production and inbreeding can reduce stock quality, and specialist sources report deformities and disease problems. Quarantine new fish and choose normally shaped, active specimens.',
+    lifespanGrowthSourcing: 'The species is widely mass-produced for aquariums and scientific research. Reliable lifespan figures vary by source and captive conditions; do not publish a precise hobby lifespan without stronger evidence. Prefer healthy stock from responsible captive-bred sources. Leopard, golden and long-fin forms should remain varieties of D. rerio; fluorescent genetically modified lines need separate regulatory verification.',
+    breeding: 'An egg-scattering spawner with no parental care. Adults readily eat eggs and fry. A breeding setup can use a mesh barrier or fine-leaved plants so eggs fall out of reach; remove adults after spawning. Specialist sources report hatching in roughly 24–36 hours, with fry becoming free-swimming a few days later. First foods need to be extremely small (such as Paramecium or suitable powdered fry food); introduce Artemia nauplii or microworm only when fry are large enough.',
+    communitySuitability: { verdict: 'Conditional', reason: 'A hardy, peaceful choice for a spacious, long freshwater community aquarium with similarly active fish. Its speed and energy can stress slow or long-finned tankmates, and small groups may become troublesome. Avoid large predators and delicate fish that cannot compete for food.' },
+    southAfricaLegal: '',
+    unresolved: ['Verify current South African home-keeping, import, provincial movement and sale requirements for ordinary Danio rerio from official sources.', 'Check fluorescent genetically modified Danio lines separately against South African GMO and import authorisations; do not infer their status from ordinary zebra danio.', 'Confirm a reliable aquarium lifespan range from peer-reviewed or specialist sources.', 'Confirm whether long-fin and leopard trade lines have any additional hybrid or strain-identification caveats.', 'Add more detailed evidence for adult feeding frequency, portions and fry feeding stages.'],
+    sources: [
+      {label:'Seriously Fish — Danio rerio (revised 2026)',url:'https://www.seriouslyfish.com/species/danio-rerio'},
+      {label:'Fluval — Zebra Danio Species Spotlight',url:'https://fluvalaquatics.com/us/wp-content/uploads/2022/02/Species-Spotlight_Zebra-Danio_EN.pdf'},
+      {label:'OATA — Unheated aquarium inhabitants',url:'https://ornamentalfish.org/wp-content/uploads/Unheated-aquarium-inhabitants.pdf'},
+      {label:'Aqueon — Danio care guide',url:'https://www.aqueon.com/resources/care-guides/danio'},
+      {label:'South African DFFE — Marine and Freshwater Ornamental Fish Feasibility Study (2018)',url:'https://www.dffe.gov.za/sites/default/files/reports/research/fisheries/feasibilitystudy_marineornamentalfish2018.pdf'}
+    ]
+  },
   'xiphophorus-maculatus': {
     id: 'xiphophorus-maculatus',
     status: 'researched-draft',
