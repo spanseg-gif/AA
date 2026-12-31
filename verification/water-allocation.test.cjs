@@ -284,7 +284,7 @@ test('Marine crustacean batch 64 adds two unique screened hermit crabs and holds
   assert.match(marineBatch06, /NEMBA List 10/);
   assert.match(marineBatch06, /MLRA Annexure 9/);
   assert.match(marineBatch06, /NOT CHECKED YET/);
-  assert.match(marineBatch06, /Phimochirus holthuisi[\\s\\S]*?Not added/);
+  assert.match(marineBatch06, /Phimochirus holthuisi[\s\S]*?Not added/);
   assert.match(legalExclusions, /Batch 64 addendum/);
 });
 
