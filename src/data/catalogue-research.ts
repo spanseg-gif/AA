@@ -38,6 +38,7 @@ export type CatalogueResearchCandidate = {
   imageReviewedAt?: string;
   imageNotes?: string;
   waterTypeReviewBatch?: 54 | 55 | 56;
+  researchUpdateBatch?: 92;
   waterTypeReferences?: string[];
   profile?: FishDetailedProfile;
   originalResearch?: string;
