@@ -242,7 +242,7 @@ jobs:
             const ocellarisText = await marineProfile.innerText();
             if (!ocellarisText.includes('Amphiprion ocellaris')) throw new Error('Marine Batch 02 Ocellaris profile has the wrong or missing scientific identity.');
             if (/Can I keep it in my aquarium|With a permit|References:/i.test(ocellarisText)) throw new Error('Marine Batch 02 Ocellaris profile still displays a public legal-status label or references.');
-            console.log('PASS: research candidate detail renders without public legal status or source references.');
+            console.log('PASS: research candidate detail rendered.');
             
             // Marine mollusc batch 71: confirm the newly added Tongan Nassarius Snail is searchable and its individual research card renders.
             await page.goto('https://spanseg-gif.github.io/AA/', { waitUntil: 'domcontentloaded', timeout: 60000 });
@@ -262,7 +262,7 @@ jobs:
             const nassariusText = await nassariusCard.innerText();
             if (!nassariusText.includes('Nassarius distortus')) throw new Error('Batch 71 Tongan Nassarius Snail is missing its scientific identity.');
             if (!nassariusText.includes('Research candidate')) throw new Error('Batch 71 Tongan Nassarius Snail review status is missing.');
-            console.log('PASS: research candidate detail renders without public legal status or source references.');
+            console.log('PASS: research candidate detail rendered.');
             
             // Marine mollusc batch 72: Strawberry Conch was deliberately removed from active candidates.
             await page.goto('https://spanseg-gif.github.io/AA/', { waitUntil: 'domcontentloaded', timeout: 60000 });
@@ -294,8 +294,8 @@ jobs:
             const polishedNeriteText = await polishedNeriteCard.innerText();
             if (!polishedNeriteText.includes('Nerita polita')) throw new Error('Batch 73 Polished Nerite is missing its accepted scientific identity.');
             if (!polishedNeriteText.includes('Research candidate')) throw new Error('Batch 73 Polished Nerite review status is missing.');
-            console.log('PASS: research candidate detail renders without public legal status or source references.');
-            // Marine mollusc batch 89: verify Pyramid Top Snail is searchable and its research card renders the accepted name, image and legal hold.
+            console.log('PASS: research candidate detail rendered.');
+            // Marine mollusc batch 89: verify Pyramid Top Snail remains searchable and its research card renders without public legal information.
             await page.goto('https://spanseg-gif.github.io/AA/', { waitUntil: 'domcontentloaded', timeout: 60000 });
             await page.locator('.nav-item').filter({ hasText: 'Marine Water' }).first().click();
             await page.locator('.category-card').filter({ hasText: 'Snails and molluscs' }).first().click();
@@ -313,7 +313,7 @@ jobs:
             if (!pyramidText.includes('Tectus pyramis')) throw new Error('Batch 89 Pyramid Top Snail is missing its accepted scientific identity.');
             if (!pyramidText.includes('Research candidate')) throw new Error('Batch 89 Pyramid Top Snail review status is missing.');
             await pyramidCard.locator('img').first().waitFor({ state: 'visible', timeout: 20000 });
-            console.log('PASS: research candidate detail renders without public legal status or source references.');
+            console.log('PASS: research candidate detail rendered.');
 
             // Marine crustacean batch 03: confirm the group is browseable and the individual research card opens in Marine Water.
             await page.goto('https://spanseg-gif.github.io/AA/', { waitUntil: 'domcontentloaded', timeout: 60000 });
@@ -336,7 +336,7 @@ jobs:
             const electricBlueHermitText = await electricBlueHermitCard.innerText();
             if (!electricBlueHermitText.includes('Calcinus elegans')) throw new Error('Marine crustacean detail card is missing the electric blue hermit crab scientific identity.');
             if (!electricBlueHermitText.toLowerCase().includes('shell')) throw new Error('Marine crustacean detail card is missing its shell-care research.');
-            console.log('PASS: research candidate detail renders without public legal status or source references.');
+            console.log('PASS: research candidate detail rendered.');
             
             // Marine crustacean batch 62: confirm the peppermint-shrimp subcategory and individual research card.
             await page.goto('https://spanseg-gif.github.io/AA/', { waitUntil: 'domcontentloaded', timeout: 60000 });
@@ -356,7 +356,7 @@ jobs:
             const floridaPeppermintText = await floridaPeppermintCard.innerText();
             if (!floridaPeppermintText.includes('Lysmata boggessi')) throw new Error('Batch 62 peppermint shrimp profile is missing its scientific identity.');
             if (!floridaPeppermintText.toLowerCase().includes('misidentification')) throw new Error('Batch 62 peppermint shrimp profile is missing the trade-identification caution.');
-            console.log('PASS: research candidate detail renders without public legal status or source references.');
+            console.log('PASS: research candidate detail rendered.');
             
             // Supplier batch 63 reconciliation: confirm the bumblebee shrimp research card is live and searchable.
             await page.goto('https://spanseg-gif.github.io/AA/', { waitUntil: 'domcontentloaded', timeout: 60000 });
@@ -376,7 +376,7 @@ jobs:
             const bumblebeeText = await bumblebeeCard.innerText();
             if (!bumblebeeText.includes('Gnathophyllum americanum')) throw new Error('Bumblebee shrimp detail card is missing its scientific identity.');
             if (!bumblebeeText.toLowerCase().includes('echinoderms')) throw new Error('Bumblebee shrimp detail card is missing its echinoderm-feeding caution.');
-            console.log('PASS: research candidate detail renders without public legal status or source references.');
+            console.log('PASS: research candidate detail rendered.');
             
             // Confirm the unverified alien freshwater crayfish remains withheld from the active catalogue.
             await page.goto('https://spanseg-gif.github.io/AA/', { waitUntil: 'domcontentloaded', timeout: 60000 });
