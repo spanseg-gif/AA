@@ -2729,7 +2729,9 @@ const MARINE_CRUSTACEAN_RESEARCH_NOTES: Record<string, Pick<CatalogueResearchCan
       'WoRMS accepts Gnathophyllum americanum as an extant marine shrimp. Saltcorner reports a small adult size around 2.5 cm; aquarium sources describe a wider circumtropical distribution.',
       'In nature it is commonly associated with sea stars, urchins and sea cucumbers and feeds on their tube feet. It may injure echinoderms kept in the same aquarium.',
       'Sources disagree about captive success and feeding: some warn that it is difficult and specialist, while aquarium accounts report that individuals can accept meaty foods such as clam, fish, shrimp, mysis and brine shrimp.',
-      'It is small and shy and can be eaten by larger fish. Do not promise that it will eliminate pest starfish, and do not automatically apply the specialist Harlequin shrimp diet.'
+      'It is small and shy and can be eaten by larger fish. Do not promise that it will eliminate pest starfish, and do not automatically apply the specialist Harlequin shrimp diet.',
+      'HOME KEEPING: NOT CHECKED YET — Exact South African possession and aquarium-keeping requirements for this marine shrimp have not yet been reconciled against current national and provincial schedules. Absence from a checked list is not legal clearance.',
+      'IMPORT: NOT CHECKED YET — Confirm whether DFFE marine ornamental import authorisation and veterinary import requirements apply to live marine ornamental crustaceans. Do not assume provisions written for fish automatically apply to shrimp.'
     ]
   },
   'urocaridella-antonbruunii': {
