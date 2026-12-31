@@ -14,12 +14,14 @@ const licenceLabels = {
 };
 const delay = ms => new Promise(resolve => setTimeout(resolve, ms));
 
-function extractObjects(text) {
-  const marker = 'const CATALOGUE_RESEARCH_CANDIDATES_BASE';
+function extractObjects(text, declarationName) {
+  const marker = 'const ' + declarationName;
   const markerIndex = text.indexOf(marker);
-  const arrayAssignment = text.indexOf('= [', markerIndex);
-  const arrayStart = arrayAssignment < 0 ? -1 : arrayAssignment + 2;
-  if (markerIndex < 0 || arrayStart < 0) throw new Error('Could not locate catalogue research array');
+  const assignmentIndex = markerIndex < 0 ? -1 : text.indexOf('=', markerIndex);
+  const arrayStart = assignmentIndex < 0 ? -1 : text.indexOf('[', assignmentIndex);
+  if (markerIndex < 0 || assignmentIndex < 0 || arrayStart < 0) {
+    throw new Error('Could not locate array declaration: ' + declarationName);
+  }
   const objects = [];
   let braceDepth = 0;
   let start = -1;
@@ -30,11 +32,11 @@ function extractObjects(text) {
   for (let i = arrayStart + 1; i < text.length; i++) {
     const ch = text[i];
     const next = text[i + 1];
-    if (lineComment) { if (ch === '\n') lineComment = false; continue; }
+    if (lineComment) { if (ch === '\\n') lineComment = false; continue; }
     if (blockComment) { if (ch === '*' && next === '/') { blockComment = false; i++; } continue; }
     if (quote) {
       if (escaped) { escaped = false; continue; }
-      if (ch === '\\') { escaped = true; continue; }
+      if (ch === '\\\\') { escaped = true; continue; }
       if (ch === quote) quote = null;
       continue;
     }
@@ -329,7 +331,18 @@ async function findINaturalistCandidate(record) {
   return null;
 }
 
-const candidates = extractObjects(source).map(parseCandidate).filter(record => record.id && record.scientificName && record.category);
+const baseCandidates = extractObjects(source, 'CATALOGUE_RESEARCH_CANDIDATES_BASE').map(parseCandidate);
+const candidateModuleImports = [...source.matchAll(/import\\s+\\{\\s*([A-Z0-9_]+)\\s*\\}\\s+from\\s+['"]\\.\\/([^'"]+)['"]/g)]
+  .filter(match => match[1].includes('RESEARCH_CANDIDATES_'));
+const importedCandidates = candidateModuleImports.flatMap(([ , declarationName, moduleName ]) => {
+  const modulePath = path.join('src/data', moduleName + '.ts');
+  if (!fs.existsSync(modulePath)) throw new Error('Imported research candidate module is missing: ' + modulePath);
+  const moduleSource = fs.readFileSync(modulePath, 'utf8');
+  return extractObjects(moduleSource, declarationName).map(parseCandidate);
+});
+const candidates = [...new Map([...baseCandidates, ...importedCandidates]
+  .filter(record => record.id && record.scientificName && record.category)
+  .map(record => [record.id, record])).values()];
 const discoveryPool = candidates;
 const eligible = discoveryPool.filter(record =>
   ['Fish', 'Snails and molluscs', 'Crustaceans'].includes(record.category) &&
