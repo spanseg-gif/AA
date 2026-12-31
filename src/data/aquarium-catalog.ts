@@ -29,6 +29,7 @@ import { MARINE_FISH_RESEARCH_BATCH_02 } from './marine-fish-research-batch-02';
 import { MARINE_FISH_RESEARCH_BATCH_02_ENRICHMENT } from './marine-fish-research-batch-02-enrichment';
 import { FRESHWATER_FISH_RESEARCH_BATCH_07 } from './freshwater-fish-research-batch-07';
 import { FRESHWATER_FISH_RESEARCH_BATCH_08 } from './freshwater-fish-research-batch-08';
+// Discus remains one freshwater cichlid trade-group profile; colour strains are not separate catalogue species.
 import { FRESHWATER_FISH_RESEARCH_BATCH_09 } from './freshwater-fish-research-batch-09';
 
 // Batch 15 enriches existing rows; Batches 17 and 18 add new canonical fish profiles.
