@@ -116,4 +116,7 @@ export const FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_101: CatalogueResearchCandida
       'Keep this as a conservation-sensitive research candidate only. Do not recommend wild-caught stock. Captive-bred origin, captive breeding success and any South African captive availability have not been verified.',
     ]
   }
-];
+].map(candidate => ({
+  ...candidate,
+  caution: `${candidate.caution} ${legal}`,
+}));
