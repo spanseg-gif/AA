@@ -248,10 +248,11 @@ async function findCommonsCandidate(record) {
 }
 
 function gbifLicence(media) {
-  const value = String(media.license || '').toLowerCase().replace(/\\/+$/, '');
-  if (/creativecommons\\.org\\/publicdomain\\/zero\\/1\\.0|\\bcc0\\b/.test(value)) return 'CC0 1.0';
-  if (/creativecommons\\.org\\/licenses\\/by-sa\\/4\\.0|\\bcc by-sa\\b/.test(value)) return 'CC BY-SA 4.0';
-  if (/creativecommons\\.org\\/licenses\\/by\\/4\\.0|\\bcc by 4\\.0\\b/.test(value)) return 'CC BY 4.0';
+  let value = String(media.license || '').toLowerCase().trim();
+  while (value.endsWith('/')) value = value.slice(0, -1);
+  if (value.includes('creativecommons.org/publicdomain/zero/1.0') || value === 'cc0' || value.includes('cc0 1.0')) return 'CC0 1.0';
+  if (value.includes('creativecommons.org/licenses/by-sa/4.0') || value.includes('cc by-sa')) return 'CC BY-SA 4.0';
+  if (value.includes('creativecommons.org/licenses/by/4.0') || value.includes('cc by 4.0')) return 'CC BY 4.0';
   return '';
 }
 
@@ -261,9 +262,8 @@ async function findGbifCandidate(record) {
   const matchUrl = new URL('https://api.gbif.org/v1/species/match');
   matchUrl.searchParams.set('name', scientificName);
   matchUrl.searchParams.set('strict', 'true');
-  const matchPayload = await fetchJson(matchUrl);
+  const taxon = await fetchJson(matchUrl);
   summary.gbifQueries++;
-  const taxon = matchPayload;
   if (!taxon?.usageKey || taxon.rank !== 'SPECIES' || taxon.status !== 'ACCEPTED' ||
       normalise(taxon.canonicalName) !== normalise(scientificName)) return null;
 
@@ -279,7 +279,7 @@ async function findGbifCandidate(record) {
     for (const media of occurrence.media || []) {
       const licence = gbifLicence(media);
       const imageUrl = String(media.identifier || '').trim();
-      if (!licence || !/^https?:\\/\\//i.test(imageUrl) || media.type !== 'StillImage') continue;
+      if (!licence || !(imageUrl.startsWith('https://') || imageUrl.startsWith('http://')) || media.type !== 'StillImage') continue;
       const credit = plainText(media.rightsHolder || media.creator || media.publisher || occurrence.recordedBy || '');
       return {
         imageUrl,
