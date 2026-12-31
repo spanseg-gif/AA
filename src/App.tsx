@@ -593,10 +593,6 @@ function App() {
   const currentWaterType = pageWater[active] ?? waterType;
   const categories = currentWaterType ? WATER_TYPE_CATEGORIES[currentWaterType] : [];
   const currentCategory = categories.find(item => item.label === selectedCategory);
-  const filteredCategories = useMemo(
-    () => categories.filter(item => item.label.toLowerCase().includes(search.toLowerCase())),
-    [categories, search],
-  );
   // Catalogue search is local, instant and independent of the currently open
   // water-type page. It searches every canonical fish record and its aliases.
   const catalogueSearchResults = useMemo(() => {
@@ -626,6 +622,31 @@ function App() {
   const plantWaterType = currentWaterType === 'Brackish' ? 'Brackish' : 'Freshwater';
   const visiblePlantPreviewRecords = useMemo(() => PLANT_PREVIEW_RECORDS.filter(record => !PLANT_LEGAL_REVIEW_RECORDS.some(flagged => flagged.id === record.id) && getHomeKeepingLegalSummary(record.southAfricaRegulatoryReview) !== 'No' && record.waterTypes.includes(plantWaterType)), [plantWaterType]);
   const visiblePlantLegalReviewRecords = useMemo(() => PLANT_LEGAL_REVIEW_RECORDS.filter(record => record.waterTypes.includes(plantWaterType)), [plantWaterType]);
+  const filteredCategories = useMemo(() => {
+    if (!currentWaterType) return [];
+    const mainCategoryFor = (item: typeof categories[number]) =>
+      item.id === 'fish' ? 'Fish'
+        : item.id === 'snails-molluscs' || item.id === 'molluscs' ? 'Snails and molluscs'
+        : ['shrimp', 'crustaceans', 'shrimp-crustaceans'].includes(item.id) ? 'Crustaceans'
+        : item.id === 'corals' ? 'Corals'
+        : item.id === 'anemones' ? 'Anemones'
+        : item.id === 'plants-algae' ? 'Marine plants and algae'
+        : item.id === 'invertebrates' ? item.label
+        : item.label;
+    return categories.filter(item => {
+      if (!item.label.toLowerCase().includes(search.toLowerCase())) return false;
+      if (item.id === 'plants') return visiblePlantPreviewRecords.length > 0;
+      const mainCategory = mainCategoryFor(item);
+      const records = item.id === 'fish' ? FISH_CATALOGUE_RECORDS : AQUARIUM_CATALOG;
+      return records.some(record =>
+        record.domain === 'Organisms' &&
+        record.categoryId === item.id &&
+        record.mainCategory === mainCategory &&
+        record.status !== 'legal-review' &&
+        isCatalogueRecordVisibleInWaterType(record, currentWaterType)
+      );
+    });
+  }, [categories, currentWaterType, search, visiblePlantPreviewRecords]);
   const filteredSubcategories = useMemo(() => {
     if (!currentCategory) return [];
     const dynamicMainCategory = currentCategory.id === 'fish'
@@ -659,10 +680,10 @@ function App() {
       .map(record => record.subcategory)
       .filter(item => !nestedLabels.has(normaliseGroupLabel(item)));
     const labels = currentCategory.id === 'plants'
-      ? [...new Set([...currentCategory.subcategories, ...visiblePlantPreviewRecords.map(record => record.subcategory), ...visiblePlantLegalReviewRecords.map(record => record.subcategory)])]
+      ? [...new Set([...currentCategory.subcategories, ...visiblePlantPreviewRecords.map(record => record.subcategory)])]
       : [...new Set([...currentCategory.subcategories, ...discoveredGroups])];
     const populatedGroups = currentCategory.id === 'plants'
-      ? new Set([...visiblePlantPreviewRecords, ...visiblePlantLegalReviewRecords].map(record => normaliseGroupLabel(record.subcategory)))
+      ? new Set(visiblePlantPreviewRecords.map(record => normaliseGroupLabel(record.subcategory)))
       : new Set(directoryRecords.flatMap(record => [record.subcategory, record.parentSubcategory || '']).map(normaliseGroupLabel));
     return labels.filter(item =>
       populatedGroups.has(normaliseGroupLabel(item)) &&
