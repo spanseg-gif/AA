@@ -3847,5 +3847,410 @@
     "imageTargetScientificName": "Babylonia formosae",
     "imageReviewedAt": "2026-12-31",
     "imageNotes": "Retrieved from a GBIF occurrence whose accepted species key exactly matches the catalogue species. Media licence is recorded by GBIF as CC BY 4.0. Human visual identity review is still required before promotion to cleared."
+  },
+  "danio-tinwini": {
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Danio_tinwini_sparring_males.jpg/1280px-Danio_tinwini_sparring_males.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Danio_tinwini_sparring_males.jpg",
+    "imageCredit": "AverageWalrus",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageStatus": "needs_review",
+    "imageMatchType": "exact",
+    "imageTargetId": "danio-tinwini",
+    "imageTargetScientificName": "Danio tinwini",
+    "imageReviewedAt": "2026-12-31",
+    "imageNotes": "Scientific-name match found through an individual Wikimedia Commons file search. Licence metadata was present; human visual identity review is still required."
+  },
+  "danio-choprae": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/21/Danio_choprae.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Danio_choprae.JPG",
+    "imageCredit": "Neale Monks at English Wikipedia",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageStatus": "needs_review",
+    "imageMatchType": "exact",
+    "imageTargetId": "danio-choprae",
+    "imageTargetScientificName": "Danio choprae",
+    "imageReviewedAt": "2026-12-31",
+    "imageNotes": "Scientific-name match found through an individual Wikimedia Commons file search. Licence metadata was present; human visual identity review is still required."
+  },
+  "trichopodus-trichopterus": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/735823293/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/400931570",
+    "imageCredit": "(c) Alex Day, some rights reserved (CC BY)",
+    "imageLicense": "CC BY (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-31",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Trichopodus trichopterus. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "mikrogeophagus-altispinosus": {
+    "imageUrl": "https://caos.boldsystems.org/api/objects/caos-cloud.linode-us-east.19_191.4e04b27a-2f89-4824-9e86-13b48bb2d232.jpg?subunit=1024.jpg",
+    "imageSourceUrl": "https://www.gbif.org/occurrence/1413969333",
+    "imageCredit": "Big Al`s Fish Store",
+    "imageLicense": "CC BY 4.0",
+    "imageStatus": "needs_review",
+    "imageMatchType": "exact",
+    "imageTargetId": "mikrogeophagus-altispinosus",
+    "imageTargetScientificName": "Mikrogeophagus altispinosus",
+    "imageReviewedAt": "2026-12-31",
+    "imageNotes": "Retrieved from a GBIF occurrence whose accepted species key exactly matches the catalogue species. Media licence is recorded by GBIF as CC BY 4.0. Human visual identity review is still required before promotion to cleared."
+  },
+  "apistogramma-cacatuoides": {
+    "imageUrl": "https://specify.saiab.ac.za/fileget?coll=Biodiversity+Occurrences&type=O&filename=sp6-7617656791130476061.att.jpg",
+    "imageSourceUrl": "https://www.gbif.org/occurrence/1230430083",
+    "imageCredit": "Kerry-Ann van der Walt",
+    "imageLicense": "CC BY 4.0",
+    "imageStatus": "needs_review",
+    "imageMatchType": "exact",
+    "imageTargetId": "apistogramma-cacatuoides",
+    "imageTargetScientificName": "Apistogramma cacatuoides",
+    "imageReviewedAt": "2026-12-31",
+    "imageNotes": "Retrieved from a GBIF occurrence whose accepted species key exactly matches the catalogue species. Media licence is recorded by GBIF as CC BY 4.0. Human visual identity review is still required before promotion to cleared."
+  },
+  "symphysodon-aequifasciatus": {
+    "imageUrl": "http://pictures.snsb.info/SAPMpiscescoll/web/SAPM-PI-027/SAPM-PI-02705_20131126_161121.jpg",
+    "imageSourceUrl": "https://www.gbif.org/occurrence/1851317418",
+    "imageCredit": "GBIF occurrence media; creator attribution needs confirmation",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageStatus": "needs_review",
+    "imageMatchType": "exact",
+    "imageTargetId": "symphysodon-aequifasciatus",
+    "imageTargetScientificName": "Symphysodon aequifasciatus",
+    "imageReviewedAt": "2026-12-31",
+    "imageNotes": "Retrieved from a GBIF occurrence whose accepted species key exactly matches the catalogue species. Media licence is recorded by GBIF as CC BY-SA 4.0. Human visual identity review is still required before promotion to cleared."
+  },
+  "labidochromis-caeruleus": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/468663309/medium.jpeg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/260924298",
+    "imageCredit": "(c) Philip Schaffer, some rights reserved (CC BY)",
+    "imageLicense": "CC BY (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-31",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Labidochromis caeruleus. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "sciaenochromis-fryeri": {
+    "imageUrl": "https://images.collections.yale.edu/iiif/2/ypm:fca9bfa6-4347-40a8-b5bf-81c1d35ba2b3/full/!1920,1920/0/default.jpg",
+    "imageSourceUrl": "https://www.gbif.org/occurrence/1981039400",
+    "imageCredit": "Adam Z. Andis",
+    "imageLicense": "CC0 1.0",
+    "imageStatus": "needs_review",
+    "imageMatchType": "exact",
+    "imageTargetId": "sciaenochromis-fryeri",
+    "imageTargetScientificName": "Sciaenochromis fryeri",
+    "imageReviewedAt": "2026-12-31",
+    "imageNotes": "Retrieved from a GBIF occurrence whose accepted species key exactly matches the catalogue species. Media licence is recorded by GBIF as CC0 1.0. Human visual identity review is still required before promotion to cleared."
+  },
+  "chindongo-demasoni": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/48/Pseudotropheus_demasoni.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Pseudotropheus_demasoni.jpg",
+    "imageCredit": "lee Nachtigal",
+    "imageLicense": "CC BY 2.0",
+    "imageStatus": "needs_review",
+    "imageMatchType": "lookalike",
+    "imageTargetId": "chindongo-demasoni",
+    "imageTargetScientificName": "Chindongo demasoni",
+    "imageReviewedAt": "2026-12-31",
+    "imageNotes": "Provisional common-name or alias match. Treat as a lookalike candidate only and confirm the species visually before use."
+  },
+  "maylandia-estherae": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/427013941/medium.jpeg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/239733507",
+    "imageCredit": "(c) Reid Hardin, some rights reserved (CC BY)",
+    "imageLicense": "CC BY (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-31",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Maylandia estherae. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "neolamprologus-multifasciatus": {
+    "imageUrl": "https://data.nhm.ac.uk/media/9786cfe5-665f-4f4d-a9a0-dcd607bfe429",
+    "imageSourceUrl": "https://www.gbif.org/occurrence/1056285278",
+    "imageCredit": "The Trustees of the Natural History Museum, London",
+    "imageLicense": "CC BY 4.0",
+    "imageStatus": "needs_review",
+    "imageMatchType": "exact",
+    "imageTargetId": "neolamprologus-multifasciatus",
+    "imageTargetScientificName": "Neolamprologus multifasciatus",
+    "imageReviewedAt": "2026-12-31",
+    "imageNotes": "Retrieved from a GBIF occurrence whose accepted species key exactly matches the catalogue species. Media licence is recorded by GBIF as CC BY 4.0. Human visual identity review is still required before promotion to cleared."
+  },
+  "aplocheilus-lineatus": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/778787893/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/422281131",
+    "imageCredit": "(c) sneha_forestry, some rights reserved (CC BY-SA)",
+    "imageLicense": "CC BY-SA (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-31",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Aplocheilus lineatus. Photo licence code: cc-by-sa. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "pethia-padamya": {
+    "imageUrl": "https://specify.saiab.ac.za/fileget?coll=Biodiversity+Occurrences&type=O&filename=sp6-2594831450260958399.att.jpg",
+    "imageSourceUrl": "https://www.gbif.org/occurrence/1230412403",
+    "imageCredit": "P.H. Skelton",
+    "imageLicense": "CC BY 4.0",
+    "imageStatus": "needs_review",
+    "imageMatchType": "exact",
+    "imageTargetId": "pethia-padamya",
+    "imageTargetScientificName": "Pethia padamya",
+    "imageReviewedAt": "2026-12-31",
+    "imageNotes": "Retrieved from a GBIF occurrence whose accepted species key exactly matches the catalogue species. Media licence is recorded by GBIF as CC BY 4.0. Human visual identity review is still required before promotion to cleared."
+  },
+  "oliotius-oligolepis": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/251523900/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/146315636",
+    "imageCredit": "(c) Zakqary Roy, some rights reserved (CC BY)",
+    "imageLicense": "CC BY (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-31",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Oliotius oligolepis. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "erythrinus-erythrinus": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/467226758/medium.png",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/260198835",
+    "imageCredit": "(c) Zakqary Roy, some rights reserved (CC BY)",
+    "imageLicense": "CC BY (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-31",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Erythrinus erythrinus. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "paracheirodon-simulans": {
+    "imageUrl": "https://caos.boldsystems.org/api/objects/caos-cloud.linode-us-east.12_120.329b5163-af2d-43e0-8199-b2b83056e08c.jpg?subunit=1024.jpg",
+    "imageSourceUrl": "https://www.gbif.org/occurrence/2250591054",
+    "imageCredit": "Aqua Imports",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageStatus": "needs_review",
+    "imageMatchType": "exact",
+    "imageTargetId": "paracheirodon-simulans",
+    "imageTargetScientificName": "Paracheirodon simulans",
+    "imageReviewedAt": "2026-12-31",
+    "imageNotes": "Retrieved from a GBIF occurrence whose accepted species key exactly matches the catalogue species. Media licence is recorded by GBIF as CC BY-SA 4.0. Human visual identity review is still required before promotion to cleared."
+  },
+  "hyphessobrycon-herbertaxelrodi": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/486874581/medium.jpeg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/270709716",
+    "imageCredit": "(c) Douglas Lopes, some rights reserved (CC BY)",
+    "imageLicense": "CC BY (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-31",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Hyphessobrycon herbertaxelrodi. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "hyphessobrycon-eques": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/651012788/original.jpg",
+    "imageSourceUrl": "https://www.gbif.org/occurrence/6352940487",
+    "imageCredit": "Nicola Crockford",
+    "imageLicense": "CC BY 4.0",
+    "imageStatus": "needs_review",
+    "imageMatchType": "exact",
+    "imageTargetId": "hyphessobrycon-eques",
+    "imageTargetScientificName": "Hyphessobrycon eques",
+    "imageReviewedAt": "2026-12-31",
+    "imageNotes": "Retrieved from a GBIF occurrence whose accepted species key exactly matches the catalogue species. Media licence is recorded by GBIF as CC BY 4.0. Human visual identity review is still required before promotion to cleared."
+  },
+  "pethia-conchonius": {
+    "imageUrl": "https://caos.boldsystems.org/api/objects/caos-cloud.linode-us-east.20_169.76e8ec22-1e70-475a-9658-219598372fa4.jpg?subunit=1024.jpg",
+    "imageSourceUrl": "https://www.gbif.org/occurrence/2250370997",
+    "imageCredit": "Sandeep Rathod",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageStatus": "needs_review",
+    "imageMatchType": "exact",
+    "imageTargetId": "pethia-conchonius",
+    "imageTargetScientificName": "Pethia conchonius",
+    "imageReviewedAt": "2026-12-31",
+    "imageNotes": "Retrieved from a GBIF occurrence whose accepted species key exactly matches the catalogue species. Media licence is recorded by GBIF as CC BY-SA 4.0. Human visual identity review is still required before promotion to cleared."
+  },
+  "chromobotia-macracanthus": {
+    "imageUrl": "https://media.leibniz-lib.de/eaurls/image/8c127226-1b2d-4451-8815-dd239dde23ae/full/full/0/ICH-26527-S.jpg",
+    "imageSourceUrl": "https://www.gbif.org/occurrence/3774858533",
+    "imageCredit": "GBIF occurrence media; creator attribution needs confirmation",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageStatus": "needs_review",
+    "imageMatchType": "exact",
+    "imageTargetId": "chromobotia-macracanthus",
+    "imageTargetScientificName": "Chromobotia macracanthus",
+    "imageReviewedAt": "2026-12-31",
+    "imageNotes": "Retrieved from a GBIF occurrence whose accepted species key exactly matches the catalogue species. Media licence is recorded by GBIF as CC BY-SA 4.0. Human visual identity review is still required before promotion to cleared."
+  },
+  "pangio-semicincta": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/337039888/medium.jpeg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/192039243",
+    "imageCredit": "(c) rukai95, some rights reserved (CC BY)",
+    "imageLicense": "CC BY (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-31",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Pangio semicincta. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "pelvicachromis-pulcher": {
+    "imageUrl": "https://data.nhm.ac.uk/media/95c7f618-9161-48f4-b0d8-9d50a2a2fc8c",
+    "imageSourceUrl": "https://www.gbif.org/occurrence/1055730876",
+    "imageCredit": "The Trustees of the Natural History Museum, London",
+    "imageLicense": "CC BY 4.0",
+    "imageStatus": "needs_review",
+    "imageMatchType": "exact",
+    "imageTargetId": "pelvicachromis-pulcher",
+    "imageTargetScientificName": "Pelvicachromis pulcher",
+    "imageReviewedAt": "2026-12-31",
+    "imageNotes": "Retrieved from a GBIF occurrence whose accepted species key exactly matches the catalogue species. Media licence is recorded by GBIF as CC BY 4.0. Human visual identity review is still required before promotion to cleared."
+  },
+  "melanotaenia-praecox": {
+    "imageUrl": "https://specify.saiab.ac.za/fileget?coll=Biodiversity+Occurrences&type=O&filename=sp6-2864327845625481688.att.jpg",
+    "imageSourceUrl": "https://www.gbif.org/occurrence/1230430271",
+    "imageCredit": "Kerry-Ann van der Walt",
+    "imageLicense": "CC BY 4.0",
+    "imageStatus": "needs_review",
+    "imageMatchType": "exact",
+    "imageTargetId": "melanotaenia-praecox",
+    "imageTargetScientificName": "Melanotaenia praecox",
+    "imageReviewedAt": "2026-12-31",
+    "imageNotes": "Retrieved from a GBIF occurrence whose accepted species key exactly matches the catalogue species. Media licence is recorded by GBIF as CC BY 4.0. Human visual identity review is still required before promotion to cleared."
+  },
+  "botia-striata": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/174117581/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/103959525",
+    "imageCredit": "(c) Paulmathi Vinod, some rights reserved (CC BY)",
+    "imageLicense": "CC BY (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-31",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Botia striata. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "nematobrycon-palmeri": {
+    "imageUrl": "https://data.nhm.ac.uk/media/13fb760d-c017-4392-a9c9-29249083408f",
+    "imageSourceUrl": "https://www.gbif.org/occurrence/1056054607",
+    "imageCredit": "The Trustees of the Natural History Museum, London",
+    "imageLicense": "CC BY 4.0",
+    "imageStatus": "needs_review",
+    "imageMatchType": "exact",
+    "imageTargetId": "nematobrycon-palmeri",
+    "imageTargetScientificName": "Nematobrycon palmeri",
+    "imageReviewedAt": "2026-12-31",
+    "imageNotes": "Retrieved from a GBIF occurrence whose accepted species key exactly matches the catalogue species. Media licence is recorded by GBIF as CC BY 4.0. Human visual identity review is still required before promotion to cleared."
+  },
+  "pristella-maxillaris": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/464347146/medium.jpeg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/258764887",
+    "imageCredit": "(c) Jan Ebr &amp; Ivana Ebrová, some rights reserved (CC BY)",
+    "imageLicense": "CC BY (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-31",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Pristella maxillaris. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "thoracocharax-stellatus": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/775718241/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/420782787",
+    "imageCredit": "no rights reserved",
+    "imageLicense": "CC0 1.0",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-31",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Thoracocharax stellatus. Photo licence code: cc0. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "fundulopanchax-gardneri": {
+    "imageUrl": "https://data.nhm.ac.uk/media/3316017a-1e3a-4762-83c2-ae049200c7a9",
+    "imageSourceUrl": "https://www.gbif.org/occurrence/1057057815",
+    "imageCredit": "The Trustees of the Natural History Museum, London",
+    "imageLicense": "CC BY 4.0",
+    "imageStatus": "needs_review",
+    "imageMatchType": "exact",
+    "imageTargetId": "fundulopanchax-gardneri",
+    "imageTargetScientificName": "Fundulopanchax gardneri",
+    "imageReviewedAt": "2026-12-31",
+    "imageNotes": "Retrieved from a GBIF occurrence whose accepted species key exactly matches the catalogue species. Media licence is recorded by GBIF as CC BY 4.0. Human visual identity review is still required before promotion to cleared."
+  },
+  "aphyocharax-anisitsi": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/624796749/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/343041063",
+    "imageCredit": "(c) Pablo H Capovilla, some rights reserved (CC BY)",
+    "imageLicense": "CC BY (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-31",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Aphyocharax anisitsi. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "bario-sanctaefilomenae": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/467231688/medium.png",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/260201199",
+    "imageCredit": "(c) Zakqary Roy, some rights reserved (CC BY)",
+    "imageLicense": "CC BY (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-31",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Bario sanctaefilomenae. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "caridina-nilotica": {
+    "imageUrl": "https://data.nhm.ac.uk/media/bf2eb2b4-30b8-4041-8e7f-def7b1330db8",
+    "imageSourceUrl": "https://www.gbif.org/occurrence/1056320544",
+    "imageCredit": "The Trustees of the Natural History Museum, London",
+    "imageLicense": "CC BY 4.0",
+    "imageStatus": "needs_review",
+    "imageMatchType": "exact",
+    "imageTargetId": "caridina-nilotica",
+    "imageTargetScientificName": "Caridina nilotica",
+    "imageReviewedAt": "2026-12-31",
+    "imageNotes": "Retrieved from a GBIF occurrence whose accepted species key exactly matches the catalogue species. Media licence is recorded by GBIF as CC BY 4.0. Human visual identity review is still required before promotion to cleared."
+  },
+  "caridina-typus": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/763026553/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/414477128",
+    "imageCredit": "(c) 大澤風季 ohsawa_Fuki, some rights reserved (CC BY)",
+    "imageLicense": "CC BY (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-31",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Caridina typus. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "caridina-multidentata": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/733426379/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/399737172",
+    "imageCredit": "(c) 大澤風季 ohsawa_Fuki, some rights reserved (CC BY)",
+    "imageLicense": "CC BY (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-31",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Caridina multidentata. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "atyopsis-moluccensis": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/300705042/medium.jpeg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/173171215",
+    "imageCredit": "(c) rukai95, some rights reserved (CC BY)",
+    "imageLicense": "CC BY (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-31",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Atyopsis moluccensis. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "atya-gabonensis": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/110276429/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/68149014",
+    "imageCredit": "no rights reserved",
+    "imageLicense": "CC0 1.0",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-31",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Atya gabonensis. Photo licence code: cc0. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "palaemon-paludosus": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/760884246/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/413417817",
+    "imageCredit": "no rights reserved",
+    "imageLicense": "CC0 1.0",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-31",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Palaemon paludosus. Photo licence code: cc0. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "paratya-australiensis": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/652534044/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/357751710",
+    "imageCredit": "(c) machine_candy, some rights reserved (CC BY)",
+    "imageLicense": "CC BY (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-31",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Paratya australiensis. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "palaemon-kadiakensis": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/684977878/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/374736917",
+    "imageCredit": "(c) Sam Buckner, some rights reserved (CC BY)",
+    "imageLicense": "CC BY (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-31",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Palaemon kadiakensis. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "caridina-serratirostris": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/733607871/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/399826526",
+    "imageCredit": "(c) 大澤風季 ohsawa_Fuki, some rights reserved (CC BY)",
+    "imageLicense": "CC BY (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-31",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Marosina serratirostris. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
   }
 }
