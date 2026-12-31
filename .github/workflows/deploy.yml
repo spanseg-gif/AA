@@ -519,15 +519,29 @@ jobs:
             const anemoneRows = page.locator('.candidate-research-grid .organism-list-row');
             await page.getByText('Bubble-tip anemone', { exact: true }).waitFor({ state: 'visible', timeout: 15000 });
             if (await anemoneRows.count() !== 6) throw new Error('Expected six clownfish-hosting anemone candidates in the group.');
-            const hostAnemoneImages = await page.locator('.candidate-research-grid img').evaluateAll(images => images.map(image => ({ complete: image.complete, width: image.naturalWidth })));
-            if (hostAnemoneImages.length !== 5 || hostAnemoneImages.some(image => !image.complete || image.width === 0)) {
+            const hostAnemoneImageLocator = page.locator('.candidate-research-grid img');
+            for (let index = 0; index < await hostAnemoneImageLocator.count(); index += 1) {
+              await hostAnemoneImageLocator.nth(index).scrollIntoViewIfNeeded();
+            }
+            await page.waitForFunction(() => {
+              const images = Array.from(document.querySelectorAll('.candidate-research-grid img'));
+              return images.length === 5 && images.every(image => image.complete);
+            }, { timeout: 30000 });
+            const hostAnemoneImages = await hostAnemoneImageLocator.evaluateAll(images => images.map(image => ({ src: image.currentSrc || image.src, complete: image.complete, width: image.naturalWidth })));
+            if (hostAnemoneImages.length !== 5 || hostAnemoneImages.some(image => image.width === 0)) {
               throw new Error('Clownfish-hosting anemone image load check failed: ' + JSON.stringify(hostAnemoneImages));
             }
             await page.locator('.back-button').filter({ hasText: 'Back to Anemones' }).first().click();
             await page.locator('.dashboard-tile').filter({ hasText: 'Other sea anemones' }).first().click();
             const rockFlowerImage = page.locator('.candidate-research-grid img');
             await rockFlowerImage.waitFor({ state: 'visible', timeout: 10000 });
-            if (await rockFlowerImage.evaluate(image => !image.complete || image.naturalWidth === 0)) throw new Error('Rock Flower Anemone image did not load.');
+            await rockFlowerImage.scrollIntoViewIfNeeded();
+            await page.waitForFunction(() => {
+              const image = document.querySelector('.candidate-research-grid img');
+              return !!image && image.complete;
+            }, { timeout: 30000 });
+            const rockFlowerImageState = await rockFlowerImage.evaluate(image => ({ src: image.currentSrc || image.src, width: image.naturalWidth }));
+            if (rockFlowerImageState.width === 0) throw new Error('Rock Flower Anemone image did not load: ' + JSON.stringify(rockFlowerImageState));
             console.log('PASS: Marine Anemones group contains seven candidates and all six attributed exact images load.');
 
             await page.goto('https://spanseg-gif.github.io/AA/', { waitUntil: 'domcontentloaded', timeout: 60000 });
@@ -567,8 +581,13 @@ jobs:
             await africanOnion.waitFor({ state: 'visible', timeout: 15000 });
             const onionImage = africanOnion.locator('.plant-list-thumb img');
             await onionImage.waitFor({ state: 'visible', timeout: 10000 });
-            const onionImageState = await onionImage.evaluate(image => ({ complete: image.complete, width: image.naturalWidth }));
-            if (!onionImageState.complete || onionImageState.width === 0) throw new Error('African Onion Plant thumbnail did not load.');
+            await onionImage.scrollIntoViewIfNeeded();
+            await page.waitForFunction(() => {
+              const image = document.querySelector('.plant-list-thumb img');
+              return !!image && image.complete;
+            }, { timeout: 30000 });
+            const onionImageState = await onionImage.evaluate(image => ({ src: image.currentSrc || image.src, width: image.naturalWidth }));
+            if (onionImageState.width === 0) throw new Error('African Onion Plant thumbnail did not load: ' + JSON.stringify(onionImageState));
             console.log('PASS: African Onion Plant appears under Freshwater with a loaded photo thumbnail.');
 
             await page.goto('https://spanseg-gif.github.io/AA/', { waitUntil: 'domcontentloaded', timeout: 60000 });
