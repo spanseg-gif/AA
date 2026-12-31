@@ -1,0 +1,178 @@
+import { createPendingFishResearchProfile, type FishResearchProfile } from './fish-research-profiles';
+
+const make = (id: string, data: Partial<Omit<FishResearchProfile, 'id' | 'status'>>): FishResearchProfile => ({
+  ...createPendingFishResearchProfile(id), ...data, id, status: 'research-incomplete',
+  reviewedOn: '2026-12-31', southAfricaLegal: ''
+});
+
+/** Species-specific Corydoradinae research applied to existing freshwater catalogue IDs. */
+export const FRESHWATER_FISH_RESEARCH_BATCH_08: Record<string, FishResearchProfile> = {
+  'brochis-agassizii': make('brochis-agassizii', {
+    identification: 'Spotted Cory — Brochis agassizii, formerly Corydoras agassizii. The trade name is often misapplied to similar-looking fish; identification can remain uncertain even when locality is supplied.',
+    adultSizeAndFootprint: 'Specialist profile records up to about 7 cm standard length. A validated minimum aquarium footprint was not stated; provide a broad, clean bottom area for a social group.',
+    originAndHabitat: 'Amazon basin near the Brazil–Peru border, with records from the Rio Nanay. Wider distribution remains unclear.',
+    waterAndStability: 'Specialist guidance: 22–27°C, pH 6.0–8.0 and GH 2–12 dGH. Maintain stable, clean water and avoid abrupt changes.',
+    flowOxygenSubstrate: 'Use fine sand or rounded gravel kept scrupulously clean, with secure cover. Provide good oxygenation and avoid dirty substrate that can damage barbels.',
+    socialBehaviour: 'Peaceful and gregarious. Keep at least four, preferably six or more of the same species; do not assume a mixed Cory group replaces a same-species shoal.',
+    dietAndHealth: 'Foraging omnivore. Offer sinking complete foods and small live/frozen foods such as bloodworm and Tubifex. Do not rely on leftovers or treat the fish as an aquarium cleaner.',
+    lifespanGrowthSourcing: 'Captive lifespan is not confirmed. Verify identity carefully because the name is frequently applied to other spotted Brochis forms.',
+    breeding: 'Species-specific captive breeding details remain incomplete; do not substitute a related species’ protocol without labelling it as genus-level guidance.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Generally peaceful with similarly sized, calm fish sharing its water range. Avoid predators and aggressive bottom-dwellers; ensure access to sinking foods.' },
+    unresolved: ['Confirm a reliable minimum footprint and mature adult group needs.', 'Verify captive lifespan, breeding protocol and fry first foods.', 'Complete feeding frequency, portion sizes and signs of under-/overfeeding.', 'Complete South African legal and provenance checks.'],
+    sources: [{label:'Seriously Fish',url:'https://www.seriouslyfish.com/species/brochis-agassizii'}]
+  }),
+  'hoplisoma-armatum': make('hoplisoma-armatum', {
+    identification: 'Armatus Corydoras — Hoplisoma armatum, formerly Corydoras armatum. Confirm identification against similar patterned Corydoradinae before assigning a trade specimen.',
+    adultSizeAndFootprint: 'Species-specific adult size and minimum footprint should be confirmed from the full specialist account; do not invent a litre minimum.',
+    originAndHabitat: 'Freshwater South American armoured catfish. Detailed locality and habitat data need confirmation from the full species account.',
+    waterAndStability: 'Specialist guidance: 22–26°C, pH 6.0–7.5 and GH 2–12 dGH. Maintain stable, clean water.',
+    flowOxygenSubstrate: 'Use fine sand or rounded gravel kept clean, provide cover and maintain good oxygenation. Avoid undergravel filtration and accumulated waste around the barbels.',
+    socialBehaviour: 'Peaceful and gregarious. Keep at least four, preferably six or more of the same species.',
+    dietAndHealth: 'Foraging omnivore. Use complete sinking foods with small live/frozen supplements such as bloodworm and Tubifex; it must receive its own food rather than relying on leftovers.',
+    lifespanGrowthSourcing: 'Captive lifespan and sourcing information remain unverified.',
+    breeding: 'Corydoradinae are egg layers, but a species-specific spawning and fry-rearing protocol was not confirmed in this pass.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Suitable with peaceful fish sharing its water and temperature needs. Avoid predators, aggressive bottom-dwellers and food competition.' },
+    unresolved: ['Verify adult size, natural range and minimum footprint.', 'Verify captive lifespan and species-specific reproduction.', 'Complete feeding schedule and measured portions.', 'Complete South African legal and provenance checks.'],
+    sources: [{label:'Seriously Fish',url:'https://www.seriouslyfish.com/species/hoplisoma-armatum'}]
+  }),
+  'hoplisoma-cruziense': make('hoplisoma-cruziense', {
+    identification: 'Santa Cruz Cory — Hoplisoma cruziense, a species formerly placed in Corydoras. Confirm trade specimens against diagnostic features.',
+    adultSizeAndFootprint: 'Species-specific adult size and minimum footprint require confirmation from the full account; provide a broad bottom area for a social group.',
+    originAndHabitat: 'Freshwater South American Corydoradinae. The species name refers to its Santa Cruz association; exact range details require further checking.',
+    waterAndStability: 'Specialist guidance: 20–28°C, pH 6.0–8.5 and GH 2–12 dGH. The broad range should not be interpreted as a reason for rapid swings; prioritise stability.',
+    flowOxygenSubstrate: 'Use fine sand or clean rounded gravel, provide cover and keep the bottom free of accumulated waste. Maintain well-oxygenated water.',
+    socialBehaviour: 'Peaceful, social bottom-dweller. Keep at least four, preferably six or more of the same species.',
+    dietAndHealth: 'Foraging omnivore; offer sinking prepared foods and appropriately sized live/frozen invertebrates. Do not rely on leftovers from other fish.',
+    lifespanGrowthSourcing: 'Captive lifespan and trade sourcing remain unresolved.',
+    breeding: 'Species-specific captive breeding and fry-rearing details were not verified in this pass.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Peaceful community fish when kept with calm, similarly sized species and suitable bottom space. Avoid large predators and aggressive bottom-dwellers.' },
+    unresolved: ['Verify adult size, locality and minimum footprint.', 'Confirm breeding behaviour and fry first foods.', 'Complete feeding frequency, portions and health checks.', 'Complete South African legal and provenance checks.'],
+    sources: [{label:'Seriously Fish',url:'https://www.seriouslyfish.com/species/hoplisoma-cruziense'}]
+  }),
+  'hoplisoma-duplicareum': make('hoplisoma-duplicareum', {
+    identification: 'False Adolfo’s Cory — Hoplisoma duplicareum, formerly Corydoras duplicareus. It belongs to a group of similarly patterned Rio Negro Corydoradinae; verify exact identity.',
+    adultSizeAndFootprint: 'Small-to-medium Corydoradinae. The reviewed specialist extract did not establish a reliable adult maximum or minimum footprint.',
+    originAndHabitat: 'Upper Rio Negro basin, Brazil; associated with soft, acidic blackwater habitats.',
+    waterAndStability: 'Specialist guidance: 20–26°C, pH 4.0–7.0 and GH 1–5 dGH. Maintain soft water and excellent stability; wild blackwater conditions should not be recreated through abrupt acidification.',
+    flowOxygenSubstrate: 'Use fine sand or clean rounded gravel, secure cover and gentle-to-moderate flow with good oxygenation. Keep the substrate scrupulously clean.',
+    socialBehaviour: 'Peaceful and gregarious; keep at least four, preferably six or more of the same species.',
+    dietAndHealth: 'Foraging omnivore. Offer complete sinking foods and small live/frozen foods such as bloodworm and Tubifex. Never rely on leftovers.',
+    lifespanGrowthSourcing: 'Captive lifespan and reliable trade-source information remain unresolved.',
+    breeding: 'Egg layer. A specialist account reports eggs deposited on the substrate or around the water line; fry protocol remains to be verified.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Suitable with small, peaceful soft-water fish. Avoid larger or boisterous tankmates that may intimidate or outcompete it.' },
+    unresolved: ['Confirm adult size and aquarium footprint from a full species account.', 'Verify captive lifespan and fry-rearing method.', 'Complete feeding frequency and portions.', 'Complete South African legal and provenance checks.'],
+    sources: [{label:'Seriously Fish',url:'https://www.seriouslyfish.com/species/hoplisoma-duplicareum'},{label:'Aqua Group',url:'https://aquagroup.co.uk/products/duplicate-cory-hoplisoma-duplicareum'}]
+  }),
+  'gastrodermus-elegans': make('gastrodermus-elegans', {
+    identification: 'Elegant Corydoras — Gastrodermus elegans, formerly Corydoras elegans. A patterned Corydoradinae with multiple locality forms; verify the identity of trade stock.',
+    adultSizeAndFootprint: 'A reliable species-specific adult maximum and minimum footprint were not confirmed from the available extract. Provide a broad bottom area for a group.',
+    originAndHabitat: 'South American freshwater Corydoradinae. Exact collection localities and habitat preferences need further verification.',
+    waterAndStability: 'Specialist guidance: 20–26°C, pH 6.0–7.5 and GH 1–15 dGH. Maintain stable, clean water.',
+    flowOxygenSubstrate: 'Use fine sand or clean rounded gravel, cover and good oxygenation. Keep the substrate clean to protect barbels.',
+    socialBehaviour: 'Peaceful, gregarious and suitable for a calm community. Keep at least four, preferably six or more of the same species.',
+    dietAndHealth: 'Foraging omnivore. Feed complete sinking foods plus small live/frozen foods such as bloodworm and Tubifex. Do not rely on leftovers.',
+    lifespanGrowthSourcing: 'Captive lifespan and sourcing remain unresolved.',
+    breeding: 'Species-specific breeding and fry-rearing information requires further research.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Generally suitable with calm, similarly sized fish and compatible water needs. Avoid predators and competitive bottom-feeders.' },
+    unresolved: ['Verify adult size, locality and minimum footprint.', 'Verify breeding protocol and captive lifespan.', 'Complete feeding schedule, portion sizes and health guidance.', 'Complete South African legal and provenance checks.'],
+    sources: [{label:'Seriously Fish',url:'https://www.seriouslyfish.com/species/gastrodermus-elegans'}]
+  }),
+  'hoplisoma-habrosum': make('hoplisoma-habrosum', {
+    identification: 'Salt-and-pepper catfish — Hoplisoma habrosum, formerly Corydoras habrosus. It is a very small Corydoradinae; do not confuse it with similarly named salt-and-pepper Cory forms.',
+    adultSizeAndFootprint: 'Fishkeeper reports about 4 cm maximum length. Use a mature, planted aquarium with a broad clean bottom; a precise minimum footprint was not established here.',
+    originAndHabitat: 'Upper Orinoco basin in Colombia and Venezuela. Inhabits marginal zones of tributary streams and heavily vegetated seasonal wetlands.',
+    waterAndStability: 'Fishkeeper guidance: 22–26°C, pH 6.0–7.2 and hardness up to 12 dH. Soft, slightly acidic water is preferred long term.',
+    flowOxygenSubstrate: 'Use fine sand or smooth, clean substrate, dense planting and sheltered margins. Maintain good oxygenation and scrupulous substrate hygiene.',
+    socialBehaviour: 'Peaceful shoaling fish. Keep at least four, preferably six or more of the same species. Its small size makes it vulnerable to intimidation by larger tankmates.',
+    dietAndHealth: 'Foraging omnivore. Offer small sinking foods, granules and appropriately sized frozen/live foods. Make sure food reaches the bottom and every fish feeds.',
+    lifespanGrowthSourcing: 'Captive lifespan and sourcing details remain unresolved.',
+    breeding: 'Species-specific breeding and fry-rearing details require further verification.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Best with tiny, peaceful fish. Avoid larger community fish that may prey on or intimidate it and ensure small food particles reach the bottom.' },
+    unresolved: ['Verify adult size and minimum group footprint.', 'Verify breeding and fry first foods.', 'Complete feeding frequency, portions and health signs.', 'Complete South African legal and provenance checks.'],
+    sources: [{label:'Fishkeeper',url:'https://www.fishkeeper.co.uk/fish/freshwater/catfish/salt-pepper-cory'}]
+  }),
+  'brochis-haraldschultzi': make('brochis-haraldschultzi', {
+    identification: 'Mosaic Cory — Brochis haraldschultzi, formerly Corydoras haraldschultzi. It resembles Sterbai Cory but has a longer snout and grows larger; verify trade identity.',
+    adultSizeAndFootprint: 'Specialist guidance records up to about 8.5 cm standard length and recommends a base around 120 × 30 cm.',
+    originAndHabitat: 'Associated with the Rio Guaporé (Río Iténez) in northeastern Bolivia and western Brazil. Its habitat is described as warm, clear, acidic and tannin-stained.',
+    waterAndStability: 'Specialist guidance: 24–28°C, pH 5.5–7.5 and GH 2–10 dGH. Maintain stable temperature and clean water.',
+    flowOxygenSubstrate: 'Fine sand is ideal; rounded gravel is acceptable if kept scrupulously clean. Provide cover and strong oxygenation.',
+    socialBehaviour: 'Peaceful and social. Keep at least four, preferably six or more of the same species.',
+    dietAndHealth: 'Foraging omnivore. Feed complete sinking foods and varied live/frozen foods such as bloodworm and Artemia. Do not rely on leftovers.',
+    lifespanGrowthSourcing: 'Captive lifespan remains unverified. Confirm identity because it can be mistaken for Sterbai Cory.',
+    breeding: 'Species-specific captive breeding protocol and fry development need further research.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Generally peaceful with similarly sized, calm fish. Avoid aggressive bottom-dwellers and maintain enough bottom space for the group.' },
+    unresolved: ['Confirm locality and adult size from additional taxonomic sources.', 'Verify lifespan and reproduction.', 'Complete feeding schedule and portions.', 'Complete South African legal and provenance checks.'],
+    sources: [{label:'Seriously Fish',url:'https://www.seriouslyfish.com/species/brochis-haraldschultzi'},{label:'ScotCat',url:'https://www.scotcat.com/callichthyidae/brochis_haraldschultzi.htm'}]
+  }),
+  'brochis-imitator': make('brochis-imitator', {
+    identification: 'Imitator Cory — Brochis imitator, formerly Corydoras imitator. It is one of several Rio Negro Corydoradinae with a dark oblique dorsal bar and can be confused with related species.',
+    adultSizeAndFootprint: 'Specialist guidance records up to about 6.5 cm standard length and recommends a base around 90 × 30 cm.',
+    originAndHabitat: 'Endemic to the upper Rio Negro basin in northern Brazil. Inhabits pristine blackwater tributaries and flooded forest with tea-coloured water and very low hardness.',
+    waterAndStability: 'Specialist guidance: 20–26°C, pH 4.0–7.0 and GH 1–5 dGH. Wild fish may do best in the softer, more acidic part of the range; maintain stability.',
+    flowOxygenSubstrate: 'Use fine sand or clean rounded gravel, provide cover and keep the substrate pristine. Maintain good oxygenation without excessive current.',
+    socialBehaviour: 'Peaceful and gregarious. Keep at least four, preferably six or more of the same species.',
+    dietAndHealth: 'Foraging omnivore. Offer complete sinking foods and small live/frozen foods such as bloodworm and Tubifex. Do not rely on leftovers or aquarium-cleaning behaviour.',
+    lifespanGrowthSourcing: 'Captive lifespan and source-population data remain unresolved; ensure stock is not misidentified as another Rio Negro Cory.',
+    breeding: 'Species-specific breeding and fry-rearing details remain unverified.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Suitable only with peaceful small soft-water fish. Avoid boisterous tankmates and hard-water species; maintain feeding access at the bottom.' },
+    unresolved: ['Verify lifespan and minimum group footprint.', 'Confirm breeding and fry protocol.', 'Complete feeding frequency, portions and health signs.', 'Complete South African legal and provenance checks.'],
+    sources: [{label:'Seriously Fish',url:'https://www.seriouslyfish.com/species/brochis-imitator'}]
+  }),
+  'hoplisoma-kanei': make('hoplisoma-kanei', {
+    identification: 'Kane’s Cory — Hoplisoma kanei, formerly Corydoras kanei; also associated with C-numbers C026 and C046. It may be confused with H. atropersonatum.',
+    adultSizeAndFootprint: 'Specialist guidance records up to about 5 cm standard length and recommends a base around 90 × 30 cm.',
+    originAndHabitat: 'Appears native to the Rio Negro basin in Brazil, possibly restricted to the Rio Branco drainage; exact distribution remains unclear.',
+    waterAndStability: 'Specialist guidance: 20–26°C, pH 5.5–7.5 and GH 2–10 dGH. Maintain stable, clean water.',
+    flowOxygenSubstrate: 'Use fine sand or clean rounded gravel, cover and good oxygenation. Keep substrate clean to protect barbels.',
+    socialBehaviour: 'Peaceful, gregarious bottom-dweller. Keep at least four, preferably six or more of the same species.',
+    dietAndHealth: 'Foraging omnivore; offer complete sinking foods and small live/frozen invertebrates. Do not rely on leftovers.',
+    lifespanGrowthSourcing: 'Captive lifespan and population-specific trade sourcing remain unresolved.',
+    breeding: 'Species-specific breeding and fry-rearing details require further research.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Suitable with calm, similarly sized fish sharing its water needs. Avoid large predators and aggressive bottom-dwellers.' },
+    unresolved: ['Verify adult size, exact range and distinguishing features against H. atropersonatum.', 'Verify lifespan and breeding.', 'Complete feeding schedule and portions.', 'Complete South African legal and provenance checks.'],
+    sources: [{label:'Seriously Fish',url:'https://www.seriouslyfish.com/species/hoplisoma-kanei'}]
+  }),
+  'hoplisoma-leucomelas': make('hoplisoma-leucomelas', {
+    identification: 'Blackfin Cory — Hoplisoma leucomelas, formerly Corydoras leucomelas; Corydoras caquetae is listed as a synonym in aquarium references.',
+    adultSizeAndFootprint: 'Fishkeeper reports about 5.5 cm maximum length. A specialist minimum footprint should be confirmed before publishing a volume recommendation.',
+    originAndHabitat: 'Upper Amazon basin across Colombia, Ecuador and Peru. Occurs in shoals in the main river channel and tributaries, including muddy-bottom blackwater habitats.',
+    waterAndStability: 'Fishkeeper guidance: 22–26°C, pH 5.5–7.0 and hardness up to 15 dH. Seriously Fish does not provide pH or hardness values in its profile extract; avoid presenting missing values as established.',
+    flowOxygenSubstrate: 'Use fine sand or clean rounded gravel, cover and good oxygenation. Maintain a clean bottom to protect barbels.',
+    socialBehaviour: 'Peaceful shoaling catfish. Fishkeeper recommends groups of five or more; AA group guidance is at least four, preferably six or more of the same species.',
+    dietAndHealth: 'Foraging omnivore. Feed sinking catfish foods and varied small frozen/live foods; ensure each fish receives food rather than relying on tank leftovers.',
+    lifespanGrowthSourcing: 'Captive lifespan and detailed sourcing data remain unverified.',
+    breeding: 'Species-specific captive breeding and fry-rearing details require further research.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Generally suitable with peaceful fish sharing its soft-water and temperature needs. Avoid larger predators and aggressive bottom-dwellers.' },
+    unresolved: ['Confirm pH/hardness and aquarium footprint from additional species-specific sources.', 'Verify lifespan and breeding.', 'Complete feeding frequency, portions and health checks.', 'Complete South African legal and provenance checks.'],
+    sources: [{label:'Seriously Fish',url:'https://www.seriouslyfish.com/species/hoplisoma-leucomelas'},{label:'Fishkeeper',url:'https://www.fishkeeper.co.uk/fish/freshwater/catfish/blackfin-cory'}]
+  }),
+  'hoplisoma-loxozonum': make('hoplisoma-loxozonum', {
+    identification: 'Loxozonus Corydoras — Hoplisoma loxozonum, formerly Corydoras loxozonus. Confirm the species rather than relying on broad “banded Cory” trade labels.',
+    adultSizeAndFootprint: 'Species-specific adult maximum and minimum footprint should be confirmed from the complete specialist account.',
+    originAndHabitat: 'Freshwater South American Corydoradinae. Exact distribution details require additional verification.',
+    waterAndStability: 'Specialist guidance: 21–24°C, pH 6.0–7.2 and GH 2–12 dGH. This species prefers cooler water than many tropical community fish.',
+    flowOxygenSubstrate: 'Use fine sand, smooth rocks and bogwood, with thick planting and some floating cover. Provide surface turbulence and well-oxygenated water; keep the substrate scrupulously clean.',
+    socialBehaviour: 'Very peaceful and more confident with conspecifics. Keep at least four, preferably six or more of the same species.',
+    dietAndHealth: 'Foraging omnivore. Accepts sinking prepared foods and small live/frozen foods such as bloodworm, brine shrimp and chopped earthworm.',
+    lifespanGrowthSourcing: 'Captive lifespan and source-population details remain unresolved.',
+    breeding: 'Species-specific breeding and fry-rearing protocol needs further verification.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Suitable with peaceful fish that tolerate its cooler temperature range. Avoid warm-water-only tankmates and aggressive bottom-dwellers.' },
+    unresolved: ['Verify adult size and minimum footprint.', 'Verify lifespan and reproduction.', 'Complete feeding schedule, portion sizes and health signs.', 'Complete South African legal and provenance checks.'],
+    sources: [{label:'Seriously Fish',url:'https://www.seriouslyfish.com/species/hoplisoma-loxozonum'}]
+  }),
+  'osteogaster-melanotaenia': make('osteogaster-melanotaenia', {
+    identification: 'Green-gold Cory — Osteogaster melanotaenia, formerly Corydoras melanotaenia. Retain the current genus placement; older Corydoras references may use the former combination.',
+    adultSizeAndFootprint: 'A reliable species-specific adult maximum and minimum footprint were not confirmed in this pass. Provide a broad, clean bottom area for a social group.',
+    originAndHabitat: 'Freshwater South American Corydoradinae. Specialist care notes describe blackwater-style conditions as one suitable approach, while also noting it can do well in a planted aquarium.',
+    waterAndStability: 'Specialist guidance: 20–23°C, pH 6.0–7.2 and GH 2–15 dGH. It prefers cooler water than many tropical species; maintain stable conditions.',
+    flowOxygenSubstrate: 'Fine sand or clean smooth substrate, wood and leaf cover, and dimmer lighting can be used. A planted setup is also possible. Keep substrate scrupulously clean; poor conditions can damage barbels.',
+    socialBehaviour: 'Peaceful and social. Keep at least four, preferably six or more of the same species.',
+    dietAndHealth: 'Omnivorous and generally easy to feed. Use a quality sinking pellet/tablet as staple and supplement with Daphnia, Artemia and bloodworm.',
+    lifespanGrowthSourcing: 'Captive lifespan and source details remain unresolved.',
+    breeding: 'A specialist account describes conditioning on varied foods and triggering spawning with cooler water changes and increased oxygenation/flow; exact species-specific fry protocol needs further checking.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Suitable with peaceful fish that prefer cooler water. Avoid warm-water-only tankmates and maintain clean substrate and feeding access.' },
+    unresolved: ['Verify adult size and minimum footprint.', 'Verify breeding/fry protocol and lifespan.', 'Complete feeding frequency and portions.', 'Complete South African legal and provenance checks.'],
+    sources: [{label:'Seriously Fish',url:'https://www.seriouslyfish.com/species/osteogaster-melanotaenia'}]
+  })
+};
