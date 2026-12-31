@@ -3817,5 +3817,14 @@
     "imageStatus": "needs_review",
     "imageReviewedAt": "2026-12-31",
     "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Phimochirus operculatus. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "za-marine-nassarius-margaritifer": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/64746917/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/40841631",
+    "imageCredit": "(c) Diogo Luiz, some rights reserved (CC BY)",
+    "imageLicense": "CC BY (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-31",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Nassarius margaritifer. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
   }
 }
