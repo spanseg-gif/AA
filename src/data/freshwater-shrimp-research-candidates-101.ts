@@ -1,5 +1,7 @@
 import type { CatalogueResearchCandidate } from './catalogue-research';
 
+const legal = 'South African home keeping, import, collection, possession, provincial movement, purchase, sale and lawful specimen provenance are NOT YET CHECKED. These are non-domestic alien freshwater crustaceans. NEMBA section 65 controls restricted activities involving alien species unless a valid section 66 exemption applies. The 2020 Notice 2 exemption is conditional on lawful pre-commencement presence or a later risk-assessed, authorised import entered in SANBI’s register. Absence from NEMBA List 9 is not legal clearance. Never release shrimp, offspring or aquarium water into natural waters.';
+
 export const FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_101: CatalogueResearchCandidate[] = [
   {
     id: 'caridina-multidentata',
