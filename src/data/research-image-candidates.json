@@ -3664,5 +3664,17 @@
     "imageTargetScientificName": "Diloma sinensis",
     "imageReviewedAt": "2026-12-31",
     "imageNotes": "Provisional common-name or alias match. Treat as a lookalike candidate only and confirm the species visually before use."
+  },
+  "za-marine-diloma-tabularis": {
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Naturalis_Biodiversity_Center_-_RMNH.MOL.142577_-_Oxystele_tabularis_%28Krauss%2C_1848%29_-_Trochidae_-_Mollusc_shell.jpeg/1280px-Naturalis_Biodiversity_Center_-_RMNH.MOL.142577_-_Oxystele_tabularis_%28Krauss%2C_1848%29_-_Trochidae_-_Mollusc_shell.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.MOL.142577_-_Oxystele_tabularis_(Krauss%2C_1848)_-_Trochidae_-_Mollusc_shell.jpeg",
+    "imageCredit": "Krauss, 1848",
+    "imageLicense": "CC0",
+    "imageStatus": "needs_review",
+    "imageMatchType": "lookalike",
+    "imageTargetId": "za-marine-diloma-tabularis",
+    "imageTargetScientificName": "Diloma tabularis",
+    "imageReviewedAt": "2026-12-31",
+    "imageNotes": "Provisional common-name or alias match. Treat as a lookalike candidate only and confirm the species visually before use."
   }
 }
