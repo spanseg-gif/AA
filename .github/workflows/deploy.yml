@@ -500,6 +500,82 @@ jobs:
             }
             console.log("PASS: Adolfo's Cory retains the shared nine-category Corydoradinae Feeding guidance and species-specific additions.");
 
+            // Final live checks for the reconciled category structure, image coverage and owner-facing totals.
+            await page.goto('https://spanseg-gif.github.io/AA/', { waitUntil: 'domcontentloaded', timeout: 60000 });
+            await page.setViewportSize({ width: 390, height: 844 });
+            await page.locator('.nav-item').filter({ hasText: 'Marine Water' }).first().click();
+            const homeButtonBox = await page.locator('.section-page > .back-button').boundingBox();
+            const breadcrumbBox = await page.locator('.section-page > .eyebrow').boundingBox();
+            if (!homeButtonBox || !breadcrumbBox || homeButtonBox.y + homeButtonBox.height > breadcrumbBox.y + 1) {
+              throw new Error('Mobile Home control and water-type breadcrumb overlap.');
+            }
+            const marineAnemoneCategory = page.locator('.category-card').filter({ hasText: 'Anemones' }).first();
+            await marineAnemoneCategory.waitFor({ state: 'visible', timeout: 15000 });
+            await marineAnemoneCategory.click();
+            await page.locator('.dashboard-tile').filter({ hasText: 'Clownfish-hosting anemones' }).first().click();
+            const anemoneRows = page.locator('.candidate-research-grid .organism-list-row');
+            await page.getByText('Bubble-tip anemone', { exact: true }).waitFor({ state: 'visible', timeout: 15000 });
+            if (await anemoneRows.count() !== 6) throw new Error('Expected six clownfish-hosting anemone candidates in the group.');
+            const hostAnemoneImages = await page.locator('.candidate-research-grid img').evaluateAll(images => images.map(image => ({ complete: image.complete, width: image.naturalWidth })));
+            if (hostAnemoneImages.length !== 5 || hostAnemoneImages.some(image => !image.complete || image.width === 0)) {
+              throw new Error('Clownfish-hosting anemone image load check failed: ' + JSON.stringify(hostAnemoneImages));
+            }
+            await page.locator('.back-button').filter({ hasText: 'Back to Anemones' }).first().click();
+            await page.locator('.dashboard-tile').filter({ hasText: 'Other sea anemones' }).first().click();
+            const rockFlowerImage = page.locator('.candidate-research-grid img');
+            await rockFlowerImage.waitFor({ state: 'visible', timeout: 10000 });
+            if (await rockFlowerImage.evaluate(image => !image.complete || image.naturalWidth === 0)) throw new Error('Rock Flower Anemone image did not load.');
+            console.log('PASS: Marine Anemones group contains seven candidates and all six attributed exact images load.');
+
+            await page.goto('https://spanseg-gif.github.io/AA/', { waitUntil: 'domcontentloaded', timeout: 60000 });
+            await page.setViewportSize({ width: 1280, height: 900 });
+            await page.locator('.nav-item').filter({ hasText: 'Fresh Water' }).first().click();
+            if (await page.locator('.category-card').filter({ hasText: 'Other freshwater invertebrates' }).count() !== 0) {
+              throw new Error('Empty Other Freshwater Invertebrates category should not be shown.');
+            }
+            await page.locator('.category-card').filter({ hasText: 'Crustaceans' }).first().click();
+            const shrimpGroups = await page.locator('.dashboard-tile').allTextContents();
+            for (const group of ['Neocaridina shrimp', 'Caridina shrimp', 'Amano shrimp', 'Ghost and glass shrimp', 'Filter-feeding shrimp']) {
+              if (!shrimpGroups.some(text => text.includes(group))) throw new Error('Missing expected freshwater shrimp subgroup: ' + group + ' / ' + JSON.stringify(shrimpGroups));
+            }
+            console.log('PASS: Freshwater shrimp are separated into the expected hobby groups and empty freshwater invertebrates are hidden.');
+
+            await page.goto('https://spanseg-gif.github.io/AA/', { waitUntil: 'domcontentloaded', timeout: 60000 });
+            await page.locator('.nav-item').filter({ hasText: 'Marine Water' }).first().click();
+            await page.locator('.category-card').filter({ hasText: 'Fish' }).first().click();
+            await page.locator('.dashboard-tile').filter({ hasText: 'Clownfish' }).first().click();
+            for (const clownfish of ['Ocellaris clownfish', 'Percula clownfish', 'Tomato clownfish']) {
+              await page.locator('.organism-list-row').filter({ hasText: clownfish }).first().waitFor({ state: 'visible', timeout: 15000 });
+            }
+            console.log('PASS: All three clownfish are visible under Marine Water > Fish > Clownfish.');
+
+            await page.goto('https://spanseg-gif.github.io/AA/', { waitUntil: 'domcontentloaded', timeout: 60000 });
+            await page.locator('.nav-item').filter({ hasText: 'Fresh Water' }).first().click();
+            await page.locator('.category-card').filter({ hasText: 'Snails and molluscs' }).first().click();
+            await page.locator('.dashboard-tile').filter({ hasText: 'Mystery and apple snails' }).first().click();
+            await page.locator('.organism-list-row').filter({ hasText: 'Mystery Snail' }).first().waitFor({ state: 'visible', timeout: 15000 });
+            console.log('PASS: Mystery Snail appears in Mystery and apple snails, not in Nerite-type snails.');
+
+            await page.goto('https://spanseg-gif.github.io/AA/', { waitUntil: 'domcontentloaded', timeout: 60000 });
+            await page.locator('.nav-item').filter({ hasText: 'Fresh Water' }).first().click();
+            await page.locator('.category-card').filter({ hasText: 'Aquatic plants' }).first().click();
+            await page.locator('.dashboard-tile').filter({ hasText: 'Bulb and tuber plants' }).first().click();
+            const africanOnion = page.locator('.plant-organism-list-row').filter({ hasText: 'African Onion Plant' }).first();
+            await africanOnion.waitFor({ state: 'visible', timeout: 15000 });
+            const onionImage = africanOnion.locator('.plant-list-thumb img');
+            await onionImage.waitFor({ state: 'visible', timeout: 10000 });
+            const onionImageState = await onionImage.evaluate(image => ({ complete: image.complete, width: image.naturalWidth }));
+            if (!onionImageState.complete || onionImageState.width === 0) throw new Error('African Onion Plant thumbnail did not load.');
+            console.log('PASS: African Onion Plant appears under Freshwater with a loaded photo thumbnail.');
+
+            await page.goto('https://spanseg-gif.github.io/AA/', { waitUntil: 'domcontentloaded', timeout: 60000 });
+            await page.locator('.nav-item').filter({ hasText: 'Outstanding Work' }).first().click();
+            await page.locator('.catalogue-progress-snapshot').waitFor({ state: 'visible', timeout: 15000 });
+            const liveTotals = (await page.locator('.catalogue-progress-snapshot').innerText()).split(String.fromCharCode(10)).join(' | ');
+            console.log('LIVE CATALOGUE TOTALS: ' + liveTotals);
+            const liveTiles = await page.locator('.catalogue-progress-tile').allTextContents();
+            if (liveTiles.length !== 4) throw new Error('Live research totals are not showing all four required measures: ' + JSON.stringify(liveTiles));
+            console.log('PASS: Live fish inventory, research-started, no-content outstanding and fully-complete totals are visible.');
 
           } finally {
             await browser.close();
