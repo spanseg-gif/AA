@@ -40,7 +40,7 @@ export const FRESHWATER_MOLLUSC_RESEARCH_CANDIDATES_104: CatalogueResearchCandid
     commonName: 'Orange Volcano Rabbit Snail',
     scientificName: 'Tylomelania sp. (orange-bodied Sulawesi trade form; exact species unconfirmed)',
     category: 'Snails and molluscs',
-    subcategory: 'Other freshwater molluscs',
+    subcategory: 'Rabbit snails',
     waterTypes: ['Freshwater'],
     aliases: ['Orange Rabbit Snail', 'Orange Volcano Rabbit Snail', 'Orange Tylomelania', 'Sulawesi Rabbit Snail'],
     summary: 'An orange-bodied Sulawesi rabbit-snail trade form listed by a South African aquarium retailer. The trade name alone does not establish a particular Tylomelania species.',
