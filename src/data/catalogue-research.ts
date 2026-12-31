@@ -20,7 +20,7 @@ export type CatalogueResearchCandidate = {
   summary?: string;
   caution?: string;
   sourceUrl?: string;
-  batch?: 1 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60 | 61 | 62 | 63 | 64 | 65 | 66 | 67 | 68 | 69 | 70 | 71 | 72 | 73 | 74 | 75 | 76 | 77 | 78 | 79 | 80 | 81 | 83 | 84 | 86 | 87 | 88 | 89 | 90 | 91 | 92 | 93 | 94 | 95 | 96 | 97 | 98;
+  batch?: 1 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60 | 61 | 62 | 63 | 64 | 65 | 66 | 67 | 68 | 69 | 70 | 71 | 72 | 73 | 74 | 75 | 76 | 77 | 78 | 79 | 80 | 81 | 83 | 84 | 86 | 87 | 88 | 89 | 90 | 91 | 92 | 93 | 94 | 95 | 96 | 97 | 98 | 99;
   aliases?: string[];
   references?: string[];
   researchNotes?: string[];
@@ -3592,6 +3592,40 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATAL
       'This species can graze surfaces and filter-feed. It needs access to fine suspended food, biofilm and detritus; a very clean aquarium may not provide enough food. Some aquarium keepers report difficulty maintaining it long term when the available food is insufficient.',
       'It is viviparous: young develop within the parent and are born alive. Reproduction is slower than that of common pest snails, but exact birth intervals should not be promised.',
       'Pre-add screen: no exact match was found in NEMBA 2020 List 9 or the AA legal-exclusion register. The official CITES Checklist was searched for Filopaludina martensi and the family Viviparidae; no exact species or applicable higher-taxon listing was identified. These screens do not grant blanket home-keeping or import permission.'
+    ],
+    reviewedOn: '2026-12-31',
+    status: 'Research candidate — not verified for stocking advice'
+  },
+
+  {
+    id: 'planorbella-duryi',
+    commonName: 'Ramshorn Snail',
+    scientificName: 'Planorbella duryi',
+    aliases: ['Seminole Ramshorn', 'Florida Ramshorn', 'Helisoma duryi', 'Planorbis duryi'],
+    category: 'Snails and molluscs',
+    subcategory: 'Other freshwater molluscs',
+    waterTypes: ['Freshwater'],
+    summary: 'A small, air-breathing freshwater snail with a flat, coiled shell. It grazes algae, biofilm and detritus in aquariums.',
+    caution: 'Research-only candidate, not a stocking approval. South African shops list this species by name. Adults are usually around 2–3 cm; one South African listing gives 1–2 cm sale size. Aquarium guidance commonly falls around 20–28°C and pH 6.5–8.0, but these are broad retailer ranges, not a verified multi-source optimum. It eats soft algae, biofilm, leftover food and decaying plant matter; excess feeding can drive population growth. It lays egg masses and does not reproduce by self-fertilisation, so do not claim that a single snail will establish a breeding population. It is an introduced North American species recorded in South Africa through the aquarium trade; research reports it as established but not invasive in the country. Prevent escape and never release aquarium snails, eggs, plants or water into natural waters. South African home keeping remains NOT YET CHECKED across all provinces.',
+    sourceUrl: 'https://nathab.co.za/product/ramshorn-snail/',
+    batch: 99,
+    references: [
+      'https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=129831',
+      'https://www.wrc.org.za/wp-content/uploads/mdocs/TT-182-02.pdf#page=105',
+      'https://bioone.org/journals/African-Invertebrates/volume-56/issue-1/afin.056.0102/Two-Asian-Freshwater-Snails-Newly-Introduced-into-South-Africa-and/10.5733/afin.056.0102.pdf',
+      'https://onlinelibrary.wiley.com/doi/10.1111/aje.70146',
+      'https://nathab.co.za/product/ramshorn-snail/',
+      'https://valleyaquariums.co.za/product/ramshorn-snail/',
+      'https://www.dffe.gov.za/sites/default/files/legislations/nemba_invasivespecieslist_g43726gon1003.pdf#page=43',
+      'https://www.iucngisd.org/gisd/pdf.php?sc=1920#page=1'
+    ],
+    researchNotes: [
+      'NCBI Taxonomy lists Planorbella duryi as the current species name and Helisoma duryi as a homotypic synonym. The Water Research Commission Freshwater Invertebrate Guide 6 treats Helisoma duryi as an alien species introduced into southern Africa via the aquarium industry; the former name is therefore retained as a searchable alias.',
+      'Nathab identifies its Ramshorn Snail as Planorbella duryi and showed stock during this review. Valley Aquariums separately lists Ramshorn Snails but only identifies them as freshwater Planorbidae, so that second listing supports the general trade presence, not species identity.',
+      'The Water Research Commission describes Helisoma duryi as rare in natural wetland systems despite being common in aquaria and ornamental ponds. It suggests inability to reproduce by self-fertilisation may limit establishment; do not claim that a lone snail can breed by itself.',
+      'A 2015 South African study of introduced freshwater snails classifies Helisoma duryi as established but not invasive in South Africa. A 2025 KwaZulu-Natal natural-history collections study also identifies Planorbella duryi as non-invasive in its KZN records. These findings do not remove the need to prevent escape or release.',
+      'The 2020 NEMBA List 9 of invasive freshwater invertebrates was checked by current name and synonym; Planorbella duryi and Helisoma duryi are not listed. Absence from List 9 is not blanket permission to import, keep, sell or move the species.',
+      'The IUCN Global Invasive Species Database records alien-range information for Planorbella duryi in southern Africa, while its entry does not provide a detailed risk assessment. This is treated as an additional alien-range signal, not proof that the species is invasive in South Africa.'
     ],
     reviewedOn: '2026-12-31',
     status: 'Research candidate — not verified for stocking advice'
