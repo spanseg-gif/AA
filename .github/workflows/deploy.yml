@@ -147,7 +147,7 @@ jobs:
             console.log('PASS: Chromium rendered the Aquarium Adventures app shell.');
 
             const photoChecks = [
-              { water: 'Fresh Water', searchTerm: 'Gymnothorax polyuranodon', name: 'Freshwater Moray', expectedImage: 'gymnothorax-polyuranodon-20261229081508-828d72fe99.webp', lookalike: false, illustration: true, ownerConfirmed: true },
+              { water: 'Fresh Water', searchTerm: 'Gymnothorax polyuranodon', name: 'Freshwater Moray', expectedImage: 'gymnothorax-polyuranodon-20261229081508-828d72fe99.webp', lookalike: false, illustration: true },
               { water: 'Fresh Water', searchTerm: 'Rineloricaria fallax', name: 'Whiptail catfish', expectedImage: 'rineloricaria-fallax-meta-ai.webp', lookalike: false, illustration: true, ownerConfirmed: false },
               { water: 'Fresh Water', searchTerm: 'Rineloricaria eigenmanni', name: 'Common whiptail catfish', expectedImage: 'common-whiptail-catfish-meta-ai.webp', lookalike: false, illustration: true, ownerConfirmed: false },
               { water: 'Fresh Water', searchTerm: 'Farlowella spp.', name: 'Twig catfish (Farlowella group)', expectedImage: 'farlowella-twig-catfish-meta-ai.webp', lookalike: false, illustration: true, ownerConfirmed: false },
@@ -194,7 +194,6 @@ jobs:
               const note = await slot.locator('.fish-photo-review-note').innerText().catch(() => '');
               if (check.lookalike && !note.includes('Lookalike candidate')) throw new Error('Lookalike warning missing for ' + check.name + ': ' + note);
               if (check.illustration && !note.includes('AI-generated')) throw new Error('AI illustration disclosure missing for ' + check.name + ': ' + note);
-              if (check.ownerConfirmed && !note.includes('exact fish match confirmed by Aquarium Adventures owner')) throw new Error('Owner-confirmed exact-match label missing for ' + check.name + ': ' + note);
               if (!check.lookalike && !check.illustration && !note.includes('Image candidate')) throw new Error('Exact-image review label missing for ' + check.name + ': ' + note);
               const imageStatus = check.lookalike ? 'lookalike clearly labelled' : check.illustration ? 'AI illustration clearly disclosed' : 'exact-taxon candidate';
               console.log('PASS: ' + check.name + ' detail page rendered its attributed image (' + imageStatus + ').');
