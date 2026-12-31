@@ -1440,24 +1440,22 @@ figure.fish-additional-photo-tile { cursor: default; }
 }
 
 
-/* Full-size catalogue profile photos must show the entire uploaded image. */
-.fish-photo-composite>.fish-photo-manage-trigger img,
-.fish-photo-composite>.fish-photo-slot img {
+/* Full-size catalogue profile photos must show the entire uploaded image.
+   FishPhotoSlot nests the primary photo inside .fish-photo-manager, so use
+   descendant selectors rather than direct-child selectors. */
+.fish-photo-composite .fish-photo-manage-trigger img,
+.fish-photo-composite .fish-photo-slot img {
   display:block;
   width:100%;
   height:auto;
   min-height:0;
-  max-height:min(70vh, 640px);
+  max-height:none;
   object-fit:contain;
   object-position:center;
   background:#f7faf9;
 }
-.fish-photo-composite>.fish-photo-manage-trigger {
-  height:auto;
-  max-height:none;
-  background:#f7faf9;
-}
-.fish-photo-composite>.fish-photo-slot {
+.fish-photo-composite .fish-photo-manage-trigger,
+.fish-photo-composite .fish-photo-slot {
   height:auto;
   min-height:0;
   max-height:none;
