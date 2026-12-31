@@ -437,5 +437,6 @@ const report = [
   '',
   summary.errors.length ? '## API errors\n\n' + summary.errors.map(error => '- `' + error.id + '`: ' + error.message).join('\n') : '## API errors\n\nNone.'
 ].join('\n') + '\n';
-fs.writeFileSync(path.join(reportDir, 'automated-inaturalist-discovery-' + date + '.md'), report);
+const runSuffix = process.env.GITHUB_RUN_ID || process.env.GITHUB_RUN_ATTEMPT || 'local-' + Date.now();
+fs.writeFileSync(path.join(reportDir, 'automated-inaturalist-discovery-' + date + '-' + runSuffix + '.md'), report);
 console.log(JSON.stringify(summary, null, 2));
