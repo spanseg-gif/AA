@@ -3151,6 +3151,55 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATAL
       "imageNotes": "Exact-species preserved shell specimen with its Naturalis museum label, collection RMNH.MOL.142931; the label uses Trochus obeliscus, a recorded synonym of Tectus pyramis. This is not a live-animal photograph. The source metadata uses Turbinidae/Trochidae; current WoRMS classification places the species in Tegulidae. Retained as a provisional identification image pending a suitable live-specimen image.",
       "status": "Research candidate — not verified for stocking advice"
     },
+    {
+      id: 'za-marine-turbo-petholatus',
+      commonName: 'Tapestry Turban Snail',
+      scientificName: 'Turbo petholatus',
+      category: 'Snails and molluscs',
+      subcategory: 'Grazing snails',
+      waterTypes: ['Marine'],
+      aliases: [
+        'Tapestry Turban',
+        "Cat's-eye Shell",
+        'Lunatica porphyria',
+        'Turbo aruginosa',
+        'Turbo cingulata',
+        'Turbo dinegrata',
+        'Turbo euthymi',
+        'Turbo humerosa',
+        'Turbo obscura',
+        'Turbo porphyrites'
+      ],
+      summary: 'A tropical Indo-Pacific turban snail that grazes algae on rock and glass. Adults are commonly reported around 6–8.5 cm, with some aquarium sources reporting up to about 9 cm.',
+      caution: 'Research-only candidate, not stocking approval. It needs a mature, stable marine aquarium with enough natural algae; if grazing is insufficient, offer suitable marine macroalgae or seaweed. It is reported to be less tolerant of sudden water changes than some other Turbo snails and may shift loose rock or coral pieces. Do not assign a universal minimum tank size, feeding schedule, stocking ratio or blanket reef-safe label. South African marine invertebrate home keeping remains NOT CHECKED YET pending written DFFE clarification of MLRA Regulation 55(1).',
+      sourceUrl: 'https://www.marinespecies.org/aphia.php?p=taxdetails&id=216382',
+      batch: 90,
+      references: [
+        'https://www.marinespecies.org/aphia.php?p=taxdetails&id=216382',
+        'https://eng.reeflex.net/tiere/6079_Turbo_petholatus.htm',
+        'https://www.reefcleaners.org/tank-cleaners/tapestry-turbo',
+        'https://www.sealifebase.ca/summary/Turbo-petholatus.html',
+        'https://www.vliz.be/imisdocs/publications/391449.pdf#page=428',
+        'https://www.dffe.gov.za/sites/default/files/gazetted_notices/nemba_invasivespecieslist_g43726gon1003.pdf',
+        'https://www.dffe.gov.za/sites/default/files/legislations/mlra_regulations_gnr1111.pdf',
+        'https://www.gov.za/sites/default/files/gcis_document/201705/40875gon476.pdf',
+        'https://cites.org/eng/app/appendices.php',
+        'https://www.dffe.gov.za/fim_rightspermit_importsexports'
+      ],
+      researchNotes: [
+        'WoRMS recognises Turbo petholatus Linnaeus, 1758 as an accepted marine species (AphiaID 216382). WoRMS search results show the accepted name and the infraspecific name Turbo petholatus thanus separately; the latter is not merged as a synonym. The Reeflex species page lists Lunatica porphyria, Turbo aruginosa, Turbo cingulata, Turbo dinegrata, Turbo euthymi, Turbo humerosa, Turbo obscura and Turbo porphyrites (a noted misspelling) as synonymised names. Turbo petholatus var. humerosus is represented by WoRMS as accepted Turbo petholatus. These aliases were checked against the active catalogue source; no accepted-name or alias collision was found.',
+        'Natural-history sources place the species in the tropical Indo-Pacific on hard bottoms and reef-associated habitat. SeaLifeBase reports a benthic marine species to 40 m; Reeflex gives a wider depth range and records Mozambique, Mauritius, Madagascar and the Indian Ocean among its occurrence areas.',
+        'Adult size sources cluster around 6–8.5 cm shell height: SeaLifeBase reports a maximum of 8.5 cm and a common size around 6 cm; Reeflex reports 6–8.5 cm; Reef Cleaners gives a maximum around 90 mm. Use about 6–9 cm as a practical planning range, not a guaranteed individual size.',
+        'Diet evidence supports algal grazing. SeaLifeBase records grazing on aquatic plants; Reeflex describes it as an algivore; Reef Cleaners reports consumption of hair algae, film algae and some complex/turf algae on rock and glass. If natural algae is insufficient, Reef Cleaners recommends edible filamentous macroalgae or seaweed sheets. No species-specific feeding frequency or portion amount was established.',
+        'Aquarium suitability evidence is mixed in strength. Reeflex lists it as easy and suggests 112 L, but Reef Cleaners cautions that it is less hardy than other Turbo snails, more sensitive to tank swings and best kept in mature, stable systems. Because the minimum-volume guidance is not independently supported and the second source gives no number, no fixed minimum tank size is assigned.',
+        'Its size and movement can dislodge unsecured rockwork or coral pieces. Its natural reef association and algae diet do not prove it is harmless to every coral or tankmate; do not label it universally reef safe.',
+        'Pre-add duplicate screen: the accepted name, common names and recorded synonyms were searched in the current canonical research source. No accepted-name, alias or ID collision was found. Turbo petholatus thanus was not merged as a synonym; Turbo petholatus var. humerosus is treated as a synonym by WoRMS.',
+        'Pre-add prohibited-list screen: the AA legal-exclusion register was checked; no exact name or alias match was found. NEMBA 2020 List 10 was checked by accepted name, recorded aliases and relevant Turbinidae/Gastropoda higher taxa; no match was identified. MLRA Regulations Annexure 9 and Marine TOPS Notice 476/2017 were checked by name and relevant higher taxa; no applicable listing was identified. Reeflex reports CITES status as Not Evaluated; do not describe this species as CITES-cleared. The reviewed CITES appendix material did not identify a Turbo petholatus listing. This is a narrow schedule comparison, not blanket legal clearance.',
+        'The Marine Living Resources Act Regulation 55(1) permit question remains unresolved for marine invertebrates. Home keeping/possession is NOT CHECKED YET pending written DFFE clarification for imported, retail-sourced and captive-bred aquarium specimens. DFFE marine ornamental import authorisation, source-country export documents, provincial movement/import rules, municipal requirements and lawful sourcing remain separate checks. Never collect it from the sea or release aquarium livestock into natural waters.'
+      ],
+      reviewedOn: '2026-12-31',
+      status: 'Research candidate — not verified for stocking advice'
+    },
   ).map(candidate => {
   const existingCaution = candidate.caution || '';
   const limpopoNote = /LIMPOPO/i.test(existingCaution)
