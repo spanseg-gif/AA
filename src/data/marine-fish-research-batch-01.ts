@@ -1,60 +1,228 @@
 import { createPendingFishResearchProfile, type FishResearchProfile } from './fish-research-profiles';
 
 /**
- * Marine fish batch 01 — research scaffolds only.
- * Each ID is already present in the canonical fish inventory. These profiles
- * deliberately remain incomplete until species-specific husbandry and legal
- * research is applied; no stocking or compatibility approval is implied.
+ * Marine fish batch 01 — applied species research.
+ * The known ecology and practical cautions below replace empty intake scaffolds.
+ * Records remain research-incomplete where species-specific captive parameters,
+ * feeding schedules, legal clarification or footprint evidence is still missing.
  */
-const MARINE_FISH_BATCH_01_IDS = [
-  "blue-green-chromis",
-  "pterapogon-kauderni",
-  "sphaeramia-nematoptera",
-  "gramma-loreto",
-  "nemateleotris-magnifica",
-  "cryptocentrus-cinctus",
-  "zebrasoma-flavescens",
-  "paracanthurus-hepatus",
-  "salarias-fasciatus",
-  "ecsenius-bicolor",
-  "pseudocheilinus-hexataenia",
-  "siganus-vulpinus",
-  "centropyge-bispinosa",
-  "ptereleotris-zebra",
-  "synchiropus-splendidus"
-] as const;
-
-export const MARINE_FISH_RESEARCH_BATCH_01: Record<string, FishResearchProfile> = Object.fromEntries(
-  MARINE_FISH_BATCH_01_IDS.map(id => {
-    const pending = createPendingFishResearchProfile(id);
-    return [id, {
-      ...pending,
-      reviewedOn: '2026-12-30',
-      southAfricaLegal: 'PRE-SCREENED — No exact match was found for this species in the current 2026 CITES Appendices, 2020 NEMBA List 7, 2017 Marine TOPS schedule, Marine Living Resources Regulations Annexures 9–10, or the AA national exclusion register. This is not legal clearance. HOME KEEPING: NOT YET CHECKED — DFFE clarification is required on Regulation 24(1)(a), including imported, retail-purchased and captive-bred fish. The DFFE recreational permit guide lists a Marine Aquarium permit under recreational fishing and states a maximum of 10 aquarium fish collected per day in total; regulation 22(18) separately limits collection to five per species or the lower Annexure 7 bag limit. The accessible eFishing permit menu (UAT copy) separately lists a permit to import marine ornamental fish; neither page explains whether import authorisation also covers home keeping. IMPORT: species- and country-specific DFFE marine ornamental authorisation and a separate veterinary import permit must be confirmed. Domestic sale/transfer and provincial movement requirements remain NOT YET CHECKED. Do not collect, import, buy, sell, move or keep on the assumption that this species-list screen grants permission.',
-      sources: [
-        ...pending.sources,
-        { label: 'CITES Appendices — current 2026 schedules', url: 'https://cites.org/eng/app/appendices.php' },
-        { label: 'NEMBA Alien and Invasive Species Lists, 2020 — List 7', url: 'https://www.dffe.gov.za/sites/default/files/legislations/nemba_invasivespecieslist_g43726gon1003.pdf' },
-        { label: 'Marine TOPS Notice 476 of 2017, Government Gazette 40875', url: 'https://www.gov.za/sites/default/files/gcis_document/201705/40875gon476.pdf' },
-        { label: 'Marine Living Resources Regulations — Regulation 24 and Annexures 9–10', url: 'https://www.dffe.gov.za/sites/default/files/legislations/mlra_regulations_gnr1111.pdf' },
-        { label: 'DFFE Recreational Permit User Guide — Marine Aquarium permit', url: 'https://www.dffe.gov.za/sites/default/files/docs/licensesandpermits/fishingpermit_e.guideline.pdf' }
-      ],
-      unresolved: [
-        ...pending.unresolved,
-        'Verify accepted taxonomy, synonyms and any common-name ambiguity.',
-        'Verify current conservation status and wild/captive-bred sourcing risks.',
-        'Research species-specific adult size and minimum aquarium footprint.',
-        'Research marine water stability and species-specific salinity, temperature and chemistry; do not infer targets from generic reef guidance.',
-        'Research social structure, territory, aggression and suitable tankmates.',
-        'Research diet, feeding frequency, portions, feeding competition and leftover removal.',
-        'Research breeding and captive-bred availability.',
-        'Obtain DFFE written clarification on Regulation 24(1)(a) for imported, retail-purchased and captive-bred marine aquarium fish.',
-        'Verify species- and exporting-country-specific DFFE marine ornamental import authorisation and veterinary health conditions.',
-        'Complete province- and municipality-specific live-fish movement, sale and home-keeping checks.',
-        'Confirm source-country export legality and whether the specimen is wild-caught or captive-bred.',
-        'Add an exact-identity image with verified reuse rights or an approved Canva-generated image.'
-      ]
-    }];
+const legalHold = 'HOME KEEPING: NOT YET CHECKED — South African MLRA Regulation 24(1)(a) contains a broad aquarium-keeping permit clause. DFFE written clarification is required for imported, retailer-purchased and captive-bred marine fish. IMPORT: species- and exporting-country-specific DFFE marine ornamental authorisation and a separate veterinary import permit must be confirmed. Collection requires the applicable marine aquarium permit. Domestic sale/transfer and provincial or municipal movement requirements remain separate checks. Do not treat the prohibited-list screen as permission to acquire or keep this fish.';
+const base = (id: string, fields: Partial<FishResearchProfile>): FishResearchProfile => ({
+  ...createPendingFishResearchProfile(id),
+  ...fields,
+  status: 'research-incomplete',
+  reviewedOn: '2026-12-31',
+  southAfricaLegal: legalHold,
+});
+export const MARINE_FISH_RESEARCH_BATCH_01: Record<string, FishResearchProfile> = {
+  'blue-green-chromis': base('blue-green-chromis', {
+    identification: 'Blue-green chromis — Chromis viridis (Pomacentridae). Small reef damselfish; do not confuse with other green chromis sold under similar trade names.',
+    adultSizeAndFootprint: 'Usually around 8–10 cm total length. Active midwater swimmer; provide a long, open swimming area rather than judging suitability by litres alone. No independently validated minimum footprint established here.',
+    originAndHabitat: 'Indo-Pacific tropical reefs and lagoons, commonly sheltering and feeding above branching corals in shallow water.',
+    waterAndStability: 'Marine species. Stable, mature, well-filtered salt water is essential. Do not publish numerical captive temperature, salinity, pH or alkalinity targets until species-specific aquarium sources are reconciled.',
+    flowOxygenSubstrate: 'Provide open midwater swimming space, branching rock/coral-like shelter and strong gas exchange. Avoid stagnant areas; exact flow speed and substrate are not species-specific requirements established in this review.',
+    socialBehaviour: 'Naturally shoaling. Groups can reduce the focus of aggression, but small groups may suffer bullying and losses; plan a sufficiently large, well-fed group only in a suitably sized system and monitor individuals for exclusion.',
+    dietAndHealth: 'Planktivore/omnivore feeding on zooplankton and small suspended foods. Offer appropriately sized marine pellets plus varied frozen planktonic foods. Watch that subordinate fish feed; remove uneaten food and monitor body condition. A validated species-specific daily ration is not established.',
+    lifespanGrowthSourcing: 'Captive longevity and growth rates vary and are not verified here. Confirm whether stock is captive-bred or wild-collected and retain source documentation.',
+    breeding: 'Demersal eggs are laid on a prepared surface and guarded by the male. Species-specific captive fry-rearing protocol and first-food schedule need further verification.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Can coexist in suitable marine communities, but shoaling needs, conspecific aggression, feeding access and tank size must be planned. Not a freshwater or beginner-tank fish.' },
+    unresolved: ['Verify captive temperature, specific gravity/salinity, pH and alkalinity from two specialist sources.', 'Establish defensible group size and minimum footprint.', 'Complete all nine feeding categories, including frequency, portions and signs of underfeeding.', 'Verify lifespan, disease sensitivities and captive-bred availability.', 'Verify breeding and larval-rearing details.', 'Obtain DFFE legal clarification and verify import/provincial requirements.'],
+    sources: [{label:'OATA — Tropical marine fish care guidance',url:'https://ornamentalfish.org/'},{label:'FishBase — Chromis viridis',url:'https://www.fishbase.se/summary/Chromis-viridis.html'},{label:'DFFE — Marine Living Resources Regulations',url:'https://www.dffe.gov.za/sites/default/files/legislations/mlra_regulations_g1111.pdf'}]
+  }),
+  'pterapogon-kauderni': base('pterapogon-kauderni', {
+    identification: 'Banggai cardinalfish — Pterapogon kauderni (Apogonidae). Endemic to the Banggai Islands of Indonesia; distinguish it from other cardinalfish by its characteristic bars and spotted fins.',
+    adultSizeAndFootprint: 'About 8 cm total length. A relatively sedentary fish, but still needs stable water, sheltered territory and enough space for pair or group dynamics. No verified minimum tank footprint established here.',
+    originAndHabitat: 'Restricted natural range in the Banggai Islands. Found in shallow sheltered coastal habitats among branching corals, seagrass and sea urchin spines; populations are vulnerable to collection pressure and habitat loss.',
+    waterAndStability: 'Marine only. Maintain stable, mature salt water and avoid abrupt salinity or temperature changes. Numerical captive targets require cross-checking against specialist husbandry references before publication.',
+    flowOxygenSubstrate: 'Provide sheltered areas with moderate circulation and open feeding space. Structure should offer retreats without trapping the fish or blocking access to food.',
+    socialBehaviour: 'Often kept singly or as a compatible pair. Adults can be territorial toward conspecifics, especially in confined aquaria; do not assume a group is peaceful. Male mouthbrooding is characteristic.',
+    dietAndHealth: 'Carnivorous planktivore. Accepts suitable frozen and prepared meaty foods more readily than many specialist feeders, but confirm every individual is eating. Offer small marine foods of appropriate size, varied frozen crustaceans and quality marine preparations. Remove leftovers.',
+    lifespanGrowthSourcing: 'Wild populations are geographically restricted and trade collection has been a major conservation concern. Prefer demonstrably captive-bred stock; a shop label alone is not proof. Captive lifespan and growth data require further verification.',
+    breeding: 'Male is a mouthbrooder: eggs are transferred to the male, who incubates them in his mouth and releases developed young. Do not disturb brooding males. Fry first-food size, frequency and grow-out protocol need a dedicated verified source review.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Relatively calm but can be territorial with its own species and may be outcompeted by fast feeders. Captive-bred sourcing is strongly preferred; keep with peaceful tankmates that do not harass it.' },
+    unresolved: ['Verify current IUCN status and latest population/trade assessments.', 'Verify captive water ranges and minimum footprint.', 'Confirm pair-formation and conspecific aggression guidance.', 'Document adult, juvenile and brooding-male feeding schedules and fry first foods.', 'Verify captive lifespan and disease profile.', 'Obtain DFFE clarification and confirm legal source/import documentation.'],
+    sources: [{label:'FishBase — Pterapogon kauderni',url:'https://www.fishbase.se/summary/Pterapogon-kauderni.html'},{label:'IUCN Red List — species assessment search',url:'https://www.iucnredlist.org/search?query=Pterapogon%20kauderni&searchType=species'},{label:'OATA — Tropical marine fish care guidance',url:'https://ornamentalfish.org/'}]
+  }),
+  'sphaeramia-nematoptera': base('sphaeramia-nematoptera', {
+    identification: 'Pajama cardinalfish — Sphaeramia nematoptera (Apogonidae). Recognisable by the yellow-green head, dark vertical band and spotted rear body.',
+    adultSizeAndFootprint: 'Usually around 8–9 cm. Relatively slow-moving and shelter-oriented; provide a calm aquarium with sufficient room for a small group or compatible pair. A validated minimum footprint is not established here.',
+    originAndHabitat: 'Indo-West Pacific reef flats and lagoons, sheltering among branching corals, seagrass and other structure; often more active around dusk and night.',
+    waterAndStability: 'Marine only. Stable salt water and mature biological filtration are required. Exact numerical captive ranges need confirmation from specialist species-care sources.',
+    flowOxygenSubstrate: 'Provide sheltered structure and moderate circulation with open feeding access. Substrate is not a defining species requirement.',
+    socialBehaviour: 'Often occurs in groups and is generally less aggressive than many damselfish, but adults may form pairs and can show territorial behaviour. Provide hiding places and watch for persistent chasing.',
+    dietAndHealth: 'Carnivorous plankton feeder. Offer small meaty marine foods such as enriched mysis and finely sized frozen crustaceans, alongside accepted quality marine preparations. Feed slowly enough for shy individuals to take food; remove leftovers.',
+    lifespanGrowthSourcing: 'Captive lifespan and growth data are not sufficiently reconciled here. Confirm trade origin and avoid specimens with pinched bellies or persistent refusal to feed.',
+    breeding: 'Cardinalfish are mouthbrooders; male carries eggs in the mouth. Species-specific courtship, incubation duration and fry feeding details require further confirmation.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Usually a calmer community choice, but slow feeding can make it vulnerable to competition and harassment. Avoid aggressive or predatory tankmates.' },
+    unresolved: ['Verify captive water parameters and aquarium footprint.', 'Confirm recommended group size and sex/pair dynamics.', 'Complete feeding frequencies, portions, food preparation and fry feeding.', 'Verify captive lifespan, health risks and breeding timeline.', 'Complete South African legal and import checks.'],
+    sources: [{label:'FishBase — Sphaeramia nematoptera',url:'https://www.fishbase.se/summary/Sphaeramia-nematoptera.html'},{label:'OATA — Tropical marine fish care guidance',url:'https://ornamentalfish.org/'}]
+  }),
+  'gramma-loreto': base('gramma-loreto', {
+    identification: 'Royal gramma — Gramma loreto (Grammatidae). Caribbean basslet with a purple front half and yellow rear half; distinguish from similarly coloured dottybacks.',
+    adultSizeAndFootprint: 'Usually up to about 8 cm. Needs caves and crevices as well as open feeding space; tank dimensions and territory matter more than a generic volume figure.',
+    originAndHabitat: 'Western Atlantic and Caribbean coral reefs, commonly sheltering in caves and under ledges with its head oriented toward the opening.',
+    waterAndStability: 'Marine only. Requires stable, mature salt water; species-specific numerical aquarium targets remain to be verified across reliable sources.',
+    flowOxygenSubstrate: 'Provide secure rockwork with multiple crevices and shaded retreats. Moderate circulation and good oxygenation; avoid unstable rock piles that can collapse.',
+    socialBehaviour: 'Generally territorial around its chosen cave. Usually best kept singly unless a genuinely compatible pair can be established in a sufficiently large aquarium. May defend its shelter against similar-shaped fish.',
+    dietAndHealth: 'Small carnivore/planktivore taking zooplankton and tiny benthic prey. Offer varied small frozen meaty foods and quality marine pellets. Ensure it leaves its cave to feed and remove uneaten food.',
+    lifespanGrowthSourcing: 'Captive lifespan and growth vary; no defensible figure established in this review. Check that the fish is alert, has a full body profile and accepts food.',
+    breeding: 'Cave-spawning nest builder; male tends eggs in a sheltered cavity. Detailed captive incubation and larval-rearing information remains outstanding.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Often suitable with peaceful reef fish, but cave territoriality and aggression toward similar cave-dwelling fish must be considered. Shrimp and very small crustaceans may be at risk.' },
+    unresolved: ['Verify water parameters and minimum aquarium dimensions.', 'Confirm safe conspecific/pair introduction procedure.', 'Verify lifespan, feeding frequency and measured portions.', 'Research egg care and larval rearing.', 'Complete DFFE legal/import checks.'],
+    sources: [{label:'FishBase — Gramma loreto',url:'https://www.fishbase.se/summary/Gramma-loreto.html'},{label:'OATA — Tropical marine fish care guidance',url:'https://ornamentalfish.org/'}]
+  }),
+  'nemateleotris-magnifica': base('nemateleotris-magnifica', {
+    identification: 'Firefish — Nemateleotris magnifica (Ptereleotridae). Slender dartfish with an elongated first dorsal fin; common name is also used for related dartfish, so confirm the scientific identity.',
+    adultSizeAndFootprint: 'Around 8–9 cm. Needs open swimming room above a secure burrow or rock crevice and a tightly covered aquarium; it is an accomplished jumper.',
+    originAndHabitat: 'Indo-Pacific reef slopes and lagoons, hovering above burrows or crevices and retreating rapidly when threatened.',
+    waterAndStability: 'Marine only. Stable, mature marine water is required. Species-specific temperature, salinity, pH and alkalinity figures require corroboration before being shown as definitive.',
+    flowOxygenSubstrate: 'Provide a secure retreat and open water with moderate flow. Fit a tight lid with no gaps around cables or pipework; substrate should allow a stable shelter entrance.',
+    socialBehaviour: 'Timid and easily intimidated by aggressive or fast-moving fish. Often kept singly; pairs require compatible individuals and enough territory. Avoid assuming multiple firefish will coexist.',
+    dietAndHealth: 'Planktivore taking small zooplankton. Offer small frozen planktonic foods and suitable marine pellets in repeated opportunities so it can feed without competition. Watch for a pinched abdomen and ensure it eats.',
+    lifespanGrowthSourcing: 'Captive longevity and growth are not established here. Select alert fish with intact fins and a full body; quarantine and observe feeding before community introduction.',
+    breeding: 'Pair spawning and egg care are not sufficiently documented here for a practical captive protocol; leave incubation and fry guidance unresolved.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Peaceful but timid; suitable only with calm tankmates, secure cover and a fully enclosed aquarium. Aggressive feeders can prevent it eating.' },
+    unresolved: ['Verify captive water ranges and footprint.', 'Confirm single versus pair housing and sexing.', 'Research feeding frequency, portions and juvenile/fry diets.', 'Verify breeding and captive lifespan.', 'Complete legal/import checks.'],
+    sources: [{label:'FishBase — Nemateleotris magnifica',url:'https://www.fishbase.se/summary/Nemateleotris-magnifica.html'},{label:'OATA — Tropical marine fish care guidance',url:'https://ornamentalfish.org/'}]
+  }),
+  'cryptocentrus-cinctus': base('cryptocentrus-cinctus', {
+    identification: 'Yellow watchman goby — Cryptocentrus cinctus (Gobiidae). Burrow-associated goby; yellow and grey colour forms occur. Do not assume every yellow watchman trade label is this species.',
+    adultSizeAndFootprint: 'Around 10 cm. Needs a stable, sufficiently deep area of fine sand and secure rockwork supported independently of burrowing substrate.',
+    originAndHabitat: 'Indo-Pacific sandy reef flats and lagoons. Lives in a burrow, often in association with a pistol shrimp that excavates and maintains the shelter.',
+    waterAndStability: 'Marine only. Maintain stable salt water and good oxygenation. No verified species-specific captive numeric chemistry range established here.',
+    flowOxygenSubstrate: 'Provide fine, non-sharp sand and rubble suitable for burrow construction. Place rock securely on the tank base before adding sand so digging cannot undermine the structure.',
+    socialBehaviour: 'Often forms a goby–pistol shrimp association; the shrimp maintains the burrow while the goby acts as lookout. Gobies may be territorial toward conspecifics; pairing is not guaranteed.',
+    dietAndHealth: 'Carnivorous benthic feeder taking small crustaceans and other invertebrates. Offer sinking meaty foods and appropriately sized frozen foods near the burrow entrance. Confirm it is eating rather than relying on incidental leftovers.',
+    lifespanGrowthSourcing: 'Captive lifespan and breeding success need further species-specific verification. Check body condition and feeding response; quarantine before introduction.',
+    breeding: 'Gobies lay eggs in sheltered burrows or cavities in many species, but a reliable C. cinctus captive breeding and larval feeding protocol was not verified in this pass.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Generally peaceful toward unrelated fish but territorial near its burrow. Shrimp pairing is species- and individual-dependent; small ornamental shrimp may be vulnerable to predation.' },
+    unresolved: ['Verify adult size and tank footprint from specialist sources.', 'Confirm substrate depth and shrimp-pairing success rates.', 'Complete feeding schedule, portions and food-delivery guidance.', 'Verify breeding, lifespan and disease profile.', 'Complete legal/import checks.'],
+    sources: [{label:'FishBase — Cryptocentrus cinctus',url:'https://www.fishbase.se/summary/Cryptocentrus-cinctus.html'},{label:'Macroalgae Farms — Yellow Watchman Goby species library',url:'https://www.macroalgaefarms.com/pages/species-library'}]
+  }),
+  'zebrasoma-flavescens': base('zebrasoma-flavescens', {
+    identification: 'Yellow tang — Zebrasoma flavescens (Acanthuridae). Bright yellow surgeonfish with a laterally compressed body and sharp caudal peduncle spine.',
+    adultSizeAndFootprint: 'Can reach about 20 cm. Strong, continuous swimmer; requires a large, long aquarium with substantial unobstructed swimming room. Do not recommend by volume alone.',
+    originAndHabitat: 'Central Pacific, especially Hawaiian and Johnston Island reef habitats; grazes algae on hard reef surfaces.',
+    waterAndStability: 'Marine only. Needs highly stable, well-oxygenated salt water and excellent water quality. Exact numerical targets require a specialist source consensus.',
+    flowOxygenSubstrate: 'Provide open swimming lanes, mature live-rock grazing surfaces and strong gas exchange. Stable rockwork and effective nutrient export are important.',
+    socialBehaviour: 'Can be territorial, particularly toward other surgeonfish with similar body shape or feeding niche. Do not assume a group is suitable in an ordinary home aquarium.',
+    dietAndHealth: 'Primarily herbivorous grazer. Provide frequent access to marine algae/seaweed and algae-based prepared foods, with suitable varied supplementary foods. Do not rely on nuisance algae alone; monitor body condition and remove uneaten seaweed.',
+    lifespanGrowthSourcing: 'Long-lived fish; exact captive lifespan and sourcing breakdown need verification. Confirm lawful, traceable source and quarantine carefully; surgeonfish can be susceptible to marine parasites.',
+    breeding: 'Pelagic spawning occurs in the wild. Routine captive breeding and larval rearing are specialist processes; home-aquarium protocol not verified.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Only for a large, mature marine system with adequate swimming space and a planned algae-rich diet. Territorial behaviour and disease risk need management.' },
+    unresolved: ['Verify minimum tank length/footprint from specialist sources.', 'Reconcile captive temperature, salinity, pH and alkalinity.', 'Complete adult/juvenile feeding frequency and portions.', 'Verify captive lifespan and parasite sensitivities.', 'Check current conservation and source-country trade status; complete DFFE legal checks.'],
+    sources: [{label:'FishBase — Zebrasoma flavescens',url:'https://www.fishbase.se/summary/Zebrasoma-flavescens.html'},{label:'OATA — Tropical marine fish care guidance',url:'https://ornamentalfish.org/'}]
+  }),
+  'paracanthurus-hepatus': base('paracanthurus-hepatus', {
+    identification: 'Blue tang — Paracanthurus hepatus (Acanthuridae), also called palette surgeonfish. Do not confuse with Atlantic blue tangs in genus Acanthurus.',
+    adultSizeAndFootprint: 'Can exceed 25 cm. Powerful, active swimmer requiring a very large, long aquarium; a small juvenile size is not a basis for a small permanent tank.',
+    originAndHabitat: 'Indo-Pacific coral reefs, often sheltering among branching coral as juveniles and ranging over reef slopes as adults.',
+    waterAndStability: 'Marine only. Requires stable, highly oxygenated salt water and excellent water quality. Species-specific numeric captive targets need source reconciliation.',
+    flowOxygenSubstrate: 'Provide broad swimming lanes, secure rockwork and sheltered retreats. Strong gas exchange and effective filtration are essential; avoid cluttering the full swimming area.',
+    socialBehaviour: 'May be aggressive toward conspecifics and similar-shaped surgeonfish, especially in confined systems. Juveniles and adults differ in social behaviour; do not promise peaceful group keeping.',
+    dietAndHealth: 'Omnivorous with a substantial algal component; graze marine algae and accept varied prepared foods. Offer algae-based foods regularly and suitable meaty foods as part of a varied diet. Surgeonfish are prone to external parasites and stress-related health problems; quarantine and observe closely.',
+    lifespanGrowthSourcing: 'Can become a long-term commitment; captive longevity and exact growth curve require verification. Verify source and avoid wild-caught fish where a reputable captive-bred option is available.',
+    breeding: 'Broadcast/pelagic spawner in the wild. Captive breeding is technically demanding; no simple home-aquarium method is verified.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Not suitable for small or ordinary community aquariums. Only consider in a very large mature system with substantial swimming room and careful surgeonfish compatibility planning.' },
+    unresolved: ['Verify minimum aquarium dimensions and adult footprint.', 'Reconcile species-specific water parameters.', 'Complete feeding frequency and portions.', 'Verify captive-bred availability, lifespan and disease profile.', 'Complete conservation, import and South African legal checks.'],
+    sources: [{label:'FishBase — Paracanthurus hepatus',url:'https://www.fishbase.se/summary/Paracanthurus-hepatus.html'},{label:'OATA — Tropical marine fish care guidance',url:'https://ornamentalfish.org/'}]
+  }),
+  'salarias-fasciatus': base('salarias-fasciatus', {
+    identification: 'Lawnmower blenny — Salarias fasciatus (Blenniidae). Algae-grazing combtooth blenny; trade names can overlap with other algae blennies.',
+    adultSizeAndFootprint: 'Up to about 14 cm. Needs mature rock surfaces and grazing territory; a small tank with little natural algae can lead to starvation even when it appears algae-rich initially.',
+    originAndHabitat: 'Indo-Pacific shallow reefs and rocky coastal habitats, grazing microalgae and associated organisms from hard surfaces.',
+    waterAndStability: 'Marine only. Requires stable salt water and mature biological filtration. Numerical captive parameters need corroboration.',
+    flowOxygenSubstrate: 'Provide mature live rock with extensive grazing surfaces, perches and crevices. Ensure adequate oxygenation and avoid relying on bare glass or a newly established tank.',
+    socialBehaviour: 'Often territorial toward other blennies and fish competing for grazing surfaces. Provide separate perches and avoid similar-shaped competitors in confined aquaria.',
+    dietAndHealth: 'Grazes filamentous algae, microalgae and associated biofilm, but natural algae alone may not meet captive nutritional needs. Supplement with algae-based foods and suitable prepared herbivore foods; confirm active feeding and a rounded abdomen. Starvation is a key risk.',
+    lifespanGrowthSourcing: 'Captive lifespan and growth need verification. Select an individual with a full belly and observed grazing; do not assume it will switch to prepared foods.',
+    breeding: 'Eggs are deposited in crevices and guarded by the male in blenny reproductive systems; species-specific captive breeding and larval feeding data need verification.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Can suit mature reef systems with sufficient natural grazing and supplemental food acceptance. Avoid other blennies or fish that monopolise its grazing territory.' },
+    unresolved: ['Verify minimum mature tank footprint and algae availability requirements.', 'Confirm captive parameter ranges.', 'Document how to train onto prepared foods and feeding frequency.', 'Verify lifespan, breeding and health risks.', 'Complete DFFE legal/import checks.'],
+    sources: [{label:'FishBase — Salarias fasciatus',url:'https://www.fishbase.se/summary/Salarias-fasciatus.html'},{label:'OATA — Tropical marine fish care guidance',url:'https://ornamentalfish.org/'}]
+  }),
+  'ecsenius-bicolor': base('ecsenius-bicolor', {
+    identification: 'Bicolor blenny — Ecsenius bicolor (Blenniidae). Small combtooth blenny with a dark front half and orange-to-yellow rear; colour can vary.',
+    adultSizeAndFootprint: 'Around 11 cm maximum reported length. Needs rock crevices and perches, plus sufficient rock surface for natural grazing and a territory.',
+    originAndHabitat: 'Indo-West Pacific coral reefs, sheltering in holes and crevices and grazing algae and biofilm from rock surfaces.',
+    waterAndStability: 'Marine only. Stable marine water and mature filtration required; precise captive numerical ranges need corroboration.',
+    flowOxygenSubstrate: 'Provide porous rockwork with multiple bolt-holes and open perching surfaces. Maintain good oxygenation and moderate circulation.',
+    socialBehaviour: 'Can defend a chosen crevice and may be aggressive toward similar blennies. Individual temperament varies; provide multiple retreats and avoid forced pairing.',
+    dietAndHealth: 'Omnivorous grazer taking algae, biofilm and small animal matter. Offer algae-containing prepared foods plus suitable small frozen foods. Check that it eats rather than assuming grazing alone is enough.',
+    lifespanGrowthSourcing: 'Captive lifespan and growth are not verified here. Inspect body condition and mouth/fin health; quarantine and monitor feeding.',
+    breeding: 'Blennies generally lay adhesive eggs in cavities, with male guarding reported in the family; species-specific captive spawning and fry protocol remain unverified.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Can fit a peaceful reef community but may harass similar blennies and compete for grazing territory. Small ornamental crustaceans may be at risk depending on size.' },
+    unresolved: ['Verify tank footprint and captive water targets.', 'Confirm species-specific feeding frequency and portion guidance.', 'Verify sexing, breeding and larval care.', 'Verify captive lifespan and health sensitivities.', 'Complete legal/import checks.'],
+    sources: [{label:'FishBase — Ecsenius bicolor',url:'https://www.fishbase.se/summary/Ecsenius-bicolor.html'},{label:'OATA — Tropical marine fish care guidance',url:'https://ornamentalfish.org/'}]
+  }),
+  'pseudocheilinus-hexataenia': base('pseudocheilinus-hexataenia', {
+    identification: 'Sixline wrasse — Pseudocheilinus hexataenia (Labridae). Small, brightly striped wrasse; identify carefully because several wrasses share similar trade descriptions.',
+    adultSizeAndFootprint: 'Around 8 cm. Needs a mature rock-rich aquarium with hiding crevices and a secure cover; it is active and may jump.',
+    originAndHabitat: 'Indo-Pacific coral reefs, weaving through branching coral and rockwork while hunting small invertebrates.',
+    waterAndStability: 'Marine only. Stable mature salt water is required. Species-specific captive numeric parameters need confirmation.',
+    flowOxygenSubstrate: 'Provide complex rockwork with retreats and open foraging routes. Use a tight lid and cover gaps; maintain good oxygenation.',
+    socialBehaviour: 'Can become highly territorial and aggressive toward newly introduced or peaceful wrasses and smaller timid fish. Introduction order, tank size and hiding space matter; do not label universally peaceful.',
+    dietAndHealth: 'Carnivorous micro-predator eating small crustaceans and other invertebrates. Offer varied small frozen meaty foods and accepted marine preparations. May prey on ornamental shrimp and other small crustaceans; do not rely on it as a guaranteed pest-control solution.',
+    lifespanGrowthSourcing: 'Captive longevity and sourcing details need verification. Observe feeding and body condition; quarantine before adding to a community.',
+    breeding: 'Species-specific captive breeding and larval-rearing information not verified in this pass.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Can be useful in some mature reef systems but aggression and predation on small invertebrates can make it unsuitable for peaceful or shrimp-focused aquariums.' },
+    unresolved: ['Verify minimum tank size and secure-cover requirements.', 'Confirm exact water parameters.', 'Complete nine feeding categories and frequency/portion guidance.', 'Verify lifespan and breeding.', 'Complete DFFE legal/import checks.'],
+    sources: [{label:'FishBase — Pseudocheilinus hexataenia',url:'https://www.fishbase.se/summary/Pseudocheilinus-hexataenia.html'},{label:'OATA — Tropical marine fish care guidance',url:'https://ornamentalfish.org/'}]
+  }),
+  'siganus-vulpinus': base('siganus-vulpinus', {
+    identification: 'Foxface rabbitfish — Siganus vulpinus (Siganidae). Yellow-and-black rabbitfish with venomous fin spines; handle with extreme care and never use bare hands.',
+    adultSizeAndFootprint: 'Can reach about 25 cm. Active, deep-bodied swimmer requiring a large aquarium with long open swimming space and substantial grazing area.',
+    originAndHabitat: 'Western Pacific coral reefs and lagoons, grazing algae on reef surfaces; often seen singly or in pairs.',
+    waterAndStability: 'Marine only. Requires stable, well-oxygenated salt water and strong filtration. Species-specific numerical captive ranges need corroboration.',
+    flowOxygenSubstrate: 'Provide open swimming space, mature rock surfaces for grazing and secure rockwork. Maintain strong gas exchange and water quality.',
+    socialBehaviour: 'Usually not a schooling fish; may be territorial toward other rabbitfish or similar grazers. Its defensive venomous dorsal spines are a handling hazard, not a reason to treat it as an aggressive predator.',
+    dietAndHealth: 'Primarily herbivorous grazer. Supply marine algae/seaweed and algae-based prepared foods regularly; supplement with a varied marine diet as appropriate. Ensure it does not lose condition when natural algae is depleted.',
+    lifespanGrowthSourcing: 'Captive lifespan and growth curve need verification. Handle only with suitable protective procedures; venomous fin spines can cause painful injuries. Confirm traceable legal sourcing.',
+    breeding: 'Pelagic spawning is reported for rabbitfishes; reliable home-aquarium breeding and larval rearing protocol not verified.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Potentially compatible with larger fish communities but its adult size, grazing needs and venomous spines require a spacious, mature system and careful handling.' },
+    unresolved: ['Verify minimum tank dimensions and adult footprint.', 'Confirm captive water parameters.', 'Complete feeding frequency, portions and algae supplementation.', 'Verify captive lifespan, breeding and health risks.', 'Complete DFFE legal/import and source-country checks.'],
+    sources: [{label:'FishBase — Siganus vulpinus',url:'https://www.fishbase.se/summary/Siganus-vulpinus.html'},{label:'OATA — Tropical marine fish care guidance',url:'https://ornamentalfish.org/'}]
+  }),
+  'centropyge-bispinosa': base('centropyge-bispinosa', {
+    identification: 'Coral beauty angelfish — Centropyge bispinosa (Pomacanthidae). Dwarf angelfish with blue-purple body and orange vertical bars; colour varies by locality.',
+    adultSizeAndFootprint: 'Usually around 10 cm. Active forager requiring mature live rock, grazing surfaces, caves and open swimming space. No validated minimum footprint established here.',
+    originAndHabitat: 'Broad Indo-Pacific distribution on coral-rich reefs and lagoons, browsing algae and small organisms among rock and coral.',
+    waterAndStability: 'Marine only. Needs stable, mature reef water. Exact captive numerical parameters require confirmation from specialist sources.',
+    flowOxygenSubstrate: 'Provide mature live rock with multiple caves and grazing surfaces, moderate circulation and good oxygenation.',
+    socialBehaviour: 'Can be territorial toward other dwarf angelfish and similar-shaped fish. Individual coral-nipping behaviour is unpredictable; do not guarantee reef safety.',
+    dietAndHealth: 'Omnivorous browser with a strong algal component and natural intake of small invertebrates. Offer varied algae-based foods and marine preparations with suitable meaty components. Feed regularly and monitor body condition.',
+    lifespanGrowthSourcing: 'Captive lifespan and exact sourcing profile need verification. Inspect for a full body, intact fins and active browsing; quarantine carefully.',
+    breeding: 'Dwarf angelfish are generally protogynous and broadcast spawn, but species-specific captive breeding and larval survival are not verified here.',
+    communitySuitability: { verdict: 'Conditional', reason: 'May nip corals and sessile invertebrates and can be territorial. Only consider where the keeper accepts individual reef-risk and has a mature, spacious marine system.' },
+    unresolved: ['Verify captive temperature, salinity, pH and alkalinity.', 'Establish minimum footprint and territory needs.', 'Complete feeding frequencies and portions.', 'Verify reef-nipping rates, lifespan, breeding and disease risks.', 'Complete South African legal/import checks.'],
+    sources: [{label:'FishBase — Centropyge bispinosa',url:'https://www.fishbase.se/summary/Centropyge-bispinosa.html'},{label:'OATA — Tropical marine fish care guidance',url:'https://ornamentalfish.org/'}]
+  }),
+  'ptereleotris-zebra': base('ptereleotris-zebra', {
+    identification: 'Zebra dartfish — Ptereleotris zebra (Ptereleotridae). Slender, fast-moving dartfish with striped patterning; verify species because dartfish are easily confused in trade.',
+    adultSizeAndFootprint: 'Can approach 10–12 cm. Requires open swimming room, a secure burrow or crevice and a fully covered aquarium.',
+    originAndHabitat: 'Indo-Pacific reef slopes and sandy channels, often hovering above burrows in the water column and retreating rapidly when alarmed.',
+    waterAndStability: 'Marine only. Requires stable, mature salt water and high oxygenation. Species-specific captive numerical parameters remain to be reconciled.',
+    flowOxygenSubstrate: 'Provide a stable burrow entrance in sand/rubble near rockwork, open swimming lanes and moderate current. Tight lid is essential because dartfish jump.',
+    socialBehaviour: 'Often seen in pairs or small groups in nature, but captive compatibility and sexing are not established here. Provide sufficient space and several retreat options; monitor chasing and exclusion.',
+    dietAndHealth: 'Planktivore taking small suspended zooplankton. Offer small frozen planktonic foods and suitably sized marine pellets in the water column; ensure timid fish receive food and remove leftovers.',
+    lifespanGrowthSourcing: 'Captive lifespan, growth and captive-bred availability need verification. Select alert specimens with full body condition and intact fins.',
+    breeding: 'Species-specific courtship, egg deposition, incubation and captive fry feeding not verified.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Peaceful but easily startled and prone to jumping. Needs calm tankmates, secure cover, open swimming space and reliable feeding access.' },
+    unresolved: ['Verify adult size, footprint and group requirements.', 'Confirm water targets and flow.', 'Complete feeding frequency, portions and fry foods.', 'Verify breeding and lifespan.', 'Complete legal/import checks.'],
+    sources: [{label:'FishBase — Ptereleotris zebra',url:'https://www.fishbase.se/summary/Ptereleotris-zebra.html'},{label:'OATA — Tropical marine fish care guidance',url:'https://ornamentalfish.org/'}]
+  }),
+  'synchiropus-splendidus': base('synchiropus-splendidus', {
+    identification: 'Mandarinfish — Synchiropus splendidus (Callionymidae), also called green mandarin dragonet. Do not confuse with the spotted mandarin, S. picturatus.',
+    adultSizeAndFootprint: 'Usually around 6–8 cm. The critical requirement is a mature, extensive benthic copepod population and sufficient surface area/refugia to sustain continuous natural foraging, not simply a nominal tank volume.',
+    originAndHabitat: 'Western Pacific coral reefs and sheltered lagoons, living close to the substrate and rockwork and continually hunting tiny crustaceans.',
+    waterAndStability: 'Marine only. Requires a mature, stable reef system. Exact captive water targets need confirmation, but instability and an immature food web are major risks.',
+    flowOxygenSubstrate: 'Provide mature live rock, rubble and refugia that support copepods and other small crustaceans. Avoid allowing pumps or aggressive filtration to remove all microfauna; maintain adequate oxygenation.',
+    socialBehaviour: 'Generally peaceful toward unrelated fish but males may fight with other males. Sexing and pair housing require care; do not assume two individuals will coexist.',
+    dietAndHealth: 'Specialist micro-carnivore feeding mainly on copepods and other tiny benthic crustaceans throughout the day. Many individuals fail to accept prepared foods and slowly starve. Captive-bred or demonstrably trained specimens may accept prepared diets, but verify actual feeding before purchase. Do not use a new tank or occasional copepod additions as a substitute for a sustainable prey population.',
+    lifespanGrowthSourcing: 'Captive survival depends strongly on continuous food availability. Verify captive-bred status and demonstrated prepared-food acceptance; wild-caught specimens are especially risky in systems without abundant natural prey.',
+    breeding: 'Mating pairs rise into the water column and release gametes; larvae are planktonic and difficult to rear. A complete home breeding protocol and fry first-food schedule are not verified.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Only suitable in a mature, food-rich system with a proven sustainable copepod supply or a specimen reliably eating prepared foods. Avoid aggressive or fast-feeding competitors.' },
+    unresolved: ['Verify a practical minimum mature-system footprint and copepod production rate.', 'Confirm species-specific captive water parameters.', 'Document adult feeding frequency, food availability and signs of starvation.', 'Verify captive-bred availability and prepared-food training evidence.', 'Research larval rearing and lifespan.', 'Complete DFFE legal/import checks.'],
+    sources: [{label:'FishBase — Synchiropus splendidus',url:'https://www.fishbase.se/summary/Synchiropus-splendidus.html'},{label:'OATA — Tropical marine fish care guidance',url:'https://ornamentalfish.org/'}]
   })
-);
-
+};
