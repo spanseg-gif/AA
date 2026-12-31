@@ -2663,15 +2663,15 @@
     "imageNotes": "Commons caption identifies Skunk Cory (Corydoras arcuatus), the former combination for Brochis arcuata. Original 600 × 430 px; author Pia Helminen. Commons offers CC BY-SA 3.0, GFDL 1.2-or-later and CC BY 2.5; CC BY-SA 3.0 is recorded as the selected licence. Provisional exact-taxon candidate, not cleared."
   },
   "scleromystax-barbatus": {
-    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/64/Schleromystax_barbatus5015_%28clipped%29.png",
-    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Schleromystax_barbatus5015_(clipped).png",
-    "imageCredit": "Birger A (extracted crop; upload credited to -serwacy01-)",
-    "imageLicense": "CC BY-SA 3.0",
-    "imageStatus": "needs_review",
+    "imageUrl": "/AA/images/catalogue/user-uploads/scleromystax-barbatus-main-20261231140646-daf170c578.webp",
+    "imageSourceUrl": "https://spanseg-gif.github.io/AA/images/catalogue/user-uploads/scleromystax-barbatus-main-20261231140646-daf170c578.webp",
+    "imageCredit": "Aquarium Adventures (AI-generated)",
+    "imageLicense": "Reuse permission granted by Aquarium Adventures — may be reused anywhere, at any time.",
+    "imageStatus": "generated_ai_user_confirmed_exact",
     "imageMatchType": "exact",
     "imageTargetScientificName": "Scleromystax barbatus",
-    "imageReviewedAt": "2026-12-28",
-    "imageNotes": "Commons caption identifies a male/female pair of Scleromystax barbatus. Extracted transparent crop from the original file; creator credited as Birger A, crop uploaded by -serwacy01-. Original crop 1,425 × 568 px; CC BY-SA 3.0. It is a cutout with uneven edges; provisional candidate only. The canonical register's water-type assignment remains pending."
+    "imageReviewedAt": "2026-12-31",
+    "imageNotes": "Exact species match confirmed by the Aquarium Adventures project owner. GitHub file: /AA/images/catalogue/user-uploads/scleromystax-barbatus-main-20261231140646-daf170c578.webp"
   },
   "hoplisoma-metae": {
     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Acuario.jpg",
@@ -3688,5 +3688,35 @@
     "imageTargetScientificName": "Amatolacypris trevelyani",
     "imageReviewedAt": "2026-12-31",
     "imageNotes": "Provisional common-name or alias match. Treat as a lookalike candidate only and confirm the species visually before use."
+  },
+  "hoplisoma-sterbai": {
+    "imageUrl": "/AA/images/catalogue/user-uploads/hoplisoma-sterbai-main-20261231141941-65ba578ea8.jpg",
+    "imageSourceUrl": "https://spanseg-gif.github.io/AA/images/catalogue/user-uploads/hoplisoma-sterbai-main-20261231141941-65ba578ea8.jpg",
+    "imageCredit": "Aquarium Adventures (AI-generated)",
+    "imageLicense": "Reuse permission granted by Aquarium Adventures — may be reused anywhere, at any time.",
+    "imageStatus": "generated_ai_user_confirmed_exact",
+    "imageMatchType": "exact",
+    "imageReviewedAt": "2026-12-31",
+    "imageNotes": "AI-generated image; reuse permission granted by Aquarium Adventures. Exact species match confirmed by the Aquarium Adventures project owner. GitHub file: /AA/images/catalogue/user-uploads/hoplisoma-sterbai-main-20261231141941-65ba578ea8.jpg"
+  },
+  "hoplisoma-axelrodi": {
+    "imageUrl": "/AA/images/catalogue/user-uploads/hoplisoma-axelrodi-main-20261231142757-b24279574d.webp",
+    "imageSourceUrl": "https://spanseg-gif.github.io/AA/images/catalogue/user-uploads/hoplisoma-axelrodi-main-20261231142757-b24279574d.webp",
+    "imageCredit": "Aquarium Adventures (AI-generated)",
+    "imageLicense": "Reuse permission granted by Aquarium Adventures — may be reused anywhere, at any time.",
+    "imageStatus": "generated_ai_user_confirmed_exact",
+    "imageMatchType": "exact",
+    "imageReviewedAt": "2026-12-31",
+    "imageNotes": "Exact species match confirmed by the Aquarium Adventures project owner. GitHub file: /AA/images/catalogue/user-uploads/hoplisoma-axelrodi-main-20261231142757-b24279574d.webp"
+  },
+  "aspidoras-raimundi": {
+    "imageUrl": "/AA/images/catalogue/user-uploads/aspidoras-raimundi-main-20261231143354-4c3c8df1ad.webp",
+    "imageSourceUrl": "https://spanseg-gif.github.io/AA/images/catalogue/user-uploads/aspidoras-raimundi-main-20261231143354-4c3c8df1ad.webp",
+    "imageCredit": "Aquarium Adventures (AI-generated)",
+    "imageLicense": "Reuse permission granted by Aquarium Adventures — may be reused anywhere, at any time.",
+    "imageStatus": "generated_ai_user_confirmed_exact",
+    "imageMatchType": "exact",
+    "imageReviewedAt": "2026-12-31",
+    "imageNotes": "Exact species match confirmed by the Aquarium Adventures project owner. GitHub file: /AA/images/catalogue/user-uploads/aspidoras-raimundi-main-20261231143354-4c3c8df1ad.webp"
   }
 }
