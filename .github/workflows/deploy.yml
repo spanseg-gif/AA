@@ -261,7 +261,7 @@ jobs:
             await nassariusCard.locator('details summary').click();
             const nassariusText = await nassariusCard.innerText();
             if (!nassariusText.includes('Nassarius distortus')) throw new Error('Batch 71 Tongan Nassarius Snail is missing its scientific identity.');
-            if (!nassariusText.includes('Research candidate')) throw new Error('Batch 71 Tongan Nassarius Snail review status is missing.');
+            if (/Can I keep it in my aquarium|With a permit|NOT CHECKED YET|IMPORT: NOT CHECKED YET|References:/i.test(nassariusText)) throw new Error('Nassarius detail still displays public legal status or references.');
             console.log('PASS: research candidate detail rendered.');
             
             // Marine mollusc batch 72: Strawberry Conch was deliberately removed from active candidates.
@@ -293,7 +293,7 @@ jobs:
             await polishedNeriteCard.locator('details summary').click();
             const polishedNeriteText = await polishedNeriteCard.innerText();
             if (!polishedNeriteText.includes('Nerita polita')) throw new Error('Batch 73 Polished Nerite is missing its accepted scientific identity.');
-            if (!polishedNeriteText.includes('Research candidate')) throw new Error('Batch 73 Polished Nerite review status is missing.');
+            if (/Can I keep it in my aquarium|With a permit|NOT CHECKED YET|IMPORT: NOT CHECKED YET|References:/i.test(polishedNeriteText)) throw new Error('Polished Nerite detail still displays public legal status or references.');
             console.log('PASS: research candidate detail rendered.');
             // Marine mollusc batch 89: verify Pyramid Top Snail remains searchable and its research card renders without public legal information.
             await page.goto('https://spanseg-gif.github.io/AA/', { waitUntil: 'domcontentloaded', timeout: 60000 });
@@ -311,7 +311,7 @@ jobs:
             await pyramidCard.locator('details summary').click();
             const pyramidText = await pyramidCard.innerText();
             if (!pyramidText.includes('Tectus pyramis')) throw new Error('Batch 89 Pyramid Top Snail is missing its accepted scientific identity.');
-            if (!pyramidText.includes('Research candidate')) throw new Error('Batch 89 Pyramid Top Snail review status is missing.');
+            if (/Can I keep it in my aquarium|With a permit|NOT CHECKED YET|IMPORT: NOT CHECKED YET|References:/i.test(pyramidText)) throw new Error('Pyramid Top Snail detail still displays public legal status or references.');
             await pyramidCard.locator('img').first().waitFor({ state: 'visible', timeout: 20000 });
             console.log('PASS: research candidate detail rendered.');
 
