@@ -2816,7 +2816,70 @@ const MARINE_MOLLUSC_RESEARCH_CANDIDATES_94: CatalogueResearchCandidate[] = [
     ],
     reviewedOn: '2026-12-31',
     status: 'Research candidate — not verified for stocking advice'
-  }
+  },
+
+  {
+    id: 'clibanarius-digueti',
+    commonName: 'Mexican red-legged hermit crab',
+    scientificName: 'Clibanarius digueti',
+    category: 'Crustaceans',
+    subcategory: 'Hermit crabs',
+    waterTypes: ['Marine'],
+    aliases: ['Mexican red-leg hermit crab', 'Blue-spotted hermit crab', 'Gulf of California hermit crab', 'Red-leg reef hermit'],
+    summary: 'Small eastern Pacific hermit crab from the Gulf of California and western Mexico; grazes algae and scavenges detritus and other organic material.',
+    caution: 'Needs several suitable empty marine snail shells in different sizes. It may displace or kill snails or other hermits when competing for shells. Do not assume every individual is harmless to all tankmates; copper-based treatments are unsafe.',
+    sourceUrl: 'https://www.marinespecies.org/aphia.php?id=367502&p=taxdetails',
+    batch: 64,
+    references: [
+      'https://www.marinespecies.org/aphia.php?id=367502&p=taxdetails',
+      'https://www.saltcorner.com/AquariumLibrary/browsespecies.php?CritterID=2692',
+      'https://fishprofiles.com/profiles/crustaceans/Clibanarius_digueti/',
+      'https://www.qualitymarine.com/quality-marine/invertebrates/crabs-hermit/clibanarius/red-tip-52546/'
+    ],
+    researchNotes: [
+      'Taxonomic identity: ITIS recognises Clibanarius digueti Bouvier, 1898 as a valid species. The current common names in aquarium sources include Mexican red-legged hermit and blue-spotted hermit; do not confuse it with Clibanarius tricolor.',
+      'Range and habitat: sources place it on the western coast of Mexico and in the Gulf of California, including intertidal rocky shores and tide pools. It is a marine species, not a freshwater or brackish crab.',
+      'Adult size: aquarium references report about 2 cm; some sources round this to approximately 2.5 cm. Retain the approximate range rather than inventing a more precise adult size.',
+      'Feeding: specialist aquarium sources describe grazing on algae, including slime algae, and scavenging detritus and dead organic matter. It may accept supplementary algae wafers and ordinary suitable aquarium foods; do not promise control of a particular nuisance algae.',
+      'Shell and compatibility: hermits need appropriately sized empty shells as they grow. Sources warn that shell competition can injure or kill other hermits and may lead to attacks on live snails. Keep spare shells available and monitor actual behaviour.',
+      'Captive evidence is mixed: aquarium trade and specialist husbandry sources describe it as an aquarium species, while one species database reports no successful captive-keeping records at the time of its review. Treat long-term captive outcomes and compatibility as incompletely established.',
+      'Pre-add legal screen (31 December 2026): no exact-name match was identified in NEMBA 2020 List 10 or the current marine TOPS name search. It is in family Diogenidae, not the Family Palinuridae rock-lobster group named in MLRA Annexure 9. No exact-name CITES Appendix match was identified in the targeted check. These are schedule checks, not blanket legal clearance.',
+      'South African legal status: DFFE requires an import permit for marine ornamental specimens intended for aquarium display, including hobbyist aquaria. Home keeping/possession remains NOT CHECKED YET pending written DFFE clarification of MLRA Regulation 55(1) for marine invertebrates. Collection, domestic trade, provincial movement, municipal rules and lawful source remain separate checks.'
+    ],
+    reviewedOn: '2026-12-31',
+    status: 'Research candidate — not verified for stocking advice'
+  },
+  {
+    id: 'phimochirus-operculatus',
+    commonName: 'Polka-dot hermit crab',
+    scientificName: 'Phimochirus operculatus',
+    category: 'Crustaceans',
+    subcategory: 'Hermit crabs',
+    waterTypes: ['Marine'],
+    aliases: ['Polkadotted hermit crab', 'Dwarf blue-leg hermit crab', 'Right-handed hermit crab', 'Eupagurus operculatus', 'Pagurus operculatus', 'Pylopagurus operculatus', 'Pylopagurus samariensis'],
+    summary: 'Small western Atlantic hermit crab from intertidal and shallow marine habitats; feeds as an omnivorous scavenger.',
+    caution: 'Provide a selection of clean, empty marine shells in suitable sizes. Some aquarium observations report territorial behaviour and attacks on other hermits; do not rely on a blanket peaceful or reef-safe label. Very small fish and tubeworms may be vulnerable.',
+    sourceUrl: 'https://www.marinespecies.org/aphia.php?id=366821&p=taxdetails',
+    batch: 64,
+    references: [
+      'https://www.marinespecies.org/aphia.php?id=366821&p=taxdetails',
+      'https://www.saltcorner.com/AquariumLibrary/browsespecies.php?CritterID=2701',
+      'https://www.reeflex.net/tiere/2270_Phimochirus_operculatus.htm',
+      'https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=97863'
+    ],
+    researchNotes: [
+      'Taxonomic identity: WoRMS accepts Phimochirus operculatus (Stimpson, 1859). Older combinations include Eupagurus operculatus, Pagurus operculatus and Pylopagurus operculatus; Pylopagurus samariensis is listed as a junior synonym. Keep these as aliases, not separate catalogue records.',
+      'Range and habitat: aquarium and taxonomic sources place the species in the western Atlantic, including the Gulf of Mexico and Caribbean, in intertidal and shallow marine habitats.',
+      'Adult size: specialist aquarium sources report about 2.5 cm. A separate aquarium database gives a similar 1–2.5 cm range.',
+      'Feeding: described as an omnivore/scavenger that consumes algae, detritus and suitable prepared or frozen foods. Do not assume it can live on nuisance algae alone.',
+      'Shell and compatibility: provide several suitable empty shells. Some keeper observations report territorial behaviour and attacks on other hermits, while trade sources describe it as peaceful. Treat compatibility as variable and avoid a universal reef-safe claim.',
+      'Trade and captive evidence: specialist sources list it as an aquarium hermit crab, but one database notes it is uncommon in imports and another records limited captive-keeping experience. Long-term group size, breeding and lifespan remain unresolved.',
+      'Pre-add legal screen (31 December 2026): no exact-name match was identified in NEMBA 2020 List 10 or the current marine TOPS name search. It is in family Paguridae, not the Family Palinuridae rock-lobster group named in MLRA Annexure 9. No exact-name CITES Appendix match was identified in the targeted check. These are schedule checks, not blanket legal clearance.',
+      'South African legal status: DFFE requires an import permit for marine ornamental specimens intended for aquarium display, including hobbyist aquaria. Home keeping/possession remains NOT CHECKED YET pending written DFFE clarification of MLRA Regulation 55(1) for marine invertebrates. Collection, domestic trade, provincial movement, municipal rules and lawful source remain separate checks.'
+    ],
+    reviewedOn: '2026-12-31',
+    status: 'Research candidate — not verified for stocking advice'
+  },
 ];
 
 export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATALOGUE_RESEARCH_CANDIDATES_BASE.map<CatalogueResearchCandidate>(candidate => ({
