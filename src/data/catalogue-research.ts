@@ -20,7 +20,7 @@ export type CatalogueResearchCandidate = {
   summary?: string;
   caution?: string;
   sourceUrl?: string;
-  batch?: 1 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60 | 61 | 62 | 63 | 64 | 65 | 66 | 67 | 68 | 69 | 70 | 71 | 72 | 73 | 74 | 75 | 76 | 77 | 78 | 79 | 80 | 81 | 83 | 84 | 86 | 87 | 88 | 89 | 90 | 91 | 92 | 93 | 94 | 95 | 96;
+  batch?: 1 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60 | 61 | 62 | 63 | 64 | 65 | 66 | 67 | 68 | 69 | 70 | 71 | 72 | 73 | 74 | 75 | 76 | 77 | 78 | 79 | 80 | 81 | 83 | 84 | 86 | 87 | 88 | 89 | 90 | 91 | 92 | 93 | 94 | 95 | 96 | 97;
   aliases?: string[];
   references?: string[];
   researchNotes?: string[];
@@ -3412,7 +3412,7 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATAL
     waterTypes: ['Freshwater'],
     summary: 'A dark-shelled nerite recorded from shallow coastal streams in KwaZulu-Natal and Mozambique. South African aquarium sellers list it by species name.',
     caution: 'Research-only candidate, not a stocking approval. The Water Research Commission records it from shallow coastal streams and reports a shell size up to about 30 mm. Nerites graze algae and biofilm; do not assume a clean aquarium will provide enough natural food. Species-specific captive breeding and larval salinity requirements remain insufficiently established. Brackish compatibility may occur during the life cycle, but the adult aquarium placement remains Freshwater. South African home keeping is not yet fully checked across all provinces; do not collect wild specimens or release aquarium livestock.',
-    sourceUrl: 'https://mcmerwe.co.za/product-category/livestock/freshwater-livestock/algae-eater-livestock/',
+    sourceUrl: 'https://www.wrc.org.za/wp-content/uploads/mdocs/TT-182-02.pdf#page=79',
     batch: 96,
     imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Neritina_pulligera.jpg?width=900',
     imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Neritina_pulligera.jpg',
@@ -3424,7 +3424,6 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATAL
     references: [
       'https://www.wrc.org.za/wp-content/uploads/mdocs/TT-182-02.pdf#page=79',
       'https://www.fishi-pedia.com/molluscs/neritina-pulligera',
-      'https://mcmerwe.co.za/product-category/livestock/freshwater-livestock/algae-eater-livestock/',
       'https://commons.wikimedia.org/wiki/File:Neritina_pulligera.jpg',
       'https://www.dffe.gov.za/sites/default/files/gazetted_notices/nemba_invasivespecieslist_g43726gon1003.pdf#page=43'
     ],
@@ -3460,9 +3459,6 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATAL
       'https://www.wrc.org.za/wp-content/uploads/mdocs/TT-182-02.pdf#page=79',
       'https://www.aquainfo.nl/en/article/vittina-natalensis-zebra-nerite-snail/',
       'https://commons.wikimedia.org/wiki/File:Neritina_natalensis.jpg',
-      'https://mcmerwe.co.za/product-category/livestock/browse-livestock-by-use/algae-eater-livestock/?per_page=35',
-      'https://saturnshrimp.co.za/shop/livestock/freshwater-snails/nerite-snail-mix/',
-      'https://mcmerwe.co.za/shop/assorted-nerite-snail/', 
       'https://www.dffe.gov.za/sites/default/files/gazetted_notices/nemba_invasivespecieslist_g43726gon1003.pdf#page=43'
     ],
     researchNotes: [
@@ -3484,7 +3480,7 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATAL
     waterTypes: ['Freshwater'],
     summary: 'A South American apple snail sold in the aquarium trade as a mystery or spike-topped apple snail. It lays egg clutches above the waterline.',
     caution: 'Research-only candidate, not a stocking approval. A South African retailer reports adults around 5–7 cm, 18–28°C and pH 7–8; these are single-retailer care values, not a multi-source consensus. South African freshwater mollusc research reports Pomacea species imported through the aquarium trade and warns of potential invasion risk if they reach natural waters. A 2025 ecological risk assessment reports P. diffusa as introduced but not invasive in South Africa; that species-specific report does not remove the genus-level containment concern. Prevent escape and never release or dump eggs, snails or aquarium water into natural waters. South African home keeping remains NOT YET CHECKED across all provinces.',
-    sourceUrl: 'https://mcmerwe.co.za/shop/golden-apple-snails/',
+    sourceUrl: 'https://www.wrc.org.za/wp-content/uploads/mdocs/TT-182-02.pdf#page=83',
     batch: 96,
     imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Pomacea_diffusa_%282%29.JPG?width=900',
     imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Pomacea_diffusa_(2).JPG',
@@ -3494,7 +3490,6 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATAL
     imageReviewedAt: '2026-12-31',
     imageNotes: 'Wikimedia Commons file identifies Pomacea diffusa; photograph by CHUCAO, CC BY-SA 3.0. Exact-species image candidate attached; final in-app visual review remains pending.',
     references: [
-      'https://mcmerwe.co.za/shop/golden-apple-snails/',
       'https://www.wrc.org.za/wp-content/uploads/mdocs/TT-182-02.pdf#page=83',
       'https://www.fws.gov/sites/default/files/documents/2025-04/ecological-risk-screening-summary-spike-topped-applesnail.pdf#page=5',
       'https://www.dffe.gov.za/sites/default/files/gazetted_notices/nemba_invasivespecieslist_g43726gon1003.pdf#page=43',
@@ -3506,6 +3501,48 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATAL
       'A 2025 ecological risk screening summary cites Appleton and Miranda (2015) for Pomacea diffusa as introduced but not invasive in South Africa. This species-specific report is not a legal clearance and does not negate the genus-level warning.',
       'The official NEMBA 2020 List 9 of invasive freshwater invertebrates was checked; Pomacea diffusa is not among the 12 listed taxa. The absence of a listing does not prove that import, trade or home keeping is permitted.',
       'Do not confuse Pomacea diffusa with other apple snails, including invasive Pomacea species. Shop stock must be identified at species level; generic Golden Apple Snail labels are not sufficient.'
+    ],
+    reviewedOn: '2026-12-31',
+    status: 'Research candidate — not verified for stocking advice'
+  },
+
+
+  {
+    id: 'melanoides-tuberculata',
+    commonName: 'Malaysian Trumpet Snail',
+    scientificName: 'Melanoides tuberculata',
+    aliases: ['Red-rimmed Melania', 'Malayan Snail', 'Malaysian Burrowing Snail', 'Melanoides tuberculatus'],
+    category: 'Snails and molluscs',
+    subcategory: 'Other freshwater molluscs',
+    waterTypes: ['Freshwater'],
+    summary: 'A burrowing, cone-shelled snail that feeds on detritus and leftover food. It is recorded from freshwater habitats across eastern South Africa and can also tolerate brackish water.',
+    caution: 'Research-only candidate, not a stocking approval. The species is indigenous in parts of South Africa; the trade name “Malaysian” does not mean that all South African populations are exotic. Shells can reach about 45 mm. It reproduces mainly by parthenogenesis and carries developing young internally, so numbers can rise quickly when excess food is available. It burrows in sand or soft substrate and feeds on detritus and leftovers; it is not a dedicated algae cleaner. Freshwater with brackish compatibility; do not list it as a marine aquarium snail. Do not confuse it with Quilted Melania (*Tarebia granifera*), a different NEMBA-listed invasive species. Never release or move aquarium stock into natural waters.',
+    sourceUrl: 'https://www.wrc.org.za/wp-content/uploads/mdocs/TT-182-02.pdf#page=91',
+    batch: 97,
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Melanoides_tuberculatus.jpg?width=900',
+    imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Melanoides_tuberculatus.jpg',
+    imageCredit: 'Michal Maňas',
+    imageLicense: 'CC BY 2.5',
+    imageStatus: 'needs_review',
+    imageReviewedAt: '2026-12-31',
+    imageNotes: 'Exact-species Wikimedia Commons image. The file caption uses the older spelling Melanoides tuberculatus and includes arrows identifying pallial tentacles; the accepted catalogue name is Melanoides tuberculata. Visual suitability review remains pending.',
+    references: [
+      'https://www.wrc.org.za/wp-content/uploads/mdocs/TT-182-02.pdf#page=91',
+      'https://www.scielo.org.za/j/wsa/a/NQ49VhgcXD6vjZsGMR5dj4G/?lang=en',
+      'https://pmc.ncbi.nlm.nih.gov/articles/PMC4196252/',
+      'https://www.practicalfishkeeping.co.uk/features/should-i-worry-about-the-snails-in-my-substrate/',
+      'https://commons.wikimedia.org/wiki/File:Melanoides_tuberculatus.jpg',
+      'https://www.dffe.gov.za/sites/default/files/gazetted_notices/nemba_invasivespecieslist_g43726gon1003.pdf#page=43',
+      'https://cites.org/eng/app/appendices.php',
+      'https://checklist.cites.org/'
+    ],
+    researchNotes: [
+      'South African freshwater records show the species across much of the eastern side of the country, with records extending from Limpopo through KwaZulu-Natal toward the Eastern Cape. It is indigenous in parts of South Africa, although some isolated records may represent movement beyond its usual range.',
+      'The species reaches about 45 mm shell height. It is predominantly parthenogenetic and ovoviviparous; females carry developing young and release small live juveniles. Population growth can be rapid when food is abundant.',
+      'It spends much of the day buried in loose substrate and emerges to feed, especially at night. Aquarium husbandry accounts describe detritus, biofilm and leftover food as the main food sources. Its burrowing can disturb compacted substrate, but it should not be sold as a dedicated algae eater.',
+      'A South African hobbyist breeder lists the exact scientific name Melanoides tuberculata and showed 290 available on the review date; collection-only terms were displayed. This confirms a local breeder listing, not the origin of broodstock or a permanent stock guarantee.',
+      'Pre-add legal screen: the AA legal-exclusion register and NEMBA 2020 List 9 were checked. Melanoides tuberculata is not among the 12 List 9 taxa; Quilted Melania, Tarebia granifera, is listed separately and must not be confused with this species. Absence from List 9 is not blanket legal clearance.',
+      'The current CITES Appendices (valid from 5 March 2026) and the official CITES Checklist were searched for Melanoides tuberculata, the older spelling Melanoides tuberculatus and the family Thiaridae. No exact species or applicable higher-taxon listing was identified. CITES is an international-trade screen, not South African home-keeping permission.'
     ],
     reviewedOn: '2026-12-31',
     status: 'Research candidate — not verified for stocking advice'
