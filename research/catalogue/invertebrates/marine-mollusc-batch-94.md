@@ -153,3 +153,30 @@ Sources checked:
 - Practical Fishkeeping — Keeping Turbo and friends: https://www.practicalfishkeeping.co.uk/features/keeping-turbo-and-friends/
 - Batch 72 — Strawberry Conch identity and legal screen: `research/catalogue/invertebrates/marine-mollusc-batch-72.md`
 - Batch 93 — Money Cowrie identity and legal screen: `research/catalogue/invertebrates/marine-mollusc-batch-93.md`
+
+
+## Research update — Common Keyhole Limpet and freshwater clean-up alternatives — 31 December 2026
+
+The supplied freshwater-snail suggestion was checked against the Batch 94 held candidate **Common Keyhole Limpet — *Diodora graeca***. These are different animals from different aquatic environments; the freshwater alternatives must not be substituted into, or merged with, the marine limpet record.
+
+### Common Keyhole Limpet — *Diodora graeca*
+
+- *Diodora graeca* is a marine keyhole limpet, not a freshwater algae-eating snail. MarLIN records it on rocky shores and beneath stones from the low-water zone to deeper subtidal habitat, with a reported shell length up to about 4 cm.
+- The species-specific feeding evidence describes it scraping sponges, including *Hymeniacidon* and *Halichondria*. This does **not** support presenting it as a nuisance-algae grazer or general reef clean-up animal.
+- Keep the existing candidate held. No freshwater habitat, ramshorn or nerite care data should be copied into its record. Its marine aquarium suitability and South African home-possession status remain unverified.
+
+### Freshwater alternatives — general comparison only, not new species records
+
+- **Nerite snails:** suitable only when the specimen is a verified freshwater-capable species. Aquarium sources describe grazing on algae, biofilm and leftover food; green spot algae is one of the algae types some nerites consume. They need adequate natural food and minerals, and can starve in a spotless or immature aquarium. Egg capsules may be laid in freshwater, but nerite larvae generally do not complete development in ordinary freshwater; exact salinity needs vary by species.
+- **Ramshorn snails (Planorbidae):** freshwater grazers/scavengers that consume soft algae, biofilm, leftover food and decaying plant material. They reproduce readily in freshwater, and populations can increase quickly when excess food is available. Do not describe all ramshorns as a single species or guarantee that every species will leave healthy plants untouched.
+- These are alternatives for a **freshwater** aquarium only. They are not replacements for *Diodora graeca* in a marine catalogue, and their care cannot be applied to a marine tank.
+- No new species records were created from the broad labels “Nerite snails” or “Ramshorn snails”. Any future addition needs an identified species, duplicate check, prohibited-list/legal screen before insertion, and species-appropriate care evidence.
+
+**Implementation:** research clarification only. The Common Keyhole Limpet remains held; freshwater nerites and ramshorns remain broad category guidance, not newly approved catalogue candidates. No category, species record, image or stocking approval was changed.
+
+Sources checked:
+- MarLIN — Common Keyhole Limpet (*Diodora graeca*): https://www.marlin.ac.uk/species/detail/31
+- Aquarium Co-Op — Nerite Snail Care Guide: https://www.aquariumcoop.com/blogs/aquarium/nerite-snail-care
+- Fluval — Nerite Snail Species Spotlight: https://fluvalaquatics.com/us/wp-content/uploads/2022/02/Species-Spotlight_Nerite-Snail_EN.pdf
+- Bulk Reef Supply Fresh — Freshwater Cleanup Crew Guide: https://fresh.bulkreefsupply.com/content/post/freshwater-cleanup-crew-guide
+- Carolina Biological Supply — Aquatic Freshwater Snails Care Guide: https://www.carolina.com/teacher-resources/Document/aquatic-snails-care-handling-instructions/tr10477.tr
