@@ -12,16 +12,16 @@ export const MARINE_FISH_RESEARCH_BATCH_02: Record<string, FishResearchProfile> 
     const pending = createPendingFishResearchProfile('amphiprion-ocellaris');
     return {
       ...pending,
-      reviewedOn: '2026-12-30',
+      reviewedOn: '2026-12-31',
       identification: 'Ocellaris clownfish — Amphiprion ocellaris. Accepted marine fish identity; verify local trade labels and lookalike species before assigning a specimen.',
-      adultSizeAndFootprint: 'FishBase records a maximum total length of about 11 cm. Provide stable marine water, suitable shelter and enough territory for a compatible pair; a validated species-specific minimum footprint has not been established in this review.',
+      adultSizeAndFootprint: 'Maximum size is about 10–11 cm. OATA recommends at least 60 L for a pair of smaller clownfish species such as Ocellaris; other specialist care guides recommend 15 US gallons (about 57 L) or more, while larger reef communities need more space. Treat 60 L as a conservative starting recommendation for a pair, not a universal guarantee: allow additional swimming space, rockwork and territory, and increase volume for tankmates or sensitive reef inhabitants.',
       originAndHabitat: 'Indo-West Pacific shallow coral reefs and calm lagoons. Adults shelter among host anemone tentacles in nature; aquarium-bred individuals are available.',
-      waterAndStability: 'Marine habitat is documented. Species-specific captive salinity, temperature, pH, alkalinity, calcium, magnesium and other chemistry targets have not yet been established from multiple reliable aquarium sources. Do not substitute generic reef ranges for verified species data.',
-      flowOxygenSubstrate: 'Maintain stable, well-filtered, well-oxygenated marine water and provide habitat structure appropriate to the species. Exact flow, substrate depth and aquascape requirements remain partly unresolved; do not invent a numerical current or substrate target.',
-      socialBehaviour: 'Forms a dominant female and smaller male pair; protandrous sex change is documented. Pair compatibility and territorial behaviour need to be managed; do not assume a group is peaceful.',
-      dietAndHealth: 'Omnivorous reef fish. Feed a varied marine diet with suitable meaty and plant-based components; a measured captive feeding schedule and ration still need species-specific research.',
+      waterAndStability: 'For captive clownfish, OATA gives a group-level guide of 24–26°C, specific gravity 1.020–1.025, pH 7.9–8.3 and 8–12 dKH; keep ammonia and nitrite at zero. These are clownfish-group husbandry values rather than a unique A. ocellaris tolerance study. Prioritise stable salinity and temperature and a fully cycled, mature marine aquarium; do not use clownfish to cycle a tank. Reef systems may need tighter chemistry control for corals.',
+      flowOxygenSubstrate: 'Use effective biological filtration and steady, well-oxygenated water movement without directing an excessively strong jet at the fish. Provide stable rockwork or another secure structure for shelter and a defended home area. An anemone and a particular substrate are not required for ordinary captive care; keep pumps and intakes guarded where small juveniles are present.',
+      socialBehaviour: 'A protandrous sequential hermaphrodite: juveniles develop as males and the dominant individual in a pair becomes female. A compatible pair is the usual home-aquarium arrangement; the female is dominant and may bully the male, so monitor for injury or persistent food exclusion. Ocellaris are generally less aggressive than larger clownfish species, but defend a local territory, especially when spawning. A host anemone is not required in captivity.',
+      dietAndHealth: 'Omnivorous. Offer a varied marine diet containing appropriately sized meaty foods and algae/spirulina-based foods. OATA recommends feeding twice daily and only what the fish can consume within a few minutes; remove uneaten food so it does not decay and degrade water quality. Watch that the subordinate male reaches the food and is not displaced by the female or tankmates. Avoid overfeeding.',
       lifespanGrowthSourcing: 'Wild distribution and adult size are recorded in the linked species sources. A reliable species-specific captive lifespan, growth curve, health profile and wild-caught versus captive-bred trade breakdown have not yet been reconciled.',
-      breeding: 'Eggs are demersal and attached to a surface; the male guards and aerates them. Captive rearing has been documented.',
+      breeding: 'Pairs clean a solid surface and lay adhesive demersal eggs; the male fertilises, fans and guards the clutch and removes non-viable eggs. OATA reports hatching after about 7–8 days under its general clownfish guidance. The larvae are pelagic and need a specialist rearing system with suitable live feeds; ordinary display-tank filtration and tankmates make survival unlikely. Captive breeding is established, but larval rearing is a specialist task.',
       communitySuitability: { verdict: 'Conditional' as const, reason: 'A relatively small marine fish with a well-established aquarium history, but marine water stability, pair aggression, anemone compatibility and legal permission must be addressed. This draft is not stocking approval.' },
       southAfricaLegal: legalPending,
       unresolved: [
@@ -34,8 +34,10 @@ export const MARINE_FISH_RESEARCH_BATCH_02: Record<string, FishResearchProfile> 
         'Verify an exact-identity image source and reuse permission or create an approved Canva image.'
       ],
       sources: [
-        { label: 'Species reference', url: 'https://www.fishbase.org/summary/6509' },
-        { label: 'Species reference', url: 'https://www.fishbase.se/summary/Amphiprion-ocellaris.html' },
+        { label: 'OATA — How to look after clown fish (group care guidance)', url: 'https://ornamentalfish.org/what-we-do/advice-information/care-sheets/caresheets-marine-fish/how-to-look-after-clown-fish/' },
+        { label: 'Bulk Reef Supply — Ocellaris Clownfish Care Guide', url: 'https://www.bulkreefsupply.com/content/post/how-to-care-for-clownfish' },
+        { label: 'Tropical Fish Hobbyist — Clownfishes: captive care, breeding and natural history', url: 'https://www.tfhmagazine.com/articles/saltwater/book-excerpt-clownfishes-a-guide-to-their-captive-care-breeding-and-natural-history-full-article' },
+        { label: 'FishBase — Amphiprion ocellaris', url: 'https://www.fishbase.se/summary/Amphiprion-ocellaris.html' },
         { label: 'DFFE — Marine Living Resources Regulations', url: 'https://www.dffe.gov.za/sites/default/files/legislations/mlra_regulations_g1111.pdf' },
         { label: 'Government Gazette 40875 — Marine TOPS Notice 476 of 2017', url: 'https://www.gov.za/sites/default/files/gcis_document/201705/40875gon476.pdf' },
         { label: 'CITES Appendices valid from 5 March 2026', url: 'https://cites.org/eng/app/appendices.php' }
