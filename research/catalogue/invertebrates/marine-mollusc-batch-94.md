@@ -120,3 +120,36 @@ Sources checked:
 - Fishkeeping.co.uk — Tiger Cowrie care sheet: https://www.fishkeeping.co.uk/modules/caresheets/caresheet.php?caresheetID=182
 - SeaLifeBase — *Cypraea tigris*: https://sealifebase.nrm.se/summary/Cypraea-tigris.html
 - Peer-reviewed study — spawning and larval development of *Cypraea tigris* and *Mauritia arabica*: https://pmc.ncbi.nlm.nih.gov/articles/PMC10090884/
+
+
+## Research update — Tiger Conch and Money Cowrie — 31 December 2026
+
+The supplied cleanup-crew notes were reconciled against existing AA records before any insertion. **Both taxa already have research-only records; no duplicate species records were created.**
+
+### Tiger Conch — trade label, not a single reliable species identity
+
+- AA already has **Strawberry Conch — *Conomurex luhuanus*** in Batch 72, record ID `za-marine-conomurex-luhuanus`. The accepted name and former combinations *Strombus luhuanus* and *Strombus (Conomurex) luhuanus* are retained under that record.
+- “Tiger Conch” is used inconsistently in aquarium retail. Reef Cleaners explicitly says its Tiger Conch listing includes both *Conomurex luhuanus* and *Conomurex decorus*. These are not treated as synonyms. A generic “Tiger Conch / *Strombus* spp.” label cannot be mapped to *C. luhuanus* without specimen-level identity confirmation.
+- The generic alias “Tiger Conch” has therefore been removed from the *C. luhuanus* searchable alias list to prevent ambiguous trade labels from silently resolving to one species. The existing Strawberry Conch record remains research-only; *C. decorus* is not added or merged on the strength of a mixed retail listing.
+- For verified *C. luhuanus*, sources support active sand-bed grazing on benthic algae, film algae, diatoms and organic detritus. Eye stalks are a characteristic strombid feature. A mature, food-bearing sand bed is important; the animal may shift loose objects on the substrate. Do not promise algae control or a universal reef-safe outcome.
+- Source tank-size recommendations conflict, and the existing AA record correctly avoids a fixed minimum. Keep it a research candidate, not a general beginner clean-up recommendation.
+
+### Money Cowrie — *Monetaria moneta*
+
+- AA already has **Money Cowrie — *Monetaria moneta*** in Batch 93, record ID `za-marine-monetaria-moneta`, with former combination *Cypraea moneta* as an alias. No new record was created.
+- The accepted species name is confirmed by WoRMS (AphiaID 216874). *Cypraea moneta* is a former combination, not a second species.
+- Aquarium sources report grazing on film algae, diatoms, hair algae and some cyanobacteria, with supplemental dried seaweed or vegetable-based food advised if natural algae becomes scarce. A natural-history study also reports feeding on algae and sponges. Therefore, “microalgae grazer” is a useful aquarium summary but not a complete natural-diet description; do not state that it eats only microalgae or guarantee universal reef safety.
+- It needs an established, food-bearing marine aquarium and may starve if grazing material is depleted. Copper-based medication must be avoided. Do not treat retailer tank-volume or reef-safe claims as universal requirements or guarantees.
+- The existing South African legal status remains **NOT CHECKED YET** for home keeping/possession pending written DFFE clarification of MLRA Regulation 55(1). The pre-add schedule screen in Batch 93 is a narrow negative match check, not blanket legal clearance.
+
+**Implementation:** updated the existing catalogue research source only: clarified the *M. moneta* diet note using natural-history evidence, and removed the ambiguous generic “Tiger Conch” alias from the *C. luhuanus* entry while documenting the trade-name collision. No new candidate IDs, images or stocking approvals were created. The existing Batch 72 and Batch 93 legal holds remain unchanged.
+
+Sources checked:
+- WoRMS — *Monetaria moneta*, AphiaID 216874: https://www.marinespecies.org/aphia.php?p=taxlist&tName=Monetaria+moneta
+- LiveAquaria — Money Cowrie Snail: https://www.liveaquaria.com/products/money-cowrie-snail
+- Natural-history study describing algae and sponge feeding by *Monetaria moneta*: https://www.uog.edu/_resources/files/ml/theses/MLThesis_AndradaS.A.pdf
+- Reef.com — Cowries for Your Aquarium: https://reefs.com/cowries-for-your-aquarium/
+- Reef Cleaners — Tiger Conch trade listing (includes *Conomurex luhuanus* / *C. decorus*): https://www.reefcleaners.org/tank-cleaners/tiger-conch
+- Practical Fishkeeping — Keeping Turbo and friends: https://www.practicalfishkeeping.co.uk/features/keeping-turbo-and-friends/
+- Batch 72 — Strawberry Conch identity and legal screen: `research/catalogue/invertebrates/marine-mollusc-batch-72.md`
+- Batch 93 — Money Cowrie identity and legal screen: `research/catalogue/invertebrates/marine-mollusc-batch-93.md`
