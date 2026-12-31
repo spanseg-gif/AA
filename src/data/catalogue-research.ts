@@ -2260,7 +2260,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
     aliases: ['Rili Red Shrimp', 'Red Rili Neocaridina'],
     summary: 'A selectively bred Neocaridina davidi pattern line with red areas separated by clear or translucent sections. Listed independently from solid Red Cherry shrimp because its pattern is a distinct commercial selection and is sold separately.',
     caution: 'Rili describes a pattern line, not a separate biological species. Pattern coverage and grade vary; do not treat every partially transparent red Neocaridina as a confirmed high-grade Red Rili. South African home-keeping legal status remains unchecked.',
-    sourceUrl: 'https://www.glassandgill.co.za/products/rili-red-shrimp',
+    sourceUrl: 'https://www.glassandgill.co.za/collections/neocaridina-shrimp',
     references: ['https://www.glassandgill.co.za/products/rili-red-shrimp', 'https://www.glassandgill.co.za/collections/neocaridina-shrimp', 'https://ask.ifas.ufl.edu/publication/in1301'],
     researchNotes: ['Red Rili is a pattern-selected Neocaridina davidi trade line with red and translucent body sections.', 'Rili is a pattern class; it is not a separate species and should not be used as a species-level taxonomic name.', 'Separate catalogue listing from solid Red Cherry because the appearance, grading and commercial selection are different.', 'Use the shared Neocaridina davidi care profile; no separate variety-specific water parameters are established.', 'Legal status: not yet checked for ordinary home keeping in every South African province.'],
     reviewedOn: '2026-12-31', batch: 99, status: 'Research candidate — not verified for stocking advice'
