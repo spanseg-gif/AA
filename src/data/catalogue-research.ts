@@ -3244,6 +3244,206 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATAL
       reviewedOn: '2026-12-31',
       status: 'Research candidate — not verified for stocking advice'
     },
+
+    {
+      id: 'za-marine-nassarius-arcularia',
+      commonName: 'Mud Snail',
+      scientificName: 'Nassarius arcularia',
+      category: 'Snails and molluscs',
+      subcategory: 'Sand and detritus snails',
+      waterTypes: ['Marine'],
+      aliases: ['Nassarius arcularius', 'Nassa arcularia', 'Arcularia Mud Snail', 'Nassarius Mud Snail'],
+      summary: 'A small Indo-Pacific marine scavenging snail that spends much of its time buried in sand and emerges when it detects food.',
+      caution: 'Research-only candidate, not a stocking approval. It is a meaty-food scavenger, not an algae eater. Provide suitable sand for burrowing and offer appropriate marine meaty foods in controlled portions; remove uneaten food. Do not rely on it to remove waste or replace maintenance. Saltcorner warns that hermit crabs may prey on Nassarius snails. Reported size varies from about 1.5 cm to 4 cm; use the larger reported range when checking tankmate size and predation risk. South African marine invertebrate home keeping remains NOT CHECKED YET pending written DFFE clarification of MLRA Regulation 55(1).',
+      sourceUrl: 'https://www.marinespecies.org/aphia.php?p=taxdetails&id=140491',
+      batch: 93,
+      references: [
+        'https://www.cmar.csiro.au/data/caab/taxon_report.cfm?caab_code=24202132',
+        'https://www.gbif.org/taxon/45RK9',
+        'https://www.tfhmagazine.com/articles/saltwater/nassarius-arcularius',
+        'https://www.saltcorner.com/AquariumLibrary/browsespecies.php?CritterID=2809',
+        'https://www.dffe.gov.za/sites/default/files/gazetted_notices/nemba_invasivespecieslist_g43726gon1003.pdf',
+        'https://www.dffe.gov.za/sites/default/files/legislations/mlra_regulations_gnr1111.pdf',
+        'https://www.gov.za/sites/default/files/gcis_document/201705/40875gon476.pdf',
+        'https://cites.org/eng/app/appendices.php',
+        'https://www.dffe.gov.za/fim_rightspermit_importsexports'
+      ],
+      researchNotes: [
+        'Taxonomy and duplicate check: WoRMS/CSIRO and GBIF recognise Nassarius arcularia (Linnaeus, 1758) as the accepted name. Nassarius arcularius is a common alternate spelling and is retained as a searchable alias, not a second species. The accepted name and aliases were checked against the current AA marine catalogue and research-candidate source; no collision was found.',
+        'Tropical Fish Hobbyist describes this species as a tropical Indo-Pacific mud snail inhabiting shallow intertidal areas where mud and organic matter accumulate. It reports 18–40 mm. Saltcorner gives about 1.5 cm and describes a small sand-burrowing scavenger. The source range is retained rather than presenting one exact adult size.',
+        'Species-specific aquarium references describe it as an effective scavenger of detritus and uneaten meaty foods. It remains buried until food enters the water and then emerges to forage. It does not eat algae, so it must not be marketed as an algae-control snail.',
+        'Pre-add legal screen completed before insertion: AA legal-exclusion register; NEMBA 2020 List 10; NEMBA 2016 List 11; MLRA Regulations Annexure 9; Marine TOPS Notice 476/2017; and current CITES appendices. No exact accepted-name/synonym listing or applicable higher-taxon match was identified in the schedules checked. This is a narrow schedule comparison, not blanket legal clearance.',
+        'Marine Living Resources Act Regulation 55(1) remains unresolved for marine molluscs. Home keeping/possession is NOT CHECKED YET pending written DFFE clarification for imported, retail-sourced and captive-bred specimens. DFFE marine ornamental import authorisation and source-country export requirements are separate checks. Never collect this snail from the sea or release aquarium livestock into natural waters.'
+      ],
+      reviewedOn: '2026-12-31',
+      status: 'Research candidate — not verified for stocking advice'
+    },
+    {
+      id: 'za-marine-monetaria-moneta',
+      commonName: 'Money Cowrie',
+      scientificName: 'Monetaria moneta',
+      category: 'Snails and molluscs',
+      subcategory: 'Other marine gastropods',
+      waterTypes: ['Marine'],
+      aliases: ['Cypraea moneta', 'Money Cowrie Snail', 'Money Cowry', 'Cowrie Money Snail'],
+      summary: 'A small Indo-Pacific cowrie reported in the marine aquarium trade. Aquarium sources describe nocturnal grazing on algae, biofilm and organic material.',
+      caution: 'Research-only candidate, not a stocking approval. Keep only in a mature, stable marine aquarium with established rockwork and enough natural grazing material. Supplemental algae-based foods may be needed if natural food is limited. Retailer claims of universal reef safety and very small minimum tank volumes are not adopted as AA recommendations. Protect it from fish and invertebrates that prey on snails. South African marine invertebrate home keeping remains NOT CHECKED YET pending written DFFE clarification of MLRA Regulation 55(1).',
+      sourceUrl: 'https://www.marinespecies.org/aphia.php?p=taxlist&tName=Monetaria+moneta',
+      batch: 93,
+      references: [
+        'https://www.marinespecies.org/aphia.php?p=taxlist&tName=Monetaria+moneta',
+        'https://www.abyssaquatics.co.uk/product/cowrie-money/',
+        'https://shirleyaquatics.co.uk/product/money-cowrie/',
+        'https://mantarea.com/product/monetaria-moneta-all-sizes/',
+        'https://www.dffe.gov.za/sites/default/files/gazetted_notices/nemba_invasivespecieslist_g43726gon1003.pdf',
+        'https://www.dffe.gov.za/sites/default/files/legislations/mlra_regulations_gnr1111.pdf',
+        'https://www.gov.za/sites/default/files/gcis_document/201705/40875gon476.pdf',
+        'https://cites.org/eng/app/appendices.php',
+        'https://www.dffe.gov.za/fim_rightspermit_importsexports'
+      ],
+      researchNotes: [
+        'WoRMS accepts Monetaria moneta (Linnaeus, 1758). The former combination Cypraea moneta and several infraspecific names are treated as synonyms or included forms under the accepted species; Cypraea moneta is retained as a searchable alias. No separate record is created for historical combinations or colour forms.',
+        'Aquarium retailers report a typical size around 2–3 cm and maximum sizes between about 3 and 4.5 cm. These are trade-source figures and are not treated as a rigorously established maximum. Natural-history and aquarium descriptions associate the species with shallow Indo-Pacific reef flats and rocky areas.',
+        'Aquarium sources describe the species as a nocturnal grazer/scavenger using algae films, biofilm and detritus. Exact feeding frequency, portion size, captive lifespan and dependable breeding conditions were not established. Do not promise that it will control hair algae or keep an aquarium clean by itself.',
+        'Pre-add legal screen completed before insertion: AA legal-exclusion register; NEMBA 2020 List 10; NEMBA 2016 List 11; MLRA Regulations Annexure 9; Marine TOPS Notice 476/2017; and current CITES appendices. No exact accepted-name/synonym listing or applicable higher-taxon match was identified in the schedules checked. This is a narrow schedule comparison, not blanket legal clearance.',
+        'Marine Living Resources Act Regulation 55(1) remains unresolved for marine molluscs. Home keeping/possession is NOT CHECKED YET pending written DFFE clarification for imported, retail-sourced and captive-bred specimens. DFFE marine ornamental import authorisation and source-country export requirements are separate checks. Never collect this cowrie from the sea or release aquarium livestock into natural waters.'
+      ],
+      reviewedOn: '2026-12-31',
+      status: 'Research candidate — not verified for stocking advice'
+    },
+    {
+      id: 'za-marine-monetaria-annulus',
+      commonName: 'Ringed Money Cowrie',
+      scientificName: 'Monetaria annulus',
+      category: 'Snails and molluscs',
+      subcategory: 'Other marine gastropods',
+      waterTypes: ['Marine'],
+      aliases: ['Cypraea annulus', 'Erosaria annulus', 'Gold Ring Cowrie', 'Ring Cowrie', 'Ringed Cowry'],
+      summary: 'A small tropical Indo-Pacific cowrie with a distinctive yellow-orange ring marking. Aquarium references describe nocturnal grazing and scavenging.',
+      caution: 'Research-only candidate, not a stocking approval. Sources disagree about diet, describing it as herbivorous, omnivorous or carnivorous in different retailer fields. Treat it as a grazer/scavenger with unresolved diet detail, not a proven algae-only feeder. Cowries as a group may nip clams or coral polyps; do not label this species universally reef safe. Keep only in a mature, stable marine system with natural food and protect it from predators. South African marine invertebrate home keeping remains NOT CHECKED YET pending written DFFE clarification of MLRA Regulation 55(1).',
+      sourceUrl: 'https://www.marinespecies.org/aphia.php?p=taxlist&tName=Monetaria+annulus',
+      batch: 93,
+      references: [
+        'https://www.marinespecies.org/aphia.php?p=taxlist&tName=Monetaria+annulus',
+        'https://www.liveaquaria.com/products/ring-cowrie',
+        'https://www.faunamarincorals.de/en/Monetaria-annulus-Ringed-Money-Cowry/FMC-3253',
+        'https://www.dffe.gov.za/sites/default/files/gazetted_notices/nemba_invasivespecieslist_g43726gon1003.pdf',
+        'https://www.dffe.gov.za/sites/default/files/legislations/mlra_regulations_gnr1111.pdf',
+        'https://www.gov.za/sites/default/files/gcis_document/201705/40875gon476.pdf',
+        'https://cites.org/eng/app/appendices.php',
+        'https://www.dffe.gov.za/fim_rightspermit_importsexports'
+      ],
+      researchNotes: [
+        'WoRMS accepts Monetaria annulus (Linnaeus, 1758). Cypraea annulus and Erosaria annulus are former combinations and are retained as searchable aliases. The species remains separate from Monetaria moneta; the two cowries are not merged.',
+        'Fauna Marin reports an adult size around 2–4 cm and an Indo-Pacific distribution, including shallow tidal, sandy, muddy and seagrass habitats. These are secondary aquarium-reference data and should be treated as approximate.',
+        'Diet evidence is inconsistent. Fauna Marin describes an omnivore taking algae, carrion and fouling organisms, while LiveAquaria presents conflicting diet labels within the same listing. The record therefore avoids an exact dietary classification and does not prescribe a fixed feeding schedule.',
+        'Some cowrie species have been reported to nibble clams or coral polyps. A seller describes M. annulus as coral-friendly, but this is not sufficient to guarantee safety in every aquarium. Compatibility should be monitored with clams and sessile invertebrates.',
+        'Pre-add legal screen completed before insertion: AA legal-exclusion register; NEMBA 2020 List 10; NEMBA 2016 List 11; MLRA Regulations Annexure 9; Marine TOPS Notice 476/2017; and current CITES appendices. No exact accepted-name/synonym listing or applicable higher-taxon match was identified in the schedules checked. This is a narrow schedule comparison, not blanket legal clearance.',
+        'Marine Living Resources Act Regulation 55(1) remains unresolved for marine molluscs. Home keeping/possession is NOT CHECKED YET pending written DFFE clarification for imported, retail-sourced and captive-bred specimens. DFFE marine ornamental import authorisation and source-country export requirements are separate checks. Never collect this cowrie from the sea or release aquarium livestock into natural waters.'
+      ],
+      reviewedOn: '2026-12-31',
+      status: 'Research candidate — not verified for stocking advice'
+    },
+    {
+      id: 'za-marine-turbo-setosus',
+      commonName: 'Rough Turban Snail',
+      scientificName: 'Turbo setosus',
+      category: 'Snails and molluscs',
+      subcategory: 'Grazing snails',
+      waterTypes: ['Marine'],
+      aliases: ['Rough Turban', 'Turbo Algae Snail', 'Lunatica vericulum', 'Turbo maoa'],
+      summary: 'An Indo-Pacific reef-associated turban snail that grazes algae and detritus on shallow reef surfaces.',
+      caution: 'Research-only candidate, not a stocking approval. SeaLifeBase reports a maximum shell length of about 8.5 cm, larger than the up-to-6-cm figure in one aquarium retailer listing; use the larger size for planning. It needs a mature marine aquarium with sufficient natural algae and stable conditions. Do not assign a universal tank-volume minimum, group size, feeding schedule or guaranteed algae-control result. South African marine invertebrate home keeping remains NOT CHECKED YET pending written DFFE clarification of MLRA Regulation 55(1).',
+      sourceUrl: 'https://www.marinespecies.org/aphia.php?id=413432&p=taxdetails',
+      batch: 93,
+      references: [
+        'https://www.marinespecies.org/aphia.php?id=413432&p=taxdetails',
+        'https://www.sealifebase.org/FieldGuide/FieldGuideSummary.php?GenusName=Turbo&SpeciesName=setosus&print=&sps=',
+        'https://www.faunamarincorals.de/en/Turbo-setosus/FMC-2900',
+        'https://www.conchology.be/?CODsp=5066000934&Genus=Turbo&species=setosus&t=2204&variety=',
+        'https://pacific-data.sprep.org/system/files/Assessing_tropical_marine_invertebrates.pdf#page=78',
+        'https://www.dffe.gov.za/sites/default/files/gazetted_notices/nemba_invasivespecieslist_g43726gon1003.pdf',
+        'https://www.dffe.gov.za/sites/default/files/legislations/mlra_regulations_gnr1111.pdf',
+        'https://www.gov.za/sites/default/files/gcis_document/201705/40875gon476.pdf',
+        'https://cites.org/eng/app/appendices.php',
+        'https://www.dffe.gov.za/fim_rightspermit_importsexports'
+      ],
+      researchNotes: [
+        'WoRMS accepts Turbo setosus Gmelin, 1791 (AphiaID 413432). It records Lunatica vericulum as a synonym and Turbo maoa as an unaccepted name. The accepted name and aliases were checked against the active AA catalogue; no collision was found.',
+        'SeaLifeBase reports a maximum shell length around 8.5 cm, reef association, shallow habitat from 0–5 m, Indo-Pacific distribution and herbivorous/detritus-feeding biology. A marine-aquarium retailer reports a smaller maximum of about 6 cm. Use the larger documented value for planning.',
+        'Fauna Marin describes T. setosus as an algae-grazing marine aquarium snail and recommends a mature aquarium with established algae. These are trade-care notes, not controlled long-term captive studies. No dependable species-specific lifespan, feeding frequency, portion size or captive-breeding evidence was established.',
+        'Pre-add legal screen completed before insertion: AA legal-exclusion register; NEMBA 2020 List 10; NEMBA 2016 List 11; MLRA Regulations Annexure 9; Marine TOPS Notice 476/2017; and current CITES appendices. No exact accepted-name/synonym listing or applicable higher-taxon match was identified in the schedules checked. This is a narrow schedule comparison, not blanket legal clearance.',
+        'Marine Living Resources Act Regulation 55(1) remains unresolved for marine molluscs. Home keeping/possession is NOT CHECKED YET pending written DFFE clarification for imported, retail-sourced and captive-bred specimens. DFFE marine ornamental import authorisation and source-country export requirements are separate checks. Never collect this snail from the sea or release aquarium livestock into natural waters.'
+      ],
+      reviewedOn: '2026-12-31',
+      status: 'Research candidate — not verified for stocking advice'
+    },
+    {
+      id: 'za-marine-astralium-calcar',
+      commonName: 'Spurred Turban Snail',
+      scientificName: 'Astralium calcar',
+      category: 'Snails and molluscs',
+      subcategory: 'Grazing snails',
+      waterTypes: ['Marine'],
+      aliases: ['Astraea calcar', 'Spurred Turban', 'Spiny Star Astraea'],
+      summary: 'An Indo-West Pacific turban snail found on rocky shores and shallow subtidal reef habitat. Aquarium sources describe it as an algae grazer.',
+      caution: 'Research-only candidate, not a stocking approval. SeaLifeBase reports a maximum shell length around 6 cm. Provide established algae-bearing rockwork and stable marine conditions; acclimatise gradually because aquarium sources warn about sensitivity to sudden parameter changes. No independently validated minimum tank size, feeding frequency or universal reef-safe guarantee is assigned. South African marine invertebrate home keeping remains NOT CHECKED YET pending written DFFE clarification of MLRA Regulation 55(1).',
+      sourceUrl: 'https://www.st.nmfs.noaa.gov/nauplius/media/copepedia/taxa/T4114632/',
+      batch: 93,
+      references: [
+        'https://www.st.nmfs.noaa.gov/nauplius/media/copepedia/taxa/T4114632/',
+        'https://sealifebase.ca/FieldGuide/FieldGuideSummary.php?GenusName=Astralium&SpeciesName=calcar&print=&sps=',
+        'https://www.saltwaterfish.com/product-spurred-turban-snail',
+        'https://www.marinespecies.org/aphia.php?p=taxlist&pid=503&rComp=%3E%3D&tRank=220',
+        'https://www.dffe.gov.za/sites/default/files/gazetted_notices/nemba_invasivespecieslist_g43726gon1003.pdf',
+        'https://www.dffe.gov.za/sites/default/files/legislations/mlra_regulations_gnr1111.pdf',
+        'https://www.gov.za/sites/default/files/gcis_document/201705/40875gon476.pdf',
+        'https://cites.org/eng/app/appendices.php',
+        'https://www.dffe.gov.za/fim_rightspermit_importsexports'
+      ],
+      researchNotes: [
+        'NOAA COPEPEDIA and WoRMS-linked records recognise Astralium calcar (Linnaeus, 1758) as an accepted species (AphiaID 413386). The former combination Astraea calcar is retained as a searchable alias. No accepted-name or alias collision was found in the current AA catalogue.',
+        'SeaLifeBase reports a maximum shell length around 6 cm, marine benthic habitat at about 3–12 m and an Indo-West Pacific distribution from the Andaman Sea to Melanesia, north to southern Japan and south to New Caledonia. It occurs on rocky shores and shallow subtidal habitat.',
+        'A specialist aquarium retailer describes the species as a peaceful herbivorous algae grazer and lists it for marine aquaria. The retailer volume and reef-safety claims are not independently validated and are not adopted as AA rules. No species-specific feeding frequency, captive lifespan or breeding evidence was established.',
+        'Pre-add legal screen completed before insertion: AA legal-exclusion register; NEMBA 2020 List 10; NEMBA 2016 List 11; MLRA Regulations Annexure 9; Marine TOPS Notice 476/2017; and current CITES appendices. No exact accepted-name/synonym listing or applicable higher-taxon match was identified in the schedules checked. This is a narrow schedule comparison, not blanket legal clearance.',
+        'Marine Living Resources Act Regulation 55(1) remains unresolved for marine molluscs. Home keeping/possession is NOT CHECKED YET pending written DFFE clarification for imported, retail-sourced and captive-bred specimens. DFFE marine ornamental import authorisation and source-country export requirements are separate checks. Never collect this snail from the sea or release aquarium livestock into natural waters.'
+      ],
+      reviewedOn: '2026-12-31',
+      status: 'Research candidate — not verified for stocking advice'
+    },
+    {
+      id: 'za-marine-melongena-corona',
+      commonName: 'Florida Crown Conch',
+      scientificName: 'Melongena corona',
+      category: 'Snails and molluscs',
+      subcategory: 'Other marine gastropods',
+      waterTypes: ['Marine'],
+      aliases: ['Crown Conch', 'Corona Conch', 'Crown Conch Snail'],
+      summary: 'A western Atlantic carnivorous marine snail sold for specialist aquaria. It is a predator, not a reef clean-up snail.',
+      caution: 'Research-only candidate, not a stocking approval. Adults may reach about 13–15 cm and prey on other gastropods, bivalves and small crustaceans. Do not keep with smaller snails, clams or vulnerable crustaceans. It is unsuitable for a peaceful clean-up crew or a mixed reef where these prey are present; consider only a dedicated predator setup with appropriate food and secure housing. South African marine invertebrate home keeping remains NOT CHECKED YET pending written DFFE clarification of MLRA Regulation 55(1).',
+      sourceUrl: 'https://www.marinespecies.org/aphia.php?p=taxlist&tName=Melongena+corona',
+      batch: 93,
+      references: [
+        'https://www.marinespecies.org/aphia.php?p=taxlist&tName=Melongena+corona',
+        'https://www.qualitymarine.com/quality-marine/invertebrates/shell-snails/melongena/crown-conch-57079/',
+        'https://www.bluezooaquatics.com/productDetail.asp?cid=82&did=2&pid=27374',
+        'https://www.dffe.gov.za/sites/default/files/gazetted_notices/nemba_invasivespecieslist_g43726gon1003.pdf',
+        'https://www.dffe.gov.za/sites/default/files/legislations/mlra_regulations_gnr1111.pdf',
+        'https://www.gov.za/sites/default/files/gcis_document/201705/40875gon476.pdf',
+        'https://cites.org/eng/app/appendices.php',
+        'https://www.dffe.gov.za/fim_rightspermit_importsexports'
+      ],
+      researchNotes: [
+        'WoRMS accepts Melongena corona (Gmelin, 1791). The accepted name and its recorded combinations were checked against the AA catalogue; no duplicate or alias collision was found.',
+        'Quality Marine and Blue Zoo Aquatics list the species for marine aquaria, but both describe predatory feeding. Reported adult size varies from about 5 inches to 6 inches (approximately 13–15 cm); use the larger size for planning.',
+        'Species-specific aquarium sources report feeding on other gastropods, bivalves and small crustaceans. Blue Zoo classifies it as semi-aggressive and carnivorous; Quality Marine describes it as a predator of molluscs and small crustaceans. It is not a clean-up snail and should not be labelled reef safe.',
+        'Pre-add legal screen completed before insertion: AA legal-exclusion register; NEMBA 2020 List 10; NEMBA 2016 List 11; MLRA Regulations Annexure 9; Marine TOPS Notice 476/2017; and current CITES appendices. No exact accepted-name/synonym listing or applicable higher-taxon match was identified in the schedules checked. This is a narrow schedule comparison, not blanket legal clearance.',
+        'Marine Living Resources Act Regulation 55(1) remains unresolved for marine molluscs. Home keeping/possession is NOT CHECKED YET pending written DFFE clarification for imported, retail-sourced and captive-bred specimens. DFFE marine ornamental import authorisation and source-country export requirements are separate checks. Never collect this conch from the sea or release aquarium livestock into natural waters.'
+      ],
+      reviewedOn: '2026-12-31',
+      status: 'Research candidate — not verified for stocking advice'
+    },
+
   ).map(candidate => {
   const existingCaution = candidate.caution || '';
   const limpopoNote = /LIMPOPO/i.test(existingCaution)
