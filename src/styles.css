@@ -1383,32 +1383,34 @@ figure.fish-additional-photo-tile { cursor: default; }
 }
 
 
-/* Catalogue fish thumbnails: show enough of each fish to recognise its shape. */
+/* Global fish catalogue thumbnails: larger viewing area and full-fish framing. */
+.fish-photo-slot-compact {
+  box-sizing: border-box;
+  flex: 0 0 136px;
+  width: 136px;
+  height: 108px;
+  min-height: 108px;
+  margin: 0;
+  padding: 5px;
+  border-radius: 12px;
+  background: #f7faf9;
+  overflow: hidden;
+}
+.fish-photo-slot-compact img {
+  display: block;
+  width: 126px;
+  height: 98px;
+  min-height: 0;
+  max-height: 98px;
+  object-fit: contain;
+  object-position: center;
+  background: #f7faf9;
+}
 .organism-card-open.organism-list-row {
   align-items: center;
   justify-content: flex-start;
   gap: 14px;
   padding: 11px 13px;
-}
-.organism-card-open.organism-list-row > .fish-photo-slot-compact {
-  box-sizing: border-box;
-  flex: 0 0 116px;
-  width: 116px;
-  height: 92px;
-  min-height: 92px;
-  padding: 4px;
-  border-radius: 11px;
-  background: #f7faf9;
-}
-.organism-card-open.organism-list-row > .fish-photo-slot-compact img {
-  display: block;
-  width: 106px;
-  height: 82px;
-  min-height: 0;
-  max-height: 82px;
-  object-fit: contain;
-  object-position: center;
-  background: #f7faf9;
 }
 .organism-card-open.organism-list-row > .organism-list-copy {
   flex: 1 1 auto;
@@ -1419,19 +1421,20 @@ figure.fish-additional-photo-tile { cursor: default; }
   margin-left: auto;
 }
 @media (max-width: 420px) {
+  .fish-photo-slot-compact {
+    flex-basis: 120px;
+    width: 120px;
+    height: 100px;
+    min-height: 100px;
+    padding: 4px;
+  }
+  .fish-photo-slot-compact img {
+    width: 112px;
+    height: 92px;
+    max-height: 92px;
+  }
   .organism-card-open.organism-list-row {
     gap: 10px;
     padding: 9px 10px;
-  }
-  .organism-card-open.organism-list-row > .fish-photo-slot-compact {
-    flex-basis: 100px;
-    width: 100px;
-    height: 84px;
-    min-height: 84px;
-  }
-  .organism-card-open.organism-list-row > .fish-photo-slot-compact img {
-    width: 90px;
-    height: 74px;
-    max-height: 74px;
   }
 }
