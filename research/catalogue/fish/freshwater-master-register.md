@@ -278,3 +278,12 @@ Full research and legal screening: `research/catalogue/fish/freshwater-research-
 | Red Wolf Fish | *Erythrinus erythrinus* | `erythrinus-erythrinus` |
 
 All 15 are Freshwater-only research candidates. Glowlight Danio was already registered on main and is retained; 14 additional identities complete the 15-item target. Croaking Gourami was held out because of the competing Batch 91 collision and unresolved locality-level taxonomic caveat. Green Neon Tetra remains in Batch 92. National schedule screening is recorded in the candidate file; absence from those schedules is not blanket legal clearance. Provincial rules, lawful provenance, CITES, import authorisations, care-profile completion and image review remain outstanding.
+
+
+## Research update — 31 December 2026
+
+- **Discus — *Symphysodon* spp.** remains under **Fresh Water → Cichlids → South American Cichlids**. One genus-level aquarium-trade profile has been added at canonical ID `symphysodon-aequifasciatus`; this is a shared trade-group profile, not a claim that every captive strain is *S. aequifasciatus*. Wild species identity, captive hybrids and colour strains must remain distinct in the profile notes.
+- The profile now covers adult group housing, warm stable water, feeding, breeding-pair setup, parental mucus feeding of free-swimming fry, supplementary fry food, local South African breeder/supplier evidence and sourcing questions.
+- South African national name-list screening found no exact match in the reviewed freshwater exclusion/TOPS schedules. This is not legal clearance. Province-specific possession, import, movement, breeding and trade requirements remain unresolved; the app legal-status field stays blank.
+- **Freshwater angelfish — *Pterophyllum scalare*** already has a research-draft profile. No duplicate entry was created.
+- Discus profile status: researched draft; not yet cleared for publication or stocking approval. Image identity and reuse-rights review remains outstanding.
