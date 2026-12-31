@@ -75,37 +75,44 @@ export const MARINE_FISH_RESEARCH_BATCH_02_ENRICHMENT: Record<string, Partial<Fi
     ]
   },
   'chelmon-rostratus': {
-    adultSizeAndFootprint: 'Reported at about 18–20 cm. Specialist sources recommend a large, mature aquarium with extensive live rock and open swimming space; a single validated minimum footprint was not established.',
-    originAndHabitat: 'Indo-West Pacific, from India and Southeast Asia towards the Ryukyu Islands and Australia. Uses its elongated snout to pick worms and other small invertebrates from crevices.',
-    waterAndStability: 'A tropical marine species reported to be sensitive to dissolved waste. Maintain mature, clean, well-oxygenated marine water; species-specific numerical ranges need confirmation from additional independent sources.',
-    socialBehaviour: 'Usually solitary or in pairs in nature. Avoid housing with aggressive feeders that can prevent it from eating.',
-    dietAndHealth: 'Can be difficult to acclimate to prepared foods. Offer frequent small portions of mysis, enriched brine shrimp, worms and other appropriate invertebrate foods. Established live-rock grazing may help; do not assume it will reliably control Aiptasia.',
-    communitySuitability: { verdict: 'Conditional' as const, reason: 'Specialist feeding needs and sensitivity to poor water quality make this unsuitable for an immature aquarium or a tank where it cannot be observed feeding.' },
+    adultSizeAndFootprint: 'Adults reach about 18–20 cm. Quality Marine recommends at least 125 US gallons (about 473 L); this is a specialist retailer recommendation, not a scientifically validated minimum. Use a mature, stable aquarium with substantial live rock for grazing and hiding plus open swimming room. Do not place this fish in a newly established system.',
+    originAndHabitat: 'Indo-West Pacific, from the Indian Ocean and Southeast Asia through the western Pacific to the Ryukyu Islands and Australia. It probes reef crevices with its long snout for worms and other small invertebrates.',
+    waterAndStability: 'Quality Marine lists 22–26°C, specific gravity 1.020–1.025, pH 8.1–8.4 and alkalinity 8–12 dKH. Tropical Fish Hobbyist warns that the species is sensitive to dissolved waste. Keep ammonia and nitrite at zero, maintain low and controlled nitrate, strong oxygenation and stable salinity; avoid abrupt changes.',
+    socialBehaviour: 'Usually kept singly; a compatible male/female pair may be possible, but same-genus individuals can fight over territory. It is generally peaceful and can be outcompeted by fast, aggressive feeders. Observe feeding closely after introduction.',
+    dietAndHealth: 'A specialist feeder that may refuse prepared foods after transport. Before purchase, ask to see it eat. Offer small, frequent portions of varied meaty foods such as mysis, enriched brine shrimp and suitable worms; include natural live-rock grazing. Quality Marine notes it probes crevices and may also eat tube worms, soft corals, crustaceans and clam mantles. It may consume Aiptasia, but pest control is not guaranteed and it should not be bought solely for that purpose. Remove uneaten food and check that it maintains body condition.',
+    communitySuitability: { verdict: 'Conditional' as const, reason: 'Only for a mature, spacious marine aquarium where the individual is already feeding and can compete successfully. It may consume ornamental worms, small crustaceans, clam mantles and some corals, so it is not reliably reef-safe.' },
     sources: [
-      { label: 'Tropical Fish Hobbyist Copperband Butterflyfish profile', url: 'https://www.tfhmagazine.com/articles/saltwater/chelmon-rostratus' },
-      { label: 'Saltcorner Chelmon rostratus profile', url: 'https://www.saltcorner.com/AquariumLibrary/browsespecies.php?CritterID=433' }
+      { label: 'Tropical Fish Hobbyist — Copperband Butterflyfish species profile', url: 'https://www.tfhmagazine.com/articles/saltwater/chelmon-rostratus' },
+      { label: 'Quality Marine — Copperband Butterflyfish husbandry and water values', url: 'https://www.qualitymarine.com/quality-marine/fish/butterflies/chelmon/copperband-13120/' },
+      { label: 'Sydney Discus World — Copperband Butterflyfish feeding difficulty and care', url: 'https://www.sydneydiscusworld.com/copperband-butterflyfish-chelmon-rostratus/' }
     ]
   },
   'chaetodon-lunula': {
-    adultSizeAndFootprint: 'Saltcorner reports up to about 20 cm. Provide a large marine aquarium with open swimming room and mature rockwork; a validated minimum footprint was not confirmed.',
-    originAndHabitat: 'Indo-West Pacific, from East Africa across to the Hawaiian region, including lagoon patch reefs, reef flats and fringing reefs.',
-    waterAndStability: 'A tropical marine species. Reliable species-specific captive numerical targets were not reconciled in this pass; do not substitute a guessed temperature or chemistry range.',
-    socialBehaviour: 'Often observed in pairs or small groups in nature. Compatibility with other butterflyfish and feeding competition require careful planning.',
-    dietAndHealth: 'Feeds on a broad range of reef invertebrates, including worms, molluscs, crustaceans and coral polyps, with some algae. Not reef safe; plan a fish-only aquarium and provide a varied marine invertebrate-based diet.',
-    communitySuitability: { verdict: 'Conditional' as const, reason: 'Its natural diet includes corals and other reef invertebrates, so it is not suitable for a reef aquarium intended to protect those animals.' },
+    adultSizeAndFootprint: 'Adults reach about 20 cm. Specialist sources recommend a large aquarium: Quality Marine advises at least 100 US gallons (about 379 L), while LiveAquaria recommends 125 US gallons (about 473 L). Treat the larger figure as the more cautious planning target for an active adult, not as a proven biological minimum. Provide open swimming space and mature rockwork.',
+    originAndHabitat: 'Indo-Pacific, from the eastern African region across the tropical Indian and Pacific Oceans to Hawaii. Found around reef flats, lagoons, patch reefs and outer reef habitats.',
+    waterAndStability: 'Quality Marine and LiveAquaria overlap at 22–26°C, specific gravity 1.020–1.025, pH 8.1–8.4 and alkalinity 8–12 dKH. Keep salinity and temperature steady, maintain strong filtration and oxygenation, and keep ammonia and nitrite at zero.',
+    socialBehaviour: 'Often seen in pairs or small groups in the wild. It is generally described as peaceful, but a large active butterflyfish needs room and adequate feeding access. Introduce carefully with other butterflyfish; do not assume a peaceful temperament makes it suitable for a mixed reef.',
+    dietAndHealth: 'Omnivorous but strongly associated with feeding on reef invertebrates. Offer varied meaty marine foods, including mysis, enriched brine shrimp and other suitable crustacean or mollusc-based preparations, with algae-based foods as part of variety. Feed several small portions daily and monitor newly introduced specimens closely because some wild-caught butterflyfish may initially refuse prepared foods. It consumes corals and other invertebrates and is not reef-safe.',
+    communitySuitability: { verdict: 'Conditional' as const, reason: 'Plan for a large fish-only marine aquarium. It may eat corals, anemones and other reef invertebrates; do not label it reef-safe even though its temperament toward many fish is peaceful.' },
     sources: [
-      { label: 'Saltcorner Raccoon Butterflyfish profile', url: 'https://www.saltcorner.com/AquariumLibrary/browsespecies.php?CritterID=502&filter=0' },
-      { label: 'USGS species identification and taxonomy', url: 'https://nas.er.usgs.gov/Queries/FactSheet.aspx?SpeciesID=2301' }
+      { label: 'Saltcorner — Raccoon Butterflyfish natural history and diet', url: 'https://www.saltcorner.com/AquariumLibrary/browsespecies.php?CritterID=502&filter=0' },
+      { label: 'Quality Marine — Raccoon Butterflyfish care and water values', url: 'https://www.qualitymarine.com/quality-marine/fish/butterflies/chaetodon/raccoon-13069/' },
+      { label: 'LiveAquaria — Raccoon Butterflyfish care and aquarium guidance', url: 'https://www.liveaquaria.com/products/raccoon-butterflyfish' },
+      { label: 'The Biota Group — captive-bred Raccoon Butterflyfish and prepared-food acceptance', url: 'https://shop.thebiotagroup.com/products/raccooon-butterflyfish' }
     ]
   },
   'pseudanthias-squamipinnis': {
-    adultSizeAndFootprint: 'Fishkeeper reports a maximum of about 12 cm. Needs a large, well-oxygenated marine aquarium with open water for active shoaling; a validated minimum footprint was not established here.',
-    originAndHabitat: 'Indo-Pacific reef slopes, where groups feed on zooplankton above coral outcrops.',
-    waterAndStability: 'Fishkeeper reports 23–27°C, specific gravity 1.020–1.025 and pH 8.1–8.4. Stable water quality and strong oxygenation are important.',
-    socialBehaviour: 'Protogynous: females can change into males. A male is territorial and naturally maintains a harem. Fishkeeper recommends either a solitary fish or a group with one male and at least eight females; smaller groups can lead to bullying and feeding exclusion.',
-    dietAndHealth: 'Planktivore with a fast metabolism. Feed small amounts at least four times daily, using fine meaty foods such as mysis, enriched brine shrimp and suitable zooplankton preparations. Confirm every fish is feeding.',
+    adultSizeAndFootprint: 'Males may reach about 15 cm (6 in); females are much smaller, around 7 cm (2.75 in), according to Tropical Fish Hobbyist. Aquarium recommendations vary: Sustainable Aquatics describes 75 US gallons (about 284 L) as adequate for one fish, while LiveAquaria recommends about 125–130 US gallons (473–492 L) for a group. For a harem, plan around the larger group recommendation and provide a long, open swimming area; a single-fish figure is not a group minimum.',
+    originAndHabitat: 'Indo-West Pacific, including the Red Sea and South Africa eastward through the Pacific. Lives above coral outcrops, patch reefs, channels and outer reef slopes, forming aggregations in the water column where it picks zooplankton from passing currents.',
+    waterAndStability: 'Aquarium sources overlap at 22–26°C (some give 22–27°C), specific gravity 1.020–1.025 and pH 8.1–8.4; alkalinity is commonly listed at 8–12 dKH. Keep water highly oxygenated with effective filtration and stable salinity. Avoid abrupt changes and maintain excellent water quality for this active planktivore.',
+    socialBehaviour: 'A protogynous hermaphrodite: females can change into males. The natural social arrangement is a dominant male with multiple females; males can be territorial. Keep a suitable group only in a sufficiently large aquarium with enough open water and shelter. A single specimen may be kept where a group cannot be supported, but avoid adding multiple males to a limited space.',
+    dietAndHealth: 'A carnivorous planktivore with a high activity level and frequent feeding needs. Offer small portions at least three times daily, using varied mysis shrimp, enriched brine shrimp, copepods and other suitable zooplankton-sized marine foods. Some individuals later accept quality flakes or small pellets, but do not rely on dry food alone at introduction. An established refugium producing copepods and amphipods can supplement feeding. Watch for thin body condition and ensure subordinate females are not excluded from food.',
+    communitySuitability: { verdict: 'Conditional' as const, reason: 'Best for a large, mature, well-oxygenated marine aquarium with a planned social group and frequent feeding routine. It is generally reef-compatible, but small ornamental shrimp may be at risk and aggressive tankmates can prevent it from feeding.' },
     sources: [
-      { label: 'Fishkeeper Wreck Fish care', url: 'https://www.fishkeeper.co.uk/fish/marine/miscellaneous-fish/wreck-fish' }
+      { label: 'Tropical Fish Hobbyist — Lyretail Anthias species profile and sex-specific size', url: 'https://www.tfhmagazine.com/articles/saltwater/pseudanthias-squamipinnis' },
+      { label: 'LiveAquaria — Lyretail Anthias group, diet and aquarium guidance', url: 'https://www.liveaquaria.com/products/lyretail-anthias' },
+      { label: 'Sustainable Aquatics — Lyretail Anthias husbandry and group structure', url: 'https://sustainableaquatics.com/sustainable-islands-fish/anthias/lyretail-anthias/' },
+      { label: 'AquariumDomain — Lyretail Anthias feeding frequency and behaviour', url: 'https://www.aquariumdomain.com/SpeciesProfiles/MarineFish/LyretailAnthias.shtml' }
     ]
   },
   'neocirrhites-armatus': {
