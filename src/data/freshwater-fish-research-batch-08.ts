@@ -174,8 +174,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_08: Record<string, FishResearchProfi
     communitySuitability: { verdict: 'Conditional', reason: 'Suitable with peaceful fish that prefer cooler water. Avoid warm-water-only tankmates and maintain clean substrate and feeding access.' },
     unresolved: ['Verify adult size and minimum footprint.', 'Verify breeding/fry protocol and lifespan.', 'Complete feeding frequency and portions.', 'Complete South African legal and provenance checks.'],
     sources: [{label:'Seriously Fish',url:'https://www.seriouslyfish.com/species/osteogaster-melanotaenia'}]
-  })
-
+  }),
   'brochis-delphax': make('brochis-delphax', {
     identification: 'Delphax Cory — Brochis delphax, formerly Corydoras delphax. Trade identity is often confused with similar Brochis species.',
     adultSizeAndFootprint: 'Up to about 6 cm standard length; specialist recommendation is a base around 90 × 30 cm.',
