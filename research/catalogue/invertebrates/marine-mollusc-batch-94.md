@@ -180,3 +180,17 @@ Sources checked:
 - Fluval — Nerite Snail Species Spotlight: https://fluvalaquatics.com/us/wp-content/uploads/2022/02/Species-Spotlight_Nerite-Snail_EN.pdf
 - Bulk Reef Supply Fresh — Freshwater Cleanup Crew Guide: https://fresh.bulkreefsupply.com/content/post/freshwater-cleanup-crew-guide
 - Carolina Biological Supply — Aquatic Freshwater Snails Care Guide: https://www.carolina.com/teacher-resources/Document/aquatic-snails-care-handling-instructions/tr10477.tr
+
+
+## Catalogue decision update — remove unsuitable cleanup-crew candidates — 31 December 2026
+
+The user's preference is to list aquarium animals people can realistically choose and keep, rather than retain unusual or poor-fit organisms simply because they appear in broad natural-history lists.
+
+- **Strawberry Conch — *Conomurex luhuanus* (Batch 72): REMOVED from the active catalogue research candidates.** The record was research-only, had uncertain aquarium suitability and no verified local shop availability in the current supplier check. The ambiguous Tiger Conch trade label is not retained as an alternative identity. The species remains documented in its historical batch research for traceability, but it is no longer an active AA candidate.
+- **Tiger Cowrie — *Cypraea tigris*: EXCLUDED from future AA aquarium-catalogue recommendations.** It was only a held research candidate, not an approved catalogue entry. Its adult size and sponge/coral predation risk make it a poor general aquarium or cleanup-crew recommendation.
+- **Common Keyhole Limpet — *Diodora graeca*: EXCLUDED from future AA aquarium-catalogue recommendations.** It was only a held research candidate, not an approved catalogue entry. Its sponge-feeding ecology does not make it a practical nuisance-algae cleanup animal.
+- **Money Cowrie — *Monetaria moneta*: retained for now as a conditional marine candidate**, not a general recommendation. Its existing research indicates algae/biofilm grazing, but food availability and invertebrate compatibility need to be assessed. No claim of broad reef safety is made.
+
+Removal means the unsuitable entries should not appear as active selectable candidates or recommendations. Historical research notes are retained only so the decision and evidence trail are auditable; they are not a hidden backlog for later automatic addition.
+
+The catalogue sourcing policy is also updated: use current aquarium-shop listings and supplier availability as a primary discovery signal for what hobbyists can realistically obtain, especially South African shops. Confirm that stock listing is current and distinguish in-stock, sold-out and generic mixed-trade labels. Use taxonomic databases and scientific/natural-history references to verify identity and biology; use specialist husbandry sources and multiple shop listings to check captive suitability and practical care. Wikipedia may be one secondary reference, not the sole or controlling source. A shop listing is evidence of trade availability, not proof of correct taxonomy, ethical sourcing, legal permission or suitable care.
