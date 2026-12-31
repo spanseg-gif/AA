@@ -742,7 +742,7 @@ const registeredFishRecords: CanonicalCatalogueRecord[] = fishRegisterEntries.ma
     waterTypes: entry.waterTypes,
     // Freshwater is the default browsing home whenever the authoritative register
     // supports freshwater suitability. Retain all secondary habitats in waterTypes.
-    primaryWaterType: entry.waterTypes.includes('Freshwater') ? 'Freshwater' : undefined,
+    primaryWaterType: entry.waterTypes.includes('Freshwater') ? 'Freshwater' : entry.waterTypes.includes('Brackish') ? 'Brackish' : entry.waterTypes.includes('Marine') ? 'Marine' : undefined,
     waterTypeAssignmentPending: entry.waterTypes.length === 0,
     summary: '',
     imageUrl: selectedImage?.imageUrl,
