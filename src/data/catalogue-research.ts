@@ -1675,20 +1675,6 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
   },
 
 {
-  id: 'dardanus-megistos',
-  commonName: 'Giant spotted hermit crab',
-  scientificName: 'Dardanus megistos',
-  category: 'Crustaceans',
-  subcategory: 'Hermit crabs',
-  waterTypes: ['Marine'],
-  aliases: ['White-spot hermit crab', 'White-spotted hermit crab'],
-  summary: 'Large Indo-West Pacific hermit crab recorded in shallow lagoons and bays; may carry stinging anemones on its shell.',
-  caution: 'Predatory and unsuitable for reef or small-invertebrate communities. Requires a very large secure system and appropriately sized shells; not a routine community-stocking animal.',
-  sourceUrl: 'https://www.aquarium.co.za/animals/giant-spotted-hermit-crab',
-  batch: 61,
-  status: 'Research candidate — not verified for stocking advice'
-},
-{
   id: 'stenopus-scutellatus',
   commonName: 'Golden coral shrimp',
   scientificName: 'Stenopus scutellatus',
@@ -2073,39 +2059,6 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = [
     reviewedOn: '2026-12-30', status: 'Research candidate — not verified for stocking advice'
   },
 
-  {
-    id: 'za-marine-rochia-nilotica',
-    commonName: 'Nile topsnail',
-    scientificName: 'Rochia nilotica',
-    category: 'Snails and molluscs',
-    subcategory: 'Grazing snails',
-    waterTypes: ['Marine'],
-    summary: 'A large Indo-West Pacific marine topshell that grazes algae on reef flats and hard surfaces. It is used in marine aquariums, but its adult size makes it unsuitable for small tanks.',
-    caution: 'Research-only candidate. Sources report adult shell sizes from about 10 cm to 15 cm. It is a strong algae grazer but may become heavy and dislodge unsecured rock or coral frags. Do not assign a generic minimum tank size or recommend it for small aquariums. South African marine invertebrate possession/keeping remains NOT CHECKED YET pending written DFFE clarification of MLRA Regulation 55(1) for imported, retail-sourced and captive-bred specimens. Source-country harvest/export restrictions must also be checked.',
-    sourceUrl: 'https://www.fao.org/fishery/docs/CDrom/aquaculture/a0845t/volume2/docrep/field/009/ag150e/AG150E03.htm',
-    batch: 81,
-    aliases: ['Trochus niloticus', 'Tectus niloticus', 'Nile trochus', 'Commercial topshell', 'Top shell snail'],
-    references: [
-      'https://www.gbif.org/dataset/2d59e5db-57ad-41ff-97d6-11f5fb264527/taxon/urn:lsid:marinespecies.org:taxname:1251282',
-      'https://www.cmar.csiro.au/data/caab/taxon_report.cfm?caab_code=24046001',
-      'https://www.saltcorner.com/AquariumLibrary/browsespecies.php?CritterID=2766',
-      'https://www.orafarm.com/product/trochus-snail/',
-      'https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2020.00223/full',
-      'https://www.dffe.gov.za/sites/default/files/legislations/mlra_regulations_gnr1111.pdf',
-      'https://www.gov.za/sites/default/files/gcis_document/201705/40875gon476.pdf'
-    ],
-    researchNotes: [
-      'GBIF/WoRMS-linked records accept Rochia nilotica (Linnaeus, 1767); Trochus niloticus and Tectus niloticus are earlier combinations. NCBI taxonomy independently records Tectus niloticus as a homotypic synonym and Trochus niloticus as the basionym.',
-      'CAAB/CSIRO lists the accepted name Rochia nilotica and both former combinations. Do not treat Trochus maximus as a synonym without a taxonomic source; it is sometimes mentioned as a historical confusion/misidentification.',
-      'The species is a marine herbivore associated with shallow reef flats and hard substrates. FAO aquaculture material and aquarium references describe grazing on algal turf, microalgae and diatoms.',
-      'Adult size sources vary: Saltcorner gives about 10 cm, while FAO and peer-reviewed literature report up to about 13–15 cm. Preserve the larger range and do not infer a small-tank recommendation.',
-      'ORA describes captive-raised specimens and notes the species can right itself when overturned. Saltcorner warns that large specimens can disturb unsecured frags and rockwork.',
-      'Pre-add screening: no match was found in the AA exclusion register, NEMBA 2020 List 10, MLRA Annexure 9 or the official 2017 Marine TOPS list after checking accepted name, previous combinations and Tegulidae. The Marine TOPS PDF contained no gastropod, mollusc or Tegulidae listing. CITES listing was not identified in the available current-list search; recheck source-country and export requirements before any acquisition/import advice.',
-      'MLRA Regulation 55(1) and the Act definition of fish require a permit for specified activities involving invertebrate fish; DFFE clarification is still needed for imported, retail-sourced and captive-bred home aquarium specimens. No legal home-keeping clearance is implied.'
-    ],
-    reviewedOn: '2026-12-30',
-    status: 'Research candidate — not verified for stocking advice'
-  },
   {
     id: 'za-marine-turbo-bruneus',
     commonName: 'Brown Pacific Turban',
@@ -2588,16 +2541,6 @@ const MARINE_CRUSTACEAN_RESEARCH_NOTES: Record<string, Pick<CatalogueResearchCan
   },
 
 
-  'dardanus-megistos': {
-    reviewedOn: '2026-12-30',
-    references: ['https://www.aquarium.co.za/animals/giant-spotted-hermit-crab', 'https://www.saltcorner.com/AquariumLibrary/browsespecies.php?CritterID=2696'],
-    researchNotes: [
-      'Large Indo-West Pacific hermit crab recorded by the Two Oceans Aquarium; a specialist species account reports size up to about 20 cm.',
-      'Uses shallow lagoons and bays and may carry stinging anemones on its shell.',
-      'Predatory scavenger that eats small invertebrates and is not suitable for reef or peaceful small-invertebrate communities.',
-      'Requires very large appropriately sized shells and substantial secure space. Exact long-term aquarium footprint and feeding ration need further review.'
-    ]
-  },
   'stenopus-scutellatus': {
     reviewedOn: '2026-12-30',
     references: ['https://doris.ffessm.fr/Especes/Stenopus-scutellatus-Crevette-doree-2929', 'https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=97297', 'https://reefs.com/meet-the-stenopus/'],
@@ -3451,38 +3394,6 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATAL
         'A specialist aquarium retailer describes the species as a peaceful herbivorous algae grazer and lists it for marine aquaria. The retailer volume and reef-safety claims are not independently validated and are not adopted as AA rules. No species-specific feeding frequency, captive lifespan or breeding evidence was established.',
         'Pre-add legal screen completed before insertion: AA legal-exclusion register; NEMBA 2020 List 10; NEMBA 2016 List 11; MLRA Regulations Annexure 9; Marine TOPS Notice 476/2017; and current CITES appendices. No exact accepted-name/synonym listing or applicable higher-taxon match was identified in the schedules checked. This is a narrow schedule comparison, not blanket legal clearance.',
         'Marine Living Resources Act Regulation 55(1) remains unresolved for marine molluscs. Home keeping/possession is NOT CHECKED YET pending written DFFE clarification for imported, retail-sourced and captive-bred specimens. DFFE marine ornamental import authorisation and source-country export requirements are separate checks. Never collect this snail from the sea or release aquarium livestock into natural waters.'
-      ],
-      reviewedOn: '2026-12-31',
-      status: 'Research candidate — not verified for stocking advice'
-    },
-    {
-      id: 'za-marine-melongena-corona',
-      commonName: 'Florida Crown Conch',
-      scientificName: 'Melongena corona',
-      category: 'Snails and molluscs',
-      subcategory: 'Other marine gastropods',
-      waterTypes: ['Marine'],
-      aliases: ['Crown Conch', 'Corona Conch', 'Crown Conch Snail'],
-      summary: 'A western Atlantic carnivorous marine snail sold for specialist aquaria. It is a predator, not a reef clean-up snail.',
-      caution: 'Research-only candidate, not a stocking approval. Adults may reach about 13–15 cm and prey on other gastropods, bivalves and small crustaceans. Do not keep with smaller snails, clams or vulnerable crustaceans. It is unsuitable for a peaceful clean-up crew or a mixed reef where these prey are present; consider only a dedicated predator setup with appropriate food and secure housing. South African marine invertebrate home keeping remains NOT CHECKED YET pending written DFFE clarification of MLRA Regulation 55(1).',
-      sourceUrl: 'https://www.marinespecies.org/aphia.php?p=taxlist&tName=Melongena+corona',
-      batch: 93,
-      references: [
-        'https://www.marinespecies.org/aphia.php?p=taxlist&tName=Melongena+corona',
-        'https://www.qualitymarine.com/quality-marine/invertebrates/shell-snails/melongena/crown-conch-57079/',
-        'https://www.bluezooaquatics.com/productDetail.asp?cid=82&did=2&pid=27374',
-        'https://www.dffe.gov.za/sites/default/files/gazetted_notices/nemba_invasivespecieslist_g43726gon1003.pdf',
-        'https://www.dffe.gov.za/sites/default/files/legislations/mlra_regulations_gnr1111.pdf',
-        'https://www.gov.za/sites/default/files/gcis_document/201705/40875gon476.pdf',
-        'https://cites.org/eng/app/appendices.php',
-        'https://www.dffe.gov.za/fim_rightspermit_importsexports'
-      ],
-      researchNotes: [
-        'WoRMS accepts Melongena corona (Gmelin, 1791). The accepted name and its recorded combinations were checked against the AA catalogue; no duplicate or alias collision was found.',
-        'Quality Marine and Blue Zoo Aquatics list the species for marine aquaria, but both describe predatory feeding. Reported adult size varies from about 5 inches to 6 inches (approximately 13–15 cm); use the larger size for planning.',
-        'Species-specific aquarium sources report feeding on other gastropods, bivalves and small crustaceans. Blue Zoo classifies it as semi-aggressive and carnivorous; Quality Marine describes it as a predator of molluscs and small crustaceans. It is not a clean-up snail and should not be labelled reef safe.',
-        'Pre-add legal screen completed before insertion: AA legal-exclusion register; NEMBA 2020 List 10; NEMBA 2016 List 11; MLRA Regulations Annexure 9; Marine TOPS Notice 476/2017; and current CITES appendices. No exact accepted-name/synonym listing or applicable higher-taxon match was identified in the schedules checked. This is a narrow schedule comparison, not blanket legal clearance.',
-        'Marine Living Resources Act Regulation 55(1) remains unresolved for marine molluscs. Home keeping/possession is NOT CHECKED YET pending written DFFE clarification for imported, retail-sourced and captive-bred specimens. DFFE marine ornamental import authorisation and source-country export requirements are separate checks. Never collect this conch from the sea or release aquarium livestock into natural waters.'
       ],
       reviewedOn: '2026-12-31',
       status: 'Research candidate — not verified for stocking advice'
