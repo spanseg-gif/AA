@@ -22,6 +22,7 @@ const taxonomy = fs.readFileSync(path.join(root, 'src/domain/taxonomy.ts'), 'utf
 const legalExclusions = fs.readFileSync(path.join(root, 'docs/SA_AQUARIUM_LEGAL_EXCLUSIONS.md'), 'utf8');
 const marineQueue = fs.readFileSync(path.join(root, 'research/catalogue/marine-crustaceans-queue.md'), 'utf8');
 const marineBatch05 = fs.readFileSync(path.join(root, 'research/catalogue/marine-crustaceans-batch-05.md'), 'utf8');
+const marineBatch06 = fs.readFileSync(path.join(root, 'research/catalogue/marine-crustaceans-batch-06.md'), 'utf8');
 const freshwaterCrayfishReview = fs.readFileSync(path.join(root, 'research/catalogue/freshwater-crustacean-review-01.md'), 'utf8');
 const start = register.indexOf('## Complete fish inventory');
 const end = register.indexOf('## Verification status', start);
@@ -264,9 +265,27 @@ test('Marine crustacean batch 63 is deduplicated and six retained candidates hav
   assert.match(catalogueResearch, /Hymenocera elegans/, 'Harlequin-shrimp synonym must remain searchable as an alias');
   assert.match(taxonomy, /'Boxer shrimp'/, 'Boxer shrimp must have a browse group');
   assert.match(taxonomy, /'Porcelain crabs'/, 'Porcelain crabs must have a browse group');
-  assert.match(marineQueue, /40 unique active marine crustacean/, 'Marine crustacean queue count must be reconciled');
+  assert.match(marineQueue, /42 unique active marine crustacean/, 'Marine crustacean queue count must be reconciled');
   assert.match(marineBatch05, /40 unique marine crustacean/, 'Batch 63 audit must record the reconciled count');
   assert.match(legalExclusions, /supplier research batch 63/i, 'Batch 63 legal audit must be recorded');
+});
+
+
+
+test('Marine crustacean batch 64 adds two unique screened hermit crabs and holds the unsupported lookalike', () => {
+  for (const id of ['clibanarius-digueti', 'phimochirus-operculatus']) {
+    const count = (catalogueResearch.match(new RegExp(`[\\"']?id[\\"']?\\\\s*:\\\\s*[\\"']${id}[\\"']`, 'g')) || []).length;
+    assert.equal(count, 1, id + ' must have one canonical candidate record');
+    assert.match(catalogueResearch, new RegExp(`id: ['"]${id}['"][\\s\\S]*?researchNotes:`), id + ' must have applied species-specific research');
+  }
+  assert.match(marineQueue, /42 unique active marine crustacean/);
+  assert.match(marineQueue, /Clibanarius digueti/);
+  assert.match(marineQueue, /Phimochirus operculatus/);
+  assert.match(marineBatch06, /NEMBA List 10/);
+  assert.match(marineBatch06, /MLRA Annexure 9/);
+  assert.match(marineBatch06, /NOT CHECKED YET/);
+  assert.match(marineBatch06, /Phimochirus holthuisi[\\s\\S]*?Not added/);
+  assert.match(legalExclusions, /Batch 64 addendum/);
 });
 
 
