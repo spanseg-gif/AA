@@ -391,7 +391,7 @@ function CandidateResearchCard({ candidate, compact = false, onOpen }: { candida
           ['Incompatible species', candidate.profile.incompatibleSpecies], ['Common problems', candidate.profile.commonProblems],
           ['Community suitability', candidate.profile.communitySuitability ? candidate.profile.communitySuitability.verdict + ': ' + candidate.profile.communitySuitability.reason : undefined],
           ['Breeding conditions', candidate.profile.reproduction?.breedingConditions], ['Eggs or young', candidate.profile.reproduction?.eggsOrYoung],
-          ['Parental care', candidate.profile.reproduction?.parentalCare], ...[['Can I keep it in my aquarium?', getHomeKeepingLegalSummary(candidate.profile.southAfricaStatus)]],
+          ['Parental care', candidate.profile.reproduction?.parentalCare],
         ].map(([label, value]) => <div className="organism-requirement-row" key={label}><strong>{label}</strong><span>{(label === 'Can I keep it in my aquarium?' ? value || '' : value || 'Not yet verified — no confirmed species-specific information recorded.')}</span></div>)}
       </div></section>}
       {candidate.originalResearch && <div className="candidate-original-research">{displayOriginalResearch(candidate.originalResearch)}</div>}
@@ -1295,7 +1295,7 @@ function App() {
                                       })}
                                     </section>
                                     {record.primaryWaterType === 'Freshwater' && record.waterTypes.includes('Brackish') && <p className="fish-water-compatibility-note">Brackish-water compatible.</p>}
-                                    <section className="organism-requirements"><h4>References</h4><div className="guide-sources">{record.researchProfile.sources.map(source => <a key={source.url} href={source.url} target="_blank" rel="noreferrer">{source.label} ↗</a>)}</div><small>Reviewed {record.researchProfile.reviewedOn}. This is a research draft, not a stocking approval. Details without reliable supporting information are omitted rather than shown as placeholders.</small></section>
+                                    <small>Reviewed {record.researchProfile.reviewedOn}. Details without reliable supporting information are omitted rather than shown as placeholders.</small>
                                   </>
                                 ) : <p>Species-specific research has not yet been added. No care or compatibility recommendation is implied.</p>}
                               </article>
