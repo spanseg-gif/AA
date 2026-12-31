@@ -50,7 +50,7 @@ export const FRESHWATER_FISH_RESEARCH_CANDIDATES_95: CatalogueResearchCandidate[
     reviewedOn: '2026-12-31',
     status: 'Research candidate — not verified for stocking advice',
     summary: 'A large, nocturnal African predatory oddball fish for a purpose-built, very large freshwater aquarium.',
-    caution: 'Research candidate only; not suitable for ordinary community aquariums. Seriously Fish reports that it can reach about 60 cm standard length and recommends an adult aquarium base of at least 180 × 60 cm (about 648 L). It needs a tight-fitting lid, open access to the surface, soft substrate and hiding places. It will eat fish and invertebrates small enough to swallow, so do not keep it with small fish or shrimp. Glass & Gill lists the species locally but its Bichir collection marked the Ornate Bichir sold out during this review. Home keeping: NOT YET CHECKED; the national schedule screen is not permission to possess, buy, move or import. ' + legal,
+    caution: 'Research candidate only; not suitable for ordinary community aquariums. Seriously Fish reports that it can reach about 60 cm standard length and recommends an adult aquarium base of at least 180 × 60 cm (about 648 L). It needs a tight-fitting lid, open access to the surface, soft substrate and hiding places. It will eat fish and invertebrates small enough to swallow, so do not keep it with small fish or shrimp. Glass & Gill lists the species locally but its Bichir collection marked the Ornate Bichir sold out during this review. ' + legal,
     sourceUrl: 'https://www.seriouslyfish.com/species/polypterus-ornatipinnis/',
     references: [
       'https://www.seriouslyfish.com/species/polypterus-ornatipinnis/',
