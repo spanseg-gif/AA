@@ -25,7 +25,7 @@ test('confirmed home-keeping prohibitions are removed from active catalogues', (
 
 test('long legal prose is not rendered in the fish legal category', () => {
   assert.match(app, /const notes = categoryNumber === 11 \? \[\] :/);
-  assert.match(app, /\['Can I keep it at home\?', getHomeKeepingLegalSummary\(record\.waterTypes\.some\(water => \/marine\/i\.test\(water\)\) \? 'HOME KEEPING: NEED A PERMIT — Regulation 24\(1\)\(a\)' : profile\.southAfricaLegal\)\]/);
+  assert.match(app, /11: \[\['Can I keep it in my aquarium\?', getHomeKeepingLegalSummary\(profile\.southAfricaLegal\)\]\]/);
 });
 
 test('items marked No are excluded from public catalogue and selection lists', () => {
