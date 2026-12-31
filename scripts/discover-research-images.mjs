@@ -396,7 +396,7 @@ async function processRecord(record, index) {
       }
     }
   }
-  console.log('Processed ' + (index + 1) + '/' + eligible.length + ' (' + record.commonName + '); attached ' + (summary.attached + summary.commonsAttached));
+  console.log('Processed ' + (index + 1) + '/' + eligible.length + ' (' + record.commonName + '); attached ' + (summary.attached + summary.gbifAttached + summary.commonsAttached));
 }
 const concurrency = 1;
 await Promise.all(Array.from({ length: Math.min(concurrency, eligible.length) }, async () => {
@@ -421,7 +421,7 @@ const report = [
   '',
   '- Catalogue research records scanned: ' + summary.researchRecordsScanned,
   '- Records eligible for this pass: ' + summary.eligible,
-  '- New image candidates attached to the ID-keyed JSON registry: ' + summary.attached,
+  '- New image candidates attached to the ID-keyed JSON registry: ' + (summary.attached + summary.gbifAttached + summary.commonsAttached),
   '- No licensed exact-taxon iNaturalist observation returned: ' + summary.noLicensedObservation,
   '- GBIF taxon and occurrence API requests: ' + summary.gbifQueries,
   '- Exact-species GBIF image candidates attached for human review: ' + summary.gbifAttached,
