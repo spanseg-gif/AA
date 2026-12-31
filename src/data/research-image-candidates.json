@@ -3640,5 +3640,17 @@
     "imageTargetScientificName": "Nassarius distortus",
     "imageReviewedAt": "2026-12-31",
     "imageNotes": "Retrieved from a GBIF occurrence whose accepted species key exactly matches the catalogue species. Media licence is recorded by GBIF as CC BY 4.0. Human visual identity review is still required before promotion to cleared."
+  },
+  "za-marine-turbo-coronatus": {
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Lunella_coronata_01.JPG/1280px-Lunella_coronata_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Lunella_coronata_01.JPG",
+    "imageCredit": "H. Zell",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageStatus": "needs_review",
+    "imageMatchType": "lookalike",
+    "imageTargetId": "za-marine-turbo-coronatus",
+    "imageTargetScientificName": "Turbo coronatus",
+    "imageReviewedAt": "2026-12-31",
+    "imageNotes": "Provisional common-name or alias match. Treat as a lookalike candidate only and confirm the species visually before use."
   }
 }
