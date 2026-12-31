@@ -104,28 +104,6 @@ function ProductPreviewCard({ product }: { product: AquariumProductPreview }) {
 }
 
 
-function CandidateSpeciesPhoto({ candidate }: { candidate: (typeof ACTIVE_CATALOGUE_RESEARCH_CANDIDATES)[number] }) {
-  const [failed, setFailed] = useState(false);
-  const hasImageDetails = Boolean(candidate.imageUrl && candidate.imageSourceUrl && candidate.imageCredit && candidate.imageLicense);
-  const cleared = candidate.imageStatus === 'cleared' && hasImageDetails;
-  const licenceRecorded = /^(CC0 1\.0|CC BY(?:-SA)?(?: \d+(?:\.\d+)?)?|Creative Commons Attribution|Public domain(?:\s|$)|No rights reserved(?:\s|$))/i.test(candidate.imageLicense || '')
-    && !/not established|not yet|pending|to confirm|permission/i.test(candidate.imageLicense || '');
-  const reviewCandidate = candidate.imageStatus === 'needs_review' && hasImageDetails && licenceRecorded;
-  const aiGeneratedPending = candidate.imageStatus === 'generated_ai_pending_visual_review' && Boolean(candidate.imageUrl);
-  const aiGeneratedConfirmed = candidate.imageStatus === 'generated_ai_user_confirmed_exact' && Boolean(candidate.imageUrl);
-  const ownerConfirmedExact = candidate.imageStatus === 'user_confirmed_exact' && Boolean(candidate.imageUrl);
-  const showImage = cleared || reviewCandidate || aiGeneratedPending || aiGeneratedConfirmed || ownerConfirmedExact;
-  const hasHttpSource = (candidate.imageSourceUrl || '').startsWith('http://') || (candidate.imageSourceUrl || '').startsWith('https://');
-
-  return (
-    <div className="candidate-research-photo" id={'species-photo-' + candidate.id}>
-      {showImage && !failed
-        ? <><img src={candidate.imageUrl} alt={candidate.commonName + ' (' + candidate.scientificName + ')'} loading="lazy" onError={() => setFailed(true)} /><small>{cleared ? 'Image' : aiGeneratedConfirmed ? 'AI-generated image · exact fish match confirmed by AA owner' : ownerConfirmedExact ? 'Exact fish match confirmed by AA owner' : aiGeneratedPending ? 'AI-generated image · visual review pending' : 'Image candidate · visual identity review pending'}: {candidate.imageCredit}{candidate.imageLicense ? ' · ' + candidate.imageLicense : ''}{hasHttpSource && <> · <a href={candidate.imageSourceUrl} target="_blank" rel="noreferrer">Source and licence</a></>}</small></>
-        : <div className="candidate-photo-pending" role="img" aria-label={'No cleared photograph currently available for ' + candidate.commonName}>{failed ? 'Image unavailable' : 'Photo coming soon'}</div>}
-    </div>
-  );
-}
-
 function isCatalogueRecordVisibleInWaterType(record: CanonicalCatalogueRecord, waterType: WaterType | null) {
   if (!waterType) return false;
   // A fish may have secondary habitat records, but it should have one clear
