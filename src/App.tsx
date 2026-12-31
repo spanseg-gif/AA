@@ -936,7 +936,7 @@ function App() {
                       <div className="category-grid">
                         {filteredCategories.map((category, index) => (
                           <button className="category-card" key={category.id} onClick={() => { setSelectedCategory(category.label); setSelectedSubcategory(null); setSelectedGroup(null); setDirectorySearch(''); }}>
-                            <span className={`category-icon tone-${index % 5}`}>{category.id.includes('plant') ? <Leaf size={21} /> : category.id.includes('snail') || category.id.includes('mollusc') ? <Shell size={21} /> : category.id.includes('crust') || category.id.includes('shrimp') ? <Droplets size={21} /> : <Fish size={21} />}</span>
+                            <span className={`category-icon tone-${index % 5}`}>{category.id.includes('plant') ? <Leaf size={21} /> : category.id.includes('snail') || category.id.includes('mollusc') || category.id.includes('anemone') || category.id.includes('coral') ? <Shell size={21} /> : category.id.includes('crust') || category.id.includes('shrimp') ? <Droplets size={21} /> : <Fish size={21} />}</span>
                             <strong>{category.label}</strong><span>{category.description}</span><ChevronRight className="card-arrow" size={17} />
                           </button>
                         ))}
