@@ -46,20 +46,20 @@ export const FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_103: CatalogueResearchCandida
   {
     id: 'caridina-serratirostris',
     commonName: 'Ninja Shrimp',
-    scientificName: 'Caridina serratirostris De Man, 1892',
+    scientificName: 'Marosina serratirostris (De Man, 1892)',
     category: 'Crustaceans', subcategory: 'Other freshwater shrimp', waterTypes: ['Freshwater'],
-    aliases: ['Spiny-beaked Caridina', 'Chevaquine', 'Marosina serratirostris', 'Caridina celebensis'],
+    aliases: ['Spiny-beaked Shrimp', 'Chevaquine', 'Caridina serratirostris'],
     summary: 'A small Indo-Pacific atyid shrimp found in freshwater reaches of coastal rivers. Its amphidromous life cycle makes routine captive breeding difficult.',
     caution: 'Although adults inhabit freshwater river reaches, larvae develop in downstream saline conditions. Keep this species under Freshwater for adult aquarium habitat; do not promise a self-sustaining freshwater-only breeding colony. Very small shrimp are vulnerable to predation and require fine cover. ' + legal,
     sourceUrl: 'https://www.fws.gov/media/ecological-risk-screening-summary-ninja-shrimp-caridina-serratirostris-uncertain-risk',
     batch: 103, reviewedOn: '2026-12-31', status: 'Research candidate — not verified for stocking advice',
     references: ['https://www.gbif.org/taxon/8VKDZ','https://www.cmar.csiro.au/data/caab/taxon_report.cfm?caab_code=28736012','https://www.fws.gov/sites/default/files/documents/Ecological-Risk-Screening-Summary-Ninja-Shrimp.pdf','https://www.aquagreen.com.au/plant_data/Caridina_serratirostris.html'],
     researchNotes: [
-      'GBIF recognises Caridina serratirostris De Man, 1892 as an accepted species. Recorded synonyms include Marosina serratirostris and Caridina celebensis; these are not separate catalogue entries.',
+      'WoRMS accepts Marosina serratirostris (De Man, 1892), following the 2026 revision of the Caridina serratirostris species group. Caridina serratirostris is retained as the former combination/search alias. Caridina celebensis is now placed as the distinct Marosina celebensis and must not be treated as a synonym of M. serratirostris. GBIF’s accessible Catalogue of Life record still displays the older Caridina combination, so the source disagreement is recorded rather than silently ignored.',
       'The species occurs across the Indo-West Pacific, including coastal rivers and lower reaches of streams in Asia and Oceania. CSIRO records it as freshwater habitat.',
       'The US Fish and Wildlife Service describes an amphidromous life cycle: adults occupy freshwater river systems, while larvae move downstream and develop in saline water. This makes captive breeding difficult and means a freshwater-only breeding claim is not supported.',
       'Aquagreen reports it as a very small scavenging omnivore that grazes periphyton and leaf litter and accepts flake foods. Keep with small or no fish because it is vulnerable to predation.',
-      'GBIF reports Least Concern, but this global assessment is not a South African legal status or import clearance.',
+      'GBIF’s accessible record reports Least Concern under the older combination; this global assessment is not a South African legal status or import clearance.',
       'Some older sources use broad “freshwater shrimp” labels without explaining the larval stage. Use the explicit amphidromous warning in any future care profile.',
     ]
   }
