@@ -197,7 +197,7 @@ function FishPhotoSlot({ record, compact = false, caption }: { record: Canonical
               ? 'Image candidate · species identity and photo quality not yet confirmed'
               : '';
   const photoAvailable = showImage && !failed && Boolean(displayRecord.imageUrl);
-  const canManage = isAdmin && !compact;
+  const canManage = isAdmin;
   const closeDialogs = () => { setActionsOpen(false); setUploadOpen(false); };
   const photoContent = photoAvailable ? (
     <>
