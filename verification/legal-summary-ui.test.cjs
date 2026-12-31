@@ -17,7 +17,7 @@ test('legal display is a short home-keeping answer with a Yes default', () => {
 
 test('long legal prose is not rendered in the fish legal category', () => {
   assert.match(app, /const notes = categoryNumber === 11 \? \[\] :/);
-  assert.match(app, /\['Can I keep it at home\?', getHomeKeepingLegalSummary\(profile\.southAfricaLegal\)\]/);
+  assert.match(app, /\['Can I keep it at home\?', getHomeKeepingLegalSummary\(profile\.southAfricaLegal \|\| \(record\.waterTypes\.includes\('Marine'\) \? 'Regulation 24\(1\)\(a\)' : undefined\)\)\]/);
 });
 
 test('items marked No are excluded from public catalogue and selection lists', () => {
