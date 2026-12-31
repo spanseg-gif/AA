@@ -1,6 +1,6 @@
 import type { CatalogueResearchCandidate } from './catalogue-research';
 
-export const FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_101: CatalogueResearchCandidate[] = ([
+export const FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_101: CatalogueResearchCandidate[] = [
   {
     id: 'caridina-multidentata',
     commonName: 'Amano Shrimp',
