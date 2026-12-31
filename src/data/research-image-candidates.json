@@ -3826,5 +3826,26 @@
     "imageStatus": "needs_review",
     "imageReviewedAt": "2026-12-31",
     "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Nassarius margaritifer. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "za-marine-lithopoma-phoebium": {
+    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/747662090/medium.jpg",
+    "imageSourceUrl": "https://www.inaturalist.org/observations/406906989",
+    "imageCredit": "(c) Jared Shorma, some rights reserved (CC BY)",
+    "imageLicense": "CC BY (version recorded by iNaturalist)",
+    "imageStatus": "needs_review",
+    "imageReviewedAt": "2026-12-31",
+    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Lithopoma phoebium. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "za-marine-babylonia-formosae": {
+    "imageUrl": "https://www.nmr-pics.nl/PICTURES/NMR993000096001A.jpg",
+    "imageSourceUrl": "https://www.gbif.org/occurrence/2570170157",
+    "imageCredit": "Joop Trausel | Frans Slieker",
+    "imageLicense": "CC BY 4.0",
+    "imageStatus": "needs_review",
+    "imageMatchType": "exact",
+    "imageTargetId": "za-marine-babylonia-formosae",
+    "imageTargetScientificName": "Babylonia formosae",
+    "imageReviewedAt": "2026-12-31",
+    "imageNotes": "Retrieved from a GBIF occurrence whose accepted species key exactly matches the catalogue species. Media licence is recorded by GBIF as CC BY 4.0. Human visual identity review is still required before promotion to cleared."
   }
 }
