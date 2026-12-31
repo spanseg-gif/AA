@@ -2830,6 +2830,67 @@ const FRESHWATER_CRUSTACEAN_RESEARCH_NOTES: Record<string, Pick<CatalogueResearc
     ]
   }
 };
+const MARINE_MOLLUSC_RESEARCH_CANDIDATES_94: CatalogueResearchCandidate[] = [
+  {
+    id: 'za-marine-trochus-radiatus',
+    commonName: 'Radiate Top Shell Snail',
+    scientificName: 'Trochus radiatus',
+    category: 'Snails and molluscs',
+    subcategory: 'Grazing snails',
+    waterTypes: ['Marine'],
+    summary: 'A marine top-shell snail reported in the aquarium trade as an algae and detritus grazer.',
+    caution: 'Research-only candidate, not a stocking approval or complete care profile. LiveAquaria reports a maximum size around 3.8 cm and describes grazing on algae and detritus, with supplemental herbivore foods when natural growth is insufficient. Maintain stable marine conditions and avoid assuming that it will control all algae or tolerate starvation. South African marine-invertebrate home keeping remains NOT CHECKED YET pending written DFFE clarification of MLRA Regulation 55(1). DFFE marine ornamental import authorisation and source-country export requirements are separate checks. Do not collect it from the sea or release aquarium livestock into natural waters.',
+    sourceUrl: 'https://www.marinespecies.org/',
+    batch: 94,
+    references: [
+      'https://www.liveaquaria.com/products/radiate-top-shell-snail',
+      'https://reefapp.net/en/encyclopedia/gastropods',
+      'https://www.dffe.gov.za/sites/default/files/legislations/mlra_regulations_gnr1111.pdf',
+      'https://www.gov.za/sites/default/files/gcis_document/201705/40875gon476.pdf',
+      'https://cites.org/eng/app/appendices.php',
+      'https://www.dffe.gov.za/fim_rightspermit_importsexports'
+    ],
+    researchNotes: [
+      'LiveAquaria identifies the aquarium-trade Radiate Top Shell Snail as Trochus radiatus and reports a maximum size of about 1.5 inches. It describes an herbivorous diet of algae and detritus, nocturnal grazing, and supplemental herbivore foods.',
+      'ReefApp describes Trochus as a marine aquarium gastropod group used for algae control. Group-level advice is not substituted for species-specific feeding or stocking claims.',
+      'The exact species name was checked against the current AA research-candidate source before insertion; no matching scientific-name or canonical-ID record was found.',
+      'The AA legal-exclusion register, Marine Living Resources Regulations Annexure 9, Marine TOPS Notice 476/2017 and current CITES appendices were checked for this name. No exact listed-taxon or applicable higher-taxon match was identified in the reviewed sources. This is not blanket legal clearance.',
+      'MLRA Regulation 55(1) and the DFFE interpretation for home possession of marine molluscs remain unresolved. Home keeping stays NOT CHECKED YET; import, collection, sale, purchase, provincial movement, municipal rules and lawful source remain separate checks.'
+    ],
+    reviewedOn: '2026-12-31',
+    status: 'Research candidate — not verified for stocking advice'
+  },
+  {
+    id: 'za-marine-columbella-mercatoria',
+    commonName: 'Common Dove Snail',
+    scientificName: 'Columbella mercatoria',
+    category: 'Snails and molluscs',
+    subcategory: 'Grazing snails',
+    waterTypes: ['Marine'],
+    summary: 'A small Atlantic marine snail reported to graze film algae, diatoms and fine algal growth on rock and glass.',
+    caution: 'Research-only candidate, not a stocking approval or complete care profile. Reef Cleaners reports a maximum size around 2 cm and grazing on film algae, diatoms, fine hair algae and algal detritus. It may reproduce in aquaria, but no guaranteed breeding outcome is implied. Provide enough natural grazing material and supplemental marine foods if needed; remove uneaten food. South African marine-invertebrate home keeping remains NOT CHECKED YET pending written DFFE clarification of MLRA Regulation 55(1). DFFE marine ornamental import authorisation and source-country export requirements are separate checks. Do not collect it from the sea or release aquarium livestock into natural waters.',
+    sourceUrl: 'https://www.reefcleaners.org/dove-snail-detail',
+    batch: 94,
+    references: [
+      'https://www.reefcleaners.org/dove-snail-detail',
+      'https://coralaxy.de/en/products/columbella-mercatoria-1',
+      'https://www.dffe.gov.za/sites/default/files/legislations/mlra_regulations_gnr1111.pdf',
+      'https://www.gov.za/sites/default/files/gcis_document/201705/40875gon476.pdf',
+      'https://cites.org/eng/app/appendices.php',
+      'https://www.dffe.gov.za/fim_rightspermit_importsexports'
+    ],
+    researchNotes: [
+      'Reef Cleaners identifies Columbella mercatoria as the Common Dove Snail and reports a maximum size of about 20 mm. It describes feeding on film algae, diatoms, fine hair algae, algal detritus and some cyanobacteria, with activity on rock, glass and substrate.',
+      'Coralaxy describes captive-bred specimens and reports a typical size around 10–20 mm. Its retailer husbandry values are retained as a source lead, not adopted as AA universal minimum tank or water-parameter targets.',
+      'The exact species name was checked against the current AA research-candidate source before insertion; no matching scientific-name or canonical-ID record was found.',
+      'The AA legal-exclusion register, Marine Living Resources Regulations Annexure 9, Marine TOPS Notice 476/2017 and current CITES appendices were checked for this name. No exact listed-taxon or applicable higher-taxon match was identified in the reviewed sources. This is not blanket legal clearance.',
+      'MLRA Regulation 55(1) and the DFFE interpretation for home possession of marine molluscs remain unresolved. Home keeping stays NOT CHECKED YET; import, collection, sale, purchase, provincial movement, municipal rules and lawful source remain separate checks.'
+    ],
+    reviewedOn: '2026-12-31',
+    status: 'Research candidate — not verified for stocking advice'
+  }
+];
+
 export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATALOGUE_RESEARCH_CANDIDATES_BASE.map<CatalogueResearchCandidate>(candidate => ({
   ...candidate,
   ...(CATALOGUE_DETAILED_PROFILES[candidate.id] || {}),
@@ -3494,4 +3555,4 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATAL
     return { ...candidate, caution: [existingCaution, citesInvertebrateNote, limpopoNote, freeStateNote, ekurhuleniMunicipalNote, easternWesternCapeInvertebrateNote, kwaZuluNatalInvertebrateNote, mpumalangaInvertebrateNote, gautengNorthWestInvertebrateNote, northernCapeInvertebrateNote, marineInvertebratePermitNote].filter(Boolean).join(' ') };
   }
   return candidate;
-}).filter(candidate => candidate.id !== 'cambarellus-diminutus').concat(FRESHWATER_FISH_RESEARCH_CANDIDATES_84, FRESHWATER_FISH_RESEARCH_CANDIDATES_90, FRESHWATER_FISH_RESEARCH_CANDIDATES_91, FRESHWATER_FISH_RESEARCH_CANDIDATES_92, FRESHWATER_FISH_RESEARCH_CANDIDATES_93) as CatalogueResearchCandidate[];
+}).filter(candidate => candidate.id !== 'cambarellus-diminutus').concat(FRESHWATER_FISH_RESEARCH_CANDIDATES_84, FRESHWATER_FISH_RESEARCH_CANDIDATES_90, FRESHWATER_FISH_RESEARCH_CANDIDATES_91, FRESHWATER_FISH_RESEARCH_CANDIDATES_92, FRESHWATER_FISH_RESEARCH_CANDIDATES_93, ...MARINE_MOLLUSC_RESEARCH_CANDIDATES_94) as CatalogueResearchCandidate[];
