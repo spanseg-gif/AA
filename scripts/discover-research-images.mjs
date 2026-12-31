@@ -247,6 +247,57 @@ async function findCommonsCandidate(record) {
   };
 }
 
+function gbifLicence(media) {
+  const value = String(media.license || '').toLowerCase().replace(/\\/+$/, '');
+  if (/creativecommons\\.org\\/publicdomain\\/zero\\/1\\.0|\\bcc0\\b/.test(value)) return 'CC0 1.0';
+  if (/creativecommons\\.org\\/licenses\\/by-sa\\/4\\.0|\\bcc by-sa\\b/.test(value)) return 'CC BY-SA 4.0';
+  if (/creativecommons\\.org\\/licenses\\/by\\/4\\.0|\\bcc by 4\\.0\\b/.test(value)) return 'CC BY 4.0';
+  return '';
+}
+
+async function findGbifCandidate(record) {
+  const scientificName = queryScientificName(record.scientificName);
+  if (!scientificName) return null;
+  const matchUrl = new URL('https://api.gbif.org/v1/species/match');
+  matchUrl.searchParams.set('name', scientificName);
+  matchUrl.searchParams.set('strict', 'true');
+  const matchPayload = await fetchJson(matchUrl);
+  summary.gbifQueries++;
+  const taxon = matchPayload;
+  if (!taxon?.usageKey || taxon.rank !== 'SPECIES' || taxon.status !== 'ACCEPTED' ||
+      normalise(taxon.canonicalName) !== normalise(scientificName)) return null;
+
+  const occurrenceUrl = new URL('https://api.gbif.org/v1/occurrence/search');
+  occurrenceUrl.searchParams.set('taxonKey', String(taxon.usageKey));
+  occurrenceUrl.searchParams.set('mediaType', 'StillImage');
+  occurrenceUrl.searchParams.set('limit', '40');
+  const occurrencePayload = await fetchJson(occurrenceUrl);
+  summary.gbifQueries++;
+  const expectedSpeciesKey = Number(taxon.speciesKey || taxon.usageKey);
+  for (const occurrence of occurrencePayload.results || []) {
+    if (Number(occurrence.speciesKey) !== expectedSpeciesKey) continue;
+    for (const media of occurrence.media || []) {
+      const licence = gbifLicence(media);
+      const imageUrl = String(media.identifier || '').trim();
+      if (!licence || !/^https?:\\/\\//i.test(imageUrl) || media.type !== 'StillImage') continue;
+      const credit = plainText(media.rightsHolder || media.creator || media.publisher || occurrence.recordedBy || '');
+      return {
+        imageUrl,
+        imageSourceUrl: 'https://www.gbif.org/occurrence/' + occurrence.key,
+        imageCredit: credit || 'GBIF occurrence media; creator attribution needs confirmation',
+        imageLicense: licence,
+        imageStatus: 'needs_review',
+        imageMatchType: 'exact',
+        imageTargetId: record.id,
+        imageTargetScientificName: record.scientificName,
+        imageReviewedAt: new Date().toISOString().slice(0, 10),
+        imageNotes: 'Retrieved from a GBIF occurrence whose accepted species key exactly matches the catalogue species. Media licence is recorded by GBIF as ' + licence + '. Human visual identity review is still required before promotion to cleared.'
+      };
+    }
+  }
+  return null;
+}
+
 async function findINaturalistCandidate(record) {
   const scientificName = queryScientificName(record.scientificName);
   const taxaUrl = new URL('https://api.inaturalist.org/v1/taxa');
@@ -293,9 +344,13 @@ const summary = {
   eligible: eligible.length,
   attached: 0,
   noLicensedObservation: 0,
+  gbifQueries: 0,
+  gbifAttached: 0,
+  gbifNoMatch: 0,
   commonsQueries: 0,
   commonsAttached: 0,
   commonsNoMatch: 0,
+  commonsRateLimitedSkips: 0,
   skippedUnresolvedOrAlreadyCovered: discoveryPool.length - eligible.length,
   errors: []
 };
@@ -312,16 +367,33 @@ async function processRecord(record, index) {
     summary.attached++;
   } else {
     summary.noLicensedObservation++;
+    let gbifCandidate = null;
     try {
-      const commonsCandidate = await findCommonsCandidate(record);
-      if (commonsCandidate) {
-        existing[record.id] = commonsCandidate;
-        summary.commonsAttached++;
-      } else {
-        summary.commonsNoMatch++;
-      }
+      gbifCandidate = await findGbifCandidate(record);
     } catch (error) {
-      summary.errors.push({ id: record.id, source: 'Wikimedia Commons', message: String(error?.message || error) });
+      summary.errors.push({ id: record.id, source: 'GBIF', message: String(error?.message || error) });
+    }
+    if (gbifCandidate) {
+      existing[record.id] = gbifCandidate;
+      summary.gbifAttached++;
+    } else {
+      summary.gbifNoMatch++;
+      try {
+        const commonsCandidate = await findCommonsCandidate(record);
+        if (commonsCandidate) {
+          existing[record.id] = commonsCandidate;
+          summary.commonsAttached++;
+        } else {
+          summary.commonsNoMatch++;
+        }
+      } catch (error) {
+        const message = String(error?.message || error);
+        if (message.includes('Discovery paused for commons.wikimedia.org after an HTTP 429')) {
+          summary.commonsRateLimitedSkips++;
+        } else {
+          summary.errors.push({ id: record.id, source: 'Wikimedia Commons', message });
+        }
+      }
     }
   }
   console.log('Processed ' + (index + 1) + '/' + eligible.length + ' (' + record.commonName + '); attached ' + (summary.attached + summary.commonsAttached));
@@ -342,7 +414,7 @@ const report = [
   '# Automated aquarium image discovery',
   '',
   '**Run date:** ' + date,
-  '**Sources:** iNaturalist public API and Wikimedia Commons API.',
+  '**Sources:** iNaturalist public API, GBIF occurrence API and Wikimedia Commons API.',
   '**Photo licences requested:** CC0, CC BY, CC BY-SA.',
   '',
   '## Results',
@@ -351,13 +423,13 @@ const report = [
   '- Records eligible for this pass: ' + summary.eligible,
   '- New image candidates attached to the ID-keyed JSON registry: ' + summary.attached,
   '- No licensed exact-taxon iNaturalist observation returned: ' + summary.noLicensedObservation,
-  '- Wikimedia Commons individual name searches completed: ' + summary.commonsQueries,
+  '- GBIF taxon and occurrence API requests: ' + summary.gbifQueries,\n  '- Exact-species GBIF image candidates attached for human review: ' + summary.gbifAttached,\n  '- No qualifying GBIF image candidate: ' + summary.gbifNoMatch,\n  '- Wikimedia Commons individual name searches completed: ' + summary.commonsQueries,
   '- Commons candidates attached for human review: ' + summary.commonsAttached,
   '- No matching reusable Commons image found: ' + summary.commonsNoMatch,
   '- Skipped (already has image/candidate, excluded status, or unresolved/non-binomial identity): ' + summary.skippedUnresolvedOrAlreadyCovered,
-  '- API errors: ' + summary.errors.length,
+  '- Commons records skipped after source rate limit: ' + summary.commonsRateLimitedSkips,\n  '- API errors: ' + summary.errors.length,
   '',
-  'iNaturalist now resolves the accepted species taxon first and searches licensed research-grade observations by taxon ID. If none is found, Wikimedia Commons searches scientific names, common names and aliases individually. All new candidates remain needs_review; lookalikes are labelled and existing or user-approved images are never overwritten.',
+  'iNaturalist resolves the accepted species taxon first and searches licensed research-grade observations. If none is found, GBIF is checked for an accepted exact species match and licensed occurrence media before Wikimedia Commons is used as the final fallback. Commons rate limiting no longer prevents the batch from continuing through the independent GBIF source. All new candidates remain needs_review; lookalikes are labelled and existing or user-approved images are never overwritten.',
   '',
   summary.errors.length ? '## API errors\n\n' + summary.errors.map(error => '- `' + error.id + '`: ' + error.message).join('\n') : '## API errors\n\nNone.'
 ].join('\n') + '\n';
