@@ -1,0 +1,41 @@
+# South African aquarium-shop availability audit — 31 December 2026
+
+## Purpose and method
+
+AA should prioritise aquarium organisms that hobbyists can realistically obtain and keep. Current South African aquarium-shop listings are therefore a primary discovery and availability signal. Use the shop's live stock status as a dated snapshot, not a permanent guarantee. Distinguish exact species listings from broad trade labels or mixed assortments. Confirm identity with taxonomic sources, husbandry with specialist and scientific sources, and legal status separately before any catalogue insertion. Wikipedia can be consulted as one secondary overview, but it is not the controlling authority.
+
+A shop listing does not by itself prove correct identification, captive-bred origin, responsible sourcing, compatibility, or legal permission to possess an animal.
+
+## Verified shop-listed freshwater snail candidates
+
+| Shop listing | Evidence on 31 Dec 2026 | AA treatment |
+|---|---|---|
+| Saturn Shrimp — Nerite Snail (Mix) | Product page showed stock and describes an assorted nerite mix; exact species are not guaranteed. | Strong evidence of local trade availability, but do not create a species-level record from a mixed label. Research the exact nerite taxa separately. |
+| McMerwe — Assorted Nerite Snail (*Neritina* sp.) | Product page showed 61 in stock and describes a random mix including zebra, tiger, horned and spotted forms. | Useful supplier lead; mixed species must not be merged into one species profile or assumed to be one exact taxon. |
+| Gills & Thrills — Striped Pumpkin Nerite | Listed in the freshwater snail collection. | Supplier lead for a named trade form; confirm exact species before a canonical record. |
+| Saturn Shrimp — Ramshorn Snails (red, brown, spotted) | Product listing showed 19 in stock; individual product page describes algae and biofilm grazing. | Good local availability signal; identify species behind each form before adding a species-level entry. |
+| Valley Aquariums — Ramshorn Snail | Product page showed 10 in stock and describes freshwater Planorbidae. | Corroborates local availability; the family-level label is not an exact species identity. |
+| Art's Fish Room — Ramshorn Snail | Listed in its own fish-room stock collection. | Independent local supplier confirmation; still requires species-level identification. |
+| Nathab — Ramshorn Snail (*Planorbella duryi*) | Product page identifies *Planorbella duryi* and showed stock. | Specific species candidate for taxonomy, prohibited-list and legal checks before insertion. |
+| Art's Fish Room — Malaysian Trumpet Snail | Listed in the snail collection. | Local availability lead; verify exact species and suitability before addition. |
+| Art's Fish Room — Assassin Snail (*Clea helena*) | Listed in the snail collection. | Exact-name trade lead; research predator role and compatibility, not as an algae-cleanup recommendation. |
+
+## Initial practical shortlist
+
+- **Nerites:** prioritise exact, verified freshwater-capable species with multiple South African shop listings. Do not create one generic “Nerite” species record from mixed assortments.
+- **Ramshorn snails:** prioritise exact species where shop pages identify them; otherwise retain the supplier label as an unresolved trade form until identified. Include reproduction and population-management advice.
+- **Malaysian Trumpet Snails:** research the exact taxa available locally and their burrowing/substrate role; do not market them as a universal algae solution.
+- **Assassin Snails:** treat as a snail-predator/biological-control option, not an algae grazer. Clearly flag risk to other snails.
+
+## Sources checked
+
+- Saturn Shrimp, Freshwater Snails collection: https://saturnshrimp.co.za/product-category/livestock/freshwater-snails/
+- Saturn Shrimp, Nerite Snail Mix: https://saturnshrimp.co.za/shop/livestock/freshwater-snails/nerite-snail-mix/
+- Saturn Shrimp, Ramshorn Snails: https://saturnshrimp.co.za/shop/livestock/freshwater-snails/red-ramshorn/
+- McMerwe, Assorted Nerite Snail: https://mcmerwe.co.za/shop/assorted-nerite-snail/
+- Gills & Thrills, Snails: https://gillsandthrills.co.za/shop/snails/
+- Valley Aquariums, Ramshorn Snail: https://valleyaquariums.co.za/product/ramshorn-snail/
+- Art's Fish Room, Snails: https://www.artsfishroom.co.za/collections/snails
+- Nathab, Ramshorn Snail (*Planorbella duryi*): https://nathab.co.za/product/ramshorn-snail/
+
+**Status:** supplier discovery and availability audit only. No new species records have been inserted by this report. Each candidate still requires exact taxonomy, duplicate check, prohibited/excluded-species screen, South African legal review and species-appropriate husbandry research before addition.
