@@ -3364,5 +3364,29 @@
     "imageStatus": "needs_review",
     "imageReviewedAt": "2026-12-30",
     "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Cleithracara maronii. Photo licence code: cc-by-sa. Review the visible specimen against the species diagnosis before promoting to cleared."
+  },
+  "pangio-myersi": {
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Piskorki.jpg/1280px-Piskorki.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Piskorki.jpg",
+    "imageCredit": "Kamikaadze",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageStatus": "needs_review",
+    "imageMatchType": "exact",
+    "imageTargetId": "pangio-myersi",
+    "imageTargetScientificName": "Pangio myersi",
+    "imageReviewedAt": "2026-12-31",
+    "imageNotes": "Scientific-name match found through an individual Wikimedia Commons file search. Licence metadata was present; human visual identity review is still required."
+  },
+  "rineloricaria-morrowi": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/58/1018-5674-fa-32-02-e32682-gf5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:1018-5674-fa-32-02-e32682-gf5.jpg",
+    "imageCredit": "Morgan RUIZ-TAFUR, Edgard Leonardo DÁVILA-PANDURO, Ivon CISNEROS-ORTIZ, Junior CHUCTAYA",
+    "imageLicense": "CC BY 4.0",
+    "imageStatus": "needs_review",
+    "imageMatchType": "exact",
+    "imageTargetId": "rineloricaria-morrowi",
+    "imageTargetScientificName": "Rineloricaria morrowi",
+    "imageReviewedAt": "2026-12-31",
+    "imageNotes": "Scientific-name match found through an individual Wikimedia Commons file search. Licence metadata was present; human visual identity review is still required."
   }
 }
