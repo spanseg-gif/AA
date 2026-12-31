@@ -1,6 +1,6 @@
 # Marine crustaceans research queue
 
-**Status — 30 December 2026:** 40 unique active marine crustacean research candidates remain after duplicate and synonym cleanup. None is a completed care profile or legally cleared for private home keeping.
+**Status — 31 December 2026:** 42 unique active marine crustacean research candidates remain after duplicate and synonym cleanup. None is a completed care profile or legally cleared for private home keeping.
 
 ## Batch 01 — six shrimp entries researched
 - Pacific cleaner shrimp — *Lysmata amboinensis*
@@ -61,6 +61,13 @@ Details and legal screening: research/catalogue/marine-crustaceans-batch-04.md.
 - Spotted porcelain crab — *Petrolisthes galathinus*
 
 Details and legal and synonym reconciliation: research/catalogue/marine-crustaceans-batch-05.md.
+
+## Batch 64 — two additional hermit-crab candidates screened before insertion
+- Mexican red-legged hermit crab — *Clibanarius digueti*
+- Polka-dot hermit crab — *Phimochirus operculatus*
+
+Details and legal screening: `research/catalogue/marine-crustaceans-batch-06.md`.
+- *Phimochirus holthuisi* was reviewed but held outside the active set because successful captive-keeping evidence was not established.
 
 ## Held outside the active marine catalogue
 
