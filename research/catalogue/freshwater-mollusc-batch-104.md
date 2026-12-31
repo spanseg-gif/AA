@@ -18,7 +18,7 @@ Two freshwater snail trade leads were checked against the current Aquarium Adven
 - Candidate ID: `tylomelania-orange-rabbit-trade`
 - Working identification: *Tylomelania* sp., orange-bodied Sulawesi trade form.
 - South African evidence: Wazeers Aquariums lists “Orange Volcano Rabbit Snail” and labels it Sulawesi.
-- Taxonomy: orange rabbit/rock snail trade names are used for orange-bodied *Tylomelania*. Some overseas sellers identify selected forms as *T. gemmifera*, but the South African listing does not establish that species identity.
+- Fishipedia's freshwater-snail index includes *Tylomelania patriarchalis*, but this is not the same as the South African orange trade form; its own profile reports a different black/brown/white animal and specialised requirements. Do not transfer that profile to the orange trade form. Taxonomy: orange rabbit/rock snail trade names are used for orange-bodied *Tylomelania*. Some overseas sellers identify selected forms as *T. gemmifera*, but the South African listing does not establish that species identity.
 - Aquarium relevance: freshwater Sulawesi specialist. Exact species-specific care and adult-size advice must not be copied from another *Tylomelania* without confirming identity.
 - Decision: add one genus-level provisional candidate. Keep Orange Rabbit, Orange Rock and Orange Volcano as aliases unless specimen evidence establishes separate species.
 
@@ -34,6 +34,9 @@ Two freshwater snail trade leads were checked against the current Aquarium Adven
 - NCBI Taxonomy: https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1912881&mode=Info
 - Strong et al. 2017: https://pubmed.ncbi.nlm.nih.gov/28828249/
 - WRC Freshwater Invertebrate Guide: https://www.wrc.org.za/wp-content/uploads/mdocs/TT-182-02.pdf
+- Fishipedia *Clea helena*: https://www.fishi-pedia.com/molluscs/clea-helena
+- Fishipedia *Tylomelania patriarchalis*: https://www.fishi-pedia.com/molluscs/tylomelania-patriarchalis
+- Fishipedia freshwater snail index: https://www.fishi-pedia.com/molluscs/type/escargot
 - Orange Tylomelania trade identity: https://aqualibs.com/aquarium-snails/orange-rock-snail-orange-tylomelania/
 - Orange Rabbit Snail trade example: https://www.aqua-imports.com/product/orange-rabbit-snail/
 
