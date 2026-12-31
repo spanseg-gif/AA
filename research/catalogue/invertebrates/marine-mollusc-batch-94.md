@@ -94,3 +94,29 @@ Sources checked:
 - Reef Machine — “Hawaiian Strombus / Nano Conch” mixed listing: https://www.reefmachine.com/coral/inverts/hawaiian-strombus-snail-aka-nano-conch/
 - Coral Ever After — Columbellid / “Hawaiian Strombus” identification discussion: https://coraleverafter.org/?p=130
 - AlgaeBarn — sand-sifting conchs overview (general Strombidae context, not species-specific): https://www.algaebarn.com/blog/clean-up-crew/an-overview-of-the-sand-sifting-conchs/
+
+
+## Research update — Tiger Cowrie (*Cypraea tigris*) — 31 December 2026
+
+The supplied care notes were checked against the accepted taxon and available aquarium and natural-history sources. The candidate remains **held outside the active catalogue**; this update does not approve it for stocking.
+
+- **Identity:** WoRMS accepts *Cypraea tigris* Linnaeus, 1758 (AphiaID 216843). The supplied Marine Species link is the correct taxon record. No alternate species record should be created from this trade name.
+- **Adult size:** Do not cap the species at 4 inches / 10 cm. Aquarium listings commonly quote 4–5 inches, while SeaLifeBase gives a maximum shell length of 16 cm and a 2023 peer-reviewed captive spawning paper describes adults reaching about 15 cm. Use **up to about 15–16 cm** as the cautious planning figure.
+- **Diet and reef risk:** The evidence supports an age-related dietary shift: juveniles graze algae and may scavenge; adults consume sponges and can consume corals and anemones. Aquarium sources also report damage to soft corals and predation on other reef invertebrates. Do not call it reef-safe without qualification, and do not assume target-feeding prevents predation. It is not a general-purpose clean-up snail.
+- **Activity:** Often sheltered beneath rockwork or in crevices during daylight and forages at night, but the peer-reviewed paper notes that large robust individuals may also graze openly during the day. Describe it as often, not invariably, nocturnal.
+- **Tank size:** The supplied 115–190 L (30–50 US gal) range is not a secure species-wide minimum. Retail and hobby sources conflict: some quote 30 gallons, while other aquarium references recommend 50 gallons or 350–400 L for adult specimens. No controlled evidence establishes a universal minimum. Avoid publishing 115 L as a reliable minimum; any future husbandry guidance should emphasise adult footprint, mature live rock, natural food availability, stable water quality and securely fixed rock/coral structures.
+- **Water and copper:** Aquarium sources broadly converge around 22–26 °C, pH 8.1–8.4 and specific gravity approximately 1.023–1.026. Keep nitrate low and avoid copper-based medication. The supplied phrase “even trace copper is lethal” is too absolute for the evidence reviewed; state that the animal is copper-sensitive and copper medication must not be used.
+- **Feeding:** Larger individuals may need supplementary marine meaty foods such as fish or mussel. This does not establish that extra feeding will reliably prevent the animal from eating sponges, anemones or corals. Do not promise that feeding neutralises the compatibility risk.
+- **Tankmates and acclimation:** Mollusc-eating predators (including puffers and triggerfish) are a reasonable exclusion; large predatory wrasses should be assessed individually rather than treating every wrasse or hogfish as equivalent. A slow drip-acclimation protocol was not established by the strongest species-specific sources reviewed, so do not publish it as a proven species requirement without a suitable source.
+- **“Bulldozer” risk:** Large individuals are substantial and may dislodge unsecured frags or structures; secure rockwork and coral placements. This is a practical husbandry caution, not evidence that every individual will topple rockwork.
+
+**Decision:** retain *Cypraea tigris* as a held marine research candidate. It may suit a large, mature, carefully arranged fish-only-with-live-rock or specialist system, but the evidence does not support describing it as a broadly suitable reef clean-up animal. Keep it out of general beginner and routine reef stocking recommendations until adult-size housing, food supply and invertebrate compatibility can be assessed for the actual system. South African marine-invertebrate possession status remains **NOT CHECKED YET** under the existing Batch 94 legal note; this husbandry update does not change that status.
+
+Sources checked:
+- WoRMS — *Cypraea tigris*, AphiaID 216843: https://www.marinespecies.org/aphia.php?p=taxdetails&id=216843
+- LiveAquaria — Tiger Cowrie: https://www.liveaquaria.com/products/cowrie-tiger
+- Reef.com — “The Night Shift: Cowries for Your Aquarium”: https://reefs.com/cowries-for-your-aquarium/
+- AquariumDomain — Tiger Cowrie species profile: https://www.aquariumdomain.com/SpeciesProfiles/MarineInverts/TigerCowrySnail.shtml
+- Fishkeeping.co.uk — Tiger Cowrie care sheet: https://www.fishkeeping.co.uk/modules/caresheets/caresheet.php?caresheetID=182
+- SeaLifeBase — *Cypraea tigris*: https://sealifebase.nrm.se/summary/Cypraea-tigris.html
+- Peer-reviewed study — spawning and larval development of *Cypraea tigris* and *Mauritia arabica*: https://pmc.ncbi.nlm.nih.gov/articles/PMC10090884/
