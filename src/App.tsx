@@ -206,11 +206,11 @@ function FishPhotoSlot({ record, compact = false, caption }: { record: Canonical
   const notes = displayRecord.imageNotes || '';
   const lookalikeDetail = notes.split(/[.!?]/)[0].replace(/^(Lookalike only|Close lookalike|Historical illustration lookalike):\s*/i, '').trim();
   const reviewLabel = aiGeneratedConfirmed
-    ? 'AI-generated illustration · exact fish match confirmed by Aquarium Adventures owner'
+    ? 'AI-generated'
     : ownerConfirmedExact
       ? 'Exact fish match confirmed by Aquarium Adventures owner'
       : aiGeneratedPending
-        ? 'AI-generated illustration · visual review pending (not a documentary photograph)'
+        ? 'AI-generated'
         : lookalikeAuthorised
           ? 'Lookalike image · not an exact species photograph' + (compact ? '' : (lookalikeDetail ? ' — ' + lookalikeDetail : ''))
           : lookalikeCandidate
