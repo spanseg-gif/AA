@@ -209,7 +209,40 @@ function FishPhotoSlot({ record, compact = false, caption }: { record: Canonical
 
   if (compact) {
     if (!photoAvailable) return null;
-    return <span className="fish-photo-slot fish-photo-slot-compact" aria-label={'Photo of ' + displayRecord.commonName}>{photoContent}</span>;
+    return (
+      <>
+        {canManage ? (
+          <button type="button" className="fish-photo-manage-trigger fish-photo-slot-compact-trigger" onClick={() => setActionsOpen(true)} aria-label={'Manage photograph for ' + displayRecord.commonName}>
+            {photoContent}
+          </button>
+        ) : (
+          <span className="fish-photo-slot fish-photo-slot-compact" aria-label={'Photo of ' + displayRecord.commonName}>{photoContent}</span>
+        )}
+        {actionsOpen && canManage && (
+          <div className="fish-photo-dialog-backdrop" role="presentation" onClick={() => setActionsOpen(false)}>
+            <section className="fish-photo-action-dialog" role="dialog" aria-modal="true" aria-label={'Photo actions for ' + displayRecord.commonName} onClick={event => event.stopPropagation()}>
+              <button type="button" className="fish-photo-dialog-close" onClick={() => setActionsOpen(false)} aria-label="Close">×</button>
+              <h4>{displayRecord.commonName}</h4>
+              <p>What would you like to do with this photo?</p>
+              <button type="button" className="secondary-button" onClick={() => { setActionsOpen(false); window.dispatchEvent(new CustomEvent('aa-additional-photo-open', { detail: record.id })); }}>Add photo</button>
+              <button type="button" className="primary-button" onClick={() => { setActionsOpen(false); setUploadOpen(true); }}>Replace photo</button>
+              <button type="button" className="secondary-button" onClick={() => setActionsOpen(false)}>Cancel</button>
+            </section>
+          </div>
+        )}
+        {uploadOpen && canManage && (
+          <div className="fish-photo-dialog-backdrop" role="presentation" onClick={closeDialogs}>
+            <section className="fish-photo-upload-dialog" role="dialog" aria-modal="true" aria-label={'Upload photograph for ' + displayRecord.commonName} onClick={event => event.stopPropagation()}>
+              <div className="fish-photo-upload-dialog-heading">
+                <strong>Replace photograph</strong>
+                <button type="button" className="fish-photo-dialog-close" onClick={closeDialogs} aria-label="Close">×</button>
+              </div>
+              <FishPhotoUploadPanel record={displayRecord} />
+            </section>
+          </div>
+        )}
+      </>
+    );
   }
 
   if (!photoAvailable && !canManage) return <div className="fish-photo-composite"><FishAdditionalPhotoGallery record={record} hasPrimary={false} /></div>;
