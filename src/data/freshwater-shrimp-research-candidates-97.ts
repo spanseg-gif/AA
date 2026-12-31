@@ -1,6 +1,5 @@
 import type { CatalogueResearchCandidate } from './catalogue-research';
 
-const legal = 'South African home keeping, collection, possession, provincial movement, purchase, sale and lawful specimen provenance are NOT YET CHECKED. NEMBA 2020 List 9 was checked for exact species matches; none of these three names appears there. That narrow result is not legal clearance. Do not collect wild specimens or move aquatic organisms between catchments without confirming the applicable provincial and national rules. Never release aquarium shrimp or aquarium water into natural waters.';
 
 export const FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_97: CatalogueResearchCandidate[] = [
   {
@@ -15,13 +14,12 @@ export const FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_97: CatalogueResearchCandidat
     reviewedOn: '2026-12-31',
     status: 'Research candidate — not verified for stocking advice',
     summary: 'A widespread African freshwater atyid shrimp recorded in rivers and standing waters in eastern and northern South Africa.',
-    caution: 'Research candidate only; no validated species-specific home-aquarium care protocol or routine South African aquarium-trade evidence was established. Regional natural-history sources report grazing on periphyton and plant detritus, plus scavenging. Slightly saline upper-estuary records do not justify a Brackish category. Do not assign tank size, temperature target, feeding frequency or compatibility advice from wild ecology alone. ' + legal,
+    caution: 'Research candidate only; no validated species-specific home-aquarium care protocol or routine South African aquarium-trade evidence was established. Regional natural-history sources report grazing on periphyton and plant detritus, plus scavenging. Slightly saline upper-estuary records do not justify a Brackish category. Do not assign tank size, temperature target, feeding frequency or compatibility advice from wild ecology alone. ',
     sourceUrl: 'https://www.wrc.org.za/wp-content/uploads/mdocs/TT-141-01.pdf',
     references: [
       'https://www.wrc.org.za/wp-content/uploads/mdocs/TT-141-01.pdf',
       'https://www.ajol.info/index.php/az/article/view/153349',
       'https://freshwaterbiodiversity.org.bd/species/caridina-nilotica_prawn/',
-      'https://www.dffe.gov.za/sites/default/files/legislations/nemba_invasivespecieslist_g43726gon1003.pdf'
     ],
     researchNotes: [
       'The Southern African Freshwater Invertebrate Guide records the species from rivers and standing waters in Mozambique and eastern/northern South Africa, extending south to the Gamtoos River and west to the lower Orange River.',
@@ -44,14 +42,13 @@ export const FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_97: CatalogueResearchCandidat
     reviewedOn: '2026-12-31',
     status: 'Research candidate — not verified for stocking advice',
     summary: 'A widely distributed Indo-West Pacific freshwater shrimp recorded from mainland South Africa and other western Indian Ocean and Pacific regions.',
-    caution: 'Research candidate only. Coastal and estuarine records mean the complete life-cycle salinity requirement needs species- and population-specific confirmation. No reliable South African aquarium-trade evidence, captive breeding protocol or multi-source aquarium-care standard was established. Do not invent a brackish life-stage requirement or aquarium parameter range. ' + legal,
+    caution: 'Research candidate only. Coastal and estuarine records mean the complete life-cycle salinity requirement needs species- and population-specific confirmation. No reliable South African aquarium-trade evidence, captive breeding protocol or multi-source aquarium-care standard was established. Do not invent a brackish life-stage requirement or aquarium parameter range. ',
     sourceUrl: 'https://www.vliz.be/imisdocs/publications/ocrd/424179.pdf#page=17',
     references: [
       'https://www.gbif.org/taxon/8VKGK',
       'https://www.vliz.be/imisdocs/publications/ocrd/424179.pdf#page=17',
       'https://academic.oup.com/zoolinnean/article-abstract/186/1/200/5045534',
       'https://www.wrc.org.za/wp-content/uploads/mdocs/TT-141-01.pdf',
-      'https://www.dffe.gov.za/sites/default/files/legislations/nemba_invasivespecieslist_g43726gon1003.pdf'
     ],
     researchNotes: [
       'GBIF/Checklist Bank accepts Caridina typus H. Milne Edwards, 1837 and records synonyms including C. exilirostris, C. siamensis and C. spencebatei.',
@@ -73,14 +70,13 @@ export const FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_97: CatalogueResearchCandidat
     reviewedOn: '2026-12-31',
     status: 'Research candidate — not verified for stocking advice',
     summary: 'A South African endemic river prawn whose adults live in freshwater coastal rivers, while larval development is associated with brackish estuarine water.',
-    caution: 'Research candidate only; do not present it as completing its life cycle in a normal freshwater aquarium. Published studies indicate a brackish larval phase and female movement into estuarine reaches. No reliable home-aquarium care protocol, captive breeding method or routine ornamental-trade evidence was established. Do not recommend wild collection. ' + legal,
+    caution: 'Research candidate only; do not present it as completing its life cycle in a normal freshwater aquarium. Published studies indicate a brackish larval phase and female movement into estuarine reaches. No reliable home-aquarium care protocol, captive breeding method or routine ornamental-trade evidence was established. Do not recommend wild collection. ',
     sourceUrl: 'https://www.wrc.org.za/wp-content/uploads/mdocs/TT-141-01.pdf',
     references: [
       'https://www.wrc.org.za/wp-content/uploads/mdocs/TT-141-01.pdf',
       'https://www.ajol.info/index.php/az/article/view/153349',
       'https://pmc.ncbi.nlm.nih.gov/articles/PMC7800094/',
       'https://pmc.ncbi.nlm.nih.gov/articles/PMC5345795/',
-      'https://www.dffe.gov.za/sites/default/files/legislations/nemba_invasivespecieslist_g43726gon1003.pdf'
     ],
     researchNotes: [
       'The Southern African Freshwater Invertebrate Guide describes Palaemon capensis as the only truly freshwater species of its genus in South Africa and endemic to southern Cape coastal rivers, from the Palmiet River to the Keiskamma River.',
