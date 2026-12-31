@@ -53,3 +53,19 @@ test('collage CSS has explicit layouts for one through six photos and remains ph
   assert.ok(styles.includes('@media (max-width: 420px)'));
   assert.ok(styles.includes('fish-additional-photo-tile'));
 });
+
+
+test('catalogue listings preserve complete source images and keep admin thumbnails consistent', () => {
+  for (const selector of [
+    '.species-visual-photo img',
+    '.fish-preview-photo img',
+    '.plant-catalogue-photo img',
+    '.candidate-research-photo img',
+    '.fish-photo-composite .fish-additional-photo-tile img',
+    '.fish-photo-manage-trigger.fish-photo-slot-compact-trigger img',
+  ]) {
+    assert.ok(styles.includes(selector), 'missing full-image framing rule: ' + selector);
+  }
+  assert.ok(styles.includes('object-fit: contain;'));
+  assert.ok(styles.includes('.fish-photo-manage-trigger.fish-photo-slot-compact-trigger {'));
+});
