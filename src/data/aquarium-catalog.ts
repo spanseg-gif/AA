@@ -89,10 +89,30 @@ export interface CanonicalCatalogueRecord {
 
 const slug = (value: string) => value.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
 const sameLabel = (left: string, right: string) => slug(left) === slug(right);
-function resolveOrganismPath(category: string, rawSubcategory: string) {
-  const categoryId = category === 'Fish' ? 'fish' : category === 'Crustaceans' || category === 'Shrimp' ? 'crustaceans' : category === 'Snails and molluscs' ? 'snails-molluscs' : slug(category);
+function resolveOrganismPath(category: string, rawSubcategory: string, waterTypes: string[] = []) {
+  const categoryAliases: Record<string, string[]> = {
+    'Fish': ['fish'],
+    'Crustaceans': ['crustaceans', 'shrimp-crustaceans'],
+    'Shrimp': ['crustaceans', 'shrimp-crustaceans'],
+    'Snails and molluscs': ['snails-molluscs', 'molluscs'],
+    'Aquatic plants': ['plants'],
+    'Suitable plants': ['plants'],
+    'Marine plants and algae': ['plants-algae'],
+    'Other freshwater invertebrates': ['invertebrates'],
+    'Other marine invertebrates': ['invertebrates'],
+    'Other verified brackish organisms': ['invertebrates'],
+  };
+  const aliases = categoryAliases[category] || [slug(category)];
   const subcategory = category === 'Fish' && sameLabel(rawSubcategory, 'Corydoras') ? 'Corydoras & Aspidoras' : rawSubcategory;
-  const taxonomy = WATER_TYPE_CATEGORIES.Freshwater.find(item => item.id === categoryId);
+  const allWaterTypes = Object.keys(WATER_TYPE_CATEGORIES) as (keyof typeof WATER_TYPE_CATEGORIES)[];
+  const preferredWaterTypes = waterTypes.length
+    ? waterTypes.filter((value): value is keyof typeof WATER_TYPE_CATEGORIES => value in WATER_TYPE_CATEGORIES)
+    : allWaterTypes;
+  const taxonomies = [...preferredWaterTypes, ...allWaterTypes]
+    .filter((value, index, values) => values.indexOf(value) === index)
+    .flatMap(waterType => WATER_TYPE_CATEGORIES[waterType]);
+  const taxonomy = taxonomies.find(item => aliases.includes(item.id) || sameLabel(item.label, category));
+  const categoryId = taxonomy?.id || aliases[0];
   if (taxonomy) {
     const nested = Object.entries(taxonomy.nestedSubcategories || {}).find(([, children]) => children.some(child => sameLabel(child, subcategory)));
     if (nested) return { categoryId, parentSubcategoryId: slug(nested[0]), parentSubcategory: nested[0], subcategory, subcategoryId: slug(subcategory) };
@@ -120,7 +140,7 @@ const chemistrySubcategoryById: Record<string, { label: string; id: string; pare
 };
 
 const speciesRecords: CanonicalCatalogueRecord[] = SOURCE_FISH_PREVIEW_RECORDS.map(record => {
-  const placement = resolveOrganismPath('Fish', record.subcategory || record.group);
+  const placement = resolveOrganismPath('Fish', record.subcategory || record.group, record.waterTypes || []);
   // A matching research-candidate record can carry a confirmed user-supplied
   // photograph even when the detailed preview record predates that image.
   // Preserve an image already assigned directly to the preview record.
@@ -192,7 +212,7 @@ const aquariumScopeExcludedResearchIds = new Set([
 const researchRecords: CanonicalCatalogueRecord[] = mergeResearchCandidatesByIdentity(SOURCE_RESEARCH_CANDIDATES)
   .filter(record => !existingSpeciesIds.has(record.id) && !aquariumScopeExcludedResearchIds.has(record.id))
   .map(record => {
-    const placement = resolveOrganismPath(record.category, record.subcategory);
+    const placement = resolveOrganismPath(record.category, record.subcategory, record.waterTypes || []);
     const candidate = (researchImageCandidates as Record<string, {
       imageUrl?: string; imageSourceUrl?: string; imageCredit?: string; imageLicense?: string;
       imageStatus?: string; imageReviewedAt?: string; imageIdentityStatus?: string;
@@ -580,7 +600,7 @@ const registeredFishAliasOverrides: Record<string, string[]> = {
 
 const registeredFishRecords: CanonicalCatalogueRecord[] = fishRegisterEntries.map(entry => {
   const existing = existingFishRecordById.get(entry.id);
-  const placement = resolveOrganismPath('Fish', entry.subcategory);
+  const placement = resolveOrganismPath('Fish', entry.subcategory, entry.waterTypes);
   const source = existing?.sourceRecord && typeof existing.sourceRecord === 'object'
     ? existing.sourceRecord as Record<string, unknown>
     : {};
