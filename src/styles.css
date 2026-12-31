@@ -1548,3 +1548,15 @@ figure.fish-additional-photo-tile { cursor: default; }
 
 /* Mobile category-page heading: keep the Home control and breadcrumb on separate, readable lines. */
 @media(max-width:640px){.section-page>.back-button{display:flex;width:max-content;max-width:100%;position:relative;clear:both;margin:0 0 14px;line-height:1.4}.section-page>.eyebrow{display:block;position:relative;clear:both;margin:0 0 8px;line-height:1.5;overflow-wrap:anywhere}.section-page>h1{clear:both;margin-top:8px}}
+
+/* Owner-facing live inventory totals */
+.catalogue-progress-snapshot{margin:18px 0 22px;padding:18px;border:1px solid var(--border,#d9e1e8);border-radius:16px;background:var(--surface,#fff)}
+.catalogue-progress-snapshot>p{margin:12px 0;color:var(--muted,#667085);font-size:.9rem;line-height:1.5}
+.catalogue-progress-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:14px}
+.catalogue-progress-tile{display:flex;flex-direction:column;gap:6px;min-width:0;padding:13px;border:1px solid var(--border,#d9e1e8);border-radius:12px}
+.catalogue-progress-tile strong{font-size:1.6rem;line-height:1.1;font-variant-numeric:tabular-nums}
+.catalogue-progress-tile span,.catalogue-progress-snapshot small{color:var(--muted,#667085);font-size:.82rem;line-height:1.4}
+.catalogue-water-counts{display:flex;flex-wrap:wrap;gap:10px 20px;margin:12px 0}
+.catalogue-water-counts span{font-size:.9rem}
+.catalogue-water-counts strong{font-variant-numeric:tabular-nums}
+@media(max-width:640px){.catalogue-progress-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.catalogue-progress-snapshot{padding:13px}}
