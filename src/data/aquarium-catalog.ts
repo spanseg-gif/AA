@@ -107,7 +107,7 @@ function resolveOrganismPath(category: string, rawSubcategory: string, waterType
   const subcategory = category === 'Fish' && sameLabel(rawSubcategory, 'Corydoras') ? 'Corydoras & Aspidoras' : rawSubcategory;
   const allWaterTypes = Object.keys(WATER_TYPE_CATEGORIES) as (keyof typeof WATER_TYPE_CATEGORIES)[];
   const waterTypePriority = ['Freshwater', 'Brackish', 'Marine'] as (keyof typeof WATER_TYPE_CATEGORIES)[];
-  const validPrimaryWaterType = primaryWaterType && primaryWaterType in WATER_TYPE_CATEGORIES
+  const validPrimaryWaterType = primaryWaterType && waterTypes.includes(primaryWaterType) && primaryWaterType in WATER_TYPE_CATEGORIES
     ? [primaryWaterType as keyof typeof WATER_TYPE_CATEGORIES]
     : [];
   const preferredWaterTypes = validPrimaryWaterType.length
@@ -218,7 +218,10 @@ const aquariumScopeExcludedResearchIds = new Set([
 const researchRecords: CanonicalCatalogueRecord[] = mergeResearchCandidatesByIdentity(SOURCE_RESEARCH_CANDIDATES)
   .filter(record => !existingSpeciesIds.has(record.id) && !aquariumScopeExcludedResearchIds.has(record.id))
   .map(record => {
-    const primaryWaterType = record.primaryWaterType || ['Freshwater', 'Brackish', 'Marine'].find(waterType => record.waterTypes?.includes(waterType));
+    const inferredPrimaryWaterType = ['Freshwater', 'Brackish', 'Marine'].find(waterType => record.waterTypes?.includes(waterType));
+    const primaryWaterType = record.primaryWaterType && record.waterTypes?.includes(record.primaryWaterType)
+      ? record.primaryWaterType
+      : inferredPrimaryWaterType;
     const placement = resolveOrganismPath(record.category, record.subcategory, record.waterTypes || [], primaryWaterType);
     const candidate = (researchImageCandidates as Record<string, {
       imageUrl?: string; imageSourceUrl?: string; imageCredit?: string; imageLicense?: string;
