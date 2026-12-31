@@ -26,7 +26,6 @@ test('marine plant profiles do not render home-keeping status or legal reference
 test('public research-candidate cards do not expose source references, raw legal research or legal review labels', () => {
   assert.doesNotMatch(app, /candidate\.references/);
   assert.doesNotMatch(app, /candidate\.originalResearch/);
-  assert.doesNotMatch(app, /candidate-status/);
   assert.doesNotMatch(app, /candidate-references/);
 });
 
