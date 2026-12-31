@@ -84,7 +84,7 @@ This avoids turning a wild freshwater occurrence into an unsupported aquarium re
 - Journal of Heredity (2015), genetic and morphological characterisation of *Caridina africana*: https://academic.oup.com/jhered/article-abstract/106/6/711/2622874
 - Zoological Journal of the Linnean Society (2018), phylogeographic structure of *C. africana* and *C. typus*: https://academic.oup.com/zoolinnean/article-abstract/186/1/200/5045534
 - GBIF, *Caridina typus*: https://www.gbif.org/taxon/8VKGK
-- ZooKeys (2026), taxonomic treatment and distribution of *Caridina typus*: https://www.zookeys.com/
+- ZooKeys (2026), taxonomic treatment and distribution of *Caridina typus*: https://www.vliz.be/imisdocs/publications/ocrd/424179.pdf#page=17
 - Australian DPIRD, *Caridina indistincta* biosecurity factsheet: https://web-prd.dpird.wa.gov.au/siteassets/documents/biosecurity/aquatic/freshwater_pest_fact_sheet_indistinct_river_shrimp.pdf
 - GBIF, *Atyoida serrata*: https://www.gbif.org/taxon/8VK2P
 - “Alien Freshwater Fauna in South Africa” (2020), discussion of *Atyoida serrata*: https://phlconnect.ched.gov.ph/admin/uploads/add217938e07bb1fd8796e0315b88c10/2020BookBiologicalInvasionsInSouthAfri.pdf
