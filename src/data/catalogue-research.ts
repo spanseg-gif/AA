@@ -3406,7 +3406,7 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATAL
     id: 'neritina-pulligera',
     commonName: 'Military Helmet Nerite',
     scientificName: 'Neritina pulligera',
-    aliases: ['Military Helmet Nerite Snail', 'Dusky Nerite', 'Black Nerite', 'Steel Helmet Snail'],
+    aliases: ['Military Helmet Nerite Snail', 'Dusky Nerite', 'Steel Helmet Snail'],
     category: 'Snails and molluscs',
     subcategory: 'Nerite-type snails',
     waterTypes: ['Freshwater'],
@@ -3424,14 +3424,14 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATAL
     references: [
       'https://www.wrc.org.za/wp-content/uploads/mdocs/TT-182-02.pdf#page=79',
       'https://www.fishi-pedia.com/molluscs/neritina-pulligera',
-      'https://mcmerwe.co.za/shop/military-helmet-nerite-snail-neritina-pulligera/',
+      'https://mcmerwe.co.za/product-category/livestock/freshwater-livestock/algae-eater-livestock/',
       'https://commons.wikimedia.org/wiki/File:Neritina_pulligera.jpg',
       'https://www.dffe.gov.za/sites/default/files/gazetted_notices/nemba_invasivespecieslist_g43726gon1003.pdf#page=43'
     ],
     researchNotes: [
-      'The Water Research Commission Freshwater Invertebrate Guide 6 records Neritina pulligera from shallow coastal streams along Mozambique and KwaZulu-Natal as far south as Durban. It describes a dark shell with a usually orange inner aperture band and a size up to 22.5 × 29.9 mm.',
-      'Fishipedia reports a peaceful algae-grazing nerite and gives broad captive ranges of 18–30°C and pH 6.8–7.2. These values are from one secondary aquarium source and are not presented as a multi-source consensus.',
-      'McMerwe lists Military Helmet Nerite Snail under the exact scientific name Neritina pulligera and showed it as available during this review. This supports South African trade availability, not captive breeding or legal permission.',
+      'The species is recorded from shallow coastal streams along Mozambique and KwaZulu-Natal as far south as Durban. Its shell is dark with a usually orange inner aperture band; reported size reaches about 22.5 × 29.9 mm.',
+      'A secondary aquarium account describes a peaceful algae-grazing nerite and gives broad captive ranges of 18–30°C and pH 6.8–7.2. These values are single-source guidance, not a multi-source consensus.',
+      'A South African retailer lists Military Helmet Nerite Snail under the exact scientific name Neritina pulligera and showed it as available during this review. This supports local trade availability, not captive breeding or legal permission.',
       'The 2020 NEMBA List 9 of invasive freshwater invertebrates was checked by accepted scientific name; Neritina pulligera is not one of the 12 listed taxa. Absence from this list is not blanket legal clearance.',
       'Neritid larvae may have a free-swimming phase and require conditions different from adult freshwater habitat. Species-specific larval salinity and captive breeding are not established here.'
     ],
@@ -3447,7 +3447,7 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATAL
     subcategory: 'Nerite-type snails',
     waterTypes: ['Freshwater'],
     summary: 'A nerite recorded from coastal lowland streams in Mozambique and KwaZulu-Natal. Older sources and shop labels may use Neritina natalensis.',
-    caution: 'Research-only candidate, not a stocking approval. Species-specific long-term aquarium care and larval development remain poorly documented. McMerwe lists Zebra Nerite under the former combination Neritina natalensis, consistent with the accepted name Vittina natalensis. Other assorted nerite mixes remain unidentified and must not be assigned to this species. Freshwater adult habitat is documented; do not assume a complete freshwater breeding cycle.',
+    caution: 'Research-only candidate, not a stocking approval. Species-specific long-term aquarium care and larval development remain poorly documented. A South African shop lists Zebra Nerite under the former combination Neritina natalensis, consistent with the accepted name Vittina natalensis. Other assorted nerite mixes remain unidentified and must not be assigned to this species. Freshwater adult habitat is documented; do not assume a complete freshwater breeding cycle.',
     batch: 96,
     imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Neritina_natalensis.jpg?width=900',
     imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Neritina_natalensis.jpg',
@@ -3466,9 +3466,9 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATAL
       'https://www.dffe.gov.za/sites/default/files/gazetted_notices/nemba_invasivespecieslist_g43726gon1003.pdf#page=43'
     ],
     researchNotes: [
-      'The Water Research Commission Freshwater Invertebrate Guide 6 records Neritina natalensis from coastal lowlands of Mozambique and KwaZulu-Natal southwards to the Umzimkulu River. Current taxonomic usage is Vittina natalensis; Neritina natalensis is retained as a searchable former combination.',
-      'AquaInfo gives cautious aquarium guidance of approximately 2–3 cm, 22–26°C and pH 7–8, but explicitly notes that reliable species-specific long-term care and breeding information is limited and that some guidance is extrapolated from related nerites.',
-      'McMerwe lists Zebra Nerite under the former name Neritina natalensis, matching the accepted combination Vittina natalensis. Separate assorted nerite products from McMerwe and Saturn Shrimp are mixed-species listings and must not be used as proof of a particular taxon.',
+      'The former combination Neritina natalensis is recorded from coastal lowlands of Mozambique and KwaZulu-Natal southwards to the Umzimkulu River. Current taxonomic usage is Vittina natalensis; Neritina natalensis is retained as a searchable former combination.',
+      'Cautious aquarium guidance gives approximately 2–3 cm, 22–26°C and pH 7–8, but reliable species-specific long-term care and breeding information is limited and some guidance is extrapolated from related nerites.',
+      'A South African shop lists Zebra Nerite under the former name Neritina natalensis, matching the accepted combination Vittina natalensis. Separate assorted nerite products remain mixed-species listings and must not be used as proof of a particular taxon.',
       'The 2020 NEMBA List 9 of invasive freshwater invertebrates was checked by accepted name and former combination; neither is listed. This is not blanket legal clearance.'
     ],
     reviewedOn: '2026-12-31',
@@ -3483,7 +3483,7 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATAL
     subcategory: 'Other freshwater molluscs',
     waterTypes: ['Freshwater'],
     summary: 'A South American apple snail sold in the aquarium trade as a mystery or spike-topped apple snail. It lays egg clutches above the waterline.',
-    caution: 'Research-only candidate, not a stocking approval. McMerwe reports adults around 5–7 cm, 18–28°C and pH 7–8; these are single-retailer care values, not a multi-source consensus. South African freshwater mollusc research reports Pomacea species imported through the aquarium trade and warns of potential invasion risk if they reach natural waters. A 2025 USFWS risk screen reports P. diffusa as introduced but not invasive in South Africa; that species-specific report does not remove the genus-level containment concern. Prevent escape and never release or dump eggs, snails or aquarium water into natural waters. South African home keeping remains NOT YET CHECKED across all provinces.',
+    caution: 'Research-only candidate, not a stocking approval. A South African retailer reports adults around 5–7 cm, 18–28°C and pH 7–8; these are single-retailer care values, not a multi-source consensus. South African freshwater mollusc research reports Pomacea species imported through the aquarium trade and warns of potential invasion risk if they reach natural waters. A 2025 ecological risk assessment reports P. diffusa as introduced but not invasive in South Africa; that species-specific report does not remove the genus-level containment concern. Prevent escape and never release or dump eggs, snails or aquarium water into natural waters. South African home keeping remains NOT YET CHECKED across all provinces.',
     sourceUrl: 'https://mcmerwe.co.za/shop/golden-apple-snails/',
     batch: 96,
     imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Pomacea_diffusa_%282%29.JPG?width=900',
@@ -3501,9 +3501,9 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATAL
       'https://commons.wikimedia.org/wiki/File:Pomacea_diffusa_(2).JPG'
     ],
     researchNotes: [
-      'McMerwe lists Assorted Apple Snails under Pomacea diffusa and reports an adult size of 5–7 cm, temperature 18–28°C, pH 7–8 and egg laying above the waterline. The page was out of stock when checked; it is evidence of a South African shop listing, not current stock.',
-      'The Water Research Commission Freshwater Invertebrate Guide 6 says Pomacea and Marisa were imported into South Africa through the aquarium trade. It notes that the genera were then confined to artificial environments but had potential to invade natural waters in southern Africa.',
-      'The 2025 USFWS ecological risk screening summary cites Appleton and Miranda (2015) for Pomacea diffusa as introduced but not invasive in South Africa. This species-specific report is not the same as a legal clearance and does not negate the WRC genus-level warning.',
+      'A South African shop lists Assorted Apple Snails under Pomacea diffusa and reports an adult size of 5–7 cm, temperature 18–28°C, pH 7–8 and egg laying above the waterline. The page was out of stock when checked; it is evidence of a South African shop listing, not current stock.',
+      'South African freshwater mollusc research says Pomacea and Marisa were imported through the aquarium trade. It notes that the genera were then confined to artificial environments but had potential to invade natural waters in southern Africa.',
+      'A 2025 ecological risk screening summary cites Appleton and Miranda (2015) for Pomacea diffusa as introduced but not invasive in South Africa. This species-specific report is not a legal clearance and does not negate the genus-level warning.',
       'The official NEMBA 2020 List 9 of invasive freshwater invertebrates was checked; Pomacea diffusa is not among the 12 listed taxa. The absence of a listing does not prove that import, trade or home keeping is permitted.',
       'Do not confuse Pomacea diffusa with other apple snails, including invasive Pomacea species. Shop stock must be identified at species level; generic Golden Apple Snail labels are not sufficient.'
     ],
