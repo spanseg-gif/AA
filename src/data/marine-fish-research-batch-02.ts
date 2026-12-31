@@ -70,6 +70,9 @@ export const MARINE_FISH_RESEARCH_BATCH_02: Record<string, FishResearchProfile> 
         'Verify an exact-identity image source and reuse permission or create an approved Canva image.'
       ],
       sources: [
+        { label: "OATA — How to look after clown fish", url: "https://ornamentalfish.org/what-we-do/advice-information/care-sheets/caresheets-marine-fish/how-to-look-after-clown-fish/" },
+        { label: "Practical Fishkeeping — Percula clownfish", url: "https://www.practicalfishkeeping.co.uk/features/percula-clownfish-amphiprion-percula/" },
+        { label: "Tropical Fish Hobbyist — Clownfishes captive care and breeding", url: "https://www.tfhmagazine.com/articles/saltwater/book-excerpt-clownfishes-a-guide-to-their-captive-care-breeding-and-natural-history-full-article" },
         { label: 'Species reference', url: 'https://www.fishbase.org/summary/Amphiprion_percula.html' },
         { label: 'Species reference', url: 'https://www.fishbase.org/FieldGuide/FieldGuideSummary.php?GenusName=Amphiprion&SpeciesName=percula' },
         { label: 'DFFE — Marine Living Resources Regulations', url: 'https://www.dffe.gov.za/sites/default/files/legislations/mlra_regulations_g1111.pdf' },
@@ -104,6 +107,10 @@ export const MARINE_FISH_RESEARCH_BATCH_02: Record<string, FishResearchProfile> 
         'Verify an exact-identity image source and reuse permission or create an approved Canva image.'
       ],
       sources: [
+        { label: "OATA — How to look after clown fish", url: "https://ornamentalfish.org/what-we-do/advice-information/care-sheets/caresheets-marine-fish/how-to-look-after-clown-fish/" },
+        { label: "Aquarium of the Pacific — Tomato Clownfish", url: "https://www.aquariumofpacific.org/onlinelearningcenter/species/tomato-clownfish" },
+        { label: "Central Marine Fisheries Research Institute — Successful captive breeding and juvenile production of Amphiprion frenatus", url: "https://eprints.cmfri.org.in/8441/1/MFIS-205-English.pdf" },
+        { label: "Bulk Reef Supply — Tomato Clownfish Care", url: "https://www.bulkreefsupply.com/content/post/how-to-care-for-tomato-clownfish" },
         { label: 'Species reference', url: 'https://www.fishbase.org/FieldGuide/FieldGuideSummary.php?GenusName=Amphiprion&SpeciesName=frenatus' },
         { label: 'Species reference', url: 'https://www.fishbase.se/summary/Amphiprion-frenatus.html' },
         { label: 'DFFE — Marine Living Resources Regulations', url: 'https://www.dffe.gov.za/sites/default/files/legislations/mlra_regulations_g1111.pdf' },
@@ -138,6 +145,9 @@ export const MARINE_FISH_RESEARCH_BATCH_02: Record<string, FishResearchProfile> 
         'Verify an exact-identity image source and reuse permission or create an approved Canva image.'
       ],
       sources: [
+        { label: "FishBase — Chrysiptera cyanea", url: "https://www.fishbase.org/summary/5695" },
+        { label: "Saltcorner — Chrysiptera cyanea aquarium husbandry", url: "https://www.saltcorner.com/AquariumLibrary/browsespecies.php?CritterID=753" },
+        { label: "LiveAquaria — Blue Damselfish", url: "https://www.liveaquaria.com/products/blue-damselfish-3" },
         { label: 'Species reference', url: 'https://www.fishbase.org/FieldGuide/FieldGuideSummary.php?c_code=608&genusname=Chrysiptera&print=1&speciesname=cyanea' },
         { label: 'DFFE — Marine Living Resources Regulations', url: 'https://www.dffe.gov.za/sites/default/files/legislations/mlra_regulations_g1111.pdf' },
         { label: 'Government Gazette 40875 — Marine TOPS Notice 476 of 2017', url: 'https://www.gov.za/sites/default/files/gcis_document/201705/40875gon476.pdf' },
@@ -171,6 +181,9 @@ export const MARINE_FISH_RESEARCH_BATCH_02: Record<string, FishResearchProfile> 
         'Verify an exact-identity image source and reuse permission or create an approved Canva image.'
       ],
       sources: [
+        { label: "Saltcorner — Dascyllus aruanus aquarium husbandry", url: "https://www.saltcorner.com/AquariumLibrary/browsespecies.php?CritterID=765" },
+        { label: "Quality Marine — Three Stripe Damselfish", url: "https://www.qualitymarine.com/quality-marine/fish/damsels/dascyllus/3-stripe-15004/" },
+        { label: "LiveAquaria — Three Stripe Damselfish", url: "https://www.liveaquaria.com/products/three-stripe-damselfish" },
         { label: 'Species reference', url: 'https://www.fishbase.org/FieldGuide/FieldGuideSummary.php?c_code=608&genusname=Dascyllus&print=1&speciesname=aruanus' },
         { label: 'Species reference', url: 'https://www.fishbase.org/summary/Dascyllus-aruanus' },
         { label: 'DFFE — Marine Living Resources Regulations', url: 'https://www.dffe.gov.za/sites/default/files/legislations/mlra_regulations_g1111.pdf' },
