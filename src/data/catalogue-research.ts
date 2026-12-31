@@ -50,7 +50,7 @@ export type CatalogueResearchCandidate = {
  * These are deliberately separate from complete species profiles.
  * Never use these records for compatibility verdicts or stocking advice.
  */
-const CATALOGUE_RESEARCH_CANDIDATES_BASE: (CatalogueResearchCandidate | undefined)[] = [
+const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = ([
   {
   id: 'apteronotus-albifrons',
   commonName: "Black ghost knifefish",
@@ -2412,7 +2412,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: (CatalogueResearchCandidate | undefine
     researchNotes: ['Tangerine Tiger is a distinct commercial form, not automatically the same taxon as the dark-striped Tiger Shrimp.', 'Expert discussion citing the taxonomic authors assigns Tangerine Tiger to C. cantonensis; some aquarium retailers still use C. serrata, so the naming conflict must remain visible pending specimen/breeder confirmation.', 'Do not copy the C. mariae identity for this entry.', 'Legal status: South African ordinary home keeping has not been verified; leave legal field blank.'],
     reviewedOn: '2026-12-31', batch: 100, status: 'Research candidate — not verified for stocking advice'
   },
-].filter((candidate): candidate is CatalogueResearchCandidate => candidate !== undefined);
+] as unknown as CatalogueResearchCandidate[]).filter(Boolean);
 
 // Supplier lookup Batch 14 (20 reviewed labels): 17 unflagged candidates added as batch 52; 3 flagged labels intentionally excluded.
 // Batch 13 inventory: 20 additional research-only supplier candidates.
