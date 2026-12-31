@@ -73,3 +73,24 @@ No exact NEMBA List 10, Annexure 9 or Marine TOPS match, and no applicable highe
 - Marine TOPS Notice 476/2017: https://www.gov.za/sites/default/files/gcis_document/201705/40875gon476.pdf
 - CITES current appendices: https://cites.org/eng/app/appendices.php
 - DFFE marine ornamental import guidance: https://www.dffe.gov.za/fim_rightspermit_importsexports
+
+
+## Research update — Spotted Stromb / “Nano Conch” identity and husbandry
+
+Additional aquarium-trade information was supplied and checked on 31 December 2026. This update refines the earlier hold reason; it does **not** establish that the species is unsuitable for aquariums.
+
+- A trade listing markets “Hawaiian Strombus / Nano Conch” as a mixed group of *Strombus maculatus* and Columbellid *Euplica* spp., describing small algae-film/diatom grazers and captive reproduction. This is evidence that the trade label can cover more than one taxon, not proof that every animal sold under that label is *Maculastrombus maculatus*.
+- A specialist identification article also uses “Hawaiian Strombus” for a Columbellid snail under the name *Strombus maculatus*, illustrating that hobby naming is inconsistent with current species-level taxonomy.
+- The current taxonomic name is *Maculastrombus maculatus*; *Strombus maculatus* is its original combination, and *Canarium maculatum* is listed as an unaccepted synonym in the aquarium reference consulted.
+- Reeflex/M eerwasser-Lexikon reports the species from very shallow/intertidal habitats, about 1.8–4 cm, with opportunistic feeding on epiphytes, algae, detritus and carrion. The same source explicitly says it has no documented successful long-term aquarium keeping experience. Another aquarium-trade seller's mixed-species listing conflicts with that assessment, so the captive-care evidence is not settled.
+- The suggested 3–5 cm sand bed, sand-sifting role, and copper/salinity cautions are not sufficiently species-specific in the supplied references to publish as confirmed *Maculastrombus maculatus* requirements. The Bulk Reef Supply link is general Trochus guidance, not a species care sheet for this strombid. Do not copy its advice into this profile as fact.
+- Avoid presenting it as a proven sand-sifter or a dependable algae-control species until the exact animal identity and its captive behaviour are verified. The evidence currently supports natural-history opportunistic grazing, not a validated stocking recommendation or feeding schedule.
+
+**Decision:** keep *Maculastrombus maculatus* in the research queue, not as an excluded species and not yet as an approved stocking candidate. Reopen when a species-verified source or clear specimen identification supports its captive diet, substrate use, tank conditions, adult size and compatibility. Keep *Euplica* sp. as a separate provisional identity if encountered; do not merge it with *Maculastrombus* or create an exact-species record from a “Nano Conch” trade label alone.
+
+Sources checked:
+- Reeflex / Meerwasser-Lexikon — *Maculastrombus maculatus*: https://reeflex.net/tiere/13082_Maculastrombus_maculatus.htm
+- WoRMS — *Maculastrombus* taxon list: https://www.marinespecies.org/aphia.php?p=taxlist&tName=Maculastrombus
+- Reef Machine — “Hawaiian Strombus / Nano Conch” mixed listing: https://www.reefmachine.com/coral/inverts/hawaiian-strombus-snail-aka-nano-conch/
+- Coral Ever After — Columbellid / “Hawaiian Strombus” identification discussion: https://coraleverafter.org/?p=130
+- AlgaeBarn — sand-sifting conchs overview (general Strombidae context, not species-specific): https://www.algaebarn.com/blog/clean-up-crew/an-overview-of-the-sand-sifting-conchs/
