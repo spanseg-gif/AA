@@ -377,16 +377,15 @@ jobs:
             if (!bumblebeeText.toLowerCase().includes('echinoderms')) throw new Error('Bumblebee shrimp detail card is missing its echinoderm-feeding caution.');
             console.log('PASS: research candidate detail rendered.');
             
-            // Confirm the unverified alien freshwater crayfish remains withheld from the active catalogue.
+            // Empty taxonomy groups stay hidden; the held crayfish record must not appear as an active species.
             await page.goto('https://spanseg-gif.github.io/AA/', { waitUntil: 'domcontentloaded', timeout: 60000 });
             await page.locator('.nav-item').filter({ hasText: 'Fresh Water' }).first().click();
             await page.locator('.category-card').filter({ hasText: 'Crustaceans' }).first().click();
-            await page.locator('.dashboard-tile').filter({ hasText: 'Crayfish' }).first().click();
-            const leastCrayfishSearch = page.locator('.directory-search input').last();
-            await leastCrayfishSearch.fill('Least crayfish');
-            const leastCrayfishRows = page.locator('.organism-list-row').filter({ hasText: 'Least crayfish' });
-            if (await leastCrayfishRows.count() !== 0) throw new Error('Least crayfish must remain outside the active Fresh Water catalogue until NEMBA section 65 permit or Notice 2 exemption evidence is recorded.');
-            console.log('PASS: Least crayfish remains withheld from active Fresh Water candidates pending NEMBA section 65 clearance.');
+            const crayfishTile = page.locator('.dashboard-tile').filter({ hasText: 'Crayfish' });
+            if (await crayfishTile.count() !== 0) throw new Error('An empty Crayfish subgroup should not be shown in the active directory.');
+            const activeCrustaceanRows = page.locator('.organism-list-row');
+            if (await activeCrustaceanRows.filter({ hasText: 'Least crayfish' }).count() !== 0) throw new Error('Least crayfish must remain outside the active aquarium catalogue.');
+            console.log('PASS: Empty Crayfish subgroup is hidden and Least crayfish remains outside the active catalogue.');
 
 
 
