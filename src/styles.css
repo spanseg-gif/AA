@@ -1461,3 +1461,87 @@ figure.fish-additional-photo-tile { cursor: default; }
   max-height:none;
   background:#f7faf9;
 }
+
+
+/* Catalogue-wide image framing: content photos must remain fully visible.
+   Decorative backgrounds and the brand mark keep their own intentional crops. */
+.species-visual-photo,
+.fish-preview-photo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f7faf9;
+}
+.species-visual-photo img,
+.fish-preview-photo img,
+.plant-catalogue-photo img,
+.candidate-research-photo img,
+.fish-photo-composite .fish-additional-photo-tile img {
+  object-fit: contain;
+  object-position: center;
+  background: #f7faf9;
+}
+.species-visual-photo img {
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  max-height: 220px;
+}
+.fish-preview-photo img {
+  width: 100%;
+  height: 100%;
+  max-height: 220px;
+}
+.plant-catalogue-photo img {
+  height: 190px;
+}
+.candidate-research-photo img {
+  max-height: 220px;
+}
+.fish-photo-composite .fish-additional-photo-tile img {
+  height: auto;
+  max-height: 320px;
+  min-height: 0;
+  flex: 1 1 auto;
+}
+
+/* Admin-managed compact thumbnails use the same frame as visitor thumbnails. */
+.fish-photo-manage-trigger.fish-photo-slot-compact-trigger {
+  box-sizing: border-box;
+  display: grid;
+  place-items: center;
+  flex: 0 0 136px;
+  width: 136px;
+  height: 108px;
+  min-height: 108px;
+  margin: 0;
+  padding: 5px;
+  overflow: hidden;
+  border: 1px solid #d5e4df;
+  border-radius: 12px;
+  background: #f7faf9;
+}
+.fish-photo-manage-trigger.fish-photo-slot-compact-trigger img {
+  display: block;
+  width: 126px;
+  height: 98px;
+  min-height: 0;
+  max-height: 98px;
+  object-fit: contain;
+  object-position: center;
+  background: #f7faf9;
+}
+@media (max-width: 420px) {
+  .fish-photo-manage-trigger.fish-photo-slot-compact-trigger {
+    flex-basis: 120px;
+    width: 120px;
+    height: 100px;
+    min-height: 100px;
+    padding: 4px;
+  }
+  .fish-photo-manage-trigger.fish-photo-slot-compact-trigger img {
+    width: 112px;
+    height: 92px;
+    max-height: 92px;
+  }
+}
