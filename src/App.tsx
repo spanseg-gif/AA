@@ -630,7 +630,6 @@ function App() {
     getHomeKeepingLegalSummary(record.southAfricaRegulatoryReview) !== 'No' &&
     primaryPlantWaterType(record) === plantWaterType
   ), [plantWaterType]);
-  const visiblePlantLegalReviewRecords = useMemo(() => PLANT_LEGAL_REVIEW_RECORDS.filter(record => primaryPlantWaterType(record) === plantWaterType), [plantWaterType]);
   const filteredCategories = useMemo(() => {
     if (!currentWaterType) return [];
     const mainCategoryFor = (item: typeof categories[number]) =>
