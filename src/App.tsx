@@ -104,14 +104,6 @@ function ProductPreviewCard({ product }: { product: AquariumProductPreview }) {
 }
 
 
-function displayOriginalResearch(value: string) {
-  return value
-    .replace(/\[([^\]]+)\]\((https?:\/\/[^)]+)\)/g, '$1')
-    .replace(/https?:\/\/[^\s)]+/g, '')
-    .replace(/\n{3,}/g, '\n\n')
-    .trim();
-}
-
 function CandidateSpeciesPhoto({ candidate }: { candidate: (typeof ACTIVE_CATALOGUE_RESEARCH_CANDIDATES)[number] }) {
   const [failed, setFailed] = useState(false);
   const hasImageDetails = Boolean(candidate.imageUrl && candidate.imageSourceUrl && candidate.imageCredit && candidate.imageLicense);
@@ -376,7 +368,7 @@ function CandidateResearchCard({ candidate, compact = false, onOpen }: { candida
       <CandidateSpeciesPhoto candidate={candidate} />
       <h3>{candidate.commonName}</h3>
       <p>{candidate.summary}</p>
-      <details className="fish-dossier-details"><summary>Research and identification</summary><p><strong>Scientific name:</strong> <em>{candidate.scientificName}</em></p><small><b>Important:</b> {candidate.caution}</small>
+      <details className="fish-dossier-details"><summary>Research and identification</summary><p><strong>Scientific name:</strong> <em>{candidate.scientificName}</em></p>{!/(south african|legal|permit|prohibited|possession|import|nemba)/i.test(candidate.caution || '') && <small><b>Important:</b> {candidate.caution}</small>}
       {candidate.profile && <section className="organism-requirements"><h4>Care and compatibility</h4><div className="organism-requirement-list">
         {[
           ['Identification', candidate.profile.identification], ['Origin', candidate.profile.origin], ['Natural habitat', candidate.profile.habitat],
@@ -385,7 +377,7 @@ function CandidateResearchCard({ candidate, compact = false, onOpen }: { candida
           ['Community suitability', candidate.profile.communitySuitability ? candidate.profile.communitySuitability.verdict + ': ' + candidate.profile.communitySuitability.reason : undefined],
           ['Breeding conditions', candidate.profile.reproduction?.breedingConditions], ['Eggs or young', candidate.profile.reproduction?.eggsOrYoung],
           ['Parental care', candidate.profile.reproduction?.parentalCare],
-        ].map(([label, value]) => <div className="organism-requirement-row" key={label}><strong>{label}</strong><span>{(label === 'Can I keep it in my aquarium?' ? value || '' : value || 'Not yet verified — no confirmed species-specific information recorded.')}</span></div>)}
+        ].map(([label, value]) => <div className="organism-requirement-row" key={label}><strong>{label}</strong><span>{(value || 'Not yet verified — no confirmed species-specific information recorded.')}</span></div>)}
       </div></section>}
       {(candidate.researchNotes?.length ?? 0) > 0 && <ul>{candidate.researchNotes?.filter(note => !/(south african|legal|permit|prohibited|possession|import requirement|nemba|reference|source:)/i.test(note)).map((note, index) => <li key={index}>{note}</li>)}</ul>}</details>
     </article>
