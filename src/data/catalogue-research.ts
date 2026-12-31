@@ -3264,7 +3264,7 @@ const MARINE_ANEMONE_RESEARCH_CANDIDATES_106: CatalogueResearchCandidate[] = [
       'Compatibility and breeding: It can host several clownfish species, but compatibility depends on the exact clownfish species and is not guaranteed. Keep it away from corals and vulnerable invertebrates because of its sting and possible movement. Species-specific captive breeding details remain incomplete.'
     ],
     reviewedOn: '2026-12-31', batch: 106,
-    imageUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Heteractis_crispa.jpg/960px-Heteractis_crispa.jpg',
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Heteractis_crispa.jpg/960px-Heteractis_crispa.jpg',
     imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Heteractis_crispa.jpg',
     imageCredit: 'DR WALLACE', imageLicense: 'CC BY-SA 2.0',
     imageStatus: 'cleared', imageMatchType: 'exact',
@@ -3307,7 +3307,7 @@ const MARINE_ANEMONE_RESEARCH_CANDIDATES_106: CatalogueResearchCandidate[] = [
       'Compatibility: It naturally hosts many clownfish species but has a powerful sting and can injure nearby corals and animals. LiveAquaria classifies it as expert-only; it is not recommended for a new marine keeper.'
     ],
     reviewedOn: '2026-12-31', batch: 106,
-    imageUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Heteractis_magnifica%2C_Amphiprion_nigripes.jpg/960px-Heteractis_magnifica%2C_Amphiprion_nigripes.jpg',
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Heteractis_magnifica%2C_Amphiprion_nigripes.jpg/960px-Heteractis_magnifica%2C_Amphiprion_nigripes.jpg',
     imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Heteractis_magnifica,_Amphiprion_nigripes.jpg',
     imageCredit: 'Neville Wootton', imageLicense: 'CC BY 2.0',
     imageStatus: 'cleared', imageMatchType: 'exact',
@@ -3330,7 +3330,7 @@ const MARINE_ANEMONE_RESEARCH_CANDIDATES_106: CatalogueResearchCandidate[] = [
       'Compatibility and breeding: It associates with some clownfish, including Saddleback and Clarkii clownfish, but its sting and predatory feeding still pose a risk to tankmates. Oregon Coast Aquarium records broadcast spawning.'
     ],
     reviewedOn: '2026-12-31', batch: 106,
-    imageUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Stichodactyla_haddoni_01_by_Line1.JPG/960px-Stichodactyla_haddoni_01_by_Line1.JPG',
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Stichodactyla_haddoni_01_by_Line1.JPG/960px-Stichodactyla_haddoni_01_by_Line1.JPG',
     imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Stichodactyla_haddoni_01_by_Line1.JPG',
     imageCredit: 'Liné1', imageLicense: 'CC BY-SA 3.0',
     imageStatus: 'cleared', imageMatchType: 'exact',
@@ -3353,7 +3353,7 @@ const MARINE_ANEMONE_RESEARCH_CANDIDATES_106: CatalogueResearchCandidate[] = [
       'Compatibility: It can host some clownfish and other symbionts, but the tank must be designed around its size and predatory risk. Keep it away from vulnerable fish and invertebrates.'
     ],
     reviewedOn: '2026-12-31', batch: 106,
-    imageUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Stichodactyla_gigantea%2C_Koh_Phangan.jpg/960px-Stichodactyla_gigantea%2C_Koh_Phangan.jpg',
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Stichodactyla_gigantea%2C_Koh_Phangan.jpg/960px-Stichodactyla_gigantea%2C_Koh_Phangan.jpg',
     imageSourceUrl: 'https://commons.wikimedia.org/wiki/File:Stichodactyla_gigantea,_Koh_Phangan.jpg',
     imageCredit: 'Chalokum Diving', imageLicense: 'CC BY 3.0',
     imageStatus: 'cleared', imageMatchType: 'exact',
