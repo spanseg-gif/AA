@@ -14,7 +14,7 @@ import {
   WATER_TYPE_CATEGORIES, type WaterType, FISH_PREVIEW_RECORDS,
   CATALOGUE_RESEARCH_CANDIDATES as BASE_CATALOGUE_RESEARCH_CANDIDATES,
   type AquariumProductPreview, type CanonicalCatalogueRecord, TREATMENT_GUIDES, FOOD_GUIDES, FEEDING_GUILDS,
-  LEARNING_SOURCES, getCatalogueRecords, AQUARIUM_CATALOG as BASE_AQUARIUM_CATALOG, FISH_CATALOGUE_RECORDS as BASE_FISH_CATALOGUE_RECORDS, PLANT_PREVIEW_RECORDS, PLANT_LEGAL_REVIEW_RECORDS,
+  LEARNING_SOURCES, CATALOGUE_COUNTS, getCatalogueRecords, AQUARIUM_CATALOG as BASE_AQUARIUM_CATALOG, FISH_CATALOGUE_RECORDS as BASE_FISH_CATALOGUE_RECORDS, PLANT_PREVIEW_RECORDS, PLANT_LEGAL_REVIEW_RECORDS,
 } from './data/aquarium-catalog';
 import MyAquarium from './components/MyAquarium';
 import CompatibilityAssessment from './components/CompatibilityAssessment';
@@ -846,9 +846,21 @@ function App() {
                   <div className="project-progress-banner">
                     <span className="candidate-status">PROJECT OWNER VIEW · DEVELOPMENT PREVIEW</span>
                     <h2>What still needs to be done</h2>
-                    <p>This is the working checklist for Aquarium Adventures. “Code complete” does not mean manually tested or ready for public release. Statuses are based on the GitHub project registers, not live automatic monitoring.</p>
-                    <div className="project-progress-meta"><span><strong>Last register review:</strong> 20 December 2026</span><span><strong>Batch 002 verified build/deploy:</strong> 93e6837</span></div>
+                    <p>This is the working checklist for Aquarium Adventures. Inventory totals below are calculated from the active canonical catalogue records. Research started includes partially filled profiles; it does not mean the profile is complete.</p>
+                    <div className="project-progress-meta"><span><strong>Last reconciliation:</strong> 31 December 2026</span><span><strong>Authoritative inventory:</strong> GitHub main · spanseg-gif/AA</span></div>
                   </div>
+                  <section className="catalogue-progress-snapshot">
+                    <div className="progress-group-heading"><h3>Live catalogue totals</h3><span>Calculated from canonical records</span></div>
+                    <div className="catalogue-progress-grid">
+                      <article className="catalogue-progress-tile"><strong>{CATALOGUE_COUNTS.fishListings}</strong><span>unique fish loaded</span></article>
+                      <article className="catalogue-progress-tile"><strong>{CATALOGUE_COUNTS.fishResearchStarted}</strong><span>with some research information</span></article>
+                      <article className="catalogue-progress-tile"><strong>{CATALOGUE_COUNTS.fishResearchOutstanding}</strong><span>no research content yet</span></article>
+                      <article className="catalogue-progress-tile"><strong>{CATALOGUE_COUNTS.completedProfiles}</strong><span>fully completed profiles</span></article>
+                    </div>
+                    <p>Partially filled profiles are counted as research started, not outstanding. A profile is outstanding here only when its research fields and applied notes contain no substantive information.</p>
+                    <div className="catalogue-water-counts"><span>Freshwater: <strong>{CATALOGUE_COUNTS.fishFreshwater}</strong></span><span>Brackish: <strong>{CATALOGUE_COUNTS.fishBrackish}</strong></span><span>Marine: <strong>{CATALOGUE_COUNTS.fishMarine}</strong></span><span>Unassigned: <strong>{CATALOGUE_COUNTS.fishWaterTypeUnassigned}</strong></span></div>
+                    <small>Water-type counts can overlap for species with more than one evidenced habitat; they are not added together to calculate unique fish.</small>
+                  </section>
                   <div className="project-progress-legend">
                     <span><i className="progress-dot progress-high"/> High priority</span>
                     <span><i className="progress-dot progress-medium"/> Medium priority</span>
