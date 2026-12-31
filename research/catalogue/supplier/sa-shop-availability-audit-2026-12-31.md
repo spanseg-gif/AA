@@ -54,3 +54,11 @@ A shop listing does not by itself prove correct identification, captive-bred ori
 
 - **Baby Fins — Malaysian Trumpet Snail (*Melanoides tuberculata*):** exact scientific name shown; the listing displayed 290 in stock and identified the seller as a hobbyist breeder. Collection only. This is a dated listing, not a guarantee of future stock or proof of broodstock origin.
 - **Art's Fish Room — Malaysian Trumpet Snail:** trade-name listing only; no scientific name shown, so do not use it as independent species-level confirmation.
+
+
+## White Wizard Snail (*Filopaludina martensi*) — 31 December 2026
+
+- **FishHub SA:** listed as in stock at Coastal Pets South Africa; HeldeReef was sold out at the time of the comparison. The species profile identifies *Filopaludina martensi*.
+- **Fin-Credible Fish:** listed White Wizard Snail under the exact name *Filopaludina martensi* among available in-store livestock.
+- **HeldeReef Aquatics:** species-specific product page exists but showed out of stock.
+- These are dated availability signals; supplier stock changes and is not legal permission or proof of subspecies.
