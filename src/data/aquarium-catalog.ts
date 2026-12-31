@@ -79,6 +79,7 @@ export interface CanonicalCatalogueRecord {
   imageLicense?: string;
   imageStatus?: string;
   imageMatchType?: 'exact' | 'lookalike';
+  imageNotes?: string;
   waterTypeAssignmentPending?: boolean;
   evidenceUrl?: string;
   status: CatalogueReviewStatus;
@@ -89,7 +90,7 @@ export interface CanonicalCatalogueRecord {
 
 const slug = (value: string) => value.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
 const sameLabel = (left: string, right: string) => slug(left) === slug(right);
-function resolveOrganismPath(category: string, rawSubcategory: string, waterTypes: string[] = []) {
+function resolveOrganismPath(category: string, rawSubcategory: string, waterTypes: string[] = [], primaryWaterType?: string) {
   const categoryAliases: Record<string, string[]> = {
     'Fish': ['fish'],
     'Crustaceans': ['crustaceans', 'shrimp-crustaceans'],
@@ -105,9 +106,14 @@ function resolveOrganismPath(category: string, rawSubcategory: string, waterType
   const aliases = categoryAliases[category] || [slug(category)];
   const subcategory = category === 'Fish' && sameLabel(rawSubcategory, 'Corydoras') ? 'Corydoras & Aspidoras' : rawSubcategory;
   const allWaterTypes = Object.keys(WATER_TYPE_CATEGORIES) as (keyof typeof WATER_TYPE_CATEGORIES)[];
-  const preferredWaterTypes = waterTypes.length
-    ? waterTypes.filter((value): value is keyof typeof WATER_TYPE_CATEGORIES => value in WATER_TYPE_CATEGORIES)
-    : allWaterTypes;
+  const waterTypePriority = ['Freshwater', 'Brackish', 'Marine'] as (keyof typeof WATER_TYPE_CATEGORIES)[];
+  const validPrimaryWaterType = primaryWaterType && primaryWaterType in WATER_TYPE_CATEGORIES
+    ? [primaryWaterType as keyof typeof WATER_TYPE_CATEGORIES]
+    : [];
+  const preferredWaterTypes = validPrimaryWaterType.length
+    ? [...validPrimaryWaterType, ...waterTypePriority.filter(value => waterTypes.includes(value) && !validPrimaryWaterType.includes(value))]
+    : waterTypePriority.filter(value => waterTypes.includes(value));
+
   const taxonomies = [...preferredWaterTypes, ...allWaterTypes]
     .filter((value, index, values) => values.indexOf(value) === index)
     .flatMap(waterType => WATER_TYPE_CATEGORIES[waterType]);
@@ -212,11 +218,12 @@ const aquariumScopeExcludedResearchIds = new Set([
 const researchRecords: CanonicalCatalogueRecord[] = mergeResearchCandidatesByIdentity(SOURCE_RESEARCH_CANDIDATES)
   .filter(record => !existingSpeciesIds.has(record.id) && !aquariumScopeExcludedResearchIds.has(record.id))
   .map(record => {
-    const placement = resolveOrganismPath(record.category, record.subcategory, record.waterTypes || []);
+    const primaryWaterType = record.primaryWaterType || ['Freshwater', 'Brackish', 'Marine'].find(waterType => record.waterTypes?.includes(waterType));
+    const placement = resolveOrganismPath(record.category, record.subcategory, record.waterTypes || [], primaryWaterType);
     const candidate = (researchImageCandidates as Record<string, {
       imageUrl?: string; imageSourceUrl?: string; imageCredit?: string; imageLicense?: string;
       imageStatus?: string; imageReviewedAt?: string; imageIdentityStatus?: string;
-      imageIdentityConfirmedAt?: string; imageNotes?: string;
+      imageIdentityConfirmedAt?: string; imageMatchType?: 'exact' | 'lookalike'; imageNotes?: string;
     }>)[record.id];
     // Apply a researched candidate image only where the canonical record has no image.
     // Keep the image source, attribution, licence and review metadata alongside the record.
@@ -238,6 +245,7 @@ const researchRecords: CanonicalCatalogueRecord[] = mergeResearchCandidatesByIde
       scientificName: resolvedRecord.scientificName,
       aliases: resolvedRecord.aliases || [],
       waterTypes: resolvedRecord.waterTypes || [],
+      primaryWaterType,
       waterTypeAssignmentPending: resolvedRecord.category === 'Fish' && !(resolvedRecord.waterTypes?.length),
       summary: resolvedRecord.summary || '',
       imageUrl: resolvedRecord.imageUrl,
@@ -245,6 +253,8 @@ const researchRecords: CanonicalCatalogueRecord[] = mergeResearchCandidatesByIde
       imageCredit: resolvedRecord.imageCredit,
       imageLicense: resolvedRecord.imageLicense,
       imageStatus: resolvedRecord.imageStatus,
+      imageMatchType: resolvedRecord.imageMatchType,
+      imageNotes: resolvedRecord.imageNotes,
       evidenceUrl: resolvedRecord.sourceUrl,
       status: 'research-candidate',
       sourceRecord: resolvedRecord,
