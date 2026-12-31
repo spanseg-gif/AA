@@ -2093,3 +2093,23 @@ One small marine dove snail was screened before insertion: Dotted Dove Shell, *E
 - **Continuing legal hold:** MLRA Regulation 55(1) applies a permit requirement to keeping/possessing marine invertebrate fish. Home keeping remains **NOT CHECKED YET** pending written DFFE clarification for imported, retail-sourced and captive-bred aquarium specimens. Import, collection, domestic trade, provincial movement and municipal rules remain separate.
 
 The schedule comparison is a narrow pre-add screen, not blanket legal clearance. The species was retained as a research-only candidate, not an approval to keep it.
+
+
+---
+
+## Freshwater snail research screens — 31 December 2026
+
+The following additional freshwater snail candidates were screened before insertion into the Aquarium Adventures research catalogue:
+
+- *Neritina pulligera*
+- *Vittina natalensis* (former combination *Neritina natalensis*)
+- *Pomacea diffusa*
+- *Melanoides tuberculata* (trade spelling variant *Melanoides tuberculatus*)
+
+No exact match for these candidates was identified in NEMBA 2020 List 9. No exact species or applicable higher-taxon match was identified in the CITES Appendices valid from 5 March 2026 or the official CITES Checklist. These checks do not create blanket permission to keep, import, move or sell the animals; provincial rules and lawful source requirements remain separate.
+
+**Do not confuse *Melanoides tuberculata* with Quilted Melania, *Tarebia granifera*.** *Tarebia granifera* is a separate species listed in NEMBA List 9 and remains excluded from the active aquarium catalogue.
+
+For *Pomacea diffusa*, South African freshwater research warns of potential invasion risk at the *Pomacea* genus level, while a 2025 species-specific ecological risk screen reports *P. diffusa* as introduced but not invasive in South Africa. Retain the containment warning and never release snails, eggs or aquarium water into natural waters.
+
+The app retains province-specific caution text. Home keeping is not represented as universally permitted; collection, import, movement, buying, selling and release remain separate legal questions.
