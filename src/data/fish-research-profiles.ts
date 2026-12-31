@@ -1133,7 +1133,7 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
     southAfricaLegal: '',
     unresolved: ['Verify current South African home-keeping, import, provincial movement and sale requirements from official sources.', 'Find a reliable species-specific aquarium minimum and water hardness range.', 'Confirm current South African captive-bred availability separately from wild-origin stock and legal permission.', 'Find a reliable lifespan range and detailed breeding/fry schedule.', 'Check the accepted taxonomic placement against the original 2011 description and current Catalog of Fishes.'],
     sources: [
-      {label:'Arbour & López-Fernández (2011) — Guianacara dacrya, original species description',url:'https://www.scielo.br/j/ni/a/'},
+      {label:'Arbour & López-Fernández (2011) — Guianacara dacrya, original species description',url:'https://www.scielo.br/j/ni/a/5ZtfT4MzYq6MMDGBx47yqTj/?format=html&lang=en'},
       {label:'FishBase — Guianacara dacrya',url:'https://www.fishbase.org/summary/Guianacara-dacrya'},
       {label:'Aquarium Glaser — Guianacara dacrya',url:'https://www.aquariumglaser.de/en/25-perchlike-fishes/guianacara-dacrya-3/'},
       {label:'Practical Fishkeeping — New species of Guianacara cichlid described',url:'https://www.practicalfishkeeping.co.uk/fishkeeping-news/new-species-of-guianacara-cichlid-described/'}
