@@ -619,9 +619,18 @@ function App() {
     setSearch('');
     setMenuOpen(false);
   };
-  const plantWaterType = currentWaterType === 'Brackish' ? 'Brackish' : 'Freshwater';
-  const visiblePlantPreviewRecords = useMemo(() => PLANT_PREVIEW_RECORDS.filter(record => !PLANT_LEGAL_REVIEW_RECORDS.some(flagged => flagged.id === record.id) && getHomeKeepingLegalSummary(record.southAfricaRegulatoryReview) !== 'No' && record.waterTypes.includes(plantWaterType)), [plantWaterType]);
-  const visiblePlantLegalReviewRecords = useMemo(() => PLANT_LEGAL_REVIEW_RECORDS.filter(record => record.waterTypes.includes(plantWaterType)), [plantWaterType]);
+  const plantWaterType = currentWaterType || 'Freshwater';
+  const primaryPlantWaterType = (record: typeof PLANT_PREVIEW_RECORDS[number]) =>
+    record.waterTypes.includes('Freshwater') ? 'Freshwater'
+      : record.waterTypes.includes('Brackish') ? 'Brackish'
+        : record.waterTypes.includes('Marine') ? 'Marine'
+          : null;
+  const visiblePlantPreviewRecords = useMemo(() => PLANT_PREVIEW_RECORDS.filter(record =>
+    !PLANT_LEGAL_REVIEW_RECORDS.some(flagged => flagged.id === record.id) &&
+    getHomeKeepingLegalSummary(record.southAfricaRegulatoryReview) !== 'No' &&
+    primaryPlantWaterType(record) === plantWaterType
+  ), [plantWaterType]);
+  const visiblePlantLegalReviewRecords = useMemo(() => PLANT_LEGAL_REVIEW_RECORDS.filter(record => primaryPlantWaterType(record) === plantWaterType), [plantWaterType]);
   const filteredCategories = useMemo(() => {
     if (!currentWaterType) return [];
     const mainCategoryFor = (item: typeof categories[number]) =>
@@ -635,7 +644,7 @@ function App() {
         : item.label;
     return categories.filter(item => {
       if (!item.label.toLowerCase().includes(search.toLowerCase())) return false;
-      if (item.id === 'plants') return visiblePlantPreviewRecords.length > 0;
+      if (item.id === 'plants' || item.id === 'plants-algae') return visiblePlantPreviewRecords.length > 0;
       const mainCategory = mainCategoryFor(item);
       const records = item.id === 'fish' ? FISH_CATALOGUE_RECORDS : AQUARIUM_CATALOG;
       return records.some(record =>
@@ -666,7 +675,8 @@ function App() {
                   : null;
     const normaliseGroupLabel = (value: string) => value.trim().toLocaleLowerCase().replace(/[’']/g, "'");
     const nestedLabels = new Set(Object.values(currentCategory.nestedSubcategories || {}).flat().map(normaliseGroupLabel));
-    const directoryRecords = currentCategory.id === 'plants'
+    const isPlantCategory = currentCategory.id === 'plants' || currentCategory.id === 'plants-algae';
+    const directoryRecords = isPlantCategory
       ? []
       : (currentCategory.id === 'fish' ? FISH_CATALOGUE_RECORDS : AQUARIUM_CATALOG).filter(record =>
           record.domain === 'Organisms' &&
@@ -679,17 +689,17 @@ function App() {
       .filter(record => !record.parentSubcategoryId)
       .map(record => record.subcategory)
       .filter(item => !nestedLabels.has(normaliseGroupLabel(item)));
-    const labels = currentCategory.id === 'plants'
+    const labels = isPlantCategory
       ? [...new Set([...currentCategory.subcategories, ...visiblePlantPreviewRecords.map(record => record.subcategory)])]
       : [...new Set([...currentCategory.subcategories, ...discoveredGroups])];
-    const populatedGroups = currentCategory.id === 'plants'
+    const populatedGroups = isPlantCategory
       ? new Set(visiblePlantPreviewRecords.map(record => normaliseGroupLabel(record.subcategory)))
       : new Set(directoryRecords.flatMap(record => [record.subcategory, record.parentSubcategory || '']).map(normaliseGroupLabel));
     return labels.filter(item =>
       populatedGroups.has(normaliseGroupLabel(item)) &&
       item.toLowerCase().includes(directorySearch.toLowerCase())
     );
-  }, [currentCategory, currentWaterType, directorySearch, visiblePlantPreviewRecords, visiblePlantLegalReviewRecords]);
+  }, [currentCategory, currentWaterType, directorySearch, visiblePlantPreviewRecords]);
   const nestedGroups = selectedSubcategory ? currentCategory?.nestedSubcategories?.[selectedSubcategory] ?? [] : [];
   const filteredNestedGroups = useMemo(() => {
     if (!currentCategory) return [];
@@ -896,7 +906,7 @@ function App() {
                   <section className="progress-group">
                     <div className="progress-group-heading"><h3>2. Catalogue visibility and coverage</h3><span>High priority</span></div>
                     <article className="progress-task"><div><strong>Category structure and directory allocation</strong><span className="progress-status open-status">In progress</span></div><p>Records now resolve against their own Freshwater, Brackish or Marine taxonomy. Empty top-level categories and empty subgroups are hidden, catfish are nested under Catfish with Corydoras and Plecos as distinct subgroups, and each fish has one primary browse location. The mobile Home control and water-type breadcrumb have separate layout rows.</p><small>Next: complete manual species-by-species allocation checks and phone/desktop retesting.</small></article>
-                  <article className="progress-task"><div><strong>Plants and water-type placement</strong><span className="progress-status open-status">In progress</span></div><p>African Onion Plant is present with partial care research and an attributed Commons image. It is now listed under Freshwater, with mild-brackish tolerance noted separately; plant directory rows now display available thumbnails. Marine algae and seagrass coverage still needs research and images.</p><small>Next: continue species-by-species plant research and image verification across Freshwater, Brackish and Marine.</small></article>
+                  <article className="progress-task"><div><strong>Plants and water-type placement</strong><span className="progress-status open-status">In progress</span></div><p>The current catalogue contains 40 Freshwater plant records, all 40 with image URLs and verified reuse information; plant directory rows now display their thumbnails. African Onion Plant has partial care research and remains under Freshwater, with mild-brackish tolerance noted separately. Marine algae and seagrass have no active plant records yet.</p><small>Next: continue species-by-species plant research and image verification across Freshwater, Brackish and Marine.</small></article>
                     <article className="progress-task"><div><strong>Snails and molluscs</strong><span className="progress-status open-status">In progress</span></div><p>Freshwater, Brackish and Marine molluscs now resolve against their own water-type taxonomies. Mystery and apple snails, rabbit snails, ramshorn snails, Malaysian trumpet snails and nerite-type snails have distinct groups. Crown, Military Helmet and Zebra Nerites have separate breeding notes; adult freshwater placement is retained.</p><small>Next: verify remaining snail records one by one, check empty groups and finish the missing image coverage.</small></article>
                     <article className="progress-task"><div><strong>Crustaceans, marine life and other organisms</strong><span className="progress-status open-status">Not complete</span></div><p>Freshwater shrimp are now assigned to Neocaridina, Caridina, Amano, Ghost/Glass, Filter-feeding and Other groups, with Sulawesi Caridina nested correctly. Six Commons images have been added (five exact matches and one labelled lookalike); 64 of the 70 crustacean research records still need image work. Empty groups are hidden. The three clownfish are assigned to Marine Water → Fish → Clownfish. Seven marine anemone candidates now populate the Anemones group; six have exact reusable Commons images and the Long-tentacle Anemone still needs an exact image. Corals still need species research.</p><small>Next: add and research coral species, then continue species-specific crustacean images and care profiles.</small></article>
                   </section>
@@ -951,7 +961,7 @@ function App() {
                       <div className="group-dashboard">
                         {filteredSubcategories.map((item, index) => (
                           <button className="dashboard-tile" key={item} onClick={() => { setSelectedSubcategory(item); setSelectedGroup(null); setSelectedResearchCandidate(null); setDirectorySearch(''); }}>
-                            <span className="dashboard-number">{String(index + 1).padStart(2, '0')}</span><span><strong>{item}</strong><small>{currentCategory.id === 'fish' ? fishDirectoryCountLabel(FISH_CATALOGUE_RECORDS.filter(record => (record.subcategory === item || record.parentSubcategory === item) && isCatalogueRecordVisibleInWaterType(record, currentWaterType))) : currentCategory.id === 'plants' ? `${visiblePlantPreviewRecords.filter(record => record.subcategory === item).length} plants` : (currentCategory.id === 'snails-molluscs' || currentCategory.id === 'molluscs' || currentCategory.id === 'crustaceans' || currentCategory.id === 'shrimp-crustaceans' || currentCategory.id === 'shrimp' || currentCategory.id === 'corals' || currentCategory.id === 'anemones' || currentCategory.id === 'plants-algae' || currentCategory.id === 'invertebrates') ? `${ACTIVE_CATALOGUE_RESEARCH_CANDIDATES.filter(record => record.category === activeResearchCandidateCategory && record.subcategory === item).length} research candidates` : 'Open this group'}</small></span><ChevronRight size={17} />
+                            <span className="dashboard-number">{String(index + 1).padStart(2, '0')}</span><span><strong>{item}</strong><small>{currentCategory.id === 'fish' ? fishDirectoryCountLabel(FISH_CATALOGUE_RECORDS.filter(record => (record.subcategory === item || record.parentSubcategory === item) && isCatalogueRecordVisibleInWaterType(record, currentWaterType))) : (currentCategory.id === 'plants' || currentCategory.id === 'plants-algae') ? `${visiblePlantPreviewRecords.filter(record => record.subcategory === item).length} plants` : (currentCategory.id === 'snails-molluscs' || currentCategory.id === 'molluscs' || currentCategory.id === 'crustaceans' || currentCategory.id === 'shrimp-crustaceans' || currentCategory.id === 'shrimp' || currentCategory.id === 'corals' || currentCategory.id === 'anemones' || currentCategory.id === 'plants-algae' || currentCategory.id === 'invertebrates') ? `${ACTIVE_CATALOGUE_RESEARCH_CANDIDATES.filter(record => record.category === activeResearchCandidateCategory && record.subcategory === item).length} research candidates` : 'Open this group'}</small></span><ChevronRight size={17} />
                           </button>
                         ))}
                       </div>
@@ -1001,7 +1011,7 @@ function App() {
                           </div>
                           {ACTIVE_CATALOGUE_RESEARCH_CANDIDATES.filter(candidate => getHomeKeepingLegalSummary(candidate.profile?.southAfricaStatus) !== 'No' && candidate.category === activeResearchCandidateCategory && candidate.subcategory === activeDirectoryGroup && (candidate.waterTypes?.includes(currentWaterType as WaterType) === true)).length === 0 && <div className="directory-next-level"><h3>No entries assigned to this group yet</h3><p>Other candidates remain under their researched subcategories.</p></div>}
                         </section>
-                      ) : currentCategory.id === 'plants' ? (
+                      ) : (currentCategory.id === 'plants' || currentCategory.id === 'plants-algae') ? (
                          <div className="candidate-research-section">
                            <div className="fish-directory-heading"><div><h3>{selectedOrganism ? visiblePlantPreviewRecords.find(plant => plant.id === selectedOrganism.id)?.commonName || "Plant profile" : activeDirectoryGroup}</h3><p>{selectedOrganism ? "Individual plant research profile and recorded care requirements." : "Plant research entries may be incomplete and are not automatically care recommendations."}</p></div>{!selectedOrganism && <span>{visiblePlantPreviewRecords.filter(plant => plant.subcategory === activeDirectoryGroup).length} plants</span>}</div>
                            <div className="candidate-research-grid">
