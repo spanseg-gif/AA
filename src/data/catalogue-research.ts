@@ -5,6 +5,7 @@ import { FRESHWATER_FISH_RESEARCH_CANDIDATES_91 } from './freshwater-fish-resear
 import { FRESHWATER_FISH_RESEARCH_CANDIDATES_92 } from './freshwater-fish-research-candidates-92';
 import { FRESHWATER_FISH_RESEARCH_CANDIDATES_93 } from './freshwater-fish-research-candidates-93';
 import { FRESHWATER_FISH_RESEARCH_CANDIDATES_95 } from './freshwater-fish-research-candidates-95';
+import { FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_97 } from './freshwater-shrimp-research-candidates-97';
 import { CATALOGUE_DETAILED_PROFILES } from './catalogue-profiles';
 import batch001Markdown from '../../research/catalogue/master-intake/batch-001-organism-information.md?raw';
 import batch002Markdown from '../../research/catalogue/master-intake/batch-002-organism-information.md?raw';
@@ -3984,4 +3985,4 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATAL
     return { ...candidate, caution: [existingCaution, citesInvertebrateNote, limpopoNote, freeStateNote, ekurhuleniMunicipalNote, easternWesternCapeInvertebrateNote, kwaZuluNatalInvertebrateNote, mpumalangaInvertebrateNote, gautengNorthWestInvertebrateNote, northernCapeInvertebrateNote, marineInvertebratePermitNote].filter(Boolean).join(' ') };
   }
   return candidate;
-}).filter(candidate => candidate.id !== 'cambarellus-diminutus').concat(FRESHWATER_FISH_RESEARCH_CANDIDATES_84, FRESHWATER_FISH_RESEARCH_CANDIDATES_90, FRESHWATER_FISH_RESEARCH_CANDIDATES_91, FRESHWATER_FISH_RESEARCH_CANDIDATES_92, FRESHWATER_FISH_RESEARCH_CANDIDATES_93, FRESHWATER_FISH_RESEARCH_CANDIDATES_95, ...MARINE_MOLLUSC_RESEARCH_CANDIDATES_94) as CatalogueResearchCandidate[];
+}).filter(candidate => candidate.id !== 'cambarellus-diminutus').concat(FRESHWATER_FISH_RESEARCH_CANDIDATES_84, FRESHWATER_FISH_RESEARCH_CANDIDATES_90, FRESHWATER_FISH_RESEARCH_CANDIDATES_91, FRESHWATER_FISH_RESEARCH_CANDIDATES_92, FRESHWATER_FISH_RESEARCH_CANDIDATES_93, FRESHWATER_FISH_RESEARCH_CANDIDATES_95, FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_97, ...MARINE_MOLLUSC_RESEARCH_CANDIDATES_94) as CatalogueResearchCandidate[];
