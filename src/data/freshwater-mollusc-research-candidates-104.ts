@@ -24,7 +24,8 @@ export const FRESHWATER_MOLLUSC_RESEARCH_CANDIDATES_104: CatalogueResearchCandid
       'https://www.wazeersaquariums.co.za/tropical/crustaceans-snails-shrimp',
       'https://www.marinespecies.org/aphia.php?p=taxlist&tName=Clea+helena',
       'https://pubmed.ncbi.nlm.nih.gov/28828249/',
-      'https://keys.lucidcentral.org/keys/v3/freshwater_molluscs/key/australian_freshwater_molluscs/Media/Html/entities/anentome_helena.htm'
+      'https://keys.lucidcentral.org/keys/v3/freshwater_molluscs/key/australian_freshwater_molluscs/Media/Html/entities/anentome_helena.htm',
+      'https://www.fishi-pedia.com/molluscs/clea-helena'
     ],
     researchNotes: [
       'South African trade evidence: Art’s Fish Room lists Assassin Snails with the name Clea helena; Wazeers Aquariums lists Assassin Snails in its crustaceans and shrimp category. These are evidence of local aquarium-trade relevance, not proof of current stock.',
@@ -52,7 +53,8 @@ export const FRESHWATER_MOLLUSC_RESEARCH_CANDIDATES_104: CatalogueResearchCandid
       'https://www.wazeersaquariums.co.za/tropical/crustaceans-snails-shrimp',
       'https://aqualibs.com/aquarium-snails/orange-rock-snail-orange-tylomelania/',
       'https://www.aqua-imports.com/product/orange-rabbit-snail/',
-      'https://www.blackwaterbotanicalaquariums.co.uk/knowledge/rabbit-snail-tylomelania-gemmifera-habitat-and-care/'
+      'https://www.blackwaterbotanicalaquariums.co.uk/knowledge/rabbit-snail-tylomelania-gemmifera-habitat-and-care/',
+      'https://www.fishi-pedia.com/molluscs/tylomelania-patriarchalis'
     ],
     researchNotes: [
       'South African trade evidence: Wazeers Aquariums lists “Orange Volcano Rabbit Snail” and labels it Sulawesi. This establishes a local trade lead, not a verified species or current stock status.',
