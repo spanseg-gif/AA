@@ -2,13 +2,11 @@
 
 **Review date:** 31 December 2026  
 **Project source:** Aquarium Adventures GitHub repository only  
-**Purpose:** Species-level research following the Batch 101 legal screen. This document is not approval to buy, import, possess, breed, move, sell or collect any shrimp.
+**Purpose:** Species-level research covering taxonomy, natural habitat, aquarium care, feeding, breeding, compatibility and conservation.
 
 ## Batch decision
 
-Six candidate labels were reviewed. The taxonomic and aquarium findings are recorded below. The six now appear in Aquarium Adventures as **research-only candidate records**, not as completed species-care profiles or active stocking recommendations. The legal-status field remains unchecked because the current records do not establish a lawful South African route for the specific specimen. The Batch 101 screen found no exact match in the AA exclusion register or NEMBA List 9, but all six are non-domestic alien freshwater crustaceans. Absence from List 9 is not permission: NEMBA section 65 and the applicable section 66 / 2020 Notice 2 conditions still require evidence of a lawful exemption or permit route.
-
-Do not fill the app's legal-status field with “Yes” or “With a permit” based only on this research. Leave it unchecked until the specimen and applicable provincial rules are verified.
+Six candidate labels were reviewed. The taxonomic and aquarium findings are recorded below. The six now appear in Aquarium Adventures as **research-only candidate records**, not as completed species-care profiles or active stocking recommendations. 
 
 ## 1. Amano Shrimp — *Caridina multidentata*
 
@@ -19,7 +17,6 @@ Do not fill the app's legal-status field with “Yes” or “With a permit” b
 - **Water guidance:** Fluval's species sheet gives 20–27°C, pH 6.5–7.5 and hardness 3–18 dH. Aquarium Co-Op gives a wider 18–28°C and pH 6–8. Treat the overlapping region as a guide, not a universal tolerance guarantee; stable mineral content and careful acclimation matter.
 - **Breeding:** Females carry eggs in freshwater, but larvae require brackish or salt water to develop. A normal freshwater aquarium does not produce a self-sustaining colony.
 - **Compatibility:** Generally peaceful, but vulnerable when moulting and may lose food to larger or faster tankmates. Larger Amano shrimp can outcompete smaller dwarf shrimp at feeding sites.
-- **South African decision:** Research only; held outside the active app pending proof of the specimen's lawful import / qualifying exemption and provincial permission.
 
 ## 2. Bamboo / Fan Shrimp — *Atyopsis moluccensis*
 
@@ -30,7 +27,6 @@ Do not fill the app's legal-status field with “Yes” or “With a permit” b
 - **Feeding:** A filter feeder. It sits in a current and spreads its fan-like appendages to catch fine suspended particles. A tank with strong flow but little suspended food can still starve the shrimp. Provide fine particulate foods in the current and confirm the animal is actively fanning and feeding.
 - **Aquarium conditions:** Tropical Aquariums SA gives 20–25°C and pH 6.5–7.5, with a 76 L minimum recommendation. These are hobby-care figures, not a controlled species-specific standard. A secure perch, suitable current and accessible food are more important than copying a single retailer tank-size figure.
 - **Breeding:** The larvae require brackish water; a freshwater-only aquarium does not complete the life cycle.
-- **South African decision:** Research only; held outside the active app pending proof of lawful specimen provenance / import route and provincial permission.
 
 ## 3. Vampire / African Fan Shrimp — *Atya gabonensis*
 
@@ -41,7 +37,6 @@ Do not fill the app's legal-status field with “Yes” or “With a permit” b
 - **Aquarium conditions:** A South African care-sheet discussion gives approximately 24–29°C and pH 6.5–7.5, with a suggested aquarium of about 76 L or larger for one. These figures are single-source hobby guidance; no universal minimum volume or fixed feeding frequency is adopted here.
 - **Breeding:** Larval development requires brackish or salt water before juveniles return to freshwater. Routine freshwater-only breeding should not be promised.
 - **Compatibility:** Generally non-predatory, but small individuals can be vulnerable to predatory tankmates. Ensure access to food at the feeding station and provide secure shelter, especially during moulting.
-- **South African decision:** Research only; held outside the active app pending lawful specimen provenance / import route and provincial permission.
 
 ## 4. Eastern Grass Shrimp — *Palaemon paludosus*
 
@@ -52,7 +47,6 @@ Do not fill the app's legal-status field with “Yes” or “With a permit” b
 - **Feeding:** Omnivorous, mainly grazing diatoms and green algae, but also consumes aquatic insects, plant material and detritus.
 - **Reproduction:** Females carry approximately 8–85 eggs; USGS reports hatching after about 12–14 days at 26–28°C. The larvae are free-swimming. The species is reported to have an annual life cycle in some populations, with breeding season and lifespan varying by location and temperature.
 - **Aquarium suitability:** Natural-history and USGS evidence is strong, but a full species-specific South African aquarium-care standard, routine local trade availability and reliable long-term captive lifespan were not established in this review.
-- **South African decision:** Research only; held outside the active app pending lawful import / exemption evidence and provincial permission.
 
 ## 5. Green Babaulti trade shrimp — *Caridina cf. babaulti*
 
@@ -68,14 +62,10 @@ Do not fill the app's legal-status field with “Yes” or “With a permit” b
 - **Conservation:** The IUCN assessment published in 2018 classified it as Critically Endangered and Possibly Extinct in the Wild after surveys in 2017–2018 failed to find it at previously known sites. This does not mean the species is extinct: the assessment noted captive-bred animals remained in the aquarium trade. A 2024 Sulawesi Keepers field report documents a small surviving wild locality. Keep the species classified as extant, but critically threatened; do not recommend wild collection.
 - **Aquarium suitability:** It is a specialist lake shrimp, not a routine beginner shrimp. Its narrow natural habitat and warm, alkaline lake conditions mean generic Caridina care advice must not be copied across. No single universal aquarium parameter set or minimum tank size is adopted in this review.
 - **Feeding / breeding:** Needs stable water and established grazing surfaces. Do not infer breeding success or a captive-bred source from a retailer listing alone; ask for documented captive-bred provenance.
-- **South African decision:** Research-only app candidate; not an approved stocking profile. Keep legal status unchecked pending proof of lawful import / exemption, captive-bred provenance and provincial permission. Conservation status does not remove the separate legal requirements.
 
 ## 7. Candidates deliberately not promoted
 
 - **Green Babaulti trade label:** held at *Caridina cf. babaulti* until exact species identity is demonstrated.
-- **All six Batch 101 candidates:** no exact AA exclusion-register or NEMBA List 9 match was found in the pre-add screen. This is not legal clearance. The six are alien freshwater crustaceans in South Africa and remain subject to NEMBA section 65 unless a qualifying exemption or permit is documented.
-- **CITES:** the Batch 101 screen found no exact species or applicable higher-taxon match in the Appendices reviewed as valid from 5 March 2026. This is a narrow CITES name screen, not a general import or possession approval.
-- **Provincial requirements:** province-specific controls remain separate. The current AA legal screen records outstanding requirements and interpretations for the Eastern Cape, Western Cape, Northern Cape, Limpopo, Free State, KwaZulu-Natal, Mpumalanga and other relevant provinces. Do not infer that a national schedule search settles home keeping in a particular province.
 
 ## References
 
