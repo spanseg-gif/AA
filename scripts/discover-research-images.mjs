@@ -114,7 +114,8 @@ function parseCandidate(object) {
 
 async function fetchJson(url, attempt = 0) {
   const response = await fetch(url, {
-    headers: { 'User-Agent': 'AquariumAdventures/1.0 (catalogue image discovery; contact via GitHub repository)' }
+    headers: { 'User-Agent': 'AquariumAdventures/1.0 (catalogue image discovery; contact via GitHub repository)' },
+    signal: AbortSignal.timeout(20000)
   });
   if (response.status === 429 || response.status >= 500) {
     if (attempt >= 5) throw new Error('iNaturalist API returned ' + response.status);
@@ -164,15 +165,16 @@ async function findCommonsCandidate(record) {
     .map(value => String(value || '').replace(/\s*\([^)]*\)\s*/g, ' ').replace(/\s+/g, ' ').trim())
     .filter(value => value.length >= 6 && !/\b(sp|spp|unresolved|provisional)\b/i.test(value));
   const queries = [...new Set(terms)].slice(0, 5);
+  const searchExpression = queries.map(term => '"' + term.replace(/"/g, '') + '"').join(' OR ');
   const seen = new Set();
   const ranked = [];
-  for (const term of queries) {
+  if (searchExpression) {
     const url = new URL('https://commons.wikimedia.org/w/api.php');
     url.searchParams.set('action', 'query');
     url.searchParams.set('generator', 'search');
-    url.searchParams.set('gsrsearch', 'filetype:bitmap "' + term + '"');
+    url.searchParams.set('gsrsearch', 'filetype:bitmap (' + searchExpression + ')');
     url.searchParams.set('gsrnamespace', '6');
-    url.searchParams.set('gsrlimit', '20');
+    url.searchParams.set('gsrlimit', '50');
     url.searchParams.set('prop', 'imageinfo');
     url.searchParams.set('iiprop', 'url|mime|extmetadata');
     url.searchParams.set('iiurlwidth', '1000');
