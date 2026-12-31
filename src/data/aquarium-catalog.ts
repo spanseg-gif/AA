@@ -218,7 +218,7 @@ const aquariumScopeExcludedResearchIds = new Set([
 const researchRecords: CanonicalCatalogueRecord[] = mergeResearchCandidatesByIdentity(SOURCE_RESEARCH_CANDIDATES)
   .filter(record => !existingSpeciesIds.has(record.id) && !aquariumScopeExcludedResearchIds.has(record.id))
   .map(record => {
-    const inferredPrimaryWaterType = ['Freshwater', 'Brackish', 'Marine'].find(waterType => record.waterTypes?.includes(waterType));
+    const inferredPrimaryWaterType = (['Freshwater', 'Brackish', 'Marine'] as const).find(waterType => record.waterTypes?.includes(waterType));
     const primaryWaterType = record.primaryWaterType && record.waterTypes?.includes(record.primaryWaterType)
       ? record.primaryWaterType
       : inferredPrimaryWaterType;
