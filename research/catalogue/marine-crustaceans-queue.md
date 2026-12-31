@@ -90,4 +90,4 @@ The MLRA Regulation 55(1) question remains open for marine invertebrates. Home k
 
 ## Next work
 
-Continue the remaining crustacean inventory audit and then the next marine invertebrate sections. Check duplicates and synonyms against all 40 active marine candidates. Every new identity must pass extant-status, NEMBA List 10, Annexure 9, Marine TOPS, CITES and other applicable legal checks before insertion. Avoid Family Palinuridae rock lobsters, which are named in Annexure 9.
+Continue the remaining crustacean inventory audit and then the next marine invertebrate sections. Check duplicates and synonyms against all 42 active marine candidates. Every new identity must pass extant-status, NEMBA List 10, Annexure 9, Marine TOPS, CITES and other applicable legal checks before insertion. Avoid Family Palinuridae rock lobsters, which are named in Annexure 9.
