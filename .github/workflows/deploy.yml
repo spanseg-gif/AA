@@ -396,6 +396,35 @@ jobs:
 
 
 
+            // Marine coral batch 107: verify all four researched species render in the correct Soft/LPS/SPS groups.
+            const coralDirectoryChecks = [
+              { group: 'Soft corals', name: 'Flexible Leather Coral', scientificName: 'Sinularia flexibilis' },
+              { group: 'Soft corals', name: 'Toadstool Leather Coral', scientificName: 'Sarcophyton glaucum' },
+              { group: 'Large Polyp Stony (LPS) corals', name: 'Hammer Coral', scientificName: 'Fimbriaphyllia ancora' },
+              { group: 'Small Polyp Stony (SPS) corals', name: 'Staghorn Coral', scientificName: 'Acropora millepora' },
+            ];
+            for (const check of coralDirectoryChecks) {
+              await page.goto('https://spanseg-gif.github.io/AA/', { waitUntil: 'domcontentloaded', timeout: 60000 });
+              await page.locator('.nav-item').filter({ hasText: 'Marine Water' }).first().click();
+              await page.locator('.category-card').filter({ hasText: 'Corals' }).first().click();
+              const coralGroup = page.locator('.dashboard-tile').filter({ hasText: check.group }).first();
+              await coralGroup.waitFor({ state: 'visible', timeout: 20000 });
+              await coralGroup.click();
+              const coralSearch = page.locator('.directory-search input').last();
+              await coralSearch.fill(check.name);
+              const coralGrid = page.locator('.candidate-research-grid:visible').last();
+              const coralRow = coralGrid.locator('[aria-label="Open ' + check.name + ' individual entry"]');
+              await coralRow.waitFor({ state: 'visible', timeout: 20000 });
+              await coralRow.click();
+              await coralGrid.locator('.back-button').waitFor({ state: 'visible', timeout: 20000 });
+              const coralCard = coralGrid.locator('.candidate-research-card:visible').filter({ hasText: check.name }).first();
+              await coralCard.waitFor({ state: 'visible', timeout: 20000 });
+              await coralCard.locator('details summary').click();
+              const coralText = await coralCard.innerText();
+              if (!coralText.includes(check.scientificName)) throw new Error('Marine coral is missing its correct scientific identity: ' + check.name);
+              console.log('PASS: Marine Coral batch 107 rendered ' + check.name + ' (' + check.scientificName + ') in ' + check.group + '.');
+            }
+
             const batch18Details = [
               { name: 'Sleepy Goby', scientificName: 'Psammogobius biocellatus', water: 'Fresh Water', waterTypePending: true },
               { name: 'Banded Lampeye', scientificName: 'Aplocheilichthys spilauchen', water: 'Brackish Water', brackishCompatible: false },
