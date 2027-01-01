@@ -4300,5 +4300,29 @@
     "imageTargetScientificName": "Caridina woltereckae Cai, Wowor & Choy, 2009",
     "imageReviewedAt": "2027-01-01",
     "imageNotes": "Scientific-name match found through an individual Wikimedia Commons file search. Licence metadata was present; human visual identity review is still required."
+  },
+  "caridina-dennerli": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Caridina-dennerli.jpg",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Caridina-dennerli.jpg",
+    "imageCredit": "DirkBlankenhaus",
+    "imageLicense": "CC BY-SA 3.0",
+    "imageStatus": "needs_review",
+    "imageMatchType": "exact",
+    "imageTargetId": "caridina-dennerli",
+    "imageTargetScientificName": "Caridina dennerli",
+    "imageReviewedAt": "2027-01-01",
+    "imageNotes": "Wikimedia Commons file description explicitly identifies Caridina dennerli. The file page records DirkBlankenhaus as author and CC BY-SA 3.0. Exact-species candidate; visual review in the app remains pending."
+  },
+  "caridina-babaulti": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Caridina_cf._babaulti.jpg",
+    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Caridina_cf._babaulti.jpg",
+    "imageCredit": "Peter Pfeiffer",
+    "imageLicense": "CC BY-SA 4.0",
+    "imageStatus": "lookalike_authorised",
+    "imageMatchType": "lookalike",
+    "imageTargetId": "caridina-babaulti",
+    "imageTargetScientificName": "Caridina babaulti",
+    "imageReviewedAt": "2027-01-01",
+    "imageNotes": "Wikimedia Commons identifies this specimen only as Caridina cf. babaulti, so it is not represented as a confirmed exact match. Retained as an explicitly labelled lookalike/provisional candidate. Author Peter Pfeiffer; CC BY-SA 4.0."
   }
 }
