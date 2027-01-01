@@ -5497,6 +5497,65 @@ const MARINE_ANEMONE_RESEARCH_CANDIDATES_106 = ([
     status: 'Research candidate — not verified for stocking advice'
   },
 
+  {
+    id: 'cambarellus-patzcuarensis',
+    commonName: 'Mexican Dwarf Crayfish',
+    scientificName: 'Cambarellus patzcuarensis (Villalobos, 1943)',
+    category: 'Crustaceans',
+    subcategory: 'Dwarf crayfish',
+    waterTypes: ['Freshwater'],
+    aliases: ['CPO Crayfish', 'Orange Dwarf Crayfish', 'Blue Mexican Dwarf Crayfish', 'Mexican Blue Dwarf Crayfish'],
+    summary: 'A small fully aquatic freshwater crayfish from Lake Pátzcuaro, Mexico. Orange and blue aquarium colour forms are captive-selected forms of the same species.',
+    caution: 'More manageable than large crayfish, but not harmless to all tank mates. It may eat shrimplets, newly molted shrimp, snail eggs and slow bottom-dwelling animals. Provide multiple caves, a secure lid and mineral-rich stable water; avoid copper-containing treatments.',
+    sourceUrl: 'https://tropicalfishandaquariums.com/crabs-crayfish/',
+    batch: 108,
+    reviewedOn: '2027-01-01',
+    status: 'Research candidate — not verified for stocking advice',
+    references: [
+      'https://tropicalfishandaquariums.com/crabs-crayfish/',
+      'https://tropicalaquarium.co.za/threads/caresheet-cpo-crayfish-cambarellus-patzcuarensis.30283/',
+      'https://www.aquariumdomain.com/SpeciesProfiles/FreshwaterInvertebrates/DwarfOrangeCrayfish.shtml',
+      'https://www.aquariumarcanum.com/species/dwarf-orange-crayfish/',
+      'https://www.fishbase.org/summary/Cambarellus-patzcuarensis.html'
+    ],
+    researchNotes: [
+      'TFA lists 18–24°C, pH 7.0–8.0 and a 10 US gallon minimum. Tropical Aquarium SA reports 18–25.5°C and pH 6.5–8.0; the cautious overlap is 18–24°C and pH 7.0–8.0. Keep stable water rather than chasing a precise number.',
+      'Adult size is about 3–5 cm. The species is fully aquatic and much smaller than common large crayfish, but it still needs a tight lid, several hides and places to retreat while molting.',
+      'The orange CPO and blue aquarium colour forms are not separate species. Keep one catalogue entry and use colour-form aliases.',
+      'TFA describes it as the most community-tolerant crayfish in its comparison, but shrimp and specialist sources warn that it can catch shrimplets, newly molted shrimp, snail eggs and slow bottom fish. Treat compatibility as conditional, not universally safe.',
+      'Omnivorous scavenger: offer sinking pellets, algae/vegetable foods, leaf litter and occasional frozen meaty foods. TFA suggests several small feeds per week; remove leftovers after a few hours.',
+      'Leave the shed exoskeleton in the aquarium for the crayfish to consume after molting. Maintain adequate minerals and avoid copper-containing medicines or fertilizers.',
+      'Females carry eggs beneath the abdomen and release miniature crayfish after development; exact incubation and fry schedule require additional species-specific verification.'
+    ]
+  },
+  {
+    id: 'corbicula-fluminea',
+    commonName: 'Asian Freshwater Clam',
+    scientificName: 'Corbicula fluminea (O. F. Müller, 1774)',
+    category: 'Snails and molluscs',
+    subcategory: 'Freshwater clams',
+    waterTypes: ['Freshwater'],
+    aliases: ['Asian Clam', 'Golden Clam', 'Freshwater Clam'],
+    summary: 'A freshwater filter-feeding bivalve sometimes sold as an aquarium clam. It depends on suspended microscopic food rather than ordinary leftover fish food.',
+    caution: 'Not recommended for a typical clean home aquarium. TFA warns that many aquarium clams slowly starve when the water does not contain enough suspended algae and bacteria; a dead clam buried in substrate can foul the water.',
+    sourceUrl: 'https://tropicalfishandaquariums.com/crabs-crayfish/',
+    batch: 108,
+    reviewedOn: '2027-01-01',
+    status: 'Research candidate — not verified for stocking advice',
+    references: [
+      'https://tropicalfishandaquariums.com/crabs-crayfish/',
+      'https://nas.er.usgs.gov/queries/FactSheet.aspx?speciesID=92',
+      'https://www.gbif.org/species/2289956'
+    ],
+    researchNotes: [
+      'TFA identifies the common golden-clam trade animal as Corbicula fluminea and explains that clean, well-filtered aquariums often lack enough suspended microalgae and bacteria to sustain it.',
+      'This species is a filter feeder, not a reliable aquarium cleaner. It needs a continuous supply of suitably small suspended food particles; sinking pellets and algae wafers do not replace that requirement.',
+      'A clam that dies buried in sand can go unnoticed and cause a water-quality problem. Do not recommend it as an easy beginner invertebrate or as a substitute for mechanical filtration.',
+      'Keep this as a research candidate with a strong suitability warning rather than a routine stocking recommendation.'
+    ]
+  },
+
+
 ] as (CatalogueResearchCandidate | undefined)[]).filter((candidate): candidate is CatalogueResearchCandidate => candidate !== undefined);
 
 export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = (CATALOGUE_RESEARCH_CANDIDATES_BASE.map<CatalogueResearchCandidate>(candidate => ({
