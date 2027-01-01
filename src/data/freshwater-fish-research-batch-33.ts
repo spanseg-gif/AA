@@ -1,0 +1,307 @@
+import type { FishResearchProfile } from './fish-research-profiles';
+
+/**
+ * Tropical Fish & Aquariums Lake Tanganyika comparison, 1 January 2027.
+ * Species-specific values are retained; family-level ranges are not substituted
+ * for an individual species. Profiles remain research-incomplete where evidence
+ * does not settle a field or where source disagreements remain.
+ */
+export const FRESHWATER_FISH_RESEARCH_BATCH_33: Record<string, FishResearchProfile> = {
+  'neolamprologus-buescheri': {
+    id: 'neolamprologus-buescheri',
+    status: 'research-incomplete',
+    reviewedOn: '2027-01-01',
+    identification: 'Striped Lamprologus — Neolamprologus buescheri (Staeck, 1983), an endemic Lake Tanganyika cave-dwelling lamprologine. Locality forms include Gombi, Kachese, Kamakonde and Zaire; keep locality identities separate where known.',
+    adultSizeAndFootprint: 'Usually 6–8 cm total length in aquarium references; Seriously Fish reports about 70 mm standard length. TF&A suggests at least 30 US gal for a pair; Seriously Fish gives a base around 90 × 38 cm for one male with several females. Use the larger footprint for a breeding group.',
+    originAndHabitat: 'Endemic to the southern part of Lake Tanganyika. Occupies deeper rocky areas with piles of rock and sandy gaps, where it uses narrow caves and crevices.',
+    waterAndStability: 'Hard, alkaline freshwater. Seriously Fish reports 24–28°C, pH 8.5–9.0 and GH 8–25 dGH. TF&A gives 24–27°C and pH 7.8–9.0. A practical overlap is 24–27°C and pH 8.5–9.0; GH 8–25 dGH is specialist-source guidance. Keep water very stable and clean.',
+    flowOxygenSubstrate: 'Use sand with extensive, stable rockwork and many narrow caves. Strong biological filtration and good oxygenation are important; provide multiple retreats so subordinate fish can escape dominant individuals.',
+    socialBehaviour: 'Highly territorial, especially dominant males. Seriously Fish recommends one male with several females and warns that conspecific aggression can be severe; TF&A recommends one pair. A single male with a female-biased group is the safer researched starting structure, with close monitoring and a prepared separation plan.',
+    dietAndHealth: 'Small carnivorous/invertivorous foods are appropriate: quality sinking carnivore pellets, frozen or live crustaceans and insect larvae. Offer small measured portions once or twice daily and remove leftovers. Sensitive to poor water quality and aggression-related injury.',
+    lifespanGrowthSourcing: 'TF&A estimates 8–10 years. Growth and adult size depend on diet and stable water. Geographical forms are traded; do not mix locality forms if maintaining identifiable breeding lines.',
+    breeding: 'Cave spawner. The female lays eggs inside a cave and guards them; the male defends the territory. Spawning is secretive. Fry accept small live foods such as brine-shrimp nauplii or microworms. Exact clutch size and hatch timetable need further corroboration.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Best in a species-focused Tanganyika aquarium or a carefully planned large lake community with robust fish occupying different zones. Avoid shell dwellers, small fish, shrimp and boisterous species; do not keep multiple dominant males in a small footprint.' },
+    southAfricaLegal: '',
+    unresolved: ['Exact adult maximum and sex-specific size difference vary between sources.', 'Pair-only versus one-male/multiple-female group structure needs further species-specific confirmation.', 'Clutch size, incubation time and fry development timetable are not yet sufficiently corroborated.', 'Locality form must be verified from the specimen rather than inferred from colour alone.'],
+    sources: [
+      { label: 'Tropical Fish & Aquariums — Neolamprologus buescheri', url: 'https://tropicalfishandaquariums.com/lake-tanganyika-cichlids/neolamprologus-buescheri/' },
+      { label: 'Seriously Fish — Neolamprologus buescheri', url: 'https://www.seriouslyfish.com/species/neolamprologus-buescheri' },
+      { label: 'Tropical Fish & Aquariums — Lake Tanganyika cichlids', url: 'https://tropicalfishandaquariums.com/lake-tanganyika-cichlids/' }
+    ]
+  },
+  'eretmodus-cyanostictus': {
+    id: 'eretmodus-cyanostictus',
+    status: 'research-incomplete',
+    reviewedOn: '2027-01-01',
+    identification: 'Striped Goby Cichlid / Tanganyikan Clown — Eretmodus cyanostictus Boulenger, 1898. A specialised, rock-grazing goby cichlid with locality-dependent colour forms.',
+    adultSizeAndFootprint: 'About 7.5–9 cm total length in TF&A; Seriously Fish reports around 80 mm standard length. TF&A recommends a pair in 30–40 US gal; Seriously Fish gives a base around 90 × 30 cm. A long, well-oxygenated aquarium is more useful than height.',
+    originAndHabitat: 'Endemic to Lake Tanganyika. Occupies the upper few feet of rocky shore in the wave-swept surge zone, scraping algae and biofilm from rocks.',
+    waterAndStability: 'Hard, strongly alkaline freshwater. Seriously Fish reports 24–28°C, pH 8.0–9.0 and GH 10–25 dGH; TF&A gives 24–27°C and pH 8.0–9.0. Use the 24–27°C overlap, pH 8.0–9.0 and specialist GH range. It is sensitive to deteriorating water quality.',
+    flowOxygenSubstrate: 'Needs strong, turbulent flow and high dissolved oxygen, with stable rock surfaces for grazing and open spaces between rocks. Use powerful filtration and frequent, carefully matched water changes. Avoid sharp rock edges.',
+    socialBehaviour: 'Usually maintained as a bonded pair. Territorial toward similar bottom-dwelling grazers; choose calm open-water Tanganyika tankmates only. Colour forms are locality-dependent and should not be mixed casually.',
+    dietAndHealth: 'Specialist herbivore/grazer. Use a vegetable- and spirulina-led staple, algae-based foods and small frequent portions; do not rely on rich meaty foods. TF&A suggests feeding several small meals daily. Poor diet and dirty water can cause serious digestive and health problems.',
+    lifespanGrowthSourcing: 'TF&A estimates 6–8 years. Growth is slow. Source locality can affect colour; record it only when supplied and verified.',
+    breeding: 'Biparental mouthbrooder. Breeding behaviour and incubation details need further species-specific confirmation before a precise timetable is published.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Suitable only for a mature, stable Tanganyika aquarium with strong flow and compatible, non-boisterous tankmates. Not a general community fish and not suitable for soft-water setups.' },
+    southAfricaLegal: '',
+    unresolved: ['Exact adult size varies by measurement type.', 'Breeding sequence, incubation duration and fry-release timing need further corroboration.', 'Locality form and the social needs of unpaired specimens require additional evidence.'],
+    sources: [
+      { label: 'Tropical Fish & Aquariums — Goby Cichlid', url: 'https://tropicalfishandaquariums.com/lake-tanganyika-cichlids/goby-cichlid/' },
+      { label: 'Seriously Fish — Eretmodus cyanostictus', url: 'https://seriouslyfish.com/species/eretmodus-cyanostictus' },
+      { label: 'Tropical Fish & Aquariums — Lake Tanganyika cichlids', url: 'https://tropicalfishandaquariums.com/lake-tanganyika-cichlids/' }
+    ]
+  },
+  'neolamprologus-brichardi': {
+    id: 'neolamprologus-brichardi',
+    status: 'research-incomplete',
+    reviewedOn: '2027-01-01',
+    identification: 'Brichardi Cichlid / Fairy Cichlid — Neolamprologus brichardi (Poll, 1974), a northern Lake Tanganyika rock-dwelling lamprologine. The common trade name Princess of Burundi is also applied to N. pulcher, so scientific identification is essential.',
+    adultSizeAndFootprint: 'TF&A reports 8–10 cm total length; Seriously Fish reports up to about 90 mm total length. A pair may be maintained in a smaller tank, but a base of at least 120 × 30 cm is more suitable for a family colony.',
+    originAndHabitat: 'Endemic to northern Lake Tanganyika, especially rocky shorelines in Burundi, Tanzania and the Democratic Republic of the Congo. Forms family colonies in rocky habitat.',
+    waterAndStability: 'Hard, alkaline freshwater. Seriously Fish reports 23–26°C, pH 8.0–9.0 and GH 9–19 dGH; TF&A gives 24–27°C and pH 7.8–9.0. The overlap is 24–26°C and pH 8.0–9.0; retain the specialist GH range. Stable, clean water is essential.',
+    flowOxygenSubstrate: 'Provide sand and extensive stable rock piles with caves and broken sightlines. Use strong biological filtration and good oxygenation without forcing fish to remain in excessive current.',
+    socialBehaviour: 'Pairs defend a territory and become strongly protective when breeding. Older offspring may remain with the parents and help guard later broods. This cooperative family structure needs a large enough footprint as the colony grows.',
+    dietAndHealth: 'Omnivorous micropredator taking plankton and small invertebrates. Feed quality small sinking foods with live or frozen crustaceans and some vegetable/spirulina matter. Feed measured portions once or twice daily; avoid overfeeding and maintain low waste.',
+    lifespanGrowthSourcing: 'TF&A estimates 8–10 years. Trade fish can be confused with N. pulcher and related members of the brichardi complex. Do not use common name alone to identify specimens.',
+    breeding: 'Cave/substrate spawner. Eggs are attached to the roof or wall of a cave; the female tends the eggs while the male guards the territory. Fry hatch in a few days and become free-swimming at around a week; older offspring can help defend later broods.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Best in a species-focused colony or a large Tanganyika aquarium with fish using different habitat zones. Breeding colonies can become highly territorial; do not mix with N. pulcher or closely related brichardi-complex species.' },
+    southAfricaLegal: '',
+    unresolved: ['Species boundary between N. brichardi and N. pulcher remains debated in phylogenetic literature; current aquarium references and FishBase retain separate names.', 'Trade use of Princess of Burundi is inconsistent and may refer to N. pulcher.', 'Colony size and long-term tank footprint depend on recruitment and territory formation.'],
+    sources: [
+      { label: 'Tropical Fish & Aquariums — Princess of Burundi', url: 'https://tropicalfishandaquariums.com/lake-tanganyika-cichlids/brichardi/' },
+      { label: 'Seriously Fish — Neolamprologus brichardi', url: 'https://www.seriouslyfish.com/species/neolamprologus-brichardi/' },
+      { label: 'Seriously Fish — Neolamprologus pulcher', url: 'https://www.seriouslyfish.com/species/neolamprologus-pulcher' }
+    ]
+  },
+  'neolamprologus-pulcher': {
+    id: 'neolamprologus-pulcher',
+    status: 'research-incomplete',
+    reviewedOn: '2027-01-01',
+    identification: 'Daffodil Cichlid — Neolamprologus pulcher (Trewavas & Poll, 1952), a southern Lake Tanganyika rock-dwelling lamprologine. Keep separate from N. brichardi in the catalogue, but explain the disputed species boundary and hybridisation risk.',
+    adultSizeAndFootprint: 'TF&A reports 8–10 cm total length. Seriously Fish reports about 72 mm total length and recommends a 120 × 30 cm base for natural cooperative family-colony behaviour. A pair may be kept in a smaller aquarium, but the colony requires more floor space.',
+    originAndHabitat: 'Endemic to southern Lake Tanganyika, where it replaces N. brichardi. Found around rocky shores and caves.',
+    waterAndStability: 'Hard, alkaline freshwater. Seriously Fish reports 23–27°C, pH 8.0–9.0 and GH 9–25 dGH; TF&A gives 24–27°C and pH 7.8–9.0. Practical overlap: 24–27°C and pH 8.0–9.0. Maintain stable chemistry and low nitrate.',
+    flowOxygenSubstrate: 'Sand substrate with rock piles and caves. Stable rockwork, strong biological filtration and good oxygenation are important; leave enough open floor for a growing family group.',
+    socialBehaviour: 'Pair-forming, territorial cichlid that can develop cooperative family groups. Older young may help guard subsequent broods. Aggression increases around breeding territories and when the colony becomes crowded.',
+    dietAndHealth: 'Omnivorous micropredator. Feed quality sinking pellets and small live/frozen foods, with some vegetable matter. Use small portions once or twice daily and ensure subordinate fish can feed.',
+    lifespanGrowthSourcing: 'TF&A estimates 8–10 years. The Daffodil trade form is commonly associated with N. pulcher. The Princess of Burundi label is inconsistently applied to both N. pulcher and N. brichardi.',
+    breeding: 'Cave/substrate spawner with extended parental care. Eggs are laid in a cave; both parents defend the site and older young may help guard later broods. Exact clutch and incubation figures need more species-specific confirmation.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Best in a species-focused colony or carefully planned Tanganyika aquarium with separate territories. Do not mix with N. brichardi or other brichardi-complex species because hybridisation is possible.' },
+    southAfricaLegal: '',
+    unresolved: ['The N. pulcher / N. brichardi species boundary is debated; specialist sources disagree on whether the northern and southern head-pattern forms represent separate species.', 'Exact colony stocking density and adult footprint depend on the number of generations retained.', 'Trade common names overlap; use specimen-level identification.'],
+    sources: [
+      { label: 'Tropical Fish & Aquariums — Daffodil Cichlid', url: 'https://tropicalfishandaquariums.com/lake-tanganyika-cichlids/daffodil-cichlid/' },
+      { label: 'Seriously Fish — Neolamprologus pulcher', url: 'https://www.seriouslyfish.com/species/neolamprologus-pulcher' },
+      { label: 'Seriously Fish — Neolamprologus brichardi', url: 'https://www.seriouslyfish.com/species/neolamprologus-brichardi/' }
+    ]
+  },
+  'neolamprologus-leleupi': {
+    id: 'neolamprologus-leleupi',
+    status: 'research-incomplete',
+    reviewedOn: '2027-01-01',
+    identification: 'Lemon Cichlid — Neolamprologus leleupi (Poll, 1956), a yellow/orange cave-dwelling lamprologine from southern Lake Tanganyika. Darker N. l. melas is a colour form recorded alongside the yellow form; do not create a second species record for it.',
+    adultSizeAndFootprint: 'TF&A reports 8–10 cm total length; Seriously Fish reports up to 100 mm standard length. Seriously Fish gives about 75 × 30 cm base for a pair; TF&A recommends at least 30 US gal. Use a long rock-filled aquarium for a pair.',
+    originAndHabitat: 'Endemic to the southern part of Lake Tanganyika, inhabiting rocky shorelines and cave-rich areas.',
+    waterAndStability: 'Hard alkaline freshwater. Seriously Fish reports 23–27°C, pH 7.5–9.0 and GH 8–25 dGH; TF&A gives 24–27°C and pH 8.0–9.0. Retain the overlap and do not narrow GH beyond the specialist range.',
+    flowOxygenSubstrate: 'Sand substrate with extensive stable rockwork and caves. Maintain strong biological filtration, good oxygenation and very clean water; this species is sensitive to deteriorating conditions.',
+    socialBehaviour: 'Territorial toward conspecifics and other cave dwellers. Best maintained as a compatible pair; do not add multiple unsexed adults to a small tank.',
+    dietAndHealth: 'Small invertebrate foods form a substantial part of the natural diet. Feed quality sinking pellets plus live/frozen crustaceans and insect larvae; include some vegetable matter such as spirulina. Feed measured portions once or twice daily.',
+    lifespanGrowthSourcing: 'TF&A estimates 6–10 years. Colour forms and localities vary; yellow and dark melas forms are within the same species treatment.',
+    breeding: 'Cave/substrate spawner. The female lays eggs inside a cave and guards them while the male defends the territory. Exact clutch size and fry timetable need further confirmation.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Can suit a carefully planned Tanganyika community with open-water fish and robust species outside its cave territory. Avoid other N. leleupi and similarly shaped cave dwellers in cramped tanks.' },
+    southAfricaLegal: '',
+    unresolved: ['Adult size values differ by measurement type (total length versus standard length).', 'Specific clutch size, incubation period and fry development are not yet fully corroborated.', 'Pair-formation and sexing in juveniles are not reliably established.'],
+    sources: [
+      { label: 'Tropical Fish & Aquariums — Lemon Cichlid', url: 'https://tropicalfishandaquariums.com/lake-tanganyika-cichlids/lemon-cichlid/' },
+      { label: 'Seriously Fish — Neolamprologus leleupi', url: 'https://www.seriouslyfish.com/species/neolamprologus-leleupi' }
+    ]
+  },
+  'neolamprologus-tretocephalus': {
+    id: 'neolamprologus-tretocephalus',
+    status: 'research-incomplete',
+    reviewedOn: '2027-01-01',
+    identification: 'Five-bar Cichlid — Neolamprologus tretocephalus (Boulenger, 1899). A bold, territorial Lake Tanganyika lamprologine with five dark flank bars; distinguish it from the six-bar N. sexfasciatus.',
+    adultSizeAndFootprint: 'TF&A reports 10–13 cm total length; Seriously Fish reports up to 150 mm standard length. Seriously Fish recommends a base around 120 × 30 cm for a mated pair; TF&A gives at least 55 US gal. Plan around the larger adult size and a long footprint.',
+    originAndHabitat: 'Endemic to Lake Tanganyika, in relatively shallow rocky zones and intermediate areas with scattered rocks over sand.',
+    waterAndStability: 'Hard alkaline freshwater. Seriously Fish reports 23–27°C, pH 7.5–9.0 and GH 8–25 dGH; TF&A gives 24–27°C and pH 7.8–9.0. Keep stable and clean; retain the specialist range.',
+    flowOxygenSubstrate: 'Use sand and stable rock piles with caves, while preserving open floor and broken lines of sight. Strong filtration and good oxygenation are needed.',
+    socialBehaviour: 'Aggressive and territorial, especially when breeding. Best maintained as a compatible pair in a species-focused aquarium; not a peaceful general community fish.',
+    dietAndHealth: 'Micropredatory omnivore. Offer quality sinking foods with small crustaceans and insect larvae. Feed measured portions once or twice daily; remove leftovers and maintain low nitrate.',
+    lifespanGrowthSourcing: 'TF&A estimates 8–10 years. Do not confuse this five-bar species with N. sexfasciatus, which has six flank bars and a different adult profile.',
+    breeding: 'Cave/substrate spawner with territorial pair behaviour. Detailed clutch size and incubation timing require further corroboration.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Best kept as a pair in a dedicated Tanganyika setup. Avoid small fish, shell dwellers and other territorial cave species in a limited footprint.' },
+    southAfricaLegal: '',
+    unresolved: ['Standard-length maximum is larger than TF&A total-length estimate; confirm the measurement basis before displaying a single adult-size number.', 'Breeding timetable and clutch details require stronger species-specific evidence.', 'Pair compatibility can vary substantially between individual fish.'],
+    sources: [
+      { label: 'Tropical Fish & Aquariums — Five-bar Cichlid', url: 'https://tropicalfishandaquariums.com/lake-tanganyika-cichlids/neolamprologus-tretocephalus/' },
+      { label: 'Seriously Fish — Neolamprologus tretocephalus', url: 'https://www.seriouslyfish.com/species/neolamprologus-tretocephalus' }
+    ]
+  },
+  'altolamprologus-compressiceps': {
+    id: 'altolamprologus-compressiceps',
+    status: 'research-incomplete',
+    reviewedOn: '2027-01-01',
+    identification: 'Compressiceps Cichlid — Altolamprologus compressiceps (Boulenger, 1898), a laterally compressed rocky-habitat predator from Lake Tanganyika. Locality colour forms should remain identified separately where known; do not confuse the undescribed shell-dwelling trade fish with this species.',
+    adultSizeAndFootprint: 'TF&A reports 13–14 cm total length; Seriously Fish reports up to 125 mm standard length and recommends a 120 × 45 cm base. Use the larger specialist footprint rather than a small juvenile tank estimate.',
+    originAndHabitat: 'Endemic to Lake Tanganyika, among rocky rubble and crevices. Adults are associated with deeper rocky habitat and use their compressed bodies to enter narrow gaps.',
+    waterAndStability: 'Hard alkaline freshwater. Seriously Fish reports 24–28°C, pH 8.0–9.0 and GH 7–25 dGH. Maintain excellent water quality and stable chemistry.',
+    flowOxygenSubstrate: 'Use sand with complex, stable rockwork and narrow crevices. Place heavy rocks securely on the aquarium base before adding substrate. Strong biological filtration and good oxygenation are essential.',
+    socialBehaviour: 'Predatory but not especially aggressive toward fish too large to swallow. Usually maintained as a pair; it may be kept in a larger Tanganyika community if tankmates are robust and occupy separate zones.',
+    dietAndHealth: 'Specialised carnivore feeding on crustaceans, invertebrates and small fish in nature. Use quality sinking carnivore pellets plus frozen/live Artemia, mysis, bloodworm and chopped prawn. Do not use feeder fish; they add disease risk and are nutritionally poor.',
+    lifespanGrowthSourcing: 'Locality forms include red-fin, black-cheek, green, copper-head and other named forms. Keep collection localities separate to reduce hybridisation risk. Growth is slow.',
+    breeding: 'Substrate/cavity spawner. A female uses a narrow crevice or cavity to lay eggs and guards the brood; the male fertilises from outside and may leave afterward. Fry can take Artemia nauplii once free swimming.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Suitable for a large, carefully selected Tanganyika community. Avoid small fish, fry, shrimp and other animals small enough to be eaten; avoid herbivorous Tropheus where dietary needs conflict.' },
+    southAfricaLegal: '',
+    unresolved: ['Adult-size estimates use different measurement types.', 'Exact lifespan is not well established.', 'Locality identity of trade colour forms requires source documentation.'],
+    sources: [
+      { label: 'Tropical Fish & Aquariums — Compressiceps Cichlid', url: 'https://tropicalfishandaquariums.com/lake-tanganyika-cichlids/compressiceps/' },
+      { label: 'Seriously Fish — Altolamprologus compressiceps', url: 'https://www.seriouslyfish.com/species/altolamprologus-compressiceps/' }
+    ]
+  },
+  'altolamprologus-calvus': {
+    id: 'altolamprologus-calvus',
+    status: 'research-incomplete',
+    reviewedOn: '2027-01-01',
+    identification: 'Calvus Cichlid — Altolamprologus calvus (Poll, 1978), a laterally compressed predator from the rocky shores and islands of Lake Tanganyika. Distinguish it from A. compressiceps by its head and snout profile; colour forms are not separate species.',
+    adultSizeAndFootprint: 'TF&A reports 13–15 cm total length for males; Seriously Fish reports up to 138 mm standard length. A pair may be kept from a base around 91 × 46 cm in specialist guidance, but a larger community aquarium is preferable.',
+    originAndHabitat: 'Endemic to rocky habitats around the shores and islands of Lake Tanganyika, where it hunts eggs, fry and small fish from crevices.',
+    waterAndStability: 'Hard alkaline freshwater. Seriously Fish reports 24–27°C, pH 7.5–9.0 and GH 8–20 dGH. Keep water stable and very clean; wild fish are sensitive to chemistry changes.',
+    flowOxygenSubstrate: 'Use sand and tall, complex rockwork with narrow crevices and caves. Ensure heavy rocks cannot shift. Provide good biological filtration and oxygenation.',
+    socialBehaviour: 'Slow-growing and generally calm toward fish too large to swallow, but predatory toward eggs, fry and small fish. Can be maintained as a pair or one male with several females; provide enough rockwork and territory.',
+    dietAndHealth: 'Carnivorous, taking small crustaceans and fish eggs/fry in nature. Offer sinking carnivore pellets and frozen/live crustaceans and insect larvae. Some specimens may be reluctant to accept dry food; ensure food reaches the fish.',
+    lifespanGrowthSourcing: 'TF&A reports 10–15 years. Growth is slow and full size may take several years. Keep locality colour forms separate where breeding identity matters.',
+    breeding: 'Cave/substrate spawner, often using a narrow crevice or shell-like cavity. Female guards the eggs and fry. A dedicated breeding aquarium is more reliable than expecting a large community to raise fry.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Can work in a Tanganyika community with fish too large to be swallowed and compatible water needs. Avoid small fish, fry and shrimp; do not place with boisterous or fast feeders that outcompete this slow-growing fish.' },
+    southAfricaLegal: '',
+    unresolved: ['Exact adult footprint varies with whether the aquarium is for a pair or community.', 'Clutch size and incubation details need further corroboration.', 'Locality forms need accurate source labels.'],
+    sources: [
+      { label: 'Tropical Fish & Aquariums — Calvus Cichlid', url: 'https://tropicalfishandaquariums.com/lake-tanganyika-cichlids/calvus-cichlid/' },
+      { label: 'Seriously Fish — Altolamprologus calvus', url: 'https://www.seriouslyfish.com/species/altolamprologus-calvus/' }
+    ]
+  },
+  'callochromis-macrops': {
+    id: 'callochromis-macrops',
+    status: 'research-incomplete',
+    reviewedOn: '2027-01-01',
+    identification: 'Big-eyed Mouthbrooder — Callochromis macrops (Boulenger, 1898), a sand-sifting Tanganyika cichlid. Multiple geographical colour forms exist and may hybridise; retain locality information when verified.',
+    adultSizeAndFootprint: 'TF&A reports 13–15 cm total length for males; Seriously Fish reports up to 135 mm standard length. Specialist guidance recommends a base around 120 × 45 cm for a small group.',
+    originAndHabitat: 'Endemic to Lake Tanganyika, especially southern sandy-bottom habitats near rocks. It sifts mouthfuls of sand to extract invertebrates.',
+    waterAndStability: 'Hard alkaline freshwater. Seriously Fish reports 24–27°C, pH 7.8–9.5 and GH 10–30 dGH. TF&A gives 24–27°C and pH 8.0–9.0. Use the narrower pH overlap for the aquarium target and maintain stable chemistry.',
+    flowOxygenSubstrate: 'Needs a broad, deep area of soft fine sand for sifting, with nearby rocks for cover. Maintain good oxygenation and high-quality filtration; avoid sharp or coarse substrate.',
+    socialBehaviour: 'Keep one male with at least three females in a long aquarium. Males can be belligerent toward one another, especially around spawning craters. The species is shy and easily startled.',
+    dietAndHealth: 'Sand-sifting micropredator taking small crustaceans and invertebrates. Offer fine sinking foods, frozen cyclops, brine shrimp and other small crustaceans. Feed small portions once or twice daily and ensure all females receive food.',
+    lifespanGrowthSourcing: 'TF&A estimates 8–10 years. Geographical forms should not be mixed because hybridisation is possible.',
+    breeding: 'Maternal mouthbrooder. Males excavate sand craters and display; females pick up eggs and brood them in the mouth. Exact incubation duration and fry release timing require further corroboration.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Suitable only for a large Tanganyika aquarium with a broad sand bed and calm compatible tankmates. Avoid aggressive rock-dwellers and other sand sifters that compete for the same floor area.' },
+    southAfricaLegal: '',
+    unresolved: ['Sexual dimorphism and group ratios should be verified against additional specialist sources.', 'Exact incubation duration and fry-release timing remain incomplete.', 'Locality form must be known before mixing or breeding populations.'],
+    sources: [
+      { label: 'Tropical Fish & Aquariums — Callochromis macrops', url: 'https://tropicalfishandaquariums.com/lake-tanganyika-cichlids/callochromis/' },
+      { label: 'Seriously Fish — Callochromis macrops', url: 'https://www.seriouslyfish.com/species/callochromis-macrops' }
+    ]
+  },
+  'gnathochromis-pfefferi': {
+    id: 'gnathochromis-pfefferi',
+    status: 'research-incomplete',
+    reviewedOn: '2027-01-01',
+    identification: 'Gnathochromis pfefferi (Boulenger, 1898), a slender, relatively peaceful Lake Tanganyika mouthbrooder. Use the species name rather than a generic “Gnathochromis” record.',
+    adultSizeAndFootprint: 'TF&A reports about 10–12 cm total length and recommends at least 55 US gal for a small group. A longer footprint with sand and rock piles is preferable.',
+    originAndHabitat: 'Endemic to Lake Tanganyika. The species occupies sandy and rocky transitional habitat; additional fine-scale habitat data are still needed.',
+    waterAndStability: 'TF&A reports 24–27°C and pH 7.8–9.0. Use stable, hard, alkaline freshwater typical of Tanganyika. GH, KH and TDS need independent species-specific confirmation and are not invented here.',
+    flowOxygenSubstrate: 'Provide sand, rock piles and open swimming space, with strong biological filtration and good oxygenation. Avoid dirty water and sudden chemistry changes.',
+    socialBehaviour: 'TF&A describes it as relatively peaceful for a Tanganyikan cichlid and recommends a small group of six or more. Males defend small spawning areas against rivals.',
+    dietAndHealth: 'TF&A recommends a light, plant-rich diet. Use quality vegetable-based sinking foods with small invertebrate foods in moderation until a more detailed natural-diet study is checked. Feed modest portions and remove leftovers.',
+    lifespanGrowthSourcing: 'TF&A estimates 6–10 years. Local trade availability and locality variants are not yet well documented.',
+    breeding: 'Maternal mouthbrooder. Males defend small spawning spots. Exact clutch size, incubation period and fry diet require further research.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Potentially suitable in a spacious Tanganyika community with calm species occupying different habitat zones. Avoid aggressive species and crowded bottom territories.' },
+    southAfricaLegal: '',
+    unresolved: ['No independent specialist care profile was retrieved in this pass; core husbandry is currently based on TF&A and needs corroboration.', 'GH, KH, TDS, exact group size and adult footprint need further species-specific sources.', 'Breeding and fry-care details remain incomplete.'],
+    sources: [
+      { label: 'Tropical Fish & Aquariums — Gnathochromis pfefferi', url: 'https://tropicalfishandaquariums.com/lake-tanganyika-cichlids/gnathochromis/' },
+      { label: 'Tropical Fish & Aquariums — Lake Tanganyika cichlids', url: 'https://tropicalfishandaquariums.com/lake-tanganyika-cichlids/' }
+    ]
+  },
+  'cyathopharynx-furcifer': {
+    id: 'cyathopharynx-furcifer',
+    status: 'research-incomplete',
+    reviewedOn: '2027-01-01',
+    identification: 'Featherfin Cichlid — Cyathopharynx furcifer (Boulenger, 1898), a large open-water and sand-zone Lake Tanganyika mouthbrooder. Males develop long pelvic-fin streamers and build spawning craters.',
+    adultSizeAndFootprint: 'TF&A reports 15–20 cm total length for males; Seriously Fish reports up to 200 mm standard length. Specialist guidance recommends a base around 180 × 45 cm; treat it as a very large aquarium fish.',
+    originAndHabitat: 'Endemic to Lake Tanganyika, in intermediate zones with scattered rocks and sandy bottoms. It uses open sand for display and spawning.',
+    waterAndStability: 'Hard alkaline freshwater. Seriously Fish reports 24–27°C, pH 8.0–9.0 and GH 8–25 dGH. Keep water exceptionally clean and stable; poor water quality affects health and male colour development.',
+    flowOxygenSubstrate: 'A broad soft-sand bed, scattered rock piles and large open swimming areas are essential. Strong biological filtration and high oxygenation are required; protect the sand area from digging or clutter.',
+    socialBehaviour: 'Keep one male with several females, commonly three or four. Males are territorial around their crater and can damage rivals; avoid multiple males unless the aquarium is exceptionally large.',
+    dietAndHealth: 'Small sinking omnivore foods and fine invertebrate foods are appropriate. TF&A suggests small meals several times daily. Avoid overfeeding and maintain excellent water quality.',
+    lifespanGrowthSourcing: 'TF&A estimates 8–12 years. Males develop full adult colour only after reaching several centimetres and may take months to mature. Colour forms of Cyathopharynx species can hybridise and should not be mixed.',
+    breeding: 'Maternal mouthbrooder. The male builds a large sand crater and displays; the female collects eggs and broods them. Exact incubation time and fry-release schedule need further confirmation.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Only for a very large, mature Tanganyika aquarium with a long sand bed and calm compatible tankmates. Avoid fin-nipping fish, aggressive rivals and species that disrupt the spawning crater.' },
+    southAfricaLegal: '',
+    unresolved: ['Adult size values differ by measurement type; 200 mm standard length is the safer adult planning value.', 'Lifespan and fry timetable require additional confirmation.', 'Locality and colour-form identification should be documented to avoid hybridisation.'],
+    sources: [
+      { label: 'Tropical Fish & Aquariums — Featherfin Cichlid', url: 'https://tropicalfishandaquariums.com/lake-tanganyika-cichlids/featherfin-cichlid/' },
+      { label: 'Seriously Fish — Cyathopharynx furcifer', url: 'https://www.seriouslyfish.com/species/cyathopharynx-furcifer/' }
+    ]
+  },
+  'neolamprologus-similis': {
+    id: 'neolamprologus-similis',
+    status: 'research-incomplete',
+    reviewedOn: '2027-01-01',
+    identification: 'Similis Shell Dweller — Neolamprologus similis, a small Lake Tanganyika shell-dwelling cichlid. It resembles N. multifasciatus but has broader, sharper bars that continue across the head.',
+    adultSizeAndFootprint: 'TF&A describes adults at around 5 cm. It states that basic care is similar to N. multifasciatus; use a long 20 US gal aquarium as the preferred colony footprint rather than relying on a very small tank.',
+    originAndHabitat: 'Endemic to Lake Tanganyika shell beds, where empty snail shells provide shelter, spawning sites and nursery areas.',
+    waterAndStability: 'Hard alkaline freshwater. TF&A uses the shell-dweller range of 24–27°C and pH 7.8–9.0; GH and KH are reported for N. multifasciatus but need direct confirmation for N. similis before being treated as exact species targets.',
+    flowOxygenSubstrate: 'Use a deep bed of fine sand with multiple empty snail shells, stable rockwork at the back and gentle-to-moderate flow. Protect fry from filter intakes and maintain high water quality.',
+    socialBehaviour: 'Colony-living shell dweller with strong defence of the immediate shell territory. Provide more shells than fish and enough floor area for each family to establish a patch.',
+    dietAndHealth: 'Micropredator feeding on zooplankton and small crustaceans. Use fine sinking pellets, crushed flakes and small frozen/live foods such as baby brine shrimp, cyclops and daphnia. Feed small portions once or twice daily.',
+    lifespanGrowthSourcing: 'Species-specific lifespan and growth data remain incomplete. Do not confuse similis with the more finely barred N. multifasciatus.',
+    breeding: 'Shell spawner. The female lays eggs inside a shell and guards them; young remain close to the colony. Exact clutch size and hatch timetable are not yet confirmed for this species.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Suitable for a dedicated shell-dweller setup or a large Tanganyika aquarium with tankmates that stay above the shell zone. Avoid large predators and bottom-dwelling sand sifters.' },
+    southAfricaLegal: '',
+    unresolved: ['Most detailed care data in TF&A are shared with N. multifasciatus rather than independently measured for N. similis.', 'Exact GH/KH/TDS, lifespan, clutch size and hatch time need species-specific sources.', 'Trade identity should be checked using head-bar pattern, not common name alone.'],
+    sources: [
+      { label: 'Tropical Fish & Aquariums — Shell Dwellers', url: 'https://tropicalfishandaquariums.com/lake-tanganyika-cichlids/shell-dwellers/' },
+      { label: 'Tropical Fish & Aquariums — Lake Tanganyika cichlids', url: 'https://tropicalfishandaquariums.com/lake-tanganyika-cichlids/' }
+    ]
+  },
+  'lamprologus-ocellatus': {
+    id: 'lamprologus-ocellatus',
+    status: 'research-incomplete',
+    reviewedOn: '2027-01-01',
+    identification: 'Ocellatus Shell Dweller — Lamprologus ocellatus, a small shell-dwelling Lake Tanganyika cichlid. Gold and blue colour forms are the same species; collection-point names are not separate species.',
+    adultSizeAndFootprint: 'TF&A reports males around 5–6 cm. A pair can be kept from about 10 US gal, but a 20 US gal long tank gives more stable territory and room for shells.',
+    originAndHabitat: 'Endemic to Lake Tanganyika shell beds, where individuals use empty snail shells for shelter and breeding.',
+    waterAndStability: 'Hard alkaline freshwater. TF&A gives the shared shell-dweller range of 24–27°C and pH 7.8–9.0. Exact GH/KH/TDS should be checked against additional species-specific sources.',
+    flowOxygenSubstrate: 'Fine sand with several empty shells per fish and stable rocks to break sightlines. Shell openings must suit the fish; keep the aquarium covered and filtration gentle enough to protect fry.',
+    socialBehaviour: 'Bolder and more combative around shells than its small size suggests. Usually kept as a pair; individuals defend their shell and surrounding sand aggressively.',
+    dietAndHealth: 'Micropredator taking zooplankton and small crustaceans. Feed fine sinking foods, small carnivore pellets and frozen/live baby brine shrimp, cyclops or daphnia. Feed modest portions once or twice daily.',
+    lifespanGrowthSourcing: 'Species-specific lifespan data need confirmation. Gold and blue ocellatus are colour forms, not separate species.',
+    breeding: 'Shell spawner. The female lays eggs inside a shell and guards them; the male defends the surrounding territory. Exact clutch and incubation data need more sources.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Best as a pair in a shell-dweller aquarium. May coexist with fish using open water or rocks in a larger Tanganyika tank, but avoid large predators and other shell defenders competing for the same floor.' },
+    southAfricaLegal: '',
+    unresolved: ['Confirm accepted taxonomy and exact species-specific GH/KH/TDS from a specialist source.', 'Male/female size and lifespan estimates need further corroboration.', 'Trade colour forms and collection-point identities need careful labelling.'],
+    sources: [
+      { label: 'Tropical Fish & Aquariums — Shell Dwellers', url: 'https://tropicalfishandaquariums.com/lake-tanganyika-cichlids/shell-dwellers/' },
+      { label: 'Tropical Fish & Aquariums — Lake Tanganyika cichlids', url: 'https://tropicalfishandaquariums.com/lake-tanganyika-cichlids/' }
+    ]
+  },
+  'lamprologus-brevis': {
+    id: 'lamprologus-brevis',
+    status: 'research-incomplete',
+    reviewedOn: '2027-01-01',
+    identification: 'Brevis Shell Dweller — Lamprologus brevis, a small Lake Tanganyika shell-dwelling cichlid. A bonded pair may share one shell; do not merge it with N. multifasciatus, N. similis or L. ocellatus.',
+    adultSizeAndFootprint: 'TF&A describes adults at about 5 cm. The exact minimum footprint and adult sex-size difference require further corroboration; provide a long sand-and-shell setup rather than a tall aquarium.',
+    originAndHabitat: 'Endemic to Lake Tanganyika shell beds, where a pair uses an empty snail shell as shelter and spawning site.',
+    waterAndStability: 'Hard alkaline freshwater. TF&A includes it among shell-dwelling Tanganyika species and gives a shared 24–27°C, pH 7.8–9.0 range. Species-specific hardness values need additional confirmation.',
+    flowOxygenSubstrate: 'Use fine sand, several shells and a stable open floor area. Provide gentle-to-moderate circulation, good biological filtration and protection for fry from filter intakes.',
+    socialBehaviour: 'A bonded pair may share one shell. Territorial defence is focused around the shell; avoid other shell dwellers in a small footprint.',
+    dietAndHealth: 'Micropredator. Offer fine sinking foods, small crustaceans and insect larvae. Feed modest portions once or twice daily and remove uneaten food.',
+    lifespanGrowthSourcing: 'Species-specific lifespan and growth rate are not established in the sources reviewed.',
+    breeding: 'Shell spawner. The pair uses the shell as a spawning site; detailed clutch size, incubation and fry development require additional species-specific sources.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Best as a bonded pair in a shell-focused Tanganyika aquarium. Avoid larger predators and competing shell dwellers in limited floor space.' },
+    southAfricaLegal: '',
+    unresolved: ['The TF&A page lists L. brevis as a common shell-dweller but does not provide a full care sheet.', 'Exact temperature, pH, GH/KH/TDS, minimum footprint, lifespan and breeding timetable need specialist verification.', 'Confirm trade identity from specimen features and source locality.'],
+    sources: [
+      { label: 'Tropical Fish & Aquariums — Shell Dwellers', url: 'https://tropicalfishandaquariums.com/lake-tanganyika-cichlids/shell-dwellers/' }
+    ]
+  }
+};
