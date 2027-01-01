@@ -5435,7 +5435,7 @@ const MARINE_ANEMONE_RESEARCH_CANDIDATES_106: CatalogueResearchCandidate[] = [
   researchUpdateBatch: 108,
   reviewedOn: '2027-01-01',
   status: 'Researched profile — care guidance available'
-}
+},
 
   {
     id: 'geosesarma-vampire-crab',
