@@ -3400,6 +3400,35 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATAL
     status: 'Research candidate — not verified for stocking advice'
   },
   {
+    id: 'za-marine-turbo-sarmaticus',
+    commonName: 'Alikreukel (Giant Periwinkle)',
+    scientificName: 'Turbo sarmaticus',
+    aliases: ['South African Turban Snail', 'Giant Pearlwinkle'],
+    category: 'Snails and molluscs',
+    subcategory: 'Grazing snails',
+    waterTypes: ['Marine'],
+    summary: 'A large, slow-growing South African marine turban snail. It is herbivorous and grazes seaweed and algae on rocky shores and in shallow coastal water.',
+    caution: 'Research-only candidate; not a completed stocking profile. Adults can become very large: a South African study reports shell length up to about 110 mm. Aquarium references describe it as maintainable, but the 160 L figure is a single-source guide rather than a validated universal minimum. It needs a mature marine system with a dependable supply of suitable macroalgae; do not assume a clean aquarium will provide enough food. No species-specific temperature target, feeding frequency, lifespan, captive-breeding protocol or universal reef-compatibility claim is assigned.',
+    sourceUrl: 'https://www.aquarium.co.za/animals/alikreukel-giant-turban',
+    batch: 99,
+    references: [
+      'https://www.aquarium.co.za/animals/alikreukel-giant-turban',
+      'https://eng.reeflex.net/tiere/12509_Turbo_sarmaticus.htm',
+      'https://www.sciencedirect.com/science/article/pii/S0044848698003159',
+      'https://www.sanparks.org/wp-content/uploads/2023/04/TMNP_MPA-State-of-Knowledge-Report_2022.pdf#page=26',
+      'https://www.marineaquariumsa.com/threads/south-african-local-marine-snails.58980/'
+    ],
+    researchNotes: [
+      'Two Oceans Aquarium identifies Turbo sarmaticus as the South African alikreukel, a slow-growing herbivorous marine snail found in intertidal pools to about 8 m and feeding mainly on seaweed and algae.',
+      'Foster (1998) reports that Turbo sarmaticus consumes several intertidal macroalgae and gives a maximum shell length of about 110 mm. The same research discusses aquarium rearing and aquaculture potential; this is not equivalent to a complete home-aquarium care protocol.',
+      'Reeflex lists the species as easy to maintain and gives 160 L as a suggested aquarium size. This is one specialist database recommendation and is retained as a reported reference, not adopted as a universal minimum.',
+      'SANParks describes the species as an abundant herbivore on rocky reefs in the lower intertidal and subtidal zones of False Bay. The species is slow-growing and should not be treated as a fast-turnover cleanup animal.',
+      'No reliable multi-source species-specific temperature range, feeding frequency, lifespan, captive-breeding protocol or universal reef-compatibility result was established. These fields remain open rather than being filled from generic Turbo-snail advice.'
+    ],
+    reviewedOn: '2027-01-01',
+    status: 'Research candidate — not verified for stocking advice'
+  },
+  {
     id: 'za-marine-cerithium-egenum',
     commonName: 'Needle Snail',
     scientificName: 'Cerithium egenum',
