@@ -2360,3 +2360,14 @@ Batch 91 contains 15 unique Freshwater-only fish: Glowlight Danio, Three-spot Go
 - Kept Green Tiger Barb as a colour form of the existing Tiger Barb entry. Kept true *Dawkinsia arulius* separate from *D. tambraparniei*, which is often traded under the same “Arulius Barb” name. Kept Denison and Spanner taxonomy aligned to the current specialist placements while retaining TF&A's alternative combinations as synonyms/references.
 - Used conservative adult aquarium footprints for the large Silver and Tinfoil Barbs; do not treat small juvenile trade sizes or volume-only estimates as adequate adult guidance.
 - Full comparison notes: `research/catalogue/fish/TFA_BARBS_CROSSCHECK_2027-01-01.md`.
+
+
+## 2027-01-01 — Tropical Fish & Aquariums danio, rasbora and minnow comparison batch 03
+
+- Compared all 30 entries in the TF&A Danio, Rasbora and Minnow family guide with the current AA freshwater inventory.
+- Added 14 missing species: Giant Danio (*Devario malabaricus*), Striped Devario (*D. aequipinnatus*), Kyathit Danio (*Danio kyathit*), Fireline Danio (*Devario sondhii*), Hengeli Rasbora (*Trigonostigma hengeli*), Strawberry Rasbora (*Boraras naevus*), Exclamation Point Rasbora (*B. urophthalmoides*), Kubotai Rasbora (*Microdevario kubotai*), Red-line Rasbora (*Trigonopoma pauciperforatum*), Red-tail Rasbora (*Rasbora borapetensis*), Brilliant Rasbora (*R. einthovenii*), Scissortail Rasbora (*R. trilineata*), Clown Rasbora (*R. kalochroma*) and Rosy Red Minnow (*Pimephales promelas*).
+- Applied TF&A family-level guidance to 26 active danio, rasbora and minnow profiles.
+- Kept *Sundadanio axelrodi*, *Brevibora dorsiocellata* and *Sawbwa resplendens* out of the active catalogue under earlier AA conservation reviews.
+- Corrected the Giant Danio trade identity: the common aquarium Giant Danio is *Devario malabaricus*; true *D. aequipinnatus* is kept as a separate Striped Devario record. Leopard and Fluorescent Danio remain *Danio rerio* forms; Emerald Dwarf Rasbora remains *Danio erythromicron* under Danios.
+- Recorded the TF&A Exclamation Point Rasbora link mismatch and the ambiguous Glowlight Rasbora trade name; species-specific values are not copied across different species.
+- Full comparison notes: `research/catalogue/fish/TFA_DANIO_RASBORA_CROSSCHECK_2027-01-01.md`.
