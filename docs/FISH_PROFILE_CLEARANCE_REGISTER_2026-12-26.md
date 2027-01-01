@@ -1648,6 +1648,9 @@ Sources: ScotCat — https://www.scotcat.com/loricariidae/aphanotorulus_emargina
 - **Fahaka Puffer** — *Tetraodon lineatus* · Puffers · Freshwater · `tetraodon-lineatus`
 - **Mbu Puffer** — *Tetraodon mbu* · Puffers · Freshwater · `tetraodon-mbu`
 
+- **Bala Shark** — *Balantiocheilos melanopterus* · Freshwater sharks · Freshwater · `balantiocheilos-melanopterus`
+- **Chinese High-fin Banded Shark** — *Myxocyprinus asiaticus* · Freshwater sharks · Freshwater · `myxocyprinus-asiaticus`
+
 ## Verification status
 
 - Source inventory and identity deduplication: Completed in GitHub source.
