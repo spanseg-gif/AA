@@ -6,6 +6,7 @@ const path = require('node:path');
 const root = path.resolve(__dirname, '..');
 const register = fs.readFileSync(path.join(root, 'docs/FISH_PROFILE_CLEARANCE_REGISTER_2026-12-26.md'), 'utf8');
 const catalogue = fs.readFileSync(path.join(root, 'src/data/aquarium-catalog.ts'), 'utf8');
+const researchCandidates = fs.readFileSync(path.join(root, 'src/data/catalogue-research.ts'), 'utf8');
 const taxonomy = fs.readFileSync(path.join(root, 'src/domain/taxonomy.ts'), 'utf8');
 const app = fs.readFileSync(path.join(root, 'src/App.tsx'), 'utf8');
 const catalogueProfiles = fs.readFileSync(path.join(root, 'src/data/catalogue-profiles.ts'), 'utf8');
@@ -255,14 +256,24 @@ test('TF&A livebearer and marine-invertebrate additions are connected once to th
   assert.ok(catalogueProfiles.includes("'poeciliopsis-gracilis': {"));
 
 
-  const whisker = byId.get('macrobrachium-lanchesteri');
-  assert.ok(whisker, 'Whisker Shrimp must be present in the active freshwater invertebrate catalogue');
-  assert.equal(whisker.mainCategory, 'Crustaceans');
-  assert.equal(whisker.primaryWaterType, 'Freshwater');
-  assert.equal(whisker.commonName, 'Whisker Shrimp');
-  assert.ok(researchCandidates.includes("id: 'macrobrachium-lanchesteri'"));
+  // Invertebrates are not part of the fish-only clearance register above.
+  // Verify the candidate seed and the canonical non-fish research-record pipeline instead.
+  const whiskerStart = researchCandidates.indexOf("id: 'macrobrachium-lanchesteri'");
+  assert.ok(whiskerStart >= 0, 'Whisker Shrimp research candidate must exist');
+  const whiskerBlockStart = researchCandidates.lastIndexOf('  {', whiskerStart);
+  const whiskerBlockEnd = researchCandidates.indexOf('\n  },', whiskerStart);
+  assert.ok(whiskerBlockStart >= 0 && whiskerBlockEnd > whiskerStart, 'Whisker Shrimp candidate block must be complete');
+  const whiskerBlock = researchCandidates.slice(whiskerBlockStart, whiskerBlockEnd);
+  assert.ok(whiskerBlock.includes("commonName: 'Whisker Shrimp'"));
+  assert.ok(whiskerBlock.includes("category: 'Crustaceans'"));
+  assert.ok(whiskerBlock.includes("waterTypes: ['Freshwater']"));
+  assert.ok(whiskerBlock.includes("batch: 111"));
   assert.ok(researchCandidates.includes('TF&A identifies its Whisker Shrimp care sheet as Macrobrachium lanchesteri'));
-  assert.ok(researchCandidates.includes("batch: 111"));
+  assert.ok(catalogue.includes('...SOURCE_RESEARCH_CANDIDATES'));
+  assert.ok(catalogue.includes('const researchRecords: CanonicalCatalogueRecord[]'));
+  assert.ok(catalogue.includes('...ALL_RESEARCH_CANDIDATES'));
+  assert.ok(catalogue.includes('...researchRecords.filter(record => record.mainCategory !== \'Fish\')'));
+  assert.ok(catalogue.includes("export const CATALOGUE_RESEARCH_CANDIDATES = AQUARIUM_CATALOG.filter(record => record.kind === 'research-candidate')"));
 
   const marineCrustaceans = fs.readFileSync(path.join(root, 'src/data/marine-crustacean-research-candidates-110.ts'), 'utf8');
   assert.ok(catalogue.includes('MARINE_CRUSTACEAN_RESEARCH_CANDIDATES_110'));
