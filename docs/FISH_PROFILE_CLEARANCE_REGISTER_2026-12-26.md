@@ -534,6 +534,18 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Sveni eartheater** — *Geophagus sveni* · Cichlids · Freshwater · `geophagus-sveni`
 - **Threadfin acara** — *Acarichthys heckelii* · Cichlids · Freshwater · `geophagus-heckelii`
 - **Viejita dwarf cichlid** — *Apistogramma viejita* · Cichlids · Freshwater · `apistogramma-viejita`
+- **Convict Cichlid** — *Amatitlania nigrofasciata* · Cichlids · Freshwater · `amatitlania-nigrofasciata`
+- **Firemouth Cichlid** — *Thorichthys meeki* · Cichlids · Freshwater · `thorichthys-meeki`
+- **Salvini Cichlid** — *Trichromis salvini* · Cichlids · Freshwater · `trichromis-salvini`
+- **Texas Cichlid** — *Herichthys cyanoguttatus* · Cichlids · Freshwater · `herichthys-cyanoguttatus`
+- **Redhead Cichlid** — *Vieja melanurus* · Cichlids · Freshwater · `vieja-melanurus`
+- **Midas Cichlid** — *Amphilophus citrinellus* · Cichlids · Freshwater · `amphilophus-citrinellus`
+- **Jaguar Cichlid** — *Parachromis managuensis* · Cichlids · Freshwater · `parachromis-managuensis`
+- **Sajica / T-bar Cichlid** — *Amatitlania sajica* · Cichlids · Freshwater · `amatitlania-sajica`
+- **Dovii / Wolf Cichlid** — *Parachromis dovii* · Cichlids · Freshwater · `parachromis-dovii`
+- **Green Guapote** — *Mayaheros beani* · Cichlids · Freshwater · `mayaheros-beani`
+- **Umbee Cichlid** — *Kronoheros umbrifer* · Cichlids · Freshwater · `kronoheros-umbrifer`
+- **Cuban Cichlid** — *Nandopsis tetracanthus* · Cichlids · Freshwater · `nandopsis-tetracanthus`
 - **Cupid Cichlid** — *Biotodoma cupido* · Cichlids · Freshwater · `biotodoma-cupido`
 - **Festivum / Flag Cichlid** — *Mesonauta festivus* · Cichlids · Freshwater · `mesonauta-festivus`
 - **Banded Severum** — *Heros severus* · Cichlids · Freshwater · `heros-severus`
