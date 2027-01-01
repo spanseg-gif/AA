@@ -42,7 +42,8 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "1. Fish identification",
         "notes": [
-          "Accepted species identity is Ancistrus claro; LDA008 is the older trade code. Do not confuse it with unidentified Ancistrus forms such as L352."
+          "Claro Bristlenose (LDA08) — Ancistrus claro. Accepted species identity is Ancistrus claro; LDA008 is the older trade code. Do not confuse it with unidentified Ancistrus forms such as L352.",
+          "Rios Claro and Coxipó in Mato Grosso, Brazil; flowing clear streams over boulders and bedrock."
         ]
       },
       {
@@ -111,16 +112,15 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "11. Special considerations",
         "notes": [
-          "Accepted species identity is Ancistrus claro; LDA008 is the older trade code. Do not confuse it with unidentified Ancistrus forms such as L352.",
-          "Confirm lifespan and fry development/first foods.",
-          "Confirm exact social grouping beyond pairs."
+          "Claro Bristlenose (LDA08) — Ancistrus claro. Accepted species identity is Ancistrus claro; LDA008 is the older trade code. Do not confuse it with unidentified Ancistrus forms such as L352.",
+          "Confirm captive lifespan and a documented fry-development/first-food schedule."
         ]
       },
       {
         "section": "12. Overall care assessment",
         "notes": [
           "Generally peaceful with suitably sized community fish sharing clean, oxygenated freshwater. Avoid crowding multiple cave-territorial catfish into a small footprint.",
-          "Research-incomplete: unresolved identity/care fields remain explicitly listed; do not infer missing values."
+          "Research-incomplete: the remaining unresolved fields are listed above; do not infer missing values."
         ]
       }
     ]
@@ -161,7 +161,8 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "1. Fish identification",
         "notes": [
-          "Coal Pleco (L350) — Peckoltia pankimpuju (described species; synonym Hemiancistrus pankimpuju). Known from the upper Amazon in Peru, including the Río Marañón type locality."
+          "Coal Pleco (L350) — Peckoltia pankimpuju (described species; synonym Hemiancistrus pankimpuju). Known from the upper Amazon in Peru, including the Río Marañón type locality.",
+          "Upper Amazon drainage, Peru; type locality is the Río Marañón near Pongo de Manseriche. Reported from deep, fast-flowing main-channel habitat."
         ]
       },
       {
@@ -230,16 +231,16 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "11. Special considerations",
         "notes": [
-          "L350 was described as Peckoltia pankimpuju; older hobby material may list it under an Ancistrinae sp. L-number. Preserve L350 as a searchable alias.",
-          "Confirm adult length, footprint and exact water range.",
-          "Verify reproductive mode, egg/fry details and captive lifespan."
+          "Coal Pleco (L350) — Peckoltia pankimpuju (described species; synonym Hemiancistrus pankimpuju). Known from the upper Amazon in Peru, including the Río Marañón type locality.",
+          "Confirm minimum aquarium footprint, GH/KH/TDS and captive lifespan.",
+          "Verify reproductive mode, egg/fry details and a reliable captive breeding record."
         ]
       },
       {
         "section": "12. Overall care assessment",
         "notes": [
           "Potentially suitable with peaceful fish that tolerate warm, oxygen-rich water. Verify adult size and ensure food reaches the bottom.",
-          "Research-incomplete: unresolved identity/care fields remain explicitly listed; do not infer missing values."
+          "Research-incomplete: the remaining unresolved fields are listed above; do not infer missing values."
         ]
       }
     ]
@@ -284,7 +285,8 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "1. Fish identification",
         "notes": [
-          "Coffee-and-cream Pleco (L096) — commonly associated with the Pseudacanthicus spinosus complex, but the L-number alone does not prove a species-level identity. ScotCat treats L096, L160 and L375 as similar forms that may be geographic variants; specialist L-number records place L160 in the Tocantins and L375 in the upper Anapu. Keep L096 distinct and do not merge these codes without locality/specimen evidence."
+          "Coffee-and-cream Pleco (L096) — commonly associated with the Pseudacanthicus spinosus complex, but the L-number alone does not prove a species-level identity. ScotCat treats L096, L160 and L375 as similar forms that may be geographic variants; specialist L-number records place L160 in the Tocantins and L375 in the upper Anapu. Keep L096 distinct and do not merge these codes without locality/specimen evidence.",
+          "Reported across parts of the Amazon basin; the L096 trade form's exact collection locality is not securely established by the sources reviewed."
         ]
       },
       {
@@ -353,17 +355,16 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "11. Special considerations",
         "notes": [
-          "L096 is used in the hobby for a form/colour variant associated with the Pseudacanthicus spinosus complex. Specialist sources state that L096, L160 and L375 may not be distinct species; treat the L-number identity cautiously.",
-          "Resolve L096/L160/L375 taxonomic status and locality.",
-          "Confirm precise adult size for the L096 form and minimum footprint.",
-          "Verify species-specific breeding and fry care."
+          "Coffee-and-cream Pleco (L096) — commonly associated with the Pseudacanthicus spinosus complex, but the L-number alone does not prove a species-level identity. ScotCat treats L096, L160 and L375 as similar forms that may be geographic variants; specialist L-number records place L160 in the Tocantins and L375 in the upper Anapu. Keep L096 distinct and do not merge these codes without locality/specimen evidence.",
+          "Confirm the L096 collection locality and whether it is P. spinosus or an undescribed close relative.",
+          "Verify L096-specific adult maximum, footprint, breeding and fry care."
         ]
       },
       {
         "section": "12. Overall care assessment",
         "notes": [
           "Only with robust, similarly sized fish in a very large aquarium. Small fish may be eaten; avoid competing large cave catfish unless the footprint and shelters are ample.",
-          "Research-incomplete: unresolved identity/care fields remain explicitly listed; do not infer missing values."
+          "Research-incomplete: the remaining unresolved fields are listed above; do not infer missing values."
         ]
       }
     ]
@@ -408,7 +409,8 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "1. Fish identification",
         "notes": [
-          "Colombian Ancistrus (LDA72/LDA072) — Ancistrus triradiatus. Specialist Ancistrus references support this identity. Catalogue conflict: Ancistrus.at also lists LDA094 as an A. triradiatus alias, while Welsfans records LDA94 as a separate unidentified Ancistrus sp. Keep LDA72 and LDA94 separate until original locality/specimens are reconciled."
+          "Colombian Ancistrus (LDA72/LDA072) — Ancistrus triradiatus. Specialist Ancistrus references support this identity. Catalogue conflict: Ancistrus.at also lists LDA094 as an A. triradiatus alias, while Welsfans records LDA94 as a separate unidentified Ancistrus sp. Keep LDA72 and LDA94 separate until original locality/specimens are reconciled.",
+          "Colombia and Venezuela, including the Orinoco/Meta drainage; found among rocks in flowing streams."
         ]
       },
       {
@@ -477,16 +479,16 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "11. Special considerations",
         "notes": [
-          "The LDA072 trade code is associated with Ancistrus triradiatus, not an unidentified Ancistrus. Keep the LDA72 alias searchable and do not merge with common bristlenose Ancistrus.",
+          "Colombian Ancistrus (LDA72/LDA072) — Ancistrus triradiatus. Specialist Ancistrus references support this identity. Catalogue conflict: Ancistrus.at also lists LDA094 as an A. triradiatus alias, while Welsfans records LDA94 as a separate unidentified Ancistrus sp. Keep LDA72 and LDA94 separate until original locality/specimens are reconciled.",
           "Confirm captive lifespan and detailed fry-rearing schedule.",
-          "Confirm footprint recommendation for adult groups."
+          "Confirm minimum footprint for adult groups and resolve the LDA094 alias conflict."
         ]
       },
       {
         "section": "12. Overall care assessment",
         "notes": [
           "Generally suitable for peaceful freshwater communities, provided tankmates do not monopolise bottom foods or harass it.",
-          "Research-incomplete: unresolved identity/care fields remain explicitly listed; do not infer missing values."
+          "Research-incomplete: the remaining unresolved fields are listed above; do not infer missing values."
         ]
       }
     ]
@@ -531,7 +533,8 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "1. Fish identification",
         "notes": [
-          "Colombian Bristlenose (LDA94) — Ancistrus sp. “LDA94”. The genus-level placement is supported by the specialist L-number database; no named species is verified. A conflicting source lists LDA094 as an alias of Ancistrus triradiatus, so do not merge it with LDA72 until original locality and specimen identity are confirmed."
+          "Colombian Bristlenose (LDA94) — Ancistrus sp. “LDA94”. The genus-level placement is supported by the specialist L-number database; no named species is verified. A conflicting source lists LDA094 as an alias of Ancistrus triradiatus, so do not merge it with LDA72 until original locality and specimen identity are confirmed.",
+          "Colombia is the reported country, but the exact collection locality is unknown."
         ]
       },
       {
@@ -561,7 +564,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "6. Feeding and nutrition",
         "notes": [
-          "Use a cautious omnivorous Ancistrus-style diet of biofilm, sinking prepared foods and vegetable matter, while confirming feeding response.",
+          "The L-number record classifies the trade form as mainly vegetarian, but a species-specific natural diet has not been established. Offer a varied sinking diet with vegetable matter and suitable animal foods.",
           "Adult feeding frequency: offer small portions once or twice daily as a starting routine; exact L-number-specific schedules are not established, so adjust to observed intake and body condition.",
           "Juvenile feeding frequency: provide smaller portions more frequently than adults and ensure subordinate fish can reach food; a species-specific schedule remains unverified.",
           "Fry feeding frequency and first foods: fry first foods and feeding intervals are unknown for most entries in this batch; do not publish a fixed schedule without breeding evidence.",
@@ -600,16 +603,16 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "11. Special considerations",
         "notes": [
-          "LDA94 is retained as an Ancistrus sp. trade form in the queue. The species-level identification was not verified; do not assign a named Ancistrus species from appearance alone.",
-          "Verify taxonomic identity and collection locality.",
-          "Confirm adult size, water range, feeding ecology and captive breeding."
+          "Colombian Bristlenose (LDA94) — Ancistrus sp. “LDA94”. The genus-level placement is supported by the specialist L-number database; no named species is verified. A conflicting source lists LDA094 as an alias of Ancistrus triradiatus, so do not merge it with LDA72 until original locality and specimen identity are confirmed.",
+          "Resolve the LDA94/LDA094 conflict with LDA72 using original locality or diagnostic specimens.",
+          "Confirm water parameters, detailed diet and captive breeding."
         ]
       },
       {
         "section": "12. Overall care assessment",
         "notes": [
           "Do not make a definitive community recommendation until identity and adult size are confirmed; avoid mixing with aggressive cave competitors.",
-          "Research-incomplete: unresolved identity/care fields remain explicitly listed; do not infer missing values."
+          "Research-incomplete: the remaining unresolved fields are listed above; do not infer missing values."
         ]
       }
     ]
@@ -649,7 +652,8 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "1. Fish identification",
         "notes": [
-          "Colombian Dolichancistrus (LDA88) — Dolichancistrus sp. Genus-level identification is supported; exact species and collection locality remain unknown."
+          "Colombian Dolichancistrus (LDA88) — Dolichancistrus sp. Genus-level identification is supported; exact species and collection locality remain unknown.",
+          "Colombian trade locality is indicated, but a precise collection drainage and habitat description were not confirmed."
         ]
       },
       {
@@ -679,7 +683,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "6. Feeding and nutrition",
         "notes": [
-          "Diet should not be assumed from other loricariids; offer a varied sinking diet and observe whether it grazes biofilm or takes invertebrate foods.",
+          "The LDA88 record classifies it as mainly herbivorous. Offer suitable vegetable-based sinking foods and natural grazing surfaces; detailed natural diet is not documented.",
           "Adult feeding frequency: offer small portions once or twice daily as a starting routine; exact L-number-specific schedules are not established, so adjust to observed intake and body condition.",
           "Juvenile feeding frequency: provide smaller portions more frequently than adults and ensure subordinate fish can reach food; a species-specific schedule remains unverified.",
           "Fry feeding frequency and first foods: fry first foods and feeding intervals are unknown for most entries in this batch; do not publish a fixed schedule without breeding evidence.",
@@ -718,16 +722,15 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "11. Special considerations",
         "notes": [
-          "LDA88 is retained as Dolichancistrus sp.; a species-level name was not verified. Do not substitute a different Dolichancistrus species.",
-          "Verify LDA88 identity and collection locality.",
-          "Confirm adult size, water parameters, diet and aquarium breeding."
+          "Colombian Dolichancistrus (LDA88) — Dolichancistrus sp. Genus-level identification is supported; exact species and collection locality remain unknown.",
+          "Confirm exact species/locality, pH/GH/KH/TDS, detailed diet and captive breeding."
         ]
       },
       {
         "section": "12. Overall care assessment",
         "notes": [
           "Not assessed confidently until species identity, adult size and flow needs are established.",
-          "Research-incomplete: unresolved identity/care fields remain explicitly listed; do not infer missing values."
+          "Research-incomplete: the remaining unresolved fields are listed above; do not infer missing values."
         ]
       }
     ]
@@ -768,7 +771,8 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "1. Fish identification",
         "notes": [
-          "Colombian Hypostomus/Cochliodon (LDA95) — retained as Hypostomus sp. / Cochliodon-group LDA95. Specialist databases use both genus labels; species-level identity and exact locality are unresolved."
+          "Colombian Hypostomus/Cochliodon (LDA95) — retained as Hypostomus sp. / Cochliodon-group LDA95. Specialist databases use both genus labels; species-level identity and exact locality are unresolved.",
+          "Colombian trade origin is indicated, but exact river basin and habitat for LDA95 remain unverified."
         ]
       },
       {
@@ -798,7 +802,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "6. Feeding and nutrition",
         "notes": [
-          "Hypostomus diets vary; do not assume a strict algae-only diet. Use varied sinking foods and observe grazing and feeding response.",
+          "The specialist record classifies LDA95 as mainly wood-eating and plant-associated. Provide suitable driftwood and a varied plant-rich sinking diet; wood alone is not nutritionally complete.",
           "Adult feeding frequency: offer small portions once or twice daily as a starting routine; exact L-number-specific schedules are not established, so adjust to observed intake and body condition.",
           "Juvenile feeding frequency: provide smaller portions more frequently than adults and ensure subordinate fish can reach food; a species-specific schedule remains unverified.",
           "Fry feeding frequency and first foods: fry first foods and feeding intervals are unknown for most entries in this batch; do not publish a fixed schedule without breeding evidence.",
@@ -837,17 +841,16 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "11. Special considerations",
         "notes": [
-          "LDA95 remains Hypostomus sp. in the current queue; no accepted species-level identification was verified.",
-          "Verify LDA95 taxon and locality.",
-          "Establish adult size and minimum footprint before making aquarium-size recommendations.",
-          "Confirm diet, water parameters and breeding."
+          "Colombian Hypostomus/Cochliodon (LDA95) — retained as Hypostomus sp. / Cochliodon-group LDA95. Specialist databases use both genus labels; species-level identity and exact locality are unresolved.",
+          "Resolve Hypostomus versus Cochliodon placement and collection locality.",
+          "Confirm water parameters, captive breeding and reliability of the 30 cm adult-size estimate."
         ]
       },
       {
         "section": "12. Overall care assessment",
         "notes": [
           "Not assessed until adult size and species identity are confirmed; do not recommend for small tanks based on the word 'pleco'.",
-          "Research-incomplete: unresolved identity/care fields remain explicitly listed; do not infer missing values."
+          "Research-incomplete: the remaining unresolved fields are listed above; do not infer missing values."
         ]
       }
     ]
@@ -884,7 +887,8 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "1. Fish identification",
         "notes": [
-          "LDA59 is treated as Lasiancistrus sp.; a species-level identification was not confirmed."
+          "Colombian Lasiancistrus (LDA59) — Lasiancistrus sp.. LDA59 is treated as Lasiancistrus sp.; a species-level identification was not confirmed.",
+          "Colombian origin is suggested by the trade label; the exact collection locality and habitat were not established."
         ]
       },
       {
@@ -953,7 +957,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "11. Special considerations",
         "notes": [
-          "LDA59 is treated as Lasiancistrus sp.; a species-level identification was not confirmed.",
+          "Colombian Lasiancistrus (LDA59) — Lasiancistrus sp.. LDA59 is treated as Lasiancistrus sp.; a species-level identification was not confirmed.",
           "Confirm identity, collection locality and habitat.",
           "Research adult size, diet, water conditions and captive breeding."
         ]
@@ -962,7 +966,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
         "section": "12. Overall care assessment",
         "notes": [
           "Not assessed confidently until size and behaviour are verified.",
-          "Research-incomplete: unresolved identity/care fields remain explicitly listed; do not infer missing values."
+          "Research-incomplete: the remaining unresolved fields are listed above; do not infer missing values."
         ]
       }
     ]
@@ -1003,7 +1007,8 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "1. Fish identification",
         "notes": [
-          "Colombian Rubbernose Pleco (LDA92) — Chaetostoma sp. The genus is supported by specialist L-number records, but exact species and collection locality are unknown."
+          "Colombian Rubbernose Pleco (LDA92) — Chaetostoma sp. The genus is supported by specialist L-number records, but exact species and collection locality are unknown.",
+          "Colombian trade locality is indicated, but exact collection drainage and altitude are not confirmed."
         ]
       },
       {
@@ -1033,7 +1038,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "6. Feeding and nutrition",
         "notes": [
-          "Biofilm/aufwuchs and small invertebrates may form part of the natural diet in the genus; supplement with suitable sinking foods and observe acceptance.",
+          "The LDA92 record classifies it as mainly vegetarian. Provide grazing surfaces and suitable vegetable-based sinking foods; exact natural diet is not documented.",
           "Adult feeding frequency: offer small portions once or twice daily as a starting routine; exact L-number-specific schedules are not established, so adjust to observed intake and body condition.",
           "Juvenile feeding frequency: provide smaller portions more frequently than adults and ensure subordinate fish can reach food; a species-specific schedule remains unverified.",
           "Fry feeding frequency and first foods: fry first foods and feeding intervals are unknown for most entries in this batch; do not publish a fixed schedule without breeding evidence.",
@@ -1072,17 +1077,16 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "11. Special considerations",
         "notes": [
-          "LDA92 is listed as Chaetostoma sp.; species-level identity is unresolved. Trade names such as rubbernose/ bulldog pleco are used for multiple Chaetostoma species.",
-          "Verify species and exact collection locality.",
-          "Confirm temperature range, adult size, flow requirement and diet.",
-          "Find captive breeding evidence."
+          "Colombian Rubbernose Pleco (LDA92) — Chaetostoma sp. The genus is supported by specialist L-number records, but exact species and collection locality are unknown.",
+          "Confirm exact species/locality and a species-specific temperature range.",
+          "Find reliable captive breeding and detailed diet evidence."
         ]
       },
       {
         "section": "12. Overall care assessment",
         "notes": [
           "Only with fish sharing its oxygen and temperature requirements; avoid warm-water tankmates if the LDA92 locality proves cool-water.",
-          "Research-incomplete: unresolved identity/care fields remain explicitly listed; do not infer missing values."
+          "Research-incomplete: the remaining unresolved fields are listed above; do not infer missing values."
         ]
       }
     ]
@@ -1123,7 +1127,8 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "1. Fish identification",
         "notes": [
-          "Colombian Zebra Pleco (L129) — Hypancistrus debilittera. Reported from the Río Bita/Río Meta system in Colombia. Often confused in trade with L340, but the forms should not be merged; Catfish Codex notes a diagnostic lower-jaw tooth-count difference."
+          "Colombian Zebra Pleco (L129) — Hypancistrus debilittera. Reported from the Río Bita/Río Meta system in Colombia. Often confused in trade with L340, but the forms should not be merged; Catfish Codex notes a diagnostic lower-jaw tooth-count difference.",
+          "Colombia, especially the Río Bita and Río Meta system; reported as the northernmost known distribution of the genus."
         ]
       },
       {
@@ -1192,17 +1197,16 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "11. Special considerations",
         "notes": [
-          "L129 is Hypancistrus debilittera. It can be confused with L340 in the trade; confirm identification rather than merging the two.",
-          "Reconcile exact collection range and locality.",
-          "Confirm GH and footprint recommendation.",
-          "Verify egg incubation, fry development and lifespan."
+          "Colombian Zebra Pleco (L129) — Hypancistrus debilittera. Reported from the Río Bita/Río Meta system in Colombia. Often confused in trade with L340, but the forms should not be merged; Catfish Codex notes a diagnostic lower-jaw tooth-count difference.",
+          "Confirm GH and minimum aquarium footprint from independent species-specific sources.",
+          "Verify egg incubation, fry development/first foods and captive lifespan."
         ]
       },
       {
         "section": "12. Overall care assessment",
         "notes": [
           "Can suit a warm freshwater community with peaceful tankmates; avoid aggressive cave competitors and ensure it receives food.",
-          "Research-incomplete: unresolved identity/care fields remain explicitly listed; do not infer missing values."
+          "Research-incomplete: the remaining unresolved fields are listed above; do not infer missing values."
         ]
       }
     ]
@@ -1242,7 +1246,8 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "1. Fish identification",
         "notes": [
-          "L251 is a Pseudancistrus sp. from the Rio Erepecuru/Cuminá region; no species-level name was verified."
+          "Cumina Pseudancistrus (L251) — Pseudancistrus sp.. L251 is a Pseudancistrus sp. from the Rio Erepecuru/Cuminá region; no species-level name was verified.",
+          "Rio Paru de Oeste (also called Rio Erepecuru/Cuminá), Pará, Brazil; clear-water Amazon tributary."
         ]
       },
       {
@@ -1272,7 +1277,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "6. Feeding and nutrition",
         "notes": [
-          "Species-specific diet not established; provide varied sinking foods and observe grazing/feeding behaviour rather than assuming a generic algae diet.",
+          "The L251 record classifies it as mainly vegetarian. Provide a varied plant-rich sinking diet and grazing surfaces.",
           "Adult feeding frequency: offer small portions once or twice daily as a starting routine; exact L-number-specific schedules are not established, so adjust to observed intake and body condition.",
           "Juvenile feeding frequency: provide smaller portions more frequently than adults and ensure subordinate fish can reach food; a species-specific schedule remains unverified.",
           "Fry feeding frequency and first foods: fry first foods and feeding intervals are unknown for most entries in this batch; do not publish a fixed schedule without breeding evidence.",
@@ -1311,16 +1316,15 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "11. Special considerations",
         "notes": [
-          "L251 is a Pseudancistrus sp. from the Rio Erepecuru/Cuminá region; no species-level name was verified.",
-          "Confirm adult size, aquarium footprint and water values.",
-          "Verify diet, behaviour and breeding from specialist L251 records."
+          "Cumina Pseudancistrus (L251) — Pseudancistrus sp.. L251 is a Pseudancistrus sp. from the Rio Erepecuru/Cuminá region; no species-level name was verified.",
+          "Confirm captive breeding, detailed natural diet and adult-size estimate from independent evidence."
         ]
       },
       {
         "section": "12. Overall care assessment",
         "notes": [
           "Not assessed until adult size and behaviour are confirmed; avoid pairing with territorial catfish in limited space.",
-          "Research-incomplete: unresolved identity/care fields remain explicitly listed; do not infer missing values."
+          "Research-incomplete: the remaining unresolved fields are listed above; do not infer missing values."
         ]
       }
     ]
@@ -1361,7 +1365,8 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "1. Fish identification",
         "notes": [
-          "L520 is traded as Pseudacanthicus sp.; a verified species-level identification was not established. Keep the L-number as the primary identity."
+          "Curuá Cactus Pleco (L520) — Pseudacanthicus sp.. L520 is traded as Pseudacanthicus sp.; a verified species-level identification was not established. Keep the L-number as the primary identity.",
+          "Rio Curuá near Alenquer, Pará, Brazil; clear-water Amazon drainage."
         ]
       },
       {
@@ -1391,7 +1396,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "6. Feeding and nutrition",
         "notes": [
-          "Likely needs a varied omnivorous/carnivorous sinking diet, but L520-specific natural diet evidence was not found. Avoid describing it as an algae eater.",
+          "Classified as mainly carnivorous. Offer quality sinking foods and suitable animal-based foods; do not treat it as an algae-cleaning pleco.",
           "Adult feeding frequency: offer small portions once or twice daily as a starting routine; exact L-number-specific schedules are not established, so adjust to observed intake and body condition.",
           "Juvenile feeding frequency: provide smaller portions more frequently than adults and ensure subordinate fish can reach food; a species-specific schedule remains unverified.",
           "Fry feeding frequency and first foods: fry first foods and feeding intervals are unknown for most entries in this batch; do not publish a fixed schedule without breeding evidence.",
@@ -1430,17 +1435,16 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "11. Special considerations",
         "notes": [
-          "L520 is traded as Pseudacanthicus sp.; a verified species-level identification was not established. Keep the L-number as the primary identity.",
-          "Verify species identity and adult size.",
-          "Confirm habitat, water parameters, diet and breeding.",
-          "Establish minimum aquarium footprint."
+          "Curuá Cactus Pleco (L520) — Pseudacanthicus sp.. L520 is traded as Pseudacanthicus sp.; a verified species-level identification was not established. Keep the L-number as the primary identity.",
+          "Confirm species-level identity and a precise adult maximum.",
+          "Verify GH/KH/TDS and fry-rearing details."
         ]
       },
       {
         "section": "12. Overall care assessment",
         "notes": [
           "Cautious/conditional only; do not house with small fish or competing territorial plecos until size and temperament are known.",
-          "Research-incomplete: unresolved identity/care fields remain explicitly listed; do not infer missing values."
+          "Research-incomplete: the remaining unresolved fields are listed above; do not infer missing values."
         ]
       }
     ]
@@ -1485,7 +1489,8 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "1. Fish identification",
         "notes": [
-          "L496 is retained as Peckoltia sp. from the Curuá region; no species-level name was verified."
+          "Curuá Peckoltia (L496) — Peckoltia sp.. L496 is retained as Peckoltia sp. from the Curuá region; no species-level name was verified.",
+          "Rio Curuá, at Cachoeira da Lontra, Pará, Brazil; Amazon drainage."
         ]
       },
       {
@@ -1554,16 +1559,16 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "11. Special considerations",
         "notes": [
-          "L496 is retained as Peckoltia sp. from the Curuá region; no species-level name was verified.",
-          "Verify taxonomic identity, adult size and minimum footprint.",
-          "Confirm water range, natural diet and breeding details."
+          "Curuá Peckoltia (L496) — Peckoltia sp.. L496 is retained as Peckoltia sp. from the Curuá region; no species-level name was verified.",
+          "Confirm species-level identity, detailed natural diet and water chemistry beyond temperature.",
+          "Verify fry development and first foods."
         ]
       },
       {
         "section": "12. Overall care assessment",
         "notes": [
           "Potentially compatible with peaceful fish if size and water needs match; avoid overstocking caves and bottom-feeding space.",
-          "Research-incomplete: unresolved identity/care fields remain explicitly listed; do not infer missing values."
+          "Research-incomplete: the remaining unresolved fields are listed above; do not infer missing values."
         ]
       }
     ]
@@ -1607,7 +1612,8 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "1. Fish identification",
         "notes": [
-          "L483 is traded as Panaqolus sp. from the Curuá-Una region; species-level identity is unresolved."
+          "Curuá-Una Panaqolus (L483) — Panaqolus sp.. L483 is traded as Panaqolus sp. from the Curuá-Una region; species-level identity is unresolved.",
+          "Rio Curuá-Una, Pará, Brazil, as indicated by the L-number trade record."
         ]
       },
       {
@@ -1676,17 +1682,15 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "11. Special considerations",
         "notes": [
-          "L483 is traded as Panaqolus sp. from the Curuá-Una region; species-level identity is unresolved.",
-          "Confirm L483 identity, adult size and aquarium footprint.",
-          "Verify whether wood is a required dietary component and establish feeding balance.",
-          "Confirm water parameters and breeding."
+          "Curuá-Una Panaqolus (L483) — Panaqolus sp.. L483 is traded as Panaqolus sp. from the Curuá-Una region; species-level identity is unresolved.",
+          "Confirm fry development/first foods and nutritional balance alongside wood."
         ]
       },
       {
         "section": "12. Overall care assessment",
         "notes": [
           "Not assessed confidently until adult size and feeding needs are verified; ensure tankmates do not outcompete it.",
-          "Research-incomplete: unresolved identity/care fields remain explicitly listed; do not infer missing values."
+          "Research-incomplete: the remaining unresolved fields are listed above; do not infer missing values."
         ]
       }
     ]
@@ -1731,7 +1735,8 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "1. Fish identification",
         "notes": [
-          "Curuá-Una Panaqolus (L484) — Panaqolus sp. “Curuá-Una”. L484 is a separate L-number from L483, although both are reported from the Rio Curuá-Una. A shared river name does not establish that they are the same species; retain separate records."
+          "Curuá-Una Panaqolus (L484) — Panaqolus sp. “Curuá-Una”. L484 is a separate L-number from L483, although both are reported from the Rio Curuá-Una. A shared river name does not establish that they are the same species; retain separate records.",
+          "Rio Curuá-Una, Pará, Brazil; the available L-number record confirms the river but gives no detailed microhabitat."
         ]
       },
       {
@@ -1761,7 +1766,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "6. Feeding and nutrition",
         "notes": [
-          "Panaqolus-type wood-associated feeding is plausible but not established for this L-number in the sources reviewed. Provide wood and varied sinking foods while monitoring condition.",
+          "Panaqolus species are commonly wood-associated, but L484-specific dietary evidence was not found. Do not publish wood dependence as a confirmed species trait.",
           "Adult feeding frequency: offer small portions once or twice daily as a starting routine; exact L-number-specific schedules are not established, so adjust to observed intake and body condition.",
           "Juvenile feeding frequency: provide smaller portions more frequently than adults and ensure subordinate fish can reach food; a species-specific schedule remains unverified.",
           "Fry feeding frequency and first foods: fry first foods and feeding intervals are unknown for most entries in this batch; do not publish a fixed schedule without breeding evidence.",
@@ -1800,16 +1805,16 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "11. Special considerations",
         "notes": [
-          "L484 is a separate L-number from L483; do not merge the two without taxonomic evidence. It is traded as Panaqolus sp. from the Curuá-Una region.",
-          "Confirm L484 taxonomy and how it differs from L483.",
-          "Verify adult size, water values, wood dependence and breeding."
+          "Curuá-Una Panaqolus (L484) — Panaqolus sp. “Curuá-Una”. L484 is a separate L-number from L483, although both are reported from the Rio Curuá-Una. A shared river name does not establish that they are the same species; retain separate records.",
+          "Obtain original L484 description or diagnostic comparison with L483.",
+          "Confirm adult size, aquarium footprint, water values, natural diet and captive breeding."
         ]
       },
       {
         "section": "12. Overall care assessment",
         "notes": [
           "Cautious community assessment only until size and behaviour are established; avoid crowding bottom shelters.",
-          "Research-incomplete: unresolved identity/care fields remain explicitly listed; do not infer missing values."
+          "Research-incomplete: the remaining unresolved fields are listed above; do not infer missing values."
         ]
       }
     ]
@@ -1853,7 +1858,8 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "1. Fish identification",
         "notes": [
-          "L288 is a Peckoltia sp. from the Rio Curuá-Una; the L-number remains the safest catalogue identity rather than an unsupported species name."
+          "Curuá-Una Peckoltia (L288) — Peckoltia sp.. L288 is a Peckoltia sp. from the Rio Curuá-Una; the L-number remains the safest catalogue identity rather than an unsupported species name.",
+          "Rio Curuá-Una and Rio Uruará, Pará, Brazil."
         ]
       },
       {
@@ -1922,16 +1928,15 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "11. Special considerations",
         "notes": [
-          "L288 is a Peckoltia sp. from the Rio Curuá-Una; the L-number remains the safest catalogue identity rather than an unsupported species name.",
-          "Confirm adult size range from additional independent source.",
-          "Verify fry incubation and first-food schedule and lifespan."
+          "Curuá-Una Peckoltia (L288) — Peckoltia sp.. L288 is a Peckoltia sp. from the Rio Curuá-Una; the L-number remains the safest catalogue identity rather than an unsupported species name.",
+          "Confirm fry incubation/first-food schedule and captive lifespan."
         ]
       },
       {
         "section": "12. Overall care assessment",
         "notes": [
           "Generally peaceful with suitable community fish; ensure it receives meaty sinking foods and provide adequate cave space.",
-          "Research-incomplete: unresolved identity/care fields remain explicitly listed; do not infer missing values."
+          "Research-incomplete: the remaining unresolved fields are listed above; do not infer missing values."
         ]
       }
     ]
@@ -1972,7 +1977,8 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "1. Fish identification",
         "notes": [
-          "Cute Pleco (L094) — Aphanotorulus ammophilus. L094 and L123 are confirmed to be the same species; retain L123 as a searchable alias and do not create a second fish record."
+          "Cute Pleco (L094) — Aphanotorulus ammophilus. L094 and L123 are confirmed to be the same species; retain L123 as a searchable alias and do not create a second fish record.",
+          "Tributaries of the Río Orinoco in Venezuela and Colombia. The species name refers to its preference for sandy habitats; provide a fine-sand area."
         ]
       },
       {
@@ -2041,16 +2047,16 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "11. Special considerations",
         "notes": [
-          "L094 and L123 are the same species, Aphanotorulus ammophilus; L123 is an earlier/alternate L-number. Merge L094/L123 as searchable aliases, not separate fish.",
-          "Confirm water pH/GH and minimum footprint.",
-          "Verify fry development, first foods and lifespan."
+          "Cute Pleco (L094) — Aphanotorulus ammophilus. L094 and L123 are confirmed to be the same species; retain L123 as a searchable alias and do not create a second fish record.",
+          "Confirm species-specific pH/GH and minimum footprint.",
+          "Verify fry development, first foods and captive lifespan."
         ]
       },
       {
         "section": "12. Overall care assessment",
         "notes": [
           "Potentially suitable with peaceful fish sharing warm freshwater conditions; provide adequate floor space and avoid food competition.",
-          "Research-incomplete: unresolved identity/care fields remain explicitly listed; do not infer missing values."
+          "Research-incomplete: the remaining unresolved fields are listed above; do not infer missing values."
         ]
       }
     ]
@@ -2091,7 +2097,8 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "1. Fish identification",
         "notes": [
-          "Dotted Snake Pleco (L256) — Lithoxus sp. The specialist L-number database identifies the genus and locality; no accepted species-level name was verified."
+          "Dotted Snake Pleco (L256) — Lithoxus sp. The specialist L-number database identifies the genus and locality; no accepted species-level name was verified.",
+          "Rio Paru de Oeste (also called Rio Erepecuru), Pará, Brazil; Trombetas/Amazon drainage."
         ]
       },
       {
@@ -2160,17 +2167,16 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "11. Special considerations",
         "notes": [
-          "L256 is traded as Lithoxus sp.; the species-level name was not verified in this research pass.",
-          "Verify species identity, locality and adult size.",
-          "Confirm water temperature, current and diet from species-specific sources.",
-          "Find breeding evidence."
+          "Dotted Snake Pleco (L256) — Lithoxus sp. The specialist L-number database identifies the genus and locality; no accepted species-level name was verified.",
+          "Confirm exact Lithoxus species identity and a second independent adult-size source.",
+          "Find reliable captive breeding evidence and confirm detailed current/oxygen requirements."
         ]
       },
       {
         "section": "12. Overall care assessment",
         "notes": [
           "Only with fish that share its likely high-oxygen, current-rich conditions; avoid warm, low-flow community assumptions.",
-          "Research-incomplete: unresolved identity/care fields remain explicitly listed; do not infer missing values."
+          "Research-incomplete: the remaining unresolved fields are listed above; do not infer missing values."
         ]
       }
     ]
@@ -2215,7 +2221,8 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "1. Fish identification",
         "notes": [
-          "Dragon Hi-fin Pleco (L234) — locality-dependent trade identity. Seriously Fish treats the São Francisco L234 as an unidentified Megalancistrus sp.; it separates it from M. parananus (L113), native to the Paraná/Paraguay/Uruguay drainages. Some aquarium trade literature still applies L234 to M. parananus. Do not publish L234 as M. parananus unless locality/identity is verified."
+          "Dragon Hi-fin Pleco (L234) — locality-dependent trade identity. Seriously Fish treats the São Francisco L234 as an unidentified Megalancistrus sp.; it separates it from M. parananus (L113), native to the Paraná/Paraguay/Uruguay drainages. Some aquarium trade literature still applies L234 to M. parananus. Do not publish L234 as M. parananus unless locality/identity is verified.",
+          "São Francisco River system, eastern Brazil, for the L234 form described by Seriously Fish. Other trade fish called L234 may be M. parananus from a different drainage."
         ]
       },
       {
@@ -2284,17 +2291,16 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "11. Special considerations",
         "notes": [
-          "L234 is taxonomically ambiguous in aquarium literature: the current specialist profile treats L234 from the São Francisco system as an unidentified Megalancistrus sp.; older trade use also applied L234 to M. parananus (L113). Do not merge these without locality/identity evidence.",
-          "Resolve L234 identity by collection locality; distinguish São Francisco form from M. parananus/L113 trade usage.",
-          "Confirm exact adult maximum and husbandry for any locality-specific form.",
-          "Verify captive breeding and lifespan."
+          "Dragon Hi-fin Pleco (L234) — locality-dependent trade identity. Seriously Fish treats the São Francisco L234 as an unidentified Megalancistrus sp.; it separates it from M. parananus (L113), native to the Paraná/Paraguay/Uruguay drainages. Some aquarium trade literature still applies L234 to M. parananus. Do not publish L234 as M. parananus unless locality/identity is verified.",
+          "Verify locality and specimen identity before assigning the São Francisco form or M. parananus/L113.",
+          "Confirm captive breeding and lifespan for the locality-specific form."
         ]
       },
       {
         "section": "12. Overall care assessment",
         "notes": [
           "Not recommended for typical home aquaria due to exceptional adult size and space needs. Taxonomic confusion makes seller labels especially unreliable.",
-          "Research-incomplete: unresolved identity/care fields remain explicitly listed; do not infer missing values."
+          "Research-incomplete: the remaining unresolved fields are listed above; do not infer missing values."
         ]
       }
     ]
@@ -2343,7 +2349,8 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "1. Fish identification",
         "notes": [
-          "Dwarf Spiny Pleco (L280) — Hypancistrus vandragti. Originally described as Micracanthicus vandragti in 2011; later taxonomic work transferred it to Hypancistrus. Retain Micracanthicus vandragti as a searchable synonym."
+          "Dwarf Spiny Pleco (L280) — Hypancistrus vandragti. Originally described as Micracanthicus vandragti in 2011; later taxonomic work transferred it to Hypancistrus. Retain Micracanthicus vandragti as a searchable synonym.",
+          "Known from the lower Ventuari River and the Orinoco near its confluence with the Ventuari in Venezuela. Some hobby sources report Colombian imports, but the confirmed distribution is more restricted."
         ]
       },
       {
@@ -2412,17 +2419,16 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "11. Special considerations",
         "notes": [
-          "L280 was originally described as Micracanthicus vandragti; later taxonomic work transferred it to Hypancistrus vandragti. Retain Micracanthicus vandragti as a searchable synonym.",
-          "Confirm accepted taxonomy across current catalogues and distribution.",
-          "Verify minimum footprint, group size and captive breeding.",
-          "Confirm a species-specific captive diet."
+          "Dwarf Spiny Pleco (L280) — Hypancistrus vandragti. Originally described as Micracanthicus vandragti in 2011; later taxonomic work transferred it to Hypancistrus. Retain Micracanthicus vandragti as a searchable synonym.",
+          "Verify a reliable minimum footprint and group size.",
+          "Confirm captive breeding details and a species-specific captive diet."
         ]
       },
       {
         "section": "12. Overall care assessment",
         "notes": [
           "Potentially suitable with peaceful small fish sharing warm, oxygen-rich freshwater; avoid large predators and food competition.",
-          "Research-incomplete: unresolved identity/care fields remain explicitly listed; do not infer missing values."
+          "Research-incomplete: the remaining unresolved fields are listed above; do not infer missing values."
         ]
       }
     ]
