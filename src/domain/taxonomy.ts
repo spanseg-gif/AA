@@ -75,6 +75,18 @@ export const CHEMISTRY_DIRECTORY: ChemistryDirectoryCategory[] = [
     ],
   },
   {
+    id: 'water-quality-maintenance',
+    label: 'Water Quality and Maintenance',
+    description: 'Understand biological filtration, testing, water changes, cloudy water, algae and oxygenation.',
+    subcategories: [
+      { id: 'nitrogen-cycle', label: 'Nitrogen cycle and biological filtration', description: 'How ammonia, nitrite and nitrate change, how filter bacteria work, and how to recognise a completed cycle.' },
+      { id: 'water-testing', label: 'Water testing and reading trends', description: 'Test methods, units, source water, repeat readings and interpreting parameters together.' },
+      { id: 'water-changes', label: 'Water changes and maintenance', description: 'Prepare replacement water, maintain filters and set a routine based on the aquarium.' },
+      { id: 'cloudy-algae', label: 'Cloudy water and algae', description: 'Identify water appearance changes and correct likely causes before using clarifiers or algaecides.' },
+      { id: 'oxygenation', label: 'Oxygen and surface movement', description: 'Recognise gasping and check aeration, circulation, temperature and water quality.' },
+    ],
+  },
+  {
     id: 'water-preparation',
     label: 'Water Preparation and Treatment',
     description: 'Prepare source water and choose products according to the actual problem and label.',
