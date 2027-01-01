@@ -67,6 +67,19 @@ export default function MyAquarium({onTanksChange,onSelectTank,onCheckAddition}:
      <div className="tank-card-actions"><button className="text-button" onClick={()=>{const closing=open===t.id;setOpen(closing?'':t.id);if(!closing)setExpanded(v=>v.includes('inhabitants-'+t.id)?v:[...v,'inhabitants-'+t.id]);onSelectTank?.(t.id);}}>{open===t.id?'Close workspace':'Open tank workspace'} <ChevronRight size={14}/></button><button className="text-button danger-text" onClick={()=>delTank(t.id)}><Trash2 size={13}/> Delete tank</button></div>
      {open===t.id&&<div className="tank-workspace">
       <p className="tank-learning-intro">A compact overview for this tank. Open only the section you want to work with.</p>
+      <section className="tank-dashboard-block tank-maintenance-guide">
+       <div className="tank-dashboard-content">
+        <strong>Routine tank checks</strong>
+        <ul>
+         <li><b>Daily:</b> check that the filter, heater/chiller and circulation are running; observe breathing, swimming and appetite; remove uneaten food or obvious decay.</li>
+         <li><b>Weekly or according to test trends:</b> test ammonia, nitrite, nitrate and pH; record results and compare them with previous readings. Test more often in new or unstable tanks.</li>
+         <li><b>Water changes:</b> use a routine suited to stocking and water readings. Prepare replacement water with the correct conditioner and closely matched temperature; match salinity for marine and brackish systems.</li>
+         <li><b>Filter care:</b> check flow regularly. Clean media only as needed and preserve established biological media; do not replace or sterilise all filter media at once.</li>
+         <li><b>When something changes:</b> record new livestock, feeding, maintenance, power interruptions, equipment changes and any treatment so later problems can be compared with the timeline.</li>
+        </ul>
+        <p className="topic-help">Supporting reference: <a href="https://tropicalfishandaquariums.com/aquarium-setup/" target="_blank" rel="noreferrer">Tropical Fish &amp; Aquariums — Aquarium Setup</a> and <a href="https://tropicalfishandaquariums.com/water-quality/" target="_blank" rel="noreferrer">Water Quality</a>. Adapt routines to the actual tank and inhabitants.</p>
+       </div>
+      </section>
       <section className="tank-dashboard-block">
        <button className="tank-dashboard-toggle" onClick={()=>toggle('water-'+t.id)}><span><strong>Water parameters</strong><small>{t.waterType||'Water type not entered'} · {t.volume?t.volume+' L':'Volume not entered'} · {[t.parameters?.temperature&&'Temp '+t.parameters.temperature+'°C',t.parameters?.ph&&'pH '+t.parameters.ph].filter(Boolean).join(' · ')||'No readings entered yet'}</small></span><b>{expanded.includes('water-'+t.id)?'−':'+'}</b></button>
        {expanded.includes('water-'+t.id)&&<div className="tank-dashboard-content"><div className="tank-detail-grid">{fields.filter(f=>['waterType','volume','temperature','ph','gh','kh','tds','salinity','ammonia','nitrite','nitrate'].includes(f[0])).map(f=>renderField(f))}</div></div>}
