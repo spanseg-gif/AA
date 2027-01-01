@@ -135,6 +135,12 @@ const REGISTERED_FISH_PRIMARY_WATER_OVERRIDES: Record<string, 'Freshwater' | 'Br
   'selenotoca-multifasciata': 'Marine',
   'omobranchus-zebra': 'Brackish',
   'pseudomugil-cyanodorsalis': 'Brackish',
+  // Captive guidance supports freshwater adaptation; retain brackish habitat as a compatibility note.
+  'pseudomugil-inconspicuus': 'Freshwater',
+  // Adults are maintained in brackish water; marine tolerance is secondary.
+  'ariopsis-seemanni': 'Brackish',
+  // Specialist aquarium guidance prefers brackish water; freshwater entry is tidal.
+  'butis-butis': 'Brackish',
 };
 
 const REGISTERED_FISH_WATER_TYPE_PENDING = new Set([
