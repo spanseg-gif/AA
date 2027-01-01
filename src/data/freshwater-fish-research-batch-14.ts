@@ -1634,129 +1634,146 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
     "id": "pleco-l484",
     "status": "research-incomplete",
     "reviewedOn": "2027-01-01",
-    "identification": "Curuá-Una Panaqolus (L484) — Panaqolus sp. “Curuá-Una”. DATZ 11/2015 introduced L483 and L484 as two separate L-number designations from the same Rio Curuá-Una. This confirms separate trade identities, not that they are the same species. Keep separate until diagnostic comparison or formal description is available.",
-    "adultSizeAndFootprint": "No reliable adult-size or minimum-footprint value was available for L484. Do not copy L483's size or aquarium recommendation.",
-    "originAndHabitat": "Rio Curuá-Una, Pará, Brazil. The original L-number list confirms the river but gives no detailed microhabitat.",
-    "waterAndStability": "Freshwater. L484-specific temperature, pH, GH, KH and TDS values were not published in the sources reviewed.",
-    "flowOxygenSubstrate": "Provide clean, oxygenated water, caves and wood/rock structure. Confirm wood preference rather than assuming identical care to L483.",
-    "socialBehaviour": "L484-specific behaviour not documented sufficiently; provide multiple refuges and observe territorial interactions.",
-    "dietAndHealth": "Panaqolus species are commonly wood-associated, but L484-specific dietary evidence was not found. Do not publish wood dependence as a confirmed species trait.",
-    "lifespanGrowthSourcing": "Unknown.",
-    "breeding": "No verified L484-specific breeding protocol found.",
+    "identification": "Curuá-Una Panaqolus (L484) — Panaqolus sp. from the Rio Curuá-Una, Pará, Brazil. “Santarem Prince Pleco” is a trade/common name supplied in recent hobby material, but its consistent use for L484 has not yet been independently confirmed across specialist databases. DATZ 11/2015 lists L483 and L484 as separate L-number designations from the same river; retain separate catalogue identities. This does not by itself prove they are different formally described species.",
+    "adultSizeAndFootprint": "No reliable L484-specific adult size or minimum aquarium footprint was found in the specialist L-number records. Do not apply L483's approximately 13 cm total length or 100 cm tank recommendation to L484. A 10–15 cm estimate appears in general hobby guidance supplied for this fish but remains unverified for L484.",
+    "originAndHabitat": "Rio Curuá-Una, Pará, Brazil, in the Amazon drainage. Specialist records confirm the river; detailed microhabitat and exact collection locality are not established in the sources reviewed. Santarém is a regional trade label, not a verified precise collection locality.",
+    "waterAndStability": "Freshwater. No L484-specific temperature, pH, GH, KH or TDS values were published in the specialist L-number entry. The 25–29°C and pH 6.0–7.2 figures supplied in general hobby guidance are provisional genus-level suggestions, not a verified L484 range. Maintain stable, clean water and strong oxygenation while species-specific values remain unresolved.",
+    "flowOxygenSubstrate": "Provide strong biological filtration, good water movement and reliable oxygenation. General Panaqolus husbandry sources note substantial waste production associated with wood grazing. Provide secure caves and a substantial driftwood/wood structure with open swimming space. Avoid presenting a fixed 30 × 30 cm floor allowance per fish as an L484-validated requirement.",
+    "socialBehaviour": "L484-specific temperament and social behaviour remain undocumented. General Panaqolus guidance describes peaceful behaviour toward other community fish but possible territorial disputes between males or around caves. Provide multiple shelters and monitor interactions; do not assume a fixed group size is proven for L484.",
+    "dietAndHealth": "General Panaqolus husbandry indicates a wood-associated, predominantly plant-based diet. Until L484-specific feeding observations are available, provide suitable aquarium-safe driftwood continuously as a grazing resource, plus sinking wood-eater/vegetable foods and blanched vegetables such as courgette or sweet potato. Keep animal-protein foods occasional and modest rather than making them a staple. Do not rely on wood alone. Expect substantial waste; maintain strong biological filtration, good flow, oxygenation and regular removal of uneaten food.",
+    "lifespanGrowthSourcing": "Captive lifespan and growth rate not verified. Hobby trade material describes L484 as uncommon, but reliable South African availability was not established; do not publish special-order or import claims as confirmed local availability.",
+    "breeding": "No verified L484-specific captive breeding protocol or fry-development schedule found. General Panaqolus references describe cave use and male odontode development, but these should not be presented as confirmed L484 breeding observations.",
     "communitySuitability": {
       "verdict": "Conditional",
-      "reason": "Cautious community assessment only until size and behaviour are established; avoid crowding bottom shelters."
+      "reason": "Potentially suitable with peaceful community fish that tolerate warm, clean, well-oxygenated freshwater. Adult size and exact water range remain unverified. Provide enough bottom space and caves, avoid competing wood-eating plecos where feeding access is uncertain, and account for the high waste load associated with wood-grazing Panaqolus."
     },
     "southAfricaLegal": "",
     "unresolved": [
-      "Find the original L484 DATZ presentation or diagnostic specimen comparison to establish whether it is a distinct species from L483.",
-      "Confirm adult size, aquarium footprint, water values, natural diet and captive breeding."
+      "Verify whether “Santarem Prince Pleco” is an established and consistently applied common name for L484 rather than a seller-specific label.",
+      "Confirm adult size, aquarium footprint and L484-specific temperature, pH, GH, KH and TDS from a specialist species record.",
+      "Find species-specific dietary observations, captive breeding evidence, egg/fry details and a reliable first-food schedule.",
+      "Confirm exact locality and natural microhabitat beyond the Rio Curuá-Una record."
     ],
     "sources": [
       {
-        "label": "Welsfans L-number database",
-        "url": "https://www.welse.net/seiten/l_nummern_liste401bis500.htm"
-      },
-      {
-        "label": "Welsfans L-number database",
+        "label": "Welsfans L-number database — L484 locality and separate L-number record",
         "url": "https://www.suedamerikafans.de/en/wels-datenbank/l-nummern/"
       },
       {
-        "label": "Panaqolus.at",
-        "url": "https://www.panaqolus.at/panaqolus/"
+        "label": "Welsfans Panaqolus genus database — L483 and L484 entries",
+        "url": "https://www.suedamerikafans.de/en/wels-datenbank/welsgattung/?gattung=44"
       },
       {
-        "label": "L-Welse original L-number list (L483 and L484 separate entries)",
-        "url": "https://l-welse.com/index.php?page=l5"
-      },
-      {
-        "label": "DATZ 11/2015 L-number announcement",
+        "label": "DATZ 11/2015 L-number announcement — L483 and L484 listed separately",
         "url": "https://www.suedamerikafans.de/en/datz-112015-wels-presseschau/"
+      },
+      {
+        "label": "Panaqolus.at — L484 distribution records",
+        "url": "https://www.panaqolus.at/verbreitung/"
+      },
+      {
+        "label": "PlanetCatfish — Panaqolus genus reference",
+        "url": "https://www.planetcatfish.com/arn/genus.php?genus_id=762"
+      },
+      {
+        "label": "Aquatic Republic — L484 hobby reference supplied for review",
+        "url": "https://www.aquaticrepublic.com/arn/species.php?species_id=6568"
+      },
+      {
+        "label": "Jason's Plecos & Cichlids — L484 trade listing supplied for review",
+        "url": "https://jasonsplecoscichlids.com/products/l484-santarem-prince-pleco-panaqolus-sp-for-sale-online"
+      },
+      {
+        "label": "Aquarium World — general Panaqolus care, wood grazing, filtration and oxygenation",
+        "url": "https://aquariumworld.nz/forums/fish/articles-guides/tropical-freshwater/the-canoe-eaters-panaques-and-panaqolus-r11/"
+      },
+      {
+        "label": "Exotic Zoo — general Panaqolus care and sexing guidance",
+        "url": "https://www.exotic-zoo.info/keeping-the-l-number-plecos.html"
       }
     ],
     "appliedResearchNotes": [
       {
         "section": "1. Fish identification",
         "notes": [
-          "Curuá-Una Panaqolus (L484) — Panaqolus sp. “Curuá-Una”. DATZ 11/2015 introduced L483 and L484 as two separate L-number designations from the same Rio Curuá-Una. This confirms separate trade identities, not that they are the same species. Keep separate until diagnostic comparison or formal description is available.",
-          "Rio Curuá-Una, Pará, Brazil. The original L-number list confirms the river but gives no detailed microhabitat."
+          "Curuá-Una Panaqolus (L484) — Panaqolus sp. from the Rio Curuá-Una, Pará, Brazil. “Santarem Prince Pleco” is a trade/common name supplied in recent hobby material, but its consistent use for L484 has not yet been independently confirmed across specialist databases.",
+          "DATZ 11/2015 lists L483 and L484 as separate L-number designations from the same river. Retain separate catalogue identities; this does not prove they are formally described as different species."
         ]
       },
       {
         "section": "2. Physical characteristics",
         "notes": [
-          "No reliable adult-size or minimum-footprint value was available for L484. Do not copy L483's size or aquarium recommendation."
+          "L484-specific adult size is not established. The 10–15 cm figure supplied in general hobby material is provisional and must not be displayed as a verified species measurement."
         ]
       },
       {
         "section": "3. Aquarium size and environment",
         "notes": [
-          "Provide clean, oxygenated water, caves and wood/rock structure. Confirm wood preference rather than assuming identical care to L483."
+          "Provide caves, substantial wood structure, strong biological filtration, good water movement and reliable oxygenation. General Panaqolus sources report substantial waste from wood grazing. A minimum tank length or fixed floor allowance for L484 is not established."
         ]
       },
       {
         "section": "4. Water parameters",
         "notes": [
-          "Freshwater. L484-specific temperature, pH, GH, KH and TDS values were not published in the sources reviewed."
+          "Freshwater. L484-specific temperature, pH, GH, KH and TDS remain unverified. The 25–29°C and pH 6.0–7.2 figures are provisional genus-level guidance only."
         ]
       },
       {
         "section": "5. Substrate and aquarium layout",
         "notes": [
-          "Provide clean, oxygenated water, caves and wood/rock structure. Confirm wood preference rather than assuming identical care to L483."
+          "Use a stable substrate with secure caves and wood tangles. Leave clear routes between shelters and enough open floor space; the precise L484 footprint requirement is unknown."
         ]
       },
       {
         "section": "6. Feeding and nutrition",
         "notes": [
-          "Panaqolus species are commonly wood-associated, but L484-specific dietary evidence was not found. Do not publish wood dependence as a confirmed species trait.",
-          "Adult feeding frequency: offer small portions once or twice daily as a starting routine; exact L-number-specific schedules are not established, so adjust to observed intake and body condition.",
-          "Juvenile feeding frequency: provide smaller portions more frequently than adults and ensure subordinate fish can reach food; a species-specific schedule remains unverified.",
-          "Fry feeding frequency and first foods: fry first foods and feeding intervals are unknown for most entries in this batch; do not publish a fixed schedule without breeding evidence.",
-          "Breeding and recovery feeding: condition adults with a varied, species-appropriate diet before breeding; no measured ration has been verified.",
-          "Portion sizes and signs of inadequate or excessive feeding: offer only what is consumed promptly; remove leftovers and monitor belly profile, body condition and waste.",
-          "Food variety, suitable food types, rotation and nutritional balance: Provide wood and a varied sinking diet provisionally; do not treat L483 and L484 as interchangeable.",
-          "Food size, preparation and suitable prepared foods: use sinking foods sized for the fish; soften or break larger pellets/tablets and place food near shelters where needed.",
-          "Natural diet, feeding classification and feeding adaptations: Panaqolus-type wood-associated feeding is plausible but not established for this L-number in the sources reviewed. Provide wood and varied sinking foods while monitoring condition.",
-          "Feeding behaviour, food access and feeding management: observe each fish feeding, distribute food to reduce monopolisation and remove uneaten food."
+          "General Panaqolus husbandry describes wood-associated feeding and a predominantly plant-based diet. Provide suitable aquarium-safe driftwood continuously as a grazing resource, together with sinking wood-eater foods and blanched vegetables such as courgette or sweet potato. Do not rely on wood alone; keep animal-protein foods occasional and modest.",
+          "Adult feeding frequency: no L484-specific schedule is published; offer modest portions and adjust to observed intake and body condition.",
+          "Juvenile feeding frequency: no L484-specific schedule is published; offer appropriately small portions more frequently than for adults and ensure all fish can feed.",
+          "Fry feeding frequency and first foods: unknown; do not publish a fixed schedule without L484 breeding evidence.",
+          "Breeding and recovery feeding: no L484-specific conditioning or recovery ration has been verified.",
+          "Portion sizes and signs of inadequate or excessive feeding: monitor body condition and intake, remove leftovers, and watch for persistent hollowing or excessive waste.",
+          "Food variety, suitable food types, rotation and nutritional balance: use a wood-associated, plant-rich diet with suitable sinking foods and vegetables; animal protein should be occasional rather than the staple.",
+          "Food size, preparation and suitable prepared foods: use sinking foods sized for the fish; soften or break larger foods and blanch vegetables before offering.",
+          "Natural diet, feeding classification and feeding adaptations: genus-level sources describe Panaqolus as wood-associated grazers; exact L484 natural diet has not been documented.",
+          "Feeding behaviour, food access and feeding management: distribute food near separate shelters, check that each fish feeds, and remove uneaten portions. Wood grazing can produce substantial waste, so maintain strong biological filtration and oxygenation."
         ]
       },
       {
         "section": "7. Behaviour and temperament",
         "notes": [
-          "L484-specific behaviour not documented sufficiently; provide multiple refuges and observe territorial interactions."
+          "L484-specific behaviour is not documented. General Panaqolus guidance suggests peaceful behaviour toward other community fish but possible territorial disputes between males or around caves."
         ]
       },
       {
         "section": "8. Tankmates and compatibility",
         "notes": [
-          "Cautious community assessment only until size and behaviour are established; avoid crowding bottom shelters."
+          "Use peaceful tankmates with compatible warm freshwater requirements. Leave bottom space and avoid competition from other wood-eating plecos until adult size and feeding access are better established."
         ]
       },
       {
         "section": "9. Breeding and reproduction",
         "notes": [
-          "No verified L484-specific breeding protocol found."
+          "No verified L484-specific captive breeding protocol or fry schedule was found. General genus guidance about caves and male odontodes is not proof of L484 breeding behaviour."
         ]
       },
       {
         "section": "10. Health and common problems",
         "notes": [
-          "Maintain clean, stable, well-oxygenated water; quarantine new fish and monitor appetite, body condition, injuries and unusual behaviour. Species-specific disease patterns were not confirmed in this pass."
+          "Prevent chronic poor water quality by providing strong biological filtration, good flow and oxygenation. Monitor appetite, body condition, waste accumulation, injuries and access to food."
         ]
       },
       {
         "section": "11. Special considerations",
         "notes": [
-          "Curuá-Una Panaqolus (L484) — Panaqolus sp. “Curuá-Una”. DATZ 11/2015 introduced L483 and L484 as two separate L-number designations from the same Rio Curuá-Una. This confirms separate trade identities, not that they are the same species. Keep separate until diagnostic comparison or formal description is available.",
-          "Find the original L484 DATZ presentation or diagnostic specimen comparison to establish whether it is a distinct species from L483.",
-          "Confirm adult size, aquarium footprint, water values, natural diet and captive breeding."
+          "The seller/trade name “Santarem Prince Pleco” is retained as an unconfirmed common-name alias pending independent confirmation.",
+          "Do not copy L483's size, tank recommendation or water values onto L484."
         ]
       },
       {
         "section": "12. Overall care assessment",
         "notes": [
-          "Cautious community assessment only until size and behaviour are established; avoid crowding bottom shelters.",
+          "Care guidance is provisional at genus level. Keep in freshwater with wood structure, plant-rich sinking foods, strong filtration and good oxygenation while L484-specific adult size, water values and breeding details remain unresolved.",
           "Research-incomplete: the remaining unresolved fields are listed above; do not infer missing values."
         ]
       }
