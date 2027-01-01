@@ -12144,3 +12144,24 @@ applyTfaGroupCrossCheck(
     "Silver dollars are related serrasalmids, not piranhas. Do not apply solitary predator behaviour or a meat-heavy diet to Metynnis."
   ]
 );
+
+
+const TFA_PUFFER_CROSSCHECK_IDS = [
+  "carinotetraodon-travancoricus", "dichotomyctere-ocellatus",
+  "dichotomyctere-nigroviridis", "colomesus-asellus",
+  "tetraodon-schoutedeni", "tetraodon-miurus",
+  "tetraodon-lineatus", "tetraodon-mbu"
+];
+applyTfaGroupCrossCheck(
+  TFA_PUFFER_CROSSCHECK_IDS,
+  "Tropical Fish & Aquariums — Freshwater and Brackish Puffers comparison",
+  "https://tropicalfishandaquariums.com/puffers/",
+  [
+    "Puffer water type is species-specific. Keep freshwater puffers in Freshwater and do not duplicate them in Brackish or Marine.",
+    "Figure-eight and green-spotted puffers are documented in freshwater as well as brackish conditions. Sources disagree on whether low brackish salinity is preferable for long-term care; retain Freshwater as the primary category and show brackish compatibility rather than creating a second category.",
+    "Puffer teeth grow continuously. Regularly provide appropriate hard-shelled foods such as snails, shellfish and crustaceans; a flake-only diet does not maintain the beak.",
+    "Most puffers are best kept alone or in carefully selected species-specific setups. They may nip fins, attack tankmates or eat shrimp and snails; do not infer community suitability from their small size.",
+    "Puffers are messy eaters and sensitive to deteriorating water. Use strong filtration, high oxygenation, low nitrate and regular matched water changes; remove shell and food leftovers.",
+    "Do not deliberately make a puffer inflate. Avoid handling and use a container if transfer is needed."
+  ]
+);
