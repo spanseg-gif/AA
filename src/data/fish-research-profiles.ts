@@ -11608,3 +11608,27 @@ Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_16);
 Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_17);
 Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_18);
 Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_19);
+
+// Apply the relevant TF&A catfish-guide research across all existing Corydoras/Aspidoras profiles.
+const TFA_CORYDORAS_CROSSCHECK_IDS = ["corydoras-adolfoi","hoplisoma-axelrodi","hoplisoma-metae","scleromystax-barbatus","osteogaster-aenea","aspidoras-raimundi","brochis-splendens","osteogaster-sp-cw010","hoplisoma-julii","corydoras-septentrionalis","hoplisoma-oiapoquense","osteogaster-cw023","hoplisoma-panda","hoplisoma-paleatum","gastrodermus-pygmaeus","osteogaster-rabauti","hoplisoma-simile","brochis-arcuata","hoplisoma-sterbai","gastrodermus-hastatus","hoplisoma-trilineatum","corydoras-elisae","corydoras-acutus","brochis-agassizii","hoplisoma-armatum","hoplisoma-cruziense","brochis-delphax","hoplisoma-duplicareum","gastrodermus-elegans","hoplisoma-griseum","hoplisoma-guianense","hoplisoma-habrosum","corydoras-ornatus","brochis-robineae","osteogaster-sp-cw009","brochis-haraldschultzi","brochis-imitator","hoplisoma-kanei","brochis-leopardus","hoplisoma-leucomelas","hoplisoma-loxozonum","osteogaster-melanotaenia","hoplisoma-melini","gastrodermus-napoensis","hoplisoma-nattereri","brochis-pantanalensis","hoplisoma-punctatum","brochis-reticulata","hoplisoma-schwartzi","brochis-seussi","corydoras-simulatus","gastrodermus-undulatus","osteogaster-zygata"];
+const TFA_CORYDORAS_CROSSCHECK_NOTES = [
+  "TFA's catfish guide reinforces the need for a same-species social group; keep at least four and preferably six or more, increasing the group where the species-specific profile recommends it.",
+  "Use fine, smooth sand or rounded substrate to protect barbels. Maintain a mature filter, good oxygenation and stable water; do not copy one Cory species' pH, hardness or temperature to another.",
+  "Feeding: provide appropriately sized sinking foods, not just flakes that remain in the water column. Rotate micro-pellets/tablets with small live or frozen foods; feed measured portions, check that every fish reaches food and remove leftovers.",
+  "Watch for underfeeding (pinched abdomen, loss of condition, persistent searching) and overfeeding (uneaten food, bloating or declining water quality). Adjust portion size to the group and remove uneaten food promptly.",
+  "Most Corydoras are egg-scattering breeders with no parental care. Protect eggs from adults and use species-specific incubation and first-food guidance; do not apply one species' egg count or fry schedule to another.",
+  "Compatibility depends on adult size, activity and breeding goal. Small dwarf species may use midwater, while most larger Corydoras forage on the bottom; avoid large predators and aggressive bottom competitors."
+];
+for (const id of TFA_CORYDORAS_CROSSCHECK_IDS) {
+  const current = FISH_RESEARCH_PROFILES[id] ?? createPendingFishResearchProfile(id);
+  const existingNotes = current.appliedResearchNotes ?? [];
+  const alreadyApplied = existingNotes.some((entry) => entry.section === "Tropical Fish & Aquariums cross-check");
+  FISH_RESEARCH_PROFILES[id] = {
+    ...current,
+    appliedResearchNotes: alreadyApplied ? existingNotes : [
+      ...existingNotes,
+      { section: "Tropical Fish & Aquariums cross-check", notes: TFA_CORYDORAS_CROSSCHECK_NOTES }
+    ]
+  };
+}
+
