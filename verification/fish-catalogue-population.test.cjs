@@ -122,8 +122,8 @@ test('all 340 freshwater/brackish plant records carry the completed 2026 CITES s
 
 test('public fish profiles hide internal research completion labels and show current inventory progress', () => {
   assert.doesNotMatch(app, /RESEARCH INCOMPLETE · OPEN ITEMS SHOWN|RESEARCHED DRAFT · REVIEW STILL OPEN/);
-  assert.match(app, /871 unique listings across 47 populated groups/);
-  assert.match(app, /Freshwater has 815 assignments, Brackish has 126 habitat tags but 41 Brackish-primary fish across 13 populated groups, and Marine has 88 assignments/);
+  assert.match(app, /870 unique listings across 47 populated groups/);
+  assert.match(app, /Freshwater has 814 assignments, Brackish has 126 habitat tags but 41 Brackish-primary fish across 13 populated groups, and Marine has 88 assignments/);
 });
 
 test('current CITES fish appendices match only the active Zebra Pleco record', () => {
@@ -308,10 +308,10 @@ test('water-type assignments and pending identities remain explicit', () => {
   const brackish = entries.filter(entry => entry.water.split(', ').includes('Brackish'));
   const marine = entries.filter(entry => entry.water.split(', ').includes('Marine'));
   assert.equal(pending.length, 0);
-  assert.equal(freshwater.length, 815);
+  assert.equal(freshwater.length, 814);
   assert.equal(brackish.length, 125);
   assert.equal(marine.length, 72);
-  assert.equal(freshwater.length + pending.length, 815, 'Freshwater review directory includes pending entries without treating them as confirmed freshwater');
+  assert.equal(freshwater.length + pending.length, 814, 'Freshwater review directory includes pending entries without treating them as confirmed freshwater');
   assert.equal(brackish.length, 126);
   assert.equal(marine.length, 73);
   assert.equal(new Set(entries.map(entry => entry.group)).size, 42, 'All canonical fish groups must remain represented after the Brackish subcategory audit');
@@ -396,7 +396,7 @@ test('confirmed duplicate allocations remain searchable aliases on canonical rec
     "'pleco-l002': ['Tiger Pleco', 'Tiger Peckoltia', 'Tiger Panaque', 'L002', 'L074']",
     "'hypancistrus-seideli-l333': ['King Tiger Pleco', 'L66', 'L066', 'L236', 'L287', 'L333', 'L399', 'L400']",
     "'pleco-l009': ['Smoky Peckoltia', 'L009']",
-    "'pleco-l011': ['Red-fin Thresher Pleco', 'Thresher Pleco', 'L011', 'L035', 'L108', 'L116']",
+    "'pleco-l011': ['Red-fin Thresher Pleco', 'Thresher Pleco', 'L011', 'L035', 'L108', 'L116', 'L131']",
     "'pleco-l014': ['Goldie Pleco', 'Sunshine Pleco', 'L014']",
     "'pleco-l015': ['Candy Stripe Peckoltia', 'Candy Stripe Pleco', 'L015']",
     "'pleco-l016': ['Blue-spotted Pleco', 'Peppermint Pleco (L016)', 'L016', 'L030', 'L315']",
@@ -415,6 +415,8 @@ test('confirmed duplicate allocations remain searchable aliases on canonical rec
     "'pleco-l140': ['White Tiger Peckoltia', 'L140', 'LDA61', 'LDA62']"
   ];
   for (const alias of requiredAliases) assert.ok(catalogue.includes(alias), `Missing alias mapping: ${alias}`);
+  assert.ok(entries.some(entry => entry.id === 'pleco-l011' && entry.name === 'Red-fin Thresher Pleco (L011 / L035 / L108 / L116 / L131)' && entry.scientificName === 'Aphanotorulus cf. emarginatus'));
+  assert.ok(!entries.some(entry => entry.id === 'pleco-l131'), 'L131 must be an alias of the Red-fin Thresher locality-form record');
   for (const removedId of ['pleco-l172', 'pleco-l370', 'pleco-l485', 'pleco-l291', 'pleco-l161', 'pleco-l444', 'pleco-l456', 'pleco-l457', 'pleco-l492', 'pleco-l029', 'pleco-l416', 'pleco-l241', 'pleco-l247', 'pleco-l295', 'pleco-l223', 'pleco-lda61', 'pleco-lda62']) {
     assert.ok(!entries.some(entry => entry.id === removedId), `Duplicate ID still listed: ${removedId}`);
   }
