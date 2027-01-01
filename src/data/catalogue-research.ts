@@ -5680,16 +5680,25 @@ const TFA_INVERTEBRATE_CROSSCHECKS: Record<string, { url: string; notes: string[
     "TFA's snail guide supports an above-water egg-laying clutch, omnivorous feeding and a need for calcium/minerals; do not assume the same water range applies to every Pomacea species."
   ]},
   'vittina-natalensis': { url: 'https://tropicalfishandaquariums.com/snails/', notes: [
-    "TFA's Nerite guide cross-checks adult freshwater maintenance and grazing behaviour. Nerite eggs may be laid on hard surfaces but larvae need brackish/marine development; do not promise a freshwater breeding colony."
+    "TFA's Nerite guide cross-checks adult freshwater maintenance and grazing behaviour. Nerite eggs may be laid on hard surfaces but larvae need brackish/marine development; do not promise a freshwater breeding colony.",
+    "TFA and Aquarium Co-Op both warn that nerites can starve in very clean aquariums with insufficient natural algae. Check that the tank has a mature grazing surface and supplement with suitable algae-based foods when natural growth is inadequate; do not assume they will thrive in a spotless tank."
+  ]},
+  'neritina-pulligera': { url: 'https://tropicalfishandaquariums.com/snails/', notes: [
+    "TFA's nerite section provides family-level husbandry context, not a species-specific care sheet for Military Helmet Nerite. Apply only the broad grazing, algae-food and freshwater adult / brackish-marine larval distinction; retain the WRC and other species-specific evidence for its own habitat and ranges.",
+    "Nerites may starve in very clean aquariums with insufficient natural algae. Confirm an established grazing supply and supplement with suitable algae-based foods if needed."
+  ]},
+  'physella-acuta': { url: 'https://tropicalfishandaquariums.com/snails/', notes: [
+    "TFA describes bladder snails as small freshwater hitchhikers that lay gelatinous egg clusters and reproduce rapidly. A sudden population increase is a useful warning that excess food is reaching the aquarium; reduce feeding and remove leftovers rather than relying on chemicals or treating the snails as a guaranteed algae-control solution."
   ]},
   'planorbella-duryi': { url: 'https://tropicalfishandaquariums.com/snails/', notes: [
     "TFA's Ramshorn guide supports freshwater placement and omnivorous grazing/scavenging. Population growth is strongly linked to available food; avoid presenting them as a guaranteed algae-control solution."
   ]},
   'anentome-helena': { url: 'https://tropicalfishandaquariums.com/snails/', notes: [
-    "TFA's Assassin Snail guide confirms predation on other snails. Do not house with a deliberately maintained ornamental snail colony or assume it will only eat pest snails."
+    "TFA's Assassin Snail guide confirms predation on other snails. Do not house with a deliberately maintained ornamental snail colony or assume it will only eat pest snails; the guide specifically warns that small nerites and mystery snails can also be prey."
   ]},
   'melanoides-tuberculata': { url: 'https://tropicalfishandaquariums.com/snails/', notes: [
-    "TFA's Malaysian Trumpet Snail guide supports burrowing behaviour and nocturnal substrate activity. Population growth tracks available food; do not treat it as a substitute for substrate cleaning or feeding control."
+    "TFA's Malaysian Trumpet Snail guide supports burrowing behaviour and nocturnal substrate activity. Population growth tracks available food; do not treat it as a substitute for substrate cleaning or feeding control.",
+    "TFA describes this species as livebearing, with females capable of reproducing without males. Do not apply this reproductive mode to egg-laying bladder, ramshorn or pond snails."
   ]},
   'asolene-spixii': { url: 'https://tropicalfishandaquariums.com/snails/', notes: [
     "TFA's Spixi Snail guide supports freshwater placement and an omnivorous diet. Keep plant-eating and snail-egg predation in compatibility notes; do not assume it is safe with all soft-leaved plants or snail species."
