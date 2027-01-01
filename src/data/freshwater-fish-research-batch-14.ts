@@ -1,7 +1,3 @@
-import type { FishResearchProfile } from './fish-research-profiles';
-
-// Research batch 14: exact next 20 entries from the successful queue export.
-// Taxonomic uncertainty is retained where the L-number alone does not establish a species.
 export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfile> = {
   "pleco-lda08": {
     "id": "pleco-lda08",
@@ -654,10 +650,10 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
     "identification": "Colombian Hypostomus/Cochliodon (LDA95) — specialist L-number database currently classifies it as Cochliodon sp., while older lists use Hypostomus sp. Retain the combined trade label until a formal species identification is available; do not invent a species epithet.",
     "adultSizeAndFootprint": "Welsfans estimates about 30 cm total length and recommends an aquarium around 150 cm long. Treat this as a provisional trade-form estimate.",
     "originAndHabitat": "Colombian trade origin is indicated, but exact river basin and habitat for LDA95 remain unverified.",
-    "waterAndStability": "Freshwater. Species-specific numerical water values were not available in the LDA95 record; do not infer them from other Cochliodon or Hypostomus species.",
-    "flowOxygenSubstrate": "Provide robust filtration, oxygenation, stable décor and enough floor area for the verified adult size. Avoid assuming it is a small pleco.",
-    "socialBehaviour": "Species-specific temperament and social needs unresolved.",
-    "dietAndHealth": "Welsfans classifies the trade form as mainly wood-eating and notes plant material is eaten. Provide suitable driftwood and a varied plant-rich sinking diet; wood alone is not nutritionally complete.",
+    "waterAndStability": "Freshwater. No LDA95-specific temperature or pH range has been verified. The suggested 24–29°C and pH 6.5–7.5 remain unconfirmed and should not be published as established species limits. A related Hypostomus cf. cochliodon profile gives cooler values (21–24°C, pH 6.3–7.2), but that comparator cannot safely be assigned to LDA95 while its identity and locality remain unresolved.",
+    "flowOxygenSubstrate": "Provide strong, reliable oxygenation and good water movement, together with substantial driftwood and secure hiding places. Welsfans identifies LDA95 as primarily wood-eating; driftwood is a dietary requirement, not just decoration. Maintain robust filtration and a spacious footprint for the provisional 30 cm adult estimate.",
+    "socialBehaviour": "Welsfans recommends keeping this trade form in small groups, while noting individual keeping is possible. Its exact temperament and whether it becomes territorial toward other plecos have not been verified for LDA95.",
+    "dietAndHealth": "Primarily wood-eating; Welsfans also records plant material being eaten. Provide suitable driftwood continuously, plus plant-based foods such as courgette and a varied sinking prepared diet as supplements. It is not best described as a dedicated algae eater. Shrimp or krill as regular staple foods are not supported by LDA95-specific evidence; do not present a meaty diet as established.",
     "lifespanGrowthSourcing": "Unknown.",
     "breeding": "LDA95-specific breeding data not verified.",
     "communitySuitability": {
@@ -667,16 +663,27 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
     "southAfricaLegal": "",
     "unresolved": [
       "Resolve Cochliodon versus Hypostomus placement using the original LDA95 description or diagnostic specimens.",
-      "Confirm adult-size estimate, water parameters and captive breeding."
+      "Confirm exact collection locality and adult-size estimate.",
+      "Verify LDA95-specific temperature and pH; the suggested 24–29°C and pH 6.5–7.5 are not yet supported by species-specific evidence.",
+      "Confirm whether territorial behaviour toward other plecos occurs in LDA95.",
+      "Confirm captive breeding."
     ],
     "sources": [
       {
-        "label": "Welsfans L-number database",
+        "label": "Welsfans L-number database — direct LDA95 record",
+        "url": "https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=612"
+      },
+      {
+        "label": "Welsfans L-number database — L-number list",
         "url": "https://www.welse.net/seiten/l_nummern_liste301bis400.htm"
       },
       {
-        "label": "Welsfans L-number database",
-        "url": "https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=612"
+        "label": "Seriously Fish — related Hypostomus cf. cochliodon comparator only",
+        "url": "https://www.seriouslyfish.com/species/hypostomus-cf-cochliodon"
+      },
+      {
+        "label": "FishBase — Hypostomus cochliodon comparator only",
+        "url": "https://www.fishbase.se/summary/Hypostomus_cochliodon.html"
       }
     ],
     "appliedResearchNotes": [
@@ -695,40 +702,40 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "3. Aquarium size and environment",
         "notes": [
-          "Provide robust filtration, oxygenation, stable décor and enough floor area for the verified adult size. Avoid assuming it is a small pleco."
+          "Provide strong, reliable oxygenation and good water movement, together with substantial driftwood and secure hiding places. Welsfans identifies LDA95 as primarily wood-eating; driftwood is a dietary requirement, not just decoration. Maintain robust filtration and a spacious footprint for the provisional 30 cm adult estimate."
         ]
       },
       {
         "section": "4. Water parameters",
         "notes": [
-          "Freshwater. Species-specific numerical water values were not available in the LDA95 record; do not infer them from other Cochliodon or Hypostomus species."
+          "Freshwater. No LDA95-specific temperature or pH range has been verified. The suggested 24–29°C and pH 6.5–7.5 remain unconfirmed and should not be published as established species limits. A related Hypostomus cf. cochliodon profile gives cooler values (21–24°C, pH 6.3–7.2), but that comparator cannot safely be assigned to LDA95 while its identity and locality remain unresolved."
         ]
       },
       {
         "section": "5. Substrate and aquarium layout",
         "notes": [
-          "Provide robust filtration, oxygenation, stable décor and enough floor area for the verified adult size. Avoid assuming it is a small pleco."
+          "Provide strong, reliable oxygenation and good water movement, together with substantial driftwood and secure hiding places. Welsfans identifies LDA95 as primarily wood-eating; driftwood is a dietary requirement, not just decoration. Maintain robust filtration and a spacious footprint for the provisional 30 cm adult estimate."
         ]
       },
       {
         "section": "6. Feeding and nutrition",
         "notes": [
-          "Welsfans classifies the trade form as mainly wood-eating and notes plant material is eaten. Provide suitable driftwood and a varied plant-rich sinking diet; wood alone is not nutritionally complete.",
-          "Adult feeding frequency: offer small portions once or twice daily as a starting routine; exact L-number-specific schedules are not established, so adjust to observed intake and body condition.",
+          "Natural diet: Welsfans classifies LDA95 as primarily wood-eating and records plant material being eaten. Keep suitable driftwood available continuously; it is part of the diet, not merely décor.",
+          "Food suggestions: offer plant foods such as courgette and suitable sinking prepared foods as supplements. It is not a dedicated algae eater. Shrimp and krill as regular staple foods are not verified for LDA95.",
+          "Adult feeding frequency: offer small portions once or twice daily as a starting routine; exact LDA95-specific schedule is not established.",
           "Juvenile feeding frequency: provide smaller portions more frequently than adults and ensure subordinate fish can reach food; a species-specific schedule remains unverified.",
-          "Fry feeding frequency and first foods: fry first foods and feeding intervals are unknown for most entries in this batch; do not publish a fixed schedule without breeding evidence.",
+          "Fry feeding frequency and first foods: fry first foods and feeding intervals are unknown; do not publish a fixed schedule without breeding evidence.",
           "Breeding and recovery feeding: condition adults with a varied, species-appropriate diet before breeding; no measured ration has been verified.",
           "Portion sizes and signs of inadequate or excessive feeding: offer only what is consumed promptly; remove leftovers and monitor belly profile, body condition and waste.",
-          "Food variety, suitable food types, rotation and nutritional balance: Offer a varied bottom-feeding diet and monitor actual grazing behaviour; exact plant/animal diet balance remains unverified.",
+          "Food variety, suitable food types, rotation and nutritional balance: prioritise driftwood and plant material with suitable sinking foods; exact plant/animal balance remains unverified.",
           "Food size, preparation and suitable prepared foods: use sinking foods sized for the fish; soften or break larger pellets/tablets and place food near shelters where needed.",
-          "Natural diet, feeding classification and feeding adaptations: Hypostomus diets vary; do not assume a strict algae-only diet. Use varied sinking foods and observe grazing and feeding response.",
           "Feeding behaviour, food access and feeding management: observe each fish feeding, distribute food to reduce monopolisation and remove uneaten food."
         ]
       },
       {
         "section": "7. Behaviour and temperament",
         "notes": [
-          "Species-specific temperament and social needs unresolved."
+          "Welsfans recommends keeping this trade form in small groups, while noting individual keeping is possible. Its exact temperament and whether it becomes territorial toward other plecos have not been verified for LDA95."
         ]
       },
       {
@@ -746,22 +753,22 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "10. Health and common problems",
         "notes": [
-          "Maintain clean, stable, well-oxygenated water; quarantine new fish and monitor appetite, body condition, injuries and unusual behaviour. Species-specific disease patterns were not confirmed in this pass."
+          "Maintain clean, stable, well-oxygenated water; quarantine new fish and monitor appetite, body condition, injuries and unusual behaviour. Species-specific disease patterns were not confirmed."
         ]
       },
       {
         "section": "11. Special considerations",
         "notes": [
-          "Colombian Hypostomus/Cochliodon (LDA95) — retained as Hypostomus sp. / Cochliodon-group LDA95. Specialist databases use both genus labels; species-level identity and exact locality are unresolved.",
-          "Resolve Hypostomus versus Cochliodon placement and collection locality.",
-          "Confirm water parameters, captive breeding and reliability of the 30 cm adult-size estimate."
+          "Retain LDA95 as a Hypostomus/Cochliodon-group trade identity until the genus/species is resolved.",
+          "Do not transfer temperature, pH, temperament or meaty-diet claims from other Cochliodon-group fish without direct evidence for LDA95.",
+          "Seriously Fish and FishBase entries cited here are related-taxon comparators, not confirmed LDA95 records."
         ]
       },
       {
         "section": "12. Overall care assessment",
         "notes": [
-          "Not assessed until adult size and species identity are confirmed; do not recommend for small tanks based on the word 'pleco'.",
-          "Research-incomplete: the remaining unresolved fields are listed above; do not infer missing values."
+          "Research-incomplete: strong oxygenation, water movement and driftwood are supported care priorities; numerical water parameters and detailed compatibility remain unresolved.",
+          "Do not treat the suggested 24–29°C, pH 6.5–7.5, shrimp/krill diet or pleco-specific territoriality as verified LDA95 facts."
         ]
       }
     ]
