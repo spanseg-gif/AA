@@ -2548,3 +2548,10 @@ References include L-Welse, Welsfans, Welse.net, ScotCat and Aquarist Atlas. See
 - **Garbei Stream Pleco (LDA90), *Pareiorhaphis garbei*** — removed from the active aquarium inventory. The reviewed specialist aquarium reference explicitly describes it as unsuitable for hobbyist keeping, with no established captive husbandry record.
 - These removals are not based on adult size. Large plecos and specialist stream plecos remain eligible where aquarium husbandry is documented or realistically supportable.
 - **Adonis Pleco (*Acanthicus adonis*)** — removed from the active aquarium inventory. Specialist sources describe an adult footprint around 600 × 200 cm and approximately 24,000 L; the fish is not realistically supportable in a private home aquarium. Keep its existing research record as excluded evidence only; do not publish it as an active fish.
+
+
+## Central American cichlid hybrids (trade forms)
+- **Flowerhorn Cichlid** — hybrid trade form; no accepted binomial · Cichlids · Freshwater · `flowerhorn-hybrid`
+- **Blood Parrot Cichlid** — hybrid trade form; no accepted binomial · Cichlids · Freshwater · `blood-parrot-hybrid`
+- **Blood Dragon Cichlid** — hybrid trade form; no accepted binomial · Cichlids · Freshwater · `blood-dragon-hybrid`
+- **Macaw Cichlid** — hybrid trade form; no accepted binomial · Cichlids · Freshwater · `macaw-hybrid`
