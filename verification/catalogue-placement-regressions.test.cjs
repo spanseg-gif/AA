@@ -250,6 +250,10 @@ test('TF&A livebearer and marine-invertebrate additions are connected once to th
   assert.ok(portholeProfile.includes("id: 'poeciliopsis-gracilis'"));
   assert.ok(portholeProfile.includes("status: 'research-incomplete'"));
   assert.ok(portholeProfile.includes('https://tropicalfishandaquariums.com/livebearers/'));
+  assert.equal(imageCandidates['poeciliopsis-gracilis'].imageMatchType, 'exact');
+  assert.equal(imageCandidates['poeciliopsis-gracilis'].imageStatus, 'needs_review');
+  assert.ok(catalogueProfiles.includes("'poeciliopsis-gracilis': {"));
+
 
   const marineCrustaceans = fs.readFileSync(path.join(root, 'src/data/marine-crustacean-research-candidates-110.ts'), 'utf8');
   assert.ok(catalogue.includes('MARINE_CRUSTACEAN_RESEARCH_CANDIDATES_110'));
