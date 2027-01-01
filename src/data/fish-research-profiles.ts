@@ -4909,7 +4909,7 @@ export const FISH_RESEARCH_PROFILES: Record<string, FishResearchProfile> = {
 
   'pleco-l154': createPlecoResearchDraft({
     "id": "pleco-l154",
-    "identification": "Orinoco Sailfin Catfish (L154) — *Pterygoplichthys multiradiatus* (Hancock, 1828), also placed in *Liposarcus* by some specialist databases. Trade synonyms include Orinoco Sailfin Catfish and several historical combinations. The L154 code refers to the Orinoco-basin species; do not confuse it with smaller Ancistrus or Hypostomus plecos.",
+    "identification": "Orinoco Sailfin Pleco (L154) — *Pterygoplichthys multiradiatus* (Hancock, 1828), also placed in *Liposarcus* by some specialist databases. Trade synonyms include Orinoco Sailfin Catfish and several historical combinations. The L154 code refers to the Orinoco-basin species; do not confuse it with smaller Ancistrus or Hypostomus plecos.",
     "adultSizeAndFootprint": "Specialist references report approximately 50–60 cm total length; FishBase lists 50 cm TL. Welsfans gives a 200 cm aquarium baseline. No reliable male/female adult-size difference is established.",
     "originAndHabitat": "Native to the Orinoco basin, including the Río Apure in Colombia and Venezuela. Occurs in streams, lakes and weedy or muddy-bottomed canals; benthic and often nocturnal. It has established introduced populations in several regions outside its native range.",
     "waterAndStability": "FishBase reports pH 6.5–7.8 and hardness 4–20 dH; Welsfans gives 24–29°C and pH 6.0–8.0. Treat these as broad reference values, not a target to chase. GH is reported broadly; KH/TDS and exact local temperature variation need better source resolution. Maintain stable, clean, well-oxygenated water.",
