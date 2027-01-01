@@ -484,6 +484,7 @@ test('Mixed-water gobies use evidence-led primary homes and leave unresolved aqu
     'psammogobius-biocellatus',
     'awaous-ocellaris',
     'mugilogobius-notospilus',
+    'brachygobius-sp',
   ];
   for (const [id, water] of Object.entries(primaryOverrides)) {
     assert.ok(catalogue.includes("'" + id + "': '" + water + "'"), id + ' must have an evidence-led primary browse home');
