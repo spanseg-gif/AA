@@ -1724,3 +1724,22 @@ figure.fish-additional-photo-tile { cursor: default; }
   .add-inhabitant-check{display:flex !important;flex-direction:column !important;align-items:stretch !important;}
   .add-inhabitant-check > button.secondary-button{flex:0 0 auto !important;min-height:48px;}
 }
+
+/* My Aquarium: searchable, touch-friendly organism and plant pickers. */
+.add-inhabitant-check{display:flex;flex-direction:column;gap:10px;min-width:0;margin-top:16px;padding:14px;border:1px solid #dce9e1;border-radius:12px;background:#fbfdfb}
+.add-inhabitant-check label,.plant-search-form label{display:flex;flex-direction:column;gap:7px;min-width:0;color:#456b5d;font:700 11px 'DM Sans'}
+.add-inhabitant-check input,.plant-search-form input{width:100%;min-width:0;height:46px;padding:0 12px;border:1px solid #dce8e1;border-radius:9px;background:#fff;color:#234840;font:14px 'DM Sans'}
+.add-inhabitant-check .secondary-button{width:100%;min-height:46px;justify-content:center}
+.inhabitant-search-form{grid-template-columns:minmax(0,1fr) 100px;align-items:end}
+.inhabitant-search-form label:first-child{min-width:0}
+.plant-search-form{grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);align-items:end}
+.plant-search-form .primary-button{min-height:44px;justify-content:center}
+.inhabitant-search-results{max-height:280px;overflow-y:auto;overscroll-behavior:contain;border:1px solid #dce9e1;border-radius:10px;background:#fff;display:flex;flex-direction:column}
+.inhabitant-search-result{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;min-height:48px;padding:9px 12px;border:0;border-bottom:1px solid #edf2ee;background:#fff;text-align:left;color:#31564d;cursor:pointer;min-width:0}
+.inhabitant-search-result:last-child{border-bottom:0}
+.inhabitant-search-result.selected,.inhabitant-search-result:hover{background:#edf6f0}
+.inhabitant-search-result>span{display:flex;flex-direction:column;gap:3px;min-width:0;overflow-wrap:anywhere}
+.inhabitant-search-result>small{flex:0 0 auto;color:#728b7f;font-size:10px}
+.inhabitant-no-results{margin:0;padding:12px;color:#71877d;font-size:12px}
+.selected-organism-note{padding:10px 12px;border-radius:8px;background:#edf6f0;color:#456b5d;font-size:12px}
+@media(max-width:640px){.inhabitant-search-form,.plant-search-form{grid-template-columns:minmax(0,1fr)}.inhabitant-search-form .primary-button,.plant-search-form .primary-button{width:100%;min-height:48px;justify-content:center}.add-inhabitant-check{padding:12px}.inhabitant-search-result{min-height:52px}}
