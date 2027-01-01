@@ -371,11 +371,11 @@ const fishRegisterEntries = canonicalFishRegister.split(/\r?\n/).flatMap(line =>
 // are not part of the active catalogue and must never be parsed as live entries.
 const fishRegisterUniqueIdCount = new Set(fishRegisterEntries.map(entry => entry.id)).size;
 const fishRegisterUniqueNameCount = new Set(fishRegisterEntries.map(entry => entry.commonName)).size;
-if (fishRegisterEntries.length !== 929
-  || fishRegisterUniqueIdCount !== 929
-  || fishRegisterUniqueNameCount !== 929) {
+if (fishRegisterEntries.length !== 928
+  || fishRegisterUniqueIdCount !== 928
+  || fishRegisterUniqueNameCount !== 928) {
   throw new Error(
-    'Fish register inventory failed validation: expected 929 unique canonical fish listings and common names; received '
+    'Fish register inventory failed validation: expected 928 unique canonical fish listings and common names; received '
     + fishRegisterEntries.length + ' entries, ' + fishRegisterUniqueIdCount
     + ' unique IDs and ' + fishRegisterUniqueNameCount + ' unique common names.'
   );
@@ -574,7 +574,7 @@ const registeredFishAliasOverrides: Record<string, string[]> = {
   'pleco-l016': ['Blue-spotted Pleco', 'Peppermint Pleco (L016)', 'L016', 'L030', 'L315'],
   'pleco-l017': ['Wolverine Pleco', 'L017'],
   'pleco-l019': ['Xingu Baryancistrus', 'L019'],
-  'pleco-l020': ['Polka-dot Pleco', 'L020', 'L354'],
+  'pleco-l020': ['Polka-dot Pleco', 'Brick Pleco', 'L020', 'L20', 'L354', 'Oligancistrus zuanoni'],
   'pleco-l024': ['Red-fin Cactus Pleco', 'Flame Pleco', 'L024', 'LDA118'],
   'pleco-l025': ['Scarlet Cactus Pleco', 'Scarlet Pleco', 'L025'],
   'pleco-l012': ['Gainsboro Pleco', 'Orange-fin Xingu Pleco', 'L012', 'L013'],
@@ -638,7 +638,6 @@ const registeredFishAliasOverrides: Record<string, string[]> = {
   'pleco-l472': ['Bolivian Sailfin Pleco', 'L472'],
   'pleco-lda41': ['Mato Grosso Bulldog Pleco', 'Brazilian Chaetostoma', 'LDA41'],
   'pleco-lda78': ['Spotted Peckoltia', 'LDA78', 'LDA078'],
-  'pleco-l354': ['Brick Pleco', 'L354', 'L20', 'Spectracanthicus zuanoni', 'Oligancistrus zuanoni'],
   'pleco-l238': ['Brook Pleco', 'L238', 'LDA040', 'LDA40'],
   'pleco-lda20': ['Caenosa Peckoltia', 'LDA20', 'LDA21'],
   'pleco-l523': ['Catalán Grande Pleco', 'L523', 'Catalan Grande Pleco'],
