@@ -656,6 +656,7 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Glass knifefish** — *Eigenmannia virescens* · Knifefish · Freshwater · `eigenmannia-virescens`
 - **Common molly** — *Poecilia sphenops* · Other livebearers · Freshwater · `poecilia-sphenops`
 - **Platy** — *Xiphophorus maculatus* · Other livebearers · Freshwater · `xiphophorus-maculatus`
+- **Porthole Livebearer** — *Poeciliopsis gracilis* · Other livebearers · Freshwater · `poeciliopsis-gracilis`
 - **Swordtail** — *Xiphophorus hellerii* · Other livebearers · Freshwater · `xiphophorus-hellerii`
 - **Least Killifish** — *Heterandria formosa* · Other livebearers · Freshwater · `heterandria-formosa`
 - **Endler's Livebearer** — *Poecilia wingei* · Endler Guppy · Freshwater · `poecilia-wingei`
