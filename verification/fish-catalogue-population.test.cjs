@@ -975,6 +975,16 @@ test('Pleco duplicate identity audit: confirmed aliases resolve to one canonical
   assert.ok(!catalogue.includes("'pleco-l004': ['Angelicus Pleco', 'Tocantins Angelicus Pleco', 'L004', 'L005', 'L028', 'L073']"));
   assert.ok(!entries.some(entry => ['pleco-l181', 'pleco-l249'].includes(entry.id)));
   assert.ok(catalogue.includes("'pleco-l071': ['Peppermint Bristlenose', 'Dotted Bristlenose', 'White-spotted Bristlenose', 'L071', 'L181', 'L249']"));
+  assert.ok(entries.some(entry => entry.id === 'pleco-l088' && entry.name === 'Black Rio Negro Ancistrus (L088)'));
+  assert.ok(entries.some(entry => entry.id === 'pleco-l089' && entry.name === 'Purus Bristlenose (L089)'));
+  assert.ok(entries.some(entry => entry.id === 'pleco-l100' && entry.name === 'Powder-spot Bristlenose (L100)'));
+  assert.ok(catalogue.includes("'pleco-l100': ['Powder-spot Bristlenose', 'Powder spot bristlenose', 'L100', 'LDA075', 'LDA 75']"), 'LDA075 must resolve to the single L100 record');
+  assert.ok(entries.some(entry => entry.id === 'pleco-l159' && entry.scientificName === 'Ancistrus luzia'));
+  assert.ok(entries.some(entry => entry.id === 'pleco-l166' && entry.scientificName === 'Hypostomus carinatus'));
+  assert.ok(entries.some(entry => entry.id === 'pleco-l186' && entry.scientificName === 'Pseudacanthicus major'));
+  assert.ok(entries.some(entry => entry.id === 'pleco-l208' && entry.scientificName === 'Ancistomus sp.'));
+  assert.ok(entries.some(entry => entry.id === 'pleco-l299' && entry.scientificName === 'Pseudancistrus cf. nigrescens'));
+
   assert.ok(entries.some(entry => entry.id === 'pleco-l012' && entry.name === 'Gainsboro Pleco (L012 / L013)'));
   assert.ok(!entries.some(entry => entry.id === 'pleco-l013'));
   assert.ok(catalogue.includes("'pleco-l012': ['Gainsboro Pleco', 'Orange-fin Xingu Pleco', 'L012', 'L013']"));
