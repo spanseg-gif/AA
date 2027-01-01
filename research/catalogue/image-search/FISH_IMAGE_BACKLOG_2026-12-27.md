@@ -242,7 +242,7 @@ A record with a URL is not automatically visually verified, identity-confirmed o
 - [ ] **L118 Hypostomus** — `pleco-l118` — Hypostomus sp.
 - [ ] **L119 Hypostomus** — `pleco-l119` — Hypostomus sp.
 - [ ] **L130 Hypostomus** — `pleco-l130` — Hypostomus sp.
-- [ ] **L131 Hypostomus** — `pleco-l131` — Hypostomus sp.
+
 - [ ] **L132 Hypostomus** — `pleco-l132` — Hypostomus sp.
 - [ ] **Red-eyed Cochliodon (L138)** — `pleco-l138` — Hypostomus sp.
 - [ ] **L139 Cochliodon** — `pleco-l139` — Hypostomus sp.
@@ -442,7 +442,7 @@ A record with a URL is not automatically visually verified, identity-confirmed o
 - [ ] **Recife Hypostomus (LDA24)** — `pleco-lda24` — Hypostomus sp.
 - [ ] **Red-fin Cactus Pleco** — `pleco-l024` — Pseudacanthicus pitanga
 - [ ] **Red-fin Lasiancistrus** — `pleco-l178` — Lasiancistrus sp.
-- [ ] **Red-fin Thresher Pleco** — `pleco-l011` — Aphanotorulus emarginatus
+- [ ] **Red-fin Thresher Pleco (L011 / L035 / L108 / L116 / L131)** — `pleco-l011` — Aphanotorulus cf. emarginatus
 - [ ] **Red-spot Bristlenose** — `pleco-l110` — Ancistrus sp.
 - [ ] **Requena Cochliodon (L229)** — `pleco-l229` — Cochliodon sp.
 - [ ] **Rio Branco Pseudancistrus** — `pleco-l438` — Pseudancistrus sp.
