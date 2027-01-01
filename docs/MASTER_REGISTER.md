@@ -2339,3 +2339,13 @@ Batch 91 contains 15 unique Freshwater-only fish: Glowlight Danio, Three-spot Go
 - Corrected the public title to **Orinoco Pinecone Pleco (L152)** using the specialist L152 record from the Río Apure, Venezuela. “Pineapple Pleco” remains a search alias only.
 - Kept L152 separate from L095 (Demini/Rio Negro form) and from L197/L269 (*Spectracanthicus* trade forms). Shared hobby labels are not evidence of shared species identity.
 - Updated the active register, app alias map, image backlog, references and regression coverage. No inventory-count change.
+
+
+## 2027-01-01 — Tropical Fish & Aquariums pleco cross-check batch 01
+
+- Applied the site's dedicated care guides to the existing L142, L270 and L260 profile records; no fish listings or photo slots were added.
+- **L142 / LDA33:** the site reports 15–18 cm (exceptional fish about 20 cm), 40 US gallons minimum / 55 gallons preferred, and 26–30°C. Existing specialist sources report about 25 cm and a 120 × 45 cm base, with a higher temperature range in Seriously Fish. These conflicts remain visible; AA retains the larger specialist footprint as the conservative planning baseline. L142 remains distinct from L201 and other white-spotted Hypancistrus.
+- **L270:** the site reports 9–10 cm, 20 US gallons for one fish / 40 gallons for a small group, 26–29°C and a meaty-food-preferring omnivore diet. Specialist sources report 10–14 cm and 80–100 cm aquarium lengths. AA retains the larger footprint for group planning and records the size disagreement.
+- **L260:** added the current care-sheet findings to the existing research-pending profile: 8–10 cm, 20 US gallons for one fish, 29 gallons for a small group, cave-per-fish guidance and a meaty/invertebrate-led diet. The same site's older 2024 article gives 24–27°C, conflicting with its current 26–30°C sheet; temperature remains unresolved pending specialist corroboration.
+- Site care guides are supporting evidence, not authority. No tank-volume recommendation was copied without checking footprint, adult size, group size and species behaviour. No unsupported lifespan, sex ratio, breeding schedule or exact feeding ration was promoted to confirmed status.
+- Profile source commit: `2312cfb2446782de96dffe7b731ca1297231c716`. Deployment and regression verification pending.
