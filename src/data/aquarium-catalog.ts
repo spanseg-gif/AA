@@ -106,6 +106,8 @@ const REGISTERED_FISH_PRIMARY_WATER_OVERRIDES: Record<string, 'Freshwater' | 'Br
   'monodactylus-sebae': 'Marine',
   // Spotted scat adults do best in full-strength seawater; do not apply the juvenile brackish option as the adult home.
   'scatophagus-argus': 'Marine',
+  // Copperband butterflyfish is a marine reef species; occasional estuarine records are not a second browse category.
+  'chelmon-rostratus': 'Marine',
   // Green spotted puffer can be maintained in freshwater; low brackish salinity may support longer life.
   'dichotomyctere-nigroviridis': 'Freshwater',
   // Figure-eight puffer occurs most often in freshwater and can be maintained there; a little salt may support longevity.
