@@ -2455,3 +2455,12 @@ Batch 91 contains 15 unique Freshwater-only fish: Glowlight Danio, Three-spot Go
 - Applied species-specific temperature, pH and hardness ranges, A-number/locality identity cautions, cave-spawning behaviour, female brood defence, fine-sand/leaf-litter layouts, feeding competition and shrimp predation notes to the relevant existing profiles.
 - Generic Apistogramma spp. and Dwarf Cichlid pages remain group guides, not additional species records.
 - Full comparison: `research/catalogue/fish/TFA_DWARF_CICHLID_CROSSCHECK_2027-01-01.md`.
+
+## 2027-01-02 — Tropical Fish & Aquariums freshwater snail comparison
+
+- Compared all 11 species/trade-group rows on TF&A's freshwater snail guide against AA's current canonical invertebrate research candidates.
+- Confirmed exact AA coverage for *Physella acuta*, *Vittina natalensis*, *Planorbella duryi*, *Anentome helena*, *Melanoides tuberculata*, *Asolene spixii*, *Pomacea diffusa*, *Lymnaea stagnalis* and *Cipangopaludina japonica*; existing provisional Tylomelania records cover the rabbit-snail genus group.
+- Did not create a generic *Pomacea* species entry from TF&A's genus-only Apple Snail row, and retained AA's researched *P. diffusa* identity rather than adopting TF&A's conflicting *P. bridgesii* label.
+- Applied additional profile notes for bladder-snail food-driven population growth, nerite algae starvation and larval salinity, Assassin Snail predation on small ornamental snails, and Malaysian Trumpet Snail livebearing reproduction.
+- Existing shared invertebrate baseline remains applied to the app; species-specific water ranges are not overwritten by TF&A's single-source editorial table.
+- Full comparison: `research/catalogue/invertebrates/TFA_FRESHWATER_SNAIL_CROSSCHECK_2027-01-02.md`.
