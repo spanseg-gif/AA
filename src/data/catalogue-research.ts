@@ -2881,7 +2881,6 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = ([
       'Treat it as a selectively bred trade line under provisional C. cf. cantonensis, not as a formally established species or subspecies. Do not transfer a complete care profile until independently corroborated.'
     ],
     reviewedOn: '2027-01-01', batch: 108, status: 'Research candidate — identity unresolved; not verified for stocking advice'
-  }
   },
   {
     id: 'caridina-orange-eye-red-devil',
