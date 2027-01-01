@@ -5794,7 +5794,7 @@ const TFA_INVERTEBRATE_CROSSCHECKS: Record<string, { url: string; notes: string[
   ]},
   'linckia-laevigata': { url: 'https://tropicalfishandaquariums.com/saltwater/', notes: [
     "TF&A notes Blue Linckia Starfish is highly sensitive to acclimation and often starves in home aquariums. Only consider a healthy specimen in a mature reef with abundant live rock and stable salinity."
-  ]}
+  ]},
   'macrobrachium-lanchesteri': { url: 'https://tropicalfishandaquariums.com/shrimp/', notes: [
     'TF&A identifies Whisker Shrimp as Macrobrachium lanchesteri and warns that it catches small fish, fry and dwarf shrimp. Keep this separate from peaceful dwarf shrimp and do not apply generic ghost-shrimp advice to it.',
     'TF&A gives 22–28°C and pH 6.5–7.8; retain these as one source range pending independent species-specific consensus. Adult-size reports conflict, so do not publish a single definitive maximum from the comparison alone.'
