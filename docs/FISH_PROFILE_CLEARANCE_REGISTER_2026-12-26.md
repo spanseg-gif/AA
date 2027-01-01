@@ -850,7 +850,7 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Pará Cochliodon (L145)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l145`
 - **Rio Negro Pleco (L166)** — *Hypostomus carinatus* · Plecos & suckermouth catfish · Freshwater · `pleco-l166`
 - **Guárico Hypostomus** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l192`
-- **Aripuanã Hypostomus** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l298`
+- **Aripuanã Hypostomus (L298)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l298`
 - **Magdalena Hypostomus** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l331`
 - **Marajó Hypostomus** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l356`
 - **Lyretail Cactus Pleco** — *Pseudacanthicus cf. hystrix* · Plecos & suckermouth catfish · Freshwater · `pleco-l406`
