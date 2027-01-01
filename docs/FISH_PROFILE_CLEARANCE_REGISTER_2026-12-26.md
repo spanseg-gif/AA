@@ -1024,7 +1024,7 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Peppermint Pleco (L031)** — *Parancistrus nudiventris* · Plecos & suckermouth catfish · Freshwater · `pleco-l031`
 - **Peru Orange Longtail Pleco (L329)** — *Panaque sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l329`
 - **Peruvian Panaque (LDA29)** — *Panaque sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda29`
-- **Pineapple Pleco (L152)** — *Pseudorinelepis sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l152`
+- **Orinoco Pinecone Pleco (L152)** — *Pseudorinelepis sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l152`
 - **Pirareta Bristlenose (LDA53)** — *Ancistrus pirareta* · Plecos & suckermouth catfish · Freshwater · `pleco-lda53`
 - **Plecostomoides Hypostomus (LDA38)** — *Hypostomus plecostomoides* · Plecos & suckermouth catfish · Freshwater · `pleco-lda38`
 - **Polka-dot Cactus Pleco (L097)** — *Pseudacanthicus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l097`
