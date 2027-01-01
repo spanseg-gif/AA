@@ -659,7 +659,7 @@ jobs:
 
             // Add a plant only after its assessment has been displayed.
             await testTank.locator('.tank-dashboard-toggle').filter({ hasText: 'Inhabitants & plants' }).click();
-            const plantEditor = testTank.locator('.inhabitant-editor').first();
+            const plantEditor = testTank.locator('.inhabitant-editor').last();
             await plantEditor.locator('.add-record-toggle').click();
             const plantSearch = plantEditor.locator('.plant-search-form input[type="search"]');
             await plantSearch.fill('a');
@@ -693,7 +693,7 @@ jobs:
               throw new Error('My Aquarium proposed-inhabitant search input is clipped at a 390px viewport.');
             }
             await testTank.locator('.tank-dashboard-toggle').filter({ hasText: 'Inhabitants & plants' }).click();
-            const mobilePlantEditor = testTank.locator('.inhabitant-editor').first();
+            const mobilePlantEditor = testTank.locator('.inhabitant-editor').last();
             const mobilePlantButton = mobilePlantEditor.locator('.add-record-toggle');
             const mobilePlantButtonBox = await mobilePlantButton.boundingBox();
             if (!mobilePlantButtonBox || mobilePlantButtonBox.x < 0 || mobilePlantButtonBox.x + mobilePlantButtonBox.width > 390) {
