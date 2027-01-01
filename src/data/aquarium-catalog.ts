@@ -13,6 +13,9 @@
 import { WATER_TYPE_CATEGORIES, WATER_TYPES, WATER_TYPE_LABELS, CHEMISTRY_TOPICS as SOURCE_CHEMISTRY_TOPICS, CHEMISTRY_DIRECTORY } from '../domain/taxonomy';
 import { FISH_PREVIEW_RECORDS as SOURCE_FISH_PREVIEW_RECORDS, type FishPreviewRecord } from './fish-preview';
 import { CATALOGUE_RESEARCH_CANDIDATES as SOURCE_RESEARCH_CANDIDATES, type CatalogueResearchCandidate } from './catalogue-research';
+import { TANGANYIKA_FISH_RESEARCH_CANDIDATES_01 } from './tanganyika-fish-research-candidates-01';
+
+const ALL_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = [...SOURCE_RESEARCH_CANDIDATES, ...TANGANYIKA_FISH_RESEARCH_CANDIDATES_01];
 import { FOOD_PRODUCT_PREVIEW as SOURCE_FOOD_PRODUCTS, CHEMISTRY_PRODUCT_PREVIEW as SOURCE_CHEMISTRY_PRODUCTS, type AquariumProductPreview } from './aquarium-products';
 import { TREATMENT_GUIDES as SOURCE_TREATMENT_GUIDES, FOOD_GUIDES as SOURCE_FOOD_GUIDES, FEEDING_GUILDS as SOURCE_FEEDING_GUILDS, LEARNING_SOURCES as SOURCE_LEARNING_SOURCES, type TreatmentGuide, type FoodGuide } from './learning-guides';
 import researchImageCandidates from './research-image-candidates.json';
@@ -259,7 +262,7 @@ const speciesRecords: CanonicalCatalogueRecord[] = SOURCE_FISH_PREVIEW_RECORDS.m
   // A matching research-candidate record can carry a confirmed user-supplied
   // photograph even when the detailed preview record predates that image.
   // Preserve an image already assigned directly to the preview record.
-  const researchMatch = SOURCE_RESEARCH_CANDIDATES.find(candidate => candidate.id === record.id);
+  const researchMatch = ALL_RESEARCH_CANDIDATES.find(candidate => candidate.id === record.id);
   const resolvedRecord = record.imageUrl || !researchMatch?.imageUrl
     ? record
     : { ...record, ...researchMatch };
@@ -325,7 +328,7 @@ const aquariumScopeExcludedResearchIds = new Set([
   'za-marine-nassarius-arcularius-plicatus',
 ]);
 const researchRecords: CanonicalCatalogueRecord[] = mergeResearchCandidatesByIdentity([
-  ...SOURCE_RESEARCH_CANDIDATES,
+  ...ALL_RESEARCH_CANDIDATES,
   ...FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_101,
   ...FRESHWATER_MOLLUSC_RESEARCH_CANDIDATES_104,
   ...FRESHWATER_MOLLUSC_RESEARCH_CANDIDATES_107,
