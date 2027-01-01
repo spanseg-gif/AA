@@ -1242,6 +1242,11 @@ The required fish information is the user's exact four-section checklist recorde
 - L172 remains an unresolved historical code, not a confirmed alias of L142. The available sources disagree about its identity, but they do not support mapping it to the L142 Baryancistrus.
 - Regression coverage now prevents L172 from being reattached to the L142 record. No new fish record was added and the canonical inventory remains 759.
 
+
+## Pleco locality-form consolidation — L131 — 1 January 2027
+
+L131 (Rio Tapajós) has been consolidated into the existing Red-fin Thresher Pleco record with L011/L035/L108/L116. ScotCat lists all five codes within the *Aphanotorulus emarginatus* group; Welsfans and L-Welse classify L131 as *Aphanotorulus/Squaliforma cf. emarginata*. The canonical scientific label is now *Aphanotorulus cf. emarginatus* and locality provenance remains visible. This removes one standalone genus-misidentified listing; it does not claim the locality forms are interchangeable. Pleco/suckermouth catalogue count: **515**.
+
 ## Pleco duplicate-name and identity audit — 27 December 2026
 - **Scope:** reviewed all 534 pleco/suckermouth-catalogue rows in the GitHub fish register, including repeated display names with and without L/LDA codes, and compared candidate identities against specialist L-number and locality references.
 - **Canonical merges applied:** L127/L207 are one *Peckoltia lujani* listing; L240/L241 are one Orinoco Vampire Pleco listing, with the reported pattern/locality uncertainty retained in the research notes.
