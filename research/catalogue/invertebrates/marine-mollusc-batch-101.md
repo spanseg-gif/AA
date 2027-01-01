@@ -2,13 +2,13 @@
 
 **Date:** 1 January 2027  
 **Scope:** Review 15 top-shell and commonly traded marine-snail identities for accepted taxonomy, duplicate control, aquarium relevance, adult size and species-specific husbandry evidence.  
-**Outcome:** 1 new research candidate added · 14 existing identities reused without duplication · 0 image assignments.
+**Outcome:** 1 new candidate added with a completed care profile · 14 existing identities reused without duplication · 0 image assignments.
 
 ## Candidate results
 
 | Candidate | AA result | Evidence and decision |
 |---|---|---|
-| Nile topsnail / Commercial Trochus — *Rochia nilotica* | **Added** as `za-marine-rochia-nilotica` | Accepted WoRMS name. Warm-water herbivore; grazes algal films, turf algae and diatoms. Reported adult shell size about 10–15 cm. Large adults can disturb rockwork and small coral fragments. Research-only; no universal minimum tank size or feeding frequency assigned. |
+| Nile topsnail / Commercial Trochus — *Rochia nilotica* | **Added and care profile completed** as `za-marine-rochia-nilotica` | Accepted WoRMS name. Species-specific identity, habitat, adult size, temperature, salinity, pH, feeding, tank setup, compatibility, common problems and reproduction fields are now populated. Guidance is conditional: mature spacious marine aquarium, abundant grazing surfaces and secured rockwork. No universal minimum tank volume or fixed feeding schedule is claimed. |
 | Maculated top shell — *Trochus maculatus* | Existing record | Existing Batch 75 record retained. LiveAquaria reports algal grazing and supplemental herbivore foods; no second identity created. |
 | Turban snail — *Tectus fenestratus* | Existing record | Existing Batch 64 record retained. Retailer care values vary; no duplicate or extra profile created. |
 | Astraea star snail — *Astraea tecta* | Existing record | Existing Batch 64 record retained. Aquarium references support algae/diatom grazing, but warn that overturned individuals may struggle to right themselves. |
@@ -23,6 +23,21 @@
 | Stomatella — *Stomatella auricula* | Existing record | Existing record retained; *Stomatella varia* remains a synonym/alias in that record, not a second species entry. |
 | Pyramid top snail — *Tectus pyramis* | Existing record | Existing Batch 89 record retained. Kept distinct from *Tectus fenestratus* and *Rochia nilotica*. |
 | Tapestry turban — *Turbo petholatus* | Existing record | Existing Batch 90 record retained. No duplicate created. |
+
+## Completed care profile applied to the app
+
+The *Rochia nilotica* candidate now has a populated individual care profile in `src/data/catalogue-research.ts`, so the available information is displayed in the app rather than left as an unused research note.
+
+- **Water type:** Marine.
+- **Adult size:** approximately 10–15 cm shell length.
+- **Temperature:** 26–28°C as a practical warm-water target. Sources differ: Saltcorner gives 22–28°C; Interaquaristik about 24–27°C; Reeflex 26.3–29.3°C; Fishipedia gives 26–29°C as natural habitat temperature.
+- **Water chemistry:** specific gravity about 1.023–1.025; pH 8.0–8.4. Stable salinity and slow acclimation are important.
+- **Aquarium:** mature, spacious marine system with established algae-covered surfaces and securely fixed rockwork and coral frags. No universal minimum volume is claimed because published trade recommendations differ (30 US gallons versus about 500 L).
+- **Feeding:** continuous grazing on film algae, diatoms and turf algae. Supplement with dried seaweed/nori or algae-based vegetable tablets if natural growth is insufficient. No evidence-backed fixed feeding frequency or portion size was found.
+- **Compatibility:** peaceful non-predatory tankmates only; avoid snail-eating fish and shell-crushing crabs. Large adults can physically dislodge loose coral frags and rockwork.
+- **Breeding:** ORA directly confirms commercial captive-raised production. Reeflex has internally conflicting statements about captive success, so the profile distinguishes confirmed hatchery production from the still-unverified home-aquarium larval-rearing protocol.
+
+Aquarium Arcanum's general Trochus article combines several species and trade forms. Its 38 L minimum and broad small-Trochus advice were not applied to this much larger commercial topshell.
 
 ## User-supplied source integration
 
@@ -40,11 +55,11 @@ The user-provided Fishipedia mollusc directory was applied to the new record, no
 - *Trochus niloticus* and *Tectus niloticus* are former combinations and are retained as searchable aliases under the single *Rochia nilotica* record.
 - *Rochia niloticus* is an incorrect gender agreement and is not used as a separate entry.
 - All 14 other candidate names were confirmed as existing AA research identities. No duplicate records were created.
-- The new record is assigned to Marine water only.
+- The new record is assigned to Marine water only. Its care profile is now populated; remaining gaps are limited to a controlled minimum-volume study, fixed feeding schedule/portion data and a repeatable home-aquarium breeding protocol.
 
 ## Husbandry interpretation
 
-The commercial topshell is not interchangeable with the smaller banded Trochus sold under similar shop labels. Specialist aquarium sources describe *Rochia nilotica* as a warm-water grazer, but report a large adult size and warn that it can disturb unsecured rockwork and small coral fragments. A single-source 30 US gallon suggestion is not adopted as a universal minimum. The record therefore remains research-only, with no fixed stocking ratio, feeding frequency or minimum tank volume.
+The commercial topshell is not interchangeable with the smaller banded Trochus sold under similar shop labels. Specialist aquarium sources describe *Rochia nilotica* as a warm-water grazer, but report a large adult size and warn that it can disturb unsecured rockwork and small coral fragments. A single-source 30 US gallon suggestion is not adopted as a universal minimum. The profile now gives practical, conditional aquarium guidance without inventing a fixed stocking ratio, feeding frequency or universal minimum tank volume.
 
 No exact live-animal photograph with suitable reuse terms was cleared, so no image was attached.
 
