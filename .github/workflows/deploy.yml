@@ -683,16 +683,15 @@ jobs:
               throw new Error('My Aquarium did not save the assessed custom unlisted plant name.');
             }
 
-            // Mobile: ensure the Tools search and plant add/check controls remain within the viewport.
+            // Mobile: the Tools and Inhabitants & plants panels are still open from the checks above.
+            // Do not toggle them again: that would close the panels and make the controls disappear.
             await page.setViewportSize({ width: 390, height: 844 });
-            await testTank.locator('.tank-dashboard-toggle').filter({ hasText: 'Tools' }).click();
             const mobileAnimalSearch = testTank.locator('.add-inhabitant-check input[type="search"]');
             await mobileAnimalSearch.waitFor({ state: 'visible', timeout: 10000 });
             const mobileSearchBox = await mobileAnimalSearch.boundingBox();
             if (!mobileSearchBox || mobileSearchBox.x < 0 || mobileSearchBox.x + mobileSearchBox.width > 390) {
               throw new Error('My Aquarium proposed-inhabitant search input is clipped at a 390px viewport.');
             }
-            await testTank.locator('.tank-dashboard-toggle').filter({ hasText: 'Inhabitants & plants' }).click();
             const mobilePlantEditor = testTank.locator('.inhabitant-editor').last();
             const mobilePlantButton = mobilePlantEditor.locator('.add-record-toggle');
             const mobilePlantButtonBox = await mobilePlantButton.boundingBox();
