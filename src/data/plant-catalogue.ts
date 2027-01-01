@@ -574,7 +574,7 @@ export const FRESHWATER_PLANT_BATCH_02: PlantCatalogueRecord[] = [
     care: { growthForm: 'Stem', placement: 'Midground to background', growthRate: 'Medium', lightDemand: 'Medium to high', co2Demand: 'Not essential; added CO₂ supports fuller, more reliable growth and colour', typicalHeight: 'About 20–50 cm', plantingOrAttachment: 'Plant individual stems in nutrient-supporting substrate, spaced to prevent the broad foliage from shading lower leaves.', propagation: 'Cut and replant healthy stem tips; topping encourages side shoots on the rooted base.', notes: ['Tropica identifies \'Rosaefolia\' as a synonym/trade name for its \'Pink\' cultivar; trade naming may vary, so retain cultivar-level photo identification.', 'Medium light is workable; stronger light supports redder foliage. CO₂ is beneficial but not mandatory.'] },
     waterTypes: ['Freshwater'],
     evidenceUrl: 'https://tropica.com/products/alternanthera-reineckii-pink-023',
-    evidenceLabel: 'Tropica — Alternanthera reineckii 'Pink' (also called 'Rosaefolia'); cross-checked with Flowgrow',
+    evidenceLabel: "Tropica — Alternanthera reineckii 'Pink' (also called 'Rosaefolia'); cross-checked with Flowgrow",
     evidenceLevel: 'Moderate',
     imageStatus: 'Image reuse terms verified',
     imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Alternanthera_reineckii_%27Liliacina%27_kz02.jpg?width=900',
