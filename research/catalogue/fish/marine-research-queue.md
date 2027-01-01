@@ -337,3 +337,14 @@ Do not add a candidate first and check legal restrictions later. Each section re
 - Fishipedia *Rochia nilotica*: https://www.fishi-pedia.com/molluscs/rochia-nilotica — species-level size (11–15 cm), saltwater identity and algae-eating lifestyle added to the record; page states it is still being prepared, so no unprovided care parameters are inferred.
 - Fishipedia freshwater snail index: https://www.fishi-pedia.com/molluscs/type/escargot — reserved for freshwater snail research; not misapplied to marine candidates.
 - Shrimp Nation: https://shrimpnation.co.za/ — South African shrimp retailer/knowledge source, to be used in crustacean/shrimp research, not as mollusc husbandry evidence.
+
+
+## Marine mollusc research batch 102 — specialist feeders and small reef gastropods — 1 January 2027
+
+- Revisited 15 existing marine mollusc identities and applied species-level evidence from aquarium references, peer-reviewed studies, museum collections and regional field guides.
+- Completed and connected five full care profiles: Lettuce Sea Slug (*Elysia crispata*), Wedge Sea Hare (*Dolabella auricularia*), Berghia Nudibranch (*Berghia stephanieae*), Common Dove Snail (*Columbella mercatoria*) and Mud Snail (*Nassarius arcularia*).
+- Updated ten further records with improved identity, size, habitat, feeding ecology, aquarium cautions and explicit evidence gaps: *Aplysia juliana*, *Cerithium lutosum*, *C. egenum*, *C. echinatum*, *Monetaria moneta*, *M. annulus*, *Turbo setosus*, *Astralium calcar*, *Rhinoclavis sinensis* and *Hydatina physis*.
+- Important distinctions: *Elysia crispata* requires suitable living macroalgae; *Berghia stephanieae* requires Aiptasia; *Nassarius arcularia* is a sand-burrowing meaty-food scavenger, not an algae eater; *Hydatina physis* is a specialist polychaete-worm predator and is not recommended as a routine cleanup snail.
+- No new identities or duplicates were created. Five records now have full profiles; ten remain research candidates because species-specific home-aquarium evidence is still incomplete.
+- No images were attached in this husbandry batch.
+- Full evidence and implementation record: `research/catalogue/invertebrates/marine-mollusc-batch-102.md`.
