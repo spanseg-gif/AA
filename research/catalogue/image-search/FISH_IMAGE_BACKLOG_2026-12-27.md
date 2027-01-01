@@ -244,14 +244,14 @@ A record with a URL is not automatically visually verified, identity-confirmed o
 - [ ] **L130 Hypostomus** — `pleco-l130` — Hypostomus sp.
 - [ ] **L131 Hypostomus** — `pleco-l131` — Hypostomus sp.
 - [ ] **Hypostomus Pleco (L132)** — `pleco-l132` — Hypostomus sp.
-- [ ] **Hypostomus Pleco (L138)** — `pleco-l138` — Hypostomus sp.
-- [ ] **Hypostomus Pleco (L139)** — `pleco-l139` — Hypostomus sp.
-- [ ] **Hypostomus Pleco (L145)** — `pleco-l145` — Hypostomus sp.
-- [ ] **Hypostomus Pleco (L166)** — `pleco-l166` — Hypostomus sp.
-- [ ] **Hypostomus Pleco (L192)** — `pleco-l192` — Hypostomus sp.
-- [ ] **Hypostomus Pleco (L298)** — `pleco-l298` — Hypostomus sp.
-- [ ] **Hypostomus Pleco (L331)** — `pleco-l331` — Hypostomus sp.
-- [ ] **Hypostomus Pleco (L356)** — `pleco-l356` — Hypostomus sp.
+- [ ] **Red-eyed Cochliodon (L138)** — `pleco-l138` — Hypostomus sp.
+- [ ] **L139 Cochliodon** — `pleco-l139` — Hypostomus sp.
+- [ ] **Pará Cochliodon (L145)** — `pleco-l145` — Hypostomus sp.
+- [ ] **Rio Negro Pleco (L166)** — `pleco-l166` — Hypostomus sp.
+- [ ] **L192 Hypostomus** — `pleco-l192` — Hypostomus sp.
+- [ ] **L298 Hypostomus** — `pleco-l298` — Hypostomus sp.
+- [ ] **L331 Hypostomus** — `pleco-l331` — Hypostomus sp.
+- [ ] **L356 Hypostomus** — `pleco-l356` — Hypostomus sp.
 - [ ] **Hystrix Cactus Pleco** — `pleco-l406` — Pseudacanthicus cf. hystrix
 - [ ] **Inambari Bristlenose (L505)** — `pleco-l505` — Ancistrus sp.
 - [ ] **Inambari Bristlenose (L506)** — `pleco-l506` — Ancistrus sp.
@@ -384,7 +384,7 @@ A record with a URL is not automatically visually verified, identity-confirmed o
 - [ ] **Pachitea Hypostomus** — `pleco-l266` — Hypostomus sp.
 - [ ] **Padauari Hypancistrus** — `pleco-l499` — Hypancistrus sp.
 - [ ] **Palometilla Bristlenose** — `pleco-l464` — Ancistrus sp.
-- [ ] **Panaqolus Pleco (L299)** — `pleco-l299` — Panaqolus sp.
+- [ ] **Headspotted Stream Pleco (L299)** — `pleco-l299` — Panaqolus sp.
 - [ ] **Panaque Pleco (L105)** — `pleco-l105` — Panaque sp.
 - [ ] **Panaque Pleco (L296)** — `pleco-l296` — Panaque sp.
 - [ ] **Panaque Pleco (L341)** — `pleco-l341` — Panaque sp.
@@ -401,10 +401,10 @@ A record with a URL is not automatically visually verified, identity-confirmed o
 - [ ] **Patía Rubbernose Pleco** — `pleco-l408` — Chaetostoma sp.
 - [ ] **Pears** — `pleco-l187-b` — Chaetostoma pearsei
 - [ ] **Peckoltia Multispinis** — `pleco-l049` — Peckoltia multispinis
-- [ ] **Peckoltia Pleco (L038)** — `pleco-l038` — Peckoltia sp.
-- [ ] **Peckoltia Pleco (L055)** — `pleco-l055` — Peckoltia sp.
-- [ ] **Peckoltia Pleco (L080)** — `pleco-l080` — Peckoltia sp.
-- [ ] **Peckoltia Pleco (L099)** — `pleco-l099` — Peckoltia sp.
+- [ ] **Prince Tiger Pleco (L038)** — `pleco-l038` — Peckoltia sp.
+- [ ] **L055 Peckoltia** — `pleco-l055` — Peckoltia sp.
+- [ ] **L080 Peckoltia** — `pleco-l080` — Peckoltia sp.
+- [ ] **L099 Peckoltia** — `pleco-l099` — Peckoltia sp.
 - [ ] **Peckoltia Pleco (L103)** — `pleco-l103` — Peckoltia sp.
 - [ ] **Peckoltia Pleco (L147)** — `pleco-l147` — Peckoltia sp.
 - [ ] **Peckoltia Pleco (L170)** — `pleco-l170` — Peckoltia sp.
