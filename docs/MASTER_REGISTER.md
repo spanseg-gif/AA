@@ -2401,3 +2401,13 @@ Batch 91 contains 15 unique Freshwater-only fish: Glowlight Danio, Three-spot Go
 - Blue Gularis (*Fundulopanchax sjoestedti*) and Redtail Notho (*Nothobranchius guentheri*) remain held out following conservation review.
 - Recorded the N. furzeri lifespan disagreement between TF&A and FishBase rather than averaging it.
 - Full comparison: `research/catalogue/fish/TFA_KILLIFISH_CROSSCHECK_2027-01-01.md`.
+
+
+## 2027-01-01 — Tropical Fish & Aquariums dwarf cichlid comparison batch 07
+
+- Compared all eight TF&A dwarf-cichlid guide entries with AA's freshwater cichlid inventory.
+- Added two missing species: German Blue Ram (*Mikrogeophagus ramirezi*) and Curviceps / Flag Acara (*Laetacara curviceps*).
+- Applied TF&A group-level water, tank footprint, social, feeding, breeding and compatibility findings to eight active dwarf cichlid profiles.
+- Kept the Apistogramma genus guide as a group reference, not a generic species record. Kept German Blue, Electric Blue, Gold, long-fin and Balloon Rams as forms of one *M. ramirezi* species.
+- Preserved differences between German Ram, Bolivian Ram, Apistogramma, Kribensis and Curviceps water needs and breeding behaviour.
+- Full comparison: `research/catalogue/fish/TFA_DWARF_CICHLID_CROSSCHECK_2027-01-01.md`.
