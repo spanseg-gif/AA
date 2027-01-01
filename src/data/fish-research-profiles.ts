@@ -11732,3 +11732,10 @@ applyTfaGroupCrossCheck(TFA_LOACH_CROSSCHECK_IDS, "Tropical Fish & Aquariums —
   "Snails and small shrimp may be eaten by many Botia and other predatory loaches. Do not describe them as harmless snail-control fish or assume adult shrimp safety applies to shrimplets.",
   "Breeding and fry care vary widely. Do not apply one loach species' spawning behaviour, egg count or fry schedule to another; mark captive breeding as unresolved where reliable evidence is absent."
 ]);
+
+
+applyTfaGroupCrossCheck(["pleco-lda23"], "Tropical Fish & Aquariums — Otocinclus group cross-check", "https://tropicalfishandaquariums.com/catfish/otocinclus/", [
+  "TFA's Otocinclus guide reinforces that these are delicate, social algae/biofilm grazers for mature, stable aquariums, not fish to add to a newly set-up tank. Keep a group of six or more where tank size permits.",
+  "Do not rely on naturally occurring algae alone. Offer algae wafers, spirulina-based foods, softened vegetables and suitable fine prepared foods; monitor body condition and ensure all fish can feed.",
+  "TFA's group-level temperature and water figures must not replace species-specific data for AA's Otocinclus vittatus. Maintain high oxygen, clean water and a mature biofilm supply."
+]);
