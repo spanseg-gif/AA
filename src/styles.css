@@ -1743,3 +1743,6 @@ figure.fish-additional-photo-tile { cursor: default; }
 .inhabitant-no-results{margin:0;padding:12px;color:#71877d;font-size:12px}
 .selected-organism-note{padding:10px 12px;border-radius:8px;background:#edf6f0;color:#456b5d;font-size:12px}
 @media(max-width:640px){.inhabitant-search-form,.plant-search-form{grid-template-columns:minmax(0,1fr)}.inhabitant-search-form .primary-button,.plant-search-form .primary-button{width:100%;min-height:48px;justify-content:center}.add-inhabitant-check{padding:12px}.inhabitant-search-result{min-height:52px}}
+.add-record-toggle{width:100%;min-height:46px;justify-content:center}
+.add-record-toggle svg{flex:0 0 auto}
+@media(max-width:640px){.add-record-toggle{min-height:48px}}
