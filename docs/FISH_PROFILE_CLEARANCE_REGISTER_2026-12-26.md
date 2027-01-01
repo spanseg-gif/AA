@@ -1631,6 +1631,17 @@ Sources: ScotCat — https://www.scotcat.com/loricariidae/aphanotorulus_emargina
 - **Moonlight Gourami** — *Trichopodus microlepis* · Gouramis · Freshwater · `trichopodus-microlepis`
 - **Giant Gourami** — *Osphronemus goramy* · Gouramis · Freshwater · `osphronemus-goramy`
 
+- **Asian Arowana** — *Scleropages formosus* · Arowanas · Freshwater · `scleropages-formosus`
+- **Black Arowana** — *Osteoglossum ferreirai* · Arowanas · Freshwater · `osteoglossum-ferreirai`
+- **Jardini Arowana** — *Scleropages jardinii* · Arowanas · Freshwater · `scleropages-jardinii`
+- **Silver Arowana** — *Osteoglossum bicirrhosum* · Arowanas · Freshwater · `osteoglossum-bicirrhosum`
+- **Red-bellied Piranha** — *Pygocentrus nattereri* · Piranhas · Freshwater · `pygocentrus-nattereri`
+- **Caribe Piranha** — *Pygocentrus cariba* · Piranhas · Freshwater · `pygocentrus-cariba`
+- **Black Piranha** — *Serrasalmus rhombeus* · Piranhas · Freshwater · `serrasalmus-rhombeus`
+- **Golden Piranha** — *Serrasalmus gibbus* · Piranhas · Freshwater · `serrasalmus-gibbus`
+- **Pike Piranha** — *Serrasalmus elongatus* · Piranhas · Freshwater · `serrasalmus-elongatus`
+- **Red Pacu** — *Piaractus brachypomus* · Silver dollars & pacus · Freshwater · `piaractus-brachypomus`
+
 ## Verification status
 
 - Source inventory and identity deduplication: Completed in GitHub source.
