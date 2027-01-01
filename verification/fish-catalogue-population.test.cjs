@@ -412,10 +412,19 @@ test('confirmed duplicate allocations remain searchable aliases on canonical rec
     "'pleco-l218': ['Trombetas Rapids Peckoltia', 'L218', 'L247']",
     "'pleco-l211': ['Rondônia Tiger Peckoltia', 'Tiger Rondonia', 'L211', 'L295']",
     "'pleco-l221': ['Paru Flathead Pleco', 'L221', 'L223']",
-    "'pleco-l140': ['White Tiger Peckoltia', 'L140', 'LDA61', 'LDA62']"
+    "'pleco-l140': ['White Tiger Peckoltia', 'L140', 'LDA61', 'LDA62']",
+    "'pleco-l110': ['Red-spotted Bristlenose', 'Red spot bristlenose', 'Ancistrus maximus', 'L110', 'L157']",
+    "'pleco-l121': ['Worm-line Dwarf Pleco', 'Worm-line Peckoltia', 'Wormline Dwarf Pleco', 'L121']",
+    "'pleco-l208': ['Orange-fin False Shield Pleco', 'Orange-fin Pleco', 'L208']",
+    "'pleco-l210': ['Rondônia False Shield Pleco', 'Rondonia False Shield Pleco', 'L210']"
   ];
   for (const alias of requiredAliases) assert.ok(catalogue.includes(alias), `Missing alias mapping: ${alias}`);
   assert.ok(entries.some(entry => entry.id === 'pleco-l011' && entry.name === 'Red-fin Thresher Pleco (L011 / L035 / L108 / L116 / L131)' && entry.scientificName === 'Aphanotorulus cf. emarginatus'));
+  assert.ok(entries.some(entry => entry.id === 'pleco-l110' && entry.name === 'Red-spotted Bristlenose (L110 / L157)' && entry.scientificName === 'Ancistrus maximus'));
+  assert.ok(entries.some(entry => entry.id === 'pleco-l121' && entry.name === 'Worm-line Dwarf Pleco (L121)' && entry.scientificName === 'Peckoltia sp.'));
+  assert.ok(entries.some(entry => entry.id === 'pleco-l208' && entry.name === 'Orange-fin False Shield Pleco (L208)'));
+  assert.ok(entries.some(entry => entry.id === 'pleco-l210' && entry.name === 'Rondônia False Shield Pleco (L210)'));
+  assert.ok(!catalogue.includes("'pleco-l121': ['Worm-line Dwarf Pleco', 'Worm-line Peckoltia', 'Wormline Dwarf Pleco', 'L121', 'L135', 'L305']"), 'L121 must not absorb the distinct L135/L305 locality/species records');
   assert.ok(!entries.some(entry => entry.id === 'pleco-l131'), 'L131 must be an alias of the Red-fin Thresher locality-form record');
   for (const removedId of ['pleco-l172', 'pleco-l370', 'pleco-l485', 'pleco-l291', 'pleco-l161', 'pleco-l444', 'pleco-l456', 'pleco-l457', 'pleco-l492', 'pleco-l029', 'pleco-l416', 'pleco-l241', 'pleco-l247', 'pleco-l295', 'pleco-l223', 'pleco-lda61', 'pleco-lda62']) {
     assert.ok(!entries.some(entry => entry.id === removedId), `Duplicate ID still listed: ${removedId}`);
