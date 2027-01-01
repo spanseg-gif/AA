@@ -42,6 +42,7 @@ import { FRESHWATER_MOLLUSC_RESEARCH_CANDIDATES_104 } from './freshwater-mollusc
 import { FRESHWATER_MOLLUSC_RESEARCH_CANDIDATES_107 } from './freshwater-mollusc-research-candidates-107';
 import { FRESHWATER_FISH_RESEARCH_BATCH_33 } from './freshwater-fish-research-batch-33';
 import { FRESHWATER_FISH_RESEARCH_BATCH_35 } from './freshwater-fish-research-batch-35';
+import { FRESHWATER_FISH_RESEARCH_BATCH_36 } from './freshwater-fish-research-batch-36';
 
 // Batch 15 enriches existing rows; Batches 17 and 18 add new canonical fish profiles.
 // Marine fish Batches 01 and 02 add 30 research-incomplete profiles; legal holds remain active.
@@ -62,6 +63,7 @@ Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_09);
 Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_12, FRESHWATER_FISH_RESEARCH_BATCH_13, FRESHWATER_FISH_RESEARCH_BATCH_14);
 Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_33);
 Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_35);
+Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_36);
 
 export { WATER_TYPE_CATEGORIES, WATER_TYPES, WATER_TYPE_LABELS, CHEMISTRY_DIRECTORY };
 export type { WaterType } from '../domain/taxonomy';
@@ -812,6 +814,16 @@ const registeredFishAliasOverrides: Record<string, string[]> = {
   'trichopsis-vittata': ["Croaking Gourami"],
   'anabas-testudineus': ["Climbing Perch","Asian Climbing Perch","Climbing Gourami"],
   'osphronemus-goramy': ["Giant Gourami"],
+  'scleropages-formosus': ["Asian Arowana","Dragon Fish","Red Arowana","Green Arowana","Gold Crossback Arowana","Red Tail Golden Arowana"],
+  'osteoglossum-ferreirai': ["Black Arowana","Rio Negro Arowana"],
+  'scleropages-jardinii': ["Jardini Arowana","Australian Arowana","Gulf Saratoga"],
+  'osteoglossum-bicirrhosum': ["Silver Arowana","Amazon Arowana"],
+  'pygocentrus-nattereri': ["Red-bellied Piranha"],
+  'pygocentrus-cariba': ["Caribe Piranha"],
+  'serrasalmus-rhombeus': ["Black Piranha"],
+  'serrasalmus-gibbus': ["Golden Piranha"],
+  'serrasalmus-elongatus': ["Pike Piranha"],
+  'piaractus-brachypomus': ["Pacu","Red Pacu"],
 };
 
 // Secondary habitat compatibility is retained on sourceRecord for profile notes only;
