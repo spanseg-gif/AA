@@ -170,7 +170,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_30: Record<string, FishResearchProfi
     dietAndHealth: "Carnivore. Feed large quality carnivore pellets, prawns and suitable frozen foods. Avoid live feeder fish as a routine diet; feed adult fish once daily and remove leftovers.",
     lifespanGrowthSourcing: "TF&A reports 12–18 years. This is not a routine community fish; adult size and aggression demand specialist-scale housing.",
     breeding: "Substrate spawner with strong parental care. A compatible pair cleans a site and guards eggs and fry, but courtship aggression can be dangerous. Use a divider and a large dedicated breeding setup.",
-    communitySuitability: { verdict: "Not recommended", reason: "Not suitable for ordinary community aquariums. Keep singly or as a carefully managed pair in a custom very-large aquarium; it will eat fish it can catch." },
+    communitySuitability: { verdict: "No", reason: "Not suitable for ordinary community aquariums. Keep singly or as a carefully managed pair in a custom very-large aquarium; it will eat fish it can catch." },
     southAfricaLegal: "",
     unresolved: ["Confirm species-specific maximum size from a second source.", "Confirm detailed captive breeding and lifespan information."],
     sources: [
