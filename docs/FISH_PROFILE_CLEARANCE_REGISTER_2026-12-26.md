@@ -844,7 +844,7 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **L119 Hypostomus** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l119`
 - **L130 Hypostomus** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l130`
 - **L131 Hypostomus** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l131`
-- **Hypostomus Pleco (L132)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l132`
+- **L132 Hypostomus** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l132`
 - **Red-eyed Cochliodon (L138)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l138`
 - **L139 Cochliodon** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l139`
 - **Pará Cochliodon (L145)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l145`
@@ -1010,16 +1010,16 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Yellow Prince Tiger Pleco (L072)** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l072`
 - **L080 Peckoltia** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l080`
 - **L099 Peckoltia** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l099`
-- **Peckoltia Pleco (L103)** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l103`
+- **Giraffe Peckoltia (L103)** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l103`
 - **White Tiger Peckoltia (L140 / LDA61 / LDA62)** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l140`
-- **Peckoltia Pleco (L147)** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l147`
-- **Peckoltia Pleco (L170)** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l170`
-- **Peckoltia Pleco (L205)** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l205`
-- **Peckoltia Pleco (L209)** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l209`
+- **Ancistomus L147** — *Ancistomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l147`
+- **L170 Peckoltia** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l170`
+- **L205 Peckoltia** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l205`
+- **Red Tiger Peckoltia (L209)** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l209`
 - **Rondônia Tiger Peckoltia (L211 / L295)** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l211`
-- **Peckoltia Pleco (L214)** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l214`
+- **Arapiuns Peckoltia (L214)** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l214`
 - **Trombetas Rapids Peckoltia (L218 / L247)** — *Peckoltia kahxi* · Plecos & suckermouth catfish · Freshwater · `pleco-l218`
-- **Peckoltia Pleco (L358)** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l358`
+- **L358 Peckoltia** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l358`
 - **Peckoltoides Hypostomus** — *Hypostomus peckoltoides* · Plecos & suckermouth catfish · Freshwater · `pleco-l390`
 - **Penedo Bristlenose** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l521`
 - **Peppermint Pleco** — *Parancistrus nudiventris* · Plecos & suckermouth catfish · Freshwater · `pleco-l031`
@@ -1035,9 +1035,9 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Starry Night Dwarf Bristlenose (L531)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l531`
 - **Portel Peckoltia** — *Ancistomus cf. feldbergae* · Plecos & suckermouth catfish · Freshwater · `pleco-l424`
 - **Prince Tiger Pleco** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l377`
-- **Pseudacanthicus Pleco (L079)** — *Pseudacanthicus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l079`
-- **Pseudacanthicus Pleco (L179)** — *Pseudacanthicus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l179`
-- **Pseudacanthicus Pleco (L186)** — *Pseudacanthicus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l186`
+- **L079 Pseudacanthicus** — *Pseudacanthicus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l079`
+- **L179 Pseudacanthicus** — *Pseudacanthicus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l179`
+- **Black Scarlet Cactus Pleco (L186)** — *Pseudacanthicus major* · Plecos & suckermouth catfish · Freshwater · `pleco-l186`
 - **Pterygoplichthys Pleco (L154)** — *Pterygoplichthys sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l154`
 - **Putumayo Ancistrus** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l237`
 - **Putumayo Peckoltia** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l230`
@@ -1473,6 +1473,20 @@ L139, L192, L298, L331, L356, L055, L061, L080 and L099 had no sufficiently supp
 
 Sources: ScotCat L038/L072; Catfish Codex L138; Welsfans L145/L299; L-Welse L166 and the 2020 *Hypostomus carinatus* redescription. No records were merged or deleted in this round.
 
+
+## Pleco common-name and taxonomic audit — generic-label round 3 — 1 January 2027
+
+The remaining 11 generic genus-plus-“Pleco” titles were replaced. Evidence-backed English trade names are used where available; otherwise the L-number and genus are retained without inventing a common name.
+
+- L103 — Giraffe Peckoltia.
+- L147 — Ancistomus L147; scientific placement corrected from *Peckoltia* sp. to *Ancistomus* sp. (Seriously Fish and Welsfans).
+- L209 — Red Tiger Peckoltia (Aquarium Glaser identifies the trade fish as L209).
+- L214 — Arapiuns Peckoltia (Welsfans lists the synonym “Peckoltia sp. Arapiuns”).
+- L186 — Black Scarlet Cactus Pleco; accepted identity corrected to *Pseudacanthicus major* (Welsfans and ScotCat).
+- L132, L170, L205, L358, L079 and L179 retain identifier-led genus labels because no distinctive English common name was sufficiently supported in this pass.
+
+All 41 generic genus-plus-“Pleco” placeholders identified in the first scan have now been addressed. This is a display-name and identity correction pass, not a reduction of the 516 active listing count; no records were merged or deleted here.
+
 ## Verification status
 
 - Source inventory and identity deduplication: Completed in GitHub source.
@@ -1664,7 +1678,7 @@ Sources: ScotCat L038/L072; Catfish Codex L138; Welsfans L145/L299; L-Welse L166
 
 ## Pleco research batch — L197–L210 — 27 December 2026
 
-- **Batch size:** ten existing catalogue entries enriched in `src/data/fish-research-profiles.ts`: Non-spot Pleco (L197), Copper Pleco (L198), Hypancistrus Furunculus Pleco (L199), Short-lined Peckoltia (L202), Titanic Pleco (L203), Peckoltia Pleco (L205), Ucayali Tiger Panaque (L206), Orange-fin Pleco (L208), Peckoltia Pleco (L209) and L210 Ancistomus.
+- **Batch size:** ten existing catalogue entries enriched in `src/data/fish-research-profiles.ts`: Non-spot Pleco (L197), Copper Pleco (L198), Hypancistrus Furunculus Pleco (L199), Short-lined Peckoltia (L202), Titanic Pleco (L203), L205 Peckoltia, Ucayali Tiger Panaque (L206), Orange-fin Pleco (L208), Red Tiger Peckoltia (L209) and L210 Ancistomus.
 - L201 was excluded because it already has a research profile. No new catalogue rows, alias merges, image assignments or inventory-count changes were made.
 - Identity safeguards: L197 remains provisional and is not merged with L269; L198 retains the unresolved adult-size discrepancy; L199 is treated as *Hypancistrus furunculus*; L202 keeps LDA57/LDA79 as aliases of *Peckoltia lineola*; L203 is *Panaque schaeferi* with L90c assignment caveats; L205 remains separate from *P. brevis*; L206 retains LDA26 and *Panaqolus* placement; L208 and L210 retain provisional genus-level identities; L209 remains *Peckoltia* sp.
 - All ten profiles include the ten distinct Feeding fields, keep source references at the bottom, and flag unresolved husbandry, breeding, lifespan and South African legal details.
