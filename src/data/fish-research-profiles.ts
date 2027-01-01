@@ -29,6 +29,7 @@ import { FRESHWATER_FISH_RESEARCH_BATCH_21 } from './freshwater-fish-research-ba
 import { FRESHWATER_FISH_RESEARCH_BATCH_22 } from './freshwater-fish-research-batch-22';
 import { FRESHWATER_FISH_RESEARCH_BATCH_23 } from './freshwater-fish-research-batch-23';
 import { FRESHWATER_FISH_RESEARCH_BATCH_24 } from './freshwater-fish-research-batch-24';
+import { FRESHWATER_FISH_RESEARCH_BATCH_25 } from './freshwater-fish-research-batch-25';
 export type FishResearchProfile = {
   id: string;
   status: 'researched-draft' | 'research-incomplete';
@@ -11623,6 +11624,7 @@ Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_21);
 Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_22);
 Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_23);
 Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_24);
+Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_25);
 
 // Apply the relevant TF&A catfish-guide research across all existing Corydoras/Aspidoras profiles.
 const TFA_CORYDORAS_CROSSCHECK_IDS = ["corydoras-adolfoi","hoplisoma-axelrodi","hoplisoma-metae","scleromystax-barbatus","osteogaster-aenea","aspidoras-raimundi","brochis-splendens","osteogaster-sp-cw010","hoplisoma-julii","corydoras-septentrionalis","hoplisoma-oiapoquense","osteogaster-cw023","hoplisoma-panda","hoplisoma-paleatum","gastrodermus-pygmaeus","osteogaster-rabauti","hoplisoma-simile","brochis-arcuata","hoplisoma-sterbai","gastrodermus-hastatus","hoplisoma-trilineatum","corydoras-elisae","corydoras-acutus","brochis-agassizii","hoplisoma-armatum","hoplisoma-cruziense","brochis-delphax","hoplisoma-duplicareum","gastrodermus-elegans","hoplisoma-griseum","hoplisoma-guianense","hoplisoma-habrosum","corydoras-ornatus","brochis-robineae","osteogaster-sp-cw009","brochis-haraldschultzi","brochis-imitator","hoplisoma-kanei","brochis-leopardus","hoplisoma-leucomelas","hoplisoma-loxozonum","osteogaster-melanotaenia","hoplisoma-melini","gastrodermus-napoensis","hoplisoma-nattereri","brochis-pantanalensis","hoplisoma-punctatum","brochis-reticulata","hoplisoma-schwartzi","brochis-seussi","corydoras-simulatus","gastrodermus-undulatus","osteogaster-zygata"];
@@ -11787,4 +11789,25 @@ applyTfaGroupCrossCheck(TFA_DANIO_RASBORA_CROSSCHECK_IDS, "Tropical Fish & Aquar
   "TFA's Leopard Danio and Fluorescent Danio are Danio rerio forms, not additional species. Its Emerald Dwarf Rasbora is Danio erythromicron, so retain AA's Danio placement.",
   "TFA uses Glowlight Rasbora for Trigonopoma pauciperforatum; the same trade label is also applied to Trigonostigma hengeli. Identify both by scientific name.",
   "TFA's table includes Exclamation Point Rasbora (Boraras urophthalmoides), but its linked Dwarf Rasbora page opens B. maculatus. Do not copy B. maculatus page-specific care values onto B. urophthalmoides."
+]);
+
+
+// TF&A rainbowfish and blue-eye family comparison. Apply group-level guidance to
+// active AA species while keeping each species' water range and footprint separate.
+const TFA_RAINBOWFISH_CROSSCHECK_IDS = [
+  "pseudomugil-gertrudae", "iriatherina-werneri", "melanotaenia-praecox",
+  "melanotaenia-boesemani", "pseudomugil-furcatus", "melanotaenia-kamaka",
+  "melanotaenia-fluviatilis", "melanotaenia-splendida", "melanotaenia-trifasciata",
+  "melanotaenia-parkinsoni"
+];
+applyTfaGroupCrossCheck(TFA_RAINBOWFISH_CROSSCHECK_IDS, "Tropical Fish & Aquariums — Rainbowfish and Blue-eyes comparison", "https://tropicalfishandaquariums.com/rainbowfish/", [
+  "Choose aquarium length by adult size: small Pseudomugil blue-eyes and threadfins need calm, planted tanks and fine foods; larger Melanotaenia and Glossolepis need long open swimming lanes and substantially more room.",
+  "Keep at least 6 of one species, often 8 or more, with a female-biased group (about two females per male where sexing is reliable). Males display to one another and females; a proper group reduces persistent pressure on individuals.",
+  "Use a tight lid because rainbowfish and blue-eyes are strong jumpers. Provide clean, stable, well-oxygenated water, gentle-to-moderate flow, plants along the back and sides, and open midwater space.",
+  "Do not apply one family-wide temperature or pH range to every species. Australian cool-water species, warm lake rainbowfish and soft-water blue-eyes differ; retain the individual profile's temperature, pH and hardness.",
+  "Feeding: most are omnivores taking small insects, crustaceans and algae at the surface or midwater. Use quality flakes/micro-pellets plus live/frozen foods two or three times weekly. Blue-eyes and threadfins need especially fine foods; feed small portions once or twice daily.",
+  "Rainbowfish are continuous egg scatterers. Sticky eggs attach to fine plants or spawning mops, and adults provide no parental care. Protect eggs/fry; many fry need infusoria-sized foods before baby brine shrimp. Keep species-specific hatch times separate.",
+  "Juveniles are often plain silver and may take many months to show adult colour. Do not mistake juvenile appearance for a different species or assume young fish can be sexed reliably.",
+  "Melanotaenia and Glossolepis species can hybridise; keep one species per genus when breeding and do not mix distinct locality forms of M. trifasciata or M. splendida where line identity matters.",
+  "Compatibility: larger rainbowfish may eat shrimplets and small fish. Blue-eyes and threadfins can be outcompeted by boisterous tankmates; choose calm companions and provide dense cover."
 ]);
