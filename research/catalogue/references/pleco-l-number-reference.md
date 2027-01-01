@@ -581,3 +581,10 @@ A further scan found 32 active pleco records whose public labels were only an L-
 - Catfish Codex — Pineapple Pleco common name and L197/L269 comparison: https://catfishcodex.com/page-one/spectracanthicus/spectracanthicus-immaculatus-l269/
 - ScotCat — *Spectracanthicus immaculatus* L269: https://www.scotcat.com/loricariidae/spectracanthicus_immaculatus.htm
 - ScotCat — L079 *Pseudacanthicus*: https://www.scotcat.com/loricariidae/pseudacanthicus_sp_l79.htm
+
+- Welsfans — L439–L491 L-number database (L491 is *Pseudancistrus* sp. from Rio Jauaperi): https://www.suedamerikafans.de/en/wels-datenbank/l-nummern/?db_lnr_bis=500&db_lnr_von=401
+- Save the Little Fish — L439 Leaf Stream Pleco: https://savethelittlefish.org/species/?all=1&by=genus&g=Pseudancistrus
+- AquaFisher — L439 Rio Jauaperi; L446 Villavicencio III; L447 separate *Chaetostoma* sp.: https://aquafisher.org/en/haratsinovyie-ryibki/l-numbers-loricariidae/
+- L-Welse — L446 *Chaetostoma* sp. “Villavicencio III”: https://www.l-welse.com/reviewpost/showproduct.php/product/1612
+- DATZ 11/2010 summary — L446 and L447 are separate bycatch allocations associated with different Meta-region species: https://www.suedamerikafans.de/datz-112010-wels-presseschau/
+- AquaInfo — LDA50 is *Hypostominae* sp. and cannot be assigned to an existing genus: https://aquainfo.nl/en/l-numbers-and-lda-numbers-the-explanation/
