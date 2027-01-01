@@ -2748,7 +2748,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = ([
     commonName: 'Tiger Shrimp',
     scientificName: 'Caridina mariae Klotz & von Rintelen, 2014 (trade identity to verify)',
     category: 'Crustaceans', subcategory: 'Caridina shrimp', waterTypes: ['Freshwater'],
-    aliases: ['Tiger Bee Shrimp', 'Orange Eye Red Tiger Shrimp', 'Orange Eye Blue Tiger Shrimp', 'Orange Eye Blonde Tiger Shrimp', 'Aura Blue Tiger Shrimp', 'Blue Tiger Shrimp', 'Tiger Caridina', 'Super Tiger Shrimp', 'Black Tiger Shrimp', 'Royal Tiger OE'],
+    aliases: ['Tiger Bee Shrimp', 'Red Tiger Shrimp', 'Orange Eye Red Tiger Shrimp', 'Orange Eye Blue Tiger Shrimp', 'Orange Eye Blonde Tiger Shrimp', 'Aura Blue Tiger Shrimp', 'Blue Tiger Shrimp', 'Tiger Caridina', 'Super Tiger Shrimp', 'Black Tiger Shrimp', 'Royal Tiger OE'],
     summary: 'A tiger-patterned freshwater Caridina shrimp listed separately from bee/Taiwan Bee colour lines. The revised taxonomy recognises Caridina mariae as the ornamental tiger shrimp. South African sellers list Orange Eye Red Tiger, Orange Eye Blonde Tiger and Aura Blue Tiger lines under this species.',
     caution: 'Older aquarium sources may call tiger shrimp C. cantonensis or C. cf. cantonensis. Current taxonomic literature distinguishes C. mariae; verify the actual stock rather than relying on a generic shop label.',
     sourceUrl: 'https://mcmerwe.co.za/shop/orange-eye-red-tiger-shrimp/',
@@ -2784,6 +2784,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = ([
     references: ['https://saturnshrimp.co.za/shop/livestock/freshwater-shrimp/caridina-shrimp/racoon-tiger/', 'https://saturnshrimp.co.za/product-category/livestock/freshwater-shrimp/caridina-shrimp/'],
     researchNotes: [
       'Saturn Shrimp describes Racoon Tiger as a breed of Caridina shrimp and gives seller-specific water advice, but does not identify an accepted species or provide diagnostic evidence.',
+      'The Shrimp Farm specialist identification guide suggests that the trade name Raccoon Tiger may refer to Caridina haivanensis (also called Princess Bee), rather than C. mariae. This conflicts with the seller’s generic Caridina-only description and is not confirmed for the South African stock; retain the record as unresolved and do not assign C. haivanensis as fact.',
       'The seller describes its stock as wild shrimp. This is a seller statement, not independently verified origin data; do not convert it into a claim about the species natural range.',
       'Keep Racoon Tiger separate from Tangerine Tiger and the Caridina mariae Tiger Shrimp record until a reliable taxonomic or breeder-line source connects them.',
       'No final species-level temperature, pH, GH, KH, tank-size, compatibility or breeding advice is approved for this trade name.'
