@@ -859,9 +859,9 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
     "id": "pleco-lda59",
     "status": "research-incomplete",
     "reviewedOn": "2027-01-01",
-    "identification": "Colombian Lasiancistrus (LDA59) — Lasiancistrus sp.. LDA59 is treated as Lasiancistrus sp.; a species-level identification was not confirmed.",
+    "identification": "Colombian Lasiancistrus (LDA59) — provisionally retained as Lasiancistrus sp. from Colombia, matching the older LDA-number lists. There is a published code conflict: one specialist L-number database cross-lists LDA59 with Baryancistrus xanthellus (L177), while other LDA lists assign Baryancistrus xanthellus to LDA60 and LDA59 to Lasiancistrus sp. Do not merge this entry with the Golden Nugget pleco or assign a species until the original LDA designation is checked.",
     "adultSizeAndFootprint": "Adult length and footprint are not reliably documented for this L-number.",
-    "originAndHabitat": "Colombian origin is suggested by the trade label; the exact collection locality and habitat were not established.",
+    "originAndHabitat": "Colombia is the reported country in the older LDA list; exact river/locality and habitat remain unknown. The conflicting Baryancistrus xanthellus/L177 cross-listing refers to the Rio Iriri, Brazil and should not be assumed to describe this Colombian Lasiancistrus record.",
     "waterAndStability": "Freshwater. Species-specific numerical targets not verified. Maintain stable, clean, well-oxygenated water.",
     "flowOxygenSubstrate": "Provide oxygenation, stable rock/wood shelters and a range of grazing surfaces. Do not assume a high-flow specialist requirement without locality evidence.",
     "socialBehaviour": "LDA59-specific temperament and social grouping remain unknown.",
@@ -874,21 +874,33 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
     },
     "southAfricaLegal": "",
     "unresolved": [
-      "Confirm identity, collection locality and habitat.",
-      "Research adult size, diet, water conditions and captive breeding."
+      "Resolve the LDA59 versus LDA60 numbering conflict from the original Das Aquarium designation or a verified specimen/locality.",
+      "Confirm exact Lasiancistrus identity, adult size, diet, water conditions and captive breeding."
     ],
     "sources": [
       {
         "label": "Welsfans L-number database",
         "url": "https://www.welse.net/seiten/l_nummern_liste301bis400.htm"
+      },
+      {
+        "label": "AquaInfo LDA-number list",
+        "url": "https://aquainfo.nl/en/l-numbers-and-lda-numbers-the-explanation/"
+      },
+      {
+        "label": "Welsfans L-number database (conflicting L177/LDA59 cross-listing)",
+        "url": "https://www.suedamerikafans.de/en/wels-datenbank/l-nummern/"
+      },
+      {
+        "label": "L-Welse.com Baryancistrus xanthellus profile",
+        "url": "https://www.l-welse.com/reviewpost/showproduct.php?cat=all&product=191"
       }
     ],
     "appliedResearchNotes": [
       {
         "section": "1. Fish identification",
         "notes": [
-          "Colombian Lasiancistrus (LDA59) — Lasiancistrus sp.. LDA59 is treated as Lasiancistrus sp.; a species-level identification was not confirmed.",
-          "Colombian origin is suggested by the trade label; the exact collection locality and habitat were not established."
+          "Colombian Lasiancistrus (LDA59) — provisionally retained as Lasiancistrus sp. from Colombia, matching the older LDA-number lists. There is a published code conflict: one specialist L-number database cross-lists LDA59 with Baryancistrus xanthellus (L177), while other LDA lists assign Baryancistrus xanthellus to LDA60 and LDA59 to Lasiancistrus sp. Do not merge this entry with the Golden Nugget pleco or assign a species until the original LDA designation is checked.",
+          "Colombia is the reported country in the older LDA list; exact river/locality and habitat remain unknown. The conflicting Baryancistrus xanthellus/L177 cross-listing refers to the Rio Iriri, Brazil and should not be assumed to describe this Colombian Lasiancistrus record."
         ]
       },
       {
@@ -957,9 +969,9 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "11. Special considerations",
         "notes": [
-          "Colombian Lasiancistrus (LDA59) — Lasiancistrus sp.. LDA59 is treated as Lasiancistrus sp.; a species-level identification was not confirmed.",
-          "Confirm identity, collection locality and habitat.",
-          "Research adult size, diet, water conditions and captive breeding."
+          "Colombian Lasiancistrus (LDA59) — provisionally retained as Lasiancistrus sp. from Colombia, matching the older LDA-number lists. There is a published code conflict: one specialist L-number database cross-lists LDA59 with Baryancistrus xanthellus (L177), while other LDA lists assign Baryancistrus xanthellus to LDA60 and LDA59 to Lasiancistrus sp. Do not merge this entry with the Golden Nugget pleco or assign a species until the original LDA designation is checked.",
+          "Resolve the LDA59 versus LDA60 numbering conflict from the original Das Aquarium designation or a verified specimen/locality.",
+          "Confirm exact Lasiancistrus identity, adult size, diet, water conditions and captive breeding."
         ]
       },
       {
