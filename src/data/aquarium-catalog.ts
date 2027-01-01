@@ -568,7 +568,7 @@ const registeredFishAliasOverrides: Record<string, string[]> = {
   'amphilophus-lyonsi': ["Lyons' cichlid"],
   'dimidiochromis-compressiceps': ['Malawi eye-biter', 'Malawi eyebiter'],
   'pleco-l009': ['Smoky Peckoltia', 'L009'],
-  'pleco-l011': ['Red-fin Thresher Pleco', 'Thresher Pleco', 'L011', 'L035', 'L108', 'L116'],
+  'pleco-l011': ['Red-fin Thresher Pleco', 'Thresher Pleco', 'L011', 'L035', 'L108', 'L116', 'L131'],
   'pleco-l014': ['Goldie Pleco', 'Sunshine Pleco', 'L014'],
   'pleco-l015': ['Candy Stripe Peckoltia', 'Candy Stripe Pleco', 'L015'],
   'pleco-l016': ['Blue-spotted Pleco', 'Peppermint Pleco (L016)', 'L016', 'L030', 'L315'],
