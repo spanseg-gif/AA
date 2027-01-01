@@ -12202,3 +12202,28 @@ applyTfaGroupCrossCheck(
     "Koi are a separate carp species and are pond fish, not goldfish varieties or aquarium catalogue entries."
   ]
 );
+
+
+const TFA_ODDBALL_CROSSCHECK_IDS = [
+  "dario-dario", "brachygobius-doriae", "parambassis-ranga",
+  "tateurndina-ocellicauda", "stigmatogobius-sadanundio",
+  "pseudetroplus-maculatus", "pantodon-buchholzi", "trinectes-maculatus",
+  "toxotes-jaculatrix", "toxotes-chatareus", "macrognathus-siamensis",
+  "polypterus-senegalus", "gobioides-broussonnetii", "datnioides-pulcher",
+  "apteronotus-albifrons", "mastacembelus-erythrotaenia",
+  "mastacembelus-armatus", "gymnothorax-polyuranodon",
+  "chitala-ornata", "lepomis-gibbosus"
+];
+applyTfaGroupCrossCheck(
+  TFA_ODDBALL_CROSSCHECK_IDS,
+  "Tropical Fish & Aquariums — Oddball Fish comparison",
+  "https://tropicalfishandaquariums.com/oddball-fish/",
+  [
+    "Oddball is a hobby label, not a scientific group. Every species needs its own water type, adult size, diet and tank plan; do not apply one group-wide care range.",
+    "Many oddballs are carnivores and eat smaller fish or shrimp. Use varied frozen/live foods and suitable sinking carnivore foods; avoid routine feeder fish and ensure slow feeders receive food.",
+    "Spiny eels, bichirs, knifefish and butterflyfish are escape risks. Use a tight lid and seal cable/filter gaps; leave surface access where the species needs to breathe air.",
+    "Use soft sand for burrowing eels and flatfish, caves for nocturnal fish and subdued lighting for shy or night-active species. Large oddballs need strong filtration and high oxygenation.",
+    "Brackish species such as Brachygobius, Toxotes jaculatrix, Gobioides and Trinectes remain in their single primary brackish category; freshwater-capable species such as the Knight Goby, Orange Chromide and freshwater moray stay in Freshwater with brackish-compatible notes where appropriate.",
+    "TFA's Channa and Potamotrygon entries are genus-level, not species-level. AA does not add generic placeholder records without an identified species."
+  ]
+);
