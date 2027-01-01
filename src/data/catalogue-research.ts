@@ -5558,6 +5558,113 @@ const MARINE_ANEMONE_RESEARCH_CANDIDATES_106 = ([
 
 ] as (CatalogueResearchCandidate | undefined)[]).filter((candidate): candidate is CatalogueResearchCandidate => candidate !== undefined);
 
+
+const TFA_INVERTEBRATE_CROSSCHECKS: Record<string, { url: string; notes: string[] }> = {
+  'neocaridina-davidi': { url: 'https://tropicalfishandaquariums.com/shrimp/', notes: [
+    'TFA compares Cherry, Blue Dream, Yellow and Rili shrimp as colour forms within the Neocaridina davidi hobby group. Keep them as one species entry with searchable colour-form aliases, not duplicate species records.',
+    'TFA gives 20–26°C and pH 7.0–7.8 and recommends a mature planted tank and a group. Keep exact hardness values species-specific and do not mix the Neocaridina range with Caridina bee-shrimp parameters.'
+  ]},
+  'caridina-bee-shrimp': { url: 'https://tropicalfishandaquariums.com/shrimp/', notes: [
+    'TFA gives Crystal Red/Bee shrimp guidance around 20–23°C and pH 5.8–6.8, with soft acidic water and a mature planted aquarium. Treat this as trade-form guidance; the AA record retains the Caridina cantonensis/logemanni trade complex because commercial ancestry and naming vary.',
+    'Do not merge bee shrimp with Neocaridina colour lines; their mineral and pH requirements are not interchangeable.'
+  ]},
+  'bumblebee-shrimp-trade-form': { url: 'https://tropicalfishandaquariums.com/shrimp/', notes: [
+    'TFA gives Bumblebee Shrimp guidance around 20–24°C and pH 6.2–7.2. Keep the AA identification provisional because trade animals may be Caridina breviata, C. venusta or another similar form.',
+    'Do not copy Crystal Red or Neocaridina water ranges to this provisional bumblebee trade form without specimen-level identity.'
+  ]},
+  'caridina-babaulti': { url: 'https://tropicalfishandaquariums.com/shrimp/', notes: [
+    'TFA gives Babaulti shrimp guidance around 22–27°C and pH 6.5–7.5, group 10+, and a mature planted tank. This supports freshwater placement; hobby claims about adding salt remain disputed and do not justify a brackish category.'
+  ]},
+  'caridina-dennerli': { url: 'https://tropicalfishandaquariums.com/shrimp/', notes: [
+    'TFA gives Sulawesi Cardinal Shrimp guidance around 27–29°C and pH 7.5–8.3. Keep this separate from soft acidic bee shrimp and do not use general Neocaridina care.',
+    'Use a mature, warm, alkaline Lake Matano-style setup with stable mineral content; the species is specialist rather than beginner shrimp.'
+  ]},
+  'caridina-multidentata': { url: 'https://tropicalfishandaquariums.com/shrimp/', notes: [
+    'TFA gives Amano Shrimp guidance around 20–26°C and pH 6.5–7.5 and a group of three or more. Adults live in freshwater, but larvae require brackish/marine development; do not promise a self-sustaining freshwater colony.'
+  ]},
+  'palaemon-paludosus': { url: 'https://tropicalfishandaquariums.com/shrimp/', notes: [
+    'TFA uses the older trade name Palaemonetes paludosus; the AA profile uses Palaemon paludosus. Keep Palaemonetes paludosus as a searchable historical name.',
+    'TFA gives about 20–27°C and pH 7.0–8.0. Ghost shrimp is a broad trade name, so confirm stock identity rather than assuming every transparent shrimp is this species.'
+  ]},
+  'atyopsis-moluccensis': { url: 'https://tropicalfishandaquariums.com/shrimp/', notes: [
+    'TFA gives Bamboo Shrimp guidance around 23–28°C and pH 6.5–7.5. This is a filter-feeding shrimp that needs current and fine suspended food particles, not just algae wafers or leftover fish food.',
+    'Provide elevated perches in a flow path and verify active fan-feeding; a shrimp that cannot feed in the current may slowly starve.'
+  ]},
+  'atya-gabonensis': { url: 'https://tropicalfishandaquariums.com/shrimp/', notes: [
+    'TFA gives Vampire Shrimp guidance around 24–29°C and pH 6.5–7.8. Like Bamboo Shrimp, it is a filter feeder requiring current and suspended microfoods.',
+    'Adult habitat is freshwater, but larval development requires brackish/marine conditions; do not describe it as easy to breed in a freshwater aquarium.'
+  ]},
+  'macrobrachium-lanchesteri': { url: 'https://tropicalfishandaquariums.com/shrimp/', notes: [
+    'TFA lists Whisker Shrimp as Macrobrachium lanchesteri. Keep it distinct from harmless dwarf shrimp: long arms, opportunistic predation and risk to small fish/shrimp require species-focused compatibility.'
+  ]},
+  'cambarellus-patzcuarensis': { url: 'https://tropicalfishandaquariums.com/crabs-crayfish/', notes: [
+    'TFA gives 18–24°C and pH 7.0–8.0, fully aquatic, with a 10 US gallon minimum. Tropical Aquarium SA gives a slightly wider temperature range; the overlap is the safer starting point.',
+    'TFA calls it the most community-tolerant crayfish in its comparison, but shrimp and specialist sources warn it can eat shrimplets, newly molted shrimp, snail eggs and slow bottom fish. Compatibility remains conditional.'
+  ]},
+  'limnopilos-naiyanetri': { url: 'https://tropicalfishandaquariums.com/crabs-crayfish/', notes: [
+    'TFA gives Thai Micro Crab guidance around 22–27°C, pH 6.5–7.5 and 5 US gallons. It is fully aquatic, tiny and harmless to fish, shrimp and snails according to the guide.',
+    'It filter-feeds on fine suspended particles and biofilm; use a mature planted tank with moss/roots and powdered foods rather than relying on pellets.'
+  ]},
+  'parathelphusa-pantherina': { url: 'https://tropicalfishandaquariums.com/crabs-crayfish/', notes: [
+    'TFA gives Panther Crab guidance around 24–29°C, pH 7.5–8.5 and a 20 US gallon minimum. It is fully aquatic but a territorial predator; do not treat it as a harmless community crab.'
+  ]},
+  'ptychognathus-pom-pom-trade': { url: 'https://tropicalfishandaquariums.com/crabs-crayfish/', notes: [
+    'TFA gives Pom Pom Crab guidance around 22–27°C, pH 7.0–8.0 and 5 US gallons. It is mostly aquatic but uses roots or plants reaching the surface; keep the existing Ptychognathus cf. barbatus trade identity provisional.',
+    'TFA notes males spar and weak, sleeping or dead fish and small shrimp may be caught at night; compatibility is not universally safe.'
+  ]},
+  'geosesarma-vampire-crab': { url: 'https://tropicalfishandaquariums.com/crabs-crayfish/', notes: [
+    'TFA gives Geosesarma vampire crab guidance around 22–27°C, pH 7.0–8.0 and 10 US gallons. It is semi-terrestrial and needs a humid paludarium that is mostly land with a shallow pool, not a fully submerged aquarium.',
+    'The genus contains multiple species; keep the trade group provisional and do not claim every Geosesarma stock has identical requirements.'
+  ]},
+  'red-claw-crab-parasesarma-bidens': { url: 'https://tropicalfishandaquariums.com/crabs-crayfish/', notes: [
+    'TFA gives 24–27°C and pH 7.5–8.5 and confirms a land area plus lightly brackish water. Do not list this crab as a fully aquatic freshwater community species.',
+    'Provide a beach/emergent land area and a tight lid; males may fight and slow or sleeping fish may be caught.'
+  ]},
+  'leptuca-pugilator-fiddler-crab': { url: 'https://tropicalfishandaquariums.com/crabs-crayfish/', notes: [
+    'TFA gives 22–27°C and pH 7.5–8.5 and confirms a brackish habitat with a sandy beach above the waterline. It is semi-terrestrial, not suitable for a fully submerged freshwater aquarium.',
+    'Fiddler crab larvae are planktonic and require marine conditions; do not promise simple home breeding.'
+  ]},
+  'clibanarius-tricolor': { url: 'https://tropicalfishandaquariums.com/crabs-crayfish/', notes: [
+    'TFA gives 24–27°C and pH 8.1–8.4 and identifies this as a marine reef hermit only. Provide spare empty shells of suitable sizes and stable marine salinity.'
+  ]},
+  'mithraculus-sculptus': { url: 'https://tropicalfishandaquariums.com/crabs-crayfish/', notes: [
+    'TFA gives 24–27°C and pH 8.1–8.4 and notes bubble-algae grazing. Keep marine-only placement; it may become opportunistic and pick at corals or small invertebrates when food is scarce.'
+  ]},
+  'corbicula-fluminea': { url: 'https://tropicalfishandaquariums.com/crabs-crayfish/', notes: [
+    'TFA warns that freshwater clams often starve in clean home aquariums because suspended microalgae and bacteria are insufficient. Do not describe this clam as an easy filter-feeding cleaner or routine beginner invertebrate.'
+  ]},
+  'pomacea-diffusa': { url: 'https://tropicalfishandaquariums.com/snails/', notes: [
+    'TFA labels the Mystery Snail as Pomacea bridgesii, but GBIF, NCBI and specialist apple-snail references identify the common aquarium Mystery Snail as Pomacea diffusa; P. bridgesii is a separate, much rarer species. Keep AA's P. diffusa record and do not create a duplicate P. bridgesii mystery-snail entry.',
+    'TFA's snail guide supports an above-water egg-laying clutch, omnivorous feeding and a need for calcium/minerals; do not assume the same water range applies to every Pomacea species.'
+  ]},
+  'vittina-natalensis': { url: 'https://tropicalfishandaquariums.com/snails/', notes: [
+    'TFA's Nerite guide cross-checks adult freshwater maintenance and grazing behaviour. Nerite eggs may be laid on hard surfaces but larvae need brackish/marine development; do not promise a freshwater breeding colony.'
+  ]},
+  'planorbella-duryi': { url: 'https://tropicalfishandaquariums.com/snails/', notes: [
+    'TFA's Ramshorn guide supports freshwater placement and omnivorous grazing/scavenging. Population growth is strongly linked to available food; avoid presenting them as a guaranteed algae-control solution.'
+  ]},
+  'anentome-helena': { url: 'https://tropicalfishandaquariums.com/snails/', notes: [
+    'TFA's Assassin Snail guide confirms predation on other snails. Do not house with a deliberately maintained ornamental snail colony or assume it will only eat pest snails.'
+  ]},
+  'melanoides-tuberculata': { url: 'https://tropicalfishandaquariums.com/snails/', notes: [
+    'TFA's Malaysian Trumpet Snail guide supports burrowing behaviour and nocturnal substrate activity. Population growth tracks available food; do not treat it as a substitute for substrate cleaning or feeding control.'
+  ]},
+  'asolene-spixii': { url: 'https://tropicalfishandaquariums.com/snails/', notes: [
+    'TFA's Spixi Snail guide supports freshwater placement and an omnivorous diet. Keep plant-eating and snail-egg predation in compatibility notes; do not assume it is safe with all soft-leaved plants or snail species.'
+  ]},
+  'lymnaea-stagnalis': { url: 'https://tropicalfishandaquariums.com/snails/', notes: [
+    'TFA's Great Pond Snail guide supports freshwater placement and a broad scavenging/herbivorous diet. Keep water-quality and population management notes species-specific; do not merge it with Physella bladder snails.'
+  ]},
+  'cipangopaludina-japonica': { url: 'https://tropicalfishandaquariums.com/snails/', notes: [
+    'TFA's Japanese Trapdoor Snail guide supports freshwater placement and livebearing reproduction. Adult size, temperature and substrate details must remain species-specific rather than copied from small pest snails.'
+  ]},
+  'tylomelania-orange-rabbit-trade': { url: 'https://tropicalfishandaquariums.com/snails/', notes: [
+    'TFA's Rabbit Snail guide cross-checks Tylomelania as warm-water Sulawesi snails. Retain trade-form uncertainty for orange rabbit stock and do not transfer one Tylomelania species' exact water range to another.'
+  ]},
+  'tylomelania-patriarchalis': { url: 'https://tropicalfishandaquariums.com/snails/', notes: [
+    'TFA's Rabbit Snail guide cross-checks warm, mineral-rich Sulawesi habitat and slow reproduction. Keep T. patriarchalis separate from unidentified orange Tylomelania trade forms.'
+  ]}
+};
 export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = (CATALOGUE_RESEARCH_CANDIDATES_BASE.map<CatalogueResearchCandidate>(candidate => ({
   ...candidate,
   ...(CATALOGUE_DETAILED_PROFILES[candidate.id] || {}),
@@ -5575,18 +5682,7 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = (CATA
   subcategory: candidate.subcategory,
   waterTypes: candidate.waterTypes,
   summary: '',
-  caution: [
-    candidate.caution && /(EASTERN CAPE|NORTHERN CAPE|WESTERN CAPE|NEMBA)/i.test(candidate.caution) ? candidate.caution : '',
-    /GAUTENG/i.test(candidate.caution || '')
-      ? ''
-      : 'GAUTENG — Sections 79–81 of Ordinance 12 of 1983 do not create a general permit requirement to keep a lawfully sourced aquarium fish at home. Section 83 requires reasonable cause to believe a fish was caught lawfully; keep source proof. Import into Gauteng requires a permit, selling live freshwater fish requires the seller to hold a permit, and releasing live fish into waters requires a permit except return to the same waters where caught.',
-    candidate.scientificName === 'Cyprinus carpio' || /NORTHERN CAPE/i.test(candidate.caution || '')
-      ? ''
-      : 'NORTHERN CAPE — LIVE FISH POSSESSION PERMIT REQUIRED: Section 43(1) of the Northern Cape Nature Conservation Act 9 of 2009 requires a permit to possess, import, export or transport this live fish or spawn because it is not listed in Schedule 6. Section 41 separately requires a permit to release live fish into an aquatic system.',
-    candidate.scientificName === 'Tilapia sparrmanii'
-      ? 'NORTHERN CAPE — SECTION 44: a permit is also required to buy or sell live Banded Tilapia.'
-      : '',
-  ].filter(Boolean).join(' '),
+  caution: candidate.caution && !/(permit|NEMBA|ordinance|nature conservation act|section \\d|schedule \\d|import|export|possess|possession|release live|prohibited|legal status)/i.test(candidate.caution) ? candidate.caution : '',
   sourceUrl: '',
   aliases: candidate.aliases,
   imageUrl: candidate.imageUrl,
@@ -6258,7 +6354,19 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = (CATA
     },
     reviewedOn: '2027-01-01',
     status: 'Researched profile — care guidance available'
-  }) as CatalogueResearchCandidate[]).filter(candidate => !!candidate && !['hyphessobrycon-flammeus', 'hyphessobrycon-erythrostigma', 'pareutropius-buffei', 'ambastaia-sidthimunki', 'sewellia-lineolata', 'yaoshania-pachychilus'].includes(candidate.id));
+  }) as CatalogueResearchCandidate[]).filter(candidate => !!candidate && !['hyphessobrycon-flammeus', 'hyphessobrycon-erythrostigma', 'pareutropius-buffei', 'ambastaia-sidthimunki', 'sewellia-lineolata', 'yaoshania-pachychilus'].includes(candidate.id))
+  .map(candidate => {
+    const crossCheck = TFA_INVERTEBRATE_CROSSCHECKS[candidate.id];
+    if (!crossCheck) return candidate;
+    const references = candidate.references ?? [];
+    const researchNotes = candidate.researchNotes ?? [];
+    const hasGroupNote = researchNotes.some(note => note.startsWith('TFA group cross-check:'));
+    return {
+      ...candidate,
+      references: references.includes(crossCheck.url) ? references : [...references, crossCheck.url],
+      researchNotes: hasGroupNote ? researchNotes : [...researchNotes, ...crossCheck.notes.map(note => 'TFA group cross-check: ' + note)]
+    };
+  });
 
 // Promoted into the canonical fish register and full research profiles; do not show duplicate research-candidate cards.
 export const PROMOTED_FISH_CANDIDATE_IDS = ['hyphessobrycon-flammeus', 'hyphessobrycon-erythrostigma'] as const;
