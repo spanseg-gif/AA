@@ -52,6 +52,7 @@ These three species were already present in the GitHub fish publication register
 - L-numbers are informal hobby/trade identifiers, not a formal taxonomic classification. They can remain in use after a species receives a scientific name.
 - A single species can carry more than one L-number or an LDA-number; keep the L and LDA systems distinct while linking verified synonyms/allocations to one canonical species.
 - A code alone does not prove a specimen's identity. Preserve *sp.*, *cf.* and other uncertainty markers when the species-level assignment is not established.
+- Do not turn a locality or L-number into a species synonym without evidence. L121 and L135 may be closely related forms, but specialist references distinguish the Guyana L121 from the Rio Negro-associated L135; L305 is *Peckoltia braueri* and is not the same form.
 - The AquariumDomain page supplied is Part 1 (L001–L100), not a complete list. Do not assume a code absent from that part does not exist.
 - L260 is discussed by Glass & Gill as *Hypancistrus* sp. L260; the record already exists in the app and now retains its code-based identification rather than an invented binomial.
 - The 2025 species description assigns L066, L236, L287, L333, L399 and L400 to *Hypancistrus seideli*; the app keeps one canonical L333 record with all six codes as searchable aliases. L470 is deliberately excluded pending separate evidence.
@@ -63,6 +64,26 @@ These three species were already present in the GitHub fish publication register
 - Aquarist Atlas — Plecos: https://www.aquaristatlas.com/plecos/
 - AquaInfo — L-Numbers and LDA-numbers? The explanation!: https://aquainfo.nl/en/l-numbers-and-lda-numbers-the-explanation/
 - Neotropical Ichthyology — Two new species of *Hypancistrus* from the rio Xingu (2025): https://www.ni.bio.br/content/v23n1/1982-0224-2024-0080/1982-0224-ni-23-01-e240080.pdf
+
+## Common-name and identity corrections — 1 January 2027
+
+| Canonical record | Corrected public common name | Scientific identity / alias handling | Evidence |
+|---|---|---|---|
+| `pleco-l110` | Red-spotted Bristlenose | *Ancistrus maximus*; L110 and L157 are one identity, with L157 searchable as an alias | L-Welse lists “L110 = L157” and the species as *Ancistrus maximus*. Its German synonym “Rotflecken-Antennenwels” supports the English rendering “Red-spotted Bristlenose”. |
+| `pleco-l121` | Worm-line Dwarf Pleco | *Peckoltia* sp. L121; do not label it *P. braueri*. L135 is a related/locality form and L305 is *P. braueri*. | L-Welse identifies L121 as a Guyana *Peckoltia* sp. and gives “Wurmlinien-Zwergschilderwels”; its L135 profile says L121/L135 are likely the same species but separate locality forms, while L305 is a distinct species. |
+| `pleco-l208` | Orange-fin False Shield Pleco | *Ancistomus* sp. L208 | L-Welse gives “Orangeflossen-Trugschilderwels”, rendered as Orange-fin False Shield Pleco. |
+| `pleco-l210` | Rondônia False Shield Pleco | *Ancistomus* sp. L210 from the Rio Madeira, Rondônia; keep distinct from L208 | L-Welse gives “Rondonia-Trugschilderwels” and the Rio Madeira locality. |
+
+The English forms “False Shield Pleco” and “Worm-line Dwarf Pleco” are translations of specialist German trade synonyms, not claims that these are globally standardised common names. Keep the L-number visible in search aliases and the profile identifier; do not replace the common name with a generic genus label.
+
+### Specialist references for these corrections
+
+- L-Welse — *Ancistrus maximus* L110 = L157: https://www.l-welse.com/reviewpost/showproduct.php/product/122
+- L-Welse — *Peckoltia* sp. L121: https://www.l-welse.com/reviewpost/showproduct.php/product/133
+- L-Welse — *Peckoltia* sp. L135 and distinction from L121/L305: https://www.l-welse.com/reviewpost/showproduct.php/product/147
+- L-Welse — *Ancistomus* sp. L208: https://www.l-welse.com/reviewpost/showproduct.php/product/223/cat/35
+- L-Welse — *Ancistomus* sp. L210: https://www.l-welse.com/reviewpost/showproduct.php/product/225
+- Welse.net — L-numbers 201–300: https://www.welse.net/seiten/l_nummern_liste201bis300.htm
 - Seriously Fish — *Hypancistrus seideli*: https://www.seriouslyfish.com/species/hypancistrus-seideli
 - ScotCat — *Hypancistrus seideli* factsheet: https://www.scotcat.com/loricariidae/hypancistrus_seideli.htm
 
