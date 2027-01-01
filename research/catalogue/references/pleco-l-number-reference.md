@@ -556,7 +556,7 @@ A further scan found 32 active pleco records whose public labels were only an L-
 - L-Welse — L130 Itaituba *Hypostomus*: https://www.l-welse.com/reviewpost/showproduct.php/product/142/cat/47
 - L-Welse — L132 Cupari *Hypostomus*: https://www.l-welse.com/reviewpost/showproduct.php/product/144/cat/all
 - Welsfans — L139 *Cochliodon* sp.: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=228
-- Welsfans — L078 *Hypostomus*: https://www.aquaristatlas.com/plecos/l-numbers/
+- Aquarist Atlas — L078 *Hypostomus* locality and current genus assignment: https://www.aquaristatlas.com/plecos/l-numbers/
 - Welsfans — L084 *Baryancistrus*: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=171
 - Welsfans — L105 *Panaqolus cf. maccus*: https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=193
 - L-Welse — L105 *Panaqolus* sp.: https://www.l-welse.com/reviewpost/showproduct.php/product/117/cat/all
