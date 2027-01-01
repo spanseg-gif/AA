@@ -106,11 +106,20 @@ function ProductPreviewCard({ product }: { product: AquariumProductPreview }) {
 
 function isCatalogueRecordVisibleInWaterType(record: CanonicalCatalogueRecord, waterType: WaterType | null) {
   if (!waterType) return false;
-  // Unresolved fish stay in the Freshwater "to confirm" list only; do not
-  // silently cross-list them as confirmed Brackish or Marine aquarium fish.
-  if (record.mainCategory === 'Fish' && record.waterTypeAssignmentPending === true) return waterType === 'Freshwater';
-  // A researched fish has one clear primary browsing home; secondary habitat
-  // tolerance remains in the profile instead of creating another directory listing.
+  // Unresolved fish are shown only in the first evidence-backed habitat bucket,
+  // with an explicit pending label rather than as a confirmed water type.
+  if (record.mainCategory === 'Fish' && record.waterTypeAssignmentPending === true) {
+    const pendingHome = record.waterTypes.includes('Freshwater') ? 'Freshwater'
+      : record.waterTypes.includes('Brackish') ? 'Brackish'
+        : record.waterTypes.includes('Marine') ? 'Marine' : 'Freshwater';
+    return waterType === pendingHome;
+  }
+  // Plants and molluscs may be applicable to more than one aquarium water type.
+  // Their waterTypes array controls visibility; a single primary type must not hide them.
+  if (record.mainCategory === 'Snails and molluscs' || record.mainCategory === 'Aquatic plants' || record.mainCategory === 'Marine plants and algae') {
+    return record.waterTypes.includes(waterType);
+  }
+  // Researched fish and other single-home records retain one primary browse location.
   if (record.primaryWaterType) return record.primaryWaterType === waterType;
   return record.waterTypes.includes(waterType);
 }
@@ -622,16 +631,25 @@ function App() {
     setMenuOpen(false);
   };
   const plantWaterType = currentWaterType || 'Freshwater';
-  const primaryPlantWaterType = (record: typeof PLANT_PREVIEW_RECORDS[number]) =>
-    record.waterTypes.includes('Freshwater') ? 'Freshwater'
-      : record.waterTypes.includes('Brackish') ? 'Brackish'
-        : record.waterTypes.includes('Marine') ? 'Marine'
-          : null;
-  const visiblePlantPreviewRecords = useMemo(() => PLANT_PREVIEW_RECORDS.filter(record =>
-    !PLANT_LEGAL_REVIEW_RECORDS.some(flagged => flagged.id === record.id) &&
-    getHomeKeepingLegalSummary(record.southAfricaRegulatoryReview) !== 'No' &&
-    primaryPlantWaterType(record) === plantWaterType
-  ), [plantWaterType]);
+  const plantSubcategoryForWaterType = (record: typeof PLANT_PREVIEW_RECORDS[number]) => {
+    const identity = `${record.subcategory} ${record.commonName} ${record.scientificName}`.toLowerCase();
+    if (plantWaterType === 'Brackish') {
+      return /mangrove|marginal|emergent/.test(identity) ? 'Mangroves and marginal plants' : 'Brackish-tolerant plants';
+    }
+    if (plantWaterType === 'Marine') {
+      return /seagrass|eelgrass/.test(identity) ? 'Seagrasses'
+        : /macroalgae|seaweed|algae/.test(identity) ? 'Macroalgae'
+          : 'Other marine photosynthetic organisms';
+    }
+    return record.subcategory;
+  };
+  const visiblePlantPreviewRecords = useMemo(() => PLANT_PREVIEW_RECORDS
+    .filter(record =>
+      !PLANT_LEGAL_REVIEW_RECORDS.some(flagged => flagged.id === record.id) &&
+      getHomeKeepingLegalSummary(record.southAfricaRegulatoryReview) !== 'No' &&
+      record.waterTypes.includes(plantWaterType)
+    )
+    .map(record => ({ ...record, subcategory: plantSubcategoryForWaterType(record) })), [plantWaterType]);
   const filteredCategories = useMemo(() => {
     if (!currentWaterType) return [];
     const mainCategoryFor = (item: typeof categories[number]) =>
@@ -650,7 +668,7 @@ function App() {
       const records = item.id === 'fish' ? FISH_CATALOGUE_RECORDS : AQUARIUM_CATALOG;
       return records.some(record =>
         record.domain === 'Organisms' &&
-        record.categoryId === item.id &&
+        (record.categoryId === item.id || (mainCategory === 'Snails and molluscs' && record.waterTypes.includes(currentWaterType))) &&
         record.mainCategory === mainCategory &&
         record.status !== 'legal-review' &&
         isCatalogueRecordVisibleInWaterType(record, currentWaterType)
@@ -674,6 +692,20 @@ function App() {
                 : currentCategory.id === 'invertebrates'
                   ? currentCategory.label
                   : null;
+    const molluscSubcategoryForWaterType = (record: CanonicalCatalogueRecord) => {
+      if (record.mainCategory !== 'Snails and molluscs' || !currentWaterType || currentWaterType === 'Freshwater') return record.subcategory;
+      const identity = `${record.subcategory} ${record.commonName} ${record.scientificName || ''}`.toLowerCase();
+      if (currentWaterType === 'Brackish') {
+        if (identity.includes('nerite')) return 'Brackish nerites';
+        if (/bivalve|clam|oyster|mussel/.test(identity)) return 'Bivalves';
+        return 'Other brackish gastropods';
+      }
+      if (/sea slug|sea hare|nudibranch/.test(identity)) return 'Sea slugs and sea hares';
+      if (/grazing|limpet/.test(identity)) return 'Grazing snails';
+      if (/sand|detritus/.test(identity)) return 'Sand and detritus snails';
+      if (/nassarius|scaveng/.test(identity)) return 'Small scavenging snails';
+      return 'Reef-associated snails';
+    };
     const normaliseGroupLabel = (value: string) => value.trim().toLocaleLowerCase().replace(/[’']/g, "'");
     const nestedLabels = new Set(Object.values(currentCategory.nestedSubcategories || {}).flat().map(normaliseGroupLabel));
     const isPlantCategory = currentCategory.id === 'plants' || currentCategory.id === 'plants-algae';
@@ -681,11 +713,14 @@ function App() {
       ? []
       : (currentCategory.id === 'fish' ? FISH_CATALOGUE_RECORDS : AQUARIUM_CATALOG).filter(record =>
           record.domain === 'Organisms' &&
-          record.categoryId === currentCategory.id &&
+          (record.categoryId === currentCategory.id || (dynamicMainCategory === 'Snails and molluscs' && record.waterTypes.includes(currentWaterType))) &&
           (!dynamicMainCategory || record.mainCategory === dynamicMainCategory) &&
           record.status !== 'legal-review' &&
           isCatalogueRecordVisibleInWaterType(record, currentWaterType)
-        );
+        )
+        .map(record => record.mainCategory === 'Snails and molluscs'
+          ? { ...record, subcategory: molluscSubcategoryForWaterType(record) }
+          : record);
     const discoveredGroups = directoryRecords
       .filter(record => !record.parentSubcategoryId)
       .map(record => record.subcategory)
