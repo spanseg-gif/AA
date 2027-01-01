@@ -373,17 +373,6 @@ Do not add a candidate first and check legal restrictions later. Each section re
 - Full report: `research/catalogue/invertebrates/marine-mollusc-batch-104.md`.
 
 
-## Marine mollusc research batch 105 — grazing, sand-bed and specialist snails — 1 January 2027
-
-- Revisited 15 existing marine mollusc records; no new species identities or duplicate records were created.
-- Added nine populated care profiles: *Stomatella auricula*, *Trochus radiatus*, *Lithopoma phoebium*, *Pictocolumbella ocellata*, *Cerithium echinatum*, *Engina mendicaria*, *Turbo petholatus*, *Monetaria moneta* and *Turbo setosus*.
-- Updated six further records with natural-history evidence and explicit care gaps: *Nassarius margaritifer*, *Babylonia formosae*, *Cerithium egenum*, *Nerita tessellata*, *Euplica scripta* and *Monetaria annulus*.
-- Feeding distinctions: *Engina mendicaria* is a predatory whelk, not an algae grazer; *Nassarius margaritifer* is a sand-burrowing meaty-food scavenger; *Monetaria moneta* may include sponges in its natural diet; and *Nerita tessellata* has conflicting reports on long-term captive maintenance.
-- The source distinguishes retailer care targets from experimentally validated tolerances and does not invent minimum tank volumes, feeding schedules or universal reef-safety claims.
-- No images attached. All 15 records marked `researchUpdateBatch: 105`.
-- Full report: `research/catalogue/invertebrates/marine-mollusc-batch-105.md`.
-
-
 ## Marine mollusc research batch 105 — 1 January 2027
 
 - Updated 15 existing marine gastropod records directly in `src/data/catalogue-research.ts`.
