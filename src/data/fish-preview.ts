@@ -44,7 +44,7 @@ export type FishDetailedProfile = {
   southAfricaStatus: string; researchStatus: string;
 };
 
-const FISH_PREVIEW_RECORDS_SOURCE: Pick<FishPreviewRecord, 'id' | 'commonName' | 'scientificName' | 'waterTypes' | 'imageUrl' | 'imageSourceUrl' | 'imageCredit' | 'imageLicense' | 'imageNote' | 'imageStatus' | 'group' | 'subcategory' | 'evidenceLevel' | 'status'>[] = [{
+const FISH_PREVIEW_RECORDS_SOURCE: Pick<FishPreviewRecord, 'id' | 'commonName' | 'scientificName' | 'waterTypes' | 'imageUrl' | 'imageSourceUrl' | 'imageCredit' | 'imageLicense' | 'imageNote' | 'imageStatus' | 'formerNames' | 'group' | 'subcategory' | 'evidenceLevel' | 'status'>[] = [{
   id: 'poecilia-reticulata',
   waterTypes: ['Freshwater'],
   commonName: 'Guppy',
