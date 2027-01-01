@@ -41,4 +41,35 @@ export const FRESHWATER_MOLLUSC_RESEARCH_CANDIDATES_106: CatalogueResearchCandid
       'No complete species-level care profile, exact local supplier provenance, current stock confirmation or reusable image rights were established in this batch. Keep the candidate research-only.'
     ]
   }
+  ,
+  {
+    id: 'tylomelania-patriarchalis',
+    commonName: 'Yellow-Spotted Giant Rabbit Snail',
+    scientificName: 'Tylomelania patriarchalis (P. Sarasin & F. Sarasin, 1897)',
+    category: 'Snails and molluscs',
+    subcategory: 'Rabbit snails',
+    waterTypes: ['Freshwater'],
+    aliases: ['Patriarch Rabbit Snail', 'White-Spot Rabbit Snail', 'Elephant Snail', 'Yellow-Spotted Sulawesi Rabbit Snail'],
+    summary: 'A large freshwater rabbit snail from the Malili lake system of Sulawesi. A South African retailer has listed it by its scientific name, providing a local aquarium-trade lead.',
+    caution: 'This is a specialised Sulawesi lake snail, not a general-purpose beginner snail. Keep water conditions stable and verify the exact source locality and captive-bred provenance. Do not transfer care figures from other Tylomelania species or from unidentified “rabbit snail” trade forms. No reusable image rights were confirmed for the local retailer photograph.',
+    sourceUrl: 'https://www.heldereef.co.za/freshwater-livestock/shrimp/yellow-spotted-giant-sulawesi-rabbit-snails-tylomelania-patriarchalis/',
+    batch: 106,
+    reviewedOn: '2027-01-01',
+    status: 'Research candidate — not verified for stocking advice',
+    references: [
+      'https://www.heldereef.co.za/freshwater-livestock/shrimp/yellow-spotted-giant-sulawesi-rabbit-snails-tylomelania-patriarchalis/',
+      'https://www.gbif.org/taxon/59TFZ',
+      'https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=232248',
+      'https://www.fishi-pedia.com/molluscs/tylomelania-patriarchalis',
+      'https://www.iucnredlist.org/species/109691605/109691684'
+    ],
+    researchNotes: [
+      'South African trade evidence: HeldeReef Aquatics lists Yellow Spotted Giant Sulawesi Rabbit Snails under the full name Tylomelania patriarchalis. The listing was marked out of stock when checked; this confirms a local trade listing, not current availability or captive-bred origin.',
+      'GBIF and NCBI Taxonomy recognise Tylomelania patriarchalis as the accepted species name. Melania patriarchalis is the original combination and should be retained only as a synonym, not a separate catalogue entry.',
+      'The species is associated with Lake Matano in the Malili lake system, Sulawesi, Indonesia. Fishipedia gives an adult size of 6–10 cm, 27–30°C and pH 7–8.5, and suggests a 100 L minimum. These are single-source starting references, not a multi-source consensus; do not publish them as final stocking advice yet.',
+      'Fishipedia describes it as a peaceful grazer/scavenger and ovoviviparous. Species-specific feeding frequency, mineral requirements, breeding details and compatibility still need corroboration.',
+      'GBIF displays an Endangered assessment linked to the IUCN Red List. Treat provenance carefully and do not encourage wild collection; the retailer listing does not establish captive-bred stock.',
+      'No image has been cleared: the retailer photograph is not accompanied by reusable image licensing information.'
+    ]
+  }
 ];
