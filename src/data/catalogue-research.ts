@@ -2720,6 +2720,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = ([
     ],
     researchNotes: [
       'The 2014 Klotz and von Rintelen study used morphology and mitochondrial DNA to describe Caridina logemanni, C. mariae and C. conghuensis as distinct species. Its ornamental-shrimp sampling also found trade-line specimens clustering with C. cantonensis; this does not prove that every current commercial colony has the same ancestry.',
+      'The 2014 paper’s ornamental samples grouped with C. cantonensis, while The Shrimp Farm’s newer specialist guide argues that captive Bee Shrimp correspond to C. logemanni and may carry mixed ancestry. These interpretations are not fully aligned; neither supports assigning one definitive species name to every current commercial line. Retain the trade-complex identification until breeder provenance or specimen-level evidence is available.',
       'Taxonomic and hobby sources disagree about whether Crystal Red and Crystal Black stock should be called Caridina logemanni or C. cantonensis. Keep the colony-level identification provisional rather than treating the trade name as a diagnostic species identification.',
       'Crystal Red, Crystal Black and Taiwan Bee names cover selectively bred colour and pattern forms. Blue Bolt, King Kong, Panda, Wine Red, Golden Bee and Pinto/Galaxy are trade lines or pattern grades, not independently established species records.',
       'Taiwan Bee lines can produce offspring with Crystal-like patterns and may carry mixed breeder ancestry. Preserve the seller or breeder line as an alias/search term, but do not split colour grades into separate species profiles.',
@@ -2769,6 +2770,7 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = ([
     sourceUrl: 'https://niade.com/critters/tangerine-tiger-shrimp-are-caridina-cantonensis/',
     references: ['https://niade.com/critters/tangerine-tiger-shrimp-are-caridina-cantonensis/', 'https://aquaticarts.com/collections/caridina', 'https://doi.org/10.11646/zootaxa.3889.2.1'],
     researchNotes: ['Tangerine Tiger is a distinct commercial form, not automatically the same taxon as the dark-striped Tiger Shrimp.', 'Expert discussion citing the taxonomic authors assigns Tangerine Tiger to C. cantonensis; some aquarium retailers still use C. serrata, so the naming conflict must remain visible pending specimen/breeder confirmation.', 'Do not copy the C. mariae identity for this entry.'],
+      'The Shrimp Farm specialist guide also groups Aura Blue with Tangerine Tiger under C. cantonensis, while Garnelio and some retailers use C. serrata for Aura Blue/Tangerine Tiger-related forms. The evidence remains mixed and is not a substitute for a specimen-level identification of the stock.',
     reviewedOn: '2026-12-31', batch: 100, status: 'Research candidate — not verified for stocking advice'
   },
 
@@ -2854,10 +2856,11 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = ([
     summary: 'A pale blue, finely speckled Caridina trade shrimp sold in South Africa as Blue Aura. The seller identifies it as Caridina serrata, but the stock identity has not been independently confirmed.',
     caution: 'Do not merge Blue Aura with Aura Blue Tiger/Blue Tiger Shrimp or the Caridina mariae Tiger Shrimp entry on colour or similar names alone. Keep the seller’s C. serrata attribution provisional.',
     sourceUrl: 'https://saturnshrimp.co.za/shop/livestock/freshwater-shrimp/caridina-shrimp/blue-aura/',
-    references: ['https://saturnshrimp.co.za/shop/livestock/freshwater-shrimp/caridina-shrimp/blue-aura/', 'https://doi.org/10.11646/zootaxa.3889.2.1'],
+    references: ['https://saturnshrimp.co.za/shop/livestock/freshwater-shrimp/caridina-shrimp/blue-aura/', 'https://doi.org/10.11646/zootaxa.3889.2.1', 'https://www.garnelio.de/en/more/blog/shrimp/a-cough-drop-in-the-aquarium-the-aura-blue', 'https://www.theshrimpfarm.com/posts/dwarf-shrimp-scientific-names/'],
     researchNotes: [
       'Saturn Shrimp explicitly identifies Blue Aura as Caridina serrata and describes a translucent light-blue body with fine speckling.',
       'The seller’s identification is a useful trade reference but does not include diagnostic characters, specimen provenance or a taxonomic determination. Retain the name as a provisional seller attribution.',
+      'Taxonomic attribution is conflicting: Garnelio identifies the bred Aura Blue line as C. serrata, matching the South African seller’s label, while The Shrimp Farm specialist guide groups Aura Blue with Tangerine Tiger under C. cantonensis. Neither source documents the identity of the specific South African stock. Keep C. serrata as a provisional seller attribution and record the conflict rather than silently changing the species name.',
       'Do not conflate Blue Aura with Aura Blue Tiger: the latter is already an alias in the Tiger Shrimp record and is marketed as a tiger-patterned form. Similar trade wording is not proof of the same animal.',
       'Tangerine Tiger is also assigned to C. serrata by some retailers, while other hobby references identify it as C. cantonensis. This disagreement does not prove that Blue Aura and Tangerine Tiger are the same commercial line.',
       'No multi-source Blue Aura care consensus was established; do not copy care values from Tiger, Tangerine Tiger or Bee Shrimp.'
