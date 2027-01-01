@@ -31,4 +31,4 @@ export const FISH_IMAGE_REPLACEMENT_OPTIONS: FishImageReplacementOption[] =
         disabled: record.id === 'acantopsis-dialuzona-trade-choirorhynchos',
       };
     })
-    .sort((left, right) => left.commonName.localeCompare(right.commonName));
+    .sort((left, right) => String(left.commonName ?? '').localeCompare(String(right.commonName ?? '')));
