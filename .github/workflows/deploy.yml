@@ -632,6 +632,60 @@ jobs:
             }
             console.log("PASS: Adolfo's Cory retains the shared nine-category Corydoradinae Feeding guidance and species-specific additions.");
 
+            // My Aquarium: exercise the add-animal and add-plant workflows on desktop and phone-sized viewports.
+            await page.goto('https://spanseg-gif.github.io/AA/', { waitUntil: 'domcontentloaded', timeout: 60000 });
+            await page.evaluate(() => localStorage.removeItem('aa-preview-tanks-v1'));
+            await page.locator('.nav-item').filter({ hasText: 'My Aquarium' }).first().click();
+            await page.locator('.tank-create-panel input').fill('Automated add-control check');
+            await page.locator('.tank-create-panel button').click();
+            const testTank = page.locator('.tank-card').filter({ hasText: 'Automated add-control check' }).first();
+            await testTank.waitFor({ state: 'visible', timeout: 15000 });
+            await testTank.locator('.tank-dashboard-toggle').filter({ hasText: 'Inhabitants & plants' }).click();
+            const addAnimalToggle = testTank.locator('.inhabitant-editor').first().locator('.add-record-toggle');
+            await addAnimalToggle.click();
+            const animalSearch = testTank.locator('.inhabitant-search-form input[type="search"]');
+            await animalSearch.fill('cory');
+            const animalResult = testTank.locator('.inhabitant-search-results .inhabitant-search-result').first();
+            await animalResult.waitFor({ state: 'visible', timeout: 20000 });
+            await animalResult.click();
+            await testTank.getByRole('button', { name: 'Add selected inhabitant' }).click();
+            if (!(await testTank.locator('.inhabitant-editor').first().innerText()).includes('1 ×')) {
+              throw new Error('My Aquarium did not save the selected inhabitant to the tank.');
+            }
+            const proposedSearch = testTank.locator('.add-inhabitant-check input[type="search"]');
+            await proposedSearch.fill('cory');
+            await testTank.locator('.add-inhabitant-check .inhabitant-search-result').first().waitFor({ state: 'visible', timeout: 20000 });
+            const checkButton = testTank.getByRole('button', { name: 'Check against this tank' });
+            if (!(await checkButton.isEnabled())) throw new Error('Search selection did not enable Check against this tank.');
+
+            const plantEditor = testTank.locator('.inhabitant-editor').nth(1);
+            await plantEditor.locator('.add-record-toggle').click();
+            const plantSearch = plantEditor.locator('.plant-search-form input[type="search"]');
+            await plantSearch.fill('anubias');
+            const plantResult = plantEditor.locator('.inhabitant-search-results .inhabitant-search-result').first();
+            await plantResult.waitFor({ state: 'visible', timeout: 20000 });
+            await plantResult.click();
+            await plantEditor.getByRole('button', { name: 'Add selected plant' }).click();
+            if (!(await plantEditor.locator('.inhabitant-row').count())) {
+              throw new Error('My Aquarium did not save the selected catalogue plant.');
+            }
+            await plantEditor.locator('.add-record-toggle').click();
+            await plantEditor.locator('input[placeholder="Plant name (optional)"]').fill('Automation custom plant');
+            await plantEditor.getByRole('button', { name: 'Add selected plant' }).click();
+            if (!(await plantEditor.innerText()).includes('Automation custom plant')) {
+              throw new Error('My Aquarium did not save a custom unlisted plant name.');
+            }
+
+            await page.setViewportSize({ width: 390, height: 844 });
+            await testTank.locator('.inhabitant-editor').first().locator('.add-record-toggle').click();
+            const mobileAnimalSearch = testTank.locator('.inhabitant-search-form input[type="search"]');
+            await mobileAnimalSearch.waitFor({ state: 'visible', timeout: 10000 });
+            const mobileSearchBox = await mobileAnimalSearch.boundingBox();
+            if (!mobileSearchBox || mobileSearchBox.x < 0 || mobileSearchBox.x + mobileSearchBox.width > 390) {
+              throw new Error('My Aquarium inhabitant search input is clipped at a 390px viewport.');
+            }
+            console.log('PASS: My Aquarium can add a searched inhabitant, search a proposed addition, add a catalogue plant and add an unlisted plant; mobile search remains in bounds.');
+
             // Final live checks for the reconciled category structure, image coverage and owner-facing totals.
             await page.goto('https://spanseg-gif.github.io/AA/', { waitUntil: 'domcontentloaded', timeout: 60000 });
             await page.setViewportSize({ width: 1280, height: 900 });
