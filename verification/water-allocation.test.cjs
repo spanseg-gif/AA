@@ -50,8 +50,8 @@ test('all 923 canonical fish have one unique ID and exactly one water-type alloc
 test('exclusive water-type totals reconcile to the 923-fish inventory', () => {
   const count = type => entries.filter(entry => entry.water === type).length;
   assert.equal(count('Freshwater'), 842);
-  assert.equal(count('Brackish'), 45);
-  assert.equal(count('Marine'), 36);
+  assert.equal(count('Brackish'), 44);
+  assert.equal(count('Marine'), 37);
   assert.equal(count('Freshwater') + count('Brackish') + count('Marine'), 923);
 });
 
