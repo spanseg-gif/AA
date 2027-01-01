@@ -26,7 +26,8 @@ export const FRESHWATER_MOLLUSC_RESEARCH_CANDIDATES_107: CatalogueResearchCandid
       'https://www.practicalfishkeeping.co.uk/features/articles/snails-from-sulawesi',
       'https://ojs.portalpublikasi.com/index.php/inomatec/article/view/602',
       'https://www.researchgate.net/publication/226774021_Ancient_lakes_as_hotspots_of_diversity_A_morphological_review_of_an_endemic_species_flock_of_Tylomelania_Gastropoda_Cerithioidea_Pachychilidae_in_the_Malili_lake_system_on_Sulawesi_Indonesia'
-    ],
+    ,
+      'https://tropicalfishandaquariums.com/snails/'],
     researchNotes: [
       'Local trade evidence: HeldeReef Aquatics lists Yellow Spotted Giant Sulawesi Rabbit Snails and explicitly identifies them as Tylomelania patriarchalis. The listing was out of stock when checked; this proves a South African species-labelled trade listing, not current availability or the identity of every specimen sold under a rabbit-snail name.',
       'Fishipedia lists T. patriarchalis as a freshwater snail and gives a broad size of about 6–10 cm. Its species sheet is still being prepared, so its index classification and size are useful supporting data, not a complete care profile.',
@@ -37,6 +38,7 @@ export const FRESHWATER_MOLLUSC_RESEARCH_CANDIDATES_107: CatalogueResearchCandid
       'Practical Fishkeeping describes Tylomelania as live-bearing, with embryos developing in a brood pouch and usually one juvenile released at a time, with slow growth. Sulawesi Keepers specifically says long-term successful breeding of T. patriarchalis is not established. Therefore do not promise routine home breeding or publish a species-specific breeding schedule.',
       'Sulawesi Keepers identifies T. patriarchalis as an endangered Lake Matano endemic and notes concern about poor juvenile recruitment in the wild. This is a conservation context, not a claim about the identity or provenance of any particular shop specimen.',
       'No reliable species-specific lifespan, measured feeding frequency/portion, GH/TDS consensus, or controlled minimum aquarium volume was established. Keep those fields explicitly open rather than copying values from other Tylomelania species.'
+      "Tropical Fish & Aquariums lists Rabbit Snails at genus level (Tylomelania) with typical adult size 6–10 cm, 24–29°C, pH 7.2–8.2 and livebearing, usually one young at a time. This broadly overlaps the species-specific size and warm-water references, but it is a genus-level comparison and should not replace T. patriarchalis locality-specific water chemistry or habitat evidence.",
     ],
     profile: {
       identification: 'A large rabbit snail with a long, sculptured, conical shell and a dark body marked with pale yellow or white spots. Shell length is commonly planned around 6–10 cm; individual study specimens ranged from about 5.7 to 10.3 cm.',
