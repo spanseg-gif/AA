@@ -843,7 +843,7 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **L118 Hypostomus** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l118`
 - **L119 Hypostomus** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l119`
 - **L130 Hypostomus** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l130`
-- **L131 Hypostomus** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l131`
+
 - **L132 Hypostomus** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l132`
 - **Red-eyed Cochliodon (L138)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l138`
 - **L139 Cochliodon** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l139`
@@ -1128,7 +1128,7 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Thin-striped Zebra Pleco** — *Hypancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l173b`
 - **Thousand-spots Pleco** — *Scobinancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l253`
 - **Three Beacon Pleco** — *Leporacanthicus triactis* · Plecos & suckermouth catfish · Freshwater · `pleco-l091`
-- **Red-fin Thresher Pleco** — *Aphanotorulus emarginatus* · Plecos & suckermouth catfish · Freshwater · `pleco-l011`
+- **Red-fin Thresher Pleco (L011 / L035 / L108 / L116 / L131)** — *Aphanotorulus cf. emarginatus* · Plecos & suckermouth catfish · Freshwater · `pleco-l011`
 - **Tiger Pleco (L002 / L074)** — *Panaqolus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l002`
 - **Tiger Pseudolithoxus** — *Pseudolithoxus tigris* · Plecos & suckermouth catfish · Freshwater · `pleco-l257`
 - **Tigre Panaqolus** — *Panaqolus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l460`
@@ -1442,7 +1442,7 @@ The active fish inventory and image backlog now use source-supported names inste
 Sources checked: Ancistrus.at species pages for L089, L100/LDA075, L111, L125, L148, L149, L156 and L180; Catfish Codex and the 2022 species description for L159; L-Welse and Welsfans for L208/L210; ScotCat and the L-number lists for cross-checks. This pass does not change taxonomy or alias allocations.
 
 
-**Inventory checkpoint:** the current bounded `Complete fish inventory` section contains **516** pleco/suckermouth catalogue rows. This is the active register count; it is not a count of formally described species. Earlier 524 and image-backlog 510 figures are older snapshots or a different image-queue count and must not be used as the current active listing total.
+**Inventory checkpoint:** the current bounded `Complete fish inventory` section contains **515** pleco/suckermouth catalogue rows. This is the active register count; it is not a count of formally described species. Earlier 524 and image-backlog 510 figures are older snapshots or a different image-queue count and must not be used as the current active listing total.
 
 
 ## Pleco common-name audit — generic-label round 1 — 1 January 2027
@@ -1453,7 +1453,7 @@ Fifteen additional genus-plus-“Pleco” labels were replaced in the active reg
 - L101: Goiás Pleco — Welsfans gives the locality name Goiás-Schilderwels; retained as a plain-English locality label. Do not merge with LDA100, which is listed as *Squaliforma* sp.
 - L112: Trombetas Pleco — Welsfans gives Trombetas-Schilderwels for *Hypostomus* sp. L112.
 - L158: Demini Angelicus Pleco — sources disagree on whether L158 is a form/identifier within the L136 complex. It remains a separate searchable record pending a stronger taxonomic decision; no alias merge was made.
-- L057, L084, L054, L060, L078, L297, L117, L118, L119, L130 and L131: no sufficiently supported distinctive English common name was established in this pass. The code-led genus label is retained instead of a generic “Genus Pleco” placeholder.
+- L057, L084, L054, L060, L078, L297, L117, L118, L119 and L130: no sufficiently supported distinctive English common name was established in this pass. The code-led genus label is retained instead of a generic “Genus Pleco” placeholder. L131 was subsequently consolidated under the Red-fin Thresher locality-form record.
 
 Source cross-checks: Welsfans L-number database; ScotCat L136/L158 and L297 pages; Catfish Codex L136/L158 account; specialist L-number references. No records were merged or deleted in this round.
 
@@ -1486,6 +1486,17 @@ The remaining 11 generic genus-plus-“Pleco” titles were replaced. Evidence-b
 - L132, L170, L205, L358, L079 and L179 retain identifier-led genus labels because no distinctive English common name was sufficiently supported in this pass.
 
 All 41 generic genus-plus-“Pleco” placeholders identified in the first scan have now been addressed. This is a display-name and identity correction pass, not a reduction of the 516 active listing count; no records were merged or deleted here.
+
+
+## Pleco locality-form consolidation — L131 into Red-fin Thresher — 1 January 2027
+
+- **Canonical record:** Red-fin Thresher Pleco — *Aphanotorulus cf. emarginatus* — `pleco-l011`.
+- **Identifiers/locality forms:** L011 (Rio Xingu), L035 (Rio Araguaia), L108 (Rio Napo), L116 (Rio Trombetas) and L131 (Rio Tapajós).
+- **Evidence:** ScotCat lists all five codes under *Aphanotorulus emarginatus* and notes that some numbered forms may be distinct species or geographic colour forms. Welsfans independently places L131 in its *Aphanotorulus cf. emarginatus* group; L-Welse records L131 as *Squaliforma cf. emarginata*. Seriously Fish confirms the four earlier forms.
+- **Decision:** remove the standalone L131 *Hypostomus* row and make L131 a searchable locality-form alias of the existing Red-fin Thresher record. Keep the Rio Tapajós provenance and the qualified *cf.* identity; do not imply that all forms are one interchangeable breeding population. L153 is not added here because its current placement is disputed with the Blue-fin Thresher group.
+- **Inventory effect:** pleco/suckermouth listings decrease from 516 to **515**. No other fish identity is removed.
+
+Sources: ScotCat — https://www.scotcat.com/loricariidae/aphanotorulus_emarginatus.htm ; Welsfans — https://www.suedamerikafans.de/en/wels-datenbank/arten-gruppe/?artgruppe_name=Aphanotorulus+emarginatus ; L-Welse — https://www.l-welse.com/index.php?page=l2 ; Seriously Fish — https://www.seriouslyfish.com/species/aphanotorulus-emarginatus/ .
 
 ## Verification status
 
