@@ -5631,7 +5631,7 @@ const TFA_INVERTEBRATE_CROSSCHECKS: Record<string, { url: string; notes: string[
     'Adult habitat is freshwater, but larval development requires brackish/marine conditions; do not describe it as easy to breed in a freshwater aquarium.'
   ]},
   'macrobrachium-lanchesteri': { url: 'https://tropicalfishandaquariums.com/shrimp/', notes: [
-    'TFA lists Whisker Shrimp as Macrobrachium lanchesteri. Keep it distinct from harmless dwarf shrimp: long arms, opportunistic predation and risk to small fish/shrimp require species-focused compatibility.'
+    'TFA lists Whisker Shrimp as Macrobrachium lanchesteri. Keep it distinct from harmless dwarf shrimp: long arms, opportunistic predation and risk to small fish/shrimp require species-focused compatibility.',
     'TF&A identifies Whisker Shrimp as Macrobrachium lanchesteri and warns that it catches small fish, fry and dwarf shrimp. Keep this separate from peaceful dwarf shrimp and do not apply generic ghost-shrimp advice to it.',
     'TF&A gives 22–28°C and pH 6.5–7.8; retain these as one source range pending independent species-specific consensus. Adult-size reports conflict, so do not publish a single definitive maximum from the comparison alone.'
   ]},
