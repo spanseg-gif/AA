@@ -6357,14 +6357,32 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = (CATA
   }) as CatalogueResearchCandidate[]).filter(candidate => !!candidate && !['hyphessobrycon-flammeus', 'hyphessobrycon-erythrostigma', 'pareutropius-buffei', 'ambastaia-sidthimunki', 'sewellia-lineolata', 'yaoshania-pachychilus'].includes(candidate.id))
   .map(candidate => {
     const crossCheck = TFA_INVERTEBRATE_CROSSCHECKS[candidate.id];
-    if (!crossCheck) return candidate;
+    const categoryText = `${candidate.category ?? ''} ${candidate.subcategory ?? ''}`;
+    const isInvertebrateCandidate = /shrimp|snail|mollusc|mollusk|crab|crayfish|clam|invertebrate|crustacean/i.test(categoryText);
+    if (!crossCheck && !isInvertebrateCandidate) return candidate;
     const references = candidate.references ?? [];
     const researchNotes = candidate.researchNotes ?? [];
-    const hasGroupNote = researchNotes.some(note => note.startsWith('TFA group cross-check:'));
+    const hasSpeciesGroupNote = researchNotes.some(note => note.startsWith('TFA group cross-check:'));
+    const hasBaselineNote = researchNotes.some(note => note.startsWith('TFA invertebrate baseline:'));
+    const baselineUrl = 'https://tropicalfishandaquariums.com/invertebrates/';
+    const baselineNotes = [
+      'Cycle the aquarium fully before adding invertebrates; ammonia and nitrite must remain at zero. Stability matters more than chasing a single pH value, and new arrivals should be drip-acclimated gradually to reduce osmotic shock.',
+      'Check GH and KH for the species. Shrimp and crabs need calcium and magnesium for successful moulting, while snails need sufficient calcium for shell growth; very soft water can contribute to failed moults and shell erosion.',
+      'Avoid copper-based fish medications, algaecides and plant treatments in invertebrate systems. Check active ingredients before dosing and treat fish separately when the treatment is not invert-safe.',
+      'Match feeding to the animal: grazers need established biofilm and algae; filter-feeders need fine suspended foods and suitable current; scavengers and predators need species-appropriate sinking foods. Feed small measured amounts and remove leftovers.',
+      'Compatibility is not guaranteed by adult size alone. Fish may eat shrimplets, puffers and many loaches or cichlids may eat snails, and crabs or crayfish can catch slow bottom-dwelling fish. Keep secure lids and species-appropriate refuges.'
+    ];
+    const additions = [
+      ...(crossCheck && !hasSpeciesGroupNote ? crossCheck.notes.map(note => 'TFA group cross-check: ' + note) : []),
+      ...(isInvertebrateCandidate && !hasBaselineNote ? baselineNotes.map(note => 'TFA invertebrate baseline: ' + note) : [])
+    ];
+    const nextReferences = [...references];
+    if (crossCheck && !nextReferences.includes(crossCheck.url)) nextReferences.push(crossCheck.url);
+    if (isInvertebrateCandidate && !nextReferences.includes(baselineUrl)) nextReferences.push(baselineUrl);
     return {
       ...candidate,
-      references: references.includes(crossCheck.url) ? references : [...references, crossCheck.url],
-      researchNotes: hasGroupNote ? researchNotes : [...researchNotes, ...crossCheck.notes.map(note => 'TFA group cross-check: ' + note)]
+      references: nextReferences,
+      researchNotes: [...researchNotes, ...additions]
     };
   });
 
