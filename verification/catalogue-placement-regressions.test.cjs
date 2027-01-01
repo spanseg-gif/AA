@@ -1,0 +1,133 @@
+const test = require('node:test');
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const path = require('node:path');
+
+const root = path.resolve(__dirname, '..');
+const register = fs.readFileSync(path.join(root, 'docs/FISH_PROFILE_CLEARANCE_REGISTER_2026-12-26.md'), 'utf8');
+const catalogue = fs.readFileSync(path.join(root, 'src/data/aquarium-catalog.ts'), 'utf8');
+const taxonomy = fs.readFileSync(path.join(root, 'src/domain/taxonomy.ts'), 'utf8');
+const app = fs.readFileSync(path.join(root, 'src/App.tsx'), 'utf8');
+
+const start = register.indexOf('## Complete fish inventory');
+const end = register.indexOf('## Verification status', start);
+assert.ok(start >= 0 && end > start, 'Canonical fish inventory section must exist');
+const inventory = register.slice(start, end);
+const rowPattern = /^- \*\*(.+?)\*\* — \*(.+?)\* · (.+?) · (Freshwater(?:, Brackish)?(?:, Marine)?|Brackish(?:, Marine)?|Marine|Water type to confirm) · `([^`]+)`$/gm;
+const rows = [...inventory.matchAll(rowPattern)].map(match => ({
+  commonName: match[1],
+  scientificName: match[2],
+  group: match[3],
+  id: match[5],
+}));
+const byId = new Map(rows.map(row => [row.id, row]));
+
+test('canonical fish inventory has one row per fish identity and searchable title', () => {
+  assert.equal(rows.length, 928);
+  assert.equal(new Set(rows.map(row => row.id)).size, 928);
+  assert.equal(new Set(rows.map(row => row.commonName.toLowerCase())).size, 928);
+});
+
+test('fish families are assigned to their correct freshwater groups', () => {
+  const expected = {
+    'betta-mulyadii': 'Bettas',
+    'betta-brownorum': 'Bettas',
+    'betta-dimidiata': 'Bettas',
+    'betta-edithae': 'Bettas',
+    'betta-rutilans': 'Bettas',
+    'betta-foerschi': 'Bettas',
+    'betta-persephone': 'Bettas',
+    'betta-rubra': 'Bettas',
+    'betta-coccina': 'Bettas',
+    'betta-simorum': 'Bettas',
+    'betta-uberis': 'Bettas',
+    'melanotaenia-boesemani': 'Rainbowfish',
+    'pseudomugil-gertrudae': 'Rainbowfish',
+    'pseudomugil-signifer': 'Rainbowfish',
+    'pseudomugil-inconspicuus': 'Rainbowfish',
+    'iriatherina-werneri': 'Rainbowfish',
+    'danio-erythromicron': 'Danios',
+    'astyanax-fasciatus': 'Tetras',
+    'aphyocharax-nattereri-trade-paraguayensis': 'Tetras',
+    'aphyocharax-rathbuni': 'Tetras',
+    'copella-arnoldi': 'Tetras',
+    'alestopetersius-caudalis': 'Tetras',
+    'apteronotus-albifrons': 'Knifefish',
+    'barbodes-everetti': 'Barbs',
+    'dermogenys-pusilla': 'Halfbeaks',
+  };
+  for (const [id, group] of Object.entries(expected)) {
+    assert.equal(byId.get(id)?.group, group, id + ' must be in ' + group);
+  }
+  for (const id of ['brevibora-cheeya', 'boraras-maculatus', 'trigonostigma-espei', 'boraras-merah', 'trigonostigma-heteromorpha', 'boraras-brigittae']) {
+    assert.equal(byId.get(id)?.group, 'Rasboras', id + ' must remain in Rasboras');
+  }
+});
+
+test('brackish and mixed-water fish use an appropriate existing group', () => {
+  const expected = {
+    'zenarchopterus-dunckeri': 'Halfbeaks',
+    'zenarchopterus-dispar': 'Halfbeaks',
+    'fundulus-grandis': 'Killifish',
+    'lucania-parva': 'Killifish',
+    'fundulus-heteroclitus': 'Killifish',
+    'cyprinodon-variegatus': 'Killifish',
+    'terapon-jarbua': 'Grunters',
+    'platystacus-cotylephorus': 'Catfish',
+    'ariopsis-seemanni': 'Catfish',
+    'mystus-gulio': 'Catfish',
+    'plotosus-canius': 'Catfish',
+    'oryzias-javanicus': 'Ricefish',
+    'oryzias-dancena': 'Ricefish',
+    'pseudomugil-cyanodorsalis': 'Rainbowfish',
+    'bostrychus-sinensis': 'Gobies',
+    'butis-butis': 'Gobies',
+    'eleotris-fusca': 'Gobies',
+    'butis-koilomatodon': 'Gobies',
+    'trinectes-maculatus': 'Flatheads and flounders',
+    'brachirus-panoides': 'Flatheads and flounders',
+    'planiliza-subviridis': 'Mullets',
+    'atherina-breviceps': 'Hardyheads and silversides',
+    'ambassis-gymnocephalus': 'Glassfish and perchlets',
+    'ambassis-nalua': 'Glassfish and perchlets',
+    'ambassis-macracanthus': 'Glassfish and perchlets',
+    'ambassis-natalensis': 'Glassfish and perchlets',
+    'ambassis-ambassis': 'Glassfish and perchlets',
+    'ambassis-marianus': 'Glassfish and perchlets',
+    'ambassis-buruensis': 'Glassfish and perchlets',
+    'ambassis-urotaenia': 'Glassfish and perchlets',
+    'ambassis-miops': 'Glassfish and perchlets',
+    'ambassis-interrupta': 'Glassfish and perchlets',
+    'monodactylus-sebae': 'Scats and monos',
+    'scatophagus-argus': 'Scats and monos',
+    'lutjanus-argentimaculatus': 'Other marine fish',
+    'megalops-atlanticus': 'Other marine fish',
+  };
+  for (const [id, group] of Object.entries(expected)) {
+    assert.equal(byId.get(id)?.group, group, id + ' must be in ' + group);
+  }
+  for (const group of ['Pencilfish', 'Ricefish', 'Glassfish and perchlets', 'Flatheads and flounders', 'Mullets']) {
+    assert.ok(taxonomy.includes(group), 'Freshwater taxonomy must expose ' + group);
+  }
+  for (const group of ['Rainbowfish', 'Ricefish', 'Glassfish and perchlets', 'Hardyheads and silversides']) {
+    assert.ok(taxonomy.includes(group), 'Brackish taxonomy must expose ' + group);
+  }
+  for (const group of ['Scats and monos', 'Grunters', 'Glassfish and perchlets']) {
+    assert.ok(taxonomy.includes(group), 'Marine taxonomy must expose ' + group);
+  }
+});
+
+test('L020 and L354 resolve to one canonical Spectracanthicus zuanoni record', () => {
+  assert.equal(byId.has('pleco-l354'), false, 'L354 must not remain a second catalogue row');
+  const zuanoni = rows.filter(row => row.scientificName.toLowerCase() === 'spectracanthicus zuanoni');
+  assert.equal(zuanoni.length, 1);
+  assert.equal(zuanoni[0].id, 'pleco-l020');
+  assert.ok(catalogue.includes("'pleco-l020': ['Polka-dot Pleco', 'Brick Pleco', 'L020', 'L20', 'L354', 'Oligancistrus zuanoni']"));
+  assert.ok(!catalogue.includes("'pleco-l354':"));
+});
+
+test('directory counts and group visibility use the same visible-record exclusion', () => {
+  assert.match(app, /getHomeKeepingLegalSummary\(record\.researchProfile\?\.southAfricaLegal\) !== 'No'/);
+  assert.match(app, /fish across \$\{childGroupCount\} groups/);
+  assert.match(app, /fishDirectoryCountLabel\(visibleFishGroupRecords\)/);
+});
