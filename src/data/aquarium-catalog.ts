@@ -363,7 +363,7 @@ const researchRecords: CanonicalCatalogueRecord[] = mergeResearchCandidatesByIde
     };
   });
 
-const fishRegisterEntryPattern = /^- \*\*(.+?)\*\* — \*(.+?)\* · (.+?) · (Freshwater(?:, Brackish)?(?:, Marine)?|Brackish(?:, Marine)?|Marine|Water type to confirm) · \`([^\`]+)\`$/;
+const fishRegisterEntryPattern = /^- \*\*(.+?)\*\* — \*(.+?)\*(?: sensu lato)? · (.+?) · (Freshwater(?:, Brackish)?(?:, Marine)?|Brackish(?:, Marine)?|Marine|Water type to confirm) · \`([^\`]+)\`$/;
 const fishRegisterStart = fishRegisterMarkdown.indexOf('## Complete fish inventory');
 const fishRegisterEnd = fishRegisterMarkdown.indexOf('## Verification status', fishRegisterStart);
 if (fishRegisterStart < 0 || fishRegisterEnd < 0) {
