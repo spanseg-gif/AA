@@ -133,7 +133,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
     "adultSizeAndFootprint": "ScotCat reports 13 cm. A defensible minimum aquarium footprint was not verified; do not use the conflicting 40 cm figure from a secondary hobby page without stronger evidence.",
     "originAndHabitat": "Upper Amazon drainage, Peru; type locality is the Río Marañón near Pongo de Manseriche. Reported from deep, fast-flowing main-channel habitat.",
     "waterAndStability": "Freshwater. ScotCat reports 24–27°C and pH 6.0–7.5. It is a deep main-channel species requiring high dissolved oxygen and strong current; hobby sources recommend vigorous flow and exceptionally good oxygenation. GH/KH/TDS have not been established.",
-    "flowOxygenSubstrate": "A deep-channel specialist from fast-flowing upper Amazon habitat. Use strong, well-distributed current, high oxygenation, powerful filtration and stable rock crevices. Avoid warm, stagnant or poorly oxygenated conditions.",
+    "flowOxygenSubstrate": "A deep-channel specialist from fast-flowing upper Amazon habitat. Use strong, well-distributed current, high oxygenation, powerful filtration and stable rock crevices. Fauna Tropica recommends 120–150 cm tanks for groups because of territorial behaviour; a single-fish minimum remains unverified. Avoid warm, stagnant or poorly oxygenated conditions.",
     "socialBehaviour": "Reported as peaceful in aquaria; observe competition around caves and feeding stations.",
     "dietAndHealth": "Omnivorous. Specialist catfish notes include vegetable foods, tablets/pellets, insect larvae, zooplankton and soft wood; do not assume it is a wood-dependent Panaque.",
     "lifespanGrowthSourcing": "Lifespan and mature size need better species-specific evidence.",
@@ -158,6 +158,10 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       },
       {
         "label": "Fauna Tropica species profile (high current and oxygen demand; breeding details unknown)",
+        "url": "https://www.faunatropica.eu/animals/fish/loricariidae/peckoltia-pankimpuju-l350/"
+      },
+      {
+        "label": "Fauna Tropica L350 profile (group space, territorial behaviour and oxygen demand)",
         "url": "https://www.faunatropica.eu/animals/fish/loricariidae/peckoltia-pankimpuju-l350/"
       }
     ],
@@ -256,7 +260,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
     "identification": "Coffee-and-cream Pleco (L096) — Pseudacanthicus spinosus. The 2015 Catfish Study Group taxonomy table explicitly assigns L096 to P. spinosus and records its reported locality as the environs of Belém, Pará, Brazil. L160 (Rio Tocantins) and L375 (Rio Anapu) are separately coded locality forms; do not merge their trade records, even though the taxonomic table places them in P. spinosus.",
     "adultSizeAndFootprint": "ScotCat reports up to about 35 cm total length for P. spinosus; Aquarist Atlas reports about 26 cm standard length. These are different measurement bases and should not be treated as a direct contradiction. A precise L096-specific minimum aquarium footprint remains unverified; this is a large, territorial fish requiring a very large, strongly filtered aquarium.",
     "originAndHabitat": "Reported locality for L096: environs of Belém, Pará, Brazil. The species is associated with the Amazon basin; L160 is separately reported from the Rio Tocantins and L375 from the Rio Anapu.",
-    "waterAndStability": "Freshwater. ScotCat gives 25–29°C and pH 6.0–7.5 for P. spinosus. GH/KH/TDS consensus not established.",
+    "waterAndStability": "Freshwater. Specialist sources overlap at 25–28°C and pH 6.0–7.5 (ScotCat gives 25–29°C and pH 6.0–7.5; Aquarist Atlas gives 25–28°C and pH 5.8–7.8). Aquarist Atlas reports hardness up to 15 dH, but a second-source GH range is not confirmed; KH/TDS remain unknown.",
     "flowOxygenSubstrate": "Large, powerful catfish requiring excellent filtration, high oxygen, stable rockwork and multiple robust shelters. Leave broad turning and swimming space.",
     "socialBehaviour": "Can be territorial, especially around caves and food; adult size makes it unsuitable for small community aquaria.",
     "dietAndHealth": "Predominantly carnivorous/omnivorous bottom feeder. Offer quality sinking foods with shrimp, mussel, insect larvae and other suitable frozen invertebrates; do not treat it as an algae-control fish.",
@@ -287,6 +291,10 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "label": "Brazilian ornamental loricariid identification list (Pseudacanthicus spinosus L096/L160)",
         "url": "https://www.gov.br/ibama/pt-br/phocadownload/biodiversidade/biodiversidade-aquatica/INI%20MPA-MMA%20n01-2012%20-%20Peixes%20Ornamentais%20Continentais.pdf"
+      },
+      {
+        "label": "Aquarist Atlas Pseudacanthicus spinosus profile (updated care range and size measurement)",
+        "url": "https://www.aquaristatlas.com/plecos/pseudacanthicus-spinosus/"
       }
     ],
     "appliedResearchNotes": [
@@ -384,7 +392,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
     "identification": "Colombian Ancistrus (LDA72/LDA072/LDA94/LDA094) — Ancistrus triradiatus sensu lato. ScotCat lists LDA072 and LDA094 under this species, and Ancistrus.at maintains species profiles for both codes. Aquarium Glaser notes that the LDA72 importer population has a distinctive character combination and should retain its LDA code because A. triradiatus may conceal multiple species. Keep one catalogue species entry with all codes searchable; retain LDA72 as a population-level trade identifier, not a separately proven species.",
     "adultSizeAndFootprint": "Ancistrus.at and ScotCat report approximately 11–12 cm adult size. Seriously Fish gives a minimum base around 60 × 30 cm for the species; allow more space for groups and multiple cave territories.",
     "originAndHabitat": "Colombia and Venezuela, including the Orinoco/Meta drainage; found among rocks in flowing streams.",
-    "waterAndStability": "Freshwater. Ancistrus.at gives 25–29°C and pH 6–8 for both LDA072 and LDA094; ScotCat gives 24–28°C and pH 6–8. A cautious overlap is 25–28°C and pH 6.6–8.0. GH/KH/TDS not verified.",
+    "waterAndStability": "Freshwater. Ancistrus.at gives 25–29°C and pH 6–8 for LDA072/LDA094; ScotCat gives 24–28°C and pH 6.5–7.5. The overlap is 25–28°C and pH 6.5–7.5. GH/KH/TDS not verified.",
     "flowOxygenSubstrate": "Provide clean, oxygenated water, moderate current, rockwork and caves. Ensure caves fit adult fish and offer multiple refuges.",
     "socialBehaviour": "Generally peaceful but cave-territorial. Males develop prominent branched head tentacles; provide enough shelter to reduce competition.",
     "dietAndHealth": "Omnivorous grazer; biofilm, algae/aufwuchs, vegetables and balanced sinking foods. Supplement with small invertebrate foods.",
@@ -448,7 +456,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "4. Water parameters",
         "notes": [
-          "Freshwater. Ancistrus.at gives 25–29°C and pH 6–8 for both LDA072 and LDA094; ScotCat gives 24–28°C and pH 6–8. A cautious overlap is 25–28°C and pH 6.6–8.0. GH/KH/TDS not verified."
+          "Freshwater. Ancistrus.at gives 25–29°C and pH 6–8 for LDA072/LDA094; ScotCat gives 24–28°C and pH 6.5–7.5. The overlap is 25–28°C and pH 6.5–7.5. GH/KH/TDS not verified."
         ]
       },
       {
