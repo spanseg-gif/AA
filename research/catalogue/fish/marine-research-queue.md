@@ -300,3 +300,13 @@ Do not add a candidate first and check legal restrictions later. Each section re
 - Holds reflect mangrove/intertidal specialisation, brackish habitat, temperate ecology, predatory feeding, or insufficient species-specific captive-care evidence. No new record was created from a shell-only or generic trade label.
 - No image was attached to the new record because exact visual identity and reuse terms were not independently cleared in this pass.
 - Full review: `research/catalogue/invertebrates/marine-mollusc-batch-98.md`.
+
+
+## Marine mollusc research batch 99 — 1 January 2027
+
+- Screened 15 South African rocky-shore gastropod candidates for identity, existing AA records, habitat and species-specific aquarium evidence.
+- Added one research-only candidate: Alikreukel / Giant Periwinkle (*Turbo sarmaticus*), canonical ID za-marine-turbo-sarmaticus.
+- The species is a slow-growing South African herbivore that consumes seaweed and macroalgae. A study reports shell length up to about 110 mm; Reeflex gives a single-source 160 L aquarium suggestion, not a universal minimum.
+- Held 14 further candidates because available sources established taxonomy, distribution or intertidal grazing ecology but not reliable species-specific long-term aquarium care.
+- No image was attached because a suitable exact live-animal image with verified reuse terms was not cleared.
+- Full review: research/catalogue/invertebrates/marine-mollusc-batch-99.md.
