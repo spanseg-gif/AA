@@ -671,6 +671,7 @@ function App() {
         (record.categoryId === item.id || (mainCategory === 'Snails and molluscs' && record.waterTypes.includes(currentWaterType))) &&
         record.mainCategory === mainCategory &&
         record.status !== 'legal-review' &&
+        getHomeKeepingLegalSummary(record.researchProfile?.southAfricaLegal) !== 'No' &&
         isCatalogueRecordVisibleInWaterType(record, currentWaterType)
       );
     });
@@ -716,6 +717,7 @@ function App() {
           (record.categoryId === currentCategory.id || (dynamicMainCategory === 'Snails and molluscs' && !!currentWaterType && record.waterTypes.includes(currentWaterType))) &&
           (!dynamicMainCategory || record.mainCategory === dynamicMainCategory) &&
           record.status !== 'legal-review' &&
+          getHomeKeepingLegalSummary(record.researchProfile?.southAfricaLegal) !== 'No' &&
           isCatalogueRecordVisibleInWaterType(record, currentWaterType)
         )
         .map(record => record.mainCategory === 'Snails and molluscs'
@@ -742,7 +744,9 @@ function App() {
     const records = currentCategory.id === 'fish' ? FISH_CATALOGUE_RECORDS : AQUARIUM_CATALOG;
     const populated = new Set(records
       .filter(record => record.domain === 'Organisms' && record.categoryId === currentCategory.id &&
-        record.status !== 'legal-review' && isCatalogueRecordVisibleInWaterType(record, currentWaterType))
+        record.status !== 'legal-review' &&
+        getHomeKeepingLegalSummary(record.researchProfile?.southAfricaLegal) !== 'No' &&
+        isCatalogueRecordVisibleInWaterType(record, currentWaterType))
       .map(record => record.subcategory.trim().toLocaleLowerCase().replace(/[’']/g, "'")));
     return nestedGroups.filter(item =>
       populated.has(item.trim().toLocaleLowerCase().replace(/[’']/g, "'")) &&
@@ -997,7 +1001,7 @@ function App() {
                       <div className="group-dashboard">
                         {filteredSubcategories.map((item, index) => (
                           <button className="dashboard-tile" key={item} onClick={() => { setSelectedSubcategory(item); setSelectedGroup(null); setSelectedResearchCandidate(null); setDirectorySearch(''); }}>
-                            <span className="dashboard-number">{String(index + 1).padStart(2, '0')}</span><span><strong>{item}</strong><small>{currentCategory.id === 'fish' ? fishDirectoryCountLabel(FISH_CATALOGUE_RECORDS.filter(record => (record.subcategory === item || record.parentSubcategory === item) && isCatalogueRecordVisibleInWaterType(record, currentWaterType))) : (currentCategory.id === 'plants' || currentCategory.id === 'plants-algae') ? `${visiblePlantPreviewRecords.filter(record => record.subcategory === item).length} plants` : (currentCategory.id === 'snails-molluscs' || currentCategory.id === 'molluscs' || currentCategory.id === 'crustaceans' || currentCategory.id === 'shrimp-crustaceans' || currentCategory.id === 'shrimp' || currentCategory.id === 'corals' || currentCategory.id === 'anemones' || currentCategory.id === 'plants-algae' || currentCategory.id === 'invertebrates') ? `${ACTIVE_CATALOGUE_RESEARCH_CANDIDATES.filter(record => record.category === activeResearchCandidateCategory && record.subcategory === item).length} research candidates` : 'Open this group'}</small></span><ChevronRight size={17} />
+                            <span className="dashboard-number">{String(index + 1).padStart(2, '0')}</span><span><strong>{item}</strong><small>{currentCategory.id === 'fish' ? (() => { const groupRecords = FISH_CATALOGUE_RECORDS.filter(record => getHomeKeepingLegalSummary(record.researchProfile?.southAfricaLegal) !== 'No' && record.domain === 'Organisms' && record.categoryId === currentCategory.id && (record.subcategory === item || record.parentSubcategory === item) && isCatalogueRecordVisibleInWaterType(record, currentWaterType)); const childGroupCount = (currentCategory.nestedSubcategories?.[item] || []).filter(child => groupRecords.some(record => record.subcategory === child)).length; return childGroupCount > 0 ? `${groupRecords.length} fish across ${childGroupCount} groups` : fishDirectoryCountLabel(groupRecords); })() : (currentCategory.id === 'plants' || currentCategory.id === 'plants-algae') ? `${visiblePlantPreviewRecords.filter(record => record.subcategory === item).length} plants` : (currentCategory.id === 'snails-molluscs' || currentCategory.id === 'molluscs' || currentCategory.id === 'crustaceans' || currentCategory.id === 'shrimp-crustaceans' || currentCategory.id === 'shrimp' || currentCategory.id === 'corals' || currentCategory.id === 'anemones' || currentCategory.id === 'plants-algae' || currentCategory.id === 'invertebrates') ? `${ACTIVE_CATALOGUE_RESEARCH_CANDIDATES.filter(record => record.category === activeResearchCandidateCategory && record.subcategory === item).length} research candidates` : 'Open this group'}</small></span><ChevronRight size={17} />
                           </button>
                         ))}
                       </div>
@@ -1015,7 +1019,7 @@ function App() {
                           <label className="directory-search" aria-label={`Search ${selectedSubcategory.toLowerCase()} groups`}><Search size={17}/><input value={directorySearch} onChange={event => setDirectorySearch(event.target.value)} placeholder={selectedSubcategory === 'Livebearers' ? 'Find a guppy or livebearer group…' : `Find a ${selectedSubcategory.toLowerCase()} group…`} /></label>
                           {filteredNestedGroups.map((item, index) => (
                             <button className="dashboard-tile" key={item} onClick={() => { setSelectedGroup(item); setDirectorySearch(''); }}>
-                              <span className="dashboard-number">{String(index + 1).padStart(2, '0')}</span><span><strong>{item}</strong><small>{currentCategory.id === 'fish' ? fishDirectoryCountLabel(FISH_CATALOGUE_RECORDS.filter(record => record.subcategory === item && isCatalogueRecordVisibleInWaterType(record, currentWaterType))) : 'Open species list'}</small></span><ChevronRight size={17} />
+                              <span className="dashboard-number">{String(index + 1).padStart(2, '0')}</span><span><strong>{item}</strong><small>{currentCategory.id === 'fish' ? fishDirectoryCountLabel(FISH_CATALOGUE_RECORDS.filter(record => getHomeKeepingLegalSummary(record.researchProfile?.southAfricaLegal) !== 'No' && record.domain === 'Organisms' && record.categoryId === currentCategory.id && record.subcategory === item && isCatalogueRecordVisibleInWaterType(record, currentWaterType))) : 'Open species list'}</small></span><ChevronRight size={17} />
                             </button>
                           ))}
                           {filteredNestedGroups.length === 0 && <div className="directory-next-level"><h3>No matching {selectedSubcategory.toLowerCase()} group</h3><p>Try another group name.</p></div>}
