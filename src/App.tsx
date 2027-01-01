@@ -1776,7 +1776,7 @@ function App() {
                 </div>
               )}
 
-              {active === 'My Aquarium' && <MyAquarium onTanksChange={next => setTanks(next as unknown as Tank[])} onSelectTank={setSelectedTankId} onCheckAddition={(id,candidateId)=>{const record=SELECTABLE_CATALOGUE_ORGANISMS.find(item=>item.id===candidateId);navigate('Compatibility Checker');setSelectedTankId(id);setCompatibilityWaterType((tanks.find(t=>t.id===id)?.waterType as WaterType) || '');setCompatibilityCandidate(record?.commonName || '');setCompatibilityCandidateId(candidateId);setCompatibilitySpecies(['','']);setCompatibilityMessage('');}} />}
+              {active === 'My Aquarium' && <MyAquarium onTanksChange={next => setTanks(next as unknown as Tank[])} onSelectTank={setSelectedTankId} />}
               {active === 'Beginner Tank' && (
                 <div className="beginner-tank-page">
                   <div className="selection-block">
