@@ -637,7 +637,7 @@ const registeredFishAliasOverrides: Record<string, string[]> = {
   'pleco-l132': ['Cupari Pleco', 'Cupari Hypostomus', 'L132'],
   'pleco-l139': ['Itaituba Cochliodon', 'L139'],
   'pleco-l192': ['Guárico Hypostomus', 'L192'],
-  'pleco-l298': ['Aripuanã Hypostomus', 'L298'],
+  'pleco-l298': ['Aripuanã Hypostomus (L298)', 'Aripuanã Hypostomus', 'L298'],
   'pleco-l331': ['Magdalena Hypostomus', 'L331'],
   'pleco-l356': ['Marajó Hypostomus', 'L356'],
   'pleco-l033': ['White-spotted Delta-tail Catfish', 'White-spotted Delta-tail Lasiancistrus', 'L033'],
