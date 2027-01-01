@@ -239,3 +239,21 @@ test('TF&A Tanganyika species are present once in the active inventory with rese
   assert.ok(researchProfiles.includes("FISH_RESEARCH_PROFILES[id] = { ...createPendingFishResearchProfile(id), ...draft, id };"));
   assert.ok(researchProfiles.includes("Tropical Fish & Aquariums — Lake Tanganyika comparison"));
 });
+
+
+test('TF&A livebearer and marine-invertebrate additions are connected once to the canonical catalogue', () => {
+  const porthole = byId.get('poeciliopsis-gracilis');
+  assert.ok(porthole, 'Porthole Livebearer must exist in the active fish inventory');
+  assert.equal(porthole.group, 'Other livebearers');
+  assert.ok(catalogue.includes('FRESHWATER_FISH_RESEARCH_BATCH_40'));
+  const portholeProfile = fs.readFileSync(path.join(root, 'src/data/freshwater-fish-research-batch-40.ts'), 'utf8');
+  assert.ok(portholeProfile.includes("id: 'poeciliopsis-gracilis'"));
+  assert.ok(portholeProfile.includes("status: 'research-incomplete'"));
+  assert.ok(portholeProfile.includes('https://tropicalfishandaquariums.com/livebearers/'));
+
+  const marineCrustaceans = fs.readFileSync(path.join(root, 'src/data/marine-crustacean-research-candidates-110.ts'), 'utf8');
+  assert.ok(catalogue.includes('MARINE_CRUSTACEAN_RESEARCH_CANDIDATES_110'));
+  assert.equal((marineCrustaceans.match(/id: 'percnon-gibbesi'/g) || []).length, 1);
+  assert.ok(marineCrustaceans.includes("waterTypes: ['Marine']"));
+  assert.ok(marineCrustaceans.includes('reef compatibility is conditional'));
+});
