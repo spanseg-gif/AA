@@ -86,6 +86,53 @@ export function assessCompatibility(subjects: CompatibilitySubject[], tank?: Com
     }
   }
 
+  const subjectNames = unique.map(item => normalise(item.name));
+  const shrimpSubjects = unique.filter(item => /shrimp|neocaridina|caridina/.test(normalise(item.name)));
+  const fishSubjects = unique.filter(item => {
+    const record = findPreviewSpecies(item.name, item.catalogueId);
+    return record && /fish|tetra|rasbora|cory|pleco|gourami|betta|livebearer|danio|barb|loach|cichlid/i.test(record.group + ' ' + record.subcategory);
+  });
+  if (shrimpSubjects.length && fishSubjects.length) {
+    add({
+      severity: 'caution',
+      topic: 'Shrimp predation and shrimplet survival',
+      organisms: [...shrimpSubjects.map(x=>x.name), ...fishSubjects.map(x=>x.name)],
+      explanation: 'Adult shrimp may coexist with some small, peaceful fish, but fish can still eat shrimplets. A growing shrimp colony needs dense fine-leaved plant or moss cover, and a shrimp-only setup gives young shrimp the best chance. Check adult mouth size, hunting behaviour and feeding competition for each exact species.',
+      evidence: 'Tropical Fish & Aquariums — https://tropicalfishandaquariums.com/shrimp/ and https://tropicalfishandaquariums.com/invertebrates/'
+    });
+  }
+  const neoColours = ['cherry','blue dream','yellow','rili','orange','green jade','black rose'].filter(colour => subjectNames.some(name => name.includes(colour)));
+  if (neoColours.length > 1 && shrimpSubjects.length > 1) {
+    add({
+      severity: 'caution',
+      topic: 'Mixed Neocaridina colour lines',
+      organisms: shrimpSubjects.map(x=>x.name),
+      explanation: 'Different Neocaridina davidi colour lines can interbreed. Mixed-colour colonies may produce offspring with less predictable or wild-type coloration over generations. Keep one selected colour line if maintaining a consistent colour strain is the goal; confirm that each listed shrimp is actually Neocaridina before applying this warning.',
+      evidence: 'Tropical Fish & Aquariums — https://tropicalfishandaquariums.com/shrimp/types-of-aquarium-shrimp/'
+    });
+  }
+  const crayfishSubjects = unique.filter(item => /crayfish|freshwater crab/.test(normalise(item.name)));
+  if (crayfishSubjects.length && (fishSubjects.length || shrimpSubjects.length)) {
+    add({
+      severity: 'caution',
+      topic: 'Crayfish or crab predation risk',
+      organisms: [...crayfishSubjects.map(x=>x.name), ...fishSubjects.map(x=>x.name), ...shrimpSubjects.map(x=>x.name)],
+      explanation: 'Crayfish and crabs may catch slow, resting or bottom-dwelling tank mates, particularly at night. Compatibility depends on the exact species, adult size, hiding places and behaviour; do not treat a generic community label as proof of safety.',
+      evidence: 'Tropical Fish & Aquariums — https://tropicalfishandaquariums.com/invertebrates/'
+    });
+  }
+  const snailSubjects = unique.filter(item => /snail/.test(normalise(item.name)));
+  const shellPredators = unique.filter(item => /puffer|clown loach|yoyo loach|yo yo loach|botia/.test(normalise(item.name)));
+  if (snailSubjects.length && shellPredators.length) {
+    add({
+      severity: 'high concern',
+      topic: 'Snail predation',
+      organisms: [...snailSubjects.map(x=>x.name), ...shellPredators.map(x=>x.name)],
+      explanation: 'Puffers and several loaches are known snail predators. Do not assume a snail is a safe tank mate for these fish; confirm the exact predator and snail species before mixing.',
+      evidence: 'Tropical Fish & Aquariums — https://tropicalfishandaquariums.com/snails/'
+    });
+  }
+
   for(const {record} of records) if(record) {
     add({severity:'information',topic:`Profile limitations — ${record.commonName}`,organisms:[record.commonName],explanation:`This is a research preview, not a completed or published care profile. Adult size: ${record.adultSize}. Social needs: ${record.socialNeeds}. Behaviour: ${record.temperament}. These notes alone cannot establish whole-tank suitability.`,evidence:`${record.evidenceLabel} · evidence level: ${record.evidenceLevel}`});
   }
