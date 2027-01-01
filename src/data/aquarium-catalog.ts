@@ -371,11 +371,11 @@ const fishRegisterEntries = canonicalFishRegister.split(/\r?\n/).flatMap(line =>
 // are not part of the active catalogue and must never be parsed as live entries.
 const fishRegisterUniqueIdCount = new Set(fishRegisterEntries.map(entry => entry.id)).size;
 const fishRegisterUniqueNameCount = new Set(fishRegisterEntries.map(entry => entry.commonName)).size;
-if (fishRegisterEntries.length !== 927
-  || fishRegisterUniqueIdCount !== 927
-  || fishRegisterUniqueNameCount !== 927) {
+if (fishRegisterEntries.length !== 926
+  || fishRegisterUniqueIdCount !== 926
+  || fishRegisterUniqueNameCount !== 926) {
   throw new Error(
-    'Fish register inventory failed validation: expected 927 unique canonical fish listings and common names; received '
+    'Fish register inventory failed validation: expected 926 unique canonical fish listings and common names; received '
     + fishRegisterEntries.length + ' entries, ' + fishRegisterUniqueIdCount
     + ' unique IDs and ' + fishRegisterUniqueNameCount + ' unique common names.'
   );
@@ -702,7 +702,7 @@ const registeredFishAliasOverrides: Record<string, string[]> = {
   'pleco-l306': ['Takutu Tiger Panaqolus', 'L306', 'LDA64', 'LDA064'],
   'pleco-l312': ['Colombian Lasiancistrus', 'L312', 'LDA71'],
   'pleco-l314': ['Curuá-Una Vampire Pleco', 'L314', 'LDA56'],
-  'pleco-l224': ['Cuiabá Hypostomus', 'L224'],
+  'pleco-l224': ['Cuiabá Hypostomus', 'L224', 'L388', 'Hypostomus latirostris'],
 
   'pleco-l037': ['Hypostomus Honeycomb Pleco (L161)', 'L161', 'L037', 'L37'],
   'pleco-l187b': ['Formosa Rubbernose Pleco (L444)', 'L444', 'L187B'],
@@ -730,7 +730,6 @@ const registeredFishAliasOverrides: Record<string, string[]> = {
 
   'pleco-l386': ['Magdalena Lasiancistrus', 'Lasiancistrus sp. L386', 'L386'],
   'pleco-l387': ['Tangerine Tiger Pleco', 'Ancistomus sp. L387', 'Peckoltia sp. L387', 'L387'],
-  'pleco-l388': ['Cuiabá Hypostomus L388', 'Hypostomus sp. L388', 'L388'],
   'pleco-l389': ['Cuiabá Hypostomus L389', 'Hypostomus sp. L389', 'L389'],
   'pleco-l390': ['Peckoltoides Hypostomus', 'Hypostomus peckoltoides', 'L390'],
   'pleco-l391': ['Curuá Starry-sky Pleco', 'Oligancistrus sp. L391', 'Spectracanthicus sp. L391', 'L391'],
