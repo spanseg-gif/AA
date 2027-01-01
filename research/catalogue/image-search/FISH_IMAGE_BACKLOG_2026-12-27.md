@@ -113,8 +113,8 @@ A record with a URL is not automatically visually verified, identity-confirmed o
 - [ ] **Banded Pancake Pleco** — `pleco-l189` — Pseudolithoxus kelsorum
 - [ ] **Baryancistrus Hadrostomus** — `pleco-l219` — Baryancistrus hadrostomus
 - [ ] **Baryancistrus Niveatus Pleco** — `pleco-l026` — Baryancistrus niveatus
-- [ ] **Baryancistrus Pleco (L057)** — `pleco-l057` — Baryancistrus sp.
-- [ ] **Baryancistrus Pleco (L084)** — `pleco-l084` — Baryancistrus sp.
+- [ ] **L057 Baryancistrus** — `pleco-l057` — Baryancistrus sp.
+- [ ] **L084 Baryancistrus** — `pleco-l084` — Baryancistrus sp.
 - [ ] **Belém Cactus Pleco** — `pleco-lda85` — Pseudacanthicus sp.
 - [ ] **Belém Hypostomus** — `pleco-lda83` — Hypostomus sp.
 - [ ] **Big White-spot Bulldog Pleco** — `pleco-l225` — Dolichancistrus setosus
@@ -232,17 +232,17 @@ A record with a URL is not automatically visually verified, identity-confirmed o
 - [ ] **Huallaga Panaqolus** — `pleco-l351` — Panaqolus sp.
 - [ ] **Huallaga Titan Panaque** — `pleco-l418` — Panaque cf. titan
 - [ ] **Hypancistrus Furunculus Pleco** — `pleco-l199` — Hypancistrus furunculus
-- [ ] **Hypancistrus Pleco (L158)** — `pleco-l158` — Hypancistrus sp.
-- [ ] **Hypancistrus Pleco (L297)** — `pleco-l297` — Hypancistrus sp.
+- [ ] **Demini Angelicus Pleco (L158)** — `pleco-l158` — Hypancistrus sp.
+- [ ] **L297 Hypancistrus** — `pleco-l297` — Hypancistrus sp.
 - [ ] **Hypancistrus Pleco (L401)** — `pleco-l401` — Hypancistrus sp.
-- [ ] **Hypostomus Pleco (L054)** — `pleco-l054` — Hypostomus sp.
-- [ ] **Hypostomus Pleco (L101)** — `pleco-l101` — Hypostomus sp.
-- [ ] **Hypostomus Pleco (L112)** — `pleco-l112` — Hypostomus sp.
-- [ ] **Hypostomus Pleco (L117)** — `pleco-l117` — Hypostomus sp.
-- [ ] **Hypostomus Pleco (L118)** — `pleco-l118` — Hypostomus sp.
-- [ ] **Hypostomus Pleco (L119)** — `pleco-l119` — Hypostomus sp.
-- [ ] **Hypostomus Pleco (L130)** — `pleco-l130` — Hypostomus sp.
-- [ ] **Hypostomus Pleco (L131)** — `pleco-l131` — Hypostomus sp.
+- [ ] **L054 Hypostomus** — `pleco-l054` — Hypostomus sp.
+- [ ] **Goiás Pleco (L101)** — `pleco-l101` — Hypostomus sp.
+- [ ] **Trombetas Pleco (L112)** — `pleco-l112` — Hypostomus sp.
+- [ ] **L117 Hypostomus** — `pleco-l117` — Hypostomus sp.
+- [ ] **L118 Hypostomus** — `pleco-l118` — Hypostomus sp.
+- [ ] **L119 Hypostomus** — `pleco-l119` — Hypostomus sp.
+- [ ] **L130 Hypostomus** — `pleco-l130` — Hypostomus sp.
+- [ ] **L131 Hypostomus** — `pleco-l131` — Hypostomus sp.
 - [ ] **Hypostomus Pleco (L132)** — `pleco-l132` — Hypostomus sp.
 - [ ] **Hypostomus Pleco (L138)** — `pleco-l138` — Hypostomus sp.
 - [ ] **Hypostomus Pleco (L139)** — `pleco-l139` — Hypostomus sp.
