@@ -281,3 +281,12 @@ Do not add a candidate first and check legal restrictions later. Each section re
 - Did not create species records from the genus-only labels *Collonista* sp. and *Monilea* sp.
 - No image was attached to either new record; image discovery and visual verification remain outstanding.
 - Full review: `research/catalogue/invertebrates/marine-mollusc-batch-96.md`.
+
+## Marine mollusc research batch 97 — 15-candidate suitability and identity screen — 1 January 2027
+
+- Screened 15 additional marine gastropod names against existing AA records and available taxonomy, natural-history and aquarium evidence.
+- No new app records were created. All 15 were held because the available evidence did not establish a sufficiently reliable species-specific aquarium profile.
+- Key cautions include the conflicting temperature evidence for *Margarites pupillus*, the conflicting captive-suitability reports for *Cerithium nodulosum*, the unresolved trade-identification issue around *Clypeomorus bifasciata* / *Cerithium caeruleum*, and the absence of exact-species aquarium evidence for several natural-history candidates.
+- Accepted-name updates were identified for *Rochia conus*, *Naria helvola* and *Lyncina vitellus*; none was added as a separate app record.
+- No images were attached because no new candidate passed the suitability gate and no exact live-animal image was verified for this batch.
+- Full review: `research/catalogue/invertebrates/marine-mollusc-batch-97.md`.
