@@ -700,7 +700,6 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Atabapo Debilittera Hypancistrus (L454)** — *Hypancistrus cf. debilittera* · Plecos & suckermouth catfish · Freshwater · `pleco-l454`
 - **Atabapo Vampire Pleco (L473)** — *Leporacanthicus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l473`
 - **Bahia Hypostomus (L311)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l311`
-- **Bahian Pareiorhaphis (LDA17)** — *Pareiorhaphis bahianus* · Plecos & suckermouth catfish · Freshwater · `pleco-lda17`
 - **Banded Pancake Pleco (L189)** — *Pseudolithoxus kelsorum* · Plecos & suckermouth catfish · Freshwater · `pleco-l189`
 - **Baryancistrus Hadrostomus (L219)** — *Baryancistrus hadrostomus* · Plecos & suckermouth catfish · Freshwater · `pleco-l219`
 - **Baryancistrus Niveatus Pleco (L026)** — *Baryancistrus niveatus* · Plecos & suckermouth catfish · Freshwater · `pleco-l026`
@@ -795,7 +794,6 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Gainsboro Pleco (L012 / L013)** — *Ancistomus feldbergae* · Plecos & suckermouth catfish · Freshwater · `pleco-l012`
 - **Galaxy Pleco (L007 / L029)** — *Leporacanthicus cf. galaxias* / *L. galaxias* · Plecos & suckermouth catfish · Freshwater · `pleco-l007`
 - **Galaxy Vampire Pleco (L294)** — *Leporacanthicus cf. galaxias* · Plecos & suckermouth catfish · Freshwater · `pleco-l294`
-- **Garbei Stream Pleco (LDA90)** — *Pareiorhaphis garbei* · Plecos & suckermouth catfish · Freshwater · `pleco-lda90`
 - **Ghost Pleco (L141 / L215)** — *Ancistomus snethlageae* · Plecos & suckermouth catfish · Freshwater · `pleco-l141`
 - **Giant Hystrix Cactus Pleco (L407)** — *Acanthicus sp. aff. hystrix* · Plecos & suckermouth catfish · Freshwater · `pleco-l407`
 - **Gold Nugget Pleco (L018)** — *Baryancistrus xanthellus* · Plecos & suckermouth catfish · Freshwater · `pleco-l018`
@@ -2436,3 +2434,10 @@ References include L-Welse, Welsfans, Welse.net, ScotCat and Aquarist Atlas. See
 - **L052/L168:** the current 2018 redescription and 2026 Seriously Fish revision place both locality forms within *Dekeyseria picta*. They now use Atabapo Butterfly Pleco and Rio Negro Butterfly Pleco respectively. The two rows remain locality-specific for now; the species-level relationship is no longer described as unresolved.
 - **L197/L269:** both have the specialist trade name Pineapple Pleco, but remain separate catalogue records because L197's identity is still provisional Ancistrini sp. and its relationship to *Spectracanthicus immaculatus* L269 is not settled.
 - **L154:** use Orinoco Sailfin Pleco for *Pterygoplichthys multiradiatus*.
+
+
+## Aquarium catalogue exclusions — 1 January 2027
+
+- **Bahian Pareiorhaphis (LDA17), *Pareiorhaphis bahianus*** — removed from the active aquarium inventory. The available evidence does not establish aquarium-hobby husbandry or a recognised ornamental aquarium population; retain only as a research exclusion, not as a stocked aquarium species.
+- **Garbei Stream Pleco (LDA90), *Pareiorhaphis garbei*** — removed from the active aquarium inventory. The reviewed specialist aquarium reference explicitly describes it as unsuitable for hobbyist keeping, with no established captive husbandry record.
+- These removals are not based on adult size. Large plecos and specialist stream plecos remain eligible where aquarium husbandry is documented or realistically supportable.
