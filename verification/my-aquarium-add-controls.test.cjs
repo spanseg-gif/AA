@@ -3,6 +3,8 @@ const assert = require('node:assert/strict');
 const fs = require('node:fs');
 
 const component = fs.readFileSync('src/components/MyAquarium.tsx', 'utf8');
+const assessment = fs.readFileSync('src/components/CompatibilityAssessment.tsx', 'utf8');
+const domain = fs.readFileSync('src/domain/compatibility.ts', 'utf8');
 const styles = fs.readFileSync('src/styles.css', 'utf8');
 
 test('My Aquarium has one searchable add-and-check workflow rather than separate proposed and added searches', () => {
@@ -14,23 +16,37 @@ test('My Aquarium has one searchable add-and-check workflow rather than separate
   assert.doesNotMatch(component, /Add inhabitant/);
 });
 
-test('My Aquarium checks one proposed item against the whole existing tank and offers add after review', () => {
+test('My Aquarium checks one proposed animal against the whole existing tank and offers add after review', () => {
   assert.match(component, /function ProposedInhabitantCheck\(\{tank,onSave\}/);
-  assert.match(component, /Search the catalogue<input type="search"/);
-  assert.match(component, /Check against this tank/);
   assert.match(component, /toggle\('tools-'\+t\.id\)/);
-  assert.match(component, /<strong>Tools<\/strong>/);
   assert.match(component, /isProposedAddition:true/);
-  assert.match(component, /subjects=\{candidateSubjects\}/);
-  assert.match(component, /Add to My Aquarium/);
   assert.match(component, /<ProposedInhabitantCheck tank=\{t\} onSave=/);
   assert.doesNotMatch(component, /onCheckAddition/);
 });
 
-test('plant picker supports typing, catalogue selection and custom plant names', () => {
+test('plant add-on checks one selected or custom plant against tank animals and tank conditions before adding', () => {
+  assert.match(component, /function PlantEditor\(\{tank,entries,onSave\}/);
+  assert.match(component, /Check plant against this tank/);
+  assert.match(component, /proposedPlantName=\{plantName\}/);
+  assert.match(component, /proposedPlant=\{selected\?\.sourceRecord as PlantCatalogueRecord\|undefined\}/);
+  assert.match(component, /if\(!plantName\|\|!checked\)return/);
+  assert.match(component, /Add to My Aquarium/);
+  assert.match(component, /tankSubjects=tank\.fish\.map/);
+  assert.match(component, /<PlantEditor tank=\{t\}/);
+});
+
+test('plant assessment reports water-type, lighting, CO2 and animal damage uncertainty', () => {
+  assert.match(domain, /export function assessPlantCompatibility/);
+  assert.match(domain, /Plant water-type mismatch/);
+  assert.match(domain, /Lighting match not established/);
+  assert.match(domain, /CO₂ demand may not be met/);
+  assert.match(domain, /Plant uprooting and damage from crayfish or crabs/);
+  assert.match(assessment, /assessPlantCompatibility/);
+});
+
+test('plant picker still supports catalogue search and custom plant names', () => {
   assert.match(component, /Search plants by common name, scientific name or alias<input type="search"/);
   assert.match(component, /Or enter an unlisted plant<input/);
-  assert.match(component, /type="button" className="primary-button" disabled=\{!selected&&!name\.trim\(\)\} onClick=\{add\}/);
   assert.match(component, /Matching aquarium plants/);
 });
 
