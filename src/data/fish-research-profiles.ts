@@ -27,6 +27,7 @@ import { FRESHWATER_FISH_RESEARCH_BATCH_19 } from './freshwater-fish-research-ba
 import { FRESHWATER_FISH_RESEARCH_BATCH_20 } from './freshwater-fish-research-batch-20';
 import { FRESHWATER_FISH_RESEARCH_BATCH_21 } from './freshwater-fish-research-batch-21';
 import { FRESHWATER_FISH_RESEARCH_BATCH_22 } from './freshwater-fish-research-batch-22';
+import { FRESHWATER_FISH_RESEARCH_BATCH_23 } from './freshwater-fish-research-batch-23';
 export type FishResearchProfile = {
   id: string;
   status: 'researched-draft' | 'research-incomplete';
@@ -11619,6 +11620,7 @@ Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_19);
 Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_20);
 Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_21);
 Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_22);
+Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_23);
 
 // Apply the relevant TF&A catfish-guide research across all existing Corydoras/Aspidoras profiles.
 const TFA_CORYDORAS_CROSSCHECK_IDS = ["corydoras-adolfoi","hoplisoma-axelrodi","hoplisoma-metae","scleromystax-barbatus","osteogaster-aenea","aspidoras-raimundi","brochis-splendens","osteogaster-sp-cw010","hoplisoma-julii","corydoras-septentrionalis","hoplisoma-oiapoquense","osteogaster-cw023","hoplisoma-panda","hoplisoma-paleatum","gastrodermus-pygmaeus","osteogaster-rabauti","hoplisoma-simile","brochis-arcuata","hoplisoma-sterbai","gastrodermus-hastatus","hoplisoma-trilineatum","corydoras-elisae","corydoras-acutus","brochis-agassizii","hoplisoma-armatum","hoplisoma-cruziense","brochis-delphax","hoplisoma-duplicareum","gastrodermus-elegans","hoplisoma-griseum","hoplisoma-guianense","hoplisoma-habrosum","corydoras-ornatus","brochis-robineae","osteogaster-sp-cw009","brochis-haraldschultzi","brochis-imitator","hoplisoma-kanei","brochis-leopardus","hoplisoma-leucomelas","hoplisoma-loxozonum","osteogaster-melanotaenia","hoplisoma-melini","gastrodermus-napoensis","hoplisoma-nattereri","brochis-pantanalensis","hoplisoma-punctatum","brochis-reticulata","hoplisoma-schwartzi","brochis-seussi","corydoras-simulatus","gastrodermus-undulatus","osteogaster-zygata"];
@@ -11738,4 +11740,24 @@ applyTfaGroupCrossCheck(["pleco-lda23"], "Tropical Fish & Aquariums — Otocincl
   "TFA's Otocinclus guide reinforces that these are delicate, social algae/biofilm grazers for mature, stable aquariums, not fish to add to a newly set-up tank. Keep a group of six or more where tank size permits.",
   "Do not rely on naturally occurring algae alone. Offer algae wafers, spirulina-based foods, softened vegetables and suitable fine prepared foods; monitor body condition and ensure all fish can feed.",
   "TFA's group-level temperature and water figures must not replace species-specific data for AA's Otocinclus vittatus. Maintain high oxygen, clean water and a mature biofilm supply."
+]);
+
+ 
+// Compare all barb species represented in the AA register against TF&A's family guide.
+// Shared advice is applied as supporting context only; each species keeps its own verified ranges.
+const TFA_BARB_CROSSCHECK_IDS = [
+  "puntius-titteya", "oliotius-oligolepis", "desmopuntius-pentazona", "desmopuntius-rhomboocellatus",
+  "pethia-nigrofasciata", "haludaria-fasciata", "pethia-padamya", "puntigrus-tetrazona",
+  "barbodes-semifasciolatus", "pethia-conchonius", "barbodes-everetti", "dawkinsia-arulius",
+  "dawkinsia-filamentosa", "dawkinsia-denisonii", "striuntius-lateristriga",
+  "barbonymus-schwanenfeldii", "barbonymus-gonionotus"
+];
+applyTfaGroupCrossCheck(TFA_BARB_CROSSCHECK_IDS, "Tropical Fish & Aquariums — Barb group comparison", "https://tropicalfishandaquariums.com/barbs/", [
+  "The family guide compares 18 trade/guide entries but includes Green Tiger Barb as a colour form of Puntigrus tetrazona. Keep it merged with Tiger Barb; do not create a second species record.",
+  "Most barbs are active shoaling fish. Six is a practical lower group reference and 8–10 is often better, but retain the species-specific group size and tank footprint rather than applying one family rule blindly.",
+  "Water needs differ substantially: rosy and gold barbs prefer cooler conditions; peat-swamp species such as five-banded and snakeskin barbs need soft, acidic water; hill-stream species such as Denison, Arulius and Filament barbs need clean, oxygen-rich water and current.",
+  "Use tank length and adult size as primary planning constraints. Tinfoil and Silver Barbs are very large and need a 2 m-class footprint; TFA's gallon estimates are smaller than the conservative Seriously Fish footprint for these species.",
+  "Feeding: most barbs are omnivores taking insect larvae, worms, small crustaceans, algae and plant matter. Use a complete prepared staple, suitable vegetable/algal foods and small live/frozen foods; feed measured portions once or twice daily and remove leftovers.",
+  "Most barbs are egg scatterers with no parental care, but exact spawning conditions, egg counts, hatch times and fry first foods must remain species-specific. Protect eggs from adults where breeding is attempted.",
+  "Compatibility is species- and group-dependent. Tiger Barbs are more prone to fin nipping; large barbs can swallow small fish and shrimp; active riverine species can overwhelm slow or timid tankmates."
 ]);
