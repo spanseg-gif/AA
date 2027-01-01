@@ -362,3 +362,43 @@ test('Brackish fish with a researched fallback subcategory have a visible taxono
     assert.match(waterTypes, /Brackish/, id + ' must retain a brackish water allocation');
   }
 });
+
+test('Freshwater snail candidates retain their species-specific Freshwater subcategories', () => {
+  const molluscs = fs.readFileSync(path.join(root, 'src/data/freshwater-mollusc-research-candidates-104.ts'), 'utf8');
+  const cases = [
+    [catalogueResearch, 'pomacea-diffusa', 'Mystery and apple snails'],
+    [catalogueResearch, 'clithon-corona', 'Nerite-type snails'],
+    [catalogueResearch, 'faunus-ater', 'Other freshwater molluscs'],
+    [catalogueResearch, 'melanoides-tuberculata', 'Malaysian trumpet snails'],
+    [catalogueResearch, 'planorbella-duryi', 'Ramshorn snails'],
+    [catalogueResearch, 'filopaludina-martensi', 'Other freshwater molluscs'],
+    [molluscs, 'tylomelania-orange-rabbit-trade', 'Rabbit snails'],
+  ];
+  for (const [source, id, subcategory] of cases) {
+    const start = source.indexOf("id: '" + id + "'");
+    assert.ok(start >= 0, id + ' must exist in its research source');
+    const record = source.slice(start, start + 1800);
+    assert.ok(record.includes("subcategory: '" + subcategory + "'"), id + ' must remain in ' + subcategory);
+    assert.match(record, /waterTypes: \\[('Freshwater'|\"Freshwater\")\\]/, id + ' must remain Freshwater');
+  }
+});
+
+test('Freshwater shrimp research uses the dedicated Neocaridina, Caridina, Amano, glass and filter-feeding groups', () => {
+  const sources = [97, 101, 102, 103, 105].map(batch => fs.readFileSync(path.join(root, 'src/data/freshwater-shrimp-research-candidates-' + batch + '.ts'), 'utf8')).join('\\n');
+  const cases = [
+    ['caridina-nilotica', 'Caridina shrimp'],
+    ['caridina-multidentata', 'Amano shrimp'],
+    ['atyopsis-moluccensis', 'Filter-feeding shrimp'],
+    ['atya-gabonensis', 'Filter-feeding shrimp'],
+    ['caridina-caerulea', 'Sulawesi Caridina'],
+    ['paratya-australiensis', 'Ghost and glass shrimp'],
+    ['palaemon-kadiakensis', 'Ghost and glass shrimp'],
+  ];
+  for (const [id, subcategory] of cases) {
+    const start = sources.indexOf("id: '" + id + "'");
+    assert.ok(start >= 0, id + ' must be connected to the shrimp research source');
+    const record = sources.slice(start, start + 1400);
+    assert.ok(record.includes("subcategory: '" + subcategory + "'"), id + ' must remain in ' + subcategory);
+    assert.match(record, /waterTypes: \\[('Freshwater'|\"Freshwater\")\\]/, id + ' must remain Freshwater');
+  }
+});
