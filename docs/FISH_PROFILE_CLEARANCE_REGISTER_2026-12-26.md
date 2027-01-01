@@ -1428,7 +1428,7 @@ The active fish inventory and image backlog now use source-supported names inste
 
 - L088 remains a distinct, undescribed *Ancistrus* entry; no sufficiently supported distinctive common name was established in this pass, so the identifier-led label “Black Rio Negro Ancistrus (L088)” is retained.
 - L089 is labelled Honeycomb-patterned Ancistrus. ScotCat also records “Purus catfish” as a trade name, but specialist Ancistrus sources distinguish L089 from LDA093, the Purus bristlenose that has sometimes been misidentified as L089. Keep both records separate.
-- L100 is Powder-spot Bristlenose; LDA075 is reported as a linked identifier by specialist Ancistrus references, but no identifier merge is made in this naming-only pass.
+- L100 is Powder-spot Bristlenose; LDA075 is the same allocation and is now searchable as an alias of L100, not a separate catalogue entry.
 - L111 is Mosaic Bristlenose.
 - L125 is Silver-spot Bristlenose. A secondary list links L150 to L125, but that allocation is not applied without stronger corroboration.
 - L148 is Manacapuru Bristlenose. The L148 number was mistakenly allocated once to a *Chaetostoma* representative and that earlier allocation was later invalidated; the current Ancistrus use is retained.
