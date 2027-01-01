@@ -522,8 +522,8 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
     "originAndHabitat": "Colombian trade locality is indicated, but a precise collection drainage and habitat description were not confirmed.",
     "waterAndStability": "Freshwater. Welsfans reports 20–26°C. No dependable species-specific pH/GH/KH/TDS values are available.",
     "flowOxygenSubstrate": "As a stream-associated loricariid, provide strong oxygenation, clean surfaces and stable rockwork; avoid assuming all Dolichancistrus share identical flow needs.",
-    "socialBehaviour": "Welsfans recommends keeping small groups; individual keeping is also possible. A species-specific aggression study is not available.",
-    "dietAndHealth": "The LDA88 record classifies it as mainly herbivorous. Offer suitable vegetable-based sinking foods and natural grazing surfaces; detailed natural diet is not documented.",
+    "socialBehaviour": "Welsfans recommends keeping small groups, although individual keeping is also reported as possible. Provide multiple refuges and monitor competition.",
+    "dietAndHealth": "The LDA88 record classifies it as mainly herbivorous, although plant consumption is not confirmed in the same record. Offer biofilm/aufwuchs and suitable vegetable-based sinking foods; verify acceptance and do not treat this as a proven strict herbivore.",
     "lifespanGrowthSourcing": "Unknown.",
     "breeding": "Captive breeding details not verified.",
     "communitySuitability": {
@@ -547,6 +547,10 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "label": "Welsfans LDA88 species record",
         "url": "https://www.suedamerikafans.de/wels-datenbank/welsart/?art=606"
+      },
+      {
+        "label": "Welsfans LDA88 profile (size, tank, temperature, diet and group recommendation)",
+        "url": "https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=606"
       }
     ],
     "appliedResearchNotes": [
@@ -583,7 +587,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "6. Feeding and nutrition",
         "notes": [
-          "The LDA88 record classifies it as mainly herbivorous. Offer suitable vegetable-based sinking foods and natural grazing surfaces; detailed natural diet is not documented.",
+          "The LDA88 record classifies it as mainly herbivorous, although plant consumption is not confirmed in the same record. Offer biofilm/aufwuchs and suitable vegetable-based sinking foods; verify acceptance and do not treat this as a proven strict herbivore.",
           "Adult feeding frequency: offer small portions once or twice daily as a starting routine; exact L-number-specific schedules are not established, so adjust to observed intake and body condition.",
           "Juvenile feeding frequency: provide smaller portions more frequently than adults and ensure subordinate fish can reach food; a species-specific schedule remains unverified.",
           "Fry feeding frequency and first foods: fry first foods and feeding intervals are unknown for most entries in this batch; do not publish a fixed schedule without breeding evidence.",
@@ -598,7 +602,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "7. Behaviour and temperament",
         "notes": [
-          "Welsfans recommends keeping small groups; individual keeping is also possible. A species-specific aggression study is not available."
+          "Welsfans recommends keeping small groups, although individual keeping is also reported as possible. Provide multiple refuges and monitor competition."
         ]
       },
       {
@@ -1248,22 +1252,21 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
     "status": "research-incomplete",
     "reviewedOn": "2027-01-01",
     "identification": "Curuá Cactus Pleco (L520) — Pseudacanthicus sp.. L520 is traded as Pseudacanthicus sp.; a verified species-level identification was not established. Keep the L-number as the primary identity.",
-    "adultSizeAndFootprint": "The specialist L-number database reports over 30 cm total length and suggests an aquarium around 150 cm long. This is a minimum planning reference, not a precise maximum.",
+    "adultSizeAndFootprint": "Welsfans reports over 30 cm total length and a 150 cm aquarium; L-Welse records approximately 30 cm. Treat it as a large cactus pleco needing a long, strongly filtered aquarium.",
     "originAndHabitat": "Rio Curuá near Alenquer, Pará, Brazil; clear-water Amazon drainage.",
-    "waterAndStability": "Freshwater. The L-number database lists 25–29°C and pH 5.0–7.0. GH/KH/TDS consensus not established.",
+    "waterAndStability": "Freshwater. Two specialist records overlap at 26–29°C and pH 5.0–7.0. L-Welse reports GH 0–10 dGH and KH 0–5 dKH; Welsfans records a successful breeding setup at 28°C, pH 6.0–6.5 and KH 3 dKH. GH/KH values are source-specific rather than a full consensus.",
     "flowOxygenSubstrate": "Plan for strong filtration, high oxygen, stable rock shelters and substantial floor space. Assume adult space needs may be large until better data are found.",
     "socialBehaviour": "Pseudacanthicus are often territorial, especially at shelters; treat this as a genus-level caution, not a confirmed L520 temperament score.",
     "dietAndHealth": "Classified as mainly carnivorous. Offer quality sinking foods and suitable animal-based foods; do not treat it as an algae-cleaning pleco.",
     "lifespanGrowthSourcing": "Unknown.",
-    "breeding": "Captive breeding is recorded for the L520 trade form, but a reliable egg/fry timetable was not verified.",
+    "breeding": "Captive breeding has been documented. L-Welse reports successful reproduction in a large, well-filtered aquarium with multiple caves, roots and slate shelters; a cooling water change is suggested only as a possible trigger, not a proven requirement. Exact egg incubation and fry first-food schedule remain unverified.",
     "communitySuitability": {
       "verdict": "Conditional",
       "reason": "Cautious/conditional only; do not house with small fish or competing territorial plecos until size and temperament are known."
     },
     "southAfricaLegal": "",
     "unresolved": [
-      "Confirm species-level identity and a precise adult maximum.",
-      "Verify GH/KH/TDS and fry-rearing details."
+      "Confirm captive lifespan and a detailed egg-incubation/fry-development/first-food schedule."
     ],
     "sources": [
       {
@@ -1273,6 +1276,10 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "label": "Welsfans L-number database",
         "url": "https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=914"
+      },
+      {
+        "label": "L-Welse.com L520 profile (water ranges and successful captive breeding)",
+        "url": "https://www.l-welse.com/reviewpost/showproduct.php/product/1402/cat/all"
       }
     ],
     "appliedResearchNotes": [
@@ -1286,19 +1293,19 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "2. Physical characteristics",
         "notes": [
-          "The specialist L-number database reports over 30 cm total length and suggests an aquarium around 150 cm long. This is a minimum planning reference, not a precise maximum."
+          "Welsfans reports over 30 cm total length and a 150 cm aquarium; L-Welse records approximately 30 cm. Treat it as a large cactus pleco needing a long, strongly filtered aquarium."
         ]
       },
       {
         "section": "3. Aquarium size and environment",
         "notes": [
-          "Plan for strong filtration, high oxygen, stable rock shelters and substantial floor space. Assume adult space needs may be large until better data are found."
+          "Provide a large footprint (around 150 cm long), powerful filtration, high oxygenation, stable rockwork and several large caves."
         ]
       },
       {
         "section": "4. Water parameters",
         "notes": [
-          "Freshwater. The L-number database lists 25–29°C and pH 5.0–7.0. GH/KH/TDS consensus not established."
+          "Freshwater. Two specialist records overlap at 26–29°C and pH 5.0–7.0. L-Welse reports GH 0–10 dGH and KH 0–5 dKH; Welsfans records a successful breeding setup at 28°C, pH 6.0–6.5 and KH 3 dKH. GH/KH values are source-specific rather than a full consensus."
         ]
       },
       {
@@ -1337,7 +1344,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "9. Breeding and reproduction",
         "notes": [
-          "Captive breeding is recorded for the L520 trade form, but a reliable egg/fry timetable was not verified."
+          "Captive breeding has been documented. L-Welse reports successful reproduction in a large, well-filtered aquarium with multiple caves, roots and slate shelters; a cooling water change is suggested only as a possible trigger, not a proven requirement. Exact egg incubation and fry first-food schedule remain unverified."
         ]
       },
       {
@@ -1349,9 +1356,8 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "11. Special considerations",
         "notes": [
-          "Curuá Cactus Pleco (L520) — Pseudacanthicus sp.. L520 is traded as Pseudacanthicus sp.; a verified species-level identification was not established. Keep the L-number as the primary identity.",
-          "Confirm species-level identity and a precise adult maximum.",
-          "Verify GH/KH/TDS and fry-rearing details."
+          "Curuá Cactus Pleco (L520) — Pseudacanthicus sp. from the Rio Curuá near Alenquer, Pará, Brazil.",
+          "Captive breeding is documented; detailed egg and fry timing remains unverified."
         ]
       },
       {
@@ -1368,22 +1374,21 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
     "status": "research-incomplete",
     "reviewedOn": "2027-01-01",
     "identification": "Curuá Peckoltia (L496) — Peckoltia sp.. L496 is retained as Peckoltia sp. from the Curuá region; no species-level name was verified.",
-    "adultSizeAndFootprint": "The specialist L-number database reports about 15 cm total length and suggests an aquarium around 100 cm long.",
-    "originAndHabitat": "Rio Curuá, at Cachoeira da Lontra, Pará, Brazil; Amazon drainage.",
-    "waterAndStability": "Freshwater. The L-number database lists 25–29°C. Species-specific pH/GH/KH/TDS values were not available.",
+    "adultSizeAndFootprint": "Welsfans reports about 15 cm total length and recommends an aquarium around 100 cm long.",
+    "originAndHabitat": "Rio Curuá, specifically Cachoeira da Lontra, Pará, Brazil.",
+    "waterAndStability": "Freshwater. Welsfans reports 25–29°C. Species-specific pH, GH, KH and TDS values are not established in the record reviewed.",
     "flowOxygenSubstrate": "Provide clean, oxygenated water, rock/wood structure and secure caves; maintain open routes between shelters.",
     "socialBehaviour": "Peckoltia are often less aggressive than large Pseudacanthicus, but L496-specific social behaviour is not confirmed.",
     "dietAndHealth": "Do not assume an algae-only diet. Provide varied sinking foods and suitable invertebrate/vegetable supplements while observing actual preference.",
     "lifespanGrowthSourcing": "Unknown.",
-    "breeding": "Captive breeding is recorded for the L496 trade form. Detailed egg incubation and fry development remain undocumented.",
+    "breeding": "Captive breeding is recorded by the specialist L-number database. The source does not provide a dependable egg, incubation or fry-feeding schedule.",
     "communitySuitability": {
       "verdict": "Conditional",
       "reason": "Potentially compatible with peaceful fish if size and water needs match; avoid overstocking caves and bottom-feeding space."
     },
     "southAfricaLegal": "",
     "unresolved": [
-      "Confirm species-level identity, detailed natural diet and water chemistry beyond temperature.",
-      "Verify fry development and first foods."
+      "Confirm accepted species-level identity, natural diet, detailed water chemistry, captive lifespan and egg/fry schedule."
     ],
     "sources": [
       {
@@ -1397,6 +1402,10 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "label": "Welsfans L-number database (Peckoltia listing)",
         "url": "https://www.suedamerikafans.de/en/wels-datenbank/welsgattung/?gattung_name=Peckoltia"
+      },
+      {
+        "label": "Welsfans Peckoltia genus list (L496 size, location, temperature and captive breeding)",
+        "url": "https://www.suedamerikafans.de/en/wels-datenbank/welsgattung/?gattung_name=Peckoltia"
       }
     ],
     "appliedResearchNotes": [
@@ -1404,13 +1413,13 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
         "section": "1. Fish identification",
         "notes": [
           "Curuá Peckoltia (L496) — Peckoltia sp.. L496 is retained as Peckoltia sp. from the Curuá region; no species-level name was verified.",
-          "Rio Curuá, at Cachoeira da Lontra, Pará, Brazil; Amazon drainage."
+          "Rio Curuá, specifically Cachoeira da Lontra, Pará, Brazil."
         ]
       },
       {
         "section": "2. Physical characteristics",
         "notes": [
-          "The specialist L-number database reports about 15 cm total length and suggests an aquarium around 100 cm long."
+          "Welsfans reports about 15 cm total length and recommends an aquarium around 100 cm long."
         ]
       },
       {
@@ -1422,7 +1431,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "4. Water parameters",
         "notes": [
-          "Freshwater. The L-number database lists 25–29°C. Species-specific pH/GH/KH/TDS values were not available."
+          "Freshwater. Welsfans reports 25–29°C. Species-specific pH, GH, KH and TDS values are not established in the record reviewed."
         ]
       },
       {
@@ -1461,7 +1470,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "9. Breeding and reproduction",
         "notes": [
-          "Captive breeding is recorded for the L496 trade form. Detailed egg incubation and fry development remain undocumented."
+          "Captive breeding is recorded by the specialist L-number database. The source does not provide a dependable egg, incubation or fry-feeding schedule."
         ]
       },
       {
@@ -1750,21 +1759,21 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
     "status": "research-incomplete",
     "reviewedOn": "2027-01-01",
     "identification": "Curuá-Una Peckoltia (L288) — Peckoltia sp.. L288 is a Peckoltia sp. from the Rio Curuá-Una; the L-number remains the safest catalogue identity rather than an unsupported species name.",
-    "adultSizeAndFootprint": "Seriously Fish reports 10 cm standard length; Welsfans reports about 14 cm total length. These are different measurement bases, not necessarily a disagreement. Seriously Fish recommends a base of at least 80 × 30 cm.",
+    "adultSizeAndFootprint": "Specialist sources report 13–14 cm total length; this differs from the 10 cm standard-length estimate and is not a direct conflict. A pair can be kept from an 80 cm aquarium; larger is needed for a group.",
     "originAndHabitat": "Rio Curuá-Una and Rio Uruará, Pará, Brazil.",
-    "waterAndStability": "Freshwater. Seriously Fish reports 26–30°C, pH 5.0–7.0 and GH 1–8 dGH. KH/TDS not established.",
+    "waterAndStability": "Freshwater. Two specialist records overlap at 26–30°C and pH 5.5–7.0. GH/KH/TDS consensus is not established.",
     "flowOxygenSubstrate": "Provide caves, wood/rock structure, sand or fine gravel and territories separated by décor. Strong filtration and clean water are important.",
     "socialBehaviour": "Reported as peaceful in community aquaria, but territorial shelter use should be expected; groups need a larger, divided footprint.",
-    "dietAndHealth": "Omnivorous with a tendency toward meaty foods; sinking pellets/tablets and frozen/live invertebrates are suitable. Not an effective algae eater.",
+    "dietAndHealth": "Omnivorous. Specialist records list vegetables, sinking pleco foods and frozen foods such as mosquito larvae. Offer varied sinking foods and remove leftovers.",
     "lifespanGrowthSourcing": "Captive lifespan not verified.",
-    "breeding": "A cave-spawner; the male is responsible for brood care. Captive breeding is recorded. Exact egg incubation and fry first-food schedule remain unverified.",
+    "breeding": "Captive breeding is documented. Specialist records describe cave spawning; males develop stronger body odontodes around spawning. A precise incubation and fry first-food schedule remains unverified.",
     "communitySuitability": {
       "verdict": "Conditional",
       "reason": "Generally peaceful with suitable community fish; ensure it receives meaty sinking foods and provide adequate cave space."
     },
     "southAfricaLegal": "",
     "unresolved": [
-      "Confirm fry incubation/first-food schedule and captive lifespan."
+      "Confirm a species-specific captive egg-incubation and fry first-food schedule; detailed timing was not found."
     ],
     "sources": [
       {
@@ -1778,6 +1787,10 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "label": "Seriously Fish",
         "url": "https://www.seriouslyfish.com/species/peckoltia-sp-l288"
+      },
+      {
+        "label": "Welsfans L288 profile (adult size, water, diet and breeding)",
+        "url": "https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=379"
       }
     ],
     "appliedResearchNotes": [
@@ -1791,7 +1804,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "2. Physical characteristics",
         "notes": [
-          "Seriously Fish reports 10 cm standard length; Welsfans reports about 14 cm total length. These are different measurement bases, not necessarily a disagreement. Seriously Fish recommends a base of at least 80 × 30 cm."
+          "Specialist sources report 13–14 cm total length; this differs from the 10 cm standard-length estimate and is not a direct conflict. A pair can be kept from an 80 cm aquarium; larger is needed for a group."
         ]
       },
       {
@@ -1803,7 +1816,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "4. Water parameters",
         "notes": [
-          "Freshwater. Seriously Fish reports 26–30°C, pH 5.0–7.0 and GH 1–8 dGH. KH/TDS not established."
+          "Freshwater. Two specialist records overlap at 26–30°C and pH 5.5–7.0. GH/KH/TDS consensus is not established."
         ]
       },
       {
@@ -1815,7 +1828,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "6. Feeding and nutrition",
         "notes": [
-          "Omnivorous with a tendency toward meaty foods; sinking pellets/tablets and frozen/live invertebrates are suitable. Not an effective algae eater.",
+          "Omnivorous. Specialist records list vegetables, sinking pleco foods and frozen foods such as mosquito larvae. Offer varied sinking foods and remove leftovers.",
           "Adult feeding frequency: offer small portions once or twice daily as a starting routine; exact L-number-specific schedules are not established, so adjust to observed intake and body condition.",
           "Juvenile feeding frequency: provide smaller portions more frequently than adults and ensure subordinate fish can reach food; a species-specific schedule remains unverified.",
           "Fry feeding frequency and first foods: fry first foods and feeding intervals are unknown for most entries in this batch; do not publish a fixed schedule without breeding evidence.",
@@ -1842,7 +1855,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "9. Breeding and reproduction",
         "notes": [
-          "A cave-spawner; the male is responsible for brood care. Captive breeding is recorded. Exact egg incubation and fry first-food schedule remain unverified."
+          "Captive breeding is documented. Specialist records describe cave spawning; males develop stronger body odontodes around spawning. A precise incubation and fry first-food schedule remains unverified."
         ]
       },
       {
@@ -1992,9 +2005,9 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
     "status": "research-incomplete",
     "reviewedOn": "2027-01-01",
     "identification": "Dotted Snake Pleco (L256) — Lithoxus sp. The specialist L-number database identifies the genus and locality; no accepted species-level name was verified.",
-    "adultSizeAndFootprint": "Welsfans estimates about 6 cm total length and recommends an aquarium around 60 cm long. It recommends keeping small groups; individual keeping is possible.",
-    "originAndHabitat": "Rio Paru de Oeste (also called Rio Erepecuru), Pará, Brazil; Trombetas/Amazon drainage.",
-    "waterAndStability": "Freshwater. Welsfans reports 24–28°C and pH 5.5–7.5. GH/KH/TDS not established.",
+    "adultSizeAndFootprint": "Approximately 6 cm total length; specialist L-number database recommends an aquarium around 60 cm long.",
+    "originAndHabitat": "Rio Cuminá (also called Rio Erepecuru or Rio Paru de Oeste), Pará, Brazil. The L-number database records the L256 form specifically from this river system.",
+    "waterAndStability": "Freshwater. Specialist L-number database reports 24–28°C. Species-specific pH/GH/KH/TDS consensus is not established.",
     "flowOxygenSubstrate": "Provide very clean, highly oxygenated water, strong current and smooth rock surfaces with established biofilm. Ensure the fish can rest in sheltered flow breaks.",
     "socialBehaviour": "Species-specific social behaviour not verified; provide several rock refuges and observe competition.",
     "dietAndHealth": "Welsfans classifies the L256 trade form as mainly insect-eating. Offer small sinking invertebrate foods and appropriately sized frozen/live insect larvae; do not assume an algae-only diet.",
@@ -2006,8 +2019,8 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
     },
     "southAfricaLegal": "",
     "unresolved": [
-      "Confirm exact Lithoxus species identity and a second independent adult-size source.",
-      "Captive breeding is listed as unknown; detailed current/oxygen requirements need stronger evidence."
+      "Confirm exact Lithoxus species identity and natural diet with a source specific to the L256 population.",
+      "Find reliable captive breeding evidence and confirm detailed current/oxygen requirements."
     ],
     "sources": [
       {
@@ -2017,6 +2030,10 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "label": "Welsfans L-number database",
         "url": "https://www.suedamerikafans.de/en/wels-datenbank/welsart/?art=342"
+      },
+      {
+        "label": "Welsfans Lithoxus genus list (L256 locality, size, aquarium and temperature)",
+        "url": "https://www.suedamerikafans.de/en/wels-datenbank/welsgattung/?gattung_name=Lithoxus"
       }
     ],
     "appliedResearchNotes": [
@@ -2024,13 +2041,13 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
         "section": "1. Fish identification",
         "notes": [
           "Dotted Snake Pleco (L256) — Lithoxus sp. The specialist L-number database identifies the genus and locality; no accepted species-level name was verified.",
-          "Rio Paru de Oeste (also called Rio Erepecuru), Pará, Brazil; Trombetas/Amazon drainage."
+          "Rio Cuminá (also called Rio Erepecuru or Rio Paru de Oeste), Pará, Brazil. The L-number database records the L256 form specifically from this river system."
         ]
       },
       {
         "section": "2. Physical characteristics",
         "notes": [
-          "Welsfans estimates about 6 cm total length and recommends an aquarium around 60 cm long. It recommends keeping small groups; individual keeping is possible."
+          "Approximately 6 cm total length; specialist L-number database recommends an aquarium around 60 cm long."
         ]
       },
       {
@@ -2042,7 +2059,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "4. Water parameters",
         "notes": [
-          "Freshwater. Welsfans reports 24–28°C and pH 5.5–7.5. GH/KH/TDS not established."
+          "Freshwater. Specialist L-number database reports 24–28°C. Species-specific pH/GH/KH/TDS consensus is not established."
         ]
       },
       {
