@@ -628,3 +628,15 @@ test('Mixed-water fish batch 05 keeps freshwater-capable species freshwater and 
     assert.ok(register.includes('`' + id + '`'), id + ' must exist in the canonical fish register');
   }
 });
+
+test('Freshwater-capable mixed-water species retain Freshwater as their primary browse home', () => {
+  const primary = {
+    'dawkinsia-filamentosa': 'Freshwater',
+    'epiplatys-annulatus': 'Freshwater',
+    'gymnothorax-polyuranodon': 'Freshwater',
+  };
+  for (const [id, waterType] of Object.entries(primary)) {
+    assert.ok(catalogue.includes("'" + id + "': '" + waterType + "'"), id + ' must use Freshwater as its primary browse home');
+    assert.ok(register.includes('`' + id + '`'), id + ' must exist in the canonical fish register');
+  }
+});
