@@ -140,7 +140,7 @@ A record with a URL is not automatically visually verified, identity-confirmed o
 - [ ] **Bolivian Sailfin Pleco** — `pleco-l472` — Pterygoplichthys cf. gibbiceps
 - [ ] **Brazilian Chaetostoma (LDA41)** — `pleco-lda41` — Chaetostoma sp.
 - [ ] **Brevis Peckoltia** — `pleco-lda78` — Peckoltia brevis
-- [ ] **Brick Pleco** — `pleco-l354` — Spectracanthicus cf. zuanoni
+- L354 / Brick Pleco is a searchable locality-form alias of the single Polka-dot Pleco (*Spectracanthicus zuanoni*, L020) record; image work targets `pleco-l020`.
 - [ ] **Brilliant Bristlenose** — `pleco-l107` — Ancistrus sp.
 - [ ] **Brook Pleco** — `pleco-l238` — Delturus sp.
 - [ ] **Brown Dot Peckoltia** — `pleco-l006` — Peckoltia oligospila
