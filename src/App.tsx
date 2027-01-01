@@ -1562,7 +1562,8 @@ function App() {
                     })()}
                   </section>)}
 
-                  {chemistrySection === 'treatments' && (<section className="selection-block chemistry-treatment-panel">
+                  {chemistrySection === 'treatments' && (<>
+                  <section className="selection-block chemistry-treatment-panel">
                     <span className="eyebrow">TREATMENTS AND PRODUCTS</span>
                     <h2>Choose what you are treating</h2>
                     <p className="chemistry-readable">A product that helps one aquarium problem can harm something else in the same tank. Always check the exact label, active ingredients and every inhabitant before using a treatment.</p>
@@ -1643,7 +1644,8 @@ function App() {
                       <article><strong>Tetra, Sera and JBL</strong><span>Product families cover foods, water preparation, testing and treatments. Each product must be assessed individually; a brand name alone does not establish suitability.</span></article>
                     </div>
                     <div className="cross-note"><BookOpen size={17}/> Product records are educational references, not offers for sale. Future records must state the intended use, exclusions, active ingredients where available, aquarium type, target species, label directions, warnings, evidence source and last-checked date. Product images need reuse permission or a suitable licence.</div>
-                  </details>)}
+                  </details>
+                </>)}
                 </div>
               )}
               {active === 'Food' && (
