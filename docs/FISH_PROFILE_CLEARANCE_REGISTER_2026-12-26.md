@@ -818,7 +818,7 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Gurupi Hypostomus (L379)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l379`
 - **Gurupi Cochliodon (L381)** — *Cochliodon sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l381`
 - **Gurupi Peckoltia (L382)** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l382`
-- **Harttia Surinamensis (L040)** — *Harttia surinamensis* · Plecos & suckermouth catfish · Freshwater · `pleco-l040`
+- **Harttia Surinamensis (L040)** — *Harttia surinamensis* · Whiptails & twig catfish · Freshwater · `pleco-l040`
 - **Green Phantom Pleco (L200a)** — *Baryancistrus demantoides* · Plecos & suckermouth catfish · Freshwater · `pleco-l200-a`
 - **Honeycomb Bristlenose Pleco (L519)** — *Ancistrus sp. (L519; Rio Iténez form)* · Plecos & suckermouth catfish · Freshwater · `ancistrus-sp-l519`
 - **Honeycomb Pleco (L037 / L161)** — *Hypostomus faveolus* · Plecos & suckermouth catfish · Freshwater · `pleco-l037`
@@ -1170,7 +1170,7 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Xingu Ancistrini (LDA39)** — *Ancistrini sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda39`
 - **Xingu Ancistrini Pleco (L252)** — *Ancistrini sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l252`
 - **Xingu Hypostomus (LDA37)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda37`
-- **Xingu Lipbrooder (L010)** — *Loricaria birindellii* · Plecos & suckermouth catfish · Freshwater · `pleco-l010`
+- **Xingu Lipbrooder (L010)** — *Loricaria birindellii* · Whiptails & twig catfish · Freshwater · `pleco-l010`
 - **Xingu Sailfin Pleco (L083)** — *Pterygoplichthys xinguensis* · Plecos & suckermouth catfish · Freshwater · `pleco-l083`
 - **Xingu Sailfin Pleco (L313)** — *Pterygoplichthys cf. joselimaianus* · Plecos & suckermouth catfish · Freshwater · `pleco-l313`
 - **Xingu Spectracanthicus (L417)** — *Spectracanthicus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l417`
