@@ -1041,9 +1041,14 @@ test('Pleco duplicate identity audit: confirmed aliases resolve to one canonical
   assert.ok(!entries.some(entry => ['pleco-l181', 'pleco-l249'].includes(entry.id)));
   assert.ok(catalogue.includes("'pleco-l071': ['Peppermint Bristlenose', 'Dotted Bristlenose', 'White-spotted Bristlenose', 'L071', 'L181', 'L249']"));
   assert.ok(entries.some(entry => entry.id === 'pleco-l088' && entry.name === 'Black Rio Negro Ancistrus (L088)'));
-  assert.ok(entries.some(entry => entry.id === 'pleco-l089' && entry.name === 'Purus Bristlenose (L089)'));
+  assert.ok(entries.some(entry => entry.id === 'pleco-l089' && entry.name === 'Honeycomb-patterned Ancistrus (L089)'));
+  assert.ok(entries.some(entry => entry.id === 'pleco-lda93' && entry.name === 'Purus Bristlenose (LDA93)'));
+  assert.ok(entries.some(entry => entry.id === 'pleco-lda50' && entry.name === 'Unplaced Hypostominae (LDA50)'));
   assert.ok(entries.some(entry => entry.id === 'pleco-l100' && entry.name === 'Powder-spot Bristlenose (L100)'));
   assert.ok(catalogue.includes("'pleco-l100': ['Powder-spot Bristlenose', 'Powder spot bristlenose', 'L100', 'LDA075', 'LDA 75']"), 'LDA075 must resolve to the single L100 record');
+  assert.ok(catalogue.includes("'pleco-lda93': ['Purus Bristlenose', 'Purus Bristlenose Catfish', 'Purus Ancistrus', 'LDA93', 'LDA093']"), 'Purus Bristlenose must resolve to LDA93, not L089');
+  assert.ok(!catalogue.includes("'pleco-l089': ['Purus Bristlenose'"), 'L089 must not retain the LDA93 Purus Bristlenose alias');
+  assert.ok(!register.includes('Mazaruni Unplaced Hypostominae (LDA50)'), 'LDA50 must not retain an unsupported Mazaruni locality');
   assert.ok(entries.some(entry => entry.id === 'pleco-l159' && entry.scientificName === 'Ancistrus luzia'));
   assert.ok(entries.some(entry => entry.id === 'pleco-l166' && entry.scientificName === 'Hypostomus carinatus'));
   assert.ok(entries.some(entry => entry.id === 'pleco-l186' && entry.scientificName === 'Pseudacanthicus major'));
@@ -1863,7 +1868,7 @@ test('Every pleco public common name retains its primary L-number or LDA-number'
     'Jauperi Stream Pleco (L491)',
     'Villavicencio III Rubbernose Pleco (L446)',
     'Rio Meta Rubbernose Pleco (L447)',
-    'Mazaruni Unplaced Hypostominae (LDA50)',
+    'Unplaced Hypostominae (LDA50)',
   ];
   for (const name of requiredNames) assert.ok(plecos.some(entry => entry.name === name), 'Missing corrected pleco title: ' + name);
   assert.equal(new Set(plecos.map(entry => entry.name)).size, plecos.length, 'Pleco public common names must be unique');
