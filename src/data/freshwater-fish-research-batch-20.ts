@@ -84,23 +84,23 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_20: Record<string, FishResearchProfi
     "id": "sewellia-lineolata",
     "status": "research-incomplete",
     "reviewedOn": "2027-01-01",
-    "identification": "Hillstream Loach — Sewellia lineolata (Valenciennes, 1846).",
-    "adultSizeAndFootprint": "5–6.5 cm; TFA suggests 20 gallons minimum, 29 gallons preferred for a group of five or more.",
-    "originAndHabitat": "Fast, clear, oxygen-rich streams of central Vietnam and nearby parts of the Annamite range; clings to rocks in riffles and rapids.",
-    "waterAndStability": "Freshwater. TFA gives 20–24°C, pH 6.5–7.5, GH 4–12 dGH and KH 2–8 dKH. Keep cool and highly oxygenated; prolonged warm water is unsuitable.",
-    "flowOxygenSubstrate": "River-style aquarium with strong directional flow, high dissolved oxygen, smooth rounded stones and mature biofilm growth. Use strong filtration and a secure lid.",
-    "socialBehaviour": "Peaceful; keep three or more, preferably five or more. Males may spar briefly over grazing patches; provide multiple rocks and feeding zones.",
-    "dietAndHealth": "Biofilm and soft algae are important natural foods. Supplement with algae wafers, soft gel foods, blanched zucchini/spinach and small frozen foods such as Daphnia or bloodworm. Feed 1–2 times daily; do not rely on tank algae alone.",
-    "lifespanGrowthSourcing": "TFA reports typical captive lifespan for each species; verify with additional specialist sources before treating it as a maximum.",
-    "breeding": "Egg deposition may occur in mature stream-style aquaria, but reliable routine fry-rearing details need specialist confirmation.",
+    "identification": "Hillstream Loach (Tiger Hillstream Loach) — Sewellia lineolata (Valenciennes, 1846). Family: Gastromyzontidae. Freshwater.",
+    "adultSizeAndFootprint": "Usually about 5–6.5 cm; provide a long aquarium of roughly 75–80 cm or more. A 76–80 L aquarium is a practical starting point for a properly structured group; larger is preferable where flow and grazing area are limited.",
+    "originAndHabitat": "Central Vietnam, including fast-flowing, clear, rocky streams and riffles. It clings to stones and grazes benthic algae and the microorganisms living within the periphyton.",
+    "waterAndStability": "Freshwater. Aim for 20–24°C, pH 6.0–7.5 (6.5–7.5 is a useful target), and approximately 1–12 dGH. Keep water clean, stable and highly oxygenated. Do not treat 25°C as an absolute instant-fatal threshold, but avoid prolonged warm conditions, especially where oxygenation and flow are inadequate.",
+    "flowOxygenSubstrate": "Specialist river-style aquarium with strong, directional current and high dissolved oxygen. Use powerful filtration and/or a suitably positioned powerhead, while retaining calmer resting pockets. Provide smooth, stable cobbles and flat stones over sand or fine gravel, multiple grazing surfaces, and a mature biofilm supply. Bright lighting can encourage natural periphyton, but avoid assuming that deliberately growing thick nuisance algae is necessary. Secure the hardscape and use a tight-fitting lid; this species can climb glass and jump.",
+    "socialBehaviour": "Peaceful toward dissimilar fish but locally territorial around prime grazing surfaces. Keep a group of at least 5–6 where tank footprint and grazing area allow. Males may spar in belly-to-belly or pushing displays; provide several separate grazing stones to reduce monopolisation.",
+    "dietAndHealth": "Omnivorous benthic grazer. Its natural food includes benthic algae and associated microorganisms, with small aquatic invertebrates taken opportunistically. A mature biofilm supply is important, but do not rely on algae alone: supplement with suitable sinking algae/spirulina foods, soft gel foods, blanched vegetables and appropriately sized frozen or live foods such as Daphnia, Artemia nauplii and bloodworm. Offer small portions 1–2 times daily as a starting routine, observe actual intake, and remove uneaten food. Newly established or sterile aquaria can leave the fish without adequate grazing; monitor body condition closely.",
+    "lifespanGrowthSourcing": "TFA reports 5–8 years, with up to 10 years possible. Treat 10 years as an upper reported possibility rather than a guaranteed lifespan; dependable species-specific maximum-age data remain limited.",
+    "breeding": "Can breed in mature aquaria. Courtship includes male fluttering displays, chasing and circling; spawning releases eggs and milt into the current. Rounded gravel or cobble crevices provide shelter for developing eggs and fry, and mature substrate supports the microfauna young fish feed on. The precise incubation period, routine clutch size and fixed fry-development timetable are not sufficiently established for a general care profile. Fry initially have a less flattened body and shorter paired fins, and need very small foods such as infusoria before progressing to Artemia nauplii and microworms.",
     "communitySuitability": {
       "verdict": "Conditional",
-      "reason": "Suitable only in a cool, mature, high-flow, high-oxygen aquarium; not appropriate for warm still-water community tanks."
+      "reason": "Only suitable with peaceful species that tolerate cool, clean, highly oxygenated flowing water. Potential companions include White Cloud Mountain Minnows, suitable Danio species and stream-adapted Stiphodon gobies, provided their exact temperature and flow needs match. Avoid warm-water, slow-flow community fish and species that cannot cope with strong current. Watch competition from other bottom-dwelling grazers."
     },
     "southAfricaLegal": "",
     "sources": [
       {
-        "label": "TFA Hillstream Loach",
+        "label": "Tropical Fish & Aquariums — Hillstream Loach",
         "url": "https://tropicalfishandaquariums.com/loaches/hillstream-loach/"
       },
       {
@@ -110,18 +110,51 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_20: Record<string, FishResearchProfi
       {
         "label": "Seriously Fish — Sewellia lineolata",
         "url": "https://www.seriouslyfish.com/species/sewellia-lineolata/"
+      },
+      {
+        "label": "AquaInfo — Sewellia lineolata",
+        "url": "https://aquainfo.nl/en/article/sewellia-lineolata/"
       }
     ],
     "appliedResearchNotes": [
       {
-        "section": "Tropical Fish & Aquariums — Loach group comparison",
+        "section": "Identity, anatomy and sexing",
         "notes": [
-          "TFA's 20–24°C, pH 6.5–7.5 and GH 4–12 dGH are a useful cross-check; high flow and oxygen are essential, not optional.",
-          "Biofilm is a major food source; retain grazing stones and supplement with prepared algae/plant foods."
+          "Current specialist references place Sewellia in Gastromyzontidae; older aquarium literature often grouped these fishes under Balitoridae. Retain Gastromyzontidae as the current family placement.",
+          "The attachment structure is formed by the flattened body and specialised paired fins, including a pelvic valve; describe it as a fin-supported suction surface. Do not repeat the unsupported claim that the whole belly pumps water out through specialised rear valves.",
+          "Mature males are slimmer with a squarer snout and more angular pectoral-fin outline; soft raised tubercles form rows on the anterior pectoral-fin rays and may also occur on the head. Females are broader, with a more continuous rounded snout-to-pectoral outline. These traits are most useful in mature fish viewed from above."
+        ]
+      },
+      {
+        "section": "Water, current and feeding cross-check",
+        "notes": [
+          "TFA supports 20–24°C, pH 6.5–7.5, GH 4–12 dGH, 76 L minimum and a group of 3+ (best 5+). Seriously Fish independently gives 20–24°C, pH 6.0–7.5, GH 1–10 dGH and calls for very strong current; its recommended group is 6+.",
+          "Do not hard-code 10–15 tank turnovers per hour as a universal rule: specialist recommendations differ, and actual current distribution, oxygenation and fish behaviour matter more than a single turnover number.",
+          "Biofilm and benthic algae are important, but the species also consumes associated microorganisms and opportunistic invertebrates. It is not a strict vegetarian algae-cleaner."
+        ]
+      },
+      {
+        "section": "Breeding evidence",
+        "notes": [
+          "Seriously Fish describes courtship and eggs released into the water flow, with rounded gravel crevices providing refuge and food-bearing microhabitat for fry.",
+          "Do not publish a fixed 20–50 egg clutch, 4–6 day incubation, or a precise 4–6 week suction-disc development schedule: the consulted specialist source says incubation is undocumented and does not substantiate those figures.",
+          "AquaInfo reports newer experimental reproductive observations, including eggs adhering to stones under some conditions; aquarium accounts therefore do not justify presenting one exact egg-placement mechanism as universal."
+        ]
+      },
+      {
+        "section": "Aquarium setup and companions",
+        "notes": [
+          "A long footprint around 75–80 cm or more and multiple grazing surfaces are more meaningful than volume alone. A mature, oxygen-rich river-style tank is essential.",
+          "Anubias, Java fern, Bolbitis and Bucephalandra can be attached to stable hardscape if desired; plants are optional and should not obstruct the current or replace open grazing surfaces.",
+          "Use compatible cool-water, current-tolerant companions only. White Cloud Mountain Minnows and selected Danio or Stiphodon species are examples to assess individually, not automatic compatibility guarantees."
         ]
       }
     ],
-    "unresolved": []
+    "unresolved": [
+      "Species-specific maximum lifespan beyond the reported 5–8 years and occasional 10-year upper report.",
+      "Reliable quantified clutch-size and incubation data under ordinary aquarium conditions.",
+      "Exact turnover rate and dissolved-oxygen target for home aquaria; avoid presenting a universal numerical mandate."
+    ]
   },
   "yaoshania-pachychilus": {
     "id": "yaoshania-pachychilus",
