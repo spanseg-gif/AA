@@ -752,6 +752,20 @@ const registeredFishAliasOverrides: Record<string, string[]> = {
   'pleco-l406': ['Hystrix Cactus Pleco', 'L406'],
 };
 
+// Secondary habitat compatibility is retained on sourceRecord for profile notes only;
+// the published catalogue waterTypes array remains strictly single-category.
+const REGISTERED_FISH_BRACKISH_COMPATIBILITY = new Set([
+  'atherinosoma-microstoma',
+  'pseudomugil-signifer',
+  'leiopotherapon-unicolor',
+  'pseudaphritis-urvillii',
+  'percalates-novemaculeatus',
+  'notesthes-robusta',
+  'philypnodon-grandiceps',
+  'dermogenys-pusilla',
+  'jordanella-floridae',
+]);
+
 const registeredFishRecords: CanonicalCatalogueRecord[] = fishRegisterEntries.map(entry => {
   const existing = existingFishRecordById.get(entry.id);
   const waterTypeAssignmentPending = entry.waterTypes.length === 0 || REGISTERED_FISH_WATER_TYPE_PENDING.has(entry.id);
@@ -812,6 +826,12 @@ const registeredFishRecords: CanonicalCatalogueRecord[] = fishRegisterEntries.ma
     category: 'Fish',
     group: typeof source.group === 'string' ? source.group : placement.parentSubcategory || entry.subcategory,
     subcategory: placement.subcategory,
+    // Preserve researched secondary habitat compatibility for profile notes without
+    // exposing it as another browse category.
+    waterTypes: [...new Set([
+      ...(Array.isArray(source.waterTypes) ? source.waterTypes as string[] : assignedWaterTypes),
+      ...(REGISTERED_FISH_BRACKISH_COMPATIBILITY.has(entry.id) ? ['Brackish'] : []),
+    ])],
     primaryWaterType,
     summary: '',
     caution: '',
