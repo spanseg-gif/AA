@@ -409,6 +409,42 @@ jobs:
             if (!(await unidentifiedWaterType.innerText()).includes('Water type to confirm')) throw new Error('Unidentified Bumblebee Goby must remain water-type pending.');
             console.log('PASS: Genus-level Bumblebee Goby remains searchable and explicitly water-type pending.');
 
+            // Mixed-water primary-home batch: confirm the published global-search label agrees with the species-specific water assignment.
+            const mixedWaterPrimaryChecks = [
+              { query: 'Monodactylus argenteus', water: 'Marine' },
+              { query: 'Monodactylus sebae', water: 'Marine' },
+              { query: 'Scatophagus argus', water: 'Marine' },
+              { query: 'Dichotomyctere nigroviridis', water: 'Freshwater' },
+              { query: 'Dichotomyctere ocellatus', water: 'Freshwater' },
+              { query: 'Gobioides broussonnetii', water: 'Brackish' },
+              { query: 'Terapon jarbua', water: 'Marine' },
+              { query: 'Toxotes jaculatrix', water: 'Brackish' },
+              { query: 'Toxotes chatareus', water: 'Freshwater' },
+              { query: 'Lutjanus argentimaculatus', water: 'Marine' },
+              { query: 'Megalops atlanticus', water: 'Marine' },
+              { query: 'Ariopsis seemanni', pending: true },
+              { query: 'Plotosus canius', pending: true },
+              { query: 'Bostrychus sinensis', pending: true },
+              { query: 'Scatophagus tetracanthus', pending: true },
+            ];
+            await page.goto('https://spanseg-gif.github.io/AA/', { waitUntil: 'domcontentloaded', timeout: 60000 });
+            await page.locator('.topbar-search').click();
+            const mixedWaterSearch = page.locator('.search-box input[placeholder^="Search all fish"]').last();
+            for (const check of mixedWaterPrimaryChecks) {
+              await mixedWaterSearch.fill(check.query);
+              const row = page.locator('.organism-list-row').filter({ hasText: check.query }).first();
+              await row.waitFor({ state: 'visible', timeout: 20000 });
+              if (check.pending) {
+                const pendingTag = row.locator('.water-type-pending');
+                await pendingTag.waitFor({ state: 'visible', timeout: 10000 });
+                if (!(await pendingTag.innerText()).includes('Water type to confirm')) throw new Error('Unresolved mixed-water fish must remain pending: ' + check.query);
+              } else {
+                const rowText = await row.innerText();
+                if (!rowText.includes('Browse under ' + check.water)) throw new Error('Wrong primary water home for ' + check.query + ': expected ' + check.water + '; got ' + rowText);
+              }
+              console.log('PASS: Mixed-water primary assignment verified for ' + check.query + '.');
+            }
+
             // Marine coral batch 107: verify all four researched species render in the correct Soft/LPS/SPS groups.
             const coralDirectoryChecks = [
               { group: 'Soft corals', name: 'Flexible Leather Coral', scientificName: 'Sinularia flexibilis' },
