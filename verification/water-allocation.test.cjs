@@ -640,3 +640,36 @@ test('Freshwater-capable mixed-water species retain Freshwater as their primary 
     assert.ok(register.includes('`' + id + '`'), id + ' must exist in the canonical fish register');
   }
 });
+
+
+test('Previously researched mixed-water fish from water-type batches 01 and 02 have explicit freshwater homes', () => {
+  for (const id of ['giuris-margaritacea', 'cyprinus-carpio']) {
+    assert.match(catalogue, new RegExp("'" + id + "': 'Freshwater'"), id + ' must retain its previously researched Freshwater primary home');
+    assert.ok(register.includes('`' + id + '`'), id + ' must exist in the canonical fish register');
+  }
+});
+
+test('Mixed-water fish batch 06 has species-specific primary homes or explicit pending status', () => {
+  const primary = {
+    'polynemus-multifilis': 'Freshwater',
+    'eleotris-fusca': 'Freshwater',
+    'neovespicula-depressifrons': 'Brackish',
+    'butis-koilomatodon': 'Brackish',
+    'ambassis-gymnocephalus': 'Brackish',
+    'ambassis-nalua': 'Brackish',
+    'ambassis-macracanthus': 'Brackish',
+    'ambassis-ambassis': 'Brackish',
+    'lucania-parva': 'Brackish',
+    'trinectes-maculatus': 'Marine',
+    'cyprinodon-variegatus': 'Freshwater',
+  };
+  const pending = ['ambassis-natalensis', 'gilchristella-aestuaria', 'atherina-breviceps', 'fundulus-heteroclitus'];
+  for (const [id, waterType] of Object.entries(primary)) {
+    assert.match(catalogue, new RegExp("'" + id + "': '" + waterType + "'"), id + ' must have the reviewed primary water type');
+    assert.ok(register.includes('`' + id + '`'), id + ' must exist in the canonical fish register');
+  }
+  for (const id of pending) {
+    assert.match(catalogue, new RegExp("REGISTERED_FISH_WATER_TYPE_PENDING = new Set\\([\\s\\S]*?'" + id + "'"), id + ' must remain pending without a reliable captive salinity target');
+    assert.ok(register.includes('`' + id + '`'), id + ' must exist in the canonical fish register');
+  }
+});
