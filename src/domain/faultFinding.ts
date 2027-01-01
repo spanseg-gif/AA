@@ -235,6 +235,15 @@ export function generateFaultPlan(investigation: FaultInvestigation): Omit<Fault
     ));
   }
 
+  if (hasValidatedPositiveReading(investigation, 'ammonia') || hasValidatedPositiveReading(investigation, 'nitrite')) {
+    actions.push(action(
+      actions.length + 1,
+      'Respond to a confirmed ammonia or nitrite reading',
+      'Repeat the test to confirm the result and check the kit instructions, units and expiry. If the result is confirmed above zero in a stocked aquarium, make a partial water change using properly conditioned replacement water matched to the aquarium temperature. For marine or brackish systems, prepare replacement water to the correct salinity as well. Retest after the change, check filter flow and preserve established biological filter media; do not deep-clean or replace all media.',
+      'Ammonia and nitrite are harmful to aquatic animals. A partial, correctly prepared water change can reduce exposure while the cause is investigated. The amount and follow-up depend on the actual system and inhabitants.',
+    ));
+  }
+
   const nextPriority = () => actions.length + 1;
   actions.push(action(
     nextPriority(),
