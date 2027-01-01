@@ -41,6 +41,7 @@ import { FRESHWATER_SHRIMP_RESEARCH_CANDIDATES_101 } from './freshwater-shrimp-r
 import { FRESHWATER_MOLLUSC_RESEARCH_CANDIDATES_104 } from './freshwater-mollusc-research-candidates-104';
 import { FRESHWATER_MOLLUSC_RESEARCH_CANDIDATES_107 } from './freshwater-mollusc-research-candidates-107';
 import { FRESHWATER_FISH_RESEARCH_BATCH_33 } from './freshwater-fish-research-batch-33';
+import { FRESHWATER_FISH_RESEARCH_BATCH_35 } from './freshwater-fish-research-batch-35';
 
 // Batch 15 enriches existing rows; Batches 17 and 18 add new canonical fish profiles.
 // Marine fish Batches 01 and 02 add 30 research-incomplete profiles; legal holds remain active.
@@ -60,6 +61,7 @@ Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_07, FRESHWA
 Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_09);
 Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_12, FRESHWATER_FISH_RESEARCH_BATCH_13, FRESHWATER_FISH_RESEARCH_BATCH_14);
 Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_33);
+Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_35);
 
 export { WATER_TYPE_CATEGORIES, WATER_TYPES, WATER_TYPE_LABELS, CHEMISTRY_DIRECTORY };
 export type { WaterType } from '../domain/taxonomy';
@@ -795,6 +797,21 @@ const registeredFishAliasOverrides: Record<string, string[]> = {
   'pleco-l394': ['Madre de Dios Hypostominae', 'Cochliodon sp. L394', 'Hypostomus sp. L394', 'L394'],
   'pleco-l401': ['Hypancistrus Pleco (L401)', 'Yellow Zebra', 'L401'],
   'pleco-l406': ['Hystrix Cactus Pleco', 'L406'],
+  'trichopsis-pumila': ["Pygmy Gourami","Sparkling Gourami","Dwarf Croaking Gourami"],
+  'trichogaster-chuna': ["Honey Gourami","Red Robin Gourami"],
+  'trichogaster-lalius': ["Dwarf Gourami","Neon Dwarf Gourami","Powder Blue Gourami","Fire Gourami","Rainbow Dwarf Gourami"],
+  'trichogaster-labiosa': ["Thick-lipped Gourami","Sunset Gourami"],
+  'trichogaster-fasciata': ["Banded Gourami"],
+  'trichopodus-leerii': ["Pearl Gourami"],
+  'trichopodus-trichopterus': ["Three-spot Gourami","Blue Gourami","Gold Gourami","Opaline Gourami","Platinum Gourami","Lavender Gourami"],
+  'trichopodus-pectoralis': ["Snakeskin Gourami"],
+  'trichopodus-microlepis': ["Moonlight Gourami","Silver Gourami"],
+  'helostoma-temminckii': ["Kissing Gourami"],
+  'macropodus-opercularis': ["Paradise Fish","Blue Paradise Fish"],
+  'sphaerichthys-osphromenoides': ["Chocolate Gourami"],
+  'trichopsis-vittata': ["Croaking Gourami"],
+  'anabas-testudineus': ["Climbing Perch","Asian Climbing Perch","Climbing Gourami"],
+  'osphronemus-goramy': ["Giant Gourami"],
 };
 
 // Secondary habitat compatibility is retained on sourceRecord for profile notes only;
