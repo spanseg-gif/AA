@@ -32,7 +32,7 @@ export type CatalogueResearchCandidate = {
   summary?: string;
   caution?: string;
   sourceUrl?: string;
-  batch?: 1 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60 | 61 | 62 | 63 | 64 | 65 | 66 | 67 | 68 | 69 | 70 | 71 | 72 | 73 | 74 | 75 | 76 | 77 | 78 | 79 | 80 | 81 | 83 | 84 | 86 | 87 | 88 | 89 | 90 | 91 | 92 | 93 | 94 | 95 | 96 | 97 | 98 | 99 | 100 | 101 | 102 | 103 | 104 | 105 | 106 | 107;
+  batch?: 1 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60 | 61 | 62 | 63 | 64 | 65 | 66 | 67 | 68 | 69 | 70 | 71 | 72 | 73 | 74 | 75 | 76 | 77 | 78 | 79 | 80 | 81 | 83 | 84 | 86 | 87 | 88 | 89 | 90 | 91 | 92 | 93 | 94 | 95 | 96 | 97 | 98 | 99 | 100 | 101 | 102 | 103 | 104 | 105 | 106 | 107 | 108 | 109 | 110 | 111;
   aliases?: string[];
   references?: string[];
   researchNotes?: string[];
@@ -5560,6 +5560,38 @@ const MARINE_ANEMONE_RESEARCH_CANDIDATES_106 = ([
   },
 
 
+
+  {
+    id: 'macrobrachium-lanchesteri',
+    commonName: 'Whisker Shrimp',
+    scientificName: 'Macrobrachium lanchesteri (De Man, 1911)',
+    category: 'Crustaceans',
+    subcategory: 'Whisker shrimp',
+    waterTypes: ['Freshwater'],
+    aliases: ['Lanchester’s Glass Shrimp', 'Asian Glass Shrimp', 'Riceland Prawn'],
+    summary: 'A Southeast Asian freshwater palaemonid prawn with a translucent body and elongated second pair of legs. It is an omnivore and opportunistic hunter, not a harmless dwarf-shrimp cleaner.',
+    caution: 'Research candidate, not a stocking approval. The trade names ghost shrimp, glass shrimp and whisker shrimp are used for multiple palaemonid species. Assign this profile only to traceably identified Macrobrachium lanchesteri. It may prey on small shrimp and fish; use a species-focused setup unless tankmates are demonstrably unsuitable as prey.',
+    sourceUrl: 'https://tropicalfishandaquariums.com/shrimp/whisker-shrimp/',
+    batch: 111,
+    reviewedOn: '2027-01-02',
+    status: 'Research candidate — not verified for stocking advice',
+    references: [
+      'https://tropicalfishandaquariums.com/shrimp/',
+      'https://tropicalfishandaquariums.com/shrimp/whisker-shrimp/',
+      'https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=82204',
+      'https://www.garnelio.de/en/blogs/blog/macrobrachium-grossarmgarnelen-haltung-im-aquarium',
+      'https://www.theshrimpfarm.com/blog/index.php/whisker-shrimp-care'
+    ],
+    researchNotes: [
+      'NCBI Taxonomy recognises Macrobrachium lanchesteri as the current species name; Palaemon lanchesteri is the basionym. Do not treat these combinations as separate species.',
+      'TF&A identifies its Whisker Shrimp care sheet as Macrobrachium lanchesteri. This provides a species-level candidate, unlike generic ghost shrimp or glass shrimp labels.',
+      'TF&A lists approximately 4–5 cm, 22–28°C and pH 6.5–7.8, with a 10 US gallon editorial estimate. Garnelio reports specimens can reach around 10 cm, while other specialist aquarium sources give values up to 8 cm. Retain the size discrepancy and do not publish a final adult maximum or universal tank minimum yet.',
+      'Garnelio describes it as an omnivore that may take dwarf shrimp, with freshwater reproduction and developed larvae. Other aquarium sources differ in the extent of predation and the exact larval requirements; do not promise a simple breeding schedule.',
+      'TF&A classifies it as a hunter of small fish, fry and dwarf shrimp and recommends caution with small or slow tankmates. A species-only setup is the conservative default while species-specific compatibility is unresolved.',
+      'Feed a varied omnivorous diet including suitable sinking foods and meaty items; do not treat it as an algae-only grazer. Monitor feeding competition and remove uneaten food.',
+      'The profile must not be applied to unidentified shop stock merely labelled ghost, glass or whisker shrimp; require a traceable species identification before selecting this entry.'
+    ]
+  },
 ] as (CatalogueResearchCandidate | undefined)[]).filter((candidate): candidate is CatalogueResearchCandidate => candidate !== undefined);
 
 
@@ -5762,6 +5794,10 @@ const TFA_INVERTEBRATE_CROSSCHECKS: Record<string, { url: string; notes: string[
   ]},
   'linckia-laevigata': { url: 'https://tropicalfishandaquariums.com/saltwater/', notes: [
     "TF&A notes Blue Linckia Starfish is highly sensitive to acclimation and often starves in home aquariums. Only consider a healthy specimen in a mature reef with abundant live rock and stable salinity."
+  ]}
+  'macrobrachium-lanchesteri': { url: 'https://tropicalfishandaquariums.com/shrimp/', notes: [
+    'TF&A identifies Whisker Shrimp as Macrobrachium lanchesteri and warns that it catches small fish, fry and dwarf shrimp. Keep this separate from peaceful dwarf shrimp and do not apply generic ghost-shrimp advice to it.',
+    'TF&A gives 22–28°C and pH 6.5–7.8; retain these as one source range pending independent species-specific consensus. Adult-size reports conflict, so do not publish a single definitive maximum from the comparison alone.'
   ]}
 };
 export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = (CATALOGUE_RESEARCH_CANDIDATES_BASE.map<CatalogueResearchCandidate>(candidate => ({
