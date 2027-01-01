@@ -38,39 +38,27 @@ const entries = [...section.matchAll(pattern)].map(match => ({
   waterTypes: match[4] === 'Water type to confirm' ? [] : match[4].split(', '),
 }));
 
-test('all 923 canonical fish have one unique ID and a recorded water allocation', () => {
+test('all 923 canonical fish have one unique ID and exactly one water-type allocation', () => {
   assert.equal(entries.length, 923);
   assert.equal(new Set(entries.map(entry => entry.id)).size, 923);
-  assert.equal(entries.filter(entry => entry.waterTypes.length === 0).length, 0);
-  assert.equal(entries.filter(entry => entry.water === 'Water type to confirm').length, 0);
-  assert.match(catalogue, /waterTypes: entry\.waterTypes/);
-  assert.match(catalogue, /waterTypeAssignmentPending = entry\.waterTypes\.length === 0 \|\| REGISTERED_FISH_WATER_TYPE_PENDING\.has\(entry\.id\)/);
+  assert.equal(entries.filter(entry => entry.waterTypes.length !== 1).length, 0);
+  assert.match(catalogue, /waterTypes: assignedWaterTypes/);
+  assert.match(catalogue, /function selectExclusiveWaterType/);
+  assert.match(catalogue, /return \{ \.\.\.record, waterTypes, primaryWaterType: waterType, sourceRecord \}/);
 });
 
-test('current overlapping water-type totals reconcile to the 923-fish inventory', () => {
-  const count = type => entries.filter(entry => entry.waterTypes.includes(type)).length;
-  assert.equal(count('Freshwater'), 852);
-  assert.equal(count('Brackish'), 127);
-  assert.equal(count('Marine'), 103);
-  const memberships = entries.reduce((sum, entry) => sum + entry.waterTypes.length, 0);
-  assert.equal(memberships, 1082);
-  assert.ok(memberships > entries.length, 'Overlapping habitat assignments must not be summed as unique fish');
+test('exclusive water-type totals reconcile to the 923-fish inventory', () => {
+  const count = type => entries.filter(entry => entry.water === type).length;
+  assert.equal(count('Freshwater'), 842);
+  assert.equal(count('Brackish'), 45);
+  assert.equal(count('Marine'), 36);
+  assert.equal(count('Freshwater') + count('Brackish') + count('Marine'), 923);
 });
 
-test('allocation combinations include 29 marine-only fish after Marine Batch 02', () => {
-  const count = value => entries.filter(entry => entry.water === value).length;
-  assert.equal(count('Freshwater'), 767);
-  assert.equal(count('Brackish'), 9);
-  assert.equal(count('Marine'), 29);
-  assert.equal(count('Freshwater, Brackish'), 44);
-  assert.equal(count('Freshwater, Marine'), 0);
-  assert.equal(count('Brackish, Marine'), 33);
-  assert.equal(count('Freshwater, Brackish, Marine'), 41);
-  assert.equal(entries.filter(entry => entry.waterTypes.includes('Marine') && !entry.waterTypes.includes('Brackish')).length, 29);
+test('species with researched adult marine homes remain Marine-only', () => {
   const marineOnlyIds = ['blue-green-chromis','pterapogon-kauderni','sphaeramia-nematoptera','gramma-loreto','nemateleotris-magnifica','cryptocentrus-cinctus','zebrasoma-flavescens','paracanthurus-hepatus','salarias-fasciatus','ecsenius-bicolor','pseudocheilinus-hexataenia','siganus-vulpinus','centropyge-bispinosa','ptereleotris-zebra','synchiropus-splendidus','amphiprion-ocellaris','amphiprion-percula','amphiprion-frenatus','chrysiptera-cyanea','dascyllus-aruanus','chrysiptera-parasema','centropyge-loriculus','pomacanthus-imperator','chaetodon-lunula','pseudanthias-squamipinnis','neocirrhites-armatus','halichoeres-chrysus','canthigaster-valentini','zebrasoma-xanthurum'];
   for (const id of marineOnlyIds) assert.equal(entries.find(entry => entry.id === id)?.water, 'Marine', id + ' must remain marine-only');
 });
-
 
 test('Freshwater research batches 84, 87 and 88 are registered once as Freshwater candidates', () => {
   const ids = [
