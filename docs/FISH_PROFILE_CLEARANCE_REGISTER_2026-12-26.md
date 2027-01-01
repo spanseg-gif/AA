@@ -971,8 +971,8 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Nhamundá Peckoltia (L477)** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l477`
 - **Nhamundá Peckoltia (L478)** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l478`
 - **Night Sky Pleco** — *Spectracanthicus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l353`
-- **Portel Pineapple Pleco (L197)** — *Spectracanthicus cf. immaculatus* · Plecos & suckermouth catfish · Freshwater · `pleco-l197`
-- **Tapajós Pineapple Pleco (L269)** — *Spectracanthicus immaculatus* · Plecos & suckermouth catfish · Freshwater · `pleco-l269`
+- **Pineapple Pleco (L197)** — *Ancistrini sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l197`
+- **Pineapple Pleco (L269)** — *Spectracanthicus immaculatus* · Plecos & suckermouth catfish · Freshwater · `pleco-l269`
 - **Northeastern Parancistrus** — *Parancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda46`
 - **Nudiceps Bristlenose** — *Ancistrus nudiceps* · Plecos & suckermouth catfish · Freshwater · `pleco-l304`
 - **Oligancistrus Pleco** — *Oligancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l086`
