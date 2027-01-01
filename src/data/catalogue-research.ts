@@ -2771,6 +2771,42 @@ const CATALOGUE_RESEARCH_CANDIDATES_BASE: CatalogueResearchCandidate[] = ([
     researchNotes: ['Tangerine Tiger is a distinct commercial form, not automatically the same taxon as the dark-striped Tiger Shrimp.', 'Expert discussion citing the taxonomic authors assigns Tangerine Tiger to C. cantonensis; some aquarium retailers still use C. serrata, so the naming conflict must remain visible pending specimen/breeder confirmation.', 'Do not copy the C. mariae identity for this entry.'],
     reviewedOn: '2026-12-31', batch: 100, status: 'Research candidate — not verified for stocking advice'
   },
+
+  {
+    id: 'caridina-racoon-tiger',
+    commonName: 'Racoon Tiger Shrimp',
+    scientificName: 'Caridina sp. (trade identity unresolved)',
+    category: 'Crustaceans', subcategory: 'Caridina shrimp', waterTypes: ['Freshwater'],
+    aliases: ['Raccoon Tiger Shrimp', 'Racoon Tiger Caridina'],
+    summary: 'A freshwater Caridina trade shrimp sold under the name Racoon Tiger. The available South African seller page identifies it as a Caridina breed but does not provide a confirmed species name.',
+    caution: 'Do not assign this shrimp to Caridina mariae, C. serrata, C. cantonensis or the Tangerine Tiger group from the trade name alone. Species-level identification and a verified care range remain unresolved.',
+    sourceUrl: 'https://saturnshrimp.co.za/shop/livestock/freshwater-shrimp/caridina-shrimp/racoon-tiger/',
+    references: ['https://saturnshrimp.co.za/shop/livestock/freshwater-shrimp/caridina-shrimp/racoon-tiger/', 'https://saturnshrimp.co.za/product-category/livestock/freshwater-shrimp/caridina-shrimp/'],
+    researchNotes: [
+      'Saturn Shrimp describes Racoon Tiger as a breed of Caridina shrimp and gives seller-specific water advice, but does not identify an accepted species or provide diagnostic evidence.',
+      'The seller describes its stock as wild shrimp. This is a seller statement, not independently verified origin data; do not convert it into a claim about the species natural range.',
+      'Keep Racoon Tiger separate from Tangerine Tiger and the Caridina mariae Tiger Shrimp record until a reliable taxonomic or breeder-line source connects them.',
+      'No final species-level temperature, pH, GH, KH, tank-size, compatibility or breeding advice is approved for this trade name.'
+    ],
+    reviewedOn: '2027-01-01', batch: 107, status: 'Research candidate — identity unresolved; not verified for stocking advice'
+  },
+  {
+    id: 'caridina-orange-eye-devil',
+    commonName: 'Orange Eye Devil Shrimp',
+    scientificName: 'Caridina sp. (trade identity unresolved)',
+    category: 'Crustaceans', subcategory: 'Caridina shrimp', waterTypes: ['Freshwater'],
+    aliases: ['Orange Eye Orange Devil Shrimp', 'Orange Eye Red Devil Shrimp', 'Orange Eye Yellow Devil Shrimp'],
+    summary: 'A group of orange-eyed Caridina trade forms listed in South Africa under Orange Eye Devil colour names. The seller listings do not establish a confirmed species or genetic relationship among the colour forms.',
+    caution: 'Do not merge these names into Caridina mariae Tiger Shrimp, Bee Shrimp or another species-level profile without breeder provenance or diagnostic evidence. No complete care profile is approved for these trade names.',
+    sourceUrl: 'https://saturnshrimp.co.za/product-category/livestock/freshwater-shrimp/caridina-shrimp/',
+    references: ['https://saturnshrimp.co.za/product-category/livestock/freshwater-shrimp/caridina-shrimp/'],
+    researchNotes: [
+      'Saturn Shrimp lists Orange Eye Orange Devil, Orange Eye Red Devil and Orange Eye Yellow Devil as separate Caridina category products. The category listing alone does not identify species or prove that the three forms share one lineage.',
+      'Keep the three commercial names searchable under this unresolved trade-form candidate only; do not invent a species assignment or transfer another Caridina group’s care values.',
+      'Further work requires a product-level breeder statement, diagnostic photographs or taxonomic evidence linking each form to an accepted species.'
+    ],
+    reviewedOn: '2027-01-01', batch: 107, status: 'Research candidate — identity unresolved; not verified for stocking advice'
+  },
 ] as unknown as CatalogueResearchCandidate[]).filter(Boolean);
 
 // Supplier lookup Batch 14 (20 reviewed labels): 17 unflagged candidates added as batch 52; 3 flagged labels intentionally excluded.
