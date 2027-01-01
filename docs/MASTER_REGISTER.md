@@ -2433,3 +2433,15 @@ Batch 91 contains 15 unique Freshwater-only fish: Glowlight Danio, Three-spot Go
 - Kept Peacock Bass (*Cichla ocellaris*) out of the active home-aquarium catalogue because TF&A itself describes it as a public-aquarium/huge-custom-system fish. Did not create generic *Crenicichla* or *Geophagus* species records from genus-level guides.
 - Corrected TF&A's Severum taxonomic conflation: current sources recognise *Heros severus* and *H. efasciatus* as distinct; AA now keeps them separate. Flagged the common-name identity issue.
 - Full comparison and source disagreements: `research/catalogue/fish/TFA_SOUTH_AMERICAN_CICHLID_CROSSCHECK_2027-01-01.md`.
+
+
+## 2027-01-01 — Tropical Fish & Aquariums Central American cichlid comparison batch 10
+
+- Compared TF&A's Central American cichlid family guide and linked species/hybrid guides with AA's inventory and specialist sources.
+- Added 12 distinct species: Convict (*Amatitlania nigrofasciata*), Firemouth (*Thorichthys meeki*), Salvini (*Trichromis salvini*), Texas (*Herichthys cyanoguttatus*), Redhead (*Vieja melanurus*), Midas (*Amphilophus citrinellus*), Jaguar (*Parachromis managuensis*), Sajica (*Amatitlania sajica*), Dovii (*Parachromis dovii*), Green Guapote (*Mayaheros beani*), Umbee (*Kronoheros umbrifer*) and Cuban Cichlid (*Nandopsis tetracanthus*).
+- Added four separate hybrid trade-form research profiles: Flowerhorn, Blood Parrot, Blood Dragon and Macaw. They are explicitly not species and have no invented binomials.
+- Kept existing Rainbow Cichlid, Jack Dempsey and Nicaraguan Cichlid records; Electric Blue Jack Dempsey remains a line-bred *Rocio octofasciata* form.
+- Kept Midas separate from Red Devil, Green Guapote separate from Dovii, and Redhead's older *Vieja synspila* trade name as an alias.
+- Applied family-level findings to existing records, including pair aggression, substrate spawning, species-specific diets, large adult footprints, shrimp predation and hybrid identity cautions.
+- Cuban Cichlid and Green Guapote remain Freshwater-only catalogue assignments with brackish-compatible habitat notes; no overlapping water-type category was added.
+- Full comparison: `research/catalogue/fish/TFA_CENTRAL_AMERICAN_CICHLID_CROSSCHECK_2027-01-01.md`.
