@@ -4226,5 +4226,4 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATAL
     },
     reviewedOn: '2027-01-01',
     status: 'Researched profile — care guidance available'
-  }
   }) as CatalogueResearchCandidate[];
