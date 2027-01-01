@@ -38,6 +38,7 @@ import { FRESHWATER_FISH_RESEARCH_BATCH_30 } from './freshwater-fish-research-ba
 import { FRESHWATER_FISH_RESEARCH_BATCH_31 } from './freshwater-fish-research-batch-31';
 import { FRESHWATER_FISH_RESEARCH_BATCH_32 } from './freshwater-fish-research-batch-32';
 import { FRESHWATER_FISH_RESEARCH_BATCH_33 } from './freshwater-fish-research-batch-33';
+import { FRESHWATER_FISH_RESEARCH_BATCH_34 } from './freshwater-fish-research-batch-34';
 export type FishResearchProfile = {
   id: string;
   status: 'researched-draft' | 'research-incomplete';
@@ -12067,6 +12068,11 @@ applyTfaGroupCrossCheck([
   "Electric Blue Jack Dempsey is a line-bred colour form of Rocio octofasciata, not a separate species."
 ]);
 
+
+// Freshwater fish research batch 34 — eight TF&A Lake Tanganyika species added/researched 1 January 2027.
+for (const [id, draft] of Object.entries(FRESHWATER_FISH_RESEARCH_BATCH_34)) {
+  FISH_RESEARCH_PROFILES[id] = { ...createPendingFishResearchProfile(id), ...draft, id };
+}
 
 // TF&A Lake Tanganyika comparison: apply habitat and husbandry findings to
 // every relevant active profile, without overwriting species-specific values.
