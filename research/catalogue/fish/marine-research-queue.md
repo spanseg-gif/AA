@@ -310,3 +310,13 @@ Do not add a candidate first and check legal restrictions later. Each section re
 - Held 14 further candidates because available sources established taxonomy, distribution or intertidal grazing ecology but not reliable species-specific long-term aquarium care.
 - No image was attached because a suitable exact live-animal image with verified reuse terms was not cleared.
 - Full review: research/catalogue/invertebrates/marine-mollusc-batch-99.md.
+
+
+## Marine mollusc research batch 100 — South African abalone and limpets — 1 January 2027
+
+- Screened 15 species: five South African abalone (*Haliotis midae*, *H. parva*, *H. spadicea*, *H. queketti*, *H. speciosa*) and ten rocky-shore limpets/false limpets.
+- No new catalogue records were created. All 15 were held because evidence established taxonomy, habitat, diet or intertidal behaviour but did not establish species-specific long-term home-aquarium husbandry.
+- Key distinctions: *H. midae* can reach about 230 mm and is a cool-water kelp grazer; *H. parva* is much smaller (rarely above 45 mm); *H. spadicea* is associated with cooler temperate water and red algae. The limpets are intertidal or wave-exposed specialists, not automatically suitable as continuously submerged reef grazers.
+- Current accepted combinations were checked for Scutellastra and Cymbula species; historical Patella combinations are not separate entries.
+- No images attached; shell-only images were not treated as proof of live-animal identity or aquarium suitability.
+- Full review: research/catalogue/invertebrates/marine-mollusc-batch-100.md.
