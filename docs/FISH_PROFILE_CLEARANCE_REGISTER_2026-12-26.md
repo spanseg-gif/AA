@@ -809,7 +809,7 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Green Broad-lip Pleco (L044)** — *Paralithoxus planquettei* · Plecos & suckermouth catfish · Freshwater · `pleco-l044`
 - **Paru Flathead Pleco (L221 / L223)** — *Guyanancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l221`
 - **Green Flyer Pleco (L385 / L492)** — *Pseudolithoxus kinja* · Plecos & suckermouth catfish · Freshwater · `pleco-l385`
-- **Green Phantom Pleco** — *Hemiancistrus subviridis* · Plecos & suckermouth catfish · Freshwater · `pleco-l200-b`
+- **Hi-fin Green Phantom Pleco (L200b)** — *Hemiancistrus subviridis* · Plecos & suckermouth catfish · Freshwater · `pleco-l200-b`
 - **Green-spotted Plane Pleco (L328)** — *Pseudolithoxus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l328`
 - **Grey-spotted Hook Pleco (L171)** — *Hopliancistrus xikrin* · Plecos & suckermouth catfish · Freshwater · `pleco-l171`
 - **Guamá Angelicus Pleco (L028)** — *Hypancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l028`
@@ -820,7 +820,7 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Gurupi Cochliodon (L381)** — *Cochliodon sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l381`
 - **Gurupi Peckoltia (L382)** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l382`
 - **Harttia Surinamensis (L040)** — *Harttia surinamensis* · Plecos & suckermouth catfish · Freshwater · `pleco-l040`
-- **Hi-fin Green Phantom Pleco** — *Baryancistrus demantoides* · Plecos & suckermouth catfish · Freshwater · `pleco-l200-a`
+- **Green Phantom Pleco (L200a)** — *Baryancistrus demantoides* · Plecos & suckermouth catfish · Freshwater · `pleco-l200-a`
 - **Honeycomb Bristlenose Pleco (L519)** — *Ancistrus sp. (L519; Rio Iténez form)* · Plecos & suckermouth catfish · Freshwater · `ancistrus-sp-l519`
 - **Honeycomb Pleco (L037 / L161)** — *Hypostomus faveolus* · Plecos & suckermouth catfish · Freshwater · `pleco-l037`
 - **Hooked Pleco (L212)** — *Hopliancistrus tricornis* · Plecos & suckermouth catfish · Freshwater · `pleco-l212`
@@ -1002,7 +1002,7 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Paru Peckoltia (L494)** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l494`
 - **Paru Rubbernose Pleco (L415)** — *Chaetostoma sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l415`
 - **Patía Rubbernose Pleco (L408)** — *Chaetostoma sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l408`
-- **Pears' Rubbernose Pleco** — *Chaetostoma pearsei* · Plecos & suckermouth catfish · Freshwater · `pleco-l187-b`
+- **Pears' Rubbernose Pleco (L187b)** — *Chaetostoma pearsei* · Plecos & suckermouth catfish · Freshwater · `pleco-l187-b`
 - **Peckoltia Multispinis (L049)** — *Peckoltia multispinis* · Plecos & suckermouth catfish · Freshwater · `pleco-l049`
 - **Prince Tiger Pleco (L038)** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l038`
 - **Araguari Peckoltia (L055)** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l055`
@@ -1163,7 +1163,7 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Wavy Zebra Pleco (L173)** — *Hypancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l173`
 - **Weber's Pleco (L167)** — *Hypostomus weberi* · Plecos & suckermouth catfish · Freshwater · `pleco-l167`
 - **Werneke's Pleco (L243)** — *Peckoltia wernekei* · Plecos & suckermouth catfish · Freshwater · `pleco-l243`
-- **White-spot Rubbernose Pleco** — *Chaetostoma sp. 'rio zuata' (Orinoco)* · Plecos & suckermouth catfish · Freshwater · `pleco-l187-c`
+- **White-spot Rubbernose Pleco (L187c)** — *Chaetostoma sp. 'rio zuata' (Orinoco)* · Plecos & suckermouth catfish · Freshwater · `pleco-l187-c`
 - **Wolverine Pleco (L017)** — *Hopliancistrus wolverine* · Plecos & suckermouth catfish · Freshwater · `pleco-l017`
 - **Woodeating Lasiancistrus (L092)** — *Lasiancistrus tentaculatus* · Plecos & suckermouth catfish · Freshwater · `pleco-l092`
 - **Worm-line Dwarf Pleco (L121)** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l121`
