@@ -2349,3 +2349,14 @@ Batch 91 contains 15 unique Freshwater-only fish: Glowlight Danio, Three-spot Go
 - **L260:** added the current care-sheet findings to the existing research-pending profile: 8–10 cm, 20 US gallons for one fish, 29 gallons for a small group, cave-per-fish guidance and a meaty/invertebrate-led diet. The same site's older 2024 article gives 24–27°C, conflicting with its current 26–30°C sheet; temperature remains unresolved pending specialist corroboration.
 - Site care guides are supporting evidence, not authority. No tank-volume recommendation was copied without checking footprint, adult size, group size and species behaviour. No unsupported lifespan, sex ratio, breeding schedule or exact feeding ration was promoted to confirmed status.
 - Profile source commit: `2312cfb2446782de96dffe7b731ca1297231c716`. Deployment and regression verification pending.
+
+
+## 2027-01-01 — Tropical Fish & Aquariums barb comparison batch 02
+
+- Compared the TF&A barb-family guide and species sheets against the current AA fish inventory.
+- Added nine missing freshwater species: Arulius Barb (*Dawkinsia arulius*), Tambraparnie Barb (*D. tambraparniei*), Black Ruby Barb (*Pethia nigrofasciata*), Denison Barb (*Dawkinsia denisonii*), Gold Barb (*Barbodes semifasciolatus*), Silver Barb (*Barbonymus gonionotus*), Tinfoil Barb (*B. schwanenfeldii*), Snakeskin Barb (*Desmopuntius rhomboocellatus*) and Spanner Barb (*Striuntius lateristriga*).
+- Enriched the existing Checkered Barb and Rosy Barb research profiles with TF&A and specialist-source comparisons.
+- Applied TF&A's group-level feeding, shoaling, breeding, compatibility and setup findings to the 17 distinct barb species in the comparison already represented in AA.
+- Kept Green Tiger Barb as a colour form of the existing Tiger Barb entry. Kept true *Dawkinsia arulius* separate from *D. tambraparniei*, which is often traded under the same “Arulius Barb” name. Kept Denison and Spanner taxonomy aligned to the current specialist placements while retaining TF&A's alternative combinations as synonyms/references.
+- Used conservative adult aquarium footprints for the large Silver and Tinfoil Barbs; do not treat small juvenile trade sizes or volume-only estimates as adequate adult guidance.
+- Full comparison notes: `research/catalogue/fish/TFA_BARBS_CROSSCHECK_2027-01-01.md`.
