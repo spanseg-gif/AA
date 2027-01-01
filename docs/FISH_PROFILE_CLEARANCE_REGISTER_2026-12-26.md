@@ -1361,7 +1361,7 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Yellowtail damselfish** — *Chrysiptera parasema* · Damselfish · Marine · `chrysiptera-parasema`
 - **Flame angelfish** — *Centropyge loriculus* · Reef fish · Marine · `centropyge-loriculus`
 - **Emperor angelfish** — *Pomacanthus imperator* · Reef fish · Marine · `pomacanthus-imperator`
-- **Copperband butterflyfish** — *Chelmon rostratus* · Reef fish · Brackish · `chelmon-rostratus`
+- **Copperband butterflyfish** — *Chelmon rostratus* · Reef fish · Marine · `chelmon-rostratus`
 - **Raccoon butterflyfish** — *Chaetodon lunula* · Reef fish · Marine · `chaetodon-lunula`
 - **Sea goldie** — *Pseudanthias squamipinnis* · Other marine fish · Marine · `pseudanthias-squamipinnis`
 - **Flame hawkfish** — *Neocirrhites armatus* · Reef fish · Marine · `neocirrhites-armatus`
