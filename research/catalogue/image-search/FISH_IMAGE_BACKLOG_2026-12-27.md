@@ -160,8 +160,7 @@ A record with a URL is not automatically visually verified, identity-confirmed o
 - [ ] **Clown Pleco (L104 / L162 / LDA22)** — `pleco-l104` — Panaqolus maccus
 - [ ] **Coal Pleco** — `pleco-l350` — Peckoltia pankimpuju
 - [ ] **Coffee-and-cream Pleco** — `pleco-l096` — Pseudacanthicus spinosus
-- [ ] **Colombian Ancistrus (LDA72)** — `pleco-lda72` — Ancistrus sp.
-- [ ] **Colombian Bristlenose (LDA94)** — `pleco-lda94` — Ancistrus sp.
+- [ ] **Colombian Ancistrus (LDA72 / LDA94)** — `pleco-lda72` — Ancistrus triradiatus sensu lato
 - [ ] **Colombian Dolichancistrus** — `pleco-lda88` — Dolichancistrus sp.
 - [ ] **Colombian Hypostomus (LDA95)** — `pleco-lda95` — Hypostomus sp.
 - [ ] **Colombian Lasiancistrus** — `pleco-lda59` — Lasiancistrus sp.
