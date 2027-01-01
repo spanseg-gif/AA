@@ -5682,7 +5682,7 @@ export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = (CATA
   subcategory: candidate.subcategory,
   waterTypes: candidate.waterTypes,
   summary: '',
-  caution: candidate.caution && !/(permit|NEMBA|ordinance|nature conservation act|section \\d|schedule \\d|import|export|possess|possession|release live|prohibited|legal status)/i.test(candidate.caution) ? candidate.caution : '',
+  caution: candidate.caution && !/(permit|NEMBA|ordinance|nature conservation act|section|schedule|import|export|possess|possession|release live|prohibited|legal status)/i.test(candidate.caution) ? candidate.caution : '',
   sourceUrl: '',
   aliases: candidate.aliases,
   imageUrl: candidate.imageUrl,
