@@ -643,15 +643,15 @@ test('Freshwater-capable mixed-water species retain Freshwater as their primary 
 });
 
 
-test('Marine mollusc Batch 99 Alikreukel is one Marine-only research candidate', () => {
+test('Marine mollusc Batch 99/103 Alikreukel has one Marine-only completed care profile', () => {
   const id = 'za-marine-turbo-sarmaticus';
   const matches = [...catalogueResearch.matchAll(new RegExp("id: '" + id + "'", 'g'))];
   assert.equal(matches.length, 1, 'Alikreukel must have exactly one research candidate');
   const start = catalogueResearch.indexOf("id: '" + id + "'");
-  const end = catalogueResearch.indexOf("status: 'Research candidate", start);
+  const end = catalogueResearch.indexOf("status: 'Researched profile", start);
   const record = catalogueResearch.slice(start, end);
   assert.match(record, /scientificName: 'Turbo sarmaticus'/);
   assert.match(record, /waterTypes: \['Marine'\]/);
   assert.match(record, /batch: 99/);
-  assert.match(record, /110 mm/);
+  assert.match(record, /110 mm/);\n  assert.match(record, /researchUpdateBatch: 103/);\n  assert.match(record, /Gelidium pristoides/);\n  assert.match(record, /communitySuitability/);
 });
