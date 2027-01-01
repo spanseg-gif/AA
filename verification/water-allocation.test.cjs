@@ -402,3 +402,15 @@ test('Freshwater shrimp research uses the dedicated Neocaridina, Caridina, Amano
     assert.match(record, /waterTypes: \[('Freshwater'|"Freshwater")\]/, id + ' must remain Freshwater');
   }
 });
+
+test('Attributed provisional freshwater shrimp images reach the catalogue and remain visibly labelled for review', () => {
+  const canonicalCatalogue = fs.readFileSync(path.join(root, 'src/data/aquarium-catalog.ts'), 'utf8');
+  const photoRenderer = fs.readFileSync(path.join(root, 'src/App.tsx'), 'utf8');
+  assert.match(canonicalCatalogue, /\['cleared', 'needs_review', 'lookalike_pending_authorisation', 'lookalike_authorised'\]/);
+  assert.match(photoRenderer, /displayRecord\.imageStatus === 'needs_review'/);
+  for (const id of ['caridina-multidentata', 'atyopsis-moluccensis', 'atya-gabonensis', 'palaemon-paludosus', 'paratya-australiensis', 'palaemon-kadiakensis']) {
+    const image = imageCandidates[id];
+    assert.ok(image?.imageUrl && image.imageSourceUrl && image.imageCredit && image.imageLicense, id + ' must retain an attributed image candidate');
+    assert.equal(image.imageStatus, 'needs_review', id + ' must remain visibly provisional until image review');
+  }
+});
