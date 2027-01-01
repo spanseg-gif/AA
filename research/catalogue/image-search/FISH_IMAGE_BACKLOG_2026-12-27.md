@@ -76,8 +76,8 @@ A record with a URL is not automatically visually verified, identity-confirmed o
 - [ ] **Anapu Oligancistrus** — `pleco-l373` — Oligancistrus sp.
 - [ ] **Anapu Panaqolus** — `pleco-l403` — Panaqolus sp.
 - [ ] **Anapu Tiger Panaque** — `pleco-l374` — Panaqolus sp.
-- [ ] **Orange-fin Pleco (L208)** — `pleco-l208` — Ancistrini sp.
-- [ ] **L210 Ancistomus** — `pleco-l210` — Ancistrini sp.
+- [ ] **Orange-fin Pleco (L208)** — `pleco-l208` — Ancistomus sp.
+- [ ] **L210 Ancistomus** — `pleco-l210` — Ancistomus sp.
 - [ ] **Ancistrus Aguaboensis** — `pleco-l032` — Ancistrus aguaboensis
 - [ ] **L088 Ancistrus** — `pleco-l088` — Ancistrus sp.
 - [ ] **Honeycomb-patterned Ancistrus (L089)** — `pleco-l089` — Ancistrus sp.
@@ -87,7 +87,7 @@ A record with a URL is not automatically visually verified, identity-confirmed o
 - [ ] **Manacapuru Bristlenose (L148)** — `pleco-l148` — Ancistrus sp.
 - [ ] **Rusty-edged Bristlenose (L149)** — `pleco-l149` — Ancistrus sp.
 - [ ] **Cametá Bristlenose (L156)** — `pleco-l156` — Ancistrus sp.
-- [ ] **Altamira Ancistrus (L159)** — `pleco-l159` — Ancistrus sp.
+- [ ] **Altamira Ancistrus (L159)** — `pleco-l159` — Ancistrus luzia
 - [ ] **Flat white-spot Bristlenose (L180)** — `pleco-l180` — Ancistrus sp.
 - [ ] **Ancistrus Pleco (L213)** — `pleco-l213` — Ancistrus sp.
 - [ ] **Ancistrus Pleco (L292)** — `pleco-l292` — Ancistrus sp.
