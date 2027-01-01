@@ -292,8 +292,8 @@ A record with a URL is not automatically visually verified, identity-confirmed o
 - [ ] **Jatapu Lithoxus** — `pleco-l431` — Lithoxus sp.
 - [ ] **Jatapu Peckoltia** — `pleco-l430` — Peckoltia sp.
 - [ ] **Jatapu Pseudancistrus** — `pleco-l440` — Pseudancistrus sp.
-- [ ] **Jauaperi Pseudancistrus (L439)** — `pleco-l439` — Pseudancistrus sp.
-- [ ] **Jauaperi Pseudancistrus (L491)** — `pleco-l491` — Pseudancistrus sp.
+- [ ] **Leaf Stream Pleco (L439)** — `pleco-l439` — Pseudancistrus sp.
+- [ ] **Jauperi Stream Pleco (L491)** — `pleco-l491` — Pseudancistrus sp.
 - [ ] **Jauari Lithoxus** — `pleco-l434` — Lithoxus sp.
 - [ ] **Jauari Rubbernose Pleco** — `pleco-l412` — Chaetostoma sp.
 - [ ] **Joropo Rubbernose Pleco** — `pleco-l445` — Chaetostoma joropo
@@ -352,8 +352,8 @@ A record with a URL is not automatically visually verified, identity-confirmed o
 - [ ] **Meta Dorsale Rubbernose** — `pleco-l443` — Chaetostoma sp. aff. dorsale
 - [ ] **Meta Hypostomus** — `pleco-l449` — Hypostomus sp.
 - [ ] **Meta Panaqolus (LDA68)** — `pleco-lda68` — Panaqolus sp.
-- [ ] **Meta Rubbernose Pleco (L446)** — `pleco-l446` — Chaetostoma sp.
-- [ ] **Meta Rubbernose Pleco (L447)** — `pleco-l447` — Chaetostoma sp.
+- [ ] **Villavicencio III Rubbernose Pleco (L446)** — `pleco-l446` — Chaetostoma sp.
+- [ ] **Rio Meta Rubbernose Pleco (L447)** — `pleco-l447` — Chaetostoma sp.
 - [ ] **Microps Neoplecostomus** — `pleco-lda34` — Neoplecostomus microps
 - [ ] **Mindrineti Ancistrus** — `pleco-l503` — Ancistrus sp.
 - [ ] **Moa Changa Panaqolus** — `pleco-l469` — Panaqolus cf. changae
