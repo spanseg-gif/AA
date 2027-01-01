@@ -137,6 +137,12 @@ const REGISTERED_FISH_PRIMARY_WATER_OVERRIDES: Record<string, 'Freshwater' | 'Br
   'pseudomugil-cyanodorsalis': 'Brackish',
   // Captive guidance supports freshwater adaptation; retain brackish habitat as a compatibility note.
   'pseudomugil-inconspicuus': 'Freshwater',
+  // Mostly freshwater stream/pond fish; brackish occurrence is compatibility, not a second browse home.
+  'dawkinsia-filamentosa': 'Freshwater',
+  // Predominantly freshwater lowland swamps and streams; only some localities are slightly brackish.
+  'epiplatys-annulatus': 'Freshwater',
+  // Field records show adults and juveniles mainly in freshwater or mildly brackish streams; freshwater is primary.
+  'gymnothorax-polyuranodon': 'Freshwater',
   // Specialist aquarium guidance prefers brackish water; freshwater entry is tidal.
   'butis-butis': 'Brackish',
 };
