@@ -129,23 +129,25 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
     "id": "pleco-l350",
     "status": "research-incomplete",
     "reviewedOn": "2027-01-01",
-    "identification": "Coal Pleco (L350) — Peckoltia pankimpuju (described species; synonym Hemiancistrus pankimpuju). Known from the upper Amazon in Peru, including the Río Marañón type locality.",
-    "adultSizeAndFootprint": "ScotCat reports 13 cm. A defensible minimum aquarium footprint was not verified; do not use the conflicting 40 cm figure from a secondary hobby page without stronger evidence.",
-    "originAndHabitat": "Upper Amazon drainage, Peru; type locality is the Río Marañón near Pongo de Manseriche. Reported from deep, fast-flowing main-channel habitat.",
-    "waterAndStability": "Freshwater. ScotCat reports 24–27°C and pH 6.0–7.5. It is a deep main-channel species requiring high dissolved oxygen and strong current; hobby sources recommend vigorous flow and exceptionally good oxygenation. GH/KH/TDS have not been established.",
+    "identification": "L350 Coal / Imperial / Black Lyretail Pleco — commonly sold as Peckoltia pankimpuju (synonym Hemiancistrus pankimpuju), but the black trade fish identity is disputed. ScotCat and Fauna Tropica use P. pankimpuju for L350; Aquarium Glaser argues the black L350 may not be the pale, formally described P. pankimpuju and may represent an undescribed loricariid. Keep L350 as the trade identity and show P. pankimpuju as a commonly used but unresolved identification, not a settled species match. Peru, upper Amazon; deep, turbid, very fast-flowing river-channel habitat is reported for the black L350 trade fish.",
+    "adultSizeAndFootprint": "Size is disputed and measurement basis varies. ScotCat reports 13 cm for P. pankimpuju. Fauna Tropica reports up to 40 cm for L350; Aquarium Glaser reports offered specimens around 40 cm and notes exporters may include the caudal fin but not the long filaments. Do not present 13 cm as a safe maximum for the black L350 trade fish. Treat it as potentially very large; Fauna Tropica suggests 120–150 cm tanks for groups, while an individual minimum is not securely established.",
+    "originAndHabitat": "Peru, upper Amazon. Río Marañón is the type locality for described P. pankimpuju. The black L350 trade fish is reported from deep, turbid, very fast-flowing Peruvian Amazon channels; do not assume every black trade specimen is proven to be the same taxon as the pale type specimens.",
+    "waterAndStability": "Freshwater. ScotCat gives 24–27°C and pH 6.0–7.5 for P. pankimpuju; Fauna Tropica gives 23–28°C for L350. The overlap is 24–27°C. GH/KH/TDS are not established. Maintain high dissolved oxygen and strong current.",
     "flowOxygenSubstrate": "A deep-channel specialist from fast-flowing upper Amazon habitat. Use strong, well-distributed current, high oxygenation, powerful filtration and stable rock crevices. Fauna Tropica recommends 120–150 cm tanks for groups because of territorial behaviour; a single-fish minimum remains unverified. Avoid warm, stagnant or poorly oxygenated conditions.",
-    "socialBehaviour": "Reported as peaceful in aquaria; observe competition around caves and feeding stations.",
-    "dietAndHealth": "Omnivorous. Specialist catfish notes include vegetable foods, tablets/pellets, insect larvae, zooplankton and soft wood; do not assume it is a wood-dependent Panaque.",
-    "lifespanGrowthSourcing": "Lifespan and mature size need better species-specific evidence.",
-    "breeding": "No dependable home-aquarium breeding protocol verified in this pass.",
+    "socialBehaviour": "Reports vary from peaceful community behaviour to robust territorial defence around caves, especially toward other loricariids. Provide multiple shaded retreats and broken sight lines; monitor interactions closely.",
+    "dietAndHealth": "Diet reports conflict. ScotCat describes an omnivorous diet including vegetables, tablets/pellets, insect larvae, zooplankton and soft wood; Aquarium Glaser describes the black L350 trade fish as carnivorous. Offer varied sinking foods with suitable animal/invertebrate foods plus plant-containing prepared foods. Do not market it as an algae cleaner or claim driftwood is essential for digestion. Remove leftovers promptly.",
+    "lifespanGrowthSourcing": "Captive lifespan and growth rate are not reliably documented. Specialist trade listings include wild-caught Peruvian specimens, but the proportion of wild-caught fish in the market is unknown; do not claim most available fish are wild-caught.",
+    "breeding": "No dependable captive breeding protocol, confirmed spawning mode, clutch details or L350 fry-development schedule was verified. Reports that fry are rarely seen in the hobby are not proof that captive breeding never occurs.",
     "communitySuitability": {
       "verdict": "Conditional",
       "reason": "Potentially suitable with peaceful fish that tolerate warm, oxygen-rich water. Verify adult size and ensure food reaches the bottom."
     },
     "southAfricaLegal": "",
     "unresolved": [
-      "Confirm minimum aquarium footprint, GH/KH/TDS and captive lifespan.",
-      "No reliable captive spawning description or egg/fry development schedule was found; do not infer a breeding protocol."
+      "Resolve whether the black L350 trade fish is P. pankimpuju or a distinct undescribed loricariid.",
+      "Resolve maximum adult size and measurement basis; published reports range from 13 cm for described P. pankimpuju to around 40 cm for black L350 trade specimens.",
+      "Confirm GH/KH/TDS, captive lifespan and an individual minimum aquarium footprint.",
+      "No verified captive spawning description, egg/fry development information, first foods or fry feeding schedule was found."
     ],
     "sources": [
       {
@@ -161,8 +163,12 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
         "url": "https://www.faunatropica.eu/animals/fish/loricariidae/peckoltia-pankimpuju-l350/"
       },
       {
-        "label": "Fauna Tropica L350 profile (group space, territorial behaviour and oxygen demand)",
-        "url": "https://www.faunatropica.eu/animals/fish/loricariidae/peckoltia-pankimpuju-l350/"
+        "label": "Aquarium Glaser — L350 Black Lyretail identity, size and carnivorous-diet discussion",
+        "url": "https://www.aquariumglaser.de/en/10-catfishes/l350-panaque-sp-black-lyretail-2/"
+      },
+      {
+        "label": "Interaquaristik — Imperial L350 identity caveat, size, tank and care notes",
+        "url": "https://www.interaquaristik.de/Lyraschwanz-Harnischwels-L350-Imperial-Peckoltia-pankimpuju/AKI03908"
       }
     ],
     "appliedResearchNotes": [
@@ -203,7 +209,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
           "Omnivorous. Specialist catfish notes include vegetable foods, tablets/pellets, insect larvae, zooplankton and soft wood; do not assume it is a wood-dependent Panaque.",
           "Adult feeding frequency: offer small portions once or twice daily as a starting routine; exact L-number-specific schedules are not established, so adjust to observed intake and body condition.",
           "Juvenile feeding frequency: provide smaller portions more frequently than adults and ensure subordinate fish can reach food; a species-specific schedule remains unverified.",
-          "Fry feeding frequency and first foods: fry first foods and feeding intervals are unknown for most entries in this batch; do not publish a fixed schedule without breeding evidence.",
+          "Fry feeding frequency and first foods: no L350-specific hatch, yolk-sac timeline, first-food study or feeding interval has been verified. If fry are present, allow the yolk sac to be absorbed, then offer tiny portions of appropriately sized foods while monitoring intake and water quality. This is cautious general loricariid husbandry, not a proven L350 protocol.",
           "Breeding and recovery feeding: condition adults with a varied, species-appropriate diet before breeding; no measured ration has been verified.",
           "Portion sizes and signs of inadequate or excessive feeding: offer only what is consumed promptly; remove leftovers and monitor belly profile, body condition and waste.",
           "Food variety, suitable food types, rotation and nutritional balance: Use an omnivorous sinking diet with vegetable matter, quality pellets/tablets and occasional small invertebrate foods; remove uneaten portions.",
@@ -227,13 +233,14 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_14: Record<string, FishResearchProfi
       {
         "section": "9. Breeding and reproduction",
         "notes": [
-          "No dependable home-aquarium breeding protocol verified in this pass."
+          "No dependable captive breeding protocol, confirmed spawning mode, clutch details or L350 fry-development schedule was verified. Do not infer cave spawning or a fry timetable from other plecos."
         ]
       },
       {
         "section": "10. Health and common problems",
         "notes": [
-          "Maintain clean, stable, well-oxygenated water; quarantine new fish and monitor appetite, body condition, injuries and unusual behaviour. Species-specific disease patterns were not confirmed in this pass."
+          "Maintain clean, stable, highly oxygenated water. In fry grow-out areas, use gentle but effective flow so tiny fry are not pinned or swept into intakes; protect intakes with suitable prefilters where practical. Remove uneaten food promptly and monitor ammonia, nitrite and nitrate.",
+          "Do not prescribe a fixed 30–50% twice-weekly water-change schedule without considering measured water quality, stocking and feeding load. Match replacement-water temperature and dechlorinate it."
         ]
       },
       {
