@@ -2313,3 +2313,13 @@ This is a working batch-size target, not permission to lower research quality or
 ## Freshwater fish research batch 91 — reconciled to 15 items
 
 Batch 91 contains 15 unique Freshwater-only fish: Glowlight Danio, Three-spot Gourami, Bolivian Ram, Cockatoo Cichlid, Discus, Yellow Lab Cichlid, Electric Blue Hap, Demasoni Cichlid, Red Zebra Cichlid, Masked Julie, Multis Shell Dweller Cichlid, Golden Wonder Killifish, Odessa Barb, Checkered Barb and Red Wolf Fish. The existing Glowlight Danio entry was retained and 14 additional fish were added; Croaking Gourami was held out of this batch to avoid a conflicting Batch 91 record. Green Neon Tetra remains the separate Batch 92 candidate. The canonical fish inventory is 914 unique fish (900 before the 14 additions). Freshwater assignments: 843; Brackish: 127; Marine: 103; overlapping memberships: 1,073. These remain research candidates, not completed profiles or legal approvals. Image review, CITES status, provenance and province-specific legal checks remain separate gates.
+
+
+## 2027-01-01 — Pleco audit continuation
+
+- Corrected L089 from **Purus Bristlenose** to **Honeycomb-patterned Ancistrus**. Specialist Ancistrus.at identifies LDA93 as the Purus Bristlenose and warns that LDA93 has sometimes been misidentified as L089. The app now keeps the two records distinct and routes the Purus aliases to LDA93.
+- L089's exact collection locality is now marked uncertain; Manaus export is supported, while the older Purus attribution is not treated as definitive.
+- Corrected LDA50 to **Unplaced Hypostominae (LDA50)**. No reviewed source supports the previous Mazaruni locality or an established English common name.
+- L439/L491 remain separate pending comparative diagnosis despite a DATZ summary calling them highly likely identical; both are recorded from the Rio Jauaperi and Welsfans notes a spotting difference.
+- L446/L447 remain separate: DATZ 11/2010 records different bycatch associations. L446 is “Villavicencio III”; no established English common name was found for L447.
+- Updated the live catalogue source, research profile, image backlog, reference notes and regression checks. Deployment verification is pending.
