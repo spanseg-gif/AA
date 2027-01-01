@@ -1019,7 +1019,7 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Rondônia Tiger Peckoltia (L211 / L295)** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l211`
 - **Arapiuns Peckoltia (L214)** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l214`
 - **Trombetas Rapids Peckoltia (L218 / L247)** — *Peckoltia kahxi* · Plecos & suckermouth catfish · Freshwater · `pleco-l218`
-- **L358 Peckoltia** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l358`
+- **Jamanxim Peckoltia (L358)** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l358`
 - **Peckoltoides Hypostomus** — *Hypostomus peckoltoides* · Plecos & suckermouth catfish · Freshwater · `pleco-l390`
 - **Penedo Bristlenose** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l521`
 - **Peppermint Pleco** — *Parancistrus nudiventris* · Plecos & suckermouth catfish · Freshwater · `pleco-l031`
@@ -2431,6 +2431,6 @@ The following names replace labels that were only an L-number plus a genus. Wher
 - **Direct specialist-name translations:** L060 Filament Pleco; L033 White-spotted Delta-tail Catfish; L080 Tiger Dwarf Pleco; L130 Itaituba Pleco; L132 Cupari Pleco; L208 Orange-fin False Shield Pleco; L210 Rondônia False Shield Pleco; L332 White-rimmed Broadhead Pleco.
 - **Locality-based working names:** L054/L055/L057 (Rio Araguari), L061 (Rio Pantanari), L078 (Rio Parnaíba), L084 (Nova Marabá/Rio Tocantins), L105 (Orinoco), L117–L119 (Guyana), L139 (Tapajós region near Itaituba), L143 (Altamira/Rio Xingu), L170 (Rio Abacaxis), L175 (Rio Xingu), L179 (Rio Tocantins), L192 (Guárico), L205 (Ucayali), L296/L298/L297 (Rio Aripuanã), L331 (Magdalena), L337 (Rio Lajeado), L341 (Tarapoto), L356 (Ilha Marajó).
 - **Taxonomic corrections:** L105, L296 and L341 are placed in *Panaqolus*, not *Panaque*; L139 is labelled *Cochliodon* sp.; L143 is *Pseudancistrus* sp., not *Lasiancistrus*; L175 is *Oligancistrus* sp., not *Spectracanthicus*.
-- L358 remains code-led because the reviewed specialist sources did not establish a reliable common name or a sufficiently grounded locality label. Do not invent one.
+- L358 is Jamanxim Peckoltia, a locality-based working name from the Rio Jamanxim. No established English trade name was found.
 
 References include L-Welse, Welsfans, Welse.net, ScotCat and Aquarist Atlas. See `research/catalogue/references/pleco-l-number-reference.md` for the source links and the limits of each working name.
