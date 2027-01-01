@@ -435,3 +435,30 @@ test('Marine anemones and macroalgae are connected to populated Marine Water bro
     assert.match(marinePlants.slice(start, start + 1600), /waterTypes: \['Marine'\]/, id + ' must be Marine');
   }
 });
+
+
+test('Marine coral research batch 107 is connected to the three populated coral groups with attributed exact-image candidates', () => {
+  const coralBatch = fs.readFileSync(path.join(root, 'src/data/marine-coral-research-candidates-107.ts'), 'utf8');
+  const canonicalResearch = fs.readFileSync(path.join(root, 'src/data/catalogue-research.ts'), 'utf8');
+  const cases = [
+    ['sinularia-flexibilis', 'Soft corals'],
+    ['sarcophyton-glaucum', 'Soft corals'],
+    ['fimbriaphyllia-ancora', 'Large Polyp Stony (LPS) corals'],
+    ['acropora-millepora', 'Small Polyp Stony (SPS) corals'],
+  ];
+  assert.match(canonicalResearch, /MARINE_CORAL_RESEARCH_CANDIDATES_107/);
+  for (const [id, subcategory] of cases) {
+    const start = coralBatch.indexOf("id: '" + id + "'");
+    assert.ok(start >= 0, id + ' must exist in the marine coral batch');
+    const record = coralBatch.slice(start, start + 2600);
+    assert.match(record, /category: 'Corals'/, id + ' must be a coral');
+    assert.match(record, /waterTypes: \['Marine'\]/, id + ' must be Marine');
+    assert.ok(record.includes("subcategory: '" + subcategory + "'"), id + ' must use its canonical coral group');
+    assert.match(record, /imageUrl:/, id + ' must include an image candidate');
+    assert.match(record, /imageSourceUrl:/, id + ' must retain the source page');
+    assert.match(record, /imageCredit:/, id + ' must retain creator attribution');
+    assert.match(record, /imageLicense:/, id + ' must retain the reuse licence');
+    assert.match(record, /imageStatus: 'needs_review'/, id + ' must remain provisional until image review');
+    assert.match(record, /imageMatchType: 'exact'/, id + ' must be recorded as an exact-species candidate');
+  }
+});
