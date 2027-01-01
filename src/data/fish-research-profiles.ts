@@ -38,6 +38,7 @@ import { FRESHWATER_FISH_RESEARCH_BATCH_30 } from './freshwater-fish-research-ba
 import { FRESHWATER_FISH_RESEARCH_BATCH_31 } from './freshwater-fish-research-batch-31';
 import { FRESHWATER_FISH_RESEARCH_BATCH_32 } from './freshwater-fish-research-batch-32';
 import { FRESHWATER_FISH_RESEARCH_BATCH_33 } from './freshwater-fish-research-batch-33';
+import { FRESHWATER_FISH_RESEARCH_BATCH_33 } from './freshwater-fish-research-batch-33';
 export type FishResearchProfile = {
   id: string;
   status: 'researched-draft' | 'research-incomplete';
@@ -12066,6 +12067,34 @@ applyTfaGroupCrossCheck([
   "Flowerhorn strains (Zhen Zhu, Kamfa, Red Dragon, Fader, short-body and others) are trade lines within the hybrid group, not separate species records.",
   "Electric Blue Jack Dempsey is a line-bred colour form of Rocio octofasciata, not a separate species."
 ]);
+
+
+// TF&A Lake Tanganyika comparison: apply habitat and husbandry findings to
+// every relevant active profile, without overwriting species-specific values.
+const TFA_TANGANYIKA_CROSSCHECK_IDS = [
+  "cyphotilapia-frontosa", "cyphotilapia-gibberosa", "julidochromis-transcriptus",
+  "neolamprologus-multifasciatus", "neolamprologus-buescheri", "eretmodus-cyanostictus",
+  "neolamprologus-brichardi", "neolamprologus-pulcher", "neolamprologus-leleupi",
+  "neolamprologus-tretocephalus", "altolamprologus-compressiceps",
+  "altolamprologus-calvus", "callochromis-macrops", "gnathochromis-pfefferi",
+  "cyathopharynx-furcifer", "neolamprologus-similis", "lamprologus-ocellatus",
+  "lamprologus-brevis"
+];
+applyTfaGroupCrossCheck(
+  TFA_TANGANYIKA_CROSSCHECK_IDS,
+  "Tropical Fish & Aquariums — Lake Tanganyika comparison",
+  "https://tropicalfishandaquariums.com/lake-tanganyika-cichlids/",
+  [
+    "Lake Tanganyika cichlids need stable, hard, alkaline freshwater, but keep each species' own temperature, pH and hardness range. Do not replace individual values with the broad family range.",
+    "Build the aquarium around habitat zones: shell beds for shell dwellers, narrow caves and rock piles for lamprologines, open sand for sand sifters, and open swimming lanes for mouthbrooders. Secure heavy rocks before adding substrate.",
+    "Use strong biological filtration, high oxygenation and low nitrate. These fish are sensitive to deteriorating water quality and abrupt chemistry changes; match replacement water carefully.",
+    "Feeding is guild-specific. Tropheus and Eretmodus are algae/biofilm grazers and need vegetable-led foods; shell dwellers and many cave species take small crustaceans and insect larvae; Altolamprologus and Lepidiolamprologus are predators; sand sifters extract small invertebrates from fine sand.",
+    "Breeding methods differ. Lamprologines commonly spawn in caves or shells with parental care, while Tropheus, featherfins, Callochromis and several other groups are mouthbrooders. Do not apply one breeding method to every Tanganyika cichlid.",
+    "Compatibility depends on territory and feeding zone, not just shared water. Frontosa and Altolamprologus can eat small fish and fry; shell dwellers defend their shell patch; sand sifters compete for floor space; territorial cave species may hybridise with close relatives.",
+    "Keep geographic colour forms and closely related species separate when hybridisation is possible. In particular, do not mix N. brichardi with N. pulcher, or combine locality forms of Altolamprologus and Callochromis without reliable identity evidence.",
+    "TF&A lists some entries only at genus level (Tropheus, Julidochromis, Xenotilapia, Ophthalmotilapia and Lepidiolamprologus). AA does not create generic species records from these pages; only individually identified species are listed."
+  ]
+);
 
 
 // TF&A Lake Tanganyika comparison: apply habitat and husbandry findings to
