@@ -2422,3 +2422,14 @@ Batch 91 contains 15 unique Freshwater-only fish: Glowlight Danio, Three-spot Go
 - Kept Blue Dolphin (*Cyrtocara moorii*, Vulnerable), Demasoni (*Chindongo demasoni*, Vulnerable), Maingano (*Pseudotropheus cyaneorhabdos*, Critically Endangered), Spothead Hap (*Nimbochromis fuscotaeniatus*, Vulnerable), Yellow Peacock (*Aulonocara baenschi*, Critically Endangered), Obliquidens (current specialist taxonomy maps TF&A's label to Critically Endangered *Haplochromis latifasciatus*) and Menarambo (*Paretroplus menarambo*, Endangered) out of the active catalogue.
 - Corrected older scientific combinations for *Maylandia*, *Chindongo*, *Pseudotropheus* and *Rubricatochromis*; kept the generic Peacock guide and OB hybrid from becoming duplicate species records.
 - Full comparison: `research/catalogue/fish/TFA_AFRICAN_CICHLID_CROSSCHECK_2027-01-01.md`.
+
+
+## 2027-01-01 — Tropical Fish & Aquariums South American cichlid comparison batch 09
+
+- Compared TF&A's South American cichlid family guide and species pages with AA's current inventory and specialist references.
+- Added eight distinct species: Cupid Cichlid (*Biotodoma cupido*), Festivum (*Mesonauta festivus*), Banded Severum (*Heros severus*), Efasciatus Severum (*Heros efasciatus*), Uaru (*Uaru amphiacanthoides*), Chocolate Cichlid (*Hypselecara temporalis*), Green Terror (*Andinoacara rivulatus*) and Lyretail Checkerboard Cichlid (*Dicrossus filamentosus*).
+- Kept existing Keyhole, Blue Acara, Oscar and Red Terror records; Electric Blue Acara remains a colour-form alias of *Andinoacara pulcher*.
+- Applied family-level care findings to existing South American cichlid profiles, keeping eartheater sand-feeding, soft-water needs, large adult footprints, varied diets and species-specific breeding separate.
+- Kept Peacock Bass (*Cichla ocellaris*) out of the active home-aquarium catalogue because TF&A itself describes it as a public-aquarium/huge-custom-system fish. Did not create generic *Crenicichla* or *Geophagus* species records from genus-level guides.
+- Corrected TF&A's Severum taxonomic conflation: current sources recognise *Heros severus* and *H. efasciatus* as distinct; AA now keeps them separate. Flagged the common-name identity issue.
+- Full comparison and source disagreements: `research/catalogue/fish/TFA_SOUTH_AMERICAN_CICHLID_CROSSCHECK_2027-01-01.md`.
