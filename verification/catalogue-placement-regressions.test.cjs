@@ -150,9 +150,9 @@ test('L020 and L354 resolve to one canonical Spectracanthicus zuanoni record', (
 
 test('Inconspicuous Blue-eye uses a provisional exact-species fish image candidate, not a lookalike', () => {
   const start = catalogueProfiles.indexOf("'pseudomugil-inconspicuus': {");
-  const end = catalogueProfiles.indexOf("\n  },", start);
-  assert.ok(start >= 0 && end > start, 'Inconspicuous Blue-eye image profile must exist');
-  const profile = catalogueProfiles.slice(start, end);
+  const nextProfile = catalogueProfiles.indexOf("\n\n  '", start);
+  assert.ok(start >= 0 && nextProfile > start, 'Inconspicuous Blue-eye image profile must exist');
+  const profile = catalogueProfiles.slice(start, nextProfile);
   assert.ok(profile.includes("https://data.nhm.ac.uk/media/76619ff5-aa0a-4260-9d55-231e8377a350"));
   assert.ok(profile.includes("imageStatus: 'needs_review'"));
   assert.ok(!profile.includes('Pseudomugil_tenellus'));
