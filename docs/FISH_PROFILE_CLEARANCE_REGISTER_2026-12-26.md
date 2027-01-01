@@ -214,7 +214,7 @@ Identity and evidence safeguards:
 A third set of ten existing Pleco identities now has research connected directly to their detail profiles. No new canonical fish rows were created.
 
 - **Spotted Peckoltia** — *Peckoltia brevis* LDA78 · `pleco-lda78`
-- **Brick Pleco** — *Spectracanthicus zuanoni* L354/L20 · `pleco-l354`
+- **Polka-dot Pleco (L020/L354)** — *Spectracanthicus zuanoni* · Brick Pleco is a searchable alias of the single canonical L020 record · `pleco-l020`
 - **Brook Pleco** — *Delturus* sp. L238/LDA040 · `pleco-l238`
 - **Caenosa Peckoltia** — *Peckoltia caenosa* LDA20/LDA21 · `pleco-lda20`
 - **Catalán Grande Pleco** — undescribed *Hemiancistrus* sp. L523 · `pleco-l523`
