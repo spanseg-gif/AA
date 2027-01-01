@@ -11714,3 +11714,10 @@ applyTfaGroupCrossCheck(["pleco-l260"], "Tropical Fish & Aquariums — Queen Ara
   "The current TFA care sheet gives 26–30°C, pH 6.0–7.5, GH 1–10 dGH and KH 1–6 dKH. Its older 2024 Queen Arabesque page gives 24–27°C and pH 6.5–7.5, so the site's own temperature advice conflicts. Keep the temperature range provisional until specialist sources are reconciled.",
   "TFA characterises L260 as an omnivore leaning carnivore, with frozen invertebrates and meaty sinking foods as the staple plus some vegetables; males defend caves and captive cave spawning is reported. Do not treat the site's group-size suggestion or 10–15 year lifespan as independently established without specialist corroboration."
 ]);
+
+
+applyTfaGroupCrossCheck(["botia-lohachata"], "Tropical Fish & Aquariums — Yoyo Loach trade-identity check", "https://tropicalfishandaquariums.com/loaches/yoyo-loach/", [
+  "TFA labels its Yoyo Loach guide Botia almorhae, but Seriously Fish and Fluval explain that the true B. almorhae is rarely confirmed in the hobby and many fish sold as Yoyo/Pakistani Loaches are B. lohachata or related trade forms.",
+  "AA now keeps B. lohachata and true B. almorhae as separate records. The common trade alias Yoyo Loach points to the existing B. lohachata entry; do not merge the two species or copy a specimen identity without diagnostic evidence.",
+  "TFA/Fluval group guidance supports six or more, a long mature aquarium with caves, approximately 23–27°C and pH 6.0–7.5. Keep species-specific hardness and compatibility details separate."
+]);
