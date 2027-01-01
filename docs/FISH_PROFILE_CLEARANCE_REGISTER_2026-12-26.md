@@ -476,16 +476,16 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 ## Complete fish inventory
 
 - **Giraffe cichlid** — *Nimbochromis venustus* · African cichlids · Freshwater · `nimbochromis-venustus`
-- **Banded archerfish** — *Toxotes jaculatrix* · Archerfish · Brackish, Marine · `toxotes-jaculatrix`
-- **Smallscale archerfish** — *Toxotes microlepis* · Archerfish · Freshwater, Brackish · `toxotes-microlepis`
-- **Spotted archerfish (seven-spot archerfish)** — *Toxotes chatareus* · Archerfish · Freshwater, Brackish, Marine · `toxotes-chatareus`
+- **Banded archerfish** — *Toxotes jaculatrix* · Archerfish · Brackish · `toxotes-jaculatrix`
+- **Smallscale archerfish** — *Toxotes microlepis* · Archerfish · Freshwater · `toxotes-microlepis`
+- **Spotted archerfish (seven-spot archerfish)** — *Toxotes chatareus* · Archerfish · Freshwater · `toxotes-chatareus`
 - **African banded barb** — *Enteromius fasciolatus* · Barbs · Freshwater · `enteromius-fasciolatus`
 - **Assimilis barb** — *Dawkinsia assimilis* · Barbs · Freshwater · `dawkinsia-assimilis`
 - **Border barb** — *Amatolacypris trevelyani* · Barbs · Freshwater · `amatolacypris-trevelyani`
 - **Cherry barb** — *Puntius titteya* · Barbs · Freshwater · `puntius-titteya`
 - **Eight-band barb (trade identification to verify)** — *Desmopuntius endecanalis* · Barbs · Freshwater · `desmopuntius-endecanalis`
 - **Eight-banded false barb** — *Eirmotus octozona* · Barbs · Freshwater · `eirmotus-octozona`
-- **Filament barb** — *Dawkinsia filamentosa* · Barbs · Freshwater, Brackish · `dawkinsia-filamentosa`
+- **Filament barb** — *Dawkinsia filamentosa* · Barbs · Freshwater · `dawkinsia-filamentosa`
 - **Five-banded barb** — *Desmopuntius pentazona* · Barbs · Freshwater · `desmopuntius-pentazona`
 - **Melon barb** — *Haludaria fasciata (supplier historical labels include Puntius fasciatus)* · Barbs · Freshwater · `haludaria-fasciata`
 - **Slender barb** — *Enteromius unitaeniatus* · Barbs · Freshwater · `enteromius-unitaeniatus`
@@ -506,7 +506,7 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Freshwater angelfish** — *Pterophyllum scalare* · Cichlids · Freshwater · `pterophyllum-scalare`
 - **Gibberosa cichlid** — *Cyphotilapia gibberosa* · Cichlids · Freshwater · `cyphotilapia-gibberosa`
 - **Grant's peacock** — *Aulonocara stuartgranti* · Cichlids · Freshwater · `aulonocara-stuartgranti`
-- **Green chromide (Pearlspot)** — *Etroplus suratensis* · Cichlids · Freshwater, Brackish · `etroplus-suratensis`
+- **Green chromide (Pearlspot)** — *Etroplus suratensis* · Cichlids · Freshwater · `etroplus-suratensis`
 - **Humphead cichlid (frontosa)** — *Cyphotilapia frontosa* · Cichlids · Freshwater · `cyphotilapia-frontosa`
 - **Jack Dempsey** — *Rocio octofasciata (supplier label: Archocentrus octofasciatus)* · Cichlids · Freshwater · `rocio-octofasciata-trade-archocentrus`
 - **Kadango cichlid** — *Copadichromis borleyi* · Cichlids · Freshwater · `copadichromis-borleyi`
@@ -516,7 +516,7 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Malawi hawk cichlid** — *Aristochromis christyi* · Cichlids · Freshwater · `aristochromis-christyi`
 - **Mdoka white lips cichlid** — *Placidochromis phenochilus* · Cichlids · Freshwater · `placidochromis-phenochilus`
 - **Nicaraguan cichlid** — *Hypsophrys nicaraguensis (supplier label: Cichlasoma nicaraguense)* · Cichlids · Freshwater · `hypsophrys-nicaraguensis`
-- **Orange chromide** — *Pseudetroplus maculatus* · Cichlids · Freshwater, Brackish · `pseudetroplus-maculatus`
+- **Orange chromide** — *Pseudetroplus maculatus* · Cichlids · Freshwater · `pseudetroplus-maculatus`
 - **Oscar** — *Astronotus ocellatus* · Cichlids · Freshwater · `astronotus-ocellatus`
 - **Owroewefi acara** — *Guianacara owroewefi* · Cichlids · Freshwater · `guianacara-owroewefi`
 - **Panduro dwarf cichlid** — *Apistogramma panduro (supplier trade label: A. pandurini)* · Cichlids · Freshwater · `apistogramma-panduro-trade-pandurini`
@@ -580,11 +580,11 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Undulated Corydoras** — *Gastrodermus undulatus* · Corydoras & Aspidoras · Freshwater · `gastrodermus-undulatus`
 - **Zygata Corydoras** — *Osteogaster zygata* · Corydoras & Aspidoras · Freshwater · `osteogaster-zygata`
 - **Zebra danio** — *Danio rerio* · Danios · Freshwater · `danio-rerio`
-- **Bumblebee goby** — *Brachygobius doriae* · Gobies · Freshwater, Brackish · `brachygobius-doriae`
-- **Bumblebee goby (unidentified species)** — *Brachygobius sp.* · Gobies · Freshwater, Brackish · `brachygobius-sp`
-- **Knight goby** — *Stigmatogobius sadanundio* · Gobies · Freshwater, Brackish · `stigmatogobius-sadanundio`
-- **Snakehead gudgeon** — *Giuris margaritaceus* · Gobies · Freshwater, Brackish · `giuris-margaritacea`
-- **Violet goby (dragon goby)** — *Gobioides broussonnetii* · Gobies · Freshwater, Brackish, Marine · `gobioides-broussonnetii`
+- **Bumblebee goby** — *Brachygobius doriae* · Gobies · Brackish · `brachygobius-doriae`
+- **Bumblebee goby (unidentified species)** — *Brachygobius sp.* · Gobies · Freshwater · `brachygobius-sp`
+- **Knight goby** — *Stigmatogobius sadanundio* · Gobies · Freshwater · `stigmatogobius-sadanundio`
+- **Snakehead gudgeon** — *Giuris margaritaceus* · Gobies · Freshwater · `giuris-margaritacea`
+- **Violet goby (dragon goby)** — *Gobioides broussonnetii* · Gobies · Brackish · `gobioides-broussonnetii`
 - **Goldfish** — *Carassius auratus* · Goldfish · Freshwater · `carassius-auratus`
 - **Blue licorice gourami** — *Parosphromenus gunawani* · Gouramis · Freshwater · `parosphromenus-gunawani`
 - **Dwarf gourami** — *Trichogaster lalius (supplier label: Colisa lalia)* · Gouramis · Freshwater · `trichogaster-lalius`
@@ -594,13 +594,13 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Parvulus licorice gourami** — *Parosphromenus parvulus* · Gouramis · Freshwater · `parosphromenus-parvulus`
 - **Spiketail licorice gourami** — *Parosphromenus filamentosus* · Gouramis · Freshwater · `parosphromenus-filamentosus`
 - **Thick-lipped gourami** — *Trichogaster labiosa (supplier label: Colisa labiosa)* · Gouramis · Freshwater · `trichogaster-labiosa`
-- **Empire gudgeon** — *Hypseleotris compressa* · Gudgeons · Freshwater, Brackish · `hypseleotris-compressa`
+- **Empire gudgeon** — *Hypseleotris compressa* · Gudgeons · Freshwater · `hypseleotris-compressa`
 - **Tengah halfbeak** — *Hemirhamphodon tengah* · Halfbeaks · Freshwater · `hemirhamphodon-tengah`
 - **African butterflyfish** — *Pantodon buchholzi* · Hatchetfish · Freshwater · `pantodon-buchholzi`
 - **Common hatchetfish** — *Gasteropelecus sternicla* · Hatchetfish · Freshwater · `gasteropelecus-sternicla`
 - **Homaloptera river loach** — *Homaloptera orthogoniata* · Hillstream and river loaches · Freshwater · `homaloptera-orthogoniata`
 - **Hoplo catfish** — *Megalechis thoracata* · Hoplo & other armoured catfish · Freshwater · `megalechis-thoracata`
-- **Clown killifish** — *Epiplatys annulatus* · Killifish · Freshwater, Brackish · `epiplatys-annulatus`
+- **Clown killifish** — *Epiplatys annulatus* · Killifish · Freshwater · `epiplatys-annulatus`
 - **Johnston's topminnow** — *Micropanchax johnstoni* · Killifish · Freshwater · `micropanchax-johnstoni`
 - **Natal topminnow** — *Lacustricola myaposae* · Killifish · Freshwater · `lacustricola-myaposae`
 - **Glass knifefish** — *Eigenmannia virescens* · Knifefish · Freshwater · `eigenmannia-virescens`
@@ -614,8 +614,8 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Ornate-tail hillstream loach** — *Gastromyzon ornaticauda* · Loaches · Freshwater · `gastromyzon-ornaticauda`
 - **Reticulate loach (Pakistani loach)** — *Botia lohachata* · Loaches · Freshwater · `botia-lohachata`
 - **Spotted Borneo sucker** — *Gastromyzon punctulatus* · Loaches · Freshwater · `gastromyzon-punctulatus`
-- **Freshwater moray** — *Gymnothorax polyuranodon* · Moray eels · Freshwater, Brackish · `gymnothorax-polyuranodon`
-- **African moony** — *Monodactylus sebae* · Scats and monos · Freshwater, Brackish, Marine · `monodactylus-sebae`
+- **Freshwater moray** — *Gymnothorax polyuranodon* · Moray eels · Freshwater · `gymnothorax-polyuranodon`
+- **African moony** — *Monodactylus sebae* · Scats and monos · Marine · `monodactylus-sebae`
 - **Api-api betta** — *Betta mulyadii* · Bettas · Freshwater · `betta-mulyadii`
 - **Banded tetra (identity review)** — *Astyanax fasciatus / Psalidodon fasciatus complex (supplier label)* · Tetras · Freshwater · `astyanax-fasciatus`
 - **Beckford's pencilfish** — *Nannostomus beckfordi* · Pencilfish · Freshwater · `nannostomus-beckfordi`
@@ -631,7 +631,7 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Dimidiata betta** — *Betta dimidiata* · Bettas · Freshwater · `betta-dimidiata`
 - **Edith's betta** — *Betta edithae* · Bettas · Freshwater · `betta-edithae`
 - **Emerald dwarf danio** — *Danio erythromicron* · Danios · Freshwater · `danio-erythromicron`
-- **Eurasian carp (common carp trade forms)** — *Cyprinus carpio* · Other freshwater fish · Freshwater, Brackish · `cyprinus-carpio`
+- **Eurasian carp (common carp trade forms)** — *Cyprinus carpio* · Other freshwater fish · Freshwater · `cyprinus-carpio`
 - **Flame red betta** — *Betta rutilans* · Bettas · Freshwater · `betta-rutilans`
 - **Flying fox** — *Epalzeorhynchos kalopterum (supplier label: Epalzeorhynchos kalopterus)* · Other freshwater fish · Freshwater · `epalzeorhynchos-kalopterum`
 - **Foersch's betta** — *Betta foerschi* · Bettas · Freshwater · `betta-foerschi`
@@ -651,7 +651,7 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Splash tetra** — *Copella arnoldi* · Tetras · Freshwater · `copella-arnoldi`
 - **Spotted blue-eye** — *Pseudomugil gertrudae* · Rainbowfish · Freshwater · `pseudomugil-gertrudae`
 - **Spotted headstander** — *Chilodus punctatus* · Other freshwater fish · Freshwater · `chilodus-punctatus`
-- **Spotted scat** — *Scatophagus argus* · Scats and monos · Freshwater, Brackish, Marine · `scatophagus-argus`
+- **Spotted scat** — *Scatophagus argus* · Scats and monos · Marine · `scatophagus-argus`
 - **Threadfin rainbowfish** — *Iriatherina werneri* · Rainbowfish · Freshwater · `iriatherina-werneri`
 - **Uberis betta** — *Betta uberis* · Bettas · Freshwater · `betta-uberis`
 - **Yellowfin chalceus** — *Chalceus erythrurus* · Other freshwater fish · Freshwater · `chalceus-erythrurus`
@@ -1181,16 +1181,16 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Zombie Pleco (L070)** — *Hypancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l070`
 - **Zuata Bulldog Pleco (L402)** — *Chaetostoma cf. joropo* · Plecos & suckermouth catfish · Freshwater · `pleco-l402`
 - **Dwarf pea puffer** — *Carinotetraodon travancoricus* · Puffers · Freshwater · `carinotetraodon-travancoricus`
-- **Figure-eight puffer** — *Dichotomyctere ocellatus* · Puffers · Freshwater, Brackish · `dichotomyctere-ocellatus`
-- **Green spotted puffer** — *Dichotomyctere nigroviridis* · Puffers · Freshwater, Brackish · `dichotomyctere-nigroviridis`
+- **Figure-eight puffer** — *Dichotomyctere ocellatus* · Puffers · Freshwater · `dichotomyctere-ocellatus`
+- **Green spotted puffer** — *Dichotomyctere nigroviridis* · Puffers · Freshwater · `dichotomyctere-nigroviridis`
 - **Red rainbowfish (salmon-red rainbowfish)** — *Glossolepis incisa* · Rainbowfish · Freshwater · `glossolepis-incisus`
 - **Spotted Raphael catfish** — *Agamyxis pectinifrons* · Raphael & talking catfish · Freshwater · `agamyxis-pectinifrons`
 - **Cheeya rasbora** — *Brevibora cheeya* · Rasboras · Freshwater · `brevibora-cheeya`
 - **Dwarf rasbora** — *Boraras maculatus* · Rasboras · Freshwater · `boraras-maculatus`
 - **Lambchop rasbora** — *Trigonostigma espei* · Rasboras · Freshwater · `trigonostigma-espei`
 - **Phoenix rasbora** — *Boraras merah* · Rasboras · Freshwater · `boraras-merah`
-- **Silver moony** — *Monodactylus argenteus* · Scats and monos · Freshwater, Brackish, Marine · `monodactylus-argenteus`
-- **Spotbanded scat** — *Selenotoca multifasciata* · Scats and monos · Brackish, Marine · `selenotoca-multifasciata`
+- **Silver moony** — *Monodactylus argenteus* · Scats and monos · Marine · `monodactylus-argenteus`
+- **Spotbanded scat** — *Selenotoca multifasciata* · Scats and monos · Marine · `selenotoca-multifasciata`
 - **Black skirt tetra** — *Gymnocorymbus ternetzi* · Tetras · Freshwater · `gymnocorymbus-ternetzi`
 - **Blue tetra** — *Boehlkea fredcochui* · Tetras · Freshwater · `boehlkea-fredcochui`
 - **Buenos Aires tetra** — *Psalidodon anisitsi* · Tetras · Freshwater · `psalidodon-anisitsi`
@@ -1226,118 +1226,118 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 
 ### Brackish and estuarine canonical additions — 28 December 2026
 
-- **African scat** — *Scatophagus tetracanthus* · Scats and monos · Freshwater, Brackish, Marine · `scatophagus-tetracanthus`
-- **Duncker's river garfish** — *Zenarchopterus dunckeri* · Halfbeaks · Freshwater, Brackish · `zenarchopterus-dunckeri`
-- **Zebra blenny** — *Omobranchus zebra* · Blennies and klipfish · Brackish, Marine · `omobranchus-zebra`
-- **Javanese ricefish** — *Oryzias javanicus* · Ricefish · Freshwater, Brackish · `oryzias-javanicus`
-- **Gulf killifish** — *Fundulus grandis* · Killifish · Freshwater, Brackish · `fundulus-grandis`
-- **Feathered river garfish** — *Zenarchopterus dispar* · Halfbeaks · Freshwater, Brackish · `zenarchopterus-dispar`
-- **Jarbua terapon** — *Terapon jarbua* · Grunters · Freshwater, Brackish, Marine · `terapon-jarbua`
-- **New Guinea tiger perch** — *Datnioides campbelli* · Tigerfish & datnoids · Freshwater, Brackish · `datnioides-campbelli`
-- **Paradise threadfin** — *Polynemus paradiseus* · Other freshwater fish · Freshwater, Brackish, Marine · `polynemus-paradiseus`
-- **Indian ricefish** — *Oryzias dancena* · Ricefish · Freshwater, Brackish · `oryzias-dancena`
-- **Banded Banjo Catfish** — *Platystacus cotylephorus* · Banjo catfish · Freshwater, Brackish · `platystacus-cotylephorus`
-- **Neon Blue-eye** — *Pseudomugil cyanodorsalis* · Rainbowfish · Freshwater, Brackish, Marine · `pseudomugil-cyanodorsalis`
-- **Inconspicuous Blue-eye** — *Pseudomugil inconspicuus* · Rainbowfish · Freshwater, Brackish, Marine · `pseudomugil-inconspicuus`
-- **Colombian Shark Catfish** — *Ariopsis seemanni* · Other freshwater catfish · Freshwater, Brackish, Marine · `ariopsis-seemanni`
-- **Elegant Paradise Fish** — *Polynemus multifilis* · Other freshwater fish · Freshwater, Brackish · `polynemus-multifilis`
-- **Four-eyed Sleeper** — *Bostrychus sinensis* · Gobies · Freshwater, Brackish, Marine · `bostrychus-sinensis`
-- **Duckbill Sleeper** — *Butis butis* · Gobies · Freshwater, Brackish · `butis-butis`
-- **Dusky Sleeper** — *Eleotris fusca* · Gobies · Freshwater, Brackish, Marine · `eleotris-fusca`
-- **Leaf Goblinfish** — *Neovespicula depressifrons* · Waspfish · Brackish, Marine · `neovespicula-depressifrons`
+- **African scat** — *Scatophagus tetracanthus* · Scats and monos · Freshwater · `scatophagus-tetracanthus`
+- **Duncker's river garfish** — *Zenarchopterus dunckeri* · Halfbeaks · Freshwater · `zenarchopterus-dunckeri`
+- **Zebra blenny** — *Omobranchus zebra* · Blennies and klipfish · Brackish · `omobranchus-zebra`
+- **Javanese ricefish** — *Oryzias javanicus* · Ricefish · Freshwater · `oryzias-javanicus`
+- **Gulf killifish** — *Fundulus grandis* · Killifish · Freshwater · `fundulus-grandis`
+- **Feathered river garfish** — *Zenarchopterus dispar* · Halfbeaks · Freshwater · `zenarchopterus-dispar`
+- **Jarbua terapon** — *Terapon jarbua* · Grunters · Marine · `terapon-jarbua`
+- **New Guinea tiger perch** — *Datnioides campbelli* · Tigerfish & datnoids · Freshwater · `datnioides-campbelli`
+- **Paradise threadfin** — *Polynemus paradiseus* · Other freshwater fish · Freshwater · `polynemus-paradiseus`
+- **Indian ricefish** — *Oryzias dancena* · Ricefish · Freshwater · `oryzias-dancena`
+- **Banded Banjo Catfish** — *Platystacus cotylephorus* · Banjo catfish · Freshwater · `platystacus-cotylephorus`
+- **Neon Blue-eye** — *Pseudomugil cyanodorsalis* · Rainbowfish · Brackish · `pseudomugil-cyanodorsalis`
+- **Inconspicuous Blue-eye** — *Pseudomugil inconspicuus* · Rainbowfish · Freshwater · `pseudomugil-inconspicuus`
+- **Colombian Shark Catfish** — *Ariopsis seemanni* · Other freshwater catfish · Freshwater · `ariopsis-seemanni`
+- **Elegant Paradise Fish** — *Polynemus multifilis* · Other freshwater fish · Freshwater · `polynemus-multifilis`
+- **Four-eyed Sleeper** — *Bostrychus sinensis* · Gobies · Freshwater · `bostrychus-sinensis`
+- **Duckbill Sleeper** — *Butis butis* · Gobies · Brackish · `butis-butis`
+- **Dusky Sleeper** — *Eleotris fusca* · Gobies · Freshwater · `eleotris-fusca`
+- **Leaf Goblinfish** — *Neovespicula depressifrons* · Waspfish · Brackish · `neovespicula-depressifrons`
 - **Tiger Dwarf Goby** — *Mugilogobius tigrinus* · Gobies · Brackish · `mugilogobius-tigrinus`
-- **Chiseltooth Goby** — *Mangarinus waterousi* · Gobies · Freshwater, Brackish, Marine · `mangarinus-waterousi`
-- **Mud Sleeper** — *Butis koilomatodon* · Gobies · Freshwater, Brackish, Marine · `butis-koilomatodon`
+- **Chiseltooth Goby** — *Mangarinus waterousi* · Gobies · Freshwater · `mangarinus-waterousi`
+- **Mud Sleeper** — *Butis koilomatodon* · Gobies · Freshwater · `butis-koilomatodon`
 - **Java Fat-nose Goby** — *Pseudogobius javanicus* · Gobies · Brackish · `pseudogobius-javanicus`
-- **Bald Glassy** — *Ambassis gymnocephalus* · Glassfish and perchlets · Freshwater, Brackish, Marine · `ambassis-gymnocephalus`
-- **Scalloped Perchlet** — *Ambassis nalua* · Glassfish and perchlets · Freshwater, Brackish, Marine · `ambassis-nalua`
-- **Estuarine Glass Perchlet** — *Ambassis macracanthus* · Glassfish and perchlets · Freshwater, Brackish, Marine · `ambassis-macracanthus`
-- **Spotted Green Goby** — *Acentrogobius viridipunctatus* · Gobies · Freshwater, Brackish, Marine · `acentrogobius-viridipunctatus`
-- **Slender Glassy** — *Ambassis natalensis* · Glassfish and perchlets · Freshwater, Brackish, Marine · `ambassis-natalensis`
-- **Estuarine Roundherring** — *Gilchristella aestuaria* · Other brackish fish · Freshwater, Brackish · `gilchristella-aestuaria`
-- **Cape Silverside** — *Atherina breviceps* · Hardyheads and silversides · Freshwater, Brackish, Marine · `atherina-breviceps`
-- **Commerson’s Glassy** — *Ambassis ambassis* · Glassfish and perchlets · Freshwater, Brackish · `ambassis-ambassis`
-- **Rainwater Killifish** — *Lucania parva* · Killifish · Freshwater, Brackish, Marine · `lucania-parva`
-- **Mummichog** — *Fundulus heteroclitus* · Killifish · Freshwater, Brackish, Marine · `fundulus-heteroclitus`
-- **Hogchoker** — *Trinectes maculatus* · Flatheads and flounders · Freshwater, Brackish, Marine · `trinectes-maculatus`
-- **Sheepshead Minnow** — *Cyprinodon variegatus* · Killifish · Freshwater, Brackish, Marine · `cyprinodon-variegatus`
+- **Bald Glassy** — *Ambassis gymnocephalus* · Glassfish and perchlets · Freshwater · `ambassis-gymnocephalus`
+- **Scalloped Perchlet** — *Ambassis nalua* · Glassfish and perchlets · Freshwater · `ambassis-nalua`
+- **Estuarine Glass Perchlet** — *Ambassis macracanthus* · Glassfish and perchlets · Freshwater · `ambassis-macracanthus`
+- **Spotted Green Goby** — *Acentrogobius viridipunctatus* · Gobies · Freshwater · `acentrogobius-viridipunctatus`
+- **Slender Glassy** — *Ambassis natalensis* · Glassfish and perchlets · Freshwater · `ambassis-natalensis`
+- **Estuarine Roundherring** — *Gilchristella aestuaria* · Other brackish fish · Freshwater · `gilchristella-aestuaria`
+- **Cape Silverside** — *Atherina breviceps* · Hardyheads and silversides · Freshwater · `atherina-breviceps`
+- **Commerson’s Glassy** — *Ambassis ambassis* · Glassfish and perchlets · Freshwater · `ambassis-ambassis`
+- **Rainwater Killifish** — *Lucania parva* · Killifish · Freshwater · `lucania-parva`
+- **Mummichog** — *Fundulus heteroclitus* · Killifish · Freshwater · `fundulus-heteroclitus`
+- **Hogchoker** — *Trinectes maculatus* · Flatheads and flounders · Freshwater · `trinectes-maculatus`
+- **Sheepshead Minnow** — *Cyprinodon variegatus* · Killifish · Freshwater · `cyprinodon-variegatus`
 - **Diamond Killifish** — *Adinia xenica* · Killifish · Brackish · `adinia-xenica`
-- **Estuary Glassfish** — *Ambassis marianus* · Glassfish and perchlets · Freshwater, Brackish · `ambassis-marianus`
-- **Kappie Blenny** — *Omobranchus woodi* · Blennies and klipfish · Brackish, Marine · `omobranchus-woodi`
-- **Super Klipfish** — *Clinus superciliosus* · Blennies and klipfish · Brackish, Marine · `clinus-superciliosus`
-- **River Goby** — *Glossogobius callidus* · Gobies · Freshwater, Brackish · `glossogobius-callidus`
-- **Naked Goby** — *Croilia mossambica* · Gobies · Freshwater, Brackish · `croilia-mossambica`
+- **Estuary Glassfish** — *Ambassis marianus* · Glassfish and perchlets · Freshwater · `ambassis-marianus`
+- **Kappie Blenny** — *Omobranchus woodi* · Blennies and klipfish · Brackish · `omobranchus-woodi`
+- **Super Klipfish** — *Clinus superciliosus* · Blennies and klipfish · Brackish · `clinus-superciliosus`
+- **River Goby** — *Glossogobius callidus* · Gobies · Freshwater · `glossogobius-callidus`
+- **Naked Goby** — *Croilia mossambica* · Gobies · Freshwater · `croilia-mossambica`
 - **Knysna Sandgoby** — *Psammogobius knysnaensis* · Gobies · Brackish · `psammogobius-knysnaensis`
-- **Cape Halfbeak** — *Hyporhamphus capensis* · Halfbeaks · Brackish, Marine · `hyporhamphus-capensis`
-- **Prison Goby** — *Caffrogobius gilchristi* · Gobies · Brackish, Marine · `caffrogobius-gilchristi`
-- **Speartail Goby** — *Oxyurichthys keiensis* · Gobies · Brackish, Marine · `oxyurichthys-keiensis`
+- **Cape Halfbeak** — *Hyporhamphus capensis* · Halfbeaks · Brackish · `hyporhamphus-capensis`
+- **Prison Goby** — *Caffrogobius gilchristi* · Gobies · Brackish · `caffrogobius-gilchristi`
+- **Speartail Goby** — *Oxyurichthys keiensis* · Gobies · Brackish · `oxyurichthys-keiensis`
 - **Bot River Klipfish** — *Clinus spatulatus* · Blennies and klipfish · Brackish · `clinus-spatulatus`
-- **Baldy** — *Caffrogobius natalensis* · Gobies · Brackish, Marine · `caffrogobius-natalensis`
-- **Barehead Goby** — *Caffrogobius nudiceps* · Gobies · Brackish, Marine · `caffrogobius-nudiceps`
-- **Blackthroat Goby** — *Favonigobius melanobranchus* · Gobies · Brackish, Marine · `favonigobius-melanobranchus`
-- **Tropical Sand Goby** — *Favonigobius reichei* · Gobies · Brackish, Marine · `favonigobius-reichei`
-- **Eyebrow Goby** — *Oxyurichthys ophthalmonema* · Gobies · Brackish, Marine · `oxyurichthys-ophthalmonema`
-- **Shadow Goby** — *Yongeichthys nebulosus* · Gobies · Brackish, Marine · `yongeichthys-nebulosus`
+- **Baldy** — *Caffrogobius natalensis* · Gobies · Brackish · `caffrogobius-natalensis`
+- **Barehead Goby** — *Caffrogobius nudiceps* · Gobies · Brackish · `caffrogobius-nudiceps`
+- **Blackthroat Goby** — *Favonigobius melanobranchus* · Gobies · Brackish · `favonigobius-melanobranchus`
+- **Tropical Sand Goby** — *Favonigobius reichei* · Gobies · Brackish · `favonigobius-reichei`
+- **Eyebrow Goby** — *Oxyurichthys ophthalmonema* · Gobies · Brackish · `oxyurichthys-ophthalmonema`
+- **Shadow Goby** — *Yongeichthys nebulosus* · Gobies · Brackish · `yongeichthys-nebulosus`
 - **Bearded Eelgoby** — *Trypauchenopsis intermedia* · Gobies · Brackish · `trypauchenopsis-intermedia`
-- **Cape Moony** — *Monodactylus falciformis* · Scats and monos · Brackish, Marine · `monodactylus-falciformis`
-- **White Sea Catfish** — *Galeichthys feliceps* · Catfish · Brackish, Marine · `galeichthys-feliceps`
-- **Southern Mullet** — *Chelon richardsonii* · Mullets · Brackish, Marine · `chelon-richardsonii`
-- **Striped Mullet** — *Liza tricuspidens* · Mullets · Brackish, Marine · `liza-tricuspidens`
-- **Evenfin Pursemouth** — *Gerres methueni* · Seabreams · Brackish, Marine · `gerres-methueni`
-- **Spotted Grunter** — *Pomadasys commersonnii* · Grunters · Brackish, Marine · `pomadasys-commersonnii`
-- **Cape Stumpnose** — *Rhabdosargus holubi* · Seabreams · Brackish, Marine · `rhabdosargus-holubi`
-- **River Bream** — *Acanthopagrus berda* · Seabreams · Brackish, Marine · `acanthopagrus-berda`
+- **Cape Moony** — *Monodactylus falciformis* · Scats and monos · Brackish · `monodactylus-falciformis`
+- **White Sea Catfish** — *Galeichthys feliceps* · Catfish · Brackish · `galeichthys-feliceps`
+- **Southern Mullet** — *Chelon richardsonii* · Mullets · Brackish · `chelon-richardsonii`
+- **Striped Mullet** — *Liza tricuspidens* · Mullets · Brackish · `liza-tricuspidens`
+- **Evenfin Pursemouth** — *Gerres methueni* · Seabreams · Brackish · `gerres-methueni`
+- **Spotted Grunter** — *Pomadasys commersonnii* · Grunters · Brackish · `pomadasys-commersonnii`
+- **Cape Stumpnose** — *Rhabdosargus holubi* · Seabreams · Brackish · `rhabdosargus-holubi`
+- **River Bream** — *Acanthopagrus berda* · Seabreams · Brackish · `acanthopagrus-berda`
 
-- **Greenback Mullet** — *Planiliza subviridis* · Mullets · Freshwater, Brackish, Marine · `planiliza-subviridis`
-- **Mangrove Red Snapper** — *Lutjanus argentimaculatus* · Other marine fish · Freshwater, Brackish, Marine · `lutjanus-argentimaculatus`
-- **Long-whiskered Catfish** — *Mystus gulio* · Bagrid & Mystus catfish · Freshwater, Brackish · `mystus-gulio`
-- **Largescale Four-eyes** — *Anableps anableps* · Other brackish fish · Freshwater, Brackish · `anableps-anableps`
-- **Blackchin Tilapia** — *Sarotherodon melanotheron* · African cichlids · Freshwater, Brackish, Marine · `sarotherodon-melanotheron`
-- **Blacktail** — *Diplodus capensis* · Seabreams · Brackish, Marine · `diplodus-capensis`
-- **White Steenbras** — *Lithognathus lithognathus* · Seabreams · Brackish, Marine · `lithognathus-lithognathus`
-- **Striped Eel Catfish** — *Plotosus lineatus* · Catfish · Brackish, Marine · `plotosus-lineatus`
-- **Grey Eel-catfish** — *Plotosus canius* · Other freshwater catfish · Freshwater, Brackish, Marine · `plotosus-canius`
-- **Grunting Toadfish** — *Allenbatrachus grunniens* · Toadfish · Brackish, Marine · `allenbatrachus-grunniens`
-- **Indian Tongue Sole** — *Brachirus panoides* · Flatheads and flounders · Freshwater, Brackish · `brachirus-panoides`
-- **Four-barred Tigerfish** — *Datnioides polota* · Tigerfish & datnoids · Freshwater, Brackish · `datnioides-polota`
+- **Greenback Mullet** — *Planiliza subviridis* · Mullets · Freshwater · `planiliza-subviridis`
+- **Mangrove Red Snapper** — *Lutjanus argentimaculatus* · Other marine fish · Marine · `lutjanus-argentimaculatus`
+- **Long-whiskered Catfish** — *Mystus gulio* · Bagrid & Mystus catfish · Freshwater · `mystus-gulio`
+- **Largescale Four-eyes** — *Anableps anableps* · Other brackish fish · Freshwater · `anableps-anableps`
+- **Blackchin Tilapia** — *Sarotherodon melanotheron* · African cichlids · Freshwater · `sarotherodon-melanotheron`
+- **Blacktail** — *Diplodus capensis* · Seabreams · Brackish · `diplodus-capensis`
+- **White Steenbras** — *Lithognathus lithognathus* · Seabreams · Brackish · `lithognathus-lithognathus`
+- **Striped Eel Catfish** — *Plotosus lineatus* · Catfish · Brackish · `plotosus-lineatus`
+- **Grey Eel-catfish** — *Plotosus canius* · Other freshwater catfish · Freshwater · `plotosus-canius`
+- **Grunting Toadfish** — *Allenbatrachus grunniens* · Toadfish · Brackish · `allenbatrachus-grunniens`
+- **Indian Tongue Sole** — *Brachirus panoides* · Flatheads and flounders · Freshwater · `brachirus-panoides`
+- **Four-barred Tigerfish** — *Datnioides polota* · Tigerfish & datnoids · Freshwater · `datnioides-polota`
 
 - **Paraná Freshwater Sole** — *Catathyridium jenynsii* · Flatheads and flounders · Freshwater · `catathyridium-jenynsii`
 - **Colombian Toothed Flounder (trade form)** — *Cyclopsetta sp. "Colombia"* · Flatheads and flounders · Brackish · `cyclopsetta-sp-colombia`
 - **Mekong Tiger Perch** — *Datnioides undecimradiatus* · Tigerfish & datnoids · Freshwater · `datnioides-undecimradiatus`
-- **Atlantic Tarpon** — *Megalops atlanticus* · Other marine fish · Freshwater, Brackish, Marine · `megalops-atlanticus`
-- **Bartail Flathead** — *Platycephalus indicus* · Flatheads and flounders · Brackish, Marine · `platycephalus-indicus`
+- **Atlantic Tarpon** — *Megalops atlanticus* · Other marine fish · Marine · `megalops-atlanticus`
+- **Bartail Flathead** — *Platycephalus indicus* · Flatheads and flounders · Brackish · `platycephalus-indicus`
 
-- **Wilson's Mangrovegoby** — *Mugilogobius wilsoni* · Gobies · Freshwater, Brackish · `mugilogobius-wilsoni`
-- **Drain Mangrovegoby** — *Mugilogobius rivulus* · Gobies · Freshwater, Brackish · `mugilogobius-rivulus`
-- **Beachrock Mangrovegoby** — *Mugilogobius littoralis* · Gobies · Brackish, Marine · `mugilogobius-littoralis`
+- **Wilson's Mangrovegoby** — *Mugilogobius wilsoni* · Gobies · Freshwater · `mugilogobius-wilsoni`
+- **Drain Mangrovegoby** — *Mugilogobius rivulus* · Gobies · Freshwater · `mugilogobius-rivulus`
+- **Beachrock Mangrovegoby** — *Mugilogobius littoralis* · Gobies · Brackish · `mugilogobius-littoralis`
 - **Blackspot Mangrovegoby** — *Mugilogobius stigmaticus* · Gobies · Brackish · `mugilogobius-stigmaticus`
-- **Bluespot Goby** — *Pseudogobius olorum* · Gobies · Freshwater, Brackish · `pseudogobius-olorum`
-- **Northern Snubnose Goby** — *Pseudogobius aquilonius* · Gobies · Brackish, Marine · `pseudogobius-aquilonius`
-- **Chinstripe Goby** — *Stenogobius genivittatus* · Gobies · Freshwater, Brackish, Marine · `stenogobius-genivittatus`
-- **Speckled Goby** — *Redigobius bikolanus* · Gobies · Freshwater, Brackish, Marine · `redigobius-bikolanus`
-- **Rhinohorn Goby** — *Redigobius balteatus* · Gobies · Freshwater, Brackish, Marine · `redigobius-balteatus`
-- **Spotfin Goby** — *Redigobius chrysosoma* · Gobies · Freshwater, Brackish · `redigobius-chrysosoma`
-- **Buru Glass Perchlet** — *Ambassis buruensis* · Glassfish and perchlets · Freshwater, Brackish · `ambassis-buruensis`
-- **Banded-tail Glassy Perchlet** — *Ambassis urotaenia* · Glassfish and perchlets · Freshwater, Brackish, Marine · `ambassis-urotaenia`
-- **Flag-tailed Glass Perchlet** — *Ambassis miops* · Glassfish and perchlets · Freshwater, Brackish, Marine · `ambassis-miops`
-- **Puntang Goby** — *Exyrias puntang* · Gobies · Brackish, Marine · `exyrias-puntang`
-- **Long-spined Glass Perchlet** — *Ambassis interrupta* · Glassfish and perchlets · Freshwater, Brackish, Marine · `ambassis-interrupta`
+- **Bluespot Goby** — *Pseudogobius olorum* · Gobies · Freshwater · `pseudogobius-olorum`
+- **Northern Snubnose Goby** — *Pseudogobius aquilonius* · Gobies · Brackish · `pseudogobius-aquilonius`
+- **Chinstripe Goby** — *Stenogobius genivittatus* · Gobies · Freshwater · `stenogobius-genivittatus`
+- **Speckled Goby** — *Redigobius bikolanus* · Gobies · Freshwater · `redigobius-bikolanus`
+- **Rhinohorn Goby** — *Redigobius balteatus* · Gobies · Freshwater · `redigobius-balteatus`
+- **Spotfin Goby** — *Redigobius chrysosoma* · Gobies · Freshwater · `redigobius-chrysosoma`
+- **Buru Glass Perchlet** — *Ambassis buruensis* · Glassfish and perchlets · Freshwater · `ambassis-buruensis`
+- **Banded-tail Glassy Perchlet** — *Ambassis urotaenia* · Glassfish and perchlets · Freshwater · `ambassis-urotaenia`
+- **Flag-tailed Glass Perchlet** — *Ambassis miops* · Glassfish and perchlets · Freshwater · `ambassis-miops`
+- **Puntang Goby** — *Exyrias puntang* · Gobies · Brackish · `exyrias-puntang`
+- **Long-spined Glass Perchlet** — *Ambassis interrupta* · Glassfish and perchlets · Freshwater · `ambassis-interrupta`
 
 
-- **Sleepy Goby** — *Psammogobius biocellatus* · Gobies · Freshwater, Brackish, Marine · `psammogobius-biocellatus`
+- **Sleepy Goby** — *Psammogobius biocellatus* · Gobies · Freshwater · `psammogobius-biocellatus`
 - **Banded Lampeye** — *Aplocheilichthys spilauchen* · Killifish · Brackish · `aplocheilichthys-spilauchen`
-- **Smallmouth Hardyhead** — *Atherinosoma microstoma* · Hardyheads and silversides · Freshwater, Brackish, Marine · `atherinosoma-microstoma`
-- **Black Bream** — *Acanthopagrus butcheri* · Seabreams · Brackish, Marine · `acanthopagrus-butcheri`
-- **Pacific Blue-eye** — *Pseudomugil signifer* · Rainbowfish · Freshwater, Brackish, Marine · `pseudomugil-signifer`
-- **Ocellated River Goby** — *Awaous ocellaris* · Gobies · Freshwater, Brackish, Marine · `awaous-ocellaris`
-- **Freshwater Mangrove Goby** — *Mugilogobius notospilus* · Gobies · Freshwater, Brackish, Marine · `mugilogobius-notospilus`
-- **Spangled Perch** — *Leiopotherapon unicolor* · Grunters · Freshwater, Brackish · `leiopotherapon-unicolor`
-- **Congolli** — *Pseudaphritis urvillii* · Flatheads and flounders · Freshwater, Brackish · `pseudaphritis-urvillii`
-- **Australian Bass** — *Percalates novemaculeatus* · Other freshwater fish · Freshwater, Brackish · `percalates-novemaculeatus`
-- **Bullrout** — *Notesthes robusta* · Other freshwater fish · Freshwater, Brackish · `notesthes-robusta`
-- **Flathead Gudgeon** — *Philypnodon grandiceps* · Gudgeons · Freshwater, Brackish · `philypnodon-grandiceps`
-- **Wrestling Halfbeak** — *Dermogenys pusilla* · Halfbeaks · Freshwater, Brackish · `dermogenys-pusilla`
-- **Flagfish** — *Jordanella floridae* · Killifish · Freshwater, Brackish · `jordanella-floridae`
+- **Smallmouth Hardyhead** — *Atherinosoma microstoma* · Hardyheads and silversides · Freshwater · `atherinosoma-microstoma`
+- **Black Bream** — *Acanthopagrus butcheri* · Seabreams · Brackish · `acanthopagrus-butcheri`
+- **Pacific Blue-eye** — *Pseudomugil signifer* · Rainbowfish · Freshwater · `pseudomugil-signifer`
+- **Ocellated River Goby** — *Awaous ocellaris* · Gobies · Freshwater · `awaous-ocellaris`
+- **Freshwater Mangrove Goby** — *Mugilogobius notospilus* · Gobies · Freshwater · `mugilogobius-notospilus`
+- **Spangled Perch** — *Leiopotherapon unicolor* · Grunters · Freshwater · `leiopotherapon-unicolor`
+- **Congolli** — *Pseudaphritis urvillii* · Flatheads and flounders · Freshwater · `pseudaphritis-urvillii`
+- **Australian Bass** — *Percalates novemaculeatus* · Other freshwater fish · Freshwater · `percalates-novemaculeatus`
+- **Bullrout** — *Notesthes robusta* · Other freshwater fish · Freshwater · `notesthes-robusta`
+- **Flathead Gudgeon** — *Philypnodon grandiceps* · Gudgeons · Freshwater · `philypnodon-grandiceps`
+- **Wrestling Halfbeak** — *Dermogenys pusilla* · Halfbeaks · Freshwater · `dermogenys-pusilla`
+- **Flagfish** — *Jordanella floridae* · Killifish · Freshwater · `jordanella-floridae`
 - **Blue-green chromis** — *Chromis viridis* · Damselfish · Marine · `blue-green-chromis`
 - **Banggai cardinalfish** — *Pterapogon kauderni* · Other marine fish · Marine · `pterapogon-kauderni`
 - **Pajama cardinalfish** — *Sphaeramia nematoptera* · Other marine fish · Marine · `sphaeramia-nematoptera`
@@ -1361,7 +1361,7 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Yellowtail damselfish** — *Chrysiptera parasema* · Damselfish · Marine · `chrysiptera-parasema`
 - **Flame angelfish** — *Centropyge loriculus* · Reef fish · Marine · `centropyge-loriculus`
 - **Emperor angelfish** — *Pomacanthus imperator* · Reef fish · Marine · `pomacanthus-imperator`
-- **Copperband butterflyfish** — *Chelmon rostratus* · Reef fish · Brackish, Marine · `chelmon-rostratus`
+- **Copperband butterflyfish** — *Chelmon rostratus* · Reef fish · Brackish · `chelmon-rostratus`
 - **Raccoon butterflyfish** — *Chaetodon lunula* · Reef fish · Marine · `chaetodon-lunula`
 - **Sea goldie** — *Pseudanthias squamipinnis* · Other marine fish · Marine · `pseudanthias-squamipinnis`
 - **Flame hawkfish** — *Neocirrhites armatus* · Reef fish · Marine · `neocirrhites-armatus`
