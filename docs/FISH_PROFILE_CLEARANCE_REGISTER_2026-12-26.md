@@ -665,8 +665,8 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Anapu Panaqolus** — *Panaqolus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l403`
 - **Anapu Tiger Pleco** — *Panaqolus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l374`
 - **Lujan's Peckoltia (L127 / L207)** — *Peckoltia lujani* · Plecos & suckermouth catfish · Freshwater · `pleco-l127`
-- **Orange-fin Pleco (L208)** — *Ancistomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l208`
-- **L210 Ancistomus** — *Ancistomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l210`
+- **Orange-fin False Shield Pleco (L208)** — *Ancistomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l208`
+- **Rondônia False Shield Pleco (L210)** — *Ancistomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l210`
 - **Ancistrus Aguaboensis** — *Ancistrus aguaboensis* · Plecos & suckermouth catfish · Freshwater · `pleco-l032`
 - **Mana Bristlenose (L043)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l043`
 - **Cacao Bristlenose (L045)** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l045`
@@ -1046,7 +1046,7 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Recife Hypostomus (LDA11)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda11`
 - **Recife Hypostomus (LDA24)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda24`
 - **Red-fin Lasiancistrus** — *Lasiancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l178`
-- **Red-spot Bristlenose** — *Ancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l110`
+- **Red-spotted Bristlenose (L110 / L157)** — *Ancistrus maximus* · Plecos & suckermouth catfish · Freshwater · `pleco-l110`
 - **Rio Branco Pseudancistrus** — *Pseudancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l438`
 - **Rio de Janeiro Aphanotorulus** — *Aphanotorulus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda100`
 - **Rio de Janeiro Hypostomus (LDA98)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda98`
@@ -1166,7 +1166,7 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **White-spot Rubbernose Pleco** — *Chaetostoma sp. 'rio zuata' (Orinoco)* · Plecos & suckermouth catfish · Freshwater · `pleco-l187-c`
 - **Wolverine Pleco** — *Hopliancistrus wolverine* · Plecos & suckermouth catfish · Freshwater · `pleco-l017`
 - **Woodeating Lasiancistrus** — *Lasiancistrus tentaculatus* · Plecos & suckermouth catfish · Freshwater · `pleco-l092`
-- **Worm-line Peckoltia** — *Peckoltia braueri* · Plecos & suckermouth catfish · Freshwater · `pleco-l121`
+- **Worm-line Dwarf Pleco (L121)** — *Peckoltia sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l121`
 - **Xavante Stream Pleco** — *Hopliancistrus xavante* · Plecos & suckermouth catfish · Freshwater · `pleco-l422`
 - **Xingu Ancistrini (LDA39)** — *Ancistrini sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda39`
 - **Xingu Ancistrini Pleco** — *Ancistrini sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l252`
@@ -1436,10 +1436,12 @@ The active fish inventory and image backlog now use source-supported names inste
 - L156 is Cametá Bristlenose.
 - L159 is *Ancistrus luzia*, commonly called Altamira Ancistrus; retain the accepted species identity in the scientific-name field/profile.
 - L180 is Flat white-spot Bristlenose; it remains separate from L100.
-- L208 is Orange-fin Pleco, *Ancistomus* sp.
-- L210 remains a separate *Ancistomus* sp. record and is labelled by its identifier because no reliable distinctive English common name was established here.
+- L110 and L157 are the same *Ancistrus maximus* identity; keep one Red-spotted Bristlenose record and make L157 a searchable alias of L110.
+- L121 is a distinct Guyana *Peckoltia* form, not *P. braueri*. L-Welse gives the translated trade synonym “Worm-line Dwarf Pleco”; keep it separate from L135 (a likely related locality form) and L305 (*P. braueri*).
+- L208 is Orange-fin False Shield Pleco, a translation of the specialist German name for *Ancistomus* sp. L208.
+- L210 is Rondônia False Shield Pleco, a translation of the specialist German name for *Ancistomus* sp. L210; keep it distinct from L208.
 
-Sources checked: Ancistrus.at species pages for L089, L100/LDA075, L111, L125, L148, L149, L156 and L180; Catfish Codex and the 2022 species description for L159; L-Welse and Welsfans for L208/L210; ScotCat and the L-number lists for cross-checks. This pass does not change taxonomy or alias allocations.
+Sources checked: Ancistrus.at species pages for L089, L100/LDA075, L111, L125, L148, L149, L156 and L180; Catfish Codex and the 2022 species description for L159; L-Welse and Welsfans for L110/L157, L121/L135/L305 and L208/L210; ScotCat and the L-number lists for cross-checks. This correction changes the L110/L157 alias allocation and corrects the L121 identification; no catalogue rows are removed.
 
 
 **Inventory checkpoint:** the current bounded `Complete fish inventory` section contains **515** pleco/suckermouth catalogue rows. This is the active register count; it is not a count of formally described species. Earlier 524 and image-backlog 510 figures are older snapshots or a different image-queue count and must not be used as the current active listing total.
