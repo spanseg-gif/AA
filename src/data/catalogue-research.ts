@@ -5638,31 +5638,31 @@ const TFA_INVERTEBRATE_CROSSCHECKS: Record<string, { url: string; notes: string[
     "TFA's snail guide supports an above-water egg-laying clutch, omnivorous feeding and a need for calcium/minerals; do not assume the same water range applies to every Pomacea species."
   ]},
   'vittina-natalensis': { url: 'https://tropicalfishandaquariums.com/snails/', notes: [
-    'TFA's Nerite guide cross-checks adult freshwater maintenance and grazing behaviour. Nerite eggs may be laid on hard surfaces but larvae need brackish/marine development; do not promise a freshwater breeding colony.'
+    "TFA's Nerite guide cross-checks adult freshwater maintenance and grazing behaviour. Nerite eggs may be laid on hard surfaces but larvae need brackish/marine development; do not promise a freshwater breeding colony."
   ]},
   'planorbella-duryi': { url: 'https://tropicalfishandaquariums.com/snails/', notes: [
-    'TFA's Ramshorn guide supports freshwater placement and omnivorous grazing/scavenging. Population growth is strongly linked to available food; avoid presenting them as a guaranteed algae-control solution.'
+    "TFA's Ramshorn guide supports freshwater placement and omnivorous grazing/scavenging. Population growth is strongly linked to available food; avoid presenting them as a guaranteed algae-control solution."
   ]},
   'anentome-helena': { url: 'https://tropicalfishandaquariums.com/snails/', notes: [
-    'TFA's Assassin Snail guide confirms predation on other snails. Do not house with a deliberately maintained ornamental snail colony or assume it will only eat pest snails.'
+    "TFA's Assassin Snail guide confirms predation on other snails. Do not house with a deliberately maintained ornamental snail colony or assume it will only eat pest snails."
   ]},
   'melanoides-tuberculata': { url: 'https://tropicalfishandaquariums.com/snails/', notes: [
-    'TFA's Malaysian Trumpet Snail guide supports burrowing behaviour and nocturnal substrate activity. Population growth tracks available food; do not treat it as a substitute for substrate cleaning or feeding control.'
+    "TFA's Malaysian Trumpet Snail guide supports burrowing behaviour and nocturnal substrate activity. Population growth tracks available food; do not treat it as a substitute for substrate cleaning or feeding control."
   ]},
   'asolene-spixii': { url: 'https://tropicalfishandaquariums.com/snails/', notes: [
-    'TFA's Spixi Snail guide supports freshwater placement and an omnivorous diet. Keep plant-eating and snail-egg predation in compatibility notes; do not assume it is safe with all soft-leaved plants or snail species.'
+    "TFA's Spixi Snail guide supports freshwater placement and an omnivorous diet. Keep plant-eating and snail-egg predation in compatibility notes; do not assume it is safe with all soft-leaved plants or snail species."
   ]},
   'lymnaea-stagnalis': { url: 'https://tropicalfishandaquariums.com/snails/', notes: [
-    'TFA's Great Pond Snail guide supports freshwater placement and a broad scavenging/herbivorous diet. Keep water-quality and population management notes species-specific; do not merge it with Physella bladder snails.'
+    "TFA's Great Pond Snail guide supports freshwater placement and a broad scavenging/herbivorous diet. Keep water-quality and population management notes species-specific; do not merge it with Physella bladder snails."
   ]},
   'cipangopaludina-japonica': { url: 'https://tropicalfishandaquariums.com/snails/', notes: [
-    'TFA's Japanese Trapdoor Snail guide supports freshwater placement and livebearing reproduction. Adult size, temperature and substrate details must remain species-specific rather than copied from small pest snails.'
+    "TFA's Japanese Trapdoor Snail guide supports freshwater placement and livebearing reproduction. Adult size, temperature and substrate details must remain species-specific rather than copied from small pest snails."
   ]},
   'tylomelania-orange-rabbit-trade': { url: 'https://tropicalfishandaquariums.com/snails/', notes: [
-    'TFA's Rabbit Snail guide cross-checks Tylomelania as warm-water Sulawesi snails. Retain trade-form uncertainty for orange rabbit stock and do not transfer one Tylomelania species' exact water range to another.'
+    "TFA's Rabbit Snail guide cross-checks Tylomelania as warm-water Sulawesi snails. Retain trade-form uncertainty for orange rabbit stock and do not transfer one Tylomelania species' exact water range to another."
   ]},
   'tylomelania-patriarchalis': { url: 'https://tropicalfishandaquariums.com/snails/', notes: [
-    'TFA's Rabbit Snail guide cross-checks warm, mineral-rich Sulawesi habitat and slow reproduction. Keep T. patriarchalis separate from unidentified orange Tylomelania trade forms.'
+    "TFA's Rabbit Snail guide cross-checks warm, mineral-rich Sulawesi habitat and slow reproduction. Keep T. patriarchalis separate from unidentified orange Tylomelania trade forms."
   ]}
 };
 export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = (CATALOGUE_RESEARCH_CANDIDATES_BASE.map<CatalogueResearchCandidate>(candidate => ({
