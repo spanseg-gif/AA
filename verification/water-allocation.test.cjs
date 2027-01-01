@@ -356,7 +356,7 @@ test('Freshwater Batch 93 adds 15 unique freshwater-only candidates after legal 
 
 test('Brackish fish with a researched fallback subcategory have a visible taxonomy destination', () => {
   assert.match(taxonomy, /'Other brackish fish'/, 'Brackish Fish taxonomy must expose its explicit fallback group');
-  const fallbackRecords = [...catalogueResearch.matchAll(/id: '([^']+)'[\\s\\S]{0,500}?subcategory: 'Other brackish fish'[\\s\\S]{0,300}?waterTypes: \\[([^\\]]+)\\]/g)];
+  const fallbackRecords = [...catalogueResearch.matchAll(/id: '([^']+)'[\s\S]{0,500}?subcategory: 'Other brackish fish'[\s\S]{0,300}?waterTypes: \[([^\]]+)\]/g)];
   assert.ok(fallbackRecords.length > 0, 'At least one brackish candidate should exercise the fallback group');
   for (const [, id, waterTypes] of fallbackRecords) {
     assert.match(waterTypes, /Brackish/, id + ' must retain a brackish water allocation');
