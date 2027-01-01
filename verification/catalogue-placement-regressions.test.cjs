@@ -56,6 +56,11 @@ test('fish families are assigned to their correct freshwater groups', () => {
     'barbodes-everetti': 'Barbs',
     'dermogenys-pusilla': 'Halfbeaks',
     'nannostomus-beckfordi': 'Pencilfish',
+    'datnioides-microlepis': 'Tigerfish & datnoids',
+    'datnioides-undecimradiatus': 'Tigerfish & datnoids',
+    'leiopotherapon-unicolor': 'Grunters',
+    'pseudaphritis-urvillii': 'Flatheads and flounders',
+    'catathyridium-jenynsii': 'Flatheads and flounders',
   };
   for (const [id, group] of Object.entries(expected)) {
     assert.equal(byId.get(id)?.group, group, id + ' must be in ' + group);
@@ -107,7 +112,7 @@ test('brackish and mixed-water fish use an appropriate existing group', () => {
   for (const [id, group] of Object.entries(expected)) {
     assert.equal(byId.get(id)?.group, group, id + ' must be in ' + group);
   }
-  for (const group of ['Pencilfish', 'Ricefish', 'Glassfish and perchlets', 'Flatheads and flounders', 'Mullets']) {
+  for (const group of ['Pencilfish', 'Ricefish', 'Glassfish and perchlets', 'Flatheads and flounders', 'Mullets', 'Grunters', 'Tigerfish & datnoids']) {
     assert.ok(taxonomy.includes(group), 'Freshwater taxonomy must expose ' + group);
   }
   for (const group of ['Rainbowfish', 'Ricefish', 'Glassfish and perchlets', 'Hardyheads and silversides']) {
