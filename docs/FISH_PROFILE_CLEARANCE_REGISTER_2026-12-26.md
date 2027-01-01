@@ -705,8 +705,8 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Baryancistrus Hadrostomus** — *Baryancistrus hadrostomus* · Plecos & suckermouth catfish · Freshwater · `pleco-l219`
 - **Baryancistrus Niveatus Pleco** — *Baryancistrus niveatus* · Plecos & suckermouth catfish · Freshwater · `pleco-l026`
 - **Xingu Baryancistrus** — *Baryancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l019`
-- **Baryancistrus Pleco (L057)** — *Baryancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l057`
-- **Baryancistrus Pleco (L084)** — *Baryancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l084`
+- **L057 Baryancistrus** — *Baryancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l057`
+- **L084 Baryancistrus** — *Baryancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l084`
 - **Belém Cactus Pleco** — *Pseudacanthicus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda85`
 - **Belém Hypostomus** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-lda83`
 - **Big White-spot Bulldog Pleco** — *Dolichancistrus setosus* · Plecos & suckermouth catfish · Freshwater · `pleco-l225`
@@ -830,20 +830,20 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Huallaga Panaqolus** — *Panaqolus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l351`
 - **Huallaga Titan Panaque** — *Panaque cf. titan* · Plecos & suckermouth catfish · Freshwater · `pleco-l418`
 - **Hypancistrus Furunculus Pleco** — *Hypancistrus furunculus* · Plecos & suckermouth catfish · Freshwater · `pleco-l199`
-- **Hypancistrus Pleco (L158)** — *Hypancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l158`
-- **Hypancistrus Pleco (L297)** — *Hypancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l297`
+- **Demini Angelicus Pleco (L158)** — *Hypancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l158`
+- **L297 Hypancistrus** — *Hypancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l297`
 - **Yellow Zebra Pleco** — *Hypancistrus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l401`
-- **Hypostomus Pleco (L054)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l054`
-- **Hypostomus Pleco (L060)** — *Hypostomus cf. nematopterus* · Plecos & suckermouth catfish · Freshwater · `pleco-l060`
-- **Hypostomus Pleco (L078)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l078`
-- **Hypostomus Pleco (L087)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l087`
-- **Hypostomus Pleco (L101)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l101`
-- **Hypostomus Pleco (L112)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l112`
-- **Hypostomus Pleco (L117)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l117`
-- **Hypostomus Pleco (L118)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l118`
-- **Hypostomus Pleco (L119)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l119`
-- **Hypostomus Pleco (L130)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l130`
-- **Hypostomus Pleco (L131)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l131`
+- **L054 Hypostomus** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l054`
+- **L060 Hypostomus** — *Hypostomus cf. nematopterus* · Plecos & suckermouth catfish · Freshwater · `pleco-l060`
+- **L078 Hypostomus** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l078`
+- **Iron-faced Pleco (L087)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l087`
+- **Goiás Pleco (L101)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l101`
+- **Trombetas Pleco (L112)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l112`
+- **L117 Hypostomus** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l117`
+- **L118 Hypostomus** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l118`
+- **L119 Hypostomus** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l119`
+- **L130 Hypostomus** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l130`
+- **L131 Hypostomus** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l131`
 - **Hypostomus Pleco (L132)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l132`
 - **Hypostomus Pleco (L138)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l138`
 - **Hypostomus Pleco (L139)** — *Hypostomus sp.* · Plecos & suckermouth catfish · Freshwater · `pleco-l139`
@@ -1444,6 +1444,19 @@ Sources checked: Ancistrus.at species pages for L089, L100/LDA075, L111, L125, L
 
 **Inventory checkpoint:** the current bounded `Complete fish inventory` section contains **516** pleco/suckermouth catalogue rows. This is the active register count; it is not a count of formally described species. Earlier 524 and image-backlog 510 figures are older snapshots or a different image-queue count and must not be used as the current active listing total.
 
+
+## Pleco common-name audit — generic-label round 1 — 1 January 2027
+
+Fifteen additional genus-plus-“Pleco” labels were replaced in the active register. Where the specialist sources did not establish a distinctive English common name, the catalogue now uses the L-number plus genus rather than inventing a common name.
+
+- L087: Iron-faced Pleco — Welsfans lists “Iron-faced Pleco” as the English name for *Hypostomus* sp. L087.
+- L101: Goiás Pleco — Welsfans gives the locality name Goiás-Schilderwels; retained as a plain-English locality label. Do not merge with LDA100, which is listed as *Squaliforma* sp.
+- L112: Trombetas Pleco — Welsfans gives Trombetas-Schilderwels for *Hypostomus* sp. L112.
+- L158: Demini Angelicus Pleco — sources disagree on whether L158 is a form/identifier within the L136 complex. It remains a separate searchable record pending a stronger taxonomic decision; no alias merge was made.
+- L057, L084, L054, L060, L078, L297, L117, L118, L119, L130 and L131: no sufficiently supported distinctive English common name was established in this pass. The code-led genus label is retained instead of a generic “Genus Pleco” placeholder.
+
+Source cross-checks: Welsfans L-number database; ScotCat L136/L158 and L297 pages; Catfish Codex L136/L158 account; specialist L-number references. No records were merged or deleted in this round.
+
 ## Verification status
 
 - Source inventory and identity deduplication: Completed in GitHub source.
@@ -1988,7 +2001,7 @@ Ten existing pleco research-candidate records now have species-level research ap
 - **Atabapo Vampire Pleco** — *Leporacanthicus* sp. L473 · `pleco-l473`
 - **Bahian Pareiorhaphis** — *Pareiorhaphis bahianus* LDA17 · `pleco-lda17`
 - **Baryancistrus Hadrostomus** — *Baryancistrus hadrostomus* L219/L323/L324 · `pleco-l219`
-- **Baryancistrus Pleco (L084)** — *Baryancistrus* sp. L084 · `pleco-l084`
+- **L084 Baryancistrus** — *Baryancistrus* sp. L084 · `pleco-l084`
 - **Belém Cactus Pleco** — *Pseudacanthicus* sp. LDA85 · `pleco-lda85`
 - **Belém Hypostomus** — *Hypostomus* sp. LDA83 · `pleco-lda83`
 - **Big White-spot Bulldog Pleco** — *Dolichancistrus setosus* L225 · `pleco-l225`
