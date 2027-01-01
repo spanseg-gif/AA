@@ -11632,3 +11632,59 @@ for (const id of TFA_CORYDORAS_CROSSCHECK_IDS) {
   };
 }
 
+
+
+// Cross-apply TF&A's group-level findings to existing tetras and livebearers without replacing species-specific ranges.
+function applyTfaGroupCrossCheck(ids: string[], label: string, url: string, notes: string[]) {
+  for (const id of ids) {
+    const current = FISH_RESEARCH_PROFILES[id] ?? createPendingFishResearchProfile(id);
+    const existingNotes = current.appliedResearchNotes ?? [];
+    const existingSources = current.sources ?? [];
+    const alreadyApplied = existingNotes.some((entry) => entry.section === label);
+    const hasSource = existingSources.some((source) => source.url === url);
+    FISH_RESEARCH_PROFILES[id] = {
+      ...current,
+      sources: hasSource ? existingSources : [...existingSources, { label, url }],
+      appliedResearchNotes: alreadyApplied ? existingNotes : [...existingNotes, { section: label, notes }]
+    };
+  }
+}
+const TFA_TETRA_CROSSCHECK_IDS = [
+  "hyphessobrycon-amandae", "paracheirodon-simulans", "paracheirodon-innesi", "paracheirodon-axelrodi",
+  "hemigrammus-erythrozonus", "hyphessobrycon-herbertaxelrodi", "pristella-maxillaris",
+  "hyphessobrycon-flammeus", "petitella-rhodostoma", "megalamphodus-sweglesi", "megalamphodus-megalopterus",
+  "hyphessobrycon-eques", "gymnocorymbus-ternetzi", "hyphessobrycon-pulchripinnis", "nematobrycon-palmeri",
+  "bario-sanctaefilomenae", "makunaima-pittieri", "megalamphodus-erythrostigma", "hyphessobrycon-columbianus",
+  "aphyocharax-anisitsi", "phenacogrammus-interruptus", "psalidodon-anisitsi", "astyanax-mexicanus",
+  "nannostomus-beckfordi", "gasteropelecus-sternicla", "metynnis-argenteus"
+];
+applyTfaGroupCrossCheck(TFA_TETRA_CROSSCHECK_IDS, "Tropical Fish & Aquariums — Tetra group comparison", "https://tropicalfishandaquariums.com/tetras/", [
+  "Use the species-specific schooling recommendation; most small tetras need at least six, with larger groups often improving natural shoaling and confidence. Do not count mixed species as one school.",
+  "Tetra water requirements vary widely. Use the individual profile's researched temperature, pH and hardness; do not apply a single family-wide range to every species.",
+  "Feeding: rotate fine prepared foods with suitably sized live/frozen foods such as Daphnia, Artemia and small insect larvae. Feed measured portions once or twice daily, ensure all fish get access and remove uneaten food.",
+  "Most small tetras are egg scatterers with no parental care. Protect eggs from adults and use species-specific spawning conditions and fry first foods; do not transfer one species' egg count or hatch time to another.",
+  "Compatibility varies: some species are boisterous or fin-nippy, while others are shy and sensitive to poor water quality. Match tank mates to the species' activity, adult size and water requirements."
+]);
+const TFA_LIVEBEARER_CROSSCHECK_IDS = [
+  "poecilia-reticulata", "poecilia-sphenops", "xiphophorus-maculatus", "xiphophorus-hellerii",
+  "heterandria-formosa", "poecilia-wingei", "gambusia-affinis", "limia-melanogaster"
+];
+applyTfaGroupCrossCheck(TFA_LIVEBEARER_CROSSCHECK_IDS, "Tropical Fish & Aquariums — Livebearer group comparison", "https://tropicalfishandaquariums.com/livebearers/", [
+  "Livebearer water requirements are not interchangeable. Many prefer harder, alkaline freshwater, but each species' own researched temperature, pH and hardness range takes priority; retain a single primary water category.",
+  "For mixed-sex groups, persistent male courtship can exhaust females. A female-biased ratio (often one male to two or three females) and dense plant cover are useful where species behaviour supports it; do not apply this ratio to every species automatically.",
+  "Livebearers are omnivorous. Rotate quality prepared foods with plant/spirulina foods and suitably sized live/frozen invertebrates. Feed measured adult portions once or twice daily; fry need several small feeds and microscopic first foods.",
+  "Females produce live young after internal fertilisation. Gestation, brood size and intervals vary by species. Adults may eat fry; dense plants and floating cover improve survival, but do not promise a self-sustaining colony.",
+  "Guppies and Endler's livebearers can hybridise; platies and swordtails may also hybridise. Keep pure species or locality lines separate when maintaining reliable identities. Mosquitofish are more predatory and aggressive than typical community livebearers."
+]);
+applyTfaGroupCrossCheck(["megalechis-thoracata"], "Tropical Fish & Aquariums — Hoplo catfish cross-check", "https://tropicalfishandaquariums.com/catfish/hoplo-catfish/", [
+  "TFA's Hoplo guide supports a large, calm bottom-dweller with fine sand, caves and strong filtration. Keep the species' adult size and tank footprint visible; do not treat it as a small Corydoras substitute.",
+  "Feed sinking omnivore foods and ensure food reaches the bottom; remove leftovers promptly. Confirm sexing and breeding claims with specialist sources before publishing exact ratios or fry schedules."
+]);
+applyTfaGroupCrossCheck(["osteogaster-sp-cw010"], "Tropical Fish & Aquariums — Gold Laser Cory CW010 cross-check", "https://tropicalfishandaquariums.com/catfish/laser-cory/", [
+  "TFA distinguishes Gold Laser CW010 from Green Laser CW009 as separate undescribed aeneus-group trade lineages. Keep CW010 separate from CW009 and do not merge their records.",
+  "TFA's laser-Cory temperature, pH, GH and KH figures are genus-group guidance only; retain CW010-specific uncertainty where independent sources do not confirm a parameter."
+]);
+applyTfaGroupCrossCheck(["farlowella-spp"], "Tropical Fish & Aquariums — Twig Catfish cross-check", "https://tropicalfishandaquariums.com/catfish/twig-catfish/", [
+  "TFA's Twig Catfish guide identifies Farlowella vittata. AA currently retains a genus-level Farlowella trade group; do not assign every unidentified Farlowella specimen to F. vittata without diagnostic confirmation.",
+  "Twig catfish need a mature, highly oxygenated aquarium with gentle flow, smooth surfaces and stable water. Feed biofilm and algae-based foods deliberately; do not assume they survive on algae alone."
+]);
