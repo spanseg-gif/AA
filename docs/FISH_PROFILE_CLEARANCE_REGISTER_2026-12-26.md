@@ -1624,6 +1624,13 @@ Sources: ScotCat — https://www.scotcat.com/loricariidae/aphanotorulus_emargina
 - **Ocellatus Shell Dweller** — *Lamprologus ocellatus* · Cichlids · Freshwater · `lamprologus-ocellatus`
 - **Brevis Shell Dweller** — *Lamprologus brevis* · Cichlids · Freshwater · `lamprologus-brevis`
 
+- **Chocolate Gourami** — *Sphaerichthys osphromenoides* · Gouramis · Freshwater · `sphaerichthys-osphromenoides`
+- **Croaking Gourami** — *Trichopsis vittata* · Gouramis · Freshwater · `trichopsis-vittata`
+- **Banded Gourami** — *Trichogaster fasciata* · Gouramis · Freshwater · `trichogaster-fasciata`
+- **Climbing Perch** — *Anabas testudineus* · Climbing perches · Freshwater · `anabas-testudineus`
+- **Moonlight Gourami** — *Trichopodus microlepis* · Gouramis · Freshwater · `trichopodus-microlepis`
+- **Giant Gourami** — *Osphronemus goramy* · Gouramis · Freshwater · `osphronemus-goramy`
+
 ## Verification status
 
 - Source inventory and identity deduplication: Completed in GitHub source.
