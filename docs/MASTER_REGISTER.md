@@ -2380,3 +2380,13 @@ Batch 91 contains 15 unique Freshwater-only fish: Glowlight Danio, Three-spot Go
 - Retained species-level cross-checks for shrimp, snails, crabs, crayfish and clams. Important distinctions include Amano larval brackish development, nerite eggs not hatching in freshwater, filter-feeder food/current needs, semi-terrestrial vampire crabs, and the brackish/semi-land Red Claw Crab.
 - Preserved AA's Mystery Snail identification as *Pomacea diffusa* rather than copying TF&A's *P. bridgesii* label; kept Tylomelania and Geosesarma trade groups provisional where species identity varies.
 - Full comparison: `research/catalogue/invertebrates/TFA_INVERTEBRATE_CROSSCHECK_2027-01-01.md`.
+
+
+## 2027-01-01 — Tropical Fish & Aquariums rainbowfish and blue-eye comparison batch 05
+
+- Compared the 18 TF&A rainbowfish/blue-eye table entries and its additional Iranian Red Rainbowfish guide against AA's current freshwater inventory.
+- Added six missing species: Forktail Blue-eye (*Pseudomugil furcatus*), Kamaka Rainbowfish (*Melanotaenia kamaka*), Australian Rainbowfish (*M. fluviatilis*), Emerald Rainbowfish (*M. splendida*), Banded Rainbowfish (*M. trifasciata*) and Parkinsoni Rainbowfish (*M. parkinsoni*).
+- Applied TF&A family-level setup, shoaling, feeding, breeding, hybridisation and compatibility findings to ten active AA rainbowfish/blue-eye profiles.
+- Kept Red Neon Blue-eye, Paskai, Celebes, Yellow, Madagascar, Millennium and Red Rainbowfish out of the active catalogue following conservation review. Iranian Red remains unresolved because its trade identity is unclear. The generic Pseudomugil row was not treated as a species.
+- Kept Australian Rainbowfish (*M. fluviatilis*) separate from *M. duboulayi*; kept former *M. splendida inornata* within *M. splendida*; recorded locality-form and hybridisation cautions for *M. splendida* and *M. trifasciata*.
+- Full comparison: `research/catalogue/fish/TFA_RAINBOWFISH_CROSSCHECK_2027-01-01.md`.
