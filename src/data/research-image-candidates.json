@@ -1792,13 +1792,14 @@
     "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Ambassis nalua. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
   },
   "acentrogobius-viridipunctatus": {
-    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/350464164/medium.jpeg",
-    "imageSourceUrl": "https://www.inaturalist.org/observations/198799429",
-    "imageCredit": "(c) Samuel GUIRAUDOU, some rights reserved (CC BY)",
-    "imageLicense": "CC BY (version recorded by iNaturalist)",
-    "imageStatus": "needs_review",
-    "imageReviewedAt": "2026-12-27",
-    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Acentrogobius viridipunctatus. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
+    "imageUrl": "/AA/images/catalogue/user-uploads/acentrogobius-viridipunctatus-main-20270101124900-cee7867aa5.webp",
+    "imageSourceUrl": "https://spanseg-gif.github.io/AA/images/catalogue/user-uploads/acentrogobius-viridipunctatus-main-20270101124900-cee7867aa5.webp",
+    "imageCredit": "Aquarium Adventures (AI-generated)",
+    "imageLicense": "Reuse permission granted by Aquarium Adventures — may be reused anywhere, at any time.",
+    "imageStatus": "generated_ai_user_confirmed_exact",
+    "imageReviewedAt": "2027-01-01",
+    "imageNotes": "Exact species match confirmed by the Aquarium Adventures project owner. GitHub file: /AA/images/catalogue/user-uploads/acentrogobius-viridipunctatus-main-20270101124900-cee7867aa5.webp",
+    "imageMatchType": "exact"
   },
   "nimbochromis-venustus": {
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Nimbochromis_venustus_by_MKOliver.jpg?width=900",
@@ -3339,13 +3340,14 @@
     "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Danio albolineatus. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
   },
   "tanichthys-albonubes": {
-    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/776790555/medium.jpg",
-    "imageSourceUrl": "https://www.inaturalist.org/observations/421303872",
-    "imageCredit": "(c) Royce, some rights reserved (CC BY)",
-    "imageLicense": "CC BY (version recorded by iNaturalist)",
-    "imageStatus": "needs_review",
-    "imageReviewedAt": "2026-12-30",
-    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Tanichthys albonubes. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
+    "imageUrl": "/AA/images/catalogue/user-uploads/tanichthys-albonubes-main-20270101132514-ba10c0258b.webp",
+    "imageSourceUrl": "https://spanseg-gif.github.io/AA/images/catalogue/user-uploads/tanichthys-albonubes-main-20270101132514-ba10c0258b.webp",
+    "imageCredit": "Aquarium Adventures (AI-generated)",
+    "imageLicense": "Reuse permission granted by Aquarium Adventures — may be reused anywhere, at any time.",
+    "imageStatus": "generated_ai_user_confirmed_exact",
+    "imageReviewedAt": "2027-01-01",
+    "imageNotes": "Exact species match confirmed by the Aquarium Adventures project owner. GitHub file: /AA/images/catalogue/user-uploads/tanichthys-albonubes-main-20270101132514-ba10c0258b.webp",
+    "imageMatchType": "exact"
   },
   "trichopsis-pumila": {
     "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/771263651/medium.jpg",
@@ -3807,16 +3809,16 @@
     "imageNotes": "Scientific-name match found through an individual Wikimedia Commons file search. Licence metadata was present; human visual identity review is still required."
   },
   "danio-choprae": {
-    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/21/Danio_choprae.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Danio_choprae.JPG",
-    "imageCredit": "Neale Monks at English Wikipedia",
-    "imageLicense": "CC BY-SA 3.0",
-    "imageStatus": "needs_review",
+    "imageUrl": "/AA/images/catalogue/user-uploads/danio-choprae-main-20270101125933-ad9665d3a3.webp",
+    "imageSourceUrl": "https://spanseg-gif.github.io/AA/images/catalogue/user-uploads/danio-choprae-main-20270101125933-ad9665d3a3.webp",
+    "imageCredit": "Aquarium Adventures (AI-generated)",
+    "imageLicense": "Reuse permission granted by Aquarium Adventures — may be reused anywhere, at any time.",
+    "imageStatus": "generated_ai_user_confirmed_exact",
     "imageMatchType": "exact",
     "imageTargetId": "danio-choprae",
     "imageTargetScientificName": "Danio choprae",
-    "imageReviewedAt": "2026-12-31",
-    "imageNotes": "Scientific-name match found through an individual Wikimedia Commons file search. Licence metadata was present; human visual identity review is still required."
+    "imageReviewedAt": "2027-01-01",
+    "imageNotes": "Exact species match confirmed by the Aquarium Adventures project owner. GitHub file: /AA/images/catalogue/user-uploads/danio-choprae-main-20270101125933-ad9665d3a3.webp"
   },
   "trichopodus-trichopterus": {
     "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/735823293/medium.jpg",
@@ -3969,13 +3971,14 @@
     "imageNotes": "Retrieved from a GBIF occurrence whose accepted species key exactly matches the catalogue species. Media licence is recorded by GBIF as CC BY-SA 4.0. Human visual identity review is still required before promotion to cleared."
   },
   "hyphessobrycon-herbertaxelrodi": {
-    "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/486874581/medium.jpeg",
-    "imageSourceUrl": "https://www.inaturalist.org/observations/270709716",
-    "imageCredit": "(c) Douglas Lopes, some rights reserved (CC BY)",
-    "imageLicense": "CC BY (version recorded by iNaturalist)",
-    "imageStatus": "needs_review",
-    "imageReviewedAt": "2026-12-31",
-    "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Hyphessobrycon herbertaxelrodi. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
+    "imageUrl": "/AA/images/catalogue/user-uploads/hyphessobrycon-herbertaxelrodi-main-20270101130441-bd539a50a0.webp",
+    "imageSourceUrl": "https://spanseg-gif.github.io/AA/images/catalogue/user-uploads/hyphessobrycon-herbertaxelrodi-main-20270101130441-bd539a50a0.webp",
+    "imageCredit": "Aquarium Adventures (AI-generated)",
+    "imageLicense": "Reuse permission granted by Aquarium Adventures — may be reused anywhere, at any time.",
+    "imageStatus": "generated_ai_user_confirmed_exact",
+    "imageReviewedAt": "2027-01-01",
+    "imageNotes": "Exact species match confirmed by the Aquarium Adventures project owner. GitHub file: /AA/images/catalogue/user-uploads/hyphessobrycon-herbertaxelrodi-main-20270101130441-bd539a50a0.webp",
+    "imageMatchType": "exact"
   },
   "hyphessobrycon-eques": {
     "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/651012788/original.jpg",
@@ -4035,16 +4038,16 @@
     "imageNotes": "Retrieved from a GBIF occurrence whose accepted species key exactly matches the catalogue species. Media licence is recorded by GBIF as CC BY 4.0. Human visual identity review is still required before promotion to cleared."
   },
   "melanotaenia-praecox": {
-    "imageUrl": "https://specify.saiab.ac.za/fileget?coll=Biodiversity+Occurrences&type=O&filename=sp6-2864327845625481688.att.jpg",
-    "imageSourceUrl": "https://www.gbif.org/occurrence/1230430271",
-    "imageCredit": "Kerry-Ann van der Walt",
-    "imageLicense": "CC BY 4.0",
-    "imageStatus": "needs_review",
+    "imageUrl": "/AA/images/catalogue/user-uploads/melanotaenia-praecox-main-20270101133348-5534af0d86.webp",
+    "imageSourceUrl": "https://spanseg-gif.github.io/AA/images/catalogue/user-uploads/melanotaenia-praecox-main-20270101133348-5534af0d86.webp",
+    "imageCredit": "Aquarium Adventures (AI-generated)",
+    "imageLicense": "Reuse permission granted by Aquarium Adventures — may be reused anywhere, at any time.",
+    "imageStatus": "generated_ai_user_confirmed_exact",
     "imageMatchType": "exact",
     "imageTargetId": "melanotaenia-praecox",
     "imageTargetScientificName": "Melanotaenia praecox",
-    "imageReviewedAt": "2026-12-31",
-    "imageNotes": "Retrieved from a GBIF occurrence whose accepted species key exactly matches the catalogue species. Media licence is recorded by GBIF as CC BY 4.0. Human visual identity review is still required before promotion to cleared."
+    "imageReviewedAt": "2027-01-01",
+    "imageNotes": "Exact species match confirmed by the Aquarium Adventures project owner. GitHub file: /AA/images/catalogue/user-uploads/melanotaenia-praecox-main-20270101133348-5534af0d86.webp"
   },
   "botia-striata": {
     "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/174117581/medium.jpg",
@@ -4056,16 +4059,16 @@
     "imageNotes": "Retrieved automatically from an iNaturalist research-grade observation. Exact returned observation taxon: Botia striata. Photo licence code: cc-by. Review the visible specimen against the species diagnosis before promoting to cleared."
   },
   "nematobrycon-palmeri": {
-    "imageUrl": "https://data.nhm.ac.uk/media/13fb760d-c017-4392-a9c9-29249083408f",
-    "imageSourceUrl": "https://www.gbif.org/occurrence/1056054607",
-    "imageCredit": "The Trustees of the Natural History Museum, London",
-    "imageLicense": "CC BY 4.0",
-    "imageStatus": "needs_review",
+    "imageUrl": "/AA/images/catalogue/user-uploads/nematobrycon-palmeri-main-20270101130918-4effa3edc0.webp",
+    "imageSourceUrl": "https://spanseg-gif.github.io/AA/images/catalogue/user-uploads/nematobrycon-palmeri-main-20270101130918-4effa3edc0.webp",
+    "imageCredit": "Aquarium Adventures (AI-generated)",
+    "imageLicense": "Reuse permission granted by Aquarium Adventures — may be reused anywhere, at any time.",
+    "imageStatus": "generated_ai_user_confirmed_exact",
     "imageMatchType": "exact",
     "imageTargetId": "nematobrycon-palmeri",
     "imageTargetScientificName": "Nematobrycon palmeri",
-    "imageReviewedAt": "2026-12-31",
-    "imageNotes": "Retrieved from a GBIF occurrence whose accepted species key exactly matches the catalogue species. Media licence is recorded by GBIF as CC BY 4.0. Human visual identity review is still required before promotion to cleared."
+    "imageReviewedAt": "2027-01-01",
+    "imageNotes": "Exact species match confirmed by the Aquarium Adventures project owner. GitHub file: /AA/images/catalogue/user-uploads/nematobrycon-palmeri-main-20270101130918-4effa3edc0.webp"
   },
   "pristella-maxillaris": {
     "imageUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/464347146/medium.jpeg",
@@ -4413,5 +4416,105 @@
     "imageTargetScientificName": "Tylomelania patriarchalis (Sarasin & Sarasin, 1897)",
     "imageReviewedAt": "2027-01-01",
     "imageNotes": "Retrieved from a GBIF occurrence whose accepted species key exactly matches the catalogue species. Media licence is recorded by GBIF as CC BY 4.0. Human visual identity review is still required before promotion to cleared."
+  },
+  "croilia-mossambica": {
+    "imageUrl": "/AA/images/catalogue/user-uploads/croilia-mossambica-main-20270101121906-26bd6953fb.webp",
+    "imageSourceUrl": "https://spanseg-gif.github.io/AA/images/catalogue/user-uploads/croilia-mossambica-main-20270101121906-26bd6953fb.webp",
+    "imageCredit": "Aquarium Adventures (AI-generated)",
+    "imageLicense": "Reuse permission granted by Aquarium Adventures — may be reused anywhere, at any time.",
+    "imageStatus": "generated_ai_user_confirmed_exact",
+    "imageMatchType": "exact",
+    "imageReviewedAt": "2027-01-01",
+    "imageNotes": "Exact species match confirmed by the Aquarium Adventures project owner. GitHub file: /AA/images/catalogue/user-uploads/croilia-mossambica-main-20270101121906-26bd6953fb.webp"
+  },
+  "pseudogobius-olorum": {
+    "imageUrl": "/AA/images/catalogue/user-uploads/pseudogobius-olorum-main-20270101122433-df7f7a52e1.webp",
+    "imageSourceUrl": "https://spanseg-gif.github.io/AA/images/catalogue/user-uploads/pseudogobius-olorum-main-20270101122433-df7f7a52e1.webp",
+    "imageCredit": "Aquarium Adventures (AI-generated)",
+    "imageLicense": "Reuse permission granted by Aquarium Adventures — may be reused anywhere, at any time.",
+    "imageStatus": "generated_ai_user_confirmed_exact",
+    "imageMatchType": "exact",
+    "imageReviewedAt": "2027-01-01",
+    "imageNotes": "Exact species match confirmed by the Aquarium Adventures project owner. GitHub file: /AA/images/catalogue/user-uploads/pseudogobius-olorum-main-20270101122433-df7f7a52e1.webp"
+  },
+  "brachygobius-sp": {
+    "imageUrl": "/AA/images/catalogue/user-uploads/brachygobius-sp-main-20270101122650-d9c635ba16.webp",
+    "imageSourceUrl": "https://spanseg-gif.github.io/AA/images/catalogue/user-uploads/brachygobius-sp-main-20270101122650-d9c635ba16.webp",
+    "imageCredit": "Aquarium Adventures (AI-generated)",
+    "imageLicense": "Reuse permission granted by Aquarium Adventures — may be reused anywhere, at any time.",
+    "imageStatus": "generated_ai_user_confirmed_exact",
+    "imageMatchType": "exact",
+    "imageReviewedAt": "2027-01-01",
+    "imageNotes": "Exact species match confirmed by the Aquarium Adventures project owner. GitHub file: /AA/images/catalogue/user-uploads/brachygobius-sp-main-20270101122650-d9c635ba16.webp"
+  },
+  "stenogobius-genivittatus": {
+    "imageUrl": "/AA/images/catalogue/user-uploads/stenogobius-genivittatus-main-20270101123301-d453bbf925.webp",
+    "imageSourceUrl": "https://spanseg-gif.github.io/AA/images/catalogue/user-uploads/stenogobius-genivittatus-main-20270101123301-d453bbf925.webp",
+    "imageCredit": "Aquarium Adventures (AI-generated)",
+    "imageLicense": "Reuse permission granted by Aquarium Adventures — may be reused anywhere, at any time.",
+    "imageStatus": "generated_ai_user_confirmed_exact",
+    "imageMatchType": "exact",
+    "imageReviewedAt": "2027-01-01",
+    "imageNotes": "Exact species match confirmed by the Aquarium Adventures project owner. GitHub file: /AA/images/catalogue/user-uploads/stenogobius-genivittatus-main-20270101123301-d453bbf925.webp"
+  },
+  "mugilogobius-rivulus": {
+    "imageUrl": "/AA/images/catalogue/user-uploads/mugilogobius-rivulus-main-20270101123731-212286e16c.webp",
+    "imageSourceUrl": "https://spanseg-gif.github.io/AA/images/catalogue/user-uploads/mugilogobius-rivulus-main-20270101123731-212286e16c.webp",
+    "imageCredit": "Aquarium Adventures (AI-generated)",
+    "imageLicense": "Reuse permission granted by Aquarium Adventures — may be reused anywhere, at any time.",
+    "imageStatus": "generated_ai_user_confirmed_exact",
+    "imageMatchType": "exact",
+    "imageReviewedAt": "2027-01-01",
+    "imageNotes": "Exact species match confirmed by the Aquarium Adventures project owner. GitHub file: /AA/images/catalogue/user-uploads/mugilogobius-rivulus-main-20270101123731-212286e16c.webp"
+  },
+  "mugilogobius-notospilus": {
+    "imageUrl": "/AA/images/catalogue/user-uploads/mugilogobius-notospilus-main-20270101124130-b5922f10d3.webp",
+    "imageSourceUrl": "https://spanseg-gif.github.io/AA/images/catalogue/user-uploads/mugilogobius-notospilus-main-20270101124130-b5922f10d3.webp",
+    "imageCredit": "Aquarium Adventures (AI-generated)",
+    "imageLicense": "Reuse permission granted by Aquarium Adventures — may be reused anywhere, at any time.",
+    "imageStatus": "generated_ai_user_confirmed_exact",
+    "imageMatchType": "exact",
+    "imageReviewedAt": "2027-01-01",
+    "imageNotes": "Exact species match confirmed by the Aquarium Adventures project owner. GitHub file: /AA/images/catalogue/user-uploads/mugilogobius-notospilus-main-20270101124130-b5922f10d3.webp"
+  },
+  "mugilogobius-wilsoni": {
+    "imageUrl": "/AA/images/catalogue/user-uploads/mugilogobius-wilsoni-main-20270101125457-ddf89edcd3.webp",
+    "imageSourceUrl": "https://spanseg-gif.github.io/AA/images/catalogue/user-uploads/mugilogobius-wilsoni-main-20270101125457-ddf89edcd3.webp",
+    "imageCredit": "Aquarium Adventures (AI-generated)",
+    "imageLicense": "Reuse permission granted by Aquarium Adventures — may be reused anywhere, at any time.",
+    "imageStatus": "generated_ai_user_confirmed_exact",
+    "imageMatchType": "exact",
+    "imageReviewedAt": "2027-01-01",
+    "imageNotes": "Exact species match confirmed by the Aquarium Adventures project owner. GitHub file: /AA/images/catalogue/user-uploads/mugilogobius-wilsoni-main-20270101125457-ddf89edcd3.webp"
+  },
+  "hemigrammus-erythrozonus": {
+    "imageUrl": "/AA/images/catalogue/user-uploads/hemigrammus-erythrozonus-main-20270101130135-71ee865d3d.webp",
+    "imageSourceUrl": "https://spanseg-gif.github.io/AA/images/catalogue/user-uploads/hemigrammus-erythrozonus-main-20270101130135-71ee865d3d.webp",
+    "imageCredit": "Aquarium Adventures (AI-generated)",
+    "imageLicense": "Reuse permission granted by Aquarium Adventures — may be reused anywhere, at any time.",
+    "imageStatus": "generated_ai_user_confirmed_exact",
+    "imageMatchType": "exact",
+    "imageReviewedAt": "2027-01-01",
+    "imageNotes": "Exact species match confirmed by the Aquarium Adventures project owner. GitHub file: /AA/images/catalogue/user-uploads/hemigrammus-erythrozonus-main-20270101130135-71ee865d3d.webp"
+  },
+  "paracheirodon-innesi": {
+    "imageUrl": "/AA/images/catalogue/user-uploads/paracheirodon-innesi-main-20270101130530-ee9a748199.webp",
+    "imageSourceUrl": "https://spanseg-gif.github.io/AA/images/catalogue/user-uploads/paracheirodon-innesi-main-20270101130530-ee9a748199.webp",
+    "imageCredit": "Aquarium Adventures (AI-generated)",
+    "imageLicense": "Reuse permission granted by Aquarium Adventures — may be reused anywhere, at any time.",
+    "imageStatus": "generated_ai_user_confirmed_exact",
+    "imageMatchType": "exact",
+    "imageReviewedAt": "2027-01-01",
+    "imageNotes": "Exact species match confirmed by the Aquarium Adventures project owner. GitHub file: /AA/images/catalogue/user-uploads/paracheirodon-innesi-main-20270101130530-ee9a748199.webp"
+  },
+  "hemirhamphodon-tengah": {
+    "imageUrl": "/AA/images/catalogue/user-uploads/hemirhamphodon-tengah-main-20270101131403-230a765acb.webp",
+    "imageSourceUrl": "https://spanseg-gif.github.io/AA/images/catalogue/user-uploads/hemirhamphodon-tengah-main-20270101131403-230a765acb.webp",
+    "imageCredit": "Aquarium Adventures (AI-generated)",
+    "imageLicense": "Reuse permission granted by Aquarium Adventures — may be reused anywhere, at any time.",
+    "imageStatus": "generated_ai_user_confirmed_exact",
+    "imageMatchType": "exact",
+    "imageReviewedAt": "2027-01-01",
+    "imageNotes": "Exact species match confirmed by the Aquarium Adventures project owner. GitHub file: /AA/images/catalogue/user-uploads/hemirhamphodon-tengah-main-20270101131403-230a765acb.webp"
   }
 }
