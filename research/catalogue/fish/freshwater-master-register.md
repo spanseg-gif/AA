@@ -159,6 +159,20 @@ These are candidate names to investigate. Scientific names are provisional ident
 - Green terror — *Andinoacara rivulatus*
 - Lyretail checkerboard cichlid — *Dicrossus filamentosus*
 
+### Central American cichlids
+- Convict cichlid — *Amatitlania nigrofasciata*
+- Firemouth cichlid — *Thorichthys meeki*
+- Salvini cichlid — *Trichromis salvini*
+- Texas cichlid — *Herichthys cyanoguttatus*
+- Redhead cichlid — *Vieja melanurus* (older trade name *V. synspila*)
+- Midas cichlid — *Amphilophus citrinellus* (keep separate from Red Devil *A. labiatus*)
+- Jaguar cichlid — *Parachromis managuensis*
+- Sajica / T-bar cichlid — *Amatitlania sajica*
+- Dovii / Wolf cichlid — *Parachromis dovii*
+- Green Guapote — *Mayaheros beani* (distinct from Dovii)
+- Umbee cichlid — *Kronoheros umbrifer*
+- Cuban cichlid — *Nandopsis tetracanthus* (Freshwater; brackish-compatible habitat records do not imply a salt requirement)
+
 ### African cichlids
 - Yellow lab — *Labidochromis caeruleus*
 - Electric blue hap / Electric Blue Ahli — *Sciaenochromis fryeri*
