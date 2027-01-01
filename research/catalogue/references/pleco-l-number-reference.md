@@ -540,7 +540,7 @@ A further scan found 32 active pleco records whose public labels were only an L-
 | L175 | Xingu Oligancistrus | L-Welse lists L175 as *Oligancistrus* sp.; do not label it *Spectracanthicus*. |
 | L192 | Guárico Hypostomus | Río Guárico / Guariquito locality; working name. |
 | L205 | Ucayali Peckoltia | Río Ucayali locality; working name. |
-| L296 / L298 | Aripuanã Panaqolus / Aripuanã Hypostomus | Rio Aripuanã locality; retain separate genera and identities. |
+| L296 / L298 | Aripuanã Panaqolus / Aripuanã Hypostomus (L298) | Rio Aripuanã locality; retain separate genera and identities. L308 is another Rio Aripuanã Hypostomus record, so L298 keeps its code in the public name to prevent duplicate common-name titles. |
 | L297 | Aripuanã Hypancistrus | Rio Aripuanã locality; ScotCat records the common name as L297 only, so this is a locality-based working name. |
 | L331 | Magdalena Hypostomus | Rio Magdalena / Rio Meta locality; working name. |
 | L332 | White-rimmed Broadhead Pleco | Translation of Welsfans' *Weißsaum-Breitkopfharnischwels*. |
