@@ -1661,6 +1661,19 @@ Sources: ScotCat — https://www.scotcat.com/loricariidae/aphanotorulus_emargina
 - **Clown Knifefish** — *Chitala ornata* · Knifefish · Freshwater · `chitala-ornata`
 - **Pumpkinseed Sunfish** — *Lepomis gibbosus* · Sunfish · Freshwater · `lepomis-gibbosus`
 
+- **Bluestreak Cleaner Wrasse** — *Labroides dimidiatus* · Wrasses · Marine · `labroides-dimidiatus`
+- **Marine Betta** — *Calloplesiops altivelis* · Reef fish · Marine · `calloplesiops-altivelis`
+- **Powder Blue Tang** — *Acanthurus leucosternon* · Tangs and surgeonfish · Marine · `acanthurus-leucosternon`
+- **Naso Tang** — *Naso lituratus* · Tangs and surgeonfish · Marine · `naso-lituratus`
+- **Picasso Triggerfish** — *Rhinecanthus aculeatus* · Reef fish · Marine · `rhinecanthus-aculeatus`
+- **Clown Triggerfish** — *Balistoides conspicillum* · Reef fish · Marine · `balistoides-conspicillum`
+- **Red Lionfish** — *Pterois volitans* · Reef fish · Marine · `pterois-volitans`
+- **Red Coris Wrasse** — *Coris gaimard* · Wrasses · Marine · `coris-gaimard`
+- **Rock Beauty Angelfish** — *Holacanthus tricolor* · Reef fish · Marine · `holacanthus-tricolor`
+- **Regal Angelfish** — *Pygoplites diacanthus* · Reef fish · Marine · `pygoplites-diacanthus`
+- **Queen Angelfish** — *Holacanthus ciliaris* · Reef fish · Marine · `holacanthus-ciliaris`
+- **French Angelfish** — *Pomacanthus paru* · Reef fish · Marine · `pomacanthus-paru`
+
 ## Verification status
 
 - Source inventory and identity deduplication: Completed in GitHub source.
