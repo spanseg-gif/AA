@@ -1,0 +1,33 @@
+const test = require('node:test');
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+
+const component = fs.readFileSync('src/components/MyAquarium.tsx', 'utf8');
+const styles = fs.readFileSync('src/styles.css', 'utf8');
+
+test('My Aquarium inhabitant search is typeable and add is an explicit button action', () => {
+  assert.match(component, /type="search" value=\{query\} onChange=/);
+  assert.match(component, /Find an inhabitant/);
+  assert.match(component, /type="button" className="primary-button" disabled=\{!selected\} onClick=\{add\}/);
+  assert.match(component, /record\.commonName\|\|record\.scientificName\|\|record\.id/);
+});
+
+test('proposed inhabitant compatibility picker uses searchable catalogue results, not a duplicate select list', () => {
+  assert.match(component, /function ProposedInhabitantCheck/);
+  assert.match(component, /Search the catalogue<input type="search"/);
+  assert.match(component, /Check against this tank/);
+  assert.doesNotMatch(component, /Choose a proposed inhabitant from the catalogue<select/);
+});
+
+test('plant picker supports typing, catalogue selection and custom plant names', () => {
+  assert.match(component, /Search plants by common name, scientific name or alias<input type="search"/);
+  assert.match(component, /Or enter an unlisted plant<input/);
+  assert.match(component, /type="button" className="primary-button" disabled=\{!selected&&!name\.trim\(\)\} onClick=\{add\}/);
+  assert.match(component, /Matching aquarium plants/);
+});
+
+test('search results have a non-empty fallback label and mobile controls fill the available width', () => {
+  assert.match(component, /record\.commonName\|\|record\.scientificName\|\|record\.id/);
+  assert.match(styles, /@media\(max-width:640px\)\{\.inhabitant-search-form,\.plant-search-form\{grid-template-columns:minmax\(0,1fr\)\}/);
+  assert.match(styles, /\.inhabitant-search-result\{display:flex/);
+});
