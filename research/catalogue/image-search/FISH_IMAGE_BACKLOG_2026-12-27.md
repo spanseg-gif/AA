@@ -249,7 +249,7 @@ A record with a URL is not automatically visually verified, identity-confirmed o
 - [ ] **Pará Cochliodon (L145)** — `pleco-l145` — Hypostomus sp.
 - [ ] **Rio Negro Pleco (L166)** — `pleco-l166` — Hypostomus sp.
 - [ ] **Guárico Hypostomus** — `pleco-l192` — Hypostomus sp.
-- [ ] **Aripuanã Hypostomus** — `pleco-l298` — Hypostomus sp.
+- [ ] **Aripuanã Hypostomus (L298)** — `pleco-l298` — Hypostomus sp.
 - [ ] **Magdalena Hypostomus** — `pleco-l331` — Hypostomus sp.
 - [ ] **Marajó Hypostomus** — `pleco-l356` — Hypostomus sp.
 - [ ] **Hystrix Cactus Pleco** — `pleco-l406` — Pseudacanthicus cf. hystrix
