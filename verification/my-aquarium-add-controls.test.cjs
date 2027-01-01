@@ -12,11 +12,15 @@ test('My Aquarium inhabitant search is typeable and add is an explicit button ac
   assert.match(component, /record\.commonName\|\|record\.scientificName\|\|record\.id/);
 });
 
-test('proposed inhabitant compatibility picker uses searchable catalogue results, not a duplicate select list', () => {
-  assert.match(component, /function ProposedInhabitantCheck/);
+test('My Aquarium checks one proposed item against the whole existing tank and offers add after review', () => {
+  assert.match(component, /function ProposedInhabitantCheck\(\{tank,onSave\}/);
   assert.match(component, /Search the catalogue<input type="search"/);
   assert.match(component, /Check against this tank/);
-  assert.doesNotMatch(component, /Choose a proposed inhabitant from the catalogue<select/);
+  assert.match(component, /isProposedAddition:true/);
+  assert.match(component, /subjects=\{candidateSubjects\}/);
+  assert.match(component, /Add to My Aquarium/);
+  assert.match(component, /<ProposedInhabitantCheck tank=\{t\} onSave=/);
+  assert.doesNotMatch(component, /onCheckAddition/);
 });
 
 test('plant picker supports typing, catalogue selection and custom plant names', () => {
