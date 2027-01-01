@@ -2674,15 +2674,15 @@
     "imageNotes": "Exact species match confirmed by the Aquarium Adventures project owner. GitHub file: /AA/images/catalogue/user-uploads/scleromystax-barbatus-main-20261231140646-daf170c578.webp"
   },
   "hoplisoma-metae": {
-    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Acuario.jpg",
-    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Acuario.jpg",
-    "imageCredit": "Gonzalo Valenzuela",
-    "imageLicense": "CC BY-SA 2.0",
-    "imageStatus": "needs_review",
+    "imageUrl": "/AA/images/catalogue/user-uploads/hoplisoma-metae-main-20270101054658-733010511e.webp",
+    "imageSourceUrl": "https://spanseg-gif.github.io/AA/images/catalogue/user-uploads/hoplisoma-metae-main-20270101054658-733010511e.webp",
+    "imageCredit": "Aquarium Adventures (AI-generated)",
+    "imageLicense": "Reuse permission granted by Aquarium Adventures — may be reused anywhere, at any time.",
+    "imageStatus": "generated_ai_user_confirmed_exact",
     "imageMatchType": "exact",
     "imageTargetScientificName": "Hoplisoma metae",
-    "imageReviewedAt": "2026-12-28",
-    "imageNotes": "Commons file description identifies Corydoras metae, the former combination for Hoplisoma metae (Bandit Cory). Original 2,592 × 1,944 px; author Gonzalo Valenzuela; CC BY-SA 2.0. Direct original opened and visually inspected. Provisional exact-taxon candidate, not cleared."
+    "imageReviewedAt": "2027-01-01",
+    "imageNotes": "Exact species match confirmed by the Aquarium Adventures project owner. GitHub file: /AA/images/catalogue/user-uploads/hoplisoma-metae-main-20270101054658-733010511e.webp"
   },
   "corydoras-acutus": {
     "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/22/Corydoras_acutus_by_Frank_M._Greco.jpg",
@@ -2696,26 +2696,26 @@
     "imageNotes": "Commons description identifies Corydoras acutus from the Rio Pará. Original 600 × 297 px; author Frank M. Greco; CC BY 3.0. Licence was verified on Commons; direct original opened and visually inspected. Low-resolution provisional candidate, not cleared."
   },
   "brochis-agassizii": {
-    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Callichthyidae_Corydoras_agassizii_1.jpg",
-    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Callichthyidae_Corydoras_agassizii_1.jpg",
-    "imageCredit": "NasserHalaweh",
-    "imageLicense": "CC BY-SA 4.0",
-    "imageStatus": "needs_review",
+    "imageUrl": "/AA/images/catalogue/user-uploads/brochis-agassizii-main-20270101053858-b598daba0b.webp",
+    "imageSourceUrl": "https://spanseg-gif.github.io/AA/images/catalogue/user-uploads/brochis-agassizii-main-20270101053858-b598daba0b.webp",
+    "imageCredit": "Aquarium Adventures (AI-generated)",
+    "imageLicense": "Reuse permission granted by Aquarium Adventures — may be reused anywhere, at any time.",
+    "imageStatus": "generated_ai_user_confirmed_exact",
     "imageMatchType": "exact",
     "imageTargetScientificName": "Brochis agassizii",
-    "imageReviewedAt": "2026-12-28",
-    "imageNotes": "Commons caption identifies Corydoras agassizii (Agassiz's Corydoras), the former combination for Brochis agassizii. Original 1,425 × 1,068 px; author NasserHalaweh; CC BY-SA 4.0. Direct original opened and visually inspected. Provisional exact-taxon candidate, not cleared."
+    "imageReviewedAt": "2027-01-01",
+    "imageNotes": "Exact species match confirmed by the Aquarium Adventures project owner. GitHub file: /AA/images/catalogue/user-uploads/brochis-agassizii-main-20270101053858-b598daba0b.webp"
   },
   "gastrodermus-elegans": {
-    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Elegant_corydoras_%28Corydoras_elegans%29.JPG",
-    "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Elegant_corydoras_(Corydoras_elegans).JPG",
-    "imageCredit": "Kennyannydenny",
-    "imageLicense": "CC BY-SA 3.0",
-    "imageStatus": "needs_review",
+    "imageUrl": "/AA/images/catalogue/user-uploads/gastrodermus-elegans-main-20270101060403-ddd498ef7d.webp",
+    "imageSourceUrl": "https://spanseg-gif.github.io/AA/images/catalogue/user-uploads/gastrodermus-elegans-main-20270101060403-ddd498ef7d.webp",
+    "imageCredit": "Aquarium Adventures (AI-generated)",
+    "imageLicense": "Reuse permission granted by Aquarium Adventures — may be reused anywhere, at any time.",
+    "imageStatus": "generated_ai_user_confirmed_exact",
     "imageMatchType": "exact",
     "imageTargetScientificName": "Gastrodermus elegans",
-    "imageReviewedAt": "2026-12-28",
-    "imageNotes": "Commons description identifies Elegant Corydoras (Corydoras elegans), the former combination for Gastrodermus elegans. Original 3,198 × 2,142 px; author Kennyannydenny; CC BY-SA 3.0. Direct original opened and visually inspected. Provisional exact-taxon candidate, not cleared."
+    "imageReviewedAt": "2027-01-01",
+    "imageNotes": "Exact species match confirmed by the Aquarium Adventures project owner. GitHub file: /AA/images/catalogue/user-uploads/gastrodermus-elegans-main-20270101060403-ddd498ef7d.webp"
   },
   "geophagus-sveni": {
     "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Geophagus_sveni.jpg?width=900",
@@ -4291,5 +4291,115 @@
     "imageTargetScientificName": "Caridina striata von Rintelen & Cai, 2009",
     "imageReviewedAt": "2027-01-01",
     "imageNotes": "Scientific-name match found through an individual Wikimedia Commons file search. Licence metadata was present; human visual identity review is still required."
+  },
+  "rineloricaria-parva": {
+    "imageUrl": "/AA/images/catalogue/user-uploads/rineloricaria-parva-main-20270101053126-b0d0bbb461.webp",
+    "imageSourceUrl": "https://spanseg-gif.github.io/AA/images/catalogue/user-uploads/rineloricaria-parva-main-20270101053126-b0d0bbb461.webp",
+    "imageCredit": "Aquarium Adventures (AI-generated)",
+    "imageLicense": "Reuse permission granted by Aquarium Adventures — may be reused anywhere, at any time.",
+    "imageStatus": "generated_ai_user_confirmed_exact",
+    "imageMatchType": "exact",
+    "imageReviewedAt": "2027-01-01",
+    "imageNotes": "Exact species match confirmed by the Aquarium Adventures project owner. GitHub file: /AA/images/catalogue/user-uploads/rineloricaria-parva-main-20270101053126-b0d0bbb461.webp"
+  },
+  "hoplisoma-cruziense": {
+    "imageUrl": "/AA/images/catalogue/user-uploads/hoplisoma-cruziense-main-20270101053544-7ee26b0689.webp",
+    "imageSourceUrl": "https://spanseg-gif.github.io/AA/images/catalogue/user-uploads/hoplisoma-cruziense-main-20270101053544-7ee26b0689.webp",
+    "imageCredit": "Aquarium Adventures (AI-generated)",
+    "imageLicense": "Reuse permission granted by Aquarium Adventures — may be reused anywhere, at any time.",
+    "imageStatus": "generated_ai_user_confirmed_exact",
+    "imageMatchType": "exact",
+    "imageReviewedAt": "2027-01-01",
+    "imageNotes": "Exact species match confirmed by the Aquarium Adventures project owner. GitHub file: /AA/images/catalogue/user-uploads/hoplisoma-cruziense-main-20270101053544-7ee26b0689.webp"
+  },
+  "corydoras-adolfoi": {
+    "imageUrl": "/AA/images/catalogue/user-uploads/corydoras-adolfoi-main-20270101053657-3e907df894.webp",
+    "imageSourceUrl": "https://spanseg-gif.github.io/AA/images/catalogue/user-uploads/corydoras-adolfoi-main-20270101053657-3e907df894.webp",
+    "imageCredit": "Aquarium Adventures (AI-generated)",
+    "imageLicense": "Reuse permission granted by Aquarium Adventures — may be reused anywhere, at any time.",
+    "imageStatus": "generated_ai_user_confirmed_exact",
+    "imageMatchType": "exact",
+    "imageReviewedAt": "2027-01-01",
+    "imageNotes": "Exact species match confirmed by the Aquarium Adventures project owner. GitHub file: /AA/images/catalogue/user-uploads/corydoras-adolfoi-main-20270101053657-3e907df894.webp"
+  },
+  "hoplisoma-armatum": {
+    "imageUrl": "/AA/images/catalogue/user-uploads/hoplisoma-armatum-main-20270101054451-0fcebfce80.webp",
+    "imageSourceUrl": "https://spanseg-gif.github.io/AA/images/catalogue/user-uploads/hoplisoma-armatum-main-20270101054451-0fcebfce80.webp",
+    "imageCredit": "Aquarium Adventures (AI-generated)",
+    "imageLicense": "Reuse permission granted by Aquarium Adventures — may be reused anywhere, at any time.",
+    "imageStatus": "generated_ai_user_confirmed_exact",
+    "imageMatchType": "exact",
+    "imageReviewedAt": "2027-01-01",
+    "imageNotes": "Exact species match confirmed by the Aquarium Adventures project owner. GitHub file: /AA/images/catalogue/user-uploads/hoplisoma-armatum-main-20270101054451-0fcebfce80.webp"
+  },
+  "hoplisoma-nattereri": {
+    "imageUrl": "/AA/images/catalogue/user-uploads/hoplisoma-nattereri-main-20270101055019-7a6a21923b.webp",
+    "imageSourceUrl": "https://spanseg-gif.github.io/AA/images/catalogue/user-uploads/hoplisoma-nattereri-main-20270101055019-7a6a21923b.webp",
+    "imageCredit": "Aquarium Adventures (AI-generated)",
+    "imageLicense": "Reuse permission granted by Aquarium Adventures — may be reused anywhere, at any time.",
+    "imageStatus": "generated_ai_user_confirmed_exact",
+    "imageMatchType": "exact",
+    "imageReviewedAt": "2027-01-01",
+    "imageNotes": "Exact species match confirmed by the Aquarium Adventures project owner. GitHub file: /AA/images/catalogue/user-uploads/hoplisoma-nattereri-main-20270101055019-7a6a21923b.webp"
+  },
+  "osteogaster-aenea": {
+    "imageUrl": "/AA/images/catalogue/user-uploads/osteogaster-aenea-main-20270101055638-3f50c1050b.webp",
+    "imageSourceUrl": "https://spanseg-gif.github.io/AA/images/catalogue/user-uploads/osteogaster-aenea-main-20270101055638-3f50c1050b.webp",
+    "imageCredit": "Aquarium Adventures (AI-generated)",
+    "imageLicense": "Reuse permission granted by Aquarium Adventures — may be reused anywhere, at any time.",
+    "imageStatus": "generated_ai_user_confirmed_exact",
+    "imageMatchType": "exact",
+    "imageReviewedAt": "2027-01-01",
+    "imageNotes": "Exact species match confirmed by the Aquarium Adventures project owner. GitHub file: /AA/images/catalogue/user-uploads/osteogaster-aenea-main-20270101055638-3f50c1050b.webp"
+  },
+  "hoplisoma-duplicareum": {
+    "imageUrl": "/AA/images/catalogue/user-uploads/hoplisoma-duplicareum-main-20270101060827-7d33f0cf60.webp",
+    "imageSourceUrl": "https://spanseg-gif.github.io/AA/images/catalogue/user-uploads/hoplisoma-duplicareum-main-20270101060827-7d33f0cf60.webp",
+    "imageCredit": "Aquarium Adventures (AI-generated)",
+    "imageLicense": "Reuse permission granted by Aquarium Adventures — may be reused anywhere, at any time.",
+    "imageStatus": "generated_ai_user_confirmed_exact",
+    "imageMatchType": "exact",
+    "imageReviewedAt": "2027-01-01",
+    "imageNotes": "Exact species match confirmed by the Aquarium Adventures project owner. GitHub file: /AA/images/catalogue/user-uploads/hoplisoma-duplicareum-main-20270101060827-7d33f0cf60.webp"
+  },
+  "osteogaster-sp-cw010": {
+    "imageUrl": "/AA/images/catalogue/user-uploads/osteogaster-sp-cw010-main-20270101061131-b39615a045.webp",
+    "imageSourceUrl": "https://spanseg-gif.github.io/AA/images/catalogue/user-uploads/osteogaster-sp-cw010-main-20270101061131-b39615a045.webp",
+    "imageCredit": "Aquarium Adventures (AI-generated)",
+    "imageLicense": "Reuse permission granted by Aquarium Adventures — may be reused anywhere, at any time.",
+    "imageStatus": "generated_ai_user_confirmed_exact",
+    "imageMatchType": "exact",
+    "imageReviewedAt": "2027-01-01",
+    "imageNotes": "Exact species match confirmed by the Aquarium Adventures project owner. GitHub file: /AA/images/catalogue/user-uploads/osteogaster-sp-cw010-main-20270101061131-b39615a045.webp"
+  },
+  "brochis-delphax": {
+    "imageUrl": "/AA/images/catalogue/user-uploads/brochis-delphax-main-20270101061436-a8559ef33e.webp",
+    "imageSourceUrl": "https://spanseg-gif.github.io/AA/images/catalogue/user-uploads/brochis-delphax-main-20270101061436-a8559ef33e.webp",
+    "imageCredit": "Aquarium Adventures (AI-generated)",
+    "imageLicense": "Reuse permission granted by Aquarium Adventures — may be reused anywhere, at any time.",
+    "imageStatus": "generated_ai_user_confirmed_exact",
+    "imageMatchType": "exact",
+    "imageReviewedAt": "2027-01-01",
+    "imageNotes": "Exact species match confirmed by the Aquarium Adventures project owner. GitHub file: /AA/images/catalogue/user-uploads/brochis-delphax-main-20270101061436-a8559ef33e.webp"
+  },
+  "osteogaster-melanotaenia": {
+    "imageUrl": "/AA/images/catalogue/user-uploads/osteogaster-melanotaenia-main-20270101062003-b6612d8f12.webp",
+    "imageSourceUrl": "https://spanseg-gif.github.io/AA/images/catalogue/user-uploads/osteogaster-melanotaenia-main-20270101062003-b6612d8f12.webp",
+    "imageCredit": "Aquarium Adventures (AI-generated)",
+    "imageLicense": "Reuse permission granted by Aquarium Adventures — may be reused anywhere, at any time.",
+    "imageStatus": "generated_ai_user_confirmed_exact",
+    "imageMatchType": "exact",
+    "imageReviewedAt": "2027-01-01",
+    "imageNotes": "AI-generated image; reuse permission granted by Aquarium Adventures. Exact species match confirmed by the Aquarium Adventures project owner. GitHub file: /AA/images/catalogue/user-uploads/osteogaster-melanotaenia-main-20270101062003-b6612d8f12.webp"
+  },
+  "hoplisoma-leucomelas": {
+    "imageUrl": "/AA/images/catalogue/user-uploads/hoplisoma-leucomelas-main-20270101062821-8b0085bf66.webp",
+    "imageSourceUrl": "https://spanseg-gif.github.io/AA/images/catalogue/user-uploads/hoplisoma-leucomelas-main-20270101062821-8b0085bf66.webp",
+    "imageCredit": "Aquarium Adventures (AI-generated)",
+    "imageLicense": "Reuse permission granted by Aquarium Adventures — may be reused anywhere, at any time.",
+    "imageStatus": "generated_ai_user_confirmed_exact",
+    "imageMatchType": "exact",
+    "imageReviewedAt": "2027-01-01",
+    "imageNotes": "Exact species match confirmed by the Aquarium Adventures project owner. GitHub file: /AA/images/catalogue/user-uploads/hoplisoma-leucomelas-main-20270101062821-8b0085bf66.webp"
   }
 }
