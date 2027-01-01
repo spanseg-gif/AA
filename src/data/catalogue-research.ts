@@ -5632,6 +5632,8 @@ const TFA_INVERTEBRATE_CROSSCHECKS: Record<string, { url: string; notes: string[
   ]},
   'macrobrachium-lanchesteri': { url: 'https://tropicalfishandaquariums.com/shrimp/', notes: [
     'TFA lists Whisker Shrimp as Macrobrachium lanchesteri. Keep it distinct from harmless dwarf shrimp: long arms, opportunistic predation and risk to small fish/shrimp require species-focused compatibility.'
+    'TF&A identifies Whisker Shrimp as Macrobrachium lanchesteri and warns that it catches small fish, fry and dwarf shrimp. Keep this separate from peaceful dwarf shrimp and do not apply generic ghost-shrimp advice to it.',
+    'TF&A gives 22–28°C and pH 6.5–7.8; retain these as one source range pending independent species-specific consensus. Adult-size reports conflict, so do not publish a single definitive maximum from the comparison alone.'
   ]},
   'cambarellus-patzcuarensis': { url: 'https://tropicalfishandaquariums.com/crabs-crayfish/', notes: [
     'TFA gives 18–24°C and pH 7.0–8.0, fully aquatic, with a 10 US gallon minimum. Tropical Aquarium SA gives a slightly wider temperature range; the overlap is the safer starting point.',
@@ -5795,10 +5797,6 @@ const TFA_INVERTEBRATE_CROSSCHECKS: Record<string, { url: string; notes: string[
   'linckia-laevigata': { url: 'https://tropicalfishandaquariums.com/saltwater/', notes: [
     "TF&A notes Blue Linckia Starfish is highly sensitive to acclimation and often starves in home aquariums. Only consider a healthy specimen in a mature reef with abundant live rock and stable salinity."
   ]},
-  'macrobrachium-lanchesteri': { url: 'https://tropicalfishandaquariums.com/shrimp/', notes: [
-    'TF&A identifies Whisker Shrimp as Macrobrachium lanchesteri and warns that it catches small fish, fry and dwarf shrimp. Keep this separate from peaceful dwarf shrimp and do not apply generic ghost-shrimp advice to it.',
-    'TF&A gives 22–28°C and pH 6.5–7.8; retain these as one source range pending independent species-specific consensus. Adult-size reports conflict, so do not publish a single definitive maximum from the comparison alone.'
-  ]}
 };
 export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = (CATALOGUE_RESEARCH_CANDIDATES_BASE.map<CatalogueResearchCandidate>(candidate => ({
   ...candidate,
