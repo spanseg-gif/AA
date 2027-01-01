@@ -230,8 +230,9 @@ const researchRecords: CanonicalCatalogueRecord[] = mergeResearchCandidatesByIde
     }>)[record.id];
     // Apply a researched candidate image only where the canonical record has no image.
     // Keep the image source, attribution, licence and review metadata alongside the record.
+    const displayableCandidateImageStatus = ['cleared', 'needs_review', 'lookalike_pending_authorisation', 'lookalike_authorised'].includes(candidate?.imageStatus || '');
     const resolvedRecord = !record.imageUrl && candidate?.imageUrl && candidate.imageSourceUrl
-      && candidate.imageCredit && candidate.imageLicense && candidate.imageStatus === 'cleared'
+      && candidate.imageCredit && candidate.imageLicense && displayableCandidateImageStatus
       ? { ...record, ...candidate }
       : record;
     return {
