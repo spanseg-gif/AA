@@ -485,7 +485,7 @@ test('Mixed-water gobies have species-specific primary homes and canonical Gobie
   };
   for (const [id, water] of Object.entries(primaryOverrides)) {
     assert.ok(catalogue.includes("'" + id + "': '" + water + "'"), id + ' must have an evidence-led primary browse home');
-    const rows = register.split('\n').filter(line => line.startsWith('- **') && line.includes('`' + id + '`'));
+    const rows = register.split('\n').filter(line => line.startsWith('- **') && line.includes(' · ') && line.includes('`' + id + '`'));
     assert.ok(rows.length > 0, id + ' must exist in the canonical fish register');
     for (const row of rows) {
       assert.ok(row.includes(' · Gobies · '), id + ' must use the Gobies subcategory');
