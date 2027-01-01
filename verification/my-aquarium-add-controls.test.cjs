@@ -16,6 +16,8 @@ test('My Aquarium checks one proposed item against the whole existing tank and o
   assert.match(component, /function ProposedInhabitantCheck\(\{tank,onSave\}/);
   assert.match(component, /Search the catalogue<input type="search"/);
   assert.match(component, /Check against this tank/);
+  assert.match(component, /toggle\('tools-'\+t\.id\)/);
+  assert.match(component, /<strong>Tools<\/strong>/);
   assert.match(component, /isProposedAddition:true/);
   assert.match(component, /subjects=\{candidateSubjects\}/);
   assert.match(component, /Add to My Aquarium/);
