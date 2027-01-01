@@ -416,7 +416,7 @@ export const FRESHWATER_FISH_RESEARCH_BATCH_11: Record<string, FishResearchProfi
     sources: [
       { label: 'OATA — How to look after goldfish in an aquarium', url: 'https://ornamentalfish.org/what-we-do/advice-information/care-sheets/caresheets-coldwater-fish/how-to-look-after-goldfish-in-an-aquarium-fishtank/' },
       { label: 'Royal Veterinary College — Goldfish care sheet (2024)', url: 'https://www.rvc.ac.uk/Media/Default/Beaumont%20Sainsbury%20Animal%20Hospital/EXOTICS/Animal%20Care%20Factsheets/Goldfish%20care%20sheet%202024%20jh.pdf' },
-      { label: 'RSPCA Australia — How should I care for my goldfish?', url: 'https://kb.rspca.org.au/categories/companion-animals/fish/how-should-i-care-for-my-goldfish' }
+      { label: 'RSPCA Australia — How should I care for my goldfish?', url: 'https://kb.rspca.org.au/categories/companion-animals/fish/how-should-i-care-for-my-goldfish' },
       { label: 'Tropical Fish & Aquariums — Goldfish and Coldwater Fish', url: 'https://tropicalfishandaquariums.com/goldfish/' },
     ]
   }, feed(
