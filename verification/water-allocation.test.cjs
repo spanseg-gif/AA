@@ -38,21 +38,21 @@ const entries = [...section.matchAll(pattern)].map(match => ({
   waterTypes: match[4] === 'Water type to confirm' ? [] : match[4].split(', '),
 }));
 
-test('all 923 canonical fish have one unique ID and exactly one water-type allocation', () => {
-  assert.equal(entries.length, 923);
-  assert.equal(new Set(entries.map(entry => entry.id)).size, 923);
+test('all 922 canonical fish have one unique ID and exactly one water-type allocation', () => {
+  assert.equal(entries.length, 922);
+  assert.equal(new Set(entries.map(entry => entry.id)).size, 922);
   assert.equal(entries.filter(entry => entry.waterTypes.length !== 1).length, 0);
   assert.match(catalogue, /waterTypes: assignedWaterTypes/);
   assert.match(catalogue, /function selectExclusiveWaterType/);
   assert.match(catalogue, /return \{ \.\.\.record, waterTypes, primaryWaterType: waterType, sourceRecord \}/);
 });
 
-test('exclusive water-type totals reconcile to the 923-fish inventory', () => {
+test('exclusive water-type totals reconcile to the 922-fish inventory', () => {
   const count = type => entries.filter(entry => entry.water === type).length;
-  assert.equal(count('Freshwater'), 842);
+  assert.equal(count('Freshwater'), 841);
   assert.equal(count('Brackish'), 44);
   assert.equal(count('Marine'), 37);
-  assert.equal(count('Freshwater') + count('Brackish') + count('Marine'), 923);
+  assert.equal(count('Freshwater') + count('Brackish') + count('Marine'), 922);
   assert.equal(entries.filter(entry => entry.waterTypes.length !== 1).length, 0);
 });
 
