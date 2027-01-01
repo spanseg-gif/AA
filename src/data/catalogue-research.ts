@@ -4462,6 +4462,67 @@ const MARINE_ANEMONE_RESEARCH_CANDIDATES_106: CatalogueResearchCandidate[] = [
   status: 'Research candidate — not verified for stocking advice'
 }
 
+,
+{
+  id: 'symphysodon-discus',
+  commonName: 'Heckel Discus',
+  scientificName: 'Symphysodon discus',
+  category: 'Fish',
+  subcategory: 'Cichlids',
+  waterTypes: ['Freshwater'],
+  primaryWaterType: 'Freshwater',
+  aliases: ['Red Discus', 'Heckel Discus'],
+  summary: 'A distinct discus species associated with very soft, acidic Rio Negro and nearby Amazon blackwater habitats. It should not be merged with the common domestic discus record or treated as a colour strain.',
+  caution: 'More demanding than many tank-bred discus. Wild habitat chemistry is exceptionally soft and acidic; ordinary domestic discus care ranges should not be copied over without adjustment.',
+  sourceUrl: 'https://www.fishbase.se/Summary/Symphysodon-discus',
+  references: [
+    'Tropical Fish & Aquariums — Discus: https://tropicalfishandaquariums.com/discus/',
+    'FishBase — Symphysodon discus: https://www.fishbase.se/Summary/Symphysodon-discus',
+    'Practical Fishkeeping — Definitive guide to Discus: https://www.practicalfishkeeping.co.uk/features/articles/definitive-guide-to-discus-part-one/',
+    'OATA — How to look after discus: https://ornamentalfish.org/what-we-do/advice-information/care-sheets/caresheets-tropical-freshwater-fish/how-to-look-after-discus/',
+    'Scientific review — Overview of the discus fish (Symphysodon spp.): https://www.scielo.br/j/bjb/a/rvq4kg735vVPFBQVGqxh88G/?lang=en'
+  ],
+  researchNotes: [
+    'Identity: Symphysodon discus Heckel, 1840, commonly called Heckel Discus or Red Discus. FishBase and current systematic reviews recognise it as distinct from S. aequifasciatus; do not merge it into the existing common Discus profile.',
+    'The Tropical Fish & Aquariums discus guide distinguishes Heckel Discus from the domestic S. aequifasciatus colour strains and gives the Heckel form a warmer, more acidic range. This is consistent with specialist habitat literature.',
+    'Range and habitat: Rio Negro and nearby lower Abacaxis and Trombetas drainages in the Brazilian Amazon. Specialist habitat reporting describes deep, dark, tea-coloured blackwater with very low conductivity and extremely low pH.',
+    'Size: FishBase reports 12.3 cm standard length and a maximum around 20 cm total length from cited literature. The website gives 13–15 cm body length for its comparison row; keep measurement bases separate.',
+    'Natural water: FishBase reports pH 4.2–6.2, hardness 0–1 dH and 26–30°C. Specialist field accounts describe typical Heckel blackwater at pH around 4.5 and very low conductivity. These are habitat observations and not a universal captive target.',
+    'Aquarium water: the site recommends 29–31°C and pH 5.0–6.0; OATA gives broad genus-level captive guidance of 26–30°C and pH 6.0–7.5. These conflict because they refer to different scopes and populations. For wild Heckel fish, favour the specialist blackwater evidence; for captive-bred stock, establish provenance and acclimation history before setting targets.',
+    'Aquarium: large, tall, mature aquarium with exceptional stability, clean water, gentle flow, wood, leaf litter and shaded open swimming space. Group housing is recommended; the site gives five or more, while specialist accounts describe large wild shoals.',
+    'Diet: omnivore taking worms, crustaceans, insects and plant matter. In aquaria use quality discus pellets or granules with suitable frozen/live foods such as bloodworm, Artemia and mysis; offer multiple small meals and remove leftovers.',
+    'Compatibility: calm, heat-tolerant fish only. Avoid fast feeders, fin nippers and aggressive cichlids. Do not assume tank-bred discus compatibility data apply to wild Heckel fish.',
+    'Breeding: discus are biparental substrate spawners; parents fan and guard eggs and larvae, and free-swimming fry initially feed on skin mucus. Species-specific Heckel captive breeding protocols and fry schedules remain limited.',
+    'The 2025 review of Symphysodon recognises three distinct species: S. aequifasciatus, S. discus and S. tarzoo. The AA catalogue should keep separate records for confirmed species and should not create separate entries for domestic colour strains.'
+  ],
+  profile: {
+    identification: 'Round, laterally compressed discus with a strong dark vertical bar through the body and other vertical stress bars. It is a distinct species, not simply a colour strain of the common domestic discus.',
+    origin: 'Brazilian Amazon basin, especially the Rio Negro and nearby lower Abacaxis and Trombetas drainages.',
+    habitat: 'Deep, quiet blackwater habitats with dark tannin-stained water, very low conductivity, soft acidic chemistry and submerged roots and branches.',
+    aquariumRequirements: 'A large, tall, mature aquarium with exceptionally stable warm, soft water, gentle flow, wood, leaf litter and shaded open swimming space. Keep in a group and match the setup to the stock’s wild or captive-bred origin.',
+    substrate: 'Fine sand with stable driftwood and leaf litter; avoid sharp décor and leave open swimming areas.',
+    filtration: 'High-capacity mature biological filtration with gentle, diffuse flow. Maintain very clean water and avoid abrupt changes.',
+    lighting: 'Subdued lighting with shaded retreats and floating or overhead cover.',
+    waterParameters: 'Wild habitat references: pH 4.2–6.2 and hardness 0–1 dH; specialist field accounts report even lower pH and conductivity in core Heckel habitat. Captive-bred tolerance may differ; do not substitute general domestic discus parameters for wild fish without provenance.',
+    temperature: '26–30°C in FishBase natural-history data; specialist aquarium guidance for Heckel fish commonly extends to 29–31°C.',
+    feeding: 'Omnivorous. Offer quality discus pellets or granules with varied frozen/live foods such as bloodworm, Artemia, mysis, worms and other suitable small invertebrates. Use several small meals and remove leftovers promptly.',
+    suitableTankmates: 'Calm, heat-tolerant fish with matching soft-water needs, such as carefully selected cardinal tetras, rummy-nose tetras or Sterbai Corydoras only when the aquarium conditions and feeding access suit all species. A dedicated group is safest.',
+    incompatibleSpecies: 'Avoid fast or aggressive feeders, fin-nippers, cooler-water fish and most territorial cichlids that can bully or outcompete discus.',
+    commonProblems: 'Stress from abrupt chemistry changes, poor water quality, underfeeding, bullying and mismatch between wild blackwater needs and ordinary domestic discus conditions.',
+    communitySuitability: { verdict: 'Conditional', reason: 'Best for experienced keepers with a large, stable, soft-water aquarium and carefully chosen warm-water companions; a dedicated group is safer.' },
+    reproduction: {
+      breedingConditions: 'Provide a quiet, mature, very soft and acidic setup with a clean vertical spawning surface. Exact Heckel-specific captive parameters remain incompletely documented.',
+      eggsOrYoung: 'Parents lay adhesive eggs on a surface, fan and guard them. Newly free-swimming fry initially graze on mucus produced on the parents’ skin.',
+      parentalCare: 'Both parents guard eggs and larvae and provide skin mucus to newly free-swimming fry.'
+    },
+    southAfricaStatus: '',
+    researchStatus: 'Distinct identity, native range, blackwater ecology and genus-level reproduction verified from FishBase, specialist discus literature and scientific review. Captive water targets and a repeatable Heckel-specific breeding schedule remain unresolved.'
+  },
+  researchUpdateBatch: 108,
+  reviewedOn: '2027-01-01',
+  status: 'Research candidate — not verified for stocking advice'
+}
+
 ];
 
 export const CATALOGUE_RESEARCH_CANDIDATES: CatalogueResearchCandidate[] = CATALOGUE_RESEARCH_CANDIDATES_BASE.map<CatalogueResearchCandidate>(candidate => ({
