@@ -487,6 +487,15 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Eight-banded false barb** — *Eirmotus octozona* · Barbs · Freshwater · `eirmotus-octozona`
 - **Filament barb** — *Dawkinsia filamentosa* · Barbs · Freshwater · `dawkinsia-filamentosa`
 - **Five-banded barb** — *Desmopuntius pentazona* · Barbs · Freshwater · `desmopuntius-pentazona`
+- **Arulius Barb** — *Dawkinsia arulius* · Barbs · Freshwater · `dawkinsia-arulius`
+- **Black Ruby Barb** — *Pethia nigrofasciata* · Barbs · Freshwater · `pethia-nigrofasciata`
+- **Denison Barb (Roseline Shark)** — *Dawkinsia denisonii* · Barbs · Freshwater · `dawkinsia-denisonii`
+- **Gold Barb** — *Barbodes semifasciolatus* · Barbs · Freshwater · `barbodes-semifasciolatus`
+- **Silver Barb** — *Barbonymus gonionotus* · Barbs · Freshwater · `barbonymus-gonionotus`
+- **Snakeskin Barb** — *Desmopuntius rhomboocellatus* · Barbs · Freshwater · `desmopuntius-rhomboocellatus`
+- **Spanner Barb** — *Striuntius lateristriga* · Barbs · Freshwater · `striuntius-lateristriga`
+- **Tambraparnie Barb** — *Dawkinsia tambraparniei* · Barbs · Freshwater · `dawkinsia-tambraparniei`
+- **Tinfoil Barb** — *Barbonymus schwanenfeldii* · Barbs · Freshwater · `barbonymus-schwanenfeldii`
 - **Melon barb** — *Haludaria fasciata (supplier historical labels include Puntius fasciatus)* · Barbs · Freshwater · `haludaria-fasciata`
 - **Slender barb** — *Enteromius unitaeniatus* · Barbs · Freshwater · `enteromius-unitaeniatus`
 - **Tiger barb** — *Puntigrus tetrazona* · Barbs · Freshwater · `puntigrus-tetrazona`
