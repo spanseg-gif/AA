@@ -35,6 +35,7 @@ import { FRESHWATER_FISH_RESEARCH_BATCH_12 } from './freshwater-fish-research-ba
 import { FRESHWATER_FISH_RESEARCH_BATCH_13 } from './freshwater-fish-research-batch-13';
 import { FRESHWATER_FISH_RESEARCH_BATCH_14 } from './freshwater-fish-research-batch-14';
 import { FRESHWATER_FISH_RESEARCH_BATCH_33 } from './freshwater-fish-research-batch-33';
+import { FRESHWATER_FISH_RESEARCH_BATCH_33 } from './freshwater-fish-research-batch-33';
 
 // Batch 15 enriches existing rows; Batches 17 and 18 add new canonical fish profiles.
 // Marine fish Batches 01 and 02 add 30 research-incomplete profiles; legal holds remain active.
@@ -53,6 +54,7 @@ for (const [id, update] of Object.entries(MARINE_FISH_RESEARCH_BATCH_02_ENRICHME
 Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_07, FRESHWATER_FISH_RESEARCH_BATCH_08);
 Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_09);
 Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_12, FRESHWATER_FISH_RESEARCH_BATCH_13, FRESHWATER_FISH_RESEARCH_BATCH_14);
+Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_33);
 Object.assign(FISH_RESEARCH_PROFILES, FRESHWATER_FISH_RESEARCH_BATCH_33);
 
 export { WATER_TYPE_CATEGORIES, WATER_TYPES, WATER_TYPE_LABELS, CHEMISTRY_DIRECTORY };
@@ -589,6 +591,21 @@ const registeredFishAliasOverrides: Record<string, string[]> = {
   'aulonocara-stuartgranti': ["Grant's peacock", 'Malawi peacock'],
   'etroplus-suratensis': ['Pearlspot', 'Green chromide cichlid'],
   'cyphotilapia-frontosa': ['Frontosa', 'Tanganyika humphead'],
+  'neolamprologus-buescheri': ['Striped Lamprologus', 'Buescheri Cichlid'],
+  'eretmodus-cyanostictus': ['Goby Cichlid', 'Striped Goby Cichlid', 'Tanganyikan Clown'],
+  'neolamprologus-brichardi': ['Brichardi Cichlid', 'Fairy Cichlid'],
+  'neolamprologus-pulcher': ['Daffodil Cichlid'],
+  'neolamprologus-leleupi': ['Lemon Cichlid'],
+  'neolamprologus-tretocephalus': ['Five-bar Cichlid', 'Five-barred Lamprologus'],
+  'altolamprologus-compressiceps': ['Compressiceps Cichlid'],
+  'altolamprologus-calvus': ['Calvus Cichlid'],
+  'callochromis-macrops': ['Big-eyed Mouthbrooder'],
+  'gnathochromis-pfefferi': ["Pfeffer's Cichlid"],
+  'cyathopharynx-furcifer': ['Featherfin Cichlid'],
+  'neolamprologus-similis': ['Similis Cichlid', 'Similis Shell Dweller'],
+  'lamprologus-ocellatus': ['Ocellatus Shell Dweller', 'Gold Ocellatus', 'Blue Ocellatus'],
+  'lamprologus-brevis': ['Brevis Shell Dweller'],
+  'neolamprologus-multifasciatus': ['Multies Shell Dweller', 'Multi Shell Dweller'],
   'neolamprologus-buescheri': ['Striped Lamprologus', 'Buescheri Cichlid'],
   'eretmodus-cyanostictus': ['Goby Cichlid', 'Striped Goby Cichlid', 'Tanganyikan Clown'],
   'neolamprologus-brichardi': ['Brichardi Cichlid', 'Fairy Cichlid'],
