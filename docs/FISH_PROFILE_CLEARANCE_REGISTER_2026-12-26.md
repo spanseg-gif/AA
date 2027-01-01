@@ -1371,6 +1371,11 @@ A sixth search pass in Batch 02 added **Southern Mullet** — `chelon-richardson
 - **Flathead Gudgeon** — *Philypnodon grandiceps* · Gudgeons · Freshwater · `philypnodon-grandiceps`
 - **Wrestling Halfbeak** — *Dermogenys pusilla* · Halfbeaks · Freshwater · `dermogenys-pusilla`
 - **Flagfish** — *Jordanella floridae* · Killifish · Freshwater · `jordanella-floridae`
+- **Lyretail Killifish** — *Aphyosemion australe* · Killifish · Freshwater · `aphyosemion-australe`
+- **Variable Lampeye (Lamp-eye Killifish)** — *Procatopus similis* · Killifish · Freshwater · `procatopus-similis`
+- **Turquoise Killifish** — *Nothobranchius furzeri* · Killifish · Freshwater · `nothobranchius-furzeri`
+- **Bluefin Notho** — *Nothobranchius rachovii* · Killifish · Freshwater · `nothobranchius-rachovii`
+- **Medaka (Japanese Ricefish)** — *Oryzias latipes* · Ricefish · Freshwater · `oryzias-latipes`
 - **Blue-green chromis** — *Chromis viridis* · Damselfish · Marine · `blue-green-chromis`
 - **Banggai cardinalfish** — *Pterapogon kauderni* · Other marine fish · Marine · `pterapogon-kauderni`
 - **Pajama cardinalfish** — *Sphaeramia nematoptera* · Other marine fish · Marine · `sphaeramia-nematoptera`
